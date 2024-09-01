@@ -216,6 +216,7 @@
 (typesetter RettigT "Till Rettig")
 (typesetter RettinghausK "Klaus Rettinghaus")
 (typesetter RhenS "Stephen Rhen")
+(typesetter RibecaP "Paolo Ribeca")
 (typesetter RichardsH "Huw Richards")
 (typesetter RobertsonE "Evin Robertson")
 (typesetter RocheA "A. Roche")
