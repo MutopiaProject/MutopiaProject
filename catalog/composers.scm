@@ -188,6 +188,7 @@
 (composer KumarR "R. Kumar" #:born 1988 #:living #t)
 (composer LachnerF "F. Lachner" #:born 1803 #:died 1890)
 (composer LaloE "E. Lalo" #:born 1823 #:died 1892)
+(composer LambertL "Louis Lambert" #:real-name "Patrick Sarsfield Gilmore" #:born 1829 #:died 1892)
 (composer LassusOd "O. de Lassus" #:born (either 1530 1532) #:died 1594)
 (composer LaubF "F. Laub" #:born 1832 #:died 1875)
 (composer LeoL "L. Leo" #:born 1694 #:died 1744)
