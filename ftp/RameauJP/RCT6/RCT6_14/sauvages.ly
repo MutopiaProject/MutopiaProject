@@ -14,6 +14,7 @@
   license = "CC0-1.0"
   maintainer = "Ludovic Sardain"
   maintainerEmail = "ludovicsardain@hotmail.com"
+  opus = "RCT 6, No. 14"
 
 
   footer = "Mutopia-2013/02/21-407"
