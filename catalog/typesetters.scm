@@ -198,6 +198,7 @@
 (typesetter OSA "Alex O'S")
 (typesetter OttenS "Simon Otten")
 (typesetter PalamaA "Antonio Palamà")
+(typesetter PaulsonP "Patrick Paulson")
 (typesetter PenagosC "César Penagos")
 (typesetter PereiraOliveiraHH "Hermógenes Hebert Pereira Oliveira")
 (typesetter PerezJ "Juanma Perez"
