@@ -81,6 +81,7 @@
 (composer CzernyC "C. Czerny" #:born 1791 #:died 1857)
 (composer DandrieuJ "J.-F. Dandrieu" #:born 1681 #:died 1738)
 (composer DebussyC "C. Debussy" #:born 1862 #:died 1918)
+(composer DegeyterP "Pierre Degeyter" #:born 1848 #:died 1932)
 (composer DelmetP "P. Delmet" #:born 1862 #:died 1904)
 (composer DevienneF "F. Devienne" #:born 1759 #:died 1803)
 (composer DiabelliA "A. Diabelli" #:born 1781 #:died 1858)
