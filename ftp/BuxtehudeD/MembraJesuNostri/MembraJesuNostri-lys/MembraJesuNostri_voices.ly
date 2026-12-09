@@ -12,8 +12,6 @@ mystaffsize = #18
 	tagline = ##f
 }
 
-%options
-#(ly:set-option 'no-point-and-click #t)
 %additional paper settings
 \paper{
 %spacing issues

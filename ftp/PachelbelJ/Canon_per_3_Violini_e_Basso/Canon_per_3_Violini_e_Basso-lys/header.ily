@@ -21,5 +21,4 @@
 \layout {
   indent = 20.0 \mm
   short-indent = 10.0 \mm
-  \pointAndClickOff
 }
