@@ -12,7 +12,6 @@ mystaffsize = #18
 
 %options
 #(ly:set-option 'delete-intermediate-files #t)
-#(ly:set-option 'no-point-and-click #t)
 
 \paper{
 	ragged-last-bottom = ##t
