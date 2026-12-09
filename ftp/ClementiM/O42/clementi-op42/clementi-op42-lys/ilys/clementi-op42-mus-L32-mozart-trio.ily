@@ -42,14 +42,14 @@ LessonXXXIILowerB=\relative c'{
 		<c a f>4-5-4-2 r r|<bes bes,> r8  <f' d>8-3-1 <ees c>-4-2 <bes d>-3-1|
 		g-5 d'-1 bes-2 d-1 g,-4 d'-1|ees,-5 c'-1 g-4 c-1 ees,-5 c'-1|
 	%LINE 2
-		f,8-5 ees'-1 c-2 ees-1 c ees|<d bes>-.-3-1 r f,-.-2 r bes-.-5 r|
+		f,8-5 ees'-1 c-2 ees-1 c ees|<d bes>-.-3-1 r f,-.-2 r bes,-.-5 r|
 	}
 	\repeat volta 2{
-		a8.-1 g16-2 a8-1 f-4 g-3 a-1|bes8.-2 a16-3 bes8-2 g-4 a-3 bes-2|
+		a'8.-1 g16-2 a8-1 f-4 g-3 a-1|bes8.-2 a16-3 bes8-2 g-4 a-3 bes-2|
 		c8.-1 bes16-2 c8-1 a-3 bes-2 g-4|
 	%LINE 3
-		f4-5_\notaBene r r|g8-4 d'-1 bes-2 d-3 g,-4 d'-1|
-		ees,-5 c' g c ees, c'|f, ees' c ees c ees|<d bes>-. r f,-. r bes-. 
+		f4-5_\notaBene r r|g8-4 d'-1 bes-2 d-1 g,-4 d'-1|
+		ees,-5 c' g c ees, c'|f, ees' c ees c ees|<d bes>-. r f,-. r bes,-. 
 		r^\markup{\right-align "Men. D.C."}|
 	}
 }
