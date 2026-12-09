@@ -407,7 +407,7 @@ lowerKeyb = \relative c {
   | e8 cis fis
   | b,8 cis d
   %115
-  | cis,8 e'16 dis \shapeSlurE e8 ~
+  | e,8 e'16 dis \shapeSlurE e8 ~
   | e8^[ d!16 cis \shapeSlurE d8] ~
   | d8 b e
   | a,8 a'gis
