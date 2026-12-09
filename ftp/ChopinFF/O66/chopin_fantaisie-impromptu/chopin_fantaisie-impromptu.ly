@@ -207,7 +207,7 @@ partCright = \relative c' {
   dis'( cis gis' eis,) dis'( cis gis' eis,) dis'( cis gis' eis,) dis'( cis gis' eis,) |
   \tempo 4 = 120
   \once \override TextSpanner.bound-details.left.text = "riten."
-  eis'(\startTextSpan dis gis gis,) eis'( dis gis gis,) eis'( dis gis gis,) eis'( dis gis gis,) |
+  eis'(\startTextSpan dis gis fis,) eis'( dis gis fis,) eis'( dis gis fis,) eis'( dis gis fis,) |
   <fis gis bis dis>1~(\stopTextSpan\ppp\arpeggio |
   <eis gis cis>1)\arpeggio |
 }
@@ -319,7 +319,7 @@ partAleft = \relative c {
     a(\pd cis fis a fis cis)\pu gis(\pd cis eis b' eis, cis)\pu |
     a(\pd cis fis a fis cis)\pu \clef bass bis,(\pd fis' gis dis' gis, fis)\pu |
     cis(\pd gis' cis e cis gis)\pu dis(\pd gis bis fis' bis, gis)\pu |
-    cis,(\pd gis' cis e cis gis)\pu fis(\pd cis' dis a' dis, cis)\pu |
+    e(\pd gis cis e cis gis)\pu fis(\pd cis' dis a' dis, cis)\pu |
   }
   %bar 35&113
   <gis cis e gis>8 r8 r4 <fisis cis' e a>4\pd r4\pu |
