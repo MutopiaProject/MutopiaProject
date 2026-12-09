@@ -54,3 +54,14 @@ the page or bar number.
 
 Pull request titles use the same format.  A squash merge uses the pull
 request title as the commit subject.
+
+## Large language models
+
+Contributions made with the assistance of a large language model (LLM)
+are accepted, and disclosure is not required.  A contributor who chooses
+to disclose LLM assistance adds the following trailer to the commit
+message:
+
+    Assisted-by: LLM
+
+The trailer does not name a specific model or tool.
