@@ -1,5 +1,5 @@
 % Mozart - Piano Concerto No. 23 in A major
-% typeset by William Chargin
+% typeset by Willow Chargin
 % French horn in A
 % Main file, to be compiled directly.
 

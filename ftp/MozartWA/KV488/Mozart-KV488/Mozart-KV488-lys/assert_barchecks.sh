@@ -3,7 +3,7 @@
 # immediately preceded by a numeric barcheck, because this makes
 # cross-referencing easier. This script verifies the invariant.
 #
-# Originally written by William Chargin <wchargin@gmail.com>. Released
+# Originally written by Willow Chargin <wchargin@gmail.com>. Released
 # under the MIT License.
 set -eu
 

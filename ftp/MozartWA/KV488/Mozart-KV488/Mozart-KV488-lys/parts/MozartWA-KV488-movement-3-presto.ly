@@ -1,5 +1,5 @@
 % Mozart - Piano Concerto No. 23 in A major
-% typeset by William Chargin
+% typeset by Willow Chargin
 % Conductor's score for III. Presto
 % Main file, to be compiled directly.
 

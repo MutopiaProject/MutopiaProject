@@ -1,5 +1,5 @@
 % Mozart - Piano Concerto No. 23 in A major
-% typeset by William Chargin
+% typeset by Willow Chargin
 % Headers for Mutopia publishing
 \version "2.18.2"
 
@@ -8,7 +8,7 @@
   style = "Classical"
   source = "Wolfgang Amadeus Mozart's Werke; Breitkopf and Härtel, 1879"
 
-  maintainer = "William Chargin"
+  maintainer = "Willow Chargin"
   maintainerEmail = "wchargin@gmail.com"
   license = "Public Domain"
 

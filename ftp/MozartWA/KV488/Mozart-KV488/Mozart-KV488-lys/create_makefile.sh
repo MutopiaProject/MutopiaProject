@@ -6,7 +6,7 @@
 #   ./create_makefile.sh
 #   make
 #
-# Originally written by William Chargin <wchargin@gmail.com>. Released
+# Originally written by Willow Chargin <wchargin@gmail.com>. Released
 # under the MIT License.
 
 # Globally disable the following warning (requires shellcheck>=0.4.6),
