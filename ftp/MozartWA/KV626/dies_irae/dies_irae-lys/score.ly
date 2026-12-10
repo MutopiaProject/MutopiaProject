@@ -23,7 +23,7 @@
   date = "1791"
   source = "Breitkopf & Haertel, 1877"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Martin Norbäck"
   % updated by Francisco Vila <paconet.org@gmail.com>, 2014
   maintainerEmail = "d95mback@dtek.chalmers.se"

@@ -4,7 +4,7 @@
 	mutopiatitle = "Ermuntre Dich (hymntune)"
 	mutopiacomposer = "SchopJ"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1641"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

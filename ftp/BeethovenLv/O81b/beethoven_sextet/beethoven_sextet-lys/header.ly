@@ -11,7 +11,7 @@
   mutopiaopus = "Op. 81b"
   source = "Ludwig van Beethovens Werke, Serie 5. Kammermusik für fünf und mehrere Instrumente, No.33  Leipzig: Breitkopf & Härtel, 1862-1890. Plate B.33"
   style = "Classical"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Kit Wolf"
   maintainerEmail = "flowtik situated in the domain of yahoo.com"
   lastupdated = "2009-10"

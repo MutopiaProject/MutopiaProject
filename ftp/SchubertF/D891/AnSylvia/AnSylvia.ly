@@ -18,7 +18,7 @@ mutopiainstrument = "Voice and Piano"
 mutopiaopus = "D. 891"
 style = "Classical"
 source = "Unknown"
-copyright = "Public Domain"
+license = "CC-PDDC"
 maintainer = "Peter Chubb"
 
  footer = "Mutopia-2008/10/19-28"

@@ -14,7 +14,7 @@
   date= "1874"
   source = "The University Society, 1918"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Coyau"
   moreInfo = "scan: http://imslp.org/wiki/Special:ReverseLookup/581"
   %tagline = ##f

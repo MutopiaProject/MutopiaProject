@@ -15,7 +15,7 @@
   maintainer = "Andreas Scherer"
   maintainerEmail = "andreas_mutopia@freenet.de"
   lastupdated = "2017-11-05"
-  license = "Public Domain"
+  license = "CC-PDDC"
 
   moreinfo = "A transposition for viola is available in the source collection."
 

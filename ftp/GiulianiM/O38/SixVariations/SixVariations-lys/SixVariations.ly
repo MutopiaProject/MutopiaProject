@@ -10,7 +10,7 @@
   date = "c.1812"
   source = "Imprint: a Vienne chez Artaria et Comp. No. 2264"
   % Boije 234
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx@gmail.com"
 

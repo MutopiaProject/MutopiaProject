@@ -25,7 +25,7 @@
         style = "Baroque"
 		comment = "Corrections on measure 10, 13, 15 " 
         source = "Bach-Gesellschaft Edition 1879 Band 27"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "Hajo Dezelski"
 		maintainerWeb = "http://www.roxele.de/"
         maintainerEmail = "dl1sdz (at) gmail.com"

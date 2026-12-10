@@ -4,7 +4,7 @@
 	mutopiatitle = "Carol (hymntune)"
 	mutopiacomposer = "WillisRS"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1850"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

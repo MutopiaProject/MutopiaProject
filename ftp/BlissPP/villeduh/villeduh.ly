@@ -4,7 +4,7 @@
 	mutopiatitle = "Ville de Havre (hymntune)"
 	mutopiacomposer = "BlissPP"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1876"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

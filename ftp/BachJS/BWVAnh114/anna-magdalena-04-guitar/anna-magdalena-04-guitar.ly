@@ -14,7 +14,7 @@
    mutopiainstrument = "Guitar"
 
    style = "Baroque"
-   copyright = "Public Domain"
+   license = "CC-PDDC"
    maintainer = "Emre Akbas"
    maintainerEmail = "emreakbas@yahoo.com"
    source = "Mutopia"

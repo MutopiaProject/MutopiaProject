@@ -14,7 +14,7 @@
 	source = "Breitkopf & Härtel, 1866, Plate XIV, p.20-21"
 
 	style= "Baroque"
-	copyright = "Creative Commons Share-Alike 4.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Sven Reichard"
 }
 #(set-global-staff-size 17)

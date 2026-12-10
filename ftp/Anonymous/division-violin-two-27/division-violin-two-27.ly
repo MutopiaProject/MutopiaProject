@@ -8,7 +8,7 @@
     mutopiainstrument = "Violin"
     source = "Facsimile from 1705 edition (4e) of Playford's Division Violin (second part), Royal College of Music, London"
     style = "Baroque"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Allen Garvin"
     maintainerEmail = "agarvin@tribalddb.com"
     lastupdated = "2009-12-08"

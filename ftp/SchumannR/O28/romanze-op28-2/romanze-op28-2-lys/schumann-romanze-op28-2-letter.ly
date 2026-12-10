@@ -12,7 +12,7 @@
   mutopiainstrument = "Piano"
   mutopiaopus = "Op. 28, No. 2"
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Ed. Peters"
 
  footer = "Mutopia-2014/11/20-314"

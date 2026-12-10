@@ -8,7 +8,7 @@
   piece             = "25 Etudes faciles"
   opus              = "Opus 100."
   meter             = "Moderato"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "Tendre Fleur"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

@@ -11,7 +11,7 @@
   date = "1694"
   source = "Manuscript 1838-1842"
   style = "Baroque"
-  license = "Creative Commons Attribution 4.0"
+  license = "CC-BY-4.0"
   maintainer = "Urs Metzger"
 
  footer = "Mutopia-2018/02/08-2212"

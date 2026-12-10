@@ -13,7 +13,7 @@
      mutopiainstrument = "Piano Duet"
      source = "Unknown"
      style = "Classical"
-     copyright = "Creative Commons Attribution-ShareAlike 3.0"
+     license = "CC-BY-SA-3.0"
      maintainer = "Alberto Simões"
      maintainerEmail = "ambs@cpan.org"
      maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"

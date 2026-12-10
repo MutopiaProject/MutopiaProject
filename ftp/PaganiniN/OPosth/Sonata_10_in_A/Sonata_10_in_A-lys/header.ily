@@ -5,7 +5,7 @@
   composer = "Nicolò Paganini"
   opus = "Op. Posth."
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "B. Schott's Söhne, n. d. (ca. 1850). Plate 17530 (IMSLP #92136)"
   maintainer = "Felix Janda"
   maintainerEmail = "felix.janda (at) posteo.de"

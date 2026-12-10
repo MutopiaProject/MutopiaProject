@@ -7,7 +7,7 @@
 	title = "To God be the Glory"
 	metre = "11 11 11 11 and refrain"
 	meter = "11 11 11 11 and refrain"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	style = "Hymn"
 	mutopiacomposer = "DoaneWH"
 	mutopiapoet = "F. Crosby (1820-1915)"

@@ -9,7 +9,7 @@
  mutopiainstrument = "Organ"
  source = "8657, C. F. Peters, Leipzig"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
  lastupdated = "2007-05-18"

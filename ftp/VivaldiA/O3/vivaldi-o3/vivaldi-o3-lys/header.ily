@@ -6,7 +6,7 @@
 	opus = "RV 549, 578, 310, 550, 519, 356"
 	style = "Baroque"
 	date = "1711"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	source = "Estienne Roger & Michel Charles Le Cene, n.d. (1725-1743) (IMSLP #52254)"
 	maintainer = "Felix Janda"
 	maintainerEmail = "felix.janda (at) posteo.de"

@@ -4,14 +4,13 @@
 \header {
   title             = "Siciliano"
   composer          = "August Eberhardt Müller (1767-1817)"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "Siciliano"
   mutopiacomposer   = "MuellerAE"
   mutopiainstrument = "Piano"
   date              = "18th Century"
   source            = "Unknown, late 19th Century"
   style             = "Classical"
-  copyright         = "Public Domain"
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 

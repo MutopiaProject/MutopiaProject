@@ -15,7 +15,7 @@
 	date = "1899"
 	source = "Jos. Stern & Co."
 	style = "Jazz"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
 	lastupdated = "2015-01-11"  %update to v2.18.2 (Javier Ruiz-Alma)

@@ -14,7 +14,7 @@
   date="1895"
   source="Carl Warmuths Musikforlag"
   style="Folk"
-  copyright="Creative Commons Attribution-ShareAlike 3.0"
+  license="CC-BY-SA-3.0"
   maintainer="Helge Hafting"
   maintainerEmail="helge dot hafting at ntebb dot no"
   moreInfo="Scanned public domain original from International Music Score Library Project IMSLP63468-PMLP129433-Halvorsen-Nordic-Songs-and-Dances-complete-vln-pno.pdfTitle of the original songbook: 'Norske Viser og Dandse (Norwegishe Volksweisen und Tänze)'."

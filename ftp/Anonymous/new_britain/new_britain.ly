@@ -4,7 +4,7 @@
 	mutopiatitle = "New Britain (hymntune)"
 	mutopiacomposer = "Anonymous"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1831"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

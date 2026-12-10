@@ -24,7 +24,7 @@
         mutopiainstrument = "Violine"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition 1879 Band 27.1"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
 		comment = "Thanks to Pietro who found a wrong note"
         maintainer = "Hajo Dezelski"
 		maintainerWeb = "http://www.roxele.de"

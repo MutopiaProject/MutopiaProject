@@ -13,7 +13,7 @@
   date = "1729"
   source = "Edition Peters"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "dwb"
   maintainerEmail = "dwbrand@worldonline.nl"
 

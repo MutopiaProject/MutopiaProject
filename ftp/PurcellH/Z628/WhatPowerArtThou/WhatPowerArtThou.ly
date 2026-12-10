@@ -38,7 +38,7 @@
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "John Dryden"
   mutopiatitle = "What power art thou (King Arthur)"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Dryden's Opera of / King Arthur / The Music Composed by / Henry Purcell / With a Piano Forte Accomp. / Compressed from the Score / By / G. Alex. Macfarren, / Professor of Harmony / at the Royal Academy of Music / London, Printed & Sold by Chappell. / Music Seller to Her Majesty / 50, New Bond Street. (IMSLP82155-PMLP69503)"
   style = "Baroque"
   footer = "Mutopia-2019/07/12-2243"

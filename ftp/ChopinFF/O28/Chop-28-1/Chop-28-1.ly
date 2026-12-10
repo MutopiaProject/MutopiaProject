@@ -14,7 +14,7 @@
   mutopiacomposer = "ChopinFF"
   mutopiaopus = "Op. 28"
   mutopiainstrument = "Piano"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   date = "ca. 1837"
   mutopiadate = "c. 1837"
   source = "Edition Peters"

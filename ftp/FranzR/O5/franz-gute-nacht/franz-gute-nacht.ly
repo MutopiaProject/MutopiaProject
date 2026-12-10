@@ -12,7 +12,7 @@
 	composer = "Robert Franz (1815–1862)"
 	opus = "Op. 5, No. 7."
 	poet = "Joseph von Eichendorff (1788–1857)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	
 	%mutopia-specific headers:
 	mutopiatitle = "Gute Nacht!"
@@ -23,7 +23,6 @@
 	date = "19th century"
 	source = "The University Society, 1904"
 	style = "Romantic"
-	copyright = "Public Domain"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
 	lastupdated = "2006-12-06"

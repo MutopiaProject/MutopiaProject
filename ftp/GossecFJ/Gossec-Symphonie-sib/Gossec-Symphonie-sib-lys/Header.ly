@@ -7,7 +7,7 @@
     mutopiainstrument = "Orchestra: Oboe, Horn, Violin, Alto, Bass"
     source = "Sieber - Paris (XVIIIth century)"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "M. Leménager"
 	maintainerEmail = "philhar1825 (at) orange.fr"
 

@@ -7,7 +7,7 @@
     meter = \metre
     poet = "R. Keen (c. 1787)"
 
-    copyright = "Creative Commons Attribution-ShareAlike 2.0"
+    license = "CC-BY-SA-2.0"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     mutopiacomposer = "Traditional"

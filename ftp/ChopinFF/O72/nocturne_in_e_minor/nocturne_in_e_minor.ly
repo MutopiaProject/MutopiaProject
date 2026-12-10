@@ -377,7 +377,7 @@ leftNotes = \relative c' {
 	date = "1827"
 	source = "Schirmer, 1915"
 	style = "Romantic"
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 	
 	maintainer = "Benjamin D. Esham"
 	maintainerEmail = "bdesham@gmail.com"

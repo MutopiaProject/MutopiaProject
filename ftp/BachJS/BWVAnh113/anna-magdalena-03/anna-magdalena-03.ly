@@ -2,7 +2,7 @@
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
   maintainerEmail = "AGarvin@tribalddb.com"
-  copyright = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"anna-magdalena-03.ly"
   title = 	"Menuet"
   opus = 	"BWV Anh. 113"

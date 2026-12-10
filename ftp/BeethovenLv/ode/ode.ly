@@ -14,7 +14,7 @@
 
     style = "Hymn"
     source = "Various"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     lastupdated = "2009-08-05"

@@ -11,7 +11,7 @@
   date = "1742"
   source = "Baerenreiter"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Tim Knigge"
   maintainerEmail = "tim@asset-control.com"
 

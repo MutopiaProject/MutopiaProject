@@ -17,7 +17,7 @@
   date = "1869?"
   source = "Augener & Co., London 1885"
   style = "March"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "J. Hahn"
   maintainerEmail = "jenn_mutopia@peace.tbcnet.com"
   lastupdated = "2006-10-11"

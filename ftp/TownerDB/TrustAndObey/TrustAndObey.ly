@@ -15,7 +15,7 @@
     date = "C19"
     source = "Methodist Hymnbook 1933, No. 516"
     style = "Hymn"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     lastupdated = "2005-01-11"

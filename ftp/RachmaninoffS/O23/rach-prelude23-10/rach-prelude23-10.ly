@@ -23,7 +23,7 @@
 
     maintainer = "Joshua Nichols"
     maintainerEmail = "josh.d.nichols (at) gmail.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Prelude Op. 23, No. 10"
     mutopiaopus = "Op. 23"

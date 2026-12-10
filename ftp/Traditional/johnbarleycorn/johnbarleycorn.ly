@@ -12,7 +12,7 @@
   date = "1909"
   source = "Folk-Songs from Hampshire"
   style = "Folk"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Nigel Holmes"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
 

@@ -11,7 +11,7 @@
   date              = "18th Century"
   source            = "Edition Schott 1930"
   style             = "Baroque"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@hotmail.com"
   

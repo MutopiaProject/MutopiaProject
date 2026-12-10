@@ -12,7 +12,7 @@
   mutopiainstrument = "Concert Band: Flutes, Oboe, Bassoon, Clarinets, Bass Clarinet, Alto Sax, Tenor Sax, Baritone Sax, Trumpets, Cornets, Horns, Trombones, Euphonium, Basses, Drums, Bells, Timpani"
   source = "Carl Fischer, 1895"
   style = "March"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Garrett Fitzgerald"
 
  footer = "Mutopia-2016/12/31-2157"

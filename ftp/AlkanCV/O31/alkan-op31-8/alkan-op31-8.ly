@@ -9,7 +9,7 @@
 	mutopiainstrument = "piano"
 	source = "A.M. Schlesinger, 1847"
 	style = "Romantic"
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Anonymous"
 	opus = "Op. 31, No. 8"
 	footer = "Mutopia-2018/09/24-2232"

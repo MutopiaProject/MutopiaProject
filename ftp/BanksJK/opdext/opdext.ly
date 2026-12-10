@@ -5,7 +5,7 @@
  date = "2006"
  source = "Original Composition"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "James Banks"
  maintainerEmail = "foreclosers (at) gmail.com"
  lastupdated = "2006-08"

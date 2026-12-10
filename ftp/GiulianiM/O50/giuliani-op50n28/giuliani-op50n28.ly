@@ -10,7 +10,7 @@
   mutopiainstrument = "Guitar"
   source            = "Statens musikbibliotek - The Music Library of Sweden"
   style             = "Classical"
-  copyright         = "Creative Commons Attribution 3.0"
+  license           = "CC-BY-3.0"
   maintainer        = "Stephen Rhen"
   maintainerEmail   = "srhen@verizon.net"
  footer = "Mutopia-2008/03/05-1356"

@@ -14,7 +14,7 @@
 	mutopiaarranger = "J. Dowland (1563-1626)"
 	mutopiainstrument = "Voice (SATB)"
 
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	lastupdated = "2015-01-11"  %update to 2.18.2 (Javier Ruiz-Alma)

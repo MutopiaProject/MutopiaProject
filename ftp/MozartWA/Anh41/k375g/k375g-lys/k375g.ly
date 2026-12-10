@@ -12,7 +12,7 @@
     date = "1777?"
     source = "Autograph"
     style = "Classical"
-    license = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Maurizio Tomasi"
     maintainerEmail = "zio_tom78@hotmail.com"
     maintainerWeb = "http://www.geocities.com/zio_tom78/"

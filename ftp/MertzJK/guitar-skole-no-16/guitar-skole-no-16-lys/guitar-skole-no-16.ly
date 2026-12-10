@@ -11,7 +11,7 @@
   piece = ""
   opus = ""
   breakbefore = ##f
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   source = "Guitar-Skole af A. Eggers, The Royal Library (Det Kongelige Bibliotek), Copenhagen, Denmark" 
   style = "Classical"
   maintainer = "Louie van Bommel"

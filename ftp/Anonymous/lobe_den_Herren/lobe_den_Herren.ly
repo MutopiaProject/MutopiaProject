@@ -4,7 +4,7 @@
 	mutopiatitle = "Lobe den Herren (hymntune)"
 	mutopiacomposer = "Anonymous"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1665"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

@@ -10,7 +10,7 @@
   date = "late 18th Century"
   source = "Breitkopf & Hartel (1862-1865)"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   lastupdated = "2006-06-11"
   version = "2.6.0"

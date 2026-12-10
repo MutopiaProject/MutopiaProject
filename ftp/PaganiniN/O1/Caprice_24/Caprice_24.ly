@@ -11,7 +11,7 @@
 	mutopiatitle = "24 Caprices for Solo Violin: 24"
     mutopiaopus = "O 1"
     style = "Romantic"
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 %	source = "IMSLP (http://imslp.org/wiki/Special:ImagefromIndex/29587)"
     source = "Milan: Gio. Ricordi"
     date = "1836"

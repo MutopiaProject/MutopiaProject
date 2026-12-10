@@ -2,7 +2,7 @@
    title             = "Spanish Romance"
    composer          = "Anonymous"
    source            = "Manuscript"
-   copyright         = "Creative Commons Attribution-ShareAlike 2.5"
+   license           = "CC-BY-SA-2.5"
    mutopiatitle      = "Spanish Romance"
    mutopiacomposer   = "Anonymous"
    mutopiainstrument = "Guitar"

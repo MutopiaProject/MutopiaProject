@@ -16,7 +16,7 @@
   mutopiainstrument = "Violin"
   source = "ed. J. Salmon, 1914"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Benjamin Crowell"
   maintainerWeb = "http://www.lightandmatter.com/music/strings/"
   moreInfo = "This score was prepared by Benjamin Crowell in 2005 from J. Salmon's 1914 arrangement for violin and piano."

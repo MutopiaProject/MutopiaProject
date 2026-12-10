@@ -6,7 +6,7 @@
   subtitle = "für vier Posaune"
   opus = "WoO 30"
   composer = "Ludwig van Beethoven (1770-1827)"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   instrument = \instrument
 
   mutopiatitle = "Drei Equali"
@@ -19,7 +19,6 @@
   style = "Classical"
   maintainer = "Steve Taylor"
   maintainerEmail = "steve.taylor.nz@gmail.com"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
   lastupdated = "2011-06-26"
 
  footer = "Mutopia-2011/09/17-1782"

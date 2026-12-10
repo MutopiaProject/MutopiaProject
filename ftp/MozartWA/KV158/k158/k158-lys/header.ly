@@ -4,7 +4,7 @@
     piece = ""
     instrument = "String Quartet"
     composer = "W. A. Mozart"
-    copyright = "Creative Commons Attribution-ShareAlike 3.0"
+    license = "CC-BY-SA-3.0"
     source = "Breitkopf & Hartel"
     opus = "K. 158 (1773)"
 
@@ -15,7 +15,6 @@
     date = "1773" 
     source = "Breitkopf & Hartel" 
     style = "Classical" 
-    copyright = "Creative Commons Attribution-ShareAlike 3.0"
     maintainer = "Geoffrey Lehr" 
     maintainerEmail = "jademystery@hotmail.com" 
     maintainerWeb = "http://www.emeraldimp.com/home/" 

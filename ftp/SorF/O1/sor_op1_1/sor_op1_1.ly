@@ -23,7 +23,7 @@ Mark Van den Borre <mark@markvdb.be>
   moreInfo = "<p>The maintainer has created MP3 and OGG Vorbis audio files from the MIDI output (which is available above). These are computer generated but will probably sound better than playing the MIDI file on your own system, depending on your setup. Download them:</p><ul><li><a href=\"../ftp/SorF/O1/sor_op1_1/sor_op1_1.mp3\">sor_op1_1.mp3</a></li><li><a href=\"../ftp/SorF/O1/sor_op1_1/sor_op1_1.ogg\">sor_op1_1.ogg</a></li></ul>"
   date = "1820s"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"

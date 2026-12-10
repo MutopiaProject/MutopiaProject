@@ -13,8 +13,7 @@
  style = "Jazz"
  maintainer = "Benjamin Bloomfield"
  maintainerEmail = "bhb123@gmail.com"
- license = "Public Domain"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  lastupdated = "2008-09-12"
 
  footer = "Mutopia-2008/09/19-1540"

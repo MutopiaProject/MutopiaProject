@@ -27,7 +27,7 @@ restHB = { \override Staff.Rest.staff-position = #-14 }
   subsubtitle = "(1890)"
   composer     = "Érik Satie (1866-1925)"
   style        = "Avant-garde"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Frédéric Duperray"
   lastupdated  = "2023-03-07"
   date         = "1890"

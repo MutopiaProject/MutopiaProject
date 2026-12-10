@@ -15,7 +15,7 @@
 	source = "Breitkopf & Härtel, 1866"
 
 	style= "Baroque"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Itay Perl"
 	maintainerEmail = "itay.perl[at ]gmail.com"
 

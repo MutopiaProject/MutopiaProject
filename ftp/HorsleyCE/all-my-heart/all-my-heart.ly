@@ -22,7 +22,7 @@
 	mutopiainstrument = "Voice (SATB) and Organ or Piano"
 	date = "1862"
 	source = "Melbourne: C. E. Horsley, c. 1862"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	style = "Hymn"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"

@@ -8,7 +8,7 @@
    date = "1739"
    source = "Edition Peters 8660"
    style = "Baroque"
-   license = "Creative Commons Attribution-ShareAlike 4.0"
+   license = "CC-BY-SA-4.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
 

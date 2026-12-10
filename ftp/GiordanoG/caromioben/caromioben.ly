@@ -13,7 +13,7 @@
   date="1780s"
   source="Boosey and Hawkes 1903, as corrected from other editions"
   style="Classical"
-  copyright="Public Domain"
+  license="CC-PDDC"
   maintainer = "Peter Chubb"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2009-08-05"

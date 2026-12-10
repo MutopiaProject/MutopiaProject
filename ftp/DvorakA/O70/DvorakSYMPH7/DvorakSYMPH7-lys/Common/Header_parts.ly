@@ -67,7 +67,7 @@
   date = "1885"
   source = "Všeschna práva vyhrnazena - Plate H 1535"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "J.F. Lucarelli"
   maintainerEmail = "j-f.lucarelli@espace-midi.com"
   maintainerWeb = "http://www.espace-midi.com/lilypond/en"

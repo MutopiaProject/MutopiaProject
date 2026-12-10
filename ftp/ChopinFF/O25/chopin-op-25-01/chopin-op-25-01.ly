@@ -14,7 +14,7 @@
  date = "1828-1831"
  source = "Peters, Herrmann Scholtz, 1900b"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Roland Goretzki"
  maintainerEmail = "roland@roland-goretzki.de"
 

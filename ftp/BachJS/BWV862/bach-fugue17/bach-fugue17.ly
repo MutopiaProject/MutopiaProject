@@ -15,7 +15,7 @@ myStaffSize = #17.8
   mutopiaopus = "BWV 862"
   source = "Bach-Gesellschaft edition, 1866"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Andrew Hawryluk"
   maintainerWeb = "http://www.musicbyandrew.ca/"
 

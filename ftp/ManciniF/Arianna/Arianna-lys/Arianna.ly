@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voice (Soprano) and Basso Continuo"
 	source = "Conservatorio S. Pietro a Majella, DM90132501375"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoerns@tp3.rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

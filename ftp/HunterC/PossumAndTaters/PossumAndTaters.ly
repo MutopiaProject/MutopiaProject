@@ -30,7 +30,7 @@
   mutopiacomposer = "HunterC"
   mutopiainstrument = "Piano"
   style = "Jazz"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Henry A. French, April 20, 1900"
   sourceurl = "http://library.duke.edu/digitalcollections/hasm_b0924/"
 

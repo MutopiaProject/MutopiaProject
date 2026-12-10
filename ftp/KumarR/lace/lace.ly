@@ -11,7 +11,7 @@
 	date = "2003"
 	source = "Original composition"
 	style = "Romantic"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Ramana Kumar"
 	maintainerEmail = "ramana.kumar@gmail.com"
 	maintainerWeb = "http://xrchz.net"

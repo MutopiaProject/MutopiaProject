@@ -21,7 +21,7 @@
 
     source = "Mutopia Project"
     style = "Renaissance"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
 
     maintainer = "Ralf Axel Gehlert"
 

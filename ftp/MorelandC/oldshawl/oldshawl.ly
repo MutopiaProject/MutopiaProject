@@ -10,7 +10,7 @@
   source = "G. W. Warren & Co., Evansville, Ind."
   date = "1885"
   style = "Song"
-  license = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "Stan Sanderson"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"

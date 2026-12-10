@@ -4,7 +4,7 @@
 	mutopiatitle = "Olivet (Mason) (hymntune)"
 	mutopiacomposer = "MasonL"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1830"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

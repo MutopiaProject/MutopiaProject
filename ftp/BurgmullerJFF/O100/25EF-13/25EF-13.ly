@@ -8,7 +8,7 @@
   opus              = "Opus 100."
   piece             = "25 Etudes faciles"
   meter             = "Allegro moderato"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "Consolation"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

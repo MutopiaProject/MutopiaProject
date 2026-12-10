@@ -8,7 +8,7 @@
   opus              = "Opus 100."
   piece             = "25 Etudes faciles"
   meter             = "Moderato"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "La Gracieuse"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

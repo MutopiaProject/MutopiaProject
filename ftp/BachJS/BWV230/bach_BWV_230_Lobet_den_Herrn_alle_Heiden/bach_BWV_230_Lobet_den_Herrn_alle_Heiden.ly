@@ -5,7 +5,7 @@
   mutopiainstrument = "Voice (SATB) and Continuo"
   mutopiastyle = "Baroque"
   mutopiaopus = "BWV 230"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Dieter Leber"
   maintainerEmail = "dieter.leber@gmx.de"
   lastupdated = "2009-03-08"

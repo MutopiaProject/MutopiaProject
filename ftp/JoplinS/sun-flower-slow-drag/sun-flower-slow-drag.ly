@@ -18,7 +18,7 @@
 
   date = "c. 1901"
   style = "Jazz"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
 
   maintainer = "Daniel Škarda"
   maintainerEmail = "0rfelyus@ucw.cz"

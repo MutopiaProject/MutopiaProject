@@ -5,7 +5,7 @@
     mutopiainstrument = "Orchestra: Flute, Bassoon, Horn, Violin, Alto, Cello, DoubleBass"
     source = "Breitkopf - Leipzig (1877-1910  Plate B.517)"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "M. Leménager"
 		maintainerEmail = "philhar1825 <at> orange.fr
 		moreInfo = "Orchestral parts only."

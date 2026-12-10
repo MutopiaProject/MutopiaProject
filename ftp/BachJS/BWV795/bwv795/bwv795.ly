@@ -11,7 +11,7 @@
   mutopiainstrument = "Harpsichord, Piano"
   style = "Baroque"
   source = "Unknown"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Olivier Vermersch"
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
 

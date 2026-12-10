@@ -43,7 +43,7 @@
 
     maintainer = "Eric Contributor"
     maintainerEmail = "eric (at) domain.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Title of Piece"
     mutopiaopus = "Op.0"

@@ -1,6 +1,6 @@
 \header {
   enteredby = 	"Allen Garvin"
-  copyright = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"division-violin-23.ly"
   title = 	"23. Johnny Cock thy Beaver"
   subtitle = "A Scotch Tune to a Ground"

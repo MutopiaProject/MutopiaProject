@@ -8,7 +8,7 @@
  	mutopiainstrument = "Piano, Flute and Horn"
  	source = "New arrangement"
  	style = "Classical"
- 	copyright = "Public Domain"
+ 	license = "CC-PDDC"
  	maintainer = "Laurence Sardain"
  	lastupdated = "2006-12-21"
 	title = "La Bayadère"

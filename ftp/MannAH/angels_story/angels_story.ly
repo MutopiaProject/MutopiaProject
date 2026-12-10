@@ -4,7 +4,7 @@
 	mutopiatitle = "Angel's Story (hymntune)"
 	mutopiacomposer = "MannAH"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1881"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

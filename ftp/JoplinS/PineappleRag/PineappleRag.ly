@@ -11,7 +11,7 @@
   mutopiainstrument = "Piano"
   date = "1908"
   style = "Jazz"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   source = "Seminary Music Co., 1908."
   moreInfo = "scan: http://imslp.org/wiki/Special:ReverseLookup/5473"
 

@@ -35,7 +35,7 @@
 
     maintainer = "Knute Snortum"
     maintainerEmail = "knute (at) snortum (dot) net"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Prélude 2: Voiles"
     mutopiaopus = "CD 125; L.117"

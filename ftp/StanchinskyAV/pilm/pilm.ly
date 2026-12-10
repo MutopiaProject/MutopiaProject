@@ -17,7 +17,7 @@
 	source = "IMSLP #14789"
 	mutopiainstrument = "Piano"
 	style = "Classical"
-	license = "Creative Commons Attribution 4.0"
+	license = "CC-BY-4.0"
 	maintainer = "Robert Clausecker"
 	maintainterEmail = "fuz@fuz.su"
 	maintainerWeb = "http://fuz.su/~fuz"

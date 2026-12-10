@@ -17,7 +17,7 @@
   date = "1837-07-06"
   source = "Manuscript (from IMSLP) BSB Mus.Mss. 5843"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   poet = \markup{\left-column {"Psalm 42:1-5 (1-6)" }}
   mutopiaPoet = "Psalm 42"
   maintainer = "calixte"

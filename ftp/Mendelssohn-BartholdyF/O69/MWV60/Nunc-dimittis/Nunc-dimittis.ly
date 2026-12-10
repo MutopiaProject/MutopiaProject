@@ -17,7 +17,7 @@
   date = "1830"
   source = "C.F. Peters No. 1770b, n.d. Plate 6065. "
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
   maintainerWeb "www.jonathan-scholbach.de"

@@ -10,7 +10,7 @@
     date = "1836 (Napoli)"
     source = "Reproduction of Autograph"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Maurizio Tomasi"
     maintainerEmail = "zio_tom78@hotmail.com"
 

@@ -5,7 +5,7 @@
     mutopiacomposer = "BuxtehudeD"
     mutopiainstrument = "Organ"
     mutopiastyle = "Baroque"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Dieter Leber"
     maintainerEmail = "dieter.leber@gmx.de"
     lastupdated = "2009-06-16"

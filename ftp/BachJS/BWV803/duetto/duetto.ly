@@ -13,7 +13,7 @@
 	date = "?"
 	source = "Edition Peters"
 	style = "Baroque"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Vit Reichel"
 	maintainerEmail = "vit.reichel@volny.cz"
 	maintainerWeb = "http://www.volny.cz/respiro"

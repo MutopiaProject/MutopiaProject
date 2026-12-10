@@ -9,7 +9,7 @@
 	mutopiainstrument = "Ensemble: Flutes, Oboes, Horns, Strings, Basso Continuo"
 	source = "Gieddes Samling X,1 U150 mu 6208.0485"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoerns@tp3.rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

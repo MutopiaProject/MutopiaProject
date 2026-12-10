@@ -12,7 +12,7 @@
   mutopiacomposer = "GiulianiM"
   mutopiainstrument = "Guitar"
   mutopiatitle = "16 Studies for the Guitar: No. 11"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 

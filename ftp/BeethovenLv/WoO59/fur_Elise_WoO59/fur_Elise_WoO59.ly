@@ -11,7 +11,7 @@
   date = "1810"
   source = "Breitkopf & Härtel, 1888"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   moreInfo = "keywords: fur elise, bagatelle no.25"
 

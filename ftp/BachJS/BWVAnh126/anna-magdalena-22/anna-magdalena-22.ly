@@ -2,7 +2,7 @@
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
   maintainerEmail = "AGarvin@tribalddb.com"
-  copyright = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"anna-magdalena-22.ly"
   title = 	"Musette"
   opus = 	"BWV Anh. 126"

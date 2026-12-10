@@ -4,7 +4,7 @@
   source = "Original Sheet Music"
   composer = "Yaniewicz"
   enteredby = "mdu"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   
   mutopiatitle = "Les Lanciers"
   mutopiacomposer = "Yaniewicz"
@@ -12,7 +12,6 @@
   date = "c1860"
   source = "Original Sheet Music"
   style = "Popular / Dance"
-  copyright = "Public Domain"
   maintainer = "Martin Usher"
   maintainerEmail = "martinusher@earthlink.net"
   lastupdated = "2006-02-18"

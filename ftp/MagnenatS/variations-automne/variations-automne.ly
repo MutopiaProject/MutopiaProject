@@ -2,7 +2,7 @@
 
 \header {
     composer = "Stéphane Magnenat"
-    copyright = "Creative Commons Attribution-ShareAlike 3.0"
+    license = "CC-BY-SA-3.0"
     title = "Variations d'automne"
     mutopiacomposer = "MagnenatS"
     mutopiainstrument = "Piano"

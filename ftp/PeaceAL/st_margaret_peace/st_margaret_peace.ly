@@ -4,7 +4,7 @@
 	mutopiatitle = "St. Margaret (hymntune)"
 	mutopiacomposer = "PeaceAL"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1884"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

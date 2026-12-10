@@ -8,7 +8,7 @@
   mutopiainstrument = "Recorder, Guitar"
   arranger = "Arreglo por Diego F. Guillen"
   meter = "Slow Waltz"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Diego Guillen"
   maintainerEmail = "adsldieg (at) tpg.com.au"
   style = "Romantic"

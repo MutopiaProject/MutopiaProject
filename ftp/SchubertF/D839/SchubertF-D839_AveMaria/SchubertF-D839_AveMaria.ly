@@ -39,7 +39,7 @@
  date = "1825"
  source = "C.F. Peters (Band I)"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Ph. Raynaud"
  moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
  footer = "Mutopia-2007/10/13-1054"

@@ -19,7 +19,7 @@
     composer =	\markup {\fontsize #2 "François-Joseph GOSSEC (1734-1829)"}
     source = "Sieber - Paris (XVIIIth century)"
     style = "classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "M. Leménager"
 }
 %%% 1er mouvement

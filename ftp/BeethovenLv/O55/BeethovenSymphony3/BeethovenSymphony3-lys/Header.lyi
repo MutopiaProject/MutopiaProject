@@ -6,7 +6,7 @@
   subtitle = "Eroica"
   opus = "Op. 55"
   composer = "Ludwig van Beethoven (1770-1827)"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   instrument = \instrument
 
   mutopiatitle = "Symphony No. 3 in Eb Major (Eroica)"

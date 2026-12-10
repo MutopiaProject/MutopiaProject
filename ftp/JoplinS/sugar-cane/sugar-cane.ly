@@ -21,7 +21,7 @@
 
   date = "C. 1908"
   style = "Jazz"
-  license = "Public Domain"
+  license = "CC-PDDC"
 
   maintainer = "Daniel Škarda"
   maintainerEmail = "0rfelyus@ucw.cz"

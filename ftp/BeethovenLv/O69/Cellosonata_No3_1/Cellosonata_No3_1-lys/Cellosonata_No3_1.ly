@@ -15,7 +15,7 @@
   date = "19th Century"
   source = "Breitkopf and Hartel"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   lastupdated = "2006-02-19"
   version = "2.6.0"

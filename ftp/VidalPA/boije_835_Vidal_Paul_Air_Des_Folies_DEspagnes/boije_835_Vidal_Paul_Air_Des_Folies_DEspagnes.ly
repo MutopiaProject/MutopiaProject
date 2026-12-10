@@ -7,7 +7,7 @@
   mutopiainstrument = "Classical Guitar"
   source = "Boije collection #835"
   style = "Romantic"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Tommi Siivola"
   maintainerEmail = "tommi.siivola@gmail.com"
   moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"

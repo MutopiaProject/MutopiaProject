@@ -14,7 +14,7 @@
  date = "1863"
  source = "Bornemann 1901"
  style = "Classical"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Nicolas Vasseur"
  maintainerEmail = "partitions.libres@free.fr"
  maintainerWeb = "http://partitions.libres.free.fr"

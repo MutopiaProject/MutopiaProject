@@ -29,7 +29,7 @@
   piece = ""
   opus = ""
   breakbefore = ##f
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   mutopiacomposer = "SorF"
   mutopiainstrument = "Guitar"
   source = "Guitar Skole af A.Eggers med 24 Smaastykker af Carulli,Sor,Mertz, Carcassi og Costa samt 10 Sange med Guitaraccompagnement - The Royal Library (Det Kongelige Bibliotek) (Copenhagen Denmark)"

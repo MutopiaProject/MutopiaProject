@@ -131,7 +131,7 @@
   opus = "Op. 23, No 2"
   date = "1903"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   % Both are cross-referenced to minimize errors
   source = "IMSLP - Muzyka and Gutheil editions"
 

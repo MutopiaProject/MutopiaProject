@@ -14,7 +14,7 @@
   mutopiainstrument = "Harpsichord"
   source = "Schott"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Alexandre Benéteau"
   maintainerEmail = "alexandre-beneteau@fr.st"
   maintainerWeb = "http://www.alexandre-beneteau.fr.st/"

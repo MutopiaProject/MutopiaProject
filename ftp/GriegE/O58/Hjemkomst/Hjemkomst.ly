@@ -14,7 +14,7 @@
   %(5 songs of Norway)
   date = "1894"
   style = "Romantic"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainerEmail = "helge.hafting@ntebb.no"
   maintainer = "Helge Hafting"
   

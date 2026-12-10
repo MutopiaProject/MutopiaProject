@@ -10,7 +10,7 @@
    mutopiatitle      = "Duet in G"
    date              = "19th C."
    style             = "Classical"
-   license           = "Creative Commons Attribution-ShareAlike 4.0"
+   license           = "CC-BY-SA-4.0"
    source            = "Manuscript"
    maintainer        = "jeff covey <jeff.covey@pobox.com>"
    lastupdated       = "2006-09-14"

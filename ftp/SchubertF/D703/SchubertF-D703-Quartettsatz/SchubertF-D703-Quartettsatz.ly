@@ -33,7 +33,7 @@
  date = "1820"
  source = "Breitkopf & Härtel, 1894"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Ph. Raynaud"
  moreInfo = ""
  footer = "Mutopia-2007/12/29-1196"

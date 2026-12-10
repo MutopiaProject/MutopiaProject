@@ -13,7 +13,7 @@
 	mutopiainstrument = "Violino I "
 	source = "Breitkopf & Härtel (from complete works edition 1877-1883)"
 	style = "Classical"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "César Penagos"
 	maintainerEmail = "penagos.cesar@gmail.com"
 

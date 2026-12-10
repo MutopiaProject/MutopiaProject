@@ -30,7 +30,7 @@
 	mutopiainstrument = "Voice (SATB)"
 	date = "2006"
 	source = "Original Composition"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	style = "Hymn"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"

@@ -29,7 +29,7 @@
   % - Violin Solo source IMSLP# 56551
   maintainer = "Federico Bruni and Javier Ruiz-Alma"
   maintainerEmail = "javier (at) ruiz-alma (dot) com"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Violin Concerto Nº 1 - Violin Solo"
   mutopiaopus = "BWV 1041"

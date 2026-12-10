@@ -12,7 +12,7 @@
        composer = "A. Scriabin (1872-1915)"
        opus = "Opus 16 n°4"
        instrument = "N°4"
-       copyright = "Creative Commons Attribution-ShareAlike 2.5"
+       license = "CC-BY-SA-2.5"
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/
@@ -23,7 +23,6 @@
        date = "composer's dates"
        source = "M.P.Belaïeff, Leipzig. 1897"
        style = "Romantic"
-       copyright = "Creative Commons Attribution-ShareAlike 2.5"
        maintainer = "Philippe Hézaine"
        maintainerEmail = "philippe.hezaine@free.fr"
        lastupdated = "2006-05-01"

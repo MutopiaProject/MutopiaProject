@@ -48,7 +48,7 @@
 
     maintainer = "Knute Snortum"
     maintainerEmail = "knute (at) snortum (dot) net"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Prélude 4: Les sons et les parfums tournent dans l'air du soir"
     mutopiaopus = "CD 125; L.117"

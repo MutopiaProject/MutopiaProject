@@ -10,7 +10,7 @@
   piece = "" 
   instrument = ""
   composer = "Johann Sebastian Bach (1685-1750)"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   source = "Le clavecin bien tempéré, volume 2, Révision et annotations par Vincent d'Indy, Édition nationale de musique classique, Éditions Salabert, Paris, 1920."
   opus = ""
   lastupdated = "2007-04-24"

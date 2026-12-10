@@ -9,7 +9,7 @@
   %IMSLP #03773 
   % fingering by Keith OHara
   style = "Romantic"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Keith OHara"
   title = "Prelude, Op. 11 No. 1"
   composer = "Alexander Scriabin (1872-1915)"

@@ -13,7 +13,7 @@
   mutopiacomposer = "TarregaF"
   mutopiainstrument = "Violin and Organ"
   style = "Classical"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Miroslaw Prywata"
   maintainerEmail = "Miroslaw.Prywata (at) fuw.edu.pl"
   maintainerWeb = "http://www.fuw.edu.pl/~mpry"

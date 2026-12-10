@@ -10,7 +10,7 @@
   mutopiainstrument = "Guitar"
   source = "Transcribed"
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "P. Bozzo"
   maintainerEmail = "bozzo@mclink.it"
   

@@ -4,7 +4,7 @@
 	mutopiatitle = "Marion (hymntune)"
 	mutopiacomposer = "MessiterAH"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1883"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

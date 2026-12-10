@@ -81,7 +81,7 @@
     date = "1903"
     style = "Romantic"
     source = "IMSLP - Muzyka and Gutheil editions"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     maintainer = "Abel Cheung"
     maintainerEmail = "abelcheung at gmail dot com"

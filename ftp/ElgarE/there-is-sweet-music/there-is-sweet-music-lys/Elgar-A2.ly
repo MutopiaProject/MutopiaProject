@@ -14,7 +14,7 @@
  date = "1907"
  source = "Novello and Company, 1908"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Mojca Bozic"
  maintainerEmail = "mojca.bozic@guest.arnes.si"
  lastupdated = "2006-01-30"

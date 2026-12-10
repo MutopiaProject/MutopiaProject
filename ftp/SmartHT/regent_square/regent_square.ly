@@ -4,7 +4,7 @@
 	mutopiatitle = "Regent Square (hymntune)"
 	mutopiacomposer = "SmartHT"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1867"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

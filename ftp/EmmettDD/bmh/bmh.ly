@@ -10,7 +10,7 @@
   date = "1843"
   source = "Atwill, 1843"
   style = "Song"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Rob J Platt"
   maintainerEmail = "rob.j.platt@gmail.com"
   lastupdated = "2005-01-07"

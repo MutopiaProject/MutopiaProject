@@ -12,7 +12,7 @@
 	maintainerEmail="mutopia@chubb.wattle.id.au"
 	style="Renaissance"
 	lastupdated="2009-08-05"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	source = "Unknown"
 
  footer = "Mutopia-2009/08/05-198"

@@ -21,7 +21,7 @@
 	date = "Mid-to-late 1550's"
 	source = "Vienna, Österreichische Nationalbibliothek, Musiksammlung, Mus. Hs. 18.744"
 	style = "Renaissance"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Francis Hemingway"
 	maintainerEmail = "francis@francishemingway.com"
 	lastupdated = "2008-12-08"

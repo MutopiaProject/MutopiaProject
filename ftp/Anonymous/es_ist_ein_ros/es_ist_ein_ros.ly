@@ -4,7 +4,7 @@
 	mutopiatitle = "Es ist ein' Ros (hymntune)"
 	mutopiacomposer = "Anonymous"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = ""
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

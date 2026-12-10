@@ -42,7 +42,7 @@
 
     maintainer = "David McNamara"
     maintainerEmail = "dl.mcnamara@comcast.net"
-    license = "Public Domain"
+    license = "CC-PDDC"
 
     %mutopiatitle = ""  % default to plain title
     %mutopiaopus = "Op.0" % default to plain opus 

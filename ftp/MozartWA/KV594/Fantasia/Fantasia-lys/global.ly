@@ -9,7 +9,7 @@
   date = "1790"
   source = "Edition Peters 7241"
   style = "classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   enteredby="Felix Braun"
   maintainer="Felix.Braun@mail.McGill.ca"
 

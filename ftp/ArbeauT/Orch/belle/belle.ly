@@ -8,7 +8,7 @@
     mutopiacomposer = "ArbeauT"
     mutopiainstrument="Voice (SATB)"
     style = "Renaissance"
-    copyright="Public Domain"
+    license="CC-PDDC"
     source = "http://memory.loc.gov/cgi-bin/ampage?collId=musdi&fileName=219/musdi219.db&recNum=61"
     maintainer="Peter Chubb"
     maintainerEmail="mutopia@chubb.wattle.id.au"

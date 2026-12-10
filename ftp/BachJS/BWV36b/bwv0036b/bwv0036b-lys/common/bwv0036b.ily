@@ -10,7 +10,7 @@
 
   maintainer = "Tim Schellenberg"
   maintainerEmail = "trschell (at) gmail (dot) com"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Die Freude Reget Sich"
   mutopiaopus = "BWV 36b"

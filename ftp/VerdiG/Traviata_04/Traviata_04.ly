@@ -13,7 +13,7 @@
     mutopiainstrument = "Piano"
     source = "Calcografía de la 'Nueva Biblioteca Musical Económica', 1857-1869"
     style = "Romantic"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Alberto Corella"
     maintainerEmail = "ppiano@telefonica.net"
  footer = "Mutopia-2008/01/13-1217"

@@ -19,7 +19,7 @@
     composer =	"François-Joseph GOSSEC "
     source = "Sieber - Paris (XVIIIth century)"
     style = "classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "M. Leménager"
     instrument =	"Cor 2 "
 }

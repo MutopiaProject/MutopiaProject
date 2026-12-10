@@ -14,7 +14,7 @@
    date              = "1916"
    source            = "Manuscript"
    style             = "Jazz"
-   copyright         = "Creative Commons Attribution-ShareAlike 3.0"
+   license           = "CC-BY-SA-3.0"
    maintainer        = "jeff covey"
    maintainerEmail   = "jeff.covey@pobox.com"
    maintainerWeb     = "http://pobox.com/~jeff.covey/"

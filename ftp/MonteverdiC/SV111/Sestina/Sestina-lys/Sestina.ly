@@ -11,7 +11,7 @@
 	date = "1614"
 	source = "II Sesto Libro de Madrigali a cinque voci, con vno Dialogo a Sette, Con il suo Basso continuo per poterli concertare nel Clauacembano, & altri Stromenti. Di Claudio Monteverde Maestro di Cappella della Sereniss. Sig. di Venetia in S. Marco. Nuouamente composti, & dati in luce. Con Privilegio. - In Venetia appresso Ricciardo Amadino, 1614."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

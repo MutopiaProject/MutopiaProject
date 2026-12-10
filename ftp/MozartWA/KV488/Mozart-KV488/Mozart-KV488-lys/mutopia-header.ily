@@ -10,7 +10,7 @@
 
   maintainer = "Willow Chargin"
   maintainerEmail = "wchargin@gmail.com"
-  license = "Public Domain"
+  license = "CC-PDDC"
 
   mutopiatitle = "Piano Concerto № 23"
   mutopiaopus = "KV 488"

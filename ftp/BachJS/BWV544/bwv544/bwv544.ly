@@ -9,7 +9,7 @@
    date = ""
    source = "Edition Peters 8657"
    style = "Baroque"
-   copyright = "Creative Commons Attribution-ShareAlike 3.0"
+   license = "CC-BY-SA-3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
    lastupdated = "2009-01-30"

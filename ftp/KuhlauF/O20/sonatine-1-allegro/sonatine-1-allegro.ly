@@ -7,7 +7,7 @@
   composer          = "Frederik Kuhlau (1786-1832)"
   opus              = "Op.20 no.1-1"
   meter             = "Allegro"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "Sonatine I - Allegro"
   mutopiacomposer   = "KuhlauF"
   mutopiainstrument = "Piano"

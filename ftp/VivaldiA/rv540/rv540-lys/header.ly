@@ -14,7 +14,7 @@
   mutopiadate = "18th Century"
   source = "Ricordi"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Erik Sandberg"
   maintainerEmail = "ersa9195@student.uu.se"
 

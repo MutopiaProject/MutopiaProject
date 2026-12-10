@@ -14,7 +14,7 @@
 	mutopiainstrument = "Piano"
 	source = "Novello, Ewer & Co., ca 1880"
 	style = "Romantic"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Neil Puttock"
 	maintainerEmail = "n.puttock@gmail.com"
  footer = "Mutopia-2007/06/19-989"

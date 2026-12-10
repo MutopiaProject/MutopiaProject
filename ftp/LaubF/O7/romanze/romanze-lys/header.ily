@@ -7,7 +7,7 @@
 	style = "Romantic"
 	meter = "Moderato"
 	date = "1861"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	source = "Praha: Edice Koc ho, No. 2, 1908 (IMSLP #18744)"
 	maintainer = "Felix Janda"
 	maintainerEmail = "felix.janda (at) posteo.de"

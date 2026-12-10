@@ -9,7 +9,7 @@
 	date = "1611"
 	source = "Partitura delli sei libri de' Madrigali a cinque voci, Dell'Illustrissimo, & Eccellentiss. Prencipe di Venosa, D. Carlo Gesualdo. Fatica di Simone Molinaro Maestro di Capella nel Duomo di Genoua. - In Genova, Appresso Giuseppe Pavoni. 1613."
 	style = "Renaissance"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

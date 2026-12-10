@@ -7,7 +7,7 @@
   date = "1820s"
   source = "Tecla facsimile of 1827 Ricordi edition"
   style = "Classical"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"

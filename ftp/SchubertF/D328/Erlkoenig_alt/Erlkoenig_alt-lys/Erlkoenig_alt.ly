@@ -40,7 +40,7 @@
  date = "1815"
  source = "C.F. Peters (Band I)"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Franz Volhard, Ph. Raynaud"
  moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
  footer = "Mutopia-2009/01/11-1621"

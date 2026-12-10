@@ -97,7 +97,7 @@ LRule = \lyricmode {
  date = "1850"
  source = "Schlesinger"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Klaus Rettinghaus"
  lastupdated = "2005-08-17"
 

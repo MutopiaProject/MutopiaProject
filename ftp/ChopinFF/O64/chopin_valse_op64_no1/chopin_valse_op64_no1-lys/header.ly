@@ -19,7 +19,7 @@
     %% piece = "\\textbf{\large Molto Vivace}"
 
                                 % LILYPOND FOOTERS
-    license = "Public Domain"
+    license = "CC-PDDC"
     %footer = "0.04 (12 Aug 2004)" 
     %% tagline = "tagline"
 

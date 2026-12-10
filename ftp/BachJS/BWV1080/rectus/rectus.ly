@@ -14,7 +14,7 @@
  source = "Mutopia"
  mutopiaopus = "BWV 1080"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Laurent Claessens"
  maintainerEmail = "moky.math@gmail.com"
  maintainerWeb = "student.ulb.ac.be/~lclaesse/"

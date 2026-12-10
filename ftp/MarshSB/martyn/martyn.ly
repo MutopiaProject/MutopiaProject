@@ -4,7 +4,7 @@
 	mutopiatitle = "Martyn (hymntune)"
 	mutopiacomposer = "MarshSB"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1834"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

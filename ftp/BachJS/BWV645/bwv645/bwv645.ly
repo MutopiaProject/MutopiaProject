@@ -13,7 +13,7 @@
   mutopiainstrument = "Organ"
   source = "Bach-Gesellschaft, Leipzig"
   style = "Baroque"
-  copyright = "Creative Commons Attribution-ShareAlike 2.5"
+  license = "CC-BY-SA-2.5"
   maintainer = "Bart Golsteijn"
   maintainerEmail = "bartgolsteijn@hotmail.com"
   lastupdated = "2006-06-28"

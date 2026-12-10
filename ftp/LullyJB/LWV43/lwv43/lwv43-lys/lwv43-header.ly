@@ -7,7 +7,7 @@
  date = "1670"
  source = "Collection Philidor Laisnée, ca 1690"
  style = "Baroque"
- copyright = "Creative Commons Attribution 2.5"
+ license = "CC-BY-2.5"
  maintainer = "Nicolas Sceaux"
  maintainerEmail = "nicolas.sceaux@free.fr"
  maintainerWeb = "http://nicolas.sceaux.free.fr"

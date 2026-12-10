@@ -15,7 +15,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "MozartWA"
  mutopiatitle = "Ah Vous Dirai-Je Maman Var. V"

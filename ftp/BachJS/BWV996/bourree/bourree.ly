@@ -9,7 +9,7 @@
   date = "1700s"
   style = "Baroque"
   instrument = "Lute or Lute-Harpischord (Lautenwerk)"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   source = "Band I: J.S. Bach: Compositionen für die Laute, Denkmäler alter Lautenkunst Wolfenbüttel: Julius Zwißlers Verlag, 1921. Plate Band I. (among other sources)"
   maintainer = "Rudy Matela"
   % with contributions and corrections from:

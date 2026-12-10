@@ -340,7 +340,7 @@ mi4 mi, mi \fermata r
  date = ""
  source = "Bach-Gesellschaft Ausgabe IMSLP"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
  lastupdated = "2013-05"

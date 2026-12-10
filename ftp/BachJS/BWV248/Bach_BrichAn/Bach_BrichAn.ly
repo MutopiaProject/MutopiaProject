@@ -16,7 +16,7 @@
   mutopiapoet = "Johann Rist"
   mutopiaopus = "BWV 248"
   mutopiainstrument = "Choir (SATB)"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   date = "1734"
 
  mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"

@@ -12,7 +12,7 @@
 	date = "1788/Jun/26"
 	source = "Peters, 1???"
 	style = "Classical"
-	copyright = "Creative Commons Attribution-ShareAlike 2.5"
+	license = "CC-BY-SA-2.5"
 	maintainer = "Carlo Stemberger"
 	maintainerEmail = "carlo.stemberger@studenti.unimi.it"
 	lastupdated = "2006-10-20"

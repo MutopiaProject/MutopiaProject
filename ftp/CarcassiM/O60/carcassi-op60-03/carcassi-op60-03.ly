@@ -13,7 +13,7 @@
     source = "Mayence, B. Schott's Söhne"
     % From Boije 94
     style = "Classical"
-    license = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Jeff Covey"
     maintainerEmail = "jeff.covey@pobox.com"
 

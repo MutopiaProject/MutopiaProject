@@ -11,7 +11,7 @@
     date = "18th Century"
     source = "Cantus Diversi, 1751"
     style = "Classical"
-    license = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Matt Corks"
     maintainerEmail = "mvcorks@alumni.uwaterloo.ca"
     lastupdated = "2014-08-03"

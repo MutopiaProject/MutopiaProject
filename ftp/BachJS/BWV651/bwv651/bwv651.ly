@@ -8,7 +8,7 @@
    date = "1708"
    source = "Autograph"
    style = "Baroque"
-   copyright = "Public Domain"
+   license = "CC-PDDC"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
    lastupdated = "2005-11-20"

@@ -160,7 +160,7 @@ date="February 2015"
 mutopiainstrument="Trumpet and organ, or flute and piano"
 source="Typeset from the manuscript by permission of the composer"
 style="Modern"
-license="Creative Commons Attribution 4.0"
+license="CC-BY-4.0"
 maintainer="Silas Brown"
 maintainerWeb="http://ssb22.user.srcf.net/"
 

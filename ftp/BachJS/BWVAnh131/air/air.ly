@@ -35,7 +35,7 @@
  mutopiainstrument = "Piano"
  source = "Autograph"
  style = "Baroque"
- copyright = "Creative Commons Attribution-ShareAlike 2.5"
+ license = "CC-BY-SA-2.5"
  maintainer = "Anonymous"
  maintainerWeb = "http://www.geocities.com/webhost49"
  lastupdated = "2006-05-16"

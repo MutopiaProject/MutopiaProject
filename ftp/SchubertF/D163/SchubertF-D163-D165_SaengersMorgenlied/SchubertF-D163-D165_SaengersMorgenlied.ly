@@ -40,7 +40,7 @@
  date = "1815"
  source = "D163: Handschrift von Franz Schubert; D165: Breitkopf & Härtel (IMSLP)"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Ph. Raynaud"
  moreInfo = "A source is freely available: for D163 at http://www.schubert-online.at/ and for D165 at http://imslp.org/wiki/Accueil"
  footer = "Mutopia-2007/10/13-1051"

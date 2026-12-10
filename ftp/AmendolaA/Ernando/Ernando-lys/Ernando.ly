@@ -10,7 +10,7 @@
 	date="1715"
 	source = "Manuscript 1710-1740"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

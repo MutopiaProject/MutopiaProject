@@ -15,7 +15,7 @@
  date = "1725"
  source = "Transcribed"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Shamim Mohamed"
  maintainerEmail = "shamim-mu@languid.org"
  maintainerWeb = "http://www.drones.com"

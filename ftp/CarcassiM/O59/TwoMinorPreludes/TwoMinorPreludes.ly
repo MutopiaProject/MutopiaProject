@@ -16,7 +16,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "CarcassiM"
  mutopiatitle = "Two Minor Preludes from Méthode complète pour Guitare"

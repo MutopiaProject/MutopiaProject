@@ -22,7 +22,7 @@
 
   maintainer = "Javier Ruiz-Alma"
   maintainerEmail = "javier (at) ruiz-alma (dot) com"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Keyboard Concerto Nº 4"
   mutopiaopus = "BWV 1055"

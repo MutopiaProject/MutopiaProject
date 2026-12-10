@@ -3,12 +3,11 @@
 \header {
     title = "Sonata 24"
     composer = "Johannes Pezelius"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     mutopiacomposer = "PezeliusJ"
     mutopiainstrument = "Brass Ensemble"
     source = "Frommann, Leipzig 1670"
     style = "Baroque"
-    copyright = "Public Domain"
     maintainer = "U. Weigelt"
     moreInfo = "edited by U. Weigelt"
     %arranger = \markup { \tiny "edited by U.Weigelt"}

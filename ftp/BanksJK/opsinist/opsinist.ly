@@ -10,7 +10,7 @@
  date = "2006"
  source = "Original Composition"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainerEmail = "foreclosers (at) gmail.com"
  lastupdated = "2006-02"
 

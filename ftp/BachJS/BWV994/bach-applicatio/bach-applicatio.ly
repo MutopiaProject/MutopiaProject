@@ -3,7 +3,7 @@
 \header {
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
-  copyright = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"bach-applicatio.ly"
   title = 	"Applicatio"
   opus = 	"BWV 994"

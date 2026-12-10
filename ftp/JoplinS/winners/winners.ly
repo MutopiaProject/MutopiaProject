@@ -12,7 +12,7 @@
  date = "c. 1901"
  source = "Reproduction of Original Edition"
  style = "Jazz"
- copyright = "Public Domain"
+ license = "CC-PDDC"
 
  filename = "winners.ly"
  maintainer = "Tom Harke"

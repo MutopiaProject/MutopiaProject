@@ -9,7 +9,7 @@
  mutopiainstrument = "Piano"
  mutopiadate = "c. 1907"
  style = "Jazz"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  source = "Unknown"
 
  filename = "original.ly"

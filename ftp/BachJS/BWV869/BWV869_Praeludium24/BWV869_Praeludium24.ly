@@ -23,7 +23,7 @@
   % D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)
 
   maintainer = "Heikki Junes"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium 24"
   mutopiaopus = "BWV 869"

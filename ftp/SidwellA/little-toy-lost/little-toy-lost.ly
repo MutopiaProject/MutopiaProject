@@ -12,7 +12,7 @@
  date = "2006/Aug/23"
  source = "Original work"
  style = "Jazz"
- copyright = "Creative Commons Attribution-ShareAlike 2.5"
+ license = "CC-BY-SA-2.5"
  maintainer = "Andrew Sidwell"
  maintainerEmail = "andy@entai.co.uk"
  lastupdated = "2006-08-23"

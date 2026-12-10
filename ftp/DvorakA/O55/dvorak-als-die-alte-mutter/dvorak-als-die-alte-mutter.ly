@@ -15,7 +15,7 @@
 	title = "Als die alte Mutter"
 	composer = "Antonín Dvořák (1841 – 1904)"
 	opus = "Op. 55, No. 4."
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 
 	%mutopia-specific headers:
 	mutopiatitle = "Als die alte Mutter"

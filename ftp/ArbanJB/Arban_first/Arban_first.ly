@@ -12,7 +12,7 @@
 	mutopiainstrument = "Trumpet"
 	source = "Fischer, 1893"
 	style = "Technique"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Michael Firbank"
 	maintainerEmail = "mjfirbank @ gmail (dot) com"
 

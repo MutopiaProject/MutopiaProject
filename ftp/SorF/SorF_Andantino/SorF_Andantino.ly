@@ -9,7 +9,7 @@
   source = "Statens musikbibliotek - The Music Library of Sweden"
   % http://imslp.org/images/d/d7/PMLP95300-Sor_-_Andantino.pdf -- http://imslp.org/wiki/File:PMLP95300-Sor_-_Andantino.pdf
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl at glx.com"
 

@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voice (SS), Basso Continuo"
 	source = "Concerto. Settimo Libro di Madrigali a l. 2. 3. 4. & Sei voci, con altri generi de Canti, di Claudio Monteverde Maestro di Capella della Serenissima Republica Nouamente Dato in Luce. Dedicato alla Serenissima Madama Caterina Medici Gonzaga Duchessa di Mantoua di Monferrato &c. Stampa del Gardano. In Venetia. 1619. Appresso Bartolomeo Magni."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

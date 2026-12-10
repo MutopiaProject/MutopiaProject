@@ -9,7 +9,7 @@
 	date = "1612"
 	source = "http://www.musicaviva.com/ensemble/choir/music.tpl?filnavn=gibbons-silver-swan AND the Penguin Book of Madrigals"
 	style = "Renaissance"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	lastupdated = "2009-08-05"

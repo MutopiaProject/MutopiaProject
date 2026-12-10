@@ -10,7 +10,7 @@
   date = "1910"
   source = "Dover reproduction"
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   moreInfo = "Original typesetting by Tak-Shing Chan, chan12@alumni.usc.edu"
   maintainer = "Federico Bruni"
   maintainerEmail = "fede AT inventati DOT org"

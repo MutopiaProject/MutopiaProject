@@ -11,7 +11,7 @@
 	mutopiainstrument = "Violin & Clavier"
 	source = "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX"
 	style = "Baroque"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Ryan Prince"
 	maintainerEmail = "rprincerp@gmail.com"
 	moreInfo = "This file was created from a public domain scan of the work. The source is located in the Petrucci Music Library, http://imslp.org/."

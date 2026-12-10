@@ -4,7 +4,7 @@
 	mutopiatitle = "Netteton (hymntune)"
 	mutopiacomposer = "WyethJ"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1813"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

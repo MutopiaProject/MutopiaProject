@@ -10,7 +10,7 @@
   piece = "" 
   instrument = ""
   composer = "Johann Sebastian Bach (1685-1750)"
-  copyright = "Creative Commons Attribution-ShareAlike 2.5"
+  license = "CC-BY-SA-2.5"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"

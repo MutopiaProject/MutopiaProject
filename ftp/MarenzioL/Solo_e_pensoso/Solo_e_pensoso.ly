@@ -8,7 +8,7 @@
 	mutopiainstrument = "Voice (SATTB)"
 	source = "G. Ricordi, 1908 (Milan). Plate 101387-409, Editor: Luigi Torchi (1858–1920)"
 	style = "Renaissance"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

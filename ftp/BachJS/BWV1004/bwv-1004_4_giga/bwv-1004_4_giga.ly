@@ -69,7 +69,7 @@ giga = \relative c'' {
 	mutopiainstrument = "Violine"
 	style = "Baroque"
 	source = "Bach-Gesellschaft Edition 1879 Band 27.1"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Benjamin D. Esham"
 	maintainerEmail = "bdesham@gmail.com"
 	

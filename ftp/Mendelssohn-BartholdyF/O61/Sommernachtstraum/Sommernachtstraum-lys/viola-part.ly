@@ -1,7 +1,7 @@
 \header{
 filename =	 "viola-part.ly"
 enteredby =	"Felix Braun"
-copyright =	 "Public Domain"
+license =	 "CC-PDDC"
 }
 
 \version "2.16.0"

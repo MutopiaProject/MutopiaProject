@@ -24,7 +24,7 @@
         mutopiainstrument = "Clavier"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition Band 36 / Ernst Naumann 1890"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "Hajo Dezelski"
 	maintainerWeb = "http://www.roxele.de/"
         maintainerEmail = "dl1sdz (at) gmail.com"

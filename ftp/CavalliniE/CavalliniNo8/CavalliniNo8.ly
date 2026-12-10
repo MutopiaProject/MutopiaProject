@@ -5,7 +5,7 @@
   mutopiainstrument = "Clarinet"
   source = "Carl Fisher, 1909"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Garrett Fitzgerald"
   maintainerWeb = "http://blog.donnael.com/"
   title = "Thirty Caprices: No. 8"

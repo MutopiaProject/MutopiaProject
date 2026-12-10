@@ -17,7 +17,7 @@
   date = "1817"
   source = "Breitkopf and Hartel"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   lastupdated = "2007-01-18"
   version = "2.10.3"

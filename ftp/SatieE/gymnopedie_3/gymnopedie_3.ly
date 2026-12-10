@@ -16,7 +16,7 @@
   % file.
   
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
 
   filename = "gymnopedie_3.ly"
   maintainer = "Evin Robertson"

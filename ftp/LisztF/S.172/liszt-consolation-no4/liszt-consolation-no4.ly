@@ -14,7 +14,7 @@
   date = ""
   source = "Breitkopf & Härtel, 1850"
   style = "Romantic"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Ryan Prince"
   maintainerEmail = "rprincerp@gmail.com"
   maintainerWeb = ""

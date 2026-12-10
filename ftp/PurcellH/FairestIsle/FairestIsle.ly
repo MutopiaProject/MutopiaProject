@@ -7,7 +7,7 @@
  date = "1827"
  source = "S.W. (ed.) handwritten"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Sebastian Brosig"
  maintainerEmail = "Sebastian.Brosig@gmx.net"
 

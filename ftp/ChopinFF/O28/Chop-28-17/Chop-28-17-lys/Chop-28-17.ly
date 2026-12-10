@@ -16,7 +16,7 @@
   
   maintainer = "Knute Snortum"
   maintainerEmail = "knute (at) snortum (dot) net"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   
   mutopiatitle = "Prélude 17"
   mutopiaopus = "Op 28, No 17"

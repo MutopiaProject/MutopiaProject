@@ -5,7 +5,7 @@
   %title        = "Promenade [V]"
   composer     = "Modest Moussorgsky (1839 - 1881)"
   style        = "Romantic"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
   date         = "1874"
   source       = "Pavel Lamm"

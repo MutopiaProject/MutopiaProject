@@ -13,7 +13,7 @@
  date = "1824/Sep/02"
  source = "Neue Schubert Ausgabe BA 5521"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Felix Braun"
  maintainerEmail = "Felix.Braun@mail.McGill.ca"
  lastupdated = "2006-05-02"

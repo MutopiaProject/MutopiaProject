@@ -19,7 +19,7 @@ note.
   date =               "16th C."
   style =              "Renaissance"
   source =             "Not known"
-  copyright =          "Public Domain"  
+  license =          "CC-PDDC"  
   maintainer =         "jeff covey <jeff.covey@pobox.com>"
   mutopiamaintainer =      "Jeff Covey"
   mutopiamaintainerEmail = "jeff.covey@pobox.com"

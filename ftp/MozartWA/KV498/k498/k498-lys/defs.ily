@@ -14,7 +14,7 @@
   date = "1786"
   source = "Breitkopf und Haertel (1879)"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
   moreInfo = "<p>A violin transposition of the clarinet part is included.</p>"

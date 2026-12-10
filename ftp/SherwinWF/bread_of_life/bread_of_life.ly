@@ -4,7 +4,7 @@
 	mutopiatitle = "Bread of Life (hymntune)"
 	mutopiacomposer = "SherwinWF"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1877"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

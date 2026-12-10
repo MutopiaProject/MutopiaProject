@@ -12,7 +12,7 @@
  date = "18th C."
  source = "Leichte Stucke, 1900"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Ying-Chun Liu"
  maintainerEmail = "grandpaul@gmail.com"
  maintainerWeb = "http://www.cis.nctu.edu.tw/~is86007/"

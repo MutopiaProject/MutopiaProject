@@ -4,7 +4,7 @@
   source = "Original Sheet Music"
   composer = "Anon"
   enteredby = "mdu"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   
   mutopiatitle = "Les Graces"
   mutopiacomposer = "Anonymous"
@@ -12,7 +12,6 @@
   date = "c1860"
   source = "Original Sheet Music"
   style = "Popular / Dance"
-  copyright = "Public Domain"
   maintainer = "Martin Usher"
   maintainerEmail = "martinusher@earthlink.net"
   lastupdated = "2006-02-18"

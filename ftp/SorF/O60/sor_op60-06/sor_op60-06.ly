@@ -14,7 +14,7 @@
         style = "Baroque"
         source = "München: Verlag Gitarrefreund. 1915-17"
         comment = "From the Boije collection"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "Hajo Dezelski"
         maintainerEmail = "dl1sdz (at) gmail.com"
 

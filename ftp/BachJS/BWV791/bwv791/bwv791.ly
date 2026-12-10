@@ -11,7 +11,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Ausgabe 1851-1899"
   sourceurl = "https://ks15.imslp.org/files/imglnks/usimg/d/d1/IMSLP00766-BWV0791.pdf"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Olivier Vermersch"
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2002-03-07"

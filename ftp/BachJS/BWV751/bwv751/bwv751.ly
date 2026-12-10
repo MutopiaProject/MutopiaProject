@@ -7,7 +7,7 @@
   date = ""
   source = "Edition Peters, 6421"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Hans Fugal"
   maintainerEmail = "hans@fugal.net"
   mutopiainstrument = "Organ"

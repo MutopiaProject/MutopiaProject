@@ -9,7 +9,7 @@
  subtitle = "Sonata a Cembalo obligato e Travers. solo di J. S. Bach"
  source = "Autograph"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
  lastupdated = "2005-12-24"

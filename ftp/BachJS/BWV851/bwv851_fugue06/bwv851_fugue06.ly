@@ -10,7 +10,7 @@
   date = "18th Century"
   source = "Bach Gesselschaft (1866)"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   lastupdated = "2007-06-13"
   version = "2.10.3"

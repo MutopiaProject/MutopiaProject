@@ -5,7 +5,6 @@
   subtitle = "for 2 Violins, Viola, and Violoncello"
   composer = "W.A. Mozart"
   opus = "K. 137"
-  copyright = "Creative Commons Attribution-ShareAlike 4.0"
 
   mutopiatitle = "Divertimento in Bb Major"
   mutopiacomposer = "MozartWA"
@@ -14,7 +13,7 @@
   date = "1772"
   source = "Breitkopf und Härtel, Leipzig"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Frederic Henry"
   maintainerEmail = "fredericmhenry+mutopia&#64;gmail&#46;com"
 

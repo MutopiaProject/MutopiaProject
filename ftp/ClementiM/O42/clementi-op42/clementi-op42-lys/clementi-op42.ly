@@ -40,8 +40,7 @@
   style = "Classical"
   maintainer = "Javier Ruiz-Alma"
   maintainerEmail = "javier (at) ruiz-alma.com"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
-  copyright = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   lastupdated = "2014-02-17"
 
  footer = "Mutopia-2014/02/18-1938"

@@ -9,7 +9,7 @@
   date = ""
   source = "Edition Peters, 8656"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
   lastupdated = "2006-03-25"

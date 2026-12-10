@@ -12,7 +12,7 @@
  mutopiainstrument = "Violin and Piano"
  source = "Peters Edition - Editor: Hans Sitt (1850-1922)"
  style = "Baroque"
- copyright = "Creative Commons Attribution-ShareAlike 2.5"
+ license = "CC-BY-SA-2.5"
  maintainer = "Felix Hammer"
  maintainerEmail = "f.hammer@web.de"
  lastupdated = "2005-12-15"

@@ -10,7 +10,7 @@
   date = "18th Century"
   source = "Augener, ed. C. Czerny (1791-1857)"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   maintainerEmail = "chopin@zak.forthnet.gr"
   lastupdated = "2005-08-20"

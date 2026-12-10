@@ -10,7 +10,7 @@
 	date = "1903"
 	source = "Sol Bloom, New York & Chicago"
 	style = "Jazz"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
 	mutopiatitle = "The St. Louis Rag"

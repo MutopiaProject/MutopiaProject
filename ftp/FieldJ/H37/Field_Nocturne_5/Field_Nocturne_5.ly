@@ -11,7 +11,7 @@
   date = "1817"
   source = "Neue Musik-Zeitung, 1889"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Alex Schreiber"
   maintainerEmail = "alexschreiber AT gmx DOT de"
   lastupdated = "2016-10-05"

@@ -14,7 +14,7 @@
  mutopiasource = "Reproduction of original edition (1901)"
  date = "c. 1901"
  style = "Jazz"
- copyright = "Public Domain"
+ license = "CC-PDDC"
 
  filename = "peacherine.ly"
  maintainer = "Antonio Palamà"

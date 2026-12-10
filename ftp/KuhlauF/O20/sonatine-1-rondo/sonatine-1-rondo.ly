@@ -7,7 +7,7 @@
   composer          = "Frederik Kuhlau (1786-1832)"
   opus              = "Op.20 no.1-3"
   meter             = "Allegro"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "Sonatine I - Rondo"
   mutopiacomposer   = "KuhlauF"
   mutopiainstrument = "Piano"

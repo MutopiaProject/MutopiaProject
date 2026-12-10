@@ -4,7 +4,7 @@
 	enteredby = 	"Allen Garvin"
 	maintainer = 	"Allen Garvin"
 	maintainerEmail = 	"AGarvin (at) tribalddb.com"
-	copyright = 	"Public Domain"
+	license = 	"CC-PDDC"
 	filename = 	"bach-english-suite-2-prelude.ly"
 	title = 	"English Suite II: Gigue"
 	opus = 	"BWV 807"

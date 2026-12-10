@@ -12,7 +12,7 @@
   piece = "" 
   instrument = ""
   composer = "Johann Sebastian Bach (1685-1750)"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   source = "Bach Gesellschaft"
   opus = "BWV 536"
   lastupdated = "2007-04-07" % Dimanche de Pâques

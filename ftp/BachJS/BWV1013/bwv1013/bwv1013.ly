@@ -309,7 +309,7 @@ bouree =  {
 
 %  opus = "BWV 1013"
 
-  license = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "js"
   source = "IMSLP. Manuscript, n.d.(ca.1722-23)"
 
