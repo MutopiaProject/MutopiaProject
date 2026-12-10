@@ -10,7 +10,7 @@
  	style = "Classical"
  	copyright = "Public Domain"
  	maintainer = "Laurence Sardain"
- 	lastupdated = "2006/Dec/21"
+ 	lastupdated = "2006-12-21"
 	title = "La Bayadère"
 	subtitle = "Variation des Ombres (Acte II)"
 	composer = "Ludwig MINKUS"

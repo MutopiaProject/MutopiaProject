@@ -16,7 +16,7 @@
    maintainer        = "jeff covey"
    maintainerEmail   = "jeff.covey@pobox.com"
    maintainerWeb     = "http://pobox.com/~jeff.covey/"
-   lastupdated       = "2006/08/16"
+   lastupdated       = "2006-08-16"
    
  footer = "Mutopia-2008/10/28-242"
  tagline = ""

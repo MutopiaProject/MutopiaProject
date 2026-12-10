@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/25"
+ lastupdated = "2007-11-25"
 
  title = "Liebster Jesu, wir sind hier"
  composer = "Johann Sebastian Bach"

@@ -15,7 +15,7 @@
  maintainer = "Benjamin Bloomfield"
  maintainerEmail = "bhb123@gmail.com"
  license = "Public Domain"
- lastupdated = "2008/September/09"
+ lastupdated = "2008-09-09"
  copyright="Public Domain"
 
  footer = "Mutopia-2008/09/19-1542"

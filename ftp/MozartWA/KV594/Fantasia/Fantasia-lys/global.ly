@@ -5,7 +5,7 @@
   title = "Fantasia"
   opus = "KV 594"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
-  lastupdated = "2005/Jul/24"
+  lastupdated = "2005-07-24"
   date = "1790"
   source = "Edition Peters 7241"
   style = "classical"

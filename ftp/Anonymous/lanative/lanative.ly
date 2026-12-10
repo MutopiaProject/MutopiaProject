@@ -14,7 +14,7 @@
   copyright = "Public Domain"
   maintainer = "Martin Usher"
   maintainerEmail = "martinusher@earthlink.net"
-  lastupdated = "2006/Feb/18"
+  lastupdated = "2006-02-18"
  
   texidoc = "This is the third of a set of six dances publised in the mid 1800s.
 

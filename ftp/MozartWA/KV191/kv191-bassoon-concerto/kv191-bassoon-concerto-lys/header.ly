@@ -9,7 +9,7 @@ style = "Classical"
 copyright = "Public Domain"
 maintainer = "Liang Seng"
 maintainerEmail = "seng_liang@hotmail.com"
-lastupdated = "2006/Feb/21"
+lastupdated = "2006-02-21"
 
 footer = "Mutopia-2006/02/25-686"
 } 

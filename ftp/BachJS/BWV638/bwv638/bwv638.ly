@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Dec/01"
+ lastupdated = "2007-12-01"
 
  title = "Es ist das Heil uns kommen her"
  composer = "Johann Sebastian Bach"

@@ -26,7 +26,7 @@ Mark Van den Borre <mark@markvdb.be>
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2016/10/24"   %------Javier Ruiz-Alma
+  lastupdated = "2016-10-24"   %------Javier Ruiz-Alma
   filename	= "sor_op1_3.ly"
   title 	= "Six divertissements pour la guitare"
   opus		= "Opus 1.3"

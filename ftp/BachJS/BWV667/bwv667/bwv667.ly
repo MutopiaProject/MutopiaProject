@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2007/Jan/27"
+   lastupdated = "2007-01-27"
 
    title = "Komm Gott Schöpfer, Heiliger Geist"
    subtitle = "In organo pleno"

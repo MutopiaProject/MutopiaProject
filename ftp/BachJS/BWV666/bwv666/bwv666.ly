@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Jan/26"
+   lastupdated = "2008-01-26"
 
    title = "Jesus Christus, unser Heiland, der von uns den Zorn Gottes wand"
    subtitle = "(alio modo)"

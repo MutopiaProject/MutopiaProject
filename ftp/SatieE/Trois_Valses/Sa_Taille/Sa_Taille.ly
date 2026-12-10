@@ -9,7 +9,7 @@
   style        = "Avant-garde"
   license      = "Creative Commons Attribution-ShareAlike 4.0 International"
   enteredby    = "Knute Snortum"
-  lastupdated  = "2023-May-17"
+  lastupdated  = "2023-05-17"
   date         = "1914"
   source       = "Paris: Rouart, Lerolle & Cie., 1916. Plate R.L. 10,166 & Cie."
 

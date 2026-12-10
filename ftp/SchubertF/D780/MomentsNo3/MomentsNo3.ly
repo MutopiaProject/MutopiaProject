@@ -15,7 +15,7 @@
   composer = \markup \center-align { \bold "Franz Schubert" \small "1797 - 1828" \medium "Op. 94, No. 3" }
   maintainer = "Claude Chaudron"
   maintainerEmail = "claude.chaudron@yahoo.fr"
-  lastupdated = "2007/August/01"
+  lastupdated = "2007-08-01"
   copyright = "Public Domain"
   
   % Mutopia Project header

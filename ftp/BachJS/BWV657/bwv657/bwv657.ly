@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Apr/29"
+ lastupdated = "2006-04-29"
 
  title = "Nun danket alle Gott"
  composer = "Johann Sebastian Bach"

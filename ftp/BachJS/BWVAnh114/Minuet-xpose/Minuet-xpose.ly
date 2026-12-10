@@ -19,7 +19,7 @@
  maintainer = "Shamim Mohamed"
  maintainerEmail = "shamim-mu@languid.org"
  maintainerWeb = "http://www.drones.com"
- lastupdated = "2002/Aug/6"
+ lastupdated = "2002-08-06"
  mutopiaopus = "BWV Anh. 114"
  mutopiamoreInfo = "<p>Transcribed by the maintainer for the Trumpet, although it can probably be played on practically any instrument. Originally composed for keyboard instruments (both the original version and a guitar arrangement can be found in the Mutopia archive).</p>"
  

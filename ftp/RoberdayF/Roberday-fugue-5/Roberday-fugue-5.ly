@@ -14,7 +14,7 @@
     copyright = "Creative Commons Attribution-ShareAlike 2.5"
     source = "Archives des maîtres de l'orgue, vol.3, 1901, Alexandre Guilmant"
     opus = ""
-    lastupdated = "2005-12-11, 3e dimanche de l'Avent"
+    lastupdated = "2005-12-11" % 3e dimanche de l'Avent
     enteredby = "Gérard Gréco"
     maintainer = "Gérard Gréco"
     

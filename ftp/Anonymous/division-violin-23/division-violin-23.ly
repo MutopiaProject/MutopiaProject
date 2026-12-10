@@ -7,7 +7,7 @@
   composer =	"Anonymous"
   style =	"Baroque"
   source =	"Facsimile from 1685 edition of Playford's Division Violin, Bodleian Library"
-  lastupdated =	"2007/Mar/17"
+  lastupdated =	"2007-03-17"
 
   mutopiainstrument = "Violin"
   mutopiatitle =      "23. Johnny Cock thy Beaver: A Scotch Tune to a Ground"

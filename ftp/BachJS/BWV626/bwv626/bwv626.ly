@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/8"
+ lastupdated = "2007-11-08"
 
  title = "Jesus Christus, unser Heiland"
  composer = "Johann Sebastian Bach"

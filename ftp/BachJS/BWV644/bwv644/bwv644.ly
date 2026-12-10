@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Dec/05"
+ lastupdated = "2007-12-05"
 
  title = "Ach wie nichtig, ach wie flüchtig"
  composer = "Johann Sebastian Bach"

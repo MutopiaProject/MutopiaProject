@@ -26,7 +26,7 @@
   style        = "Avant-garde"
   license      = "Creative Commons Attribution-ShareAlike 4.0"
   enteredby    = "Frédéric Duperray"
-  lastupdated  = "2016-Aug-12"
+  lastupdated  = "2016-08-12"
   date         = "1890"
   source       = "Paris : Rouart, Lerolle & Cie., 1913. Plates R.L. 9884-9886 & Cie. Possibly scanned from the Dover reprint."
 

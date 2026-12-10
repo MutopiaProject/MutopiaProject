@@ -9,7 +9,7 @@
   composer =	"Johann Sebastian Bach (1685-1750)"
   style =	"Baroque"
   source =	"Bach-Gesellschaft"
-  lastupdated =	"2010/Oct/30"
+  lastupdated =	"2010-10-30"
 
   mutopiainstrument = "Harpsichord, Piano, Clavichord"
   mutopiatitle =      "Menuet"

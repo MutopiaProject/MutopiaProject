@@ -28,7 +28,7 @@
   style = "Classical"
   copyright = "Public Domain"
   maintainer = "Stelios Samelis"
-  lastupdated = "2007/November/21"
+  lastupdated = "2007-11-21"
   version = "2.10.3"
  footer = "Mutopia-2007/11/25-1165"
  tagline = ""

@@ -10,7 +10,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2006/May/26"
+   lastupdated = "2006-05-26"
 
     title = \markup {
          \center-align {

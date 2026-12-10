@@ -18,7 +18,7 @@
  copyright = "Public Domain"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
- lastupdated = "2007 juillet"
+ lastupdated = "2007-07"
 
  title = "Nun komm' der Heiden Heiland"
  composer = "Johann Sebastian Bach"

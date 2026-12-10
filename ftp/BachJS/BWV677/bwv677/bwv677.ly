@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Mar/18"
+   lastupdated = "2008-03-18"
 
    title = "Fughetta super: Allein Gott in der Höh' sei Ehr'"
    subtitle = "Manualiter"

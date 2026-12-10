@@ -12,7 +12,7 @@
     editor = "L. Broadwood & J. Maitland"
     maintainer="Nigel Holmes"
     maintainerEmail = "nigel.holmes@thesaurus.badw.de"
-    lastupdated = "December 16, 2006"
+    lastupdated = "2006-12-16"
     style = "Folk"
     copyright = "Public Domain"
 

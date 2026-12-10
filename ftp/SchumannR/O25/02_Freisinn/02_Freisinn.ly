@@ -21,7 +21,7 @@
   license = "Public Domain"
   maintainer = "Achim Kern"
   maintainerEmail = "achim(dot)kern(at)birkenweg4.de"
-  lastupdated = "21.06.2015"
+  lastupdated = "2015-06-21"
 
  mutopiasource = "Robert Schumanns Werke, Serie XIII: Für eine Singstimme, mit Begleitung des Pianoforte. Leipzig: Breitkopf & Härtel, 1881-1912. Plate R.S. 120."
  mutopiastyle = "Classical"

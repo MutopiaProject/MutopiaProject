@@ -20,7 +20,7 @@
   maintainer = "Davide Castellone"
   maintainerEmail = "davide.castellone@gmail.com"
   mantainerweb = "www.liceonovello.it/Members/kastel"
-  lastupdated =	 "2005/Mar/29"
+  lastupdated =	 "2005-03-29"
   mutopiapublicdomain = \markup { \column { { This music is part of the Mutopia project,
     \typewriter "http://www.mutopiaproject.org/" } { It has been typeset and placed in the public domain by
     \maintainer. } { Unrestricted modification and redistribution is permitted

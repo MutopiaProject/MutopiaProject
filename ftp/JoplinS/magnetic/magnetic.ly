@@ -16,7 +16,7 @@
  filename = "magnetic.ly"
  maintainer = "Kurt Holtrop"
  maintainerEmail = "kurt.holtrop@juno.com"
- lastupdated = "2004/Mar/28"
+ lastupdated = "2004-03-28"
  
 
  footer = "Mutopia-2008/09/08-441"

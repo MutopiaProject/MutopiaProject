@@ -24,7 +24,7 @@
 	copyright = "Creative Commons Attribution-ShareAlike 3.0"
 	maintainer = "Francis Hemingway"
 	maintainerEmail = "francis@francishemingway.com"
-	lastupdated = "2008/Dec/8"
+	lastupdated = "2008-12-08"
 %	moreinfo = "
 %	<p>This edition is based on the <a href="http://www.cpdl.org">Choral Public Domain Library</a> edition by Brian Russell (<a href="http://www.choralwiki.net/wiki/index.php/Prophetiae_Sibyllarum_-_V._Sibylla_Samia_%28Orlando_di_Lasso%29">CPDL #16135</a>), which I checked against two sources, the first of which is a modern edition, and the second is the earliest known manuscript, housed in the Austrian National Library. Apart from halving on note lengths, only two changes have been made from the manuscript source: the b natural in the tenor part in bar 25, which is needed to follow the rules of <i>musica ficta</i> and the last two words of the cantus part have been repeated: although they are not explicitly written out, a repeat is indicated, and this seems the most sensible interpretation. Not </p>
 %	<ol>

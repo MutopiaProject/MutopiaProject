@@ -14,7 +14,7 @@
   copyright = "Public Domain"
   maintainer = "Benjamin Intartaglia"
   maintainerEmail = "benjamin.intartaglia@wanadoo.fr"
-  lastupdated = "2007/March/26"
+  lastupdated = "2007-03-26"
   version = "2.10.19"
 
  footer = "Mutopia-2007/03/29-943"

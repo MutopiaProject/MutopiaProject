@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Dec/01"
+ lastupdated = "2007-12-01"
 
  title = "Wenn wir in höchsten Nöten sein"
  subtitle = \markup { "Wenn Wir in höchsten Nöthen seyn . à 2 Clav & Ped" }

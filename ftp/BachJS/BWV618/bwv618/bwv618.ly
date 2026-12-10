@@ -11,7 +11,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2006/Apr/06"
+   lastupdated = "2006-04-06"
 
    title = "O Lamm Gottes, unschuldig"
    composer = "Johann Sebastian Bach"

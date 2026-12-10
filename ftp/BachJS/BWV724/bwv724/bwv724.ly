@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Mar/22"
+ lastupdated = "2006-03-22"
 
  title = "Gottes Sohn ist kommen"
  composer = "Johann Sebastian Bach"

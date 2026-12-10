@@ -12,7 +12,7 @@
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
-  lastupdated = "2006/May/01"
+  lastupdated = "2006-05-01"
 
   title = "GIULIO CESARE"
   subtitle = "IN EGITTO"

@@ -26,7 +26,7 @@
        copyright = "Creative Commons Attribution-ShareAlike 2.5"
        maintainer = "Philippe Hézaine"
        maintainerEmail = "philippe.hezaine@free.fr"
-       lastupdated = "2006/Jun/20"
+       lastupdated = "2006-06-20"
 
 
  

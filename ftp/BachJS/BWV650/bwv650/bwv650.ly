@@ -11,7 +11,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2006/Apr/07"
+   lastupdated = "2006-04-07"
 
    title = "Kommst du nun, Jesu, vom Himmel herunter"
    subtitle = "a 2 Clav. e Pedale"

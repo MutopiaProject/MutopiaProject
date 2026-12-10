@@ -28,7 +28,7 @@
        maintainer = "Philippe Hézaine"
        maintainerEmail = "philippe.hezaine@free.fr"
        maintainerWeb = ""
-       lastupdated = "2006/Jun/20"
+       lastupdated = "2006-06-20"
 
 
 

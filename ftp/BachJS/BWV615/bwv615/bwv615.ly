@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Oct/30"
+ lastupdated = "2007-10-30"
 
  title = "In dir ist Freude"
  composer = "Johann Sebastian Bach"

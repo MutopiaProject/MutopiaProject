@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Apr/19"
+ lastupdated = "2006-04-19"
 
  title = "Meine Seele erhebt den Herren"
  subtitle = "a 2 Clav. e Pedale"

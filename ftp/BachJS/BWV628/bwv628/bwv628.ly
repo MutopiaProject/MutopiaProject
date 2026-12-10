@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/11"
+ lastupdated = "2007-11-11"
 
  title = "Erstanden ist der Heil'ge Christ"
  composer = "Johann Sebastian Bach"

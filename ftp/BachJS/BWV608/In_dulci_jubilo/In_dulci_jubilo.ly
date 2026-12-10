@@ -12,7 +12,7 @@
     copyright = "Creative Commons Attribution-ShareAlike 2.5"
     source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
     opus = "BWV 608"
-    lastupdated = "2006-04-09 ; Fête des Rameaux"
+    lastupdated = "2006-04-09" % Fête des Rameaux
     enteredby = "Gérard Gréco"
     maintainer = "Gérard Gréco"
     mutopiatitle = "In dulci jubilo"

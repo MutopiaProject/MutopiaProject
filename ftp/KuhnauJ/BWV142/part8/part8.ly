@@ -8,7 +8,7 @@
   copyright = "Creative Commons Attribution 3.0"
   maintainer = "Robert de Vries"
   maintainerEmail = "rhdv@xs4all.nl"
-  lastupdated = "2002/Oct/10"
+  lastupdated = "2002-10-10"
 
   title = "Uns ist ein Kind geboren"
   composer = "attr. J. Kuhnau"

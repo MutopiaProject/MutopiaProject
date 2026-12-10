@@ -13,7 +13,7 @@
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   moreInfo = "<p>The maintainer has created MP3 and OGG Vorbis audio files from the MIDI output (which is available above). These are computer generated but will probably sound better than playing the MIDI file on your own system, depending on your setup. Download them:</p><ul><li><a href=\"../ftp/SorF/O1/sor_op_1_5_3/sor_op_1_5_3.mp3\">sor_op_1_5_3.mp3</a></li><li><a href=\"../ftp/SorF/O1/sor_op_1_5_3/sor_op_1_5_3.ogg\">sor_op_1_5_3.ogg</a></li></ul>"
-  lastupdated = "2004/May/02"
+  lastupdated = "2004-05-02"
   filename = "sor_op1_5_3.ly"
   dedication = "Composés et dédiés à Mrs Davenport"
   title = "Six divertissements pour la guitare"

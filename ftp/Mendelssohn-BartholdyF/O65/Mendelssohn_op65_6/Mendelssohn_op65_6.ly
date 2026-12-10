@@ -20,7 +20,7 @@ al = {} te = {} ba = {} nu = {}
  mutopiacopyright = "Public Domain"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
- lastupdated = "2008 avril"
+ lastupdated = "2008-04"
 
  title =  \markup\fontsize #3 \center-align{ " " " " " " " " " " " " "Final de la sixième sonate" }
  composer = \markup\fontsize #3 \bold \center-align{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}

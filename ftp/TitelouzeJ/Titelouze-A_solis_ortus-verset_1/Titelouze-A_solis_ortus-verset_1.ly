@@ -13,7 +13,7 @@
   copyright = "Creative Commons Attribution-ShareAlike 2.5"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2007-02-24 samedi après les cendres."
+  lastupdated = "2007-02-24" % samedi après les cendres.
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "A solis ortus (1er verset)"

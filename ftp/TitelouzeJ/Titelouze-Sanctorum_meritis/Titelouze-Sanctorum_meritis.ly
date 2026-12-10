@@ -13,7 +13,7 @@
   copyright = "Creative Commons Attribution-ShareAlike 2.5"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2007-02-11 Fête de Notre Dame de Lourdes"
+  lastupdated = "2007-02-11" % Fête de Notre Dame de Lourdes
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Sanctorum meritis (2e verset)"

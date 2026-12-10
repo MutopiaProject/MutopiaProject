@@ -19,7 +19,7 @@
 	maintainer = "Stewart Holmes"
 	maintainerEmail = "stewart@stewartholmes.com"
 	maintainerWeb = "www.stewartholmes.com"
-	lastupdated = "2007/Feb/11"
+	lastupdated = "2007-02-11"
 
 	tagline = \markup 	{ \center-align
 					\fontsize #-3.5

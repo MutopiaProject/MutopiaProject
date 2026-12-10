@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Ap1/01"
+   lastupdated = "2008-04-01"
 
    title = \markup { \fontsize #0 "Fughetta" \fontsize #-1 "super:" \fontsize #0 "Wir glauben all an einen Gott" }
    subtitle = "Manualiter"

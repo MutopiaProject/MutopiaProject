@@ -14,7 +14,7 @@
     mutopiainstrument="Voice (SATB)"
     source="Australian Hymn Book plus other sources"
     mutopiaPoet = "R. Keen (1787)"
-    lastupdated = "2005/Jan/14"
+    lastupdated = "2005-01-14"
     style = "Hymn"
 
     footer = "Mutopia-2005/01/18-89"

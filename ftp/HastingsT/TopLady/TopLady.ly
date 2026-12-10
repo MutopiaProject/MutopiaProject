@@ -11,7 +11,7 @@
 	maintainer = "Peter  Chubb"
 	copyright= "Public Domain"	
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
-	lastupdated = "2004/Nov/30"
+	lastupdated = "2004-11-30"
         
         footer = "Mutopia-2004/11/30-196"
         tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"

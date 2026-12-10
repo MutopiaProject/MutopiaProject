@@ -16,7 +16,7 @@
 	copyright = "Public Domain"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
-	lastupdated = "12/7/2003"
+	lastupdated = "2003-12-07"
 	title = "Flee As A Bird"
 	mutopiatitle = "Flee As A Bird"
 	poet = "Mrs. Mary S. B. Dana"

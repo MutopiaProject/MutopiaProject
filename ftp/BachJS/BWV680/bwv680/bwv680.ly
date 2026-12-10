@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Mar/28"
+   lastupdated = "2008-03-28"
 
    title = "Wir glauben all an einen Gott"
    subtitle = "In Organo pleno"

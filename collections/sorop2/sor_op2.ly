@@ -24,7 +24,7 @@ Mark Van den Borre <mark@markvdb.be>
  maintainer = "Mark Van den Borre"
  maintainerEmail = "mark@markvdb.be"
  maintainerWeb = "http://markvdb.be"
- lastupdated = "2005/Aug/13"
+ lastupdated = "2005-08-13"
  title 	= "Six divertissements pour la guitare"
  opus		= "Opus 2"
  instrument	= "Guitarre"

@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/11"
+ lastupdated = "2007-11-11"
 
  title = "Erschienen ist der herrliche Tag"
  subtitle = "a 2 Clav. & Ped. in Canone"

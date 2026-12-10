@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Oct/24"
+ lastupdated = "2007-10-24"
 
  title = "Christum wir sollen loben schon"
  subtitle = "Choral in Alto"

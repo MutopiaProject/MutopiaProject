@@ -15,7 +15,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 2.5"
  maintainer = "Felix Hammer"
  maintainerEmail = "f.hammer@web.de"
- lastupdated = "2005/Dec/15"
+ lastupdated = "2005-12-15"
 
  footer = "Mutopia-2006/01/20-654"
 

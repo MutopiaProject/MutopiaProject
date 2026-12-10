@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/7"
+ lastupdated = "2007-11-07"
 
  title = "Wir danken dir, Herr Jesu Christ"
  subtitle = "Wir dancken dir H. Jesu Christ, daß du für uns gestorben bist"

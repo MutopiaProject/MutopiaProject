@@ -14,7 +14,7 @@
  copyright = "Public Domain"
  maintainer = "Nigel Holmes"
  maintainerEmail = "nigel.holmes@thesaurus.badw.de"
- lastupdated = "17.12.06"
+ lastupdated = "2006-12-17"
 
 
  footer = "Mutopia-2006/12/21-888"

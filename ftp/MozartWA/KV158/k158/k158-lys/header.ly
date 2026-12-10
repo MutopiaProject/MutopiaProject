@@ -19,7 +19,7 @@
     maintainer = "Geoffrey Lehr" 
     maintainerEmail = "jademystery@hotmail.com" 
     maintainerWeb = "http://www.emeraldimp.com/home/" 
-    lastupdated = "2007/Mar/15"
+    lastupdated = "2007-03-15"
 
 
  footer = "Mutopia-2007/03/26-711"

@@ -71,7 +71,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
  maintainer             =       "Roland Goretzki"
  maintainerEmail        =       "roland@roland-goretzki.de"
  maintainerWeb          =       "http://www.roland-goretzki.de/"
- lastupdated            =       "2007/02/10"
+ lastupdated            =       "2007-02-10"
 
 % alt: % footer = "Mutopia-2006/MONAT/TAG-REFNR"
 

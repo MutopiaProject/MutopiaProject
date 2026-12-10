@@ -15,7 +15,7 @@
   copyright = "Creative Commons Attribution-ShareAlike 3.0"
   source = "Bach Gesellschaft"
   opus = "BWV 536"
-  lastupdated = "2007-04-07 Dimanche de Pâques"
+  lastupdated = "2007-04-07" % Dimanche de Pâques
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Prélude et fugue en la majeur"

@@ -10,7 +10,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2008/Jan/05"
+ lastupdated = "2008-01-05"
 
  title = "Allein Gott in der Höh' sei Ehr'"
  subtitle = "a 2 Clav. e Pedale"

@@ -17,7 +17,7 @@
  copyright = "Public Domain"
  maintainer = "Mojca Bozic"
  maintainerEmail = "mojca.bozic@guest.arnes.si"
- lastupdated = "2006/January/30"
+ lastupdated = "2006-01-30"
 }
 
      melody = \relative c' {

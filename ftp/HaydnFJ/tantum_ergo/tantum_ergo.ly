@@ -16,7 +16,7 @@
   enteredby = "Giorgio Vicario"
   maintainer = "Gorgio Vicario"
   maintainerEmail = "katobleto@yahoo.com"
-  lastupdated = "2008/2/4"
+  lastupdated = "2008-02-04"
   copyright = "Public Domain"
   mutopiacomposer = "HaydnFJ"
   mutopiainstrument = "Voice (SATB)"
