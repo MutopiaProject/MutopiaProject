@@ -8,7 +8,7 @@
   mutopiacomposer = "BenoitP"
   mutopiainstrument = "Three Voices and Organ"
   mutopiastyle = "Hymn"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "krvbr@yahoo.co.uk"
   lastupdated = "2009-02-26"

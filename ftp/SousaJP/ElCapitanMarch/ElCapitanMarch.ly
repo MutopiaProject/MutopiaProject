@@ -22,7 +22,7 @@
  style = "March"
  maintainer = "Benjamin Bloomfield"
  maintainerEmail = "bhb123@gmail.com"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  lastupdated = "2005-11-19"
 
  footer = "Mutopia-2005/11/20-600"

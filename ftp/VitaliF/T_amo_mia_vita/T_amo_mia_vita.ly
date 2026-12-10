@@ -10,7 +10,7 @@
 	mutopiainstrument = "Voice (SS), Basso Continuo"
 	source = "Concerto di Filippo Vitali madrigali et altri generi di canti a 1. 2. 3. 4. 5. & 6. voci, Libro primo, Venezia: Bartolomeo Magni, 1629"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

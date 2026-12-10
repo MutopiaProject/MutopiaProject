@@ -7,7 +7,7 @@
  date = "1694"
  source = "IMSLP"
  style = "Baroque"
- license = "Creative Commons Attribution 4.0"
+ license = "CC-BY-4.0"
  maintainer = "Michael Fischer v. Mollard"
  maintainerEmail = "konfusator@gmail.com"
  title = " Canon per 3 Violini e Basso"

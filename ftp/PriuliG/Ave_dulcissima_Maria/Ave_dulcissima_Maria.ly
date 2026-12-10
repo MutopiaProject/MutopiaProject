@@ -9,7 +9,7 @@
 	date = "1625"
 	source = "Raccolta di Leonardo Simonetti. - Ghirlanda sacra scielta da diuersi Eccellentissimi Compositori de uarij Motetti à Voce sola Libro Primo Opera Seconda per Leonardo Simonetti Musico nella Capella del Ser.mo Prencipe di Venezia in S. Marco. - Stampa del Gardano. In Venezia 1625."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

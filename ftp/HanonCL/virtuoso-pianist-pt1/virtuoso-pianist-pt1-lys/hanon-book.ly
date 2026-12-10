@@ -10,7 +10,7 @@
   mutopiacomposer = "HanonCL"
   mutopiainstrument = "Piano"
   source = "Schirmer, 1900"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Steve Taylor and Javier Ruiz-Alma"
   maintainerEmail = "javier (at) ruiz-alma.com"
 

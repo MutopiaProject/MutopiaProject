@@ -12,7 +12,7 @@
   instrument = "Guitar"
   opus = "Op. 4, No. 4"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 

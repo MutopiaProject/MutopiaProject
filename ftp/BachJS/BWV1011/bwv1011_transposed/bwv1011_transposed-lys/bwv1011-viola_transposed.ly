@@ -15,7 +15,7 @@
 	mutopiainstrument = "Cello"
 	source = "Werner Icking"
 	style = "Baroque"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Sébastien Manen"
 	maintainerEmail = "sebastien(dot)bugzilla(at)gmail(dot)com"
 	lastupdated = "2017-11-28"

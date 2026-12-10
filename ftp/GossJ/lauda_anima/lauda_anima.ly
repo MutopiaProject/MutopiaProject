@@ -4,7 +4,7 @@
 	mutopiatitle = "Lauda Anima (hymntune)"
 	mutopiacomposer = "GossJ"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1869"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

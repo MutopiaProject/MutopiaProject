@@ -12,7 +12,7 @@
   mutopiainstrument = "Harpsichord, Piano"
   source = "Unknown"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Felix Braun"
   maintainerEmail = "fbraun@atdot.org"
 

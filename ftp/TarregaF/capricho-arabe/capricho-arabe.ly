@@ -5,7 +5,7 @@
   mutopiacomposer = "TarregaF"
   mutopiainstrument = "Guitar"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   source = "Valencia: Antich y Tena"
   % From Boije 827
   date = "1892"

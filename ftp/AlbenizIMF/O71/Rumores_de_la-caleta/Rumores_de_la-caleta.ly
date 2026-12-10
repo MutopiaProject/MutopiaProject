@@ -13,7 +13,7 @@
   subsubtitle = \markup {"No. 6 from" \italic "Recuerdos de viaje"}
   composer = "Isaac Albéniz (1860-1909)"
   opus = "Op. 71, No. 6"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
  mutopiatitle = "Rumores de la Caleta"
  mutopiacomposer = "AlbenizIMF"
  mutopiaopus = "71"
@@ -21,7 +21,6 @@
  date = "1887"
  source = "Union Musical Española"
  style = "Romantic"
- copyright = "Public Domain"
  maintainer = "David Surtees"
  maintainerEmail = "mutopia@davidsurtees.com"
  maintainerWeb = "http://www.davidsurtees.com"

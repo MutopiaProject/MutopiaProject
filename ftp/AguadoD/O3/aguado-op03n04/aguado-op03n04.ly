@@ -12,7 +12,7 @@
   mutopiacomposer = "AguadoD"
   mutopiainstrument = "Guitar"
   mutopiatitle = "8 Petites Pièces for Guitar, No. 4"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 

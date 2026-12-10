@@ -24,7 +24,7 @@
   subsubtitle = "(1890)"
   composer     = "Érik Satie (1866-1925)"
   style        = "Avant-garde"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Frédéric Duperray"
   lastupdated  = "2016-08-12"
   date         = "1890"

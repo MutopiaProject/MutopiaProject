@@ -18,7 +18,7 @@ mutopiainstrument="Cello"
 date="2015"
 source="Typeset from the manuscript by permission of the composer's estate"
 style="Modern"
-license="Creative Commons Attribution 4.0"
+license="CC-BY-4.0"
 maintainer="Silas Brown"
 maintainerWeb="http://ssb22.user.srcf.net/"
 

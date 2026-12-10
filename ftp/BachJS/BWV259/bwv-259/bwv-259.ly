@@ -13,7 +13,7 @@
     mutopiaopus = "BWV 259"
     source = "Johann Philipp Kirnberger, Carl Philipp Emanuel Bach"
     style = "Baroque"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
     maintainerEmail = "tomasz@tomasztokarski.com"
     maintainerWeb = "http://tomasztokarski.com"
 

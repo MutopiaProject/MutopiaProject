@@ -11,7 +11,7 @@
 	date = "1615"
 	source = "Raccolta di Gio. Battista Bonometti bergamasco. - Parnassus Musicus Ferdinandaeus in quo Musici nobilissimi, quà suavitate, quà arte prorsus admirabili & diuina ludunt: 1. 2. 3. 4. 5. Vocum. A Joanne Baptista Bonometti Bergomate Serenissimi Ferdinandi Archiducis Austriae, &c. Musico congestus, eidemque Serenissimo in grati animi symbolum dicatus, & consecratus. Cum Privilegio."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

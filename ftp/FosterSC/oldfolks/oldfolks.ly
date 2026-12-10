@@ -31,7 +31,7 @@ It's technically correct, just aesthetically awkward.
   date = "1851"
   source ="Gems of The Season (arranged for guitar by W.L. Hayden) Boston: Ditson & Co., Oliver, 1881. Library of Congress http://memory.loc.gov/cgi-bin/ampage?collId=mussm&fileName=sm/sm1881/01900/01976/mussm01976.db&recNum=0&itemLink=h?ammem/mussm:@field(NUMBER+@band(sm1881+01976))&linkText=0"
   style = "Folk" 
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Louie van Bommel"
   
  footer = "Mutopia-2009/03/09-1641"

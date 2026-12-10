@@ -8,7 +8,7 @@
  date = "1874-76 - rescored by Grieg 1886"
  source = "Kunkel Brothers 1891"
  style = "Romantic"
- license = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Deborah Lowrey"
  maintainerEmail = "drlowrey@karmaresources.com"
  maintainerWeb = "http://www.karmaresources.com/"

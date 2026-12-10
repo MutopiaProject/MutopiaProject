@@ -7,7 +7,7 @@
 
 	arranger = "W. H. Monk (1823--1889)"
 	style = "Hymn"
-	license = "Public Domain"
+	license = "CC-PDDC"
 
 	mutopiaarranger = "W. H. Monk (1823-1889)"
 	mutopiacomposer = "Anonymous"

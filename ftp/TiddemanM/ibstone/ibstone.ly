@@ -4,7 +4,7 @@
 	mutopiatitle = "Ibstone (hymntune)"
 	mutopiacomposer = "TiddemanM"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1875"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

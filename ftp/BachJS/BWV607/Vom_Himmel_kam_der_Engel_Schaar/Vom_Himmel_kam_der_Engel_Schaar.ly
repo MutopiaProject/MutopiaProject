@@ -13,7 +13,7 @@
   piece = "" 
   instrument = ""
   composer = "Johann Sebastian Bach (1685-1750)"
-  copyright = "Creative Commons Attribution-ShareAlike 2.5"
+  license = "CC-BY-SA-2.5"
   source = "J.S. Bach, 2e cahier de chorals variés, n° 9, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils. et Bach-Gesellschaft Edition, band 25, 1878"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"

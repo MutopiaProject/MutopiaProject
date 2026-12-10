@@ -7,7 +7,7 @@
  mutopiainstrument = "Violin"
  source = "Facsimile from 1685 edition of Playford's Division Violin, Bodleian Library"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Allen Garvin"
  maintainerEmail = "allen.garvin@dal.tribalddb.com"
  maintainerWeb = "http://agarvin.nitfol.com"

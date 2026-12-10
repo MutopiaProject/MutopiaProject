@@ -10,7 +10,7 @@
         mutopiainstrument = "Harpsichord"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition / Ernst Naumann 1890"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "H. Gillis"
         maintainerEmail = "canoeguy2005 - yahoo.ca"
 	

@@ -4,7 +4,7 @@
 	mutopiatitle = "St. Theodulph (hymntune)"
 	mutopiacomposer = "TeschnerM"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1615"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

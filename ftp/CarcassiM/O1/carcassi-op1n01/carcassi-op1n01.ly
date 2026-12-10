@@ -12,7 +12,7 @@
   mutopiaopus = "Op. 1 No. 1"
   mutopiainstrument = "Guitar"
   mutopiatitle = "Trois Sonatines, No. 1"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 

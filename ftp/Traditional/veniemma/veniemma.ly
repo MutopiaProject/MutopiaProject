@@ -4,7 +4,7 @@
 	mutopiatitle = "Veni Emmanuel (hymntune)"
 	mutopiacomposer = "Traditional"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1856"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

@@ -4,7 +4,7 @@
 	mutopiatitle = "More Love to Thee (hymntune)"
 	mutopiacomposer = "DoaneWH"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1870"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

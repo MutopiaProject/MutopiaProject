@@ -18,7 +18,7 @@
   source = "Manuscript, late 18th Century"
   %% see http://imslp.org/wiki/Romance_and_Rond%C3%B2_for_Doublebass_and_Orchestra_%28Keyper,_Franz_Joseph%29
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Valentin Villenave"
   maintainerEmail = "valentin@villenave.net"
   maintainerWeb = "http://valentin.villenave.net"

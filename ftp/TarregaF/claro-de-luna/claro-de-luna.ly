@@ -20,7 +20,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain" 
+ license = "CC-PDDC" 
 
  mutopiacomposer = "TarregaF"
  mutopiatitle = "Claro de Luna (Beethoven's Moonlight Sonata)"

@@ -24,7 +24,7 @@
 	date = "19th Century"
 	source = "The University Society, 1909"
 	style = "Romantic"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
 	lastupdated = "2006-12-06"

@@ -121,7 +121,7 @@ StemII ={ \relative c' {
 
   source            = "P.J. Tonger Musik Verlag, 19th century"
   style             = "Baroque"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@hotmail.com"
  

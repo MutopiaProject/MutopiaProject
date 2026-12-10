@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voice (Bass), Basso Continuo"
 	source = "18th century manuscript, Museo internazionale e biblioteca della musica di Bologna"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

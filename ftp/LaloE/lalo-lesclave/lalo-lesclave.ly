@@ -16,7 +16,7 @@
 	poet = "Théophile Gautier (1811–1872)"
 	arranger = " "
 	opus = " "
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 
 	%mutopia-specific headers:
 	mutopiatitle = "L'Esclave"

@@ -23,7 +23,7 @@
         mutopiainstrument = "Violins and Cello"
         style = "Baroque"
         source = "Photocopy of Autograph"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "Hajo Dezelski"
         maintainerEmail = "dl1sdz (at) gmail.com"
 	

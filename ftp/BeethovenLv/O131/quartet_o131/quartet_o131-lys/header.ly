@@ -9,7 +9,7 @@
  date				= "March 1826"
  source				= "Eulenburg, 1911"
  style				= "Romantic"
- copyright			= "Creative Commons Attribution-ShareAlike 2.5"
+ license			= "CC-BY-SA-2.5"
  maintainer			= "Will Oram"
  maintainerEmail	= "spamguy@foxchange.com"
  maintainerWeb		= "http://spamguy.blog-city.com"

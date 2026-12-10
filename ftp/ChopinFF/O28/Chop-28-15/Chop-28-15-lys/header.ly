@@ -26,7 +26,7 @@
     maintainer = "Magnus Lewis-Smith"
     maintainerEmail = "mlewissmith@users.sourceforge.net"
     maintainerWeb = "http://magware.sourceforge.net/"
-    license = "Public Domain"
+    license = "CC-PDDC"
     lastupdated = "2015-01-15"  %Update to LilyPond v2.18.2 (Javier Ruiz-Alma)
 
  footer = "Mutopia-2015/01/16-471"

@@ -6,7 +6,7 @@
   title = "Pavane"
   opus = "Op. 50"
   composer = "Gabriel Fauré"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   source = "Paris: J. Hamelle, 1901. Plate J. 4727 H."
   maintainer = "Gabriel Hondet"
   style = "Romantic"

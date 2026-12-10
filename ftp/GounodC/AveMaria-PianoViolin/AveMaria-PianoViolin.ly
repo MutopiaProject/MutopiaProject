@@ -10,7 +10,7 @@
 
   maintainer = "Yann Leprince"
   maintainerEmail = "yann (dot) leprince (at) ylep (dot) fr"
-  license = "Public Domain"
+  license = "CC-PDDC"
 
   mutopiatitle = "Ave Maria: Meditation on the First Prelude in C by J. S. Bach"
   mutopiacomposer = "GounodC"

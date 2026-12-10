@@ -32,7 +32,7 @@
 
     maintainer = "Javier Ruiz-Alma"
     maintainerEmail = "javier (at) ruiz-alma.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Sonata No. 1 (2nd Movement: Adagio)"
     mutopiaopus = "Op. 2, No. 1"

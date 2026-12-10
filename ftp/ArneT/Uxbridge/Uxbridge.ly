@@ -13,7 +13,7 @@
 	source = "Methodist Hymn Book, 1933, No. 648"
 	metre = "8.8.8.8. D."
 	meter = "8.8.8.8. D."
-	license = "Public Domain"
+	license = "CC-PDDC"
 	style = "Hymn"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"

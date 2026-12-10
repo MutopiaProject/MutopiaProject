@@ -15,7 +15,7 @@ mystaffsize = #20
 	date = ""
 	source = "manuscript, Duben collection"
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Martin Straeten"
 	maintainerEmail = "martin.straeten@gmx.de"
 }

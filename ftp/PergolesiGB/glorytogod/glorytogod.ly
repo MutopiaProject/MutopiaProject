@@ -23,7 +23,7 @@
  date = "1700s"
  source = "G Shirmer, Inc., 1904"
  style = "Classical"
- license = "Creative Commons Attribution-ShareAlike 4.0"
+ license = "CC-BY-SA-4.0"
  maintainer = "Robinson Tryon"
  maintainerEmail = "robinson.tryon@alum.dartmouth.org"
 

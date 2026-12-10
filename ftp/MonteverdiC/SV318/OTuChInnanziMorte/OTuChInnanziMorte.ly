@@ -15,7 +15,7 @@
   mutopiainstrument = "Voice (Bass), Reed Organ"
   mutopiapoet = "Alessandro Striggio the Younger"
   mutopiatitle = "O tu ch'innanzi morte (L'Orfeo)"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "L'ORFEO / FAVOLA / IN MVSICA / DA CLAVDIO MONTEVERDE / MAESTRO DI CAPELLA / DELLA SERENISS. REPVBLICA. / RAPPRESENTATA IN MANTOVA / L'Anno 1607. Et novamente Ristampata. / IN VENETIA M D C X. V. / Appresso Riccardo Amadino. (IMSLP51366-PMLP21363, IMSLP30835-PMLP21363)"
   style = "Baroque"
   footer = "Mutopia-2019/07/13-2246"

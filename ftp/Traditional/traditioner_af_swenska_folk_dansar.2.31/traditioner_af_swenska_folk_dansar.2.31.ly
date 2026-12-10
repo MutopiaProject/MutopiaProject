@@ -20,7 +20,7 @@
     mutopiacomposer = "Traditional"
     mutopiainstrument = "Piano"
     style = "Folk"
-    copyright = "Creative Commons Attribution 2.5"
+    license = "CC-BY-2.5"
     maintainer = "Erik Sjölund"
     maintainerEmail = "erik.sjolund@gmail.com"
 

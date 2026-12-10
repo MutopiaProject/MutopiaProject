@@ -22,7 +22,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "BeethovenLv"
  mutopiatitle = "Symphony No. 5 - Movement 1"

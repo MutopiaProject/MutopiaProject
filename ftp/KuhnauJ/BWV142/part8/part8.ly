@@ -5,7 +5,7 @@
   mutopiacomposer = "KuhnauJ"
   mutopiainstrument = "Voice (SATB)"
   style = "Classical"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Robert de Vries"
   maintainerEmail = "rhdv@xs4all.nl"
   lastupdated = "2002-10-10"

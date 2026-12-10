@@ -13,7 +13,7 @@
   
   maintainer = "Knute Snortum"
   maintainerEmail = "knute (at) snortum (dot) net"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   
   mutopiatitle = "Albumblatt in E minor"
   mutopiaopus = "Op 12, No 7"

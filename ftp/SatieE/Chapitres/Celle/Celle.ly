@@ -6,7 +6,7 @@
   subtitle     = "Celle qui parle trop"
   composer     = "Erik Satie (1866-1925)"
   style        = "Avant-garde"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
   lastupdated  = "2015-05-15"
   date         = "1913"

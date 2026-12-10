@@ -16,7 +16,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "LutkinPC"
  mutopiatitle = "The Lord Bless You and Keep You"

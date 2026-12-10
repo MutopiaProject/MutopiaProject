@@ -8,7 +8,7 @@
   composer = "arr. and harm. J.S. Bach (1685-1750)"
   source = "Kalmus K03047"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Ricky Marshall"
   maintainerEmail = "rickythesk8r@verizon.net"
   moreInfo = "Melody from Erfurt Enchiridia, 1524"

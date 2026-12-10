@@ -14,7 +14,7 @@
      mutopiainstrument = "Organ"
      mutopiacomposer = "TitelouzeJ"
      style = "Baroque"
-     license = "Public Domain"
+     license = "CC-PDDC"
      source = "Edition Schott 1869 - Alexandre Guilmant"
      opus = ""
      enteredby = "Gérard Gréco"

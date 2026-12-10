@@ -13,7 +13,7 @@
    date = "1833"
    source = "Leipzig: Breitkopf & Härtel, 1874-82. Plate M.B. 110."
    style = "Romantic"
-   copyright = "Creative Commons Attribution-ShareAlike 4.0"
+   license = "CC-BY-SA-4.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
 

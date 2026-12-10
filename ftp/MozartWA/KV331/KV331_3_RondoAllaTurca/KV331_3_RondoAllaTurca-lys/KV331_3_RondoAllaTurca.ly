@@ -9,7 +9,7 @@
   mutopiainstrument = "Piano"
   mutopiaopus = "KV 331"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "IMSLP"
 
   maintainer = "Rune Zedeler and Chris Sawer"

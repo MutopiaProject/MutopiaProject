@@ -71,7 +71,7 @@ mutopiainstrument="Flute, and 'Cello or Guitar"
 date="December 2008"
 style="Romantic"
 source="Typeset from the manuscript by permission of the composer"
-copyright="Creative Commons Attribution 3.0"
+license="CC-BY-3.0"
 maintainer="Silas Brown"
 maintainerWeb="http://ssb22.user.srcf.net/"
 

@@ -23,7 +23,7 @@
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiatitle = "Pesnya varyazhskogo gostya [Song of the Varangian Guest] (Sadko)"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Н. Римский-Корсаков / САДКО / опера-былина / клавир / издательство • музыка • / ленинградское отделение / 1975 (IMSLP517386)"
   % IMSLP 517386, p.231
   style = "Romantic"

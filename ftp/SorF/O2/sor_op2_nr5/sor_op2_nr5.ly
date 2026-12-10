@@ -3,7 +3,7 @@
 \header {
  title = "Valse"
  composer = "Fernando Sor"
- copyright = "Creative Commons BY-SA 2.5"
+ license = "CC-BY-SA-2.5"
  mutopiatitle = "Six Divertissements op. 2 n�5 Valse"
  mutopiacomposer = "SorF"
  mutopiaopus = "O 2"
@@ -11,7 +11,6 @@
  date = "18xx"
  source = "Simrock Berlin 19th century edition"
  style = "Romantic"
- copyright = "Creative Commons Attribution-ShareAlike 2.5"
  maintainer = "Mark Van den Borre"
  maintainerEmail = "mark@markvdb.be"
  maintainerWeb = "http://markvdb.be"

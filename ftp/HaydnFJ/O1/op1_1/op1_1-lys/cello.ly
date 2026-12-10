@@ -17,7 +17,7 @@
   date = "ca. 1757-62"
   source = "Trautwein & Comp, Berlin"
   style = "Classical"
-  license = "Creative Commons Attribution 4.0"
+  license = "CC-BY-4.0"
   maintainer = "Urs Metzger"
 
  footer = "Mutopia-2018/02/08-2213"

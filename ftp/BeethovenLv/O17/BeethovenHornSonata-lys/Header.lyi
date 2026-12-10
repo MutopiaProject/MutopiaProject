@@ -13,7 +13,7 @@
   %webpage: http://www.beethoven-haus-bonn.de/sixcms/detail.php?id=2257&template=werkseite_digitales_archiv_de&_eid=2235&_ug=Klavier%20und%20ein%20weiteres%20Instrument&_werkid=17&_mid=Werke%20Ludwig%20van%20Beethovens&_seite=1
   source = "Mollo 1801"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"

@@ -15,7 +15,7 @@
   mutopiainstrument = "Voice and Piano"
   source = "Hamelle, 1891"
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Ludovic Sardain"
   maintainerEmail = "ludovicsardain@hotmail.com"
   lastupdated = "2015-09-19"

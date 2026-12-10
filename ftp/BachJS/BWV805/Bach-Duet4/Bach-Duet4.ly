@@ -11,7 +11,7 @@
 	mutopiaopus = "BWV 805"
 	style = "Baroque"
 	source = "Bach-Gesellschaft Edition / Ernst Naumann 1890"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "H. Gillis"
 	maintainerEmail = "canoeguy2005 - yahoo.ca"
 	

@@ -14,7 +14,7 @@
   % IMSLP #83958
   source = "G. Morosini & Co., 1882. The Crown Edition."
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Masamichi Hosoda"
   maintainerEmail = "trueroad@trueroad.jp"
   maintainerWeb = "http://www.trueroad.jp/"

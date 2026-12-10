@@ -21,7 +21,7 @@
    date = "1976"
    source = "Composer"
    style = "Jazz"
-   copyright = "Creative Commons Attribution-ShareAlike 2.5"
+   license = "CC-BY-SA-2.5"
    maintainer = "Stephen C. Doonan"
    maintainerEmail = "xscd@xscd.com"
    maintainerWeb = "http://www.xscd.com/pub/music/"

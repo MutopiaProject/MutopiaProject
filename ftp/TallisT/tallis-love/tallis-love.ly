@@ -11,7 +11,7 @@
   poet = "John 14: 15-17"
   style = "Renaissance"
   source = "not known"
-  license = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "Stan Sanderson"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"

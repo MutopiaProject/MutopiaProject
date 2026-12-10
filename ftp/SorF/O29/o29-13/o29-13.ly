@@ -12,7 +12,7 @@
 %  poet = "Poet"
 %  texttranslator = "Translator"
 % copyright = "Creative Commons \\texttt{http://creativecommons.org}"
- license = "Creative Commons Attribution-ShareAlike 4.0"
+ license = "CC-BY-SA-4.0"
  enteredby = "Steve Shorter"
  mutopiatitle = "Opus 29, No. 13"
  mutopiacomposer = "SorF"

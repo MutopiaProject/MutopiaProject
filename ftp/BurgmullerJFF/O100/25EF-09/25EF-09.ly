@@ -8,7 +8,7 @@
   piece             = "25 Etudes faciles"
   opus              = "Opus 100."
   meter             = "Allegro vivace"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "La Chasse"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

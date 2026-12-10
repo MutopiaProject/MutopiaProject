@@ -6,7 +6,7 @@
   composer = "W. A. Mozart"
   opus = "KV250"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Leipzig: Breitkopf & Härtel, n.d. Plate Orch.B. 4390. (IMSLP #54423)"
   date = "21.7.1776"
   maintainer = "Felix Janda"

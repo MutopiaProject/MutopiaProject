@@ -26,7 +26,7 @@
 
     maintainer = "Javier Ruiz-Alma"
     maintainerEmail = "javier (at) ruiz-alma.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Prélude 1: Danseuses de Delphes"
     mutopiaopus = "CD 125; L.117"

@@ -25,7 +25,7 @@
     date = "1789"
     source = "Breitkopf und Härtel edition (1880s)"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Maurizio Tomasi"
     maintainerEmail = "zio_tom78@hotmail.com"
     

@@ -11,7 +11,7 @@
  date = "19th C."
  source = "N. Simrock, 1892"
  style = "Romantic"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Aron Fay"
  maintainerEmail = "mutopia.5.uigrad@spamgourmet.com"
  maintainerWeb = "http://www.uigrad.com/mutopia"

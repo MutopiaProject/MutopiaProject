@@ -15,7 +15,7 @@
   maintainer = "Anonymous"
   mutopiacomposer = "AbtF"
   mutopiainstrument = "Voice, Piano"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Practical Singing Tutor for All Voices, G.Schirmer, 1892. Ed: Max Spicker"
   moreinfo = "IMSLP-39796, PDF page 84.\nSee also: Франц АБТ / ШКОЛА ПЕНИЯ / Избранные / упражнения / для низких голосов / в сопровождении / фортепиано / Составитель Г. ТИЦ / ИЗДАТЕЛЬСТВО МУЗЫКА • МОСКВА 1965"
   style=Romantic

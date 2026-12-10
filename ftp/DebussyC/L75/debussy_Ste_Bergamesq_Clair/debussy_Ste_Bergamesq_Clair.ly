@@ -10,7 +10,7 @@
   sourceurltwo = "https://ks15.imslp.org/files/imglnks/usimg/d/d5/IMSLP83536-SIBLEY1802.12331.d9f9-39087013813482piano.pdf"
   % Plate E. 1404 F.  IMSLP #02907
   style = "Modern"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Keith OHara"
   title = "Suite Bergamasque – Clair de Lune"
   composer = "Claude Debussy"

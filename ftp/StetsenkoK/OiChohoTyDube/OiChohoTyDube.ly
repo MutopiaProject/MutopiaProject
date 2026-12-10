@@ -22,7 +22,7 @@
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "Spyrydon Cherkasenko"
   mutopiatitle = "Oi choho ty, dube [Oh, why do you oak]"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Хрестоматия / вокально- / педагогического / репертуара / ДЛЯ БАРИТОНА И БАСА / МУЗЫКАЛЬНОЕ УЧИЛИЩЕ / I — II КУРСЫ / СОСТАВИТЕЛЬ Г. АДЕН / ИЗДАТЕЛЬСТВО МУЗЫКА МОСКВА 1966"
   style = "Romanticism"
 }

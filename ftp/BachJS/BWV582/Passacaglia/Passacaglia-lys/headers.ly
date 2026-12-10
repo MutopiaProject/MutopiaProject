@@ -4,7 +4,7 @@
  mutopiainstrument = "String Quartet"
  date = "1706?-1713?"
  source = "MutopiaProject.org, ID# Mutopia-2006/04/21-741 set by Urs Metzger"
- copyright = "Creative Commons Attribution 3.0"
+ license = "CC-BY-3.0"
  style = "Baroque"
  maintainer = "Carl M. Bolstad"
  maintainerEmail = "carl.bolstad@gmail.com"

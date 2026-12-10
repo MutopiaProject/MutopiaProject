@@ -16,7 +16,7 @@
   date = "1731"
   source = "Bach-Gesellschaft"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Carl Bolstad"
   maintainerEmail = "ordinaryguy AT  zipcon. DOT net"
   maintainerWeb = " "

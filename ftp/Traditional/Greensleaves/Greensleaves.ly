@@ -8,7 +8,7 @@
     mutopiainstrument = "Lute, Guitar, Vihuela"
     mutopiasource = "Unknown"
     style = "Renaissance"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Aaron Fontaine"
     maintainerEmail = "afontain@d.umn.edu"
 

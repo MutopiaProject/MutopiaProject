@@ -14,7 +14,7 @@
   date = "1791"
   style = "Classical"
   meter = "Allegro Assai."
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"

@@ -40,7 +40,7 @@
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "Lorenzo da Ponte"
   mutopiatitle = "Notte e giorno (Don Giovanni)"
-  license = "Public Domain"
+  license = "CC-PDDC"
   source = "Ed. 191 / DON GIOVANNI / An Opera in Two Acts / Libretto by / LORENZO DA PONTE / Music by / W. A. MOZART / VOCAL SCORE / Including Secco Recitatives / English version by / NATALIE MACFARREN / With an Essay on the / story of the Opera by / H. E. KREHBIEL / G. SCHIRMER, Inc., NEW YORK (IMSLP68957-PMLP36804)"
   style = "Classical"
   footer = "Mutopia-2019/07/12-2244"

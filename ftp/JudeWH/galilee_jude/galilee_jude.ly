@@ -4,7 +4,7 @@
 	mutopiatitle = "Galilee (hymntune)"
 	mutopiacomposer = "JudeWH"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1874"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

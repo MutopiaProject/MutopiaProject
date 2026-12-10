@@ -7,7 +7,7 @@
    mutopiainstrument = "Organ"
    source = " Peters 8660 & Autograph"
    style = "Baroque"
-   copyright = "Public Domain"
+   license = "CC-PDDC"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
    lastupdated = "2006-05-26"

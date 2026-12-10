@@ -13,7 +13,7 @@
  date = "1721-2"
  source = "Handel's Werke (1859)"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "David Maddock"
  maintainerEmail = "d.maddock1@home.com"
  maintainerWeb = "http://members.home.net/d.maddock1"

@@ -11,7 +11,7 @@
   mutopiaopus = "BWV 997"
   mutopiainstrument = "Guitar"
   style = "Baroque"
-  copyright = "Public Domain"
+  license   = "CC-PDDC"
   maintainer = "Ian C. Williamson"
   maintainerEmail = "iwilliamson@home.com"
   source = "Transcribed by ear"

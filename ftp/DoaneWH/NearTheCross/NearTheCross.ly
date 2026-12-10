@@ -29,7 +29,7 @@ global =
 	date = "1869"
 	source = "CyberHymnal"
 	style = "Hymn"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Jefferson dos Santos Felix"
 	maintainerEmail = "jsfelix@gmail.com"
 

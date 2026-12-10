@@ -1805,12 +1805,12 @@ lefthand = { \relative c' {
 	date = "1892"
 	source = "Bosworth & Co. 1896; Universal Edition 1910"
 	style = "Romantic"
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Petro Kostandy"
 	maintainerEmail = "pmkost-at-gmail-dot-com"
 	
 	lastupdated = \newdate
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 
 	% Footer, tagline, and copyright blocks are included here for reference
 	% and spacing purposes only.  There's no need to change these.

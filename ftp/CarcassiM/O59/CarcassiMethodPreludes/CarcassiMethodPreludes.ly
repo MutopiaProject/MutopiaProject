@@ -16,7 +16,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "CarcassiM"
  mutopiatitle = "Preludes in Progressive Keys from Méthode complète pour Guitare"

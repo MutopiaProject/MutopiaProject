@@ -8,7 +8,7 @@
   mutopiainstrument = "Guitar"
   opus = "Op. 35 No. 24"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   source = "N. Simrock"
   % From Boije 481-2, enscribed "Bonn Chez N. Simrock"
   date = "1828"

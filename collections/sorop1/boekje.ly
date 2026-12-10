@@ -26,6 +26,7 @@ Mark Van den Borre <mark@markvdb.be>
   date = "1820s"
   source = "Golden Music Press/GFA/Frederic Noad facsimile edition"
   style = "Classical"
+  license = "CC-BY-SA-1.0"
   copyright = "Enjoy and share this music under the terms of the Creative Commons BY/SA license. See p.7 for details."
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"

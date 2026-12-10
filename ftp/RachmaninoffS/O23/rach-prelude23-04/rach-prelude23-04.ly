@@ -66,7 +66,7 @@
   opus = "Op. 23, No 4"
   date = "1903"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   source = "IMSLP - Muzyka and Gutheil editions"
 
   maintainer = "Abel Cheung"

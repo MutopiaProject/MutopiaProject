@@ -10,7 +10,7 @@
   mutopiainstrument = "Piano"
   style = "Baroque"
   enteredby = "Steve Dunlop"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Steve Dunlop"
   % updated by Francisco Vila <paconet.org@gmail.com>, 2014
   % Music: public domain; Fingering copyright 2004 Steven J. Dunlop and licensed via GFDL and CC-ASAL

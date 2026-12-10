@@ -180,7 +180,7 @@
 		 mutopiacomposer = "Rimsky-KorsakovN"
 		 mutopiainstrument = "Piano"
 		 style = "Romantic"
-		 copyright = "Public Domain"
+		 license = "CC-PDDC"
 		 maintainer = "Lespinasse Roman"	
 		 maintainerEmail = "lespinasseroman@gmail.com"
 		 source = "Transcription"

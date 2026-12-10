@@ -8,7 +8,7 @@
   date = "1874"
   source = "Friedrich Schreiber, 1875"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Adriane C. Fox"
   maintainerEmail = "AdriCFox(@)usca.edu"
 

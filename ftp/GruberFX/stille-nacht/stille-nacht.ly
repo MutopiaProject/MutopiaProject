@@ -10,7 +10,7 @@
 	%source = "http://www.oberndorf.co.at/museum/StilleNacht/images/altenoten.jpg"
 	source = "http://www.mutopiaproject.org/ftp/GruberFX/altenoten.jpg"
 	style = "Hymn"
-	copyright = "Creative Commons Attribution-ShareAlike 2.0"
+	license = "CC-BY-SA-2.0"
 	maintainer = "Daniel Widyanto"
 	maintainerEmail = "kunilkuda@gmail.com"
 	lastupdated = "2005-01-21"

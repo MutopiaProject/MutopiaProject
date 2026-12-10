@@ -4,7 +4,7 @@
 	mutopiatitle = "Dundee (hymntune)"
 	mutopiacomposer = "Anonymous"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1615"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

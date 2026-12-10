@@ -1,7 +1,7 @@
 \header {
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
-  copyright = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"bach-praeludium-10.ly"
   title = 	"Praeludium 10"
   opus = 	"BWV 928"

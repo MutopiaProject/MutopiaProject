@@ -9,7 +9,7 @@
     mutopiainstrument = "Horn Duet"
     source = "See the collection's information page"
     style = "Classical"
-    license = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Han-Wen Nienhuys"
     maintainerEmail = "hanwen@xs4all.nl"
 

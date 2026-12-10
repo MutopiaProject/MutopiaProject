@@ -26,7 +26,7 @@
 
     maintainer = "Glen Larsen"
     maintainerEmail = "glenl.glx at gmail.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Prelude Op. 23, No. 8"
     mutopiaopus = "Op. 23"

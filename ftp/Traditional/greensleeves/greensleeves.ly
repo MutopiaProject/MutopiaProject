@@ -6,7 +6,7 @@
   mutopiatitle = "Greensleeves (hymntune)"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Voice (SATB)"
-  license = "Public Domain"
+  license = "CC-PDDC"
   date = ""
   maintainer = "Steve Dunlop"
   maintainerWeb = "http://www.nerstrand.net"

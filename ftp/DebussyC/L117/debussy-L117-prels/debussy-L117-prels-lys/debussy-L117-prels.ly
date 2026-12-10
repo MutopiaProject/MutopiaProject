@@ -22,7 +22,7 @@
      mutopiaopus = "CD 125; L.117"
      mutopiacomposer = "DebussyC"
      mutopiainstrument = "Piano"
-     license = "Creative Commons Attribution-ShareAlike 4.0"
+     license = "CC-BY-SA-4.0"
 
      %-- the collection has its own PieceID
      footer = "Mutopia-2017/11/06-2207"

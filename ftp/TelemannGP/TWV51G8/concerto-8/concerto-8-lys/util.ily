@@ -10,7 +10,7 @@
   date              = "ca. 1730"
   source            = "Manuscript, scanned by the Library of the Technical University of Darmstadt"
   style             = "Baroque"
-  license           = "Creative Commons Attribution-ShareAlike 4.0"
+  license           = "CC-BY-SA-4.0"
   maintainer        = "Elias Hernandis"
   maintainerEmail   = "eliashernandis@gmail.com"
   maintainerWeb     = "https://hernandis.me"

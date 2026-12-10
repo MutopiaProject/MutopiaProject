@@ -4,7 +4,7 @@
 	mutopiatitle = "Mit Freuden Zart (hymntune)"
 	mutopiacomposer = "Anonymous"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1556"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

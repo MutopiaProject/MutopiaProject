@@ -4,7 +4,7 @@
 	mutopiatitle = "Ein' Feste Burg (hymntune)"
 	mutopiacomposer = "LutherM"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1529"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

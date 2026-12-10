@@ -6,7 +6,7 @@
  date="1742"
  source="Manuscript, Bibliothèque de Versailles, 17xx"
  style="Baroque"
- copyright="Creative Commons Attribution 3.0"
+ license="CC-BY-3.0"
  maintainer="Nicolas Sceaux"
  maintainerEmail="nicolas.sceaux@free.fr"
  maintainerWeb="http://nicolas.sceaux.free.fr" 

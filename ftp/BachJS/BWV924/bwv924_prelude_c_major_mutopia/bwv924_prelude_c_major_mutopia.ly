@@ -35,7 +35,7 @@
         mutopiainstrument = "Clavier"
         style = "Baroque"
         source = "Bach-Gesellschaft, 1853"
-        copyright = "Creative Commons Attribution-ShareAlike 3.0"
+        license = "CC-BY-SA-3.0"
         maintainer = "JD Erickson"
         maintainerEmail = "erickson.jd@gmail.com"
  footer = "Mutopia-2007/05/20-978"

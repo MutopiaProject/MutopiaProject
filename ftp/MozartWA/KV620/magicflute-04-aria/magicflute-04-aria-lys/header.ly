@@ -12,7 +12,7 @@
   date = "1791"
   style = "Classical"
   source = "J. L. Peters 1875, C. F. Peters 18??, Lee & Walker 1870, North & Co. 1879"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"

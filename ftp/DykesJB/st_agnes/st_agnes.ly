@@ -4,7 +4,7 @@
 	mutopiatitle = "St. Agnes (hymntune)"
 	mutopiacomposer = "DykesJB"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1866"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

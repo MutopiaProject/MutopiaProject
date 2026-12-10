@@ -6,7 +6,7 @@
 	source = "Paris: H. Lemoine, 1911. Plate 20743 HL."
 	maintainer = "Mike Blackstock"
 	maintainerEmail = "mike (at) omet (dot) ca"
-	license = "Creative Commons Attribution-ShareAlike 4.0"
+	license = "CC-BY-SA-4.0"
 	mutopiatitle =  "Trio Sonata No. 12"
 	mutopiaopus =  "Op. 2"
 	mutopiacomposer =  "LoeilletJB"

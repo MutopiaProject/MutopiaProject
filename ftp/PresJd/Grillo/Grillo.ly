@@ -14,7 +14,7 @@
     source = \markup { "Petruccio" \italic " Tertio de Frottole"  " (1504)"}
     mutopiasource = "Petruccio Tertio de Frottole (1504)"
     style = "Renaissance"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     lastupdated = "2009-09-07"

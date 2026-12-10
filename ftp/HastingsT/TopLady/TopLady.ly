@@ -9,7 +9,7 @@
 	mutopiacomposer="HastingsT"
 
 	maintainer = "Peter  Chubb"
-	copyright= "Public Domain"	
+	license= "CC-PDDC"	
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	lastupdated = "2004-11-30"
         

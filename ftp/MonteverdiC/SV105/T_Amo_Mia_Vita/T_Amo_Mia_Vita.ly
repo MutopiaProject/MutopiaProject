@@ -10,7 +10,7 @@
 	date = "1605"
 	source = "Il Quinto Libro de Madrigali a cinque voci. Di Claudio Monteverde Maestro della Musica del Serenissimo Sig. Duca di Mantoa. Col Basso continuo per il Clavicembalo Chittarone od altro simile istromento, fatto particolarmente per li sei vltimi, & per li altri a beneplacito. Di nouo ristampato. - In Venetia, Appresso Ricciardo Amadino. 1608."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

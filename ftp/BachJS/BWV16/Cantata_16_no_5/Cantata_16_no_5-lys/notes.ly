@@ -30,7 +30,7 @@ global = { }
  date = "1726" 
  source = "Hauptmann, 1852. Bach Gesellschaft Volume 2." 
  style = "Baroque" 
- copyright = "Creative Commons Attribution 3.0" 
+ license = "CC-BY-3.0" 
  maintainer = "Ben Stewart" 
  maintainerEmail = "benjamin.james.stewart@gmail.com" 
 

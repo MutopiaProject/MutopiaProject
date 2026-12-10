@@ -19,7 +19,7 @@ first croatian woman compositor
   mutopiainstrument = "Piano"
   source = "Dora Pejacsevich' manuscript"
   style = "Romantic"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stjepan Brbot"
   maintainerEmail = "stjepan.brbot@zg.t-com.hr"
   lastupdated = "2007-10-15"

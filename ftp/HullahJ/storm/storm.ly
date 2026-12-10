@@ -19,7 +19,7 @@
   composer = \markup {\column {"John Hullah" "(1812-1884)"}}
   poet = \markup {\column {"Adelaide Procter" "(1825-1864)"}}
   instrument = ""  
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
   

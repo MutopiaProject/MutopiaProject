@@ -14,7 +14,7 @@
   mutopiaarranger = "Ross Keenum"
   source = "Mutopia Project"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Ross Keenum"
   maintainerEmail = "rosskeenum@gmail.com"
   lastupdated = "2008-10-20"

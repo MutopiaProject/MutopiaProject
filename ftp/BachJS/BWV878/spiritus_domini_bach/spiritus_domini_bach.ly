@@ -6,7 +6,7 @@
 	mutopiacomposer = "BachJS"
 	mutopiainstrument = "Voice (SATB)"
 	mutopiaopus = "BWV 878"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Kris Van Bruwaene"
 	maintainerEmail = "krvbr@yahoo.co.uk"
 	style = "Baroque"

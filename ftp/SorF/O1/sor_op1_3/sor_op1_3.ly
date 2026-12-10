@@ -22,7 +22,7 @@ Mark Van den Borre <mark@markvdb.be>
   date = "1820s"
   source = "Danish Royal Library early 19th Century edition"
   style = "Classical"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"

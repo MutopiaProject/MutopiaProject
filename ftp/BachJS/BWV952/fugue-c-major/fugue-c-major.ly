@@ -10,7 +10,7 @@
     mutopiasource = "Unknown"
 
     style = "Baroque"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Jacob Lee"
     maintainerEmail = "alphac@flashmail.com"
 

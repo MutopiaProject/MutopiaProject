@@ -20,7 +20,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson & Dennis Burns"
  maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
- license = "Public Domain"
+ license = "CC-PDDC"
 
  mutopiacomposer = "OlsonJJ"
  mutopiatitle = "Recuerdos de la Luna"

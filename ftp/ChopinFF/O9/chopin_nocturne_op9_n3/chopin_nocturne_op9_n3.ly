@@ -45,7 +45,7 @@
 
     maintainer = "Glen Larsen"
     maintainerEmail = "glenl.glx (at) gmail.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Nocturne No. 3"
     mutopiacomposer = "ChopinFF"

@@ -8,7 +8,7 @@
   opus              = "Opus 100."
   piece             = "25 Etudes faciles"
   meter             = "Andantino"
-  copyright         = "Public Domain"
+  license           = "CC-PDDC"
   mutopiatitle      = "La Pastorale"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

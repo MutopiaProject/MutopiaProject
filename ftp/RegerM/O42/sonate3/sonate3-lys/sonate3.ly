@@ -30,7 +30,7 @@
 	date = "1900"
 	source = "Jos. Aibl Verlag G.m.b.H Leipzig, 1900"
 	style = "Classical"
-	copyright = "Creative Commons Attribution 3.0"
+	license = "CC-BY-3.0"
 	maintainer = "Carl M. Bolstad"
 	maintainerEmail = "carl dot bolstad at gmail dot com"
 

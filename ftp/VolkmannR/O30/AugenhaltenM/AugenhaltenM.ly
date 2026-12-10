@@ -171,7 +171,7 @@ und küss sie auf den Mund.
  date = "1857" 
  source = "Leipzig : C. F. Peters, 1907" 
  style = "Romantic" 
- license = "Creative Commons Attribution 4.0" 
+ license = "CC-BY-4.0" 
  maintainer = "Klaus Rettinghaus" 
  lastupdated = "2017-07-07" 
  

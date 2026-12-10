@@ -230,7 +230,7 @@ in Todes -- not er -- hö -- re uns,
  date = "1791" 
  source = "Leipzig : C. F. Peters, 1907" 
  style = "Classical" 
- license = "Creative Commons Attribution 4.0" 
+ license = "CC-BY-4.0" 
  maintainer = "Klaus Rettinghaus" 
  lastupdated = "2014-03-01" 
  

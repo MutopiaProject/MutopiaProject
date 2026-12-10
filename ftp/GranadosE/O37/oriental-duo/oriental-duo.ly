@@ -15,7 +15,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
  maintainer = "Jeffrey Olson & Dennis Burns"
  maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
- license = "Creative Commons Attribution-ShareAlike 4.0"
+ license = "CC-BY-SA-4.0"
 
  mutopiacomposer = "GranadosE"
  mutopiatitle = "Danzas Españolas No. 2, Oriental"

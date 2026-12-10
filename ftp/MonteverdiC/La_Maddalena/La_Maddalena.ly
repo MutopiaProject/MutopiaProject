@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voices (SSATTB), Strings, Basso Continuo"
 	source = "Musiche de alcuni eccellentissimi Musici composte per la Maddalena, Sacra Rappresentazione di Gio. Battista Andreini Fiorentino. - Stampa del Gardano. Venetia 1617. Appresso Bartholomeo Magni."
 	style = "Baroque"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

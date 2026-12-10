@@ -13,7 +13,7 @@
 
     style = "Hymn"
     source = "Australian Hymn Book number 53"
-    license = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     lastupdated =	 "2016-10-19"  %-- Javier Ruiz-Alma

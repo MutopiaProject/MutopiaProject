@@ -16,7 +16,7 @@
     %%    piece = "Piece"
 
                                 % LILYPOND FOOTERS
-    license = "Public Domain"
+    license = "CC-PDDC"
     %footer = "0.05 (12 Aug 2004)"
     %%    tagline = "Tagline"
 

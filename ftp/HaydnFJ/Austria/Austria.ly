@@ -8,7 +8,7 @@
 
     style = "Hymn"
     source = "Book of Common Praise, 1908, number 280"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Peter Chubb"
     maintainerEmail = "mutopia@chubb.wattle.id.au"
     lastupdated =	 "2005-01-09"

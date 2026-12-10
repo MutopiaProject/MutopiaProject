@@ -10,7 +10,7 @@
   mutopiaopus = "B.130"
   mutopiainstrument = "Piano"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Romain Behar"
   maintainerEmail = "at gmail dot com (add first and last name at beginning)"
 

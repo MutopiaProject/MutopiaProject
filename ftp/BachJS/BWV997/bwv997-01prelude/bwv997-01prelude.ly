@@ -13,7 +13,7 @@
 	mutopiainstrument = "Lute, Guitar"
 	date = "ca.1740-41"
 	style = "Baroque"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	filename = "bmv997-01prelude.ly"
 	maintainer = "David Megginson"
 	maintainerEmail = "david@megginson.com"

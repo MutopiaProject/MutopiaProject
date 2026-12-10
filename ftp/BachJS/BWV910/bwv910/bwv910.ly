@@ -11,7 +11,7 @@
  mutopiainstrument = "Piano/Harpsichord/Clavichord"
  source = "Bach Gesellschaft Ausgabe, 1853"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Imre Polik"
  maintainerEmail = "imre@polik.net"
  maintainerWeb = "http://imre.polik.net"

@@ -11,7 +11,7 @@
   date = "1897"
   source = "ENOCH & Cie 1897"
   style = "Romantic"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Benjamin Intartaglia"
   maintainerEmail = "benjamin.intartaglia@wanadoo.fr"
   lastupdated = "2007-03-26"

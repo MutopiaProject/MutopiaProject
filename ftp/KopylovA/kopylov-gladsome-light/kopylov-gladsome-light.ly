@@ -28,7 +28,7 @@ tsDown = { \once\override TextScript #'extra-offset = #'(2 . -2) }
 	date = "19th century"
 	source = "Unknown (pre-revolutionary Russian)"
 	style = "Romantic"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
 	lastupdated = "2008-02-20"

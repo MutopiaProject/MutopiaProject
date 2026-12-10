@@ -13,7 +13,7 @@
     opus = "Opus 1"
     style = "Romantic"
     source = "Manuscript"
-    license = "Creative Commons Attribution 3.0"
+    license = "CC-BY-3.0"
     maintainer = "Kris Van Bruwaene"
     maintainerEmail = "krvbr@yahoo.co.uk"
 

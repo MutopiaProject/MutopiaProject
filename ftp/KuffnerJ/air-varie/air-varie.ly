@@ -5,7 +5,7 @@
   mutopiacomposer = "KuffnerJ"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   enteredby = "Glen Larsen"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"

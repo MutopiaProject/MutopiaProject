@@ -10,7 +10,7 @@
 	date = "1706"
 	source = "Methodist Hymnbook 1933"
 	style = "Hymn"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	

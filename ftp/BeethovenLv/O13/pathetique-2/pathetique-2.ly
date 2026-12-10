@@ -23,7 +23,7 @@
  % Source: Köhler & Ruthardt, Edition Peters, 1910. IMSLP#30364.
  
  style = "Classical"
- copyright = "Public Domain"
+ license = "CC-PDDC"
 
  filename = "pathetique-2.ly"
  maintainer = "Chris Sawer"

@@ -16,7 +16,7 @@
   date = "18th Century"
   source = "Breitkopf and Hartel (1862-1865)"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
   lastupdated = "2006-07-30"
  footer = "Mutopia-2006/07/30-793"

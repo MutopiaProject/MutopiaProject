@@ -4,7 +4,7 @@
 	mutopiatitle = "Wie schoen leuchtet (hymntune)"
 	mutopiacomposer = "NicolaiP"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1599"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

@@ -4,7 +4,7 @@
   title = "Fantaisie-Impromptu"
   composer = "Frédéric Chopin"
   opus = "Op. 66"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   source = "Herrmann Scholtz (1845-1918)"
   style = "Classical"
   maintainer = "Guy D. Lederfein"

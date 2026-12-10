@@ -29,7 +29,7 @@
  date = "unk"
  source = "Boije collection #268"
  style = "Classical"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Stan Sanderson"
  moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
  footer = "Mutopia-2007/11/10-1105"

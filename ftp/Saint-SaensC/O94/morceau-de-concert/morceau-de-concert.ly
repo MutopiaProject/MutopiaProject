@@ -14,7 +14,7 @@
 	mutopiainstrument = "Horn"
 	mutopiaopus = "O94"
 	style = "Romantic"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	
 	enteredby = "hwn"
 	maintainer = "Han-Wen Nienhuys"

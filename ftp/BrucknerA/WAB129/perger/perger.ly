@@ -6,7 +6,7 @@
   composer     = "Anton Bruckner (1824-1896)"
   opus         = "WAB 129"
   style        = "Romantic"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Sam Bivens"
   lastupdated  = "2015-04-23"
   date         = "20 August 1884"

@@ -11,7 +11,7 @@
   date = "1796-1797"
   source = "Kalmus"
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
 

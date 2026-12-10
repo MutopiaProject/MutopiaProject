@@ -11,7 +11,7 @@
     piece = "" 
     instrument = \markup {\center-align { "Orgue - Organ" " " " "}}
     composer = "François Roberday (1624-1680)"
-    copyright = "Creative Commons Attribution-ShareAlike 2.5"
+    license = "CC-BY-SA-2.5"
     source = "Archives des maîtres de l'orgue, vol.3, 1901, Alexandre Guilmant"
     opus = ""
     lastupdated = "2006-01-30"

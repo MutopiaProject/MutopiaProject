@@ -19,7 +19,7 @@
      opus = ""
      enteredby = "Gérard Gréco"
      maintainer = "Gérard Gréco"
-     license = "cc-by-sa"
+     license = "CC-BY-SA-4.0"
      lastupdated = "2015-06-21"
      mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"
 

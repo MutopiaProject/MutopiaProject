@@ -10,7 +10,7 @@
   mutopiadate = "18th C."
   source = "Gimo Music Collection"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Erik Sandberg"
   maintainerEmail = "ersa9195@student.uu.se"
   instrument = \Instrument

@@ -10,7 +10,7 @@
  date = "1781/Mar"
  source = "Neue Mozartausgabe"
  style = "Classical"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Erik Sandberg"
  maintainerEmail = "ersa9195@student.uu.se"
  title = "Komm, liebe Zither, komm"

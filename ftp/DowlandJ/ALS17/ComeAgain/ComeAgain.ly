@@ -15,7 +15,7 @@
 	mutopiacomposer="DowlandJ"
 	mutopiainstrument="Voice (SATB)"
 	style="Renaissance"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	lastupdated = "2009-08-05"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"

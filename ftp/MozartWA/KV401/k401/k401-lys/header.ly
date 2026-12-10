@@ -12,7 +12,7 @@
     date = "1782"
     source = "Breitkopf und Härtel (1878-1887)"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Maurizio Tomasi"
     maintainerEmail = "zio_tom78@hotmail.com"
     maintainerWeb = "http://www.geocities.com/zio_tom78/"

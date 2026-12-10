@@ -11,8 +11,7 @@
   date = "1796-1798"
   source = "Breitkopf & Hartel (1862-1865)"
   style = "Classical"
-  copyright = "Public Domain"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Stelios Samelis"
 
  footer = "Mutopia-2017/07/06-912"

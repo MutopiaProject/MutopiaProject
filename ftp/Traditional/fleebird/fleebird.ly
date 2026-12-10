@@ -13,7 +13,7 @@
 	source = "O. Ditson & Co., 277 Washington St., Boston, Mass."
 %	style = "strophic with chorus"
 	instrument = "Voice and Piano"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
 	lastupdated = "2003-12-07"

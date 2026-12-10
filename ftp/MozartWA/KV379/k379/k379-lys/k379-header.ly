@@ -14,7 +14,7 @@
     date = "1781"
     source = "Schirmer, 1906, ed. H. Schradieck"
     style = "Classical"
-    copyright = "Public Domain"
+    license = "CC-PDDC"
     maintainer = "Maurizio Tomasi"
     maintainerEmail = "zio_tom78@hotmail.com"
     maintainerWeb = "http://www.geocities.com/zio_tom78/"

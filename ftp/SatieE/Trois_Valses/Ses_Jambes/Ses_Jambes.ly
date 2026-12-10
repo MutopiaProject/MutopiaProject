@@ -7,7 +7,7 @@
   composer     = "Erik Satie (1866-1925)"
   dedication   = "à René CHALUPT"
   style        = "Avant-garde"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
   lastupdated  = "2015-06-21"
   date         = "1914"

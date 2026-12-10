@@ -15,7 +15,7 @@
   date = "1829-1830"
   source = "Breitkopf & Härtel, 1874-77"
   style = "Romantic"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Ryan Prince"
   maintainerEmail = "rprincerp@gmail.com"
   maintainerWeb = ""

@@ -11,7 +11,7 @@
   date = "1783"
   source = "Breitkopf & Härtel, 1877-1883"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"

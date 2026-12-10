@@ -13,7 +13,7 @@
  date = "18th C."
  source = "Manuscript from Gieddes Samling (I,26 mu 6210.2926)"
  style = "Classical"
- copyright = "Creative Commons Attribution-ShareAlike 2.5"
+ license = "CC-BY-SA-2.5"
  maintainer = "Giorgio Bonafede"
  maintainerEmail = "hoodooman@tin.it"
  lastupdated = "2006-02-14"

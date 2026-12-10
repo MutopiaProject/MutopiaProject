@@ -7,7 +7,7 @@
   arranger = "David Kastrup"
   instrument = "vocals, guitar"
   style = "Renaissance"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "David Kastrup"
   maintainerEmail = "dak@gnu.org"
 

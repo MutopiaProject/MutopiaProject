@@ -10,7 +10,7 @@
  mutopiainstrument = "Piano"
  date = "c. 1899"
  style = "Jazz"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  source = "Reproduction of original edition (1899)"
 
  maintainer = "Chris Sawer"

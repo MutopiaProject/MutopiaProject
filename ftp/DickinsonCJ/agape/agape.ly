@@ -4,7 +4,7 @@
 	mutopiatitle = "Agape (hymntune)"
 	mutopiacomposer = "DickinsonCJ"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = ""
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

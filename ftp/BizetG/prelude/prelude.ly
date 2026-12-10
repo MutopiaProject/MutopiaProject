@@ -9,7 +9,7 @@
   date = "1874"
   source = "Schirmer, 1895"
   style = "Romantic"
-  copyright = "Creative Commons Attribution-ShareAlike 2.5"
+  license = "CC-BY-SA-2.5"
   maintainer = "Alex O'S"
   maintainerEmail = "erichstroheim@gmail.com"
   lastupdated = "2005-11-22"

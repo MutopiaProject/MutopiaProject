@@ -15,7 +15,7 @@
   opus = ""
   source = "Not known"
   style = "Song"
-  license = "Public Domain"
+  license = "CC-PDDC"
   mutopiacomposer = "AscherJ"
   mutopiastyle = "Song"
   enteredby = "Stan Sanderson"

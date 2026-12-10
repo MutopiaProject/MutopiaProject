@@ -35,7 +35,7 @@
   date = "1867"
   source = "Christian Mondrup, from the Werner Icking Music Archive"
   style = "Romantic"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Nikos Kouremenos"
   maintainerEmail = "kourem@gmail.com"
   maintainerWeb = "http://members.hellug.gr/nkour/"

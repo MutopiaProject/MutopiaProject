@@ -9,7 +9,7 @@
   mutopiainstrument = "Piano"
   date = "1878"
   style = "Romantic"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Rem Zolotykh"
   maintainerEmail = "remchi@gmail.com"
   source = "Schirmer, 1904"

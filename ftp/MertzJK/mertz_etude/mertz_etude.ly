@@ -12,7 +12,7 @@
    mutopiasource = "Unknown"
 
    style = "Classical"
-   license = "Public Domain"
+   license = "CC-PDDC"
    maintainer = "Emre Akbas"
    maintainerEmail = "emreakbas@yahoo.com"
 

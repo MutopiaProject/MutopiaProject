@@ -4,7 +4,7 @@
 	mutopiatitle = "Old 113th (hymntune)"
 	mutopiacomposer = "GreiterM"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1525"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

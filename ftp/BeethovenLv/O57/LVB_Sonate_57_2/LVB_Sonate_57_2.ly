@@ -27,7 +27,7 @@
 	mutopiainstrument = "Piano"
 	source = "Schott Einzelausgabe"
 	style = "Classical"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Andreas Scherer"
 	maintainerEmail = "andreas_mutopia@freenet.de"
 	lastupdated = "2014-01-11"

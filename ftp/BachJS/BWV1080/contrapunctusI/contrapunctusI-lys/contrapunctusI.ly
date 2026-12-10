@@ -17,7 +17,7 @@
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Pierre-Luc Gauthier"
   maintainerEmail = "parts@gauthier.pl"
   maintainerWeb = "http://gauthier.pl/"

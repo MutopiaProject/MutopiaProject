@@ -13,7 +13,7 @@
        composer = "Robert Schumann (1810-1856)"
        opus = "Opus 68 n°32"
        instrument = "Sheherazade"
-       copyright = "Creative Commons Attribution-ShareAlike 2.5" 
+       license = "CC-BY-SA-2.5" 
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/
@@ -24,7 +24,6 @@
        date = "1848"
        source = "Peters"
        style = "Romantic"
-       copyright = "Creative Commons Attribution-ShareAlike 2.5"
        maintainer = "Philippe Hézaine"
        maintainerEmail = "philippe.hezaine@free.fr"
        lastupdated = "2006-06-25"

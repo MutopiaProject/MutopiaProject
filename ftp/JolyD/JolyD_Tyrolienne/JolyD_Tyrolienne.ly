@@ -8,7 +8,7 @@
   mutopiacomposer = "JolyD"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl at glx.com"
  footer = "Mutopia-2012/01/14-1825"

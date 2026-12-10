@@ -48,7 +48,7 @@
         mutopiainstrument = "Violin, Viola, Cello"
         style = "Baroque"
         source = "Photocopy of Autograph"
-        copyright = "Public Domain"
+        license = "CC-PDDC"
         maintainer = "Moulun Stéphane"
         maintainerEmail = ""
 	

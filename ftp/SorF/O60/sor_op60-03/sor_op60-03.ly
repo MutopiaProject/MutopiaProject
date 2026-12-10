@@ -11,7 +11,7 @@
  source            = "http://fernandosor.free.fr/op60/sorf-op60-n03.gif"
  date              = "19th C."
  style             = "Classical"
- copyright         = "Creative Commons Attribution-ShareAlike 3.0"
+ license           = "CC-BY-SA-3.0"
  maintainer        = "Fabrice De Volder"
  maintainerEmail   = "fabrice.devolder@fr.sfr.com"
  filename          = "sor_op60_03.ly"

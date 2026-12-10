@@ -11,7 +11,7 @@
   opus = ""
   source = ""
   style = "Song"
-  license = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "Stan Sanderson"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"

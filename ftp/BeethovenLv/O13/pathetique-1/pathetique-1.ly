@@ -15,7 +15,7 @@
   date = "1800s"
   source = "G. Schirmer, 1894 and Berners, 1908"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
 
   maintainer = "Chris Sawer"
   maintainerEmail = "chris@mutopiaproject.org"

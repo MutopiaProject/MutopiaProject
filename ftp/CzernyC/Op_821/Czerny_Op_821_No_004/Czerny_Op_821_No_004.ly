@@ -13,7 +13,7 @@ exerciseNumber = "4."
     
     source        	    =	"IMLSP; Leipzig: Edition Peters, n.d.[1888]. Plate 6990-6993."
     style             	=	"Technique"
-    license          	=	"Public Domain"
+    license          	=	"CC-PDDC"
     maintainer	        =	"Manuel Castejon Limas"
     maintainerWeb       =	"https://github.com/mcasl/Czerny"
     mutopiainstrument   =       "Piano"

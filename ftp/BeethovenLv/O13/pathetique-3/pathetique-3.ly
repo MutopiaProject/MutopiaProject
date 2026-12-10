@@ -15,7 +15,7 @@
  moreInfo = "I haven't typeset all of Winterberger's additions, by a long way - no fingering is included, and much of the phrasing, dynamics and performance directions have also been omitted."
  
  style = "Classical"
- copyright = "Public Domain"
+ license = "CC-PDDC"
 
  filename = "pathetique-3.ly"
  maintainer = "Chris Sawer"

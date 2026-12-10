@@ -11,7 +11,7 @@
  date = "2005/Feb"
  source = "author"
  style = "Baroque"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "James Banks"
  maintainerEmail = "foreclosers (at) gmail.com"
  lastupdated = "2006-06-25"

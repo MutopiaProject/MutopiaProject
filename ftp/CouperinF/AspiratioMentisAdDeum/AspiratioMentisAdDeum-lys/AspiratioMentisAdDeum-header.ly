@@ -4,7 +4,7 @@
   mutopiainstrument = "Haute-contre, Taille, Basse Continue"
   source = "Philidor Laisné, Ca 1705"
   style = "Baroque"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"

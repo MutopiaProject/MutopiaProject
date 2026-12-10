@@ -11,7 +11,7 @@
 	mutopiaopus =	"BWV 999"
 	mutopiainstrument =	"Lute, Guitar"
 	style =		"Baroque"
-	copyright =	"Public Domain"
+	license =	"CC-PDDC"
 	source =	"Unknown"
 	filename =	"Bach_Prelude_BWV999.ly"
 	enteredby =	"Jakob Bagterp"

@@ -16,7 +16,7 @@
   mutopiainstrument = "Voice"
   source = "Arista Edition"
   style = "Renaissance"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   typesetter = "Jeff Covey & Patrick Horgan"
   maintainer = "Jeff Covey & Patrick Horgan"
   maintainerEmail = "jeff.covey at pobox dot com & patrick at dbp-consulting dot com"

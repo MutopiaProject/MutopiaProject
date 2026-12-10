@@ -16,7 +16,7 @@
   date = "Januar 1762"
   source = "Leipzig: Breitkopf & Härtel, 1877-1910. Plate W.A.M. 2.4."
   style = "Classical"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Nicolas Morant"
   moreInfo = "from http://imslp.org/wiki/Minuet,_K.2_%28Mozart,_Wolfgang_Amadeus%29   Menuett N°2 fûr das Pianoforte Kôch Verz N°2. Serie 22 N°2 Componirt im Januar 1762 in Salzburg. Wolfgang Amadeus Mozarts Werke, Serie XXII: Kleinere Stücke für das Pianoforte.
 Leipzig: Breitkopf & Härtel, 1877-1910. Plate W.A.M. 2.4."

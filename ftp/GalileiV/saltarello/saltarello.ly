@@ -38,7 +38,7 @@ stringNumberSpanner =
   mutopiasource = "Unknown"
 
   style = "Renaissance"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Federico Bruni"
   moreInfo = "Originally typeset by Emre Akbas (emreakbas@yahoo.com)"
 

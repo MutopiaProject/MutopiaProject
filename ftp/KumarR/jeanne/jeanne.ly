@@ -11,7 +11,7 @@
 	date = "2004"
 	source = "Original composition"
 	style = "Romantic"
-	copyright = "Creative Commons Attribution-ShareAlike 2.5"
+	license = "CC-BY-SA-2.5"
 	maintainer = "Ramana Kumar"
 	maintainerEmail = "ramana.kumar@gmail.com"
 	maintainerWeb = "http://webbed.org"

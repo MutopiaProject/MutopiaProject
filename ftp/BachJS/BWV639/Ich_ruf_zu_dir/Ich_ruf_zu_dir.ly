@@ -9,7 +9,7 @@
     piece = "" 
     instrument = ""
     composer = "Johann Sebastian Bach (1685-1750)"
-    copyright = "Creative Commons Attribution-ShareAlike 3.0"
+    license = "CC-BY-SA-3.0"
     source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
     opus = "BWV 639"
     lastupdated = "2006-05-02"

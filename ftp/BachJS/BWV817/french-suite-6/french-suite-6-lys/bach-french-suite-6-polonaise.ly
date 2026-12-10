@@ -19,7 +19,7 @@
   source = "C.F. Peters, n.d."
   editor = "Carl Czerny, F.C. Griepenkeri, F.A. Roitzsch, S. Didenko"
   websource = "IMSLP #62909"
-  license = "Creative Commons Attribution 4.0"
+  license = "CC-BY-4.0"
   maintainer = "Javier Ruiz-Alma"
 
   mutopiaopus = "BWV 817"

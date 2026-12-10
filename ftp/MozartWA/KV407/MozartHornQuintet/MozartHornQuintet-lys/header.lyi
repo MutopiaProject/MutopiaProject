@@ -4,7 +4,7 @@
   subtitle = ""
   opus = ""
   composer = "W.A. Mozart"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   instrument = \instrument
 
   mutopiacomposer = "MozartWA"

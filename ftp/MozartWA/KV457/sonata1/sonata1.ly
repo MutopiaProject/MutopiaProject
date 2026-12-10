@@ -14,7 +14,7 @@
  source = "Schirmer, 1918, and Breitkopf & Härtel, 1878"
  date = "1878"
  style = "Classical"
- license = "Public Domain"
+ license = "CC-PDDC"
  maintainer = "Will Oram"
  maintainerEmail = "spamguy@foxchange.com"
  maintainerWeb = "http://www.foxchange.com/~spamguy/"

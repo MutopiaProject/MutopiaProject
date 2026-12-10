@@ -19,7 +19,7 @@
   mutopiainstrument = "Violin"
   style = "Baroque"
   source = "Jim Paterson www.mfiles.co.uk (with permission)"
-  copyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-3.0"
   maintainer = "Anonymous"
  
  % Note non-standard tagline to reflect the source used with permission

@@ -10,7 +10,7 @@
 	date = "1665"
 
 	style = "Hymn"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	lastupdated = "2005-01-06"

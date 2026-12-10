@@ -4,10 +4,9 @@
   title="Allein Gott in der Höh sei Ehr"
   subtitle= \markup {{\italic Paulus}, Oratorio Op.36 nr. 3: Choral}
   composer="Felix Mendelssohn Bartholdy (1809-1847)"
-  copyright="Public Domain"
+  license="CC-PDDC"
   source = "Kalmus Edition"
   style = "Romantique" % Early Romantic
-  copyright = "Public Domain"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiaopus = "O 36"
   mutopiainstrument = "Voice (SATB)"

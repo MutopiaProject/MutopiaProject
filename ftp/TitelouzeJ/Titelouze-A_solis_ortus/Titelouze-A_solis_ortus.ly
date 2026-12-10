@@ -12,7 +12,7 @@
     piece = "" 
     instrument = ""
     composer = "Jean Titelouze (1563-1633)"
-    copyright = "Creative Commons Attribution-ShareAlike 2.5"
+    license = "CC-BY-SA-2.5"
     source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
     opus = ""
     lastupdated = "2007-01-12" % Saint Hilaire de Poitiers

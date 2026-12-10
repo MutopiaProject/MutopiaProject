@@ -22,7 +22,7 @@ tasto = \markup{\italic \line{Tasto solo}}
   date = "1717-1723?"
   source = "Rust, 1871. Bach Gesellschaft Volume 19"
   style = "Baroque"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Andy Vaught"
   maintainerEmail = "andy.vaught@gmail.com"
 

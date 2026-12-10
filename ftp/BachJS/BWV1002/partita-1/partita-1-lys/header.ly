@@ -16,7 +16,7 @@
   date = "1720"
   source = "Reproduction of Autograph"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Erik Sandberg"
   maintainerEmail = "ersa9195@student.uu.se"
 

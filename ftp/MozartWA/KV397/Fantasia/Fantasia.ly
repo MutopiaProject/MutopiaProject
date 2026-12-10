@@ -15,7 +15,7 @@ mutopiaopus = "KV 397"
 mutopiainstrument = "Piano"
 date = 1782
 source = "'Mozart Album: Zongorára' Budapest: Zeneműkiadó Vállalat, 1951"
-license = "Public Domain"
+license = "CC-PDDC"
 style = "Classical"
 moreInfo = "Listed as Public Domain in IMSLP due to publishing done by a state entity. Ref: <a href=\"http://imslp.org/wiki/Editio_Musica_Budapest\">http://imslp.org/wiki/Editio_Musica_Budapest</a>"
 maintainer = "Andrés Necochea"

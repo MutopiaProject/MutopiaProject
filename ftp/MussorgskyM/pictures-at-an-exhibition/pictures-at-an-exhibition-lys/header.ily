@@ -1,6 +1,6 @@
 \header {
   style        = "Romantic"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   date         = "1874"
   source       = "Pavel Lamm"
 

@@ -7,7 +7,7 @@
   composer     = "Erik Satie (1866-1925)"
   dedication   = "à Roland MANUEL"
   style        = "Avant-garde"
-  license      = "Creative Commons Attribution-ShareAlike 4.0 International"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
   lastupdated  = "2023-05-17"
   date         = "1914"

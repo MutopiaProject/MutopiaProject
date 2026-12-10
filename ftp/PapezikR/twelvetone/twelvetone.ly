@@ -12,7 +12,7 @@
 	date = "2006"
 	source = "Original Composition"
 	style = "Modern"
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	maintainer = "Karel"
 	moreInfo = "Theme of this piece is free for recomposing your own variations."
  footer = "Mutopia-2007/08/07-1018"

@@ -8,7 +8,7 @@
   mutopiainstrument = "Piano, Violin"
   source = "C. F. Peters, n.d.(ca.1891)"
   style = "Baroque"
-  copyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-3.0"
   maintainer = "Fabien Mirloup"
   maintainerEmail = "mirloup.fabien@gmail.com"
   

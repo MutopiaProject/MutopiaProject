@@ -19,7 +19,7 @@
   firstperformeddate = "1818/Dec/24"
 
   style = "Hymn"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Peter Chubb"
   maintainerEmail = "peter_chubb@hotmail.com"
 

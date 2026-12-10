@@ -2,7 +2,7 @@
   enteredby =  "Allen Garvin"
   maintainer =    "Allen Garvin"
   maintainerEmail = "AGarvin@tribalddb.com"
-  copyright =  "Public Domain"
+  license =  "CC-PDDC"
   filename =   "bach-invention-14.ly"
   title =   "Invention 14"
   opus =    "BWV 785"

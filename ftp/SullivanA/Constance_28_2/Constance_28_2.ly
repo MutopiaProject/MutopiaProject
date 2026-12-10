@@ -13,7 +13,7 @@
  mutopiaopus = ""
  mutopiainstrument = "Voice (SATB)"
  source = "Methodist Hymn Book 1904, No. 380"
- copyright = "Public Domain"
+ license = "CC-PDDC"
  style = "Hymn"
  maintainer = "Ian Matthews"
  maintainerEmail = "ilmatthe(at)telstra.com"

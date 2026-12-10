@@ -11,7 +11,7 @@
 	source="Methodist Hymnbook AT7, 1904"
 	mutopiacomposer="JarmanT"
 	mutopiainstrument="Voice (SATB)"
-	copyright="Public Domain"
+	license="CC-PDDC"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 	style="Hymn"

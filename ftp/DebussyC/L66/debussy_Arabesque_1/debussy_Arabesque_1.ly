@@ -7,7 +7,7 @@
   mutopiainstrument = "Piano"
   source = "Durand et Fils (1904)"
   style = "Modern"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Keith OHara"
   title = "Première Arabesque"
   subtitle = "des Deux Arabesques"

@@ -22,7 +22,7 @@
 	date = "19th century"
 	source = "J. C. Little and G. B. Gardner Hymnbook (Bellows Falls, Vermont: 1844)"
 	style = "Hymn"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "David Bolton"
 	maintainerWeb = "http://davidbolton.info/"
 	lastupdated = "2005-08-16"

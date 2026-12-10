@@ -11,7 +11,7 @@
   mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, French Horn, Trumpet, Trombone, Violins, Viola, Cello, Double Bass"
   date = "1791"
   style = "Classical"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   source = "J. L. Peters 1875, C. F. Peters 18??, Lee & Walker 1870, North & Co. 1879"
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"

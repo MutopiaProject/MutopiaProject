@@ -42,7 +42,7 @@
 
     maintainer = "Javier Ruiz-Alma"
     maintainerEmail = "javier (at) ruiz-alma.com"
-    license = "Creative Commons Attribution-ShareAlike 4.0"
+    license = "CC-BY-SA-4.0"
 
     mutopiatitle = "Première Ballade"
     mutopiaopus = "Op.23"

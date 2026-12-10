@@ -6,7 +6,7 @@
   opus = "BWV 264"
   instrument = "Voice (SATB)"
   source = "Bach-Gesellschaft Ausgabe, Band 39, Breitkopf und Härtel, 1892 and Antonio Armendariz 2007"
-  license = "Creative Commons Attribution-ShareAlike 4.0"
+  license = "CC-BY-SA-4.0"
   style = "Baroque"
   maintainer = "Urs Metzger"
   mutopiacomposer = "BachJS"

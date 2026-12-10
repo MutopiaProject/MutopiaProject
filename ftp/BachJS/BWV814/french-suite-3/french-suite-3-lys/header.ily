@@ -5,7 +5,7 @@
   composer     = "J. S. Bach (1685-1750)"
   opus         = "BWV 814"
   style        = "Baroque"
-  license      = "Creative Commons Attribution-ShareAlike 4.0"
+  license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
   date         = "1722"
   source       = "Bach-Gesellschaft, 1863"

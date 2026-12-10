@@ -17,7 +17,7 @@
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"
   style = "Baroque"
-  license = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Arnaud Gossart"
   maintainerEmail = "arnaud.gossart@tiscali.fr"
   maintainerWeb = "http://arnaud.gossart.chez-alice.fr/"

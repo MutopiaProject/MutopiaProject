@@ -8,7 +8,7 @@
   mutopiainstrument = "Violin, Guitar"
   source = "Transcribed by ear"
   style = "Folk"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Taj Morton"
   maintainerEmail = "taj@wildgardenseed.com"
   maintainerWeb = "http://www.wildgardenseed.com/"

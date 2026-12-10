@@ -3,7 +3,7 @@
 \header {
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
-  license = 	"Public Domain"
+  license = 	"CC-PDDC"
   filename = 	"anna-magdalena-05.ly"
   title = 	"Menuet"
   opus = 	"BWV Anh. 115"

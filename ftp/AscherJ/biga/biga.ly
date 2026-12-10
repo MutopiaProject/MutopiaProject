@@ -6,7 +6,7 @@
 	source = "Sydney: Nicholson & Co., (189-?)"
 	style = "Romantic"
 	instrument = ""
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
 	title = "Alice, Where Art Thou."

@@ -23,7 +23,7 @@
   poet = ""
   instrument = ""
   source = "C. M. Cady, Pub. 1878"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   enteredby = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
   lastupdated = "2005-10-09"

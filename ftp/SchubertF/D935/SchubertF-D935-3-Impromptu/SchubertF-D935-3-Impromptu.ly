@@ -18,7 +18,7 @@
   date = "1827"
   source = "Breitkopf & Härtel, 1888"
   style = "Romantic"
-  copyright = "Public Domain"
+  license = "CC-PDDC"
   maintainer = "Simon Otten"
   maintainerEmail = "simonotten at gmail dot com"
  footer = "Mutopia-2009/11/01-1721"

@@ -7,7 +7,7 @@
 	source = "Foster's Melodies: New York: Horace Waters, No. 481 Broadway"
 	style = "strophic with chorus"
 	instrument = "Voice and Piano"
-	license = "Public Domain"
+	license = "CC-PDDC"
 	maintainer = "Stan Sanderson"
 	maintainerEmail = "physinfoman@ameritech.net"
 

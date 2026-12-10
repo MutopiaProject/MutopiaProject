@@ -4,7 +4,7 @@
 	mutopiatitle = "Dix (hymntune)"
 	mutopiacomposer = "KocherC"
 	mutopiainstrument = "Voice (SATB)"
-	copyright = "Public Domain"
+	license = "CC-PDDC"
 	date = "1838"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

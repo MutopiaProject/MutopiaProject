@@ -5,7 +5,7 @@
 	composer = "N. Rimsky-Korsakov (1844-1908)"
 	opus = "Op. 11  N° 3"
 	instrument = ""
-	copyright = "Creative Commons Attribution-ShareAlike 3.0"
+	license = "CC-BY-SA-3.0"
 	source = "M. P. Belaïeff, Leipzig, 1890"
 	style = "Romantic"
 	maintainer = "Thomas Amthor"
