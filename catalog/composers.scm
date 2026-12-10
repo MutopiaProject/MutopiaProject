@@ -171,6 +171,7 @@
 (composer JolyD "D. Joly" #:died 1879)
 (composer JoplinS "S. Joplin" #:born 1868 #:died 1917)
 (composer JudeWH "W. H. Jude" #:born 1851 #:died 1922)
+(composer KafkaJN "Johann Nepomuk Kafka" #:born 1819 #:died 1886)
 (composer KeyperFJ "Franz Joseph Keyper" #:born 1756 #:died 1815)
 (composer KiallmarkGF "G. F. Kiallmark" #:born 1804 #:died 1887)
 (composer KnappPP "P. P. Knapp" #:born 1839 #:died 1908)

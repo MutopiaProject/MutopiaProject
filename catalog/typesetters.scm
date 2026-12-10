@@ -194,6 +194,7 @@
 (typesetter NormanAC "Andrew C. Norman")
 (typesetter OHaraK "Keith OHara")
 (typesetter OlsonJ "Jeffrey Olson")
+(typesetter OppermannS "Sascha Oppermann")
 (typesetter OramW "Will Oram" #:web "http://www.foxchange.com/~spamguy/")
 (typesetter OrrigoG "Giampaolo Orrigo")
 (typesetter OSA "Alex O'S")
