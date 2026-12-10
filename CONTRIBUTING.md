@@ -40,9 +40,11 @@ and its entry in `datafiles/collections.dat`, is split into two commits.
 ### Description
 
 The description begins with a lowercase verb in the imperative mood and
-has no final period.
+has no final period.  A commit that adds a new piece uses the
+description `init`, as Nixpkgs does for a new package, because the area
+already names the piece.
 
-- New piece: `Hulak-ArtemovskyS/StoitYavirNadVodoiu: add Stoit yavir nad vodoiu`
+- New piece: `Hulak-ArtemovskyS/StoitYavirNadVodoiu: init`
 - Note correction:
   `BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9`
 - LilyPond update: `ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.24`
@@ -53,7 +55,9 @@ the page or bar number.
 ### Pull requests
 
 Pull request titles use the same format.  A squash merge uses the pull
-request title as the commit subject.
+request title as the commit subject.  A pull request that adds several
+pieces keeps one `init` commit per piece and is merged by rebasing
+instead of squashing.
 
 ## Large language models
 
