@@ -1,0 +1,9 @@
+\version "2.26.0"
+
+global = {
+  \key ees \major
+  \time 4/4
+  \tempo "Allegro."
+}
+
+rf = #(make-dynamic-script "rf")
