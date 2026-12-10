@@ -16,7 +16,7 @@
 	mutopiainstrument="Voice (SATB)"
 	style="Renaissance"
 	license = "Public Domain"
-	lastupdated = "2009/Aug/5"
+	lastupdated = "2009-08-05"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 

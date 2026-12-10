@@ -16,7 +16,7 @@
   copyright = "Public Domain"
   maintainer = "Pavel Roskin"
   maintainerEmail = "proski(at)gnu.org"
-  lastupdated = "2012/Jan/24"
+  lastupdated = "2012-01-24"
 
  mutopiasource = "Robert Schumanns Werke, Serie XIII: Für eine Singstimme, mit Begleitung des Pianoforte. Leipzig: Breitkopf & Härtel, 1881-1912. Plate R.S. 120."
  mutopiastyle = "Classical"

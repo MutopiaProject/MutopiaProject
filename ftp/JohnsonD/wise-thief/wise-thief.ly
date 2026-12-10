@@ -16,7 +16,7 @@
 	style = "Hymn"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
-	lastupdated = "2009/Feb/08"
+	lastupdated = "2009-02-08"
 	moreInfo = "According to Russian Orthodox practice, this text is sung at Matins of Good Friday (also known as the service of the Twelve Passion Gospels), and in the Russian tradition it is the emotional high point of the service. The text should be sung thrice, and since the 19th century (?) it has become customary to sing it at least once as a trio."
 
  footer = "Mutopia-2009/02/10-1012"

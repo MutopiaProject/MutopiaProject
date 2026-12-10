@@ -23,7 +23,7 @@
     opus  = "op. 31,1"
     date = "1846"
     instrument = "pour piano ou orgue"
-    lastupdated = "2009/12/14" 
+    lastupdated = "2009-12-14" 
     
     % Mutopia headers:
     mutopiatitle = "Prélude"

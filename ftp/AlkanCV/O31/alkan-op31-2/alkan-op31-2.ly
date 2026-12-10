@@ -22,7 +22,7 @@
     piece = "Lento assai"
     opus  = "op. 31,2"
     date = "1846"
-    lastupdated = "2010/02/08" 
+    lastupdated = "2010-02-08" 
     
     % Mutopia headers:
     mutopiatitle = "Prélude Nr. 2"

@@ -25,7 +25,7 @@
 }
 
 % Defining a variable to hold the formatted date:
-newdate = #(strftime "%m-%d-%Y" (localtime (current-time)))
+newdate = #(strftime "%Y-%m-%d" (localtime (current-time)))
 
 % ----------------
 % Right hand

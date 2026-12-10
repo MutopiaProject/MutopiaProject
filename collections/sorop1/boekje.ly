@@ -30,7 +30,7 @@ Mark Van den Borre <mark@markvdb.be>
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2004/May/03"
+  lastupdated = "2004-05-03"
   filename	= "boekje.ly"
   title 	= "Six divertissements pour la guitare"
   dedication = "Composés et dédiés à Mrs Davenport"

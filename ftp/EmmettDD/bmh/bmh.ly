@@ -13,7 +13,7 @@
   copyright = "Public Domain"
   maintainer = "Rob J Platt"
   maintainerEmail = "rob.j.platt@gmail.com"
-  lastupdated = "2005/Jan/07"
+  lastupdated = "2005-01-07"
 
   title = "Oh! Boatman, Haste!"
   subtitle = "A Popular Western Refrain"

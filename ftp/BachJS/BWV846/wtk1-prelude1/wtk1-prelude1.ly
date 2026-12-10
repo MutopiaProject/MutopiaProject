@@ -25,7 +25,7 @@
   
   maintainer = "Tobias Erbsland"
   maintainerEmail = "te@profzone.ch"
-  lastupdated = "2005/Nov/16"
+  lastupdated = "2005-11-16"
   copyright = "Public Domain"
 
  footer = "Mutopia-2011/09/12-5"

@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Mar/15"
+ lastupdated = "2006-03-15"
 
  title = "Jesu, meine Freude"
  composer = "Johann Sebastian Bach"

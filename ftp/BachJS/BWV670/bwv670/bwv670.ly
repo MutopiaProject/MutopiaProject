@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Feb/1"
+   lastupdated = "2008-02-01"
 
    title = "Christe, aller Welt Trost"
    subtitle = "a 2 Clav. e Pedale"

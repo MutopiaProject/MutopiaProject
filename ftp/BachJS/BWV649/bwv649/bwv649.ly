@@ -11,7 +11,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2007/Dec/05"
+   lastupdated = "2007-12-05"
 
    title = "Ach bleib bei uns, Herr Jesu Christ"
    subtitle = "à 2 Clav. e Pedale"

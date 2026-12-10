@@ -25,7 +25,7 @@
 	copyright = "Public Domain"
 	maintainer = "David Bolton"
 	maintainerWeb = "http://davidbolton.info/"
-	lastupdated = "2005/Aug/16"
+	lastupdated = "2005-08-16"
 
 	piece = " "
 	footer = "Mutopia-2005/08/18-593"

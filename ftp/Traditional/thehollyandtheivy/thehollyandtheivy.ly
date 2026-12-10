@@ -9,7 +9,7 @@
     copyright = "Public Domain"
     source = "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/holly_and_the_ivy.htm"
     opus = ""
-    lastupdated = "2005/Dec/12"
+    lastupdated = "2005-12-12"
     enteredby = "Geoffrey Lehr"
     maintainer = "Geoffrey Lehr"
     maintainerEmail = "jademystery@hotmail.com"

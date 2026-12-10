@@ -11,7 +11,7 @@
  maintainer = "Allen Garvin"
  maintainerEmail = "allen.garvin@dal.tribalddb.com"
  maintainerWeb = "http://agarvin.nitfol.com"
- lastupdated = "2001/May/31"
+ lastupdated = "2001-05-31"
  filename = "division-violin-19.ly"
 
  footer = "Mutopia-2009/02/22-94"

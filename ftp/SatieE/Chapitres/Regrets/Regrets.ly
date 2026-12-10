@@ -8,7 +8,7 @@
   style        = "Avant-garde"
   license      = "Creative Commons Attribution-ShareAlike 4.0"
   enteredby    = "Knute Snortum"
-  lastupdated  = "2015-May-24"
+  lastupdated  = "2015-05-24"
   date         = "1913"
   source       = "Paris: E. Demets, 1913. Plate E. 1113 D."
 

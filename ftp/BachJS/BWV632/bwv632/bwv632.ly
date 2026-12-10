@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/24"
+ lastupdated = "2007-11-24"
 
  title = "Herr Jesu Christ, dich zu uns wend"
  composer = "Johann Sebastian Bach"

@@ -11,7 +11,7 @@
 	maintainer="Peter Chubb"
 	maintainerEmail="mutopia@chubb.wattle.id.au"
 	style="Renaissance"
-	lastupdated="2009/Aug/5"
+	lastupdated="2009-08-05"
 	copyright = "Public Domain"
 	source = "Unknown"
 

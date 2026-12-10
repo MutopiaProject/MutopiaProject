@@ -7,7 +7,7 @@
   instrument = \instrument
   composer = "Johann Sebastian Bach (1685-1750)"
   maintainer = "Boris Dušek and Jay Anderson"
-  lastupdated = "2012 January 17"
+  lastupdated = "2012-01-17"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "https://github.com/horndude77/open-scores"
   source = "Leipzig: Breitkopf & Härtel, 1853. Plate B.W. III."

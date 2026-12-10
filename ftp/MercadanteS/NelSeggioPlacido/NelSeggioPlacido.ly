@@ -9,7 +9,7 @@ style = "Classical"
 copyright = "Public Domain"
 maintainer = "Laurent Dutriaux"
 maintainerEmail = "laurent.dutriaux@wanadoo.fr"
-lastupdated = "2007/January/25"
+lastupdated = "2007-01-25"
 
 filename = "Andronico.ly"
 title="NEL SEGGIO PLACIDO"

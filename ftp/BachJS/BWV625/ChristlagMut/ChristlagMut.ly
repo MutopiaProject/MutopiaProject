@@ -48,7 +48,7 @@ ragged-last-bottom = ##f
  mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
- lastupdated = "2007 juillet"
+ lastupdated = "2007-07"
 
  title =  \markup\center-align{" " " " " " " " " " " " " " " " "Christ lag in Todesbanden" " " "Christ gisait dans les liens de la mort" }
  composer = \markup\center-align{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 625"}

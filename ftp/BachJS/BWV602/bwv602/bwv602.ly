@@ -10,7 +10,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2006/May/23"
+   lastupdated = "2006-05-23"
 
    title = "Lob sey dem allmächtigen Gott"
    composer = "Johann Sebastian Bach"

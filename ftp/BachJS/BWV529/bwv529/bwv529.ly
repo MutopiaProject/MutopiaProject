@@ -12,7 +12,7 @@
   license = "Public Domain"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006/Mar/25"
+  lastupdated = "2006-03-25"
 
   title = "Sonata V"
   composer = "Johann Sebastian Bach"

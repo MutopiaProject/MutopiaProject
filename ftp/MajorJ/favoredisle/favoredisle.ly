@@ -13,7 +13,7 @@
  copyright = "Public Domain"
  maintainer = "Martin Usher"
  maintainerEmail = "martinusher@earthlink.net"
- lastupdated = "2006/Feb/06"
+ lastupdated = "2006-02-06"
  
  texidoc = "This song is an example of an English patriotic song from the
 	mid-Victorian era. The music is straightforward so its a good bet that

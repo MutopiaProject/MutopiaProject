@@ -17,7 +17,7 @@
 	maintainer = "Hajo Dezelski"
 	maintainerEmail = "dl1sdz (at) gmail.com"
 	maintainerWeb = "http://www.roxele.de/"
-	lastupdated = "2017/Nov/28"
+	lastupdated = "2017-11-28"
     moreinfo = "An edition for viola is also available in the zipped sources. See also <a href=\"http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2215\">Piece 2215</a>"
 	license = "Public Domain"
 	footer = "Mutopia-2018/05/15-2219"

@@ -10,7 +10,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2008/Mar/20"
+ lastupdated = "2008-03-20"
 
  title = "Dies sind die heil'gen zehn Gebot'"
  subtitle = "a 2 Clav. e Pedale"

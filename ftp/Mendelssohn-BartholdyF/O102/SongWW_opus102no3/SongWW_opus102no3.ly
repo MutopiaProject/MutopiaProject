@@ -12,7 +12,7 @@
   style = "Romantic"
   copyright = "Public Domain"
   maintainer = "Stelios Samelis"
-  lastupdated = "2005/August/14"
+  lastupdated = "2005-08-14"
   version = "2.6.0"
   
   piece = " "

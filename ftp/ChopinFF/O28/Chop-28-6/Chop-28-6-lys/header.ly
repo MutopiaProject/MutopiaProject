@@ -25,7 +25,7 @@
     maintainer = "Magnus Lewis-Smith"
     maintainerEmail = "mlewissmith@users.sourceforge.net"
     maintainerWeb = "http://magware.sourceforge.net/"
-    lastupdated = "05 Jan 2015"
+    lastupdated = "2015-01-05"
     license = "Public Domain"
 
  footer = "Mutopia-2015/01/17-469"

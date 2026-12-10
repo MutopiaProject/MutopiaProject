@@ -12,7 +12,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/may/18"
+ lastupdated = "2007-05-18"
 
  title = "Fantasia et Fuga in g"
  composer = "Johann Sebastian Bach, BWV 542"

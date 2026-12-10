@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Apr/08"
+ lastupdated = "2006-04-08"
 
  title = "Wer nur den lieben Gott lässt walten"
  composer = "Johann Sebastian Bach"

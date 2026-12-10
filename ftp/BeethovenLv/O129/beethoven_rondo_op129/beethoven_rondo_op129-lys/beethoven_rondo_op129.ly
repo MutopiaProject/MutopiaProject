@@ -33,7 +33,7 @@
     maintainer = "Magnus Lewis-Smith"
     maintainerEmail = "mlewissmith@users.sourceforge.net"
     maintainerWeb = "http://magware.sourceforge.net/"
-    lastupdated = "2015/01/03" 
+    lastupdated = "2015-01-03" 
     % 2015/01/03 update to LilyPond v2.18.2 (Javier Ruiz-Alma)
 
     license = "Public Domain"

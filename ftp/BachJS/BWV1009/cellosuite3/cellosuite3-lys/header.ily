@@ -11,7 +11,7 @@
     source = "Bach Gesellschaft"
     style = "Baroque"
     maintainer = "Stelios Samelis"
-    lastupdated = "2017/November/20"
+    lastupdated = "2017-11-20"
     version = "2.18.2"
     moreinfo = "A transposition to viola is available in the source zip file."
     license = "Public Domain"

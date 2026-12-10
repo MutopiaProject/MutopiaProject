@@ -15,7 +15,7 @@
 	copyright = "Creative Commons Attribution-ShareAlike 3.0"
 	maintainer = "Ramana Kumar"
 	maintainerEmail = "ramana.kumar@gmail.com"
-	lastupdated = "2008/January/13"
+	lastupdated = "2008-01-13"
  footer = "Mutopia-2008/01/13-1267"
  tagline = ""
 }

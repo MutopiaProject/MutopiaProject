@@ -34,7 +34,7 @@
 	style = "Hymn"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
-	lastupdated = "2009/Feb/08"
+	lastupdated = "2009-02-08"
 	moreInfo = "While this text is appointed as the Communion Verse for Easter in the Eastern Orthodox tradition, those following Slavic practice sing it throughout the year as the faithful commune."
 
  footer = "Mutopia-2009/02/10-1011"

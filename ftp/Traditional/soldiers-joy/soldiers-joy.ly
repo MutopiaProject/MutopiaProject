@@ -11,7 +11,7 @@
   maintainer = "Taj Morton"
   maintainerEmail = "taj@wildgardenseed.com"
   maintainerWeb = "http://www.wildgardenseed.com"
-  lastupdated = "2004/Dec/19"
+  lastupdated = "2004-12-19"
   meter = 120
   
   footer = "Mutopia-2004/12/19-510"

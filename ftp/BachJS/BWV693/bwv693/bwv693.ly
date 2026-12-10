@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Mar/12"
+ lastupdated = "2006-03-12"
 
  title = "Ach Gott und Herr"
  composer = "Johann Sebastian Bach"

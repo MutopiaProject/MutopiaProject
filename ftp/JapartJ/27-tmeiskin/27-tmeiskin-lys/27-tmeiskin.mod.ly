@@ -20,7 +20,7 @@
  maintainer = "Allen Garvin"
  maintainerEmail = "allen.garvin@dal.tribalddb.com"
  maintainerWeb = "http://agarvin.nitfol.com/music"
- lastupdated = "2009/Dec/26"
+ lastupdated = "2009-12-26"
  filename = "27-tmeiskin.mod.ly"
 
  footer = "Mutopia-2010/01/09-1734"

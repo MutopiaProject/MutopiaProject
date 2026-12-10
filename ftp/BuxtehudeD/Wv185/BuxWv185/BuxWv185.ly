@@ -255,7 +255,7 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
  copyright = "Public Domain"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
- lastupdated = "2010 mars"
+ lastupdated = "2010-03"
 
 title = \markup\column\center-align { " " " " "Erhalt uns, Herr, bei deinem Wort"
 "prélude de choral" }

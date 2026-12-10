@@ -13,7 +13,7 @@ style =			"Classical"
 maintainer =		"Alexander Klein"
 maintainerEmail =	"AlexK@athenstean.com"
 maintainerWeb =		"www.athenstean.com"
-lastupdated =		"2005/August/10"
+lastupdated =		"2005-08-10"
 
 license = "Creative Commons Attribution-ShareAlike 4.0"
 footer = "Mutopia-2018/06/08-612"

@@ -25,7 +25,7 @@
     maintainer = "Magnus Lewis-Smith"
     maintainerEmail = "mlewissmith@users.sourceforge.net"
     maintainerWeb = "http://magware.sourceforge.net/"
-    lastupdated = "2016/10/18" %-------Javier Ruiz-Alma
+    lastupdated = "2016-10-18" %-------Javier Ruiz-Alma
     
     license = "Public Domain"
     

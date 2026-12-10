@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Mar/17"
+ lastupdated = "2006-03-17"
 
  title = "Valet will ich dir geben"
  composer = "Johann Sebastian Bach"

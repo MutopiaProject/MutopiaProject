@@ -17,7 +17,7 @@
     opus = ""
     %lastupdated = "2004-09-04 Sainte Rosalie "
     %lastupdated = "2005-05-16 lundi de Pentecôte "
-    lastupdated =  "2011-09-13 Saint Jean Chrysostome"
+    lastupdated =  "2011-09-13" % Saint Jean Chrysostome
     enteredby = "Gérard Gréco"
     maintainer = "Gérard Gréco"
 

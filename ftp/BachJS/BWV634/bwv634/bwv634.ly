@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/27"
+ lastupdated = "2007-11-27"
 
  title = "Liebster Jesu, wir sind hier"
  subtitle = "in Canone alla Quinta"

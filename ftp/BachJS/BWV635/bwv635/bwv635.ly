@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Nov/27"
+ lastupdated = "2007-11-27"
 
  title = "Dies sind die Heilgen zehn Gebot"
  subtitle = "\"Dieß sind die Heilgen 10 Gebothe\""

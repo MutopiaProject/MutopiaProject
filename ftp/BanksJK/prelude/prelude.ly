@@ -14,7 +14,7 @@
  copyright = "Public Domain"
  maintainer = "James Banks"
  maintainerEmail = "foreclosers (at) gmail.com"
- lastupdated = "2006/Jun/25"
+ lastupdated = "2006-06-25"
  title = "Prelude"
   composer = "James Banks"
  footer = "Mutopia-2006/07/23-785"

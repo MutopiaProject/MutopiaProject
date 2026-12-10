@@ -25,7 +25,7 @@
   style        = "Avant-garde"
   license      = "Creative Commons Attribution-ShareAlike 4.0"
   enteredby    = "Frédéric Duperray"
-  lastupdated  = "2016-Aug-09"
+  lastupdated  = "2016-08-09"
   date         = "1890"
   source       = "Paris: E. Demets, 1914. Plate E. 1819 D."
 

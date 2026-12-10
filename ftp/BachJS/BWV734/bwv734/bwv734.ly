@@ -11,7 +11,7 @@
    copyright = "Public Domain"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2006/Mar/31"
+   lastupdated = "2006-03-31"
 
    title = \markup { \center-align { "Nun freut euch, lieben Christen g'mein"
                                      \normalsize "oder: Es ist gewisslich an der Zeit" } }

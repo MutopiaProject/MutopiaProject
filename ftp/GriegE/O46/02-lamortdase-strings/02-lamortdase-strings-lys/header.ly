@@ -12,7 +12,7 @@
  maintainer = "Deborah Lowrey"
  maintainerEmail = "drlowrey@karmaresources.com"
  maintainerWeb = "http://www.karmaresources.com/"
- lastupdated = "2002/07/04"
+ lastupdated = "2002-07-04"
  title = "Aase's Death"
  subtitle = "La Mort D'Ase or Ase's Tod"
  composer = "Edvard Grieg (1843-1907)"

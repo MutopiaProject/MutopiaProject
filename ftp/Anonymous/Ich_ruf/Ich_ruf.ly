@@ -12,7 +12,7 @@
  style = "Baroque"
  copyright = "Public Domain"
  maintainer = "Kilian A. Foth"
- lastupdated = "2005/May/10"
+ lastupdated = "2005-05-10"
  moreInfo = "Falsely ascribed to J. S. Bach"
  
  footer = "Mutopia-2005/08/07-578"

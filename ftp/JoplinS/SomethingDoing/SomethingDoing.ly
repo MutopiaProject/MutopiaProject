@@ -16,7 +16,7 @@
  maintainerEmail = "bhb123@gmail.com"
  license = "Public Domain"
  copyright = "Public Domain"
- lastupdated = "2008/September/12"
+ lastupdated = "2008-09-12"
 
 
  footer = "Mutopia-2008/09/19-1541"

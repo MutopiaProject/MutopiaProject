@@ -10,7 +10,7 @@
  	style = "Classical"
  	copyright = "Public Domain"
  	maintainer = "Laurence Sardain"
- 	lastupdated = "2006/Dec/21"
+ 	lastupdated = "2006-12-21"
 	title = "Giselle"
 	subtitle = "Pas de deux (1er acte)"
 	composer = "Adolphe Charles Adam"

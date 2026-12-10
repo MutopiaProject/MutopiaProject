@@ -11,7 +11,7 @@
  copyright = "Public Domain"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2006/Mar/27"
+ lastupdated = "2006-03-27"
 
  title = "Herzlich thut mich verlangen"
  subtitle = "a 2 Clav. e Pedale"

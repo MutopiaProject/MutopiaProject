@@ -11,7 +11,7 @@
    copyright = "Creative Commons Attribution-ShareAlike 3.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
-   lastupdated = "2008/Feb/2"
+   lastupdated = "2008-02-02"
 
    title = "Kyrie, Gott heiliger Geist"
    subtitle = "Cum Organo pleno"

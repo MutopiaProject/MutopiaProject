@@ -11,7 +11,7 @@
  copyright = "Creative Commons Attribution-ShareAlike 3.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
- lastupdated = "2007/Oct/28"
+ lastupdated = "2007-10-28"
 
  title = "Helfft mir Gottes Güte preisen"
  composer = "Johann Sebastian Bach"

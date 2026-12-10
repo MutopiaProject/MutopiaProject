@@ -9,7 +9,7 @@
   license = "Public Domain"
   maintainer = "Vassily Checkin"
   maintainerEmail = "ly@auriga.com"
-  lastupdated = "2003/Jun/5"
+  lastupdated = "2003-06-05"
   title="Deuxième Ballade"
   composer="F. Liszt"
   date="1853"

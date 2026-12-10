@@ -9,7 +9,7 @@
   composer =   "Johann Sebastian Bach (1685-1750)"
   style =   "Baroque"
   source =  "Bach-Gesellschaft"
-  lastupdated = "2005/12/25"
+  lastupdated = "2005-12-25"
 
   mutopiainstrument = "Harpsichord, Piano"
   mutopiatitle =      "Invention 13"

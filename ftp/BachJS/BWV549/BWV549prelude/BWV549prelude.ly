@@ -36,7 +36,7 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
  mutopiacopyright = "Public Domain"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
- lastupdated = "2007 décembre"
+ lastupdated = "2007-12"
 
  title =  \markup\center-align{" " " " " " " " " " " " " " " " "Prélude et fugue en ut mineur" "Prélude" }
  composer = \markup\center-align{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 549"}

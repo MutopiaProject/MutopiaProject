@@ -26,7 +26,7 @@
        copyright = "Creative Commons Attribution-ShareAlike 2.5"
        maintainer = "Philippe Hézaine"
        maintainerEmail = "philippe.hezaine@free.fr"
-       lastupdated = "2006/May/01"
+       lastupdated = "2006-05-01"
 
 
  footer = "Mutopia-2007/02/17-760"

@@ -28,7 +28,7 @@ global = {
     \header {
 	title = \markup \column { \null \fontsize #5 \override #'(font-name . "FreeSerif") "Aria" }
 	piece = "1.8"
-	lastupdated = "2013/05"
+	lastupdated = "2013-05"
 }
 
 \score {

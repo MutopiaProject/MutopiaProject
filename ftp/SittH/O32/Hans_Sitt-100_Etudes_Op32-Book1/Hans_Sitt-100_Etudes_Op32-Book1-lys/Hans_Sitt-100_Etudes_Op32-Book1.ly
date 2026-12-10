@@ -45,7 +45,7 @@ mutopiatitle = "100 Etudes"
  maintainer = "Erasmo Fernandes"
  maintainerEmail = "erasmo@violinista.org"
  maintainerWeb = "http://erasmo.info"
- lastupdated = "2007/Feb/13"
+ lastupdated = "2007-02-13"
 % -*- -*- -*- -*- -*- -*- -*- -*- -*- -*- -*- -*-
 
 title = "Hans Sitt"
