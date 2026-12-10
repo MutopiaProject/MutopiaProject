@@ -3,7 +3,7 @@
 # exactly the same measures for each instrument (within a given
 # movement). This script verifies that invariant.
 #
-# Originally written by William Chargin <wchargin@gmail.com>. Released
+# Originally written by Willow Chargin <wchargin@gmail.com>. Released
 # under the MIT License.
 set -eu
 
