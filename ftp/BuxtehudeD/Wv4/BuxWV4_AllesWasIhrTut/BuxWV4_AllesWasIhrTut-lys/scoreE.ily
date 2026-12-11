@@ -76,7 +76,7 @@ global={\key g \major }
   \header { piece = \markup \fontsize #1 \bold "V. Tutti" }
   \layout{ }
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 90 4) }
+    \tempo 4 = 90
     \context { \Voice \remove "Dynamic_performer"}
   }
 }
