@@ -1,0 +1,18 @@
+root = true
+
+# Files as the formatters write them
+[{*.ily,*.ly,*.md,*.nix,*.sh,*.toml,*.yml,.envrc,flake.lock}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Indentation of python-ly
+[{*.ily,*.ly}]
+indent_size = 2
+indent_style = space
+
+# Indentation of shfmt
+[{*.sh,.envrc}]
+indent_size = 2
+indent_style = space

@@ -1,0 +1,11 @@
+# Formatted files keep LF line endings in every checkout, as the formatters
+# write them.
+*.ily text eol=lf
+*.ly text eol=lf
+*.md text eol=lf
+*.nix text eol=lf
+*.sh text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+.envrc text eol=lf
+flake.lock text eol=lf
