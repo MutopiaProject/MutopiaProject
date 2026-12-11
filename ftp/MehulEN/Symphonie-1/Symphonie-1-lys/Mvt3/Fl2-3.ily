@@ -1,4 +1,4 @@
-﻿\version "2.11.61"      %Méhul - Symphonie 1 solm %Flute2 - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Flute2 - 3ème mvt
 
 
 \relative c''{
@@ -32,7 +32,7 @@
   %
   %
   r4 c'\f a
-  b4. \bar ":|:" r8 r4
+  b4. \bar ":..:" r8 r4
   R2. * 22	%% +2
   %
   %
@@ -74,7 +74,7 @@
   b4\f r r
   b r r
   b d\ff a
-  b r \bar ":|" \CAkey r
+  b r \bar ":|." \CAkey r
   R2. * 15
   %
   %

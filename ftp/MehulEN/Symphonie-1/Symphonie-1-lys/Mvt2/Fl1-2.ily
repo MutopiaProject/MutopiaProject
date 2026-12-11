@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm  		Flute1 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  		Flute1 - 2e mvt
 
 
 \relative c''{
@@ -103,7 +103,7 @@
   des8( c16 des ees8 des)
   des4( c8) r
   R2
-  des8[ \times 2/3 {f16( ees des)]} c8[ f32( ees des c)]
+  des8[ \tuplet 3/2 {f16( ees des)]} c8[ f32( ees des c)]
   bes8 aes16( ges) f8 a!
   a!4( bes8) \bar "||" \mark #8 r      %%% H 92
   \BAkey \BAstringTempo R2
@@ -128,9 +128,9 @@
   %
   %
   %
-  r4 ees8(\< ~ \times 2/3 {ees16[\> des c]}
+  r4 ees8(\< ~ \tuplet 3/2 {ees16[\> des c]}
   bes8\! a) r4
-  r4 ees'8( ~ \times 2/3 {ees16[\> des c]}
+  r4 ees'8( ~ \tuplet 3/2 {ees16[\> des c]}
   bes8\! a) r4
   R2 * 10
   %
@@ -149,7 +149,7 @@
   r4 r8 f'
   ees d c bes
   a g f es
-  \times 4/6 {d16([ c d ees e f]} \times 4/6 {g[ a bes b c ees)]}
+  \tuplet 6/4 {d16([ c d ees e f]} \tuplet 6/4 {g[ a bes b c ees)]}
   d4( c8) r
   R2 * 3
   %
