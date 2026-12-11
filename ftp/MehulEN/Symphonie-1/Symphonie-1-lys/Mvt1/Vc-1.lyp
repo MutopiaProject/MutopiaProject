@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Violoncelle - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Violoncelle - 1er mvt
   
 \relative c{
 \clef bass
@@ -78,17 +78,17 @@ bes4 bes, r2
 bes'1 ~
 bes2 r
 bes1 ~
-bes4. \clef tenor bes'8-| a-| g-| f-| ees-|
-d4. c8-| bes-| a-| g-| f-| \clef bass
-ees4. d8-| c-| bes-| a-| g-|
+bes4. \clef tenor bes'8-! a-! g-! f-! ees-!
+d4. c8-! bes-! a-! g-! f-! \clef bass
+ees4. d8-! c-! bes-! a-! g-!
 f4. g8 a bes c bes
 bes1 ~
 bes ~                %%% SOURCE: manque liaison
 bes4 r r2
 R1 																				\tag #'partie \pageTurn
-r4 r8 \clef tenor bes''8-| a-| g-| f-| ees-|
-d4. c8-| bes-| a-| g-| f-| \clef bass
-ees4. d8-| c-| bes-| a-| g-|
+r4 r8 \clef tenor bes''8-! a-! g-! f-! ees-!
+d4. c8-! bes-! a-! g-! f-! \clef bass
+ees4. d8-! c-! bes-! a-! g-!
 f4. g8 a bes c bes
 bes1 ~
 bes1 ~
@@ -153,7 +153,7 @@ R1
 bes2\ff \afterGrace bes,(\trill {a32[ bes)]}
 des1
 c8 e16( d! c8) g'16( f e4) r
-r8 e16( f g8) c,16( d e8) c-| d-| e-|
+r8 e16( f g8) c,16( d e8) c-! d-! e-!
 \mark #5 f2 r8 f c aes'                        %%% E     147
 f c'16( bes aes8) aes16( g f8) ees d! c
 \afterGrace b1(\sfz\trill {a!32[ b)]} 
@@ -161,7 +161,7 @@ d4 r r2
 c'2\ff \afterGrace c,(\trill {b32[ c)]}
 ees1
 d8 fis16( e d8) a'16( g fis4) r
-r8 fis16( g a8) d,16( e fis8) d-| e-| fis
+r8 fis16( g a8) d,16( e fis8) d-! e-! fis
 g2 r8 g d bes'
 g8 d'16( c bes8) bes16( a g8) f! e d
 \afterGrace cis1(\sfz\trill {b32[ cis)]}
@@ -186,7 +186,7 @@ g4 g, r2
 g'1 ~
 g2 r
 g1 ~
-g4. \clef tenor g'8-| fis-| e-| d-| c-| 
+g4. \clef tenor g'8-! fis-! e-! d-! c-! 
 b4. a8 g fis e d
 \clef bass c4. b8 a g fis e
 d4. e8 fis g a fis

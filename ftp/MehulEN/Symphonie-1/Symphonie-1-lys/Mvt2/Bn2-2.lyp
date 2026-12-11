@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Basson2 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Basson2 - 2e mvt
  
 \relative c{
 \clef bass
@@ -73,7 +73,7 @@ R2 * 20
 r4 r8 \bar "||" \mark #11 d         %%% K 129
 c bes a g
 f ees d c
-\times 2/3 {bes16( a bes} \times 2/3 {c cis d} ees4)
+\tuplet 3/2 {bes16( a bes} \tuplet 3/2 {c cis d} ees4)
 f4. r8
 R2 * 15
 %

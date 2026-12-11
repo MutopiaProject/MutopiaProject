@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Clarinette1 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Clarinette1 - 1er mvt
 
 \relative c''{
 \clef treble
@@ -82,10 +82,10 @@ f) r
 R1 * 3 
 %
 %
-r4 r8 bes,-| c-| d-| ees-| f-|
-g-| r r4 r2
-r4 r8 bes,-| c-| d-| ees-| f-|
-g-| r r4 r2
+r4 r8 bes,-! c-! d-! ees-! f-!
+g-! r r4 r2
+r4 r8 bes,-! c-! d-! ees-! f-!
+g-! r r4 r2
 R1 * 2 
 %
 r4 ees4.-> d8-. c-. bes-.
@@ -190,10 +190,10 @@ d) r
 R1 * 3 
 %
 %
-r4 r8 g,-| a-| b-| c-| d-|
-e-| r r4 r2
-r4 r8 g,-| a-| b-| c-| d-|
-e-| r r4 r2
+r4 r8 g,-! a-! b-! c-! d-!
+e-! r r4 r2
+r4 r8 g,-! a-! b-! c-! d-!
+e-! r r4 r2
 R1
 r4 b4. a8 g fis
 e d c r r2

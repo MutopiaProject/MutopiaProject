@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Basson1 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Basson1 - 2e mvt
   
 \relative c{
 \clef bass
@@ -75,7 +75,7 @@ des! f c f
 bes,) r r4
 R2
 r4 r8 f'(
-des)[ \times 2/3 {f16( ees des]} c8)[ f32( ees des c]
+des)[ \tuplet 3/2 {f16( ees des]} c8)[ f32( ees des c]
 bes8) r r4
 des,8. es16 f8 f,
 bes4. \bar "||" \mark #8 r8      %%% H 92
@@ -107,8 +107,8 @@ R2 * 6
 r4 r8 \bar "||" \mark #11 f         %%% K 129
 ees d c bes
 a g f ees
-%%			\times 2/3 {d16( c d} \times 2/3 {ees e f} \times 2/3 {g a bes} \times 2/3 {b c ees)}
-\times 4/6 {d16( c d ees e f} \times 4/6 {g a bes b c ees)}
+%%			\tuplet 3/2 {d16( c d} \tuplet 3/2 {ees e f} \tuplet 3/2 {g a bes} \tuplet 3/2 {b c ees)}
+\tuplet 6/4 {d16( c d ees e f} \tuplet 6/4 {g a bes b c ees)}
 d4( c8) r
 R2 * 15
 %

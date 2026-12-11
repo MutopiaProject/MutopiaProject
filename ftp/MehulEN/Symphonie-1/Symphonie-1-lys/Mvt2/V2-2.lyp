@@ -1,4 +1,4 @@
-﻿\version "2.11.49"      %Méhul - Symphonie 1 solm  %Violon2 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Violon2 - 2e mvt
 
 \relative c''{
 \clef treble
@@ -97,7 +97,7 @@ bes,4( ~ bes16 a bes a)
 bes8( a16 bes c8) bes
 bes4( a8) r
 bes4( ~ bes16 a bes c)
-des8[ \times 2/3 {f16( ees des)]} c8 f32( ees des c)
+des8[ \tuplet 3/2 {f16( ees des)]} c8 f32( ees des c)
 bes8 bes,4 ees8
 ees4( des8) \bar "||" \mark #8 r      %%% H 92
 \BAkey r \BAstringTempo f16( g a bes c d)
@@ -115,35 +115,35 @@ r4 r16 g' f ees
 d f c f ees f d f
 g f g a bes f ees f
 d bes c d ees g f ees
-d f d f d8 \bar "||" \mark #9 \times 2/3 {f16\ff f f}             %%% I 108
-a8 \times 2/3 {f16 f f} bes8 \times 2/3 {f16 f f}
-<f c'>4 r8 \times 2/3 {f16 f f}
-a8 \times 2/3 {f16 f f} bes8 \times 2/3 {f16 f f}
-<f c'>4 r8 \times 2/3 {f16 f f}
-<f c'>4 r8 \times 2/3 {f16 f f}
+d f d f d8 \bar "||" \mark #9 \tuplet 3/2 {f16\ff f f}             %%% I 108
+a8 \tuplet 3/2 {f16 f f} bes8 \tuplet 3/2 {f16 f f}
+<f c'>4 r8 \tuplet 3/2 {f16 f f}
+a8 \tuplet 3/2 {f16 f f} bes8 \tuplet 3/2 {f16 f f}
+<f c'>4 r8 \tuplet 3/2 {f16 f f}
+<f c'>4 r8 \tuplet 3/2 {f16 f f}
 <f c'>4 r
 R2 * 3
 %
 %
-r4 ges8\p\> ~ \times 2/3 {ges16 f ees\!}
+r4 ges8\p\> ~ \tuplet 3/2 {ges16 f ees\!}
 des8( c) r4
 R2 * 2
 %  
-\pageBreak r4 r8 \times 2/3 {d16 ees f}
-g8 \times 2/3 {f16 g a} bes8( a)
+\pageBreak r4 r8 \tuplet 3/2 {d16 ees f}
+g8 \tuplet 3/2 {f16 g a} bes8( a)
 g( f ees d)
 cis( c bes) r
-r4 r8 \times 2/3 {d16 ees f}
-g8 \times 2/3 {f16 g a} bes8 r
+r4 r8 \tuplet 3/2 {d16 ees f}
+g8 \tuplet 3/2 {f16 g a} bes8 r
 r4 r8 c,(
-d) bes bes \bar "||" \mark #11 \times 2/3 {r16 f'( g)}         %%% K 129
-\times 4/6 {a( g a bes a bes)} \times 4/6 {c( a bes c d e)}
-\times 4/6 {f( e f) r e( f)} \times 4/6 {r e( f g aes a)}
-bes4( ~ \times 4/6 {bes16 fis g d ees c)}
+d) bes bes \bar "||" \mark #11 \tuplet 3/2 {r16 f'( g)}         %%% K 129
+\tuplet 6/4 {a( g a bes a bes)} \tuplet 6/4 {c( a bes c d e)}
+\tuplet 6/4 {f( e f) r e( f)} \tuplet 6/4 {r e( f g aes a)}
+bes4( ~ \tuplet 6/4 {bes16 fis g d ees c)}
 bes4( a8) d
 c bes a g
 f ees d c
-\times 4/6 {bes16( a bes c cis d)} ees16.( d32 \times 2/3 {aes'16 g c)}
+\tuplet 6/4 {bes16( a bes c cis d)} ees16.( d32 \tuplet 3/2 {aes'16 g c)}
 bes4( a8) ees(\fp ~
 ees d ees) c(\fp ~
 c b c) ees(\fp ~

@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm  %Violon1 - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Violon1 - 3ème mvt
  
 \relative c''{
 \clef treble
@@ -63,7 +63,7 @@ r4 r8 gis'\p a b
 c a e gis\< a b
 c a e gis a b\!
 c4 <c, e>\f <a fis'>
-<b g'>4. \bar ":|:" r8 r4
+<b g'>4. \bar ":..:" r8 r4
 R2. * 3
 %
 %
@@ -99,7 +99,7 @@ r4 r8 fis,\p g a
 b g d\< fis g a
 b g d fis g a\!
 b4 d,\ff <a fis'>
-<b g'> r \bar ":|" \CAkey r
+<b g'> r \bar ":|." \CAkey r
 R2. 
 r4\pizz r fis'\p
 g a bes

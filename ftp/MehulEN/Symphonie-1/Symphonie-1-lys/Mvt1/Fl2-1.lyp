@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm  		Flute2 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  		Flute2 - 1er mvt
  
  
 \relative c''{
@@ -148,7 +148,7 @@ R1 * 5
 %
 %
 %
-r4 r8 a'-|\mf a2:8-|
+r4 r8 a'-!\mf a2:8-!
 a8 r r4 r2
 r r8 bes\f f des'
 bes4 r r8 aes g f

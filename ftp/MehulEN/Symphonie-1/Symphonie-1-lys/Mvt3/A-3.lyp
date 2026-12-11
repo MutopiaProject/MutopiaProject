@@ -1,4 +1,4 @@
-﻿\version "2.11.61"      %Méhul - Symphonie 1 solm  %Alto - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Alto - 3ème mvt
 
 \relative c'{
 \clef alto
@@ -63,7 +63,7 @@ e2. ~
 e ~
 e ~
 e4 e\f d
-<g, d'>4. \bar ":|:" r8 r4
+<g, d'>4. \bar ":..:" r8 r4
 R2. * 3
 %
 %
@@ -99,7 +99,7 @@ r4 r8 c\p b a
 g b d c\< b a
 g b d c b a\!
 g4 g'\ff <d a'>
-<g, d' b'> r \bar ":|" \CAkey r
+<g, d' b'> r \bar ":|." \CAkey r
 R2. \tag #'partie \pageTurn
 r4\pizz r a'\p
 g fis g

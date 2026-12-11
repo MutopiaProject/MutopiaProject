@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm 		Flute1 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm 		Flute1 - 1er mvt
 
 \relative c''{
 \clef treble
@@ -83,9 +83,9 @@ f'4(\> d8)\! r r2
 g4(\> ees8)\! r r2
 ees4( c8) r r2
 d4( bes8) r r2
-r4 r8 a-| bes-| c-| d-| ees-|
+r4 r8 a-! bes-! c-! d-! ees-!
 f4( d8) r r2
-r4 r8 a-| bes-| c-| d-| ees-|
+r4 r8 a-! bes-! c-! d-! ees-!
 f4( d8) r r2
 R1 * 5
 %
@@ -148,7 +148,7 @@ R1 * 5
 %
 %
 %
-r4 r8 a-|\mf c2:8
+r4 r8 a-!\mf c2:8
 c8 r r4 r2
 r r8 bes\f f des'
 bes4 r r8 aes g f
@@ -191,9 +191,9 @@ d'4( b8) r r2
 e4( c8) r r2
 d4( a8) r r2
 b4( g8) r r2
-r4 r8 fis-| g-| a-| b-| c-|
+r4 r8 fis-! g-! a-! b-! c-!
 d4( b8) r r2
-r4 r8 fis-| g-| a-| b-| c-|
+r4 r8 fis-! g-! a-! b-! c-!
 d4( b8) r r2
 R1 * 5
 %
@@ -213,7 +213,7 @@ d4 r r2
 e1 ~
 e ~
 e4 r r2
-r4 r8 cis-| e-| cis-| e-| cis-|
+r4 r8 cis-! e-! cis-! e-! cis-!
 d4 r r2
 R1 * 3
 %

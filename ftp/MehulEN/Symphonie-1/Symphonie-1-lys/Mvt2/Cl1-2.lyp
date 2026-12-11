@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Clarinette1 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Clarinette1 - 2e mvt
  
 \relative c''{
 \clef treble
@@ -74,9 +74,9 @@ R2
 r8 f(\< ges\!\> f)\!
 r f(\< ges\!\> f)\!
 R2
-r4 ees8( ~ \times 2/3 {ees16[\> des c\!]}
+r4 ees8( ~ \tuplet 3/2 {ees16[\> des c\!]}
 bes8 a) r4
-r4 ees'8( ~ \times 2/3 {ees16[\> des c\!]}
+r4 ees'8( ~ \tuplet 3/2 {ees16[\> des c\!]}
 bes8 a) r4
 R2 * 10
 %

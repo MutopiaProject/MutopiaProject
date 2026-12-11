@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm  %Basson2 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Basson2 - 1er mvt
  
 \relative c{
 \clef bass

@@ -1,4 +1,4 @@
-﻿\version "2.11.61"      %Méhul - Symphonie 1 solm %Basson1 - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Basson1 - 3ème mvt
 
 \relative c{
 \clef bass
@@ -33,7 +33,7 @@ gis4 r r
 R2. * 3
 %
 %
-r4 r8 \bar ":|:" \clef bass d(\mf e d
+r4 r8 \bar ":..:" \clef bass d(\mf e d
 c b a c b a
 g b a g fis a
 g fis e g fis e)
@@ -69,7 +69,7 @@ d2. ~
 d ~
 d ~
 d4 d d\ff
-g, r \bar ":|" \CAkey r
+g, r \bar ":|." \CAkey r
 R2. * 15
 %
 %
