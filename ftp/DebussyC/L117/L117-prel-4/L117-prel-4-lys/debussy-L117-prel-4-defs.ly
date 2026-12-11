@@ -1,6 +1,6 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
 
-\version "2.19.17"
+\version "2.26.0"
 
 %--------Definitions for Debussy Prelude 4
 
@@ -8,8 +8,8 @@ staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
 fakeThreeFour = {
-  \override Score.TimeSignature #'stencil = #ly:text-interface::print
-  \override Score.TimeSignature #'text = \markup {
+  \override Score.TimeSignature.stencil = #ly:text-interface::print
+  \override Score.TimeSignature.text = \markup {
     \override #'(baseline-skip . 0) \column { \number 3 \number 4 }
   }
 }
@@ -53,43 +53,14 @@ octaveNeutral = \ottava #0
                   (list (last elts))))))
 
 stringSpanner =
-#(define-music-function (parser location left music)(string? ly:music?)
+#(define-music-function (left music)(string? ly:music?)
    #{
      \override TextSpanner.bound-details.left.text = $left
      \override TextSpanner.bound-details.right.text =
-     \markup { \musicglyph #"scripts.caesura.straight" }
+     \markup { \musicglyph "scripts.caesura.straight" }
      $(text-spanner-start-stop music)
    #})
 %-- End Spanners
-
-%-- Shape function for Laissez Vibrer ties on chords
-%-- Usage: \shapeLVTieColumn #'( (shape-offsets) [(shape-offsets) ...] )
-%--        shape-offsets = (left-end-point)
-%--                        (first-curve-point)
-%--                        (second-curve-point)
-%--                        (right-end-point)
-%--        left-end-point = x-offset . y-offset
-%--        others...      = the same
-shapeLVTieColumn =
-#(define-music-function (parser location all-offsets) (list?)
-   #{
-     \override LaissezVibrerTieColumn.before-line-breaking =
-     #(lambda (grob)
-        (let ((ties (ly:grob-array->list (ly:grob-object grob 'ties))))
-          (for-each
-           (lambda (tie offsets)
-             (set! (ly:grob-property tie 'control-points)
-                   (map
-                    (lambda (x y) (coord-translate x y))
-                    (ly:tie::calc-control-points tie)
-                    offsets)))
-           ties all-offsets)))
-   #})
-
-shapeLVTieOne = \shapeLVTieColumn #' (
-                                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
-                                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
-                                       )
 
 shapeSlurOne = \shape #'((0 . 0) (3 . 0) (5 . 0) (8 . 3.75)) Slur
 shapeTieOne = \shape #'((0 . 0) (-0.25 . 0) (-0.75 . 0) (-1 . 0)) Tie
@@ -104,8 +75,8 @@ shapeSlurThree = \shape #'(
 
 subgroupByEights = {
   \set subdivideBeams = ##t
-  \set baseMoment = #(ly:make-moment 1/8)
-  \set beatStructure = #'(2 2 2)
+  \set beatBase = #1/8
+  \set beatStructure = 2,2,2
 }
 
 global = {
