@@ -33,6 +33,11 @@ to the repository.
 files are formatted, and ``nix fmt`` formats them.  The music is left as
 its contributors wrote it.
 
+For each pull request, GitHub Actions runs ``lint-commits``, which checks
+that every commit subject has the form ``area: description`` and that no
+commit is a merge or a fixup.  ``lint-commits origin/master``, in the
+shell, runs the same check on a local branch.
+
 The shell also provides ``ly`` from `python-ly
 <https://github.com/frescobaldi/python-ly>`_, the library behind
 Frescobaldi, which formats LilyPond files.  ``ly -i reformat FILE``

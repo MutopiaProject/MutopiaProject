@@ -1,0 +1,20 @@
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  # Commit messages of the pull request, as in the lint-commits job of Nixpkgs
+  commits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@main
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0 # History back to the base branch
+      - uses: cachix/install-nix-action@master
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+      - run: nix run .#lint-commits -- "$BASE_SHA" "$HEAD_SHA"
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}

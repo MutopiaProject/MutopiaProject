@@ -11,6 +11,14 @@
       programs = {
         nixfmt.enable = true;
         rumdl-format.enable = true;
+        shfmt = {
+          enable = true;
+          includes = [
+            "*.envrc"
+            "flake/*.sh"
+          ];
+          indent_size = 2;
+        };
         taplo.enable = true;
         yamlfmt.enable = true;
       };
