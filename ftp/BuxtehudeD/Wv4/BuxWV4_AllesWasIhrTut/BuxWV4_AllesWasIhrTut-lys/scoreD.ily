@@ -71,9 +71,9 @@ global={\key g \major }
 	>>
 >>
 \header { piece = \markup \fontsize #1 \bold "IV. " }	
-\layout{  %\context { \RemoveEmptyStaffContext }  
+\layout{  %\context { \Staff \RemoveEmptyStaves }  
   }
-\midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) }
+\midi { \tempo 4 = 80
  		 \context { \Voice \remove "Dynamic_performer"}
  		  }
 }

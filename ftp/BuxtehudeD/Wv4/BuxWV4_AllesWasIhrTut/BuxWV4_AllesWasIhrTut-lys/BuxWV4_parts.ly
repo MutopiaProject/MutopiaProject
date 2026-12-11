@@ -1,4 +1,4 @@
-\version "2.13.0"
+\version "2.26.0"
 \header {
  title = "Alles was ihr tut"
  subtitle = "BuxWV 4"
@@ -18,9 +18,9 @@ mystaffsize = #20
 }
 \layout{	
 	\context { \FiguredBass
-	\override VerticalAxisGroup #'Y-extent = #'(0 . 0)
-	\override VerticalAxisGroup #'minimum-Y-extent = ##f
-	\override VerticalAxisGroup #'keep-fixed-while-stretching = ##t
+	\override VerticalAxisGroup.Y-extent = #'(0 . 0)
+	\override VerticalAxisGroup.minimum-Y-extent = ##f
+	\override VerticalAxisGroup.keep-fixed-while-stretching = ##t
 	figuredBassAlterationDirection = #RIGHT
 	figuredBassPlusDirection = #RIGHT
 	}
