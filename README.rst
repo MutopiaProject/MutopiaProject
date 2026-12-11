@@ -40,3 +40,8 @@ trailing whitespace, without changing the music.  treefmt then gives
 each LilyPond file LF line endings, no blank lines at the end, and a
 final newline, and Git keeps the LilyPond files with LF line endings in
 every checkout.
+
+For each pull request, GitHub Actions runs ``lint-commits``, which checks
+that every commit subject has the form ``area: description`` and that no
+commit is a merge or a fixup.  ``lint-commits origin/master``, in the
+shell, runs the same check on a local branch.
