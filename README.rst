@@ -15,3 +15,28 @@ available if you are interested in contributing using GITHUB.
 Please see the main website
 `contribution page <http://www.mutopiaproject.org/contribute.html>`_ for
 information on how to submit by email if you are not comfortable with GITHUB.
+
+Development environment
+-----------------------
+
+The `Nix <https://nixos.org>`_ flake at the root of this repository is a
+convenience for setting up an environment, not a requirement.  Any
+installation of LilyPond is sufficient to contribute.
+
+The flake provides an up-to-date release of LilyPond, with the TeX Gyre
+text fonts that the official LilyPond binaries bundle.  ``nix develop``
+enters a shell with LilyPond and its tools, such as ``convert-ly``.  With
+`direnv <https://direnv.net>`_, ``direnv allow`` loads the shell on entry
+to the repository.
+
+``nix flake check`` tests the tooling, runs ShellCheck on the shell
+scripts, and checks that the tooling, the Markdown files, the shell
+scripts, and the LilyPond files are formatted.  ``nix fmt`` formats
+them.  The LilyPond files are formatted by ``ly reformat`` from
+`python-ly <https://github.com/frescobaldi/python-ly>`_, the library
+behind Frescobaldi, whose ``ly`` command the shell also provides.
+``ly reformat`` reindents a file, breaks lines at braces, and removes
+trailing whitespace, without changing the music.  treefmt then gives
+each LilyPond file LF line endings, no blank lines at the end, and a
+final newline, and Git keeps the LilyPond files with LF line endings in
+every checkout.

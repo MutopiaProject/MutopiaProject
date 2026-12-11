@@ -1,0 +1,1 @@
+((nil . ((mode . editorconfig))))
