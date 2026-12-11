@@ -44,7 +44,7 @@ global={\key g \major }
   \header { piece = \markup \fontsize #1 \bold "I. Sonata" }
   \layout{ }
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 140 4) }
+    \tempo 4 = 140
     \context { \Voice \remove "Dynamic_performer"}
   }
 }

@@ -14,9 +14,8 @@ s1.*39
 %stromenti
 \time 4/4
 \set Score.tempoHideNote = ##t
-\tempo 2 = 90
+\tempo "adagio" 2 = 90
 \markUpBegin \mark \markup { \italic "Stromenti" }
-\tempoIndication "adagio"
 \newSpacingSection
 s1*8
 \newSpacingSection
