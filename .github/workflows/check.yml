@@ -18,3 +18,23 @@ jobs:
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
       - run: nix flake check
+  # Engraving of the pieces that a pull request changes in the Nix sandbox,
+  # for review
+  pieces:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@main
+        with:
+          fetch-depth: 0 # History back to the base branch
+      - uses: cachix/install-nix-action@master
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+          extra_nix_config: sandbox = true
+      - run: nix run .#piece -- build --changed "origin/$GITHUB_BASE_REF"
+      - uses: actions/upload-artifact@main
+        if: always()
+        with:
+          name: engraved
+          path: engraved/
+          if-no-files-found: ignore

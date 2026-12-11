@@ -46,3 +46,42 @@ whitespace, without changing the music.  Its use is optional, and nothing
 checks it.  It can rewrite a large part of an existing file and converts
 CRLF line endings to LF, so it is best applied to new pieces rather than
 to corrections.
+
+Engraving and upgrading pieces
+------------------------------
+
+The shell provides ``piece``, which ``nix run .#piece --`` also runs.  It
+writes PDF and MIDI files to ``engraved/``.  A path names a piece, a file
+of one, or a directory such as a composer or an opus. ::
+
+  piece engrave ftp/BachJS/BWV776/bach-invention-05
+  piece build ftp/BachJS/BWV776/bach-invention-05
+  piece upgrade ftp/BurgmullerJFF/O100
+
+``piece engrave`` runs LilyPond directly, which is faster but also sees the
+fonts of the host.  ``piece build`` engraves each piece with ``nix build``
+in the Nix sandbox, as GitHub Actions does, and so gives the most accurate
+result.  Nix sees only the files that Git tracks.  The same build is
+available without ``piece``, with the output linked at ``result``.  A
+directory name that contains a dot is quoted. ::
+
+  nix build .#ftp.BachJS.BWV776.bach-invention-05
+  nix build '.#ftp.BachJS."Nun_komm.28"'
+
+``piece upgrade`` converts every file of each piece to the release of
+LilyPond in the flake with ``convert-ly``, and then engraves it.  The diff
+and the PDFs need review before a commit, as ``convert-ly`` cannot convert
+every construct and a converted piece can engrave differently.
+
+Continuous integration
+----------------------
+
+For each pull request, GitHub Actions builds every changed piece that
+declares the same stable series as the LilyPond in the flake, in the Nix
+sandbox, and fails if LilyPond fails.  A changed piece that declares an
+older version is reported and skipped, so that a correction to an old
+piece does not require its upgrade.
+
+Building a piece locally with ``nix build`` reproduces this result exactly
+and is recommended, but it is not required: the PDFs of each run can be
+downloaded from GitHub Actions as the ``engraved`` artifact.
