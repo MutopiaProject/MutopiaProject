@@ -3,11 +3,11 @@
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup << 
       \instrStaff \markup Oboe <<
-        \override Score.VerticalAxisGroup #'remove-first = ##t
+        \override Score.VerticalAxisGroup.remove-first = ##t
         \keepWithTag #'up \global
         \clef treble \includeNotes #"oboe"
       >>
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Violino I." <<
           \keepWithTag #'upB \global
           { s4.*10 s4 s2._"(senza Oboe.)" }
@@ -36,7 +36,7 @@
   >>
   \header {
     scene = "SCENA VII."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Appartamento di Cleopatra. }
       \line { \smallCaps Cleopatra (con guardie) frà le sue damigelle, }
       \line { che piangono, e poi \smallCaps Cesare con soldati. }
@@ -45,10 +45,15 @@
   }
   \layout { 
     \context {
-      \RemoveEmptyStaffContext
+      \Staff \RemoveEmptyStaves
       \consists "Mark_engraver" 
     } 
     #(define tweak-key (*current-piece*))
   }
-  \midi { \tempo 4 = 80 }
+  
+  \midi {
+    \tempo 4 = 80
+    }
+
+
 }

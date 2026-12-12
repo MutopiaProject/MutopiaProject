@@ -3,13 +3,13 @@
     \time 4/4
     \key c \major
     s1*7
-    \set Score.measureLength = #(ly:make-moment 5 4) s1 s4
-    \set Score.measureLength = #(ly:make-moment 4 4) s1*7
-    \set Score.measureLength = #(ly:make-moment 5 4) s1 s4
-    \set Score.measureLength = #(ly:make-moment 4 4) s1*8
-    \set Score.measureLength = #(ly:make-moment 5 4) s1 s4
-    \set Score.measureLength = #(ly:make-moment 4 4) s1*5
-    \set Score.measureLength = #(ly:make-moment 5 4) s1 s4
+    \set Score.measureLength = #5/4 s1 s4
+    \set Score.measureLength = #4/4 s1*7
+    \set Score.measureLength = #5/4 s1 s4
+    \set Score.measureLength = #4/4 s1*8
+    \set Score.measureLength = #5/4 s1 s4
+    \set Score.measureLength = #4/4 s1*5
+    \set Score.measureLength = #5/4 s1 s4
     \bar "|."
   }
   \tag #'recit {

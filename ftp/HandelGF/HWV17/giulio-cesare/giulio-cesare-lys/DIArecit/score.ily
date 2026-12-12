@@ -15,7 +15,7 @@
   >>
   \header {
     scene = "SCENA IX."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Mentre \smallCaps Cornelia corre alla vita
               di \smallCaps Tolomeo, }
       \line { sopragiunge \smallCaps Sesto con spada nuda in mano. }
@@ -24,5 +24,10 @@
   }
   \layout { indent = \noindent
             #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 120 }
+  
+  \midi {
+    \tempo 4 = 120
+    }
+
+
 }

@@ -1,3 +1,4 @@
+\version "2.26.0"
 \include "common/common.ily"
 
 \header {
@@ -19,28 +20,28 @@
   composer = "George Frideric Haendel"
   opus = "HWV 17"
   date = "1724"
-  edition = \markup \center-align {
+  edition = \markup \center-column {
     \line { From the Deutsche Händelgesellschaft Edition }
     \line { Edited by Frideric Chrysander }}
   copyright = \markup \line { Copyright © 2005-2006 \maintainer }
-  longcopyright = \markup \center-align {
+  longcopyright = \markup \center-column {
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 2.5 License }
   }
   tagline = \markup { 
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \box \center-align {
+    \box \center-column {
       \small \line {
         \copyright
-        \with-url #"http://nicolas.sceaux.free.fr"
+        \with-url "http://nicolas.sceaux.free.fr"
         \teeny "<nicolas.sceaux.free.fr>"
         \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org" 
+        Typeset using \with-url "http://www.LilyPond.org" 
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+        $(string-append "version " (lilypond-version)) \hspace #-1 .
       }
       \small \line { 
-        Sheet music from \with-url #"http://www.MutopiaProject.org"
+        Sheet music from \with-url "http://www.MutopiaProject.org"
         \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 
                 \teeny .org \hspace #0.5 }
         • \hspace #0.5 \italic Free to download, with the \italic freedom
@@ -48,7 +49,7 @@
       \teeny \line { 
         Licensed under the Creative Commons Attributio 2.5 License, 
         for details see: \hspace #-0.5 
-        \with-url #"http://creativecommons.org/licenses/by/2.5" 
+        \with-url "http://creativecommons.org/licenses/by/2.5" 
         http://creativecommons.org/licenses/by/2.5 }
     }
   }
@@ -95,7 +96,9 @@
 \includeScore "BGFrecit"
                                 % Break A4
 %% scena VIII
-\includeScore "BHAcornelia"
+%% The BHAcornelia directory (Arioso. Cornelia: Nel tuo seno, amico sasso)
+%% is missing from these sources.
+%\includeScore "BHAcornelia"
 \includeScore "BHBrecit"
 \includeScore "BHCsesto"
 \includeScore "BHDrecit"

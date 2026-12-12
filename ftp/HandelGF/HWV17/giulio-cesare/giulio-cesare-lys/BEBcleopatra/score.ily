@@ -23,5 +23,10 @@
   >>
   \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi {\tempo 4 = 128}
+  
+  \midi {
+    \tempo 4 = 128
+    }
+
+
 }

@@ -55,11 +55,11 @@ r2 e8 d r4 |
             r cis'16( d' )e'8 d' r cis'16( d' )e'8 d' |
             r cis'16( d' )e'8 d' cis' a d' g |
             %%40
-            a4 \once \override TextScript #'extra-offset = #'(0 . -3)
+            a4 \once \override TextScript.extra-offset = #'(0 . -3)
             s2.^"col parte." | \break
         }
         \new Staff {
-            \override Score.BreakAlignment #'break-align-orders = 
+            \override Score.BreakAlignment.break-align-orders = 
             ##(; end-of-line:
                (instrument-name left-edge ambitus breathing-sign
                 clef key-cancellation key-signature
@@ -72,7 +72,7 @@ r2 e8 d r4 |
                (instrument-name left-edge ambitus breathing-sign
                 clef key-cancellation key-signature staff-bar
                 time-signature custos))
-            \override Staff.TimeSignature #'break-visibility = #all-invisible
+            \override Staff.TimeSignature.break-visibility = #all-invisible
             \break
             \clef bass 
             \key d \minor

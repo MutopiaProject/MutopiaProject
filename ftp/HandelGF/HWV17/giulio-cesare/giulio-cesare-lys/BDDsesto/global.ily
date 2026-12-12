@@ -7,7 +7,7 @@
   \break
 }
 \time 3/8
-\tag #'(up partUp) \tempoMark \markup { \null \translate #'(0 . 2) Largo. }
+\tag #'up \tag #'partUp \tempoMark \markup { \null \translate #'(0 . 2) Largo. }
 s4. 
 -\tag #'flauti ^"Flauto I.II."
 -\tag #'violinoI ^"Violino I."

@@ -8,8 +8,8 @@ s2
 s4 
 s8
 \tag #'recit {
-  \once \override Voice . TextScript #'no-spacing-rods = ##f
-  \once \override Voice . TextScript #'extra-offset = #(cons 0 -11)
+  \once \override Voice.TextScript.extra-spacing-width = #'(0 . 0)
+  \once \override Voice.TextScript.extra-offset = #(cons 0 -11)
 }
 s8 -\tag #'recit ^\markup { " " 
                             \scenic \column {
@@ -20,6 +20,6 @@ s8 -\tag #'recit ^\markup { " "
 s2. 
 s1*3
 s1*2
-\set Score.measureLength = #(ly:make-moment 5 4)
+\set Score.measureLength = #5/4
 s1 s4
 \bar "|."

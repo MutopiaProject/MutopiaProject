@@ -9,6 +9,6 @@ s1 s2
 
 s2 
 s1
-\set Score.measureLength = #(ly:make-moment 5 4) 
+\set Score.measureLength = #5/4 
 s1 s4
 \bar "|."

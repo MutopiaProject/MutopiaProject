@@ -35,7 +35,7 @@
       \clef bass \includeNotes #"bassi"
     >>
     
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \instrStaff \markup \instruments { "Oboe I.  " "Violino I." } <<
         \keepWithTag #'() \global
         \clef treble \includeNotes #"orch-tutti1"
@@ -62,5 +62,10 @@
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 60 }
+  
+  \midi {
+    \tempo 4 = 60
+    }
+
+
 }

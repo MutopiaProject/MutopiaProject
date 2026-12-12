@@ -2,9 +2,9 @@ r8 c''16 d'' e'' f'' |
 g''8 c'' c''' |
 b'' c'''16(  b'') a''(  b'') |
 g''8 \grace {
-  \override Stem   #'stroke-style = #"grace"
-  \override Grace.Stem   #'stroke-style = #'() f''16 
-  \revert Stem #'stroke-style }
+  \override Flag.stroke-style = #"grace"
+  \override Grace.Flag.stroke-style = #'() f''16 
+  \revert Flag.stroke-style }
  e''16 d'' c''8 |
 %%5
 r g'' e'' |

@@ -1,8 +1,5 @@
-\version "2.7.13"
-#(use-modules (ice-9 optargs))
-
-%% #{ ... #} syntax redefinition, in order to allow text substitution
-\include "../common/sharp-curly.ily"
+\version "2.26.0"
+#(use-modules (ice-9 optargs) (ice-9 ftw))
 
 %% Custom figured bass
 \include "../common/figured-bass.ily"
@@ -14,37 +11,60 @@
 
 #(define *part-name* (make-parameter ""))
 
-setPartScore = #(def-music-function (parser location name) (string?)
-                 (*current-piece* (string-append "../" name))
-                 (make-music 'SequentialMusic))
+%% Directory above parts/, which holds the score directories
+#(define scores-directory
+  (dirname (dirname (car (ly:input-file-line-char-column (*location*))))))
 
-includePartScore = #(def-music-function (parser location score-id part-name) (string? string?)
-                     (parameterize ((*current-piece* (string-append "../" score-id))
+%% Return the score directory of a part score identifier "A-SS-N" (act,
+%% scene, number).  Its name starts with the letters for act A (0 is A),
+%% scene SS (01 is A) and number N (1 is A), for example BABcesare for
+%% "1-01-2".
+#(define (part-score-directory score-id)
+  (let* ((fields (map string->number (string-split score-id #\-)))
+         (prefix (list->string
+                  (map (lambda (n offset) (integer->char (+ n offset)))
+                       fields
+                       (list (char->integer #\A)
+                             (1- (char->integer #\A))
+                             (1- (char->integer #\A))))))
+         (dirs (scandir scores-directory
+                        (lambda (name) (string-prefix? prefix name)))))
+    (if (pair? dirs)
+        (car dirs)
+        (begin
+          (ly:warning "no score directory for ~a" score-id)
+          prefix))))
+
+setPartScore = #(define-music-function (name) (string?)
+                 (*current-piece* (string-append scores-directory "/" (part-score-directory name)))
+                 (make-music 'SequentialMusic 'void #t))
+
+includePartScore = #(define-music-function (score-id part-name) (string? string?)
+                     (parameterize ((*current-piece* (string-append scores-directory "/" (part-score-directory score-id)))
                                     (*part-name* (if (string-null? part-name)
                                                   ""
                                                   (string-append "-" part-name))))
-                      (ly:parser-parse-string (ly:clone-parser parser) 
+                      (ly:parser-parse-string (ly:parser-clone) 
                        (string-append "\\include \"" 
                         (*current-piece*) "/score" (*part-name*) ".ily\""))
-                      (make-music 'SequentialMusic)))
+                      (make-music 'SequentialMusic 'void #t)))
 
-includePageTweaks = #(def-music-function (parser location) ()
-                      (let ((filename (string-append 
-                                       (*current-piece*) "/tweaks" (*part-name*) ".ily")))
-                        (if (and (*use-page-tweaks*) (access? filename R_OK))
-                            #{ \include "@filename" #}
-                            (make-music 'SequentialMusic))))
+%% The page tweak files of the reduction (tweaks*.ily in the score
+%% directories) need a \tweakStaffSpace command that these sources lack, so
+%% they are not included.
+includePageTweaks = #(define-music-function () ()
+                      (make-music 'SequentialMusic))
 
 %% Tempo markups and rehearsal marks
 %% Da Capo markups and rehearsal marks
 %% Various markups and titling commands
 \include "../common/marks.ily"
 
-#(def-markup-command (piece paper props arg) (markup?)
+#(define-markup-command (piece paper props arg) (markup?)
   (interpret-markup paper props 
    (markup #:fill-line (#:fontsize 3 arg))))
 
-#(def-markup-command (opus paper props arg) (markup?)
+#(define-markup-command (opus paper props arg) (markup?)
   (interpret-markup paper props 
    (markup #:fill-line (#:fontsize 2 arg #:null))))
 
@@ -52,15 +72,15 @@ includePageTweaks = #(def-music-function (parser location) ()
 #(set-global-staff-size 16)
 
 \paper {
-  raggedbottom = ##f
-  raggedlastbottom = ##t
-  betweensystemspace = 1.0
-  printpagenumber = ##t
+  ragged-bottom = ##f
+  ragged-last-bottom = ##t
+  obsolete-between-system-space = 1.0  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  print-page-number = ##t
 
   %% paper width: 210mm
-  linewidth = 170\mm
-  leftmargin = 20\mm
-  rightmargin = 20\mm
+  line-width = 170\mm
+  left-margin = 20\mm
+  right-margin = 20\mm
 
   scoreTitleMarkup = \markup \column {
     \fill-line { \when-property #'header:piece
@@ -81,8 +101,9 @@ includePageTweaks = #(def-music-function (parser location) ()
   \context {
     \Score
     \remove "Mark_engraver" 
-    \override BarNumber #'padding = #2 
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
+    \remove "Mark_tracking_translator"
+    \override BarNumber.padding = #2 
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
     \accepts "OrchestraStaffGroup"
   }
   \context {
@@ -98,13 +119,14 @@ includePageTweaks = #(def-music-function (parser location) ()
     \description "Like StaffGroup, but withut brackets"
     \remove "System_start_delimiter_engraver"
   }
+  %% Marks are engraved per staff, only in the staves whose music has them
   \context {
     \Staff
+    \consists "Mark_tracking_translator"
     \consists "Mark_engraver"
   }
   \context {
     \Lyrics
     \consists "Bar_engraver"
-    minimumVerticalExtent = #'(-0 . 0)
   }
 }

@@ -1,5 +1,3 @@
-#(override-auto-beam-setting '(end 1 32 * *) 1 4)
-#(override-auto-beam-setting '(end 1 8 * *) 2 4)
 \time 4/4
 \key g \major
 \scoreTempo \markup "Andante, e staccato."

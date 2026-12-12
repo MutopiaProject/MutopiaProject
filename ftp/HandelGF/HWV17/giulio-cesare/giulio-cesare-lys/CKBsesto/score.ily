@@ -6,7 +6,7 @@
         \keepWithTag #'up \global
         \clef treble \includeNotes #"oboe"
       >>
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Violino I." <<
           \keepWithTag #'() \global
           \clef treble \includeNotes #"violino1"
@@ -33,5 +33,10 @@
   >>
   \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 112 }
+  
+  \midi {
+    \tempo 4 = 112
+    }
+
+
 }

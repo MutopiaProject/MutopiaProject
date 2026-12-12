@@ -14,12 +14,17 @@
   >>
   \header {
     scene = "SCENA III."
-    scenedescr = \markup \center-align { 
+    scenedescr = \markup \center-column { 
       \line { Giardino del serraglio, dove corrisponde quello delle fiere. }
       \line { \smallCaps Cornelia con picciola zappa nelle mani, che in coltivando fiori, epio \smallCaps Achilla. }
     }
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi {\tempo 4 = 44}
+  
+  \midi {
+    \tempo 4 = 44
+    }
+
+
 }

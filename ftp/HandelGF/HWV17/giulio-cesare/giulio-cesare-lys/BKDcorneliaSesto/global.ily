@@ -8,8 +8,8 @@ s2. s4.
 \scoreFine
 s4. 
 s1.*8 
-\tag #'(up partUp partBoth) \segnoUpEndMark
+\tag #'up \tag #'partUp \tag #'partBoth \segnoUpEndMark
 \bar "||" 
 s4
-\tag #'(down partDown partBoth) \dalSegnoMark
+\tag #'down \tag #'partDown \tag #'partBoth \dalSegnoMark
 s8

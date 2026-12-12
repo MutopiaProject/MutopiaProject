@@ -6,7 +6,7 @@
 }
 \score {
   \new StaffGroup <<
-    \instrStaff \markup \center-align { "Oboe, e" "Violino I." } <<
+    \instrStaff \markup \center-column { "Oboe, e" "Violino I." } <<
       \scoreInit
       \keepWithTag #'() \global
       \clef treble \includeNotes #"tutti"
@@ -48,9 +48,14 @@
   >>
   
   \header {
-    piece = \markup \bigger \bigger "SINFONIA."
+    piece = \markup \larger \larger "SINFONIA."
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 60 }
+  
+  \midi {
+    \tempo 4 = 60
+    }
+
+
 }

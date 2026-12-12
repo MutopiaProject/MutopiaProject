@@ -15,7 +15,7 @@
   >>
   \header {
     scene = "SCENA VIII."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Sala Regia. }
       \line { \smallCaps Cornelia, e \smallCaps Tolomeo. }
     }
@@ -23,5 +23,10 @@
   }
   \layout { indent = \smallindent
             #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 120 }
+  
+  \midi {
+    \tempo 4 = 120
+    }
+
+
 }

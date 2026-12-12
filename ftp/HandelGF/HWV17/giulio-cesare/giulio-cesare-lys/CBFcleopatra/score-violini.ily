@@ -13,7 +13,7 @@ global = \includeNotes #"global"
       \clef treble
       \includeNotes #"violino2"
     >>
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \instrStaff \markup "Violino I." <<
         \keepWithTag #'() \global
         \clef treble

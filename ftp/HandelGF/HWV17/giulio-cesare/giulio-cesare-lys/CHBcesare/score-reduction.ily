@@ -66,8 +66,8 @@ global = \includeNotes #"global"
           { s1*2 
           }
           \includeNotes #"coro-bass"
-          %%\lyricsto "bass" 
-          \new Lyrics {
+          %%\new Lyrics \lyricsto "bass" 
+          {
             \set Lyrics.alignAboveContext = "piano"
             \set associatedVoice = #"bass"
             \includeLyrics #"coro-metered-lyrics"

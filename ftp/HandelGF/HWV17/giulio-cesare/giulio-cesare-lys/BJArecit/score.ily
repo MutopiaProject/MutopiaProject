@@ -14,12 +14,17 @@
   >>
   \header {
     scene = "SCENA X."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { \smallCaps Cornelia, \smallCaps Sesto, 
               \smallCaps Tolomeo, ed \smallCaps Achilla. } }
     breakbefore = #(break-before?)
   }
   \layout { indent = \smallindent
             #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 120 }
+  
+  \midi {
+    \tempo 4 = 120
+    }
+
+
 }

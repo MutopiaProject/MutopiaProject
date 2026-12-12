@@ -12,7 +12,7 @@ global = \includeNotes #"global"
         \keepWithTag #'() \global
         \clef treble
         \set Staff.printPartCombineTexts = ##f
-        \partcombine \includeNotes #"flauti" \includeNotes #"violino1"
+        \partCombine \includeNotes #"flauti" \includeNotes #"violino1"
       >>
       \new Staff <<
         \keepWithTag #'partDown \global

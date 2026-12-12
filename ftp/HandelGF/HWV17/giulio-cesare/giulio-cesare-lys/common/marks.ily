@@ -11,28 +11,28 @@
    (markup #:italic text)))
 
 %% \tempoMark \markup Allegro.
-tempoMark = #(define-music-function (parser location label) (markup?)
+tempoMark = #(define-music-function (label) (markup?)
   #{
-  \once \override Staff . RehearsalMark #'self-alignment-X = #-1
-  \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
-  \once \override Staff . RehearsalMark #'padding = #(*mark-top-padding*)
+  \once \override Staff.RehearsalMark.self-alignment-X = #-1
+  \once \override Staff.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+  \once \override Staff.RehearsalMark.padding = #(*mark-top-padding*)
   \mark \markup { \null \translate #(cons -5 0) \tempo $label } #})
 
 %% \scoreTempo \markup Allegro. 
 %% <==> \tag #'up \tempoMark \markup Allegro.
-scoreTempo = #(define-music-function (parser location label) (markup?)
-               #{ \tag #'(up partUp partBoth) \tempoMark \markup $label #})
+scoreTempo = #(define-music-function (label) (markup?)
+               #{ \tag #'up \tag #'partUp \tag #'partBoth \tempoMark \markup $label #})
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Da Capo markups and rehearsal marks
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 dacapoOverrides = {
-    \once \override Staff . RehearsalMark #'break-visibility = #begin-of-line-invisible
-    \once \override Staff . RehearsalMark #'direction = #-1
-    \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
-    \once \override Staff . RehearsalMark #'self-alignment-X = #1
-    \once \override Staff . RehearsalMark #'padding = #2
+    \once \override Staff.RehearsalMark.break-visibility = #begin-of-line-invisible
+    \once \override Staff.RehearsalMark.direction = #-1
+    \once \override Staff.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+    \once \override Staff.RehearsalMark.self-alignment-X = #1
+    \once \override Staff.RehearsalMark.padding = #2
 }
 
 %% \markup \dacapo "Da Capo."
@@ -41,97 +41,97 @@ dacapoOverrides = {
 
 #(define (make-dacapo-mark label)
   #{ \dacapoOverrides
-  \mark \markup { \dacapo $label \translate #$(cons -1 2) \null } #})
+  \mark \markup { \dacapo $label \translate #(cons -1 2) \null } #})
 
-fineMark = #(define-music-function (parser location) ()
+fineMark = #(define-music-function () ()
              (make-dacapo-mark "(Fine.)"))
 
-daCapoMark = #(define-music-function (parser location) ()
+daCapoMark = #(define-music-function () ()
                (make-dacapo-mark "Da Capo."))
 
-daCapoAndTextMark = #(define-music-function (parser location text) (markup?)
+daCapoAndTextMark = #(define-music-function (text) (markup?)
                       #{ 
                       \dacapoOverrides
                       \mark \markup \column { \right-align{ \dacapo "Da Capo." \translate #(cons -1 2) \null }
                                               \right-align \scenici $text }
                       #})
 
-endTextMark = #(define-music-function (parser location text) (markup?)
+endTextMark = #(define-music-function (text) (markup?)
                 #{ 
                 \dacapoOverrides
                 \mark \markup \column { \right-align \scenici $text }
                 #})
 
-segnoUpMark = #(define-music-function (parser location) ()
+segnoUpMark = #(define-music-function () ()
 #{ 
-  \once \override Staff . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Staff . RehearsalMark #'direction = #1
-  \once \override Staff . RehearsalMark #'self-alignment-X = #0
-  \once \override Staff . RehearsalMark #'padding = #(*mark-top-padding*)
-  \mark \markup \musicglyph #"scripts.segno"
+  \once \override Staff.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Staff.RehearsalMark.direction = #1
+  \once \override Staff.RehearsalMark.self-alignment-X = #0
+  \once \override Staff.RehearsalMark.padding = #(*mark-top-padding*)
+  \mark \markup \musicglyph "scripts.segno"
 #})
 
 segnoDownMark = { 
-  \once \override Staff . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Staff . RehearsalMark #'direction = #-1
-  \once \override Staff . RehearsalMark #'self-alignment-X = #0
-  \once \override Staff . RehearsalMark #'padding = #2
-  \mark \markup \musicglyph #"scripts.segno"
+  \once \override Staff.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Staff.RehearsalMark.direction = #-1
+  \once \override Staff.RehearsalMark.self-alignment-X = #0
+  \once \override Staff.RehearsalMark.padding = #2
+  \mark \markup \musicglyph "scripts.segno"
 }
 
-segnoUpEndMark = #(define-music-function (parser location) ()
+segnoUpEndMark = #(define-music-function () ()
 #{ 
-  \once \override Staff . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Staff . RehearsalMark #'direction = #1
-  \once \override Staff . RehearsalMark #'self-alignment-X = #1
-  \once \override Staff . RehearsalMark #'padding = #(*mark-top-padding*)
-  \mark \markup \musicglyph #"scripts.segno"
+  \once \override Staff.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Staff.RehearsalMark.direction = #1
+  \once \override Staff.RehearsalMark.self-alignment-X = #1
+  \once \override Staff.RehearsalMark.padding = #(*mark-top-padding*)
+  \mark \markup \musicglyph "scripts.segno"
 #})
 
-dalSegnoMark = #(define-music-function (parser location) ()
+dalSegnoMark = #(define-music-function () ()
                  (make-dacapo-mark "Dal Segno."))
 
-dalSegnoAndTextMark = #(define-music-function (parser location text) (markup?)
+dalSegnoAndTextMark = #(define-music-function (text) (markup?)
                       #{ 
                       \dacapoOverrides
                       \mark \markup \column { \right-align{ \dacapo "Dal Segno." \translate #(cons -1 2) \null }
                                               \right-align \scenici $text }
                       #})
 
-customDaCapoMark = #(define-music-function (parser location text) (markup?)
+customDaCapoMark = #(define-music-function (text) (markup?)
                      (make-dacapo-mark text))
 
 %%
 %% Tagged Da Capo marks
 %%
-scoreFine = { \tag #'(down partDown partBoth) \fineMark }
-scoreDaCapo = { \tag #'(down partDown partBoth) \daCapoMark }
-scoreDaCapoAndText = #(define-music-function (parser location text) (markup?)
+scoreFine = { \tag #'down \tag #'partDown \tag #'partBoth \fineMark }
+scoreDaCapo = { \tag #'down \tag #'partDown \tag #'partBoth \daCapoMark }
+scoreDaCapoAndText = #(define-music-function (text) (markup?)
                       #{
                        \tag #'down \daCapoAndTextMark \markup $text 
-                       \tag #'(partDown partBoth) \daCapoMark
+                       \tag #'partDown \tag #'partBoth \daCapoMark
                        #})
-scoreCustomDaCapo = #(define-music-function (parser location text) (markup?)
+scoreCustomDaCapo = #(define-music-function (text) (markup?)
                       #{
                       \tag #'down \customDaCapoMark \markup $text 
-                      \tag #'(partDown partBoth) \daCapoMark
+                      \tag #'partDown \tag #'partBoth \daCapoMark
                       #})
-scoreSegno = #(define-music-function (parser location) ()
+scoreSegno = #(define-music-function () ()
 #{
-  \tag #'(up partUp partBoth) \segnoUpMark
-  \tag #'(down partDown) \segnoDownMark
+  \tag #'up \tag #'partUp \tag #'partBoth \segnoUpMark
+  \tag #'down \tag #'partDown \segnoDownMark
 #})
 scoreDalSegno = {
-  \tag #'(up partUp) \segnoUpEndMark
-  \tag #'(down partDown partBoth) \dalSegnoMark
+  \tag #'up \tag #'partUp \segnoUpEndMark
+  \tag #'down \tag #'partDown \tag #'partBoth \dalSegnoMark
 }
-scoreDalSegnoAndText = #(define-music-function (parser location text) (markup?)
+scoreDalSegnoAndText = #(define-music-function (text) (markup?)
                          #{
-                         \tag #'(up partUp) \segnoUpEndMark
+                         \tag #'up \tag #'partUp \segnoUpEndMark
                          \tag #'down \dalSegnoAndTextMark \markup $text
-                         \tag #'(partDown partBoth) \dalSegnoMark
+                         \tag #'partDown \tag #'partBoth \dalSegnoMark
                          #})
-scoreEndText = #(define-music-function (parser location text) (markup?)
+scoreEndText = #(define-music-function (text) (markup?)
                  #{ \tag #'down \endTextMark \markup $text #})
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -200,11 +200,3 @@ scoreEndText = #(define-music-function (parser location text) (markup?)
   (if (chain-assoc-get symbol props)
       (interpret-markup layout props markp)
       (ly:make-stencil '()  '(1 . -1) '(1 . -1))))
-
-%% vertical space skip
-#(define-markup-command (vspace layout props amount) (number?)
-  "This produces a invisible object taking vertical space."
-  (let ((amount (* amount 3.0)))
-    (if (> amount 0)
-        (ly:make-stencil "" (cons -1 1) (cons 0 amount))
-        (ly:make-stencil "" (cons -1 1) (cons amount amount)))))

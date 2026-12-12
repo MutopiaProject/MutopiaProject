@@ -24,5 +24,10 @@ global = \includeNotes #"global"
     opus = "Aria. Cleopatra: Non disperar, chi sa ?"
   }
   \layout { }
-  %%\midi {\tempo 4 = 128}
+  %%
+  \midi {
+    \tempo 4 = 128
+    }
+
+
 }

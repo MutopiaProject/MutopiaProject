@@ -1,7 +1,5 @@
-\version "2.9.2"
+\version "2.26.0"
 #(use-modules (ice-9 optargs))
-
-\include "common/loop-guile.ily"
 
 %% Custom figured bass
 \include "common/figured-bass.ily"
@@ -16,14 +14,8 @@
 %% Various markups and titling commands
 \include "common/marks.ily"
 
-%% Commands for including and defining page layout tweaks
+%% Per-score tweak hook
 \include "common/tweaks.ily"
-
-%% Custom page breaking scheme
-\include "common/page-layout.ily"
-
-%% Include tweak file, if exists.
-\includeTweaks
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Default page layout
@@ -37,25 +29,18 @@
                              "a4"))
 
 \paper {
-  #(define page-breaking naive-page-breaks)
-  annotate-spacing = #(*write-tweaks*)
   %% Opera custom titling
   \include "common/titling.ily"
   
-  page-top-space = #(* 5 mm)
   left-margin = 15\mm
   right-margin = 15\mm
-  #(define line-width (- paper-width (* 30 mm)))
 
-  #(define write-page-layout (ly:get-option 'write-tweaks))
-
-  #(define-public book-title (marked-up-title 'operaBookTitleMarkup))
-  #(define-public score-title (marked-up-title 'operaScoreTitleMarkup))
-  
-  #(define make-header (marked-up-headfoot 'operaOddHeaderMarkup 
-                        'operaEvenHeaderMarkup))
-  #(define make-footer (marked-up-headfoot 'operaOddFooterMarkup 
-                        'operaEvenFooterMarkup))
+  bookTitleMarkup = \operaBookTitleMarkup
+  scoreTitleMarkup = \operaScoreTitleMarkup
+  oddHeaderMarkup = \operaOddHeaderMarkup
+  evenHeaderMarkup = \operaEvenHeaderMarkup
+  oddFooterMarkup = \operaOddFooterMarkup
+  evenFooterMarkup = \operaEvenFooterMarkup
 }
 
 \layout {
@@ -67,8 +52,9 @@
   \context {
     \Score
     \remove "Mark_engraver" 
-    \override BarNumber #'padding = #2 
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
+    \remove "Mark_tracking_translator"
+    \override BarNumber.padding = #2 
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
     \accepts "OrchestraStaffGroup"
   }
   \context {
@@ -84,12 +70,30 @@
     \description "Like StaffGroup, but without brackets"
     \remove "System_start_delimiter_engraver"
   }
+  %% Marks are engraved per staff, only in the staves whose music has them
   \context {
     \Staff
+    \consists "Mark_tracking_translator"
     \consists "Mark_engraver"
   }
+}
+
+%% Custom staff groups in MIDI output.  Marks are not tracked in MIDI
+%% output, since the marks of the up and down staves share moments.
+\midi {
   \context {
-    \Lyrics
-    minimumVerticalExtent = #'(-0 . 0)
+    \Score
+    \remove "Mark_performer"
+    \remove "Mark_tracking_translator"
+    \accepts "OrchestraStaffGroup"
+  }
+  \context {
+    \StaffGroup
+    \name OrchestraStaffGroup
+    \accepts "InstrumentStaffGroup"
+  }
+  \context {
+    \StaffGroup
+    \name InstrumentStaffGroup
   }
 }

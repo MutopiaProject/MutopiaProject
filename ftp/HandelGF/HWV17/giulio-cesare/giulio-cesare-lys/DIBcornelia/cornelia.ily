@@ -41,7 +41,7 @@ r4 r8 fis' e' a' gis' d'' |
 %%35
  cis''16[  b'] a'8 r fis' e' a' gis' d'' |
  cis''16[  b'] a'8 r cis'' cis''  b'16[  a'] gis'8 fis' |
-eis'4 fis'8 gis' a' \times 2/3 {  gis'16[( a'  b')] } eis'8. fis'16 |
+eis'4 fis'8 gis' a' \tuplet 3/2 {  gis'16[( a'  b')] } eis'8. fis'16 |
 fis'4 r8 fis' b' b cis' dis' |
  e'8.[ e'16]  fis'[ a' gis' b']  a'8.[ a'16]  b'[ d'' cis''8 |
 %%40

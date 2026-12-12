@@ -1,5 +1,7 @@
 \repeat volta 2 {
-    #(override-auto-beam-setting '(end * * * *) 2 4)
+    \set beatBase = #1/2
+    \set beatStructure = 1,1
+    \set beamExceptions = #'()
     a''4 ~ a''16 a'' gis'' fis'' e''4 fis'' |
     cis''2^\trill ~ cis''8. cis''16 b'8. a'16 |
     e''4. fis''8 gis'4.^\trill a'8 |
@@ -17,6 +19,7 @@
     d''4. e''8 cis''4. b'8 | 
 }
 \alternative { 
-{ #(override-auto-beam-setting '(end * * * *) 1 4)
+{ \set beatBase = #1/4
+  \set beatStructure = 1,1,1,1
   b'4 ~ b'8 cis''16 d'' e''8 fis''16 gis'' gis''8.^\trill fis''32 gis'' |}
 { b'1 }}
