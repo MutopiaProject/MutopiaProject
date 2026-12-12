@@ -1,0 +1,34 @@
+
+theme = \relative c' {
+  \signatures
+  \omit TupletNumber
+  \override TupletBracket.bracket-visibility=##f
+  \repeat volta 2 {
+    \themeA
+  }
+  \repeat volta 2 {
+      \themeB
+  }
+}
+
+varOne = \relative c' {
+  \override TupletBracket.bracket-visibility=##f
+  \omit TupletNumber
+  \repeat volta 2 {
+    \varOneA
+  }
+  \repeat volta 2 {
+      \varOneB
+  }
+}
+
+varTwo = \relative c' {
+  \override TupletBracket.bracket-visibility=##f
+  \omit TupletNumber
+  \repeat volta 2 {
+    \varTwoA
+  } 
+  \repeat volta 2 {
+      \varTwoB
+  }
+}
