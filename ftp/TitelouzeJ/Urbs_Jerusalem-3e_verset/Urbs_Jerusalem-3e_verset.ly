@@ -11,7 +11,7 @@
     piece = "3e verset" 
     instrument = ""
     composer = "Jean Titelouze (1563-1633)"
-    license = "CC-BY-SA-2.5"
+    license = "CC-BY-SA-4.0"
     source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
     opus = ""
     % lastupdated = "2005-11-27, 1er dimanche de l'Avent"

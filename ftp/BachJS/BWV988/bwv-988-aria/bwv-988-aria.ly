@@ -34,7 +34,7 @@
         mutopiainstrument = "Harpsichord,Clavichord"
         style = "Baroque"
         source = "Bach-Gesellschaft"
-        license = "CC-BY-SA-3.0"
+        license = "CC-BY-SA-4.0"
         maintainer = "JD Erickson"
         maintainerEmail = "erickson.jd@gmail.com"
 

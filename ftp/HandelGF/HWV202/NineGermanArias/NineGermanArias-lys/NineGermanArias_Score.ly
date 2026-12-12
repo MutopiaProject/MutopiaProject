@@ -16,7 +16,7 @@ mystaffsize = #16
 	date = "1724-26"
 	source = "Autograph British Library RM 20f 13"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Martin Straeten"
 	maintainerEmail = "martin.straeten@gmx.de"
 

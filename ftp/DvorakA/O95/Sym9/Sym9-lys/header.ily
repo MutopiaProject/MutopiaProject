@@ -14,7 +14,7 @@
   % checked against miniature score Simrock Plate 11892 (1908)
   % -- no editor identified on either plate"
   style = "Romantic"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Keith OHara"
 
  footer = "Mutopia-2011/10/03-1793"

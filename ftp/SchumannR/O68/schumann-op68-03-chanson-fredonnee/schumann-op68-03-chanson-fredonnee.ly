@@ -13,7 +13,7 @@
 	composer = "Robert Schumann (1810-1856)"
 	opus = "Opus 68 N°3"
 	instrument = "Chanson fredonnée"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/

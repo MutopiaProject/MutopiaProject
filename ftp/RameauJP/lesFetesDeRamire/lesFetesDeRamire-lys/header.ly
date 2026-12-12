@@ -6,7 +6,7 @@
   date = "1745"
   source = "Manuscrit de 1746, bibliothèque de Versailles"
   style = "Baroque"
-  license = "CC-BY-3.0"
+  license = "CC-BY-4.0"
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"

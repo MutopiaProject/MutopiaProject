@@ -10,7 +10,7 @@
   piece = "" 
   instrument = ""
   composer = "Eugène Gigout (1844 - 1925)"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   source = "http://imslp.org"
   opus = ""
   lastupdated = "2010-03-13"

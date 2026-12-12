@@ -9,7 +9,7 @@
     piece = "" 
     instrument = ""
     composer = "Johann Sebastian Bach (1685-1750)"
-    license = "CC-BY-SA-2.5"
+    license = "CC-BY-SA-4.0"
     source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
     opus = "BWV 603"
     lastupdated = "2006-04-05"

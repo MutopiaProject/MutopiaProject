@@ -7,7 +7,7 @@
  date="1664"
  source="Collection Philidor Laisnée, ca 1690-1702"
  style="Baroque"
- license="CC-BY-3.0"
+ license="CC-BY-4.0"
  maintainer="Nicolas Sceaux"
  maintainerEmail="nicolas.sceaux@free.fr"
  maintainerWeb="http://nicolas.sceaux.free.fr"

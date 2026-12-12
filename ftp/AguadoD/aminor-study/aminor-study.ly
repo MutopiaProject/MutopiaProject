@@ -10,7 +10,7 @@
   mutopiacomposer = "AguadoD"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail dot com"
   moreInfo = "This is a very good first position warmup exercise for a beginner. Unlike many exercises it is lyrical and fun to play. The fingerings in the piece are from Aguado (with one correction to measure 15; see lilypond source notes). Devin Ulibarri found this piece at http://carkiv.musikverk.se/www/boije/Boije_0018.pdf on page 60."

@@ -9,7 +9,7 @@
 	mutopiainstrument = "Ensemble: Alto, Strings, Basso Continuo"
 	source = "Conservatorio S. Pietro a Majella, DM02032202162"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoerns@tp3.rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

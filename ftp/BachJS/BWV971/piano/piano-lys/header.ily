@@ -15,7 +15,7 @@
   #(define lilypondUrl "http://www.lilypond.org/")
   copyrightYears = "2011-2012"
   #(define licenseUrl "http://creativecommons.org/licenses/by-sa/3.0")
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   copyright = \markup { \rounded-box \pad-markup #0.5 \center-column { \line { \with-url #licenseUrl \license } \line {Source Edition: \with-url #sourceUrl \source} } }
 
   % Extra Mutopia Information

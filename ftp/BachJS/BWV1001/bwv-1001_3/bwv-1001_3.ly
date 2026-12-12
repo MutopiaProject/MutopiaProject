@@ -24,7 +24,7 @@
         mutopiainstrument = "Violine"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition 1879 Band 27.1"
-        license = "CC-BY-SA-3.0"
+        license = "CC-BY-SA-4.0"
         maintainer = "Hajo Dezelski"
         maintainerEmail = "dl1sdz (at) gmail.com"	
  footer = "Mutopia-2008/06/08-1448"

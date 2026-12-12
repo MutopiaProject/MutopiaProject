@@ -78,7 +78,7 @@
   {
     title = "60 Studies for Low Horn"
     composer = "Georg Kopprasch"
-    license = "CC-BY-SA-3.0"
+    license = "CC-BY-SA-4.0"
     maintainer = "Jay Anderson"
     mutopiatitle = "60 Studies for Low Horn"
     mutopiacomposer = "KoppraschG"

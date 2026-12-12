@@ -24,7 +24,7 @@
 		comment = "For no particular instrument"
 		style = "Baroque"
         source = "Bach-Gesellschaft Edition 1879 Band 42"
-        license = "CC-BY-SA-3.0"
+        license = "CC-BY-SA-4.0"
         maintainer = "Hajo Dezelski"
 		maintainerWeb = "http://www.roxele.de/"
         maintainerEmail = "dl1sdz (at) gmail.com"

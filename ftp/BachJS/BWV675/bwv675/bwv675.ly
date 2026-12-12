@@ -8,7 +8,7 @@
    date = ""
    source = "Edition Peters 8661"
    style = "Baroque"
-   license = "CC-BY-SA-3.0"
+   license = "CC-BY-SA-4.0"
    maintainer = "Urs Metzger"
    maintainerEmail = "urs@ursmetzger.de"
    lastupdated = "2008-01-22"

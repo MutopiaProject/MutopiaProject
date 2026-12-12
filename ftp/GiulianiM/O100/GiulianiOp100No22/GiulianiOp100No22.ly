@@ -10,7 +10,7 @@
   mutopiacomposer = "GiulianiM"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl at glx.com"
  footer = "Mutopia-2012/01/14-1822"

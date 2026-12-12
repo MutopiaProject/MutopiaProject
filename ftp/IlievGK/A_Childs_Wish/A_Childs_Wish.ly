@@ -37,7 +37,7 @@
     date = "2006"
     source = "Grigor Iliev"
     style = "Classical"
-    license = "CC-BY-3.0"
+    license = "CC-BY-4.0"
     maintainer = "Grigor Iliev"
     maintainerEmail = "gr.iliev@gmail.com"
     maintainerWeb = "http://www.grigoriliev.com"

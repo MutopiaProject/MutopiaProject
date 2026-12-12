@@ -11,7 +11,7 @@
 	mutopiainstrument = "Organ"
 	source = "Maison J. Maho and J. Hamelle, Paris, 1880"
 	style = "Romantic"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Bart Golsteijn"
 	maintainerEmail = "bartgolsteijn@hotmail.com"
 	lastupdated = "2006-10-13"

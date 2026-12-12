@@ -7,7 +7,7 @@
   mutopiaopus = "O 60"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   source = "Mayence, B. Schott's Söhne"
   % From Boije 94
   date = "1853"

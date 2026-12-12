@@ -4,7 +4,7 @@
     piece = ""
     instrument = "String Quartet"
     composer = "W. A. Mozart"
-    license = "CC-BY-SA-3.0"
+    license = "CC-BY-SA-4.0"
     source = "Breitkopf & Hartel"
     opus = "K. 158 (1773)"
 

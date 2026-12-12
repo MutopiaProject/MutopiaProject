@@ -30,7 +30,7 @@
     mutopiainstrument = "Piano, Orgue"
     source = "Schlesinger, Berlin, 1887 [Nachdruck Brandus, 1847]"
     style = "Romantic"
-    license = "CC-BY-SA-3.0"
+    license = "CC-BY-SA-4.0"
     maintainer = "Karsten Hens"
     maintainerEmail = "karsten.hens@gmail.com"
     maintainerWeb = "http://www.karsten-hens.de"

@@ -10,7 +10,7 @@
  date = "1950s"
  source = "memory"
  style = "Folk"
- license = "CC-BY-SA-2.5"
+ license = "CC-BY-SA-4.0"
  maintainer = "John Comeau"
  maintainerEmail = "jcomeau@unternet.net"
  maintainerWeb = "http://www.jcomeau.com/"

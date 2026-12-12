@@ -9,7 +9,7 @@
   source = "London: J. Blundell, [1781]"
   date = "1781"
   style = "Baroque"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Huw Richards"
   maintainerEmail = "ahr (at) eng.cam.ac.uk"
 

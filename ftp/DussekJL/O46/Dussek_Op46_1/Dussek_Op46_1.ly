@@ -5,7 +5,7 @@
   subtitle=  "Sonate I"
   composer="J. L. Dussek (1760-1812)"
   source="Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris Chez RICHAULT, Editeur de Musique, Boulevard Poissonnière N° 26 au Ier 663.R. (undated, apparently first half 19th Century)"
-  license="CC-BY-SA-3.0"
+  license="CC-BY-SA-4.0"
   style = "Classical"
   mutopiatitle = "Six sonates faciles pour le Piano Forte (I)"
   mutopiacomposer = "DussekJL"

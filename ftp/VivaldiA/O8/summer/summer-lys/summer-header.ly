@@ -12,7 +12,7 @@
  date = "1725"
  source = "Performers' Facsimiles"
  style = "Baroque"
- license = "CC-BY-SA-3.0"
+ license = "CC-BY-SA-4.0"
  maintainer = "Anonymous" % John Williams (don't say it...)
  maintainerEmail = "smailliw@gmail.com"
  lastupdated = "2010-01-31"

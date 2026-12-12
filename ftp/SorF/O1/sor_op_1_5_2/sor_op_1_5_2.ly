@@ -8,7 +8,7 @@
   date = "1820s"
   source = "Golden Music Press/GFA/Frederic Noad facsimile edition"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"

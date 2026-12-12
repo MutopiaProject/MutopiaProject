@@ -5,7 +5,7 @@
  date = "1741"
  source = "Leipzig, Friedrich Chrysander, Deutschen Handelgesellschaft edition, volume 45, 1902"
  style = "Baroque"
- license = "CC-BY-3.0"
+ license = "CC-BY-4.0"
  maintainer = "Nicolas Sceaux"
  maintainerEmail = "nicolas.sceaux@free.fr"
  maintainerWeb = "http://nicolas.sceaux.free.fr"
