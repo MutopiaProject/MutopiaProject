@@ -9,8 +9,8 @@ s1 s4
 s2.
 s1*3 s2 s8
 \tag #'recit {
-  \once \override Voice . TextScript #'no-spacing-rods = ##f
-  \once \override Voice . TextScript #'extra-offset = #(cons 0 -12)
+  \once \override Voice.TextScript.extra-spacing-width = #'(0 . 0)
+  \once \override Voice.TextScript.extra-offset = #(cons 0 -12)
 }
 s8 -\tag #'recit ^\markup \scenic \column {
   "     (Non si tosto Cornelia ha presa"
@@ -36,9 +36,9 @@ s1*2 s2.
 
 s4
 s1
-\set Score.measureLength = #(ly:make-moment 5 4)
+\set Score.measureLength = #5/4
 s1 s4
-\set Score.measureLength = #(ly:make-moment 4 4)
+\set Score.measureLength = #4/4
 
 s1
 s1*2
@@ -46,8 +46,8 @@ s1*2
 s1
 s1 s2
 \tag #'recit {
-  \once \override Voice . TextScript #'no-spacing-rods = ##f
-  \once \override Voice . TextScript #'extra-offset = #(cons 0 -10)
+  \once \override Voice.TextScript.extra-spacing-width = #'(0 . 0)
+  \once \override Voice.TextScript.extra-offset = #(cons 0 -10)
 }
 s4 -\tag #'recit ^\markup \scenic \column {
   "     (Cleopatra che sorte fuori"
@@ -67,11 +67,11 @@ s1*2 s2
 
 s2
 s1*6
-\set Score.measureLength = #(ly:make-moment 5 4)
+\set Score.measureLength = #5/4
 s2
 
 s2.
-\set Score.measureLength = #(ly:make-moment 4 4)
+\set Score.measureLength = #4/4
 
 
 s4
@@ -82,6 +82,6 @@ s4 -\tag #'recit ^\markup \scenic "(accennando Nireno.)"
 s2
 s2
 s1*5
-\set Score.measureLength = #(ly:make-moment 5 4)
+\set Score.measureLength = #5/4
 s1 s4
 \bar "|."

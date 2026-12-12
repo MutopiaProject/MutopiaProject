@@ -15,11 +15,10 @@
   >>
   \header {
     scene = "SCENA VIII."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Sala Regia. }
       \line { \smallCaps Cornelia, e \smallCaps Tolomeo. }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

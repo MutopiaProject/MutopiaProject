@@ -14,7 +14,6 @@
   \header {
     scene = "SCENA III."
     scenedescr = \markup { \smallCaps Cleopatra sole con guardie. }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi {\tempo 4 = 120}

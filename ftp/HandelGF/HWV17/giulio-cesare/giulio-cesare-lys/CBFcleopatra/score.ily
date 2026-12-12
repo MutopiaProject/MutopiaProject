@@ -39,7 +39,7 @@
       >> \includeLyrics #"cleopatra-lyrics"
     >>
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Violino I." <<
           \keepWithTag #'() \global
           \clef treble
@@ -63,7 +63,6 @@
       >>
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 60 }
 }
