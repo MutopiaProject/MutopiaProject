@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup { Violino I.II. } <<
           \keepWithTag #'up \global
           \clef treble
@@ -37,7 +37,7 @@
         >>
       >>
     >>
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \lyricStaff \markup Sesto. <<
         \keepWithTag #'() \global
         \sesto \includeNotes #"sesto"
@@ -53,7 +53,6 @@
       \clef bass \includeNotes #"bassi"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 72 }
 }

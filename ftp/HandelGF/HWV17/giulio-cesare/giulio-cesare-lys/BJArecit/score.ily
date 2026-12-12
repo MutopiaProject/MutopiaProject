@@ -14,13 +14,12 @@
   >>
   \header {
     scene = "SCENA X."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line {
         \smallCaps Cornelia, \smallCaps Sesto,
         \smallCaps Tolomeo, ed \smallCaps Achilla.
       }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

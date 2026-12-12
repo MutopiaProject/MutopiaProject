@@ -18,7 +18,6 @@
       Mentre \smallCaps Cornelia fugge,
       incontra \smallCaps Tolomeo, che la prende per la mano.
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

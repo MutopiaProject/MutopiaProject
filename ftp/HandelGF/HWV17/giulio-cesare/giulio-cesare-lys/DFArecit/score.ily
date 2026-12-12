@@ -18,7 +18,6 @@
       \smallCaps Sesto,
       e \smallCaps Nireno.
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

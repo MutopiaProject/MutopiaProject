@@ -15,7 +15,6 @@
   \header {
     scene = "SCENA VIII."
     scenedescr = \markup { \smallCaps Curio con spada impugnata, e detti. }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

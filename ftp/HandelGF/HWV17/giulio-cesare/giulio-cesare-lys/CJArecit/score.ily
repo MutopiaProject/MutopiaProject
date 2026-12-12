@@ -16,7 +16,6 @@
   \header {
     scene = "SCENA X."
     scenedescr = \markup { \smallCaps Achilla, e detti. }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

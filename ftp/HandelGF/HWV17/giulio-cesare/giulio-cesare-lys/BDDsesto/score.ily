@@ -11,7 +11,7 @@
           \includeNotes #"flauti"
         >>
       }
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaffWithName "violino1" "Violino I." <<
           \keepWithTag #'(not-flauti violinoI) \global
           \clef treble
@@ -35,9 +35,6 @@
       \includeNotes #"bassi"
     >>
   >>
-  \header {
-    breakbefore = #(break-before?)
-  }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 80 }
 }
