@@ -13,7 +13,7 @@
   date = "1784-87"
   source = "Score: Leipzig: Breitkopf & Härtel, 1877-1910. Plate W.A.M. 447. Piano: Leipzig: Breitkopf und Härtel, n.d.(ca.1890), plate E.B. 2563."
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.blogspot.com/"

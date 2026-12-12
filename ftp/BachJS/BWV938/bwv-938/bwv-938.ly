@@ -20,7 +20,7 @@
   source = "Bach-Gesellschaft Edition Band 36 / Ernst Naumann 1890"
   sourceurl = "https://imslp.org/wiki/Little_Prelude_in_E_minor,_BWV_938_(Bach,_Johann_Sebastian)"
   sourceurltwo = "https://s9.imslp.org/files/imglnks/usimg/3/33/IMSLP651823-PMLP1045426-IMSLP03296-Bach_-_BGA_-_BWV_938.pdf"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Hajo Dezelski"
   maintainerWeb = "http://www.roxele.de/"
   maintainerEmail = "dl1sdz (at) gmail.com"

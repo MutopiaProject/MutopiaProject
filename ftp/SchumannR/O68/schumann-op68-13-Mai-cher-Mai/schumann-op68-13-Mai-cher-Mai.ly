@@ -16,7 +16,7 @@
 	\line {"           Mai, cher Mai,-     " }
 	\line {"Te voilà bientôt de retour!"} 
 	}
-       license = "CC-BY-SA-2.5" 
+       license = "CC-BY-SA-4.0" 
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/

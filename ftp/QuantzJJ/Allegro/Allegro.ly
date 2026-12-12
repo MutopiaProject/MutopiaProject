@@ -9,7 +9,7 @@
 	mutopiainstrument = "Flute and Basso Continuo"
 	source = "Gieddes Samling I,17 mu 6310.0860"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoerns@tp3.rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

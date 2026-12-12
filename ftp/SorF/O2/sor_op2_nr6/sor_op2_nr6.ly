@@ -17,7 +17,7 @@
  date = "18xx"
  source = "Simrock Berlin 19th century edition"
  style = "Romantic"
- license = "CC-BY-SA-2.5"
+ license = "CC-BY-SA-4.0"
  maintainer = "Mark Van den Borre"
  maintainerEmail = "mark@markvdb.be"
  maintainerWeb = "http://markvdb.be"

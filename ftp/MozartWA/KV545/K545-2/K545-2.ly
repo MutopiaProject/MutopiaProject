@@ -10,7 +10,7 @@
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Piano"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   source = "IMSLP"
   maintainer = "Alejandro Sierra"
   maintainerEmail = "algsierra@gmail.com"

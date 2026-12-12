@@ -21,7 +21,7 @@
   date = "2007"
   source = "manuscript"
   style = "Classical"
-  license = "CC-BY-3.0"
+  license = "CC-BY-4.0"
   maintainer = "Ludovic Sardain"
   maintainerEmail = "ludovicsardain@hotmail.com"
 

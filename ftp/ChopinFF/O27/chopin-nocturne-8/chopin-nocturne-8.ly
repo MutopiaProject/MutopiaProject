@@ -14,7 +14,7 @@
   date = "1835"
   source = "Debussy, 1915"
   style = "Romantic"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   % original was under MutopiaBSD license
   %{ The MutopiaBSD License
 

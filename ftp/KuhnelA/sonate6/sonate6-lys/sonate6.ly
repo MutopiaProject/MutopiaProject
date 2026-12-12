@@ -19,7 +19,7 @@
 	mutopiacomposer = "KuhnelA"
 	mutopiainstrument = "Ensemble: Basso, viola da gamba, viola da gamba"
 	style = "Baroque"
-	license = "CC-BY-SA-2.5"
+	license = "CC-BY-SA-4.0"
 	mutopiatitle = "Sonata a due viola da gamba n°6"
 	date = "1698"
 	source = "fac simile"

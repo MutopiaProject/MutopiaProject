@@ -19,7 +19,7 @@
   date = "2007/Jan/18"
   source = "Original work"
   style = "Romantic"
-  license = "CC-BY-SA-2.5"
+  license = "CC-BY-SA-4.0"
   maintainer = "Andrew Sidwell"
   maintainerWeb = "http://entai.co.uk/"
   lastupdated = "2007-01-18"

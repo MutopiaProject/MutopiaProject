@@ -13,7 +13,7 @@
 	date = "1802"
 	source = "Berners, 1908 (edited by A. Winterberger)"
 	style = "Classical"
-	license = "CC-BY-SA-2.5"
+	license = "CC-BY-SA-4.0"
 
 	filename = "moonlight3.ly"
 	maintainer = "Stewart Holmes"

@@ -14,7 +14,7 @@
   source = "Breitkopf und Härtel, 1903"
   mutopiainstrument = "Organ"
   style = "Baroque"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Kevin DallaSanta"
 
  footer = "Mutopia-2014/01/07-1898"

@@ -9,7 +9,7 @@
     mutopiainstrument = "Voise (S), Basso Continuo"
     source = "Brevi concerti ecclesiastici alla romana commodi per cantarsi nel clavicembalo chitarone, over organo con una voce sola accuta ó grave à compiacenza delli cantanti, Venezia, Bartolomeo Magni, 1620"
     style = "Baroque"
-    license = "CC-BY-SA-3.0"
+    license = "CC-BY-SA-4.0"
     maintainer = "Björn Sothmann"
     maintainerEmail = "bjoern.sothmann@rub.de"
     maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

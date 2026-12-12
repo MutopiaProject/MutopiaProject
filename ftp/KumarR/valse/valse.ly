@@ -12,7 +12,7 @@
 	mutopiainstrument = "Piano"
 	source = "Original composition"
 	style = "Classical"
-	license = "CC-BY-SA-2.5"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Ramana Kumar"
 	maintainerEmail = "ramana.kumar@gmail.com"
 	maintainerWeb = "http://webbed.org"

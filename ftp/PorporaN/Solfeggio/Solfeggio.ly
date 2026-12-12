@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voice (Soprano) and Basso Continuo"
 	source = "Levesque, Bêche: Solfèges d'Italie avec la basse chiffrée (ca. 1800)"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoerns@tp3.rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"

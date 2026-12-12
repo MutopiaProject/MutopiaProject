@@ -15,7 +15,7 @@
        composer = "A. Scriabin (1872-1915)"
        opus = "Opus 16 n°5"
        instrument = "N°5"
-       license = "CC-BY-SA-2.5"
+       license = "CC-BY-SA-4.0"
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/

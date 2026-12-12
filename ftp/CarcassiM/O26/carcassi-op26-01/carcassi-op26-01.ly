@@ -12,7 +12,7 @@
   mutopiatitle = "Six Caprices, No. 1"
   mutopiainstrument = "Guitar"
   style = "Classical"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 

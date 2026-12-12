@@ -15,7 +15,7 @@
 	dedication = ""
 	piece = ""
 	source = "Statens musikbibliotek - The Music Library of Sweden"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 
 	mutopiacomposer = "GiulianiM"
 	mutopiastyle = "Classical"

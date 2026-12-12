@@ -9,7 +9,7 @@
  	mutopiacomposer = "LullyJB"
  	source = "Philidor, 1703-1706"
  	style = "Baroque"
- 	license = "CC-BY-3.0"
+ 	license = "CC-BY-4.0"
  	maintainer = "A. Roche"
 
  mutopiaopus = "LWV 77"

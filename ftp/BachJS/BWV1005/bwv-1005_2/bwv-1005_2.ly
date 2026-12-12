@@ -24,7 +24,7 @@
         mutopiainstrument = "Violine"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition 1879 Band 27.1"
-        license = "CC-BY-SA-3.0"
+        license = "CC-BY-SA-4.0"
         maintainer = "Hajo Dezelski"
 	    comment = "Dedicated to the memory of Cyrano 13.6.2008"
         maintainerEmail = "dl1sdz (at) gmail.com"

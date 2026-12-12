@@ -10,7 +10,7 @@
  mutopiameter = " "
  mutopiasource = "Breitkopf & Haertel's Chor-Bibliothek"
  style = "Classical"
- license = "CC-BY-3.0"
+ license = "CC-BY-4.0"
  maintainer = "Robert de Vries"
  maintainerEmail = "rhdv@xs4all.nl"
 

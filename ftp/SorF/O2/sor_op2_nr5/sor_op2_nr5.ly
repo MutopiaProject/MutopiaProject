@@ -3,7 +3,7 @@
 \header {
  title = "Valse"
  composer = "Fernando Sor"
- license = "CC-BY-SA-2.5"
+ license = "CC-BY-SA-4.0"
  mutopiatitle = "Six Divertissements op. 2 n�5 Valse"
  mutopiacomposer = "SorF"
  mutopiaopus = "O 2"

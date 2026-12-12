@@ -8,7 +8,7 @@
 	date = "2006"
 	source = "Original composition"
 	style = "Romantic"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Ramana Kumar"
 	maintainerEmail = "ramana.kumar@gmail.com"
 	lastupdated = "2007-04-05"

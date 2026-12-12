@@ -10,7 +10,7 @@
  date =              "19th C."
  style =             "Classical"
  source =            "First edition facsimile"
- license =	     "CC-BY-SA-2.5"
+ license =	     "CC-BY-SA-4.0"
  maintainer =        "Jeff Covey"
  maintainerEmail =   "jeff.covey@pobox.com"
  maintainerWeb =     "http://pobox.com/~jeff.covey/"

@@ -5,7 +5,7 @@
  date = "1716"
  source = "Foucaut, 1716"
  style = "Baroque"
- license = "CC-BY-2.5"
+ license = "CC-BY-4.0"
  maintainer = "Nicolas Sceaux"
  maintainerEmail = "nicolas.sceaux@free.fr"
  maintainerWeb = "http://nicolas.sceaux.free.fr"

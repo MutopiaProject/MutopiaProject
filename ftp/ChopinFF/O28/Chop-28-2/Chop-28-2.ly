@@ -13,7 +13,7 @@
     subtitle = "No 2."
     enteredby = "Donald Axel"
     piece = ""
-    license = "CC-BY-SA-3.0"
+    license = "CC-BY-SA-4.0"
 
   % mutopia headers.
   mutopiatitle = "Prelude: Op. 28, No. 2"

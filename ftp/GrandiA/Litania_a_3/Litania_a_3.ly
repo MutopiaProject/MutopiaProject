@@ -10,7 +10,7 @@
 	date = "1626"
 	source = "Raccolta di D. Lorenzo Calvo. - Rosarium Litaniarium Beatae V. Mariae ternis, quaternis, quinis, senis, septenis, et octonis vocibus Concinendarum. Vna cum Basso ad Organum a D. Laurentio Calvo in aede Cathedrali Paviae Musico, ex Varijs Auctoribus desumptum Nunc primum in lucem aeditum. Cum Privilegio. - Venetiis, apud Alexandrum, Vincentium. 1626."
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"

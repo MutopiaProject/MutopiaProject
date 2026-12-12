@@ -28,7 +28,7 @@ top-margin = 8\mm
         mutopiainstrument = "Harpsichord,Clavichord"
         style = "Baroque"
         source = "Bach-Gesellschaft Edition 1853 Band 3"
-        license = "CC-BY-SA-3.0"
+        license = "CC-BY-SA-4.0"
         maintainer = "Hajo Dezelski"
         maintainerEmail = "dl1sdz (at) gmail.com"
 	

@@ -8,7 +8,7 @@
     piece = "" 
     instrument = \markup {\center-align { "Orgel - Orgue - Organ"}}
     composer = "Johann Sebastian Bach (1685-1750)"
-    license = "CC-BY-SA-2.5"
+    license = "CC-BY-SA-4.0"
     source = "Bach-Gesellschaft Edition OrgelWerke Bd 4. 1893"
     opus = "BWV 721"
     lastupdated = "2006-02-26"

@@ -10,7 +10,7 @@
  date = "2006"
  source = "Typeset from the manuscript with full permission of the composer"
  style = "Romantic"
- license = "CC-BY-2.5"
+ license = "CC-BY-4.0"
  maintainer = "Silas Brown"
  maintainerWeb="http://ssb22.user.srcf.net/"
  lastupdated = "2006-08-28"

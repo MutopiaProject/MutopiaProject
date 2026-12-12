@@ -12,7 +12,7 @@
 	date = "2003"
 	source = "Original Composition"
 	style = "Modern"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Vitr"
 	maintainerEmail = "radanpapezik@centrum.cz"
 	moreInfo = "I wrote this piece as a tribute to Sting after I had seen The South Bank Show with him playing Tárrega's Recuerdos de la Alhambra on his classical guitar."

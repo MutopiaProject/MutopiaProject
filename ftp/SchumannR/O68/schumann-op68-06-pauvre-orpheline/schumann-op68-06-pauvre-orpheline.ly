@@ -12,7 +12,7 @@
        composer = "Robert Schumann (1810-1856)"
        opus = "Opus 68 n°6"
        instrument = "Pauvre orpheline."
-       license = "CC-BY-SA-2.5"
+       license = "CC-BY-SA-4.0"
      
        % These are headers used by the Mutopia Project
        % http://www.mutopiaproject.org/

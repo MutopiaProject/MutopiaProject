@@ -19,7 +19,7 @@
     mutopiacomposer = "Traditional"
     mutopiainstrument = "Voice and Piano"
     style = "Folk"
-    license = "CC-BY-SA-2.5"
+    license = "CC-BY-SA-4.0"
     maintainer = "Erik Sjölund"
     maintainerEmail = "erik.sjolund@gmail.com"
 

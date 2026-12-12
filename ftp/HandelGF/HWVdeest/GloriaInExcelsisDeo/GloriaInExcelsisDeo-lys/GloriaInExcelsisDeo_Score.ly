@@ -14,7 +14,7 @@ mystaffsize = #16
 	mutopiainstrument = "Soprano, 2 Violins, Basso Continuo"
 	source = "manuscript, Royal Academy of Music MS 139, foils 111-122"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Martin Straeten"
 	maintainerEmail = "martin.straeten@gmx.de"
 

@@ -9,7 +9,7 @@
   piece = "" 
   instrument = ""
   composer = "Jean Titelouze (1563-1633)"
-  license = "CC-BY-SA-3.0"
+  license = "CC-BY-SA-4.0"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
   lastupdated = "2008-04-04"

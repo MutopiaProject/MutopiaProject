@@ -9,7 +9,7 @@
 	mutopiainstrument = "Voice (TB), Basso Continuo"
 	source = "Madrigali concertati a due, tre e quattro voci con il basso continuo [...] Opera Quatra, Venezia, Alessandro Vincenti, 1627"
 	style = "Baroque"
-	license = "CC-BY-SA-3.0"
+	license = "CC-BY-SA-4.0"
 	maintainer = "Björn Sothmann"
 	maintainerEmail = "bjoern.sothmann@rub.de"
 	maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
