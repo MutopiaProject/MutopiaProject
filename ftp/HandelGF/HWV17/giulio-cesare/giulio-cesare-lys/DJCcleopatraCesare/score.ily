@@ -11,7 +11,7 @@
         \clef treble \includeNotes #"tutti2"
       >>
     >>
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \lyricStaff \markup Cleopatra. <<
         \keepWithTag #'() \global
         \cleopatra \includeNotes #"cleopatra"
@@ -27,7 +27,6 @@
       \clef bass \includeNotes #"bassi"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 168 }
 }

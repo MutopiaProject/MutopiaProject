@@ -25,14 +25,11 @@
       \includeFigures #"figures"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     indent = \noindent
     \context {
       \Staff
-      \remove "Axis_group_engraver"
-      \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'()
+      \override Beam.auto-knee-gap = #'()
     }
     #(define tweak-key (*current-piece*))
   }

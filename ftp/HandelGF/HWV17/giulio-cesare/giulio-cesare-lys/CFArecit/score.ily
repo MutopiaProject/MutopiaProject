@@ -15,7 +15,6 @@
   \header {
     scene = "SCENA VI."
     scenedescr = \markup { \smallCaps Nireno, e detti. }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

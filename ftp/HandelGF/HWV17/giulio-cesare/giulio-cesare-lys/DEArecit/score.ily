@@ -20,7 +20,6 @@
       \smallCaps { Giulio Cesare,} che raspisce il sigillo a
       \smallCaps Sesto, e \smallCaps Curio, e \smallCaps Nireno.
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \noindent

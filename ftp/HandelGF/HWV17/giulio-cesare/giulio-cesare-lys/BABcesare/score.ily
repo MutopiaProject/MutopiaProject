@@ -30,9 +30,6 @@
     >>
   >>
 
-  \header {
-    breakbefore = #(break-before?)
-  }
   \layout {
     indent = \largeindent
     #(define tweak-key (*current-piece*))

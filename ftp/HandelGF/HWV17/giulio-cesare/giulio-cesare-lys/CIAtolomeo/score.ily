@@ -4,7 +4,7 @@
     \new InstrumentStaffGroup <<
       \instrStaff \markup "(Violini.)" <<
         \keepWithTag #'up \global
-        \override Score.VerticalAxisGroup #'remove-first = ##t
+        \override Score.VerticalAxisGroup.remove-first = ##t
         \clef treble \includeNotes #"violini"
       >>
       \lyricStaff \markup "" <<
@@ -20,17 +20,16 @@
   >>
   \header {
     scene = "SCENA IX."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Camera nel Serraglio. }
       \line {
         \smallCaps Tolomeo circondato dalla sue favorite,
         e \smallCaps Cornelia frà loro, e poi \smallCaps Sesto.
       }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
     #(define tweak-key (*current-piece*))
   }
   \midi {\tempo 4 = 52}

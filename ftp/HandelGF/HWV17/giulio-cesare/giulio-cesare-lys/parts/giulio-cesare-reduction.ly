@@ -12,35 +12,34 @@
   }
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \small \box \center-align {
+    \small \box \center-column {
       \line {
         Copyright \maintainer 2005. \hspace #1.0 Licensed
         under the Creative Commons Attribution 2.5 License,
       }
       \line {
         for details see:
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
+        \with-url "http://creativecommons.org/licenses/by/2.5"
         http://creativecommons.org/licenses/by/2.5
         ~ Typeset using
-        \with-url #"http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+        \with-url "http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
+        $(string-append "version " (lilypond-version)) \hspace #-1 .
       }
       \line {
         Sheet music from
-        \with-url #"http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
+        \with-url "http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
         free to download, modify, and perform.
       }
     }
   }
 }
-\usePageTweaks
 %%$\cesareBaryton
 %%$\tolomeoBaryton
 %%$\nirenoBaryton
 %%$\corneliaGClef
 #(*mark-top-padding* -4)
 %%$
-%%$\paper { raggedbottom = ##t annotatespacing = ##t }
+%%$\paper { ragged-bottom = ##t annotate-spacing = ##t }
 
 \includePartScore #"1-01-1" #"reduction"
 \includePartScore #"1-01-2" #"reduction"
@@ -62,7 +61,8 @@
 \includePartScore #"1-07-4" #"reduction"
 \includePartScore #"1-07-5" #"reduction"
 \includePartScore #"1-07-6" #"reduction"
-\includePartScore #"1-08-1" #"reduction"
+%% Missing from these sources: BHAcornelia
+%\includePartScore #"1-08-1" #"reduction"
 \includePartScore #"1-08-2" #"reduction"
 \includePartScore #"1-08-3" #"reduction"
 \includePartScore #"1-08-4" #"reduction"
@@ -143,9 +143,9 @@
 
 \markup \fill-line {
   \null
-  \override #'(linewidth . 70) \column {
+  \override #'(line-width . 70) \column {
     \fill-line { \huge Contents }
-    \fill-line { \vspace #1 }
+    \fill-line { \combine \null \vspace #1 }
     \fill-line { \large \italic "Act I." }
     \fill-line { "Coro. Viva il nostre Alcide" 1 }
     \fill-line { "Aria. Cesare: Presti omai l'egizia terra" 6 }
@@ -163,7 +163,7 @@
     \fill-line { "Aria. Cesare: Va tacito e nascosto, quand' avido" 52 }
     \fill-line { "Aria. Achilla: Tu sei il cor di questo core" 58 }
     \fill-line { "Aria. Sesto e Cornelia: Son nato a sospirar/Son nata a lagrimar" 62 }
-    \fill-line { \vspace #1 }
+    \fill-line { \combine \null \vspace #1 }
     \fill-line { \large \italic "Act II." }
     \fill-line { "Aria. Cleopatra: V'adoro, pupile" 68 }
     \fill-line { "Aria. Cesare: Se in fiorito" 71 }
@@ -177,7 +177,7 @@
     \fill-line { "Aria. Cleopatra: Se pietà di me non senti" 107 }
     \fill-line { "Arioso. Tolomeo: Belle dee di questo core" 111 }
     \fill-line { "Aria. Sesto: L'aura che spira" 116 }
-    \fill-line { \vspace #1 }
+    \fill-line { \combine \null \vspace #1 }
     \fill-line { \large \italic "Act III." }
     \fill-line { "Aria. Achilla: Dal fulgor di questa spada" 121 }
     \fill-line { "Aria. Tolomeo: Domerò la tua fierezza" 125 }

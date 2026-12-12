@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "" <<
           \keepWithTag #'up \global
           \clef treble \includeNotes #"violino1"
@@ -27,7 +27,6 @@
       \clef bass \includeNotes #"bassi"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     indent = \noindent
     #(define tweak-key (*current-piece*))

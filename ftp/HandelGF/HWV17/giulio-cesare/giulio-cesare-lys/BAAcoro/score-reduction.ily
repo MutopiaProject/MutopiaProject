@@ -31,7 +31,7 @@ global = \includeNotes #"global"
         \keepWithTag #'other \global
         \clef treble
         \set Staff.printPartCombineTexts = ##f
-        \partcombine
+        \partCombine
         \includeNotes #"violino1"
         \includeNotes #"violino2"
       >>
