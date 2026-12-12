@@ -3,36 +3,36 @@ operaBookTitleMarkup = \markup \override #'(baseline-skip . 6) \column {
   \fill-line {
     \when-property #'header:composer
     \column {
-      \vspace #10
+      \combine \null \vspace #10
       \fill-line { \fontsize #10 \italic \fromproperty #'header:composer }
-      \vspace #6
+      \combine \null \vspace #6
     }
   }
   \fill-line {
     \when-property #'header:title
     \column {
-      \vspace #6
+      \combine \null \vspace #6
       \fill-line { \fontsize #12 \fromproperty #'header:title }
-      \vspace #4
+      \combine \null \vspace #4
       \fill-line { \fontsize #8 \fromproperty #'header:subtitle }
-      \vspace #2
+      \combine \null \vspace #2
     }
   }
   \fill-line {
     \when-property #'header:opus
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \fill-line { \fontsize #5 \fromproperty #'header:opus }
       \fill-line { \fontsize #5 \fromproperty #'header:date }
-      \vspace #4
+      \combine \null \vspace #4
     }
   }
   \fill-line {
     \when-property #'header:title
     \column {
-      \vspace #4
-      \fill-line { " " \postscript #"-20 0 moveto 40 0 rlineto stroke" " " }
-      \vspace #4
+      \combine \null \vspace #4
+      \fill-line { " " \postscript "-20 0 moveto 40 0 rlineto stroke" " " }
+      \combine \null \vspace #4
     }
   }
   \fill-line {
@@ -48,16 +48,16 @@ operaScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
   \fill-line {
     \when-property #'header:act
     \column {
-      \vspace #4
+      \combine \null \vspace #4
       \fill-line { \fontsize #6 \fromproperty #'header:act }
-      \vspace #2
+      \combine \null \vspace #2
     }
   }
   \fill-line {
     \when-property #'header:scene
     \column {
       \fill-line { \fontsize #3 \fromproperty #'header:scene }
-      \vspace #2
+      \combine \null \vspace #2
     }
   }
   \fill-line {
@@ -69,7 +69,7 @@ operaScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
   \fill-line {
     \when-property #'header:piece
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \fill-line { \fontsize #4 \fromproperty #'header:piece }
     }
   }

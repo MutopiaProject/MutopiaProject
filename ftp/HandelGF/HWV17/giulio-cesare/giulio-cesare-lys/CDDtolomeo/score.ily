@@ -25,10 +25,9 @@
       \clef bass \includeNotes #"bassi"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     \context {
-      \RemoveEmptyStaffContext
+      \Staff \RemoveEmptyStaves
       \consists "Mark_engraver"
     }
     #(define tweak-key (*current-piece*))

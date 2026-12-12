@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup \instruments {
           \hspace #1
           "Corno I."
@@ -48,7 +48,7 @@
       >>
     >>
 
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \lyricStaff \markup \instruments { "Cuzzoni, e" "Durastanti." } <<
         \keepWithTag #'other \global
         \clef treble
@@ -80,7 +80,6 @@
   >>
   \header {
     piece = "CORO."
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 212 }

@@ -13,22 +13,22 @@
   }
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \small \box \center-align {
+    \small \box \center-column {
       \line {
         Copyright \maintainer 2005. \hspace #1.0 Licensed
         under the Creative Commons Attribution 2.5 License,
       }
       \line {
         for details see:
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
+        \with-url "http://creativecommons.org/licenses/by/2.5"
         http://creativecommons.org/licenses/by/2.5
         ~ Typeset using
-        \with-url #"http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+        \with-url "http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
+        $(string-append "version " (lilypond-version)) \hspace #-1 .
       }
       \line {
         Sheet music from
-        \with-url #"http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
+        \with-url "http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
         free to download, modify, and perform.
       }
     }
@@ -75,7 +75,8 @@
 \includePartScore #"1-07-5" #"tutti-violini"
 \markup \opus Recitativo.
 
-\includePartScore #"1-08-1" #"violino2"
+%% Missing from these sources: BHAcornelia
+%\includePartScore #"1-08-1" #"violino2"
 \markup \opus Recitativo.
 \includePartScore #"1-08-3" #"tutti-violini"
 \markup \opus Recitativo.
@@ -95,7 +96,6 @@
 \includePartScore #"1-11-4" #"violino2"
 
 %%%
-\pageBreakHack
 \markup \piece "Atto Secondo, Scena I."
 \markup \opus "Recitativo."
 %}
@@ -152,7 +152,6 @@
 \includePartScore #"2-11-2" #"violino1"
 
 %%%
-\pageBreakHack
 \markup \piece "Atto Terzo, Scena I."
 \markup \opus "Recitativo."
 \includePartScore #"3-01-2" #"violino1"
