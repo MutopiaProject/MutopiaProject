@@ -34,7 +34,7 @@ Mark Van den Borre <mark@markvdb.be>
   lastupdated = "2004-05-03"
   filename	= "boekje.ly"
   title 	= "Six divertissements pour la guitare"
-  dedication = "Composés et dédiés à Mrs Davenport"
+  dedication = "ComposÃ©s et dÃ©diÃ©s Ã  Mrs Davenport"
   opus		= "Opus 1"
   instrument	= "Guitarre"
   source =	"Golden Music Press/GFA/Frederic Noad facsimile edition"
@@ -143,7 +143,7 @@ middleVoice = \notes \relative c'{
 >>
 	\header {
 	%meter = "Andante"
-	piece = "N.°1 Andante"
+	piece = "N.Â°1 Andante"
 	}
 }
 
@@ -291,7 +291,7 @@ lowerVoice = \notes \relative c'{
 >>
 	\header {
 	meter = "Allegretto"
-	piece = "N.°2 Waltz"
+	piece = "N.Â°2 Waltz"
 	}
 }
 
@@ -546,7 +546,7 @@ lowerVoice = \notes \relative c {
 >>
 	\header {
 	%meter = "Allegretto"
-	piece = "N.°3 Allegretto"
+	piece = "N.Â°3 Allegretto"
 	}
 }
 
@@ -631,7 +631,7 @@ lowerVoice = \notes \relative c' {
   >>
 	\header {
 	%meter = "Andante"
-	piece = "N.°4 Andante"
+	piece = "N.Â°4 Andante"
 	}
 }
 
@@ -689,7 +689,7 @@ lowerVoice = \notes \relative c'' {
   >>
 	\header {
 	%meter = "Andante sostenuto"
-	piece = "N.°5.1 Thema (Andante sostenuto)"
+	piece = "N.Â°5.1 Thema (Andante sostenuto)"
 	}
 } 
 				
@@ -782,7 +782,7 @@ lowerVoice = \notes \relative c' {
   >>
 	\header {
 	meter = ""
-	piece = "N.°5.2 Variation"
+	piece = "N.Â°5.2 Variation"
 	}
 }
 
@@ -927,7 +927,7 @@ lowerVoice = \notes \relative c'' {
   >>
 	\header {
 	meter = ""
-	piece = "N.°5.3 Minore"
+	piece = "N.Â°5.3 Minore"
 	}
 }
 
@@ -1070,6 +1070,6 @@ lowerVoice = \notes \relative c {
   >>
 	\header {
 	metre = ""
-	piece = "N.°6 Marcia"
+	piece = "N.Â°6 Marcia"
 	}
 }
