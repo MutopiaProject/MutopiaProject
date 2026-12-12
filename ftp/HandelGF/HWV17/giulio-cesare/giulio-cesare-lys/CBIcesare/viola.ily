@@ -14,11 +14,11 @@ g4. g8 c'4 d' |
 c' d' r2 |
 %%20
 R1*17 |
-fis'8.( g'16  a'8) g' -| fis' e' d' e' |
-fis'8.( g'16  a'8) g' -| fis' e' d' c' |
-b8.( c'16  d'8) c' -| b a g a |
+fis'8.( g'16  a'8) g' -! fis' e' d' e' |
+fis'8.( g'16  a'8) g' -! fis' e' d' c' |
+b8.( c'16  d'8) c' -! b a g a |
 %%40
-b8.( c'16  d'8) c' -| b a g a |
+b8.( c'16  d'8) c' -! b a g a |
 d'4 r r2 |
 R1*3 |
 %%45
@@ -31,7 +31,7 @@ r2 a'4 \p e'8 a' |
 a' d' d' e' d'4 a |
 b r r2 |
 R1*2 |
-b8.( c'16  d'8) c' -| b a g a |
+b8.( c'16  d'8) c' -! b a g a |
 %%70
 b8. c'16 d'8 c' b a g a |
 b8. c'16 d'8 c' b a g d' |

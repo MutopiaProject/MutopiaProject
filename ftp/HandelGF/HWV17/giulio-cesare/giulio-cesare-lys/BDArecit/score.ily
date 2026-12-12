@@ -28,7 +28,6 @@
       \smallCaps Curio, \smallCaps Sesto,
       e \smallCaps Cornelia, che ritorna in se.
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent
