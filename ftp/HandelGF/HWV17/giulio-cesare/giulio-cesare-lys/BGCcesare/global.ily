@@ -1,4 +1,4 @@
-\override Staff.TimeSignature   #'transparent = ##t
+\override Staff.TimeSignature.transparent = ##t
 \time 5/4
 \key e \major
 \scoreTempo \markup { \null \translate #'(12 . 0) Allegro. }

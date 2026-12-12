@@ -17,7 +17,6 @@
   \header {
     scene = "SCENA II."
     scenedescr = \markup { \smallCaps { Cornelia, Sesto, } e detti. }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \noindent

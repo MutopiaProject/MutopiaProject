@@ -24,7 +24,6 @@
   >>
   \header {
     act = "OUVERTURE."
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 92 }

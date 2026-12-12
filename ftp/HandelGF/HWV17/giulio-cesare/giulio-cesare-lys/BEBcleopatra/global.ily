@@ -7,7 +7,7 @@ s2.
 \scoreFine
 \bar "|."
 <<
-  \tag #'(cleopatra bassi) {
+  \tag #'cleopatra \tag #'bassi {
     \break
     s4
     s1*12

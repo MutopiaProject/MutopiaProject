@@ -19,7 +19,6 @@
       \smallCaps Cornelia, che rientra,
       e poi \smallCaps Sesto.
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

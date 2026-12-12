@@ -13,12 +13,11 @@
   >>
   \header {
     scene = "SCENA IX."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Atrio nel Palagio de' Tolomei. }
       \line { \smallCaps Cesare con seguito di Romani, \smallCaps Tolomeo }
       \line { ed \smallCaps Achilla con seguito d'Egizii. }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \smallindent

@@ -16,11 +16,10 @@
 
   \header {
     scene = "SCENA III."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { \smallCaps Achilla con stuolo di Egizii }
       \line { che partano aurei bacili, e detti. }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \noindent
