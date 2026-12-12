@@ -10,7 +10,7 @@
 	mutopiainstrument = "Voice (SATB)"
 	style = "Hymn"
 	source = "Unknown"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Peter Chubb"
 	maintainerEmail = "mutopia@chubb.wattle.id.au"
 

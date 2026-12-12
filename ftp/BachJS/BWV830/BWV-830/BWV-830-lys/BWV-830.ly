@@ -13,7 +13,7 @@
   sourceurl         = "http://imslp.org/wiki/Notebook_for_Anna_Magdalena_Bach_(Bach,_Johann_Sebastian)"
   sourceurltwo      = "http://world.std.com/~swmcd/steven/music/bach/Bach-AnnaMagdalena1725.pdf"
   style	            = "Baroque"
-  license	    = "CC-PDDC"
+  license	    = "CC0-1.0"
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"

@@ -5,7 +5,7 @@
   mutopiacomposer = "BuxtehudeD"
   mutopiainstrument = "Organ"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Pierre Masson"
   maintainerEmail = "ret98 (at) laposte.net"
   lastupdated = "2015-11-12"

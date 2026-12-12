@@ -10,7 +10,7 @@
   date = "18th Century"
   source = "Bach Gesellschaft Edition (1866)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2011-09-21"
   

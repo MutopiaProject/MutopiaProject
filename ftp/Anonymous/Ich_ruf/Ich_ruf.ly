@@ -10,7 +10,7 @@
  date = "18th C."
  source = "audio transcription"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Kilian A. Foth"
  lastupdated = "2005-05-10"
  moreInfo = "Falsely ascribed to J. S. Bach"

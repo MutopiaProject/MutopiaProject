@@ -10,7 +10,7 @@
   date = "1778 or 1781-3"
   source = "Breitkopf & Härtel, Leipzig"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2005-10-23"
   version = "2.6.0"

@@ -9,7 +9,7 @@
 	mutopiacomposer = "EllorJ"
 	mutopiainstrument = "Voice (SATB)"
 	style = "Hymn"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
         source = "Unknown"
 	maintainerEmail = "peter_chubb@hotmail.com"
 	maintainer = "Peter Chubb"

@@ -18,7 +18,7 @@
   mutopiasource =      "Unknown"
   date =               "19th C."
   style =              "Classical"
-  license =            "CC-PDDC"
+  license =            "CC0-1.0"
   maintainer =         "Jeff Covey"
   maintainerEmail =    "jeff.covey@pobox.com"
 

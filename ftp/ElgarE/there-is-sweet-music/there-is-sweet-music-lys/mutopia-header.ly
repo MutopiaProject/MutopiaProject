@@ -13,7 +13,7 @@
     date = "1907"
     source = "Novello and Company, 1908"
     style = "Romantic"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Mojca Božič"
     maintainerEmail = "mojca.bozic (at) guest.arnes.si"
 

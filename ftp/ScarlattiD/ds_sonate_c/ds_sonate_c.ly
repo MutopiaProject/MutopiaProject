@@ -151,7 +151,7 @@ StemII = { \relative c' {
  mutopiainstrument = "Harpsichord, Piano"
  source = "Bartholf Senff 1880s"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Bas Wassink"
  maintainerEmail = "basvanlola@hotmail.com"
 

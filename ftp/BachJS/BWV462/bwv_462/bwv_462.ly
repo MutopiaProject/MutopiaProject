@@ -42,7 +42,7 @@
 
     maintainer = "David McNamara"
     maintainerEmail = "mapadofu@github"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
 
     %mutopiatitle = ""  % default to plain title
     %mutopiaopus = "Op.0" % default to plain opus 

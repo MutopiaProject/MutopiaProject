@@ -13,7 +13,7 @@
   date = "1791"
   style = "Classical"
   meter = "Andante."
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   source = "Kretschmar & Nunns n.d. (estimated between 1834-1836), J. L. Peters 1875, C. F. Peters 18??, Lee & Walker 1870, North & Co. 1879"
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"

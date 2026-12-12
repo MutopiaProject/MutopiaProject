@@ -10,7 +10,7 @@
   opus = "WV 31"
   source = "Baerenreiter"
   composer = "Heinrich Scheidemann (ca. 1595-1663)"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   mutopiatitle = "Praeambulum no.3 in d"
   mutopiacomposer = "ScheidemannH"
   mutopiaopus = "WV 31"

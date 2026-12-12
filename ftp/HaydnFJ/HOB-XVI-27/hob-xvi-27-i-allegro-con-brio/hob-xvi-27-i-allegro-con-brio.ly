@@ -8,7 +8,7 @@
   composer          = "Franz Joseph Haydn (1732-1809)"
   opus              = "Hob. XVI:27"
   meter             = "I - Allegro con brio"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Sonate I, I - Allegro con brio"
   mutopiacomposer   = "HaydnFJ"
   mutopiainstrument = "Harpsichord, Piano"

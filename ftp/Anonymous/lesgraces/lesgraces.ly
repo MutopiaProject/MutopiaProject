@@ -4,7 +4,7 @@
   source = "Original Sheet Music"
   composer = "Anon"
   enteredby = "mdu"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   
   mutopiatitle = "Les Graces"
   mutopiacomposer = "Anonymous"

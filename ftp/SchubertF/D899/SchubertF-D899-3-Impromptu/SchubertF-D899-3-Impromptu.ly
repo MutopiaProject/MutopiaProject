@@ -39,7 +39,7 @@
  date = "1827"
  source = "Breitkopf & Härtel, 1888"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Ph. Raynaud"
  moreInfo = ""
  footer = "Mutopia-2015/11/26-1193"

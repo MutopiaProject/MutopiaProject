@@ -8,7 +8,7 @@
 	mutopiaopus = "Op. 39, No. 5"
 	mutopiainstrument = "Piano"
 	source = "Schirmer, 1904"
-        license = "CC-PDDC"
+        license = "CC0-1.0"
 	style = "March"
 	maintainer = "Anonymous"
 

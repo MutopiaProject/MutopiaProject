@@ -9,7 +9,7 @@
   mutopiadate = "c. 1760"
   source = "Gimo Music Collection"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Erik Sandberg"
   maintainerEmail = "ersa9195@student.uu.se"
   instrument = \Instrument

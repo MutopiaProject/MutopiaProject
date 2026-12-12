@@ -4,7 +4,7 @@
 	mutopiatitle = "The First Noel (hymntune)"
 	mutopiacomposer = "Traditional"
 	mutopiainstrument = "Voice (SATB)"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	date = "1833"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

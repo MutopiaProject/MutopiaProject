@@ -25,7 +25,7 @@
 	maintainer = "Juanma Perez"
 	maintainerEmail = "jperezcastrillo@gmail.com"
 	maintainerWeb = "http://www.raiztradicional.blogspot.com"
- 	license = "CC-PDDC"
+ 	license = "CC0-1.0"
 	moreInfo = "https://catalog.lib.ecu.edu/ipac20/ipac.jsp?session=12499SE4P7526.7364505&menu=search&aspect=subtab13&npp=15&ipp=20&spp=20&profile=joyner&ri=&index=.GW&term=TWV+40%3A107&x=0&y=0&aspect=subtab13"
 
  footer = "Mutopia-2009/08/16-1692"

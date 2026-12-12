@@ -16,7 +16,7 @@
   source = "Breitkopf & Hartel, 1866"
 
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Davide Castellone"
   maintainerEmail = "davide.castellone@gmail.com"
   mantainerweb = "www.liceonovello.it/Members/kastel/music"

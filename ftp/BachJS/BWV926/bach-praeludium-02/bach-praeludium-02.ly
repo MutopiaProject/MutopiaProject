@@ -14,7 +14,7 @@
   date = 	      "1720"
   source =		"Bach-Gesellschaft"
   style =		"Baroque"
-  license = 		"CC-PDDC"
+  license = 		"CC0-1.0"
   maintainer = 		"Allen Garvin"
 
   footer = "Mutopia-2009/02/22-69"

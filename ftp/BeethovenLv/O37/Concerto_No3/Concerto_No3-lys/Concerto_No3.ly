@@ -24,7 +24,7 @@
   date = "19th Century"
   source = "Breitkopf and Hartel (1862-1865)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
 
  footer = "Mutopia-2016/12/29-899"

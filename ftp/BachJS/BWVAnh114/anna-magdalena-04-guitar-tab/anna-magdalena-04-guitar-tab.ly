@@ -14,7 +14,7 @@
    mutopiainstrument = "Guitar"
 
    style = "Baroque"
-   license = "CC-PDDC"
+   license = "CC0-1.0"
    maintainer = "Yannick KIRSCHHOFFER"
    maintainerEmail = "alcibiade@alcibiade.org"
    source = "Mutopia"

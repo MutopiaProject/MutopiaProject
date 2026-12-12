@@ -13,7 +13,7 @@
 	opus              = "Opus 100."
 	piece             = "25 Etudes faciles"
 	meter             = "Tempo di Valse"
-	license           = "CC-PDDC"
+	license           = "CC0-1.0"
 	mutopiatitle      = "La Styrienne"
 	mutopiacomposer   = "BurgmullerJFF"
 	mutopiainstrument = "Piano"

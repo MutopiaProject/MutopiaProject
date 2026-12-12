@@ -4,7 +4,7 @@
 	mutopiatitle = "St. Louis (hymntune)"
 	mutopiacomposer = "RednerLH"
 	mutopiainstrument = "Voice (SATB)"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	date = "1868"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

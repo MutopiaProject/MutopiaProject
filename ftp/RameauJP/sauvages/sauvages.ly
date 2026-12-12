@@ -12,7 +12,7 @@
 	date = "1728"
 	source = "Durand, 1895"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Ludovic Sardain"
 	maintainerEmail = "ludovicsardain@hotmail.com"
 

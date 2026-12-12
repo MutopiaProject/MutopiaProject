@@ -14,7 +14,7 @@
   %The souce is the original edition
   source = "Autograph Score"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"

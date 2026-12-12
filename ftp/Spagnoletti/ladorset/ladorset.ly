@@ -4,7 +4,7 @@
   source = "Original Sheet Music"
   composer = "Spagnoletti"
   enteredby = "mdu"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
 
   mutopiatitle = "La Dorset"
   mutopiacomposer = "Spagnoletti"

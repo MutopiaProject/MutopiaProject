@@ -13,7 +13,7 @@
   date              = "18th Century"
   source            = "J. Maho, 1870s"
   style             = "Classical"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 

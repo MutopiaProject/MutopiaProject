@@ -11,7 +11,7 @@
   opus              = "Opus 100."
   piece             = "25 Etudes faciles"
   meter             = "Allegro scherzando"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "l'Arabesque"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

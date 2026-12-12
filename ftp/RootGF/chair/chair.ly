@@ -8,7 +8,7 @@
   mutopiacomposer = "RootGF"
   instrument = "Voice and Piano"
   style = "Song"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   enteredby = "Stan Sanderson"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"

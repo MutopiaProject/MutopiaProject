@@ -8,7 +8,7 @@
  date = ""
  source = "8656, C. F. Peters, Leipzig"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
  lastupdated = "2006-04-08"

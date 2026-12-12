@@ -8,7 +8,7 @@
   composer          = "Franz Joseph Haydn (1732-1809)"
   opus              = "Hob. XVI:28"
   meter             = "II - Menuetto"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Sonate II, II - Menuetto"
   mutopiacomposer   = "HaydnFJ"
   mutopiainstrument = "Harpsichord, Piano"

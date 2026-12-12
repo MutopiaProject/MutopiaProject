@@ -8,7 +8,7 @@
   mutopiacomposer = "Hulak-ArtemovskyS"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiatitle = "Stoit yavir nad vodoiu [The maple stands above the water]"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   source = "ИЗ РЕПЕРТУАРА И. С. ПАТОРЖИНСКОГО / УКРАИНСКИЕ / НАРОДНЫЕ / ПЕСНИ / ДЛЯ БАСА / В СОПРОВОЖДЕНИИ ФОРТЕПИАНО / ГОСУДАРСТВЕННОЕ МУЗЫКАЛЬНОЕ ИЗДАТЕЛЬСТВО / Москва 1963"
   style = "Romantic"
 }

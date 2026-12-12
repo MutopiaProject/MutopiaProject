@@ -14,7 +14,7 @@
 	mutopiainstrument = "Harpsichord, Piano"
 	mutopiasource = "Unknown"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Andreas Scherer"
 	maintainerEmail = "andreas_mutopia@freenet.de"
 	moreInfo = "This piece was originally entered by Shay Rojansky."

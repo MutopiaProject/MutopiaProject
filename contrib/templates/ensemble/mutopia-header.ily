@@ -19,7 +19,7 @@
 
   maintainer = "John Doe et al."
   maintainerEmail = "john (at) domain (dot) com"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
 
   mutopiatitle = "Keyboard Concerto Nº 4"
   mutopiaopus = "BWV 1055"

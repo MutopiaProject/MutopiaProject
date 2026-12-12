@@ -19,7 +19,7 @@
   date = "23th May 1787"
   source = "Breitkopf & Härtel (serie 7 n. 28)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"

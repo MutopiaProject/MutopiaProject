@@ -8,7 +8,7 @@
  mutopiainstrument = "Voice (Tenor), String Ensemble, Basso Continuo"
  source = "Ballard, 1686"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Björn Sothmann"
  maintainerEmail = "bjoern.sothmann@rub.de"
  maintainerWeb = "http://www.thp.uni-due.de/~bjoerns/"

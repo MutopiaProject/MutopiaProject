@@ -13,7 +13,7 @@
  date = "1853"
  source = "Transcribed"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Shamim Mohamed"
  maintainerEmail = "shamim-mu@languid.org"
  maintainerWeb = "http://www.drones.com"

@@ -4,7 +4,7 @@
 	enteredby = 	"Magnus Lewis-Smith"
 	maintainer = 	"Magnus Lewis-Smith"
 	maintainerEmail = 	"mlewissmith (at) users.sourceforge.net"
-	license = 	"CC-PDDC"
+	license = 	"CC0-1.0"
 	filename = 	"chopin.prelude.op28.no20.ly"
 	title = 	"Prelude"
 	subtitle = "'Funeral March'"

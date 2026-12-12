@@ -12,7 +12,7 @@
 	source = "Sieber, 1798"
 	% Source: http://imslp.org/wiki/3_Oboe_Sonatas,_Op.70_(Devienne,_Fran%C3%A7ois)
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Jeremy Visser"
 	maintainerWeb = "https://jeremy.visser.name/"
 

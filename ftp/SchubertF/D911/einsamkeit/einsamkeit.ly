@@ -18,7 +18,7 @@
  mutopiainstrument = "Voice and Piano"
  source = "Breitkopf & Härtel, 1895"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "L. Sardain"
  % with some lyric corrections by Roland Goretzki
 

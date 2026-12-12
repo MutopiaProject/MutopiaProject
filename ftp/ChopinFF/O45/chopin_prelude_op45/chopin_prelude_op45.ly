@@ -7,7 +7,7 @@
   mutopiainstrument = "Piano"
   source = "Edition by Herrmann Scholtz (1845-1918)"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Keith OHara"
   title = "Prelude, Opus 45"
   composer = "Frederic Chopin (1810-1849)"

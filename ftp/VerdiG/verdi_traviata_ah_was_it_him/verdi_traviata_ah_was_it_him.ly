@@ -11,7 +11,7 @@
   date = "1853"
   source = "Hinds, Noble & Eldredge 1912"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Lincoln Smith"
   lastupdated = "2005-09-27"
   

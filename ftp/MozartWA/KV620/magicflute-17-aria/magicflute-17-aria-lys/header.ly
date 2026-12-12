@@ -14,7 +14,7 @@
   date = "1791"
   style = "Classical"
   meter = "Andante."
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"

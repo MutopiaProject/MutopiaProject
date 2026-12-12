@@ -11,7 +11,7 @@
 	mutopiainstrument = "Harpsichord, Piano"
 	source = "Naumann; Breitkopf und Härtel, 1890"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Andreas Scherer"
 	maintainerEmail = "andreas_mutopia@freenet.de"
 	lastupdated = "2016-10-22"    % - Javier Ruiz-Alma

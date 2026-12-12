@@ -11,7 +11,7 @@
  date = "1650s"
  source = "Facsimile from 1685 edition of Playford's Division Violin, Bodleian Library"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Allen Garvin"
  maintainerEmail = "allen.garvin@dal.tribalddb.com"
  maintainerWeb = "http://agarvin.nitfol.com"

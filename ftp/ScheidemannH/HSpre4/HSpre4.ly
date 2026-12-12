@@ -10,7 +10,7 @@
   opus = "WV 32"
   source = "Baerenreiter"
   composer = "Heinrich Scheidemann (ca. 1595-1663)"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   mutopiatitle = "Praeambulum no. 4 in d"
   mutopiacomposer = "ScheidemannH"
   mutopiaopus = "WV 32"

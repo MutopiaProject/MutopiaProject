@@ -5,7 +5,7 @@
   mutopiainstrument = "Piano"
   date = "1886"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Vassily Checkin"
   maintainerEmail = "ly@auriga.com"
 

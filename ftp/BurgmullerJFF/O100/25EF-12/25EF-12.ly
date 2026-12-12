@@ -8,7 +8,7 @@
   piece             = "25 Etudes faciles"
   opus              = "Opus 100."
   meter             = "Allegro molto agitato"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "L'Adieu"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

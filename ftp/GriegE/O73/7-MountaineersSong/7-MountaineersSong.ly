@@ -13,7 +13,7 @@
         mutopiainstrument = "Piano"
         source = "C.F. Peters, 1907"
         style = "Romantic"
-        license = "CC-PDDC"
+        license = "CC0-1.0"
         maintainer = "Ted Stanion"
 
  footer = "Mutopia-2009/02/11-1628"

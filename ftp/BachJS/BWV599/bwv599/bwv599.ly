@@ -15,7 +15,7 @@
  %source = "fichier Mutopia de Urs Metzger"
  source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Pierre Pouillon"
  maintainerEmail = "pierre(at)ssji.net"
  lastupdated = "2007-07"

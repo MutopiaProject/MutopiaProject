@@ -4,7 +4,7 @@
 	mutopiatitle = "St. Anne (hymntune)"
 	mutopiacomposer = "CroftW"
 	mutopiainstrument = "Voice (SATB)"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	date = "1708"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

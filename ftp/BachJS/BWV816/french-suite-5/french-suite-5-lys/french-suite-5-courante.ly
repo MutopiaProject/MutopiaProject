@@ -5,7 +5,7 @@
   composer     = "J. S. Bach (1685-1750)"
   opus         = "BWV 816"
   style        = "Baroque"
-  license      = "CC-PDDC"
+  license      = "CC0-1.0"
   enteredby    = "Joel Mayes"
   lastupdated  = "2001-07-10"
   date         = "1722"

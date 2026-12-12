@@ -7,7 +7,7 @@
   opus              = "Opus 100."
   piece             = "25 Etudes faciles"
   meter             = "Allegro con brio"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Ballade"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

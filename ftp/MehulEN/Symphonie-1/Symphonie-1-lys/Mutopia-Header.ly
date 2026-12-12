@@ -4,7 +4,7 @@
     mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, Horn, Timpani, Violin, Alto, Cello, DoubleBass"
     source = "Meysenberg - Paris - circa 1825"
     style = "Romantic"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "M. Leménager"
     maintainerEmail = "philhar1825 <at> orange.fr
 

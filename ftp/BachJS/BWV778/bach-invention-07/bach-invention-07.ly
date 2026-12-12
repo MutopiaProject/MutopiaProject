@@ -2,7 +2,7 @@
   enteredby =  "Allen Garvin"
   maintainer =    "Allen Garvin"
   maintainerEmail = "AGarvin@tribalddb.com"
-  license =  "CC-PDDC"
+  license =  "CC0-1.0"
   filename =   "bach-invention-07.ly"
   title =   "Invention 7"
   opus =    "BWV 778"

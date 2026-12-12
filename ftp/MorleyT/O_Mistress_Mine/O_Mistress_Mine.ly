@@ -18,7 +18,7 @@
 	style = "Song"  
 				% Baroque, Classical, Folk, Gospel, Hymn, Jazz, March, Modern, 
 				% Popular / Dance, Renaissance, Romantic, Song, Technique 
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Ariel Barton"
 	maintainerEmail = "origamist@gmail.com"
 	%maintainerWeb = ""

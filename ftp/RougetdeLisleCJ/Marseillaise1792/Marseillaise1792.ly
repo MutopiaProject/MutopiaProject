@@ -6,7 +6,7 @@
   subsubtitle = "(La Marseillaise)"
   composer = "Claude Joseph Rouget de Lisle (1760-1836)"
   poet = "Claude Joseph Rouget de Lisle (1760-1836)"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   % Supprimer le pied de page par défaut
 
   mutopiacomposer = "RougetdeLisleCJ"

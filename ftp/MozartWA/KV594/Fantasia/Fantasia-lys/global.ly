@@ -9,7 +9,7 @@
   date = "1790"
   source = "Edition Peters 7241"
   style = "classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   enteredby="Felix Braun"
   maintainer="Felix.Braun@mail.McGill.ca"
 

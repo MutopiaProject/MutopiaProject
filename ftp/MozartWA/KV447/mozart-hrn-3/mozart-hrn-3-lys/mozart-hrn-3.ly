@@ -24,7 +24,7 @@
 
   enteredby =	 "HWN"
   %updated from v1.5.57 to v2.16.1 by Javier Ruiz-Alma (2014/01/18)
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   editor = "Henri Kling"
   mutopiatitle = "Horn Concerto No. 3"
   mutopiacomposer = "MozartWA"

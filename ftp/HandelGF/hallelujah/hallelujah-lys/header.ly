@@ -12,7 +12,7 @@
  date = "1741/Sep/06"
  source = "Unknown"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Joshua Koo"
  maintainerEmail = "joshuakoo@myrealbox.com"
  

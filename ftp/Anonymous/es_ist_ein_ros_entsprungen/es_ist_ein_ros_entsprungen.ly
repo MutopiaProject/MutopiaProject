@@ -9,7 +9,7 @@
 	date = "1599/1609"
 	source = "Musae Sioniae Michaëlis Praetorij, C. deutscher geistlicher in de christlichen Kirchen ublicher Psalmen und Lieder mit 4 Stimmen Sechster Theil. Wolfenbüttel 1609, Nr. 53."
 	style = "Renaissance"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Thomas Scharkowski"
 
  footer = "Mutopia-2007/12/08-1175"

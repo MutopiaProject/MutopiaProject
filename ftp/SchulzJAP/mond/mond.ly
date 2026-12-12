@@ -13,7 +13,7 @@
     mutopiadate = "1790"
     mutopiasource = "Unknown"
     style = "Renaissance"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Dr. G. Roesler"
     maintainerEmail = "groesle@gwdg.de"
 

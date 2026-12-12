@@ -13,7 +13,7 @@
  style = "March"
  maintainer = "Benjamin Bloomfield"
  maintainerEmail = "bhb123@gmail.com"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  lastupdated = "2005-11-20"
 
  footer = "Mutopia-2005/11/20-634"

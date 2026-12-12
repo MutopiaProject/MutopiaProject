@@ -14,7 +14,7 @@
     source =            "Bach Gesellschaft zu Leipzig, 1874"
 	% M200.a.13.23^3 in Cambridge University Library.
     style =             "Baroque"
-    license =           "CC-PDDC"    
+    license =           "CC0-1.0"    
 
     maintainer =       "David Chan"
     maintainerEmail =  "david@sheetmusic.org.uk"

@@ -14,7 +14,7 @@
  	date 				= "1814/May/26"
  	source 				= "Eulenburg, 1919"
 	style 				= "Romantic"
- 	license				= "CC-PDDC"
+ 	license				= "CC0-1.0"
  	maintainer 			= "Will Oram"
  	maintainerEmail 	= "spamguy@foxchange.com"
 

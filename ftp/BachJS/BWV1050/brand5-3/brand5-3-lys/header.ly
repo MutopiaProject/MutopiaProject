@@ -70,7 +70,7 @@
   source = "Bach-Gesellschaft"
   style = "Baroque"
   copyright = ##f
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Joshua Koo"
   maintainerEmail = "zz85@users.sourceforge.net"
   lastupdated = "2015-09-27"

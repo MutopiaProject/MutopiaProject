@@ -11,7 +11,7 @@
 	date = "C18"
 	style = "Hymn"
 	mutopiacomposer = "HattonJ"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Peter Chubb"
 	maintaineremail = "mutopia@chubb.wattle.id.au"
 	lastupdated = "2004-12-06"

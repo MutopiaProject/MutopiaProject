@@ -7,7 +7,7 @@
   composer          = "Johann André (1741-1799)"
   opus              = "Opus 34. I."
   meter             = "Moderato ma con moto."
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Sonatine"
   mutopiacomposer   = "AndreJ"
   mutopiainstrument = "Piano"

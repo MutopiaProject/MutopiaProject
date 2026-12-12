@@ -10,7 +10,7 @@
   date = "1802"
   source = "Breitkopf & Hartel (1862-1865)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2016-11-05"   % - Alex Schreiber
 

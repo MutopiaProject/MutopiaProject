@@ -13,7 +13,7 @@
   mutopiainstrument = "Organ"
   source = "Neue Bach-Ausgabe BA 5057"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Felix Braun"
 
  footer = "Mutopia-2016/05/03-780"

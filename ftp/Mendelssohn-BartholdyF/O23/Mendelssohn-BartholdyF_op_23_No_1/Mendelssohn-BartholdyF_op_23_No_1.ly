@@ -12,7 +12,7 @@
   date = "1830"
   source = "Breitkopf & Härtel, 1877"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
   maintainerWeb "www.jonathan-scholbach.de"

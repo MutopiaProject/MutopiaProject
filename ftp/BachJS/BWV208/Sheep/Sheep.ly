@@ -15,7 +15,7 @@
 	mutopiainstrument = "Two flutes, soprano, and basso continuo"
 	source = "Breitkopf & Härtel, 1881"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Jeremy Visser"
 	maintainerWeb = "http://jeremy.visser.name/"
 

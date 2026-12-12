@@ -10,7 +10,7 @@
  mutopiainstrument = "Piano"
  date = "c. 1914"
  style = "Jazz"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  source = "Original edition"
  
  filename = "magnetic.ly"

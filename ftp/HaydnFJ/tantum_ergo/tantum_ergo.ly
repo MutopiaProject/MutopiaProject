@@ -17,7 +17,7 @@
   maintainer = "Gorgio Vicario"
   maintainerEmail = "katobleto@yahoo.com"
   lastupdated = "2008-02-04"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   mutopiacomposer = "HaydnFJ"
   mutopiainstrument = "Voice (SATB)"
   mutopiastyle = "Classical"

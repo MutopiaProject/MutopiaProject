@@ -10,7 +10,7 @@
  mutopiainstrument = "Harpsichord, Piano"
  source = "Bach-Gesellschaft"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Allen Garvin"
  maintainerEmail = "AGarvin@tribalddb.com"
  lastupdated = "2005-12-25"

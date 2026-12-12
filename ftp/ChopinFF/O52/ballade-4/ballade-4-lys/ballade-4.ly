@@ -30,7 +30,7 @@
   date = "1842"
   source = "Joseffy Edition"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Bruce J Keeler"
   maintainerEmail = "bruce@gridpoint.com"
   lastupdated = "2016-10-17"

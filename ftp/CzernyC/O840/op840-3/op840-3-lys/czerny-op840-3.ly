@@ -24,7 +24,7 @@ meter = { \tempo 4 = 78 }
   source              =       "IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253"
   style               =       "Romantic"
   moreInfo	      =       "Exercices Progressifs dans tous les tons majeurs et mineurs; Melodic studies"
-  license             =       "CC-PDDC"
+  license             =       "CC0-1.0"
   enteredby           =       "Manuela" %Manuela Gößnitzer
   maintainer          =       "Manuela"
   maintainerEmail     =       "pressephotografin--gmail.com"

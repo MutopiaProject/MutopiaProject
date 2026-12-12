@@ -28,7 +28,7 @@
 	date = "1900"
 	source = "Jos. Aibl Verlag G.m.b.H Leipzig, 1900"
 	style = "Classical"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Carl M. Bolstad"
 	maintainerEmail = "ordinaryguy@zipcon.net"
  footer = "Mutopia-2008/04/16-1025"

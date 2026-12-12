@@ -12,7 +12,7 @@
 	mutopiainstrument =	"Guitar"
 	style =		"Classical"
 	source =	"Unknown"
-	license =	"CC-PDDC"
+	license =	"CC0-1.0"
 	filename =	"Sor_Etude_Opus35_14.ly"
 	enteredby =	"Jakob Bagterp"
 	maintainer =	"Jakob Bagterp"

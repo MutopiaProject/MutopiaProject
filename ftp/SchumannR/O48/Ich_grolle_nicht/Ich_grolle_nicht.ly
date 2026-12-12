@@ -17,7 +17,7 @@
  date = "1840"
  source = "Breitkopf & Härtel, 1882"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Alexandre Benéteau"
  maintainerEmail = "alexandre-beneteau@fr.st"
  maintainerWeb = "http://www.alexandre-beneteau.fr.st/"
