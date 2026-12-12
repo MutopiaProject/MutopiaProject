@@ -18,7 +18,7 @@
   composer = \markup {\column {"Arranged by A. H. Pease" "(1838-1882)"}}
   poet = ""
   instrument = ""  
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   enteredby = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
   

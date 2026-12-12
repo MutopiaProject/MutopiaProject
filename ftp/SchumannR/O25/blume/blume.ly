@@ -13,7 +13,7 @@
             Leipzig: Breitkopf & Härtel, 1881-1912. Plate R.S. 120."
   moreInfo = "http://imslp.org/wiki/Myrthen,_Op.25_(Schumann,_Robert)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Pavel Roskin"
   maintainerEmail = "proski(at)gnu.org"
   lastupdated = "2012-01-24"

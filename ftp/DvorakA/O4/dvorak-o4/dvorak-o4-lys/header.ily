@@ -6,7 +6,7 @@
   opus = "Op. 4, B. 150"
   style = "Romantic"
   date = "1887"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   source = "Berlin: N. Simrock, n.d. Plate 8765 (IMSLP #83137)"
   maintainer = "Felix Janda"
   maintainerEmail = "felix.janda (at) posteo.de"

@@ -14,7 +14,7 @@
   mutopiainstrument = "Harpsichord, Piano"
   source = "Bach Gesellschaft Ausgabe 1851-1899 Band 14 (1866)"  
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Gwenaël Joret" 
   maintainerEmail = "gjoret@gmail.com" 
  footer = "Mutopia-2007/05/11-974"

@@ -12,7 +12,7 @@
 	composer = "Robert Franz (1815–1862)"
 	opus = "Op. 5, No. 7."
 	poet = "Joseph von Eichendorff (1788–1857)"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	
 	%mutopia-specific headers:
 	mutopiatitle = "Gute Nacht!"

@@ -5,7 +5,7 @@
 	composer = "Alexander Scriabin"
 	opus = "Op. 2, No. 1"
 	instrument = "Piano"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	source = "IMSLP"
 	style = "Classical"
 	maintainer = "Guy D. Lederfein"

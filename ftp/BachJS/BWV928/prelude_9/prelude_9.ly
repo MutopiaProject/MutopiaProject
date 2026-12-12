@@ -12,7 +12,7 @@
 	mutopiainstrument = "Harpsichord, Piano"
 	source = "Edition Peters Nr. 200a"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Andreas Scherer"
 	maintainerEmail = "andreas_mutopia@freenet.de"
 

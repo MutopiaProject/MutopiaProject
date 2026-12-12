@@ -15,7 +15,7 @@
   % all that is new (copyrighted), and are not included in this file.
 
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
 
   filename = "gymnopedie_2.ly"
   maintainer = "Evin Robertson"

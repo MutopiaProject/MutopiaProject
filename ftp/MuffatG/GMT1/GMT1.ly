@@ -9,7 +9,7 @@
   date = "1690"
   source = "Apparatus musico-organisticus"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Tim Knigge"
   maintainerEmail = "tim@asset-control.com"
   

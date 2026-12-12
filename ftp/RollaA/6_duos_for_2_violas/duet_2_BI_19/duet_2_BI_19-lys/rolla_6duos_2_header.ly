@@ -8,7 +8,7 @@
     mutopiainstrument = "Viola"
     source = "Manuscripts downloaded from http://imslp.org/"
     style = "Baroque"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Huw Richards"
     maintainerEmail = "huw.richards (at) eng.cam.ac.uk"
  footer = "Mutopia-2013/12/01-1881"

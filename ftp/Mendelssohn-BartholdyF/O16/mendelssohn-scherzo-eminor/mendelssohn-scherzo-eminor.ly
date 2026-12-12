@@ -2,7 +2,7 @@
 %  enteredby =  "Andrew C. Norman"
   maintainer =    "Andrew C. Norman"
   maintainerEmail = "an308@cam.ac.uk"
-  license =  "CC-PDDC"
+  license =  "CC0-1.0"
 %  filename =   "mendelssohn-scherzo-eminor.ly"
   title =   "Scherzo in E minor"
   opus =    "Op. 16 No.2"

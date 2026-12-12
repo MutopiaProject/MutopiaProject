@@ -14,7 +14,7 @@
  source = "Rob. Forberg, Leipzig"
  year = "1897"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Till Rettig"
  lastupdated = "2006-08-11"
  footer = "Mutopia-2006/08/21-803"

@@ -16,7 +16,7 @@
  date = "1828-1831"
  source = "Peters, Herrmann Scholtz, 1900b"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Roland Goretzki"
  maintainerEmail = "roland@roland-goretzki.de"
  moreInfo        = "Proofread by Hildegard Böhme"

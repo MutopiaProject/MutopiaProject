@@ -16,7 +16,7 @@
   date = "1784-1787"
   source = "Editions de J.P Kimberger - C.P.E Bach"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Laurent Ducos"
   maintainerEmail = "laurentdany@free.fr"
 

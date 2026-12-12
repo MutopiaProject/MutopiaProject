@@ -13,7 +13,7 @@
  mutopiaopus = ""
  mutopiainstrument = "Voice (SATB)"
  source = "Original Composition"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  style = "Hymn"
  maintainer = "James Banks"
  maintainerEmail = "foreclosers (at) gmail.com"

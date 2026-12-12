@@ -6,7 +6,7 @@
   composer          = "Johann Wanhal (1739-1813)"
   opus              = "Opus 42, No. 1"
   meter             = "Allegretto"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   %tagline           = "Public Domain"
   mutopiatitle      = "Rondo"
   mutopiacomposer   = "WanhalJ"

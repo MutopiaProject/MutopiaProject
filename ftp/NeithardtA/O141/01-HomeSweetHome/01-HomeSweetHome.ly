@@ -108,7 +108,7 @@ LHome = \lyricmode {
  date = "1850"
  source = "Schlesinger"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Klaus Rettinghaus"
  lastupdated = "2005-08-03"
 

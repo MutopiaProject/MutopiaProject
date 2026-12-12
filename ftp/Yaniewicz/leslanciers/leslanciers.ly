@@ -4,7 +4,7 @@
   source = "Original Sheet Music"
   composer = "Yaniewicz"
   enteredby = "mdu"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   
   mutopiatitle = "Les Lanciers"
   mutopiacomposer = "Yaniewicz"

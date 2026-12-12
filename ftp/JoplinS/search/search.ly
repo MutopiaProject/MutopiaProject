@@ -13,7 +13,7 @@ mBreak = {}
   mutopiainstrument = "Piano"
   date = "c. 1907"
   style = "Jazz"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   source = "Reproduction of original edition (1907)"
 
   filename = "search.ly"

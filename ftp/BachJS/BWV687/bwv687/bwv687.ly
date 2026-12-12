@@ -8,7 +8,7 @@
  date = ""
  source = "Bach-Album, Ernst H. Wolfram(editor), C. F. Peters, Leipzig"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Urs Metzger"
  maintainerEmail = "urs@ursmetzger.de"
  lastupdated = ""

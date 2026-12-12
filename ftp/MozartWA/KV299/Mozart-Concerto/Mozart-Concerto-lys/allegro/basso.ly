@@ -14,7 +14,7 @@
 	mutopiainstrument = "Contrabasso"
 	source = "Breitkopf & Härtel (from complete works edition 1877-1883)"
 	style = "Classical"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "César Penagos"
 	maintainerEmail = "penagos.cesar@gmail.com"
  footer = "Mutopia-2008/06/01-1026"

@@ -56,7 +56,7 @@ hpHalfDown = { \once\override Hairpin #'extra-offset = #'(0 . -0.5) }
 	title = "Славословіе великое — Great Doxology"
 	composer = "A. Veliumov" %А. Велиумов
 	%tagline = ""
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 
 	%mutopia-specific headers:
 	mutopiatitle = "Great Doxology"

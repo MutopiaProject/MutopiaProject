@@ -18,7 +18,7 @@
     mutopiadate = "1730"
     style = "Baroque"
     source = "BachGesellschaftAusgabe 1890"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Greg Louis"
     maintainerEmail = "greg.at.bgl.discardthispart.nu"
  footer = "Mutopia-2008/12/10-1603"

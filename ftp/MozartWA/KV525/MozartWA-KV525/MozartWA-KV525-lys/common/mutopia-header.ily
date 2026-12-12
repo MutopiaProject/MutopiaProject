@@ -13,7 +13,7 @@
 
   maintainer = "Mike Blackstock"
   maintainerEmail = "mike (at) omet (dot) ca"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
 
   mutopiatitle = "Eine Kleine Nachtmusik"
   mutopiaopus = "KV525"

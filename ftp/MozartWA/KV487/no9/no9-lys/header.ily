@@ -11,7 +11,7 @@
     mutopiainstrument = "Horn Duet"
     source = "See the collection's information page"
     style = "Classical"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Han-Wen Nienhuys"
     maintainerEmail = "hanwen@xs4all.nl"
 

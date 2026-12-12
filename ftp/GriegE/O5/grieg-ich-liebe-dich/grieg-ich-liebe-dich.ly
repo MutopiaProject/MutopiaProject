@@ -12,7 +12,7 @@
 	title = "Ich Liebe Dich"
 	composer = "Edvard Grieg (1843–1907)"
 	opus = "Op. 5, No. 3"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	poet = "Hans Christian Andersen (1805–1875)"
 
 	%mutopia-specific headers:

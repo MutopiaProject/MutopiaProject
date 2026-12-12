@@ -12,7 +12,7 @@
   mutopiainstrument = "Harpsichord, Piano"
   source = "Bach-Gesellschaft"
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Jesse Mehrbach"
   maintainerEmail = "jam@uchicago.edu"
 

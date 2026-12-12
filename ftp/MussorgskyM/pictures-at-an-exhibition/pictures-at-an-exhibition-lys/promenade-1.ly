@@ -10,7 +10,7 @@
   date = "1873"
   source = "Pavel Lamm"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "stelios"
 
  footer = "Mutopia-2016/12/31-475"

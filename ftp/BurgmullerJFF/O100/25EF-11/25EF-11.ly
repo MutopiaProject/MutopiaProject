@@ -8,7 +8,7 @@
   piece             = "25 Etudes faciles"
   opus              = "Opus 100."
   meter             = "Allegretto"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "La Bergeronnette"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"

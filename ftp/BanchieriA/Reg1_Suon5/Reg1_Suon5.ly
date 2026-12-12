@@ -11,7 +11,7 @@
 	date = "1605"
 	source = "Ricciardo Amadino, Venezia, 1605"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainerEmail = "orrigo.gp@rosenet.it"
 	lastupdated = "2015-08-30"
 

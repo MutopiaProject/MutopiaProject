@@ -8,7 +8,7 @@
   piece = "Allegro con gusto"
 
   date = "1798"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   source = "Sieber, 1798"
 
   mutopiatitle = "Oboe Sonata No. 5 in D minor"

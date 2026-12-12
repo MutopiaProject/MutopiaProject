@@ -12,7 +12,7 @@ mutopiainstrument = "Harpsichord, Piano"
 mutopiaopus = "BWV 870"
 style = "Baroque"
 source = "Unknown"
-license = "CC-PDDC"
+license = "CC0-1.0"
 maintainer = "Jarle Fagerheim"
 maintainerEmail = "jarle_fagerheim@yahoo.co.uk"
 

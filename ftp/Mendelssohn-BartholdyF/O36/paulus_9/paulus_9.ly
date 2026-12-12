@@ -5,7 +5,7 @@
   title=	"Dir, Herr, dir will ich mich ergeben"
   subtitle="\\textit{Paulus}, Oratorio Nr. 9: (Recitativ und) Choral"
   composer="Felix Mendelssohn-Bartholdy (1809-1847)"
-  license="CC-PDDC"
+  license="CC0-1.0"
   source = "Kalmus Edition K06298"
   style = "Romantique" % Early Romantic
   maintainer = "Kris Van Bruwaene"

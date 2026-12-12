@@ -22,7 +22,7 @@
 	date = "19th century"
 	source = "The University Society, 1904"
 	style = "Romantic"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Daniel Johnson"
 	maintainerEmail = "il.basso.buffo at gmail dot com"
 	lastupdated = "2006-12-08"

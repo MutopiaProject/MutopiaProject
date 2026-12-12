@@ -9,7 +9,7 @@
    mutopiainstrument = "Ensemble: Oboe, Clarinet, Bassoon"
    source = "Boosey & Hawkes"
    style = "Classical"
-   license = "CC-PDDC"
+   license = "CC0-1.0"
    maintainer = "Vit Reichel"
    maintainerEmail = "vit.reichel@volny.cz"
    maintainerWeb = "http://www.volny.cz/respiro"

@@ -40,7 +40,7 @@
  date = "1820"
  source = "Handschrift von Franz Schubert"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Ph. Raynaud"
  moreInfo = "A source is freely available at http://www.schubert-online.at/"
  footer = "Mutopia-2007/12/29-1135"

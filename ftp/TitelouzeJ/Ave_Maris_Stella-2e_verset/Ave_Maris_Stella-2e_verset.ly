@@ -13,7 +13,7 @@
     mutopiainstrument = "Organ"
     composer = "Jean Titelouze (1563-1633)"
     mutopiacomposer = "TitelouzeJ"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     source = "Archives des Maîtres de l'Orgue, vol. 1 - A. Durand et fils - 1897 - Alexandre Guilmant"
     opus = ""
     enteredby = "Gérard Gréco"

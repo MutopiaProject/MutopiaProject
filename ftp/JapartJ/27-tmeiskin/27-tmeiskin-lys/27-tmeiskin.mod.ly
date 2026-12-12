@@ -16,7 +16,7 @@
  mutopiainstrument = "Recorder"
  source = "Facsimile of Odhecaton Canti A, 3rd edition"
  style = "Renaissance"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Allen Garvin"
  maintainerEmail = "allen.garvin@dal.tribalddb.com"
  maintainerWeb = "http://agarvin.nitfol.com/music"

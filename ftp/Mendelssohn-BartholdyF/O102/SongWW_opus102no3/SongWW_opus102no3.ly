@@ -10,7 +10,7 @@
   date = "1845"
   source = "Breitkopf & Härtel, Leipzig"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2005-08-14"
   version = "2.6.0"

@@ -23,7 +23,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "CC-PDDC"
+ license = "CC0-1.0"
 
  mutopiacomposer = "BeethovenLv"
  mutopiatitle = "Sonata No. 14 “Moonlight” (1st Movement: Adagio sostenuto)"

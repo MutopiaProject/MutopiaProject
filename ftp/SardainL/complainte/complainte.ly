@@ -14,7 +14,7 @@
 	date = "1999"
 	source = "manuscript"
 	style = "Classical"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Ludovic Sardain"
 	maintainerEmail = "ludovicsardain@hotmail.com"
 	lastupdated = "2005-02-25"

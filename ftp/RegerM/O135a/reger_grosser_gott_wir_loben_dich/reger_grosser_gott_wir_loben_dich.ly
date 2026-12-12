@@ -5,7 +5,7 @@
     mutopiacomposer = "RegerM"
     mutopiainstrument = "Organ"
     mutopiastyle = "Romantic"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Dieter Leber"
     maintainerEmail = "dieter.leber@gmx.de"
     lastupdated = "2009-06-16"

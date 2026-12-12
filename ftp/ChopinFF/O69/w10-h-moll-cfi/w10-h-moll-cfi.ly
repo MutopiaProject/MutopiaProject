@@ -13,7 +13,7 @@
  date = "1829-1835"
  source = "Peters, Herrmann Scholtz, 1900a"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Roland Goretzki"
  maintainerEmail = "roland@roland-goretzki.de"
 

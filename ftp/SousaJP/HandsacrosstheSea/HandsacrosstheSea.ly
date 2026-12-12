@@ -11,7 +11,7 @@
  date = "1899/Mar"
  source = "The John Church Company"
  style = "Classical"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Benjamin Bloomfield"
  maintainerEmail = "bhb123@gmail.com"
  lastupdated = "2005-10-12"

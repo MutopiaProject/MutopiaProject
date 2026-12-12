@@ -4,7 +4,7 @@
 	enteredby = 	"Allen Garvin"
 	maintainer = 	"Allen Garvin"
 	maintainerEmail = 	"AGarvin (at) tribalddb.com"
-	license = 	"CC-PDDC"
+	license = 	"CC0-1.0"
 	filename = 	"bach-english-suite-1-bourree-1.ly"
 	title = 	"English Suite I: Bourree I"
 	opus = 	"BWV 806"

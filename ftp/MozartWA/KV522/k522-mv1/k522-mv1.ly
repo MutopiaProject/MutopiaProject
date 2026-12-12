@@ -15,7 +15,7 @@
   date = "1787"
   source = "free-scores.com"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Martin Willett"
   maintainerEmail = "mwillett1@cox.net"
   maintainerWeb = "http://harvestsongmedia.com/"

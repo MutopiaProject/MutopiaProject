@@ -40,7 +40,7 @@
  date = "1815"
  source = "Erste Fassung: Handschrift von Franz Schubert; Zweite Fassung: Breitkopf & Härtel (IMSLP)"
  style = "Romantic"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Ph. Raynaud"
  moreInfo = "A source is freely available at http://www.schubert-online.at/ and http://imslp.org/wiki/Accueil"
  footer = "Mutopia-2007/10/13-1050"

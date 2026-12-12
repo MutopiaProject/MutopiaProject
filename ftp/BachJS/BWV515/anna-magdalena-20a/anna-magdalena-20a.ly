@@ -1,7 +1,7 @@
 \header {
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
-  license = 	"CC-PDDC"
+  license = 	"CC0-1.0"
   filename = 	"anna-magdalena-20a.ly"
   title = 	"Aria"
   opus = 	"BWV 515"

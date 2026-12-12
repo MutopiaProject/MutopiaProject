@@ -11,7 +11,7 @@
 	mutopiainstrument = "Piano"
 	source = "Calcografía de B. ESLAVA, c. 1870"
 	style = "Romantic"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Alberto Corella"
 	maintainerEmail = "ppiano@telefonica.net"
  footer = "Mutopia-2007/05/01-972"

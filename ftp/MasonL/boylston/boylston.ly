@@ -4,7 +4,7 @@
 	mutopiatitle = "Boylston (hymntune)"
 	mutopiacomposer = "MasonL"
 	mutopiainstrument = "Voice (SATB)"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	date = "1832"
 	maintainer = "Steve Dunlop"
 	maintainerWeb = "http://www.nerstrand.net"

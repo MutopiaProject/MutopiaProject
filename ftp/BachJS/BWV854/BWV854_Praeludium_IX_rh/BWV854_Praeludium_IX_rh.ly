@@ -11,7 +11,7 @@
   mutopiainstrument = "Piano"
   date = "around 1722"
   source = "Breitkopf & Hartel, 1866"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainerEmail = "bilbo(one)(two)(nine) @ googlemail.com"
   style = "Baroque"
   mutopiainstrument = "Piano, Harpsichord"

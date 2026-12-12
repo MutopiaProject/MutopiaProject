@@ -2,7 +2,7 @@
   mutopiacomposer = "TallisT"
   mutopiainstrument = "Voice (SATB)"
   style = "Renaissance"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "David Wake"
   source = "Cantiones quae ab argumento sacra vocantur, 1575"
   title = "O nata lux de lumine"

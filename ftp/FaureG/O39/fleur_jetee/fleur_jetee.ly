@@ -14,7 +14,7 @@
 	date="1884"
 	source="J. Hamelle, 1885 (IMSLP)"
 	style="Romantic"
-	license="CC-PDDC"
+	license="CC0-1.0"
 	maintainer="Calixte Faure"
 	maintainerEmail="calixte.faure (at) gmail.com"
 

@@ -18,7 +18,7 @@
     composer =	"François-Joseph GOSSEC "
     source = "Sieber - Paris (XVIIIth century)"
     style = "classical"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "M. Leménager"
     instrument =	"Basse"
 }

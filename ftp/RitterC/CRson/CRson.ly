@@ -9,7 +9,7 @@
   title = "Sonatina d moll"
   source = "Breitkopf"
   composer = "Christian Ritter (1645?-1725?)"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   mutopiatitle = "Sonatina d moll"
   mutopiacomposer = "RitterC"
   mutopiainstrument = "Organ"

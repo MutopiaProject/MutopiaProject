@@ -6,7 +6,7 @@
     piece = "" 
     instrument = ""
     composer = "Druidic (Celtic?) Traditional"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     source = "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/holly_and_the_ivy.htm"
     opus = ""
     lastupdated = "2005-12-12"

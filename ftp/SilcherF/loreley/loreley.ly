@@ -18,7 +18,7 @@
   opus = "circ. 1837"
   source = ""
   style = "Song"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "H. Heine"
   mutopiadate = "c. 1837"

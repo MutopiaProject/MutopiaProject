@@ -16,7 +16,7 @@
   date = "18th C."
 
   style = "Baroque"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Davide Castellone"
   mantainerweb = "www.liceonovello.it/Members/kastel"
   maintainerEmail = "davide.castellone@gmail.com"

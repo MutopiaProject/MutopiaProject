@@ -6,7 +6,7 @@
     %http://icking-music-archive.org/ByComposer/Speer.php
     source = "http://icking-music-archive.org/scores/speer/son_a/01_A_Speer_Partitur_B.pdf"
     style = "Baroque"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "U. Weigelt"
     moreInfo = "edited by U. Weigelt"
     title = "Sonata in a for 2 cornets and 3 sackbuts and basso continuo"

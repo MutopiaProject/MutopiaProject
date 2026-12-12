@@ -9,7 +9,7 @@
          mutopiacomposer = "BreyC"
          mutopiainstrument = "Cello"
          style = "Classical"
-         license = "CC-PDDC"
+         license = "CC0-1.0"
          source = "Unknown"
 
          maintainer = "Carter Brey"

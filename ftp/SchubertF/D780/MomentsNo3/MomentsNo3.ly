@@ -16,7 +16,7 @@
   maintainer = "Claude Chaudron"
   maintainerEmail = "claude.chaudron@yahoo.fr"
   lastupdated = "2007-08-01"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   
   % Mutopia Project header
   mutopiatitle = "Moments Musicaux No. 3 in F Minor"

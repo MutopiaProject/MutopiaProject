@@ -1,7 +1,7 @@
 \header {
   enteredby = 	"Allen Garvin"
   maintainer = 	"Allen Garvin"
-  license = 	"CC-PDDC"
+  license = 	"CC0-1.0"
   filename = 	"anna-magdalena-04.ly"
   title = 	"Menuet in G"
   subtitle = 	"BWV Anh. 114"

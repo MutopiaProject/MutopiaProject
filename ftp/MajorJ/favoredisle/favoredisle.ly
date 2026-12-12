@@ -10,7 +10,7 @@
  date = "<1860"
  source = "Original Sheet Music"
  style = "Song"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Martin Usher"
  maintainerEmail = "martinusher@earthlink.net"
  lastupdated = "2006-02-06"

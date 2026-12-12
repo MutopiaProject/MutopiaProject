@@ -12,7 +12,7 @@
 	date = "18th Century"
 	source = "Editio Supraphon Praha"
 	style = "Classical"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 
 	filename = "Benda_SonateG3.ly"
 	enteredby =  "Rune Zedeler"

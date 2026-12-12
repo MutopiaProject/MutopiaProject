@@ -12,7 +12,7 @@ mutopiaopus = "Op. 6, No. 8"
 mutopiainstrument = "String Quartet: Violins, Viola, 'Cello"
 source = "arranged for string quartet from miniature score (Eulenburg, 1926)"
 style = "Baroque"
-license = "CC-PDDC"
+license = "CC0-1.0"
 maintainer = "Ian Bailey-Mortimer"
 maintainerEmail = "mortian@softhome.net"
 

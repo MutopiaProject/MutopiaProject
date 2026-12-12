@@ -22,7 +22,7 @@
   date = "1806"
   source = "Breitkopf and Hartel (1862-1865)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2007-08-10"
   version = "2.10.3"

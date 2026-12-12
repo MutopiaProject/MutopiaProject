@@ -13,7 +13,7 @@
 	date = "1833-1834" % date found on wikipedia at http://en.wikipedia.org/wiki/Songs_without_Words
 	source = "Breitkopf & Härtel, 1874-1877"
 	style = "Romantic"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Ryan Prince"
 	maintainerEmail = "rprincerp@gmail.com"
 	moreInfo = "This file was created from a public domain scan of the work. The source is located in the Petrucci Music Library, http://imslp.org/."

@@ -6,7 +6,7 @@
   date = "1827"
   source = "http://ingeb.org/"
   style = "Romantic"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "krvbr@yahoo.co.uk"
   title="Anke van Tharaw"

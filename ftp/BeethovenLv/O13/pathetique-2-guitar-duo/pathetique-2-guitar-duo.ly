@@ -21,7 +21,7 @@
  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
  maintainer = "Jeffrey Olson"
  maintainerEmail = "gmail's jjocanoe"
- license = "CC-PDDC"
+ license = "CC0-1.0"
 
  mutopiacomposer = "BeethovenLv"
  mutopiaopus = "Op. 13"

@@ -15,7 +15,7 @@
   date = "1908"
   source = "John Church, 1908"
   style = "March"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Garrett Fitzgerald"
   maintainerEmail = "gfitzger@nyx.net"
   maintainerWeb = "http://blog.donnael.com/"

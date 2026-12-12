@@ -13,7 +13,7 @@
     style = "Baroque"
     composer = "Jean Titelouze (1563-1633)"
     mutopiacomposer = "TitelouzeJ"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     source = "Edition Schott 1869 - Alexandre Guilmant"
     opus = ""
     enteredby = "G. Gréco"

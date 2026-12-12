@@ -4,7 +4,7 @@
 \header {
   title             = "Siciliano"
   composer          = "August Eberhardt Müller (1767-1817)"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Siciliano"
   mutopiacomposer   = "MuellerAE"
   mutopiainstrument = "Piano"

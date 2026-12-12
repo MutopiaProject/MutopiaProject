@@ -3,7 +3,7 @@
 \header {
     title = "Sonata 24"
     composer = "Johannes Pezelius"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     mutopiacomposer = "PezeliusJ"
     mutopiainstrument = "Brass Ensemble"
     source = "Frommann, Leipzig 1670"

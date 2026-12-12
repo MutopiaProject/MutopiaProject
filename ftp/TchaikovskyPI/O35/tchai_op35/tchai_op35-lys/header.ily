@@ -11,7 +11,7 @@
 	date = "1878"
 	source = "Eulenburg, 1920"
 	style = "Romantic"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Will Oram"
 	maintainerEmail = "spamguy@foxchange.com"
 

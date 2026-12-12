@@ -10,7 +10,7 @@
   date = "1809"
   source = "Breitkopf & Hartel (1862-1865)"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   lastupdated = "2007-04-09"
   version = "2.10.3"

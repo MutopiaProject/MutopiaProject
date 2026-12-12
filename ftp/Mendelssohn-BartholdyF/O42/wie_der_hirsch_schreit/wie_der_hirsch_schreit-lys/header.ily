@@ -5,7 +5,7 @@
 	subtitle = "Wie der Hirsch schreit"
 	composer = "Felix Mendelssohn-Bartholdy"
 	opus = "Op. 42."
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	source = "Leipzig: Breitkopf & Härtel, 1874-1877. Plate M.B. 89. (IMSLP #51802)"
 	maintainer = "Felix Janda"
 	maintainerEmail = "felix.janda (at) posteo.de"

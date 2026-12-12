@@ -31,7 +31,7 @@ barre =
   title = "Sicilienne (Op 78)"
   composer = "Gabriel Fauré"
   piece = \markup { \circle 6 = D } % drop D tuning
-  license  = "CC-PDDC"
+  license  = "CC0-1.0"
   mutopiatitle = "Sicilienne"
   mutopiacomposer = "FaureG"
   mutopiaopus = "O 78"

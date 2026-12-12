@@ -11,7 +11,7 @@
  date = "1893"
  source = "English County Songs"
  style = "Folk"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Nigel Holmes"
  maintainerEmail = "nigel.holmes@thesaurus.badw.de"
  lastupdated = "2006-12-17"

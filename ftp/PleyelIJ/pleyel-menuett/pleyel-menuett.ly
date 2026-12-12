@@ -5,7 +5,7 @@
   title             = "Menuett"
   composer          = "Ignaz Joseph Pleyel (1757-1831)"
   meter             = "Moderato."
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Rondo"
   mutopiacomposer   = "PleyelIJ"
   mutopiainstrument = "Piano"

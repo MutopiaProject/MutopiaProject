@@ -7,7 +7,7 @@
   composer          = "Frederik Kuhlau (1786-1832)"
   opus              = "Op.20 no.1-2"
   meter             = "Andante"
-  license           = "CC-PDDC"
+  license           = "CC0-1.0"
   mutopiatitle      = "Sonatine I - Andante"
   mutopiacomposer   = "KuhlauF"
   mutopiainstrument = "Piano"

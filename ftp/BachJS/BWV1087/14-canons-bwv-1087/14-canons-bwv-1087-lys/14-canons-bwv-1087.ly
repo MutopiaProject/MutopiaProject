@@ -47,7 +47,7 @@
         mutopiainstrument = "Violin, Viola, Cello"
         style = "Baroque"
         source = "Photocopy of Autograph"
-        license = "CC-PDDC"
+        license = "CC0-1.0"
         maintainer = "Moulun Stéphane"
         maintainerEmail = ""
 	
@@ -239,7 +239,7 @@
         mutopiainstrument = "Violin, Viola, Cello"
         style = "Baroque"
         source = "Photocopy of Autograph"
-        license = "CC-PDDC"
+        license = "CC0-1.0"
         maintainer = "Moulun Stéphane"
         maintainerEmail = ""
 	

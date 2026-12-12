@@ -16,7 +16,7 @@
     date = "19th C."
     source = "Not known"
     style = "Classical"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     maintainer = "Jeff Covey"
     maintainerEmail = "jeff.covey@pobox.com"
     maintainerWeb = "http://pobox.com/~jeff.covey/"

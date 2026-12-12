@@ -6,7 +6,7 @@
 	title = "Crucifixus a 10 voce"
 	composer = "Antonio Lotti (1667 - 1740)"
 	style = "Baroque"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	source = "Schlesinger, n.d. (ca. 1852). Plate S.3943 (IMSLP #115498)"
 	maintainer = "Felix Janda"
 	maintainerEmail = "felix.janda (at) posteo.de"

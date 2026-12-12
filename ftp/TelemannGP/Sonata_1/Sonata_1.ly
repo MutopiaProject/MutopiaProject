@@ -13,7 +13,7 @@
  date = "1730s"
  source = "Nouvelle Édition gravée par Joseph-Louis Renou. À Paris"
  style = "Baroque"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Laurent Claessens"
  maintainerEmail = "moky.math@gmail.com"
  maintainerWeb = "http://student.ulb.ac.be/~lclaesse/"

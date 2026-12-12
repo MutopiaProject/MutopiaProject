@@ -5,7 +5,7 @@
 \header{
     title = \markup {\center-align { \small "Petit livre d'orgue" \medium "O Mensch, bewein dein' Sünde gross" \small\medium "O mortel ! pleure sur tes péchés sans nombre"} }
     composer = "Jean-Sebastien Bach (1685-1750)"
-    license = "CC-PDDC"
+    license = "CC0-1.0"
     source = "University of Rochester - Fauré 1917"
     opus = "BWV 622"
     lastupdated = "2007-07-01"

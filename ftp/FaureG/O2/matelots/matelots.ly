@@ -16,7 +16,7 @@
 	date = "ca. 1870"
 	source = "Hamelle, 1879"
 	style = "Romantic"
-	license = "CC-PDDC"
+	license = "CC0-1.0"
 	maintainer = "Ludovic Sardain"
 	maintainerEmail = "ludovicsardain@hotmail.com"
 	lastupdated = "2006-01-03"

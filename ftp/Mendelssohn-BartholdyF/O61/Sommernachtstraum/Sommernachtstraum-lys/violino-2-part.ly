@@ -1,7 +1,7 @@
 \header{
 filename =	"violino-2-part.ly"
 enteredby =	"Felix Braun"
-license =	"CC-PDDC"
+license =	"CC0-1.0"
 }
 
 \version "2.16.0"

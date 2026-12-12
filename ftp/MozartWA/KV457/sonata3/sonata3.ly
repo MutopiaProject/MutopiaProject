@@ -13,7 +13,7 @@
  mutopiainstrument = "Piano"
  source = "Schirmer, 1918, and Breitkopf & Härtel, 1878"
  style = "Classical"
- license = "CC-PDDC"
+ license = "CC0-1.0"
  maintainer = "Will Oram"
  maintainerEmail = "spamguy@foxchange.com"
  maintainerWeb = "http://www.foxchange.com/~spamguy/"

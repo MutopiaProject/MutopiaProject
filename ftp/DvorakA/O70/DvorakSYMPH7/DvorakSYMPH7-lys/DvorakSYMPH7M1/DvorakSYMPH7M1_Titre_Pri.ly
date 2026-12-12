@@ -38,7 +38,7 @@
   date = "1885"
   source = "O. Šourek, Plate H 1535"
   style = "Classical"
-  license = "CC-PDDC"
+  license = "CC0-1.0"
   maintainer = "J.F. Lucarelli"
   maintainerEmail = "j-f.lucarelli@espace-midi.com"
   maintainerWeb = "http://www.espace-midi.com"
