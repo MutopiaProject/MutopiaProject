@@ -1,0 +1,11 @@
+root = true
+
+# Files of the tooling and the Markdown documentation, as the formatter
+# writes them.  The music keeps the whitespace and line endings it was
+# committed with, so that a correction to one bar does not rewrite the rest
+# of the file.
+[{*.md,*.nix,*.toml,*.yml,flake.lock}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true

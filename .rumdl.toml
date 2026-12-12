@@ -1,0 +1,7 @@
+[global]
+disable = ["MD064"] # Until https://github.com/rvben/rumdl/pull/1041
+line-length = 80
+
+[MD013]
+reflow = true
+reflow-sentence-double-space = true

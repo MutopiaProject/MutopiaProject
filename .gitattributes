@@ -1,0 +1,8 @@
+# Files of the tooling and the Markdown documentation keep LF line endings
+# in every checkout, as the formatter writes them.  The music keeps the line
+# endings it was committed with, since hundreds of its files use CRLF.
+*.md text eol=lf
+*.nix text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+flake.lock text eol=lf
