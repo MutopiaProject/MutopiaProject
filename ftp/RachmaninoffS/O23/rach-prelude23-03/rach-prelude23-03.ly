@@ -34,7 +34,7 @@
 
 %% BEWARE! Possible to be rendered with 2.18.x, but for unknown reason
 %% some notes in bar 7 left hand are misaligned.
-\version "2.19.10"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -81,7 +81,7 @@
   mutopiainstrument = "Piano"
 
  footer = "Mutopia-2014/08/15-1990"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+ copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
  tagline = ##f
 }
 
@@ -94,7 +94,7 @@
        (set! tied? #t)))
 
 #(define (add-articulation articulation m)
-   (let ((ar (make-music 'ArticulationEvent 'articulation-type articulation)))
+   (let ((ar (make-music 'ArticulationEvent 'articulation-type (string->symbol articulation))))
      (for-some-music
       (lambda (evt)
         (let ((name    (ly:music-property evt 'name))
@@ -121,7 +121,7 @@
       m)))
 
 addArticulation =
-#(define-music-function (parser location articulation mus)
+#(define-music-function (articulation mus)
    (string? ly:music?)
    "Add same articulation to all notes except rests, grace and tied notes"
    (set! tied? #f)
@@ -140,7 +140,7 @@ restoreStemLength = { \revert Stem.length-fraction }
 % staves to be compacted. And padding is too small, so it can stick
 % very close to slurs. Some may confuse with ledger line as well.
 tenutoAlt =
-#(let ((m (make-articulation "tenuto")))
+#(let ((m (make-articulation 'tenuto)))
    (ly:music-set-property! m 'tweaks
      (acons 'avoid-slur 'outside
        (acons 'slur-padding 0.4
@@ -491,14 +491,14 @@ RH = \relative c' {
 
   \barNumberCheck 67
   \temporary \override Beam.breakable = ##t
-  \set Timing.baseMoment = #(ly:make-moment 1 8)
-  \set Timing.beatStructure = #'(1 2 2 1)
+  \set Timing.beatBase = #1/8
+  \set Timing.beatStructure = 1,2,2,1
   \set Timing.beamExceptions = #'()
   \omitDyn <f,=' a d>8\p
   \transpose c c' \keepWithTag #'first \RHpatternC r8 |
   r8 \keepWithTag #'second \RHpatternC
-  \unset Timing.baseMoment
-  \unset Timing.beatStructure
+  \set Timing.beatBase = #1/4
+  \set Timing.beatStructure = 1,1,1
   \unset Timing.beamExceptions
 
   \barNumberCheck 70
@@ -862,8 +862,8 @@ LH = \relative c {
       \temporary \override Score.RehearsalMark.break-visibility = #begin-of-line-visible
       % FIXME probably end of bar immediately following treble clef change
       % should contain an unconditional small bass clef?
-      \mark \markup{\musicglyph #"clefs.F"} d2.~ |
-      \mark \markup{\musicglyph #"clefs.F"} d2 r4 |
+      \mark \markup{\musicglyph "clefs.F"} d2.~ |
+      \mark \markup{\musicglyph "clefs.F"} d2 r4 |
       \unset squashedPosition
       \revert Score.RehearsalMark.font-size
       \revert Score.RehearsalMark.direction
@@ -919,15 +919,15 @@ LH = \relative c {
     \\
     \relative c {
       \temporary \override Beam.breakable = ##t
-      \set Timing.baseMoment = #(ly:make-moment 1 8)
-      \set Timing.beatStructure = #'(1 2 2 1)
+      \set Timing.beatBase = #1/8
+      \set Timing.beatStructure = 1,2,2,1
       \set Timing.beamExceptions = #'()
       \omitDyn <d a'>8\p
       \clef treble \transpose c c' \LHpatternC s8 |
       r8 \LHpatternC
       \revert Beam.breakable
-      \unset Timing.baseMoment
-      \unset Timing.beatStructure
+      \set Timing.beatBase = #1/4
+      \set Timing.beatStructure = 1,1,1
       \unset Timing.beamExceptions
     }
   >>

@@ -10,7 +10,7 @@ s4
 s2.
 s1*15 
 \bar "||"
-\tag #'(up partUp partBoth) \segnoUpEndMark
+\tag #'up \tag #'partUp \tag #'partBoth \segnoUpEndMark
 s2
 \bar ""
-\tag #'(down partDown partBoth) \dalSegnoMark
+\tag #'down \tag #'partDown \tag #'partBoth \dalSegnoMark

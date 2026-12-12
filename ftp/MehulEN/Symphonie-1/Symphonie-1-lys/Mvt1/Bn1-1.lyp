@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Basson1 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Basson1 - 1er mvt
  
 \relative c{
 \clef bass
@@ -83,9 +83,9 @@ R1 * 3
 %
 %
 r2 r8 bes,-. c-. d-.
-ees-| f-| g-| r r2
+ees-! f-! g-! r r2
 r2 r8 bes,-. c-. d-.
-ees-| f-| g-| r r2
+ees-! f-! g-! r r2
 R1 * 4
 %
 %

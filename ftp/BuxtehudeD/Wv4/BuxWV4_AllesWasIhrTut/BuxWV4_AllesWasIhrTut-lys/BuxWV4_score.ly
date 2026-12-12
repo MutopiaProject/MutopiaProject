@@ -1,4 +1,4 @@
-\version "2.13.3"
+\version "2.26.0"
 mystaffsize = #14.5
 %default settings page,font,layout
 \include "style.ily"
@@ -23,7 +23,7 @@ mystaffsize = #14.5
 	maintainerEmail = "martin.straeten@gmx.de"
 
  footer = "Mutopia-2009/10/14-1713"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+ tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 %options
@@ -33,28 +33,27 @@ mystaffsize = #14.5
 %additional paper settings
 \paper{	
 %	annotate-spacing =##t
-	between-system-padding = #10
+	obsolete-between-system-padding = #10  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
 	ragged-last-bottom = ##t
 }
 %addition Layout Params
 \layout{
 	\context { \Score
-	\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
-%	\override VerticalAlignment #'max-stretch = #100000
-	\override SeparationItem #'padding = #0.5
+%	\override VerticalAlignment.max-stretch = #100000
+	\override SeparationItem.padding = #0.5
 	}
 	\context { \Staff
-%	\override VerticalAxisGroup #'minimum-Y-extent = #'(-3.5 . 3.5)
+%	\override VerticalAxisGroup.minimum-Y-extent = #'(-3.5 . 3.5)
 	}
 	\context { \Lyrics
-	\override VerticalAxisGroup #'Y-extent = #'(0 . 0)
-	\override VerticalAxisGroup #'minimum-Y-extent = ##f
+	\override VerticalAxisGroup.Y-extent = #'(0 . 0)
+	\override VerticalAxisGroup.minimum-Y-extent = ##f
 	}
 	\context { \FiguredBass
 	}
 	\context { \ChoirStaff
-	\override VerticalAxisGroup #'Y-extent = #'(0 . 0)
-	\override VerticalAxisGroup #'minimum-Y-extent = ##f
+	\override VerticalAxisGroup.Y-extent = #'(0 . 0)
+	\override VerticalAxisGroup.minimum-Y-extent = ##f
 	}
 }
 

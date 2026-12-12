@@ -27,22 +27,22 @@ r2  g'8.[ a'16  b'8] a' |
 R1 |
 r2 a'4. a'8 |
 %%25
-\override TupletNumber #'transparent = ##t
-\override TupletBracket #'bracket-visibility = ##f
-\times 2/3{ b'8[ a'  g']} \times 2/3{ g'8[ fis'  e']} e'8(  g'4) b'8 |
-\times 2/3{ a'8[ g' fis']} \times 2/3{ fis'8[ e' d']} d'8 fis'4 a'8 |
-\times 2/3{ g'8[ fis' e']} \times 2/3{ e'8[ fis' g']} \times 2/3{ fis'8[ e' d']} \times 2/3{ d'8[ e' fis']} |
+\override TupletNumber.transparent = ##t
+\override TupletBracket.bracket-visibility = ##f
+\tuplet 3/2{ b'8[ a'  g']} \tuplet 3/2{ g'8[ fis'  e']} e'8(  g'4) b'8 |
+\tuplet 3/2{ a'8[ g' fis']} \tuplet 3/2{ fis'8[ e' d']} d'8 fis'4 a'8 |
+\tuplet 3/2{ g'8[ fis' e']} \tuplet 3/2{ e'8[ fis' g']} \tuplet 3/2{ fis'8[ e' d']} \tuplet 3/2{ d'8[ e' fis']} |
 fis'4  e' a'4. b'8 |
  a'8.[ d''16 cis''8. d''16] a'2 |
 %%30
 r8 r16  b'[ a'8. -\trill b'16] fis'2 |
 r8  g'[ g'8. -\trill fis'32 g'] a'4 r |
-r8  b'[ b'8. -\trill a'32 b'] \times 2/3 { cis''8[ b' a']}  d''8 g' |
+r8  b'[ b'8. -\trill a'32 b'] \tuplet 3/2 { cis''8[ b' a']}  d''8 g' |
 fis'4(  e'8.) d'16 d'4. e'8 |
  fis'[ g' a'  fis'] d'2 -\trill |
 %%35
 r r4 d''8. c''16 |
-\times 2/3 { b'8[ a' g']}  a'8. b'16 fis'4(  e'8.) d'16 |
+\tuplet 3/2 { b'8[ a' g']}  a'8. b'16 fis'4(  e'8.) d'16 |
 d'2 r |
 R1 |
 R |

@@ -25,5 +25,10 @@
   }
   \layout { indent = \largeindent
             #(define tweak-key (*current-piece*))  }
-  \midi {\tempo 4 = 120}
+  
+  \midi {
+    \tempo 4 = 120
+    }
+
+
 }

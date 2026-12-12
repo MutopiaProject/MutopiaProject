@@ -1,6 +1,6 @@
 \cesareRecit { c''8 a' a' g'16 a' |
 f'8 f' } 
-\once \override TextScript #'padding = #2
+\once \override TextScript.padding = #2
 \sestoRecitMarkup \markup { 
   \null \translate #(cons -2 0)
   \column { \characteri Sesto 

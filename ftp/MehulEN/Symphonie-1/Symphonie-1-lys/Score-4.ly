@@ -1,4 +1,4 @@
-﻿\version "2.12.1"				%%% Méhul - Symphonie 1 - mvt 4
+﻿\version "2.26.0"				%%% Méhul - Symphonie 1 - mvt 4
 \include "Fonctions.lyp"                     
 \include "Global.lyp"   
                   
@@ -8,18 +8,18 @@
 		#(define page-breaking ly:minimal-breaking)
     top-margin = 5\mm
     bottom-margin = 5\mm
-    before-title-space = 5\mm
+    obsolete-before-title-space = 5\mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
     head-separation = 5\mm
 	oddFooterMarkup = \markup {
 			\column {
 			\fill-line {
 				%% Copyright header field only on first page.
-			%%  \on-the-fly #first-page \fromproperty #'header:copyright
+			%%  \if \on-first-page \fromproperty #'header:copyright
 			\fromproperty #'header:copyright
 			}
 			\fill-line {
 			%% Tagline header field only on last page.
-			\on-the-fly #last-page \fromproperty #'header:tagline
+			\if \on-last-page \fromproperty #'header:tagline
 			}
 		}
 	}
@@ -38,8 +38,8 @@
 	tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
 			\box \center-align {\column {\center-align {
 				\small \line {
-					"Typeset using GNU-Lilypond " \with-url #"http://www.LilyPond.org" \hspace #-1.0 
-					#(ly:export (string-append "version " (lilypond-version))) \hspace #-1 . }
+					"Typeset using GNU-Lilypond " \with-url "http://www.LilyPond.org" \hspace #-1.0 
+					$(string-append "version " (lilypond-version)) \hspace #-1 . }
 				\small \line {
 					"Sheet music from http://www.MutopiaProject.org - Free to download, distribute, modify and perform."}
 				\teeny \line { 
@@ -51,45 +51,44 @@
 
 \score {
   \new StaffGroup <<
-		\override Score.BarNumber #'padding = #2 
-		\override Score.BarNumber #'font-size = #2 
+		\override Score.BarNumber.padding = #2 
+		\override Score.BarNumber.font-size = #2 
 		\reperes											%% voir Foncions.lyp
 		\set Score.soloText = #"I."
 		\set Score.soloIIText = #"II."
-		\override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
    
       \new Staff {
          \set Staff.instrumentName = "Flûte I-II"
          \set Staff.shortInstrumentName = "Fl"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt4/Fl1-4.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt4/Fl2-4.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Hautbois I-II"
          \set Staff.shortInstrumentName = "Hb"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt4/Hb1-4.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt4/Hb2-4.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Clarinette Ut I-II"} 
          \set Staff.shortInstrumentName = "Cl"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt4/Cl1-4.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt4/Cl2-4.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Basson I-II"
          \set Staff.shortInstrumentName = "Bn"
-         \partcombine 
+         \partCombine 
             \relative c {\keepWithTag #'score \include "Mvt4/Bn1-4.lyp"}
             \relative c {\keepWithTag #'score \include "Mvt4/Bn2-4.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Cor Sol I-II"}
          \set Staff.shortInstrumentName = "C."
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt4/C1-4.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt4/C2-4.lyp"}
       }
@@ -133,8 +132,8 @@
       }
    >>
 \layout { 
-				\context { \RemoveEmptyStaffContext }
-				\context { \RemoveEmptyRhythmicStaffContext }
+				\context { \Staff \RemoveEmptyStaves }
+				\context { \RhythmicStaff \RemoveEmptyStaves }
 }  %% layout
 }  %% score
 }  %% book

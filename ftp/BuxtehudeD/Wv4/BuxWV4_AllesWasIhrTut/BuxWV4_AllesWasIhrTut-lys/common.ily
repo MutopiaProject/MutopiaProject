@@ -26,50 +26,50 @@
 )
 % ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 markUpBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markDownBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markUpEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markDownEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
-tempoIndication = #(define-music-function (parser location text) (string?)
+tempoIndication = #(define-music-function (text) (string?)
 #{
   \tempo \markup { \italic $text }
 #})
 
 custosNote = 
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
   (make-music 'SequentialMusic
    'elements (list #{ 
-              \once \override Voice.NoteHead #'stencil = #ly:text-interface::print
-              \once \override Voice.NoteHead #'text =
+              \once \override Voice.NoteHead.stencil = #ly:text-interface::print
+              \once \override Voice.NoteHead.text =
               #(markup #:null #:raise 0.0 #:musicglyph "custodes.mensural.u0")
-              \once \override Voice.Stem #'stencil = ##f #}
+              \once \override Voice.Stem.stencil = ##f #}
               note)))
 
 incipitClefII =
-#(define-music-function (parser location a b c)  (string? string? string?)
+#(define-music-function (a b c)  (string? string? string?)
 #{
 	\set Staff.instrumentName = \markup{
 	\score{
@@ -91,7 +91,7 @@ incipitClefII =
 }
 #})
 addIncipitClef =
-#(define-music-function (parser location a b)  (string? string?)
+#(define-music-function (a b)  (string? string?)
 #{
 	\set Staff . instrumentName = \markup{
 		\score{

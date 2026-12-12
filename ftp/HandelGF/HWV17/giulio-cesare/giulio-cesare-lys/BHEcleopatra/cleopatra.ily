@@ -48,8 +48,8 @@ c''4 ees''8 aes''4. ~ |
 c''4. r4 d''8 |
  ees''[ c''] a'  f'[ c''] ees'' | % ->50
  ees''[ c''] d'' r4 f'8 |
- g'[ bes' ees''] ees''4.^| |
- a'8[ c'' f''] f''4.^| |
+ g'[ bes' ees''] ees''4.^! |
+ a'8[ c'' f''] f''4.^! |
  d''16.[ ees''32  f''8] ees''  ees''16.[ f''32  g''8] f'' |
 f''4. ~  f''8[  d''] bes' | % ->55
 g'4 g'8 ees''4 ees''8 |

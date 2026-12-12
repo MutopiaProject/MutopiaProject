@@ -16,7 +16,7 @@
 
   \header {
     scene = "SCENA III."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { \smallCaps Achilla con stuolo di Egizii }
       \line { che partano aurei bacili, e detti. } }
     breakbefore = #(break-before?)
@@ -29,5 +29,10 @@
       \remove "Time_signature_engraver" 
     }
   }
-  \midi {\tempo 4 = 120}
+  
+  \midi {
+    \tempo 4 = 120
+    }
+
+
 }

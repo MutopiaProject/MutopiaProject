@@ -19,9 +19,8 @@ global = \includeNotes #"global"
   \layout {
     \context {
       \Staff
-      \remove "Axis_group_engraver"
-      \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'() 
+      \RemoveEmptyStaves
+      \override Beam.auto-knee-gap = #'() 
     }
   }
 }

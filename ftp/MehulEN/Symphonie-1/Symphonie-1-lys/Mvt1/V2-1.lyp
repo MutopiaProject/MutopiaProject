@@ -1,4 +1,4 @@
-﻿\version "2.11.49"      %Méhul - Symphonie 1 solm %Violon2 - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Violon2 - 1er mvt
 
 \relative c''{
 \clef treble
@@ -19,7 +19,7 @@ d4 <fis a>8. <fis a>16 <fis a>4 <d a'>
 <g, g'>1 ~
 <g g'>4 r r c'8. c16
 c'4. bes8 a4. g8
-fis4 d,8-| ees-| d4 r
+fis4 d,8-! ees-! d4 r
 d'1
 g,2. a4
 bes g d <d a' fis'>
@@ -77,16 +77,16 @@ a( bes c f,)
 f r r2
 g( ges)
 f r
-r4 r8 a-| bes-| c-. d-. ees-.
+r4 r8 a-! bes-! c-. d-. ees-.
 f4( d8) r r2
-r r4 g,8-| b-|
-c-| ees-| g-| r r2
-r r4 c,8-| ees-|
-d-| f-| bes-| r r2
-r r8 a,-| bes-| c-|
-d-| ees-| f-| r r2
-r r8 a,-| bes-| c-|
-d-| ees-| f-| r r bes-| a-| g-|
+r r4 g,8-! b-!
+c-! ees-! g-! r r2
+r r4 c,8-! ees-!
+d-! f-! bes-! r r2
+r r8 a,-! bes-! c-!
+d-! ees-! f-! r r2
+r r8 a,-! bes-! c-!
+d-! ees-! f-! r r bes-! a-! g-!
 f-. ees-. d-. r r2
 r4 ees'4.-> d8-. c-. bes-.
 a-. g-. f r r2
@@ -102,9 +102,9 @@ ees f g b, c d ees c
 r4 r8 g-. bes-. g-. bes-. g-.
 a4 r r2
 r4 r8 g-. bes-. g-. bes-. g-.
-a4 r r r8 d,-|
-ees-| e-| f-| g-| a-| r r d,-|
-ees-| e-| f-| g-| a-| r r f'
+a4 r r r8 d,-!
+ees-! e-! f-! g-! a-! r r d,-!
+ees-! e-! f-! g-! a-! r r f'
 ees des c bes a r r f'
 ees des c bes a r r f'
 ees r r e(\p f) r r bes(
@@ -129,7 +129,7 @@ f4 <f a>8. <f a>16 <f a>4 <f c'>
 bes1 ~
 bes4 r r ees!8. ees16
 ees'4. des8 c4. bes8
-a!4 f,8-| ges-| f4 r
+a!4 f,8-! ges-! f4 r
 f'1
 bes,2. aes8 ges
 f2. f8 es
@@ -156,8 +156,8 @@ g2\ff \afterGrace c,(\trill {b32[ c)]}
 bes'1
 \mark #5 aes8 aes,16( g f8) c'16( bes aes4) r             %%% E     147
 r c2\sfz b8 c
-d2 r8 g-| f-| d-|
-b d16( c b8) b16( a g8) b-| c-| d-|
+d2 r8 g-! f-! d-!
+b d16( c b8) b16( a g8) b-! c-! d-!
 ees1 ~
 ees4 r r2
 a\ff \afterGrace d,(\trill {cis32[ d)]}
@@ -165,7 +165,7 @@ c'1
 bes8 bes,16( a g8) d'16( c bes4) r
 r d2\sfz cis8 d
 e2 r8 a-. g-. e-.
-cis e16( d cis8) cis16( b a8) cis-| d-| e-|       %%% SOURCE: cis e16( d cis8) cis16( bes  (b en V1)
+cis e16( d cis8) cis16( b a8) cis-! d-! e-!       %%% SOURCE: cis e16( d cis8) cis16( bes  (b en V1)
 d4 r8 d,32( e fis g) a2:8
 g4 r8 cis,32( d e fis) g2:8
 fis4 r8 d32( e fis g) a2:8
@@ -185,31 +185,31 @@ fis( g a d,)
 d r r2
 e( ees
 d) r
-r4 r8 fis-| g-| a-| b-| c-|
+r4 r8 fis-! g-! a-! b-! c-!
 d4( b8) r r2
-r r4 e,8-| gis-|
+r r4 e,8-! gis-!
 a c e r r2
 r r4 a,8 c
 b d g r r2
-r r8 fis,-| g-| a-|
-b-| c-| d-| r r2
-r r8 fis,-| g-| a-|
-b-| c-| d-| r r g-| fis-| e-|
-d-| c-| b-| r r2
-r4 c'4.-> b8-| a-| g-|
-fis-| e-| d r r2
+r r8 fis,-! g-! a-!
+b-! c-! d-! r r2
+r r8 fis,-! g-! a-!
+b-! c-! d-! r r g-! fis-! e-!
+d-! c-! b-! r r2
+r4 c'4.-> b8-! a-! g-!
+fis-! e-! d r r2
 R1  \tag #'partie \pageTurn
-r4 r8 b,( c) d-| e-| fis-|
-g-| a-| b-| r r2
-r4 r8 b,( c) d-| e-| fis-|
-g-| a-| b-| g,\ff a b c d        %%% SOURCE: g a b g, a bes c d
+r4 r8 b,( c) d-! e-! fis-!
+g-! a-! b-! r r2
+r4 r8 b,( c) d-! e-! fis-!
+g-! a-! b-! g,\ff a b c d        %%% SOURCE: g a b g, a bes c d
 e fis g b, c d e fis
 g a b dis, e fis g b,
 c d e gis, a b c a
 <a fis'>4 <a fis' d'> r2
-r4 r8 e'-| g-| e-| g-| e-|
+r4 r8 e'-! g-! e-! g-! e-!
 fis4 r r2
-\mark #7 r4 r8 e-| g-| e-| g-| e-|              %%%% G 202
+\mark #7 r4 r8 e-! g-! e-! g-! e-!              %%%% G 202
 g1\> ~
 g ~
 g ~

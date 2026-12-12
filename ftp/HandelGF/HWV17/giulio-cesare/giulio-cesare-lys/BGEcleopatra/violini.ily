@@ -80,7 +80,7 @@ a' e' a' cis'' e'' cis'' |
 a''8. gis''16 fis'' e'' |
 d'' cis'' b' a' gis' fis' | %95
 e'4 r8 |
-R4.^\fermataMarkup |
+R4.^\fermata |
 R4. |
 e''8._\f d''16 cis'' b' |
 a' b' gis'4^\trill | %100

@@ -77,7 +77,7 @@
 % It is possible to lower requirement to 2.18.x but some problems
 % may surface, like bad tuplet layout in bar 6 left hand, and notes
 % can't be packed densely like original IMSLP editions
-\version "2.19.10"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -91,27 +91,12 @@
 %--Default staff size is 20
 % #(set-global-staff-size 20)
 
-% from openlilylib
-#(define (calculate-version ver-list)
-   ;; take a LilyPond version number as a three element list
-   ;; and calculate a integer representation
-   (+ (* 1000000 (first ver-list))
-     (* 1000 (second ver-list))
-     (third ver-list)))
-
 \paper {
   top-margin = 8\mm                              %-minimum top-margin: 8mm
   top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
   markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
   last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
-
-  % with 2.19 version the score is rendered into most compat layout by
-  % default, but for 2.18 the whole thing explode into 11-12 pages, so
-  % force system-count on older versions (the only one effective setting here)
-  % 39 is the minimum without fatal layout problem
-  #(if (> 2019000 (calculate-version (ly:version)))
-       (define system-count 39))
 
   % ragged-right = ##f
   ragged-last = ##f
@@ -143,7 +128,7 @@
   mutopiainstrument = "Piano"
 
  footer = "Mutopia-2014/08/15-1960"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+ copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
  tagline = ##f
 }
 
@@ -161,7 +146,7 @@ revertTuplet = { \revert TupletNumber.stencil }
 % should obsolete this because it is hard to predict where tuplets would
 % placed when layout changes
 moveTuplet =
-#(define-music-function (parser location offset)
+#(define-music-function (offset)
    (number?)
    #{ \once \offset Y-offset $offset TupletNumber #}
 )
@@ -169,7 +154,7 @@ moveTuplet =
 % force invisible bracket to absolute position so tuplet number is drawn
 % at desired location. Better used with avoid-* properties
 moveTupletAbs =
-#(define-music-function (parser location offset whiteout)
+#(define-music-function (offset whiteout)
    (number? boolean?)
    (define pos (cons offset offset))
    #{
@@ -194,7 +179,7 @@ ffmarcato = \tweak DynamicText.self-alignment-X #LEFT
 % staves to be compacted. And padding is too small, so it can stick
 % very close to slurs. Some may confuse with ledger line as well.
 tenutoAlt =
-#(let ((m (make-articulation "tenuto")))
+#(let ((m (make-articulation 'tenuto)))
    (ly:music-set-property! m 'tweaks
      (acons 'avoid-slur 'outside
        (acons 'slur-padding 0.4
@@ -266,7 +251,7 @@ noGraceStyle = \applyContext
 
 % show/hide tuplet number
 toggleTup =
-#(define-music-function (parser location tup-visible music)
+#(define-music-function (tup-visible music)
    (boolean? ly:music?)
    (define stencil (if tup-visible ly:tuplet-number::print #f))
    #{
@@ -323,7 +308,7 @@ toggleTup =
           (es      (ly:music-property m 'elements))
           (e       (ly:music-property m 'element))
           (ar-list (ly:music-property m 'articulations))
-          (ar      (make-music 'ArticulationEvent 'articulation-type articulation)))
+          (ar      (make-music 'ArticulationEvent 'articulation-type (string->symbol articulation))))
      (cond
       ((ly:music? e)
        (if (not (eq? name 'GraceMusic)) (add-articulation articulation e)))
@@ -358,7 +343,7 @@ toggleTup =
 
 % for supported articulation list, see lilypond doc section A.13
 addArticulation =
-#(define-music-function (parser location articulation mus)
+#(define-music-function (articulation mus)
    (string? ly:music?)
    "Add same articulation to all notes except rests, grace and tied notes"
    (set! tied? #f)
@@ -665,7 +650,7 @@ RH = \relative c'' {
     c[ \clef bass bes a g f ees d c bes a g f ees d c] )
   }
   \noGraceStyle
-  \cadenzaOff \oneVoice |
+  \cadenzaOff \oneVoice
 
   % bar 38
   \tupletUp
@@ -802,7 +787,7 @@ LHnotesA = \relative c, {
 }
 
 LHpatternA = % bar 1, 1st half
-#(define-music-function (parser location tup-visible) (boolean?)
+#(define-music-function (tup-visible) (boolean?)
    #{ \toggleTup #tup-visible \LHnotesA #} )
 
 LHnotesB = \relative c, {
@@ -812,7 +797,7 @@ LHnotesB = \relative c, {
 }
 
 LHpatternB = % bar 1, 2nd half
-#(define-music-function (parser location tup-visible) (boolean?)
+#(define-music-function (tup-visible) (boolean?)
    #{ \toggleTup #tup-visible \LHnotesB #} )
 
 LHpatternC = \relative c, { % bar 3 2nd half + bar 4 1st half
@@ -1263,7 +1248,7 @@ Dynamics = {
   \time 2/4 % inside \cadenza
   s2
   \tempo 4 = 68 s4
-  \tempo 4 = 64 s4 |
+  \tempo 4 = 64 s4
 
   \set Score.currentBarNumber = #38 % \cadenza skips bar number, so increment manually
   \time 4/4
@@ -1305,7 +1290,9 @@ Dynamics = {
   \context PianoStaff \with {
     % Make sure secondary beams are grouped per semiquaver, e.g.
     % in subdivideBeams, bar 30-32
-    baseMoment = #(ly:make-moment 1 8)
+    beatBase = #1/8
+    beamMinimumSubdivision = #1/8
+    respectIncompleteBeams = ##t
     % setting connectArpeggios in Staff context won't work
     connectArpeggios = ##t
     % disaster, see notes

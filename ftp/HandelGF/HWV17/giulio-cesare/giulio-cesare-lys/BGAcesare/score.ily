@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Violino I." <<
           \keepWithTag #'up \global
           \clef treble
@@ -34,7 +34,7 @@
   >>
   \header {
     scene = "SCENA VII."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Quartieri nel campo di \smallCaps Cesare con l'urna 
               nel mezzo, ove }
       \line { sono le ceneri del capo di \smallCaps Pompeo, sopra 
@@ -45,5 +45,10 @@
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi {\tempo 4 = 44}
+  
+  \midi {
+    \tempo 4 = 44
+    }
+
+
 }

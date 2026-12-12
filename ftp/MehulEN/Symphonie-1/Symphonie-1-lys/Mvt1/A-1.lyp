@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Alto - 1er mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Alto - 1er mvt
    
 \relative c'{
 \clef alto
@@ -80,12 +80,12 @@ d4.) bes8( c) d-. ees-. f-.
 g4. r8 r2
 R1  \tag #'partie \pageTurn
 r2 r4 b,8-. d-.
-c-| g-| ees-| r r2
-r r4 g'8-| c-|
-bes-| f-| d-| r r bes-| c-| d-|
-ees-| f-| g-| r r2
-r r8 bes,-| c-| d-|
-ees-| f-| g-| r r2
+c-! g-! ees-! r r2
+r r4 g'8-! c-!
+bes-! f-! d-! r r bes-! c-! d-!
+ees-! f-! g-! r r2
+r r8 bes,-! c-! d-!
+ees-! f-! g-! r r2
 R1
 bes4 r r2
 bes4 r r2
@@ -107,7 +107,7 @@ R1
 r2 r4 r8 d!
 ees e f g a r r d,
 ees e f g a r r d,(
-ees) r r4 r8 bes'-|_\markup{\italic "dol."} a-| g-|
+ees) r r4 r8 bes'-!_\markup{\italic "dol."} a-! g-!
 f r r4 r8 d'\p c bes
 a\> d c bes a g f ees
 d c bes a g ges f ees\!
@@ -152,7 +152,7 @@ a4 a'2 f4 ~
 f ees8 d! ees4 des8 c
 bes4 r r2
 r4 f'2\f e8 f
-g4 r r8 c-| bes-| g-|
+g4 r r8 c-! bes-! g-!
 e g16( f e8) e16( d c8) e f g
 \mark #5 aes1 ~                        %%% E     147
 aes4 r r2
@@ -190,10 +190,10 @@ R1
 r2 r4 gis,8 b
 a e c r r2
 r r4 fis'8 a
-g d b r r g-| a-| b-|
-c-| d-| e-| r r2
-r r8 g,-| a-| b-|
-c-| d-| e-| r r2
+g d b r r g-! a-! b-!
+c-! d-! e-! r r2
+r r8 g,-! a-! b-!
+c-! d-! e-! r r2
 R1
 g4 r r2
 g4 r r2
@@ -212,8 +212,8 @@ fis4 d8 <<\voiceOne {a'8( bes a bes a) |
    g1 | fis4 r8 fis( g fis g fis) | \mark #7 g1 ~ | g4} >>         %%%% G 202    
    r4 r2             %%% SOURCE: g1 g4 sans liaison
 R1
-r4 r8 e'-| g-| e-| g-| e-|
-cis4 r8 cis-| e-| cis-| e-| cis-|
+r4 r8 e'-! g-! e-! g-! e-!
+cis4 r8 cis-! e-! cis-! e-! cis-!
 d4 r r2
 r fis\fp
 g1

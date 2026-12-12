@@ -15,13 +15,13 @@
 %% \global auto include
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 global = 
-#(define-music-function (parser location) ()
-  (let* ((global-symbol (string->symbol (format "global~a" (*current-piece*))))
-         (global-music (ly:parser-lookup parser global-symbol)))
+#(define-music-function () ()
+  (let* ((global-symbol (string->symbol (format #f "global~a" (*current-piece*))))
+         (global-music (ly:parser-lookup global-symbol)))
    (if (not (ly:music? global-music))
        (let* ((global-file (string-append (*current-piece*) "/global.ily")))
          (set! global-music #{ \context Voice = "" \notemode { \include $global-file } #})
-         (ly:parser-define! parser global-symbol global-music)))
+         (ly:parser-define! global-symbol global-music)))
    (ly:music-deep-copy global-music)))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -31,7 +31,7 @@ global =
 unis=\markup "unis."
 
 twoVoices =
-#(define-music-function (parser location voice1 voice2) (ly:music? ly:music?)
+#(define-music-function (voice1 voice2) (ly:music? ly:music?)
    #{ << \new Voice { \voiceOne $voice1 }
          { \voiceTwo $voice2 } >> \oneVoice #})
 
@@ -50,7 +50,7 @@ belongs to list2 under test."
        (and (list? x) (every symbol? x))))
 
 keepWithTag =
-#(define-music-function (parser location tags music)
+#(define-music-function (tags music)
                         (symbol-or-symbols? ly:music?)
    (music-filter
     (lambda (m)
@@ -65,7 +65,7 @@ keepWithTag =
     music))
 
 tag =
-#(define-music-function (parser location tags arg)
+#(define-music-function (tags arg)
                         (symbol-or-symbols? ly:music?)
    "Add @var{tags} (a single tag or a list of tags) to the @code{tags} 
 property of @var{arg}."
@@ -84,29 +84,29 @@ property of @var{arg}."
 #(define *current-piece* (make-parameter ""))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (string-append (*current-piece*) "/" pathname ".ily")))
      #{ \context Voice = "" \notemode { \include $include-file } #}))
 
 includeNotesWithName =
-#(define-music-function (parser location pathname context-name) (string? symbol?)
+#(define-music-function (pathname context-name) (string? symbol?)
    (let ((include-file (string-append (*current-piece*) "/" pathname ".ily")))
      #{ \context Voice = $(symbol->string context-name) \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (string-append (*current-piece*) "/" pathname ".ily")))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (string-append (*current-piece*) "/" pathname ".ily")))
      #{ \context Voice = "" \markupfigures \figuremode { \include $include-file } #}))
 
 includeScore =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (parameterize ((*current-piece* name))
-     (ly:parser-parse-string (ly:clone-parser parser)
+     (ly:parser-parse-string (ly:parser-clone)
                              (string-append "\\include \"" name "/score.ily\""))
      (make-music 'SequentialMusic 'void #t)))
 
@@ -117,18 +117,18 @@ includeScore =
 %% Define a new instrumental Staff:
 %%   \instrStaff <instrument name markup> <music>
 instrStaff =
-#(define-music-function (parser location instr-markup music)
+#(define-music-function (instr-markup music)
                         (markup? ly:music?)
    #{ \new Staff <<
-      \set Staff . instrument = #(markup #:instrument-name $instr-markup)
+      \set Staff.instrumentName = #(make-instrument-name-markup instr-markup)
       $music
       >> #})
 
 instrStaffWithName =
-#(define-music-function (parser location context-name instr-name music)
+#(define-music-function (context-name instr-name music)
                         (string? string? ly:music?)
    #{ \context Staff = $context-name <<
-      \set Staff . instrument = #(markup #:instrument-name $instr-name)
+      \set Staff.instrumentName = #(make-instrument-name-markup instr-name)
       $music
       >> #})
 
@@ -149,18 +149,18 @@ instrStaffWithName =
 %% Define a new lyric staff:
 %%  \lyricStaff <name markup> <music> <lyrics>
 lyricStaff =
-#(define-music-function (parser location voice-markup music lyrics)
+#(define-music-function (voice-markup music lyrics)
                         (markup? ly:music? ly:music?)
    (let ((name (symbol->string (gen-unique-context))))
      #{  << \context Voice = $name << 
             \set Voice . autoBeaming = ##f
-            \set Staff . instrument = #(markup #:character-name $voice-markup)
+            \set Staff.instrumentName = #(make-character-name-markup voice-markup)
             $music >>
-            \lyricsto $name \new Lyrics $lyrics
+            \new Lyrics \lyricsto $name $lyrics
             >> #}))
 
 lyricStaffWithName =
-#(define-music-function (parser location context-name+voice-name music lyrics)
+#(define-music-function (context-name+voice-name music lyrics)
                         (list? ly:music? ly:music?)
    (let ((context-name (car context-name+voice-name))
          (voice-name (cadr context-name+voice-name))
@@ -168,20 +168,20 @@ lyricStaffWithName =
      #{  \context Staff = $context-name << 
          \context Voice = $name << 
          \set Voice . autoBeaming = ##f
-         \set Staff . instrument = #(markup #:character-name $voice-name)
+         \set Staff.instrumentName = #(make-character-name-markup voice-name)
          $music 
          >>
-         \lyricsto $name \new Lyrics $lyrics
+         \new Lyrics \lyricsto $name $lyrics
          >> #}))
 
 recitStaff =
-#(define-music-function (parser location music lyrics)
+#(define-music-function (music lyrics)
                         (ly:music? ly:music?)
    #{ << \context Voice = "" << 
          \set Voice . autoBeaming = ##f
-         \override Staff . Clef #'full-size-change = ##t
+         \override Staff.Clef.full-size-change = ##t
          \set Staff . explicitClefVisibility = #end-of-line-invisible
-         \override Score.BreakAlignment #'break-align-orders =
+         \override Score.BreakAlignment.break-align-orders =
          ##(; end-of-line:
             (instrument-name left-edge ambitus breathing-sign
                              clef key-cancellation key-signature
@@ -195,7 +195,7 @@ recitStaff =
                              clef key-cancellation key-signature staff-bar
                              time-signature custos))
          $music >>
-         \lyricsto "" \new Lyrics $lyrics
+         \new Lyrics \lyricsto "" $lyrics
          >> #})
 
 
@@ -207,16 +207,16 @@ recitStaff =
 #(define *nireno-baryton* (make-parameter #f))
 
 %% Cesare
-cesareBaryton = #(define-music-function (parser location) ()
+cesareBaryton = #(define-music-function () ()
                   (*cesare-baryton* #t)
                   (make-music 'SequentialMusic))
 
-cesare = #(define-music-function (parser location music) (ly:music?)
+cesare = #(define-music-function (music) (ly:music?)
            (if (*cesare-baryton*)
                #{ \clef bass \notemode { \transpose c c, $music } #}
                #{ \clef treble $music #}))
 
-cesareRecit = #(define-music-function (parser location music) (ly:music?)
+cesareRecit = #(define-music-function (music) (ly:music?)
            (if (*cesare-baryton*)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup \character Cesare.
@@ -225,7 +225,7 @@ cesareRecit = #(define-music-function (parser location music) (ly:music?)
                      s8 ^\markup \character Cesare.
                      $music >> #}))
 
-cesareRecitMarkup = #(define-music-function (parser location markp music) (markup? ly:music?)
+cesareRecitMarkup = #(define-music-function (markp music) (markup? ly:music?)
            (if (*cesare-baryton*)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup $markp
@@ -235,26 +235,26 @@ cesareRecitMarkup = #(define-music-function (parser location markp music) (marku
                      $music >> #}))
 
 %% Curio
-curioRecit = #(define-music-function (parser location music) (ly:music?)
+curioRecit = #(define-music-function (music) (ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup \character Curio.
                      $music >> #})
 
-curioRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+curioRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup $markp
                      $music >> #})
 
 %% Achilla
-achilla = #(define-music-function (parser location music) (ly:music?)
+achilla = #(define-music-function (music) (ly:music?)
             #{ \clef bass $music #})
 
-achillaRecit = #(define-music-function (parser location music) (ly:music?)
+achillaRecit = #(define-music-function (music) (ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup \character Achilla.
                      $music >> #})
 
-achillaRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+achillaRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup $markp
                      $music >> #})
@@ -262,16 +262,16 @@ achillaRecitMarkup  = #(define-music-function (parser location markp music) (mar
 %% Cornelia
 #(define *cornelia-g-clef* (make-parameter #f))
 
-corneliaGClef = #(define-music-function (parser location) ()
+corneliaGClef = #(define-music-function () ()
                   (*cornelia-g-clef* #t)
                   (make-music 'SequentialMusic))
 
-cornelia = #(define-music-function (parser location music) (ly:music?)
+cornelia = #(define-music-function (music) (ly:music?)
              (if (*cornelia-g-clef*)
                  #{ \clef treble $music #}
                  #{ \clef alto $music #}))
 
-corneliaRecit = #(define-music-function (parser location music) (ly:music?)
+corneliaRecit = #(define-music-function (music) (ly:music?)
              (if (*cornelia-g-clef*)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup \character Cornelia.
@@ -280,7 +280,7 @@ corneliaRecit = #(define-music-function (parser location music) (ly:music?)
                      s8 ^\markup \character Cornelia.
                      $music >> #}))
 
-corneliaRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+corneliaRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
              (if (*cornelia-g-clef*)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup $markp
@@ -290,16 +290,16 @@ corneliaRecitMarkup  = #(define-music-function (parser location markp music) (ma
                      $music >> #}))
 
 %% Tolomeo
-tolomeoBaryton = #(define-music-function (parser location) ()
+tolomeoBaryton = #(define-music-function () ()
                   (*tolomeo-baryton* #t)
                   (make-music 'SequentialMusic))
 
-tolomeo = #(define-music-function (parser location music) (ly:music?)
+tolomeo = #(define-music-function (music) (ly:music?)
            (if (*tolomeo-baryton*)
                #{ \clef bass \notemode { \transpose c c, $music } #}
                #{ \clef alto $music #}))
 
-tolomeoRecit = #(define-music-function (parser location music) (ly:music?)
+tolomeoRecit = #(define-music-function (music) (ly:music?)
            (if (*tolomeo-baryton*)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup \character Tolomeo.
@@ -308,7 +308,7 @@ tolomeoRecit = #(define-music-function (parser location music) (ly:music?)
                      s8 ^\markup \character Tolomeo.
                      $music >> #}))
 
-tolomeoRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+tolomeoRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
            (if (*tolomeo-baryton*)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup $markp
@@ -318,16 +318,16 @@ tolomeoRecitMarkup  = #(define-music-function (parser location markp music) (mar
                      $music >> #}))
 
 %% Nireno
-nirenoBaryton = #(define-music-function (parser location) ()
+nirenoBaryton = #(define-music-function () ()
                   (*nireno-baryton* #t)
                   (make-music 'SequentialMusic))
 
-nireno = #(define-music-function (parser location music) (ly:music?)
+nireno = #(define-music-function (music) (ly:music?)
            (if (*nireno-baryton*)
                #{ \clef bass \notemode { \transpose c c, $music } #}
                #{ \clef alto $music #}))
 
-nirenoRecit = #(define-music-function (parser location music) (ly:music?)
+nirenoRecit = #(define-music-function (music) (ly:music?)
            (if (*nireno-baryton*)
                #{ << { \set Staff.forceClef = ##t \clef bass }
                      s8 ^\markup \character Nireno.
@@ -337,29 +337,29 @@ nirenoRecit = #(define-music-function (parser location music) (ly:music?)
                      $music >> #}))
 
 %% Sesto
-sesto = #(define-music-function (parser location music) (ly:music?)
+sesto = #(define-music-function (music) (ly:music?)
             #{ \clef treble $music #})
 
-sestoRecit = #(define-music-function (parser location music) (ly:music?)
+sestoRecit = #(define-music-function (music) (ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup \character Sesto.
                      $music >> #})
 
-sestoRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+sestoRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup $markp
                      $music >> #})
 
 %% Cleopatra
-cleopatra = #(define-music-function (parser location music) (ly:music?)
+cleopatra = #(define-music-function (music) (ly:music?)
             #{ \clef treble $music #})
 
-cleopatraRecit = #(define-music-function (parser location music) (ly:music?)
+cleopatraRecit = #(define-music-function (music) (ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup \character Cleopatra.
                      $music >> #})
 
-cleopatraRecitMarkup  = #(define-music-function (parser location markp music) (markup? ly:music?)
+cleopatraRecitMarkup  = #(define-music-function (markp music) (markup? ly:music?)
                #{ << { \set Staff.forceClef = ##t \clef treble }
                      s8 ^\markup $markp
                      $music >> #})
@@ -367,23 +367,26 @@ cleopatraRecitMarkup  = #(define-music-function (parser location markp music) (m
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Page breaks
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% hack to add page breaks between scores
+%% Page breaks between scores.  \pageBreakNext makes the breakbefore
+%% header field of the next score true, which forces a page break before
+%% it.  LilyPond reads a false breakbefore as a forbidden page break, so
+%% break-before? returns '() instead of #f when no break was requested.
 
 #(define *page-break-next* (make-parameter #f))
 
 pageBreakNext =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
   (*page-break-next* #t)
   (make-music 'SequentialMusic 'void #t))
 
 pageBreakNextAFour =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
   (if (not (*use-letter-paper*))
       (*page-break-next* #t))
   (make-music 'SequentialMusic 'void #t))
 
 pageBreakNextLetter =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
   (if (*use-letter-paper*)
       (*page-break-next* #t))
   (make-music 'SequentialMusic 'void #t))
@@ -391,49 +394,26 @@ pageBreakNextLetter =
 #(define (break-before?)
   (let ((break (*page-break-next*)))
    (*page-break-next* #f)
-   break))
+   (or break '())))
 
-#(define (page-break-hack parser)
-  (ly:parser-parse-string (ly:clone-parser parser) "
-\\score {
-  { 
-    \\noPageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 \\bar \"\"
-    \\pageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 }
-  \\layout {
-    \\context {
-      \\Staff
-      \\remove Time_signature_engraver
-      \\remove Key_engraver
-      \\remove Clef_engraver
-      \\remove Staff_symbol_engraver
-    }
-  }
-}
-"))
+%% Force a page break, and start the next page with an empty markup, so
+%% that a following page break leaves that page blank.
+#(define (page-break-hack)
+  (ly:parser-parse-string (ly:parser-clone) "\\pageBreak \\markup \\null"))
 
 pageBreakHack = 
-#(define-music-function (parser location) ()
-  (page-break-hack parser)
+#(define-music-function () ()
+  (page-break-hack)
   (make-music 'SequentialMusic 'void #t))
 
 pageBreakHackAFour = 
-#(define-music-function (parser location) ()
+#(define-music-function () ()
   (if (not (*use-letter-paper*))
-      (page-break-hack parser))
+      (page-break-hack))
   (make-music 'SequentialMusic 'void #t))
 
 pageBreakHackLetter = 
-#(define-music-function (parser location) ()
+#(define-music-function () ()
   (if (*use-letter-paper*)
-      (page-break-hack parser))
+      (page-break-hack))
   (make-music 'SequentialMusic 'void #t))

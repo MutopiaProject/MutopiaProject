@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Violoncelle - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Violoncelle - 2e mvt
  
 \relative c{
 \clef bass
@@ -96,7 +96,7 @@ bes4( ~ bes16 a bes c)
 des8( f c f)
 bes,4( a8 bes)
 f4. f'8(
-des) \times 2/3 {f16( ees des)} c8 f32( ees des c)
+des) \tuplet 3/2 {f16( ees des)} c8 f32( ees des c)
 bes4( ~ bes16 a bes c)
 des8. ees16 f8 f,
 bes4. \bar "||" \mark #8 f8     %%% H 92
@@ -115,35 +115,35 @@ bes d c bes a) ees' d c
 bes2 ~ 
 bes ~
 bes ~
-bes8 bes bes \bar "||" \mark #9 \times 2/3 {f'16\ff f f}             %%% I 108
-f,8 \times 2/3 {f'16 f f} g,8 \times 2/3 {f'16 f f}
-a,4 r8 \times 2/3 {f'16 f f}
-f,8 \times 2/3 {f'16 f f} g,8 \times 2/3 {f'16 f f}
-a,4 r8 \times 2/3 {f'16 f f}
-a,4 r8 \times 2/3 {f'16 f f}
+bes8 bes bes \bar "||" \mark #9 \tuplet 3/2 {f'16\ff f f}             %%% I 108
+f,8 \tuplet 3/2 {f'16 f f} g,8 \tuplet 3/2 {f'16 f f}
+a,4 r8 \tuplet 3/2 {f'16 f f}
+f,8 \tuplet 3/2 {f'16 f f} g,8 \tuplet 3/2 {f'16 f f}
+a,4 r8 \tuplet 3/2 {f'16 f f}
+a,4 r8 \tuplet 3/2 {f'16 f f}
 a,4 r
 R2
 r4 r8 f'(
 bes a c bes
 des c ees) r
 R2
-r4 ges,8-> ~ \times 2/3 {ges16 f ees}
+r4 ges,8-> ~ \tuplet 3/2 {ges16 f ees}
 des8( c) r4
 R2 * 2
 %
-r4 r8 \times 2/3 {d16 ees f}
-g8 \times 2/3 {f16 g a} bes8 r
+r4 r8 \tuplet 3/2 {d16 ees f}
+g8 \tuplet 3/2 {f16 g a} bes8 r
 R2 * 2 
 
-r8 \times 2/3 {bes,16 c d} ees8 \times 2/3 {f16 a c}
+r8 \tuplet 3/2 {bes,16 c d} ees8 \tuplet 3/2 {f16 a c}
 bes8 bes, bes' \bar "||" \mark #11 d         %%% K 129
 c bes a g
 f ees d c
-\times 4/6 {bes16( a bes c cis d)} ees4
-f4. \times 2/3 {r16 f,( g)}
-\times 4/6 {a( g a) bes( a bes)} \times 4/6 {c( a bes) c( d e)}
-\times 4/6 {f e f r e( f)} \times 4/6 {r e( f g aes a)}
-bes4( ~ \times 4/6 {bes16 fis g d ees c)}
+\tuplet 6/4 {bes16( a bes c cis d)} ees4
+f4. \tuplet 3/2 {r16 f,( g)}
+\tuplet 6/4 {a( g a) bes( a bes)} \tuplet 6/4 {c( a bes) c( d e)}
+\tuplet 6/4 {f e f r e( f)} \tuplet 6/4 {r e( f g aes a)}
+bes4( ~ \tuplet 6/4 {bes16 fis g d ees c)}
 f4. r8
 r16 e32(-> f g f e f) f,4
 r16 e'32(-> f g f e f) f,4

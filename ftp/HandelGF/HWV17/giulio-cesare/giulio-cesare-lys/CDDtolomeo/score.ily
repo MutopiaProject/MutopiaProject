@@ -27,9 +27,14 @@
   >>
   \header { breakbefore = #(break-before?) }
   \layout {
-    \context { \RemoveEmptyStaffContext
+    \context { \Staff \RemoveEmptyStaves
                \consists "Mark_engraver" } 
     #(define tweak-key (*current-piece*))
   }
-  \midi { \tempo 4 = 140 }
+  
+  \midi {
+    \tempo 4 = 140
+    }
+
+
 }

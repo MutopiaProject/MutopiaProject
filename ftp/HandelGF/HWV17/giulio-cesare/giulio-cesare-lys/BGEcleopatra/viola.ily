@@ -37,7 +37,7 @@ R4.*32
 cis'8 d' e' |
 a4 r8 | %95
 b'4 r8 |
-R4.^\fermataMarkup |
+R4.^\fermata |
 R4. |
 cis''8. b'16 a' gis' |
 fis'8 e'8. d'16 | %100

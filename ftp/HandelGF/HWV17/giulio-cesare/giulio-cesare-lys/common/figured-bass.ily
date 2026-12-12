@@ -12,7 +12,7 @@
          0.3
          0.6)
      (make-musicglyph-markup
-      (string-append "accidentals." (number->string alteration))))))
+      (assoc-get alteration standard-alteration-glyph-name-alist "")))))
   ;; BassFigureEvent --> TextScriptEvent and SkipEvent
   (define (fig->markup fig-music)
    (let* ((fig  (ly:music-property fig-music 'figure))
@@ -50,5 +50,5 @@
        (reverse! elements))))))
   seq-music)
 
-markupfigures=#(define-music-function (parser location music) (ly:music?)
+markupfigures=#(define-music-function (music) (ly:music?)
             (fig-seq->markup-seq music))

@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup \instruments { "Corno I.II." " in A." } <<
           \scoreInit
           \keepWithTag #'(up horn-A) \global
@@ -33,7 +33,7 @@
         \includeNotes #"viola"
       >>
     >>
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \lyricStaff \markup "Durastanti." <<
         \keepWithTag #'other \global
         \clef treble
@@ -67,27 +67,32 @@
 
   \header {
     act = \markup \column { 
-      \vspace #2
+      \combine \null \vspace #2
       "ATTO PRIMO"
-      \vspace #1
+      \combine \null \vspace #1
     }
     scene = \markup \column {
       "SCENA I." 
-      \vspace #1
+      \combine \null \vspace #1
     }
-    scenedescr = \markup \center-align { 
+    scenedescr = \markup \center-column { 
       \line { Campagna d'Egitto con antico ponte sopra un ramo del Nilo. }
       \line { \smallCaps {Giulio Cesare} e \smallCaps Curio che passano
               il ponte con seguito. }
     }
     piece = \markup \column {
-      \vspace #2
+      \combine \null \vspace #2
       "CORO."
-      \vspace #2
+      \combine \null \vspace #2
     }
     breakbefore = #(break-before?)
   }
 
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 128 }
+  
+  \midi {
+    \tempo 4 = 128
+    }
+
+
 }

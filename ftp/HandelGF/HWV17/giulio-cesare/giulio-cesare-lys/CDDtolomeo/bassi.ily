@@ -1,5 +1,5 @@
-\override TupletBracket   #'bracket-visibility = ##f
-\override TupletNumber #'transparent = ##t
+\override TupletBracket.bracket-visibility = ##f
+\override TupletNumber.transparent = ##t
 c'4 b c'4. r16 g |
 a4 e f4. r16 e |
 d8. b16 c'8. f16 g4 c |
@@ -56,13 +56,13 @@ c' b a c |
 d e a a,8. b,16 |
 c4 a, d e |
 f2 e4. d8 |
-\times 2/3 { c b, a, c b, a, } d4 r |
-\times 2/3 { c'8 b a c' b a } b4 r8 e' |
+\tuplet 3/2 { c b, a, c b, a, } d4 r |
+\tuplet 3/2 { c'8 b a c' b a } b4 r8 e' |
 %%50
-\times 2/3 { d' c' b d' c' b c' b a c' b a } |
-\times 2/3 { g f e g f e } a4 a,8 b, |
+\tuplet 3/2 { d' c' b d' c' b c' b a c' b a } |
+\tuplet 3/2 { g f e g f e } a4 a,8 b, |
 c4 r b,8. a,16 g,8. a,16 |
-b,4 b \times 2/3 { c'8 d' e' c' d' e' } |
+b,4 b \tuplet 3/2 { c'8 d' e' c' d' e' } |
 a4 r b, b8. a16 |
 %%55
 g4 fis8. e16 c'4 a |

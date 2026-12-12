@@ -1,4 +1,4 @@
-﻿\version "2.12.1"				%%% Méhul - Symphonie 1 - mvt 2
+﻿\version "2.26.0"				%%% Méhul - Symphonie 1 - mvt 2
 \include "Fonctions.lyp"                     
 \include "Global.lyp"   
 
@@ -6,31 +6,31 @@
    \new StaffGroup <<
       \new Staff {
          \set Staff.midiInstrument = "flute"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Fl1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Fl2-2.lyp"}
       }
       \new Staff {
          \set Staff.midiInstrument = "oboe"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Hb1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Hb2-2.lyp"}
        }     
       \new Staff {
          \set Staff.midiInstrument = "clarinet"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Cl1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Cl2-2.lyp"}
       }
       \new Staff {
          \set Staff.midiInstrument = "bassoon"
-         \partcombine 
+         \partCombine 
             \relative c {\keepWithTag #'score \include "Mvt2/Bn1-2.lyp"}
             \relative c {\keepWithTag #'score \include "Mvt2/Bn2-2.lyp"}
        }     
       \new Staff {
          \set Staff.midiInstrument = "french horn"
-         \partcombine 
+         \partCombine 
             \relative c'' \transpose c bes {\keepWithTag #'score \include "Mvt2/C1-2.lyp"}
             \relative c'' \transpose c bes {\keepWithTag #'score \include "Mvt2/C2-2.lyp"}
       }
@@ -57,9 +57,6 @@
       }
    >>
 
-\midi {     \context { 
-       \Score
-       tempoWholesPerMinute = #(ly:make-moment 60 4)
-       }
+\midi {     \tempo 4 = 60
  }
 }

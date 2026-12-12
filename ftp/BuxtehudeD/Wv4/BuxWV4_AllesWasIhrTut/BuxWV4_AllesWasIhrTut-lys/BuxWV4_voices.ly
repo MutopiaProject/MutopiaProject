@@ -1,4 +1,4 @@
-\version "2.13.0"
+\version "2.26.0"
 \header {
  title = "Alles was ihr tut"
  subtitle = "BuxWV 4"
@@ -23,10 +23,9 @@ mystaffsize = #18
 \layout{
  \context {
 	\Score
-	\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
 	}
 	\context { \Lyrics
-	\override VerticalAxisGroup #'minimum-Y-extent = #'(-0.4 . 0.0)
+	\override VerticalAxisGroup.minimum-Y-extent = #'(-0.4 . 0.0)
 	}
 }
 
@@ -136,7 +135,7 @@ global={
 	
  \layout {
  \context {
- \RemoveEmptyStaffContext
+ \Staff \RemoveEmptyStaves
  }
 }
 }

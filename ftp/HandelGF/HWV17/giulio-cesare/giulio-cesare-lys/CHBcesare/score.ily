@@ -12,10 +12,10 @@
         { \skip 1*55
           <<
             { s1 s1  \clef treble
-              \once \override Staff . RehearsalMark #'direction = #1
-              \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
-              \once \override Staff . RehearsalMark #'self-alignment-X = #1
-              \once \override Staff . RehearsalMark #'padding = #-2.5
+              \once \override Staff.RehearsalMark.direction = #1
+              \once \override Staff.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+              \once \override Staff.RehearsalMark.self-alignment-X = #1
+              \once \override Staff.RehearsalMark.padding = #-2.5
               \mark "Durastanti."
               s1^\markup { Voci di congiurati di dentro. } }
             \includeNotes #"coro-soprano" 
@@ -36,10 +36,10 @@
         \clef alto
         \new Voice <<
           {\oneVoice s1*2 
-            \once \override Staff . RehearsalMark #'direction = #1
-            \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
-            \once \override Staff . RehearsalMark #'self-alignment-X = #1
-            \once \override Staff . RehearsalMark #'padding = #-4
+            \once \override Staff.RehearsalMark.direction = #1
+            \once \override Staff.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+            \once \override Staff.RehearsalMark.self-alignment-X = #1
+            \once \override Staff.RehearsalMark.padding = #-4
             \mark \markup \column  { \right-align "Robinson."
                                      \right-align "Berenstadt Bigongi." }
            \voiceOne s4 \oneVoice s4 \voiceOne s2
@@ -70,10 +70,10 @@
         \context Voice = "bass" <<
           \set Voice . autoBeaming = ##f
           { s1*2 
-            \once \override Staff . RehearsalMark #'direction = #1
-            \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
-            \once \override Staff . RehearsalMark #'self-alignment-X = #1
-            \once \override Staff . RehearsalMark #'padding = #-4
+            \once \override Staff.RehearsalMark.direction = #1
+            \once \override Staff.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+            \once \override Staff.RehearsalMark.self-alignment-X = #1
+            \once \override Staff.RehearsalMark.padding = #-4
             \mark \markup \column  { \right-align "Boschi."
                                      \right-align "La Gare." }
           }
@@ -90,5 +90,10 @@
   \header { breakbefore = #(break-before?) }
   \layout { indent = \largeindent
             #(define tweak-key (*current-piece*)) }
-  \midi {\tempo 4 = 128}
+  
+  \midi {
+    \tempo 4 = 128
+    }
+
+
 }

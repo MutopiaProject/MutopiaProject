@@ -1,4 +1,4 @@
-﻿\version "2.11.61"      %Méhul - Symphonie 1 solm  %Clarinette1 - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Clarinette1 - 3ème mvt
 
 \relative c''{
 \clef treble
@@ -33,7 +33,7 @@ R2. * 6
 %
 %
 r4 e\f fis
-g4. \bar ":|:" r8 r4
+g4. \bar ":..:" r8 r4
 R2. * 10
 %
 %
@@ -69,7 +69,7 @@ d2. ~
 d ~
 d ~
 d4 e\ff fis
-g r \bar ":|" \CAkey g,
+g r \bar ":|." \CAkey g,
 bes d g
 fis d c
 bes a g

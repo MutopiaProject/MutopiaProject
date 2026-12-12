@@ -93,7 +93,7 @@ a' e' a' cis'' e'' cis'' |
 a''8. gis''16 fis'' e'' |
 d'' cis'' b' a' gis' fis' | %95
 e'4 r8 |
-R1*3/8^\fermataMarkup |
+R1*3/8^\fermata |
 R1*3/8 |
 e''8. d''16 cis'' b' |
 a' b' gis'4 | %100

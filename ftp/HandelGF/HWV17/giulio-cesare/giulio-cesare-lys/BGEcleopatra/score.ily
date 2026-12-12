@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Tutti Violini." <<
           \keepWithTag #'up \global
           \clef treble \includeNotes #"violini"
@@ -29,7 +29,12 @@
   >>
   \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 88 }
+  
+  \midi {
+    \tempo 4 = 88
+    }
+
+
 }
 
 \markup \large \fill-line {

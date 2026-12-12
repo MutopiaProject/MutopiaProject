@@ -1,4 +1,4 @@
-﻿\version "2.12.1"				%%% Méhul - Symphonie 1 - mvt 2
+﻿\version "2.26.0"				%%% Méhul - Symphonie 1 - mvt 2
 \include "Fonctions.lyp"                     
 \include "Global.lyp"   
                   
@@ -8,7 +8,7 @@
 		#(define page-breaking ly:minimal-breaking)
     top-margin = 5\mm
     bottom-margin = 5\mm
-    before-title-space = 5\mm
+    obsolete-before-title-space = 5\mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
     head-separation = 5\mm
 	oddFooterMarkup = \markup \column {
 				\fill-line { \tiny {			%% imprime le copyright et le titre sur toutes les pages, sauf la dernière
@@ -39,45 +39,44 @@
 
 \score {
   \new StaffGroup <<
-		\override Score.BarNumber #'padding = #2 
-		\override Score.BarNumber #'font-size = #2 
+		\override Score.BarNumber.padding = #2 
+		\override Score.BarNumber.font-size = #2 
 		\reperes											%% voir Foncions.lyp
 		\set Score.soloText = #"I."
 		\set Score.soloIIText = #"II."
-		\override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
    
       \new Staff {
          \set Staff.instrumentName = "Flûte I-II"
          \set Staff.shortInstrumentName = "Fl"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Fl1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Fl2-2.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Hautbois I-II"
          \set Staff.shortInstrumentName = "Hb"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Hb1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Hb2-2.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Clarinette Ut I-II"} 
          \set Staff.shortInstrumentName = "Cl"
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/Cl1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/Cl2-2.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Basson I-II"
          \set Staff.shortInstrumentName = "Bn"
-         \partcombine 
+         \partCombine 
             \relative c {\keepWithTag #'score \include "Mvt2/Bn1-2.lyp"}
             \relative c {\keepWithTag #'score \include "Mvt2/Bn2-2.lyp"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Cor Si" \flat " I-II"}
          \set Staff.shortInstrumentName = "C."
-         \partcombine 
+         \partCombine 
             \relative c'' {\keepWithTag #'score \include "Mvt2/C1-2.lyp"}
             \relative c'' {\keepWithTag #'score \include "Mvt2/C2-2.lyp"}
       }
@@ -115,8 +114,8 @@
       }
    >>
 \layout { 
-				\context { \RemoveEmptyStaffContext }
-				\context { \RemoveEmptyRhythmicStaffContext }
+				\context { \Staff \RemoveEmptyStaves }
+				\context { \RhythmicStaff \RemoveEmptyStaves }
 }  %% layout
 }  %% score
 }  %% book

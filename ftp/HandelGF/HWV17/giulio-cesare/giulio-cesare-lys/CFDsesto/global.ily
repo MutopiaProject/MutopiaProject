@@ -8,8 +8,8 @@ s2.*64 s4
 \bar "|." \break
 s2 
 s2.*20
-\tag #'(up partUp partBoth) \segnoUpEndMark
+\tag #'up \tag #'partUp \tag #'partBoth \segnoUpEndMark
 s2.
 \bar "||"
 \tag #'down \dalSegnoAndTextMark \markup "(parte.)"
-\tag #'(partDown partBoth) \dalSegnoMark
+\tag #'partDown \tag #'partBoth \dalSegnoMark

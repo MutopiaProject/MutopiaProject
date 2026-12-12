@@ -29,7 +29,7 @@ c''4 r8 a' g' c'' a'  g'16[ f'] |
  e'[ d'] c'8 r a' g' c'' a'  g'16[ f'] | % ->30
  e'[ d'] c'8 r g' a'  g'16[ f'] bes'8 bes' |
  bes'16[ a' a' g'  a'8]  g'16[ f']  a'[ e']  f'[ g'] e'8. f'16 |
-f'4 ^| f' ^| a' ^|  c''8. ^| bes'16 |
+f'4 ^! f' ^! a' ^!  c''8. ^! bes'16 |
 a'8  g'16[ f'] e'8. ^\fermata \trill f'16 f'4 r |
 R1 | % ->35
 R |

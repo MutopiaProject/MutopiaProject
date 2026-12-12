@@ -1,4 +1,4 @@
-\override Staff.TimeSignature   #'style = #'C
+\override Staff.TimeSignature.style = #'C
 \time 2/2
 \tag #'other \key g \major
 \tag #'horn \clef treble

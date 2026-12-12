@@ -1,4 +1,4 @@
-﻿\version "2.11.61"      %Méhul - Symphonie 1 solm  %Violoncelle - 3ème mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Violoncelle - 3ème mvt
 
 \relative c{
 \clef bass
@@ -63,7 +63,7 @@ r4 r8 d'\p c b
 a c e d\< c b
 a c e d c b
 a4\! a\f d,
-g,4. \bar ":|:" d'8(\mf e d
+g,4. \bar ":..:" d'8(\mf e d
 c b a c b a
 g b a g fis a
 g fis e g fis e)
@@ -99,7 +99,7 @@ r4 r8 c'\p b a
 g b d\< c b a
 g b d c b a\!
 g4 g\ff d
-g, r \bar ":|" \CAkey g'\pizz
+g, r \bar ":|." \CAkey g'\pizz
 bes d g
 fis d c
 bes a g

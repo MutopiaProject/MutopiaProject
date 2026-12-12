@@ -11,16 +11,16 @@
   \skip 2. \skip 1*7
   \scoreDalSegno
   \bar "||"  
-  \set Score.measureLength = #(ly:make-moment 1 4)
+  \set Score.measureLength = #1/4
   \skip 4
-  \set Score.measureLength = #(ly:make-moment 4 4)
+  \set Score.measureLength = #4/4
 }
 \set Score . repeatCommands = #'((volta "2."))
-\override Staff . TimeSignature #'stencil = ##f
+\override Staff.TimeSignature.stencil = ##f
 s1
 \set Score . repeatCommands = #'((volta #f))
 s1
 s1
-\once \override Staff . RehearsalMark #'padding = #3
+\once \override Staff.RehearsalMark.padding = #3
 \scoreEndText  \markup { (Partono Cornelia, Sesto, e Nireno.) }
 \bar "|."

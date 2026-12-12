@@ -1,4 +1,4 @@
-﻿\version "2.12.1"      %Méhul - Symphonie 1 solm %Hautbois1 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm %Hautbois1 - 2e mvt
 
 \relative c''{
 \clef treble
@@ -78,9 +78,9 @@ R2 * 5
 r4 r8 \bar "||" \mark #9 r             %%% I 108
 R2 * 5
 		%\tag #'partie \pageBreak
-r8 f(\< ges\! ~ \times 2/3 {ges16[\> f ees\!]}
+r8 f(\< ges\! ~ \tuplet 3/2 {ges16[\> f ees\!]}
 des8 c) r4
-r ges'8(\> ~ \times 2/3 {ges16[\! f ees]}
+r ges'8(\> ~ \tuplet 3/2 {ges16[\! f ees]}
 des8 c) r4
 R2 * 11
 %

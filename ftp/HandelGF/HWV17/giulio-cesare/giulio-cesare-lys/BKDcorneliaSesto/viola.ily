@@ -4,7 +4,7 @@ r4 r8 r4 b8 b(  a) g b4 b8 |
 %% the first fa# seems to be an error on the original score
 %% when listening to René Jacobs record, I hear a sol instead
 g4. r4 d'8 d' c' b b4 d'8 |
-b4. r4 g'8 g'4 fis'8 a4. -| |
+b4. r4 g'8 g'4 fis'8 a4. -! |
 r4 r8 b4. r4 r8 c'4 a'8 |
 %%5
 fis'4. ~ fis'4 b8 b a g b4 b8 |

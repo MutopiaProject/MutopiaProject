@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "(Violino I.)" <<
           \keepWithTag #'up \global
           \clef treble
@@ -33,5 +33,10 @@
   >>
   \header { breakbefore = #(break-before?) }
   \layout { #(define tweak-key (*current-piece*))  }
-  \midi { \tempo 4 = 104 }
+  
+  \midi {
+    \tempo 4 = 104
+    }
+
+
 }

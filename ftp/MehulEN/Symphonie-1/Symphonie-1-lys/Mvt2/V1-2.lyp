@@ -1,4 +1,4 @@
-﻿\version "2.11.49"      %Méhul - Symphonie 1 solm  %Violon1 - 2e mvt
+﻿\version "2.26.0"      %Méhul - Symphonie 1 solm  %Violon1 - 2e mvt
  
 \relative c''{
 \clef treble
@@ -97,7 +97,7 @@ bes,4( ~ bes16 a bes c)
 des8( c16 des ees8) des
 des4( c8) r
 bes4( ~ bes16 a bes c)
-des8[ \times 2/3 {f16( ees des)]} c8 f32( ees des c)
+des8[ \tuplet 3/2 {f16( ees des)]} c8 f32( ees des c)
 bes8 aes16( ges f8) a
 a4( bes8) \bar "||" \mark #8 r      %%% H 92
 \BAkey \BAstringTempo R2
@@ -115,18 +115,18 @@ r4 r8 f,
 bes( a c bes)
 ees4( d8 c)
 bes( a g a)
-bes d bes \bar "||" \mark #9 \times 2/3 {f16\ff f f}             %%% I 108
-<a f'>8 \times 2/3 {f16 f f} <bes e>8 \times 2/3 {f16 f f}
-<f ees'!>4 r8 \times 2/3 {f16 f f}
-<a f'>8 \times 2/3 {f16 f f} <bes e>8 \times 2/3 {f16 f f}
-<f ees'!>4 r8 \times 2/3 {f16 f f}
-<f ees'>4 r8 \times 2/3 {f16 f f}
+bes d bes \bar "||" \mark #9 \tuplet 3/2 {f16\ff f f}             %%% I 108
+<a f'>8 \tuplet 3/2 {f16 f f} <bes e>8 \tuplet 3/2 {f16 f f}
+<f ees'!>4 r8 \tuplet 3/2 {f16 f f}
+<a f'>8 \tuplet 3/2 {f16 f f} <bes e>8 \tuplet 3/2 {f16 f f}
+<f ees'!>4 r8 \tuplet 3/2 {f16 f f}
+<f ees'>4 r8 \tuplet 3/2 {f16 f f}
 <f ees'>4 r
 R2 * 4
 %
 %
 \tag #'partie \pageTurn
-r4 ees'8-> ~ \times 2/3 {ees16 des c}
+r4 ees'8-> ~ \tuplet 3/2 {ees16 des c}
 bes8( a) r4
 r4 r8 f(
 bes a c bes)
@@ -136,14 +136,14 @@ e( ees d) f(
 bes a c bes)
 ees4( d8 c)
 bes( aes g a)
-bes d bes \bar "||" \mark #11 \times 2/3 {r16 f( g)}         %%% K 129
-\times 4/6 {a( g a bes a bes)} \times 4/6 {c( a bes c d e)}
-\times 4/6 {f( e f) r e( f)} \times 4/6 {r e( f g aes a)}
-bes4( ~ \times 4/6 {bes16 fis g d ees c)}
+bes d bes \bar "||" \mark #11 \tuplet 3/2 {r16 f( g)}         %%% K 129
+\tuplet 6/4 {a( g a bes a bes)} \tuplet 6/4 {c( a bes c d e)}
+\tuplet 6/4 {f( e f) r e( f)} \tuplet 6/4 {r e( f g aes a)}
+bes4( ~ \tuplet 6/4 {bes16 fis g d ees c)}
 bes4( a8) f'
 ees d c bes
 a g f ees
-\times 4/6 {d16( c d ees e f)} \times 4/6 {g( a bes b c ees)}
+\tuplet 6/4 {d16( c d ees e f)} \tuplet 6/4 {g( a bes b c ees)}
 d4( c8) c16.(\> b32)\!
 b4( c8) ees16.(\> d32)\!
 d4( ees8) ges16.(\> f32)\!

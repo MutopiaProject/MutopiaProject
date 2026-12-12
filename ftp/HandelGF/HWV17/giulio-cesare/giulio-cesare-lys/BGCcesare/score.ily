@@ -30,11 +30,15 @@
     indent = \noindent
     \context {
       \Staff
-      \remove "Axis_group_engraver"
-      \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'() 
+      \RemoveEmptyStaves
+      \override Beam.auto-knee-gap = #'() 
     }
     #(define tweak-key (*current-piece*))
   }
-  \midi {\tempo 4 = 108}
+  
+  \midi {
+    \tempo 4 = 108
+    }
+
+
 }
