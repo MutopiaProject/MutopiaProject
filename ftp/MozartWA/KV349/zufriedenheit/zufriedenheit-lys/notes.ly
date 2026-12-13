@@ -18,8 +18,8 @@ Voice =  \relative c'' {
   R2.*5 |
   %6
   r4 r8 r4 d8 | \slurDashed  d[( b)] g  e[( c')] a |
-   fis[( d')] c b4 b8 |
-   a[( d)] a \slurSolid \grace a16( \slurDashed   g8)[( fis)] e |
+  fis[( d')] c b4 b8 |
+  a[( d)] a \slurSolid \grace a16( \slurDashed   g8)[( fis)] e |
   %10
   d4 r8 r4 d'8 |
   a4 a8 \slurSolid  b[( a)] b |
@@ -27,9 +27,9 @@ Voice =  \relative c'' {
   fis4 fis8 \slurDashed  g[( a)] b |
   a4 r8 r4 a8 |
   %15
-   b[( g)] b  c[( a)] c |
-   d[( b)] d e4 e8 |
-   d[( b)] g  e[( a)] c |
+  b[( g)] b  c[( a)] c |
+  d[( b)] d e4 e8 |
+  d[( b)] g  e[( a)] c |
   \slurSolid g4.~  g8[( b)] a |
   g4 r8 r4 r8 | R2.*2 |
   %22
@@ -111,5 +111,5 @@ Mand =  \relative c''' {
   b16 d g <<{g g g} {b, b b}>> a d fis <<{fis fis fis} {a, a a}>> |
   g' fis e d c b <e c>8[ r <fis a,>] |
   %22
-  <<{g g g g4} {b,8 b b b4}>>  
+  <<{g g g g4} {b,8 b b b4}>>
 }

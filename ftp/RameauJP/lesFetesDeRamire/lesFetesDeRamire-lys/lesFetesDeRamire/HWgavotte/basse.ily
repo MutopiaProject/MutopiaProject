@@ -18,4 +18,4 @@ R1*3 |
 
 r2 fad4 sol |
 la re la la, |
-re2 
+re2

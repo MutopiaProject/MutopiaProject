@@ -3,21 +3,30 @@ fad re si2 la4 |
 re sol2 fad4 |
 si4. si8 dod' la re'4 ~|
 re' dod' re' fad8 mi |
-%{%}<< { la4. si8 dod' re' mi' si | dod'[ la] }
-\\ { re mi fad sold la4 la, | r } >> la, sold, dod |
 %{%}<<
-{ la re'2 dod'4 |
-  fad4. fad8 sold mi la4 ~|
-  la8 sold la si dod' re' mi' sol |
-  re'4. mi'8 \clef "treble" fad' sol' la' mi' |
-  fad'4 }
-\\ { r fad mi la |
-     r re2 dod4 |
-     si,2 la,4 r |
-     fad8 si la sol re'4 dod' |
-     re' } >> \clef "bass" re dod fad |
-%{%}<< { \clef "treble" re' sol'2 fad'4 | }
-\\ { r si la re' |} >>
+  { la4. si8 dod' re' mi' si | dod'[ la] }
+  \\ { re mi fad sold la4 la, | r }
+>> la, sold, dod |
+%{%}<<
+  {
+    la re'2 dod'4 |
+    fad4. fad8 sold mi la4 ~|
+    la8 sold la si dod' re' mi' sol |
+    re'4. mi'8 \clef "treble" fad' sol' la' mi' |
+    fad'4
+  }
+  \\ {
+    r fad mi la |
+    r re2 dod4 |
+    si,2 la,4 r |
+    fad8 si la sol re'4 dod' |
+    re'
+  }
+>> \clef "bass" re dod fad |
+%{%}<<
+  { \clef "treble" re' sol'2 fad'4 | }
+  \\ { r si la re' |}
+>>
 \clef "bass" sol sol2 fad4 |
 mi2 re4. mi8 |
 fad4 re la la, |
@@ -31,26 +40,36 @@ re'' sol''2 fad''4 |
 si''4. dod'''16 si'' dod'''8 la'' re''' fad'' |
 sol'' mi'' la'' sol'' fad'' re'' fad'' sold'' |
 %{%}<<
-{ la'' mi'' la''2 sold''4 |
-  la'' r8 la'' sold''4 dod''' |
-  r8 dod''' si'' la'' sold'' si'' mi''4 |
-  r8 la'' re'''2 dod'''4 |
-  si''2 la'' | }
-\\ { la'4. si'8 dod'' re'' mi'' si' |
-     dod'' la' fad''2 mi''4 |
-     la' re''2 dod''4 |
-     fad''4. sold''16 fad'' sold''8 mi'' la''4 ~|
-     la''8 re'' sol''4 ~ sol''8 sol'' fad'' mi'' |} >>
+  {
+    la'' mi'' la''2 sold''4 |
+    la'' r8 la'' sold''4 dod''' |
+    r8 dod''' si'' la'' sold'' si'' mi''4 |
+    r8 la'' re'''2 dod'''4 |
+    si''2 la'' |
+  }
+  \\ {
+    la'4. si'8 dod'' re'' mi'' si' |
+    dod'' la' fad''2 mi''4 |
+    la' re''2 dod''4 |
+    fad''4. sold''16 fad'' sold''8 mi'' la''4 ~|
+    la''8 re'' sol''4 ~ sol''8 sol'' fad'' mi'' |
+  }
+>>
 \clef "bass" re4. mi8 fad sol la mi |
 fad re si2 la4 |
 re sol2 fad4 |
 si4. si8 dod' la re'4 ~|
 re' dod' re'4. \clef "treble" fad''8 |
 %{%}<<
-{ sol'' mi'' la'' sol'' fad'' re'' la''4 ~|
-  la'' sold'' la''8 dod''' re''' si'' }
-\\ { r2 r4 r8 dod'' |
-     re'' si' mi'' re'' dod'' la' fad'' sold'' } >>|
+  {
+    sol'' mi'' la'' sol'' fad'' re'' la''4 ~|
+    la'' sold'' la''8 dod''' re''' si''
+  }
+  \\ {
+    r2 r4 r8 dod'' |
+    re'' si' mi'' re'' dod'' la' fad'' sold''
+  }
+>>|
 \clef "bass" la,4. si,8 dod re mi si, |
 dod la, re2 dod4 |
 la, re2 dod4 |

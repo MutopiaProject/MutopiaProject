@@ -38,4 +38,4 @@ sold'2 -\prall la'8 si' |
 si'2 si'8 dod'' |
 \appoggiatura dod'' re''4 \appoggiatura dod''8 si'4 mi'' |
 \appoggiatura re''8 dod''4 fad''4. sol''8 |
-red''4 
+red''4

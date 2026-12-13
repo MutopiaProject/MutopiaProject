@@ -9,9 +9,9 @@ BassNotes = \relative c {
 
   \autoBeamOff
   \key d \major
-  \time 4/4 
-  \clef bass	
-  
+  \time 4/4
+  \clef bass
+
   R1*3 |
   d4. fis8 g d r4 |
   % 5
@@ -98,7 +98,7 @@ BassNotes = \relative c {
   % 50
   b[ gis] a d, e e r8 e |
   % 51
-  cis4 a4 r2 | 
+  cis4 a4 r2 |
   r4 r8 cis'8 d a r8 cis |
   % 53
   d a r8 cis16 cis d8 a r8 cis16 cis |
@@ -119,7 +119,7 @@ BassNotes = \relative c {
   % 65
   b fis r8 ais16 ais b8 fis r8 ais16 ais |
   % 66
-  b4 b, r2 | 
+  b4 b, r2 |
   r2 b'4 b4 |
   % 68
   cis4. cis8 d4 d,4 |
@@ -173,172 +173,171 @@ BassNotes = \relative c {
   % 93
   g2. g4 |
   % 94
-  d1-\fermata \bar "|." 
+  d1-\fermata \bar "|."
 }
 
 BassLyrics = \lyricmode {
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	The king -- dom of this world is be -- come
-	the king -- dom of our Lord and of His Christ, and of His Christ.
-	And He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
-	And He shall reign, and He shall reign for -- ev -- er, for -- ev -- er, for -- ev -- er,
-	for -- ev -- er and ev -- er,
-	for -- ev -- er, for -- ev -- er and ev -- er.
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	King of Kings, and Lord of Lords.
-	And He shall reign for -- ev -- er and ev -- er.
-	And He shall reign for -- ev -- er and ev -- er.
-	King of Kings, for -- ev -- er and ev -- er, and Lord of Lords.
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
-	King of Kings, and Lord of Lords.
-	King of Kings, and Lord of Lords.
-	And He shall reign for -- ev -- er, for -- ev -- er and ev -- er,
-	for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! 
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  The king -- dom of this world is be -- come
+  the king -- dom of our Lord and of His Christ, and of His Christ.
+  And He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
+  And He shall reign, and He shall reign for -- ev -- er, for -- ev -- er, for -- ev -- er,
+  for -- ev -- er and ev -- er,
+  for -- ev -- er, for -- ev -- er and ev -- er.
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  King of Kings, and Lord of Lords.
+  And He shall reign for -- ev -- er and ev -- er.
+  And He shall reign for -- ev -- er and ev -- er.
+  King of Kings, for -- ev -- er and ev -- er, and Lord of Lords.
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
+  King of Kings, and Lord of Lords.
+  King of Kings, and Lord of Lords.
+  And He shall reign for -- ev -- er, for -- ev -- er and ev -- er,
+  for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
 
 }
 
 BassGermanLyrics = \lyricmode {
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
 
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	
-	denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
-	
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	
-	denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
-	
-	Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	
-	%25
-	denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
-	Hal -- le -- lu -- jah, hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah, hal -- le -- lu -- jah!
-	
-	%33
-	Das Kö -- nig -- reich der Welt
-	ist fort -- an
-	das Kö -- nig -- reich des Herrn
-	und sei -- nes Christ,
-	und sei -- nes Christ,
-	und er re -- giert auf im -- mer und e -- wig,
-	
-	
-	auf im -- mer und e -- wig,
-	%45
-	und er re -- giert, und er re -- giert 
-	auf e -- wig, auf im -- mer und e -- wig,
-	auf im -- mer und e -- wig,
-	auf e -- wig, auf im -- mer und e -- wig,
-	
-	auf e -- wig
-	und e -- wig,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	%58
-	auf e -- wig
-	und e -- wig,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	%61
-	auf e -- wig
-	und e -- wig,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	%64
-	auf e -- wig
-	und e -- wig,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	auf e -- wig
-	und e -- wig,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	
-	und er re -- giert 
-	auf im -- mer und e -- wig,
-	
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
 
-	und er re -- giert 
-	auf im -- mer und e -- wig,
-	
-	Herr der Herrn,
-	auf e -- wig
-	und e -- wig
-	
-	der Wel -- ten Gott,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	und er re -- giert auf e -- wig, auf im -- mer und e -- wig,
-	
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	
-	und er re -- giert 
-	auf e -- wig, 
-	auf im -- mer und e -- wig,
-	
-	auf e -- wig
-	und e -- wig
-	auf e -- wig
-	und e -- wig
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja!
-	Hal -- le -- lu -- ja!
+
+  denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+
+  denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+
+  Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+
+  %25
+  denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+  Hal -- le -- lu -- jah, hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah, hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah, hal -- le -- lu -- jah!
+
+  %33
+  Das Kö -- nig -- reich der Welt
+  ist fort -- an
+  das Kö -- nig -- reich des Herrn
+  und sei -- nes Christ,
+  und sei -- nes Christ,
+  und er re -- giert auf im -- mer und e -- wig,
+
+
+  auf im -- mer und e -- wig,
+  %45
+  und er re -- giert, und er re -- giert
+  auf e -- wig, auf im -- mer und e -- wig,
+  auf im -- mer und e -- wig,
+  auf e -- wig, auf im -- mer und e -- wig,
+
+  auf e -- wig
+  und e -- wig,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  %58
+  auf e -- wig
+  und e -- wig,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  %61
+  auf e -- wig
+  und e -- wig,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  %64
+  auf e -- wig
+  und e -- wig,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  auf e -- wig
+  und e -- wig,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  Herr der Herrn,
+  der Wel -- ten Gott,
+
+  und er re -- giert
+  auf im -- mer und e -- wig,
+
+
+  und er re -- giert
+  auf im -- mer und e -- wig,
+
+  Herr der Herrn,
+  auf e -- wig
+  und e -- wig
+
+  der Wel -- ten Gott,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  und er re -- giert auf e -- wig, auf im -- mer und e -- wig,
+
+  Herr der Herrn,
+  der Wel -- ten Gott,
+  Herr der Herrn,
+  der Wel -- ten Gott,
+
+  und er re -- giert
+  auf e -- wig,
+  auf im -- mer und e -- wig,
+
+  auf e -- wig
+  und e -- wig
+  auf e -- wig
+  und e -- wig
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja!
+  Hal -- le -- lu -- ja!
 }
 
 Bass = <<
- 
+
   \context Voice = Bass \BassNotes
   \new Lyrics  \lyricsto Bass  {  \BassLyrics } %\set stanza = "English"
-  \new Lyrics  \lyricsto Bass  { \BassGermanLyrics } %\set stanza = "German"  
+  \new Lyrics  \lyricsto Bass  { \BassGermanLyrics } %\set stanza = "German"
 >>
-

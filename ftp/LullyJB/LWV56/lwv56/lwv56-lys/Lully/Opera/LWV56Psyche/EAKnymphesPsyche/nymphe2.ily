@@ -50,4 +50,3 @@ sol'4 sol'8 sol'8 do''8 do''16 si'16 la'8 sol'8 |
 fad'8 fad'8 r4 si'4 r8 si'16 si'16 |
 sol'4 r8 sol'8 sol'8 fad'8 |
 sol'4 r4 r4 |
-

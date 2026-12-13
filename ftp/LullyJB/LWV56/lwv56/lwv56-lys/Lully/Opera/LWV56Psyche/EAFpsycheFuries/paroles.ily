@@ -4,7 +4,7 @@ quand je vous au -- rai dit ma pei -- ne sans é -- ga -- le
 vous plain -- drez a -- vec moi le mal -- heur de mes jours.
 
 Ah lais -- sez "-vous" tou -- cher à mes tris -- tes dou -- leurs
-je ne viens point dans vos de -- meu -- res som -- bres 
+je ne viens point dans vos de -- meu -- res som -- bres
 trou -- bler le si -- len -- ce des om -- bres
 j'y viens par -- ler de mes mal -- heurs.
 

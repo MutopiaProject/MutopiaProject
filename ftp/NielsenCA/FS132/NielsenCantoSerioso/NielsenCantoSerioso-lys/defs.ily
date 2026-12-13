@@ -4,11 +4,11 @@ pocorall = \markup {\italic {poco rall.} }
 sempref = \markup {\italic sempre \dynamic f}
 
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score . RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \bold $markp }
-#})
+               #{
+                 \once \override Score . RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \bold $markp }
+               #})
 
 outline =
 {
@@ -45,4 +45,3 @@ midiOutline =
 {
   \tempo 4=52
 }
-

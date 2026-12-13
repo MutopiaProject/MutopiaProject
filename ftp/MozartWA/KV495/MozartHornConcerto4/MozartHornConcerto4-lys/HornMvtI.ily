@@ -159,7 +159,7 @@ hornMvtI = \relative c''
   R1*2 |
   r4 g'\p^\solo g' g |
   \times 2/3 {g8( a g)} \times 2/3 {f( g f)}
-    \times 2/3 {e( f e)} \times 2/3 {d( e d)} |
+  \times 2/3 {e( f e)} \times 2/3 {d( e d)} |
   \once \override Staff.DynamicText #'self-alignment-X = #LEFT
   c1\pConEspressione |
   e |
@@ -246,4 +246,3 @@ hornMvtI = \relative c''
   c,4 r c' r |
   c2 r |
 }
-

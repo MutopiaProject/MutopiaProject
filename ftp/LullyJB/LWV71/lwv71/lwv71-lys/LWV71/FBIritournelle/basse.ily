@@ -6,4 +6,4 @@ sol,2. |
 fa,2. |
 mib,2. |
 re,2. |
-sol,4 
+sol,4

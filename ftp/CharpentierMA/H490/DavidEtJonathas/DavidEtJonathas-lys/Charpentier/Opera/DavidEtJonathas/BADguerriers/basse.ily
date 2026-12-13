@@ -95,7 +95,7 @@ mi4 mi fad |
 sol4. sol8 fad mi |
 re4 re'4. re'8 |
 dod'4 re' si |
-la8 fad fad4. sol8 
+la8 fad fad4. sol8
 la4. la8 sol fad |
 mi4 mi4. fad8 |
 sol2 fad8 mi |

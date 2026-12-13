@@ -604,7 +604,7 @@ SgMcFagottoII = \relative c,{
 
 voiceSgMcFagottoI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Fagotto" I}}
@@ -616,7 +616,7 @@ voiceSgMcFagottoI = \new Voice {
 
 voiceSgMcFagottoII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Fagotto" II}}

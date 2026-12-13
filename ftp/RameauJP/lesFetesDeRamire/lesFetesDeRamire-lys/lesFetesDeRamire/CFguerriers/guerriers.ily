@@ -13,4 +13,4 @@ mi'4 fad'8 |
 fad' sol'16 [ fad' ] mi' [ re' ]|
 mi'8 la re' |
 fad'4 mi'16 [ re' ]|
-re'4 
+re'4

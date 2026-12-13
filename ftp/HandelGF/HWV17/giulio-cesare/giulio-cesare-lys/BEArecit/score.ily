@@ -18,10 +18,13 @@
     scenedescr = \markup \center-align {
       \line { Gabinetto. }
       \line { \smallCaps Cleopatra con seguito, di Egizii damigelli, }
-      \line { poi \smallCaps Nireno, e dopo \smallCaps Tolomeo con guardie. } }
+      \line { poi \smallCaps Nireno, e dopo \smallCaps Tolomeo con guardie. }
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*))  }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi { \tempo 4 = 120 }
 }

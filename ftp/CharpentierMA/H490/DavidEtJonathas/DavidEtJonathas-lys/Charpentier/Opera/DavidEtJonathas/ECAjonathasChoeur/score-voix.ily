@@ -15,7 +15,7 @@
       >> \includeLyrics "paroles4"
     >>
     \newHaraKiriStaff \withLyrics <<
-      \characterName \markup Jonathas 
+      \characterName \markup Jonathas
       \global \clef "vdessus" \includeNotes "jonathas"
     >> \includeLyrics "paroles"
   >>

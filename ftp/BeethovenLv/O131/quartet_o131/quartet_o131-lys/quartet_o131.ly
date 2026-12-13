@@ -60,286 +60,286 @@ Thanks -- W.O., Aug 2005
 \include "7violoncello.ly"
 
 \paper {
-	raggedbottom = ##f
-	raggedlastbottom = ##f
-	linewidth = 7.12 \in
+  raggedbottom = ##f
+  raggedlastbottom = ##f
+  linewidth = 7.12 \in
 }
-	
+
 \book {
-	\header { \include "header.ly" }
-	
-	\score {
-	    \simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.instrument = \markup { "Violino I." }
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mIbarlines
-					\mIspacing
-					\new Voice { \mIViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.instrument = \markup { "Violino II." }
-					\set Staff.midiInstrument = #"violin"
-					\mIbarlines
-					\new Voice { \mIViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.instrument = \markup { "Viola." }
-					\set Staff.midiInstrument = #"violin"
-					\mIbarlines
-					\new Voice { \mIViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.instrument = \markup { "Violoncello." }
-					\set Staff.midiInstrument = #"cello"
-					\mIbarlines
-					\new Voice { \mICello }
-				>>
-			>>
-	    }
-	
-	    \layout { 
-	    	\context { \Score \override InstrumentName #'space-alist = #'((left-edge . (extra-space . 2.3))) }
-	    }
-	    
-	    \midi { \tempo 4 = 70 }
-	}
-	
-	%%% MOVEMENT II %%%
-	
-	\score {
-	    \simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mIIbarlines
-					\mIIspacing
-					\new Voice { \mIIViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIIbarlines
-					\new Voice { \mIIViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIIbarlines
-					\new Voice { \mIIViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mIIbarlines
-					\new Voice { \mIICello }
-				>>
-			>>
-	    }
-	
-	    \layout { 
-	    	\context { \Score \override InstrumentName #'space-alist = #'((left-edge . (extra-space . 2.3))) }
-	    }
-	    
-	    \midi { \tempo 4 = 180 }
-	}
-	
-	%%% MOVEMENT III %%%
-	
-	\score {
-	    \simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mIIIbarlines
-					\mIIIspacing
-					\new Voice { \mIIIViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIIIbarlines
-					\new Voice { \mIIIViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIIIbarlines
-					\new Voice { \mIIIViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mIIIbarlines
-					\new Voice { \mIIICello }
-				>>
-			>>
-	    }
-	
-	    \layout { }
-	    
-	    \midi { \tempo 4 = 110 }
-	}
-	
-	%%% MOVEMENT IV %%%
+  \header { \include "header.ly" }
 
-	\score {
-	    \simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mIVbarlines
-					\mIVspacing
-					\new Voice { \mIVViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIVbarlines
-					\new Voice { \mIVViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mIVbarlines
-					\new Voice { \mIVViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mIVbarlines
-					\new Voice { \mIVCello }
-				>>
-			>>
-	    }
-	
-	    \layout { }
-	    
-	    \midi { \tempo 4 = 50 }
-	}
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.instrument = \markup { "Violino I." }
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mIbarlines
+          \mIspacing
+          \new Voice { \mIViolinOne }
+        >>
 
-	%%% MOVEMENT V %%%
-	
-	\score {
-		\simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mVbarlines
-					\mVspacing
-					\new Voice { \mVViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVbarlines
-					\new Voice { \mVViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVbarlines
-					\new Voice { \mVViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mVbarlines
-					\new Voice { \mVCello }
-				>>
-			>>
-	    }
-	
-	    \layout {  }
-	    
-	    \midi { \tempo 2 = 235 }
-	}
-	
-	%%% MOVEMENT VI %%%
-	
-	\score {
-		\simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mVIbarlines
-					\mVIspacing
-					\new Voice { \mVIViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVIbarlines
-					\new Voice { \mVIViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVIbarlines
-					\new Voice { \mVIViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mVIbarlines
-					\new Voice { \mVICello }
-				>>
-			>>
-	    }
-	
-	    \layout { }
-	    
-	    \midi { \tempo 4 = 38 }
-	}
-	
-	%%% MOVEMENT VII %%%
-	
-	\score {
-	    \simultaneous {
-			\new StaffGroup <<
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\parameters
-					\mVIIbarlines
-					\mVIIspacing
-					\mVIIkeychange
-					\new Voice { \mVIIViolinOne }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVIIkeychange
-					\new Voice { \mVIIViolinTwo }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"violin"
-					\mVIIkeychange
-					\new Voice { \mVIIViola }
-				>>
-				
-				\new Staff <<
-					\set Staff.midiInstrument = #"cello"
-					\mVIIkeychange
-					\new Voice { \mVIICello }
-				>>
-			>>
-	    }
-	
-	    \layout {
-	    	\context { \RemoveEmptyStaffContext }
-	    }
-	    
-	    \midi { \tempo 2 = 122 }
-	}
+        \new Staff <<
+          \set Staff.instrument = \markup { "Violino II." }
+          \set Staff.midiInstrument = #"violin"
+          \mIbarlines
+          \new Voice { \mIViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.instrument = \markup { "Viola." }
+          \set Staff.midiInstrument = #"violin"
+          \mIbarlines
+          \new Voice { \mIViola }
+        >>
+
+        \new Staff <<
+          \set Staff.instrument = \markup { "Violoncello." }
+          \set Staff.midiInstrument = #"cello"
+          \mIbarlines
+          \new Voice { \mICello }
+        >>
+      >>
+    }
+
+    \layout {
+      \context { \Score \override InstrumentName #'space-alist = #'((left-edge . (extra-space . 2.3))) }
+    }
+
+    \midi { \tempo 4 = 70 }
+  }
+
+%%% MOVEMENT II %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mIIbarlines
+          \mIIspacing
+          \new Voice { \mIIViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIIbarlines
+          \new Voice { \mIIViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIIbarlines
+          \new Voice { \mIIViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mIIbarlines
+          \new Voice { \mIICello }
+        >>
+      >>
+    }
+
+    \layout {
+      \context { \Score \override InstrumentName #'space-alist = #'((left-edge . (extra-space . 2.3))) }
+    }
+
+    \midi { \tempo 4 = 180 }
+  }
+
+%%% MOVEMENT III %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mIIIbarlines
+          \mIIIspacing
+          \new Voice { \mIIIViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIIIbarlines
+          \new Voice { \mIIIViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIIIbarlines
+          \new Voice { \mIIIViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mIIIbarlines
+          \new Voice { \mIIICello }
+        >>
+      >>
+    }
+
+    \layout { }
+
+    \midi { \tempo 4 = 110 }
+  }
+
+%%% MOVEMENT IV %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mIVbarlines
+          \mIVspacing
+          \new Voice { \mIVViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIVbarlines
+          \new Voice { \mIVViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mIVbarlines
+          \new Voice { \mIVViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mIVbarlines
+          \new Voice { \mIVCello }
+        >>
+      >>
+    }
+
+    \layout { }
+
+    \midi { \tempo 4 = 50 }
+  }
+
+%%% MOVEMENT V %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mVbarlines
+          \mVspacing
+          \new Voice { \mVViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVbarlines
+          \new Voice { \mVViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVbarlines
+          \new Voice { \mVViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mVbarlines
+          \new Voice { \mVCello }
+        >>
+      >>
+    }
+
+    \layout {  }
+
+    \midi { \tempo 2 = 235 }
+  }
+
+%%% MOVEMENT VI %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mVIbarlines
+          \mVIspacing
+          \new Voice { \mVIViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVIbarlines
+          \new Voice { \mVIViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVIbarlines
+          \new Voice { \mVIViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mVIbarlines
+          \new Voice { \mVICello }
+        >>
+      >>
+    }
+
+    \layout { }
+
+    \midi { \tempo 4 = 38 }
+  }
+
+%%% MOVEMENT VII %%%
+
+  \score {
+    \simultaneous {
+      \new StaffGroup <<
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \parameters
+          \mVIIbarlines
+          \mVIIspacing
+          \mVIIkeychange
+          \new Voice { \mVIIViolinOne }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVIIkeychange
+          \new Voice { \mVIIViolinTwo }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"violin"
+          \mVIIkeychange
+          \new Voice { \mVIIViola }
+        >>
+
+        \new Staff <<
+          \set Staff.midiInstrument = #"cello"
+          \mVIIkeychange
+          \new Voice { \mVIICello }
+        >>
+      >>
+    }
+
+    \layout {
+      \context { \RemoveEmptyStaffContext }
+    }
+
+    \midi { \tempo 2 = 122 }
+  }
 }

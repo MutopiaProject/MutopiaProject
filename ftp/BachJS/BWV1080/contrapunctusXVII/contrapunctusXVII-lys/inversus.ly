@@ -4,9 +4,9 @@
 
 % Inversus midi file %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\score{<<	
-	\keepWithTag #'inversus \music
-	>>
-	\midi{\tempo 4=110}
+\score{
+  <<
+    \keepWithTag #'inversus \music
+  >>
+  \midi{\tempo 4=110}
 }
-

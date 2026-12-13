@@ -7,8 +7,10 @@
           sol'2 ~ sol'32 la' sib' do'' re'' mi'' fad'' sol'' |
           sol'2 ~ sol'32 la' sib' do'' re'' mi'' fad'' sol'' |
           sol'2 ~ sol'32 la' sib' do'' re'' mi'' fad'' sol'' |
-          sol'4 << { sib' \mordent sib' | sib' -\prall la' } \\
-                   { sol' sol' | sol' fad' } >> r |
+          sol'4 <<
+            { sib' \mordent sib' | sib' -\prall la' } \\
+            { sol' sol' | sol' fad' }
+          >> r |
           re''16 do'' si' do'' re''8 fa' re'' fa' |
           fa'4 -\prall mi' r |
           do''16 sib' la' sib' do''8 mib' do'' mib' |
@@ -43,8 +45,10 @@
           <si re' fa'>2 sol'32 la' si' do'' re'' mib'' fa'' sol'' |
           <do' mib'>2 sol'32 la' si' do'' re'' mib'' fa'' sol'' |
           <si re' fa'>2 sol'32 la' si' do'' re'' mib'' fa'' sol'' |
-          r4 << { mib'\mordent mib' | mib' -\prall re' } \\
-                { do' do' | do' si } >> r |
+          r4 <<
+            { mib'\mordent mib' | mib' -\prall re' } \\
+            { do' do' | do' si }
+          >> r |
           sol'16 do' si do' mi' do' si do' sol' do' si do' |
           lab' do' si do' fa' do' si do' lab' do' si do' |
           sol' do' si do' mi' do' si do' sol' do' si do' |
@@ -82,8 +86,10 @@
           sol' -\prall fad' r |
           sol' fa' -\prall mi'8 r |
           mi'4 re' -\prall dod'8 r |
-          << { re'8 la mi' la fa' la | fa'2 ( mi'8 )-\prall } \\
-             { s4 dod' re' | re'2 ( dod'8 )} >> r |
+          <<
+            { re'8 la mi' la fa' la | fa'2 ( mi'8 )-\prall } \\
+            { s4 dod' re' | re'2 ( dod'8 )}
+          >> r |
           dod'' ( mi'' ) mi'' ( sol'' ) dod'' ( mi'' )|
           \repeat unfold 12 <la re' fa'>16 |
           re''8 ( fa'' ) fa'' ( la'' ) re'' ( fa'' )|

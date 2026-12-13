@@ -4,10 +4,10 @@ IIILute = \relative c'' {
   \key f \major
   \time 3/8
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 16) . (6))
-      ((1 . 32) . (4 4 4))
-    )))
+                                   (end . (
+                                            ((1 . 16) . (6))
+                                            ((1 . 32) . (4 4 4))
+                                            )))
 
   \set Score.skipBars = ##t
 
@@ -123,7 +123,7 @@ IIILute = \relative c'' {
   % 304
   <d, f a>4._\markup{\italic "Arpeggio"} |
   <cis e a> | <d f a> | <cis e a> |
-%{
+  %{
   d,16 f a f d f |
   % 305
   cis e a e cis e |
@@ -131,7 +131,7 @@ IIILute = \relative c'' {
   d f a f d f |
   % 307
   cis e a e cis e |
-%}
+  %}
   % 308
   d8 r r |
   % 309

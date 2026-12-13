@@ -12,9 +12,10 @@
     \wordwrap {
       Marc-Antoine Charpentier (1643-1704),
       \italic {
-        David et Jonathas, Tragedie mise En musique par M.r 
+        David et Jonathas, Tragedie mise En musique par M.r
         Charpentier Et Representée sur le Theatre du College de
-        Louis le Grand le XXV. fevrier 1688. }
+        Louis le Grand le XXV. fevrier 1688.
+      }
       Recueilli par Philidor Laisné en 1690.
       \with-url #"http://gallica.bnf.fr/notice?N=FRBNF39618321"
       \tiny \typewriter "http://gallica.bnf.fr"
@@ -25,7 +26,8 @@
       \italic {
         David et Jonathas, tragedie en musique, qui sera
         representée sur le théatre du college de Louis le Grand,
-        le XXVIII. février }
+        le XXVIII. février
+      }
       Collège de Louis-le-Grand (Paris).
       \with-url #"http://gallica.bnf.fr/notice?N=FRBNF33336938"
       \tiny \typewriter "http://gallica.bnf.fr"
@@ -48,11 +50,11 @@
 %%% Title page
   \markup \null
   \pageBreak
-  
+
 %%% notes
   \markup \null
   \pageBreak
-  
+
 %%% Table of contents
   \markuplines \table-of-contents
 }
@@ -95,12 +97,12 @@
   \sceneDescription \markup \smallCaps { Saül, La Pythonisse }
   \pieceToc \markup { Saül, la Pythonisse }
   \includeScore "ABAsaulPythonisse"
-  
+
   \scene "Scène III"
   \sceneDescription \markup \smallCaps { La Pythonisse }
   \pieceToc \markup { La Pythonisse : \italic { Retirez-vous, affreux Tonnerre. } }
   \includeScore "ACApythonisse"
-  
+
   \scene "Scène IV"
   \sceneDescription \markup \smallCaps { L'Ombre de Samuel, Saül, La Pythonisse }
   \pieceToc \markup { L'Ombre de Samuel, Saül }
@@ -110,13 +112,13 @@
   \sceneDescription \markup \smallCaps { Saül, La Pythonisse }
   \pieceToc \markup { Saül : \italic { Est-ce assez ? ai-je enfin épuisé ta colère ? } }
   \includeScore "AEAsaulPythonisse"
-  
+
   \actEnd \markup { FIN DU PROLOGUE }
 }
 
 \bookpart {
   \resetHeaders
-  
+
   \markuplines {
     \act "DAVID ET JONATAS"
     \scene "TRAGÉDIE"
@@ -141,8 +143,10 @@
         \line { \smallCaps David, persécuté par Saül. }
         \line { \smallCaps Achis, Roi des Philistins. }
         \line { \smallCaps Joadab, un des chefs de l'armée des Philistins, ennemi de David. }
-        \line { Troupe de guerriers et de captifs, de peuple et de 
-                pasteurs que David a délivrés. }
+        \line {
+          Troupe de guerriers et de captifs, de peuple et de
+          pasteurs que David a délivrés.
+        }
         \line { Chœur de la suite de Saül, d'Achis, de David, de Jonathas et de Joadab. }
       }
     }
@@ -250,8 +254,10 @@
   \sceneDescription \markup \wordwrap-center \smallCaps {
     David, Jonathas, troupes de la suite de l'un et de l'autre.
   }
-  \pieceToc \markup { Jonathas, David, chœur :
-                      \italic { À votre bras vainqueur rien ne peut résister } }
+  \pieceToc \markup {
+    Jonathas, David, chœur :
+    \italic { À votre bras vainqueur rien ne peut résister }
+  }
   \includeScore "CCAdavidJonathas"
   \markup { [Il manque deux pages manuscrites.] }
   \actEnd \markup { FIN DU DEUXIÈME ACTE }
@@ -283,11 +289,13 @@
   \includeScore "DBAsaul"
 
   \scene "Scène III"
-  \sceneDescription \markup \wordwrap-center \smallCaps { 
+  \sceneDescription \markup \wordwrap-center \smallCaps {
     Saül, Davis, Jonathas, Joadab, troupes...
   }
-  \pieceToc \markup { Jonathas, Saül, David :
-                      \italic { David peut-il attendre un regard favorable ? } }
+  \pieceToc \markup {
+    Jonathas, Saül, David :
+    \italic { David peut-il attendre un regard favorable ? }
+  }
   \includeScore "DCAjonathasDavidSaul"
   \pieceToc \markup { Saül, David, Jonathas : \italic { Ah ! plus tôt dès ce jour vange-moi d'un perfide. } }
   \includeScore "DCBjonathasDavidSaulJoadab"
@@ -372,8 +380,10 @@
   \sceneDescription \markup \wordwrap-center \smallCaps {
     Saül, Jonathas, troupe de gardes.
   }
-  \pieceToc \markup { Saül, Jonathas, chœur :
-                      \italic { Que vois-je ? quoi, je perds et mon fils et l'Empire ! } }
+  \pieceToc \markup {
+    Saül, Jonathas, chœur :
+    \italic { Que vois-je ? quoi, je perds et mon fils et l'Empire ! }
+  }
   \includeScore "FBAsaulJonathas"
   \noPageBreak \markup { [Il manque une page manuscrite.] }
 
@@ -388,8 +398,10 @@
   \sceneDescription \markup \wordwrap-center \smallCaps {
     Jonathas, David, troupes...
   }
-  \pieceToc \markup { David, Jonathas :
-                      \italic { Qu'on sauve Jonathas... allez... soins superflus ! } }
+  \pieceToc \markup {
+    David, Jonathas :
+    \italic { Qu'on sauve Jonathas... allez... soins superflus ! }
+  }
   \includeScore "FDAdavidJonathas"
   \pieceToc \markup { David, chœur : \italic { Jamais amour plus fidèle et plus tendre } }
   \includeScore "FDBdavidChoeur"
@@ -398,8 +410,10 @@
   \sceneDescription \markup \wordwrap-center \smallCaps {
     Saül blessé entre les bras des soldats, David, troupes...
   }
-  \pieceToc \markup { Saül, David :
-                      \italic { Vois traître, et reconnais ta nouvelle victime. } }
+  \pieceToc \markup {
+    Saül, David :
+    \italic { Vois traître, et reconnais ta nouvelle victime. }
+  }
   \includeScore "FEAdavidSaul"
 
   \scene "Scène dernière"
@@ -409,10 +423,12 @@
   \pieceTocTitle "Marche triomphante"
   \includeScore "FFAmarche"
   \pieceToc \markup {
-    Achis, David : \italic { Joignez à vos exploits l'honneur du diadème. } }
+    Achis, David : \italic { Joignez à vos exploits l'honneur du diadème. }
+  }
   \includeScore "FFBachisDavid"
   \pieceToc \markup {
-    Chœur : \italic { Du plus grands des héros chantons, chantons la gloire. } }
+    Chœur : \italic { Du plus grands des héros chantons, chantons la gloire. }
+  }
   \includeScore "FFCchoeur"
   \actEnd \markup { FIN DE LA TRAGÉDIE }
 }

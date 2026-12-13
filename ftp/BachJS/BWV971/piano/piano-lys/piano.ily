@@ -818,7 +818,7 @@ rightMvtII = \relative c'''
   a,32( g f16) g8~ g16 a bes cis~ cis d8 e16~ |
   e g, f\prall e f bes a\prall g a b32( cis d e f g) |
   f e d e f16 d \grace { c( } bes2)~ |
-  bes16 a32 g f g e16 \grace { e8( } a2)~ 
+  bes16 a32 g f g e16 \grace { e8( } a2)~
   a16 b32 cis d cis b a d16 bes a\prall g~ g32 a g fis g16. g32 |
   g16 e'8.~ e32 d cis d e d cis b a16 g~ g32 bes a g |
   f32 g f e f a cis,16 cis16( d) r8 r d'8~ |

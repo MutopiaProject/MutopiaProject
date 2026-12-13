@@ -5,13 +5,14 @@
 
 % LESSON VI: Allegro by Corelli
 
-\book {   \bookOutputName "clementi-op42-les06-corelli-alleg"
+\book {
+  \bookOutputName "clementi-op42-les06-corelli-alleg"
   \score {
-	\unfoldRepeats \articulate
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVIUpper
-	    \new Staff = "lower" \LessonVILower
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonVIUpper
+      \new Staff = "lower" \LessonVILower
+    >>
+    \midi { }
   }
 }

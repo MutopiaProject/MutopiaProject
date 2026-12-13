@@ -60,4 +60,4 @@ la la fa2 |
 fa sol |
 mi2. la4 |
 re' sol' mi' mi' |
-fa'2 
+fa'2

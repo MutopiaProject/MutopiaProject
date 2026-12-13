@@ -7,13 +7,13 @@ balletBookTitleMarkup = \markup \column {
       \fill-line { \fontsize #10 \italic \fromproperty #'header:composer }
       \vspace #1
       \when-property #'header:poet \fill-line {
-        \fontsize #10 \italic \fromproperty #'header:poet 
+        \fontsize #10 \italic \fromproperty #'header:poet
       }
-      \vspace #5 
+      \vspace #5
     }
   }
   %% Titre
-  \fill-line { 
+  \fill-line {
     \when-property #'header:title \column {
       \vspace #3
       \fill-line { \fontsize #12 \fromproperty #'header:title }
@@ -33,7 +33,7 @@ balletBookTitleMarkup = \markup \column {
       \fill-line { \fontsize #5 \fromproperty #'header:opus }
       \vspace #1
       \fill-line { \fontsize #5 \fromproperty #'header:date }
-      \vspace #1 
+      \vspace #1
     }
   }
 }
@@ -41,7 +41,7 @@ balletBookTitleMarkup = \markup \column {
 balletScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
   %% Partie
   \fill-line {
-    \when-property #'header:partie \column { 
+    \when-property #'header:partie \column {
       \vspace #1
       \fill-line { \fontsize #6 \fromproperty #'header:partie }
       \vspace #1
@@ -54,15 +54,15 @@ balletScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
       }
       \fill-line {
         \when-property #'header:partieTexte \column {
-          \override #'(linewidth . 70) 
+          \override #'(linewidth . 70)
           \fontsize #2 \fromproperty #'header:partieTexte
         }
       }
     }
   }
   %% Entree
-  \fill-line { 
-    \when-property #'header:entree \column { 
+  \fill-line {
+    \when-property #'header:entree \column {
       \vspace #1
       \fill-line { \fontsize #4 \fromproperty #'header:entree }
       \vspace #1
@@ -84,14 +84,14 @@ balletScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
   }
   %% Simple titre
   \fill-line {
-    \when-property #'header:titre \column { 
+    \when-property #'header:titre \column {
       \vspace #1
       \fill-line { \fontsize #3 \fromproperty #'header:titre }
     }
   }
   %% Simple titre, plus petit
   \fill-line {
-    \when-property #'header:petitTitre \column { 
+    \when-property #'header:petitTitre \column {
       \vspace #1
       \fill-line { \fontsize #2 \fromproperty #'header:petitTitre }
     }
@@ -101,9 +101,9 @@ balletScoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
 balletOddHeaderMarkup = \markup \fill-line {
   " "
   \on-the-fly #(lambda (layout props arg)
-                (if (< 1 (chain-assoc-get 'page:page-number props -1))
-                    (interpret-markup layout props arg)
-                    empty-stencil))
+                 (if (< 1 (chain-assoc-get 'page:page-number props -1))
+                     (interpret-markup layout props arg)
+                     empty-stencil))
   \fromproperty #'page:page-number-string
 }
 
@@ -115,19 +115,19 @@ balletEvenHeaderMarkup = \markup \fill-line {
 balletOddFooterMarkup = \markup {
   \column {
     \fill-line {
-      % put copyright only on pagenr. 1 
+      % put copyright only on pagenr. 1
       \on-the-fly #(lambda (layout props arg)
-		    (if (= 1 (chain-assoc-get 'page:page-number props -1))
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (= 1 (chain-assoc-get 'page:page-number props -1))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:longcopyright
     }
     \fill-line {
       % put tagline only on last page
       \on-the-fly #(lambda (layout props arg)
-		    (if (chain-assoc-get 'page:last?  props #f)
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (chain-assoc-get 'page:last?  props #f)
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:tagline
     }
   }
@@ -135,21 +135,21 @@ balletOddFooterMarkup = \markup {
 
 balletEvenFooterMarkup = \markup {
   \column {
-    
+
     \fill-line {
       % put notice and second page
       \on-the-fly #(lambda (layout props arg)
-		    (if (= 2 (chain-assoc-get 'page:page-number props -1))
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (= 2 (chain-assoc-get 'page:page-number props -1))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:notes
     }
     \fill-line {
       % put tagline only on last page
       \on-the-fly #(lambda (layout props arg)
-		    (if (chain-assoc-get 'page:last?  props #f)
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (chain-assoc-get 'page:last?  props #f)
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:tagline
     }
   }

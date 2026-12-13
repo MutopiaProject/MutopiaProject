@@ -68,7 +68,7 @@ IIIVlnI =  \relative c'' {
   a4 g | fis4. a8 | a2 ~ | a | b2 ~ | b4 r | e, e | d8 fis g a |
   %85
   b4 \grace{b'16[ c]}
- d4 | cis32 b a8. r8 b |
+  d4 | cis32 b a8. r8 b |
   g d b g' | fis32 g a8. r8 b | g e a, g' | fis16 e d8 r fis |
   %91
   e4 a | a fis | e a | a fis | e8 a, b cis | d4 e,8 d' |
@@ -118,4 +118,3 @@ IIIVlnI =  \relative c'' {
   %235
   <g'' b, d,>2 \bar "|."
 }
-

@@ -4,11 +4,11 @@
 \language "english"
 
 violinIFirstMov =  \relative f'' {
-    \clef "treble"
-    \key bf \major
-    \time 3/4
-    \tempo Andante
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 3/4
+  \tempo Andante
+  \repeat volta 2 {
     f4\p \grace ef16 d4 c | % 2
     b8.\f( c32 d) c4 r | % 3
     g'4\p \grace f16 ef4 d | % 4
@@ -40,13 +40,14 @@ violinIFirstMov =  \relative f'' {
     r4 bf,\pp bf | % 28
     bf2( a8) r | % 29
     d4 <d' bf'>\f r8 \tuplet 3/2 {
-        d16\p( bf g) }
+      d16\p( bf g)
+    }
     | \barNumberCheck #30
     e8.( g16) f4 r | % 31
-}
-\scoreLineBreak
-\partLineBreak
-\repeat volta 2 {
+  }
+  \scoreLineBreak
+  \partLineBreak
+  \repeat volta 2 {
     g8.\p( bf16) a4 r | % 32
     bf8.( c32 d) ef!4 r | % 33
     d8.( ef32 f) g4 bf, | % 34
@@ -89,9 +90,9 @@ violinIFirstMov =  \relative f'' {
     ef'8\pp( c) a!4 a | % 67
     a2( bf8) r | % 68
     g4 <ef bf' g'>\f r8 \tuplet 3/2 {
-        g16( ef c) }
+      g16( ef c)
+    }
     | % 69
     a8.( c16) bf4 r
+  }
 }
-    }
-

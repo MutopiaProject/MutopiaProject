@@ -76,4 +76,3 @@ koppFourtyFive = \relative c'
   \once \override Score.RehearsalMark #'self-alignment-X = #right
   \mark \markup{\bold {Dal segno al Fine.} }
 }
-

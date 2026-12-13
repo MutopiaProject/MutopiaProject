@@ -28,4 +28,4 @@ sol4 do'2 re'4 sol'4 sol'4 |
 fa'4 fa'2 re'4 sib2 |
 do'4 do'4 la4 sol2 fa4 |
 fa4 fa4 la4 sol4 sol4. fa8 |
-fa2. ~ fa2 
+fa2. ~ fa2

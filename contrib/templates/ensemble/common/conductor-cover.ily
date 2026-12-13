@@ -2,7 +2,7 @@
   ***********************************************************************
   *                                                                     *
   * Generation of Cover Page to be inserted at the top of the           *
-  * Conductor's edition                                                 * 
+  * Conductor's edition                                                 *
   *                                                                     *
   * Construction de la couverture à insérer en en-tête du fichier de    *
   * partition directrice - modifier les proportion si modification de   *
@@ -89,25 +89,24 @@ CoverA = \markup {
 
 PageToc = \markup {
   \override #'(line-width . 145)
-    \fontsize #3
-    \column {
-      \fill-line {\lower #27  \TocComposer}
-      \fill-line {\lower #7 \TocTitle}
-      \fill-line {\lower #6 \TocTonality}
-      \fill-line {\lower #22 \TocHeading}
-      \fill-line {\lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0)}
-      \fill-line { \null }
-      %---------------------- TOC lines reference variables from /common/variables.ily
-      %---------------------- SETUP: (a) Copy and adjust movement-specific variables, one entry per movement
-      %----------------------        (b) May need to adjust horizontal spacing values
-      \fill-line {\override #'(line-width . 70) \lower #10 \toc-line \thisLabelMovI \concat { \hspace #3.2 \thisIdentifierMovI " - " \thisTempoMovI } }
-      \fill-line {\override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovII \concat { \hspace #1.5 \thisIdentifierMovII " - " \thisTempoMovII } }
-      \fill-line {\override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovIII \concat { \hspace #0 \thisIdentifierMovIII " - " \thisTempoMovIII } }
-      %---------------------------------------------- end TOC entry lines
-      \fill-line {\lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0)}
-      \fill-line {\lower #20 \concat { "Source: " \TocSource }}
-      \fill-line {\lower #25 \coverGenre}
-      \combine \null \vspace #4.4
+  \fontsize #3
+  \column {
+    \fill-line {\lower #27  \TocComposer}
+    \fill-line {\lower #7 \TocTitle}
+    \fill-line {\lower #6 \TocTonality}
+    \fill-line {\lower #22 \TocHeading}
+    \fill-line {\lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0)}
+    \fill-line { \null }
+    %---------------------- TOC lines reference variables from /common/variables.ily
+    %---------------------- SETUP: (a) Copy and adjust movement-specific variables, one entry per movement
+    %----------------------        (b) May need to adjust horizontal spacing values
+    \fill-line {\override #'(line-width . 70) \lower #10 \toc-line \thisLabelMovI \concat { \hspace #3.2 \thisIdentifierMovI " - " \thisTempoMovI } }
+    \fill-line {\override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovII \concat { \hspace #1.5 \thisIdentifierMovII " - " \thisTempoMovII } }
+    \fill-line {\override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovIII \concat { \hspace #0 \thisIdentifierMovIII " - " \thisTempoMovIII } }
+    %---------------------------------------------- end TOC entry lines
+    \fill-line {\lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0)}
+    \fill-line {\lower #20 \concat { "Source: " \TocSource }}
+    \fill-line {\lower #25 \coverGenre}
+    \combine \null \vspace #4.4
   }
 }
-

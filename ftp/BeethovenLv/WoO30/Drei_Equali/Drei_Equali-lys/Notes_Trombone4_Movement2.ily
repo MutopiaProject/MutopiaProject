@@ -10,4 +10,3 @@ TromFourMvtTwo = \relative c
   d1 cs2 d gs2. gs4 gs r g2 cs,2. d4 d4 r r2
   a2. d4 d r r2 cs2. d4 d2. a4 a2. d4 d2 d2 d1\fermata
 }
-

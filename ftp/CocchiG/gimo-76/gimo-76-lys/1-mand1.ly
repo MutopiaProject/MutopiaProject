@@ -14,11 +14,12 @@ IMandI =  \relative c'' {
   a4 e8 cis |
   \ISharedB
   %24 page 4
-  <<{<e cis>8 a | <e cis>[ <e cis> <e cis> <e cis>] <e cis>4} \\
-    {a,8 s  a[ a a a] a4}>> r4 |
-  \ISharedC 
+  <<
+    {<e cis>8 a | <e cis>[ <e cis> <e cis> <e cis>] <e cis>4} \\
+    {a,8 s  a[ a a a] a4}
+  >> r4 |
+  \ISharedC
   %42 page 6
   cis4 a8 cis |
   \ISharedD
-} 
-
+}

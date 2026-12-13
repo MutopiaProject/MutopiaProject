@@ -18,7 +18,7 @@
       <sold'' si' mi''>4. <fad'' si' mi''>8 <mi'' la''>4 |
       <re''' la''> <re''' la''> <si'' mi''> |
       <dod''' mi''>2 r4 |
-      R2.*15 
+      R2.*15
       r4 <si'' si' mi''> <sold'' mi'' si'> |
       <fad'' red'' si'>4. <fad'' red'' si'>8 <si'' mi'' si'>4 |
       <la'' mi'' dod''> <la'' mi'' dod''> <la'' fad'' si'> |
@@ -110,9 +110,13 @@
       << { <mi'' dod''>4. <re'' si'>8 } \\ mi'2 >> <dod'' la' mi'>4 |
       <re'' la' fad'> << { <si' sold'>4. la'8 } \\ { si4 mi' } >> |
       <la' dod'>4 la'' la'' |
-      << { la''2. | la'' | la'' | la'' | }
-         \\ { r4 <dod'' mi''> <fad'' re''> | mi'' <dod'' mi''> <fad'' re''> |
-              mi''8[ re''] <dod'' mi''>4 <fad'' re''> | mi'' <dod'' mi''> <fad'' re''> | } >>
+      <<
+        { la''2. | la'' | la'' | la'' | }
+        \\ {
+          r4 <dod'' mi''> <fad'' re''> | mi'' <dod'' mi''> <fad'' re''> |
+          mi''8[ re''] <dod'' mi''>4 <fad'' re''> | mi'' <dod'' mi''> <fad'' re''> |
+        }
+      >>
       << la''4 \\ { mi''8[ re''] } >> <mi'' dod'' la'>4 r |
       r2 <mi'' dod'' la'>4 |
       <fad'' re'' la'>2. ~|

@@ -38,4 +38,3 @@ koppFortyEight = \relative c'
   r \times 2/3 {des,8-. c-. b-.} c4 r |
   r \times 2/3 {des,8-.^\markup{\italic ritard.} c-. b-.} c4 r |
 }
-

@@ -12,50 +12,50 @@
 
 \book
 {
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Cello" }
-	    \set Staff.midiInstrument = #"cello"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.midiInstrument = #"cello"
 
-	    \celloPartI
-	}
-
-	\layout {}
-	\include "k478-defs-1.ly"
+      \celloPartI
     }
 
+    \layout {}
+    \include "k478-defs-1.ly"
+  }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Cello" }
-	    \set Staff.midiInstrument = #"cello"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.midiInstrument = #"cello"
 
-	    \celloPartII
-	}
-
-	\layout {}
-	\include "k478-defs-2.ly"
+      \celloPartII
     }
 
+    \layout {}
+    \include "k478-defs-2.ly"
+  }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Cello" }
-	    \set Staff.midiInstrument = #"cello"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.midiInstrument = #"cello"
 
-	    \celloPartIII
-	}
-
-	\layout {}
-	\include "k478-defs-3.ly"
+      \celloPartIII
     }
+
+    \layout {}
+    \include "k478-defs-3.ly"
+  }
 }

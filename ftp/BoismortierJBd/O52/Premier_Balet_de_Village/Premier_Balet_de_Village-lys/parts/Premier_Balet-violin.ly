@@ -1,7 +1,7 @@
 %{
-  *                          
+  *
   * Generates violin part
-  *                                                                     
+  *
 %}
 
 #(ly:set-option 'relative-includes #t)
@@ -13,28 +13,28 @@
 \include "../common/parts-dimension.ily"
 
 %--------Part-specific settings
-thisInstrName = \thisInstrNameII 
-Part = \thisInstrName             
-thisClef = \thisClefInstrII       
+thisInstrName = \thisInstrNameII
+Part = \thisInstrName
+thisClef = \thisClefInstrII
 
- 
+
 %---------------First Mov
 \include "../01/music.ily"
-theseNotes = \violin        
-thisTempo = \thisTempoMovI  
-thisIdentifier = \thisIdentifierMovI 
+theseNotes = \violin
+thisTempo = \thisTempoMovI
+thisIdentifier = \thisIdentifierMovI
 \bookpart { \include "../common/parts-staff-single-instr.ily" }
 
 %---------------Second Mov
 \include "../02/music.ily"
-theseNotes = \violin         
-thisTempo = \thisTempoMovII  
-thisIdentifier = \thisIdentifierMovII 
+theseNotes = \violin
+thisTempo = \thisTempoMovII
+thisIdentifier = \thisIdentifierMovII
 \bookpart { \include "../common/parts-staff-single-instr.ily" }
 
 %--------------Third Mov
 \include "../03/music.ily"
-theseNotes = \violin      
-thisTempo = \thisTempoMovIII  
-thisIdentifier = \thisIdentifierMovIII 
+theseNotes = \violin
+thisTempo = \thisTempoMovIII
+thisIdentifier = \thisIdentifierMovIII
 \bookpart { \include "../common/parts-staff-single-instr.ily" }

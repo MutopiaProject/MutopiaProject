@@ -66,4 +66,3 @@ koppTwentySix = \relative c'
     c4 r8
   }
 }
-

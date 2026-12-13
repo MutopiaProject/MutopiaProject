@@ -34,4 +34,4 @@ r la''2. la''4 |
 la''1. |
 si'' ~|
 si''2. la''8 sol'' la''4. si''8 |
-sold''1. 
+sold''1.

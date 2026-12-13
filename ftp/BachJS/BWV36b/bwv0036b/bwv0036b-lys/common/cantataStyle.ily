@@ -14,20 +14,23 @@
     \override #'(font-name . "Linux Libertine O")
     \fontsize #5
     \on-the-fly #print-page-number-check-first
-      \fromproperty #'page:page-number-string
+    \fromproperty #'page:page-number-string
   }
   evenHeaderMarkup = \markup \fill-line {
     \override #'(font-name . "Linux Libertine O")
     \fontsize #5
     \on-the-fly #print-page-number-check-first
-      \fromproperty #'page:page-number-string
+    \fromproperty #'page:page-number-string
     \on-the-fly #not-part-first-page \fromproperty #'header:instrument
     " "
   }
   oddFooterMarkup = \markup {
-    \on-the-fly #part-first-page { \vspace #1 \fill-line { " "
-      \fromproperty #'header:copyright " "
-    } }
+    \on-the-fly #part-first-page {
+      \vspace #1 \fill-line {
+        " "
+        \fromproperty #'header:copyright " "
+      }
+    }
   }
   evenFooterMarkup = \oddFooterMarkup
   scoreTitleMarkup = \markup {
@@ -42,27 +45,28 @@
 % be reset when dealing with incipits (I don't know why).
 markupInstrumentName =
 #(define-scheme-function
-   (parser location text)
-   (markup?)
-   #{ \markup{
-     \override #'(font-name . "Linux Libertine O Bold")
-     #text }
-   #} )
+  (parser location text)
+  (markup?)
+  #{ \markup{
+    \override #'(font-name . "Linux Libertine O Bold")
+    #text
+     }
+  #} )
 
 tacet =
 #(define-scheme-function
-   (parser location title instInfo)
-   (string? string?)
-   #{ \markup {
-        \hspace #12.0
-        \override #'(font-name . "Linux Libertine O Semibold")
-        \left-column {
-          \fontsize #5 #title
-          \vspace #0.25
-          \line { \hspace #4.0 \fontsize #4 \smallCaps #instInfo }
-        }
-      }
-   #} )
+  (parser location title instInfo)
+  (string? string?)
+  #{ \markup {
+    \hspace #12.0
+    \override #'(font-name . "Linux Libertine O Semibold")
+    \left-column {
+      \fontsize #5 #title
+      \vspace #0.25
+      \line { \hspace #4.0 \fontsize #4 \smallCaps #instInfo }
+    }
+     }
+  #} )
 
 \layout {
   \context {
@@ -81,19 +85,19 @@ tacet =
   }
   \context {
     \Score
-      \override LyricText #'font-name = #"Linux Libertine O"
-      \override BarNumber #'font-name = "Linux Libertine O Semibold Italic"
-      \override TextScript #'font-name = "Linux Libertine O Italic"
-      \override TextSpanner #'font-name = "Linux Libertine O Italic"
-      \override DynamicTextSpanner #'font-name = "Linux Libertine O Italic"
-      \override MultiMeasureRestText #'font-name = "Linux Libertine O Italic"
-      \override MetronomeMark #'font-name = "Linux Libertine O Bold"
-      \override TupletNumber #'font-name = "Linux Libertine O Bold Italic"
-      \override FootnoteItem #'font-name = "Linux Libertine O"
-      \override OttavaBracket #'font-name = "Linux Libertine O Semibold Italic"
-      \override BarNumber.Y-offset = #3.5
-      \override BarNumber.font-size = #2
-      \override MetronomeMark.font-size = #2
+    \override LyricText #'font-name = #"Linux Libertine O"
+    \override BarNumber #'font-name = "Linux Libertine O Semibold Italic"
+    \override TextScript #'font-name = "Linux Libertine O Italic"
+    \override TextSpanner #'font-name = "Linux Libertine O Italic"
+    \override DynamicTextSpanner #'font-name = "Linux Libertine O Italic"
+    \override MultiMeasureRestText #'font-name = "Linux Libertine O Italic"
+    \override MetronomeMark #'font-name = "Linux Libertine O Bold"
+    \override TupletNumber #'font-name = "Linux Libertine O Bold Italic"
+    \override FootnoteItem #'font-name = "Linux Libertine O"
+    \override OttavaBracket #'font-name = "Linux Libertine O Semibold Italic"
+    \override BarNumber.Y-offset = #3.5
+    \override BarNumber.font-size = #2
+    \override MetronomeMark.font-size = #2
   }
   \context {
     \Voice
@@ -104,4 +108,3 @@ tacet =
     \consists "Completion_rest_engraver"
   }
 }
-

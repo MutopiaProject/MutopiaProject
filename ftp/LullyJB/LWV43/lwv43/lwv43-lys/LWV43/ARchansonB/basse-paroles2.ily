@@ -5,7 +5,7 @@ le met par -- mi les _ pots.
 
 Les biens le sa -- voir et la gloi -- re
 n'ô -- tent point les sou -- cis fâ -- cheux,
-et ce n'est qu'à 
+et ce n'est qu'à
 et ce n'est qu'à bien boi -- re
 et ce n'est qu'à bien boi -- re
 que l'on peut être "heu -" _ "- reux."

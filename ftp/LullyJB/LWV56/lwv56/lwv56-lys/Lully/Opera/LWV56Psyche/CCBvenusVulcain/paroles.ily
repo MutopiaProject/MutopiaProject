@@ -3,9 +3,9 @@ pour une in -- so -- len -- te mor -- tel -- le
 cet in -- di -- gne tra -- vail vous tient donc at -- ta -- ché
 et l'é -- pous de Ve -- nus se dé -- cla -- re contre el -- le.
 
-Et de -- puis quand s'il vous plait vi -- vons "- nous" 
-dans une a -- mi -- tié si par -- fai -- te 
-qu'il fail -- le que je m'in -- qui -- è -- te 
+Et de -- puis quand s'il vous plait vi -- vons "- nous"
+dans une a -- mi -- tié si par -- fai -- te
+qu'il fail -- le que je m'in -- qui -- è -- te
 de tous vos ca -- pri -- ces ja -- loux?
 Il vous sied bien de vous mettre en co -- lè -- re
 lors -- que j'é -- tais ja -- lous a -- vec plus de rai -- son
@@ -16,14 +16,14 @@ qu'on ne s'en em -- ba -- ras -- se guè -- re.
 Ah que l'a -- mour est promp -- te -- ment gué - ri
 quand l'hy -- men a ré -- duit deux cœurs sous sa puis -- san -- ce
 "- ce"
-que les du -- re -- tés de ma -- ri 
+que les du -- re -- tés de ma -- ri
 aux ten -- dres -- ses d'a -- mant ont peu de res -- sem -- blan -- ce
-que les du -- re -- tés de ma -- ri 
+que les du -- re -- tés de ma -- ri
 aux ten -- dres -- ses d'a -- mant ont peu de res -- sem -- blan -- ce.
 
 Vous con -- nais -- sez tou -- te la dif -- fé -- ren -- ce
 et de l'a -- mant et de l'é -- pous
-et nous sa -- vons le -- quel des deux chez vous 
+et nous sa -- vons le -- quel des deux chez vous
 a mé -- ri -- té la pré -- fé -- ren -- ce.
 Je ne fais pour Psy -- ché que bâ -- tir un pa -- lais
 vous êtes en -- co -- re trop heu -- reu -- se
@@ -34,7 +34,7 @@ mais je suis à ma forge oc -- cu -- pé nuit et jour
 je n'ai pas le loi -- sir de lui par -- ler d'a -- mour
 et je me borne à tra -- vail -- ler pour el -- le.
 
-Je sais que par ces grands ap -- prêts 
+Je sais que par ces grands ap -- prêts
 c'est à mon fils que vous cher -- chez à plai -- re
 c'est lui qui le pre -- mier tra -- hit mes in -- té -- rêts.
 Il sau -- ra que je suis sa mè -- re.

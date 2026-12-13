@@ -10,4 +10,4 @@ fad'4 sol'8 fad'8 mi'4 la'4 |
 la'2 la'4. sol'8 |
 fad'4 sol'4 la'4 sib'4 |
 sol'4. la'8 fad'4. -\prall sol'8 |
-sol'2 
+sol'2

@@ -13,8 +13,10 @@
 
   \new StaffGroup <<
     \new Staff \with \violiniOneStaffSettings
-    { \partcombine \violinioneI \violinioneII
-      \bar "|." }
+    {
+      \partcombine \violinioneI \violinioneII
+      \bar "|."
+    }
 
     \new Staff \with \violiniTwoStaffSettings
     { \partcombine \violinitwoI \violinitwoII }
@@ -32,8 +34,10 @@
     { \violoncelliII }
 
     \new Staff \with \contrabassiStaffSettings
-    { \transposition c
-      \contrabassi }
+    {
+      \transposition c
+      \contrabassi
+    }
 
     \new Staff \with \triangoloStaffSettings
     { \triangolo }

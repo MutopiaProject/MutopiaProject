@@ -18,4 +18,4 @@ sol''4 ~ sol''8. fad''16 fad''4 ~ fad''8. mi''16 |
 mi''4. re''16 dod'' re''8. dod''16 re'' mi'' fad'' sol'' |
 fad'' sol'' fad'' sol'' la'' sol'' la'' fad'' si'' la'' sol'' fad'' mi''8. re''16 |
 re''2 r8 mi'' dod'' la' |
-re''2. ~ re''8. 
+re''2. ~ re''8.

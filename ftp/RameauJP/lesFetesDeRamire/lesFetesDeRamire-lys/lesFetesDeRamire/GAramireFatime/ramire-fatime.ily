@@ -22,4 +22,3 @@ si4 si8 si16 si \appoggiatura si8 do' do' |
 sold4 sold8 r si4 si8 mi' |
 mi'4. ( re'8 ) si4 si8 do' |
 \appoggiatura si la1 |
-

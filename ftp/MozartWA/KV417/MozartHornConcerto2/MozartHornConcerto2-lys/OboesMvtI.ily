@@ -75,4 +75,3 @@ oboesMvtI = \relative c''
   << ees4 \\ ees >> r4 <g ees>8 <g ees> <f d> <f d> |
   << {ees4 ees,8. ees16 ees4} \\ {ees'4 ees,8. ees16 ees4} >> r4 |
 }
-

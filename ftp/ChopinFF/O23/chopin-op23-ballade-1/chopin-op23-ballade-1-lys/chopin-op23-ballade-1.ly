@@ -23,35 +23,35 @@
 \include "chopin-op23-ballade-1-defs.ly"
 
 \paper {
-    top-margin = 6\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12         %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.basic-distance = #12        %-pads music from copyright block
-    bookTitleMarkup = \myTitles
-    min-systems-per-page = 6
+  top-margin = 6\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12         %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.basic-distance = #12        %-pads music from copyright block
+  bookTitleMarkup = \myTitles
+  min-systems-per-page = 6
 }
 
 \header {
-    title = "Première Ballade."
-    composer = \markup "Fr.Chopin (1810-1849),Op.23"
-    dedication = \markup \italic "à Mr. le Baron de Stockhausen."
-    date = "1836"
-    style = "Romantic"
-    source = "Klindworth; Bote & Bock,n.d.[1880]"
+  title = "Première Ballade."
+  composer = \markup "Fr.Chopin (1810-1849),Op.23"
+  dedication = \markup \italic "à Mr. le Baron de Stockhausen."
+  date = "1836"
+  style = "Romantic"
+  source = "Klindworth; Bote & Bock,n.d.[1880]"
 
-    maintainer = "Javier Ruiz-Alma"
-    maintainerEmail = "javier (at) ruiz-alma.com"
-    license = "CC-BY-SA-4.0"
+  maintainer = "Javier Ruiz-Alma"
+  maintainerEmail = "javier (at) ruiz-alma.com"
+  license = "CC-BY-SA-4.0"
 
-    mutopiatitle = "Première Ballade"
-    mutopiaopus = "Op.23"
-    mutopiacomposer = "ChopinFF"
-    mutopiainstrument = "Piano"
+  mutopiatitle = "Première Ballade"
+  mutopiaopus = "Op.23"
+  mutopiacomposer = "ChopinFF"
+  mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/07/19-1959"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/07/19-1959"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %------------Music
@@ -65,11 +65,11 @@ upperOne =  \relative c {
   b8\rest \shpSlurE fis'(^\(-\hideP g fis  eis) fis( \times 2/3 { a g ees) }                     | % 4
   ees8. d16 \times 2/3 { f!8 ees d\) } d4 b\rest                                                 | % 5
   \stemNeutral b2\rest^\espressTxt \shpSlurG c4.\( g8                                            | % 6
-\tempoMod
+  \tempoMod
   \shpSlurF bes1~                                                                                | % 7
-\time 6/4
+  \time 6/4
   \posHairpinB bes2.^\moderatoLegend\> b8\rest\! \stemDown \hideNotes \shpSlurM c,8_~
-     \unHideNotes \shiftOnn \moveNoteOne c2-\hideMF                                              | % 8
+  \unHideNotes \shiftOnn \moveNoteOne c2-\hideMF                                              | % 8
   \stemUp g'2.\) d'(                                                                             | % 9
   c2.) b8\rest \stemDown \hideNotes \shpSlurH c,8\(_~ \unHideNotes \moveNoteOne c2               | %10
   \stemUp g'2.\) \shpSlurJ e(                                                                    | %11
@@ -92,32 +92,32 @@ upperOne =  \relative c {
   ees2. d\)                                                                                      | %28
   d4\rest \acciaccatura {bes8} \shpSlurAA a4\( gis a bes c                                       | %29
   c2. bes                                                                                        | %30
-%{ 31 %}
+  %{ 31 %}
   \ritenSpanner \posDottedA a2.\startTextSpan \shpSlurAH a2~ a8 a                                | %31
-\tempoModPr \hideTempo
+  \tempoModPr \hideTempo
   \shpSlurAI a2.\arpeggio ~ a2 \posScriptD a4->~                                                 | %32
   a16 bes a gis \stemDown a g'! e f  f g'f e \stemDown \cadenzaSizeOn \alignBeamOne
-     \subdivideBeamOne \scaleDurations 2/3 {ees16[ c a bes d c bes g f d ees e f fis a g f!ees] }
-     \cadenzaSizeOff \subdivideBeamOff                                                           | %33
+  \subdivideBeamOne \scaleDurations 2/3 {ees16[ c a bes d c bes g f d ees e f fis a g f!ees] }
+  \cadenzaSizeOff \subdivideBeamOff                                                           | %33
   \stemNeutral cis8\) b8\rest \shpSlurAB d2->\(~ d4 c g                                          | %34
   bes2. fis                                                                                      | %35
-\tempoModPr \hideTempo
+  \tempoModPr \hideTempo
   g4\)\stopTextSpan \stemUp \posScriptE bes'4^\aTempo s2 a4 s                                    | %36
   s4 bes4 s2 aes4 s                                                                              | %37
   s4 g s2 c,4 s                                                                                  | %38
-\tempoModPrstis \hideTempo
+  \tempoModPrstis \hideTempo
   s4 ees s2 \shpSlurAJ \shortStemSix g,4^( \shortStemOne <a fis>                                 | %39
-\tempoAgitato \hideTempo
+  \tempoAgitato \hideTempo
   <bes g>4) \shortStemCin <bes bes'>2 s4 <a a'>2                                                 | %40
   s4 <bes bes'>2 s4 <aes aes'>2                                                                  | %41
   s4 <g'g,>2 s4 <c,c,>2  \slurUp                                                                 | %42
   s4 <ees ees,>2 s4 \shpSlurAS <fis,fis,>2 (                                                     | %43
   \posScriptJ g4-.) \shpSlurAQ \posScriptL c,8(^\sPiuMosso bes a g \posScriptK g'4-.)
-     \shpSlurAT c,8\( bes a g                                                                    | %44
+  \shpSlurAT c,8\( bes a g                                                                    | %44
   f'!8_> c ees fis, \posHairpinJ c'\< ees fis_[ c' f! ees d c]                                   | %45
   g'4-.\)-\hideF c,8( bes a g  g'4-.) \shpSlurAX c,8\( bes a g                                   | %46
   \stemDown f'!8-> c ees fis, c' ees  fis c' f! ees d c                                          | %47
-\tempoAgitPresto \hideTempo
+  \tempoAgitPresto \hideTempo
   <bes-\hideMF g'>4-.\) b,8\rest \shpSlurAY <g''c>( bes d, <fis bes> a d, <bes fis> a d,)        | %48
   \shpSlurAZ <g c>8( bes d <g c> bes d,<fis bes> a d,<bes fis> a d,)                             | %49
   <g c>8( bes d <g c> bes d,<fis, bes> a d,<bes fis>a d,)                                        | %50
@@ -128,21 +128,21 @@ upperOne =  \relative c {
   <c'g> bes d, <d'g,> c ees, <c'g> bes d, <d'g,> c ees,\)                                        | %55
   \clef treble
   \shpSlurBF g8\( \posHairpinM d'\< bes d g bes  d-> g bes \ottava #1 \posOttavaA d g d'\!       | %56
-\tempoAgitPrestis \hideTempo
+  \tempoAgitPrestis \hideTempo
   \posHairpinN bes\> d g, d \ottava #0 bes g d bes g d bes\! \shpSlurBH \posHairpinO
-     d,\)_(\<\stopTextSpan                                                                       | %57
+  d,\)_(\<\stopTextSpan                                                                       | %57
   \nullSpanner \posHairpinP \shpSlurBI
-     g8)\!\>(\startTextSpan d'\! bes d g d'bes d g, d bes \posHairpinQ \shpSlurBN d,)_(\<        | %58
+  g8)\!\>(\startTextSpan d'\! bes d g d'bes d g, d bes \posHairpinQ \shpSlurBN d,)_(\<        | %58
   \shpSlurBI fis8)\!\>( d'\! bes d fis d' bes d fis, d bes\stopTextSpan
-     \piuPianoSpanner \posHairpinQ \shpSlurBN d,)_(\<\startTextSpan                              | %59
+  \piuPianoSpanner \posHairpinQ \shpSlurBN d,)_(\<\startTextSpan                              | %59
   \shpSlurBJ g8)\!(\> d'\! bes d g bes d g bes \ottava #1 \posOttavaA d g d'                     | %60
   bes8 d g, d \ottava #0 bes g d bes g d bes \posHairpinQ \shpSlurBN d,)_(\<\stopTextSpan        | %61
   \calandoSpanner \shpSlurBO ges8)\!\>(\startTextSpan d'\!bes d ges d'bes d ges,d bes d,\<)_(    | %62
-\tempoAgitPresto \hideTempo
+  \tempoAgitPresto \hideTempo
   \shpSlurBO f8)\!\>( \posHairpinPrev d'\! bes d f_\dimTxt d'bes d f,d bes c,)_(\stopTextSpan    | %63
-\tempoAgitato \hideTempo
+  \tempoAgitato \hideTempo
   \shpSlurBO \posScriptP f8)(^\smorzTxt c'a c f a c f a c \ottava #1 \posOttavaB f a             | %64
-\tempoPresto \hideTempo
+  \tempoPresto \hideTempo
   f'4) \ottava #0 b,,,\rest b\rest b2\rest b4\rest                                               | %65
   \restDownOne R1*6/4                                                                            | %66
   b2\rest b4\rest b\rest b\rest \shpSlurGP f->-\menoMosso~\(                                     | %67
@@ -161,7 +161,7 @@ upperOne =  \relative c {
   %-----------------------------------correction to source bar40: bes2->bes2.
   bes2.\> c,2\)\! d4\(                                                                           | %80
   \times 2/3 { ees8 f ees } d4 ees g\) \posScriptCD g_>(~ \times 2/3 { g8 f ees) }               | %81
-\tempoModPrstis \hideTempo
+  \tempoModPrstis \hideTempo
   ees2. b4\rest g8[( aes] \times 2/3 { bes d c}                                                  | %82
   bes2.)~ bes4 g8([ aes] \times 2/3 { bes d c) }                                                 | %83
   bes2.~ bes4 f8([ aes] \times 2/3 { bes d c) }                                                  | %84
@@ -175,7 +175,7 @@ upperOne =  \relative c {
   \shpSlurHG d2.)~ d8 \shpSlurHF bes( d bes' d,\stopTextSpan \eRallSpanner ees\startTextSpan     | %91
   e4 \shpSlurHG f2)~ f8 \shpSlurBU d\( f d'c bes\stopTextSpan                                    | %92
   gis8 a f'e d a \staffDown \posBeamD d,^[ \staffUp a f d e \slurDown \acciaccatura { g } f]     | %93
-\tempoModPr \hideTempo \slurUp
+  \tempoModPr \hideTempo \slurUp
   e,2.\) b''8\rest-\hidePP \stemDown \shpSlurN \hideNotes d,8_~^( \unHideNotes \moveNoteOne \shortStemCin d2 | %94
   \stemUp a'2.) e'2.(                                                                            | %95
   d2.) s8 \stemDown \shpSlurBZ \hideNotes d,8_~^\( \unHideNotes \moveNoteOne d2                  | %96
@@ -189,70 +189,71 @@ upperOne =  \relative c {
   gis2.( fis2) f8\rest gis                                                                       | %104
   a2.( \posHairpinU gis2_\< a4)                                                                  | %105
   \stemDown \shpSlurCC \shpSlurCE \shortStemCin \posScriptAA <b gis e d!b>2.(\(\ff
-     \posScriptZ <cis gis e d>2)_\moltoCresc \shpSlurCD <cis gis e d>4(                          | %106
+  \posScriptZ <cis gis e d>2)_\moltoCresc \shpSlurCD <cis gis e d>4(                          | %106
   <a cis,a>2.)\) \shpSlurCE <a'cis,a>2\( <gis cis,gis>4                                          | %107
   \shpSlurCC <fis cis fis,>2.( <gis dis b>2) \shpSlurCD <gis dis a>4(                            | %108
-\setShortLedgers
+  \setShortLedgers
   <e gis,e>2.)\) <e e,>2-^ <e e,>4-^                                                             | %109
-\tempoModPrstis \hideTempo
+  \tempoModPrstis \hideTempo
   \squeezeNotation \tupletDown <e e,>2->(<d d,>4) \times 2/3 { <d d,>8([<e e,><d d,>] }
-     <cis cis,><d d,><fis fis,><e e,>)                                                           | %110
-\tempoPresto \hideTempo
+  <cis cis,><d d,><fis fis,><e e,>)                                                           | %110
+  \tempoPresto \hideTempo
   <d d,>2->( <cis cis,>4) \times 2/3 { <cis cis,>8([ <d d,> <cis cis,>] }
-     <bis bis,> <cis cis,> <e e,> <d d,>)                                                        | %111
+  <bis bis,> <cis cis,> <e e,> <d d,>)                                                        | %111
   \stemUp \tupletSpan 2. \tupletUp
-  <cis cis,>4( <b b,>4. <ais ais,>8) \times 3/4 { 
-     \posScriptCG \shpSlurHC \posHairpinAT <b b,>4(_\< <bis bis,> <cis cis,> <gis gis,>)\! }     | %112
-\tempoAgitato \hideTempo
-\tag #'printed {
-  \tupletDown \posScriptCH <b b,>4(^\chordMarkupA a4. gis8 \grace { f16[ gis] }
-  \moveNoteOct f4) eis8-.( f-. gis-. a-.)                                                        | %113-print
-  \revShortLedgers
-}
-\tag #'played {
-  \tupletDown <b b,>4( a4. gis8 \grace { fis16[ gis] } fis4) eis8-.( fis-. gis-. a-.)            | %113-midi
-}
-\tag #'printed {
-  \shpSlurCH \posScriptCK <b,gis ees d>2.(\(^\naturalTxt <e cis gis ees>2) \shpSlurCG <e cis gis ees d>4(  | %114-print
-}
-\tag #'played {
-  \shpSlurCH  <b gis e d>2.(\( <e cis gis e>2) \shpSlurCG <e cis gis e d>4(                      | %114-midi
-}
+  <cis cis,>4( <b b,>4. <ais ais,>8) \times 3/4 {
+    \posScriptCG \shpSlurHC \posHairpinAT <b b,>4(_\< <bis bis,> <cis cis,> <gis gis,>)\!
+  }     | %112
+  \tempoAgitato \hideTempo
+  \tag #'printed {
+    \tupletDown \posScriptCH <b b,>4(^\chordMarkupA a4. gis8 \grace { f16[ gis] }
+    \moveNoteOct f4) eis8-.( f-. gis-. a-.)                                                        | %113-print
+    \revShortLedgers
+  }
+  \tag #'played {
+    \tupletDown <b b,>4( a4. gis8 \grace { fis16[ gis] } fis4) eis8-.( fis-. gis-. a-.)            | %113-midi
+  }
+  \tag #'printed {
+    \shpSlurCH \posScriptCK <b,gis ees d>2.(\(^\naturalTxt <e cis gis ees>2) \shpSlurCG <e cis gis ees d>4(  | %114-print
+  }
+  \tag #'played {
+    \shpSlurCH  <b gis e d>2.(\( <e cis gis e>2) \shpSlurCG <e cis gis e d>4(                      | %114-midi
+  }
   \stemNeutral \unSqueezeNotation
   <a,cis,a>4)\) b\rest \shpSlurCI <a'cis,a>\( <a'cis,a>2 <gis cis,gis>4                          | %115
   \shpSlurCC <fis cis fis,>2.(<gis dis b>2)<gis dis a>4(                                         | %116
   <e gis,e>2)\) b,4\rest \ottava #1 \setOttavaStyle <e''~e,_~>2 <e e,>8. <e e,>16                | %117
   <e e,>4-._\semprePiuF \ottava #0 b,,\rest b\rest \shortStemOne <fis'~ fis,_~>2.->-\tenTxt      | %118
-\tempoAgitPresto \hideTempo
+  \tempoAgitPresto \hideTempo
   <fis fis,>4 \posScriptAB <fis fis,>-\sharpPrall\( <eis eis,>8 <fis fis,> <gis gis,>
-     <ais ais,> <b b,> <cis cis,> <d!d,!> <e e,>                                                 | %119
+  <ais ais,> <b b,> <cis cis,> <d!d,!> <e e,>                                                 | %119
   <fis fis,>4-.\) b,,\rest b\rest <gis'gis,>2->-\tenTxt <gis gis,>4-^                            | %120
   \posScriptAC \shpSlurCJ gis,8-^\( gis'a gis <fisis fisis,> <gis gis,> <ais ais,> <bis bis,>
-     <cis cis,> <dis dis,> <e e,> <fis fis,> \posScrpRevExOff                                    | %121
+  <cis cis,> <dis dis,> <e e,> <fis fis,> \posScrpRevExOff                                    | %121
   <gis gis,>4-.\)b,,\rest b\rest<gis'gis,>2-^<gis gis,>4-^                                       | %122
   \posScriptAB <gis gis,>4-\sharpPrall\( <fisis fisis,>8 <gis gis,> <ais ais,> <b b,>
-     <cis cis,> <dis dis,> <eis eis,> <fisis fisis,!> <gis gis,!> <ais ais,!>                    | %123
-\squeezeNotationTre
+  <cis cis,> <dis dis,> <eis eis,> <fisis fisis,!> <gis gis,!> <ais ais,!>                    | %123
+  \squeezeNotationTre
   <b b,>4-.\) \noPadScript <b gis>8-^ eis,dis b <b gis> eis,dis b <b gis> eis,                   | %124
   \clef bass dis8 b <b gis> eis,dis b <b'gis>eis,dis b aes' f                                    | %125
-\tempoAgitPrestis \hideTempo
+  \tempoAgitPrestis \hideTempo
   \noPadTxtScrp bes!8\(-\piuAnimato aes ces f,bes aes ces f,bes aes ces f,                       | %126
   bes aes ces f,bes aes ces f, bes aes ces f,                                                    | %127
-\unSqueezeNotation
+  \unSqueezeNotation
   bes aes ces f,bes aes ces f, bes aes ces f,                                                    | %128
   \posHairpinW bes\< aes ces f,bes aes ces f, bes aes ces f,                                     | %129
-\tempoPrestissimo \hideTempo
+  \tempoPrestissimo \hideTempo
   bes4-.\!\) \clef treble \shpSlurCL bes8\( d ces d cis f d aes'e aes                            | %130
   f8_[ ces'g ces aes d] bes d ces! d cis f \stemDown                                             | %131
   d8 aes'e aes f ces'g ces aes d bes d                                                           | %132
   ces8 d cis \ottava #1 \setOttavaStyle \posOttavaC f d aes'e aes f ces'g ces                    | %133
   bes8 aes ces-. f,bes aes c-. f,bes aes cis-. f,                                                | %134
-\setShortLedgers
+  \setShortLedgers
   bes\< aes d-. f,bes aes ees'-. f,bes aes e'-. f,\!                                             | %135
-\squeezeNotation
+  \squeezeNotation
   f'->\> d cis e ees c b d cis bes a! c\!                                                        | %136
   b aes g bes aes \ottava #0 f d bes a! bes aes \posScriptCV bes\)^\animatoLegend                | %137
-\tempoAgitato \hideTempo
+  \tempoAgitato \hideTempo
   \shpSlurCN fis(\p g g'd ees b c g bes aes g f)                                                 | %138
   \revShortLedgers
   \shpSlurCN fis( g g'd ees b c g bes aes g f)                                                   | %139
@@ -265,7 +266,7 @@ upperOne =  \relative c {
   \posHairpinAV fes8\< ees d des c ces bes a! c bes a aes\!\)                                    | %145
   \shpSlurCR \posHairpinY g\<( aes a bes c bes \posScriptAD aes-\crescTinyD bes b c des c\!)     | %146
   \shpSlurCQ \posHairpinY \alignBeamTre a!\<(bes b c d!c \posScriptCT bes-\crescTinyD c cis d
-     ees d\!)                                                                                    | %147
+  ees d\!)                                                                                    | %147
   \shpSlurCS \posHairpinY b8\<\( c cis d ees d \posScriptAF c-\crescTinyD cis d ees e f\!        | %148
   \posHairpinZ g8->\> f e ees d des c b bes a!bes aes\!                                          | %149
   \stemUp \textSpannerDown \semprePiuCrescSpanner
@@ -273,8 +274,8 @@ upperOne =  \relative c {
   c,8 c') \shpSlurCY f,_( a! e des'  c, c'f,a fis ees'!                                          | %151
   d,8) d' \shpSlurDB g,_( b fis ees' d, d' g, b gis f'                                           | %152
   \squeezeNotationTwo
-  \tag #'printed { \posScriptCO ees,8)_\naturalTxt } \tag #'played { e8) } 
-     e' a, cis ais g' fis, fis' \shpSlurDC b,_( dis bis a'!\)\stopTextSpan                       | %153
+  \tag #'printed { \posScriptCO ees,8)_\naturalTxt } \tag #'played { e8) }
+  e' a, cis ais g' fis, fis' \shpSlurDC b,_( dis bis a'!\)\stopTextSpan                       | %153
   \setShortLedgers
   \squeezeNotation \stemDown \shortStemCin
   <cis a fis cis>4-.)\alignBeamQtr\shpSlurDD bis,8\(cis dis eis \alignBeamCin fis gis a b cis dis| %154
@@ -283,66 +284,67 @@ upperOne =  \relative c {
   \stemNeutral \shpSlurDE a8\( \posHairpinAB fis'\< dis a'a fis'dis a'a fis'dis a'\!             | %156
   \revShortLedgers
   fis\> a ees!\! a,fis a ees a, fis\< a ees a,                                                   | %157
-\tempoAgitPrestis \hideTempo
+  \tempoAgitPrestis \hideTempo
   <bes'g ees bes>4-.\)\sf \shpSlurDF a,8(\p^\leggiero bes c d ees e g f g f                      | %158
   \setShortLedgers
   \alignBeamSix c'8 \shpSlurDG bes)( a bes c d ees e g \posScriptAH f_\crescTinyD g f            | %159
   c'8 bes) \shpSlurDI a( bes c d ees e g f g f                                                   | %160
-\tempoPrestissimo \hideTempo
+  \tempoPrestissimo \hideTempo
   bes4-.) \shpSlurDI a,!8(_\piuF bes c d ees e \posHairpinW g\< f g f                            | %161
-  bes4-.) b,,\rest\! b\rest \ottava #1 \posOttavaD \stemUp \acciaccatura { 
-    \posScriptAI \shpSlurDJ f''8_\fzSforzato } \stemDown \shpSlurDK f'\( e ees d c bes           | %162
+  bes4-.) b,,\rest\! b\rest \ottava #1 \posOttavaD \stemUp \acciaccatura {
+    \posScriptAI \shpSlurDJ f''8_\fzSforzato
+  } \stemDown \shpSlurDK f'\( e ees d c bes           | %162
   \ottava #0 a8 g f e ees d c bes a g \posScriptCR f_\bassClefTxt e                              | %163
   \revShortLedgers
   ees! des ces bes aes ges \stemUp f ees des ces bes \staffDown aes!\)                           | %164
   \unSqueezeNotation
   \shpSlurDL \alignBeamOct ges8\( f ees des ces bes \alignBeamSep aes ges f ees des
-     \posScriptAM ces!\fz \hideNotes                                                             | %165
-\tempoAgitPresto \hideTempo
+  \posScriptAM ces!\fz \hideNotes                                                             | %165
+  \tempoAgitPresto \hideTempo
   bes8\)-\hideF \unHideNotes \staffUp s8 s2 \shpSlurDM \noPadScript <g'''d bes>2-^_\(<g d aes>4( | %166
   <ees g,>)\) b'\rest \shpSlurDO <ees~ g,_~ees_~>->\( <ees g,ees>2 <d bes ees,>4                 | %167
-\tempoAgitato \hideTempo
+  \tempoAgitato \hideTempo
   <c bes ees,>2.( <d a! f>2) <d a ees>4( \stemNeutral                                            | %168
   <bes d,>4)\) b\rest b\rest <bes'bes,>2( <b b,>4)                                               | %169
   \tupletUp \times 3/5 { \shpSlurDS <c c,>4(<des bes><c e,><b bes!><c e,>) } \stemUp
-     \shortStemRev \acciaccatura { \shpSlurDT <c aes>8 }
-     \stemDown \posScrpRevPad <aes'aes,>4-. b,,\rest b8\rest <c'ees,>                            | %170
+  \shortStemRev \acciaccatura { \shpSlurDT <c aes>8 }
+  \stemDown \posScrpRevPad <aes'aes,>4-. b,,\rest b8\rest <c'ees,>                            | %170
   \times 3/5 { \shortStemTre <bes d,>4(<c aes><bes d,><a aes!> <bes d,>) }
-     \stemUp \acciaccatura { <bes g>8 } \stemDown <g'g,>4-. b,,\rest b8\rest <bes'd,>            | %171
+  \stemUp \acciaccatura { <bes g>8 } \stemDown <g'g,>4-. b,,\rest b8\rest <bes'd,>            | %171
   \times 3/5 { <aes c,>4(<bes ees,><aes c,><g ees> <aes c,>) }
-     \stemUp \acciaccatura { <aes f>8 } \stemDown <f'f,>4-. b,,\rest <aes'f>(                    | %172
-\tempoPresto \hideTempo
+  \stemUp \acciaccatura { <aes f>8 } \stemDown <f'f,>4-. b,,\rest <aes'f>(                    | %172
+  \tempoPresto \hideTempo
   <f g>4) \stemUp \slurDown \acciaccatura { bes!8 } \stemNeutral \slurNeutral
-     \shpSlurHH <aes f>4.->( <g f>8) <g ees>4-.( <aes ees>-. <a ees>-.)                          | %173
+  \shpSlurHH <aes f>4.->( <g f>8) <g ees>4-.( <aes ees>-. <a ees>-.)                          | %173
   \shortStemTwo \shpSlurDY <f bes,aes>2.( \shortStemRev <g d bes aes>2) <g d bes aes>4           | %174
   \stemDown g,4 \stemNeutral b\rest b\rest \shpSlurEA <ees'g,ees>2->\( <d bes ees,>4             | %175
   <c bes ees,>2. <d a! f>2 <d a ees>4                                                            | %176
   <bes d,>4\) b,\rest b\rest \shpSlurEC <bes''bes,>2_>\( b,,8\rest <bes''bes,>8                  | %177
-\tempoModPrstis \hideTempo
+  \tempoModPrstis \hideTempo
   <bes bes,>2 b,,4\rest \stemUp \slurUp \shpSlurEF c2->(d4                                       | %178
   \times 3/4 { \posScriptAO ees4\trill d ees g } \onceHideTuplet
-    \times 3/4 { <g d>-.) \moveNoteCin \shpSlurED g2-^~( \times 2/3 { g8 f ees) } }              | %179
+  \times 3/4 { <g d>-.) \moveNoteCin \shpSlurED g2-^~( \times 2/3 { g8 f ees) } }              | %179
   \shortStemRev ees2\) b4\rest b\rest \stemNeutral \tupletSpan 4
-     \times 2/3 { b8\rest(^\conForza g[ aes] bes d c }                                           | %180
+  \times 2/3 { b8\rest(^\conForza g[ aes] bes d c }                                           | %180
   bes2.-\tenTxt) b4\rest \times 2/3 { \shpSlurEI b8\rest( g[ aes] bes d \posHairpinAE c\< }      | %181
   \posScriptAR bes2._\tenTxt) b4\rest \times 2/3 { \shpSlurEI b8\rest( f [aes] bes d c\! }       | %182
   bes4) \times 2/3 { b8\rest \shpSlurEK des,[_( ees] g c bes } aes4. \posBeamE ces,8 ees f       | %183
   g4) \posScriptAS b\rest_\sempreF b\rest b\rest \times 2/3 { b8\rest( g[ aes] bes d c }         | %184
   bes8-.)\noBeam bes'-. bes'4-. b,,\rest b\rest \times 2/3 { \shpSlurEI b8\rest( g[aes] bes d c }| %185
   bes8-.)\noBeam bes'-. bes'4-. b,,\rest b\rest \times 2/3 { \shpSlurEI b8\rest( f[aes] bes d c }| %186
-  \phrasingSlurDown \tieDown 
+  \phrasingSlurDown \tieDown
   bes4) \times 2/3 { b8\rest \shpSlurEK des,[_( ees] g c bes } aes4. \posBeamE ces,8 ees f       | %187
   \shpSlurEN g2.)~ g8\noBeam \posHairpinAG \shpSlurEO g(\< bes g'f ees                           | %188
   \slurUp \phrasingSlurUp\tieUp \shpSlurEP bes2.)\(~bes8 g bes g'f ees\!                         | %189
-\tempoModPr \hideTempo
+  \tempoModPr \hideTempo
   \shpSlurEQ d2.\)\(~ \posHairpinAH d8\> bes d bes'a g                                           | %190
-\tempoMod \hideTempo
+  \tempoMod \hideTempo
   \shpSlurER d2.\)\(~-\riten d8 bes d bes'a g\!                                                  | %191
   \dimPiuRallentSpanner d8\startTextSpan bes d bes'a g d bes d bes'a g                           | %192
   d8 a'c bes g ees bes g c,d f ees\stopTextSpan  \stemUp                                         | %193
   d,2.\)-\menoMossoLegend b''8\rest \hideNotes
-\tempoModPr \hideTempo
-     \stemDown \tieDown \shpSlurEU c,8(_~ \unHideNotes \moveNoteOne c2                           | %194
+  \tempoModPr \hideTempo
+  \stemDown \tieDown \shpSlurEU c,8(_~ \unHideNotes \moveNoteOne c2                           | %194
   \stemUp g'2.) d'(                                                                              | %195
   c2.) b8\rest \hideNotes \stemDown \shpSlurEU c,8(~ \unHideNotes \moveNoteOne c2                | %196
   \stemUp g'2.) e->(                                                                             | %197
@@ -352,29 +354,29 @@ upperOne =  \relative c {
   \stemUp g'2.) \shpSlurEX e'(                                                                   | %201
   fis2. e2) f8\rest fis                                                                          | %202
   fis2.( e2) f8\rest fis                                                                         | %203
-\tempoModPrstis \hideTempo
+  \tempoModPrstis \hideTempo
   fis2.( e2) g8\rest fis                                                                         | %204
   \posScriptBC \shpSlurFB a2.->(-\moltoCresc g2 a4                                               | %205
-\tempoPresto \hideTempo
+  \tempoPresto \hideTempo
   \stemDown <bes d,bes>4) b,8\rest \shpSlurFA <d'bes'>8-.\( <ees c'>-.
-     <d bes'>-. <c a'>-.[ <bes g'>-.<a fis'>-.<bes g'>-. <a f'>-. a16\rest <g ees'>-.]           | %206
+  <d bes'>-. <c a'>-.[ <bes g'>-.<a fis'>-.<bes g'>-. <a f'>-. a16\rest <g ees'>-.]           | %206
   <g ees'>8-.<fis d'>-.<ees c'>-.<d bes'>-.<c a'>-.<bes g'>-.
-     \times 2/3 { \posScriptBB <a fis'!>-.[-\pocoRiten\< <c ees>-.<c d>-.] }
-     \times 4/5 {<b d>16-.<bes d>-.<a d>-.<gis d'>-.<a d>-. } <d bes>-.<d a>-.<d c>-.<d bes>-.\! | %207
+  \times 2/3 { \posScriptBB <a fis'!>-.[-\pocoRiten\< <c ees>-.<c d>-.] }
+  \times 4/5 {<b d>16-.<bes d>-.<a d>-.<gis d'>-.<a d>-. } <d bes>-.<d a>-.<d c>-.<d bes>-.\! | %207
   \bar "||" \time 4/4
-\tempoPrestissimo \hideTempo
+  \tempoPrestissimo \hideTempo
   \posScriptBE <d g,>8-.^\ffz\) b\rest \shpSlurFC <bes''g d>->(\ff
-     a,)^\prestoConFuoco b,\rest<g''d bes> \shpSlurFD <g d bes>->( fis,)                         | %208
+  a,)^\prestoConFuoco b,\rest<g''d bes> \shpSlurFD <g d bes>->( fis,)                         | %208
   b,8\rest <d'bes g> \shpSlurFD <d bes g>->( cis,) b\rest <bes'g d> \shpSlurFD <bes g d>->( bes,)| %209
   b8\rest <c'g ees> \shpSlurFE <c g ees>->\( d, cis c <c'g ees>-> d,                             | %210
   cis c <c'fis,ees>-> d,cis c <a'fis d>-> \posScriptBD c,\)_\fzWhiteTxt                          | %211
   \shortStemCin <bes'g d bes>4-. \shpSlurFC <bes'g d>8->( a,)
-     b,\rest <g''d bes> \shpSlurFD <g d bes>->( fis,)                                            | %212
+  b,\rest <g''d bes> \shpSlurFD <g d bes>->( fis,)                                            | %212
   b,8\rest <d'bes g> \shpSlurFD <d bes g>->( cis,) b\rest <bes'g d> \shpSlurFD <bes g d>->( bes,)| %213
   b8\rest <c'g ees> \shpSlurFF <c g ees>->( d,) cis c \shpSlurFG <c'g ees>->\( d,                | %214
   cis8 c <c'fis,ees>-> d,cis c <a'fis d>-> c,\)                                                  | %215
   <bes'g d bes>4-. \shpSlurFH \posHairpinAL aes8\(^\< <aes'ees>
-     \posBeamF aes, \posHairpinAM <aes ees>\!^\> g, ees'\!                                       | %216
+  \posBeamF aes, \posHairpinAM <aes ees>\!^\> g, ees'\!                                       | %216
   fis, <fis'a,!> fis <fis'a,!> \posBeamG g, <g'bes,> g, <g bes,>\)                               | %217
   \shpSlurFK aes,8\( <aes'ees> aes <aes'ees> aes, <aes ees> g,<g'ees>                            | %218
   fis,8 <fis'a,!>fis <fis'a,> g, <g'bes,>g,<g bes,>\)                                            | %219
@@ -394,26 +396,30 @@ upperOne =  \relative c {
   fis,8 <fis'a,>\) a,( <a'c,> bes,<bes'd,>c,<c'ees,>)                                            | %233
   \shpSlurFX c,8(\( <c'ees,> \posHairpinToBlnF bes,\< <bes'd,>) bes,( <bes'd,> a, <a'c,>)        | %234
   a,8(\! <a'c,> g, <g'bes,>) \shpSlurFY g,( <g'bes,> d, <d'fis,>)\)                              | %235
-  b,8\rest \posHairpinToBlnF \shpSlurFZ bes'\<(\( <bes'd,> bes,) 
-     \shpSlurFF <bes'des,>->( bes,) \shpSlurFF <a'c,>->( a,)                                     | %236
+  b,8\rest \posHairpinToBlnF \shpSlurFZ bes'\<(\( <bes'd,> bes,)
+  \shpSlurFF <bes'des,>->( bes,) \shpSlurFF <a'c,>->( a,)                                     | %236
   \shpSlurFF <a'c,>8->\!( a,) \shpSlurFF <g'bes,>->( g,)
-     \shpSlurFF <g'bes,>->( g,) \shpSlurFF <d'fis,>->( d,)\)                                     | %237
-  b8\rest \stemUp \ottava #1 \setOttavaStyle \shpSlurGA d'\( <d' bes g>-> 
-     d, \ottava #0 \slurDown s4 <d bes g>8->( d,)                                                | %238
+  \shpSlurFF <g'bes,>->( g,) \shpSlurFF <d'fis,>->( d,)\)                                     | %237
+  b8\rest \stemUp \ottava #1 \setOttavaStyle \shpSlurGA d'\( <d' bes g>->
+  d, \ottava #0 \slurDown s4 <d bes g>8->( d,)                                                | %238
   s4 <d bes g>8->( d,) \staffDown s4 <d bes g>8->( d,)\)                                         | %239
   s4 \allowTextScriptInStaff <e'bes g>8->( d,) s4 <e'bes g>8->( d,)                              | %240
   s4 <e'bes g>8->( d,) s4 <e'bes g>8->( d,)                                                      | %241
-  \tupletDown \staffUp b''2\rest \tuplet 6/4 2 { \shpSlurGB g,8\([ gis a bes b c]                | %242
-  \stemNeutral cis8[ d ees e f fis] \tupletUp \posScriptBJ g[ gis a bes b c!]                    | %243
-\setShortLedgers
-  cis8[ d ees e f fis]  g[ gis a bes b c!]                                                       | %244
-  cis8[ d ees e f fis] \ottava #1 \setOttavaStyle \posOttavaE
-     g[ gis a bes b \posScriptBK cis]\)_\fzSforzato }                                            | %245
-  \scaleDurations 16/13 { \posBeamM
-     \shpSlurGC ees16[\( \cntBeamRtOne d
-     \cntBeamLfOne f ees \cntBeamRtOne d
-     \cntBeamLfOne c b d \cntBeamRtOne c
-     \cntBeamLfOne bes a g \cntBeamRtOne fis] }                                                  | %246
+  \tupletDown \staffUp b''2\rest \tuplet 6/4 2 {
+    \shpSlurGB g,8\([ gis a bes b c]                | %242
+    \stemNeutral cis8[ d ees e f fis] \tupletUp \posScriptBJ g[ gis a bes b c!]                    | %243
+    \setShortLedgers
+    cis8[ d ees e f fis]  g[ gis a bes b c!]                                                       | %244
+    cis8[ d ees e f fis] \ottava #1 \setOttavaStyle \posOttavaE
+    g[ gis a bes b \posScriptBK cis]\)_\fzSforzato
+  }                                            | %245
+  \scaleDurations 16/13 {
+    \posBeamM
+    \shpSlurGC ees16[\( \cntBeamRtOne d
+    \cntBeamLfOne f ees \cntBeamRtOne d
+    \cntBeamLfOne c b d \cntBeamRtOne c
+    \cntBeamLfOne bes a g \cntBeamRtOne fis]
+  }                                                  | %246
   \bar "!"
   \posBeamL \cntBeamLfOne a16[ g f ees \cntBeamRtOne d \ottava #0
   \cntBeamLfOne ees \cntBeamRtOne d
@@ -421,38 +427,48 @@ upperOne =  \relative c {
   \cntBeamLfOne d c bes \cntBeamRtOne a                                                          | %247
   \revShortLedgers
   \scaleDurations 16/19 {
-     \cntBeamLfOne g16 fis a \cntBeamRtOne g
-     \cntBeamLfOne fis  ees d ees \cntBeamRtOne d
-     \cntBeamLfOne f ees d \cntBeamRtOne c
-     \cntBeamLfOne b d c bes a \cntBeamRtOne g }                                                 | %248
+    \cntBeamLfOne g16 fis a \cntBeamRtOne g
+    \cntBeamLfOne fis  ees d ees \cntBeamRtOne d
+    \cntBeamLfOne f ees d \cntBeamRtOne c
+    \cntBeamLfOne b d c bes a \cntBeamRtOne g
+  }                                                 | %248
   \bar "!"
   \scaleDurations 16/20 {
-     \cntBeamLfOne fis16 ees d \staffDown c bes a g fis ees d c bes 
-     a g fis ees d c bes a] }                                                                    | %249
+    \cntBeamLfOne fis16 ees d \staffDown c bes a g fis ees d c bes
+    a g fis ees d c bes a]
+  }                                                                    | %249
   \hideNotes g1\) \unHideNotes \stemUp \slurUp                                                   | %250
-  \scaleDurations 16/21 { d''16\rest \shpSlurGD a( bes c d e fis g a bes c
-     \staffUp d e fis g a bes c d e \posScriptBL fis_\fzSforzatoHi }                             | %251
+  \scaleDurations 16/21 {
+    d''16\rest \shpSlurGD a( bes c d e fis g a bes c
+    \staffUp d e fis g a bes c d e \posScriptBL fis_\fzSforzatoHi
+  }                             | %251
   \posScriptBU g8-.) \stemNeutral b,\rest b4\rest \clef bass<bes,g d>4.(-\ritenSm <bes g d>8     | %252
   \hideTupletBracket \tupletSpan 2 \tupletDown <bes g d>2)
-     \tuplet 6/4 { \posScriptBV d,8\rest-\accel \shpSlurGI d[( g a c bes] }                      | %253
+  \tuplet 6/4 { \posScriptBV d,8\rest-\accel \shpSlurGI d[( g a c bes] }                      | %253
   bes8-.) d,\rest d4\rest \shpSlurGF  bes2~\(                                                    | %254
-  \scaleDurations 16/28 { \posBeamJ bes16[ c d e fis g a bes 
-     \clef treble c d e fis g a bes c \posHairpinAP d\< e fis g a bes c d e fis g a]}            | %255
+  \scaleDurations 16/28 {
+    \posBeamJ bes16[ c d e fis g a bes
+    \clef treble c d e fis g a bes c \posHairpinAP d\< e fis g a bes c d e fis g a]
+  }            | %255
   bes8-.\) \posScriptBO b,,\rest^\fzText \posScriptBP b4\rest^\pianoTxt
-     \clef bass <d,bes g d>4.(-\ritenSm <d bes g d>8                                             | %256
+  \clef bass <d,bes g d>4.(-\ritenSm <d bes g d>8                                             | %256
   <d bes g d>2) \clef treble \tupletUp
-     \tuplet 6/4 { \posScriptBR b'8\rest-\accel d,[(g bes ees d]\! }                             | %257
-  d8-.) b\rest \posScriptBW b4\rest_\fff \tuplet 3/2 { \ottava #1 \setOttavaStyle
-     \slurDown \posScriptBX \acciaccatura { \stemUp e''8 } \stemDown <e e,>4-^
-     \pocoRitenSpanner \acciaccatura { \stemUp ees8\startTextSpan } \stemDown <ees ees,>4-^
-     \acciaccatura { \stemUp d8 } \stemDown <d d,>4-^ }                                          | %258
+  \tuplet 6/4 { \posScriptBR b'8\rest-\accel d,[(g bes ees d]\! }                             | %257
+  d8-.) b\rest \posScriptBW b4\rest_\fff \tuplet 3/2 {
+    \ottava #1 \setOttavaStyle
+    \slurDown \posScriptBX \acciaccatura { \stemUp e''8 } \stemDown <e e,>4-^
+    \pocoRitenSpanner \acciaccatura { \stemUp ees8\startTextSpan } \stemDown <ees ees,>4-^
+    \acciaccatura { \stemUp d8 } \stemDown <d d,>4-^
+  }                                          | %258
   \hideTupletNumber
-  \tuplet 3/2 {  \acciaccatura { \stemUp cis8 } \stemDown <cis cis,>4-^
-     \acciaccatura { \stemUp c8 } \stemDown <c c,>4-^ \acciaccatura
-     { \stemUp b8 } \stemDown <b b,>4-^ \acciaccatura {\stemUp bes8}
-     \stemDown <bes bes,>4-. <a a,>-.\stopTextSpan <aes aes,>-. \ottava #0                       | %259
-  <g g,>4-. <fis fis,>-. \posHairpinAQ <f f,>-.\<  <e e,>-. <ees ees,>-.<d d,>-.                 | %260
-  <cis cis,>4-. <c c,>-. <b b,>-. <bes bes,>-.<a a,>-. <aes aes,>-.\! }                          | %261
+  \tuplet 3/2 {
+    \acciaccatura { \stemUp cis8 } \stemDown <cis cis,>4-^
+    \acciaccatura { \stemUp c8 } \stemDown <c c,>4-^ \acciaccatura
+    { \stemUp b8 } \stemDown <b b,>4-^ \acciaccatura {\stemUp bes8}
+    \stemDown <bes bes,>4-. <a a,>-.\stopTextSpan <aes aes,>-. \ottava #0                       | %259
+    <g g,>4-. <fis fis,>-. \posHairpinAQ <f f,>-.\<  <e e,>-. <ees ees,>-.<d d,>-.                 | %260
+    <cis cis,>4-. <c c,>-. <b b,>-. <bes bes,>-.<a a,>-. <aes aes,>-.\!
+  }                          | %261
   <g g,>2-. b,\rest                                                                              | %262
   \ottava #1 \setOttavaStyle <bes''g d bes>1-^ \ottava #0                                        | %263
   g,,,1\fermata                                                                                  | %264
@@ -468,11 +484,11 @@ upperTwo =  \relative c' {
   c,4\rest \shpSlurGM <g' ees>-.( <g ees>-.) \posScriptAPrev s8 \shortStemRev \stemUp c,8^> d fis bes a \stemDown     | %10
   b,4\rest <d bes>-.( <d bes>-.) g,\rest \shpSlurK <cis a g>-.( <cis a g>-.)                                          | %11
   a4\rest \shortStemTre <d a fis>-.( <d a fis>-.) \shortStemRev s8 \stemUp c^> d fis bes a \stemDown                  | %12
-%------------ Schirmer, Breitkopf & Härtel, and Cortot: Bar13 5th and 6th beat:<des bes g>
+  %------------ Schirmer, Breitkopf & Härtel, and Cortot: Bar13 5th and 6th beat:<des bes g>
   b,4\rest \shortStemTre \shpSlurI <d bes>-.( <d bes>-.)  g\rest \shpSlurI <des'bes g>-.( <des bes g>-.)              | %13
   g,4\rest \shpSlurK <bes c>-.( <bes c>-.) \shortStemRev \stemUp \posBeamA ees,8^>[ f a ees' d b16\rest cis]          | %14
   e,4\rest \stemDown \shpSlurL \shortStemTre <a f ees>-.( <a f ees>-.)
-     e\rest \shpSlurI <bes' f d>-.( <bes f d>-.) \shortStemRev                                                        | %15
+  e\rest \shpSlurI <bes' f d>-.( <bes f d>-.) \shortStemRev                                                        | %15
   e,4\rest \shortStemTre \shpSlurI <g ees>-.( <g ees>-.) \shortStemRev s8 c,^[^> d fis bes a]                         | %16
   a,4\rest \shpSlurI \shortStemTre <d bes>-.( <d bes>-.) c\rest \shpSlurI <g'd>-.( <g d>-.)                           | %17
   c,4\rest \shpSlurI <g'ees>-.(<g ees>-.) s8 \shortStemRev c,^[^> d fis bes a]                                        | %18
@@ -494,7 +510,7 @@ upperTwo =  \relative c' {
   s1.                                                                                                                 | %34
   s1. \tieUp \slurUp                                                                                                  | %35
   s4 \posHairpinH \shpSlurAC bes'8\<( d\! \posHairpinI f\> \shpSlurAD ees\!~ ees4) \shpSlurAF a,8\<( cis\!
-     \posHairpinI ees\> \shpSlurAE d\!~                                                                               | %36
+  \posHairpinI ees\> \shpSlurAE d\!~                                                                               | %36
   d4) \shpSlurAF bes8\<( d\! \posHairpinI f\> \shpSlurAD ees\!~ ees4) aes,8\<( cis\!\posHairpinI ees\> \shpSlurAG d\!~| %37
   \posHairpinHrvt d4) \shpSlurAM g,8( b d \shpSlurAN c~ c4) \shpSlurAO c,8( gis' bes a~                               | %38
   a4) \shpSlurAP ees8( b' d \shpSlurAN c~ c4) \alignBeamTwo  ees,8\< d cis c                                          | %39
@@ -528,26 +544,26 @@ upperTwo =  \relative c' {
   c,4\rest <e c>_.( <e c>)_.) a,\rest <e'c a>_.( <e c a>_.)                                                           | %97
   a,\rest <e'b>_.( \posHairpinR <e b>_.)\< s8 \stemUp d e! gis! c b                                                   | %98
   \stemDown c,4\rest\! \shpSlurHA \posScriptAP  <e c>_.( <e c>_.)
-     \posScriptAPrev \posScriptT d\rest_\crescTiny \shpSlurI <c'a>_.(<c a>_.)                                         | %99
+  \posScriptAPrev \posScriptT d\rest_\crescTiny \shpSlurI <c'a>_.(<c a>_.)                                         | %99
   \posScriptU g4\rest_\f \shpSlurI <c a e>_.( <c a e>_.) b8\rest-\hidePP \stemUp c,8 e gis b a                        | %100
   \stemDown \posScriptCE c,4\rest_\fzSforzato \shpSlurCB \posScriptY <e c>_.( <e c>_.) \posScriptYrev
-     \posScriptV e\rest_\crescTinyB \shpSlurCB \shortStemTwo \posScriptY <c'a e>_.( <c a e>_.) \posScriptYrev         | %101
+  \posScriptV e\rest_\crescTinyB \shpSlurCB \shortStemTwo \posScriptY <c'a e>_.( <c a e>_.) \posScriptYrev         | %101
   \posHairpinS e,4\rest\< \sempreCrescSpanner \shpSlurCB \posScriptY
-     \textSpannerDown <dis'c a>_.(\startTextSpan <dis c a>_.) \posScriptYrev g,\rest <dis'c a> \posHairpinT g,\rest\< | %102
+  \textSpannerDown <dis'c a>_.(\startTextSpan <dis c a>_.) \posScriptYrev g,\rest <dis'c a> \posHairpinT g,\rest\< | %102
   \posScriptW g4\rest_\sfSforzato\! <dis'c a> <dis c a> g,\rest <dis'c a> g,\rest                                     | %103
   \posScriptW g4\rest_\sfSforzato <dis'c a> <dis c a> g,\rest <dis'c a> g,\rest\stopTextSpan                          | %104
   g4\rest <fis'dis c><fis dis c> g,\rest <fis'dis c><fis dis c>                                                       | %105
   \repeat unfold 4 { s1. | }                                  | %106-109
-\squeezeNotation
+  \squeezeNotation
   \moveNoteTre a1.                                            | %110
   \moveNoteTre gis1.                                          | %111
   fis2. eis2 s4                                               | %112
-\tag #'printed {
-  \moveNoteNov <f cis>2. s4 <d b a>8<d b a><d b a><d b a>     | %113-print
-}
-\tag #'played {
-  <fis cis>2. <dis b a>4 <dis b a>8<dis b a><dis b a><dis b a>| %113-played
-}
+  \tag #'printed {
+    \moveNoteNov <f cis>2. s4 <d b a>8<d b a><d b a><d b a>     | %113-print
+  }
+  \tag #'played {
+    <fis cis>2. <dis b a>4 <dis b a>8<dis b a><dis b a><dis b a>| %113-played
+  }
   s1.                                                         | %114
   \unSqueezeNotation
   \repeat unfold 6 { s1. | }                                    %115-120
@@ -563,13 +579,13 @@ upperTwo =  \relative c' {
   \repeat unfold 8 { s1. | }                                    %142-149
   \stemDown \slurUp \shiftOnn
   s2 \shpSlurCX d,4~ \smallNotehead \moveNoteQtr d4 ees
-     \hideNotes \shpSlurCX e4~                            | %150
+  \hideNotes \shpSlurCX e4~                            | %150
   \unHideNotes \smallNotehead \moveNoteTwo e4 f e~
-     \smallNotehead \moveNoteQtr e f fis~                 | %151
+  \smallNotehead \moveNoteQtr e f fis~                 | %151
   \smallNotehead \moveNoteTwo \hideAccidental fis4 g fis~
-     \smallNotehead \moveNoteTwo fis g gis~               | %152
-  \smallNotehead \moveNoteTwo gis4 a_( ais)~ 
-     \smallNotehead \moveNoteQtr ais b bis                | %153
+  \smallNotehead \moveNoteTwo fis g gis~               | %152
+  \smallNotehead \moveNoteTwo gis4 a_( ais)~
+  \smallNotehead \moveNoteQtr ais b bis                | %153
   \repeat unfold 12 { s1. | }                               %154-165
   b2.\rest s                                              | %166
   \repeat unfold 7 { s1. | }                                %167-173
@@ -578,8 +594,10 @@ upperTwo =  \relative c' {
   \repeat unfold 2 { s1. | }                                               %176-177
   s2. \posScriptAP \shpSlurEB c,4_.( c\rest d_.)                         | %178
   \onceHideTuplet \times 3/4 { \shpSlurEB ees_.( d_. ees_. g_.) }
-     \hideTupletBracket \posScriptAQ \times 3/4 { \shpSlurEB 
-     g_.( aes_. bes_. \moveNoteSep aes_.) }                              | %179
+  \hideTupletBracket \posScriptAQ \times 3/4 {
+    \shpSlurEB
+    g_.( aes_. bes_. \moveNoteSep aes_.)
+  }                              | %179
   g2_. s1   \posScriptAPrev                               | %180
   \repeat unfold 2 { s1. | }                                %181-182
   s4 \hideTupletNumber \times 2/3{s8 des4 } s4 s4. ces4 s8| %183
@@ -656,12 +674,12 @@ upperTre = \relative c' {
   s1.                                      | %99
   s1  e4. s8                               | %100
   \repeat unfold 12 { s1. | }                %101-112
-\tag #'printed {
-  s4 \posScriptCJ a2_\sharpTxt s2.         | %113-print
-}
-\tag #'played {
-  s4 a2 <dis b a>4 s2                      | %113-midi
-}
+  \tag #'printed {
+    s4 \posScriptCJ a2_\sharpTxt s2.         | %113-print
+  }
+  \tag #'played {
+    s4 a2 <dis b a>4 s2                      | %113-midi
+  }
   \repeat unfold 80 { s1. | }                %114-193
   s1 \tweak Stem.transparent ##t d,2       | %194
   s1.                                      | %195
@@ -700,8 +718,10 @@ upperQtr = \relative c' {
   s1.                                      | %99
   s1 s8 gis4 s8                            | %100
   \repeat unfold 78 { s1. | }                %101-178
-  \stemUp s2. \onceHideTuplet \times 3/4 { s4 
-     \moveNoteSix \shortStemOne d'2. }     | %179
+  \stemUp s2. \onceHideTuplet \times 3/4 {
+    s4
+    \moveNoteSix \shortStemOne d'2.
+  }     | %179
   \repeat unfold 14 { s1. | }                %180-193
   \stemDown s1 s8 fis,4.                   | %194
   s1.                                      | %195
@@ -712,21 +732,21 @@ upperQtr = \relative c' {
   s1 cis4. s8                              | %200
   \repeat unfold 7 { s1. | }                 %201-207
   \time 4/4
-  \repeat unfold 57 { s1 | }                 %208-264  
+  \repeat unfold 57 { s1 | }                 %208-264
 }
 
 upperStaff =  <<
-  { 
-    \voiceOne \upperOne 
-  } \\ 
   {
-    \voiceTwo \upperTwo 
+    \voiceOne \upperOne
   } \\
   {
-    \voiceThree \upperTre 
+    \voiceTwo \upperTwo
   } \\
   {
-    \voiceFour \upperQtr 
+    \voiceThree \upperTre
+  } \\
+  {
+    \voiceFour \upperQtr
   }
 >>
 
@@ -760,16 +780,16 @@ lowerOne = \relative c, {
   d4\rest ees2 d4\rest \shortStemCin d2 \stemDown                                          | %23
   b8->(^\> c d\! c g'4)  cis,8->( d ees d g4)-\hideP                                       | %24
   \posHairpinD d8->_\<( ees f ees g4) \stemUp
-     \grace { \posBeamB \shpSlurV \shpSlurW dis16->_([_\( e]) \slashFlag f8 }
-     \stemDown \posScriptB \afterGrace e2.\trill { \stemUp \posBeamB dis16[ e]\!\) }       | %25
+  \grace { \posBeamB \shpSlurV \shpSlurW dis16->_([_\( e]) \slashFlag f8 }
+  \stemDown \posScriptB \afterGrace e2.\trill { \stemUp \posBeamB dis16[ e]\!\) }       | %25
   \stemDown \shpSlurY f2.^\p~_\( f4 \stemUp <e e,> <f f,>                                  | %26
   <fis~ fis,_~>2. <fis fis,>4 <eis eis,> <fis fis,>\)                                      | %27
   \shpSlurZ <g g,>1._\(                                                                    | %28
   <d d,>1.                                                                                 | %29
   <ees ees,>1.                                                                             | %30
   <c c,>2. <d d,>                                                                          | %31
-  <cis cis,>4\)\arpeggio \stemNeutral \doubleSlursOff 
-     <e' a, e>-.( <e a, e>-. <e a, e>-. <e a, e>-. <e a, e>-.)                             | %32
+  <cis cis,>4\)\arpeggio \stemNeutral \doubleSlursOff
+  <e' a, e>-.( <e a, e>-. <e a, e>-. <e a, e>-. <e a, e>-.)                             | %32
   <c,!c,!>4 \shpSlurGN <f'ees!a,f>-.(<f ees a,f>-.<f ees a,f>-.<f ees a,f>-.<f ees a,f>-.) | %33
   <bes,,bes,>4 <bes'f d>( <d bes f>) ees,,<c''g ees>( <ees c g>)                           | %34
   d,,4_. g'2 d2._(                                                                         | %35
@@ -825,17 +845,17 @@ lowerOne = \relative c, {
   \shortStemQtr \shpSlurBW ees,8( bes'g'ees bes'g \shortStemRev ees'4) d,4\rest d\rest     | %83
   \shortStemQtr \shpSlurBX ees,8( bes' aes'f bes aes \shortStemRev d4) d,4\rest d\rest     | %84
   \shortStemQtr ees,8( bes' \shortStemRev g'4) d\rest \shpSlurBY \shortStemQtr ees,8(ces'
-     \shortStemRev aes'4)d,\rest                                                           | %85
+  \shortStemRev aes'4)d,\rest                                                           | %85
   \shortStemQtr \shpSlurBV ees,8( bes'g'ees bes'g \shortStemRev ees'4) d,\rest d\rest      | %86
   \shortStemQtr \shpSlurBW ees,8( bes'g'ees bes'g \shortStemRev ees'4) d,\rest d\rest      | %87
   \shortStemQtr \shpSlurBX ees,8( bes'aes'f bes aes \shortStemRev d4) d,\rest d\rest       | %88
   \shortStemQtr ees,8( bes' \shortStemRev g'4) d\rest \shpSlurBY \shortStemQtr  ees,8(ces'
-     \shortStemRev aes'4)d,\rest                                                           | %89
+  \shortStemRev aes'4)d,\rest                                                           | %89
   \shortStemQtr \shpSlurBV  ees,8( bes'g' ees bes'g \shortStemRev ees'4) d,\rest d\rest    | %90
   \shortStemQtr \shpSlurBW g,8( d'bes'g d'bes \shortStemRev g'4) d,\rest d\rest            | %91
   \shpSlurBW bes8( f'd'bes f'd bes'4) d,,\rest d\rest                                      | %92
-  \ppSpanner \shortStemQtr d8(\startTextSpan a'f' 
-     \clef treble d a'f \shortStemRev d'4) b\rest b\rest                                   | %93
+  \ppSpanner \shortStemQtr d8(\startTextSpan a'f'
+  \clef treble d a'f \shortStemRev d'4) b\rest b\rest                                   | %93
   \clef bass \stemNeutral \slurDown
   d,,\rest\stopTextSpan \shpSlurI e,_.(-\hidePP e_.) d'\rest \shpSlurI e,_.( e_.)          | %94
   d'\rest \shpSlurI e,_.( e_.) b'\rest \shpSlurI <a'e>_.( <a e>_.)                         | %95
@@ -853,26 +873,26 @@ lowerOne = \relative c, {
   <a,a,>4 <cis'e,>(<e a,><a cis,><e a,><cis e,>)                                           | %107
   <b,b,>4 <b'fis>(<dis a><fis b,><dis a><b fis>)                                           | %108
   <e,e,>4 <b'e,>(<e gis,><gis b,><e gis,><b e,>)                                           | %109
-\squeezeNotation
+  \squeezeNotation
   <fis fis,>4 <d'fis,>( <a'a,>) <b,,b,> <d'~ fis,>( <a'd,b>)                               | %110
   <e,e,>4 <cis'e,>( <gis'gis,>) <a,,a,><cis'~e,>( <gis'cis,a>)                             | %111
-\tag #'printed {
-  <d,d,>4 <b'd,>(<fis'fis,>) <cis,cis,> \posScriptCL <cis'g>(_\sharpTxt <eis b>)           | %112-print
-}
-\tag #'played {
-  <d,d,>4 <b'd,>(<fis'fis,>) <cis,cis,> <cis'gis>(<eis b>)                                 | %112-midi
-}
-\tag #'printed {
-  \posScriptCF <fis,,fis,>4^> \posScriptCM f'2*127/128_\sharpTxt <bes,bes,>4*65/64 f'2         | %113-print
-}
-\tag #'played {
-  \posScriptCF <fis,fis,>4^> fis'2 \posScriptCH <bes,bes,>4_\chordMarkupA fis'2            | %113-midi
-}
+  \tag #'printed {
+    <d,d,>4 <b'd,>(<fis'fis,>) <cis,cis,> \posScriptCL <cis'g>(_\sharpTxt <eis b>)           | %112-print
+  }
+  \tag #'played {
+    <d,d,>4 <b'd,>(<fis'fis,>) <cis,cis,> <cis'gis>(<eis b>)                                 | %112-midi
+  }
+  \tag #'printed {
+    \posScriptCF <fis,,fis,>4^> \posScriptCM f'2*127/128_\sharpTxt <bes,bes,>4*65/64 f'2         | %113-print
+  }
+  \tag #'played {
+    \posScriptCF <fis,fis,>4^> fis'2 \posScriptCH <bes,bes,>4_\chordMarkupA fis'2            | %113-midi
+  }
   <e,e,>4
-\tag #'printed { \posScriptCN <gis'bes,>4_\naturalTxt <b ees,><d gis,><b ees,><gis bes,> }
-\tag #'played  {<gis b,>4 <b ees,><d gis,><b ees,><gis b,> }                               | %114
+  \tag #'printed { \posScriptCN <gis'bes,>4_\naturalTxt <b ees,><d gis,><b ees,><gis bes,> }
+  \tag #'played  {<gis b,>4 <b ees,><d gis,><b ees,><gis b,> }                               | %114
   <a,a,>4 <cis'e,> <e a,> <a cis, ><e a,><cis e,>                                          | %115
-\unSqueezeNotation
+  \unSqueezeNotation
   <b,b,>4 <b'fis ><dis a> <fis b, ><dis a><b fis>                                          | %116
   <e,e,>4 <b'e,> <e gis,> <gis b,><e gis,> <b e,>                                          | %117
   <e,e,>4 <ais e> <cis fis,> <e ais,!> <cis fis,> <ais e>                                  | %118
@@ -887,8 +907,8 @@ lowerOne = \relative c, {
   bes,4( d') d\rest bes,( d') d\rest                                                       | %127
   \stemDown \slurUp \shpSlurCK d4_>( f') d,\rest \shpSlurCK d_>( f') d,\rest               | %128
   \shpSlurCK d4_>( f') d,\rest \shpSlurCK d_>( f') \posScriptAE d,\rest\sf                 | %129
-  \stemNeutral \ottava #-1 \setOttavaStyle bes,,4 \ottava #0 
-     d''\rest d\rest <aes'f bes,> d,\rest d\rest                                           | %130
+  \stemNeutral \ottava #-1 \setOttavaStyle bes,,4 \ottava #0
+  d''\rest d\rest <aes'f bes,> d,\rest d\rest                                           | %130
   <d'aes f>4 d,\rest d\rest <f'd aes> d,\rest d\rest                                       | %131
   \clef treble
   <aes''f bes,>4 b\rest b\rest <d aes f> b\rest b\rest                                     | %132
@@ -901,7 +921,7 @@ lowerOne = \relative c, {
   \clef bass \doubleSlursOff \restDownOne R1*6/4 \stemDown                                 | %137
   ees,,4-. <g'ees>2 bes,,4-. a'!_( bes)                                                    | %138
   ees,4-. <g'ees>2 bes,,4-. a'!_( bes)                                                     | %139
-\unSqueezeNotation
+  \unSqueezeNotation
   ees,4-. <ees'bes>2 \shortStemCin aes,,4-. <c'aes>2                                       | %140
   bes,4-. <aes'f>2 bes,4-. <aes'f>2                                                        | %141
   ees4-. <g'ees>2 \shortStemCin bes,,4-. a'!_( bes)                                        | %142
@@ -914,16 +934,16 @@ lowerOne = \relative c, {
   \shpSlurCU <ees'aes,>4( ces,_>) d\rest \shpSlurCU <d'aes>( bes,_>) d\rest                | %149
   <ees ees,>4<g g,><aes aes,><g g,><ees ees,><bes'bes,>                                    | %150
   <a! a,!>4<f f,><bes bes,><a a,><f f,><c'c,>                                              | %151
-\squeezeNotation
+  \squeezeNotation
   <b b,>4 <g g,> <c c,> <b b,> <g g,> <d'd,>                                               | %152
   <cis cis,>4 <a a,> <e'e,><dis dis,><b b,><d d,>                                          | %153
   <cis,cis,>4_. d8\rest <a''fis cis a> \shpSlurDA <a fis cis a>4-.(
-     <a fis cis a>-.<a fis cis a>-.<a fis cis a>-.)                                        | %154
+  <a fis cis a>-.<a fis cis a>-.<a fis cis a>-.)                                        | %154
   \posScriptAG <a fis cis a>2.-> d,,4\rest d\rest \shpSlurCZ <ais ais,>_(                  | %155
   <gis gis,>4) d'8\rest <dis'a fis> <dis a fis>4(_>
-     <dis a fis>-.) d,\rest \shpSlurI <c! c,!>_(                                           | %156
-  <ces ces,>4) d8\rest <ees'!a,fis><ees a,fis>4->( 
-     <ees a,fis>-.) d,\rest \shpSlurI <ces ces,>_(                                         | %157
+  <dis a fis>-.) d,\rest \shpSlurI <c! c,!>_(                                           | %156
+  <ces ces,>4) d8\rest <ees'!a,fis><ees a,fis>4->(
+  <ees a,fis>-.) d,\rest \shpSlurI <ces ces,>_(                                         | %157
   \posHairpinAC <bes bes,>4_.) d\rest_\< d\rest d\rest <ees'c a>( <d bes aes>              | %158
   <ees bes g>4) d,\rest d\rest d\rest \clef treble <ees''c a>( <d bes aes>                 | %159
   <ees bes g>4) b\rest b\rest b\rest \shpSlurDH <ees'c a>( <d bes aes>\!                   | %160
@@ -931,9 +951,9 @@ lowerOne = \relative c, {
   <ees bes g>4) b,\rest b\rest <a! f ees c>_. b\rest b\rest                                | %162
   \restDownOne R1*6/4 \hideClef \clef bass                                                 | %163
   \tag #'printed { \posScriptAJ <ees,aes, ees c>4-.\arpeggio }
-     \tag #'played { <ees aes, ees ces>4\arpeggio }
-     \posScriptAK d,\rest_\fz \posScriptCS d\rest_\flatTxt d2.\rest                        | %164
-\unSqueezeNotation
+  \tag #'played { <ees aes, ees ces>4\arpeggio }
+  \posScriptAK d,\rest_\fz \posScriptCS d\rest_\flatTxt d2.\rest                        | %164
+  \unSqueezeNotation
   \stemDown ces,4_> c\rest c\rest c2.\rest                                                 | %165
   bes8 \shpSlurDN f'( bes d bes f bes, f'bes f'bes,f)                                      | %166
   \shpSlurDP ees8( bes'ees g ees bes ees,bes'ees bes'ees,bes)                              | %167
@@ -947,11 +967,11 @@ lowerOne = \relative c, {
   ees,8( bes'ees g bes ees g ees bes g ees bes)                      | %175
   \shpSlurDQ f8( c'ees bes'ees,c) \shpSlurDU f,( c'ees a ees c)      | %176
   \grace { \posPedalI s16\sustainOn s16  } \shpSlurEG bes,8( bes'f'bes d f
-     \clef treble d'bes f \clef bass d bes \posPedalJ f)\sustainOff  | %177
+  \clef treble d'bes f \clef bass d bes \posPedalJ f)\sustainOff  | %177
   \shpSlurDU bes,8( e g c g e) \shpSlurDU bes( e g c g e)            | %178
   \shpSlurDU bes8( f'a!c a f) \shpSlurDU bes,( f'aes d aes f)        | %179
   \shpSlurEH ees,8\(\sustainOn bes'ees g ees bes  ees,bes'ees bes'
-     \posPedalM ees,\sustainOff bes                                  | %180
+  \posPedalM ees,\sustainOff bes                                  | %180
   ees,8 bes'ees g ees bes  ees,bes'ees bes'ees,bes\)                 | %181
   \shpSlurEJ ees,8\( bes'd aes'd,bes  ees,bes'd bes'd,bes            | %182
   ees,8 bes'ees g ees bes\) \shpSlurEL ees,( ces'ees aes ees ces)    | %183
@@ -972,7 +992,7 @@ lowerOne = \relative c, {
   d'4\rest d,_.( d_.) d'\rest d,_.( d_.)                             | %197
   d'4\rest d,_.( d_.) d'\rest \shpSlurI d,_.( d_.)                   | %198
   d'4\rest \posScriptAV d,_.(^\crescTinyD \posHairpinAI d_.)_\<
-     b'\rest <bes'g d>_.(<bes g d>_.)                                | %199
+  b'\rest <bes'g d>_.(<bes g d>_.)                                | %199
   d,4\rest <bes'g d>_.(\! <bes g d>_.) g,\rest \stemDown d_.( d_.)   | %200
   f4\rest d_.( d_.) b'\rest <bes'g d>_.(<bes g d>_.)                 | %201
   d,4\rest <bes'g d>_.(<bes g d>_.) d,\rest <bes'g d> b,\rest | %202
@@ -980,9 +1000,9 @@ lowerOne = \relative c, {
   d4\rest <bes'g d><bes g d> d,\rest <bes'g d> d,\rest        | %204
   d4\rest <e'cis bes><e cis bes> d,\rest <e'cis bes> d,\rest  | %205
   \stemNeutral \slurUp <d,d,>4\arpeggio <bes''d,>(
-     <d g,> <g bes,> <d g,> <bes d,>)                 | %206
+  <d g,> <g bes,> <d g,> <bes d,>)                 | %206
   <d,,d,> <c''fis,d>( <d c fis,> <fis c a>
-     <d c fis,> <c fis,d>)                            | %207
+  <d c fis,> <c fis,d>)                            | %207
   \time 4/4
   <g,g,>4 d'\rest <g'd bes> bes,,_.                   | %208
   <g''d bes> d,-. <g'd bes> g,-.                      | %209
@@ -993,7 +1013,7 @@ lowerOne = \relative c, {
   <g'c,a> a,,_. <g''ees c> a,-.                       | %214
   <fis'd c> d,-. <fis'd c> a,-.                       | %215
   <g'd g,>-. \stemDown \slurDown
-     \posScriptBF \shpSlurFJ c,,2.(->                 | %216
+  \posScriptBF \shpSlurFJ c,,2.(->                 | %216
   d4-.) s4 \posScriptBG g,-. s4                       | %217
   \shpSlurFO c1(                                      | %218
   d4-.) s \posScriptAP g,_. s \posScriptAPrev         | %219
@@ -1016,12 +1036,12 @@ lowerOne = \relative c, {
   <bes bes,>4-. s <c c,>-. s                          | %236
   <d d,>4-. s <c c,>-. s                              | %237
   <bes bes,>4-. d,\rest \staffUp \slurUp
-     \shpSlurFF <d'''bes g>8_>( d,) s4                | %238
+  \shpSlurFF <d'''bes g>8_>( d,) s4                | %238
   \shpSlurFF <d bes g>8_>( d,) s4 \staffDown
-     \shpSlurFF <d bes g>8_>([ d,)] s4                | %239
+  \shpSlurFF <d bes g>8_>([ d,)] s4                | %239
   <fis,fis,>8->( <g g,>) s4 <cis cis,>8->( <d d,>) s4 | %240
   <fis,fis,>8->( <g g,>) s4 <cis cis,>8->( <d d,>) s4 | %241
-\tempoAgitPrestis \hideTempo
+  \tempoAgitPrestis \hideTempo
   \stemNeutral <d, d,>2-> d'\rest                                    | %242
   d2\rest <e'cis bes!g>4. \posHairpinAF <e cis bes g>8\<             | %243
   <fis cis bes g>2_>\! <e cis bes g>4. \posHairpinAF <e cis bes g>8\<| %244
@@ -1031,32 +1051,44 @@ lowerOne = \relative c, {
   <fis c a d,>1->)                                    | %248
   \restDownTwo R1                                     | %249
   \posScriptBM \shpSlurGE g,,,1^>_~\( \stemDown       | %250
-  \scaleDurations 16/21 { \posBeamI g16 a bes c d e fis
-     g a bes c d e!fis!g a bes c d e fis }            | %251
+  \scaleDurations 16/21 {
+    \posBeamI g16 a bes c d e fis
+    g a bes c d e!fis!g a bes c d e fis
+  }            | %251
   \slurDown \tupletDown
   g8-.\) \stemUp d,\rest d4\rest \shpSlurGG <g,g,>4.( <g g,>8        | %252
   \hideTupletBracket
   <g g,>2) \tuplet 6/4 { \posScriptBN d'8\rest d,[( g a c bes] }     | %253
   bes8_.) d\rest d4\rest \shpSlurGJ g,,2_~\(                         | %254
-  \scaleDurations 16/28 { \posBeamK g16[ a bes c d e fis g
-     a bes c d e fis g a bes \clef treble c d e fis
-     g a bes c d e fis] } \stemNeutral \shortStemRev                 | %255
+  \scaleDurations 16/28 {
+    \posBeamK g16[ a bes c d e fis g
+    a bes c d e fis g a bes \clef treble c d e fis
+    g a bes c d e fis]
+  } \stemNeutral \shortStemRev                 | %255
   g8-.\) b,\rest b4\rest \clef bass <g,,g,>4.(<g g,>8                | %256
-  <g g,>2) \tuplet 6/4 { \posScriptBS d'8\rest \posScriptBQ
-     \shpSlurGH d^([_\forteTxt g bes ees d] }                        | %257
-  d8-.) d,\rest d4\rest \tuplet 3/2 { \posScriptBY \acciaccatura 
-     { \shpSlurHI bes,8} \posScriptCU <bes bes'>4_^ \acciaccatura { \shpSlurHI b8 } <b b'>4_^
-     \acciaccatura { \shpSlurHI c8 } <c c'>4_^ }                     | %258
+  <g g,>2) \tuplet 6/4 {
+    \posScriptBS d'8\rest \posScriptBQ
+    \shpSlurGH d^([_\forteTxt g bes ees d]
+  }                        | %257
+  d8-.) d,\rest d4\rest \tuplet 3/2 {
+    \posScriptBY \acciaccatura
+    { \shpSlurHI bes,8} \posScriptCU <bes bes'>4_^ \acciaccatura { \shpSlurHI b8 } <b b'>4_^
+    \acciaccatura { \shpSlurHI c8 } <c c'>4_^
+  }                     | %258
   \hideTupletNumber
-  \tuplet 3/2 { \acciaccatura { \shpSlurHI cis8 } <cis cis'>4_^ 
-     \acciaccatura { \shpSlurHI d8 } <d d'>4_^ \acciaccatura { \shpSlurHI dis8 } 
-     <dis dis'>4_^ \acciaccatura { \shortStemTwo \shpSlurHI e8 }
-     \tag #'printed { \posScriptCQ <e ees'>4_.^\naturalTxt } \tag #'played { <e e'>4_. }
-     \undo \posScriptBS
-     <f f'>_.  <fis fis'>_. }                                        | %259
-  \tuplet 3/2 { <g g'>4_.<fis fis'>_.<f f'>_.<e e'>_.
-     <ees ees'>_.<d d'>_.                                            | %260
-  <cis cis'>4_.<c c'>_.<b b'>_.<bes bes'>_.<a a'>_. <aes aes'>_. }   | %261-end tuplets
+  \tuplet 3/2 {
+    \acciaccatura { \shpSlurHI cis8 } <cis cis'>4_^
+    \acciaccatura { \shpSlurHI d8 } <d d'>4_^ \acciaccatura { \shpSlurHI dis8 }
+    <dis dis'>4_^ \acciaccatura { \shortStemTwo \shpSlurHI e8 }
+    \tag #'printed { \posScriptCQ <e ees'>4_.^\naturalTxt } \tag #'played { <e e'>4_. }
+    \undo \posScriptBS
+    <f f'>_.  <fis fis'>_.
+  }                                        | %259
+  \tuplet 3/2 {
+    <g g'>4_.<fis fis'>_.<f f'>_.<e e'>_.
+    <ees ees'>_.<d d'>_.                                            | %260
+    <cis cis'>4_.<c c'>_.<b b'>_.<bes bes'>_.<a a'>_. <aes aes'>_.
+  }   | %261-end tuplets
   <g g'>2_. d''\rest                                                 | %262
   <g'd g,>1-^                                                        | %263
   <g,,g,>1\fermata                                                   | %264
@@ -1068,10 +1100,10 @@ lowerTwo = \relative c {
   \repeat unfold 7 { s1 | }                          % 1-7
   \time 6/4
   \repeat unfold 14 { s1. | }                        %8-21
-  \stemDown \posHairpinAS s4^\> \shpSlurT c,-._( 
-     g''-.)\! s \shpSlurT d,-._( g'-.)             | %22
+  \stemDown \posHairpinAS s4^\> \shpSlurT c,-._(
+  g''-.)\! s \shpSlurT d,-._( g'-.)             | %22
   s4 \shpSlurT ees,4-._( g'-.) s^\<
-     \shpSlurT d,-._( g'-.)\!                      | %23
+  \shpSlurT d,-._( g'-.)\!                      | %23
   \repeat unfold 11 { s1. | }                        %24-34
   \stemUp \slurUp \tieUp
   s4 <bes ees>(^\> <d bes>2 <cis bes>4 <c a>)\!    | %35
@@ -1147,7 +1179,7 @@ lowerTwo = \relative c {
   fis2. e2) c8\rest fis                            | %202
   fis2.( e2) c8\rest fis                           | %203
   fis2.( e2) e8\rest fis                           | %204
-  \shpSlurHL 
+  \shpSlurHL
   a2.^>( \shpSlurHK g2)_( \staffUp \stemDown a4)   | %205
   \repeat unfold 2 { s1. | }                         %206-207
   \repeat unfold 8 { s1  | }                         %208-215
@@ -1173,14 +1205,14 @@ lowerTwo = \relative c {
   s4 \posScriptBH <bes g d>^> s <a fis d c>        | %235
   s4 <g d g,> s <g ees a,>                         | %236
   s4 \posScriptBH <bes g d>^> s <a fis d c>        | %237
-  
+
 }
 breaks = {
   \time 4/4
   \repeat unfold 3 { s1 | \mNoBreak } s1 | \mBreak        % line 1 ( 1- 4)
   \repeat unfold 3 { s1 | \mNoBreak }
   \time 6/4
-     \repeat unfold 2 { s1.| \mNoBreak} s1. | \mBreak     % line 2 ( 5-10)
+  \repeat unfold 2 { s1.| \mNoBreak} s1. | \mBreak     % line 2 ( 5-10)
   \repeat unfold 4 { s1. | \mNoBreak } s1. | \mBreak      % line 3 (11-15)
   \repeat unfold 4 { s1. | \mNoBreak } s1. | \mBreak      % line 4 (16-20)
   \repeat unfold 4 { s1. | \mNoBreak } s1. | \mBreak      % line 5 (21-25)
@@ -1243,13 +1275,13 @@ breaks = {
 
 lowerStaff = <<
   {
-    \voiceOne \lowerOne 
+    \voiceOne \lowerOne
   } \\
   {
-    \voiceTwo \lowerTwo 
+    \voiceTwo \lowerTwo
   } \\
   {
-    \breaks 
+    \breaks
   }
 >>
 
@@ -1389,288 +1421,288 @@ dynamics = {
   s2 s4... s32                                        | %255
   s2 s8 s4.                                           | %256
   s2 s8 s4.                                           | %257
-   s4 s4. s4.                                         | %258
+  s4 s4. s4.                                         | %258
   s2 s8 s4.                                           | %259
   s2 s2                                               | %260
   s1                                                  | %261
   s16 s4.. s2                                         | %262
-} 
+}
 
 pedal = {
- \repeat unfold 6 { s1 | }                                % 1-6
- s1                                                     | % 7
- s2. s2\sustainOn s8 s8\sustainOff                      | % 8
- \repeat unfold 23 { s1. | }                              % 9-31
- s4 \posPedalA s1\sustainOn  s16 s8.\sustainOff         | %32
- s16 s8.\sustainOn s1 s8 s16. s32\sustainOff            | %33
- s4\sustainOn s s\sustainOff s\sustainOn s s\sustainOff            | %34
- s4\sustainOn s4. s4\sustainOff s8 s2                              | %35
- s4..\sustainOn s4\sustainOff s16 s4..\sustainOn s4\sustainOff s16 | %36
- s4..\sustainOn s4\sustainOff s16 s4..\sustainOn s4\sustainOff s16 | %37
- \repeat unfold 2 { s1. | }                                          %38-39
- s2\sustainOn s4\sustainOff s4..\sustainOn s4\sustainOff s16       | %40
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff             | %41
- \posPedalB s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %42
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %43
- s1.                                                    | %44
- s2.\sustainOn s8 s8\sustainOff s2 \posPedalRev         | %45
- s1.                                                    | %46
- \posPedalC s2\sustainOn s4 s8 s8\sustainOff s2         | %47
- s1.                                                    | %48
- s2\sustainOn s8 s8\sustainOff s2. \posPedalRev         | %49
- s1.                                                    | %50
- s2\sustainOn s8. s16\sustainOff s2.                    | %51
- s16 s8.\sustainOn s4 s1\sustainOff                     | %52
- s1.                                                    | %53
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %54
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %55
- s1.\sustainOn                                          | %56
- s1 s4 s4\sustainOff \posPedalD                         | %57
- s1\sustainOn s4 s4\sustainOff                          | %58
- s4\sustainOn s2. s4 s4\sustainOff                      | %59
- s4\sustainOn s1 s4                                     | %60
- s1 s4 s4\sustainOff \posPedalE                         | %61
- s1\sustainOn s4 s4\sustainOff                          | %62
- s1\sustainOn s4 s4\sustainOff                          | %63
- s1.\sustainOn                                          | %64
- s1.                                                    | %65
- s1.                                                    | %66
- s1 s4 \posPedalC s4\sustainOff                         | %67
- s1\sustainOn s2\sustainOff                             | %68
- s1\sustainOn s4. s8\sustainOff                         | %69
- s1\sustainOn s2\sustainOff                             | %70
- s1\sustainOn s4 s4\sustainOff                          | %71
- s1\sustainOn s4 s4\sustainOff                          | %72
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %73
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %74
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %75
- s1\sustainOn s2\sustainOff                             | %76
- s1\sustainOn s4 s4\sustainOff                          | %77
- %---------------------------------- the SustainOff prior to 6th beat (bar 78) pulls
- %---------------------------------- the note column unexpectedly to left..why?
- s1\sustainOn s8. s16\sustainOff s4                     | %78
- s1\sustainOn s4. s8\sustainOff \posPedalRev            | %79
- %---------------------------------- can't get this one to land on 4th beat
- %---------------------------------- ...trying results in notecolumn shifts
- s2.\sustainOn s8 s8\sustainOff s2                      | %80
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %81
- s1\sustainOn s4 s4\sustainOff                          | %82
- s1\sustainOn s4 s4\sustainOff                          | %83
- s1\sustainOn s4 s4\sustainOff                          | %84
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %85
- s1\sustainOn s4 s4\sustainOff                          | %86
- s1\sustainOn s4 s4\sustainOff                          | %87
- s1\sustainOn s4 s4\sustainOff                          | %88
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %89
- s1\sustainOn s4 s4\sustainOff                          | %90
- s1\sustainOn s4 s4\sustainOff                          | %91
- s4\sustainOn s8\sustainOff s8 s2.\sustainOn s4\sustainOff | %92
- s1\sustainOn s4 s4\sustainOff                          | %93
- s1\sustainOn s4 s16 s8.\sustainOff                     | %94
- s1\sustainOn s4.. s16\sustainOff                       | %95
- s16 s8.\sustainOn s4 s4\sustainOff s2\sustainOn s8 s8\sustainOff | %96
- s2\sustainOn s16 s8.\sustainOff s2\sustainOn s16 s8.\sustainOff  | %97
- s1\sustainOn s4. s16\sustainOff s16                    | %98
- s1.\sustainOn                                          | %99
- s2 s4\sustainOff s4\sustainOn s4. s16\sustainOff s16   | %100
- \posPedalF s1\sustainOn s4 s4\sustainOff               | %101
- s2\sustainOn s4\sustainOff s2\sustainOn s8 s8\sustainOff| %102
- s2\sustainOn s4\sustainOff s2\sustainOn s8 s8\sustainOff| %103
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %104
- \posPedalRev
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %105
- \repeat unfold 4 { s1. | }                               %106-109
- s2\sustainOn s4\sustainOff s16 s4\sustainOn s8 s8.\sustainOff s8  | %110
- s2\sustainOn s4\sustainOff s16 s4\sustainOn s8 s8.\sustainOff s8  | %111
- s2\sustainOn s4\sustainOff s2\sustainOn s8. s16\sustainOff        | %112
- \repeat unfold 2 { s1. | }                               %113-114
- s1\sustainOn s4 s4\sustainOff                          | %115
- s16.. s64\sustainOn s4. s2. s4\sustainOff              | %116
- s1\sustainOn s4 s4\sustainOff                          | %117
- s1\sustainOn s4 s4\sustainOff                          | %118
- \hideNextPedal s2\sustainOn s8. s16\sustainOff s2.     | %119
- s16.. s64\sustainOn s8 s2. s8. \posPedalH s16\sustainOff s4                   | %120
- s1.                                                                           | %121
- s16.. s64\sustainOn s8 s4 s4\sustainOff s16. s32\sustainOn s4. s4\sustainOff  | %122
- s16.. s64\sustainOn s4. s4\sustainOff s2.              | %123
- \grace { s8\sustainOn s16 } s1.                        | %124
- s1 s4. s8\sustainOff                                   | %125
- \repeat unfold 4 { s1. | }                               %126-129
- s16.. \noPadPedal s64\sustainOn s4. s1                 | %130
- \repeat unfold 7 { s1. | }                               %131-137
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %138
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %139
- s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %140
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff              | %141
- s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %142
- s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %143
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff              | %144
- s2\sustainOn s4 s32 s8..\sustainOff s2                             | %145
- s4.\sustainOn s8\sustainOff s4 s\sustainOn s\sustainOff s          | %146
- s4.\sustainOn s8\sustainOff s4 s\sustainOn s\sustainOff s          | %147
- s4.\sustainOn s8\sustainOff s4 s4..\sustainOn s16\sustainOff s4    | %148
- s2. s4..\sustainOn s16\sustainOff s4                               | %149
- s4.\sustainOn s8\sustainOff s1                                     | %150
- \repeat unfold 3 { s1. | }                                           %151-153
- s16.. s64\sustainOn \posHairpinAA s8\< s2. s4 s8\! s16 s16         | %154
- s1 s4 s32 s16.\sustainOff s8                                       | %155
- \posPedalB s16. s32\sustainOn s8 s4 s2 s4 s32 s16.\sustainOff s8   | %156
- s16.. s64\sustainOn s8 s4 s2 s4 s16 s16\sustainOff s8 \posPedalRev | %157
- \repeat unfold 4 { s1. | }                               %159-161
- s2. s16.. \noPadPedal s64\sustainOn s8 s2              | %162
- s2 s8 s4.\sustainOff s2                                | %163
- s16. s32\sustainOn s4 s2 s4.\sustainOff  s4            | %164
- \repeat unfold 3 { s1. | }                               %165-167
- s2\sustainOn s8 s8\sustainOff s16 s4..\sustainOn s8. s16\sustainOff         | %168
- s2.\sustainOn s2 s8. s16\sustainOff                                         | %169
- s16 s4..\sustainOn s8. s16\sustainOff s2\sustainOn s8. s16\sustainOff       | %170
- s16 s4..\sustainOn s8. s16\sustainOff s16 s4..\sustainOn s8. s16\sustainOff | %171
- s16 s4..\sustainOn s8. s16\sustainOff s16 s4..\sustainOn s8. s16\sustainOff | %172
- s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %173
- s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %174
- \repeat unfold 2 { s1. | }                                           %175-176
- s1.                                                                | %177
- s16 s2.\sustainOn s8. s4.. s16\sustainOff                          | %178
- s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s8\sustainOff     | %179
- s1.                                                                | %180
- s1\sustainOn s4. s8\sustainOff                                     | %181
- s1\sustainOn s4. s8\sustainOff                                     | %182
- s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s16 s16\sustainOff| %183
- s16 s8.\sustainOn s2. s8. s8.\sustainOff s8                        | %184
- s2.\sustainOn s4. s8\sustainOff s4                                 | %185
- s2.\sustainOn s4. s8\sustainOff s4                                 | %186
- s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s16 s16\sustainOff| %187
- s16 s4..\sustainOn s1                                  | %188
- s1 s4. s8\sustainOff                                   | %189
- s16 s4..\sustainOn s1                                  | %190
- s1.                                                    | %191
- s2. s2.\sustainOff                                     | %192
- s1.                                                    | %193
- s1\sustainOn s4.. s16\sustainOff                       | %194
- s16 s8.\sustainOn s2 s4 s4.. s16\sustainOff            | %195
- s16 s8.\sustainOn s4 s4\sustainOff s16 s8.\sustainOn s4.. s16\sustainOff  | %196 
- s16 s8.\sustainOn s4. s8\sustainOff s16 s8.\sustainOn s4.. s16\sustainOff | %197
- s16 s8.\sustainOn s2.. s4.\sustainOff                  | %198
- s1.\sustainOn                                          | %199
- s2 s4\sustainOff s2\sustainOn s8 s8\sustainOff         | %200
- s1\sustainOn s4 s16 s8.\sustainOff                     | %201
- s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %202
- s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %203
- s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %204
- s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %205
- \repeat unfold 2 { s1. | }                                                %206-207
- s1                                                                      | %208
- s4.\sustainOn s8\sustainOff s16 s16\sustainOn s4 s8\sustainOff          | %209
- s4.\sustainOn s16 s16\sustainOff s2                                     | %210
- s1                                                                      | %211
- s2.\sustainOn s8. s16\sustainOff                                        | %212
- s4.\sustainOn s8\sustainOff s16 s16\sustainOn s4 s8\sustainOff          | %213
- s2\sustainOn s2\sustainOff                                              | %214
- s1                                                                      | %215
- s4 s2\sustainOn s8. s16\sustainOff                                      | %216
- s4.\sustainOn s8\sustainOff s4.\sustainOn s8\sustainOff                 | %217
- s2.\sustainOn s8. s16\sustainOff                                        | %218
- s4\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff             | %219
- s4\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff             | %220
- s1                                                                      | %221
- s16 s8.\sustainOn s8 s8\sustainOff s2                                   | %222
- s2\sustainOn s2\sustainOff                                          | %223
- s4 s2\sustainOn s8 s8\sustainOff                                    | %224
- s4\sustainOn s16 s8.\sustainOff s4\sustainOn s8. s16\sustainOff     | %225
- s4..\sustainOn s16\sustainOff s2                                    | %226
- s16 s4\sustainOn s16 s8\sustainOff s16 s4.\sustainOn s16\sustainOff | %227
- \repeat unfold 3 { s1 | }                                             %228-230
- s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                         | %231
- s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                         | %232
- s2.\sustainOn s16 s8.\sustainOff                                    | %233
- s16 s8.\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff    | %234
- s16 s8.\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff    | %235
- s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff  | %236
- s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff  | %237
- s1\sustainOn                                                        | %238
- s2. s8 s32 s16.\sustainOff                                          | %239
- \repeat unfold 6 { s1 | }                                             %240-245
- s1\sustainOn                                                        | %246
- s1                                                                  | %247
- s4... s32\sustainOff s2                                             | %248
- \repeat unfold 3 { s1 | }                                             %249-251
- s4.. s16\sustainOn s2                                               | %252
- s2 s128\sustainOff s4.....                                          | %253
- s1                                                                  | %254
- s1                                                                  | %255
- s4.. s16\sustainOn s2                                               | %256
- s2\sustainOff s2                                                    | %257
- \repeat unfold 4 { s1 | }                                             %258-261
- s64 s4....\sustainOn s2                                             | %262
- s1                                                                  | %263
- s2. s4\sustainOff                                                   | %264
+  \repeat unfold 6 { s1 | }                                % 1-6
+  s1                                                     | % 7
+  s2. s2\sustainOn s8 s8\sustainOff                      | % 8
+  \repeat unfold 23 { s1. | }                              % 9-31
+  s4 \posPedalA s1\sustainOn  s16 s8.\sustainOff         | %32
+  s16 s8.\sustainOn s1 s8 s16. s32\sustainOff            | %33
+  s4\sustainOn s s\sustainOff s\sustainOn s s\sustainOff            | %34
+  s4\sustainOn s4. s4\sustainOff s8 s2                              | %35
+  s4..\sustainOn s4\sustainOff s16 s4..\sustainOn s4\sustainOff s16 | %36
+  s4..\sustainOn s4\sustainOff s16 s4..\sustainOn s4\sustainOff s16 | %37
+  \repeat unfold 2 { s1. | }                                          %38-39
+  s2\sustainOn s4\sustainOff s4..\sustainOn s4\sustainOff s16       | %40
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff             | %41
+  \posPedalB s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %42
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %43
+  s1.                                                    | %44
+  s2.\sustainOn s8 s8\sustainOff s2 \posPedalRev         | %45
+  s1.                                                    | %46
+  \posPedalC s2\sustainOn s4 s8 s8\sustainOff s2         | %47
+  s1.                                                    | %48
+  s2\sustainOn s8 s8\sustainOff s2. \posPedalRev         | %49
+  s1.                                                    | %50
+  s2\sustainOn s8. s16\sustainOff s2.                    | %51
+  s16 s8.\sustainOn s4 s1\sustainOff                     | %52
+  s1.                                                    | %53
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %54
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %55
+  s1.\sustainOn                                          | %56
+  s1 s4 s4\sustainOff \posPedalD                         | %57
+  s1\sustainOn s4 s4\sustainOff                          | %58
+  s4\sustainOn s2. s4 s4\sustainOff                      | %59
+  s4\sustainOn s1 s4                                     | %60
+  s1 s4 s4\sustainOff \posPedalE                         | %61
+  s1\sustainOn s4 s4\sustainOff                          | %62
+  s1\sustainOn s4 s4\sustainOff                          | %63
+  s1.\sustainOn                                          | %64
+  s1.                                                    | %65
+  s1.                                                    | %66
+  s1 s4 \posPedalC s4\sustainOff                         | %67
+  s1\sustainOn s2\sustainOff                             | %68
+  s1\sustainOn s4. s8\sustainOff                         | %69
+  s1\sustainOn s2\sustainOff                             | %70
+  s1\sustainOn s4 s4\sustainOff                          | %71
+  s1\sustainOn s4 s4\sustainOff                          | %72
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %73
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %74
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %75
+  s1\sustainOn s2\sustainOff                             | %76
+  s1\sustainOn s4 s4\sustainOff                          | %77
+  %---------------------------------- the SustainOff prior to 6th beat (bar 78) pulls
+  %---------------------------------- the note column unexpectedly to left..why?
+  s1\sustainOn s8. s16\sustainOff s4                     | %78
+  s1\sustainOn s4. s8\sustainOff \posPedalRev            | %79
+  %---------------------------------- can't get this one to land on 4th beat
+  %---------------------------------- ...trying results in notecolumn shifts
+  s2.\sustainOn s8 s8\sustainOff s2                      | %80
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %81
+  s1\sustainOn s4 s4\sustainOff                          | %82
+  s1\sustainOn s4 s4\sustainOff                          | %83
+  s1\sustainOn s4 s4\sustainOff                          | %84
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %85
+  s1\sustainOn s4 s4\sustainOff                          | %86
+  s1\sustainOn s4 s4\sustainOff                          | %87
+  s1\sustainOn s4 s4\sustainOff                          | %88
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %89
+  s1\sustainOn s4 s4\sustainOff                          | %90
+  s1\sustainOn s4 s4\sustainOff                          | %91
+  s4\sustainOn s8\sustainOff s8 s2.\sustainOn s4\sustainOff | %92
+  s1\sustainOn s4 s4\sustainOff                          | %93
+  s1\sustainOn s4 s16 s8.\sustainOff                     | %94
+  s1\sustainOn s4.. s16\sustainOff                       | %95
+  s16 s8.\sustainOn s4 s4\sustainOff s2\sustainOn s8 s8\sustainOff | %96
+  s2\sustainOn s16 s8.\sustainOff s2\sustainOn s16 s8.\sustainOff  | %97
+  s1\sustainOn s4. s16\sustainOff s16                    | %98
+  s1.\sustainOn                                          | %99
+  s2 s4\sustainOff s4\sustainOn s4. s16\sustainOff s16   | %100
+  \posPedalF s1\sustainOn s4 s4\sustainOff               | %101
+  s2\sustainOn s4\sustainOff s2\sustainOn s8 s8\sustainOff| %102
+  s2\sustainOn s4\sustainOff s2\sustainOn s8 s8\sustainOff| %103
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %104
+  \posPedalRev
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %105
+  \repeat unfold 4 { s1. | }                               %106-109
+  s2\sustainOn s4\sustainOff s16 s4\sustainOn s8 s8.\sustainOff s8  | %110
+  s2\sustainOn s4\sustainOff s16 s4\sustainOn s8 s8.\sustainOff s8  | %111
+  s2\sustainOn s4\sustainOff s2\sustainOn s8. s16\sustainOff        | %112
+  \repeat unfold 2 { s1. | }                               %113-114
+  s1\sustainOn s4 s4\sustainOff                          | %115
+  s16.. s64\sustainOn s4. s2. s4\sustainOff              | %116
+  s1\sustainOn s4 s4\sustainOff                          | %117
+  s1\sustainOn s4 s4\sustainOff                          | %118
+  \hideNextPedal s2\sustainOn s8. s16\sustainOff s2.     | %119
+  s16.. s64\sustainOn s8 s2. s8. \posPedalH s16\sustainOff s4                   | %120
+  s1.                                                                           | %121
+  s16.. s64\sustainOn s8 s4 s4\sustainOff s16. s32\sustainOn s4. s4\sustainOff  | %122
+  s16.. s64\sustainOn s4. s4\sustainOff s2.              | %123
+  \grace { s8\sustainOn s16 } s1.                        | %124
+  s1 s4. s8\sustainOff                                   | %125
+  \repeat unfold 4 { s1. | }                               %126-129
+  s16.. \noPadPedal s64\sustainOn s4. s1                 | %130
+  \repeat unfold 7 { s1. | }                               %131-137
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %138
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %139
+  s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %140
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff              | %141
+  s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %142
+  s2\sustainOn s4\sustainOff \noPadPedal s2\sustainOn s4\sustainOff  | %143
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff              | %144
+  s2\sustainOn s4 s32 s8..\sustainOff s2                             | %145
+  s4.\sustainOn s8\sustainOff s4 s\sustainOn s\sustainOff s          | %146
+  s4.\sustainOn s8\sustainOff s4 s\sustainOn s\sustainOff s          | %147
+  s4.\sustainOn s8\sustainOff s4 s4..\sustainOn s16\sustainOff s4    | %148
+  s2. s4..\sustainOn s16\sustainOff s4                               | %149
+  s4.\sustainOn s8\sustainOff s1                                     | %150
+  \repeat unfold 3 { s1. | }                                           %151-153
+  s16.. s64\sustainOn \posHairpinAA s8\< s2. s4 s8\! s16 s16         | %154
+  s1 s4 s32 s16.\sustainOff s8                                       | %155
+  \posPedalB s16. s32\sustainOn s8 s4 s2 s4 s32 s16.\sustainOff s8   | %156
+  s16.. s64\sustainOn s8 s4 s2 s4 s16 s16\sustainOff s8 \posPedalRev | %157
+  \repeat unfold 4 { s1. | }                               %159-161
+  s2. s16.. \noPadPedal s64\sustainOn s8 s2              | %162
+  s2 s8 s4.\sustainOff s2                                | %163
+  s16. s32\sustainOn s4 s2 s4.\sustainOff  s4            | %164
+  \repeat unfold 3 { s1. | }                               %165-167
+  s2\sustainOn s8 s8\sustainOff s16 s4..\sustainOn s8. s16\sustainOff         | %168
+  s2.\sustainOn s2 s8. s16\sustainOff                                         | %169
+  s16 s4..\sustainOn s8. s16\sustainOff s2\sustainOn s8. s16\sustainOff       | %170
+  s16 s4..\sustainOn s8. s16\sustainOff s16 s4..\sustainOn s8. s16\sustainOff | %171
+  s16 s4..\sustainOn s8. s16\sustainOff s16 s4..\sustainOn s8. s16\sustainOff | %172
+  s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %173
+  s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %174
+  \repeat unfold 2 { s1. | }                                           %175-176
+  s1.                                                                | %177
+  s16 s2.\sustainOn s8. s4.. s16\sustainOff                          | %178
+  s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s8\sustainOff     | %179
+  s1.                                                                | %180
+  s1\sustainOn s4. s8\sustainOff                                     | %181
+  s1\sustainOn s4. s8\sustainOff                                     | %182
+  s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s16 s16\sustainOff| %183
+  s16 s8.\sustainOn s2. s8. s8.\sustainOff s8                        | %184
+  s2.\sustainOn s4. s8\sustainOff s4                                 | %185
+  s2.\sustainOn s4. s8\sustainOff s4                                 | %186
+  s16 s4..\sustainOn s8 s4\sustainOff s2\sustainOn s16 s16\sustainOff| %187
+  s16 s4..\sustainOn s1                                  | %188
+  s1 s4. s8\sustainOff                                   | %189
+  s16 s4..\sustainOn s1                                  | %190
+  s1.                                                    | %191
+  s2. s2.\sustainOff                                     | %192
+  s1.                                                    | %193
+  s1\sustainOn s4.. s16\sustainOff                       | %194
+  s16 s8.\sustainOn s2 s4 s4.. s16\sustainOff            | %195
+  s16 s8.\sustainOn s4 s4\sustainOff s16 s8.\sustainOn s4.. s16\sustainOff  | %196
+  s16 s8.\sustainOn s4. s8\sustainOff s16 s8.\sustainOn s4.. s16\sustainOff | %197
+  s16 s8.\sustainOn s2.. s4.\sustainOff                  | %198
+  s1.\sustainOn                                          | %199
+  s2 s4\sustainOff s2\sustainOn s8 s8\sustainOff         | %200
+  s1\sustainOn s4 s16 s8.\sustainOff                     | %201
+  s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %202
+  s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %203
+  s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %204
+  s2\sustainOn s16 s8.\sustainOff s16 s8.\sustainOn s4 s16 s8.\sustainOff | %205
+  \repeat unfold 2 { s1. | }                                                %206-207
+  s1                                                                      | %208
+  s4.\sustainOn s8\sustainOff s16 s16\sustainOn s4 s8\sustainOff          | %209
+  s4.\sustainOn s16 s16\sustainOff s2                                     | %210
+  s1                                                                      | %211
+  s2.\sustainOn s8. s16\sustainOff                                        | %212
+  s4.\sustainOn s8\sustainOff s16 s16\sustainOn s4 s8\sustainOff          | %213
+  s2\sustainOn s2\sustainOff                                              | %214
+  s1                                                                      | %215
+  s4 s2\sustainOn s8. s16\sustainOff                                      | %216
+  s4.\sustainOn s8\sustainOff s4.\sustainOn s8\sustainOff                 | %217
+  s2.\sustainOn s8. s16\sustainOff                                        | %218
+  s4\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff             | %219
+  s4\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff             | %220
+  s1                                                                      | %221
+  s16 s8.\sustainOn s8 s8\sustainOff s2                                   | %222
+  s2\sustainOn s2\sustainOff                                          | %223
+  s4 s2\sustainOn s8 s8\sustainOff                                    | %224
+  s4\sustainOn s16 s8.\sustainOff s4\sustainOn s8. s16\sustainOff     | %225
+  s4..\sustainOn s16\sustainOff s2                                    | %226
+  s16 s4\sustainOn s16 s8\sustainOff s16 s4.\sustainOn s16\sustainOff | %227
+  \repeat unfold 3 { s1 | }                                             %228-230
+  s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                         | %231
+  s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                         | %232
+  s2.\sustainOn s16 s8.\sustainOff                                    | %233
+  s16 s8.\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff    | %234
+  s16 s8.\sustainOn s16 s8.\sustainOff s4.\sustainOn s8\sustainOff    | %235
+  s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff  | %236
+  s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff  | %237
+  s1\sustainOn                                                        | %238
+  s2. s8 s32 s16.\sustainOff                                          | %239
+  \repeat unfold 6 { s1 | }                                             %240-245
+  s1\sustainOn                                                        | %246
+  s1                                                                  | %247
+  s4... s32\sustainOff s2                                             | %248
+  \repeat unfold 3 { s1 | }                                             %249-251
+  s4.. s16\sustainOn s2                                               | %252
+  s2 s128\sustainOff s4.....                                          | %253
+  s1                                                                  | %254
+  s1                                                                  | %255
+  s4.. s16\sustainOn s2                                               | %256
+  s2\sustainOff s2                                                    | %257
+  \repeat unfold 4 { s1 | }                                             %258-261
+  s64 s4....\sustainOn s2                                             | %262
+  s1                                                                  | %263
+  s2. s4\sustainOff                                                   | %264
 }
 
 pedalTwo = {
- \repeat unfold 7 { s1 | }                                %1-7
- \repeat unfold 30 { s1. | }                              %8-37
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %38
- s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %39
- \repeat unfold 10 { s1. | }                              %40-49
- s2\sustainOn s8 s32\sustainOff s16. s2.                | %50
- \repeat unfold 2 { s1. | }                               %51-52
- s2\sustainOn s1\sustainOff                             | %53
- \repeat unfold 52 { s1. | }                             %54-105
- s4 \posPedalL s2.\sustainOn s4 \posPedalG s4\sustainOff| %106
- s1\sustainOn s4 s4\sustainOff                          | %107
- s1\sustainOn s4 s4\sustainOff                          | %108
- s1\sustainOn s4 s4\sustainOff \posPedalRev             | %109
- \repeat unfold 3 { s1. | }                               %110-112
- s16 s8.\sustainOn s4 s8 s8\sustainOff \posPedalN s2\sustainOn s16 s8.\sustainOff  | %113
- s16.. s64\sustainOn s8 s2. s4. s16\sustainOff s16                      | %114
- \repeat unfold 4 { s1. | }                                               %115-118
- s16. s32\sustainOn s4. s8. \hideNextPedal s16\sustainOff s2.           | %119
- s1 s4.... \posPedalH s64\sustainOn                                     | %120
- s2 s8. s16\sustainOff s2.                                              | %121
- s1.                                                    | %122
- s2. s16. s32\sustainOn s4. s4\sustainOff               | %123
- \repeat unfold 42 { s1. | }                              %124-165
- s16. s32\sustainOn s8 s1 s4\sustainOff                 | %166
- s16. s32\sustainOn s8 s1 s4\sustainOff                 | %167
- \repeat unfold 7 { s1. | }                               %168-174
- s1\sustainOn s4.. s16\sustainOff                                   | %175
- s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %176
- s1.                                                                | %177
- s1.                                                                | %178
- s1.                                                                | %179
- \repeat unfold 26 { s1. | }                                          %180-205
- s1\sustainOn s4. s8\sustainOff                                     | %206
- s2.\sustainOn s8. s16\sustainOff s2                                | %207
- s2.\sustainOn s8 \posPedalK s8\sustainOff                          | %208
- \repeat unfold 19 { s1 | }                                           %209-227
- s4\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff      | %228
- s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff | %229
- s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                        | %230
- \repeat unfold 2 { s1 | }                                            %231-232
+  \repeat unfold 7 { s1 | }                                %1-7
+  \repeat unfold 30 { s1. | }                              %8-37
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %38
+  s2\sustainOn s4\sustainOff s2\sustainOn s4\sustainOff  | %39
+  \repeat unfold 10 { s1. | }                              %40-49
+  s2\sustainOn s8 s32\sustainOff s16. s2.                | %50
+  \repeat unfold 2 { s1. | }                               %51-52
+  s2\sustainOn s1\sustainOff                             | %53
+  \repeat unfold 52 { s1. | }                             %54-105
+  s4 \posPedalL s2.\sustainOn s4 \posPedalG s4\sustainOff| %106
+  s1\sustainOn s4 s4\sustainOff                          | %107
+  s1\sustainOn s4 s4\sustainOff                          | %108
+  s1\sustainOn s4 s4\sustainOff \posPedalRev             | %109
+  \repeat unfold 3 { s1. | }                               %110-112
+  s16 s8.\sustainOn s4 s8 s8\sustainOff \posPedalN s2\sustainOn s16 s8.\sustainOff  | %113
+  s16.. s64\sustainOn s8 s2. s4. s16\sustainOff s16                      | %114
+  \repeat unfold 4 { s1. | }                                               %115-118
+  s16. s32\sustainOn s4. s8. \hideNextPedal s16\sustainOff s2.           | %119
+  s1 s4.... \posPedalH s64\sustainOn                                     | %120
+  s2 s8. s16\sustainOff s2.                                              | %121
+  s1.                                                    | %122
+  s2. s16. s32\sustainOn s4. s4\sustainOff               | %123
+  \repeat unfold 42 { s1. | }                              %124-165
+  s16. s32\sustainOn s8 s1 s4\sustainOff                 | %166
+  s16. s32\sustainOn s8 s1 s4\sustainOff                 | %167
+  \repeat unfold 7 { s1. | }                               %168-174
+  s1\sustainOn s4.. s16\sustainOff                                   | %175
+  s2\sustainOn s8 s8.\sustainOff s16\sustainOn s2 s16 s16\sustainOff | %176
+  s1.                                                                | %177
+  s1.                                                                | %178
+  s1.                                                                | %179
+  \repeat unfold 26 { s1. | }                                          %180-205
+  s1\sustainOn s4. s8\sustainOff                                     | %206
+  s2.\sustainOn s8. s16\sustainOff s2                                | %207
+  s2.\sustainOn s8 \posPedalK s8\sustainOff                          | %208
+  \repeat unfold 19 { s1 | }                                           %209-227
+  s4\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff      | %228
+  s16 s8.\sustainOn s16 s8.\sustainOff s4..\sustainOn s16\sustainOff | %229
+  s16 s8.\sustainOn s4 s32 s8..\sustainOff s4                        | %230
+  \repeat unfold 2 { s1 | }                                            %231-232
 }
 
-%-------Typeset music 
+%-------Typeset music
 \score {
-    \keepWithTag #'printed
-    \new PianoStaff <<
-        \new Staff = "upper" \with { \consists "Span_arpeggio_engraver" }
-           { \clef treble \global \connectArpeggio \upperStaff }
-        \new Dynamics = "dyns" { \dynamics }
-        \new Staff = "lower" \with { \consists "Span_arpeggio_engraver" }
-           { \clef bass \global \connectArpeggio \lowerStaff }
-        \new Dynamics = "pedOne" { \pedal }
-        \new Dynamics = "pedTwo" { \pedalTwo }
-    >>
-    \layout{ } 
+  \keepWithTag #'printed
+  \new PianoStaff <<
+    \new Staff = "upper" \with { \consists "Span_arpeggio_engraver" }
+    { \clef treble \global \connectArpeggio \upperStaff }
+    \new Dynamics = "dyns" { \dynamics }
+    \new Staff = "lower" \with { \consists "Span_arpeggio_engraver" }
+    { \clef bass \global \connectArpeggio \lowerStaff }
+    \new Dynamics = "pedOne" { \pedal }
+    \new Dynamics = "pedTwo" { \pedalTwo }
+  >>
+  \layout{ }
 }
 
 %-------generate Midi
 \score {
-    \keepWithTag #'played
-    \context PianoStaff <<
-        \set PianoStaff.midiInstrument = "acoustic grand"
-        \new Staff = "upper" { \clef treble \global \upperStaff }
-        \new Staff = "lower" { \clef bass \global \lowerStaff }
-    >>
-    \midi  { }
+  \keepWithTag #'played
+  \context PianoStaff <<
+    \set PianoStaff.midiInstrument = "acoustic grand"
+    \new Staff = "upper" { \clef treble \global \upperStaff }
+    \new Staff = "lower" { \clef bass \global \lowerStaff }
+  >>
+  \midi  { }
 }

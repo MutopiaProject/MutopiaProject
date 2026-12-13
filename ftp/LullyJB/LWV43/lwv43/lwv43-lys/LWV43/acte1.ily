@@ -13,7 +13,7 @@
 \markup \column {
   \personnage "Maître de musique"
   \didascalie "parlant à ses musiciens."
-  \texte \justify { 
+  \texte \justify {
     Venez, entrez dans cette salle, et vous reposez là,
     en attendant qu'il vienne.
   }
@@ -310,7 +310,7 @@
     de velours rouge, et une camisole de velours vert, dont il est vêtu.)
   }
   \null
-  \texte \justify { 
+  \texte \justify {
     Voici encore un petit déshabillé pour faire le matin
     mes exercices.
   }
@@ -749,7 +749,7 @@
 }
 \markup \column {
   \didascalie \justify {
-    Quatre danseurs exécutent tous les mouvements différents, 
+    Quatre danseurs exécutent tous les mouvements différents,
     et toutes les fortes de pas que le maître à danser leur
     commande ; et cette danse fait le premier intermède.
   }

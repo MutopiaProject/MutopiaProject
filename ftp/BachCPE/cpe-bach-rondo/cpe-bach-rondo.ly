@@ -17,9 +17,9 @@
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 
- footer = "Mutopia-2015/04/03-177"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/04/03-177"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 Global =  {\key es\major \time 2/4 \partial 8}
@@ -339,7 +339,7 @@ MDI =  \relative c'' {
   <f c'>2
   <es g>4 s4
   \bar "|."
-  }
+}
 MDII =  \relative c'' {
   \stemDown g8
   g2
@@ -652,7 +652,7 @@ MDII =  \relative c'' {
   s
   s
   s
-  }
+}
 
 MSI =  \relative c {
   r8
@@ -965,7 +965,7 @@ MSI =  \relative c {
   as4 g8 r
   r2
   r
-  }
+}
 MSII =  \relative c' {
   s8
   s2
@@ -1277,27 +1277,28 @@ MSII =  \relative c' {
   s
   s
   s
-  }
-
-\score { {
-  \context PianoStaff <<
-    \set PianoStaff.midiInstrument = "harpsichord"
-    \context Staff = "up" <<
-      \Global \clef treble
-      \context Voice=One \MDI
-      \context Voice=Two \MDII
-    >>
-    \context Staff = "down" <<
-      \Global \clef bass
-      \context Voice=One \MSI
-      \context Voice=Two \MSII
-    >>
-  >>
 }
+
+\score {
+  {
+    \context PianoStaff <<
+      \set PianoStaff.midiInstrument = "harpsichord"
+      \context Staff = "up" <<
+        \Global \clef treble
+        \context Voice=One \MDI
+        \context Voice=Two \MDII
+      >>
+      \context Staff = "down" <<
+        \Global \clef bass
+        \context Voice=One \MSI
+        \context Voice=Two \MSII
+      >>
+    >>
+  }
 
   \midi {
     \tempo 4 = 66
-    }
+  }
 
-\layout {}
+  \layout {}
 }

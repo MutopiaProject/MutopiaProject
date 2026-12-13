@@ -22,8 +22,8 @@ bassiGroup =  \context PianoStaff = bassi_group  <<
 		\set Staff.midiInstrument = #"contrabass"
 		\set Staff.instrumentName = #"Contrabasso"
 		\set Staff.shortInstrumentName = #"Cb."
-		\transposition c 
-	 	\clef "bass" 
+		\transposition c
+	 	\clef "bass"
 		%\set Staff.clefGlyph = #"clefs.F"
 		%\set Staff.clefPosition = #2
 
@@ -34,21 +34,21 @@ bassiGroup =  \context PianoStaff = bassi_group  <<
 %}
 
 bassiGroup =  \context PianoStaff = "bassi_group"  <<
-	\context Staff=violoncelloStaff <<
-		\set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = #"Violoncello   "
-    		\set Staff.shortInstrumentName = #"Vc.  "
-		\clef "bass"
-		\global
-		\violoncello
-	>>
-	\context Staff=contrabassoStaff <<
-		\set Staff.midiInstrument = #"contrabass"
-		\set Staff.instrumentName = #"Contrabasso   "
-		\set Staff.shortInstrumentName = #"Cb.  "
-		\transposition c 
-	 	\clef "bass" 
-		\global
-		\contrabasso
-	>>
+  \context Staff=violoncelloStaff <<
+    \set Staff.midiInstrument = #"cello"
+    \set Staff.instrumentName = #"Violoncello   "
+    \set Staff.shortInstrumentName = #"Vc.  "
+    \clef "bass"
+    \global
+    \violoncello
+  >>
+  \context Staff=contrabassoStaff <<
+    \set Staff.midiInstrument = #"contrabass"
+    \set Staff.instrumentName = #"Contrabasso   "
+    \set Staff.shortInstrumentName = #"Cb.  "
+    \transposition c
+    \clef "bass"
+    \global
+    \contrabasso
+  >>
 >>

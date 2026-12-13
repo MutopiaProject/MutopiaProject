@@ -8,11 +8,11 @@
 
 
 violinIIFirstMov =  \relative af' {
-    \clef "treble"
-    \key bf \major
-    \time 3/4
-    \tempo Andante
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 3/4
+  \tempo Andante
+  \repeat volta 2 {
     R2. | % 2
     af4\f-\tweak Y-offset #-1.7 -. g -. r | % 3
     R2. | % 4
@@ -52,9 +52,9 @@ violinIIFirstMov =  \relative af' {
     e2( f8) r | % 29
     f4 <d bf' g'>\f r | \barNumberCheck #30
     bf4\p a r | % 31
-}
-\partLineBreak
-\repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     c4\p c r | % 32
     r4 f r | % 33
     f8.( ef32 d) c4 c | % 34
@@ -106,5 +106,5 @@ violinIIFirstMov =  \relative af' {
     ef2( d8) r | % 68
     bf4 <bf g' ef'>\f r | % 69
     c8.(\p ef16) d4 r
+  }
 }
-    }

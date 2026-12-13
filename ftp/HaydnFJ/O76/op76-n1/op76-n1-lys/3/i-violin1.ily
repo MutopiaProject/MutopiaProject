@@ -14,32 +14,32 @@ violinIFirstMov =  \relative g'' {
     | d,,-. r <g, g'>-. r <c e>4 r
     | R1
     | r4 r16. g'32 a16. b32 c16. d32 e16. f32 g8 c-.
-    | \acciaccatura b8 a4( g8) c,-. \acciaccatura b8 a4( g16.) g'32 
+    | \acciaccatura b8 a4( g8) c,-. \acciaccatura b8 a4( g16.) g'32
     e16. c32
-    | b16.\fz c32 d16. e32 f16. e32 f16. a32 
-    e16. g32 d16. f32 c16. g'32 e16. c32 
+    | b16.\fz c32 d16. e32 f16. e32 f16. a32
+    e16. g32 d16. f32 c16. g'32 e16. c32
 
     % 10
-    | b16.\fz c32 d16. e32 f16. e32 f16. a32 
+    | b16.\fz c32 d16. e32 f16. e32 f16. a32
     e16. g32 d16. f32 c16. g'32 e16. c32
-    | b16. c32 d16. e32 f16. g32 a16. b32 
+    | b16. c32 d16. e32 f16. g32 a16. b32
     c16. d32 e16. f32 g16. g32 g16. g32
     | \repeat unfold 8 { g16. g32 }
     | g16. g,32 g'16. g,32 g'16. g,32 g'16. g,32 g'4 r
     | r r8 d8-.\f b4( c8)-. a-.
     | b-. d4 c b16\trill a b8 a ~
-    | a g16\trill fis g8 f ~ 
+    | a g16\trill fis g8 f ~
     f e16\trill dis e8 d
     | << { cis2( c4) e8( c) } { s2 s8 s8^\turn } >>
     | b4 d8( b) g'4.( a16 g)
     | fis8 d, r d''-. b8.\trill( a32 b) c8-. a-.
 
     % 20
-    | g( b) a-. b-. 
+    | g( b) a-. b-.
     gis8.(\trill fis32 gis) a8 \appoggiatura g16 fis16( e32 fis)
-    | g8 \appoggiatura d16 cis16( b32 cis) d8 g 
+    | g8 \appoggiatura d16 cis16( b32 cis) d8 g
     fis8.(\trill\fz e32 fis) g8-. g-.
-    | fis8.(\trill\fz e32 fis) g8-. g-. 
+    | fis8.(\trill\fz e32 fis) g8-. g-.
     fis8.(\trill\fz e32 fis) g8-. b-.
     | \tuplet 6/4 { c16[\ff a fis d c a] } \tuplet 6/4 { fis[ a c d fis a] } c8 r r
     << { b,8( a4. b8) } \\ { g8\p ~ g fis16 e fis8 gis } >> <c a>4 r8 e-.\fz
@@ -85,7 +85,7 @@ violinIFirstMov =  \relative g'' {
     | r16. f,!32\f e16. d32 c16. e32 a16. c32 e16.( dis32) e16.( dis32) e8 r
 
     % 50
-    | r16. e,32 fis16. gis32 a16. b32 c16. d32 
+    | r16. e,32 fis16. gis32 a16. b32 c16. d32
     \repeat unfold 2 { e16.( dis32 e16. dis32 e16. dis32 e16. dis32) }
     e16.( dis32 e16. dis32) e8-.\noBeam f-.\p
     | d4-. r8 e-. c4-. r8 bes'-.
@@ -111,11 +111,11 @@ violinIFirstMov =  \relative g'' {
 
     % 70
     | dis8 fis4\fz dis16 b e8 e4\fz gis16 e
-    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32 
+    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32
     e16. fis32 gis16. a32 b16. gis32 b16. gis32
     | a16. cis32 gis16. b32 fis16. a32 fis16. dis32 e8 b'4\fz gis16 e
     | fis16. a32 fis16. dis32 b16. dis32 fis16. dis32 e8 e4\fz gis16 e
-    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32 
+    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32
     e16. fis32 gis16. a32 b16. gis32 b16. gis32
     | a16. cis32 gis16. b32 fis16. a32 fis16. dis32 e8 b'4\fz gis16 e
     | fis16. a32 fis16. dis32 b16. dis32 fis16. dis32 e8 e4\fz b'8
@@ -124,7 +124,7 @@ violinIFirstMov =  \relative g'' {
     | dis fis4 dis16 b e8 g4 e8\pp
 
     % 80
-    | b4( c8) a g16( fis g a) 
+    | b4( c8) a g16( fis g a)
     \repeat unfold 4 { b8[ \acciaccatura dis8 e] }
     b-.\noBeam g'-.\f
     | e4( f!8)-. d-. c4-. r8 g-.\p
@@ -133,21 +133,21 @@ violinIFirstMov =  \relative g'' {
     | d,,-. r <g, g'>-. r <c e>4 r
     | R1
     | r4 r16. g'32 a16. b32 c16. d32 e16. f32 g8 c-.
-    | \slashedGrace b8 a4( g8) c,-. 
+    | \slashedGrace b8 a4( g8) c,-.
     \slashedGrace b8 a4( g16.) g'32 e16. c32
-    | b16.\fz c32 d16. e32 f16. e32 f16. a32 
+    | b16.\fz c32 d16. e32 f16. e32 f16. a32
     e16. g32 d16. f32 c16. g'32 e16. c32
 
     % 90
-    | b16.\fz c32 d16. e32 f16. e32 f16. a32 
+    | b16.\fz c32 d16. e32 f16. e32 f16. a32
     e16. f32 g16. a32 bes16. a32 bes16. d32
-    | a16. c32 g16. bes32 f16. c'32 a16. f32 
+    | a16. c32 g16. bes32 f16. c'32 a16. f32
     e16. f32 g16. a32 bes16. a32 bes16. g32
-    | f16. a32 e16. g32 d16. a'32 g16. f32 
+    | f16. a32 e16. g32 d16. a'32 g16. f32
     e16. g32 d16. f32 c16. g'32 f16. e32
     | d16. f32 a16. g32 f16. e32 d16. c32 g4 r8 g'-.
     | e8.[(\trill d32 e]) f8[-. d]-. c[( e]) d[-. e]-.
-    | cis8.(\trill b32 cis) d8 \grace { c16( } b16)( a32 b) 
+    | cis8.(\trill b32 cis) d8 \grace { c16( } b16)( a32 b)
     c8 \grace { g16( } fis16)( e32 fis) g8 g'
     | a4\trill b\trill c\trill d8-. e-.
     | \repeat unfold 2 { \tuplet 6/4 { f16[ d b g b d] } } f8 r r\fermata e,-.\p

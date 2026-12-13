@@ -3,9 +3,10 @@ g''8 c'' c''' |
 b'' c'''16(  b'') a''(  b'') |
 g''8 \grace {
   \override Stem   #'stroke-style = #"grace"
-  \override Grace.Stem   #'stroke-style = #'() f''16 
-  \revert Stem #'stroke-style }
- e''16 d'' c''8 |
+  \override Grace.Stem   #'stroke-style = #'() f''16
+  \revert Stem #'stroke-style
+}
+e''16 d'' c''8 |
 %%5
 r g'' e'' |
 d''4 c''8 |
@@ -188,4 +189,3 @@ r b'' e'' |
 dis'' b' r |
 %%155
 R4.*3 |
-

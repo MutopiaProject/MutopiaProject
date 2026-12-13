@@ -8,21 +8,23 @@
       \new Staff << \global \clef "basse" \includeNotes "basse" >>
     >>
     \new ChoirStaff <<
-      \new Staff \withLyrics << 
-        \global \clef "vdessus" \includeNotes "voix-dessus" 
+      \new Staff \withLyrics <<
+        \global \clef "vdessus" \includeNotes "voix-dessus"
       >> \includeLyrics "paroles1"
-      \new Staff \withLyrics << 
-        \global \clef "vhaute-contre" \includeNotes "voix-haute-contre" 
+      \new Staff \withLyrics <<
+        \global \clef "vhaute-contre" \includeNotes "voix-haute-contre"
       >> \includeLyrics "paroles2"
-      \new Staff \withLyrics << 
-        \global \clef "vtaille" \includeNotes "voix-taille" 
+      \new Staff \withLyrics <<
+        \global \clef "vtaille" \includeNotes "voix-taille"
       >> \includeLyrics "paroles3"
-      \new Staff \withLyrics << 
-        \global \clef "vbasse" \includeNotes "voix-basse" 
+      \new Staff \withLyrics <<
+        \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles4"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }

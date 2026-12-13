@@ -55,36 +55,36 @@ oboe = \relative c'' {
 
   \barNumberCheck #12
   | d4
-    \tuplet 3/2 8 {
-      r16 a( d)
-      f( e) d
-  |   cis( e) cis-!
-      bes( a) a
-      a-! cis( d
-      e f g)
-  |   f( e d)
-    }
-    d8
-    \tuplet 3/2 8 {
-      r16 a' g
-      f e d
-  |   cis e cis
-      bes( a) a-!
-      a-! cis( d
-      e f g)
-    }
+  \tuplet 3/2 8 {
+    r16 a( d)
+    f( e) d
+    |   cis( e) cis-!
+    bes( a) a
+    a-! cis( d
+    e f g)
+    |   f( e d)
+  }
+  d8
+  \tuplet 3/2 8 {
+    r16 a' g
+    f e d
+    |   cis e cis
+    bes( a) a-!
+    a-! cis( d
+    e f g)
+  }
 
   \barNumberCheck #16
   | \tuplet 3/2 8 {
-      f( e) d
-      \acciaccatura e d( cis d)
-      a-! cis( d
-      e f g)
-  |   f( e) d-!
-      a'( g) f-!
-      bes( a) g-!
-      f( e) d-!
-    }
+    f( e) d
+    \acciaccatura e d( cis d)
+    a-! cis( d
+    e f g)
+    |   f( e) d-!
+    a'( g) f-!
+    bes( a) g-!
+    f( e) d-!
+  }
   | cis8 a' a, r
   | f'4~ f16 a( g) e-!
 
@@ -114,19 +114,19 @@ oboe = \relative c'' {
 
   \barNumberCheck #36
   | a8 \tuplet 3/2 8 {
-      c16( b bes) a g f e d c
-  |   bes a g f e g c e f g a bes
-    }
+    c16( b bes) a g f e d c
+    |   bes a g f e g c e f g a bes
+  }
   | a8 \tuplet 3/2 8 {
-      c16 b bes a g f e d c
-  |   bes a g f e g c e f g a bes
-    }
+    c16 b bes a g f e d c
+    |   bes a g f e g c e f g a bes
+  }
 
   \barNumberCheck #40
   | a8 \tuplet 3/2 8 {
-      c16 gis( a) a e( f) f cis( d)
-  |   d a( bes) bes fis( g) g( a) bes bes( c) d
-    }
+    c16 gis( a) a e( f) f cis( d)
+    |   d a( bes) bes fis( g) g( a) bes bes( c) d
+  }
   | c4 \afterGrace g'\trill { f16 g }
   | f4 r8 c16. c32
 
@@ -192,11 +192,12 @@ oboe = \relative c'' {
   | c'4( bes8) a-!
   | g8. bes16 a8 c16. c32
   | c8( d,) \tuplet 3/2 8 { r16 bes'( a g a bes) }
-  | bes8( c,) \tuplet 3/2 8 { r16 a'( g f g a)
+  | bes8( c,) \tuplet 3/2 8 {
+    r16 a'( g f g a)
 
-  \barNumberCheck #84
-  |   g( fis g) bes( a) g-! f( e) d-! c( d) e-!
-    }
+    \barNumberCheck #84
+    |   g( fis g) bes( a) g-! f( e) d-! c( d) e-!
+  }
   | f4 r
   | f16[( \tuplet 3/2 { g32 f e] } f16) c'-. bes a g f
   | \acciaccatura g16 f( es) es4 es8(
@@ -221,9 +222,10 @@ oboe = \relative c'' {
 
   \barNumberCheck #100
   | a( gis) gis( f) f( e) e( d)
-  | cis8\noBeam \tuplet 3/2 8 { cis16( d) e-! e( f) g-! g( f) e-!
-  |   f-! cis( d \acciaccatura e d cis d) a'( g) f-! f( e) d-!
-    }
+  | cis8\noBeam \tuplet 3/2 8 {
+    cis16( d) e-! e( f) g-! g( f) e-!
+    |   f-! cis( d \acciaccatura e d cis d) a'( g) f-! f( e) d-!
+  }
   | cis8 a32( b cis d e f g f a g f e)
 
   \barNumberCheck #104
@@ -246,44 +248,49 @@ oboe = \relative c'' {
 
   \barNumberCheck #116
   | d8.( f16) e8.( cis16)
-  | d8 \tuplet 3/2 8 { a16( b) cis-!
-      \acciaccatura e d( cis d) e-! f-! g-!
-  |   \acciaccatura g f( e f) g-! a-! bes-! a( g) f-! e( d) cis-!
-    }
-  | d8 \tuplet 3/2 8 { a16( b) cis-!
-      \acciaccatura e d( cis d) e-! f-! g-!
+  | d8 \tuplet 3/2 8 {
+    a16( b) cis-!
+    \acciaccatura e d( cis d) e-! f-! g-!
+    |   \acciaccatura g f( e f) g-! a-! bes-! a( g) f-! e( d) cis-!
+  }
+  | d8 \tuplet 3/2 8 {
+    a16( b) cis-!
+    \acciaccatura e d( cis d) e-! f-! g-!
 
-  \barNumberCheck #120
-  |   \acciaccatura g f( e f) g-! a-! bes-! a( g) f-! e( d) cis-!
-  |   d( f a) \acciaccatura bes a( g a) bes( a g)
-        \acciaccatura a g( f g)
-  |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
-  |   f( g) a \acciaccatura g a( g a) bes( a) g
-        \acciaccatura a g( f g)
+    \barNumberCheck #120
+    |   \acciaccatura g f( e f) g-! a-! bes-! a( g) f-! e( d) cis-!
+    |   d( f a) \acciaccatura bes a( g a) bes( a g)
+    \acciaccatura a g( f g)
+    |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
+    |   f( g) a \acciaccatura g a( g a) bes( a) g
+    \acciaccatura a g( f g)
 
-  \barNumberCheck #124
-  |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
-    }
-  | \tuplet 3/2 8 { f-!\noBeam d( e f e d) bes-!\noBeam d( e f e d)
-  |   a-!\noBeam d( e f e d) gis,-!\noBeam d'( e f e d)
-  |   a f a d a d f d f a f d
-    }
+    \barNumberCheck #124
+    |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
+  }
+  | \tuplet 3/2 8 {
+    f-!\noBeam d( e f e d) bes-!\noBeam d( e f e d)
+    |   a-!\noBeam d( e f e d) gis,-!\noBeam d'( e f e d)
+    |   a f a d a d f d f a f d
+  }
 
   \barNumberCheck #128
   | e2\trill
-  | \tuplet 3/2 8 { d16( f a) \acciaccatura bes a( g a) bes( a g)
-        \acciaccatura a g( f g)
-  |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
-  |   f( g) a \acciaccatura g a( g a) bes( a) g
-        \acciaccatura a g( f g)
+  | \tuplet 3/2 8 {
+    d16( f a) \acciaccatura bes a( g a) bes( a g)
+    \acciaccatura a g( f g)
+    |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
+    |   f( g) a \acciaccatura g a( g a) bes( a) g
+    \acciaccatura a g( f g)
 
-  \barNumberCheck #132
-  |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
-    }
-  | \tuplet 3/2 8 { f-!\noBeam d( e f e d) bes-!\noBeam d( e f e d)
-  |   a-!\noBeam d( e f e d) gis,-!\noBeam d'( e f e d)
-  |   a f a d a d f d f a f d
-    }
+    \barNumberCheck #132
+    |   a( g f) \acciaccatura g f( e f) g( f e) \acciaccatura f e( d e)
+  }
+  | \tuplet 3/2 8 {
+    f-!\noBeam d( e f e d) bes-!\noBeam d( e f e d)
+    |   a-!\noBeam d( e f e d) gis,-!\noBeam d'( e f e d)
+    |   a f a d a d f d f a f d
+  }
 
   \barNumberCheck #136
   | e2\trill
@@ -320,16 +327,16 @@ bassoon = \relative c {
 
   \barNumberCheck #12
   | \tuplet 3/2 8 {
-      d16-! f( g
-      a b cis
-    }
-    d8) d,
+    d16-! f( g
+    a b cis
+  }
+  d8) d,
   | e e cis cis
   | \tuplet 3/2 8 {
-      d16-! f( g
-      a b cis
-    }
-    d8) d,
+    d16-! f( g
+    a b cis
+  }
+  d8) d,
   | e e cis cis
 
   \barNumberCheck #16

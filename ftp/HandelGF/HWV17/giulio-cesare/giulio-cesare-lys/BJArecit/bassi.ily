@@ -1,9 +1,9 @@
 fis1 ~ |
 fis |
 g2 dis ~ |
- dis e c ~ |
+dis e c ~ |
 %5
- c1 ~ |
+c1 ~ |
 c ~ |
 c ~ |
 c |

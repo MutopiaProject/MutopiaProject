@@ -208,4 +208,3 @@ timpaniMvtI = \relative c
   ees r r |
   ees r r | \bar "|."
 }
-

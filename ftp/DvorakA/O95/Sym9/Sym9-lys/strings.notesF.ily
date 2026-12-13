@@ -202,7 +202,8 @@ violinImF = \relative c' {
   b4\! r4 r2
   R1*3
   \cueWhile "flute1mF" "winds" #UP R1*3
-  r2 \times2/3 { \once\override TupletBracket #'staff-padding = #2.0
+  r2 \times2/3 {
+    \once\override TupletBracket #'staff-padding = #2.0
     r8 e,,8(\pp\ub gs b e gs) |
     gs8( b e, gs e b gs e gs b e gs) |
     c,8( a' fs ds c fs c a ds a fs c') |
@@ -1087,4 +1088,3 @@ bassmF = \relative c, {
   e4-. r4 r2 | e4\db r4 e\db r4 | e\db r4 r2 |
   e4 r4 r2 | e4 r4 r2\fermata \partPageBreak
 }
-

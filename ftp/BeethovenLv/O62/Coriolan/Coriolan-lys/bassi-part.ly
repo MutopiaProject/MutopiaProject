@@ -8,7 +8,7 @@ instrument = "Violoncello and Contrabass"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\bassiGroup
-	\layout {}
-	\include "coriolan-midi.ly"
+  \bassiGroup
+  \layout {}
+  \include "coriolan-midi.ly"
 }

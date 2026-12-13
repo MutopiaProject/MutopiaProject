@@ -12,56 +12,63 @@
 \include "bwv1010_gigue.ly"
 
 \paper {
-	ragged-last-bottom = ##f
-	%ragged-bottom = ##t
+  ragged-last-bottom = ##f
+  %ragged-bottom = ##t
 }
 
 \book {
 
-\score { { \clef "bass" \transpose c c, { \prelude } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Präludium" }
-	\midi { \tempo 2 = 55}
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \prelude } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Präludium" }
+    \midi { \tempo 2 = 55}
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \allemande } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Allemande" }
-	\midi {\tempo 4 = 90 }
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \allemande } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Allemande" }
+    \midi {\tempo 4 = 90 }
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \courante } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Courante" }
-	\midi {\tempo 4 = 96 }
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \courante } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Courante" }
+    \midi {\tempo 4 = 96 }
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \sarabande } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Sarabande" }
-	\midi {\tempo 4 = 100}
-}
+  \score {
+    { \clef "bass" \transpose c c, { \sarabande } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Sarabande" }
+    \midi {\tempo 4 = 100}
+  }
 
-\score { { \clef "bass" \transpose c c, { \bourreeI } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Bourrée 1" }
-	\midi {\tempo 2 = 60 }
-}
+  \score {
+    { \clef "bass" \transpose c c, { \bourreeI } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Bourrée 1" }
+    \midi {\tempo 2 = 60 }
+  }
 
-\score { { \clef "bass" \transpose c c, { \bourreeII } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Bourrée 2" }
-	\midi {\tempo 2 = 65}
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \bourreeII } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Bourrée 2" }
+    \midi {\tempo 2 = 65}
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \gigue } }
-	\layout { %{ Use LilyPond defaults %} }
-	\header { piece = "Gigue" }
-	\midi {\tempo 4. = 120}
-}
+  \score {
+    { \clef "bass" \transpose c c, { \gigue } }
+    \layout { %{ Use LilyPond defaults %} }
+    \header { piece = "Gigue" }
+    \midi {\tempo 4. = 120}
+  }
 
 }

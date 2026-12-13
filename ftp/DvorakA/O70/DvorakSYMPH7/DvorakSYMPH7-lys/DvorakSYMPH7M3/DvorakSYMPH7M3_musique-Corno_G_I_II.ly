@@ -361,7 +361,7 @@ SgMcCornoII = \relative c'{
   e e r e' e, r
   e' e, r e' e, r
   \footnote \markup {"(19)"} #'(2.5 . -1)
-    \markup { \italic "19 - Some parts editions indicate this E (horn II) at the upper octave"}
+  \markup { \italic "19 - Some parts editions indicate this E (horn II) at the upper octave"}
   e e r r2 r4
   \repeat unfold 2 R1 * 6/4
   \bar "||"
@@ -437,7 +437,7 @@ SgMcCornoII = \relative c'{
 
 voiceSgMcCornoIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corni (F)" I+II}}
   \set Staff.shortInstrumentName = \markup {\center-column {"Cor. (F)" I+II}}
@@ -445,4 +445,3 @@ voiceSgMcCornoIAII = \new Voice {
   \clef treble
   \partcombine \SgMcCornoI \SgMcCornoII
 }
-

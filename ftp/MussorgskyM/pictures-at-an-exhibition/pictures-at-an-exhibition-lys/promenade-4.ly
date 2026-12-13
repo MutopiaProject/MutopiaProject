@@ -17,9 +17,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2016/12/31-475"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-475"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 cres = \markup { \italic "cresc." }
@@ -36,11 +36,11 @@ upper = \relative c''' {
   \time 5/4
   \clef treble
   \tempo "Tranquillo"
-  
-  | r2 \voiceOne \ottava #1 \extendSlur d4 ( \pp e8 a f4 
+
+  | r2 \voiceOne \ottava #1 \extendSlur d4 ( \pp e8 a f4
   \bar "||"
   \time 6/4
-  | e8 [ a ] s4 s \ottava #0 s s s ) 
+  | e8 [ a ] s4 s \ottava #0 s s s )
   \bar "||"
   \time 7/4
   \oneVoice
@@ -53,8 +53,8 @@ upper = \relative c''' {
   | r2 \clef bass <cs, cs'> <g' g'>4
   \bar "||"
   \time 7/4
-  | <e e'>4 <a a'> ~ q8 r 
-    \clef treble <a'a'>4 ( \< <bf bf'> \! <a a'> \> <g g'>8 <f f'> \! )
+  | <e e'>4 <a a'> ~ q8 r
+  \clef treble <a'a'>4 ( \< <bf bf'> \! <a a'> \> <g g'>8 <f f'> \! )
   \bar "||"
   \time 5/4
   | <a a'>4 ( <bf bf'> <e, e'> ) <a a'>8 ( <bf bf'> <e, e'>4 )
@@ -64,7 +64,7 @@ upper = \relative c''' {
   \bar "||"
   \time 5/4
   | r4 a, \p a' \tieUp \acciaccatura { d'8 } <f, a c>16 \staffDown <f, a c>
-    \staffUp <df' f af> \staffDown <f, af b> \staffUp r4
+  \staffUp <df' f af> \staffDown <f, af b> \staffUp r4
   \bar "||"
   \time 3/4
   | a4 ^\pocoRit r a'8 r
@@ -85,7 +85,7 @@ middle = \relative c''' {
 lower = \relative c'' {
   \time 5/4
   \clef treble
-  
+
   | r2 d4 ( <c e> <d f>
   \time 6/4
   | <c e>4 <bf d> <g bf> <e bf' d> <g bf d> <a cs> )
@@ -117,7 +117,7 @@ global = {
     subtitle = "[Promenade IV]"
   }
   \score {
-    \new PianoStaff 
+    \new PianoStaff
     <<
       \new Staff = "up" {
         \global

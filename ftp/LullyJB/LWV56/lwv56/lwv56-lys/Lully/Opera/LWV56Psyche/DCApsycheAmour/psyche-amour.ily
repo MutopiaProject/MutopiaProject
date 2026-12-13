@@ -40,7 +40,7 @@
   la'8 la'8 sib'8 do''8 sib'8. la'16 sol'4 |
   fa'1 |
   la'8 la'16 la'16 re''8 mi''8 fa''8 fa''16 fa''16 sib'8 sib'16 do''16 |
-  la'4 
+  la'4
 }
 \amourMark {
   r8 la16 sib do'4 r8 do'16 fa' |

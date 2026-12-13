@@ -9,4 +9,4 @@ la2. fa4 sol2 |
 do2. re2. |
 sol,2 sol2 re2 |
 mi2. do4 re2 |
-sol,2. 
+sol,2.

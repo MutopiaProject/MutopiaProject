@@ -32,4 +32,4 @@ sol'2 la'4 (-"doux" sib' )|
 la' ( sol' ) do'' ( si' )|
 mib''4. ( re''8 ) fad''4 ( sol'' ) |
 do'' ( sib' ) do'' ( la' )|
-sol'2 
+sol'2

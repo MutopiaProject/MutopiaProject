@@ -16,20 +16,20 @@
 
 \score {
   \keepWithTag #'printed        %------------------------------- [manual entry]
-        <<
-          \new Staff {
-            \set Staff.instrumentName = \thisInstrName  %------- defined ahead of file insertion
-            \thisClef           %------------------------------- defined ahead of file insertion
-            \condenseRests      %------------------------------- /common/definitions.ily
-            \global             %------------------------------- /mov_/music.ily
-            \theseNotes         %------------------------------- defined ahead of file insertion
-          }
-        >>
-    \layout{
-        \context {
-          \Score
-          \override NonMusicalPaperColumn.line-break-permission = ##f
-          \override NonMusicalPaperColumn.page-break-permission = ##f
-        }
+  <<
+    \new Staff {
+      \set Staff.instrumentName = \thisInstrName  %------- defined ahead of file insertion
+      \thisClef           %------------------------------- defined ahead of file insertion
+      \condenseRests      %------------------------------- /common/definitions.ily
+      \global             %------------------------------- /mov_/music.ily
+      \theseNotes         %------------------------------- defined ahead of file insertion
     }
+  >>
+  \layout{
+    \context {
+      \Score
+      \override NonMusicalPaperColumn.line-break-permission = ##f
+      \override NonMusicalPaperColumn.page-break-permission = ##f
+    }
+  }
 }

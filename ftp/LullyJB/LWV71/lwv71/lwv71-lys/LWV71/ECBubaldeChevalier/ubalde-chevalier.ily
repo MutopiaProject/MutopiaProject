@@ -35,7 +35,7 @@
   la4 fa4 sol4. sol8 |
   do2
 }
-\voixHauteContre { 
+\voixHauteContre {
   sol4^\markup \smallCaps "Le Chevalier" |
   sol4 la4 si4 do'4 re'4 mi'4 |
   re'4 re'4 mi'4 fa'4. fa'8 fa'8 sol'8 |

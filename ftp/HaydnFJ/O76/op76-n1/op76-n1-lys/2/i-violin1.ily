@@ -21,7 +21,7 @@ violinIFirstMov =  \relative a' {
     | a4-. r8 bes,-. a4-. r8 fis'-.\f
     | \acciaccatura a8 g-. fis-. g-. a-. bes4 a16( g f e)
     | a8-. r cis,-. r d4-. r
-    | a'16[( c! f a]) c8[-. c]-. c[(\fz d,]) 
+    | a'16[( c! f a]) c8[-. c]-. c[(\fz d,])
     \acciaccatura c'8 bes8[( a16 g)]
     | f( e) a( g) f( e) d( c) bes4( a8) c
     | c16 d, e fis g a bes c d8-. d-. d-. g-.
@@ -35,8 +35,12 @@ violinIFirstMov =  \relative a' {
     | c'\fz f,
     | d'8-. r g,-. r c-. r f,-. c'-.
     | \repeat unfold 2 { <c, g'>( bes') a-. c-. }
-    | \repeat unfold 2 { << { g16[( bes) g( bes)] a8[-. c]-. } \\
-    { c,8[ c] c[ c] } >> }
+    | \repeat unfold 2 {
+      <<
+        { g16[( bes) g( bes)] a8[-. c]-. } \\
+        { c,8[ c] c[ c] }
+      >>
+    }
     | bes'2( a)
     | d( g,4) r8 c-\< ~
     | c-.-\! bes[-\< ~ bes]-\!-. a[-\< ~ a]-\!-. g[-\< ~ g]-\!-. a-.
@@ -44,7 +48,7 @@ violinIFirstMov =  \relative a' {
     | gis a4) r8 fis-\< ~
 
     % 30
-    | fis-.-\! g[-\< ~ g]-.-\! e[-\< ~ e]-.-\! f![-\< ~ f]-.-\! g-\< ~ 
+    | fis-.-\! g[-\< ~ g]-.-\! e[-\< ~ e]-.-\! f![-\< ~ f]-.-\! g-\< ~
     | g4-.-\! r8 c-\< ~ c4-.-\! r8 e,
     | f16 e f g as f g e f c bes c as( c f) f-.
     | g f g as bes g as f g c, b c e,( c' g') g-.
@@ -57,12 +61,12 @@ violinIFirstMov =  \relative a' {
 
     % 40
     | as8 c-. c-. c-. c4 bes16( as g f)
-    | \repeat unfold 2 { c32[( c'16.) c,32( c'16.)] } 
-      c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
-    | c,32[( g'16.) c,32( g'16.)] c,32[( g'16.) c,32( c'16.)] 
-      c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
-    | c,32[( g'16.) c,32( g'16.)] c,32[( g'16.) c,32( c'16.)] 
-      c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
+    | \repeat unfold 2 { c32[( c'16.) c,32( c'16.)] }
+    c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
+    | c,32[( g'16.) c,32( g'16.)] c,32[( g'16.) c,32( c'16.)]
+    c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
+    | c,32[( g'16.) c,32( g'16.)] c,32[( g'16.) c,32( c'16.)]
+    c,32[( bes'16.) c,32( as'16.)] c,32[( g'16.) c,32( as'16.)]
     | \acciaccatura c,8 g'8 c-. c-. c-. c-. c-. c-. c-.
     | c16 d, e! fis g a! bes c d8-. d-. d-. g-.
     | e4.(\trill d16 e) f8( a) c-. c-.
@@ -90,7 +94,7 @@ violinIFirstMov =  \relative a' {
     | a( d,)
     | es( bes')
     | a!( es')
-    | d16[( f bes d]) f8[-. f]-. f[( g,]) 
+    | d16[( f bes d]) f8[-. f]-. f[( g,])
     \acciaccatura f'8 es8[ d16 c]
     | bes a d c bes a g f es d g f es d c bes
     | bes a c bes a g f es d f bes d f es d c
@@ -161,8 +165,8 @@ violinIFirstMov =  \relative a' {
 
     % 120
     | d8-. f-. e-. a-. d,-. f-. e-. a-.
-    | f-. a-. <d, a'>16( d') <d, a'>( d') 
-      <d, bes'>8-. d'-. <d, a'>16( d') <d, a'>( d')
+    | f-. a-. <d, a'>16( d') <d, a'>( d')
+    <d, bes'>8-. d'-. <d, a'>16( d') <d, a'>( d')
     | bes2( a)
     | gis g4\fermata r8\fermata f-\< ~
     | f4-\!-. r8 e-\< ~ e4-.-\! r8 d-\< ~

@@ -9,4 +9,4 @@ si,2 mi4 |
 do2 do4 |
 sol2 mi4 |
 si,4 do4 re4 |
-sol,2 
+sol,2

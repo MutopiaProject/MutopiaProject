@@ -164,4 +164,4 @@ la,4. si,8 dod2 |
 re4. mi8 fad2 |
 sol4. sol8 do'8 si8 la8 sol8 |
 fad4 sol4 do4 re4 |
-sol,2. 
+sol,2.

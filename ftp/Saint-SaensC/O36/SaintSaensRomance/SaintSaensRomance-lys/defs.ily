@@ -1,9 +1,9 @@
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score . RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \smaller \bold $markp }
-#})
+               #{
+                 \once \override Score . RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \smaller \bold $markp }
+               #})
 
 outline =
 {
@@ -15,4 +15,3 @@ outline =
   \tempoMark "a tempo"
   s2.*28 | \bar "|."
 }
-

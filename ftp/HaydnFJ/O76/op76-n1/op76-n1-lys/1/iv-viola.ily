@@ -19,7 +19,7 @@ violaFourthMov =  \relative g {
     | g,( a bes) d,-.
 
     % 10
-    | es4(\trill d8) r es4(\trill d8) r 
+    | es4(\trill d8) r es4(\trill d8) r
     | \acciaccatura d8 \afterGrace es1\trill( {d16[ es])}
     | d4-. d'-. r2
     | r4 bes,-. bes-. r
@@ -146,8 +146,8 @@ violaFourthMov =  \relative g {
   | \tieDown g1( ~
   | <g bes>2.) \tieNeutral \tuplet 3/2 { a8( bes a) }
   | \repeat unfold 3 { d4-.\fz \tuplet 3/2 { a8( bes a) } }
-  d4-.\fz \tuplet 3/2 { a,8( bes a) } 
-  | \repeat unfold 3 { c4-.\fz \tuplet 3/2 { a8( bes a) } } 
+  d4-.\fz \tuplet 3/2 { a,8( bes a) }
+  | \repeat unfold 3 { c4-.\fz \tuplet 3/2 { a8( bes a) } }
   c4-.\fz\tuplet 3/2 { a'8( bes a) }
 
   % 120
@@ -221,8 +221,10 @@ violaFourthMov =  \relative g {
   | g-. r r2
   | g4( a) g( a)
   | g-. r r2
-  | \tuplet 3/2 { c,,8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e-.] 
-  c[-. e-. g-.] c-.[ g-. e-.] }
+  | \tuplet 3/2 {
+    c,,8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e-.]
+    c[-. e-. g-.] c-.[ g-. e-.]
+  }
   | \tuplet 3/2 { cis[ e g] bes[ g e] cis[ e g] bes[ g e] }
   | \tuplet 3/2 { d[\ff g b!] d[ b g] d[ g b] d[ b g] }
   | d4-. r d' r
@@ -232,7 +234,7 @@ violaFourthMov =  \relative g {
   | d b d b
   | d r r fis,
   | d' fis, d' fis,
-  | d' r r2 
+  | d' r r2
   | <b d>4-\markup { \italic cresc. } r <b d> r
   | <b d> r r d'4\f^\markup { arco }
   | \tuplet 3/2 { e8[-. d-. c]-. b[-. a-. g]-. fis[-. e-. d]-. c[-. b-. a]-. }
@@ -242,7 +244,7 @@ violaFourthMov =  \relative g {
   % 190
   | d r r fis,
   | d' fis, d' fis,
-  | d' r r2 
+  | d' r r2
   | <b d>4-\markup { \italic cresc. } r <b d> r
   | <b d> r r d'4\ff^\markup { arco }
   | \tuplet 3/2 { e8[-. d-. c]-. b[-. a-. g]-. fis[-. e-. d]-. c[-. b-. a]-. }

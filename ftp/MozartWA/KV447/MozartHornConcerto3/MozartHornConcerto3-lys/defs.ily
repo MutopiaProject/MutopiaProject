@@ -38,9 +38,9 @@ crescJustTextPiuCresc =
 }
 
 rMark = #(define-music-function (parser location markp) (string?)
-#{
-  \mark \markup { \box \bold $markp }
-#})
+           #{
+             \mark \markup { \box \bold $markp }
+           #})
 
 outlineAllegro =
 {

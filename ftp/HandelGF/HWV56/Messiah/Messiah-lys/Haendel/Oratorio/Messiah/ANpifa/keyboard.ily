@@ -1,7 +1,8 @@
 \new PianoStaff \notemode <<
   \new Staff = "up" <<
     \global
-    { \override Staff.NoteCollision #'merge-differently-dotted = ##t
+    {
+      \override Staff.NoteCollision #'merge-differently-dotted = ##t
       << { do''( re''8) } \\ do''4. >> <mi'' do''>4( <fa'' re''>8) <sol'' mi''>4. <la'' fa''> |
       <sol'' mi''>8. <fa'' re''>16 <mi'' do''>8 <fa'' re''>4.-\trill
       <mi'' do''>-\trill <fa'' re''>16( <sol'' mi''> <la'' fa''>4) |
@@ -12,14 +13,20 @@
       <mi'' do''>4-\trill <re'' si'>8 <mi'' do''>8. <re'' si'>16 <do'' la'>8
       << { re''4. mi''16( fa'' sol''4) } \\ { si'4 la'8 sol'4. } >>|
       <mi'' do''>4 <re'' si'>32( <mi'' do''> <fa'' re''>16) <mi'' do''>4.-\trill
-      << { re''4 sol'8 sol''4. ~ |
-           sol'' fa'' fa''8.-\trill mi''16 <re'' sol'>8 mi''4 do''8 |
-           re''4 do''8 re''4 mi''8 <fa'' sib'>4 <do'' la'>8 <fa'' re''>4. ~ |
-           <fa'' re''> mi''8. re''16 mi''8 re''4 si'8 } \\
-         { si'4. r4 sol'8 |
-           la'4 sol'8 la'4 si'8 do''4 sol'8 do''4 do''8 |
-           do''4. sib' ~ sib'4 la'8 re''4. ~|
-           re'' do'' ~ do''4 sol'8 } >> <sol'' mi''>4. ~ |
+      <<
+        {
+          re''4 sol'8 sol''4. ~ |
+          sol'' fa'' fa''8.-\trill mi''16 <re'' sol'>8 mi''4 do''8 |
+          re''4 do''8 re''4 mi''8 <fa'' sib'>4 <do'' la'>8 <fa'' re''>4. ~ |
+          <fa'' re''> mi''8. re''16 mi''8 re''4 si'8
+        } \\
+        {
+          si'4. r4 sol'8 |
+          la'4 sol'8 la'4 si'8 do''4 sol'8 do''4 do''8 |
+          do''4. sib' ~ sib'4 la'8 re''4. ~|
+          re'' do'' ~ do''4 sol'8
+        }
+      >> <sol'' mi''>4. ~ |
       <sol'' mi''>8. <fa'' re''>16 <mi'' do''>8 <fa'' re''>8.-\trill ~ <mi'' do''>16 <re'' si'>8
       do''4. <fa'' re''>16( <sol'' mi''> <la'' fa''>4) |
       <sol'' mi''>8.-\trill ~ <fa'' re''>16 <mi'' do''>8 <mi'' do''>4( <re'' si'>8) do''2.-\fermata |

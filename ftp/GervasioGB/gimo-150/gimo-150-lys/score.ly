@@ -21,10 +21,10 @@ Instrument = ""
     \context Staff = C \IBasso
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 60
-    }
+  }
 
 
   \header {piece = "Allegro e Custoso assai" opus = "Gimo 150"}
@@ -37,10 +37,10 @@ Instrument = ""
     \context Staff = C \IIBasso
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 60
-    }
+  }
 
 
   \header {piece = "Largo" }
@@ -53,10 +53,10 @@ Instrument = ""
     \context Staff = C \IIIBasso
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 144
-    }
+  }
 
 
   \header {piece = "Allegro alla Prussiana" }

@@ -42,11 +42,11 @@ hornMvtII = \relative c''
   c,4 e'8 |
   %TODO: I don't like this tweak. Find a better way.
   d8.
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    e16
-    \set stemLeftBeamCount = #2
-    fis g |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  e16
+  \set stemLeftBeamCount = #2
+  fis g |
   \times 2/3 {e( c a)} g8 \grace b16 a8 |
   g4 r8 |
 
@@ -73,11 +73,11 @@ hornMvtII = \relative c''
   c,4 e'8 |
   %TODO: I don't like this tweak. Find a better way.
   d8.
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    e16
-    \set stemLeftBeamCount = #2
-    fis g |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  e16
+  \set stemLeftBeamCount = #2
+  fis g |
   \times 2/3 {e( c a)} g8 \grace b16 a8 |
   g4 r8 |
   R4.*3 |
@@ -85,12 +85,11 @@ hornMvtII = \relative c''
   f |
   e4) cis8 |
   d8.
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    b16(
-    \set stemLeftBeamCount = #2
-    c a) |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  b16(
+  \set stemLeftBeamCount = #2
+  c a) |
   g8 g,\pp g |
   g4 r8 | \bar "|."
 }
-

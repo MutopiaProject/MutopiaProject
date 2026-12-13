@@ -7,4 +7,4 @@
 } {
   \set Score.measureLength = #(ly:make-moment 6 4)
   s1. \bar "|."
-} 
+}

@@ -63,4 +63,3 @@ hornsMvtI = \relative c''
   <c e,>4 r <e c>8 <e c> <d g,> <d g,> |
   <c e,>4 << {c,8. c16 c4} \\ {c8. c16 c4} >> r4 |
 }
-

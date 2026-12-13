@@ -89,7 +89,7 @@ violinTwoMvtII = \relative c'
   \crescTextCresc
   << {s2 | s8 s4.\<} {\repeat unfold 8 {\times 2/3 {b16( d) f-.}} |} >>
   \times 2/3 {a,16( c) e-.} \times 2/3 {a,( c) e-.}
-    \times 2/3 {b( d) d-.} \times 2/3 {c( d) d-.} |
+  \times 2/3 {b( d) d-.} \times 2/3 {c( d) d-.} |
   <<
     {s2\ff}
     \repeat unfold 2
@@ -104,23 +104,25 @@ violinTwoMvtII = \relative c'
   f8(\< a bes e,) |
   f( a bes e,) |
   \times 2/3 {f16\p a a} \times 2/3 {r16 e e}
-    \times 2/3 {r16 f f} \times 2/3 {r16 g g} |
+  \times 2/3 {r16 f f} \times 2/3 {r16 g g} |
   \times 2/3 {r16 a a} \times 2/3 {r16 g g}
-    \times 2/3 {r16 a a} \times 2/3 {r16 a d,} |
+  \times 2/3 {r16 a a} \times 2/3 {r16 a d,} |
   \times 2/3 {d16-. b-. d-.} \times 2/3 {g-. a-. b-.}
-    c8-. \times 2/3 {r16 r
+  c8-. \times 2/3 {
+    r16 r
     \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-                      c,\sempreP} |
+    c,\sempreP
+  } |
   \times 2/3 {g16 b d} \times 2/3 {g16 a b}
-    \times 2/3 {c16 g e} \times 2/3 {g16 e c} |
+  \times 2/3 {c16 g e} \times 2/3 {g16 e c} |
   \times 2/3 {b16 \repeat unfold 5 <g' g,>} \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 <g g,>16}} |
   \times 2/3 {<g g,>(\p g) c-.} \repeat unfold 7 {\times 2/3 {e,16( g) c-.}} |
   << {s1*0\<} \repeat unfold 4 {\times 2/3 {c16( a) f-.}} >> |
   \repeat unfold 4 {\times 2/3 {f'16( c) a-.}} |
   \repeat unfold 2 {\times 2/3 {e'16( c) g-.}}
-    \repeat unfold 2 {\times 2/3 {d'16( b) g-.}} |
+  \repeat unfold 2 {\times 2/3 {d'16( b) g-.}} |
   \repeat unfold 2 {\times 2/3 {c16( g) e-.}}
-    \repeat unfold 2 {\times 2/3 {c'16( a) f-.}} |
+  \repeat unfold 2 {\times 2/3 {c'16( a) f-.}} |
   <<
     {
       s8\f
@@ -206,7 +208,7 @@ violinTwoMvtII = \relative c'
   \times 2/3 {d16 <d, b> <d b>} \times 2/3 {<d b> <d b> <d b>} \times 4/6 {\repeat tremolo 6 <d b>} |
   \dimTextDecresc
   \times 2/3 {<d b>16 <f g,> <f g,>} \times 2/3 {<f g,>\> <f g,> <f g,>}
-    << {s4 | s\p} {\repeat unfold 9 {\times 4/6 {\repeat tremolo 6 <f g,>16}}} >> |
+  << {s4 | s\p} {\repeat unfold 9 {\times 4/6 {\repeat tremolo 6 <f g,>16}}} >> |
   \repeat unfold 6 {\times 4/6 {\repeat tremolo 6 <ees g,>}} |
   \times 4/6 {\repeat tremolo 6 <ees g,>} \times 4/6 {\repeat tremolo 6 <d g,>} |
   \times 4/6 {\repeat tremolo 6 <d b>} \times 4/6 {\repeat tremolo 6 <d b>} |
@@ -283,4 +285,3 @@ violinTwoMvtII = \relative c'
   g8 r <g ees' c'>\f r |
   c4.\fermata
 }
-

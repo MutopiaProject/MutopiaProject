@@ -20,24 +20,24 @@ ottavaOff = \ottava #0
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% rewrite some spanners (see /usr/share/lilypond/2.2.2/ly/spanners-init.ly)
 crescTextCresc = {
-    \set crescendoText = \markup { \italic "cresc." }
-    \set crescendoSpanner = #'text
-    \set decrescendoText = \markup { \italic "decr." }
-    \set decrescendoSpanner = #'text
+  \set crescendoText = \markup { \italic "cresc." }
+  \set crescendoSpanner = #'text
+  \set decrescendoText = \markup { \italic "decr." }
+  \set decrescendoSpanner = #'text
 }
 dimTextDecresc = {
-    \crescTextCresc
+  \crescTextCresc
 }
 dimTextDim = {
-    \crescTextCresc
-    \set decrescendoText = \markup { \italic "dim." }
-    \set decrescendoSpanner = #'text
+  \crescTextCresc
+  \set decrescendoText = \markup { \italic "dim." }
+  \set decrescendoSpanner = #'text
 }
 crescHairpin = {
-    \unset crescendoText
-    \unset crescendoSpanner
-    \unset decrescendoText
-    \unset decrescendoSpanner
+  \unset crescendoText
+  \unset crescendoSpanner
+  \unset decrescendoText
+  \unset decrescendoSpanner
 }
 noCrescSpanner = {
   \once \override DynamicTextSpanner.style = #'none

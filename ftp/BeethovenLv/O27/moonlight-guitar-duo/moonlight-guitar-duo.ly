@@ -7,33 +7,33 @@
 % Thanks also to guitarist Dennis Burns for his many reviews and fingering ideas.
 
 \header {
- title = "Sonata No. 14  “Moonlight”"
- subtitle = "Op. 27 No. 2,  1st Movement"
- subsubtitle = "Arranged for Guitar Duo"
- piece = "Adagio sostenuto"
- composer = "Ludwig van Beethoven"
- arranger = "Arr: F. Tárrega & J. J. Olson"
- style = "Classical"
- date = "1802" % Beethoven d.1827, Tarrega d.1909, Alier d.1938
- source = "Madrid: Ildefonso Alier, n.d. Plate 5754" % via IMSLP293004
- mytagline = \markup{ \column { \vspace #2 \smaller \italic { "Based on F. Tárrega's solo arrangement, \"Claro de Luna\", Mutopia-2015/12/03-2074" } } }
+  title = "Sonata No. 14  “Moonlight”"
+  subtitle = "Op. 27 No. 2,  1st Movement"
+  subsubtitle = "Arranged for Guitar Duo"
+  piece = "Adagio sostenuto"
+  composer = "Ludwig van Beethoven"
+  arranger = "Arr: F. Tárrega & J. J. Olson"
+  style = "Classical"
+  date = "1802" % Beethoven d.1827, Tarrega d.1909, Alier d.1938
+  source = "Madrid: Ildefonso Alier, n.d. Plate 5754" % via IMSLP293004
+  mytagline = \markup{ \column { \vspace #2 \smaller \italic { "Based on F. Tárrega's solo arrangement, \"Claro de Luna\", Mutopia-2015/12/03-2074" } } }
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "BeethovenLv"
- mutopiatitle = "Sonata No. 14 “Moonlight” (1st Movement: Adagio sostenuto)"
- mutopiadate = "1802"
- mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "BeethovenLv"
+  mutopiatitle = "Sonata No. 14 “Moonlight” (1st Movement: Adagio sostenuto)"
+  mutopiadate = "1802"
+  mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2016/01/21-2101"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/01/21-2101"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper{
@@ -46,8 +46,9 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } } 
+  oddFooterMarkup = \markup {
+    \column {
+      \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
   }
@@ -161,7 +162,7 @@ hiBes = ^\markup{ \smaller \concat{ B \super \flat }}
 hiB   = ^\markup{ \smaller B}
 
 hideTupletNumber = \override TupletNumber.stencil = ##f
-unhideTupletNumber = \revert TupletNumber.stencil 
+unhideTupletNumber = \revert TupletNumber.stencil
 hideTupletBracket = \override TupletBracket.bracket-visibility = ##f
 
 % stems
@@ -239,18 +240,20 @@ upperVoice = \transpose c c' {
 
   \mark \default
   \tuplet 3/2 4 { <d-3\5\P>\pIII <g-4\I> <bes-1\M> } | %37a
-  << {
-   <cis-2>2 e4 d | %38ay
-   <cis-2>2\ppIII ees4 d | %39ay
-   <cis-2>2 s | %40ay
-  } \\ {
-   \mergeDifferentlyHeadedOn
-   \hideTupletNumber
-   \stringDown
-   s2 \tuplet 3/2 4 { <e-4\5>8 <g-3> <bes-1>  <d-2> <g> <bes> } | %38ax
-   s2 \tuplet 3/2 4 { <ees-4>8 <g-3> <bes-1>  <d-2> <g> <bes> } | %39ax
-   s2 \tuplet 3/2 4 { <d-3>8\bpIII <f-1> <d'-1>  d f d' } | %40ax
-  } >>
+  <<
+    {
+      <cis-2>2 e4 d | %38ay
+      <cis-2>2\ppIII ees4 d | %39ay
+      <cis-2>2 s | %40ay
+    } \\ {
+      \mergeDifferentlyHeadedOn
+      \hideTupletNumber
+      \stringDown
+      s2 \tuplet 3/2 4 { <e-4\5>8 <g-3> <bes-1>  <d-2> <g> <bes> } | %38ax
+      s2 \tuplet 3/2 4 { <ees-4>8 <g-3> <bes-1>  <d-2> <g> <bes> } | %39ax
+      s2 \tuplet 3/2 4 { <d-3>8\bpIII <f-1> <d'-1>  d f d' } | %40ax
+    }
+  >>
   \tuplet 3/2 4 { <e-2\5>8\pVI <bes-4> <d'-3>  e bes d'  <e-2> <a-3> <cis'-1>  e a cis' } | %41a
 
   \mark \default
@@ -286,24 +289,26 @@ upperVoice = \transpose c c' {
   \rhDown
   \fingerLeft
   \tuplet 3/2 4 { <a-2\P\4>8\ppVI <f'-1\M> <d'-3\I>  <a'-1\M\2>\bpX <f'-1\I> <d''-1\M>  <a'\I> <f''-1\M>\hiF\pXIII <d''-3\I>  <a''-4\M>\hiA <f''\I>\hiF <d''\M\2> } | %62a
-  << {
-   \fingerLeft
-   <a,-0>2. <a,-0>8. a,16 | %63bx
-   \tuplet 3/2 4 { <a-2\P\4>8 <f'-1\M> <d'-3\I>  <a'-1\M\2>\bpX <f'-1\I> <d''-1\M>  <a'\I> <f''-1\M>\hiF\pXIII <d''-3\I>  <a''-4\M>\hiA <f''\I>\hiF <d''\M\2> } | %64a
-   <a,-0>2. <a,-0>8. a,16 | %65bx
-  } \\ {
-   % Musically these two cis'' belong to Guitar I but are more easily played by Guitar II
-   % as an extra note in addition to Guitar II's main (stemUp) voice.  They are also stemUp
-   % to avoid collision with ledger lines, causing "ignoring too many clashing note columns",
-   % hence the override to silence that warning on these notes.
-   \stemUp
-   \fingerLeft
-   \override NoteColumn.ignore-collision = ##t
-   s2. <cis'-1\3>4\bpVI | %63y
-   s1 | %64y
-   s2. <cis'-2>4\pI | %65y
-   \revert NoteColumn.ignore-collision
-  } >>
+  <<
+    {
+      \fingerLeft
+      <a,-0>2. <a,-0>8. a,16 | %63bx
+      \tuplet 3/2 4 { <a-2\P\4>8 <f'-1\M> <d'-3\I>  <a'-1\M\2>\bpX <f'-1\I> <d''-1\M>  <a'\I> <f''-1\M>\hiF\pXIII <d''-3\I>  <a''-4\M>\hiA <f''\I>\hiF <d''\M\2> } | %64a
+      <a,-0>2. <a,-0>8. a,16 | %65bx
+    } \\ {
+      % Musically these two cis'' belong to Guitar I but are more easily played by Guitar II
+      % as an extra note in addition to Guitar II's main (stemUp) voice.  They are also stemUp
+      % to avoid collision with ledger lines, causing "ignoring too many clashing note columns",
+      % hence the override to silence that warning on these notes.
+      \stemUp
+      \fingerLeft
+      \override NoteColumn.ignore-collision = ##t
+      s2. <cis'-1\3>4\bpVI | %63y
+      s1 | %64y
+      s2. <cis'-2>4\pI | %65y
+      \revert NoteColumn.ignore-collision
+    }
+  >>
 
   \mark \default
   \fingerLeft
@@ -334,17 +339,19 @@ lowerVoice = {
   <g' c'-2>2 <aes'-4 f-1>4\bpIII <f'-1 aes-4> | %13b
   <g'-3 g-2>2\pIII <g' g> | %14b
   <c''-4 c'-1>2.\ppIII <c''-1 c'-3>4\pI | %15b
-  << {
-   \fingerLeft
-   <des''-2>2. <b'-0>4 | %16bx
-   <c''-1 c'-3>2. <c'' c'>4 | %17bx
-   <des''-2>2.\ppI <b'-0>4 | %18bx
-  } \\ {
-   <c'-3>4 <f'-4> <aes'-1> f' | %16by
-   s4 s4^\pageTurn s2| %17by
-   <c'-3>4 <f'-4> <aes'-1> f' | %18by
-   \stemUp
-  } >>
+  <<
+    {
+      \fingerLeft
+      <des''-2>2. <b'-0>4 | %16bx
+      <c''-1 c'-3>2. <c'' c'>4 | %17bx
+      <des''-2>2.\ppI <b'-0>4 | %18bx
+    } \\ {
+      <c'-3>4 <f'-4> <aes'-1> f' | %16by
+      s4 s4^\pageTurn s2| %17by
+      <c'-3>4 <f'-4> <aes'-1> f' | %18by
+      \stemUp
+    }
+  >>
   <c''-1 c'-3>2 <c''-4 a-0>\pIII | %19b
   <c''-4 fis-2>2 <bes'-1 g-3> | %20b
   <aes'-4 c'-1>2\ppIII <g'-3 cis'-2> | %21b
@@ -354,20 +361,24 @@ lowerVoice = {
   <d''-4 g'-1>2\pV <cis''-2 e'-3\5>4 <d''-4 d'-1> | %25b
   <e''-2 cis'-1>2.\pIV <e'' cis'>4 | %26b
   <f''-2 d'-1>2\BpV <e''-1 g-1>4 <d''-4 gis-2> | %27b
-  << {
-   \fingerLeft
-   <cis''-3>2\pIV s | %28bx
-  } \\ {
-   <a-0>1 | %28by
-  } >>
+  <<
+    {
+      \fingerLeft
+      <cis''-3>2\pIV s | %28bx
+    } \\ {
+      <a-0>1 | %28by
+    }
+  >>
   \hideTupletNumber
   \hideTupletBracket
   \tuplet 3/2 4 { r8 <cis''-2\3>\bpV <e''-1>  <a'-3\4> cis'' e''  <bes'!-4> cis'' e''  <g'-1> cis'' e''  } | %29a
-  << {
-   a1 | %30b
-  } \\ {
-   s4 s4^\pageTurn s2
-  } >>
+  <<
+    {
+      a1 | %30b
+    } \\ {
+      s4 s4^\pageTurn s2
+    }
+  >>
   \rhUp
   \tuplet 3/2 4 { r8 <f'-4\P\5>\pVI <a'-2\I>  <d''-3\M> f'\P <a'\I>  <f''-1\M> <f'\P> <a'\I>  <d''\M> <f'\P> <a'\I>  } | %31a
   a2 a | %32b
@@ -377,23 +388,27 @@ lowerVoice = {
   \tuplet 3/2 4 { <g'-0\M>8 <cis''-1\I\4>\pXI <bes'-3\P\5>  <e''-0\M> <cis''-1\P> <g''-3\I\3>  <e''-0\M> <bes''-2\I\2>\pIX <g''\P>  <cis'''-1\I> <bes''\P> <e'''-4\I>  } | %35a
   s1 | %36b
   s1 | %37b
-  << {
-   \mergeDifferentlyHeadedOn
-   \hideTupletNumber
-   \tuplet 3/2 4 { r8 <g'-1>\pV <a'-3>  <bes'-4> a' g' } r2 | %38ax
-   \tuplet 3/2 4 { r8 <g'>\ppV <a'>  <bes'> a' g' } r2 | %39ax
-   \tuplet 3/2 4 { r8 <g'> <a'>  <bes'> a' g' } s2 | %40ax
-  } \\ {
-   a1 | %38b
-   a1 | %39b
-   a2 <bes-4\6> | %40b
-  } >>
+  <<
+    {
+      \mergeDifferentlyHeadedOn
+      \hideTupletNumber
+      \tuplet 3/2 4 { r8 <g'-1>\pV <a'-3>  <bes'-4> a' g' } r2 | %38ax
+      \tuplet 3/2 4 { r8 <g'>\ppV <a'>  <bes'> a' g' } r2 | %39ax
+      \tuplet 3/2 4 { r8 <g'> <a'>  <bes'> a' g' } s2 | %40ax
+    } \\ {
+      a1 | %38b
+      a1 | %39b
+      a2 <bes-4\6> | %40b
+    }
+  >>
   <g-1>2 <a-3> | %41b
-  << {
-   s4 s4^\pageTurn s2
-  } \\ {
-   <d-0>2. <a'-1 d'-4\5>8.\pII a'16 | %42b
-  } >>
+  <<
+    {
+      s4 s4^\pageTurn s2
+    } \\ {
+      <d-0>2. <a'-1 d'-4\5>8.\pII a'16 | %42b
+    }
+  >>
   <a'-1 cis'-3>2. <a' cis'>8. a'16 | %43b
   <a'-1 d-0>2 <bes'-2 g-4> | %44b
   <a'-1 c'-2>2\ppII <g'-0 c'-3>4\pI <c''-1 e'-2> | %45b
@@ -403,17 +418,19 @@ lowerVoice = {
   <e''-0 cis'-3>2 <f''-4 d'-0>\pIII | %49b
   <ees''-1 g-2>2\pIV <cis''-3 a-0> | %50b
   <d''-4 d-0>2.\ppIV <d''-1 d'-3\5>4\pIII | %51b
-  << {
-   \fingerLeft
-   <ees''-2>2. <cis''-1>4\pII | %52bx
-   <d''-1 d-0>2.\pIII <d'' d'-3>4 | %53bx
-   <ees''-2>2.\ppIII <cis''-1>4\pII | %54bx
-  } \\ {
-   <d'-3>4 <g'-4> <bes'-1> <g'-0> | %52b
-   s4 s4^\pageTurn s2 | %53b
-   <d'-3>4 <g'-4> <bes'-1> <g'-0> | %54b
-   \stemUp
-  } >>
+  <<
+    {
+      \fingerLeft
+      <ees''-2>2. <cis''-1>4\pII | %52bx
+      <d''-1 d-0>2.\pIII <d'' d'-3>4 | %53bx
+      <ees''-2>2.\ppIII <cis''-1>4\pII | %54bx
+    } \\ {
+      <d'-3>4 <g'-4> <bes'-1> <g'-0> | %52b
+      s4 s4^\pageTurn s2 | %53b
+      <d'-3>4 <g'-4> <bes'-1> <g'-0> | %54b
+      \stemUp
+    }
+  >>
   <d''-1 d'-0>2\pIII <d'' g-3>2 | %55b
   <c''-4 e'-1>2.\pII <c'' f'-2>4 | %56b
   <bes'-2 d'-0>4\ppII <bes'-2 e'-1>\bpII <a' cis'-3> <a' d'-4> | %57b
@@ -428,15 +445,17 @@ lowerVoice = {
   \tuplet 3/2 4 { <cis'''-3\I\2>8\pXII <e'''-1\M> <bes''-3\I\2>\pIX  <cis'''-1\M> <g''-4\I\3> <bes''-3\M>  <e''-4\I\3>\pVII <g''-3\M> <bes'-2\P\4>~  bes' <a'-1\I\4> <g'-4\P\5> } | %65a
   d2\ppII d' | %66b
   \fingerDown
-  << {
-   \hideTupletNumber
-   \fingerLeft
-   \rhDown
-   \tuplet 3/2 4 { <a\P>8 <d'\P> <f'-2\I>  <a'-1\M> <f'\I> <d'\M>  <a\P> <d'\I> <a\P>  <f-2\P> <a\I> <f\P> } | %67b
-  } \\ {
-   \stemDown
-   a2 s | %67by
-  } >>
+  <<
+    {
+      \hideTupletNumber
+      \fingerLeft
+      \rhDown
+      \tuplet 3/2 4 { <a\P>8 <d'\P> <f'-2\I>  <a'-1\M> <f'\I> <d'\M>  <a\P> <d'\I> <a\P>  <f-2\P> <a\I> <f\P> } | %67b
+    } \\ {
+      \stemDown
+      a2 s | %67by
+    }
+  >>
   \fingerLeft
   d2 <d'-0 a-0 d-0> | %68b
   <d' a d>2 r | %69b
@@ -450,14 +469,14 @@ lowerVoice = {
       \time 4/4
       \key d \minor
       \context Voice = "1" { \voiceOne \upperVoice }
-     >>
+    >>
     \context Staff = "dn" \with { instrumentName = \lowerInstrument } <<
       \set Staff.midiInstrument = #"acoustic grand"
       \clef "treble"
       \time 4/4
       \key d \minor
       \context Voice = "2" { \voiceTwo \lowerVoice }
-     >>
+    >>
   >>
   \layout {}
   \midi {
@@ -465,4 +484,3 @@ lowerVoice = {
     \transposition c % guitar plays octave lower than written
   }
 }
-

@@ -5,8 +5,8 @@
 
 \score {
   \new PianoStaff <<
-	  \new Staff = "upper" { \global \LessonXLIIUpperPrel }
-	  \new Staff = "lower" { \global \LessonXLIILowerPrel }
+    \new Staff = "upper" { \global \LessonXLIIUpperPrel }
+    \new Staff = "lower" { \global \LessonXLIILowerPrel }
   >>
   \layout { }
 }

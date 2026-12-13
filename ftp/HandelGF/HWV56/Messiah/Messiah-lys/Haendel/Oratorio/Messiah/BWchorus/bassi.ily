@@ -67,9 +67,13 @@ r si4 si |
 dod'4. dod'8 re'4 re |
 la4. la,8 la4 dod |
 fad la, re dod |
-si,2 << { s4 la' | re'' }
-        \\ { la,8 \clef "treble" mi' la' sol' |
-             fad' \clef "bass" la re' dod' } >> si re sol fad |
+si,2 <<
+  { s4 la' | re'' }
+  \\ {
+    la,8 \clef "treble" mi' la' sol' |
+    fad' \clef "bass" la re' dod'
+  }
+>> si re sol fad |
 mi4 fad8 sol la4 sol8 la |
 fad4 re r2 |
 r4 r8 fad sol re r fad |

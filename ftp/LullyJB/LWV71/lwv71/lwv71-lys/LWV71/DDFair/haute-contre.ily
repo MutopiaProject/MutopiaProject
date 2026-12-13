@@ -16,4 +16,4 @@ la'8 sib'8 do''8 sib'8 la'8 sol'8 fa'2. |
 fa'4 fa'2 fa'4. fa'8 mi'8 fa'8 |
 mi'4 la'2 fa'4 sib'2 |
 mi'4 la'2 mi'8 fa'8 mi'4. fa'8 |
-fa'2. ~ fa'2 
+fa'2. ~ fa'2

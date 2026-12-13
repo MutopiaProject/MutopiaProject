@@ -22,27 +22,31 @@
     composer = ##f
   }
 
-  \markup { \fill-line { \center-column {
-	\null \null \null \null
-	\null \null \null \null
-	\null \null \null \null
-	\null \null \null \null
-	\null \null \null
-	\line {\abs-fontsize #20 "J. S. Bach"}
-	\null\null\null
-	\line {\abs-fontsize #36 \bold "French Suite III"}
-	\null\null\null
-	\line {\abs-fontsize #20 "BWV 814"}
-	\null\null\null\null
-	\fill-line { \abs-fontsize #20 "For Piano or Harpsichord" }
-	\null\null\null\null
-	\null\null\null\null
+  \markup {
+    \fill-line {
+      \center-column {
+        \null \null \null \null
+        \null \null \null \null
+        \null \null \null \null
+        \null \null \null \null
+        \null \null \null
+        \line {\abs-fontsize #20 "J. S. Bach"}
+        \null\null\null
+        \line {\abs-fontsize #36 \bold "French Suite III"}
+        \null\null\null
+        \line {\abs-fontsize #20 "BWV 814"}
+        \null\null\null\null
+        \fill-line { \abs-fontsize #20 "For Piano or Harpsichord" }
+        \null\null\null\null
+        \null\null\null\null
         \fill-line { \abs-fontsize #14 "Transcribed and Engraved"}
         \null
         \fill-line { \abs-fontsize #14 "by"}
         \null
         \fill-line { \abs-fontsize #14 "Joel Mayes and Knute Snortum"}
-	} } }
+      }
+    }
+  }
 }
 
 

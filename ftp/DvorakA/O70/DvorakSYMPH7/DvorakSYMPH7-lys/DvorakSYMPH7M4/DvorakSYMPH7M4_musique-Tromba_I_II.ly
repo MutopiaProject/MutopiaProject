@@ -32,7 +32,7 @@ SgMdTrombaI = \relative c'' {
   \TempoIV
 
   \transposition d'	% Ligne à modifier pour obtenir une transposition vers une autre tonalité (bes)
-%  \once \override Voice.MultiMeasureRest #'minimum-length = #19
+  %  \once \override Voice.MultiMeasureRest #'minimum-length = #19
   R1 * 41
 
   \oneMMRNumberOff
@@ -203,9 +203,10 @@ SgMdTrombaI = \relative c'' {
   r c g g
   c r r2
   g4 r r2
-  <<{
-    r2 g4 \f r
-    \repeat unfold 12 {r2 g4 r}
+  <<
+    {
+      r2 g4 \f r
+      \repeat unfold 12 {r2 g4 r}
     }
     \new Voice
     {
@@ -213,7 +214,8 @@ SgMdTrombaI = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
   \mark \default
   g4 \f r r2
   R1 * 14
@@ -229,8 +231,9 @@ SgMdTrombaI = \relative c'' {
   \mark \default
 
   g4 \f g r g
-  <<{
-    \repeat unfold 4 {r4 g r g}
+  <<
+    {
+      \repeat unfold 4 {r4 g r g}
     }
     \new Voice
     {
@@ -238,7 +241,8 @@ SgMdTrombaI = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 4 {s1}
-  }>>
+    }
+  >>
   r4 c r c
   r g r g
   c r r2
@@ -299,9 +303,10 @@ SgMdTrombaI = \relative c'' {
   c1 ~
   c4 r r2
   R1 * 2
-  <<{
-    g'4 \f r g r
-    \repeat unfold 5 {g4 r g r}
+  <<
+    {
+      g'4 \f r g r
+      \repeat unfold 5 {g4 r g r}
     }
     \new Voice
     {
@@ -309,7 +314,8 @@ SgMdTrombaI = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
   \TempoIVMMaes
   g4 r r2
   c,1-^ \ff
@@ -392,7 +398,7 @@ SgMdTrombaII = \relative c'' {
   \mark \default
 
   R1 * 2
-%  \pageTurn
+  %  \pageTurn
   g4 \f r g r
   g r r2
   g4 r r2
@@ -510,9 +516,10 @@ SgMdTrombaII = \relative c'' {
   r c g g
   c r r2
   g'4 r r2
-  <<{
-    r2 g,4 \f r
-    \repeat unfold 12 {r2 g4 r}
+  <<
+    {
+      r2 g,4 \f r
+      \repeat unfold 12 {r2 g4 r}
     }
     \new Voice
     {
@@ -520,7 +527,8 @@ SgMdTrombaII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -538,8 +546,9 @@ SgMdTrombaII = \relative c'' {
   \mark \default
 
   g,4 \f g r g
-  <<{
-    \repeat unfold 4 {r4 g r g}
+  <<
+    {
+      \repeat unfold 4 {r4 g r g}
     }
     \new Voice
     {
@@ -547,7 +556,8 @@ SgMdTrombaII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 4 {s1}
-  }>>
+    }
+  >>
   r4 c r c
   r g r g
   c r r2
@@ -617,9 +627,10 @@ SgMdTrombaII = \relative c'' {
   c1 ~
   c4 r r2
   R1 * 2
-  <<{
-    g'4 \f r g r
-    \repeat unfold 5 {g4 r g r}
+  <<
+    {
+      g'4 \f r g r
+      \repeat unfold 5 {g4 r g r}
     }
     \new Voice
     {
@@ -627,7 +638,8 @@ SgMdTrombaII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
 
   \TempoIVMMaes
 

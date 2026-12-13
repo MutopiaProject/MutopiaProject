@@ -29,12 +29,18 @@ r r4 sol |
 sol2. sol,4 |
 sol,1 |
 R1 |
-\clef "alto" << { re'4 sol' ~ sol'8 fad'16 mi' fad'8 re' |
-                  mi'4 la' ~ la'8 sol'16 fad' sol'8 mi' |
-                  la'4 re'' }
-                \\ { r2 la4 re' ~|
-                     re'8 dod'16 si dod'8 la si la si dod' |
-                     <re' fad'>2 } >> \clef "bass" re4 sol |
+\clef "alto" <<
+  {
+    re'4 sol' ~ sol'8 fad'16 mi' fad'8 re' |
+    mi'4 la' ~ la'8 sol'16 fad' sol'8 mi' |
+    la'4 re''
+  }
+  \\ {
+    r2 la4 re' ~|
+    re'8 dod'16 si dod'8 la si la si dod' |
+    <re' fad'>2
+  }
+>> \clef "bass" re4 sol |
 \clef "treble" si' mi'' \clef "bass" mi la |
 \clef "treble" dod'' fad'' \clef "bass" fad si |
 \clef "treble" re'' sol'' \clef "bass" la re' ~|

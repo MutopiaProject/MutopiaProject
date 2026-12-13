@@ -15,11 +15,15 @@
   >>
   \header {
     scene = "SCENA V."
-    scenedescr = \markup { \smallCaps Cornelia, che rientra, 
-                           e poi \smallCaps Sesto. }
+    scenedescr = \markup {
+      \smallCaps Cornelia, che rientra,
+      e poi \smallCaps Sesto.
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*)) }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi {\tempo 4 = 120}
 }

@@ -71,9 +71,9 @@ oboeOneMvtII = \relative c''
   c,2~\p |
   c4.( e8) |
   \times 2/3 {f16-.\< a,-. c-.} \times 2/3 {f-. a-. c-.}
-    \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
+  \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
   \times 2/3 {r16-. a-. c-.} \times 2/3 {f-. a-. c-.}
-    \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
+  \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
   a8\p r r4 |
   r8 bes'( a) a |
   d, r \times 2/3 {c,16-. e-. g-.} \times 2/3 {c-. e-. c-.} |
@@ -87,8 +87,8 @@ oboeOneMvtII = \relative c''
   d8( c4 b16 g') |
   g( fis g gis a f e d) |
   c8\f
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    e4(\semprePiuF g8) |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  e4(\semprePiuF g8) |
   g4. f16.( d32) |
   c4.\ff g'8-.\sf |
   e4. g8-.\sf |
@@ -201,4 +201,3 @@ oboeOneMvtII = \relative c''
   r8 g4(\sf\> ees8) |
   c4.\p\fermata
 }
-

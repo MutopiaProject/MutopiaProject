@@ -53,4 +53,4 @@ mi'2 la'4 |
 sold' ( la' ) si' |
 dod'' ( la' ) mi' |
 mi'2. ~|
-mi' 
+mi'

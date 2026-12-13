@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \lyricStaff \markup Cesare. <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'recit \global
       \includeNotes #"recit"
     >> \includeLyrics #"lyrics"

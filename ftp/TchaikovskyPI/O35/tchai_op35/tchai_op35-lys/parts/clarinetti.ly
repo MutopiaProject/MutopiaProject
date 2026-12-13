@@ -15,7 +15,7 @@ mvmt = "mvmt1"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "clarinetti"
+    \context Staff = "clarinetti"
     <<
       \barlines
       \theClarinets
@@ -33,7 +33,7 @@ mvmt = "mvmt2"
   }
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "clarinetti"
+    \context Staff = "clarinetti"
     <<
       \barlines
       \theClarinets
@@ -48,11 +48,10 @@ mvmt = "mvmt3"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "clarinetti"
+    \context Staff = "clarinetti"
     <<
       \barlines
       \theClarinets
     >>
   }
 }
-

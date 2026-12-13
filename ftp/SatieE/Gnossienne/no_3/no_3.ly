@@ -10,16 +10,16 @@
 
 % --- language used in the code
 
-\language "english" %  -s/--sharp -f/--flat -ss/-x/--sharpsharp -ff/--flatflat 
+\language "english" %  -s/--sharp -f/--flat -ss/-x/--sharpsharp -ff/--flatflat
 
 % --- articulate script for better MIDI outputv
 
-\include "articulate.ly" 
+\include "articulate.ly"
 
 % --- printing info
 
 \header {
-  title        = "GNOSSIENNE" 
+  title        = "GNOSSIENNE"
   subtitle     =  \markup { \fontsize #3 "№ 3" }
   subsubtitle = "(1890)"
   composer     = "Érik Satie (1866-1925)"
@@ -38,9 +38,9 @@
   maintainerEmail    = "duperray (dot) fred (at) gmail (dot) com"
 
 
- footer = "Mutopia-2016/08/17-2131"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/08/17-2131"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 
@@ -93,7 +93,7 @@ hideBarNumbers = { \override Score.BarNumber.stencil = ##f }
 
 % --- hiding and showing barlines
 
-hideBarLines = { \override Score.SpanBar.stencil = ##f  \override Score.BarLine.stencil = ##f } 
+hideBarLines = { \override Score.SpanBar.stencil = ##f  \override Score.BarLine.stencil = ##f }
 
 showBarLines = { \revert Score.BarLine.stencil  \revert Score.SpanBar.stencil }
 
@@ -128,7 +128,7 @@ highNotesTrebleStaff = \relative c' {
   \acciaccatura b8 \tieGoinUpOne d1~ | % 10
   d4 \slurGoinUpThr b8( b8 d8 d8 b8 b8 | % 11
   gs8 a8 b8 d8 b8 a8 gs8 a8 | % 12
-  b8 d8 b8 a8 gs8 a8 b8 d8  | % 13 
+  b8 d8 b8 a8 gs8 a8 b8 d8  | % 13
   f8\1 f8\1 a,8\3 a8\3~ a4) r4  | % 14
   r1 | % 15
 
@@ -161,7 +161,7 @@ highNotesTrebleStaff = \relative c' {
   e8\3 fs8\3 g8\2 as8\2 b8\2 cs8\1 e8\1 cs8\1  | % 27
   d8\1 d8\1~ d4\1) d2\rest   | % 28
 
-  % Part E  
+  % Part E
 
   \acciaccatura fs,8  \tieGoinUpTwo a1~  | % 35
   a2 d2\rest  | % 36
@@ -169,8 +169,8 @@ highNotesTrebleStaff = \relative c' {
   af2 d2\rest  | % 38
 
 
-  % Part F  
-  
+  % Part F
+
   \slurGoinUpSix af8( b8 c8 ef8 d8 c8 b8 af8 | % 39
   c8 c8~ c4) d2\rest  | % 40
   \acciaccatura b8 \tieGoinUpOne d1~  | % 41
@@ -216,7 +216,7 @@ midNotesTrebleStaff = \relative c' {
     f,4\rest <d' f>2 <d f>4 | % 10
     f,4\rest <d' f>2 <d f>4 | % 11
     f,4\rest <d' f>2 \moveNotesOne <d f>4 | % 12
-    f,4\rest <d' f>2 <d f>4  | % 13 
+    f,4\rest <d' f>2 <d f>4  | % 13
     f,4\rest <e'>2 <c e>4   | % 14
     f,4\rest <c' e>2 <c e>4  | % 15
 
@@ -249,14 +249,14 @@ midNotesTrebleStaff = \relative c' {
     f,4\rest <e'>2 <e>4  | % 33
     f,4\rest <d'>2 <d>4 | % 34
 
-    % Part E  
+    % Part E
 
     f,4\rest <c' e>2 <c e>4 | % 35
     f,4\rest <c' e>2 <c e>4 | % 36
     f,4\rest <c' f>2 <c f>4 | % 37
     f,4\rest <c' f>2 <c f>4 | % 38
 
-    % Part F  
+    % Part F
 
     f,4\rest <c' f>2 <c f>4 | % 39
     f,4\rest <c' f>2 <c f>4 | % 40
@@ -305,7 +305,7 @@ midNotesBassStaff = \relative c' {
     s4 <a>2 <a>4 | % 10
     s4 <a>2 <a>4 | % 11
     s4 <a>2  <a>4 | % 12
-    s4 <a>2 <a>4  | % 13 
+    s4 <a>2 <a>4  | % 13
     s4 <a c>2 <a>4  | % 14
     s4 <a>2 <a>4 | % 15
 
@@ -338,14 +338,14 @@ midNotesBassStaff = \relative c' {
     s4 <g b>2 <g b>4  | % 33
     s4 <fs b>2 <fs b>4 | % 34
 
-    % Part E  
+    % Part E
 
     s4 <a>2 <a>4 | % 35
     s4 <a>2 <a>4 | % 36
     s4 <af>2 <af>4 | % 37
     s4 <af>2 <af>4 | % 38
 
-    % Part F  
+    % Part F
 
     s4 <af>2 <af>4 | % 39
     s4 <af>2 <af>4 | % 40
@@ -392,7 +392,7 @@ lowNotesBassStaff = \relative c' {
   d1 | % 10
   d1 | % 11
   d1 | % 12
-  d1  \break | % 13 
+  d1  \break | % 13
   a1\5   | % 14
   a'1\5 | % 15
 
@@ -425,14 +425,14 @@ lowNotesBassStaff = \relative c' {
   e1  | % 33
   b1\6 | % 34
 
-  % Part E  
+  % Part E
 
   a1 | % 35
   a'1 | % 36
   f1 | % 37
   f1 \break | % 38
 
-  % Part F  
+  % Part F
 
   f1 | % 39
   f1 | % 40
@@ -453,7 +453,7 @@ lowNotesBassStaff = \relative c' {
   e1 | % 52
   a,1 | % 53
   a'1 \showBarLines \bar "|." | % 54
-} 
+}
 
 
 % --- Dynamics, text, and musical terms
@@ -478,7 +478,7 @@ dynamicsAboveTreble = {
   s1 | % 10
   s4 s4 ^ "Munissez-vous de clairvoyance" s4 s4 | % 11
   s2 s16 s16 \< s8 s4 | % 12
-  s8 s8 \! s8 s8  \> s8 s8 s8 s8 \!  | % 13 
+  s8 s8 \! s8 s8  \> s8 s8 s8 s8 \!  | % 13
   s1  | % 14
   s1 | % 15
 
@@ -511,14 +511,14 @@ dynamicsAboveTreble = {
   s2 s4 s8 \! s8  | % 33
   s1 | % 34
 
-  % Part E  
+  % Part E
 
   s4 ^ "Portez cela plus loin" s4 s4 s4 | % 35
   s1 | % 36
   s1 | % 37
   s1 | % 38
 
-  % Part F  
+  % Part F
 
   s4 ^ "Ouvrez la tête" \< s8 s8 \! s16 \> s16  s8  s8 s8 \! | % 39
   s1 | % 40
@@ -561,7 +561,7 @@ dynamicsBelowTreble = {
   s1 | % 10
   s1 | % 11
   s1 | % 12
-  s1  | % 13 
+  s1  | % 13
   s1  | % 14
   s1 | % 15
 
@@ -594,14 +594,14 @@ dynamicsBelowTreble = {
   s1  | % 33
   s1 | % 34
 
-  % Part E  
+  % Part E
 
   s1 | % 35
   s1 | % 36
   s1 | % 37
   s1 | % 38
 
-  % Part F  
+  % Part F
 
   s1 | % 39
   s1 | % 40
@@ -644,7 +644,7 @@ dynamicsBelowBass = {
   s1 | % 10
   s1 | % 11
   s1 | % 12
-  s1  | % 13 
+  s1  | % 13
   s1  | % 14
   s1 | % 15
 
@@ -677,14 +677,14 @@ dynamicsBelowBass = {
   s1  | % 33
   s1 | % 34
 
-  % Part E  
+  % Part E
 
   s1 | % 35
   s1 | % 36
   s1 | % 37
   s1 | % 38
 
-  % Part F  
+  % Part F
 
   s1 | % 39
   s1 | % 40
@@ -768,7 +768,7 @@ bassStaff = {
 }
 
 \score {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \new Dynamics { \global \dynamicsAboveTreble }
     \new Staff = "trebleStaff" \trebleStaff
@@ -776,17 +776,17 @@ bassStaff = {
     \new Staff = "bassStaff" \bassStaff
     \new Dynamics { \global \dynamicsBelowBass }
   >>
-  \layout { 
+  \layout {
     \context {
       \Staff
-      \override Dots.stencil = ##f 
+      \override Dots.stencil = ##f
       \remove "Time_signature_engraver"
     }
     \context {
       \PianoStaff
       \consists #Span_stem_engraver
     }
-  } 
+  }
 }
 
 \score {
@@ -796,7 +796,7 @@ bassStaff = {
       \new Staff = "bassStaff" \bassStaff
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 40
   }
 }

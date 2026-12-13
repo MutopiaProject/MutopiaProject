@@ -54,4 +54,3 @@ koppForty = \relative c'
   c( c,) \repeat unfold 10 c |
   c4 r8 r4 r8 | \bar "|."
 }
-

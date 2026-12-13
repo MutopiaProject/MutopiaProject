@@ -1,5 +1,5 @@
 %% Victoire ! Victoire !
-%% Tout cède à nos 
+%% Tout cède à nos
 "coups ;"
 cou -- rons à la gloi __ "re :"
 le Ciel est pour nous.

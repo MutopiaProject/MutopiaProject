@@ -171,7 +171,7 @@ violaFirstMov =  \relative bes {
     | g( f)
     | es( d)
     | es( g,)
-    | as2( 
+    | as2(
     | g
     | as)
 

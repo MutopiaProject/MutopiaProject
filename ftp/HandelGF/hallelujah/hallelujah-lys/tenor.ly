@@ -7,12 +7,12 @@
 
 TenorNotes = \relative c {
 
- \clef "violin_8"
+  \clef "violin_8"
   \autoBeamOff
   \key d \major
-  
-  \time 4/4 
-  
+
+  \time 4/4
+
 
   R1*3 |
   fis'4. d8 d d r4 |
@@ -85,7 +85,7 @@ TenorNotes = \relative c {
   % 40
   e4. d8 d4 e4 |
   % 41
-  fis2 r | 
+  fis2 r |
   r1  |
   r2 r4 d |
   % 44
@@ -177,110 +177,108 @@ TenorNotes = \relative c {
 }
 
 TenorLyrics = \lyricmode {
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah!
-	The king -- dom of this world is be -- come
-	the king -- dom of our Lord and of His Christ, and of His Christ.
-	And He shall reign for -- ev -- er and ev -- er.
-	And He shall reign for -- ev -- er and ev -- er.
-	And He shall reign for -- ev -- er and ev -- er.
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	King of Kings, and Lord of Lords.
-	And He shall reign,
-	and He __ shall reign,
-	and He shall reign for -- ev -- er and ev -- er.
-	King of Kings, __ and Lord of Lords. __
-	And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
-	King of __ Kings, and Lord of __ Lords.
-	King of Kings, and Lord of __ Lords.
-	And He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah!
+  The king -- dom of this world is be -- come
+  the king -- dom of our Lord and of His Christ, and of His Christ.
+  And He shall reign for -- ev -- er and ev -- er.
+  And He shall reign for -- ev -- er and ev -- er.
+  And He shall reign for -- ev -- er and ev -- er.
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For -- ev -- er and ev -- er. Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  King of Kings, and Lord of Lords.
+  And He shall reign,
+  and He __ shall reign,
+  and He shall reign for -- ev -- er and ev -- er.
+  King of Kings, __ and Lord of Lords. __
+  And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
+  King of __ Kings, and Lord of __ Lords.
+  King of Kings, and Lord of __ Lords.
+  And He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
 
 }
 
 TenorGermanLyrics = \lyricmode {
-	%4
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,  
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
-	
-	%12
-	denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
-	
-	%14
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, 
-	%17
-	denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
-	%20
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
-	
-	%21
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	%25
-	denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
-	%27
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
-	%30
-	denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
-	%32
-	Hal -- le -- lu -- ja!
-	
-	%34
-	Das Kö -- nig -- reich der Welt ist fort -- an das Kö -- nig -- reich des Herrn und sei -- nes Christ, und sei -- nes Christ,
-	
-	%43
-	und er re -- giert auf im -- mer und e -- wig, und er re -- giert auf im -- mer und e -- wig,
-	%49
-	und er re -- giert auf im -- mer und e -- wig, auf im -- mer und e -- wig,
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  
-	%60
-	auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	%64
-	auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	
-	%67
-	Herr der Herrn, der Wel -- ten Gott,
-	%70
-	und er re -- giert, und er __ re -- giert, und er re -- giert, auf im -- mer und e -- wig,
-	
-	%74
-	Herr der Herrn, __ der Wel -- ten Gott, __
-	%79
-	und er re -- giert auf e -- wig, auf im -- mer und e -- wig,
-	
-	Herr der __ Herrn,  der Wel -- ten __ Gott,
-	Herr der __ Herrn,  der Wel -- ten __ Gott,
-	
-	%85
-	und er re -- giert auf im -- mer und e -- wig,
-	auf im -- mer und e -- wif, auf im -- mer und e -- wif, 
-	
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja!
-	
-	
-	
+  %4
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
+
+  %12
+  denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
+
+  %14
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  %17
+  denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
+  %20
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
+
+  %21
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  %25
+  denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
+  %27
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,  Hal -- le -- lu -- ja,
+  %30
+  denn Gott der Herr reg -- gie -- ret all --  mäch -- tig,
+  %32
+  Hal -- le -- lu -- ja!
+
+  %34
+  Das Kö -- nig -- reich der Welt ist fort -- an das Kö -- nig -- reich des Herrn und sei -- nes Christ, und sei -- nes Christ,
+
+  %43
+  und er re -- giert auf im -- mer und e -- wig, und er re -- giert auf im -- mer und e -- wig,
+  %49
+  und er re -- giert auf im -- mer und e -- wig, auf im -- mer und e -- wig,
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  %60
+  auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  %64
+  auf im -- mer und e -- wig, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+
+  %67
+  Herr der Herrn, der Wel -- ten Gott,
+  %70
+  und er re -- giert, und er __ re -- giert, und er re -- giert, auf im -- mer und e -- wig,
+
+  %74
+  Herr der Herrn, __ der Wel -- ten Gott, __
+  %79
+  und er re -- giert auf e -- wig, auf im -- mer und e -- wig,
+
+  Herr der __ Herrn,  der Wel -- ten __ Gott,
+  Herr der __ Herrn,  der Wel -- ten __ Gott,
+
+  %85
+  und er re -- giert auf im -- mer und e -- wig,
+  auf im -- mer und e -- wif, auf im -- mer und e -- wif,
+
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja!
+
+
+
 }
 Tenor = <<
- 
+
   \context Voice = Tenor \TenorNotes
   \new Lyrics  \lyricsto Tenor  {  \TenorLyrics } %\set stanza = "English"
-  \new Lyrics  \lyricsto Tenor  { \TenorGermanLyrics } %\set stanza = "German"  
+  \new Lyrics  \lyricsto Tenor  { \TenorGermanLyrics } %\set stanza = "German"
 >>
-
-

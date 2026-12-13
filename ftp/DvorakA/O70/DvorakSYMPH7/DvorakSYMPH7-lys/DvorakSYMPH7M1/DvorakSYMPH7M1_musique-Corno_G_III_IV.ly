@@ -114,8 +114,12 @@ SgMaCornoIII = \relative c {
   \partcombineAutomatic
   r8 r aes \f ~ aes4. ~
   <<{aes2.}{s4 \> s4 s8 s16 s16 \!}>>
-  <<{aes2. ~}{\bracketedHairpin \rightDynamic s8 %{\p%}
-         \tweak #'transparent ##t \mp \tweak #'X-offset #4 \> s s s s s \!}>>
+  <<
+    {aes2. ~}{
+      \bracketedHairpin \rightDynamic s8 %{\p%}
+      \tweak #'transparent ##t \mp \tweak #'X-offset #4 \> s s s s s \!
+    }
+  >>
   aes2. \pp
 
   \mark \default    % Mark F - mesure 113
@@ -126,7 +130,8 @@ SgMaCornoIII = \relative c {
     {
       s1. * 0 ^\markup {"[Muta in B basso]"} s
       \set Staff.shortInstrumentName = \markup {\center-column {"Cor. (B)" III+IV}}
-  }>>
+    }
+  >>
   c2. \ff
   b!->
   c4.-> g'->
@@ -456,7 +461,8 @@ SgMaCornoIV = \relative c {
     {
       s1. * 0 ^\markup {"[Muta in B basso]"} s
       \set Staff.shortInstrumentName = \markup {\center-column {"Cor. (B)" III+IV}}
-  }>>
+    }
+  >>
   c2. \ff ^\markup {"[in B basso]"}
   b!->
   c4.-> g'->
@@ -699,4 +705,3 @@ voiceSgMaCornoIIIAIV = \new Voice {
   \trebleToBass
   \partcombine \SgMaCornoIII \SgMaCornoIV
 }
-

@@ -13,12 +13,14 @@
   \tag #'recit {
     s1*3 \break
     \once \override TextScript #'padding = #2
-    s1^\markup \scenic {  \hspace #1
-                          \translate #'(-5 . 0) \column {
-                            "(Achilla su'l margine del "
-                            "porto, mortalmente ferito.)" }
-                        }
-    s1*2 s2 s1 \break 
+    s1^\markup \scenic {
+      \hspace #1
+      \translate #'(-5 . 0) \column {
+        "(Achilla su'l margine del "
+        "porto, mortalmente ferito.)"
+      }
+    }
+    s1*2 s2 s1 \break
     s1*2 s2
     \once \override TextScript #'self-alignment-X = #RIGHT
     s4^\markup \scenic "(si ritira in disparte.)"

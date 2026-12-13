@@ -60,7 +60,7 @@
     \line {
       \override #'(line-width . 20)
       \center-column {
-         \vspace #0 \thisBigTitle \reference \fromproperty #'header:copyright
+        \vspace #0 \thisBigTitle \reference \fromproperty #'header:copyright
       }
     }
   }
@@ -71,10 +71,10 @@
     \center-align {\fontsize #3 \bold \Part}
   }
 
-#(define (not-last-page layout props arg)
-    (if (not (book-last-page? layout props))
+  #(define (not-last-page layout props arg)
+     (if (not (book-last-page? layout props))
          (interpret-markup layout props arg)
-        empty-stencil))
+         empty-stencil))
 
   print-page-number = ##t
 
@@ -127,7 +127,7 @@
       \center-column {
         \on-the-fly #not-first-page \on-the-fly #not-last-page
         { \thisBigTitle }
-         \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page \on-the-fly #not-last-page
         { \reference }
       }
       %% Fin footer ajouté
@@ -149,7 +149,7 @@
       \center-column {
         \on-the-fly #not-first-page \on-the-fly #not-last-page
         { \thisBigTitle }
-         \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page \on-the-fly #not-last-page
         { \reference }
       }
       %% Fin footer ajouté

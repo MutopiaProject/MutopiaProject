@@ -24,7 +24,7 @@ violinIFourthMov =  \relative es' {
     | <es c' g'>-. r r8 g'[ es c]
     | \tuplet 3/2 { b as' g f es d c g' f es d c }
     | \tuplet 3/2 { b as' g f es d } c8( g' c bes!)
-    | bes( as) as( g) g( f) f( es) 
+    | bes( as) as( g) g( f) f( es)
     | es( d) d2 es8 c
     | \repeat unfold 2 { <d, b' g'>4-. r <es c' g'>-. r }
 

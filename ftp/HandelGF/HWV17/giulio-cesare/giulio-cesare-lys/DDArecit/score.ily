@@ -31,12 +31,16 @@
   \header {
     scene = "SCENA IV."
     scenedescr = \markup \center-align {
-      \line { \smallCaps {Giulio Cesare,} da una parte, 
-              poi \smallCaps Sesto dall' altra con \smallCaps Nireno, }
-      \line { ed \smallCaps Achilla, steso sul margine del 
-              porto mortalmente ferito. }
+      \line {
+        \smallCaps {Giulio Cesare,} da una parte,
+        poi \smallCaps Sesto dall' altra con \smallCaps Nireno,
+      }
+      \line {
+        ed \smallCaps Achilla, steso sul margine del
+        porto mortalmente ferito.
+      }
     }
-    breakbefore = #(break-before?) 
+    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 60 }

@@ -30,4 +30,4 @@ do2 r4 |
 R2. |
 r2 fa8 sol |
 la4. sib8 do'4 |
-fa2. ~ fa4. 
+fa2. ~ fa4.

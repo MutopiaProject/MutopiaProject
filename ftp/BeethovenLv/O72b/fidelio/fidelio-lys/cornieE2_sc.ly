@@ -12,7 +12,7 @@
   \new Staff \with {
     midiInstrument = #"french horn"
   } {
-	\new Voice = "III IV" \theHornssecond
+    \new Voice = "III IV" \theHornssecond
   }
   \layout {}
   \midi {

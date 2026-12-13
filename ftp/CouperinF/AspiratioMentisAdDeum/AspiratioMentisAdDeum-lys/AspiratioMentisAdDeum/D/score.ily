@@ -3,8 +3,10 @@
     \newStaffWithLyrics <<
       \global \includeNotes "voix-haute-contre"
     >> \includeLyrics "paroles"
-    \newStaff << \scoreInit \global \includeNotes "basse"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \scoreInit \global \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout {
     indent = \noindent

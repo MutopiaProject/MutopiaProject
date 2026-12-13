@@ -29,4 +29,4 @@ re'8 do'8 sib8 la8 sol4 |
 do2 fa4 |
 sib,2 mib4 |
 do2 re4 |
-sol2 
+sol2

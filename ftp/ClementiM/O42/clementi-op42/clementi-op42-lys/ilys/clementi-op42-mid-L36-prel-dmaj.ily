@@ -3,12 +3,13 @@
 
 % LESSON XXXVI. Prelude in D Major.
 
-\book {   \bookOutputName "clementi-op42-les36-prel-dmaj"
+\book {
+  \bookOutputName "clementi-op42-les36-prel-dmaj"
   \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVIUpperA
-		    \new Staff = "lower" \LessonXXXVILowerA
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXVIUpperA
+      \new Staff = "lower" \LessonXXXVILowerA
+    >>
+    \midi { }
   }
 }

@@ -6,7 +6,7 @@ tut -- to può don -- na vez -- zo -- sa,
 s'a -- mo -- ro -- sa scio -- "glie il" la -- "bro, o" gi -- "ra il" guar -- do,
 %%38
 tut -- to, tut -- to,
-tut -- to può don -- na vez -- zo -- sa, 
+tut -- to può don -- na vez -- zo -- sa,
 s'a -- mo -- ro -- sa scio -- "glie il" la -- "bro, o" gi -- "ra il" guar -- do,
 s'a -- mo -- ro -- sa scio -- "glie il" la -- bro,
 scio "glie il" la -- "bro, o" gi -- "ra il" guar -- do;

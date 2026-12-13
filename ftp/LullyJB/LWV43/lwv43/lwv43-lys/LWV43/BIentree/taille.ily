@@ -19,4 +19,4 @@ re'4 fad'4 fad'4. fad'8 |
 sol'2. mi'4 |
 mi'4 re'4. re'8 mi'8 fad'8 |
 sol'4. la'8 fad'4. sol'8 |
-sol'2. 
+sol'2.

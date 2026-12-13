@@ -7,4 +7,3 @@
 \time 4/4 s1*7
 \fractionTime \time 2/2 s1*2
 \bar "|."
-

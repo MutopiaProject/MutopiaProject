@@ -61,7 +61,7 @@ celloFirstMov =  \relative bes, {
     | << { des2 des, } { s2-\< s4. s8-\! } >>
 
     % 50
-    | c16-!\f c'( b c) e,-. c'-. d,-. c'-. 
+    | c16-!\f c'( b c) e,-. c'-. d,-. c'-.
     \repeat unfold 2 { c,-! c'( b c) e,-. c'-. d,-. c'-. }
     c, c' c, c' c, c' c, c'
     | f,4 r f r
@@ -98,7 +98,7 @@ celloFirstMov =  \relative bes, {
   | fis ~
   | fis ~
   | fis
-  | g16\f-! g'( fis g) bes,-. g'-. a,-. g'-. 
+  | g16\f-! g'( fis g) bes,-. g'-. a,-. g'-.
   g,-! g'( fis g) bes,-. g'-. a,-. g'-.
   | g,1
   | d'4 r fis, r

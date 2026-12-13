@@ -6,54 +6,54 @@
 \include "cello-i.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
-	\set Staff.instrumentName = "Cello"
-	\globalI
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
+    \set Staff.instrumentName = "Cello"
+    \globalI
 
-	\KeyI
-	\markingsI
-	\celloFirstMov
-    >>
+    \KeyI
+    \markingsI
+    \celloFirstMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
 \include "cello-ii.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
-	\set Staff.instrumentName = "Cello"
-	\globalII
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
+    \set Staff.instrumentName = "Cello"
+    \globalII
 
-	\KeyII
-	\markingsII
-	\celloSecondMov
-    >>
+    \KeyII
+    \markingsII
+    \celloSecondMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -61,27 +61,27 @@
 
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
-	\set Staff.instrumentName = "Cello"
-	\globalIII
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
+    \set Staff.instrumentName = "Cello"
+    \globalIII
 
-	\KeyIII
-	\markingsIII
-	\celloThirdMov
-    >>
+    \KeyIII
+    \markingsIII
+    \celloThirdMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 50
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -89,25 +89,25 @@
 
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
-	\set Staff.instrumentName = "Cello"
-	\globalIV
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
+    \set Staff.instrumentName = "Cello"
+    \globalIV
 
-	\KeyIV
-	\markingsIV
-	\celloFourthMov	
-    >>
+    \KeyIV
+    \markingsIV
+    \celloFourthMov
+  >>
 
-    
+
   \midi {
     \tempo 2 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

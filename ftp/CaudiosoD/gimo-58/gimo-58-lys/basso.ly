@@ -13,10 +13,10 @@ Instrument = "Basso"
 
   \header {piece = "Allegro" opus = "Gimo 58"}
   \layout {\context {\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
 }
@@ -26,10 +26,10 @@ Instrument = "Basso"
 
   \header {piece = "Largo"}
   \layout {\context {\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
 }
@@ -39,10 +39,10 @@ Instrument = "Basso"
 
   \header {piece = "Allegro"}
   \layout {\context {\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 }

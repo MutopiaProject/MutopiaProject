@@ -5,13 +5,13 @@
 
 \score {
   \new PianoStaff <<
-	  \new Staff = "upper" { \LessonXLIIUpper }
-	  \new Staff = "lower" { \LessonXLIILower }
+    \new Staff = "upper" { \LessonXLIIUpper }
+    \new Staff = "lower" { \LessonXLIILower }
   >>
-	  
+
   \layout{
     \context {
-      \PianoStaff 
+      \PianoStaff
       \consists #Span_stem_engraver
     }
   }

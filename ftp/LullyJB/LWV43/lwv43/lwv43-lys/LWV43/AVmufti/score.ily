@@ -2,8 +2,8 @@
   \new StaffGroupNoBar <<
     \newStaff << \scoreInit \global \dessus \includeNotes "dessus-1" >>
     \newStaff << \global \dessus \includeNotes "dessus-2" >>
-    << 
-      \context Voice = "basse" << 
+    <<
+      \context Voice = "basse" <<
         \set Voice . autoBeaming = ##f
         \global
         \basse \includeNotes "voix-basse"

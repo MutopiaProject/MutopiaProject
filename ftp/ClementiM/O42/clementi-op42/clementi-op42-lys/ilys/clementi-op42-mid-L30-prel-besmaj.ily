@@ -3,12 +3,13 @@
 
 % LESSON XXX. Prelude in B flat, Major.
 
-\book {   \bookOutputName "clementi-op42-les30-prel-besmaj"
+\book {
+  \bookOutputName "clementi-op42-les30-prel-besmaj"
   \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXUpperPrel
-		    \new Staff = "lower" \LessonXXXLowerPrel
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXUpperPrel
+      \new Staff = "lower" \LessonXXXLowerPrel
+    >>
+    \midi { }
   }
 }

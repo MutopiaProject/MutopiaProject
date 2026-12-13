@@ -4,9 +4,9 @@
 % LESSON XXXIV. Andante with Variations by Cramer. (ANDANTE)
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIVUpperA
-		    \new Staff = "lower" \LessonXXXIVLowerA
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXIVUpperA
+    \new Staff = "lower" \LessonXXXIVLowerA
+  >>
+  \layout { }
 }

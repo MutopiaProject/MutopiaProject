@@ -32,4 +32,4 @@ sol'2 r |
 R1 |
 r4 r8 sol' do''4 ( sib' )|
 la' ( sol' ) la' ( fad' )|
-sol'2 
+sol'2

@@ -3,9 +3,9 @@
 \include "header.ily"
 
 global = {
-    \time 2/2
-    \key c \major
-    }
+  \time 2/2
+  \key c \major
+}
 
 hornI =  \relative c'' {
   \repeat volta 2 {

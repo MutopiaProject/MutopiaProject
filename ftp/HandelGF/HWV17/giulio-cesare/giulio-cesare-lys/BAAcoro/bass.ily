@@ -64,8 +64,10 @@ d'2 d4 |
 e2 a4 |
 %%55
 d e2 |
-<< \new Voice { \voiceOne a2. }
-   \context Voice { \voiceTwo a,2. } >> | \oneVoice
+<<
+  \new Voice { \voiceOne a2. }
+  \context Voice { \voiceTwo a,2. }
+>> | \oneVoice
 R1*3/4 |
 R1*3/4 |
 R1*3/4 |

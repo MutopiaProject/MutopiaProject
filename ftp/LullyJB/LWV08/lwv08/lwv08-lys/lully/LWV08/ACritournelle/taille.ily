@@ -23,4 +23,4 @@ re'2. |
 sol2 do'4 |
 re'4 re'8 do'8 sib8 do'8 |
 re'4 re'4. re'8 |
-re'2. 
+re'2.

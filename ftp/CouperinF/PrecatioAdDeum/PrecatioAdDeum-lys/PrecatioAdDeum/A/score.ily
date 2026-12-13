@@ -9,8 +9,10 @@
     \newStaffWithLyrics <<
       \global \includeNotes "basse"
     >> \includeLyrics "paroles3"
-    \newStaff << \scoreInit \global \includeNotes "basse-continue"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \scoreInit \global \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 200 4) } }

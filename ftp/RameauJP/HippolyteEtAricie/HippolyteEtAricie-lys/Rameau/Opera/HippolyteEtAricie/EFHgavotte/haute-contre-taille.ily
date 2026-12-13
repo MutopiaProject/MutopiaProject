@@ -14,4 +14,4 @@ mi' r |
 r1 |
 r2 la'4 si'8 do'' |
 %{%}<< { la' si' do'' fa'' } \\ { la' si' do'' la' } >> la'4 sold'  |
-la'2 
+la'2

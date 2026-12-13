@@ -10,4 +10,4 @@ r4 re'8 |
 re' dod' si |
 la sol fad |
 sol la4 |
-re 
+re

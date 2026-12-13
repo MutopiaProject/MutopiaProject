@@ -65,7 +65,7 @@ celloFourthMov =  \relative c, {
     % 50
     | bes1\fz
     | bes\fz
-    | es4-. r es-. r 
+    | es4-. r es-. r
     | es-. r r2
     | R1*2
     | \tuplet 3/2 { d8 d d es es es d d d es es es }

@@ -2,7 +2,7 @@ koppTwenty = \relative c'
 {
   \transposition f
   \time 4/4
-  \partial 4 c4->(\p 
+  \partial 4 c4->(\p
   d8) r8 c4->( e8) r8 c4->( |
   f8)_\markup{\italic cresc.} r8 c4->( g'8) r8 c,4->( |
   a'8) r8 c,4->( b'8) r8 c,4->( |
@@ -51,4 +51,3 @@ koppTwenty = \relative c'
   d'8) r8 c'4(-> c,8) r8 e'4(-> |
   c,,2.) \bar "|."
 }
-

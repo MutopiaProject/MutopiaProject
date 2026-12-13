@@ -29,4 +29,4 @@ la4. la8 la4. re'8 |
 sib4 sol4 la4. la8 |
 si4. si8 la4. dod'8 |
 re'4 re'8 re'8 la'8. la'16 |
-la'2. 
+la'2.

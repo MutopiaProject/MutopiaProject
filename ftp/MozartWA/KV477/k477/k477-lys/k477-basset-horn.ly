@@ -5,18 +5,18 @@
 \include "k477-basset-horn-part.ly"
 
 \score {
-    \new Staff {
-	\set Score.skipBars = ##t
+  \new Staff {
+    \set Score.skipBars = ##t
 
-	\set Staff.instrument = \markup {
-	    \column < "Corno di"
-		      "bassetto in F" >
-	}
-	\set Staff.midiInstrument = #"clarinet"
-
-	\new Voice { << { \bassetHorn } { \markings } >> }
+    \set Staff.instrument = \markup {
+      \column < "Corno di"
+      "bassetto in F" >
     }
+    \set Staff.midiInstrument = #"clarinet"
 
-    \layout { }
-    \include "k477-midi.ly"
+    \new Voice { << { \bassetHorn } { \markings } >> }
+  }
+
+  \layout { }
+  \include "k477-midi.ly"
 }

@@ -32,7 +32,9 @@
         " "
         \on-the-fly #not-first-page \fromproperty #'header:instrument
         \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
- }}}
+      }
+    }
+  }
 
   evenHeaderMarkup = \markup {
     \abs-fontsize #10 {
@@ -40,7 +42,9 @@
         \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
         \on-the-fly #not-first-page \fromproperty #'header:instrument
         " "
- }}}
+      }
+    }
+  }
 
   first-page-number = -1	% Tient compte des 2 faces de la couverture
   print-page-number = ##f	% évite la numérotation des premières pages
@@ -57,12 +61,12 @@
 
   % détermine l’espacement entre deux systèmes d’un même mouvement.
   system-system-spacing = #'((basic-distance . 12) (minimum-distance . 8) (padding . 1) (stretchability . 40))
-    % 60 par défaut
+  % 60 par défaut
 
   % détermine l’espacement entre le dernier système d’une partition et le premier système de la partition suivante,
   % en l’absence de titrage ou markup qui les sépare.
   score-system-spacing = #'((basic-distance . 14) (minimum-distance . 8) (padding . 1) (stretchability . 80))
-    % 120 par défaut
+  % 120 par défaut
 
   % détermine l’espacement entre un titre ou un markup de premier niveau, et le système qui le suit.
   markup-system-spacing = #'((basic-distance . 5) (padding . 0.5) (stretchability . 15))	% 30 par défaut
@@ -83,7 +87,7 @@
 
   % détermine la distance entre le dernier système ou le dernier markup de haut niveau, et le bas de la surface imprimable.
   last-bottom-spacing = #'((basic-distance . 1) (minimum-distance . 0) (padding . 1) (stretchability . 8))
-    % 30 par défaut
+  % 30 par défaut
 
   ragged-bottom = ##f		% empêche la justification verticale des pages sauf la dernière si mis à ##t (défaut ##f)
   ragged-last = ##f		% empêche la justification du dernier système si mis à ##t (défaut ##f)

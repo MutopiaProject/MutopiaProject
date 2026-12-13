@@ -58,29 +58,39 @@
   \paper { #(layout-set-staff-size 18) }
   \header { instrument = "Violin I" }
   %%{%A
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \violinImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-    \layout { \context {
-      \Score \override SpacingSpanner #'spacing-increment = #1.0
-    } }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \violinImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+      \layout {
+        \context {
+          \Score \override SpacingSpanner #'spacing-increment = #1.0
+        }
+      }
+    }
+  } %}
   %%{%L
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violinImL \conductormL >>
-    \header { piece = \markup\huge"Movement II" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violinImL \conductormL >>
+      \header { piece = \markup\huge"Movement II" }
+    }
+  } %}
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violinImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violinImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{%F
   \bookpart {
     \paper { bookTitleMarkup = "" }
-    \score { \keepWithTag #'part \new Staff << \violinImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+    \score {
+      \keepWithTag #'part \new Staff << \violinImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "Violin2")
 #(define output-count 0)
@@ -88,28 +98,38 @@
   \paper { #(layout-set-staff-size 18) }
   \header { instrument = "Violin II" }
   %%{%A
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \violinIImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \violinIImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
   %%{%L
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violinIImL \conductormL >>
-    \header { piece = \markup\huge"Movement II"}
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violinIImL \conductormL >>
+      \header { piece = \markup\huge"Movement II"}
+    }
+  } %}
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violinIImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-    \layout { \context {
-      \Score \override SpacingSpanner #'spacing-increment = #1.0
-    } }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violinIImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+      \layout {
+        \context {
+          \Score \override SpacingSpanner #'spacing-increment = #1.0
+        }
+      }
+    }
+  } %}
   %%{%F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violinIImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violinIImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "Viola")
 #(define output-count 0)
@@ -129,16 +149,20 @@
     \header { piece = \markup \huge"Movement II" }
   } %}
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \violamS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \violamS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{%F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \violamF \conductormF >>
-    \header { piece = \markup \huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \violamF \conductormF >>
+      \header { piece = \markup \huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "Cello")
 #(define output-count 0)
@@ -146,30 +170,40 @@
   \paper { #(layout-set-staff-size 18) }
   \header { instrument = "Cello" }
   %%{%F
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \cellomF \conductormF >>
-    \header { piece = \markup{
-      \huge"Movement IV"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \cellomF \conductormF >>
+      \header {
+        piece = \markup{
+          \huge"Movement IV"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+    }
+  } %}
   %%{%A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \cellomA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \cellomA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
   %%{%L
   \bookpart {
     \paper { bookTitleMarkup = "" }
-    \score { \keepWithTag #'part \new Staff << \cellomL \conductormL >>
-    \header { piece = \markup\huge"Movement II" }
-  } } %}
+    \score {
+      \keepWithTag #'part \new Staff << \cellomL \conductormL >>
+      \header { piece = \markup\huge"Movement II" }
+    }
+  } %}
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \cellomS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \cellomS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
 }
 #(define output-suffix "Contrabass")
 #(define output-count 0)
@@ -179,10 +213,12 @@
   %%{%F
   \score {
     \keepWithTag #'part \new Staff << \bassmF \conductormF >>
-    \header { piece = \markup{
-      \huge"Movement IV"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
+    \header {
+      piece = \markup{
+        \huge"Movement IV"
+        \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+      }
+    }
   } %}
   %%{%A
   \label #'mA \score {
@@ -195,9 +231,11 @@
     \header { piece = \markup\huge"Movement II" }
   } %}
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \bassmS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \bassmS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
 }

@@ -2,7 +2,7 @@ Sei -- gneur, vous sou -- pi -- rez vous -- mê -- me
 quels que soient vos mal -- heurs dois "-je" les i -- gno -- rer?
 
 Ap -- prends de mes sou -- pirs mon in -- for -- tune ex -- trê -- me
-ap -- prends ce que mon cœur tremble à te dé -- cla -- rer 
+ap -- prends ce que mon cœur tremble à te dé -- cla -- rer
 que on se voit ré -- duit à per -- dre ce qu'on ai -- me
 il est per -- mis de sou -- pi -- rer.
 
@@ -11,7 +11,7 @@ Et qui donc per -- drez "-vous?"
 Tout ce qu'en ma fa -- mil -- le j'a -- vais de cher de pré -- ci -- eux.
 Le bar -- ba -- re dé -- crêt des dieux nous de -- man -- de ton sang
 il faut mou -- rir ma fil -- le
-il faut sur ce ro -- cher t'ex -- po -- ser au ser -- pent 
+il faut sur ce ro -- cher t'ex -- po -- ser au ser -- pent
 et lors -- que ma dou -- leur par mes lar -- mes s'ex -- pri -- me
 c'est pour toi de ces di -- eux dé -- plo -- ra -- ble vic -- ti -- me
 que ma ten -- dres -- se les ré -- pand.
@@ -68,7 +68,7 @@ si vous m'ai -- mez.
 Et tu peux dou -- ter que je t'ai -- me
 ciel que vois "-je?"
 on l'en -- lève
-et les vents en -- ne -- mis pour la con -- duire au monstre 
+et les vents en -- ne -- mis pour la con -- duire au monstre
 ont dé -- ploy -- é leurs ai -- les.
 Dieux cru -- els qui l'a -- vez per -- mis
 ac -- ca -- blez "-vous" ain -- si ceux qui vous sont fi -- dè -- les?

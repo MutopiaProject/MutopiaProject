@@ -21,4 +21,4 @@ sol4. sol8 sol4 do'4 do'2 |
 si4. si8 si4 si4 si2 |
 la4. la8 la4 la4 si2 |
 sol4. sol8 sol4 la4 fad2 |
-sol4. sol8 sol4 
+sol4. sol8 sol4

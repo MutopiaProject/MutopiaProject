@@ -36,7 +36,7 @@
 %%%    file <name>.ily
 %%%
 %%%  (include-score parser name)
-%%%    Set the piece special variable to `name', then parse the 
+%%%    Set the piece special variable to `name', then parse the
 %%%    following LilyPond code:
 %%%       \include "<complete piece pathname>/score.ily"
 %%%
@@ -121,32 +121,32 @@
 %%% Music functions
 %%%
 
-global = 
+global =
 #(define-music-function (parser location) ()
-  (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
-         (global-music (ly:parser-lookup parser global-symbol))
-         (start-overrides (ly:parser-lookup parser 'staffStart)))
-   (if (not (ly:music? global-music))
-       (let* ((global-file (include-pathname "global")))
-         (if (not (ly:music? start-overrides))
-             (set! start-overrides (make-music 'Music)))
-         (set! global-music #{ \notemode { $start-overrides \include $global-file } #})
-         (ly:parser-define! parser global-symbol global-music)))
-   (ly:music-deep-copy global-music)))
+   (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
+          (global-music (ly:parser-lookup parser global-symbol))
+          (start-overrides (ly:parser-lookup parser 'staffStart)))
+     (if (not (ly:music? global-music))
+         (let* ((global-file (include-pathname "global")))
+           (if (not (ly:music? start-overrides))
+               (set! start-overrides (make-music 'Music)))
+           (set! global-music #{ \notemode { $start-overrides \include $global-file } #})
+           (ly:parser-define! parser global-symbol global-music)))
+     (ly:music-deep-copy global-music)))
 
-includeNotes = 
+includeNotes =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \notemode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \notemode { \include $include-file } #}))
 
-includeLyrics = 
+includeLyrics =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \lyricmode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \lyricmode { \include $include-file } #}))
 
-includeFigures = 
+includeFigures =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
+   (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =

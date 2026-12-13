@@ -7,11 +7,11 @@
 %\include "expressions.ily"
 
 violinIThirdMov =  \relative f'' {
-    \clef "treble"
-    \key bf \major
-    \time 3/8
-    \tempo "Allegro assai"
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 3/8
+  \tempo "Allegro assai"
+  \repeat volta 2 {
     f8_\parenF bf, c | % 2
     d8 c r | % 3
     f8 c d | % 4
@@ -56,9 +56,9 @@ violinIThirdMov =  \relative f'' {
     c8) c( f) | % 43
     g8-. f-. e-. | % 44
     <f, a f'>4 r8 |
-    }
-    \partLineBreak
-    \repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     % 45
     f'16( g f) ef!-\tweak Y-offset #2.5 -. d-\tweak Y-offset #2.2 -. c-. | % 46
     d16-. f-. ef-\tweak Y-offset #2.5 -. d-\tweak Y-offset #2.2 -.
@@ -134,7 +134,5 @@ violinIThirdMov =  \relative f'' {
     c8-\tweak Y-offset #1.5 -.
     bf-\tweak Y-offset #1.3 -. a-\tweak Y-offset #0.5 -. | \barNumberCheck #110
     <d, bf' bf'>4 r8
-    }
-    }
-
-
+  }
+}

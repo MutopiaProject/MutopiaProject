@@ -1,5 +1,5 @@
 \markup \column {
-  \chapter \justify { 
+  \chapter \justify {
     Petite dissertation, sur la manière de doigter,
     pour parvenir à l'intelligence des agréments qu'on y a trouvé
   }
@@ -85,17 +85,17 @@
           c''8^\mordent^\markup \center-align { \italic "Signe" }
           _\markup \center-align { \italic "pincé simple" }
           s4
-          \bar "|" 
+          \bar "|"
         }
         \new Staff {
           \clef treble
           s4
-          \acciaccatura { c''8[ b'] } 
+          \acciaccatura { c''8[ b'] }
           c''8_\markup \center-align { \italic "effet" }
           s4
         }
       >>
-      \layout { 
+      \layout {
         ragged-right = ##t
         indent = 0\mm
         \context { \Staff \remove Time_signature_engraver }
@@ -104,7 +104,7 @@
     \hspace #2
     \column {
       \vspace #2
-      \override #'(box-padding . 1) \box 
+      \override #'(box-padding . 1) \box
       \override #'(line-width . 40) \justify{
         C'est la valeur des notes qui doit, en général, déterminer la durée
         des pincés doubles, des ports-de-voix doubles, et des
@@ -120,13 +120,13 @@
           c''2*1/2^\mordent^\markup \italic \hspace #1
           _\markup \center-align { \italic "pincé double" }
           s2
-          \bar "|" 
+          \bar "|"
         }
         \new Staff {
           \clef treble
-          s4 
-          \acciaccatura { c''8[ b' c'' b' c'' b'] } 
-          c''2*1/2_\markup \center-align { \italic "effet" }  
+          s4
+          \acciaccatura { c''8[ b' c'' b' c'' b'] }
+          c''2*1/2_\markup \center-align { \italic "effet" }
           s2
         }
       >>
@@ -154,11 +154,13 @@
       \new Staff {
         \clef treble
         s4
-        \acciaccatura { c''8[
+        \acciaccatura {
+          c''8[
           _\markup \italic "pincé double"
-          b' c'' b' c'' b' c'' b'] }
+          b' c'' b' c'' b' c'' b']
+        }
         c''4^\markup \large "*"
-        s4 \bar "|." 
+        s4 \bar "|."
       }
       \layout {
         ragged-right = ##t
@@ -208,7 +210,7 @@
     \hspace #2
     \column {
       \vspace #2
-      \override #'(box-padding . 1) \box 
+      \override #'(box-padding . 1) \box
       \override #'(line-width . 30) \justify {
         Manière pour lier plusieurs pincés de suite par degrés conjoints, en
         changeant de doigt sur la même note.
@@ -279,7 +281,7 @@
     \hspace #2
     \column {
       \vspace #2
-      \override #'(box-padding . 1) \box 
+      \override #'(box-padding . 1) \box
       \override #'(line-width . 30) \justify{
         Même manière pour les pincés-liés de la main gauche.
       }
@@ -304,7 +306,7 @@
           e)(_\mordent^\markup { \finger "2-3" }
           f)(_\mordent^\markup { \finger "2-3" }
           g1)_\mordent^2
-        } 
+        }
       >>
       \layout {
         ragged-right = ##t
@@ -341,8 +343,8 @@
             \clef treble
             \stemUp
             g'8[_1 _\markup \column { \null "premier progrès" }
-                a'_2
-                b']_3_"x"
+            a'_2
+            b']_3_"x"
             s8
             \bar "|"
             s8
@@ -355,8 +357,8 @@
             \clef treble
             \stemUp
             g'8[_2 _\markup \column { \null "second progrès" }
-                a'_3
-                b']_4_"x"
+            a'_3
+            b']_4_"x"
             s8
             \bar "|"
             s8
@@ -376,7 +378,7 @@
     \hspace #2
     \column {
       \vspace #2
-      \override #'(box-padding . 1) \box 
+      \override #'(box-padding . 1) \box
       \override #'(line-width . 40) \justify {
         Je ne passe la manière ancienne que dans les occasions où la main se
         trouve obligée de faire deux parties différentes. Alors on est trop
@@ -392,8 +394,8 @@
             \clef treble
             \stemUp
             g'8[_1 _\markup \column { \null "troisième progrès" }
-                a'_2
-                b']_3_"x"
+            a'_2
+            b']_3_"x"
             s8
             \bar "|"
             s8
@@ -406,8 +408,8 @@
             \clef treble
             \stemUp
             g'8[_2 _\markup \column { \null "quatrième progrès" }
-                a'_3
-                b']_4_"x"
+            a'_3
+            b']_4_"x"
             s8
             \bar "|"
             s8
@@ -474,12 +476,14 @@
   commencer sur le ton, ou sur le demi-ton au dessus.
 }
 \markup \paragraphe {
-  Les tremblements d'une valeur un peu considérable referment trois 
+  Les tremblements d'une valeur un peu considérable referment trois
   objets, qui dans l'exécution ne paraissent qu'un même chose.
 }
 \markup \column {
-  \line { \hspace #6 1. L'appui qui se soit former sur la note au dessus 
-          de l'essentielle. }
+  \line {
+    \hspace #6 1. L'appui qui se soit former sur la note au dessus
+    de l'essentielle.
+  }
   \line { \hspace #6 2. Les battements. }
   \line { \hspace #6 3. Le point d'arrêt. }
 }
@@ -491,24 +495,26 @@
     \score {
       \new BracketStaffGroup <<
         \new Staff {
-          \time 7/2 
+          \time 7/2
           \clef treble
           s4
           s4.
           d''1*1/2
           _\markup { tremblements \hspace #2 }
-          s8 \bar "|" 
+          s8 \bar "|"
         }
         \new Staff {
           \clef treble
           \stemDown
           s4
           e''2(^\markup { \null \raise #0.5 "1" }
-          \grace { d''16[ e'' d''_\markup \center-align { \italic "effet" }
-                          e''^"2" d'' e''] }
+          \grace {
+            d''16[ e'' d''_\markup \center-align { \italic "effet" }
+            e''^"2" d'' e'']
+          }
           d''8)^\markup { \null \raise #0.5 "3" }
-          s4. 
-        } 
+          s4.
+        }
       >>
       \layout {
         ragged-right = ##t

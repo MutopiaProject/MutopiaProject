@@ -11,30 +11,30 @@ global = {
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Hajo Delzelski" }
-    \include "../mutopia-header.ily"
-    \paper {
-      print-first-page-number = ##t
-      ragged-bottom = ##f
-      top-system-spacing.basic-distance = #11
-    }
+  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    ragged-bottom = ##f
+    top-system-spacing.basic-distance = #11
+  }
 
-    \header {
-	title = "Variation 03"
-	meter = \markup \column { "Canon at the Unison" \null }
-    }
+  \header {
+    title = "Variation 03"
+    meter = \markup \column { "Canon at the Unison" \null }
+  }
 
-    \tocItem \markup { "Variation 03" \hspace #10 "Canon at the Unison" }
+  \tocItem \markup { "Variation 03" \hspace #10 "Canon at the Unison" }
 
-    \score {
-	\new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
-	<<
-	    \new Staff << \global \guitarone >>
-	    \new Staff << \global \guitartwo >>
-	    \new Staff << \global \guitarthree >>
-	>>
+  \score {
+    \new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
+    <<
+      \new Staff << \global \guitarone >>
+      \new Staff << \global \guitartwo >>
+      \new Staff << \global \guitarthree >>
+    >>
 
-	\layout { }
-	\midi { \tempo 4 = 105 }
-    }
+    \layout { }
+    \midi { \tempo 4 = 105 }
+  }
 }

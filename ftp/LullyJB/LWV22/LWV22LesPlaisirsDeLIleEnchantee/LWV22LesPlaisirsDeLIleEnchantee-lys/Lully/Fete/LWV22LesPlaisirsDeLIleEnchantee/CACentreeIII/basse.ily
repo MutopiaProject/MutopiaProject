@@ -32,4 +32,4 @@ sol4 sol,8 la, si, sol, |
 re4 re re,8. re,16 |
 re,4 re8 mi fad re |
 sol do re4 re, |
-sol,2. 
+sol,2.

@@ -16,12 +16,14 @@
     \newStaff << \global \hauteContre \includeNotes "haute-contre" >>
     \newStaff << \global \taille \includeNotes "taille" >>
     \newStaff << \global \quinte \includeNotes "quinte" >>
-    \newStaff << \global \basse \includeNotes "basse-continue"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \global \basse \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
-  \layout { 
+  \layout {
     indent = \noindent
-    \context { \RemoveEmptyStaffContext } 
+    \context { \RemoveEmptyStaffContext }
   }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
 }

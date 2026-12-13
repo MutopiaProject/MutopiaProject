@@ -1,19 +1,19 @@
 \header {
-	title = "Eventide"
-	composer = "William H. Monk (1823-1889), 1861"
-	mutopiatitle = "Eventide (hymntune)"
-	mutopiacomposer = "MonkWH"
-	mutopiainstrument = "Voice (SATB)"
-	license = "CC0-1.0"
-	date = "1861"
-	maintainer = "Steve Dunlop"
-	maintainerWeb = "http://www.nerstrand.net"
-	maintainerEmail = "music@nerstrand.net"
-	style = "Hymn"
-	source = "www.cyberhymnal.org"
-	lastupdated = "2008-01-12"
- footer = "Mutopia-2008/01/13-1241"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Eventide"
+  composer = "William H. Monk (1823-1889), 1861"
+  mutopiatitle = "Eventide (hymntune)"
+  mutopiacomposer = "MonkWH"
+  mutopiainstrument = "Voice (SATB)"
+  license = "CC0-1.0"
+  date = "1861"
+  maintainer = "Steve Dunlop"
+  maintainerWeb = "http://www.nerstrand.net"
+  maintainerEmail = "music@nerstrand.net"
+  style = "Hymn"
+  source = "www.cyberhymnal.org"
+  lastupdated = "2008-01-12"
+  footer = "Mutopia-2008/01/13-1241"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 \version "2.10.10"
 % #(set-default-paper-size "letter")
@@ -24,43 +24,46 @@ Tenor = { \transpose ees d { \key ees \major bes2 bes4 aes g2 ees ees4 bes bes b
 Bass = { \transpose ees d { \key ees \major ees2 bes,4 bes, c2 g, aes,4 bes, c d ees1 ees4 d c bes, aes,2 ees f4 d ees c bes,1 ees2 bes,4 bes, c2 g, aes,4. bes,8 c4 c f1 aes2 g4 f ees bes, c aes, bes,2 bes, ees1  \bar "|." } }
 
 
-  \score {
-    \context GrandStaff <<
-      \context Staff = upper <<
-        \set Staff.printPartCombineTexts = ##f
-        \partcombine
-        {   #(set-accidental-style 'modern-cautionary) \Soprano }
-        { \Alto}
-      >>  
-      \context Staff = lower <<
-        \set Staff.printPartCombineTexts = ##f
-        \clef bass
-        \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
-        { \Bass }
-      >>  
+\score {
+  \context GrandStaff <<
+    \context Staff = upper <<
+      \set Staff.printPartCombineTexts = ##f
+      \partcombine
+      {   #(set-accidental-style 'modern-cautionary) \Soprano }
+      { \Alto}
     >>
-\midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 56 4 ) } }
-\layout {
-  between-system-space = 1\mm
-  \context {
-    \Score
-    % defaults
-    % (shortest-duration-space . 2.0)
-    % (spacing-increment . 1.2)
-    % (base-shortest-duration . ,(ly:make-moment 1 8))
-    % tighter spacing
-    \override SpacingSpanner #'shortest-duration-space = #2.8
-    \override SpacingSpanner #'spacing-increment = #0.6
-    \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
-    \remove "Bar_number_engraver"
-  }
-  \context { \Staff 
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-  }
+    \context Staff = lower <<
+      \set Staff.printPartCombineTexts = ##f
+      \clef bass
+      \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
+      { \Bass }
+    >>
+  >>
+  \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 56 4 ) } }
+  \layout {
+    between-system-space = 1\mm
+    \context {
+      \Score
+      % defaults
+      % (shortest-duration-space . 2.0)
+      % (spacing-increment . 1.2)
+      % (base-shortest-duration . ,(ly:make-moment 1 8))
+      % tighter spacing
+      \override SpacingSpanner #'shortest-duration-space = #2.8
+      \override SpacingSpanner #'spacing-increment = #0.6
+      \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
+      \remove "Bar_number_engraver"
+    }
+    \context {
+      \Staff
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+    }
   }
 }
-\paper {  first-page-number = 2
-  print-first-page-number = ##t }
+\paper {
+  first-page-number = 2
+  print-first-page-number = ##t
+}
 % -- ABC Source file follows --
 %X:1
 %T:Eventide

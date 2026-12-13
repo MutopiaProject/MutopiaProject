@@ -13,4 +13,4 @@ fa'4 sol'4 la'4 sib'4 |
 la'4 sol'8 sib'8 la'4 sol'4 |
 sol'4 sol'4 la'4 sib'4 |
 la'4 sol'8 sib'8 la'4 sol'4 |
-sol'1 
+sol'1

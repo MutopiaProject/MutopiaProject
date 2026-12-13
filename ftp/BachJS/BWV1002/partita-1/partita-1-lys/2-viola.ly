@@ -13,7 +13,7 @@ iiViolaGlobal =   {
 
   \repeat "volta" 2 {
     \partial 16
-    s16 | s1*11 | s16*15 
+    s16 | s1*11 | s16*15
   }
   \repeat "volta" 2 {
     s16 | s1*11 | s16*15 \bar "|."
@@ -24,7 +24,7 @@ iiViolaScripts =  {
 }
 
 iiViolaStaff =  \context Staff <<
-   \transpose c' f \iiStaff
+  \transpose c' f \iiStaff
   \iiViolaGlobal
   \iiViolaScripts
 >>
@@ -32,10 +32,10 @@ iiViolaStaff =  \context Staff <<
 \score {
   \iiViolaStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 76
-    }
+  }
 
 
   \header {
@@ -43,4 +43,3 @@ iiViolaStaff =  \context Staff <<
     opus = ""
   }
 }
-

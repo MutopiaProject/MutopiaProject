@@ -304,4 +304,3 @@ fluteTwoMvtIV = \relative c'''
   bes8 r r4 |
   bes4 r\fermata |
 }
-

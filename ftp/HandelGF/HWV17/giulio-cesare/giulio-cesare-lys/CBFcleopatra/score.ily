@@ -3,7 +3,7 @@
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
       \instrStaff \markup \instruments { "Oboe, e" "Violino I." } <<
-        \scoreInit 
+        \scoreInit
         \keepWithTag #'(up tutti) \global
         \clef treble
         \includeNotes #"tutti"
@@ -18,20 +18,21 @@
         \clef alto
         \includeNotes #"viola"
       >>
-      
+
       \instrStaff \markup \instruments { "Viola" "da Gamba." } <<
         \keepWithTag #'() \global
         \clef bass
         \includeNotes #"gamba"
       >>
       \instrStaff \markup \instruments {
-        "Teorba, Harpe," "Bassons e" "Violoncelli." }
+        "Teorba, Harpe," "Bassons e" "Violoncelli."
+      }
       <<
         \keepWithTag #'() \global
         \clef bass
         \includeNotes #"bassi"
       >>
-      
+
       \lyricStaff \markup Cleopatra. <<
         \keepWithTag #'() \global
         \cleopatra \includeNotes #"cleopatra"

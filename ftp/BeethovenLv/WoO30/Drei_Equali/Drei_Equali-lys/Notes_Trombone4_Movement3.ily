@@ -8,4 +8,3 @@ TromFourMvtThree = \relative c
   f a f bf2. bf4 bf bf af2. r4 r2
   r2 r4 f4 a f bf2 ef, r r4 ef f2 f bf,1.
 }
-

@@ -10,4 +10,4 @@ la4 re'4 %{dod'4 dod'4%} do'4 do'4 |
 re'2 re'4 mib'8 re'8 |
 do'4 sol4 re'4 re'4 |
 mib'4 re'4 re'4. do'8 |
-si2 
+si2

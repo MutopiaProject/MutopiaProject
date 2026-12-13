@@ -29,9 +29,9 @@ gis, ~ |
 %25
 gis,2 cis ~ |
 cis fis ~ |
- fis s4 gis cis |
- b,2 fis ~ |
+fis s4 gis cis |
+b,2 fis ~ |
 fis b, ~ |
 %30
- b, s4 cis fis |
- dis2 e |
+b, s4 cis fis |
+dis2 e |

@@ -2,7 +2,7 @@
   ***********************************************************************
   *                                                                     *
   * Generation of Cover Page to be inserted at the top of the           *
-  * Conductor's edition                                                 * 
+  * Conductor's edition                                                 *
   *                                                                     *
   * Construction de la couverture à insérer en en-tête du fichier de    *
   * partition directrice - modifier les proportion si modification de   *
@@ -64,7 +64,7 @@ CoverA = \markup {
   \override #'(line-width . 145)
   \column {
     \fontsize #3 \bold \override #'(box-padding . 0.0)  \override #'(thickness . 4.0)
-%   \box
+    %   \box
     \column {
       \fill-line { \lower #16 \coverComposer }
       \fill-line { \lower #8 \coverDates }
@@ -86,30 +86,3 @@ CoverA = \markup {
 
 %%% Table of Contents Text Layout
 %%  all variables in this section are defined above (this file) except where noted
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

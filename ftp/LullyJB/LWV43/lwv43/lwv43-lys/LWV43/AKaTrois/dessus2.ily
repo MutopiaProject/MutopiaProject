@@ -74,4 +74,4 @@ do''4. do''8 sib'4. la'8 sol'4. do''8 |
 la'2 la''2. la''4 |
 sol''2 sol''4 la''4 fa''2 ~|
 fa''4 mi''4 mi''2. r8 re''8 |
-re''1. 
+re''1.

@@ -3,11 +3,12 @@
 \include "notes.ly"
 
 \score {
-	\keepWithTag #'OboeThreePart \music
-	\layout {}
-	\midi {\context {
-			\Score 
-			tempoWholesPerMinute = #(ly:make-moment 60 4)
-		}
-	}
+  \keepWithTag #'OboeThreePart \music
+  \layout {}
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 60 4)
+    }
+  }
 }

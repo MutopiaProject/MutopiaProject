@@ -14,7 +14,7 @@ IIMandI =  \relative c'' {
   cis a cis e cis e | cis a cis e cis e |
   %17 page 8
   d a d f d f | d a d f d f | e a, e' g a, g' | e a, e' g a, g' |
-  f a g f e d | e g f e d cis | d d, e f e d | cis g'' a bes a g | 
+  f a g f e d | e g f e d cis | d d, e f e d | cis g'' a bes a g |
   %25
   f, f' g a g f | e, e' f g f e | f, a' g f e d | d, g' f e d cis |
   d, d' c! bes a g | f a g f e d | d g f e d cis | d4 r8 a''4 d,8 |
@@ -26,4 +26,3 @@ IIMandI =  \relative c'' {
   %42
   d4. bes!8 bes bes | a a a cis, d e | d4. r4 r8_\fermata \bar "|."
 }
-

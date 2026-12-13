@@ -46,4 +46,3 @@ koppFiftySix = \relative c'
   c4 r \times 2/3 {c,,8 e g c e g} |
   c4 r r2 | \bar "|."
 }
-

@@ -14,9 +14,9 @@
   date = "1828"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
- footer = "Mutopia-2014/03/18-1944"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/03/18-1944"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \paper {
@@ -121,18 +121,24 @@ lowerVoice = \relative c, {
   \voiceTwo
   \set fingeringOrientations = #'(left)
   \partial 4. {s4.}
-  << { <f-0>2. | }
-     \new Voice="middleVoice"
-     { \voiceThree\stemDown
-       \set fingeringOrientations = #'(left)
-       s4. <bes'-2>8 bes bes |
-     } >>
-  << { f,2. | }
-     \new Voice="middleVoice"
-     { \voiceThree\stemDown
-       \set fingeringOrientations = #'(left)
-       s4. a'4 <c-3>8 |
-     } >>
+  <<
+    { <f-0>2. | }
+    \new Voice="middleVoice"
+    {
+      \voiceThree\stemDown
+      \set fingeringOrientations = #'(left)
+      s4. <bes'-2>8 bes bes |
+    }
+  >>
+  <<
+    { f,2. | }
+    \new Voice="middleVoice"
+    {
+      \voiceThree\stemDown
+      \set fingeringOrientations = #'(left)
+      s4. a'4 <c-3>8 |
+    }
+  >>
   <c,-1>4 r8 <c-3>8 r4 |
   <c-3>8 c' c r4 r8 |
 
@@ -161,20 +167,23 @@ lowerVoice = \relative c, {
   f,4. <bes-2>4  s8 |
   c4 r8 r4 s8 |
 
-  << { <f' a, f,>4 r8 a,8 f' f |
-       <g-3 bes,-2>4 r8 a,8 f' f |
-       <g bes,>4 r8 <f-1> <e-1>
-       \set fingeringOrientations = #'(down) <ees-3> |
-       \set fingeringOrientations = #'(left)
-       <d bes-3>4 <bes-4 bes,>8 <a-2 c,-3>4 <bes bes,>8 |
-     }
-     \new Voice="middleVoice"
-     {
-       \voiceThree s4. a4. |
-       s4. a4. |
-       s4. <a>4. |
-       s4. f'8 <c-1>8 r |
-     } >>
+  <<
+    {
+      <f' a, f,>4 r8 a,8 f' f |
+      <g-3 bes,-2>4 r8 a,8 f' f |
+      <g bes,>4 r8 <f-1> <e-1>
+      \set fingeringOrientations = #'(down) <ees-3> |
+      \set fingeringOrientations = #'(left)
+      <d bes-3>4 <bes-4 bes,>8 <a-2 c,-3>4 <bes bes,>8 |
+    }
+    \new Voice="middleVoice"
+    {
+      \voiceThree s4. a4. |
+      s4. a4. |
+      s4. <a>4. |
+      s4. f'8 <c-1>8 r |
+    }
+  >>
   f,,4 s4*2
 }
 

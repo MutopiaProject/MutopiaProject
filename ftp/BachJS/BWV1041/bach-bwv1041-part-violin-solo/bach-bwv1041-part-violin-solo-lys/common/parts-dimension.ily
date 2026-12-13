@@ -21,5 +21,5 @@
 % Dimension of scores
 
 \layout {
-	#(layout-set-staff-size 18)
+  #(layout-set-staff-size 18)
 }

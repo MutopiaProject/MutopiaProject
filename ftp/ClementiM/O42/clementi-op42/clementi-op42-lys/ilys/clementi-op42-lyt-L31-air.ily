@@ -8,7 +8,7 @@
     \new Staff = "upper" \LessonXXXIUpper
     \new Staff = "lower" \LessonXXXILower
   >>
-  \layout{ 
+  \layout{
     system-count = #3
   }
 }

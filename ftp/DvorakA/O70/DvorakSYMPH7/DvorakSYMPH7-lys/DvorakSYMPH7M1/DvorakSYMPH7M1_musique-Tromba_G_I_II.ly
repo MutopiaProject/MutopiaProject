@@ -61,9 +61,11 @@ SgMaTrombaI = \relative c''{
   r4 r8 r4 \partcombineApart g16 g
   c2. ~
   c4. ~ c8 [
-  \footnote \markup {"(3)"} #'(0 . -3.4) \markup {\italic
-    "3 - Rest according to N. Simrock 1885 and our reference O. Šourek"}
-    \tweak #'staff-position #0 r16 g-. g8-.]
+  \footnote \markup {"(3)"} #'(0 . -3.4) \markup {
+    \italic
+    "3 - Rest according to N. Simrock 1885 and our reference O. Šourek"
+  }
+  \tweak #'staff-position #0 r16 g-. g8-.]
   g4.-^ ~ g8 [r16 g-. g8-.]
   g4.-^ ~ g8 \partcombineAutomatic r r
   ees'2.-^ \fz
@@ -413,7 +415,7 @@ SgMaTrombaII = \relative c' {
   g4.-^ ~ g8 [r16 g g8]
   g4.-^ \aII ~ g8 [r16 g g8]
   aes2.-^ \ff ~
-  aes 
+  aes
   aes8 r r r4 r8
   \repeat unfold 11 R1 * 6/8
 
@@ -504,4 +506,3 @@ voiceSgMaTrombaIAII = \new Voice {
   \clef treble
   \partcombine \SgMaTrombaI \SgMaTrombaII
 }
-

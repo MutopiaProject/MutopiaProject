@@ -1,19 +1,19 @@
 \header {
-	title = "Marion"
-	composer = "Arthur Henry Messiter (1834-1916), 1883"
-	mutopiatitle = "Marion (hymntune)"
-	mutopiacomposer = "MessiterAH"
-	mutopiainstrument = "Voice (SATB)"
-	license = "CC0-1.0"
-	date = "1883"
-	maintainer = "Steve Dunlop"
-	maintainerWeb = "http://www.nerstrand.net"
-	maintainerEmail = "music@nerstrand.net"
-	style = "Hymn"
-	source = "www.cyberhymnal.org"
-	lastupdated = "2008-01-12"
- footer = "Mutopia-2008/01/13-1258"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Marion"
+  composer = "Arthur Henry Messiter (1834-1916), 1883"
+  mutopiatitle = "Marion (hymntune)"
+  mutopiacomposer = "MessiterAH"
+  mutopiainstrument = "Voice (SATB)"
+  license = "CC0-1.0"
+  date = "1883"
+  maintainer = "Steve Dunlop"
+  maintainerWeb = "http://www.nerstrand.net"
+  maintainerEmail = "music@nerstrand.net"
+  style = "Hymn"
+  source = "www.cyberhymnal.org"
+  lastupdated = "2008-01-12"
+  footer = "Mutopia-2008/01/13-1258"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 \version "2.10.10"
 % #(set-default-paper-size "letter")
@@ -24,43 +24,46 @@ Tenor = { \transpose g f { \key g \major b4 a d'8 c' b4 fis g2. a4 g b8 a g4 a a
 Bass = { \transpose g f { \key g \major g4 fis d e d g2. fis4 e g8 fis e4 e d2. g4 c c e e fis b, e d c b, a, b,8 c d2. r4 r d8 e fis2 r4 e8 fis g4 f e d8 c d4 d g,2. s4  \bar "|." } }
 
 
-  \score {
-    \context GrandStaff <<
-      \context Staff = upper <<
-        \set Staff.printPartCombineTexts = ##f
-        \partcombine
-        {   #(set-accidental-style 'modern-cautionary) \Soprano }
-        { \Alto}
-      >>  
-      \context Staff = lower <<
-        \set Staff.printPartCombineTexts = ##f
-        \clef bass
-        \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
-        { \Bass }
-      >>  
+\score {
+  \context GrandStaff <<
+    \context Staff = upper <<
+      \set Staff.printPartCombineTexts = ##f
+      \partcombine
+      {   #(set-accidental-style 'modern-cautionary) \Soprano }
+      { \Alto}
     >>
-\midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 115 4 ) } }
-\layout {
-  between-system-space = 1\mm
-  \context {
-    \Score
-    % defaults
-    % (shortest-duration-space . 2.0)
-    % (spacing-increment . 1.2)
-    % (base-shortest-duration . ,(ly:make-moment 1 8))
-    % tighter spacing
-    \override SpacingSpanner #'shortest-duration-space = #2.8
-    \override SpacingSpanner #'spacing-increment = #0.6
-    \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
-    \remove "Bar_number_engraver"
-  }
-  \context { \Staff 
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-  }
+    \context Staff = lower <<
+      \set Staff.printPartCombineTexts = ##f
+      \clef bass
+      \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
+      { \Bass }
+    >>
+  >>
+  \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 115 4 ) } }
+  \layout {
+    between-system-space = 1\mm
+    \context {
+      \Score
+      % defaults
+      % (shortest-duration-space . 2.0)
+      % (spacing-increment . 1.2)
+      % (base-shortest-duration . ,(ly:make-moment 1 8))
+      % tighter spacing
+      \override SpacingSpanner #'shortest-duration-space = #2.8
+      \override SpacingSpanner #'spacing-increment = #0.6
+      \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
+      \remove "Bar_number_engraver"
+    }
+    \context {
+      \Staff
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+    }
   }
 }
-\paper {  first-page-number = 2
-  print-first-page-number = ##t }
+\paper {
+  first-page-number = 2
+  print-first-page-number = ##t
+}
 % -- ABC Source file follows --
 %X:1
 %T:Marion
@@ -79,7 +82,7 @@ Bass = { \transpose g f { \key g \major g4 fis d e d g2. fis4 e g8 fis e4 e d2. 
 %V:2
 %D4D4F4G4D4D12^D4E4E2F2G4G4F11=F4E4E4E4E4E4^D4E4E4E4E4E4=D4D11D4D11D4D11=G4G4G4G4^F4G12
 %V:3
-%B,4A,4D2C2B,4F,4G,12A,4G,4B,2A,2G,4A,4A,11B,4C4B,2A,2A,4^G,4A,4B,2A,2^G,4^G,4A,4=G,4G,2F,2G,4F,11z4z4F,2G,2A,7z4G,2A,2B,4B,4C4D2E2D4C4 [G,12B,12] 
+%B,4A,4D2C2B,4F,4G,12A,4G,4B,2A,2G,4A,4A,11B,4C4B,2A,2A,4^G,4A,4B,2A,2^G,4^G,4A,4=G,4G,2F,2G,4F,11z4z4F,2G,2A,7z4G,2A,2B,4B,4C4D2E2D4C4 [G,12B,12]
 %V:4
 %G,4F,4D,4E,4D,4G,12F,4E,4G,2F,2E,4E,4D,11G,4C,4C,4E,4E,4F,4B,,4E,4D,4C,4B,,4A,,4B,,2C,2D,11z4z4D,2E,2F,7z4E,2F,2G,4=F,4E,4D,2C,2D,4D,4G,,12
 %G,4F,4D,4E,4D,4G,12F,4E,4G,2F,2E,4E,4D,11G,4C,4C,4E,4E,4F,4B,,4E,4D,4C,4B,,4A,,4B,,2C,2D,11z4z4D,2E,2F,7z4E,2F,2G,4=F,4E,4D,2C,2D,4D,4G,,12

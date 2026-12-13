@@ -1,45 +1,47 @@
 % Entered on Nov 6, 2007
 \version "2.11.34"
-%#(set-global-staff-size 17) 
+%#(set-global-staff-size 17)
 
 \paper {
-%	#(set-paper-size "a4")
-%	#(set-paper-size "letter")
-	left-margin = 0.75 \in
-	line-width = 7.0 \in
-	between-system-padding = #2.0
-	between-system-space = #2.0
-	ragged-last-bottom = ##t 
-	ragged-bottom = ##f
+  %	#(set-paper-size "a4")
+  %	#(set-paper-size "letter")
+  left-margin = 0.75 \in
+  line-width = 7.0 \in
+  between-system-padding = #2.0
+  between-system-space = #2.0
+  ragged-last-bottom = ##t
+  ragged-bottom = ##f
 }
 
 \header {
-	title = "Nº. 17. Polish Hymn."
-	subtitle = ""
-	subsubtitle = "60 National Airs of Different Nations"
-	composer = \markup{\column \right-align 
-	{\line {Felix Horetzky} 1796-1870}}
-	meter = ""
-% MUTOPIA
- mutopiatitle = "Nº. 17. Polish Hymn."
- mutopiacomposer = "HoretzkyF"
- mutopiapoet = ""
- mutopiaopus = ""
- mutopiainstrument = "Classical Guitar"
- date = "unk"
- source = "Boije collection #268"
- style = "Classical"
- license = "CC0-1.0"
- maintainer = "Stan Sanderson"
- moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
- footer = "Mutopia-2007/11/10-1107"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Nº. 17. Polish Hymn."
+  subtitle = ""
+  subsubtitle = "60 National Airs of Different Nations"
+  composer = \markup{
+    \column \right-align
+    {\line {Felix Horetzky} 1796-1870}
+  }
+  meter = ""
+  % MUTOPIA
+  mutopiatitle = "Nº. 17. Polish Hymn."
+  mutopiacomposer = "HoretzkyF"
+  mutopiapoet = ""
+  mutopiaopus = ""
+  mutopiainstrument = "Classical Guitar"
+  date = "unk"
+  source = "Boije collection #268"
+  style = "Classical"
+  license = "CC0-1.0"
+  maintainer = "Stan Sanderson"
+  moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
+  footer = "Mutopia-2007/11/10-1107"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%
 %% Source & comments
-%%	
+%%
 %%  	Felix Horetzky was born in Horyszów Ruski, Poland, January 1, 1796.
 %%	Little is known about he came to the guitar. He traveled to Vienna
 %%	to study under master guitarrist, Mauro Giuliani. He traveled
@@ -49,7 +51,7 @@
 %%
 %%	This piece is from #268, "60 National Airs of Different Nations",
 %%	in the Boije collection and is in the public domain.
-%%	
+%%
 %%	<http://www.muslib.se/ebibliotek/boije/>
 %%	Publisher: Chappell (London), no date given.
 %%
@@ -72,15 +74,19 @@ espr = \markup{\smaller\italic"espres:"}
 rit = \markup{\smaller\italic"ritart:"}
 atem = \markup{\smaller\italic"a tempo:"}
 smz = \markup{\smaller\italic"smorz:"} % smorzando
-showTup = { \override TupletNumber #'transparent = ##f
-		\override TupletBracket #'transparent = ##f }
-hideTup = { \override TupletNumber #'transparent = ##t
-		\override TupletBracket #'transparent = ##t }
+showTup = {
+  \override TupletNumber #'transparent = ##f
+  \override TupletBracket #'transparent = ##f
+}
+hideTup = {
+  \override TupletNumber #'transparent = ##t
+  \override TupletBracket #'transparent = ##t
+}
 seg = \markup {\smaller \smaller \musicglyph #"scripts.segno"}
 cod = \markup {\smaller \vcenter "to" \hspace #0.7 \smaller \vcenter \musicglyph #"scripts.coda"}
 toseg = \markup { \bold \vcenter "to" \hspace #0.7 \vcenter \smaller \musicglyph #"scripts.segno" }
-fin = \markup {\smaller \smaller \bold \italic "Fine."}		
-I = \once \override NoteColumn #'ignore-collision = ##t	
+fin = \markup {\smaller \smaller \bold \italic "Fine."}
+I = \once \override NoteColumn #'ignore-collision = ##t
 
 %% End shortcuts
 
@@ -96,78 +102,84 @@ I = \once \override NoteColumn #'ignore-collision = ##t
 %%%%%%%%%%
 
 upper = \relative c''{
-	\set Staff.instrumentName=\markup{ \center-align 
-	{\smaller\bold "Nº. 17  " \smaller\smaller\italic "ANDANTE " 
-	\tiny\smaller\italic "RELIGIOSO. "}}
-	\repeat volta 2 {
-		\partial 4*1 <g f>8 <g f> |
-		c4 c b8 c |
-		d4 d <e c>8 <f b,> |
-		<g c, g>4 <f d a> <e c>8 <d b> |
-		c2
-	}
-	e8. d16 |
-	c8 b a4 d8. c16 |
-	b8 a g4 e'8 d |
-	c4 <c a> f8. e16 |
-	d4 <d b> <e c>8 <f! b,> |
-	<g bf,>4 f <e c>8 <d b> |
-	c2
+  \set Staff.instrumentName=\markup{
+    \center-align
+    {
+      \smaller\bold "Nº. 17  " \smaller\smaller\italic "ANDANTE "
+      \tiny\smaller\italic "RELIGIOSO. "
+    }
+  }
+  \repeat volta 2 {
+    \partial 4*1 <g f>8 <g f> |
+    c4 c b8 c |
+    d4 d <e c>8 <f b,> |
+    <g c, g>4 <f d a> <e c>8 <d b> |
+    c2
+  }
+  e8. d16 |
+  c8 b a4 d8. c16 |
+  b8 a g4 e'8 d |
+  c4 <c a> f8. e16 |
+  d4 <d b> <e c>8 <f! b,> |
+  <g bf,>4 f <e c>8 <d b> |
+  c2
 }
 
-lower = \relative c' { 
-	\override Staff.NoteCollision 
-	#'merge-differently-headed = ##t
-	\repeat volta 2 {
-		\partial 4*1 b8 g |
-		<e' c>4 <e c> <f d>8 <g e> |
-		b,4 g <g' c,>8 <g d>16 g, |
-		e4 f <g' g,>8 <f g,> |
-		<e c>2
-	}
-	<gs e>4_\dol |
-	<a a,>8 <gs e> f4_> <fs d> |
-	<g! g,!>8 d e4_> <e c>8 <f d> |
-	<g e>4 e <a d,>8. <a e>16 |
-	<a f>8 fs g4 c,8 d |
-	e c <a' f> d, g <f g,> |
-	<e c>2 
+lower = \relative c' {
+  \override Staff.NoteCollision
+  #'merge-differently-headed = ##t
+  \repeat volta 2 {
+    \partial 4*1 b8 g |
+    <e' c>4 <e c> <f d>8 <g e> |
+    b,4 g <g' c,>8 <g d>16 g, |
+    e4 f <g' g,>8 <f g,> |
+    <e c>2
+  }
+  <gs e>4_\dol |
+  <a a,>8 <gs e> f4_> <fs d> |
+  <g! g,!>8 d e4_> <e c>8 <f d> |
+  <g e>4 e <a d,>8. <a e>16 |
+  <a f>8 fs g4 c,8 d |
+  e c <a' f> d, g <f g,> |
+  <e c>2
 }
 
 staffClassicalGuitar = \new Staff  {
-		\time 3/4
-		\key c \major
-		\set Staff.connectArpeggios = ##t
-		\set Staff.midiInstrument="acoustic guitar (nylon)"
-		<<
-			\new Voice = A { \voiceOne  \upper }			
-			\new Voice = C { \voiceFour  \lower }
-		>>
-		\bar "||"   %%  "|."
+  \time 3/4
+  \key c \major
+  \set Staff.connectArpeggios = ##t
+  \set Staff.midiInstrument="acoustic guitar (nylon)"
+  <<
+    \new Voice = A { \voiceOne  \upper }
+    \new Voice = C { \voiceFour  \lower }
+  >>
+  \bar "||"   %%  "|."
 }
 
-\score { 
-		<<
-			\staffClassicalGuitar
-		>>
-		}
-		
-\layout  {\context {
-   \Staff
-   \consists Span_arpeggio_engraver
- } }
+\score {
+  <<
+    \staffClassicalGuitar
+  >>
+}
+
+\layout  {
+  \context {
+    \Staff
+    \consists Span_arpeggio_engraver
+  }
+}
 
 \score {
-%%	\unfoldRepeats
-	\staffClassicalGuitar
-	\midi {
-		\context {
-			\Score
-			tempoWholesPerMinute = #(ly:make-moment 72 4)
-		}
-		\context {
-			\Voice
-			\remove "Dynamic_performer"
-	    }
+  %%	\unfoldRepeats
+  \staffClassicalGuitar
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 72 4)
     }
+    \context {
+      \Voice
+      \remove "Dynamic_performer"
+    }
+  }
 }

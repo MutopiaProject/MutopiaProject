@@ -5,7 +5,7 @@
       \instrStaff \markup "Traversa." <<
         \keepWithTag #'up \global
         \clef treble
-        \includeNotes #"traversa" 
+        \includeNotes #"traversa"
       >>
       \new InnerStaffGroup <<
         \instrStaff \markup "Violino I.II." <<
@@ -17,13 +17,13 @@
         \instrStaff \markup "Viola." <<
           \keepWithTag #'() \global
           \clef alto
-          \includeNotes #"viola" 
+          \includeNotes #"viola"
         >>
       >>
       \lyricStaff \markup "Cornelia." <<
         \keepWithTag #'() \global
-        \cornelia \includeNotes #"cornelia" 
-      >>  \includeLyrics #"cornelia-lyrics" 
+        \cornelia \includeNotes #"cornelia"
+      >>  \includeLyrics #"cornelia-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \scoreInit

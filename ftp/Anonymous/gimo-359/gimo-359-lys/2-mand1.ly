@@ -5,7 +5,7 @@ IIMandI =  \relative c''' {
   \key c\major
   \time 4/4
 
-  %1 page 7  
+  %1 page 7
   g4 f16 e d c a'8 g r16 g e c | d8 e16 f g,8 f' f e r16 g e c |
   d8 e16 f g,8 f' \times 2/3 {e16 d c} c8 r4 |
   e16 c g'8 r e d16 b g'8 r d | c16 a a'8 r c, b16 g c a d4 ~ |

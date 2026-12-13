@@ -216,7 +216,7 @@ violaMvtI = \relative c'
   ees4 r r8 ees ees ees |
   \repeat unfold 8 ees16 \repeat tremolo 8 bes |
   \repeat tremolo 4 f\< \repeat tremolo 4 aes
-    \repeat tremolo 4 d \repeat tremolo 4 f |
+  \repeat tremolo 4 d \repeat tremolo 4 f |
   ees2\f r8 ees f g |
   aes4 bes c a |
   bes2 r8 ees, f g |
@@ -249,4 +249,3 @@ violaMvtI = \relative c'
   ees,4 ees' bes g |
   ees2 r |
 }
-

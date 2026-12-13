@@ -1,6 +1,6 @@
 \score {
   \new Staff \withLyrics <<
-    \global \clef "vbasse" \includeNotes "mars" 
+    \global \clef "vbasse" \includeNotes "mars"
   >> \includeLyrics "paroles"
   \layout { }
 }

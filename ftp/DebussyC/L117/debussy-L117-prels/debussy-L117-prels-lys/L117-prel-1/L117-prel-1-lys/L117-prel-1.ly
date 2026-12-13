@@ -14,7 +14,7 @@
 %--------Music
 \include "debussy-L117-prel-1-mus.ily"
 
-%--------Typeset music 
+%--------Typeset music
 \include "debussy-L117-prel-1-lyt.ily"
 
 %--------Generate Midi

@@ -18,8 +18,10 @@ fa''4. fa''8 fa''4. mi''8 |
 re''2. re''4 |
 dod''2. dod''4 |
 re'' mi'' mi''4. re''8 |
-<< { re''2 r }
-   { s4 s2.^\markup \column { \smallCaps "Chœur de prétresses" "et des peuples qui prient Isis" } } >> |
+<<
+  { re''2 r }
+  { s4 s2.^\markup \column { \smallCaps "Chœur de prétresses" "et des peuples qui prient Isis" } }
+>> |
 \noBreak
 \clef "vdessus" r4  re'' re'' do'' |
 sib' sib' sib' sib' |
@@ -94,4 +96,4 @@ fa'' fa'' fa'' mi'' |
 re''2. re''4 |
 dod''2. dod''4 |
 re'' mi'' mi''4. re''8 |
-re''2 
+re''2

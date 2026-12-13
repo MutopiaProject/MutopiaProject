@@ -98,18 +98,22 @@
   sol4
 }
 \voixHauteContre {
-  << { \voiceOne r8 re'8^\markup \smallCaps "Le Chevalier, Ubalde" re'8 mi'8 |
-       fa'4 r8 fa'8 re'8 re'8 mib'8 mib'8 |
-       do'4 r8 fa'8 re'8 re'8 mib'8 fa'8 |
-       sol'8 sol'8 do'8. do'16 do'8 fa'8 |
-       re'4 re'4 }
-     \new Voice \with { autoBeaming = ##f } {
-       \voiceTwo r8 sol8 sib8 sol8 |
-       re'4 r8 re'8 si8 sol8 do'8 do8 |
-       fa4 r8 fa8 sib8 lab8 sol8 fa8 |
-       mib8 mib8 fa8. fa16 fa8 fa8 |
-       sib,4 sib,4 }
-   >>
+  <<
+    {
+      \voiceOne r8 re'8^\markup \smallCaps "Le Chevalier, Ubalde" re'8 mi'8 |
+      fa'4 r8 fa'8 re'8 re'8 mib'8 mib'8 |
+      do'4 r8 fa'8 re'8 re'8 mib'8 fa'8 |
+      sol'8 sol'8 do'8. do'16 do'8 fa'8 |
+      re'4 re'4
+    }
+    \new Voice \with { autoBeaming = ##f } {
+      \voiceTwo r8 sol8 sib8 sol8 |
+      re'4 r8 re'8 si8 sol8 do'8 do8 |
+      fa4 r8 fa8 sib8 lab8 sol8 fa8 |
+      mib8 mib8 fa8. fa16 fa8 fa8 |
+      sib,4 sib,4
+    }
+  >>
 }
 \voixHauteContre {
   \oneVoice fa'4^\markup \smallCaps Renaud r8 re'8 |
@@ -119,16 +123,20 @@
   re'4 re'8
 }
 \voixHauteContre {
-  << { \voiceOne la8^\markup \smallCaps "Le Chevalier, Ubalde" sib8 do'8 re'8 sol'8 |
-       mi'8 mi'8 mi'8. sol'16 do'8 fa'8 |
-       re'4 re'8 sol'8 mi'4 fad'8 sol'8 |
-       fad'2 fad'4 r4 | }
-     \new Voice \with { autoBeaming = ##f } {
-       \voiceTwo re8 sol8 la8 sib8 sol8 |
-       do'8 do'8 do'8. sib16 la8 fa8 |
-       sib4 sib8 sol8 la4 la8 la,8 |
-       re2 re4 r4 | }
-   >>
+  <<
+    {
+      \voiceOne la8^\markup \smallCaps "Le Chevalier, Ubalde" sib8 do'8 re'8 sol'8 |
+      mi'8 mi'8 mi'8. sol'16 do'8 fa'8 |
+      re'4 re'8 sol'8 mi'4 fad'8 sol'8 |
+      fad'2 fad'4 r4 |
+    }
+    \new Voice \with { autoBeaming = ##f } {
+      \voiceTwo re8 sol8 la8 sib8 sol8 |
+      do'8 do'8 do'8. sib16 la8 fa8 |
+      sib4 sib8 sol8 la4 la8 la,8 |
+      re2 re4 r4 |
+    }
+  >>
 }
 \voixHauteContre {
   \oneVoice re'8^\markup \smallCaps Renaud re'16 re'16 sol'8 re'8 mib'8 mib'8 r8 do'8 |

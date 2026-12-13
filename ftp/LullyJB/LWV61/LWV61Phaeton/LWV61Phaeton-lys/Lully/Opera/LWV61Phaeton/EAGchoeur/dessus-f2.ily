@@ -4,4 +4,4 @@ do'' sib' do'' re'' mib''4 |
 re'' re''4. mi''8 |
 fad'' mi'' fad'' sol'' la'' fad'' |
 sol''4 fad''4. sol''8 |
-sol''4. 
+sol''4.

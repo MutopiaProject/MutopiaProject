@@ -37,7 +37,7 @@ violaThirdMov =  \relative g' {
     | r4 r bes-.
     | a8( bes) a( bes) c( a)
     | bes4-. d-.\mf d'-.
-    | c2(-> bes4) 
+    | c2(-> bes4)
     | a2(-> g4)
     | f2.-> ~
     | f4 es-. c-.

@@ -30,31 +30,31 @@ contrabassoStaff = \include "parts/staff.ily"
 sarastroStaff = \include "parts/staff.ily"
 
 windGroup =  \new StaffGroup = "wind_group" <<
-	\flautiStaff
-	\fagottiStaff
-	\corniStaff
+  \flautiStaff
+  \fagottiStaff
+  \corniStaff
 >>
 
 violinGroup = \new GrandStaff = "violin_group" <<
-	\violinoIStaff
-	\violinoIIStaff
+  \violinoIStaff
+  \violinoIIStaff
 >>
 
 stringGroup = \new StaffGroup = "string_group" <<
-	\violinGroup
-	\viola
-	\violoncelloStaff
-	\contrabassoStaff
+  \violinGroup
+  \viola
+  \violoncelloStaff
+  \contrabassoStaff
 >>
 
 incmidi = "parts/midi.ily"
 
 \score {
-<<
-  	\windGroup
-	\stringGroup
-	\sarastroStaff
->>
-	\layout {}
-	\include \incmidi
+  <<
+    \windGroup
+    \stringGroup
+    \sarastroStaff
+  >>
+  \layout {}
+  \include \incmidi
 }

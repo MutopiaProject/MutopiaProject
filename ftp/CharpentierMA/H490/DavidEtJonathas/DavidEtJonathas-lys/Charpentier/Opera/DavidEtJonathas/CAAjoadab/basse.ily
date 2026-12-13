@@ -28,4 +28,4 @@ re4 re mi fad fad re |
 sol mi re do re re, |
 sol, sol fad mi re do |
 si, do re mi do re |
-\custosNote sol, 
+\custosNote sol,

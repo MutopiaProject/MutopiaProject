@@ -17,4 +17,4 @@ si''4 ~ si''16 si''16 sol''16 si''16 mi''4. do'''16 do'''16 |
 do'''2. ~ do'''16 fad''16 fad''16 la''16 |
 red''4 si'4 sol''2 ~|
 sol''4 ~ sol''8. fad''16 fad''4. mi''8 |
-mi''4 
+mi''4

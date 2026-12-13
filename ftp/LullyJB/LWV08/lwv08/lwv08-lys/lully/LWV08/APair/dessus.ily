@@ -26,4 +26,3 @@ sol''4 sol'8 sol'8 sib'4 do''8 (-\prall sib'16 do''16 )|
 re''4. la'8 la'4. -\prall sol'8 |
 sol'4 |
 sol'1 |
-

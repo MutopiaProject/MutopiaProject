@@ -22,4 +22,4 @@ re''8 re''16 do''16 sib'8 sib'8 do''4 do''8 do''8 |
 sib'8 sib'8 sib'8 do''8 do''4 do''8 do''8 |
 fa'4 sib'8 sib'8 sib'16 lab'16 sol'16 fa'16 mib'8 mib'8 |
 fa'8 do'8 do'8 do'8 re'8 fa'8 fa'8. fa'16 |
-re'2 
+re'2

@@ -242,7 +242,7 @@ SgMbClarinettoII = \relative c' {
   a4-> bes8. ( c32 d ) g,4-> aes->
   \override DynamicLineSpanner #'staff-padding = #2
   \polyNeutral {\dynamicSpannerOff s4 s8 \rightDynamic s -\tweak #'minimum-length #6 \dim s8 s8 \> s4 \!}
-    {ees d ees ees}
+  {ees d ees ees}
   ees4 \p ees \> ( f4. ees8 \! )
 
   \mark \default    % Mark C - mesure 44
@@ -293,14 +293,16 @@ SgMbClarinettoII = \relative c' {
   f,16-> \ff f-> f8-> c' [fis,] g16 g g8 d' [gis,]
   a!16-> a-> a8-> e' [ais,] fis!2 \ff
   \override DynamicLineSpanner #'staff-padding = #4
-  <<{g4-> \fz b-> \fz c,-> \fz gis'-> \fz}
+  <<
+    {g4-> \fz b-> \fz c,-> \fz gis'-> \fz}
     {
       \once \override MultiMeasureRest #'stencil = ##f
       \once \override MultiMeasureRest #'minimum-length = #15
       \oneMMRNumberOff
       R1
       \oneMMRNumberOn
-    }>>
+    }
+  >>
   a,4-> \fz ees'-> \fz a8 r r4
   \dynamicLineSpannerStandard
   a,16-^ \ff a-^ r8 r4 ees'16-^ ees-^ r8 r4

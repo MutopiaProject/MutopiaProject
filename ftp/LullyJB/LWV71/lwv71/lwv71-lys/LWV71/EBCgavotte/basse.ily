@@ -10,4 +10,4 @@ do4 fa4 do'4 do'8 si8 |
 la4 la8 sol8 fa8 mi8 re8 do8 |
 sol,4 sol8 fa8 mi8 re8 do8 si,8 |
 la,4 fa8 mi8 re8 do8 si,8 do8 |
-sol,4 do4 
+sol,4 do4

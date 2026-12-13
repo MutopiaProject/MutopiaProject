@@ -228,7 +228,7 @@ bassoonTwoMvtIV = \relative c
   r4 bes~\sf |
   bes d~\sf |
   d4.\fermata
-  
+
   %poco andante
   r8 |
   ees,4(\p g8.. bes32) |
@@ -260,10 +260,10 @@ bassoonTwoMvtIV = \relative c
   bes16( aes) f8-. aes16( g) ees8-. |
   g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. a-.} \times 2/3 {bes-. bes-. c-.}
-    \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
+  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
   aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. c-.} \times 2/3 {d-. d-. ees-.}
-    \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -336,4 +336,3 @@ bassoonTwoMvtIV = \relative c
   ees8 r r4 |
   ees4 r\fermata |
 }
-

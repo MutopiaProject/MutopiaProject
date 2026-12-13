@@ -26,28 +26,3 @@ thisTempo = \thisTempoMovIII
 thisTocLabel = \label \thisLabelMovIII
 \include "../03_allegretto/music.ily"
 \bookpart { \include "../common/conductor-staff.ily" }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

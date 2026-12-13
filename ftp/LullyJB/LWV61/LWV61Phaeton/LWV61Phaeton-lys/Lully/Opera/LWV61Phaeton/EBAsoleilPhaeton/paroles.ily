@@ -26,4 +26,3 @@ Pha -- é -- ton vous ê -- tes mon fils et vous ê -- tes di -- gne de l'ê -- 
 quel ga -- ge vou -- lez- vous du sang qui vous fit naî -- "tre ?"
 Quoi que vous puis -- siez de -- man -- der
 je pro -- mets de vous l'ac -- cor -- der.
-

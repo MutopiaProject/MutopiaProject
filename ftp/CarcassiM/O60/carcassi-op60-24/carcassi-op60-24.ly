@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2014/02/23-1934"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/23-1934"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global = {
@@ -27,7 +27,7 @@ global = {
 
 pf = #(make-dynamic-script "pf")
 gpos = #(define-music-function (parser location text) (string?)
-	 #{ \mark\markup{\teeny\italic #text } #})
+          #{ \mark\markup{\teeny\italic #text } #})
 
 \paper {
   % add space between composer/opus markup and first staff
@@ -117,10 +117,12 @@ upperVoice = \relative c'' {
     gis8 fis fis fis16[ \slashedGrace{<a-4>8} cis16 bis cis cis,16. dis32] |
   }
   \alternative {
-    { \set Timing.measureLength = #(ly:make-moment 4/8)
+    {
+      \set Timing.measureLength = #(ly:make-moment 4/8)
       fis8 e e e
     }
-    { \set Timing.measureLength = #(ly:make-moment 6/8)
+    {
+      \set Timing.measureLength = #(ly:make-moment 6/8)
       e16 e dis e fis e <d f b>16 b' ais b cis b |
     }
   }
@@ -184,7 +186,7 @@ lowerVoice = \relative c' {
 
   r8 <cis a,>8 q <dis a b,> r r |
   \set Timing.measureLength = #(ly:make-moment 4/8)
-  r8 <b gis e,> q q 
+  r8 <b gis e,> q q
   \set Timing.measureLength = #(ly:make-moment 6/8)
   <b gis e>8 r r e,,4. |
   <e'-3 cis'-1>8 r r e,4. |

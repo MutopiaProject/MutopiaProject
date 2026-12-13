@@ -2,17 +2,29 @@
   \new Staff <<
     \global
     {
-      << { r16 do'' do''16. do''32 fa''4 r16 do'' do''16. do''32 fa''4 } \\
-         { <lab' do'>4 r16 <lab' do'> <lab' do'>16. <lab' do'>32 <fa' do'>16 r r8 <do'' lab'> <do'' lab'>16. <do'' lab'>32 } >>|
-      << { sib'4 fa''4 ~ fa''16. fa''32 fa''16. fa''32 fa''16. fa''32 fa''16. sol''32 } \\
-         { fa'16 fa' fa'16. fa'32 r16 <lab' fa'> <lab' fa'>16. <lab' fa'>32
-           <lab' re''>8.. <lab' re''>32 <sol' re''>16. <sol' re''>32 <sol' re''>16. <sol' re''>32 } >> |
-      << { mi''16. do''32 do''16. re''32 mib''8.. fa''32 re''16. sib'32 sib'16. do''32 reb''8.. mib''32 } \\
-         { sol'4 r16 <do'' fa'> <do'' fa'>16. <do'' fa'>32 fa'4 r16 <sib' mib'> <sib' mib'>16. <sib' mib'>32 } >>|
-      << { do''16. do''32 do''16. do''32 lab''4 r16 sib' sib'16. sib'32 sol''4 } \\
-         { <mib' lab'>4 r16 <lab' mib''> <lab' mib''>16. <lab' mib''>32 <lab' fa'>4 r16 sol' sol'16. sol'32 } >>|
-      << { r16 lab' lab'16. lab'32 fa''4 ~ fa''16. do''32 sib'16. lab'32 sol'8. fa'16 } \\
-         { sol'4 r16 fa' fa'16. fa'32 fa'8 <fa' reb'>16. fa'32 fa'8 mi'16 fa' } >>|
+      <<
+        { r16 do'' do''16. do''32 fa''4 r16 do'' do''16. do''32 fa''4 } \\
+        { <lab' do'>4 r16 <lab' do'> <lab' do'>16. <lab' do'>32 <fa' do'>16 r r8 <do'' lab'> <do'' lab'>16. <do'' lab'>32 }
+      >>|
+      <<
+        { sib'4 fa''4 ~ fa''16. fa''32 fa''16. fa''32 fa''16. fa''32 fa''16. sol''32 } \\
+        {
+          fa'16 fa' fa'16. fa'32 r16 <lab' fa'> <lab' fa'>16. <lab' fa'>32
+          <lab' re''>8.. <lab' re''>32 <sol' re''>16. <sol' re''>32 <sol' re''>16. <sol' re''>32
+        }
+      >> |
+      <<
+        { mi''16. do''32 do''16. re''32 mib''8.. fa''32 re''16. sib'32 sib'16. do''32 reb''8.. mib''32 } \\
+        { sol'4 r16 <do'' fa'> <do'' fa'>16. <do'' fa'>32 fa'4 r16 <sib' mib'> <sib' mib'>16. <sib' mib'>32 }
+      >>|
+      <<
+        { do''16. do''32 do''16. do''32 lab''4 r16 sib' sib'16. sib'32 sol''4 } \\
+        { <mib' lab'>4 r16 <lab' mib''> <lab' mib''>16. <lab' mib''>32 <lab' fa'>4 r16 sol' sol'16. sol'32 }
+      >>|
+      <<
+        { r16 lab' lab'16. lab'32 fa''4 ~ fa''16. do''32 sib'16. lab'32 sol'8. fa'16 } \\
+        { sol'4 r16 fa' fa'16. fa'32 fa'8 <fa' reb'>16. fa'32 fa'8 mi'16 fa' }
+      >>|
       <fa' do''>16. <do'' fa'>32 <do'' fa'>16. <do'' fa'>32 <fa'' lab'>16. <fa' do'>32 <fa' do'>16. <fa' do'>32
       << { r16 sib' sib'16. sib'32 sol''4 } \\ { <sib' mi'>4 r16 <sib' mi'> <sib' mi'>16. <sib' mi'>32 } >> |
       << { lab'4 fa''8 fa''16. fa''32 } \\ { fa'16 fa' fa'16. fa'32 r16 <lab' mib'> <lab' mib'>16. <lab' mib'>32 } >>
@@ -21,16 +33,20 @@
       <sol' mib''>16. <sol' mib''>32 <sol' mib''>16. <sol' mib''>32 <sol' mib''>16. <sol' mib''>32 <do'' fa''>16. <do'' fa''>32
       << sol''4 \\ { <si' re''>16. <si' re''>32 <si' re''>16. <si' re''>32 } >>
       <si' re' sol'>16. <si' re' sol'>32 <si' re' sol'>16. <si' re' sol'>32 |
-      << { r16 sol'' sol''16. sol''32 do'''4 r16 sol'' sol''16. sol''32 do'''4 } \\
-         { <sol' mib'>4 r16 <mib' do'> <mib' do'>16. <mib' do'>32 <mib'' do''>4 r16 <sol' mib'> <sol' mib'>16. <sol' mib'>32 } >>|
+      <<
+        { r16 sol'' sol''16. sol''32 do'''4 r16 sol'' sol''16. sol''32 do'''4 } \\
+        { <sol' mib'>4 r16 <mib' do'> <mib' do'>16. <mib' do'>32 <mib'' do''>4 r16 <sol' mib'> <sol' mib'>16. <sol' mib'>32 }
+      >>|
       << <do'' mib'>4 \\ { r16 do' do'16. do'32 } >> do''16. <do'' mib'>32 <do'' mib'>16. <do'' mib'>32
       <do'' la' mib''>16. <do'' la' mib''>32 <do'' la' mib''>16. <do'' la' mib''>32
       <do'' la' mib''>16. <do'' la' mib''>32 <do'' la' mib''>16. <do'' la' mib''>32 |
       <do'' la' re''>16. <do'' la' re''>32 <do'' la' re''>16. <do'' la' re''>32
       <do'' la' re''>16. <do'' la' re''>32 <do'' la' re'>16. <do'' la' re'>32
       << { r16 re'' re''16. re''32 sol''4 } \\ { <si' sol'>4 r16 <re' si'> <re' si'>16. <re' si'>32 } >>|
-      << { r16 sol' sol'16. sol'32 do''4 ~ do''16. do''32 si'16. la'32 si'8 sol' } \\
-         { <sol' do'>4 r16 mib' mib'16. mib'32 re'4 sol' } >>|
+      <<
+        { r16 sol' sol'16. sol'32 do''4 ~ do''16. do''32 si'16. la'32 si'8 sol' } \\
+        { <sol' do'>4 r16 mib' mib'16. mib'32 re'4 sol' }
+      >>|
       << { do''2. sib'4 } \\ { sol'4 fa' sol'2~ } >>|
       << { mib''2. mib''4 } \\ { sol'4 la'8 sol' la'4. la'8 } >>|
       << { re''4 re'' mi''4. mi''8 } \\ { la'4 sol' sol'4. sol'8 } >>|
@@ -57,10 +73,14 @@
       <sib' sol' reb''>16. <sib' sol' reb''>32 <sib' sol' reb''>16. <sib' sol' reb''>32
       <lab' mib' do''>16. <lab' mib' do''>32 <lab' mib' do''>16. <lab' mib' do''>32 |
       <lab' mib' sib'>16. <lab' mib' sib'>32 <lab' mib' sib'>16. <lab' mib' sib'>32
-      << { mib''4 r16 mib'' mib''16. mib''32 do'''4 } \\
-         { <sol' sib'>16. <sol' sib'>32 <sol' sib'>16. <sol' sib'>32 <do'' lab'>4 r16 <do'' mib'> <do'' mib'>16. <do'' mib'>32 } >>|
-      << { r16 reb'' reb''16. reb''32 sib''4 r16 do'' do''16. do''32 lab''4 } \\
-         { <do'' lab'>4 r16 sib' sib'16. sib'32 sib'4 r16 lab' lab'16. lab'32 } >>|
+      <<
+        { mib''4 r16 mib'' mib''16. mib''32 do'''4 } \\
+        { <sol' sib'>16. <sol' sib'>32 <sol' sib'>16. <sol' sib'>32 <do'' lab'>4 r16 <do'' mib'> <do'' mib'>16. <do'' mib'>32 }
+      >>|
+      <<
+        { r16 reb'' reb''16. reb''32 sib''4 r16 do'' do''16. do''32 lab''4 } \\
+        { <do'' lab'>4 r16 sib' sib'16. sib'32 sib'4 r16 lab' lab'16. lab'32 }
+      >>|
       << { r16 sib' do''16. reb''32 sib'8. lab'16 lab'4 } \\ { lab'16. sol'32 lab'8 <lab' mib'> <sol' reb'> do'4 } >> r |
     }
   >>

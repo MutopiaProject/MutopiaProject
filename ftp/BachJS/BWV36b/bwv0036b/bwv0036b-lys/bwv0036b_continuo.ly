@@ -17,7 +17,7 @@ layoutStaffSize = #16.5
 \bookpart {
   \include "common/title_section.ily"
   \singleInstScore \layoutStaffSize \pieceName
-                   << \continuoMusic \globalMarksBreaks >>
+  << \continuoMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_02.ily"
@@ -52,7 +52,7 @@ layoutStaffSize = #16.5
 \include "parts/bwv0036b_03.ily"
 \bookpart {
   \singleInstScore \layoutStaffSize \pieceName
-                   << \continuoMusic \globalMarksBreaks >>
+  << \continuoMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_04.ily"
@@ -82,7 +82,7 @@ layoutStaffSize = #16.5
 \include "parts/bwv0036b_05.ily"
 \bookpart {
   \singleInstScore \layoutStaffSize \pieceName
-                   << \continuoMusic \globalMarksBreaks >>
+  << \continuoMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_06.ily"
@@ -121,7 +121,7 @@ music = << \continuoMusic \continuoMarks >>
     system-count = #17
   }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \continuoMusic \globalMarksBreaks >>
+  << \continuoMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_08.ily"
@@ -151,7 +151,7 @@ music = << \continuoMusic \continuoMarks >>
               }
             }
             \new Lyrics \with { alignBelowContext = #"tenorOssia" }
-              \lyricsto "tenorRecit" { \tenorRecitLyrics }
+            \lyricsto "tenorRecit" { \tenorRecitLyrics }
           >>
           s4 s2 s1*7
           <<
@@ -167,7 +167,7 @@ music = << \continuoMusic \continuoMarks >>
               }
             }
             \new Lyrics \with { alignBelowContext = #"altoOssia" }
-              \lyricsto "altoRecit" { \altoRecitLyrics }
+            \lyricsto "altoRecit" { \altoRecitLyrics }
           >>
           s4 s2 s1*7
           <<
@@ -183,11 +183,10 @@ music = << \continuoMusic \continuoMarks >>
               }
             }
             \new Lyrics \with { alignBelowContext = #"sopranoOssia" }
-              \lyricsto "sopranoRecit" { \sopranoRecitLyrics }
+            \lyricsto "sopranoRecit" { \sopranoRecitLyrics }
           >>
         }
       >>
     >>
   }
 }
-

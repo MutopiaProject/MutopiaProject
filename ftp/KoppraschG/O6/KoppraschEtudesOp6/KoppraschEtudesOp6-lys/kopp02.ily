@@ -17,4 +17,3 @@ koppTwo = \relative c'
   a f d' b | g e c' a |
   f d b g | c g c,1\fermata |
 }
-

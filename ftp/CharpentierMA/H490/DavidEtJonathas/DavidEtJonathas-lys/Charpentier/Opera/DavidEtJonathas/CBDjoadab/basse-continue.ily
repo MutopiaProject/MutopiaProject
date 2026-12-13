@@ -7,4 +7,4 @@ la,4 la dod2 |
 re4 mi fa2 |
 r4 sol la la, |
 re sol,2 sol4 |
-\custosNote fad 
+\custosNote fad

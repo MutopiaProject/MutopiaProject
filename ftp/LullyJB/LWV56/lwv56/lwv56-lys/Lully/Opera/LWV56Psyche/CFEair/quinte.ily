@@ -19,4 +19,4 @@ do'4 do'4. do'8 |
 fa'4 fa'4. sol'8 |
 mi'2 si4 |
 do'4 mi'4. mi'8 |
-mi'2 
+mi'2

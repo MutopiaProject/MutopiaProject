@@ -31,4 +31,4 @@ sol, sol, sol fa |
 mi mi8 re do4 do8[ sib,] |
 la,4 la,8 sol, la,4 fa, |
 sol,1 |
-do2 
+do2

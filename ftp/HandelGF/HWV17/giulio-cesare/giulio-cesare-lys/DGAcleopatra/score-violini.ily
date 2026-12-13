@@ -7,7 +7,7 @@ global = \includeNotes #"global"
       \keepWithTag #'partUp \global
       \clef treble
       \includeNotes #"violino1"
-      >>
+    >>
     \instrStaff \markup "Violino II." <<
       \keepWithTag #'partDown \global
       \clef treble

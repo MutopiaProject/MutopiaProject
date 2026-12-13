@@ -70,4 +70,3 @@ re'4 re'4 re'4 |
 re'4 sib4 re'4 |
 la4 la4. la8 |
 la2. |
-

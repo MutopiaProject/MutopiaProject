@@ -23,11 +23,11 @@ SgMdViolinoI =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIV
 
@@ -50,11 +50,14 @@ SgMdViolinoI =
   \tag #'partScore {
     \override DynamicLineSpanner #'staff-padding = #2.5
     \oneMMRNumberOff
-    <<{e1 }{s8 \fz \> s s s s s \!}
+    <<
+      {e1 }{s8 \fz \> s s s s s \!}
       {
         \once \override MultiMeasureRest #'stencil = ##f
         \once \override MultiMeasureRest #'minimum-length = #12
-        R1}>>
+        R1
+      }
+    >>
     \oneMMRNumberOn
   }
   \elseTag #'partScore {
@@ -65,7 +68,7 @@ SgMdViolinoI =
   <d f>4-. \f r r2
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   r4 \times 2/3 {a8 \f ( d e} f4 ) r
   R1 * 7
@@ -132,7 +135,7 @@ SgMdViolinoI =
   r gis8-.gis-. bes4-. a-.
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVRit
 
   R1
@@ -140,7 +143,7 @@ SgMdViolinoI =
   \mark \default
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
 
   r4 \leftDynamic a'8-. \FFMarcato a-. d,4-> e8-. e-.
@@ -206,14 +209,16 @@ SgMdViolinoI =
   R1
   b!2 \f b,
   b, c''! ~
-  <<{
-    c4 b ( c cis )
-    d ( cis ) d ( dis \! )
+  <<
+    {
+      c4 b ( c cis )
+      d ( cis ) d ( dis \! )
     }
     {
       s8 s \< s4 s s8 s \!
       s8 s \< s4 s s8 s \!
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -275,7 +280,7 @@ SgMdViolinoI =
   \mark \default
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1
+  \once \override Score.MetronomeMark #'X-offset = #1
   \TempoIVIT
 
   a4 ) r e' \Pizz r
@@ -286,7 +291,7 @@ SgMdViolinoI =
   R1 * 3
 
   \tag #'partScore
-    \allowPageTurn
+  \allowPageTurn
 
   \tag #'conductorScore \tag #'pocketScore {
     bes4-. \ppp r f'-. -\footnote \markup {"(20)"} #'(1 . 0)
@@ -304,7 +309,7 @@ SgMdViolinoI =
     \markup {\italic "21 - See editorial remarks"} \RndArco c a8 e
   }
   \elseTag #'conductorScore \elseTag #'pocketScore {
-     r4 b' ( \pp \RndArco c a8 e
+    r4 b' ( \pp \RndArco c a8 e
   }
 
   gis2 a4 ) r
@@ -316,15 +321,16 @@ SgMdViolinoI =
   g ( e fis fis-- )
   d2 \pp ( e
   cis1 )
-  <<{
-    d2 ( e
-    cis2. d4 )
-    ees2 ( f
-    d1 )
-    ees2 ( f
-    d2. ees4 )
-    e!2 ( fis
-    dis2. e4 )
+  <<
+    {
+      d2 ( e
+      cis2. d4 )
+      ees2 ( f
+      d1 )
+      ees2 ( f
+      d2. ees4 )
+      e!2 ( fis
+      dis2. e4 )
     }
     {
       \tag #'partScore {
@@ -342,7 +348,8 @@ SgMdViolinoI =
       s4 \> s s s \!
       s4 \< s s s8 s \!
       s4 \> s s s \!
-  }>>
+    }
+  >>
   f!2 ( ges \cresc
   e!2. \< f4 ) \!
   fis4 ( g eis \< fis )
@@ -368,7 +375,7 @@ SgMdViolinoI =
   g4.-> ( a16 ais b4-. ) g-.
 
   \tag #'pocketScore
-    \break  % Pour assurer la synchronisation avec les \aIIP
+  \break  % Pour assurer la synchronisation avec les \aIIP
 
   dis8 e g e ais, b e b
   r4 b''8-. b-. d,!4-> f!8-. f-.
@@ -536,7 +543,7 @@ SgMdViolinoI =
   <<{a,2 (bes )}{s4 \< s s s8 s \!}>>
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-1
+  \once \override Score.RehearsalMark #'X-offset = #-1
 
   \mark \default
 
@@ -548,7 +555,7 @@ SgMdViolinoI =
   R1
 
   \tag #'partScore
-    \allowPageTurn  % pour améliorer la mise en page
+  \allowPageTurn  % pour améliorer la mise en page
 
   r8 d, \p ( \times 2/3 {f8 [e d])} r2
   r8 a ( \dim ees' c ) r2
@@ -612,7 +619,7 @@ SgMdViolinoI =
   }
 
   \tag #'conductorScore
-    \noBreak  % pour ne pas couper le décalage des nuances aux cors I II
+  \noBreak  % pour ne pas couper le décalage des nuances aux cors I II
 
   b2. \fz ( a4 )
   g ( e ) cis ( a )
@@ -685,7 +692,7 @@ SgMdViolinoI =
   cis-. r r2
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2
+  \once \override Score.RehearsalMark #'X-offset = #-2
 
   \mark \default
 
@@ -743,9 +750,9 @@ voiceSgMdViolinoI = \new Voice {
   \time 2/2
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini I"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "1.Viol."
+  \set Staff.shortInstrumentName = "1.Viol."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef treble

@@ -32,4 +32,4 @@ sol,1 |
 sib,2 mib2 |
 sib,2 la,4 sib,4 |
 sol,4 do4 re2 |
-sol,2. 
+sol,2.

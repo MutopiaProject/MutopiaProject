@@ -45,4 +45,4 @@ sib,2 si,4 |
 do2 dod4 |
 re2 do2 |
 si,4 -\prall do4 re2 |
-sol,1 
+sol,1

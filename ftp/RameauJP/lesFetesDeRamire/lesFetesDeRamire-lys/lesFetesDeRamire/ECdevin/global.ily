@@ -13,4 +13,3 @@
 \time 3/4 s2.
 \time 4/4 \grace s8 s1
 \time 3/4 s4 \bar "|."
-

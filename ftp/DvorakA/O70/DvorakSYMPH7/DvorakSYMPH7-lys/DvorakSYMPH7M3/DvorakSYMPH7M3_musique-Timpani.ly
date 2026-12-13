@@ -24,11 +24,11 @@ SgMcTimpani =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 2 1)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 2 1)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIII
   r2 r4
@@ -75,7 +75,7 @@ SgMcTimpani =
   R1 * 6/4 * 9
 
   \tag #'partScore
-    \pageTurn
+  \pageTurn
 
   \mark \default  % Mark A
   a4 \mp r d a \p r d
@@ -151,7 +151,7 @@ SgMcTimpani =
   d4 r r r2 r4
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   R1 * 6/4 * 11
 
@@ -197,13 +197,14 @@ SgMcTimpani =
   }
 
   \tag #'partScore {
-    <<{
-      a1.\startTrillSpan \pp
-      a1.
-      a1.
-      a1.
-      a1.
-      <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
+    <<
+      {
+        a1.\startTrillSpan \pp
+        a1.
+        a1.
+        a1.
+        a1.
+        <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -212,7 +213,8 @@ SgMcTimpani =
         \override PercentRepeatCounter #'staff-padding = #3
         \override PercentRepeat #'transparent = ##t
         \repeat percent 6 {s1.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     a1.\startTrillSpan \pp
@@ -287,18 +289,18 @@ SgMcTimpani =
   }
 
   d4 r r r2 r4
-  
+
   R1 * 6/4 * 8
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIIIPPrB
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
   R1 * 6/4 * 4
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   a1. \startTrillSpan \pp
   <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
@@ -353,7 +355,7 @@ SgMcTimpani =
 
 voiceSgMcTimpani = {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set StaffGroup.systemStartDelimiter = #'SystemStartSquare
   \tag #'partScore {

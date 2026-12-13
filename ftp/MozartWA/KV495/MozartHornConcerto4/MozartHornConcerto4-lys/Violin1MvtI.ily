@@ -245,4 +245,3 @@ violinOneMvtI = \relative c''
   ees r <ees, bes' g'> r |
   <ees g,>2 r |
 }
-

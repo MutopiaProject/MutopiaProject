@@ -7,23 +7,30 @@
   maintainer = "Nicolas Sceaux"
 
   instrument = "Violini"
-  copyright = \markup { Copyright \maintainer 2005. \hspace #1.0 Licensed 
-                        under the Creative Commons Attribution 2.5 License }
+  copyright = \markup {
+    Copyright \maintainer 2005. \hspace #1.0 Licensed
+    under the Creative Commons Attribution 2.5 License
+  }
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
     \small \box \center-align {
-      \line { Copyright \maintainer 2005. \hspace #1.0 Licensed 
-              under the Creative Commons Attribution 2.5 License,}
-      \line { for details see: 
-              \with-url #"http://creativecommons.org/licenses/by/2.5" 
-              http://creativecommons.org/licenses/by/2.5
-              ~ Typeset using
-              \with-url #"http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
-              #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .}
-      \line { Sheet music from
-              \with-url #"http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
-              free to download, modify, and perform.
-            }
+      \line {
+        Copyright \maintainer 2005. \hspace #1.0 Licensed
+        under the Creative Commons Attribution 2.5 License,
+      }
+      \line {
+        for details see:
+        \with-url #"http://creativecommons.org/licenses/by/2.5"
+        http://creativecommons.org/licenses/by/2.5
+        ~ Typeset using
+        \with-url #"http://www.LilyPond.org" \line { \teeny www.LilyPond.org }
+        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+      }
+      \line {
+        Sheet music from
+        \with-url #"http://www.MutopiaProject.org" \line { \teeny www.MutopiaProject.org} \hspace #-1 ,
+        free to download, modify, and perform.
+      }
     }
   }
 }
@@ -45,7 +52,7 @@
 \markup \piece "Scena III."
 \markup \opus Recitativo.
 \includePartScore #"1-03-2" #"violini"
-  
+
 \markup \piece "Scena IV."
 \markup \opus Recitativo.
 \includePartScore #"1-04-2" #"violini"

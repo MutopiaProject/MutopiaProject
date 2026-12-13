@@ -13,7 +13,8 @@
   \header {
     instrument = "Cello"
   }
-  \score { % First Movement
+  \score {
+    % First Movement
     \header {
       title = ##f
       subtitle = ##f
@@ -31,7 +32,8 @@
     \layout {}
     \midi {}
   }
-  \score { % Second Movement
+  \score {
+    % Second Movement
     \header {
       title = ##f
       subtitle = ##f
@@ -46,11 +48,11 @@
       \compressFullBarRests
       \keepWithTag #'partOnly
       \celloSecondMov
-   }
+    }
     \layout {}
     \midi {}
   }
-%{
+  %{
 \pageBreak
   \markup { \column {
     \vspace #20
@@ -59,7 +61,8 @@
  }
   % \pageBreak
   % %}
-  \score { % Third Movement
+  \score {
+    % Third Movement
     \header {
       title = ##f
       subtitle = ##f
@@ -86,7 +89,7 @@
     ragged-last-bottom = ##f
 
 
-%   #(set-paper-size "letter")
+    %   #(set-paper-size "letter")
     top-margin = 0.35\in
     left-margin = 0.4\in
     right-margin = 0.4\in
@@ -104,4 +107,3 @@
     %}
   }
 }
-

@@ -24,14 +24,14 @@ SgMbTromboneIII =
 
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #20
+  \once \override MultiMeasureRest #'minimum-length = #20
 
   \once \override MultiMeasureRest #'minimum-length = #'32
   R1 * 8
@@ -39,8 +39,10 @@ SgMbTromboneIII =
   \tag #'partScore {
     r4
     \oneMMRNumberOff
-    \cueDuring #"scoreSgMbCornoII" #UP {s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
-                                        ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+    \cueDuring #"scoreSgMbCornoII" #UP {
+      s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+    }
     \oneMMRNumberOn
   }
   \elseTag #'partScore {
@@ -96,7 +98,7 @@ SgMbTromboneIII =
   des8 ) \pp r r4 r2 |
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 12
   \tag #'partScore {
@@ -114,7 +116,7 @@ SgMbTromboneIII =
   e
   e
   <<{e1}{s4 s4 s4 \< s8 s16 s16 \!}>>
- 
+
   \mark \default    % Mark D - mesure 63
 
   e16 \f r8. r e16-. e-. r8. r4

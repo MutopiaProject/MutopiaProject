@@ -35,4 +35,4 @@ la'4. sol'8 sol' sol' |
 sol'4 fad'8 sol' la' fad' |
 si'2 la'8 si' |
 la'2. |
-fad'4 
+fad'4

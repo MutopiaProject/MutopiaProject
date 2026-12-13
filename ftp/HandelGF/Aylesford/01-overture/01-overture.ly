@@ -14,10 +14,10 @@
   license           = "CC0-1.0"
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@hotmail.com"
-  
- footer = "Mutopia-2013/02/21-149"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
-  }
+
+  footer = "Mutopia-2013/02/21-149"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+}
 
 Global =  {\key g\minor \time 4/4}
 
@@ -76,7 +76,7 @@ MDI =  \relative c''' {
   c16 bes a bes c d bes a bes c d es
   c bes a8.\prall g16 <bes, d g>4.\fermata
   \bar "|."
-  }
+}
 
 MDII =  \relative c'' {
   <bes d>4. <bes f'>8 <bes f'>4 <d f>
@@ -89,7 +89,7 @@ MDII =  \relative c'' {
   a2 a
   bes a4 g
   <fis a>1
-  }
+}
 
 MSI =  \relative c' {
   <bes d>4. <bes d>8 <bes d>4 f'
@@ -140,7 +140,7 @@ MSI =  \relative c' {
 
   a8-. fis-. d g-. a-. bes-.
   c-. d-. d,-. g,4.\fermata
-  }
+}
 
 MSII =  \relative c' {
   g4. d8 d4 d'
@@ -153,28 +153,29 @@ MSII =  \relative c' {
   a g f d
   g2 a
   <d,\fermata a'>1
-  }
-
-\score { {
-  \new PianoStaff <<
-    \set PianoStaff.midiInstrument = "harpsichord"
-    \new Staff = "up" <<
-      \Global \clef treble
-      \new Voice=One {\voiceOne\MDI}
-      \new Voice=Two {\voiceTwo\MDII}
-    >>
-    \new Staff = "down" <<
-      \Global \clef bass
-      \new Voice=One {\voiceOne\MSI}
-      \new Voice=Two {\voiceTwo\MSII}
-    >>
-  >>
 }
+
+\score {
+  {
+    \new PianoStaff <<
+      \set PianoStaff.midiInstrument = "harpsichord"
+      \new Staff = "up" <<
+        \Global \clef treble
+        \new Voice=One {\voiceOne\MDI}
+        \new Voice=Two {\voiceTwo\MDII}
+      >>
+      \new Staff = "down" <<
+        \Global \clef bass
+        \new Voice=One {\voiceOne\MSI}
+        \new Voice=Two {\voiceTwo\MSII}
+      >>
+    >>
+  }
 
   \midi {
     \tempo 4 = 104
-    }
+  }
 
 
-\layout {}
+  \layout {}
 }

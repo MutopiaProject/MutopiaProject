@@ -22,7 +22,7 @@ vCelloScripts =  {
 }
 
 vCelloStaff =  \context Staff <<
-   \transpose c' f, \vStaff
+  \transpose c' f, \vStaff
   \vCelloGlobal
   \vCelloScripts
 >>
@@ -30,10 +30,10 @@ vCelloStaff =  \context Staff <<
 \score {
   \vCelloStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 55
-    }
+  }
 
 
   \header {
@@ -41,4 +41,3 @@ vCelloStaff =  \context Staff <<
     opus = ""
   }
 }
-

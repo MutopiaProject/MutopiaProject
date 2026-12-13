@@ -1,18 +1,28 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
-      \new Staff << { s1*23 \break }
-                    \instrumentName \markup "Tromba I II"
-                    \global \clef "treble" \includeNotes "tromba12" >>
-      \new Staff << \instrumentName \markup Tympani
-                    \global \clef "bass" \includeNotes "tympani" >>
+      \new Staff <<
+        { s1*23 \break }
+        \instrumentName \markup "Tromba I II"
+        \global \clef "treble" \includeNotes "tromba12"
+      >>
+      \new Staff <<
+        \instrumentName \markup Tympani
+        \global \clef "bass" \includeNotes "tympani"
+      >>
       \new StaffGroup <<
-        \new Staff << \instrumentName \markup "Violino I"
-                      \global \clef "treble" \includeNotes "violino1" >>
-        \new Staff << \instrumentName \markup "Violino II"
-                      \global \clef "treble" \includeNotes "violino2" >>
-        \new Staff << \instrumentName \markup Viola
-                      \global \clef "alto" \includeNotes "viola" >>
+        \new Staff <<
+          \instrumentName \markup "Violino I"
+          \global \clef "treble" \includeNotes "violino1"
+        >>
+        \new Staff <<
+          \instrumentName \markup "Violino II"
+          \global \clef "treble" \includeNotes "violino2"
+        >>
+        \new Staff <<
+          \instrumentName \markup Viola
+          \global \clef "alto" \includeNotes "viola"
+        >>
       >>
     >>
     \new ChoirStaff <<
@@ -33,9 +43,11 @@
         \global \clef "bass" \includeNotes "vbasso"
       >> \includeLyrics "lyrics4"
     >>
-    \new Staff << \instrumentName \markup Bassi
-                  \global \clef "bass" \includeNotes "bassi"
-                  \includeFigures "figures" >>
+    \new Staff <<
+      \instrumentName \markup Bassi
+      \global \clef "bass" \includeNotes "bassi"
+      \includeFigures "figures"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

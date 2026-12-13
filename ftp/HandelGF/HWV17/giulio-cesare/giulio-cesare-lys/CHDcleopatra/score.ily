@@ -20,7 +20,7 @@
       >>
       \lyricStaff \markup Cleopatra. <<
         \keepWithTag #'() \global
-        \cleopatra \includeNotes #"cleopatra" 
+        \cleopatra \includeNotes #"cleopatra"
       >> \includeLyrics #"cleopatra-lyrics"
     >>
     \instrStaff \markup "Bassi." <<

@@ -8,7 +8,7 @@ instrument = "Timpani"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\timpaniStaff 
-	\layout {}
-	\include "coriolan-midi.ly"
+  \timpaniStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

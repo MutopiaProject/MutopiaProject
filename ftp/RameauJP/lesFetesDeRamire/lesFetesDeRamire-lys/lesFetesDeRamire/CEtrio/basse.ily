@@ -12,18 +12,22 @@ re re re |
 re re re |
 re sol sol, |
 <<
-  { la,^"Bassons" fad ( mi )|
+  {
+    la,^"Bassons" fad ( mi )|
     la, la ( sol )|
     la, fad ( mi )|
     la, la ( sol )|
-    fad }
-  \\ { la,_"Basses" r r |
-       la, r r |
-       la, r r |
-       la, r r |
-       r }
+    fad
+  }
+  \\ {
+    la,_"Basses" r r |
+    la, r r |
+    la, r r |
+    la, r r |
+    r
+  }
 >>
-  re'_"fort" sol |
+re'_"fort" sol |
 mi la sol |
 fad re'_"doux" sol |
 mi la la, |
@@ -40,21 +44,25 @@ si la sol |
 fad mi re |
 sol do sol, |
 <<
-  { re^"Bassons" \utQuatre si( la) |
+  {
+    re^"Bassons" \utQuatre si( la) |
     re re' ( do' )|
     re si( la )|
     re re' ( do' )|
-    si }
-  \\ { re_"Basses" r r |
-       re r r |
-       re r r |
-       re r r |
-       r }
+    si
+  }
+  \\ {
+    re_"Basses" r r |
+    re r r |
+    re r r |
+    re r r |
+    r
+  }
 >>
- sol^"Tous"_"fort" do' |
+sol^"Tous"_"fort" do' |
 la re' do' |
 si sol_"doux" do' |
 la re' re_"fort" |
-\faQuatre sol 
+\faQuatre sol
 sol4. sol8 fad mi |
-re2. 
+re2.

@@ -1,6 +1,6 @@
 \version "2.18.2"
 
-\layout { 
+\layout {
 
   \context  {
     \Score

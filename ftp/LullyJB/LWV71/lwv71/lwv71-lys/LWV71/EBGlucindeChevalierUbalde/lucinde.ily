@@ -75,4 +75,4 @@ sold'4 do''4. do''8 |
 do''8. [ si'16] si'4 sold'4 |
 la'4 sold'4. la'8 |
 la'2 r2 |
-R1*5 
+R1*5

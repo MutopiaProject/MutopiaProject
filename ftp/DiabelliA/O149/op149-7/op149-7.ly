@@ -18,8 +18,8 @@
   maintainerEmail = "ambs@cpan.org"
   maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"
 
- footer = "Mutopia-2013/01/06-409"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/01/06-409"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 \paper {
@@ -73,9 +73,11 @@ primoMarciaUp =  {
       f8-4 r d r e-3 r c r
       d8.-2 g16-5 g8. g16 g4 r
 
-      \times 2/3 { e8-3( g f) e( d c) d-2( f g) d( f g)
-		   e-3( g f) e( d c) d-2( f g) d( f g)
-		   c,-1( e-3 g-5) d-2( f-4 g-5) c,-1( e g) d-2( f g) }
+      \times 2/3 {
+        e8-3( g f) e( d c) d-2( f g) d( f g)
+        e-3( g f) e( d c) d-2( f g) d( f g)
+        c,-1( e-3 g-5) d-2( f-4 g-5) c,-1( e g) d-2( f g)
+      }
       c,4-1 c8. c16 c4 r
     }
   }
@@ -104,9 +106,9 @@ primoMarciaDown =  {
       <f-2 g-1>4 <f g> <f g> <f g>
       <e-3 g-1> <e g> <e g> <e g>
       \times 2/3 {
-	d8-4( f-2 g-1) d( f g) d( f g) d( f g)
-	c,-5( e-3 g-1) c,( e g) c,( e g) c,( e g)
-	d8-4( f-2 g-1) d( f g) c,-5( e-3 g-1) c,( e g)
+        d8-4( f-2 g-1) d( f g) d( f g) d( f g)
+        c,-5( e-3 g-1) c,( e g) c,( e g) c,( e g)
+        d8-4( f-2 g-1) d( f g) c,-5( e-3 g-1) c,( e g)
       }
       d8.-4 g16 g8. g16 g4 r
 
@@ -153,9 +155,9 @@ secondoMarciaUp =  {
       <c-3 e-5>( g <c e> g)        <c e>( g <c e> g)
 
       \times 2/3 {
-	f'-5( d-3 g,) f'( d g,)  f'( d g,)  f'( d g,)
-	e'-4( c-2 g) e'( c g) e'( c g) e'( c g)
-	f'-5( d-3 g,) f'( d g,) e'-4( c-2 g) e'( c g)
+        f'-5( d-3 g,) f'( d g,)  f'( d g,)  f'( d g,)
+        e'-4( c-2 g) e'( c g) e'( c g) e'( c g)
+        f'-5( d-3 g,) f'( d g,) e'-4( c-2 g) e'( c g)
       }
       <b-2 d-3 g-5>8.[ g'16 g8. g16] g8.[ f16 e8. d16]
       c4 <g c e-4 g-5>8. <g c e g>16 <g d' f-4 g-5>2->

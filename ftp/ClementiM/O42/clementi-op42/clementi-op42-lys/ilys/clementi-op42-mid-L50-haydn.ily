@@ -3,13 +3,13 @@
 
 % LESSON L. Minuet by Haydn in C sharp minor.
 
-\book {   \bookOutputName "clementi-op42-les50-haydn-minuet"
+\book {
+  \bookOutputName "clementi-op42-les50-haydn-minuet"
   \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonLUpper }
-	  	  \new Staff = "lower" { \global \LessonLLower }
-	  >>
-  	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" { \global \LessonLUpper }
+      \new Staff = "lower" { \global \LessonLLower }
+    >>
+    \midi { }
   }
 }
-

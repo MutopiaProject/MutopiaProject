@@ -9,9 +9,9 @@ Les plai -- sirs vous sui -- vront sans ces -- se.
 
 Un noir pres -- sen -- ti -- ment me trouble et me tour -- men -- te,
 Il m'an -- nonce un mal -- heur que je veux pré -- ve -- nir.
-Et plus no -- tre bon -- heur m'en -- chan -- te, 
+Et plus no -- tre bon -- heur m'en -- chan -- te,
 plus je crains de le voir fi -- nir.
-Et plus no -- tre bon -- heur m'en -- chan -- te, 
+Et plus no -- tre bon -- heur m'en -- chan -- te,
 plus je crains de le voir fi -- nir.
 
 Vous m'ap -- pre -- nez à con -- naî -- tre l'A -- mour,

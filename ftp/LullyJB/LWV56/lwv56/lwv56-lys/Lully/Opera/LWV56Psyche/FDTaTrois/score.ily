@@ -2,13 +2,13 @@
   \new StaffGroupNoBar <<
     \new InnerChoirStaff <<
       \new Staff \withLyrics <<
-        \global \clef "vhaute-contre" \includeNotes "voix-haute-contre" 
+        \global \clef "vhaute-contre" \includeNotes "voix-haute-contre"
       >> \includeLyrics "paroles1"
       \new Staff \withLyrics <<
-        \global \clef "vtaille" \includeNotes "voix-taille" 
+        \global \clef "vtaille" \includeNotes "voix-taille"
       >> \includeLyrics "paroles2"
       \new Staff \withLyrics <<
-        \global \clef "vbasse" \includeNotes "voix-basse" 
+        \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles3"
     >>
     \new Staff << \global \clef "basse" \includeNotes "basse" >>

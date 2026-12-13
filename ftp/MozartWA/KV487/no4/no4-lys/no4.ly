@@ -90,7 +90,7 @@ hornII =  \relative c' {
 
   \header {
     piece = "No. 4. Polonaise"
-    
+
   }
 
 }

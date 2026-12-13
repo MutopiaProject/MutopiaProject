@@ -91,7 +91,7 @@
         "Timpani" \concat{"A E B" \natural}
       }
       shortInstrumentName = #"Tmp"
-    } \timpanimA 
+    } \timpanimA
     \new StaffGroup <<
       \new GrandStaff <<
         \new Staff \with {
@@ -128,14 +128,14 @@
 % issue 645 with \partcombine and \midi
 \score {
   \keepWithTag #'score \killCues  <<
-    \new Devnull \conductormA 
+    \new Devnull \conductormA
     \new Staff="flute" \with {
-      midiInstrument = #"flute" 
+      midiInstrument = #"flute"
       midiMinimumVolume = #0.2
       midiMaximumVolume = #0.7
     } << \fluteImA \fluteIImA >>
     \new Staff="oboe" \with {
-      midiInstrument = #"oboe" 
+      midiInstrument = #"oboe"
       midiMinimumVolume = #0.2
       midiMaximumVolume = #0.7
     } << \oboeImA \oboeIImA >>
@@ -171,7 +171,7 @@
     } << \tromboneImA \tromboneIImA \bassTrombonemA >>
     \new Staff="timpani" \with {
       midiInstrument = #"timpani"
-    } \timpanimA 
+    } \timpanimA
     \unfoldRepeats <<
       \new Staff = "violin1" \with {
         midiInstrument = #"string ensemble 1"

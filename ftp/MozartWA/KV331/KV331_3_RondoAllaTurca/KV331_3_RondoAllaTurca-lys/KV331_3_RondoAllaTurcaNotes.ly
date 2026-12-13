@@ -120,10 +120,11 @@ righte = \relative c''' {
   a h cis fis,-2 eis fis gis eis fis4)--
 }
 
-strum = \transpose c c { <<
-  { cis'2\accent } \\
-  { <cis e a>4\arpeggio }
->>
+strum = \transpose c c {
+  <<
+    { cis'2\accent } \\
+    { <cis e a>4\arpeggio }
+  >>
 }
 
 rightf = \transpose c c'' {
@@ -206,7 +207,7 @@ strdis = {
 
 stre = {
   \grace { e,32[( gis,  h,)] }
- e8-.-> e-.
+  e8-.-> e-.
 }
 
 stral = { \stra a8-. a-. }

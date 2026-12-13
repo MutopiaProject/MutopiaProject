@@ -19,4 +19,4 @@ do4. re8 mi8 do8 |
 re4. mi8 fa8 re8 |
 mi2 la,4 ~|
 la,4 mi,2 |
-la,2 
+la,2

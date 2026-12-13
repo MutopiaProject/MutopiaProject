@@ -12,4 +12,4 @@ mib'' fa'' mib'' re'' do'' sib' |
 la' re'' do'' re'' do'' sib' |
 la' fad'' fad'' sol'' la'' fad'' |
 sol''8. la''16 fad''4. sol''8 |
-sol''4. 
+sol''4.

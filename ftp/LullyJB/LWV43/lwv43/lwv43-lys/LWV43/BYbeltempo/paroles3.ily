@@ -14,9 +14,9 @@ né bei dì di gio -- ven -- tù
 
 per -- du -- to ben non si rac -- qui -- sta
 non non non si rac -- qui -- sta più
-non non non non non si rac -- qui -- sta 
+non non non non non si rac -- qui -- sta
 non si rac -- qui -- sta più
 per -- du -- to ben
 per -- du -- to ben
-non non non non non si rac -- qui -- sta 
+non non non non non si rac -- qui -- sta
 non si rac -- qui -- sta più

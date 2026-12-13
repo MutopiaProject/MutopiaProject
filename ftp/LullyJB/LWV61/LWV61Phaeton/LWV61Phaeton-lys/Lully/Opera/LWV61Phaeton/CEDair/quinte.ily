@@ -34,4 +34,4 @@ la fa8. fa16 |
 sol8 do'8. do'16 |
 la8. la16 sol8 ~|
 sol la re' |
-re'4 
+re'4

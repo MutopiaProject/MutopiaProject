@@ -10,15 +10,15 @@
   mutopiaopus = "Op. 95"
   mutopiainstrument = "Orchestra"
   source = "N. Simrock GmbH (1894)"
-    % Plate 10140, IMSLP #41074-41083
+  % Plate 10140, IMSLP #41074-41083
   % checked against miniature score Simrock Plate 11892 (1908)
   % -- no editor identified on either plate"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
   maintainer = "Keith OHara"
 
- footer = "Mutopia-2011/10/03-1793"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2011/10/03-1793"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "english.ly"
@@ -30,8 +30,8 @@ commonConductor = {
   \override Score.PercentRepeat #'transparent = ##t
   \tag #'part \override Score.PercentRepeatCounter #'padding = #1.0
   \set Score.quotedCueEventTypes = #'(note-event rest-event tie-event
-  beam-event tuplet-span-event trill-span-event
-  articulation-event tremolo-event)
+                                                 beam-event tuplet-span-event trill-span-event
+                                                 articulation-event tremolo-event)
   \override Score.MetronomeMark #'break-align-symbols
   = #'(time-signature key-signature)
   \override Score.KeySignature #'break-align-anchor-alignment = #RIGHT
@@ -76,7 +76,7 @@ inF = <<
 inB = <<
   \tag#'part \mark \markup\concat{"in B"\flat}
   \tag#'score s1*0^\markup\whiteout\pad-around#0.3 \large\halign #1.5
-    \concat{"in B"\flat}
+  \concat{"in B"\flat}
 >>
 inA = <<
   \tag#'part \mark "in A"
@@ -85,7 +85,7 @@ inA = <<
 inEf = <<
   \tag#'part \mark \markup\concat{"in E"\flat}
   \tag#'score s1*0^\markup\whiteout\pad-around#0.3 \large\halign #1.5
-    \concat{"in E"\flat}
+  \concat{"in E"\flat}
 >>
 
 ub = -\tag #'part \upbow
@@ -100,41 +100,41 @@ fzp = #(make-dynamic-script "fzp")
 puf = #(make-dynamic-script (markup #:normal-text #:italic "più" #:dynamic "f"))
 
 #(set! absolute-volume-alist
-  (append
-    '(
-      ("ffz" . 1.0)
-      ("fz" . 0.9)
-      ("fzp" . 0.68)
-      ("fp" . 0.65)
-    )
-  absolute-volume-alist))
+       (append
+        '(
+           ("ffz" . 1.0)
+           ("fz" . 0.9)
+           ("fzp" . 0.68)
+           ("fp" . 0.65)
+           )
+        absolute-volume-alist))
 
 % Shorthand for labeled cues
 %  use this as \cueWhile "violin1" "strings" #UP R1
 cueWhile =
 #(define-music-function
-   (parser location instrument name dir music)
-   (string? string? ly:dir? ly:music?)
-    #{
-      \cueDuring $instrument #$dir {
-        \once \override TextScript #'direction = $dir
-        \tag #'part s1*0-\markup { \tiny $name }
-        $music
-      }
-    #}
+  (parser location instrument name dir music)
+  (string? string? ly:dir? ly:music?)
+  #{
+    \cueDuring $instrument #$dir {
+      \once \override TextScript #'direction = $dir
+      \tag #'part s1*0-\markup { \tiny $name }
+      $music
+    }
+  #}
   )
 %  use this as \trCueWhile "violin1" "strings" #UP d, R1
 trCueWhile =
 #(define-music-function
-   (parser location instrument name dir mc music)
-   (string? string? ly:dir? ly:music? ly:music?)
-    #{
-      \transposedCueDuring $instrument #$dir $mc {
-        \once \override TextScript #'direction = $dir
-        \tag #'part s1*0-\markup { \tiny $name }
-        $music
-      }
-    #}
+  (parser location instrument name dir mc music)
+  (string? string? ly:dir? ly:music? ly:music?)
+  #{
+    \transposedCueDuring $instrument #$dir $mc {
+      \once \override TextScript #'direction = $dir
+      \tag #'part s1*0-\markup { \tiny $name }
+      $music
+    }
+  #}
   )
 
 % used in a second ending in the Scherzo
@@ -148,28 +148,28 @@ thinSkip = {
 
 incrementBarNumber = {
   \applyContext #(lambda (x) (ly:context-set-property!
-  (ly:context-property-where-defined x 'currentBarNumber)
-  'currentBarNumber
-  (+ (ly:context-property x 'currentBarNumber) 1)
-  ))
+                              (ly:context-property-where-defined x 'currentBarNumber)
+                              'currentBarNumber
+                              (+ (ly:context-property x 'currentBarNumber) 1)
+                              ))
 }
 
 decrementBarNumber = {
   \applyContext #(lambda (x) (ly:context-set-property!
-  (ly:context-property-where-defined x 'currentBarNumber)
-  'currentBarNumber
-  (- (ly:context-property x 'currentBarNumber) 1)
-  ))
+                              (ly:context-property-where-defined x 'currentBarNumber)
+                              'currentBarNumber
+                              (- (ly:context-property x 'currentBarNumber) 1)
+                              ))
 }
 
 % Hide dynamics in one voice for partcombine, for when the parts have
 % slightly different rhythms, but not different enough for separate
 % dynamics markings
 scoreDynamicsOff =
-  \tag #'score {
-    \override DynamicText #'stencil = #point-stencil
-    \override Hairpin #'stencil = #point-stencil
-  }
+\tag #'score {
+  \override DynamicText #'stencil = #point-stencil
+  \override Hairpin #'stencil = #point-stencil
+}
 %scoreDynamicsOn =
 %  \tag #'score {
 %    \revert DynamicText #'stencil
@@ -219,4 +219,3 @@ TenmF = 251
 ElevenmF = 275
 TwelvemF = 299
 MenoMossomF = 327
-

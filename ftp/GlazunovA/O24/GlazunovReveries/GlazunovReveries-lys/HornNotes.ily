@@ -79,4 +79,3 @@ horn = \relative c''
   ees2.~-+ | ees-\open\< |
   ees2.~\mf^\morendo | ees\fermata |
 }
-

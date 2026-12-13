@@ -468,6 +468,3 @@ prelude =
   \new Dynamics {  \dynamicsAboveBass }
   \new Staff {  \bassStaff }
 >> % stop prelude PianoStaff
-
-
-

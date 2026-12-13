@@ -23,4 +23,4 @@ r4 re''2 |
 r4 do''2 |
 r4 sib'2 |
 r4 sib'4. -\prall la'8 |
-sib'2. 
+sib'2.

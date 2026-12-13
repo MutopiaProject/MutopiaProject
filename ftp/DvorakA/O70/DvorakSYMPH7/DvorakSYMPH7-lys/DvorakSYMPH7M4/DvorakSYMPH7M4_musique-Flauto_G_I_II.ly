@@ -40,7 +40,7 @@ SgMdFlautoI = \relative c''' {
   f' %{\fz%} r r2
   \once \override MultiMeasureRest #'Y-offset = #4 R1
   r4 \times 2/3 {a,,8 ( %{\f \<%} d f} \times 2/3 {a d f} a8 ) \! [
-    \once \override Voice.Rest #'extra-offset = #'(0.0 . 4.5 ) \tweak #'extra-offset #-6 r16 a-.]
+  \once \override Voice.Rest #'extra-offset = #'(0.0 . 4.5 ) \tweak #'extra-offset #-6 r16 a-.]
   \hairpinToBarLineFalse
   gis2. %{\fp \>%} ( f4
   d \! e \dim f d8 \p a
@@ -246,8 +246,9 @@ SgMdFlautoI = \relative c''' {
   \override Rest #'staff-position = #4
   r4 \times 2/3 {
     \once \override Hairpin #'rotation = #'(10 0 3) \override DynamicText #'extra-offset = #'(0.0 . -4.2 )
-    cis,,8 ( \p \< \revert DynamicText #'extra-offset  fis a }
-    \times 2/3 {cis fis a} cis8. ) [cis16-.] \!
+    cis,,8 ( \p \< \revert DynamicText #'extra-offset  fis a
+  }
+  \times 2/3 {cis fis a} cis8. ) [cis16-.] \!
   <<{c!2. ( a4 )}{s4 \fz \> s s s8 s \!}>>
   % Séparation des 2 flûtes - un \break est ajouté
   \break
@@ -313,7 +314,7 @@ SgMdFlautoI = \relative c''' {
   r4 \times 2/3 {
     \once \override Hairpin #'rotation = #'(7 0.8 0) \once \override Voice.DynamicText #'extra-offset = #'(0.0 . -4.0 )
     a,,8 \f \< ( d f
- } \times 2/3 {a d f} a8 ) \! [ \tweak #'staff-position #13 r16 a-.]
+  } \times 2/3 {a d f} a8 ) \! [ \tweak #'staff-position #13 r16 a-.]
   gis2. ( \> f4 \! )
   d4 \p \> ( e f d8 a
   cis2. \! d4 )
@@ -388,7 +389,7 @@ SgMdFlautoI = \relative c''' {
   <<{g2}{s4 s8 s \stopTrillSpan}>> g8 ( d bes g )
   <<{aes'2}{s4 \startTrillSpan s8 s \stopTrillSpan}>> aes8 ( f! d aes )
 
-%{  \tag #'conductorScore {
+  %{  \tag #'conductorScore {
     <<{\once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1 ) % 0 -1 pour conductorScore
        \once \override TrillSpanner #'outside-staff-priority = #500
      gis'2 ^\markup {\tiny \natural}}{s4 \startTrillSpan s8 s \stopTrillSpan}>> d8 ( b gis d' )
@@ -398,9 +399,13 @@ SgMdFlautoI = \relative c''' {
        \once \override TrillSpanner #'outside-staff-priority = #500
      gis2 ^\markup {\tiny \natural}}{s4 \startTrillSpan s8 s \stopTrillSpan}>> d8 ( b gis d' )
   }%}
-  <<{\once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1 ) % 0 -1 pour conductorScore
-     \once \override TrillSpanner #'outside-staff-priority = #500
-     gis'2 ^\markup {\tiny \natural}}{s4 \startTrillSpan s8 s \stopTrillSpan}>> d8 ( b gis d' )
+  <<
+    {
+      \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1 ) % 0 -1 pour conductorScore
+      \once \override TrillSpanner #'outside-staff-priority = #500
+      gis'2 ^\markup {\tiny \natural}
+    }{s4 \startTrillSpan s8 s \stopTrillSpan}
+  >> d8 ( b gis d' )
 
   \mark \default
 
@@ -604,9 +609,9 @@ SgMdFlautoII = \relative c'' {
   d ) r r2
   \repeat unfold 16 R1
   r2 \once \override Voice.DynamicText #'extra-offset = #'(-2.5 . 1.5)
-    \once \override NoteColumn #'force-hshift = #1.1 b''8 \f b, b r
+  \once \override NoteColumn #'force-hshift = #1.1 b''8 \f b, b r
   r2 \once \override Voice.DynamicText #'extra-offset = #'(-2.5 . 1.5)
-    \once \override NoteColumn #'force-hshift = #1.1 b'8 \f b, b r
+  \once \override NoteColumn #'force-hshift = #1.1 b'8 \f b, b r
   \partcombineAutomatic
   c'8-> \fz a r4 fis'8-> \fz dis r4
   a'8-> \fz fis r4 c'8-> \fz a r4
@@ -748,12 +753,15 @@ SgMdFlautoII = \relative c'' {
   g (  bes! d fis ) g2 \startTrillSpan ~
   <<{g2}{s4 s8 s \stopTrillSpan}>> g8 ( d bes g )
   <<{aes'2 \aIIP}{s4 \startTrillSpan s8 s \stopTrillSpan}>> aes8 ( f! d aes )
-%  <<{gis'2 -\tweak TextScript #'outside-staff-priority #1000 -\tweak TextScript #'extra-offset #'(0 . -2) \aIIP }
-  <<{gis'2}
-    {\once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1 )
-     \once \override TrillSpanner #'outside-staff-priority = #500
-     s4 ^\markup {\tiny \natural} \startTrillSpan s8 s \stopTrillSpan
-  }>>
+  %  <<{gis'2 -\tweak TextScript #'outside-staff-priority #1000 -\tweak TextScript #'extra-offset #'(0 . -2) \aIIP }
+  <<
+    {gis'2}
+    {
+      \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1 )
+      \once \override TrillSpanner #'outside-staff-priority = #500
+      s4 ^\markup {\tiny \natural} \startTrillSpan s8 s \stopTrillSpan
+    }
+  >>
   d8 ( b gis d' )
 
   \mark \default
@@ -833,4 +841,3 @@ voiceSgMdFlautoIAII = \new Voice {
   \clef treble
   \partcombine \SgMdFlautoI \SgMdFlautoII
 }
-

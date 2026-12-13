@@ -30,5 +30,5 @@ r4 mi' mi' |
 fa' fa' fa' |
 mi'8 fa' sol'2 |
 sol'4 r2 |
-R2.*46 
+R2.*46
 r4

@@ -4,26 +4,42 @@
     {
       si16( dod') si( dod') si( dod') si( dod')
       <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) |
-      <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>) 
+      <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>) <fad' red'>( <sol' mi'>)
       <fad' red'> <sol' mi'> <fad' red'> <sol' mi'> <fad' red'> <sol' mi'> <fad' red'> <la' fad'> |
-      << { mid'16( fad') mid'16( fad') mid'( fad') mid'( fad') mid' fad' mid' fad' mid' fad' mid' fad' }
-         \\ { si8 si si si si si si si } >> |
-      << { fad'16( <sol'! mi'!>) fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>)
-           fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>) }
-         \\ { dod'8 dod' dod' dod' dod'4 r } >> |
+      <<
+        { mid'16( fad') mid'16( fad') mid'( fad') mid'( fad') mid' fad' mid' fad' mid' fad' mid' fad' }
+        \\ { si8 si si si si si si si }
+      >> |
+      <<
+        {
+          fad'16( <sol'! mi'!>) fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>)
+          fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>) fad'( <sol' mi'>)
+        }
+        \\ { dod'8 dod' dod' dod' dod'4 r }
+      >> |
       <fad' re'>8 <mi' dod'>16. <re' si>32 \clef "bass" << { dod'8. si16 si4 } \\ { lad8 fad <re fad>4 } >> r |
-      \clef "treble" si16( \p dod') si( dod') si( dod') si( dod') 
+      \clef "treble" si16( \p dod') si( dod') si( dod') si( dod')
       <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) <re' si>( <mi' dod'>) |
-      <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> 
+      <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'>
       <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> <fad' re'> <sol' mi'> |
-      << { <la' fad'> <si' sol'> <la' fad'> <si' sol'> <la' fad'> <si' sol'> <la' fad'> <si' sol'>
-           <do'' la'>( si') <do'' la'>( si') <do'' la'>( si') <do'' la'>( si') }
-         \\ { red'8 red' red' red' fad' fad' fad' fad' } >> |
-      << { <si' sol'>16 la' <si' sol'> la' <si' sol'> la' <si' sol'> la'
-           <si' sold'> <dod''! la'> <si' sold'> <dod'' la'> <si' sold'> <dod'' la'> <si' sold'> <dod'' la'> }
-         \\ { mi'8 mi' mi' mi' mi' mi' mi' mi' } >> |
-      << { <sold' si'>16 <lad' dod''> <sold' si'> <lad' dod''> <sold' si'> <lad' dod''> <sold' si'> <lad' dod''> }
-         \\ { mid'8 mid' mid' mid' } >>
+      <<
+        {
+          <la' fad'> <si' sol'> <la' fad'> <si' sol'> <la' fad'> <si' sol'> <la' fad'> <si' sol'>
+          <do'' la'>( si') <do'' la'>( si') <do'' la'>( si') <do'' la'>( si')
+        }
+        \\ { red'8 red' red' red' fad' fad' fad' fad' }
+      >> |
+      <<
+        {
+          <si' sol'>16 la' <si' sol'> la' <si' sol'> la' <si' sol'> la'
+          <si' sold'> <dod''! la'> <si' sold'> <dod'' la'> <si' sold'> <dod'' la'> <si' sold'> <dod'' la'>
+        }
+        \\ { mi'8 mi' mi' mi' mi' mi' mi' mi' }
+      >> |
+      <<
+        { <sold' si'>16 <lad' dod''> <sold' si'> <lad' dod''> <sold' si'> <lad' dod''> <sold' si'> <lad' dod''> }
+        \\ { mid'8 mid' mid' mid' }
+      >>
       <fad' lad' dod'>8 <fad' lad' dod'> <fad' lad' dod'> <fad' lad' dod'> |
       <fad' la' re'> <fad' la' re'> <fad' la' re'> <fad' la' re'>
       <sol'! re'' re'> <sol' re'' re'> <sol' re'' re'> <mi' la'> |

@@ -3,12 +3,12 @@
 IBasso = \relative c {
   \clef "bass"
   \key f \major
-  \time 2/4 
+  \time 2/4
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8) . (4))
-      ((1 . 16) . (4 4))
-    )))
+                                   (end . (
+                                            ((1 . 8) . (4))
+                                            ((1 . 16) . (4 4))
+                                            )))
 
   \set Score.skipBars = ##t
 
@@ -201,7 +201,7 @@ IBasso = \relative c {
   d4^\fermata r \bar "|."
 }
 
-IFigures = \context FiguredBass \figuremode { 
+IFigures = \context FiguredBass \figuremode {
   \partial 8 <_>8 |
   %1
   <_>2*6 |
@@ -210,7 +210,7 @@ IFigures = \context FiguredBass \figuremode {
   <_>2*9 |
   %17
   <_>8 <5 4> <3+> <_> |
-  <_>2*2 
+  <_>2*2
   %20
   <_>8 <5 4> <3> <_> | <_>2*2
   %23
@@ -236,4 +236,4 @@ IFigures = \context FiguredBass \figuremode {
   <_>2 | <_>8 <6 5> <_> <_> |
   %179
   <_>2*4
- }
+}

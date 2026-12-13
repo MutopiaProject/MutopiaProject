@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \lyricStaff \markup Cornelia. <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'up \global
       \cornelia \includeNotes #"cornelia"
     >> \includeLyrics #"cornelia-lyrics"
@@ -14,7 +14,7 @@
   >>
   \header {
     scene = "SCENA III."
-    scenedescr = \markup \center-align { 
+    scenedescr = \markup \center-align {
       \line { Giardino del serraglio, dove corrisponde quello delle fiere. }
       \line { \smallCaps Cornelia con picciola zappa nelle mani, che in coltivando fiori, epio \smallCaps Achilla. }
     }

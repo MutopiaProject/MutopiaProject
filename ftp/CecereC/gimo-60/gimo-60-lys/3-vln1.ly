@@ -11,10 +11,10 @@ IIIVlnI =  \relative c''' {
   % beams can start anywhere
   % separate triplet beams by default
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (3))
-    ((1 . 24) . (3 3 3))
-    ((1 . 32) . (12))
-  )))
+                                           ((1 . 8) . (3))
+                                           ((1 . 24) . (3 3 3))
+                                           ((1 . 32) . (12))
+                                           )))
 
   %1 page 19
   \times 2/3 {a16 gis fis} e8 e |
@@ -81,7 +81,7 @@ IIIVlnI =  \relative c''' {
   a b b, |
   e gis b |
   e, b' b |
-  a cis cis | 
+  a cis cis |
   e, b' b |
   a e cis |
   %81 page 27
@@ -97,7 +97,7 @@ IIIVlnI =  \relative c''' {
   a cis r |
   %91 page 28
   a4 dis,8 |
-  e gis b | 
+  e gis b |
   a cis a |
   e gis b |
   a cis a |

@@ -10,11 +10,11 @@ IIIVlnI =  \relative c'' {
   % Triplets are in groups of 3.
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (3))
-    ((1 . 16) . (6))
-    ((1 . 24) . (3 3 3))
-    ((1 . 32) . (12))
-  )))
+                                           ((1 . 8) . (3))
+                                           ((1 . 16) . (6))
+                                           ((1 . 24) . (3 3 3))
+                                           ((1 . 32) . (12))
+                                           )))
 
   %1 page 32
   \IIISharedA \IIISharedB \IIISharedC \IIISharedD \IIISharedE \IIISharedF
@@ -45,6 +45,3 @@ IIIVlnI =  \relative c'' {
   d8 d d |
   \IIISharedL \IIISharedM \IIISharedN \IIISharedO \IIISharedP \IIISharedQ
 }
-
-
-

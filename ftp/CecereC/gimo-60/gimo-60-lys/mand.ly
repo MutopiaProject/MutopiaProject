@@ -13,10 +13,10 @@ Instrument = "Mandolin"
 
   \header {piece = "Allegro ma non Presto" opus = "Gimo 60"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
 }
@@ -26,10 +26,10 @@ Instrument = "Mandolin"
 
   \header {piece = "Largo"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 66
-    }
+  }
 
 
 }
@@ -39,10 +39,10 @@ Instrument = "Mandolin"
 
   \header {piece = "Grazioso"}
   \layout {}
-  
+
   \midi {
     \tempo 4. = 48
-    }
+  }
 
 
 }

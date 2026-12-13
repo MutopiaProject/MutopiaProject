@@ -12,14 +12,14 @@ IViolinII =  \relative c'' {
   fis8 e16 d e8 d16 cis | \grace cis?8 d4 r | e4 e | e r | e e | e r |
   %17
   fis8 e16 d e8 d16 cis | a'8 g16 fis g8 fis16 e |
-  %19 
+  %19
   \grace e8 fis4 r16 a, b cis | d e fis g a fis e d |
   %21
   a' g fis e d a' d, c! | \grace c8 b4 r8 d |
   %23
   e16 c b c fis a g fis | g8 fis16 e d8 c | b32 c d8. \grace a8 g4 |
   %26
-  a32 b c8. \grace g8 fis4 |  g8[ b, c d] | g,4 r^\fermata | 
+  a32 b c8. \grace g8 fis4 |  g8[ b, c d] | g,4 r^\fermata |
   %29
   R2*7 |
   %36
@@ -36,14 +36,14 @@ IViolinII =  \relative c'' {
   %55
   R2*6 | r8  fis,[ fis fis] | r  e[ e e] |  d[ d d d] |  a[ a a a] |  a[ a a a] |  a[ a a a] |
   %67
-   d[ d d d] |  cis[ a' a a] |  d,[ d cis cis] | d fis16 a d4 | d, e |  fis8[ fis fis fis] |
+  d[ d d d] |  cis[ a' a a] |  d,[ d cis cis] | d fis16 a d4 | d, e |  fis8[ fis fis fis] |
   %73
-   fis[ fis fis fis] |  b[ b b b] |  d,[ e fis fis] | b, b''\f g fis16 e | fis8 b fis e16 d |
+  fis[ fis fis fis] |  b[ b b b] |  d,[ e fis fis] | b, b''\f g fis16 e | fis8 b fis e16 d |
   %78
   e8 cis'? e, d16 cis! | d b cis d e fis gis ais | b8 a4 g16 fis | g8 fis4 e8 |
   %82
   d cis16 d e8 cis! | d b' ais16 g! fis e |
-  %84 
+  %84
   d8 cis16 b cis4 | b4 d,16 c! b a | g4 r | R2*8 |
   %95
   r8  b'[\p g b] | r  b[ g b] | r  d[ b g] | r  e'[ c e] | r  e[ c e] | r  d[ b d] | r  d[ b d] |
@@ -56,5 +56,5 @@ IViolinII =  \relative c'' {
   %122
   g fis16 e d c b a | g'8 fis16 e d c b a | b8 a16 g a8 g16 fis |
   %125
-   g8[ b c d] | <g b, d,>4 r^\fermata
+  g8[ b c d] | <g b, d,>4 r^\fermata
 }

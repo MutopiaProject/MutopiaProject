@@ -13,12 +13,12 @@
 #(set-global-staff-size 20)
 
 \paper {
-    top-margin = 8\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #7      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.basic-distance = #20       %-pads music from copyright block
-    system-system-spacing.basic-distance = #18     %-dist. from system to the next one		
+  top-margin = 8\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #7      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.basic-distance = #20       %-pads music from copyright block
+  system-system-spacing.basic-distance = #18     %-dist. from system to the next one
 }
 
 \header {
@@ -38,12 +38,12 @@
   maintainer = "Maxime Sinclair"
   maintainerEmail = "maxime.sinclair at gmail.com"
 
- % Footer, tagline, and copyright blocks are included here for reference
- % and spacing purposes only.  There's no need to change these.
- % These blocks will be overridden by Mutopia during the publishing process.
- footer = "Mutopia-2015/08/13-2012"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  % Footer, tagline, and copyright blocks are included here for reference
+  % and spacing purposes only.  There's no need to change these.
+  % These blocks will be overridden by Mutopia during the publishing process.
+  footer = "Mutopia-2015/08/13-2012"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 mbreak = {
@@ -55,7 +55,7 @@ topphraseone = \relative c' {
   r aes bes aes f4 e |
   \tag #'firsttime { ees8\< }
   \tag #'secondtime { ees!8\< }
-    <c aes'>4 ees8 <des bes'>4 <d b'>\! |
+  <c aes'>4 ees8 <des bes'>4 <d b'>\! |
   \tag #'secondtime { \mbreak }
   <ees c'>\f f'8\> ees c aes f e\! |
   \tag #'firsttime { \mbreak }
@@ -75,7 +75,7 @@ topphraseone = \relative c' {
   f4 g8 aes bes aes  g f |
   \tag #'firsttime { \mbreak ees8\f }
   \tag #'secondtime { ees8 }
-    des ees e f fis g aes |
+  des ees e f fis g aes |
 }
 
 topphraseonealttwo = \relative c'' {
@@ -108,7 +108,7 @@ topphrasetwo = \relative c'' {
   <aes des aes'>->\ff <g des' g>2-> <f aes f'>4->|
   \tag #'firsttime { \mbreak <ees aes ees'>\> }
   \tag #'secondtime { <ees aes ees'>->\> }
-    r r2 |
+  r r2 |
   r8\! ees g <ees c'> ~ <ees c'> g <des bes'>4
 }
 
@@ -204,7 +204,7 @@ bottomphraseone = \relative c {
   <ees, ees'>_> <e e'>_> <f f'>_> <g g'>_> |
   \tag #'firsttime { <aes aes'> }
   \tag #'secondtime { <aes aes'>^> }
-    <ees' aes c> ees, <ees' g des'> |
+  <ees' aes c> ees, <ees' g des'> |
 
   aes,4 <ees' aes c> ees, <ees' aes c> |
   aes, <ees' aes c> ees, <ees' g des'> |
@@ -237,7 +237,7 @@ bottomphrasetwo = \relative c {
 
   \tag #'firsttime { <f f'> <ees ees'>2 <des des'>4 }
   \tag #'secondtime { <f f'>-> <ees ees'>2-> <des des'>4-> }
-   |
+  |
   <c c'> bes'8 c ~ c bes aes4 |
   <ees, ees'> <e e'> <f f'> <g g'> |
 }

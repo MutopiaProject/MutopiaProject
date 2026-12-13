@@ -23,4 +23,3 @@ instrument = "Horn in E"
     << \horn \outline >>
   }
 }
-

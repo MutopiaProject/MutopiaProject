@@ -177,7 +177,7 @@ SgMcCornoIII = \relative c'' {
   ees,2->  aes-> \< f4-. fis-. \!
   \override Rest #'extra-offset = #'(0 . 1)
   g4 \tweak #'staff-position #0 r \tweak #'staff-position #0 r
-    \tweak #'staff-position #0 r2 \tweak #'staff-position #0 r4
+  \tweak #'staff-position #0 r2 \tweak #'staff-position #0 r4
   \override MultiMeasureRest #'staff-position = #4
   \revert Rest #'extra-offset
   R1.
@@ -296,8 +296,10 @@ SgMcCornoIV = \relative c'{
   c,-. r r r2 g'4-.
   c-. \ff bes-. aes-. g-. f8 ( fis g4 )
   c4-. bes-. aes-. g-. f8 ( fis g4 )
-  <<{\once \override Tie #'outside-staff-priority = #200 c,,1. ~}
-    {\dynamicSpannerOff s4 \fp s \once \override DynamicLineSpanner #'outside-staff-priority = #150 s8 \dim s \!}>>
+  <<
+    {\once \override Tie #'outside-staff-priority = #200 c,,1. ~}
+    {\dynamicSpannerOff s4 \fp s \once \override DynamicLineSpanner #'outside-staff-priority = #150 s8 \dim s \!}
+  >>
   c1. \pp ~
   c ~
   c
@@ -438,7 +440,7 @@ SgMcCornoIV = \relative c'{
 
 voiceSgMcCornoIIIAIV = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corni (D)" III+IV}}
   \set Staff.shortInstrumentName = \markup {\center-column {"Cor. (F)" III+IV}}
@@ -446,4 +448,3 @@ voiceSgMcCornoIIIAIV = \new Voice {
   \clef treble
   \partcombine \SgMcCornoIII \SgMcCornoIV
 }
-

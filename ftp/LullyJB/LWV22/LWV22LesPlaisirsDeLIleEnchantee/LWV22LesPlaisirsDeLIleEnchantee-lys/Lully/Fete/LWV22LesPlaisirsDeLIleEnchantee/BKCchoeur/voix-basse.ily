@@ -14,4 +14,4 @@ r2 fa4. fa8 |
 sib,4 mib do4. do8 |
 fa4 fa re re |
 mib8. re16 ( do4 ) fa fa, |
-sib,2 
+sib,2

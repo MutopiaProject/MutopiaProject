@@ -5,17 +5,18 @@
 \include "Organ.ly"
 
 
-\score { \context StaffGroup = "duet" <<
-       \override Score.BarNumber   #'padding = #3
-       \ViolinStaff
-       \piano
-     >>
+\score {
+  \context StaffGroup = "duet" <<
+    \override Score.BarNumber   #'padding = #3
+    \ViolinStaff
+    \piano
+  >>
 
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
-\layout {}
+  \layout {}
 
 }

@@ -39,4 +39,4 @@ re''2 r8 sol''8 sol''8 mi''8 |
 do''4. do''8 si'8 si'16 do''16 si'8. do''16 |
 do''4. r16 do''16 do''8 do''8 sib'8 la'8 |
 sib'4. fa'16 fa'16 mi'8 mi'16 fa'16 mi'8. fa'16 |
-fa'2 
+fa'2

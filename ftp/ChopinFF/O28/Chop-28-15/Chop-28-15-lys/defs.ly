@@ -14,17 +14,17 @@ ohh = { \once\override NoteHead.transparent = ##t  }
 
 % hide note entirely (stem up)
 ohnu = {
-    \once\override NoteHead.transparent = ##t
-    \once\override Stem.transparent = ##t
-    \once\override Stem.direction = #1
-    \once\override Beam.transparent = ##t
+  \once\override NoteHead.transparent = ##t
+  \once\override Stem.transparent = ##t
+  \once\override Stem.direction = #1
+  \once\override Beam.transparent = ##t
 }
 % hide note entirely (stem down)
 ohnd = {
-    \once\override NoteHead.transparent = ##t
-    \once\override Stem.transparent = ##t
-    \once\override Stem.direction = #-1
-    \once\override Beam.transparent = ##t
+  \once\override NoteHead.transparent = ##t
+  \once\override Stem.transparent = ##t
+  \once\override Stem.direction = #-1
+  \once\override Beam.transparent = ##t
 }
 
 
@@ -72,8 +72,10 @@ beamFlattenA = \once \override Beam.damping = #+inf.0
 beamFlattenB = \once\override Beam.damping = #5
 
 %% labels
-txtSostenuto = \markup { \override #'( baseline-skip . 1.6 )
-                  \column { \bold \large "Sostenuto" 
-                            \line { \hspace #4 \italic "con espressione e semplice" }
-                  }
-} 
+txtSostenuto = \markup {
+  \override #'( baseline-skip . 1.6 )
+  \column {
+    \bold \large "Sostenuto"
+    \line { \hspace #4 \italic "con espressione e semplice" }
+  }
+}

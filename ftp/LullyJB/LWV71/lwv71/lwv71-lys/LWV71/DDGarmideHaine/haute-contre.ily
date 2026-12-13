@@ -33,4 +33,4 @@ re'4 re'4 fad'4 la'8. la'16 |
 re'4 re'8 sol'8 sol'4 sol'8. sol'16 |
 la'4 re''8. do''16 sib'4 sib'8 sib'8 |
 la'2 la'8 sol'16 la'16 la'8 mi'8 |
-fa'2. r2 
+fa'2. r2

@@ -17,4 +17,4 @@ re1 ~|
 re |
 re |
 dod |
-re2 re4 fad 
+re2 re4 fad

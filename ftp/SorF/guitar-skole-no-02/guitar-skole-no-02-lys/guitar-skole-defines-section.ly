@@ -114,12 +114,11 @@ myTextIncomplete = _\markup
 {
   "see original at http://www2.kb.dk/elib/noder/rischel/RiBS0213.pdf to correct errors past first line"
 }
-myTextRall =_\markup 
+myTextRall =_\markup
 {
   "rall."
 }
-myTextRit = _\markup 
+myTextRit = _\markup
 {
   "rit."
 }
-

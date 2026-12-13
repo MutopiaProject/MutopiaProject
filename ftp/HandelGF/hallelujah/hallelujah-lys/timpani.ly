@@ -2,12 +2,12 @@
 \include "header.ly"
 
 timpaniNotes =  \relative c {
- \set Score.skipBars = ##t   
- \clef bass
+  \set Score.skipBars = ##t
+  \clef bass
   \key d \major
-  
-  \time 4/4 
- 
+
+  \time 4/4
+
   R1*13|
   %14
   r2 r4 r8 a16 a |
@@ -15,7 +15,7 @@ timpaniNotes =  \relative c {
   d8 a r8 a16 a d8 a r8 a16 a |
   % 16
   d8 a16 a a8 a16 a d8 a r4 |
-  R1*2 | 
+  R1*2 |
   r2 r4 r8 d16 d |
   % 20
   d8 d r8 d16 d d8 d r8 d16 d |
@@ -26,11 +26,11 @@ timpaniNotes =  \relative c {
   R1*2 |
   r8 a16 a a8 a d d16 d a8 a16 a |
   % 26
-  d8 a d4. d8 a4 | 
+  d8 a d4. d8 a4 |
   r8 d8 d8. d16 a4 r8 a16 a |
   % 28
-  d8 d r8 d16 d a8 a r4 | 
-  R1 * 3 | 
+  d8 d r8 d16 d a8 a r4 |
+  R1 * 3 |
   r2 r8 d16 d d8 d |
   % 33
   d d16 d d8 d d4 r |
@@ -100,6 +100,5 @@ timpaniNotes =  \relative c {
   % 94
   d1 |
   \bar "|."
-  
-}
 
+}

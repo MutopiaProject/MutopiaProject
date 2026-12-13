@@ -28,4 +28,4 @@ mi,2 r4 mi |
 la2 dod |
 re r8 re |
 sol4 mi8 fa4 sol8 |
-do2 
+do2

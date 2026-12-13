@@ -12,4 +12,4 @@ mib'4 re'8. sib16 do'4 fa'8. mib'16 |
 re'4. la8 la8. si16 do'8. do'16 |
 do'2 re'8. fa'16 do'8. fa'16 |
 mib'4 re'8. sib16 do'4 fa'8. mib'16 |
-re'2 
+re'2

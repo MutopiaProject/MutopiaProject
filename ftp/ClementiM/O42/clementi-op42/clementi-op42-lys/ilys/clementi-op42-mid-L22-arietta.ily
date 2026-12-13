@@ -4,7 +4,8 @@
 
 % LESSON XXII. Arietta.
 
-\book {   \bookOutputName "clementi-op42-les22-arietta"
+\book {
+  \bookOutputName "clementi-op42-les22-arietta"
   \score {
     \unfoldRepeats \articulate
     \new PianoStaff <<

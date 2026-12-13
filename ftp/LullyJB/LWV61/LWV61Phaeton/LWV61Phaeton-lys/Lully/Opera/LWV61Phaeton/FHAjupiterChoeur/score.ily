@@ -19,9 +19,11 @@
     \new Staff \withLyrics <<
       \global \includeNotes "voix4"
     >> \includeLyrics "paroles4"
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  { s1 s2. s1 s2.*2 s1 s2.*2 \break }
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      { s1 s2. s1 s2.*2 s1 s2.*2 \break }
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

@@ -38,8 +38,10 @@ SgMbFlautoI = \relative c'' {
   r4
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {s4 * 0 -\tweak #'extra-offset #'(-1 . -2.5 )
-                                                      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -2.5 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   <<{f2 \f ~ f16 f ( a c )}{\stretchDynamicText s8 \f s8 \dim}>>
@@ -48,8 +50,10 @@ SgMbFlautoI = \relative c'' {
 
   f2 \pp ( e4.\<  c8 ) \!
   e2-> \> ( d8 ) \! r d8. \p \< ( bes'16 ) \!
-  <<{bes4. ( a8 ~ a g f16 e! f g}
-    {s2 \fz \dim s4 \> s8 s16 s \!}>>
+  <<
+    {bes4. ( a8 ~ a g f16 e! f g}
+    {s2 \fz \dim s4 \> s8 s16 s \!}
+  >>
   e8 ) r8 ees4. \p ( ees8 ~ ees16 d ees f
   d8 ) r des4 \pp ( ~ des8 des ~ des16 c des ees
   c8 ) r c4 \< ( b8 g f f' ) \!
@@ -180,7 +184,7 @@ SgMbFlautoI = \relative c'' {
     b,8 \bracketedP \<  ( c a'4 ) \! e8 \cresc ( f c'4 ) gis8 ( a d \f c )
   }
 
-  
+
   \dynamicLineSpannerStandard
   \time 2/4
   e8 ( \< [f g gis]) \!
@@ -217,8 +221,10 @@ SgMbFlautoII = \relative c'' {
   r4
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {s4 * 0 -\tweak #'extra-offset #'(-1 . -2.5 )
-                                                      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -2.5 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   \override DynamicLineSpanner #'staff-padding = #1.2

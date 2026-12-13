@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2017/02/15-1807"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2017/02/15-1807"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -50,13 +50,13 @@ upperVoice = \relative c' {
   r16 e[ a e] r e[ a e] r dis[ a' dis,] r dis[ a' dis,] |
   r16 e[ gis e] b'[ gis e' b] gis'_!^\markup{"IV"} [ e_!\2 b'( gis)] e_!\2[ b'( gis) e_!\2] |
   r16^\markup{"I"} e,[ a e] c'[ a e' c]
-    \slurUp \stemDown
-    a'-!^\markup{"V"} [ e-!\2 c'( a)] e-!\2[ c'( a) e-!\2] |
-    \slurDown \stemUp
+  \slurUp \stemDown
+  a'-!^\markup{"V"} [ e-!\2 c'( a)] e-!\2[ c'( a) e-!\2] |
+  \slurDown \stemUp
   r16 e,[ gis e] b'[ gis e' b]
-    \slurUp \stemDown
-    gis'-!^\markup{"IV"} [ e-!\2 b'( gis)] e-!\2[ b'( gis) e-!\2] |
-    \slurDown \stemUp
+  \slurUp \stemDown
+  gis'-!^\markup{"IV"} [ e-!\2 b'( gis)] e-!\2[ b'( gis) e-!\2] |
+  \slurDown \stemUp
   r16^\markup{"I"} e,[ a e] c'[ a e' c] a'_!^\markup{"V"} [ e_!\2 c'( a)] e_!\2[ c'( a) e_!\2] |
   % markup to first position added by me
   r16^\markup{"I"} gis,[ b e] r a,[ c e] r gis,[ b e] r a,[ c e] |
@@ -128,14 +128,14 @@ lowerVoice = \relative c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "guitar tab"
     <<
       \clef moderntab
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

@@ -28,7 +28,7 @@ combinedPublicationName = "Full Score"
 
 %%----------------Movement-specific variables
 thisTempoMovI = "Lento affettuoso"
-thisTempoMovII = "Allegro" 
+thisTempoMovII = "Allegro"
 thisTempoMovIII = "Largo sostenuto"
 thisTempoMovIV = "Allegro"
 
@@ -59,5 +59,3 @@ thisClefInstrI = \clef treble
 thisClefInstrII = \clef treble
 thisClefInstrIII = \clef "G_8"
 thisClefInstrIV = \clef bass
-
-

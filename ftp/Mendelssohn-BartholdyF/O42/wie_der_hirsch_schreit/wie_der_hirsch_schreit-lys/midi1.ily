@@ -1,5 +1,5 @@
 \version "2.18.0"
 
 \midi {
-	\tempo 4 = 160
+  \tempo 4 = 160
 }

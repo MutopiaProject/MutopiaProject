@@ -102,7 +102,7 @@ violaFourthMov =  \relative es' {
   | es r r des
   | \stemUp c( bes as g) \stemNeutral
   | f f'( g as8 bes)
-  | c1 
+  | c1
 
   % 80
   | f,2. d4-.\p

@@ -43,37 +43,37 @@ voice = \relative c' {
   bes,2. bes4 f4. a8 c2 |
   c2 r4 c8 c c4 c8 c c2~ |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   c4 e g4. d8 c2 c |
   r4 c bes a g2 g |
   r8 g g bes a4. g8 d'2 d |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   r8 d d d d4. d8 d4. f8 e4. d8 |
   d2 d4 a'4~ a2 r4 f |
   f4 f8 f bes,4. bes8 f4. a8 c2 |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   c2 c4 c8 c c2~ c8 c c e |
   g4. d4 c2 c r8 c bes a |
   g2 g4 g bes a8 g d'2 |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   d2 r4 d8 d d4 d8 d d4 f |
   e4. d8 d2 d r8 a' a4~ |
   a8 a a g bes4 f2 f8. g8 g2 |
 
-    \barNumberCheck 16
+  \barNumberCheck 16
 
   g2 r8 c, c c c4. c8 c4~ c8 e |
   g4. d8 c2 c r4 c |
   c8 c bes a g4. bes8 a4. g8 d'2 |
 
-    \barNumberCheck 19
+  \barNumberCheck 19
 
   d2 a' a r4 cis,!4 |
   cis!4 cis!8 cis! d2 d r4 d |
@@ -110,37 +110,37 @@ organ = \relative c {
   bes,1 f2 c'~ |
   c2 c~ c1 |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   a2 g c1~ |
   c1 g |
   g1 d' |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   d1~ d2 a2 |
   d1 f1~ |
   f2 bes, f c' |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   c1~ c2 a |
   g2 s8 c1 c2 |
   g1~ g2 d'~ |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   d2~ d1~ d2 |
   a2 d1 f2~ |
   f2 bes, f s16 c'2~ |
 
-    \barNumberCheck 16
+  \barNumberCheck 16
 
   c2~ c~ c a |
   g2 c1~ c2~ |
   c2 g1 d'2~ |
 
-    \barNumberCheck 19
+  \barNumberCheck 19
 
   d2~ d1 cis2~ |
   cis2 d1~ d2~ |

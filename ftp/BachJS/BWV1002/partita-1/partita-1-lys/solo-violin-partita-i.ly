@@ -2,7 +2,7 @@
 \include "header.ly"
 
 \paper {
-	line-width = 180.\mm
+  line-width = 180.\mm
 }
 
 I = "1-" + \instr + ".ly"

@@ -49,15 +49,17 @@ violinOneMvtI = \relative c'''
     \crescTextCresc
     <bes bes,> bes,16\< bes c c d d ees ees |
     \crescHairpin
-    \tremolos #16 {f8 g aes bes c d |
-    ees2.\ff |
-    ees2. |
-    ees2. |
-    ees2 ees4\sf |
-    ees2. |
-    ees2 ees4\sf |
-    ees2. |
-    e2.} |
+    \tremolos #16 {
+      f8 g aes bes c d |
+      ees2.\ff |
+      ees2. |
+      ees2. |
+      ees2 ees4\sf |
+      ees2. |
+      ees2 ees4\sf |
+      ees2. |
+      e2.
+    } |
     f4 r r |
     R2.*2 |
     r4 ees4.(\p ees,8) |
@@ -88,14 +90,16 @@ violinOneMvtI = \relative c'''
     bes'8-. bes,16( c) bes8-. bes'-. c-. c,-. |
     d'8-. d,-. d'-. d,-. ees'-. ees,-. |
     e' e, f' f, fis' fis, |
-    \tremolos #16 {g'8 fis g fis f d |
-    ees8 d f ees d c |
-    bes f g a bes c |
-    d ees e f ees d |
-    c d ees d c bes |
-    a bes c bes a g |
-    f\ff e ees d c bes |
-    a g f ees d c} |
+    \tremolos #16 {
+      g'8 fis g fis f d |
+      ees8 d f ees d c |
+      bes f g a bes c |
+      d ees e f ees d |
+      c d ees d c bes |
+      a bes c bes a g |
+      f\ff e ees d c bes |
+      a g f ees d c
+    } |
     bes4 r r |
     R2.*3 |
     r4 ees'4-.(\p ees-.) |
@@ -125,14 +129,18 @@ violinOneMvtI = \relative c'''
     bes-. d-.\sf f,-. |
     c'-. ees-.\sf f,-. |
     a-. c-.\sf f,-. |
-    \tremolos #8 {<f' f,>2.\ff |
-    \repeat unfold 3 {<f f,>2. |} }
-    \tremolos #16 {f8 cis d a bes e, |
-    f cis d a bes aes |
-    g b c\sf bes a cis |
-    d\sf c bes d ees\sf d |
-    c e f\sf ees d fis |
-    g a bes b c cis} |
+    \tremolos #8 {
+      <f' f,>2.\ff |
+      \repeat unfold 3 {<f f,>2. |}
+    }
+    \tremolos #16 {
+      f8 cis d a bes e, |
+      f cis d a bes aes |
+      g b c\sf bes a cis |
+      d\sf c bes d ees\sf d |
+      c e f\sf ees d fis |
+      g a bes b c cis
+    } |
     d4-. <c d, d,>-. <bes d, d,>-. |
     r4-. <aes b, d,>-. <g c, ees,>-. |
     r4-. <bes c, e,>-. <a c, f,>-. |
@@ -151,8 +159,10 @@ violinOneMvtI = \relative c'''
     d8 fis,(\< g b c d |
     \crescHairpin
     ees fis g ees d c) |
-    \tremolos #16 {bes8 d f bes d f |
-    f2.\ff} |
+    \tremolos #16 {
+      bes8 d f bes d f |
+      f2.\ff
+    } |
     \repeat unfold 3 {<bes, bes,>4-.\f r r |}
     <bes bes,>4-. <bes bes,>-. <bes bes,>-. |
     <bes bes,>2-.(\fp f4 |
@@ -231,20 +241,26 @@ violinOneMvtI = \relative c'''
   <d d,>8 <d d,>4 <d d,> <d d,>8~ |
   <d d,>8 <d d,>4 <d d,> <d d,>8 |
   <d d,>4.\p d,16 d b b g g |
-  c4. \tremolos #16 {ees8 c g |
-  d'\< f d g, d' f |
-  d g, d' f d g,} |
+  c4. \tremolos #16 {
+    ees8 c g |
+    d'\< f d g, d' f |
+    d g, d' f d g,
+  } |
   e'4.\p \tremolos #16 {g8 e c} |
-  f4. \tremolos #16 {aes8 f c |
-  g'\< bes g c, g' bes |
-  \crescHairpin
-  g c, g' bes g c, |
-  a'\f c a f a c |
-  bes des bes f bes des |
-  g, bes g ees g bes |
-  aes c aes ees aes c} |
-  aes16\ff des des des \tremolos #16 {des2 |
-  d2.} |
+  f4. \tremolos #16 {
+    aes8 f c |
+    g'\< bes g c, g' bes |
+    \crescHairpin
+    g c, g' bes g c, |
+    a'\f c a f a c |
+    bes des bes f bes des |
+    g, bes g ees g bes |
+    aes c aes ees aes c
+  } |
+  aes16\ff des des des \tremolos #16 {
+    des2 |
+    d2.
+  } |
   ees4 r r |
   ees,,2.~\sfp |
   ees8 g-. aes-. bes-. c-. des-. |
@@ -329,28 +345,30 @@ violinOneMvtI = \relative c'''
   b( e dis |
   e8) e,(\< g f e d) |
   \crescHairpin
-  \tremolos #16 {c2\f e4 |
-  c2 g4 |
-  c e g |
-  c,2 g4 |
-  c e g |
-  c e g\sf |
-  g8 f d b g f |
-  d f d b g b |
-  c4 ees g |
-  c4 ees g\sf |
-  g8 f d b g f |
-  d f d b g b |
-  c4 ees g |
-  aes2\sf c,4 |
-  des f a |
-  bes2\sf d,4 |
-  ees g bes |
-  ees g bes\sf |
-  bes8 aes f d bes aes |
-  f aes f d bes d |
-  ees4\ff ges bes |
-  ees4 ges bes} |
+  \tremolos #16 {
+    c2\f e4 |
+    c2 g4 |
+    c e g |
+    c,2 g4 |
+    c e g |
+    c e g\sf |
+    g8 f d b g f |
+    d f d b g b |
+    c4 ees g |
+    c4 ees g\sf |
+    g8 f d b g f |
+    d f d b g b |
+    c4 ees g |
+    aes2\sf c,4 |
+    des f a |
+    bes2\sf d,4 |
+    ees g bes |
+    ees g bes\sf |
+    bes8 aes f d bes aes |
+    f aes f d bes d |
+    ees4\ff ges bes |
+    ees4 ges bes
+  } |
   ees8\fp bes,4 bes bes8~ |
   bes bes4 bes bes8~ |
   bes bes'4 bes bes8~ |
@@ -371,38 +389,40 @@ violinOneMvtI = \relative c'''
   bes8 bes4 bes bes8~ |
   bes8 bes4 bes bes8~ |
   bes8 bes4 bes bes8 |
-  \tremolos #16 {<bes d,>2.\p |
-  <bes d,>2. |
-  <bes d,>2. |
-  bes4\sfp d f |
-  <bes, ees,>2. |
-  <bes ees,>2. |
-  <bes ees,>2. |
-  bes4\sfp ees ges |
-  aes,2. |
-  aes2. |
-  aes2. |
-  aes4\sfp ees' ges |
-  aes,2. |
-  aes2. |
-  aes2. |
-  des4\sfp f aes |
-  \crescTextCresc
-  bes,2.\< |
-  \crescHairpin
-  bes2. |
-  bes2. |
-  f'4\sf aes bes |
-  \crescTextSempreCresc
-  <bes, ees,>2.\< |
-  \crescHairpin
-  <bes ees,>2. |
-  <bes ees,>2. |
-  ees4\sf ges bes |
-  <ces ces,>2.\ff |
-  <ces ces,>2. |
-  <ces ces,>2. |
-  <ces ces,>2.} |
+  \tremolos #16 {
+    <bes d,>2.\p |
+    <bes d,>2. |
+    <bes d,>2. |
+    bes4\sfp d f |
+    <bes, ees,>2. |
+    <bes ees,>2. |
+    <bes ees,>2. |
+    bes4\sfp ees ges |
+    aes,2. |
+    aes2. |
+    aes2. |
+    aes4\sfp ees' ges |
+    aes,2. |
+    aes2. |
+    aes2. |
+    des4\sfp f aes |
+    \crescTextCresc
+    bes,2.\< |
+    \crescHairpin
+    bes2. |
+    bes2. |
+    f'4\sf aes bes |
+    \crescTextSempreCresc
+    <bes, ees,>2.\< |
+    \crescHairpin
+    <bes ees,>2. |
+    <bes ees,>2. |
+    ees4\sf ges bes |
+    <ces ces,>2.\ff |
+    <ces ces,>2. |
+    <ces ces,>2. |
+    <ces ces,>2.
+  } |
   <ces ces,>4 r r |
   R2.*2 |
   ces,,4(\f ees ges) |
@@ -418,22 +438,28 @@ violinOneMvtI = \relative c'''
   r r bes |
   r r bes |
   r r bes |
-  \tremolos #16 {ces'2.\pp^\arco |
-  ces} |
+  \tremolos #16 {
+    ces'2.\pp^\arco |
+    ces
+  } |
   r4 r bes,^\pizz
   r r bes |
-  \tremolos #16 {bes'2.\pp^\arco |
-  bes} |
+  \tremolos #16 {
+    bes'2.\pp^\arco |
+    bes
+  } |
   r4 r bes,^\pizz
   r r bes |
-  \tremolos #16 {ces'2.\pp^\arco |
-  ces |
-  bes |
-  bes |
-  bes\ppp |
-  bes |
-  d\f |
-  <aes' bes,>2.\ff} |
+  \tremolos #16 {
+    ces'2.\pp^\arco |
+    ces |
+    bes |
+    bes |
+    bes\ppp |
+    bes |
+    d\f |
+    <aes' bes,>2.\ff
+  } |
   <g bes, ees, g,>4 r r |
   R2.*3 |
   \crescTextCresc
@@ -444,12 +470,14 @@ violinOneMvtI = \relative c'''
   f~)\p |
   f4( e d) |
   \afterGrace e2.(\trill {d16[ e])} |
-  f8 c, \tremolos #8 {c2 |
-  \repeat unfold 5 {c2. |}
-  \crescTextCresc
-  c\< |
-  \crescHairpin
-  c } |
+  f8 c, \tremolos #8 {
+    c2 |
+    \repeat unfold 5 {c2. |}
+    \crescTextCresc
+    c\< |
+    \crescHairpin
+    c
+  } |
   des2(\p f4 |
   des2 aes4) |
   des r aes'^\pizz |
@@ -461,32 +489,34 @@ violinOneMvtI = \relative c'''
   \dimTextDecresc
   ees)\> ees4 ees ees8 |
   \dimHairpin
-  d16\pp <aes' bes,> <aes bes,> <aes bes,> \tremolos #16 {<aes bes,>2 |
-  <aes bes,>2. |
-  <aes bes,>\< |
-  \crescHairpin
-  <aes bes,> |
-  <aes bes,>2\< bes8 c |
-  d ees f g aes d, |
-  ees2\f g4 |
-  ees2 bes4 |
-  ees g bes |
-  ees,2 e4\sf |
-  f aes c |
-  f,2 fis4 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  g\piuF bes des |
-  aes c ees |
-  aes, d f |
-  aes2. |
-  g2\ff g4\sf |
-  g2 g4\sf |
-  g2. |
-  g2 g4\sf |
-  g2. |
-  g2 g4\sf |
-  g8 f e f g f |
-  f ees d ees f ees } |
+  d16\pp <aes' bes,> <aes bes,> <aes bes,> \tremolos #16 {
+    <aes bes,>2 |
+    <aes bes,>2. |
+    <aes bes,>\< |
+    \crescHairpin
+    <aes bes,> |
+    <aes bes,>2\< bes8 c |
+    d ees f g aes d, |
+    ees2\f g4 |
+    ees2 bes4 |
+    ees g bes |
+    ees,2 e4\sf |
+    f aes c |
+    f,2 fis4 |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    g\piuF bes des |
+    aes c ees |
+    aes, d f |
+    aes2. |
+    g2\ff g4\sf |
+    g2 g4\sf |
+    g2. |
+    g2 g4\sf |
+    g2. |
+    g2 g4\sf |
+    g8 f e f g f |
+    f ees d ees f ees
+  } |
   d4 r r |
   R2.*2 |
   r4 f,4.(\p aes,8) |
@@ -517,16 +547,18 @@ violinOneMvtI = \relative c'''
   ees'-. ees,16( f) ees8-. ees'-. f-. f,-. |
   g'-. g,-. g'-. g,-. aes'-. aes,-. |
   a'-. a,-. bes'-. bes,-. b'-. b,-. |
-  \tremolos #16 {c' b c b c g |
-  aes g bes aes g f |
-  ees bes c d ees f |
-  g aes a bes aes g |
-  \crescTextCresc
-  f\< g aes g f ees |
-  \crescHairpin
-  d ees f ees d c |
-  bes\ff a' aes g f ees |
-  d c bes aes g f } |
+  \tremolos #16 {
+    c' b c b c g |
+    aes g bes aes g f |
+    ees bes c d ees f |
+    g aes a bes aes g |
+    \crescTextCresc
+    f\< g aes g f ees |
+    \crescHairpin
+    d ees f ees d c |
+    bes\ff a' aes g f ees |
+    d c bes aes g f
+  } |
   ees4 r r |
   R2.*3 |
   r4 aes-.(\p aes-.) |
@@ -556,14 +588,16 @@ violinOneMvtI = \relative c'''
   ees-. g-.\sf bes,-. |
   f'-. aes-.\sf bes,-. |
   d-. f-.\sf bes,-. |
-  \tremolos #16 {<bes' bes,>2.\ff |
-  \repeat unfold 3 {<bes bes,> |}
-  bes8 d ees d ees a, |
-  bes fis g d ees des |
-  c e f\sf ees d fis |
-  g\sf f ees g aes\sf g |
-  f a bes\sf aes g b |
-  c d ees e f fis } |
+  \tremolos #16 {
+    <bes' bes,>2.\ff |
+    \repeat unfold 3 {<bes bes,> |}
+    bes8 d ees d ees a, |
+    bes fis g d ees des |
+    c e f\sf ees d fis |
+    g\sf f ees g aes\sf g |
+    f a bes\sf aes g b |
+    c d ees e f fis
+  } |
   g4-. <d f, g,>-.\ff <c ees, g,>-. |
   r <bes des, ees,>-. <aes c, ees,>-. |
   r <c ees, f,>-. <bes d, f,>-. |
@@ -582,8 +616,10 @@ violinOneMvtI = \relative c'''
   g8 b,(\< c e f g |
   \crescHairpin
   aes b c aes g f) |
-  \tremolos #16 {ees8 g bes2 |
-  bes2.\ff } |
+  \tremolos #16 {
+    ees8 g bes2 |
+    bes2.\ff
+  } |
   ees,4\f r r |
   <ees' ees,>\f r r |
   <ees ees,>\f r r |
@@ -595,8 +631,10 @@ violinOneMvtI = \relative c'''
   des2(\f f4 |
   des2 aes4) |
   des2.~\p | des |
-  \tremolos #16 {c2\ff e4 |
-  c2 g4 } |
+  \tremolos #16 {
+    c2\ff e4 |
+    c2 g4
+  } |
   c2.~\p | c~\> | c4 r r |
   \dimHairpin
   R2. |
@@ -640,23 +678,29 @@ violinOneMvtI = \relative c'''
   r8 ges16( f) \repeat tremolo 4 g8^\staccatoFour |
   r8 f16( ees) \repeat tremolo 4 f8^\staccatoFour |
   r8 f16( ees) \repeat tremolo 4 f8^\staccatoFour |
-  f16\pp bes, bes bes \tremolos #16 {bes2 |
-  bes2. |
-  <bes d,>2. |
-  <bes d,>2 <b d,>4 |
-  \repeat unfold 3 {<c ees,>2. |}
-  <c ees,>2 <cis ees,>4 |
-  <d d,>2. |
-  <d f,>2. |
-  <ees g,>2. |
-  <ees g,>2. } |
+  f16\pp bes, bes bes \tremolos #16 {
+    bes2 |
+    bes2. |
+    <bes d,>2. |
+    <bes d,>2 <b d,>4 |
+    \repeat unfold 3 {<c ees,>2. |}
+    <c ees,>2 <cis ees,>4 |
+    <d d,>2. |
+    <d f,>2. |
+    <ees g,>2. |
+    <ees g,>2.
+  } |
   \crescTextCresc
-  ees16\< ges ges ges \tremolos #16 {ges2 |
-  ges2. | ges |
-  ges4 f ees } |
-  <d f,>16 aes'\< aes aes \tremolos #16 {aes2 |
-  \dimTextDecresc
-  aes2. | aes\> | aes } |
+  ees16\< ges ges ges \tremolos #16 {
+    ges2 |
+    ges2. | ges |
+    ges4 f ees
+  } |
+  <d f,>16 aes'\< aes aes \tremolos #16 {
+    aes2 |
+    \dimTextDecresc
+    aes2. | aes\> | aes
+  } |
   \dimHairpin
   g8 g(\p fis g aes g) |
   r ees( d ees f ees) |
@@ -686,18 +730,20 @@ violinOneMvtI = \relative c'''
   bes8 <bes bes,>4 <bes bes,> <bes bes,>8~ |
   \repeat unfold 6 {<bes bes,> <bes bes,>4 <bes bes,> <bes bes,>8~ |}
   <bes bes,> <bes bes,> c c d d |
-  \tremolos #16 {<ees ees,>2.\f |
-  \repeat unfold 3 {<ees ees,>2. |}
-  \repeat unfold 4 {<d d,>2. |}
-  e | e |
-  f\sf |
-  fis\sf |
-  g\sf |
-  aes |
-  g |
-  f |
-  ees\ff |
-  d } |
+  \tremolos #16 {
+    <ees ees,>2.\f |
+    \repeat unfold 3 {<ees ees,>2. |}
+    \repeat unfold 4 {<d d,>2. |}
+    e | e |
+    f\sf |
+    fis\sf |
+    g\sf |
+    aes |
+    g |
+    f |
+    ees\ff |
+    d
+  } |
   ees4\p r r |
   << ees,~ {s4\< s\> s\!} >> |
   ees4( bes') bes-.( |
@@ -712,12 +758,13 @@ violinOneMvtI = \relative c'''
   aes4 d2~\f |
   d4 f2\f |
   aes2\f aes4\f |
-  aes4 \tremolos #16 {d,,,\ff bes |
-  f' bes, bes' |
-  bes, d' bes, |
-  f'' bes,, bes''} |
+  aes4 \tremolos #16 {
+    d,,,\ff bes |
+    f' bes, bes' |
+    bes, d' bes, |
+    f'' bes,, bes''
+  } |
   g4 r r |
   <g bes, ees, g,> r r |
   <ees, g,> r r | \bar "|."
 }
-

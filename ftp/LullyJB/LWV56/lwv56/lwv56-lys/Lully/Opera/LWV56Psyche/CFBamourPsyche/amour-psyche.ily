@@ -5,7 +5,7 @@
   mi'8 mi'8 r8 sol'8 do'8 do'8 do'8 mi'8 |
   la8 la8 re'4. re'8 re'8 dod'8 |
   re'4 r16 la16 la16 si16 do'8 do'16 mi'16 do'8 do'16 si16 |
-  si4 si4 
+  si4 si4
 }
 \psycheMark {
   r4 mi''4 |
@@ -27,7 +27,7 @@
   la'4 la'8 r8 do''8 do''16 do''16 do''8 do''8 |
   fa''8 mi''8 re''8 do''8 si'8 la'8 |
   sold'8 sold'8 si'16 si'16 si'16 do''16 la'4 la'8 sold'8 |
-  la'4 
+  la'4
 }
 \amourMark {
   r8 do'8 dod'8 dod'8 dod'8 dod'8  |
@@ -38,15 +38,15 @@
   dod'8 dod'8 r16 la16 la16 la16 re'8 mi'8  |
   fa'8 la'16 sol'16 fa'8 fa'16 mi'16 re'8 do'8  |
   si4 si4 r4 si8 do'8  |
-  la8 la8 
+  la8 la8
 }
 \psycheMark {
   r16 do''16 do''16 mi''16 do''8 do''8 do''8 si'8 |
-  si'8 
+  si'8
 }
 \amourMark {
   si8 mi'8 mi'8 dod'8 dod'8 red'8 mi'8 |
-  red'4 red'4 
+  red'4 red'4
 }
 \psycheMark {
   r8 si'8 si'8 si'8 |
@@ -57,7 +57,7 @@
   si8 si8 si8 si8 do'8 do'8 |
   la8 la8 r8 do'16 do'16 fa'8 fa'16 la16 |
   si8 si8 do'8. re'16 re'8. do'16 |
-  do'8 
+  do'8
 }
 \psycheMark {
   r16 mi'16 mi'16 mi'16 mi'16 mi'16 la'8 la'8 la'8 mi'8 |
@@ -84,7 +84,7 @@
   la'2 r4 do''4 |
   r8 do''8 do''8 do''16 do''16 la'8 la'16 la'16 fad'8 fad'16 sol'16 |
   sol'8 sol'16 si'16 si'16 si'16 si'16 re''16 sol'8 sol'16 la'16 fa'8 fa'16 mi'16 |
-  mi'4 
+  mi'4
 }
 \amourMark {
   r16 do'16 do'16 do'16 sol4 sol8 sol16 do'16 |

@@ -16,7 +16,7 @@
       \includeFigures "chiffres"
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
     \context { \RemoveEmptyStaffContext }
   }

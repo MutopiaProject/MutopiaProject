@@ -3,12 +3,13 @@
 
 % LESSON XXXIV. Andante with Variations by Cramer. (Variation 1)
 
-\book {   \bookOutputName "clementi-op42-les34-cramer-v2"
+\book {
+  \bookOutputName "clementi-op42-les34-cramer-v2"
   \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIVUpperC
-		    \new Staff = "lower" \LessonXXXIVLowerC
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXIVUpperC
+      \new Staff = "lower" \LessonXXXIVLowerC
+    >>
+    \midi { }
   }
 }

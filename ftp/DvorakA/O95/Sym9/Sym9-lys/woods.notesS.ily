@@ -184,8 +184,8 @@ fluteIImS = \relative c''' {
   \cueWhile "violin1mS" "strings" #DOWN R2.*4
   \cueWhile "violin1mS" "strings" #UP {
     R2.*5
-  r4
-} b'8\ff b b4 |
+    r4
+  } b'8\ff b b4 |
   e, e r |
   r g-. b-. |
   g8( fs e4) r |
@@ -250,14 +250,18 @@ fluteIImS = \relative c''' {
   R2.*12
   \barNumberCheck#FourmS
   R2.*15
-  << \tag #'part {
-    \cueWhile "flute1mS" "flute I" #UP {s2. s2 }
-    \cueWhile "oboe1mS" "oboe I" #UP {s4 s2}
-    \cueWhile "violin1mS" "violin" #UP {s4 s2.*3
-    \context CueVoice {s4 s4\stopSlurSpan } }
-  } {
-    R2.*6 r4 r
-  } >> c,4\p |
+  <<
+    \tag #'part {
+      \cueWhile "flute1mS" "flute I" #UP {s2. s2 }
+      \cueWhile "oboe1mS" "oboe I" #UP {s4 s2}
+      \cueWhile "violin1mS" "violin" #UP {
+        s4 s2.*3
+        \context CueVoice {s4 s4\stopSlurSpan }
+      }
+    } {
+      R2.*6 r4 r
+    }
+  >> c,4\p |
   c4. c8 e-. r |
   e4. e8 g-. r |
   g2.~ |
@@ -344,12 +348,14 @@ oboeImS = \relative c'' {
   e,-. e-. r |
   r fs-. a-. |
   g8( fs e4) r R2.*12
-  << {
-    \cueWhile "violin1mS" "strings" #DOWN s2.*4
-    \cueWhile "violin1mS" "strings" #UP {s2.*5 s4}
-  } {
-    R2.*9 r4
-  } >> b'8\ff b b4 |
+  <<
+    {
+      \cueWhile "violin1mS" "strings" #DOWN s2.*4
+      \cueWhile "violin1mS" "strings" #UP {s2.*5 s4}
+    } {
+      R2.*9 r4
+    }
+  >> b'8\ff b b4 |
   e, e r |
   r g-. b-. |
   g8( fs e4) r |
@@ -414,13 +420,15 @@ oboeImS = \relative c'' {
   R2.*10
   \barNumberCheck#FourmS
   R2.*11 \partcombineSoloI
-  << \tag#'part {
-    \cueWhile "violamS" "viola" #DOWN
-    \context CueVoice { s2.*4 s4 s4\stopSlurSpan }
-    \trCueWhile "flute1mS" "flute I 8va" #UP c { s4 s2 }
-  } {
-    R2.*5 r4 r4
-  } >> af4(\p | g b,) r | R2.*3 \partcombineAutomatic
+  <<
+    \tag#'part {
+      \cueWhile "violamS" "viola" #DOWN
+      \context CueVoice { s2.*4 s4 s4\stopSlurSpan }
+      \trCueWhile "flute1mS" "flute I 8va" #UP c { s4 s2 }
+    } {
+      R2.*5 r4 r4
+    }
+  >> af4(\p | g b,) r | R2.*3 \partcombineAutomatic
   r4 r c4\p |
   c4. c8 e-. r |
   e4. e8 g-. r |
@@ -503,13 +511,15 @@ oboeIImS = \relative c'' {
   e2. |
   b8 b b2~ |
   b2. R2.*28
-  << { R2.*9 r4 } {
-    \cueWhile "violin1mS" "strings" #DOWN s2.*4
-    \cueWhile "violin1mS" "strings" #UP s2.*4
-    \trCueWhile "violin1mS" "strings 8va" #UP c {
-      s2. s4
+  <<
+    { R2.*9 r4 } {
+      \cueWhile "violin1mS" "strings" #DOWN s2.*4
+      \cueWhile "violin1mS" "strings" #UP s2.*4
+      \trCueWhile "violin1mS" "strings 8va" #UP c {
+        s2. s4
+      }
     }
-  } >> b8\ff b b4 |
+  >> b8\ff b b4 |
   e, e r |
   r g-. b-. |
   g8( fs e4) r |
@@ -572,13 +582,15 @@ oboeIImS = \relative c'' {
   R2.*10
   \barNumberCheck#FourmS
   R2.*16
-  << \tag #'part {
-    \cueWhile "oboe1mS" "oboe I" #UP { s2. s2 }
-    \cueWhile "violin1mS" "violin" #UP
-    \context CueVoice { s4 s2.*3 s4 s\stopSlurSpan }
-  } {
-    R2.*5 r4 r
-  } >> c4\p |
+  <<
+    \tag #'part {
+      \cueWhile "oboe1mS" "oboe I" #UP { s2. s2 }
+      \cueWhile "violin1mS" "violin" #UP
+      \context CueVoice { s4 s2.*3 s4 s\stopSlurSpan }
+    } {
+      R2.*5 r4 r
+    }
+  >> c4\p |
   c4. c8 c-. r |
   c4. c8 e-. r |
   c2.~ |
@@ -971,12 +983,14 @@ bassoonImS = \relative c' {
   R2.*4
   \barNumberCheck#FourmS
   R2.*3\partcombineSoloI
-  << {
-    \trCueWhile "flute1mS" "flute 15ma" #UP c, {s2. s2}
-    \trCueWhile "clarinet1mS" "clarinet 8va" #UP c {s4 s2.}
-  } {
-    R2.*3
-  } >>
+  <<
+    {
+      \trCueWhile "flute1mS" "flute 15ma" #UP c, {s2. s2}
+      \trCueWhile "clarinet1mS" "clarinet 8va" #UP c {s4 s2.}
+    } {
+      R2.*3
+    }
+  >>
   r4 af'2\p~ | af2.~ | af2 r4 R2.*8\partcombineAutomatic
   <<
     \tag#'part \trCueWhile "violin1mS" "violin 15ma" #UP c,
@@ -1138,4 +1152,3 @@ bassoonIImS = \relative c {
   } R2.*8
   R2. e4\ff r r
 }
-

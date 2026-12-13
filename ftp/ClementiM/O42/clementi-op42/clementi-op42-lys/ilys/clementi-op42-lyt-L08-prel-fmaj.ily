@@ -5,9 +5,9 @@
 % LESSON VIII: Prelude in F Major
 
 \score {
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVIIIUpperPrel
-	    \new Staff = "lower" \LessonVIIILowerPrel
-	 >>
-	\layout { indent = 0\mm }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonVIIIUpperPrel
+    \new Staff = "lower" \LessonVIIILowerPrel
+  >>
+  \layout { indent = 0\mm }
 }

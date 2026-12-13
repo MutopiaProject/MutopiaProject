@@ -1,25 +1,25 @@
 %-*-coding:utf-8-dos-*-
 \version "2.14.2"
-\include "italiano.ly" 
+\include "italiano.ly"
 
 %% Version 2.0 Les pauses sont centrées et positionnées sur la portée comme
 %%             dans l'édition originale.
-%% Version 3.0 Mise à jour pour la version 2.14.0. Quelques ajustements 
+%% Version 3.0 Mise à jour pour la version 2.14.0. Quelques ajustements
 %%             de silences. Modification de la mise en page.
 
 \header{
-    title = "Veni Creator"
-    subtitle = \markup{\center-align{\line{4\super{e} verset}}}
-    piece = \markup{\line{\hspace #8.0 Choral}} 
-    instrument = \markup{\center-align{\line{Orgue — Organ}}}
-    composer = "Jean Titelouze (1563-1633)"
-    source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
-    opus = ""
-    %lastupdated = "2004-09-04 Sainte Rosalie "
-    %lastupdated = "2005-05-16 lundi de Pentecôte "
-    lastupdated =  "2011-09-13" % Saint Jean Chrysostome
-    enteredby = "Gérard Gréco"
-    maintainer = "Gérard Gréco"
+  title = "Veni Creator"
+  subtitle = \markup{\center-align{\line{4\super{e} verset}}}
+  piece = \markup{\line{\hspace #8.0 Choral}}
+  instrument = \markup{\center-align{\line{Orgue — Organ}}}
+  composer = "Jean Titelouze (1563-1633)"
+  source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
+  opus = ""
+  %lastupdated = "2004-09-04 Sainte Rosalie "
+  %lastupdated = "2005-05-16 lundi de Pentecôte "
+  lastupdated =  "2011-09-13" % Saint Jean Chrysostome
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
 
   mutopiatitle = "Veni Creator (4e verset)"
   mutopiacomposer = "TitelouzeJ"
@@ -39,7 +39,7 @@
   left-margin = 15\mm
   line-width = 18\cm
   bottom-margin = 15\mm
-  top-margin = 15\mm 
+  top-margin = 15\mm
 }
 
 global = {
@@ -50,8 +50,8 @@ global = {
 soprano =  \relative do'' {
   \stemUp
   %%1 :
-  \once \override MultiMeasureRest  #'staff-position = #+4 R1 
-  \once \override MultiMeasureRest  #'staff-position = #+4 R1 
+  \once \override MultiMeasureRest  #'staff-position = #+4 R1
+  \once \override MultiMeasureRest  #'staff-position = #+4 R1
   sol2 la4. sol8 |
   fa8 sol la sol do4 re |
   %%5:
@@ -172,7 +172,7 @@ alto = \relative do' {
   la8 sol fad4 sol mi |
   fad4. sol8 la4 sol4 ~ |
   sol sol la sol8 sib |
-  la8 si? do2 si4 | 
+  la8 si? do2 si4 |
   r4 do4 la2 |
   %%30:
   sol4 la si sib ~ |
@@ -212,7 +212,7 @@ alto = \relative do' {
   sol8 mi la4. sol8 sol4 ~ |
   %%60:
   sol4 fad sol re |
-  mi4. re8 do4 fa | 
+  mi4. re8 do4 fa |
   mi4 la4. fa8 sol4 |
   la4 si?8 do la2 |
   la4\rest si4 do la |
@@ -225,7 +225,7 @@ alto = \relative do' {
   %%70:
   sol1 |
   sol1 |
-  
+
 }
 
 tenor = \relative do' {
@@ -250,7 +250,7 @@ tenor = \relative do' {
   %%15:
   la4. sol8 fa8[ sol la sol] |
   do2 re4 do4 ~ |
-  do4 si do4. si8 | 
+  do4 si do4. si8 |
   la8 si do si mi4 re |
   si do8 si la4 re8 do |
   %%20:
@@ -315,7 +315,7 @@ tenor = \relative do' {
   si8 do re4 sol,8 la si4 |
   %%70:
   do4 si8[ do16 re] mi2 |
-  re1 | 
+  re1 |
 }
 
 basse = \relative do {
@@ -391,7 +391,7 @@ basse = \relative do {
   si4 do4. re8[ mi fa] |
   sol4. fa8 mi4 re |
   do4 sol'2 do,4 |
- \override Script #'padding = # 3 <<sol'1^\fermata sol,>> |
+  \override Script #'padding = # 3 <<sol'1^\fermata sol,>> |
 }
 
 \score {
@@ -399,31 +399,29 @@ basse = \relative do {
     \context PianoStaff <<
       \context Staff = "dessus" <<
         \global
-        \clef violin 
-	\set Staff.midiInstrument = "pan flute"
-	%\set Staff.midiInstrument = "Church organ"
-	\context Voice = "soprano" {\voiceOne \soprano}
-	\context Voice = "alto" {\voiceTwo \alto}
+        \clef violin
+        \set Staff.midiInstrument = "pan flute"
+        %\set Staff.midiInstrument = "Church organ"
+        \context Voice = "soprano" {\voiceOne \soprano}
+        \context Voice = "alto" {\voiceTwo \alto}
       >>
       \context Staff = "basse" <<
-        \global    
+        \global
         \clef bass
-	\set Staff.midiInstrument = "pan flute"
-	%\set Staff.midiInstrument = "Church organ"
-	\context Voice = "tenor" {\voiceOne \tenor} 
-	\context Voice = "basse" {\voiceTwo \basse}
+        \set Staff.midiInstrument = "pan flute"
+        %\set Staff.midiInstrument = "Church organ"
+        \context Voice = "tenor" {\voiceOne \tenor}
+        \context Voice = "basse" {\voiceTwo \basse}
       >>
     >>
     \bar "|."
   }
   \layout { }
-  
+
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
     }
+  }
 }
-
-

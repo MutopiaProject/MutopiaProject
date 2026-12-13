@@ -18,7 +18,7 @@ staffOneVoiceOneNotes =
     c8 e' g
     %4
     b,8 d'-4 g
-    %5 
+    %5
     <g b>8 <g b> <a c'>
     %6
     b,8 d'-4 g
@@ -85,9 +85,9 @@ staffOneVoiceOneNotes =
     %31
     dis fis'-3 b
     %32
-    <g b e>4 \myTextDCalFine r8 
+    <g b e>4 \myTextDCalFine r8
   }% repeat volta
-}  
+}
 staffOneVoiceTwoNotes =
 \transpose c c'
 {

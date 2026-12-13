@@ -31,7 +31,7 @@ ISharedC =  \relative c'' {
 %mand+vln1
 ISharedD =  \relative c'' {
   %17 page 4
-  c8 f32( e f  g) g4^\trill f r16 f a c | 
+  c8 f32( e f  g) g4^\trill f r16 f a c |
   bes16. a32 g8 r16 bes d bes a16. g32 f8 \times 4/6 {r16  f,[ g a bes c]} |
   bes16. a32 g8 \times 4/6 {r16  bes[ c d c bes]}
 }
@@ -45,8 +45,8 @@ ISharedE =  \relative c'' {
 %m+1
 ISharedF =  \relative c'' {
   %22 page 4
-   f8[ \times 2/3 {a16 bes c]}  a8[ \times 2/3 {a16 bes c]} a8
-    <f c f,> <f c f,> <f c f,> |
+  f8[ \times 2/3 {a16 bes c]}  a8[ \times 2/3 {a16 bes c]} a8
+  <f c f,> <f c f,> <f c f,> |
 }
 %1+2
 ISharedFF =  \relative c' {
@@ -60,22 +60,24 @@ ISharedG =  \relative c'' {
   <c e, g,>8 c,16 c e e g g <c e, g,>4 <c e, g,> |
   <c e, g,>8 c,16 c e e g g c8 c, r4 |
   %43 page 8
-  <<{e'16 s g s e s g s f s a s f s a s | e s g s e s g s}
-   {s a, s a s a s a s a s a s a s a | s a s a s a s a}>> f e f g f4^\trill |
+  <<
+    {e'16 s g s e s g s f s a s f s a s | e s g s e s g s}
+    {s a, s a s a s a s a s a s a s a | s a s a s a s a}
+  >> f e f g f4^\trill |
   %45
   f16 b d c b a g f e8 d16 e f e d c | g'8 g, r g a16 a f' f b, b g' g |
-  c, c a' a d, d f f e8 f16 g a8 c, | 
+  c, c a' a d, d f f e8 f16 g a8 c, |
   g c16. d32 d4^\trill e16 e g g g g a! c |
   %49 page 9
   g,8 c16. d32 d4^\trill  c8[ \times 2/3 {e16 f g]}
-     e8[ \times 2/3 {e16 f g]} |
+  e8[ \times 2/3 {e16 f g]} |
   %Note: The <e c g>4 chord is left out in mand 1, making the bar a quarter too short. My interpretation: The chord should be there just as in violin 1+2.
   e8 <e c g>8 <e c g> <e c g> <e c g>4
 }
 %1+2
 ISharedH =  \relative c' {
   %53 page 9
-   cis8[ cis cis cis]  cis[ cis cis cis] |  d[ d e cis] d f g a |
+  cis8[ cis cis cis]  cis[ cis cis cis] |  d[ d e cis] d f g a |
   % 55 page 10
   d,4 r  b8[ b b b] | b? b b b c c d b | c e f g c,4 r |
 }
@@ -107,8 +109,5 @@ ISharedL =  \relative c'' {
 ISharedM =  \relative c'' {
   f8 \times 2/3 {a16 bes c} a8 \times 2/3 {a16 bes c} |
   %90
-   a8[ <f c f,> <f c f,> <f c f,>] <f c f,>4 r4^\fermata \bar "|."
+  a8[ <f c f,> <f c f,> <f c f,>] <f c f,>4 r4^\fermata \bar "|."
 }
-
-
-

@@ -5,7 +5,7 @@ global = \includeNotes #"global"
     \set Score.skipBars = ##t
     \keepWithTag #'up \global
     \clef alto
-    \includeNotes #"alto" 
+    \includeNotes #"alto"
   >>
   \layout { indent = \noindent }
 }

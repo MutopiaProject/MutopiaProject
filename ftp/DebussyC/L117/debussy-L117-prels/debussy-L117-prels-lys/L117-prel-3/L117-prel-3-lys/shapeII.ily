@@ -18,10 +18,10 @@
 #(define (find-value-to-offset prop self alist)
    "Return the first value of the property @var{prop} in the property
                alist @var{alist} @em{after} having found @var{self}."
-(let ((segment (member (cons prop self) alist)))
-  (if (not segment)
-      (assoc-get prop alist)
-      (assoc-get prop (cdr segment)))))
+   (let ((segment (member (cons prop self) alist)))
+     (if (not segment)
+         (assoc-get prop alist)
+         (assoc-get prop (cdr segment)))))
 
 % Return the dir-most head from note-column.
 % TODO: implement in C++ with a Scheme interface.
@@ -70,7 +70,7 @@ shapeII =
        ;; flips offset values for right points and downward slurs
        (define (symmetrical-offset coords offs side)
          (cons (+ (car coords)(* -1 side (second offs)))
-           (+ (cdr coords) (* slur-dir (third offs)))))
+               (+ (cdr coords) (* slur-dir (third offs)))))
 
        ;; position a cpt in polar coordinates.
        (define (polar-coords points spec side absolute?)
@@ -80,7 +80,7 @@ shapeII =
                 (radius (* slur-length (third spec)))
                 (ref-slope (if absolute? 0 (atan (/ y-dif x-dif))))
                 (angl (+ (degrees->radians (second spec))
-                        (* -1 side ref-slope slur-dir)))
+                         (* -1 side ref-slope slur-dir)))
                 (ref-pt (if (= LEFT side)
                             (first points)
                             (last points)))
@@ -103,7 +103,7 @@ shapeII =
                 (radius (* dist (third spec)))
                 (ref-slope (atan (/ y-dif x-dif)))
                 (angl (+ (degrees->radians (second spec))
-                        (* -1 side ref-slope slur-dir)))
+                         (* -1 side ref-slope slur-dir)))
 
                 (x-coord (- (car point1) (* side radius (cos angl))))
                 (y-coord (+ (cdr point1) (* slur-dir radius (sin angl)))))
@@ -138,16 +138,16 @@ shapeII =
                        (if (ly:grob-property grob 'cross-staff) ; returns boolean
                            0.0
                            (- (car (ly:grob-property bound 'Y-extent))
-                             (car (ly:grob-extent bound refp Y)))))
+                              (car (ly:grob-extent bound refp Y)))))
                       (cross-staff-correction (+ cross-staff-correction ugh-correction))
 
                       (head-yoff (+ (ly:grob-property head 'Y-offset)
-                                   cross-staff-correction))
+                                    cross-staff-correction))
                       (head-yext (coord-translate
                                   (ly:grob-property head 'Y-extent)
                                   head-yoff))
                       (head-y-mid (+ (* 0.5 (car head-yext))
-                                    (* 0.5 (cdr head-yext))))
+                                     (* 0.5 (cdr head-yext))))
 
                       (ref-x (ly:grob-relative-coordinate ref-bound refp X))
                       (head-x (ly:grob-relative-coordinate head refp X))
@@ -156,9 +156,9 @@ shapeII =
                                   (ly:grob-property head 'X-extent)
                                   head-xoff))
                       (head-x-mid (+ (* 0.5 (car head-xext))
-                                    (* 0.5 (cdr head-xext)))))
+                                     (* 0.5 (cdr head-xext)))))
                  (cons (+ (* -1 side xoff) head-x-mid)
-                   (+ (* slur-dir yoff) head-y-mid))))))
+                       (+ (* slur-dir yoff) head-y-mid))))))
 
        ;; end of functions for handling specs. ;;;;;;;;;;;;;;;;;;;
        ;; ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; ;;;;;;;;;;;;;;;;;;;
@@ -181,7 +181,7 @@ shapeII =
                 ((number-pair? spec)
                  (coord-translate coords spec))
                 ((number-list? spec) ; 2-elem list -> pair:
-                 (coord-translate coords (cons (first spec)(second spec))))
+                                     (coord-translate coords (cons (first spec)(second spec))))
                 ((spec-type? spec '(s sym symmetrical))
                  (symmetrical-offset coords spec side))
                 ((spec-type? spec '(a abs absolute))
@@ -211,9 +211,9 @@ shapeII =
                         (make-list 4 (car specs)))
                        ((= 2 (length specs))
                         (list (first specs)
-                          (second specs)
-                          (second specs)
-                          (first specs)))
+                              (second specs)
+                              (second specs)
+                              (first specs)))
                        ((= 3 (length specs))
                         (append specs '(())))
                        (else specs))))
@@ -243,7 +243,7 @@ shapeII =
        ;; reuse last specification for remaining siblings.
        (if (> (- total-found (length all-specs)) 0)
            (append! all-specs
-             (list (last all-specs))))
+                    (list (last all-specs))))
 
        (if (>= total-found 2)
            (find-specs-for-current-sibling siblings all-specs)

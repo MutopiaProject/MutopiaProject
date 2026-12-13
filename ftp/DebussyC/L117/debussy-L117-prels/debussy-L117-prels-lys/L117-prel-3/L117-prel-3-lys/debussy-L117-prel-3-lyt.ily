@@ -6,7 +6,7 @@
     midiInstrument = "acoustic grand"
     \override StaffGrouper #'staff-staff-spacing #'padding = #0.4
     \override StaffGrouper #'staff-staff-spacing #'basic-distance = #16
-    } <<
+  } <<
     \new Staff = "upper" {
       \clef treble
       \global
@@ -16,7 +16,7 @@
     }
     \new Dynamics \with {
       \override VerticalAxisGroup #'nonstaff-relatedstaff-spacing #'padding = #0.2
-      } { \midDynamics }
+    } { \midDynamics }
     \new Staff = "lower" {
       \clef treble
       \global

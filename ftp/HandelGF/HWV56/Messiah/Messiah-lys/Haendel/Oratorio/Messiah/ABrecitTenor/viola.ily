@@ -35,4 +35,3 @@ sold'4 r r2 |
 mi'4 r la' r |
 fad' r r2 |
 s4 mi' mi' r2 |
-

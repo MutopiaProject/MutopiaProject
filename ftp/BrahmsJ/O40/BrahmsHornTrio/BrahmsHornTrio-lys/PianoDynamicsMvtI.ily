@@ -208,4 +208,3 @@ pianoPedalsMvtI =
   s4 s\sustainDown |
   s2*2 |
 }
-

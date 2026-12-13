@@ -11,27 +11,31 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
     \clef treble
 
-    << \rehearsalMarks 
-       \saxBaritone >>
+    <<
+      \rehearsalMarks
+      \saxBaritone
+    >>
   }
-  
+
   \layout { }
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
     \set Staff.midiInstrument = "baritone sax"
 
     \clef treble
 
-    << \rehearsalMarks 
-       \transpose ees c,, \saxBaritone >>
+    <<
+      \rehearsalMarks
+      \transpose ees c,, \saxBaritone
+    >>
   }
-  
+
   \midi {
     \tempo 4. = 120
-  }  
+  }
 }

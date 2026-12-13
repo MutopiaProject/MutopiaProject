@@ -17,12 +17,16 @@ IIVlnI =  \relative c'' {
   a\f a,8. d16 c8. bes16 a8. g16 |
   %7
   f'8. c16 f8. a16 f4 c |
-  \times 4/6 { d8[ f-. f-. f-. bes-. bes-.]  bes[( d,-. d-. d-. d-.  d)-.] |
-   c[-. f-. f-. f-. a-. a-.]  a[ c,-. c-. c-. c-. c-.] |
-   bes[ e!-. e-. e-. g-. g-.]  g[ f e d c bes]} |
+  \times 4/6 {
+    d8[ f-. f-. f-. bes-. bes-.]  bes[( d,-. d-. d-. d-.  d)-.] |
+    c[-. f-. f-. f-. a-. a-.]  a[ c,-. c-. c-. c-. c-.] |
+    bes[ e!-. e-. e-. g-. g-.]  g[ f e d c bes]
+  } |
   %11
-  \times 2/3 { a8[ f' c]} \times 2/3 {r  a'[ f]} \times 4/6 {r  d[ c d c bes] |
-   a[ d c bes a g]} a4 g | f r8. g16 f8. e16 d8. cis16 |
+  \times 2/3 { a8[ f' c]} \times 2/3 {r  a'[ f]} \times 4/6 {
+    r  d[ c d c bes] |
+    a[ d c bes a g]
+  } a4 g | f r8. g16 f8. e16 d8. cis16 |
   %14
   d4 r f r | e r cis r | d d g gis | a r8. d16 c8. bes16 a8. g16 |
   %18

@@ -204,10 +204,9 @@ horn = \relative c''
   << g1~ {s2\< s\>} >> |
   g8(\! f_\markup{\italic ritard.} d b g f d g) |
   c4 r
-    \clef bass
-    \set Staff.middleCPosition = #-1
-    c,,2 |
+  \clef bass
+  \set Staff.middleCPosition = #-1
+  c,,2 |
   c c |
   << {c1\fermata} {s2\< s4..\> s16\!} >> |
 }
-

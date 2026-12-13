@@ -14,4 +14,4 @@ R1*2 |
 r2 mi' |
 la' mi'4 re'8 do' |
 do' si la re mi4 mi, |
-la,2 
+la,2

@@ -19,4 +19,4 @@ re r |
 fa mib4 re |
 do2 mib |
 sib, do4 ~ do8 sib,16 do |
-re2 
+re2

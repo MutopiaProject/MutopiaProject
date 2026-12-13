@@ -13,4 +13,3 @@ TromOneMvtTwo = \relative c'
   g2. fs4 fs2. e4 e2. d4 d2 d d1
   \fermata
 }
-

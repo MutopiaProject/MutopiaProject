@@ -1,8 +1,8 @@
 \include "english.ly"
 
 textCresc = {
-  \crescTextCresc 
-  \dimTextDecresc 
+  \crescTextCresc
+  \dimTextDecresc
   \set decrescendoText = \markup { \italic { dim. } }  % was dimin. but crashes into pp
   \override DynamicTextSpanner #'dash-period = #-1.0
 }
@@ -42,4 +42,3 @@ outlineMvtIII =
   s1.*16
   \bar "|."
 }
-

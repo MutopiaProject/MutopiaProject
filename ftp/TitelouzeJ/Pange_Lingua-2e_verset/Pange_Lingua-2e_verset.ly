@@ -4,23 +4,23 @@
 %% Version 1.0
 
 \header{
-    title = "Pange Lingua"
-    mutopiatitle = "Pange Lingua (2e verset)"
-    subtitle = ""
-    piece = "2e verset"
-    instrument = "Orgue -- Organ"
-    mutopiainstrument = "Organ"
-    composer = "Jean Titelouze (1563-1633)"
-    mutopiacomposer = "TitelouzeJ"
-    style = "Baroque"
-    license = "CC0-1.0"
-    source = "Edition Schott 1869 - Alexandre Guilmant"
-    opus = ""
-    enteredby = "Gérard Gréco"
-    maintainer = "Gérard Gréco"
+  title = "Pange Lingua"
+  mutopiatitle = "Pange Lingua (2e verset)"
+  subtitle = ""
+  piece = "2e verset"
+  instrument = "Orgue -- Organ"
+  mutopiainstrument = "Organ"
+  composer = "Jean Titelouze (1563-1633)"
+  mutopiacomposer = "TitelouzeJ"
+  style = "Baroque"
+  license = "CC0-1.0"
+  source = "Edition Schott 1869 - Alexandre Guilmant"
+  opus = ""
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
 
- footer = "Mutopia-2013/03/23-567"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/03/23-567"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 global = {
@@ -247,16 +247,16 @@ basse = \relative do {
       \context Staff = "dessus" <<
         \global
         \clef violin
-	\set Staff.midiInstrument = "alto sax"
-	\context Voice = "soprano" {\voiceOne \soprano}
-	\context Voice = "alto" {\voiceTwo \alto}
+        \set Staff.midiInstrument = "alto sax"
+        \context Voice = "soprano" {\voiceOne \soprano}
+        \context Voice = "alto" {\voiceTwo \alto}
       >>
       \context Staff = "basse" <<
         \global
         \clef bass
-	\set Staff.midiInstrument = "alto sax"
-	\context Voice = "tenor" {\voiceOne \tenor}
-	\context Voice = "basse" {\voiceTwo \basse}
+        \set Staff.midiInstrument = "alto sax"
+        \context Voice = "tenor" {\voiceOne \tenor}
+        \context Voice = "basse" {\voiceTwo \basse}
       >>
     >>
     \bar "|."
@@ -265,5 +265,5 @@ basse = \relative do {
 
   \midi {
     \tempo 4 = 112
-    }
+  }
 }

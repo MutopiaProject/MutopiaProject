@@ -47,10 +47,10 @@ staffStart = {
   \once \override Staff.InstrumentName #'self-alignment-Y = #UP
   \once \override Staff.InstrumentName #'Y-offset = #4
   \once \override Staff.InstrumentName #'padding = #0
-  \once \override Staff.InstrumentName #'stencil = 
+  \once \override Staff.InstrumentName #'stencil =
   #(lambda (grob)
      (let ((clef (ly:grob-property grob 'clef))
-            (key (ly:grob-property grob 'key)))
+           (key (ly:grob-property grob 'key)))
        (if (and (ly:music? clef) (ly:music? key))
            (let* ((instrument-name (ly:grob-property grob 'long-text))
                   (layout (ly:output-def-clone (ly:grob-layout grob)))
@@ -177,4 +177,3 @@ keys =
                                      'grob-value key-set
                                      'once #t
                                      'symbol 'InstrumentName)))))))
-

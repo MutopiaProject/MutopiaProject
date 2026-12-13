@@ -90,20 +90,20 @@ violaSecondMov =  \relative d' {
   \set Score.currentBarNumber = #58
   \bar "|"
 
-  r4 r8 r4 fis32( g fis g) 
+  r4 r8 r4 fis32( g fis g)
   | b8-. b-. r r4 r8
   | d,-. r r d-.\pp r r
   | d-. r r g,4.\f
-  | fis32( a d a) fis( a fis a) fis( a fis a) 
-    g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
-  | fis( a d a) fis( a fis a) fis( a fis a) 
-    g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
-  | fis(\p a d a) fis( a fis a) fis( a fis a) 
-    g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
-  | fis( a d a) fis( a fis a) fis( a fis a) 
-    g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
-  | fis( a d a) fis( a fis a) g( a g a) 
-    fis( a d a) fis( a fis a) g( a g a)
+  | fis32( a d a) fis( a fis a) fis( a fis a)
+  g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
+  | fis( a d a) fis( a fis a) fis( a fis a)
+  g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
+  | fis(\p a d a) fis( a fis a) fis( a fis a)
+  g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
+  | fis( a d a) fis( a fis a) fis( a fis a)
+  g( a cis a) g-. a-. g-. a-. g-. a-. g-. a-.
+  | fis( a d a) fis( a fis a) g( a g a)
+  fis( a d a) fis( a fis a) g( a g a)
   | fis8 d'-.([ d-.] d-.) r
 
   \bar "|."

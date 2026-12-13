@@ -14,4 +14,4 @@ sol'2 sol'4 sol' |
 la'2 r |
 r sol'4. re'8 |
 mib'2 mib'4 re' |
-re'2. 
+re'2.

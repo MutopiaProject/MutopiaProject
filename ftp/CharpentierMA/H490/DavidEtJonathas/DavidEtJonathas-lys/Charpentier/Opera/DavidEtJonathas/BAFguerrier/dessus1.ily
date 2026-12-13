@@ -31,4 +31,4 @@ dod''4 dod'' re'' |
 mi'' la''4. la''8 |
 la''4 sol''8 fad'' sol'' la'' |
 fad''4 sol'' mi'' |
-\custosNote fad'' 
+\custosNote fad''

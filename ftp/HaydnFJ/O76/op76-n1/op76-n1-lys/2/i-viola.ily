@@ -39,7 +39,7 @@ violaFirstMov =  \relative f {
     | d e4) r8 f-\< ~
     | f-\!-. d'-\<[ ~ d-\!]-. c-\<[ ~ c-\!]-. bes-\<[ ~ bes-\!]-. r
     | f2( e
-    | d e4) r8 a-\< ~ 
+    | d e4) r8 a-\< ~
 
     % 30
     | a-\!-. bes-\<[ ~ bes-\!]-. g-\<[ ~ g-\!]-. a-\< ~ a-\!-. g8-\< ~
@@ -146,7 +146,7 @@ violaFirstMov =  \relative f {
     | e4 g2 g4
     | f( a f d)
     | bes'( a g) r8 d'-\< ~
-    | d4-.-\! r8 bes-\< ~ bes4-\!-. r8 a-\< ~ 
+    | d4-.-\! r8 bes-\< ~ bes4-\!-. r8 a-\< ~
     | a4-\!-. r8 g-\< ~ g4-\!-. r
     | f4.( g16 f) g4 cis,
     | d8-. f4( g16 f) g8-. g-. cis,-. cis-.
@@ -156,7 +156,7 @@ violaFirstMov =  \relative f {
     | f4 c'( bes c)
     | bes2( c)
     | d2 a4\fermata r8\fermata a8-\< ~
-    | a4-.-\! r8 g-\< ~ g4-\!-. r8 f-\< ~ 
+    | a4-.-\! r8 g-\< ~ g4-\!-. r8 f-\< ~
     | f4-\!-. r8 e-\< ~ e4-\!-. r8 e
     | d2\f d16( f) bes( c) d8-. d-.
     | es4 r es,16( f) a( c) es8-. c-.

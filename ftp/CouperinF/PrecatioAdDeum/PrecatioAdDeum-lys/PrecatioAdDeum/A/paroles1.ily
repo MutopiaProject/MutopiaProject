@@ -10,5 +10,3 @@ a ti -- mo -- re i -- ni -- mi -- co -- rum nos -- tro -- rum
 non pa -- ve -- bit nec tre -- pi -- da -- bit nec tre -- pi -- da -- bit
 cor nos -- trum
 a ti -- mo -- re i -- ni -- mi -- co -- rum nos -- tro -- rum.
-
-

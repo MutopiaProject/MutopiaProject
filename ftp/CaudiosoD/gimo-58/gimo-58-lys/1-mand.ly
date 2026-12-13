@@ -67,14 +67,18 @@ IMand = \relative c''' {
   d8 a fis d a,4 \slashedGrace a''8 g fis16 e |
   %49
   <<
-  {\stemDown e2^\trill_"v.v." d8 fis16 g a8 a |
-  \stemUp \slashedGrace b a g16 fis \slashedGrace a8 g fis16 e fis8 fis16 g \slashedGrace b8 a g16 fis |
-  \slashedGrace a8 g fis16 e \slashedGrace g8 fis e16 d s4 \grace{fis16[ g]} a8 a |
-  \slashedGrace b a g16 fis \slashedGrace a8 g fis16 e  fis8[ d]} \\
-  {s1 |
-  a2~a |
-  a2  cis8[ a]  a[ a] |
-  a2 a8 r}
+    {
+      \stemDown e2^\trill_"v.v." d8 fis16 g a8 a |
+      \stemUp \slashedGrace b a g16 fis \slashedGrace a8 g fis16 e fis8 fis16 g \slashedGrace b8 a g16 fis |
+      \slashedGrace a8 g fis16 e \slashedGrace g8 fis e16 d s4 \grace{fis16[ g]} a8 a |
+      \slashedGrace b a g16 fis \slashedGrace a8 g fis16 e  fis8[ d]
+    } \\
+    {
+      s1 |
+      a2~a |
+      a2  cis8[ a]  a[ a] |
+      a2 a8 r
+    }
   >>
   d,8 a'' |
   b16 g fis g b g fis g dis8 e g b |
@@ -113,10 +117,14 @@ IMand = \relative c''' {
   %82 page 10
   <g'' b, d,>8_"V.v" b,16 c
   <<
-  {s4 \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a |
-  s2 \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a} \\
-  {d'8 d d,2 |
-  <g' b, d,>8 b,16 c d8 d d,2}
+    {
+      s4 \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a |
+      s2 \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a
+    } \\
+    {
+      d'8 d d,2 |
+      <g' b, d,>8 b,16 c d8 d d,2
+    }
   >>
   g8 g, r d'' e16 c( b  c) e c( b  c) |
   e8 g r g r g e c |
@@ -143,14 +151,14 @@ IMand = \relative c''' {
   c16 e d c c e d c d e fis g a8 a, |
   %105
   b16 d g fis e d c b b8 a d b, |
-   c[ e' fis d,]  e[ g' a a,] |
+  c[ e' fis d,]  e[ g' a a,] |
   b'16 g d b g8 b,  c[ e' d, fis'] |
-   e,[ g' fis, a'] b16 a g fis g fis g a |
+  e,[ g' fis, a'] b16 a g fis g fis g a |
   b a g fis g fis g a b b a g fis fis e d |
   \slashedGrace c8 b a16 g \slashedGrace b8 a g16 fis b a g fis g fis g a |
   %111
   b a g fis g fis g a b b' a g fis e d c |
-   b8[ g' d, fis'] g4 r8 d |
+  b8[ g' d, fis'] g4 r8 d |
   es g r es d g r d |
   c a' bes, g' bes, d, r d' |
   es g r es d g r bes, |
@@ -158,27 +166,31 @@ IMand = \relative c''' {
   fis a g fis e g fis e d8 d, c'16 e d c |
   %118
   b d c b a c b a  g8[ g, b' g,] |
-   d''[ g,, g''8 b] d,,4 c'16 e d c |
+  d''[ g,, g''8 b] d,,4 c'16 e d c |
   b d c b a c b a  g8[ g, b' g,] |
-   d''[ g,, g''8 b] d,,4 c'16 e d c |
+  d''[ g,, g''8 b] d,,4 c'16 e d c |
   b d c b a c b a g fis e d c b a g |
   %123
   <a' e c>4 <fis' a, d,> <g b, d,>8  b,16[_"V.v." c]
   <<
-  {s4 |
-  \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a b8 b16 c \slashedGrace e8 d d |
-  \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a s2} \\
-  {d8 d |
-  d,2 d |
-  d2 b'8 g g,4}
+    {
+      s4 |
+      \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a b8 b16 c \slashedGrace e8 d d |
+      \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a s2
+    } \\
+    {
+      d8 d |
+      d,2 d |
+      d2 b'8 g g,4
+    }
   >>
   e''8 c g,4 d''8 b g,4 |
-   c'8[ a' b, g'] a,16 d( cis  d) d,4 |
+  c'8[ a' b, g'] a,16 d( cis  d) d,4 |
   g'8. \times 2/3 {b32 a g} g8 g g8. \times 2/3 {b32 a g} g8 g |
   a8. \times 2/3 {c32 b a} a8 a a8. c32 b a8 g |
   %130
   \times 2/3 {fis16 e d} d8^| r16 d e fis  g8[ d' b g] |
-   e[ c' a fis] g d'16 b g8 f |
+  e[ c' a fis] g d'16 b g8 f |
   e c'16 a g8 fis! g8. fis32 e d8 cis |
   g'8. fis32 e d8 cis d d, r d' |
   c!8.^\trill b32 c a'8 c, b8.^\trill a32 b g'8 b, |

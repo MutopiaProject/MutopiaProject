@@ -11,12 +11,14 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
 
     \clef bass
-    << \rehearsalMarks 
-       \percTimp >>
+    <<
+      \rehearsalMarks
+      \percTimp
+    >>
   }
-  
+
   \layout { }
 }

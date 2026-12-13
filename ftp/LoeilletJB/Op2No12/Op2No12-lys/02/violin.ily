@@ -12,11 +12,11 @@
     \tuplet 3/2 {g16  [(fis  e)] } \tuplet 3/2 {e  (fis  g) } \hideTuplets \tuplet 3/2 {fis  [(e  d)] } \tuplet 3/2 {d  (e  fis) } \tuplet 3/2 {e  [(d  cis)] } \tuplet 3/2 {cis  (d  e) } \tuplet 3/2 {d  [(e  fis)] } \tuplet 3/2 {e  (g  d) } |
     \tuplet 3/2 {cis  [(d  e)] } \tuplet 3/2 {d  (e  cis) } \tuplet 3/2 {d  [(e  fis)] } \tuplet 3/2 {e  (fis  d) } cis8.  cis16  d8.  d16  |
     \barNumberCheck #10
-% 10
+    % 10
     e8  a,16  b  cis8.  d16  <d fis, >4. \break
-}
+  }
   \repeat volta 2 {
-    r16 fis, 
+    r16 fis,
     fis16 ( d ) fis  (a) fis8. d'16 d ( b ) g  (d)  g ( b ) d ( b ) |
     g8  c8  c  a  fis  fis'  b4 ~  |
     b8  a16  (g)  a4 ~  a8  g16  (fis)  g4 ~ |
@@ -27,33 +27,8 @@
     \tuplet 3/2 {c16  [(b  a)] } \tuplet 3/2 {a  (b  c) } \hideTuplets \tuplet 3/2 {b  [(a  g)] } \tuplet 3/2 {g  (a  b) } \tuplet 3/2 {a  [(g  fis)] } \tuplet 3/2 {fis  (g  a) } \tuplet 3/2 {g  [(a  b)] } \tuplet 3/2 {a  (b  g) } |
     \tuplet 3/2 {fis  [(g  a)] } \tuplet 3/2 {g  (a  fis) } \tuplet 3/2 {g  [(a  b)] } \tuplet 3/2 {a  (b  g) } fis8.  fis16  g8.  g16  |
     \barNumberCheck #20
-%20
-    a8  d,16  e  fis8.  g16  <g b, >4. 
-	 
+    %20
+    a8  d,16  e  fis8.  g16  <g b, >4.
+
+  }
 }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

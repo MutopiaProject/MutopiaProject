@@ -50,53 +50,53 @@ staffStart =
            (eqv? #t (ly:get-option 'ancient-style)))
        (make-music 'Music)
        #{
-  \set Staff.vocalName = ""
-  \once \override Staff.InstrumentName #'self-alignment-X = #RIGHT
-  \once \override Staff.InstrumentName #'self-alignment-Y = #UP
-  \once \override Staff.InstrumentName #'Y-offset = #4
-  \once \override Staff.InstrumentName #'padding = #0
-  \once \override Staff.InstrumentName #'stencil = 
-  #(lambda (grob)
-     (let ((clef (ly:grob-property grob 'clef))
-            (key (ly:grob-property grob 'key)))
-       (if (and (ly:music? clef) (ly:music? key))
-           (let* ((instrument-name (ly:grob-property grob 'long-text))
-                  (layout (ly:output-def-clone (ly:grob-layout grob)))
-                  (music (make-music
-                          'SequentialMusic
-                          'elements (list (make-music
-                                           'ContextSpeccedMusic
-                                           'context-type 'Staff
-                                           'property-operations '((remove "Time_signature_engraver"))
-                                           'element (make-music
-                                                     'PropertySet
-                                                     'symbol 'instrumentName
-                                                     'value instrument-name))
-                                          clef
-                                          key
-                                          (make-music
-                                           'SkipMusic
-                                           'duration
-                                           (ly:make-duration 3 0 1 1)))))
-                  (score (ly:make-score music))
-                  (mm (ly:output-def-lookup layout 'mm))
-                  (indent (ly:output-def-lookup layout 'indent))
-                  (incipit-width (ly:output-def-lookup layout 'incipit-width))
-                  (width (* (if (number? incipit-width) incipit-width 15)
-                            mm)))
-             (ly:output-def-set-variable! layout 'line-width indent)
-             (ly:output-def-set-variable! layout 'indent (- indent width))
-             (ly:output-def-set-variable! layout 'ragged-right #f)
-             (ly:score-add-output-def! score layout)
-             (set! (ly:grob-property grob 'long-text) (markup #:score score)))))
-     ;; hack. Why are Staff.InstrumentName overrides permanent,
-     ;; even with \once, and non re-overridable?
-     (let ((short-text (ly:grob-property grob 'text)))
-       (if (markup? short-text)
-           (set! (ly:grob-property grob 'text)
-                 (markup #:null #:raise -4.5 #:concat (short-text #:hspace 0.5)))))
-     (ly:system-start-text::print grob))
-  #}))
+         \set Staff.vocalName = ""
+         \once \override Staff.InstrumentName #'self-alignment-X = #RIGHT
+         \once \override Staff.InstrumentName #'self-alignment-Y = #UP
+         \once \override Staff.InstrumentName #'Y-offset = #4
+         \once \override Staff.InstrumentName #'padding = #0
+         \once \override Staff.InstrumentName #'stencil =
+         #(lambda (grob)
+            (let ((clef (ly:grob-property grob 'clef))
+                  (key (ly:grob-property grob 'key)))
+              (if (and (ly:music? clef) (ly:music? key))
+                  (let* ((instrument-name (ly:grob-property grob 'long-text))
+                         (layout (ly:output-def-clone (ly:grob-layout grob)))
+                         (music (make-music
+                                 'SequentialMusic
+                                 'elements (list (make-music
+                                                  'ContextSpeccedMusic
+                                                  'context-type 'Staff
+                                                  'property-operations '((remove "Time_signature_engraver"))
+                                                  'element (make-music
+                                                            'PropertySet
+                                                            'symbol 'instrumentName
+                                                            'value instrument-name))
+                                                 clef
+                                                 key
+                                                 (make-music
+                                                  'SkipMusic
+                                                  'duration
+                                                  (ly:make-duration 3 0 1 1)))))
+                         (score (ly:make-score music))
+                         (mm (ly:output-def-lookup layout 'mm))
+                         (indent (ly:output-def-lookup layout 'indent))
+                         (incipit-width (ly:output-def-lookup layout 'incipit-width))
+                         (width (* (if (number? incipit-width) incipit-width 15)
+                                   mm)))
+                    (ly:output-def-set-variable! layout 'line-width indent)
+                    (ly:output-def-set-variable! layout 'indent (- indent width))
+                    (ly:output-def-set-variable! layout 'ragged-right #f)
+                    (ly:score-add-output-def! score layout)
+                    (set! (ly:grob-property grob 'long-text) (markup #:score score)))))
+            ;; hack. Why are Staff.InstrumentName overrides permanent,
+            ;; even with \once, and non re-overridable?
+            (let ((short-text (ly:grob-property grob 'text)))
+              (if (markup? short-text)
+                  (set! (ly:grob-property grob 'text)
+                        (markup #:null #:raise -4.5 #:concat (short-text #:hspace 0.5)))))
+            (ly:system-start-text::print grob))
+       #}))
 
 #(define french-clefs '((dessus french . treble)
                         (dessus2 soprano . treble)
@@ -190,4 +190,3 @@ keys =
                                      'grob-value key-set
                                      'once #t
                                      'symbol 'InstrumentName)))))))
-

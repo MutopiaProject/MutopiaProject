@@ -30,4 +30,4 @@ R2. |
 mi'''4 ~ mi'''8. ( red'''16 )\appoggiatura red'''8 mi'''8. fad'''16 |
 si''2 ~ si''8. dod'''16 |
 fad''8. si''16 lad''4. si''8 |
-si''2 
+si''2

@@ -12,50 +12,50 @@
 
 \book
 {
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Violin" }
-	    \set Staff.midiInstrument = #"violin"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.midiInstrument = #"violin"
 
-	    \violinPartI
-	}
-
-	\layout {}
-	\include "k478-defs-1.ly"
+      \violinPartI
     }
 
+    \layout {}
+    \include "k478-defs-1.ly"
+  }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Violin" }
-	    \set Staff.midiInstrument = #"violin"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.midiInstrument = #"violin"
 
-	    \violinPartII
-	}
-
-	\layout {}
-	\include "k478-defs-2.ly"
+      \violinPartII
     }
 
+    \layout {}
+    \include "k478-defs-2.ly"
+  }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Violin" }
-	    \set Staff.midiInstrument = #"violin"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.midiInstrument = #"violin"
 
-	    \violinPartIII
-	}
-
-	\layout {}
-	\include "k478-defs-3.ly"
+      \violinPartIII
     }
+
+    \layout {}
+    \include "k478-defs-3.ly"
+  }
 }

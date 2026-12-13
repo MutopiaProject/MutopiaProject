@@ -11,8 +11,8 @@
 %%% otherwise: A4
 
 #(set! paper-alist
-   (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
-         paper-alist))
+       (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
+             paper-alist))
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
@@ -45,12 +45,12 @@
 
 \layout {
   #(define (compute-indent amount)
-    (let ((indent (* amount mm)))
-      (if (or (eqv? #t (ly:get-option 'ancient-style))
-              (eqv? #t (ly:get-option 'non-incipit)))
-          (begin ;(format #t "~% indent: ~a" indent)
-           indent)
-          (+ indent (* incipit-width mm)))))
+     (let ((indent (* amount mm)))
+       (if (or (eqv? #t (ly:get-option 'ancient-style))
+               (eqv? #t (ly:get-option 'non-incipit)))
+           (begin ;(format #t "~% indent: ~a" indent)
+             indent)
+           (+ indent (* incipit-width mm)))))
 
   smallindent = #(compute-indent 10)
   noindent = #(compute-indent 0)
@@ -61,7 +61,7 @@
   \context {
     \Score
     \name Score
-    \override BarNumber #'padding = #2 
+    \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     %\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
     \accepts "StaffGroupNoBar"
@@ -117,23 +117,23 @@ pageBreakCond =
 #(define-music-function (location parser paper-sizes) (list?)
    (if (memq (*paper-size*) paper-sizes)
        (make-music 'EventChord
-         'page-marker #t
-         'line-break-permission 'force
-         'page-break-permission 'force
-         'elements (list (make-music 'LineBreakEvent
-                           'break-permission 'force)
-                         (make-music 'PageBreakEvent
-                           'break-permission 'force)))
+                   'page-marker #t
+                   'line-break-permission 'force
+                   'page-break-permission 'force
+                   'elements (list (make-music 'LineBreakEvent
+                                               'break-permission 'force)
+                                   (make-music 'PageBreakEvent
+                                               'break-permission 'force)))
        (make-music 'Music 'void #t)))
 
 noPageBreakCond =
 #(define-music-function (location parser paper-sizes) (list?)
    (if (memq (*paper-size*) paper-sizes)
        (make-music 'EventChord
-         'page-marker #t
-         'page-break-permission 'forbid
-         'elements (list (make-music 'PageBreakEvent
-                           'break-permission '())))
+                   'page-marker #t
+                   'page-break-permission 'forbid
+                   'elements (list (make-music 'PageBreakEvent
+                                               'break-permission '())))
        (make-music 'Music 'void #t)))
 
 whenAfour =

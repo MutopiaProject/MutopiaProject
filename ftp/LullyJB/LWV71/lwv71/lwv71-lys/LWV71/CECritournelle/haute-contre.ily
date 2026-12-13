@@ -17,4 +17,4 @@ la'8 fad'8 sol'8 sol'8 fad'8. sol'16 |
 sol'4. r16 sol'16 sol'8. sol'16 |
 la'4. sol'8 fad'8 mi'8 |
 si'8 mi''8 red''8 mi''8 red''8. mi''16 |
-\custosNote mi''4 
+\custosNote mi''4

@@ -4,9 +4,9 @@
 % LESSON XXXIII. Gavotta in Otho, by Handel.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIIIUpper
-		    \new Staff = "lower" \LessonXXXIIILower
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXIIIUpper
+    \new Staff = "lower" \LessonXXXIIILower
+  >>
+  \layout { }
 }

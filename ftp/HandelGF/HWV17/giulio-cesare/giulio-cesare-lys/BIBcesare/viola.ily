@@ -18,8 +18,8 @@ c' c' c' c' c''16 bes' bes' a' a'8 a' |
 bes'8 d' g' d' b' e' e' e' |
 e'8 e' e' e' d' d' c' c' | % ->20
 bes8 f' f' f' f' f' f' f' |
-f'8 e' e' e' c' c' c' c' 
-c'8 c' c' c' c' c' c' c' 
+f'8 e' e' e' c' c' c' c'
+c'8 c' c' c' c' c' c' c'
 c'8 c' c' a d' e' c' d' |
 bes8 c' c' c' bes e' c' c' | % ->25
 bes8 c' a' a' f' f' f' f' |
@@ -48,4 +48,4 @@ f' f' des' g' g' g' ees' a' |
 a' bes' bes' a' d' d' d' d' |
 e' a' a' e' a' a' f' f' | % ->50
 b4 ^\fermata r8 e' e'2 |
-e'4 b c'2 
+e'4 b c'2

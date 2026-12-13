@@ -4,13 +4,14 @@
 
 % LESSON XXXIX. Waltz, by Beethoven.
 
-\book {   \bookOutputName "clementi-op42-les39-beethoven-waltz"
+\book {
+  \bookOutputName "clementi-op42-les39-beethoven-waltz"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIXUpperVoltaA
-		    \new Staff = "lower" \LessonXXXIXLowerVoltaA
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXIXUpperVoltaA
+      \new Staff = "lower" \LessonXXXIXLowerVoltaA
+    >>
+    \midi { }
   }
 }

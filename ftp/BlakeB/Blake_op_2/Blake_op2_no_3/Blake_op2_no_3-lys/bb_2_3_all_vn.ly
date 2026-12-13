@@ -112,7 +112,7 @@ violin_duetto_iii = \relative c' {
   ais16[( cis) e-.( cis-.]) g[( cis) e-.( cis-.]) fis,[( cis' e) g-|] fis-|[ e-| d-| cis-|]
   d[( cis b) b'-|] fis-|[ d( cis\trill b]) b'-|[ d,( cis\trill b]) fis'-|[ d( cis\trill b])
   ais16[( cis) e-.( cis-.]) g[( cis) e-.( cis-.]) fis,[( cis' e) g-|] fis-|[ e-| d-| cis-|]
-   fis4 << { fis4 fis } \\ { cis8[^( d16 e)] e16[^( d cis d]) } >> b4
+  fis4 << { fis4 fis } \\ { cis8[^( d16 e)] e16[^( d cis d]) } >> b4
 
   e4 << { e4 e } \\ { b8[^( cis16 d)] d16[^( cis b cis]) } >> a4
   cis4 << { cis4 cis  fis,8[_( cis]) } \\ { gis'8[^( a16 b)] b16[^( a gis a] s4) } >>

@@ -28,4 +28,4 @@ la'1 |
 sol'2. r8 sol'8 |
 fad'2. -\prall r8 sol'8 |
 sol'1 |
-sol'2. 
+sol'2.

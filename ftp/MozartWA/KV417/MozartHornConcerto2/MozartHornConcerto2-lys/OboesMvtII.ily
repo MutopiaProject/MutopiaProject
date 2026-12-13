@@ -48,4 +48,3 @@ oboesMvtII = \relative c''
     }
   >> \oneVoice r8 |
 }
-

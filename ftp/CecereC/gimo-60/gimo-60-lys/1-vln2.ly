@@ -51,8 +51,8 @@ IVlnII =  \relative c'' {
   r  b[ b b] r  e[ e e] |
   r  cis[ cis cis] r  d[ d d] |
   %39 Note:  g?[ g f f] looks like  gis[ gis g! fis]
-   g?[ g f f]  e[ c c c] |
-   a[ a a a]  a[ a a a] |
+  g?[ g f f]  e[ c c c] |
+  a[ a a a]  a[ a a a] |
   r  e'[ e e] <a e a,>4 r |
   %42 page 10
   a,8 a cis cis d cis d cis |

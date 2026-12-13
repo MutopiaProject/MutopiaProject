@@ -51,6 +51,6 @@ R4.*3 |
 r8 fis' b' |
 b'4 ais'8 |
 %%45
-b'8. a'16 gis'8 
+b'8. a'16 gis'8
 fis'16 e' dis'8. e'16 |
 e'4. ^\fermata

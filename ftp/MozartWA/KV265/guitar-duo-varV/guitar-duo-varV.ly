@@ -1,32 +1,32 @@
 \version "2.18.2"
 
 \header {
- title = "Ah Vous Dirai-Je Maman Var. V"
- subtitle = \markup { \smaller "One Scherzo For Two Guitars" }
- composer = "Wolfgang Amadeus Mozart"
- arranger = "Ed.: J. J. Olson"
- date = "1785"
- source = "Paris: Porro, n.d. Plate 79." % see IMSLP104399
- style = "Romantic"
- mytagline = ##f
+  title = "Ah Vous Dirai-Je Maman Var. V"
+  subtitle = \markup { \smaller "One Scherzo For Two Guitars" }
+  composer = "Wolfgang Amadeus Mozart"
+  arranger = "Ed.: J. J. Olson"
+  date = "1785"
+  source = "Paris: Porro, n.d. Plate 79." % see IMSLP104399
+  style = "Romantic"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "MozartWA"
- mutopiatitle = "Ah Vous Dirai-Je Maman Var. V"
- mutopiadate = "1785"
- mutopiasource = "Paris: Porro, n.d. Plate 79."
- mutopiainstrument = "2 Guitars"
- moreInfo = "This little piece is a delight to play as a duet, but it is only one variation among many.  The <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2236'>complete set of Mozart's 12 variations</a> on <i>Ah Vous Dirai-Je Maman</i> for guitar duo is also available on Mutopia and includes detailed annotations for the players on each variation, including this one."
+  mutopiacomposer = "MozartWA"
+  mutopiatitle = "Ah Vous Dirai-Je Maman Var. V"
+  mutopiadate = "1785"
+  mutopiasource = "Paris: Porro, n.d. Plate 79."
+  mutopiainstrument = "2 Guitars"
+  moreInfo = "This little piece is a delight to play as a duet, but it is only one variation among many.  The <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2236'>complete set of Mozart's 12 variations</a> on <i>Ah Vous Dirai-Je Maman</i> for guitar duo is also available on Mutopia and includes detailed annotations for the players on each variation, including this one."
 
- footer = "Mutopia-2018/12/07-2238"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2018/12/07-2238"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper{
@@ -39,7 +39,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -123,8 +124,8 @@ fingerOutStaff = \revert Fingering.staff-padding
 % abbreviation to tweak a fingering location
 % e.g. <cis'-\fngXY #'(0 . 0.5)-1>
 fngXY = #(define-scheme-function (parser location xy fng) (number-pair? string-or-music?) #{
-     \tweak extra-offset #xy #fng
-#})
+  \tweak extra-offset #xy #fng
+           #})
 
 % right hand fingers
 P = \rightHandFinger #1
@@ -161,7 +162,7 @@ hiB   = ^\markup{ \smaller B}
 
 % tuplets
 hideTupletNumber = \override TupletNumber.stencil = ##f
-unhideTupletNumber = \revert TupletNumber.stencil 
+unhideTupletNumber = \revert TupletNumber.stencil
 hideTupletBracket = \override TupletBracket.bracket-visibility = ##f
 unhideTupletBracket = \revert TupletBracket.bracket-visibility
 
@@ -208,14 +209,14 @@ fe = \fermata
 #(define lo-pitch (ly:make-pitch -1 2 NATURAL) )
 
 % function to color notes that are near or out of range
-#(define (color-pitch-range grob) 
-  (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
-    (if pitch
-      (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
-        (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
-          (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
-            (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
-) ) ) ) ) ) )
+#(define (color-pitch-range grob)
+   (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
+     (if pitch
+         (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
+             (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
+                 (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
+                     (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
+                         ) ) ) ) ) ) )
 
 % string-number spanners (from snippets + dashed line)
 % use before \startTexSpan and \stopTextSpan
@@ -229,7 +230,7 @@ onOneString =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup  { \circle \number #strA }
+     \markup  { \circle \number #strA }
    #})
 onTwoStrings =
 #(define-music-function (parser location strA strB) (string? string?)
@@ -241,7 +242,7 @@ onTwoStrings =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup \concat { \circle \number #strA \circle \number #strB }
+     \markup \concat { \circle \number #strA \circle \number #strB }
    #})
 onThreeStrings =
 #(define-music-function (parser location strA strB strC) (string? string? string?)
@@ -253,12 +254,12 @@ onThreeStrings =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup \concat { \circle \number #strA \circle \number #strB \circle \number #strC }
+     \markup \concat { \circle \number #strA \circle \number #strB \circle \number #strC }
    #})
 
 
 % standard options
-stdOpts = { 
+stdOpts = {
   \fingerLeft \rhRight \stringDown
   \mergeDifferentlyHeadedOn
   \mergeDifferentlyDottedOn
@@ -361,7 +362,7 @@ varVC = \transpose c c' {
   r8 <e-1>16 <g-0> <c-2>4 | %20
   \onOneString "5"
   <d-4>8\startTextSpan r <b,-1> r | %21
-  <c-2>8\stopTextSpan 
+  <c-2>8\stopTextSpan
   \onOneString "6"
   r <e,-0>\pI\startTextSpan r | %22
   <f,-1>8 r <g,-3> r | %23
@@ -393,5 +394,3 @@ varV = \StffGrp \varVA \varVC
     }
   }
 }
-
-

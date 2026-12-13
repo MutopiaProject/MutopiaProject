@@ -2,16 +2,16 @@
 \include "header.ly"
 
 oboeOneNotes =  \relative c'' {
-  
+
   %\tempo 4 = 120
-  
+
   \key d \major
-  \time 4/4 
- 
+  \time 4/4
+
   %\markup { \huge { Allegro} }
   R1*3 |
   % 4
-  d4. \f a8 b a r4 | 
+  d4. \f a8 b a r4 |
   % 5
   d4. a8 b a r8 d16 d |
   % 6
@@ -36,7 +36,7 @@ oboeOneNotes =  \relative c'' {
   d8 cis r e16 e d8 cis r8 e16 e |
   % 16
   fis8 e r8 e16 e fis8 e r4 |
-  R1*2 | 
+  R1*2 |
   r2 r4 r8 d16 d |
   % 20
   d8 d r8 d16 d d8 d r8 d16 d |
@@ -89,7 +89,7 @@ oboeOneNotes =  \relative c'' {
   % 51
   a2 a4 a |
   % 52
-  a1 ~ | 
+  a1 ~ |
   a |r4 a a a |
   % 55
   a1 ~ | a | r2 d4 d |
@@ -100,7 +100,7 @@ oboeOneNotes =  \relative c'' {
   % 64
   fis1 ~ |fis ~ | fis4. fis8 g4 g |
   % 67
-  g1~ | 
+  g1~ |
   g4. g8 fis e fis g |
   % 69
   e2 r8 cis d e |
@@ -115,7 +115,7 @@ oboeOneNotes =  \relative c'' {
   d2 r2 |
   r4 r8 d g fis r8 d |
   % 76
-  g fis r4 r2 | 
+  g fis r4 r2 |
   r4 r8 d16 d g8 fis r8 d16 d |
   % 78
   g8 fis r8 a, a4 d |
@@ -157,12 +157,11 @@ BbClarinet =  \transpose bes c' \oboeOneNotes
 
 \score {
   <<
-    \context Staff=Clarinet \BbClarinet 
+    \context Staff=Clarinet \BbClarinet
   >>
 
   \header {
-	  instrument = "Bb Clarinet"
+    instrument = "Bb Clarinet"
   }
   \midi  {}
 }
-

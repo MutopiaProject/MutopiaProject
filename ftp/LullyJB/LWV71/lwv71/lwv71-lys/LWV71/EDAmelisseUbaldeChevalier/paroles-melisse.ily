@@ -1,4 +1,4 @@
-D'où vient que vous vous dé -- tour -- nez 
+D'où vient que vous vous dé -- tour -- nez
 de ces eaux et de cet om -- bra -- ge?
 Goût -- tez un doux re -- pos,
 é -- tran -- gers for -- tu -- nés,

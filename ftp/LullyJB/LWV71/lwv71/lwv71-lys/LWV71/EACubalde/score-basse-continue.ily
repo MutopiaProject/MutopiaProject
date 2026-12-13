@@ -5,8 +5,10 @@
         \global \basse \includeNotes "ubalde"
       >> \includeLyrics "paroles"
     >>
-    \newStaff << \global \basse \includeNotes "basse"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \global \basse \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
 }

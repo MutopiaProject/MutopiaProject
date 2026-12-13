@@ -22,4 +22,4 @@ fad'4. r4 r8 |
 si4. sol |
 re4 re'8 re' re' re' |
 re' dod' si fad'4 fad8 |
-si,4 
+si,4

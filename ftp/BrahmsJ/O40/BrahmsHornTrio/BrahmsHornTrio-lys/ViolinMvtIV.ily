@@ -288,4 +288,3 @@ violinMvtIV = \relative c'
   <ees ees'>4 r8 r4. |
   <ees, g,>2.\fermata |
 }
-

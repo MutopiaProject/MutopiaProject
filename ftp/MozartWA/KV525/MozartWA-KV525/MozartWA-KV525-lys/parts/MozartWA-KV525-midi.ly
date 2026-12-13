@@ -34,22 +34,3 @@
   \bookOutputName \thisFilenameMovIV    %-------- /common/variables.ily
   \include "../04_allegro/midi.ily"
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

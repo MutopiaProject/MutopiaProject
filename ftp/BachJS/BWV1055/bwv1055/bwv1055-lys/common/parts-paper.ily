@@ -45,8 +45,8 @@
 
   % Spacing between systems (dimensions entre systèmes)
   last-bottom-spacing = #'((basic-distance . 11) (minimum-distance . 10) (padding . 1) (stretchability . 0))
- 
-  
+
+
   ragged-bottom = ##f         % empêche la justification verticale des pages sauf la dernière si mis à ##t (défaut ##f)
   ragged-last = ##f           % empêche la justification du dernier système si mis à ##t (défaut ##f)
   ragged-last-bottom = ##f    % force la justification verticale de la dernière page si mis à ##f (défaut ##t)
@@ -93,7 +93,7 @@
 
   evenHeaderMarkup = \markup {
     \column {
-      \fill-line { 
+      \fill-line {
         { " " }
         {
           \center-column {
@@ -108,7 +108,8 @@
     }
   }
 
-  evenFooterMarkup = \markup { \override #'( baseline-skip . 0.5 )
+  evenFooterMarkup = \markup {
+    \override #'( baseline-skip . 0.5 )
     \column {
       \fill-line {
         %% Copyright header field only on first page.
@@ -120,7 +121,8 @@
     }
   }
 
-  oddFooterMarkup = \markup { \override #'( baseline-skip . 0.5 )
+  oddFooterMarkup = \markup {
+    \override #'( baseline-skip . 0.5 )
     \column {
       \fill-line {
         %% Copyright header field only on first page.
@@ -131,7 +133,5 @@
       \fill-line { \on-the-fly #not-part-first-page { \reference } }
     }
   }
-    
+
 }
-
-

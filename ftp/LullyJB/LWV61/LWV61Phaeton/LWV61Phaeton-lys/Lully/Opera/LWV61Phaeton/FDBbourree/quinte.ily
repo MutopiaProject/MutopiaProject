@@ -16,4 +16,4 @@ sib re' re' sol' |
 fa' la' re' re' |
 mi' do' do' sib |
 sib la8 sib do'4. do'8 |
-do'2. 
+do'2.

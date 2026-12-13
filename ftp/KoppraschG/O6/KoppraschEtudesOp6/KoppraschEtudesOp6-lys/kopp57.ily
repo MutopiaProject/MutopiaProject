@@ -56,4 +56,3 @@ koppFiftySeven = \relative c'
   g f d b g f d b |
   c4 e8 g c g e g c, g e g c,4 r | \bar "|."
 }
-

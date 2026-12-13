@@ -206,8 +206,10 @@ celloFourthMov =  \relative e, {
   | g,4-. r r2
   | g'1
   | g,4-. r r2
-  | \tuplet 3/2 { c,8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e]-. 
-  c[-. e-. g]-. c[-. g-. e]-. }
+  | \tuplet 3/2 {
+    c,8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e]-.
+    c[-. e-. g]-. c[-. g-. e]-.
+  }
   | \tuplet 3/2 { cis[ e g] bes[ g e] cis[ e g] bes[ g e] }
   | \tuplet 3/2 { d[\ff g b!] d[ b g] d[ g b] d[ b g] }
   | d4-. r d-. r

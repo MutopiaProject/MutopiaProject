@@ -4,11 +4,12 @@
 #(set-global-staff-size 14)
 
 \score {
-	\new StaffGroup \keepWithTag #'score \music
-	\layout {}
-	\midi {\context {
-			\Score 
-			tempoWholesPerMinute = #(ly:make-moment 90 4)
-		}
-	}
+  \new StaffGroup \keepWithTag #'score \music
+  \layout {}
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 90 4)
+    }
+  }
 }

@@ -5,7 +5,7 @@ global = \includeNotes #"global"
   <<
     \lyricStaff \markup Sesto. <<
       \keepWithTag #'partUp \global
-      \sesto \includeNotes #"sesto" 
+      \sesto \includeNotes #"sesto"
     >> \includeLyrics #"sesto-lyrics"
     \new PianoStaff <<
       \new Staff <<

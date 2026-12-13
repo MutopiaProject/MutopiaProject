@@ -115,4 +115,3 @@ bassoonsMvtI = \relative c'
   <fis d>4 r8 <e a,> <fis d> <e a,> <fis d> <e a,> |
   << {fis8 d, d d d4} \\ {d'8 d, d d d4} >> r4 |
 }
-

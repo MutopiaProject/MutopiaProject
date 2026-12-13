@@ -7,11 +7,11 @@
 % \include "expressions.ily"
 
 violaThirdMov =  \relative f' {
-    \clef "alto"
-    \key bf \major
-    \time 3/8
-    \tempo "Allegro assai"
-    \repeat volta 2 {
+  \clef "alto"
+  \key bf \major
+  \time 3/8
+  \tempo "Allegro assai"
+  \repeat volta 2 {
     R4. | % 2
     f8_\parenF f,8 r8 | % 3
     R4. | % 4
@@ -57,9 +57,9 @@ violaThirdMov =  \relative f' {
     a8) a8( c8) | % 43
     bf8 -. a8-\tweak Y-offset #-2.4 -. g8-\tweak Y-offset #-2.8 -. | % 44
     f4 r8
-    }
-    \partLineBreak
-    \repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     | % 45
     R4.*4 | % 49
     f4. | \barNumberCheck #50
@@ -124,5 +124,5 @@ violaThirdMov =  \relative f' {
     f8) f8( bf8) | % 109
     c8-\tweak Y-offset #-1.4 -. bf8-\tweak Y-offset #-1.8 -. a8 -. | \barNumberCheck #110
     <bf f' bf>4 r8
-    }
-    }
+  }
+}

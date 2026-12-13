@@ -1,6 +1,6 @@
 \partial 4
-g4 
-fis4 d e fis 
+g4
+fis4 d e fis
 g b, a, g, |
 d c b, g, |
 %%5

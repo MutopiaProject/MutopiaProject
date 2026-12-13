@@ -3,10 +3,10 @@
 
 % LESSON XXIX. Prelude in E minor.
 
-\score { 
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXIXUpperPrel
-		    \new Staff = "lower" \LessonXXIXLowerPrel
-	  >>
-	  \layout { }
+\score {
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXIXUpperPrel
+    \new Staff = "lower" \LessonXXIXLowerPrel
+  >>
+  \layout { }
 }

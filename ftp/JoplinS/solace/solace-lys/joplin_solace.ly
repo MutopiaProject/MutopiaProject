@@ -1,10 +1,10 @@
 \version "2.19.15"
 
 
-                                %                   "SOLACE"
-                                %                by SCOTT JOPLIN
-                                %
-                                %  Please see "header.ly" for more information
+%                   "SOLACE"
+%                by SCOTT JOPLIN
+%
+%  Please see "header.ly" for more information
 
 \include "english.ly"
 \include "header.ly"
@@ -32,30 +32,30 @@ ohh = { \once\override NoteHead.transparent = ##t }
 
 
 scoreAll =  {
-    \new PianoStaff {
-        \set PianoStaff.midiInstrument = "honky-tonk"
-        \override PianoStaff.NoteCollision.merge-differently-dotted = ##t
-        <<
-            \new Staff = "rh" {
-                \accidentalStyle default
-                \myMark \introRH \break
-                \myMark \partOneRH
-                \myMark \partTwoRH
-                \myMark \partThreeRH
-                \myMark \partFourRH
-                \myMark \partFiveRH
-            }
-            \new Staff = "lh" {
-                \accidentalStyle default
-                \introLH
-                \partOneLH
-                \partTwoLH
-                \partThreeLH
-                \partFourLH
-                \partFiveLH
-            }
-        >>
-    }
+  \new PianoStaff {
+    \set PianoStaff.midiInstrument = "honky-tonk"
+    \override PianoStaff.NoteCollision.merge-differently-dotted = ##t
+    <<
+      \new Staff = "rh" {
+        \accidentalStyle default
+        \myMark \introRH \break
+        \myMark \partOneRH
+        \myMark \partTwoRH
+        \myMark \partThreeRH
+        \myMark \partFourRH
+        \myMark \partFiveRH
+      }
+      \new Staff = "lh" {
+        \accidentalStyle default
+        \introLH
+        \partOneLH
+        \partTwoLH
+        \partThreeLH
+        \partFourLH
+        \partFiveLH
+      }
+    >>
+  }
 }
 
 \score {
@@ -64,19 +64,19 @@ scoreAll =  {
 }
 
 
-                                % ALL REPEATS, MIDI ONLY
+% ALL REPEATS, MIDI ONLY
 \score
 {
 
-    {
-        \applyMusic #unfold-repeats
-        \scoreAll
+  {
+    \applyMusic #unfold-repeats
+    \scoreAll
+  }
+  \midi {
+    \tempo 4 = 72
+    \context {
+      \Voice
+      \remove "Dynamic_performer"
     }
-    \midi {
-        \tempo 4 = 72
-        \context {
-            \Voice
-            \remove "Dynamic_performer"
-        }
-    }
+  }
 }

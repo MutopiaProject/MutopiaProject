@@ -1,7 +1,7 @@
 \partial 4
-r4 
-R1 
-R 
+r4
+R1
+R
 R |
 %%5
 R |

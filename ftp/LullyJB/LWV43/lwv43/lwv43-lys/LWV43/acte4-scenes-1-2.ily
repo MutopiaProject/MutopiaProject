@@ -4,7 +4,7 @@
   \act "ACTE IV"
   \scene "SCENE PREMIÈRE."
   \scenePersonnages \justify {
-    Dorante, Dorimène, Monsieur Jourdain, Deux musiciens, 
+    Dorante, Dorimène, Monsieur Jourdain, Deux musiciens,
     une musicienne, laquais.
   }
   \vspace #1

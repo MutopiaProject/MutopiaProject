@@ -10,7 +10,7 @@
     \null
     \wordwrap {
       \italic { LE TEMPLE DE LA GLOIRE, } FESTE donnée a Versailles le 27
-      Novembre 1745. Remise au Theatre de l'Academie Royale de Musique le 
+      Novembre 1745. Remise au Theatre de l'Academie Royale de Musique le
       19 Avril 1746, la Musique de M. Rameau.
       \italic { LES FESTES DE RAMIRE } Mise en Musique Par Monsieur Rameau,
       1746.
@@ -117,7 +117,7 @@
 \scene "Scène Dernière" \markup \wordwrap-center {
   Chœur et troupe de la suite de Ramire,
   sous la forme des Grâces, des Amours et des Plaisirs,
-  et les acteurs précédents 
+  et les acteurs précédents
 }
 \piece "HAsarabande" "Sarabande en rondeau"
 \airTitre "HBgraces" "Trio des trois Graces" \markup {  Trio des trois Grâces : \italic { La nature en vous formant } }
@@ -127,9 +127,11 @@
   \line \vcenter {
     \line { On reprend la gavotte }
     \score {
-      { \key do \minor \time 2/2 \solUn
+      {
+        \key do \minor \time 2/2 \solUn
         do''2 mib''8 ( re'' ) do'' ( si' )|
-        \appoggiatura si' do''4. fa''8 \custosNote mib''4 }
+        \appoggiatura si' do''4. fa''8 \custosNote mib''4
+      }
       \layout { indent= \noindent ragged-right = ##t }
     }
     \line { page \page-ref #'HCgavotte "00" "?" \hspace #-1 .  }
@@ -168,14 +170,16 @@
 \piece "HZBtambourin" "Premier tambourin"
 \piece "HZCtambourin" "Deuxième tambourin"
 \markup \titre \column {
-  \fill-line { 
+  \fill-line {
     \line \vcenter {
       \line { Le premier tambourin se reprend }
       \score {
-        { \key re \major \time 2/4 \solUn
+        {
+          \key re \major \time 2/4 \solUn
           \partial 4  re''8 fad''16 sol'' |
           la''4 re''8 sol''16 la'' |
-          \custosNote si'' }
+          \custosNote si''
+        }
         \layout { indent= \noindent ragged-right = ##t }
       }
     }

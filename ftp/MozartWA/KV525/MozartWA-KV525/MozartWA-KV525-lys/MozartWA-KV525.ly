@@ -14,7 +14,7 @@
 thisInstrName = \combinedPublicationName            %----------- /common/variables.ily
 Part = " " %----------- [blank for conductor]
 
-\bookpart { \CoverA } 
+\bookpart { \CoverA }
 %--------------- First Mov: Allegro
 thisIdentifier = \thisIdentifierMovI     %---------------------- /common/variables.ily [set to corresponding movement]
 thisTempo =      \thisTempoMovI          %---------------------- /common/variables.ily [set to corresponding movement]
@@ -46,12 +46,3 @@ thisTempo =      \thisTempoMovIV          %---------------------- /common/variab
 thisTocLabel =   \label \thisLabelMovIV   %---------------------- /common/variables.ily [set to corresponding movement]
 \include "04_allegro/music.ily"                %---------------------- [set to corresponding movement folder]
 \bookpart { \include "common/conductor-staff.ily" }
-
-
-
-
-
-
-
-
-

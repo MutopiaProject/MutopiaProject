@@ -1,26 +1,26 @@
 \version "2.18.2"
 
 \header {
-    title =       "Etude 15"
-    opus =        "Op. 60, No. 15"
-    composer =    "Matteo Carcassi"
-    piece =       "Allegro moderato"
+  title =       "Etude 15"
+  opus =        "Op. 60, No. 15"
+  composer =    "Matteo Carcassi"
+  piece =       "Allegro moderato"
 
-    mutopiatitle = "Etude 15"
-    mutopiacomposer = "CarcassiM"
-    mutopiaopus = "O 60"
-    mutopiainstrument = "Guitar"
-    date = "19th C."
-    source = "Mayence, B. Schott's Söhne"
-    % From Boije 94
-    style = "Classical"
-    license = "CC0-1.0"
-    maintainer = "Jeff Covey"
-    maintainerEmail = "jeff.covey@pobox.com"
+  mutopiatitle = "Etude 15"
+  mutopiacomposer = "CarcassiM"
+  mutopiaopus = "O 60"
+  mutopiainstrument = "Guitar"
+  date = "19th C."
+  source = "Mayence, B. Schott's Söhne"
+  % From Boije 94
+  style = "Classical"
+  license = "CC0-1.0"
+  maintainer = "Jeff Covey"
+  maintainerEmail = "jeff.covey@pobox.com"
 
- footer = "Mutopia-2015/08/18-16"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/08/18-16"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \paper {
@@ -35,9 +35,9 @@
 globalA =  { \time 4/4 \skip 1*8 \bar ":|." }
 globalB =  { \skip 1*34 \bar "|."           }
 midiStuff = \context Staff = "guitar" {
-    \set Staff.midiInstrument = "acoustic guitar (nylon)"
-    \transposition c  % guitar music actually sounds an
-                      % octave lower than written.
+  \set Staff.midiInstrument = "acoustic guitar (nylon)"
+  \transposition c  % guitar music actually sounds an
+  % octave lower than written.
 }
 
 melodyA =  \relative c' {
@@ -96,7 +96,7 @@ bassA =  \relative c' {
   \stemDown
   c2 \mf e
   g_\markup { \italic "cresc." } c d \f f e c \>
-   c,\! e a \< c  d,\! d \>  g\! \p g,4 \skip 4*1
+  c,\! e a \< c  d,\! d \>  g\! \p g,4 \skip 4*1
 }
 bassB =  \relative c' {
   \stemDown
@@ -111,9 +111,9 @@ bassB =  \relative c' {
 }
 
 aSectionMusic = <<
-        \globalA
-        \context Voice = melodyVoiceA { \melodyA }
-        \context Voice = bassVoiceA   { \bassA   }
+  \globalA
+  \context Voice = melodyVoiceA { \melodyA }
+  \context Voice = bassVoiceA   { \bassA   }
 >>
 %xaSectionFingerings = <<
 %       \context Voice = melodyVoicA { \fingeringsMelodyA }
@@ -121,9 +121,9 @@ aSectionMusic = <<
 %      >>
 
 bSectionMusic = <<
-        \globalB
-        \context Voice = melodyVoiceB { \melodyB }
-        \context Voice = bassVoiceB { \bassB }
+  \globalB
+  \context Voice = melodyVoiceB { \melodyB }
+  \context Voice = bassVoiceB { \bassB }
 >>
 % bSectionFingerings = <<
 %       \context Voice = melodyVoiceB { \fingeringsMelodyB }
@@ -132,12 +132,12 @@ bSectionMusic = <<
 
 % dvi output =  without fingerings
 \score {
-    \context Staff = "guitar"     {
-      \aSectionMusic
-      \bSectionMusic
-    }
+  \context Staff = "guitar"     {
+    \aSectionMusic
+    \bSectionMusic
+  }
   \layout {
-        line-width = 18.0 \cm
+    line-width = 18.0 \cm
   }
 }
 
@@ -150,6 +150,6 @@ bSectionMusic = <<
 
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 }

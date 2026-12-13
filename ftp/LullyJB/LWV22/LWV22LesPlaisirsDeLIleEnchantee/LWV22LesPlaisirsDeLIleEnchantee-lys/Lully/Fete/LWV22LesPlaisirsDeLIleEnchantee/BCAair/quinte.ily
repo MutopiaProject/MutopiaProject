@@ -12,4 +12,4 @@ la4. la8 si re' re'8. re'16 |
 re'2. r8 sol |
 la4. la8 re'4 mi' |
 la4. la8 si re' re'8. re'16 |
-re'2. 
+re'2.

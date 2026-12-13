@@ -18,8 +18,8 @@
   maintainerEmail = "ambs@cpan.org"
   maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"
 
- footer = "Mutopia-2013/01/06-464"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/01/06-464"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 \paper {
@@ -256,14 +256,22 @@ secondoDown =  {
       \set Timing.measureLength = #(ly:make-moment 1 4)
       r4
       \set Timing.measureLength = #(ly:make-moment 4 4)
-      << {gis,8-4 <b-3 d-2 e-1> <b d e> <b d e> gis <b d e> <b d e> <b d e>} \\
-	 {gis2 gis2} >>
-      << {a8-5 <cis-3 e-1> <cis e> <cis e> a <cis e> <cis e> <cis e>} \\
-	 {a2 a2} >>
-      << {ais8-5 <cis-4 e-2 fis-1> <cis e fis> <cis e fis> ais <cis e fis> <cis e fis> <cis e fis>} \\
-	 {ais2 ais2} >>
-      << {b8-5 <d-3 fis-2> <d fis> <d fis> b <d fis> <d fis> <d fis>}\\
-	 {b2 b2} >>
+      <<
+        {gis,8-4 <b-3 d-2 e-1> <b d e> <b d e> gis <b d e> <b d e> <b d e>} \\
+        {gis2 gis2}
+      >>
+      <<
+        {a8-5 <cis-3 e-1> <cis e> <cis e> a <cis e> <cis e> <cis e>} \\
+        {a2 a2}
+      >>
+      <<
+        {ais8-5 <cis-4 e-2 fis-1> <cis e fis> <cis e fis> ais <cis e fis> <cis e fis> <cis e fis>} \\
+        {ais2 ais2}
+      >>
+      <<
+        {b8-5 <d-3 fis-2> <d fis> <d fis> b <d fis> <d fis> <d fis>}\\
+        {b2 b2}
+      >>
 
       <g g'>8 r <fis fis'> r <e e'> r <g g'> r
       <fis fis'> r <fis fis'> r <fis fis'> r <fis fis'> r

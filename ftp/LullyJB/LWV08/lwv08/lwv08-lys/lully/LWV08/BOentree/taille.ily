@@ -22,4 +22,4 @@ mi'4 mi'2 |
 re'2 re'4 |
 mi'4 fad'4. -\prall sol'8 |
 sol'2. |
-sol'2 
+sol'2

@@ -1,6 +1,7 @@
 \version "2.16.1"
 
-oneviolaonemoderato = \new Voice { \relative c' {
+oneviolaonemoderato = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 1"
     \set Staff.midiInstrument = "viola"
     \clef alto
@@ -72,7 +73,8 @@ oneviolaonemoderato = \new Voice { \relative c' {
 }
 
 
-oneviolaonerondo = \new Voice { \relative c' {
+oneviolaonerondo = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 1"
     \set Staff.midiInstrument = "viola"
 

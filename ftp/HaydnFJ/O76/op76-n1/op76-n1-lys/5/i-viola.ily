@@ -103,10 +103,12 @@ violaFirstMov =  \relative d' {
 
   \bar "||"
 
-  | fis16\mf-. a-. fis-. a-. fis-. a-. 
+  | fis16\mf-. a-. fis-. a-. fis-. a-.
   \repeat unfold 3 { g-. a-. }
-  | \repeat unfold 4 { fis-. a-. fis-. a-. fis-. a-.
-  g-. a-. g-. a-. g-. a-. }
+  | \repeat unfold 4 {
+    fis-. a-. fis-. a-. fis-. a-.
+    g-. a-. g-. a-. g-. a-.
+  }
 
   % 81
   | d,8.( e16 fis8) g( e cis)
@@ -128,7 +130,7 @@ violaFirstMov =  \relative d' {
   | d g b cis! d b b ais cis b ais gis
   | fis b d e fis d d cis e d cis b
   | a!4 r8 e8.( fis16 e8)
-  | fis16-. a-. fis-. a-. fis-. a-. 
+  | fis16-. a-. fis-. a-. fis-. a-.
   g-. a-. g-. a-. g-. a-.
   | fis4 r8 e8.( fis16 e8)
 

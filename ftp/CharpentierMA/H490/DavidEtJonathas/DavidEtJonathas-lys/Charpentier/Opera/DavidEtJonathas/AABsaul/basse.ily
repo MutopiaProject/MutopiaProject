@@ -85,4 +85,3 @@ fa fa re sol mib fa |
 sib, sib sib do' la la |
 re' re16 do sib,8 do la, re |
 sol,2. |
-

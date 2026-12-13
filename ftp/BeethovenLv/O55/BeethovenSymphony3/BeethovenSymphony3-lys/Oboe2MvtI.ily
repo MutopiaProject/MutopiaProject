@@ -117,10 +117,10 @@ oboeTwoMvtI = \relative c''
   \alternative
   {
     {
-       R2.*4 |
+      R2.*4 |
     }
     {
-       R2.*2 |
+      R2.*2 |
     }
   }
   R2.*31 |
@@ -349,4 +349,3 @@ oboeTwoMvtI = \relative c''
   f4-. d-.\ff \repeat unfold 10 {d-.} |
   ees r r | ees r r | ees r r | \bar "|."
 }
-

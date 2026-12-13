@@ -17,4 +17,4 @@ re1 sol,2 |
 sol2 sol1 |
 do2 la,2 re2 |
 sol,2 fad,2 sol,2 |
-re,1 sol,2 
+re,1 sol,2

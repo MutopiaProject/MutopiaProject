@@ -13,4 +13,4 @@ dod4 dod16 r dod dod sold8 sold16 la |
 \appoggiatura sold8 la2 r4 r8 re' |
 re'4. re'16 re' la8 la16 si |
 \appoggiatura si8 dod'4 dod'8 r16 dod' red'4 red'16 red' red' mi' |
-mi'4 
+mi'4

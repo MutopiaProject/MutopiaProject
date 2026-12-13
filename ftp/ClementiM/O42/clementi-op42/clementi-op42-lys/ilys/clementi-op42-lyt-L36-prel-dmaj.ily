@@ -4,9 +4,9 @@
 % LESSON XXXVI. Prelude in D Major.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVIUpperA
-		    \new Staff = "lower" \LessonXXXVILowerA
-	  >>
-	  \layout { \context { \Staff \consists "Span_arpeggio_engraver" } }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXVIUpperA
+    \new Staff = "lower" \LessonXXXVILowerA
+  >>
+  \layout { \context { \Staff \consists "Span_arpeggio_engraver" } }
 }

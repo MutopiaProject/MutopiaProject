@@ -90,14 +90,18 @@ SgMbFlautoI = \relative c'' {
   b16[ e a-. \tweak #'extra-offset #'(-0.5 . 3 ) r32 \! gis]-. )
   \dynamicSpannerOff
   \partcombineChords
-  <<{gis16 ( fis ) r e-. e ( dis ) r cis-. cis ( b! ) r a-. \partcombineAutomatic a ( gis! fis e )}
-    {s4 \f s s8 s16 s32 \dim s \!}>>
-  <<{
+  <<
+    {gis16 ( fis ) r e-. e ( dis ) r cis-. cis ( b! ) r a-. \partcombineAutomatic a ( gis! fis e )}
+    {s4 \f s s8 s16 s32 \dim s \!}
+  >>
+  <<
+    {
       \once \override NoteColumn #'force-hshift = #0.7
       g!4. ( fis16 e \once \override NoteColumn #'force-hshift = #0.7
       \once \override Beam #'positions = #'(5.0 . 5.9) d8 [b' c!8. fis,!16]
     }
-    {s8 s %{\>%} s4 s %{\p%}}>>
+    {s8 s %{\>%} s4 s %{\p%}}
+  >>
   \once \override NoteColumn #'force-hshift = #0.4 g4 ) r r2
   \partcombineUnisono
   R1
@@ -192,13 +196,13 @@ SgMbFlautoI = \relative c'' {
     a4 \fz
     \afterGrace {
       f4 _\markup {\tiny \natural} -\tweak #'outside-staff-priority #2000
-        -\tweak #'X-offset #-4.5 -\tweak #'Y-offset #-3.5 \fz \startTrillSpan
+      -\tweak #'X-offset #-4.5 -\tweak #'Y-offset #-3.5 \fz \startTrillSpan
     }
     {e!16 \stopTrillSpan ([f])}
     \afterGrace {c'4 \fz \startTrillSpan}{b16 \stopTrillSpan ([c])}
     \afterGrace {
       d,4 _\markup {\tiny \flat} -\tweak #'outside-staff-priority #2000
-        -\tweak #'X-offset #-4.5 -\tweak #'Y-offset #-3.5 \fz \startTrillSpan
+      -\tweak #'X-offset #-4.5 -\tweak #'Y-offset #-3.5 \fz \startTrillSpan
     }
     {cis16 \stopTrillSpan ([d])}
     \afterGrace {f4 \fz \startTrillSpan}{e!16 \stopTrillSpan ([f])}
@@ -276,11 +280,13 @@ SgMbFlautoII = \relative c'' {
   des4 r r2
   \repeat unfold 5 R1
   \dynamicSpannerOff
-  <<{e'16 ( b ) r gis-. gis ( b ) r e,-. e ( gis ) r b,-. b8 ( b'? ) ~}{s4 \f s s8 s16 s32 \dim s \!}>> 
-  <<{
+  <<{e'16 ( b ) r gis-. gis ( b ) r e,-. e ( gis ) r b,-. b8 ( b'? ) ~}{s4 \f s s8 s16 s32 \dim s \!}>>
+  <<
+    {
       \once \override Stem #'length = #8 b8 ( c4 d16 e
       \once \override Tie #'Y-offset = #1.4 d2 ) ^~
-    }{s8 s \> s4 s \p}>>
+    }{s8 s \> s4 s \p}
+  >>
   d4 r r2
   R1
   <<{r2 g,2}{s2 \bracketedHairpin s4 \f -\tweak #'X-offset #1.8 \< s8 s16 \!}>>
@@ -354,4 +360,3 @@ voiceSgMbFlautoIAII = \new Voice {
   \clef treble
   \partcombine \SgMbFlautoI \SgMbFlautoII
 }
-

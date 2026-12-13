@@ -21,8 +21,10 @@
         \global \basse \includeNotes "voix-basse"
       >> \includeLyrics "paroles"
     >>
-    \newStaff << \global \basse \includeNotes "basse-continue"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \global \basse \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout {
     indent = \noindent

@@ -5,7 +5,7 @@ ah, sem -- pre pian -- ge -- rò;
 ah, ah, ah sem -- pre pian -- ge -- rò;
 son na -- "ta a" la -- gri -- mar,
 "e il" dol -- ce mio con -- for -- to,
-ah, sem -- pre pian -- ge -- rò, 
+ah, sem -- pre pian -- ge -- rò,
 ah sem -- pre, ah sem -- pre, ah sem -- pre,
 sem -- _ pre pian -- ge -- rò,
 ah sem -- pre, ah, ah, ah sem -- pre pian -- ge -- rò.

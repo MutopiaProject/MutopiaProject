@@ -1,16 +1,26 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
-      \new Staff << \instrumentName \markup Hautbois
-                    \global \includeNotes "hautbois" >>
-      \new Staff << \instrumentName \markup Violons
-                    \global \includeNotes "violon" >>
-      \new Staff << \instrumentName \markup Haute-contres
-                    \global \includeNotes "haute-contre" >>
-      \new Staff << \instrumentName \markup Tailles
-                    \global \includeNotes "taille" >>
-      \new Staff << \instrumentName \markup Bassons
-                    \global \includeNotes "basson" >>
+      \new Staff <<
+        \instrumentName \markup Hautbois
+        \global \includeNotes "hautbois"
+      >>
+      \new Staff <<
+        \instrumentName \markup Violons
+        \global \includeNotes "violon"
+      >>
+      \new Staff <<
+        \instrumentName \markup Haute-contres
+        \global \includeNotes "haute-contre"
+      >>
+      \new Staff <<
+        \instrumentName \markup Tailles
+        \global \includeNotes "taille"
+      >>
+      \new Staff <<
+        \instrumentName \markup Bassons
+        \global \includeNotes "basson"
+      >>
     >>
     \new ChoirStaff \with { instrumentName = "Chœur          " } <<
       \new Staff \withLyrics <<
@@ -32,8 +42,10 @@
         \global \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \instrumentName \markup { Basse continue }
-                  \global \includeNotes "basse" >>
+    \new Staff <<
+      \instrumentName \markup { Basse continue }
+      \global \includeNotes "basse"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }

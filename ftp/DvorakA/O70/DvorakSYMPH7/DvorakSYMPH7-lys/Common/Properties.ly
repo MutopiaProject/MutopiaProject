@@ -15,9 +15,9 @@
 \include "Common/Version.ly"
 
 \tag #'partScore {
-  \override Voice.Hairpin #'minimum-length = #2			
-        % auparavant 4
-        % Si trop court, ajouter -\tweak #'minimum-lenght = #xx devant le soufflet
+  \override Voice.Hairpin #'minimum-length = #2
+  % auparavant 4
+  % Si trop court, ajouter -\tweak #'minimum-lenght = #xx devant le soufflet
 }
 # (set-accidental-style 'modern )
 \set Score.skipBars = ##t					% Rassemble les mesures vides dans les parties séparées
@@ -32,7 +32,7 @@
 \override Score.BarNumber #'font-size = #1			% Augmente la dimension des numéros de mesure
 \override Score.BarNumber #'padding = #1.8			% Augmente la distance des numéros de mesure
 \override MultiMeasureRest #'expand-limit = #9			% groupe les silences multimesures de plus de 9 mesures
-                                                                % en 1 bloc
+% en 1 bloc
 \override Voice.MultiMeasureRest #'minimum-length = #12		% Taille minimum pour les silences multi-mesure
 \override Score.FootnoteItem #'annotation-line = ##f		% Supprime la liaison entre la note référencée et le *
 \dynamicLineSpannerStandard
@@ -41,7 +41,7 @@
 %	== \override TupletBracket #'bracket-visibility = ##f	% empêche les crochets au dessus des tuplets
 \hairpinToBarLineFalse
 %	== \override Hairpin #'to-barline = ##f			% Le soufflet s'arrête sur la première note et non
-                                                                % sur la barre de mesure
+% sur la barre de mesure
 \dynamicSpannerOff						% Empêche les tirets lors d'un cresc - - - ou dim - - -
 %	== {\override DynamicTextSpanner #'style = #'none}
 \stretchDynamicText                                             %impose une largeur physique (minimale) aux dynamiques

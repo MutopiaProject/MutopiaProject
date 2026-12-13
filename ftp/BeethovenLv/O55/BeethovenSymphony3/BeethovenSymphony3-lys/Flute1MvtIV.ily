@@ -152,8 +152,8 @@ fluteOneMvtIV = \relative c'''
   d cis d cis d cis d cis |
   b a g fis e d cis b |
   a8 r
-    \once \override Script #'script-priority = #-100
-    e'4^\trill^\markup{\teeny\sharp} |
+  \once \override Script #'script-priority = #-100
+  e'4^\trill^\markup{\teeny\sharp} |
   d8 r8 r4 |
   r4 \times 2/3 {e'8\sf e e} |
   r4 \times 2/3 {g8\sf g g} |
@@ -178,7 +178,7 @@ fluteOneMvtIV = \relative c'''
   g'\sf |
   g,\sf |
   c\sf |
-  ees\sf 
+  ees\sf
   d\sf |
   d4-. d-. |
   d8 r r4 |
@@ -288,12 +288,12 @@ fluteOneMvtIV = \relative c'''
   \crescTextCresc
   r4 d~\< |
   \times 4/6 {d16-. ees-. f-. ees-. d-. c-. }
-    \times 4/6 {bes-. c-. bes-. aes-. g-. f-. } |
+  \times 4/6 {bes-. c-. bes-. aes-. g-. f-. } |
   ees8 r r4 |
   R2 |
   r4 d'(\< |
   \times 4/6 {des16( ees) f-. ees-. des-. c-. }
-    \times 4/6 {bes-. aes-. g-. f-. ees-. des-. } |
+  \times 4/6 {bes-. aes-. g-. f-. ees-. des-. } |
   c8\p r r4 |
   R2*11 |
   \once \override Staff.DynamicText #'self-alignment-X = #LEFT
@@ -355,4 +355,3 @@ fluteOneMvtIV = \relative c'''
   g8 r r4 |
   ees4 r\fermata |
 }
-

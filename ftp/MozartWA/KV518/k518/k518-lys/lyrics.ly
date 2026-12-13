@@ -5,11 +5,11 @@
 stanzaI = \lyrics {
   \set stanza = "1. "
 
-  So -- bald __ Da -- mö -- tas Chlo -- en __ sieht, __ 
+  So -- bald __ Da -- mö -- tas Chlo -- en __ sieht, __
   so sucht __ er mit __ be -- red -- ten Bli -- cken ihr si -- ne Kla -- gen
   aus -- zu -- drü -- cken und __ ih -- re Wan -- ge -- glüht.
 
-  Sie schei -- net sei -- ne stil -- len Kla -- gen 
+  Sie schei -- net sei -- ne stil -- len Kla -- gen
   mehr als zur Hälf -- te zu ver -- steh'n,
 
   und er ist jung,
@@ -20,11 +20,11 @@ stanzaI = \lyrics {
 stanzaII = \lyrics {
   \set stanza = "2. "
 
-  Ver -- misst __ er Chlo -- en auf der __ Flur, __ 
+  Ver -- misst __ er Chlo -- en auf der __ Flur, __
   be -- trübt __ wird er __ von dan -- nen schei -- den;
   dann a -- ber hüpft er vol -- ler Freu -- den, ent -- deckt er Chlo -- en __ nur.
 
-  Er küsst ihr un -- ter tau -- send Fra -- gen die Hand, 
+  Er küsst ihr un -- ter tau -- send Fra -- gen die Hand,
   und Chlo -- e lässt's ge -- scheh'n,
 
   und er ist jung,
@@ -53,7 +53,7 @@ stanzaIV = \lyrics {
 
   Wenn sie __ ein küh -- ler, heit -- rer __ Bach, __
   be -- schützt von Bü -- schen, ein -- ge -- la -- den,
-  in sei -- nen Wel -- len sich zu ba -- den, 
+  in sei -- nen Wel -- len sich zu ba -- den,
   so __ schleicht er li -- stig nach.
 
   In die -- sen schwü -- len Som -- mer -- ta -- gen

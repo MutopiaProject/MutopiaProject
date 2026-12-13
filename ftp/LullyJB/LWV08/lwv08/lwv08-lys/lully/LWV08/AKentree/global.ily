@@ -13,7 +13,7 @@ s1*6
 \time 3/2
 s1.*4
 s2 s4. \bar "|:" s8 s2 s1.*2
-\firstAndSecondTime { 
+\firstAndSecondTime {
   \set Score.measureLength = #(ly:make-moment 4 4)
   s1
 } {

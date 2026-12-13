@@ -22,7 +22,7 @@
     \context Voice = "markings" { \markingsI }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -51,7 +51,7 @@
     \context Voice = "markings" { \markingsII }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -82,7 +82,7 @@
     \context Voice=markingsBis { \markingsIIIbis }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -111,7 +111,7 @@
     \context Voice = "markings" { \markingsIV }
   >>
 
-  
+
   \midi {
     \context {
       \Score

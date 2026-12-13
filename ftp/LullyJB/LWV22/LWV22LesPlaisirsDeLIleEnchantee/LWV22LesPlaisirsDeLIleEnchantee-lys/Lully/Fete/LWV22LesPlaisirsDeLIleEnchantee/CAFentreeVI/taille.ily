@@ -22,4 +22,4 @@ do' fa'8 sol' la'4 sol' |
 fa'2. fa'4 |
 fa'2 la'4. la'8 |
 re'4 mib' re'4. re'8 |
-re'2. 
+re'2.

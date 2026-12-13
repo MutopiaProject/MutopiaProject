@@ -16,4 +16,4 @@ sol' la' si'4 do''4. do''8 |
 do''2 la'4. sib'8 |
 la'4 si' do''4. do''8 |
 do''4 sib' la'4. sol'8 |
-sol'2 
+sol'2

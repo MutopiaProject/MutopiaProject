@@ -1,11 +1,11 @@
 \version "2.11.48"
 
 \paper {
-    page-top-space = #0.0
-    %indent = 0.0
-    line-width = 18.0\cm
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  page-top-space = #0.0
+  %indent = 0.0
+  line-width = 18.0\cm
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 % #(set-default-paper-size "a4")
@@ -13,29 +13,30 @@
 #(set-global-staff-size 19)
 
 \header {
-        title = "Partita III BWV 1006"
-        subtitle = "\"Sechs Sonaten für Violine\""
-        piece = "7. Gigue"
-        mutopiatitle = "BWV 1006 - Gigue"
-        composer = "Johann Sebastian Bach (1685-1750)"
-        mutopiacomposer = "BachJS"
-        opus = "BWV 1006"
-        date = "1720"
-        mutopiainstrument = "Violine"
-        style = "Baroque"
-        source = "Bach-Gesellschaft Edition 1879 Band 27.1"
-        license = "CC-BY-SA-4.0"
-        maintainer = "Hajo Dezelski"
-		maintainerWeb = "http://www.roxele.de/"
-        maintainerEmail = "dl1sdz (at) gmail.com"
-	
- footer = "Mutopia-2008/07/13-1475"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  title = "Partita III BWV 1006"
+  subtitle = "\"Sechs Sonaten für Violine\""
+  piece = "7. Gigue"
+  mutopiatitle = "BWV 1006 - Gigue"
+  composer = "Johann Sebastian Bach (1685-1750)"
+  mutopiacomposer = "BachJS"
+  opus = "BWV 1006"
+  date = "1720"
+  mutopiainstrument = "Violine"
+  style = "Baroque"
+  source = "Bach-Gesellschaft Edition 1879 Band 27.1"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Hajo Dezelski"
+  maintainerWeb = "http://www.roxele.de/"
+  maintainerEmail = "dl1sdz (at) gmail.com"
+
+  footer = "Mutopia-2008/07/13-1475"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 melody =  \relative b' {
-	\repeat volta 2 { % begin repeat
- 	\partial 8 b'8 | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 b'8 | % 0
     gis8 [(e) b ] e,16 [ fis gis a b cis ] | % 1
     dis16 [ (e fis8) fis ] a,16 [ (gis a8) fis' ] | % 2
     b,,16 [ cis dis e fis gis ] a [ gis a cis b a ] | % 3
@@ -53,11 +54,12 @@ melody =  \relative b' {
     fis16 [ e' (dis cis b ais) ] fis'8 [ e16 dis cis dis ] | % 15
     b8 [ fis16 e dis cis ] b4 s8 | % 16
 
-	} % end repeat
-	
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 fis''8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 fis''8 | %
     dis8 [ b fis16 gis ] a [ b cis dis e fis ] | % 17
     gis16 [ (a b8) b ] d,16 [ (cis d8) b' ] | % 18
     eis,,16 [ fis gis a b d ] cis [ dis eis fis gis b ]  | % 19
@@ -75,18 +77,18 @@ melody =  \relative b' {
     b,16 [ a'' (gis fis e dis) ] b'8 [ a16 gis fis gis ] | % 31
     e8 [ b16 a gis fis ] e4 s8 \bar "|." % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 
 % The score definition
 
 \score {
-	\context Staff << 
-        \set Staff.instrumentName = "Violine"
-		\set Staff.midiInstrument = "violin"
-        { \clef treble \key e \major \time 6/8 \melody  }
-    >>
-	\layout { }
- 	 \midi { }
+  \context Staff <<
+    \set Staff.instrumentName = "Violine"
+    \set Staff.midiInstrument = "violin"
+    { \clef treble \key e \major \time 6/8 \melody  }
+  >>
+  \layout { }
+  \midi { }
 }

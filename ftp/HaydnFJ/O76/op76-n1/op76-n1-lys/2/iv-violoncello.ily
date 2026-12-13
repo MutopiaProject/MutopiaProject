@@ -7,7 +7,7 @@ celloFourthMov =  \relative d' {
   \tupletSpan 4
 
   \repeat volta 2 {
-    r8 
+    r8
     | d2(\p
     | d,4)-. r
     | d'2(
@@ -99,7 +99,7 @@ celloFourthMov =  \relative d' {
   | \repeat unfold 4 { f f' f f f f f f }
 
   % 91
-  | f-. c-. e-. c-. 
+  | f-. c-. e-. c-.
   | f-. c-. e-. c-.
   | f4 r
   | R2*2
@@ -145,13 +145,13 @@ celloFourthMov =  \relative d' {
   | f4 r
 
   % 140
-  | f,2( 
+  | f,2(
   | g
   | a)
   | bes
   | bes,
   | \repeat unfold 8 { a8-. r }
-  | d,2( 
+  | d,2(
 
   % 150
   | d'4) r

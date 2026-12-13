@@ -14,8 +14,10 @@
         \global \clef "vhaute-contre" \includeNotes "david"
       >> \includeLyrics "paroles-david"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent}
   \midi { }

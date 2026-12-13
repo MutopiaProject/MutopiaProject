@@ -22,4 +22,4 @@ do'2 do'4 do'4 |
 do'2 sol4. sol8 |
 fa4 do'2 do'4 |
 re'4 sol4 sol4. sol8 |
-sol2. 
+sol2.

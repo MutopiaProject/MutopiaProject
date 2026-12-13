@@ -1,2 +1,2 @@
 \key sib \major
-\time 2/2 s1*11 
+\time 2/2 s1*11

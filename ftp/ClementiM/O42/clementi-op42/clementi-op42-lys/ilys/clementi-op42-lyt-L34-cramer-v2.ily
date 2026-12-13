@@ -4,12 +4,15 @@
 % LESSON XXXIV. Andante with Variations by Cramer. (Variation 2)
 
 \score {
-	  \new PianoStaff <<
-	  \set PianoStaff.instrumentName = \markup {
-				\column { \center-align "Variat."
-					\line {\center-align "II"} } }
-		    \new Staff = "upper" \LessonXXXIVUpperC
-		    \new Staff = "lower" \LessonXXXIVLowerC
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \set PianoStaff.instrumentName = \markup {
+      \column {
+        \center-align "Variat."
+        \line {\center-align "II"}
+      }
+    }
+    \new Staff = "upper" \LessonXXXIVUpperC
+    \new Staff = "lower" \LessonXXXIVLowerC
+  >>
+  \layout { }
 }

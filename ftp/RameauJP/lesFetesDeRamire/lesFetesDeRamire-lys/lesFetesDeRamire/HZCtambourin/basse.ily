@@ -6,4 +6,4 @@ la, la, |
 la, sold, |
 sol, dod |
 re la, |
-re, 
+re,

@@ -4,23 +4,23 @@
 %% Version 1.0
 
 \header{
-    title = "Veni Creator -- 1er verset"
-    mutopiatitle = "Veni Creator (1er verset)"
-    subtitle = ""
-    piece = "1er verset"
-    instrument = "Orgue -- Organ"
-    mutopiainstrument = "Organ"
-    style = "Baroque"
-    composer = "Jean Titelouze (1563-1633)"
-    mutopiacomposer = "TitelouzeJ"
-    license = "CC0-1.0"
-    source = "Edition Schott 1869 - Alexandre Guilmant"
-    opus = ""
-    enteredby = "G. Gréco"
-    maintainer = "Gérard Gréco"
+  title = "Veni Creator -- 1er verset"
+  mutopiatitle = "Veni Creator (1er verset)"
+  subtitle = ""
+  piece = "1er verset"
+  instrument = "Orgue -- Organ"
+  mutopiainstrument = "Organ"
+  style = "Baroque"
+  composer = "Jean Titelouze (1563-1633)"
+  mutopiacomposer = "TitelouzeJ"
+  license = "CC0-1.0"
+  source = "Edition Schott 1869 - Alexandre Guilmant"
+  opus = ""
+  enteredby = "G. Gréco"
+  maintainer = "Gérard Gréco"
 
- footer = "Mutopia-2013/03/23-534"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/03/23-534"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 global =  {
@@ -250,10 +250,10 @@ tenor = \context Voice = "three"  \relative do'' {
 
 
 basso = \context Voice = "four"  \relative do' {
-\voiceFour
-%\set Staff.midiInstrument = "alto sax"
-\override NoteHead #'style = #'baroque
-\stemDown
+  \voiceFour
+  %\set Staff.midiInstrument = "alto sax"
+  \override NoteHead #'style = #'baroque
+  \stemDown
   %%1 :
   sol1 |
   la |
@@ -267,42 +267,42 @@ basso = \context Voice = "four"  \relative do' {
 }
 
 choral=\lyricmode{
-    Ve- --  -ni Cre- -- \skip 1  -a- -- -tor \skip 1 Spi- -- \skip 1 \skip 1 -ri- -- -tus:
-    Men- -- \skip 1 -tes tu- -- -o- -- -rum \skip 1 vi- -- \skip 1 -si- -- -ta,
-    Im- -- -ple- \skip 1 su- -- \skip 1 -per- -- \skip 1 -na gra- -- \skip 1 -ti- -- -a,
-    Qu\ae \skip 1 tu cre- -- \skip 1 -a- --  -sti \skip 1 \skip 1 pe- -- -cto- -- -ra.
+  Ve- --  -ni Cre- -- \skip 1  -a- -- -tor \skip 1 Spi- -- \skip 1 \skip 1 -ri- -- -tus:
+  Men- -- \skip 1 -tes tu- -- -o- -- -rum \skip 1 vi- -- \skip 1 -si- -- -ta,
+  Im- -- -ple- \skip 1 su- -- \skip 1 -per- -- \skip 1 -na gra- -- \skip 1 -ti- -- -a,
+  Qu\ae \skip 1 tu cre- -- \skip 1 -a- --  -sti \skip 1 \skip 1 pe- -- -cto- -- -ra.
 }
 
 \score {
-    {
-	<<
-	    \context PianoStaff <<
-		\context Staff = "up" <<
-		    \global
-		    \clef violin
-		    \set Staff.midiInstrument = "Church organ"
-		    \soprano
-		    \alto
-		>>
-		\context Staff = "down" <<
-		    \global
-		    \clef bass
-		    \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-2 . 2)
-		    \set Staff.midiInstrument = "Church organ"
-		    \tenor
-		    \basso
-		>>
-	    >>
-	    \lyricsto "four" \new Lyrics \choral
-	>>
+  {
+    <<
+      \context PianoStaff <<
+        \context Staff = "up" <<
+          \global
+          \clef violin
+          \set Staff.midiInstrument = "Church organ"
+          \soprano
+          \alto
+        >>
+        \context Staff = "down" <<
+          \global
+          \clef bass
+          \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-2 . 2)
+          \set Staff.midiInstrument = "Church organ"
+          \tenor
+          \basso
+        >>
+      >>
+      \lyricsto "four" \new Lyrics \choral
+    >>
 
 
-	\bar "|."
-    }
-    \layout {}
+    \bar "|."
+  }
+  \layout {}
 
   \midi {
     \tempo 4 = 110
-    }
+  }
 
 }

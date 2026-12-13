@@ -48,4 +48,4 @@ re'4 re'8 r16 fad' fad'8. fad'16 fad'8 fad' |
 sol' sol' fa' fa' fa' re' |
 mib'4 mib' sol'16 sol' sol' fa' mib'8 mib'16 re' |
 do'4 fa'8 fa' mib' mib'16 re' do'8 re' |
-sib2 
+sib2

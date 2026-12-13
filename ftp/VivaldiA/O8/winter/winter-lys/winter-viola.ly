@@ -22,49 +22,52 @@
 
 
 
-\score {<<
-	\set Score.skipBars = ##t
-	% doesn't change mark size?
-	%\override Score.RehearsalMark   #'font-size = #10
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaWinterOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % doesn't change mark size?
+    %\override Score.RehearsalMark   #'font-size = #10
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaWinterOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro non Molto" }
+  \header { piece = "Allegro non Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaWinterTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaWinterTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Largo" }
+  \header { piece = "Largo" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaWinterThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaWinterThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }

@@ -7,9 +7,9 @@ IIBasso =  \relative c {
 
   % end beams on quarters by default
   \set Timing.beamExceptions =
-    #'( (end . (
-      ((1 . 8) . (2 2 2 2))
-    )))
+  #'( (end . (
+               ((1 . 8) . (2 2 2 2))
+               )))
 
   \partial 8 r8 |
   g g g g g g b b | c c c c d d g, b | c c c c d d g, g |
@@ -23,9 +23,9 @@ IIBasso =  \relative c {
   g8 g g g b, b c c | c d g, g g g b b | c c c cis  d[ d c c] |
   %14
   b c d c  b[ b c c] |  b[ c d d] fis16 d g d fis! d e d |
-   fis8[ b, c d] g16 d g d fis! d fis d |  g8[ b, c d]  g[ b, c d] |
+  fis8[ b, c d] g16 d g d fis! d fis d |  g8[ b, c d]  g[ b, c d] |
   %18
-   g16[ g,]  b[ b']  c[ c,]  d[ d']  g,8[ b, c d] |  g,[ g g g] g4 g |  b8[ g' fis d] g4 g, |
+  g16[ g,]  b[ b']  c[ c,]  d[ d']  g,8[ b, c d] |  g,[ g g g] g4 g |  b8[ g' fis d] g4 g, |
   %21
   c4 d g, r4^\fermata \bar "|."
 }

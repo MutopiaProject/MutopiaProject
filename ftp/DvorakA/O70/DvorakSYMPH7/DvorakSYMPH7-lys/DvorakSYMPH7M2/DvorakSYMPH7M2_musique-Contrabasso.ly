@@ -23,17 +23,17 @@ SgMbContrabasso =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
 
   \TempoII
 
   \transposition c
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #25
+  \once \override MultiMeasureRest #'minimum-length = #25
   \tag #'partScore {
     R1 * 8
     r4
@@ -59,7 +59,7 @@ SgMbContrabasso =
   bes4 \p r bes r8 bes
   bes4 \pp r bes r8 bes
   <<{a8 r d r d r des r}{s4 s16 \< s4 s16 s32 s \!}>>
-  
+
   \tag #'partScore {
     <<{c8 r g4-> \Arco ( e'8. c16 ) c8 r}{s4 s8 \f -\tweak #'minimum-length #8 \< s16 s \! s8. \> s16 \! s8 \p}>>
   }
@@ -152,7 +152,7 @@ SgMbContrabasso =
   R1 * 2
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \tag #'partScore {
     r8. e16-. ( \p -\tweak #'minimum-length #8 \< [e16-.]) r r e-. ( \f [e-.]) r8. r4
@@ -237,9 +237,9 @@ voiceSgMbContrabasso = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 "Contrabassi"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Cb."
+  \set Staff.shortInstrumentName = "Cb."
   \set Staff.midiInstrument = "string ensemble 1"
   \key f \major
   \clef bass

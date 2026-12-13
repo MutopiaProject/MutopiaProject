@@ -46,7 +46,7 @@ violinIIFourthMov =  \relative a' {
   }
 
   % 22
-  | d8-. a-. d-. a-. 
+  | d8-. a-. d-. a-.
   | d-. d4 e16( cis)
   | d8( f gis a)
   | d, d4 e16( cis)

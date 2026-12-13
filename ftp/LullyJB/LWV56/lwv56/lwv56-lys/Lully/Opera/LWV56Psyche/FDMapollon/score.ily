@@ -1,10 +1,10 @@
 \score {
   \new StaffGroupNoBar <<
-    << 
-      \context Voice = "apollon" << 
+    <<
+      \context Voice = "apollon" <<
         \set Voice . autoBeaming = ##f
         \characterName \markup Apollon
-        \global \clef "vhaute-contre" \includeNotes "apollon" 
+        \global \clef "vhaute-contre" \includeNotes "apollon"
       >>
       \lyricsto "apollon" \new Lyrics \includeLyrics "paroles1"
       \lyricsto "apollon" \new Lyrics \includeLyrics "paroles2"

@@ -5,13 +5,13 @@ violaNotes =  \relative c' {
   %\tempo
   \clef alto
   \key d \major
-  \time 4/4 
-  
+  \time 4/4
+
   fis8-\fb g a d, d' d, r4 |
   % 2
   a'4. a8 g a r8 d, |
   % 3
-  g a a e fis4 r | 
+  g a a e fis4 r |
   r2 d4. d8 |
   % 5
   a fis r4 d'4. d8 |
@@ -128,7 +128,7 @@ violaNotes =  \relative c' {
   % 68
   e4. a8 a a a a |
   % 69
-  a2 r | 
+  a2 r |
   r8 a8 b cis fis, a e a |
   % 71
   a4 gis4 a4 r |
@@ -178,4 +178,3 @@ violaNotes =  \relative c' {
   % 94
   d1-\fermata \bar "|."
 }
-

@@ -5,4 +5,3 @@
 
 \markup{ \bold\large "III - Allegro Assai " }
 \score { \Cviola }
-

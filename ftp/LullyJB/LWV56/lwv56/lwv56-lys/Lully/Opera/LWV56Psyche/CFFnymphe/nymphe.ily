@@ -19,4 +19,4 @@ do''2 r8 mi''8 |
 fa''4 si'4. do''8 |
 sold'4 mi'4 do''4 ~|
 do''8 si'8 si'4. la'8 |
-la'2 
+la'2

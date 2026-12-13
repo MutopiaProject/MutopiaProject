@@ -22,4 +22,4 @@ mi''4 dod''4. (-\prall si'16 dod''16 )|
 re''4. do''8 si'4 |
 mi''4 la'4. -\prall sol'8 |
 sol'2. |
-sol'2 
+sol'2

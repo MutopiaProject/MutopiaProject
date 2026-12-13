@@ -3,105 +3,105 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Violino II."
+  instrument = "Violino II."
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "violin2-i.ily"
 
 \score {
-    \context Staff <<
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\time 6/8
-	\partial 8
+    \time 6/8
+    \partial 8
 
-	\violinIIFirstMov
-	\context Voice = "markings" { \markingsI }
-    >>
+    \violinIIFirstMov
+    \context Voice = "markings" { \markingsI }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin2-ii.ily"
 
 \score {
-    \context Staff <<
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\time 3/4
+    \time 3/4
 
-	\violinIISecondMov
-	\context Voice = "markings" { \markingsII }
-	\context Voice=markingsBis { \markingsIIbis }
-    >>
+    \violinIISecondMov
+    \context Voice = "markings" { \markingsII }
+    \context Voice=markingsBis { \markingsIIbis }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin2-iii.ily"
 
 \score {
-    \context Staff <<
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\violinIIThirdMov
-	\context Voice = "markings" { \markingsIII }
-    >>
+    \violinIIThirdMov
+    \context Voice = "markings" { \markingsIII }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 40
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin2-iv.ily"
 
 \score {
-    \context Staff <<
-	\set Score.skipBars = ##t
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \set Score.skipBars = ##t
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\time 2/4
+    \time 2/4
 
-	\violinIIFourthMov
-	\context Voice = "markings" { \markingsIV }
-    >>
+    \violinIIFourthMov
+    \context Voice = "markings" { \markingsIV }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

@@ -2,7 +2,7 @@
   \new StaffGroupNoBar <<
     \new Staff \withLyrics <<
       \characterName \markup Bacchus
-      \global \clef "vbasse-taille" \includeNotes "bacchus" 
+      \global \clef "vbasse-taille" \includeNotes "bacchus"
     >> \includeLyrics "paroles"
     \new Staff << \global \clef "basse" \includeNotes "basse" >>
   >>

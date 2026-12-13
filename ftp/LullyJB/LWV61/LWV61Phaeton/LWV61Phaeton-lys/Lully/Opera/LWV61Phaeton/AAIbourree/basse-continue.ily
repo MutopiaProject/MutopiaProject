@@ -36,4 +36,4 @@ la2 la'4. la'8 |
 re'4 re' la'4. fa'8 |
 sol'2 sol'4 mi' |
 la' fa' sol' sol |
-do'2. 
+do'2.

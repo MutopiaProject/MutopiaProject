@@ -4,9 +4,9 @@
 
 violinInotes = \relative c {
   \key d \major
-  
-  \time 4/4 
-  
+
+  \time 4/4
+
   d''4.-\fb a'8 b a r4 |
   % 2
   d4. fis,8 g fis r8 a |
@@ -105,7 +105,7 @@ violinInotes = \relative c {
   % 50
   d4 cis8 b cis4 b8. a16 |
   % 51
-  a2 r | 
+  a2 r |
   r4 r8  a'8 d cis r8 a |
   % 53
   d cis r8 a16 a d8 cis r8 a16 a |
@@ -185,5 +185,3 @@ violinInotes = \relative c {
   % 94
   a1-\fermata  \bar "|."
 }
-
-

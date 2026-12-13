@@ -27,17 +27,22 @@ b4 b8 dis'4 dis'8 b4 e'8 b'4 b'8 |
 b'4 a'8 a'4 a'8 dis'4 a'8 b'4 fis'8 |
 a'4 a'8 e' fis' b b4 << {s8 s4.} \tag #'violinoII {r8 r4 e''8}  >> |
 %%25
-<< {s1. |
+<<
+  {
     s1. |
     s1. |
     s1. |
-    s1. | }
-\tag #'violinoII {
-  e''4 \trill d''8 a'4 fis''8 fis''4 \trill e''8 b'4 g''8 |
-  g''4 fis''8 r4 r8 r2*12/8 |
-  R1. |
-  b'4. ~ b'4 e''8 \f e''4 \trill dis''8 a'4 fis''8 |
-  fis''4 \trill e''8 b'4 g''8 g''4 fis''8 c''' a'' fis'' |} >>
+    s1. |
+    s1. |
+  }
+  \tag #'violinoII {
+    e''4 \trill d''8 a'4 fis''8 fis''4 \trill e''8 b'4 g''8 |
+    g''4 fis''8 r4 r8 r2*12/8 |
+    R1. |
+    b'4. ~ b'4 e''8 \f e''4 \trill dis''8 a'4 fis''8 |
+    fis''4 \trill e''8 b'4 g''8 g''4 fis''8 c''' a'' fis'' |
+  }
+>>
 %%30
 << {s4. s4} \tag #'violinoII {dis''4. ~ dis''4}>> dis'8 \p e' fis' g' e'4 dis'8 |
 e'4 e'8 e'4 dis'8 e'4. dis'4 dis'8 \p |
@@ -47,13 +52,17 @@ a'4 a'8 fis'4 fis'8 fis'4 fis'8 d' e' fis' |
 %%35
 g'4 fis'8 e'4 d'8 cis'4 cis'8 fis' e' d' |
 d'4 cis'8 r4 b'8 b'4. ais' |
-<< {s1. |
-s1. |
-s4 s8 }
-\tag #'violinoII {
-  R1. |
-r4 r8 r4 e''8 \f e''4 dis''8 a'4 fis''8 |
-fis''4 e''8 
-}>> e'4. ~ e'8 fis' g' e'4 dis'8 |
+<<
+  {
+    s1. |
+    s1. |
+    s4 s8
+  }
+  \tag #'violinoII {
+    R1. |
+    r4 r8 r4 e''8 \f e''4 dis''8 a'4 fis''8 |
+    fis''4 e''8
+  }
+>> e'4. ~ e'8 fis' g' e'4 dis'8 |
 %%40
 e'4 e'8

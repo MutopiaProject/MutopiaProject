@@ -1,6 +1,6 @@
 \partial 4
-g'4 
-d''2 c'' 
+g'4
+d''2 c''
 b'4 a'8 g' fis'4 g' |
 a'2 d'4 d'' |
 %%5

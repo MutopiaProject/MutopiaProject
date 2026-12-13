@@ -1,7 +1,7 @@
 \version "2.11.48"
 
-\include "defs.ily" 
-\include "continuo_notes.ily" 
+\include "defs.ily"
+\include "continuo_notes.ily"
 
 instrument = "Continuo"
 
@@ -30,4 +30,3 @@ instrument = "Continuo"
     }
   }
 }
-

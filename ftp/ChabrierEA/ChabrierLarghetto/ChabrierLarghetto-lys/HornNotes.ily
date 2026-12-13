@@ -211,4 +211,3 @@ horn =  \relative c' \context Voice = "horn"
   c4~ c8 \!\) r8 r4 |
   R2.*7 |
 }
-

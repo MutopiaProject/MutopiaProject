@@ -32,4 +32,4 @@ sol,2 sol4 |
 sold2. |
 la2 sol4 |
 fa2. |
-mi2 
+mi2

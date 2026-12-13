@@ -8,8 +8,7 @@ instrument = "Clarinet"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\clarinettiStaff
-	\layout {}
-	\include "coriolan-midi.ly"
+  \clarinettiStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }
-

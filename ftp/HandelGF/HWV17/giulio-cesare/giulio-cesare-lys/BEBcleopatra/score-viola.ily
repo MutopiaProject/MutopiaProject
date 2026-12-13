@@ -6,7 +6,7 @@ global = \includeNotes #"global"
     \keepWithTag #'(partBoth part) \global
     \clef alto
     {
-      \includeNotes #"viola" 
+      \includeNotes #"viola"
       r4 R1*12 \bar "|."
     }
   >>

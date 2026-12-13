@@ -10,9 +10,9 @@
 
 squeezeNotation = {
   \temporary \override Staff.AccidentalPlacement #'right-padding = #-0.05
-  
+
   % TODO: also override LedgerLineSpanner.minimum-length-fraction
-  
+
   % TODO: should use narrow accidentals when they're available,
   % http://code.google.com/p/lilypond/issues/detail?id=2203
   % TODO: only make the override if the stencil exists
@@ -20,14 +20,14 @@ squeezeNotation = {
   \temporary \override Staff.Accidental #'stencil =
   #(lambda (grob)
      (ly:stencil-scale (ly:accidental-interface::print grob) 0.92 1))
-  
+
   % TODO: design a narrow notehead glyph??
   % TODO: only make the override if the stencil exists
   % (currently the function fails when the stencil is empty).
   \temporary \override Staff.NoteHead #'stencil =
   #(lambda (grob)
      (ly:stencil-scale (ly:note-head::print grob) 0.96 1.02))
-  
+
   % also, change tracking between letters (there is some snippet doing this)
   % TODO: only make the override if the stencil exists
   % (currently the function fails when the stencil is empty).
@@ -91,7 +91,7 @@ merge = {
 % new dynamic mark: ff with white background for measure 24
 whiteff = #(make-dynamic-script #{
   \markup \whiteout \pad-markup #0.4 \dynamic ff
-#})
+                                #})
 
 % new dynamic mark: pp leggiero for measure 84
 ppLeg = #(make-dynamic-script #{
@@ -100,9 +100,9 @@ ppLeg = #(make-dynamic-script #{
     \with-dimensions #'(0 . 0) #'(0 . 0)
     \normal-text \italic leggiero
   }
-#})
+                              #})
 
-whit = 
+whit =
 \tweak #'extra-offset #'(0 . -4.4)
 \tweak #'X-offset #-3.3
 \tweak #'color #white
@@ -160,9 +160,9 @@ dyn =
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2015/09/29-2052"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/09/29-2052"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %----- musical content -----------------------------------------------------------
@@ -170,21 +170,21 @@ dyn =
 % right hand, upper voice
 RHand = \relative c'' {
   % page 1
-    \overrideTimeSignatureSettings
-        #'(4 . 4)          % timeSignatureFraction
-        #'(1 . 16)        % baseMomentFraction
-        #'(2 2 4 4 4)         % beatStructure
-        #'()                % beamExceptions
+  \overrideTimeSignatureSettings
+  #'(4 . 4)          % timeSignatureFraction
+  #'(1 . 16)        % baseMomentFraction
+  #'(2 2 4 4 4)         % beatStructure
+  #'()                % beamExceptions
   \set fingeringOrientations = #'(up)
   \override Fingering.avoid-slur = #'inside
   %\omit Fingering
-  %\fingeringOrientations #'(up) 
-  r8 <ges-1 es'-5>16( <b d> <ges-1 es'-5> <a-2 d-4> <f-1 des'-3> <as-2 d-4> 
+  %\fingeringOrientations #'(up)
+  r8 <ges-1 es'-5>16( <b d> <ges-1 es'-5> <a-2 d-4> <f-1 des'-3> <as-2 d-4>
   <ges-1 es'-5> <b-2 d-3> <ges-1 es'-4> <b-2 f'-5> <b-1 ges'-3> <es-2 as-4> <des-1 b'-5> <es as>) |
   <c-1 b'-5>( <es-2 as-4> <ces-1 g'-5> <es-2 as-4> <b-1 g'-5> <es-2 ges-3> <a,-1 f'-4> <es'-2 ges-3>
   <as,-1 f'-5> <ces-2 fes-4> <g-1 es'-3> <ces-2 fes-5> <ges-1 es'-4> <b-2 d-4> <f-1 des'-3> <as d>
   \once \override Fingering.avoid-slur = #'outside
-  <ges-1 es'-5>8)\noBeam <ges es'>16( <b d> <ges es'> <a d> <f des'> <as d> 
+  <ges-1 es'-5>8)\noBeam <ges es'>16( <b d> <ges es'> <a d> <f des'> <as d>
   <ges es'> <b d> <ges es'> <b f'> <b ges'> <es as> <des b'> <es as>) |
   <c b'>( <es as> <ces g'> <es as> <b g'> <es ges> <a, f'> <es' ges>
   <as,-1 f'-5> <ces-2 es-4> <g-1 d'-3> <ces-2 es-4> <ges-1 d'-4> <ces-2 des-3> <f,-1 es'-4> <ces' f> |
@@ -195,7 +195,7 @@ RHand = \relative c'' {
   <ces-2 es-5>( <ges d'> <ces-2 des-3> <ges-1 d'-5>) <as-2 des-4>( <f-1 c'-5> <as-2 ces-4> <fes c'>)
   <as ces>( es) <as-2 ces-4>( <es-1 b'-3> <as-2 ces-4> <f b> <as ces> <g b>
   <as-2 ces-4>) as-1( <ces-2 es-4> <ges des'> <ces es> <as des> <ces es> <b des> |
-  <ces-2 es-4>) 
+  <ces-2 es-4>)
   \override Fingering.avoid-slur = #'inside
   ces-1( <f-2 as-4> <g-1 b-3> <as-2 ces-4> <g b> <as ces> <b-1 des-3>
   <ces-2 es-4> <b des> <ces es> <ces-1 f-3> <es-2 ges-4> <ces-1 f-4> <es-2 ges-3> as-4
@@ -208,9 +208,9 @@ RHand = \relative c'' {
   <d, g>^>( <f as>) <d b'>( <f ces'>) <es b'>( <ges ces>) <es ces'>( <ges c>)
   <es ces'>( <b' des>) <ges d'>( <b es>) <as des>( <ces es>) <as f'>( <b ges'> |
   \set subdivideBeams = ##f
-  
+
   % page 2
-  <ges es'>8) q16( <b des> <ges es'> <a d> <f des'> <as d> 
+  <ges es'>8) q16( <b des> <ges es'> <a d> <f des'> <as d>
   <ges es'> <b d> <ges es'> <b f'> <b ges'> <es as> <des b'> <es as>) |
   <c b'>( <es as> <ces g'> <es as> <b ges'> <es ges> <a, f'> <es' ges>
   <as, f'> <ces fes> <g es'> <ces fes> <ges es'> <b d> <f des'> <as d> |
@@ -231,9 +231,9 @@ RHand = \relative c'' {
   <f des'>( <ces' eses> <f, des'> <as eses'> <f des'> <heses eses> <f des'> <ces' eses>
   <f, b>-> <as ces>) <f des'>( <as eses'> <f des'> <heses eses> <f des'> <ces' eses>) |
   <g-1 d'-4>( <b-2 es-5> <g-1 d'-4> <ces-2 es-5> <g-1 d'-3> <des'-2 es-4>) <as d>( <ces es>)
-  
+
   \squeezeNotation
-  
+
   <a-1 e'-4>( <c-2 f-5> <a e'> <des f> <a-1 e'-3> <es'-2 f-4>) <b e>( <des f>) |
   <<
     {
@@ -253,7 +253,7 @@ RHand = \relative c'' {
   <es c'>( <b' des>) <ges d'>( <b es>) <as des>( <ces es>) <as f'>( <b ges'>)
   <ges es'>8 q16( <b d> <ges es'> <a d> <f des'> <as d>
   <ges es'> <b d> <ges es'> <b f'> <b ges'> <es as> <des b'> <es as> |
-  <c b'> <es as> <ces g'> <es as> <b g'> <es ges> <a, f'> <es' ges> 
+  <c b'> <es as> <ces g'> <es as> <b g'> <es ges> <a, f'> <es' ges>
   <as, es'> <ces fes> <g es'> <ces fes> <ges es'> <b d> <f des'> <as d> |
   <ges es'>8) q16( <b d> <ges es'> <a d> <f des'> <as d>
   <ges es'> <b d> <ges es'> <b f'> <b ges'> <es as> <es b'> <ges ces>) |
@@ -289,7 +289,7 @@ RHand = \relative c'' {
       \shpeSL
       des'( <es, a> des <es a>) c'( <es, as> c <es as>)
       r <es g>( c <es g>) ces'( <es, ges> ces <es ges>) |
-      
+
     }
   >>
   \oneVoice
@@ -305,7 +305,7 @@ RHand = \relative c'' {
   <f des'>16( <as c> <es ces'> <as c> <e des'> <as c> <f h> <as c>) |
   <es ces'>16( <ges b> <des a'> <ges b> <d ces'> <ges b> <es a> <ges b>)
   <c, a'>16( <es as> <ces g'> <es as> <b-1 ges-5> <des ges> <as-1 f-3> <des-2 ges-5> |
-  <ges,-1 es'-3>8)\noBeam ges16( b <es ges> as, c <es ges> 
+  <ges,-1 es'-3>8)\noBeam ges16( b <es ges> as, c <es ges>
   b16 d <ges b> c, es <ges b> d f |
   <es ges b es>8^>)\noBeam ges16( b <es ges> as, c <es ges>
   b d <ges b> c, es <ges b> d f)
@@ -326,16 +326,16 @@ RHand = \relative c'' {
   \clef bass r8 <d, f>16( <es ges>) \oneVoice r8 |
   \change Staff = "mg"
   \override Staff.Clef.layer = 2
-  <es,, es'>8 
+  <es,, es'>8
   \shape #'((0 . -2) (2 . 1.5) (-3 . 0) (0 . -0.5)) Slur
-  b''16( ges' b d es 
+  b''16( ges' b d es
   \once \override Staff.Clef.whiteout = ##t
   \override Score.OttavaBracket.padding = 1
   \change Staff = "md" \clef treble <d f>\whit <es ges> b'
   \change Staff = "mg" \clef treble <d f> <es ges> b'
   \change Staff = "md" \ottava 1 es ges b |
   ges'4)
-  
+
   \ottava 0
   r4 r2 |
   <b,,,,= ges'>2.--( \clef bass <d, as' b>4-- | <ges es'>1--)
@@ -350,20 +350,23 @@ LHand = \relative c, {
   es,8( b' a' b) es,( b' f' ges) | as,,( es' b' ces) ~ ces( b as des,) |
   ges,( des' c' des) ~ des ges,,( as b | ces)  ges'( as b ces) ces,( des d |
   <as es'>)\noBeam es''16( des ces des ces es, as,8)\noBeam as''16( g ges f fes es |
-  as,8)\noBeam \clef treble es''16-1( des ces b) 
+  as,8)\noBeam \clef treble es''16-1( des ces b)
   <<
     { \voiceTwo as-5 ges'-1^( \voiceOne f-1 fes es des) ces-5 b'-1_( as ges | }
-    \new Voice { \voiceOne as,8 _~ \voiceTwo as4 ces } >>
+    \new Voice { \voiceOne as,8 _~ \voiceTwo as4 ces }
+  >>
   \oneVoice
-  <b f'>8)\noBeam \clef bass b,16( as b ges b f) 
+  <b f'>8)\noBeam \clef bass b,16( as b ges b f)
   <<
-    { \voiceOne 
+    {
+      \voiceOne
       \once\set subdivideBeams = ##t
       \set baseMoment = #(ly:make-moment 1/8)
       \set beatStructure = #'(2 2 2 2)
       ces'->( b) b( as b ges b f) |
       \once\set subdivideBeams = ##t
-      ces'->( b) b( as) b( as) as( ges) as( ges f es) ges( f es d) | }
+      ces'->( b) b( as) b( as) as( ges) as( ges f es) ges( f es d) |
+    }
     \new Voice \with { \override Rest.staff-position = #-2 }
     { \voiceTwo b4 ~ b8 r | b4 ~ b8 r b4 b }
   >>
@@ -372,14 +375,16 @@ LHand = \relative c, {
   es,8( b' a' b) es,( b ' f' ges) | es,,( b' a' des) ~ des es,( es' des) |
   <as, es' ces'>\noBeam es'( d' es) ~ es g,,( as b | ces) ges'( as b ~ b ces des d |
   <as es'>)\noBeam es'16( des ces des ces es, as,8)\noBeam as''16( g ges f fes es |
-  as,8)\noBeam \clef treble es''16-1( des ces b) 
+  as,8)\noBeam \clef treble es''16-1( des ces b)
   <<
     { \voiceTwo as-5 ges'-1^( \voiceOne f-1 fes es des) ces-5 b'-1_( as ges | }
-    \new Voice { \voiceOne as,8 _~ \voiceTwo as4 ces } >>
+    \new Voice { \voiceOne as,8 _~ \voiceTwo as4 ces }
+  >>
   \oneVoice
-  <b f'>8)\noBeam \clef bass b,16( as b ges b f) 
+  <b f'>8)\noBeam \clef bass b,16( as b ges b f)
   <<
-    { \voiceOne 
+    {
+      \voiceOne
       \once\set subdivideBeams = ##t
       \set baseMoment = #(ly:make-moment 1/8)
       \set beatStructure = #'(2 2 2 2)
@@ -387,7 +392,7 @@ LHand = \relative c, {
       \once\set subdivideBeams = ##t
       \override Script.avoid-slur = #'inside
       des'( ces des ces ces heses des as eses'-> des) des( ces des heses des as) |
-      es'( des es ces es b) fes'( es) \bar "" \break 
+      es'( des es ces es b) fes'( es) \bar "" \break
       \squeezeNotation
       f( es f des f c) ges'( f) \noBreak
       \clef treble
@@ -401,7 +406,8 @@ LHand = \relative c, {
       des ces) b( as) b( as) as( ges) as( ges f es) ges( f es d)
     }
     \new Voice \with { \override Rest.staff-position = #-2 }
-    { \voiceTwo b=,4 ~ b8 r | r2 des4 ~ des8 r | es4. as8 f4. b8 |
+    {
+      \voiceTwo b=,4 ~ b8 r | r2 des4 ~ des8 r | es4. as8 f4. b8 |
       des8[( b]) es[( ces]) es[( c]) f[( ces])
       \oneVoice <b f' b>8 r r4 r2 |
       \voiceTwo r4 b,2 b4 |
@@ -414,9 +420,9 @@ LHand = \relative c, {
   g,,\noBeam es'( <b' des> es <as, ces> fes es as,) |
   a\noBeam f'( <c' es> f <b, d> ges f b,) |
   ces\noBeam as'( <d as'> as) c,\noBeam as'( <es' ges as> as,) |
-  d, \clef treble b'[( <f' b> b,]) <es, c'>^-[( <ges' b>]) 
-  << 
-    { 
+  d, \clef treble b'[( <f' b> b,]) <es, c'>^-[( <ges' b>])
+  <<
+    {
       \voiceOne
       des--_( <ges b>) |
       \clef bass
@@ -428,7 +434,8 @@ LHand = \relative c, {
       des4 |
       s4 b'8( d, <ces, as'>[ d']) as'( d,) |
       s4 g8( ces,) <es, as>[( ces']) ges'( ces,) |
-  } >>
+    }
+  >>
   \oneVoice
   ges,8( d' es b') g, b'[( <des es,> es]) |
   as,,8( es' as b c es ~ <es ges> a,) |
@@ -436,7 +443,7 @@ LHand = \relative c, {
   r8 b,( as' es') r d( b b,) |
   es,8 b''[( es ges]) es, as[( des f]) |
   es,,8 ges'[( ces es]) es,
-  << 
+  <<
     {
       \voiceOne
       s4. |
@@ -463,8 +470,8 @@ LHand = \relative c, {
   \clef bass
   <ges des' ges>2.^-^( <b, f' b>4^- |
   <es b' es>1^-)
-  
-  
+
+
 }
 
 
@@ -474,7 +481,7 @@ LHand = \relative c, {
 dynamics = {
   \tempo "Presto." 4 = 90
   s2\p s8 s4.\< | s2\! s8 s4.\> |
-  s2\! s8 s4.\< | s2\! s8 s4.\> | 
+  s2\! s8 s4.\< | s2\! s8 s4.\> |
   s1\p | s |
   s2 s\cresc | s s4 s\< |
   s8\sf s2..\p | s1 | \pageBreak
@@ -494,7 +501,7 @@ dynamics = {
   s1\dim |
   s1 | s1 |
   s1\p |
-  s1 | 
+  s1 |
   s8 s2..\pp |
   s1*3 |
   s2 s8 s4\< s16 s\! |
@@ -546,15 +553,15 @@ dynamics = {
     }
     %\context {
     %  \Voice
-      %\consists \editionEngraver ##f % a tag-path of value #f inherits from the parent context
-   %}
+    %\consists \editionEngraver ##f % a tag-path of value #f inherits from the parent context
+    %}
   }
 }
-  
+
 % generate midi
 \score{
-  \unfoldRepeats \articulate 
-  \new PianoStaff 
+  \unfoldRepeats \articulate
+  \new PianoStaff
   \with { midiInstrument = "acoustic grand" }
   %\consists \editionEngraver edition }
   <<

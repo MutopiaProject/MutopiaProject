@@ -1,13 +1,15 @@
 \version "2.18.0"
 \include "header.ly"
 \include "viole.ly"
-\header { instrument = "Viole I, II" } 
+\header { instrument = "Viole I, II" }
 
 \score {
   <<
     \new Staff \with \violaOneStaffSettings
-    { \violeI
-      \bar "|." }
+    {
+      \violeI
+      \bar "|."
+    }
 
     \new Staff \with \violaTwoStaffSettings
     { \violeII }

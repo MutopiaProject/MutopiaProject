@@ -7,7 +7,7 @@ Instrument = "Don Giovanni"
 \include "notes.ly"
 
 \score {
-    \context Staff = DonGiovanni \DonGiovanniStaff
+  \context Staff = DonGiovanni \DonGiovanniStaff
   \addlyrics \DonGiovanniLyrics
 
   \layout {}

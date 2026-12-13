@@ -17,7 +17,7 @@ layoutStaffSize = #17.5
 \bookpart {
   \include "common/title_section.ily"
   \singleInstScore \layoutStaffSize \pieceName
-                   << \fluteMusic \globalMarksBreaks >>
+  << \fluteMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_02.ily"
@@ -38,7 +38,7 @@ instInfoFour = \instInfo
   \tacet \pieceNameFour \instInfoFour
   \markup { \vspace #3 }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \fluteMusic \globalMarksBreaks >>
+  << \fluteMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_06.ily"
@@ -50,7 +50,7 @@ music = \fluteMusic
   \tacet \pieceNameSix \instInfoSix
   \markup { \vspace #3 }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \fluteMusic \globalMarksBreaks >>
+  << \fluteMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_08.ily"
@@ -59,5 +59,5 @@ music = \fluteMusic
     system-count = #17
   }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \fluteMusic \globalMarksBreaks >>
+  << \fluteMusic \globalMarksBreaks >>
 }

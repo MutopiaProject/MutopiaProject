@@ -13,10 +13,10 @@ Instrument = "Mandolin I"
 
   \header {piece = "Allegro" opus = "Gimo 18"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -24,10 +24,10 @@ Instrument = "Mandolin I"
 
   \header {piece = "Largo"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -35,8 +35,8 @@ Instrument = "Mandolin I"
 
   \header {piece = "Allegro"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }

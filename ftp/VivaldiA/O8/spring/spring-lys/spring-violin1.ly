@@ -20,51 +20,53 @@
 \include "spring-header.ly"
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoSpringOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoSpringOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\ViolinoPrimoSpringTwo
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-	>>
-% end
->>
-	\layout {
-		% seems to need both to make cello mmrest fill line
-		ragged-last = ##f
-		ragged-right = ##f
-	}
-	\header { piece = "Largo" }
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \ViolinoPrimoSpringTwo
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+    >>
+    % end
+  >>
+  \layout {
+    % seems to need both to make cello mmrest fill line
+    ragged-last = ##f
+    ragged-right = ##f
+  }
+  \header { piece = "Largo" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoSpringThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoSpringThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Danza Pastorale" }
+  \header { piece = "Danza Pastorale" }
 }
-

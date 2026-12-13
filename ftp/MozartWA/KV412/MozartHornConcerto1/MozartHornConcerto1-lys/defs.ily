@@ -3,41 +3,41 @@ dolce = #(make-dynamic-script (markup #:normal-text #:italic "dolce"))
 aTwo = "a2"
 
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \bold $markp }
-#})
+               #{
+                 \once \override Score.RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \bold $markp }
+               #})
 
 twox = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 2 $x
-#})
+          #{
+            \repeat unfold 2 $x
+          #})
 
 threex = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 3 $x
-#})
+            #{
+              \repeat unfold 3 $x
+            #})
 
 fourx = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 4 $x
-#})
+           #{
+             \repeat unfold 4 $x
+           #})
 
 fivex = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 5 $x
-#})
+           #{
+             \repeat unfold 5 $x
+           #})
 
 sixx = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 6 $x
-#})
+          #{
+            \repeat unfold 6 $x
+          #})
 
 sevenx = #(define-music-function (parser location x) (ly:music?)
-#{
-  \repeat unfold 7 $x
-#})
+            #{
+              \repeat unfold 7 $x
+            #})
 
 outlineMvtI =
 {
@@ -106,4 +106,3 @@ spacer =
 {
   r8*5
 }
-

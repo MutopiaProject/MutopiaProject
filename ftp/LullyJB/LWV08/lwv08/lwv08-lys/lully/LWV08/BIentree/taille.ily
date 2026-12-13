@@ -34,4 +34,4 @@ sol'1 |
 fa'2 sol'2 |
 fa'2 fa'4 fa'4 |
 sib'4. do''8 la'4. -\prall sol'8 |
-sol'2. 
+sol'2.

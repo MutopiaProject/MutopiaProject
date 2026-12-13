@@ -17,7 +17,7 @@
         instrumentName = \markup {
           \center-column { "Violin I"  }
         }
-   %     shortInstrumentName = #"Vl.I"
+        %     shortInstrumentName = #"Vl.I"
       }
       \violinone
 
@@ -26,32 +26,32 @@
         instrumentName = \markup {
           \center-column {"Violin II" }
         }
-  %      shortInstrumentName = #"Vl.II"
+        %      shortInstrumentName = #"Vl.II"
       }
       \violintwo
-      
+
       \new Staff = violinIII \with {
         midiInstrument = #"violin"
         instrumentName = \markup {
           \center-column { "Violin III" }
         }
-%        shortInstrumentName = #"Vl.III"
+        %        shortInstrumentName = #"Vl.III"
       }
-      \violinthree 
+      \violinthree
 
       \context Staff = violoncello \with {
         midiInstrument = #"cello"
         instrumentName = \markup {
           \center-column { "Violoncello" }
         }
- %       shortInstrumentName = #"Vc."
+        %       shortInstrumentName = #"Vc."
       } <<
         \clef "bass"
-	\violoncello 
+        \violoncello
       >>
     >>
->>
+  >>
 
-\include "paper.ily"
-\include "midi.ily"
+  \include "paper.ily"
+  \include "midi.ily"
 }

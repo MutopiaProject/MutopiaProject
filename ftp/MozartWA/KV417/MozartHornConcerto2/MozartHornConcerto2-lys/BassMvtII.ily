@@ -67,4 +67,3 @@ bassMvtII = \relative c
   bes bes\pp bes |
   bes r r |
 }
-

@@ -12,4 +12,4 @@ la,8. sol,16 fad,4 sol, re8 re, |
 sol,2. r8 sol, |
 re4 dod re do8 si, |
 la,8. sol,16 fad,4 sol, re8 re, |
-sol,2. 
+sol,2.

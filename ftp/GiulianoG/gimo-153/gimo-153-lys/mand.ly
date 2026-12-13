@@ -15,25 +15,25 @@ Instrument = "Mandolin"
 
   \header {piece = "Maestoso" opus = "Gimo 153"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 66
-    }
+  }
 
 
 }
 
 \score {
   \context Staff = Mand <<
-     \IIMand
+    \IIMand
   >>
 
   \header {piece = "Larghetto"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 66
-    }
+  }
 
 
 }
@@ -44,10 +44,10 @@ Instrument = "Mandolin"
   >>
   \header {piece = "Allegro"}
   \layout {}
-  
+
   \midi {
     \tempo 4. = 36
-    }
+  }
 
 
 }

@@ -3,25 +3,34 @@
     \new PianoStaff \with { instrumentName = \markup \center-column \smallCaps { "La Marche" "des Scythes" } } <<
       \new Staff = "up" <<
         \global
-        { %% rondeau
+        {
+          %% rondeau
           r4 mib'\mordent mib' mib' |
           \appoggiatura re'8 do'4-\pralldown re' re' re' |
           \appoggiatura do'8 si4-\pralldown do' do' do' |
           do' sib8 -\prall la re'2 ~|
           re'8 re' do' -\pralldown si \appoggiatura { do'16[ re'] } mib'2 |
           \clef "bass" si8 fa si re' ~
-          << { re'2~| \hideNotes re'8 \unHideNotes } \\
-             { si lab fa \tieDown si ~| \oneVoice <si re'> re' sol si^\prall } >>
+          <<
+            { re'2~| \hideNotes re'8 \unHideNotes } \\
+            { si lab fa \tieDown si ~| \oneVoice <si re'> re' sol si^\prall }
+          >>
           do' sol mib do' |
           mib ( re mib ) do'-| mib ( re mib ) do'-| |
           mib ( re mib ) do'-| mib do' re si-\pralldown |
           <mib sol do'>4\fermata \clef "treble" mib'\mordent mib' mib' |
           %%
-          << { do'4 s2 \hideNotes mib'4 ~ |
-               \unHideNotes mib' } \\
-             { do'8 sol mib' sol r8 do'\mordent mib' do' ~|
-               do' sib mi' sib ~ \oneVoice sib reb' mi' sib ~ |
-               sib do'\mordent mi' sib r do' fa' do' |} >>
+          <<
+            {
+              do'4 s2 \hideNotes mib'4 ~ |
+              \unHideNotes mib'
+            } \\
+            {
+              do'8 sol mib' sol r8 do'\mordent mib' do' ~|
+              do' sib mi' sib ~ \oneVoice sib reb' mi' sib ~ |
+              sib do'\mordent mi' sib r do' fa' do' |
+            }
+          >>
           lab ( sol lab ) fa'-| lab ( sol lab ) fa'-| |
           lab ( sol lab ) fa'-| lab fa' sol mi'-\pralldown |
           fa' do' lab' do' ~ do' re'\mordent lab' do' ~|
@@ -61,16 +70,22 @@
           %%
           r4 la'' la''\mordent la'' |
           la'' sol''8 -\prall fad'' sol'' sol'' la'' si'' |
-          << { do'''2 ~ do'''8 do''' re''' do''' |
-               si''2 ~ si''8 si'' do''' sold'' |
-               la''2 ~ la''8 la'' si'' fad'' |
-               sol''2 ~ sol''8 sol'' la'' mi'' |
-               fa''2 ~ fa''8 re'' sol'' fa'' |} \\
-             { do''' sol'' la'' mi'' fa''2 ~|
-               fa''8 fa'' sol'' fa'' mi''2 ~|
-               mi''8 mi'' fa'' dod'' re''2 ~|
-               re''8 re'' mi'' si' do''2 ~|
-               do''8 dod'' re'' la' si'2 | } >>
+          <<
+            {
+              do'''2 ~ do'''8 do''' re''' do''' |
+              si''2 ~ si''8 si'' do''' sold'' |
+              la''2 ~ la''8 la'' si'' fad'' |
+              sol''2 ~ sol''8 sol'' la'' mi'' |
+              fa''2 ~ fa''8 re'' sol'' fa'' |
+            } \\
+            {
+              do''' sol'' la'' mi'' fa''2 ~|
+              fa''8 fa'' sol'' fa'' mi''2 ~|
+              mi''8 mi'' fa'' dod'' re''2 ~|
+              re''8 re'' mi'' si' do''2 ~|
+              do''8 dod'' re'' la' si'2 |
+            }
+          >>
           mi''2 -\prall \voiceOne mi'16 re' mi' la' mi' re' mi' la' |
           fa' mi' re' mi' fa' sol' la'32 si' do'' re'' fa'16 mi' fa' si' fa' mi' fa' si' |
           sol' fa' mi' fa' sol' la' si'32 do'' re'' mi'' sol'16 fa' sol' do'' sol' fa' sol' do'' |
@@ -103,38 +118,50 @@
           mib'' sol' mib'' sol'' re'' sol' re'' sol'' do'' sol' do'' sol'' sib'! sol' sib' sol'' |
           mib'' sol' mib'' sol'' re'' sol' re'' sol'' do'' sol' do'' sol'' sib' sol' sib' sol'' |
           mib'' sol' mib'' sol'' re'' sol' re'' sol'' do'' sol' do'' sol'' sib' sol' sib' sol'' |
-          <la' re'' fad''>8 r << { re'''4 re''' re''' |
-                                   do'''2 do'''4 do''' |
-                                   sib''2 <\couleB sib''> |
-                                   <la' re'' fad'' la''>4 re''' re''' re''' |
-                                   do'''2 do'''4 do''' |
-                                   sib'' s <\couleB sib''>2 | } \\
-                                 { sib'4\rest sib'' sib'' |
-                                   sib''4 la''8^\prall sol'' la''4 la'' |
-                                   la'' re'' <dod'' mi''>2 |
-                                   s4 sib'\rest sib'' sib'' |
-                                   sib'' la''8^\prall sol'' la''4 la'' |
-                                   la'' re'' <dod'' mi''>2 | } >>
+          <la' re'' fad''>8 r <<
+            {
+              re'''4 re''' re''' |
+              do'''2 do'''4 do''' |
+              sib''2 <\couleB sib''> |
+              <la' re'' fad'' la''>4 re''' re''' re''' |
+              do'''2 do'''4 do''' |
+              sib'' s <\couleB sib''>2 |
+            } \\
+            {
+              sib'4\rest sib'' sib'' |
+              sib''4 la''8^\prall sol'' la''4 la'' |
+              la'' re'' <dod'' mi''>2 |
+              s4 sib'\rest sib'' sib'' |
+              sib'' la''8^\prall sol'' la''4 la'' |
+              la'' re'' <dod'' mi''>2 |
+            }
+          >>
           \repeat unfold 2 { re''16 la' fad' re' \change Staff = "down" la fad la \change Staff = "up" re' }|
           \repeat unfold 2 { re''16 la' fad' re' \change Staff = "down" la fad la \change Staff = "up" re' }|
           \repeat unfold 2 { do'' la' fad' re' \change Staff = "down" la fad la \change Staff = "up" re' }|
           \repeat unfold 2 { do'' la' fad' re' \change Staff = "down" la fad la \change Staff = "up" re' }|
-          r4 << { sol'' sol'' sol'' |
-                  fa'' fa'' fa'' fa'' |
-                  mib''2 lab'' |
-                  lab''4. lab''16*2/3[ sol'' fa''] sol''2 ~|
-                  sol''4. sol''16*2/3[ fa'' mi''] fa''2*1/2 re''4 ~|
-                  <re'' fa''>4. fa''16*2/3[ mib'' re''] mib''2*1/2 ~ do''4 ~|
-                  <mib'' do''>4. mib''16*2/3[ re'' do''] re''2 ~|
-                  re''4. re''16*2/3[ do'' si'] do''4. do''16*2/3[ re'' mib''] } \\
-                { s4 mib'' mib'' |
-                  mib'' re''8 -\prall do'' re''4 re'' |
-                  re'' sol' <do'' mib''>2 |
-                  <re'' fa''> <reb'' mi'' sol''> ~|
-                  <do'' mi''>~ do''4 re''8\mordent do'' |
-                  si'2 sib'4 do''8 sib' |
-                  la'2 <lab' si'>~ |
-                  <sol' si'> ~ sol' } >>|
+          r4 <<
+            {
+              sol'' sol'' sol'' |
+              fa'' fa'' fa'' fa'' |
+              mib''2 lab'' |
+              lab''4. lab''16*2/3[ sol'' fa''] sol''2 ~|
+              sol''4. sol''16*2/3[ fa'' mi''] fa''2*1/2 re''4 ~|
+              <re'' fa''>4. fa''16*2/3[ mib'' re''] mib''2*1/2 ~ do''4 ~|
+              <mib'' do''>4. mib''16*2/3[ re'' do''] re''2 ~|
+              re''4. re''16*2/3[ do'' si'] do''4. do''16*2/3[ re'' mib'']
+            } \\
+            {
+              s4 mib'' mib'' |
+              mib'' re''8 -\prall do'' re''4 re'' |
+              re'' sol' <do'' mib''>2 |
+              <re'' fa''> <reb'' mi'' sol''> ~|
+              <do'' mi''>~ do''4 re''8\mordent do'' |
+              si'2 sib'4 do''8 sib' |
+              la'2 <lab' si'>~ |
+              <sol' si'> ~ sol'
+            }
+          >>|
           <si re' fa' sol'>2 <do' \coule mib' sol'> |
           \voiceTwo \repeat unfold 4 { sol'16 re' si sol }|
           \repeat unfold 4 { sol' mib' do' sol }|
@@ -152,18 +179,24 @@
           \repeat unfold 4 { re'' sib' sol' re' }|
           \repeat unfold 4 { re'' la' fad' re' }|
           re''[ si' sol' re'] \oneVoice
-          << { sol''4 sol'' sol'' |
-               fa'' fa'' fa'' fa'' |
-               mib''2 <\couleB mib''> |
-               re''4 sol'' sol'' sol'' |
-               fa'' fa'' fa'' fa'' |
-               mib''2 <\couleB mib''> } \\
-             { r4 mib'' mib'' |
-               mib'' re''8 -\prall do'' re''4 re'' |
-               re'' sol' <fad' la'>2 |
-               <sol' \coule si'>4 r mib'' mib'' |
-               mib'' re''8 -\prall do'' re''4 re'' |
-               re'' sol' <fad' la'>2 | } >>
+          <<
+            {
+              sol''4 sol'' sol'' |
+              fa'' fa'' fa'' fa'' |
+              mib''2 <\couleB mib''> |
+              re''4 sol'' sol'' sol'' |
+              fa'' fa'' fa'' fa'' |
+              mib''2 <\couleB mib''>
+            } \\
+            {
+              r4 mib'' mib'' |
+              mib'' re''8 -\prall do'' re''4 re'' |
+              re'' sol' <fad' la'>2 |
+              <sol' \coule si'>4 r mib'' mib'' |
+              mib'' re''8 -\prall do'' re''4 re'' |
+              re'' sol' <fad' la'>2 |
+            }
+          >>
           <sol' \coule si' re''>4 r \repeat unfold 10 { do''32 sib' lab' sol' fa' mib' re' do' }|
           r do'' si' la' sol' fa' mib' re' do'16 re'32 mib' fa' sol' la' si'
           do''16 si'32 la' sol' fa' mib' re' do' sol' fa' mib' re' do' si la |
@@ -196,10 +229,16 @@
           lab, ~ << { \voiceTwo lab, } \new Voice { \voiceOne lab8 lab\rest lab4\rest } >> | \oneVoice
           sib,1*3/4 -\prall \afterGrace s4 { lab,16[ sib, ]} |
           <do, do>4 do\mordent do do\mordent |
-          << { r2 fa | r mi | mib re |
-               mib,4 mib re do |} \\
-             { fa,2 ~ fa, | fa, mi, | mib, re, |
-               mib, re,4 do, } >>|
+          <<
+            {
+              r2 fa | r mi | mib re |
+              mib,4 mib re do |
+            } \\
+            {
+              fa,2 ~ fa, | fa, mi, | mib, re, |
+              mib, re,4 do,
+            }
+          >>|
           <sol,, sol,>4 sol8 fa sol fa sol\mordent sol, |
           %%
           \set Staff.tieWaitForNote = ##t

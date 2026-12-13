@@ -130,4 +130,4 @@ la4 mi4. mi8 |
 fa2 re4 |
 la la si |
 do' sol sol, |
-do2. 
+do2.

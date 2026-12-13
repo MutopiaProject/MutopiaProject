@@ -6,25 +6,25 @@
 #(set-global-staff-size 16)
 
 \score {
-	\header { piece = "I" }
-	\new StaffGroup <<
-		\fluteI
-		\oboeI
-		\violaI
-	>>
+  \header { piece = "I" }
+  \new StaffGroup <<
+    \fluteI
+    \oboeI
+    \violaI
+  >>
 
-	\midi{ \tempo 4 = 120 }
-	\layout{}
+  \midi{ \tempo 4 = 120 }
+  \layout{}
 }
 
 \score {
-	\header { piece = "II" }
-	\new StaffGroup <<
-		\fluteII
-		\oboeII
-		\violaII
-	>>
+  \header { piece = "II" }
+  \new StaffGroup <<
+    \fluteII
+    \oboeII
+    \violaII
+  >>
 
-	\midi{ \tempo 4 = 140 }
-	\layout{}
+  \midi{ \tempo 4 = 140 }
+  \layout{}
 }

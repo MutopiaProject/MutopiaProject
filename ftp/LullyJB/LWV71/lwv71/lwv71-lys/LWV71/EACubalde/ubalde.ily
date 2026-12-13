@@ -11,4 +11,4 @@ fad8 fad8 re'4 re'8 r16 re'16 sib8. re'16 |
 sol4 sol8 sol16 sol16 do'8. do'16 |
 la8 la8 fa8 sib8 re4 re8 sol8 |
 do4 mib8 re8 do4 do8 re8 |
-sib,2 
+sib,2

@@ -13,8 +13,8 @@
   source = "München. Internationaler Guitarristen-Verband. 1905"
   moreInfo = "Air with theme and 2 variations."
 
- footer = "Mutopia-2013/12/03-1887"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/12/03-1887"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 \paper {
@@ -122,10 +122,12 @@ varOneUpper = \relative c' {
     g,,16 g'\< b f' g( f) d b\! |
   }
   \alternative {
-    { \set Timing.measureLength = #(ly:make-moment 3 8)
+    {
+      \set Timing.measureLength = #(ly:make-moment 3 8)
       c16\f g e g c,8
     }
-    { \set Timing.measureLength = #(ly:make-moment 2 4)
+    {
+      \set Timing.measureLength = #(ly:make-moment 2 4)
       c'16 g e g c, g' c g
     }
   }
@@ -140,7 +142,8 @@ varOneUpper = \relative c' {
   }
   \alternative {
     { c16\f g e g c,8 r | }
-    { \set Timing.measureLength = #(ly:make-moment 3 8)
+    {
+      \set Timing.measureLength = #(ly:make-moment 3 8)
       c'16\f g e g c,8
     }
   }
@@ -171,7 +174,7 @@ varOneLower = \relative c {
   g4 r |
   r8 e' c s |
   \set Timing.measureLength = #(ly:make-moment 3 8)
-  r8 e c 
+  r8 e c
 }
 
 
@@ -216,17 +219,19 @@ varTwoUpper = \relative c' {
     }
   }
   \alternative {
-    { \set Timing.measureLength = #(ly:make-moment 2 4)
+    {
+      \set Timing.measureLength = #(ly:make-moment 2 4)
       \times 2/3 {
-	c16\f[ e g,] c[ e, g]
+        c16\f[ e g,] c[ e, g]
       }
-     c,8 r
+      c,8 r
     }
-    { \set Timing.measureLength = #(ly:make-moment 3 8)
+    {
+      \set Timing.measureLength = #(ly:make-moment 3 8)
       \times 2/3 {
-	c'16\f[ e g,] c[ e, g]
+        c'16\f[ e g,] c[ e, g]
       }
-     c,8^\markup{\italic Fine.}
+      c,8^\markup{\italic Fine.}
     }
   }
   \bar "||"
@@ -248,7 +253,7 @@ varTwoLower = \relative c {
   r4 c8 |
   \set Timing.measureLength = #(ly:make-moment 2 4)
   r4 c8 s |
-  
+
   g8[ b d f] |
   r2 |
   g,8[ b d f] |

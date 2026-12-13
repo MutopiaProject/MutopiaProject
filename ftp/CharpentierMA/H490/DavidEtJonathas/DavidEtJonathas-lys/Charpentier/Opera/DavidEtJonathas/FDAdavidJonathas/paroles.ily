@@ -30,4 +30,3 @@ du moins je puis vous dire en -- cor _ que je vous ai -- me.
 
 %% DAVID
 "Ciel !" "Ciel !" Il est "mort !"
- 

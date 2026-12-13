@@ -1,4 +1,4 @@
-\clef "taille" R2. 
+\clef "taille" R2.
 sol'8 fad'16 mi' re' sol' fad' mi' re' do' si sol |
 do'4 la re' |
 si2. |

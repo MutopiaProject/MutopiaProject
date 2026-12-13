@@ -14,59 +14,59 @@
 
 \book
 {
-    \score {
-	\new PianoStaff <<
-	    \set Score.skipBars = ##t
-	    \set PianoStaff.instrument = \markup { "Pianoforte." }
-	    \set PianoStaff.midiInstrument = #"acoustic grand"
-	    
-	    \context Staff = upper \pianoRightPartI
-	    \context Dynamics=dynamics \pianoDynamicsI
-	    \context Staff = lower \pianoLeftPartI
-	>>
+  \score {
+    \new PianoStaff <<
+      \set Score.skipBars = ##t
+      \set PianoStaff.instrument = \markup { "Pianoforte." }
+      \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\layout { \pianoLayout }
+      \context Staff = upper \pianoRightPartI
+      \context Dynamics=dynamics \pianoDynamicsI
+      \context Staff = lower \pianoLeftPartI
+    >>
 
-	\include "k478-defs-1.ly"
-    }
+    \layout { \pianoLayout }
 
-
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \include "k478-defs-1.ly"
+  }
 
 
-    \score {
-	\new PianoStaff <<
-	    \set Score.skipBars = ##t
-	    \set PianoStaff.instrument = \markup { "Pianoforte." }
-	    \set PianoStaff.midiInstrument = #"acoustic grand"
-	    
-	    \context Staff = upper \pianoRightPartII
-	    \context Dynamics=dynamics \pianoDynamicsII
-	    \context Staff = lower \pianoLeftPartII
-	>>
-
-	\layout { \pianoLayout }
-
-	\include "k478-defs-2.ly"
-    }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  \score {
+    \new PianoStaff <<
+      \set Score.skipBars = ##t
+      \set PianoStaff.instrument = \markup { "Pianoforte." }
+      \set PianoStaff.midiInstrument = #"acoustic grand"
+
+      \context Staff = upper \pianoRightPartII
+      \context Dynamics=dynamics \pianoDynamicsII
+      \context Staff = lower \pianoLeftPartII
+    >>
+
+    \layout { \pianoLayout }
+
+    \include "k478-defs-2.ly"
+  }
 
 
-    \score {
-	\new PianoStaff <<
-	    \set Score.skipBars = ##t
-	    \set PianoStaff.instrument = \markup { "Pianoforte." }
-	    \set PianoStaff.midiInstrument = #"acoustic grand"
-	    
-	    \context Staff = upper \pianoRightPartIII
-	    \context Dynamics=dynamics \pianoDynamicsIII
-	    \context Staff = lower \pianoLeftPartIII
-	>>
-	
-	\layout { \pianoLayout }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	\include "k478-defs-3.ly"
-    }
+
+  \score {
+    \new PianoStaff <<
+      \set Score.skipBars = ##t
+      \set PianoStaff.instrument = \markup { "Pianoforte." }
+      \set PianoStaff.midiInstrument = #"acoustic grand"
+
+      \context Staff = upper \pianoRightPartIII
+      \context Dynamics=dynamics \pianoDynamicsIII
+      \context Staff = lower \pianoLeftPartIII
+    >>
+
+    \layout { \pianoLayout }
+
+    \include "k478-defs-3.ly"
+  }
 }

@@ -96,8 +96,8 @@
    ;; take a LilyPond version number as a three element list
    ;; and calculate a integer representation
    (+ (* 1000000 (first ver-list))
-     (* 1000 (second ver-list))
-     (third ver-list)))
+      (* 1000 (second ver-list))
+      (third ver-list)))
 
 \paper {
   top-margin = 8\mm                              %-minimum top-margin: 8mm
@@ -142,9 +142,9 @@
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/08/15-1960"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/08/15-1960"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %--------Tuplet related funcs and shorthands
@@ -164,7 +164,7 @@ moveTuplet =
 #(define-music-function (parser location offset)
    (number?)
    #{ \once \offset Y-offset $offset TupletNumber #}
-)
+   )
 
 % force invisible bracket to absolute position so tuplet number is drawn
 % at desired location. Better used with avoid-* properties
@@ -176,16 +176,16 @@ moveTupletAbs =
      \once \override TupletNumber.whiteout = #whiteout
      \once \override TupletBracket.positions = $pos
    #}
-)
+   )
 
 %-------- Custom dynamics
 
 ffmarcato = \tweak DynamicText.self-alignment-X #LEFT
 #(make-dynamic-script
   (markup #:line
-    (#:dynamic "ff"
-     #:hspace 1.5
-     #:normal-text #:italic "sempre marcato")))
+          (#:dynamic "ff"
+                     #:hspace 1.5
+                     #:normal-text #:italic "sempre marcato")))
 
 
 %-------- Custom articulations
@@ -196,9 +196,9 @@ ffmarcato = \tweak DynamicText.self-alignment-X #LEFT
 tenutoAlt =
 #(let ((m (make-articulation "tenuto")))
    (ly:music-set-property! m 'tweaks
-     (acons 'avoid-slur 'outside
-       (acons 'slur-padding 0.4
-         (ly:music-property m 'tweaks))))
+                           (acons 'avoid-slur 'outside
+                                  (acons 'slur-padding 0.4
+                                         (ly:music-property m 'tweaks))))
    m)
 
 %-------- fake dynamics and tempo for midi control
@@ -208,13 +208,13 @@ hideHairpin  = { \once \omit Hairpin }
 
 #(define (myMidiVolume dynamic)
    (cond
-     ((string=? dynamic "pp") 0.35)
-     ((string=? dynamic "p" ) 0.45)
-     ((string=? dynamic "mp") 0.55)
-     ((string=? dynamic "mf") 0.65)
-     ((string=? dynamic "f" ) 0.75)
-     ((string=? dynamic "ff") 0.85)
-     (else 0)))
+    ((string=? dynamic "pp") 0.35)
+    ((string=? dynamic "p" ) 0.45)
+    ((string=? dynamic "mp") 0.55)
+    ((string=? dynamic "mf") 0.65)
+    ((string=? dynamic "f" ) 0.75)
+    ((string=? dynamic "ff") 0.85)
+    (else 0)))
 
 %-------- Other shorthands
 
@@ -254,7 +254,7 @@ graceStyle = \applyContext
    (map (lambda (x)
           (ly:context-pushpop-property
            context (cadr x) (caddr x) (cadddr x)))
-     (ly:context-property context 'graceSettings)))
+        (ly:context-property context 'graceSettings)))
 
 % unapply grace note style
 noGraceStyle = \applyContext
@@ -262,7 +262,7 @@ noGraceStyle = \applyContext
    (map (lambda (x)
           (ly:context-pushpop-property
            context (cadr x) (caddr x)))
-     (ly:context-property context 'graceSettings)))
+        (ly:context-property context 'graceSettings)))
 
 % show/hide tuplet number
 toggleTup =
@@ -274,7 +274,7 @@ toggleTup =
      $music
      \revertTuplet
    #}
-)
+   )
 
 %-------- The following funcs are for slur shape tuning
 
@@ -289,7 +289,7 @@ toggleTup =
      (set-cdr! pt-three (+ Y-three (cdr pt-three)))
      (set-cdr! pt-four  (+ Y-four  (cdr pt-four )))
      (ly:grob-set-property! grob 'control-points
-       (list pt-one pt-two pt-three pt-four))))
+                            (list pt-one pt-two pt-three pt-four))))
 
 % broken slurs/ties are often ugly with wrong Y-offset, so attempt
 % to cure *only* if curve is broken across systems
@@ -302,10 +302,10 @@ toggleTup =
              (cond
               ((eq? part 'first)
                (change-slur-offset (first siblings)
-                 Y-one Y-two Y-three Y-four))
+                                   Y-one Y-two Y-three Y-four))
               ((eq? part 'second)
                (change-slur-offset (second siblings)
-                 Y-one Y-two Y-three Y-four)))))))
+                                   Y-one Y-two Y-three Y-four)))))))
 
 
 %-------- The following funcs are for repeatedly adding articulation
@@ -329,31 +329,31 @@ toggleTup =
        (if (not (eq? name 'GraceMusic)) (add-articulation articulation e)))
       ((eq? name 'TieEvent) (set! tied? #t))
       ((list? es)  ; including case where elements property doesn't exist
-        (cond
-         ((eq? name 'EventChord)
-          (begin
-           (if (and (not tied?)
-                    ; no very reliable way to determine if an EventChord contains notes
-                    ; but enough for use here
-                    (or (ly:duration? (ly:music-property m 'duration))
-                        (memq 'NoteEvent
-                          (map (lambda(x) (ly:music-property x 'name)) es))))
-               ; Attaching same articulation multiple times is not harmful, so
-               ; not bother checking if accent already exists. Same below.
-               (ly:music-set-property! m 'elements
-                 (append es (list ar))))
-           (set! tied? #f)
-           (for-each check-tie es)))
-         ((eq? name 'NoteEvent)
-          (begin
-           (if (not tied?)
-               (ly:music-set-property! m 'articulations
-                 (append ar-list (list ar))))
-           (set! tied? #f)
-           (for-each check-tie ar-list)))
-         (else (if (not (null? es))
-                   (for-each
-                    (lambda(x) (add-articulation articulation x)) es))))))))
+                   (cond
+                    ((eq? name 'EventChord)
+                     (begin
+                      (if (and (not tied?)
+                               ; no very reliable way to determine if an EventChord contains notes
+                               ; but enough for use here
+                               (or (ly:duration? (ly:music-property m 'duration))
+                                   (memq 'NoteEvent
+                                         (map (lambda(x) (ly:music-property x 'name)) es))))
+                          ; Attaching same articulation multiple times is not harmful, so
+                          ; not bother checking if accent already exists. Same below.
+                          (ly:music-set-property! m 'elements
+                                                  (append es (list ar))))
+                      (set! tied? #f)
+                      (for-each check-tie es)))
+                    ((eq? name 'NoteEvent)
+                     (begin
+                      (if (not tied?)
+                          (ly:music-set-property! m 'articulations
+                                                  (append ar-list (list ar))))
+                      (set! tied? #f)
+                      (for-each check-tie ar-list)))
+                    (else (if (not (null? es))
+                              (for-each
+                               (lambda(x) (add-articulation articulation x)) es))))))))
 
 
 % for supported articulation list, see lilypond doc section A.13
@@ -367,16 +367,18 @@ addArticulation =
     (ly:music-property mus 'elements))
    ; (display-scheme-music mus)
    mus
-)
+   )
 
 
 %-------- Right Hand parts
 
-RHpatternA = \relative c'' { % bar 3 first 3 quartet sans first rest
+RHpatternA = \relative c'' {
+  % bar 3 first 3 quartet sans first rest
   <bes bes'>16-> <d f>4->~ q8. <bes bes'>16->
 }
 
-RHpatternB = \relative c'' { % bar 3 last quartet + bar 4
+RHpatternB = \relative c'' {
+  % bar 3 last quartet + bar 4
   \addArticulation "accent" {
     \moveTupletAbs 5 ##f \tuplet 6/4 {
       <d f>16 <a a'> <bes d> <g g'> <bes d> <f f'>
@@ -388,7 +390,8 @@ RHpatternB = \relative c'' { % bar 3 last quartet + bar 4
   \moveTupletAbs 5 ##f \tuplet 6/4 { q4~ q16 <g ees bes g>-> }
 }
 
-RHpatternC = \relative c'' { % bar 5
+RHpatternC = \relative c'' {
+  % bar 5
   \addArticulation "accent" {
     <f d bes f>8. <bes, bes'>16 <d f>4~ q8. <bes bes'>16
   }
@@ -397,28 +400,32 @@ RHpatternC = \relative c'' { % bar 5
   }
 }
 
-RHpatternD = \relative c'' { % bar 6
+RHpatternD = \relative c'' {
+  % bar 6
   \moveTupletAbs 3 ##f \tuplet 6/4 { <bes d>8.-> q16 q q }
   q8.-> <f d bes f>16->
   \tuplet 3/2 { <f d bes f>16->( bes d) } <f d bes f>8->~
   \moveTupletAbs 5 ##f \tuplet 6/4 { q4~ q16 <g d bes g>-> }
 }
 
-RHpatternE = \relative c'' { % bar 7
+RHpatternE = \relative c'' {
+  % bar 7
   \moveTupletAbs 5 ##f \tuplet 6/4 { <f d a f>4->~ q16 <d d'>-> }
   \moveTupletAbs 5 ##f \tuplet 6/4 { <f a>16-> <c c'> <d f> <bes bes'> <d f> <a a'> }
   \tuplet 6/4 { <c f>4~ q16 <a a'> }
   <c f>8 \tuplet 3/2 { <a f a,>16 q q }
 }
 
-RHpatternF = \relative c'' { % bar 8
+RHpatternF = \relative c'' {
+  % bar 8
   \moveTupletAbs 3 ##f \tuplet 6/4 { q4~ q16 <d d'>-> }
   \hideTupletOnce \tuplet 6/4 { <f a>16-> <c c'> <d f> <bes bes'> <d f> <a a'> }
   \hideTupletOnce \tuplet 6/4 { <c f>4~ q16 <a a'> }
   \hideTupletOnce \tuplet 6/4 { <c f>4~ q16 <f f'>-> }
 }
 
-RHpatternG = \relative c'' { % bar 9
+RHpatternG = \relative c'' {
+  % bar 9
   \addArticulation "accent" {
     <d~ f aes d~>4 <d e g d'>8. <c c'>16
     \moveTuplet -0.5 \tuplet 6/4 { <a ees' a>4~ q16 <g g'> }
@@ -426,7 +433,8 @@ RHpatternG = \relative c'' { % bar 9
   }
 }
 
-RHpatternH = \relative c' { % bar 10
+RHpatternH = \relative c' {
+  % bar 10
   \addArticulation "accent" {
     \tuplet 3/2 { <bes bes'>16 <a a'> <g g'> } <f f'>8~
     \moveTupletAbs 3 ##f
@@ -435,7 +443,8 @@ RHpatternH = \relative c' { % bar 10
   }
 }
 
-RHpatternI = \relative c' { % bar 11
+RHpatternI = \relative c' {
+  % bar 11
   \addArticulation "accent" {
     \moveTuplet -0.5     \tuplet 6/4 { <d bes f d>4~ q16 \clef treble <bes' bes'> }
     \moveTuplet -1.5     \tuplet 6/4 { <d f>4~ q16 <bes bes,>16 }
@@ -443,7 +452,8 @@ RHpatternI = \relative c' { % bar 11
   }
 }
 
-RHpatternJ = \relative c' { % bar 13 + 14
+RHpatternJ = \relative c' {
+  % bar 13 + 14
   \addArticulation "accent" {
     \moveTuplet -1       \tuplet 6/4 { <f bes d f>4~ q16 <bes bes'> }
     <d f>8               \tuplet 3/2 { <bes bes,>16 q q }
@@ -451,11 +461,12 @@ RHpatternJ = \relative c' { % bar 13 + 14
   }
   \hideTupletOnce  \tuplet 6/4 { <d f>16-> <a a'> <bes d> <g g'> <bes d> <f f'> } |
   <bes d>8         \tuplet 3/2 { q16 q q } q8.-> <f d bes f>16
-                   \tuplet 3/2 { <f d bes f>16( bes d) } <f d bes f>8~
+  \tuplet 3/2 { <f d bes f>16( bes d) } <f d bes f>8~
   \moveTuplet -0.5 \tuplet 6/4 { q4~ q16 <g d bes g>-> }
 }
 
-RHpatternK = \relative c' { % bar 15 + bar 16 first 3 quartet
+RHpatternK = \relative c' {
+  % bar 15 + bar 16 first 3 quartet
   <f a d f>8->  \tuplet 3/2 { <a f d a>16 ( d f ) }
   \moveTuplet -1 \tuplet 6/4 { <a f d a>4->~ q16 <bes f des bes>-> }
   \stemUp <a f c a>8-> \tuplet 3/2 { <c, a f c>16 ( f a ) } \stemNeutral
@@ -623,7 +634,7 @@ RH = \relative c'' {
     \addArticulation "accent" {
       <e g bes e>4~ q16 <d g bes d>
       <c g' bes c>4~ q16 <a c e a>
-     <g c e g>8 <e bes' e>16 <d bes' d>8 <c bes' c>16
+      <g c e g>8 <e bes' e>16 <d bes' d>8 <c bes' c>16
     }
     % SPECIAL NOTE: hiding tuplet numbers here and on next bar, unlike both
     % public domain editions. Repetitive.
@@ -771,7 +782,7 @@ RH = \relative c'' {
   \addArticulation "accent" {
     <f bes>4~ |
     \tuplet 6/4 4 {
-                 q4~ q16 <f f'      >
+      q4~ q16 <f f'      >
       <d bes' d  >4~ q16 <bes' bes' >
       <f' d f,   >4~ q16 <d d'      >
       <bes g' bes>4~ q16 <f' bes d f>
@@ -815,7 +826,8 @@ LHpatternB = % bar 1, 2nd half
 #(define-music-function (parser location tup-visible) (boolean?)
    #{ \toggleTup #tup-visible \LHnotesB #} )
 
-LHpatternC = \relative c, { % bar 3 2nd half + bar 4 1st half
+LHpatternC = \relative c, {
+  % bar 3 2nd half + bar 4 1st half
   \hideTupletTemp
   \tuplet 6/4 4 {
     bes16 \(  f' bes d e f <bes d> f d bes f bes,~ |
@@ -830,7 +842,8 @@ LHpatternC = \relative c, { % bar 3 2nd half + bar 4 1st half
   \revertTuplet
 }
 
-LHpatternD = \relative c, { % bar 4 or bar 6, 2nd half
+LHpatternD = \relative c, {
+  % bar 4 or bar 6, 2nd half
   \tuplet 6/4 4 {
     \hideTupletOnce <f bes,>16\( bes d
     \tag #'(accents end-ees end-d) <f> bes, d
@@ -840,7 +853,8 @@ LHpatternD = \relative c, { % bar 4 or bar 6, 2nd half
   }
 }
 
-LHpatternF = \relative c { % bar 7, 1st half
+LHpatternF = \relative c {
+  % bar 7, 1st half
   \hideTupletTemp
   \tuplet 6/4 4 {
     <a d,>16 \( d -\tag #'finger _1 f
@@ -853,7 +867,8 @@ LHpatternF = \relative c { % bar 7, 1st half
   \revertTuplet
 }
 
-LHpatternG = \relative c { % bar 7, 2nd half
+LHpatternG = \relative c {
+  % bar 7, 2nd half
   \hideTupletTemp
   \tuplet 6/4 4 {
     <c f,>16 \( f -\tag #'finger _1 a c -\tag #'finger _1 b c \)
@@ -862,13 +877,15 @@ LHpatternG = \relative c { % bar 7, 2nd half
   \revertTuplet
 }
 
-LHpatternH = \relative c { % bar 8, 2nd half
+LHpatternH = \relative c {
+  % bar 8, 2nd half
   \hideTupletTemp
   \tuplet 6/4 4 { <c f,>16\( f a c b c\) r c\( a f c c,\) }
   \revertTuplet
 }
 
-LHpatternI = \relative c { % bar 9, 1st half
+LHpatternI = \relative c {
+  % bar 9, 1st half
   \hideTupletOnce \tuplet 6/4 {
     \once \override PhrasingSlur.positions = #'(2 . 1)
     c16\( aes'_3 b d_1 e_2 f_1
@@ -876,13 +893,15 @@ LHpatternI = \relative c { % bar 9, 1st half
   <e bes g>8.\) <f,, f,>16->
 }
 
-LHpatternJ = \relative c { % bar 9, 2nd half
+LHpatternJ = \relative c {
+  % bar 9, 2nd half
   \once \stemDown <ees a>8->
   \showTupletOnce \tuplet 3/2 { <c f,>16 ( ees g-> ) }
   \showTupletOnce \moveTupletAbs -3 ##f \tuplet 6/4 { ees4->~ ees16 d-> }
 }
 
-LHpatternK = \relative c { % bar 10
+LHpatternK = \relative c {
+  % bar 10
   \addArticulation "accent" {
     \moveTupletAbs #-4 ##f \tuplet 3/2 { bes16 a g } f8~
     \once \override TupletNumber.extra-offset = #'(-2 . 0)
@@ -890,7 +909,8 @@ LHpatternK = \relative c { % bar 10
   }
 }
 
-LHpatternL = \relative c { % bar 15 + bar 16 first half
+LHpatternL = \relative c {
+  % bar 15 + bar 16 first half
   \set subdivideBeams = ##t
   % move tuplet number away from slur
   \once \tupletUp \tuplet 3/2 { <a d,>16 ( d f ) } r8
@@ -1226,7 +1246,7 @@ Dynamics = {
   \time 4/4
   \tempo 4 = 76  % On real performances middle section is a bit slower
   s2-\tweak X-offset -3.5
-    -\tweak extra-offset #'(0 . -1.75) \ff
+  -\tweak extra-offset #'(0 . -1.75) \ff
   \bar "" s2 |
   \once \override DynamicTextSpanner.extra-offset = #'(0 . -1.75)
   s2\dim \bar "" s4 s4\p |
@@ -1349,4 +1369,3 @@ Dynamics = {
     }
   }
 }
-

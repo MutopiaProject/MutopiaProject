@@ -16,11 +16,17 @@ fad''2 sol''8 fad'' |
 mi''4 fad'' sol'' |
 fad''2. |
 R2.*2 |
-r2 r8 << { \voiceOne la' | do''2 si'8 re'' |
-           re''4. ( do''8 ) do'' si' | la'2. }
-         \new Voice \with { autoBeaming = ##f }
-         { \voiceTwo fad'8 | la'2 sol'8 si' |
-           si'4. ( la'8 ) la' sol' | fad'2. } >> \oneVoice |
+r2 r8 <<
+  {
+    \voiceOne la' | do''2 si'8 re'' |
+    re''4. ( do''8 ) do'' si' | la'2.
+  }
+  \new Voice \with { autoBeaming = ##f }
+  {
+    \voiceTwo fad'8 | la'2 sol'8 si' |
+    si'4. ( la'8 ) la' sol' | fad'2.
+  }
+>> \oneVoice |
 r4 sol'' fad'' |
 mi''2 r8 mi'' |
 fad''4. sol''8 \appoggiatura fad'' mi''4 |

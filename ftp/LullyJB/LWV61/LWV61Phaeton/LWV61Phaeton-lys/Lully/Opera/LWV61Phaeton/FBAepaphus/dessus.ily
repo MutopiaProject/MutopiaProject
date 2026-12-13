@@ -42,4 +42,3 @@ la'2 sol'4 sol'8 fa' |
 mi'4. re'8 dod'2 |
 fa'4 sol'8 la' mi'4 mi'8 fa' |
 re'1 |
-

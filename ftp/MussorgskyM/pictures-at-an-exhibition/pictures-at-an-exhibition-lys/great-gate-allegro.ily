@@ -26,8 +26,8 @@ adjustOctaveTie =
 markDown =
 #(define-music-function (parser location text) (markup?)
    (make-music 'MarkEvent
-     'direction DOWN
-     'label text))
+               'direction DOWN
+               'label text))
 
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
@@ -198,7 +198,7 @@ allegroUpper = \relative c' {
   | \tuplet 3/2 2 { \omitDynamics <af' ef' f>4 \p f <af ef' f> f <af ef' f> f }
   | \tuplet 3/2 2 { <af cf ef>4 ff <af cf ef> ff <af cf ef> ff }
   | \tuplet 3/2 2 { <af ef' f>4 f <af ef' f> f <af ef' f> f }
-  
+
   \barNumberCheck #88
   | \tuplet 3/2 2 { <af cf ef>4 ff <af cf ef> ff <af cf ef> ff }
   \ottava #1
@@ -206,41 +206,41 @@ allegroUpper = \relative c' {
   | <cf' ef>8 ff, <cf ef> ff, <cf' ef> ff <cf' ef> ff,
   | <ef' f>8 f, <ef f> f, <ef' f> f <ef' f> f,
   | <cf' ef>8 ff, <cf ef> ff, <cf' ef> ff <cf' ef> ff,
-  | <af c ef>8 \cresc f <af, c ef> f <af c ef> f' <af c ef> f  
+  | <af c ef>8 \cresc f <af, c ef> f <af c ef> f' <af c ef> f
   | <g bf d>8 ef <g, bf d> ef <g bf d> ef' <g bf d> ef
   \ottava #0
   | <ef af bf>8 cf <ef, af bf> cf <ef af bf> cf' <ef af bf> cf
-  
+
   \barNumberCheck #96
   | <d g>8 bf <d, g> bf <d g> bf' <d g> bf
   | <g c>8 \f ef <g c> ef <f' bf> d <f, bf> d
   | <bf' ef>8 g <bf, ef> g <bf' d f> f <d' f bf> bf
-  | <c ef g>8 bf <c, ef g> bf <bf' d f> f <d' f bf> bf 
+  | <c ef g>8 bf <c, ef g> bf <bf' d f> f <d' f bf> bf
   | <d ef g>8 c <d, ef g> c <bf' c ef> g <bf, c ef> g
   | <c' ef f>8 af <c, ef f> af <f' af c> ef <f, af c> ef
   | <f af bf>8 d <af' bf d> f <bf d f> af <d f bf> bf
   | <bf' ef>8 \cresc g <bf, ef> g <bf' d f> f <d' f bf> bf
-  
+
   \barNumberCheck #104
   | <c ef g>8 bf <c, ef g> bf <bf' d f> f <d' f bf> \omitDynamics bf \ff
   | <g, af c>8 \mf f \cresc <bf d ef> g <c d f> af <d f af> c
   | <d ef g>8 b <ef g af> c <g' af c> f <c' d f> \omitDynamics af \f
-  
+
   <<
-    \new Staff \with { 
-      \remove Time_signature_engraver 
+    \new Staff \with {
+      \remove Time_signature_engraver
       alignAboveContext = "up"
     } {
       \key ef \major
       \ottava #1
-      | <ef' af>8 \f <af, bf'> <ef' af>8 <af, bf'> 
-        <ef' af>8 <af, bf'> <ef' af>8 <af, bf'>
-      | <ef' af>8 _\pocoCresc <af, bf'> <ef' af>8 <af, bf'> 
-        <ef' af>8 <af, bf'> <ef' af>8 <af, bf'> 
+      | <ef' af>8 \f <af, bf'> <ef' af>8 <af, bf'>
+      <ef' af>8 <af, bf'> <ef' af>8 <af, bf'>
+      | <ef' af>8 _\pocoCresc <af, bf'> <ef' af>8 <af, bf'>
+      <ef' af>8 <af, bf'> <ef' af>8 <af, bf'>
       | <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
-        <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
+      <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
       | <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
-        <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
+      <ef' f>8 <af, bf'> <ef' f>8 <af, bf'>
     }
     \\
     {
@@ -252,7 +252,7 @@ allegroUpper = \relative c' {
   >>
   \ottava #1
   | af''''16 g f ef d c bf af \ottava #0 g f ef d c bf af g
-  
+
   \barNumberCheck #112
   | f16 ef d c bf af g f \clef bass ef d c bf af g f ef
   | d16 c bf af g f ef d c bf af g f ef d c
@@ -429,18 +429,34 @@ allegroLower = \relative c {
 
   \barNumberCheck #80
   | q2 q
-  | << { cf'1-^ } \\ { r2 \tag #'layout { af,2 \sf \sustainOn } 
-                          \tag #'midi   { af2 \sf } } >>
-  | << { af'1-^ } \\ { r2 \tag #'layout { cf,,2 \sf \sustainOn }
-                          \tag #'midi   { cf2 \sf } } >>
-  | << { cf''1-^ } \\ { r2 \tag #'layout { af,2 \sf \sustainOn }
-                           \tag #'midi   { af2 \sf } } >>
-  | << { af'1-^ } \\ { r2 \tag #'layout { cf,,2 \sf \sustainOn } 
-                          \tag #'midi   { cf2 \sf } } >>
+  | <<
+    { cf'1-^ } \\ {
+      r2 \tag #'layout { af,2 \sf \sustainOn }
+      \tag #'midi   { af2 \sf }
+    }
+  >>
+  | <<
+    { af'1-^ } \\ {
+      r2 \tag #'layout { cf,,2 \sf \sustainOn }
+      \tag #'midi   { cf2 \sf }
+    }
+  >>
+  | <<
+    { cf''1-^ } \\ {
+      r2 \tag #'layout { af,2 \sf \sustainOn }
+      \tag #'midi   { af2 \sf }
+    }
+  >>
+  | <<
+    { af'1-^ } \\ {
+      r2 \tag #'layout { cf,,2 \sf \sustainOn }
+      \tag #'midi   { cf2 \sf }
+    }
+  >>
   | << { <f' cf' ef>1 } \\ { r2 af,2 } >>
   | << { <ff' af ef'>1 } \\ { r2 cf,2 } >>
   | << { <f' cf' ef>1 } \\ { r2 af,2 } >>
-  
+
   \barNumberCheck #88
   | << { <ff' af ef'>1 } \\ { r2 cf,2 } >>
   | << { <f' cf' ef>1 } \\ { r2 af,2 } >>
@@ -451,7 +467,7 @@ allegroLower = \relative c {
   | ef''1
   | bf,,1
   | << { ef''1 } \\ { r2 bf,,2 } >>
-  
+
   \barNumberCheck #104
   | << { ef''1 } \\ { r2 bf,,2 } >>
   | ef''2 bf,,2
@@ -462,7 +478,7 @@ allegroLower = \relative c {
   | r2 <ef ef'>
   \clef treble
   | af'''''16 g f ef d c bf af g f ef d c bf af g
-  
+
   \barNumberCheck #112
   \clef bass
   | f16 ef d c bf af g f ef d c bf af g f ef

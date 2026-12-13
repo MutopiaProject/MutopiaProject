@@ -1,6 +1,6 @@
 Que ce ri -- va -- ge re -- ten -- tis -- se
 de la gloi -- re du dieu des flots,
-du dieu des "flots ;" 
+du dieu des "flots ;"
 que ce ri -- va -- ge re -- ten -- tis -- se
 de la gloi -- re du dieu des "flots ;"
 que ce ri -- va -- ge re -- ten -- tis -- se,

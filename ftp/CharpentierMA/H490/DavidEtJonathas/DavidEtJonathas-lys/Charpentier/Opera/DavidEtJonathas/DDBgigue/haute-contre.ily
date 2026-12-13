@@ -30,4 +30,4 @@ mib' mib' do' re'4. mib'8 fa'4 |
 mi'4. mi'8 fa'4 re' do'2 |
 do'4. fa'8 la'4 sib' do''2 |
 sib'8 do'' re'' mib'' re''4 re'' do'' do'' |
-do''2. ~ do''4. 
+do''2. ~ do''4.

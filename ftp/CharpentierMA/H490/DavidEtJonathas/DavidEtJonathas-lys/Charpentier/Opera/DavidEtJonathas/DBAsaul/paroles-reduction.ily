@@ -8,4 +8,3 @@ Hé -- "las !" à me per -- cer quel -- le main se pré -- pa -- "re ?"
 
 Da -- vid seul en se -- cret ta -- che de me sur -- pren -- dre.
 Un en -- ne -- mi ca -- ché frap -- pe plus sû -- re -- ment.
-

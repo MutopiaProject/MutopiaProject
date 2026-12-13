@@ -1,7 +1,7 @@
 \basDessus {
   r4 r8 si'16^\markup \smallCaps Armide re''16 sol'8 sol'16 sol'16 |
   do''4 la'8 la'16 la'16 re''8 re''8 |
-  si'8 si'8 
+  si'8 si'8
 }
 \basse {
   r8 sol16^\markup \smallCaps Hidraot si16 mi8 mi16 fad16 |

@@ -70,4 +70,3 @@ la'4 la'4 la'4 |
 sib'2 sib'4 |
 la'4 la'4. sol'8 |
 fad'2. |
-

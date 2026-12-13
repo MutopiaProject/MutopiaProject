@@ -13,4 +13,4 @@ do do8 re mi4 do |
 fa fa8 sol la4 fa |
 sib sol8 la sib4 sol |
 do' fa do2 |
-\custosNote fa, 
+\custosNote fa,

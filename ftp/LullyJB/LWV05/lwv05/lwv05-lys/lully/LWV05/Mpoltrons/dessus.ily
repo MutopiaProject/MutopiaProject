@@ -18,4 +18,4 @@ fad''4 -\prall re''2 sol''8 fad''8 |
 mi''2. la''8 sol''8 |
 fad''2. -\prall si''8 la''8 |
 sol''4. la''8 la''4. -\prall sol''8 |
-sol''2. 
+sol''2.

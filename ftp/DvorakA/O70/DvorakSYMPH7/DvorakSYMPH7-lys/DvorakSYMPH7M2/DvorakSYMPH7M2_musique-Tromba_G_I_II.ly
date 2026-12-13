@@ -160,4 +160,3 @@ voiceSgMbTrombaIAII = \new Voice {
   \clef treble
   \partcombine \SgMbTrombaI \SgMbTrombaII
 }
-

@@ -5,5 +5,5 @@
   <<
     \context Staff=TrumpetCii \TrumpetIInotes
   >>
-  
+
 }

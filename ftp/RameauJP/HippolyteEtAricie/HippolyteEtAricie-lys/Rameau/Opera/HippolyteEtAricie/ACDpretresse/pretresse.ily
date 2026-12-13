@@ -32,4 +32,4 @@ sol'2 la'4 sib' |
 la' sol' do''4. si'8 |
 mib''4 re'' fad'' sol'' |
 do'' sib' do'' la' |
-sol'2 
+sol'2

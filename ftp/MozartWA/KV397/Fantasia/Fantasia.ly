@@ -7,31 +7,31 @@ tempoI = \markup { \bold \large "Tempo I" }
 allegreto = \markup { \bold \large Allegreto }
 
 \header {
-title = "Fantasy in D minor"
-subtitle = "KV 397 (385g)"
-composer = "W. A. Mozart"
-mutopiacomposer = "MozartWA"
-mutopiaopus = "KV 397"
-mutopiainstrument = "Piano"
-date = 1782
-source = "'Mozart Album: Zongorára' Budapest: Zeneműkiadó Vállalat, 1951"
-license = "CC0-1.0"
-style = "Classical"
-moreInfo = "Listed as Public Domain in IMSLP due to publishing done by a state entity. Ref: <a href=\"http://imslp.org/wiki/Editio_Musica_Budapest\">http://imslp.org/wiki/Editio_Musica_Budapest</a>"
-maintainer = "Andrés Necochea"
-maintainerEmail = "yayopoint@gmail.com"
+  title = "Fantasy in D minor"
+  subtitle = "KV 397 (385g)"
+  composer = "W. A. Mozart"
+  mutopiacomposer = "MozartWA"
+  mutopiaopus = "KV 397"
+  mutopiainstrument = "Piano"
+  date = 1782
+  source = "'Mozart Album: Zongorára' Budapest: Zeneműkiadó Vállalat, 1951"
+  license = "CC0-1.0"
+  style = "Classical"
+  moreInfo = "Listed as Public Domain in IMSLP due to publishing done by a state entity. Ref: <a href=\"http://imslp.org/wiki/Editio_Musica_Budapest\">http://imslp.org/wiki/Editio_Musica_Budapest</a>"
+  maintainer = "Andrés Necochea"
+  maintainerEmail = "yayopoint@gmail.com"
 
- footer = "Mutopia-2015/07/09-2034"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/07/09-2034"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \score {
 
   \new PianoStaff <<
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    %%% ====        Mano Derecha        ==== %%%%
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% ====        Mano Derecha        ==== %%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     \new Staff = "derecha"
     \relative c {
       \clef treble
@@ -39,7 +39,7 @@ maintainerEmail = "yayopoint@gmail.com"
       \time 2/2
       \clef bass
 
-      %%% ====        Movimiento 1        ==== %%%%
+%%% ====        Movimiento 1        ==== %%%%
       \set Score.tempoHideNote = ##t
       \tempo 2 = 40
       r4^\andante \tupletSpan 4 \tuplet 3/2 { r8 f-1[( a-2] d-4[ a-2 f'] d[ a f]) }
@@ -50,12 +50,12 @@ maintainerEmail = "yayopoint@gmail.com"
       r4  \scaleDurations #'(2 . 3) { r8 a[( d] fis[ d a'] fis[ d a]) }
       r4  \scaleDurations #'(2 . 3) { r8 a[( d] fis[ d a'] fis[ d a]) }
       r4 \tuplet 3/2 { d8 a' g~ } g4 \tuplet 3/2 { c,8 g' f!~ }
-      f4 \tuplet 3/2 { bes,8_2 f' ees~ } ees4 \tuplet 3/2 { b8 e d } 
+      f4 \tuplet 3/2 { bes,8_2 f' ees~ } ees4 \tuplet 3/2 { b8 e d }
       r4 \scaleDurations #'(2 . 3) { r8 cis-2[ e-1] a[ cis e!-1] a[ cis e] }
       \scaleDurations #'(2 . 3) { dis-4[ e bis-3] cis[ gis-2 a-5] dis,-3[ e bis-2] cis-4[ gis-2 a] }
       r1^\fermata \bar "||"
 
-      %%% ====        Movimiento 2        ==== %%%%
+%%% ====        Movimiento 2        ==== %%%%
       \set Score.tempoHideNote = ##t
       \tempo 2 = 30
       f'4..-3\p^\adagio e32 f g!8 f e d!
@@ -124,7 +124,7 @@ maintainerEmail = "yayopoint@gmail.com"
           \voiceOne
           d,,8^\tempoI d d d d d d d
           d d d-4 d d( cis) g'^5 g
-          g4.-4 fis32 g a g 
+          g4.-4 fis32 g a g
         }
         \new Voice {
           \voiceTwo
@@ -143,7 +143,7 @@ maintainerEmail = "yayopoint@gmail.com"
       bes-1[( d) r g] r fis[ r f-.] d-2[( ees) r e-2-.] g[( f) r fis-2-.]
       a[( g) r a-2-.] c[( bes) r b-2-.] d[( cis) r d-2-.] f8( e\fermata)
       \break
-      
+
       %% Frase Rapida %%
       \set Score.tempoHideNote = ##t
       \tempo 2 = 60
@@ -181,7 +181,7 @@ maintainerEmail = "yayopoint@gmail.com"
       \bar "|"
       <a, d a'>8 r r4 \clef bass <e,-1 g!-2 cis-5>8 r8 r4\fermata
 
-      %%% ====        Movimiento 3        ==== %%%%
+%%% ====        Movimiento 3        ==== %%%%
       \clef treble
       \key d \major
       \time 2/4
@@ -201,7 +201,7 @@ maintainerEmail = "yayopoint@gmail.com"
             d4 r
           }
         >>
-          \oneVoice
+        \oneVoice
         e8-2[ e e e]
         e-2( a16) r b,8( fis'16) r
         a,4-1
@@ -318,7 +318,7 @@ maintainerEmail = "yayopoint@gmail.com"
       <d, g b-4>4 r8 g16-5\p( e)
       \override Fingering.add-stem-support = ##t
       cis8-2[ <g cis-3> <g cis-4> <g cis-4>]
-      <fis^2 d'^5>4 r 
+      <fis^2 d'^5>4 r
       <d' f b>\f r
       <d fis! a> r
       \clef bass
@@ -347,15 +347,15 @@ maintainerEmail = "yayopoint@gmail.com"
       <d fis a d>4 r
     }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-    %%% ====        Mano Izquierda        ==== %%%%
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% ====        Mano Izquierda        ==== %%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     \new Staff = "izquierda"
     \relative c, {
       \clef bass
       \key d \minor
 
-      %%% ====        Movimiento 1        ==== %%%%
+%%% ====        Movimiento 1        ==== %%%%
       <<
         {
           \voiceOne
@@ -383,9 +383,9 @@ maintainerEmail = "yayopoint@gmail.com"
       \oneVoice
       \tuplet 3/2 { a8_5 cis e! } a4 r2
       R1
-      a,,2_\fermata r \bar "||" 
+      a,,2_\fermata r \bar "||"
 
-      %%% ====        Movimiento 2        ==== %%%%
+%%% ====        Movimiento 2        ==== %%%%
       \clef treble
       <<
         {
@@ -464,7 +464,7 @@ maintainerEmail = "yayopoint@gmail.com"
       r8 <c'' ees> <c ees> <c ees> <c ees> <c ees> <c ees> <c ees>
       r <bes d> <bes d> <bes d> <bes d> <bes d> <bes d> <bes d>
       r <fis d'> <fis d'> <fis d'> <fis d'> <fis d'> <fis d'> <fis d'>
-      <g_5 d'_1> <g_5 bes_3> <a_4 c_2> <b d>_\markup { \finger \column { 1 "3 - 5"} } \clef treble <c_2 ees_4> <d fis>_\markup { \finger \column { 1 "3 - 5"} } <e_4 g_2> <fis_3 a_1> 
+      <g_5 d'_1> <g_5 bes_3> <a_4 c_2> <b d>_\markup { \finger \column { 1 "3 - 5"} } \clef treble <c_2 ees_4> <d fis>_\markup { \finger \column { 1 "3 - 5"} } <e_4 g_2> <fis_3 a_1>
       g_2 <g,_5 bes!_3> <a_4 c_2> <b_5 d_1> <c_3 g'_1> <bes_4 des_2> <a_5 c_1> <c_3 ees_2>
       \clef bass
       <<
@@ -523,7 +523,7 @@ maintainerEmail = "yayopoint@gmail.com"
       \clef bass
       <a,,, f'>8 r8 r4 <a,, a'>8 r8 r4\fermata
 
-      %%% ====        Movimiento 3        ==== %%%%
+%%% ====        Movimiento 3        ==== %%%%
       \clef treble
       \key d \major
       \time 2/4
@@ -635,4 +635,3 @@ maintainerEmail = "yayopoint@gmail.com"
   \layout {}
   \midi {}
 }
-

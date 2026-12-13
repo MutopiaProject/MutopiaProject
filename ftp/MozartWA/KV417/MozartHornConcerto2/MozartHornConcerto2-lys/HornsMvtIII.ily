@@ -51,6 +51,5 @@ hornsMvtIII = \relative c''
   <c e,> r r r4. |
   R2. |
   r8 r <c e,>16\f <c e,> <c e,>8
-    \repeat unfold 3 {r <c e,>16 <c e,> <c e,>8} r8 r r4. |
+  \repeat unfold 3 {r <c e,>16 <c e,> <c e,>8} r8 r r4. |
 }
-

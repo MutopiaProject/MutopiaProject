@@ -14,4 +14,4 @@ fa,2. fa4 |
 sib2. sol4 |
 la2 ~ la8 sol8 fa8 mi8 |
 re4 sol,4 la,2 |
-re2. 
+re2.

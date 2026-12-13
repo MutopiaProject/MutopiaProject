@@ -15,4 +15,4 @@ do'2 do'4 do'4 do'2 |
 do'2 do'4 do'4 do'2 |
 do'2 fa2 sol4. sol8 |
 la2. ~ la4. do'8 do'4 |
-la2. ~ la2 
+la2. ~ la2

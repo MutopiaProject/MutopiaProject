@@ -52,4 +52,4 @@ re2 re'8 re'8 |
 la4. la8 sol8 fa8 |
 mi4. do8 fa8 re8 |
 la8 la8 la8 fa8 sol8 sol,8 |
-do2 
+do2

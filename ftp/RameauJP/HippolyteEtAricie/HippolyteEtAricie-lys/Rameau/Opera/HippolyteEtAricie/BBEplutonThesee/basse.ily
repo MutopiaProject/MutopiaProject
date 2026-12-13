@@ -14,7 +14,7 @@ la, la,8. la,16 mi4 mi8. mi16 |%}
 fa8 fa, fa ( sol ) la la, la ( si )
 do'4 r8 fa, sol,4 sol, |
 do8 do, do ( re ) mi mi, mi ( fa )|
-  << sol4 \\ dod >> r r dod |
+<< sol4 \\ dod >> r r dod |
 re8 re, re ( mi ) fad ( sol ) la fad |
 red,4 r r red |
 mi8 mi, mi ( fad ) sold ( la ) si sold |

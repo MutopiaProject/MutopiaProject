@@ -20,7 +20,7 @@ iiiCelloScripts =  {
 }
 
 iiiCelloStaff =  \context Staff <<
-   \transpose c' f, \iiiStaff
+  \transpose c' f, \iiiStaff
   \iiiCelloGlobal
   \iiiCelloScripts
 >>
@@ -28,10 +28,10 @@ iiiCelloStaff =  \context Staff <<
 \score {
   \iiiCelloStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
   \header {
@@ -39,4 +39,3 @@ iiiCelloStaff =  \context Staff <<
     opus = ""
   }
 }
-

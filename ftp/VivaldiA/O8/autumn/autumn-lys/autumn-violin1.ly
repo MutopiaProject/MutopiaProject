@@ -22,48 +22,50 @@
 
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoAutumnOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoAutumnOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoAutumnTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoAutumnTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Adagio Molto" }
+  \header { piece = "Adagio Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = violinone <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoAutumnThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = violinone <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoAutumnThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
-

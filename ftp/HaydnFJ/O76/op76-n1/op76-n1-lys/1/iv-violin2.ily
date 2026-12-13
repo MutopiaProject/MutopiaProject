@@ -143,7 +143,7 @@ violinIIFourthMov =  \relative g' {
 
   % 110
   | \repeat unfold 4 { a4-.\fz \tuplet 3/2 { e8( f e) } }
-  | g!4-.\fz \tuplet 3/2 { e8( f e) } 
+  | g!4-.\fz \tuplet 3/2 { e8( f e) }
   \repeat unfold 3 { g4-.\fz \tuplet 3/2 { e8( f e) } }
   | <e cis'>1\ff ~
   | <e cis'>2. \tuplet 3/2 { a8( bes a) }
@@ -221,8 +221,10 @@ violinIIFourthMov =  \relative g' {
   | <d b'>4-. r r2
   | << { b'!4( c) b( c) } \\ { d,1 } >>
   | <d b'>4-. r r2
-  | \tuplet 3/2 { c8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e]-. 
-  c[-. e-. g]-. c[-. g-. e]-. }
+  | \tuplet 3/2 {
+    c8[-. e-. g]-. c[-.-\markup { \italic cresc. } g-. e]-.
+    c[-. e-. g]-. c[-. g-. e]-.
+  }
   | \tuplet 3/2 { cis[-. e-. g]-. bes[-. g-. e]-. cis[-. e-. g]-. bes[-. g-. e]-. }
   | \tuplet 3/2 { d[-.\ff g-. b!]-. d[-. b-. g]-. d[-. g-. b]-. d[-. b-. g]-. }
   | d4-. r <d c'!-.> r

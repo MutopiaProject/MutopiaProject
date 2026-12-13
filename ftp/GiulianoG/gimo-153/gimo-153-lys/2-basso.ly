@@ -4,7 +4,7 @@ IIBasso =  \relative c {
   \clef "bass"
   \time 2/2
   \key d \minor
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
 
   %page 2
   %page 20
@@ -19,7 +19,7 @@ IIBasso =  \relative c {
   % Note: Violoncello part leaves out second half of 33 plus first half of 34.
   d'8. c16 bes8. a16 gis4 a |
   %34 Note: "c8 bes a g" in the manuscript.
-  c8. bes16 a8. g16 fis4 g | 
+  c8. bes16 a8. g16 fis4 g |
   %37
   R1*2 | r8\f f g a bes4 r | r8 f g a d,4 a8. a16 |
   %39

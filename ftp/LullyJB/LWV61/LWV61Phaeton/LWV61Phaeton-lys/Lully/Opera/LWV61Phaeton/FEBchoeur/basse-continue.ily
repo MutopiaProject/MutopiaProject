@@ -24,4 +24,4 @@ re' re'16 do' sib8 sol do' fa do4 |
 fa8 la la la re' sib do' do |
 fa2 fa8 sol fa mi |
 \once \set Staff.whichBar = "|" re1 ~|
-re \laissezVibrer 
+re \laissezVibrer

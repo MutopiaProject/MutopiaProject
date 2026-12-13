@@ -48,8 +48,8 @@ fluteOneMvtI = \relative c'''
     f4) r r |
     R2. |
     r4
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      ees4.(\pDolce c8 |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    ees4.(\pDolce c8 |
     a4) r r |
     R2.*2 |
     r4 d4.( bes8 |
@@ -136,23 +136,23 @@ fluteOneMvtI = \relative c'''
   \alternative
   {
     {
-       R2. |
-       r4 r a(\sfp |
-       g) r r |
-       R2. |
+      R2. |
+      r4 r a(\sfp |
+      g) r r |
+      R2. |
     }
     {
-       R2.*2 |
+      R2.*2 |
     }
   }
   R2.*14 |
   r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    f'4.(\pDolce d8 | b4) d4.( f,8 | e4) r r |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  f'4.(\pDolce d8 | b4) d4.( f,8 | e4) r r |
   R2. |
   r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    e'4.(\pDolce c8 | g4) c4.( e,8 | f4) r r |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  e'4.(\pDolce c8 | g4) c4.( e,8 | f4) r r |
   r4 g4.\sf c8-. | b-. c-. d-. e-. f4-. |
   r4 d4.( f,8) | ees4\pp r r |
   R2.*2 |
@@ -398,4 +398,3 @@ fluteOneMvtI = \relative c'''
   f4-. f-.\ff \repeat unfold 10 {f-.} |
   g r r | g r r | ees, r r | \bar "|."
 }
-

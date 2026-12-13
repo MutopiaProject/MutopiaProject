@@ -43,7 +43,7 @@ voice = \relative c' {
   e4( fis) g r |
   b2 a4 g |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   fis4 e d r |
   fis2 e4 d |
@@ -51,7 +51,7 @@ voice = \relative c' {
   a2 b4 cis |
   d4( e) fis gis |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   a2 b4. b8 |
   cis2 r |
@@ -85,7 +85,7 @@ upper = \relative c' {
       e fis g) b\rest |
       <g b>2_( <fis a>4 <e g> |
 
-        \barNumberCheck 6
+      \barNumberCheck 6
 
       <d fis>4 <cis e> <b d>) b'\rest |
       \shape #'((0 . 0) (0 . 1) (0 . 1) (0 . 0)) Slur <d, fis>2( <cis e>4 <b d> |
@@ -93,7 +93,7 @@ upper = \relative c' {
       a'2_( b4 <a cis>) |
       d4( e fis <e gis!> |
 
-        \barNumberCheck 11
+      \barNumberCheck 11
 
       a2) b4. b8 |
       cis2 b\rest |
@@ -108,12 +108,12 @@ upper = \relative c' {
       b2. s4 |
       s1 |
 
-        \barNumberCheck 6
+      \barNumberCheck 6
 
       s1*4 |
       a2.( d4) |
 
-        \barNumberCheck 11
+      \barNumberCheck 11
 
       e2 fis4. fis8 |
       eis2-> s |
@@ -131,7 +131,7 @@ lower = \relative c' {
   g4 dis e) r |
   r4 cis_( d! g, |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   a4 ais b) r |
   r4 gis( a! d |
@@ -139,7 +139,7 @@ lower = \relative c' {
   r4 a( gis' g) |
   fis4( cis d b |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   cis2) d4. d8 |
   cis2-> r |
@@ -153,11 +153,11 @@ dynamics = {
   s1\p |
   s1*4 |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   s1*5 |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   s2 s4.\sf s8 |
   s2\f s |

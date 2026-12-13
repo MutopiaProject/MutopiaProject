@@ -24,8 +24,8 @@ TempoIV = {
     \column {
       {\large \bold "Finale"}
       {\normalsize \bold "Allegro"}
-   }
- } 2 = 100
+    }
+  } 2 = 100
 }
 TempoIVPPCresc = {\tempo \markup {\normal-text \fontsize #1 \italic "P o c o     a     p o c o     c r e s c ."}}
 TempoIVRit = {\tempo \markup {\italic "ritard."}}

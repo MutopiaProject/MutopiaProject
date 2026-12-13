@@ -18,4 +18,4 @@ sol4 sol8 r fad4. re8 |
 sol4 fad8 r fad4. fad8 |
 sol4 re8 r fad4 ( mi8 ) re |
 dod4 re la,4. re8 |
-re2 
+re2

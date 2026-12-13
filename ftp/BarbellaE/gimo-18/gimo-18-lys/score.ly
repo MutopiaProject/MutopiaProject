@@ -22,10 +22,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro" opus = "Gimo 18"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -36,10 +36,10 @@ Instrument = ""
   >>
   \header {piece = "Largo"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -50,9 +50,8 @@ Instrument = ""
   >>
   \header {piece = "Allegro"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
-

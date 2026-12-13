@@ -26,27 +26,3 @@ thisTempo = \thisTempoMovII
 thisTocLabel = \label \thisLabelMovII
 \include "../02_andante/music.ily"
 \bookpart { \include "../common/conductor-staff.ily" }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

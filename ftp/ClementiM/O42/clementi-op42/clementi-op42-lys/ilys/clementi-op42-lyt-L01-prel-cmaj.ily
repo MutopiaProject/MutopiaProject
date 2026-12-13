@@ -2,7 +2,7 @@
 \include "definitions.ily"
 \include "clementi-op42-mus-L01-prel-cmaj.ily"
 
-%LESSON I PRELUDE 
+%LESSON I PRELUDE
 
 \score {
   \new PianoStaff <<
@@ -11,5 +11,3 @@
   >>
   \layout {  }
 }
-
-

@@ -11,14 +11,16 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
     \set Staff.midiInstrument = "clarinet"
 
     \clef treble
-    << \rehearsalMarks 
-       \transpose ees c \keepWithTag #'clarEb \fluteOne >>
+    <<
+      \rehearsalMarks
+      \transpose ees c \keepWithTag #'clarEb \fluteOne
+    >>
   }
-  
+
   \layout { }
   \midi {
     \tempo 4. = 120

@@ -43,7 +43,7 @@ sol'8 [ la'16 sol' fa' mi' ]|
 la'4. ~|
 la'8 [ sib'16 la' sol' fa' ]|
 sib'8 [ do''16 sib' la' sol' |
-        do''8 ]\melismaEnd fa' r |
+do''8 ]\melismaEnd fa' r |
 sib'4. ~|
 sib'8 la' sol' la'16 [\melisma sib' ] sol'4 \melismaEnd |
 fa' r r2 |

@@ -4,9 +4,9 @@
 % LESSON XXXVIII. March in the Occasional Oratorio, by Handel.
 
 \score {
-	  \new PianoStaff  <<
-		    \new Staff = "upper" \LessonXXXVIIIUpperA
-		    \new Staff = "lower" \LessonXXXVIIILowerA
-	  >>
-	  \layout { }
+  \new PianoStaff  <<
+    \new Staff = "upper" \LessonXXXVIIIUpperA
+    \new Staff = "lower" \LessonXXXVIIILowerA
+  >>
+  \layout { }
 }

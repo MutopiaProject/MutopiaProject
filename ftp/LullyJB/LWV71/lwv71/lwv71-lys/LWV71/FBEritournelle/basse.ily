@@ -6,4 +6,4 @@ sol4 sol,4. sol,8 |
 la,4 la,4. la,8 |
 sib,4. la,8 sib,8 do8 |
 re4 re,2 |
-sol,4 
+sol,4

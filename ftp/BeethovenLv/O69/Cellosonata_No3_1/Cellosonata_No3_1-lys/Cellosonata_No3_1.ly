@@ -26,62 +26,62 @@
 
 \score {
 
- <<
+  <<
 
- \context Staff = "one" {
- \cello
- }
+    \context Staff = "one" {
+      \cello
+    }
 
- \context PianoStaff <<
+    \context PianoStaff <<
 
- \context Staff = "two" {
- \pianoone
- }
+      \context Staff = "two" {
+        \pianoone
+      }
 
- \context Staff = "three" {
- \pianotwo
- }
->>
+      \context Staff = "three" {
+        \pianotwo
+      }
+    >>
 
- >>
+  >>
 
- \layout {
-   \context {
-   \Staff
-   minimumVerticalExtent = #'(-5.0 . 5.0)
-   fontSize = #-1
-   }
- }
+  \layout {
+    \context {
+      \Staff
+      minimumVerticalExtent = #'(-5.0 . 5.0)
+      fontSize = #-1
+    }
+  }
 
 }
 
 \score {
 
- \unfoldRepeats
+  \unfoldRepeats
 
- <<
+  <<
 
- \context Staff = "one" {
- \cello
- }
+    \context Staff = "one" {
+      \cello
+    }
 
- \context PianoStaff <<
+    \context PianoStaff <<
 
- \context Staff = "two" {
- \pianoone
- }
+      \context Staff = "two" {
+        \pianoone
+      }
 
- \context Staff = "three" {
- \pianotwo
- }
->>
+      \context Staff = "three" {
+        \pianotwo
+      }
+    >>
 
- >>
+  >>
 
- \midi { \tempo 4 = 138 }
+  \midi { \tempo 4 = 138 }
 
 }
 
 \paper {
- linewidth = 18.0\cm
+  linewidth = 18.0\cm
 }

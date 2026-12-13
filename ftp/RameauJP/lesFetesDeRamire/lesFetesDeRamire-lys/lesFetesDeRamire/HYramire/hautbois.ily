@@ -14,4 +14,4 @@ la'2 la'8 r |
 r4 r mi''8 la'' |
 la''4 ( sol''8 ) fad'' mi'' re''16 dod'' |
 \appoggiatura dod''8 re''8. mi''16 dod''4. re''8 |
-re''2 
+re''2

@@ -12,4 +12,3 @@ globalInA = {
   \time 2/2
   \transposition a
 }
-

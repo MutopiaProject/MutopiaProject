@@ -54,5 +54,3 @@ r r8 la, la,8. si,16 |
 dod2 dod,4 |
 fad, fad8. -"fort" sol16 fad8. mi16 |
 re4 re' dod' |
-
-

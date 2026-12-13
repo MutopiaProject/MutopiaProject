@@ -23,13 +23,13 @@
   maintainerEmail = "achim(dot)kern(at)birkenweg4.de"
   lastupdated = "2015-06-21"
 
- mutopiasource = "Robert Schumanns Werke, Serie XIII: Für eine Singstimme, mit Begleitung des Pianoforte. Leipzig: Breitkopf & Härtel, 1881-1912. Plate R.S. 120."
- mutopiastyle = "Classical"
- mutopialicense = "Public Domain"
+  mutopiasource = "Robert Schumanns Werke, Serie XIII: Für eine Singstimme, mit Begleitung des Pianoforte. Leipzig: Breitkopf & Härtel, 1881-1912. Plate R.S. 120."
+  mutopiastyle = "Classical"
+  mutopialicense = "Public Domain"
 
- footer = "Mutopia-2015/08/21-2046"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/08/21-2046"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 #(set-global-staff-size 18)
@@ -137,19 +137,19 @@ PianoRH =  {
   <es' g' c''> <f' as'>8.( b'16) <es' g' c''>4 <c' es'>8.( f'16)\Barline
   <b d' g'>4 <b d' g'>\staccato( <c' es' g'>\staccato <c' es' g'>\staccato)\Barline
   <<{g'2( g'4) g'} \\ {\stemDown <c' es'>4 <h d'>8 <a c'> <h d'>4 <h d'>}>>  \Barline
-  %20							      
+  %20
   <es' g' c''> <f' as' c'' d''> <<{es''4.( d''8)} \\ {\stemDown <g' c''>4 <f' h'>}>>\Barline
   <es' c''>4 b?8[ r16 es'] es'4 <b es' g'>8[ r16 <b d' f'>]\Barline
   <b d' f'>4^> <b d' as'>8[ r16 <b es' g'>] <b es' g'>4 <es' as' c''>8[ r16 <es' b'>]\Barline
   <<{\stemUp \slurUp b'4.( as'8 g'4)} \\ {\stemDown es'4 d' es'}>>\oneVoice <b es' g'>8[ r16 <b d' f'>]\Barline
   <b d' f'>4 <b d' as'>8[ r16 <b es' g'>] <b es' g'>4 <es' as' c''>8[ r16 <es' b'>]\Barline
-  %25										   
+  %25
   <<{b'4.^>( as'8) g'4} \\ {es'4 d' es'}>> <b es' g'>8[ r16 <b f'>]\Barline
   <b f'>4 <es' a'>8[ r16 <f' b'>] <f' b'>4 <g' b' c''>8[ r16 <f' b' d''>]\Barline
   <<{<b' d''>4.^>( c''8 b'4)} \\ {f'4 es' d'}>> <b es' g'>8[ r16 <b f'>]\Barline
   <b f'>4 <es' a'>8[ r16 <f' b'>] <f' b'>4 <g' b'>8[ r16 <g' b' c''>]\Barline
   <<{<b' d''>4.( c''8 b'4)} \\ {f'4 es' d'}>> \oneVoice b'8[ r16 b']\Barline
-  %30							    
+  %30
   <<{\slurUp c''2( c''8)} \\ {\stemDown r4 <g' b'>8[ r16 <g' b'>] <f' as'?>8}>>\oneVoice  r16 as' g'8[ r16 f']\Barline
   <<{b'2( b'4)} \\ {r4 <f' as'>8[ h'16\rest <f' as'>] <es' g'>4}>> <b es' g'>8[ r16 <b es' g'>]\Barline
   <c' es' as'>4 <des' es' g' b'> <c' es' as' c''> <b es' g'>8[ r16 <b es' g'>]\Barline
@@ -159,30 +159,30 @@ PianoRH =  {
 
 
 PianoLH = {
-  \oneVoice									    
+  \oneVoice
   \partial 4 es8[ r16 b,]\Barline
   b,4  <f as>8[ r16 <es g>] <es g>4 <as c'>8[ r16 <g b>]\Barline
   <<{b2( b4)} \\  {g4 f es}>> <es g>8[ r16 <b, f>]\Barline
   <b, f>4 <f as>8[ r16 <es g>] <es g>4 <as c'>8[ r16 <g b>]\Barline
   <<{b2( b4)} \\ {g4 f es}>> <es g>8[  r16 <d f>]\Barline
-  %5										   
+  %5
   <d f>4 <c f>8[ r16 <d b>] <d b>4 <es b>8[ r16 <f b>]\Barline
   <f b>4 <f, a> <b, b> <es g>8[ r16 <d f>]\Barline
   <d f>4 <c f>8[ r16 <d b>] <d b>4 <es b>8[ r16 <es b>]\Barline
   <f b>4 <f, a> <b, b> b8[ r16 b]\Barline
   c'4 <e c'>8[ r16 <e c'>] <f c'>8 r16 as g8[ r16 f]\Barline
-  %10					    
+  %10
   b4 <d b>8[ r16 <d b>] <es b>4 <des es>8[ \f r16 <des es>]\Barline
   <c es>4 <b, es> <as, es> <des, des>8[ \f r16 <des, des>]\Barline
   <c, c>4 <b,, b,> <as,, as,>2\Barline
   <b,, b,>(^> <es, b,>4) <es g>\staccato(\Barline
   <d g>\staccato <c g>\staccato <h, g>\staccato <c g>\staccato ) \Barline
-  %15					
+  %15
   <g, g>2( <g, g>4) <f g>\Barline
   <es g c'> <f c' d'> <g c' es'> <g h d'>\Barline
-  %17+18		
+  %17+18
   <c g c'> <<{c'2 g4( g)} \\ {f4( c) c( g,)}>>
-  %Rest 18					
+  %Rest 18
   <f g>\staccato ( <es g>\staccato <c g>\staccato )\Barline
   << {\stemUp \slurUp g,2~ g,4}  {\stemUp g2~ g4)}>> \oneVoice	<f g>\Barline
   %20
@@ -208,16 +208,16 @@ PianoLH = {
 
 DynamicsOne = {
   \partial 4 s4 \f \Barline
-  s1        
+  s1
   s1
   s1
   s2 s4 s8 \f s16 s16
   %5
   s4 s8 \< s16 s s4 s8 s16 s16 \!
   s1
-  s1        
-  s1        
-  s1        
+  s1
+  s1
+  s1
   %10
   s4 s4 s4 s8 s16 s16 \<
   s4 s4 \! s2
@@ -226,7 +226,7 @@ DynamicsOne = {
   s4 s4 \! s4 \> s4 \!
   %15
   s1
-  s4 \< s4 \! s4 \> s4 
+  s4 \< s4 \! s4 \> s4
   s8 s8 \! s8. s16 s4  s4
   s1
   s1
@@ -250,13 +250,13 @@ DynamicsOne = {
 }
 
 \score {
-  << 
+  <<
     \new Voice = "mel" {
       \set Score.tempoHideNote = ##t
       \tempo "Frisch" 4=100
-      \time 4/4 
+      \time 4/4
       \key es \major
-      \clef treble 
+      \clef treble
       \autoBeamOff
       \dynamicUp
       \Melody
@@ -264,7 +264,7 @@ DynamicsOne = {
     \new Lyrics \lyricsto mel \text
     \new PianoStaff <<
       \new Staff = "RightHand" {
-        \time 4/4 
+        \time 4/4
         \key es \major
         \clef treble
         \stemUp
@@ -273,13 +273,13 @@ DynamicsOne = {
       }
       \new Dynamics = "DynamicsOne" \DynamicsOne
       \new Staff = "LeftHand" {
-	\time 4/4
-	\key es \major
-	\clef bass
-	\stemDown
-	\slurUp
-	\dynamicUp
-	\PianoLH
+        \time 4/4
+        \key es \major
+        \clef bass
+        \stemDown
+        \slurUp
+        \dynamicUp
+        \PianoLH
       }
     >>
   >>
@@ -299,9 +299,9 @@ DynamicsOne = {
       midiInstrument = #"flute"
       midiMinimumVolume = #0.5
       midiMaximumVolume = #1.0
-    }      
-      \tempo "Frisch" 4=100
-      \Melody
+    }
+    \tempo "Frisch" 4=100
+    \Melody
     \new Staff \with {
       midiMinimumVolume = #0.2
       midiMaximumVolume = #0.5
@@ -313,7 +313,7 @@ DynamicsOne = {
   >>
   \midi {}
 }
-					   
+
 
 \paper {
   page-count = #2
@@ -321,4 +321,3 @@ DynamicsOne = {
   %bottom-margin = 3\cm
   ragged-last-bottom = ##f
 }
-

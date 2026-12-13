@@ -18,4 +18,4 @@ dod''8 la'8 la'8 la'8 la'8 la'8 la'8 la'8 |
 la'8 dod''8 dod''8 dod''8 re''4 re''8 re''8 |
 re''4. re''8 dod''16 re''16 mi''16 re''16 dod''8. re''16 |
 re''8 re''8 re''8 mi''16 re''16 dod''16 re''16 mi''16 re''16 dod''8. re''16 |
-re''2. r8 
+re''2. r8

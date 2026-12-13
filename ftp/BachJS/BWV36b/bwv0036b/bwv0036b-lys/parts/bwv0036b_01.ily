@@ -1,6 +1,6 @@
 pieceName = "1. CHOR."
 instInfo = #(format "~A, ~A, ~A, ~A, ~A"
-  #'fluteName #'oboeName #'stringsName #'chorusName #'continuoName )
+                    #'fluteName #'oboeName #'stringsName #'chorusName #'continuoName )
 
 global = {
   \key d \major \time 3/4
@@ -1087,9 +1087,11 @@ trebKeybA = \relative fis'' {
   \tuplet 3/2 { \modBeam #5 #5.5 fis16[ e d_~ } \modStem #1 <d fis a>8] r4 r | % 2
   \tuplet 3/2 { fis16[ e d } <fis a d>8] r4 r | % 3
   a,8 <fis b>16 <g cis> d' e fis d g fis e d | % 4
-  e16 gis a8 a,[ \tuplet 3/2 8 { cis16 b \modTie a_~ ]
-  \modStemShift #2 \modBeam #4.5 #4 <a e'> d \modTie cis_~
-  \modStemShift #2.5 \modBeam #6 #5.5 <cis a'> gis' fis } | % 5
+  e16 gis a8 a,[ \tuplet 3/2 8 {
+    cis16 b \modTie a_~ ]
+    \modStemShift #2 \modBeam #4.5 #4 <a e'> d \modTie cis_~
+    \modStemShift #2.5 \modBeam #6 #5.5 <cis a'> gis' fis
+  } | % 5
   \tuplet 3/2 { \modBeam #4.5 #6 e16[ d \modTie cis_~ }
   \modStemShift #2.5 <cis a'>8] d16 cis b a fis' d e8 | % 6
   \tuplet 3/2 { e16 d \modTie cis_~ } \modStemShift #2 \modBeam #5 #4.5
@@ -1103,8 +1105,10 @@ trebKeybA = \relative fis'' {
   \tuplet 3/2 8 { g16 fis e~ e fis g } | % 11
   \tuplet 3/2 { \modBeam #5.5 #6 fis16[ e d~ } \modStem #2 <d a'>8]
   g16 fis e d e cis d8 | % 12
-  d8[ \tuplet 3/2 8 { fis,16 e \modTie d_~] \modStemShift #2 \modBeam #3 #2.5
-  <d a'> g \modTie fis_~ } \modStemShift #2.5 \modBeam #4 #3
+  d8[ \tuplet 3/2 8 {
+    fis,16 e \modTie d_~] \modStemShift #2 \modBeam #3 #2.5
+    <d a'> g \modTie fis_~
+  } \modStemShift #2.5 \modBeam #4 #3
   <fis d'>16 \modTie a_~ \modStemShift #2.5 \modBeam #5.5 #6 <a fis'>
   \modTieTwo d16_~ \modStemShift #2 <d a'> fis_~ | % 13
   \tuplet 3/2 { \modStemShift #2.5 \modBeam #7.5 #6.5 <fis d'>16[ cis' b } a8] r4 r | % 14
@@ -1114,9 +1118,11 @@ trebKeybA = \relative fis'' {
   \tuplet 3/2 { \modBeam #5 #5.5 fis16[ e \modTie d_~ } \modStem #2 <d fis a>8] r4 r | % 18
   \tuplet 3/2 { fis16[ e d } <fis d'>8] r4 r | % 19
   a,8 b16 cis d e fis e g fis e d | % 20
-  e16 gis a8 a,[ \tuplet 3/2 8 { cis16 b \modTie a_~]
-  \modStemShift #2 \modBeam #4.5 #4 <a e'> d \modTie cis_~
-  \modStemShift #2.5 \modBeam #6 #5.5 <cis a'> gis' fis } | % 21
+  e16 gis a8 a,[ \tuplet 3/2 8 {
+    cis16 b \modTie a_~]
+    \modStemShift #2 \modBeam #4.5 #4 <a e'> d \modTie cis_~
+    \modStemShift #2.5 \modBeam #6 #5.5 <cis a'> gis' fis
+  } | % 21
   \tuplet 3/2 { \modBeam #5 #6 e16[ d \modTie cis_~ }
   \modStemShift #2.5 <cis a'>8] \voiceOne r4 r | % 22
   \tuplet 3/2 { \modBeam #5 #6 e16[ d \modTie cis_~ }
@@ -1142,8 +1148,10 @@ trebKeybA = \relative fis'' {
   \tuplet 3/2 { \modBeam #3.5 #4 d16[ cis b_~ }
   \modStem #1.5 <b e>8] | % 32
   \tuplet 3/2 { cis16[ b a } a'8] d,16 cis b a b gis a8 | % 33
-  a8[ \tuplet 3/2 8 { cis,16 b \modTie a_~] \modBeam #1 #0.5 \modStemShift #2
-  <a e'> d \modTie cis_~ } \modBeam #2.5 #2 \modStemShift #2.5 <cis a'>16
+  a8[ \tuplet 3/2 8 {
+    cis,16 b \modTie a_~] \modBeam #1 #0.5 \modStemShift #2
+    <a e'> d \modTie cis_~
+  } \modBeam #2.5 #2 \modStemShift #2.5 <cis a'>16
   \modTie e16_~ \modBeam #3.5 #3 \modStemShift #2.5
   \tuplet 3/2 { <e cis'>16 b' \modTie a_~ } \modBeam #4 #3.5 \modStemShift #2
   \tuplet 3/2 { <a e'>16 d cis } | % 34
@@ -1168,8 +1176,10 @@ trebKeybA = \relative fis'' {
   <cis a'>16 \modTie e_~ \modStemShift #2.5 \modBeam #4 #3.5
   \tuplet 3/2 { <e cis'>16 b' \modTie a_~ } \modStemShift #2 \modBeam #4.5 #4
   \tuplet 3/2 { <a e'>16 d \modTie cis_~ } | % 42
-  \tuplet 3/2 { \modStemShift #2.5 \modBeam #6.5 #5.5
-  <cis a'>16[ gis' fis } e8] \oneVoice r4 r \voiceOne | % 43
+  \tuplet 3/2 {
+    \modStemShift #2.5 \modBeam #6.5 #5.5
+    <cis a'>16[ gis' fis
+  } e8] \oneVoice r4 r \voiceOne | % 43
   \tuplet 3/2 { e16[ d \modTie cis_~ } \oneVoice \modStem #1.5 <cis fis>8]
   b16 ais gis fis e' cis d8 | % 44
   \voiceOne \tuplet 3/2 { d16[ cis b } <fis' b>8] e16 dis cis b a' fis g8 | % 45
@@ -1189,8 +1199,10 @@ trebKeybA = \relative fis'' {
   \tuplet 3/2 { ais16[ b cis } <ais, cis fis>8] ais16 b cis d \modBeam #4.5 #5
   \tuplet 3/2 { e16[ d \modTie cis_~ } \modStem #1.5 <cis fis>8] | % 58
   \tuplet 3/2 { d16[ cis b } <fis' b>8] e16 d cis b cis ais b8 | % 59
-  b8[ \tuplet 3/2 8 { d,16 cis b_~] \modStemShift #2 \modBeam #2 #1.5
-  <b fis'> e d_~ } \modStemShift #2.5 \modBeam #3 #2 <d b'>16 fis_~
+  b8[ \tuplet 3/2 8 {
+    d,16 cis b_~] \modStemShift #2 \modBeam #2 #1.5
+    <b fis'> e d_~
+  } \modStemShift #2.5 \modBeam #3 #2 <d b'>16 fis_~
   \tuplet 3/2 { \modStemShift #2.5 \modBeam #4 #3.5 <fis d'>16 cis' b_~ }
   \tuplet 3/2 { \modStemShift #2 \modBeam #5 #4.5 <b fis'>16 e d } | % 60
   \tuplet 3/2 { b'16[ ais gis } fis8] r4 r | % 61
@@ -1543,4 +1555,3 @@ bassKeybB = \relative d' {
   fis8 d,8 b'16 a16 g16 fis16 g8 a8 | % 103
   d,4 r4 r4
 }
-

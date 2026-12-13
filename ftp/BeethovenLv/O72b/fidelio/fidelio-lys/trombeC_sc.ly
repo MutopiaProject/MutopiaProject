@@ -13,7 +13,7 @@
   \new Staff \with {
     midiInstrument = #"trumpet"
   } {
-	\new Voice = "Trombe in C" \theTrumpets
+    \new Voice = "Trombe in C" \theTrumpets
   }
   \layout {}
   \midi {

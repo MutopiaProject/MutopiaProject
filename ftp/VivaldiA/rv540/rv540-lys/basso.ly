@@ -7,7 +7,7 @@ Instrument = "Basso Continuo"
 #(set-global-staff-size 17)
 
 \score {
-  << 
+  <<
     \context Staff=A \IBasso
     \context FiguredBass \IFigures
   >>

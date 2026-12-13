@@ -6,4 +6,3 @@ s4.*89
 s4.*30
 \markUpEnd  \mark \markup { \italic "Da Capo" }
 \bar "||"
-

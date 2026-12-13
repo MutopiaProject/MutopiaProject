@@ -12,20 +12,20 @@
 \include "styles.ily"
 
 \score {
-  \keepWithTag #'printed        
- 
- 	\new Staff \with {
-		\override RestCollision.positioning-done = #merge-rests-on-positioning
-      }
- 
-       <<
- 
-            \set Staff.instrumentName = \thisInstrName  
-            \thisClef           
-            \condenseRests      
-            \global             
-            \theseNotes         
- 
-        >>
-    \layout{ }
+  \keepWithTag #'printed
+
+  \new Staff \with {
+    \override RestCollision.positioning-done = #merge-rests-on-positioning
+  }
+
+  <<
+
+    \set Staff.instrumentName = \thisInstrName
+    \thisClef
+    \condenseRests
+    \global
+    \theseNotes
+
+  >>
+  \layout{ }
 }

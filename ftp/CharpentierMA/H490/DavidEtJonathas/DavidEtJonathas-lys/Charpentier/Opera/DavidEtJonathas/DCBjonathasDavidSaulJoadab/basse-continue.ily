@@ -94,4 +94,4 @@ do2 do4 |
 re8 sib, do2 |
 fa, fa8 sol |
 la4. sib8 do' do |
-fa2. ~ fa4. 
+fa2. ~ fa4.

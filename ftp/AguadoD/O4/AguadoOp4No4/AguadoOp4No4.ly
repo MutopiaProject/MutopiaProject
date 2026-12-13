@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/11/11-1788"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/11/11-1788"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -72,9 +72,13 @@ mLowerVoice = \relative c {
     <d gis,>4 <cis a> r4 |
     r8 e,2~ e8 |
     r8 cis2~ cis8 |
-    << { \voiceTwo cis4 d8[ dis8] e4 } \\
-       { \voiceThree s4 \once\override Beam.positions=#'(2 . 2) b'8[ bis]
-          \once\override Beam.positions=#'(-1 . -.75) cis8_[ d] } >> |
+    <<
+      { \voiceTwo cis4 d8[ dis8] e4 } \\
+      {
+        \voiceThree s4 \once\override Beam.positions=#'(2 . 2) b'8[ bis]
+        \once\override Beam.positions=#'(-1 . -.75) cis8_[ d]
+      }
+    >> |
     a4 e\noBeam a,
   }
 }
@@ -96,15 +100,15 @@ aUpperVoice = \relative c' {
     <a cis,>4 r8
   }
   \repeat volta 2 {
-     e'8 |
-     \slashedGrace{e8} d16[ cis d e] d8 gis |
-     \slashedGrace{b8} a16[ gis a b] a8 cis~ |
-     cis8 b4\noBeam a8 |
-     \slashedGrace{a8} gis16([ fis) gis a] gis8[ e] |
-     fis16( e) gis([ e]) a16([ e) b'( e,)] |
-     cis'8. b16 a16[ gis fis e] |
-     r8 b'8 a[ gis] |
-     \set Timing.measureLength = #(ly:make-moment 3/8) <a cis, a>4 r8
+    e'8 |
+    \slashedGrace{e8} d16[ cis d e] d8 gis |
+    \slashedGrace{b8} a16[ gis a b] a8 cis~ |
+    cis8 b4\noBeam a8 |
+    \slashedGrace{a8} gis16([ fis) gis a] gis8[ e] |
+    fis16( e) gis([ e]) a16([ e) b'( e,)] |
+    cis'8. b16 a16[ gis fis e] |
+    r8 b'8 a[ gis] |
+    \set Timing.measureLength = #(ly:make-moment 3/8) <a cis, a>4 r8
   }
   \set Timing.measureLength = #(ly:make-moment 2/4)
   e8_.[ fis16_. gis_.] a_.[ b_. cis_. d_.] |
@@ -166,16 +170,24 @@ aLowerVoice = \relative c' {
   e4 r8
   \repeat volta 2 {
     r8 |
-    << { \voiceTwo e4 e4 } \\
-       { \voiceThree \stemDown dis'8[ e] d[ e] } >> |
-    << { \voiceTwo a,,4 a\rest } \\
-       { \voiceThree \stemDown cis'4 c\rest } >> |
+    <<
+      { \voiceTwo e4 e4 } \\
+      { \voiceThree \stemDown dis'8[ e] d[ e] }
+    >> |
+    <<
+      { \voiceTwo a,,4 a\rest } \\
+      { \voiceThree \stemDown cis'4 c\rest }
+    >> |
     \stemUp b8\rest \slashedGrace{dis8} e4 \slashedGrace{dis8} e8 |
-    << { b8\rest \slashedGrace{dis8} \stemDown e4 b8\rest } \\
-       { c,4\rest e4 } >> |
+    <<
+      { b8\rest \slashedGrace{dis8} \stemDown e4 b8\rest } \\
+      { c,4\rest e4 }
+    >> |
     \stemDown <dis' e,>4 <d e,> |
-    << { \voiceTwo a,4. fis'8 } \\
-       { \voiceThree\stemDown cis'4 b4\rest } >> 
+    <<
+      { \voiceTwo a,4. fis'8 } \\
+      { \voiceThree\stemDown cis'4 b4\rest }
+    >>
     <fis' d d,>4 <d b e,> |
     a,4 r8
   }
@@ -184,7 +196,8 @@ aLowerVoice = \relative c' {
 %%%
 %%% SYSTEMS
 %%%
-\score {			% Minuet
+\score {
+  % Minuet
   <<
     \new Staff = "guitar"
     <<
@@ -195,11 +208,12 @@ aLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "mUpperVoice" \mUpperVoice
       \context Voice = "mLowerVoice" \mLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
-\score {			% Allegro
+\score {
+  % Allegro
   <<
     \new Staff = "guitar"
     <<
@@ -210,15 +224,16 @@ aLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "aUpperVoice" \aUpperVoice
       \context Voice = "aLowerVoice" \aLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
 
 %%%
 %%% MIDI
 %%%
-\score {			% Minuet
+\score {
+  % Minuet
   \new Staff="Guitar"
   <<
     \set Staff.midiInstrument = #"acoustic guitar (nylon)"
@@ -232,7 +247,8 @@ aLowerVoice = \relative c' {
   }
 }
 
-\score {			% Allegro
+\score {
+  % Allegro
   \new Staff="Guitar"
   <<
     \set Staff.midiInstrument = #"acoustic guitar (nylon)"

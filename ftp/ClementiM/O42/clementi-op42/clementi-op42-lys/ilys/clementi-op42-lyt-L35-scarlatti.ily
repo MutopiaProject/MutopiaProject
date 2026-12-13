@@ -4,11 +4,11 @@
 % LESSON XXXV. Allegro by Scarlatti.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVUpperB
-		    \new Staff = "lower" \LessonXXXVLowerB
-	  >>
-	  \layout { 
-	    system-count = #18
-	  }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXVUpperB
+    \new Staff = "lower" \LessonXXXVLowerB
+  >>
+  \layout {
+    system-count = #18
+  }
 }

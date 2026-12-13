@@ -126,9 +126,10 @@ SgMdCornoI = \relative c' {
 
   \tag #'partScore {
     \oneMMRNumberOff
-    \cueDuring #"scoreSgMdCornoIII" #UP {s4 * 0  -\tweak #'extra-offset #'(0 . -2)
+    \cueDuring #"scoreSgMdCornoIII" #UP {
+      s4 * 0  -\tweak #'extra-offset #'(0 . -2)
       ^\markup { \fontsize #-3 "Corni III IV"}
-    \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
+      \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
       {
         \override NoteHead #'font-size = #-4
         \override Stem #'length = #3
@@ -196,8 +197,10 @@ SgMdCornoI = \relative c' {
   R1 * 4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdFlautoI" #UP {s4 * 0  -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Flauto I"} R1 * 4}
+  \cueDuring #"scoreSgMdFlautoI" #UP {
+    s4 * 0  -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Flauto I"} R1 * 4
+  }
   \oneMMRNumberOn
 
   f1 \pp ~
@@ -206,11 +209,13 @@ SgMdCornoI = \relative c' {
   R1 * 18
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoIII" #UP {s4 * 0  -\tweak #'extra-offset #'(0 . -1)
-    ^\markup { \fontsize #-3 "Corno III"} R1 * 2}
+  \cueDuring #"scoreSgMdCornoIII" #UP {
+    s4 * 0  -\tweak #'extra-offset #'(0 . -1)
+    ^\markup { \fontsize #-3 "Corno III"} R1 * 2
+  }
   \oneMMRNumberOn
 
-  
+
   r8 \dynamicSpannerOff c'-. \p \cresc bes-. a-. bes4 c8-. des-.
   r d!-. \< c!-. b!-. \! b4 ( a )
   r2 fis'8 \f fis, fis r
@@ -283,8 +288,10 @@ SgMdCornoI = \relative c' {
   R1 * 2
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdClarinettoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Fl. & Clar."} R1}
+  \cueDuring #"scoreSgMdClarinettoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Fl. & Clar."} R1
+  }
   \oneMMRNumberOn
 
   fis'2 ( \mp \> f ~
@@ -299,8 +306,10 @@ SgMdCornoI = \relative c' {
   \pageTurn
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoIII" #UP {s4 * 0  -\tweak #'extra-offset #'(0 . -1)
-    ^\markup { \fontsize #-3 "Corno III"} R1 * 5}
+  \cueDuring #"scoreSgMdCornoIII" #UP {
+    s4 * 0  -\tweak #'extra-offset #'(0 . -1)
+    ^\markup { \fontsize #-3 "Corno III"} R1 * 5
+  }
   \oneMMRNumberOn
 
   <<{r4 \rightDynamic d4 ( cis2}{s4 s \mf \< s8 s \! s4 \>}>>
@@ -400,9 +409,10 @@ SgMdCornoI = \relative c' {
   a1-^ ~
   a4 r r2
   R1 * 2
-  <<{
-    e'4 \f r e r
-    \repeat unfold 5 {e r e r}
+  <<
+    {
+      e'4 \f r e r
+      \repeat unfold 5 {e r e r}
     }
     \new Voice
     {
@@ -410,7 +420,8 @@ SgMdCornoI = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #1
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
 
   \TempoIVMMaes
 
@@ -438,7 +449,7 @@ SgMdCornoII = \relative c'' {
 
   \include "Common/Properties.ly"
   \set Staff.minimumPageTurnLength = #(ly:make-moment 4 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoIV
 
@@ -449,8 +460,10 @@ SgMdCornoII = \relative c'' {
   R1 * 18
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -1)
-    ^\markup { \fontsize #-3 "Corno I"} R1 * 2}
+  \cueDuring #"scoreSgMdCornoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1)
+    ^\markup { \fontsize #-3 "Corno I"} R1 * 2
+  }
   \oneMMRNumberOn
 
   R1
@@ -537,8 +550,9 @@ SgMdCornoII = \relative c'' {
 
   \tag #'partScore {
     \oneMMRNumberOff
-    \cueDuring #"scoreSgMdCornoIII" #UP {s4 * 0  -\tweak #'extra-offset #'(0 . -2)^\markup { \fontsize #-3 "Corni III IV"}
-    \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
+    \cueDuring #"scoreSgMdCornoIII" #UP {
+      s4 * 0  -\tweak #'extra-offset #'(0 . -2)^\markup { \fontsize #-3 "Corni III IV"}
+      \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
       {
         \override NoteHead #'font-size = #-4
         \override Stem #'length = #3
@@ -597,12 +611,14 @@ SgMdCornoII = \relative c'' {
 
   \mark \default
 
-%  \once \override Voice.MultiMeasureRest #'minimum-length = #16
+  %  \once \override Voice.MultiMeasureRest #'minimum-length = #16
   R1 * 4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdFlautoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Flauto I"} R1 * 4}
+  \cueDuring #"scoreSgMdFlautoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Flauto I"} R1 * 4
+  }
   \oneMMRNumberOn
 
   f,1 \pp ~
@@ -611,8 +627,10 @@ SgMdCornoII = \relative c'' {
   R1 * 18
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoIII" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) 
-    ^\markup { \fontsize #-3 "Corno III"} R1 * 2}
+  \cueDuring #"scoreSgMdCornoIII" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Corno III"} R1 * 2
+  }
   \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Corno I"} R1 * 4}
   \oneMMRNumberOn
 
@@ -757,9 +775,10 @@ SgMdCornoII = \relative c'' {
   a1-^ ~
   a4 r r2
   R1 * 2
-  <<{
-    e4 \f r e r
-    \repeat unfold 5 {e r e r}
+  <<
+    {
+      e4 \f r e r
+      \repeat unfold 5 {e r e r}
     }
     \new Voice
     {
@@ -767,7 +786,8 @@ SgMdCornoII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #1
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
 
   \TempoIVMMaes
 

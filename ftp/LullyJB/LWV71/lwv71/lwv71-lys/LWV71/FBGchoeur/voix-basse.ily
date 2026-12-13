@@ -22,4 +22,4 @@ r4 sol4 la4 |
 sib4 si4. si8 |
 do'4 sib4 la4 |
 sol4 re4 re4 |
-sol,4 
+sol,4

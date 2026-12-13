@@ -4,11 +4,11 @@
 includeFile = "trombeI.ily"
 
 \header {
-	instrument = "Trombe I"
+  instrument = "Trombe I"
 }
 
 \layout {
-	\compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "notes1.ily"

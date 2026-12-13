@@ -348,4 +348,3 @@ clarinetTwoMvtI = \relative c''
   a r r |
   f r r | \bar "|."
 }
-

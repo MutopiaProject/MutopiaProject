@@ -84,9 +84,9 @@ violinIIFirstMov =  \relative d' {
     | d-. r bes-. r g-. r e-. r
     | f4 r r8 bes-. bes-. bes-.
     | a4 r r8 bes-. bes-. bes-.
-    | <f a>16\ff \repeat unfold 7 { <f a> } 
+    | <f a>16\ff \repeat unfold 7 { <f a> }
     \repeat unfold 8 { <e bes'> }
-    | \repeat unfold 8 { <f a> } 
+    | \repeat unfold 8 { <f a> }
     \repeat unfold 8 { <e bes'> }
     | <f a>4 <f a> <f a> r\fermata
   }
@@ -196,7 +196,7 @@ violinIIFirstMov =  \relative d' {
   | a-!\f r a-! bes-! c-! r a-! bes-!
   | c-! r a-! bes-! c2
   | d16-! bes( a bes) f-. g-. es-. f-.
-  d-! bes'( a bes) f-. g-. es-. f-. 
+  d-! bes'( a bes) f-. g-. es-. f-.
   | d-! bes'( a bes) f-. g-. es-. f-. d8 f'-! f-! f-!
   | es16( f es f) d( es d es) c( d c d) bes( c bes c)
   | a( bes a bes) g( a g a) f8 bes-. bes-. bes-.

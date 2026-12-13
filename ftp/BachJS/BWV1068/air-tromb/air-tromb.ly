@@ -19,12 +19,12 @@
   maintainerEmail = "rosskeenum@gmail.com"
   lastupdated = "2008-10-20"
 
- footer = "Mutopia-2008/10/28-461"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/10/28-461"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 %%%%%%%%%%%% Keys, Time, Repeats%%%%%%%%%%%%%%%%%
 
-global = 
+global =
 {
   \time 4/4
 }
@@ -42,7 +42,7 @@ alto =
   {
     d'1 ~ d'4 b cis' \grace b8( a4) \mNoBreak
     a'2 ~ a'16 fis' c'( b) e'( dis') a'( g') \mBreak
-    g'2 ~ g'16 e' b( a) d'( cis') g'( fis') 
+    g'2 ~ g'16 e' b( a) d'( cis') g'( fis')
     a2 ~ a8 gis16 a b8 gis \mNoBreak
   }
   \alternative
@@ -79,7 +79,7 @@ alto =
   >>
 }
 
-% -------Tenor Bone 1----    
+% -------Tenor Bone 1----
 tenorOne =
 {
   \Key
@@ -92,7 +92,7 @@ tenorOne =
   }
   \alternative
   {
-    {cis'16[ b b32 cis' d'16] ~ d'8 cis'16 b a2} 
+    {cis'16[ b b32 cis' d'16] ~ d'8 cis'16 b a2}
     {cis'16[ b b32 cis' d'16] ~ d'8 cis'16 b a2}
   } \mBreak
   \repeat volta 2
@@ -111,7 +111,7 @@ tenorOne =
 tenorOne =
 {
   \global
-  \set Staff.midiInstrument = "trombone"        
+  \set Staff.midiInstrument = "trombone"
   \set Staff.instrumentName = "Trombone II"
   \clef tenor
   \context Staff
@@ -137,8 +137,8 @@ tenorTwo =
   }
   \repeat volta 2
   {
-    e2 ~ e8 dis16 e fis4 ~ fis16 g16 a g 
-    dis8 dis' e'2 ~ e' ~ e'16 d' cis' 
+    e2 ~ e8 dis16 e fis4 ~ fis16 g16 a g
+    dis8 dis' e'2 ~ e' ~ e'16 d' cis'
     b16 ais b cis'8 b b b ais fis2 b,8 b a16 gis a8 gis8. fis16
     e4 ~ e8 e fis e e8. d16 cis d fis cis fis,8 fis g g, gis, gis
     a8 a, ais, ais b b, e e' d' d a g fis e d4 a ~ a8 g a4
@@ -147,7 +147,7 @@ tenorTwo =
 }
 tenorTwo = {
   \global
-  \set Staff.midiInstrument = "trombone"        
+  \set Staff.midiInstrument = "trombone"
   \set Staff.instrumentName = "Trombone III"
   \clef bass
   \context Staff
@@ -183,7 +183,7 @@ bass =
 bass =
 {
   \global
-  \set Staff.midiInstrument = "trombone"        
+  \set Staff.midiInstrument = "trombone"
   \set Staff.instrumentName = "Bass Trombone"
   \clef bass
   \context Staff
@@ -199,7 +199,7 @@ bass =
 
 \score
 {
-  << 
+  <<
     \context StaffGroup = "quartet"
     <<
       \context Staff = "alto" \alto
@@ -209,7 +209,7 @@ bass =
     >>
   >>
   \layout {}
-      
+
   \midi
   {
     \context

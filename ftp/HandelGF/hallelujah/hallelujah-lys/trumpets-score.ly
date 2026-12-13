@@ -3,26 +3,26 @@
 \include "trumpet2.ly"
 
 \score {
-<<
-  \new Staff 	\partcombine 
-	  \trumpetI
-	  \TrumpetIInotes
+  <<
+    \new Staff 	\partcombine
+    \trumpetI
+    \TrumpetIInotes
 
   >>
 
 
 
-	%{
+  %{
   <<
-  \new Staff { 
+  \new Staff {
 	  << {\trumpetI}
 	  \\
 	  {\TrumpetIInotes}>>
   }
   >>
-	%}
-  
-  
-  
-  
+  %}
+
+
+
+
 }

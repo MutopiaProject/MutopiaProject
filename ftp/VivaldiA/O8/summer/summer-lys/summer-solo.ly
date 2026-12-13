@@ -20,76 +20,78 @@
 \include "summer-header.ly"
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSummerOne
-		\SonnetSummerOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSummerOne
+      \SonnetSummerOne
+    >>
+    % end
+  >>
   \layout {
-% part=solo
+    % part=solo
     \context {
-        \Score
-        \remove Mark_engraver
+      \Score
+      \remove Mark_engraver
     }
-% end
+    % end
   }
 
-	\header { piece = "Allegro non Molto" }
+  \header { piece = "Allegro non Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSummerTwo
-		\SonnetSummerTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSummerTwo
+      \SonnetSummerTwo
+    >>
+    % end
+  >>
   \layout {
-% part=solo
+    % part=solo
     \context {
-        \Score
-        \remove Mark_engraver
+      \Score
+      \remove Mark_engraver
     }
-% end
+    % end
   }
-	\header { piece = "Adagio" }
+  \header { piece = "Adagio" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSummerThree
-		\SonnetSummerThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSummerThree
+      \SonnetSummerThree
+    >>
+    % end
+  >>
   \layout {
-% part=solo
+    % part=solo
     \context {
-        \Score
-        \remove Mark_engraver
+      \Score
+      \remove Mark_engraver
     }
-% end
+    % end
   }
-	\header { piece = "Presto" }
+  \header { piece = "Presto" }
 }
-

@@ -112,4 +112,3 @@ setFingerSpannerOne = {
 setFingerSpannerOneUp = {
   \override TextSpanner.direction = #UP
 }
-

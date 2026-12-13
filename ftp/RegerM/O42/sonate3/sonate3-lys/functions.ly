@@ -38,7 +38,7 @@ beamFour = {
 cbDivide = {
   \set subdivideBeams = ##t
 }
- 
+
 cbNoDivide = {
   \set subdivideBeams = ##f
 }
@@ -47,10 +47,9 @@ cbNoDivide = {
 ffz = #(make-dynamic-script "ffz")
 
 % Add markup above the note and move it from the default placement:
-cbMarkUp = 
+cbMarkUp =
 #(define-music-function (parser location music text vert horiz) (ly:music? string? number? number?)
-#{
-  \once \override TextScript #'extra-offset = #($vert . $horiz)
-  $music \markup { $text }
-#})
-
+   #{
+     \once \override TextScript #'extra-offset = #($vert . $horiz)
+     $music \markup { $text }
+   #})

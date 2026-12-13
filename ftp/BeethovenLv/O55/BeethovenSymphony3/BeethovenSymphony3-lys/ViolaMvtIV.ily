@@ -371,10 +371,10 @@ violaMvtIV = \relative c'
   ees16\< bes( a bes aes g f ees) |
   bes'8\p r r4 |
   \times 2/3 {r16 bes-. bes-.} \times 2/3 {bes-. bes-. bes-.}
-    \times 2/3 {aes-. g-. f-.} \times 2/3 {ees-. d-. c'-.} |
+  \times 2/3 {aes-. g-. f-.} \times 2/3 {ees-. d-. c'-.} |
   bes8 r r4 |
   \times 2/3 {r16 aes aes} \times 2/3 {aes aes g}
-    \times 2/3 {f ees' d} \times 2/3 {c bes aes} |
+  \times 2/3 {f ees' d} \times 2/3 {c bes aes} |
   g8 r \times 2/3 {r16 g'-.\< ees-.} \times 2/3 {bes-. ees-. g,-.} |
   aes8 r \times 2/3 {r16 aes'-. f-.} \times 2/3 {c-. f-. aes,-.} |
   bes8\p r \times 2/3 {r16 bes bes} \times 2/3 {bes bes bes} |
@@ -382,12 +382,12 @@ violaMvtIV = \relative c'
   \repeat unfold 3 {\times 2/3 {bes bes bes}} \times 2/3 {g g g} |
   \repeat unfold 3 {\times 2/3 {f f f}} \times 2/3 {aes aes aes} |
   \times 4/6 {\repeat tremolo 6 bes16}
-    \times 2/3 {\repeat tremolo 3 bes} \times 2/3 {\repeat tremolo 3 aes} |
+  \times 2/3 {\repeat tremolo 3 bes} \times 2/3 {\repeat tremolo 3 aes} |
   \times 4/6 {\repeat tremolo 6 g}
-    \times 2/3 {\repeat tremolo 3 g} \times 2/3 {\repeat tremolo 3 bes} |
+  \times 2/3 {\repeat tremolo 3 g} \times 2/3 {\repeat tremolo 3 bes} |
   \times 4/6 {\repeat tremolo 6 ees} \times 4/6 {\repeat tremolo 6 f}
   \times 4/6 {\repeat tremolo 6 ees}
-    \times 2/3 {\repeat tremolo 3 ees} \times 2/3 {\repeat tremolo 3 bes} |
+  \times 2/3 {\repeat tremolo 3 ees} \times 2/3 {\repeat tremolo 3 bes} |
   \repeat unfold 6 {\times 4/6 {\repeat tremolo 6 bes}} |
   \times 2/3 {f'16 f g} \times 2/3 {aes aes g} \times 2/3 {f f ees} \times 2/3 {d d c} |
   \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 bes}} |
@@ -399,22 +399,22 @@ violaMvtIV = \relative c'
   r bes r ees |
   f r \times 2/3 {f16-.\< g-. aes-.} \times 2/3 {g-. f-. ees-.} |
   \times 2/3 {d16-. ees-. g-.} \times 2/3 {ees-. d-. c-.}
-    \times 2/3 {bes-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
+  \times 2/3 {bes-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
   ees8\p ees r g |
   r bes r ees |
   \times 2/3 {aes16(\< bes) c-.} \times 2/3 {bes-. aes-. g-.}
-    \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
+  \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
   \times 2/3 {g-. ees-. f-.} \times 2/3 {g-. g-. aes-.}
-    \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
+  \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
   aes16\p ees,-. ees8~ ees16 ees-. ees8~ | %Clarified rhythm
   \repeat unfold 2 {ees16 ees-. ees8~ ees16 ees-. ees8~ |}
   ees16 ees-. ees8~ ees16 aes-. c-. ees-. |
   \times 2/3 {aes16 aes,( c)} \times 2/3 {r aes(\< c)}
-    \times 2/3 {r g( bes)} \times 2/3 {r bes( des)} |
+  \times 2/3 {r g( bes)} \times 2/3 {r bes( des)} |
   \repeat unfold 4 {\times 2/3 {r aes( c)}} |
   \times 2/3 {r a( c)} \repeat unfold 7 {\times 2/3 {r c( ees)}} |
   \times 2/3 {r bes(\< ees)} \times 2/3 {r bes( ees)}
-    \times 2/3 {r bes( ees)} \times 2/3 {r ces( ees)} |
+  \times 2/3 {r bes( ees)} \times 2/3 {r ces( ees)} |
   \times 2/3 {r bes( ees)} \repeat unfold 3 {\times 2/3 {r ees( ges)}} |
   \times 2/3 {r ees(\f ges)} \repeat unfold 3 {\times 2/3 {r ees( ges)}} |
   \repeat unfold 4 {\times 2/3 {r fis( a)}} |
@@ -440,25 +440,31 @@ violaMvtIV = \relative c'
   r8 <g e>16\pp <g e> r8 <g ees>16 <g ees> |
 
   %presto
-  <g d>32\ff g' g g g g g g \tremolos #32 {g4 |
-  g16 f ees d ees d c bes |
-  c bes a g aes g' f ees |
-  d ees f ees d bes c d} |
+  <g d>32\ff g' g g g g g g \tremolos #32 {
+    g4 |
+    g16 f ees d ees d c bes |
+    c bes a g aes g' f ees |
+    d ees f ees d bes c d
+  } |
   ees8 r r4 |
   R2*3 |
-  \tremolos #32 {bes8 ees16 g bes g ees bes |
-  d8 f16 a d a f d} |
+  \tremolos #32 {
+    bes8 ees16 g bes g ees bes |
+    d8 f16 a d a f d
+  } |
   bes8 r16 ees16 g8.(\sf ees16) |
   d8 r16 f16 aes8.(\sf g16) |
   \repeat tremolo 4 ees16 g(\sf ees) ees-. ees-. |
   d-. f-. f-. f-. aes(\sf f) f-. f-. |
   \repeat unfold 2 {ees-.\sf ees-. g-. ees-. d-.\sf f-. aes-. f-.} |
-  g16 ees,32 ees \tremolos #32 {f16 g aes\sf g aes a |
-  bes\sf a bes b c\sf b c d |
-  ees c b c g aes c aes |
-  e f aes f a bes d bes |
-  b\sf c ees c g aes c aes |
-  e f aes f a bes c bes} |
+  g16 ees,32 ees \tremolos #32 {
+    f16 g aes\sf g aes a |
+    bes\sf a bes b c\sf b c d |
+    ees c b c g aes c aes |
+    e f aes f a bes d bes |
+    b\sf c ees c g aes c aes |
+    e f aes f a bes c bes
+  } |
   r16 bes-. ees-. bes-. ees-. bes-. g-.\sf ees-. |
   g-. ees-. g-. ees-. g-. ees-. bes'-.\sf g-. |
   bes g ees'\sf bes ees bes g'\sf ees |
@@ -482,4 +488,3 @@ violaMvtIV = \relative c'
   ees'8 r r4 |
   ees,4 r\fermata |
 }
-

@@ -184,4 +184,3 @@ bassMvtI = \relative c
   ees4 r bes' bes, |
   ees ees8. ees16 ees4 r |
 }
-

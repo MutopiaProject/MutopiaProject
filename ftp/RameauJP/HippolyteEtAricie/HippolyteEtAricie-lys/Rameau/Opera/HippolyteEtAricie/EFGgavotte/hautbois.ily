@@ -24,4 +24,4 @@ la'' si'' dod''' re''' mi'''4 la'' |
 mi''4. la''16 si'' si''4. ( la''16 si'') |
 dod'''4 ( si''8 ) r mi'''2 |
 mi''4. la''16 si'' si''4. ( la''16 si'' )|
-la''2 
+la''2

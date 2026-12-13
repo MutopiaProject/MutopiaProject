@@ -22,15 +22,15 @@ IVlnII =  \relative c'' {
   \ISharedE
   %22 page 4
   f'8 \times 2/3 {f16 g a} f8 \times 2/3 {f16 g a}
-    f8 <f c f,> <f c f,> <f c f,> |
+  f8 <f c f,> <f c f,> <f c f,> |
   %23 page 5
   <f c f,>4 r4 r8 a,8 a4 |  a8[ a a a] a2:8 |
-   bes8[ bes bes bes]  bes[ a a a] | g2: g8 f f f |
+  bes8[ bes bes bes]  bes[ a a a] | g2: g8 f f f |
   \ISharedFF
   %29
   r8  a[ a a] r  g[ g g] |
   %30 page 6
-   f[ f f f] e4 r | r8  g[ g g] g2: | g: g: | g: c8 r c r | c r c r c r c r |
+  f[ f f f] e4 r | r8  g[ g g] g2: | g: g: | g: c8 r c r | c r c r c r c r |
   c4 r r r8 c |
   %36 page 7
   c c b b c c,16. d32 e8 c |  d[ d g, g] c c16 d e8 c |
@@ -40,19 +40,19 @@ IVlnII =  \relative c'' {
   \ISharedG r4 |
   %51 page 9
   c4 r8 b c4 r8 b |  c[ c c c] c4 r |
-  \ISharedH 
+  \ISharedH
   %58 page 10
   r8  g[ g g] g r g r | r  f[ f f] f r f r |
   %60 page 11
   r  g[ g g] g r g r | f f f f f e r4 | a8 r a r a a a a | a2: bes: |
-   bes8[ a a a] g2: |
+  bes8[ a a a] g2: |
   %65 page 12
   f8 f f4 f8 r f r | f r f r f r f r | f4 r f8 r f r | g r g r g r g r |
   g4 r8 g g4 g |
   %70 page 13
-  g r f f | f r g g | g r f2: | f: f: | 
+  g r f f | f r g g | g r f2: | f: f: |
   %74 Note: Bar 74 marked //, copied from Violin 1
-   f8[ g, a bes]  c[ c c c] |
+  f8[ g, a bes]  c[ c c c] |
   %75 page 14
   f8 f16. g32 a8 f g g c, c | f8 f16. g32 a8 f g, g c c | f4 r8 bes, c2 |
   f4 r8 bes, c2 |
@@ -67,6 +67,4 @@ IVlnII =  \relative c'' {
   f'8 \times 2/3 {f16 g a} f8 \times 2/3 {f16 g a} |
   %90 page 16
   f8 <f c f,> <f c f,> <f c f,> <f c f,>4 r^\fermata \bar "|."
-} 
-
-
+}

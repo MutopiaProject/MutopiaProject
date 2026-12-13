@@ -5,13 +5,13 @@ global = {
   \bar "|."
 }
 
-forceBeamedStemLength = 
+forceBeamedStemLength =
 #(define-music-function (parser location length) (number?)
-  #{
-  \override Voice.Stem #'details #'beamed-lengths = #(list $length)
-  \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
-  \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
-  #})
+   #{
+     \override Voice.Stem #'details #'beamed-lengths = #(list $length)
+     \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
+     \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
+   #})
 
 revertBeamedStemLength = {
   \revert Voice.Stem #'details #'beamed-lengths
@@ -28,34 +28,34 @@ shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
       \clef alto
       \new Voice {
         \override Staff.NoteCollision #'merge-differently-dotted = ##t
-        s1 
+        s1
         s2 \voiceOne es'4.^\markup { \finger "3-4"} f'8^5
-        \appoggiatura es'8 d'2^\markup { \finger "3-4"} ~ d'8 d'^3 \appoggiatura d' es'^4 f'^5 
-        c'4.^\markup { \finger "3-4"} d'8 \oneVoice bes4.^\prall( a16 bes 
-        a4.) bes16 a \appoggiatura a8 bes4.^\mordent c'8 
-        \appoggiatura c'8 d'4.^\mordent e'16 d' \appoggiatura d'8 e'4.^\mordent f'8 
-        \voiceOne e'4.^\prall e'8 \oneVoice \appoggiatura e' f'4.^\mordent g'8 
-        \appoggiatura g' a'4.^\mordent g'8 f' e' d' c' 
+        \appoggiatura es'8 d'2^\markup { \finger "3-4"} ~ d'8 d'^3 \appoggiatura d' es'^4 f'^5
+        c'4.^\markup { \finger "3-4"} d'8 \oneVoice bes4.^\prall( a16 bes
+        a4.) bes16 a \appoggiatura a8 bes4.^\mordent c'8
+        \appoggiatura c'8 d'4.^\mordent e'16 d' \appoggiatura d'8 e'4.^\mordent f'8
+        \voiceOne e'4.^\prall e'8 \oneVoice \appoggiatura e' f'4.^\mordent g'8
+        \appoggiatura g' a'4.^\mordent g'8 f' e' d' c'
         b4^\prall \voiceOne g' ~ g'4 f' ~ |
         f'4 e' ~ e'4 d' ~ |
         d' c' ~ c'2 ~
-        c'2 ~ c'4 c'8 b 
+        c'2 ~ c'4 c'8 b
         \appoggiatura b c' s4. g'2^5 ~
         g'8 e' f'4 ~ f'8 f'^5 e'4^\markup { \finger "4-5"} ~
-        e'8 e'^3 f'^4 e'^3 r8 a'^4 bes'^5 a'^4 
-        g'2^\markup { \finger "3-5"} ~ g'8 g'^4 a'^5 g'^4 
+        e'8 e'^3 f'^4 e'^3 r8 a'^4 bes'^5 a'^4
+        g'2^\markup { \finger "3-5"} ~ g'8 g'^4 a'^5 g'^4
         fis' d' g'2 <c' g'>8 fis' |
         \appoggiatura fis' g'\noBeam \oneVoice bes'16^5 a'^4 g'^3 f'^2 e'^3 d'^2
         c'8^1 c''16 bes' a' g' f' e' |
-        d'8 d''16 c'' bes' a' g' f' e'^\prall d' c' d' e' f' g' a' 
+        d'8 d''16 c'' bes' a' g' f' e'^\prall d' c' d' e' f' g' a'
         \voiceOne <g' bes'>2 ~ <g' bes'>16 bes' a' g' <f' a'>4 ~ |
         <f' a'>16 a' g' f' g'4 ~ g'16 g' f' e' f'4 ~
-        f'2 ~ f'4 f'8. e'16 
-        \appoggiatura e'8 f'2 ~ f'2 
+        f'2 ~ f'4 f'8. e'16
+        \appoggiatura e'8 f'2 ~ f'2
       }
       \new Voice {
         r2 r4 \oneVoice r8 f'8-4
-        \appoggiatura f'8 e'4-3 f'8-4 d'-2 
+        \appoggiatura f'8 e'4-3 f'8-4 d'-2
         \appoggiatura d' \voiceTwo es'_\markup \finger "2-1" d' c'4 ~
         c'4. c'8 \appoggiatura c'8 bes2 ~
         bes8 bes \appoggiatura bes a4 s2
@@ -65,13 +65,13 @@ shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
         s1
         s4 \stemUp c'8\rest
         \override Voice.Stem #'details #'lengths = #'(3.0)
-        \tieDown c'8 ~ \revert Voice.Stem #'details #'lengths 
+        \tieDown c'8 ~ \revert Voice.Stem #'details #'lengths
         \forceBeamedStemLength #1.5 \tieUp c'4 ~ \shiftOnce c'8 b ~ |
         \shiftOnce b4 ~ \forceBeamedStemLength #1.0
         \shiftOnce b8 a ~ \shiftOnce a4 ~ \shiftOnce a8 g ~ |
-        \shiftOnce g4. 
+        \shiftOnce g4.
         \override Voice.Stem #'details #'lengths = #'(2.5)
-        \tieDown g8 ~ \revert Voice.Stem #'details #'lengths 
+        \tieDown g8 ~ \revert Voice.Stem #'details #'lengths
         \voiceTwo \revertBeamedStemLength g \tieUp a ~ a g ~ |
         \voiceTwo
         g f ~ f e ~ e d ~ d4 |

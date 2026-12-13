@@ -76,4 +76,3 @@ voiceSgMdFlautoIIB = \new Voice {
   \clef treble
   \SgMdFlautoIIB
 }
-

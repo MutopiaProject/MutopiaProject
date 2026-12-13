@@ -5,13 +5,15 @@ hornImS = \relative c' {
   \tag#'part \mark "in E"
   r8 c'\f c2~ | c2. |
   r8 g g2~ | g2. \partcombineUnisono R2.*28
-  << \tag#'part {
-    \transposedCueDuring "violin1mS" #DOWN af
-    {s2.*4^\markup\tiny"violin 8va"}
-    \transposedCueDuring "violin1mS" #UP af {s2.*4 s4 }
-  }{
-    R2.*8 r4 \partcombineAutomatic
-  } >> c2->\ff |
+  <<
+    \tag#'part {
+      \transposedCueDuring "violin1mS" #DOWN af
+      {s2.*4^\markup\tiny"violin 8va"}
+      \transposedCueDuring "violin1mS" #UP af {s2.*4 s4 }
+    }{
+      R2.*8 r4 \partcombineAutomatic
+    }
+  >> c2->\ff |
   bf-> a4->~ | a af2-> |
   g c,4~ | c c'2-> |
   bf-> a4->~ | a af2-> |
@@ -96,12 +98,14 @@ hornIImS = \relative c {
   \tag#'part \mark "in E"
   r8 c'\f c2~ | c2. |
   r8 g g2~ | g2. R2.*28
-  << {
-    \cueWhile "violin1mS" "violin" #UP {s2.*4 s4}
-    \trCueWhile "violin1mS" "violin 8va" #UP af {s2 s2.*3 s4 }
-  }{
-    R2.*8 r4
-  } >> c'2->\ff |
+  <<
+    {
+      \cueWhile "violin1mS" "violin" #UP {s2.*4 s4}
+      \trCueWhile "violin1mS" "violin 8va" #UP af {s2 s2.*3 s4 }
+    }{
+      R2.*8 r4
+    }
+  >> c'2->\ff |
   bf-> a!4->~ | a af2-> |
   g c,4~ | c c'2-> |
   bf-> a4->~ | a af2-> |
@@ -183,12 +187,14 @@ hornIIImS = \relative c'' {
   \trCueWhile "oboe1mS" "oboe 8va" #UP af R2.*8
   c2.->\p ~ | c4 r r R2.*2
   c2.->\p ~ | c4 r r R2.*6 \partcombineUnisono
-  << {
-    \cueWhile "violin1mS" "violin" #UP {s2.*4 s4}
-    \trCueWhile "violin1mS" "violin 8va" #UP af {s2 s2.*3 s4 }
-  }{
-    R2.*8 r4 \partcombineAutomatic
-  } >> c2->\ff | bf2-> a!4->~| a4 af2-> |
+  <<
+    {
+      \cueWhile "violin1mS" "violin" #UP {s2.*4 s4}
+      \trCueWhile "violin1mS" "violin 8va" #UP af {s2 s2.*3 s4 }
+    }{
+      R2.*8 r4 \partcombineAutomatic
+    }
+  >> c2->\ff | bf2-> a!4->~| a4 af2-> |
   g2 c,4~| c4 c'2-> | bf2-> a4-> ~| a4 af2-> | g2 c,4~ |
   \barNumberCheck#OnemS
   c4 g'8\ff g g4 |
@@ -203,14 +209,16 @@ hornIIImS = \relative c'' {
   c8 c c4 c |
   c r r R2.*8
   R2.*28
-  << \tag#'part {
-    \voiceOne
-    \context CueVoice r8*3/4
-    \cueWhile "cellomS" "cello" #DOWN {s8 s4 s4 s2.*2}
-    \oneVoice
-  } {
-    R2.*3
-  } >>
+  <<
+    \tag#'part {
+      \voiceOne
+      \context CueVoice r8*3/4
+      \cueWhile "cellomS" "cello" #DOWN {s8 s4 s4 s2.*2}
+      \oneVoice
+    } {
+      R2.*3
+    }
+  >>
   \barNumberCheck#TwomS
   <<
     s2.\ppp
@@ -285,12 +293,14 @@ hornIVmS = \relative c' {
   \transposition e
   \tag#'part \mark "in E"
   R2.*32
-  << {
-    \trCueWhile "violin1mS" "violin 8va" #DOWN af {s2.*4}
-    \trCueWhile "violin1mS" "" #UP af {s2.*4 s4 }
-  }{
-    R2.*8 r4
-  } >> c2->\ff | c2-> c4->~| c4 c2-> |
+  <<
+    {
+      \trCueWhile "violin1mS" "violin 8va" #DOWN af {s2.*4}
+      \trCueWhile "violin1mS" "" #UP af {s2.*4 s4 }
+    }{
+      R2.*8 r4
+    }
+  >> c2->\ff | c2-> c4->~| c4 c2-> |
   c2 \partcombineApart c4~| c4 \partcombineAutomatic  c2-> |
   c2-> c4-> ~| c c2-> | c c4~ |
   \barNumberCheck#OnemS

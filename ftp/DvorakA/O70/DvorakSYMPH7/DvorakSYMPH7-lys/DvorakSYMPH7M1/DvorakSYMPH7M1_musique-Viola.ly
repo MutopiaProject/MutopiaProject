@@ -24,11 +24,11 @@ SgMaViola =
 
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
-  \tag #'partScore 
-    \cueEventType
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
   \tag #'partScore
-    \oneMMRNumberOn
+  \cueEventType
+  \tag #'partScore
+  \oneMMRNumberOn
 
   \TempoI
 
@@ -57,7 +57,7 @@ SgMaViola =
   ees'16-. \f \< ([c-.]) a'8-. c,16-. ([a-.]) ees'8-. a,16-. ([fis!-.]) \!
 
   \tag #'partScore
-    \dynamicLineSpannerStandard 
+  \dynamicLineSpannerStandard
 
   d'8-. \ff r r
   \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
@@ -97,7 +97,7 @@ SgMaViola =
   <g' bes>4.: q4: g,16 e
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.8
+  \override DynamicLineSpanner #'staff-padding = #2.8
 
   f d f'4-> \fz g,16 e g'4-> \fz
   a,16 f a'4-> \fz bes,16 g bes'4-> \fz
@@ -115,7 +115,7 @@ SgMaViola =
   q8 \! r r r4 r8
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default    % Mark B - mesure 42
 
@@ -142,14 +142,14 @@ SgMaViola =
   <des bes'>4 r8 r4 r8
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.7
+  \override DynamicLineSpanner #'staff-padding = #2.7
 
   <cis a'!>16 \fz <cis a'> r8 r r4 r8
   <cis' e>4.:32 \fz <a g'>: \fz
   q: <a cis>8 a16 \fz ([bes! gis a])
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   % 2 lignes de nuances dynamiques
   \polyNeutral {
@@ -161,7 +161,7 @@ SgMaViola =
   }
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2.5
+  \once \override Score.RehearsalMark #'X-offset = #-2.5
 
   \mark \default    % Mark C - mesure 54
 
@@ -221,7 +221,7 @@ SgMaViola =
   \mark \default    % Mark D - mesure 73
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1.5
+  \once \override Score.MetronomeMark #'X-offset = #1.5
   \TempoIinTempo
 
   r8 d16 \pp ( f c f, ) r8 ees'16 ( f d bes )
@@ -273,7 +273,7 @@ SgMaViola =
   bes ( g \> bes g g ees ) \!
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   f \p ( a a f a f a f a f a f )
 
@@ -341,7 +341,7 @@ SgMaViola =
   e2. \pp ~
   e
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \tag #'partScore {
     \repeat tremolo 3 {ees16 \< ( f )}
@@ -366,7 +366,7 @@ SgMaViola =
   \times 12/18 {
     g!16 ( bes g bes g bes g bes g
     \tag #'partScore
-      \tupletOff
+    \tupletOff
     bes g bes g bes g bes g bes )
     g ( bes g bes g bes g bes g bes g bes g bes g bes g bes )
     g ( \< bes g bes g bes g bes g bes g bes g bes g bes g bes ) \!
@@ -735,7 +735,7 @@ SgMaViola =
   \mark \default    % Mark P - mesure 287
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoITempoPrimo
 
   d4. ~ d4 r8
@@ -754,14 +754,14 @@ SgMaViola =
   \mark \default    % Mark Q - mesure 301
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #18
+  \once \override MultiMeasureRest #'minimum-length = #18
 
   R1 * 6/8 * 8
 
   \TempoIPocoRit    % Mesure 309
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #18
+  \once \override MultiMeasureRest #'minimum-length = #18
 
   R1 * 6/8 * 2
   a4 \ppp r8 a4 r8
@@ -776,9 +776,9 @@ voiceSgMaViola = \new Voice {
   \time 6/8
   \set Staff.instrumentName = \markup {\fontsize #3 "Viole"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vle"
+  \set Staff.shortInstrumentName = "Vle"
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef alto

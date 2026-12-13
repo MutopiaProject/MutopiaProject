@@ -20,9 +20,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/06/23-2026"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/23-2026"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % ------------------------------
@@ -67,7 +67,7 @@ octaveOff = \ottava #0
 % --- Put nonmusical text into variables
 phraseJambes = "En traînant les jambes"
 textJambes = -\markup { \phraseJambes }
-phraseEchappe = "Il sent que la pierre lui échappe: elle va tomber" 
+phraseEchappe = "Il sent que la pierre lui échappe: elle va tomber"
 textEchappe = _\markup { \phraseEchappe }
 phraseTombe = "Ça y est: elle tombe"
 textTombe = ^\markup { Ça y est: \italic { elle tombe } }
@@ -98,28 +98,28 @@ highVoice = \relative c'' {
   f4 df ) |
   s2 |
   s2 |
-  
+
   \barNumberCheck #9
   g,16 c! a! f g c a _\fermata f |
   g16 c a f g _\fermata c a f |
   g16 f ef f g f ef f |
   \time 3/4
   g16 f _\fermata ef f g f ef f g f ef _\fermata f |
-  
+
   \barNumberCheck #13
   \time 2/4
   a8-. d-. a8.-. a16-. |
   a8-. d-. a4-.-- |
   f16 ( a c f a8 f16 c |
   a8 f16 a c4 ) |
-  
+
   \barNumberCheck #17
   \time 3/4
   b16 ( ^\< e cs a \! gs cs as \fermata fs e ^\f a fs d ) |
   \time 2/4
   s2 |
   s2 |
-  
+
   \barNumberCheck #20
   \time 2/4
   a'16 ( d b g _\fermata a d b g |
@@ -130,7 +130,7 @@ highVoice = \relative c'' {
   \time 2/4
   cs16 b a b es ds cs! ds |
   e!16 a! fs d! g! c! a f ) |
-  
+
   \barNumberCheck #26
   \octaveUp
   b8-. \textEchappe e-. b8.-. b16-. |
@@ -155,33 +155,33 @@ upperMiddle = \relative c'' {
   <g cf>4 af \! |
   s2 |
   s2 |
-  
+
   \barNumberCheck #9
   s2 * 3 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #13
   \time 2/4
   d,='16 g \textJambes e c d g e c |
   d16 g e c d g e c |
   d c bf c d c bf c |
   d c bf c d g e c |
-  
+
   \barNumberCheck #17
   \time 3/4
   s2. |
   \time 2/4
   s2 |
   s2 |
-  
+
   \barNumberCheck #20
   s2 * 3 |
   \time 3/4
   s2. |
   s2 |
   s2 |
-  
+
   \barNumberCheck #26
   s2 |
   s2 |
@@ -203,30 +203,30 @@ lowerMiddle = \relative c' {
   f4 ef ) |
   s2 |
   s2 |
-  
+
   \barNumberCheck #9
   s2 * 3 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #13
   \time 2/4
   s2 * 4 |
-  
+
   \barNumberCheck #17
   \time 3/4
   s2. |
   \time 2/4
   s2 |
   s2 |
-  
+
   \barNumberCheck #20
   s2 * 3 |
   \time 3/4
   s2. |
   s2 |
   s2 |
-  
+
   \barNumberCheck #26
   s2 |
   s2 |
@@ -247,7 +247,7 @@ lowVoice = \relative c' {
   df4 cf ) |
   s2 |
   s2 |
-  
+
   \barNumberCheck #9
   \clef bass
   <f,,, f'>2 ~ ( ^\pp |
@@ -256,19 +256,19 @@ lowVoice = \relative c' {
   \time 3/4
   q4 <f' f'> <df df'>_> ) |
   \time 2/4
-  
+
   \barNumberCheck #13
   s2 * 4 |
-  
+
   \barNumberCheck #17
   \time 3/4
   \staffUp <e''=' gs>8_. [ \staffDown \stemUp gs,^. ]
-    \staffUp \stemDown <cs es>_. [ \staffDown \stemUp es,^. ]
-    \staffUp \stemDown <a cs>_. \staffDown \stemUp cs,^. \stemNeutral |
+  \staffUp \stemDown <cs es>_. [ \staffDown \stemUp es,^. ]
+  \staffUp \stemDown <a cs>_. \staffDown \stemUp cs,^. \stemNeutral |
   \time 2/4
-  s2 | 
   s2 |
-  
+  s2 |
+
   \barNumberCheck #20
   \time 2/4
   <g,! g'!>2 ~ ( |
@@ -278,9 +278,9 @@ lowVoice = \relative c' {
   q4 <g' g'> <ef ef'>_> ) |
   \time 2/4
   \staffUp \stemDown gs''8_. e_. gs!8._. gs16_. |
-  <a cs>8_. \staffDown \stemUp cs,^. 
-    \staffUp \stemDown <c' e>_. \staffDown \stemUp e,^. \stemNeutral |
-    
+  <a cs>8_. \staffDown \stemUp cs,^.
+  \staffUp \stemDown <c' e>_. \staffDown \stemUp e,^. \stemNeutral |
+
   \barNumberCheck #26
   \clef treble
   \stemDown
@@ -303,31 +303,31 @@ dynamics = {
   s2 |
   \time 3/4
   s16 s \f s8 s4 \< s8 s16 \! s \break |
-  \time 2/4 
+  \time 2/4
   s4 s \p \> |
   s2 |
   s4 s \! |
   s2 \attendez |
   s2 |
-  
+
   \barNumberCheck #9
   s2 \peniblement |
   s2 \break |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #13
   \time 2/4
   s2 * 4 |
-  
+
   \barNumberCheck #17
   \time 3/4
   s2. |
   \time 2/4
   s2 \attendez |
   s2 |
-  
+
   \barNumberCheck #20
   s2 \pp |
   s2 |
@@ -337,7 +337,7 @@ dynamics = {
   \time 2/4
   s2 |
   s2 |
-  
+
   \barNumberCheck #26
   s2 \pp |
   s2 |
@@ -392,7 +392,7 @@ lower = {
     \new Dynamics \dynamics
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -403,7 +403,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -415,7 +415,7 @@ lower = {
       \new Staff = "lower" \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 40
   }
 }
@@ -447,7 +447,7 @@ lower = {
     \line { \hspace #2 \bold { \phraseArret } - Stop }
     \line { \null }
     \line { Nonusical Terms: }
-    \line { \hspace #2 \bold { \phraseJambes } - Dragging his legs }    
+    \line { \hspace #2 \bold { \phraseJambes } - Dragging his legs }
     \line { \hspace #2 \bold { \phraseEchappe } - He feels the rock will slip: it's falling }
     \line { \hspace #2 \bold { \phraseTombe } - That's it: it falls }
   }

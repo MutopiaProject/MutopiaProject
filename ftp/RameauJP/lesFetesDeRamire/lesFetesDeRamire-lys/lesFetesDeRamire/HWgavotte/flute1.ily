@@ -18,4 +18,4 @@ fad'' ( re''' ) re''' re'' si''8 ( re''' ) re''' sol'' |
 la'' ( re''' ) re''' fad'' sol'' ( re''' ) re''' mi'' |
 fad'' ( re''' ) re''' re'' la''4 sol''8 fad'' |
 mi''4 fad''8 sol'' mi''4. re''8 |
-re''2 
+re''2

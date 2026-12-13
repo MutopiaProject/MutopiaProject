@@ -18,10 +18,13 @@
     scenedescr = \markup \center-align {
       \line { Deliziosa selva di cedri con il monte Parnasso nel prospetto, }
       \line { quale contiene in se la reggia della Virtù. }
-      \line { \smallCaps Cleopatra, e \smallCaps Nireno. } }
+      \line { \smallCaps Cleopatra, e \smallCaps Nireno. }
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*)) }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi {\tempo 4 = 120}
 }

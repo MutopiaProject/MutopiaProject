@@ -3,16 +3,20 @@
     \new StaffGroup <<
       \new Staff <<
         \instrumentName \markup \center-align { "Violons I" "Flûtes I" }
-        \global \includeNotes "dessus1" >>
+        \global \includeNotes "dessus1"
+      >>
       \new Staff <<
         \instrumentName \markup \center-align { "Violons II" "Flûtes II" }
-        \global \includeNotes "dessus2" >>
+        \global \includeNotes "dessus2"
+      >>
       \new Staff <<
         \instrumentName \markup Haute-contres
-        \global \includeNotes "haute-contre" >>
+        \global \includeNotes "haute-contre"
+      >>
       \new Staff <<
         \instrumentName \markup Tailles
-        \global \includeNotes "taille" >>
+        \global \includeNotes "taille"
+      >>
     >>
     \new ChoirStaff <<
       \new Staff \withLyrics <<

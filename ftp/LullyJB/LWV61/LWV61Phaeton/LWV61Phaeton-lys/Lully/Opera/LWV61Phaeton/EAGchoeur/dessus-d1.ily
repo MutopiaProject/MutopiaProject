@@ -5,4 +5,4 @@ fa'' sol'' lab'' sol'' lab'' sib'' |
 sol'' lab'' sol'' fa'' mib'' re'' |
 do'' sib' do'' re'' mib'' fa'' |
 re''8. mib''16 do''4. sib'8 |
-sib'4. 
+sib'4.

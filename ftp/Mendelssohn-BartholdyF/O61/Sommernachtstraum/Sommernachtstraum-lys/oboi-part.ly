@@ -1,7 +1,7 @@
 \header{
-filename =	 "oboi-part.ly"
-enteredby =	"Felix Braun"
-license =	 "CC0-1.0"
+  filename =	 "oboi-part.ly"
+  enteredby =	"Felix Braun"
+  license =	 "CC0-1.0"
 }
 
 \version "2.16.0"
@@ -11,11 +11,11 @@ license =	 "CC0-1.0"
 \include "sntheader.ly"
 
 \header {
-	instrument = "Oboi"
+  instrument = "Oboi"
 }
 
 \score {
-	\oboiStaff
-	\include "sntpart-paper.ly"
-	\include "sntmidi.ly"
+  \oboiStaff
+  \include "sntpart-paper.ly"
+  \include "sntmidi.ly"
 }

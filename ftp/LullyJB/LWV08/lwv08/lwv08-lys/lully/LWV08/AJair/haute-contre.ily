@@ -11,4 +11,4 @@ do''2 dod''4. -\prall dod''8 |
 re''2 la'2 |
 si'1 |
 la'2 sol'4. la'8 |
-si'1 
+si'1

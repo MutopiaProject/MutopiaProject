@@ -54,4 +54,4 @@ sol2 do'4 |
 la4. la8 la8 mi8 |
 fa4 mi4 re4 |
 do4 sol,4 sol,4 |
-do2 
+do2

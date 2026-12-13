@@ -15,9 +15,9 @@
   composer="P. Tchaikovskiy"
   source="Unknown"
 
- footer = "Mutopia-2014/02/25-341"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/25-341"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 PIRH = <<
@@ -264,7 +264,8 @@ PIIRH = <<
     >>
     \stemNeutral \slurNeutral
     <<
-      { c'8[--^"giocoso"_\mp c-] c16[-- bes32( aes g16)-. f-.]
+      {
+        c'8[--^"giocoso"_\mp c-] c16[-- bes32( aes g16)-. f-.]
         bes8[-- bes-] bes[( ees16)-. d-.] |
         c8[-- c-] c16[-- bes32( aes g16)-. f-.]
         bes8[-- bes-] bes g,16[_\mf bes] |
@@ -489,8 +490,10 @@ PIILH = <<
     <ees bes, ees,>16 bes( ees) b( d) c'( c) bes( <d bes,>)
     aes( <d aes,> g)( <d g,>8) <g bes>_> |
     s1*2
-    \relative a, { aes4 ~ aes16 s8. g4~g16 s8.
-                   aes4 ~ aes16 s8. g4~g16 s8. }
+    \relative a, {
+      aes4 ~ aes16 s8. g4~g16 s8.
+      aes4 ~ aes16 s8. g4~g16 s8.
+    }
     r16 <ees aes,> r <ees aes,> r <ees aes,> r8
     r16 <ees g,> r <ees g,> r <ees g,> r8 |
     r16 <ees aes,> r <ees aes,> r <ees aes,> r8
@@ -581,7 +584,8 @@ PIIIRH = <<
       bes4_\f~ \tuplet 18/16 {
         bes32([ g ees c bes g ees c
         \clef bass
-        bes g ees c bes g ees c bes g)]}
+        bes g ees c bes g ees c bes g)]
+      }
       r2\fermata
       \bar ""
       \clef treble

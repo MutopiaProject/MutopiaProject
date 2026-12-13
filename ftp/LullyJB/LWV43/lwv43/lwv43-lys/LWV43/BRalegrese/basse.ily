@@ -17,4 +17,4 @@ do2. fa2 re4 |
 mib2 mib4 do4 fa2 |
 sib,2. ~ sib,4 sib4 re4 |
 mib2. do4 fa2 |
-sib,2. 
+sib,2.

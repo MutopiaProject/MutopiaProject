@@ -13,4 +13,4 @@ do'2. la2 la4 |
 sol2 sol4 la4 fa2 |
 fa4 sib2 do'2 re'4 |
 re'2 sib4 sib4 mib4 fa4 |
-fa2. ~ fa4. 
+fa2. ~ fa4.

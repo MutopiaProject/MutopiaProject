@@ -1,6 +1,6 @@
 \version "2.16.0"
 \layout {
-%{	%\layoutSixteen
+  %{	%\layoutSixteen
 
 	% Fine for my a4 laserprinter:
 	%textheight = 285.0\mm
@@ -24,7 +24,7 @@
 		% we switch add it, but switch it off immediately.
 		% --> move to Score level to be able to override
 		% The staff combine part switches it on.
-		
+
 		%% devNullVoice = #'never
 		\consists "Voice_devnull_engraver"
 	}
@@ -37,23 +37,23 @@
 	}
 	\context  {
 		\Score
-		skipBars = ##t 
+		skipBars = ##t
 
 		soloText = #"I."
 		soloIIText = #"II."
 		devNullVoice = #'never
-		
+
 	 \override TimeSignature #'style = #'C
 	 \override BarNumber #'padding = #3
 	 \override RestCollision #'maximum-rest-count = #1
 	}
-%}
-	\context  {
-		\Score
-		skipBars = ##t 
-	}
-	\context {
-		\Staff
-		\override InstrumentName #'stencil = ##f
-	}
+  %}
+  \context  {
+    \Score
+    skipBars = ##t
+  }
+  \context {
+    \Staff
+    \override InstrumentName #'stencil = ##f
+  }
 }

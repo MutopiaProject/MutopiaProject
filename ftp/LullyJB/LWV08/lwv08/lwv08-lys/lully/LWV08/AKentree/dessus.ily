@@ -25,4 +25,4 @@ si'4. do''8 re''4. si'8 do''4. re''8 |
 mi''4. re''8 mi''4. fad''8 sol''2 |
 re''1 sol''4. fad''8 |
 sol''2. r8*2 |
-sol''1 ~ sol''2. 
+sol''1 ~ sol''2.

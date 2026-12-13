@@ -51,4 +51,4 @@ do''4 do''8 mi''8 do''4 do''8 si'8 |
 si'4 si'8 si'8 mi''8 mi''16 re''16 do''8 si'8 |
 la'8 la'8 r4 re''4 r8 re''16 sol''16 |
 mi''4 r8 la'8 la'8 re''8 |
-  si'4 r4 r4 |
+si'4 r4 r4 |

@@ -10,7 +10,8 @@ Instrument = "Mandolin I"
 \score {
   \context Staff \IMandI
   \header {
-    piece = "Allegro e Custoso assai" opus = "Gimo 150"}
+    piece = "Allegro e Custoso assai" opus = "Gimo 150"
+  }
 }
 \score {
   \context Staff \IIMandI
@@ -20,7 +21,3 @@ Instrument = "Mandolin I"
   \context Staff \IIIMandI
   \header {piece = "Allegro alla Prussiana" }
 }
-
-
-
-

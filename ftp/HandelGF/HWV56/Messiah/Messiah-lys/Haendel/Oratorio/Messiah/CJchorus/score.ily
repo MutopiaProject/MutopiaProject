@@ -23,8 +23,10 @@
         \global \clef "bass" \includeNotes "vbasso"
       >> \includeLyrics "lyrics4"
     >>
-    \new Staff << \global \clef "bass" \includeNotes "bassi"
-                  \includeFigures "figures" >>
+    \new Staff <<
+      \global \clef "bass" \includeNotes "bassi"
+      \includeFigures "figures"
+    >>
   >>
   \layout { indent = \smallindent }
   \midi { }

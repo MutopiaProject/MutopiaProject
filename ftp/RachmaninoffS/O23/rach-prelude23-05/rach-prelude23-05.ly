@@ -52,7 +52,7 @@ merge = {
 % new dynamic mark: ff with white background for measure 24
 whiteff = #(make-dynamic-script #{
   \markup \whiteout \pad-markup #0.4 \dynamic ff
-#})
+                                #})
 
 % new dynamic mark: pp leggiero for measure 84
 ppLeg = #(make-dynamic-script #{
@@ -61,7 +61,7 @@ ppLeg = #(make-dynamic-script #{
     \with-dimensions #'(0 . 0) #'(0 . 0)
     \normal-text \italic leggiero
   }
-#})
+                              #})
 
 % move dynamics (either in x and y by a pair or in y by a number)
 dyn =
@@ -112,9 +112,9 @@ dyn =
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2015/09/28-2001"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/09/28-2001"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %----- musical content -----------------------------------------------------------
@@ -317,11 +317,11 @@ RHtwo = \relative c' {
   s2. <d'' fis>4 | <c es>2 <c d> |
   s2 <es g>4 <c es> | <cis e>2 <c d> |
   s8 s s4 <g' b> g | q q2 <a e'>4 |
-  <a, d>4 a( g2) | s8 
-  \shape #'((0 . 0.2)(0 . 1)(0 . 1)(-0.5 . 2.8)) Slur a16( c d4--) 
+  <a, d>4 a( g2) | s8
+  \shape #'((0 . 0.2)(0 . 1)(0 . 1)(-0.5 . 2.8)) Slur a16( c d4--)
   s <d fis> |
-  <c es>4 q a2-- | s8 
-  \shape #'((0 . 0.2)(1 . 0)(0 . 1)(-0.5 . 1.0)) Slur 
+  <c es>4 q a2-- | s8
+  \shape #'((0 . 0.2)(1 . 0)(0 . 1)(-0.5 . 1.0)) Slur
   a16( c d4) s <c es> |
 
   % page 4
@@ -367,7 +367,7 @@ RHtwo = \relative c' {
   \once\override Script.staff-padding = ##f
   <d, d'>1^>)
   s1
-  
+
   % page 6
   \voiceOne
   g8-> s s a16( b d2->) |
@@ -418,7 +418,7 @@ LHone = \relative c, {
   <cis cis'>8 <c c'> s4. <b b'>8 <h h'> s |
   \time 2/4
   <c c'>8-. <d d'>-. <g, g'>-> \oneVoice r |
-  
+
   % page 2
   \time 4/4
   \voiceOne
@@ -461,9 +461,9 @@ LHone = \relative c, {
   s2. \merge a8-- \merge b-- | \md \voiceFour \shape #'((0.2 . 0.3)(0 . -0.4)(0 . -0.4)(0 . 0)) Tie <c fis,>2--  ~ c8 \mg \merge d-- \merge e-- \merge fis-- | \mg
   \once \offset X-offset -5 TextScript
   g4---\markup \italic "m.d." \merge fis8-- \md g-- s4 \mg \merge a,8-- \merge b-- |
-  \md \shape #'((0.2 . 0.3)(0 . -0.4)(0 . -0.4)(0 . 0)) Tie 
+  \md \shape #'((0.2 . 0.3)(0 . -0.4)(0 . -0.4)(0 . 0)) Tie
   <c fis,>2 ~ c8 \mg \merge d-- \merge es-- \merge f-- |
-  
+
   % page 4
   \once \offset X-offset -5 TextScript
   \once \override TextScript.extra-offset = #'(0 . -1.25)
@@ -510,7 +510,7 @@ LHone = \relative c, {
   fis'16-. es-. d-. c-.
   \clef bass
   b-. a-. fis-. es-. d-. c-. b-. a-. fis->( d)
-  
+
   % page 6
   \voiceOne
   <g, g'>8^> s s a'16( b <d, d'>2->) |
@@ -554,7 +554,7 @@ LHtwo = \relative c {
   s4 <a es' fis>8-. <fis a d>-. <g d'>-> s4 <es g>8-. |
   \time 2/4
   s2 |
-  
+
   % page 2
   \time 4/4
   \voiceTwo
@@ -828,8 +828,8 @@ dynamics = {
 
 % generate midi
 \score{
-  \unfoldRepeats \articulate 
-  \new PianoStaff 
+  \unfoldRepeats \articulate
+  \new PianoStaff
   \with { midiInstrument = "acoustic grand" }
   <<
     \new Staff = "md" <<

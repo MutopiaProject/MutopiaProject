@@ -106,7 +106,7 @@ lowVoiceOne = \relative c' {
 % Repeat two
 
 highVoiceTwo = \relative c'' {
-    cs8 % partial bar
+  cs8 % partial bar
   | b16 as gs fs fs' as,
   | b16 cs d4 ~
   | d16 cs b a e' b
@@ -156,7 +156,7 @@ highVoiceTwo = \relative c'' {
 }
 
 lowVoiceTwo = \relative c {
-    r8 % partial bar
+  r8 % partial bar
   | r8 r fs
   | e16 d cs b b' d,
   | e16 fs gs4

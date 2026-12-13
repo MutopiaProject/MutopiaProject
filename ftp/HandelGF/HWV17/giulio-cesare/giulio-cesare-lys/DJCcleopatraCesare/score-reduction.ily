@@ -11,7 +11,7 @@ global = \includeNotes #"global"
       \lyricStaff \markup Cesare. <<
         \keepWithTag #'() \global
         \cesare \includeNotes #"cesare"
-      >> \includeLyrics #"cesare-lyrics"            
+      >> \includeLyrics #"cesare-lyrics"
     >>
     \new PianoStaff <<
       \new Staff <<

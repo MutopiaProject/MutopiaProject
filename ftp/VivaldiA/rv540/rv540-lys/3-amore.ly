@@ -2,12 +2,12 @@
 
 IIIAmore = \relative c'' {
   \key f \major
-  \time 3/8 
+  \time 3/8
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 16) . (6))
-      ((1 . 32) . (4 4 4))
-    )))
+                                   (end . (
+                                            ((1 . 16) . (6))
+                                            ((1 . 32) . (4 4 4))
+                                            )))
   \set Score.skipBars = ##t
 
   \set Score.currentBarNumber = #196
@@ -69,7 +69,7 @@ IIIAmore = \relative c'' {
   <bes d, >8<a d, > r8 |
   % 257
   R4. |
-  % 258 
+  % 258
   bes16 d g32 f ees d g f ees d |
   % 259
   ees16 c ees g ees c |
@@ -79,7 +79,7 @@ IIIAmore = \relative c'' {
   bes16 d g bes, a fis' |
   % 262
   g4 r8 |
-  % 263 
+  % 263
   R4.*17 |
   % 280
   d32( cis d  e) d( cis d  e) f( e f  g) |
@@ -124,7 +124,7 @@ IIIAmore = \relative c'' {
   % 300
   <f, a d f>4._\markup{\italic "Arpeggio"} |
   <a cis e> | <f a d f> | <a cis e> |
-%{
+  %{
   f,16 a d f d a |
   % 301
   a cis e cis a8 |
@@ -132,7 +132,7 @@ IIIAmore = \relative c'' {
   f16 a d f d a |
   % 303
   a cis e cis a8 |
-%}
+  %}
   % 304
   R4.*4 |
   %308

@@ -2,7 +2,7 @@
 \score {
   \dessusHauteContreTailleQuinteBasse
   \header {
-    titre = \markup \line { 
+    titre = \markup \line {
       Chaconne des Scaramouches, Trivelins et Arlequin.
     }
     breakbefore = #(break-before?)

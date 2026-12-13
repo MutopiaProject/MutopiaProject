@@ -87,4 +87,4 @@ sib,2 si, |
 do2. |
 sol2 fa4 mib |
 re2 sib,8 la,16 sol, re8 re, |
-sol,2 \laissezVibrer 
+sol,2 \laissezVibrer

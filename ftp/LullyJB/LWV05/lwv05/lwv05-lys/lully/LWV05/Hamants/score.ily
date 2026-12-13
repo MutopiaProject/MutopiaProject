@@ -8,7 +8,7 @@
     entree = "IV. ENTRÉE."
     entreeTitre = "Deux amants et deux servantes déguisées en demoiselles"
     entreeTexte = \markup \justify {
-      Deux courtaux de de boutiques n'ayant osé aller à la noce, se déguisent 
+      Deux courtaux de de boutiques n'ayant osé aller à la noce, se déguisent
       en  gallants, et habillent les deux chambrières de leurs maîtres en
       demoiselles pour aller danser une entrée à la première assemblée du
       quartier.

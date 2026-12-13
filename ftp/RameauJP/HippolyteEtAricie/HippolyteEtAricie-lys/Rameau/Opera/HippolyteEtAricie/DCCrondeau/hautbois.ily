@@ -16,15 +16,21 @@ mi''4 la''8 la'' sol'' fad'' |
 mi'' la'' la'' la'' sol'' fad'' |
 mi''4 fad''8 fad''4 fad''8 |
 sold''4 fad''8 sold'' lad'' si'' |
-fad''4 << { fad''8 fad''4 fad''8 |
-            fad'' re'' mi'' fad'' mi'' re'' |
-            dod''4 re''8 re'' ( dod'' ) mi'' |
-            mi'' ( re'' ) fad'' fad'' ( mi'' ) sol'' |
-            fad''4 }
-          \\ { re''8 re''4 re''8 |
-               re'' si' dod'' re'' dod'' si' |
-               lad'4 si'8 si' ( lad' ) dod'' |
-               dod'' ( si' ) re'' re'' ( dod'' ) mi'' |
-               re''4 } >> si''8 si'' la'' sol'' |
+fad''4 <<
+  {
+    fad''8 fad''4 fad''8 |
+    fad'' re'' mi'' fad'' mi'' re'' |
+    dod''4 re''8 re'' ( dod'' ) mi'' |
+    mi'' ( re'' ) fad'' fad'' ( mi'' ) sol'' |
+    fad''4
+  }
+  \\ {
+    re''8 re''4 re''8 |
+    re'' si' dod'' re'' dod'' si' |
+    lad'4 si'8 si' ( lad' ) dod'' |
+    dod'' ( si' ) re'' re'' ( dod'' ) mi'' |
+    re''4
+  }
+>> si''8 si'' la'' sol'' |
 fad'' mi'' re'' dod''4 si'8 |
-si'4 
+si'4

@@ -1,7 +1,8 @@
 \new PianoStaff \notemode <<
   \new Staff = "up" <<
     \global
-    { r8 |
+    {
+      r8 |
       r <si' sol'> <mi'' si' sol'>4 r8 << { la' <fad'' do''>4 } \\ { fad'16. mi'32 fad'4 } >>|
       r8 <la' fad'> <fad'' red'' la'>4 r8 << { si' <mi'' si'>4 } \\ { sol'16. fad'32 mi'4 } >>|
       r2 r8 fad'8 << { si'4 ~} \\ { r8 <fad' si> } >> |

@@ -35,4 +35,4 @@ si4. si8 mi' sol' |
 dod'4 re'8 re' re' re' |
 re'4. ( mi'8 ) re' re' |
 re'2 ( dod'4 )|
-\appoggiatura dod'8 re'4 
+\appoggiatura dod'8 re'4

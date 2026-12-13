@@ -58,30 +58,3 @@ thisClefInstrI = \clef treble
 thisClefInstrII = \clef treble
 thisClefInstrIII = \clef alto
 thisClefInstrIV = \clef bass
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

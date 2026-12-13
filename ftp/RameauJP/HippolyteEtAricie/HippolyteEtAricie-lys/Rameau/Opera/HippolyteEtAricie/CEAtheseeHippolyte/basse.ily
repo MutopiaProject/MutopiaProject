@@ -7,4 +7,4 @@ mi, |
 re,4 r8 re sol4 sol, |
 do2 re ~|
 re4. do16 re mi4 mi, |
-la,2 
+la,2

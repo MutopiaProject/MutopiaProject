@@ -27,4 +27,4 @@ re'2 sol'4 |
 la'2 fad'4 |
 la'4. re'8 mi'4 |
 fad'2 re'4 |
-re'2 
+re'2

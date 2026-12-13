@@ -5,10 +5,10 @@
 violinIInotes = \relative c {
 
   \key d \major
-  
-  \time 4/4 	
-	
- 
+
+  \time 4/4
+
+
   a''4.-\fb fis'8 g fis r4 |
   % 2
   fis4 a,8 d cis d r8 a |
@@ -58,7 +58,7 @@ violinIInotes = \relative c {
   % 25
   r8 e16 e cis8 cis'16 cis d8 d,16 d a8 e'16 e |
   % 26
-  a,8 a'16 g fis8 b16 a gis8 e a4~ | a gis4 a8 cis,16 
+  a,8 a'16 g fis8 b16 a gis8 e a4~ | a gis4 a8 cis,16
   cis e8 cis |
   % 28
   r8 fis16 fis a8 fis r8 cis16 cis e8 cis |
@@ -99,7 +99,7 @@ violinIInotes = \relative c {
   % 50
   d b' a2 gis4 |
   % 51
-  a4 e4 r2 | 
+  a4 e4 r2 |
   r4 r8 e'8 fis e r8 e |
   % 53
   fis e r8 e16 e fis8 e r8 e16 e |
@@ -174,6 +174,5 @@ violinIInotes = \relative c {
   % 93
   g2. g4 |
   % 94
-  fis1-\fermata \bar "|." 
+  fis1-\fermata \bar "|."
 }
-

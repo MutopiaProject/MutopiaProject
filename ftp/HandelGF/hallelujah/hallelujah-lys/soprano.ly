@@ -6,14 +6,14 @@
 \include "header.ly"
 
 SopNotes = \relative c {
-  
+
   \autoBeamOff
   \key d \major
-  \time 4/4 
-  
+  \time 4/4
+
   %-\fb
-  R1 | 
-  R1*2 | 
+  R1 |
+  R1*2 |
   d''4. a8 b a r4 |
   % 5
   d4. a8 b a r8 d16 d |
@@ -144,124 +144,124 @@ SopNotes = \relative c {
   % 93
   d2. d4 |
   % 94
-  d1-\fermata \bar "|." 
+  d1-\fermata \bar "|."
 }
 
-SopLyrics = \lyricmode { 
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	For the Lord God Om -- ni -- po -- tent reign -- eth!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	The king -- dom of this world is be -- come
-	the king -- dom of our Lord and of His Christ, and of His Christ.
-	And He shall reign for -- ev -- er and ev -- er.
-	King of Kings, __ and Lord of Lords. __
-	King of Kings, __ and Lord of Lords. __
-	King of Kings, __ and Lord of Lords, __ and Lord of Lords.
-	And He shall reign,
-	and He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
-	And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
-	King of Kings, and Lord of Lords.
-	King of Kings, and Lord of Lords.
-	And He shall reign for -- ev -- er and ev -- er.
-	King of Kings, and Lord of Lords.
-	Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+SopLyrics = \lyricmode {
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  For the Lord God Om -- ni -- po -- tent reign -- eth!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  The king -- dom of this world is be -- come
+  the king -- dom of our Lord and of His Christ, and of His Christ.
+  And He shall reign for -- ev -- er and ev -- er.
+  King of Kings, __ and Lord of Lords. __
+  King of Kings, __ and Lord of Lords. __
+  King of Kings, __ and Lord of Lords, __ and Lord of Lords.
+  And He shall reign,
+  and He shall reign for -- ev -- er and ev -- er, for -- ev -- er and ev -- er.
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
+  And He shall reign for -- ev -- er, for -- ev -- er and ev -- er.
+  King of Kings, and Lord of Lords.
+  King of Kings, and Lord of Lords.
+  And He shall reign for -- ev -- er and ev -- er.
+  King of Kings, and Lord of Lords.
+  Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah! Hal -- le -- lu -- jah!
 
 }
 
-SopGermanLyrics = \lyricmode { 
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
-	
-	%15
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	%20
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+SopGermanLyrics = \lyricmode {
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
 
-	
-	%25
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja!
-	
-	%34
-	Das Kö -- nig -- reich der Welt
-	ist fort -- an 
-	das Kö -- nig -- reich des Herrn 
-	und sei -- nes Christ, 
-	und sei -- nes Christ,
-	
-	%49
-	und er re -- giert auf im -- mer und e -- wig, 
-	
-	Herr der Herrn, __
-	der Wel -- ten Gott, __
-	Herr der Herrn, __
-	der Wel -- ten Gott, __
-	Herr der Herrn, __
-	der Wel -- ten Gott, __
-	der Wel -- ten Gott,
-	und er reg -- giert,
-	
-	%78
-	und er re -- giert auf im -- mer und e -- wig,
-	auf im -- mer und e -- wig,
-	
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	
-	und er re -- giert
-	auf e -- wig, auf im -- mer und e -- wig,
-	
-	
-	%81
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	
-	%85
-	und er re -- giert 
-	auf im -- mer und e -- wig,
-	
-	Herr der Herrn,
-	der Wel -- ten Gott,
-	%90
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja,
-	Hal -- le -- lu -- ja!
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
 
-	%{
+  denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+
+  %15
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  %20
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
+
+
+  %25
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja, Hal -- le -- lu -- ja, Hal -- le -- lu -- ja!
+
+  %34
+  Das Kö -- nig -- reich der Welt
+  ist fort -- an
+  das Kö -- nig -- reich des Herrn
+  und sei -- nes Christ,
+  und sei -- nes Christ,
+
+  %49
+  und er re -- giert auf im -- mer und e -- wig,
+
+  Herr der Herrn, __
+  der Wel -- ten Gott, __
+  Herr der Herrn, __
+  der Wel -- ten Gott, __
+  Herr der Herrn, __
+  der Wel -- ten Gott, __
+  der Wel -- ten Gott,
+  und er reg -- giert,
+
+  %78
+  und er re -- giert auf im -- mer und e -- wig,
+  auf im -- mer und e -- wig,
+
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+
+  und er re -- giert
+  auf e -- wig, auf im -- mer und e -- wig,
+
+
+  %81
+  Herr der Herrn,
+  der Wel -- ten Gott,
+  Herr der Herrn,
+  der Wel -- ten Gott,
+
+  %85
+  und er re -- giert
+  auf im -- mer und e -- wig,
+
+  Herr der Herrn,
+  der Wel -- ten Gott,
+  %90
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja,
+  Hal -- le -- lu -- ja!
+
+  %{
 	Translate::
 	Hal -- le -- lu -- jah! => Hal -- le -- lu -- ja,
 	And Lord of Lords! => der Wel-ten Gott,
@@ -271,15 +271,14 @@ SopGermanLyrics = \lyricmode {
 For the Lord God om -- ni -- po -- tent reign -- eth, => denn Gott der Herr re -- gie -- ret all -- mäch -- tig,
 	The king -- dom of this -- earth, ==> Das Kö -- nig -- reich der Welt
 	Is be -- come. ==> ist fort -- an das
-	The king -- dom of our Lord,=> Kö -- nig -- reich des Herrn 
+	The king -- dom of our Lord,=> Kö -- nig -- reich des Herrn
 	And of His Christ, and of His Christ! => und seines Christ, und seines Christ
-	%}
+  %}
 }
 
 Soprano = <<
- 
+
   \context Voice = Sop \SopNotes
   \new Lyrics  \lyricsto Sop  {  \SopLyrics }
-  \new Lyrics  \lyricsto Sop  { \SopGermanLyrics } %\set stanza = "German" 
+  \new Lyrics  \lyricsto Sop  { \SopGermanLyrics } %\set stanza = "German"
 >>
-

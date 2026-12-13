@@ -9,4 +9,3 @@ dod''4. \isbeMark dod''16 dod'' fad''8 fad''16 dod'' |
 \appoggiatura dod''8 re''4 re''8 re'' dod''8. [ si'16 ] si'8 si' |
 sold'4 sold'16 r dod'' re'' dod'' [ si' ] si' la' sold'8. la'16 |
 \appoggiatura sold'8 fad'1 |
-

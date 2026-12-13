@@ -27,4 +27,3 @@ koppFiftyOne = \relative c'
   f, f' f, f' fis, fis' fis, fis' g, g'( fis g) g'-. g,,( fis g) |
   c,2 r | \bar "|."
 }
-

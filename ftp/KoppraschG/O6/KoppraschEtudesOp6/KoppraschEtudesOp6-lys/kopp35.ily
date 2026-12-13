@@ -49,4 +49,3 @@ koppThirtyFive = \relative c'
   e c d e f g a b c8 b16 a g f e d |
   c8 b16 a g f e d c4 r | \bar "|."
 }
-

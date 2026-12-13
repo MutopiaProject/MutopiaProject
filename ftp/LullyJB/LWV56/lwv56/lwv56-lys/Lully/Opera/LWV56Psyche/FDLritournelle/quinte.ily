@@ -14,4 +14,4 @@ do'2. do'4 |
 re'2. re'4 |
 la2 la4. la8 |
 fa4 re4 la4. la8 |
-la2. 
+la2.

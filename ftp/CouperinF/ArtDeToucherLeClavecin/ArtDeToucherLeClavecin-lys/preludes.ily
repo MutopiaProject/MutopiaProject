@@ -38,7 +38,7 @@
   le mot de \italic mesuré. Ainsi, on peut hasarder de dire que dans
   beaucoup de choses, la musique (par comparaison à la poésie) a sa
   prose, et ses vers.
- }
+}
 
 \markup \paragraphe {
   Une des raisons pour laquelle j'ai mesuré ces Préludes, a été la

@@ -1,12 +1,12 @@
 \version "2.12.3"
 VioloncelloSpringTwo =  {
-\clef bass 
-\key cis \minor
-\time 3/4
+  \clef bass
+  \key cis \minor
+  \time 3/4
 
-\mark "F"
-<< { R2.*39 } { s_"Largo Tacet" } >>
-%< R2. R2.*39 >_"Largo Tacet"
+  \mark "F"
+  << { R2.*39 } { s_"Largo Tacet" } >>
+  %< R2. R2.*39 >_"Largo Tacet"
 }
 
 

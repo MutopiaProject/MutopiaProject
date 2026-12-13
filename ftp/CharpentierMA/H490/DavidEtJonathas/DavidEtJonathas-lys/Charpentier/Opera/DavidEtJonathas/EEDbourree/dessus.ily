@@ -19,4 +19,4 @@ dod'' si'8 dod'' la'4 la''8 la'' |
 la''4 sol''8 fad'' sol''4 sol''8 sol'' |
 sol''4 fad''8 mi'' fad''4 fad''8 fad'' |
 fad''4 si'' mi''4. re''8 |
-re''2. 
+re''2.

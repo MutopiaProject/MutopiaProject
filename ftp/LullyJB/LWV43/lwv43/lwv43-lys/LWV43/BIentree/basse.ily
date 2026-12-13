@@ -19,4 +19,4 @@ re2 re'2 |
 si4 do'2 do'4 |
 la4 fad2 re4 |
 sol4 sol,4 re4 re,4 |
-sol,2. 
+sol,2.

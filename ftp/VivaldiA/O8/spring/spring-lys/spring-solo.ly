@@ -20,82 +20,84 @@
 \include "spring-header.ly"
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	% helps sonnet lines
-	\override Score.PaperColumn #'keep-inside-line = ##t
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSpringOne
-		\SonnetSpringOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    % helps sonnet lines
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSpringOne
+      \SonnetSpringOne
+    >>
+    % end
+  >>
   \layout {
-% part=solo
+    % part=solo
     \context {
-	\Score
-	\remove Mark_engraver 
+      \Score
+      \remove Mark_engraver
     }
-% end
+    % end
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	\override Score.PaperColumn #'keep-inside-line = ##t
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSpringTwo
-		\SonnetSpringTwo
-	>>
-% end
->>
-	\layout {
-		% seems to need both to make cello mmrest fill line
-		ragged-last = ##f
-		ragged-right = ##f
-% part=solo
-    \context {
-	\Score
-	\remove Mark_engraver 
-    }
-% end
-	}
-	\header { piece = "Largo" }
-}
-
-\score {<<
-	\set Score.skipBars = ##t
-% part=solo
-	\override Score.PaperColumn #'keep-inside-line = ##t
-	\new Staff = "solo" 
-	\with { \consists Mark_engraver }
-	<<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrincipaleSpringThree
-		\SonnetSpringThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSpringTwo
+      \SonnetSpringTwo
+    >>
+    % end
+  >>
   \layout {
-% part=solo
+    % seems to need both to make cello mmrest fill line
+    ragged-last = ##f
+    ragged-right = ##f
+    % part=solo
     \context {
-	\Score
-	\remove Mark_engraver 
+      \Score
+      \remove Mark_engraver
     }
-% end
+    % end
   }
-	\header { piece = "Danza Pastorale" }
+  \header { piece = "Largo" }
 }
 
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=solo
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \new Staff = "solo"
+    \with { \consists Mark_engraver }
+    <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Principale" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrincipaleSpringThree
+      \SonnetSpringThree
+    >>
+    % end
+  >>
+  \layout {
+    % part=solo
+    \context {
+      \Score
+      \remove Mark_engraver
+    }
+    % end
+  }
+  \header { piece = "Danza Pastorale" }
+}

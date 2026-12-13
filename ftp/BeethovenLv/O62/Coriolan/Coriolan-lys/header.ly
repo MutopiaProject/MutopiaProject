@@ -50,17 +50,17 @@
 	 straightforward to find and change these instances.  It would
 	 be advisable, however, to keep the current, modern printout,
 	 and document this as a change in b.
-	 
+
       2. Notes are entered by their name, no efforts were made to
          force the printing of reminder accidentals to mimic the
          original edition, see b.2,3.
-      
+
       3. Empty staffs are removed through the Hara-kiri-staff
          mechanism.  This change can be undone very easily.
 
       4. Margins are changed to Mutopia dictated values.  This change
          can be undone very easily, however, see b.7.
-	     
+
     b. Automatic changes by the GNU LilyPond typesetting mechanism
 
       1. Bar lines are not connected between staff groups.
@@ -93,18 +93,18 @@
       8. GNU LilyPond has bugs that affect the Coriolan, see test
          sources in input/bugs/*.ly.
 
-      
+
   Other editions.
-    
+
   ii.  Edition Eulenburg No.626 Coriolan, Overture for Orchestra
        Op. 62 Ernst Eulenburg LTD, (not dated).  Edited 1936 by
        dr. Max Unger from and following score autograph and original
        published parts, ie, Stimmen-Drucke N.Simrock Bonn (most
        probably from 1807 and) Industriekontor Vienna (1807).
-  
+
   iii.  Beethoven's Werke -- Ouverturen fuer Orchester Breitkopf
         u. Haertel, Leipzig (not dated, but very old and worn).
-  
+
   iv.  Beethoven Werke II,1 -- Ouverturen und Wellingtons Sieg
        G. Henle Verlag, Muenchen (1974).  Veroeffentlichung des
        Beethovenhauses in Bonn.  Die ausgabe wurde durch die
@@ -112,10 +112,10 @@
 
 
   Background.
-  
+
   From Overture Coriolan is no Urtext edition available, although
   there are Urtext editions of Beethoven's symphonies.
-  
+
   Edition Eulenburg is the ``first after many years'' that tries to
   stay as close to the original text as possible.  During the 1900s,
   it was customary for editors not to respect the original text and
@@ -125,14 +125,14 @@
   source notation)
 
        es16[ es g g]  b[ b c c]
-  
+
   using the notation
-  
+
        es8:16[ g: b: c:]
 
   editions of individual parts by Breitkopf and Haertel use this
   common practice abbreviation too.
-  
+
   Edition Beethoven's Werke by Breitkopf and Haertel comes without any
   commentary, copyright mark or date.  There are no significant
   differences with ed. Unger.  The copy was very old and worn, but is
@@ -151,19 +151,19 @@
 
   a. Use dots instead of ties for sustaining of notes when there's no
      measure break:
-  
+
        c4 ~ c8  ->  c4.
 
      We very much doubt this, as the 1862 edition already has this,
      but in contrast, has a different change, see i.a.1 above.
 
   b. Don't repeat accidentals within the same measure:
-  
+
        \key es \major b4 c b! c |   ->   \key es \major b4 c b c
 
      We think that also other changes may have been made, see i.b.3
      above.
-  
+
   c. Start slurring from first tied note, not from second:
 
        c4 ~ c8 ( d  e)   ->   c4 ( ~ c8 d  e)
@@ -174,7 +174,7 @@
   and thus common to all editions.
 
   %}
-    
+
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Jan Nieuwenhuizen"
@@ -183,6 +183,6 @@
   mutopiasource = "Beethoven's Werke, Ouverturen fuer Orchester:  No. 18-21, 26-27, Breitkopf and Haertel, Leipzig, n.d. [1862-1865]"
   mutopiainstrument = "Orchestra: Flutes, Oboes, Clarinets, Bassoons, French Horns, Trumpets, Percussion (Timpani), Violins, Violas, 'Cello, Double Bass"
 
- footer = "Mutopia-2013/02/06-57"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/02/06-57"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }

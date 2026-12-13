@@ -26,7 +26,7 @@ pianoRight = \relative c'
       f f |
       f e4. c''8 |
       d2 c4 c~ |
-      c bes des aes | 
+      c bes des aes |
     }
   >> \oneVoice
   <e g c e>4. <a c f a>8 <g c e g> <e g c e>4 <ees g c ees>8 |
@@ -51,7 +51,7 @@ pianoRight = \relative c'
   >> \oneVoice
   \clef treble
   <ges bes>8( <aes des> <bes ges'> <des aes'> <ges bes>16 <aes ces> <bes des>8
-    \times 2/3 {<ces aes>16 <bes ges> <ces aes>} \times 2/3 {<bes ges> <aes des,> <bes ges>} |
+  \times 2/3 {<ces aes>16 <bes ges> <ces aes>} \times 2/3 {<bes ges> <aes des,> <bes ges>} |
   <aes des,>1) |
   <<
     {
@@ -67,33 +67,33 @@ pianoRight = \relative c'
   <d a bes,>4-- <b g d>-- << {<ces aes>4.( <bes g>8)} \\ {ees,2} >> |
   <a f c>4-- <d bes f>-- << {<eeses c>4.( <des bes>8)} \\ {ges,2} >> |
   <aes c>8( <bes ees> \clef treble <c aes'> <ees bes'> <aes c>16 <bes des> <c ees>8
-    \times 2/3 {<des bes>16 <c aes> <des bes>} \times 2/3 {<c aes>16 <bes ees,> <c aes>} |
+  \times 2/3 {<des bes>16 <c aes> <des bes>} \times 2/3 {<c aes>16 <bes ees,> <c aes>} |
   <bes ees,>4~ <bes ees,>16 <ces aes> <bes ees,> <aes ces,>
-    <<
-      {
-        \voiceOne <bes ges> <ces aes> <des bes> <bes ges> <ces ces,> <des des,> <ces ces,> <bes bes,>) |
-        <a a,>4 <aes aes,>2. |
-      }
-      \new Voice
-      {
-        \voiceTwo des,4 ges | <ges ees>2 f |
-      }
-    >> \oneVoice |
+  <<
+    {
+      \voiceOne <bes ges> <ces aes> <des bes> <bes ges> <ces ces,> <des des,> <ces ces,> <bes bes,>) |
+      <a a,>4 <aes aes,>2. |
+    }
+    \new Voice
+    {
+      \voiceTwo des,4 ges | <ges ees>2 f |
+    }
+  >> \oneVoice |
   r8 <bes, d,>( <ees g,> <f bes,>) <g ees>16-> <aes f>-> <bes g>8~ <bes g>4~ |
   <bes g>8~ \times 2/3 {<bes g>16 <g e>-> <a fis>->}
-    \times 2/3 {<b g>-> <a fis>-> <g e>->} \times 2/3 {<g e>-> <g e>-> <g e>->}
-    \times 2/3 {<g e>-> <g e>-> <g e>->} \times 2/3 {<g e>-> <fis b,>-> <e g,>->}
-    \times 2/3 {<e g,>-> <e g,>-> <e g,>->} <e g,>8~ |
+  \times 2/3 {<b g>-> <a fis>-> <g e>->} \times 2/3 {<g e>-> <g e>-> <g e>->}
+  \times 2/3 {<g e>-> <g e>-> <g e>->} \times 2/3 {<g e>-> <fis b,>-> <e g,>->}
+  \times 2/3 {<e g,>-> <e g,>-> <e g,>->} <e g,>8~ |
   \times 2/3 {<e g,>16-> <ees c>-> <d g,>->} \times 2/3 {<d g,>-> <d g,>-> <d g,>->}
-    \times 2/3 {<e g,>( <des aes>) <des aes>->} \times 2/3 {<des aes>-> <des aes>-> <des aes>->}
-    \clef bass
-    <ees ges, ees>2~ |
+  \times 2/3 {<e g,>( <des aes>) <des aes>->} \times 2/3 {<des aes>-> <des aes>-> <des aes>->}
+  \clef bass
+  <ees ges, ees>2~ |
   <ees ges, ees>~ <ees ges, ees>8 r r4 |
   r <<
-      {bes16( c bes c bes4~ bes16 c bes c)}
-      \\
-      {f,4~( f16 g f g e4)}
-    >> |
+    {bes16( c bes c bes4~ bes16 c bes c)}
+    \\
+    {f,4~( f16 g f g e4)}
+  >> |
 
   <<
     {
@@ -207,13 +207,13 @@ pianoLeft = \relative c
   <ges des'>1 |
   <des aes' des> |
   <ges des' bes'>4( << <ees' aes>4 \\ {ces8 aes} >>
-    <bes d f>4 << bes4 \\ {<ees ees,>8 <e e,>} >> |
+  <bes d f>4 << bes4 \\ {<ees ees,>8 <e e,>} >> |
   <f f,>4 <f bes,> \times 2/3 {c16 b c} \times 2/3 {bes a bes}
-    \times 2/3 {aes g aes} \times 2/3 {g fis g)} |
+  \times 2/3 {aes g aes} \times 2/3 {g fis g)} |
   fis4-- f-- ees2 |
   f4-- aes-- ges2 |
   aes8( <bes ees> <c aes'> <ees bes'> <aes c>16 <bes des> <c ees>8
-    \times 2/3 {<bes des>16 <aes c> <bes des>} \times 2/3 {<aes c> <g bes> <aes c>} |
+  \times 2/3 {<bes des>16 <aes c> <bes des>} \times 2/3 {<aes c> <g bes> <aes c>} |
   <ees bes'>4~ <ees bes'>16 <aes ces> <ees bes'> <ces aes'> <ges ges'>4 <ees ees'!>8. <des des'>16) |
   <c c'>4 <ces ces'>~ \times 2/3 {<ces ces'>16 bes bes} \repeat unfold 3 {\times 2/3 {bes16 bes bes}} |
   r8 <bes' f>( <ees g,> <f bes,>) <g ees>16-> <aes f>-> <bes g>8~-> <bes g>4~ |
@@ -320,4 +320,3 @@ pianoDynamics =
 pianoPedals =
 {
 }
-

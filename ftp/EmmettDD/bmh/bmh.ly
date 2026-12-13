@@ -1,7 +1,7 @@
 \version "2.4.2"
 % Oh! Boatman, Haste!
 % Transcribed directly from the second edition for the Mutopia Project.
-\header 
+\header
 {
   mutopiatitle = "Oh! Boatman, Haste!"
   mutopiacomposer = "EmmettDD"
@@ -23,8 +23,8 @@
   composer = "Daniel Decatur Emmett Esq. (1815-1904)"
   arranger = "Arranged by George Loder Esq. (1816-1868)"
   meter = "Andante con molto esspressione"
-  
-  
+
+
   footer = "Mutopia-2005/01/07-516"
   tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
 }
@@ -44,30 +44,30 @@
 % As a compromise, define a new list with the volume fractions closer together.
 #(define my-absolute-volume-alist '())
 #(set! my-absolute-volume-alist
-      (append 
-      '(
-	("sf" . 1.00)
-	("fffff" . 0.95)
-	("ffff" . 0.90)
-	("fff" . 0.80)
-	("ff" . 0.70)
-	("f" . 0.61)
-	("mf" . 0.56)
-	("mp" . 0.53)
-	("p" . 0.50)
-	("pp" . 0.43)
-	("ppp" . 0.30)
-	("pppp" . 0.20)
-	("ppppp" . 0.10)
-	)
-      my-absolute-volume-alist))
+       (append
+        '(
+           ("sf" . 1.00)
+           ("fffff" . 0.95)
+           ("ffff" . 0.90)
+           ("fff" . 0.80)
+           ("ff" . 0.70)
+           ("f" . 0.61)
+           ("mf" . 0.56)
+           ("mp" . 0.53)
+           ("p" . 0.50)
+           ("pp" . 0.43)
+           ("ppp" . 0.30)
+           ("pppp" . 0.20)
+           ("ppppp" . 0.10)
+           )
+        my-absolute-volume-alist))
 
 % This is the procedure which finds the volume fraction for a given dynamic.
 % It is used in the midi block at the end of the file
 #(define (my-dynamic-absolute-volume s)
-  (let ((entry (assoc s my-absolute-volume-alist)))
-    (if entry
-	(cdr entry))))
+   (let ((entry (assoc s my-absolute-volume-alist)))
+     (if entry
+         (cdr entry))))
 
 % Used for cross staff stems in the piano part:
 stemExtend = \once \override Stem #'length = #15
@@ -83,7 +83,7 @@ soloVerseA = \relative c'' {
   r4 r8 bes8\p
   c8 c bes8. g16
   c8 c bes bes
-  c8 c bes g		    
+  c8 c bes g
   bes8. aes16 g8 bes
   c8 c bes g
   c8. c16 bes8 g
@@ -103,7 +103,7 @@ soloVerseB = \relative c'' {
   r4 r8 bes\p
   c8 c bes8. g16
   c8 c bes bes
-  c8 c bes g		    
+  c8 c bes g
   bes8. aes16 g8 bes
   c8 c bes g
   c8. c16 bes8 g
@@ -123,7 +123,7 @@ soloVerseC = \relative c'' {
   r4 r8 bes\p
   c8 c bes8. g16
   c8 c bes bes
-  c8 c bes g		    
+  c8 c bes g
   bes8. aes16 g8 bes
   c8. c16 bes8 g
   c8. c16 bes8. g16
@@ -134,8 +134,10 @@ soloVerseC = \relative c'' {
   bes8 ees, f g
   ees2
   g8.^>\f ees16 f8^> g
-  bes8 bes ees,\fermata << { \context Voice = solo ees8\turn\fermata } \\
-			   { s16 \grace { f16 } } >>
+  bes8 bes ees,\fermata <<
+    { \context Voice = solo ees8\turn\fermata } \\
+    { s16 \grace { f16 } }
+  >>
   g8 a16 bes f8 c'16 bes
   ees,8.[( \grace g16 f16)] ees4
 }
@@ -145,7 +147,7 @@ soloChorusA = \relative c'' {
   f8 ees c4
   ees,16\p[( g)] c bes g8 bes16 bes
   f8 bes g4
-  
+
   ees'4\pp ees4
   f8 ees bes4\fermata
   g16^"Ad lib."[( bes)] ees a, c16[( bes)] ees, f
@@ -157,7 +159,7 @@ soloChorusB = \relative c'' {
   f8 ees c4
   ees,16\p[( g)] c bes g8 bes16 bes
   f8 bes g4
-  
+
   ees'4\pp ees4
   f8 ees bes4\fermata
   g16^"Ad lib."[( bes)] ees a, c16^>[( bes)] ees, f
@@ -170,7 +172,7 @@ soloChorusC = \relative c'' {
   f8^> ees c4
   ees,16[( g)] c bes g8 bes16 bes
   f8 bes g4
-  
+
   ees'4 ees4
   f8^> ees bes4\fermata
   g16[( bes)] ees a, c16[( bes)] ees, f
@@ -231,8 +233,10 @@ bassAB = {
   aes,4\pp aes,
   ees8 ees ees4\fermata
   bes,8^\markup { Colla voce. } r8 bes,8 r8
-  bes,8 bes,\fermata << \context Voice = Bass { \stemUp ees4 } \\
-			{ \tiny \stemDown ees,4 } >>
+  bes,8 bes,\fermata <<
+    \context Voice = Bass { \stemUp ees4 } \\
+    { \tiny \stemDown ees,4 }
+  >>
   R2*4
 }
 
@@ -243,12 +247,16 @@ bassC = {
   bes,8 bes, ees4
   aes,4 aes,
   g,8 g,
-  << { \tiny \stemUp ees4 } \\
-     \context Voice = Bass { \stemDown ees,4\fermata } >>
+  <<
+    { \tiny \stemUp ees4 } \\
+    \context Voice = Bass { \stemDown ees,4\fermata }
+  >>
   bes,8^\markup { Colla voce. }  r8 bes,8 r8
   bes,8 bes,\fermata
-  << { \tiny \stemUp ees4 } \\
-     \context Voice = Bass { \stemDown ees,4\fermata } >>
+  <<
+    { \tiny \stemUp ees4 } \\
+    \context Voice = Bass { \stemDown ees,4\fermata }
+  >>
 }
 
 pianoChorusUpAB = {
@@ -266,16 +274,18 @@ pianoChorusUpAB = {
   \change Staff = down ees,^> g bes \change Staff = up ees
   ees8^\markup{ "Colla voce."  } r8 ees8 r8
   <bes ees g>8 <aes bes d>8\fermata <g bes ees>4
-				% Lead-in to next verse
+  % Lead-in to next verse
   \smallNudgeDynamic <c' ees>4\f <c ees>4
   << {\bigNudgeDynamic f8\p ees bes4} \\ { <g bes>4 g } >>
   ees'16 d c bes a bes ees, f
   << { g8.^> f16 ees8 } \\ { d4 ees8 } >> r8
 }
 
-pianoPartUp = \relative c'' {		   
-  << \phrasingSlurUp {bes4.\( aes8 g8 f ees d\)} \\
-     {\smallNudgeDynamic r8\p <es g> <d f> <c es>}>>
+pianoPartUp = \relative c'' {
+  <<
+    \phrasingSlurUp {bes4.\( aes8 g8 f ees d\)} \\
+    {\smallNudgeDynamic r8\p <es g> <d f> <c es>}
+  >>
   \bigNudgeDynamic ees4^>\pp es8. es16
   ges8^> f es4
   \setTextCresc \nudgeCresc
@@ -283,7 +293,7 @@ pianoPartUp = \relative c'' {
   <g f'>8 <g ees'> <ees g bes>4
   ees16 g c bes a bes g ees
   << {g8.^> f16 ees8} \\ {d4( ees8)} >> \bar "||" \nudgeAfterCresc r8\!\p
-				% End of Introduction
+  % End of Introduction
   r8 <aes, c ees>8 r8 <g bes ees>8
   r8 <aes c ees>8 r8 <g bes ees>8
   r8 \skip 8 * 3
@@ -328,7 +338,7 @@ pianoPartUp = \relative c'' {
   f'16 aes, d ees f d \change Staff = down bes aes
   g16 bes \change Staff = up ees \change Staff = down bes
   \change Staff = up f' c g' d
-  ees16 \change Staff = down bes g bes \change Staff = up     
+  ees16 \change Staff = down bes g bes \change Staff = up
   ees16 \change Staff = down bes g bes \change Staff = up
   << { bes16^\mf ees g ees des ees g ees } \\ { bes4 bes } >>
   << { des16 ees g ees } \\ { bes4 } >> <ces ees>8\fermata r8
@@ -348,13 +358,13 @@ pianoPartUp = \relative c'' {
   f'16 aes, d ees f d \change Staff = down bes aes
   g16 bes \change Staff = up ees \change Staff = down bes
   \change Staff = up f' c g' d
-  ees16 \change Staff = down bes g bes \change Staff = up     
+  ees16 \change Staff = down bes g bes \change Staff = up
   ees16 \change Staff = down bes g bes \change Staff = up
   bes16\f ees g ees  bes ees g ees
   bes16 ees g ees <aes, ees'>8\fermata <a ees'>8\fermata
   <ees' g>16 bes <ees g> bes <d f> aes <d f> aes
   ees'16 g, bes g ees' g, bes ees
-				% Chorus - third and final time
+  % Chorus - third and final time
   r32\f \change Staff = down g, bes \change Staff = up ees g ees
   \change Staff = down bes g \change Staff = up
   r   \change Staff = down g bes \change Staff = up ees g ees
@@ -387,14 +397,16 @@ pianoChorusDownAB = {
   <aes, ees aes>4\f <aes, ees aes>4
   <aes, ees aes>4 <aes, ees aes>4
   bes,8\p r8 bes,8 r8
-  bes,4 <ees, ees>8 r8	    
+  bes,4 <ees, ees>8 r8
   \once \override DynamicText #'transparent = ##f
   <aes,, aes,>4\pp <aes,, aes,>4
   ees,4 ees,4
-  << { \noFlag \stemExtend g8 \skip 8 \noFlag \stemExtend g8 \skip 8 } 
-     \\ { g,8 r8 g,8 r8 } >>
+  <<
+    { \noFlag \stemExtend g8 \skip 8 \noFlag \stemExtend g8 \skip 8 }
+    \\ { g,8 r8 g,8 r8 }
+  >>
   g,8 g,8\fermata ees,4
-				% Lead-in to next verse
+  % Lead-in to next verse
   aes,16\f ees aes c' aes, ees aes c'
   <ees g>16\p bes ees' bes <ees g> bes ees' bes
   <bes, ees g>8 r8 r4
@@ -410,31 +422,49 @@ pianoPartDown = {
   <bes, ees>16 g bes g <bes, ees>16 g bes g
   <bes, g bes>2
   \slurDown <bes, aes>4_>( <ees g>8) r8\p
-				% End of Introduction
+  % End of Introduction
   <ees, ees>8 r8 <ees, ees>8 r8
   <ees, ees>8 r8 <ees, ees>8 r8
-  << { \skip 8 <fis c'>8 <g bes>8 \change Staff = up ees' } \\
-     { \skip 8 * 3 \stemUp \noFlag \stemExtend g } \\
-     { \stemDown ees,4 ees,} >>
-  << { \stemExtend <aes bes>4\( ~ \noFlag \stemExtend <g bes>8\) } \\
-     { <bes, d>4( <ees, ees>8) } >> r8
+  <<
+    { \skip 8 <fis c'>8 <g bes>8 \change Staff = up ees' } \\
+    { \skip 8 * 3 \stemUp \noFlag \stemExtend g } \\
+    { \stemDown ees,4 ees,}
+  >>
+  <<
+    { \stemExtend <aes bes>4\( ~ \noFlag \stemExtend <g bes>8\) } \\
+    { <bes, d>4( <ees, ees>8) }
+  >> r8
   << { aes8 f g4 } \\ { <ees, ees>2 } >>
-  << { \noFlag \stemExtend aes8\noBeam \noFlag \stemExtend f
-       \stemExtend g4 } \\ { <ees, ees>2 } >>
+  <<
+    {
+      \noFlag \stemExtend aes8\noBeam \noFlag \stemExtend f
+      \stemExtend g4
+    } \\ { <ees, ees>2 }
+  >>
   aes,4 g,8 r8
-  << { <aes bes>4 <g bes>8\fermata } \\
-     { <f, d>4 <ees, ees>8\fermata} >> r8
+  <<
+    { <aes bes>4 <g bes>8\fermata } \\
+    { <f, d>4 <ees, ees>8\fermata}
+  >> r8
   \stemDown <ees, ees>2\pp
   \stemDown <ees, ees>2
   \stemDown <ees, ees>2
   \stemDown <ees, ees>2
-  << { \skip 8 * 2 \noFlag \stemExtend aes16 \skip 16
-       \noFlag \stemExtend g16 \skip 16 } \\
-     { \context Voice = downvoice <ees, ees>8\f r8 bes,8 ees8 } >>
-  << { \noFlag \stemExtend aes16 \skip 16
-       \noFlag \stemExtend aes16 \skip 16
-       \noFlag \stemExtend g } \\
-     { <bes,, bes,>4 <c, c>8\fermata } >> r8\p
+  <<
+    {
+      \skip 8 * 2 \noFlag \stemExtend aes16 \skip 16
+      \noFlag \stemExtend g16 \skip 16
+    } \\
+    { \context Voice = downvoice <ees, ees>8\f r8 bes,8 ees8 }
+  >>
+  <<
+    {
+      \noFlag \stemExtend aes16 \skip 16
+      \noFlag \stemExtend aes16 \skip 16
+      \noFlag \stemExtend g
+    } \\
+    { <bes,, bes,>4 <c, c>8\fermata }
+  >> r8\p
   <bes,, bes,>8 r8 <bes,, bes,>8 r8
   ees8 ees,8 <ees, ees>4
   \pianoChorusDownAB
@@ -458,16 +488,26 @@ pianoPartDown = {
   \pianoChorusDownAB
   <ees,\p ees>8 r8 <ees, es>8 r8
   aes,8 r8 g, r8
-  << {s8 \noFlag \stemExtend fis8 s8 \noFlag \stemExtend <g bes>8 } \\
-     {a, r8  bes8 r8} >>
-  << { \stemExtend <aes bes>4\( ~ \noFlag \stemExtend <g bes>8\) } \\
-     { <bes, d>4( <ees, ees>8) } >> r8
+  <<
+    {s8 \noFlag \stemExtend fis8 s8 \noFlag \stemExtend <g bes>8 } \\
+    {a, r8  bes8 r8}
+  >>
+  <<
+    { \stemExtend <aes bes>4\( ~ \noFlag \stemExtend <g bes>8\) } \\
+    { <bes, d>4( <ees, ees>8) }
+  >> r8
   << { bes8 f g4 } \\ { <ees, ees>2 } >>
-  << { \noFlag \stemExtend bes8\noBeam \noFlag \stemExtend f
-       \stemExtend g4 } \\ { <ees, ees>2 } >>
+  <<
+    {
+      \noFlag \stemExtend bes8\noBeam \noFlag \stemExtend f
+      \stemExtend g4
+    } \\ { <ees, ees>2 }
+  >>
   aes,4 g,8 r8
-  << { <aes bes>4 <g bes>8\fermata } \\
-     { <f, d>4 <ees, ees>8\fermata} >> r8
+  <<
+    { <aes bes>4 <g bes>8\fermata } \\
+    { <f, d>4 <ees, ees>8\fermata}
+  >> r8
   <ees, ees>2
   <ees, ees>2
   <ees, ees>8 g, aes, bes,
@@ -476,14 +516,16 @@ pianoPartDown = {
   <des, des>4( <c, c>8\fermata) <b, fis>\fermata
   bes,8 r8 bes,8 r8
   <ees, ees>4 ees,8 r8
-				% Chorus - third and final time
+  % Chorus - third and final time
   <ees, ees>4\f <ees, ees>4
   <aes, ees>4 <aes, ees>4
   bes,,8 r8 bes, r8
   bes,4 <ees, ees>4
   <aes, aes>4 <aes, aes>4
-  << { \skip 8 * 3 \noFlag \stemExtend <g bes>8 } \\
-     { <g, g>4 <ees, ees>4 } >>
+  <<
+    { \skip 8 * 3 \noFlag \stemExtend <g bes>8 } \\
+    { <g, g>4 <ees, ees>4 }
+  >>
   bes,8 r8 bes,8 r8
   g,8 g,8\fermata << { \stemExtend g4 } \\ { ees,4 } >>
   aes,16 ees aes c' aes, ees aes c'
@@ -492,7 +534,7 @@ pianoPartDown = {
   <bes, aes>( <ees g>8) r8 \bar "|."
 }
 
-soloPoetry = \lyricmode {	   
+soloPoetry = \lyricmode {
   Oh! boat -- man haste! __ the twi -- light hour Is
   clo -- sing gen -- tly o'er the lea! The
   sun, whose se -- tting shuts the flow'r, His
@@ -537,17 +579,17 @@ soloPoetry = \lyricmode {
 }
 
 chorusPoetryAB = \lyricmode {
-    Heigh __ ho! ah heigh __ ho!
-    Heigh __ ho! ah heigh __ ho!
-    Heigh __ ho! ah heigh __ ho!
-    Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! ah heigh __ ho!
 }
 
 chorusPoetryC = \lyricmode {
-    Heigh __ ho! Dear one, ho!
-    Heigh __ ho! ah heigh __ ho!
-    Heigh __ ho! Dear one, ho!
-    Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! Dear one, ho!
+  Heigh __ ho! ah heigh __ ho!
+  Heigh __ ho! Dear one, ho!
+  Heigh __ ho! ah heigh __ ho!
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%
@@ -557,26 +599,26 @@ chorusPoetryC = \lyricmode {
 %%%%%%%%%%%%%%%%%%%%%%%
 \score {
   <<
-    
+
     \new Staff <<
       \context Voice = "solo" \with {
-	\consists Ambitus_engraver
+        \consists Ambitus_engraver
       } {
-	\set Staff.instrument = \markup { \center-align < "Solo" > }
-	\set Staff.instr = "solo"
-	\clef treble
-	\key ees \major
-	\autoBeamOff \dynamicUp
-	R2*7
-	\soloVerseA
-	\soloChorusA
-	R2*3
-	\soloVerseB
-	\soloChorusB
-	R2*3
-	\soloVerseC
-	\soloChorusC
-	R2*4
+        \set Staff.instrument = \markup { \center-align < "Solo" > }
+        \set Staff.instr = "solo"
+        \clef treble
+        \key ees \major
+        \autoBeamOff \dynamicUp
+        R2*7
+        \soloVerseA
+        \soloChorusA
+        R2*3
+        \soloVerseB
+        \soloChorusB
+        R2*3
+        \soloVerseC
+        \soloChorusC
+        R2*4
       }
       \context Lyrics = soloLyrics { s1 }
     >>
@@ -586,60 +628,60 @@ chorusPoetryC = \lyricmode {
     \context ChoirStaff = "chorus"  <<
 
       \context Voice = FirstTenor \with {
-	\consists Ambitus_engraver
+        \consists Ambitus_engraver
       } {
-	\set Staff.instrument = \markup { \center-align < "1st Tenor" > }
-	\set Staff.instr = "T. I"
-	\clef treble
-	\key ees \major
-	\autoBeamOff \dynamicUp
-	R2*24
-	\firstTenorAB
-	R2*16
-	\firstTenorAB
-	R2*16
-	\firstTenorC
-	R2*4
+        \set Staff.instrument = \markup { \center-align < "1st Tenor" > }
+        \set Staff.instr = "T. I"
+        \clef treble
+        \key ees \major
+        \autoBeamOff \dynamicUp
+        R2*24
+        \firstTenorAB
+        R2*16
+        \firstTenorAB
+        R2*16
+        \firstTenorC
+        R2*4
       }
       \context Lyrics = FirstTenorLyrics { s1 }
 
       \context Voice = SecondTenor \with {
-	\consists Ambitus_engraver
+        \consists Ambitus_engraver
       } {
-	\set Staff.instrument = \markup {
-	  \center-align < \caps { "Chorus" }
-			  "2nd Tenor" \caps { "Ad Libitum." } >
-	}
-	\set Staff.instr = "T. II"
-	\clef treble
-	\key ees \major
-	\autoBeamOff \dynamicUp
-	R2*24
-	\secondTenorAB
-	R2*16
-	\secondTenorAB
-	R2*16
-	\secondTenorC
-	R2*4
+        \set Staff.instrument = \markup {
+          \center-align < \caps { "Chorus" }
+          "2nd Tenor" \caps { "Ad Libitum." } >
+        }
+        \set Staff.instr = "T. II"
+        \clef treble
+        \key ees \major
+        \autoBeamOff \dynamicUp
+        R2*24
+        \secondTenorAB
+        R2*16
+        \secondTenorAB
+        R2*16
+        \secondTenorC
+        R2*4
       }
       \context Lyrics = SecondTenorLyrics { s1 }
-    
+
       \context Voice = Bass \with {
-	\consists Ambitus_engraver
+        \consists Ambitus_engraver
       } {
-	\set Staff.instrument = \markup { \center-align < "Bass" > }
-	\set Staff.instr = "B."
-	\clef bass
-	\key ees \major
-	\autoBeamOff \dynamicUp
-	R2*24
-	\bassAB
-	R2*16
-	\bassAB
-	R2*16      
-	\bassC
-	R2*4
-      }   
+        \set Staff.instrument = \markup { \center-align < "Bass" > }
+        \set Staff.instr = "B."
+        \clef bass
+        \key ees \major
+        \autoBeamOff \dynamicUp
+        R2*24
+        \bassAB
+        R2*16
+        \bassAB
+        R2*16
+        \bassC
+        R2*4
+      }
       \context Lyrics = BassLyrics { s1 }
 
     >>
@@ -660,26 +702,26 @@ chorusPoetryC = \lyricmode {
       \chorusPoetryC
     }
 
-% Define both piano staves before putting notes in them,
-% so that notes can cross over from one stave to the other:
+    % Define both piano staves before putting notes in them,
+    % so that notes can cross over from one stave to the other:
     \new PianoStaff \with {
       % Usually fix at #7 for piano staves, but need more space
       % for the many staff crossings, and for dynamics/articulations
       \override VerticalAlignment #'forced-distance = #9
     } <<
       \set PianoStaff.instrument = \markup {
-	\center-align < "Piano" "Forte." >
+        \center-align < "Piano" "Forte." >
       }
       \set PianoStaff.instr = "pf."
       \context Staff = "up" {
-	\skip 2 * 36
+        \skip 2 * 36
       }
       \context Staff = "down" {
-	\skip 2 * 36
+        \skip 2 * 36
       }
     >>
 
-% Now fill the upper staff of the piano part
+    % Now fill the upper staff of the piano part
     \context Staff = "up" \new Voice {
       \clef treble
       \key ees \major
@@ -687,7 +729,7 @@ chorusPoetryC = \lyricmode {
       \pianoPartUp
     }
 
-% And now fill the lower staff of the piano part
+    % And now fill the lower staff of the piano part
     \context Staff = "down" \context Voice = "downvoice"
     {
       \override DynamicText #'transparent = ##t

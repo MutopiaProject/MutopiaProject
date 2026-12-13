@@ -3,10 +3,12 @@
     \newStaffWithLyrics <<
       \global \voixHauteContre \includeNotes "amant"
     >> \includeLyrics "paroles"
-    \newStaff << \global \basse \includeNotes "basse"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \global \basse \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
-  \layout { 
+  \layout {
     indent = \noindent
     \context { \Staff \remove "Time_signature_engraver" }
   }

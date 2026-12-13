@@ -20,4 +20,3 @@ instrument = "Horn"
     << \outline \horn >>
   }
 }
-

@@ -15,7 +15,7 @@ RH= \relative c'' {
   \grace { a'32( b } a8)-.-3 r f-. \slashedGrace g8^3 f8(-2 e f)
   \grace { g32( a } g8)-.-3 r c,-. \grace { a'32( b } a8)-.-3 r c,-. |
   \grace { b'32( c } b8)-. r g-. \grace a8 \posSlurPriority g(-3 fis8-2 g-1) |
-  \grace { 
+  \grace {
     c32 d_\markup { \italic \small "cresc." }
   } c8(-3 a)-. f-.
   \set fingeringOrientations = #'(left)
@@ -136,12 +136,12 @@ Struktur= {
 dynamics = { }
 
 LH = {
-     <<
-      \new Voice = "first"
-      \relative c'
-      \LHI
-      \new Voice= "second"
-      \LHII
-      \new Voice \Struktur
-    >> 
+  <<
+    \new Voice = "first"
+    \relative c'
+    \LHI
+    \new Voice= "second"
+    \LHII
+    \new Voice \Struktur
+  >>
 }

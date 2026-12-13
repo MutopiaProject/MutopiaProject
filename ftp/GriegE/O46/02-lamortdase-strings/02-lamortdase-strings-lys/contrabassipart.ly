@@ -6,17 +6,17 @@
 \include "contrabassi.ly"
 
 \score {
-  << 
+  <<
     \new Staff = "contrabassi" \with {
       midiInstrument = #"contrabass"
       instrumentName = #"Contrabassi "
       shortInstrumentName = #"Cb. "
     } <<
-      \transposition c 
+      \transposition c
       \clef "bass"
       \new Voice = "contrabassi" \contrabassi
     >>
   >>
-\include "paper.ly"
-\include "midi.ly"
+  \include "paper.ly"
+  \include "midi.ly"
 }

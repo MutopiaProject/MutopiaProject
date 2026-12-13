@@ -75,4 +75,3 @@ mib2 do2 |
 fa2. mib4 |
 re4 mib4 fa4 fa,4 |
 sib,4. sib,8 la,8 sol,8 |
-

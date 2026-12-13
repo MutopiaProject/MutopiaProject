@@ -18,8 +18,10 @@ hornImA = \relative c'' {
       % instrument plays concert Middle-C
       \trCueWhile "flute1mA" "flute 8va" #UP af { s1*3 \voiceOne s2 }
       \cueWhile "violin1mA" "strings" #DOWN { s2 | s8.. }
-    } { R1*4 r8..
-  } >> f32\ff f2 r4 |
+    } {
+      R1*4 r8..
+    }
+  >> f32\ff f2 r4 |
   r8.. f32 f2 r4 |
   r8.. f32 f8. r16 r8.. f32 f8. r16 |
   R1*3
@@ -111,8 +113,10 @@ hornIImA = \relative c'' {
       % instrument plays concert Middle-C
       \trCueWhile "flute1mA" "flute 8va" #UP af { s1*3 \voiceOne s2 }
       \cueWhile "violin1mA" "strings" #DOWN { s2 | s8.. }
-    } { R1*4 r8..
-  } >> d32\ff d2 r4 |
+    } {
+      R1*4 r8..
+    }
+  >> d32\ff d2 r4 |
   r8.. d32 d2 r4 |
   r8.. d32 d8. r16 r8.. d32 d8. r16 |
   R1*3

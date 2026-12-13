@@ -39,14 +39,14 @@ global = {
 voice = \relative c {
   R1*5 |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   R1*3 |
   \repeat volta 3 {
     fis4\mf b a4.\> fis8\! |
     g8([ fis] e [ g ]) fis2 |
 
-      \barNumberCheck 11
+    \barNumberCheck 11
 
     e8([ cis]) fis4 e8([ d] cis) b8 |
     ais4( cis) fis2\> |
@@ -54,7 +54,7 @@ voice = \relative c {
     e8\<([ fis] g[ b] ais[ b]) cis4 |
     d8-.\f r cis-. r b-. r ais-. r |
 
-      \barNumberCheck 16
+    \barNumberCheck 16
 
     b2\> b8\! r r4 |
     R1*3 |
@@ -105,7 +105,7 @@ upper = \relative c' {
   r8 <dis fis b>4-- <dis fis b>8-. r <e g b>4-- <cis e b'>8-. |
   r <d? fis b>4-- <d fis b>8-. r <e fis b>4-- <e fis ais>8-. |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   r8 <b d fis>4-- <b dis fis>8-. r <b e g>4-- <b e g>8-. |
   r8 <b fis'>4-- <e fis>8-. r <d fis>4-- <cis fis>8-. |
@@ -113,7 +113,7 @@ upper = \relative c' {
   r8 <b d fis>4-- <d fis b>8-. r <a e' a>4-- <a d fis>8-. |
   r8 <g b g'>4-- <b g'>8-. r <b fis'>4-- <b fis'>8-. |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   r8 <b g'>4-- <b fis'>8-. r <b e>4-- <b eis>8-. |
   r8 <ais fis'>4-- <ais fis'>8-. r <ais cis fis>4-- <ais cis fis>8-. |
@@ -121,7 +121,7 @@ upper = \relative c' {
   r8 <cis g' b>4-- <cis g' b>8-. r <cis fis ais>4-- <fis ais cis>8-. |
   <fis b d>8-.[ r <e g cis>8-.] r <d fis b>8-.[ r <cis fis ais>8-.] r |
 
-    \barNumberCheck 16
+  \barNumberCheck 16
 
   b'4.( a!8 g fis e g) |
   r8 <b, d fis>4-- <b dis fis>8-. r <b e g>4-- <b e g>8-. |
@@ -137,7 +137,7 @@ lower = \relative c {
   b4.( a!8 g fis e g) |
   fis4. ( d8 e d cis d ) |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   b4.( a8 g fis e b) |
   \override Beam.positions = #'(2 . 2) d8-.[ r cis-.] r b-.[ r fis'-.] r \revert Beam.positions |
@@ -145,7 +145,7 @@ lower = \relative c {
   b2( cis4 d |
   e4 b8 cis d2) |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   e4( d cis cis, |
   fis4 cis' fis8 e d cis) |
@@ -153,7 +153,7 @@ lower = \relative c {
   e fis4 e) |
   d8-.[ r e-.] r fis-.[ r fis,-.] r |
 
-    \barNumberCheck 16
+  \barNumberCheck 16
 
   <b, b'>8 <d' fis b>4-- <d fis b>8-. <b, b'>8 <e' g b>4-- <e g b>8-. |
   b'4.( a8 g fis e b) |
@@ -168,11 +168,11 @@ dynamics = {
   s4. s8\> s4. s8\! |
   s1*2 |
 
-    \barNumberCheck 6
+  \barNumberCheck 6
 
   s1*5 |
 
-    \barNumberCheck 11
+  \barNumberCheck 11
 
   s1 |
   s2 s8\> s4 s8\! |
@@ -180,7 +180,7 @@ dynamics = {
   s8\< s2.. |
   s8-\tweak X-offset #-0.25 \mf s4. s8\> s4 s8\! |
 
-    \barNumberCheck 16
+  \barNumberCheck 16
 
   s4.\mf s8\> s4. s8\! |
   s1 |

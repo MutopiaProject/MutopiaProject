@@ -15,15 +15,18 @@
       >>\includeLyrics "paroles"
     >>
     \new StaffGroup <<
-      \newStaff << 
+      \newStaff <<
         \global \includeNotes "violons"
-        \instrumentName \markup Violons >>
+        \instrumentName \markup Violons
+      >>
       \newStaff <<
         \global \includeNotes "haute-contre-taille"
-        \instrumentName \markup \instruments { "Haute-contre" "et taille" } >>
+        \instrumentName \markup \instruments { "Haute-contre" "et taille" }
+      >>
       \newStaff <<
         \global \includeNotes "basse"
-        \instrumentName \markup \instruments { Basse Continue } >>
+        \instrumentName \markup \instruments { Basse Continue }
+      >>
     >>
   >>
   \layout {

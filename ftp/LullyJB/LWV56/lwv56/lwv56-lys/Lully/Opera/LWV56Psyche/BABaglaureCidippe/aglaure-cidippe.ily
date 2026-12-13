@@ -1,4 +1,4 @@
-\aglaureMark { 
+\aglaureMark {
   r4 r8 sol'8 si'4 r8 si'8 |
   do''4 r8 la'8 re''8 re''8 re''8 re''8 |
   si'4 si'8 si'16 re''16 sol'8. sol'16 sol'16 fa'16 fa'16 mi'16 |
@@ -6,13 +6,13 @@
   la'4 la'4 re''8 re''16 re''16 la'8 si'8 |
   do''4 do''8 mi''8 do''4 do''8 si'8 |
   si'8 r16 si'16 mi''8 mi''16 mi''16 dod''8 dod''16 re''16 |
-  re''4 re''8 
+  re''4 re''8
 }
 \cidippeMark {
- la'8 fad'8 fad'16 fad'16 sol'8 sol'16 la'16 |
- si'4 si'8 si'8 do''8 do''8 do''8 do''16 si'16 |
- do''8 r16 mi''16 mi''16 mi''16 mi''16 sol''16 do''8 do''16 do''16 do''8 do''16 si'16 |
- si'4 si'4
+  la'8 fad'8 fad'16 fad'16 sol'8 sol'16 la'16 |
+  si'4 si'8 si'8 do''8 do''8 do''8 do''16 si'16 |
+  do''8 r16 mi''16 mi''16 mi''16 mi''16 sol''16 do''8 do''16 do''16 do''8 do''16 si'16 |
+  si'4 si'4
 }
 \aglaureMark {
   r8 si'8 si'8 si'8 |

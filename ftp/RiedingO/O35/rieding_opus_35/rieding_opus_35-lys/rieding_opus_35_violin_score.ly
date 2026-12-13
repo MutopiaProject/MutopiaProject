@@ -5,43 +5,42 @@
 
 
 \score {
- <<
+  <<
 
- \new Staff = "one" {
- \violinOne
- }
+    \new Staff = "one" {
+      \violinOne
+    }
 
- >>
+  >>
 
- \layout { }
- \midi { }
+  \layout { }
+  \midi { }
 }
 
 \score {
-    
- <<
 
- \new Staff = "two" {
- \violinTwo
- }
+  <<
 
- >>
+    \new Staff = "two" {
+      \violinTwo
+    }
 
- \layout { }
- \midi { }
+  >>
+
+  \layout { }
+  \midi { }
 }
 
 \score {
-    
- <<
 
- \new Staff = "three" {
- \violinThree
- }
+  <<
 
- >>
+    \new Staff = "three" {
+      \violinThree
+    }
 
- \layout { }
- \midi { }
+  >>
+
+  \layout { }
+  \midi { }
 }
-

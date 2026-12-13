@@ -34,4 +34,3 @@ koppThirtySeven = \relative c'
   c( e) g,-. b-. c( e) e,-. f-. g( c) c,-. d-. e( g) g,-. b-. |
   c( e) g, b c( e) g, b c4 r | \bar "|."
 }
-

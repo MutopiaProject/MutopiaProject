@@ -38,7 +38,7 @@ r4 r8 re'8 re'8 mi'8 |
 fa'4 r8 fa'8 re'8 re'8 mib'8 mib'8 |
 do'4 r8 fa'8 re'8 re'8 mib'8 fa'8 |
 sol'8 sol'8 do'8. do'16 do'8 fa'8 |
-re'4 re'4 r2 
+re'4 re'4 r2
 R2.*3 |
 r4 r8 la8 sib8 do'8 re'8 sol'8 |
 mi'8 mi'8 mi'8. sol'16 do'8 fa'8 |

@@ -5,5 +5,5 @@ ne vien -- dront plus vous trou -- bler.
 
 Le plus grand des hé -- ros
 vous re -- çoit dans son em -- pi -- "re :"
-que tout l'u -- ni -- vers ad -- mi -- re 
+que tout l'u -- ni -- vers ad -- mi -- re
 l'au -- teur d'un si doux re -- pos.

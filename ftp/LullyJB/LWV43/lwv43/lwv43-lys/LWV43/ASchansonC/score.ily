@@ -5,7 +5,7 @@
       \scoreInit \global
       \voixHauteContre \includeNotes "haute-contre"
     >>  \includeLyrics "haute-contre-paroles"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixTaille \includeNotes "taille"
     >>  \includeLyrics "taille-paroles"
@@ -15,7 +15,7 @@
     >> \includeLyrics "basse-paroles"
     \newStaff << \global \basse \includeNotes "basse" >>
   >>
-  \layout { 
+  \layout {
     indent = \noindent
     #(define tweak-key (*current-piece*))
   }

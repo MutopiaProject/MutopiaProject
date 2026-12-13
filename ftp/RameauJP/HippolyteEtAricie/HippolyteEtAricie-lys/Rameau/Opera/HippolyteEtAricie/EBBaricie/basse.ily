@@ -4,4 +4,4 @@ r2 r4 do |
 sol,2 mi, |
 la, sol, |
 fad, mi, |
-re,4 
+re,4

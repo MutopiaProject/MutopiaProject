@@ -13,13 +13,13 @@
         >>
       >>
       \instrStaff \markup "Oboe." <<
-        \keepWithTag #'() \global 
+        \keepWithTag #'() \global
         \clef treble \includeNotes #"oboe"
       >>
       \lyricStaff \markup "Cleopatra." <<
         \keepWithTag #'cleopatra \global
-        \cleopatra \includeNotes #"cleopatra" 
-      >> \includeLyrics #"cleopatra-lyrics" 
+        \cleopatra \includeNotes #"cleopatra"
+      >> \includeLyrics #"cleopatra-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \scoreInit
@@ -33,5 +33,5 @@
 }
 
 \markup \large \fill-line {
- "(Mentre Cleopatra vuol partire, vien ritenuta da Nireno.)"
+  "(Mentre Cleopatra vuol partire, vien ritenuta da Nireno.)"
 }

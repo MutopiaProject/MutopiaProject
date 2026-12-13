@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarone = \relative c'' {
- \set Staff.instrumentName = "Gtr1 "
- \repeat volta 1 {
+guitarone = \relative c'' {
+  \set Staff.instrumentName = "Gtr1 "
+  \repeat volta 1 {
     \tempo "Alla Breve"
     R1 | % 1
     R1 | % 2
@@ -20,9 +20,9 @@
     d,2 g ~ | % 14
     g4 fis e2 | % 15
     d1 | % 16
- }
-  
- \repeat volta 1 {
+  }
+
+  \repeat volta 1 {
     r2 \TUpc a2 ~ | % 17
     a4 g8 [ fis ] g4 b | % 18
     \TUpo e,1 ~ | % 19
@@ -39,6 +39,5 @@
     a,2 ~ a8 [ e' d e ] | % 30
     a,4 d2 c4 ~ | % 31
     c4 b8 [ a ] b2 | % 32
- }
+  }
 }
-

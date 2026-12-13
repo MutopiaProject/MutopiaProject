@@ -32,5 +32,5 @@ r4 la'-"fort" sib' |
 sib'4. sib8 do' re' |
 mib'4 re' re' |
 do' do'2 |
-sib4 
-sib2 
+sib4
+sib2

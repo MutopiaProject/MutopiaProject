@@ -8,4 +8,4 @@ r2 re''8 do'' |
 si'4 la'4. si'8 |
 do''4 do'' do'' |
 si' si'4. do''8 |
-la'4 fad' 
+la'4 fad'

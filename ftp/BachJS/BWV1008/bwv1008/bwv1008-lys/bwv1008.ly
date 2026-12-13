@@ -11,58 +11,65 @@
 \include "parts/bwv-1008-6.ily"
 
 \paper {
-	ragged-last-bottom = ##f
-	%ragged-bottom = ##t
+  ragged-last-bottom = ##f
+  %ragged-bottom = ##t
 }
 
 \book {
 
-\score { { \clef "bass" \transpose c c, { \prelude } }
-	\layout { }
-	\header { piece = "Prélude" }
-	\midi {}
-}
-%\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \prelude } }
+    \layout { }
+    \header { piece = "Prélude" }
+    \midi {}
+  }
+  %\pageBreak
 
-\score { { \clef "bass" \transpose c c, { \allemande } }
-	\layout { } %system-count = #11
-	\header { piece = "Allemande" }
-	\midi {}
-}
-%\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \allemande } }
+    \layout { } %system-count = #11
+    \header { piece = "Allemande" }
+    \midi {}
+  }
+  %\pageBreak
 
-\score { { \clef "bass" \transpose c c, { \courante } }
-	\layout { }
-	\header { piece = "Courante" }
-	\midi {}
-}
-%\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \courante } }
+    \layout { }
+    \header { piece = "Courante" }
+    \midi {}
+  }
+  %\pageBreak
 
-\score { { \clef "bass" \transpose c c, { \sarabande } }
-	\layout {  } %system-count = #5
-	\header { piece = "Sarabande" }
-	\midi {}
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \sarabande } }
+    \layout {  } %system-count = #5
+    \header { piece = "Sarabande" }
+    \midi {}
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \menuetI } }
-	\layout { }
-	\header { piece = "Menuet 1" }
-	\midi { \tempo 4 = 140}
-}
-%\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \menuetI } }
+    \layout { }
+    \header { piece = "Menuet 1" }
+    \midi { \tempo 4 = 140}
+  }
+  %\pageBreak
 
-\score { { \clef "bass" \transpose c c, { \menuetII } }
-	\layout { }
-	\header { piece = "Menuet 2" }
-	\midi { \tempo 4 = 140}
-}
-\pageBreak
+  \score {
+    { \clef "bass" \transpose c c, { \menuetII } }
+    \layout { }
+    \header { piece = "Menuet 2" }
+    \midi { \tempo 4 = 140}
+  }
+  \pageBreak
 
-\score { { \clef "bass" \transpose c c, { \gigue } }
-	\layout { }
-	\header { piece = "Gigue" }
-	\midi {\tempo 8 = 160}
-}
+  \score {
+    { \clef "bass" \transpose c c, { \gigue } }
+    \layout { }
+    \header { piece = "Gigue" }
+    \midi {\tempo 8 = 160}
+  }
 
 }

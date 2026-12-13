@@ -15,7 +15,7 @@ fakeThreeFour = {
 }
 
 parenFiveFour = \markup {
-  \concat \normal-text { 
+  \concat \normal-text {
     \fontsize #5 \lower #1.25 "("
     \override #'(baseline-skip . 0) \column { \number 5 \number 4 }
     \fontsize #5 \lower #1.25 ")"
@@ -44,30 +44,30 @@ octaveNeutral = \ottava #0
 
 %-- Custom Spanners
 #(define (text-spanner-start-stop mus)
-    (let ((elts (ly:music-property mus 'elements)))
-    (make-music 'SequentialMusic 'elements 
-       (append  
-          (list (make-music 'TextSpanEvent 'span-direction -1))
-          (reverse (cdr (reverse elts)))
-          (list (make-music 'TextSpanEvent 'span-direction 1))
-          (list (last elts))))))
+   (let ((elts (ly:music-property mus 'elements)))
+     (make-music 'SequentialMusic 'elements
+                 (append
+                  (list (make-music 'TextSpanEvent 'span-direction -1))
+                  (reverse (cdr (reverse elts)))
+                  (list (make-music 'TextSpanEvent 'span-direction 1))
+                  (list (last elts))))))
 
 stringSpanner =
 #(define-music-function (parser location left music)(string? ly:music?)
-  #{
+   #{
      \override TextSpanner.bound-details.left.text = $left
-     \override TextSpanner.bound-details.right.text = 
-         \markup { \musicglyph #"scripts.caesura.straight" }
+     \override TextSpanner.bound-details.right.text =
+     \markup { \musicglyph #"scripts.caesura.straight" }
      $(text-spanner-start-stop music)
-  #})
+   #})
 %-- End Spanners
 
 %-- Shape function for Laissez Vibrer ties on chords
 %-- Usage: \shapeLVTieColumn #'( (shape-offsets) [(shape-offsets) ...] )
-%--        shape-offsets = (left-end-point) 
+%--        shape-offsets = (left-end-point)
 %--                        (first-curve-point)
 %--                        (second-curve-point)
-%--                        (right-end-point) 
+%--                        (right-end-point)
 %--        left-end-point = x-offset . y-offset
 %--        others...      = the same
 shapeLVTieColumn =
@@ -82,25 +82,25 @@ shapeLVTieColumn =
                    (map
                     (lambda (x y) (coord-translate x y))
                     (ly:tie::calc-control-points tie)
-                    offsets))) 
+                    offsets)))
            ties all-offsets)))
    #})
 
 shapeLVTieOne = \shapeLVTieColumn #' (
-                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
-                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
-                       )
+                                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
+                                       ((1 . 0) (2 . 0) (3 . 0) (4 . 0))
+                                       )
 
 shapeSlurOne = \shape #'((0 . 0) (3 . 0) (5 . 0) (8 . 3.75)) Slur
 shapeTieOne = \shape #'((0 . 0) (-0.25 . 0) (-0.75 . 0) (-1 . 0)) Tie
 shapeSlurTwo = \shape #'(
                           ((0 . 0) (0 . 0.33) (0 . 0.67) (0 . 1))
-                          ((0 . 2) (0 . 1) (0 . 0.5) (0 . 0)) 
-                        ) Slur
+                          ((0 . 2) (0 . 1) (0 . 0.5) (0 . 0))
+                          ) Slur
 shapeSlurThree = \shape #'(
                             ((0 . 0) (0.67 . 1.33) (1.33 . 2.67) (2 . 4))
-                            ((0.5 . 2) (0.25 . 1) (0 . 0.5) (0 . 0)) 
-                          ) Slur
+                            ((0.5 . 2) (0.25 . 1) (0 . 0.5) (0 . 0))
+                            ) Slur
 
 subgroupByEights = {
   \set subdivideBeams = ##t

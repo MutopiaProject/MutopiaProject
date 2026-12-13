@@ -10,7 +10,7 @@ la nom -- maient une au -- tre Ve -- nus
 sur la di -- vi -- ni -- té c'é -- tait trop en -- tre -- pren -- dre.
 %% Aglaure
 Ils en sont tous as -- sez pu -- nis
-par les maux in -- fi -- nis 
+par les maux in -- fi -- nis
 que du ser -- pent nous a cau -- sé la ra -- ge.
 %% Cidippe
 Ne son -- geons plus a nos mal -- heurs pas -- sés
@@ -27,20 +27,20 @@ on goû -- te les a -- van -- ta -- ges.
 Tout suc -- cède à nos dé -- sirs
 si des ri -- gueurs in -- hu -- mai -- nes
 nous ont cau -- sé des sou -- pirs "- pirs"
-on ne con -- naît les plai -- sirs 
+on ne con -- naît les plai -- sirs
 qu'a -- près l'é -- preu -- ve des pei -- nes
-on ne con -- naît les plai -- sirs 
+on ne con -- naît les plai -- sirs
 qu'a -- près l'é -- preu -- ve des pei -- nes.
 %% Aglaure
 Mais d'où vient qu'a -- vec tant d'at -- traits
-Psy -- ché n'ai -- ma ja -- mais 
+Psy -- ché n'ai -- ma ja -- mais
 qui bra -- ve trop l'a -- mour doit crain -- dre sa co -- lè -- re.
 %% Cidippe
-Il est un fa -- tal mo -- ment 
-où l'o -- sier le plus sé -- vè -- re 
+Il est un fa -- tal mo -- ment
+où l'o -- sier le plus sé -- vè -- re
 se rend aux vœux d'un a -- mant il "- mant"
 et plus la bel -- le dif -- fè -- re
 plus elle ai -- me ten -- dre -- ment
 et plus la bel -- le dif -- fè -- re
-plus elle ai -- me 
+plus elle ai -- me
 plus elle ai -- me ten -- dre -- ment.

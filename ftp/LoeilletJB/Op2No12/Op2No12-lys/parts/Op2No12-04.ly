@@ -14,4 +14,3 @@ thisTempo =      \thisTempoMovIV
 thisTocLabel =   \label \thisLabelMovIV
 \include "../04/music.ily"
 \bookpart { \include "../common/conductor-staff.ily" }
-

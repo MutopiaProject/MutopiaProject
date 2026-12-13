@@ -123,8 +123,8 @@ fluteOneMvtIII = \relative c'''
     c2 c4 |
     c( aes g |
     f-.) r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      f'\pDolce |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    f'\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
     ees a, c |
@@ -181,7 +181,7 @@ fluteOneMvtIII = \relative c'''
   ees( f8 ees d c) |
   bes2. |
   aes\sf |
-  g4( bes) g-. 
+  g4( bes) g-.
   f( bes) f-. |
   ees-. g-. bes-. |
   \repeat unfold 3 {bes2.} |
@@ -246,4 +246,3 @@ fluteOneMvtIII = \relative c'''
   ees\ff r r |
   R2.^\fermataMarkup |
 }
-

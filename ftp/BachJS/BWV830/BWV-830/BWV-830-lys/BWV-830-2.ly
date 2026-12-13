@@ -17,8 +17,8 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2008/07/30-1497"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/07/30-1497"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "english.ly"
@@ -39,44 +39,52 @@ sn = { \stemNeutral }
 
 % Beam Count function
 beams = #(define-music-function (parser location left right) (integer? integer?)
-#{
-\set stemLeftBeamCount  = #$left
-\set stemRightBeamCount = #$right   
-#})
+           #{
+             \set stemLeftBeamCount  = #$left
+             \set stemRightBeamCount = #$right
+           #})
 
 longStem = #(define-music-function (parser location length) (number?)
-#{
-  \once \override Stem #'length = #$length
-#})
+              #{
+                \once \override Stem #'length = #$length
+              #})
 
 
 upper = \relative e''
 {
-  \clef treble 
+  \clef treble
   \key e \minor
 
   \repeat volta 2
   {
     \partial 8 r16 g |
 
-    << { g8[ ~ g32 fs e ds] } \\ { b8 s8 } \\ { e8 s8 } >> 
+    << { g8[ ~ g32 fs e ds] } \\ { b8 s8 } \\ { e8 s8 } >>
     e8[ ~ e32 d c b]
     c8[ ~ c32 b a gs]
     a16.[ c32 fs,16. a32] | % 1
 
-    ds,8[ ~ ds32 c' b a]  fs'16.[ a,32 b16. fs32]  g8 fs16 e << { <b'>8. \arpeggio b16 } \\
-								{ <e,>8. \arpeggio     } \\ 
-								{  g  8.	       } >> | % 2
+    ds,8[ ~ ds32 c' b a]  fs'16.[ a,32 b16. fs32]  g8 fs16 e <<
+      { <b'>8. \arpeggio b16 } \\
+      { <e,>8. \arpeggio     } \\
+      {  g  8.	       }
+    >> | % 2
 
-    b16.[ fs32 g16. e32]  << { <c'>8. \arpeggio c16 } \\
-			     { <e,>8. \arpeggio	    } \\
-			     {  a  8.		    } >>  c16.[ g32 a16. fs32]  << { <d' >8. \arpeggio d16 } \\
-										   { <fs,>8. \arpeggio	   } \\
-										   {  b   8.		   } >> | % 3
+    b16.[ fs32 g16. e32]  <<
+      { <c'>8. \arpeggio c16 } \\
+      { <e,>8. \arpeggio	    } \\
+      {  a  8.		    }
+    >>  c16.[ g32 a16. fs32]  <<
+      { <d' >8. \arpeggio d16 } \\
+      { <fs,>8. \arpeggio	   } \\
+      {  b   8.		   }
+    >> | % 3
 
-    << { <d >8[ \arpeggio ~ d32 f e d]  b'16.[ d,32 e16. b32]  c8 b16 a  e'8. e16 } \\
-       {  e, 8									  } \\
-       {  b' 8									  } >> | % 4
+    <<
+      { <d >8[ \arpeggio ~ d32 f e d]  b'16.[ d,32 e16. b32]  c8 b16 a  e'8. e16 } \\
+      {  e, 8									  } \\
+      {  b' 8									  }
+    >> | % 4
 
     \su e16[ ds32 cs ds e fs g]  a16.[ c,32 b16. fs'32]  g16.[ b,32 as16. e'32]  fs16.[ a,32 gs16. d'32] \sn | % 5
 
@@ -84,7 +92,7 @@ upper = \relative e''
 
     g'16[ fs32 e as16 gs32 fs]  b16[ a32 g fs e d cs]  d32[ cs b as b16. es,32]  fs16.[ b32 cs!16. as!32] | % 7
 
-    << { as8[( b]) } \\ { e,8[ ds] } >> s4 
+    << { as8[( b]) } \\ { e,8[ ds] } >> s4
 
     <<
       % The source notates these four notes as dotted quarters.
@@ -93,31 +101,35 @@ upper = \relative e''
       { b''4.    	} \\ { } \\
       { s16 fs4  	} \\ { } \\
       { s16 s32 ds4     } \\ { } \\
-      { s16 s32 s32 b4  } 
-    >> 
+      { s16 s32 s32 b4  }
+    >>
   }
 
   \repeat volta 2
   {
     << { r16 fs' } >> | % 8
 
-    << { fs8[ ~ fs32 e ds! cs] } \\ 
-       { b8 		       } \\ 
-       { ds8		       } >>  ds8[ ~ ds32 c b a]  b16.[ fs32 a16. c32]  e32[ ds! cs b a'16. fs32] | % 9
+    <<
+      { fs8[ ~ fs32 e ds! cs] } \\
+      { b8 		       } \\
+      { ds8		       }
+    >>  ds8[ ~ ds32 c b a]  b16.[ fs32 a16. c32]  e32[ ds! cs b a'16. fs32] | % 9
 
-    << { g4 ~                    g32[ b a  g fs e d         c] } \\
-       { r32 e[ d! c! b a g fs]  e  [ g fs e d  c b \bc \su a] } >>  d'[ f e d b'16. c32]  gs8. \trill fs32 gs | % 10
+    <<
+      { g4 ~                    g32[ b a  g fs e d         c] } \\
+      { r32 e[ d! c! b a g fs]  e  [ g fs e d  c b \bc \su a] }
+    >>  d'[ f e d b'16. c32]  gs8. \trill fs32 gs | % 10
 
     a16[ a,32 b b16 \prall a32 b]  c16[ b32 a b c d e]  f16.[ a,32 gs16. d'32]  e16.[ g,32 fs!16. cs'32] | % 11
 
     d16.[ f,32 e16. b'32]  c!16.[ e,32 ds16. a'32]  b16.[ d,32 cs16. gs'32]  a16.[ c,32 b16. fs'32] | % 12
 
-    \su a16 gs fs e  
-    d'8. e16  
+    \su a16 gs fs e
+    d'8. e16
 
     % The source does not show a triplet for the three 64th notes,
     % and it aligns the e over the g in the left hand.
-    c16.[ \times 2/3 { f64 e d } gs16. a32]  
+    c16.[ \times 2/3 { f64 e d } gs16. a32]
 
     % The stem on the gs4 runs through the dot on the b8.
     % This will be fixed in Lilypond 2.11, so I didn't try to fix it here.
@@ -131,7 +143,7 @@ upper = \relative e''
 
     ds,16[ fs32 a c16 b32 a]  fs'8.[ fs16]  fs16[ b,32 cs ds16 cs32 b]  g'16.[ e32 ds16. e32] | % 17
 
-    a,16[ ds32 e fs16 e32 ds]  a'16.[ e32 ds16. e32]  b16[ e32 fs g16 fs32 e]  
+    a,16[ ds32 e fs16 e32 ds]  a'16.[ e32 ds16. e32]  b16[ e32 fs g16 fs32 e]
 
     % The source has b'8. , which is obviously wrong.
     b'16.[ \beams #2 #3 a32 \beams #3 #3 g fs e d] | % 18
@@ -139,13 +151,13 @@ upper = \relative e''
     c16[ b32 a ds16 cs32 b]  fs'32[ e ds! cs! b a g fs]  g[ fs e ds e16. as,32]  b16.[ e32 fs16. ds!32] | % 19
 
     ds8 e s4 <<
-    	       % Again, the source notates all these as dotted quarters.
-    	       \override Staff.NoteCollision #'merge-differently-dotted = ##t
-    	       { e'4.    	} \\ { } \\
-    	       { s16 b4 	} \\ { } \\
-    	       { s16 s32 g4     } \\ { } \\
-    	       { s16 s32 s32 e4 } 
-    	     >> % 20
+      % Again, the source notates all these as dotted quarters.
+      \override Staff.NoteCollision #'merge-differently-dotted = ##t
+      { e'4.    	} \\ { } \\
+      { s16 b4 	} \\ { } \\
+      { s16 s32 g4     } \\ { } \\
+      { s16 s32 s32 e4 }
+    >> % 20
   }
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
@@ -161,20 +173,30 @@ lower =
   \repeat volta 2
   {
     \partial 8 r8 |
-    << { r8 fs g gs a b c' a } \\
-       { e1 ~                } >> | % 1
+    <<
+      { r8 fs g gs a b c' a } \\
+      { e1 ~                }
+    >> | % 1
 
-    << { f2          e8     s8            s4                } \\
-       { e8 e ds b,  e,8[ ~ e,32 b, c d]  e8[ ~ e32 d c b,] } >> | % 2
+    <<
+      { f2          e8     s8            s4                } \\
+      { e8 e ds b,  e,8[ ~ e,32 b, c d]  e8[ ~ e32 d c b,] }
+    >> | % 2
 
-    << { \longStem #8
-	 g8    s8           s4  		  \longStem #8
-	 					  d'8 					      } \\
-       { c8[ ~ c32 e fs g]  a16.[ c'32 e16. g32]  fs8[ ~ fs32 e d c]  b,16.[ fs,32 d16. b,32] } \\
-       { e8    s8	    s4			  a8					      } >> | % 3
+    <<
+      {
+        \longStem #8
+        g8    s8           s4  		  \longStem #8
+        d'8
+      } \\
+      { c8[ ~ c32 e fs g]  a16.[ c'32 e16. g32]  fs8[ ~ fs32 e d c]  b,16.[ fs,32 d16. b,32] } \\
+      { e8    s8	    s4			  a8					      }
+    >> | % 3
 
-    << { b4 											       } \\
-       { gs4 \arpeggio ~ gs8 ~ gs32 e fs gs  a16[ \tc b32 c' d' e' fs'! gs']  a'16.[ fs'32 g'16. e'32] } >> | % 4
+    <<
+      { b4 											       } \\
+      { gs4 \arpeggio ~ gs8 ~ gs32 e fs gs  a16[ \tc b32 c' d' e' fs'! gs']  a'16.[ fs'32 g'16. e'32] }
+    >> | % 4
 
     \tc \sd fs'8 e' ds' b  e' cs' d' \bc \su b \sn | % 5
 
@@ -207,15 +229,19 @@ lower =
     d'8[ ~ d'32 c' b a]  g8[ ~ g32 g, a, b,]  c8[ ~ c32 b, a, g,]  fs,8[ ~ fs,32 fs g a] | % 16
 
     b4 ~  b16[ a32 g a16 g32 fs]  g16[ fs32 e fs16 e32 ds]  e16[ g32 b c'8] ~ | % 17
-    
+
     c'16.[ b32 a16. c'32]  fs16[ a32 c' fs'8] ~ fs'16.[ e'32 ds'16. e'32]  g16[ b32 ds'! e'8] ~ | % 18
 
-    e'16.[ c'32 a16. fs32]  ds8.[ b,16]  << { e8. fs16 g8 a } \\
-					    { e8  c    b,4  } >> | % 19
+    e'16.[ c'32 a16. fs32]  ds8.[ b,16]  <<
+      { e8. fs16 g8 a } \\
+      { e8  c    b,4  }
+    >> | % 19
 
 
-    << { a8[   g]           } \\
-       { e,8 ~ e,16 g,32 b, } >> e16[ g32 b \tc e'16 g'32 b']  e''16[ b'32 g' e'16 \bc b32 g]  e8 % 20
+    <<
+      { a8[   g]           } \\
+      { e,8 ~ e,16 g,32 b, }
+    >> e16[ g32 b \tc e'16 g'32 b']  e''16[ b'32 g' e'16 \bc b32 g]  e8 % 20
   }
 
   \override Staff.RehearsalMark #'direction = #-1
@@ -223,23 +249,23 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \set PianoStaff.connectArpeggios = ##t
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  
-  \layout 
+
+  \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
@@ -248,4 +274,3 @@ lower =
   \header { piece = "2. Allemande" }
   \midi   { }
 }
-

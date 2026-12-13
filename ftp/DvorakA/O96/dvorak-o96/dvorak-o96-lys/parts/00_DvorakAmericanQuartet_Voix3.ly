@@ -5,8 +5,8 @@
 #(set-global-staff-size 19)
 
 \paper {
-	ragged-last-bottom = ##f
-	ragged-bottom = ##f
+  ragged-last-bottom = ##f
+  ragged-bottom = ##f
 }
 %-----------------------------------------------------------------------
 \layout {
@@ -23,76 +23,76 @@
 %#######################################################################
 \book{
   \include "../header.ily"
-	\score {
-		{
-			\new Staff << \globalMvtUn \MvtUnVoixTrois >>
-		}
-		\header {
-			%breakbefore = ##t
-			piece = \markup {
-				\fill-line {
-					\fontsize #5
-					I
-				}
-			}
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtDeux \MvtDeuxVoixTrois >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \markup {
-				\fill-line {
-					\fontsize #5
-					II
-				}
-			}
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtTrois \MvtTroisVoixTrois >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \markup {
-				\fill-line {
-					\fontsize #5
-					III
-				}
-			}
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtQuatre \MvtQuatreVoixTrois >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \markup {
-				\fill-line {
-					\fontsize #5
-					IV
-				}
-			}
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
+  \score {
+    {
+      \new Staff << \globalMvtUn \MvtUnVoixTrois >>
+    }
+    \header {
+      %breakbefore = ##t
+      piece = \markup {
+        \fill-line {
+          \fontsize #5
+          I
+        }
+      }
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtDeux \MvtDeuxVoixTrois >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \markup {
+        \fill-line {
+          \fontsize #5
+          II
+        }
+      }
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtTrois \MvtTroisVoixTrois >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \markup {
+        \fill-line {
+          \fontsize #5
+          III
+        }
+      }
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtQuatre \MvtQuatreVoixTrois >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \markup {
+        \fill-line {
+          \fontsize #5
+          IV
+        }
+      }
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
 }

@@ -134,4 +134,3 @@ bassMvtII = \relative c
   a a a d,4 r8 |
   d fis a d,4 r8 |
 }
-

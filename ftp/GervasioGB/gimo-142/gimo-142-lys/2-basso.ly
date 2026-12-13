@@ -35,4 +35,3 @@ IIBasso =  \relative c' {
   %71
   c,4 r8 d4 r8 | g,4. r4 r8 | c4 r8 d4 r8 | g,4. \bar "|."
 }
-

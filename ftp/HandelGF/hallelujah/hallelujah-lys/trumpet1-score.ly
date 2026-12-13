@@ -5,5 +5,5 @@
   <<
     \context Staff=Trumpeti \trumpetI
   >>
-  
+
 }

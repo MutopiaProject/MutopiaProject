@@ -371,4 +371,3 @@ bassoonTwoMvtI = \relative c
   bes-. bes-.\ff \repeat unfold 10{bes-.} |
   ees4 r r | ees r r | ees r r | \bar "|."
 }
-

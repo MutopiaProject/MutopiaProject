@@ -14,5 +14,3 @@ fa''4. la''8 re'''2 ~|
 re'''2. re'''8 dod''' |
 \appoggiatura dod''' re'''1 |
 R1*3 |
-
-

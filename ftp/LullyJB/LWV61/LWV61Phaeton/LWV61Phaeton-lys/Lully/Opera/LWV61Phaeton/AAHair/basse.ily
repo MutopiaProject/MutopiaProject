@@ -24,4 +24,4 @@ sol2 do8 do re mi |
 fa2. fa4 |
 fa2 mi4. mi8 |
 re4 do sol sol, |
-do2 ~ do4. 
+do2 ~ do4.

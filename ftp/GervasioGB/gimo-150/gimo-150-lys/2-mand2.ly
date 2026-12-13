@@ -5,7 +5,7 @@ IIMandII =  \relative c'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \key g\major
   \time 2/2
-%page 18
+  %page 18
   \partial 4 b4 |
   b4 g16 fis g a \times 2/3 { b8[ b b]  b[ b b]} |
   c4 c16 b c d \times 2/3 { e8[ e e]  e[ d c]} |
@@ -22,8 +22,8 @@ IIMandII =  \relative c'' {
   \times 2/3 { d8[ fis' d]  d[ a a]  a[ fis fis]  fis[ d d]} |
   %12
   d2
-%page 19
-    r4 fis'4 |
+  %page 19
+  r4 fis'4 |
   fis d16 cis d e \times 2/3 { fis8[ fis fis]  fis[ fis fis]} |
   g4 g,16 fis g a \times 2/3 { b8[ b b]  b[ a g]} |
   fis4 d'16 cis d e \times 2/3 { fis8[ fis fis]  fis[ e d]} |

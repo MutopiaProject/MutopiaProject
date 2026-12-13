@@ -2,10 +2,10 @@
 \version "2.19.80"
 
 \header {
-    \include "../header.ly"
-    filename = "violin2.ly"
-    instrument = "Violin II"
-    head = "Violin II"
+  \include "../header.ly"
+  filename = "violin2.ly"
+  instrument = "Violin II"
+  head = "Violin II"
 }
 
 \paper {
@@ -22,7 +22,7 @@
 \book {
   % 1st movement
   \score {
-     \context Voice = ViolinII {
+    \context Voice = ViolinII {
       \set Staff.midiInstrument="violin"
       \set Score.skipBars = ##t
       << \FirstMovementMarks \SecondViolinFirstMovementTiming \SecondViolinFirstMovement  >>
@@ -30,7 +30,7 @@
   }
   % 2nd movement
   \score {
-     \context Voice = ViolinII {
+    \context Voice = ViolinII {
       \set Staff.midiInstrument="violin"
       \set Score.skipBars = ##t
       << \SecondMovementMarks \SecondViolinSecondMovementTiming \SecondViolinSecondMovement  >>
@@ -38,7 +38,7 @@
   }
   % 3rd movement
   \score {
-     \context Voice = ViolinII {
+    \context Voice = ViolinII {
       \set Staff.midiInstrument="violin"
       \set Score.skipBars = ##t
       << \ThirdMovementMarks \SecondViolinThirdMovementTiming \SecondViolinThirdMovement  >>
@@ -46,7 +46,7 @@
   }
   % 4th movement
   \score {
-     \context Voice = ViolinII {
+    \context Voice = ViolinII {
       \set Staff.midiInstrument="violin"
       \set Score.skipBars = ##t
       << \FourthMovementMarks \SecondViolinFourthMovementTiming \SecondViolinFourthMovement  >>

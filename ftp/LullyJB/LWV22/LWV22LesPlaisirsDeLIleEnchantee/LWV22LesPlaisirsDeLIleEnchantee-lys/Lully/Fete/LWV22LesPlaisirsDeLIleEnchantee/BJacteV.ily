@@ -181,7 +181,7 @@
   }
   \personnage "La Princesse"
   \texte {
-    Je l'aime, "dites-vous ?" et vous m'imputez cette lâcheté. Ô 
+    Je l'aime, "dites-vous ?" et vous m'imputez cette lâcheté. Ô
     "Ciel !" quelle est mon "infortune ?" Puis-je bien sans mourir,
     entendre ces paroles, et faut-il que je sois si malheureuse qu'on
     me soupçonne de l'aimer. "Ah !" si c'était un autre que vous,

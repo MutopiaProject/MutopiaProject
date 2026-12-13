@@ -52,4 +52,3 @@ koppThirty = \relative c''
   \times 2/3 {c16-. g'( e) c-. e( c) g-. c( g) e-. g( e)} |
   c4 r\fermata | \bar "|."
 }
-

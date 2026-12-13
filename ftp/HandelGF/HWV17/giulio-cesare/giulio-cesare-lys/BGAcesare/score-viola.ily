@@ -4,7 +4,7 @@ global = \includeNotes #"global"
   \instrStaff \markup "" <<
     \keepWithTag #'up \global
     \clef alto
-    \includeNotes #"viola" 
+    \includeNotes #"viola"
   >>
   \header {
     piece = "Scena VII."

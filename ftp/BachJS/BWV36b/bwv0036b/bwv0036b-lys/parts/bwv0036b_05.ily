@@ -1,6 +1,6 @@
 pieceName = "5. ARIE."
 instInfo = #(format "~A, ~A, ~A, ~A"
-  #'altoName #'fluteName #'stringsName #'continuoName )
+                    #'altoName #'fluteName #'stringsName #'continuoName )
 
 globalNoTimeSig = {
   \key d \major
@@ -738,4 +738,3 @@ keybDynamics = {
   s1*14 | % 46
   s2 s4 s16\f s16 s8 | % 47
 }
-

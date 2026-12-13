@@ -67,4 +67,3 @@ koppFortyTwo = \relative c'
   g b d g d b |
   g2 r4 | \bar "|."
 }
-

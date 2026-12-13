@@ -20,7 +20,7 @@ violinIIFirstMov =  \relative d'' {
 
     % 10
     | <d b'>4.\fz f8-. g[-. f]-. e16.[ g'32 f16. e32]
-    | d16. a'32 g16. f32 e16. g32 f16. e32 
+    | d16. a'32 g16. f32 e16. g32 f16. e32
     d16. a'32 g16. f32 e16. g32 f16. e32
     | d16. g32 e16. g32 d16. g32 e16. g32 d4 r
     | r r8 fis-.\p g4( a8)-. fis-.
@@ -32,9 +32,9 @@ violinIIFirstMov =  \relative d'' {
     | g8.( a32 g) fis8 d ~ d16 f( e d) c8 c(
 
     % 20
-    | b[ bes]) a16.[ d32 d16. d32] 
+    | b[ bes]) a16.[ d32 d16. d32]
     d16.[\fz d32 d16. d32] d16.[ d32 d16. d32]
-    | d16.\fz d32 d16. d32 d16. d32 d16. d32 
+    | d16.\fz d32 d16. d32 d16. d32 d16. d32
     d16.\fz d32 d16. d32 d8-. d-.
     | <d, d'>4\ff <d c'>8 <d c'> <d c'> r r e\p
     | c4( d8) b a e' a b-.\fz
@@ -46,11 +46,13 @@ violinIIFirstMov =  \relative d'' {
     | \repeat unfold 8 { <d bes'> } \repeat unfold 8 { <d a'> }
 
     % 30
-    | \repeat unfold 8 { <d bes'> } 
-    <as' bes> <as bes> <as bes> <as bes> 
+    | \repeat unfold 8 { <d bes'> }
+    <as' bes> <as bes> <as bes> <as bes>
     <f bes> <f bes> <f bes> <f bes>
-    | \repeat unfold 2 { <g bes> <g bes> <g bes> <g bes>
-    <f bes> <f bes> <f bes> <f bes> }
+    | \repeat unfold 2 {
+      <g bes> <g bes> <g bes> <g bes>
+      <f bes> <f bes> <f bes> <f bes>
+    }
     | g bes bes, as' g bes bes, as' g8 r r4
     | r2 r4 r8 d\p
     | es( bes c as) bes4( c8-.) as-.
@@ -61,7 +63,7 @@ violinIIFirstMov =  \relative d'' {
     | <b d> \repeat unfold 7 { <d b'> } \repeat unfold 8 { <d a'> }
 
     % 40
-    | \repeat unfold 2 { <d b>[ <d b> <d b> <d b>] } 
+    | \repeat unfold 2 { <d b>[ <d b> <d b> <d b>] }
     a'8[ a] a8.[(\trill g32 a)]
     | b8 g, r g32( a b c) d8[ a'] a8.[(\trill g32 a)]
     | b8 <d, b'> r <d a'> r <d b'> r <d a'>
@@ -109,11 +111,11 @@ violinIIFirstMov =  \relative d'' {
     % 70
     | dis fis4\fz dis16 b e fis gis a b8 gis16 e
     | dis8 fis4\fz dis16 b e8 e4\fz gis16 e
-    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32 
+    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32
     e16. fis32 gis16. a32 b16. gis32 b16. gis32
     | a16. cis32 gis16. b32 fis16. a32 fis16. dis32 e8 b'4\fz gis16 e
     | fis16. a32 fis16. dis32 b16. dis32 fis16. dis32 e8 e4\fz gis16 e
-    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32 
+    | dis16. e32 fis16. gis32 a16. fis32 a16. fis32
     e16. fis32 gis16. a32 b16. gis32 b16. gis32
     | a16. cis32 gis16. b32 fis16. a32 fis16. dis32 e8 b'4\fz gis16 e
     | fis16. a32 fis16. dis32 b16. dis32 fis16. dis32 e8 e4\fz b'8
@@ -171,7 +173,7 @@ violinIIFirstMov =  \relative d'' {
     % 120
     | e16 e e e \repeat unfold 4 { <c e> } \repeat unfold 8 { <d f> }
     | e \repeat unfold 7 { <e c'> } f'8[ f] f8.[(\trill e32 f])
-    | e8[ e] e8.[(\trill d32 f]) 
+    | e8[ e] e8.[(\trill d32 f])
     f8[ f] f8.[(\trill e32 f])
     | e8 e e e f8.(\trill e32 f) g8-. f,-.
   }
@@ -180,7 +182,7 @@ violinIIFirstMov =  \relative d'' {
     {
       | e8[-. b']-. c[-. f]-. e4 r8 b-.\p
       | c4-. r8 b,-. c4-. r8 b'-.
-      | c4-. r r2	    
+      | c4-. r r2
     }
     {
       | e,8[-. b']-. c[-.<d f>]-. <c e>4-. <d, b'>-.

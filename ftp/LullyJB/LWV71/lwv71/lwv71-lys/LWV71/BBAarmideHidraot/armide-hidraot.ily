@@ -48,7 +48,7 @@
   fa''4 sol''8 fa''8 mi''8 re''8 |
   do''4 re''4 mi''4 |
   mi''4 ( re''2 )|
-  do''2 
+  do''2
 }
 \basse {
   do'4^\markup \smallCaps Hidraot |
@@ -126,7 +126,7 @@
   fa4 fa4 fa4 mi4 re4 do4 |
   sol4 sol4 mi4 la4 la4 la4 |
   si2 do'4 sol4 ( sol,2 )|
-  do2 
+  do2
 }
 \basDessus {
   sol'4^\markup \smallCaps Armide do''4 |

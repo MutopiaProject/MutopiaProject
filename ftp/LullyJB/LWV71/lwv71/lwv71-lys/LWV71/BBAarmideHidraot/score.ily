@@ -9,8 +9,9 @@
     >>
     \newStaffWithLyrics <<
       %%\override Score.VerticalAxisGroup #'remove-first = ##t
-      { s1*5 s1*2 s2. s1*4 s2. s1*4 s2.*2 s1 s2.*3 s1*6 s2.
-        \set Staff . voltaOnThisStaff = ##t 
+      {
+        s1*5 s1*2 s2. s1*4 s2. s1*4 s2.*2 s1 s2.*3 s1*6 s2.
+        \set Staff . voltaOnThisStaff = ##t
         s2.*10
         \set Staff . voltaOnThisStaff = ##f
       }
@@ -26,15 +27,17 @@
     \newStaff <<
       \global \basse \includeNotes "basse"
       \includeFigures "chiffres"
-      { s1*5 s1*2 s2. s1*4 s2. s1*4 s2.*2 s1 s2.*3 s1*6 s2. s2.*19 \break
+      {
+        s1*5 s1*2 s2. s1*4 s2. s1*4 s2.*2 s1 s2.*3 s1*6 s2. s2.*19 \break
         s2.*38 s1 \break
-        s1*18 \break 
-        s1.*13 s1 \break }
+        s1*18 \break
+        s1.*13 s1 \break
+      }
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext } 
+    \context { \RemoveEmptyStaffContext }
   }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
 }

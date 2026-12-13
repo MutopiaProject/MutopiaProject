@@ -3,9 +3,9 @@
 \scoreTempo \markup "Andante, e piano."
 s4.*54
 \tag #'(up cesare) \tempoMark \markup { \hspace #1 Adagio. }
-s4.*27 
+s4.*27
 \time 4/4
-s1*6 
+s1*6
 \set Score.measureLength = #(ly:make-moment 5 4) s1 s4
 \time 3/8
 s4.*52

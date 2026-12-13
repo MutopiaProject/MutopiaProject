@@ -678,7 +678,7 @@
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Ouais, ce maître d'armes vous tient fort au coeur. Je
-te veux faire voir ton impertinence tout à l'heure.
+    te veux faire voir ton impertinence tout à l'heure.
   }
   \didascalie \justify {
     Il fait apporter les fleurets, et en donne à Nicole.

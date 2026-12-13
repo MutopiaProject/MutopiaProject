@@ -15,4 +15,3 @@ r r8 la la sol |
 fad [ sol la fad sol ] re la la, |
 re2 r |
 R1*9 |
-

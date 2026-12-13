@@ -5,7 +5,7 @@ global = \includeNotes #"global"
   \instrStaff \markup \column { "(Violini)" "unisoni." } <<
     \keepWithTag #'(partBoth full) \global
     \clef treble
-    \includeNotes #"violini" 
+    \includeNotes #"violini"
   >>
   \header { opus = "Aria. Cesare: Al lampo dell'armi" }
   \layout { indent = \largeindent }

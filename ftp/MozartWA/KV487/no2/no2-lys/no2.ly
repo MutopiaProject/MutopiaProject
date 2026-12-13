@@ -42,7 +42,7 @@ hornI = \relative c'' {
     \octaveCheck c''
     c4 r r |
   }
-  
+
   \repeat volta 2 {
     \break
     e2.^"Trio"\mf |
@@ -53,7 +53,7 @@ hornI = \relative c'' {
     \octaveCheck c''
     c r r |
   }
-  
+
   \repeat volta 2 {
     e2(\p d4) |
     c2( b4) |
@@ -77,7 +77,7 @@ hornII = \relative c'' {
     \octaveCheck c''
     c,4 r r |
   }
-  
+
   \repeat volta 2 {
     R1 * 3/4 |
     d'2(\p e4) |
@@ -97,7 +97,7 @@ hornII = \relative c'' {
     g, g' g |
     c, r r |
   }
-  
+
   \repeat volta 2 {
     \octaveCheck c'
     c'2.\mf d2 c4~ c b a |
@@ -106,7 +106,7 @@ hornII = \relative c'' {
     \octaveCheck c'
     c,4 r r |
   }
-  
+
   \repeat volta 2 {
     c''2( \p b4) |
     a2( gis4) |
@@ -128,7 +128,7 @@ hornII = \relative c'' {
   \layout {}
   \midi {
     \tempo 4 = 110
-    }
+  }
   \header {
     piece = "No. 2.  Menuetto"
     footer = "Mutopia-2004/01/12-391"

@@ -31,9 +31,9 @@ Mi -- ran -- "do u" -- na bel -- tà in
 %48
 es -- sa tro -- ver -- rai a
 con -- so -- la un cor, a
-con -- so -- lar __ _ _ _ _ un 
+con -- so -- lar __ _ _ _ _ un
 %%53
-cor, a con -- so -- 
+cor, a con -- so --
 lar un cor, in
 es -- sa tro -- ver -- rai a
 con -- so -- lar un cor, a

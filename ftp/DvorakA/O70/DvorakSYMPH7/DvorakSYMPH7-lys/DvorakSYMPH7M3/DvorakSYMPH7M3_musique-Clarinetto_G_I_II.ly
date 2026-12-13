@@ -61,26 +61,30 @@ SgMcClarinettoI = \relative c''' {
     <<
       {\stemDown aes2. %{\ff%} \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2. \ff}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \poly {
     <<
       {\stemDown aes2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \notifyNoteCollision
@@ -131,26 +135,30 @@ SgMcClarinettoI = \relative c''' {
     <<
       {\stemDown aes'2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \poly {
     <<
       {\stemDown aes2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \notifyNoteCollision
@@ -202,7 +210,7 @@ SgMcClarinettoI = \relative c''' {
   % \footnaote semble ne pas marcher avec les "ties" - on utilise donc des "slurs"
   \partcombineApart
   a ^\footnote \markup {"(15)"} #'(0 . 1)
-    \markup { \italic "15 - Tie missing on our reference edition, but present in N. Simrock 1885"} ( a )
+  \markup { \italic "15 - Tie missing on our reference edition, but present in N. Simrock 1885"} ( a )
   \partcombineAutomatic
   fis1. \pp (
   g4 ) r r r2 r4
@@ -268,7 +276,8 @@ SgMcClarinettoI = \relative c''' {
     }
   >>
   <<
-    {c1. }{s4 s s s s s8 s \stopTrillSpan
+    {c1. }{
+      s4 s s s s s8 s \stopTrillSpan
     }
   >>
   c'4-. c,-. r c'-. c,-. r
@@ -308,26 +317,30 @@ SgMcClarinettoI = \relative c''' {
     <<
       {\stemDown aes2. \stemNeutral}{
         s4 \startTrillSpan %{\ff%} s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2.}{
         s4 \startTrillSpan \ff s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \poly {
     <<
       {\stemDown aes2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {f2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 aes8 aes4-. g-.
   \notifyNoteCollision
@@ -525,7 +538,7 @@ SgMcClarinettoII = \relative c'''{
   \partcombineAutomatic
   \mark \default  % Mark A
   \once \override NoteColumn #'force-hshift = #1.2 f!4 \Solo \bracketedPP \< (
-    d4. _\markup {\italic "legato"} bes'8 bes4 d4. d8 ) \!
+  d4. _\markup {\italic "legato"} bes'8 bes4 d4. d8 ) \!
   <<{bes1. ~}{s4 \f s \> s s s s8 s \!}>>
   bes4 \bracketedP r r r2 r4
   R1 * 6/4
@@ -547,7 +560,7 @@ SgMcClarinettoII = \relative c'''{
   \repeat unfold 5 R1 * 6/4
   \mark \default  % Mark A
   \repeat unfold 3 R1 * 6/4
-   \once \override NoteColumn #'force-hshift = #1.1 c4 \p \< ( c4. e!8 e4 c4. g'8 ) \!
+  \once \override NoteColumn #'force-hshift = #1.1 c4 \p \< ( c4. e!8 e4 c4. g'8 ) \!
   <<{g2. \f ( f )}{s2. \f s4 \> s s8 s16 \! s}>>
   <<{g,4 ( c4. e8 e4 g,4. e'8 )}{s4 \p s s \< s s s8 s \!}>>
   <<{g2 r4 r2 r4}{s2 s4 %{\>%} s2 s4 \!}>>
@@ -589,7 +602,8 @@ SgMcClarinettoII = \relative c'''{
     }
   >>
   <<
-    {c1.}{s4 s s s s s8 s \stopTrillSpan
+    {c1.}{
+      s4 s s s s s8 s \stopTrillSpan
     }
   >>
   c4-. c,-. r c'-. c,-. r
@@ -686,7 +700,7 @@ SgMcClarinettoII = \relative c'''{
 
 voiceSgMcClarinettoIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key f \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Clarinetti (A)" I+II}}
@@ -695,4 +709,3 @@ voiceSgMcClarinettoIAII = \new Voice {
   \clef treble
   \partcombine \SgMcClarinettoI \SgMcClarinettoII
 }
-

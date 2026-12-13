@@ -164,4 +164,3 @@ clarinetTwoMvtII = \relative c'
   r8 a4\sf\> f8 |
   f4.\p\fermata
 }
-

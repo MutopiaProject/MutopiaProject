@@ -29,4 +29,3 @@ Instrument = "Basso"
   \header {piece = "Allegro"}
   \layout {}
 }
-

@@ -3,19 +3,19 @@
 
 \include "articulate.ly"
 \header {
-	title = "Fuga V"
-	opus = "BWV 850"
-	composer = "Johann Sebastian Bach (1685-1750)"
-	
-	mutopiatitle = "Das Wohltemperierte Clavier I, Fuga V"
-	mutopiacomposer = "BachJS"
-	mutopiaopus = "BWV 850"
-	mutopiainstrument = "Harpsichord, Piano"
-	source = "Breitkopf & Härtel, 1866, Plate XIV, p.20-21"
+  title = "Fuga V"
+  opus = "BWV 850"
+  composer = "Johann Sebastian Bach (1685-1750)"
 
-	style= "Baroque"
-	license = "CC-BY-SA-4.0"
-	maintainer = "Sven Reichard"
+  mutopiatitle = "Das Wohltemperierte Clavier I, Fuga V"
+  mutopiacomposer = "BachJS"
+  mutopiaopus = "BWV 850"
+  mutopiainstrument = "Harpsichord, Piano"
+  source = "Breitkopf & Härtel, 1866, Plate XIV, p.20-21"
+
+  style= "Baroque"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Sven Reichard"
 }
 #(set-global-staff-size 17)
 global = {\time 4/4 \key d \major}
@@ -25,10 +25,11 @@ theme = \relative{\roll b8. b16 a8. g16}
 scale = \relative{d e fis g a b cis}
 
 
-soprano=\new Voice{\voiceOne
+soprano=\new Voice{
+  \voiceOne
   s1 | s1 | s1 | s1 |
   r4 \transpose d a' {\theme} | %5
-  \relative c'' { 
+  \relative c'' {
     cis8.*5/6 e32 fis g a8. a16 a8.*5/6 d,32 e fis g8. g16 | %6
     g4 <fis d>8. <e cis>16 d8. e16 cis8. cis16 | %7
     cis4
@@ -54,15 +55,16 @@ soprano=\new Voice{\voiceOne
     \modalTranspose d cis'' \scale {\roll}
     \modalTranspose d fis'' \scale {\roll}| %24
     b'8. <cis, a>16 <d a>8. <e cis>16 <fis d>8. <fis, d>16 <g d>8. <a fis> 16 |%25
-%    a16 a8. cis16 d8. d,16 d8. fis16 |%25
+    %    a16 a8. cis16 d8. d,16 d8. fis16 |%25
     <b g>8. <b d,>16 <cis e,>8. <d fis,>16 <fis, d>4 <e cis> |%26
     <d a>1 \fermata
     \bar "|."
   }
-  
+
 }
 
-alto= \new Voice{\voiceOne
+alto= \new Voice{
+  \voiceOne
   s1 | s1 | s1 |
   r4 \transpose d d' {\theme}|
   \relative f' {
@@ -82,7 +84,7 @@ alto= \new Voice{\voiceOne
     e r s2 | %e8. cis16 cis8. a16 |%17
     s4 r s2 |  %d8. b16 b8. g16 |%18
     s4 r s2 | %cis8. a16 a8. fis16 |%19
-    fis4 \modalTranspose d b \scale {\roll} g2 |%20 
+    fis4 \modalTranspose d b \scale {\roll} g2 |%20
     fis4 r4 <d' b>8. <b g>16 <b g>8. <a e>16 |%21
     <a e>4 <a fis>8. <a fis>16 <b fis>8. <b g>16 <a e>4 |%22
     <a fis> r b r|%23
@@ -90,31 +92,32 @@ alto= \new Voice{\voiceOne
     r8. s16 s2.% \voiceThree a16 a8. cis16 d8. d,16 d8. fis16 |%25
     s1 % g8. d16 e8. fis16 d4 cis |%26
     s1%27
-    }
   }
+}
 
 tenor =  \new Voice
-{\oneVoice
- \change Staff = "up"
+{
+  \oneVoice
+  \change Staff = "up"
 
- r1 | %1
- r4 \transpose d a {\theme} | %2
- \relative c' {
-   cis4
+  r1 | %1
+  r4 \transpose d a {\theme} | %2
+  \relative c' {
+    cis4
 
-   fis8. fis16 b,8.*5/6 b32 cis d e16 d e cis |%3
-   \voiceTwo
+    fis8. fis16 b,8.*5/6 b32 cis d e16 d e cis |%3
+    \voiceTwo
     a4 d~d cis |%4
-   d
-   \change Staff="down" \voiceOne
-   cis b2  | %5
+    d
+    \change Staff="down" \voiceOne
+    cis b2  | %5
   }
 
- a4
- \change Staff="up" \voiceTwo
- \modalTranspose d fis' \scale {\roll} b'4
+  a4
+  \change Staff="up" \voiceTwo
+  \modalTranspose d fis' \scale {\roll} b'4
   \modalTranspose d e' \scale {\roll} |
-  
+
   a'4 a'8. g'16 fis'8. g'16 a'4 | %7
   \relative c' {
     d4 \change Staff="down" \voiceOne d cis2 | %8
@@ -139,53 +142,53 @@ tenor =  \new Voice
     fis1 | %27
 
   }
-  
+
 }
 
 bass = \new Voice
-{|\oneVoice
- r4 \theme  |                            %1
- \relative c {
- fis8. g16 fis8. e16 d4 e |              %2
- a,8. * 5/6 e'32 fis g a2 g4~ |               %3
- g8. fis32 e fis8. d16 g8. e16 a8. a,16| %4
- \voiceTwo
- d8. e16 fis8. e16 d8. b16 e4 | %5
- a,4 r r2 |%6
-}
+{
+  |\oneVoice
+  r4 \theme  |                            %1
+  \relative c {
+    fis8. g16 fis8. e16 d4 e |              %2
+    a,8. * 5/6 e'32 fis g a2 g4~ |               %3
+    g8. fis32 e fis8. d16 g8. e16 a8. a,16| %4
+    \voiceTwo
+    d8. e16 fis8. e16 d8. b16 e4 | %5
+    a,4 r r2 |%6
+  }
 
- \oneVoice
- r4 \transpose d d, {\theme}%7
- \relative f, {
-   fis8.*5/6 d'32 e fis \voiceTwo g8. fis16 e8. cis16 fis4  %8
- 
- \modalTranspose d b, \scale {\roll } gis8 r r2 | %9
- \modalTranspose d a, \scale {\roll } fis8 r r2 |
-				%10
- \transpose d g,  {\roll} e8. d16 c4 d |
-				%11
- g8. a16 b8. a16 g8. e16 a8. a,16 |
-				%12
- \modalTranspose d b, \scale {\roll} b'8. a16 g8. e16 a8. a,16 |
-				%13
- d4 e c'8. a16 d8. d,16 | %14
- g4 \oneVoice \transpose b e, {\modalTranspose d b \scale {\theme }} |
- g,8. fis16 \voiceTwo g8. a16 b2 | %16
-   e4  b'16 a b g g fis g e e d e cis | %17
-   cis4 a'16 g a fis fis e fis d d cis d b %18
-   b4  g'16 fis g e e d e cis cis b cis a | %19
- a4 r \modalTranspose d e \scale {\roll} a'4| %20
- \roll g8 r r2 |%21
- <g g,>4 fis32 g a g fis e d cis b cis d cis b a b g a8. a16 | %22
- d,8.*5/6 d'32 e fis g4 \modalTranspose d cis \scale {\roll} fis4 | %23
- \modalTranspose d b, \scale {\roll}
- \modalTranspose d e \scale {\roll}
- \modalTranspose d a \scale {\roll}
- \modalTranspose d d' \scale {\roll}| %24
- g'8. \oneVoice g,16 fis8. e16 d8. c16 b8. a16 |%25
- g8. fis16 e8. d16 a'2 |%26
-   \voiceTwo d,1\fermata %27
- 
- }
-}
+  \oneVoice
+  r4 \transpose d d, {\theme}%7
+  \relative f, {
+    fis8.*5/6 d'32 e fis \voiceTwo g8. fis16 e8. cis16 fis4  %8
 
+    \modalTranspose d b, \scale {\roll } gis8 r r2 | %9
+    \modalTranspose d a, \scale {\roll } fis8 r r2 |
+    %10
+    \transpose d g,  {\roll} e8. d16 c4 d |
+    %11
+    g8. a16 b8. a16 g8. e16 a8. a,16 |
+    %12
+    \modalTranspose d b, \scale {\roll} b'8. a16 g8. e16 a8. a,16 |
+    %13
+    d4 e c'8. a16 d8. d,16 | %14
+    g4 \oneVoice \transpose b e, {\modalTranspose d b \scale {\theme }} |
+    g,8. fis16 \voiceTwo g8. a16 b2 | %16
+    e4  b'16 a b g g fis g e e d e cis | %17
+    cis4 a'16 g a fis fis e fis d d cis d b %18
+    b4  g'16 fis g e e d e cis cis b cis a | %19
+    a4 r \modalTranspose d e \scale {\roll} a'4| %20
+    \roll g8 r r2 |%21
+    <g g,>4 fis32 g a g fis e d cis b cis d cis b a b g a8. a16 | %22
+    d,8.*5/6 d'32 e fis g4 \modalTranspose d cis \scale {\roll} fis4 | %23
+    \modalTranspose d b, \scale {\roll}
+    \modalTranspose d e \scale {\roll}
+    \modalTranspose d a \scale {\roll}
+    \modalTranspose d d' \scale {\roll}| %24
+    g'8. \oneVoice g,16 fis8. e16 d8. c16 b8. a16 |%25
+    g8. fis16 e8. d16 a'2 |%26
+    \voiceTwo d,1\fermata %27
+
+  }
+}

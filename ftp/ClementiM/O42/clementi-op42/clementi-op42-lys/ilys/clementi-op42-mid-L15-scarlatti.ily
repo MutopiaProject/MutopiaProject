@@ -4,13 +4,15 @@
 
 % LESSON XV. Larghetto by Scarlatti.
 
-\book {   \bookOutputName "clementi-op42-les15-scarlatti-lrghetto"
-  \score { % LESSON XV: Largo de Scarlatti MIDI
-    \unfoldRepeats %\articulate  
+\book {
+  \bookOutputName "clementi-op42-les15-scarlatti-lrghetto"
+  \score {
+    % LESSON XV: Largo de Scarlatti MIDI
+    \unfoldRepeats %\articulate
     \new PianoStaff <<
-       \new Staff = "upper" \LessonXVUpperB
-       \new Staff = "lower" \LessonXVLowerB
-     >>
+      \new Staff = "upper" \LessonXVUpperB
+      \new Staff = "lower" \LessonXVLowerB
+    >>
     \midi { }
   }
 }

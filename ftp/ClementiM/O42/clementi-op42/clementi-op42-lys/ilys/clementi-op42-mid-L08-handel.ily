@@ -5,12 +5,13 @@
 
 % LESSON VIII: Air, in Judas Maccabeus, by Handel
 
-\book {   \bookOutputName "clementi-op42-les08-handel-air"
- \score {
-   \unfoldRepeats \articulate
-   \new PianoStaff <<
-     \new Staff = "upper" \LessonVIIIUpper
-     \new Staff = "lower" \LessonVIIILower
+\book {
+  \bookOutputName "clementi-op42-les08-handel-air"
+  \score {
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonVIIIUpper
+      \new Staff = "lower" \LessonVIIILower
     >>
     \midi { }
   }

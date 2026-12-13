@@ -4,4 +4,3 @@ dod''2 r |
 la'4 la'8 re'' si'2 |
 mi''4. do''16 do'' la'8 re'' si'8. do''16 |
 do''2. |
-

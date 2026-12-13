@@ -36,35 +36,35 @@ violoncelloStaff = \include "staff.ily"
 contrabassoStaff = \include "staff.ily"
 
 windGroup =  \new StaffGroup = "wind_group" <<
-	\flautoStaff
-	\cornibassettoStaff
-	\fagottiStaff
+  \flautoStaff
+  \cornibassettoStaff
+  \fagottiStaff
 >>
 
 brassGroup =  \new StaffGroup = "brass_group" <<
-	\corniStaff
-	\tromboneStaff
-	\trombonebassoStaff
+  \corniStaff
+  \tromboneStaff
+  \trombonebassoStaff
 >>
 
 violinGroup = \new GrandStaff = "violin_group" <<
-	\violinoIStaff
-	\violinoIIStaff
+  \violinoIStaff
+  \violinoIIStaff
 >>
 
 stringGroup = \new StaffGroup = "string_group" <<
-	\violinGroup
-	\violaStaff
-	\violoncelloStaff
-	\contrabassoStaff
+  \violinGroup
+  \violaStaff
+  \violoncelloStaff
+  \contrabassoStaff
 >>
 
 \score {
-<<
-  	\windGroup
-	\brassGroup
-	\stringGroup
->>
-	\layout {}
-	\include \incmidi
+  <<
+    \windGroup
+    \brassGroup
+    \stringGroup
+  >>
+  \layout {}
+  \include \incmidi
 }

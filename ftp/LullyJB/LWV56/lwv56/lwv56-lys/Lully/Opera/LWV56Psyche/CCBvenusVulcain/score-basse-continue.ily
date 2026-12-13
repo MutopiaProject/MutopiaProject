@@ -1,9 +1,9 @@
 \score {
   \new StaffGroupNoBar <<
-    \newTinyStaff \withLyrics << 
+    \newTinyStaff \withLyrics <<
       \global \includeNotes "venus-vulcain"
     >> \includeLyrics "paroles"
-    \new Staff << 
+    \new Staff <<
       \global \clef "basse" \includeNotes "basse"
       \includeFigures "chiffres"
     >>

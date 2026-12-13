@@ -15,9 +15,9 @@
   maintainerEmail = "glenl.glx at gmail.com"
   pdfcopyright = "CC-ASA 4.0"
 
- footer = "Mutopia-2016/09/17-2133"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/09/17-2133"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -27,7 +27,7 @@
   markup-markup-spacing #'padding = #1.2
   top-margin = #8
   bottom-margin = #12
-%  system-count = #8
+  %  system-count = #8
 }
 
 mbreak = {} % { \break }
@@ -204,8 +204,10 @@ lowerVoice = \fixed c {
 
   d2 c4 |
   b,4 g, g |
-  <<{\voiceTwo\stemDown c4 \override NoteColumn.force-hshift=#-1 c c \revert NoteColumn.force-hshift }
-    \\{\voiceThree\stemDown s8 g\noBeam  \once\override NoteColumn.force-hshift=#0.5 a g \once\override NoteColumn.force-hshift=#0.5 f[ e]}>> |
+  <<
+    {\voiceTwo\stemDown c4 \override NoteColumn.force-hshift=#-1 c c \revert NoteColumn.force-hshift }
+    \\{\voiceThree\stemDown s8 g\noBeam  \once\override NoteColumn.force-hshift=#0.5 a g \once\override NoteColumn.force-hshift=#0.5 f[ e]}
+  >> |
   <<{\voiceTwo\stemDown c2 c8 c}\\{\voiceThree\stemDown s8 g_(  c'8[ b]) }>> |
   <f a>8. q16 g4 g, |
   c4 c c |
@@ -235,7 +237,7 @@ lowerVoice = \fixed c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     % tabs are not completely developed
     \new TabStaff = "Guitar tabs" \with {
       restrainOpenStrings = ##t
@@ -245,7 +247,7 @@ lowerVoice = \fixed c {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

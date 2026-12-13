@@ -35,7 +35,7 @@ do'4 r r2 |
 do''8 fa'' la' do'' fa' la' do' fa' |
 la4 r r2 |
 re''8 fa'' sib' re'' fa' sib' re' fa' |
-sib4 r \solUn r r8 
+sib4 r \solUn r r8
 <<
   {
     fa'' |
@@ -43,7 +43,7 @@ sib4 r \solUn r r8
     re'' do'' ~|
     do''1 |
     mib'' |
-    re''8 do'' sib' do'' 
+    re''8 do'' sib' do''
   }
   \\
   {
@@ -52,10 +52,10 @@ sib4 r \solUn r r8
     sib'1 ~|
     sib' |
     la' |
-    sib'4-"fort" sib'8 do'' 
+    sib'4-"fort" sib'8 do''
   }
 >>
-  re'' mib'' fa'' re'' |
+re'' mib'' fa'' re'' |
 sol'' fa'' mib'' fa'' sol'' la'' sol'' la'' |
 sib''2 la''4. sib''8 |
 sib''1 |

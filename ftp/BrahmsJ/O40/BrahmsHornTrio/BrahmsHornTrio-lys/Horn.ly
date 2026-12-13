@@ -54,4 +54,3 @@ instrument = "Horn in Es"
     \header { piece = "Finale" }
   }
 }
-

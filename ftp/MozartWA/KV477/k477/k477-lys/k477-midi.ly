@@ -1,4 +1,4 @@
 \midi
 {
-    \tempo 4 = 52
+  \tempo 4 = 52
 }

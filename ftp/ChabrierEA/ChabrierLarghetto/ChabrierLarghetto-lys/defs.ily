@@ -55,4 +55,3 @@ outline =
   \mark \default
   s2.*32 \bar "|."
 }
-

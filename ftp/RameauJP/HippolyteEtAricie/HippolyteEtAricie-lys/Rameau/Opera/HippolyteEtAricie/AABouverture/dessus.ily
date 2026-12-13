@@ -24,14 +24,17 @@ sib'2 r8 re'' do'' sib' |
 la'4 la' re''4. mi''8 |
 dod''4. la'8 mi''4. mi''8 |
 <<
-  { mi''1^\markup { Violons I et hautbois }  ~|
-    mi'' ~| mi'' ~| mi'' ~| mi''4. }
+  {
+    mi''1^\markup { Violons I et hautbois }  ~|
+    mi'' ~| mi'' ~| mi'' ~| mi''4.
+  }
   \\
-  { mi''8_\markup { Violons II }  mi' mi' fad' sold' sold' sold' la' |
+  {
+    mi''8_\markup { Violons II }  mi' mi' fad' sold' sold' sold' la' |
     si' si' si' do'' re'' re'' do'' si' |
     do'' la' mi'4 r2 |
     R1 |
-    r4 r8 
+    r4 r8
   }
 >>
 la'8 re''4. re''8 |

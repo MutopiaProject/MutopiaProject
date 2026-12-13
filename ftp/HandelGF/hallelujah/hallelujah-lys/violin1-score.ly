@@ -7,9 +7,7 @@
     \context Staff=ViolinI \violinInotes
   >>
   \header {
-       instrument = "Violin I"
- }
+    instrument = "Violin I"
+  }
 
 }
-
-

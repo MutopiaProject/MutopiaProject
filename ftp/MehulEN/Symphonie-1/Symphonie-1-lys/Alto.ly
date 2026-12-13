@@ -1,65 +1,72 @@
 ﻿\version "2.12.1"
-\include "Fonctions.ily"                     
-\include "Global.ily"                     
+\include "Fonctions.ily"
+\include "Global.ily"
 
-#(set-global-staff-size 20)  
+#(set-global-staff-size 20)
 
-\paper{ #(define page-breaking ly:page-turn-breaking)
-    top-margin = 3.0
-    bottom-margin = 3.0
-    before-title-space = 10.0
-    after-title-space = 5.0
-	oddHeaderMarkup = \markup \fill-line { 
-				" "
-				\on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
-				\on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string }
-	evenHeaderMarkup = \markup \fill-line {
-				\on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
-				\on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
-				" " }
-    oddFooterMarkup = \markup \fill-line \teeny { \fromproperty #'header:copyright }
-    ragged-last-bottom = ##f
-	%	first-page-number = 2
+\paper{
+  #(define page-breaking ly:page-turn-breaking)
+  top-margin = 3.0
+  bottom-margin = 3.0
+  before-title-space = 10.0
+  after-title-space = 5.0
+  oddHeaderMarkup = \markup \fill-line {
+    " "
+    \on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
+    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+  }
+  evenHeaderMarkup = \markup \fill-line {
+    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+    \on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
+    " "
+  }
+  oddFooterMarkup = \markup \fill-line \teeny { \fromproperty #'header:copyright }
+  ragged-last-bottom = ##f
+  %	first-page-number = 2
 }	%% fin paper
 \book {
-\header {
+  \header {
     title = \cTitre
     composer =	\cCompositeur
-	copyright = \cCopyright
-	poet = \markup \box { \pad-around #1 {"Alto"}}	%% placé en haut à gauche
-	instrumentHeader = \markup {"Alto"}
-}	%% fin header
+    copyright = \cCopyright
+    poet = \markup \box { \pad-around #1 {"Alto"}}	%% placé en haut à gauche
+    instrumentHeader = \markup {"Alto"}
+  }	%% fin header
 
-\markup \fill-line {\bold \huge "I"}
-\score {
-		\new Staff << 
-			\reperes \silencesMulti
-		 	\keepWithTag #'partie
-			\include "Mvt1/A-1.ily" >>
-}	%% fin score I
+  \markup \fill-line {\bold \huge "I"}
+  \score {
+    \new Staff <<
+      \reperes \silencesMulti
+      \keepWithTag #'partie
+      \include "Mvt1/A-1.ily"
+    >>
+  }	%% fin score I
 
-\markup \fill-line {\bold \huge "II"}
-\score {
-		\new Staff { 
-			\reperes \silencesMulti
-		 	\keepWithTag #'partie
-			\include "Mvt2/A-2.ily" }
-}	%% fin score II
+  \markup \fill-line {\bold \huge "II"}
+  \score {
+    \new Staff {
+      \reperes \silencesMulti
+      \keepWithTag #'partie
+      \include "Mvt2/A-2.ily"
+    }
+  }	%% fin score II
 
-\markup \fill-line {\bold \huge "III"}
-\score {
-		\new Staff { 
-			\reperes \silencesMulti
-		 	\keepWithTag #'partie
-			\include "Mvt3/A-3.ily" }
-}	%% fin score III
+  \markup \fill-line {\bold \huge "III"}
+  \score {
+    \new Staff {
+      \reperes \silencesMulti
+      \keepWithTag #'partie
+      \include "Mvt3/A-3.ily"
+    }
+  }	%% fin score III
 
-\markup \fill-line {\bold \huge "IV"}
-\score {
-		\new Staff { 
-			\reperes \silencesMulti
-		 	\keepWithTag #'partie
-			\include "Mvt4/A-4.ily" }
-}	%% fin score IV
+  \markup \fill-line {\bold \huge "IV"}
+  \score {
+    \new Staff {
+      \reperes \silencesMulti
+      \keepWithTag #'partie
+      \include "Mvt4/A-4.ily"
+    }
+  }	%% fin score IV
 
-}	%% fin book	
+}	%% fin book

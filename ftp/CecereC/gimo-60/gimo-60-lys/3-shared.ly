@@ -4,7 +4,7 @@
 
 %m+1
 IIISharedA =  \relative c'' {
-   %7 page 20
+  %7 page 20
   \times 2/3 {cis16 b a} cis16. e32 a16. cis,32 |
   cis8 b e |
 }
@@ -32,12 +32,12 @@ IIISharedD =  \relative c'' {
 %m+1
 IIISharedE =  \relative c''' {
   %18
-   a8[ r16 e a e] |
+  a8[ r16 e a e] |
 }
 %m+1+2
 IIISharedF =  \relative c''' {
   %19
-   a8[ r16 e, a e] |
+  a8[ r16 e, a e] |
   a8 b16 cis d e |
 }
 %m+1

@@ -9,8 +9,10 @@
     \new Staff \withLyrics <<
       \global \clef "vbas-dessus" \includeNotes "clymene"
     >> \includeLyrics "paroles"
-    \new Staff << \global \clef "basse" \includeNotes "basse"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

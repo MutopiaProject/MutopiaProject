@@ -1,5 +1,5 @@
 Pri -- va son d'o -- gni con --	for -- to,
-e pur spe -- me	
+e pur spe -- me
 di mo -- ri -- re
 per me me -- se -- ra non v'è, __
 nò, non v'è,

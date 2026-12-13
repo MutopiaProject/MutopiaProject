@@ -17,4 +17,4 @@ fad1 re'2 |
 re'2 re'2. re'4 |
 mi'2 do'2 re'2 |
 sib'2 la'2 sol'2 |
-fad'1 sol'2 
+fad'1 sol'2

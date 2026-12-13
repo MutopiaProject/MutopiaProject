@@ -12,4 +12,4 @@ do''2 ~ do''8 do'' |
 fa''4. fa''8 fa'' fa'' |
 re''2 sol''4 |
 re'' ( do''4. ) sib'8 |
-sib' 
+sib'

@@ -24,20 +24,36 @@ IMandI =  \relative c'' {
   a b a g fis g fis e d4 <fis' a, d,> |
   <g b, d,> <<e cis \\ a>> <fis' a, d,> r8 fis |
   %14 Note: Quarters in bars 14 and 16 are written without stems in the manuscript. My interpretation is :16.
-  <<{e16 e e e_ \markup{\italic "simili"} a4:16 e: fis: | e} \\ {cis16 cis cis cis cis4:16 cis: d: |
-  cis}>> cis8 e d b gis b | <<{e4:16 fis: e: a: | e} \\ {cis:16 d: cis: cis: |
-  cis}>> cis8 e d b gis b |
+  <<
+    {e16 e e e_ \markup{\italic "simili"} a4:16 e: fis: | e} \\ {
+      cis16 cis cis cis cis4:16 cis: d: |
+      cis
+    }
+  >> cis8 e d b gis b | <<
+    {e4:16 fis: e: a: | e} \\ {
+      cis:16 d: cis: cis: |
+      cis
+    }
+  >> cis8 e d b gis b |
   %18
   a'16 gis fis e d cis b a <cis e,>4 <<b \\ gis>> |
   a'16 gis fis e d cis b a <cis e,>4 <<b \\ gis>> |
-  <<{a'16 a a a a a a a a a a a a a a a} \\
-    {cis, cis cis cis cis cis cis cis cis cis cis cis cis cis cis cis}>> |
+  <<
+    {a'16 a a a a a a a a a a a a a a a} \\
+    {cis, cis cis cis cis cis cis cis cis cis cis cis cis cis cis cis}
+  >> |
   %21 page 4
-  <<{a' a a a a a a a a a a a a a a a | gis gis gis gis gis gis gis gis
-    gis gis gis gis gis gis gis gis} \\ {b, b b b b b b b b b b b b b b b |
-    b b b b b b b b b b b b b b b b}>> |
+  <<
+    {
+      a' a a a a a a a a a a a a a a a | gis gis gis gis gis gis gis gis
+      gis gis gis gis gis gis gis gis
+    } \\ {
+      b, b b b b b b b b b b b b b b b |
+      b b b b b b b b b b b b b b b b
+    }
+  >> |
   a'8_\f  e[_\md cis e] d_\f  fis[_\md b, d] |
-   cis[^|_\f e_\md a, cis]  b[^|_\f d_\md gis, b] |
+  cis[^|_\f e_\md a, cis]  b[^|_\f d_\md gis, b] |
   %25 Note: the cis8 e was written as cis16 e in the manuscript
   a'^|_\f  e[_\md cis8 e] d^|_\f  fis[_\md b, d] |
   cis_\f  e[_\md a, cis] b^|_\f  d[_\md gis, b] |

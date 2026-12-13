@@ -7,31 +7,31 @@
 % guitarist Dennis Burns for his review and suggestions.
 
 \header {
- title = "Adelita"
- subtitle = \markup { \smaller "Arranged for Guitar Duo" }
- composer = "Francisco Tárrega"
- arranger = "Arr: J. J. Olson"
- style = "Romantic"
- date = "n.d."
- source = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
- mytagline = ##f
+  title = "Adelita"
+  subtitle = \markup { \smaller "Arranged for Guitar Duo" }
+  composer = "Francisco Tárrega"
+  arranger = "Arr: J. J. Olson"
+  style = "Romantic"
+  date = "n.d."
+  source = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "TarregaF"
- mutopiatitle = "Adelita"
- mutopiadate = "n.d."
- mutopiasource = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "TarregaF"
+  mutopiatitle = "Adelita"
+  mutopiadate = "n.d."
+  mutopiasource = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2016/01/24-2102"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/01/24-2102"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper{
@@ -44,8 +44,9 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } } 
+  oddFooterMarkup = \markup {
+    \column {
+      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
   }
@@ -159,7 +160,7 @@ hiBes = ^\markup{ \smaller \concat{ B \super \flat }}
 hiB   = ^\markup{ \smaller B}
 
 hideTupletNumber = \override TupletNumber.stencil = ##f
-unhideTupletNumber = \revert TupletNumber.stencil 
+unhideTupletNumber = \revert TupletNumber.stencil
 hideTupletBracket = \override TupletBracket.bracket-visibility = ##f
 
 % stems
@@ -175,12 +176,12 @@ markDsFine = \mark \markup { \smaller \italic "D.S. al Fine" }
 % from snippets + dashed line
 stringNumberSpanner =
 #(define-music-function (parser location StringNumber) (string?)
-  #{
-    \override TextSpanner.style = #'dashed-line
-    \override TextSpanner.font-size = #-5
-    \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
-    \override TextSpanner.bound-details.left.text = \markup { \circle \number #StringNumber }
-  #})
+   #{
+     \override TextSpanner.style = #'dashed-line
+     \override TextSpanner.font-size = #-5
+     \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
+     \override TextSpanner.bound-details.left.text = \markup { \circle \number #StringNumber }
+   #})
 
 upperInstrument = \markup{ "Guitar I   " }
 upperVoice = \transpose c c' {
@@ -206,7 +207,7 @@ upperVoice = \transpose c c' {
   <gis'-1>4.\pIV\f <b'-4>8 <e'-2 cis'-3>[ <fis'-4>] | %9a
   gis'4.\pIV b'8 <e' cis'>[ fis'] | %10a
   <gis'-1 e'-2 b-1>8\bpIV[ <b'-4>]\glissando \slashedGrace e''8 <e''-4>\pIX[ <dis''-3>] \acciaccatura { <dis''-3>16 <e''-4> } <dis''-3>8->[ <cis''-1>] | %11a
-  \acciaccatura { <cis''-1>16 <dis''-3> } <cis''-1>8->[ 
+  \acciaccatura { <cis''-1>16 <dis''-3> } <cis''-1>8->[
   \stringNumberSpanner "2" \textSpannerDown <b'-4>\startTextSpan]\> <a'-2>[ <fis'-2>] <dis'-2>[ <b-0>\stopTextSpan]\! | %12a
   <gis-1>4.\pI <b-4>8 <e-2>[ <fis-4>] | %13a
   <gis-1>8\<[ <b-4\3>]\glissando \slashedGrace gis'8 <gis'-4\3>\pX[ <dis'-1>\pVIII]\! \acciaccatura { <e'-2>16\f\> <fis'-4> } <e'-2>8.\fermata[ <ais-1>16\pIII]\! | %14a
@@ -242,9 +243,9 @@ middleVoice = \transpose c c' {
   s2. | %16b
 }
 
-  %<< {
-  %} \\ {
-  %} >>
+%<< {
+%} \\ {
+%} >>
 
 lowerInstrument = \markup{ "Guitar II  " }
 lowerVoice = \transpose c c' {
@@ -257,28 +258,28 @@ lowerVoice = \transpose c c' {
 
   \key e \minor
   \repeat volta 2 {
-   e,2.\pIII | %1c
-   <a,-0>2. | %2c
-   <b,-1>2.\BpII | %3c
-   e,2. | %4c
-   e,2.\pIII | %5c
-   a,2. | %6c
-   b,2\BpII r4 | %7c
-   r4 e, r | %8c
+    e,2.\pIII | %1c
+    <a,-0>2. | %2c
+    <b,-1>2.\BpII | %3c
+    e,2. | %4c
+    e,2.\pIII | %5c
+    a,2. | %6c
+    b,2\BpII r4 | %7c
+    r4 e, r | %8c
   }
 
   \key e \major
   \set Score.doubleRepeatType = #":|.|:"
   \repeat volta 2 {
-   e,2 <a,-0>4 | %9c
-   e,2 a,4 | %10c
-   \stringRight
-   e,2 <e'-4\2 fis-2\4>4\pIII | %11c
-   <dis'-4 a-1 b,-1>2\BpII r4 | %12c
-   e,2 <a,-0>4 | %13c
-   e,2 <ais-3 c-2>4\pII | %14c
-   <b,-2>8.\pI <a-3>16 <gis-1>4 <fis-4 b,-2> | %15c
-   <e-3>4 e, r \markDsFine | %16c
+    e,2 <a,-0>4 | %9c
+    e,2 a,4 | %10c
+    \stringRight
+    e,2 <e'-4\2 fis-2\4>4\pIII | %11c
+    <dis'-4 a-1 b,-1>2\BpII r4 | %12c
+    e,2 <a,-0>4 | %13c
+    e,2 <ais-3 c-2>4\pII | %14c
+    <b,-2>8.\pI <a-3>16 <gis-1>4 <fis-4 b,-2> | %15c
+    <e-3>4 e, r \markDsFine | %16c
   }
 }
 
@@ -289,14 +290,14 @@ lowerVoice = \transpose c c' {
       \clef "treble"
       \time 3/4
       \context Voice = "1" { \voiceOne \upperVoice }
-     >>
+    >>
     \context Staff = "dn" \with { instrumentName = \lowerInstrument } <<
       \set Staff.midiInstrument = #"acoustic grand"
       \clef "treble"
       \time 3/4
       \context Voice = "3" { \voiceThree \middleVoice }
       \context Voice = "2" { \voiceTwo \lowerVoice }
-     >>
+    >>
   >>
   \layout {}
   \midi {
@@ -304,4 +305,3 @@ lowerVoice = \transpose c c' {
     \transposition c % guitar plays octave lower than written
   }
 }
-

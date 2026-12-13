@@ -5,11 +5,11 @@
 % \include "expressions.ily"
 
 violinISecondMov =  \relative d' {
-    \clef "treble"
-    \key bf \major
-    \time 4/4
-    \tempo "Allegro di molto"
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 4/4
+  \tempo "Allegro di molto"
+  \repeat volta 2 {
     <d bf' bf'>2_\markup \concat { \italic "(" \dynamic f \italic ")" } d'4. ef8 | % 2
     e8( f) f4.-> bf8 d, ef | % 3
     e8( f) f4-. bf16 a g f ef d c bf | % 4
@@ -39,9 +39,9 @@ violinISecondMov =  \relative d' {
     d8-\tweak Y-offset #2.3 -. c-\tweak Y-offset #1.6 -.
     bf-\tweak Y-offset #1.3 -. a-. g4 \grace c'16 bf8 a16 g | % 25
     f4 <a, f'> <a f'> r | % 26
-}
-\partLineBreak
-\repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     f'2.\p bf4 | % 27
     \once \slurDashed d,4.( f8) ef4 r | % 28
     ef2. c'4 | % 29
@@ -80,8 +80,8 @@ violinISecondMov =  \relative d' {
     c1\trill | \barNumberCheck #60
     bf8 f'-. f-. f-. g8.( a16 bf8) a-. | % 61
     g8-. f-. ef-\tweak Y-offset #2.6 -. d-\tweak Y-offset #2.2 -. c4 \grace f16 ef8 d16 c | % 62
-     bf8 f'-. f-. f-. g8.( a16 bf8) a-. | % 63
+    bf8 f'-. f-. f-. g8.( a16 bf8) a-. | % 63
     g8-. f-. ef-\tweak Y-offset #2.5 -. d-\tweak Y-offset #2.3 -. c4 \grace f16 ef8 d16 c | % 64
     bf4 <d, bf' bf'> <d bf' bf'> r
+  }
 }
-    }

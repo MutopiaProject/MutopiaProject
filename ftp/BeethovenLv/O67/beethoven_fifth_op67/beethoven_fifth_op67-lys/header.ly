@@ -1,45 +1,45 @@
 \version "2.18.2"
 
 \header {
-                                % LILYPOND HEADERS
+  % LILYPOND HEADERS
 
-    %%    dedication = "Dedicated to Prince Franz Joseph Lobkowitz and Count Andreas Razumovsky"
-    title = "Symphony No.~5"
-    subtitle = "C minor"
-    %%    subsubtitle = "Subsubtitle"
+  %%    dedication = "Dedicated to Prince Franz Joseph Lobkowitz and Count Andreas Razumovsky"
+  title = "Symphony No.~5"
+  subtitle = "C minor"
+  %%    subsubtitle = "Subsubtitle"
 
-    composer = "Ludwig van Beethoven (1770-1827)"
-    opus = "Op.~67 (1809)"
-    %%    arranger = "Arranger"
+  composer = "Ludwig van Beethoven (1770-1827)"
+  opus = "Op.~67 (1809)"
+  %%    arranger = "Arranger"
 
-    %%    poet = "Poet"
-    %%    texttranslator = "Translator"
-    %%    meter = "meter"
+  %%    poet = "Poet"
+  %%    texttranslator = "Translator"
+  %%    meter = "meter"
 
-    instrument = "Piano Solo"
-    %%    piece = "Piece"
+  instrument = "Piano Solo"
+  %%    piece = "Piece"
 
-                                % LILYPOND FOOTERS
-    license = "CC0-1.0"
-    %footer = "0.04 (17 Nov 2004)" 
-    %%    tagline = "Tagline"
+  % LILYPOND FOOTERS
+  license = "CC0-1.0"
+  %footer = "0.04 (17 Nov 2004)"
+  %%    tagline = "Tagline"
 
-                                % MUTOPIA HEADERS
-    mutopiatitle = "Symphony no. 5, Piano reduction"
-    mutopiacomposer = "BeethovenLv"
-    mutopiaopus = "Op. 67"
-    mutopiainstrument = "Piano"
-    date = "1809"
-    source = "Augener's Edition"
-    style = "Classical"
-    enteredby = "Magnus Lewis-Smith"
-    maintainer = "Magnus Lewis-Smith"
-    maintainerEmail = "mlewissmith@users.sourceforge.net"
-    maintainerWeb = "http://magware.sourceforge.net/"
+  % MUTOPIA HEADERS
+  mutopiatitle = "Symphony no. 5, Piano reduction"
+  mutopiacomposer = "BeethovenLv"
+  mutopiaopus = "Op. 67"
+  mutopiainstrument = "Piano"
+  date = "1809"
+  source = "Augener's Edition"
+  style = "Classical"
+  enteredby = "Magnus Lewis-Smith"
+  maintainer = "Magnus Lewis-Smith"
+  maintainerEmail = "mlewissmith@users.sourceforge.net"
+  maintainerWeb = "http://magware.sourceforge.net/"
 
- footer = "Mutopia-2015/01/17-497"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/01/17-497"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %{
@@ -122,5 +122,3 @@ coda is a brilliant affair along the lines of the finale of the 3rd Symphony
 
 */
 %}
-
-

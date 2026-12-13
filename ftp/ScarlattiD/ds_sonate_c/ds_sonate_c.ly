@@ -5,7 +5,8 @@ Algemeen = { {\key c\major \time 12/8 \partial 4.}}
 SU = {\change Staff = "up"}
 SD = {\change Staff = "down"}
 
-StemI = { \relative c'' {
+StemI = {
+  \relative c'' {
     \stemUp g4^"m.d." r8
     c4. \SD \stemDown g,_"m.s." c, \SU \stemUp c''4\trill b16 c
     d4. \SD \stemDown g,, \stemUp g, \SU d'''4\trill c16 d
@@ -65,9 +66,11 @@ StemI = { \relative c'' {
     e4. c \SD \stemDown d,, \SU \stemUp b''4\trill a16 b
     c4. \SD \stemUp c,,, c
     \bar "|."
-    }}
+  }
+}
 
-StemII = { \relative c' {
+StemII = {
+  \relative c' {
     \SU \stemDown c8_"m.d." e g
     c, e g c, e g c, e g c, e g
     b, d g b, d g b, d g b, d g
@@ -126,35 +129,38 @@ StemII = { \relative c' {
 
     c, e g \SD \stemUp e, g c f, a d g, b d
     \SU \stemDown c e g c, e g c,4.
-    }}
+  }
+}
 
-\score { {
-\context PianoStaff <<
-  \set PianoStaff.midiInstrument = "harpsichord"
-  \context Staff = "up" <<\Algemeen \clef violin \context Voice=Een{\StemI} >>
-  \context Staff = "down" <<\Algemeen \clef bass \context Voice=Twee{\StemII}>>
->>}
-\layout {}
+\score {
+  {
+    \context PianoStaff <<
+      \set PianoStaff.midiInstrument = "harpsichord"
+      \context Staff = "up" <<\Algemeen \clef violin \context Voice=Een{\StemI} >>
+      \context Staff = "down" <<\Algemeen \clef bass \context Voice=Twee{\StemII}>>
+    >>
+  }
+  \layout {}
 
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 }
 \header {
- title = "Sonata in C major"
- composer = "D. Scarlatti (1685-1757)"
+  title = "Sonata in C major"
+  composer = "D. Scarlatti (1685-1757)"
 
- mutopiatitle = "Sonata in C major"
- mutopiacomposer = "ScarlattiD"
- mutopiainstrument = "Harpsichord, Piano"
- source = "Bartholf Senff 1880s"
- style = "Baroque"
- license = "CC0-1.0"
- maintainer = "Bas Wassink"
- maintainerEmail = "basvanlola@hotmail.com"
+  mutopiatitle = "Sonata in C major"
+  mutopiacomposer = "ScarlattiD"
+  mutopiainstrument = "Harpsichord, Piano"
+  source = "Bartholf Senff 1880s"
+  style = "Baroque"
+  license = "CC0-1.0"
+  maintainer = "Bas Wassink"
+  maintainerEmail = "basvanlola@hotmail.com"
 
- footer = "Mutopia-2013/01/08-139"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/01/08-139"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }

@@ -49,13 +49,13 @@ IVlnI =  \relative c'' {
   r  b[ dis b] r  e[ gis e] |
   r  cis[ cis cis] r  d[ fis d] |
   %39
-   g?[ g f f]  e[ e e e] |
-   e[ e e e]  d[ d d d] |
+  g?[ g f f]  e[ e e e] |
+  e[ e e e]  d[ d d d] |
   r  e[ gis e] <a e a,>4 r |
   %42 page 10
   e8 e e e d cis d cis |
   d r \ISharedG r8 ais |
-  dis dis dis dis e dis e dis | 
+  dis dis dis dis e dis e dis |
   e r \ISharedH gis4 |
   a8 a, a a \ISharedI
   r8 b' gis! gis gis gis |
@@ -69,5 +69,3 @@ IVlnI =  \relative c'' {
   a'8_\f e cis b16 a fis'8 e r
   \ISharedK
 }
-
-

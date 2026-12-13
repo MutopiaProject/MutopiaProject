@@ -10,7 +10,7 @@ global = \includeNotes #"global"
     \instrStaff \markup "Violino III." <<
       \keepWithTag #'() \global
       \clef treble
-      \includeNotes #"violino3" 
+      \includeNotes #"violino3"
     >>
   >>
   \layout { }

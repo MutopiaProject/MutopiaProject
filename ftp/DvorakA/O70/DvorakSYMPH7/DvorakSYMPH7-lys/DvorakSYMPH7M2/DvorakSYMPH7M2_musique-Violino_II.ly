@@ -24,9 +24,9 @@ SgMbViolinoII =
 
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
@@ -51,8 +51,10 @@ SgMbViolinoII =
   <<{r f8 ( c16 ) r f8 ( c16 ) r f8 ( b,16 ) r f'8 ( b,16 )}{s4 s16 s4 \< s8 s \!}>>
 
   \tag #'partScore {
-    r16 e8 \< ( c16 ) r \bindDynamics bes'8 \f ( des,16 ) r g8 \dim ( c,16 <<{bes?4 ) ~}
-      {s8. \p -\tweak #'minimum-length #6 \> s16 \!}>>
+    r16 e8 \< ( c16 ) r \bindDynamics bes'8 \f ( des,16 ) r g8 \dim ( c,16 <<
+      {bes?4 ) ~}
+      {s8. \p -\tweak #'minimum-length #6 \> s16 \!}
+    >>
   }
   \elseTag #'partScore {
     r16 e8 \< ( c16 ) r \bindDynamics bes'8 \f ( des,16 ) r g8 \dim ( c,16 <<{bes?4 ) ~}{s8. \p \> s16 \!}>>
@@ -96,7 +98,7 @@ SgMbViolinoII =
   des4 c-> \dim des8([aes ) bes8. ( des16]) \!
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   des8 \p ( bes \> f aes ) ges ( ees ) <<{ges4}{s8 s \!}>>
 
@@ -105,7 +107,7 @@ SgMbViolinoII =
   f8 \pp r r4 r2
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.8
+  \override DynamicLineSpanner #'staff-padding = #2.8
 
   R1 * 3
   \repeat tremolo 8 {e32 \pp ( gis )} \repeat tremolo 8 {e32 ( gis )}
@@ -115,7 +117,7 @@ SgMbViolinoII =
   \repeat tremolo 4 {g32 \pp ( b} \repeat tremolo 4 {a32 \pp c )}
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   b4. r8 b4 \< ( a8. g16 \! )
   dis'4 \< ( b8 ) b16 ( b' ) b4 \! a8. ( g16 )
@@ -140,14 +142,14 @@ SgMbViolinoII =
   \poly {eis4 \! fis8 g! )}{d2} \slurNeutral
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   <<{gis1}{s8 s \> s4 s8. s16 \bindDynamics s4 \p}>>
   b4 \pp ( a8 c, d2 )
   c2 \dim ( bes! ) \!
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a8 r <a f'>8 \Pizz \p q <c e> r q q
   <cis e> r <e g> q <d f> \< r  q q \!
@@ -195,7 +197,7 @@ SgMbViolinoII =
   {
 
     \tag #'partScore
-      \override DynamicLineSpanner #'staff-padding = #5.2
+    \override DynamicLineSpanner #'staff-padding = #5.2
 
     \repeat unfold 2 {\afterGrace {s4 \fz \startTrillSpan}{\stemUp s16 \stopTrillSpan s}}
 
@@ -227,7 +229,7 @@ SgMbViolinoII =
   }
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \stemNeutral
   \override TrillSpanner #'outside-staff-priority = #500
@@ -269,9 +271,9 @@ voiceSgMbViolinoII = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini II"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "2.Viol."
+  \set Staff.shortInstrumentName = "2.Viol."
   \set Staff.midiInstrument = "string ensemble 1"
   \key f \major
   \clef treble

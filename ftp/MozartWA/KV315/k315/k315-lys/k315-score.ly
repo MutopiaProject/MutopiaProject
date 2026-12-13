@@ -20,87 +20,87 @@
 
 \score {
   <<
-	\override Score.BarNumber.padding = #3
+    \override Score.BarNumber.padding = #3
 
-	\new StaffGroup = "winds" <<
+    \new StaffGroup = "winds" <<
 
       \new Staff = "oboi" \with {
         printPartCombineTexts = ##f
         midiInstrument = #"oboe"
-		instrumentName = "Oboi"
-		shortInstrumentName = "Ob."
+        instrumentName = "Oboi"
+        shortInstrumentName = "Ob."
       } <<
         \tempo "Andante."
-		\time 2/4
+        \time 2/4
         \partcombine \oboeIPart \oboeIIPart
       >>
 
       \new Staff = "horns" \with {
         printPartCombineTexts = ##f
         midiInstrument = #"french horn"
-		instrumentName = "Corni in C"
-		shortInstrumentName = "Crn."
+        instrumentName = "Corni in C"
+        shortInstrumentName = "Crn."
       } <<
-		\time 2/4
-		\partcombine \hornIPart \hornIIPart
+        \time 2/4
+        \partcombine \hornIPart \hornIIPart
       >>
 
-	>>
+    >>
 
-	\new StaffGroup = "solo" <<
+    \new StaffGroup = "solo" <<
 
       \new Staff = "flute" \with {
         midiInstrument = #"flute"
-		instrumentName = \markup {
+        instrumentName = \markup {
           \center-column { "Flauto traverso" "principale." }
         }
-		shortInstrumentName = "Fl."
+        shortInstrumentName = "Fl."
       } <<
-		\time 2/4
-		\flutePart
+        \time 2/4
+        \flutePart
       >>
-	>>
+    >>
 
-	\new StaffGroup = "strings" <<
+    \new StaffGroup = "strings" <<
 
       \new Staff = violinI \with {
         midiInstrument = #"violin"
-		instrumentName = "Violino I."
-		shortInstrumentName = "Vl.I"
+        instrumentName = "Violino I."
+        shortInstrumentName = "Vl.I"
       } <<
-		\time 2/4
-		\violinIPart
+        \time 2/4
+        \violinIPart
       >>
 
       \new Staff = violinII \with {
         midiInstrument = #"violin"
-		instrumentName = "Violino II."
-		shortInstrumentName = "Vl.II"
+        instrumentName = "Violino II."
+        shortInstrumentName = "Vl.II"
       } <<
-		\time 2/4
-		\violinIIPart
+        \time 2/4
+        \violinIIPart
       >>
 
       \new Staff = "viola" \with {
         midiInstrument = #"viola"
-		instrumentName = "Viola."
-		shortInstrumentName = "Vla"
+        instrumentName = "Viola."
+        shortInstrumentName = "Vla"
       } <<
-		\time 2/4
-		\violaPart
+        \time 2/4
+        \violaPart
       >>
 
       \new Staff = "basso" \with {
         midiInstrument = #"cello"
-		instrumentName = \markup {
+        instrumentName = \markup {
           \center-column { "Violoncello" "e Basso." }
         }
-		shortInstrumentName = "Vc. Bs."
+        shortInstrumentName = "Vc. Bs."
       } <<
-		\time 2/4
-		\bassoPart
+        \time 2/4
+        \bassoPart
       >>
-	>>
+    >>
 
   >>
 

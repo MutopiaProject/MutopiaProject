@@ -17,7 +17,7 @@ violin_minuetto = \relative c' {
 
   a'( fis) d-|( b'8)[ b,( g') g,]( e'8.)[d16-|] d16[( cis b a]) a4-| r R2. r16 d,16[ e fis] g[ a b cis] d[ e fis g] a[ fis e d] cis[ d e fis] g[ a b c] d8[( a]) a4. d8 cis8[( b]) b2
 
-  e,8[ \appoggiatura { fis16[ e dis] } e8] a4.( g8) g[( fis]) fis4. a8 d8[( a]) a4. d8 cis[( b]) b[ cis16( d]) cis[( b) a( g]) fis[( a) g( b]) a[( fis) g( e]) \appoggiatura { d16[ e] }  e4\trill d8[( d,]) e4\p( fis) g \grace { cis16 } b16[( a b cis]) d8-|[ b-|] 
+  e,8[ \appoggiatura { fis16[ e dis] } e8] a4.( g8) g[( fis]) fis4. a8 d8[( a]) a4. d8 cis[( b]) b[ cis16( d]) cis[( b) a( g]) fis[( a) g( b]) a[( fis) g( e]) \appoggiatura { d16[ e] }  e4\trill d8[( d,]) e4\p( fis) g \grace { cis16 } b16[( a b cis]) d8-|[ b-|]
 
   a8[( a') fis( d]) \grace { fis16 } e16[( d e fis]) d4 < a d > < a d > < a d >2 \bar ":|:" r4 dis,\p dis r \grace { b'16\f^( } b'8)[ \times 2/5 { b,16( cis dis cis b]) } e8-|[ \times 2/5 { e,16( fis g fis e]) } b'8[ b,] g16[( b e g]) b[( e g b]) a[( g) g( e])dis16[( e) dis( e]) b8.[ a16] g16[( fis e d]) cis2 r4 \grace { a'16^( } a'8)[ \times 2/5 { a,16( b cis b a]) } d8-|[ \times 2/5 { d,16( e fis e d]) } a'8[ a,]
   \times 2/3 { d8[( a fis']) }
@@ -26,7 +26,7 @@ violin_minuetto = \relative c' {
   cis16[( b a b]) cis[( d e fis]) g[( fis g e]) a4 fis16[( d fis a]) g16[( e) cis( e])
 
 
-  d8[( fis]) r fis-| e[( g]) \grace { fis16 } a4 fis16[( d fis a]) g[( e) cis( e]) d8\f < d, c' >4_"mo" < d c' >4 < d c' >8 < d b' >4 g4\p g 
+  d8[( fis]) r fis-| e[( g]) \grace { fis16 } a4 fis16[( d fis a]) g[( e) cis( e]) d8\f < d, c' >4_"mo" < d c' >4 < d c' >8 < d b' >4 g4\p g
   << { c2( b4-.) a-.( a-. a-. a4. s8)  } \\ { g2.\< g4\!\f( g g) g8[(e fis) d'-|]  } >>  c16[( b c a]) g4-.\p( g-. g-.)
   << { c2( b4) a a2 b c4 } \\ { g2.\< g4 fis2 g\!\f a4 } >>
 
@@ -57,13 +57,13 @@ violin_duetto_v = \relative c' {
   \partial 4 d4
   < g, b' g' >4.( fis''16[ e]) d4 << { d4 d2 } \\ { b4 \times 4/6 { c8[^( b c a b c]) } } >> b8[( d]) c16[( b c a]) g4 g8[ g] \grace { b16 } a8[( g a d]) c2( \times 4/6 { b8)[ g a b c d] }
 
-  << { e4 e8.[ e16] e4 d c } \\ { c4 c8.[ c16] c4 b a } >> \grace { d16^( } a'2) 
+  << { e4 e8.[ e16] e4 d c } \\ { c4 c8.[ c16] c4 b a } >> \grace { d16^( } a'2)
   \times 2/3 { a8[( fis d]) }
   g8[( d) e( c]) b4 a8[( d]) c16[( b a g]) g4( \times 4/6 { g8)[ d-| c-| b-| a-| g-|] } < g e' >4 r r2 r4 << { fis'8.[ fis16] fis4 fis g } \\ { d8.[ d16] d4 c b } >> g'8[( b,]) b8[ c16 b] a8-|[ g-|]
 
-  d'4 d' d,8[ d'] c16[( b) c( a]) g2\p << { c2 b e } \\ { g,2\rfz g g } >> d'8[( b) a( g]) a4.( b16[ c]) c8[( b e d]) cis[( d c a]) g2\p 
+  d'4 d' d,8[ d'] c16[( b) c( a]) g2\p << { c2 b e } \\ { g,2\rfz g g } >> d'8[( b) a( g]) a4.( b16[ c]) c8[( b e d]) cis[( d c a]) g2\p
 
-  << { cis2 d e4.( fis16[ g]) } \\ { g,2\< fis a\f } >> 
+  << { cis2 d e4.( fis16[ g]) } \\ { g,2\< fis a\f } >>
   \times 4/6 { fis'8[ a g fis e d] }
   \times 4/6 { cis8[ e d cis b a] }
   d8[( fis]) a,4 r e8\p[( g]) fis[( a) d8.( cis16]) cis4-| e8.[( d16]) d8-|\rfz[ fis,( a g])
@@ -88,7 +88,7 @@ violin_duetto_v = \relative c' {
   \times 2/3 { fis8[ e d] }
   g,8[ b'] b4.\trill b8-|[ cis-| d-|] a,[ cis'] cis4.\trill cis8-|[ d-| e-|] \grace { e16 } d16[( cis d e]) fis4( \times 4/6 { fis8[) e d cis b a] }
 
-  g8[( e']) e4( \times 4/6 { e8[) d cis b a g] } 
+  g8[( e']) e4( \times 4/6 { e8[) d cis b a g] }
   \times 2/3 { fis8[ d' a] }
   \times 2/3 { b8[ g e] }
   \grace { d16[ e] } e2\trill d8 r a r g r fis r r4
@@ -100,20 +100,20 @@ violin_duetto_v = \relative c' {
   fis8.[ e16]
   \times 2/3 { d8[ e fis] }
 
-  < d b' >4-| 
+  < d b' >4-|
   \times 2/3 { g,8[ b d] }
   g,8[ g'-| e-| d-|] < cis e >4
   \times 2/3 { a8[ cis e] }
-  a,8[ a'-| gis-| g-|] \grace { g16 } fis16[( e fis g]) a8-.[ a-.] a4-. 
+  a,8[ a'-| gis-| g-|] \grace { g16 } fis16[( e fis g]) a8-.[ a-.] a4-.
   \times 2/3 { a8-.[ g-. fis-.]} e8 r a,[( g']) < a, g' >4
   \times 2/3 { g'8-.[ fis-. e-.]}
   d4 g, a a << { a'2( a8)( d4 cis8) } \\ { d,8 \times 2/3 { fis16[ e d]} e8[ g] fis[ fis] e4 } >>
 
   << { a2( a8)( d4 cis8) cis2( d4) } \\ { d,8 \times 2/3 { fis16[ e d]} e8[ g] fis[ fis] e4 e2( d4) } >> \bar ":|:"
 
-  a''4 < d,, fis' d' >4.( cis''16[ b]) a4 << { a4 a2  } \\ { fis4 \times 4/6 { g8[^( fis g e fis g]) } } >> fis8[( a]) g16[( fis g e]) d4 d8[ d] \grace { fis16 } e8[( d e a]) g2( \times 4/6 { fis8[)( d e fis g a]) } 
+  a''4 < d,, fis' d' >4.( cis''16[ b]) a4 << { a4 a2  } \\ { fis4 \times 4/6 { g8[^( fis g e fis g]) } } >> fis8[( a]) g16[( fis g e]) d4 d8[ d] \grace { fis16 } e8[( d e a]) g2( \times 4/6 { fis8[)( d e fis g a]) }
 
-  << { b4 b8.[ b16] b4 a g } \\ { g4 g8.[ g16] g4 fis e } >> \grace { a,16^( } e''2) \times 2/3 { e8[( cis) a-|] } d8[( a) b( g]) fis4 e8[( a]) g16[( fis e d]) d4 r2 << { fis,4( g fis a-|) } \\ { a,2. } >> < a g' e' >4.^( d'8) 
+  << { b4 b8.[ b16] b4 a g } \\ { g4 g8.[ g16] g4 fis e } >> \grace { a,16^( } e''2) \times 2/3 { e8[( cis) a-|] } d8[( a) b( g]) fis4 e8[( a]) g16[( fis e d]) d4 r2 << { fis,4( g fis a-|) } \\ { a,2. } >> < a g' e' >4.^( d'8)
   \times 2/3 { cis8[( d b]) }
   \times 2/3 { a8[( b g]) }
   fis4-| r r a < a, g' e' >4.^( d'8) cis16[( e a g]) fis[( e d cis])
@@ -124,7 +124,7 @@ violin_duetto_v = \relative c' {
 
   \times 2/3 { fis,8[( b fis']) }
   \times 2/3 { a8-.[ g-. fis-.] }
-  g16[( b,) b'( b,]) a'16[( b,) g'( b,]) fis'16[( b,) a'( b,]) g'16[( b,) fis'( b,]) 
+  g16[( b,) b'( b,]) a'16[( b,) g'( b,]) fis'16[( b,) a'( b,]) g'16[( b,) fis'( b,])
   \times 2/3 { g8[( b e]) }
   \times 2/3 { g8-.[ fis-. e-.] }
   \times 2/3 { fis,8[( b fis']) }
@@ -137,7 +137,7 @@ violin_duetto_v = \relative c' {
   g8\p[( d) b'8.( a16]) a8[( d,) c'8.( b16]) \grace { b16^( } g'4.\rfz)( fis16[ e])
   \times 2/3 { d8[ e c] }
   \times 2/3 { b8[ c a] }
-  g8\p[( d) b'8.( a16]) a8[( d,) c'8.( b16]) \grace { b16^( } g'4.)( fis16[ e]) 
+  g8\p[( d) b'8.( a16]) a8[( d,) c'8.( b16]) \grace { b16^( } g'4.)( fis16[ e])
   \times 2/3 { d8[ e c] }
   \times 2/3 { b8[ c a] }
   g4\f r r16 d[( g) fis-|] e-|[ d-| c-| b-|] a8-|[ b16( c]) d[ e fis g] a[ b c b] a[ g fis e]
@@ -151,22 +151,22 @@ violin_duetto_v = \relative c' {
   \times 2/3 { c8[ e g] }
   c,8[ c'-| a-| g-|]
 
-  < fis a >4 
+  < fis a >4
   \times 2/3 { d8[ fis a] }
-  d,8-|[ d-| cis-| c-|] \grace { c16 } b16[( a b c]) d8-.[ d-.] d4 
+  d,8-|[ d-| cis-| c-|] \grace { c16 } b16[( a b c]) d8-.[ d-.] d4
   \times 2/3 { d8-.[ c-. b-.] }
   a8 r8 << { d4 d } \\ { c4 c } >>
   \times 2/3 { c8-.[ b-. a-.] }
   g4 c d d g16-|[ g( a\trill g]) fis16-|[ g( a\trill g])
-   e16-|[ g( a\trill g])
-   d16-|[ g( a\trill g])
+  e16-|[ g( a\trill g])
+  d16-|[ g( a\trill g])
   \times 2/3 { g,8[( d' g]) }
   \times 2/3 { b8[ d fis] }
 
   \times 4/6 { g8[ d c b c a] }
   g16-|[ g( a\trill g]) fis16-|[ g( a\trill g])
-   e16-|[ g( a\trill g])
-   d16-|[ g( a\trill g])
+  e16-|[ g( a\trill g])
+  d16-|[ g( a\trill g])
   \times 2/3 { g,8[( d' g]) }
   \times 2/3 { b8[ d fis] }
   \times 4/6 { g8[ d c b a g] }

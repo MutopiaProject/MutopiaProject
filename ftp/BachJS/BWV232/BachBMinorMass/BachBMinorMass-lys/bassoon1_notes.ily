@@ -129,4 +129,3 @@ bassoonOneAria = \relative c'
   %vivace
   d4 r r |
 }
-

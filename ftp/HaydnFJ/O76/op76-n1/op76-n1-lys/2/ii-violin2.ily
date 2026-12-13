@@ -84,7 +84,7 @@ violinIISecondMov =  \relative a {
   | d4-\! cis4.\p b8 ~
   | b4 g e8 e
 
-  \cadenzaOn <a, dis>4.*4\fz\fermata-\> ~ 
+  \cadenzaOn <a, dis>4.*4\fz\fermata-\> ~
   <a dis>4\fermata-\! r8 \cadenzaOff
 
   \set Score.currentBarNumber = #58

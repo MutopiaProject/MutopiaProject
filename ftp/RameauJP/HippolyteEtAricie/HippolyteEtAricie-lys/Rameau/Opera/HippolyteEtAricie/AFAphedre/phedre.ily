@@ -28,4 +28,4 @@ la'2 r8 re''16 re'' mi''8 fa'' |
 mi''2. mi''8 fa'' |
 \appoggiatura mi'' re''1 |
 R1 |
-r2 
+r2

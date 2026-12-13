@@ -1,12 +1,13 @@
 \score {
   \new StaffGroupNoBar <<
-    \newTinyStaff \withLyrics << 
-      \global \includeNotes "psyche-roi" 
+    \newTinyStaff \withLyrics <<
+      \global \includeNotes "psyche-roi"
     >> \includeLyrics "paroles"
-    \new Staff << 
+    \new Staff <<
       \global \clef "basse" \includeNotes "basse"
       \includeFigures "chiffres"
-      { s1 s2.*2 s1 s2. s1 \pageBreak
+      {
+        s1 s2.*2 s1 s2. s1 \pageBreak
         s2.*3 s1
         s2.\noBreak s2.\noBreak s2.\noBreak s1
         s1*3

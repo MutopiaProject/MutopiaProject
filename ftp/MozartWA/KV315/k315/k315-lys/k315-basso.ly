@@ -17,8 +17,8 @@
     \compressFullBarRests
 
     \tempo "Andante."
-	\time 2/4
-	\bassoPart
+    \time 2/4
+    \bassoPart
   >>
 
   \midi {

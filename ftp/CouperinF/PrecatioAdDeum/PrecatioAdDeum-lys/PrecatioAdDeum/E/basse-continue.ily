@@ -78,4 +78,3 @@ fa2 re |
 sol do4. fa,8 |
 sol,1 |
 do\fermata |
-

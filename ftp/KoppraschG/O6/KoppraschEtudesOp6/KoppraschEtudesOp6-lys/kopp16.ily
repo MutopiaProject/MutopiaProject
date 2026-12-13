@@ -36,4 +36,3 @@ koppSixteen = \relative c'
     e8( c) r4 r2 |
   }
 }
-

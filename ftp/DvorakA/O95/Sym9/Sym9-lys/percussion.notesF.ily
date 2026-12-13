@@ -202,4 +202,3 @@ cymbalmF = \drummode {
   } cymc2\mf~ cymc1~ cymc4 r4 r2
   R1*282
 }
-

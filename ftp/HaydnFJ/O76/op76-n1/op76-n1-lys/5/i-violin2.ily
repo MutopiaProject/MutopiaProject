@@ -6,7 +6,7 @@ violinIIFirstMov =  \relative a {
   \override Staff.Hairpin.minimum-length = #5
 
   r8
-  | <a fis'>-.\p r <a fis'>-. 
+  | <a fis'>-.\p r <a fis'>-.
   << { \slurUp <a g'>4.( ~ \slurNeutral } { s4-\> s8-\! } >>
   | <a fis'>8) g'( a) g4\fz( a8)
   | b4. e, ~
@@ -22,7 +22,7 @@ violinIIFirstMov =  \relative a {
   | fis'8( g a) g4(\fz a8)
   | b4. e, ~
   | e8 r gis a( gis g)
-  | <a, fis'>-.\p r <a fis'>-. 
+  | <a, fis'>-.\p r <a fis'>-.
   << { \slurUp <a g'>4.( ~ \slurNeutral } { s4-\> s8-\! } >>
   | <a fis'>8) g'( a) g4\fz( a8)
   | b2. ~
@@ -33,7 +33,7 @@ violinIIFirstMov =  \relative a {
 
   % 20
   | e,8) r gis a( gis g)
-  | <a, fis'>-.\p r <a fis'>-. 
+  | <a, fis'>-.\p r <a fis'>-.
   << { \slurUp <a g'>4.( ~ } { s4-\> s8-\! } >>
   | <a fis'>8.)( \slurNeutral g'16 a8) g4\fz( a8)
   | b4. e, ~
@@ -62,11 +62,11 @@ violinIIFirstMov =  \relative a {
   % 40
   | g16 fis( a bes c a) d,4 bes'8 ~
   | bes16( a c d es c) f,!8[\f r16 \lbcOne d-! f-! bes]-!
-  | d32( c) bes-. a-. g( f) es-. d-. c( bes) a-. bes-. 
+  | d32( c) bes-. a-. g( f) es-. d-. c( bes) a-. bes-.
   c8[ r16 \lbcOne f-! a-! c]-!
   | es32( d)c-. bes-. a( g) f-. es-. d( c) bes-. a-.
   bes8[ r16 \lbcOne d-! f-! bes]-!
-  | d32( c) bes-. a-. g( f) es-. d-. c( bes) a-. bes-. 
+  | d32( c) bes-. a-. g( f) es-. d-. c( bes) a-. bes-.
   c8[ r16 \lbcOne f-! a-! c]-!
   | es32( d)c-. bes-. a( g) f-. es-. d( c) bes-. a-.
   bes8[ r16 \lbcOne bes'-! d-! f]-!
@@ -88,7 +88,7 @@ violinIIFirstMov =  \relative a {
   \bar "||"
   \key d \major
 
-  | <a, fis'>-.\p r <a fis'>-. 
+  | <a, fis'>-.\p r <a fis'>-.
   << { \slurUp <a g'>4.( ~ \slurNeutral } { s4-\> s8-\! } >>
   | <a fis'>8) g'( a) g4\fz( a8)
 
@@ -105,7 +105,7 @@ violinIIFirstMov =  \relative a {
   | e,8) r gis a( gis g)
 
   % 70
-  | <a, fis'>-.\p r <a fis'>-. 
+  | <a, fis'>-.\p r <a fis'>-.
   << { \slurUp <a g'>4.( ~ \slurNeutral } { s4-\> s8-\! } >>
   | <a fis'>8) g'( a) g4\fz( d8)
   | fis4.( g)
@@ -175,7 +175,7 @@ violinIIFirstMov =  \relative a {
   | a8-! e''-! r r4 r8
   | a,,,-! d-! fis-! a-! d-! fis-!
   | a4 r8 <d,, a' fis'>4 r8
-  | <d a' fis'>4 r8 r4 r8    
+  | <d a' fis'>4 r8 r4 r8
 
   \bar "|."
 }

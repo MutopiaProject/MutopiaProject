@@ -19,8 +19,8 @@
   maintainerWeb = "http://matela.com.br/"
   moreInfo = "Other Public Domain Sheet Music: http://imslp.org/wiki/Lute_Pieces,_BWV_995-1000_(Bach,_Johann_Sebastian)"
 
- footer = "Mutopia-2011/04/01-1743"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2011/04/01-1743"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
@@ -101,7 +101,7 @@ bassAend = { g2. \dn }
 
   b2.    b'8 fis |
   b8 ais b cis   dis4 b |
-  
+
   gis4   fis8 e a4   e8 g |
   e4 d cis a |
 
@@ -128,7 +128,7 @@ bassAend = { g2. \dn }
 trebleBend = { e2.  }
 bassBend = { e,2.  }
 
-treble = { 
+treble = {
   \repeat volta 2 { \trebleA \trebleAend }
   \repeat volta 2 { \trebleB \trebleBend }
 }
@@ -150,7 +150,7 @@ commands = {
 \score {
   \new PianoStaff <<
     \new Staff = "up" {
-      \clef treble \commands 
+      \clef treble \commands
       \new Voice \relative c { \partial 4 \treble %{\bar "|."%} }
     }
     \new Staff = "down" {
@@ -161,4 +161,3 @@ commands = {
   \layout{ }
   \midi{ }
 }
-

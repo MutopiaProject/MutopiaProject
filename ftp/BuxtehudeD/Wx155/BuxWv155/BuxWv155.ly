@@ -14,9 +14,9 @@
   subtitle = "BuxWV 155"
   composer = "Dietrich Buxtehude (1637-1707)"
 
- footer = "Mutopia-2015/11/18-2075"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/11/18-2075"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 #(set-default-paper-size "a4" 'landscape)
@@ -64,7 +64,7 @@ vxsop = \relative c'' {
   %%20
   r2 d8 a16 d bes4
   a4~ a a8. a16 g4
-  f4 r r d'8 a16 d 
+  f4 r r d'8 a16 d
   c4 bes bes a \break
   a8. a16 g8. g16 c4 bes8. g16
   %%25
@@ -148,16 +148,16 @@ vxsop = \relative c'' {
   r16 e g e c' e, a e fis a c fis,
   bes4 r16 a bes a d4
   c8 e16 c f8 a, d d
-  bes16 g bes c d2 
+  bes16 g bes c d2
   %%90
   e8 e, g f16 g f g f32 g f e \noBreak
   f4 r4 a4 \noPageBreak
-  r4 c4~ c16 a b8 
+  r4 c4~ c16 a b8
   c4 r r8 f
   d16 bes d e f4~f16 a g f
   %%95
   e8 e16 f g4 r16 a, bes c
-  a2 g8. bes16 \break 
+  a2 g8. bes16 \break
   a4 r r8 c
   a16 f a bes c2~
   c8 b16 c d4 r
@@ -204,7 +204,7 @@ vxsop = \relative c'' {
   bes d bes g bes d bes8 a16 c a8
   bes8 r16 bes a bes a g~g a g32 a g fis
   %%135
-  g2 r4 \break 
+  g2 r4 \break
   g32 d e fis g a bes c d g, a bes c d e fis g4
   \time 4/4
   r2 \tuplet 3/2 4 { g8 bes d, fis a c,}
@@ -330,9 +330,9 @@ vxalt = \relative c' {
   g4 bes2
   %%90
   a4 cis,2
-  d4 r16 c e c f4 
-  r16 e g e a4 f8. f16 
-  r16 e g e c' c, e c a'4~ 
+  d4 r16 c e c f4
+  r16 e g e a4 f8. f16
+  r16 e g e c' c, e c a'4~
   a8 g r16 e f g a8 b
   %%95
   r16 c8.~c16 c bes c g4~
@@ -567,7 +567,7 @@ vxten = \relative c' {
   \tuplet 3/2 4 {g,8 bes d c bes a bes a g fis a d}
   %%140
   \stemUp \tuplet 3/2 4 {bes4~bes8 bes4~bes8} a2
-  
+
 }
 
 vxbas = \relative c {
@@ -586,7 +586,7 @@ vxbas = \relative c {
   %%10
   g8. g16~g8 f32 g f e f4~f8 f
   e4~e8 e8~ <<{\voiceFour e2 s4} \new Voice {\voiceFour a4~a8 a~ a8. a16}  >>
-      r8 r16 cis, d4 e
+  r8 r16 cis, d4 e
   d2 r2
   r8 r16 d e4 r2
   %%15
@@ -794,7 +794,7 @@ ped = \relative c {
   c'4 a d
   g,4 d' bes
   a4 r r
-  R2. 
+  R2.
   %%90
   R2.
   R2.
@@ -898,4 +898,3 @@ ped = \relative c {
   }
   \midi {}
 }
-

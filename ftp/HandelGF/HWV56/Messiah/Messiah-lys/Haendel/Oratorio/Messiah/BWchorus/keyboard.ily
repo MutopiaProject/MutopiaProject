@@ -2,8 +2,10 @@
   \new Staff = "up" <<
     \global
     {
-      << { re''4. <la'' fad''>8 <si'' sol''>8[ <la'' fad''>8] } \\
-         { <fad' la'>8 sol' la' re'' re''[ re''] } >> r4 |
+      <<
+        { re''4. <la'' fad''>8 <si'' sol''>8[ <la'' fad''>8] } \\
+        { <fad' la'>8 sol' la' re'' re''[ re''] }
+      >> r4 |
       <re''' fad'' la''>4. <fad'' re'' la'>8 <sol'' dod'' sol'> <fad'' re'' la'> r <la'' la' re''> |
       << { sol'' fad'' mi''4 } \\ { dod''8 <re'' la'>4 <dod'' mi'>8 } >> <re'' fad'>8 <la' fad'> <si' sol'> <dod'' mi'> |
       <re'' fad'>4 r <re'' re'>4. <la' fad' re'>8 |
@@ -43,12 +45,16 @@
       <dod'' la''>8 <mi'' dod'' la'>16 <mi'' dod'' la'> <la'' mi'' dod''>8 <mi'' dod'' la'> |
       <la'' re''> <la'' fad''>16 <la'' fad''> <re''' la'' fad''>8 <la'' fad'' re''>
       <mi'' la''> <la'' dod'' mi''>16 <la'' dod'' mi''> <la'' mi'' dod''>8 <mi'' dod'' la'> |
-      << { re''2 mi''4 fad'' | sol'' sol''2 \voiceTwo fad''4 | mi''4 } \\
-         { r8 <la' fad'>16 <la' fad'> <fad' la'>8 <la' fad'>16 <la' fad'>
-           <la' mi'>8 <dod'' la'>16 <dod'' la'> <re'' la'>8 <re'' la'>16 <re'' la'>
-           <re'' sol'>8 <si' re''>16 <si' re''> <mi'' si'>8 <mi'' sol'>16 <mi'' sol'>
-           <mi'' dod''>8 <dod''' mi''>16 <dod''' mi''> \voiceOne re'''8 re''' |
-           <re''' si''>8[ <re''' sol''>8] } >> <dod''' mi''>8. <dod''' mi''>16
+      <<
+        { re''2 mi''4 fad'' | sol'' sol''2 \voiceTwo fad''4 | mi''4 } \\
+        {
+          r8 <la' fad'>16 <la' fad'> <fad' la'>8 <la' fad'>16 <la' fad'>
+          <la' mi'>8 <dod'' la'>16 <dod'' la'> <re'' la'>8 <re'' la'>16 <re'' la'>
+          <re'' sol'>8 <si' re''>16 <si' re''> <mi'' si'>8 <mi'' sol'>16 <mi'' sol'>
+          <mi'' dod''>8 <dod''' mi''>16 <dod''' mi''> \voiceOne re'''8 re''' |
+          <re''' si''>8[ <re''' sol''>8]
+        }
+      >> <dod''' mi''>8. <dod''' mi''>16
       <re''' la'' re''>8 <la'' re'' fad''>16 <la'' re'' fad''> <fad'' la' re''>8 <re'' fad'' la'>16 <re'' fad'' la'> |
       << { sol''8 <si'' sol''> <si'' sol''> <si'' sol''> } \\ { re''8 re''16 re'' re''8 mi'' } >>
       <la'' fad''>8 <la'' fad'' la'>16 <la'' fad'' la'> <fad'' re'' la'>8 <re'' la' fad'> |
@@ -98,8 +104,10 @@
       la' la'[ si' dod''] << { r8 fad'' sold'' la'' } \\ { fad' la' mi'' la'  } >>|
       << { re''8 dod'' re'' mi''16 re'' <dod'' la'>4 la''4 } \\ { la'4 sold' } >>|
       re'''4 fad'' si'' re''8 <re'' la'> |
-      << { sol''4 fad''8 mi'' <fad'' re''>4 <mi'' dod''>8. re''16 } \\
-         { re''8 dod'' <la' re''> <si' re''> la'2 } >>|
+      <<
+        { sol''4 fad''8 mi'' <fad'' re''>4 <mi'' dod''>8. re''16 } \\
+        { re''8 dod'' <la' re''> <si' re''> la'2 }
+      >>|
       re''2 r2 |
       r4 r8 <la'' re''> <si'' sol'' re''> <la'' fad'' re''> r <la'' re''> |
       <si'' sol'' re''> <la'' fad'' re''> r4 r2 |
@@ -117,10 +125,16 @@
       <re''' fad'' la'' re''>8 <re'' fad''>16 <mi'' sol''> <fad'' la'' re''>8 <fad'' re''>16 <sol'' mi''> |
       <la'' fad''>8 <fad'' re''>16 <sol'' mi''> <la'' fad''>8 <si'' sol''>16 <dod''' mi''>
       re'''8 fad''16 sol'' << la''4 \\ { re''16 sol'' fad'' mi'' } >> |
-      << { re'''4 fad'' si'' re'' } \\ { re''16 dod'' re'' mi'' re'' dod'' si' la'
-                                         <re'' si'> la' si' sol' la'8 la'' } >>|
-      << { sol''4 fad''8 mi'' mi''4. re''8 } \\
-         { <dod'' mi''>4 <la' re''>8 <la' re''> <re'' la'>8 la'16 la' <dod'' la'>8 la' } >>|
+      <<
+        { re'''4 fad'' si'' re'' } \\ {
+          re''16 dod'' re'' mi'' re'' dod'' si' la'
+          <re'' si'> la' si' sol' la'8 la''
+        }
+      >>|
+      <<
+        { sol''4 fad''8 mi'' mi''4. re''8 } \\
+        { <dod'' mi''>4 <la' re''>8 <la' re''> <re'' la'>8 la'16 la' <dod'' la'>8 la' }
+      >>|
       << { re''4 r8 <la'' re''> } \\ { fad'8 re'16 re' fad'8 la'16 la' } >>
       <si'' sol'' re''>8 <la'' fad'' re''> re'' <la'' re''> |
       <si'' sol'' re''> <la'' fad'' re''> <la'' fad''> <la'' re'' fad''>
@@ -182,8 +196,10 @@
       mi2 re4 r |
       r r8 la re' re r fad |
       si sold la4 r8 mi re mi |
-      dod la sol la << { r8 la re' re' | re'4 r8 si mi' dod' re'4 } \\
-                       { fad4 r8 fad | sol re r4 r r8 sol } >> |
+      dod la sol la <<
+        { r8 la re' re' | re'4 r8 si mi' dod' re'4 } \\
+        { fad4 r8 fad | sol re r4 r r8 sol }
+      >> |
       la la, r la fad re r << fad' \\ re' >> |
       <mi' dod'> <dod' la> \downup la' \downdown <mi' dod'> re' <re' re> dod' <la fad> |
       <re' si> <mi' sold> la re mi mi, r mi |

@@ -3,7 +3,7 @@ nous ai -- mons le mê -- me vain -- queur.
 
 Fiè -- re gloi -- re, c'est vous,
 
-C'est vous, dou -- ce Sa -- ges -- se, 
+C'est vous, dou -- ce Sa -- ges -- se,
 
 c'est vous qui par -- ta -- gez a -- vec moi son grand cœur.
 C'est vous, c'est vous qui par -- ta -- gez a -- vec moi son grand cœur.

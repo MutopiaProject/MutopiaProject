@@ -8,12 +8,14 @@ graceStroke = \once \override Flag.stroke-style = #"grace"
 
 cue = \once \override Flag.stroke-style = #'()
 
-smallNote = { \once \override NoteHead.font-size = #-4
-	      \once \override Stem.font-size = #-4 }
+smallNote = {
+  \once \override NoteHead.font-size = #-4
+  \once \override Stem.font-size = #-4
+}
 
 shiftNoteRight = {
-    \once \override NoteHead.extra-offset = #'(0.35 . 0.0)
-    \once \override Stem.extra-offset = #'(0.35 . 0.0)
+  \once \override NoteHead.extra-offset = #'(0.35 . 0.0)
+  \once \override Stem.extra-offset = #'(0.35 . 0.0)
 }
 
 raiseDynamics = \once \override DynamicText.extra-offset = #'(0 . 1.0)
@@ -62,10 +64,10 @@ LowerText = \once \override TextScript.extra-offset = #'(0 . -2)
 raiseBeam = \once \override Stem.details.beamed-lengths = #'(4)
 
 tupletNum = \override TupletBracket.number-visibility % number-visibility is deprecated. Tune the TupletNumber instead
- = ##t
+= ##t
 
 noTupletNum = \override TupletBracket.number-visibility % number-visibility is deprecated. Tune the TupletNumber instead
- = ##f 
+= ##f
 
 tupletBracket = \override TupletBracket.bracket-visibility = ##t
 
@@ -91,68 +93,146 @@ stemOff = \override Stem.transparent = ##t
 stemOn = \override Stem.transparent = ##f
 
 blankNotes = {
-    \override NoteHead.transparent = ##t
-    \override Stem.transparent = ##t
+  \override NoteHead.transparent = ##t
+  \override Stem.transparent = ##t
 }
 
 visibleNotes = {
-    \override NoteHead.transparent = ##f
-    \override Stem.transparent = ##f
+  \override NoteHead.transparent = ##f
+  \override Stem.transparent = ##f
 }
 
-naturalTrill = \markup { \super \fontsize #-3.0 \natural \hspace #0.1
-			 \normalsize \musicglyph #"scripts.trill" }
+naturalTrill = \markup {
+  \super \fontsize #-3.0 \natural \hspace #0.1
+  \normalsize \musicglyph #"scripts.trill"
+}
 
-flatTrill = \markup { \super \fontsize #-3.0 \flat \hspace #0.1
-			 \normalsize \musicglyph #"scripts.trill" }
+flatTrill = \markup {
+  \super \fontsize #-3.0 \flat \hspace #0.1
+  \normalsize \musicglyph #"scripts.trill"
+}
 
-sharpTrill = \markup { \super \fontsize #-3.0 \sharp \hspace #0.1
-			 \normalsize \musicglyph #"scripts.trill" }
+sharpTrill = \markup {
+  \super \fontsize #-3.0 \sharp \hspace #0.1
+  \normalsize \musicglyph #"scripts.trill"
+}
 
-naturalTurn = \markup { \hspace #0.15
-			\center-column { { \fontsize #-3.0 \natural }
-					{ \musicglyph #"scripts.turn" } } }
-turnNatural = \markup { \hspace #0.15
-			\center-column { { \musicglyph #"scripts.turn" }
-					{ \fontsize #-3.0 \natural } } }
+naturalTurn = \markup {
+  \hspace #0.15
+  \center-column {
+    { \fontsize #-3.0 \natural }
+    { \musicglyph #"scripts.turn" }
+  }
+}
+turnNatural = \markup {
+  \hspace #0.15
+  \center-column {
+    { \musicglyph #"scripts.turn" }
+    { \fontsize #-3.0 \natural }
+  }
+}
 
-sharpTurn = \markup { \hspace #0.15
-		      \center-column { { \fontsize #-3.0 \sharp }
-				      { \musicglyph #"scripts.turn" } } }
-turnSharp = \markup { \hspace #0.15
-		      \center-column { { \musicglyph #"scripts.turn" }
-				      { \fontsize #-3.0 \sharp } } }
+sharpTurn = \markup {
+  \hspace #0.15
+  \center-column {
+    { \fontsize #-3.0 \sharp }
+    { \musicglyph #"scripts.turn" }
+  }
+}
+turnSharp = \markup {
+  \hspace #0.15
+  \center-column {
+    { \musicglyph #"scripts.turn" }
+    { \fontsize #-3.0 \sharp }
+  }
+}
 
-flatTurn = \markup { \hspace #0.15
-		     \center-column { { \fontsize #-3.0 \flat }
-				     { \musicglyph #"scripts.turn" } } }
-turnFlat = \markup { \hspace #0.15
-		     \center-column { { \musicglyph #"scripts.turn" }
-				     { \fontsize #-3.0 \flat } } }
+flatTurn = \markup {
+  \hspace #0.15
+  \center-column {
+    { \fontsize #-3.0 \flat }
+    { \musicglyph #"scripts.turn" }
+  }
+}
+turnFlat = \markup {
+  \hspace #0.15
+  \center-column {
+    { \musicglyph #"scripts.turn" }
+    { \fontsize #-3.0 \flat }
+  }
+}
 
-parentP = \markup{ \center-column {\line { \bold{\italic (}
-					  \dynamic p \bold{\italic )} }} }
+parentP = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic p \bold{\italic )}
+    }
+  }
+}
 
-parentF = \markup{ \center-column {\line { \bold{\italic (}
-					  \dynamic f \bold{\italic )} }} }
+parentF = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic f \bold{\italic )}
+    }
+  }
+}
 
-parentPP = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic pp \bold{\italic )} }} }
+parentPP = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic pp \bold{\italic )}
+    }
+  }
+}
 
-parentFF = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic ff \bold{\italic )} }} }
+parentFF = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic ff \bold{\italic )}
+    }
+  }
+}
 
-parentMP = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic mp \bold{\italic )} }} }
+parentMP = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic mp \bold{\italic )}
+    }
+  }
+}
 
-parentMF = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic mf \bold{\italic )} }} }
+parentMF = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic mf \bold{\italic )}
+    }
+  }
+}
 
-parentFP = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic fp \bold{\italic )} }} }
+parentFP = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic fp \bold{\italic )}
+    }
+  }
+}
 
-parentFZ = \markup{ \center-column {\line { \bold{\italic (}
-					   \dynamic fz \bold{\italic )} }} }
+parentFZ = \markup{
+  \center-column {
+    \line {
+      \bold{\italic (}
+      \dynamic fz \bold{\italic )}
+    }
+  }
+}
 
 parentCresc = \markup { \italic "(cresc.)" }
 parentDecresc = \markup { \italic "(decresc.)" }
@@ -167,16 +247,16 @@ lbcOne = \set stemLeftBeamCount = #1
 lbcTwo = \set stemLeftBeamCount = #2
 
 barNumberDefaultStyle = {
-    \override Score.BarNumber.font-size = #1
+  \override Score.BarNumber.font-size = #1
 }
 
 defaultMarks = {
-    \set Score.markFormatter = #(lambda (mark context)
-				 (make-bold-markup
-				  (make-box-markup 
-				   (make-markletter-markup (1- mark)))))
-    %\override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
-    \override Score.RehearsalMark.extra-offset = #'(0 . 1.5)
+  \set Score.markFormatter = #(lambda (mark context)
+                                (make-bold-markup
+                                 (make-box-markup
+                                  (make-markletter-markup (1- mark)))))
+  %\override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark.extra-offset = #'(0 . 1.5)
 }
 
 veryTiny = { \set fontSize = #-3 }

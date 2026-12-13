@@ -11,7 +11,7 @@ violeGroup =  \context PianoStaff = viole_group  <<
 		\set Staff.midiInstrument = #"viola"
 		\set Staff.instrumentName = #"Viola"
 		\set Staff.shortInstrumentName = #"Vla."
-		
+
 		\clef "alto"
 		%\set Staff.clefGlyph = #"clefs.C"
 		%\set Staff.clefPosition = #0
@@ -22,8 +22,8 @@ violeGroup =  \context PianoStaff = viole_group  <<
 		\set Staff.midiInstrument = #"viola"
 		\set Staff.instrumentName = #"Viola II"
 		\set Staff.shortInstrumentName = #"Vla. II"
-		
-		\clef "alto" 
+
+		\clef "alto"
 		%\set Staff.clefGlyph = #"clefs.C"
 		%\set Staff.clefPosition = #0
 
@@ -35,18 +35,17 @@ violeGroup =  \context PianoStaff = viole_group  <<
 %}
 
 violeGroup =   \context Staff = "viole" <<
-        \set Staff.aDueText = #""
-	\context Staff = "viole" {
-		\set Staff.midiInstrument = #"viola"
-		\set Staff.instrumentName = #"Viola"
-		\set Staff.shortInstrumentName = #"Vla."
+  \set Staff.aDueText = #""
+  \context Staff = "viole" {
+    \set Staff.midiInstrument = #"viola"
+    \set Staff.instrumentName = #"Viola"
+    \set Staff.shortInstrumentName = #"Vla."
 
-		\clef "alto" 
-		%\set Staff.clefGlyph = #"clefs.C"
-		%\set Staff.clefPosition = #0
+    \clef "alto"
+    %\set Staff.clefGlyph = #"clefs.C"
+    %\set Staff.clefPosition = #0
 
-		\global
-	}
-	\context Voice = "one" \partcombine \violaI \violaII
+    \global
+  }
+  \context Voice = "one" \partcombine \violaI \violaII
 >>
-

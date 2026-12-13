@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarone = \relative c' {
- \set Staff.instrumentName = "Gtr1 "
- \repeat volta 2 {
+guitarone = \relative c' {
+  \set Staff.instrumentName = "Gtr1 "
+  \repeat volta 2 {
     \tempo \markup \column { Adagio }
     r16 d16 [ \grace es16 d32 cis d16 ]
     \once \override Slur #'control-points = #'((.5 . 3.4) (0.6 . 4.4) (1.8 . 4.9) (2.4 . 4.3))
@@ -12,12 +12,12 @@
     g16 [ a32 bes a8 ] r4 r4 | % 4
     r16 d16 [ \grace ees16 d32 cis d16 ] \slurUp \appoggiatura d16 d'8 ~ [ d32 c bes a ] g [ f \TUpb as16 ~ as32 d, f16 ~ ] | % 5
     f16 [ es \grace f16 es32 d es16 ] \slurUp \appoggiatura es16 \TUpb es'8 ~ [ es32 d c bes ] a32 [ g bes16 ~ bes32 e, g16 ~] | % 6
-    g16 [ fis \grace g16 fis32 e fis16 ] 
-    \times 2/3 { b16 [ c es ] } 
+    g16 [ fis \grace g16 fis32 e fis16 ]
+    \times 2/3 { b16 [ c es ] }
     \scaleDurations #'(2 . 3) {
-	cis16  [d fis, ]
-	 bes16 [ a d,]
-	es16 [ b \TUpk c ~ ]
+      cis16  [d fis, ]
+      bes16 [ a d,]
+      es16 [ b \TUpk c ~ ]
     } | % 7
     c16 [ bes32 a bes8 ] r4 r4 | % 8
     r32 d,32 [ e fis g bes \TDne a16 ~ ] a16 [ bes8 b16 ] c16 [ cis8 d16 ] | % 9
@@ -26,15 +26,15 @@
     f,32 \prallprall [ e f16 e8 ] r32 d32 [ cis d e f g a ] bes [ a \TUpa d16 ~ d32 cis e16 ~ ] | % 12
     e16 [ a, \grace bes16 a32 gis a16 ] \slurUp \appoggiatura a16 a'8 ~ [ a32 bes (a gis ) ] a-. [ d, c bes c-. c (bes a ) ] | % 13
     a16 [ bes \grace c16 bes32 a bes16 ] \slurUp \appoggiatura bes16 bes'8 ~ [ bes32 es, d cis ] d [ c' b8 d,16 ] | % 14
-    cis16 [ bes8 a16 ] es'16 [ \TUpa d ~ d32 cis e g ] bes16 [ \TUpc a ~ a64 g f e d32 cis ] | % 15 
- }        
-	
- \alternative {
+    cis16 [ bes8 a16 ] es'16 [ \TUpa d ~ d32 cis e g ] bes16 [ \TUpc a ~ a64 g f e d32 cis ] | % 15
+  }
+
+  \alternative {
     { cis8 ([ d ]) r4 r4 }
     {cis8 ([ d ]) r4 r4 }
- }
+  }
 
- \repeat volta 2 {
+  \repeat volta 2 {
     r16 a'16 [
     \grace bes16 a32 gis a16 ] es [ \TUpa d ~ d32 es fis g ] a [ c, es8 \TUpa d16 ~ ] | % 18
     d16 [ f \grace g16 f32 es f16 ] as, [ \TDn g ~ g32 a b c ] d [ f, as8 \TDn g16 ~ ] | % 19
@@ -56,11 +56,9 @@
     \grace es16 d32 cis d16 ] d'8 ~ [ d32 c bes a ] g [ d' f,16 ~ f32 es d c ] | % 30
     d32 [ as' g f es d c b ] c [ f es d c bes a g ] a [ d c bes a g fis e ] | % 31
     fis32 [ bes a g fis e d cis ] d [ g fis e d c bes a ] bes [ es d c bes a g fis ] | % 32
+  }
+  \alternative {
+    { \grace fis16  g4 r4 r4 |} % 33
+    { g4 r4 r4 |}
+  }
 }
-\alternative {
-	{ \grace fis16  g4 r4 r4 |} % 33
-	{ g4 r4 r4 |} 
-    }
-}
-
-

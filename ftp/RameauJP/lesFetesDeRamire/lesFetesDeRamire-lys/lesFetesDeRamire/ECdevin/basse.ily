@@ -13,4 +13,4 @@ mid, |
 fad,1 |
 re,2. |
 la,4 ~ la,8. sold,16 fad,4 si, |
-mi, 
+mi,

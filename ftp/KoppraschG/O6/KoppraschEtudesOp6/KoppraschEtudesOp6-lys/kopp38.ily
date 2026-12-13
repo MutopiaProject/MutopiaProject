@@ -74,4 +74,3 @@ koppThirtyEight = \relative c''
   \times 2/3 {d( e d c d c b c b a b a)} |
   \times 2/3 {g( a g b c b} g4) r | \bar "|."
 }
-

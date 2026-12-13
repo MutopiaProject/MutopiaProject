@@ -6,20 +6,20 @@
   mutopiaopus = "Op. 11"
   mutopiainstrument = "Piano"
   source = "M.P. Belaieff (1895)"
-  %IMSLP #03773 
+  %IMSLP #03773
   % fingering by Keith OHara
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Keith OHara"
   title = "Prelude, Op. 11 No. 1"
   composer = "Alexander Scriabin (1872-1915)"
- footer = "Mutopia-2010/12/21-1779"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2010/12/21-1779"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \paper {
   %{ comment out for mutopiaproject }
-  #(set-paper-size "letter") 
+  #(set-paper-size "letter")
   bottom-margin = 13
   %annotate-spacing = ##t
   %indent = #0
@@ -34,12 +34,12 @@
 }
 
 
-% Definitions to override page-breaking 
+% Definitions to override page-breaking
 myExplicitBreak = {
-%  \break
+  %  \break
 }
 myExplicitPageBreak = {
-%  \pageBreak
+  %  \pageBreak
 }
 
 %%% Definitions for brevity
@@ -47,7 +47,7 @@ myExplicitPageBreak = {
 crescText = {
   %{\once%}\set crescendoText = \markup\italic\whiteout"cresc."
   %{\once%}\set crescendoSpanner = #'text
-  %{\once%}\set decrescendoText = \markup\italic\whiteout"dim." 
+  %{\once%}\set decrescendoText = \markup\italic\whiteout"dim."
   %{\once%}\set decrescendoSpanner = #'text
 }
 % supress the dashed leader after "cresc" or "dim"
@@ -78,14 +78,16 @@ inside = {
 }
 % Rests in the left hand with duration matcing a 5-tuple
 fiverest = {
-%  r4 s4 s8   % as in original edition
-%  r2 s8      % correct time, but spans the center beat
+  %  r4 s4 s8   % as in original edition
+  %  r2 s8      % correct time, but spans the center beat
   r4 r4 s8   % correct time, but placement not perfect
-%  r4 r4.     % time as if rests were in a 5-tuplet
+  %  r4 r4.     % time as if rests were in a 5-tuplet
 }
 %
-rhbrace = \markup { \postscript #"0.2 setlinewidth 
-[1 1] 0 setdash -0.2 -2 moveto -0.7 0 rlineto 0 9 rlineto stroke" }
+rhbrace = \markup {
+  \postscript #"0.2 setlinewidth 
+[1 1] 0 setdash -0.2 -2 moveto -0.7 0 rlineto 0 9 rlineto stroke"
+}
 
 %%% Note entry
 \include "english.ly"
@@ -95,7 +97,7 @@ rh = \relative c'' {
   \override PhrasingSlur #'height-limit = #3
   \clef treble
   \scaleDurations #'(4 . 5) {
-    \times 5/5 {d8--[\( a | c-- g d]} d'[-2 e\< a\> g\! e] 
+    \times 5/5 {d8--[\( a | c-- g d]} d'[-2 e\< a\> g\! e]
     d--[-1 a-2 | c---5 g d] d'--[ a-3 c-- g c,]\)
     \once\override PhrasingSlur #'height-limit = #4
     \once\override PhrasingSlur #'positions = #'(4 . 1.5)
@@ -115,7 +117,7 @@ rh = \relative c'' {
     g'[\( b, | fs' a, c] es[-3 fs a g b,]\)
     f'[\( a, |  e' g, bf] ds[-3 e g f a,]\)
     e'[^\( af, | \myExplicitBreak\barNumberCheck #15
-    %{   %} d af d,] e'[ g, d' g, d] 
+    %{   %} d af d,] e'[ g, d' g, d]
     e'[ fs, | d' fs, d] e'[ fs, d' fs, d]
     e'[ g, | d' g, d] e'[ g, d' g, d]
     <a'' a,>[ d, | <g g,> d g,] <a' a,>[ d, <g g,> d g,]\)
@@ -127,7 +129,7 @@ rh = \relative c'' {
     <d d,>[\( a | <c c,> g d] d'[ e a g e]
     <d d,>[ a-3 | <c c,> g-2 d] <d' d,>[ a <c c,> g c,]\)
     \clef bass
-    d[\(-\markup\italic\whiteout"accelerando" a-3 | c g-2 d] d'[ a c g c,] 
+    d[\(-\markup\italic\whiteout"accelerando" a-3 | c g-2 d] d'[ a c g c,]
     d'[ a | c g c,] d'[ a c g c,]\)
     r4 | r4 \clef treble <c'' e g c> r2
   }
@@ -140,7 +142,7 @@ lh = {
   \clef bass
   \slurDown
   \scaleDurations #'(4 . 5) {
-    \times 5/5 {c,8[(\p g, | f-1 g-4 f']) } \fiverest 
+    \times 5/5 {c,8[(\p g, | f-1 g-4 f']) } \fiverest
     c,[( g,| f-1 g-4 f']) c,[( g, e-1 g-3 e'])
     c,[(\< c\!-1 | bf-4 c' bf']) \fiverest
     c,[( c | bf c' bf']) f,[( c a-1 c' a'])
@@ -150,26 +152,26 @@ lh = {
     d,,[(\< d,\! | a, f c']) <<\fiverest {s4 s4\f s8}>>
     g,,[( g, | f b f'] b4*5/6\>-2 f\!-1 g,)
     c,8[(\p g, | f-1 g-4 f']) \fiverest
-    c,[(g, | \myExplicitBreak\barNumberCheck #10 
+    c,[(g, | \myExplicitBreak\barNumberCheck #10
     %{   %} f-1 g-4 f']) c,[( g, e-1 g e'])
     a,[( e | b d' gs']) \fiverest
     a,[(\pp e | d'-1 \clef treble e' d'']) \clef bass
     %{%} a,[( e c'-1 \clef treble e' c'']) \clef bass
     ds,[( ds | c' fs' a]) e,![(\< e b e' g])
     cs,[( cs | bf e' g]) d,![( d a d' f])
-    f,,[( f, | \myExplicitBreak\barNumberCheck #15  
+    f,,[( f, | \myExplicitBreak\barNumberCheck #15
     %{   %} d-4 af c']) g,,[( g, d-4 g c'])
     af,,[( af, | d-4 fs c']) a,,[( a, d fs c'])
     g,,[( g, d g c'])  g,,[( g, d g c'])
     g,,[( g, f b d'])  g,,[( g, f b d'])
     \stemUp\slurNeutral
-    <c,, c,>4(\ff | <g, f-1 g>4*3/4 <g f'-1 g'>) 
+    <c,, c,>4(\ff | <g, f-1 g>4*3/4 <g f'-1 g'>)
     % Problem: horizontal space before the clef is lost if
     %  it follows a note/rest with unusual duration/timing
     \once\override Staff.Clef #'minimum-X-extent = #'(-2 . 2.5)
-    \clef treble 
+    \clef treble
     %{    %} \stemNeutral d''8[^\rhbrace ( e'' a'' g'' e'']) \clef bass
-    \stemUp <c,, c,>4( | \myExplicitBreak\barNumberCheck #20  
+    \stemUp <c,, c,>4( | \myExplicitBreak\barNumberCheck #20
     %{    %} <g, f-1 g>4*3/4 <g f'-1 g'>) <c,, c,>4( <g, e g>4*3/4 <g e' g'>)
     \stemNeutral <c,, c,>4_( | <f g>4*3/4 <g,>)
     d'8[^\rhbrace ( e' a' g' e'])
@@ -199,9 +201,9 @@ pedal = {
   s2\us\ss s2\us\ss
   s2\us\ss s2
   s2       s2\us\ss
-  s2\us\ss s2  
+  s2\us\ss s2
   s2\us\ss s2\us\ss \barNumberCheck #20
-  s2\us\ss s2  
+  s2\us\ss s2
   s2\us\ss s2\us\ss
   s2\us\ss s2\us\ss
   s2       s2
@@ -222,14 +224,16 @@ pedal = {
       \key c \major
       \numericTimeSignature\time 2/2
       <<
-	\new Voice = "green" {
-	  %{colorize} \override NoteHead #'color = #green %}
-	  \tempo\markup{"Vivace" 
-	  \medium{\fontsize #-2 \note #"2" #UP "= 63–76"}}
-	  \partial 4*4/5 
-	  \rh
-	  \bar "|."
-	}
+        \new Voice = "green" {
+          %{colorize} \override NoteHead #'color = #green %}
+          \tempo\markup{
+            "Vivace"
+            \medium{\fontsize #-2 \note #"2" #UP "= 63–76"}
+          }
+          \partial 4*4/5
+          \rh
+          \bar "|."
+        }
       >>
     }
     \new Staff = "lower" {
@@ -239,12 +243,12 @@ pedal = {
       \key c \major
       \numericTimeSignature\time 2/2
       <<
-	\new Voice = "red" {
-	  %{colorize} \override NoteHead #'color = #red %}
-	  \dynamicUp
-	  \lh
-	}
-	%\context Voice = "red" \pedal
+        \new Voice = "red" {
+          %{colorize} \override NoteHead #'color = #red %}
+          \dynamicUp
+          \lh
+        }
+        %\context Voice = "red" \pedal
       >>
     }
   >>
@@ -269,4 +273,3 @@ pedal = {
     }
   }
 }
-

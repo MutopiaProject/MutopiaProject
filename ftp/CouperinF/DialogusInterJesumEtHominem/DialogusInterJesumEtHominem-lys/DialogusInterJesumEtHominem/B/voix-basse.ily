@@ -32,4 +32,4 @@ mi4 )\melismaEnd mi r mi' |
 do'8 [\melisma re' mi' re' ] do' [ si la sol ](|
 fad2 )\melismaEnd fad4 re |
 sol do re4. re8 |
-sol,2 r 
+sol,2 r

@@ -25,8 +25,8 @@ trumpetTwoMvtII = \relative c'
   c c r g |
   r c r c |
   c8\f r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    \times 2/3 {c16\semprePiuF g c} \times 2/3 {e c e} |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \times 2/3 {c16\semprePiuF g c} \times 2/3 {e c e} |
   g4. g,8 |
   c4.\ff e8-.\sf |
   c4. e8-.\sf |
@@ -71,4 +71,3 @@ trumpetTwoMvtII = \relative c'
   R2*70 |
   r4.\fermata
 }
-

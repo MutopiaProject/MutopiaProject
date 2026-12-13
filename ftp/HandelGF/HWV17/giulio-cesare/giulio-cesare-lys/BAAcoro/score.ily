@@ -37,27 +37,31 @@
       \lyricStaff \markup "Durastanti." <<
         \keepWithTag #'other \global
         \clef treble
-        \includeNotes #"soprano" >> \includeLyrics #"soprano-lyrics"
+        \includeNotes #"soprano"
+      >> \includeLyrics #"soprano-lyrics"
       \lyricStaff \markup "Robinson." <<
         \keepWithTag #'other \global
         \clef alto
-        \includeNotes #"alto" >> \includeLyrics #"alto-lyrics"
+        \includeNotes #"alto"
+      >> \includeLyrics #"alto-lyrics"
       \lyricStaff \markup \instruments {
         \smallCaps "Bigongi, e" \smallCaps "Berenstadt."
-      } 
+      }
       <<
         \keepWithTag #'other \global
         \clef tenor
-        \includeNotes #"tenor" >> \includeLyrics #"tenor-lyrics"
-      \lyricStaff \markup \instruments { 
-        \smallCaps "Boschi, e" \smallCaps "Le Guare." 
+        \includeNotes #"tenor"
+      >> \includeLyrics #"tenor-lyrics"
+      \lyricStaff \markup \instruments {
+        \smallCaps "Boschi, e" \smallCaps "Le Guare."
       }
       <<
         \keepWithTag #'other \global
         \clef bass
-        \includeNotes #"bass" >> \includeLyrics #"bass-lyrics"
+        \includeNotes #"bass"
+      >> \includeLyrics #"bass-lyrics"
     >>
-    
+
     \instrStaff \markup "Tutti Bassi." <<
       \keepWithTag #'other \global
       \clef bass
@@ -66,19 +70,21 @@
   >>
 
   \header {
-    act = \markup \column { 
+    act = \markup \column {
       \vspace #2
       "ATTO PRIMO"
       \vspace #1
     }
     scene = \markup \column {
-      "SCENA I." 
+      "SCENA I."
       \vspace #1
     }
-    scenedescr = \markup \center-align { 
+    scenedescr = \markup \center-align {
       \line { Campagna d'Egitto con antico ponte sopra un ramo del Nilo. }
-      \line { \smallCaps {Giulio Cesare} e \smallCaps Curio che passano
-              il ponte con seguito. }
+      \line {
+        \smallCaps {Giulio Cesare} e \smallCaps Curio che passano
+        il ponte con seguito.
+      }
     }
     piece = \markup \column {
       \vspace #2

@@ -28,7 +28,7 @@ iViolaScripts =  {
 }
 
 iViolaStaff =  \context Staff <<
-   \transpose c' f \iNotes
+  \transpose c' f \iNotes
   \iViolaGlobal
   \iViolaScripts
 >>
@@ -36,10 +36,10 @@ iViolaStaff =  \context Staff <<
 \score {
   \iViolaStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 45
-    }
+  }
 
 
   \header {

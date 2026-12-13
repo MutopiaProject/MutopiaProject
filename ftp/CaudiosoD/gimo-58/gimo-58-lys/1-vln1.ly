@@ -35,7 +35,7 @@ IVlnI =  \relative c''' {
   %21
   g,4 g g8 g' g, g' |
   g,4 g g2:8 |
-  g: g4 e' | 
+  g: g4 e' |
   d8 d fis16 g a fis g8 b, d b |
   r8 g'4 g8 r b, d b |
   r g'4 g8 r cis, e cis |
@@ -48,7 +48,7 @@ IVlnI =  \relative c''' {
   r b'4 gis8 a, r b r |
   cis4 r8 gis a r b r |
   cis4 r8 d' d d b b |
-  r b cis cis d4 a | 
+  r b cis cis d4 a |
   %36
   a a a g |
   fis8 r a r g r e' e, |
@@ -66,14 +66,18 @@ IVlnI =  \relative c''' {
   a4 r8 b, a4 e''8^\f d16 cis |
   %49 Note: The \slashedGrace b8 was not present in the manuscript.
   <<
-  {s1 |
-  \slashedGrace b'8 a g16 fis \slashedGrace a8 g fis16 e fis8 fis16 g \slashedGrace b8 a g16 fis |
-  \slashedGrace a8 g fis16 e \slashedGrace g8 fis e16 d s4 \grace{fis16[ g]} a8 a |
-  \slashedGrace b8 a g16 fis \slashedGrace a8 g fis16 e <fis a,>8[ d]} \\
-  {d8 d cis cis d8 fis16 g a8 a |
-  a,2~a |
-  a4. r8 cis8 a a a |
-  a2 s8 r d,8[ a'']}
+    {
+      s1 |
+      \slashedGrace b'8 a g16 fis \slashedGrace a8 g fis16 e fis8 fis16 g \slashedGrace b8 a g16 fis |
+      \slashedGrace a8 g fis16 e \slashedGrace g8 fis e16 d s4 \grace{fis16[ g]} a8 a |
+      \slashedGrace b8 a g16 fis \slashedGrace a8 g fis16 e <fis a,>8[ d]
+    } \\
+    {
+      d8 d cis cis d8 fis16 g a8 a |
+      a,2~a |
+      a4. r8 cis8 a a a |
+      a2 s8 r d,8[ a'']
+    }
   >>
   b16 g fis g b g fis g dis8 e g b |
   a16 fis e fis a fis e fis cis8 d fis a |
@@ -110,10 +114,14 @@ IVlnI =  \relative c''' {
   g fis fis r |
   %82
   <<
-  {s2 \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a |
-  s2 \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a} \\
-  {<g' b, d,>8  b,16[ c]  d8[ d] d,2 |
-  <g' b, d,>8  b,16[ c]  d8[ d] d,2}
+    {
+      s2 \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a |
+      s2 \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a
+    } \\
+    {
+      <g' b, d,>8  b,16[ c]  d8[ d] d,2 |
+      <g' b, d,>8  b,16[ c]  d8[ d] d,2
+    }
   >>
   g8 g, r d'' e16( c b  c) e( c b  c) |
   e8 g r g r g e c |
@@ -160,20 +168,24 @@ IVlnI =  \relative c''' {
   R1 |
   %123
   <<
-  {s1 |
-  \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a b8 b16 c  d8[ d] |
-  \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a s2} \\
-  {r2 <g' b, d,>8  b,16[ c] d8 d |
-  d,2 d |
-  d2 b'8 g g,4}
+    {
+      s1 |
+      \slashedGrace e'8 d c16 b \slashedGrace d8 c b16 a b8 b16 c  d8[ d] |
+      \slashedGrace e8 d c16 b \slashedGrace d8 c b16 a s2
+    } \\
+    {
+      r2 <g' b, d,>8  b,16[ c] d8 d |
+      d,2 d |
+      d2 b'8 g g,4
+    }
   >>
   e''8 c g,4 d''8 b g,4 |
-   c'8[ a' b, g'] a,16 d cis d d,4 |
+  c'8[ a' b, g'] a,16 d cis d d,4 |
   g'8. \times 2/3 {b32 a g} g8 g g8. \times 2/3 {b32 a g} g8 g |
   a8. \times 2/3 {c32 b a} a8 a a8. c32 b a8 g |
   %130 Note:  d16[ e fis] was  d32[ e fis] in the manuscript
   \times 2/3 {fis16 e d} d8 r16  d16[ e fis]  g8[ d' b g] |
-   e[ c' a fis] g d'16 b g8 f |
+  e[ c' a fis] g d'16 b g8 f |
   e c'16 a g8 fis! g8. fis32 e d8 cis |
   g'8. fis32 e d8 cis d d, r d' |
   c!8. b32 c a'8 c, b8. a32 b g'8 b, |

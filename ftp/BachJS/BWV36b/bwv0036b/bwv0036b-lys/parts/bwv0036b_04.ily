@@ -1,6 +1,6 @@
 pieceName = "4. RECITATIV."
 instInfo = #(format "~A, ~A, ~A"
-  #'altoName #'stringsName #'continuoName )
+                    #'altoName #'stringsName #'continuoName )
 
 global = {
   \key d \major \time 4/4
@@ -196,4 +196,3 @@ PartPSevenVoiceOne =  \relative g,, {
   d2 r4 e4 | % 17
   a,1
 }
-

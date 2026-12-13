@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2017/01/16-1836"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2017/01/16-1836"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -27,7 +27,7 @@
   top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
   markup-system-spacing.basic-distance = #10     %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block 
+  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
 }
 
 commonVar = {
@@ -85,24 +85,24 @@ bbarre =
                  (cons (make-music 'TextSpanEvent 'span-direction 1)
                        (ly:music-property last-element 'articulations))))))
    #{
-       \once \override TextSpanner.font-size = #-2
-       \once \override TextSpanner.font-shape = #'upright
-       \once \override TextSpanner.style = #'line
-       \once \override TextSpanner.to-barline = ##f
-       \once \override TextSpanner.bound-details =
-            #`((left
-                (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . -2))
-               (right
-                (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . 2)))
-       %% uncomment this line for make full barred
-       \once  \override TextSpanner.bound-details.left.text =  \markup { "B" #str " "}
-       $music
+     \once \override TextSpanner.font-size = #-2
+     \once \override TextSpanner.font-shape = #'upright
+     \once \override TextSpanner.style = #'line
+     \once \override TextSpanner.to-barline = ##f
+     \once \override TextSpanner.bound-details =
+     #`((left
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . -2))
+        (right
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . 2)))
+     %% uncomment this line for make full barred
+     \once  \override TextSpanner.bound-details.left.text =  \markup { "B" #str " "}
+     $music
    #})
 
 
@@ -121,8 +121,10 @@ upperVoiceA = \relative c {
 upperVoiceB = \relative c {
   f16 a c g' f, a c f f, a c e |
   \set minimumFret=3
-  \bbarre #"III" { fis,16 c' d c a' c, d c d, c' d a' |
-  g,16 b d g g,,8 } f'16 g e g d g |
+  \bbarre #"III" {
+    fis,16 c' d c a' c, d c d, c' d a' |
+    g,16 b d g g,,8
+  } f'16 g e g d g |
   \set minimumFret=0
 }
 
@@ -147,8 +149,10 @@ upperVoiceC = \relative c {
 
   \barNumberCheck #31
   \set minimumFret=3
-  \bbarre #"III" { fis,16 c' d c a' c, d c d, c' d a' |
-  g,16 b d g g,,8 } f'16 g e g d g |
+  \bbarre #"III" {
+    fis,16 c' d c a' c, d c d, c' d a' |
+    g,16 b d g g,,8
+  } f'16 g e g d g |
   \set minimumFret=0
   c,16 g' c e e, g c e c, g' c e |
   c,16 g' d' f b,, g' d' f d, g d' f |
@@ -270,7 +274,7 @@ lowerVoice = {
       \context Voice = "lowerVoice" \lowerVoice
       \new Dynamics { \dynamicMarkup }
     >>
-%{
+    %{
     \new TabStaff = "guitar tab" \with {
       restrainOpenStrings = ##t
     }
@@ -279,7 +283,7 @@ lowerVoice = {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

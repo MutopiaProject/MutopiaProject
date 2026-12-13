@@ -13,9 +13,9 @@ n'est qu'un fu -- neste en -- chan -- te -- ment.
 Ce que l'A -- mour a de char -- mant
 n'est qu'un fu -- neste en -- chan -- te -- ment.
 
-Je vois le danger où s'ex -- po -- se 
+Je vois le danger où s'ex -- po -- se
 un cœur qui ne fu -- it pas un char -- me si puis -- sant.
-Je vois le danger où s'ex -- po -- se 
+Je vois le danger où s'ex -- po -- se
 un cœur qui ne fu -- it pas un char -- me si puis -- sant.
 Que vous ê -- tes heu -- reux si vous ê -- tes e -- xempt
 des fai -- bles -- ses que l'a -- mour cau -- se!
@@ -27,9 +27,9 @@ près de l'ob -- jet que j'aime il m'é -- tait doux de vi -- vre.
 Non je n'ai
 vi -- vre.
 Mais quand la Gloire or -- don -- ne de la sui -- vre
-il faut lais -- ser gé -- mir l'A -- mour. 
+il faut lais -- ser gé -- mir l'A -- mour.
 Mais quand la Gloire or -- don -- ne de la sui -- vre
-il faut lais -- ser gé -- mir l'A -- mour. 
+il faut lais -- ser gé -- mir l'A -- mour.
 Des char -- mes les plus forts la rai -- son me dé -- ga -- ge.
 Rien ne nous doit i -- ci re -- te -- nir da -- van -- ta -- ge,
 pro -- fi -- tons des con -- seils que l'on nous a don -- nés.

@@ -25,15 +25,16 @@ poly=
 #(define-music-function (parser location voixun voixdeux)
    (ly:music? ly:music?)
    #{
-     <<{
-       \voiceOne
-       $voixun
-      }
+     <<
+       {
+         \voiceOne
+         $voixun
+       }
        \new Voice
        {
          \voiceTwo
          $voixdeux
-      }
+       }
      >>
      \oneVoice
    #}
@@ -45,15 +46,16 @@ polyInv=
 #(define-music-function (parser location voixun voixdeux)
    (ly:music? ly:music?)
    #{
-     <<{
-       \voiceTwo
-       $voixun
-      }
+     <<
+       {
+         \voiceTwo
+         $voixun
+       }
        \new Voice
        {
          \voiceOne
          $voixdeux
-      }
+       }
      >>
      \oneVoice
    #}
@@ -66,13 +68,14 @@ polyNeutral=
 #(define-music-function (parser location voixun voixdeux)
    (ly:music? ly:music?)
    #{
-     <<{
-       $voixun
-      }
+     <<
+       {
+         $voixun
+       }
        \new Voice
        {
          $voixdeux
-      }
+       }
      >>
    #}
    )
@@ -81,15 +84,15 @@ polyNeutral=
 
 cueEventType =
 #(define-music-function
-     (parser location)
-     ()
-   #{
-       \set Score.quotedCueEventTypes = #'(note-event rest-event tie-event tuplet-span-event beam-event slur-event
-             script-event trill-span-event phrasing-slur-event arpeggio-event tremolo-event tremolo-span-event
-             dynamic-event dynamic-spanner-event crescendo-event decrescendo-event laissez-vibrer-event)
+  (parser location)
+  ()
+  #{
+    \set Score.quotedCueEventTypes = #'(note-event rest-event tie-event tuplet-span-event beam-event slur-event
+                                                   script-event trill-span-event phrasing-slur-event arpeggio-event tremolo-event tremolo-span-event
+                                                   dynamic-event dynamic-spanner-event crescendo-event decrescendo-event laissez-vibrer-event)
 
-   #}
-   )
+  #}
+  )
 
 
 % Mettre un soufflet entre parenthèses (ou tout autre signe)
@@ -153,13 +156,13 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
           (new-stil (ly:stencil-scale stil scale-factor 1))
           (new-stil-ext (ly:stencil-extent new-stil X))
           (x-corr (- (car stil-ext) (car new-stil-ext))))
-   (ly:stencil-translate-axis
+     (ly:stencil-translate-axis
       new-stil
       x-corr
       X)))
 
 #(assoc-set! (assoc-ref all-grob-descriptions 'LaissezVibrerTie)
-'stencil enlarged-extent-laissez-vibrer::print)
+             'stencil enlarged-extent-laissez-vibrer::print)
 
 
 %%% Guile does not deal with accented letters
@@ -179,8 +182,8 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
      (if (or (null? chars) (null? (cdr chars)))
          (reverse! result)
          (group-by-2 (cddr chars)
-           (cons (string (car chars) (cadr chars))
-             result))))
+                     (cons (string (car chars) (cadr chars))
+                           result))))
    (let ((lower-case-accented-chars
           (group-by-2 (string->list lower-case-accented-string) (list)))
          (upper-case-accented-chars
@@ -191,12 +194,12 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
                (if (null? froms)
                    str
                    (replace-chars (regexp-substitute/global #f (car froms) str
-                                    'pre (car tos) 'post)
-                     (cdr froms)
-                     (cdr tos))))
+                                                            'pre (car tos) 'post)
+                                  (cdr froms)
+                                  (cdr tos))))
              (string-upcase (replace-chars str
-                              lower-case-accented-chars
-                              upper-case-accented-chars))))
+                                           lower-case-accented-chars
+                                           upper-case-accented-chars))))
      (set! accented-char-upper-case?
            (lambda (char1 char2)
              (member (string char1 char2) upper-case-accented-chars string=?)))
@@ -209,48 +212,48 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
          @example
 \\markup \\small-caps \"Text between double quotes\"
 @end example"
-(define (string-list->markup strings lower)
-  (let ((final-string (string-upper-case
-                       (apply string-append (reverse strings)))))
-    (if lower
-        (markup #:fontsize -2 final-string)
-        final-string)))
-(define (make-small-caps rest-chars currents current-is-lower prev-result)
-  (if (null? rest-chars)
-      (make-concat-markup (reverse! (cons (string-list->markup
+   (define (string-list->markup strings lower)
+     (let ((final-string (string-upper-case
+                          (apply string-append (reverse strings)))))
+       (if lower
+           (markup #:fontsize -2 final-string)
+           final-string)))
+   (define (make-small-caps rest-chars currents current-is-lower prev-result)
+     (if (null? rest-chars)
+         (make-concat-markup (reverse! (cons (string-list->markup
+                                              currents current-is-lower)
+                                             prev-result)))
+         (let* ((ch1 (car rest-chars))
+                (ch2 (and (not (null? (cdr rest-chars))) (cadr rest-chars)))
+                (this-char-string (string ch1))
+                (is-lower (char-lower-case? ch1))
+                (next-rest-chars (cdr rest-chars)))
+           (cond ((and ch2 (accented-char-lower-case? ch1 ch2))
+                  (set! this-char-string (string ch1 ch2))
+                  (set! is-lower #t)
+                  (set! next-rest-chars (cddr rest-chars)))
+                 ((and ch2 (accented-char-upper-case? ch1 ch2))
+                  (set! this-char-string (string ch1 ch2))
+                  (set! is-lower #f)
+                  (set! next-rest-chars (cddr rest-chars))))
+           (if (or (and current-is-lower is-lower)
+                   (and (not current-is-lower) (not is-lower)))
+               (make-small-caps next-rest-chars
+                                (cons this-char-string currents)
+                                is-lower
+                                prev-result)
+               (make-small-caps next-rest-chars
+                                (list this-char-string)
+                                is-lower
+                                (if (null? currents)
+                                    prev-result
+                                    (cons (string-list->markup
                                            currents current-is-lower)
-                                      prev-result)))
-      (let* ((ch1 (car rest-chars))
-             (ch2 (and (not (null? (cdr rest-chars))) (cadr rest-chars)))
-             (this-char-string (string ch1))
-             (is-lower (char-lower-case? ch1))
-             (next-rest-chars (cdr rest-chars)))
-        (cond ((and ch2 (accented-char-lower-case? ch1 ch2))
-               (set! this-char-string (string ch1 ch2))
-               (set! is-lower #t)
-               (set! next-rest-chars (cddr rest-chars)))
-          ((and ch2 (accented-char-upper-case? ch1 ch2))
-           (set! this-char-string (string ch1 ch2))
-           (set! is-lower #f)
-           (set! next-rest-chars (cddr rest-chars))))
-        (if (or (and current-is-lower is-lower)
-                (and (not current-is-lower) (not is-lower)))
-            (make-small-caps next-rest-chars
-              (cons this-char-string currents)
-              is-lower
-              prev-result)
-            (make-small-caps next-rest-chars
-              (list this-char-string)
-              is-lower
-              (if (null? currents)
-                  prev-result
-                  (cons (string-list->markup
-                         currents current-is-lower)
-                    prev-result)))))))
-(interpret-markup layout props
-  (if (string? text)
-      (make-small-caps (string->list text) (list) #f (list))
-      text)))
+                                          prev-result)))))))
+   (interpret-markup layout props
+                     (if (string? text)
+                         (make-small-caps (string->list text) (list) #f (list))
+                         text)))
 
 
 % Append markup in the text property to the grob
@@ -268,7 +271,7 @@ trebleToBass = {
     \hspace #1.2
     \raise #1
     \musicglyph #"clefs.F_change"
- }
+  }
   \once \override Staff.TimeSignature #'stencil = #(lambda (grob)
                                                      (append-markup grob (ly:time-signature::print grob)))
 }
@@ -283,7 +286,7 @@ bassToTreble = {
     \hspace #1.2
     \lower #1
     \musicglyph #"clefs.G_change"
- }
+  }
   \once \override Staff.TimeSignature #'stencil = #(lambda (grob)
                                                      (append-markup grob (ly:time-signature::print grob)))
 }
@@ -293,14 +296,14 @@ bassToTreble = {
 
 #(define-markup-command (columns layout props args) (markup-list?)
    (let ((line-width (/ (chain-assoc-get 'line-width props
-                         (ly:output-def-lookup layout 'line-width))
+                                         (ly:output-def-lookup layout 'line-width))
                         (max (length args) 1))))
      (interpret-markup layout props
-       (make-line-markup (map (lambda (line)
-                                (markup #:pad-to-box `(20 . ,line-width) '(0 . 0)
-                                  #:override `(line-width . ,line-width)
-                                  line))
-                               args)))))
+                       (make-line-markup (map (lambda (line)
+                                                (markup #:pad-to-box `(20 . ,line-width) '(0 . 0)
+                                                        #:override `(line-width . ,line-width)
+                                                        line))
+                                              args)))))
 
 
 % Fonction elseTag à utiliser avec
@@ -360,11 +363,11 @@ include-once =
    "Include `filename' if it has not been included before by \\include-once."
    (if (not (file-already-included? filename))
        (begin
-         (ly:parser-include-string
-          parser
-          (format #f "\\include \"~a\"" filename))
-         (register-included-filename filename)))
-   (make-music 'Music 'void #t)) 
+        (ly:parser-include-string
+         parser
+         (format #f "\\include \"~a\"" filename))
+        (register-included-filename filename)))
+   (make-music 'Music 'void #t))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -372,11 +375,10 @@ include-once =
 
 forcePercent =
 #(define-music-function (parser location mus) (ly:music?)
-(let ((percent (make-music 'PercentEvent
-'repeat-count 1
-'length (ly:music-length mus))))
+   (let ((percent (make-music 'PercentEvent
+                              'repeat-count 1
+                              'length (ly:music-length mus))))
 
-(make-event-chord (list percent))))
+     (make-event-chord (list percent))))
 
 % Ne fonctionne pas correctement dans cette configuration
-

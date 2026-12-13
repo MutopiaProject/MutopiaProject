@@ -12,6 +12,3 @@ Instrument = "Violincello and Double Bass"
   \layout {}
   % no midi here, use score.ly for midi output.
 }
-
-
-

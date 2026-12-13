@@ -4,7 +4,7 @@ ar -- mez "-vous."
 
 %% CHŒUR.
 Cou -- rons tous à la chasse à la chasse à la chasse
-ar -- mons "-nous" ar -- mons "-nous." 
+ar -- mons "-nous" ar -- mons "-nous."
 
 %% UNE CHASSERESSE.
 À la chasse, à la chas -- se
@@ -12,7 +12,7 @@ ar -- mez "-vous."
 
 %% CHŒUR.
 Cou -- rons tous à la chasse à la chasse à la chasse
-ar -- mons "-nous" ar -- mons "-nous." 
+ar -- mons "-nous" ar -- mons "-nous."
 
 %% UNE CHASSERESSE.
 Dieu des cœurs, cé -- dez la pla -- "ce ;"
@@ -27,7 +27,7 @@ ar -- mez "-vous."
 
 %% CHŒUR.
 Cou -- rons tous à la chasse à la chasse à la chasse
-ar -- mons "-nous" ar -- mons "-nous." 
+ar -- mons "-nous" ar -- mons "-nous."
 
 %% UNE CHASSERESSE.
 À la chasse, à la chas -- se
@@ -35,7 +35,7 @@ ar -- mez "-vous."
 
 %% CHŒUR.
 Cou -- rons tous à la chasse à la chasse à la chasse
-ar -- mons "-nous" ar -- mons "-nous." 
+ar -- mons "-nous" ar -- mons "-nous."
 
 %% UNE CHASSERESSE.
 Nos a -- si -- les
@@ -51,7 +51,7 @@ ar -- mez "-vous."
 
 %% CHŒUR.
 Cou -- rons tous à la chasse à la chasse à la chasse
-ar -- mons "-nous" ar -- mons "-nous." 
+ar -- mons "-nous" ar -- mons "-nous."
 
 %% UNE CHASSERESSE.
 À la chasse, à la chas -- se

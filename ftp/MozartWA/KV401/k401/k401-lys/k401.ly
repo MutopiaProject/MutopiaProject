@@ -14,26 +14,26 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \score {
-    \context PianoStaff <<
-	\context Staff = "up" <<
-	    \context Voice = "marks" \markings
-	    \removeWithTag #'four-hands \context Voice = "one" \voiceI
-	    \removeWithTag #'four-hands \context Voice = "two" \voiceII
-	>>  
-	\context Staff = "down" <<
-	    \clef bass
-	    \removeWithTag #'four-hands \context Voice = "three" \voiceIII
-	    \removeWithTag #'four-hands \context Voice = "four" \voiceIV
-	>>  
+  \context PianoStaff <<
+    \context Staff = "up" <<
+      \context Voice = "marks" \markings
+      \removeWithTag #'four-hands \context Voice = "one" \voiceI
+      \removeWithTag #'four-hands \context Voice = "two" \voiceII
     >>
-    \layout { }  
-    
+    \context Staff = "down" <<
+      \clef bass
+      \removeWithTag #'four-hands \context Voice = "three" \voiceIII
+      \removeWithTag #'four-hands \context Voice = "four" \voiceIV
+    >>
+  >>
+  \layout { }
+
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 110 4)
-      }
     }
+  }
 
 
 }

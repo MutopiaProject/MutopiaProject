@@ -18,7 +18,7 @@ violinIISecondMov =  \relative bes {
 
   % 10
   | f g2
-  | f4( e f) 
+  | f4( e f)
   | g as2
   | g4 bes,,2(
   | c4) r r
@@ -73,17 +73,23 @@ violinIISecondMov =  \relative bes {
   | r ges,(\fz f)
   | r as(\fz g!)
   | r4 bes8.( as16 g8 c)
-  | \tuplet 3/2 { c16[( es f) a-. f-. es]-.
+  | \tuplet 3/2 {
+    c16[( es f) a-. f-. es]-.
     c[( es f) a-. f-. es]-.
-  bes[( d f) bes-. f-. d]-. } \noTupletNum
-  | \tuplet 3/2 { bes[( des es) g-. es-. des]-.
+    bes[( d f) bes-. f-. d]-.
+  } \noTupletNum
+  | \tuplet 3/2 {
     bes[( des es) g-. es-. des]-.
-  as[( c es) as-. es-. c]-. }
+    bes[( des es) g-. es-. des]-.
+    as[( c es) as-. es-. c]-.
+  }
 
   % 60
-  | \tuplet 3/2 { as'[-. f-. d!-. bes-. as-. f]-.
-    d[ f as c as f] 
-  es[ g b c d es] } \tupletNum
+  | \tuplet 3/2 {
+    as'[-. f-. d!-. bes-. as-. f]-.
+    d[ f as c as f]
+    es[ g b c d es]
+  } \tupletNum
   | c4 r r
   | es,2.
   | <as, d>4. <as d>8[ <as d> <as d> ]
@@ -97,9 +103,11 @@ violinIISecondMov =  \relative bes {
   % 70
   | ces2.
   | bes4( ces bes)
-  | \tuplet 3/2 { ces16[( as bes ces as bes)] \noTupletNum
+  | \tuplet 3/2 {
+    ces16[( as bes ces as bes)] \noTupletNum
     ces16[( as bes ces as bes)]
-    ces16[( as bes ces as bes)] }
+    ces16[( as bes ces as bes)]
+  }
   | bes4 bes bes
   | bes2.\fermata
 

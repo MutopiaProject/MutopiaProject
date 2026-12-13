@@ -1,24 +1,24 @@
 \version "2.10.10"
 
 \header {
-    title = "Quintet KV. 581"
-    subtitle = "for Clarinet, 2 violins, viola and cello"
-    composer = "W. A. Mozart (1756-1791)"
-        
-    mutopiatitle = "Clarinet Quintet KV. 581"
-    mutopiacomposer = "MozartWA"
-    mutopiaopus = "KV 581"
-    mutopiainstrument = "Clarinet, 2 Violins, Viola, Cello"
-    date = "1789"
-    source = "Breitkopf und Härtel (1883)"
-    style = "Classical"
-    license = "CC0-1.0"
-    maintainer = "Maurizio Tomasi"
-    maintainerEmail = "zio_tom78@hotmail.com"
-    maintainerWeb = "http://www.geocities.com/zio_tom78/"
-    lastupdated = "2008-06-09"
- footer = "Mutopia-2008/06/09-337"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Quintet KV. 581"
+  subtitle = "for Clarinet, 2 violins, viola and cello"
+  composer = "W. A. Mozart (1756-1791)"
+
+  mutopiatitle = "Clarinet Quintet KV. 581"
+  mutopiacomposer = "MozartWA"
+  mutopiaopus = "KV 581"
+  mutopiainstrument = "Clarinet, 2 Violins, Viola, Cello"
+  date = "1789"
+  source = "Breitkopf und Härtel (1883)"
+  style = "Classical"
+  license = "CC0-1.0"
+  maintainer = "Maurizio Tomasi"
+  maintainerEmail = "zio_tom78@hotmail.com"
+  maintainerWeb = "http://www.geocities.com/zio_tom78/"
+  lastupdated = "2008-06-09"
+  footer = "Mutopia-2008/06/09-337"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%% Some useful macros
@@ -26,16 +26,16 @@
 cue = \once \override Stem   #'stroke-style = #'()
 
 raiseDynamics = \once \override DynamicText
-      #'extra-offset = #'(0 . 1.0)
+#'extra-offset = #'(0 . 1.0)
 
 RaiseDynamics = \once \override DynamicText
-      #'extra-offset = #'(0 . 1.5)
+#'extra-offset = #'(0 . 1.5)
 
 lowerDynamics = \once \override DynamicText
-      #'extra-offset = #'(0 . -1.0)
+#'extra-offset = #'(0 . -1.0)
 
 LowerDynamics = \once \override DynamicText
-      #'extra-offset = #'(0 . -1.5)
+#'extra-offset = #'(0 . -1.5)
 
 cresc = #'(italic "cresc.")
 decresc = #'(italic "decresc.")
@@ -43,16 +43,16 @@ staccato = #'(italic "staccato")
 legato = #'(italic "legato")
 
 RaiseText = \once \override TextScript
-      #'extra-offset = #'(0 . 3)
+#'extra-offset = #'(0 . 3)
 
 raiseText = \once \override TextScript
-      #'extra-offset = #'(0 . 1)
+#'extra-offset = #'(0 . 1)
 
 lowerText = \once \override TextScript
-      #'extra-offset = #'(0 . -1)
+#'extra-offset = #'(0 . -1)
 
 LowerText = \once \override TextScript
-      #'extra-offset = #'(0 . -2)
+#'extra-offset = #'(0 . -2)
 
 raiseBeam = \once \override Stem #'details #'beamed-lengths = #'(4)
 
@@ -67,25 +67,25 @@ noTupletBracket = \override Staff.TupletBracket #'bracket-visibility = ##f
 smartTupletBracket = \override Staff.TupletBracket #'bracket-visibility = #'if-no-beam
 
 lowerScript = \once \override Script
-      #'extra-offset = #'(0.0 . -1.0)
+#'extra-offset = #'(0.0 . -1.0)
 
 raiseScript = \once \override Script
-      #'extra-offset = #'(0.0 . 1.0)
+#'extra-offset = #'(0.0 . 1.0)
 
 RaiseScript = \once \override Script
-      #'extra-offset = #'(0.0 . 1.5)
+#'extra-offset = #'(0.0 . 1.5)
 
 stemOff = \override Stem   #'transparent = ##t
 stemOn = \override Stem   #'transparent = ##f
 
 blankNotes = {
-    \override NoteHead   #'transparent = ##t
-    \override Stem   #'transparent = ##t
+  \override NoteHead   #'transparent = ##t
+  \override Stem   #'transparent = ##t
 }
 
 visibleNotes = {
-    \override NoteHead   #'transparent = ##f
-    \override Stem   #'transparent = ##f
+  \override NoteHead   #'transparent = ##f
+  \override Stem   #'transparent = ##f
 }
 
 rf = #'(dynamic "rf")
@@ -102,10 +102,10 @@ parentCresc = #'(columns (upright "(") (italic "cresc.") (upright ")"))
 parentDecresc = #'(columns (upright "(") (italic "decresc.") (upright ")"))
 
 parentShift = \once \override TextScript
-      #'extra-offset = #'(-1.0 . 0.0)
+#'extra-offset = #'(-1.0 . 0.0)
 
 ParentShift = \once \override TextScript
-      #'extra-offset = #'(-1.5 . 0.0)
+#'extra-offset = #'(-1.5 . 0.0)
 
 %%% General markings and annotations for each movement
 

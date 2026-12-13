@@ -61,7 +61,7 @@ mi'4 re'8 do' si do'16 re' mi'8 re'16 mi' |
 fa'4. mi'8 re'4 r8 do' |
 fa' sol' fa'4 sol' r |
 r r8 la' sol' sol' fa' do'' |
-do'' sol' 
+do'' sol'
 r la' sol' sol' fa' do'' |
 do'' do' r4 r8 la' la' la' |
 la'4 r r8 re' re' re' |
@@ -76,4 +76,3 @@ fa'4 r8 fa' fa' fa' fa' fa' |
 fa' fa' r4 fa'2 |
 fa'1 |
 fa'\breve*1/2 |
-

@@ -2,15 +2,19 @@
   <<
     \new StaffGroup <<
       \newStaff << \global \dessus \includeNotes "flute-dessus1" >>
-      \newStaff << \instrumentName \markup Flutes
-                   \global \dessus \includeNotes "flute-dessus2" >>
+      \newStaff <<
+        \instrumentName \markup Flutes
+        \global \dessus \includeNotes "flute-dessus2"
+      >>
       \newStaff << \global \taille \includeNotes "flute-taille" >>
     >>
     \new StaffGroup <<
       \newStaff << \global \dessus \includeNotes "dessus" >>
       \newStaff << \global \hauteContre \includeNotes "haute-contre" >>
-      \newStaff << \instrumentName \markup Violons
-                   \global \taille \includeNotes "taille" >>
+      \newStaff <<
+        \instrumentName \markup Violons
+        \global \taille \includeNotes "taille"
+      >>
       \newStaff << \global \quinte \includeNotes "quinte" >>
       \newStaff << \global \basse \includeNotes "basse" >>
     >>

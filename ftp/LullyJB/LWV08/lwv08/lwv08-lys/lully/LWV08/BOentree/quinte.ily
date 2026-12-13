@@ -22,4 +22,4 @@ la4 la2 |
 la2 si4 |
 do'4 la4. re'8 |
 re'2. |
-re'2 
+re'2

@@ -141,7 +141,7 @@ SgMaCornoI = \relative c'' {
   <<{c2.}{s4 \p \< s s8 s8 \!}>>
   <<{\partcombineApartOnce bes2.}{s4%{\f \> s s8 s8 \!%}}>>
   <<{\partcombineApartOnce a4. \partcombineChords f ~}{s32 s32 \p -\tweak #'minimum-length #5 \> s4 s16 s4. \pp}>>
-    % pour la directrice
+  % pour la directrice
   f2. ~
   f
   \partcombineAutomatic
@@ -690,4 +690,3 @@ voiceSgMaCornoIAII = \new Voice {
   \clef treble
   \partcombine \SgMaCornoI \SgMaCornoII
 }
-

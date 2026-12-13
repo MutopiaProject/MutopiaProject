@@ -12,5 +12,3 @@ Instrument = "Violin I"
   \layout {}
   % no midi here, use score.ly for midi output.
 }
-
-

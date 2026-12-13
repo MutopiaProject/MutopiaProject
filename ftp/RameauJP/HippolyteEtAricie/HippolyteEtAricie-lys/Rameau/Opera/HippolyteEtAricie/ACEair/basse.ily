@@ -29,4 +29,4 @@ mib' ( re' ) do' ( sib ) la ( sol )|
 do4 re8 do sib,4 |
 do re re, |
 sol,
-sol,2 
+sol,2

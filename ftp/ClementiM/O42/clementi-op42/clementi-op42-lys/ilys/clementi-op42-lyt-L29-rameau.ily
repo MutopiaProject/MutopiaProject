@@ -4,9 +4,9 @@
 % LESSON XXIX. Tambourin by Rameau.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXIXUpper
-		    \new Staff = "lower" \LessonXXIXLower
-	  >>
-	  \layout{ }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXIXUpper
+    \new Staff = "lower" \LessonXXIXLower
+  >>
+  \layout{ }
 }

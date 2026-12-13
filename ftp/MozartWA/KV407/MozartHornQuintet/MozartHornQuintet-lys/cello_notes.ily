@@ -429,4 +429,3 @@ celloMvtIII = \relative c
   ees4 ees, |
   ees r |
 }
-

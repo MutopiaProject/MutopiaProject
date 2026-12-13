@@ -28,4 +28,4 @@ la' la' la'4. la'8 |
 la' mi' mi' mi' mi'4. mi'8 |
 mi'4 la' sol' mi' |
 re'4. mi'8 dod'4 la'8 sol' |
-fad'1 \fermata 
+fad'1 \fermata

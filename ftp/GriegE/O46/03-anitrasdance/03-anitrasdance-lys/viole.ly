@@ -120,12 +120,15 @@ violeI =  \relative c'' {
     a r gis
     a,8 gis a\< b c d\!
     e\> a e d c\! b
-    a\< b c d\! e4\f^\accent }
+    a\< b c d\! e4\f^\accent
+  }
   \alternative {
     {a4^\accent r r }
-    {a4^\accent r r R2.
-     % should say "arco" here.
-     e2.\pp\fermata ~ e4 r r }
+    {
+      a4^\accent r r R2.
+      % should say "arco" here.
+      e2.\pp\fermata ~ e4 r r
+    }
   }
 }
 
@@ -239,12 +242,14 @@ violeII =  \relative c' {
     f r e
     a,8 gis\< a b c d\!
     e\> a e d\! c b
-    a\< b c d\! e4^\accent\f }
+    a\< b c d\! e4^\accent\f
+  }
   \alternative {
     {a4^\accent r r }
-    {a4^\accent r r R2.
-     % should say "arco" here.
-     a,2.\pp\fermata ~ a4 r r }
+    {
+      a4^\accent r r R2.
+      % should say "arco" here.
+      a,2.\pp\fermata ~ a4 r r
+    }
   }
 }
-

@@ -5,7 +5,7 @@ IIMandI =  \relative c'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \key g\major
   \time 2/2
-%page 11
+  %page 11
   \partial 4 d4 |
   d \slashedGrace c8 b16 a b c \times 2/3 { d8[ d d]  d[ d d]} |
   e4 e16 d e fis \times 2/3 { g8[ g g]  g[ fis e]} |
@@ -23,7 +23,7 @@ IIMandI =  \relative c'' {
   %12
   fis2 r4 a'4 |
   a4 fis16 e fis g \times 2/3 { a8[ a a]  a[ a a]} |
-%page 12
+  %page 12
   b4 b,16 a b cis \times 2/3 { d8[ d d]  d[ cis b]} |
   a4 fis'16 e fis g \times 2/3 { a8[ a a]  a[ g fis]} |
   %16

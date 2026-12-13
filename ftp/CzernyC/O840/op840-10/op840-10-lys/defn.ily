@@ -1,4 +1,4 @@
-\version "2.18.2" 
+\version "2.18.2"
 
 omitDynamic = \once\omit DynamicText
 omitHairpin = \once\omit Hairpin
@@ -59,4 +59,3 @@ offsetPositions =
         `(,(+ (car offsets) (cdar (ly:slur::calc-control-points grob))) .
            ,(+ (cdr offsets) (cdr (cadddr (ly:slur::calc-control-points grob))))))
    #})
-

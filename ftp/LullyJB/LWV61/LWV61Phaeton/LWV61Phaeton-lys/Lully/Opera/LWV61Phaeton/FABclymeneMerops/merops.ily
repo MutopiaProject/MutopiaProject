@@ -14,4 +14,4 @@ sol2 la4 |
 sib4. la8 sol4 |
 fa do' do |
 fa2 r |
-\stopStaff 
+\stopStaff

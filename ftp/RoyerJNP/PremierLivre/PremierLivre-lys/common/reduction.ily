@@ -3,7 +3,7 @@
 %%% part-combiner.scm -- Part combining, staff changes.
 %%%
 %%%  source file of the GNU LilyPond music typesetter
-%%% 
+%%%
 %%% (c) 2004--2007	Han-Wen Nienhuys <hanwen@xs4all.nl>
 #(use-modules (oop goops))
 #(define-class <Voice-state> ()
@@ -13,7 +13,7 @@
    (split-index #:accessor split-index)
    (vector-index)
    (state-vector)
-  ;;;
+;;;
    ;; spanner-state is an alist
    ;; of (SYMBOL . RESULT-INDEX), which indicates where
    ;; said spanner was started.
@@ -68,12 +68,12 @@
 #(define (make-voice-states evl)
    (let ((vec (list->vector (map (lambda (v)
                                    (make <Voice-state>
-                                     #:when (caar v)
-                                     #:tuning (cdar v)
-                                     #:events (map car (cdr v))))
+                                         #:when (caar v)
+                                         #:tuning (cdar v)
+                                         #:events (map car (cdr v))))
                                  evl))))
      (do ((i 0 (1+ i)))
-         ((= i (vector-length vec)) vec)
+       ((= i (vector-length vec)) vec)
        (slot-set! (vector-ref vec i) 'vector-index i)
        (slot-set! (vector-ref vec i) 'state-vector vec))))
 
@@ -81,7 +81,7 @@
    "Merge lists VS1 and VS2, containing Voice-state objects into vector
 of Split-state objects, crosslinking the Split-state vector and
 Voice-state objects
-"  
+"
    (define (helper ss-idx ss-list idx1 idx2)
      (let* ((state1 (if (< idx1 (vector-length vs1)) (vector-ref vs1 idx1) #f))
             (state2 (if (< idx2 (vector-length vs2)) (vector-ref vs2 idx2) #f))
@@ -93,9 +93,9 @@ Voice-state objects
             (inc2 (if (and state2 (equal? min (when state2))) 1 0))
             (ss-object (if min
                            (make <Split-state>
-                             #:when min
-                             #:voice-states (cons state1 state2)
-                             #:synced (= inc1 inc2))
+                                 #:when min
+                                 #:voice-states (cons state1 state2)
+                                 #:synced (= inc1 inc2))
                            #f)))
        (if state1
            (set! (split-index state1) ss-idx))
@@ -113,13 +113,13 @@ Voice-state objects
 
    (define (helper index active)
      "Analyse EVS at INDEX, given state ACTIVE."
-     
+
      (define (analyse-tie-start active ev)
        (if (equal? (ly:event-property ev 'class) 'tie-event)
            (acons 'tie (split-index (vector-ref voice-state-vec index))
                   active)
            active))
-     
+
      (define (analyse-tie-end active ev)
        (if (equal? (ly:event-property ev 'class) 'note-event)
            (assoc-remove! active 'tie)
@@ -131,12 +131,12 @@ Voice-state objects
                     (equal? STOP (ly:event-property ev 'span-direction))))
            (assoc-remove! (assoc-remove! active 'cresc) 'decr)
            active))
-     
+
      (define (active<? a b)
        (cond ((symbol<? (car a) (car b)) #t)
              ((symbol<? (car b) (car b)) #f)
              (else (< (cdr a) (cdr b)))))
-     
+
      (define (analyse-span-event active ev)
        (let* ((name (ly:event-property ev 'class))
               (key (cond ;((equal? name 'slur-event) 'slur)
@@ -167,58 +167,58 @@ Voice-state objects
                             evs)
              active))
        (sort ;; todo: use fold or somesuch.
-        (run-analyzers (list analyse-absdyn-end analyse-span-event
-                             ;; note: tie-start/span comes after tie-end/absdyn.
-                             ;;analyse-tie-end analyse-tie-start
-                             )
-                       active evs)
-        active<?))
+             (run-analyzers (list analyse-absdyn-end analyse-span-event
+                                  ;; note: tie-start/span comes after tie-end/absdyn.
+                                  ;;analyse-tie-end analyse-tie-start
+                                  )
+                            active evs)
+             active<?))
 
      ;; must copy, since we use assoc-remove!
      (if (< index (vector-length voice-state-vec))
          (begin
-           (set! active (analyse-events active (events (vector-ref voice-state-vec index))))
-           (set! (span-state (vector-ref voice-state-vec index))
-                 (list-copy active))
-           (helper (1+ index) active))))
-   
+          (set! active (analyse-events active (events (vector-ref voice-state-vec index))))
+          (set! (span-state (vector-ref voice-state-vec index))
+                (list-copy active))
+          (helper (1+ index) active))))
+
    (helper 0 '()))
 
 %%%;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-#(define-public (recording-group-emulate music odef) 
+#(define-public (recording-group-emulate music odef)
    "Interprets music according to odef, but stores all events in a chronological list, similar to the Recording_group_engraver in 2.8 and earlier"
    (let*
-       ((context-list '())
-        (now-mom (ly:make-moment 0 0))
-        (global (ly:make-global-context odef))
-        (mom-listener (ly:make-listener 
-                       (lambda (tev)
-                         (set! now-mom (ly:event-property tev 'moment)))))
-        (new-context-listener
-         (ly:make-listener
-          (lambda (sev)
-            (let*
-                ((child (ly:event-property sev 'context))
-                 (this-moment-list
-                  (cons (ly:context-id child) '()))
-                 (dummy
-                  (set! context-list (cons this-moment-list context-list)))
-                 (acc '())
-                 (accumulate-event-listener
-                  (ly:make-listener (lambda (ev)
-                                      (set! acc (cons (cons ev #t) acc)))))
-                 (save-acc-listener (ly:make-listener (lambda (tev)
-                                                        (if (pair? acc)
-                                                            (let ((this-moment (cons (cons now-mom (ly:context-property child 'instrumentTransposition))
-                                                                                     acc)))
-                                                              (set-cdr! this-moment-list (cons this-moment (cdr this-moment-list)))
-                                                              (set! acc '())))))))
-              (ly:add-listener accumulate-event-listener (ly:context-event-source child) 'music-event)
-              (ly:add-listener save-acc-listener (ly:context-event-source global) 'OneTimeStep))))))
-     (ly:add-listener new-context-listener (ly:context-events-below global) 'AnnounceNewContext)
-     (ly:add-listener mom-listener (ly:context-event-source global) 'Prepare)
-     (ly:interpret-music-expression (make-non-relative-music music) global)
-     context-list))
+    ((context-list '())
+     (now-mom (ly:make-moment 0 0))
+     (global (ly:make-global-context odef))
+     (mom-listener (ly:make-listener
+                    (lambda (tev)
+                      (set! now-mom (ly:event-property tev 'moment)))))
+     (new-context-listener
+      (ly:make-listener
+       (lambda (sev)
+         (let*
+          ((child (ly:event-property sev 'context))
+           (this-moment-list
+            (cons (ly:context-id child) '()))
+           (dummy
+            (set! context-list (cons this-moment-list context-list)))
+           (acc '())
+           (accumulate-event-listener
+            (ly:make-listener (lambda (ev)
+                                (set! acc (cons (cons ev #t) acc)))))
+           (save-acc-listener (ly:make-listener (lambda (tev)
+                                                  (if (pair? acc)
+                                                      (let ((this-moment (cons (cons now-mom (ly:context-property child 'instrumentTransposition))
+                                                                               acc)))
+                                                        (set-cdr! this-moment-list (cons this-moment (cdr this-moment-list)))
+                                                        (set! acc '())))))))
+          (ly:add-listener accumulate-event-listener (ly:context-event-source child) 'music-event)
+          (ly:add-listener save-acc-listener (ly:context-event-source global) 'OneTimeStep))))))
+    (ly:add-listener new-context-listener (ly:context-events-below global) 'AnnounceNewContext)
+    (ly:add-listener mom-listener (ly:context-event-source global) 'Prepare)
+    (ly:interpret-music-expression (make-non-relative-music music) global)
+    context-list))
 
 #(define-public (make-part-combine-music parser music-list)
    (let* ((m (make-music 'PartCombineMusic))
@@ -227,7 +227,7 @@ Voice-state objects
           (listener (ly:parser-lookup parser 'partCombineListener))
           (evs2 (recording-group-emulate m2 listener))
           (evs1 (recording-group-emulate m1 listener)))
-     
+
      (set! (ly:music-property m 'elements) (list m1 m2))
      (set! (ly:music-property m 'split-list)
            (if (and (assoc "one" evs1) (assoc "two" evs2))
@@ -243,7 +243,7 @@ Voice-state objects
           (voice-state-vec1 (make-voice-states evl1))
           (voice-state-vec2 (make-voice-states evl2))
           (result (make-split-state voice-state-vec1 voice-state-vec2)))
-     
+
      (define (analyse-time-step result-idx)
        (define (put x . index)
          "Put the result to X, starting from INDEX backwards.
@@ -252,9 +252,9 @@ Only set if not set previously."
            (if (and (<= 0 i)
                     (not (symbol? (configuration (vector-ref result i)))))
                (begin
-                 (set! (configuration (vector-ref result i)) x)
-                 (put x (1- i))))))
-       
+                (set! (configuration (vector-ref result i)) x)
+                (put x (1- i))))))
+
        (define (copy-state-from state-vec vs)
          (define (copy-one-state key-idx)
            (let* ((idx (cdr key-idx))
@@ -299,14 +299,14 @@ Only set if not set previously."
                           (put 'apart)
                           ;; copy previous split state from spanner state
                           (begin
-                            (if (previous-voice-state vs1)
-                                (copy-state-from voice-state-vec1
-                                                 (previous-voice-state vs1)))
-                            (if (previous-voice-state vs2)
-                                (copy-state-from voice-state-vec2
-                                                 (previous-voice-state vs2)))
-                            (if (and (null? (span-state vs1)) (null? (span-state vs2)))
-                                (put 'chords)))))))))
+                           (if (previous-voice-state vs1)
+                               (copy-state-from voice-state-vec1
+                                                (previous-voice-state vs1)))
+                           (if (previous-voice-state vs2)
+                               (copy-state-from voice-state-vec2
+                                                (previous-voice-state vs2)))
+                           (if (and (null? (span-state vs1)) (null? (span-state vs2)))
+                               (put 'chords)))))))))
        (if (< result-idx (vector-length result))
            (let* ((now-state (vector-ref result result-idx))
                   (vs1 (car (voice-states now-state)))
@@ -326,7 +326,7 @@ Only set if not set previously."
                           (put 'apart)))
                     ;; go to the next one, if it exists.
                     (analyse-time-step (1+ result-idx)))))))
-     
+
      (define (analyse-a2 result-idx)
        (if (< result-idx (vector-length result))
            (let* ((now-state (vector-ref result result-idx))
@@ -334,7 +334,7 @@ Only set if not set previously."
                   (vs2 (cdr (voice-states now-state))))
              (if (and (equal? (configuration now-state) 'chords)
                       vs1 vs2)
-                 (let ((notes1 (note-events vs1)) 
+                 (let ((notes1 (note-events vs1))
                        (notes2 (note-events vs2)))
                    (cond ((and (= 1 (length notes1))
                                (= 1 (length notes2))
@@ -345,9 +345,9 @@ Only set if not set previously."
                                (= 0 (length notes2)))
                           (set! (configuration now-state) 'unisilence)))))
              (analyse-a2 (1+ result-idx)))))
-     
+
      (define (analyse-solo12 result-idx)
-       
+
        (define (previous-config vs)
          (let* ((pvs (previous-voice-state vs))
                 (spi (if pvs (split-index pvs) #f))
@@ -355,24 +355,24 @@ Only set if not set previously."
            (if prev-split
                (configuration prev-split)
                'apart)))
-       
+
        (define (put-range x a b)
          ;; (display (list "put range "	x a b "\n"))
          (do ((i a (1+ i)))
-             ((> i b) b)
+           ((> i b) b)
            (set! (configuration (vector-ref result i)) x)))
-       
+
        (define (put x)
          ;; (display (list "putting "  x "\n"))
          (set! (configuration (vector-ref result result-idx)) x))
-       
+
        (define (current-voice-state now-state voice-num)
          (define vs ((if (= 1 voice-num) car cdr)
                      (voice-states now-state)))
          (if (or (not vs) (equal? (when now-state) (when vs)))
              vs
              (previous-voice-state vs)))
-       
+
        (define (try-solo type start-idx current-idx)
          "Find a maximum stretch that can be marked as solo. Only set
 the mark when there are no spanners active.
@@ -396,7 +396,7 @@ the mark when there are no spanners active.
                       ;;
                       ;; This includes rests. This isn't a problem: long rests
                       ;; will be shared with the silent voice, and be marked
-                      ;; as unisilence. Therefore, long rests won't 
+                      ;; as unisilence. Therefore, long rests won't
                       ;;	 accidentally be part of a solo.
                       ;;
                       (put-range type start-idx current-idx)
@@ -405,7 +405,7 @@ the mark when there are no spanners active.
                       (try-solo type start-idx (1+ current-idx)))))
              ;; try-solo
              start-idx))
-       
+
        (define (analyse-moment result-idx)
          "Analyse 'apart starting at RESULT-IDX. Return next index. "
          (let* ((now-state (vector-ref result result-idx))
@@ -428,11 +428,11 @@ the mark when there are no spanners active.
                         (equal? (when vs2) (when now-state))
                         (null? (previous-span-state vs2)))
                    (try-solo 'solo2 result-idx result-idx))
-                  
+
                   (else (1+ result-idx)))
             ;; analyse-moment
             (1+ result-idx))))
-       
+
        (if (< result-idx (vector-length result))
            (if (equal? (configuration (vector-ref result result-idx)) 'apart)
                (analyse-solo12 (analyse-moment result-idx))
@@ -465,7 +465,7 @@ reduction =
    (make-part-combine-music parser (list music1 music2)))
 
 %%%;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-%%%;;; 
+%%%;;;
 %%%;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;#(use-modules (oop goops))
 
 #(define (prob->music prob)
@@ -480,32 +480,32 @@ reduction =
           (result (list))
           (now-mom (ly:make-moment 0 0))
           (global (ly:make-global-context layout))
-          (mom-listener (ly:make-listener 
+          (mom-listener (ly:make-listener
                          (lambda (tev)
                            (set! now-mom (ly:event-property tev 'moment)))))
           (new-context-listener
            (ly:make-listener
             (lambda (sev)
               (let*
-                  ((child (ly:event-property sev 'context))
-                   (musics (list))
-                   (accumulate-event-listener
-                    (ly:make-listener (lambda (ev)
-                                        (if (ly:prob? (ly:event-property ev 'music-cause))
-                                            (set! musics
-                                                  (cons (prob->music (ly:event-property ev 'music-cause))
-                                                        musics))))))
-                   (save-acc-listener (ly:make-listener
-                                       (lambda (tev)
-                                         (if (pair? musics)
-                                             (begin
-                                               (set! result (cons (list (string->symbol (ly:context-id child))
-                                                                        now-mom
-                                                                        (reverse! musics))
-                                                                  result))
-                                               (set! musics (list))))))))
-                (ly:add-listener accumulate-event-listener (ly:context-event-source child) 'music-event)
-                (ly:add-listener save-acc-listener (ly:context-event-source global) 'OneTimeStep))))))
+               ((child (ly:event-property sev 'context))
+                (musics (list))
+                (accumulate-event-listener
+                 (ly:make-listener (lambda (ev)
+                                     (if (ly:prob? (ly:event-property ev 'music-cause))
+                                         (set! musics
+                                               (cons (prob->music (ly:event-property ev 'music-cause))
+                                                     musics))))))
+                (save-acc-listener (ly:make-listener
+                                    (lambda (tev)
+                                      (if (pair? musics)
+                                          (begin
+                                           (set! result (cons (list (string->symbol (ly:context-id child))
+                                                                    now-mom
+                                                                    (reverse! musics))
+                                                              result))
+                                           (set! musics (list))))))))
+               (ly:add-listener accumulate-event-listener (ly:context-event-source child) 'music-event)
+               (ly:add-listener save-acc-listener (ly:context-event-source global) 'OneTimeStep))))))
      (ly:add-listener new-context-listener (ly:context-events-below global) 'AnnounceNewContext)
      (ly:add-listener mom-listener (ly:context-event-source global) 'Prepare)
      (ly:interpret-music-expression (make-part-combine-music parser (list music1 music2)) global)
@@ -523,7 +523,7 @@ reduction =
                                        (factor (/ num den)))
                                   (/ (do ((i 0 (1+ i))
                                           (delta (/ m 2) (/ delta 2)))
-                                         ((= i dots) m)
+                                       ((= i dots) m)
                                        (set! m (+ m delta)))
                                      factor))))
            (ly:make-moment (numerator rational-moment)

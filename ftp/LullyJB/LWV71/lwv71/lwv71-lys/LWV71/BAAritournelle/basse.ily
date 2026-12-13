@@ -18,4 +18,4 @@ fa4 fa,4 fa,4 |
 sib,4 sol,4 sol,4 |
 do4 la,4 sol,4 |
 fa,4 do4 do,4 |
-fa,4 
+fa,4

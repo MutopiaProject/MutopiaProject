@@ -3,13 +3,14 @@
 
 % LESSON XL. Allegro by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les40-corelli-alleg"
+\book {
+  \bookOutputName "clementi-op42-les40-corelli-alleg"
   \score {
-	\unfoldRepeats 
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXLUpper
-		    \new Staff = "lower" \LessonXLLower
-	  >>
-	  \midi { }
+    \unfoldRepeats
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXLUpper
+      \new Staff = "lower" \LessonXLLower
+    >>
+    \midi { }
   }
 }

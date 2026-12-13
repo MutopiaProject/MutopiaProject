@@ -11,28 +11,29 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   %arranger      =       \markup "Opus 10 Nr. 1"
   enteredby     =       "Roland Goretzki"
 
- mutopiatitle           =       "Prélude e-moll"
- mutopiacomposer        =       "ChopinFF"
- mutopiaopus            =       "Opus 28, No. 4"
- mutopiainstrument      =       "Piano"
- date                   =       "1831-1839"
- source                 =       "Peters, Herrmann Scholtz, 1900b"
- style                  =       "Romantic"
- license                =       "CC0-1.0"
- maintainer             =       "Roland Goretzki"
- maintainerEmail        =       "roland@roland-goretzki.de"
- maintainerWeb          =       "http://www.roland-goretzki.de/"
- lastupdated            =       "2007-01-31"
+  mutopiatitle           =       "Prélude e-moll"
+  mutopiacomposer        =       "ChopinFF"
+  mutopiaopus            =       "Opus 28, No. 4"
+  mutopiainstrument      =       "Piano"
+  date                   =       "1831-1839"
+  source                 =       "Peters, Herrmann Scholtz, 1900b"
+  style                  =       "Romantic"
+  license                =       "CC0-1.0"
+  maintainer             =       "Roland Goretzki"
+  maintainerEmail        =       "roland@roland-goretzki.de"
+  maintainerWeb          =       "http://www.roland-goretzki.de/"
+  lastupdated            =       "2007-01-31"
 
- footer = "Mutopia-2007/02/01-921"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/02/01-921"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
 #(set-global-staff-size 20)
 
 #(set-default-paper-size "letter") % letter
-\paper{                            % letter
+\paper{
+  % letter
   indent = 1\cm                    % letter
   top-margin = 0\cm                % letter
   left-margin = 1.1\cm             % letter
@@ -129,9 +130,11 @@ VollRatio = \once\override Slur #'ratio = #'1
 DreiZweiBalken = \set Staff.beatLength = #(ly:make-moment 1 32)
 SechzehntelBalken = \set Staff.beatLength = #(ly:make-moment 1 16)
 AchtelBalken = \set Staff.beatLength = #(ly:make-moment 1 8)
-ViertelBalken = { #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
+ViertelBalken = {
+  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
   #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff) }
+  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
+}
 %
 %ViertelBalken = \set Staff.beatLength = #(ly:make-moment 1 4)
 ViertelPunktBalken = \set Staff.beatLength = #(ly:make-moment 3 8)
@@ -148,11 +151,15 @@ KlammerAn = \override TupletBracket #'bracket-visibility = ##t
 TriolenZahlWeg = \override TupletNumber #'transparent = ##t
 TriolenZahl = \override TupletNumber #'transparent = ##f
 %
-KlammerUndZahlWeg = { \override TupletNumber #'transparent = ##t \override
-TupletBracket #'bracket-visibility = ##f }
+KlammerUndZahlWeg = {
+  \override TupletNumber #'transparent = ##t \override
+  TupletBracket #'bracket-visibility = ##f
+}
 %
-KlammerUndZahlAn = { \override TupletNumber #'transparent = ##f \override
-TupletBracket #'bracket-visibility = ##t }
+KlammerUndZahlAn = {
+  \override TupletNumber #'transparent = ##f \override
+  TupletBracket #'bracket-visibility = ##t
+}
 %
 HalbeSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 2)
 ViertelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 4)
@@ -173,13 +180,18 @@ NormalerBogen = \revert Slur #'extra-offset
 %
 KlammerR = \markup { \fontsize #'-2 \musicglyph #"accidentals.rightparen" }
 KlammerL = \markup { \fontsize #'-2 \musicglyph #"accidentals.leftparen" }
-KlammerPaar = \markup { \fontsize #'-2 {
-\musicglyph #"accidentals.leftparen" \hspace #1 \musicglyph #"accidentals.rightparen" } }
+KlammerPaar = \markup {
+  \fontsize #'-2 {
+    \musicglyph #"accidentals.leftparen" \hspace #1 \musicglyph #"accidentals.rightparen"
+  }
+}
 %
-FingerKursiv = { \once\override Fingering #'font-encoding = #'text
-    \once\override Fingering #'font-series = #'bold
-    \once\override Fingering #'font-size = #-1
-    \once\override Fingering #'font-shape = #'italic }
+FingerKursiv = {
+  \once\override Fingering #'font-encoding = #'text
+  \once\override Fingering #'font-series = #'bold
+  \once\override Fingering #'font-size = #-1
+  \once\override Fingering #'font-shape = #'italic
+}
 %
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -187,106 +199,106 @@ FingerKursiv = { \once\override Fingering #'font-encoding = #'text
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 #(use-modules (ice-9 optargs))
 #(define*-public (mus:make-context context element #:key id (operations '()))
-  "Base function for building ContextSpeccedMusic objects."
-  (apply make-music (append (list 'ContextSpeccedMusic
-                                  'property-operations operations
-                                  'context-type context
-                                  'element element)
-                            (if id (list 'context-id id) '()))))
+   "Base function for building ContextSpeccedMusic objects."
+   (apply make-music (append (list 'ContextSpeccedMusic
+                                   'property-operations operations
+                                   'context-type context
+                                   'element element)
+                             (if id (list 'context-id id) '()))))
 #(define*-public (mus:override context layout property val #:optional once)
-  (mus:make-context context (make-music 'OverrideProperty
-                                        'once once
-                                        'grob-property property
-                                        'grob-value val
-                                        'symbol layout)))
+   (mus:make-context context (make-music 'OverrideProperty
+                                         'once once
+                                         'grob-property property
+                                         'grob-value val
+                                         'symbol layout)))
 %
 % Artikel: --------------------------------------------------------------- %
 #(define* (Artikel dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once)))
 %
 % Balken: --------------------------------------------------------------- %
 #(define* (Balken dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Beam 'positions (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Beam 'positions (cons dx dy) once)))
 %
 % BogenKurve: --------------------------------------------------------------- %
 #(define* (BogenKurve dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Slur 'height-limit dy once)))
+   (ly:export (mus:override 'Bottom 'Slur 'height-limit dy once)))
 %
 % Bogen: --------------------------------------------------------------- %
 #(define* (Bogen dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once)))
 %
 % Dynamik: --------------------------------------------------------------- %
 #(define* (Dynamik dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once)))
 %
 % Finger: --------------------------------------------------------------- %
 #(define* (Finger dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once)))
 %
 % GanztaktPause: --------------------------------------------------------------- %
 #(define* (GanztaktPause dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once)))
 %
 % Hals: --------------------------------------------------------------- %
 #(define* (Hals dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Stem 'length dy once)))
+   (ly:export (mus:override 'Bottom 'Stem 'length dy once)))
 %
 % HalteBogenKurve: --------------------------------------------------------------- %
 #(define* (HalteBogenKurve dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Tie 'height-limit dy once)))
+   (ly:export (mus:override 'Bottom 'Tie 'height-limit dy once)))
 %
 % Tie: --------------------------------------------------------------- %
 #(define* (Tie dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once)))
 %
 % Keil: --------------------------------------------------------------- %
 #(define* (Keil dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once)))
 %
 % KeilWinkel: --------------------------------------------------------------- %
 #(define* (KeilWinkel dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Hairpin 'height dy once)))
+   (ly:export (mus:override 'Bottom 'Hairpin 'height dy once)))
 %
 % Oktave: --------------------------------------------------------------- %
 #(define* (Oktave dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'OttavaBracket 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'OttavaBracket 'extra-offset (cons dx dy) once)))
 %
 % Pause: --------------------------------------------------------------- %
 #(define* (Pause dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
 %
 % pause: --------------------------------------------------------------- %
 #(define* (pause dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Rest 'Y-offset dy once)))
+   (ly:export (mus:override 'Bottom 'Rest 'Y-offset dy once)))
 %
 % Pedal: --------------------------------------------------------------- %
 #(define* (Pedal dx dy #:optional once)
-  (ly:export (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once)))
 %
 % PhrasierungsBogenKurve: --------------------------------------------------------------- %
 #(define* (PhrasierungsBogenKurve dy #:optional once)
-  (ly:export (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once)))
+   (ly:export (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once)))
 %
 % PhBogen: --------------------------------------------------------------- %
 #(define* (PhBogen dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once)))
 %
 % Ratio: --------------------------------------------------------------- %
 #(define* (Ratio dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Slur 'ratio dy once)))
+   (ly:export (mus:override 'Bottom 'Slur 'ratio dy once)))
 %
 % Text: --------------------------------------------------------------- %
 #(define* (Text dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once)))
 %
 % Triole: --------------------------------------------------------------- %
 #(define* (Triole dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once)))
 %
 % Klammer: --------------------------------------------------------------- %
 #(define* (Klammer dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once)))
 %
 %%%%%%%%%%%%%%%%%%%%%%   Ende des Definitionsteils   %%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -340,7 +352,7 @@ rechts = \context Staff \relative c'{
   e2) r-\fermata        % Takt 23
   <<
     { e( dis e2.-\fermata) }
-     \\
+    \\
     {
       \runter\stemUp\override Stem #'length = #12
       <e, fis h>2 <dis fis h> <e g h>2.
@@ -399,12 +411,12 @@ dynamik = \context Staff \relative c{
   s4 \p s2.                     % Takt 13
   s1*2
   #(Keil 0 -.4 #t) s8 \< s s s \!
-    #(Keil .8 -.4 #t) s \> s s s \!     % Takt 16
+  #(Keil .8 -.4 #t) s \> s s s \!     % Takt 16
   #(Dynamik 0 -.5 #t)
   #(Keil 0 -.3 #t)
   s8 \f \< s s \! s s
-    #(Keil 0 -1 #t)
-    s \> s s                    % Takt 17
+  #(Keil 0 -1 #t)
+  s \> s s                    % Takt 17
   s s s s \! #(Text 0 -.8 #t) s4-\dim s  % Takt 18
   #(Dynamik 1 -.8 #t)
   s \p s2.                      % Takt 19
@@ -484,11 +496,11 @@ MIDIlinks =  \context Staff \relative c{
   <h e a> <h e a> <h e gis> <h e gis> <h e g> <h e g> <h e g> <h e g>             % Takt 22
   <b c g'>2 r                                   % Takt 23
   \slurDown\stemDown <h,! h'> <h fis' h>        % Takt 24
-  <e, e'>1. 
+  <e, e'>1.
 }
 
 MIDIdynamikR = \context Staff \relative c{
-  \set Staff.midiMinimumVolume = #.2 
+  \set Staff.midiMinimumVolume = #.2
   \set Staff.midiMaximumVolume = #1
   s4^\pp
   s-\markup { \hspace #-5.1 \italic { esp \hspace #-1 ressivo } } s2.
@@ -534,7 +546,7 @@ MIDIdynamikL = \context Staff \relative c{
   \set Staff.midiMaximumVolume = #.8
   s4_\ppp
   s8-\markup { \hspace #-5.1 \italic { esp \hspace #-1 ressivo } }
-     \> \ppp s s s \pppp s8 \> \ppp s s s \pppp % Takt  1
+  \> \ppp s s s \pppp s8 \> \ppp s s s \pppp % Takt  1
   s8 \> \ppp s s s \pppp s8 \> \ppp s s s \pppp % Takt  2
   s8 \> \ppp s s s \pppp s8 \> \ppp s s s \pppp % Takt  3
   s8 \> \ppp s s s \pppp s8 \> \ppp s s s \pppp % Takt  4
@@ -551,7 +563,7 @@ MIDIdynamikL = \context Staff \relative c{
   s8 \> \mf s s s \mp s8 \> \mf s s s \mp       % Takt 15
   s4 \< s2.                     % Takt 16
   s8 \!_\f s s s s
-    s s s                       % Takt 17
+  s s s                       % Takt 17
   s \> s s s s4-\dim s          % Takt 18
   s8 \> \mf s s s \mp s8 \> \mf s s s \mp % Takt 19
   s8 \> \mp s s s \p s8 \> \mp s s s \p % Takt 20

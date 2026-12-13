@@ -16,4 +16,4 @@ re2 sol |
 do fa4 fad |
 sol2 sold |
 la4. sib8 la4 la, |
-re2 
+re2

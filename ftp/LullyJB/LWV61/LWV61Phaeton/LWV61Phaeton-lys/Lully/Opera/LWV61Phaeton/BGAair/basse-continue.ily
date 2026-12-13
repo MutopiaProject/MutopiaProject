@@ -86,4 +86,4 @@ si2 do'4 |
 do fa sol |
 la si do' |
 fa sol sol, |
-do 
+do

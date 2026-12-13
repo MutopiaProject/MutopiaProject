@@ -44,4 +44,3 @@ koppTwentyThree = \relative c'
   g( g') e c g e |
   c2. r4 r2 | \bar "|."
 }
-

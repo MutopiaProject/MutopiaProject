@@ -11,13 +11,13 @@
           \global \voixDessus \includeNotes "sagesse-dessus"
         >> \includeLyrics "sagesse-paroles"
         \newStaffWithLyrics <<
-         \global \basDessus \includeNotes "sagesse-bas-dessus"
+          \global \basDessus \includeNotes "sagesse-bas-dessus"
         >> \includeLyrics "sagesse-paroles"
         \newStaffWithLyrics <<
-         \global \voixHauteContre \includeNotes "sagesse-haute-contre"
+          \global \voixHauteContre \includeNotes "sagesse-haute-contre"
         >> \includeLyrics "sagesse-paroles"
       >>
-      \newStaff << 
+      \newStaff <<
         \global \quinte \includeNotes "sagesse-basse-continue"
         \includeFigures "sagesse-chiffres"
       >>
@@ -45,7 +45,7 @@
           \global \basse \includeNotes "gloire-basse"
         >> \includeLyrics "gloire-paroles"
       >>
-      \newStaff << 
+      \newStaff <<
         \global \basse \includeNotes "gloire-basse-continue"
         \includeFigures "gloire-chiffres"
       >>

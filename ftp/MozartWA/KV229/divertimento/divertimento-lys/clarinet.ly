@@ -2,7 +2,7 @@
 
 \include "includes/header.ly"
 \header {
-   instrument = "Clarinet"
+  instrument = "Clarinet"
 }
 
 \include "includes/definitions.ly"
@@ -15,51 +15,51 @@
 \layout { }
 
 \score {
-   \clarinetAllegro
-   \header {
-      opus = "(1756 - 1791)"
-      piece = "Allegro"
-   }
+  \clarinetAllegro
+  \header {
+    opus = "(1756 - 1791)"
+    piece = "Allegro"
+  }
 }
 
 \score {
-   \context Staff = "cl" <<
-   \clarinetMenuettoOne
-   \textUpMenuettoOne
-   \textDownMenuettoOne
-   >>
-   \header {
-      piece = "Menuetto"
-   }
-}
-
-\pageBreak
-\score {
-   \clarinetLarghetto
-   \header {
-      piece = "Larghetto"
-   }
+  \context Staff = "cl" <<
+    \clarinetMenuettoOne
+    \textUpMenuettoOne
+    \textDownMenuettoOne
+  >>
+  \header {
+    piece = "Menuetto"
+  }
 }
 
 \pageBreak
 \score {
-   \context Staff = "cl" <<
-   \clarinetMenuettoTwo
-   \textUpMenuettoTwo
-   \textDownMenuettoTwo
-   >>
-   \header {
-      piece = "Menuetto"
-   }
+  \clarinetLarghetto
+  \header {
+    piece = "Larghetto"
+  }
 }
 
 \pageBreak
 \score {
-<<
-   \override Score.BarNumber.padding = #2
-   \clarinetRondo
->>
-   \header {
-      piece = "Rondo"
-   }
+  \context Staff = "cl" <<
+    \clarinetMenuettoTwo
+    \textUpMenuettoTwo
+    \textDownMenuettoTwo
+  >>
+  \header {
+    piece = "Menuetto"
+  }
+}
+
+\pageBreak
+\score {
+  <<
+    \override Score.BarNumber.padding = #2
+    \clarinetRondo
+  >>
+  \header {
+    piece = "Rondo"
+  }
 }

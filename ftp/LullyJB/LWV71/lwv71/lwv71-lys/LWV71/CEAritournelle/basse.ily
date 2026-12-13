@@ -17,4 +17,4 @@ sol2 do'2 |
 do'4. do'16 do'16 la2 |
 si4 ~ si16 la16 sol16 fad16 mi4 ~ mi16 re16 do16 si,16 |
 la,2 si,2 |
-\custosNote mi,4 
+\custosNote mi,4

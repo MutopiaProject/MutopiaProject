@@ -9,4 +9,4 @@ re2 dod2 re2 |
 la,2. la2. |
 re'2 re2 dod2 |
 re2 re4 la4 la,2 |
-re2. ~ re2 
+re2. ~ re2

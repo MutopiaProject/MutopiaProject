@@ -13,7 +13,7 @@
       >> \includeLyrics #"achilla-lyrics"
     >>
     \instrStaff \markup Bassi. <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'down \global
       \clef bass
       \keepWithTag #'basson \includeNotes #"bassi"

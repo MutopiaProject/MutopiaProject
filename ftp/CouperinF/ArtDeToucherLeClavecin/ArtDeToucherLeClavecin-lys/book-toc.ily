@@ -4,10 +4,10 @@
               (ice-9 pretty-print))
 
 #(define (book-post-process-pages layout pages)
-  "If the write-page-layout paper variable is true, dumps page breaks
+   "If the write-page-layout paper variable is true, dumps page breaks
   and tweaks."
-  (if (ly:output-def-lookup layout 'write-page-layout #f)
-      (write-page-breaks-and-score-indices pages)))
+   (if (ly:output-def-lookup layout 'write-page-layout #f)
+       (write-page-breaks-and-score-indices pages)))
 
 #(define (write-page-breaks-and-score-indices pages)
    (write-page-breaks pages)
@@ -27,8 +27,8 @@
                                        (page-scores (list)))
                (if (null? pages)
                    (begin
-                     (set! score-page-numbers (reverse! score-page-numbers))
-                     (reverse! page-scores))
+                    (set! score-page-numbers (reverse! score-page-numbers))
+                    (reverse! page-scores))
                    (let* ((page (first pages))
                           (page-number (page-property page 'page-number))
                           (prev-key-in-score #f))
@@ -51,9 +51,9 @@
                                                           #f)))
                                          (key (and key-string (string->symbol key-string)))
                                          (is-new-key-in-score (and key
-                                                                (not (eq? key prev-key-in-score))))
+                                                                   (not (eq? key prev-key-in-score))))
                                          (is-new-key-in-book (and key
-                                                                (not (eq? key prev-key-in-book)))))
+                                                                  (not (eq? key prev-key-in-book)))))
                                     (set! prev-key-in-book key)
                                     (set! prev-key-in-score key)
                                     (if is-new-key-in-book
@@ -82,17 +82,17 @@ includePageIndexFile =
 #(define-music-function (parser location) ()
    (if (not (ly:get-option 'dump-tweaks))
        (let ((index-filename (format #f "~a-indices.ly"
-				     (ly:parser-output-name parser))))
-	 (if (access? index-filename R_OK)
-	     (let ((page-index-parser (ly:parser-clone parser)))
-	       (ly:message "Including page index file ~a" index-filename)
-	       (ly:parser-parse-string page-index-parser
+                                     (ly:parser-output-name parser))))
+         (if (access? index-filename R_OK)
+             (let ((page-index-parser (ly:parser-clone parser)))
+               (ly:message "Including page index file ~a" index-filename)
+               (ly:parser-parse-string page-index-parser
                                        (format #f "\\include \"~a\""
                                                index-filename))
                (set! page-score-keys (ly:parser-lookup page-index-parser
                                                        'pageScoreKeys))
                (set! score-page-numbers (ly:parser-lookup page-index-parser
-                                                       'scorePageNumbers))))))
+                                                          'scorePageNumbers))))))
    (make-music 'SequentialMusic 'void #t))
 
 #(define-public (page-number->score-keys page)
@@ -126,8 +126,8 @@ includePageIndexFile =
 #(define-markup-command (toc-title layout props text) (markup?)
    (interpret-markup layout props
                      (markup #:column (#:vspace 3
-                                       #:fill-line (#:fontsize 6 text)
-                                       #:vspace 2))))
+                                                #:fill-line (#:fontsize 6 text)
+                                                #:vspace 2))))
 
 #(define-markup-command (toc-score layout props score-key text) (symbol? markup?)
    (let ((page-number (score-key->page-number score-key)))
@@ -137,23 +137,23 @@ includePageIndexFile =
                                                      "?"))))))
 
 #(define-markup-command (toc-titleA layout props text)
-                        (markup?)
-  (interpret-markup layout props
-   (markup #:fontsize 4 #:fill-line (#:null text #:null))))
+   (markup?)
+   (interpret-markup layout props
+                     (markup #:fontsize 4 #:fill-line (#:null text #:null))))
 
 #(define-markup-command (toc-titleB layout props text)
-                        (markup?)
-  (interpret-markup layout props
-   (markup #:fontsize 2 #:fill-line (text #:null))))
+   (markup?)
+   (interpret-markup layout props
+                     (markup #:fontsize 2 #:fill-line (text #:null))))
 
 #(define-markup-command (toc-titleC layout props text)
-                        (markup?)
-  (interpret-markup layout props
-   (markup #:fontsize 1 #:fill-line (text #:null))))
+   (markup?)
+   (interpret-markup layout props
+                     (markup #:fontsize 1 #:fill-line (text #:null))))
 
 #(define-markup-command (ref-score-page layout props score-key format-string)
-                        (symbol? string?)
+   (symbol? string?)
    (interpret-markup layout props
-     (markup #:simple (format #f format-string
-                              (or (score-key->page-number score-key)
-                                  "?")))))
+                     (markup #:simple (format #f format-string
+                                              (or (score-key->page-number score-key)
+                                                  "?")))))

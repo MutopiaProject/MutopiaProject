@@ -47,4 +47,3 @@ koppTwentyFive = \relative c'
   g,\pp d' b g d' b |
   g4 r8 r4 r8 | \bar "|."
 }
-

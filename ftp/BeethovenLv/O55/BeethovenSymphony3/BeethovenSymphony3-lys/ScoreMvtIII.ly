@@ -58,8 +58,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Clarinets"
-                      \line { "in B" \smaller \flat} } }
+            \column {
+              "Clarinets"
+              \line { "in B" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Cl."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \clarinetOneMvtIII}
@@ -83,8 +86,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Horns I,II"
-                      \line { "in E" \smaller \flat} } }
+            \column {
+              "Horns I,II"
+              \line { "in E" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Hn."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \hornOneMvtIII}
@@ -95,8 +101,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Horn III"
-                      \line { "in E" \smaller \flat} } }
+            \column {
+              "Horn III"
+              \line { "in E" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Hn.III"
           \hornThreeMvtIII
         }
@@ -104,8 +113,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Trumpets"
-                      \line { "in E" \smaller \flat} } }
+            \column {
+              "Trumpets"
+              \line { "in E" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Tr."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \trumpetOneMvtIII}
@@ -115,7 +127,7 @@ instrument = "Orchestra"
       >>
       \new Staff
       {
-          #(set-accidental-style 'modern)
+        #(set-accidental-style 'modern)
         \set Staff.instrumentName = "Timpani"
         \set Staff.shortInstrumentName = "Ti."
         \timpaniMvtIII
@@ -249,4 +261,3 @@ instrument = "Orchestra"
     }
   }
 }
-

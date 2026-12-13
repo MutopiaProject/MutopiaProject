@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2017/02/15-2165"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2017/02/15-2165"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -142,17 +142,17 @@ larghettoBass = \fixed c {
 %%% LARGHETTO SCORE
 
 larghettoScore =
-  \new Staff = "Guitar" \with {
-    instrumentName = \markup{\bold "Nº 1"}
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-    \override StringNumber #'stencil = ##f
-  } <<
-    \clef "treble_8"
-    \tempo "Larghetto."
-    \context Voice = "upperVoice" \larghettoTreble
-    \context Voice = "lowerVoice" \larghettoBass
-  >>
+\new Staff = "Guitar" \with {
+  instrumentName = \markup{\bold "Nº 1"}
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+  \override StringNumber #'stencil = ##f
+} <<
+  \clef "treble_8"
+  \tempo "Larghetto."
+  \context Voice = "upperVoice" \larghettoTreble
+  \context Voice = "lowerVoice" \larghettoBass
+>>
 
 
 %%% RONDO
@@ -480,17 +480,17 @@ rondoBass = \fixed c {
 %%% RONDO SCORE
 
 rondoScore =
-  \new Staff = "Guitar" \with {
-    instrumentName = \markup{\bold "Rondo."}
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-    \override StringNumber #'stencil = ##f
-  } <<
-    \clef "treble_8"
-    \tempo "Allegretto."
-    \context Voice = "upperVoice" \rondoTreble
-    \context Voice = "lowerVoice" \rondoBass
-  >>
+\new Staff = "Guitar" \with {
+  instrumentName = \markup{\bold "Rondo."}
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+  \override StringNumber #'stencil = ##f
+} <<
+  \clef "treble_8"
+  \tempo "Allegretto."
+  \context Voice = "upperVoice" \rondoTreble
+  \context Voice = "lowerVoice" \rondoBass
+>>
 
 
 %%% SCORE ASSEMBLY

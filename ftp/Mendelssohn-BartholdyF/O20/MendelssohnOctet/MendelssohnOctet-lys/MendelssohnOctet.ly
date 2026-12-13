@@ -16,20 +16,20 @@
 \paper {
   ragged-bottom = ##f
   ragged-last-bottom = ##f
-  
-  markup-system-spacing = 
-    #'((basic-distance . 2)
-       (padding . 1)) % defaults: 1, 0.5
-    
+
+  markup-system-spacing =
+  #'((basic-distance . 2)
+     (padding . 1)) % defaults: 1, 0.5
+
   system-system-spacing =
-    #'((basic-distance . 12) 
-       (minimum-distance . 8)
-       (padding . 2)
-       (stretchability . 60)) % defaults: 12, 8, 1, 60
-    
-  % Variables not affected by scaling of paper size 
+  #'((basic-distance . 12)
+     (minimum-distance . 8)
+     (padding . 2)
+     (stretchability . 60)) % defaults: 12, 8, 1, 60
+
+  % Variables not affected by scaling of paper size
   top-margin = 12\mm % default 5
-  bottom-margin = 12\mm % default 6  
+  bottom-margin = 12\mm % default 6
 }
 
 \include "articulate.ly"
@@ -298,10 +298,10 @@ ScoreFourthMovementTiming =
         \new Voice {
           \set Staff.instrumentName = "Violin I"
           \set Staff.shortInstrumentName = "Vl.I"
-          << 
-            \FourthMovementMarks 
-            \ScoreFourthMovementTiming 
-            \FirstViolinFourthMovement 
+          <<
+            \FourthMovementMarks
+            \ScoreFourthMovementTiming
+            \FirstViolinFourthMovement
           >>
         }
         \new Voice {

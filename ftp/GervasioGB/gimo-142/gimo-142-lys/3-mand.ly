@@ -19,7 +19,7 @@ IIIMand =  \relative c'' {
   fis g a g a fis e d | e fis g fis g e d cis |  d[ cis b a g fis e d] |
   <g' b, d,>4 <<e cis \\ a>> | <fis' a, d,>8 d, r fis' | e cis d b |
   %25
-   cis16[ a b cis d e fis gis] |  a[ gis fis e d cis b a] | b'8 d,4 cis16 b |
+  cis16[ a b cis d e fis gis] |  a[ gis fis e d cis b a] | b'8 d,4 cis16 b |
   a'8 cis,4 b16 a | b'8 d,4 cis16 b | cis a b cis d b cis d |
   %31
   e cis d e fis d e fis | gis e fis gis a b a gis |  a[ gis fis e d cis b a] |
@@ -41,11 +41,15 @@ IIIMand =  \relative c'' {
   <d b' g'> d d d <a' cis e> a a a | d e fis g fis e d cis |
   %61
   d e fis g fis e d cis | d e fis g a fis e d | b' g fis e fis d e cis |
-  d e fis g fis e d cis | d e fis g fis e d cis | d e fis g a fis e d | 
+  d e fis g fis e d cis | d e fis g fis e d cis | d e fis g a fis e d |
   %67
-  b' g fis e fis d e cis | <<{d8 fis g e | fis fis e e | fis fis g e |
-    fis fis e e} {s a, b cis | a d b cis | a a b cis | a d b cis}
-    {s d, d a' | d, d g a | d, d d a' | d, d g a}>>
+  b' g fis e fis d e cis | <<
+    {
+      d8 fis g e | fis fis e e | fis fis g e |
+      fis fis e e
+    } {s a, b cis | a d b cis | a a b cis | a d b cis}
+    {s d, d a' | d, d g a | d, d d a' | d, d g a}
+  >>
   %72
   d,16 fis a d d, fis a d |  d,[ d' cis b a g fis e] |
   <fis' a, d,>4 r4^\fermata \bar "|."

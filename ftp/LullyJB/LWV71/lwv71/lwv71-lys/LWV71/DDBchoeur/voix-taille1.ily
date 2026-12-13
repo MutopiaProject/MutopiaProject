@@ -17,4 +17,4 @@ do'4 r8 mi'8 fa'8 fa'8 re'8 sol'8 |
 mi'4 r8 mi'16 mi'16 fa'8 mi'16 fa'16 fa'8 mi'16 fa'16 |
 fa'4 r8 mi'8 fa'8 fa'8 re'8 sol'8 |
 mi'4 r8 mi'16 mi'16 fa'8 mi'16 fa'16 fa'8 mi'16 fa'16 |
-fa'2 
+fa'2

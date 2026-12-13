@@ -1,8 +1,8 @@
 Que de -- vient l'ob -- jet qui m'en -- flam -- me?
 Mé -- lis -- se dis -- pa -- raît sou -- dain!
-Ciel! faut "- il" qu'un fan -- tô -- me vain 
+Ciel! faut "- il" qu'un fan -- tô -- me vain
 cau -- se tant de trouble à mon â -- me?
-Ciel! faut "- il" qu'un fan -- tô -- me vain 
+Ciel! faut "- il" qu'un fan -- tô -- me vain
 cau -- se tant de trouble à mon â -- me?
 
 Ce que l'a -- mour a de char -- mant

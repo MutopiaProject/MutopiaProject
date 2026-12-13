@@ -1,12 +1,18 @@
 \score {
   <<
     \new StaffGroup <<
-      \new Staff << \instrumentName \markup Violons
-                   \global \includeNotes "dessus" >>
-      \new Staff << \instrumentName \markup \center-align { Haute-contres Tailles }
-                   \global \includeNotes "haute-contre" >>
-      \new Staff << \instrumentName \markup { Basses de violons }
-                   \global \includeNotes "basse" >>
+      \new Staff <<
+        \instrumentName \markup Violons
+        \global \includeNotes "dessus"
+      >>
+      \new Staff <<
+        \instrumentName \markup \center-align { Haute-contres Tailles }
+        \global \includeNotes "haute-contre"
+      >>
+      \new Staff <<
+        \instrumentName \markup { Basses de violons }
+        \global \includeNotes "basse"
+      >>
     >>
     \new ChoirStaff <<
       \set ChoirStaff.instrumentName = \markup \large "Chœur            "
@@ -29,7 +35,8 @@
     >> \includeLyrics "paroles"
     \new Staff <<
       \instrumentName \markup { Basse continue }
-      \global \includeNotes "basse-continue" >>
+      \global \includeNotes "basse-continue"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 132 4) } }

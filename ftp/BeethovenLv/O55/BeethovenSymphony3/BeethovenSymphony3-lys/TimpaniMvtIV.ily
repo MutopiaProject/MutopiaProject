@@ -173,4 +173,3 @@ timpaniMvtIV = \relative c
   ees8 r r4 |
   ees4 r\fermata |
 }
-

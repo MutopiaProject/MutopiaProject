@@ -6,8 +6,10 @@ celloSecondMov =  \relative fis {
   \override Staff.Hairpin.minimum-length = #5
 
   r4
-  | << { fis1\p-\markup { \italic "tenuto" } ~ }
-  { s2.-\< s8. s16-\! } >>
+  | <<
+    { fis1\p-\markup { \italic "tenuto" } ~ }
+    { s2.-\< s8. s16-\! }
+  >>
   | fis1\f
   | << { cis1 ~ } { s2.-\> s8. s16-\! } >>
   | cis2\p r
@@ -37,8 +39,10 @@ celloSecondMov =  \relative fis {
   | gis1\p
   | ais2. r4
   | eis2\fz eis,\fz
-  | << { fis1\fz( }
-  { s2.-\> s8. s16-\! } >>
+  | <<
+    { fis1\fz( }
+    { s2.-\> s8. s16-\! }
+  >>
 
   % 30
   | fisis1)\p
@@ -78,8 +82,10 @@ celloSecondMov =  \relative fis {
   | d4( fis a) fis8.( d16)
   | cis2 cis4(-.\p cis)-.
   | cis2.\fermata r4
-  | << { fis'1\p-\markup { \italic "tenuto" } ~ }
-  { s2.-\< s8. s16-\! } >>
+  | <<
+    { fis'1\p-\markup { \italic "tenuto" } ~ }
+    { s2.-\< s8. s16-\! }
+  >>
   | fis1\f
   | << { cis1 ~ } { s2.-\> s8. s16-\! } >>
   | cis2\p r

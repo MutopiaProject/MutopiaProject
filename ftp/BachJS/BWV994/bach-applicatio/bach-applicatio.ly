@@ -16,8 +16,8 @@
   mutopiatitle =      "Applicatio"
   mutopiacomposer =   "BachJS"
   mutopiaopus =       "BWV 994"
- footer = "Mutopia-2007/04/22-66"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/04/22-66"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 voiceone = \relative c' {
@@ -28,17 +28,17 @@ voiceone = \relative c' {
     c8[\mordent d e f] g[\mordent a b g] |			% bar 1
     c[\mordent d e f]\prallmordent g4 g, |			% bar 2
     <<
-       {
-         \override Voice.Script #'padding = #2
-         <c\mordent e>2 <b\mordent d>
-         \revert Voice.Script #'padding
-       } \\
-       { r4 g r g }
+      {
+        \override Voice.Script #'padding = #2
+        <c\mordent e>2 <b\mordent d>
+        \revert Voice.Script #'padding
+      } \\
+      { r4 g r g }
     >> |							% bar 3
     <<
-       { r4 d'8[ c] <c a>[ b]\mordent ~ b4 } \\
-       { r8 a4. fis8[ g] ~ \stemUp g4 \stemNeutral } \\
-       { fis2 r4 \stemDown d \stemNeutral }
+      { r4 d'8[ c] <c a>[ b]\mordent ~ b4 } \\
+      { r8 a4. fis8[ g] ~ \stemUp g4 \stemNeutral } \\
+      { fis2 r4 \stemDown d \stemNeutral }
     >> |							% bar 4
   } \break
   \repeat volta 2 {
@@ -69,7 +69,7 @@ voicetwo = \relative c {
     <a c> <g b> |						% bar 2
     c8[ d e\mordent f] g[ a b c] |				% bar 3
     d4\mordent d,
-    << 
+    <<
       { g2\mordent } \\
       { r4 g, }
     >> |							% bar 4
@@ -81,7 +81,7 @@ voicetwo = \relative c {
       { r4 e, a2 }
     >> |							% bar 6
     a8[ g f e] f[ g a\mordent g] |				% bar 7
-    f[ d] g[\mordent g,] 
+    f[ d] g[\mordent g,]
     <<
       { c2\mordent } \\
       { r4 c, }
@@ -90,7 +90,7 @@ voicetwo = \relative c {
 }
 
 \score {
-   \context GrandStaff << 
+  \context GrandStaff <<
     \context Staff = "one" <<
       \voiceone
     >>

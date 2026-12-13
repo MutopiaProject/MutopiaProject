@@ -90,4 +90,3 @@ hornMvtI = \relative c''
   c4 r r2 |
   R1*6 |
 }
-

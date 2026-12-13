@@ -9,4 +9,4 @@ mi2. r8 mi8 mi4. re8 |
 do2 sol,2 re2 |
 sol,2. r8 sol8 re4. si,8 |
 do2 sol,2 re2 |
-sol1 
+sol1

@@ -6,7 +6,7 @@ melody = \relative c'' {
   \key f \major
   \time 6/8
   \partial 8
-  
+
   c8 |
   a([ c]) bes g[( bes]) a |
   f4 a16[( g]) f8[( e]) e |

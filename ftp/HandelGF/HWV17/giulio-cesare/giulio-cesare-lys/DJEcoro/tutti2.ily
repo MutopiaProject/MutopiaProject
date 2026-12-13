@@ -1,5 +1,5 @@
 \partial 4
-g'4 
+g'4
 a' fis' g' a' |
 d'2 r4 g' |
 fis'2 d'4 b' |

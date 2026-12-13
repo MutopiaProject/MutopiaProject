@@ -18,14 +18,16 @@
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 
- footer = "Mutopia-2013/02/21-232"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/02/21-232"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 Global =  {\key c\major \time 4/4}
 
-TupsOn =  {%\once \override TupletBracket   #'bracket-visibility = #'if-no-beam
-           \once \override TupletNumber   #'text = "3"}
+TupsOn =  {
+  %\once \override TupletBracket   #'bracket-visibility = #'if-no-beam
+  \once \override TupletNumber   #'text = "3"
+}
 
 dolce = \markup {\italic "dolce"}
 
@@ -35,44 +37,46 @@ VoiceI =  \relative c'' {
   \override TupletNumber   #'text = ""
   \repeat volta 2 {
 
-  c2_\p e
-  g ~ g8 g g g
-  g4 c e4. c8
-  c2 ( b4) r8 b
+    c2_\p e
+    g ~ g8 g g g
+    g4 c e4. c8
+    c2 ( b4) r8 b
 
-  d2 ( f,4) r8 f-4
-  e2 ( g4) r8 e-4
-  cis d f e d a' f d
-  c b d b g4 r
+    d2 ( f,4) r8 f-4
+    e2 ( g4) r8 e-4
+    cis d f e d a' f d
+    c b d b g4 r
 
-  r8 g <c e> g <c e> g <c e> g
-  r g <c e> g <c e> g <c e> g
-  r g <d' f> g, <d' f> g, <d' f> g,
-  r g <d' f> g, <d' f> g, <d' f> g,
+    r8 g <c e> g <c e> g <c e> g
+    r g <c e> g <c e> g <c e> g
+    r g <d' f> g, <d' f> g, <d' f> g,
+    r g <d' f> g, <d' f> g, <d' f> g,
 
-  \times 2/3 {\TupsOn r8 g_\f c es c g  es' c g es' c g
-  \TupsOn r g c es c g es' c g es' c g
-  \TupsOn r a c d c a d c a d c a
-  \TupsOn r a c d c a d c a d c a}
+    \times 2/3 {
+      \TupsOn r8 g_\f c es c g  es' c g es' c g
+      \TupsOn r g c es c g es' c g es' c g
+      \TupsOn r a c d c a d c a d c a
+      \TupsOn r a c d c a d c a d c a
+    }
 
-  b4_\p_\dolce b'2 a8 g
-  fis e dis e e4 d8 c
-  b-4 a gis a a c e d
-  d2 ( b4) r
+    b4_\p_\dolce b'2 a8 g
+    fis e dis e e4 d8 c
+    b-4 a gis a a c e d
+    d2 ( b4) r
 
-  r8 b' d c b a g fis-4
-  dis e-1 a-5 g fis e d c-3
-  ais b-1 e-5 d cis d c a
-  g_\f a16 b c-1 d e fis g-1 a b a g fis-3 e d
+    r8 b' d c b a g fis-4
+    dis e-1 a-5 g fis e d c-3
+    ais b-1 e-5 d cis d c a
+    g_\f a16 b c-1 d e fis g-1 a b a g fis-3 e d
 
-  cis-3 d e d c b a g-3 fis8 fis fis fis
-  g-1 a16 b c d e fis g a b a g fis e d
-  cis d e d c b a g fis8 fis fis fis
-  g-1 a16 b c-1 d e fis g-1 b,-1 c d e fis g a
+    cis-3 d e d c b a g-3 fis8 fis fis fis
+    g-1 a16 b c d e fis g a b a g fis e d
+    cis d e d c b a g fis8 fis fis fis
+    g-1 a16 b c-1 d e fis g-1 b,-1 c d e fis g a
 
-  b d, e fis g-1 a b c d g, a b c-1 d e fis
-  g8 ( fis_ \markup{\italic "dim."} f e d c b a
-  g gis b a g f! e  d)
+    b d, e fis g-1 a b c d g, a b c-1 d e fis
+    g8 ( fis_ \markup{\italic "dim."} f e d c b a
+    g gis b a g f! e  d)
   }
 
   c4_\dolce ( b) r b (
@@ -112,11 +116,13 @@ VoiceI =  \relative c'' {
 
   r g <d' f> g, <d' f> g, <d' f> g,
   r g <d' f> g, <d' f> g, <d' f> g,
-  \times 2/3 {\TupsOn r8_\f g c es c g es' c g es' c g
-  \TupsOn r g c es c g es' c g es' c g
+  \times 2/3 {
+    \TupsOn r8_\f g c es c g es' c g es' c g
+    \TupsOn r g c es c g es' c g es' c g
 
-  \TupsOn r g d' f d g, f' d g, f' d g,
-  \TupsOn r g d' f d g, f' d g, f' d g,}
+    \TupsOn r g d' f d g, f' d g, f' d g,
+    \TupsOn r g d' f d g, f' d g, f' d g,
+  }
   e'!4_\p_\dolce e'2 d8 c
   b a gis-2 a-3 a4 g8 f
 
@@ -137,7 +143,7 @@ VoiceI =  \relative c'' {
 
   \clef bass <e, g c> r r2
   \bar "|."
-  }
+}
 
 VoiceII =  \relative c' {
   \clef treble c8 g' e g c, g' e g
@@ -240,27 +246,28 @@ VoiceII =  \relative c' {
   <c e g> r \clef bass <c, c'> r
 
   <c, c'> r r2
-  }
-
-\score { {
-\context PianoStaff <<
-  \set PianoStaff.midiInstrument = "acoustic grand"
-  \set PianoStaff.instrumentName = \markup {\large "Allegro."}
-  \context Staff = "up" <<
-    \Global \clef treble
-    \context Voice=VcI \VoiceI
-  >>
-  \context Staff = "down" <<
-    \Global \clef bass
-    \context Voice=VcII \VoiceII
-  >>
->>
 }
-\layout {
-  indent = 2.0 \cm
+
+\score {
+  {
+    \context PianoStaff <<
+      \set PianoStaff.midiInstrument = "acoustic grand"
+      \set PianoStaff.instrumentName = \markup {\large "Allegro."}
+      \context Staff = "up" <<
+        \Global \clef treble
+        \context Voice=VcI \VoiceI
+      >>
+      \context Staff = "down" <<
+        \Global \clef bass
+        \context Voice=VcII \VoiceII
+      >>
+    >>
+  }
+  \layout {
+    indent = 2.0 \cm
   }
 
   \midi {
     \tempo 4 = 120
-    }
+  }
 }

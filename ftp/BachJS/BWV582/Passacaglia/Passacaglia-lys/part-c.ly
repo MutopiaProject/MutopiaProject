@@ -12,8 +12,8 @@
 
 \header {
   \include "headers.ly"
-% breakbefore = ##t
-instrument = "Cello"
+  % breakbefore = ##t
+  instrument = "Cello"
 }
 
 %% This is to set the overall staff and
@@ -24,7 +24,7 @@ instrument = "Cello"
   % This was intended to make the page turns work out better:
   %  #(define page-breaking ly:page-turn-breaking)
   % ...but it squishes up the part too much.
-  
+
   % These just tighten-up the spacing between systems and titles:
   between-system-padding = 2\mm
   between-title-space = 1\mm
@@ -38,18 +38,18 @@ instrument = "Cello"
       \include "rehearsalLetterMarks.ly"
     }
     \new Voice {
-    \include "pageBreaksCello.ly"
+      \include "pageBreaksCello.ly"
     }
     \new Voice {
-    \include "cello.ly"
+      \include "cello.ly"
     }
   >>
-  
+
   \layout { }
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 72 4)
     }
-}
+  }
 }

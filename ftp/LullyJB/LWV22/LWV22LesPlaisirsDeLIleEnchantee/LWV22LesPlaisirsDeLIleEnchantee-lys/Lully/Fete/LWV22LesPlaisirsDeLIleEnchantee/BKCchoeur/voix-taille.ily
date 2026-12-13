@@ -14,4 +14,4 @@ r2 do'4. do'8 |
 sib4 sib do'4. do'8 |
 do'4 la sib4. sib8 |
 sib4 do'8 [ sib ] la4. sib8 |
-sib2 
+sib2

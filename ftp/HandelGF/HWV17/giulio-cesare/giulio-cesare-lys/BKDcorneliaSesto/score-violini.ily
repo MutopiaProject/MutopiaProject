@@ -34,4 +34,3 @@ global = \includeNotes #"global"
   }
   \layout { }
 }
-

@@ -4,7 +4,8 @@
 
 % LESSON XI. Giga by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les11-corelli-giga"
+\book {
+  \bookOutputName "clementi-op42-les11-corelli-giga"
   \score {
     \unfoldRepeats
     \new PianoStaff <<

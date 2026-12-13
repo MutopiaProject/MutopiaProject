@@ -89,4 +89,4 @@ do'2. ~|
 do'4. r4 do'8 |
 si4.\melisma sol'\melismaEnd |
 fad' ( mi'4 ) re'8 |
-re'4. re'4 \laissezVibrer 
+re'4. re'4 \laissezVibrer

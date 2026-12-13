@@ -100,9 +100,9 @@
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/12/14-1996"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/12/14-1996"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %-------- Util and shorthands
@@ -113,8 +113,8 @@ oH = \once \omit Hairpin
 
 ms = -\tweak self-alignment-X #LEFT _\markup \italic "m.s."
 md = -\tweak self-alignment-X #LEFT
-     -\tweak outside-staff-priority ##f
-     _\markup \italic "m.d."
+-\tweak outside-staff-priority ##f
+_\markup \italic "m.d."
 
 toRH = { \voiceTwo \change Staff="RH" }
 toLH = { \voiceOne \change Staff="LH" }
@@ -145,11 +145,11 @@ separateDottedNote = {
 #(define my-script-alist (list-copy default-script-alist))
 #(set! my-script-alist
        (acons "tenutoalt"
-         (acons 'avoid-slur 'outside
-           (acons 'quantize-position #f
-             (acons 'padding 0.4
-              (assoc-ref default-script-alist "tenuto"))))
-         my-script-alist))
+              (acons 'avoid-slur 'outside
+                     (acons 'quantize-position #f
+                            (acons 'padding 0.4
+                                   (assoc-ref default-script-alist "tenuto"))))
+              my-script-alist))
 
 tenutoAlt = #(make-articulation "tenutoalt")
 
@@ -496,7 +496,8 @@ RH = \relative c' {
       \oD ees'''2.\arpeggio\fermata\pp
       -\tweak self-alignment-X #RIGHT
       -\tweak extra-offset #'(0 . 0.3)
-      ^\markup \italic "m.s." } \\
+      ^\markup \italic "m.s."
+    } \\
     \relative c'' { \oD <g bes ees g>2.\arpeggio\pp }
   >>
   \revert DynamicText.stencil
@@ -890,4 +891,3 @@ Dynamics = {
     }
   }
 }
-

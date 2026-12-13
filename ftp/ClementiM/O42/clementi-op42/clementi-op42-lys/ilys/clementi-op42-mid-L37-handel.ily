@@ -4,18 +4,23 @@
 
 % LESSON XXXVII. Minuet in Ariadne, by Handel.
 
-\book {   \bookOutputName "clementi-op42-les37-handel-minuet"
+\book {
+  \bookOutputName "clementi-op42-les37-handel-minuet"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		\set PianoStaff.connectArpeggios = ##t
-		\new Staff = "upper" {	\LessonXXXVIIUpperA
-					\LessonXXXVIIUpperB
-					\LessonXXXVIIUpperASegnoToFine}
-		\new Staff = "lower"{	\LessonXXXVIILowerA
-					\LessonXXXVIILowerB
-					\LessonXXXVIILowerASegnoToFine}
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \set PianoStaff.connectArpeggios = ##t
+      \new Staff = "upper" {
+        \LessonXXXVIIUpperA
+        \LessonXXXVIIUpperB
+        \LessonXXXVIIUpperASegnoToFine
+      }
+      \new Staff = "lower"{
+        \LessonXXXVIILowerA
+        \LessonXXXVIILowerB
+        \LessonXXXVIILowerASegnoToFine
+      }
+    >>
+    \midi { }
   }
 }

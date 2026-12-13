@@ -212,4 +212,3 @@ clarinetTwoMvtIII = \relative c'
   a\ff r r |
   R2.^\fermataMarkup |
 }
-

@@ -18,4 +18,4 @@ R1*4 |
 r4 mib' re' do' |
 sib r r2 |
 r4 do' re' re |
-sol2. 
+sol2.

@@ -15,7 +15,7 @@
       \includeFigures "chiffres"
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
     \context { \RemoveEmptyStaffContext }
     \context { \Staff \remove "Time_signature_engraver" }

@@ -50,4 +50,3 @@ koppThirteen = \relative c'
     c4 c, r |
   }
 }
-

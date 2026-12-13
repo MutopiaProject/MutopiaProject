@@ -21,4 +21,4 @@ re4 sol4 fad4 sol4 |
 re4 si,4 mi4 do4 |
 re4 si,4 do4 la,4 |
 re4 sol,4 re,2 |
-sol,1 
+sol,1

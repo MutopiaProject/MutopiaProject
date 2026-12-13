@@ -1,27 +1,27 @@
 \version "2.16.1"
-\include "italiano.ly" 
+\include "italiano.ly"
 
 %% Version 1.0
 
 \header{
-    title = "Fugue à 5"
-    subtitle = ""
-    piece = "" 
-    instrument = "Pour orgue"
-    composer = "Nicolas de Grigny (1671-1703)"
-    source = "Edition Schott 1877 Alexandre Guilmant"
-    opus = ""
-    enteredby = "G. Gréco"
-    mutopiacomposer = "GrignyNd"
-    mutopiainstrument = "Organ"
-    style = "Baroque"
-    mutopiastyle = "Baroque"
-    maintainer = "Gérard Gréco"
+  title = "Fugue à 5"
+  subtitle = ""
+  piece = ""
+  instrument = "Pour orgue"
+  composer = "Nicolas de Grigny (1671-1703)"
+  source = "Edition Schott 1877 Alexandre Guilmant"
+  opus = ""
+  enteredby = "G. Gréco"
+  mutopiacomposer = "GrignyNd"
+  mutopiainstrument = "Organ"
+  style = "Baroque"
+  mutopiastyle = "Baroque"
+  maintainer = "Gérard Gréco"
 
-    license = "CC0-1.0"
-    footer = "Mutopia-2017/11/24-539"
-    copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
-    tagline = ##f
+  license = "CC0-1.0"
+  footer = "Mutopia-2017/11/24-539"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 global =  {
@@ -53,7 +53,7 @@ soprano  =  \new Voice \relative do'' {
   sol2 re ~ |
   re2 r8 re8[ mi fad] |
   %re2 la'8\rest re,8[ mi fad] |
-  \appoggiatura fad? sol2^\mordent ~ sol8[ fad! sol la] | 
+  \appoggiatura fad? sol2^\mordent ~ sol8[ fad! sol la] |
   %% 30 :
   si1 |
   la2 sol |
@@ -62,8 +62,8 @@ soprano  =  \new Voice \relative do'' {
   fad4^\prall sol fad2^\prall |
   mi2 r2 |
   %% un moyen d'ajuster la hauteur d'une pause :
-%  \once \override MultiMeasureRest #'extra-offset = #'(0 . 1)  R1 |
-R1 |
+  %  \once \override MultiMeasureRest #'extra-offset = #'(0 . 1)  R1 |
+  R1 |
   mi2^\mordent mi4.^\prall mi8 |
   \appoggiatura mi fa2^\mordent mi |
   re2 mi ~ |
@@ -76,8 +76,8 @@ R1 |
   fa4^\prall re2 do4 ~ |
   do4 re mi2 |
   mi1 |
-  
- }
+
+}
 
 alto =  \new Voice \relative do'' {
   %\set Staff.midiInstrument = "alto sax"
@@ -133,7 +133,7 @@ alto =  \new Voice \relative do'' {
   sol1 |
   fad2_\prall sol |
   sol4. la8 \appoggiatura la8 si2_\mordent |
-  la1 
+  la1
   la1 |
   %% 45 :
   la2 sol |
@@ -142,7 +142,7 @@ alto =  \new Voice \relative do'' {
 }
 
 tenor = \relative do' {
- % \set Staff.midiInstrument = "alto sax"
+  % \set Staff.midiInstrument = "alto sax"
   mi2^\mordent^"Cromorne" mi4.^\prall mi8 |
   \appoggiatura mi fa4_\mordent ~ fa16[ sol fa mi] mi4._\prall re16[ mi] |
   re2 sol4 fa |
@@ -187,7 +187,7 @@ tenor = \relative do' {
   \oneVoice mi1 |
   R1 | R1 |
   R1 |
-  s1 
+  s1
   %% 40 :
   s1 s1 s1 |
   \voiceOne r2 mi4. mi8 |
@@ -199,7 +199,7 @@ tenor = \relative do' {
 
 basso = \relative do' {
   %\set Staff.midiInstrument = "alto sax"
-  
+
   \voiceTwo
   s1 s1 s1 s1
   %% 5 :
@@ -239,8 +239,8 @@ basso = \relative do' {
   re2. dod4 |
   re4 re8[ do] si4_\prall do8[si] |
   \appoggiatura si8 la4. re8 sold,4_\prall la ~ |
- la2 sold2_\prall |
-  
+  la2 sold2_\prall |
+
 }
 
 pedale = \relative do {
@@ -281,7 +281,7 @@ pedale = \relative do {
   do[ re mi fa ] sol[ sol, si do] |
   re[ mi re do] si[ la sol fa] |
   mi[ do' si la] sol2 |
-  fad4 fa mi la | 
+  fad4 fa mi la |
   re,8[ mi fa sol] la2 |
   re2 sol4 do, |
   fa2 mi4 la, |
@@ -289,46 +289,46 @@ pedale = \relative do {
 }
 
 \score {
-    {
-	<<
-	    \new PianoStaff \with {
-              % Separate staff group from last staff
-              \override StaffGrouper #'staffgroup-staff-spacing #'minimum-distance = #13
-              \override StaffGrouper #'staffgroup-staff-spacing #'basic-distance = #13
-            }
-            <<
-		\context Staff = "dessus" <<
-		    \global
-		    \clef violin 
-		    \set Staff.midiInstrument = "Church organ"
-		    \soprano
-		    \alto
-		>>
-		\context Staff = "basse" <<
-		    \global    
-		    \clef violin
-		    \set Staff.midiInstrument = "Church organ"
-		    \tenor
-		    \basso
-		>> 
-	    >>
-	    \context Staff = "pedale" <<
-	      \global
-	      \set Staff.midiInstrument = "Church organ"
-	      \clef bass
-	      \pedale
-	    >>
-	>>  
-	
-	
-	\bar "|."
-    }
-    \layout {}
-    
+  {
+    <<
+      \new PianoStaff \with {
+        % Separate staff group from last staff
+        \override StaffGrouper #'staffgroup-staff-spacing #'minimum-distance = #13
+        \override StaffGrouper #'staffgroup-staff-spacing #'basic-distance = #13
+      }
+      <<
+        \context Staff = "dessus" <<
+          \global
+          \clef violin
+          \set Staff.midiInstrument = "Church organ"
+          \soprano
+          \alto
+        >>
+        \context Staff = "basse" <<
+          \global
+          \clef violin
+          \set Staff.midiInstrument = "Church organ"
+          \tenor
+          \basso
+        >>
+      >>
+      \context Staff = "pedale" <<
+        \global
+        \set Staff.midiInstrument = "Church organ"
+        \clef bass
+        \pedale
+      >>
+    >>
+
+
+    \bar "|."
+  }
+  \layout {}
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
-    
+
 }

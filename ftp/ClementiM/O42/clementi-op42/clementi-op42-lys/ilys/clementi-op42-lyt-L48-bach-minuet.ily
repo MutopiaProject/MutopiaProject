@@ -4,12 +4,11 @@
 % LESSON XLVIII. Minuet (E Maj) by Bach (BWV 817).
 
 \score {
-	  \new PianoStaff
-	  \with { instrumentName = \pieceLegend }
-	  <<
-	  	  \new Staff = "upper" { \global \LessonXLVIIIUpper }
-	  	  \new Staff = "lower" { \global \LessonXLVIIILower }
-	  >>
-	  \layout { }
+  \new PianoStaff
+  \with { instrumentName = \pieceLegend }
+  <<
+    \new Staff = "upper" { \global \LessonXLVIIIUpper }
+    \new Staff = "lower" { \global \LessonXLVIIILower }
+  >>
+  \layout { }
 }
-

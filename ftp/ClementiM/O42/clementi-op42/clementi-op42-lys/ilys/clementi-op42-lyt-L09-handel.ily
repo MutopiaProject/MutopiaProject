@@ -4,7 +4,7 @@
 
 % LESSON IX.  March in Judas Maccabeus, by Handel
 
-\score { 
+\score {
   \new PianoStaff <<
     \new Staff = "upper" \LessonIXUpper
     \new Staff = "lower" \LessonIXLower

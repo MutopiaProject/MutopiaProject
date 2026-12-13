@@ -7,4 +7,4 @@ si'4. si'8 si'8 do''8 la'8 re''8 |
 si'8 la'8 la'8. la'16 sol'8 sol'8 mi'8. mi'16 |
 la'8 la'8 fa'8. fa'16 fa'8 sol'8 sol'8. sol'16 |
 sol'4. sol'8 la'8 la'8 sol'8. sol'16 |
-mi'4 
+mi'4

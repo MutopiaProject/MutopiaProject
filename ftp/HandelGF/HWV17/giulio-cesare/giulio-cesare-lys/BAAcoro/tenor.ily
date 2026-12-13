@@ -34,8 +34,10 @@ d'2 cis'4 |
 r e' e' |
 %%30
 e'2 d'4 |
-<< \new Voice { \voiceOne a'2. } 
-   \context Voice { \voiceTwo cis'4 d'8[ cis'] b[ a] } >> | \oneVoice
+<<
+  \new Voice { \voiceOne a'2. }
+  \context Voice { \voiceTwo cis'4 d'8[ cis'] b[ a] }
+>> | \oneVoice
 e'2. |
 R1*3/4 |
 R1*3/4 |
@@ -50,8 +52,10 @@ d'2 a4 |
 g'2 g'4 |
 fis'4. \melisma e'8 \melismaEnd d'4 |
 g' fis'2 |
-<< \new Voice { \voiceOne fis'2. } 
-   \context Voice { \voiceTwo d'2. } >> | \oneVoice
+<<
+  \new Voice { \voiceOne fis'2. }
+  \context Voice { \voiceTwo d'2. }
+>> | \oneVoice
 %%45
 R1*3/4 |
 R1*3/4 |

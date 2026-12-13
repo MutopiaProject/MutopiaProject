@@ -8,7 +8,7 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       \italic Armide, tragédie lyrique mise en musique par Monsieur de Lully.
       Christophe Ballard, Paris, 1686.
       \with-url #"http://www.library.unt.edu/music/lully/Armide.pdf"
@@ -46,19 +46,19 @@
   \huge Sire,
   \override-lines #'(baseline-skip . 1) \justified-lines {
     De toutes les tragédies que j'ai mises en musique voici celle dont le public
-    a témoigné être le plus "satisfait :" c'est un spectacle où l'on court en 
+    a témoigné être le plus "satisfait :" c'est un spectacle où l'on court en
     foule, et jusqu'ici on n'en a point vu qui ait reçu plus "d'applaudissements ;"
-    cependant, c'est de tous les ouvrages que j'ai faits celui que j'estime le 
+    cependant, c'est de tous les ouvrages que j'ai faits celui que j'estime le
     moins heureux, puisqu'il n'a pas encore eu l'avantage de paraître devant
-    Votre Majesté. Vos ordres, Sire, m'ont engagé d'y travailler avec soin et 
-    avec "empressement :" un mal dangeureux dont j'ai été surpris n'a pas été 
-    capable d'interrompre mon travail, et le désir ardent que j'avais de 
-    l'achever dans le temps que Votre Majesté le souhaitait, m'a fait oublier 
+    Votre Majesté. Vos ordres, Sire, m'ont engagé d'y travailler avec soin et
+    avec "empressement :" un mal dangeureux dont j'ai été surpris n'a pas été
+    capable d'interrompre mon travail, et le désir ardent que j'avais de
+    l'achever dans le temps que Votre Majesté le souhaitait, m'a fait oublier
     le péril où j'étais exposé, et m'a touché plus vivement que les plus
     violentes douleurs que j'ai souffertes. Mais que me sert-il, Sire, d'avoir
     fait tant d'efforts pour me hâter de Vous offrir ces nouveaux "concerts ?"
     Votre Majesté ne s'est pas trouvée en état de les entendre, et Elle n'en
-    a voulu prendre d'autre plaisir que celui de les faire servir au 
+    a voulu prendre d'autre plaisir que celui de les faire servir au
     divertissement de Ses peuples. J'avouerai que les louanges de tout Paris
     ne me siffisent "pas ;" ce n'est qu'à Vous, Sire, que je veux consacrer
     toutes les productions de mon "génie ;" je ne puis aspirer à un moindre
@@ -123,13 +123,13 @@
 \piece "BCDrondeau" "Rondeau"
 \air "BCEphenice" \markup { Phénice, chœur : \italic { Suivons Armide, et chantons sa victoire. } }
 \pieceNoToc "BCFchoeur" "CHŒUR EN RONDEAU"
-\includeScore "BCGphenice" 
+\includeScore "BCGphenice"
 \markup \titre \line {
   On reprend deux fois le chœur du rondeau
   page \page-ref #'BCFchoeur "00" "?" \hspace #-1 .
 }
-\includeScore "BCHphenice" 
-\markup \titre \wordwrap-center { 
+\includeScore "BCHphenice"
+\markup \titre \wordwrap-center {
   On reprend encore deux fois le même chœur du rondeau
   page \page-ref #'BCFchoeur "00" "?"
   et l'on joue la première sarabande
@@ -146,7 +146,7 @@
   page \page-ref #'BCKchoeur "00" "?" \hspace #-1 .
 }
 \includeScore "BCMsidonie"
-\markup \titre \wordwrap-center { 
+\markup \titre \wordwrap-center {
   On reprend encore deux fois le chœur ci-dessus
   \page-ref #'BCKchoeur "00" "?" \hspace #-1 .
   Et ensuite la sarabande en bémol
@@ -212,9 +212,9 @@
         \key sol \major
         \time 4/4
         sol,2_"Fin du chœur" sol4 ~ sol16 la16 sol16 fad16 |
-        mi1 | \custosNote mi4 
+        mi1 | \custosNote mi4
       }
-      \layout { 
+      \layout {
         indent= \noindent
         ragged-right = ##t
       }
@@ -238,9 +238,9 @@
         \dessus {
           la''4. mi''8 do''4 la'4 |
           fa''4. fa''8 fa''4. sol''8 |
-          \custosNote mi''4 
+          \custosNote mi''4
         }
-        \layout { 
+        \layout {
           indent= \noindent
           ragged-right = ##t
         }
@@ -276,12 +276,12 @@
 \includeScore "DDEchoeur"
 \piece "DDFair" "Air"
 \score {
-  \basse { 
+  \basse {
     \time 2/2
     fa,2_"Fin de l'entrée" ~ fa,8 sol,8 fa,8 mi,8 |
     \custosNote re,4
   }
-  \layout { 
+  \layout {
     indent= \noindent
     ragged-right = ##t
   }
@@ -298,9 +298,9 @@
         \partial 4
         do''4 |
         fa'4 sol'4 la'4 sib'4 sol'4 do''4 |
-        \custosNote la'4 
+        \custosNote la'4
       }
-      \layout { 
+      \layout {
         indent= \noindent
         ragged-right = ##t
       }
@@ -353,9 +353,9 @@
     \dessus {
       \key do \major
       \time 2/2
-      r8 sol''8 sol''8 fa''8 mi''8 sol''8 mi''8 fa''8 
+      r8 sol''8 sol''8 fa''8 mi''8 sol''8 mi''8 fa''8
     }
-    \layout { 
+    \layout {
       indent= \noindent
       ragged-right = ##t
     }
@@ -372,9 +372,9 @@
       \partial 1
       sol''4 mi''4 fa''4 sol''4 |
       do''4 re''4 mi''4 fa''4 fa''4 mi''4 |
-      \custosNote re''4 
+      \custosNote re''4
     }
-    \layout { 
+    \layout {
       indent= \noindent
       ragged-right = ##t
     }
@@ -412,7 +412,7 @@
 \markup \titre \wordwrap-center {
   On reprend le premier récit et le premier couplet du chœur
   de la passacaille page \page-ref #'FBBamant "000" "?"
-  jusques à ce mot \italic fin. Puis on joue la passacaille de violons 
+  jusques à ce mot \italic fin. Puis on joue la passacaille de violons
   page \page-ref #'FBApassacaille "000" "?" \hspace #-1 ,
   et on reprend encore le premier récit et le premier couplet du chœur.
 }

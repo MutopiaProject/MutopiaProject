@@ -20,5 +20,5 @@ bles -- sing and ho -- nour, glo -- "ry and" pow'r be un -- to him, be un -- to 
 bles -- sing, ho -- nour, glo -- ry and po -- wer be un -- to him,
 that sit -- teth up -- on the throne, __ and un -- to the Lamb,
 for e -- ver, for e -- ver, for e -- ver, for e -- ver and e -- ver,
-for e -- ver and e -- ver, for e -- ver and e -- ver, for e -- ver and e -- ver, 
+for e -- ver and e -- ver, for e -- ver and e -- ver, for e -- ver and e -- ver,
 for e -- ver and e -- ver, for e -- ver and e -- ver.

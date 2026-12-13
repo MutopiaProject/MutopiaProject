@@ -8,14 +8,13 @@ counting = #(define-music-function (parser location num note) (markup? ly:music?
               (let ((notePrime (ly:music-deep-copy note)))
                 #{
                   \absolute {
-                  \tag #'partOnly {
-                    \addScript \markup { \tiny #num } #note
+                    \tag #'partOnly {
+                      \addScript \markup { \tiny #num } #note
+                    }
+                    \tag #'scoreOnly {
+                      #notePrime
+                    }
                   }
-                  \tag #'scoreOnly {
-                    #notePrime
-                  }
-                  }
-                    #}
-                  )
-                  )
-
+                #}
+                )
+              )

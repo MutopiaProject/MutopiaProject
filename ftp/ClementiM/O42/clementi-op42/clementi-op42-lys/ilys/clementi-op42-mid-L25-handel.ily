@@ -3,13 +3,14 @@
 
 % LESSON XXV.  Allegro, by Handel.
 
-\book {   \bookOutputName "clementi-op42-les25-handel-alleg"
+\book {
+  \bookOutputName "clementi-op42-les25-handel-alleg"
   \score {
-	\unfoldRepeats
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXVUpper
-		    \new Staff = "lower" \LessonXXVLower
-	  >>
-	  \midi { }
+    \unfoldRepeats
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXVUpper
+      \new Staff = "lower" \LessonXXVLower
+    >>
+    \midi { }
   }
 }

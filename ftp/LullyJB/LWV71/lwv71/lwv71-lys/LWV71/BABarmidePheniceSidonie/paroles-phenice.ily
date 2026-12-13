@@ -3,10 +3,10 @@ qui peut vous ins -- pi -- rer u -- ne som -- bre tris -- tes -- se?
 La gloi -- re, la gran -- deur, la beau -- té, la jeu -- nes -- se,
 tous les biens com -- blent vos dé -- sirs.
 
-Quel sort a plus d'ap -- pâts 
+Quel sort a plus d'ap -- pâts
 et qui peut être heu -- reux si vous ne l'ê -- tes pas?
-Quel sort a plus d'ap -- pâts 
-et qui peut être heu -- reux 
+Quel sort a plus d'ap -- pâts
+et qui peut être heu -- reux
 et qui peut être heu -- reux si vous ne l'ê -- tes pas?
 
 Si la guerre au -- jour -- d'hui fait crain -- dre ses ra -- va -- ges,

@@ -40,188 +40,188 @@ instrument = "Score"
 #(set-global-staff-size 14)
 
 \score {
-<<
-\new GrandStaff
-     <<
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 1 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 1"
-     	  	\firstHornI
-		\tempoMark "Allegro con brio"
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 2 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 2"
-     	  	\secondHornI
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     >>
+  <<
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 1 in Es"
+        \set Staff.shortInstrumentName = "Hn. 1"
+        \firstHornI
+        \tempoMark "Allegro con brio"
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 2 in Es"
+        \set Staff.shortInstrumentName = "Hn. 2"
+        \secondHornI
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+    >>
 
-\new GrandStaff
-     <<
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 1"
-  		\set Staff.shortInstrumentName = "Vl. 1"    	  	
-		\firstViolinI
-		\set Staff.midiInstrument = "violin"
-		>>
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 2"
-  		\set Staff.shortInstrumentName = "Vl. 2"    	  	
-		\secondViolinI
-		\set Staff.midiInstrument = "violin"
-		>>
-     >>
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Viola"
-  		\set Staff.shortInstrumentName = "Vla"   	  	
-		\ViolaI
-		\set Staff.midiInstrument = "violin"
-		>> %For some reason, the viola fails on my computer
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Cello"
-  		\set Staff.shortInstrumentName = "Cell."   	  	
-		\CelloI
-		\set Staff.midiInstrument = "cello"
-		>>
->>
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 1"
+        \set Staff.shortInstrumentName = "Vl. 1"
+        \firstViolinI
+        \set Staff.midiInstrument = "violin"
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 2"
+        \set Staff.shortInstrumentName = "Vl. 2"
+        \secondViolinI
+        \set Staff.midiInstrument = "violin"
+      >>
+    >>
+    \new Staff <<
+      \set Staff.instrumentName = "Viola"
+      \set Staff.shortInstrumentName = "Vla"
+      \ViolaI
+      \set Staff.midiInstrument = "violin"
+    >> %For some reason, the viola fails on my computer
+    \new Staff <<
+      \set Staff.instrumentName = "Cello"
+      \set Staff.shortInstrumentName = "Cell."
+      \CelloI
+      \set Staff.midiInstrument = "cello"
+    >>
+  >>
   \midi
+  {
+    \context
     {
-      \context
-      {
-	 \Score
-         tempoWholesPerMinute = #(ly:make-moment 140 4)
-         \remove "Dynamic_performer"
-	}
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 140 4)
+      \remove "Dynamic_performer"
     }
+  }
   \layout {}
 }
 
 
 \score {
 
-<<
-\new GrandStaff
-     <<
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 1 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 1"
-     	  	\firstHornII
-		\tempoMark "Adagio"	
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 2 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 2"
-     	  	\secondHornII
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     >>
+  <<
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 1 in Es"
+        \set Staff.shortInstrumentName = "Hn. 1"
+        \firstHornII
+        \tempoMark "Adagio"
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 2 in Es"
+        \set Staff.shortInstrumentName = "Hn. 2"
+        \secondHornII
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+    >>
 
-\new GrandStaff
-     <<
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 1"
-  		\set Staff.shortInstrumentName = "Vl. 1"    	  	
-		\firstViolinII
-		\set Staff.midiInstrument = "violin"
-		>>
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 2"
-  		\set Staff.shortInstrumentName = "Vl. 2"    	  	
-		\secondViolinII
-		\set Staff.midiInstrument = "violin"
-		>>
-     >>
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Viola"
-  		\set Staff.shortInstrumentName = "Vla"   	  	
-		\ViolaII
-		\set Staff.midiInstrument = "violin"
-		>>
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Cello"
-  		\set Staff.shortInstrumentName = "Cell."   	  	
-		\CelloII
-		\set Staff.midiInstrument = "cello"
-		>>
->>
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 1"
+        \set Staff.shortInstrumentName = "Vl. 1"
+        \firstViolinII
+        \set Staff.midiInstrument = "violin"
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 2"
+        \set Staff.shortInstrumentName = "Vl. 2"
+        \secondViolinII
+        \set Staff.midiInstrument = "violin"
+      >>
+    >>
+    \new Staff <<
+      \set Staff.instrumentName = "Viola"
+      \set Staff.shortInstrumentName = "Vla"
+      \ViolaII
+      \set Staff.midiInstrument = "violin"
+    >>
+    \new Staff <<
+      \set Staff.instrumentName = "Cello"
+      \set Staff.shortInstrumentName = "Cell."
+      \CelloII
+      \set Staff.midiInstrument = "cello"
+    >>
+  >>
   \midi
+  {
+    \context
     {
-      \context
-      {
-        \Score
-         tempoWholesPerMinute = #(ly:make-moment 80 4)
-        \remove "Dynamic_performer"
-	}
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 80 4)
+      \remove "Dynamic_performer"
     }
+  }
   \layout {}
 }
 
 
 \score {
-<<
-\new GrandStaff
-     <<
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 1 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 1"
-     	  	\firstHornIII
-		\tempoMark "Allegro"
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     \new Staff <<
-     	  	\set Staff.instrumentName = "Horn 2 in Es"
-  		\set Staff.shortInstrumentName = "Hn. 2"
-     	  	\secondHornIII
-		\set Staff.midiInstrument = "french horn"
-		\transposition ees
-		>>
-     >>
+  <<
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 1 in Es"
+        \set Staff.shortInstrumentName = "Hn. 1"
+        \firstHornIII
+        \tempoMark "Allegro"
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Horn 2 in Es"
+        \set Staff.shortInstrumentName = "Hn. 2"
+        \secondHornIII
+        \set Staff.midiInstrument = "french horn"
+        \transposition ees
+      >>
+    >>
 
-\new GrandStaff
-     <<
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 1"
-  		\set Staff.shortInstrumentName = "Vl. 1"    	  	
-		\firstViolinIII
-		\set Staff.midiInstrument = "violin"
-		>>
-     \new Staff <<
-      	  	\set Staff.instrumentName = "Violin 2"
-  		\set Staff.shortInstrumentName = "Vl. 2"    	  	
-		\secondViolinIII
-		\set Staff.midiInstrument = "violin"
-		>>
-     >>
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Viola"
-  		\set Staff.shortInstrumentName = "Vla"   	  	
-		\ViolaIII
-		\set Staff.midiInstrument = "violin"
-		>>
-     \new Staff <<
-       	  	\set Staff.instrumentName = "Cello"
-  		\set Staff.shortInstrumentName = "Cell."   	  	
-		\CelloIII
-		\set Staff.midiInstrument = "cello"
-		>>
->>
+    \new GrandStaff
+    <<
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 1"
+        \set Staff.shortInstrumentName = "Vl. 1"
+        \firstViolinIII
+        \set Staff.midiInstrument = "violin"
+      >>
+      \new Staff <<
+        \set Staff.instrumentName = "Violin 2"
+        \set Staff.shortInstrumentName = "Vl. 2"
+        \secondViolinIII
+        \set Staff.midiInstrument = "violin"
+      >>
+    >>
+    \new Staff <<
+      \set Staff.instrumentName = "Viola"
+      \set Staff.shortInstrumentName = "Vla"
+      \ViolaIII
+      \set Staff.midiInstrument = "violin"
+    >>
+    \new Staff <<
+      \set Staff.instrumentName = "Cello"
+      \set Staff.shortInstrumentName = "Cell."
+      \CelloIII
+      \set Staff.midiInstrument = "cello"
+    >>
+  >>
 
   \midi
+  {
+    \context
     {
-      \context
-      {
-         \Score
-         tempoWholesPerMinute = #(ly:make-moment 120 4)
-        \remove "Dynamic_performer"
-	}
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 120 4)
+      \remove "Dynamic_performer"
     }
+  }
   \layout {}
 }

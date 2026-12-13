@@ -17,9 +17,9 @@ En est "- il" où vous n'ê -- tes pas?
 
 Un noir pres -- sen -- ti -- ment me trouble et me tour -- men -- te,
 Il m'an -- nonce un mal -- heur que je veux pré -- ve -- nir.
-Et plus no -- tre bon -- heur m'en -- chan -- te, 
+Et plus no -- tre bon -- heur m'en -- chan -- te,
 plus je crains de le voir fi -- nir.
-Et plus no -- tre bon -- heur m'en -- chan -- te, 
+Et plus no -- tre bon -- heur m'en -- chan -- te,
 plus je crains de le voir fi -- nir.
 
 D'u -- ne vai -- ne ter -- reur pou -- vez "- vous" être at -- tein -- te,

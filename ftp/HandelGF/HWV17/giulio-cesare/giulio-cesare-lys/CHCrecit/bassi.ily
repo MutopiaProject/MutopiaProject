@@ -18,4 +18,4 @@ cis |
 fis, |
 fis |
 e2 a4 fisis |
-s4 gis _\p cis r2 
+s4 gis _\p cis r2

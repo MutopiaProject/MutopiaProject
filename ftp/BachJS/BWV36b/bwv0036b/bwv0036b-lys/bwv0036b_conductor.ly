@@ -9,14 +9,16 @@
 \include "common/continuoStaff.ily"
 
 \header {
-    scoretype = "Partitur / Score"
+  scoretype = "Partitur / Score"
 }
 
 \include "parts/bwv0036b_01.ily"
 fluteOboeMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \oboeName } }
+  \center-column {
+    \fluteName
+    \line { \oboeName }
+  }
 }
 \bookpart {
   \include "common/title_section.ily"
@@ -27,7 +29,7 @@ fluteOboeMarkup = \markup {
       \singleStaff \fluteOboeMarkup << \fluteMusic \globalMarksBreaks >>
       \vlIvlIIvla \violinIMusic \violinIIMusic \violaMusic
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
-                 \tenorMusic \tenorLyrics \bassMusic \bassLyrics
+      \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \continuoStaff << \continuoMusic \marksBottom >> { }
     >>
     \layout {
@@ -115,9 +117,12 @@ fluteOboeMarkup = \markup {
       \new StaffGroup <<
         \new Staff = "FlVlI" <<
           \set Staff.instrumentName = \markup {
-                  \override #'(baseline-skip . 2.5)
-                  \center-column { \fluteName
-                           \line { \violinIName } } }
+            \override #'(baseline-skip . 2.5)
+            \center-column {
+              \fluteName
+              \line { \violinIName }
+            }
+          }
           \new Voice { \fluteMusic }
           \new Voice { \globalMarksBreaks }
           \new Voice {
@@ -132,7 +137,8 @@ fluteOboeMarkup = \markup {
               explicitKeySignatureVisibility = #all-invisible
             } {
               \globalNoTimeSig \quoteDuring #"violinI" {
-                s16\mark\markup{ "Ossia Vl I" } s16 s8 s4 s2 s8 }
+                s16\mark\markup{ "Ossia Vl I" } s16 s8 s4 s2 s8
+              }
               \stopStaff
             }
             s8 s4 s1*4 s4 s8
@@ -147,7 +153,8 @@ fluteOboeMarkup = \markup {
             } {
               \globalNoTimeSig s8\mark\markup{ "Ossia Vl I" }
               \quoteDuring #"violinI" {
-                s16 s16 s8 s4 s4. }
+                s16 s16 s8 s4 s4.
+              }
               s16 \stopStaff
             }
           }
@@ -188,8 +195,10 @@ fluteOboeMarkup = \markup {
 \include "parts/bwv0036b_07.ily"
 fluteviolinMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \violinName } }
+  \center-column {
+    \fluteName
+    \line { \violinName }
+  }
 }
 \bookpart {
   \score {
@@ -197,7 +206,7 @@ fluteviolinMarkup = \markup {
     <<
       \set Score.tempoHideNote = ##t
       \singleStaff \fluteviolinMarkup
-        << \globalMarksBreaks \trebleMarks \violinMusic >>
+      << \globalMarksBreaks \trebleMarks \violinMusic >>
       \sopranoStaff \sopranoMusic \sopranoLyrics
       \continuoStaff \continuoMusic { }
     >>
@@ -219,9 +228,11 @@ fluteviolinMarkup = \markup {
 \include "parts/bwv0036b_08.ily"
 fluteoboeviolinIMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \oboeName }
-           \line { \violinIName } }
+  \center-column {
+    \fluteName
+    \line { \oboeName }
+    \line { \violinIName }
+  }
 }
 \bookpart {
   \score {
@@ -230,12 +241,12 @@ fluteoboeviolinIMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \new StaffGroup <<
         \singleStaff \fluteoboeviolinIMarkup
-          << \globalMarksBreaks \fluteMusic >>
+        << \globalMarksBreaks \fluteMusic >>
         \violinIIStaff \violinIIMusic
         \violaStaff \violaMusic
       >>
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
-                 \tenorMusic \tenorLyrics \bassMusic \bassLyrics
+      \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \continuoStaff << \continuoMusic \figBassWarning >> \contFigBass
     >>
     \layout {
@@ -250,4 +261,3 @@ fluteoboeviolinIMarkup = \markup {
     }
   }
 }
-

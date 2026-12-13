@@ -4,7 +4,7 @@ tu "sei il" cor di que -- sto co -- re,
 "sei il" __ mio ben, non t'a -- di -- rar,
 tu "sei il" cor di que -- sto co -- re,
 "sei il" mio ben, __  non t'a -- di -- rar, __ _ _ _ _ _ _ _ _
- non t'a -- di -- rar!
+non t'a -- di -- rar!
 tu "sei il" cor di que -- sto co -- re,
 "sei il" mio ben, non t'a -- di -- rar, nò, nò!
 tu "sei il" cor di que -- sto co -- re,

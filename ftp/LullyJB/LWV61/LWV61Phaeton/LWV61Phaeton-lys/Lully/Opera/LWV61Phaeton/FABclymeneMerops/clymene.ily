@@ -40,4 +40,4 @@ sib'2 do''4 |
 re''4. re''8 mi''4 |
 fa'' sol'4. fa'8 |
 fa'2 r |
-\stopStaff 
+\stopStaff

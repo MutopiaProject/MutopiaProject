@@ -16,20 +16,22 @@ upper = \relative c' {
     << { <f as>8( <e g>) } \\ c4 >> r8 c' |
     b[( c des]) <c, g' bes!> |
 
-% 10
+    % 10
     <c f as> <c e g> r c' |
     b[( c des]) <c, g' bes!> |
     <c f as> <c e g> r16 e[( g c]) |
     des[( f, as des]) <g, des' e>4-\fermata |
-    r16 <c f>-[-( <bes es!> <as des>-]-) << { des[( c bes as]) } \\ 
-					    { g8 c, } >> |
+    r16 <c f>-[-( <bes es!> <as des>-]-) <<
+      { des[( c bes as]) } \\
+      { g8 c, }
+    >> |
     des16[( g des bes]) << { f'8 e } \\ { as,16 c g bes } >>
     f( as des f) ges,( a es' ges) |
     <bes, f'>8 r r4 |
     r8 r16 <bes' des> r <as c> r <bes, e> |
     <as f'>4 r16 as''[( g f]) |
 
-% 20
+    % 20
     des'8( c) ~ c16[ des32( c] bes16[ as]) |
     as( g as bes) f8-. <bes, e>-. |
     <g bes c e>4( ~ <as c f>8)
@@ -46,20 +48,22 @@ upper = \relative c' {
   r <g d'>( f' d) r <g, des'>( e' des) |
   r <c f> r <c f> r <c e> r <c f> |
 
-% 30
+  % 30
   << { <f as>8( <e g>) } \\ c4 >> r8 c' |
   b[( c des]) <c, g' bes!> |
   <c f as> <c e g> r c' |
   b[( c des]) <c, g' bes!> |
   <c f as> <c e g> r16 e[( g c]) |
   des[( f, as des]) <g, des' e>4-\fermata |
-  r16 <c f>-[-( <bes es!> <as des>-]-) << { des[( c bes as]) } \\ 
-					  { g8 c, } >> |
+  r16 <c f>-[-( <bes es!> <as des>-]-) <<
+    { des[( c bes as]) } \\
+    { g8 c, }
+  >> |
   des16[( g des bes]) << { f'8 e } \\ { as,16 c g bes } >>
   f( as des f) ges,( a es' ges) |
   <bes, f'>8 r r4 |
 
-% 40
+  % 40
   r8 r16 <bes' des> r <as c> r <bes, e> |
   f'8[( ges es! c]) |
   f16( des as as' f des as as') |
@@ -71,7 +75,7 @@ upper = \relative c' {
   r8 <c es as!>-.-[ <c f as>-.-] r |
   <bes f' as>2 |
 
-% 50
+  % 50
   g'16 es'[( g f] es[ d c bes)] |
   as( g f es d es f d) |
   es es'[( g f] es d c bes) |
@@ -83,7 +87,7 @@ upper = \relative c' {
   des bes es, es' des bes es, es' |
   c as es es' c as es es' |
 
-% 60
+  % 60
   c a f es' c a f es' |
   <f, bes des>8 r r4 \clef violin |
   << { ces'' es8 ces | a bes } \\ { ges2 | f4 } >> r |
@@ -94,7 +98,7 @@ upper = \relative c' {
   <bes, des ges>2 |
   <as c f>8-[ <g e'>-] r4 |
 
-% 70
+  % 70
   <f' g bes>2 |
   r8 <e g bes>-[ <e g bes> <e g bes>-] |
   <g bes f'>2 |
@@ -106,7 +110,7 @@ upper = \relative c' {
   r <as c>( f' c) r <a c>( f' c) |
   r <bes des>( f' des) r <as! c>( f' c) |
 
-% 80
+  % 80
   r <f, bes>( f' bes,) r <as c>( f' c) |
   r <g d'>( f' d) r <g, des'>( e' des) |
   r <c f> r <c f> r <c e> r <c f> |
@@ -118,7 +122,7 @@ upper = \relative c' {
   des[( f, as des]) ~ des[( g, bes des)] |
   <bes des e>4 r |
 
-% 90
+  % 90
   r16 <c f>16-(-[ <bes es!> <as des>-)-] << { des16( c bes as) } \\ { g8 c, } >> |
   des16( g des bes) << { f'8 e } \\ { as,16 c g bes } >> |
   f16( as des f) a,( c es ges) |
@@ -130,7 +134,7 @@ upper = \relative c' {
   r <des f>( g f) r <bes, e>( g' e) |
   r <as, f'>( as' f) r <c f>( as' f) |
 
-% 100
+  % 100
   r <des f>( g f) r <bes, e>( g' e) |
   r <as, f'>( as' f) r <g, des'>( f' des) |
   r <as c>( f' c) r <g bes>( e' bes) |
@@ -150,7 +154,7 @@ lower = \relative f, {
     <c, c'>4 r \clef violin |
     <f'' as>( <e g>8)\noBeam \clef bass <e,, e'> |
 
-% 10
+    % 10
     <f f'> <c c'> r4 \clef violin |
     <f'' as>( <e g>8)\noBeam \clef bass <e,, e'> |
     <f f'> <c c'> <c' c'>4 ~ |
@@ -162,7 +166,7 @@ lower = \relative f, {
     r8 bes'[ c c] |
     f16( as c as f as c as) |
 
-% 20
+    % 20
     e( g bes g f as c as) \clef violin |
     bes( des g des) <c as'>8-. <c g'>-. \clef bass|
     <f, f'>4 ~ <f f'>8
@@ -174,7 +178,7 @@ lower = \relative f, {
   <b b'> <bes bes'> |
   <as as'>8 as''[-. g-. f-.] |
 
-% 30
+  % 30
   <c, c'>4 r \clef violin |
   <f'' as>( <e g>8)\noBeam \clef bass <e,, e'> |
   <f f'> <c c'> r4 \clef violin |
@@ -186,17 +190,19 @@ lower = \relative f, {
   <des, des'> <c c'> |
   <des des'>8 r r4 |
 
-% 40
+  % 40
   r8 bes'[ c c] |
   f[( ges es! c)] |
-  << { f2 | es | f | f } \\
-     { des8[ as des as] | c[ as c as] | des[ as des as] | c[ f, c' f,] } >> |
+  <<
+    { f2 | es | f | f } \\
+    { des8[ as des as] | c[ as c as] | des[ as des as] | c[ f, c' f,] }
+  >> |
   <bes f'> r r4 |
   <es, es'>2 |
   r8 <as as'>-.-[ <f f'>]-.-] r |
   <des des'>4. <d d'>8 |
 
-% 50
+  % 50
   <es es'> bes'[( g' bes,] |
   f'[ bes,] f'[ bes,]) |
   es[( bes] g'[ bes,] |
@@ -205,10 +211,12 @@ lower = \relative f, {
 
   r16 es''[( des c] bes8 as16 g) |
   as8 r es r |
-  << { c2 | bes | c | es } \\
-     { as,8[ es as es] | g[ es g es] | as[ es as es] | c'[ f, c' f,] } >> |
+  <<
+    { c2 | bes | c | es } \\
+    { as,8[ es as es] | g[ es g es] | as[ es as es] | c'[ f, c' f,] }
+  >> |
 
-% 61
+  % 61
   <bes des>8 r r4 |
   es'2 ~ |
   es8 des r4 |
@@ -219,7 +227,7 @@ lower = \relative f, {
   <bes bes'>2 |
   <c c'>4 r |
 
-% 70
+  % 70
   des''2 |
   r8 c[ c c] |
   des2 |
@@ -228,7 +236,7 @@ lower = \relative f, {
   <c c'> r8-\fermata r |
   \repeat unfold 8 { <f f'> r } |
 
-% 80
+  % 80
   <des des'>4 <c c'> |
   <b b'> <bes bes'> |
   <as as'>8 as''[-. g-. f-.] |
@@ -240,17 +248,23 @@ lower = \relative f, {
   <c c'> <bes bes'> |
   <g g'> r |
 
-% 90
+  % 90
   r16 as'[( g f)] e8( f) |
   bes,4 c |
   \repeat unfold 2 { <des, des'> <c c'> } |
   <des des'>8 r r4 |
   r16 as''[( g f]) e8( f) |
   bes,4 c |
-  << { f8 r des r | bes r c r | des r as r | bes r c r | 
-       des r bes r | c r c r | f, r f r | f4 }
-     { f8 r des r | bes r c r | des r as r | bes r c r | 
-       des r bes r | c r c r | f, r f r | f4 } >> r
+  <<
+    {
+      f8 r des r | bes r c r | des r as r | bes r c r |
+      des r bes r | c r c r | f, r f r | f4
+    }
+    {
+      f8 r des r | bes r c r | des r as r | bes r c r |
+      des r bes r | c r c r | f, r f r | f4
+    }
+  >> r
 
   \bar "|."
 }

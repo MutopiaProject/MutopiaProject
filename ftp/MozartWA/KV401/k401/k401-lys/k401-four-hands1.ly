@@ -22,13 +22,13 @@
 
       \new Voice = "marks" \markings
       \removeWithTag #'two-hands \context Voice = "one" \voiceI
-    >>  
+    >>
     \new Staff = "down" <<
       \removeWithTag #'two-hands \context Voice = "three" \voiceII
-    >>  
+    >>
   >>
   \layout { }
-  
+
   \midi {
     \context {
       \Score

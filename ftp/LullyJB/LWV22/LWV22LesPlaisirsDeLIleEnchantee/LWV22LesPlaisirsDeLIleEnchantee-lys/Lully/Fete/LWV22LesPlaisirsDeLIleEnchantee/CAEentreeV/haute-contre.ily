@@ -7,4 +7,4 @@ fad'4. sol'8 la'4 sol' |
 sol'8 fad' mi'4 mi'2 |
 re'4. re'8 sol' la' si'4 |
 do'' sol' sol' la'8 sol' |
-fad'4 sol' 
+fad'4 sol'

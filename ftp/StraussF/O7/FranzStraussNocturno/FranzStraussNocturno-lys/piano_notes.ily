@@ -81,8 +81,8 @@ righthand = \relative c
   r a,( c f a f c a) r a( c f a f c a) |
   r bes( c e g e c bes) a( c f a) c4 |
   <g g'>4.( <e e'>8 <f f'>4)
-    \once \override PianoStaff.Arpeggio #'extra-spacing-height = #'(-inf.0 . +inf.0)
-    <ges aes c ges'>4\arpeggio |
+  \once \override PianoStaff.Arpeggio #'extra-spacing-height = #'(-inf.0 . +inf.0)
+  <ges aes c ges'>4\arpeggio |
   <f aes des f>2\arpeggio r4 <f, aes des f>\arpeggio |
   <bes des ees bes'>2\arpeggio r4 <bes des ees ges>8\arpeggio r |
   <aes des f>16 f( aes des f des aes f) <ges aes c>4 <aes' c aes'>\arpeggio |
@@ -165,11 +165,11 @@ lefthand = \relative c
     << {des16( f aes des f des aes f)} \\ {des4 r} >>
   } |
   \repeat unfold 2 << {ges16( aes c ees)} \\ {ges,4} >>
-    \repeat unfold 2 << {f16( aes des f)} \\ {f,4} >> |
+  \repeat unfold 2 << {f16( aes des f)} \\ {f,4} >> |
   \repeat unfold 2 << {ees16( a c f)} \\ {ees,4} >>
-    << {des16( f bes f')} \\ {des,4} >> << {d16( f ces' f)} \\ {d,4} >> |
+  << {des16( f bes f')} \\ {des,4} >> << {d16( f ces' f)} \\ {d,4} >> |
   \repeat unfold 2 << {ees16( bes' des ees)} \\ {ees,4} >>
-    << {ees16( bes' des g)} \\ {ees,4} >> << {e16( bes' des g)} \\ {e,4} >> |
+  << {ees16( bes' des g)} \\ {ees,4} >> << {e16( bes' des g)} \\ {e,4} >> |
   \repeat unfold 2 << {f16( bes des f)} \\ {f,4} >> <f bes des f>4\arpeggio r |
   \repeat unfold 2 << {ees16( bes' c ges')} \\ {ees,4} >> <f a c f>4\arpeggio r |
   <bes, f' des'>4\arpeggio <bes, bes'>-> \times 2/3 {r8 <bes bes'> <c c'>} \times 2/3 {<des des'> <c c'> <bes bes'>} |
@@ -186,9 +186,9 @@ lefthand = \relative c
   f,2( f') |
   c2( f,4) << {f'16( a c f)} \\ {f,4} >> |
   << {e16( g bes c)} \\ {e,4} >>
-    << {c16( g' bes c)} \\ {c,4} >>
-    << {f16( a c a)} \\ {f4} >>
-    <f, f'>4 |
+  << {c16( g' bes c)} \\ {c,4} >>
+  << {f16( a c a)} \\ {f4} >>
+  <f, f'>4 |
   <bes, bes'>2 <bes bes'>4 <des des'> |
   <ees ees'>2. r4 |
   r4 <ees ees'>\arpeggio <e e'>\arpeggio r |
@@ -209,17 +209,17 @@ lefthand = \relative c
     }
   >>
   << {des,16( f bes f)} \\ des4 >>
-    << {d16( f bes f)} \\ d4 >>
-    \repeat unfold 2 << {ees16( ges bes ges)} \\ ees4 >> |
+  << {d16( f bes f)} \\ d4 >>
+  \repeat unfold 2 << {ees16( ges bes ges)} \\ ees4 >> |
   \repeat unfold 2 << {e16( g bes g)} \\ e4 >>
-    << {f16( aes c aes)} \\ f4 >> \clef treble f'16( aes) f( aes) |
+  << {f16( aes c aes)} \\ f4 >> \clef treble f'16( aes) f( aes) |
   ees( ges) ees( ges) des( f) des( f) c( ees) c( ees) bes( des) bes( des) |
   \clef bass
   a( c a f) << {a,16( f' c' f,)} \\ a,4 >>
-    << {bes16( f' bes f)} \\ bes,4 >>
-    << {ges16( ges' bes ees)} \\ ges,,4 >> |
+  << {bes16( f' bes f)} \\ bes,4 >>
+  << {ges16( ges' bes ees)} \\ ges,,4 >> |
   << {aes16( f' aes f' des aes f des)} \\ aes2 >>
-    << {aes16( ees' ges aes ges ees aes ges)} \\ aes,2 >> |
+  << {aes16( ees' ges aes ges ees aes ges)} \\ aes,2 >> |
   << {f'16} \\ {des2( des,)} >> | %NOTE: Should the f sixteenth belong in the LH or RH?
   des'2( des,) |
   aes'2( des,4 f) |
@@ -235,7 +235,7 @@ lefthand = \relative c
   <f f'>2 <f f'> |
   <c c'>2 <f f'>4 << {f'16( a c f)} \\ f,4 >> |
   \repeat unfold 2 << {e16( g bes c)} \\ e,4 >>
-    << {f16( a c f,)} \\ f4 >> <ees aes c>4\arpeggio |
+  << {f16( a c f,)} \\ f4 >> <ees aes c>4\arpeggio |
   <des aes' des>2\arpeggio r4 <des, aes' des>\arpeggio |
   <ges, ges'>2\arpeggio r4 <ges ges'>8\arpeggio r |
   <aes aes'>2 <aes aes'>4 <aes'' ees' ges>4\arpeggio |
@@ -359,4 +359,3 @@ pedals =
 {
   s1
 }
-

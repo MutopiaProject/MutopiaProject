@@ -17,30 +17,30 @@
   <<
     \new PianoStaff <<
       \set PianoStaff.instrumentName = "Primo    "
-      
+
       \context Staff = "up" <<
-	\context Voice = "marks" \markings
-	\removeWithTag #'two-hands \context Voice = "one" \voiceI
-      >>  
+        \context Voice = "marks" \markings
+        \removeWithTag #'two-hands \context Voice = "one" \voiceI
+      >>
       \context Staff = "down" <<
-	\removeWithTag #'two-hands \context Voice = "two" \voiceII
-      >>  
+        \removeWithTag #'two-hands \context Voice = "two" \voiceII
+      >>
     >>
 
     \new PianoStaff <<
       \set PianoStaff.instrumentName = "Secondo  "
-      
+
       \context Staff = "up" <<
-	\clef bass
-	\removeWithTag #'two-hands \context Voice = "three" \voiceIII
-      >>  
+        \clef bass
+        \removeWithTag #'two-hands \context Voice = "three" \voiceIII
+      >>
       \context Staff = "down" <<
-	\clef bass
-	\removeWithTag #'two-hands \context Voice = "four" \voiceIV
-      >>  
+        \clef bass
+        \removeWithTag #'two-hands \context Voice = "four" \voiceIV
+      >>
     >>
   >>
-  
+
   \midi {
     \context {
       \Score

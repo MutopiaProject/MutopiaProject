@@ -2,13 +2,13 @@
 \include "header.ly"
 
 
-trumpetI = 
- 
+trumpetI =
+
 \relative c'' {
-\key d \major
-\time 4/4  
+  \key d \major
+  \time 4/4
   %
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
   R1*13  |
   r2 r4 r8 e16 e |
   % 15
@@ -110,5 +110,5 @@ trumpetI =
   % 93
   d2. d4 |
   % 94
-  d1 \bar "|." 
+  d1 \bar "|."
 }

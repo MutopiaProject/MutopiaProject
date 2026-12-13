@@ -5,7 +5,7 @@ IMandI =  \relative c'' {
   \clef "treble"
   \key c\major
   \time 4/4
-  
+
   %1 page 2
   c4 g'16 f e d c8 c, e g | c4 g'16 f e d c8 c, e g |
   c d16 e d8 e16 f \ISharedA c8 g' |
@@ -26,7 +26,7 @@ IMandI =  \relative c'' {
   c4 g'16 f e d c8 c, e g |
   %21 page 5
   c8 d16 e \ISharedD b16 a g8 r g |
-  %25 
+  %25
   e16 c' e g e, c' e g f, a c a f' c a' f |
   %26 page 6
   e, c' e g e, c' e g a g f e d c b a | g4 r g16 f' e f g f e f |

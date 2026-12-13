@@ -3,8 +3,9 @@
     \new StaffGroupNoBracket <<
       \new GrandStaff <<
         \newHaraKiriStaffB <<
-          \global \clef "dessus" 
-          { \includeNotes "dessus1-a"
+          \global \clef "dessus"
+          {
+            \includeNotes "dessus1-a"
             \includeNotes "dessus-b"
             \includeNotes "dessus1-c"
             \includeNotes "dessus-d"
@@ -13,19 +14,24 @@
             \includeNotes "dessus1-g"
             \includeNotes "dessus-h"
             \includeNotes "dessus1-i"
-            \includeNotes "dessus-j" } >>
+            \includeNotes "dessus-j"
+          }
+        >>
         \newHaraKiriStaffB <<
-        \global \clef "dessus"
-        { \includeNotes "dessus2-a"
-          \includeNotes "dessus-silence-b" \break
-          \includeNotes "dessus2-c"
-          \includeNotes "dessus-silence-d" \break
-          \includeNotes "dessus2-e" \break
-          \includeNotes "dessus-silence-f" \break
-          \includeNotes "dessus2-g" \break
-          \includeNotes "dessus-silence-h" \break
-          \includeNotes "dessus2-i" \break
-          \includeNotes "dessus-silence-j" } >>
+          \global \clef "dessus"
+          {
+            \includeNotes "dessus2-a"
+            \includeNotes "dessus-silence-b" \break
+            \includeNotes "dessus2-c"
+            \includeNotes "dessus-silence-d" \break
+            \includeNotes "dessus2-e" \break
+            \includeNotes "dessus-silence-f" \break
+            \includeNotes "dessus2-g" \break
+            \includeNotes "dessus-silence-h" \break
+            \includeNotes "dessus2-i" \break
+            \includeNotes "dessus-silence-j"
+          }
+        >>
       >>
       \newHaraKiriStaffB <<
         \global \clef "haute-contre" \includeNotes "haute-contre"
@@ -49,7 +55,8 @@
         \global \clef "vdessus" \includeNotes "jonathas"
       >> \includeLyrics "paroles-dessus"
       \newHaraKiriStaffB \withLyrics <<
-        { s1*5 s2.*15 \break
+        {
+          s1*5 s2.*15 \break
           s1*25 \break
           s2.*8 \break
         }
@@ -62,9 +69,11 @@
         \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \instrumentName \markup \center-column { Basse continue }
-                  \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \instrumentName \markup \center-column { Basse continue }
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

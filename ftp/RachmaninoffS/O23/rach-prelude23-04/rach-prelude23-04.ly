@@ -76,9 +76,9 @@
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/08/15-1993"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/08/15-1993"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 
@@ -88,10 +88,10 @@ ct = \clef treble
 oD = \once \omit DynamicText
 oH = \once \omit Hairpin
 showTuplet =
-  \temporary \override TupletNumber.stencil = #ly:tuplet-number::print
+\temporary \override TupletNumber.stencil = #ly:tuplet-number::print
 hideTuplet = \revert TupletNumber.stencil
 onceShowTupBracket =
-  \once \override TupletBracket.stencil = #ly:tuplet-bracket::print
+\once \override TupletBracket.stencil = #ly:tuplet-bracket::print
 
 ottavaUp = { \ottava #1 \set Staff.ottavation = #"8" }
 
@@ -132,11 +132,11 @@ moveDyn =
 #(define my-script-alist (list-copy default-script-alist))
 #(set! my-script-alist
        (acons "tenutoalt"
-         (acons 'avoid-slur 'outside
-           (acons 'quantize-position #f
-             (acons 'padding 0.4
-              (assoc-ref default-script-alist "tenuto"))))
-         my-script-alist))
+              (acons 'avoid-slur 'outside
+                     (acons 'quantize-position #f
+                            (acons 'padding 0.4
+                                   (assoc-ref default-script-alist "tenuto"))))
+              my-script-alist))
 
 #(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
 
@@ -145,13 +145,13 @@ tenutoAlt = #(make-articulation "tenutoalt")
 % better midi contrast, default volume isn't apparent
 #(define (myMidiVolume dynamic)
    (cond
-     ((string=? dynamic "pp") 0.35)
-     ((string=? dynamic "p" ) 0.45)
-     ((string=? dynamic "mp") 0.55)
-     ((string=? dynamic "mf") 0.65)
-     ((string=? dynamic "f" ) 0.75)
-     ((string=? dynamic "ff") 0.85)
-     (else 0)))
+    ((string=? dynamic "pp") 0.35)
+    ((string=? dynamic "p" ) 0.45)
+    ((string=? dynamic "mp") 0.55)
+    ((string=? dynamic "mf") 0.65)
+    ((string=? dynamic "f" ) 0.75)
+    ((string=? dynamic "ff") 0.85)
+    (else 0)))
 
 
 %---------- Right hand parts
@@ -784,4 +784,3 @@ Dynamics = {
     }
   }
 }
-

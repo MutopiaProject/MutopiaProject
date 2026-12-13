@@ -1,7 +1,7 @@
 
 \score {
   \new StaffGroupNoBar <<
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \scoreInit \global
       \petiteHauteContre\includeNotes #"petite-haute-contre"
     >> \includeLyrics #"paroles"

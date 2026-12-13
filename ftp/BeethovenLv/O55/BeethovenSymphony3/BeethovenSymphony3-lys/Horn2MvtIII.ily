@@ -221,4 +221,3 @@ hornTwoMvtIII = \relative c'
   c,\ff r r |
   R2.^\fermataMarkup
 }
-

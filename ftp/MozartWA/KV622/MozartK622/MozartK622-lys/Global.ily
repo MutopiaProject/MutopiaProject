@@ -9,21 +9,27 @@ cRefConcert = "511"
 %%%% Mouvements
 %% I	----------------------------------------------------------------------------------
 AstringTempo = {\stringTempoOnKey	\mark \markup {\hspace #+10.0 {\smaller \bold "Allegro"}}}
-AmidiTempo = {\override Score.MetronomeMark #'transparent = ##t  
-						\tempo 4=116}
+AmidiTempo = {
+  \override Score.MetronomeMark #'transparent = ##t
+  \tempo 4=116
+}
 Atime = \time 4/4
 Akey = \key a \major
 
 %% II	-----------------------------------------------------------------------------------
 BstringTempo = {\stringTempoOnKey \mark \markup {\hspace #+10.0 {\smaller \bold "Adagio"}}}
-BmidiTempo = {\override Score.MetronomeMark #'transparent = ##t  
-						\tempo 4=50}
+BmidiTempo = {
+  \override Score.MetronomeMark #'transparent = ##t
+  \tempo 4=50
+}
 Btime = \time 3/4
-Bkey = \key d \major	
+Bkey = \key d \major
 
 %% III	---------------------------------------------------------------------------------
 CstringTempo = {\stringTempoOnKey \mark \markup {\hspace #+20.0 {\smaller \bold "Rondo - Allegro"}}}
-CmidiTempo = {\override Score.MetronomeMark #'transparent = ##t  
-						\tempo 4.=76}
+CmidiTempo = {
+  \override Score.MetronomeMark #'transparent = ##t
+  \tempo 4.=76
+}
 Ctime = \time 6/8
 Ckey = \key a \major

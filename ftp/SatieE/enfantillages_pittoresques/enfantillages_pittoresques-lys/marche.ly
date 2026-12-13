@@ -643,8 +643,3 @@ marche =
   \new Staff {  \bassStaff }
   \new Dynamics {  \dynamicsBelowBass }
 >> % stop marche PianoStaff
-
-
-
-
-

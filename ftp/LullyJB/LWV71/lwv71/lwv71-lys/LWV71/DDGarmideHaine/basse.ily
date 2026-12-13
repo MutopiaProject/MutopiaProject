@@ -33,4 +33,4 @@ re2 fad,2 |
 sol,4 sol4 mi2 |
 fa4 fad4 sol4 sol,4 |
 la,4 la,8 sol,8 fa,8 mi,16 re,16 la,4 |
-re,2. ~ re,2 
+re,2. ~ re,2

@@ -4,30 +4,30 @@
 %Custom functions to add an upper tie between two text characters
 %
 #(define-markup-command (up-tied-lyric layout props a b)
-  (markup? markup?)
-  (let*
-          ((tie-str (ly:wide-char->utf-8 #x2040))
-           (joined  (list-join `(,a ,b) tie-str))
-           (join-stencil (interpret-markup layout props tie-str))
-           )
+   (markup? markup?)
+   (let*
+    ((tie-str (ly:wide-char->utf-8 #x2040))
+     (joined  (list-join `(,a ,b) tie-str))
+     (join-stencil (interpret-markup layout props tie-str))
+     )
 
-        (interpret-markup layout
-                          (prepend-alist-chain
-                           'word-space
-                           (/ (interval-length (ly:stencil-extent join-stencil X)) -2.5)
-                           props)
-                          (make-line-markup joined))))
-                          
+    (interpret-markup layout
+                      (prepend-alist-chain
+                       'word-space
+                       (/ (interval-length (ly:stencil-extent join-stencil X)) -2.5)
+                       props)
+                      (make-line-markup joined))))
+
 centermarkup = {
   \once \override TextScript #'self-alignment-X = #CENTER
   \once \override TextScript #'X-offset =#(ly:make-simple-closure
-    `(,+
-      ,(ly:make-simple-closure (list
-        ly:self-alignment-interface::centered-on-x-parent))
-      ,(ly:make-simple-closure (list
-        ly:self-alignment-interface::x-aligned-on-self))))
+                                           `(,+
+                                              ,(ly:make-simple-closure (list
+                                                                        ly:self-alignment-interface::centered-on-x-parent))
+                                              ,(ly:make-simple-closure (list
+                                                                        ly:self-alignment-interface::x-aligned-on-self))))
 }
-                          
+
 trillFour= \markup { \up-tied-lyric \finger 4 \finger 5 }
 trillThree = \markup { \up-tied-lyric \finger 3 \finger 2 }
 trillTwo = \markup { \up-tied-lyric \finger 2 \finger 1 }
@@ -51,7 +51,7 @@ switchFiveOne= \markup{\up-tied-lyric \finger 5 \finger 1}
 switchFiveTwo= \markup{\up-tied-lyric \finger 5 \finger 2}
 switchFiveFour= \markup{\up-tied-lyric \finger 5 \finger 4}
 switchFiveThree= \markup{\up-tied-lyric \finger 5 \finger 3}
-switchInvertedFiveThree = \markup{ \left-align \override #'( baseline-skip . 1.5 ) \column { \finger \concat { "5" \hspace #0.4 "3 "} \raise #-1 \rotate #-180 \char ##x2040 } } 
+switchInvertedFiveThree = \markup{ \left-align \override #'( baseline-skip . 1.5 ) \column { \finger \concat { "5" \hspace #0.4 "3 "} \raise #-1 \rotate #-180 \char ##x2040 } }
 switchFiveFourFive= \markup{ \finger \halign #CENTER \concat{"   5" \hspace #0.3 "4" \hspace #0.3 "5"}}
 switchThreeFourThree = \markup{\finger \concat{ "3" \hspace #0.2 "4" \hspace #0.2 "3" }}
 switchThreeTwoThree = \markup{\finger \concat{ "3" \hspace #0.2 "2" \hspace #0.2 "3" }}
@@ -68,7 +68,7 @@ preTrill =  \once \override Staff.Script #'outside-staff-priority = #0
 
 
 %-----------------------------------------------------------------
-                          
+
 hideTimeSignature = \once \override Staff.TimeSignature #'stencil = ##f
 forceClef = \set Staff.forceClef = ##t
 sameSizeClef = \override Staff.Clef #'full-size-change = ##t
@@ -125,44 +125,44 @@ staffDown = \change Staff = "lower"
 disallowCrossStaffBarLines = \override Staff.BarLine #'allow-span-bar = ##f
 
 setProportionalScore = {
-		  	\override Score.SpacingSpanner #'strict-note-spacing = ##t
-			\set Score.proportionalNotationDuration = #(ly:make-moment 1 16)
+  \override Score.SpacingSpanner #'strict-note-spacing = ##t
+  \set Score.proportionalNotationDuration = #(ly:make-moment 1 16)
 }
 setProportionalScoreCortchet = {
-		  	\override Score.SpacingSpanner #'strict-note-spacing = ##t
-			\set Score.proportionalNotationDuration = #(ly:make-moment 1 18)
+  \override Score.SpacingSpanner #'strict-note-spacing = ##t
+  \set Score.proportionalNotationDuration = #(ly:make-moment 1 18)
 }
 
 %{
 	Function to shorten slurs
 %}
 shapeSlur = #(define-music-function (parser location offsets) (list?)
-    #{
-        \override Slur #'control-points = #(alter-slur-curve offsets)
-    #})
+               #{
+                 \override Slur #'control-points = #(alter-slur-curve offsets)
+               #})
 
 #(define ((alter-slur-curve offsets) grob)
-    ;; get default control-points
-    (let ((coords (ly:slur::calc-control-points grob))
-        (n 0))
-    ;; add offsets to default coordinates
-    (define loop (lambda (n)
-        (set-car! (list-ref coords n)
-            (+ (list-ref offsets (* 2 n))
-                (car (list-ref coords n))))
-        (set-cdr! (list-ref coords n)
-            (+ (list-ref offsets (1+ (* 2 n)))
-                (cdr (list-ref coords n))))
-        (if (< n 3)
-            (loop (1+ n)))))
-    ;; return altered coordinates
-    (loop n)
-    coords))
-     
+   ;; get default control-points
+   (let ((coords (ly:slur::calc-control-points grob))
+         (n 0))
+     ;; add offsets to default coordinates
+     (define loop (lambda (n)
+                    (set-car! (list-ref coords n)
+                              (+ (list-ref offsets (* 2 n))
+                                 (car (list-ref coords n))))
+                    (set-cdr! (list-ref coords n)
+                              (+ (list-ref offsets (1+ (* 2 n)))
+                                 (cdr (list-ref coords n))))
+                    (if (< n 3)
+                        (loop (1+ n)))))
+     ;; return altered coordinates
+     (loop n)
+     coords))
+
 
 %{
 	%%USAGE OF shapeSlur FUNCTION
-	
+
 	\relative c'' {
 	    c4( d)( e)( f)
 	    \shapeSlur #'(0.2 0 0 0 0 0 0 -0.2)
@@ -173,4 +173,3 @@ shapeSlur = #(define-music-function (parser location offsets) (list?)
 %}
 
 %To hide dynamics or other grobs, use "-\tweak #'stencil ##f"
-

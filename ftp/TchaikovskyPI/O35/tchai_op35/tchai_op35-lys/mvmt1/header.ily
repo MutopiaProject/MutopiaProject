@@ -1,3 +1,3 @@
 \header {
-	subtitle 			= "I. Allegro Moderato"
+  subtitle 			= "I. Allegro Moderato"
 }

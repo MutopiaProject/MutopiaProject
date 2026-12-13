@@ -10,7 +10,7 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       Jean-Baptiste Lully (1632-1687),
       \italic { Ballet royal de l'Amour malade } dansé par sa Maiesté le 17
       janvier 1657. [Partition musicale manuscrite] ; recueilly et
@@ -19,7 +19,7 @@
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745514.htm"
     }
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       \italic { Amour malade } [Texte imprimé], ballet du Roy. Dansé
       par Sa Majesté, le 17. jour de janvier 1657. Publication : A
       Paris, par Robert Ballard. M.DC.LVII.
@@ -44,7 +44,7 @@
     Deux grands médecins, le Temps et le Dépit, après une petite consultation
     qu'ils font sur la maladie dont Amour est affligé, en présence de la Raison
     qui lui sert de garde, ordonnent pour remède le divertissement d'un ballet
-    facécieux, divisé en dix entrées comme en autant de prises, après chacune 
+    facécieux, divisé en dix entrées comme en autant de prises, après chacune
     desquelles l'un de ces consultants chante quelques vers ; et le ballet
     achevé Amour confesse aussitôt le soulagement qu'il en a reçu.
   }
@@ -483,8 +483,8 @@
 \includeScore #"AJair"
 %%%%%%%%%%% Deuxième entrée %%%%%%%%%%%%%
 \pageBreakNext
-\includeScore #"AKentree" 
-\includeScore #"ALair" 
+\includeScore #"AKentree"
+\includeScore #"ALair"
 \includeScore #"AMritournelle"
 
 \markup \column {
@@ -539,7 +539,7 @@
 
 %%%%%%%%%%% Cinquième entrée %%%%%%%%%%%%%
 \pageBreakNext
-\includeScore #"AYentree" 
+\includeScore #"AYentree"
 \pageBreakNextAFour
 \pageBreakNextLetter
 \includeScore #"AZritournelle"
@@ -640,7 +640,7 @@
 
 %%%%%%%%%%% Dernière entrée %%%%%%%%%%%%%
 \pageBreakNext
-\includeScore #"BOentree" 
+\includeScore #"BOentree"
 \includeScore #"BPgavotte"
 \includeScore #"BQsarabande"
 \pageBreakNextAFour

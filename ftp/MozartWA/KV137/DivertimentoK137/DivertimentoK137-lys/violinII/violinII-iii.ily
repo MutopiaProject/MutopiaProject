@@ -7,11 +7,11 @@
 %\include "expressions.ily"
 
 violinIIThirdMov =  \relative bf' {
-    \clef "treble"
-    \key bf \major
-    \time 3/8
-    \tempo "Allegro assai"
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 3/8
+  \tempo "Allegro assai"
+  \repeat volta 2 {
     R4. | % 2
     bf8_\parenF a8 r8 | % 3
     R4. | % 4
@@ -56,9 +56,9 @@ violinIIThirdMov =  \relative bf' {
     c8) c8( f8) | % 43
     g8 -. f8 -. e8 -. | % 44
     <f c' f>4 r8 | % 45
-    }
-    \partLineBreak
-\repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     R4.*2 | % 47
     f16( g16 f16) ef!16-. d16-. c16-. | % 48
     d16-. f16-. ef16-. d16-. c16-. bf16-. | % 49
@@ -124,5 +124,5 @@ violinIIThirdMov =  \relative bf' {
     bf8) d8( f8) | % 109
     ef8-. d8-. c8-. | \barNumberCheck #110
     <bf f' d'>4 r8
+  }
 }
-    }

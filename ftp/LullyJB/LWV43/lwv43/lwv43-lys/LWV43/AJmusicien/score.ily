@@ -1,9 +1,10 @@
 
 \score {
   \new StaffGroupNoBar <<
-    \newStaffWithLyrics << \scoreInit \global
-                           \voixTaille \includeNotes #"taille"
-                         >> \includeLyrics #"paroles"
+    \newStaffWithLyrics <<
+      \scoreInit \global
+      \voixTaille \includeNotes #"taille"
+    >> \includeLyrics #"paroles"
     \newStaff << \global \basse \includeNotes #"basse" >>
   >>
   \header {

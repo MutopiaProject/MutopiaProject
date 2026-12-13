@@ -56,8 +56,8 @@ hornMvtII = \relative c''
 
   %P
   r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    b\pEspress^\solo dis |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  b\pEspress^\solo dis |
   e2( b4) |
   c8( b) b4 r |
   fis'2( b,4) |
@@ -88,8 +88,8 @@ hornMvtII = \relative c''
   g8(\< fis e d cis d) |
   \crescHairpin
   d16(\< b e\> c)
-    \dimTextDim
-    b4\> a |
+  \dimTextDim
+  b4\> a |
 
   %Q
   g\p r r |
@@ -105,4 +105,3 @@ hornMvtII = \relative c''
   g4 g, g |
   g r r |
 }
-

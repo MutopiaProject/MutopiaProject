@@ -18,4 +18,4 @@ la'8 la'8 re'8 re'8 dod'8 la'8 re'8 re'8 |
 dod'8 mi'8 mi'8 mi'8 fad'8 fad'16 sol'16 la'16 si'16 la'16 sol'16 |
 fad'8 re'8 re'8 re'8 mi'16 la'16 la'8 la'8. sol'16 |
 fad'8 fad'8 sol'8 mi'8 mi'16 la'16 la'8 la'8. sol'16 |
-fad'2. r8 
+fad'2. r8

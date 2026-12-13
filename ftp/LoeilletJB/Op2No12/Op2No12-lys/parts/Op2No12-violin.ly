@@ -27,7 +27,7 @@ thisInstrName = \thisInstrNameII  %----------- /common/variables.ily
 Part = \thisInstrName             %------------[fixed for parts]
 thisClef = \thisClefInstrII       %----------- [manual entry]
 
-%---------------MOVEMENTS 
+%---------------MOVEMENTS
 %---------------First Mov
 \include "../01/music.ily"
 theseNotes = \violin        %--------------- /mov_/music.ily

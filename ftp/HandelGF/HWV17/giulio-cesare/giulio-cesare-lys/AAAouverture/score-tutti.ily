@@ -4,7 +4,7 @@ global = \includeNotes #"global"
   \instrStaff \markup "" <<
     \keepWithTag #'() \global
     \clef treble
-    \includeNotes #"tutti" 
+    \includeNotes #"tutti"
   >>
   \header {
     piece = "Ouverture."

@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \recitStaff <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'recit  \global
       \includeNotes #"recit"
     >> \includeLyrics #"lyrics"
@@ -14,12 +14,15 @@
   >>
   \header {
     scene = "SCENA IV."
-    scenedescr = \markup { 
-      Mentre \smallCaps Cornelia fugge, 
-      incontra \smallCaps Tolomeo, che la prende per la mano. }
+    scenedescr = \markup {
+      Mentre \smallCaps Cornelia fugge,
+      incontra \smallCaps Tolomeo, che la prende per la mano.
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*)) }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi {\tempo 4 = 120}
 }

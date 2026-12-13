@@ -27,4 +27,4 @@ la2 re'4 |
 do'2 la4 |
 la2 sol4 |
 la2 la4 |
-%{la2%} sol2 
+%{la2%} sol2

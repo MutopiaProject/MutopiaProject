@@ -5,7 +5,7 @@ global = \includeNotes #"global"
   <<
     \lyricStaff \markup "Tolomeo." <<
       \keepWithTag #'(partUp tolomeo) \global
-      \tolomeo \includeNotes #"tolomeo" 
+      \tolomeo \includeNotes #"tolomeo"
     >> \includeLyrics #"tolomeo-lyrics"
     \new PianoStaff <<
       \new Staff <<
@@ -22,5 +22,5 @@ global = \includeNotes #"global"
     >>
   >>
   \header { opus = "Aria. Tolomeo: Sì, spietata, il tuo rigore" }
-  \layout { } 
+  \layout { }
 }

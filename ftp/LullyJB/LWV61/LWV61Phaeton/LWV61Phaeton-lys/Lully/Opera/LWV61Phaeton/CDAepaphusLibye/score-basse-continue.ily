@@ -4,7 +4,8 @@
       \global
       \new Voice = "libye" \with { autoBeaming = ##f } <<
         \includeNotes "libye"
-        { s1.*5 s2
+        {
+          s1.*5 s2
           \libyeMark r2 s2 s1.*4 s2
           \libyeMark s1 s1.*8 s1 s1.*6 s1 s1.*2 s1 s1.*7 s1*2 s2.
           s1*3 s2. s1 s2. s1 s1.
@@ -23,29 +24,30 @@
           \libyeMark s2. s1 s2. s2
           \libyeMark s4 s1 s2.*6 \break
           s2 \clef "vbas-dessus" \voiceOne s1 s1.*21 s1
-          
+
         }
-       >>
+      >>
       \new Voice = "epaphus" \with { autoBeaming = ##f } <<
-         \includeNotes "epaphus-reduction"
-         { \clef "vbasse" s1.*4 s1
-           s2^\markup \character Épaphus s1.*2 s1
-           \epaphusMark s2 s1.*4 s1
-           \epaphusMark s2 s1.*6 s1 s1.*6 s1 s1.*2 s1 s1.*7 s1*2 s2.
-           s1*3 s2. s1 s2. s1 s1. s1.*13 s1 s1.*3 s1 s2
-           \epaphusMark s2 s2. s1 s2.*3 s1 s2.*2 s1 s4
-           \epaphusMark s2. s1*5 s4
-           \epaphusMark s2 s2.*3 s2
-           \epaphusMark s4 s2. s1 s2.*2 s4
-           \epaphusMark s2 s1 s4
-           \epaphusMark r4 s4 s4. \voiceTwo s8 s2 s1 s4
-           \epaphusMark \oneVoice s2 s1 s2 s4 s2.*3 s1*2
-           s2 s4 \voiceTwo s4 s2.*2 s1
-           \epaphusMark \oneVoice s1*5 s4.
-           \epaphusMark s8 s2 s2.*2 s1 s2. s2
-           \epaphusMark s4 s2.*4 s2 \voiceTwo s1 s2 s1 s1.*20
-           \oneVoice R1
-         }
+        \includeNotes "epaphus-reduction"
+        {
+          \clef "vbasse" s1.*4 s1
+          s2^\markup \character Épaphus s1.*2 s1
+          \epaphusMark s2 s1.*4 s1
+          \epaphusMark s2 s1.*6 s1 s1.*6 s1 s1.*2 s1 s1.*7 s1*2 s2.
+          s1*3 s2. s1 s2. s1 s1. s1.*13 s1 s1.*3 s1 s2
+          \epaphusMark s2 s2. s1 s2.*3 s1 s2.*2 s1 s4
+          \epaphusMark s2. s1*5 s4
+          \epaphusMark s2 s2.*3 s2
+          \epaphusMark s4 s2. s1 s2.*2 s4
+          \epaphusMark s2 s1 s4
+          \epaphusMark r4 s4 s4. \voiceTwo s8 s2 s1 s4
+          \epaphusMark \oneVoice s2 s1 s2 s4 s2.*3 s1*2
+          s2 s4 \voiceTwo s4 s2.*2 s1
+          \epaphusMark \oneVoice s1*5 s4.
+          \epaphusMark s8 s2 s2.*2 s1 s2. s2
+          \epaphusMark s4 s2.*4 s2 \voiceTwo s1 s2 s1 s1.*20
+          \oneVoice R1
+        }
       >>
     >>
     \lyricsto "libye" \new Lyrics = "lyricsDown" { \includeLyrics "paroles-libye-reduction" }

@@ -16,4 +16,4 @@ sib'' sol'' re'' mi'' |
 fa'' re'' sol''4. sol''8 |
 sol''4 mi'' la'' fa'' |
 sib'' la'' sol''4. fa''8 |
-fa''2. 
+fa''2.

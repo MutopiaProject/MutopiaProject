@@ -13,7 +13,7 @@
     s2. s1 s4
     s2.
     s1 s4 s2.^\markup \scenic \column {
-      "(stende la destra al seno di" 
+      "(stende la destra al seno di"
       "Cornelia, che sdegnosa si ritira.)"
     }
     s2

@@ -2,7 +2,7 @@
 
 \include "includes/header.ly"
 \header {
-   instrument = "Bassoon"
+  instrument = "Bassoon"
 }
 
 \include "includes/definitions.ly"
@@ -15,49 +15,49 @@
 \layout { }
 
 \score {
-   \bassoonAllegro
-   \header {
-      opus = "(1756 - 1791)"
-      piece = "Allegro"
-   }
+  \bassoonAllegro
+  \header {
+    opus = "(1756 - 1791)"
+    piece = "Allegro"
+  }
 }
 
 \pageBreak
 \score {
-   \context Staff = "bn" <<
-   \bassoonMenuettoOne
-   \textUpMenuettoOne
-   \textDownMenuettoOne
-   >>
-   \header {
-      piece = "Menuetto"
-   }
+  \context Staff = "bn" <<
+    \bassoonMenuettoOne
+    \textUpMenuettoOne
+    \textDownMenuettoOne
+  >>
+  \header {
+    piece = "Menuetto"
+  }
 }
 
 \pageBreak
 \score {
-   \bassoonLarghetto
-   \header {
-      piece = "Larghetto"
-   }
+  \bassoonLarghetto
+  \header {
+    piece = "Larghetto"
+  }
 }
 
 \pageBreak
 \score {
-   \context Staff = "bn" <<
-   \bassoonMenuettoTwo
-   \textUpMenuettoTwo
-   \textDownMenuettoTwo
-   >>
-   \header {
-      piece = "Menuetto"
-   }
+  \context Staff = "bn" <<
+    \bassoonMenuettoTwo
+    \textUpMenuettoTwo
+    \textDownMenuettoTwo
+  >>
+  \header {
+    piece = "Menuetto"
+  }
 }
 
 \pageBreak
 \score {
-   \bassoonRondo
-   \header {
-      piece = "Rondo"
-   }
+  \bassoonRondo
+  \header {
+    piece = "Rondo"
+  }
 }

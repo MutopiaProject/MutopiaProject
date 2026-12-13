@@ -4,13 +4,14 @@
 
 % LESSON XXXIII. Gavotta in Otho, by Handel.
 
-\book {   \bookOutputName "clementi-op42-les33-handel-gavotta"
+\book {
+  \bookOutputName "clementi-op42-les33-handel-gavotta"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIIIUpper
-		    \new Staff = "lower" \LessonXXXIIILower
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXIIIUpper
+      \new Staff = "lower" \LessonXXXIIILower
+    >>
+    \midi { }
   }
 }

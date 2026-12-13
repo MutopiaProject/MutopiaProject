@@ -11,11 +11,11 @@
 % Since Blake didn't use hairpins, force text dynamics
 \layout {
   \context Voice {
-    \override DynamicTextSpanner #'style = #'none
-    \crescTextCresc
-    \dimTextDecresc
-    \dimTextDim
-  }
+  \override DynamicTextSpanner #'style = #'none
+  \crescTextCresc
+  \dimTextDecresc
+  \dimTextDim
+}
 }
 
 \include "bb_2_3_parts.ly"

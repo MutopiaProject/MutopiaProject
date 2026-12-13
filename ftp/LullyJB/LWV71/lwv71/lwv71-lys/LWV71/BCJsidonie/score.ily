@@ -9,7 +9,7 @@
       \includeFigures "chiffres"
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
     \context { \Staff \remove "Time_signature_engraver" }
   }

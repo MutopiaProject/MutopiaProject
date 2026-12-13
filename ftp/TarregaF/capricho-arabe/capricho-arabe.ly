@@ -29,33 +29,33 @@
 
 %% http://lsr.di.unimi.it/LSR/Item?id=616
 stringNumberSpanner =
-  #(define-music-function (StringNumber) (string?)
-    #{
-      \override TextSpanner.style = #'dashed-line
-      \override TextSpanner.dash-period = #2.0
-      \override TextSpanner.font-size = #-5
-      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
-      \override TextSpanner.bound-details.left.text = \markup { \circle \number $StringNumber }
-    #})
+#(define-music-function (StringNumber) (string?)
+   #{
+     \override TextSpanner.style = #'dashed-line
+     \override TextSpanner.dash-period = #2.0
+     \override TextSpanner.font-size = #-5
+     \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
+     \override TextSpanner.bound-details.left.text = \markup { \circle \number $StringNumber }
+   #})
 
 % hide string numbers across a span of music
 hideStrNo =
-  #(define-music-function (arg) (ly:music?)
-    #{
-      \omit Voice.StringNumber
-      $arg
-      \undo \omit Voice.StringNumber
-    #})
+#(define-music-function (arg) (ly:music?)
+   #{
+     \omit Voice.StringNumber
+     $arg
+     \undo \omit Voice.StringNumber
+   #})
 
 tspanner =
-  #(define-music-function (arg) (string?)
-    #{
-      \override TextSpanner.style = #'dashed-line
-      \override TextSpanner.dash-period = #2.0
-      \override TextSpanner.font-size = #-2
-      \override TextSpanner.bound-details.left.stencil-align-dir-y = #DOWN
-      \override TextSpanner.bound-details.left.text = \markup{\italic $arg }
-    #})
+#(define-music-function (arg) (string?)
+   #{
+     \override TextSpanner.style = #'dashed-line
+     \override TextSpanner.dash-period = #2.0
+     \override TextSpanner.font-size = #-2
+     \override TextSpanner.bound-details.left.stencil-align-dir-y = #DOWN
+     \override TextSpanner.bound-details.left.text = \markup{\italic $arg }
+   #})
 
 % Barre glyph code from snippets (modified slightly)
 
@@ -73,34 +73,34 @@ bbarre =
                  (cons (make-music 'TextSpanEvent 'span-direction 1)
                        (ly:music-property last-element 'articulations))))))
    #{
-       \textSpannerUp
-       \once \override TextSpanner.font-size = #-2
-       \once \override TextSpanner.font-shape = #'upright
-       \once \override TextSpanner.staff-padding = #3
-       \once \override TextSpanner.style = #'line
-       \once \override TextSpanner.to-barline = ##f
-       \once \override TextSpanner.bound-details =
-            #`((left
-                (text . ,#{ \markup{\concat{ #str " " }} #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . -4))
-	       (right
-		(text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-		(Y . 0)
-		(padding . 0.25)
-		(attach-dir . 2)))
-       $music
+     \textSpannerUp
+     \once \override TextSpanner.font-size = #-2
+     \once \override TextSpanner.font-shape = #'upright
+     \once \override TextSpanner.staff-padding = #3
+     \once \override TextSpanner.style = #'line
+     \once \override TextSpanner.to-barline = ##f
+     \once \override TextSpanner.bound-details =
+     #`((left
+         (text . ,#{ \markup{\concat{ #str " " }} #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . -4))
+        (right
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . 2)))
+     $music
    #})
 
 
 \layout {
-%{
+  %{
   \context {
     \Voice
     \override StringNumber.stencil = ##f
   }
-%}
+  %}
   \context {
     \Staff
     \override Fingering.staff-padding = #'()
@@ -142,10 +142,11 @@ upperVoicePartA =  {
   \textSpannerDown
   \hideStrNo{ <bes-4\4>8\startTextSpan <a-3>\glissando \slashedGrace <e'-4\4> <e\4>4. <d-2\4>8\stopTextSpan } |
   \set minimumFret = #0
-  \hideStrNo{ \tuplet 3/2 { <cis-1\4>16\startTextSpan [<d-2\4> <e-4\4>]} \tuplet 3/2 {<d-2\4> [<cis-1\4> <bes\4>] }
-              \tuplet 3/2 { <a\4> [<c\4> <bes\4>]} \tuplet 3/2 { <a\4> [<g\4> <f\4>] }
-              <e\4>32 [<d\4>(\stopTextSpan cis) bes] a g f
-            } \afterGrace <e-1>32\glissando <bes'-2\6>8 |
+  \hideStrNo{
+    \tuplet 3/2 { <cis-1\4>16\startTextSpan [<d-2\4> <e-4\4>]} \tuplet 3/2 {<d-2\4> [<cis-1\4> <bes\4>] }
+    \tuplet 3/2 { <a\4> [<c\4> <bes\4>]} \tuplet 3/2 { <a\4> [<g\4> <f\4>] }
+    <e\4>32 [<d\4>(\stopTextSpan cis) bes] a g f
+  } \afterGrace <e-1>32\glissando <bes'-2\6>8 |
   <bes-2\6>2 <a\6>4 \break |
   \bar "||" \time 4/4
   \tempo "Allegretto."
@@ -159,10 +160,10 @@ upperVoicePartB =  {
   a4 a~-> a8 \hideStrNo{ <g\2>16 a( \grace{bes32 c} bes16) a bes c } |
   \acciaccatura c8 a4 a r8\bbarre #"VII" { <gis\2>16 <a\2> b <cis-3> <d-4> <e-3> } |
   \bbarre #"X" { <f-4>8 f16( e) d4 r16 } <cis-2>( <e-4>) cis
-    \set minimumFret = #7
-    <bes-4\2> <g-1>
-    <e-2\3> <cis-4\4> |
-    \set minimumFret = 0
+  \set minimumFret = #7
+  <bes-4\2> <g-1>
+  <e-2\3> <cis-4\4> |
+  \set minimumFret = 0
   \bbarre #"VII" { <a'-3>4 <a-4>-> r8 <g\2-4>16( } <f-2\2>) <e-1\2>( <f\2>) <g\2>( <e\2>) |
   \set minimumFret = #5
   \slashedGrace <d-2>8\< <eis\2>4 <fis-4\2>\! \bbarre #"V" { d,16_\markup{\halign #-1.5 \italic "poco cresc."} a' c fis a c } ees16.\fermata d32 |
@@ -175,11 +176,15 @@ upperVoicePartB =  {
 }
 upperVoicePartC =  {
   \set minimumFret=#5
-  \bbarre #"III" { c4 c( c16) d e f \acciaccatura{e32 f} e16-> c d e | %35
-  \set minimumFret=#3
-  \acciaccatura{d16 e} d8 <c a>4 q8 } r \bbarre #"V" { g'16 a \acciaccatura{bes16 c} bes8 a16 g |
-  \set minimumFret=#5
-  \slashedGrace a8 c4 f,-> ~f8 d16 e \acciaccatura{f16 g} f8-> e16 d } |
+  \bbarre #"III" {
+    c4 c( c16) d e f \acciaccatura{e32 f} e16-> c d e | %35
+    \set minimumFret=#3
+    \acciaccatura{d16 e} d8 <c a>4 q8
+  } r \bbarre #"V" {
+    g'16 a \acciaccatura{bes16 c} bes8 a16 g |
+    \set minimumFret=#5
+    \slashedGrace a8 c4 f,-> ~f8 d16 e \acciaccatura{f16 g} f8-> e16 d
+  } |
   \set minimumFret=#0
   \bbarre #"III" { \acciaccatura {g16 a} g4 <c,\2>-> } c,16 <bes'\3> d e d( c) bes c, |
   c'4 c c16 d e f \acciaccatura {e32 f} e16 c d e |
@@ -192,28 +197,30 @@ upperVoicePartC =  {
   \textSpannerDown
   a,16 e' a cis e a a a a a,, ais b\startTextSpan c\< cis d dis |
   e16 f fis g gis a bes b c cis d dis \set minimumFret=#5
-    \tuplet 5/4 { <e\2>16[ f fis g gis\!\stopTextSpan ] } |
+  \tuplet 5/4 { <e\2>16[ f fis g gis\!\stopTextSpan ] } |
   \set minimumFret=#0
 }
 upperVoicePartD =  {
   \key d \major
-  \bbarre #"VII" { a4 a~ a16 b cis d \acciaccatura{ cis32 d } cis16 a b cis |
-  \acciaccatura{ b16 cis } b8 a4. r8 } \set minimumFret=5 e16 fis \acciaccatura{ g16 \hideStrNo{<a\2>} } g8 fis16 e |
+  \bbarre #"VII" {
+    a4 a~ a16 b cis d \acciaccatura{ cis32 d } cis16 a b cis |
+    \acciaccatura{ b16 cis } b8 a4. r8
+  } \set minimumFret=5 e16 fis \acciaccatura{ g16 \hideStrNo{<a\2>} } g8 fis16 e |
   \set minimumFret=#0
   \bbarre #"VII" { \slashedGrace{ \hideStrNo{ <fis\2>8 }} \set minimumFret=#7 <a\2>4 d, r8 }
-    \bbarre #"II" { \set minimumFret=#2 b16 cis \acciaccatura{ d16 e } d8 cis16 b } |
+  \bbarre #"II" { \set minimumFret=#2 b16 cis \acciaccatura{ d16 e } d8 cis16 b } |
 
   \bbarre #"II" { \slashedGrace{ \hideStrNo{ <cis\2>8 }} <e\2>4 a, r8 gis'16\glissando } a cis( b) <g\2> <e-0> |
   \bbarre #"VII" { \slashedGrace{ \hideStrNo{ <fis\2>8 }} <a\2>4 a4~ a16 b cis d \acciaccatura{ cis32 d } cis16 a b cis } |
   \bbarre #"VII" { \acciaccatura{ b16 cis } b8 <a d,>4.} %50 1/2
-  }
+}
 upperVoicePartE =  {
   dis,,16(  <fis\5>) \hideStrNo{ <a\4>( } <bis\4>) <dis\3> <fis\2> <a\2> <bis\2> | %  50 Second Part
   \bbarre #"VII" { cis4 cis r16 } <fis-4> <e-3> <d-1> <b-3\2> <gis-1\2> <e-2> <d-2\2> |
   \tuplet 6/4 { <d-2>16( <cis-1>) <cis-1>\glissando \hideStrNo{ <b'-4\2> <b-4\2>( <a-2\2>) } }
-    \tuplet 6/4 { \hideStrNo{ <a-2\2>\glissando <g-2\2> <g-2\2>( <fis-1\2>) <fis-1\2>( <e-3\2>) } }
-    \tuplet 6/4 { \hideStrNo{ <e-3\3>( <d-1\3>) <d-1\3>( <cis-4\3>) } \hideStrNo{ <cis-4\4>( <b-3\4>) } }
-    \tuplet 6/4 { \hideStrNo{ <b-3\4>( <bes-2\4>) <bes-2\4>(_\markup{\italic{"rit."}} <a-1\4>) <a-1\4>( } <a'-4\2>) } | %52
+  \tuplet 6/4 { \hideStrNo{ <a-2\2>\glissando <g-2\2> <g-2\2>( <fis-1\2>) <fis-1\2>( <e-3\2>) } }
+  \tuplet 6/4 { \hideStrNo{ <e-3\3>( <d-1\3>) <d-1\3>( <cis-4\3>) } \hideStrNo{ <cis-4\4>( <b-3\4>) } }
+  \tuplet 6/4 { \hideStrNo{ <b-3\4>( <bes-2\4>) <bes-2\4>(_\markup{\italic{"rit."}} <a-1\4>) <a-1\4>( } <a'-4\2>) } | %52
 }
 upperVoicePartF =  {
   d,,16( <fis\5>) <a\4> <d\3> <fis\2> <a\2> e'16.\fermata d32 |
@@ -260,9 +267,9 @@ lowerVoicePartA = {
   }
   s2.*4 |
   \repeat unfold 2 { d,4 \set minimumFret=#7 f' e a, \set minimumFret=#0 | }
-  }
+}
 lowerVoicePartB = {
-\repeat unfold 2 { d,4 \set minimumFret=#7 f' e a, \set minimumFret=#0 | }
+  \repeat unfold 2 { d,4 \set minimumFret=#7 f' e a, \set minimumFret=#0 | }
   d,4 <f'\5> <e\5> <a,-0> |
   d,4 a' <e'-1\5> a, |
   d,4 <f'\5> <e-3\5> <a,\0> |
@@ -316,7 +323,7 @@ lowerVoicePartF = {
 lowerVoice = \relative c {
   \voiceTwo
   \myfingering
-   \lowerVoicePartA
+  \lowerVoicePartA
   \repeat volta 2 { \lowerVoicePartB } \alternative {
     { d,4-\tweak X-offset #-2 \p bes' ees, a | } %24
     { d,4 bes' \once\override TextScript.X-offset = #1 g_\markup{\italic "rit."} c |} %34
@@ -422,7 +429,7 @@ middleVoice = \relative c' {
       \new Voice = "lowerVoice" \lowerVoice
       \new Voice = "middleVoice" \middleVoice
     >>
-%{
+    %{
     \new TabStaff = "Guitar tabs" \with {
       stringTunings = #guitar-drop-d-tuning
       restrainOpenStrings = ##t
@@ -434,7 +441,7 @@ middleVoice = \relative c' {
       \new TabVoice = "lowerVoice" \lowerVoice
       \new TabVoice = "middleVoice" \middleVoice
     >>
-%}
+    %}
   >>
   \layout {}
 }

@@ -25,11 +25,11 @@ SgMcVioloncelloI = {
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   % partie I, commune
 
@@ -63,18 +63,22 @@ SgMcVioloncelloI = {
     R1 * 6/4
 
     \tag #'partScore
-      \override DynamicLineSpanner #'staff-padding = #2
+    \override DynamicLineSpanner #'staff-padding = #2
 
     \tag #'partScore {
-      <<{a4 ( d2 ) a4 ( d2}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+      <<
+        {a4 ( d2 ) a4 ( d2}{
+          \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+          -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+        }
+      >>
     }
     \elseTag #'partScore {
       <<{a4 ( d2 ) a4 ( d2}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
-   }
+    }
 
     \tag #'partScore
-      \dynamicLineSpannerStandard
+    \dynamicLineSpannerStandard
 
     a4 ) \! r r r2 r4
     a2.-- \pp ( a-- )
@@ -151,7 +155,7 @@ SgMcVioloncelloI = {
     d,4 r r r2 r4
 
     \tag #'partScore
-      \pageTurn  % pour améliorer la mise en page
+    \pageTurn  % pour améliorer la mise en page
 
     \times 2/3 {d8 \pp d d} r4 r r2 r4
     \times 2/3 {d8 d d} r4 r r2 r4
@@ -188,13 +192,13 @@ SgMcVioloncelloI = {
     bes' bes a a f f d d f' f d d
 
     \tag #'partScore
-      \override DynamicLineSpanner #'staff-padding = #3.0
+    \override DynamicLineSpanner #'staff-padding = #3.0
 
     d,,4-. \fz f-. a-. \fz bes-. d-. \fz f-.
     a-. \fz f-. d-. \fz bes-. a-. \fz f-.
 
     \tag #'partScore
-      \dynamicLineSpannerStandard
+    \dynamicLineSpannerStandard
 
     d r r d' r r
     \tag #'partScore {
@@ -214,9 +218,9 @@ SgMcVioloncelloI = {
     \bar "||"
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = "I"
+    \set Staff.shortInstrumentName = "I"
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I}}
+    \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I}}
 
     \TempoIIIMM
 
@@ -238,7 +242,7 @@ SgMcVioloncelloI = {
     }
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = ""
+    \set Staff.shortInstrumentName = ""
 
     \times 4/6 {
       \repeat tremolo 3 {cis8 ( d} \repeat tremolo 3 {cis8 d} \repeat tremolo 3 {cis8 d )}
@@ -273,16 +277,16 @@ SgMcVioloncelloI = {
   \relative c {
     \mark \default  % Mark A
     \tag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {I+ II}}
+    \set Staff.shortInstrumentName = \markup {\center-column {I+ II}}
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I+ II}}
+    \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I+ II}}
 
     d4 r cis,8 ( d ) r4 cis8 ( d ) r4
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = ""
+    \set Staff.shortInstrumentName = ""
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = "Vlc."
+    \set Staff.shortInstrumentName = "Vlc."
 
     b'8 ( c! ) r4 b8 ( c ) r4 b8 ( c ) r4
     fis,8 ( g ) r4 fis8 ( g ) r4 fis8 ( g ) r4
@@ -370,14 +374,14 @@ SgMcVioloncelloI = {
 
   \relative c {
     \tag #'partScore
-      \set Staff.shortInstrumentName = "I"
+    \set Staff.shortInstrumentName = "I"
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I}}
+    \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I}}
 
     <<{e4 ( bes'4. d8 ) d4 ( g, bes ) \!}{\leftDynamic s4 \Pespress s s s \< s s \!}>>
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = ""
+    \set Staff.shortInstrumentName = ""
 
     <<{bes2. ( a2 g4 )}{s4 s4 s4 \< s s s \!}>>
     fis!4 ( \< c'4. ees8 ) ees4 ( d4. cis8 ) \!
@@ -404,16 +408,16 @@ SgMcVioloncelloI = {
   \relative c {
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {I+ II}}
+    \set Staff.shortInstrumentName = \markup {\center-column {I+ II}}
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I+ II}}
+    \set Staff.shortInstrumentName = \markup {\center-column {Vlc. I+ II}}
 
     a8 ([d fis a]) a,8([d fis a]) a,8 ([d fis a])
 
     \tag #'partScore
-      \set Staff.shortInstrumentName = ""
+    \set Staff.shortInstrumentName = ""
     \elseTag #'partScore
-      \set Staff.shortInstrumentName = "Vlc."
+    \set Staff.shortInstrumentName = "Vlc."
 
     a,8 \pp ([d f a]) a,8([d f a]) a,8 ([d f a])
     a,8 ([d f a]) a,8([d f a]) a,8 ([d f a])
@@ -458,8 +462,12 @@ SgMcVioloncelloI = {
     R1 * 6/4
 
     \tag #'partScore {
-      <<{a4 ( d2 ) a4 ( d2}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+      <<
+        {a4 ( d2 ) a4 ( d2}{
+          \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+          -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+        }
+      >>
     }
     \elseTag #'partScore {
       <<{a4 ( d2 ) a4 ( d2}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
@@ -503,7 +511,7 @@ SgMcVioloncelloI = {
     R1 * 6/4
 
     \tag #'partScore
-      \pageTurn  % pour améliorer la mise en page
+    \pageTurn  % pour améliorer la mise en page
 
     r4 a' \p ( bes c2 \dim c,4 )
     d2 r4 g,2 ^\markup{\italic ten.} r4
@@ -519,17 +527,20 @@ SgMcVioloncelloI = {
     <e' des'>1. \pp
     \poly {
       bes'2. ( \< c2 des4 ) \!
-      <<{des1. ~}{
-        \tag #'partScore {\rightDynamic s4 \f \>}
-        \elseTag #'partScore {s4 \f \>}
-        s s s s s \!}>>
+      <<
+        {des1. ~}{
+          \tag #'partScore {\rightDynamic s4 \f \>}
+          \elseTag #'partScore {s4 \f \>}
+          s s s s s \!
+        }
+      >>
 
       \TempoIIIPPrB
 
       des2. \> d ~
 
       \tag #'partScore
-        \noBreak
+      \noBreak
 
       <<{d1. ~}{s4 \! s s s \p}>>
       <<{d1.}{s2. \> s2 s4 \!}>>
@@ -595,14 +606,14 @@ SgMcVioloncelloI = {
 
 voiceSgMcVioloncelloI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 "Violoncelli"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vlc."
+  \set Staff.shortInstrumentName = "Vlc."
   \set Staff.midiInstrument = "string ensemble 1"
   \clef bass
   \SgMcVioloncelloI

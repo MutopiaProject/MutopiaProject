@@ -3,7 +3,7 @@
     \newTinyStaff \withLyrics <<
       \global \clef "vbas-dessus" \includeNotes "soeurs-bis"
     >> \includeLyrics "paroles1"
-    \new Staff << 
+    \new Staff <<
       \global \clef "basse" \includeNotes "basse"
       \includeFigures "chiffres"
       {

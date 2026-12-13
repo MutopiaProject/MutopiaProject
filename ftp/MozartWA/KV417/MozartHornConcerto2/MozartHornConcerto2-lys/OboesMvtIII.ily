@@ -8,11 +8,11 @@ oboesMvtIIIMain = \relative c''
   <bes g>8( <g ees>) <ees bes> \grace f16 << {ees8( d ees)} \\ {a,4 ees'8} >> |
   %TODO: awkward tweak
   <f d>8.(
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    <d bes>16
-    \set stemLeftBeamCount = #2
-    <ees c> <c a>) << bes4 \\ bes >> <bes aes>8 |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  <d bes>16
+  \set stemLeftBeamCount = #2
+  <ees c> <c a>) << bes4 \\ bes >> <bes aes>8 |
   <bes g>( <ees bes>) <ees bes>-. <ees bes>( <g ees>) <g ees>-. |
   <g ees>( <bes g> <aes f>) <f d>4( <g ees>16 <aes f>) |
   <<
@@ -66,6 +66,5 @@ oboesMvtIII = \relative c''
   <<ees8 \\ ees>> r8 r r4. |
   R2. |
   r8 r <ees g,>16\f <ees g,> <ees g,>8
-    \repeat unfold 3 {r <ees g,>16 <ees g,> <ees g,>8} r8 r r4. |
+  \repeat unfold 3 {r <ees g,>16 <ees g,> <ees g,>8} r8 r r4. |
 }
-

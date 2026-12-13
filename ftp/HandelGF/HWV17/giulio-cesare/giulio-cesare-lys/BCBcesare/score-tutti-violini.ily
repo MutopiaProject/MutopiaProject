@@ -5,7 +5,7 @@ global = \includeNotes #"global"
     \keepWithTag #'partBoth \global
     \clef treble
     \set Score.skipBars = ##t
-    \includeNotes #"tutti" 
+    \includeNotes #"tutti"
   >>
   \header {
     opus = "Aria. Cesare: Empio, dirò, tu sei"

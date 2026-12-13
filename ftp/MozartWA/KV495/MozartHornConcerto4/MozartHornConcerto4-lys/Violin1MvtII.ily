@@ -102,4 +102,3 @@ violinOneMvtII = \relative c'
   f4 d\pp d |
   d r r |
 }
-

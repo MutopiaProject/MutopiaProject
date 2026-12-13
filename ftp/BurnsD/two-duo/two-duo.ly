@@ -4,31 +4,31 @@
 % of the album “A Rose on the Lake”, © 2005 Bolder Sounds.
 
 \header {
- title = "Two"
- subtitle = \markup { \smaller "Arranged for Guitar Duo" }
- composer = "Dennis Burns" % b.1959
- date = "1990"
- source = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
- moreInfo = "A recording of Dennis Burns playing this song is on track 11 of the album “A Rose on the Lake”, © 2005 Bolder Sounds."
- style = "Romantic"
- mytagline = ##f
+  title = "Two"
+  subtitle = \markup { \smaller "Arranged for Guitar Duo" }
+  composer = "Dennis Burns" % b.1959
+  date = "1990"
+  source = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
+  moreInfo = "A recording of Dennis Burns playing this song is on track 11 of the album “A Rose on the Lake”, © 2005 Bolder Sounds."
+  style = "Romantic"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson & Dennis Burns"
- maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
- license = "CC-BY-SA-4.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson & Dennis Burns"
+  maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
+  license = "CC-BY-SA-4.0"
 
- mutopiacomposer = "BurnsD"
- mutopiatitle = "Two"
- mutopiadate = "1990"
- mutopiasource = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "BurnsD"
+  mutopiatitle = "Two"
+  mutopiadate = "1990"
+  mutopiasource = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2017/11/05-2205"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " ©" 2017 ""by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License" " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/11/05-2205"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " ©" 2017 ""by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License" " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper{
@@ -41,7 +41,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -178,7 +179,7 @@ onOneString =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup  { \circle \number #strA }
+     \markup  { \circle \number #strA }
    #})
 
 upperInstrument = \markup{ "Guitar I   " }
@@ -210,11 +211,13 @@ upperVoice = \transpose c c' {
   d''8 g'4 g'8 c'' f'4 f'8| %9
   bes'16 a' g'8~ g'4 a'8 d''4 d''8 | %10
   d'8 a4 a8 c' g4 g8 | %11
-  << {
-    a8 c'4 bes8 a2
-  } \\ {
-    s2 a'8\rest f'4 f'8
-  } >> | %12
+  <<
+    {
+      a8 c'4 bes8 a2
+    } \\ {
+      s2 a'8\rest f'4 f'8
+    }
+  >> | %12
   d'8 f'4 f'8 e' f'4 e'8 | %13
   d'8 f'4 f'8 d' f'4 e'8 | %14
   d'8 a4 f'8 g' a' bes' d''16 c'' | %15
@@ -230,9 +233,9 @@ upperVoice = \transpose c c' {
 }
 
 
-  %<< {
-  %} \\ {
-  %} >>
+%<< {
+%} \\ {
+%} >>
 
 lowerInstrument = \markup{ "Guitar II  " }
 lowerVoice = \transpose c c' {
@@ -283,12 +286,12 @@ lowerVoice = \transpose c c' {
       \set Staff.midiInstrument = #"acoustic grand"
       \clef "treble"
       \context Voice = "1" { \voiceOne \upperVoice }
-     >>
+    >>
     \context Staff = "dn" \with { instrumentName = \lowerInstrument } <<
       \set Staff.midiInstrument = #"acoustic grand"
       \clef "treble"
       \context Voice = "2" { \voiceTwo \lowerVoice }
-     >>
+    >>
   >>
   \layout { }
   \midi {

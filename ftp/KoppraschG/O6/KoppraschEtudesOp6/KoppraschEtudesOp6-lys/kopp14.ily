@@ -8,21 +8,21 @@ koppFourteen = \relative c''
   \acciaccatura a8\p \partial 4 \times 2/3 {g fis-. g-.} |
   \times 2/3 {c8( g) e-. d'( b) g-. e'( c) g-. d'( b) g-.} |
   \times 2/3 {c8( g) e-. d'( b) g-.}
-    e'4 \times 2/3 {\acciaccatura d8^\markup{\italic cresc.} c b-. c-.} |
+  e'4 \times 2/3 {\acciaccatura d8^\markup{\italic cresc.} c b-. c-.} |
 
   \times 2/3 {d8( b) g-. e'( c) g-. f'( d) g,-. e'( c) g-.} |
   \times 2/3 {d'8( b) g-. e'( c) g-.}
-    f'4 \times 2/3 {\acciaccatura e8\f d c-. d-.} |
+  f'4 \times 2/3 {\acciaccatura e8\f d c-. d-.} |
 
   \times 2/3 {e8( c) g-. f'( d) g,-. g'( e) g,-. e'( c) g-.} |
   \times 2/3 {d'8( b) g-. e'( c) g-. f'( d) g,-. d'( b) g-.} |
   \times 2/3 {c8( a) e-. c'( a) f-. d'( a) f-. d'( a) fis-.} |
   \times 2/3 {d'8( b) g-. g'( d) b-.}
-    g4 \times 2/3 {\acciaccatura a8\p g fis-. g-.} |
+  g4 \times 2/3 {\acciaccatura a8\p g fis-. g-.} |
 
   \times 2/3 {c8( g) e-. d'( b) g-. e'( c) g-. d'( b) g-.} |
   \times 2/3 {c8( g) e-. d'( b) g-.}
-    e'4 \times 2/3 {\acciaccatura d8 c b-. c-.} |
+  e'4 \times 2/3 {\acciaccatura d8 c b-. c-.} |
 
   \times 2/3 {d8( c) a-. e'( c) a-. d( c) a-. d( b) g-.} |
   \times 2/3 {d'8( c) a-. e'( c) a-. d( c) a-. d( b) g-.} |
@@ -54,4 +54,3 @@ koppFourteen = \relative c''
   c4 \times 2/3 {c'8( g) e-. e'( c) g-. f8( d) b-.} |
   c2 r4 \bar "|."
 }
-

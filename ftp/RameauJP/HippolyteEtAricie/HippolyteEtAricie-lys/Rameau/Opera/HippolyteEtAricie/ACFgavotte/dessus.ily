@@ -8,4 +8,4 @@ dod''2 re''4. la'8 |
 si'4 la'8 r re''4._"doux"^"Violons" dod''8 |
 si'4 la'8 r re''4.-"fort" mi''8 |
 mi''4. ( fad''16 sol'' ) mi''4. re''8 |
-re''2 
+re''2

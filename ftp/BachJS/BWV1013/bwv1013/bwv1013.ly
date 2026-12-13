@@ -1,23 +1,23 @@
 
-\version "2.18.2" 
+\version "2.18.2"
 
 
-\paper{ 
-#(define page-breaking ly:page-turn-breaking) 
-#(define first-page-number 2)
+\paper{
+  #(define page-breaking ly:page-turn-breaking)
+  #(define first-page-number 2)
 
-} 
-
-
+}
 
 
 
-allemande =  { 
 
-\clef treble 
-\key a \minor 
-\time 4/4
-    \repeat volta 2 {
+
+allemande =  {
+
+  \clef treble
+  \key a \minor
+  \time 4/4
+  \repeat volta 2 {
     r16 e''16 a''16 gis''16 a''16 c'''16 a''16 e''16 a'16 e''16 a''16 gis''16 a''16 c'''16 a''16 e''16 |
     a'16 c''16 e''16 f''16 gis'16 f''16 e''16 d''16 c''16 e''16 gis''16 a''16 e'16 d''16 c''16 b'16 |
     a'16 c''16 e''16 f''16 gis'16 f''16 e''16 d''16 c''16 e''16 gis''16 a''16 e'16 d''16 c''16 b'16 |
@@ -36,49 +36,49 @@ allemande =  {
     g'16 e''16 f''16 d''16 gis'16 f''16 e''16 d''16 a'16 fis''16 g''16 e''16 ais'16 g''16 fis''16 e''16 |
     dis''16 b''16 gis''16 d''16 cis''16 a''16 fis''16 c''16 b'16 g''16 e''16 bes'16 a'16 f''16 dis''16 a'16 |
     g'16 e''16 c''16 a'16 fis'16 c''16 a'16 fis'16 dis'16 fis'16 a'16 c''16 b'16 a''16 g''16 fis''16 |
-    }
-    \alternative {
-    	{ g''16 fis''32 e''32 b''16 c'''16 fis''8. e''16 e''2 | }
-	{ g''16 fis''32 e''32 b''16 c'''16 fis''8. e''16 e''16 b'16 c''16 a'16 b'16 g'16 a'16 b'16 | }
- }
+  }
+  \alternative {
+    { g''16 fis''32 e''32 b''16 c'''16 fis''8. e''16 e''2 | }
+    { g''16 fis''32 e''32 b''16 c'''16 fis''8. e''16 e''16 b'16 c''16 a'16 b'16 g'16 a'16 b'16 | }
+  }
 
-    e'16 b'16 e''16 dis''16 e''16 g''16 e''16 b'16 fis'16 b'16 e''16 dis''16 e''16 g''16 e''16 b'16 |
-    e'16 g'16 b'16 c''16 dis'16 c''16 b'16 a'16 g'16 b'16 dis''16 e''16 b'16 a'16 g'16 fis'16 |
-    e'16 g'16 b'16 c''16 dis'16 c''16 b'16 a'16 g'16 b'16 dis''16 e''16 b'16 a''16 g''16 fis''16 |
-    e''16 g''16 dis''16 e''16 b''16 gis''16 d''16 e''16 c''16 a''16 dis''16 e''16 gis'16 f''?16 e''16 d''16 |
-    a'16 c''16 gis'16 a'16 e''16 cis''16 g'16 a'16 f'16 d''16 gis'16 a'16 cis''16 bes''16 a''16 g''?16 |
-    f''16 a'16 d''16 cis''16 d''16 f''16 d''16 a'16 d'16 a'16 d''16 cis''16 d''16 f''16 d''16 a'16 |
-    d'16 a'16 c''16 b'16 c''16 fis''16 c''16 a'16 d'16 a'16 c''16 b'16 c''16 fis''16 c''16 a'16 |
-    d'16 c''16 fis''16 e''16 d''16 c''16 b'16 a'16 e'16 d''16 c''16 b'16 fis'16 e''16 d''16 c''16 |
-    b'16 d''16 g''16 fis''16 g''16 b''16 g''16 d''16 g'16 d''16 g''16 fis''16 g''16 b''16 g''16 d''16 |
-    g'16 d''16 f''16 e''16 f''16 b''16 f''16 d''16 g'16 d''16 f''16 e''16 f''16 b''16 f''16 d''16 |
-    g'16 f''16 b''16 a''16 g''16 f''16 e''16 d''16 a'16 g''16 f''16 e''16 b'16 a''16 g''16 f''16 |
-    e''16 g''16 e''16 c''16 bes'16 a'16 bes'16 g'16 a'16 b'16 cis''16 d''16 e''16 f''16 g''16 e''16 |
-    f''16 a''16 f''16 d''16 c''?16 b'16 c''16 a'16 b'16 cis''16 dis''16 e''16 fis''16 gis''16 a''16 fis''16 |
-    gis''16 b''16 gis''16 e''16 d''16 c''16 d''16 b'16 c''16 e''16 gis''16 a''16 gis'16 f''16 e''16 d''16 |
-    a'16 c''16 e''16 f''16 e'16 d''16 c''16 bes'16 f'16 a'16 cis''16 d''16 a'16 g''16 f''16 e''16 |
-    d''16 f''16 cis''16 d''16 a''16 fis''16 c''16 d''16 b'16 gis''16 e''16 f''16 a''16 f''16 cis''16 d''16 |
-    gis'16 f''16 cis''16 d''16 b''16 a''16 gis''16 fis''16 e''16 d''16 c''16 b'16 a'16 gis'16 fis'16 e'16 |
-    d''16 b'16 c''16 e''16 a'16 b'16 c''16 d''16 e''16 fis''16 gis''16 a''16 b''16 gis''16 a''16 c'''16 |
-    dis''16 fis''16 c'''16 b''16 e''16 gis''16 c'''16 b''16 fis''16 a''16 c'''16 b''16 b'16 c'''16 b''16 a''16 |
-    gis''16 e''16 f''16 e''16 a''16 e''16 f''16 e''16 b''16 e''16 f''16 e''16 d''16 f''16 e''16 d''16 |
-    c''16 a'16 c''16 e''16 a''16 g''16 f''16 e''16 f''16 a''16 f''16 d''16 d'''16 c'''16 b''16 a''16 |
-    gis''16 e'''16 cis'''16 g''16 fis''16 d'''16 b''16 f''16 e''16 c'''16 a''16 ees''16 d''16 bes''16 gis''16 d''16 |
-    c''16 a''16 f''16 d''16 b'16 f''16 d''16 b'16 gis'16 b'16 d''16 f''16 e''16 d''16 c''16 b'16 |
-    c''16 e''16 a''16 c''16 b'16 a'16 e'16 gis''16 a''16 a'16 g'16 e'16 f'16 a''16 e'16 g''16 |
-    d'16 f''16 e''16 cis''16 d''16 bes''16 c''16 a''16 gis''16 e''16 d''16 b'16 c''16 e'''16 b'16 d'''16 |
-    a'16 c'''16 d''16 b''16 e''16 a''16 b''16 gis''16 a''16 e'16 a'16 c''16 e''16 a'16 c''16 e''16 |
-    a''16 e''16 a''16 c'''16 e'''16 a''16 c'''16 e'''16 a'''2\fermata \bar "||"
+  e'16 b'16 e''16 dis''16 e''16 g''16 e''16 b'16 fis'16 b'16 e''16 dis''16 e''16 g''16 e''16 b'16 |
+  e'16 g'16 b'16 c''16 dis'16 c''16 b'16 a'16 g'16 b'16 dis''16 e''16 b'16 a'16 g'16 fis'16 |
+  e'16 g'16 b'16 c''16 dis'16 c''16 b'16 a'16 g'16 b'16 dis''16 e''16 b'16 a''16 g''16 fis''16 |
+  e''16 g''16 dis''16 e''16 b''16 gis''16 d''16 e''16 c''16 a''16 dis''16 e''16 gis'16 f''?16 e''16 d''16 |
+  a'16 c''16 gis'16 a'16 e''16 cis''16 g'16 a'16 f'16 d''16 gis'16 a'16 cis''16 bes''16 a''16 g''?16 |
+  f''16 a'16 d''16 cis''16 d''16 f''16 d''16 a'16 d'16 a'16 d''16 cis''16 d''16 f''16 d''16 a'16 |
+  d'16 a'16 c''16 b'16 c''16 fis''16 c''16 a'16 d'16 a'16 c''16 b'16 c''16 fis''16 c''16 a'16 |
+  d'16 c''16 fis''16 e''16 d''16 c''16 b'16 a'16 e'16 d''16 c''16 b'16 fis'16 e''16 d''16 c''16 |
+  b'16 d''16 g''16 fis''16 g''16 b''16 g''16 d''16 g'16 d''16 g''16 fis''16 g''16 b''16 g''16 d''16 |
+  g'16 d''16 f''16 e''16 f''16 b''16 f''16 d''16 g'16 d''16 f''16 e''16 f''16 b''16 f''16 d''16 |
+  g'16 f''16 b''16 a''16 g''16 f''16 e''16 d''16 a'16 g''16 f''16 e''16 b'16 a''16 g''16 f''16 |
+  e''16 g''16 e''16 c''16 bes'16 a'16 bes'16 g'16 a'16 b'16 cis''16 d''16 e''16 f''16 g''16 e''16 |
+  f''16 a''16 f''16 d''16 c''?16 b'16 c''16 a'16 b'16 cis''16 dis''16 e''16 fis''16 gis''16 a''16 fis''16 |
+  gis''16 b''16 gis''16 e''16 d''16 c''16 d''16 b'16 c''16 e''16 gis''16 a''16 gis'16 f''16 e''16 d''16 |
+  a'16 c''16 e''16 f''16 e'16 d''16 c''16 bes'16 f'16 a'16 cis''16 d''16 a'16 g''16 f''16 e''16 |
+  d''16 f''16 cis''16 d''16 a''16 fis''16 c''16 d''16 b'16 gis''16 e''16 f''16 a''16 f''16 cis''16 d''16 |
+  gis'16 f''16 cis''16 d''16 b''16 a''16 gis''16 fis''16 e''16 d''16 c''16 b'16 a'16 gis'16 fis'16 e'16 |
+  d''16 b'16 c''16 e''16 a'16 b'16 c''16 d''16 e''16 fis''16 gis''16 a''16 b''16 gis''16 a''16 c'''16 |
+  dis''16 fis''16 c'''16 b''16 e''16 gis''16 c'''16 b''16 fis''16 a''16 c'''16 b''16 b'16 c'''16 b''16 a''16 |
+  gis''16 e''16 f''16 e''16 a''16 e''16 f''16 e''16 b''16 e''16 f''16 e''16 d''16 f''16 e''16 d''16 |
+  c''16 a'16 c''16 e''16 a''16 g''16 f''16 e''16 f''16 a''16 f''16 d''16 d'''16 c'''16 b''16 a''16 |
+  gis''16 e'''16 cis'''16 g''16 fis''16 d'''16 b''16 f''16 e''16 c'''16 a''16 ees''16 d''16 bes''16 gis''16 d''16 |
+  c''16 a''16 f''16 d''16 b'16 f''16 d''16 b'16 gis'16 b'16 d''16 f''16 e''16 d''16 c''16 b'16 |
+  c''16 e''16 a''16 c''16 b'16 a'16 e'16 gis''16 a''16 a'16 g'16 e'16 f'16 a''16 e'16 g''16 |
+  d'16 f''16 e''16 cis''16 d''16 bes''16 c''16 a''16 gis''16 e''16 d''16 b'16 c''16 e'''16 b'16 d'''16 |
+  a'16 c'''16 d''16 b''16 e''16 a''16 b''16 gis''16 a''16 e'16 a'16 c''16 e''16 a'16 c''16 e''16 |
+  a''16 e''16 a''16 c'''16 e'''16 a''16 c'''16 e'''16 a'''2\fermata \bar "||"
 
- }
+}
 
 
-corrente =  { 
+corrente =  {
 
-\clef treble 
-\key a \minor 
-\time 3/4
-    \repeat volta 2 {
+  \clef treble
+  \key a \minor
+  \time 3/4
+  \repeat volta 2 {
     \partial 8
     e''8 |
     a'16 ( b'16 c''16 d''16 e''8 fis''16  gis''16) a''8 b''8 |
@@ -103,8 +103,8 @@ corrente =  {
     dis''8 fis''16 g''16 a''8 fis''8 e''16 dis''16 cis''16 b'16 |
     a'16 fis'16 g'16 b'16 e''16 g''16 b''16 e''16 b'8 dis''8 |
     e''16 b'16 c''16 a'16 g'16 e''16 fis'16 dis''16   e'8
-    }
-    \repeat volta 2 {
+  }
+  \repeat volta 2 {
     b'8 |
     e'16 fis'16 gis'16 a'16 b'16 c''16 d''16 e''16 f''?8 e''16 d''16 |
     c''8 a'8 c'''4 g'?4 |
@@ -146,17 +146,17 @@ corrente =  {
     d''16 b'16 gis'16 fis'16 e'16 fis'16 gis'16 a'16 b'16 c''16 d''16 b'16 |
     c''16 a'16 c''16 e''16 a''16 b''16 c'''16 a''16 e''16 a''16 b''16 gis''16 |
     a''16 e''16 f''16 d''16 c''16 a''16 b'16 gis''16 a'8\fermata
-    }
+  }
 
-} 
+}
 
 
-sarabande =  { 
+sarabande =  {
 
-\clef treble 
-\key a \minor 
-\time 3/4
-   \repeat volta 2 {
+  \clef treble
+  \key a \minor
+  \time 3/4
+  \repeat volta 2 {
     a'8 b'8 c''8 e''8 gis'8 a'8 |
     f'2 e'8 fis'8 |
     gis'8 a'8 b'8 d''8 f''8 e''8 |
@@ -173,8 +173,8 @@ sarabande =  {
     b''8 c'''16 d'''16 c'''16 b''16 a''16 g''16 f''16 e''16 f''16 d''16 |
     e''8 d''16 c''16   g''8[ a''8]   e''8[ d''16 c''16] |
     c''2. |
-    }
-    \repeat volta 2 {
+  }
+  \repeat volta 2 {
     e''8 c''8 b'8 c''8 a''8 g''8 |
     e''2 d''8 e''8 |
     f''8 d''8 gis'8 e''8 b''8 d''8 |
@@ -205,17 +205,17 @@ sarabande =  {
     gis''8 a''16 b''16 a''16 gis''16 fis''16 e''16 d'''16 c'''16 d'''16 b''16 |
     c'''16 b''16 a''16 gis''16   a''8[ e''8]   c''8[ b'16 a'16] |
     a'2.\fermata |
-    }
+  }
 
-} 
+}
 
 
-bouree =  { 
+bouree =  {
 
-\clef treble 
-\key a \minor 
-\time 2/4
-     \repeat volta 2 {
+  \clef treble
+  \key a \minor
+  \time 2/4
+  \repeat volta 2 {
     \partial 8
     e''8 |
     a'16 b'16 c''8 b'16 a'16 gis'8 |
@@ -238,8 +238,8 @@ bouree =  {
     b'16 d''16 b'16 g'16 g''8 f''8 |
     e''8 d''16 c''16 d''8 b'8 |
     c''4.
-    }
-    \repeat volta 2 {
+  }
+  \repeat volta 2 {
     g''8 |
     e''16 d''16 c''8 c''16 d''16 e''8 |
     d''16 c''16 d''8 b''4 |
@@ -271,8 +271,8 @@ bouree =  {
     g''16 e''16 f''8 d'8 d''16 e''16 |
     f''16 e''16 f''8 g'16 b'16 d''8 |
     f''16 d''16 e''8 c''8 a''8 |
-      gis''8[ g''8 cis''8 g''8] |
-      fis''8[ f''8 b'8 f''8] |
+    gis''8[ g''8 cis''8 g''8] |
+    fis''8[ f''8 b'8 f''8] |
     e''8 f''16 e''16 d''16 c''16 b'16 a'16 |
     gis'8 fis'16 gis'16 e'8 e''8 |
     a'16 b'16 c''8 b'16 a'16 gis'8 |
@@ -283,43 +283,43 @@ bouree =  {
     e''16 c''16 a''8 a''8. e''16 |
     d''16 c''16 b'16 a'16 e'8 a'16 gis'16 |
     a'16 c''16 e''8 e''16 dis''16 e''8 |
-      a''8[ d''?8 cis''8 g''8] |
-      fis''8[ c''?8 b'8 f''8] |
+    a''8[ d''?8 cis''8 g''8] |
+    fis''8[ c''?8 b'8 f''8] |
     e''8 f''16 e''16 d''16 c''16 b'16 a'16 |
     gis'16 a'16 b'16 gis'16 e'16 fis'16 gis'16 a'16 |
     b'16 gis'16 b'16 d''16 d''16 b'16 d''16 f''16 |
     f''16 d''16 f''16 gis''16 gis''16 b''16 e''8 |
     c''8 b'16 a'16 c''16 b'16 a'16 gis'16 |
     a'4.\fermata
-    }
+  }
 
-} 
+}
 
 
 \book{
 
   \header {
 
-  title = "Partita in a minor"
-  subtitle = "for Solo Flute"
-  composer = "J. S. Bach"
-  editor = "J. Shapiro"
-%  arranger = "arr: J. Shapiro"
-  enteredby = "JS"
+    title = "Partita in a minor"
+    subtitle = "for Solo Flute"
+    composer = "J. S. Bach"
+    editor = "J. Shapiro"
+    %  arranger = "arr: J. Shapiro"
+    enteredby = "JS"
 
-%  opus = "BWV 1013"
+    %  opus = "BWV 1013"
 
-  license = "CC0-1.0"
-  enteredby = "js"
-  source = "IMSLP. Manuscript, n.d.(ca.1722-23)"
+    license = "CC0-1.0"
+    enteredby = "js"
+    source = "IMSLP. Manuscript, n.d.(ca.1722-23)"
 
 
-  % Mutopia stuff
-	mutopiatitle = "Partita in a minor"
-	mutopiacomposer = "BachJS"
-	mutopiaopus = "BWV 1013"
+    % Mutopia stuff
+    mutopiatitle = "Partita in a minor"
+    mutopiacomposer = "BachJS"
+    mutopiaopus = "BWV 1013"
     mutopiainstrument = "Flute"
-	mutopiadate = "1722-1723"
+    mutopiadate = "1722-1723"
     style = "Baroque"
     maintainer = "Jacob Shapiro"
     maintainerEmail = "js@yashi.org"
@@ -328,7 +328,7 @@ bouree =  {
     copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
     tagline = ##f
   }
-  
+
   \paper {
     top-margin = 8\mm
     top-markup-spacing.basic-distance = #6
@@ -337,58 +337,61 @@ bouree =  {
     last-bottom-spacing.padding = #2
   }
 
-\score { 
-	\new Staff 
+  \score {
+    \new Staff
 
     \allemande
-\midi {}
-\layout {}
+    \midi {}
+    \layout {}
 
-\header { piece = "Allemande"
-opus = "BWV 1013" }
-	} 
+    \header {
+      piece = "Allemande"
+      opus = "BWV 1013"
+    }
+  }
 
 
 
 
 
-\score { 
-	\new Staff 
+  \score {
+    \new Staff
 
     \corrente
-\midi {}
-\layout {}
+    \midi {}
+    \layout {}
 
-\header { piece = "Corrente"
-}
-	} 
-
-
-
+    \header {
+      piece = "Corrente"
+    }
+  }
 
 
-\score { 
-	\new Staff
+
+
+
+  \score {
+    \new Staff
 
     \sarabande
 
-\midi {}
-\layout {}
-\header { piece = "Sarabande" 
-}
-	} 
-\score { 
-	\new Staff 
+    \midi {}
+    \layout {}
+    \header {
+      piece = "Sarabande"
+    }
+  }
+  \score {
+    \new Staff
 
     \bouree
-\midi {}
-\layout {}
+    \midi {}
+    \layout {}
 
-\header { piece = "Bourée Angloise"
+    \header {
+      piece = "Bourée Angloise"
+    }
+  }
+
+
 }
-	} 
-
-
-}
-
-

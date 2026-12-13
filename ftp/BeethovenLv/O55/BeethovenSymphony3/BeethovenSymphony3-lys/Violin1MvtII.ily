@@ -90,7 +90,7 @@ violinOneMvtII = \relative c'
   \crescTextCresc
   << {s2 | s8 s4.\<} {\repeat unfold 8 {\times 2/3 {b16( d) f-.}} |} >>
   \times 2/3 {a,16( c) e-.} \times 2/3 {e,( a) c-.}
-    \times 2/3 {d,16( g) b-.} \times 2/3 {d,( fis) a-.} |
+  \times 2/3 {d,16( g) b-.} \times 2/3 {d,( fis) a-.} |
   <<
     {s2\ff}
     \repeat unfold 2
@@ -104,26 +104,28 @@ violinOneMvtII = \relative c'
   f8(\< a bes e,) |
   f( a bes e,) |
   \times 2/3 {f16-.\p gis( a)} \times 2/3 {r16 a( g)}
-    \times 2/3 {r16 g( f)} \times 2/3 {r16 f( e)} |
+  \times 2/3 {r16 g( f)} \times 2/3 {r16 f( e)} |
   \times 2/3 {r16 e( d)} \times 2/3 {r16 d( cis)}
-    \times 2/3 {r16 cis( d)} \times 2/3 {r16 d( cis)} |
+  \times 2/3 {r16 cis( d)} \times 2/3 {r16 d( cis)} |
   \times 2/3 {b16-. b-. d-.} \times 2/3 {g-. a-. b-.}
-    c8-. \times 2/3 {r16 r
+  c8-. \times 2/3 {
+    r16 r
     \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-                      c,\sempreP} |
+    c,\sempreP
+  } |
   \times 2/3 {g16 b d} \times 2/3 {g16 a b}
-    \times 2/3 {c16 g e} \times 2/3 {g16 e c} |
+  \times 2/3 {c16 g e} \times 2/3 {g16 e c} |
   \repeat unfold 4 {\times 2/3 {g16 g g}} |
   \times 2/3 {f'16-. e-. f-.} \times 2/3 {d16-. cis-. d-.}
-    \times 2/3 {b16-. ais-. b-.} \times 2/3 {f16-. e-. f-.} |
+  \times 2/3 {b16-. ais-. b-.} \times 2/3 {f16-. e-. f-.} |
   \repeat unfold 4 {\times 2/3 {e16( g) c-.}} |
   \repeat unfold 4 {\times 2/3 {g16( c) e-.}} |
   << {s1*0\<} \repeat unfold 4 {\times 2/3 {f16( c) a-.}} >> |
   \repeat unfold 4 {\times 2/3 {a'16( f) c-.}} |
   \repeat unfold 2 {\times 2/3 {g'16( e) c-.}}
-    \repeat unfold 2 {\times 2/3 {g'16( d) b-.}} |
+  \repeat unfold 2 {\times 2/3 {g'16( d) b-.}} |
   \repeat unfold 2 {\times 2/3 {g'16( e) c-.}}
-    \repeat unfold 2 {\times 2/3 {a'16( f) c-.}} |
+  \repeat unfold 2 {\times 2/3 {a'16( f) c-.}} |
   <<
     {
       s8\f
@@ -205,7 +207,7 @@ violinOneMvtII = \relative c'
   <ees, c>2\ff |
   \repeat unfold 4 {\times 4/6 {\repeat tremolo 6 <ees c>16}} |
   \times 2/3 {<ees c> <ees c'> <ees c'>} \times 2/3 {<ees c'> <ees c'> <ees c'>}
-    \repeat unfold 5 {\times 4/6 {\repeat tremolo 6 <ees c'>16}} |
+  \repeat unfold 5 {\times 4/6 {\repeat tremolo 6 <ees c'>16}} |
   \times 2/3 {a16-. c-. ees-.} \times 2/3 {fis-. a-. c-.} ees8-. r |
   \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <d,, b'>16}} |
   \times 2/3 {d16-. f-. aes-.} \times 2/3 {b-. d-. f-.} \times 4/6 {\repeat tremolo 6 aes} |
@@ -312,4 +314,3 @@ violinOneMvtII = \relative c'
   c8 r <g ees' c'>\f r |
   c4.\p\fermata
 }
-

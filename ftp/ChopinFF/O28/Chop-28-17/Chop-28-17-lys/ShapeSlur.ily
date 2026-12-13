@@ -10,11 +10,11 @@
      ;; add offsets to default coordinates
      (define (add-offsets coords offsets)
        (if (null? coords)
-       '()
-       (cons
-         (cons (+ (caar coords) (car offsets))
-               (+ (cdar coords) (cadr offsets)))
-         (add-offsets (cdr coords) (cddr offsets)))))
+           '()
+           (cons
+            (cons (+ (caar coords) (car offsets))
+                  (+ (cdar coords) (cadr offsets)))
+            (add-offsets (cdr coords) (cddr offsets)))))
 
      (if (null? offsets)
          coords
@@ -23,32 +23,32 @@
 
 #(define ((shape-slur offsets) grob)
    (let* (
-          ;; have we been split?
-          (orig (ly:grob-original grob))
-          ;; if yes, get the split pieces (our siblings)
-          (siblings (if (ly:grob? orig)
-                        (ly:spanner-broken-into orig) '() ))
-          (total-found (length siblings)))
+           ;; have we been split?
+           (orig (ly:grob-original grob))
+           ;; if yes, get the split pieces (our siblings)
+           (siblings (if (ly:grob? orig)
+                         (ly:spanner-broken-into orig) '() ))
+           (total-found (length siblings)))
      (if (>= total-found 2)
          ;; shape BROKEN
          ;; walk through siblings, find index in list
          ;; and apply offsets from list of offsets:
          (let loop ((n 0))
-                   (if (eq? (list-ref siblings n) grob)
-                       ;; return altered:
-                       ((alter-curve (list-ref offsets n)) grob)
-                       (if (< n total-found)
-                           (loop (1+ n))
-                           ;; end of list -- none found?!
-                           ;; return defaults:
-                           ((alter-curve '()) grob))))
+           (if (eq? (list-ref siblings n) grob)
+               ;; return altered:
+               ((alter-curve (list-ref offsets n)) grob)
+               (if (< n total-found)
+                   (loop (1+ n))
+                   ;; end of list -- none found?!
+                   ;; return defaults:
+                   ((alter-curve '()) grob))))
          ;;
          ;; shape UNBROKEN
          ((alter-curve offsets) grob))))
 
 shapeSlur =
 #(define-music-function (parser location offsets)
-                        (list?)
-  #{
-    \once \override Slur.control-points = #(shape-slur offsets)
-  #})
+   (list?)
+   #{
+     \once \override Slur.control-points = #(shape-slur offsets)
+   #})

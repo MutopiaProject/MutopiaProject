@@ -127,7 +127,7 @@ staffOneVoiceTwoNotes =
   d8 a a,
   %23
   d8 s8
-  
+
 }
 staffOneVoiceThreeNotes =
 {

@@ -27,4 +27,4 @@ mib''4. fa''8 re''4 |
 sol'' mi''4. mi''8 |
 la''4 sib'' fad'' ~|
 fad''8 sol'' sol''4. fad''8 |
-sol''2 
+sol''2

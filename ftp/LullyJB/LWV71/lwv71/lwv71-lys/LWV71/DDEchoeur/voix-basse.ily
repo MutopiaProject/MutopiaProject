@@ -26,4 +26,4 @@ r4 do'2 sol4 r4 r4 |
 r4 re'2 sib4 sol2 |
 do'4 la4 la4 mi2 fa4 |
 re4 re4 re4 sib,4 do4. do8 |
-fa,2. ~ fa,2 
+fa,2. ~ fa,2

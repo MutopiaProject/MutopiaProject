@@ -58,4 +58,3 @@ mi'4 mi'4 mi'4 |
 re'4 re'4 sol'4 |
 fa'4 re'4 sol'8 la'8 |
 sol'2 mi'4 |
-

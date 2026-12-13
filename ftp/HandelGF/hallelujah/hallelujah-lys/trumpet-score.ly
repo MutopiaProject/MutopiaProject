@@ -3,17 +3,17 @@
 
 trumpetStaff = <<
 
-\context Voice = BbTrumpetI  \transpose bes c' \trumpetI
+  \context Voice = BbTrumpetI  \transpose bes c' \trumpetI
 >>
 
-     
+
 \score {
   <<
     \context Staff = "trumpets" \trumpetStaff
   >>
 
   \header {
-       instrument = "Bb Trumpet"
- }
- 
+    instrument = "Bb Trumpet"
+  }
+
 }

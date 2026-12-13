@@ -14,4 +14,4 @@ sold''^"Tous"_"fort" la'8 si' do'' la' |
 si' do'' re'' r do'' re'' mi'' do'' |
 re'' mi'' fa'' r mi'' fad'' sol'' la'' |
 fad'' sold'' la'' re'' do''4 si' |
-la'2 
+la'2

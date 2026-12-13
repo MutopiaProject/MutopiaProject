@@ -17,8 +17,8 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2008/05/18-1080"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/05/18-1080"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 % Acknowledgments
@@ -31,7 +31,7 @@ voiceFive = #(context-spec-music (make-voice-props-set 4) 'Voice)
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key a \minor
   \time 3/4
 
@@ -57,9 +57,11 @@ upper = \relative c''
     e8 c'16 d d4. \trill c16 d        	    | % 17
     e4 ~  e16 d c b  c e c a          	    | % 18
     gs16 b gs e  d f e d  c e c a     	    | % 19
-    << { \voiceOne   e'2 } \\
-       { \voiceThree b 2 } \\
-       { \voiceFive  gs2 } >>
+    <<
+      { \voiceOne   e'2 } \\
+      { \voiceThree b 2 } \\
+      { \voiceFive  gs2 }
+    >>
 
   }
 
@@ -136,10 +138,14 @@ lower =
     gs4  r8 r16 a16  b8. gs16          		 | % 16
     a8. g!16  f4.  e16 f               		 | % 17
     e16 gs b gs  e2 ~                  		 | % 18
-    e16 gs b gs << { r8 r16 gs!16  a8. fs16 } \\
-		   { e2 ~                   } >> | % 19
-    << { s4 e,4 } \\
-       { e4 s 4 } >>
+    e16 gs b gs <<
+      { r8 r16 gs!16  a8. fs16 } \\
+      { e2 ~                   }
+    >> | % 19
+    <<
+      { s4 e,4 } \\
+      { e4 s 4 }
+    >>
 
   }
 
@@ -189,31 +195,31 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "3. Courante" }
 
-  \midi   
+  \midi
   {
   }
 }

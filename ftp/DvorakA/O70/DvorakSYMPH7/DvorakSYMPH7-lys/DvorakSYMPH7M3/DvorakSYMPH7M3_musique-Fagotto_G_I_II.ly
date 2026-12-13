@@ -202,9 +202,13 @@ SgMcFagottoI = \relative c' {
   \repeat unfold 2 R1 * 6/4
   bes4-. \ff c8 ( cis d4 ) \clef tenor e8 ( f g a bes gis )
   \mark \default  % Mark A
-  <<{a4 \clef bass a,2 ~ a2.}{s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
-    \once \override TrillSpanner #'outside-staff-priority = #500
-    s ^\markup {\lower #1 \tiny \flat} \startTrillSpan}>>
+  <<
+    {a4 \clef bass a,2 ~ a2.}{
+      s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
+      \once \override TrillSpanner #'outside-staff-priority = #500
+      s ^\markup {\lower #1 \tiny \flat} \startTrillSpan
+    }
+  >>
   <<{a1. }{s4 s s s s s8 s \stopTrillSpan}>>
   a4-. a,-. r a'-. a,-. r
   a'-. a,-. r a'-. a,-. r
@@ -433,8 +437,8 @@ SgMcFagottoII = \relative c,{
   <<{b1. (}{s4 \p \< s s s s s8 s \!}>>
   <<{c1. )}{s4 s \bracketedHairpin s \> s s s8 s \!}>>
   cis2. _\footnote \markup {"(18)"} #'(1 . 0)
-    \markup { \italic "18 - Dynamic missing on our reference edition, but present in N. Simrock 1885"} \bracketedP ~
-    cis4 r r
+  \markup { \italic "18 - Dynamic missing on our reference edition, but present in N. Simrock 1885"} \bracketedP ~
+  cis4 r r
   d,,4 \p ( a' d fis a d)
   e,, r r r2 r4
   r e' ( gis d' e e, )
@@ -467,9 +471,13 @@ SgMcFagottoII = \relative c,{
   \repeat unfold 2 R1 * 6/4
   bes'4-. \ff c8 ( cis d4 ) \clef tenor e8 ( f g a bes gis )
   \mark \default  % Mark A
-  <<{a4 \aII \clef bass a,2 ~ a2.}{s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
-    \once \override TrillSpanner #'outside-staff-priority = #500
-    s ^\markup {\lower #1 \tiny \flat} \startTrillSpan}>>
+  <<
+    {a4 \aII \clef bass a,2 ~ a2.}{
+      s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
+      \once \override TrillSpanner #'outside-staff-priority = #500
+      s ^\markup {\lower #1 \tiny \flat} \startTrillSpan
+    }
+  >>
   <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
   a4-. a,-. r a'-. a,-. r
   a'-. a,-. r a'-. a,-. r
@@ -565,7 +573,7 @@ SgMcFagottoII = \relative c,{
 
 voiceSgMcFagottoIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Fagotti" I+II}}
@@ -574,4 +582,3 @@ voiceSgMcFagottoIAII = \new Voice {
   \clef bass
   \partcombine \SgMcFagottoI \SgMcFagottoII
 }
-

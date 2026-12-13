@@ -5,8 +5,8 @@ global = \includeNotes #"global"
   <<
     \lyricStaff \markup "Cornelia." <<
       \keepWithTag #'partUp \global
-      \cornelia \includeNotes #"cornelia" 
-    >> \includeLyrics #"cornelia-lyrics" 
+      \cornelia \includeNotes #"cornelia"
+    >> \includeLyrics #"cornelia-lyrics"
     \new PianoStaff <<
       \new Staff <<
         \keepWithTag #'() \global

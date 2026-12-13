@@ -107,38 +107,38 @@ d''32( cis''  b'16) b'8. a'16 |
 %%90
 a'4. ^\fermata |
 cis''8 dis''16 eis'' fis'' gis'' |
- eis''[^"unis. col parte." dis''] cis''8 r |
+eis''[^"unis. col parte." dis''] cis''8 r |
 cis''  b'16[  a']  gis'[  fis'] |
- eis'[  fis'] gis'8 r |
+eis'[  fis'] gis'8 r |
 %%95
 cis''  b'16[  a']  gis'[  fis'] |
- d''[ cis'' d'' fis''  d''8] ~ |
- d''16[ cis'' b' a' gis' b'] |
- cis''[ b' cis'' e''  cis''8] ~ |
- cis''16[ b' a' gis' fis' a'] |
+d''[ cis'' d'' fis''  d''8] ~ |
+d''16[ cis'' b' a' gis' b'] |
+cis''[ b' cis'' e''  cis''8] ~ |
+cis''16[ b' a' gis' fis' a'] |
 %%100
- b'[ ais' b' d''  b'8] ~ |
- b'16[ ais' b' d''  b'8] ~ |
- b'16[ ais' b' d'' cis'' b'] |
- eis''8.[ dis''16 eis'' cis'' |
- fis''8] fis' r |
+b'[ ais' b' d''  b'8] ~ |
+b'16[ ais' b' d''  b'8] ~ |
+b'16[ ais' b' d'' cis'' b'] |
+eis''8.[ dis''16 eis'' cis'' |
+fis''8] fis' r |
 %%105
 d'' cis'' b' |
 fis''  e''16[  d'']  cis''[  b'] |
- a'[  gis'] gis'4 |
- fis'8[ a' cis''] |
- fis''[ a''  gis''] ~ |
+a'[  gis'] gis'4 |
+fis'8[ a' cis''] |
+fis''[ a''  gis''] ~ |
 %%110
- gis''[ fis''16 gis''  e''8] ~ |
- e''16[ fis'' d'' e''  cis''8] ~ |
- cis''16[ bis' cis'' bis' cis''  dis''] |
+gis''[ fis''16 gis''  e''8] ~ |
+e''16[ fis'' d'' e''  cis''8] ~ |
+cis''16[ bis' cis'' bis' cis''  dis''] |
 gis'4. |
 cis''8  e''16[  dis'']  cis''[  bis'] |
 %%115
 cis''8  a''[  gis''] |
 cis''  e''16[  dis'']  cis''[  bis'] |
 cis''8  fis''[  e''] |
- a''16[  gis'']  fis''[  e'']  dis''[  cis''] |
+a''16[  gis'']  fis''[  e'']  dis''[  cis''] |
 bis'8 cis'' r |
 %%120
 R4.*3

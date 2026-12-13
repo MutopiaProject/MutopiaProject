@@ -72,4 +72,4 @@ si'4 do''2 |
 fa'4 sib'4 sib'4 |
 sib'4 la'4. sib'8 |
 sib'2. |
-sib'4 
+sib'4

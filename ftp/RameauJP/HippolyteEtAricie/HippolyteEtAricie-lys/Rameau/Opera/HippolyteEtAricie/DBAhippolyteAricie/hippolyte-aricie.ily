@@ -76,4 +76,4 @@ mi'2 r8 la |
 re'4. dod'8 re' mi' |
 dod'4 dod'8 r r re' mi' fad' |
 si2 ~ si8 si si dod' |
-la2 
+la2

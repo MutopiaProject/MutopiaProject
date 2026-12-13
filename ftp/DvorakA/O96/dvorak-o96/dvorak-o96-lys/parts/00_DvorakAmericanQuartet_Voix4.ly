@@ -5,8 +5,8 @@
 #(set-global-staff-size 19)
 
 \paper {
-	ragged-last-bottom = ##f
-	ragged-bottom = ##f
+  ragged-last-bottom = ##f
+  ragged-bottom = ##f
 }
 %-----------------------------------------------------------------------
 \layout {
@@ -22,56 +22,56 @@
 %#######################################################################
 \book{
   \include "../header.ily"
-	\score {
-		{
-			\new Staff << \globalMvtUn \MvtUnVoixQuatre >>
-		}
-		\header {
-			%breakbefore = ##t
-			piece = \pieceUn
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtDeux \MvtDeuxVoixQuatre >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \pieceDeux
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtTrois \MvtTroisVoixQuatre >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \pieceTrois
-        }
-		\layout {
-		}
-		\midi {
-		}
-	}
-	\score {
-		{
-			\new Staff << \globalMvtQuatre \MvtQuatreVoixQuatre >>
-		}
-		\header {
-			breakbefore = ##t
-			piece = \pieceQuatre
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
+  \score {
+    {
+      \new Staff << \globalMvtUn \MvtUnVoixQuatre >>
+    }
+    \header {
+      %breakbefore = ##t
+      piece = \pieceUn
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtDeux \MvtDeuxVoixQuatre >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \pieceDeux
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtTrois \MvtTroisVoixQuatre >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \pieceTrois
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
+  \score {
+    {
+      \new Staff << \globalMvtQuatre \MvtQuatreVoixQuatre >>
+    }
+    \header {
+      breakbefore = ##t
+      piece = \pieceQuatre
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
 }

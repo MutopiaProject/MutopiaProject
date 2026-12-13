@@ -11,4 +11,4 @@ mi'2 mi'2 |
 re'1 |
 re'2 mi'2 |
 fad'2 -\prall sol'2 |
-sol'1 
+sol'1

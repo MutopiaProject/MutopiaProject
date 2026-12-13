@@ -88,10 +88,10 @@ SgMbClarinettoI = \relative c'' {
 
   % ne pas employer le \Espressivo qui est une marque dynamique, non compatible avec le \<
   g'4 \p -\tweak #'extra-offset #'(0 . -1.5) \Solo
-    f8. \< -\tweak #'extra-offset #'(0 . -1.5) ^\markup {\large \italic "espressivo"} ( ees16 bes8. [g16 ees!8. c16]) \!
+  f8. \< -\tweak #'extra-offset #'(0 . -1.5) ^\markup {\large \italic "espressivo"} ( ees16 bes8. [g16 ees!8. c16]) \!
   bes2 \mf ~ \times 2/3 {\once \override Hairpin #'rotation = #'(8 1 0) bes8 \< ( ees g} bes16 [ees aes r32 g]) \!
   g16-> ( %{\f%} f ) \partcombineChordsOnce r ees! ees-> ( d ) \dim
-    \partcombineChordsOnce r c c-> ( bes! ) \partcombineChordsOnce r aes aes ( g f ees! )
+  \partcombineChordsOnce r c c-> ( bes! ) \partcombineChordsOnce r aes aes ( g f ees! )
   ges4. \p \> ( f16 ees des8 [bes' ces8. \! f,!16]
   ges4 ) r r2
   \partcombineChords
@@ -142,17 +142,20 @@ SgMbClarinettoI = \relative c'' {
     \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
     \once \override TrillSpanner #'extra-offset = #'(0.0 . -1 )
     \once \override TrillSpanner #'outside-staff-priority = #500
-    g,4 -> ^\markup {\lower #0.3 \tiny \natural} \startTrillSpan}{fis!16 \stopTrillSpan ([g])}
+    g,4 -> ^\markup {\lower #0.3 \tiny \natural} \startTrillSpan
+  }{fis!16 \stopTrillSpan ([g])}
   \afterGrace {
     \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
     \once \override TrillSpanner #'extra-offset = #'(0.0 . -1 )
     \once \override TrillSpanner #'outside-staff-priority = #500
-    d'4 -> ^\markup {\tiny \natural} \startTrillSpan}{cis16 \stopTrillSpan ([d])}
+    d'4 -> ^\markup {\tiny \natural} \startTrillSpan
+  }{cis16 \stopTrillSpan ([d])}
   \afterGrace {
-      \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
-      \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
-      \once \override TrillSpanner #'outside-staff-priority = #500
-    e,4 -> ^\markup {\lower #0.3 \tiny \flat} \startTrillSpan}{dis16 \stopTrillSpan ([e])}
+    \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
+    \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
+    \once \override TrillSpanner #'outside-staff-priority = #500
+    e,4 -> ^\markup {\lower #0.3 \tiny \flat} \startTrillSpan
+  }{dis16 \stopTrillSpan ([e])}
   \afterGrace {g4 -> \startTrillSpan}{fis!16 \stopTrillSpan ([g])}
   \partcombineAutomatic
   c?8 r r4
@@ -312,10 +315,10 @@ voiceSgMbClarinettoIAII = \new Voice {
   \key g \major
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Clarinetti (B)" I+II}}
   \tag #'conductorScore \tag #'pocketScore {
-    \set Staff.shortInstrumentName = \markup {\center-column {"Cl. (B)" I+II}}}
+    \set Staff.shortInstrumentName = \markup {\center-column {"Cl. (B)" I+II}}
+  }
   \tag #'partScore {\set Staff.shortInstrumentName = ""}
   \set Staff.midiInstrument = "clarinet"
   \clef treble
   \partcombine \SgMbClarinettoI \SgMbClarinettoII
 }
-

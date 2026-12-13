@@ -63,6 +63,7 @@ sol'4 fa'8. mib'16 mib'4 \fermata r |
   do'' do'' do'' do'' do'' do'' do'' do'' do'' do'' do'' do'' sib' sib' sib' sib' |
   sib' sib' sib' sib' sib' sib' sib' sib' sib' sib' sib' sib' la' la' la' la' |
   la' la' la' la' la' la' la' la' re'' re'' re'' re'' la' la' la' la' |
-  re'' re'' re'' re'' re'' re'' re'' re'' do'' do'' do'' do'' sib' sib' sib' sib' | }
+  re'' re'' re'' re'' re'' re'' re'' re'' do'' do'' do'' do'' sib' sib' sib' sib' |
+}
 la'4 r r2 |
 r4 fad'' sol'' r |

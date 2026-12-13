@@ -52,9 +52,9 @@ koppFiftyFive = \relative c'
   \appoggiatura g8 g'2\fermata |
   \appoggiatura c,16 e'8.(\fz b16) \times 2/3 {d16( c gis)} \times 2/3 {b( a e)} |
   f16\p
-    \set stemLeftBeamCount = #2
-    \set stemRightBeamCount = #3
-    \times 2/3 {g32( \set stemLeftBeamCount = #3 f e)} \times 2/3 {f16\< fis g a b c cis d e} |
+  \set stemLeftBeamCount = #2
+  \set stemRightBeamCount = #3
+  \times 2/3 {g32( \set stemLeftBeamCount = #3 f e)} \times 2/3 {f16\< fis g a b c cis d e} |
   \appoggiatura e,16 f'8.->\fz cis16 \times 2/3 {e16( d) ais c( b) fis} |
   g8.[(\p \grace {a32[ g fis g]} a16]) \times 2/3 {b16\< c d e f fis} |
   \times 2/3 {g\f\> e c bes g e c\p d e f g aes} |
@@ -65,4 +65,3 @@ koppFiftyFive = \relative c'
   c8.( g32 e) c8.( g32 e) |
   c4 r | \bar "|."
 }
-

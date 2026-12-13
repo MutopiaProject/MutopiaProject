@@ -60,4 +60,4 @@ re'' re'' re'' la' |
 la'2 ( sol'4. ) la'8 |
 la'2. la'4 |
 fa' sib' la' la' |
-la'2 
+la'2

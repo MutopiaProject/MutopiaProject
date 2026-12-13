@@ -22,10 +22,11 @@
       << \notesI \tempoMark "Allegro con brio" >>
       \pageBreak
     }
-   }
+  }
 
   \score
-  { \new Staff \with { \consists "Page_turn_engraver" }
+  {
+    \new Staff \with { \consists "Page_turn_engraver" }
     {
       \override Score.PaperColumn #'keep-inside-line = ##t
       \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t

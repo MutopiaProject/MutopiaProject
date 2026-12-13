@@ -2,12 +2,12 @@
 
 IVlnI = \relative c''' {
   \key f \major
-  \time 2/4 
+  \time 2/4
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8) . (4))
-      ((1 . 16) . (4 4))
-    )))
+                                   (end . (
+                                            ((1 . 8) . (4))
+                                            ((1 . 16) . (4 4))
+                                            )))
 
   \partial 8 a8 |
   d,8 a d16. e32 f16. g32 |
@@ -116,7 +116,7 @@ IVlnI = \relative c''' {
   % 53
   f'\f c f16. g32 a16. bes32 |
   % 54
-   c8[ c,]  c,[ d] |
+  c8[ c,]  c,[ d] |
   % 55
   bes c' g16. a32 bes16. c32 |
   % 56

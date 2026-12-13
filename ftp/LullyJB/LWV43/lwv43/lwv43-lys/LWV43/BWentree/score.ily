@@ -2,7 +2,7 @@
 \score {
   \dessusHauteContreTailleQuinteBasse
   \header {
-    titre = \markup \line { 
+    titre = \markup \line {
       L'entrée des Scaramouches, Trivelins et Arlequin
       représentant une nuit.
     }

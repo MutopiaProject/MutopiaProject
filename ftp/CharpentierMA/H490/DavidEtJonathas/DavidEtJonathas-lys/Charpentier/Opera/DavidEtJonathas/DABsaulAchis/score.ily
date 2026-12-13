@@ -12,8 +12,10 @@
         \global \clef "vbasse" \includeNotes "achis"
       >> \includeLyrics "paroles2"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

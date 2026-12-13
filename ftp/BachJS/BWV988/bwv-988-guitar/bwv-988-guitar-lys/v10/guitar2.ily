@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitartwo = \relative c'' {
- \set Staff.instrumentName = "Gtr2 "
- \repeat volta 2 {
+guitartwo = \relative c'' {
+  \set Staff.instrumentName = "Gtr2 "
+  \repeat volta 2 {
     R1*4/4 | % 1
     R1*4/4 | % 2
     R1*4/4 | % 3
@@ -19,9 +19,9 @@
     b4 g e g | % 14
     e4 a a, g' | % 15
     fis4 ^\prall e8 [ fis ] d2 | % 16
- }
-  
- \repeat volta 2 {
+  }
+
+  \repeat volta 2 {
     R1*4/4 | % 17
     R1*4/4 | % 18
     R1*4/4 | % 19
@@ -38,5 +38,5 @@
     e2. a8 [ g ] | % 30
     fis4 g ~ g fis | % 31
     g8 [ d c d ] b2| % 32
- }
+  }
 }

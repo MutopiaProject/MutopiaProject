@@ -105,13 +105,13 @@ fluteTwoMvtI = \relative c'''
   \alternative
   {
     {
-       R2. |
-       r4 r d,(\sfp |
-       ees) r r |
-       R2. |
+      R2. |
+      r4 r d,(\sfp |
+      ees) r r |
+      R2. |
     }
     {
-       R2.*2 |
+      R2.*2 |
     }
   }
   R2.*31 |
@@ -294,4 +294,3 @@ fluteTwoMvtI = \relative c'''
   d4-. bes-.\ff \repeat unfold 10 {bes-.} |
   ees r r | bes r r | ees, r r | \bar "|."
 }
-

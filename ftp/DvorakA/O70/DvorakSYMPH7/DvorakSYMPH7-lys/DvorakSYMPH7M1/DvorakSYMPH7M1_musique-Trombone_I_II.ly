@@ -89,7 +89,8 @@ SgMaTromboneI = \relative c' {
   \cueDuringWithClef #"scoreSgMaViolinoI" #DOWN "treble" {s4 * 0 ^\markup { \fontsize #-3 "Violino I"} R1 * 6/8 * 2}
   \oneMMRNumberOn
 
-  \tag #'quoteTrombaI \tag #'quoteTrombaII {  % appel pour citation, différent de la partition normale
+  \tag #'quoteTrombaI \tag #'quoteTrombaII {
+    % appel pour citation, différent de la partition normale
     <bes g>2. \pp ~
     <bes g>4 r8 r4 r8
   }
@@ -268,7 +269,7 @@ SgMaTromboneII = \relative c {
 
   \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoI
 
@@ -290,8 +291,10 @@ SgMaTromboneII = \relative c {
   R1 * 6/8 * 9
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
-    ^\markup { \fontsize #-3 "Tromba"} R1 * 6/8 * 2}
+  \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    ^\markup { \fontsize #-3 "Tromba"} R1 * 6/8 * 2
+  }
   \oneMMRNumberOn
 
   R1 * 6/8
@@ -299,8 +302,10 @@ SgMaTromboneII = \relative c {
   \mark \default    % Mark C - mesure 54
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Violini"} R1 * 6/8}
+  \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Violini"} R1 * 6/8
+  }
   \oneMMRNumberOn
 
   d'2. \ff ~
@@ -333,8 +338,10 @@ SgMaTromboneII = \relative c {
   \mark \default    % Mark F - mesure 113
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaViolinoI" #DOWN "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
-    ^\markup { \fontsize #-3 "Vl I"} R1 * 6/8 * 2}
+  \cueDuringWithClef #"scoreSgMaViolinoI" #DOWN "treble" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    ^\markup { \fontsize #-3 "Vl I"} R1 * 6/8 * 2
+  }
   \oneMMRNumberOn
 
   g2.\pp ~
@@ -382,8 +389,10 @@ SgMaTromboneII = \relative c {
   \mark \default    % Mark J - mesure 186
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Trombe"} R1 * 6/8 * 6}
+  \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Trombe"} R1 * 6/8 * 6
+  }
   \oneMMRNumberOn
 
   c'4 \f r8 r4 r8
@@ -415,8 +424,10 @@ SgMaTromboneII = \relative c {
   \mark \default    % Mark M - mesure 237
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Violini"} R1 * 6/8 * 6}
+  \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Violini"} R1 * 6/8 * 6
+  }
   \oneMMRNumberOn
 
   R1 * 6/8

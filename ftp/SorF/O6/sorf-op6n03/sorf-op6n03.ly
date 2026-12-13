@@ -14,9 +14,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2016/06/14-2122"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/06/14-2122"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -101,12 +101,16 @@ upperVoice = \fixed c {
   \repeat unfold 2 {
     <e, e gis>8 r gis'32( fis' e'16) r8 <fis a dis'> r dis32( cis b,16) r8 |
   }
-  <<{gis8 b gis'32( fis' e'16) r8 gis b gis'32( fis' e'16) r8} \\ 
-    {e,4 gis8 b gis,32( fis, e,16) r8 gis b}>> |
-  <<{gis8 b gis'32( fis' e'16) r8 gis b gis'32( fis' e'16) r8} \\ 
-    {gis,32( fis, e,16) r8 gis b gis,32( fis, e,16) r8 gis b }>> |
-  <<{gis2 b\rest}\\{e,2 s}>> 
-  
+  <<
+    {gis8 b gis'32( fis' e'16) r8 gis b gis'32( fis' e'16) r8} \\
+    {e,4 gis8 b gis,32( fis, e,16) r8 gis b}
+  >> |
+  <<
+    {gis8 b gis'32( fis' e'16) r8 gis b gis'32( fis' e'16) r8} \\
+    {gis,32( fis, e,16) r8 gis b gis,32( fis, e,16) r8 gis b }
+  >> |
+  <<{gis2 b\rest}\\{e,2 s}>>
+
   \bar "|."
 }
 
@@ -117,14 +121,14 @@ upperVoice = \fixed c {
       instrumentName = #"Nº 3"
       \mergeDifferentlyDottedOn
       \mergeDifferentlyHeadedOn
-%      \override StringNumber #'stencil = ##f
+      %      \override StringNumber #'stencil = ##f
     } <<
       \global
       \clef "treble_8"
       \tempo "Andante."
       \context Voice = "upperVoice" \upperVoice
     >>
-%{
+    %{
     % tabs are not completely developed
     \new TabStaff = "Guitar tabs" \with {
       restrainOpenStrings = ##t
@@ -133,7 +137,7 @@ upperVoice = \fixed c {
       \global
       \context TabVoice = "upperVoice" \upperVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

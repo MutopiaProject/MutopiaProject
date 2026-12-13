@@ -4,8 +4,8 @@
       \global \includeNotes "thesee-debut"
     >> \includeLyrics "paroles-debut"
     \newHaraKiriStaffB \withLyrics <<
-        \global \includeNotes "thesee-oenone"
-      >> \includeLyrics "paroles"
+      \global \includeNotes "thesee-oenone"
+    >> \includeLyrics "paroles"
     \new Staff << \global \includeNotes "basse" >>
   >>
   \layout { }

@@ -14,7 +14,8 @@
     >> \includeLyrics "paroles"
     \new Staff <<
       \instrumentName \markup { Basse continue }
-      \global \includeNotes "basse" >>
+      \global \includeNotes "basse"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 220 4) } }

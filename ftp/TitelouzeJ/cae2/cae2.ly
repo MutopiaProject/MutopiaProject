@@ -5,24 +5,24 @@
 % Written with the most secourable help of lyqi ! Try it !
 
 \header{
-     title = "Ad Cœnam"
-     mutopiatitle = "Ad Cœnam (2e verset)"
-     subtitle = "2e verset"
-     piece = ""
-     instrument = "Orgue - Organ"
-     composer = "Jean Titelouze (1563-1633)"
-     mutopiainstrument = "Organ"
-     mutopiacomposer = "TitelouzeJ"
-     style = "Baroque"
-     license = "CC0-1.0"
-     source = "Edition Schott 1869 - Alexandre Guilmant"
-     opus = ""
-     enteredby = "Gérard Gréco"
-     maintainer = "Gérard Gréco"
+  title = "Ad Cœnam"
+  mutopiatitle = "Ad Cœnam (2e verset)"
+  subtitle = "2e verset"
+  piece = ""
+  instrument = "Orgue - Organ"
+  composer = "Jean Titelouze (1563-1633)"
+  mutopiainstrument = "Organ"
+  mutopiacomposer = "TitelouzeJ"
+  style = "Baroque"
+  license = "CC0-1.0"
+  source = "Edition Schott 1869 - Alexandre Guilmant"
+  opus = ""
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
 
- footer = "Mutopia-2015/06/14-2015"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/14-2015"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 halsdown = { \stemDown \tieDown \slurDown }
@@ -36,7 +36,7 @@ global = {
 }
 
 ouah = \relative do' {
-  \global \halsup 
+  \global \halsup
   %  1 :
   \override MultiMeasureRest  #'staff-position = #+4 R1*8
   re4 re2 fa4
@@ -103,11 +103,11 @@ ouah = \relative do' {
   % 60 :
   do la sib la
   \once \override Script #'padding = # 1  fad1^\fermata \bar "|."
-  
+
 }
 
 ouahmidi = \relative do' {
-  \global \halsup 
+  \global \halsup
   %  1 :
   \override MultiMeasureRest  #'staff-position = #+4 R1*8
   re8 r8 re2 fa4
@@ -178,158 +178,158 @@ ouahmidi = \relative do' {
 
 meuh = \relative do' {
   \global \halsdown
-  %  1 : 
- la2\rest la4 la ~ |
-la sib la2 |
-sol4 do2 si4 |
-mi4 re8 do si4 do ~ |
-%  5 :
-do8 [re] mi do fa4 mi8 re | 
-do [la] re [do] si la sol4 |
-la si2 do4 |
-sol2 la4\rest do4 ~ |
-do sib la la ~ |
-% 10 :
-la sol \dotsDown la4. si?8 |
-do4 do4. \dotsNeutral re16 mi fa4 ~ |
-fa mi fa mi8 re |
-mi2 fa4. mi16 re |
-fa8 [sol] la [sol] fa [mi] re fa |
-% 15 :
-mi4 do fa mi8 re |
-fa4 mi re do |
-r4 re do fa ~ |
-fa mi la4. si8 |
-do4 si8 [la] sol [fa] mi sol ~ |
-% 20 :
-sol sol fa4 mi2 |
-re8 mi fad4 sol8 fa! mi re |
-do4. re8 mi fa re4 |
-sol la8 sol fa mi re4 |
-mi fa8 mi re4. mi8 |
-% 25 :
-fa [re] mi re dod4 re ~ |
-re8 [mi] do re si2 |
-do8 [mi] do re mi4 fa |
-mi re2 dod4 |
-re fa mi2 |
-% 30 :
-r2 la, |
-do4 si8 la sol mi fa4 |
-fa sib la8 [si!] do re |
-mi re \dotsDown do4. \dotsNeutral la8 re4~ |
-re8 [do] la si do re si4 |
-% 35 :
-do fa mi re8 do |
-si4 do2 sib4 |
-la fa sib8 [do!] re mi |
-fa2 r4 re |
-fa mi8 re do4. si8 |
-% 40 :
-la4 re2 do4 |
-r la do si8 la |
-sol4 do4 re8 [mi] fa mi |
-re do re4 do4 r |
-r do re4. do8 |
-% 45 :
-sib la re2 do8 re |
-mi [re] do si? la4 la'~ |
-la re,4. re8 dod4 |
-re8 do sib4 la4. si!8 |
-\dotsDown do4. \dotsNeutral re8 mi fa mi4 |
-% 50 :
-re2 r4 do |
-mi2 re4 sol~ |
-sol4. fa8 mi2 |
-r4 sol4 fad sol |
-la re,4. do8 do4~ |
-% 55 :
-do sib la8 si! do4 |
-la re do fa~ |
-fa mi do re |
-re la re8. do16 sib4~ |
-sib8 do re4 do8 [re] mi re |
-% 60 :
-do4 re2 dod4 |
-re1
+  %  1 :
+  la2\rest la4 la ~ |
+  la sib la2 |
+  sol4 do2 si4 |
+  mi4 re8 do si4 do ~ |
+  %  5 :
+  do8 [re] mi do fa4 mi8 re |
+  do [la] re [do] si la sol4 |
+  la si2 do4 |
+  sol2 la4\rest do4 ~ |
+  do sib la la ~ |
+  % 10 :
+  la sol \dotsDown la4. si?8 |
+  do4 do4. \dotsNeutral re16 mi fa4 ~ |
+  fa mi fa mi8 re |
+  mi2 fa4. mi16 re |
+  fa8 [sol] la [sol] fa [mi] re fa |
+  % 15 :
+  mi4 do fa mi8 re |
+  fa4 mi re do |
+  r4 re do fa ~ |
+  fa mi la4. si8 |
+  do4 si8 [la] sol [fa] mi sol ~ |
+  % 20 :
+  sol sol fa4 mi2 |
+  re8 mi fad4 sol8 fa! mi re |
+  do4. re8 mi fa re4 |
+  sol la8 sol fa mi re4 |
+  mi fa8 mi re4. mi8 |
+  % 25 :
+  fa [re] mi re dod4 re ~ |
+  re8 [mi] do re si2 |
+  do8 [mi] do re mi4 fa |
+  mi re2 dod4 |
+  re fa mi2 |
+  % 30 :
+  r2 la, |
+  do4 si8 la sol mi fa4 |
+  fa sib la8 [si!] do re |
+  mi re \dotsDown do4. \dotsNeutral la8 re4~ |
+  re8 [do] la si do re si4 |
+  % 35 :
+  do fa mi re8 do |
+  si4 do2 sib4 |
+  la fa sib8 [do!] re mi |
+  fa2 r4 re |
+  fa mi8 re do4. si8 |
+  % 40 :
+  la4 re2 do4 |
+  r la do si8 la |
+  sol4 do4 re8 [mi] fa mi |
+  re do re4 do4 r |
+  r do re4. do8 |
+  % 45 :
+  sib la re2 do8 re |
+  mi [re] do si? la4 la'~ |
+  la re,4. re8 dod4 |
+  re8 do sib4 la4. si!8 |
+  \dotsDown do4. \dotsNeutral re8 mi fa mi4 |
+  % 50 :
+  re2 r4 do |
+  mi2 re4 sol~ |
+  sol4. fa8 mi2 |
+  r4 sol4 fad sol |
+  la re,4. do8 do4~ |
+  % 55 :
+  do sib la8 si! do4 |
+  la re do fa~ |
+  fa mi do re |
+  re la re8. do16 sib4~ |
+  sib8 do re4 do8 [re] mi re |
+  % 60 :
+  do4 re2 dod4 |
+  re1
 }
 
 meuhmidi = \relative do' {
   \global \halsdown
-  %  1 : 
- la2\rest la8 r8 la4 ~ |
-la sib la2 |
-sol4 do2 si4 |
-mi4 re8 do si4 do ~ |
-%  5 :
-do8 [re] mi do fa4 mi8 re | 
-do [la] re [do] si la sol4 |
-la si2 do4 |
-sol2 la4\rest do4 ~ |
-do sib la la ~ |
-% 10 :
-la sol \dotsDown la4. si?8 |
-do8 r8 do4. \dotsNeutral re16 mi fa4 ~ |
-fa mi fa mi8 re |
-mi2 fa4. mi16 re |
-fa8 [sol] la [sol] fa [mi] re fa |
-% 15 :
-mi4 do fa mi8 re |
-fa4 mi re do |
-r4 re do fa ~ |
-fa mi la4. si8 |
-do4 si8 [la] sol [fa] mi sol ~ |
-% 20 :
-sol sol fa4 mi2 |
-re8 mi fad4 sol8 fa! mi re |
-do4. re8 mi fa re4 |
-sol la8 sol fa mi re4 |
-mi fa8 mi re4. mi8 |
-% 25 :
-fa [re] mi re dod4 re ~ |
-re8 [mi] do re si2 |
-do8 [mi] do re mi4 fa |
-mi re2 dod4 |
-re fa mi2 |
-% 30 :
-r2 la, |
-do4 si8 la sol mi fa8 r8 |
-fa4 sib la8 [si!] do re |
-mi re \dotsDown do4. \dotsNeutral la8 re4~ |
-re8 [do] la si do re si4 |
-% 35 :
-do fa mi re8 do |
-si4 do2 sib4 |
-la fa sib8 [do!] re mi |
-fa2 r4 re |
-fa mi8 re do4. si8 |
-% 40 :
-la4 re2 do4 |
-r la do si8 la |
-sol4 do4 re8 [mi] fa mi |
-re do re4 do4 r |
-r do re4. do8 |
-% 45 :
-sib la re2 do8 re |
-mi [re] do si? la4 la'~ |
-la re,4. re8 dod4 |
-re8 do sib4 la4. si!8 |
-\dotsDown do4. \dotsNeutral re8 mi fa mi4 |
-% 50 :
-re2 r4 do |
-mi2 re4 sol~ |
-sol4. fa8 mi2 |
-r4 sol4 fad sol |
-la re,4. do16 r16 do4~ |
-% 55 :
-do sib la8 si! do4 |
-la re do fa~ |
-fa mi do re |
-re la re8. do16 sib4~ |
-sib8 do re4 do8 [re] mi re |
-% 60 :
-do4 re2 dod4 |
-re1
+  %  1 :
+  la2\rest la8 r8 la4 ~ |
+  la sib la2 |
+  sol4 do2 si4 |
+  mi4 re8 do si4 do ~ |
+  %  5 :
+  do8 [re] mi do fa4 mi8 re |
+  do [la] re [do] si la sol4 |
+  la si2 do4 |
+  sol2 la4\rest do4 ~ |
+  do sib la la ~ |
+  % 10 :
+  la sol \dotsDown la4. si?8 |
+  do8 r8 do4. \dotsNeutral re16 mi fa4 ~ |
+  fa mi fa mi8 re |
+  mi2 fa4. mi16 re |
+  fa8 [sol] la [sol] fa [mi] re fa |
+  % 15 :
+  mi4 do fa mi8 re |
+  fa4 mi re do |
+  r4 re do fa ~ |
+  fa mi la4. si8 |
+  do4 si8 [la] sol [fa] mi sol ~ |
+  % 20 :
+  sol sol fa4 mi2 |
+  re8 mi fad4 sol8 fa! mi re |
+  do4. re8 mi fa re4 |
+  sol la8 sol fa mi re4 |
+  mi fa8 mi re4. mi8 |
+  % 25 :
+  fa [re] mi re dod4 re ~ |
+  re8 [mi] do re si2 |
+  do8 [mi] do re mi4 fa |
+  mi re2 dod4 |
+  re fa mi2 |
+  % 30 :
+  r2 la, |
+  do4 si8 la sol mi fa8 r8 |
+  fa4 sib la8 [si!] do re |
+  mi re \dotsDown do4. \dotsNeutral la8 re4~ |
+  re8 [do] la si do re si4 |
+  % 35 :
+  do fa mi re8 do |
+  si4 do2 sib4 |
+  la fa sib8 [do!] re mi |
+  fa2 r4 re |
+  fa mi8 re do4. si8 |
+  % 40 :
+  la4 re2 do4 |
+  r la do si8 la |
+  sol4 do4 re8 [mi] fa mi |
+  re do re4 do4 r |
+  r do re4. do8 |
+  % 45 :
+  sib la re2 do8 re |
+  mi [re] do si? la4 la'~ |
+  la re,4. re8 dod4 |
+  re8 do sib4 la4. si!8 |
+  \dotsDown do4. \dotsNeutral re8 mi fa mi4 |
+  % 50 :
+  re2 r4 do |
+  mi2 re4 sol~ |
+  sol4. fa8 mi2 |
+  r4 sol4 fad sol |
+  la re,4. do16 r16 do4~ |
+  % 55 :
+  do sib la8 si! do4 |
+  la re do fa~ |
+  fa mi do re |
+  re la re8. do16 sib4~ |
+  sib8 do re4 do8 [re] mi re |
+  % 60 :
+  do4 re2 dod4 |
+  re1
 }
 
 miaou = \relative do {
@@ -647,7 +647,7 @@ coincoinmidi = \relative do {
 
 
 \score{
-  \new PianoStaff 
+  \new PianoStaff
   <<
     %\set PianoStaff.systemStartDelimiterHierarchy = #'(SystemStartBar (SystemStartBrace a b ))
 
@@ -655,12 +655,12 @@ coincoinmidi = \relative do {
       \ouah
       \meuh
     >>
-    
-    \new Staff = "basse" << 
-      \clef "bass" 
+
+    \new Staff = "basse" <<
+      \clef "bass"
       \miaou
       \coincoin
-      >>
+    >>
   >>
 
   \layout{
@@ -671,31 +671,30 @@ coincoinmidi = \relative do {
   \unfoldRepeats {
     <<
       \new Staff {
-      \set Staff.midiInstrument = "soprano sax"
-      \ouahmidi
-    }
-   %  \new Staff {
-   %   \set Staff.midiInstrument = "pan flute"
-   %   \ouahmidi
-   % }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \meuhmidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \miaoumidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "baritone sax"
-      \coincoinmidi
-    }
-    %\new Staff {
-    %  \set Staff.midiInstrument = "pan flute"
-    %  \coincoinmidi
-    %}
-  >>
+        \set Staff.midiInstrument = "soprano sax"
+        \ouahmidi
+      }
+      %  \new Staff {
+      %   \set Staff.midiInstrument = "pan flute"
+      %   \ouahmidi
+      % }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \meuhmidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \miaoumidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "baritone sax"
+        \coincoinmidi
+      }
+      %\new Staff {
+      %  \set Staff.midiInstrument = "pan flute"
+      %  \coincoinmidi
+      %}
+    >>
   }
   \midi{\tempo 4 = 110}
 }
-  

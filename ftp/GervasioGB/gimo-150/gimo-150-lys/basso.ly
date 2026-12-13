@@ -19,6 +19,3 @@ Instrument = "Basso"
   \context Staff \IIIBasso
   \header {piece = "Allegro alla Prussiana" }
 }
-
-
-

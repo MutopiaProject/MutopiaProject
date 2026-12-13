@@ -5,7 +5,7 @@
   >>
   \header {
     entree = "PREMIÈRE ENTRÉE."
-    entreeTexte = \markup \justify { 
+    entreeTexte = \markup \justify {
       Une fripière couverte d'habits de masques fait la première entrée
       et commande à la servante de porter les habits derrière la toile
       pour habiller les balladins.

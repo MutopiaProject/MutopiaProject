@@ -5,18 +5,18 @@
 \include "violoncelli.ly"
 
 \score {
-    << 
-      \context Staff = violoncelli \with {
-        midiInstrument = #"cello"
-        instrumentName = \markup {
-          \center-column { "Violoncelli" \line{ "(con sordini)" } }
-        }
-        shortInstrumentName = #"Vc."
-      } <<
-        \clef "bass"
-        \partcombine \violoncelliI \violoncelliII \violoncelliIII
-      >>
+  <<
+    \context Staff = violoncelli \with {
+      midiInstrument = #"cello"
+      instrumentName = \markup {
+        \center-column { "Violoncelli" \line{ "(con sordini)" } }
+      }
+      shortInstrumentName = #"Vc."
+    } <<
+      \clef "bass"
+      \partcombine \violoncelliI \violoncelliII \violoncelliIII
     >>
-\include "paper.ly"
-\include "midi.ly"
+  >>
+  \include "paper.ly"
+  \include "midi.ly"
 }

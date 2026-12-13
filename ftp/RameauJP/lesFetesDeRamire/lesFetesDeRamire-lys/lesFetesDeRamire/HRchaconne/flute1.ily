@@ -70,4 +70,4 @@ re''4 la''2 ~ |
 la''4 sol''2 ~|
 sol''4. la''8 fa''4 |
 mi'' mi''4. re''8 |
-re''4 
+re''4

@@ -25,4 +25,4 @@ sol'2 sol'2 sol'2 |
 do''1 do''2 |
 si'2 la'4. si'8 do''4. re''8 |
 si'1 -\prall |
-si'1 ~ si'2. 
+si'1 ~ si'2.

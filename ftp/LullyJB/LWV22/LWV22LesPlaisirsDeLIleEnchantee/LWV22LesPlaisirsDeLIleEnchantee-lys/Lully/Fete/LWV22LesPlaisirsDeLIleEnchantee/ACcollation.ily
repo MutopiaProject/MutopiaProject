@@ -70,7 +70,7 @@
     mais ce qui était plus surprenant, c’est qu’on la voyait portée en
     l’air, sans que l’artifice qui la faisait mouvoir, se pût
     découvrir à la vue.
- }
+  }
   \paragraph {
     Vingt autres personnes les suivaient, portant des viandes de la
     ménagerie de Pan, et de la chasse de Diane.  Dix-huit pages du Roi
@@ -188,7 +188,7 @@
   }
   \paragraph {
     De l’autre côté, étaient assises :
-  } 
+  }
   \column-lines {
     \fill-line { \line \large { La Reine } }
     \line { \hspace #50 Madame de Carignan }

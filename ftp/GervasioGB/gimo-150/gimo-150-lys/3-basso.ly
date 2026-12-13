@@ -4,7 +4,7 @@ IIIBasso =  \relative c {
   \clef "bass"
   \key d\major
   \time 6/8
-%page 6
+  %page 6
   d4. d |
   d d |
   d a |
@@ -41,6 +41,6 @@ IIIBasso =  \relative c {
   %44
   g gis | a cis, | d g, | a a |
   %48
-  d d | d d | d2. 
+  d d | d d | d2.
   \bar "|."
 }

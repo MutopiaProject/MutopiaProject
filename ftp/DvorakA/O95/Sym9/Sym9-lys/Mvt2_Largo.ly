@@ -30,8 +30,8 @@
         shortInstrumentName = #"Fl"
       } \partcombine \fluteImL \fluteIImL
       \new Staff \with {
-        instrumentName = \markup\center-column{ 
-          "Oboe I II" "English Horn" 
+        instrumentName = \markup\center-column{
+          "Oboe I II" "English Horn"
         }
         shortInstrumentName = #"Ob"
       } \partcombine \oboeImL \oboeIImL
@@ -131,12 +131,12 @@
   \keepWithTag #'score \killCues  <<
     \new Devnull \conductormL
     \new Staff="flute" \with {
-      midiInstrument = #"flute" 
+      midiInstrument = #"flute"
       midiMinimumVolume = #0.1
       midiMaximumVolume = #0.7
     } << \fluteImL \fluteIImL >>
     \new Staff="oboe" \with {
-      midiInstrument = #"oboe" 
+      midiInstrument = #"oboe"
       midiMinimumVolume = #0.2
       midiMaximumVolume = #0.7
     } << \oboeImL \oboeIImL >>

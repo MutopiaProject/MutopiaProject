@@ -1,11 +1,11 @@
 \version "2.11.48"
 
 \paper {
-    page-top-space = #0.0
-    %indent = 0.0
-    line-width = 18.0\cm
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  page-top-space = #0.0
+  %indent = 0.0
+  line-width = 18.0\cm
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 % #(set-default-paper-size "a4")
@@ -13,29 +13,30 @@
 #(set-global-staff-size 19)
 
 \header {
-        title = "Suite BWV 1006a"
-        subtitle = "\"Nach der Partita III für Violine BWV 1006\""
-        piece = "7. Gigue"
-        mutopiatitle = "BWV 1006a - Gigue"
-        composer = "Johann Sebastian Bach (1685-1750)"
-        mutopiacomposer = "BachJS"
-        opus = "BWV 1006a"
-        mutopiainstrument = "Piano"
-		comment = "For no particular instrument"
-        style = "Baroque"
-        source = "Bach-Gesellschaft Edition 1879 Band 42"
-        license = "CC-BY-SA-4.0"
-        maintainer = "Hajo Dezelski"
-		maintainerWeb = "http://www.roxele.de/"
-        maintainerEmail = "dl1sdz (at) gmail.com"
-	
- footer = "Mutopia-2008/07/17-1484"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  title = "Suite BWV 1006a"
+  subtitle = "\"Nach der Partita III für Violine BWV 1006\""
+  piece = "7. Gigue"
+  mutopiatitle = "BWV 1006a - Gigue"
+  composer = "Johann Sebastian Bach (1685-1750)"
+  mutopiacomposer = "BachJS"
+  opus = "BWV 1006a"
+  mutopiainstrument = "Piano"
+  comment = "For no particular instrument"
+  style = "Baroque"
+  source = "Bach-Gesellschaft Edition 1879 Band 42"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Hajo Dezelski"
+  maintainerWeb = "http://www.roxele.de/"
+  maintainerEmail = "dl1sdz (at) gmail.com"
+
+  footer = "Mutopia-2008/07/17-1484"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 soprano =  \relative b' {
-	\repeat volta 2 { % begin repeat
-		\partial 8 b8_\markup { (f) }  | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 b8_\markup { (f) }  | % 0
     gis8 [(e) b ] s4. | % 1
     dis16 [ (e fis8) fis ] s4. | % 2
     s1*6/8 | % 3
@@ -53,11 +54,12 @@ soprano =  \relative b' {
     r16  e[ (dis cis b ais) ] fis'8 [ e16 dis cis dis ] | % 15
     b4. b4 s8 | % 16
 
-	} % end repeat
-	
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 fis'8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 fis'8 | %
     dis8 [ b fis16 gis ] a [ b cis dis e fis ] | % 17
     gis16 [ (a b8) b ] d,16 [ (cis d8) b' ] | % 18
     eis,,16 [ fis gis a b d ] cis [ dis eis fis gis b ]  | % 19
@@ -75,12 +77,13 @@ soprano =  \relative b' {
     r16  a [(gis fis e dis) ] <e b'>8 [ a16 gis <dis fis> gis ] | % 31
     e4. <gis, b e>4 s8 \bar "|." % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 bassOne =  \relative e {
-	\repeat volta 2 { % begin repeat
- 	\partial 8 s8 | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 s8 | % 0
     s4. e16 [ fis gis a b cis ] | % 1
     s4. a16 [ (gis a8) fis' ] | % 2
     b,,16 [ cis dis e fis gis ] a [ gis a cis b a ] | % 3
@@ -90,22 +93,24 @@ bassOne =  \relative e {
     s2.*4 | % 10
     fis,16 [ cis' b cis dis b ] s4. | % 11
     s2.*4 | % 15
-	s4. <dis, fis>4 s8
-	} % end repeat
-	
+    s4. <dis, fis>4 s8
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 s8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 s8 | %
     s2.*14 | % 31
     s4. b'8 s4 | % 31
     s2. \bar "|." % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 bassTwo =  \relative e, {
-	\repeat volta 2 { % begin repeat
- 	\partial 8 r8 | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 r8 | % 0
     e4 r8 gis4 r8  | % 1
     fis4 r8 e4 r8 | % 2
     dis4 r8 b4 r8 | % 3
@@ -118,16 +123,17 @@ bassTwo =  \relative e, {
     b8 [ b b ] cis [ e gis ]  | % 10
     ais8 [ dis b ] cis4 r8  | % 11
     e8 [ cis e ] fis [ ais b ]  | % 12
-	cis16 [ ( b cis8) cis] cis,16 [ e gis e cis e ] | % 13
+    cis16 [ ( b cis8) cis] cis,16 [ e gis e cis e ] | % 13
     fis,4 r8 ais16 [ cis e cis ais cis ] | % 14
     dis,4 r8 dis'8 [ e fis ] | % 15
     b,8 [ fis16 e dis cis ] b4 s8 | % 16
 
-	} % end repeat
-	
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 r8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 r8 | %
     b'4 r8 b,4 r8 | % 17
     e4 r8 gis4 r8 | % 18
     b4 r8 eis4 r8  | % 19
@@ -145,7 +151,7 @@ bassTwo =  \relative e, {
     gis,4 r8  gis'8 [ a b ] | % 31
     e,8 [ b16 a gis fis ] e4 s8 \bar "|." % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 
@@ -154,12 +160,12 @@ bass = << \bassOne \\ \bassTwo >>
 % The score definition
 
 \score {
-        \new PianoStaff <<
-           \set PianoStaff.instrumentName = "Clavier  "
-		   \set PianoStaff.midiInstrument = "harpsichord"
-           \new Staff = "upper"  { \clef treble \key e \major \time 6/8 \soprano  }
-           \new Staff = "lower"  { \clef bass \key e \major \time 6/8 \bass }
-     >>
-	\layout { }
- 	 \midi { }
+  \new PianoStaff <<
+    \set PianoStaff.instrumentName = "Clavier  "
+    \set PianoStaff.midiInstrument = "harpsichord"
+    \new Staff = "upper"  { \clef treble \key e \major \time 6/8 \soprano  }
+    \new Staff = "lower"  { \clef bass \key e \major \time 6/8 \bass }
+  >>
+  \layout { }
+  \midi { }
 }

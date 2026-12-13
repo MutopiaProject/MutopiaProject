@@ -107,7 +107,7 @@ SgMdFagottoI = \relative c' {
   b4-. c!2-> \partcombineAutomatic r4
   f,2-> \ff f->
   fis8 r \times 2/3 {\once \override Hairpin #'rotation = #'(6 0.6 0) a,8 ( \< c ees}
-    \times 2/3 {fis! a c \!} ees8. ) [ees16-.]
+  \times 2/3 {fis! a c \!} ees8. ) [ees16-.]
   c4-. r a-. r
   R1
   g2-> \ff g->
@@ -349,11 +349,11 @@ SgMdFagottoI = \relative c' {
   \poly {
     \tweak #'X-offset #2.2 e1-^ (
     e'2 )
- }
+  }
   {
     e,1-^ ~
     \stemUp e2
- }
+  }
   \notifyNoteCollision
   \set Staff.soloText = #"1."
   %	ees2->
@@ -510,11 +510,13 @@ SgMdFagottoII = \relative c {
   \polyNeutral {<<{gis,2 ( a  bes2 d,)}{\hairpinToBarLineFalse s2 \p s \< s16 \bindDynamics s \> s8 s4  s2 \!}>>}
   {
     \override DynamicLineSpanner #'avoid-slur = #'inside \override DynamicLineSpanner #'outside-staff-priority = ##f
-    s1 \override DynamicText #'X-offset = #0.6 s \fz}
+    s1 \override DynamicText #'X-offset = #0.6 s \fz
+  }
   \polyNeutral {<<{gis2 ( a4 bes b2 d, )}{\hairpinToBarLineFalse s2 \p s4 \< s8 s \bindDynamics s8 \> s8 s4  s2 \!}>>}
   {
     \override DynamicLineSpanner #'avoid-slur = #'inside \override DynamicLineSpanner #'outside-staff-priority = ##f
-    s1 \override DynamicText #'X-offset = #0.6 s \fz}
+    s1 \override DynamicText #'X-offset = #0.6 s \fz
+  }
   \partcombineUnisono
   a'2 \p \< ( bes!4 b ) \bindDynamics
   c2 \f \> ( d, ) \p
@@ -557,7 +559,7 @@ SgMdFagottoII = \relative c {
   b4-. c!2-> r4
   f,,2-> \ff f->
   fis8 r \times 2/3 {\once \override Hairpin #'rotation = #'(6 0.6 0) a ( \< c ees} \times 2/3 {fis! a c \!} ees8. )
-     [ees16-.]
+  [ees16-.]
   c4-. r a-. r
   R1
   g,2-> \ff g->
@@ -648,7 +650,7 @@ SgMdFagottoII = \relative c {
   r4 ges'! \pp ( f ees
   des ) r r2
   \repeat unfold 6 R1
-   r4 g! \pp (fis e
+  r4 g! \pp (fis e
   d4 )r r2
   \repeat unfold 16 R1
   r2 \once \override Voice.DynamicText #'extra-offset = #'(-2.5 . 2) b'!8 \f b, b r
@@ -837,7 +839,7 @@ SgMdFagottoII = \relative c {
   \mark \default
   a1 \aII ~
   a1 ~
-  a1 ~ 
+  a1 ~
   \repeat unfold 2 {a1 ~}
   a1
   r4 ees''8 \aII \aIIP \ff ees a,4 c8 c
@@ -910,4 +912,3 @@ voiceSgMdFagottoIAII = \new Voice {
   \clef bass
   \partcombine \SgMdFagottoI \SgMdFagottoII
 }
-

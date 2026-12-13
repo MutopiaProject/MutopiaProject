@@ -47,4 +47,3 @@ koppFiftyFour = \relative c'
   c( g) c e g( c,) e g c( g) c e |
   c4 c, r | \bar "|."
 }
-

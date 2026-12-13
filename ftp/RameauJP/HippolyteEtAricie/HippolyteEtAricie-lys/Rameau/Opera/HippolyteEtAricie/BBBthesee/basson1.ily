@@ -13,4 +13,4 @@ sol'2 r |
 R1 |
 sol'2 r |
 sol'2. sol'8 fad' |
-\appoggiatura fad' sol'2 -\prall 
+\appoggiatura fad' sol'2 -\prall

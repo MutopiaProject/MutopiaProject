@@ -3,15 +3,15 @@
 %#(set-default-paper-size "letter")
 #(set-global-staff-size 18)
 #(define set-script-property (lambda (script property value)
-   (append! (cdr (assoc script default-script-alist))
-      (list (cons property value)))))
+                               (append! (cdr (assoc script default-script-alist))
+                                        (list (cons property value)))))
 #(set-script-property "prall" 'avoid-slur 'outside)
 
 global = {
-   \key c \minor
-   \time 3/4
-   \set tupletSpannerDuration = #(ly:make-moment 1 8)
-   \override TupletBracket  #'bracket-visibility = #'if-no-beam
+  \key c \minor
+  \time 3/4
+  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \override TupletBracket  #'bracket-visibility = #'if-no-beam
 }
 
 adjustSlash = { \once \override TextScript #'extra-offset = #'( -2 . 5 ) }
@@ -37,25 +37,25 @@ showBrackets = { \override TupletBracket #'bracket-visibility = ##t }
 % showTripletNumber = { \set tupletNumberFormatFunction = #denominator-tuplet-formatter }
 
 triolen = {
-   #(override-auto-beam-setting '(end * * * *) 1 8)
-   #(override-auto-beam-setting '(end * * * *) 2 8)
-   #(override-auto-beam-setting '(end * * * *) 3 8)
-   #(override-auto-beam-setting '(end * * * *) 4 8)
-   #(override-auto-beam-setting '(end * * * *) 5 8)
-   #(override-auto-beam-setting '(end * * * *) 6 8)
-   #(override-auto-beam-setting '(end * * * *) 7 8)
-   #(override-auto-beam-setting '(end * * * *) 8 8)
+  #(override-auto-beam-setting '(end * * * *) 1 8)
+  #(override-auto-beam-setting '(end * * * *) 2 8)
+  #(override-auto-beam-setting '(end * * * *) 3 8)
+  #(override-auto-beam-setting '(end * * * *) 4 8)
+  #(override-auto-beam-setting '(end * * * *) 5 8)
+  #(override-auto-beam-setting '(end * * * *) 6 8)
+  #(override-auto-beam-setting '(end * * * *) 7 8)
+  #(override-auto-beam-setting '(end * * * *) 8 8)
 }
 
 duolen = {
-   #(revert-auto-beam-setting '(end * * * *) 1 8)
-   #(revert-auto-beam-setting '(end * * * *) 2 8)
-   #(revert-auto-beam-setting '(end * * * *) 3 8)
-   #(revert-auto-beam-setting '(end * * * *) 4 8)
-   #(revert-auto-beam-setting '(end * * * *) 5 8)
-   #(revert-auto-beam-setting '(end * * * *) 6 8)
-   #(revert-auto-beam-setting '(end * * * *) 7 8)
-   #(revert-auto-beam-setting '(end * * * *) 8 8)
+  #(revert-auto-beam-setting '(end * * * *) 1 8)
+  #(revert-auto-beam-setting '(end * * * *) 2 8)
+  #(revert-auto-beam-setting '(end * * * *) 3 8)
+  #(revert-auto-beam-setting '(end * * * *) 4 8)
+  #(revert-auto-beam-setting '(end * * * *) 5 8)
+  #(revert-auto-beam-setting '(end * * * *) 6 8)
+  #(revert-auto-beam-setting '(end * * * *) 7 8)
+  #(revert-auto-beam-setting '(end * * * *) 8 8)
 }
 
 % The following function (copied straight from the Lilypond
@@ -87,4 +87,3 @@ eyeglasses = \markup {
   \with-dimensions #'(0 . 4.4) #'(0 . 2.5)
   \postscript #eyeglassesps
 }
-

@@ -24,11 +24,11 @@ SgMaVioloncello =
 
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 6 8)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 6 8)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoI
 
@@ -51,7 +51,7 @@ SgMaVioloncello =
   c2.:32 \fpp
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
   c:
   c:
   c:
@@ -64,12 +64,12 @@ SgMaVioloncello =
   <<{ ees,4.-> ^\markup {\lower #0.7 \tiny \natural}}{s4 \startTrillSpan s16 s \stopTrillSpan}>>
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.6
+  \override DynamicLineSpanner #'staff-padding = #2.6
 
   \leftDynamic d16 ^\Marcato ees d \< fis a g fis a d r <g, d' bes'>8 \arpeggio \ff
 
   \tag #'partScore
-    \noPageTurn
+  \noPageTurn
 
   r4 r8 \poly {
     ees'4.->
@@ -84,12 +84,12 @@ SgMaVioloncello =
   r8 r \!
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 6/8
 
   \tag #'partScore
-    \noPageTurn
+  \noPageTurn
 
   r4 r8 g'4.-> \ff
   f-> b, \ff
@@ -102,7 +102,7 @@ SgMaVioloncello =
   }
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   r4 r8 r4 a16 \f fis
 
@@ -113,7 +113,7 @@ SgMaVioloncello =
   d \f ( bes g ) d ( bes g )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   cis4. \fz ( cis,4 ) e'16 cis
   f d d'4-> \fz g,16 e e'4-> \fz
@@ -144,7 +144,7 @@ SgMaVioloncello =
   a aes-. g-. fis-. g-. f-.
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   ees4.-> \fz d-> \fz
 
@@ -157,7 +157,7 @@ SgMaVioloncello =
   d8 ) \! r r r4 r8
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default    % Mark B - mesure 42
 
@@ -166,14 +166,14 @@ SgMaVioloncello =
   g4. ~ g
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.7
+  \override DynamicLineSpanner #'staff-padding = #2.7
 
   f16 ( bes f' bes, \< f' bes, f' bes, f'bes, aes bes \! )
   <<{g4. des'4 bes8}{s8 \mf \bindDynamics s4 \< s s16 s \!}>>
   aes4-> \f r8 aes'4-> r8
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   aes,4 r8 ces'16 \fz ces r8 r
   bes,4->r8 bes'4-> r8
@@ -182,7 +182,7 @@ SgMaVioloncello =
   cis-> a8 r r|
   R1 * 6/8
   \tag #'partScore
-    \pageTurn
+  \pageTurn
 
   \mark \default    % Mark C - mesure 54
 
@@ -198,7 +198,7 @@ SgMaVioloncello =
   R1 * 6/8 * 2
   r8. ees'16-. \pp c8-. ges'4. ( ~
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #4.0
+  \override DynamicLineSpanner #'staff-padding = #4.0
   ges \< ees ) d! ( c ) \!
   <<{bes ( cis, )}{s4 \fz \> s4 s8 s8 \!}>>
   <<{d4. ( ees )}{s4\pp -\tweak #'minimum-length #9 \< s4 s8 s8 \!}>>
@@ -214,10 +214,10 @@ SgMaVioloncello =
   f8 \pp r r r f' \Pizz r
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIRit
 
   R1 * 6/8
@@ -225,7 +225,7 @@ SgMaVioloncello =
   \TempoIinTempo
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-3
+  \once \override Score.RehearsalMark #'X-offset = #-3
 
   \mark \default    % Mark D - mesure 73
   r8 bes \pp f r c' bes
@@ -242,14 +242,14 @@ SgMaVioloncello =
   r bes \pp \Pizz f r c' bes
   r f' d r c ees
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #4.0
+  \override DynamicLineSpanner #'staff-padding = #4.0
   r \< ees d r ees d
   r ees <<{r8}{s16 s16 \!}>> \once \override Voice.TextScript #'X-offset = #-5.4
   c,16 \Arco \fp \> ( g' c ees g bes \! )
   f8 \pp ( c f, c' f c )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   c,16 ( g' c ees g bes ) f8 ( c f, )
   \tag #'partScore {
@@ -264,7 +264,7 @@ SgMaVioloncello =
 
   \mark \default    % Mark E - mesure 93
 
-  r8 
+  r8
 
   \tag #'partScore {
     \once \override Voice.TextScript #'X-offset = #-5.4 \rightDynamic <b d> \Pizz \bracketedP
@@ -287,7 +287,7 @@ SgMaVioloncello =
   ges8 \Arco \f r r r4 r8
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.5
+  \override DynamicLineSpanner #'staff-padding = #3.5
 
   <<{ees4. ( c )}{s4 \p s \< s8 s \!}>>
   a4. \f \> ( ges4. ) \!
@@ -305,7 +305,7 @@ SgMaVioloncello =
   ees4. \! ~ ees8 r r
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 6/8 * 2
   ees'16 \pp ( \< f ees f ees f ) ees ( f ees f ees c ) \!
@@ -315,13 +315,13 @@ SgMaVioloncello =
   d, 4 \dim ( bes'8 ees,4 bes'8 )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #4.0
+  \override DynamicLineSpanner #'staff-padding = #4.0
 
   <<{des,4 ( bes'8 ees,4 bes'8 \! )}{s4. \p \> s8 s8 s16 s16 \!}>>
   des4. \pp ( ees )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default    % Mark F - mesure 113
 
@@ -332,12 +332,12 @@ SgMaVioloncello =
   e'4-| \< e,-| e,-| \!
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #4.0
+  \override DynamicLineSpanner #'staff-padding = #4.0
 
   \times 2/3 {f16 ( \mf ([bes d!]} f8 ) r f-> f,16 f f8
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \times 2/3 {f16 ([bes d]} f8 ) r f-> \< f,16 f f8 \!
   \times 2/3 {f16 \cresc ([bes d])} f16-. r \times 2/3 {f16 ([bes d])} f8 \! r r
@@ -364,7 +364,7 @@ SgMaVioloncello =
   g8-> r16 c-| bes-| c-| a8-| r16 a'-| \< g-| a-| \!
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #2
+  \once \override Score.RehearsalMark #'X-offset = #2
 
   \mark \default    % Mark H - mesure 139
 
@@ -511,7 +511,7 @@ SgMaVioloncello =
   r <b, d> \pp <g' b> <b d> r r
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
 
   bes, \Arco \f r r r d16 \fz \> ( bes g bes ) \!
   <<{g'4. ( e )}{s4 \p s \< s8 s \!}>>
@@ -591,7 +591,7 @@ SgMaVioloncello =
   <bes,! gis'>2.:32
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default    % Mark N - mesure 266
 
@@ -599,17 +599,17 @@ SgMaVioloncello =
   f4.: f8 r r
 
   \tag #'partScore
-    \noBreak
-  
+  \noBreak
+
   \TempoIPaPAcc
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #18
+  \once \override MultiMeasureRest #'minimum-length = #18
 
   R1 * 6/8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   r4 r8 r4 f16-. \ff a-.
   d8-> f, a d-> f, a
@@ -677,9 +677,9 @@ voiceSgMaVioloncello = \new Voice {
   \time 6/8
   \set Staff.instrumentName = \markup {\fontsize #3 "Violoncelli"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
-  \elseTag #'partScore 
-    \set Staff.shortInstrumentName = "Vlc."
+  \set Staff.shortInstrumentName = ""
+  \elseTag #'partScore
+  \set Staff.shortInstrumentName = "Vlc."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef bass

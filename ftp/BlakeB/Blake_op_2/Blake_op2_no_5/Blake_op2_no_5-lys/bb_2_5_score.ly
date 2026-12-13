@@ -42,8 +42,8 @@
     \midi {
       \tempo 4 = 110
       \context {
-	\Voice
-	\remove "Dynamic_performer"
+        \Voice
+        \remove "Dynamic_performer"
       }
     }
   }
@@ -55,8 +55,8 @@
     \midi {
       \tempo 4 = 80
       \context {
-	\Voice
-	\remove "Dynamic_performer"
+        \Voice
+        \remove "Dynamic_performer"
       }
     }
   }

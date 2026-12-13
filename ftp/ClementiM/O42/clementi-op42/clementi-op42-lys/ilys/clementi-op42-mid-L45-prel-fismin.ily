@@ -3,12 +3,13 @@
 
 % LESSON XLIV. Prelude in F # Minor.
 
-\book {   \bookOutputName "clementi-op42-les45-prel-fismin"
+\book {
+  \bookOutputName "clementi-op42-les45-prel-fismin"
   \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \clef treble \global \LessonXLVUpperPrel }
-	  	  \new Staff = "lower" { \clef bass \global \LessonXLVLowerPrel }
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" { \clef treble \global \LessonXLVUpperPrel }
+      \new Staff = "lower" { \clef bass \global \LessonXLVLowerPrel }
+    >>
+    \midi { }
   }
 }

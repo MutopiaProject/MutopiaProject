@@ -148,4 +148,3 @@ bassMvtI = \relative c
   d,4 r8 a' d, a' d, a' |
   d, fis a fis d4 r |
 }
-

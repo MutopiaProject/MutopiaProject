@@ -28,4 +28,4 @@ re1 |
 sol,1 |
 re,1 |
 sol,1 |
-sol,2. 
+sol,2.

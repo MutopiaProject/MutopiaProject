@@ -3,13 +3,14 @@
 
 % LESSON XLVI.  March by Couperin.
 
-\book {   \bookOutputName "clementi-op42-les46-couperin-march"
+\book {
+  \bookOutputName "clementi-op42-les46-couperin-march"
   \score {
-	\unfoldRepeats %\articulate        ---------------------- articulate script challenged here  
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXLVIUpper
-		    \new Staff = "lower" \LessonXLVILower
-	  >>
-	  \midi { }
+    \unfoldRepeats %\articulate        ---------------------- articulate script challenged here
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXLVIUpper
+      \new Staff = "lower" \LessonXLVILower
+    >>
+    \midi { }
   }
 }

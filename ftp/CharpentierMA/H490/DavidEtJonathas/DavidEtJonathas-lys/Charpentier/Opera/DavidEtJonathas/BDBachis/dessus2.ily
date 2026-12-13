@@ -60,5 +60,3 @@ sol' sol'' la'' |
 re'' mi'' dod'' |
 fad'' mi''8 re'' dod''4 |
 re''2. |
-
-

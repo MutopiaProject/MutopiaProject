@@ -26,11 +26,11 @@ SgMdVioloncello =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIV
 
@@ -54,8 +54,10 @@ SgMdVioloncello =
   \poly {
     a1
     a2-- ( a-- )  \<
-    <<{a2.-- ( a4-- )}
-      {s8 \! \bindDynamics s  -\tweak #'minimum-length #5 \> s4 s s8 s \!}>>
+    <<
+      {a2.-- ( a4-- )}
+      {s8 \! \bindDynamics s  -\tweak #'minimum-length #5 \> s4 s s8 s \!}
+    >>
   }
   {
     d,2-- ( cis-- )
@@ -70,7 +72,7 @@ SgMdVioloncello =
   cis-. e-. e ( cis ) d-. f-. f ( d )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   e-. \fz cis'-. \> cis ( bes ) bes-. g-. \! g ( e )
   cis-. \< e-. e ( cis ) d-. f-. f ( d ) \!
@@ -78,7 +80,7 @@ SgMdVioloncello =
   r2 r4 \times 2/3 {a,8 \f ( d f}
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a4 ) r r2
   R1 * 5
@@ -89,7 +91,7 @@ SgMdVioloncello =
   aes2 g )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.5
+  \override DynamicLineSpanner #'staff-padding = #3.5
 
   gis2 ( \pp \< a?
   bes2 \fz -\tweak #'minimum-length #9 \> d, ) \p
@@ -101,7 +103,7 @@ SgMdVioloncello =
   a4 \ff r r2
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default
 
@@ -142,7 +144,7 @@ SgMdVioloncello =
   \TempoIVIT
 
   \tag  #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2
+  \once \override Score.RehearsalMark #'X-offset = #-2
 
   \mark \default
 
@@ -208,7 +210,7 @@ SgMdVioloncello =
     cis2 ( b4 a )
     gis4 ( fis8 e d'4-. ) d-.
   }
-    
+
   cis4 e, -\tweak #'extra-offset #'(0 . -1.5) \Pizz gis, e'
   a, e' b e
   fis, fis' cis e
@@ -291,7 +293,7 @@ SgMdVioloncello =
   }
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2.5
+  \once \override Score.RehearsalMark #'X-offset = #-2.5
 
   \mark \default
 
@@ -454,12 +456,12 @@ SgMdVioloncello =
   b2 \< ) fis' (
 
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
+  \noBreak  % Pour ne pas couper le spanner
 
   eis ) d! (
 
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
+  \noBreak  % Pour ne pas couper le spanner
 
   b2 ) a' (
   gis4 ) d, ( f!4 ) <<{a4 (}{s8 s \!}>>
@@ -486,8 +488,9 @@ SgMdVioloncello =
   a'4-. a,-. r a'-.
 
   \tag #'partScore {
-    <<{
-      \repeat unfold 12 {r4 a, r a'}
+    <<
+      {
+        \repeat unfold 12 {r4 a, r a'}
       }
       \new Voice
       {
@@ -495,7 +498,8 @@ SgMdVioloncello =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #1
         \repeat percent 12 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     \repeat unfold 12 {r4 a,-. r a'-.}
@@ -602,7 +606,7 @@ SgMdVioloncello =
   d4.-> f8 d4.-> f8
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.5
+  \override DynamicLineSpanner #'staff-padding = #1.5
 
   d1-^ \ffz ~
   <<{d1}{s4 \> s s s8 s \!}>>
@@ -610,7 +614,7 @@ SgMdVioloncello =
   d4.-> fis8 d4.-> fis8
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   d1-^ \ffz ~
   <<{d1}{s4 \> s s s8 s \!}>>
@@ -626,7 +630,7 @@ SgMdVioloncello =
   e,-^ \ffz
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default
 
@@ -710,9 +714,9 @@ voiceSgMdVioloncello = \new Voice {
   \time 2/2
   \set Staff.instrumentName = \markup {\fontsize #3 "Violoncelli"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vlc."
+  \set Staff.shortInstrumentName = "Vlc."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef bass

@@ -41,7 +41,7 @@ global = {
         %% 12
         \slurDown e''16 d''16 cis''16 e''16 ( d''16 )-\prall cis''16 d''8 cis''8 b'8 |
         ais'16 \clef treble fis''16 e''16 fis''16 b'16 fis''16 ( \oneVoice gis''16 ) gis''16 fis''16 gis''16 cis''16 gis''16 (|
-        ais''16 ) fis''16 gis''16 -\mordent ais''16 b''16 fis''16 
+        ais''16 ) fis''16 gis''16 -\mordent ais''16 b''16 fis''16
         %%
         e''16 ( d''16 ) d''16 ( cis''16 ) b'16 ( ais'16 )|
         \appoggiatura ais'8 b'8 r8 \voiceOne d''8 d''16 b'16 gis'16 b'16 e'16 b'16 |
@@ -107,8 +107,10 @@ global = {
         %% 29
         g'8 r b c' r cis' |
         dis'16 s16*5 r16 g8 fis16 ~ fis8 |
-        << \new Voice { s8 \voiceOne g16[ b16] ~ b8 ~ b4. }
-           { r16 a g8 ~ g ~ g4. } >>
+        <<
+          \new Voice { s8 \voiceOne g16[ b16] ~ b8 ~ b4. }
+          { r16 a g8 ~ g ~ g4. }
+        >>
       }
     >>
     \new Staff <<
@@ -214,4 +216,3 @@ global = {
   \layout { indent = 1.0\cm }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 52 4) } }
 }
-  

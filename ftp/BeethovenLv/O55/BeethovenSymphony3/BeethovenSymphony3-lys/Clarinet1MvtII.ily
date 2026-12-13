@@ -184,4 +184,3 @@ clarinetOneMvtII = \relative c''
   r8 d'4\sf\> d8 |
   a4.\p\fermata
 }
-

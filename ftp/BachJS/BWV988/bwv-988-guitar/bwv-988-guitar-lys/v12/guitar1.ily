@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarone = \relative c'' {
- \set Staff.instrumentName = "Gtr1 "
- \repeat volta 2 {
+guitarone = \relative c'' {
+  \set Staff.instrumentName = "Gtr1 "
+  \repeat volta 2 {
     r8 g16 [ fis ] g8 [ a16 b ] c16 [ b a g ] |  % 1
     d'16 [ a b cis ] d [ e fis g ] a8 r8 | % 2
     r8 g16 [ fis ] e16 [ d cis b ] a16 [ g fis g ] | % 3
@@ -18,11 +18,11 @@
     fis16 [ e fis g ] fis [ a g fis ] \TUpo e4 ~ | % 13
     e8 [ d' cis b ] a [ fis' ] | % 14
     g,4. fis8 e16 [ a g8 ~ ] | % 15
-    g8 [ fis16 e ] fis [ d'8 cis16 ] d8 r8 | % 16	
- }        
+    g8 [ fis16 e ] fis [ d'8 cis16 ] d8 r8 | % 16
+  }
 
-	
- \repeat volta 2 {
+
+  \repeat volta 2 {
     R1*3/4 | % 17
     r8 g,16 [ fis ] g8 [ a16 b ] c [ b a g ] | % 18
     g'4 ~ g16 [ fis a g ] fis [ g e8 ] | % 19
@@ -39,6 +39,5 @@
     b8 [ a b c ] d8. ^\mordent [ e16 ] | % 30
     d4 ~ d16 [ b c d ] e [ fis g a ] | % 31
     b16 [ g d b ] g8 r8 r4  | % 32
- }
+  }
 }
-

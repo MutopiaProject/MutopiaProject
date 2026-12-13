@@ -169,4 +169,3 @@ trumpetTwoMvtIV = \relative c'
   c8 r r4 |
   c4 r\fermata |
 }
-

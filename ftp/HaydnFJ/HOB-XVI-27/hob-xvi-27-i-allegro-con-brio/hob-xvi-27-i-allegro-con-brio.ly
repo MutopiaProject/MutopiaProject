@@ -18,8 +18,8 @@
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 
- footer = "Mutopia-2013/07/07-185"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/07/07-185"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 Global =  {\key g\major \time 2/4 \partial 8}
@@ -28,79 +28,79 @@ Bass = \clef bass
 
 MD =  \relative c' {
   \repeat volta 2 {
-  d8
+    d8
 
-   g8.\turn  a16 b8.\turn c16
-  d8 d d d
-  d e16 ( fis a g fis e
-   d8) d d d
+    g8.\turn  a16 b8.\turn c16
+    d8 d d d
+    d e16 ( fis a g fis e
+    d8) d d d
 
-  d e16 ( fis a g fis e
-   d8) g16 ( b a g fis e
-   d4) c\trill
-  d r8 g,
+    d e16 ( fis a g fis e
+    d8) g16 ( b a g fis e
+    d4) c\trill
+    d r8 g,
 
-  fis8\prall e d\prall c
-  b4 r8 \times 2/3 {e16 fis e}
-  d8 \times 2/3 {c16 d c} b8 \times 2/3 {a16 b a}
-  g4 r8 d'
+    fis8\prall e d\prall c
+    b4 r8 \times 2/3 {e16 fis e}
+    d8 \times 2/3 {c16 d c} b8 \times 2/3 {a16 b a}
+    g4 r8 d'
 
-  g16 ( fis) a ( g) b ( a) c ( b)
-  d8 d d d
-  d e16 ( fis a g fis e
-   d8) d d d
+    g16 ( fis) a ( g) b ( a) c ( b)
+    d8 d d d
+    d e16 ( fis a g fis e
+    d8) d d d
 
-  d g ( f  d)
-  dis4 ( e) ~
-  e8 g ( e  c)
-  cis4 ( d) ~
+    d g ( f  d)
+    dis4 ( e) ~
+    e8 g ( e  c)
+    cis4 ( d) ~
 
-  d8 b' a32 ( g16.) fis32 ( e16.)
-  d4 c8\prall ( b)
-  b16 ( c dis e d c b  a)
-  g4 ( fis8) a
+    d8 b' a32 ( g16.) fis32 ( e16.)
+    d4 c8\prall ( b)
+    b16 ( c dis e d c b  a)
+    g4 ( fis8) a
 
-  d4 g16 ( fis e  d)
-  d8 ( cis) r a
-  e'4 a16 ( g fis  e)
-  e8 ( fis) r a,
+    d4 g16 ( fis e  d)
+    d8 ( cis) r a
+    e'4 a16 ( g fis  e)
+    e8 ( fis) r a,
 
-  a16 ( a' g fis e d cis  d)
-  b8-| dis-| e-| fis-|
-  r16 g ( fis e d! cis b  cis)
-  a8-| cis-| d-| e-|
+    a16 ( a' g fis e d cis  d)
+    b8-| dis-| e-| fis-|
+    r16 g ( fis e d! cis b  cis)
+    a8-| cis-| d-| e-|
 
-  r16 fis ( e d cis b a  b)
-  g8-| b-| cis-| d-|
-  r16 e ( d cis b a b  g)
-  fis8 ( d') cis ( a')
+    r16 fis ( e d cis b a  b)
+    g8-| b-| cis-| d-|
+    r16 e ( d cis b a b  g)
+    fis8 ( d') cis ( a')
 
-  fis ( d) cis ( g)
-  fis ( d') cis-| a'-|
-  fis-| d-| cis-| g-|
-  fis ( d') c! ( a)
+    fis ( d) cis ( g)
+    fis ( d') cis-| a'-|
+    fis-| d-| cis-| g-|
+    fis ( d') c! ( a)
 
-  ais4 ( b8) b'16 ( g)
-  a ( fis) g ( e) fis ( d) e ( cis)
-   d8-| d'-| d-| d\turn (
-  cis) g!-| g-| g\turn (
+    ais4 ( b8) b'16 ( g)
+    a ( fis) g ( e) fis ( d) e ( cis)
+    d8-| d'-| d-| d\turn (
+    cis) g!-| g-| g\turn (
 
     fis) c!-| c-| c\turn (
-  b) ais'16 ( b a g fis e
-   d4) e\trill
-   d8 d'-| d-| d\turn (
+    b) ais'16 ( b a g fis e
+    d4) e\trill
+    d8 d'-| d-| d\turn (
 
-  cis) g!-| g-| g\turn (
-   fis  c!)-| c-| c\turn (
-  b) ais'16 ( b a g fis e )
-  d4 e\trill
+    cis) g!-| g-| g\turn (
+    fis  c!)-| c-| c\turn (
+    b) ais'16 ( b a g fis e )
+    d4 e\trill
 
-  fis16 ( d) d' ( a) b ( fis) g ( e)
-  d4 e\trill
-  d8 r <cis g'> r
-  <d fis> r <g, cis> r
+    fis16 ( d) d' ( a) b ( fis) g ( e)
+    d4 e\trill
+    d8 r <cis g'> r
+    <d fis> r <g, cis> r
 
-  <fis d'>4 r8
+    <fis d'>4 r8
   }
 
   d8-|
@@ -145,10 +145,10 @@ MD =  \relative c' {
   d8 d d d
   d8 e16 ( fis a g fis e
 
-   d8) d d d
+  d8) d d d
   d8 e16 ( fis a g fis e
-   d8) g16 ( b a g fis e
-   d4) c\trill
+  d8) g16 ( b a g fis e
+  d4) c\trill
 
   c8 ( b) r g
   fis\prall e d\prall c
@@ -195,17 +195,17 @@ MD =  \relative c' {
   d! ( b) c ( a) b ( g) a ( fis)
   g8-| g'-| g-|  g\turn (
 
-    fis) c!-| c-| c\turn (
-   b) f-| f-| f\turn (
+  fis) c!-| c-| c\turn (
+  b) f-| f-| f\turn (
   e) dis'16 (e d c b a
-   g4) a\trill
+  g4) a\trill
 
   g8-| g'-| g-|  g\turn (
-    fis) c!-| c-| c\turn (
+  fis) c!-| c-| c\turn (
   b) f-| f-| f\turn (
   e) dis'16 ( e d c b a
 
-   g4) a\trill
+  g4) a\trill
   b16 ( g) g' ( d) e ( b) c ( a)
   g4 a\trill
   g8 r <fis c'> r
@@ -213,7 +213,7 @@ MD =  \relative c' {
   <g b> r <c, fis> r
   <b d g>4 r8
   \bar "|."
-  }
+}
 
 MS =  \relative c' {
   r8
@@ -399,26 +399,26 @@ MS =  \relative c' {
 
   g, g' g, g' g, g' g, g'
   g,4 r8
-  }
+}
 
-\score { {
-\context PianoStaff <<
-  \set PianoStaff.midiInstrument = "harpsichord"
-  \context Staff = "up" <<\Global \Treble \context Voice=One \MD >>
-  \context Staff = "down" <<\Global \Bass \context Voice=Two \MS >>
->>
-}
-\layout {
-  \context {
-    \Staff
-    \override TupletBracket #'stencil = ##f
+\score {
+  {
+    \context PianoStaff <<
+      \set PianoStaff.midiInstrument = "harpsichord"
+      \context Staff = "up" <<\Global \Treble \context Voice=One \MD >>
+      \context Staff = "down" <<\Global \Bass \context Voice=Two \MS >>
+    >>
   }
-}
+  \layout {
+    \context {
+      \Staff
+      \override TupletBracket #'stencil = ##f
+    }
+  }
 
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 }
-

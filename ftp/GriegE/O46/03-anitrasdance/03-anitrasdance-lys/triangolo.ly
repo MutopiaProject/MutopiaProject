@@ -71,11 +71,13 @@ triangolo =  \relative c'' {
     c r r
     c r r
     c r r
-    R2.*2 }
+    R2.*2
+  }
   \alternative {
     {R2.}
-    {R2.*2
-     c2.:16\fermata c4 r r
+    {
+      R2.*2
+      c2.:16\fermata c4 r r
     }
   }
 }

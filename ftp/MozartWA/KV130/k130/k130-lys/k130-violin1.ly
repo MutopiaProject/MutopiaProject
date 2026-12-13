@@ -7,114 +7,114 @@
 \include "violin1-i.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Violino I" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Violino I"
 
-	\time 4/4
+    \time 4/4
 
-	\violinIFirstMov
-    >>
+    \violinIFirstMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 124
-    }
+  }
 
 
 
-    \header {
-	piece = "Allegro."
-    }
+  \header {
+    piece = "Allegro."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin1-ii.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Violino I" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Violino I"
 
-	\time 3/8
+    \time 3/8
 
-	\violinISecondMov
-    >>
+    \violinISecondMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 54
-    }
+  }
 
 
 
-    \header {
-	piece = "Andantino grazioso."
-    }
+  \header {
+    piece = "Andantino grazioso."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin1-iii.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Violino I" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Violino I"
 
-	\time 3/4
-	\partial 4
+    \time 3/4
+    \partial 4
 
-	\violinIThirdMov
-	\context Voice = "markings" { \markingsIII }
-	\context Voice=markingsBis { \markingsIIIbis }
-    >>
+    \violinIThirdMov
+    \context Voice = "markings" { \markingsIII }
+    \context Voice=markingsBis { \markingsIIIbis }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
 
-    \header {
-	piece = "MENUETTO."
-    }
+  \header {
+    piece = "MENUETTO."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "violin1-iv.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Violino I" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Violino I"
 
-	\time 4/4
+    \time 4/4
 
-	\violinIFourthMov
-    >>
+    \violinIFourthMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 180
-    }
+  }
 
 
 
-    \header {
-	piece = "Allegro molto."
-    }
+  \header {
+    piece = "Allegro molto."
+  }
 
-    \layout { }
+  \layout { }
 }

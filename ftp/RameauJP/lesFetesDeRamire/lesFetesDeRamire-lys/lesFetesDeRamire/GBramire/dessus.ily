@@ -3,10 +3,15 @@ mi''8*2/3 do'' re'' mi'' fa'' sol'' la'' si'' do''' sol'4 |
 R1 |
 sol''4 \appoggiatura fa''16 mi'' r r do''' do'''8*2/3( si'' la'' ) sol'' ( la'' fa'' )|
 \appoggiatura fa''8 mi''4 r8 r16 <<
-  { sol''16 sol''8*2/3 fa'' mi'' re'' mi'' do'' |
-    re'' fa'' mi'' re'' do'' si' re'' fa'' mi'' re'' do'' si' | }
-  \\ { fa''16 mi''8*2/3 re'' do'' do'' si' la' |
-       si' re'' do'' si' la' sol' si' re'' do'' si' la' sol' } >>
+  {
+    sol''16 sol''8*2/3 fa'' mi'' re'' mi'' do'' |
+    re'' fa'' mi'' re'' do'' si' re'' fa'' mi'' re'' do'' si' |
+  }
+  \\ {
+    fa''16 mi''8*2/3 re'' do'' do'' si' la' |
+    si' re'' do'' si' la' sol' si' re'' do'' si' la' sol'
+  }
+>>
 <mi' do''>8*2/3 do' mi' do'' mi'' sol'' re'' sol re' si' re'' fa'' |
 mi'' do' sol' do'' mi'' sol'' re'' sol re' si' re'' fa'' |
 mi'' re'' do'' do'4 r2 |

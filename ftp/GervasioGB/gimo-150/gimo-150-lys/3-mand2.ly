@@ -1,10 +1,10 @@
 \version "2.16.0"
 
 IIIMandII =  \relative c' {
-  \clef "treble"  
+  \clef "treble"
   \key d\major
   \time 6/8
-%page 20
+  %page 20
   d4. fis'8 g fis |
   fis e d fis g fis |
   fis g fis e d cis |
@@ -40,7 +40,7 @@ IIIMandII =  \relative c' {
   fis e dis fis e dis |
   %28
   e4. r4 r8 |
-%page 21
+  %page 21
   e4. cis8 d e |
   e4. cis8 d e |
   e d cis e d cis |

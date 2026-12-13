@@ -13,12 +13,12 @@ upperKeyb =   \relative c'' {
   %10
   | cis16 g'( fis eis fis d!) \tag #'played { cis8 b4~ } \tag #'printed { \appoggiatura cis8 b4.~ } b16_[ cis( b a gis fis)] gis( a b d cis b)
   | a16_[ eis( fis a d cis)] d a'32 fis
-           \tag #'played { e64 dis e dis e dis e dis e dis e dis }
-           \tag #'printed { \appoggiatura e8 dis8.\trill } 
-           cis32 dis e!16 fis,( gis b e dis!) e16 b'32 gis
-           \tag #'played { fis64 eis fis eis fis eis fis eis fis eis fis eis }
-           \tag #'printed { \appoggiatura fis8 eis8.\trill }
-           dis!32 eis
+  \tag #'played { e64 dis e dis e dis e dis e dis e dis }
+  \tag #'printed { \appoggiatura e8 dis8.\trill }
+  cis32 dis e!16 fis,( gis b e dis!) e16 b'32 gis
+  \tag #'played { fis64 eis fis eis fis eis fis eis fis eis fis eis }
+  \tag #'printed { \appoggiatura fis8 eis8.\trill }
+  dis!32 eis
   | fis16 cis( fis gis a) gis b( a gis fis eis fis) \tag #'played { fis8 eis4 ~ } \tag #'printed { \appoggiatura fis8 eis4.~ } eis8. cis16 \appoggiatura d8 cis32 bis cis16
   | a'16( gis fis eis fis a dis, e fis bis, cis dis) a(_[ gis a fis gis) cis] bis( e dis! fis e dis)
   | gis16 cis,( bis cis fis dis) e( cis e dis cis bis!) \tag #'played { bis16 cis16~cis4~ } \tag #'printed { \appoggiatura bis8 cis4.~ } cis16 gis( a b cis d!)

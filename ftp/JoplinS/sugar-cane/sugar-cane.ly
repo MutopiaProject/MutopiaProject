@@ -26,30 +26,30 @@
   maintainer = "Daniel Škarda"
   maintainerEmail = "0rfelyus@ucw.cz"
 
-% This file is maintained using GNU Arch (http://www.gnuarch.org):
-%
-%  Archive and version: 0rfelyus@hobitin.ucw.cz--2004-music/joplin-sugar-cane--main--1.0
-%  ArchiveLocation:     http://www.ucw.cz/~0rfelyus/{archives}/0rfelyus@hobitin.ucw.cz--2004-music
-% Changes:
-%
-%  Oct 21 2004
-%
-%   serious errors:
-%	RH 17, 50: <f a> => <f a,> !!!!
-%
-%   accidentals - use ! to force all  accidentals which were present in original typeset
-%	RH: 8, 46, 50, 60
-%	LH: 74
-%
-%   slurs:
-%	RH: 28
-%
-%   beams:
-%	LH: 16, 75
+  % This file is maintained using GNU Arch (http://www.gnuarch.org):
+  %
+  %  Archive and version: 0rfelyus@hobitin.ucw.cz--2004-music/joplin-sugar-cane--main--1.0
+  %  ArchiveLocation:     http://www.ucw.cz/~0rfelyus/{archives}/0rfelyus@hobitin.ucw.cz--2004-music
+  % Changes:
+  %
+  %  Oct 21 2004
+  %
+  %   serious errors:
+  %	RH 17, 50: <f a> => <f a,> !!!!
+  %
+  %   accidentals - use ! to force all  accidentals which were present in original typeset
+  %	RH: 8, 46, 50, 60
+  %	LH: 74
+  %
+  %   slurs:
+  %	RH: 28
+  %
+  %   beams:
+  %	LH: 16, 75
 
- footer = "Mutopia-2015/01/17-467"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/01/17-467"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \paper {
@@ -97,7 +97,7 @@ noStem = { \once \override Stem.transparent = ##t }
 % ---- Upper ... -----------------------------------------------------
 
 upper = \relative c'' {
-									% INTRO
+  % INTRO
   \clef treble
   \key bes \major
   \time 2/4
@@ -203,35 +203,51 @@ upper = \relative c'' {
   \repeat volta 2 {
     \key es \major
 
-    << { s8. \noStem as16 ~ as ( g f8 ) |
-	 s8. \noStem as16 ~ as ( g f fis ) | } \\
-       { <d bes'>8. <d as'>16 ~ d4 |
-	 <d bes'>8. <d as'>16 ~ d4 } >>
+    <<
+      {
+        s8. \noStem as16 ~ as ( g f8 ) |
+        s8. \noStem as16 ~ as ( g f fis ) |
+      } \\
+      {
+        <d bes'>8. <d as'>16 ~ d4 |
+        <d bes'>8. <d as'>16 ~ d4
+      }
+    >>
 
     \oBreak
 
-    << { g16 c g c g c g c |						%54 a
-	 c (f, fis g) ~ \noStem g8 s8 |
-	 s8. \noStem as16 ~ as ( g f8 ) |
-	 s8. \noStem as16 ~ as ( g f fis ) |
-	 g c g c g c g c } \\
-       {								%b
-	 es,8 [ ( d c d ) ] |
-	 es8. es16 ~ <es g>8 <cis bes'> |
-	 <d bes'>8. <d as'>16 ~ d4 |
-	 <d bes'>8. <d as'>16 ~ d4 |
-	 es8 [ ( d c d ) ]
-       } >>
+    <<
+      {
+        g16 c g c g c g c |						%54 a
+        c (f, fis g) ~ \noStem g8 s8 |
+        s8. \noStem as16 ~ as ( g f8 ) |
+        s8. \noStem as16 ~ as ( g f fis ) |
+        g c g c g c g c
+      } \\
+      {
+        %b
+        es,8 [ ( d c d ) ] |
+        es8. es16 ~ <es g>8 <cis bes'> |
+        <d bes'>8. <d as'>16 ~ d4 |
+        <d bes'>8. <d as'>16 ~ d4 |
+        es8 [ ( d c d ) ]
+      }
+    >>
 
     \oBreak
 
-    << { c'8. bes16 ~ \noStem bes8 s |					%59 a
-	 s8. \noStem bes!16 ~ bes16 ( as g8 ) |
-	 s8. \noStem bes16 ~ bes16 (as g c ) | } \\
-       { es,16 f fis g ~ <g bes>8 <f b> |				%b
-	 <e c'>8. <e bes'>16 ~ e4 |
-	 <e c'>8. <e bes'>16 ~ e4 |
-       } >>
+    <<
+      {
+        c'8. bes16 ~ \noStem bes8 s |					%59 a
+        s8. \noStem bes!16 ~ bes16 ( as g8 ) |
+        s8. \noStem bes16 ~ bes16 (as g c ) |
+      } \\
+      {
+        es,16 f fis g ~ <g bes>8 <f b> |				%b
+        <e c'>8. <e bes'>16 ~ e4 |
+        <e c'>8. <e bes'>16 ~ e4 |
+      }
+    >>
     r16 c' <f, f'> as c <g g'>8 as16 |
     <f f'> as c <g g'> ~ <g g'> <as c> <f f'>8 |
 
@@ -437,9 +453,9 @@ dynamics =  {
   \repeat volta 2 {
     s2 \f |								%19
     \repeat unfold 11 { s2 | }
-     s2 \mp |								%31
-     s2 |
-     s16 \< s8 s16 s16 s16 s8 \! |
+    s2 \mp |								%31
+    s2 |
+    s16 \< s8 s16 s16 s16 s8 \! |
   } \alternative {
     { s2 | }
     { s2 | }
@@ -447,8 +463,8 @@ dynamics =  {
   s2 \mf |								%36
   \repeat unfold 15 { s2 | }
   \repeat volta 2 {
-     s2 \mp |								%52
-     \repeat unfold 13 { s2 | }
+    s2 \mp |								%52
+    \repeat unfold 13 { s2 | }
   } \alternative {
     { s2 | s2 | }
     { s2 | s2 | }
@@ -479,12 +495,12 @@ dynamics =  {
 \score {
   \context PianoStaff <<
     \context Staff = "upper"      \applyMusic #unfold-repeats
-      \upper
+    \upper
     \context Dynamics = "dynamics"      \applyMusic #unfold-repeats
-      \dynamics
+    \dynamics
     \context Staff = "lower"      \applyMusic #unfold-repeats
-      \lower
-   >>
+    \lower
+  >>
 
   \midi {
     \tempo 4 = 100

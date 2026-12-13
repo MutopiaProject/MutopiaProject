@@ -14,10 +14,10 @@ piuP = \markup { \left-align \concat { \italic \bold "più " \dynamic p } }
 
 breatheFermata = {
   \once \override BreathingSign.text = \markup {
-  \combine
-  \musicglyph #"scripts.rcomma"
-  \raise #1
-  \musicglyph #"scripts.ufermata"
+    \combine
+    \musicglyph #"scripts.rcomma"
+    \raise #1
+    \musicglyph #"scripts.ufermata"
   }
   \breathe
 }
@@ -51,11 +51,11 @@ brokenHairpin = {
   \override Hairpin.after-line-breaking = ##t
 }
 spacerOne = { \hideNotes \shiftOff a,,8 \unHideNotes }
-timeSigParenth = \once \override Staff.TimeSignature.stencil = #(lambda (grob) (parenthesize-stencil 
-      (ly:time-signature::print grob) 0.1 0.4 0.4 0.1 ))
+timeSigParenth = \once \override Staff.TimeSignature.stencil = #(lambda (grob) (parenthesize-stencil
+                                                                                (ly:time-signature::print grob) 0.1 0.4 0.4 0.1 ))
 timeSigShowBeg = {
   \once \override Staff.TimeSignature #'break-visibility = #begin-of-line-visible
-  \set Staff.explicitKeySignatureVisibility = #begin-of-line-visible 
+  \set Staff.explicitKeySignatureVisibility = #begin-of-line-visible
 }
 
 shapeSlurOne = \shape #'((0 . 0) (0 . 0) (0 . 0) (-0.5 . 0)) Slur
@@ -64,9 +64,9 @@ shapeSlurTre = \shape #'((1.0 . -0.8) (2 . -6.0) (-1 . 0.8) (0 . 1.2)) PhrasingS
 shapeSlurQtr = \shape #'((0.6 . 2) (2 . -1.5) (0 . 0) (0 . 0)) Slur
 shapeSlurCin = \shape #'((-0.5 . 0) (3 . 2) (-2 . 2) (-0.5 . -1.6)) PhrasingSlur
 shapeSlurSix = \shape #'(
-               ((0.4 . -1.6) (3 . 0.4) (0 . 0) (0 . 0))
-               ((0 . -0.4) (0 . -0.2) (0 . -0.4) (-0.5 . -1.2))
-               ) PhrasingSlur
+                          ((0.4 . -1.6) (3 . 0.4) (0 . 0) (0 . 0))
+                          ((0 . -0.4) (0 . -0.2) (0 . -0.4) (-0.5 . -1.2))
+                          ) PhrasingSlur
 shapeSlurSep = \shape #'((0.5 . 2) (1 . 0.5) (0 . 0) (0 . 0)) Slur
 shapeSlurOct = \shape #'((0 . 0) (1 . -0.8) (-1 . -1) (-0.5 . -1)) Slur
 shapeSlurNov = \shape #'((0.4 . 2) (1 . 2.2) (0 . 2.2) (-0.7 . 2.7)) Slur
@@ -75,9 +75,9 @@ shapeSlurTwe = \shape #'((0 . 0) (0 . 0) (0 . 0) (2 . 0)) Slur
 shapeSlurThi = \shape #'((0 . 0) (0 . 0) (-0.5 . 0.6) (0 . -0.8)) PhrasingSlur
 shapeSlurFou = \shape #'((0.5 . -1.8) (1 . -0.5) (-1 . -0.4) (-0.5 . -1.8)) PhrasingSlur
 shapeSlurFif = \shape #'(
-               ((0.7 . -0.9) (3 . 1.2) (-1 . 1.2) (-0.5 . 0))
-               ((0 . 0) (2 . 1.3) (-1 . 1.3) (-0.5 . 0.5))
-               ) PhrasingSlur
+                          ((0.7 . -0.9) (3 . 1.2) (-1 . 1.2) (-0.5 . 0))
+                          ((0 . 0) (2 . 1.3) (-1 . 1.3) (-0.5 . 0.5))
+                          ) PhrasingSlur
 shapeSlurSixt = \shape #'((0.8 . -1.8) (4 . 2) (-7 . 2) (-0.5 . -2.5)) PhrasingSlur
 shapeSlurSevt = \shape #'((0 . -0.5) (2 . 2) (-3 . 0.5) (-0.5 . 0)) PhrasingSlur
 shapeSlurEigt = \shape #'((0.5 . 2.8) (0 . 2) (0 . 1.3) (0 . 1)) Slur
@@ -107,17 +107,17 @@ preBrokenBeam = {
   \override StaffSymbol.layer = #3
   \override TextScript.layer = #1
 }
-preBrokenBeamOne = { 
+preBrokenBeamOne = {
   \once \override TextScript.staff-padding = #0
   \once \override TextScript.vertical-skylines = #'()
   \once \override TextScript.extra-offset = #'( -1 . 3.3 )
 }
-preBrokenBeamTwo = { 
+preBrokenBeamTwo = {
   \once \override TextScript.staff-padding = #0
   \once \override TextScript.vertical-skylines = #'()
   \once \override TextScript.extra-offset = #'( -1 . 4.2 )
 }
-preBrokenBeamTre = { 
+preBrokenBeamTre = {
   \once \override TextScript.staff-padding = #0
   \once \override TextScript.vertical-skylines = #'()
   \once \override TextScript.extra-offset = #'( -0.9 . 4.8 )
@@ -130,39 +130,39 @@ postBrokenBeam = {
   \revert TextScript.layer
 }
 breakBeamOne = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.0 . 9.0) #'(1.0 . 1.8) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.0 . 9.0) #'(1.0 . 1.8) #0
 }
 breakBeamTwo = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.2 . 8.4) #'(1.0 . 1.8) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.2 . 8.4) #'(1.0 . 1.8) #0
 }
 breakBeamTre = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.2 . 8.4) #'(1.05 . 1.9) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.2 . 8.4) #'(1.05 . 1.9) #0
 }
 breakBeamQtr = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.3 . 8.6) #'(0.5 . 1.2) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.3 . 8.6) #'(0.5 . 1.2) #0
 }
 breakBeamCin = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.0 . 8.3) #'(0.5 . 1.2) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.0 . 8.3) #'(0.5 . 1.2) #0
 }
 breakBeamSix = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.2 . 8.2) #'(0.5 . 1.2) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.2 . 8.2) #'(0.5 . 1.2) #0
 }
 breakBeamSep = \markup {
-                   \with-dimensions #'(2 . 7) #'(0 . 0)
-                   \with-color #white
-                   \filled-box #'(5.2 . 8.5) #'(0.5 . 1.2) #0
+  \with-dimensions #'(2 . 7) #'(0 . 0)
+  \with-color #white
+  \filled-box #'(5.2 . 8.5) #'(0.5 . 1.2) #0
 }
 legendOne = \markup \smaller \italic "doux et soutenu"
 legendTwo = \markup { \center-align \italic \smaller "doux mais en dehors" }

@@ -8,20 +8,20 @@ Instrument = ""
 
 \score {
   <<
-      \context Staff = Voice <<
-        \set Staff.midiInstrument = "cello"
-%        \set Staff.instrumentName = ""
-        \Voice
-      >>
+    \context Staff = Voice <<
+      \set Staff.midiInstrument = "cello"
+      %        \set Staff.instrumentName = ""
+      \Voice
+    >>
     \addlyrics \Lyr
     \Piano
   >>
 
   \layout {}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
   \header { piece = "Mäßig" }

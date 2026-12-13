@@ -27,4 +27,4 @@ re2 si,4 |
 do2 re4 |
 fad,2 sol,4 |
 re,2. |
-sol,2 
+sol,2

@@ -11,7 +11,7 @@
 \markuplines {
   \personnage "La Princesse"
   \didascalie { les interrompit en cet endroit et leur dit }
-  \texte { 
+  \texte {
     Achevez seules si vous voulez, je ne saurais demeurer en repos, et
     quelque douceur qu'aient vos chants, ils ne font que redoubler mon
     inquiétude.

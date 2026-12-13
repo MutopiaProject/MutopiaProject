@@ -4,9 +4,9 @@
 % LESSON XXXIX. Waltz, by Beethoven.
 
 \score {
-	  \new PianoStaff  <<
-		    \new Staff = "upper" \LessonXXXIXUpperVoltaA
-		    \new Staff = "lower" \LessonXXXIXLowerVoltaA
-	  >>
-	  \layout { }
+  \new PianoStaff  <<
+    \new Staff = "upper" \LessonXXXIXUpperVoltaA
+    \new Staff = "lower" \LessonXXXIXLowerVoltaA
+  >>
+  \layout { }
 }

@@ -3,80 +3,80 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Violin"
+  instrument = "Violin"
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "clarinet-i.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\markingsI
+    \markingsI
 
-	 \transpose c' bes \clarinetFirstMov
-    >>
+    \transpose c' bes \clarinetFirstMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 70
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
 \include "clarinet-ii.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\markingsII
+    \markingsII
 
-	 \transpose c' bes \clarinetSecondMov
-    >>
+    \transpose c' bes \clarinetSecondMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
 \include "clarinet-iii.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"violin"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"violin"
 
-	\markingsIII
+    \markingsIII
 
-	 \transpose c' bes \clarinetThirdMov
-    >>
+    \transpose c' bes \clarinetThirdMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

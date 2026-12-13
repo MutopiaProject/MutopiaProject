@@ -13,4 +13,4 @@ sib'8 do'' re'' do''16 sib' la'4. sib'8 |
 sib'4. fa'8 fa'8. fa'16 mib'8. mib'16 |
 fa'4. la'8 sib'8. re''16 do''8. sib'16 |
 sib'8. do''16 re''8 do''16 sib' la'4. sib'8 |
-sib'2 
+sib'2

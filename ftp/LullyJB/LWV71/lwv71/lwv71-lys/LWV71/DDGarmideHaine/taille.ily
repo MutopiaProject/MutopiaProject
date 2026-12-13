@@ -33,4 +33,4 @@ la4 la8. la16 la4 la8 re'8 |
 re'4. si8 mi'8 do'8 do'8. do'16 |
 do'8 la8 la8 re'8 re'4 sol'16 fa'16 mi'8 |
 mi'2 la8 mi'16 la16 la8. la16 |
-la2. r2 
+la2. r2

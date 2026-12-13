@@ -26,166 +26,166 @@
   maintainer = "Stelios Samelis"
   lastupdated = "2006-11-20"
   version = "2.6.0"
- footer = "Mutopia-2006/12/21-891"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2006/12/21-891"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \score {
 
- <<
+  <<
 
- \context StaffGroup = "firstsystem" <<
+    \context StaffGroup = "firstsystem" <<
 
- \context Staff = "one" {
- \flauti
-}
+      \context Staff = "one" {
+        \flauti
+      }
 
- \context Staff = "two" {
- \oboi
- }
+      \context Staff = "two" {
+        \oboi
+      }
 
- \context Staff = "three" {
- \transposition a'
- \clarinetti
-}
+      \context Staff = "three" {
+        \transposition a'
+        \clarinetti
+      }
 
- \context Staff = "four" {
- \fagotti
- }
- >>
+      \context Staff = "four" {
+        \fagotti
+      }
+    >>
 
- \context StaffGroup = "secondsystem" <<
+    \context StaffGroup = "secondsystem" <<
 
- \context Staff = "five" {
- \transposition a'
- \corni
- }
+      \context Staff = "five" {
+        \transposition a'
+        \corni
+      }
 
- \context Staff = "six" {
- \transposition a'
- \trombe
- }
+      \context Staff = "six" {
+        \transposition a'
+        \trombe
+      }
 
- \context Staff = "seven" {
- \timpani
- }
- >>
+      \context Staff = "seven" {
+        \timpani
+      }
+    >>
 
- \context StaffGroup = "thirdsystem" <<
+    \context StaffGroup = "thirdsystem" <<
 
- \context Staff = "eight" {
- \violinoone
- }
+      \context Staff = "eight" {
+        \violinoone
+      }
 
- \context Staff = "nine" {
- \violinotwo
- }
+      \context Staff = "nine" {
+        \violinotwo
+      }
 
- \context Staff = "ten" {
- \viola
- }
+      \context Staff = "ten" {
+        \viola
+      }
 
- \context Staff = "eleven" {
- \cello
- }
+      \context Staff = "eleven" {
+        \cello
+      }
 
- \context Staff = "twelve" {
- \basso
- }
->>
+      \context Staff = "twelve" {
+        \basso
+      }
+    >>
 
- >>
+  >>
 
- \layout {
-   \context {
-   \Staff
-   \override VerticalAxisGroup #'minimum-Y-extent = #'(-5.0 . 5.0)
-   fontSize = #-1
-   }
- }
+  \layout {
+    \context {
+      \Staff
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-5.0 . 5.0)
+      fontSize = #-1
+    }
+  }
 
 }
 
 \score {
 
- \unfoldRepeats
+  \unfoldRepeats
 
- <<
+  <<
 
- \context StaffGroup = "firstsystem" <<
+    \context StaffGroup = "firstsystem" <<
 
- \context Staff = "one" {
- \flauti
-}
+      \context Staff = "one" {
+        \flauti
+      }
 
- \context Staff = "two" {
- \oboi
- }
+      \context Staff = "two" {
+        \oboi
+      }
 
- \context Staff = "three" {
- \transposition a'
- \clarinetti
-}
+      \context Staff = "three" {
+        \transposition a'
+        \clarinetti
+      }
 
- \context Staff = "four" {
- \fagotti
- }
- >>
+      \context Staff = "four" {
+        \fagotti
+      }
+    >>
 
- \context StaffGroup = "secondsystem" <<
+    \context StaffGroup = "secondsystem" <<
 
- \context Staff = "five" {
- \transposition a'
- \corni
- }
+      \context Staff = "five" {
+        \transposition a'
+        \corni
+      }
 
- \context Staff = "six" {
- \transposition a'
- \trombe
- }
+      \context Staff = "six" {
+        \transposition a'
+        \trombe
+      }
 
- \context Staff = "seven" {
- \timpani
- }
- >>
+      \context Staff = "seven" {
+        \timpani
+      }
+    >>
 
- \context StaffGroup = "thirdsystem" <<
+    \context StaffGroup = "thirdsystem" <<
 
- \context Staff = "eight" {
- \violinoone
- }
+      \context Staff = "eight" {
+        \violinoone
+      }
 
- \context Staff = "nine" {
- \violinotwo
- }
+      \context Staff = "nine" {
+        \violinotwo
+      }
 
- \context Staff = "ten" {
- \viola
- }
+      \context Staff = "ten" {
+        \viola
+      }
 
- \context Staff = "eleven" {
- \cello
- }
+      \context Staff = "eleven" {
+        \cello
+      }
 
- \context Staff = "twelve" {
- \basso
- }
->>
+      \context Staff = "twelve" {
+        \basso
+      }
+    >>
 
- >>
+  >>
 
- 
+
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 56 4)
-      }
     }
+  }
 
 
 
 }
 
 \paper {
- line-width = 18.0\cm
+  line-width = 18.0\cm
 }

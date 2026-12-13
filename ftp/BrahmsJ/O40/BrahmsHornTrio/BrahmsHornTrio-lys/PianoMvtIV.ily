@@ -35,7 +35,7 @@ pianoRightMvtIVBeginning = \relative c'
       {
         \voiceOne
         \override TieColumn #'tie-configuration =
-          #'((-2.5 . 1) (-8.5 . -1))
+        #'((-2.5 . 1) (-8.5 . -1))
         <fis a,>4.~ <fis a,>4 <g ees>8
       }
       {
@@ -61,7 +61,7 @@ pianoRightMvtIVBeginning = \relative c'
       {
         \voiceOne
         \override TieColumn #'tie-configuration =
-          #'((5.5 . 1) (-1.5 . -1))
+        #'((5.5 . 1) (-1.5 . -1))
         <fis a,>4.~ <fis a,>4 <g ees>8
       }
       {
@@ -528,7 +528,7 @@ pianoLeftMvtIV = \relative c,
   %F
   <bes bes,>4 f''8-. bes-. r f,-. |
   bes-. r f,-. bes-. r r |
-  %NOTE: Ended slur on long note or last note of measure is not consistent in 
+  %NOTE: Ended slur on long note or last note of measure is not consistent in
   %the following section. I'm going to just follow my source edition.
   bes,8( d f bes d f |
   <ges des bes>2.) |
@@ -638,4 +638,3 @@ pianoLeftMvtIV = \relative c,
   \stemDown
   <ees,,, ees,>2._\fermata |
 }
-

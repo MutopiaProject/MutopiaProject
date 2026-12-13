@@ -11,7 +11,7 @@
   \midi {
     \tempo 4=80
   }
-} 
+}
 \pageBreak
 \score {
   \new StaffGroup \keepWithTag #'score \part_rondo
@@ -22,4 +22,4 @@
   \midi {
     \tempo 4=50
   }
-} 
+}

@@ -224,8 +224,10 @@ SgMaTrombaI = \relative c''{
   \bar "||"    % mesure 248
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMaCornoIII" #UP "bass" {s4 * 0 -\tweak #'extra-offset #'(0 . -2) 
-    ^\markup { \fontsize #-3 "Corni III"} R1 * 6/8 * 5}
+  \cueDuringWithClef #"scoreSgMaCornoIII" #UP "bass" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Corni III"} R1 * 6/8 * 5
+  }
   \oneMMRNumberOn
 
   R1 * 6/8
@@ -310,7 +312,7 @@ SgMaTrombaII = \relative c' {
 
   \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoI
 

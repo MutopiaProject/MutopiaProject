@@ -17,31 +17,31 @@ neueSeite = { \pageBreak }
 \include "flute_3.ly"
 
 \score {
-   \header {
-      piece = "Andante"
-   }
+  \header {
+    piece = "Andante"
+  }
 
-   \context Staff = "flute" {
-      \fluteA
-   }
+  \context Staff = "flute" {
+    \fluteA
+  }
 
-   \layout {
-      indent = 0.6\cm
-   }
+  \layout {
+    indent = 0.6\cm
+  }
 }
 
 \score {
-   \header {
-      piece = "Largo e dolce"
-   }
+  \header {
+    piece = "Largo e dolce"
+  }
 
-   \context Staff = "flute" {
-      \fluteB
-   }
+  \context Staff = "flute" {
+    \fluteB
+  }
 
-   \layout {
-      indent = 0.6\cm
-   }
+  \layout {
+    indent = 0.6\cm
+  }
 }
 
 %3rd movement (Presto)
@@ -51,11 +51,11 @@ showLastLength = R1*15
     piece = "Presto"
   }
 
-   \context Staff = "flute" {
-      \fluteC
-   }
+  \context Staff = "flute" {
+    \fluteC
+  }
 
-   \layout {
-      indent = 0.6\cm
-   }
+  \layout {
+    indent = 0.6\cm
+  }
 }

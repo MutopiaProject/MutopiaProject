@@ -10,7 +10,7 @@
         \global \includeNotes "haute-contre"
       >>
       \new Staff <<
-        \instrumentName \markup Tailles        
+        \instrumentName \markup Tailles
         \global \includeNotes "taille"
       >>
       \new Staff <<

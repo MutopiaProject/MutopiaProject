@@ -307,13 +307,15 @@ violinIImS = \relative c'' {
   e,-. e-. r R2.*7
   \barNumberCheck#FourmS
   R2.*3
-  << \tag#'part {
-    \cueWhile "flute1mS" "flute" #UP {s2. s2 }
-    \cueWhile "clarinet1mS" "clarinet" #UP {s4 s2 }
-    \cueWhile "violamS" "viola" #DOWN {s4 s2 }
-  } {
-    R2.*3 r4 r
-  } >> f(\pp | ef af,) f'( |
+  <<
+    \tag#'part {
+      \cueWhile "flute1mS" "flute" #UP {s2. s2 }
+      \cueWhile "clarinet1mS" "clarinet" #UP {s4 s2 }
+      \cueWhile "violamS" "viola" #DOWN {s4 s2 }
+    } {
+      R2.*3 r4 r
+    }
+  >> f(\pp | ef af,) f'( |
   ef af, af') | f2.( ef2.~ef4) r r R2.*6
   r4 c'2\ppp ~ c2. ~c2 r4 |
   r4 r a( |
@@ -343,11 +345,13 @@ violinIImS = \relative c'' {
   fs2.*5/6\startTrillSpan\> s8\stopTrillSpan
   e8\((\pp g e) r ds\) r |
   e2.*5/6\startTrillSpan s8\stopTrillSpan R2.*8
-  << {
-    b'2\pp-\tag#'part ^"div" b8 b\rest | b2 b8 b\rest | b2 b8 b\rest | b2 b8 b\rest |
-  }\\{
-    a2-\tag#'score ^\div a8 s | g2 g8 s | a2 a8 s | g2 g8 s |
-  }>>
+  <<
+    {
+      b'2\pp-\tag#'part ^"div" b8 b\rest | b2 b8 b\rest | b2 b8 b\rest | b2 b8 b\rest |
+    }\\{
+      a2-\tag#'score ^\div a8 s | g2 g8 s | a2 a8 s | g2 g8 s |
+    }
+  >>
   \times2/3{ b8\((\pp g' b, } g') r fs\) r |
   e2.*5/6\startTrillSpan s8\stopTrillSpan
   \times2/3{ b8\((g' b, } g') r fs\) r |
@@ -481,30 +485,34 @@ violamS = \relative c' {
   gs4(-. gs-. gs)-. |
   a4(-. a-. fs)-. |
   b4(-. gs-. gs)-. |
-  <<{
-    d'2.:8\div d:8 c:8 c2:8 ef4:8 |
-    cs2.:8 cs2:8 d4:8 | d2:8 f4:8 |
-    ds2:8 fs4:8 | e2:8 g4:8 |
-    f2:8 af4:8 | fs8 a a2:8 | a2:8 gs4:8 |
-    gs8 gs fs a a a | a2.:8 a2.:8 fs2.:8
-  }\\{
-    g,2.:8\pp g:8 a:8\< a2:8 a4:8 |
-    as2.:8 as2:8 as4:8 | b2:8\mf b4:8 |
-    bs2:8\< bs4:8 | cs2:8 ds4:8\! |
-    d2:8\f d4:8 | ds2.:8 | ds2:8\< ds4:8 |
-    ds8 ds ds fs fs fs | fs2.:8 fs2.:8 ds2.:8
-  }>>
+  <<
+    {
+      d'2.:8\div d:8 c:8 c2:8 ef4:8 |
+      cs2.:8 cs2:8 d4:8 | d2:8 f4:8 |
+      ds2:8 fs4:8 | e2:8 g4:8 |
+      f2:8 af4:8 | fs8 a a2:8 | a2:8 gs4:8 |
+      gs8 gs fs a a a | a2.:8 a2.:8 fs2.:8
+    }\\{
+      g,2.:8\pp g:8 a:8\< a2:8 a4:8 |
+      as2.:8 as2:8 as4:8 | b2:8\mf b4:8 |
+      bs2:8\< bs4:8 | cs2:8 ds4:8\! |
+      d2:8\f d4:8 | ds2.:8 | ds2:8\< ds4:8 |
+      ds8 ds ds fs fs fs | fs2.:8 fs2.:8 ds2.:8
+    }
+  >>
   \barNumberCheck#ThreemS
   \key e\minor
-  <<{
-    g2.:8 g:8 fs:8 fs4:8 g2:8 |
-    g2.:8 g:8 fs:8 |
-    e4:8 g:8 c:8 | b:8 g:8 fs:8 | e:8 g:8 c:8 | b:8 g:8 fs:8 |
-  }\\{
-    e2.:8\fff e:8 e:8 e4:8 e2:8 |
-    e2.:8 e:8 e:8 |
-    b4:8 e:8 fs:8| g:8 e:8 c:8 | b:8 e:8 fs:8| g:8 e:8 c:8 |
-  }>>
+  <<
+    {
+      g2.:8 g:8 fs:8 fs4:8 g2:8 |
+      g2.:8 g:8 fs:8 |
+      e4:8 g:8 c:8 | b:8 g:8 fs:8 | e:8 g:8 c:8 | b:8 g:8 fs:8 |
+    }\\{
+      e2.:8\fff e:8 e:8 e4:8 e2:8 |
+      e2.:8 e:8 e:8 |
+      b4:8 e:8 fs:8| g:8 e:8 c:8 | b:8 e:8 fs:8| g:8 e:8 c:8 |
+    }
+  >>
   <b g'>8 fs' e4 r |
   <b g'>8\ub fs' e4 r |
   <b g'>8 fs' e4 r |
@@ -530,13 +538,15 @@ violamS = \relative c' {
     c,:8 d:8 e:8 f:8 f,:8 f':8| ds:8 b:8 ds:8 e:8 b:8 e,:8 |
   }
   ds'2\pp ds8 r | e2 e8 r | ds2 ds8 r | e2 e8 r |
-  << {
-    a2^\div a8 s | gs2 gs8 s | a2 a8 s |
-    gs2 ~ gs8 s
-  }\\{
-    ds2 ds8 c\rest | e2 e8 c\rest | ds2 ds8 c\rest |
-    e2\pp\startTrillSpan~e8\stopTrillSpan c\rest
-  } >> R2.
+  <<
+    {
+      a2^\div a8 s | gs2 gs8 s | a2 a8 s |
+      gs2 ~ gs8 s
+    }\\{
+      ds2 ds8 c\rest | e2 e8 c\rest | ds2 ds8 c\rest |
+      e2\pp\startTrillSpan~e8\stopTrillSpan c\rest
+    }
+  >> R2.
   gs'2\startTrillSpan ~gs8 \stopTrillSpan r8 R2.
   a2\startTrillSpan ~a8 \stopTrillSpan r8 R2.
   a2\startTrillSpan ~a8 \stopTrillSpan r8 R2.
@@ -801,13 +811,15 @@ bassmS = \relative c {
   b8-. b-. g4-. ds'-. |
   b4-. ds-. b-. |
   ds4-. e-.
-  << {
-    e,4 | e e e
-    \repeat unfold 3 { e e' e, | e e e }
-  }\\{
-    e,4_\div | e e e
-    \repeat unfold 3 { e e' e, | e e e }
-  } >>
+  <<
+    {
+      e,4 | e e e
+      \repeat unfold 3 { e e' e, | e e e }
+    }\\{
+      e,4_\div | e e e
+      \repeat unfold 3 { e e' e, | e e e }
+    }
+  >>
   \barNumberCheck#OnemS
   r4 b''8\ff b b4 | e,4-. e-. r |
   r4 fs4-. a-. | g8 fs e4 r |
@@ -821,7 +833,7 @@ bassmS = \relative c {
   e4^\pizz\p r b | e r b\< | e r b | e r b |
   e4\mf r gs | e r gs\> | b b, e\!
   \barNumberCheck#TwomS
-    r4^\arco e,2\ppp ~
+  r4^\arco e,2\ppp ~
   <<
     {\repeat unfold 6 e2.~ e2. }
     \repeat percent 7 s2.
@@ -898,13 +910,14 @@ bassmS = \relative c {
   >>
   f2.:16\fff f:16 f:16 f:16 |
   e2.->~ e2.~ e2.\> ~ e2. |
-  << { \repeat unfold 5 e2.~ e2. }
-     \repeat percent 6 s2.
-     {s2.\!\> s s\p s\> s\pp\> s\! } >>
+  <<
+    { \repeat unfold 5 e2.~ e2. }
+    \repeat percent 6 s2.
+    {s2.\!\> s s\p s\> s\pp\> s\! }
+  >>
   R2.*2
   r4 b''8\p b b4 | e,4 r r R2.*2
   b'4\ppp-\tag#'part ^"pizz." -\tag#'score ^\pizz r r |
   e, r r R2.
   e4\ff^\arco r r\partPageBreak
 }
-

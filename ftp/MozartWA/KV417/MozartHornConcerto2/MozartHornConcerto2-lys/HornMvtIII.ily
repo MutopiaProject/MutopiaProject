@@ -147,4 +147,3 @@ hornMvtIII = \relative c'
   c4 r8 r4. |
   R2.*2 |
 }
-

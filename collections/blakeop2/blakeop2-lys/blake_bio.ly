@@ -1,9 +1,9 @@
 \version "2.16.0"
 
 #(define-markup-command (list-item layout props text) (markup-list?)
-  (interpret-markup layout props
-   #{\markup \override #'(line-width . 92)
-     \line { \hspace #3 • \column { \wordwrap-lines { #text } }} #}))
+   (interpret-markup layout props
+                     #{\markup \override #'(line-width . 92)
+                       \line { \hspace #3 • \column { \wordwrap-lines { #text } }} #}))
 
 \markup {
   \override #'(line-width . 100)

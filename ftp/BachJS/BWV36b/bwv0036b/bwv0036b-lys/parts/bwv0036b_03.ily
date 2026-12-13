@@ -1,6 +1,6 @@
 pieceName = "3. ARIE."
 instInfo = #(format "~A, ~A, ~A"
-  #'tenorName #'oboeName #'continuoName )
+                    #'tenorName #'oboeName #'continuoName )
 
 global = {
   \key d \major \time 3/8
@@ -24,7 +24,8 @@ marksTopBottom = {
   \override Score.RehearsalMark.self-alignment-X = #RIGHT
   \mark\markup{
     \fontsize #-2 { \italic "Dal Segno." }
-    \raise #0.7 { \small { \musicglyph #"scripts.segno" } } }
+    \raise #0.7 { \small { \musicglyph #"scripts.segno" } }
+  }
 }
 
 globalMarksBreaks = << \marksTop \marksTopBottom >>

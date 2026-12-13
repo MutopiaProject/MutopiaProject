@@ -21,9 +21,11 @@
         \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  { s1*41 \break }
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      { s1*41 \break }
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

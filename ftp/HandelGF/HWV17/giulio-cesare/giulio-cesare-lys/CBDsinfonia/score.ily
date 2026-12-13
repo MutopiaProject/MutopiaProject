@@ -2,7 +2,7 @@
 \score {
   \new StaffGroup <<
     \instrStaff \markup \instruments { "Oboe, e" "Violino I." } <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'() \global
       \clef treble \includeNotes #"tutti"
     >>
@@ -14,7 +14,7 @@
       \keepWithTag #'() \global
       \clef alto \includeNotes #"viola"
     >>
-    
+
     \new GrandStaff <<
       \instrStaff \markup { "" \raise #-10 Harpe. } <<
         \keepWithTag #'() \global
@@ -34,7 +34,7 @@
       \keepWithTag #'teorba \global
       \clef bass \includeNotes #"bassi"
     >>
-    
+
     \new InnerStaffGroup <<
       \instrStaff \markup \instruments { "Oboe I.  " "Violino I." } <<
         \keepWithTag #'() \global

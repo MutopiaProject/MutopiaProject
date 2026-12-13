@@ -19,7 +19,7 @@ violinIIThirdMov =  \relative d' {
   }
 
   \repeat volta 2 {
-    f4-. f-. g-. 
+    f4-. f-. g-.
     | a-. a8( bes) g4-.
     | f-. c'8( d) bes( c)
     | a4-. r c-.
@@ -28,7 +28,7 @@ violinIIThirdMov =  \relative d' {
     | cis,-. cis-. d-.
     | e-. e(\turn f)
     | cis-. cis-. d-.
-    | e-. e(\turn f)	
+    | e-. e(\turn f)
     | r r d8( e)
     | f4-. f8( g f e)
     | d4-. d8( e f g)
@@ -38,7 +38,7 @@ violinIIThirdMov =  \relative d' {
     | cis8( e) a,4-. bes!-.
     | a-. f-. g-.
     | g8( f) e( d) cis4
-    | d4-. d-. e\turn 
+    | d4-. d-. e\turn
     | f-. f-. r
     | a,-. a-. d-.
     | e-. e8( f) d4-.
@@ -99,11 +99,11 @@ violinIIThirdMov =  \relative d' {
     | e4-. a-. a-.
     | a-. a-. r
     | r r d,-.
-    | d-. d-. a'-. 
+    | d-. d-. a'-.
     | a-. a-. d,-.
-    | d-. d-. bes'-. 
-    | bes-. bes-. d,-. 
-    | d-. d-. a'-. 
+    | d-. d-. bes'-.
+    | bes-. bes-. d,-.
+    | d-. d-. a'-.
     | a-. a-. <fis! a>\f
     | <fis a> <fis a> <fis a>
     | <fis a> <fis a> <fis a>\ff

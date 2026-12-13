@@ -23,12 +23,12 @@ SgMaViolinoII =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \tag #'partScore
   \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoI
 
@@ -42,7 +42,7 @@ SgMaViolinoII =
   q8-. ees16-. \f \< ([c-.]) a'8-> c,16-. ([a-.]) ees'8-> \! r
 
   \elseTag #'partScore
-    \once \override DynamicLineSpanner #'staff-padding = #3
+  \once \override DynamicLineSpanner #'staff-padding = #3
 
   d-. \ff r r r4 r8
   R1 * 6/8 * 4
@@ -78,14 +78,14 @@ SgMaViolinoII =
   f16 \rightDynamic a \f ( g _\markup {\italic "con forza"} f e f ) d?4-> cis8-> ~
   cis c-. b-. d-. d-. <d g>-.
 
-    \override DynamicLineSpanner #'staff-padding = #2.3
+  \override DynamicLineSpanner #'staff-padding = #2.3
 
   <c g'>4.-> \fz <b g'>-> \fz
   <g ees'>4 \fz ( f'32 \< ees d ees \! ) aes4. \f \> ~
   aes8 \! f \p \> ( d bes a! aes ) \!
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default    % Mark B - mesure 42
 
@@ -112,7 +112,7 @@ SgMaViolinoII =
   }
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2
+  \once \override Score.RehearsalMark #'X-offset = #-2
 
   \mark \default    % Mark C - mesure 54
 
@@ -130,7 +130,7 @@ SgMaViolinoII =
   R1 * 6/8 * 3
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.5
+  \override DynamicLineSpanner #'staff-padding = #3.5
 
   a,4. \pp \< ( b4 c8 )
   c4 \( ( d8 ) d4 \! ( ees8 ) \)
@@ -141,10 +141,10 @@ SgMaViolinoII =
   a8 \pp r r r4 r8
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIRit
 
@@ -154,7 +154,7 @@ SgMaViolinoII =
   \mark \default    % Mark D - mesure 73
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1.2
+  \once \override Score.MetronomeMark #'X-offset = #1.2
   \TempoIinTempo
 
   bes16 \pp ( f bes f a f a f a f bes f )
@@ -183,7 +183,7 @@ SgMaViolinoII =
   a ( f a f bes f c f c f bes, ees )
 
   \tag #'partScore
-      \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   a, ( \< c a c bes d a c a c bes d )
 
@@ -204,7 +204,7 @@ SgMaViolinoII =
   }
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   g16 ( bes bes g bes g
 
@@ -420,8 +420,10 @@ SgMaViolinoII =
     \repeat tremolo 6 {cis,16 \f ( g'! )}
     \repeat tremolo 6 {e16 ( \> g ) \!}
     \repeat tremolo 3 {e16 \p \> ( g} \repeat tremolo 3 {e16 \dim a, )}
-    \repeat tremolo 3 {\once \override DynamicLineSpanner #'staff-padding = #3.2
-      g'16 \pp ( e} \repeat tremolo 3 {g16 \pp e)}
+    \repeat tremolo 3 {
+      \once \override DynamicLineSpanner #'staff-padding = #3.2
+      g'16 \pp ( e
+    } \repeat tremolo 3 {g16 \pp e)}
   }
   \elseTag #'partScore {
     d16 gis d gis d gis ) \!
@@ -477,10 +479,12 @@ SgMaViolinoII =
 
   % Il faut allonger la note pour y placer le Fespressivo : on place un long silence multimesure invisible
   \tag #'partScore {
-    <<{\leftDynamic ais2. \Fespressivo}{
+    <<
+      {\leftDynamic ais2. \Fespressivo}{
         \once \override MultiMeasureRest #'stencil = ##f
         \once \override MultiMeasureRest #'minimum-length = #15 \oneMMRNumberOff R2. \oneMMRNumberOn
-      }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     \leftDynamic ais2. \Fespressivo
@@ -493,7 +497,7 @@ SgMaViolinoII =
   R1 * 6/8 * 2
 
   \tag #'partScore
-    \pageTurn
+  \pageTurn
 
   cis,!2. \pp
   \repeat tremolo 6 {bes32 ( d} \repeat tremolo 6 {bes32 d}
@@ -557,10 +561,10 @@ SgMaViolinoII =
   \mark \default    % Mark P - mesure 287
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
 
   \TempoITempoPrimo
 
@@ -583,7 +587,7 @@ SgMaViolinoII =
   R1 * 6/8 * 5
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIPocoRit    % Mesure 309
 
@@ -600,9 +604,9 @@ voiceSgMaViolinoII = \new Voice {
   \time 6/8
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini II"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "2.Viol."
+  \set Staff.shortInstrumentName = "2.Viol."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef treble

@@ -12,8 +12,8 @@
   maintainer = "Ricky Marshall"
   maintainerEmail = "rickythesk8r@verizon.net"
   moreInfo = "Melody from Erfurt Enchiridia, 1524"
- footer = "Mutopia-2007/05/15-982"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/05/15-982"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 signature = {
@@ -24,8 +24,8 @@ global = {
   \signature
 }
 
-soprano = \context Voice = "one" \relative c'' { 
-  \voiceOne 
+soprano = \context Voice = "one" \relative c'' {
+  \voiceOne
   b4 b a d               |
   cis8 b cis4 b2\fermata |
   b8 cis d4 e d          |
@@ -38,7 +38,7 @@ soprano = \context Voice = "one" \relative c'' {
 
 alto = \context Voice = "two" \relative c' {
   \voiceTwo
-  fis4 e fis fis8 g16 a       | 
+  fis4 e fis fis8 g16 a       |
   g8 fis e4 d2                |
   fis4. gis8 a4. b8           |
   cis4 d8 fis, g2             |
@@ -53,7 +53,7 @@ tenor = \context Voice = "three" \relative c' {
   d4 cis8 b cis4 b     |
   b4. ais8 fis2        |
   d'8 cis b4 cis d     |
-  g, a8 b16 c b2       | 
+  g, a8 b16 c b2       |
   a4 e' d8 cis b4      |
   g' cis,8 fis d2      |
   d4 cis8 b cis4 fis   |
@@ -61,7 +61,7 @@ tenor = \context Voice = "three" \relative c' {
 }
 
 bass = \context Voice = "four" \relative c {
-  \voiceFour 
+  \voiceFour
   b'8 a g4 fis8 e d b              |
   e d e fis b,2                    |
   b4 b' a8 g fis4                  |
@@ -74,23 +74,24 @@ bass = \context Voice = "four" \relative c {
 
 
 \score {
-  { \new PianoStaff <<
-    \context Staff = "treble" <<
-      \clef "treble"
-      \global <<
-	\soprano
-	\alto
+  {
+    \new PianoStaff <<
+      \context Staff = "treble" <<
+        \clef "treble"
+        \global <<
+          \soprano
+          \alto
+        >>
+      >>
+      \context Staff = "bass" <<
+        \clef "bass"
+        \global
+        \tenor
+        \bass
       >>
     >>
-    \context Staff = "bass" <<
-      \clef "bass"
-      \global
-      \tenor
-      \bass
-    >>
-  >>
   }
-  \layout { } 
+  \layout { }
   \midi {
     \context {
       \Score
@@ -98,4 +99,3 @@ bass = \context Voice = "four" \relative c {
     }
   }
 }
-

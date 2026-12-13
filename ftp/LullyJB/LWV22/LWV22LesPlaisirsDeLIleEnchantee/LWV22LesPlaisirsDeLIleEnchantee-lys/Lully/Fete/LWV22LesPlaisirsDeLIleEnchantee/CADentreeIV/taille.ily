@@ -27,4 +27,4 @@ mib' re' do'4 re' |
 re' do' sol' |
 fad' sol' la' |
 sol' re'4. re'8 |
-re'2 
+re'2

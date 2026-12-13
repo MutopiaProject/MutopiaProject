@@ -60,4 +60,3 @@ koppTwentySeven = \relative c''
     f4 r8 \bar "|."
   }
 }
-

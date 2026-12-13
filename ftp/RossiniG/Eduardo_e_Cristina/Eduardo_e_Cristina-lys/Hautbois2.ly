@@ -1,42 +1,48 @@
 ﻿\version "2.12.1"
-\include "Fonctions.ily"                     
-\include "Global.ily"                     
+\include "Fonctions.ily"
+\include "Global.ily"
 
-#(set-global-staff-size 20)  
+#(set-global-staff-size 20)
 
-\paper{ #(define page-breaking ly:page-turn-breaking) 	
-    top-margin = 5\mm
-    bottom-margin = 5\mm
-    before-title-space = 5\mm
-    head-separation = 5\mm
-		oddHeaderMarkup = \markup \fill-line { 
-				" "
-				\on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
-				\on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string }
-		evenHeaderMarkup = \markup \fill-line {
-				\on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
-				\on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
-				" " }
-    oddFooterMarkup = \markup \fill-line \teeny { \fromproperty #'header:copyright }
-    ragged-last-bottom = ##f
-    first-page-number = 2
+\paper{
+  #(define page-breaking ly:page-turn-breaking)
+  top-margin = 5\mm
+  bottom-margin = 5\mm
+  before-title-space = 5\mm
+  head-separation = 5\mm
+  oddHeaderMarkup = \markup \fill-line {
+    " "
+    \on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
+    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+  }
+  evenHeaderMarkup = \markup \fill-line {
+    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+    \on-the-fly #not-first-page \fromproperty #'header:instrumentHeader
+    " "
+  }
+  oddFooterMarkup = \markup \fill-line \teeny { \fromproperty #'header:copyright }
+  ragged-last-bottom = ##f
+  first-page-number = 2
 }	%% fin paper
 \book {
-\header {
+  \header {
     title = \cTitre
     subsubtitle = \markup {\fontsize #2 "Ouverture"}
-		copyright = \markup {\concat {
-				\char #169  "2008-" \italic {"Le Concert - "} \cRefConcert " / " \cCompositeur " - " \cTitre}}
+    copyright = \markup {
+      \concat {
+        \char #169  "2008-" \italic {"Le Concert - "} \cRefConcert " / " \cCompositeur " - " \cTitre
+      }
+    }
     composer =	\cCompositeur
-		poet = \markup \box { \pad-around #1 {"Hautbois 2"}}	%% placé en haut à gauche
-		instrumentHeader = \markup {"Hautbois 2"}
-}
+    poet = \markup \box { \pad-around #1 {"Hautbois 2"}}	%% placé en haut à gauche
+    instrumentHeader = \markup {"Hautbois 2"}
+  }
 
-\score {
-		\new Staff << 
-			\reperes \silencesMulti
-		 	\keepWithTag #'partie
-			\include "Mus/Hb2.ily"
-		>>
-}	%% fin score
-}	%% fin book	
+  \score {
+    \new Staff <<
+      \reperes \silencesMulti
+      \keepWithTag #'partie
+      \include "Mus/Hb2.ily"
+    >>
+  }	%% fin score
+}	%% fin book

@@ -80,11 +80,13 @@ hornImF = \relative c'' {
   \barNumberCheck#TenmF \partPageBreak
   R1*12
   \partcombineSoloIOnce
-  << \tag#'part \repeat unfold 2 {
-    \cueDuring "cellomF" #DOWN { s2^\markup\tiny"cello" }
-    \cueDuring "violamF" #DOWN { s2*2^\markup\tiny"viola" s8 }
-    \cueDuring "cellomF" #DOWN { s4.^\markup\tiny"cello" }
-  } R1*4 >>
+  <<
+    \tag#'part \repeat unfold 2 {
+      \cueDuring "cellomF" #DOWN { s2^\markup\tiny"cello" }
+      \cueDuring "violamF" #DOWN { s2*2^\markup\tiny"viola" s8 }
+      \cueDuring "cellomF" #DOWN { s4.^\markup\tiny"cello" }
+    } R1*4
+  >>
   r4 g4.\p\< c8 e g ~g r c4.\> a8 g e-> ~ |
   e8 r c4. c8-. a-. g ~g4\! r r2 |
   c8-.\p e-. d-. c-. e-. d-. c-. e-. | d-. c-. e-. d-. c-. e-. d-. c-. |
@@ -674,9 +676,13 @@ tromboneImF = \relative c' {
   \key e\major
   R1*21
   R1*3
-  << \tag#'part {\transposedCueDuring "cellomF" #UP c'' {
-    s1_\markup\tiny "low strings 8vb" s1*3
-  }} R1*4 >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "cellomF" #UP c'' {
+        s1_\markup\tiny "low strings 8vb" s1*3
+      }
+    } R1*4
+  >>
   e'2->\ff fs4-. g-. |\key e\minor
   fs4. e8 e2 |
   e-> d4-> b8-. d-. | e1-> |
@@ -753,9 +759,13 @@ tromboneIImF = \relative c' {
   \barNumberCheck#TenmF %\partPageBreak
   R1*21
   R1*3
-  << \tag#'part {\transposedCueDuring "cellomF" #UP c'' {
-    s1_\markup\tiny "low strings 8vb" s1*3
-  }} R1*4 >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "cellomF" #UP c'' {
+        s1_\markup\tiny "low strings 8vb" s1*3
+      }
+    } R1*4
+  >>
   e2->\ff fs4-. g-. |\key e\minor
   fs4. e8 e2 |
   e-> d4-> \partcombineApartOnce b'8-. d,-. | e1-> |

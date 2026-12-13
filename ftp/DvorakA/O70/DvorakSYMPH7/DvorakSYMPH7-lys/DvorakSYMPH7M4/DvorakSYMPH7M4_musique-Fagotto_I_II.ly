@@ -285,7 +285,7 @@ SgMdFagottoI = \relative c' {
   cis,-. r r2
   R1 * 5
   \mark \default
-  
+
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdFagottoII" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Fag. II"} R1 * 6}
   \oneMMRNumberOn
@@ -329,8 +329,9 @@ SgMdFagottoI = \relative c' {
   r2 r4 cis \ff
   d2-^ bes-^
   a8 a a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -338,7 +339,8 @@ SgMdFagottoI = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
   \mark \default
   \clef tenor
   f''1-> \fz \> ~
@@ -425,9 +427,10 @@ SgMdFagottoI = \relative c' {
   bes-^ \fz
   e,-^\fz
   \mark \default
-  <<{
-    \repeat unfold 5 {a1 ~}
-    a
+  <<
+    {
+      \repeat unfold 5 {a1 ~}
+      a
     }
     \new Voice
     {
@@ -435,7 +438,8 @@ SgMdFagottoI = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
   r4 ees''8 \ff ees a,4 c8 c
   r4 ees8 ees a,4 c8 c
   a4 r bes2-> \mp (
@@ -809,8 +813,9 @@ SgMdFagottoII = \relative c {
   r2 r4 a \ff
   d,2-^ g-^
   a8 a a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -818,7 +823,8 @@ SgMdFagottoII = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -911,9 +917,10 @@ SgMdFagottoII = \relative c {
 
   \mark \default
 
-  <<{
-    \repeat unfold 5 {a1 ~}
-    a
+  <<
+    {
+      \repeat unfold 5 {a1 ~}
+      a
     }
     \new Voice
     {
@@ -921,7 +928,8 @@ SgMdFagottoII = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
   r4 ees''8 \ff ees a,4 c8 c
   r4 ees8 ees a,4 c8 c
 

@@ -5,4 +5,3 @@ s2 \markUpBegin  \mark \markup { \italic "Fine" } s2
 s1*14
 \markUpEnd  \mark \markup { \italic "Da Capo" }
 \bar "||"
-

@@ -115,8 +115,10 @@ SgMcCornoI = \relative c'' {
   \mark \default  % Mark A
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcClarinettoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Clar. I"} R1 * 6/4}
+  \cueDuring #"scoreSgMcClarinettoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Clar. I"} R1 * 6/4
+  }
   \oneMMRNumberOn
 
   \rightDynamic g4 \pp \< ( a4. b8  b4 \> a4. g8 \! )
@@ -274,7 +276,7 @@ SgMcCornoII = \relative c'{
 
   \include "Common/Properties.ly"
 
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoIII
 
@@ -382,12 +384,14 @@ SgMcCornoII = \relative c'{
   R1 * 6/4 * 10
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) 
-    ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 3}
+  \cueDuring #"scoreSgMcCornoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 3
+  }
   \oneMMRNumberOn
 
   R1 * 6/4
- 
+
   \oneMMRNumberOff
   \cueDuring #"scoreSgMcCornoI" #UP R1 * 6/4 * 2
   \oneMMRNumberOn
@@ -473,8 +477,10 @@ SgMcCornoII = \relative c'{
   R1 * 6/4 * 8
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) 
-    ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 2}
+  \cueDuring #"scoreSgMcCornoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 2
+  }
   \oneMMRNumberOn
   R1 * 6/4 * 4
 
@@ -523,7 +529,7 @@ SgMcCornoII = \relative c'{
 
 voiceSgMcCornoI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corno I" "in F"}}
   \set Staff.shortInstrumentName = ""
@@ -534,7 +540,7 @@ voiceSgMcCornoI = \new Voice {
 
 voiceSgMcCornoII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corno II" "in F"}}
   \set Staff.shortInstrumentName = ""
@@ -545,4 +551,3 @@ voiceSgMcCornoII = \new Voice {
 
 quoteScoreSgMcCornoI = \SgMcCornoI
 quoteScoreSgMcCornoII = \SgMcCornoII
-

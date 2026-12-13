@@ -37,8 +37,10 @@ SgMbCornoI = \relative c'' {
   r4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMbCornoII" #DOWN {s4 * 0 -\tweak #'extra-offset #'(0.5 . -1.5 )
-                                        ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuring #"scoreSgMbCornoII" #DOWN {
+    s4 * 0 -\tweak #'extra-offset #'(0.5 . -1.5 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   <<{e2. ~}{s4 \f s8 s \dim}>>
@@ -190,13 +192,13 @@ SgMbCornoII = \relative c {
   fis8 ^\p ([g \dynamicSpannerOff dis' ^\cresc e]) \! b [ ( ^\< c
 
   \tag #'quoteFlautoI \tag #'quoteFlautoII \tag #'quoteOboeI \tag #'quoteContrabasso \tag #'quoteCornoI
-    \tag #'quoteTrombaI \tag #'quoteTrombaII \tag #'quoteTromboneI \tag #'quoteTromboneII \tag #'quoteTromboneIII
-    \tag #'quoteTimpani {
+  \tag #'quoteTrombaI \tag #'quoteTrombaII \tag #'quoteTromboneI \tag #'quoteTromboneII \tag #'quoteTromboneIII
+  \tag #'quoteTimpani {
     a' \! g]) <<{c2. ~}{s4 ^\f s8 s ^\dim}>>
   }
   \elseTag #'quoteFlautoI \elseTag #'quoteFlautoII \elseTag #'quoteOboeI \elseTag #'quoteContrabasso
-    \elseTag #'quoteCornoI \elseTag #'quoteTrombaI \elseTag #'quoteTrombaII \elseTag #'quoteTromboneI
-    \elseTag #'quoteTromboneII \elseTag #'quoteTromboneIII \elseTag #'quoteTimpani {
+  \elseTag #'quoteCornoI \elseTag #'quoteTrombaI \elseTag #'quoteTrombaII \elseTag #'quoteTromboneI
+  \elseTag #'quoteTromboneII \elseTag #'quoteTromboneIII \elseTag #'quoteTimpani {
     a g]) \bindDynamics <<{c2. ~}{s4 ^\f s8 s -\tweak #'minimum-length #6 ^\dim}>>
   }
 
@@ -250,12 +252,12 @@ SgMbCornoII = \relative c {
   e'!4-> \bracketedFF e,!-> e-> ais!->
 
   \tag #'quoteTromboneIII {
-  <<{<gis b dis>2:16 <cis, gis' ais e'>:}{s2 -\tweak #'stencil ##f \p s \dim}>>
+    <<{<gis b dis>2:16 <cis, gis' ais e'>:}{s2 -\tweak #'stencil ##f \p s \dim}>>
     <dis gis b dis>2: \p \dim <dis fisis ais dis>: \!
     gis'4 \pp r r2
   }
   \elseTag #'quoteTromboneIII {
-  <<{b2:16 ais:}{s4 s4 \dim}>>
+    <<{b2:16 ais:}{s4 s4 \dim}>>
     b2: \p \dim ais:
     gis,4 \pp r r2
   }

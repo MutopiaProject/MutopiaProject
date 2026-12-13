@@ -1,6 +1,6 @@
 pieceName = "6. RECITATIV."
 instInfo = #(format "~A, ~A"
-  #'sopranoName #'continuoName )
+                    #'sopranoName #'continuoName )
 
 global = {
   \key d \major
@@ -83,4 +83,3 @@ contFigBass = \figuremode {
   <6 _+>4 <6\!> r4 <6 4>8 <5\+ _+>8
   <_>1
 }
-

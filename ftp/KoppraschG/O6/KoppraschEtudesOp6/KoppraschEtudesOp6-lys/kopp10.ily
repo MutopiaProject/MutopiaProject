@@ -59,4 +59,3 @@ koppTen = \relative c'
     r |
   }
 }
-

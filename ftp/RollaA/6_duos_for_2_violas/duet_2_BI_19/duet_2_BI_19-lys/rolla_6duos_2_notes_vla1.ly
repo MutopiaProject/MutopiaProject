@@ -1,7 +1,8 @@
 \version "2.16.1"
 
 
-twoviolaonemoderato = \new Voice { \relative c' {
+twoviolaonemoderato = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 1"
     \set Staff.midiInstrument = "viola"
     \clef alto
@@ -64,10 +65,12 @@ twoviolaonemoderato = \new Voice { \relative c' {
 
     r4 aes8[aes] bes[ bes] c[c] des[ des des des] des[ des des des] c[ c f f] des[ des ees ees] aes,4 r  ees'8[( d des bes)] g8[( aes)] r8 c a[( bes)] r des b[( c)] r4 ees8[( d des b)] aes2 \grace { c8} bes4 aes8[ g] g2 aes4 \bar ":|:"
 
-}}
+  }
+}
 
 
-twoviolaoneminuetto = \new Voice { \relative c' {
+twoviolaoneminuetto = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 1"
     \set Staff.midiInstrument = "viola"
     \clef alto
@@ -193,128 +196,129 @@ twoviolaoneminuetto = \new Voice { \relative c' {
     %{comment - end of line 8 in the manuscript%}
 
     %{comment - start bar 60%}
-    \repeat volta 2 { c,16[ aes' c, aes'] c,16[ aes' c, aes'] c,16[ aes' c, aes']
-    des,16[ aes' f aes] des,16[ aes' f aes] des,16[ aes' f aes]
-    ees16[ aes ges aes] ees16[ aes ges aes] ees16[ aes ges aes]
-    f16[ aes des, aes'] f16[ aes des, aes'] f16[ aes des, aes']
-    <ges bes>8 r  <ges bes>8 r <f aes>4
-    <ges bes>2 <ges bes>8 r
-    %{comment - end of line 9 in the manuscript%}
+    \repeat volta 2 {
+      c,16[ aes' c, aes'] c,16[ aes' c, aes'] c,16[ aes' c, aes']
+      des,16[ aes' f aes] des,16[ aes' f aes] des,16[ aes' f aes]
+      ees16[ aes ges aes] ees16[ aes ges aes] ees16[ aes ges aes]
+      f16[ aes des, aes'] f16[ aes des, aes'] f16[ aes des, aes']
+      <ges bes>8 r  <ges bes>8 r <f aes>4
+      <ges bes>2 <ges bes>8 r
+      %{comment - end of line 9 in the manuscript%}
 
-    %{comment - start bar 66%}
-    ges4 aes aes bes( bes8) r r4
-    r8 c'16[( bes)] r8 aes16[( ges)] r8 f16[( ees)]
-    des16[( c des d)] ees[( e f ges)] g[( aes ges f)]
-    f[( ees) ges( bes)] des,4 c
-  }
-  \alternative {
-    { c8.[ des32( ees)] des8 r r4}   {des2\fermata des16[( c des d)]}
-  }
-%{comment - end of line 10 and first page in the manuscript%}
+      %{comment - start bar 66%}
+      ges4 aes aes bes( bes8) r r4
+      r8 c'16[( bes)] r8 aes16[( ges)] r8 f16[( ees)]
+      des16[( c des d)] ees[( e f ges)] g[( aes ges f)]
+      f[( ees) ges( bes)] des,4 c
+    }
+    \alternative {
+      { c8.[ des32( ees)] des8 r r4}   {des2\fermata des16[( c des d)]}
+    }
+    %{comment - end of line 10 and first page in the manuscript%}
 
-%{comment - start bar 72%}
+    %{comment - start bar 72%}
 
 
-  ees4-._"Sotto Voce" ees-. ees-.
-  e8[( f)] f4. ees8
-  des4. f16[( ees)] \acciaccatura {ges8} f8[ ees16( des)]
-  b8[( c)] c2
-  \times 2/3{des'8-.\sf[ c-. bes-.]}
-  \times 2/3{aes8-.[ ges-. f-.]}
-  \times 2/3{ees8-.[ f-. des-.]}
+    ees4-._"Sotto Voce" ees-. ees-.
+    e8[( f)] f4. ees8
+    des4. f16[( ees)] \acciaccatura {ges8} f8[ ees16( des)]
+    b8[( c)] c2
+    \times 2/3{des'8-.\sf[ c-. bes-.]}
+    \times 2/3{aes8-.[ ges-. f-.]}
+    \times 2/3{ees8-.[ f-. des-.]}
 
-  \times 2/3 {c8-|[ c( ees)]}
-  \times 2/3 {des8-|[ des( f)]} ees8 r
+    \times 2/3 {c8-|[ c( ees)]}
+    \times 2/3 {des8-|[ des( f)]} ees8 r
 
-  \times 2/3{f8\p[( c) aes-|]}
-  \times 2/3{ees'8[( des) bes-|]}
-  \times 2/3{ees8[( c) aes'-|]}
-  des,16[( c bes c)] bes8 r r4
-  %{comment - end of line 1 in the second page of the manuscript%}
+    \times 2/3{f8\p[( c) aes-|]}
+    \times 2/3{ees'8[( des) bes-|]}
+    \times 2/3{ees8[( c) aes'-|]}
+    des,16[( c bes c)] bes8 r r4
+    %{comment - end of line 1 in the second page of the manuscript%}
 
-  %{comment - start bar 80%}
-  c,8[(aes')c,8(aes')c,8(aes')]
-  des,8[(aes')des,8(aes')des,8(aes')]
-  f8[(aes)f8(aes)f8(aes)]
-  ges[( aes)] aes2
-  \times 2/3{bes'8[aes ges]}
-  \times 2/3{f8[ees des]}
-  \times 2/3{c8[des bes]}
-  \times 2/3{aes8-|[ aes( c)]}
-  \times 2/3{bes8-|[ bes( des)]}
-  c8.[c,16]
-  des4 ees ees
-  <des' ees,>2( c8) r
-  \grace{b'8} c4 c c
-  c8[ bes] bes2
-  %{comment - end of line 2 in the second page of the manuscript%}
+    %{comment - start bar 80%}
+    c,8[(aes')c,8(aes')c,8(aes')]
+    des,8[(aes')des,8(aes')des,8(aes')]
+    f8[(aes)f8(aes)f8(aes)]
+    ges[( aes)] aes2
+    \times 2/3{bes'8[aes ges]}
+    \times 2/3{f8[ees des]}
+    \times 2/3{c8[des bes]}
+    \times 2/3{aes8-|[ aes( c)]}
+    \times 2/3{bes8-|[ bes( des)]}
+    c8.[c,16]
+    des4 ees ees
+    <des' ees,>2( c8) r
+    \grace{b'8} c4 c c
+    c8[ bes] bes2
+    %{comment - end of line 2 in the second page of the manuscript%}
 
-  %{comment - start bar 90%}
-  aes4. f'16[ d] aes'[ f des( aes)]
-  aes8[( ges)] ges2
+    %{comment - start bar 90%}
+    aes4. f'16[ d] aes'[ f des( aes)]
+    aes8[( ges)] ges2
 
-  \times 2/3{r8\sf bes bes]}
-  \times 2/3{b8[( a) aes-|]}
-  \times 2/3{ges8[ aes f]}
+    \times 2/3{r8\sf bes bes]}
+    \times 2/3{b8[( a) aes-|]}
+    \times 2/3{ges8[ aes f]}
 
-  \times 2/3{ees8\p[bes c]}
-  \times 2/3{d8[(ees f]}
-  \times 2/3{ges8[ aes a)]}
+    \times 2/3{ees8\p[bes c]}
+    \times 2/3{d8[(ees f]}
+    \times 2/3{ges8[ aes a)]}
 
-  \times 2/3{r8[ bes bes]}
-  \times 2/3{bes8[( a aes)] }
-  \times 2/3 {ges8[( aes f)]}
+    \times 2/3{r8[ bes bes]}
+    \times 2/3{bes8[( a aes)] }
+    \times 2/3 {ges8[( aes f)]}
 
-  \times 2/3{ees8[bes c]}
-  \times 2/3{d8[(ees f]}
-  \times 2/3{ges8[ aes a)]}
-  %{comment - end of line 3 in the second page of the manuscript%}
+    \times 2/3{ees8[bes c]}
+    \times 2/3{d8[(ees f]}
+    \times 2/3{ges8[ aes a)]}
+    %{comment - end of line 3 in the second page of the manuscript%}
 
-  %{comment - start bar 96%}
-  \grace{d8} c4 \grace{b8} aes4 \grace{ges8} f4
-  \times 2/3{ees8[( d) bes'-|]} bes4. c16[( aes)]
-  aes[( ges) aes( f)] ees4 f4
-  fis2( ges8) r
-  aes,16[( c f c)] aes16[( c f c)] aes16[( c f c)]
-  f,16[( aes d aes)] f16[( aes d aes)] f16[( aes d aes)]
-  ges8[ aes] bes4 bes
-  %{comment - end of line 4 in the second page of the manuscript%}
+    %{comment - start bar 96%}
+    \grace{d8} c4 \grace{b8} aes4 \grace{ges8} f4
+    \times 2/3{ees8[( d) bes'-|]} bes4. c16[( aes)]
+    aes[( ges) aes( f)] ees4 f4
+    fis2( ges8) r
+    aes,16[( c f c)] aes16[( c f c)] aes16[( c f c)]
+    f,16[( aes d aes)] f16[( aes d aes)] f16[( aes d aes)]
+    ges8[ aes] bes4 bes
+    %{comment - end of line 4 in the second page of the manuscript%}
 
-  %{comment - start bar 103%}
-  ees, r \times 2/3 {aes'8\p[( ees) d-|]}
-  ees4 r  \times 2/3 {aes8[( ees) d-|]}
-  ees4 ees ees
-  ees2\fermata
+    %{comment - start bar 103%}
+    ees, r \times 2/3 {aes'8\p[( ees) d-|]}
+    ees4 r  \times 2/3 {aes8[( ees) d-|]}
+    ees4 ees ees
+    ees2\fermata
 
-  e,8_"arbitrio"[ f] ges[ aes bes c des d]
+    e,8_"arbitrio"[ f] ges[ aes bes c des d]
 
-  ees4 ees ees
-  e8[( f)] f4. ees8
-  des4. f16[(ees)] \acciaccatura{ges8} f8[ ees16 des]
-  b8[ c] c2
-  %{comment - end of line 5 in the second page of the manuscript%}
+    ees4 ees ees
+    e8[( f)] f4. ees8
+    des4. f16[(ees)] \acciaccatura{ges8} f8[ ees16 des]
+    b8[ c] c2
+    %{comment - end of line 5 in the second page of the manuscript%}
 
-  %{comment - start bar 111%}
+    %{comment - start bar 111%}
 
-  \times 2/3{des'8[ c bes]}
-  \times 2/3{aes8[ ges f]}
-  \times 2/3{ees8[ f des]}
+    \times 2/3{des'8[ c bes]}
+    \times 2/3{aes8[ ges f]}
+    \times 2/3{ees8[ f des]}
 
-  \times 2/3 {c8-|[c( ees)]}
-  \times 2/3 {des8-|[des( f)]}
-  \times 2/3{ees8[( ges aes)]}
+    \times 2/3 {c8-|[c( ees)]}
+    \times 2/3 {des8-|[des( f)]}
+    \times 2/3{ees8[( ges aes)]}
 
-  \times 2/3{f8[( des bes)]}
-  aes4 bes
-  bes2.\p
-  ees2.(
-  ees16)\sf[ aes( f des)] c4 bes
-  aes r4 bes8.\p[( c16)]
-  aes4 r4 bes8.[( c16)]
-  %{comment - end of line 6 in the second page of the manuscript%}
+    \times 2/3{f8[( des bes)]}
+    aes4 bes
+    bes2.\p
+    ees2.(
+    ees16)\sf[ aes( f des)] c4 bes
+    aes r4 bes8.\p[( c16)]
+    aes4 r4 bes8.[( c16)]
+    %{comment - end of line 6 in the second page of the manuscript%}
 
-  %{comment - start bar 119%}
-  aes4-. aes-.( aes-.) aes2 r4\fermata \bar "|"
+    %{comment - start bar 119%}
+    aes4-. aes-.( aes-.) aes2 r4\fermata \bar "|"
 
   }
 }

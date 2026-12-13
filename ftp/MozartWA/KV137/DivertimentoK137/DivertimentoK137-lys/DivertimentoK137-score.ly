@@ -27,57 +27,57 @@
       % composer = ##f
       instrument = ##f
     }
-      \new StaffGroup = "Strings" <<
-        \new Staff = "violinI" \with {
-          % Violin I
-          instrumentName = "Violin I"
-          shortInstrumentName = "Vln. I"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
+    \new StaffGroup = "Strings" <<
+      \new Staff = "violinI" \with {
+        % Violin I
+        instrumentName = "Violin I"
+        shortInstrumentName = "Vln. I"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violinIFirstMov
-        }
-        \new Staff = "violinII" \with {
-          % Violin II
-          instrumentName = "Violin II"
-          shortInstrumentName = "Vln. II"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinIFirstMov
+      }
+      \new Staff = "violinII" \with {
+        % Violin II
+        instrumentName = "Violin II"
+        shortInstrumentName = "Vln. II"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violinIIFirstMov
-        }
-        \new Staff = "viola" \with {
-          % Viola
-          instrumentName = "Viola"
-          shortInstrumentName = "Vla."
-          midiInstrument = #"viola"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinIIFirstMov
+      }
+      \new Staff = "viola" \with {
+        % Viola
+        instrumentName = "Viola"
+        shortInstrumentName = "Vla."
+        midiInstrument = #"viola"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violaFirstMov
-        }
+        \keepWithTag #'scoreOnly
+        \violaFirstMov
+      }
 
-        \new Staff = "violoncello" \with {
-          % Cello
-          instrumentName = "Violoncello"
-          shortInstrumentName = "Vc."
-          midiInstrument = #"cello"
-        }
-        \new Voice {
-          \keepWithTag #'scoreOnly
-          \celloFirstMov
-        }
-      >>
+      \new Staff = "violoncello" \with {
+        % Cello
+        instrumentName = "Violoncello"
+        shortInstrumentName = "Vc."
+        midiInstrument = #"cello"
+      }
+      \new Voice {
+        \keepWithTag #'scoreOnly
+        \celloFirstMov
+      }
+    >>
 
     \layout {}
     \midi {}
   }
-%  \pageBreak
+  %  \pageBreak
   \tocItem \markup "II. Allegro di molto"
   \score {
     % Second Movement
@@ -88,57 +88,57 @@
       opus = ##f
       instrument = ##f
     }
-      \new StaffGroup = "Strings" <<
-        \new Staff = "violinI" \with {
-          % Violin I
-          instrumentName = "Violin I"
-          shortInstrumentName = "Vln. I"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
+    \new StaffGroup = "Strings" <<
+      \new Staff = "violinI" \with {
+        % Violin I
+        instrumentName = "Violin I"
+        shortInstrumentName = "Vln. I"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violinISecondMov
-        }
-        \new Staff = "violinII" \with {
-          % Violin II
-          instrumentName = "Violin II"
-          shortInstrumentName = "Vln. II"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinISecondMov
+      }
+      \new Staff = "violinII" \with {
+        % Violin II
+        instrumentName = "Violin II"
+        shortInstrumentName = "Vln. II"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violinIISecondMov
-        }
-        \new Staff = "viola" \with {
-          % Viola
-          instrumentName = "Viola"
-          shortInstrumentName = "Vla."
-          midiInstrument = #"viola"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinIISecondMov
+      }
+      \new Staff = "viola" \with {
+        % Viola
+        instrumentName = "Viola"
+        shortInstrumentName = "Vla."
+        midiInstrument = #"viola"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violaSecondMov
-        }
-        \new Staff = "violoncello" \with {
-          % Cello
-          instrumentName = "Violoncello"
-          shortInstrumentName = "Vc."
-          midiInstrument = #"cello"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violaSecondMov
+      }
+      \new Staff = "violoncello" \with {
+        % Cello
+        instrumentName = "Violoncello"
+        shortInstrumentName = "Vc."
+        midiInstrument = #"cello"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \celloSecondMov
-        }
-      >>
+        \keepWithTag #'scoreOnly
+        \celloSecondMov
+      }
+    >>
 
     \layout {}
     \midi {}
   }
- % \pageBreak
+  % \pageBreak
   \tocItem \markup "III. Allegro assai"
   \score {
     % Third Movement
@@ -149,51 +149,51 @@
       opus = ##f
       instrument = ##f
     }
-      \new StaffGroup = "Strings" <<
-        \new Staff = "violinI" \with {
-          % Violin I
-          instrumentName = "Violin I"
-          shortInstrumentName = "Vln. I"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
-          \keepWithTag #'scoreOnly
-          \violinIThirdMov
-        }
-        \new Staff = "violinII" \with {
-          % Violin II
-          instrumentName = "Violin II"
-          shortInstrumentName = "Vln. II"
-          midiInstrument = #"violin"
-        }
-        \new Voice {
+    \new StaffGroup = "Strings" <<
+      \new Staff = "violinI" \with {
+        % Violin I
+        instrumentName = "Violin I"
+        shortInstrumentName = "Vln. I"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinIThirdMov
+      }
+      \new Staff = "violinII" \with {
+        % Violin II
+        instrumentName = "Violin II"
+        shortInstrumentName = "Vln. II"
+        midiInstrument = #"violin"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violinIIThirdMov
-        }
-        \new Staff = "viola" \with {
-          % Viola
-          instrumentName = "Viola"
-          shortInstrumentName = "Vla."
-          midiInstrument = #"viola"
-        }
-        \new Voice {
+        \keepWithTag #'scoreOnly
+        \violinIIThirdMov
+      }
+      \new Staff = "viola" \with {
+        % Viola
+        instrumentName = "Viola"
+        shortInstrumentName = "Vla."
+        midiInstrument = #"viola"
+      }
+      \new Voice {
 
-          \keepWithTag #'scoreOnly
-          \violaThirdMov
-        }
-        \new Staff = "violoncello" \with {
-          % Cello
-          instrumentName = "Violoncello"
-          shortInstrumentName = "Vc."
-          midiInstrument = #"cello"
-        }
-        \new Voice {
-          \compressFullBarRests
-          \keepWithTag #'scoreOnly
-          \celloThirdMov
-        }
-      >>
+        \keepWithTag #'scoreOnly
+        \violaThirdMov
+      }
+      \new Staff = "violoncello" \with {
+        % Cello
+        instrumentName = "Violoncello"
+        shortInstrumentName = "Vc."
+        midiInstrument = #"cello"
+      }
+      \new Voice {
+        \compressFullBarRests
+        \keepWithTag #'scoreOnly
+        \celloThirdMov
+      }
+    >>
 
     \layout {}
     \midi {}
@@ -205,16 +205,16 @@
     print-all-headers = ##t
     %  ragged-last-bottom = ##f
     bookTitleMarkup = \titlePage
-     tocItemMarkup = \markup{
-    \fill-line{
-    \override #'(line-width . 75)
-    \fill-with-pattern #1 #RIGHT .
-    \fromproperty #'toc:text
-    \fromproperty #'toc:page
+    tocItemMarkup = \markup{
+      \fill-line{
+        \override #'(line-width . 75)
+        \fill-with-pattern #1 #RIGHT .
+        \fromproperty #'toc:text
+        \fromproperty #'toc:page
+      }
     }
-  }
 
-%   #(set-paper-size "letter")
+    %   #(set-paper-size "letter")
     top-margin = 0.35\in
     left-margin = 0.4\in
     right-margin = 0.4\in
@@ -230,10 +230,9 @@
     right-margin = 0.5\in
     bottom-margin = 0.75\in
     %}
- #(layout-set-staff-size 16)
+    #(layout-set-staff-size 16)
     indent = 0.85\in
     short-indent = 0.35\in
 
   }
 }
-

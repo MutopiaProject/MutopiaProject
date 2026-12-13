@@ -18,15 +18,15 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2016/12/31-475"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-475"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 #(define (myDynamics dynamic)
-    (if (equal? dynamic "ffsf")
-      0.95
-      (default-dynamic-absolute-volume dynamic)))
+   (if (equal? dynamic "ffsf")
+       0.95
+       (default-dynamic-absolute-volume dynamic)))
 
 dimin = \markup { \italic "dim." }
 cres = \markup { \italic "cresc." }
@@ -43,9 +43,9 @@ adjustTextY = \once \override TextScript.Y-offset = #-6
 
 slurAdjustOne = \shape #'((0.0 . 0.0) (0.0 . 0.5) (0.0 . 0.5) (-1.0 . 1.0)) Slur
 slurAdjustTwo = \shape #'(
-  ((0.0 . 0.0) (0.0 . -0.5) (0.0 . 0.0) (0.0 . -0.5))
-  ((0.0 . 1.0) (0.0 . 0.0) (0.0 . 0.0) (0.0 . 0.0))
-)Slur
+                           ((0.0 . 0.0) (0.0 . -0.5) (0.0 . 0.0) (0.0 . -0.5))
+                           ((0.0 . 1.0) (0.0 . 0.0) (0.0 . 0.0) (0.0 . 0.0))
+                           )Slur
 
 upper = \relative c' {
   \tempo "Largo"

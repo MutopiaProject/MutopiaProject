@@ -12,4 +12,4 @@ dod''4 la' la'' ~|
 la'' sol''4. sol''8 |
 sol''4. fa''16 mi'' fa''4 ~|
 fa''8 mi'' mi''4. re''8 |
-re''2 
+re''2

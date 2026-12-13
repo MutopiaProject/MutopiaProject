@@ -13,4 +13,4 @@ mi''8 re''8 mi''8 fa''8 mi''8 fa''8 re''8 mi''8 re''8 do''8 re''8 si'8 |
 do''8 re''8 mi''8 sol''8 fa''8 mi''8 re''8 do''8 si'4. do''8 |
 do''2 r4 r2. |
 R1. |
-r2 
+r2

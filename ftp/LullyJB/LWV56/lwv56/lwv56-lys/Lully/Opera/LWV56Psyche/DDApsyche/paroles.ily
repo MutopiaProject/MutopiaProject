@@ -1,5 +1,5 @@
 Ar -- rê -- tez cher a -- mant où fuy -- ez "-vous" si vi -- te
-ar -- rê -- tez A -- mour ar -- rê -- tez 
+ar -- rê -- tez A -- mour ar -- rê -- tez
 pou -- vez "-vous" me lais -- ser tris -- te seule in -- ter -- di -- te?
 Je meurs puis -- que vous me quit -- tez
 j'ai vou -- lu vous voir c'est mon cri -- me

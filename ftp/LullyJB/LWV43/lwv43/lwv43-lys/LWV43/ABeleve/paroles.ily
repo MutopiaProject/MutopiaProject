@@ -16,7 +16,7 @@ ou -- ou -- ne -- mis
 ta -- ta -- la la la la lay
 Si vous trai -- tez ain -- si belle I -- ris qui vous ai -- me
 ou -- ou -- ou -- ou hé -- las
-hé -- las que pour -- riez "-vous" fai -- re 
+hé -- las que pour -- riez "-vous" fai -- re
 que pour -- riez
 hé -- las que pour -- riez "-vous" faire à vos en -- ne -- mis
 vos en -- ne -- mis

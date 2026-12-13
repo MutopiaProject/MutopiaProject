@@ -3,38 +3,38 @@
 %#(set-default-paper-size "letter")
 
 \paper {
-    top-margin = 8\mm
-    top-markup-spacing.basic-distance = #6
-    markup-system-spacing.basic-distance = #5
-    top-system-spacing.basic-distance = #12
-    last-bottom-spacing.basic-distance = #12
-    %indent = 0.0
-    line-width = 18.0\cm
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  top-margin = 8\mm
+  top-markup-spacing.basic-distance = #6
+  markup-system-spacing.basic-distance = #5
+  top-system-spacing.basic-distance = #12
+  last-bottom-spacing.basic-distance = #12
+  %indent = 0.0
+  line-width = 18.0\cm
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 #(set-global-staff-size 19)
 
 \header {
-        title = "Clavierübung Vierter Teil Aria mit 30 Veränderungen"
-        subtitle = "\"Goldberg Variationen\""
-        piece = "Variatio 5. a 1 ovvero 2 Clav."
-        mutopiatitle = "Goldberg Variations - 5"
-        composer = "Johann Sebastian Bach (1685-1750)"
-        mutopiacomposer = "BachJS"
-        opus = "BWV 988"
-        date = "1741"
-        mutopiainstrument = "Harpsichord,Clavichord"
-        style = "Baroque"
-        source = "Bach-Gesellschaft Edition 1853 Band 3"
-        license = "CC-BY-SA-4.0"
-        maintainer = "Hajo Dezelski"
-        maintainerEmail = "dl1sdz (at) gmail.com"
-	
- footer = "Mutopia-2014/03/10-1406"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  title = "Clavierübung Vierter Teil Aria mit 30 Veränderungen"
+  subtitle = "\"Goldberg Variationen\""
+  piece = "Variatio 5. a 1 ovvero 2 Clav."
+  mutopiatitle = "Goldberg Variations - 5"
+  composer = "Johann Sebastian Bach (1685-1750)"
+  mutopiacomposer = "BachJS"
+  opus = "BWV 988"
+  date = "1741"
+  mutopiainstrument = "Harpsichord,Clavichord"
+  style = "Baroque"
+  source = "Bach-Gesellschaft Edition 1853 Band 3"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Hajo Dezelski"
+  maintainerEmail = "dl1sdz (at) gmail.com"
+
+  footer = "Mutopia-2014/03/10-1406"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %-------------------definitions
@@ -54,7 +54,8 @@ staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
 soprano =   \relative d' {
-    \repeat volta 2 { %begin repeated section
+  \repeat volta 2 {
+    %begin repeated section
     r16-\hidePP d16 [ e fis ] g [ fis g a ] b [ a g b ] | % 1
     a16 [ g fis e ] d [ e fis g ] a [ fis e d ] | % 2
     g16 [ fis e d ] cis [ d e fis ] g [ b a g ] | % 3
@@ -71,37 +72,39 @@ soprano =   \relative d' {
     \adjBeamTre b8 [ \stemUp fis, e \stemDown g' a  b8 ] \stemNeutral | % 14
     e,8 [ g,8 \clef "bass" a, e' cis a ] | % 15
     fis8 [ \clef "treble" d'8 fis8  a8 ] d4 | % 16
-    } %end of repeated section
-  
-    \repeat volta 2 { %begin repeated section
-  fis8 r8 d,8 r8 fis'4 \downmordent | % 17
-  g8 [ d16 g a8 d,16 a' ] b8 ( [g ] ) | % 18
-  e8 [ c a g' ] fis32 [ e dis16 e8 ~ ] | % 19
-  e8 [ dis \prall ] r8 \clef "bass" a,8 [ g \prallprall fis ] | % 20
-  e8 r8 \clef "treble" e''8 r8 \clef "bass" d,,4 \prallmordent | % 21
-  c8 r8 \clef "treble" e''8 r8 \clef "bass" a,,,4 \prallmordent | % 22
-  b8 r8 \clef "treble" g''' [ fis e dis ] | % 23
-  e8 r8 \clef "bass" \adjTieOne e,,4 ~ e16-\hidePP_[ d c b ] | % 24
-  c16^[ e d e ] g^[ e d e ] c' [ a g a] \clef "treble" | % 25
-  \adjBeamCin fis'16^[ \staffDown a, g a ] \staffUp g' [ d c d ] b' [ g fis g ] | % 26
-  e'16 [ d c d ] fis [ d c d ] g [ d c d ] | % 27
-  a'16 [ d, c b ] c_[ b a g ] fis [ a' g fis ] | % 28
-  g8[-\hideMF b, ] r8 \clef "bass" f,8 [ e d ] | % 29
-  c16 [c' b c ] \clef "treble" d [ c e c ] fis [ c g' c, ]| % 30
-  a'16 [ c, b a ] b8[ d' \clef "bass" d,, \clef "treble" c'' ] | % 31
-  b16 [ g d g ] b^[ g d' b ] \padFerm g'4^\fermata | % 32
+  } %end of repeated section
 
-    } %end repeated section
+  \repeat volta 2 {
+    %begin repeated section
+    fis8 r8 d,8 r8 fis'4 \downmordent | % 17
+    g8 [ d16 g a8 d,16 a' ] b8 ( [g ] ) | % 18
+    e8 [ c a g' ] fis32 [ e dis16 e8 ~ ] | % 19
+    e8 [ dis \prall ] r8 \clef "bass" a,8 [ g \prallprall fis ] | % 20
+    e8 r8 \clef "treble" e''8 r8 \clef "bass" d,,4 \prallmordent | % 21
+    c8 r8 \clef "treble" e''8 r8 \clef "bass" a,,,4 \prallmordent | % 22
+    b8 r8 \clef "treble" g''' [ fis e dis ] | % 23
+    e8 r8 \clef "bass" \adjTieOne e,,4 ~ e16-\hidePP_[ d c b ] | % 24
+    c16^[ e d e ] g^[ e d e ] c' [ a g a] \clef "treble" | % 25
+    \adjBeamCin fis'16^[ \staffDown a, g a ] \staffUp g' [ d c d ] b' [ g fis g ] | % 26
+    e'16 [ d c d ] fis [ d c d ] g [ d c d ] | % 27
+    a'16 [ d, c b ] c_[ b a g ] fis [ a' g fis ] | % 28
+    g8[-\hideMF b, ] r8 \clef "bass" f,8 [ e d ] | % 29
+    c16 [c' b c ] \clef "treble" d [ c e c ] fis [ c g' c, ]| % 30
+    a'16 [ c, b a ] b8[ d' \clef "bass" d,, \clef "treble" c'' ] | % 31
+    b16 [ g d g ] b^[ g d' b ] \padFerm g'4^\fermata | % 32
+
+  } %end repeated section
 }
 
 
 
 %%
 %% Bass Clef
-%% 
+%%
 
 bass = \relative g {
-	\repeat volta 2 { %begin repeated section
+  \repeat volta 2 {
+    %begin repeated section
     g8-\hideMF r8 \clef "treble" b'8 r8 \clef "bass" g,4 | % 1
     fis8 r8 \clef "treble" a'8 r8 \clef "bass" fis,4 | % 2
     e8 r8 \clef "treble" g'8 r8 \clef "bass" e,4 | % 3
@@ -117,10 +120,11 @@ bass = \relative g {
     fis,16 [ e' d cis ] d_[ a d, d' ] e,_[ d' fis, d' ] | % 13
     g,16 [ e' d cis ] d_[ b e, d'] fis,_[ d' g, d'] | % 14
     a [ d cis b ] cis [e a, cis ] e, [ g fis e ] | % 15
-	fis [a d, fis ] \clef "bass" a, [ d fis, a ] d,4 \clef "treble" | % 16
-    } %end of repeated section
-  
-    \repeat volta 2 { %begin repeated section
+    fis [a d, fis ] \clef "bass" a, [ d fis, a ] d,4 \clef "treble" | % 16
+  } %end of repeated section
+
+  \repeat volta 2 {
+    %begin repeated section
     r16 d''16 [ c b ] a [ g fis e ] d [ c' b a ] | % 17
     b16 [ g fis e ] \adjBeamQtr d [ c b a ] g [ g' a b ] | % 18
     c16 [ d e d ] c_[ b a g ] a_[ b c a ] | % 319
@@ -129,7 +133,7 @@ bass = \relative g {
     a16 [ c a e ] g [ c g e ] fis [ c' fis, e ] | % 22
     g16 [ b g e ] b [ b' a b ] g [ b fis b ] | % 23
     g16 [ e g b ] e^[ b g b ] e,8 r8 \clef "bass" | % 24
-	e8 r8 c,8 r8 e'4 | % 25
+    e8 r8 c,8 r8 e'4 | % 25
     d8 r8 b,8 r8 d'4 | % 26
     c8 b a g fis e | % 27
     fis8 [g16 a ] \adjTieOne d,4 ~ d16 [c' b a ] | % 28
@@ -137,19 +141,19 @@ bass = \relative g {
     e'8 [ g, ] r8 b8 [ a  g ] | % 30
     fis16[-\hidePP d' e fis ] g [ d b g ] a [ c g' fis ] | % 31
     g8[-\hideMF g, d b ] \padFerm g4_\fermata | % 32
-      
-    } %end repeated section
+
+  } %end repeated section
 }
 
 
 %% Merge score - Piano staff
 
 \score {
-    \context PianoStaff <<
-        \set PianoStaff.midiInstrument = "harpsichord"
-        \new Staff = "upper" { \clef "treble" \key g \major \time 3/4 \soprano  }
-        \new Staff = "lower"  { \clef "bass" \key g \major \time 3/4 \bass }
-    >>
-    \layout{  }
-    \midi { \tempo 4 = 130 }
+  \context PianoStaff <<
+    \set PianoStaff.midiInstrument = "harpsichord"
+    \new Staff = "upper" { \clef "treble" \key g \major \time 3/4 \soprano  }
+    \new Staff = "lower"  { \clef "bass" \key g \major \time 3/4 \bass }
+  >>
+  \layout{  }
+  \midi { \tempo 4 = 130 }
 }

@@ -76,4 +76,3 @@ koppFortyNine = \relative c'
   c2 r |
   c,1~\< | c2\> r\! | \bar "|."
 }
-

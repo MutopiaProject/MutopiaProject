@@ -17,6 +17,6 @@
     s1 s2
     s2 s1 s2
     s2. s2.
-    s4^\markup \scenic "(tira da parte Achilla.)" 
+    s4^\markup \scenic "(tira da parte Achilla.)"
   }
 >>

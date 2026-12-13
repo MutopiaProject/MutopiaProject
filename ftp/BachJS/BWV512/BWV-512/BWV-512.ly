@@ -15,23 +15,23 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2007/07/24-1010"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/07/24-1010"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key e \minor
 
   \repeat volta 2
   {
     \partial 8 b8        	      	    |
-    g4 a8( b16 c) b4. a8 	      	    |         
+    g4 a8( b16 c) b4. a8 	      	    |
     g8[ fs] fs g16 a g8 fs e4\fermata       |
     c'8 b b4 e8 d d4                  	    |
-    fs,8[ c'] b[ a] a4 g8 s8    	    |   
+    fs,8[ c'] b[ a] a4 g8 s8    	    |
   }
 
   \break
@@ -39,7 +39,7 @@ upper = \relative c''
   \partial 8 b8                             |
   a4 b8( a16 g) a4 b8 c                     |
   d8[ c] c[ b] c[ b] a\noBeam\fermata c     |
-  fs,4 e'8( ds) e16( fs g8) c, b            |   
+  fs,4 e'8( ds) e16( fs g8) c, b            |
   a8[ g'] fs[ e] ds[ cs] b\noBeam\fermata e |
   d!([ c!)]  b([ a)]  b[ ds,]  e\noBeam a   |
   g4( fs8\trill e) e4.\fermata s8           |
@@ -50,7 +50,7 @@ lower = \relative f
 {
   \clef bass
   \key e \minor
-  
+
   \repeat volta 2
   {
     \partial 8 e,8	    |
@@ -71,14 +71,14 @@ lower = \relative f
   b8 a b b, e4._\fermata s8 |
 }
 
-\score 
+\score
 {
-  \new GrandStaff 
+  \new GrandStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout { }
   \midi   { }
 }

@@ -13,13 +13,13 @@ le puis -- sent per -- dre les Dieux
 
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les
-quand deux coeurs 
+quand deux coeurs
 quand deux coeurs sont fi -- dè -- les
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les
-"ah !" "ah !" qu'il est doux 
+"ah !" "ah !" qu'il est doux
 qu'il est doux d'ai -- mer
-quand deux coeurs 
+quand deux coeurs
 quand deux coeurs sont fi -- dè -- les
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les
@@ -29,13 +29,13 @@ quand deux coeurs sont fi -- dè -- les
 
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les
-quand deux coeurs 
+quand deux coeurs
 quand deux coeurs sont fi -- dè -- les
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les
-"ah !" "ah !" qu'il est doux 
+"ah !" "ah !" qu'il est doux
 qu'il est doux d'ai -- mer
-quand deux coeurs 
+quand deux coeurs
 quand deux coeurs sont fi -- dè -- les
 "ah !" qu'il est doux d'ai -- mer
 quand deux coeurs sont fi -- dè -- les

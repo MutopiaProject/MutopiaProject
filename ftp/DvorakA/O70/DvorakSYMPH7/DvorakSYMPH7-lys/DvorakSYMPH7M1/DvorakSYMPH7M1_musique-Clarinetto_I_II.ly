@@ -441,7 +441,7 @@ SgMaClarinettoII = \relative c {
 
   \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \transposition bes
 

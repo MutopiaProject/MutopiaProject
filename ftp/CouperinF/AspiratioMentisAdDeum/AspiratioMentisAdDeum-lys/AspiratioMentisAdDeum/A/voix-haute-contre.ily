@@ -29,4 +29,4 @@ do'1. |
 lab'2 fa' re'4 re' |
 si1 do'2 |
 re'4 mib' mib'2 ( re'4. ) do'8 |
-do'4 
+do'4

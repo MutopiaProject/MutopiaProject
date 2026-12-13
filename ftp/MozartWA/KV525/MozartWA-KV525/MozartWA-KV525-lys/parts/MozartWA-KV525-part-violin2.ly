@@ -17,7 +17,7 @@ thisInstrName = \thisInstrNameII  %----------- /common/variables.ily
 Part = \thisInstrName            %------------[fixed for parts]
 thisClef = \thisClefInstrII       %----------- [manual entry]
 
-%---------------MOVEMENTS 
+%---------------MOVEMENTS
 %---------------First Mov: Allegro
 \include "../01_allegro/music.ily"
 theseNotes = \violinII       %--------------- /mov_/music.ily
@@ -45,29 +45,3 @@ theseNotes = \violinII       %--------------- /mov_/music.ily
 thisTempo = \thisTempoMovIV  %------------- /common/variables.ily
 thisIdentifier = \thisIdentifierMovIV %---- /common/variables.ily
 \bookpart { \include "../common/parts-staff-single-instr.ily" }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

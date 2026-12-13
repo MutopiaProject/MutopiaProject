@@ -77,9 +77,13 @@ violinIFourthMov =  \relative a' {
   | f4) r8 d'-.
   | d4( c8) bes-.
   | a( bes c) <e, c'>-.
-  | << { c'4( bes8) a-. a4( g8) f-. f4( e8) 
-    d-. d4( c8) b-. b4( c8) } \\
-  { d4. c8 bes4. a8 g4. f8 e4. d8 d4( e8) } >> <g, bes'>8-.
+  | <<
+    {
+      c'4( bes8) a-. a4( g8) f-. f4( e8)
+      d-. d4( c8) b-. b4( c8)
+    } \\
+    { d4. c8 bes4. a8 g4. f8 e4. d8 d4( e8) }
+  >> <g, bes'>8-.
   | <g bes'>-. <g bes'>-. <g bes'>-. <g bes'>-.
   | << { bes'4. bes8-. } \\ { c,16( des c des c8) g } >>
 
@@ -135,13 +139,13 @@ violinIFourthMov =  \relative a' {
 
   % 100
   | g4( f8) e-.
-  | e2( 
+  | e2(
   | f4) r8 d'-.
   | d4( c8) bes-.
   | bes4( a8) d,-.\p
   | d4( c8) bes-.
   | bes4( a8) d'-.\f
-  | d4( c8) bes-. 
+  | d4( c8) bes-.
   | bes4( a8) bes-.
   | bes4( a8) g-.
 
@@ -279,9 +283,13 @@ violinIFourthMov =  \relative a' {
   | d4) r8 b'-.
   | b4( a8) g-.
   | fis[( g] a[) <cis, a'>]-.
-  | << { a'4( g8) fis-. fis4( e8) d-. 
-    d4( cis8) b-. b4( a8) gis-. } \\
-  { b4. a8 g4. fis8 e4. d8 cis4. b8 } >>
+  | <<
+    {
+      a'4( g8) fis-. fis4( e8) d-.
+      d4( cis8) b-. b4( a8) gis-.
+    } \\
+    { b4. a8 g4. fis8 e4. d8 cis4. b8 }
+  >>
   | <b gis'>4( <a a'>8)\noBeam <a g'>-.
   | <a g'>-. <a g'>-. <a g'>-. <a g'>-.
   | << { g'4. g8-. } \\ { a,16( bes! a bes a8) a } >>

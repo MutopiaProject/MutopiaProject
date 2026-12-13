@@ -4,9 +4,9 @@
 % LESSON XLIV. Prelude in F # Minor.
 
 \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \clef treble \global \LessonXLVUpperPrel }
-	  	  \new Staff = "lower" { \clef bass \global \LessonXLVLowerPrel }
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" { \clef treble \global \LessonXLVUpperPrel }
+    \new Staff = "lower" { \clef bass \global \LessonXLVLowerPrel }
+  >>
+  \layout { }
 }

@@ -11,4 +11,4 @@ re2 sib,2 |
 do2 mi,4 |
 fa,4. re,8 sol,4 sol,8 mib,8 |
 fa,8. sol,16 la,8 sib,8 mib,4 fa,4 |
-sib,2 
+sib,2

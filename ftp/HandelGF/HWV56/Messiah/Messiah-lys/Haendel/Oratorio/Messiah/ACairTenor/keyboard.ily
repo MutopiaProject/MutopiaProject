@@ -2,12 +2,18 @@
   \new Staff = "left" <<
     \global
     {
-      << { mi''4 fad''  <sold'' mi''>8.( <si'' sold''>16) <sold'' si''>4~ |
-           <si'' sold''>8 la''16 sold'' fad''8 mi'' red''8. si''16 si''4~ |
-           si''8 la''16 sold'' fad''8. mi''16 red'' dod'' si'8 }
-         \\ { <sold' si'>8 <si' mi''> <dod'' mi''> <si' red''>8  si'4 r8 red'' |
-              mi'' si' dod'' sold' si'8. red''16 red''8 <red'' fad''> |
-              <si' mi''>8 dod''16 si' la'8 <dod'' sold'> <si' fad'> <red' fad'> } >> r <si' mi''> |
+      <<
+        {
+          mi''4 fad''  <sold'' mi''>8.( <si'' sold''>16) <sold'' si''>4~ |
+          <si'' sold''>8 la''16 sold'' fad''8 mi'' red''8. si''16 si''4~ |
+          si''8 la''16 sold'' fad''8. mi''16 red'' dod'' si'8
+        }
+        \\ {
+          <sold' si'>8 <si' mi''> <dod'' mi''> <si' red''>8  si'4 r8 red'' |
+          mi'' si' dod'' sold' si'8. red''16 red''8 <red'' fad''> |
+          <si' mi''>8 dod''16 si' la'8 <dod'' sold'> <si' fad'> <red' fad'>
+        }
+      >> r <si' mi''> |
       <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> r <mi'' sold''> |
       <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> r <si'' sold''>\p |
       <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-| \f |
@@ -79,12 +85,18 @@
       << { sold''8. la''16 fad''4 } \\ { <si' mi''>8 <dod'' mi''> mi'' <si' red''>8 } >> <sold' mi''>4 r |
       <lad'' mi'' dod''> r <fad'' red'' si'>-\fermata r |
       R1*2 |
-      << { mi''4 fad''  <sold'' mi''>8.( <si'' sold''>16) <sold'' si''>4~ |
-           <si'' sold''>8 la''16 sold'' fad''8 mi'' red''8. si''16 si''4~ |
-           si''8 la''16 sold'' fad''8. mi''16 red'' dod'' si'8 }
-         \\ { <sold' si'>8 <si' mi''> <dod'' mi''> <si' red''>8  si'4 r8 red'' |
-              mi'' si' dod'' sold' si'8. red''16 red''8 <red'' fad''> |
-              <si' mi''>8 dod''16 si' la'8 <dod'' sold'> <si' fad'> <red' fad'> } >> r <si' mi''> |
+      <<
+        {
+          mi''4 fad''  <sold'' mi''>8.( <si'' sold''>16) <sold'' si''>4~ |
+          <si'' sold''>8 la''16 sold'' fad''8 mi'' red''8. si''16 si''4~ |
+          si''8 la''16 sold'' fad''8. mi''16 red'' dod'' si'8
+        }
+        \\ {
+          <sold' si'>8 <si' mi''> <dod'' mi''> <si' red''>8  si'4 r8 red'' |
+          mi'' si' dod'' sold' si'8. red''16 red''8 <red'' fad''> |
+          <si' mi''>8 dod''16 si' la'8 <dod'' sold'> <si' fad'> <red' fad'>
+        }
+      >> r <si' mi''> |
       <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> r <mi'' sold''> |
       <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> r <si'' sold''>\p |
       <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-| \f |

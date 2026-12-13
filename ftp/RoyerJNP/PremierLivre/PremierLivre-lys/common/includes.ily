@@ -36,7 +36,7 @@
 %%%    file <name>.ily
 %%%
 %%%  (include-score parser name)
-%%%    Set the piece special variable to `name', then parse the 
+%%%    Set the piece special variable to `name', then parse the
 %%%    following LilyPond code:
 %%%       \include "<complete piece pathname>/score.ily"
 %%%
@@ -138,10 +138,10 @@
 #(define *clef* (make-parameter #f))
 
 #(define*-public (include-part-score parser
-                                    name
-                                    score-filename
-                                    from-templates
-                                    #:optional label)
+                                     name
+                                     score-filename
+                                     from-templates
+                                     #:optional label)
    (add-music parser
               (make-music 'Music
                           'page-marker #t
@@ -165,7 +165,7 @@
                       (figures "chiffres")
                       (tag-global #f)
                       (tag-notes #f))
-  "Return an associative list defining a part piece, with the following keys:
+   "Return an associative list defining a part piece, with the following keys:
  - name          the piece name.
  - score         the part piece filename (without directory, nor extension)
                    Default: \"score\"
@@ -192,20 +192,20 @@ combination from the following list:
   #:notes #:instrument #:music
 #:music allows to include some extra music
 The keyword arguments give default values to be used when non-specified in `piece-spec'."
-  (let ((score (or score score-template))
-        (from-templates (not score))
-        (ragged ragged)
-        (indent #f)
-        (tag-global tag-global)
-        (tag-notes tag-notes)
-        (notes notes)
-        (clef clef)
-        (instrument instrument)
-        (music #f))
-    (if clef (*clef* clef)) ;; hack: set *clef* for silence scores
-    (let parse-props ((props piece-spec))
-      (if (not (or (null? props) (null? (cdr props))))
-          (begin
+   (let ((score (or score score-template))
+         (from-templates (not score))
+         (ragged ragged)
+         (indent #f)
+         (tag-global tag-global)
+         (tag-notes tag-notes)
+         (notes notes)
+         (clef clef)
+         (instrument instrument)
+         (music #f))
+     (if clef (*clef* clef)) ;; hack: set *clef* for silence scores
+     (let parse-props ((props piece-spec))
+       (if (not (or (null? props) (null? (cdr props))))
+           (begin
             (case (car props)
               ((#:notes) (set! notes (cadr props)))
               ((#:clef) (set! clef (cadr props)))
@@ -222,17 +222,17 @@ The keyword arguments give default values to be used when non-specified in `piec
               ((#:instrument) (set! instrument (cadr props)))
               ((#:music) (set! music (cadr props))))
             (parse-props (cddr props)))))
-    `((score . ,score)
-      (from-templates . ,from-templates)
-      (ragged . ,ragged)
-      (indent . ,indent)
-      (tag-global . ,tag-global)
-      (tag-notes . ,tag-notes)
-      (notes . ,notes)
-      (clef . ,clef)
-      (instrument . ,instrument)
-      (figures . ,figures)
-      (music . ,music))))
+     `((score . ,score)
+       (from-templates . ,from-templates)
+       (ragged . ,ragged)
+       (indent . ,indent)
+       (tag-global . ,tag-global)
+       (tag-notes . ,tag-notes)
+       (notes . ,notes)
+       (clef . ,clef)
+       (instrument . ,instrument)
+       (figures . ,figures)
+       (music . ,music))))
 
 piecePartSpecs =
 #(define-music-function (parser location piece-specs) (list?)
@@ -246,7 +246,7 @@ piecePartSpecs =
    (define (get-defaults part)
      (let ((part-opus-spec (get-part-opus-spec part)))
        (or (and part-opus-spec (caddr part-opus-spec)) (list))))
-   
+
    (define (get-part-piece parts piece-specs)
      (if (null? parts)
          ;; default silent piece
@@ -264,12 +264,12 @@ piecePartSpecs =
                                             (if forced-clef
                                                 (list #:clef forced-clef)
                                                 (list))))
-                       (piece (apply make-piece spec default-spec)))
+                      (piece (apply make-piece spec default-spec)))
                  (if (and part-name (not (assoc-ref piece 'instrument)))
                      (assoc-set! piece 'instrument part-name))
                  piece)
                (get-part-piece (cdr parts) piece-specs)))))
-   
+
    (let* ((part-opus-spec (get-part-opus-spec (*part*)))
           (parts (append (list (list (*part*) #f))
                          (get-fallbacks (*part*))
@@ -281,7 +281,7 @@ opusPartSpecs =
 #(define-music-function (parser location opus-specs) (list?)
    (let* ((silence-specs '(silence "" ()
                                    (#:ragged #t #:notes "silence"
-                                    #:score-template "score-silence")))
+                                             #:score-template "score-silence")))
           (full-opus-specs (if (not (assoc 'silence opus-specs))
                                (cons silence-specs opus-specs)
                                opus-specs)))
@@ -299,29 +299,29 @@ opusPartSpecs =
 %%% Music functions
 %%%
 
-global = 
+global =
 #(define-music-function (parser location) ()
-  (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
-         (global-music (ly:parser-lookup parser global-symbol)))
-   (if (not (ly:music? global-music))
-       (let* ((global-file (include-pathname "global")))
-         (set! global-music #{ \notemode { \staffStart \include $global-file } #})
-         (ly:parser-define! parser global-symbol global-music)))
-   (ly:music-deep-copy global-music)))
+   (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
+          (global-music (ly:parser-lookup parser global-symbol)))
+     (if (not (ly:music? global-music))
+         (let* ((global-file (include-pathname "global")))
+           (set! global-music #{ \notemode { \staffStart \include $global-file } #})
+           (ly:parser-define! parser global-symbol global-music)))
+     (ly:music-deep-copy global-music)))
 
-includeNotes = 
+includeNotes =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \notemode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \notemode { \include $include-file } #}))
 
-includeLyrics = 
+includeLyrics =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \lyricmode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \lyricmode { \include $include-file } #}))
 
-includeFigures = 
+includeFigures =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
+   (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =
@@ -408,11 +408,11 @@ reIncludeScore =
 %%%
 %%%
 #(define (toplevel-score-handler parser score)
-    (cond ((ly:parser-lookup parser '$current-bookpart)
+   (cond ((ly:parser-lookup parser '$current-bookpart)
           ((ly:parser-lookup parser 'bookpart-score-handler)
            (ly:parser-lookup parser '$current-bookpart) score))
-          ((ly:parser-lookup parser '$current-book)
-           ((ly:parser-lookup parser 'book-score-handler)
-            (ly:parser-lookup parser '$current-book) score))
-          (else
-           (collect-scores-for-book parser score))))
+         ((ly:parser-lookup parser '$current-book)
+          ((ly:parser-lookup parser 'book-score-handler)
+           (ly:parser-lookup parser '$current-book) score))
+         (else
+          (collect-scores-for-book parser score))))

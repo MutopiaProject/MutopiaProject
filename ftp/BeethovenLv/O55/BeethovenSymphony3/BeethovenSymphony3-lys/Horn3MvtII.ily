@@ -61,8 +61,8 @@ hornThreeMvtII = \relative c''
   e8 r r4 |
   R2*7 |
   \times 2/3 {r16 e\f e}
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    \times 2/3 {e\semprePiuF e e} \times 2/3 {\repeat tremolo 6 e16} |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \times 2/3 {e\semprePiuF e e} \times 2/3 {\repeat tremolo 6 e16} |
   e4. e8 |
   e4.\ff e8-.\sf |
   e4. e8-.\sf |
@@ -137,4 +137,3 @@ hornThreeMvtII = \relative c''
   r8 c4\sf\> c8 |
   c4.\p\fermata
 }
-

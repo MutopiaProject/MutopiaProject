@@ -4,7 +4,7 @@ IBasso =  \relative c {
   \clef "bass"
   \key d\major
   \time 4/4
-%page 2
+  %page 2
   \partial 8 r8 |
   d8 d d d d d d d |
   g g a a, d d d,4 |
@@ -21,16 +21,16 @@ IBasso =  \relative c {
   a4 r8 e'8 a,4 r8 e'8 |
   %12
   a,8 a a a a4 d |
-   e8[ d]  e[ e,] a4 a |
+  e8[ d]  e[ e,] a4 a |
   a a a8 a'16 e cis a cis e |
   a,4 r4 r2 |
   %16
-   a8[ a']  a,[ a']  a,[ a']  a,[ a'] |
+  a8[ a']  a,[ a']  a,[ a']  a,[ a'] |
   a,4 r8 e'8  a[ d,]  e[ e,] |
-   a[ \times 2/3 {a'16 e cis]} a4 b8 b b b |
+  a[ \times 2/3 {a'16 e cis]} a4 b8 b b b |
   e dis e dis
-%page 3
-     e[ a,]  b[ b] |
+  %page 3
+  e[ a,]  b[ b] |
   %20
   e e e e a, a a a |
   d cis d cis d d d d |

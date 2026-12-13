@@ -12,4 +12,4 @@ do''8. re''16 re''8. do''16 si'8. do''16 la'8. sol'16 |
 sol'2. r8 sol'' |
 fad''8. re''16 la''8. la''16 la''4 la'8. si'16 |
 do''8. re''16 re''8. do''16 si'8. do''16 la'8. sol'16 |
-sol'2. 
+sol'2.

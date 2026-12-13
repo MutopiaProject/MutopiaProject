@@ -89,4 +89,4 @@ do'2 do'8 do' |
 fa'2 fa'8 mi' |
 fa'2 la8 sib |
 do'4. re'8 do'4 |
-do'2. ~ do'4. 
+do'2. ~ do'4.

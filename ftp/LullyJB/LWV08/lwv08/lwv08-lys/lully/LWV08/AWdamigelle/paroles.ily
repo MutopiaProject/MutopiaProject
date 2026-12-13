@@ -5,7 +5,7 @@
 %%$Que deviendrait l'A mour s'il n'était des coquettes ?
 
 E che sa -- reb -- be a -- mor sen -- za co -- chet -- "te ?"
-E che sa -- reb -- be a -- mor 
+E che sa -- reb -- be a -- mor
 sen -- za sen -- za co -- chet -- te
 sen -- za co -- chet -- "te ?"
 
@@ -15,7 +15,7 @@ fo -- co pri -- vo d'ar -- dor
 ar -- co sen -- za sa -- et -- te.
 
 E che sa -- reb -- be a -- mor sen -- za co -- chet -- "te ?"
-E che sa -- reb -- be a -- mor 
+E che sa -- reb -- be a -- mor
 sen -- za sen -- za co -- chet -- te
 sen -- za co -- chet -- "te ?"
 

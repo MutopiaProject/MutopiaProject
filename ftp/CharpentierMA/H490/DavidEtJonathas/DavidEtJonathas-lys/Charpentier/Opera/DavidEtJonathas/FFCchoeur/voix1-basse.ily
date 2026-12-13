@@ -102,4 +102,3 @@ do'4. do'8 do'4 do |
 sol2. sol4 |
 la4. fa8 sol4 sol |
 do1 \fermata |
-

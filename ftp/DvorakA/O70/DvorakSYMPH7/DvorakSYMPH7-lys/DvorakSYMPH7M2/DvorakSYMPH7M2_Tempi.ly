@@ -20,4 +20,3 @@
 % Définition des tempi
 
 TempoII = {\tempo \markup {\huge \bold "Poco adagio"} 4 = 56}
-

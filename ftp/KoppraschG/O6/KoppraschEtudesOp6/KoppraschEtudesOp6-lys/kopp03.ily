@@ -22,4 +22,3 @@ koppThree = \relative c'
     c d e f g e | c4 r8 e d c | b a g f e d | c2 r4 |
   }
 }
-

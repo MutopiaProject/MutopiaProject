@@ -179,8 +179,8 @@ SgMaFagottoI = \relative c {
   \override Voice.Rest #'Y-offset = #3.0 r4 r8 r4 bes16 \p ( c
   des8 c des bes c ees
   des ) r \once \override Voice.Rest #'extra-offset = #'( 0 . 3.0 ) r
-    \once \override Voice.Rest #'extra-offset = #'( 0 . 3.0 ) r4
-    \revert Voice.Rest #'Y-offset bes16-. %{\mf%} c-.
+  \once \override Voice.Rest #'extra-offset = #'( 0 . 3.0 ) r4
+  \revert Voice.Rest #'Y-offset bes16-. %{\mf%} c-.
   \partcombineAutomatic
   d!8 ( c d bes c ees )
   d ( c d bes4 ) \< ees16-. c-. \!
@@ -791,5 +791,3 @@ voiceSgMaFagottoIAII = \new Voice {
   \clef bass
   \partcombine \SgMaFagottoI \SgMaFagottoII
 }
-
-

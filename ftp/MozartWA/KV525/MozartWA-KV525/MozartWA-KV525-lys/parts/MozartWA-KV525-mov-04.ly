@@ -26,28 +26,3 @@ thisTempo = \thisTempoMovIV
 thisTocLabel = \label \thisLabelMovIV
 \include "../04_allegro/music.ily"
 \bookpart { \include "../common/conductor-staff.ily" }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

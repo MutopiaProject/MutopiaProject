@@ -1,2 +1,2 @@
 \piecePartSpecs #`(;;(vocal)
-                   (bassi))
+                    (bassi))

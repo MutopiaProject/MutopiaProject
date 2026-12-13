@@ -8,4 +8,4 @@ mi, |
 la,2 lad,4 |
 si,2 re |
 dod4. la,8 si,4 dod |
-fad,1 
+fad,1

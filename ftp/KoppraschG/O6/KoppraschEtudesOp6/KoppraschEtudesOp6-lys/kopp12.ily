@@ -56,4 +56,3 @@ koppTwelve = \relative c''
   g2 r |
   \bar "|."
 }
-

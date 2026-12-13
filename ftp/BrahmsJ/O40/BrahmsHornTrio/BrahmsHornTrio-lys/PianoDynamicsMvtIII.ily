@@ -38,8 +38,8 @@ pianoDynamicsMvtIII =
   s2.*2 |
   s16*11\> s16\! |
   s4.
-    \once \override TextScript #'padding = #2.0
-    s-\mDim |
+  \once \override TextScript #'padding = #2.0
+  s-\mDim |
   s16*11\> s16\! |
   s2.*2-\mInTempo |
   s4. s\> | s4. s8 s s\! |
@@ -107,4 +107,3 @@ pianoPedalsMvtIII =
   %Tempo I
   s2.*10 |
 }
-

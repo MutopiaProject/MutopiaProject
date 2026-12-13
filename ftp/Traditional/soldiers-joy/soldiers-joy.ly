@@ -13,7 +13,7 @@
   maintainerWeb = "http://www.wildgardenseed.com"
   lastupdated = "2004-12-19"
   meter = 120
-  
+
   footer = "Mutopia-2004/12/19-510"
   tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
 }
@@ -39,20 +39,20 @@ melody = \relative c'
 
     fis8 a8 fis8 d8
     e8 g8 fis8 e8
+  }
+
+  \alternative {
+    {
+      d4 d8 d8 d4 fis,8( g8 )
     }
 
-    \alternative {
-        {
-          d4 d8 d8 d4 fis,8( g8 )
-        }
-
-        {
-          d'4 << d4 fis >> << d fis >> d8( e8 )
-        }
+    {
+      d'4 << d4 fis >> << d fis >> d8( e8 )
     }
+  }
   \break
 
-% Part 2
+  % Part 2
 
   \repeat volta 2 {
     fis4 g4 a4 g8( fis8)
@@ -78,39 +78,38 @@ melody = \relative c'
 }
 
 harmonies = \chordmode {
-   r4
-   d4 d4 d4 d4
-   d4 d4 d4 d4
-   d4 d4 d4 d4
-   a4 a4 a4 a4
-   d4 d4 d4 d4
-   d4 d4 d4 d4
-   d4 d4 a4 a4
-   d4 d4 d4 d4
-   d4 d4 d4 d4
+  r4
+  d4 d4 d4 d4
+  d4 d4 d4 d4
+  d4 d4 d4 d4
+  a4 a4 a4 a4
+  d4 d4 d4 d4
+  d4 d4 d4 d4
+  d4 d4 a4 a4
+  d4 d4 d4 d4
+  d4 d4 d4 d4
 
-   d4 d4 d4 d4
-   g4 g4 g4 g4
-   d4 d4 d4 d4
-   a4 a4 a4 a4
-   d4 d4 d4 d4
-   g4 g4 g4 g4
-   g4 g4 a4 a4
-   d4 d4 d4 d4
-   d4 d4 d4 d4
+  d4 d4 d4 d4
+  g4 g4 g4 g4
+  d4 d4 d4 d4
+  a4 a4 a4 a4
+  d4 d4 d4 d4
+  g4 g4 g4 g4
+  g4 g4 a4 a4
+  d4 d4 d4 d4
+  d4 d4 d4 d4
 }
 
 \score {
-   <<
-      \context ChordNames {
-         \set chordChanges = ##t
-         \harmonies
-      }
-   \context Staff = one \melody
-   >>
-   
-   \midi { \tempo 4=120 }
-   
-   \layout{ }
-}
+  <<
+    \context ChordNames {
+      \set chordChanges = ##t
+      \harmonies
+    }
+    \context Staff = one \melody
+  >>
 
+  \midi { \tempo 4=120 }
+
+  \layout{ }
+}

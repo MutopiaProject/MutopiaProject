@@ -23,11 +23,11 @@ SgMcContrabasso =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIII
 
@@ -39,7 +39,7 @@ SgMcContrabasso =
   c4 \p \< r r c r r \!
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.5
+  \override DynamicLineSpanner #'staff-padding = #1.5
 
   a2-. \mf \Arco d1 \fz
   g,2-. c1 \fz
@@ -47,7 +47,7 @@ SgMcContrabasso =
   a2 \f r4 r2 r4
 
   \elseTag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 6/4 * 3
   a4 \pp \Pizz a' r a, a' r
@@ -78,7 +78,7 @@ SgMcContrabasso =
   d4-. r r r2 a4-.
   d8 \ff e c d bes c a bes g! gis a a
   d8 e c d bes c a bes g gis a a
-  
+
   \tag #'partScore {
     <<{d1. ~}{s4 \fp \bindDynamics s s s -\tweak #'minimum-length #8 \> s s8 s \!}>>
   }
@@ -118,7 +118,7 @@ SgMcContrabasso =
   R1 * 6/4 * 2
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \mark \default  % Mark A
 
@@ -228,7 +228,7 @@ SgMcContrabasso =
   R1 * 6/4 * 3
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \tupletOn
   \times 4/6 {
@@ -241,7 +241,7 @@ SgMcContrabasso =
   \set tupletSpannerDuration = #(ly:make-moment 1 2)
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.4
+  \override DynamicLineSpanner #'staff-padding = #2.4
 
   \times 4/6 {
     \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis \dim a} \repeat tremolo 3 {gis a )}
@@ -251,7 +251,7 @@ SgMcContrabasso =
   \times 6/8 {cis8 \pp ( d cis d cis d cis d ) a ( bes! a bes a bes a bes )}
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default  % Mark A
 
@@ -264,23 +264,24 @@ SgMcContrabasso =
   }
 
   \tag #'partScore {
-    <<{
-      \times 4/6 {
-        \repeat tremolo 3 {gis8 \mp ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 \pp ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+    <<
+      {
+        \times 4/6 {
+          \repeat tremolo 3 {gis8 \mp ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 \pp ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
 
-        \TempoIIIAcc
+          \TempoIIIAcc
 
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
-        \repeat tremolo 3 {gis8 \< ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a ) \!}
-        \repeat tremolo 3 {gis8 \mf ( a} \repeat tremolo 3 {gis \cresc a}
-        <<{\repeat tremolo 3 {gis8 a )}}{s4 s s8 s \!}>>
-        \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a ) \!}
-      }
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a )}
+          \repeat tremolo 3 {gis8 \< ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a ) \!}
+          \repeat tremolo 3 {gis8 \mf ( a} \repeat tremolo 3 {gis \cresc a}
+          <<{\repeat tremolo 3 {gis8 a )}}{s4 s s8 s \!}>>
+          \repeat tremolo 3 {gis8 ( a} \repeat tremolo 3 {gis a} \repeat tremolo 3 {gis a ) \!}
+        }
       }
       \new Voice
       {
@@ -288,7 +289,8 @@ SgMcContrabasso =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #1
         \repeat percent 10 {s1.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     \times 4/6 {
@@ -326,7 +328,7 @@ SgMcContrabasso =
 
   \key d \minor
   d,4 \pp \Pizz r r d r r
-  
+
   \tag #'partScore {
     \override DynamicLineSpanner #'staff-padding = #2.6
     d4 r r d -\tweak #'minimum-length #5.5 \< r \! r
@@ -344,7 +346,7 @@ SgMcContrabasso =
   a2 \f r4 r2 r4
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 6/4 * 3
   a4 \pp \Pizz
@@ -357,7 +359,7 @@ SgMcContrabasso =
   \mark \default  % Mark A
 
   d4 \Pizz \mf r r d' r r
-  
+
   \tag #'partScore {
     d,4 r r -\tweak #'minimum-length #5.5 \< d' r \! r
     g,,4 r r g' -\tweak #'minimum-length #5.5 \> r \! r
@@ -378,7 +380,7 @@ SgMcContrabasso =
   d8 e c d bes c a bes g gis a a
   d4-. a-. d-. a-. d-. a-.
   d4-. a-. d-. \dim a-. d-. a-.
-  
+
   \tag #'partScore {
     <<{d1. -\tweak #'minimum-length #11.5 ~}{s4 \mp \bindDynamics s s \dim}>>
   }
@@ -466,13 +468,13 @@ SgMcContrabasso =
 
 voiceSgMcContrabasso = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 "Contrabassi"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Cb."
+  \set Staff.shortInstrumentName = "Cb."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef bass

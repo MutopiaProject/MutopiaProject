@@ -262,7 +262,8 @@ pianoRightMvtII = \relative c'
   <c c,> <d d,> <ees ees,>) |
   <<
     \context Voice="1"{\voiceOne <f f,>2.~}
-    {\voiceTwo <c a>4} >> \oneVoice |
+    {\voiceTwo <c a>4}
+  >> \oneVoice |
   \times 3/2 {<f f,>4 <c c,>} |
   \times 3/2 {<d d,>( <ees ees,>)} |
   \afterGrace <c c,>2.\trill {b16[( c])} |
@@ -851,7 +852,7 @@ pianoLeftMvtII = \relative c,
   }
   \repeat unfold 2
   {
-    %Not slurred in the edition I'm using, but it seems that these should also 
+    %Not slurred in the edition I'm using, but it seems that these should also
     %be slurred
     r8 ees,( ees' ees, ees' ees, |
     ees' ees, ees' ees, ees' ees,) |
@@ -874,4 +875,3 @@ pianoLeftMvtII = \relative c,
     }
   >>
 }
-

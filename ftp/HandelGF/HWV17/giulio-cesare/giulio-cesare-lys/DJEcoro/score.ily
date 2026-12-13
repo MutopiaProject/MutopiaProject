@@ -3,11 +3,11 @@
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
       \new InnerStaffGroup <<
-        \instrStaff \markup \instruments { 
+        \instrStaff \markup \instruments {
           \hspace #1
           "Corno I."
           \hspace #1
-          \smaller \italic "ex G." 
+          \smaller \italic "ex G."
         } <<
           \keepWithTag #'(up horn with-breaks) \global
           \includeNotes #"corno1"
@@ -20,7 +20,7 @@
           \hspace #1
           "Corno III."
           \hspace #1
-          \smaller \italic "ex D." 
+          \smaller \italic "ex D."
         } <<
           \keepWithTag #'horn \global
           \includeNotes #"corno3"
@@ -30,7 +30,7 @@
           \includeNotes #"corno4"
         >>
       >>
-    
+
       \instrStaff \markup \instruments { "Oboe I." "Violino I." } <<
         \keepWithTag #'other \global
         \clef treble
@@ -47,12 +47,12 @@
         \includeNotes #"viola"
       >>
     >>
-    
+
     \new InnerChoirStaff <<
       \lyricStaff \markup \instruments { "Cuzzoni, e" "Durastanti." } <<
         \keepWithTag #'other \global
         \clef treble
-        \includeNotes #"soprano1" 
+        \includeNotes #"soprano1"
       >> \includeLyrics #"soprano1-lyrics"
       \lyricStaff \markup \instruments { "Robinson, e" "Senesino." } <<
         \keepWithTag #'other \global
@@ -70,7 +70,7 @@
         \includeNotes #"bass"
       >> \includeLyrics #"lyrics"
     >>
-    
+
     \instrStaff \markup "Bassi." <<
       \scoreInit
       \keepWithTag #'other \global

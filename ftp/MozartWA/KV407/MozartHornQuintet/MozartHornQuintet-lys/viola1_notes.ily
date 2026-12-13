@@ -467,4 +467,3 @@ violaOneMvtIII = \relative c'
   ees4 bes8. bes16 |
   bes4 r |
 }
-

@@ -4,12 +4,12 @@
 % LESSON XXX. Prelude in B flat, Major.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXUpperPrel
-		    \new Staff = "lower" \LessonXXXLowerPrel
-	  >>
-	  \layout { 
-	    indent = 0\mm
-	    
-	  }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXUpperPrel
+    \new Staff = "lower" \LessonXXXLowerPrel
+  >>
+  \layout {
+    indent = 0\mm
+
+  }
 }

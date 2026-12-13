@@ -303,4 +303,3 @@ bassoonIIRondo = \relative c'
   g4 r8 g4 r8 |
   g4 r8 r4 r8 |
 }
-

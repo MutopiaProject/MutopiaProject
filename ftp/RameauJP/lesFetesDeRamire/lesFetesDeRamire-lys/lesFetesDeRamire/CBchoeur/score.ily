@@ -8,7 +8,7 @@
           \line { et hautbois }
         }
       >>
-      \newStaff << 
+      \newStaff <<
         \global \includeNotes "dessus2"
         \instrumentName \markup \instruments {
           \line { \concat { 2 \super es } violons }
@@ -35,8 +35,10 @@
         \global \includeNotes "voix-basse"
       >>\includeLyrics "paroles-basse"
     >>
-    \newStaff << \global \includeNotes "basse"
-                 \instrumentName \markup \instruments { Basse continue } >>
+    \newStaff <<
+      \global \includeNotes "basse"
+      \instrumentName \markup \instruments { Basse continue }
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }

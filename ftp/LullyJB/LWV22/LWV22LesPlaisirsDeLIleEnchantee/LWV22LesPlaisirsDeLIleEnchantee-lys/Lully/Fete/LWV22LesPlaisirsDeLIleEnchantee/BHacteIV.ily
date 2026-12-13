@@ -307,8 +307,10 @@
   \personnage Moron
   \texte {
     Ma foi, son cœur en a sa provision, et...
-    \italic { Il rencontre un regard de la Princesse, qui l'oblige à
-    se retirer.}
+    \italic {
+      Il rencontre un regard de la Princesse, qui l'oblige à
+      se retirer.
+    }
   }
 }
 \tocPiece "Scène VI"

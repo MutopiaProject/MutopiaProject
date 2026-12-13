@@ -10,7 +10,7 @@
 
 
 \header {
- instrument = "Violino II"
+  instrument = "Violino II"
 }
 
 
@@ -25,32 +25,31 @@
 
 \paper {
   print-page-number = ##t
-  tagline = "" 
+  tagline = ""
 }
 
 
 \score {
- \context StaffGroup {
+  \context StaffGroup {
     \context Staff = "ungTanzVvc"
     <<
       \context Voice = "text" \struktur
       \context Voice = vc \violinotwo
     >>
-   }
+  }
 
-  \layout { 
+  \layout {
     \context {
       \Staff \RemoveEmptyStaves
       %% To use the setting globally, uncomment the following line:
       \override VerticalAxisGroup #'remove-first = ##t
-       
+
     }
   }
- \midi {  
+  \midi {
     \context {
       \Score
       %tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }   
+    }
   }
 }
-

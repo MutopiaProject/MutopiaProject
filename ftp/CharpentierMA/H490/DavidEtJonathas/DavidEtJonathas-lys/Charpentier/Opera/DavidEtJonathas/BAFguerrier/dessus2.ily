@@ -31,4 +31,4 @@ mi''4 la' si' |
 dod''4. dod''8 dod'' dod'' |
 re''4 mi''4. mi''8 |
 la'4 si' dod'' |
-\custosNote re'' 
+\custosNote re''

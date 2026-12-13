@@ -40,4 +40,4 @@ sol, fa,4. mi,8 |
 re,2 mi, |
 la,1 |
 sib,4. sol,8 do4 do, |
-fa,4. 
+fa,4.

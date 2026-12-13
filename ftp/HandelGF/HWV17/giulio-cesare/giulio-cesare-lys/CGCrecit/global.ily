@@ -18,4 +18,3 @@
     s2 s4^\markup \scenic "(va per tornar al suo luogo.)"
   }
 >>
-  

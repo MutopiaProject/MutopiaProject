@@ -13,8 +13,8 @@
   subtitle = "des Deux Arabesques"
   composer = "Claude Debussy"
   lastupdated = "2011-10-19"
- footer = "Mutopia-2011/10/25-1777"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2011/10/25-1777"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
@@ -38,7 +38,7 @@ myBreakForFivePages = {
   \pageBreak
 }
 myBreakForThreePages = {
-%  \pageBreak
+  %  \pageBreak
 }
 
 \include "english.ly"
@@ -277,44 +277,46 @@ rhUpA = \relative c''{
   gs8*2/3^\< fs gs e2\! gs4 |\myBreakForThreePages
 }
 
-rhDownA = { \relative c''{
-  a2. gs4 |
-  fs4 ds2.|
-  <d gs,>4 <b' d >2.|
-  <cs, a>4 <a' cs>2. |
-  a2. gs4 |
-  e2 ds4 cs4 |
-  b4 a2 a4 |
-  a4( gs2) s4 |
-  \barNumberCheck#47
-  s1^\markup"mosso" |
-  s1 |
-  s2 <d'' b>4 <d gs,> |
-  <cs a>2 a2 |
-  s1^\markup"mosso" |
-  s1 |
-  s2 <b d>2 |
-  s2 <b d>2 |
-  \barNumberCheck#55
-  gs2^\markup"a tempo" fs4 f |
-  e2 ds |
-  <d gs,>4 <b' d >2. |
-  <cs, a >4 <a' cs>2. |
-  a2. gs4 |
-  e2 ds4 cs |
-  b4 a2 a4 |
-  a4(gs2) s4 |
-  \barNumberCheck#63
-  <c g>4 s2 s4 |
-  s1|
-  s2 s4 <c f>4 |
-  f1
-  c'1~ |
-  c1 |
-  c1~ |
-  c2 cs2 |
+rhDownA = {
+  \relative c''{
+    a2. gs4 |
+    fs4 ds2.|
+    <d gs,>4 <b' d >2.|
+    <cs, a>4 <a' cs>2. |
+    a2. gs4 |
+    e2 ds4 cs4 |
+    b4 a2 a4 |
+    a4( gs2) s4 |
+    \barNumberCheck#47
+    s1^\markup"mosso" |
+    s1 |
+    s2 <d'' b>4 <d gs,> |
+    <cs a>2 a2 |
+    s1^\markup"mosso" |
+    s1 |
+    s2 <b d>2 |
+    s2 <b d>2 |
+    \barNumberCheck#55
+    gs2^\markup"a tempo" fs4 f |
+    e2 ds |
+    <d gs,>4 <b' d >2. |
+    <cs, a >4 <a' cs>2. |
+    a2. gs4 |
+    e2 ds4 cs |
+    b4 a2 a4 |
+    a4(gs2) s4 |
+    \barNumberCheck#63
+    <c g>4 s2 s4 |
+    s1|
+    s2 s4 <c f>4 |
+    f1
+    c'1~ |
+    c1 |
+    c1~ |
+    c2 cs2 |
 
-}}
+  }
+}
 
 lhUpA = {
   \stemUp\slurUp
@@ -324,8 +326,8 @@ lhUpA = {
   s1|
   fs'2.( f'4) |
   s1 * 11|
-  d'1 
-  s1 
+  d'1
+  s1
   s4 fs'2( e'4) |
   s1
   fs'2.( f'4) |
@@ -584,16 +586,16 @@ lhDownEE = {
       \numericTimeSignature
       \time 4/4
       \new Voice = "red" {
-	%{colorize } \override NoteHead #'color = #red %}
-	\rhUpE
-	\rhUpA
-	\rhUpEE
+        %{colorize } \override NoteHead #'color = #red %}
+        \rhUpE
+        \rhUpA
+        \rhUpEE
       }
       \new Voice = "green" {
-	%{colorize } \override NoteHead #'color = #green %}
-	\rhDownE
-	\rhDownA
-	\rhDownEE
+        %{colorize } \override NoteHead #'color = #green %}
+        \rhDownE
+        \rhDownA
+        \rhDownEE
       }
       \new Voice = "dynamics" {
       }
@@ -602,19 +604,19 @@ lhDownEE = {
       \numericTimeSignature
       \time 4/4
       \new Voice = "blue" {
-	%{colorize } \override NoteHead #'color = #blue %}
-	\lhUpE
-	\lhUpA
-	\lhUpEE
+        %{colorize } \override NoteHead #'color = #blue %}
+        \lhUpE
+        \lhUpA
+        \lhUpEE
       }
       \new Voice = "grey" {
-	%{colorize } \override NoteHead #'color = #grey %}
-	\lhDownE \bar "||"
-	\lhDownA \bar "||"
-	\lhDownEE \bar "|."
+        %{colorize } \override NoteHead #'color = #grey %}
+        \lhDownE \bar "||"
+        \lhDownA \bar "||"
+        \lhDownEE \bar "|."
       }
       \new Voice = "pedal" {
-	\set Staff.pedalSustainStyle = #'bracket
+        \set Staff.pedalSustainStyle = #'bracket
       }
     >>
   >>
@@ -635,4 +637,3 @@ lhDownEE = {
     }
   }
 }
-

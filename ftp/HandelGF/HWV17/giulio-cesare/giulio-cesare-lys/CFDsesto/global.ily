@@ -3,10 +3,10 @@
 \scoreTempo \markup Andante.
 s2.*15
 \scoreSegno
-s2.*64 s4 
+s2.*64 s4
 \scoreFine
 \bar "|." \break
-s2 
+s2
 s2.*20
 \tag #'(up partUp partBoth) \segnoUpEndMark
 s2.

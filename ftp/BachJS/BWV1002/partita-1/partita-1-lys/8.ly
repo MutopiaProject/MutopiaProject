@@ -1,7 +1,7 @@
 % Movement 8, Double
 \version "2.24.3"
 
-viiiA =  { 
+viiiA =  {
   b'8 d'' fis'' |
   % 1
   b''8  fis''8  d''8  b'8  d''8  fis''8  b''8  fis''8  |
@@ -53,7 +53,7 @@ viiiA =  {
   % 23
   cis''4  d''4  e''4  d''4  |
   % 24
-   cis''8[ b'8  a'8  b'8] \stemNeutral  cis''8  a'8  fis'8  dis''8  |
+  cis''8[ b'8  a'8  b'8] \stemNeutral  cis''8  a'8  fis'8  dis''8  |
   % 25
   e''8  b'8  g''8  a8  b8  g''8  fis''8  dis''8  |
   % 26
@@ -79,7 +79,7 @@ viiiA =  {
   % 36
   eis'8  gis'8  cis''8  dis''8  eis''8  fis''8  gis''8  a''8  |
   % 37
-  b''8(   a''8)  gis''8(   fis''8)  cis''8(  a''16  gis''16   fis''8)  
+  b''8(   a''8)  gis''8(   fis''8)  cis''8(  a''16  gis''16   fis''8)
   eis''8  |
   % 38
   fis''8  b'8  a'8  gis'8  fis'8  e'8  dis'8  cis'8  |
@@ -145,9 +145,9 @@ viiiA =  {
   b2  r8
 }
 
-viiiB =  { 
+viiiB =  {
   \partial 8*3 s8*3
-  s1*19 s8*5  
+  s1*19 s8*5
   \stemDown
   % 20
   fis''8  a''8  d''8  |
@@ -161,7 +161,7 @@ viiiB =  {
   <e' a>8  s1*44
   % 68
   s2
-} 
+}
 
 viiiStaff = \context Staff <<
   \context Voice=A \viiiA

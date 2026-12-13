@@ -53,8 +53,8 @@ hornNotes = \relative c''
   %4/4
   c2-> g-> |
   c,4~-> \times 2/3 {c16 r g'8-_( c-_}
-    \times 2/3 {d-_ c-_ d-_}
-    \times 2/3 {d-_ e-_ c-_} |
+  \times 2/3 {d-_ c-_ d-_}
+  \times 2/3 {d-_ e-_ c-_} |
   \repeat unfold 2
   {
     e8.->(\> d16) c4~\! \breathe c16\< d-_( c-_ d-_ d-_ e-_ c-_ d-_) |
@@ -63,19 +63,19 @@ hornNotes = \relative c''
 
   e2)\p r8 e-_(_\moltoEspress\< e-_ e-_) |
   \times 2/3 {g-.->(\> f-. e-.} d4~)\!
-    \times 2/3 {d8 e-_( f-_}
-    \times 2/3 {d-_ e-_ f-_} |
+  \times 2/3 {d8 e-_( f-_}
+  \times 2/3 {d-_ e-_ f-_} |
   e8.-_) b16-.( e4-_) r8 e-_(\< e-_ e-_) |
   \times 2/3 {g-.->(\> f-. e-.} d4~)\!
-    \times 2/3 {d8 e-_( f-_}
-    \times 2/3 {d-_ e-_ f-_} |
+  \times 2/3 {d8 e-_( f-_}
+  \times 2/3 {d-_ e-_ f-_} |
   \setTextCresc
   f8.)\< c16-.( f4~--) f8. des16( f4~--) |
 
   %3/2
   f8. d16( f4~--) f8 e( g fis)
-    \times 2/3 {f[--( e-- ees]--}
-    \times 2/3 {c[-- bes-- aes]--} |
+  \times 2/3 {f[--( e-- ees]--}
+  \times 2/3 {c[-- bes-- aes]--} |
 
   %2/2
   g1~->)\mfp | g~ | g~ | g~ | g4 r r2 |
@@ -125,8 +125,8 @@ hornNotes = \relative c''
   fis8[ r g e] c g e c |
   g1( |
   \clef bass
-    \set Staff.middleCPosition = #-1
-    c,4) r r2 |
+  \set Staff.middleCPosition = #-1
+  c,4) r r2 |
   \clef treble
   R1*8 |
 
@@ -184,8 +184,8 @@ hornNotes = \relative c''
   g d b e |
   d c8 b a4 g |
   \clef bass
-    \set Staff.middleCPosition = #-1
-    d1~ |
+  \set Staff.middleCPosition = #-1
+  d1~ |
   d4) \clef treble g(_\pocoCresc c d |
   g1~) |
   g4 c,( g' a |
@@ -244,7 +244,7 @@ hornNotes = \relative c''
   c-. g-. e-. a-. |
   g1~\fp | g~ | g2 r |
   r_\markup{\column{"(sans les" "Pistons)"}} g'_(\( | %TODO: I'm not totally happy with the slurs here
-  
+
   %6/8
   bes4)_\espress bes8-.\) bes( c d |
   e4 d8 c4) e8( |
@@ -306,4 +306,3 @@ hornNotes = \relative c''
     }
   >>
 }
-

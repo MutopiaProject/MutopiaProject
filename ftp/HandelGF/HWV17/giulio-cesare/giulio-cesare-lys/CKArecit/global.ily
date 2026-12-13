@@ -19,6 +19,6 @@
     s2.  s1 s2
     s2  s1*7
     s8 s8^\markup \scenic "(parte.)" s2
-    s2 
+    s2
   }
 >>

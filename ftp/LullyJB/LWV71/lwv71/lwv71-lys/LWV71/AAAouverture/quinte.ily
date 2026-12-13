@@ -36,4 +36,3 @@ re'4. re'8 mi'4. si8 |
 do'4 la4 sol4. sol8 |
 sol2. r2. |
 sol2. |
-

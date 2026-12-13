@@ -11,14 +11,14 @@ global = \includeNotes #"global"
       \lyricStaff \markup Cornelia. <<
         \keepWithTag #'() \global
         \cornelia \includeNotes #"cornelia"
-      >> \includeLyrics #"cornelia-lyrics"            
+      >> \includeLyrics #"cornelia-lyrics"
     >>
     \new PianoStaff <<
       \new Staff <<
         \keepWithTag #'() \global
         \clef treble
         \set Staff.printPartCombineTexts = ##f
-        \partcombine \includeNotes #"violino1" 
+        \partcombine \includeNotes #"violino1"
         \keepWithTag #'() \includeNotes #"violino2"
       >>
       \new Staff <<

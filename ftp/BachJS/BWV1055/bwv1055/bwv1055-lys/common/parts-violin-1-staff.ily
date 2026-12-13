@@ -20,9 +20,11 @@
 %-------Typeset music
 \score {
   \keepWithTag #'printed
-        <<
-          \new Staff = "Staff_violinI"  { \set Staff.instrumentName = #"Violin I"
-                                          \clef treble \global \condenseRests \violinI }
-        >>
-    \layout{ }
+  <<
+    \new Staff = "Staff_violinI"  {
+      \set Staff.instrumentName = #"Violin I"
+      \clef treble \global \condenseRests \violinI
+    }
+  >>
+  \layout{ }
 }

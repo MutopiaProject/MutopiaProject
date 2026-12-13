@@ -1,6 +1,6 @@
 
 upperKeyb =   \relative c'' {
-    \partial 8 e8
+  \partial 8 e8
   | a8.^\scrCourtMordentRight gis32 fis e d cis b
   | \nachschlag\appoggiatura b8 cis8~ cis32 b cis d cis b a gis
   | \nachschlag\appoggiatura gis8 a8. gis32 fis e d cis b
@@ -38,7 +38,7 @@ upperKeyb =   \relative c'' {
   %30
   | a16 gis32 a b a gis fis e16. d32
   | \tag #'printed { \appoggiatura d8 cis4. ~ } \tag #'played { d16 cis16 ~ cis4 ~ }
-    \hideTupletBracket \tupletUp
+  \hideTupletBracket \tupletUp
   | cis8. \tuplet 3/2 { cis32 d e} d16 cis
   | \tag #'printed { cis16(^\prall } \tag #'played { \tuplet 3/2 { d64 cis d } cis32( } b16) b( dis) dis( e)
   | a,8._[ \tuplet 3/2 { a32 b cis } b16 a]
@@ -73,21 +73,21 @@ upperKeyb =   \relative c'' {
   | \tag #'printed { b4. ~ } \tag #'played { \scaleDurations 1/3 \repeat unfold 9 { cis16 b } }
   | \tag #'printed { b4.^~ } \tag #'played { \scaleDurations 1/3 { \repeat unfold 8 { cis16 b } cis b ~ } }
   %60
-    \setBeatStructureEigth 
+  \setBeatStructureEigth
   | \tuplet 3/2 8 { b16 e,-\hideMP fis gis a b b cis d }
   | \tuplet 3/2 8 { cis16 fis,gis a b cis cis dis e }
   | \tuplet 3/2 8 { dis16_[ gis,a] b cis dis dis e fis }
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | \tag #'printed { \nachschlag\appoggiatura fis8 e8. } \tag #'played { fis16 e8 } dis32( e fis e dis16)
   | \tag #'printed { \appoggiatura dis8 e8. } \tag #'played { dis16 e8 } e32( fis g fis e16)
   %65
   | \tag #'printed { \appoggiatura e8 d!8. } \tag #'played { e16 d8 } cis32( d e d cis16)
   | \tag #'printed { \appoggiatura cis8 d8. } \tag #'played { cis16 d8 } d32( e fis e d16)
-    \setBeatStructureEigth
+  \setBeatStructureEigth
   | \tuplet 3/2 8 { cis16 a'gis fis e dis dis cis b }
   | \tuplet 3/2 8 { b16 gis'fis e dis cis cis b a }
   | \tuplet 3/2 8 { a16 fis'e dis cis b b a gis }
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   %70
   | gis8. ais32 b cis b ais16
   | g'16 fis8 e32 dis e16 cis
@@ -116,7 +116,7 @@ upperKeyb =   \relative c'' {
   | d16_[ b( ais b) fis b32 cis]
   | d16[( cis32 b]) \tag #'printed { \nachschlag\appoggiatura b8 gis'8. } \tag #'played { b,16 gis'8 } b,16
   | a16( gis32 fis) fis'8.[^\scrCourtMordent e16]
-    \setBeatStructureEigth
+  \setBeatStructureEigth
   | \tuplet 3/2 8 { d16-! cis-! b-! a-! gis-! fis-! eis fis gis }
   | \tag #'printed { \setUpPrallSpanner \shapeSlurC cis,4.\startTrillSpan ~ } \tag #'played { \scaleDurations 1/3 { b16-\hidePPPP cis \repeat unfold 8 { d cis } } }
   %95
@@ -128,8 +128,10 @@ upperKeyb =   \relative c'' {
   %100
   | \tuplet 3/2 8 { eis'fis,eis fis gis a a gis fis }
   | \tuplet 3/2 8 { fis'16 eis fis b a gis }
-        <<{ \hideNotes b'8\rest \unHideNotes }  %{ between-staff spacer %}  
-        \\{ \tuplet 3/2 8 { a,16 gis fis] } }>>
+  <<
+    { \hideNotes b'8\rest \unHideNotes }  %{ between-staff spacer %}
+    \\{ \tuplet 3/2 8 { a,16 gis fis] } }
+  >>
   | \tuplet 3/2 8 { eis16 dis cis d cis b cis b a }
   | \tag #'printed { \appoggiatura gis8 fis ~ } \tag #'played { gis16 fis16 ~ } \tuplet 3/2 8 { fis16 eis fis g fis eis! }
   | \tag #'printed { \nachschlag\appoggiatura eis8 fis8 ^~ } \tag #'played { eis16 fis16 ~ } \tuplet 3/2 8 { fis16_[ cis'd] e! d cis }
@@ -141,7 +143,7 @@ upperKeyb =   \relative c'' {
   | \tuplet 3/2 8 { fis16 e! d } \tag #'printed { \appoggiatura d8 cis8.[ } \tag #'played { d16 cis8 } fis32 e]
   %110
   | \tuplet 3/2 8 { d16 cis b a gis fis b a gis }
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | \alignBeamSix fis16 eis fis a d,fis
   | b fis gis b e,! gis
   | \alignBeamQtr cis16 gis ais cis fis,ais
@@ -159,9 +161,9 @@ upperKeyb =   \relative c'' {
   | \tuplet 3/2 { fis16[ gis a] } cis,8. bis32 ais
   | \tuplet 3/2 { bis16[ dis fis] } a!8. gis32 fis
   %125
-    \setBeatStructureEigth
+  \setBeatStructureEigth
   | \tuplet 3/2 8 { gis16 fis e dis e fis e dis cis }
-    \setTrillSpanner
+  \setTrillSpanner
   | \tag #'printed { \shapeSlurC gis4.\startTrillSpan ~ } \tag #'played { \scaleDurations 1/3 { \repeat unfold 9 { a16-\hidePPPP gis } } }
   | \tag #'printed { \shapeSlurC gis4.\stopTrillSpan ~ } \tag #'played { \scaleDurations 1/3 { \repeat unfold 9 { a16 gis } } }
   | \tag #'printed { \shapeSlurC gis4.~ } \tag #'played { \scaleDurations 1/3 { \repeat unfold 9 { a16 gis } } }
@@ -173,14 +175,18 @@ upperKeyb =   \relative c'' {
   | \tuplet 3/2 8 { e16 cis d } a8.[ cis32 d]
   | \tuplet 3/2 8 { fis16 cis d a cis d fis,_[ cis'dis] }
   %135
-  | \tuplet 3/2 8 { e16 fis gis } 
-    << { \hideNotes e''8\rest \unHideNotes } \\  %{ <-------- Spacer between staves  %}
-       { \tuplet 3/2 8 { \tupletUp a,,16[ gis fis] } } >>
-       \tag #'printed { \appoggiatura fis8 gis ~ } \tag #'played { fis16 gis ~ }
+  | \tuplet 3/2 8 { e16 fis gis }
+  <<
+    { \hideNotes e''8\rest \unHideNotes } \\  %{ <-------- Spacer between staves  %}
+    { \tuplet 3/2 8 { \tupletUp a,,16[ gis fis] } }
+  >>
+  \tag #'printed { \appoggiatura fis8 gis ~ } \tag #'played { fis16 gis ~ }
   | \tuplet 3/2 8 { gis16 fis e dis e fis bis,cis dis }
-    \setBeatStructureHalf
-  | << { \hideNotes e'4.\rest \unHideNotes } \\  %{ <-------- Spacer between staves  %}
-       { gis,,16 cis e8^! \tag #'printed { dis^\turn } \tag #'played { e32 dis cis dis } } >>
+  \setBeatStructureHalf
+  | <<
+    { \hideNotes e'4.\rest \unHideNotes } \\  %{ <-------- Spacer between staves  %}
+    { gis,,16 cis e8^! \tag #'printed { dis^\turn } \tag #'played { e32 dis cis dis } }
+  >>
   | cis4 e8
   | a8.^\scrCourtMordentRight gis32( fis e d cis b)
   %140
@@ -200,34 +206,38 @@ upperKeyb =   \relative c'' {
   | fis16 gis \tag #'printed { gis\prall } \tag #'played { \tuplet 3/2 { gis32 fis gis } } fis32 gis a8~
   | a16 gis32 a b a gis fis e16. d32
   | \tag #'printed { \appoggiatura d8 \shapeSlurB cis4.~ } \tag #'played { d8 cis4 ~ }
-    \setBeatStructureEigth \stemNeutral
-  | \tuplet 3/2 8 { \lessBeamSlant cis16 a, b cis d e e fis g
-  %155
-  | fis b,cis d e fis fis gis! a
-  | gis cis,d e fis gis gis a b } %end tuplets
-    \setBeatStructureHalf
+  \setBeatStructureEigth \stemNeutral
+  | \tuplet 3/2 8 {
+    \lessBeamSlant cis16 a, b cis d e e fis g
+    %155
+    | fis b,cis d e fis fis gis! a
+    | gis cis,d e fis gis gis a b
+  } %end tuplets
+  \setBeatStructureHalf
   | \tag #'printed { \nachschlag\appoggiatura b8 a8. } \tag #'played { b16 a8 } gis32 a b a gis16
   | \tag #'printed { \nachschlag\appoggiatura gis8 a8. } \tag #'played  { gis16 a8 } a32 b c b a16
   | \tag #'printed { \nachschlag\appoggiatura a8 g8. }  \tag #'played  { a16 g8 } fis32 g a g fis16
   %160
   | \tag #'printed { \nachschlag\appoggiatura fis8 g8. }  \tag #'played  { fis16 g8 } g32 a b a g16
-    \setBeatStructureEigth
-  | \tuplet 3/2 8 { fis16 d'cis b a gis! gis fis e
-  | e16 cis'b a gis fis fis e d
-  | d16 b'a gis fis e e d cis } % end tuplets
-    \setBeatStructureHalf
+  \setBeatStructureEigth
+  | \tuplet 3/2 8 {
+    fis16 d'cis b a gis! gis fis e
+    | e16 cis'b a gis fis fis e d
+    | d16 b'a gis fis e e d cis
+  } % end tuplets
+  \setBeatStructureHalf
   | cis8.^\scrCourtMordentRight dis32 e fis e dis16
   %165
   | c'16 b8 a32 gis! a16 fis
   | dis16 e32 fis e4~
   | e4 r8
   | r8 r \shapeSlurH e'^\scrCourtMordentRight ~
-    \setBeatStructureEigth
+  \setBeatStructureEigth
   | \tuplet 3/2 8 { e16 cis d e fis gis a gis a }
   %170
   | \tag #'printed { \nachschlag\appoggiatura e8 d8.[ } \tag #'played { e16 d8 } d32 e fis e d16]
   | \tuplet 3/2 8 { d16 cis b \alignBeamSep cis e gis a gis a }
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | \tag #'printed { \nachschlag\appoggiatura cis,8 b8. } \tag #'played { cis16 b8 } b32 cis d cis b16
   | a16 gis32 a b cis d e fis8~
   | fis16[ e] \tag #'printed { \nachschlag\appoggiatura a,8 gis8. } \tag #'played { a16 gis8 } a16
@@ -267,7 +277,7 @@ upperKeyb =   \relative c'' {
 }
 
 lowerKeyb = \relative c {
-    \partial 8 a8
+  \partial 8 a8
   | a'8( a gis)
   | a8( a e)
   | fis8-! d-! e-!
@@ -297,7 +307,7 @@ lowerKeyb = \relative c {
   | a'cis,e
   | a,4 a'8
   %25
-    \clef treble
+  \clef treble
   | a'8( a a)
   | e8( e e)
   | fis8( fis fis)
@@ -343,7 +353,7 @@ lowerKeyb = \relative c {
   %60
   | a8 r fis
   | b8 r gis
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | cis8 cis'bis
   | cis8 ais fis
   | b,8 b'ais

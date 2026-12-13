@@ -1,5 +1,5 @@
 % This file contains only the pure music, plus the standard staff
-% definitions. 
+% definitions.
 % The source I used is the notes from Neue Mozartausgabe. I have left out
 % all accidentals written in small print.
 
@@ -7,7 +7,7 @@
 
 pizz = \markup{\italic "pizzicato"}
 
-ViolinINotes =  { 
+ViolinINotes =  {
   r8^\pizz <fis'  d''  >8<fis'  d''  >8 r8  <fis' d''  >8<fis'  d''  >8|
   % 2
   r8  <e'  d''  >8<e'  d''  >8 r8  <e'  d''  >8<e'  d''  >8|
@@ -95,7 +95,7 @@ ViolinINotes =  {
   r8  <fis'  d''  >8 <fis'  d''>8 r8  <e' cis''  >8<e'  cis''  >8|
   % 44
   <fis'  d''  >8 r8 r8 r4 r8 \bar "|."
-} 
+}
 
 ViolinIStaff =  {
   \clef "treble"
@@ -104,7 +104,7 @@ ViolinIStaff =  {
   \ViolinINotes
 }
 
-ViolinIINotes =  { 
+ViolinIINotes =  {
   <d'  fis'>8^\pizz r8 r8  <d'  fis'>8 r8 r8  |
   % 2
   <d'  e'>8 r8 r8  <d' e'>8 r8 r8  |
@@ -195,7 +195,7 @@ ViolinIINotes =  {
   <a  fis'  >8 r8 r8  <g'  a'  >8 r8 r8  |
   % 44
   <fis'  a'  >8 r8 r8 r4 r8 \bar "|."
-} 
+}
 
 ViolinIIStaff =  {
   \clef "treble"
@@ -204,8 +204,8 @@ ViolinIIStaff =  {
   \ViolinIINotes
 }
 
-ViolaNotes =  
-  { 
+ViolaNotes =
+{
   a8^\pizz r8 r8  a8  r8 r8  |
   % 2
   b8  r8 r8  b8  r8 r8  |
@@ -293,7 +293,7 @@ ViolaNotes =
   d'8  r8 r8  <cis'  e'  >8 r8 r8  |
   % 44
   d'8  r8 r8 r4 r8 \bar "|."
-} 
+}
 
 ViolaStaff =  {
   \clef "alto"
@@ -302,133 +302,133 @@ ViolaStaff =  {
   \ViolaNotes
 }
 
-MandolinNotes =  { 
+MandolinNotes =  {
   d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8 a''8  |
   % 2
-  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8  
+  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8
   d'''8  |
   % 3
-  a'16  b'16  cis''16  d''16  e''16  fis''16  g''16  fis''16  
+  a'16  b'16  cis''16  d''16  e''16  fis''16  g''16  fis''16
   g''16  e''16  cis''16  e''16  |
   % 4
   d''16  fis''16  d''16  a'16  fis'16  a'16  d'4  r8  |
   % 5
-  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8
   a''8  |
   % 6
-  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8  
+  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8
   d'''8  |
   % 7
-  a'16  b'16  cis''16  d''16  e''16  cis''16  a'8  cis''8  
+  a'16  b'16  cis''16  d''16  e''16  cis''16  a'8  cis''8
   e''8  |
   % 8
-  e'16  fis'16  g'16  a'16  b'16  cis''16  d''16  cis''16  
+  e'16  fis'16  g'16  a'16  b'16  cis''16  d''16  cis''16
   d''16  a'16  fis'16  d'16  |
   % 9
-  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8
   a'8  |
   % 10
-  gis'16  b'16  e''16  b'16  gis'16  b'16  a'16  cis''16  
+  gis'16  b'16  e''16  b'16  gis'16  b'16  a'16  cis''16
   e''16  cis''16  a'16  cis''16  |
   % 11
-  fis'16  a'16  d''16  a'16  fis''16  d''16  cis''16  e''16  
+  fis'16  a'16  d''16  a'16  fis''16  d''16  cis''16  e''16
   a''16  cis''16  b'16  gis''16  |
   % 12
-  a'16  cis''16  e''16  a''16  e''16  cis''16  a'16  cis''16  
+  a'16  cis''16  e''16  a''16  e''16  cis''16  a'16  cis''16
   e''16  cis''16  a'16  cis''16  |
   % 13
-  a'16  d''16  fis''16  d''16  a'16  d''16  gis'16  b'16  
+  a'16  d''16  fis''16  d''16  a'16  d''16  gis'16  b'16
   e''16  b'16  gis'16  b'16  |
   % 14
   a'16  e''16  cis''16  a'16  e'16  cis'16  <a e'  a'>4 r8      |
   % 15
-  fis'16  cis''16  a''16  cis''16  fis'16  cis''16  fis'16  
+  fis'16  cis''16  a''16  cis''16  fis'16  cis''16  fis'16
   b'16  dis''16  b'16  fis'16  b'16  |
   % 16
-  g'16  b'16  e''16  b'16  g'16  b'16  c''16  e''16  a''16  
+  g'16  b'16  e''16  b'16  g'16  b'16  c''16  e''16  a''16
   e''16  c''16  e''16  |
   % 17
-  d'16  d''16  g''16  a''16  g''16  d''16  d'16  d''16  
+  d'16  d''16  g''16  a''16  g''16  d''16  d'16  d''16
   fis''16  a''16  fis''16  d''16  |
   % 18
-  g''16  a''16  b''16  c'''16  d'''16  b''16  g''8  b''8  
+  g''16  a''16  b''16  c'''16  d'''16  b''16  g''8  b''8
   d'''8  |
   % 19
-  d''16  e''16  fis''16  g''16  a''16  d''16  g''8  b''8  
+  d''16  e''16  fis''16  g''16  a''16  d''16  g''8  b''8
   d'''8  |
   % 20
-  fis'16  d''16  a''16  d''16  a''16  d''16  fis'16  d''16  
+  fis'16  d''16  a''16  d''16  a''16  d''16  fis'16  d''16
   ais''16  d''16  ais''16  d''16  |
   % 21
-  g'16  d''16  b''16  d''16  b''16  d''16  a'16  d''16  
+  g'16  d''16  b''16  d''16  b''16  d''16  a'16  d''16
   fis''16  d''16  g''16  cis''16  |
   % 22
-  d''16  a'16  fis'16  d'16  fis''16  d''16  cis''16  d''16  
+  d''16  a'16  fis'16  d'16  fis''16  d''16  cis''16  d''16
   e''16  fis''16  g''16  e''16  |
   % 23
-  d''16  e''16  fis''16  g''16  a''16  fis''16  e''16  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  e''16
   fis''16  g''16  a''16  b''16  cis'''16  |
   % 24
   d'''16  a''16  fis''16  d''16  a'16  fis'16  d'8  r8 r8    |
   % 25
-  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8
   a''8  |
   % 26
-  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8  
+  g''16  a''16  b''16  cis'''16  d'''16  b''16  g''8  b''8
   d'''8  |
   % 27
-  a'16  b'16  cis''16  d''16  e''16  cis''16  a'8  cis''8  
+  a'16  b'16  cis''16  d''16  e''16  cis''16  a'8  cis''8
   e''8  |
   % 28
-  e'16  fis'16  g'16  a'16  b'16  cis''16  d''16  cis''16  
+  e'16  fis'16  g'16  a'16  b'16  cis''16  d''16  cis''16
   d''16  a'16  fis'16  d'16  |
   % 29
-  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  d''8  fis''8
   a'8  |
   % 30
-  gis'16  b'16  e''16  b'16  gis'16  b'16  a'16  cis''16  
+  gis'16  b'16  e''16  b'16  gis'16  b'16  a'16  cis''16
   e''16  cis''16  a'16  cis''16  |
   % 31
-  fis'16  a'16  d''16  a'16  fis''16  d''16  cis''16  e''16  
+  fis'16  a'16  d''16  a'16  fis''16  d''16  cis''16  e''16
   a''16  cis''16  b'16  gis''16  |
   % 32
-  a'16  cis''16  e''16  a''16  e''16  cis''16  a'16  cis''16  
+  a'16  cis''16  e''16  a''16  e''16  cis''16  a'16  cis''16
   e''16  cis''16  a'16  cis''16  |
   % 33
-  a'16  d''16  fis''16  d''16  a'16  d''16  gis'16  b'16  
+  a'16  d''16  fis''16  d''16  a'16  d''16  gis'16  b'16
   e''16  b'16  gis'16  b'16  |
   % 34
   a'16  e''16  cis''16  a'16  e'16  cis'16  <a e'  a'>4 r8   |
   % 35
-  fis'16  cis''16  a''16  cis''16  fis'16  cis''16  fis'16  
+  fis'16  cis''16  a''16  cis''16  fis'16  cis''16  fis'16
   b'16  dis''16  b'16  fis'16  b'16  |
   % 36
-  g'16  b'16  e''16  b'16  g'16  b'16  c''16  e''16  a''16  
+  g'16  b'16  e''16  b'16  g'16  b'16  c''16  e''16  a''16
   e''16  c''16  e''16  |
   % 37
-  d'16  d''16  g''16  a''16  g''16  d''16  d'16  d''16  
+  d'16  d''16  g''16  a''16  g''16  d''16  d'16  d''16
   fis''16  a''16  fis''16  d''16  |
   % 38
-  g''16  a''16  b''16  c'''16  d'''16  b''16  g''8  b''8  
+  g''16  a''16  b''16  c'''16  d'''16  b''16  g''8  b''8
   d'''8  |
   % 39
-  d''16  e''16  fis''16  g''16  a''16  d''16  g''8  b''8  
+  d''16  e''16  fis''16  g''16  a''16  d''16  g''8  b''8
   d'''8  |
   % 40
-  fis'16  d''16  a''16  d''16  a''16  d''16  fis'16  d''16  
+  fis'16  d''16  a''16  d''16  a''16  d''16  fis'16  d''16
   ais''16  d''16  ais''16  d''16  |
   % 41
-  g'16  d''16  b''16  d''16  b''16  d''16  a'16  d''16  
+  g'16  d''16  b''16  d''16  b''16  d''16  a'16  d''16
   fis''16  d''16  g''16  cis''16  |
   % 42
-  d''16  a'16  fis'16  d'16  fis''16  d''16  cis''16  d''16  
+  d''16  a'16  fis'16  d'16  fis''16  d''16  cis''16  d''16
   e''16  fis''16  g''16  e''16  |
   % 43
-  d''16  e''16  fis''16  g''16  a''16  fis''16  e''16  
+  d''16  e''16  fis''16  g''16  a''16  fis''16  e''16
   fis''16  g''16  a''16  b''16  cis'''16  |
   % 44
   d'''8  r8 r8 r4 r8  \bar "|."
-} 
+}
 
 MandolinStaff =  {
   \clef "treble"
@@ -439,12 +439,12 @@ MandolinStaff =  {
 
 
 DonGiovanniNotes =  {
-\set autoBeaming = ##f
-  R2. | R2. | R2. | 
+  \set autoBeaming = ##f
+  R2. | R2. | R2. |
   % 4
   r4 r8 r4 a8  |
   % 5
-   a8[(   d'8)]  d'8  d'4  cis'8  |
+  a8[(   d'8)]  d'8  d'4  cis'8  |
   % 6
   b4  b8 r8 r8  b8  |
   % 7
@@ -452,7 +452,7 @@ DonGiovanniNotes =  {
   % 8
   a4(   g8)  fis8  r8  a8  |
   % 9
-   a8[(   d'8)]  d'8  d'4  cis'8  |
+  a8[(   d'8)]  d'8  d'4  cis'8  |
   % 10
   \appoggiatura cis'8 b4.  cis'4.  |
   % 11
@@ -474,13 +474,13 @@ DonGiovanniNotes =  {
   % 20
   d'4.  ais4.  |
   % 21
-   b8[(   cis'8)]  d'8  d4(   fis16[   e16)]  |
+  b8[(   cis'8)]  d'8  d4(   fis16[   e16)]  |
   % 22
-  d4  r8 r4 r8 | R2. | 
+  d4  r8 r4 r8 | R2. |
   % 24
   r4 r8 r4 a8  |
   % 25
-   a8[(   d'8)]  d'8  d'4  cis'8  |
+  a8[(   d'8)]  d'8  d'4  cis'8  |
   % 26
   cis'4(   b8)  b4.  |
   % 27
@@ -490,11 +490,11 @@ DonGiovanniNotes =  {
   % 29
   a4  a8  d'8.  d'16  cis'8  |
   % 30
-   cis'8[(   b8)]  b8  cis'4.  |
+  cis'8[(   b8)]  b8  cis'4.  |
   % 31
   a4  d'8   cis'8.[(  d'16   b8)]  |
   % 32
-  a4  r8 r4 r8 | R2. 
+  a4  r8 r4 r8 | R2.
   % 34
   r4 r8 r4 a8  |
   % 35
@@ -510,10 +510,10 @@ DonGiovanniNotes =  {
   % 40
   d'4.  ais4.  |
   % 41
-   b8.[(   cis'16)]  d'8  d4(   fis16[   e16)]  |
+  b8.[(   cis'16)]  d'8  d4(   fis16[   e16)]  |
   % 42
   d4  r8 r4 r8 | R2. | R2.  \bar "|."
-} 
+}
 
 DonGiovanniLyrics = \lyricmode {
   Deh4 vie -- ni_al -- la fi -- ne -- stra, o mio __ te -- so -- ro,
@@ -533,7 +533,7 @@ DonGiovanniStaff =  {
   \clef "bass"
   \key d\major
   \time 6/8
-   \unset melismaBusyProperties 
+  \unset melismaBusyProperties
   \DonGiovanniNotes
 }
 

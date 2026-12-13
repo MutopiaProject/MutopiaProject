@@ -35,4 +35,4 @@ re2 mib4 |
 fa2 mib4 |
 re4 sol4 mib4 |
 fa4 ( fa,2 )|
-sib,4 
+sib,4

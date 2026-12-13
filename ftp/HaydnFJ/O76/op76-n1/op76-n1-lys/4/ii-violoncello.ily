@@ -55,9 +55,11 @@ celloSecondMov =  \relative es {
   | es,( d es)
   | e f ~ \tuplet 3/2 { f16( as c) as-. f-. es-. }
   | d4 es ~ \tuplet 3/2 { es16( g bes) g-. es-. d-. } \noTupletNum
-  | \tuplet 3/2 { c[ es g as bes c]
-    d,[ f as bes c d] 
-  es,[ g bes es f g] }
+  | \tuplet 3/2 {
+    c[ es g as bes c]
+    d,[ f as bes c d]
+    es,[ g bes es f g]
+  }
   | as2. ~
   | as
   | g
@@ -90,10 +92,12 @@ celloSecondMov =  \relative es {
   | d4( cis d)
   | es2.
   | d4( cis d)
-  | \tupletNum 
-  \repeat unfold 3 { \tuplet 3/2 { es16[( d es g bes g)] } 
-  \noTupletNum }
-  | es2.\fermata   
+  | \tupletNum
+  \repeat unfold 3 {
+    \tuplet 3/2 { es16[( d es g bes g)] }
+    \noTupletNum
+  }
+  | es2.\fermata
 
   \bar "|."
 }

@@ -1,10 +1,10 @@
 ﻿\version "2.10.33"
 
 \paper {
-% between-system-padding = #0.1
-% between-system-space = #0.1
-% ragged-last-bottom = ##f
-ragged-bottom = ##t
+  % between-system-padding = #0.1
+  % between-system-space = #0.1
+  % ragged-last-bottom = ##f
+  ragged-bottom = ##t
 }
 
 % Les entêtes (header) sont intégrées dans les parties book lignes 298 et 384.
@@ -50,20 +50,20 @@ CentQuatorzeA= \relative c' {
     c4 b\prall a |
     b8[ d] g,4 fis |
     < g  d > 2.
-	
+
   }
 }
 
 
 
 CentQuatorzeB =  \relative c' {
-   \set Staff.midiInstrument = "viola"
+  \set Staff.midiInstrument = "viola"
   \time 3/4
   \key g \major
 
   \repeat "volta" 2 {
-  < d, g >2
-	a'4 |
+    < d, g >2
+    a'4 |
     b2. |
     c2. |
     b2. |
@@ -123,8 +123,8 @@ centQuinzeA =  \relative c'' {
     ees4 f8[ ees d c] |
     d4 g c,\prall |
     < bes d> 2.  |
-				}
-  \repeat volta 2 { 
+  }
+  \repeat volta 2 {
     d4 bes8[ c d e!] |
     f4 g a |
     bes g8[ a bes g] |
@@ -140,8 +140,8 @@ centQuinzeA =  \relative c'' {
     d,8[ e fis g a bes] |
     c4 bes a |
     bes8\prall[ c16 d] g,4 fis |
-    < g d >2.  
-				} 
+    < g d >2.
+  }
   \pageBreak
 }
 
@@ -189,7 +189,7 @@ centQuinzeB =  \relative c' {
 }
 
 % musique du 116
-CentSeizeA = \relative c' { 
+CentSeizeA = \relative c' {
   \set Staff.midiInstrument = "viola"
   \key g \major
   \time 3/4
@@ -240,7 +240,7 @@ CentSeizeA = \relative c' {
   }
 }
 
-CentSeizeB = \relative c' { 
+CentSeizeB = \relative c' {
   \set Staff.midiInstrument = "viola"
   \key g \major
   \time 3/4
@@ -296,194 +296,228 @@ CentSeizeB = \relative c' {
 
 % partition pour violons
 \book {
- 
-\header {
-title = "Menuet BWV Anh 114 à 116"
-subtitle = \markup{\italic "Adaptation pour duo de violons ou de flûtes"}
 
-composer =  \markup{\column {\line {"Johann Sebastian Bach (1685-1750)"} 
-				} }
-	mutopiatitle = "Menuet BWV Anh 114,115,116 pour violons ou altos"
- 	mutopiacomposer = "BachJS"
- 	mutopiainstrument = "Violin, Flute"
-	mutopiaopus = "BWV Anh. 114, 115, 116"
- 	source = "Bach-Gesellschaft"
- 	style = "Baroque"
- 	license = "CC0-1.0"
- 	maintainer = "Moulun Stephane"
-	maintainerEmail = ""
-	maintainerWeb = ""
- 	lastupdated = "2009-01-01"
+  \header {
+    title = "Menuet BWV Anh 114 à 116"
+    subtitle = \markup{\italic "Adaptation pour duo de violons ou de flûtes"}
 
- footer = "Mutopia-2009/01/07-1619"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
-} %end header
- 
-% Anh114 Violons
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \CentQuatorzeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \CentQuatorzeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 114" 
-					 }
-				}
-		
+    composer =  \markup{
+      \column {
+        \line {"Johann Sebastian Bach (1685-1750)"}
+      }
+    }
+    mutopiatitle = "Menuet BWV Anh 114,115,116 pour violons ou altos"
+    mutopiacomposer = "BachJS"
+    mutopiainstrument = "Violin, Flute"
+    mutopiaopus = "BWV Anh. 114, 115, 116"
+    source = "Bach-Gesellschaft"
+    style = "Baroque"
+    license = "CC0-1.0"
+    maintainer = "Moulun Stephane"
+    maintainerEmail = ""
+    maintainerWeb = ""
+    lastupdated = "2009-01-01"
 
-% Anh115 Violons
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \centQuinzeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \centQuinzeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 115" 
-					 }
-				}
-		
-				
-% Anh116 Violons
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \CentSeizeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef violin \transpose c c'
-				   \CentSeizeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 116" 
-					 }
-				}
-		
-		
-		
-		
+    footer = "Mutopia-2009/01/07-1619"
+    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  } %end header
+
+  % Anh114 Violons
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \CentQuatorzeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \CentQuatorzeB
+      >>
+
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 114"
+    }
+  }
+
+
+  % Anh115 Violons
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \centQuinzeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \centQuinzeB
+      >>
+
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 115"
+    }
+  }
+
+
+  % Anh116 Violons
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \CentSeizeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef violin \transpose c c'
+        \CentSeizeB
+      >>
+
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 116"
+    }
+  }
+
+
+
+
 }
 
-% partition pour altos 
+% partition pour altos
 
 \book {
 
-\header {
-title = "Menuet BWV Anh 114 à 116"
-subtitle = \markup{\italic "Adaptation pour duo de violons altos"}
+  \header {
+    title = "Menuet BWV Anh 114 à 116"
+    subtitle = \markup{\italic "Adaptation pour duo de violons altos"}
 
-composer =  \markup{\column {\line {"Johann Sebastian Bach (1685-1750)"} 
-				} }
-	mutopiatitle = "Menuet BWV Anh 114,115,116 pour violons ou altos"
- 	mutopiacomposer = "BachJS"
- 	mutopiainstrument = "Violin, Viola"
-	mutopiaopus = "BWV Anh. 114, 115, 116"
- 	source = "Bach-Gesellschaft"
- 	style = "Baroque"
- 	license = "CC0-1.0"
- 	maintainer = "Moulun Stephane"
-	maintainerEmail = ""
-	maintainerWeb = ""
- 	lastupdated = "2009-01-01"
+    composer =  \markup{
+      \column {
+        \line {"Johann Sebastian Bach (1685-1750)"}
+      }
+    }
+    mutopiatitle = "Menuet BWV Anh 114,115,116 pour violons ou altos"
+    mutopiacomposer = "BachJS"
+    mutopiainstrument = "Violin, Viola"
+    mutopiaopus = "BWV Anh. 114, 115, 116"
+    source = "Bach-Gesellschaft"
+    style = "Baroque"
+    license = "CC0-1.0"
+    maintainer = "Moulun Stephane"
+    maintainerEmail = ""
+    maintainerWeb = ""
+    lastupdated = "2009-01-01"
 
- footer = "Mutopia-2009/01/07-1619"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
-} %end header
+    footer = "Mutopia-2009/01/07-1619"
+    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  } %end header
 
 
-% Anh114
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \CentQuatorzeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \CentQuatorzeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 114" 
-					 }
-				}
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \tempo 4= 96 \CentQuatorzeA  >> 
-   	               \new Staff << \tempo 4= 96 \CentQuatorzeB  >>  
-							 >>
-		     \midi {  }
-				}
+  % Anh114
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \CentQuatorzeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \CentQuatorzeB
+      >>
 
-% Anh115
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \centQuinzeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \centQuinzeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 115" 
-					 }
-				}
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \tempo 4= 96 \centQuinzeA  >> 
-   	               \new Staff << \tempo 4= 96 \centQuinzeB  >>  
-							 >>
-		     \midi {  }
-				}
-				
-% Anh116
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \CentSeizeA  >> 
-		            \new Staff << \override Score.MetronomeMark #'padding = #3 
-				   \tempo 4= 96 
-				   \clef alto 
-				   \CentSeizeB  >>  
-				  
-		        >>
-		     \layout {  }
-			 \header { piece = "BWV Anh 116" 
-					 }
-				}
-		\score {
-		     \new StaffGroup <<
-		           \new Staff << \tempo 4= 96 \CentSeizeA  >> 
-   	               \new Staff << \tempo 4= 96 \CentSeizeB  >>  
-							 >>
-		     \midi {  }
-				}
-		
-		
-		
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 114"
+    }
+  }
+  \score {
+    \new StaffGroup <<
+      \new Staff << \tempo 4= 96 \CentQuatorzeA  >>
+      \new Staff << \tempo 4= 96 \CentQuatorzeB  >>
+    >>
+    \midi {  }
+  }
+
+  % Anh115
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \centQuinzeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \centQuinzeB
+      >>
+
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 115"
+    }
+  }
+  \score {
+    \new StaffGroup <<
+      \new Staff << \tempo 4= 96 \centQuinzeA  >>
+      \new Staff << \tempo 4= 96 \centQuinzeB  >>
+    >>
+    \midi {  }
+  }
+
+  % Anh116
+  \score {
+    \new StaffGroup <<
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \CentSeizeA
+      >>
+      \new Staff <<
+        \override Score.MetronomeMark #'padding = #3
+        \tempo 4= 96
+        \clef alto
+        \CentSeizeB
+      >>
+
+    >>
+    \layout {  }
+    \header {
+      piece = "BWV Anh 116"
+    }
+  }
+  \score {
+    \new StaffGroup <<
+      \new Staff << \tempo 4= 96 \CentSeizeA  >>
+      \new Staff << \tempo 4= 96 \CentSeizeB  >>
+    >>
+    \midi {  }
+  }
+
+
+
 }
-
-

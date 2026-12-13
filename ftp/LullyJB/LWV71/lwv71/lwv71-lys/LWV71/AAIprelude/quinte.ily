@@ -6,4 +6,4 @@ la2 si4 |
 do'2 do'8 si8 |
 la4 fa4. fa8 |
 sol4 sol4. sol8 |
-sol4 
+sol4

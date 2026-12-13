@@ -5,11 +5,13 @@
 
 \score {
 
-\new Staff \with \triangoloStaffSettings
-  { \triangolo
-    \bar "|." }
+  \new Staff \with \triangoloStaffSettings
+  {
+    \triangolo
+    \bar "|."
+  }
 
- \layout {
+  \layout {
     indent = 2.5 \cm
     short-indent = 1.5 \cm
   }

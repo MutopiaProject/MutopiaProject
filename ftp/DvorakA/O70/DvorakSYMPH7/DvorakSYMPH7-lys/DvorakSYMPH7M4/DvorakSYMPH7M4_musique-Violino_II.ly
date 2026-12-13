@@ -23,11 +23,11 @@ SgMdViolioII =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIV
 
@@ -61,7 +61,7 @@ SgMdViolioII =
   ces2 bes )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #4.5
+  \override DynamicLineSpanner #'staff-padding = #4.5
 
   bes2:16 \pp \< a:
 
@@ -71,7 +71,7 @@ SgMdViolioII =
     gis2: \f -\tweak #'minimum-length #6 \> gis: \p
   }
   \elseTag #'partScore {
-     gis2: \f \> gis: \p
+    gis2: \f \> gis: \p
     <<{bes2: a4: gis:}{s4 s \< s s \!}>>
     gis2: \f \> gis: \p
   }
@@ -81,7 +81,7 @@ SgMdViolioII =
   <<{d2: f:}{s4 \< s s s8 s \!}>>
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   <a, f'>8 r
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
@@ -113,7 +113,7 @@ SgMdViolioII =
   r gis8-. gis-. bes4-. a-.
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIVRit
 
@@ -122,7 +122,7 @@ SgMdViolioII =
   \mark \default
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1.5
+  \once \override Score.MetronomeMark #'X-offset = #1.5
 
   \TempoIVIT
 
@@ -195,7 +195,7 @@ SgMdViolioII =
   R1 * 3
 
   \tag #'partScore
-    \pageTurn
+  \pageTurn
 
   \acciaccatura cis,8 fis2 \pp \acciaccatura cis8 gis'2
   \acciaccatura cis,8 fis2 \acciaccatura cis8 gis'2
@@ -228,7 +228,7 @@ SgMdViolioII =
   <a, e' cis'>4 \arpeggio r a4. \fz ( cis8-. )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.8
+  \override DynamicLineSpanner #'staff-padding = #1.8
 
   e4. \fz ( a8-. ) cis4. \fz ( e8-. )
   f2 \bracketedFz b,8: \ff c: e: f:
@@ -250,7 +250,7 @@ SgMdViolioII =
   a4.-> \ff c,8-. a4.-> c8-.
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a4.-> c8-. a4.-> c8-.
   a1-> \fz \> ~
@@ -274,7 +274,7 @@ SgMdViolioII =
   \mark \default
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1.5
+  \once \override Score.MetronomeMark #'X-offset = #1.5
 
   \TempoIVIT
 
@@ -316,17 +316,18 @@ SgMdViolioII =
   ais1
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
 
-  <<{
-    b2 ( cis
-    ais2. b4 )
-    c!2 ( d
-    b1 )
-    c2 ( d
-    b2. c4 )
-    cis2 ( dis
-    bis2. cis4 )
+  <<
+    {
+      b2 ( cis
+      ais2. b4 )
+      c!2 ( d
+      b1 )
+      c2 ( d
+      b2. c4 )
+      cis2 ( dis
+      bis2. cis4 )
     }
     {
       s4 s s \< s8 s \!
@@ -337,13 +338,14 @@ SgMdViolioII =
       s4 \> s s s \!
       s4 \< s s s8 s \!
       s4 \> s s s \!
-  }>>
+    }
+  >>
   d!2 ( ees \cresc
   cis2. \< d4 ) \!
   dis4 ( e! cisis \<  dis )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   e ( fis \! dis e )
   fis4 \mf r a \cresc r
@@ -436,7 +438,7 @@ SgMdViolioII =
   \times 2/3 {b!: \< b,!:} \times 2/3 {b: d':}
 
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
+  \noBreak  % Pour ne pas couper le spanner
 
   \times 2/3 {d: d,:} d4
   \tupletOn
@@ -658,9 +660,9 @@ voiceSgMdViolinoII = \new Voice {
   \time 2/2
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini II"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "2.Viol."
+  \set Staff.shortInstrumentName = "2.Viol."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef treble

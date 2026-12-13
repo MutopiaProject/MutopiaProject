@@ -21,10 +21,10 @@ Instrument = ""
 
   \header {piece = "Larghetto e staccato" opus = "Gimo 13" }
   \layout {}
-  
+
   \midi {
     \tempo 4 = 60
-    }
+  }
 
 
 }
@@ -37,10 +37,10 @@ Instrument = ""
 
   \header {piece = "Allegretto"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
 }
@@ -53,10 +53,10 @@ Instrument = ""
 
   \header {piece = "Minuetto. Alla francese"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 }
@@ -69,11 +69,10 @@ Instrument = ""
 
   \header {piece = "Gavotta"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 }
-

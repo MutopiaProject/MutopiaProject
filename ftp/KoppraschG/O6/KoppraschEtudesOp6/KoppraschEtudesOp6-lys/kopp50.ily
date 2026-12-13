@@ -45,4 +45,3 @@ koppFifty = \relative c''
   \times 2/3 {g( fis) g bes a g f e d c( d) e} |
   \times 2/3 {f c'-. a-. f-. c-. a-.} f4 r | \bar "|."
 }
-

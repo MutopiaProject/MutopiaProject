@@ -17,4 +17,4 @@ sol'4. sol'16 sol'16 sol'4. mi''16 mi''16 |
 mi''4. mi''16 mi''16 do''4. do''16 do''16 |
 si'2 mi''2 ~|
 mi''4 ~ mi''8. red''16 red''4. mi''8 |
-mi''4 
+mi''4

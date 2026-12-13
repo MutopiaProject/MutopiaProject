@@ -4,13 +4,14 @@
 
 % LESSON XXXVI. Gavotta, by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les36-corelli-gavotta"
+\book {
+  \bookOutputName "clementi-op42-les36-corelli-gavotta"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVIUpperB
-		    \new Staff = "lower" \LessonXXXVILowerB
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXVIUpperB
+      \new Staff = "lower" \LessonXXXVILowerB
+    >>
+    \midi { }
   }
 }

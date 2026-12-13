@@ -62,4 +62,4 @@ re''4 do''4. do''8 |
 do''4 sib'4. sib'8 |
 la' sol' la' sib' do'' la' |
 sib'4 la'4. sib'8 |
-sib'2 
+sib'2

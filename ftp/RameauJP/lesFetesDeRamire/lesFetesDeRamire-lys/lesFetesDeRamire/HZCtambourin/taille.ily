@@ -6,4 +6,4 @@ dod'' la' |
 \appoggiatura sol'8 fa'4 mi' |
 la' la' |
 la' la |
-la 
+la

@@ -19,4 +19,4 @@ la'4 mi'4. mi'8 |
 mi'4 re'8 do'8 si4 |
 si4 mi'2 |
 mi'4 mi'4. re'8 |
-dod'2 
+dod'2

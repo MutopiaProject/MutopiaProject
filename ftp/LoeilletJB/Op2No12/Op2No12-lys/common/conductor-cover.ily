@@ -2,7 +2,7 @@
   ***********************************************************************
   *                                                                     *
   * Generation of Cover Page to be inserted at the top of the           *
-  * Conductor's edition                                                 * 
+  * Conductor's edition                                                 *
   *                                                                     *
   *                                                                     *
   *                                                                     *
@@ -109,4 +109,3 @@ PageToc = \markup {
   }
 }
 %}
-

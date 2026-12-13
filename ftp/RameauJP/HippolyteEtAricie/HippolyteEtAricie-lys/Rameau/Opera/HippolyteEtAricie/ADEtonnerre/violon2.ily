@@ -43,4 +43,4 @@ re'\> sol' fad' mi' re' sol' fad' mi' re' sol' fad' mi' re' sol' fad' mi' |
 re' sol' fad' mi' re' sol' fad' mi' re'\! sol'-"fort" fad' mi' re' do' si la |
 sol\> sol sol sol sol sol sol sol sol sol sol sol sol sol sol sol |
 sol sol sol sol sol sol sol sol sol sol sol sol sol sol sol sol\! |
-sol8 r r4 
+sol8 r r4

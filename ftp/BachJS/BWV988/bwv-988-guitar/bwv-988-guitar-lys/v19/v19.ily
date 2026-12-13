@@ -12,31 +12,31 @@ global = {
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Hajo Delzelski" }
-    \include "../mutopia-header.ily"
-    \paper {
-        print-first-page-number = ##t
-	top-system-spacing.basic-distance = #13
-	ragged-bottom = ##f
-    }
+  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    top-system-spacing.basic-distance = #13
+    ragged-bottom = ##f
+  }
 
-    \header {
-	title = "Variation 19"
-	subtitle = "  "
-	subsubtitle = "  "
-    }
+  \header {
+    title = "Variation 19"
+    subtitle = "  "
+    subsubtitle = "  "
+  }
 
-    \tocItem \markup { Variation 19 }
+  \tocItem \markup { Variation 19 }
 
-    \score {
-	\new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
-	<<
-	    \new Staff << \new Voice { \spacing } \new Voice {\global \guitarone } >>
-	    \new Staff << \global \guitartwo >>
-	    \new Staff << \global \guitarthree >>
-	>>
+  \score {
+    \new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
+    <<
+      \new Staff << \new Voice { \spacing } \new Voice {\global \guitarone } >>
+      \new Staff << \global \guitartwo >>
+      \new Staff << \global \guitarthree >>
+    >>
 
-	\layout { }
-	\midi { \tempo 4 = 72 }
-    }
- }
+    \layout { }
+    \midi { \tempo 4 = 72 }
+  }
+}

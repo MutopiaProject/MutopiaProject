@@ -12,12 +12,18 @@ altTurn= \markup{\hspace #0.5 \musicglyph #"scripts.turn"}
 
 % dynamics within parenthesis
 roundP = \markup {
-    \center-align \concat { \bold { \italic ( }
-    \dynamic p \bold { \italic ) } } }
+  \center-align \concat {
+    \bold { \italic ( }
+    \dynamic p \bold { \italic ) }
+  }
+}
 
 roundF = \markup {
-    \center-align \concat { \bold { \italic ( }
-    \dynamic f \bold { \italic ) } } }
+  \center-align \concat {
+    \bold { \italic ( }
+    \dynamic f \bold { \italic ) }
+  }
+}
 
 % markings
 allegro = \markup{\hspace #-3.0 \raise #2.0 \bold \large Allegro }

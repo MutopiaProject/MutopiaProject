@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/11/11-1787"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/11/11-1787"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -175,8 +175,12 @@ vLowerVoice = \relative c' {
     << { e'8\rest \stemDown a16[ a] a8 } \\ { a,4. } >> |
     a4 a'8 |
     << { e8\rest \stemDown a16[ a] a8 } \\ { a,4. } >> |
-    << { \stemDown\shiftOn\override Stem.length-fraction = #(magstep -2)
-	 cis'8 d e } \\ { a,,4. } >> |
+    <<
+      {
+        \stemDown\shiftOn\override Stem.length-fraction = #(magstep -2)
+        cis'8 d e
+      } \\ { a,,4. }
+    >> |
     <fis'' d,>4. |
     << { \stemDown\shiftOn cis8 e d } \\ { e,,4. } >>  |
     a4.
@@ -187,7 +191,8 @@ vLowerVoice = \relative c' {
 %%%
 %%% SYSTEMS
 %%%
-\score {			% Minuet
+\score {
+  % Minuet
   <<
     \new Staff = "guitar"
     <<
@@ -198,12 +203,13 @@ vLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "mUpperVoice" \mUpperVoice
       \context Voice = "mLowerVoice" \mLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
 
-\score {			% Waltz
+\score {
+  % Waltz
   <<
     \new Staff = "guitar"
     <<
@@ -214,15 +220,16 @@ vLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "vUpperVoice" \vUpperVoice
       \context Voice = "vLowerVoice" \vLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
 
 %%%
 %%% MIDI
 %%%
-\score {			% Minuet
+\score {
+  % Minuet
   \unfoldRepeats {
     \new Staff="Guitar"
     <<
@@ -231,21 +238,22 @@ vLowerVoice = \relative c' {
       \time 3/4
       \mUpperVoice
       \mLowerVoice
-   >>
+    >>
   }
   \midi {
     \tempo 4 = 100
   }
 }
-\score {			% Waltz
-    \new Staff="Guitar"
-    <<
-      \set Staff.midiInstrument = #"acoustic guitar (nylon)"
-      \key a \major
-      \time 3/8
-      \vUpperVoice
-      \vLowerVoice
-   >>
+\score {
+  % Waltz
+  \new Staff="Guitar"
+  <<
+    \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+    \key a \major
+    \time 3/8
+    \vUpperVoice
+    \vLowerVoice
+  >>
   \midi {
     \tempo 4 = 100
   }

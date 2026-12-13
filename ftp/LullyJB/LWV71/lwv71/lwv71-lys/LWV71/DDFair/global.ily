@@ -1,5 +1,5 @@
 \key fa \major
-\time 6/4 
+\time 6/4
 \partial 4
 <<
   {

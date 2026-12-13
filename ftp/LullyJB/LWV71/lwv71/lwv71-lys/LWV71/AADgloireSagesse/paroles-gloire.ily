@@ -1,6 +1,6 @@
 D'une é -- ga -- le ten -- dres -- se,
 nous ai -- mons le mê -- me vain -- queur.
-C'est vous, dou -- ce Sa -- ges -- se, 
+C'est vous, dou -- ce Sa -- ges -- se,
 c'est vous qui par -- ta -- gez a -- vec moi son grand cœur.
 C'est vous, c'est vous qui par -- ta -- gez a -- vec moi son grand cœur.
 Je l'em -- por -- tais sur vous tant qu'a du -- ré la guer -- re;

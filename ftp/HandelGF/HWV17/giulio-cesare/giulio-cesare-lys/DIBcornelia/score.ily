@@ -4,12 +4,12 @@
     \new InstrumentStaffGroup <<
       \instrStaff \markup { Tutti unisoni. } <<
         \keepWithTag #'up \global
-        \clef treble \includeNotes #"tutti" 
+        \clef treble \includeNotes #"tutti"
       >>
       \lyricStaff \markup "Cornelia." <<
         \keepWithTag #'() \global
-        \cornelia \includeNotes #"cornelia" 
-      >> \includeLyrics #"cornelia-lyrics" 
+        \cornelia \includeNotes #"cornelia"
+      >> \includeLyrics #"cornelia-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \scoreInit

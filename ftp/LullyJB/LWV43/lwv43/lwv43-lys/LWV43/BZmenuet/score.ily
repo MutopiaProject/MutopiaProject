@@ -1,9 +1,13 @@
 
 \score {
   \new StaffGroup <<
-    \newStaff << \scoreInit \global \dessus \includeNotes #"dessus1" 
-                 { s2.*8 \break
-                   s2.*9 \break } >>
+    \newStaff <<
+      \scoreInit \global \dessus \includeNotes #"dessus1"
+      {
+        s2.*8 \break
+        s2.*9 \break
+      }
+    >>
     \newStaff << \global \dessus \includeNotes #"dessus2" >>
     \newStaff << \global \hauteContre \includeNotes #"haute-contre" >>
     \newStaff << \global \taille \includeNotes #"taille" >>

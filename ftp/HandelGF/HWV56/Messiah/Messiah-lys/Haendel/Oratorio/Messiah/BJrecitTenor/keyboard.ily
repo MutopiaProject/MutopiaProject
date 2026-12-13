@@ -1,7 +1,7 @@
 \new PianoStaff \notemode <<
   \new Staff = "up" <<
     \global
-    { 
+    {
       <re'' si' fad'>2 <dod'' lad' mi'> ~ |
       <dod'' lad' mi'> <si' fad' re'> |
       <red'' si' fad'>1 |

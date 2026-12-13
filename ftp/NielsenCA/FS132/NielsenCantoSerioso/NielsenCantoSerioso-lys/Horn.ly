@@ -24,5 +24,3 @@ instrument = "Horn in F"
     }
   }
 }
-
-

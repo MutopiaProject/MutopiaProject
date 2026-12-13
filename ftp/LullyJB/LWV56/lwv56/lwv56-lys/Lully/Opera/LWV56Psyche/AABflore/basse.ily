@@ -26,4 +26,4 @@ mi2. |
 la8 fa8 sol4 sol,4 |
 do4. do8 si,8 la,8 |
 sol,4 sol8 la8 sol8 fa8 |
-do2 
+do2

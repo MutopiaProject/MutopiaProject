@@ -3,7 +3,7 @@
 \tag #'violini \scoreTempo \markup { \null \translate #'(0 . 2) "Allegro, mà non troppo." }
 \tag #'not-violini \scoreTempo \markup "Allegro, mà non troppo."
 s1*45
-s2. 
+s2.
 \scoreFine
 \bar "|."
 <<

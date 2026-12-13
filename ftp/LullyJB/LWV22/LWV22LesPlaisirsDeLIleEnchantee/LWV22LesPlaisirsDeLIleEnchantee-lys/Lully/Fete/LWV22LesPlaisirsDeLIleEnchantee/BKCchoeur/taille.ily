@@ -14,4 +14,4 @@ r2 do'4. do'8 |
 sib4 sib do'4. do'8 |
 do'4 fa' fa'4. fa'8 |
 sol'8. fa'16 mib'4 fa'4. fa'8 |
-re'2 
+re'2

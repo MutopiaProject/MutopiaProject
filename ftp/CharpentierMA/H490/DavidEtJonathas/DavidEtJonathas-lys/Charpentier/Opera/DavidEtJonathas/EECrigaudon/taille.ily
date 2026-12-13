@@ -18,4 +18,4 @@ la'2 dod'4 re' |
 re' dod' si si' |
 la' dod' dod' re' |
 re'2 dod' |
-re'2. 
+re'2.

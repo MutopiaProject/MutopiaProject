@@ -27,8 +27,10 @@ menuettoTreble = {
     <d' e' b'>2 q4 |
     <c' e' c''>2 r4 |
     << {a'2 ais'8( b')} \\ {\midVoice c'2 c'4} >> |
-    << {g'4 g' g'} \\
-       {\midVoice\override Beam.positions=#'(-1.25 . -1.25) b8 d' b d' b d'} >> |
+    <<
+      {g'4 g' g'} \\
+      {\midVoice\override Beam.positions=#'(-1.25 . -1.25) b8 d' b d' b d'}
+    >> |
     << {a'2 ais'8( b')} \\ {\midVoice c'2 c'4} >> |
 
     \mbreak
@@ -197,16 +199,16 @@ menuetto_B = \fixed c {
 %%%
 
 menuettoScore =
-  \new Staff = "Guitar" \with {
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-  } <<
-    \time 3/4
-    \key c \major
-    \clef "treble_8"
-    \context Voice = "menuettoTreble" \menuetto_T
-    \context Voice = "menuettoBass" \menuetto_B
-  >>
+\new Staff = "Guitar" \with {
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+} <<
+  \time 3/4
+  \key c \major
+  \clef "treble_8"
+  \context Voice = "menuettoTreble" \menuetto_T
+  \context Voice = "menuettoBass" \menuetto_B
+>>
 
 menuettoMidi = <<
   \new Staff = "midi-guitar" \with {

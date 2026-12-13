@@ -20,4 +20,4 @@ mib4 fa2 |
 sol4 fa4 mib4 |
 re4 do4 sib,8 la,8 |
 sol,4 fa,2 |
-sib,,2 
+sib,,2

@@ -3,19 +3,19 @@
 #(set-global-staff-size 22)
 
 \paper {
-    top-margin = 8\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    %last-bottom-spacing.basic-distance = #12      %-pads music from copyright block on one-page scores only
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  %last-bottom-spacing.basic-distance = #12      %-pads music from copyright block on one-page scores only
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 \header {
   title = "Praeludium 24 - BWV 869"
   composer = "Johann Sebastian Bach"
-  style = "Baroque" 
+  style = "Baroque"
   source = "Manuscript copy, n.d.(ca.1733-40)"
   % http://imslp.org/wiki/Prelude_and_Fugue_in_B_minor,_BWV_869_%28Bach,_Johann_Sebastian%29
   %
@@ -24,15 +24,15 @@
 
   maintainer = "Heikki Junes"
   license = "CC-BY-SA-4.0"
-  
+
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium 24"
   mutopiaopus = "BWV 869"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord, Piano"
-  
- footer = "Mutopia-2015/09/07-2049"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+
+  footer = "Mutopia-2015/09/07-2049"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -228,36 +228,37 @@ PartPOneVoiceFive =  \relative b, {
   <<
     \new PianoStaff <<
       \context Staff = "1" <<
-        \context Voice = "PartPOneVoiceOne" { \voiceOne \PartPOneVoiceOne 
-        \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
-        \mark \markup { \musicglyph #"scripts.ufermata" }
+        \context Voice = "PartPOneVoiceOne" {
+          \voiceOne \PartPOneVoiceOne
+          \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+          \mark \markup { \musicglyph #"scripts.ufermata" }
         }
         \context Voice = "PartPOneVoiceThree" { \voiceTwo \PartPOneVoiceThree }
         \context Voice = "PartPOneVoiceTwo" { \voiceThree \PartPOneVoiceTwo }
       >> \context Staff = "2" <<
-        \context Voice = "PartPOneVoiceFive" { \PartPOneVoiceFive 
-        \override Staff.RehearsalMark.direction = #DOWN
-        \mark \markup { \musicglyph #"scripts.dfermata" }
+        \context Voice = "PartPOneVoiceFive" {
+          \PartPOneVoiceFive
+          \override Staff.RehearsalMark.direction = #DOWN
+          \mark \markup { \musicglyph #"scripts.dfermata" }
         }
       >>
     >>
 
   >>
   \layout {
-   \context {
-     \Score
-     % removed from Score context to allow rehearsal marks (in this case, fermatas)
-     % on each stave
-     \remove "Mark_engraver"
+    \context {
+      \Score
+      % removed from Score context to allow rehearsal marks (in this case, fermatas)
+      % on each stave
+      \remove "Mark_engraver"
 
-   }
-   \context {
-     \Staff
-     \consists "Mark_engraver"     
-   }
+    }
+    \context {
+      \Staff
+      \consists "Mark_engraver"
+    }
   }
-  \midi { 
-    \tempo 4=90 
+  \midi {
+    \tempo 4=90
   }
 }
-

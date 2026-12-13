@@ -1,6 +1,6 @@
 pieceName = "8. CHOR."
 instInfo = #(format "~A, ~A, ~A, ~A, ~A"
-  #'fluteName #'oboeName #'stringsName #'chorusName #'continuoName )
+                    #'fluteName #'oboeName #'stringsName #'chorusName #'continuoName )
 
 global = {
   \key d \major
@@ -921,11 +921,18 @@ figBassWarning = {
   \once\override Score.RehearsalMark.direction = #DOWN
   \mark\markup {
     \override #'(font-name . "Linux Libertine O Italic")
-    \column { \smaller {
-      \line { "* Der Generalbass in diesem Stück ist in der"
-              "Originalpartitur nicht vorhanden." }
-      \line { "* The figured bass in this piece"
-      "is not present in the original score." } } }
+    \column {
+      \smaller {
+        \line {
+          "* Der Generalbass in diesem Stück ist in der"
+          "Originalpartitur nicht vorhanden."
+        }
+        \line {
+          "* The figured bass in this piece"
+          "is not present in the original score."
+        }
+      }
+    }
   }
 }
 
@@ -1269,4 +1276,3 @@ keybDynamics = {
   s1*7 | % 89
   s8 s8\p s4 s2 | % 90
 }
-

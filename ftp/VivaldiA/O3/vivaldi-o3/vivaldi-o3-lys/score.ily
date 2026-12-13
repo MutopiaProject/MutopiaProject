@@ -25,16 +25,16 @@ cello = \include "../staff.ily"
 bass = \include "../staff.ily"
 
 \score {
-<<
-	\violinI
-	\violinII
-	\violinIII
-	\violinIV
-	\violaI
-	\violaII
-	\cello
-	\bass
->>
-	\layout {}
-\include \incmidi
+  <<
+    \violinI
+    \violinII
+    \violinIII
+    \violinIV
+    \violaI
+    \violaII
+    \cello
+    \bass
+  >>
+  \layout {}
+  \include \incmidi
 }

@@ -8,4 +8,4 @@ do''4 do'' do''8 si' |
 la'4 sol'4. la'8 |
 si'4. si'8 do''4 |
 la' fa''4. mi''8 |
-re''4 re'' 
+re''4 re''

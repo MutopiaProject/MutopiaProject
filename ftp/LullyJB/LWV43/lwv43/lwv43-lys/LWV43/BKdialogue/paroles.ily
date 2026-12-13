@@ -27,7 +27,7 @@ Eh ca -- dé -- dis mon -- seu boy -- ez qui l'on pût ê -- tre
 un li -- bret je bous pri -- e au va -- ron d'As -- ba -- rat
 jé pen -- se mor -- dy qué lé fat
 n'a pas l'hon -- nur dé mé con -- naî -- tre
-jé pen -- se mor -- dy jé pen -- se mor -- dy 
+jé pen -- se mor -- dy jé pen -- se mor -- dy
 jé pen -- se mor -- dy qué lé fat
 n'a pas l'hon -- nur dé mé con -- naî -- tre.
 

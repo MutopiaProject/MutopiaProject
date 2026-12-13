@@ -8,9 +8,11 @@
       \characterName \markup Saül
       \global \clef "vbasse" \includeNotes "saul"
     >> \includeLyrics "paroles2"
-    \new Staff << \instrumentName \markup { Basse continue }
-                  \global \clef "basse" \includeNotes "basse"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \instrumentName \markup { Basse continue }
+      \global \clef "basse" \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

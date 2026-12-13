@@ -3,7 +3,7 @@
 \include "header.ily"
 
 \header {
-	instrument = "Cello"
+  instrument = "Cello"
 }
 
 instrument = "bass.ily"

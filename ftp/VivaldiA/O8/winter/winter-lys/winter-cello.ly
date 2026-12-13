@@ -22,52 +22,55 @@
 
 
 
-\score {<<
-	\set Score.skipBars = ##t
-	% doesn't change mark size?
-	%\override Score.RehearsalMark   #'font-size = #10
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassWinterOne
-		\VioloncelloWinterOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % doesn't change mark size?
+    %\override Score.RehearsalMark   #'font-size = #10
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassWinterOne
+      \VioloncelloWinterOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro non Molto" }
+  \header { piece = "Allegro non Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassWinterTwo
-		\VioloncelloWinterTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassWinterTwo
+      \VioloncelloWinterTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Largo" }
+  \header { piece = "Largo" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassWinterThree
-		\VioloncelloWinterThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassWinterThree
+      \VioloncelloWinterThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }

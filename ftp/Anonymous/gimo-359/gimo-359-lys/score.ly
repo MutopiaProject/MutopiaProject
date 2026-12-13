@@ -25,7 +25,7 @@ Instrument = ""
   \layout {}
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -38,7 +38,7 @@ Instrument = ""
   \layout {}
   \midi {
     \tempo 4 = 90
-    }
+  }
 }
 
 \score {
@@ -51,5 +51,5 @@ Instrument = ""
   \layout {}
   \midi {
     \tempo 4 = 90
-    }
+  }
 }

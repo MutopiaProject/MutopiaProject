@@ -19,7 +19,7 @@
       \lyricStaff \markup Cesare. <<
         \keepWithTag #'() \global
         \cesare \includeNotes #"cesare"
-      >> \includeLyrics #"cesare-lyrics"            
+      >> \includeLyrics #"cesare-lyrics"
     >>
     \instrStaff \markup Bassi. <<
       \scoreInit

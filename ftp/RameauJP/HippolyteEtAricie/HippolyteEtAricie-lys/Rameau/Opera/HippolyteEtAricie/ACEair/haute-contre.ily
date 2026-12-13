@@ -32,5 +32,5 @@ r4 re''-"fort" re'' ~|
 re'' sol'2 ~|
 sol'4 fad' sol' ~|
 sol'8 la' fad'4. sol'8 |
-sol'4 
-sol'2 
+sol'4
+sol'2

@@ -6,11 +6,11 @@ P=\rightHandFinger #1
 #(define (text-spanner-start-stop mus)
    (let ((elts (ly:music-property mus 'elements)))
      (make-music 'SequentialMusic 'elements
-       (append
-        (list (make-music 'TextSpanEvent 'span-direction -1))
-        (reverse (cdr (reverse elts)))
-        (list (make-music 'TextSpanEvent 'span-direction 1))
-        (list (last elts))))))
+                 (append
+                  (list (make-music 'TextSpanEvent 'span-direction -1))
+                  (reverse (cdr (reverse elts)))
+                  (list (make-music 'TextSpanEvent 'span-direction 1))
+                  (list (last elts))))))
 
 stringNumberSpanner =
 #(define-music-function (parser location strg music)
@@ -42,9 +42,9 @@ stringNumberSpanner =
   maintainer = "Federico Bruni"
   moreInfo = "Originally typeset by Emre Akbas (emreakbas@yahoo.com)"
 
- footer = "Mutopia-2014/02/23-110"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/23-110"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global = {
@@ -74,10 +74,12 @@ first =  \relative c' {
     d2. |
     \set minimumFret = #7
     \set restrainOpenStrings = ##t
-    d8\3 ( e) \stringNumberSpanner "2" { fis4 g |
-    % 10
-    a2 \glissando \once \set minimumFret = #8 b4 |
-    g4 }
+    d8\3 ( e) \stringNumberSpanner "2" {
+      fis4 g |
+      % 10
+      a2 \glissando \once \set minimumFret = #8 b4 |
+      g4
+    }
     e\3 a\2 |
     \set minimumFret = #3
     \stringNumberSpanner "2" {
@@ -174,19 +176,19 @@ second =  \relative c {
 }
 
 \score {
-%  \new StaffGroup <<
-    \new Staff = "staff" \with {
-      midiInstrument = "acoustic guitar (nylon)"
-      % Avoid collision between stems and string numbers in bar 1 and 9
-      \override StringNumber.add-stem-support = ##t
-      \override Fingering.add-stem-support = ##t
-    }
-    <<
-      \context Voice = "staff first voice" { \clef "G_8" \voiceOne \slurDown \tieDown \first }
-      \context Voice = "staff second voice" { \clef "G_8" \voiceTwo \second }
-    >>
+  %  \new StaffGroup <<
+  \new Staff = "staff" \with {
+    midiInstrument = "acoustic guitar (nylon)"
+    % Avoid collision between stems and string numbers in bar 1 and 9
+    \override StringNumber.add-stem-support = ##t
+    \override Fingering.add-stem-support = ##t
+  }
+  <<
+    \context Voice = "staff first voice" { \clef "G_8" \voiceOne \slurDown \tieDown \first }
+    \context Voice = "staff second voice" { \clef "G_8" \voiceTwo \second }
+  >>
 
-%{
+  %{
     \new TabStaff = "tab" \with {
       stringTunings = #guitar-drop-d-tuning
     }
@@ -195,7 +197,7 @@ second =  \relative c {
       \context TabVoice = "tab second voice" { \clef "moderntab" \voiceTwo \second }
     >>
   >>
-%}
+  %}
   \layout {
     system-count = #5
   }

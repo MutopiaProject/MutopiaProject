@@ -366,4 +366,3 @@ clarinetOneMvtIV = \relative c''
   a8 r r4 |
   f4 r\fermata |
 }
-

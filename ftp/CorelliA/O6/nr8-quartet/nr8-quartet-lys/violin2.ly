@@ -6,54 +6,53 @@
 \include "vii.ly"
 
 \header {
-    instrument = "Violin 2"
+  instrument = "Violin 2"
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiI }
-    \header {
-        piece = "1."
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiI }
+  \header {
+    piece = "1."
+  }
+  \layout { }
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiII }
-    \header {
-        piece = "2."
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiII }
+  \header {
+    piece = "2."
+  }
+  \layout { }
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiIII }
-    \header {
-        piece = "3."
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiIII }
+  \header {
+    piece = "3."
+  }
+  \layout { }
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiIV }
-    \header {
-        piece = "4."
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiIV }
+  \header {
+    piece = "4."
+  }
+  \layout { }
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiV }
-    \header {
-        piece = "5."
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiV }
+  \header {
+    piece = "5."
+  }
+  \layout { }
 }
 
 \score {
-    \new Staff { \padtext \textUp \viiVI }
-    \header {
-        piece = "6. Pastorale"
-    }
-    \layout { }
+  \new Staff { \padtext \textUp \viiVI }
+  \header {
+    piece = "6. Pastorale"
+  }
+  \layout { }
 }
-

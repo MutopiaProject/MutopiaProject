@@ -132,8 +132,10 @@ SgMdCornoIII = \relative c' {
   \mark \default
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMdVioloncello" #UP "bass" {s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
-    ^\markup { \fontsize #-3 "Violoncello"} R1 * 4}
+  \cueDuringWithClef #"scoreSgMdVioloncello" #UP "bass" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    ^\markup { \fontsize #-3 "Violoncello"} R1 * 4
+  }
   \oneMMRNumberOn
 
   r4 d'2 \p d4 ~
@@ -267,8 +269,10 @@ SgMdCornoIII = \relative c' {
   R1 * 26
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdViolinoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
-    ^\markup { \fontsize #-3 "Vl. I"} R1 * 4}
+  \cueDuring #"scoreSgMdViolinoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    ^\markup { \fontsize #-3 "Vl. I"} R1 * 4
+  }
   \oneMMRNumberOn
 
   \bar "||"
@@ -282,9 +286,10 @@ SgMdCornoIII = \relative c' {
   r2 r4 d' \ff
   ees r f r
   d1-^
-  <<{
-    r2 g,4 \f r4
-    \repeat unfold 12 {r2 g4 r4}
+  <<
+    {
+      r2 g,4 \f r4
+      \repeat unfold 12 {r2 g4 r4}
     }
     \new Voice
     {
@@ -292,7 +297,8 @@ SgMdCornoIII = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -332,9 +338,10 @@ SgMdCornoIII = \relative c' {
 
   \mark \default
 
-  <<{
-    g4 \ff r8 g g4 r8 g
-    \repeat unfold 4 {g4 r8 g g4 r8 g}
+  <<
+    {
+      g4 \ff r8 g g4 r8 g
+      \repeat unfold 4 {g4 r8 g g4 r8 g}
     }
     \new Voice
     {
@@ -342,7 +349,8 @@ SgMdCornoIII = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 5 {s1}
-  }>>
+    }
+  >>
 
   g4 r8 g c4 r8 c
   e4 r8 e f4 r8 f
@@ -433,9 +441,10 @@ SgMdCornoIII = \relative c' {
   c1 ~
   c4 r r2
   R1 * 2
-  <<{
-    g4 \f r g r
-    \repeat unfold 5 {g r g r}
+  <<
+    {
+      g4 \f r g r
+      \repeat unfold 5 {g r g r}
     }
     \new Voice
     {
@@ -443,7 +452,8 @@ SgMdCornoIII = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
 
   \TempoIVMMaes
 
@@ -470,7 +480,7 @@ SgMdCornoIV = \relative c {
 
   \include "Common/Properties.ly"
   \set Staff.minimumPageTurnLength = #(ly:make-moment 4 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoIV
 
@@ -576,8 +586,10 @@ SgMdCornoIV = \relative c {
   \mark \default
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMdVioloncello" #UP "bass" {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Vlc"} R1 * 4}
+  \cueDuringWithClef #"scoreSgMdVioloncello" #UP "bass" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Vlc"} R1 * 4
+  }
   \oneMMRNumberOn
 
   r4 d'2 \p d4 ~
@@ -627,10 +639,11 @@ SgMdCornoIV = \relative c {
 
   g r r2
   R1 * 7
-  <<{
-    g,1 \p ~
-    \repeat unfold 3 {g ~}
-    g
+  <<
+    {
+      g,1 \p ~
+      \repeat unfold 3 {g ~}
+      g
     }
     \new Voice
     {
@@ -638,7 +651,8 @@ SgMdCornoIV = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 5 {s1}
-  }>>
+    }
+  >>
   d ~
   d ~
   d4 r r2
@@ -717,9 +731,10 @@ SgMdCornoIV = \relative c {
   c r des r
   b!1-^
 
-  <<{
-    r2 g,4 \f r4
-    \repeat unfold 12 {r2 g4 r4}
+  <<
+    {
+      r2 g,4 \f r4
+      \repeat unfold 12 {r2 g4 r4}
     }
     \new Voice
     {
@@ -727,7 +742,8 @@ SgMdCornoIV = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -766,9 +782,10 @@ SgMdCornoIV = \relative c {
 
   \mark \default
 
-  <<{
-    g,4 \ff r8 g g4 r8 g
-    \repeat unfold 4 {g4 r8 g g4 r8 g}
+  <<
+    {
+      g,4 \ff r8 g g4 r8 g
+      \repeat unfold 4 {g4 r8 g g4 r8 g}
     }
     \new Voice
     {
@@ -776,7 +793,8 @@ SgMdCornoIV = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 5 {s1}
-  }>>
+    }
+  >>
   g4 r8 g c4 r8 c
   c'4 r8 c b4 r8 b
   c2:8 \ff c:
@@ -863,9 +881,10 @@ SgMdCornoIV = \relative c {
   c1 ~
   c4 r r2
   R1 * 2
-  <<{
-    g,4 \f r g r
-    \repeat unfold 5 {g r g r}
+  <<
+    {
+      g,4 \f r g r
+      \repeat unfold 5 {g r g r}
     }
     \new Voice
     {
@@ -873,7 +892,8 @@ SgMdCornoIV = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 6 {s1}
-  }>>
+    }
+  >>
 
   \TempoIVMMaes
 

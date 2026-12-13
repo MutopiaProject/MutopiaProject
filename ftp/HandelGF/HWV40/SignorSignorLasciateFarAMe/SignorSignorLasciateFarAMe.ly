@@ -74,25 +74,25 @@ voice = \relative c {
   bes8 g a a, d4 r8 f |
   g4 a bes4. c8 |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   a16[ g] f8 r4 r c'8 bes |
   a8 g a f c'4 g8 f |
   e8 d e c g'4 d'8 c |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   bes8 a bes g d'4 a8 g |
   f8 e f d a'4 r8 d, |
   a'4 r8 a d4 r8 a |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   bes8 g a a, d4 r8 e |
   f8 g a b cis a d g, |
   a4. a8 d,4 r |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   R1*3 |
   R1*8/8
@@ -166,25 +166,25 @@ upper = \relative c' {
   bes8 g a a, d4 r8 f |
   \stemUp g4 a bes4. c8 \stemNeutral |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   a8 f d'4\rest d\rest c8 bes |
   a8 g a f \stemUp c'4 \stemNeutral g8 f |
   e8 d e c g'4 d'8 c |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   bes8 a bes g \stemUp d'4 \stemNeutral a8 g |
   f8 e f d a'4 r8 d, |
   a'4 r8 a d4 r8 a |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   bes8 g a a, d4 r8 e |
   f8 g a b cis a d g, |
   a4. a8 d,4 r8 <f' a> |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   <f a>8^\tweak X-offset #-4 #(make-dynamic-script sceneNotes) <a c> <a c> <g bes>16 <f a> <e g>8 g, <e' g> g, |
   <e' g>8 <g bes> <g bes> <f a>16 <e g> <d f>8 f, <d' f> f, |
@@ -198,13 +198,13 @@ upperSmall = \relative c' {
   s2. s8 c |
   d4 e f g |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   \once \override Beam.positions = #'(-5.5 . -5.5) c,8_~ c <d f> <c e> <a f'>4 s4 |
   s2 <e' g>4 s |
   s2 <bes d>4 s |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   s2 <f' a>4 s |
   s2 <cis e>4 s |
@@ -216,25 +216,25 @@ lower = \relative c {
   bes8 g a a, d4 r8 a |
   bes4 c d e |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   f8 a, bes c f,4 c''8 bes |
   a8 g a f c'4 g8 f |
   e8 d e c g'4 d'8 c |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   bes8 a bes g d'4 a8 g |
   f8 e f d a'4 r8 d, |
   a'4 r8 a d4 r8 a |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   bes8 g a a, d4 r8 e |
   f8 g a b cis a d g, |
   a4. a8 d,4 r8 <d' f> |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   <<
     {
@@ -254,26 +254,26 @@ dynamics = {
   s8-\tweak X-offset #0 #(make-dynamic-script pizzicatoUnisono) |
   s1*3 |
 
-    \barNumberCheck 4
+  \barNumberCheck 4
 
   s2. s4\p |
   s8\< s s s s4\! s8\cresc s\! |
   s8\< s s s s4\! s8\sempre s |
 
-    \barNumberCheck 7
+  \barNumberCheck 7
 
   s8 s s s\cresc s4 s |
   s2. s8 s\f |
   s1 |
 
-    \barNumberCheck 10
+  \barNumberCheck 10
 
   a1*2 |
   s2. s8\ff s |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
-   s8-#(make-dynamic-script (markup #:normal-text "(arco)")) s s2. |
+  s8-#(make-dynamic-script (markup #:normal-text "(arco)")) s s2. |
   s1*2 |
   s2..
 }

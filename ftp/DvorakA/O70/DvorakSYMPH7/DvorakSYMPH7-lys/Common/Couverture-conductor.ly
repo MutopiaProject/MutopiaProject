@@ -507,8 +507,8 @@ blocTitre = \markup {
       \fill-line {\lower #5 \line {\thisWork "  -  " \thisTonality "  -  " \InfoRecueil}}
       \fill-line {\lower #5 \SousTitre}
       \fill-line {\lower #20 \couvSigleMini}
-   }
- }
+    }
+  }
 }
 
 blocAvailable = \markup {
@@ -555,10 +555,12 @@ blocPermission = \markup {
       \line {
         "Send comments or remarks to " \thisAddress
       }
-      \line {\italic
+      \line {
+        \italic
         #(string-append "Engraved with LilyPond " (lilypond-version))
       }
-      \line {\italic
+      \line {
+        \italic
         "http://www.LilyPond.org"
       }
     }
@@ -583,8 +585,8 @@ blocIdentification = \markup {
 %%% Page 4
 
 Conductor_Catalog = \markup {
-    \override #'(line-width . 130 )
-    \Catalog
+  \override #'(line-width . 130 )
+  \Catalog
 }
 
 CouvertureD = \markup {

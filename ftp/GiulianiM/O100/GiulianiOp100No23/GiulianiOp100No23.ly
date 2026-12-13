@@ -13,8 +13,8 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl at glx.com"
- footer = "Mutopia-2012/01/14-1823"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2012/01/14-1823"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \layout {
@@ -84,12 +84,18 @@ lowerVoice = \relative c {
 
   \once\override DynamicText #'extra-offset = #'( -3 . 3)
   a2\f a |
-  << { a2 d2\rest } \\ {
-    \stemDown\autoBeamOff s4.. e'16 s8. e16 s8. e16} >> |
+  <<
+    { a2 d2\rest } \\ {
+      \stemDown\autoBeamOff s4.. e'16 s8. e16 s8. e16
+    }
+  >> |
   a,,2 a |
 
-  << { a2 d2\rest } \\ {
-    \stemDown\autoBeamOff s4.. e'16 s8. e16 s8. e16} >> |
+  <<
+    { a2 d2\rest } \\ {
+      \stemDown\autoBeamOff s4.. e'16 s8. e16 s8. e16
+    }
+  >> |
   e,,4 gis b e, |
   a cis e a, |
 

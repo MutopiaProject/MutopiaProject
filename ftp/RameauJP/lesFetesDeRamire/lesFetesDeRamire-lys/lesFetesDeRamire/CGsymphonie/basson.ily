@@ -6,4 +6,4 @@ re'4 \faQuatre re8 |
 sol4 sol,8 |
 re re, re' |
 re' ( dod' re' )|
-la4 
+la4

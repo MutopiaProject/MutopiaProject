@@ -2,31 +2,32 @@
 \language "english"
 
 \header {
- title="The Stars and Stripes Forever."
- subtitle="March."
- composer="JOHN PHILIP SOUSA."
+  title="The Stars and Stripes Forever."
+  subtitle="March."
+  composer="JOHN PHILIP SOUSA."
 
- mutopiatitle = "The Stars and Stripes Forever"
- mutopiacomposer = "SousaJP"
- mutopiainstrument = "Piano"
- date = "1896"
- source = "Cincinnati: The John Church Company, 1897"
- style = "March"
- maintainer = "Benjamin Bloomfield"
- maintainerEmail = "bhb123@gmail.com"
+  mutopiatitle = "The Stars and Stripes Forever"
+  mutopiacomposer = "SousaJP"
+  mutopiainstrument = "Piano"
+  date = "1896"
+  source = "Cincinnati: The John Church Company, 1897"
+  style = "March"
+  maintainer = "Benjamin Bloomfield"
+  maintainerEmail = "bhb123@gmail.com"
 
- license = "CC0-1.0"
+  license = "CC0-1.0"
 
- footer = "Mutopia-2017/11/06-626"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/11/06-626"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper {
   %#(set-paper-size "a4")      %uncomment to test specific paper size
   %#(set-paper-size "letter")  %uncomment to test specific paper size
   ragged-last-bottom = ##f
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
     }
   }
@@ -611,16 +612,17 @@ pedal = {
     \context Staff=lower << \lower \dynamics >>
     \context Dynamics=pedal \pedal
   >>
-  \midi { \tempo 4=240
-          \context {
-            \type "Performer_group"
-            \name Dynamics
-            \consists "Piano_pedal_performer"
-          }
-          \context {
-            \PianoStaff
-            \accepts Dynamics
-          }
+  \midi {
+    \tempo 4=240
+    \context {
+      \type "Performer_group"
+      \name Dynamics
+      \consists "Piano_pedal_performer"
+    }
+    \context {
+      \PianoStaff
+      \accepts Dynamics
+    }
   }
 }
 

@@ -150,21 +150,20 @@ CoverA = \markup {
 
 PageToc = \markup {
   \override #'(line-width . 145)
-    \fontsize #3
-    \column {
-      \fill-line {\lower #27  \TocComposer}
-      \fill-line {\lower #7 \TocTitle}
-      \fill-line {\lower #6 \TocTonality}
-      \fill-line {\lower #22 \TocLine}
-      \fill-line {\lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0)}
-      \fill-line { \null }
-      \fill-line {\override #'(line-width . 70) \lower #10 \toc-line #'MvmtI \concat { \hspace #3.2 "I - " \tempoMovI } }
-      \fill-line {\override #'(line-width . 70) \lower #6 \toc-line #'MvmtII \concat { \hspace #1.5 "II - " \tempoMovII } }
-      \fill-line {\override #'(line-width . 70) \lower #6 \toc-line #'MvmtIII \concat { "III - " \tempoMovIII } }
-      \fill-line {\lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0)}
-      \fill-line {\lower #20 \concat { "Source: " \coverfromPublisher }}
-      \fill-line {\lower #25 \coverGenre}
-      \combine \null \vspace #4.4
+  \fontsize #3
+  \column {
+    \fill-line {\lower #27  \TocComposer}
+    \fill-line {\lower #7 \TocTitle}
+    \fill-line {\lower #6 \TocTonality}
+    \fill-line {\lower #22 \TocLine}
+    \fill-line {\lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0)}
+    \fill-line { \null }
+    \fill-line {\override #'(line-width . 70) \lower #10 \toc-line #'MvmtI \concat { \hspace #3.2 "I - " \tempoMovI } }
+    \fill-line {\override #'(line-width . 70) \lower #6 \toc-line #'MvmtII \concat { \hspace #1.5 "II - " \tempoMovII } }
+    \fill-line {\override #'(line-width . 70) \lower #6 \toc-line #'MvmtIII \concat { "III - " \tempoMovIII } }
+    \fill-line {\lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0)}
+    \fill-line {\lower #20 \concat { "Source: " \coverfromPublisher }}
+    \fill-line {\lower #25 \coverGenre}
+    \combine \null \vspace #4.4
   }
 }
-

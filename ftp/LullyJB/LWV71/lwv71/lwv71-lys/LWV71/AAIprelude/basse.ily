@@ -6,4 +6,4 @@ re8 mi8 fa8 re8 sol8 fa8 |
 mi2 mi4 |
 fa4 re4. re8 |
 do4 sol4 sol,4 |
-\custosNote do4 
+\custosNote do4

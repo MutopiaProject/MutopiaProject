@@ -1,14 +1,16 @@
 b'8 |
 b'(  g') a' b'(  g') a' \grace {
-\override Stem   #'stroke-style = #"grace"
-  \override Grace.Stem   #'stroke-style = #'() a'16 
-  \revert Stem #'stroke-style }
- b'4. r4 c''8 |
+  \override Stem   #'stroke-style = #"grace"
+  \override Grace.Stem   #'stroke-style = #'() a'16
+  \revert Stem #'stroke-style
+}
+b'4. r4 c''8 |
 a'(  fis') g' a'(  fis') g' \grace {
-\override Stem   #'stroke-style = #"grace"
-  \override Grace.Stem   #'stroke-style = #'() g'16 
-  \revert Stem #'stroke-style }
- a'4. r4 fis'8 |
+  \override Stem   #'stroke-style = #"grace"
+  \override Grace.Stem   #'stroke-style = #'() g'16
+  \revert Stem #'stroke-style
+}
+a'4. r4 fis'8 |
 g'4 d'8 b' a' g' fis'4. cis'' |
 %%5
 d''8 a' b' fis' g' e' fis'4. r4 a''8 |

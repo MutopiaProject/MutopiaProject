@@ -337,10 +337,10 @@ bassMvtIV = \relative c'
   ees\! r r4 |
   bes8 r r4 |
   \times 2/3 {r16 bes'-.^\arco bes-.} \times 2/3 {bes-. bes-. bes-.}
-    \times 2/3 {aes-. g-. f-.} \times 2/3 {ees-. d-. c-.} |
+  \times 2/3 {aes-. g-. f-.} \times 2/3 {ees-. d-. c-.} |
   bes8 r r4 |
   \times 2/3 {r16 aes'-. aes-.} \times 2/3 {aes-. aes-. g-.}
-    \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
+  \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
   \crescTextCresc
   g8 r \times 2/3 {r16 g'-.\< ees} \times 2/3 {bes-. ees-. g,-.} |
   \crescHairpin
@@ -356,10 +356,10 @@ bassMvtIV = \relative c'
   bes16( aes) f8-. aes16( g) ees8-. |
   g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes16-. bes-. a-.} \times 2/3 {bes-. bes-. c}
-    \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
+  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
   aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. c} \times 2/3 {d-. d-. ees-.}
-    \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -376,7 +376,7 @@ bassMvtIV = \relative c'
   bes\< r r4 |
   \crescHairpin
   \times 2/3 {ees16-. ees-. f-.} \times 2/3 {g-. g,-. aes-.}
-    \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
+  \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
   aes8[-.\p r16 ees]-. aes8[-. r16 ees]-. |
   bes'8[-. r16 ees,]-.  bes'8[-. r16 ees,]-. |
   g8[-. r16 ees]-.  g8[-. r16 ees]-. |
@@ -462,4 +462,3 @@ bassMvtIV = \relative c'
   ees,8 r r4 |
   ees4 r\fermata |
 }
-

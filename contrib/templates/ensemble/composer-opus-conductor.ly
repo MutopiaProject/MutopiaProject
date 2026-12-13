@@ -32,7 +32,7 @@ Part = " "                                          %----------- [blank for cond
 
 %---------------- Cover
 \bookpart { \CoverA }   %--------------------------------------- /common/conductor-cover.ily
-  
+
 %---------------- Table of Contents
 \bookpart {
   \header { copyright = ##f }
@@ -40,7 +40,7 @@ Part = " "                                          %----------- [blank for cond
   \PageToc              %--------------------------------------- /common/conductor-cover.ily
 }
 
-%--------- MOVEMENTS 
+%--------- MOVEMENTS
 %--------------- First Mov: Allegro
 thisIdentifier = \thisIdentifierMovI     %---------------------- /common/variables.ily [set to corresponding movement]
 thisTempo =      \thisTempoMovI          %---------------------- /common/variables.ily [set to corresponding movement]

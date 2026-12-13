@@ -60,4 +60,3 @@ koppNineteen = \relative c''
   a( g) a b c a fis( e) fis g a fis |
   g4 r8 r4 r8 | \bar "|."
 }
-

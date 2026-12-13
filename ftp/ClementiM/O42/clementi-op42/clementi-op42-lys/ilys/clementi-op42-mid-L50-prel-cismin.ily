@@ -4,13 +4,14 @@
 
 % LESSON L. Prelude in C sharp minor.
 
-\book {   \bookOutputName "clementi-op42-les50-prel-cismin"
+\book {
+  \bookOutputName "clementi-op42-les50-prel-cismin"
   \score {
-	  \new PianoStaff <<
-	  	  \unfoldRepeats \articulate
-	  	  \new Staff = "upper" { \global \LessonLPrelUpper }
-	  	  \new Staff = "lower" { \global \LessonLPrelLower }
-	  >>
-	 \midi   { }
+    \new PianoStaff <<
+      \unfoldRepeats \articulate
+      \new Staff = "upper" { \global \LessonLPrelUpper }
+      \new Staff = "lower" { \global \LessonLPrelLower }
+    >>
+    \midi   { }
   }
 }

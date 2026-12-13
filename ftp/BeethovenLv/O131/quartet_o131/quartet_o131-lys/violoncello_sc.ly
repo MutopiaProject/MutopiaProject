@@ -23,12 +23,12 @@
 \include "7violoncello.ly"
 
 \paper {
-	raggedbottom = ##f
-	raggedlastbottom = ##f
+  raggedbottom = ##f
+  raggedlastbottom = ##f
 }
 
 \header {
-	instrument = "Violoncello"
+  instrument = "Violoncello"
 }
 
 mImyspacing = {
@@ -53,75 +53,75 @@ mVIImyspacing = {
 }
 
 \book {
-	\header { \include "header.ly" }
-	
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mIbarlines
-			\mImyspacing
-			\new Voice { \mICello }
-		>>
-	}
+  \header { \include "header.ly" }
 
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mIIbarlines
-			\mIImyspacing
-			\new Voice { \mIICello }
-		>>
-	}
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mIbarlines
+      \mImyspacing
+      \new Voice { \mICello }
+    >>
+  }
 
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mIIIbarlines
-			\mIIImyspacing
-			\new Voice { \mIIICello }
-		>>
-	}
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mIIbarlines
+      \mIImyspacing
+      \new Voice { \mIICello }
+    >>
+  }
 
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mIVbarlines
-			\mIVmyspacing
-			\new Voice { \mIVCello }
-		>>
-	}
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mIIIbarlines
+      \mIIImyspacing
+      \new Voice { \mIIICello }
+    >>
+  }
 
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mVbarlines
-			\mVmyspacing
-			\new Voice { \mVCello }
-		>>
-	}
-	
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mVIbarlines
-			\mVImyspacing
-			\new Voice { \mVICello }
-		>>
-	}
-	
-	\score {
-		\new Staff <<
-			\set Score.skipBars = ##t
-			\parameters
-			\mVIIbarlines
-			\mVIIkeychange
-			\new Voice { \mVIICello }
-		>>
-	}
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mIVbarlines
+      \mIVmyspacing
+      \new Voice { \mIVCello }
+    >>
+  }
+
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mVbarlines
+      \mVmyspacing
+      \new Voice { \mVCello }
+    >>
+  }
+
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mVIbarlines
+      \mVImyspacing
+      \new Voice { \mVICello }
+    >>
+  }
+
+  \score {
+    \new Staff <<
+      \set Score.skipBars = ##t
+      \parameters
+      \mVIIbarlines
+      \mVIIkeychange
+      \new Voice { \mVIICello }
+    >>
+  }
 }

@@ -1,7 +1,7 @@
 \score {
-  \new Staff \withLyrics << 
+  \new Staff \withLyrics <<
     \characterName \markup Psyché
-    \global \clef "vbas-dessus" \includeNotes "psyche" 
+    \global \clef "vbas-dessus" \includeNotes "psyche"
   >> \includeLyrics "paroles"
   \layout { indent = \largeindent }
 }

@@ -124,4 +124,4 @@ sol'2 la'4 la'4 |
 si'4 si'8 si'8 si'4 si'4 |
 sol'2. sol'4 |
 sol'4 sol'4 fad'4. sol'8 |
-sol'1 
+sol'1

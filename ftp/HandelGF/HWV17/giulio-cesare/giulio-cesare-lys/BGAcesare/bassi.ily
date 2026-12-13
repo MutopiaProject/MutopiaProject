@@ -10,8 +10,8 @@ ais,2 b, ~ | %10
 b,1 |
 cis ~ |
 cis |
- s4 dis gis, e,2 ~ |
- e,1 | %15
+s4 dis gis, e,2 ~ |
+e,1 | %15
 e4 dis d2 ~ |
 d1 |
 ees2 des |
@@ -19,10 +19,10 @@ c b, |
 c4 bes, a,2 ~ | %20
 a, aes, ~ |
 aes, g, |
- a, s4 bes, bes, |
- b,1 |
+a, s4 bes, bes, |
+b,1 |
 c2 des | %25
 bes, aes, ~ |
 aes, f ~ |
 f d |
- s4 ees ees, aes, r
+s4 ees ees, aes, r

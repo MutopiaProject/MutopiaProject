@@ -5,8 +5,8 @@
 
 \score {
   \new PianoStaff <<
-	  \new Staff = "upper" { \global \LessonXLIVUpperPrel }
-	  \new Staff = "lower" { \global \LessonXLIVLowerPrel }
+    \new Staff = "upper" { \global \LessonXLIVUpperPrel }
+    \new Staff = "lower" { \global \LessonXLIVLowerPrel }
   >>
   \layout{
     system-count = #2

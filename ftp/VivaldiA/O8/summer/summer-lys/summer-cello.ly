@@ -20,51 +20,53 @@
 \include "summer-header.ly"
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassSummerOne
-		\VioloncelloSummerOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassSummerOne
+      \VioloncelloSummerOne
+    >>
+    % end
+  >>
   \layout {
   }
 
-	\header { piece = "Allegro non Molto" }
+  \header { piece = "Allegro non Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\VioloncelloSummerTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \VioloncelloSummerTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Adagio" }
+  \header { piece = "Adagio" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassSummerThree
-		\VioloncelloSummerThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassSummerThree
+      \VioloncelloSummerThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Presto" }
+  \header { piece = "Presto" }
 }
-

@@ -17,16 +17,16 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2008/07/30-1497"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/07/30-1497"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "english.ly"
 
 longStem = #(define-music-function (parser location length) (number?)
-#{
-  \once \override Stem #'length = #$length
-#})
+              #{
+                \once \override Stem #'length = #$length
+              #})
 
 bc = % bass cleff
 {
@@ -44,7 +44,7 @@ sn = { \stemNeutral }
 
 upper = \relative e''
 {
-  \clef treble 
+  \clef treble
   \key e \minor
   \time 3/8
 
@@ -115,10 +115,12 @@ upper = \relative e''
     % because it has fewer ledger lines there.
     as8 s32  s8  \sd fs'32[ as cs]                       | % 52
 
-    d32 \su es[ gs b] \sn f8\rest 
-    << { \longStem #9 as, } \\ { cs, } \\
-       { fs  		  } \\ {     } \\
-       { e!  		  }            >>  		 | % 53
+    d32 \su es[ gs b] \sn f8\rest
+    <<
+      { \longStem #9 as, } \\ { cs, } \\
+      { fs  		  } \\ {     } \\
+      { e!  		  }
+    >>  		 | % 53
 
     << { b'4 } \\ { ds, } \\ { fs } >> r16
   }
@@ -202,12 +204,16 @@ upper = \relative e''
     % Again, the beaming and stem directions match the source.
     \sd ds8 s8 b32[ cs ds e]                             | % 113
     fs32 \su g[ a b c!] \sd b[ cs ds e] \su fs[ g a]     | % 114
-    b8 \sn r << { \longStem #9 ds, } \\ { fs, } \\
-	        { b   		   } \\ {     } \\
-	        { a   		   }            >>       | % 115
-    << { e'4 } \\ { e, } \\
-       { b'  } \\ {    } \\
-       { g   }           >> r16                            % 116
+    b8 \sn r <<
+      { \longStem #9 ds, } \\ { fs, } \\
+      { b   		   } \\ {     } \\
+      { a   		   }
+    >>       | % 115
+    <<
+      { e'4 } \\ { e, } \\
+      { b'  } \\ {    } \\
+      { g   }
+    >> r16                            % 116
   }
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
@@ -223,7 +229,7 @@ lower =
 
   \repeat volta 2
   {
-    \partial 16 r16    | 
+    \partial 16 r16    |
     e  8   g   	 c '   | % 1
     ds 8   fs  	 b     | % 2
     e  8   a   	 c     | % 3
@@ -371,23 +377,23 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \set PianoStaff.connectArpeggios = ##t
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  
-  \layout 
+
+  \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
@@ -396,4 +402,3 @@ lower =
   \header { piece = "3. Courante" }
   \midi   { }
 }
-

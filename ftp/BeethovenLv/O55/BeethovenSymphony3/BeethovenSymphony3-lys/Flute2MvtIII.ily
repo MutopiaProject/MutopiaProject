@@ -116,7 +116,7 @@ fluteTwoMvtIII = \relative c'''
   ees( f8 ees d c) |
   bes2. |
   aes\sf |
-  g4( bes) g-. 
+  g4( bes) g-.
   f( bes) f-. |
   ees-. g-. bes-. |
   \repeat unfold 3 {bes2.} |
@@ -168,4 +168,3 @@ fluteTwoMvtIII = \relative c'''
   ees\ff r r |
   R2.^\fermataMarkup
 }
-

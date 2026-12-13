@@ -1,7 +1,7 @@
 
 \version "2.24.3"
 
-viA =   { 
+viA =   {
   b'8  d''8  fis''8  g''8  e''8  d''8  cis''8  a''8  g''8  |
   % 2
   fis''8  d''8  cis''8  d''8  a'8  fis'8  d'8  d''8  cis''8  |
@@ -18,7 +18,7 @@ viA =   {
   % 8, prima volta
   fis'8  ais'8  cis''8  fis''8  g''8  fis''8  e''8  d''8 cis''8
   % 8, seconda volta
-  fis''8  cis''8  ais'8  fis'2. 
+  fis''8  cis''8  ais'8  fis'2.
 
   % 9
   fis'8  cis''8  ais''8  ais''8  cis''8  fis'8  e'8  d'8 cis'8  |
@@ -65,12 +65,12 @@ viA =   {
   % 30
   cis'8  e'8  g'8  ais'8  cis''8  e''8  g''8  fis''8  e''8  |
   % 31
-  ais''8  b''8  eis''8  fis''8  cis''8  d''8  fis'8  b'8  ais'8 
+  ais''8  b''8  eis''8  fis''8  cis''8  d''8  fis'8  b'8  ais'8
   % 32, prima volta
   b'8  fis'8  d'8  b8  d'8  fis'8  b'8  cis''8  d''8
   % 32, seconda volta
   b8  d'8  fis'8  b'8  d''8  fis''8  b''4.
-} 
+}
 
 viStaff = \context Staff <<
   \context Voice=A \viA

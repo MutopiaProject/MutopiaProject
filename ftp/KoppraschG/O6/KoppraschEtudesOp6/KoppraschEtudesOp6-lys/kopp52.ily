@@ -59,4 +59,3 @@ koppFiftyTwo = \relative c'
   e4\> c, b dis\p |
   e4.( g16 fis e4) r | \bar "|."
 }
-

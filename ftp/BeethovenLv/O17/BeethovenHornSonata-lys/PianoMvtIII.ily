@@ -34,12 +34,12 @@ pianoRightMvtIII = \relative c''
   b4) r r2 |
   r16 g fis g gis a bes b c d ees d f ees d c |
   \times 2/3 {b8-. d-. c-.} \times 2/3 {b-. a-. g-.}
-    \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
+  \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
   \times 2/3 {b-. d-. c-.} \times 2/3 {b-. a-. g-.}
-    \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
+  \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
   \clef bass
   \times 2/3 {b-. d-. c-.} \times 2/3 {b-. a-. g-.}
-    \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
+  \times 2/3 {fis-. e-. d-.} \times 2/3 {c-. b-. a-.} |
   g8 r r4 r2 |
   R1 |
   \clef treble
@@ -96,9 +96,9 @@ pianoRightMvtIII = \relative c''
   \clef bass \repeat unfold 4 {\times 2/3 {fis,,8 a d}} |
   \times 2/3 {g, bes d} \times 2/3 {g, bes d} \times 2/3 {g, bes cis} \times 2/3 {g bes d} |
   \times 2/3 {r g,( e')} \times 2/3 {r <cis g>( e)}
-    \times 2/3 {r <a, f>( d)} \times 2/3 {r <gis, d>( d')} |
+  \times 2/3 {r <a, f>( d)} \times 2/3 {r <gis, d>( d')} |
   \times 2/3 {r <bes e>( cis)} \times 2/3 {r <a e>( c)}
-    \times 2/3 {r <a f>( d)} \times 2/3 {r <cis g>( e)} |
+  \times 2/3 {r <a f>( d)} \times 2/3 {r <cis g>( e)} |
   \times 2/3 {f d a} \times 2/3 {d \clef bass a f} \times 2/3 {a f d} \times 2/3 {a' f d} |
   \repeat unfold 3 {\times 2/3 {bes' e, d}} \times 2/3 {g e d} |
   \repeat unfold 2 {\times 2/3 {a' f d}} \repeat unfold 2 {\times 2/3 {a' e cis}} |
@@ -134,9 +134,9 @@ pianoRightMvtIII = \relative c''
   f2 f, |
   e bes'' |
   \appoggiatura c8 \times 2/3 {bes8( a) a-.}
-    \appoggiatura bes8 \times 2/3 {a8( g) g-.}
-    \appoggiatura a8 \times 2/3 {g8( f) f-.}
-    \appoggiatura g8 \times 2/3 {f8( e) e-.} |
+  \appoggiatura bes8 \times 2/3 {a8( g) g-.}
+  \appoggiatura a8 \times 2/3 {g8( f) f-.}
+  \appoggiatura g8 \times 2/3 {f8( e) e-.} |
   <g e>2 f8 r r4 |
   R1 |
   \times 2/3 {c'8 b d} \times 2/3 {c bes a} \times 2/3 {g f e} \times 2/3 {f a f} |
@@ -175,15 +175,15 @@ pianoRightMvtIII = \relative c''
     <e e,>4 r <c c'>-. <c c'>-. |
   }
   \times 2/3 {<f f'>8 c'( a)} \times 2/3 {c-. a( f)}
-    \times 2/3 {a-. f( c)} \times 2/3 {f-. c( a)} |
+  \times 2/3 {a-. f( c)} \times 2/3 {f-. c( a)} |
   \times 2/3 {c-. a( f)} \times 2/3 {a-. f( c)}
-    \times 2/3 {f-. c( a)} \clef bass \times 2/3 {c-. a( f)} |
+  \times 2/3 {f-. c( a)} \clef bass \times 2/3 {c-. a( f)} |
   \times 4/6 {c16( cis d dis e f}
-    \times 4/6 {fis g aes a bes b} \clef treble
-    \times 4/6 {c cis d ees e f}
-    \times 4/6 {fis g aes a bes b} |
+  \times 4/6 {fis g aes a bes b} \clef treble
+  \times 4/6 {c cis d ees e f}
+  \times 4/6 {fis g aes a bes b} |
   \times 4/6 {c16( cis d dis e f} \times 4/6 {fis g aes a bes b}
-    c16 cis d dis) \afterGrace e4\trill {d16[ e]} |
+  c16 cis d dis) \afterGrace e4\trill {d16[ e]} |
   f4-. f~ f8 e-. d-. c-. |
   bes-. a-. g-. f-. e-. d-. c-. bes-. |
   a4 r r2 |
@@ -257,7 +257,7 @@ pianoLeftMvtIII = \relative c'
   <f f,>4 r r <f c' d>8. <f c' d>16 |
   <g c e>4 r <g b f'> r |
   c, r r2 |
-  <f c f,>1 
+  <f c f,>1
   <e c g>4 r <f d b g> r |
   <c c,>1 |
   <bes bes,> |
@@ -464,5 +464,3 @@ pianoDynamicsMvtIII =
 pianoPedalsMvtIII =
 {
 }
-
-

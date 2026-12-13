@@ -9,7 +9,7 @@ des' f' f' |
 f' bes' bes' |
 g' g' g' |
 %%10
-c' c' c' 
+c' c' c'
 
 c'1 |
 bes' |

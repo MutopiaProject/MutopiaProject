@@ -18,4 +18,4 @@ sol2. sol4 |
 do'2 mi4 do4 |
 fa4 sib8 la8 sol4. sol8 |
 do'4 fa4 do2 |
-fa,2. 
+fa,2.

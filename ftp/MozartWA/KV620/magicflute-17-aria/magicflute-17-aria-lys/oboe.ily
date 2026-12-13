@@ -1,7 +1,7 @@
 \version "2.14.2"
 
 \header {
-	instrument = "Oboe"
+  instrument = "Oboe"
 }
 
 inst="oboe"

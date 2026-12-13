@@ -64,7 +64,7 @@ violinIFirstMov =  \relative e' {
     % 50
     | c8-.\!\f r e-! f-! g-! r e-! f-!
     | g-! r g-! a-! bes16 a g f e d c bes
-    | a8-. r a'-! bes-! 
+    | a8-. r a'-! bes-!
     \repeat unfold 2 { c-! r a[-. \grace { c32[( bes a)] } bes8]-. }
     c f-! f-! f-!
     | e16( f e f) d( e d e) c( d c d) bes( c bes c)
@@ -103,11 +103,11 @@ violinIFirstMov =  \relative e' {
   % 80
   | bes!4-.\f g'8-! a-! bes-! r g-! a-! % There is an additional r8 in the Kalmus edition
   | bes16 c d c bes a g fis g f es d c bes a g
-  | fis8 r a'-! bes-! c-! r a-! bes-! 
+  | fis8 r a'-! bes-! c-! r a-! bes-!
   | c16 d es d c bes a g fis a a, bes c es d c
   | bes8 r bes'16( a bes c) d8 r bes16( a bes c)
   | d8-! d16( es) f8-! f16 g as4 <as,,, d>
-  | <g es'>16-! es'( d es) bes-. es-. as,-. es'-. 
+  | <g es'>16-! es'( d es) bes-. es-. as,-. es'-.
   g,-! es'( d es) bes-. es-. as,-. es'-.
   | g,-! des'( c des c des c des) g,( c b c g bes a! bes)
   | a-! f'( e f) c-. f-. bes,-. f'-. a,-! f'( e f) c-. f-. bes,-. f'-.
@@ -122,8 +122,8 @@ violinIFirstMov =  \relative e' {
   | a r <a, fis'> r
   | g'8 d'-. d-. d-. d-. r bes-. r
   | es-. r c-. r a-. r d-. r
-  | bes4-. r-\markup { \italic "(poco a poco decresc.)" } 
-    r8 g-. r f!-.
+  | bes4-. r-\markup { \italic "(poco a poco decresc.)" }
+  r8 g-. r f!-.
   | r es-. es-. es-. r es-. r d-.
 
   % 100
@@ -189,7 +189,7 @@ violinIFirstMov =  \relative e' {
   % 150
   | d
   | es2(-\< e)
-  | f8-\!\f r c-! d-! es!-! r c-! d-! 
+  | f8-\!\f r c-! d-! es!-! r c-! d-!
   | es-! r c-! d-! es16 d es c bes a c es,
   | d8-. r d-! es-! f-! r d[-. \grace { f32[( es d)] } es8]-.
   | f-. r d[-. \grace { f32[( es d)] } es8]-. f8 bes-! bes-! bes-!
@@ -213,7 +213,7 @@ violinIFirstMov =  \relative e' {
   % 170
   | d-. r c-. r bes-. r a-. r
   | bes'-. r a-. r bes-. r a-. r
-  | bes\ff-! bes-! a-! a-! bes-! bes-! a-! a-! 
+  | bes\ff-! bes-! a-! a-! bes-! bes-! a-! a-!
   | bes,16 bes' bes, bes' c, c' c, c' d, d' d, d' es, es' es, es'
   | \slashedGrace f,8 f'1\fermata
   | g,,1\p ~

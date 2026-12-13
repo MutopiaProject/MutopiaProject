@@ -8,11 +8,11 @@
 
 
 celloFirstMov =  \relative f {
-    \clef "bass"
-    \key bf \major
-    \time 3/4
-    \tempo Andante
-    \repeat volta 2 {
+  \clef "bass"
+  \key bf \major
+  \time 3/4
+  \tempo Andante
+  \repeat volta 2 {
     R2. | % 2
     f4\f-\tweak Y-offset #2.3 -. ef4-\tweak Y-offset #1.7 -. r4 | % 3
     R2. | % 4
@@ -43,9 +43,9 @@ celloFirstMov =  \relative f {
     cs2( d8) r8 | % 29
     bf'4 g4\f r4 | \barNumberCheck #30
     c!4\p f,4 r4
-}
-\partLineBreak
-\repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     | % 31
     e4\p( ef4) r4 | % 32
     d4 a'4 r4 | % 33
@@ -86,5 +86,5 @@ celloFirstMov =  \relative f {
     fs2 ( g8 ) r8 | % 68
     r4 ef4 \f r4 | % 69
     f!4 \p bf4 r4
-    }
-    }
+  }
+}

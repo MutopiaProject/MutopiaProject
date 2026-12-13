@@ -20,100 +20,100 @@
 
 \book
 {
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.instrument = \markup { "Violin" }
-		\set Staff.midiInstrument = #"violin"
-		
-		\violinPartI
-	    }
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.midiInstrument = #"violin"
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.instrument = \markup { "Pianoforte." }
-		\set PianoStaff.midiInstrument = #"acoustic grand"
-		
-		\context Staff = upper \pianoRightPartI
-		\context Dynamics = dynamics \pianoDynamicsI
-		\context Staff = lower \pianoLeftPartI
-	    >>
-	>>
+        \violinPartI
+      }
 
-	\layout { \pianoLayout }
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\include "k379-defs-1.ly"
-    }
+        \context Staff = upper \pianoRightPartI
+        \context Dynamics = dynamics \pianoDynamicsI
+        \context Staff = lower \pianoLeftPartI
+      >>
+    >>
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \layout { \pianoLayout }
 
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.instrument = \markup { "Violin" }
-		\set Staff.midiInstrument = #"violin"
+    \include "k379-defs-1.ly"
+  }
 
-		\violinPartII
-	    }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.instrument = \markup { "Pianoforte." }
-		\set PianoStaff.midiInstrument = #"acoustic grand"
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.midiInstrument = #"violin"
 
-		\context Staff = upper \pianoRightPartII
-		\context Dynamics = dynamics \pianoDynamicsII
-		\context Staff = lower \pianoLeftPartII
-	    >>
-	>>
+        \violinPartII
+      }
 
-	\layout { \pianoLayout }
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\include "k379-defs-2.ly"
-    }
+        \context Staff = upper \pianoRightPartII
+        \context Dynamics = dynamics \pianoDynamicsII
+        \context Staff = lower \pianoLeftPartII
+      >>
+    >>
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \layout { \pianoLayout }
 
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.instrument = \markup { "Violin" }
-		\set Staff.midiInstrument = #"violin"
+    \include "k379-defs-2.ly"
+  }
 
-		<<
-		  \violinPartIII
-		  \new Voice { \markingsIII }
-		>>
-	    }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.instrument = \markup { "Pianoforte." }
-		\set PianoStaff.midiInstrument = #"acoustic grand"
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.midiInstrument = #"violin"
 
-		\context Staff = upper \pianoRightPartIII
-		\context Dynamics = dynamics \pianoDynamicsIII
-		\context Staff = lower \pianoLeftPartIII
-	    >>
-	>>
+        <<
+          \violinPartIII
+          \new Voice { \markingsIII }
+        >>
+      }
 
-	\layout { \pianoLayout }
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\include "k379-defs-3.ly"
-    }
+        \context Staff = upper \pianoRightPartIII
+        \context Dynamics = dynamics \pianoDynamicsIII
+        \context Staff = lower \pianoLeftPartIII
+      >>
+    >>
+
+    \layout { \pianoLayout }
+
+    \include "k379-defs-3.ly"
+  }
 }

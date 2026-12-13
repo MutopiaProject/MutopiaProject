@@ -40,9 +40,12 @@ mColPed = \markup {\italic {col Ped.}}
 mPUnaCorda = \markup {\dynamic p \italic {una corda}}
 mUnaCordaP = \markup {\italic {una corda} \dynamic p}
 mPTreCorda = \markup {\dynamic p \italic {tre corda}}
-mUnPocoStringendoCresc = \markup {\column {
-  \line {\italic {un poco stringendo}}
-  \line {\italic{cresc.}}}}
+mUnPocoStringendoCresc = \markup {
+  \column {
+    \line {\italic {un poco stringendo}}
+    \line {\italic{cresc.}}
+  }
+}
 mInTempo = \markup {\italic {in tempo}}
 mMarcato = \markup {\italic marcato}
 
@@ -55,11 +58,11 @@ tupletTransparent =
 }
 
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \bold $markp }
-#})
+               #{
+                 \once \override Score.RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \bold $markp }
+               #})
 
 outlineMvtI =
 {

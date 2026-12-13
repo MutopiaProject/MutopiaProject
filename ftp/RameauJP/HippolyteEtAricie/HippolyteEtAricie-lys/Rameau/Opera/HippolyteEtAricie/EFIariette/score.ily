@@ -1,7 +1,8 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
-      \new Staff << %\newHaraKiriStaff <<
+      \new Staff <<
+        %\newHaraKiriStaff <<
         \instrumentName \markup \center-align { "Deux flûtes" seules }
         \set Staff.shortInstrumentName = "Fl"
         \global \includeNotes "flute"
@@ -9,14 +10,16 @@
       \newHaraKiriStaff <<
         \instrumentName \markup \center-align {
           \line { Violon I  \small { dans } }
-          \line \small { deux premiers dessus } }
+          \line \small { deux premiers dessus }
+        }
         \set Staff.shortInstrumentName = "Vl 1"
         \global \includeNotes "violon1"
       >>
       \newHaraKiriStaff <<
         \instrumentName \markup \center-align {
           \line { Violon II \small { dans } }
-          \line \small { deux seconds dessus } }
+          \line \small { deux seconds dessus }
+        }
         \set Staff.shortInstrumentName = "Vl 2"
         \global \includeNotes "violon2"
         \once \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-5 . 4)

@@ -4,10 +4,10 @@
 % I don't know if there's a piano arrangement which is out of copyright.
 
 \header {
-    \include "header.ly"
-    subtitle = "for two violins and strings (Score)"
-    % Want "Score" to appear in subtitle
-    filename = "score.ly"
+  \include "header.ly"
+  subtitle = "for two violins and strings (Score)"
+  % Want "Score" to appear in subtitle
+  filename = "score.ly"
 }
 
 \version "2.16.0"
@@ -36,54 +36,54 @@
 
 % 1st movement
 \score {
-    \context StaffGroup = "fullscore"  <<
-	\context Voice = SoloViolinI {
-	    \set Staff.midiInstrument = "violin"
-	    \key d \minor
-	    \time 4/4
-	    \soloViolinBB
-	}
-	\context Voice = SoloViolinII {
-	    \set Staff.midiInstrument = "violin"
-    	    \key d \minor
-	    \time 4/4
-    	    \soloViolinCB
-	}
-	\context Voice = ViolinI {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 4/4
-    	    \violinBB
-	}
-	\context Voice = ViolinII {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 4/4
-    	    \violinCB
-	}
-	\context Voice = Viola {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 4/4
-	    \clef "alto"
-    	    \violaB
-	}
-	\context Voice = Continuo {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 4/4
-	    \clef "bass"
-    	    \continuoB
-	}
-    >>
-    \header {
-	piece = "Vivace"
-        opus = ""
+  \context StaffGroup = "fullscore"  <<
+    \context Voice = SoloViolinI {
+      \set Staff.midiInstrument = "violin"
+      \key d \minor
+      \time 4/4
+      \soloViolinBB
     }
-    \layout {}
-    \midi {
-      \tempo 4 = 100
+    \context Voice = SoloViolinII {
+      \set Staff.midiInstrument = "violin"
+      \key d \minor
+      \time 4/4
+      \soloViolinCB
     }
+    \context Voice = ViolinI {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 4/4
+      \violinBB
+    }
+    \context Voice = ViolinII {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 4/4
+      \violinCB
+    }
+    \context Voice = Viola {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 4/4
+      \clef "alto"
+      \violaB
+    }
+    \context Voice = Continuo {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 4/4
+      \clef "bass"
+      \continuoB
+    }
+  >>
+  \header {
+    piece = "Vivace"
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 100
+  }
 
 
 }
@@ -91,103 +91,103 @@
 
 % 2nd movement
 \score {
-    \context StaffGroup = "fullscore"  <<
-	\context Voice = SoloViolinI {
-	    \set Staff.midiInstrument = "violin"
-	    \key f \major
-	    \time 12/8
-	    \soloViolinBC
-	}
-	\context Voice = SoloViolinII {
-	    \set Staff.midiInstrument = "violin"
-    	    \key f \major
-	    \time 12/8
-    	    \soloViolinCC
-	}
-	\context Voice = ViolinI {
-	    \set Staff.midiInstrument = "harpsichord"
-	    \key f \major
-	    \time 12/8
-	    \violinBC
-	}
-	\context Voice = ViolinII {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key f \major
-	    \time 12/8
-    	    \violinCC
-	}
-	\context Voice = Viola {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key f \major
-	    \time 12/8
-	    \clef "alto"
-    	    \violaC
-	}
-	\context Voice = Continuo {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key f \major
-	    \time 12/8
-	    \clef "bass"
-    	    \continuoC
-	}
-    >>
-    \header {
-	piece = "Largo ma non tanto" opus = ""
+  \context StaffGroup = "fullscore"  <<
+    \context Voice = SoloViolinI {
+      \set Staff.midiInstrument = "violin"
+      \key f \major
+      \time 12/8
+      \soloViolinBC
     }
-    \layout {}
-    \midi {
-      \tempo 4 = 48
+    \context Voice = SoloViolinII {
+      \set Staff.midiInstrument = "violin"
+      \key f \major
+      \time 12/8
+      \soloViolinCC
     }
+    \context Voice = ViolinI {
+      \set Staff.midiInstrument = "harpsichord"
+      \key f \major
+      \time 12/8
+      \violinBC
+    }
+    \context Voice = ViolinII {
+      \set Staff.midiInstrument = "harpsichord"
+      \key f \major
+      \time 12/8
+      \violinCC
+    }
+    \context Voice = Viola {
+      \set Staff.midiInstrument = "harpsichord"
+      \key f \major
+      \time 12/8
+      \clef "alto"
+      \violaC
+    }
+    \context Voice = Continuo {
+      \set Staff.midiInstrument = "harpsichord"
+      \key f \major
+      \time 12/8
+      \clef "bass"
+      \continuoC
+    }
+  >>
+  \header {
+    piece = "Largo ma non tanto" opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 48
+  }
 }
 
 % 3rd movement
 \score {
-    \context StaffGroup = "fullscore"  <<
-	\context Voice = SoloViolinI {
-	    \set Staff.midiInstrument = "violin"
-	    \key d \minor
-	    \time 3/4
-	    \soloViolinBD
-	}
-	\context Voice = SoloViolinII {
-	    \set Staff.midiInstrument = "violin"
-    	    \key d \minor
-	    \time 3/4
-    	    \soloViolinCD
-	}
-	\context Voice = ViolinI {
-	    \set Staff.midiInstrument = "harpsichord"
-	    \key d \minor
-	    \time 3/4
-	    \violinBD
-	}
-	\context Voice = ViolinII {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 3/4
-    	    \violinCD
-	}
-	\context Voice = Viola {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 3/4
-	    \clef "alto"
-    	    \violaD
-	}
-	\context Voice = Continuo {
-	    \set Staff.midiInstrument = "harpsichord"
-    	    \key d \minor
-	    \time 3/4
-	    \clef "bass"
-    	    \continuoD
-	}
-    >>
-    \header {
-	piece = "Allegro"
-        opus = ""
+  \context StaffGroup = "fullscore"  <<
+    \context Voice = SoloViolinI {
+      \set Staff.midiInstrument = "violin"
+      \key d \minor
+      \time 3/4
+      \soloViolinBD
     }
-    \layout {}
-    \midi {
-      \tempo 4 = 110
+    \context Voice = SoloViolinII {
+      \set Staff.midiInstrument = "violin"
+      \key d \minor
+      \time 3/4
+      \soloViolinCD
     }
+    \context Voice = ViolinI {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 3/4
+      \violinBD
+    }
+    \context Voice = ViolinII {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 3/4
+      \violinCD
+    }
+    \context Voice = Viola {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 3/4
+      \clef "alto"
+      \violaD
+    }
+    \context Voice = Continuo {
+      \set Staff.midiInstrument = "harpsichord"
+      \key d \minor
+      \time 3/4
+      \clef "bass"
+      \continuoD
+    }
+  >>
+  \header {
+    piece = "Allegro"
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 110
+  }
 }

@@ -1,9 +1,9 @@
 \version "2.18.0"
 
- sopranoOne = \relative c'' {
+sopranoOne = \relative c'' {
   \time 2/2
- \set Staff.connectArpeggios = ##t
- \repeat volta 2 {
+  \set Staff.connectArpeggios = ##t
+  \repeat volta 2 {
     \stemDown
     r4 r32 g32 [ a b c d e fis ] g8. [ d16 b8. g16 ] | % 1
     d'4. \mordent e8 \once \override Script #'padding = #1
@@ -11,39 +11,39 @@
     c8. [ \times 2/3 {b32 c d ] } | % 2
     g,8. [ g'32 fis32 ] g8. [ e16 ] \grace d8 cis8. [ b'16 a8. g16 ] | % 3
     \stemUp \ignoreClash fis4. \downprall \stemDown g8 \grace g8 a2 ~ | % 4
-    a8. [ \times 2/3 { a32 g fis ] } 
-    g8. [ \TDnc d16 ] _~ d2 | % 5 
-    \stemUp \grace f8 
-    e8. [ \times 2/3 { d32 c b ] } 
+    a8. [ \times 2/3 { a32 g fis ] }
+    g8. [ \TDnc d16 ] _~ d2 | % 5
+    \stemUp \grace f8
+    e8. [ \times 2/3 { d32 c b ] }
     c8. [ \times 2/3 { b32 a g ] } a8. [ a16] \stemDown g'8. \mordent [ g16] | % 6
     <<
-	{ \stemDown \ignoreClash b,4\arpeggio s4 s4 s4 } \\
-	{ \tieUp <d g>4\arpeggio ~ \stemDown g32 [ b a g fis e d c ] a'8. [ c,16 ] a'8. [ c,16 ] | }
+      { \stemDown \ignoreClash b,4\arpeggio s4 s4 s4 } \\
+      { \tieUp <d g>4\arpeggio ~ \stemDown g32 [ b a g fis e d c ] a'8. [ c,16 ] a'8. [ c,16 ] | }
     >> % 7
-    b4 ~ \downprall \stemUp 
-    b8. [ \times 2/3 { a32 g fis ] } 
+    b4 ~ \downprall \stemUp
+    b8. [ \times 2/3 { a32 g fis ] }
     \stemDown g16 [ d'-. e-. fis-. ] g-. [ fis-. g-. a-. ] | % 8
-    b8. [ \times 2/3 {  a32 g fis ] } 
+    b8. [ \times 2/3 {  a32 g fis ] }
     g8. [ \times 2/3 {  fis32 e dis ] } \stemUp e8. [ b16 cis8. \mordent d16 ] | % 9
     \grace d8 cis8. [ \times 2/3 {  e32 fis g ] } a8. [ a16 ] a4 ~ a8. [ \times 2/3 { a32 g fis ] } | % 10
     g8. [ \times 2/3 { fis32 e dis ] } e8. [ b'16 ] d,4. \downprall cis16 [ b16 ] | % 11
     cis8. [ \times 2/3 { d32 cis d ] } d8. \prallprall [ cis32 d ] e4 ~ e32 [ d cis b a g fis e ] | % 12
-    d8. [ fis16 a8. \mordent b16 ] <a c>4 ~ 
+    d8. [ fis16 a8. \mordent b16 ] <a c>4 ~
     c8. [ \times 2/3 {  c32 b a ] } | % 13
-    \stemDown 
+    \stemDown
     b8. [ \times 2/3 {  cis32 d e ] }
     d8. \prallprall [ \times 2/3 { cis32 d e ] }
     a,8. [ \times 2/3 {  e'32 fis g ]} a8. [ cis,16 ] \stemUp| % 14
-%    \once \override Voice.Script #'X-offset = #10
-%    d4. \turn e8 e4. \downprall d8 |  % 15
+    %    \once \override Voice.Script #'X-offset = #10
+    %    d4. \turn e8 e4. \downprall d8 |  % 15
     d4. e8 \turn e4. \downprall d8 |  % 15
-    }
-    \alternative {
+  }
+  \alternative {
     {<fis, a d>1 | } % 16
     { \stemDown \time 3/8 d'8 [ a16 g fis e ] |} % 16
- }
-    
- \repeat volta 2  {
+  }
+
+  \repeat volta 2  {
     \stemUp fis8 \turn [ g a ] | % 18
     d,16 [ fis e g fis a ]| % 19
     g8 [ fis g ] | % 20
@@ -74,15 +74,15 @@
     c16 [ b a b c a ] |
     d4 b8 |
     g8 [ a fis ] | % 47
-    }
-    \alternative {
-	{g4 s8 | b8\rest a'16 [g fis e ] | }
-	{ \time 2/2 g,1 |}
-    }
+  }
+  \alternative {
+    {g4 s8 | b8\rest a'16 [g fis e ] | }
+    { \time 2/2 g,1 |}
+  }
 }
 
 sopranoTwo =   \relative c'' {
-    \repeat volta 2 {
+  \repeat volta 2 {
     \stemUp s1| % 1
     s1| % 2
     s1| % 3
@@ -98,14 +98,14 @@ sopranoTwo =   \relative c'' {
     s2 fis,4 s4| % 13
     s1 | % 14
     s2 cis'2 | % 15
-    }
-   
-    \alternative {
-        {s1 | } % 16
-        { s1*3/8 |} % 16
-    } 
+  }
 
-    \repeat volta 2 {
+  \alternative {
+    {s1 | } % 16
+    { s1*3/8 |} % 16
+  }
+
+  \repeat volta 2 {
     \stemUp s1*3/8  |
     s1*3/8  |
     s1*3/8 |
@@ -136,16 +136,16 @@ sopranoTwo =   \relative c'' {
     s1*3/8  | % 44
     s1*3/8  | % 45
     s1*3/8  | % 46
-    }
-    
-    \alternative {
-        {s1*3/8 | s1*3/8 } % 32
-        { \time 2/2 s1|} % 32
-    }
+  }
+
+  \alternative {
+    {s1*3/8 | s1*3/8 } % 32
+    { \time 2/2 s1|} % 32
+  }
 }
 
 sopranoThree =   \relative c'' {
-    \repeat volta 2 {
+  \repeat volta 2 {
     s1 | % 1
     s1 | % 2
     s1 | % 3
@@ -161,14 +161,14 @@ sopranoThree =   \relative c'' {
     s1 | % 13
     s1 | % 14
     s1 | % 15
-    }
-   
-    \alternative {
-        {s1 | } % 16
-        { s1*3/8 |} % 16
-    }
+  }
 
- \repeat volta 2  {
+  \alternative {
+    {s1 | } % 16
+    { s1*3/8 |} % 16
+  }
+
+  \repeat volta 2  {
     s1*3/8
     s1*3/8
     s1*3/8
@@ -199,14 +199,15 @@ sopranoThree =   \relative c'' {
     \tieDown d4. ~   | % 44
     d16 [ fis e g fis8 ]   | % 45
     b,8 c a | % 46
-}
+  }
 
-    \alternative {
-        {b4 b'8\rest |  % 47
-        s1*3/8 | } % 48 
-        { \time 2/2 b,1|} % 48
-    }
+  \alternative {
+    {
+      b4 b'8\rest |  % 47
+      s1*3/8 |
+    } % 48
+    { \time 2/2 b,1|} % 48
+  }
 }
 
 guitarone = << \sopranoOne \\ \sopranoTwo  \\ \sopranoThree>>
-

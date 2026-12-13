@@ -1,4 +1,4 @@
-R2.*19 
+R2.*19
 r2 si'8^\markup \character Théone si' |
 sol'2 do''8 do'' |
 la'2 re''4 |

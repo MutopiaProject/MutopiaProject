@@ -4,12 +4,10 @@
 
 \score {
   <<
-  \new Staff { \bassonoNotes } 
+    \new Staff { \bassonoNotes }
   >>
-  
-    \header {
-       instrument = "Bassoon"
-    }
+
+  \header {
+    instrument = "Bassoon"
+  }
 }
-
-

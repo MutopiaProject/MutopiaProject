@@ -16,4 +16,4 @@ re'2 do'4. do'8 |
 do'2 re'4. re'8 |
 la4 sol sol la |
 la sib8 do' re'4. re'8 |
-re'2 
+re'2

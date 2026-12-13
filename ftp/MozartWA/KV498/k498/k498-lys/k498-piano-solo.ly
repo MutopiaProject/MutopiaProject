@@ -5,11 +5,11 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Piano"
+  instrument = "Piano"
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "piano-dynamics.ily"
@@ -18,29 +18,29 @@
 \include "piano-left-i.ily"
 
 \score {
-    \context PianoStaff <<
-	\set PianoStaff.midiInstrument = #"acoustic grand"
-	
-	\context Staff = "upper" <<
-	    \rightHandFirstMov
-	    \markingsI
-	>>
+  \context PianoStaff <<
+    \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\context Dynamics = "dynamics" \dynamicsFirstMov
-
-	\context Staff = "lower" \leftHandFirstMov
+    \context Staff = "upper" <<
+      \rightHandFirstMov
+      \markingsI
     >>
 
-    \layout { }
-    
-    \midi {
-	\tempo 4 = 70
-	
-	\context {
-	    \PianoStaff
-	    \accepts Dynamics
-	}
+    \context Dynamics = "dynamics" \dynamicsFirstMov
+
+    \context Staff = "lower" \leftHandFirstMov
+  >>
+
+  \layout { }
+
+  \midi {
+    \tempo 4 = 70
+
+    \context {
+      \PianoStaff
+      \accepts Dynamics
     }
+  }
 }
 
 
@@ -48,56 +48,56 @@
 \include "piano-left-ii.ily"
 
 \score {
-    \context PianoStaff <<
-	\set PianoStaff.midiInstrument = #"acoustic grand"
-	
-	\context Staff = "upper" <<
-	    \rightHandSecondMov
-	    \markingsII
-	>>
+  \context PianoStaff <<
+    \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\context Dynamics = "dynamics" \dynamicsSecondMov
-
-	\context Staff = "lower" \leftHandSecondMov
+    \context Staff = "upper" <<
+      \rightHandSecondMov
+      \markingsII
     >>
 
-    \layout { }
-    
-    \midi {
-	\tempo 4 = 120
-	
-	\context {
-	    \PianoStaff
-	    \accepts Dynamics
-	}
+    \context Dynamics = "dynamics" \dynamicsSecondMov
+
+    \context Staff = "lower" \leftHandSecondMov
+  >>
+
+  \layout { }
+
+  \midi {
+    \tempo 4 = 120
+
+    \context {
+      \PianoStaff
+      \accepts Dynamics
     }
+  }
 }
 
 \include "piano-right-iii.ily"
 \include "piano-left-iii.ily"
 
 \score {
-    \context PianoStaff <<
-	\set PianoStaff.midiInstrument = #"acoustic grand"
-	
-	\context Staff = "upper" <<
-	    \rightHandThirdMov
-	    \markingsIII
-	>>
+  \context PianoStaff <<
+    \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\context Dynamics = "dynamics" \dynamicsThirdMov
-
-	\context Staff = "lower" \leftHandThirdMov
+    \context Staff = "upper" <<
+      \rightHandThirdMov
+      \markingsIII
     >>
 
-    \layout { }
-    
-    \midi {
-	\tempo 4 = 120
-	
-	\context {
-	    \PianoStaff
-	    \accepts Dynamics
-	}
+    \context Dynamics = "dynamics" \dynamicsThirdMov
+
+    \context Staff = "lower" \leftHandThirdMov
+  >>
+
+  \layout { }
+
+  \midi {
+    \tempo 4 = 120
+
+    \context {
+      \PianoStaff
+      \accepts Dynamics
     }
+  }
 }

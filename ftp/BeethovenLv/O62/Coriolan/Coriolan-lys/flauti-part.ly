@@ -8,7 +8,7 @@ instrument = "Flute"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\flautiStaff
-	\layout {}
-	\include "coriolan-midi.ly"
+  \flautiStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

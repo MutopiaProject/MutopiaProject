@@ -9,7 +9,7 @@
   s1
 }
 s1*4
-\time 2/2 
+\time 2/2
 s1*4
 \time 3/2
 s2 \bar "|:" s1

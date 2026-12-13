@@ -4,11 +4,11 @@
     \new InstrumentStaffGroup <<
       \instrStaff \markup \instruments { Violini unisoni. } <<
         \keepWithTag #'up \global
-        \clef treble \includeNotes #"violini" 
+        \clef treble \includeNotes #"violini"
       >>
       \lyricStaff \markup "Tolomeo." <<
         \keepWithTag #'tolomeo \global
-        \tolomeo \includeNotes #"tolomeo" 
+        \tolomeo \includeNotes #"tolomeo"
       >> \includeLyrics #"tolomeo-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
@@ -18,6 +18,6 @@
     >>
   >>
   \header { breakbefore = #(break-before?) }
-  \layout { #(define tweak-key (*current-piece*)) } 
+  \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 128 }
 }

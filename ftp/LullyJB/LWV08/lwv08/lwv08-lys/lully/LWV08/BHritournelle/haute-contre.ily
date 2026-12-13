@@ -14,4 +14,4 @@ fa'2. r8 fa'8 |
 fa'2 sib'2 |
 sib'2 sol'2 |
 fa'4 fa'4 fa'4. mib'8 |
-re'2. 
+re'2.

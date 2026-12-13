@@ -16,4 +16,4 @@ re si,4 do |
 la, sib, la,2 |
 re, re8 do si,4 |
 fad, sol, re,2 |
-sol, 
+sol,

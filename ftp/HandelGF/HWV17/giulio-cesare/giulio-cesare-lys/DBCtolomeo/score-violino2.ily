@@ -8,5 +8,5 @@ global = \includeNotes #"global"
     \includeNotes #"violini"
   >>
   \header { opus = "Aria. Tolomeo: Domerò la tua fierezza" }
-  \layout { } 
+  \layout { }
 }

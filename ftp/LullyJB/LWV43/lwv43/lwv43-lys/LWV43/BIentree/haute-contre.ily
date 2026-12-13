@@ -18,4 +18,4 @@ la'2. r8 la'8 |
 si'4 sol'2 r8 sol'8 |
 do''4 la'2 re''4 |
 re''2 re''4. do''8 |
-si'2. 
+si'2.

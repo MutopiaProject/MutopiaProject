@@ -6,7 +6,7 @@
   } <<
     \new Staff = "upper" { \global \upperStaff }
     \new Dynamics = "dyns" { \dynamics }
-    \new Staff = "lower" \with { \accepts "Staff" } { \global \lowerStaff } 
+    \new Staff = "lower" \with { \accepts "Staff" } { \global \lowerStaff }
   >>
   \layout {
     \context {

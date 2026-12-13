@@ -123,10 +123,10 @@
           fa' ( mib' do' mib' sol mib' )|
           \appoggiatura mib' re'4 -\prall r8 |
           sol'16 ( mi' do' ) sol' sol sol' |
-          \appoggiatura sol'8 lab'4 \mordent r8 
+          \appoggiatura sol'8 lab'4 \mordent r8
           <<
             \new Voice \with { autoBeaming = ##f } {
-              \voiceOne do''8. do''8 
+              \voiceOne do''8. do''8
             }
             \new Voice {
               \voiceTwo do''16( la' mib') do'' do' mib' |
@@ -159,7 +159,8 @@
       >>
       \new Staff = "down" <<
         \global \clef "bass"
-        { \override Staff.NoteCollision #'merge-differently-dotted = ##t
+        {
+          \override Staff.NoteCollision #'merge-differently-dotted = ##t
           sol,8. sib16 sib, sib ~|
           << { \voiceOne sib sib la sol la8 } \new Voice { \voiceTwo do4. } >>|
           \oneVoice la,8. la16 la, la ~|
@@ -181,7 +182,8 @@
               sib sib16 [ sib, sib ]~|
               sib [ sib la -\prall sol ] la8 |
               \oneVoice la,8. la16 [ la, la ]~|
-              \voiceOne la [ la sol -\prall fad ] sol8 }
+              \voiceOne la [ la sol -\prall fad ] sol8
+            }
             \new Voice {
               \voiceTwo re'16 ( sib sol) re' re re' |
               mib4 r8 |

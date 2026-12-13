@@ -9,6 +9,6 @@
   \new PianoStaff <<
     \new Staff = "upper" \LessonXIUpper
     \new Staff = "lower" \LessonXILower
-   >>
-   \layout { }
+  >>
+  \layout { }
 }

@@ -2,9 +2,9 @@
 
 \version "2.18.0"
 
- guitarthree = \relative c'  {
- \set Staff.instrumentName = "Gtr3 "
- \repeat volta 2 {
+guitarthree = \relative c'  {
+  \set Staff.instrumentName = "Gtr3 "
+  \repeat volta 2 {
     g4 r8 g8 [ g g ] | % 1
     g8 [ fis ] r f [ f f ] | % 2
     f8 [ e ] r8 es8 [ es es ] | % 3
@@ -20,12 +20,12 @@
     f4 r8 fis [ fis g ] | % 13
     g4 r8 gis [ gis a ] | % 14
     a4 r8 a [ cis a ] | % 15
-  }       
-\alternative { 
-	{ d4. c'8 [ bes a ] | } % 16
-	{ d,4. a8 d,4 | } % 16
   }
- \repeat volta 2 {
+  \alternative {
+    { d4. c'8 [ bes a ] | } % 16
+    { d,4. a8 d,4 | } % 16
+  }
+  \repeat volta 2 {
     d'4 r8 c [ c bes ] | % 17
     bes8 [ g16 a ] bes8 [ b b c ] | % 18
     c4 r8 g8 [ as a ] | % 19
@@ -41,10 +41,10 @@
     bes4 r8 bes8 [ bes b ] | % 29
     b16 [ d c8 ] r8 c8 [ c cis ] | % 30
     cis16 [ e d8 ] r8 d8 [ d d ] | % 31
- \noBreak
- }
-\alternative {
-	{ \grace s16 g4 ~ g8 [ d ] g,16 [ a bes c ] \noBreak |} % 32
-	{ g'4 ~ g16 [ fis g d ] g,4 \bar "|." |} % 32
-   }
+    \noBreak
+  }
+  \alternative {
+    { \grace s16 g4 ~ g8 [ d ] g,16 [ a bes c ] \noBreak |} % 32
+    { g'4 ~ g16 [ fis g d ] g,4 \bar "|." |} % 32
+  }
 }

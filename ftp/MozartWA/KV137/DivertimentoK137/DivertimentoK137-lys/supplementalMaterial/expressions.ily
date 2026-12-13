@@ -134,39 +134,40 @@ parenPPP = \markup { \translate #'(-1 . 0) \concat { \italic "(" \dynamic ppp \i
 
 % Title Page Markup for bookTitleMarkup
 titlePage = \markup{
-      \sans
-      \column{
-        \vspace #2.5
-        \fill-line{
-          \null \fontsize #6 \bold \fromproperty #'header:TPcomposer \null
-        }
-        \vspace #2
-        \fill-line {
-          \null \fontsize #3
-          \fromproperty #'header:opus
-          \null
-        }
-        \vspace #17
- %       \vspace #2
-    %    \fill-line { \draw-line #'(80 . 0)}
-% \vspace #0.5
-        \fill-line { \null \fontsize #5 \bold
-          \concat { \fromproperty #'header:title }
-          \null
-        }
-        \vspace #0.5
-        \fill-line{
-          \null \fontsize #4 \fromproperty #'header:subtitle \null
-        }
-        \vspace #4
-        \fill-line{
-    %      \hspace #5
-    \null
-          \fontsize #3  \fromproperty #'header:instrument
-          \null
-        }
-      }
+  \sans
+  \column{
+    \vspace #2.5
+    \fill-line{
+      \null \fontsize #6 \bold \fromproperty #'header:TPcomposer \null
     }
+    \vspace #2
+    \fill-line {
+      \null \fontsize #3
+      \fromproperty #'header:opus
+      \null
+    }
+    \vspace #17
+    %       \vspace #2
+    %    \fill-line { \draw-line #'(80 . 0)}
+    % \vspace #0.5
+    \fill-line {
+      \null \fontsize #5 \bold
+      \concat { \fromproperty #'header:title }
+      \null
+    }
+    \vspace #0.5
+    \fill-line{
+      \null \fontsize #4 \fromproperty #'header:subtitle \null
+    }
+    \vspace #4
+    \fill-line{
+      %      \hspace #5
+      \null
+      \fontsize #3  \fromproperty #'header:instrument
+      \null
+    }
+  }
+}
 
 
 % number single bar rests

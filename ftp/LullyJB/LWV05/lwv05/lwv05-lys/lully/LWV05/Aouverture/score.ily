@@ -3,7 +3,8 @@
   \new StaffGroup <<
     \newStaff <<
       \scoreInit
-      \global \dessus \includeNotes #"dessus" >>
+      \global \dessus \includeNotes #"dessus"
+    >>
     \newStaff << \global \basse \includeNotes #"basse" >>
   >>
   \header {

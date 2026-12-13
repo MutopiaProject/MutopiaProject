@@ -15,7 +15,7 @@
 \time 4/4 s1*4
 \time 3/4 s2.*4
 \time 4/4 s1*2
-\time 3/4 s2. 
+\time 3/4 s2.
 s2.*18
 \time 4/4 s1*7
 \time 3/4 s2.

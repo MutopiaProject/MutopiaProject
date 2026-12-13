@@ -7,12 +7,12 @@ global = \includeNotes #"global"
       \set Score.skipBars = ##t
       \keepWithTag #'partBoth \global
       \clef treble
-      \includeNotes #"violino1" 
+      \includeNotes #"violino1"
     >>
     \instrStaff \markup "Violino II." <<
       \keepWithTag #'() \global
       \clef treble
-      \includeNotes #"violino2" 
+      \includeNotes #"violino2"
     >>
   >>
   \header { opus = "Aria. Tolomeo: Sì, spietata, il tuo rigore" }
@@ -22,7 +22,7 @@ global = \includeNotes #"global"
       \Staff
       \remove "Axis_group_engraver"
       \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'() 
+      \override Beam #'auto-knee-gap = #'()
     }
-  } 
+  }
 }

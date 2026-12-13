@@ -4,10 +4,10 @@
 
 %LESSON II - ARIA
 
-\score { 
+\score {
   \new PianoStaff <<
     \new Staff = "upper" \LessonIIAriaUpper
     \new Staff = "lower" \LessonIIAriaLower
   >>
-  \layout { }	
+  \layout { }
 }

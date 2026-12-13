@@ -23,7 +23,7 @@ hornMvtI = \relative c''
   c4 b8-.( c-.) |
   c4\< g8-.( c,-.) |
   g'2(\! | f~)\> |
-  
+
   %A
   f4( e)\! |
   R2*7 |
@@ -53,7 +53,8 @@ hornMvtI = \relative c''
     {
       \tupletTransparent
       \times 2/3 {s4\< s\> s\!}
-    } >> |
+    }
+  >> |
   ees( d)\) |
   f e8-.( f-.) |
   f4 g8-.( f-.) |
@@ -116,7 +117,7 @@ hornMvtI = \relative c''
   f2.~ f4. |
   R4.*3*2 |
   r4. r g(\p |
-  
+
   %"Tempo I"
   d'4) cis8-.( d-.) |
   d4 e8-.( d-.) |
@@ -225,7 +226,7 @@ hornMvtI = \relative c''
   r g'(\< | bes\> c,)\! |
   r e(\< | f\> c)\! |
   r_\mDim e(\< | f\> c)\! |
-  
+
   %I
   r4 << c-_ \fade >> |
   r4 << e-_ \fade >> |
@@ -247,4 +248,3 @@ hornMvtI = \relative c''
   g2\< | g~\> | g4( c,)\! |
   c2 | c2\fermata |
 }
-

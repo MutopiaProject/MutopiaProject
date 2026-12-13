@@ -6,12 +6,12 @@
         \scoreInit
         \keepWithTag #'up \global
         \clef treble
-        \includeNotes #"tutti" 
+        \includeNotes #"tutti"
       >>
       \lyricStaff \markup "Cesare." <<
         \keepWithTag #'() \global
-        \cesare \includeNotes #"cesare" 
-      >> \includeLyrics #"cesare-lyrics" 
+        \cesare \includeNotes #"cesare"
+      >> \includeLyrics #"cesare-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \keepWithTag #'down \global
@@ -23,7 +23,9 @@
   \header {
     breakbefore = #(break-before?)
   }
-  \layout { indent = \largeindent
-            #(define tweak-key (*current-piece*))  }
+  \layout {
+    indent = \largeindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi {\tempo 4 = 120}
 }

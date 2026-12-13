@@ -207,4 +207,3 @@ violinIIMvtI = \relative c'
   ees4 <g bes,>4. f16 ees \grace ees16 d8 c16 d |
   ees4 <ees, g,>8. <ees g,>16 <ees g,>4 r |
 }
-

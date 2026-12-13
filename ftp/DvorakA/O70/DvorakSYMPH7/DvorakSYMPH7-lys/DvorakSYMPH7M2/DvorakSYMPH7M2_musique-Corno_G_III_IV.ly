@@ -271,10 +271,9 @@ voiceSgMbCornoIIIAIV = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corni (F)" III+IV}}
   \tag #'conductorScore \tag #'pocketScore
-    {\set Staff.shortInstrumentName = \markup {\center-column {"Cor. (F)" III+IV}}}
+  {\set Staff.shortInstrumentName = \markup {\center-column {"Cor. (F)" III+IV}}}
   \tag #'partScore {\set Staff.shortInstrumentName = ""}
   \set Staff.midiInstrument = "french horn"
   \clef treble
   \partcombine \SgMbCornoIII \SgMbCornoIV
 }
-

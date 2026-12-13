@@ -31,4 +31,4 @@ sol, la, sol, fa, mi, fa, mi, re, |
 do, sol, do sib, la, sib, sol, la, |
 fa, mi, fa, sol, fa, mi, fa, re, |
 mi, re, mi, fa, sol,2 |
-do, 
+do,

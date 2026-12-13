@@ -11,7 +11,7 @@ pianoRightPartIII = \relative b' {
   \time 2/4
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  
+
   \override Score.RehearsalMark
   #'break-visibility = #begin-of-line-invisible
 
@@ -33,11 +33,15 @@ pianoRightPartIII = \relative b' {
   \break
 
   \repeat volta 2 {
-    | << { a'8[^4 \afterGrace a^3-\trill { gis16[ a] } b8 \afterGrace b](^3-\trill { a16[ b] } | c8) }
-	 { fis, \afterGrace fis( { s } gis) \afterGrace gis s | a } >> e'( c a)
-    | << { g![ \afterGrace g^3-\trill { fis16[ g] } a8 \afterGrace a](^3-\trill { g16[ a] } | b8) }
-	 { e, \afterGrace e( { s } fis) \afterGrace fis s | g } >> d'( b g)
-    | e'8-.-4 \afterGrace e(-\trill^3 { dis16[ e] } g4) 
+    | <<
+      { a'8[^4 \afterGrace a^3-\trill { gis16[ a] } b8 \afterGrace b](^3-\trill { a16[ b] } | c8) }
+      { fis, \afterGrace fis( { s } gis) \afterGrace gis s | a }
+    >> e'( c a)
+    | <<
+      { g![ \afterGrace g^3-\trill { fis16[ g] } a8 \afterGrace a](^3-\trill { g16[ a] } | b8) }
+      { e, \afterGrace e( { s } fis) \afterGrace fis s | g }
+    >> d'( b g)
+    | e'8-.-4 \afterGrace e(-\trill^3 { dis16[ e] } g4)
     | d!8-. \afterGrace d(-\trill^3 { cis16[ d] } g4)
     | a,8 <c e>( <b d>) <a, fis'>-.^4
     | <c a'>-[_2-( <b g'>-]-) <b g'>\noBeam r
@@ -53,8 +57,10 @@ pianoRightPartIII = \relative b' {
     | e(-5 gis,-2 a!-1 c e a8 g!16 ~ \voiceOne
     | g fis8 e16^4 ~ e d^5 cis c)^5 \oneVoice
     | b( d, g-2 b-3 a cis d d,)
-    | << { g( b, e^2 fis g b a^4 g ~ | g fis8 e^4 d cis16) } \\
-	 { s8 e4 cis8_1 | d_1 b_1 s4 } >>
+    | <<
+      { g( b, e^2 fis g b a^4 g ~ | g fis8 e^4 d cis16) } \\
+      { s8 e4 cis8_1 | d_1 b_1 s4 }
+    >>
   }
 
   \alternative {
@@ -65,17 +71,21 @@ pianoRightPartIII = \relative b' {
       | d16^3 <d fis>-. <e g>-. <cis e>-. d8-. r
     }
   }
-  
+
   \bar "||"
   \break
 
   \repeat volta 2 {
-    | << { a'8. a16 a8 b | c16 r s4. } \\
-	 { f,16(_4 d a) f'_3 e( c!) gis'( d) | a' \oneVoice a(^1 e' d) d(^5 c b a) } >>
-    | << { g!8. g16 g8 a | b16 r s4. } \\
-	 { es,16(_4 c g) es'_3 d( b) fis'!( c) | g' \oneVoice g(^1 d'^4 c) c(^4 b a g) } >>
-    | e'8. dis16( e) dis'( e) e,( 
-    | d!8.) cis16( d) cis' d <b, d> ~ 
+    | <<
+      { a'8. a16 a8 b | c16 r s4. } \\
+      { f,16(_4 d a) f'_3 e( c!) gis'( d) | a' \oneVoice a(^1 e' d) d(^5 c b a) }
+    >>
+    | <<
+      { g!8. g16 g8 a | b16 r s4. } \\
+      { es,16(_4 c g) es'_3 d( b) fis'!( c) | g' \oneVoice g(^1 d'^4 c) c(^4 b a g) }
+    >>
+    | e'8. dis16( e) dis'( e) e,(
+    | d!8.) cis16( d) cis' d <b, d> ~
     | <b d> <a c> <c e> <a c>^4 ~ <a c> <g b>8 <fis a>16^4
   }
 
@@ -93,9 +103,13 @@ pianoRightPartIII = \relative b' {
   % Var. II
 
   \repeat volta 2 {
-    | << { b'4(^5 a | g^\markup { \finger "3-4" } fis)^\markup { \finger "3-4" } 
-	   | e4.(^\markup { \finger "3-4" } <e g>8)( | <d fis> <cis-2 e-3>) d(^2 fis) } \\
-	 { d2 ~ | d8 c4 b8 ~ | b a c a | a4 a } >>
+    | <<
+      {
+        b'4(^5 a | g^\markup { \finger "3-4" } fis)^\markup { \finger "3-4" }
+        | e4.(^\markup { \finger "3-4" } <e g>8)( | <d fis> <cis-2 e-3>) d(^2 fis)
+      } \\
+      { d2 ~ | d8 c4 b8 ~ | b a c a | a4 a }
+    >>
     | <b d g>(^\markup { \finger "5-4" } <a d a'>)
     | << { g'4.^5 g8 } \\ { d8( e16.^4 d32 <a cis>8 <a e'>) } \\ { \voiceFour b4 s } >>
     | << { fis'8^4 g fis e } { d e d cis } { a b a a } >>
@@ -138,7 +152,7 @@ pianoRightPartIII = \relative b' {
     | r e,(-1 c'-4 a) r e( e' c) r d,( d' b) r d,( c' a)
     | r \set Staff = lower g,(-1 b g \set Staff = upper d' b g' d b' g d' b g'8)
   }
-  
+
   \key g \minor
   \break
 
@@ -154,15 +168,23 @@ pianoRightPartIII = \relative b' {
     | f16( es) d4 e16.(-4 cis32)
     | d8 r r4
   }
-  
+
   \repeat volta 2 {
-    | << { a8-2 a4 \afterGrace { bes8-\trill } { a16[ bes] } 
-	   | c8 \afterGrace { d-\trill } { c16[ d] } es8 r | a16. es32^3 c4^4 bes16^4 a }
-	 { fis8 fis4 \afterGrace { g8 } { s } 
-	   | a \afterGrace { bes } { s } c r es16._2 c32 a4 g16_1 fis } >>
+    | <<
+      {
+        a8-2 a4 \afterGrace { bes8-\trill } { a16[ bes] }
+        | c8 \afterGrace { d-\trill } { c16[ d] } es8 r | a16. es32^3 c4^4 bes16^4 a
+      }
+      {
+        fis8 fis4 \afterGrace { g8 } { s }
+        | a \afterGrace { bes } { s } c r es16._2 c32 a4 g16_1 fis
+      }
+    >>
     | \grace { d32[(-1 g bes] } d8.)(^\markup { \finger "5-2" } e32 fis) g8 r
-    | << { g16[^5( es]) es8^2 r16 g[^4 g^5 g]^4 | g[(^5 d]) d8^3 r16 g[^4 g^5 g]^4 } \\
-	 { g,8 s4. | g8 s4. } >>
+    | <<
+      { g16[^5( es]) es8^2 r16 g[^4 g^5 g]^4 | g[(^5 d]) d8^3 r16 g[^4 g^5 g]^4 } \\
+      { g,8 s4. | g8 s4. }
+    >>
     | g'16.[(^5 a,32 c16. a32)] g8(^2 bes16 a)
     | g4 r
   }
@@ -177,26 +199,26 @@ pianoRightPartIII = \relative b' {
     | a( g fis-2 g) g8-1 ~ g32 a-. b-. c-.^1 d-. e-. fis-. g-.
     | fis( e dis e d c b-2 c b a gis_2 a_1 e')-. cis-4-. a-. g-.
     | g(^3 fis b a) a8^5 ~ a32 d,(^1 cis^2 d^1 es64^3 e^1 f fis g^1 gis^3 a^1 ais)
-    | b16[( \grace { c32[ b a] } b32) c32-. cis16(-2 d]) r 
-      d(^\turnSharp^\markup { \finger "4321" } e fis)
+    | b16[( \grace { c32[ b a] } b32) c32-. cis16(-2 d]) r
+    d(^\turnSharp^\markup { \finger "4321" } e fis)
     | a[( g ~ g32) \grace { a32[ g fis] } g(-1 a b]) b(-2 a e'16 ~ e32 cis-4 a g
     | fis(-3 a g fis e) e(^\turnSharp^\markup { \finger "4321" } g) b-. b16(^4 d,!8) cis16-.-2
     | <g a cis e>4(->^5 <fis a d>8)^5 r
   }
 
   \repeat volta 2 {
-    | d8.[^5 r32 \lbcOne d128(^1 e f g] a16)[ r32 \lbcTwo e128(^1 fis gis a] 
-      b16)[ r32 \lbcTwo fis128(^1 gis a b]
-    | c64[) a,-.^1 b-. c-. d^1-. e-. fis-. gis]-. a[^1-. b-. c-. d-. e-. f^1-. fis^2-. g!]^3-. 
-      gis8(^4 a16)^5 r
-    | c,,8.[^5 r32 \lbcOne c128(^1 d es fis] g!16)[ r32 \lbcTwo d128(^1 e fis g] 
-      a16)[ r32 \lbcTwo e128(^1 fis g a]
+    | d8.[^5 r32 \lbcOne d128(^1 e f g] a16)[ r32 \lbcTwo e128(^1 fis gis a]
+    b16)[ r32 \lbcTwo fis128(^1 gis a b]
+    | c64[) a,-.^1 b-. c-. d^1-. e-. fis-. gis]-. a[^1-. b-. c-. d-. e-. f^1-. fis^2-. g!]^3-.
+    gis8(^4 a16)^5 r
+    | c,,8.[^5 r32 \lbcOne c128(^1 d es fis] g!16)[ r32 \lbcTwo d128(^1 e fis g]
+    a16)[ r32 \lbcTwo e128(^1 fis g a]
     | b64[) \stemUp \change Staff=lower g,,^1-. a-. b-. c^1-. d-. e-. fis]-.
-      \times 16/15 { g128[(^1 a b \change Staff=upper c^1 d e fis g^1 a b c^1 d es e^1 f])^2 }
-      \stemNeutral \oneVoice fis8(^3 g16)^4 r32 g^5
+    \times 16/15 { g128[(^1 a b \change Staff=upper c^1 d e fis g^1 a b c^1 d es e^1 f])^2 }
+    \stemNeutral \oneVoice fis8(^3 g16)^4 r32 g^5
     | dis16[(^2 e8 \grace { fis32[ e dis e] } e'16] ~ e32) d!-. c-. b-. a-. g^3-. fis-. e-.
     | cis16[(^2 d!8 \grace { e32[ d cis d] } d'16] ~ d32[) ais64(^2 c!] b32[) fis64(^2 a!] g32[)
-      cis,64(^2 e] d32[) c!64(^4 b])
+    cis,64(^2 e] d32[) c!64(^4 b])
     | gis32.[(^2 a64])^1 g'!8[(^4 \grace { a32[ g] } fis32) e]^1-. cis(^2 d) r b^2 d( c) r a^4
     | \tieDown <c, d fis a>4^(^5-> ~ <b d g>8^)^5 \tieNeutral r8
   }
@@ -217,11 +239,15 @@ pianoRightPartIII = \relative b' {
   }
 
   \repeat volta 2 {
-    | << { a'8[^4 \afterGrace a^3-\trill { gis16[ a] } b8 \afterGrace b](^3-\trill { a16[ b] } | c8) }
-	 { fis, \afterGrace fis( { s } gis) \afterGrace gis s | a } >> e'( c a)
-    | << { g![ \afterGrace g^3-\trill { fis16[ g] } a8 \afterGrace a](^3-\trill { g16[ a] } | b8) }
-	 { e, \afterGrace e( { s } fis) \afterGrace fis s | g } >> d'( b g)
-    | e'8-.-4 \afterGrace e(-\trill^3 { dis16[ e] } g4) 
+    | <<
+      { a'8[^4 \afterGrace a^3-\trill { gis16[ a] } b8 \afterGrace b](^3-\trill { a16[ b] } | c8) }
+      { fis, \afterGrace fis( { s } gis) \afterGrace gis s | a }
+    >> e'( c a)
+    | <<
+      { g![ \afterGrace g^3-\trill { fis16[ g] } a8 \afterGrace a](^3-\trill { g16[ a] } | b8) }
+      { e, \afterGrace e( { s } fis) \afterGrace fis s | g }
+    >> d'( b g)
+    | e'8-.-4 \afterGrace e(-\trill^3 { dis16[ e] } g4)
     | d!8-. \afterGrace d(-\trill^3 { cis16[ d] } g4)
     | a,8 <c e>( <b d>) <a, fis'>-.^4
   }
@@ -281,8 +307,10 @@ pianoLeftPartIII = \relative g {
   }
 
   \repeat volta 2 {
-    | << { r8 d''16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
-	 { r8 d16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r } >>
+    | <<
+      { r8 d''16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
+      { r8 d16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
+    >>
     | c'8-4 g' e c
     | b g' d b
     | c4 d8 d,
@@ -292,16 +320,23 @@ pianoLeftPartIII = \relative g {
   % Var. I
 
   \repeat volta 2 {
-    << { r8 g'' r fis ~ 
-	 | fis e r d ~ 
-	 | d c16_1^( b_2 a4_1^) ~ 
-	 | \oneVoice a8[ \change Staff = upper b'_1 a_1 fis]_2 \change Staff = lower 
-       } \\
-       { g,4_5 d | e b | c4. cis8_4 | d g_1^( fis d^) } >>
-    | << { r8 g r fis ~ 
-	   | fis e16._( d32 cis8^) a(_5 
-	   | \voiceTwo b) g a_4 a_3 } \\
-	 { g4 d | e s | s \voiceOne fis'8^1 e^1 } >>
+    <<
+      {
+        r8 g'' r fis ~
+        | fis e r d ~
+        | d c16_1^( b_2 a4_1^) ~
+        | \oneVoice a8[ \change Staff = upper b'_1 a_1 fis]_2 \change Staff = lower
+      } \\
+      { g,4_5 d | e b | c4. cis8_4 | d g_1^( fis d^) }
+    >>
+    | <<
+      {
+        r8 g r fis ~
+        | fis e16._( d32 cis8^) a(_5
+        | \voiceTwo b) g a_4 a_3
+      } \\
+      { g4 d | e s | s \voiceOne fis'8^1 e^1 }
+    >>
   }
 
   \alternative {
@@ -316,12 +351,12 @@ pianoLeftPartIII = \relative g {
   \bar "||"
 
   \repeat volta 2 {
-    | <d, d'>8. <d d'>16 <c! c'!>8 <b b'> 
-    | <a a'>\noBeam \clef violin gis''''[(-3 a]) r \clef bass 
-    | <c,,,, c'>8. <c c'>16 <b b'>8 <a a'> 
+    | <d, d'>8. <d d'>16 <c! c'!>8 <b b'>
+    | <a a'>\noBeam \clef violin gis''''[(-3 a]) r \clef bass
+    | <c,,,, c'>8. <c c'>16 <b b'>8 <a a'>
     | <g g'>\noBeam \clef violin fis''''[(-3 g)] r
     | << { r16 fis,( g4. | g16 fis( g4) } \\ { c,4._4 c8 | b4. } >>
-      \clef bass b8(-3
+    \clef bass b8(-3
     | c) a d d,(_5
   }
 
@@ -337,16 +372,22 @@ pianoLeftPartIII = \relative g {
   % Var. II
 
   \repeat volta 2 {
-    | << { g'4( fis | e d) | c4.( cis8) | d( g fis d) | g4( fis) | e a,8 cis }
-	 { g4( fis_4 | e_\markup { \finger "5-4" } d)_\markup { \finger "5-4" } 
-	   | c4.( cis8)_4 | d( g fis_4 d) | g4( fis)_4 | e_5 a,8 cis_4 } >>
+    | <<
+      { g'4( fis | e d) | c4.( cis8) | d( g fis d) | g4( fis) | e a,8 cis }
+      {
+        g4( fis_4 | e_\markup { \finger "5-4" } d)_\markup { \finger "5-4" }
+        | c4.( cis8)_4 | d( g fis_4 d) | g4( fis)_4 | e_5 a,8 cis_4
+      }
+    >>
     | <d d'> g(-.-3 a-. a)-.-3
-    | d[ a] d, r	     
+    | d[ a] d, r
   }
 
   \repeat volta 2 {
-    | \times 2/3 { <d d'>16[-. f'-.-4 a]-. \noTupletNum 
-		   d[-. e-.-2 f]-. e[-\prall dis e]-1 e,[ fis-3 gis] }
+    | \times 2/3 {
+      <d d'>16[-. f'-.-4 a]-. \noTupletNum
+      d[-. e-.-2 f]-. e[-\prall dis e]-1 e,[ fis-3 gis]
+    }
     | <a, a'>4 r
     | \times 2/3 { <c, c'>16[-. es'-.-4 g]-. c[-. d-.-2 es]-. d[-\prall cis d]-1 d,[ e-3 fis] }
     | <g, g'>4 r
@@ -384,8 +425,10 @@ pianoLeftPartIII = \relative g {
   \key g \minor
 
   \repeat volta 2 {
-    | \times 2/3 { g'16[-5-. bes-4-. d]-. g[-. bes-2-. g-2]-. 
-		   \noTupletNum fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-. }
+    | \times 2/3 {
+      g'16[-5-. bes-4-. d]-. g[-. bes-2-. g-2]-.
+      \noTupletNum fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-.
+    }
     | \times 2/3 { es,[-. g-. bes]-. es[-. g-. es]-4-. d,[-. f-. bes]-. d[-. f-. d]-1-. }
     | \times 2/3 { c,[-. es-. a]-. c[-. es-. c]-. es,[-4-. a-. c]-. es[-2-. g-1-. es]-. }
     | \times 2/3 { d,[-5-. g-3-. bes]-. d[-. g-3-. bes]-. d[-. c-. bes]-. a[-1-. g-. fis]-. }
@@ -400,10 +443,14 @@ pianoLeftPartIII = \relative g {
     | \times 2/3 { c![-. d-. c]-. bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. a-1-. g]-. }
     | \times 2/3 { fis[-. a-2-. c]-. es[-2-. f!-. es]-. d[-. es-. d]-1-. c[-. d-. c]-. }
     | \times 2/3 { bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. as-3-.( g]-1-. f![-. es-. d]-.) }
-    | \stemDown \times 2/3 { c[-5-. es-4-. g]-. c[-. \change Staff=upper es-3-. fis]-.
-		   g[-. es-2-. \change Staff=lower c]-. g[-1-. es-2-. c]-. }
-    | \times 2/3 { bes[-. d-4-. g]-. bes[-. \change Staff=upper d-4-. fis]-.
-		   g[-. d-2-. \change Staff=lower bes]-. g[-1-. d-2-. bes]-. } \stemNeutral
+    | \stemDown \times 2/3 {
+      c[-5-. es-4-. g]-. c[-. \change Staff=upper es-3-. fis]-.
+      g[-. es-2-. \change Staff=lower c]-. g[-1-. es-2-. c]-.
+    }
+    | \times 2/3 {
+      bes[-. d-4-. g]-. bes[-. \change Staff=upper d-4-. fis]-.
+      g[-. d-2-. \change Staff=lower bes]-. g[-1-. d-2-. bes]-.
+    } \stemNeutral
     | \times 2/3 { c[(-3 es a]) c,,[(-5 es a] d,[-5 g bes] d,[ fis a]) }
     | \times 2/3 { g,[-5-. bes-4-. d]-. g[-. bes-4-. d]-. } g8-. r \tupletNum
   }
@@ -447,8 +494,10 @@ pianoLeftPartIII = \relative g {
   }
 
   \repeat volta 2 {
-    | << { r8 d''16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
-	 { r8 d16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r } >>
+    | <<
+      { r8 d''16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
+      { r8 d16. c32 b8 e | a,4 r | r8 c16. b32 a8 d | g,4 r }
+    >>
     | c'8-4 g' e c
     | b g' d b
     | c4 d8 d,
@@ -462,7 +511,7 @@ pianoLeftPartIII = \relative g {
       | g'4 r8 <gis e'>_4
     }
   }
-  
+
   | <a e'>4 r8 <fis d'>_4
   | <g! d'>4 r8 b-3
   | c a d d,

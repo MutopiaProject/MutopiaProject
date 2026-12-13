@@ -48,4 +48,3 @@ koppFiftyEight = \relative c'
   g( e) c g e'( c) g e c'( g) e c g'( e) c g |
   c,4 r r2 | \bar "|."
 }
-

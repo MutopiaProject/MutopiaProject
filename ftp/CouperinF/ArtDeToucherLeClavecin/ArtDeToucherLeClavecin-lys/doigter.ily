@@ -3,15 +3,15 @@
 }
 
 \markup \column {
-  \fill-line { 
+  \fill-line {
     \null
-    \italic \line { 
-      à La Milordine, page 6, dans les 2ème et 3ème mesures de 
+    \italic \line {
+      à La Milordine, page 6, dans les 2ème et 3ème mesures de
       la 3ème portée.
     }
     \null
   }
-  \fill-line { 
+  \fill-line {
     \null
     \score {
       \new PianoStaff <<
@@ -19,20 +19,20 @@
           \time 12/8
           \key d \minor
           \clef treble
-          cis''4-\prall \appoggiatura bes'8 a'8 r8 a''^5 a'_1 
-          bes'_2 a''^5 g''^\markup { \finger "4-5"} bes'^2 g''^5 bes'^2 
-          a'_1 g''^5 f''^\markup { \finger "4-5"} a'-2 f''-5 a'-2 
+          cis''4-\prall \appoggiatura bes'8 a'8 r8 a''^5 a'_1
+          bes'_2 a''^5 g''^\markup { \finger "4-5"} bes'^2 g''^5 bes'^2
+          a'_1 g''^5 f''^\markup { \finger "4-5"} a'-2 f''-5 a'-2
         }
         \new Staff {
           \time 12/8
           \key d \minor
           \clef bass
-          a4 g8( f4)-\prall d8 g4 f8( e4)-\prall c8 
+          a4 g8( f4)-\prall d8 g4 f8( e4)-\prall c8
           f4-\mordent e8( d4) b,8
         }
       >>
-      \layout { 
-        indent = 0\mm 
+      \layout {
+        indent = 0\mm
         ragged-right = ##t
       }
     }
@@ -41,15 +41,15 @@
 }
 
 \markup \column {
-  \fill-line { 
+  \fill-line {
     \null
-    \italic \line { 
-      à la même pièce, dans les 1ère, 2ème et 3ème mesures 
+    \italic \line {
+      à la même pièce, dans les 1ère, 2ème et 3ème mesures
       des 9ème et 10ème portées.
     }
     \null
   }
-  \fill-line { 
+  \fill-line {
     \null
     \score {
       \new PianoStaff <<
@@ -58,16 +58,21 @@
           \key d \minor
           \clef treble
           \partial 8*6
-          bes''8^5 d''_1 bes''^5 a''^4 c''_1 a''^5 
-          << { s s \hideNotes g'' ~ \unHideNotes 
-               g'' s \hideNotes f'' ~ \unHideNotes
-               f''^5 s \hideNotes ees'' ~ \unHideNotes
-               ees''^5 s \hideNotes d'' ~ \unHideNotes
-               d''^5 s \hideNotes c'' ~ \unHideNotes
-               c''( bes')^3-\prall a'(^2 bes')-\mordent c'' bes' a'4-\prall g'8 } \\
-             { bes'^2 d''^3 g''^5 a'_1 g''^5 f''^4 g'_1 f''^5 es''^4 f'_1  es''^5 d''^4 
-               e'_1 d''^5 c''^4 fis'_2 r r } 
-           >>
+          bes''8^5 d''_1 bes''^5 a''^4 c''_1 a''^5
+          <<
+            {
+              s s \hideNotes g'' ~ \unHideNotes
+              g'' s \hideNotes f'' ~ \unHideNotes
+              f''^5 s \hideNotes ees'' ~ \unHideNotes
+              ees''^5 s \hideNotes d'' ~ \unHideNotes
+              d''^5 s \hideNotes c'' ~ \unHideNotes
+              c''( bes')^3-\prall a'(^2 bes')-\mordent c'' bes' a'4-\prall g'8
+            } \\
+            {
+              bes'^2 d''^3 g''^5 a'_1 g''^5 f''^4 g'_1 f''^5 es''^4 f'_1  es''^5 d''^4
+              e'_1 d''^5 c''^4 fis'_2 r r
+            }
+          >>
         }
         \new Staff {
           \time 12/8
@@ -75,11 +80,11 @@
           \clef bass
           \partial 8*6
           g4.( fis)(-\prall g) d(_3 es)_2-\mordent bes,(_\markup { \finger "4-3"}
-          c)-\mordent d4(-\mordent d,8) g, a, g, f,4-\prall es,8 
+          c)-\mordent d4(-\mordent d,8) g, a, g, f,4-\prall es,8
         }
       >>
-      \layout { 
-        indent = 0\mm 
+      \layout {
+        indent = 0\mm
         ragged-right = ##t
       }
     }
@@ -94,15 +99,15 @@
 }
 
 \markup \column {
-  \fill-line { 
+  \fill-line {
     \null
-    \italic \line { 
-      Dans la seconde partie des Silvains, page 9, à la quatrième mesure 
+    \italic \line {
+      Dans la seconde partie des Silvains, page 9, à la quatrième mesure
       de la première portée.
     }
     \null
   }
-  \fill-line { 
+  \fill-line {
     \null
     \score {
       \new PianoStaff <<
@@ -119,8 +124,8 @@
           g4-\mordent bes,( c-\mordent) d
         }
       >>
-      \layout { 
-        indent = 0\mm 
+      \layout {
+        indent = 0\mm
         ragged-right = ##t
         \context { \Staff \remove Time_signature_engraver }
       }
@@ -128,7 +133,7 @@
     \null
   }
 }
-    
+
 \markup \paragraphe {
   Comme la deuxième et la quatrième de ces quatre notes coulées,
   sont celles qui supposent la vraie harmonie contre la basse, il
@@ -137,14 +142,14 @@
 }
 
 \markup \column {
-  \fill-line { 
+  \fill-line {
     \null
-    \italic \line { 
+    \italic \line {
       Exemple, ci-après
     }
     \null
   }
-  \fill-line { 
+  \fill-line {
     \null
     \score {
       {
@@ -166,14 +171,14 @@
 }
 
 \markup \column {
-  \fill-line { 
+  \fill-line {
     \null
-    \italic \line { 
+    \italic \line {
       Arpègements dans la même page 9, aux neuvième et dixième portées.
     }
     \null
   }
-  \fill-line { 
+  \fill-line {
     \null
     \score {
       \new PianoStaff <<
@@ -196,8 +201,8 @@
           d,^\markup { \finger "4-5"}
         }
       >>
-      \layout { 
-        indent = 0\mm 
+      \layout {
+        indent = 0\mm
         ragged-right = ##t
         \context { \Staff \remove Time_signature_engraver }
       }
@@ -220,8 +225,8 @@
       \new Voice {
         \voiceTwo
         s8 e'16 cis'16  ~ cis'16 s8. s8 fis'16 c'16 -2 ~ c'16 c'16 d'16 c'16  ~
-        c'16 c'16 -3 b8 -2 ~ b16 s8. s8 e'16 bes16  ~ bes16 bes16 c'16 bes16  ~ 
-        bes16 bes16 a8 
+        c'16 c'16 -3 b8 -2 ~ b16 s8. s8 e'16 bes16  ~ bes16 bes16 c'16 bes16  ~
+        bes16 bes16 a8
       }
     >>
     \new Staff <<
@@ -230,7 +235,7 @@
         \clef bass
         \voiceOne
         a,4 a-\mordent d-\mordent^\markup { \finger "2-1"} d,
-        g,^\markup { \finger "2-5"} g 
+        g,^\markup { \finger "2-5"} g
         c-\mordent^\markup { \finger "2-5"} c,
         f,-\mordent^\markup { \finger "2-5"}
       }
@@ -240,11 +245,11 @@
       }
     >>
   >>
-  \header { 
+  \header {
     petitTitre = "Aux idées heureuses, page 32, dans les troisièmes, et quatrièmes portées."
   }
-  \layout { 
-    indent = 0\mm 
+  \layout {
+    indent = 0\mm
     %%ragged-right = ##t
     \context { \Staff \remove Time_signature_engraver }
   }
@@ -267,7 +272,7 @@
         r16 e'16 a'16 -\mordent c''16  ~ c''16 c''16 b'8  ~ b'8. e''16  ~
         e''16 d''16 ^5 cis''16 ^4 a'16 ^3 ~ a'16 a'16 d''8  ~ d''8. d''16  ~ d''16 d''16 ^5 c''8 ^4 ~
         c''8. ^5 a'16  ~ a'16 a'16 bes'8  ~ bes'8. g'16  ~ g'16 g'16 a'8  ~
-        a'8. g'16 
+        a'8. g'16
       }
       \new Voice {
         \voiceTwo
@@ -275,7 +280,7 @@
         s16_" "_" "_\markup \italic "Reprise" e'16 a'8  ~ a'8. a'16  ~ a'16 a'16 g'8  ~
         g'4  ~ g'8. f'16  ~ f'16 f'16 e'8  ~ e'8. a'16  ~
         a'16 g'16 fis'8  ~ fis'8. g'16 -\mordent ~ g'16 f'16 e'8  ~ e'8. f'16 -\mordent ~
-        f'16 e'16 d'8 
+        f'16 e'16 d'8
       }
     >>
     \new Staff <<
@@ -299,14 +304,14 @@
       }
     >>
   >>
-  \layout { 
-    indent = 0\mm 
+  \layout {
+    indent = 0\mm
     %%ragged-right = ##t
     \context { \Staff \remove Time_signature_engraver }
   }
 }
 
-\markup \paragraphe { 
+\markup \paragraphe {
   Il y a encore quelques endroits assez épineux dans cette pièce ;
   mais ceux qui sont chiffrés, précédemment, faciliteront pour les
   autres.
@@ -322,9 +327,9 @@
         \time 6/4
         \clef treble
         #(override-auto-beam-setting '(end * * 6 4) 3 4)
-        s4 fis''2^\markup { \finger "4-5"} ~ 
+        s4 fis''2^\markup { \finger "4-5"} ~
         fis''8 fis'' e''2^\markup { \finger "4-5"} ~ |
-        e''8 e''^5 d''2^\markup { \finger "4-5"} ~ 
+        e''8 e''^5 d''2^\markup { \finger "4-5"} ~
         d''8 d''^5 cis''2^\markup { \finger "4-5"} ~ |
         cis''8 cis''^5 b'2^\markup { \finger "4-5"} ~
         b'8 gis' a'^\mordent b' cis'' d'' |
@@ -362,8 +367,8 @@
       et aux deux premières mesures de la onzième portée.
     }
   }
-  \layout { 
-    indent = 0\mm 
+  \layout {
+    indent = 0\mm
     \context { \Staff \remove Time_signature_engraver }
   }
 }
@@ -390,8 +395,10 @@
       \key a \major
       \time 3/8
       \clef bass
-      << \new Voice { \voiceOne a16[ cis'] }
-         { \voiceTwo a8 b16 a b b, } >> | \oneVoice
+      <<
+        \new Voice { \voiceOne a16[ cis'] }
+        { \voiceTwo a8 b16 a b b, }
+      >> | \oneVoice
       cis8. a,16 b, cis |
       <d d,>8. cis16 b,16. a,32 |
       gis,8.^\mordent fis,16 e,16. b32 |
@@ -405,8 +412,8 @@
       Dans la Villers, page 68, toute la 13ème portée
     }
   }
-  \layout { 
-    indent = 0\mm 
+  \layout {
+    indent = 0\mm
     \context { \Staff \remove Time_signature_engraver }
   }
 }
@@ -435,10 +442,10 @@
         \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
         e8^1_\markup \italic { "P" \super "er" " couplet." } gis-\mordent^3 b4.^5 ~
         b8^4( a^3) gis^2 a4.-\mordent^3 ~
-        a8^4( gis-\prall^3) fis^2 gis-\mordent^3 a^4 b^5 
+        a8^4( gis-\prall^3) fis^2 gis-\mordent^3 a^4 b^5
       }
-      \layout { 
-        indent = 0\mm 
+      \layout {
+        indent = 0\mm
         \context { \Staff \remove Time_signature_engraver }
       }
     }
@@ -478,8 +485,8 @@
   \header {
     petitTitre = "Dans le second couplet."
   }
-  \layout { 
-    indent = 0\mm 
+  \layout {
+    indent = 0\mm
     \context { \Staff \remove Time_signature_engraver }
   }
 }
@@ -510,7 +517,7 @@
         d'_4( cis'_3) b_2 cis'_4( b_3) a_2
         b_3
       }
-      \layout { 
+      \layout {
         indent = 0\mm
         ragged-right = ##t
         \context { \Staff \remove Time_signature_engraver }
@@ -538,10 +545,10 @@
     e^1 fis^2 gis^3 a^3 b^4 cis'^3 d'^4 cis'^3 b^2 cis'^3 d'^4 e'^5
     cis'^2 d'^3 e'^4 fis'^3 gis'^4 e'^2 a'^5 gis'^4 fis'^3 e'^2 d'^3 cis'^2
     fis'^5 e'^4 d'^3 cis'^2 b^3 a^2 gis^3 fis^2 e^3 d^2 cis^3 b,^2
-    a,^1 s2^\markup \italic "rondeau" 
+    a,^1 s2^\markup \italic "rondeau"
   }
   \header { petitTitre = "Quatrième couplet" }
-  \layout { 
+  \layout {
     indent = 0\mm
     \context { \Staff \remove Time_signature_engraver }
   }

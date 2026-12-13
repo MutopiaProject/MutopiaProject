@@ -41,4 +41,3 @@ koppFour = \relative c'
     c8 b16 a g f e d c4 r |
   }
 }
-

@@ -47,4 +47,3 @@ fa4 re sol |
 do sol,2 |
 do2. ~|
 do4. re8 do si, |
-

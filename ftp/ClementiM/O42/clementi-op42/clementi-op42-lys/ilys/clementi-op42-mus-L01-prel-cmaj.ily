@@ -12,28 +12,38 @@ LessonIPreludeupper = \relative c'' {
   \bar "|."
 }
 LessonIPreludelower = \relative c {
-	\clef bass
-	\key c \major
-	\time 2/4
-	\set fingeringOrientations = #'(left)
-	<<{ 
-		\set fingeringOrientations = #'(left)
-		<e-2 g-1>2~}
-		\\{
-		\set fingeringOrientations = #'(left)
-		<c-4>~ 
-		}>> 
-	<<{ <e g> } \\ { c }>> 
-	<<{
-		\set fingeringOrientations = #'(left)
-		<b-4 d-2 g-1> } \\ {
-		\set fingeringOrientations = #'(left)
-		<g-5> } >> 
-	<<{
-		\set fingeringOrientations = #'(left)
-		<e'-2 g-1> } \\ { 
-		\set fingeringOrientations = #'(left)
-		<c-3> }>> 
-	\bar "|."
+  \clef bass
+  \key c \major
+  \time 2/4
+  \set fingeringOrientations = #'(left)
+  <<
+    {
+      \set fingeringOrientations = #'(left)
+      <e-2 g-1>2~
+    }
+    \\{
+      \set fingeringOrientations = #'(left)
+      <c-4>~
+    }
+  >>
+  <<{ <e g> } \\ { c }>>
+  <<
+    {
+      \set fingeringOrientations = #'(left)
+      <b-4 d-2 g-1>
+    } \\ {
+      \set fingeringOrientations = #'(left)
+      <g-5>
+    }
+  >>
+  <<
+    {
+      \set fingeringOrientations = #'(left)
+      <e'-2 g-1>
+    } \\ {
+      \set fingeringOrientations = #'(left)
+      <c-3>
+    }
+  >>
+  \bar "|."
 }
-

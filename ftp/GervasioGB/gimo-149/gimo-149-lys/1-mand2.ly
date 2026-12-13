@@ -6,9 +6,9 @@ IMandII =  \relative c' {
   \key d\major
 
   %1 page 2
-  d16 e fis g a g fis e d4 r | d16 e fis g a g fis e d4 r | 
+  d16 e fis g a g fis e d4 r | d16 e fis g a g fis e d4 r |
   g,16 a b cis d cis b a g4 r | g16 a b cis d cis b a g4 r |
-  d'16 e fis g a g fis e d4 r | d16 e fis g a g fis e d4 r | 
+  d'16 e fis g a g fis e d4 r | d16 e fis g a g fis e d4 r |
   %7
   a16 b cis d e d cis b a4 r | a16 b cis d e d cis b a4 r |
   %9 Note: Bars 10,11,13 and 2nd halfs of bars 9,12 copied from mandolin 1 (marked // in the manuscript)
@@ -24,11 +24,15 @@ IMandII =  \relative c' {
   <<{cis'8:16_ \markup{\italic "simili"} s d: s cis2: | cis: b:} \\ {a4:16 a: a2: | g: d:}>>
   %18
   cis'16 e d cis b a gis a a e a e gis e gis e |
-  <<{cis'2:8 a4: gis: | e'16 e e e e e e e e e e e e e e e} \\
-    {a,2:8 e4: d: | a'16 a a a a a a a a a a a a a a a}>> |
+  <<
+    {cis'2:8 a4: gis: | e'16 e e e e e e e e e e e e e e e} \\
+    {a,2:8 e4: d: | a'16 a a a a a a a a a a a a a a a}
+  >> |
   %21 page 4
-  <<{fis'16 fis fis fis fis fis fis fis fis fis fis fis fis fis fis fis} \\
-    {a, a a a a a a a a a a a a a a a}>> |
+  <<
+    {fis'16 fis fis fis fis fis fis fis fis fis fis fis fis fis fis fis} \\
+    {a, a a a a a a a a a a a a a a a}
+  >> |
   e' b e b e b e b e b e b e b e b | <e cis a>4 r r8 fis, e b |
   a e'16 fis e8 e d b16 cis b8 b | a4 r r8 b'16 cis d cis b e, |
   %26

@@ -1,7 +1,7 @@
 %{
-  *                          
+  *
   * Generates second movement
-  *                                                                     
+  *
 %}
 
 #(ly:set-option 'relative-includes #t)
@@ -20,4 +20,3 @@ thisTempo =      \thisTempoMovII
 thisTocLabel =   \label \thisLabelMovII
 \include "../02/music.ily"
 \bookpart { \include "../common/conductor-staff.ily" }
-

@@ -51,27 +51,31 @@ SgMcFlautoI = \relative c''' {
     <<
       {\stemDown f2. %{\ff%} \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2. \ff}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \notifyNoteCollision
   \set Staff.soloText = #"1."
@@ -132,27 +136,31 @@ SgMcFlautoI = \relative c''' {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \notifyNoteCollision
   % La flûte se édouble en cet endroit
@@ -228,7 +236,7 @@ SgMcFlautoI = \relative c''' {
   b4 -\tweak #'positions #'(5 . 5) ( a gis b2 a4 )
   gis2 \pp -\tweak #'positions #'(5 . 5) ( fisis4 a2 gis4
   e ) r \once \override Rest #'extra-offset = #'(0 . 1) r
-    \once \override Rest #'extra-offset = #'(0 . 2) r2 r4
+  \once \override Rest #'extra-offset = #'(0 . 2) r2 r4
   R1 * 6/4
   e'4-. \mp b'8 ( f ) e4-. b'8 ( f ) e2 -> ~
   e4 c'8 ( b a gis a b d c a g!
@@ -296,12 +304,12 @@ SgMcFlautoI = \relative c''' {
       \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 ^\markup {\lower #1 \tiny \flat} \startTrillSpan
-   }
+    }
   >>
   <<
     {a1.}{
       s4 s s s s s8 s \stopTrillSpan
-   }
+    }
   >>
   a4-. a,-. r a'-. a,-. r
   a'-. a,-. r a'-. a,-. r
@@ -331,27 +339,31 @@ SgMcFlautoI = \relative c''' {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan %{\ff%} s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2.}{
         s4 \startTrillSpan \ff s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-   }>>
- }
+      }
+    >>
+  }
   r8 f8 f4-. e-.
   \notifyNoteCollision
   \set Staff.soloText = #"1."
@@ -460,12 +472,14 @@ SgMcFlautoII = \relative c''{
   c2-> \fz f,4.-> \fz f8 g4-. a-.
   bes2-> \fz e,4.-> \fz e8 f4-. g-.
   a2-> \aII  \fz d,4.-> \fz d8 e4-. f-.
-  \acciaccatura { \once \override NoteColumn #'force-hshift = #-0 \slurUp
-                  \tweak Stem #'direction #DOWN e8}
+  \acciaccatura {
+    \once \override NoteColumn #'force-hshift = #-0 \slurUp
+    \tweak Stem #'direction #DOWN e8
+  }
 
   \mark \default  % Mark B
 
- \slurDown
+  \slurDown
   cis'4. \mf %{(%} d8 b d %{)%} cis4. \p ( d8 b d )
   cis4 \< ( f e \dim d c! \> b ) \!
   e,4. \p ( f8 d f ) e4. ( f8 d f )
@@ -592,7 +606,8 @@ SgMcFlautoII = \relative c''{
       \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 ^\markup {\lower #1 \tiny \flat} \startTrillSpan
-  }>>
+    }
+  >>
   <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
   a4-. a,-. r a'-. a,-. r
   a'-. a,-. r a'-. a,-. r
@@ -671,7 +686,7 @@ SgMcFlautoII = \relative c''{
 
 voiceSgMcFlautoIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Flauti" I+II}}
@@ -680,4 +695,3 @@ voiceSgMcFlautoIAII = \new Voice {
   \clef treble
   \partcombine \SgMcFlautoI \SgMcFlautoII
 }
-

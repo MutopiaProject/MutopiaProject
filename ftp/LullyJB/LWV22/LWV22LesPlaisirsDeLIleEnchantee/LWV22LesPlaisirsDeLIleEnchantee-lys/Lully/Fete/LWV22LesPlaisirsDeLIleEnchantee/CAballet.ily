@@ -333,7 +333,7 @@
     Mais à peine commence-t’elle à se rassurer, qu’elle voit paraître
     auprès de Roger, et de quelques chevaliers de sa suite, la sage
     Mélisse sous la forme "d’Atlas ;" elle court aussitôt pour
-    empêcher l’effet de son "intention ;" mais elle arrive trop 
+    empêcher l’effet de son "intention ;" mais elle arrive trop
     "tard :" Mélisse a déjà mis au doigt de ce brave chevalier la
     fameuse bague qui détruit les "enchantements ;" lors un coup de
     tonnerre, suivi de plusieurs éclairs, marque la destruction du
