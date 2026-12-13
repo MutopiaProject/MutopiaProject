@@ -1,9 +1,9 @@
 \version "2.11.12"
 
-\include "defs.lyi"
-\include "OboesMvtI.lyi"
-\include "OboesMvtII.lyi"
-\include "OboesMvtIII.lyi"
+\include "defs.ily"
+\include "OboesMvtI.ily"
+\include "OboesMvtII.ily"
+\include "OboesMvtIII.ily"
 
 instrument = "Oboi"
 
@@ -14,7 +14,7 @@ instrument = "Oboi"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     \new Staff

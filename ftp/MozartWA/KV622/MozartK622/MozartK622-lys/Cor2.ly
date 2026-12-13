@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"
-\include "Fonctions.lyp"                     
-\include "Global.lyp"                     
+\include "Fonctions.ily"                     
+\include "Global.ily"                     
 
 #(set-global-staff-size 19)  
 
@@ -38,7 +38,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge {"in A"}}
 		 	\keepWithTag #'partie
-			\include "Mvt1/C2-1.lyp" >>
+			\include "Mvt1/C2-1.ily" >>
 }	%% fin score I
 
 \markup \fill-line {\bold \huge "II"}
@@ -47,7 +47,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge {"in D"}}
 		 	\keepWithTag #'partie
-			\include "Mvt2/C2-2.lyp" }
+			\include "Mvt2/C2-2.ily" }
 }	%% fin score II
 
 \markup \fill-line {\bold \huge "III"}
@@ -56,7 +56,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge "in A"}
 		 	\keepWithTag #'partie
-			\include "Mvt3/C2-3.lyp" }
+			\include "Mvt3/C2-3.ily" }
 }	%% fin score III
 
 }	%% fin book	

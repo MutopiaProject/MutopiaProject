@@ -1,7 +1,7 @@
 \version "2.11.48"
 
-\include "defs.lyi" 
-\include "bass_notes.lyi" 
+\include "defs.ily" 
+\include "bass_notes.ily" 
 
 instrument = "Bass"
 
@@ -15,7 +15,7 @@ instrument = "Bass"
 
 \book
 {
-  \include "header.lyi"
+  \include "header.ily"
   \score
   {
     <<

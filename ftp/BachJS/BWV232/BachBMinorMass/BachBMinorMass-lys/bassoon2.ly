@@ -1,11 +1,11 @@
 \version "2.11.48"
 
-\include "defs.lyi" 
-\include "bassoon2_notes.lyi" 
+\include "defs.ily" 
+\include "bassoon2_notes.ily" 
 
 instrument = "Bassoon II"
 
 notes = \bassoonTwoAria
 
-\include "part.lyi"
+\include "part.ily"
 

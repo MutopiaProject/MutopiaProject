@@ -1,7 +1,7 @@
 \version "2.11.62"
 
-\include "defs.lyi"
-\include "horn_notes.lyi"
+\include "defs.ily"
+\include "horn_notes.ily"
 
 instrument = "Horn in F"
 
@@ -13,7 +13,7 @@ instrument = "Horn in F"
 
 \book
 {
-  \include "header.lyi"
+  \include "header.ily"
   \score
   {
     \new Staff

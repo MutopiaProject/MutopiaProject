@@ -1,7 +1,7 @@
 \version "2.11.37"
 
-\include "horn_notes.lyi"
-\include "defs.lyi"
+\include "horn_notes.ily"
+\include "defs.ily"
 
 \paper
 {
@@ -11,7 +11,7 @@
 
 instrument = "Horn in E"
 
-\include "header.lyi"
+\include "header.ily"
 
 \score
 {

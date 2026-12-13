@@ -1,7 +1,7 @@
 \version "2.11.48"
 
-\include "defs.lyi" 
-\include "continuo_notes.lyi" 
+\include "defs.ily" 
+\include "continuo_notes.ily" 
 
 instrument = "Continuo"
 
@@ -15,7 +15,7 @@ instrument = "Continuo"
 
 \book
 {
-  \include "header.lyi"
+  \include "header.ily"
   \score
   {
     \new Staff %\with { \consists "Page_turn_engraver" }

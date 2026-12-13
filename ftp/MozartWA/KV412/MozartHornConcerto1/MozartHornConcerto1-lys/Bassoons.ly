@@ -1,8 +1,8 @@
 \version "2.11.14"
 
-\include "defs.lyi"
-\include "BassoonsMvtI.lyi"
-\include "BassoonsMvtII.lyi"
+\include "defs.ily"
+\include "BassoonsMvtI.ily"
+\include "BassoonsMvtII.ily"
 
 instrument = "Fagotti"
 
@@ -13,7 +13,7 @@ instrument = "Fagotti"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     \new Staff

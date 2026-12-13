@@ -1,7 +1,7 @@
 \version "2.11.62"
 
-\include "defs.lyi" 
-\include "cello_notes.lyi" 
+\include "defs.ily" 
+\include "cello_notes.ily" 
 
 instrument = "Cello"
 
@@ -9,5 +9,5 @@ notesMvtI = \celloMvtI
 notesMvtII = \celloMvtII
 notesMvtIII = \celloMvtIII
 
-\include "part.lyi"
+\include "part.ily"
 

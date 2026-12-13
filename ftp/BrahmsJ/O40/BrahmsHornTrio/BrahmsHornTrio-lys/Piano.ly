@@ -1,21 +1,21 @@
 \version "2.11.25"
 
-\include "PianoMvtI.lyi"
-\include "PianoDynamicsMvtI.lyi"
-\include "PianoDynamicsMvtII.lyi"
-\include "PianoDynamicsMvtIII.lyi"
-\include "PianoDynamicsMvtIV.lyi"
-\include "PianoMvtII.lyi"
-\include "PianoMvtIII.lyi"
-\include "PianoMvtIV.lyi"
-\include "HornMvtI.lyi"
-\include "HornMvtII.lyi"
-\include "HornMvtIII.lyi"
-\include "HornMvtIV.lyi"
-\include "ViolinMvtI.lyi"
-\include "ViolinMvtII.lyi"
-\include "ViolinMvtIII.lyi"
-\include "ViolinMvtIV.lyi"
+\include "PianoMvtI.ily"
+\include "PianoDynamicsMvtI.ily"
+\include "PianoDynamicsMvtII.ily"
+\include "PianoDynamicsMvtIII.ily"
+\include "PianoDynamicsMvtIV.ily"
+\include "PianoMvtII.ily"
+\include "PianoMvtIII.ily"
+\include "PianoMvtIV.ily"
+\include "HornMvtI.ily"
+\include "HornMvtII.ily"
+\include "HornMvtIII.ily"
+\include "HornMvtIV.ily"
+\include "ViolinMvtI.ily"
+\include "ViolinMvtII.ily"
+\include "ViolinMvtIII.ily"
+\include "ViolinMvtIV.ily"
 
 instrument = "Piano"
 threeToFourPadding = {r8*5}
@@ -29,7 +29,7 @@ threeToFourPadding = {r8*5}
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     <<

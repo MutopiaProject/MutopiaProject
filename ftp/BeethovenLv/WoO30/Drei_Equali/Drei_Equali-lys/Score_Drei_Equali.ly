@@ -1,19 +1,19 @@
 \version "2.14.2"
 
-\include "Definitions.lyi"
+\include "Definitions.ily"
 
-\include "Notes_Trombone1_Movement1.lyi"
-\include "Notes_Trombone2_Movement1.lyi"
-\include "Notes_Trombone3_Movement1.lyi"
-\include "Notes_Trombone4_Movement1.lyi"
-\include "Notes_Trombone1_Movement2.lyi"
-\include "Notes_Trombone2_Movement2.lyi"
-\include "Notes_Trombone3_Movement2.lyi"
-\include "Notes_Trombone4_Movement2.lyi"
-\include "Notes_Trombone1_Movement3.lyi"
-\include "Notes_Trombone2_Movement3.lyi"
-\include "Notes_Trombone3_Movement3.lyi"
-\include "Notes_Trombone4_Movement3.lyi"
+\include "Notes_Trombone1_Movement1.ily"
+\include "Notes_Trombone2_Movement1.ily"
+\include "Notes_Trombone3_Movement1.ily"
+\include "Notes_Trombone4_Movement1.ily"
+\include "Notes_Trombone1_Movement2.ily"
+\include "Notes_Trombone2_Movement2.ily"
+\include "Notes_Trombone3_Movement2.ily"
+\include "Notes_Trombone4_Movement2.ily"
+\include "Notes_Trombone1_Movement3.ily"
+\include "Notes_Trombone2_Movement3.ily"
+\include "Notes_Trombone3_Movement3.ily"
+\include "Notes_Trombone4_Movement3.ily"
 
 #(set-global-staff-size 14)
 
@@ -24,7 +24,7 @@
 }
 
 instrument = "Full Score"
-\include "Header.lyi"
+\include "Header.ily"
 
 
 \book 

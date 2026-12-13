@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"
-\include "Fonctions.lyp"                     
-\include "Global.lyp"                     
+\include "Fonctions.ily"                     
+\include "Global.ily"                     
 
 #(set-global-staff-size 20)  
 
@@ -36,7 +36,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge {"Si" \flat}}
 		 	\keepWithTag #'partie
-			\include "Mvt1/C2-1.lyp" >>
+			\include "Mvt1/C2-1.ily" >>
 }	%% fin score I
 
 \markup \fill-line {\bold \huge "II"}
@@ -45,7 +45,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge {"Si" \flat}}
 		 	\keepWithTag #'partie
-			\include "Mvt2/C2-2.lyp" }
+			\include "Mvt2/C2-2.ily" }
 }	%% fin score II
 
 \markup \fill-line {\bold \huge "III"}
@@ -54,7 +54,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge "Sol"}
 		 	\keepWithTag #'partie
-			\include "Mvt3/C2-3.lyp" }
+			\include "Mvt3/C2-3.ily" }
 }	%% fin score III
 
 \markup \fill-line {\bold \huge "IV"}
@@ -63,7 +63,7 @@
 			\reperes \silencesMulti
 			\set Staff.instrumentName = \markup {\bold \huge "Sol"}
 		 	\keepWithTag #'partie
-			\include "Mvt4/C2-4.lyp" }
+			\include "Mvt4/C2-4.ily" }
 }	%% fin score IV
 
 }	%% fin book	

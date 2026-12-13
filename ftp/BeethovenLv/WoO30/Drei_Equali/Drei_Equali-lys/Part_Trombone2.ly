@@ -1,18 +1,18 @@
 \version "2.14.2"
 
-\include "Definitions.lyi" 
+\include "Definitions.ily" 
 
 instrument = "Trombone 2"
 staffInstrument = "Trom 2"
 useClef = {\clef tenor}
 
-\include "Notes_Trombone2_Movement1.lyi"
+\include "Notes_Trombone2_Movement1.ily"
 notesMvtI = \TromTwoMvtOne
 
-\include "Notes_Trombone2_Movement2.lyi"
+\include "Notes_Trombone2_Movement2.ily"
 notesMvtII = \TromTwoMvtTwo
 
-\include "Notes_Trombone2_Movement3.lyi"
+\include "Notes_Trombone2_Movement3.ily"
 notesMvtIII = \TromTwoMvtThree
 
-\include "MakePart.lyi"
+\include "MakePart.ily"

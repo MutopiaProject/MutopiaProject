@@ -1,11 +1,11 @@
 \version "2.11.62"
 
-\include "defs.lyi"
-\include "horn_notes.lyi"
-\include "violin_notes.lyi"
-\include "viola1_notes.lyi"
-\include "viola2_notes.lyi"
-\include "cello_notes.lyi"
+\include "defs.ily"
+\include "horn_notes.ily"
+\include "violin_notes.ily"
+\include "viola1_notes.ily"
+\include "viola2_notes.ily"
+\include "cello_notes.ily"
 
 \paper
 {
@@ -26,7 +26,7 @@ spacerIItoIII = {s8*3}
 
 \book
 {
-  \include "header.lyi"
+  \include "header.ily"
   \score
   {
     \new StaffGroup

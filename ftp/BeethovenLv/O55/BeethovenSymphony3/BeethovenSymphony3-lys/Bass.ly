@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "BassMvtI.lyi" 
-\include "BassMvtII.lyi" 
-\include "BassMvtIII.lyi" 
-\include "BassMvtIV.lyi" 
+\include "defs.ily" 
+\include "BassMvtI.ily" 
+\include "BassMvtII.ily" 
+\include "BassMvtIII.ily" 
+\include "BassMvtIV.ily" 
 
 instrument = "Bass"
 
@@ -13,5 +13,5 @@ notesMvtII = \bassMvtII
 notesMvtIII = \bassMvtIII
 notesMvtIV = \bassMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

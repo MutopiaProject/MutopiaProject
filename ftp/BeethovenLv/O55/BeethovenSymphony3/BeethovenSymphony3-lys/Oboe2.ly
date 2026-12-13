@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Oboe2MvtI.lyi" 
-\include "Oboe2MvtII.lyi" 
-\include "Oboe2MvtIII.lyi" 
-\include "Oboe2MvtIV.lyi" 
+\include "defs.ily" 
+\include "Oboe2MvtI.ily" 
+\include "Oboe2MvtII.ily" 
+\include "Oboe2MvtIII.ily" 
+\include "Oboe2MvtIV.ily" 
 
 instrument = "Oboe II"
 
@@ -13,5 +13,5 @@ notesMvtII = \oboeTwoMvtII
 notesMvtIII = \oboeTwoMvtIII
 notesMvtIV = \oboeTwoMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

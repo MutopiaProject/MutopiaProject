@@ -1,5 +1,5 @@
 \version "2.18.2"
-\include "notes.lyi"
+\include "notes.ily"
 
 #(set-global-staff-size 16)
 

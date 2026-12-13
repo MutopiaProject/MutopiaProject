@@ -1,7 +1,7 @@
 \version "2.11.37"
 
-\include "voice_notes.lyi"
-\include "defs.lyi"
+\include "voice_notes.ily"
+\include "defs.ily"
 
 \paper
 {
@@ -11,7 +11,7 @@
 
 instrument = "Voice"
 
-\include "header.lyi"
+\include "header.ily"
 
 \score
 {

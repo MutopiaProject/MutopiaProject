@@ -1,25 +1,25 @@
 \version "2.12.2"
 
-\include "Flute1MvtI.lyi"
-\include "Flute2MvtI.lyi"
-\include "CelloMvtI.lyi"
-\include "Oboe1MvtI.lyi"
-\include "Oboe2MvtI.lyi"
-\include "Violin1MvtI.lyi"
-\include "Violin2MvtI.lyi"
-\include "Horn1MvtI.lyi"
-\include "Horn2MvtI.lyi"
-\include "Horn3MvtI.lyi"
-\include "Bassoon1MvtI.lyi"
-\include "Bassoon2MvtI.lyi"
-\include "ViolaMvtI.lyi"
-\include "Clarinet1MvtI.lyi"
-\include "Clarinet2MvtI.lyi"
-\include "TimpaniMvtI.lyi"
-\include "BassMvtI.lyi"
-\include "Trumpet1MvtI.lyi"
-\include "Trumpet2MvtI.lyi"
-\include "defs.lyi"
+\include "Flute1MvtI.ily"
+\include "Flute2MvtI.ily"
+\include "CelloMvtI.ily"
+\include "Oboe1MvtI.ily"
+\include "Oboe2MvtI.ily"
+\include "Violin1MvtI.ily"
+\include "Violin2MvtI.ily"
+\include "Horn1MvtI.ily"
+\include "Horn2MvtI.ily"
+\include "Horn3MvtI.ily"
+\include "Bassoon1MvtI.ily"
+\include "Bassoon2MvtI.ily"
+\include "ViolaMvtI.ily"
+\include "Clarinet1MvtI.ily"
+\include "Clarinet2MvtI.ily"
+\include "TimpaniMvtI.ily"
+\include "BassMvtI.ily"
+\include "Trumpet1MvtI.ily"
+\include "Trumpet2MvtI.ily"
+\include "defs.ily"
 
 #(set-global-staff-size 14)
 %#(set-default-paper-size "a3")
@@ -28,7 +28,7 @@ instrument = "Orchestra"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     <<

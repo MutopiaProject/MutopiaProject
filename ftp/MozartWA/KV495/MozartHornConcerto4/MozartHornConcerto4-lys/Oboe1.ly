@@ -1,9 +1,9 @@
 \version "2.13.10"
 
-\include "defs.lyi"
-\include "Oboe1MvtI.lyi"
-\include "Oboe1MvtII.lyi"
-\include "Oboe1MvtIII.lyi"
+\include "defs.ily"
+\include "Oboe1MvtI.ily"
+\include "Oboe1MvtII.ily"
+\include "Oboe1MvtIII.ily"
 
 instrument = "Oboe I"
 
@@ -11,5 +11,5 @@ mvtI = \oboeOneMvtI
 mvtII = \oboeOneMvtII
 mvtIII = \oboeOneMvtIII
 
-\include "part.lyi"
+\include "part.ily"
 

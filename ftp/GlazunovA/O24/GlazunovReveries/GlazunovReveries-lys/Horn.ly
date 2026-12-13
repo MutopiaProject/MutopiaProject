@@ -1,6 +1,6 @@
 \version "2.11.62"
 
-\include "HornNotes.lyi"
+\include "HornNotes.ily"
 
 instrument = "Horn in F"
 
@@ -10,7 +10,7 @@ instrument = "Horn in F"
   ragged-bottom = ##f
 }
 
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   \new Staff

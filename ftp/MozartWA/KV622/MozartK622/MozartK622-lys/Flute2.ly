@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"
-\include "Fonctions.lyp"                     
-\include "Global.lyp"                     
+\include "Fonctions.ily"                     
+\include "Global.ily"                     
 
 #(set-global-staff-size 19)  
 
@@ -37,7 +37,7 @@
 		\new Staff << 
 			\reperes \silencesMulti
 		 	\keepWithTag #'partie
-			\include "Mvt1/Fl2-1.lyp" >>
+			\include "Mvt1/Fl2-1.ily" >>
 }	%% fin score I
 
 \markup \fill-line {\bold \huge "II"}
@@ -45,7 +45,7 @@
 		\new Staff { 
 			\reperes \silencesMulti
 		 	\keepWithTag #'partie
-			\include "Mvt2/Fl2-2.lyp" }
+			\include "Mvt2/Fl2-2.ily" }
 }	%% fin score II
 
 \markup \fill-line {\bold \huge "III"}
@@ -53,7 +53,7 @@
 		\new Staff { 
 			\reperes \silencesMulti
 		 	\keepWithTag #'partie
-			\include "Mvt3/Fl2-3.lyp" }
+			\include "Mvt3/Fl2-3.ily" }
 }	%% fin score III
 
 }	%% fin book	

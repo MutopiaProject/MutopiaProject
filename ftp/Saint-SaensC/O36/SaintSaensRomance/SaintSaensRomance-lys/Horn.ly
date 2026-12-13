@@ -1,7 +1,7 @@
 \version "2.11.34"
 
-\include "defs.lyi"
-\include "HornNotes.lyi"
+\include "defs.ily"
+\include "HornNotes.ily"
 
 \paper
 {
@@ -10,7 +10,7 @@
 }
 
 instrument = "Horn"
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   \new Staff

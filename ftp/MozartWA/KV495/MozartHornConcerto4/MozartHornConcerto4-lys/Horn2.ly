@@ -1,9 +1,9 @@
 \version "2.13.10"
 
-\include "defs.lyi"
-\include "Horn2MvtI.lyi"
-\include "Horn2MvtII.lyi"
-\include "Horn2MvtIII.lyi"
+\include "defs.ily"
+\include "Horn2MvtI.ily"
+\include "Horn2MvtII.ily"
+\include "Horn2MvtIII.ily"
 
 instrument = \markup {Horn II in E\flat}
 
@@ -11,5 +11,5 @@ mvtI = \hornTwoMvtI
 mvtII = \hornTwoMvtII
 mvtIII = \hornTwoMvtIII
 
-\include "part.lyi"
+\include "part.ily"
 

@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"				%%% score complet, sans suppression des lignes de silences
-\include "Fonctions.lyp"                     
-\include "Global.lyp"   
+\include "Fonctions.ily"                     
+\include "Global.ily"   
                   
 #(set-global-staff-size 14)  
 \paper{ 
@@ -53,7 +53,7 @@
   \new StaffGroup <<
 		\override Score.BarNumber #'padding = #2 
 		\override Score.BarNumber #'font-size = #2 
-		\reperes											%% voir Foncions.lyp
+		\reperes											%% voir Foncions.ily
 		\set Score.soloText = #"I."
 		\set Score.soloIIText = #"II."
 		\override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
@@ -62,112 +62,112 @@
         \set Staff.instrumentName = "Petite Flûte"
         \set Staff.shortInstrumentName = "PF"
 				\keepWithTag #'score 
-            \include "Mus/Pic.lyp"
+            \include "Mus/Pic.ily"
       }     
       \new Staff {
          \set Staff.instrumentName = "Flûte I-II"
          \set Staff.shortInstrumentName = "Fl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mus/Fl1.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mus/Fl2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Fl1.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Fl2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Hautbois I-II"
          \set Staff.shortInstrumentName = "Hb"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mus/Hb1.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mus/Hb2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Hb1.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Hb2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Clarinette La I-II"} 
          \set Staff.shortInstrumentName = "Cl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mus/Cl1.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mus/Cl2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Cl1.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Cl2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Basson I-II"
          \set Staff.shortInstrumentName = "Bn"
          \partcombine 
-            \relative c {\keepWithTag #'score \include "Mus/Bn1.lyp"}
-            \relative c {\keepWithTag #'score \include "Mus/Bn2.lyp"}
+            \relative c {\keepWithTag #'score \include "Mus/Bn1.ily"}
+            \relative c {\keepWithTag #'score \include "Mus/Bn2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Cor Ré I-II"}
          \set Staff.shortInstrumentName = "C."
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mus/C1.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mus/C2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mus/C1.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mus/C2.ily"}
       }
       \new Staff {
          \set Staff.instrumentName = \markup {"Trompette La I-II"}
          \set Staff.shortInstrumentName = "Tp"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mus/Tp1.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mus/Tp2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Tp1.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mus/Tp2.ily"}
       }
       \new Staff {
          \set Staff.instrumentName = "Trombone I-II"
          \set Staff.shortInstrumentName = "Tb I-II"
          \partcombine 
-            \relative c {\keepWithTag #'score \include "Mus/Tb1.lyp"}
-            \relative c {\keepWithTag #'score \include "Mus/Tb2.lyp"}
+            \relative c {\keepWithTag #'score \include "Mus/Tb1.ily"}
+            \relative c {\keepWithTag #'score \include "Mus/Tb2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Trombone III"
          \set Staff.shortInstrumentName = "Tb III"
 				 \keepWithTag #'score 
-            \include "Mus/Tb3.lyp"
+            \include "Mus/Tb3.ily"
        }    
       \new Staff {
          \set Staff.instrumentName = "Timbales"
          \set Staff.shortInstrumentName = "Ti"
 				 \keepWithTag #'score 
-            \include "Mus/Ti.lyp"
+            \include "Mus/Ti.ily"
        }    
       \new RhythmicStaff {
          \set Staff.instrumentName = "Tambour"
          \set Staff.shortInstrumentName = "Tr"
 				 \keepWithTag #'score 
-            \include "Mus/Tamb.lyp"
+            \include "Mus/Tamb.ily"
          }
       \new RhythmicStaff {
          \set Staff.instrumentName = "Grosse Caisse"
          \set Staff.shortInstrumentName = "GC"
 				 \keepWithTag #'score 
-            \include "Mus/GC.lyp"
+            \include "Mus/GC.ily"
          }
        \new GrandStaff <<
          \new Staff {
             \set Staff.instrumentName = "Violon I"
             \set Staff.shortInstrumentName = "v1"
 						\keepWithTag #'score 
-            \include "Mus/V1.lyp"
+            \include "Mus/V1.ily"
          }
          \new Staff {
             \set Staff.instrumentName = "Violon II"
             \set Staff.shortInstrumentName = "v2"
 						\keepWithTag #'score 
-            \include "Mus/V2.lyp"
+            \include "Mus/V2.ily"
          }
       >>
       \new Staff {
          \set Staff.instrumentName = "Alto"
          \set Staff.shortInstrumentName = "A."
 				 \keepWithTag #'score 
-         \include "Mus/A.lyp"
+         \include "Mus/A.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Violoncelle"
          \set Staff.shortInstrumentName = "Vc"
 				 \keepWithTag #'score 
-         \include "Mus/Vc.lyp"
+         \include "Mus/Vc.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Contrebasse"
          \set Staff.shortInstrumentName = "Cb"
 				 \keepWithTag #'score 
-         \include "Mus/Cb.lyp"
+         \include "Mus/Cb.ily"
       }
    >>
 \layout { 

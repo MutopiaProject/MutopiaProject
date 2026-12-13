@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Horn3MvtI.lyi" 
-\include "Horn3MvtII.lyi" 
-\include "Horn3MvtIII.lyi" 
-\include "Horn3MvtIV.lyi" 
+\include "defs.ily" 
+\include "Horn3MvtI.ily" 
+\include "Horn3MvtII.ily" 
+\include "Horn3MvtIII.ily" 
+\include "Horn3MvtIV.ily" 
 
 instrument = "Horn III"
 
@@ -13,5 +13,5 @@ notesMvtII = \hornThreeMvtII
 notesMvtIII = \hornThreeMvtIII
 notesMvtIV = \hornThreeMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 
