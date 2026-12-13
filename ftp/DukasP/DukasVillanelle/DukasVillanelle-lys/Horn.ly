@@ -1,4 +1,4 @@
-\include "HornNotes.lyi"
+\include "HornNotes.ily"
 
 \version "2.11.40"
 
@@ -10,7 +10,7 @@
 
 instrument = "Horn"
 
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   \new StaffGroup

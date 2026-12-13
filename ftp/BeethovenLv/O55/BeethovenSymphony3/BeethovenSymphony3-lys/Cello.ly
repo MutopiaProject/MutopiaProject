@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "CelloMvtI.lyi" 
-\include "CelloMvtII.lyi" 
-\include "CelloMvtIII.lyi" 
-\include "CelloMvtIV.lyi" 
+\include "defs.ily" 
+\include "CelloMvtI.ily" 
+\include "CelloMvtII.ily" 
+\include "CelloMvtIII.ily" 
+\include "CelloMvtIV.ily" 
 
 instrument = "Cello"
 
@@ -13,5 +13,5 @@ notesMvtII = \celloMvtII
 notesMvtIII = \celloMvtIII
 notesMvtIV = \celloMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

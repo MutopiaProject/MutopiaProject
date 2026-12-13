@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Clarinet1MvtI.lyi" 
-\include "Clarinet1MvtII.lyi" 
-\include "Clarinet1MvtIII.lyi" 
-\include "Clarinet1MvtIV.lyi" 
+\include "defs.ily" 
+\include "Clarinet1MvtI.ily" 
+\include "Clarinet1MvtII.ily" 
+\include "Clarinet1MvtIII.ily" 
+\include "Clarinet1MvtIV.ily" 
 
 instrument = "Clarinet I"
 
@@ -13,5 +13,5 @@ notesMvtII = \clarinetOneMvtII
 notesMvtIII = \clarinetOneMvtIII
 notesMvtIV = \clarinetOneMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

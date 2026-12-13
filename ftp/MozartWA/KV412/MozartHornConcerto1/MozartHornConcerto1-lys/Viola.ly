@@ -1,8 +1,8 @@
 \version "2.11.14"
 
-\include "defs.lyi"
-\include "ViolaMvtI.lyi"
-\include "ViolaMvtII.lyi"
+\include "defs.ily"
+\include "ViolaMvtI.ily"
+\include "ViolaMvtII.ily"
 
 instrument = "Viola"
 
@@ -13,7 +13,7 @@ instrument = "Viola"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     \new Staff

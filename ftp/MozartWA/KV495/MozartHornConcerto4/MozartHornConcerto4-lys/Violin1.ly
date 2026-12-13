@@ -1,9 +1,9 @@
 \version "2.13.10"
 
-\include "defs.lyi"
-\include "Violin1MvtI.lyi"
-\include "Violin1MvtII.lyi"
-\include "Violin1MvtIII.lyi"
+\include "defs.ily"
+\include "Violin1MvtI.ily"
+\include "Violin1MvtII.ily"
+\include "Violin1MvtIII.ily"
 
 instrument = "Violin I"
 
@@ -11,5 +11,5 @@ mvtI = \violinOneMvtI
 mvtII = \violinOneMvtII
 mvtIII = \violinOneMvtIII
 
-\include "part.lyi"
+\include "part.ily"
 

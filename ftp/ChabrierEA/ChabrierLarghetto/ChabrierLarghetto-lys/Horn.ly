@@ -1,7 +1,7 @@
 \version "2.11.13"
 
-\include "HornNotes.lyi"
-\include "defs.lyi"
+\include "HornNotes.ily"
+\include "defs.ily"
 
 instrument = "Horn"
 
@@ -11,7 +11,7 @@ instrument = "Horn"
   %ragged-last-bottom = ##f %This setting causes long measures under long markups
 }
 
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   \new Staff

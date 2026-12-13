@@ -1,6 +1,6 @@
-\include "PianoNotes.lyi"
-\include "HornNotes.lyi"
-\include "defs.lyi"
+\include "PianoNotes.ily"
+\include "HornNotes.ily"
+\include "defs.ily"
 
 \version "2.11.40"
 
@@ -12,7 +12,7 @@
 
 instrument = "Piano"
 
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   <<

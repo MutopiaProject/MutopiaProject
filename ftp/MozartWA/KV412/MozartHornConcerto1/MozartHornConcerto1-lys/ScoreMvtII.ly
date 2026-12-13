@@ -1,11 +1,11 @@
 \version "2.11.14"
 
-\include "OboesMvtII.lyi"
-\include "HornMvtII.lyi"
-\include "ViolinIMvtII.lyi"
-\include "ViolinIIMvtII.lyi"
-\include "ViolaMvtII.lyi"
-\include "BassMvtII.lyi"
+\include "OboesMvtII.ily"
+\include "HornMvtII.ily"
+\include "ViolinIMvtII.ily"
+\include "ViolinIIMvtII.ily"
+\include "ViolaMvtII.ily"
+\include "BassMvtII.ily"
 
 instrument = "Orchestra"
 
@@ -18,7 +18,7 @@ instrument = "Orchestra"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     \new StaffGroup

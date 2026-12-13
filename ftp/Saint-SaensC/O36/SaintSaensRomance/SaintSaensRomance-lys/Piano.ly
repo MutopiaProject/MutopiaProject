@@ -1,8 +1,8 @@
 \version "2.11.34"
 
-\include "defs.lyi"
-\include "HornNotes.lyi"
-\include "PianoNotes.lyi"
+\include "defs.ily"
+\include "HornNotes.ily"
+\include "PianoNotes.ily"
 
 \paper
 {
@@ -11,7 +11,7 @@
 }
 
 instrument = "Piano"
-\include "Header.lyi"
+\include "Header.ily"
 \score
 {
   <<

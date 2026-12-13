@@ -1,9 +1,9 @@
 \version "2.11.12"
 
-\include "defs.lyi"
-\include "HornMvtI.lyi"
-\include "HornMvtII.lyi"
-\include "HornMvtIII.lyi"
+\include "defs.ily"
+\include "HornMvtI.ily"
+\include "HornMvtII.ily"
+\include "HornMvtIII.ily"
 
 instrument = "Corno in Es"
 
@@ -14,7 +14,7 @@ instrument = "Corno in Es"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     \new Staff

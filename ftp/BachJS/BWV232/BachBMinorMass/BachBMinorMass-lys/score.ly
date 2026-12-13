@@ -1,11 +1,11 @@
 \version "2.11.48"
 
-\include "defs.lyi"
-\include "horn_notes.lyi"
-\include "bassoon1_notes.lyi"
-\include "bassoon2_notes.lyi"
-\include "bass_notes.lyi"
-\include "continuo_notes.lyi"
+\include "defs.ily"
+\include "horn_notes.ily"
+\include "bassoon1_notes.ily"
+\include "bassoon2_notes.ily"
+\include "bass_notes.ily"
+\include "continuo_notes.ily"
 
 \paper
 {
@@ -24,7 +24,7 @@ instrument = "Score"
 
 \book
 {
-  \include "header.lyi"
+  \include "header.ily"
   \score
   {
     \new StaffGroup

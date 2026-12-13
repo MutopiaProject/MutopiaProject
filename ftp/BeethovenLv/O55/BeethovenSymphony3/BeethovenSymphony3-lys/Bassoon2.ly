@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Bassoon2MvtI.lyi" 
-\include "Bassoon2MvtII.lyi" 
-\include "Bassoon2MvtIII.lyi" 
-\include "Bassoon2MvtIV.lyi" 
+\include "defs.ily" 
+\include "Bassoon2MvtI.ily" 
+\include "Bassoon2MvtII.ily" 
+\include "Bassoon2MvtIII.ily" 
+\include "Bassoon2MvtIV.ily" 
 
 instrument = "Bassoon II"
 
@@ -13,5 +13,5 @@ notesMvtII = \bassoonTwoMvtII
 notesMvtIII = \bassoonTwoMvtIII
 notesMvtIV = \bassoonTwoMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

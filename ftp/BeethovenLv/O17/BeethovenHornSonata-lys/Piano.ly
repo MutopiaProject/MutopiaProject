@@ -1,12 +1,12 @@
 \version "2.11.13"
 
-\include "PianoMvtI.lyi"
-\include "PianoMvtII.lyi"
-\include "PianoMvtIII.lyi"
-\include "HornMvtI.lyi"
-\include "HornMvtII.lyi"
-\include "HornMvtIII.lyi"
-\include "defs.lyi"
+\include "PianoMvtI.ily"
+\include "PianoMvtII.ily"
+\include "PianoMvtIII.ily"
+\include "HornMvtI.ily"
+\include "HornMvtII.ily"
+\include "HornMvtIII.ily"
+\include "defs.ily"
 
 instrument = "Piano"
 
@@ -19,7 +19,7 @@ instrument = "Piano"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     <<

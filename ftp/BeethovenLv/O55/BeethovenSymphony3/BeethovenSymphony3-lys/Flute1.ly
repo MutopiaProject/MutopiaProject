@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Flute1MvtI.lyi" 
-\include "Flute1MvtII.lyi" 
-\include "Flute1MvtIII.lyi" 
-\include "Flute1MvtIV.lyi" 
+\include "defs.ily" 
+\include "Flute1MvtI.ily" 
+\include "Flute1MvtII.ily" 
+\include "Flute1MvtIII.ily" 
+\include "Flute1MvtIV.ily" 
 
 instrument = "Flute I"
 
@@ -13,5 +13,5 @@ notesMvtII = \fluteOneMvtII
 notesMvtIII = \fluteOneMvtIII
 notesMvtIV = \fluteOneMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

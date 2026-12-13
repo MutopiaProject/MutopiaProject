@@ -1,8 +1,8 @@
 \version "2.11.34"
 
-\include "PianoNotes.lyi"
-\include "HornNotes.lyi"
-\include "defs.lyi"
+\include "PianoNotes.ily"
+\include "HornNotes.ily"
+\include "defs.ily"
 
 instrument = "Piano"
 
@@ -14,7 +14,7 @@ instrument = "Piano"
 
 \book
 {
-  \include "Header.lyi"
+  \include "Header.ily"
   \score
   {
     <<

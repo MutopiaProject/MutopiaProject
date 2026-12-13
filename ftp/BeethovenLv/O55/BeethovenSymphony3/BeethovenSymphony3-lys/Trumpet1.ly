@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "Trumpet1MvtI.lyi" 
-\include "Trumpet1MvtII.lyi" 
-\include "Trumpet1MvtIII.lyi" 
-\include "Trumpet1MvtIV.lyi" 
+\include "defs.ily" 
+\include "Trumpet1MvtI.ily" 
+\include "Trumpet1MvtII.ily" 
+\include "Trumpet1MvtIII.ily" 
+\include "Trumpet1MvtIV.ily" 
 
 instrument = "Trumpet I"
 
@@ -13,5 +13,5 @@ notesMvtII = \trumpetOneMvtII
 notesMvtIII = \trumpetOneMvtIII
 notesMvtIV = \trumpetOneMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

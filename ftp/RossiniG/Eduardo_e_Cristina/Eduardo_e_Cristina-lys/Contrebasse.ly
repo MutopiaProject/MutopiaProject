@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"
-\include "Fonctions.lyp"                     
-\include "Global.lyp"                     
+\include "Fonctions.ily"                     
+\include "Global.ily"                     
 
 #(set-global-staff-size 20)  
 
@@ -36,7 +36,7 @@
 		\new Staff << 
 			\reperes \silencesMulti
 		 	\keepWithTag #'partie
-			\include "Mus/Cb.lyp"
+			\include "Mus/Cb.ily"
 		>>
 }	%% fin score
 }	%% fin book	

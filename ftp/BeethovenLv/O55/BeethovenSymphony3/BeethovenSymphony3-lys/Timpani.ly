@@ -1,10 +1,10 @@
 \version "2.12.2"
 
-\include "defs.lyi" 
-\include "TimpaniMvtI.lyi" 
-\include "TimpaniMvtII.lyi" 
-\include "TimpaniMvtIII.lyi" 
-\include "TimpaniMvtIV.lyi" 
+\include "defs.ily" 
+\include "TimpaniMvtI.ily" 
+\include "TimpaniMvtII.ily" 
+\include "TimpaniMvtIII.ily" 
+\include "TimpaniMvtIV.ily" 
 
 instrument = "Timpani"
 
@@ -13,5 +13,5 @@ notesMvtII = \timpaniMvtII
 notesMvtIII = \timpaniMvtIII
 notesMvtIV = \timpaniMvtIV
 
-\include "Part.lyi"
+\include "Part.ily"
 

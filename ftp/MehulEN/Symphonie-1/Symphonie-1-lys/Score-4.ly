@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"				%%% Méhul - Symphonie 1 - mvt 4
-\include "Fonctions.lyp"                     
-\include "Global.lyp"   
+\include "Fonctions.ily"                     
+\include "Global.ily"   
                   
 #(set-global-staff-size 14)  
 
@@ -53,7 +53,7 @@
   \new StaffGroup <<
 		\override Score.BarNumber #'padding = #2 
 		\override Score.BarNumber #'font-size = #2 
-		\reperes											%% voir Foncions.lyp
+		\reperes											%% voir Foncions.ily
 		\set Score.soloText = #"I."
 		\set Score.soloIIText = #"II."
 		\override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
@@ -62,74 +62,74 @@
          \set Staff.instrumentName = "Flûte I-II"
          \set Staff.shortInstrumentName = "Fl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Fl1-4.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Fl2-4.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Fl1-4.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Fl2-4.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Hautbois I-II"
          \set Staff.shortInstrumentName = "Hb"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Hb1-4.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Hb2-4.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Hb1-4.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Hb2-4.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Clarinette Ut I-II"} 
          \set Staff.shortInstrumentName = "Cl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Cl1-4.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt4/Cl2-4.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Cl1-4.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/Cl2-4.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Basson I-II"
          \set Staff.shortInstrumentName = "Bn"
          \partcombine 
-            \relative c {\keepWithTag #'score \include "Mvt4/Bn1-4.lyp"}
-            \relative c {\keepWithTag #'score \include "Mvt4/Bn2-4.lyp"}
+            \relative c {\keepWithTag #'score \include "Mvt4/Bn1-4.ily"}
+            \relative c {\keepWithTag #'score \include "Mvt4/Bn2-4.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Cor Sol I-II"}
          \set Staff.shortInstrumentName = "C."
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt4/C1-4.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt4/C2-4.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/C1-4.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt4/C2-4.ily"}
       }
       \new Staff {
          \set Staff.instrumentName = "Timbales"
          \set Staff.shortInstrumentName = "Ti"
 				 \keepWithTag #'score 
-            \include "Mvt4/Ti-4.lyp"
+            \include "Mvt4/Ti-4.ily"
        }    
        \new GrandStaff <<
          \new Staff {
             \set Staff.instrumentName = "Violon I"
             \set Staff.shortInstrumentName = "v1"
 						\keepWithTag #'score 
-            \include "Mvt4/V1-4.lyp"
+            \include "Mvt4/V1-4.ily"
          }
          \new Staff {
             \set Staff.instrumentName = "Violon II"
             \set Staff.shortInstrumentName = "v2"
 						\keepWithTag #'score 
-            \include "Mvt4/V2-4.lyp"
+            \include "Mvt4/V2-4.ily"
          }
       >>
       \new Staff {
          \set Staff.instrumentName = "Alto"
          \set Staff.shortInstrumentName = "A."
 				 \keepWithTag #'score 
-         \include "Mvt4/A-4.lyp"
+         \include "Mvt4/A-4.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Violoncelle"
          \set Staff.shortInstrumentName = "Vc"
 				 \keepWithTag #'score 
-         \include "Mvt4/Vc-4.lyp"
+         \include "Mvt4/Vc-4.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Contrebasse"
          \set Staff.shortInstrumentName = "Cb"
 				 \keepWithTag #'score 
-         \include "Mvt4/Cb-4.lyp"
+         \include "Mvt4/Cb-4.ily"
       }
    >>
 \layout { 

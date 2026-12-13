@@ -1,6 +1,6 @@
 ﻿\version "2.12.1"				%%% Méhul - Symphonie 1 - mvt 2
-\include "Fonctions.lyp"                     
-\include "Global.lyp"   
+\include "Fonctions.ily"                     
+\include "Global.ily"   
                   
 #(set-global-staff-size 14)  
 
@@ -41,7 +41,7 @@
   \new StaffGroup <<
 		\override Score.BarNumber #'padding = #2 
 		\override Score.BarNumber #'font-size = #2 
-		\reperes											%% voir Foncions.lyp
+		\reperes											%% voir Foncions.ily
 		\set Score.soloText = #"I."
 		\set Score.soloIIText = #"II."
 		\override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
@@ -50,68 +50,68 @@
          \set Staff.instrumentName = "Flûte I-II"
          \set Staff.shortInstrumentName = "Fl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Fl1-2.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Fl2-2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Fl1-2.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Fl2-2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Hautbois I-II"
          \set Staff.shortInstrumentName = "Hb"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Hb1-2.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Hb2-2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Hb1-2.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Hb2-2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Clarinette Ut I-II"} 
          \set Staff.shortInstrumentName = "Cl"
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Cl1-2.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt2/Cl2-2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Cl1-2.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/Cl2-2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = "Basson I-II"
          \set Staff.shortInstrumentName = "Bn"
          \partcombine 
-            \relative c {\keepWithTag #'score \include "Mvt2/Bn1-2.lyp"}
-            \relative c {\keepWithTag #'score \include "Mvt2/Bn2-2.lyp"}
+            \relative c {\keepWithTag #'score \include "Mvt2/Bn1-2.ily"}
+            \relative c {\keepWithTag #'score \include "Mvt2/Bn2-2.ily"}
        }     
       \new Staff {
          \set Staff.instrumentName = \markup {"Cor Si" \flat " I-II"}
          \set Staff.shortInstrumentName = "C."
          \partcombine 
-            \relative c'' {\keepWithTag #'score \include "Mvt2/C1-2.lyp"}
-            \relative c'' {\keepWithTag #'score \include "Mvt2/C2-2.lyp"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/C1-2.ily"}
+            \relative c'' {\keepWithTag #'score \include "Mvt2/C2-2.ily"}
       }
        \new GrandStaff <<
          \new Staff {
             \set Staff.instrumentName = "Violon I"
             \set Staff.shortInstrumentName = "v1"
 						\keepWithTag #'score 
-            \include "Mvt2/V1-2.lyp"
+            \include "Mvt2/V1-2.ily"
          }
          \new Staff {
             \set Staff.instrumentName = "Violon II"
             \set Staff.shortInstrumentName = "v2"
 						\keepWithTag #'score 
-            \include "Mvt2/V2-2.lyp"
+            \include "Mvt2/V2-2.ily"
          }
       >>
       \new Staff {
          \set Staff.instrumentName = "Alto"
          \set Staff.shortInstrumentName = "A."
 				 \keepWithTag #'score 
-         \include "Mvt2/A-2.lyp"
+         \include "Mvt2/A-2.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Violoncelle"
          \set Staff.shortInstrumentName = "Vc"
 				 \keepWithTag #'score 
-         \include "Mvt2/Vc-2.lyp"
+         \include "Mvt2/Vc-2.ily"
       }
       \new Staff {
          \set Staff.instrumentName = "Contrebasse"
          \set Staff.shortInstrumentName = "Cb"
 				 \keepWithTag #'score 
-         \include "Mvt2/Cb-2.lyp"
+         \include "Mvt2/Cb-2.ily"
       }
    >>
 \layout { 
