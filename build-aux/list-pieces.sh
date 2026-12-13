@@ -34,10 +34,9 @@ here=$(dirname -- "${BASH_SOURCE[0]}")
 common="lilypond ${LILYPOND_VERSION:?is not set; run the script from make}
 $(sha256sum <"$here/engrave-piece.sh" | cut -d' ' -f1)  build-aux/engrave-piece.sh"
 
-# Hash of every file under ftp/, sorted by path, so that the files of each
-# piece come together.  Hidden files and the Makefiles of the old
-# publication scripts are left out.
-find ftp -type f ! -name '.*' ! -name Makefile -print0 |
+# Hash of every file under ftp/ but hidden files, sorted by path, so that
+# the files of each piece come together
+find ftp -type f ! -name '.*' -print0 |
   LC_ALL=C sort -z |
   xargs -0 -r sha256sum |
   LC_ALL=C awk -v stampdir="$stampdir" -v common="$common" -v shard="$shard" '
