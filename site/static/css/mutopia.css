@@ -1,0 +1,158 @@
+/* Style of the Mutopia Project website, in light and dark schemes */
+
+:root {
+  color-scheme: light dark;
+  --text: #1d1d1f;
+  --muted: #5c5c66;
+  --background: #fdfcf8;
+  --surface: #f2efe6;
+  --accent: #7a2e1f;
+  --rule: #d9d4c5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ecebe6;
+    --muted: #a9a8b0;
+    --background: #17171a;
+    --surface: #222226;
+    --accent: #e8957f;
+    --rule: #3a3a40;
+  }
+
+  img.preview {
+    background: #fdfcf8;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1.0625rem/1.55 Georgia, "TeX Gyre Schola", serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+header.site,
+main,
+footer.site {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header.site {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+header.site .brand {
+  color: var(--text);
+  font-size: 1.35rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+header.site nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+footer.site {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+h1 {
+  margin: 1.5rem 0 0.25rem;
+  line-height: 1.2;
+}
+
+.subtitle,
+.by {
+  margin: 0.25rem 0;
+  font-size: 1.15rem;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+img.preview {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem 0;
+  padding: 0.5rem;
+  border: 1px solid var(--rule);
+}
+
+ul.downloads {
+  padding: 0;
+  list-style: none;
+}
+
+ul.downloads li {
+  margin: 0.4rem 0;
+}
+
+ul.downloads a {
+  font-weight: bold;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1.25rem;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+}
+
+ul.index {
+  columns: 16rem;
+}
+
+ul.pieces li,
+ul.index li {
+  margin: 0.2rem 0;
+}
+
+form[role="search"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+input[type="search"] {
+  flex: 1 1 12rem;
+  padding: 0.4rem 0.6rem;
+  font: inherit;
+}

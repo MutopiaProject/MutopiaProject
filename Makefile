@@ -8,6 +8,7 @@
 # which this one includes, so that make sees one dependency graph:
 #
 #   ftp/ftp.mk     engraving of the pieces into $(DIST)/ftp
+#   site/site.mk   catalog, website, and search index
 #
 # Run "make help" for the targets and variables.
 
@@ -38,9 +39,10 @@ $(error LILYPOND_VERSION is not set; run make in the shell of nix develop)
 endif
 
 include ftp/ftp.mk
+include site/site.mk
 
 .PHONY: all
-all: pieces ## Engrave every piece into $(DIST)
+all: site ## Engrave every piece and build the website into $(DIST)
 
 .PHONY: clean
 clean: ## Remove $(DIST) and $(BUILD)
