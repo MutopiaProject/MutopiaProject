@@ -5,8 +5,8 @@
 \include "violin_three.ily"
 
 \score {
-  << 
-  \compressFullBarRests
+  <<
+    \compressFullBarRests
     \new Staff = violinIII \with {
       midiInstrument = #"violin"
       instrumentName = \markup {
@@ -15,6 +15,6 @@
     }
     \violinthree
   >>
-\include "paper.ily"
-\include "midi.ily"
+  \include "paper.ily"
+  \include "midi.ily"
 }

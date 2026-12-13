@@ -15,9 +15,9 @@
   license = "CC0-1.0"
   maintainer = "Garrett Fitzgerald"
 
- footer = "Mutopia-2016/12/31-2157"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-2157"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 rehearsalMarks = \relative c' {
@@ -57,7 +57,7 @@ rehearsalMarks = \relative c' {
   }
   \mark \markup { \circle "D" }
   \repeat volta 2 {
-    s2.*16 | \bar "||" 
+    s2.*16 | \bar "||"
     \mark \markup { \circle "E" }
     s2.*15 |
   }
@@ -75,11 +75,11 @@ patIV = { r8 \samePitch { c c } }
 
 fluteOne = \relative c''' {
   \key f \major
-  
+
   a4.->\ff c-> | bes4.-> e4->( d8) |
-  c8 r r 
-  \tag #'fluteOne {<a a'>4->( <g g'>8) | <f f'>8 } 
-  \tag #'clarEb {a4->( g8) | f8 } 
+  c8 r r
+  \tag #'fluteOne {<a a'>4->( <g g'>8) | <f f'>8 }
+  \tag #'clarEb {a4->( g8) | f8 }
   r r \acciaccatura { c'16 d } c8\p( b bes)
   %mark A
   \repeat volta 2 {
@@ -106,7 +106,7 @@ fluteOne = \relative c''' {
     a4.-> a-> | a4-> a8 gis4 a8 | d4 c8 a4.->~ | a8 c, d e f g |
     a4.-> a-> | a8 f g a bes c | d2.->~ | d4 d8 cis4 d8 |
     f4.-> b,-> | e4.-> d-> | d8 r r c4.->~ | c4 f,8 g4 bes8 |
-    a4.->( g) | a4.->~( a4 g8) | f2.~ |    
+    a4.->( g) | a4.->~( a4 g8) | f2.~ |
   }
   \alternative {
     { f8 c\f\< d e f g\! | }
@@ -140,12 +140,12 @@ fluteOne = \relative c''' {
     { bes8 d-.\f\< d-. d-. d-. d-.\! | }
     { bes4 bes16 bes bes4 r8 | }
   }
-  
+
 }
 
 fluteTwo = \relative c''' {
   \key f \major
-  
+
   a4.->\ff c-> | bes4.-> e4->( d8) |
   c8 r r c4->( bes8) | a8 r r \acciaccatura { c16 d } c8\p( b bes)
   %mark A
@@ -173,7 +173,7 @@ fluteTwo = \relative c''' {
     a4.-> a-> | a4-> a8 gis4 a8 | a4 a8 f4.->~ | f8 c d e f g |
     a4.-> a-> | a8 f g a bes c | d2.->~ | d4 d8 cis4 d8 |
     f4.-> b,-> | e4.-> d-> | d8 r r c4.->~ | c4 f,8 g4 f8 |
-    f2.->( | e2.) | f2.~ |    
+    f2.->( | e2.) | f2.~ |
   }
   \alternative {
     { f8 c\f\< d e f g\! | }
@@ -211,7 +211,7 @@ fluteTwo = \relative c''' {
 
 oboeOne = \relative c'' {
   \key f \major
-  
+
   a4.->\ff c-> | bes4.-> e4->( d8) |
   c8 r r a'4->( g8) | f8 r r \acciaccatura { c16 d } c8\p( b bes)
   %mark A
@@ -219,7 +219,7 @@ oboeOne = \relative c'' {
     \cPIII { a a a a | } \acciaccatura bes8 a8( gis a) d4( a8) |
     \cPIII { g g( a) a( | } | bes4.~) bes4 r8 |
     bes2.~ | bes2.( | \cPIII { a) a( bes) bes( | } c4.~)( c8 b bes) |
-    \cPIII { a a a a | } \acciaccatura bes8 a8( gis a) c4( a8) | 
+    \cPIII { a a a a | } \acciaccatura bes8 a8( gis a) c4( a8) |
     c2.~ | c2. |
     b8-.\f c-. cis-. d4.->~ | d8 dis-. e-. f4.->~ |
     f8 r r b,4.->( |
@@ -238,7 +238,7 @@ oboeOne = \relative c'' {
     a4.-> a-> | a4-> a8 gis4 a8 | d4 c8 a4.->~ | a8 c, d e f g |
     a4.-> a-> | a8 f g a bes c | d2.->~ | d4 r8 r4 r8 |
     gis,2.-> | gis2.-> | a8 r r a4.~ | a4 a8 a4 a8 |
-    a4.( g) | a4.~ a4 g8 | f2.~ |    
+    a4.( g) | a4.~ a4 g8 | f2.~ |
   }
   \alternative {
     { f8 c\f\< d e f g\! | }
@@ -276,14 +276,16 @@ oboeOne = \relative c'' {
 
 bassoonOne = \relative c {
   \key f \major
-  
+
   f4.->\ff d-> | g4.-> e-> | a8 r r c,4.->( | f4) r8 r4 r8 |
   %mark A
   \repeat volta 2 {
-    \cPII { f\p a c, a' | f a c, a' | g bes d, bes' | g bes d, bes' |
-	    e, g c, g' | e g c, g' | f a c, bes' | } a4 bes8 c,( d e ) |
+    \cPII {
+      f\p a c, a' | f a c, a' | g bes d, bes' | g bes d, bes' |
+      e, g c, g' | e g c, g' | f a c, bes' |
+    } a4 bes8 c,( d e ) |
     \cPII { f a c, a' | f a c, a' | } \cPI { g g | g g | s } %skip for rest at end
-    g4.->\f~ g4 fis8 | f!4.->~ f4 e8 | d8 r r g,4.->( | 
+    g4.->\f~ g4 fis8 | f!4.->~ f4 e8 | d8 r r g,4.->( |
   }
   \alternative {
     { c8) r r r4 r8 | }
@@ -293,13 +295,17 @@ bassoonOne = \relative c {
   \repeat volta 2 {
     r8 c\ff d e f g | a4 r8 c,4 r8 | r8 c d e f g | a4 r8 c,4 r8 |
     r8 c d e f g | a4 r8 c,4 r8 | r8 d e f g a | bes4 r8 c,4 r8 |
-    r8 d e f g a | \cPI { bes c, | g' c, | g' c, |
-			  g' c, | g' c, | f c | f c | s }
+    r8 d e f g a | \cPI {
+      bes c, | g' c, | g' c, |
+      g' c, | g' c, | f c | f c | s
+    }
     %mark C
     f8 c d e f g | a4 r8 c,4 r8 | r8 c d e f g | a4 r8 c,4 r8 |
     r8 c d e f g | a4 r8 c,4 r8 | r8 d e f g a | bes2.-> |
-    \cPI { b, b | b b | c c | c c |
-	   g g | c c | s } f4 d8 c4 a8 |
+    \cPI {
+      b, b | b b | c c | c c |
+      g g | c c | s
+    } f4 d8 c4 a8 |
   }
   \alternative {
     { f4 r8 r4 r8 | }
@@ -310,8 +316,10 @@ bassoonOne = \relative c {
   \repeat volta 2 {
     \cPI { bes bes | bes bes | bes bes | s } bes4 f8( e4 f8) |
     \cPI { bes bes | bes bes | c c | s } f,4 f8( e4 f8) |
-    \cPI { bes bes | bes bes | bes bes | bes bes |
-	   ees, ees | f f | f f | s }
+    \cPI {
+      bes bes | bes bes | bes bes | bes bes |
+      ees, ees | f f | f f | s
+    }
   }
   \alternative {
     { bes4 f8( e4 f8) |  }
@@ -331,14 +339,14 @@ bassoonOne = \relative c {
   \alternative {
     { bes4 r8 r4 r8 |  }
     { bes4 bes16 bes bes4 r8 | }
-  } 
+  }
 }
 
 % clarinetInEb - dup of flute
 
 clarinetOne = \relative c''' {
   \key g \major
-  
+
 
   g4.->\ff gis-> | a4.-> ais-> |
   b8 r r b4->( a8) | g8 r r \acciaccatura { d'16 e } d8\p( cis c)
@@ -351,7 +359,7 @@ clarinetOne = \relative c''' {
     b8[ r b] b[ r b] | \acciaccatura c8 b( ais b) d4( b8) |
     a8[ r a] a[ r a] | \acciaccatura b8 a( gis a) fis'4( d8) |
     cis8-.[\f r cis-.] cis4.->~ | cis8[ r cis-.] cis4.->~ |
-    cis8 r r g4.->( 
+    cis8 r r g4.->(
   }
   \alternative {
     { fis8) r r \acciaccatura { d'16 e } d8\p( cis c) | }
@@ -379,15 +387,17 @@ clarinetOne = \relative c''' {
     c4 e'8( dis4 e8) | g4.( e) | f4. a4( f8) | e2. |
     r4 e8( dis4 e8) | g4.( e) | fis2.( | f!4) g,,8( fis4 g8) |
     c4 e'8( dis4 e8) | g4.( e) | f4. a4( f8) | e2. |
-    f4.( a) | g4.( e) | f2.( | 
+    f4.( a) | g4.( e) | f2.( |
   }
   \alternative {
     { e4) g,,8\p^"Soli"( fis4 g8) |  }
-    { e''8
+    {
+      e''8
       \ottava #1
       \set Staff.ottavation = #"8"
       e'8-.\< e-. e-. e-. e-.
-      \ottava #0 | }
+      \ottava #0 |
+    }
   }
   %mark D
   \repeat volta 2 {
@@ -421,19 +431,19 @@ clarinetOne = \relative c''' {
 
 clarinetTwo = \relative c'' {
   \key g \major
-  
+
   b4.->\ff d-> | c4.-> fis4->( e8) |
   d8 r r d4->( c8) | b8 r r r4 r8 |
-  
+
   %mark A
   \repeat volta 2 {
     g4.\p( fis | e4. d | c4. b | a4.~ a4) r8
     fis''8[ r fis] fis[ r fis] | \acciaccatura g8 fis( eis fis) b4( a8) |
     g8[ r g]( a[) r a]( | b4.~) b8 r r  |
-    g,4.( fis | e4. d) | 
+    g,4.( fis | e4. d) |
     fis'8[ r fis] fis[ r fis] | \acciaccatura g8 fis( eis fis) a4( fis8) |
     cis8-.\f d-. dis-. e4.->~ | e8 eis-. fis-. g4.->~ |
-    g8 r r cis,4.->( 
+    g8 r r cis,4.->(
   }
   \alternative {
     { d4) r8 r4 r8 | }
@@ -467,7 +477,7 @@ clarinetTwo = \relative c'' {
     { c4 g,8\p^"Soli"( fis4 g8) |  }
     { c'8 e8-.\< e-. e-. e-. e-. | }
   }
-  
+
   %mark D
   \repeat volta 2 {
     d8\ff r r r d d | c8 r r r c c |
@@ -493,19 +503,19 @@ clarinetTwo = \relative c'' {
 
 clarinetThree = \relative c'' {
   \key g \major
-  
+
   g4.->\ff b-> | c4.-> cis4.-> |
   d8 r r fis,4.->( | g8) r r r4 r8 |
-  
+
   %mark A
   \repeat volta 2 {
     g4.\p( fis | e4. d | c4. b | a4.~ a4) r8
     a'8[ r a] a[ r a] |  a8( gis a) d4( c8) |
     b8[ r b]( c[) r c]( | d4.~) d8 r r  |
-    g,4.( fis | e4. d) | 
+    g,4.( fis | e4. d) |
     a'8[ r a] a[ r a] | a( gis a) fis'4( d8) |
     a8-.[\f r a-.] a4.->~ | a8[ r a-.] a4.->~ |
-    a8 r r a4.->~ 
+    a8 r r a4.->~
   }
   \alternative {
     { a4 r8 r4 r8 | }
@@ -539,7 +549,7 @@ clarinetThree = \relative c'' {
     { c4 g,8\p^"Soli"( fis4 g8) |  }
     { c'8 e8-.\< e-. e-. e-. e-. | }
   }
-  
+
   %mark D
   \repeat volta 2 {
     b8\ff r r r b b | a8 r r r a a |
@@ -567,11 +577,13 @@ clarinetBass = \relative c'' {
   \key g \major
 
   g4.->\ff e-> | a4.-> fis->( | b8) r r d,4.->( | g8) r r r4. |
-  
+
   %mark A
   \repeat volta 2 {
-    \cPI { g\p d | g d | a' e | a g | fis d | fis d | g d | g d |
-	   g d | g d | a' a | a a | s } % skip at the end to get the last rest
+    \cPI {
+      g\p d | g d | a' e | a g | fis d | fis d | g d | g d |
+      g d | g d | a' a | a a | s
+    } % skip at the end to get the last rest
     a4.~\f a4 gis8 | g4.~ g4 fis8 | e8 r r a4.( |
   }
   \alternative {
@@ -582,8 +594,10 @@ clarinetBass = \relative c'' {
   \repeat volta 2 {
     \cPII { g\ff d' d, d' | g, d' d, d' |g, d' d, d' | } g,4 r8 d4 r8 |
     \cPII { g d' d, d' | g, d' d, d' | a d d, d' | } a4 r8 d,4 r8 |
-    \cPI { fis d | a' d, | a' d, | a' d, |
-	   a' d, | a' d, | g d | g d | s }
+    \cPI {
+      fis d | a' d, | a' d, | a' d, |
+      a' d, | a' d, | g d | g d | s
+    }
     %mark C
     \cPII { g d' d, d' | g, d' d, d' | g, d' d, d' | } g,4 r8 d4 r8 |
     \cPII {g d' d, d' | } g,4 r8 g4. | \cPI { c, c | c c | s }
@@ -621,12 +635,12 @@ clarinetBass = \relative c'' {
   \alternative {
     { c4 r8 r4 r8 |  }
     { c4 c16 c c4 r8 |  }
-  }  
+  }
 }
 
 saxAlto = \relative c'' {
   \key d \major
-  
+
   d4.->\ff dis-> | e4.-> eis->( | fis8) r r cis4.( | d4) r8 r4 r8 |
   %mark A
   \repeat volta 2 {
@@ -682,7 +696,7 @@ saxAlto = \relative c'' {
   \alternative {
     { g4 r8 r4 r8 | }
     { g4 d16 d d4 r8 | }
-  }  
+  }
 }
 
 saxTenor = \relative c'' {
@@ -694,7 +708,7 @@ saxTenor = \relative c'' {
     g'4.\p( fis | e4. d | c4. b | a4.~ a4) r8 |
     c2.~ | c2. | b2.~ | b4 r8 r4 r8 |
     g'4.( fis | e4. d) | d2.~ | d2. |
-    a4.~\f a4 aes8 | g4.~ g4 fis8 | e8 r r a4.->~ | 
+    a4.~\f a4 aes8 | g4.~ g4 fis8 | e8 r r a4.->~ |
   }
   \alternative {
     { a8 r r r4 r8 | }
@@ -710,7 +724,7 @@ saxTenor = \relative c'' {
     g4.-> fis-> | e4.-> d-> | b'8 r r b4.->~ | b8 d, e fis g a |
     g4.-> fis-> | e4.-> d-> | r8 e fis g a b | c2.-> |
     e2.-> | e2.-> | d8 r r d4.->~ | d4 d8 d4 d8 |
-    cis2.( | c!2.) | b2.~ | 
+    cis2.( | c!2.) | b2.~ |
   }
   \alternative {
     { b4 r8 r4 r8 | }
@@ -723,7 +737,7 @@ saxTenor = \relative c'' {
     e'4 r8 r4 r8 | r4 g,8 c4 e8 | f4. c4( d8) | e4 g,8( fis4 g8) |
     e'4 r8 r4 r8 | r4 g,8 c4 e8 | d4.( c | b4) g8( fis4 g8) |
     e'4 r8 r4 r8 | r4 g,8 c4 e8 | f4. c4( d8) | e4 d8 c b bes |
-    a4.( f') | e4.( c) | d4( a8) b4( g8) | 
+    a4.( f') | e4.( c) | d4( a8) b4( g8) |
   }
   \alternative {
     { c4 g8\p( fis4 g8) | }
@@ -744,19 +758,19 @@ saxTenor = \relative c'' {
   \alternative {
     { c4) r8 r4 r8 | }
     { c4\repeatTie e16 e e4 r8 | }
-  }  
+  }
 }
 
 saxBaritone = \relative c' {
   \key d \major
-  
+
   d4.->\ff b'-> | e,4.-> cis'-> | fis,4 r8 a4.->( | d8) r r r4 r8 |
   %mark A
   \repeat volta 2 {
     \cPI { d\p a | d a | e' b | e d | s }
     cis2.( | a2.) | \cPI { d a | d a | s }
     \cPI { d a | d a | s } e'2.~ | e2. |
-    e4.~\f e4 ees8 | d4.~ d4 cis8 | b8 r r e,4.( | 
+    e4.~\f e4 ees8 | d4.~ d4 cis8 | b8 r r e,4.( |
   }
   \alternative {
     { a8) r r r4 r8 | }
@@ -783,8 +797,10 @@ saxBaritone = \relative c' {
   \repeat volta 2 {
     \cPI { g, g | g g | g g | s } g4 d'8( cis4 d8) |
     \cPI { g, g | g g | a a | s } d 4 d8( cis4 d8) |
-    \cPI { g, g | g g | g g | g g |
-	   c c | d d | d d | s }
+    \cPI {
+      g, g | g g | g g | g g |
+      c c | d d | d d | s
+    }
   }
   \alternative {
     { g,4 d'8\p( cis4 d8) |  }
@@ -799,8 +815,10 @@ saxBaritone = \relative c' {
     %mark E
     \cPI { g,\fff g | g g | g g | s } g4 d'8( cis4 d8) |
     \cPI { g, g | g g | a a | s } d4 d8( cis4 d8) |
-    \cPI { g, g | g g | g g | g g |
-	   c c | d d | s } d2.( |
+    \cPI {
+      g, g | g g | g g | g g |
+      c c | d d | s
+    } d2.( |
   }
   \alternative {
     { g,4) r8 r4 r8 | }
@@ -860,7 +878,7 @@ trumpetOne = \relative c' {
     r8 g\fff g r g g | r8 g g r g g | r8 a a r a a | r8 g g g g g |
     r8 g g r g g | r8 g g r g g | fis2.( | f!8) f f f f f |
     r8 g g r g g | r8 g g r g g | r8 a a r a a | r8 g g g g g |
-    f4.-> a-> | g4.-> e-> | d2.( | 
+    f4.-> a-> | g4.-> e-> | d2.( |
   }
   \alternative {
     { c8) e-.\f\< e-. e-. e-. e-.\! | }
@@ -918,7 +936,7 @@ trumpetTwo = \relative c' {
     r8 e\fff e r e e | r8 e e r e e | r8 f f r f f | r8 e e e e e |
     r8 e e r e e | r8 e e r e e | d2.( | d8) d d d d d |
     r8 e e r e e | r8 e e r e e | r8 f f r f f | r8 e e e e e |
-    f4.-> a-> | g4.-> e-> | d2.( | 
+    f4.-> a-> | g4.-> e-> | d2.( |
   }
   \alternative {
     { c8) e-.\f\< e-. e-. e-. e-.\! | }
@@ -928,7 +946,7 @@ trumpetTwo = \relative c' {
 
 cornetSolo = \relative c'' {
   \key g \major
-  
+
   b4.->\ff d-> | c4.-> fis4->( e8) |
   d8 r r b'4->( a8) | g4 r8 \acciaccatura { d16 e } d8\p( cis c) |
   %mark A
@@ -994,7 +1012,7 @@ cornetSolo = \relative c'' {
 
 cornetOne = \relative c'' {
   \key g \major
-  
+
   g4.->\ff gis-> | a4.-> bes4.->(  |
   b!8) r r d4->( c8) | b4 r8 \acciaccatura { d16 e } d8\p( cis c) |
   %mark A
@@ -1197,7 +1215,7 @@ hornOne = \relative c'' {
     %mark C
     \repeat percent 3 { r8 c c r c c | } r8 c c c c c |
     \repeat percent 7 { r8 c c r c c | } r8 c c c c c |
-    \cPIV { c c | b b | c c | } 
+    \cPIV { c c | b b | c c | }
   }
   \alternative {
     { c4 r8 r4 r8 | }
@@ -1206,10 +1224,12 @@ hornOne = \relative c'' {
   %TRIO
   \key f \major
   \repeat volta 2 {
-    \cPII { a\p a a a | c c a a | bes bes bes bes | a a a a |
-	    a a a a | c c a a | b b b b | bes! bes bes bes |
-	    a a a a | c c a a | bes bes bes bes | a a a a |
-	    bes bes d d | c c a a | bes bes bes bes | }
+    \cPII {
+      a\p a a a | c c a a | bes bes bes bes | a a a a |
+      a a a a | c c a a | b b b b | bes! bes bes bes |
+      a a a a | c c a a | bes bes bes bes | a a a a |
+      bes bes d d | c c a a | bes bes bes bes |
+    }
   }
   \alternative {
     { a4 r8 r4 r8 | }
@@ -1230,7 +1250,7 @@ hornOne = \relative c'' {
   \alternative {
     { a4 r8 r4 r8 | }
     { a4 a16 a a4 r8 | }
-  } 
+  }
 }
 
 hornTwo = \relative c' {
@@ -1255,9 +1275,11 @@ hornTwo = \relative c' {
     \repeat percent 6 { r8 f f r f f | } r8 e e r e e | r8 e e e e e |
     %mark C
     \repeat percent 3 { r8 e e r e e | } r8 e e e e e |
-    \cPIV { e e | bes' bes | a a | a a |
-	   dis, dis | dis dis | e e | } r8 e e e e e |
-    \cPIV { fis fis | f! f | e e | } 
+    \cPIV {
+      e e | bes' bes | a a | a a |
+      dis, dis | dis dis | e e |
+    } r8 e e e e e |
+    \cPIV { fis fis | f! f | e e | }
   }
   \alternative {
     { e4 r8 r4 r8 | }
@@ -1266,8 +1288,8 @@ hornTwo = \relative c' {
   %TRIO
   \key f \major
   \repeat volta 2 {
-    \repeat percent 7 { f4\p f8 f4 f8 | } e4 e8 e4 e8 | 
-    \repeat percent 6 { f4 f8 f4 f8 | } e4 e8 e4 e8 | 
+    \repeat percent 7 { f4\p f8 f4 f8 | } e4 e8 e4 e8 |
+    \repeat percent 6 { f4 f8 f4 f8 | } e4 e8 e4 e8 |
   }
   \alternative {
     { f4 r8 r4 r8 | }
@@ -1288,7 +1310,7 @@ hornTwo = \relative c' {
   \alternative {
     { f4 r8 r4 r8 | }
     { f4 c16 c c4 r8 | }
-  } 
+  }
 }
 
 hornThree = \relative c'' {
@@ -1312,8 +1334,10 @@ hornThree = \relative c'' {
     \repeat percent 7 { r8 g g r g g | } r8 g g g g g |
     %mark C
     \repeat percent 3 { r8 g g r g g | } r8 g g g g g |
-    \cPIV { g g | e e | f f | f f |
-	    fis fis | fis fis | g g | } r8 g g g g g |
+    \cPIV {
+      g g | e e | f f | f f |
+      fis fis | fis fis | g g |
+    } r8 g g g g g |
     \cPIV { a a | g g | g g | }
   }
   \alternative {
@@ -1323,10 +1347,12 @@ hornThree = \relative c'' {
   %TRIO
   \key f \major
   \repeat volta 2 {
-    \cPII { c,\p c c c | c c c c | d d d d | c c c c |
-	    c c c c | c c c c | d d d d | c c c c |
-	    c c c c | c c c c | d d d d | c c c c |
-	    d d d d | c c c c | c c c c | }
+    \cPII {
+      c,\p c c c | c c c c | d d d d | c c c c |
+      c c c c | c c c c | d d d d | c c c c |
+      c c c c | c c c c | d d d d | c c c c |
+      d d d d | c c c c | c c c c |
+    }
   }
   \alternative {
     { c4 r8 r4 r8 | }
@@ -1347,7 +1373,7 @@ hornThree = \relative c'' {
   \alternative {
     { c4 r8 r4 r8 | }
     { c4 f16 f f4 r8 | }
-  } 
+  }
 }
 hornFour = \relative c' {
   \key c \major
@@ -1355,9 +1381,11 @@ hornFour = \relative c' {
   c4.->\ff e-> | d4.-> fis->( | g8) r r d4.->( | c8) r r r4 r8 |
   %mark A
   \repeat volta 2 {
-    \cPII { e\p e e e | e e e e | f f f f | f f f f |
-	    d d d d | d d d d | c c c c | c c c c |
-	    e e e e | e e e e | d d d d | d d d d | }
+    \cPII {
+      e\p e e e | e e e e | f f f f | f f f f |
+      d d d d | d d d d | c c c c | c c c c |
+      e e e e | e e e e | d d d d | d d d d |
+    }
     d4\f d8 d4.->~ | d4 d8 d4.->~ | d8 r r fis4.->( |
   }
   \alternative {
@@ -1371,8 +1399,10 @@ hornFour = \relative c' {
     \repeat percent 6 { r8 d d r d d | } r8 c c r8 c c | r8 c c c c c
     %mark C
     \repeat percent 3 { r8 c c r c c | } r8 c c c c c |
-    \cPIV { c c | e e | f f | f f |
-	    a a | a a | g g | } r8 g g g g g |
+    \cPIV {
+      c c | e e | f f | f f |
+      a a | a a | g g |
+    } r8 g g g g g |
     \cPIV { d d | d d | c c | }
   }
   \alternative {
@@ -1382,10 +1412,12 @@ hornFour = \relative c' {
   %TRIO
   \key f \major
   \repeat volta 2 {
-    \cPII { c\p c c c | c c c c | d d d d | c c c c |
-	    c c c c | c c c c | d d d d | c c c c |
-	    c c c c | c c c c | d d d d | c c c c |
-	    d d d d | c c c c | c c c c | }
+    \cPII {
+      c\p c c c | c c c c | d d d d | c c c c |
+      c c c c | c c c c | d d d d | c c c c |
+      c c c c | c c c c | d d d d | c c c c |
+      d d d d | c c c c | c c c c |
+    }
   }
   \alternative {
     { c4 r8 r4 r8 | }
@@ -1406,7 +1438,7 @@ hornFour = \relative c' {
   \alternative {
     { c4 r8 r4 r8 | }
     { c4 c16 c c4 r8 | }
-  } 
+  }
 }
 
 tromboneOne = \relative c' {
@@ -1443,10 +1475,14 @@ tromboneOne = \relative c' {
   %TRIO
   \key bes \major
   \repeat volta 2 {
-    \cPII { d\p d d d | d d d d | ees ees ees ees | d d d d |
-	    d d d d | d d d d | c c c c | } c4 r8 r4 r8 |
-    \cPII { d d d d | d d d d | ees ees ees ees | d d d d |
-	    ees ees ees ees | d d d d | ees ees ees ees | }
+    \cPII {
+      d\p d d d | d d d d | ees ees ees ees | d d d d |
+      d d d d | d d d d | c c c c |
+    } c4 r8 r4 r8 |
+    \cPII {
+      d d d d | d d d d | ees ees ees ees | d d d d |
+      ees ees ees ees | d d d d | ees ees ees ees |
+    }
   }
   \alternative {
     { d4 r8 r4 r8 | }
@@ -1467,7 +1503,7 @@ tromboneOne = \relative c' {
   \alternative {
     { d4) r8 r4 r8 | }
     { d4\repeatTie d16 d d4 r8 | }
-  } 
+  }
 }
 
 tromboneTwo = \relative c' {
@@ -1526,7 +1562,7 @@ tromboneTwo = \relative c' {
   \alternative {
     { bes4) r8 r4 r8 | }
     { bes4\repeatTie bes16 bes bes4 r8 | }
-  } 
+  }
 }
 
 tromboneThree = \relative c {
@@ -1535,10 +1571,12 @@ tromboneThree = \relative c {
 
   %mark A
   \repeat volta 2 {
-    \cPI { f\p c | f c | g' d | g f |
-	   e c | e c | f c | f c |
-	   f c | f c | g' g | g g | s }
-    g4.->~\f g4 fis8 | f!4.->~ f4 e8 | d8 r r g4.->( 
+    \cPI {
+      f\p c | f c | g' d | g f |
+      e c | e c | f c | f c |
+      f c | f c | g' g | g g | s
+    }
+    g4.->~\f g4 fis8 | f!4.->~ f4 e8 | d8 r r g4.->(
   }
   \alternative {
     { c,4) r8 r4 r8 | }
@@ -1567,7 +1605,7 @@ tromboneThree = \relative c {
     \cPI { bes bes | bes bes | c c | s } f4 f,8( e4 f8) |
     \repeat percent 4 { bes4 r8 bes4 r8 | }
     \cPI { ees ees | f f | f f | s }
-    
+
   }
   \alternative {
     { bes,4 f8\p( e4 f8) | }
@@ -1588,7 +1626,7 @@ tromboneThree = \relative c {
   \alternative {
     { bes,4) r8 r4 r8 | }
     { bes4\repeatTie bes16 bes bes4 r8 | }
-  } 
+  }
 }
 
 baritoneTC = \relative c'' {
@@ -1619,13 +1657,13 @@ baritoneTC = \relative c'' {
     g,4.-> fis-> | e4.-> d-> | e'4 d8 b4.->~ | b8 d, e fis g a |
     g4.-> fis-> | e4.-> d-> | r8 e fis g a b | c2.-> |
     g'4.-> cis,-> | fis4.-> e-> | e8 r r d4.->~ | d4 d,8 g4 b8 |
-    e2.( | fis2. | g4) e,8 d4 b8 | 
+    e2.( | fis2. | g4) e,8 d4 b8 |
   }
   \alternative {
     { g4 r8 r4 r8 | }
     { g4 g8\p(^"Solo" fis!4 g8) | }
   }
-  
+
   %Trio
   \key c \major
   \repeat volta 2 {
@@ -1655,17 +1693,19 @@ baritoneTC = \relative c'' {
     { c4 c16 c c4 r8 | }
   }
 }
-		    
+
 basses = \relative c, {
   \key f \major
-  
+
   f4.->\ff d-> | g4.-> e-> | a8 r r c,4.->( | f4) r8 r4 r8
   %mark A
   \repeat volta 2 {
-    \cPI { f\p c | f c | g' d | g f |
-	   e c | e c | f c | f c |
-	   f c | f c | g' g | g g | s }
-    g4.->~ g4 ges8 | f4.->~ f4 e8 | d8 r r g4.->( 
+    \cPI {
+      f\p c | f c | g' d | g f |
+      e c | e c | f c | f c |
+      f c | f c | g' g | g g | s
+    }
+    g4.->~ g4 ges8 | f4.->~ f4 e8 | d8 r r g4.->(
   }
   \alternative {
     { c,4) r8 r4 r8 | }
@@ -1678,7 +1718,7 @@ basses = \relative c, {
     \cPI { g' c, | g' c, | f c | f c | s }
     %mark C
     \repeat percent 5 { f4 r8 c4 r8 | } \cPI { f f | bes bes | bes bes | s }
-    \cPI { b b | b b | c c | c c | g g | c, c | s } f4 d'8 c4 a8 |    
+    \cPI { b b | b b | c c | c c | g g | c, c | s } f4 d'8 c4 a8 |
   }
   \alternative {
     { f4 r8 r4 r8 | }
@@ -1711,180 +1751,265 @@ basses = \relative c, {
   \alternative {
     { bes4 r8 r4 r8 | }
     { bes4 bes16 bes bes4 r8 |  }
-  } 
+  }
 }
 
 drumSnareBass = \drummode {
   \clef percussion
 
-  << sn4.:32
-     \\
-     bd4.\ff >>
-  
-  << sn4.:32
-     \\
-     bd4. >> |
-  << sn4.:32
-     \\
-     bd4. >>
-  << sn4.:32
-     \\
-     bd4. >> |
-  
-  << sn8
-     \\
-     bd8 >>
+  <<
+    sn4.:32
+    \\
+    bd4.\ff
+  >>
+
+  <<
+    sn4.:32
+    \\
+    bd4.
+  >> |
+  <<
+    sn4.:32
+    \\
+    bd4.
+  >>
+  <<
+    sn4.:32
+    \\
+    bd4.
+  >> |
+
+  <<
+    sn8
+    \\
+    bd8
+  >>
   r r
-  << { sn4.:32~ | sn8 }
-     \\
-     { bd4. | bd 8 } >>
+  <<
+    { sn4.:32~ | sn8 }
+    \\
+    { bd4. | bd 8 }
+  >>
   r r r4 r8
   %mark A
   \repeat volta 2 {
     \repeat percent 12 {
-      << { sn4 sn8 sn4 sn8 | }
-	 \\
-	 { bd4\p r8 bd4 r8 | } >>
+      <<
+        { sn4 sn8 sn4 sn8 | }
+        \\
+        { bd4\p r8 bd4 r8 | }
+      >>
     }
-    << { sn4 sn8 sn4.:32~ | sn4 sn8 sn4.:32~ | sn8 } 
-       \\
-       { bd4\f r8 r4 bd8 | bd4 r8 r4 bd8 | bd8 } >>
+    <<
+      { sn4 sn8 sn4.:32~ | sn4 sn8 sn4.:32~ | sn8 }
+      \\
+      { bd4\f r8 r4 bd8 | bd4 r8 r4 bd8 | bd8 }
+    >>
     r r
-    << { sn4.:32->~ | } 
-       \\
-       { bd4. | } >>
+    <<
+      { sn4.:32->~ | }
+      \\
+      { bd4. | }
+    >>
   }
   \alternative {
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
   }
   %mark B
   \repeat volta 2 {
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4\ff r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4\ff r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 7 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     %mark C
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 4 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
   }
   \alternative {
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
   }
   %TRIO
   \repeat volta 2 {
     \repeat percent 15 {
-      << { sn4 sn8 sn4 sn8 | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { sn4 sn8 sn4 sn8 | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
   }
   \alternative {
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
-    { << sn4
-	 \\
-	 bd4 >>
-      r8 r4 r8 | }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
+    {
+      <<
+        sn4
+        \\
+        bd4
+      >>
+      r8 r4 r8 |
+    }
   }
   %Mark D
   \repeat volta 2 {
     R2.*16 |
     %Mark E
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4\fff r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4\fff r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
-    << { r8 sn sn sn4.:8 | }
-       \\
-       { bd4 r8 r4 r8 | } >>
+    <<
+      { r8 sn sn sn4.:8 | }
+      \\
+      { bd4 r8 r4 r8 | }
+    >>
     \repeat percent 3 {
-      << { r8 sn sn r sn sn | }
-	 \\
-	 { bd4 r8 bd4 r8 | } >>
+      <<
+        { r8 sn sn r sn sn | }
+        \\
+        { bd4 r8 bd4 r8 | }
+      >>
     }
   }
   \alternative {
     { << sn4 \\ bd4 >> r8 r4 r8 | }
-    { << { sn4 sn16 sn sn4  }
-	 \\
-	 { bd4 r8 bd4 } >>
+    {
+      <<
+        { sn4 sn16 sn sn4  }
+        \\
+        { bd4 r8 bd4 }
+      >>
       r8 |
     }
   }
@@ -1892,7 +2017,7 @@ drumSnareBass = \drummode {
 
 percTimp = \relative c {
   \key f \major
-  
+
   R2.*2 | r4 r8 c4.:32\ff( | f,8) r r r4 r8
   %mark A
   \repeat volta 2 {
@@ -1913,8 +2038,10 @@ percTimp = \relative c {
     %mark C
     \repeat percent 3 { f,4 r8 c'4 r8 | } f,4 r8 r4 r8 |
     \cPI { f c' | f, f | f f | s } f4 r8 r4 r8 |
-    \cPI { f f | f f | c' c | c c |
-	   f, f | c' c | s } f,4 r8 f4 f8 |
+    \cPI {
+      f f | f f | c' c | c c |
+      f, f | c' c | s
+    } f,4 r8 f4 f8 |
   }
   \alternative {
     { f4 r8 r4 r8 | }
@@ -1938,12 +2065,12 @@ percTimp = \relative c {
   \alternative {
     { R2. | }
     { R2. | }
-  } 
+  }
 }
 
 percBells = \relative c' {
   \key f \major
-  
+
   R2.*4
   %mark A
   \repeat volta 2 {
@@ -1987,5 +2114,5 @@ percBells = \relative c' {
   \alternative {
     { bes4 r8 r4 r8 | }
     { bes4 r8 r4 r8 | }
-  } 
+  }
 }

@@ -22,4 +22,4 @@ la''4. ( sol''8 ) fa''4 mib'' |
 mib''4. re''8 do''4 fa'' |
 re''4. do''8 do''4. re''8 |
 sib'4. la'8 la'4. sol'8 |
-sol'2. 
+sol'2.

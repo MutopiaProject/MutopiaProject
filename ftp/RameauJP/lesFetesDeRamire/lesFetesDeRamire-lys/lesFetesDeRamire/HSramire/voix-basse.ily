@@ -18,4 +18,4 @@ sol4. si8 sol8. mi16 |
 la4 do'8 si do' re' |
 \appoggiatura do' si4. ( dod'8) re' sol |
 la4 ( la,2 )|
-re4 
+re4

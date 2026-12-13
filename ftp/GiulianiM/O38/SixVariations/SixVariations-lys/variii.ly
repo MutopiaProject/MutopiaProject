@@ -38,7 +38,7 @@ lowerVoice = \relative c {
   d4 a\rest d a\rest |
   e4 a\rest e a\rest |
   a4 a\rest a
-      % part 2
+  % part 2
   a4\rest |
   e4. gis8 e4. gis8 |
   a4 a\rest a a\rest |
@@ -59,22 +59,22 @@ lowerVoice = \relative c {
     <<
       \new Staff = "Guitar"
       <<
-	\set Staff.midiInstrument = #"acoustic guitar (nylon)"
-	\clef "treble_8"
-	\key a \major \numericTimeSignature
-	\mergeDifferentlyHeadedOn
-	\mergeDifferentlyDottedOn
-	\context Voice = "upperVoice" \upperVoice
-	\context Voice = "lowerVoice" \lowerVoice
+        \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+        \clef "treble_8"
+        \key a \major \numericTimeSignature
+        \mergeDifferentlyHeadedOn
+        \mergeDifferentlyDottedOn
+        \context Voice = "upperVoice" \upperVoice
+        \context Voice = "lowerVoice" \lowerVoice
       >>
-%{
+      %{
       \new TabStaff = "guitar tab"
       <<
 	\clef moderntab
 	\context TabVoice = "upperVoice" \upperVoice
 	\context TabVoice = "lowerVoice" \lowerVoice
       >>
-%}
+      %}
     >>
     \layout {
       % remove string numberings since we have developed a tablature
@@ -83,12 +83,12 @@ lowerVoice = \relative c {
     \midi {
       % don't double up if using tabs
       \context {
-	\TabStaff
-	\remove "Staff_performer"
+        \TabStaff
+        \remove "Staff_performer"
       }
       \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 110 4)
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 110 4)
       }
     }
   }

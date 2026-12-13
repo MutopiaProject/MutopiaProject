@@ -102,4 +102,3 @@ instrument = "Piano"
   >>
   \midi { }
 }
-

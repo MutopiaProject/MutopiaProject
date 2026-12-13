@@ -36,4 +36,4 @@ re''4. dod''8 si'8. mi''16 |
 mi''4 la''8. ( sol''16 ) fad''8. ( mi''16 )|
 sol''2 fad''8. mi''16 |
 fad''4 ( mi''2 )|
-re''4 
+re''4

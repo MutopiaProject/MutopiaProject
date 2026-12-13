@@ -11,7 +11,7 @@
     s2 s8 s4.^\markup \scenic "(va per abbracciarla.)" s2
     s2 s1 s2.
     s4 s1*3
-    s4 
+    s4
     \once \override TextScript #'padding = #2
     s8^\markup \scenic "(si vuol accostar di nuovo.)" s8 s2 s4
     s2.

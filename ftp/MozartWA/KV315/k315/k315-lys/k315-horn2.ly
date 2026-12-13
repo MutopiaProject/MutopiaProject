@@ -8,7 +8,7 @@
 \score {
   \new Staff \with {
     midiInstrument = #"french horn"
-	instrumentName = \markup {
+    instrumentName = \markup {
       \center-column { "Corno II" "in C" }
     }
   } <<

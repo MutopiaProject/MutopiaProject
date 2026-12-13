@@ -55,4 +55,4 @@ sol2 sol4 sol4. sol8 fa4 |
 mi4. re8 do4 fa, sol,2 |
 do4. re8 mi4 fa sol2 |
 do'4 la re' sib do'2 |
-fa2. ~ fa4. 
+fa2. ~ fa4.

@@ -1,7 +1,7 @@
 #(set-global-staff-size 20)
 
 \header {
-  title = "Sinfonia 12" 
+  title = "Sinfonia 12"
   composer = "Johann Sebastian Bach"
   opus = "BWV 798"
   mutopiatitle = "Sinfonia 12"
@@ -15,8 +15,8 @@
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2001-12-30"
 
- footer = "Mutopia-2008/06/15-144"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/06/15-144"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.11.46"
@@ -31,7 +31,7 @@ td = \tieDown
 tb = \tieNeutral
 
 
-% explicit staff change 
+% explicit staff change
 su = { \change Staff = up}
 sd = { \change Staff = down}
 
@@ -66,7 +66,7 @@ melone =  \relative c'' {
   % bars 13-15
   gis8 gis16 a b8 a16 gis a8 ais16 bis cis8 bis16 ais |
   bis8 bis16 cis dis8 cis16 bis cis8 gis16 a! b8 a16 gis |
-  a fis gis a b cis d e! d8. d16 cis8. cis16 | 
+  a fis gis a b cis d e! d8. d16 cis8. cis16 |
 
   % bars 16-18
   b8 a gis4 fis8 cis' fis4 ~ |
@@ -97,8 +97,8 @@ melone =  \relative c'' {
 
 meltwo =  \relative c' {
   % bars 1-3
-   R1 |
-   R1 |
+  R1 |
+  R1 |
   e8 dis16 e fis8 e16 dis e4 ~ e16 fis dis e |
 
   % bars 4-6
@@ -124,11 +124,11 @@ meltwo =  \relative c' {
   % bars 16-18
   eis fis4 eis8 fis4. a8 |
   \once \override Tie #'staff-position = #-1.0
-  d4 ~ d8 b 
+  d4 ~ d8 b
   \once \override Tie #'staff-position = #-0.0
-  e4 ~ e8 cis 
+  e4 ~ e8 cis
   \once \override Tie #'staff-position = #-0.0
-  fis2 ~ fis8 b,16 cis d8 cis16 b  
+  fis2 ~ fis8 b,16 cis d8 cis16 b
 
   % bars 19-21
   cis8 cis16 dis e8 dis16 cis dis8 dis16 e fis8 e16 dis |
@@ -182,7 +182,7 @@ melthree =  \relative c' {
   gis cis, a' cis, b' cis, cis' b a b cis b a gis fis e! |
   b' cis d cis b a gis fis cis' d e d cis b a gis  |
   dis' e fis e dis cis b a e'2 ~ |
-  
+
   % bars 19-21
   e1 ~ |
   e16 cis b a gis fis e d! cis a' d, a' e a cis, a'  |
@@ -207,28 +207,29 @@ melthree =  \relative c' {
 
 
 \score {
-\context PianoStaff
+  \context PianoStaff
 
-<<
-  \override Score.TimeSignature   #'style = #'C
-  \context Staff = "up"   <<
-    \override Staff.NoteCollision   #'merge-differently-dotted = ##t
-    \time 4/4 \key a \major \clef G 
-    \context Voice = VA { \voiceOne \melone }
-    \context Voice = VB { \voiceTwo \meltwo }>>
+  <<
+    \override Score.TimeSignature   #'style = #'C
+    \context Staff = "up"   <<
+      \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+      \time 4/4 \key a \major \clef G
+      \context Voice = VA { \voiceOne \melone }
+      \context Voice = VB { \voiceTwo \meltwo }
+    >>
 
-  \context Staff = "down" <<
-    \time 4/4 \key a \major \clef F \melthree>>
->>
+    \context Staff = "down" <<
+      \time 4/4 \key a \major \clef F \melthree
+    >>
+  >>
 
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
     }
+  }
 
 
-\layout {}
+  \layout {}
 }
-

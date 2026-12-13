@@ -20,51 +20,53 @@
 \include "spring-header.ly"
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaSpringOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaSpringOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaSpringTwo
-	>>
-% end
->>
-	\layout {
-		% seems to need both to make cello mmrest fill line
-		ragged-last = ##f
-		ragged-right = ##f
-	}
-	\header { piece = "Largo" }
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaSpringTwo
+    >>
+    % end
+  >>
+  \layout {
+    % seems to need both to make cello mmrest fill line
+    ragged-last = ##f
+    ragged-right = ##f
+  }
+  \header { piece = "Largo" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=viola
-	\context Staff = "viola" <<
-		\set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
-		\set Staff.midiInstrument = "viola"
-		\AltoViolaSpringThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=viola
+    \context Staff = "viola" <<
+      \set Staff.instrumentName = \markup { \column { "Alto" "Viola" } }
+      \set Staff.midiInstrument = "viola"
+      \AltoViolaSpringThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Danza Pastorale" }
+  \header { piece = "Danza Pastorale" }
 }
-

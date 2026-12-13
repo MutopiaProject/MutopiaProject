@@ -8,7 +8,7 @@ global = \includeNotes #"global"
     \clef alto
     \includeNotes #"viola"
   >>
-  \header { 
+  \header {
     opus = "Aria. Sesto: Cara speme, questo core tu cominci a lusingar"
   }
   \layout { indent = \smallindent }

@@ -8,7 +8,7 @@ instrument = "Oboe"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\oboiStaff 
-	\layout {}
-	\include "coriolan-midi.ly"
+  \oboiStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

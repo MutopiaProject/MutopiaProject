@@ -124,7 +124,7 @@
 \markup \column {
   \personnage "Maître à danser."
   \texte \justify {
-    Un chapeau, monsieur, s'il vous plaît. 
+    Un chapeau, monsieur, s'il vous plaît.
   }
 }
 

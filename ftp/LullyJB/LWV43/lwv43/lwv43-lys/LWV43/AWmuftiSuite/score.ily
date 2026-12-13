@@ -5,8 +5,8 @@
       \context Voice <<
         \scoreInit \global \clef bass
         \hideNotes \notemode {
-          sol8 sol8 sol8 sol8 sol2 
-          sol8 sol8 sol8 sol8 sol2 
+          sol8 sol8 sol8 sol8 sol2
+          sol8 sol8 sol8 sol8 sol2
           sol8 sol8 sol8 sol8 sol2 |
           sol8 sol8 sol8 sol8 sol2 |
           %% 5
@@ -34,18 +34,18 @@
       >>
       \new Lyrics {
         \override LyricText #'self-alignment-X = #LEFT
-        \includeLyrics "mufti-paroles" 
+        \includeLyrics "mufti-paroles"
       }
     >>
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixHauteContre \includeNotes "haute-contre"
     >>  \includeLyrics "paroles"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixTaille \includeNotes "taille1"
     >>  \includeLyrics "paroles"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixTaille \includeNotes "taille2"
     >>  \includeLyrics "paroles"

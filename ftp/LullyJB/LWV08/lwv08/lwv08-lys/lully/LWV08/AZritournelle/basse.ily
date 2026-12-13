@@ -20,4 +20,4 @@ sol2. |
 fad2. |
 sol4 sol,2 |
 fad,2. |
-sol,2 
+sol,2

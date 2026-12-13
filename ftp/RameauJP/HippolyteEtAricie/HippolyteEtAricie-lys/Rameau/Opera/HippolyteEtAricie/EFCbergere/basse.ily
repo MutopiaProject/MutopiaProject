@@ -38,4 +38,4 @@ la,2 la,4 |
 mi4. ( fad8 ) sol4 |
 fad4. fad8 sold4 |
 la2 fad4 |
-si 
+si

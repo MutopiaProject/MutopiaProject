@@ -4,11 +4,11 @@
 includeFile = "flautoI.ily"
 
 \header {
-	instrument = "Flauto I"
+  instrument = "Flauto I"
 }
 
 \layout {
-	\compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "notes2.ily"

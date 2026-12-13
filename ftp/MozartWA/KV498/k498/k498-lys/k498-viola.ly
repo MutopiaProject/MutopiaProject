@@ -3,80 +3,80 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Viola"
+  instrument = "Viola"
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "viola-i.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\markingsI
+    \markingsI
 
-	\violaFirstMov
-    >>
+    \violaFirstMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 70
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
 \include "viola-ii.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\markingsII
+    \markingsII
 
-	\violaSecondMov
-    >>
+    \violaSecondMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
 \include "viola-iii.ily"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber   #'padding = #3
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \override Score.BarNumber   #'padding = #3
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\markingsIII
+    \markingsIII
 
-	\violaThirdMov
-    >>
+    \violaThirdMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

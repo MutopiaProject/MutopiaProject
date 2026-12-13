@@ -7,17 +7,19 @@ IISharedA =  \relative c'' {
   \partial 8 b8 |
   %1 page 14
   e e ~ \times 4/6 {e16 b' a gis fis eis} \times 2/3 {fis eis fis} fis8 ~
-    \times 4/6 {fis16 a gis fis e dis} |
+  \times 4/6 {fis16 a gis fis e dis} |
   \times 2/3 {e dis e} e8 ~ \times 4/6 {e16 e fis gis fis e}
-    \times 2/3 {fis dis b} b8 ~ \times 4/6 {b16 fis' gis a gis fis} |
+  \times 2/3 {fis dis b} b8 ~ \times 4/6 {b16 fis' gis a gis fis} |
   \times 2/3 {gis16 fis e} e8 r b'16. b32
-    \grace {a16[ b]} cis16. b32 a16. gis32 fis8 e |
+  \grace {a16[ b]} cis16. b32 a16. gis32 fis8 e |
 }
 %m+1
 IISharedB =  \relative c'' {
   %4
-  e dis ~ \times 4/6 {dis16 fis gis a gis fis
-    gis b b e, gis gis fis a a dis, fis fis} |
+  e dis ~ \times 4/6 {
+    dis16 fis gis a gis fis
+    gis b b e, gis gis fis a a dis, fis fis
+  } |
 }
 %m+1+2
 IISharedC =  \relative c'' {
@@ -27,7 +29,7 @@ IISharedC =  \relative c'' {
 }
 %1+2
 IISharedD =  \relative c'' {
-   b8[ e, fis fis] |
+  b8[ e, fis fis] |
   %12 page 16 Note: "b b~" was "b b" in manuscript
   b b~ \times 4/6 {b16 fis' e dis cis b} \times 2/3 {cis e dis} cis8 ~
 }
@@ -36,7 +38,7 @@ IISharedE =  \relative c'' {
   \times 4/6 {cis16 e dis cis b ais} |
   %13 page 16
   \times 2/3 {b16 ais b} b8 ~ \times 4/6 {b16 b cis dis cis b}
-    \times 2/3 {cis ais fis} fis8 ~ \times 4/6 {fis16 cis' dis e dis cis} |
+  \times 2/3 {cis ais fis} fis8 ~ \times 4/6 {fis16 cis' dis e dis cis} |
   \times 2/3 {dis16 cis b} b8 r fis'16. fis32 \grace {e16[ fis]} gis16. fis32 e16. dis32 cis8 b |
 }
 %m+1
@@ -58,15 +60,17 @@ IISharedG =  \relative c'' {
 IISharedH =  \relative c'' {
   %23 page 18
   \times 4/6 {e16 b' a gis fis eis} \times 2/3 {fis eis fis} fis8 ~
-    \times 4/6 {fis16 a gis fis e dis} |
+  \times 4/6 {fis16 a gis fis e dis} |
   \times 2/3 {e16 dis e} e8 ~ \times 4/6 {e16 e fis gis fis e}
-    \times 2/3 {dis fis b} b,8 ~
+  \times 2/3 {dis fis b} b,8 ~
 }
 %m+1
 IISharedI =  \relative c'' {
-  \times 4/6 {b16 fis' gis a gis fis |
-  %24
-  gis b b e, gis gis fis a a dis, fis fis}
+  \times 4/6 {
+    b16 fis' gis a gis fis |
+    %24
+    gis b b e, gis gis fis a a dis, fis fis
+  }
 }
 %m+1+2
 IISharedJ =  \relative c'' {

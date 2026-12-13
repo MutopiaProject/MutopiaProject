@@ -6,9 +6,9 @@ global = \includeNotes #"global"
     \lyricStaff \markup "Sesto." <<
       \includePageTweaks
       \keepWithTag #'() \global
-      \sesto \includeNotes #"sesto" 
+      \sesto \includeNotes #"sesto"
     >>
-    \includeLyrics #"sesto-lyrics" 
+    \includeLyrics #"sesto-lyrics"
     \instrStaff \markup "" <<
       \keepWithTag #'() \global
       \clef bass

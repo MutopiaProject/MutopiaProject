@@ -18,4 +18,4 @@ dod''4 \appoggiatura si'8 la'4 re''4. la'8 |
 si'4 ( la'8 ) r re''4. dod''8 |
 si'4 ( la'8 ) r re''4. mi''8 |
 mi''4 ( fad''8 ) sol'' mi''4. re''8 |
-re''2 
+re''2

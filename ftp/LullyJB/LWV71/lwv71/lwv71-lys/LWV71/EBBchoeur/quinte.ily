@@ -21,4 +21,4 @@ R1.*3 |
 
 r4 r4 do'4 do'4. do'8 si8 do'8 |
 do'4 re'4 re'4 do'4 re'4 sol4 |
-sol2 
+sol2

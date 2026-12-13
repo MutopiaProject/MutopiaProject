@@ -17,9 +17,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2016/12/31-475"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-475"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 scherzino = {
@@ -51,13 +51,13 @@ highVoice = \relative c''' {
   \tempo "Vivo, leggiero."
   \scherzino
   | \acciaccatura { d8 } <f, a c>8 [ \pp \staffDown <f, a c> \staffUp
-    \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
+  \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
   | \acciaccatura { d''8 } <f, a c>8 \staffDown <f, a c> \staffUp
-    <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
+  <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
   | \acciaccatura { d'8 } <f, a c>8 [ \staffDown <f, a c> \staffUp
-    \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
+  \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
   | \acciaccatura { d''8 } <f, a c>8 [ \staffDown <f, a c> \staffUp
-    <df' f af> \staffDown <af b> ] \staffUp
+  <df' f af> \staffDown <af b> ] \staffUp
   | r8 \acciaccatura { fs8 } <e g> r \acciaccatura { a8 } <g bf>
   | r8 \acciaccatura { b8 } <af c> r \acciaccatura { d8 } <c ef>
   | r8 \acciaccatura { f8 } <ef gf> r \acciaccatura { a8 } <gf bf>
@@ -65,62 +65,62 @@ highVoice = \relative c''' {
   \barNumberCheck #8
   | r8 \acciaccatura { d'8 } <g, bf ef> r \acciaccatura { a'8 } <c, e g>
   | \acciaccatura { d8 } <f, a c>8 [ \staffDown <f, a c> \staffUp
-    \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
+  \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
   | \acciaccatura { d''8 } <f, a c>8 \staffDown <f, a c> \staffUp
-    \acciaccatura { c''8 } <f, af b> \acciaccatura { d'8 } <f, a c>
+  \acciaccatura { c''8 } <f, af b> \acciaccatura { d'8 } <f, a c>
   | \acciaccatura { d'8 } <f, a c>8 [ \staffDown <f, a c> \staffUp
-    \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
+  \acciaccatura { c''8 } <f, af b> \staffDown <f, af df> ] \staffUp
   | \acciaccatura { d''8 } <f, a c>8 [ \staffDown <f, a c> \staffUp
-    <df' f af> \staffDown <af b> ] \staffUp
+  <df' f af> \staffDown <af b> ] \staffUp
   | r8 \acciaccatura { bf8 } <af cf> r \acciaccatura { c8 } <a df>
   | r8 \acciaccatura { ef'8 } <df ff> r \acciaccatura { f8 } <d gf>
   | r8 \acciaccatura { c8 } <bf df> r \acciaccatura { d8 }  <b ef>
-  
+
   \barNumberCheck #16
   | r8 \acciaccatura { e8 } <df f> r \acciaccatura { g8 } <e gs>
   | \acciaccatura { a'8 } <gf bf>8 \mf r \acciaccatura { gs8 } <f a> r
   | \acciaccatura { as,8 } <a b>8 _\cres r \acciaccatura { b8 } <g c> r
   | \acciaccatura { e'8 } <df f>8 r \acciaccatura { cs8 } <bf d> r
   | \acciaccatura { e,8 } <df f>8 r \acciaccatura { fs8 } <e g> r
-  | s2 
-  | s2 
+  | s2
+  | s2
 }
 
 highVoiceMidi = \relative c''' {
-  | \acciaccatura { d8 } <f, a c>8 [   <f, a c> 
-    \acciaccatura { c''8 } <f, af b>  <f, af df> ] 
-  | \acciaccatura { d''8 } <f, a c>8  <f, a c> 
-    <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
-  | \acciaccatura { d'8 } <f, a c>8 [  <f, a c> 
-    \acciaccatura { c''8 } <f, af b>  <f, af df> ] 
-  | \acciaccatura { d''8 } <f, a c>8 [  <f, a c> 
-    <df' f af>  <af b> ] 
+  | \acciaccatura { d8 } <f, a c>8 [   <f, a c>
+  \acciaccatura { c''8 } <f, af b>  <f, af df> ]
+  | \acciaccatura { d''8 } <f, a c>8  <f, a c>
+  <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
+  | \acciaccatura { d'8 } <f, a c>8 [  <f, a c>
+  \acciaccatura { c''8 } <f, af b>  <f, af df> ]
+  | \acciaccatura { d''8 } <f, a c>8 [  <f, a c>
+  <df' f af>  <af b> ]
   | r8 \acciaccatura { fs8 } <e g> r \acciaccatura { a8 } <g bf>
   | r8 \acciaccatura { b8 } <af c> r \acciaccatura { d8 } <c ef>
   | r8 \acciaccatura { f8 } <ef gf> r \acciaccatura { a8 } <gf bf>
 
   % bar 8
   | r8 \acciaccatura { d'8 } <g, bf ef> r \acciaccatura { a'8 } <c, e g>
-  | \acciaccatura { d8 } <f, a c>8 [  <f, a c> 
-    \acciaccatura { c''8 } <f, af b>  <f, af df> ] 
-  | \acciaccatura { d''8 } <f, a c>8  <f, a c> 
-    <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
-  | \acciaccatura { d'8 } <f, a c>8 [  <f, a c> 
-    \acciaccatura { c''8 } <f, af b>  <f, af df> ] 
-  | \acciaccatura { d''8 } <f, a c>8 [  <f, a c> 
-    <df' f af>  <af b> ] 
+  | \acciaccatura { d8 } <f, a c>8 [  <f, a c>
+  \acciaccatura { c''8 } <f, af b>  <f, af df> ]
+  | \acciaccatura { d''8 } <f, a c>8  <f, a c>
+  <df' f af> [ \acciaccatura { d'8 } <f, a c> ]
+  | \acciaccatura { d'8 } <f, a c>8 [  <f, a c>
+  \acciaccatura { c''8 } <f, af b>  <f, af df> ]
+  | \acciaccatura { d''8 } <f, a c>8 [  <f, a c>
+  <df' f af>  <af b> ]
   | r8 \acciaccatura { bf8 } <af cf> r \acciaccatura { c8 } <a df>
   | r8 \acciaccatura { ef'8 } <df ff> r \acciaccatura { f8 } <d gf>
   | r8 \acciaccatura { c8 } <bf df> r \acciaccatura { d8 }  <b ef>
-  
+
   % bar 16
   | r8 \acciaccatura { e8 } <df f> r \acciaccatura { g8 } <e gs>
   | \acciaccatura { a'8 } <gf bf>8 \mf r \acciaccatura { gs8 } <f a> r
   | \acciaccatura { as,8 } <a b>8 _\cres r \acciaccatura { b8 } <g c> r
   | \acciaccatura { e'8 } <df f>8 r \acciaccatura { cs8 } <bf d> r
   | \acciaccatura { e,8 } <df f>8 r \acciaccatura { fs8 } <e g> r
-  | s2 
-  | s2 
+  | s2
+  | s2
 }
 
 lowVoice = \relative c'' {
@@ -145,14 +145,16 @@ lowVoice = \relative c'' {
   | c,8 [ e df f ]
   | ds [ fs e g ]
   | f [ a gf bf ]
-  << { af [ b bf ( c  ] 
-       \oneVoice
-       | \staffUp df'2 ) ~ \f \fermata
-       | df8 r \acciaccatura { c8 } c,8 \sf r \break
-     } \\ {
-       \oneVoice
-       | s2 | R2 \fermataMarkup | R2
-     }
+  <<
+    {
+      af [ b bf ( c  ]
+      \oneVoice
+      | \staffUp df'2 ) ~ \f \fermata
+      | df8 r \acciaccatura { c8 } c,8 \sf r \break
+    } \\ {
+      \oneVoice
+      | s2 | R2 \fermataMarkup | R2
+    }
   >>
 }
 
@@ -178,14 +180,16 @@ lowVoiceMidi = \relative c'' {
   | c,8 [ e df f ]
   | d [ fs e g ]
   | f [ a gf bf ]
-  << { af [ b bf ( c  ] 
-       \oneVoice
-       | df'2 ) ~ 
-       | df8 r \acciaccatura { c8 } c,8 \sf r \break
-     } \\ {
-       \oneVoice
-       | s2 | R2 \fermataMarkup | R2
-     }
+  <<
+    {
+      af [ b bf ( c  ]
+      \oneVoice
+      | df'2 ) ~
+      | df8 r \acciaccatura { c8 } c,8 \sf r \break
+    } \\ {
+      \oneVoice
+      | s2 | R2 \fermataMarkup | R2
+    }
   >>
 }
 
@@ -195,10 +199,10 @@ highVoiceTwo = \relative c''' {
   \override TrillSpanner.Y-extent = #'( -2 . 0 )
   \override TrillSpanner.bound-details.right.padding = 1.9
   | f2 \startTrillSpan \ppp
-  | d2 \startTrillSpan 
+  | d2 \startTrillSpan
   | c4 \startTrillSpan d \startTrillSpan
   | c4 \startTrillSpan b \startTrillSpan ^\markup { \sharp }
-  | c2 \startTrillSpan 
+  | c2 \startTrillSpan
   | b2 \startTrillSpan ^\markup { \sharp }
   | a2 \startTrillSpan ^\markup { \natural }
   | f2 \startTrillSpan \break
@@ -216,7 +220,7 @@ highVoiceTwoMidi = \relative c''' {
 }
 
 upperMiddleTwo = \relative c''' {
-  | d2 
+  | d2
   | b2
   | a4 b
   | a4 f
@@ -231,16 +235,16 @@ lowerMiddleTwo = \relative c' {
 }
 
 lowVoiceTwoA = \relative c {
-  | f2 ~ f 
-  | f2 ~ f 
-  | f2 ~ f 
+  | f2 ~ f
+  | f2 ~ f
+  | f2 ~ f
   | f2 ~ f
 }
 
 lowVoiceTwoB = \relative c {
-  | f4 a gs b 
+  | f4 a gs b
   | f4 b a gs
-  | f4 a gs b 
+  | f4 a gs b
   | f4 b a gs
 }
 
@@ -248,7 +252,7 @@ highVoiceThree = \relative c''' {
   | \acciaccatura { f8 } df8-> ( c ) r c
   | \acciaccatura { c8 } b8-> ( af ) r af
   | \acciaccatura { f'8 } a,8-> ( c ) r c
-  | \acciaccatura { c8 } f8-> ( af, ) r df 
+  | \acciaccatura { c8 } f8-> ( af, ) r df
   | \acciaccatura { f8 } a,-> ( bf ) r bf
   | \acciaccatura { f'8 } a,-> ( bf ) r c
   | \acciaccatura { f8 } a,-> ( bf ) r bf
@@ -272,9 +276,9 @@ lowVoiceThree = \relative c {
   | f4 ef'
   | df4 b
   | f4 bf
-  | df4 c 
-  | f,4 df' 
-  | c4 a 
+  | df4 c
+  | f,4 df'
+  | c4 a
 }
 
 global = {

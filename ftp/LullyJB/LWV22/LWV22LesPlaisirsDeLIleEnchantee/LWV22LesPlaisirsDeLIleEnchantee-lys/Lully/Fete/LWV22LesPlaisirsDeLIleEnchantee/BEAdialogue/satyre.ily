@@ -13,4 +13,3 @@ r2 sol4. sol8 |
 R1 |
 r2 sol4. sol8 |
 R1 |
-

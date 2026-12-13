@@ -7,7 +7,7 @@ s4
 s2.
 s1*4
 s1
-s1*5 
+s1*5
 \set Score.measureLength = #(ly:make-moment 5 4)
 s2.
 s2

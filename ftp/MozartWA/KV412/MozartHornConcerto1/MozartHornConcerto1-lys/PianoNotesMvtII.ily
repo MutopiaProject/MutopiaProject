@@ -152,7 +152,7 @@ pianoMvtIIRight = \relative c''
   >> <a' cis,>16 a'-. gis-. a-. b-. cis-. |
   d-. cis-. d-. a-. fis-. d-. a-. a'-. gis-. a-. b-. cis-. |
   d-. cis-. d-. a-. fis-. d-. <a' a,>4 r8 |
-  
+
   %L
   r8 <a fis>16( <gis eis> <a fis> <gis eis>) <a fis>8-. r r |
   r8 <fis d>16( <eis cis> <fis d> <eis cis>) <fis d>8-. r r |
@@ -260,7 +260,7 @@ pianoMvtIILeft = \relative c
   d4. b gis4 e8 a4) a,8 |
   \threex <e' a cis> <e gis d'> \twox <e e'> |
   <a e'> \repeat unfold 5 a,8 |
-  
+
   %I
   \repeat unfold 9 a d4 c8 |
   bes4. g4( gis8) |
@@ -439,4 +439,3 @@ pianoMvtIIDynamics =
 pianoMvtIIPedals =
 {
 }
-

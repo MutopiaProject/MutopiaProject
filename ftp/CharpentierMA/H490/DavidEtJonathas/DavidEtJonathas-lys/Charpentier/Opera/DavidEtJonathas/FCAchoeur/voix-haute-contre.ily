@@ -16,4 +16,4 @@ la' la' fa' |
 mi' mi' la' |
 sol'2. |
 mi'2 r4 |
-R2.*2 
+R2.*2

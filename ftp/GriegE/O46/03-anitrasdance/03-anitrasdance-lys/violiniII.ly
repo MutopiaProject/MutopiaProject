@@ -12,24 +12,32 @@ taggedViolinitwo =  \relative c''' {
   \once \override Script #'outside-staff-priority = #100
   \once \override TextScript #'outside-staff-priority = #500
 
-  \tag #'violinitwoI { b2.\pp\fermata^"divisi" ~
-                       b4 }
+  \tag #'violinitwoI {
+    b2.\pp\fermata^"divisi" ~
+    b4
+  }
 
-  \tag #'violinitwoII { e,2. ~
-                        e4}
+  \tag #'violinitwoII {
+    e,2. ~
+    e4
+  }
 
   r\fermata r
 
 
-  \tag #'violinitwoI { r c,\p^"pizz." d
-                       r e f
-                       r e d
-                       r c b }
+  \tag #'violinitwoI {
+    r c,\p^"pizz." d
+    r e f
+    r e d
+    r c b
+  }
 
-  \tag #'violinitwoII { r a b
-                        r c d
-                        r c b
-                        r a gis }
+  \tag #'violinitwoII {
+    r a b
+    r c d
+    r c b
+    r a gis
+  }
 
 
   % volta (1)
@@ -50,7 +58,8 @@ taggedViolinitwo =  \relative c''' {
       b' r b'
       b,\< r b'\!
       b,\> r b'\!
-      b, r b' }
+      b, r b'
+    }
 
     \tag #'violinitwoII {
       r4 a,, b
@@ -150,7 +159,8 @@ taggedViolinitwo =  \relative c''' {
 
       e,\< r e'\!
       e,\> r e'\!
-      e, r e' }
+      e, r e'
+    }
 
     \tag #'violinitwoII {
       r d,, e
@@ -208,20 +218,24 @@ taggedViolinitwo =  \relative c''' {
 
     a,8 gis\< a b c d\!
     e\> a e d\! c b
-    a\< b c d\! e4\f^\accent }
+    a\< b c d\! e4\f^\accent
+  }
   \alternative {
     { a4^\accent r r }
-    { a4^\accent r r R2.
+    {
+      a4^\accent r r R2.
 
-     % should say "arco" here.
+      % should say "arco" here.
 
       \tag #'violinitwoI
-      { \once \override Script #'outside-staff-priority = #100
+      {
+        \once \override Script #'outside-staff-priority = #100
         \once \override TextScript #'outside-staff-priority = #500
         %\override TextScript.extra-offset = #'(-10 . -5)
         e2.\pp\fermata
         ^"divisi"
-        ~ e4 r r }
+        ~ e4 r r
+      }
 
       \tag #'violinitwoII
       { a,2. ~ a4 r r }

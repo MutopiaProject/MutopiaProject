@@ -15,25 +15,25 @@ Instrument = "Violin I"
 
   \header {piece = "Maestoso" opus = "Gimo 153"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 66
-    }
+  }
 
 
 }
 
 \score {
   \context Staff = VlnI <<
-     \IIVlnI
+    \IIVlnI
   >>
 
   \header {piece = "Larghetto"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 66
-    }
+  }
 
 
 }
@@ -44,10 +44,10 @@ Instrument = "Violin I"
   >>
   \header {piece = "Allegro"}
   \layout {}
-  
+
   \midi {
     \tempo 4. = 36
-    }
+  }
 
 
 }

@@ -22,4 +22,4 @@ mi'4 la'4 la'8. si'16 do''8. re''16 |
 mi''4 do''2 do''4 |
 do''4. si'8 la'4. la'8 |
 si'4 do''8. re''16 si'4. do''8 |
-do''2. 
+do''2.

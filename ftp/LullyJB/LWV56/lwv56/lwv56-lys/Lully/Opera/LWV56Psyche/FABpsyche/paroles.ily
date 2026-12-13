@@ -12,7 +12,7 @@ ce sont i -- ci les jar -- dins de sa mè -- re
 peut "-être" en ce mo -- ment il lui par -- le de moi
 je puis lui re -- con -- trer pour mé -- ri -- ter sa foi
 cher -- chons jus -- qu'au bout à lui plai -- re
-si mes en -- nuis ont pu ter -- nir ces at -- traits 
+si mes en -- nuis ont pu ter -- nir ces at -- traits
 dont l'é -- clat m'a su ren -- dre cou -- pa -- ble
 cet -- te boî -- te me va four -- nir
 de quoi pa -- raître en -- core ai -- ma -- ble.

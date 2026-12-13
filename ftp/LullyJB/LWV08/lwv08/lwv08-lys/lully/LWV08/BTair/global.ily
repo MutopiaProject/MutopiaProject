@@ -8,5 +8,5 @@ s1*3 s2 \bar "|:" s2 s1*4
 } {
   \set Score.measureLength = #(ly:make-moment 4 4)
   s1
-} 
+}
 \bar "|."

@@ -24,20 +24,20 @@ Instrument = ""
   <<
     \context Staff=A <<\set Staff.instrumentName = "Viola d'amore" \IAmore>>
     \context Staff=B <<\set Staff.instrumentName = "Lute" \ILute>>
-   \context StaffGroup <<
-    \context Staff=C <<\set Staff.instrumentName = "Violin I" \IVlnI>>
-    \context Staff=D <<\set Staff.instrumentName = "Violin II" \IVlnII>>
-   >>
+    \context StaffGroup <<
+      \context Staff=C <<\set Staff.instrumentName = "Violin I" \IVlnI>>
+      \context Staff=D <<\set Staff.instrumentName = "Violin II" \IVlnII>>
+    >>
     \context Staff=E <<\set Staff.instrumentName = "Viola" \IVla>>
     \context Staff=F <<\set Staff.instrumentName = "Basso Continuo" \IBasso>>
     \context FiguredBass \IFigures
   >>
   \header { piece = "Allegro" opus = "RV 540" }
   \layout {}
-  
+
   \midi {
     \tempo 4 = 81
-    }
+  }
 
 
 }
@@ -46,17 +46,17 @@ Instrument = ""
   <<
     \context Staff=A <<\set Staff.instrumentName = "Viola d'amore" \IIAmore>>
     \context Staff=B <<\set Staff.instrumentName = "Lute" \IILute>>
-   \context StaffGroup <<
-    \context Staff=C <<\set Staff.instrumentName = "Violins I + II" \IIVln>>
-   >>
+    \context StaffGroup <<
+      \context Staff=C <<\set Staff.instrumentName = "Violins I + II" \IIVln>>
+    >>
   >>
 
   \header { piece = "Largo" }
   \layout {}
-  
+
   \midi {
     \tempo 4 = 32
-    }
+  }
 
 
 }
@@ -65,19 +65,19 @@ Instrument = ""
   <<
     \context Staff=A <<\set Staff.instrumentName = "Viola d'amore" \IIIAmore>>
     \context Staff=B <<\set Staff.instrumentName = "Lute" \IIILute>>
-   \context StaffGroup <<
-    \context Staff=C <<\set Staff.instrumentName = "Violin I" \IIIVlnI>>
-    \context Staff=D <<\set Staff.instrumentName = "Violin II" \IIIVlnII>>
-   >>
+    \context StaffGroup <<
+      \context Staff=C <<\set Staff.instrumentName = "Violin I" \IIIVlnI>>
+      \context Staff=D <<\set Staff.instrumentName = "Violin II" \IIIVlnII>>
+    >>
     \context Staff=E <<\set Staff.instrumentName = "Viola" \IIIVla>>
     \context Staff=F <<\set Staff.instrumentName = "Basso Continuo" \IIIBasso>>
     \context FiguredBass \IIIFigures
   >>
   \header { piece = "Allegro" }
-  
+
   \midi {
     \tempo 4 = 78
-    }
+  }
 
 
   \layout {}

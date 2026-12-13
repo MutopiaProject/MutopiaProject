@@ -3,7 +3,7 @@
     \newStaff << \scoreInit \global \dessus \includeNotes "dessus1" >>
     \newStaff << \global \dessus \includeNotes "dessus2" >>
     \newStaffWithLyrics <<
-      \global \basse \includeNotes "mufti" 
+      \global \basse \includeNotes "mufti"
     >> \includeLyrics "paroles"
     \newStaff << \global \basse \includeNotes "basse" >>
   >>

@@ -82,7 +82,7 @@
 \markup \column {
   \personnage "Covielle."
   \texte \justify {
-Oui.
+    Oui.
   }
 }
 \markup \column {
@@ -722,8 +722,8 @@ Oui.
 }
 
 \markup \column {
-  \titre \justify { 
+  \titre \justify {
     On recommence \italic { Star bon Turca Giourdina }
-    jusqu'à la fin du deuxième air. 
+    jusqu'à la fin du deuxième air.
   }
 }

@@ -94,7 +94,7 @@ threeToFourPadding = {r8*5}
         \consists "Script_engraver"
         \consists "Dynamic_engraver"
         \consists "Text_engraver"
-      \consists "Text_spanner_engraver"
+        \consists "Text_spanner_engraver"
 
         %\override TextScript #'font-size = #2
         %\override TextScript #'font-shape = #'italic
@@ -116,7 +116,7 @@ threeToFourPadding = {r8*5}
     \header { piece = " " }
   }
 
-%-----------------------------------------------------------------------------
+  %-----------------------------------------------------------------------------
 
   \score
   {
@@ -203,7 +203,7 @@ threeToFourPadding = {r8*5}
     \header { piece = "Scherzo" }
   }
 
-%-----------------------------------------------------------------------------
+  %-----------------------------------------------------------------------------
 
   \score
   {
@@ -290,7 +290,7 @@ threeToFourPadding = {r8*5}
     \header { piece = " " }
   }
 
-%-----------------------------------------------------------------------------
+  %-----------------------------------------------------------------------------
 
   \score
   {
@@ -379,7 +379,7 @@ threeToFourPadding = {r8*5}
     \header { piece = "Finale" }
   }
 
-%-----------------------------------------------------------------------------
+  %-----------------------------------------------------------------------------
 
   %midi
   \score
@@ -433,4 +433,3 @@ threeToFourPadding = {r8*5}
     \midi { }
   }
 }
-

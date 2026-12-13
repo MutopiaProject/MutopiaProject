@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarfour = \relative c'  {
- \set Staff.instrumentName = "Gtr4 "
- \repeat volta 1 {
+guitarfour = \relative c'  {
+  \set Staff.instrumentName = "Gtr4 "
+  \repeat volta 1 {
     g1 | % 1
     fis1 | % 2
     e1 | % 3
@@ -19,11 +19,11 @@
     g,2 e' | % 14
     a,1 | % 15
     d1  | % 16
- } 
+  }
 
- \pageBreak
-  
- \repeat volta 1 {
+  \pageBreak
+
+  \repeat volta 1 {
     d2. c4 | % 17
     b4 d g g, | % 18
     c4 e c a | % 19
@@ -40,6 +40,5 @@
     c2 cis | % 30
     d1 | % 31
     g,1
- }
+  }
 }
-

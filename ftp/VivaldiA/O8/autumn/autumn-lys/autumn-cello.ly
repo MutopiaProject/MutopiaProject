@@ -22,51 +22,53 @@
 
 
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassAutumnOne
-		\VioloncelloAutumnOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassAutumnOne
+      \VioloncelloAutumnOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassAutumnTwo
-		\VioloncelloAutumnTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassAutumnTwo
+      \VioloncelloAutumnTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Adagio Molto" }
+  \header { piece = "Adagio Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=cello
-	\context Staff = "cello" <<
-		\set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
-		\set Staff.midiInstrument = "cello"
-		\FiguredBassAutumnThree
-		\VioloncelloAutumnThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=cello
+    \context Staff = "cello" <<
+      \set Staff.instrumentName = \markup { \column { "Organo e" "Violoncello" } }
+      \set Staff.midiInstrument = "cello"
+      \FiguredBassAutumnThree
+      \VioloncelloAutumnThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }
-

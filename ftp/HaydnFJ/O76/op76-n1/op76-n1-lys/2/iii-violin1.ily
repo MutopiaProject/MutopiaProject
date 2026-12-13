@@ -19,7 +19,7 @@ violinIThirdMov =  \relative d'' {
   }
 
   \repeat volta 2 {
-    f4-. f-. g-. 
+    f4-. f-. g-.
     | a-. a8( bes) g4-.
     | f-. c'8( d) bes( c)
     | a4-. r c-.
@@ -28,7 +28,7 @@ violinIThirdMov =  \relative d'' {
     | cis,-. cis-. d-.
     | e-. e(\turn f)
     | cis-. cis-. d-.
-    | e-. e(\turn f)	
+    | e-. e(\turn f)
     | r r d8( e)
     | f4-. f8( g f e)
     | d4-. d8( e f g)
@@ -38,7 +38,7 @@ violinIThirdMov =  \relative d'' {
     | cis8( e) a,4-. bes!-.
     | a-. f-. g-.
     | g8( f) e( d) cis4
-    | d4-. d-. e\turn 
+    | d4-. d-. e\turn
     | f-. f-. r
     | a,-. a-. d-.
     | e-. e8( f) d4-.
@@ -117,7 +117,7 @@ violinIThirdMov =  \relative d'' {
     | cis( d) e( fis g a)
     | b( a) d( cis b a)
     | g( a) b-. cis-. d-. e-.
-      \ottava #1
+    \ottava #1
     | fis( g) a-.\p a-. a-. a-.
     | g( a) b-. b-. b-. b-.
     | a( b) cis-. cis-. cis-. cis-.

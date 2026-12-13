@@ -46,4 +46,3 @@ e'4 fis'8 g' d' c'' b' a' |
 g'4 fis'8 a' b'4 \fermata r |
 %%75
 R1*23 |
-

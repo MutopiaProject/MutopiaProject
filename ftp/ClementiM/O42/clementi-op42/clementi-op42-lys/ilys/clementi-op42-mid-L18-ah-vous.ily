@@ -3,7 +3,8 @@
 
 % LESSON XVIII. Ah vous dirai - je maman.
 
-\book {   \bookOutputName "clementi-op42-les18-ah-vous-dirai-je"
+\book {
+  \bookOutputName "clementi-op42-les18-ah-vous-dirai-je"
   \score {
     \unfoldRepeats
     \new PianoStaff <<

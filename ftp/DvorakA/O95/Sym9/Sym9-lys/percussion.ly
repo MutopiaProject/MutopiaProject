@@ -63,11 +63,13 @@
     \header { piece = \markup\huge"Movement I" }
   } %}
   %%{%L
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \timpanimL \conductormL >>
-    \header { piece = \markup\huge"Movement II" }
-    \layout { system-count = 5 }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \timpanimL \conductormL >>
+      \header { piece = \markup\huge"Movement II" }
+      \layout { system-count = 5 }
+    }
+  } %}
   \bookpart {
     \paper { bookTitleMarkup = "" }
     %%{%S
@@ -101,10 +103,12 @@
     } %}
   }
   %%{%F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff \with { instrumentName = #"Cymbal" }
-    << \cymbalmF \conductormF >>
-    \header {piece = \markup\huge"Movement IV"}
-    \layout { system-count = 4 }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff \with { instrumentName = #"Cymbal" }
+      << \cymbalmF \conductormF >>
+      \header {piece = \markup\huge"Movement IV"}
+      \layout { system-count = 4 }
+    }
+  } %}
 }

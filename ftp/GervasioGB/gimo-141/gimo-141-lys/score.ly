@@ -16,10 +16,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro" opus = "Gimo 141"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
 }
@@ -31,10 +31,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 160
-    }
+  }
 
 
 }

@@ -19,7 +19,7 @@
       \keepWithTag #'() \global
       \clef alto \includeNotes #"viola"
     >>
-    
+
     \new GrandStaff <<
       \instrStaff \markup { "" \raise #-10 Harpe. } <<
         \keepWithTag #'() \global
@@ -46,7 +46,7 @@
       \includeNotes #"bassi2"
     >> \includeLyrics #"lyrics"
   >>
-  
+
   \header {
     piece = \markup \bigger \bigger "SINFONIA."
     breakbefore = #(break-before?)

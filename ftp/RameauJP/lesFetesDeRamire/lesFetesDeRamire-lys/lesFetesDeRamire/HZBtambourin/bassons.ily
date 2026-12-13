@@ -15,4 +15,3 @@ re' la la16 re' dod' si |
 la re' dod' si la re' dod' si |
 la8 fad' mi'16 re' dod' re' |
 la4 r |
-

@@ -17,8 +17,10 @@
     s2 s1 s2
     \once \override TextScript   #'no-spacing-rods = ##f
     \once \override Voice . TextScript #'extra-offset = #(cons 0 -9)
-    s4^\markup \scenic \column { "(Si battono, e Tolomeo vien" 
-                                 "ferito, e cade morto in scena.)" }
+    s4^\markup \scenic \column {
+      "(Si battono, e Tolomeo vien"
+      "ferito, e cade morto in scena.)"
+    }
     s2 s1*2 s2
     s2
     s1*2 s2. s4^\markup \scenic "(parte.)"

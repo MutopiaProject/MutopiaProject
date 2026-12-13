@@ -24,4 +24,3 @@ b'' d'' fis'' d'' g'' d'' a'' d'' b'' d'' fis'' \f d'' g''8. a''16 |
 fis''16. fis''32 g''16 a'' fis''8. g''16 g'' d'' g'' b' e'' g' c''8 ~ |
 c''16 a' b' c'' a'8. g'16 g'4 ^\fermata r |
 R1*4 |
-

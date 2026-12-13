@@ -24,14 +24,14 @@
       \new Voice = "marks" \markings
       \clef bass
       \removeWithTag #'two-hands \new Voice = "one" \voiceIII
-    >>  
+    >>
     \new Staff = "down" <<
       \clef bass
       \removeWithTag #'two-hands \new Voice = "four" \voiceIV
-    >>  
+    >>
   >>
-  \layout { }  
-  
+  \layout { }
+
   \midi {
     \context {
       \Score

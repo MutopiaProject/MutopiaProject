@@ -22,94 +22,94 @@ neueSeite = { }
 
 %1st movement (Andante, layout and midi)
 \score {
-   \header {
-      piece = "Andante"
-   }
+  \header {
+    piece = "Andante"
+  }
 
-   \context StaffGroup = "sonataA" <<
-      \context Staff = "flute" {
-         \set Staff.fontSize = #-2
-         \fluteA
-      }
-      \clavecinA
-   >>
+  \context StaffGroup = "sonataA" <<
+    \context Staff = "flute" {
+      \set Staff.fontSize = #-2
+      \fluteA
+    }
+    \clavecinA
+  >>
 
-   \layout {
-      indent = 0.6\cm
-   }
+  \layout {
+    indent = 0.6\cm
+  }
 
-   \midi {
-      \tempo 4 = 68
-   }
+  \midi {
+    \tempo 4 = 68
+  }
 }
 
 %2nd movement (Largo e dolce, layout only)
 \score {
-   \header {
-      piece = "Largo e dolce"
-   }
+  \header {
+    piece = "Largo e dolce"
+  }
 
-   \context StaffGroup = "sonataB" <<
-      \context Staff = "flute" {
-         \set Staff.fontSize = #-2
-         \fluteBforScore
-      }
-      \clavecinB
-   >>
-   \layout {
-      indent = 0.6\cm
-   }
+  \context StaffGroup = "sonataB" <<
+    \context Staff = "flute" {
+      \set Staff.fontSize = #-2
+      \fluteBforScore
+    }
+    \clavecinB
+  >>
+  \layout {
+    indent = 0.6\cm
+  }
 }
 
 %2nd movement (Largo e dolce, midi only)
 \score {
-   \unfoldRepeats {
-      \context StaffGroup = "sonataB" <<
-         \context Staff = "flute" {
-         \fluteBforScore
+  \unfoldRepeats {
+    \context StaffGroup = "sonataB" <<
+      \context Staff = "flute" {
+        \fluteBforScore
       }
       \clavecinB
-      >>
-   }
-   \midi {
-      \tempo 8 = 60
-   }
+    >>
+  }
+  \midi {
+    \tempo 8 = 60
+  }
 }
 %}
 
 %3rd movement (Presto, layout only)
 \score {
-   \header {
-      piece = "Presto"
-   }
+  \header {
+    piece = "Presto"
+  }
 
-   \context StaffGroup = "sonataC" <<
-      \context Staff = "flute" {
-         \set Staff.fontSize = #-2
-         \fluteC
-      }
-      \clavecinC
-   >>
-   \layout {
-      indent = 0.6\cm
-   }
+  \context StaffGroup = "sonataC" <<
+    \context Staff = "flute" {
+      \set Staff.fontSize = #-2
+      \fluteC
+    }
+    \clavecinC
+  >>
+  \layout {
+    indent = 0.6\cm
+  }
 }
 
 %3rd movement (Presto, midi only)
 \score {
-   \header {
-      piece = "Presto"
-   }
+  \header {
+    piece = "Presto"
+  }
 
-   \unfoldRepeats {
-      \context StaffGroup = "sonataC" <<
-         \context Staff = "metronom" { \metronomC }
-         \context Staff = "flute"    { \fluteC }
-         \clavecinC
-      >>
-   }
+  \unfoldRepeats {
+    \context StaffGroup = "sonataC" <<
+      \context Staff = "metronom" { \metronomC }
+      \context Staff = "flute"    { \fluteC }
+      \clavecinC
+    >>
+  }
 
-   \midi {
-      \tempo 2 = 104
-   }
+  \midi {
+    \tempo 2 = 104
+  }
 }

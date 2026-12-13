@@ -1,35 +1,35 @@
 \version "2.18.2"
 
 \header {
- title = "The Lord Bless You and Keep You"
- subtitle = \markup { \smaller "In Memory of John Paul Goodman (1943-2018)" }
- subsubtitle = \markup { \smaller "For Brass Quartet" }
- composer = "Peter C. Lutkin"
- arranger = "Ed.: J. J. Olson"
- date = "1900"
- source = "Chicago: Clayton F. Summy Company" % IMSLP525535
- style = "Hymn"
- mytagline = ##f
+  title = "The Lord Bless You and Keep You"
+  subtitle = \markup { \smaller "In Memory of John Paul Goodman (1943-2018)" }
+  subsubtitle = \markup { \smaller "For Brass Quartet" }
+  composer = "Peter C. Lutkin"
+  arranger = "Ed.: J. J. Olson"
+  date = "1900"
+  source = "Chicago: Clayton F. Summy Company" % IMSLP525535
+  style = "Hymn"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "LutkinPC"
- mutopiatitle = "The Lord Bless You and Keep You"
- mutopiadate = "1900"
- mutopiasource = "Chicago: Clayton F. Summy Company" % IMSLP525535
- mutopiainstrument = "2 trumpets, trombone and tuba"
- moreInfo = "In memory of John Paul Goodman (1943-2018), a widely beloved choir director in Colorado who always used this song as a farewell and godspeed, most poignantly whenever a fellow choir member passed away. An <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2235'>arrangement for two guitars</a> is also available."
+  mutopiacomposer = "LutkinPC"
+  mutopiatitle = "The Lord Bless You and Keep You"
+  mutopiadate = "1900"
+  mutopiasource = "Chicago: Clayton F. Summy Company" % IMSLP525535
+  mutopiainstrument = "2 trumpets, trombone and tuba"
+  moreInfo = "In memory of John Paul Goodman (1943-2018), a widely beloved choir director in Colorado who always used this song as a farewell and godspeed, most poignantly whenever a fellow choir member passed away. An <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2235'>arrangement for two guitars</a> is also available."
 
- comptitle = \markup { \concat { \composer ": " \title } }
- footer = "Mutopia-2018/12/11-2239"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
- myfoot = \markup{ \override #'(font-name . "DejaVu Sans,sans-serif") \column { \vspace #2 \abs-fontsize #8 \fill-line { \line { \footer } \line { \comptitle } \line { \arranger } } } }
+  comptitle = \markup { \concat { \composer ": " \title } }
+  footer = "Mutopia-2018/12/11-2239"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
+  myfoot = \markup{ \override #'(font-name . "DejaVu Sans,sans-serif") \column { \vspace #2 \abs-fontsize #8 \fill-line { \line { \footer } \line { \comptitle } \line { \arranger } } } }
 }
 
 
@@ -43,7 +43,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #not-first-page \fromproperty #'header:myfoot }
     }
@@ -55,13 +56,13 @@
 
 % function to color notes that are near or out of range
 #(define (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)
-  (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
-    (if pitch
-      (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
-        (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
-          (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
-            (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
-) ) ) ) ) ) )
+   (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
+     (if pitch
+         (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
+             (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
+                 (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
+                     (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
+                         ) ) ) ) ) ) )
 
 % pitch limits for brass quartet
 % absolute max and min attainable
@@ -69,23 +70,23 @@
 
 #(define (trumpet-Bb-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  2 3 SHARP  ) )  ; F#6
-         (hi-pitch  (ly:make-pitch  1 6 FLAT   ) )  ; Bb5
-         (lo-pitch  (ly:make-pitch -1 2 NATURAL) )  ; E3
-         (min-pitch (ly:make-pitch -1 2 NATURAL) )) ; E3
+                                                    (hi-pitch  (ly:make-pitch  1 6 FLAT   ) )  ; Bb5
+                                                    (lo-pitch  (ly:make-pitch -1 2 NATURAL) )  ; E3
+                                                    (min-pitch (ly:make-pitch -1 2 NATURAL) )) ; E3
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (trombone-Bb-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  1 1 NATURAL) )  ; D5
-         (hi-pitch  (ly:make-pitch  0 3 NATURAL) )  ; F4
-         (lo-pitch  (ly:make-pitch -2 6 FLAT   ) )  ; Bb2
-         (min-pitch (ly:make-pitch -2 6 FLAT   ) )) ; Bb2
+                                                    (hi-pitch  (ly:make-pitch  0 3 NATURAL) )  ; F4
+                                                    (lo-pitch  (ly:make-pitch -2 6 FLAT   ) )  ; Bb2
+                                                    (min-pitch (ly:make-pitch -2 6 FLAT   ) )) ; Bb2
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (tuba-F-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  0 5 NATURAL) )  ; A4
-         (hi-pitch  (ly:make-pitch  0 3 NATURAL) )  ; F4
-         (lo-pitch  (ly:make-pitch -3 6 NATURAL) )  ; B1
-         (min-pitch (ly:make-pitch -3 3 NATURAL) )) ; F1
+                                                    (hi-pitch  (ly:make-pitch  0 3 NATURAL) )  ; F4
+                                                    (lo-pitch  (ly:make-pitch -3 6 NATURAL) )  ; B1
+                                                    (min-pitch (ly:make-pitch -3 3 NATURAL) )) ; F1
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 % tempo/dynamics

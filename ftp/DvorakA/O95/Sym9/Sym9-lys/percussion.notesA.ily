@@ -24,10 +24,10 @@ conductormA = \relative c {
   \time 2/4
   % end beams over 1/8th notes at end of measure
   \set Timing.beamExceptions = #'(
-  (end . (
-  ((1 . 8)  . (4))
-  ((1 . 12)  . (3 3))
-  )))
+                                   (end . (
+                                            ((1 . 8)  . (4))
+                                            ((1 . 12)  . (3 3))
+                                            )))
   \repeat volta 2 {
     \tag#'part \tempo "Allegro Molto"
     \tag#'score \tempo "Allegro Molto" 4 = 136
@@ -222,4 +222,3 @@ timpanimA = \relative c {
   e8\stopTrillSpan r e r | r4 e8. e16 |
   \repeat unfold 3 { e8 r r4 }
 }
-

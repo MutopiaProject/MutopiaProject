@@ -34,7 +34,7 @@ violinISecondMov =  \relative b' {
   | e( dis8)-. r r4
   | e4(-\< dis e)-\!
   | fis8.( g!16) a2
-  | << { g8.( b16) } { s8 s8^\turn } >> 
+  | << { g8.( b16) } { s8 s8^\turn } >>
   d8-. r <d,, a' fis'>-.\ff r
   | <d b' g'>4-. r r
   | R2.*3
@@ -114,7 +114,7 @@ violinISecondMov =  \relative b' {
   | fis2. ~
   | fis8( b,) e4(-. e)-.
   | \grace { dis32[( e fis] } e2)( dis4)
-  | << { gis8.( ais16) } { s8 s8^\turn } >> 
+  | << { gis8.( ais16) } { s8 s8^\turn } >>
   b16( ais gis fis) e( dis fis e)
   | gis( fis a gis) fis( e a gis) fis( e b' a)
   | gis( fis b a) gis( fis b a) gis( fis a gis)
@@ -125,7 +125,7 @@ violinISecondMov =  \relative b' {
   | b2( cis8 dis)
   | e a16( gis) fis( e gis fis e dis cis b)
   | ais!( gis fis e) dis8( fis e ais)
-  | b2( cis8 dis) 
+  | b2( cis8 dis)
   | e a16( gis) fis( e gis fis e dis cis b)
   | ais!( gis fis e) dis8( fis e ais)
   | b4(\p ais b)

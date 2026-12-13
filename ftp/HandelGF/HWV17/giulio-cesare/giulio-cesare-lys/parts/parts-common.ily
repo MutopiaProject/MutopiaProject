@@ -15,25 +15,25 @@
 #(define *part-name* (make-parameter ""))
 
 setPartScore = #(def-music-function (parser location name) (string?)
-                 (*current-piece* (string-append "../" name))
-                 (make-music 'SequentialMusic))
+                  (*current-piece* (string-append "../" name))
+                  (make-music 'SequentialMusic))
 
 includePartScore = #(def-music-function (parser location score-id part-name) (string? string?)
-                     (parameterize ((*current-piece* (string-append "../" score-id))
-                                    (*part-name* (if (string-null? part-name)
-                                                  ""
-                                                  (string-append "-" part-name))))
-                      (ly:parser-parse-string (ly:clone-parser parser) 
-                       (string-append "\\include \"" 
-                        (*current-piece*) "/score" (*part-name*) ".ily\""))
-                      (make-music 'SequentialMusic)))
+                      (parameterize ((*current-piece* (string-append "../" score-id))
+                                     (*part-name* (if (string-null? part-name)
+                                                      ""
+                                                      (string-append "-" part-name))))
+                        (ly:parser-parse-string (ly:clone-parser parser)
+                                                (string-append "\\include \""
+                                                               (*current-piece*) "/score" (*part-name*) ".ily\""))
+                        (make-music 'SequentialMusic)))
 
 includePageTweaks = #(def-music-function (parser location) ()
-                      (let ((filename (string-append 
-                                       (*current-piece*) "/tweaks" (*part-name*) ".ily")))
-                        (if (and (*use-page-tweaks*) (access? filename R_OK))
-                            #{ \include "@filename" #}
-                            (make-music 'SequentialMusic))))
+                       (let ((filename (string-append
+                                        (*current-piece*) "/tweaks" (*part-name*) ".ily")))
+                         (if (and (*use-page-tweaks*) (access? filename R_OK))
+                             #{ \include "@filename" #}
+                             (make-music 'SequentialMusic))))
 
 %% Tempo markups and rehearsal marks
 %% Da Capo markups and rehearsal marks
@@ -41,12 +41,12 @@ includePageTweaks = #(def-music-function (parser location) ()
 \include "../common/marks.ily"
 
 #(def-markup-command (piece paper props arg) (markup?)
-  (interpret-markup paper props 
-   (markup #:fill-line (#:fontsize 3 arg))))
+   (interpret-markup paper props
+                     (markup #:fill-line (#:fontsize 3 arg))))
 
 #(def-markup-command (opus paper props arg) (markup?)
-  (interpret-markup paper props 
-   (markup #:fill-line (#:fontsize 2 arg #:null))))
+   (interpret-markup paper props
+                     (markup #:fill-line (#:fontsize 2 arg #:null))))
 
 %% Staff size
 #(set-global-staff-size 16)
@@ -63,12 +63,14 @@ includePageTweaks = #(def-music-function (parser location) ()
   rightmargin = 20\mm
 
   scoreTitleMarkup = \markup \column {
-    \fill-line { \when-property #'header:piece
-                 \piece \fromproperty #'header:piece 
-               }
-    \fill-line { \when-property #'header:opus
-                 \opus \fromproperty #'header:opus 
-               }
+    \fill-line {
+      \when-property #'header:piece
+      \piece \fromproperty #'header:piece
+    }
+    \fill-line {
+      \when-property #'header:opus
+      \opus \fromproperty #'header:opus
+    }
   }
 }
 
@@ -80,8 +82,8 @@ includePageTweaks = #(def-music-function (parser location) ()
 
   \context {
     \Score
-    \remove "Mark_engraver" 
-    \override BarNumber #'padding = #2 
+    \remove "Mark_engraver"
+    \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     \accepts "OrchestraStaffGroup"
   }

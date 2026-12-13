@@ -26,7 +26,7 @@ thisInstrName = \thisInstrNameIV   %----------- /common/variables.ily
 Part = \thisInstrName              %------------[fixed for parts]
 thisClef = \thisClefInstrIV        %----------- [manual entry]
 
-%---------------MOVEMENTS 
+%---------------MOVEMENTS
 %------- -------First Mov: Allegro
 \include "mov1/music.ily"
 theseNotes = \continuo      %----------------- /mov_/music.ily

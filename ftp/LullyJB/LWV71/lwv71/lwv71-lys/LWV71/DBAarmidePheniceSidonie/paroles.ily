@@ -46,7 +46,7 @@ de dis -- po -- ser de son cœur à son gré.
 C'est un se -- cret di -- gne d'en -- vi -- e,
 mais de tous les se -- crets c'est le plus i -- gno -- ré. "Heu -" "- ré."
 
-La Haine est af -- freuse et bar -- ba -- re, 
+La Haine est af -- freuse et bar -- ba -- re,
 l'A -- mour con -- traint les cœurs dont il s'em -- pa -- re
 à souf -- frir des maux ri -- gou -- reux.
 La Haine est "af -" "- reux."

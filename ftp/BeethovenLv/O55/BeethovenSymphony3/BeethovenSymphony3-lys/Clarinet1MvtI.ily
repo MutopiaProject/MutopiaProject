@@ -49,8 +49,8 @@ clarinetOneMvtI = \relative c''
     fis2.( |
     g4) r r |
     r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      g4.(\pDolce f8 |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    g4.(\pDolce f8 |
     d4) r r |
     R2.*2 |
     r4 g4.( e8 |
@@ -421,4 +421,3 @@ clarinetOneMvtI = \relative c''
   f r r |
   f, r r | \bar "|."
 }
-

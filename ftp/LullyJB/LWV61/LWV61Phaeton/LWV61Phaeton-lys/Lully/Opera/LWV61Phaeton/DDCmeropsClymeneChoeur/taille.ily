@@ -60,4 +60,4 @@ fa' fa' re' mi' |
 fa'2 mi'4 re' |
 mi'2. mi'4 |
 re' re' dod'4. re'8 |
-re'2 
+re'2

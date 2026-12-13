@@ -17,7 +17,7 @@ layoutStaffSize = #17.5
 \bookpart {
   \include "common/title_section.ily"
   \singleInstScore \layoutStaffSize \pieceName
-                   << \oboeMusic \globalMarksBreaks >>
+  << \oboeMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_02.ily"
@@ -28,7 +28,7 @@ instInfoTwo = \instInfo
   \tacet \pieceNameTwo \instInfoTwo
   \markup { \vspace #3 }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \oboeMusic \globalMarksBreaks >>
+  << \oboeMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_04.ily"
@@ -54,5 +54,5 @@ instInfoSeven = \instInfo
   \tacet \pieceNameSeven \instInfoSeven
   \markup { \vspace #3 }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \oboeMusic \globalMarksBreaks >>
+  << \oboeMusic \globalMarksBreaks >>
 }

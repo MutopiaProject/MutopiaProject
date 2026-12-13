@@ -9,14 +9,14 @@ IIVlnII =  \relative c'' {
 
   % end beams on quarters by default
 
-  \partial 8 d8 | 
+  \partial 8 d8 |
   %1 page 17
   d16. f32 d8 \times 4/6 {r16 bes c d es f} es16. g32 es8
-    \times 4/6 {r16 es f g f es} |
+  \times 4/6 {r16 es f g f es} |
   es16 d32 es d8 \times 4/6 {r16 f es d c bes} a8 \times 2/3 {a16 bes c}
-    \times 4/6 {f, a bes a bes c} |
+  \times 4/6 {f, a bes a bes c} |
   bes32 a bes c d8 \times 4/6 {r16 f es d c bes} a8
-    \times 2/3 {a16 bes c} \times 4/6 {f, a bes a bes c} |
+  \times 2/3 {a16 bes c} \times 4/6 {f, a bes a bes c} |
   %4 page 18
   \IISharedB
   r4 |
@@ -30,9 +30,11 @@ IIVlnII =  \relative c'' {
   r2 c  | a bes | a4 r f'8 f e e | f4 r f8 f e e |
   %21 page 23
   f16 f f f r f, a c bes bes bes bes r bes e g |
-  f f f f r c f a \times 4/6 {f e e e bes bes bes g g g f e |
-  %23 Note: The second group of 6 notes,  a[ g g a g f], is very unclearly written, looks like a g f g g f but could be just anything.
-   f'[ c c c a a]  a[ g g a g f]  g'[ e e e bes bes]  bes[ g g g f e]} |
+  f f f f r c f a \times 4/6 {
+    f e e e bes bes bes g g g f e |
+    %23 Note: The second group of 6 notes,  a[ g g a g f], is very unclearly written, looks like a g f g g f but could be just anything.
+    f'[ c c c a a]  a[ g g a g f]  g'[ e e e bes bes]  bes[ g g g f e]
+  } |
   %24 page 24
   f a a c c8 f, f e r g' |
   \IISharedD
@@ -47,7 +49,7 @@ IIVlnII =  \relative c'' {
   %34 page 27
   bes bes bes4 f' r | f r es r | f r f r |
   %39 page 28
-  es r g r | g r f r | 
+  es r g r | g r f r |
   %41 page 28.5
   g r g r |
   %42 Note: I have omitted bar 42, "g4 r g r".

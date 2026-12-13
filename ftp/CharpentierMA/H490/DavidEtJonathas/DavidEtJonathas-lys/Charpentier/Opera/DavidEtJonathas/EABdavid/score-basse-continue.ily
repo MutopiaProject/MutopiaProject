@@ -1,7 +1,7 @@
 \score {
   \new StaffGroupNoBar <<
     \newTinyStaff \withLyrics <<
-      \characterName \markup David 
+      \characterName \markup David
       \global \clef "vhaute-contre" \includeNotes "david"
     >> \includeLyrics "paroles"
     \new Staff <<

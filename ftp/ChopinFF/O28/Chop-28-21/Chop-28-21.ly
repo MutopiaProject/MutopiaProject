@@ -10,11 +10,11 @@
   date = "1837"
   style = "Romantic"
   source = "CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/73668/"
-  
+
   maintainer = "Knute Snortum"
   maintainerEmail = "knute (at) snortum (dot) net"
   license = "CC-BY-SA-4.0"
-  
+
   mutopiatitle = "Prélude 21"
   mutopiaopus = "Op 28, No 21"
   mutopiacomposer = "ChopinFF"
@@ -26,7 +26,7 @@
 
 % #(ly:expect-warning "part of warning message")
 
-sd = \sustainOn 
+sd = \sustainOn
 su = \sustainOff
 
 hideOneNote = {
@@ -63,16 +63,16 @@ rightHand = \relative {
   \clef treble
   \set Score.tempoHideNote = ##t
   \tempo "Cantabile." 4 = 66
-  
+
   | f''2. (
   | d2 \grace { f4 } ef4
   | d2.
   | g,2. )
   | a4 ( ef' ) ef (
-  | ef4 \acciaccatura { ef16 f ef } d4 ef 
+  | ef4 \acciaccatura { ef16 f ef } d4 ef
   | g2 ~ g8. f16
   | d2 ) r4
-  
+
   \barNumberCheck 9
   | bf'2. (
   | bf,2 ~ bf8. ) bf16 (
@@ -82,7 +82,7 @@ rightHand = \relative {
   | <c af'>8 <bf gf'> <a c> <af d> <g ef'> <gf bf> )
   | r8 <f d'> ( <e g> <ef a> <d bf'> f
   | bf,8 ) r r4 r
-  
+
   \barNumberCheck 17
   | <bf' df bf'>2. (
   | <gf bf gf'>2 <cf ef cf'>4
@@ -92,7 +92,7 @@ rightHand = \relative {
   | <gf' bf gf'>2 <df bf' df>4
   | \slashedGrace { <cf af' cf>8 } q4 <bf gf' bf> ) r
   | R2.
-  
+
   \barNumberCheck 25
   | <bf df bf'>2. (
   | <gf bf gf'>2 <cf ef cf'>4
@@ -102,7 +102,7 @@ rightHand = \relative {
   | <gf' bf gf'>2 <df bf' df>4
   | \acciaccatura { <df bf' df>8 } <cf af' cf>4 <bf gf' bf> ) r
   | R2.
-  
+
   \barNumberCheck 33
   <<
     \new Voice {
@@ -133,21 +133,29 @@ rightHand = \relative {
       | r8 s s2
     }
   >>
-  | r8 f' ( <gf bf ef>_> f <gf bf ef>_> f 
+  | r8 f' ( <gf bf ef>_> f <gf bf ef>_> f
   | <gf bf ef>8 f <gf bf ef> f <gf bf ef> f )
-  
+
   \barNumberCheck 41
   | <gf ef'>8 ( <f d'> <e g> <ef a> <d bf'> <df f>
   | <c af'>8 <bf gf'> <a c> <af d> <g ef'> <gf bf>
   | <f df'>8 <e c'> <ef g> <d gs> <cs a'> <c ef>
   | <bf gf'>8 <a f'> <af c> <g d'> << { ef'4-> } \\ { gf,8 <f a> } >>
   | <f bf d>8 ) r r4 r
-  | r8 << { s8 s4 c'' } \\ { <gf ef'>8 ^( <f a> <e bf'> ef gf
-  | \oneVoice <d f bf d>4 ) } >> r r 
-  | r8 << { s8 s4 c' } \\ { <gf ef'>8 ^( <f a> <e bf'> ef gf
-  
-  \barNumberCheck 49
-  | \oneVoice <d f bf d>4 ) } >> r r
+  | r8 <<
+    { s8 s4 c'' } \\ {
+      <gf ef'>8 ^( <f a> <e bf'> ef gf
+      | \oneVoice <d f bf d>4 )
+    }
+  >> r r
+  | r8 <<
+    { s8 s4 c' } \\ {
+      <gf ef'>8 ^( <f a> <e bf'> ef gf
+
+      \barNumberCheck 49
+      | \oneVoice <d f bf d>4 )
+    }
+  >> r r
   <<
     \new Voice {
       \voiceOne
@@ -171,7 +179,7 @@ rightHand = \relative {
       | \hshiftNoteA d4. c8 ef d
       | \hshiftNoteA d2. ~
       | d2.
-      | 
+      |
     }
   >>
   \bar "|."
@@ -180,16 +188,16 @@ rightHand = \relative {
 leftHand = \relative {
   \global
   \clef bass
-  
+
   | bf,,8 f'' _( \< <e g> <ef a> <d bf'> <c c'> \!
   | bf8 ) \< <f' d'> ( <e g> <ef a> <d bf'> bf \!
   | ef,8 ) g' ( \< <fs a> <f b> <ef c'> <d d'> \!
   | c8 ) <g' ef'> ( \< <fs a> <f b> <ef c'> <c ef'> \!
   | f,8 ) <bf' gf'> -\slurShapeE ( \< <a f'> <af c> <g ef'> <gf bf> \!
   | f,8 ) <gf' ef'> ( \< <f d'> <e g> <ef a> f \!
-  | bf,8 ) f' -\slurShapeB ( <e g> <ef a> <d bf'> <c c'> 
+  | bf,8 ) f' -\slurShapeB ( <e g> <ef a> <d bf'> <c c'>
   | bf8 ) <f' d'> ( <e g> <ef a> <d bf'> <c c'>
-  
+
   \barNumberCheck 9
   | g8 ) d'' -\slurShapeA ( \< <cs e> <c fs> <bf g'> <a a'> \!
   | bf,8 ) bf' -\slurShapeF ( \< <a c> <af d> <g ef'> <f f'> \!
@@ -199,29 +207,29 @@ leftHand = \relative {
   | <c af'> <bf gf'> <a c> <af d> <g ef'> <gf bf> ) \clef bass
   | bf,8 <f' d'> ( <e g> <ef a> <d bf'> f
   | bf,8 ) <f' d'> ( <e g> <ef a> <d bf'> bf
-  
+
   \barNumberCheck 17
   \override Beam.auto-knee-gap = 4
   \once \override Beam.positions = #'(-2.5 . -2.5)
-  | gf,8 ) <df'' bf'> ( <gf df'> <bf ef> <gf df'> <df bf'> 
-  | \stemNeutral <gf df'>8 <bf ef> <gf df'> <df bf'> <gf df'> <bf ef> 
+  | gf,8 ) <df'' bf'> ( <gf df'> <bf ef> <gf df'> <df bf'>
+  | \stemNeutral <gf df'>8 <bf ef> <gf df'> <df bf'> <gf df'> <bf ef>
   | <gf df'>8 <df bf'> <gf df'> <bf ef> <gf df'> <df bf'>
   | <gf df'>8 <bf ef> <gf df'> <df bf'> <gf df'> <bf ef>
   | <gf df'>8 <df bf'> <gf df'> <bf ef> <gf df'> <df bf'>
   | <gf df'>8 <bf ef> <gf df'> <df bf'> <gf df'> <bf ef>
   | <gf df'>8 <df bf'> <gf df'> <bf ef> <gf df'> <df bf'>
   | <gf df'>8 <bf ef> <gf df'> <df bf'> <gf df'> <bf ef>
-  
+
   \barNumberCheck 25
   | <gf ff'>8 <bf df> <gf gf'> <bf ef> <gf ff'> <bf df>
   | gf8 <bf ef> <gf ff'> <bf df> <gf gf'> <bf ef>
   | <gf ff'>8 <bf df> <gf gf'> <bf ef> <gf ff'> <bf df>
   | gf8 <bf ef> <gf ff'> <bf df> <gf gf'> <bf ef>
-  | <gf ff'>8 <bf df> <gf gf'> <bf ef> <gf ff'>8 <bf df> 
+  | <gf ff'>8 <bf df> <gf gf'> <bf ef> <gf ff'>8 <bf df>
   | <gf gf'>8 <bf ef> <gf ff'> <bf df> <gf gf'> <bf ef>
   | <gf ff'>8 <bf df> <gf gf'> <bf ef> <gf ff'>8 <bf df>
   | <gf gf'>8 \< <bf ef> <gf ff'> <bf df> <gf e'> <bf c> ) \!
-  
+
   \barNumberCheck 33
   \once \override Beam.positions = #'(-2.5 . -3)
   | f,,8 -\slurShapeH ( f'' <e g> <ef a> <d bf'> c
@@ -229,31 +237,31 @@ leftHand = \relative {
   | f,8 ) g' -\slurShapeJ ( <fs a> <f b> <ef c'> d
   | f,8 ) g' ( <fs a> <f b> <ef c'> g
   | f,8 ) a' -\slurShapeK ( <gs b> <g cs> <f d'> a
-  | f,8 ) bf' ( <a c> <af d> <g ef'> gf 
-  | <f,, f'>8 ) \clef treble \stemDown f''' -\slurShapeC ( 
-    [ <gf bf ef> f <gf bf ef> f ]
+  | f,8 ) bf' ( <a c> <af d> <g ef'> gf
+  | <f,, f'>8 ) \clef treble \stemDown f''' -\slurShapeC (
+  [ <gf bf ef> f <gf bf ef> f ]
   | <gf bf ef>8 f <gf bf ef> f <gf bf ef> f )
-  
+
   \barNumberCheck 41
   \stemNeutral
   | <gf a ef'>8 ( <f d'> <e g> <ef a> <d bf'> <df f>
   | <c af'>8 <bf gf'> \clef bass <a c> <af d> <g ef'> <gf bf>
   | <f df'>8 <e c'> <ef g> <d gs> <cs a'> <c ef>
   | <bf gf'>8 <a f'> <af c> <g d'> <gf ef'> f
-  | bf,8 ) e' -\slurShapeD ^( f bf a g 
+  | bf,8 ) e' -\slurShapeD ^( f bf a g
   | f,8 ) <gf' ef'> ( <f a> <e bf'> <ef c'> gf
-  | bf,8 ) e -\slurShapeL ^( f bf a g 
+  | bf,8 ) e -\slurShapeL ^( f bf a g
   | f,8 ) <gf' ef'> ( <f a> <e bf'> <ef c'> gf
-  
+
   \barNumberCheck 49
   | bf,,8 ) \< e f bf a g \!
   <<
     \new Voice {
       \voiceThree
-      \crossStaff { 
-        | << { bf'4 s2 } { g2. } >> 
+      \crossStaff {
+        | << { bf'4 s2 } { g2. } >>
         | <f bf>2.
-        | << { bf4 s2 } { g2. } >> 
+        | << { bf4 s2 } { g2. } >>
         | <f bf>2. ~
         | q2.
         | s2.
@@ -282,11 +290,11 @@ leftHand = \relative {
 
 pedal = {
   | \repeat unfold 8 { s4 \sd s16 s \su s8 s4 }
-  
+
   \barNumberCheck 9
   | \repeat unfold 4 { s4 \sd s16 s \su s8 s4 }
   | s2. * 4
-  
+
   \barNumberCheck 17
   | s2. \sd
   | s2 s8. s16 \su
@@ -294,19 +302,19 @@ pedal = {
   | s2. * 3
   | s8 s \su s \sd s \su s4 \sd
   | s2 s8. s16 \su
-  
+
   \barNumberCheck 25
   | s2. * 8
-  
+
   \barNumberCheck 33
   | \repeat unfold 6 { s4 \sd s16 s \su s8 s4 }
   | s2. \sd
   | s2 s8. s16 \su
-  
+
   \barNumberCheck 41
   | s2. * 4
   | \repeat unfold 4 { s4 \sd s16 s \su s8 s4 }
-  
+
   \barNumberCheck 49
   | s2. * 8
   | s2 \sd s4 \su
@@ -317,35 +325,35 @@ pedal = {
 dynamics = {
   | \once \omit DynamicText s2. \p
   | s2. * 7
-  
+
   \barNumberCheck 9
   | s2. * 4
   | s8 s \> s2
   | s2 s8 s \!
   | s8 \> 8 s4. s8 \!
   | s8 \dim s \! s4 s
-  
+
   \barNumberCheck 17
   | s2. \f
   | s2. * 7
-  
+
   \barNumberCheck 25
   | s2. \pp
   | s2. * 7
-  
+
   \barNumberCheck 33
   | \once \omit DynamicText s2. \mf \cresc
   | s2. * 5
   | s8 s \ff s2
   | s2.
-  
+
   \barNumberCheck 41
   | s8 \dim s \! s2
   | s2. * 4
   | s8 s \> s4. s8 \!
   | s2.
   | s8 s \> s4. s8 \!
-  
+
   \barNumberCheck 49
   | s2. * 5
   | s8 s \< s2
@@ -357,21 +365,21 @@ dynamics = {
 #(set-global-staff-size 19) % default 20
 
 \paper {
-  ragged-last-bottom = ##f % set to false after editing 
+  ragged-last-bottom = ##f % set to false after editing
 
-  markup-system-spacing = 
-    #'((basic-distance . 2)
-       (padding . 1)) % defaults: 1, 0.5
-    
+  markup-system-spacing =
+  #'((basic-distance . 2)
+     (padding . 1)) % defaults: 1, 0.5
+
   system-system-spacing =
-    #'((basic-distance . 12) 
-       (minimum-distance . 8)
-       (padding . 1)
-       (stretchability . 15)) % defaults: 12, 8, 1, 60
-    
+  #'((basic-distance . 12)
+     (minimum-distance . 8)
+     (padding . 1)
+     (stretchability . 15)) % defaults: 12, 8, 1, 60
+
   %#(set-paper-size "letter") % for testing only
-  
-  % Variables not affected by scaling of paper size 
+
+  % Variables not affected by scaling of paper size
   top-margin = 12\mm % default 5
   bottom-margin = 8\mm % default 6
 }
@@ -383,7 +391,7 @@ dynamics = {
     \new Staff = "upper" \rightHand
     \new Dynamics = "dynamics" \dynamics
     \new Staff = "lower" \leftHand
-    \new Dynamics = "pedal" \pedal 
+    \new Dynamics = "pedal" \pedal
   >>
   \layout {
     \context {

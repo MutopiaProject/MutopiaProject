@@ -12,77 +12,76 @@
 
 
 \paper {
-linewidth = 17.8\cm
-topmargin = 0.7\cm
-bottommargin = 0.9\cm
-leftmargin = 1.7\cm
-firstpagenumber = 2
+  linewidth = 17.8\cm
+  topmargin = 0.7\cm
+  bottommargin = 0.9\cm
+  leftmargin = 1.7\cm
+  firstpagenumber = 2
 }
 
 \book
 {
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.instrument = \markup { "Violin" }
-	    \set Staff.midiInstrument = #"violin"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.midiInstrument = #"violin"
 
-	    \keepWithTag #'vllayout \violinPartI
-	}
-
-	\layout {
-	  indent = 12.6 \mm
-	}
-	\midi { \tempo 4 = 60 }
+      \keepWithTag #'vllayout \violinPartI
     }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.midiInstrument = #"violin"
-
-	    \keepWithTag #'vllayout \violinPartII
-	}
-
-	\layout {
- 	  indent = 5.6 \mm
-	}
-	\midi { \tempo 4 = 120 }
+    \layout {
+      indent = 12.6 \mm
     }
-
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.midiInstrument = #"violin"
-
-	    \keepWithTag #'vllayout \violinPartIII
-	}
-
-	\layout {
-	  indent = 5.6 \mm
-	}
-	\midi { \tempo 4 = 40 }
-    }
+    \midi { \tempo 4 = 60 }
+  }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-    \score {
-	\new Staff { 
-	    \set Score.skipBars = ##t
-	    \set Staff.midiInstrument = #"violin"
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.midiInstrument = #"violin"
 
-            \keepWithTag #'vllayout \violinPartIV
-	}
-
-	\layout {
-	  indent = 5.6 \mm
-	}
-	\midi { \tempo 4 = 110 }
+      \keepWithTag #'vllayout \violinPartII
     }
 
+    \layout {
+      indent = 5.6 \mm
+    }
+    \midi { \tempo 4 = 120 }
+  }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.midiInstrument = #"violin"
+
+      \keepWithTag #'vllayout \violinPartIII
+    }
+
+    \layout {
+      indent = 5.6 \mm
+    }
+    \midi { \tempo 4 = 40 }
+  }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+  \score {
+    \new Staff {
+      \set Score.skipBars = ##t
+      \set Staff.midiInstrument = #"violin"
+
+      \keepWithTag #'vllayout \violinPartIV
+    }
+
+    \layout {
+      indent = 5.6 \mm
+    }
+    \midi { \tempo 4 = 110 }
+  }
+
 }
-	

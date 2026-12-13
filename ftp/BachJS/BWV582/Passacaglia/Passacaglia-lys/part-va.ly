@@ -4,8 +4,8 @@
 \include "functions.ly"
 
 \header {
- \include "headers.ly"
- instrument = "Viola"
+  \include "headers.ly"
+  instrument = "Viola"
 }
 
 %% This is to set the overall staff and
@@ -27,13 +27,13 @@
       \include "rehearsalLetterMarks.ly"
     }
     \new Voice {
-    \include "pageBreaksViola.ly"
+      \include "pageBreaksViola.ly"
     }
     \new Voice {
-    \include "viola.ly"
+      \include "viola.ly"
     }
   >>
-  
+
   \layout { }
   \midi {
     \context {

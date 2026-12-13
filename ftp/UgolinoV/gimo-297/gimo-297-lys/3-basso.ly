@@ -3,7 +3,7 @@
 IIIBasso =  \relative c' {
   \clef "bass"
   \key g\major
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
 
   g8 b a | g4 r8 | g c, d | g,4 r8 | g' c, d | g g, g | g4 g'8 | a a a |
   %9
@@ -14,13 +14,13 @@ IIIBasso =  \relative c' {
   %17
   g4 r8^\fermata | g8 b a | g4 r8 | b c d | g,4 r8 | b8 c d | g,4 r8 | g4 r8 |
   %25
-   g'16[ c,]  d8[ d,] | g g g | g' fis g | d d, d' | g fis g |
+  g'16[ c,]  d8[ d,] | g g g | g' fis g | d d, d' | g fis g |
   %30 NOTE: d4. according to one version
   d4 r8 | a8 a a |
   %32
   d4 d,8 | a'8 a a | d d d | g4 g8 | a4 a,8 | a a a | d8 fis fis | g a a, |
   %40
-  d e fis | g a a, | 
+  d e fis | g a a, |
   %42 NOTE: a' a a, according to one version.
   g' a a, | d' cis16 b a g | fis8 g a | d, d16 d d d | d4. |
 

@@ -7,13 +7,13 @@ bookTitleMarkup = \markup \column {
       \fill-line { \fontsize #10 \italic \fromproperty #'header:composer }
       \vspace #1
       \when-property #'header:poet \fill-line {
-        \fontsize #10 \italic \fromproperty #'header:poet 
+        \fontsize #10 \italic \fromproperty #'header:poet
       }
-      \vspace #5 
+      \vspace #5
     }
   }
   %% Titre
-  \fill-line { 
+  \fill-line {
     \when-property #'header:title \column {
       \vspace #3
       \fill-line { \fontsize #12 \fromproperty #'header:title }
@@ -35,7 +35,7 @@ bookTitleMarkup = \markup \column {
     \when-property #'header:date \column {
       \vspace #1
       \fill-line { \fontsize #5 \fromproperty #'header:date }
-      \vspace #1 
+      \vspace #1
     }
   }
 }
@@ -43,14 +43,14 @@ bookTitleMarkup = \markup \column {
 scoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
   %% Simple titre
   \fill-line {
-    \when-property #'header:titre \column { 
+    \when-property #'header:titre \column {
       \fill-line { \fontsize #3 \fromproperty #'header:titre }
       \vspace #1
     }
   }
   %% Simple titre, plus petit
   \fill-line {
-    \when-property #'header:petitTitre \column { 
+    \when-property #'header:petitTitre \column {
       \fill-line { \italic \fromproperty #'header:petitTitre }
     }
   }
@@ -59,9 +59,9 @@ scoreTitleMarkup = \markup \override #'(baseline-skip . 3) \column {
 oddHeaderMarkup = \markup \fill-line {
   " "
   \on-the-fly #(lambda (layout props arg)
-                (if (< 1 (chain-assoc-get 'page:page-number props -1))
-                    (interpret-markup layout props arg)
-                    empty-stencil))
+                 (if (< 1 (chain-assoc-get 'page:page-number props -1))
+                     (interpret-markup layout props arg)
+                     empty-stencil))
   \fromproperty #'page:page-number-string
 }
 
@@ -73,19 +73,19 @@ evenHeaderMarkup = \markup \fill-line {
 oddFooterMarkup = \markup {
   \column {
     \fill-line {
-      % put copyright only on pagenr. 1 
+      % put copyright only on pagenr. 1
       \on-the-fly #(lambda (layout props arg)
-		    (if (= 1 (chain-assoc-get 'page:page-number props -1))
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (= 1 (chain-assoc-get 'page:page-number props -1))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:longcopyright
     }
     \fill-line {
       % put tagline only on last page
       \on-the-fly #(lambda (layout props arg)
-		    (if (chain-assoc-get 'page:last?  props #f)
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (chain-assoc-get 'page:last?  props #f)
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:tagline
     }
   }
@@ -93,21 +93,21 @@ oddFooterMarkup = \markup {
 
 evenFooterMarkup = \markup {
   \column {
-    
+
     \fill-line {
       % put notice and second page
       \on-the-fly #(lambda (layout props arg)
-		    (if (= 2 (chain-assoc-get 'page:page-number props -1))
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (= 2 (chain-assoc-get 'page:page-number props -1))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:notes
     }
     \fill-line {
       % put tagline only on last page
       \on-the-fly #(lambda (layout props arg)
-		    (if (chain-assoc-get 'page:last?  props #f)
-		     (interpret-markup layout props arg)
-		     empty-stencil))
+                     (if (chain-assoc-get 'page:last?  props #f)
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:tagline
     }
   }

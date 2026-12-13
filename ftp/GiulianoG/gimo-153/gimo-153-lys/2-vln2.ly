@@ -18,12 +18,16 @@ IIVlnII =  \relative c'' {
   cis a8. bes16 a8. g16 f8. e16 |
   %7
   f8. c'16 f8. a16 f4 a, |
-  \times 4/6 { bes8[-. d-. d-. d-. d-. d-.]  d[ bes-. bes-. bes-. bes-. bes-.] |
-   a[-. a-. a-. a-. f'-. f-.]  f[( a,-. a-. a-. a-.  a)-.] |
-   g[-. bes-. bes-. bes-. e-. e-.]  g[ f e d c bes]} |
+  \times 4/6 {
+    bes8[-. d-. d-. d-. d-. d-.]  d[ bes-. bes-. bes-. bes-. bes-.] |
+    a[-. a-. a-. a-. f'-. f-.]  f[( a,-. a-. a-. a-.  a)-.] |
+    g[-. bes-. bes-. bes-. e-. e-.]  g[ f e d c bes]
+  } |
   %11
-  \times 2/3 { a8[ f' c]} \times 2/3 {r  a'[ f]} \times 4/6 {r  d[ c d c bes] |
-   a[ d c bes a g]} a4 g | f r8. g16 f8. e16 d8. cis16 |
+  \times 2/3 { a8[ f' c]} \times 2/3 {r  a'[ f]} \times 4/6 {
+    r  d[ c d c bes] |
+    a[ d c bes a g]
+  } a4 g | f r8. g16 f8. e16 d8. cis16 |
   %14
   d4 r d r | cis r a r | d d bes bes | a r8. bes'16 a8. g16 f8. e16 |
   %18
@@ -31,7 +35,7 @@ IIVlnII =  \relative c'' {
   %24
   f r f r | c r c r | f r f e | f r f e | f bes c c, |
   %29
-  f g8. e16 f4 e8.\trill d32 e | d4 r d r | g r g r | d g a a, | 
+  f g8. e16 f4 e8.\trill d32 e | d4 r d r | g r g r | d g a a, |
   %33
   d'8.\f c16 bes8. a16 gis4 a |
   c8. bes16 a8. g16 fis4 g |

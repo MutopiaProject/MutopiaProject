@@ -22,4 +22,4 @@ fa'8 do'' do'' sib' la'4 sib' |
 do''4. sib'8 la'4 re''8 do'' |
 sib'4. la'8 la'4. sib'8 |
 sol'4. la'8 fad'4. sol'8 |
-sol'2. 
+sol'2.

@@ -54,14 +54,20 @@
         \global \clef "bass"
         {
           \repeat unfold 8 { <re, la, re>4 <re, la, re>4 | }
-          << { dod'16 si dod' re' dod' si dod' re' |
-               dod' si dod' re' dod' si dod' re' |
-               dod'8 re' mi' fad' |
-               dod'4 -\prall dod' |} \\
-             { la la |
-               la la |
-               la s |
-               la la } >>
+          <<
+            {
+              dod'16 si dod' re' dod' si dod' re' |
+              dod' si dod' re' dod' si dod' re' |
+              dod'8 re' mi' fad' |
+              dod'4 -\prall dod' |
+            } \\
+            {
+              la la |
+              la la |
+              la s |
+              la la
+            }
+          >>
           <sol, re sol>4 <sol, re sol> |
           <fad, fad> <fad, fad> |
           <sol, re sol> <sol, re sol> |

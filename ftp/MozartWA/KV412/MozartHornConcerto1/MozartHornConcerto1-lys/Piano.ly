@@ -201,4 +201,3 @@ instrument = "Piano"
     \midi { }
   }
 }
-

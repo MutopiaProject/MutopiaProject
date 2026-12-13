@@ -1,6 +1,6 @@
-Par quels noirs et fâ -- cheux pas -- sa -- ges 
+Par quels noirs et fâ -- cheux pas -- sa -- ges
 m'a "-t-on" fait des -- cendre aux en -- fers
-ce ne sont qu'a -- by -- mes ou -- verts 
+ce ne sont qu'a -- by -- mes ou -- verts
 à sai -- sir de fray -- eur les plus fer -- mes cou -- ra -- ges.
 Ces lieux qui de la mort sont le tri -- ste sé -- jour
 ne re -- çoi -- vent ja -- mais le jour

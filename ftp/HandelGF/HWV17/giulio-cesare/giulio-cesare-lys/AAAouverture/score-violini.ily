@@ -5,12 +5,12 @@ global = \includeNotes #"global"
     \instrStaff \markup "Violino I.II." <<
       \keepWithTag #'() \global
       \clef treble
-      \includeNotes #"tutti" 
+      \includeNotes #"tutti"
     >>
     \instrStaff \markup "Violino III." <<
       \keepWithTag #'() \global
       \clef treble
-      \includeNotes #"violino3" 
+      \includeNotes #"violino3"
     >>
   >>
   \header {

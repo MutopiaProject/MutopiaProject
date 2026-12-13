@@ -151,6 +151,5 @@ violaMvtIII = \relative c'
   g8 r r r4. |
   R2. |
   r8 r ees16\f ees ees8
-    \repeat unfold 3 {r ees16 ees ees8} r8 r r4. |
+  \repeat unfold 3 {r ees16 ees ees8} r8 r r4. |
 }
-

@@ -234,7 +234,7 @@ lower = \relative f, {
   | <c a'>) r <c bes'>2(
   | <f a>4) r \clef bass <c, bes'> r
   | <f a> r r2
-  
+
   \bar "|."
 }
 

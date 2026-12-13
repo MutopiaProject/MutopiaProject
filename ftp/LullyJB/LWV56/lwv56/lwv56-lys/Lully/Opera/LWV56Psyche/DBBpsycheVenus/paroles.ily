@@ -18,7 +18,7 @@ Je suis ré -- duite à dou -- ter de sa flam -- me
 et rien n'est plus cru -- el pour moi que d'en dou -- ter
 mais chaque ins -- tant vous mar -- que sa ten -- dres -- se
 ah mal -- gré les sou -- pirs qu'un a -- mant nous a -- dres -- se
-mal -- gré tous les soins qu'il nous rend 
+mal -- gré tous les soins qu'il nous rend
 il ne faut pas trou -- bler le bon -- heur le plus grand
 qu'un peu trop de dé -- li -- ca -- tes -- se.
 

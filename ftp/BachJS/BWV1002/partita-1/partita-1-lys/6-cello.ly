@@ -26,7 +26,7 @@ viCelloScripts =  {
 }
 
 viCelloStaff =  \context Staff <<
-   \transpose c' f, \viStaff
+  \transpose c' f, \viStaff
   \viCelloGlobal
   \viCelloScripts
 >>
@@ -34,10 +34,10 @@ viCelloStaff =  \context Staff <<
 \score {
   \viCelloStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
   \header {
@@ -45,4 +45,3 @@ viCelloStaff =  \context Staff <<
     opus = ""
   }
 }
-

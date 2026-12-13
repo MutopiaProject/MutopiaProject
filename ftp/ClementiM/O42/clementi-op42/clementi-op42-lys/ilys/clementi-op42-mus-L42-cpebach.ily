@@ -2,321 +2,322 @@
 \include "definitions.ily"
 
 LessonXLIIUpperA =  \relative c'' {
-	\clef treble
-	\key ees \major 
-	\time 2/4
-	\partial 8
-	\ignoreClashNote
-	
-	\stemUp bes8
-	bes[^( g' f ees])
-	ees4-1-3^( d8-2) aes-1
-	aes[^( aes' g f])
-	f4-3^( ees8) bes
-	
-	bes[^( bes' aes g])
-	g-4[^( e-2 f-3 c'-5])
-	bes-4[ as^\switchThreeFive g-5 f-4]
-	es4^1^\switchThreeFour^( d8-1-3) r
+  \clef treble
+  \key ees \major
+  \time 2/4
+  \partial 8
+  \ignoreClashNote
 
-	\stemNeutral
-	r <bes g'>[^(\p-2-5 <aes f'>-1-4 <g ees'>])-1-3
-	\stemDown <g ees'>4^(-1-4 <f d'>8)-1-3 r
-	\stemNeutral r <c' aes'>-1-5[^(\p <bes g'>-2-5 <aes f'>-1-4])
-	<aes f'>4-2-5 <g ees'>8-1-4 \staffDown aes,-2
+  \stemUp bes8
+  bes[^( g' f ees])
+  ees4-1-3^( d8-2) aes-1
+  aes[^( aes' g f])
+  f4-3^( ees8) bes
 
-	\stemUp as[-2 as as as] \stemNeutral \staffUp
-	<d' f c'>4^\markup{\tiny ten} \grace es8 
-	\override TextScript #'extra-offset = #'(0.9 . -2.2 )
-	\once \override Script #'script-priority = #-100
-	d4\trill\turn
-	\revert TextScript #'extra-offset
-	\once \override Script #'script-priority = #-100
-	es16 bes c as g8-1 f\trill\turn
-	es4 r8 \stemUp bes'\p
-	
-	bes2^~
-	bes4. bes8
-	bes2^~
-	bes4. bes8
-	
-	bes2^5^~
-	bes8^5[ g-4 as^\switchFiveFour c-5]~
-	c s4.
-	\stemNeutral ees,!4_( \autoBeamOff d!8) \autoBeamOn <bes' bes'>\ff
-	
-	<bes bes'> r r4
-	r r8 <bes bes'>_\ff
-	<bes bes'> r r4
-	r r8 <es es'>_\ff
-	
-	<es es'> \stemUp <es, g>[ <es g> <es as>]
-	<es as>[ a a bes]
-	<es, c'>4^\markup{\tiny \halign #CENTER ten} \stemNeutral d^\markup{\musicglyph #"scripts.trill"}^\markup{\musicglyph #"scripts.turn"}
-	es r8 g\p
-	
-	\stemUp r8 b^([ d c)]
-	r d^([ f ees)]
-	g ees^([ d c)]
-	bes!4^( a8) f
-	
-	\stemNeutral f-2[_( g-3) g-2_( a-3])
-	a4-2_( bes8-3) g-1
-	g-1_([ a-2) a-1_( bes-2)]
-	\stemUp b4-3_( c8-4) a!-2 \stemNeutral
-	
-	a-2_([ bes!-3) bes-2( b-3)]
-	\stemUp b-2_([ c-3) c-2_( cis-3)]
-	cis-2^([ d-1 ees!-2 e-3)]
-	<a, f'>4.-1-4 <c a'>8-2-5
-	
-	<c aes'>4.-1-4 \stemDown <a' c>8-3-5
-	<aes c>4.-1-3 <aes f'>8-1-5
-	<aes f'\fermata>4. \stemNeutral f,8\p
-	f[^( d' c bes])
-	
-	\stemUp bes4^( a8) es
-	es^([ es' d c])
-	c4^( bes8) f
-	f^([ f' es d)]
-	
-	d^([ b c g')]
-	f^([ es d c)]
-	bes4^( a8) r
-	\stemNeutral r <f' d'>\p^([ <es c'> <d bes'>)]
-	
-	\stemUp <d bes'>4^( <c a'>8) r
-	\stemNeutral r <g' es'>\p^([ <f d'> <es c'>)]
-	\stemUp <ees c'>4^( <d bes'>8)^[ es,]\ff
-	ees[ ees ees ees]
-	
-	\stemNeutral <a c g'>4^\markup{\tiny \halign #CENTER ten} \grace bes8
-	\once \override Script #'script-priority = #-100
-	a4^\trill\turn
-	bes16 f g es d8 \once \override Script #'script-priority = #-100 c^\trill\turn
-	bes4 r
-	\stemUp bes'2\ff^~
-	
-	bes
-	as4^( ges)
-	\grace {
-	\override Flag #'stroke-style = #"grace"
-	f16[ as]
-	\revert Flag #'stroke-style }
-	ges4^( f)
-	d'2^~
-	
-	d4 es^~
-	es es,\p _~
-	es d
-	r <bes bes'>\ff ~
-	
-	<bes bes'> <as! as'!> ~
-	<as as'> \stemDown <as' as'> ~
-	<as as'>4. \stemNeutral as8-1\p
-	\stemNeutral as-1^([ f'-4 ees-3 des-2)]
-	
-	des4-3^( c8-2)_[ ges-1]
-	ges-1^([ ges'-5 f-4 ees-3])
-	ees4-3 ^(des8-2) aes-1
-	as^([ as' ges f)]
-	
-	f-3^([ d!-1 ees-2 bes'-5)]
-	aes-4^([ ges-3 f-1 ees-3)]
-	des4^\switchTwoFour ^( c8-3)\pp aes-2
-	\stemUp aes2-5^~
-	
-	as4. as8
-	as2-5^~
-	as4. \staffDown ges,8^\ff
-	ges8[ ges ges ges]
-	
-	\staffUp \stemNeutral <c' es bes'>4^\markup{\tiny \halign #CENTER ten}
-	\grace des8 \once \override Script #'script-priority = #-100 c4^\trill\turn
-	des16 as bes ges f8^1 \once \override Script #'script-priority = #-100 es^\trill\turn
-	<bes' d! f bes>4^\markup{\tiny \halign #CENTER ten} \once \override Script #'script-priority = #-100 d4^\trill\turn
-	\stemUp es16 bes ces as g8 \once \override Script #'script-priority = #-100 f^\trill\turn
-	
-	\stemNeutral <c' e g! c>4\arpeggio r4\fermata
-	r8 c,[_( e f])
-	aes!4_( g8) r
-	r <e des'>-1-5_([ <f c'>-2-5 <e bes'>-1-4)]
-	
-	<e bes'>4-1-5_( <f as>8-2-4) <b, b'>
-	<b b'>4. <b b'>8\p
-	<b b'>2 ~
-	<b b'>4. <b b'>8\f
-	
-	<b b'>4. <b b'>8
-	<b b'>4^( <a! a'!>8) <c e>\p
-	\key c \major
-	\stemUp e8^([ c' b a)]
-	a4^( gis8) d
-	
-	d^([ d' c b)]
-	b4^( a8) e
-	e^([ e' d c)]
-	c^([ ais b f')]
-	
-	e^([ d c b)]
-	a4^( gis8) r
-	r e'[ gis a]^~
-	a[ fis a g!]
-	
-	r8\p c,[ e f!] ~
-	f[ dis e f,!]\ff
-	\stemUp  \once \override Beam #'positions = #'(1.3 . -0.5)
-	f[ f f \stemDown <d' d'>]\p
-	 \once \override Beam #'positions = #'(-1.3 . 0.8)
-	<d d'>[ <d d'> <d d'> \stemUp fis,]\ff
-	
-	\once \override Beam #'positions = #'(1.3 . -0.5)
-	fis[ fis fis \stemDown <d' d'>]\p \stemNeutral
-	<d d'>4-. <d d'>-.
-	<d d'>-. <d d'>-.
-	s2
-	
-	\repeat unfold 2 {s2}
-	\key ees \major
-	\repeat unfold 2 {s2}
-	
-	s
-	s
-	s
-	es,8^([ cis d as')]
-	
-	g^([ f es d)]
-	c4_( b8) <g' g'>\ff
-	\stemUp <g g'> r r4
-	r r8 <g g'>\ff
-	
-	<g g'> r r4
-	r2
-	s2
-	r4 r8 es
-	
-	\stemUp r4 r8 a
-	a[ a a] <a d>
-	d[ d d] <d g>
-	g[ g g] <g c>
-	
-	\stemNeutral c16 aes! g f es8 \lessScriptPriority d^\trill\turn
-	c4 r8 g
-	g^(^[ des' c bes])
-	\stemUp bes4^( a8) a
-	
-	a^([ es'! d c)]
-	\stemUp r d[\f d as'!]
-	r b[ b f']
-	f_[^( <es g,> <d f,> <c ees,>])
-	
-	d4 c8_[ \lessScriptPriority b]^\trill\turn
-	\stemDown b4^( c8) g\rest   %------------------------rest causing warning
-	\stemUp ges2^~
-	ges4 f^~
-	
-	f es
-	es^( des)
-	aes'!2^~
-	as4 g!^~
-	
-	g f
-	f^( e)
-	\stemUp r <c c'> ~
-	<c c'> <c c'> ~
-	
-	<c c'> <c c'> ~
-	<c c'> <c c'> ~
-	<c c'>8 <des des'> <des des'>4^~
-	<des des'>8 <c c'> <c c'>4^~
-	
-	<c c'>8 <bes bes'>4 <as as'>8
-	<as as'>4^( <g! g'!>8)\noBeam es^\p
-	es([ c' bes as])
-	as4( g8) des
-	
-	des([ des' c bes)]
-	bes4( as8) es
-	es([ es' des c)]
-	c(_[ a bes f')]
-	
-	\stemNeutral es([ des c bes)]
-	as4( 
-	\once \override  DynamicText #'extra-offset = #'(1.8 . -2.9 )
-	\once \override Beam #'damping = #+inf.0
-	g8)_\f \staffDown ees,
-	s2
-	\stemUp as2^~
-	
-	as8[ as as \staffUp \stemDown as']
-	\stemNeutral as2 ~
-	as4. f8\p
-	es4_( \stemUp \once \override Beam #'damping = #+10 des8) \staffDown f,^\f \stemNeutral
-	
-	f^(^[ des' c bes)]
-	\stemUp bes2^~
-	bes8[ bes bes \staffUp \stemDown bes']
-	bes2 ~ \stemNeutral
-	
-	bes4. g8\p
-	f4_( ees8) es-1-4
-	es-1-4 f-2-5 f-1-4 g-2-5
-	g4-1-4 as8-2-5 f-1-4
-	
-	f-1-4 g-2-5 g-1-4 a-2-5
-	a4-1-4 bes8-2-5 g-1-4
-	g-2( aes!-3) as-2( a-3)
-	a-2( bes-3) bes-2(^[ b-3)]
-	
-	b-1 c4-2 d8-1^~
-	d es4-2 e8-1 ~
-	e f4-2 g8-1~
-	g aes!4-2 b8-4~
-	
-	b c-5 bes16 as g f-1
-	ees!4-3( d8-2) <bes bes'>\ff
-	<bes bes'>4. <d d'>8
-	<d d'>4 r8 <bes, bes'>
-	
-	<bes bes'>4. <f'' f'>8
-	\stemUp <f f'>2^~
-	<f f'>4. bes,8
-	bes^([ g' f es)]
-	
-	\stemUp es4^( d8) as
-	aes^([ aes' g f])
-	f4^( ees8) bes
-	bes^([ bes' as g)]
-	
-	g[ e f c']
-	bes[ as g f]
-	es!4^( d8) r
-	\stemNeutral r <bes g'>([\p <as f'> <g es'>)]
-	
-	\stemDown <g es'>4^( <f d'>8) r
-	r <c' as'>^([\p <bes g'> <as f'>)]
-	<as f'>4^( <g es'>8)\noBeam \staffDown \stemUp  as,
-	as[ as as as]
-	
-	\staffUp	
-	\stemDown <d' f c'>4^\markup{\tiny \halign #CENTER ten} \grace es8 \lessScriptPriority d4^\trill\turn
-	es16 bes c as \stemUp g8 \lessScriptPriority f^\trill\turn
-	es4 r8 bes\p
-	bes[( es d g)]
-	
-	f([ es d f)]
-	\once \override Beam #'positions = #'(1 . -1.3)
-	\times 4/6 { es[( d c \staffDown bes g f])}
-	\once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) ) bes2^(
-	\lessScriptPriority as4.)^\trill\turn as8
-	
-	\once \override Beam #'positions = #'(11.8 . 10.8)
-	as([ \staffUp f' es d]
-	bes'[ as g f])
-	\once \override Beam #'positions = #'(1 . -1.3)
-	\stemUp \times 4/6 { es[ d c \staffDown bes as g]}
-	\once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) )
-	f2^(
+  bes[^( bes' aes g])
+  g-4[^( e-2 f-3 c'-5])
+  bes-4[ as^\switchThreeFive g-5 f-4]
+  es4^1^\switchThreeFour^( d8-1-3) r
+
+  \stemNeutral
+  r <bes g'>[^(\p-2-5 <aes f'>-1-4 <g ees'>])-1-3
+  \stemDown <g ees'>4^(-1-4 <f d'>8)-1-3 r
+  \stemNeutral r <c' aes'>-1-5[^(\p <bes g'>-2-5 <aes f'>-1-4])
+  <aes f'>4-2-5 <g ees'>8-1-4 \staffDown aes,-2
+
+  \stemUp as[-2 as as as] \stemNeutral \staffUp
+  <d' f c'>4^\markup{\tiny ten} \grace es8
+  \override TextScript #'extra-offset = #'(0.9 . -2.2 )
+  \once \override Script #'script-priority = #-100
+  d4\trill\turn
+  \revert TextScript #'extra-offset
+  \once \override Script #'script-priority = #-100
+  es16 bes c as g8-1 f\trill\turn
+  es4 r8 \stemUp bes'\p
+
+  bes2^~
+  bes4. bes8
+  bes2^~
+  bes4. bes8
+
+  bes2^5^~
+  bes8^5[ g-4 as^\switchFiveFour c-5]~
+  c s4.
+  \stemNeutral ees,!4_( \autoBeamOff d!8) \autoBeamOn <bes' bes'>\ff
+
+  <bes bes'> r r4
+  r r8 <bes bes'>_\ff
+  <bes bes'> r r4
+  r r8 <es es'>_\ff
+
+  <es es'> \stemUp <es, g>[ <es g> <es as>]
+  <es as>[ a a bes]
+  <es, c'>4^\markup{\tiny \halign #CENTER ten} \stemNeutral d^\markup{\musicglyph #"scripts.trill"}^\markup{\musicglyph #"scripts.turn"}
+  es r8 g\p
+
+  \stemUp r8 b^([ d c)]
+  r d^([ f ees)]
+  g ees^([ d c)]
+  bes!4^( a8) f
+
+  \stemNeutral f-2[_( g-3) g-2_( a-3])
+  a4-2_( bes8-3) g-1
+  g-1_([ a-2) a-1_( bes-2)]
+  \stemUp b4-3_( c8-4) a!-2 \stemNeutral
+
+  a-2_([ bes!-3) bes-2( b-3)]
+  \stemUp b-2_([ c-3) c-2_( cis-3)]
+  cis-2^([ d-1 ees!-2 e-3)]
+  <a, f'>4.-1-4 <c a'>8-2-5
+
+  <c aes'>4.-1-4 \stemDown <a' c>8-3-5
+  <aes c>4.-1-3 <aes f'>8-1-5
+  <aes f'\fermata>4. \stemNeutral f,8\p
+  f[^( d' c bes])
+
+  \stemUp bes4^( a8) es
+  es^([ es' d c])
+  c4^( bes8) f
+  f^([ f' es d)]
+
+  d^([ b c g')]
+  f^([ es d c)]
+  bes4^( a8) r
+  \stemNeutral r <f' d'>\p^([ <es c'> <d bes'>)]
+
+  \stemUp <d bes'>4^( <c a'>8) r
+  \stemNeutral r <g' es'>\p^([ <f d'> <es c'>)]
+  \stemUp <ees c'>4^( <d bes'>8)^[ es,]\ff
+  ees[ ees ees ees]
+
+  \stemNeutral <a c g'>4^\markup{\tiny \halign #CENTER ten} \grace bes8
+  \once \override Script #'script-priority = #-100
+  a4^\trill\turn
+  bes16 f g es d8 \once \override Script #'script-priority = #-100 c^\trill\turn
+  bes4 r
+  \stemUp bes'2\ff^~
+
+  bes
+  as4^( ges)
+  \grace {
+    \override Flag #'stroke-style = #"grace"
+    f16[ as]
+    \revert Flag #'stroke-style
+  }
+  ges4^( f)
+  d'2^~
+
+  d4 es^~
+  es es,\p _~
+  es d
+  r <bes bes'>\ff ~
+
+  <bes bes'> <as! as'!> ~
+  <as as'> \stemDown <as' as'> ~
+  <as as'>4. \stemNeutral as8-1\p
+  \stemNeutral as-1^([ f'-4 ees-3 des-2)]
+
+  des4-3^( c8-2)_[ ges-1]
+  ges-1^([ ges'-5 f-4 ees-3])
+  ees4-3 ^(des8-2) aes-1
+  as^([ as' ges f)]
+
+  f-3^([ d!-1 ees-2 bes'-5)]
+  aes-4^([ ges-3 f-1 ees-3)]
+  des4^\switchTwoFour ^( c8-3)\pp aes-2
+  \stemUp aes2-5^~
+
+  as4. as8
+  as2-5^~
+  as4. \staffDown ges,8^\ff
+  ges8[ ges ges ges]
+
+  \staffUp \stemNeutral <c' es bes'>4^\markup{\tiny \halign #CENTER ten}
+  \grace des8 \once \override Script #'script-priority = #-100 c4^\trill\turn
+  des16 as bes ges f8^1 \once \override Script #'script-priority = #-100 es^\trill\turn
+  <bes' d! f bes>4^\markup{\tiny \halign #CENTER ten} \once \override Script #'script-priority = #-100 d4^\trill\turn
+  \stemUp es16 bes ces as g8 \once \override Script #'script-priority = #-100 f^\trill\turn
+
+  \stemNeutral <c' e g! c>4\arpeggio r4\fermata
+  r8 c,[_( e f])
+  aes!4_( g8) r
+  r <e des'>-1-5_([ <f c'>-2-5 <e bes'>-1-4)]
+
+  <e bes'>4-1-5_( <f as>8-2-4) <b, b'>
+  <b b'>4. <b b'>8\p
+  <b b'>2 ~
+  <b b'>4. <b b'>8\f
+
+  <b b'>4. <b b'>8
+  <b b'>4^( <a! a'!>8) <c e>\p
+  \key c \major
+  \stemUp e8^([ c' b a)]
+  a4^( gis8) d
+
+  d^([ d' c b)]
+  b4^( a8) e
+  e^([ e' d c)]
+  c^([ ais b f')]
+
+  e^([ d c b)]
+  a4^( gis8) r
+  r e'[ gis a]^~
+  a[ fis a g!]
+
+  r8\p c,[ e f!] ~
+  f[ dis e f,!]\ff
+  \stemUp  \once \override Beam #'positions = #'(1.3 . -0.5)
+  f[ f f \stemDown <d' d'>]\p
+  \once \override Beam #'positions = #'(-1.3 . 0.8)
+  <d d'>[ <d d'> <d d'> \stemUp fis,]\ff
+
+  \once \override Beam #'positions = #'(1.3 . -0.5)
+  fis[ fis fis \stemDown <d' d'>]\p \stemNeutral
+  <d d'>4-. <d d'>-.
+  <d d'>-. <d d'>-.
+  s2
+
+  \repeat unfold 2 {s2}
+  \key ees \major
+  \repeat unfold 2 {s2}
+
+  s
+  s
+  s
+  es,8^([ cis d as')]
+
+  g^([ f es d)]
+  c4_( b8) <g' g'>\ff
+  \stemUp <g g'> r r4
+  r r8 <g g'>\ff
+
+  <g g'> r r4
+  r2
+  s2
+  r4 r8 es
+
+  \stemUp r4 r8 a
+  a[ a a] <a d>
+  d[ d d] <d g>
+  g[ g g] <g c>
+
+  \stemNeutral c16 aes! g f es8 \lessScriptPriority d^\trill\turn
+  c4 r8 g
+  g^(^[ des' c bes])
+  \stemUp bes4^( a8) a
+
+  a^([ es'! d c)]
+  \stemUp r d[\f d as'!]
+  r b[ b f']
+  f_[^( <es g,> <d f,> <c ees,>])
+
+  d4 c8_[ \lessScriptPriority b]^\trill\turn
+  \stemDown b4^( c8) g\rest   %------------------------rest causing warning
+  \stemUp ges2^~
+  ges4 f^~
+
+  f es
+  es^( des)
+  aes'!2^~
+  as4 g!^~
+
+  g f
+  f^( e)
+  \stemUp r <c c'> ~
+  <c c'> <c c'> ~
+
+  <c c'> <c c'> ~
+  <c c'> <c c'> ~
+  <c c'>8 <des des'> <des des'>4^~
+  <des des'>8 <c c'> <c c'>4^~
+
+  <c c'>8 <bes bes'>4 <as as'>8
+  <as as'>4^( <g! g'!>8)\noBeam es^\p
+  es([ c' bes as])
+  as4( g8) des
+
+  des([ des' c bes)]
+  bes4( as8) es
+  es([ es' des c)]
+  c(_[ a bes f')]
+
+  \stemNeutral es([ des c bes)]
+  as4(
+  \once \override  DynamicText #'extra-offset = #'(1.8 . -2.9 )
+  \once \override Beam #'damping = #+inf.0
+  g8)_\f \staffDown ees,
+  s2
+  \stemUp as2^~
+
+  as8[ as as \staffUp \stemDown as']
+  \stemNeutral as2 ~
+  as4. f8\p
+  es4_( \stemUp \once \override Beam #'damping = #+10 des8) \staffDown f,^\f \stemNeutral
+
+  f^(^[ des' c bes)]
+  \stemUp bes2^~
+  bes8[ bes bes \staffUp \stemDown bes']
+  bes2 ~ \stemNeutral
+
+  bes4. g8\p
+  f4_( ees8) es-1-4
+  es-1-4 f-2-5 f-1-4 g-2-5
+  g4-1-4 as8-2-5 f-1-4
+
+  f-1-4 g-2-5 g-1-4 a-2-5
+  a4-1-4 bes8-2-5 g-1-4
+  g-2( aes!-3) as-2( a-3)
+  a-2( bes-3) bes-2(^[ b-3)]
+
+  b-1 c4-2 d8-1^~
+  d es4-2 e8-1 ~
+  e f4-2 g8-1~
+  g aes!4-2 b8-4~
+
+  b c-5 bes16 as g f-1
+  ees!4-3( d8-2) <bes bes'>\ff
+  <bes bes'>4. <d d'>8
+  <d d'>4 r8 <bes, bes'>
+
+  <bes bes'>4. <f'' f'>8
+  \stemUp <f f'>2^~
+  <f f'>4. bes,8
+  bes^([ g' f es)]
+
+  \stemUp es4^( d8) as
+  aes^([ aes' g f])
+  f4^( ees8) bes
+  bes^([ bes' as g)]
+
+  g[ e f c']
+  bes[ as g f]
+  es!4^( d8) r
+  \stemNeutral r <bes g'>([\p <as f'> <g es'>)]
+
+  \stemDown <g es'>4^( <f d'>8) r
+  r <c' as'>^([\p <bes g'> <as f'>)]
+  <as f'>4^( <g es'>8)\noBeam \staffDown \stemUp  as,
+  as[ as as as]
+
+  \staffUp
+  \stemDown <d' f c'>4^\markup{\tiny \halign #CENTER ten} \grace es8 \lessScriptPriority d4^\trill\turn
+  es16 bes c as \stemUp g8 \lessScriptPriority f^\trill\turn
+  es4 r8 bes\p
+  bes[( es d g)]
+
+  f([ es d f)]
+  \once \override Beam #'positions = #'(1 . -1.3)
+  \times 4/6 { es[( d c \staffDown bes g f])}
+  \once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) ) bes2^(
+  \lessScriptPriority as4.)^\trill\turn as8
+
+  \once \override Beam #'positions = #'(11.8 . 10.8)
+  as([ \staffUp f' es d]
+  bes'[ as g f])
+  \once \override Beam #'positions = #'(1 . -1.3)
+  \stemUp \times 4/6 { es[ d c \staffDown bes as g]}
+  \once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) )
+  f2^(
 
   \lessScriptPriority es4)^\trill\turn \staffUp c'8\rest bes
   bes^([ bes' as g)]
@@ -344,7 +345,7 @@ LessonXLIIUpperA =  \relative c'' {
   <f c'>2^1^\switchThreeFour(
   <es g>4-2-3) s4
   \bar "|."
-  }
+}
 LessonXLIIUpperB =  \relative c'' {
   \ignoreClashNote
   \stemDown g8\p
@@ -359,7 +360,7 @@ LessonXLIIUpperB =  \relative c'' {
   g4 f8 s
 
   \repeat unfold 8 {s2}
-  
+
   r8 bes,( g' es)
   es4_( d)
   r8 as'_([ d, f)]
@@ -650,12 +651,12 @@ LessonXLIIUpperB =  \relative c'' {
   s
   s
   s
-  }
-  
+}
+
 LessonXLIIUpper = {
   <<
-  \new Voice { \voiceOne \LessonXLIIUpperA }
-  \new Voice { \voiceTwo \LessonXLIIUpperB }
+    \new Voice { \voiceOne \LessonXLIIUpperA }
+    \new Voice { \voiceTwo \LessonXLIIUpperB }
   >>
 }
 
@@ -772,10 +773,10 @@ LessonXLIILowerA =  \relative c {
   \override Beam #'positions = #'(0 . 0) <ges ges'>[ <ges ges'> <ges ges'> <ges ges'>] \revert Beam #'positions
 
   \stemDown <ges'' c es>4^\markup{\tiny \halign #CENTER ten} \stemUp <as es'>
-  \stemNeutral  \once \override Beam #'positions = #'(-1.8 . 1.0) 
+  \stemNeutral  \once \override Beam #'positions = #'(-1.8 . 1.0)
   f8[ ges as \stemUp as,]
   \stemDown <as' d! f>4_\markup{\tiny \halign #CENTER ten} \stemUp <bes f'>
-  \stemDown \once \override Beam #'positions = #'(-1.6 . 1.4) 
+  \stemDown \once \override Beam #'positions = #'(-1.6 . 1.4)
   ges8[ as bes \stemUp bes,] \stemNeutral
 
   <bes' e g>4\arpeggio r8\fermata c,\p
@@ -900,21 +901,24 @@ LessonXLIILowerA =  \relative c {
 
   aes[ fis g bes]
   as4^( g8)\noBeam \crossStaff { g}
-  \autoBeamOff \crossStaff { \shiftOff g_( as) as_( bes)
-  bes4 c8 a }
+  \autoBeamOff \crossStaff {
+    \shiftOff g_( as) as_( bes)
+    bes4 c8 a
+  }
 
   \crossStaff{
-  a_( bes) bes_( c)
-  c4 des8 bes}
+    a_( bes) bes_( c)
+    c4 des8 bes
+  }
   \autoBeamOn \stemNeutral
   \override Fingering #'staff-padding = #'()
   bes_2( ces_1) ces_2( c_1)
   c_3( des_2) des_2( d_1)
-  
+
 
   es4_2 b^4
   c-1 \stemUp <bes!^4^2>
-  
+
   <c^3^1> c
   \revert Fingering #'staff-padding
   c g
@@ -945,7 +949,7 @@ LessonXLIILowerA =  \relative c {
   <as as'>[ <as as'> <as as'> <as as'>]
 
   \stemDown <as'' d f>4^\markup{\tiny \halign #CENTER ten} \stemUp <bes f'>
-  \stemDown  \once \override Beam #'positions = #'(-1.0 . 1.2) 
+  \stemDown  \once \override Beam #'positions = #'(-1.0 . 1.2)
   g8[ as bes \stemUp bes,]
   ees[ bes ees,] r
   r2
@@ -954,7 +958,7 @@ LessonXLIILowerA =  \relative c {
   r
   b'4\rest f~
   f4 f
-  
+
 
   b2\rest
   r
@@ -985,12 +989,12 @@ LessonXLIILowerA =  \relative c {
   as4( g8) r
   r2
   r
-  }
+}
 LessonXLIILowerB =  \relative c' {
-	\clef bass
-	\key ees \major 
-	\time 2/4
-	\partial 8
+  \clef bass
+  \key ees \major
+  \time 2/4
+  \partial 8
   s8
   s2
   s
@@ -1304,11 +1308,11 @@ LessonXLIILowerB =  \relative c' {
   s
   s
   s
-  }
- 
- LessonXLIILower = {
+}
+
+LessonXLIILower = {
   <<
-  \new Voice { \voiceOne \LessonXLIILowerA }
-  \new Voice { \voiceTwo \LessonXLIILowerB }
+    \new Voice { \voiceOne \LessonXLIILowerA }
+    \new Voice { \voiceTwo \LessonXLIILowerB }
   >>
 }

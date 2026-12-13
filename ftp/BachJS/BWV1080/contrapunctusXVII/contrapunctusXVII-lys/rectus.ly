@@ -4,9 +4,9 @@
 
 % Rectus midi file %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\score{<<	
-	\keepWithTag #'rectus \music
-	>>
-	\midi{\tempo 4=110}
+\score{
+  <<
+    \keepWithTag #'rectus \music
+  >>
+  \midi{\tempo 4=110}
 }
-

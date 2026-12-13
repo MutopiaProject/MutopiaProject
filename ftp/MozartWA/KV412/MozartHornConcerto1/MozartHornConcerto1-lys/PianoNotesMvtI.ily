@@ -18,10 +18,10 @@ pianoMvtIRight = \relative c''
   d8 d fis16( g a fis) e4.( d8) |
   g8-. b,( cis d e8.) cis16 a8 a |
   d8 d fis16( g a fis)
-    <<
-      \new Voice {\voiceOne e8.( fis16 e8 fis)}
-      \new Voice {\voiceTwo r8 cis4( d8)}
-    >> |
+  <<
+    \new Voice {\voiceOne e8.( fis16 e8 fis)}
+    \new Voice {\voiceTwo r8 cis4( d8)}
+  >> |
   <g b,>8( <b, g> <d fis,> <cis e>) <cis e,>4( <d fis,>8) a |
   <d fis,>8 <d fis,> << {fis16( g a fis) e4.( fis8)} \\ {d4 cis4.( d8)} >> |
   <b e g>8( <b e,> <cis e,> <d fis,>) << {e8.( cis16 a8) a} \\ {a4 cis,} >> |
@@ -147,10 +147,10 @@ pianoMvtIRight = \relative c''
   d-. d-. fis16( g a fis) e4.( fis8) |
   g8-. b,( cis d) e8.( cis16 a8) a-. |
   d8-. d-. fis16( g a fis)
-    <<
-      \new Voice {\voiceOne e8.( fis16 e8 fis)}
-      \new Voice {\voiceTwo r8 cis4( d8)}
-    >> |
+  <<
+    \new Voice {\voiceOne e8.( fis16 e8 fis)}
+    \new Voice {\voiceTwo r8 cis4( d8)}
+  >> |
   <g b,>8( <b, g> <d fis,> <cis e>) <cis e,>4( <d fis,>8) r |
 
   %G
@@ -189,10 +189,10 @@ pianoMvtILeft = \relative c
   \repeat unfold 2 {d fis a d} |
   g, b d g g, b e g |
   a, d \clef treble fis a
-    <<
-      \new Voice {\voiceOne <a fis> <fis d> <g e> <e cis>}
-      \new Voice {\voiceTwo a,4 a}
-    >> |
+  <<
+    \new Voice {\voiceOne <a fis> <fis d> <g e> <e cis>}
+    \new Voice {\voiceTwo a,4 a}
+  >> |
   \clef bass
   \repeat unfold 2
   {
@@ -443,4 +443,3 @@ pianoMvtIDynamics =
 pianoMvtIPedals =
 {
 }
-

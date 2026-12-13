@@ -82,7 +82,7 @@ LessonXLIVUpperOne= \relative c'' {
   \grace e16 dis8 cis16 b \alignBeamFive e8 \staffDown a,                      | %46
   \forceStemLeft gis4 fis\trill                                                | %47
   e4 \staffUp \stemNeutral e''16 \f d!16 cis16 \trill b16_\DCfermataText       | %48
-  \bar "|." 
+  \bar "|."
   s2 \bar "||"                                                                 | %49
   b4\rest b8\rest a                                                            | %50
   \grace a8-3 gis4.-2 bis8-4                                                   | %51
@@ -108,7 +108,7 @@ LessonXLIVUpperOne= \relative c'' {
   b8\rest b[ a gis]                                                            | %71
   a4 gis\trill                                                                 | %72
   \staffDown fis \staffUp \grace b'16 a16\f[ gis a b]                          | %73
-  \bar "|."	
+  \bar "|."
 }
 
 LessonXLIVUpperTwo= \relative c'' {
@@ -137,7 +137,7 @@ LessonXLIVUpperTwo= \relative c'' {
   <cis'^2>8_[ \allowFingeringInStaff
   <d^3> \allowFingeringInStaff \moveFingeringTwo
   <a^1>]                                                                       | %18
-  s2 \staffDown \stemUp                                                        | %19                   
+  s2 \staffDown \stemUp                                                        | %19
   \revert Beam #'positions
   d8\rest ais[ b fis]                                                          | %20
   s2                                                                           | %21
@@ -264,10 +264,10 @@ LessonXLIVBreaks = {
 
 LessonXLIVsoprano = {
   <<
-  \new Voice { \voiceOne \LessonXLIVUpperOne }
-  \new Voice { \voiceTwo \LessonXLIVUpperTwo }
-  \new Voice { \voiceThree \LessonXLIVBUpperThree}
-  \new Voice { \voiceFour \LessonXLIVBreaks } 
+    \new Voice { \voiceOne \LessonXLIVUpperOne }
+    \new Voice { \voiceTwo \LessonXLIVUpperTwo }
+    \new Voice { \voiceThree \LessonXLIVBUpperThree}
+    \new Voice { \voiceFour \LessonXLIVBreaks }
   >>
 }
 
@@ -381,10 +381,10 @@ LessonXLIVLowerTwo= \relative c {
   gis4.-5 gis8-5                                                               | %21
   \alignBeamTwo
   fis8-4[ e'-1 fis-2 d-3]                                                      | %22
-  \stemDown b,4\rest e                                                         | %23                        
+  \stemDown b,4\rest e                                                         | %23
   \stemUp a,2                                                                  | %24
- % \override Staff.RehearsalMark #'direction = #DOWN
- % \mark \markup { \musicglyph #"scripts.dfermata" }  ------------> This is causing warnings
+  % \override Staff.RehearsalMark #'direction = #DOWN
+  % \mark \markup { \musicglyph #"scripts.dfermata" }  ------------> This is causing warnings
   s2 \stemNeutral                                                              | %25
   <e''_3>2                                                                     | %26
   s2                                                                           | %27
@@ -430,9 +430,7 @@ LessonXLIVLowerTwo= \relative c {
 
 LessonXLIVbass = {
   <<
-  \new Voice { \voiceOne \LessonXLIVLowerOne }
-  \new Voice { \voiceTwo \LessonXLIVLowerTwo }
+    \new Voice { \voiceOne \LessonXLIVLowerOne }
+    \new Voice { \voiceTwo \LessonXLIVLowerTwo }
   >>
 }
-
-

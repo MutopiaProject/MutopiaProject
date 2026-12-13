@@ -453,4 +453,3 @@ hornTwoMvtI = \relative c'
   c' r r |
   e, r r | \bar "|."
 }
-

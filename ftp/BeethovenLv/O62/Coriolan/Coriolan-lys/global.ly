@@ -9,8 +9,8 @@ ffsempremarkup = \markup { \normal-text \italic sempre \dynamic ff }
 ffsempre = #(make-dynamic-script ffsempremarkup)
 
 global =  {
-	\Tempo
-	\Time
-	\Key
-	\End
+  \Tempo
+  \Time
+  \Key
+  \End
 }

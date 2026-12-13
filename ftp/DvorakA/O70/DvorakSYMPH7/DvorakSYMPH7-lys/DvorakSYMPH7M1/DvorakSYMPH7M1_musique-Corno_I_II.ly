@@ -362,8 +362,10 @@ SgMaCornoI = \relative c'' {
   \mark \default    % Mark Q - mesure 301
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMaFlautoI" #UP {s4 * 0 -\tweak #'X-offset #2 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Flauto I"} R1 * 6/8 * 2}
+  \cueDuring #"scoreSgMaFlautoI" #UP {
+    s4 * 0 -\tweak #'X-offset #2 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Flauto I"} R1 * 6/8 * 2
+  }
   \oneMMRNumberOn
 
   \override DynamicLineSpanner #'staff-padding = #2.6
@@ -620,8 +622,10 @@ SgMaCornoII = \relative c' {
   R1 * 6/8 * 8
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMaCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-     ^\markup { \fontsize #-3 "Corno I"} R1 * 6/8}
+  \cueDuring #"scoreSgMaCornoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Corno I"} R1 * 6/8
+  }
   \oneMMRNumberOn
 
   \mark \default    % Mark M - mesure 237

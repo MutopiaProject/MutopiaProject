@@ -11,10 +11,10 @@ IVlnII =  \relative c'' {
 
   %page 16
   \partial 8 f8 | <bes d, f,>4 r8 d,16 es  d8[ \times 2/3 {g16 f es]}
-     d8[ \times 2/3 {g16 f es]} |
+  d8[ \times 2/3 {g16 f es]} |
   %2
   d4 r8 bes,16 c  d8[ \times 2/3 {g16 f es]}
-     d8[ \times 2/3 {g16 f es]} |
+  d8[ \times 2/3 {g16 f es]} |
   %3
   d4 r8 f'16 fis g8. es16 d c bes a |
   \times 2/3 { bes16[ c d} d8] r f,16 fis g8. g16 f? es d c |
@@ -27,14 +27,14 @@ IVlnII =  \relative c'' {
   c-| e( g  e) c-| e( g  e) g8 f f4 |
   f16-| a( c  a) f-| a( c  a) f-| a( c  a) f-| a( c  a) |
   bes-| d( f  d) bes-| d( f  d) bes-| d( f  d) bes-| d( f  d) |
-  %13 
+  %13
   f,-| a( c  a) f-| a( c  a) f-| a( c  a) f-| a( c  a) |
   bes8. f'16 bes a g f es d c bes bes'8 bes |
   bes8. f16 bes a g f es d c bes bes'8 bes |
-   bes8[ r16 d,] d16. bes32 bes16. d32  c8.[ g'16] f es d c |
+  bes8[ r16 d,] d16. bes32 bes16. d32  c8.[ g'16] f es d c |
   %16 Note: d16. bes32 bes16. d32 was written d16 bes bes d in the manuscript.
-   bes8.[ d,16] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
-   bes8[ <d bes>16 <d bes>] <d bes>8 <d bes> <d bes>4 r4 |
+  bes8.[ d,16] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
+  bes8[ <d bes>16 <d bes>] <d bes>8 <d bes> <d bes>4 r4 |
   %18
   r8 bes d bes r bes16 c d8 bes | r bes d bes r bes16 c d8 bes |
   bes bes' a f bes bes,16 c d8 bes |
@@ -47,20 +47,20 @@ IVlnII =  \relative c'' {
   r f f f r f f f | r f f f r c c c | r c c c f bes a g | f bes a g f4 r |
   %33
   f8 bes, c c <f a,>4 r | f8 bes, c c % Note: Here the bars get out of sync
-    <f' c f,>4 r8 <<{a,16 bes} \\ {f g}>> |
+  <f' c f,>4 r8 <<{a,16 bes} \\ {f g}>> |
   %35
-   a8[ \times 2/3 {d16 c bes]}  a8[ \times 2/3 {d16 c bes]} a8 a r4 |
+  a8[ \times 2/3 {d16 c bes]}  a8[ \times 2/3 {d16 c bes]} a8 a r4 |
   e8 e e e f4 r |
   e8 e e e  f8[ \times 2/3 {f'16 g a]} \times 4/6 { a[ a a a a a]} |
   %38
-   a8[ r16 c,] <c\trill a>8.[ <bes g>32 f]  e8[ \times 2/3 {es'16 f g]}
-    \times 4/6 { g[ g g g g g]} |
+  a8[ r16 c,] <c\trill a>8.[ <bes g>32 f]  e8[ \times 2/3 {es'16 f g]}
+  \times 4/6 { g[ g g g g g]} |
   g8. g,16 g8. f32 e  f8[ r16 c'] f c c a |
   f' c c a a' f f a, \grace a8 bes4. bes'8 |
   %41
   \times 4/6 { a16[ g f e d c]  f[ f f e! e e]}  f8[ \times 2/3 {f16 g a]}
-    \times 4/6 { a[ a a a a a]} |
-   a8[ \times 2/3 {f,16 g a]} \times 4/6 { a[ a a a a a]} a8 f16 g a8 f |
+  \times 4/6 { a[ a a a a a]} |
+  a8[ \times 2/3 {f,16 g a]} \times 4/6 { a[ a a a a a]} a8 f16 g a8 f |
   %43
   r f a f r f16 g a8 f | f f c c f f16 g a8 f | f f c c f4 r |
   %46

@@ -14,4 +14,4 @@ sib,2 sib2 |
 re1 |
 mib2 mi2 -\prall |
 fa4 sib,4 fa,2 |
-sib,2. 
+sib,2.

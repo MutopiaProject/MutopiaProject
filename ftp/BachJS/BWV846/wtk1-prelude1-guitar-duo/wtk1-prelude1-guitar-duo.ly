@@ -7,33 +7,33 @@
 % manuscript is available on IMSLP #330042.
 
 \header{
- title = "Das Wohltemperierte Klavier I - Praeludium 1"
- subtitle = \markup { "Three Transcriptions for Guitar Duo" }
- composer = "Johann Sebastian Bach (1685-1750)"
- opus = "BWV 846"
- style = "Baroque"
- date = "1722"
- source = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)" % IMSLP #330042
- moreInfo = "Three guitar duo transciptions, for Fidelity, Felicity and Facility, respectively.  The first is the most accurate, though more difficult.  The third has easy fingerings for beginners, while the second is the happy medium."
+  title = "Das Wohltemperierte Klavier I - Praeludium 1"
+  subtitle = \markup { "Three Transcriptions for Guitar Duo" }
+  composer = "Johann Sebastian Bach (1685-1750)"
+  opus = "BWV 846"
+  style = "Baroque"
+  date = "1722"
+  source = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)" % IMSLP #330042
+  moreInfo = "Three guitar duo transciptions, for Fidelity, Felicity and Facility, respectively.  The first is the most accurate, though more difficult.  The third has easy fingerings for beginners, while the second is the happy medium."
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "BachJS"
- mutopiatitle = "Das Wohltemperierte Klavier I, Praeludium I"
- mutopiaopus = "BWV 846"
- mutopiadate = "1722"
- mutopiasource = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)"
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "BachJS"
+  mutopiatitle = "Das Wohltemperierte Klavier I, Praeludium I"
+  mutopiaopus = "BWV 846"
+  mutopiadate = "1722"
+  mutopiasource = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)"
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2017/11/06-2206"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
- mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by " \maintainer ", " \footer } } } }
+  footer = "Mutopia-2017/11/06-2206"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
+  mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by " \maintainer ", " \footer } } } }
 }
 
 \paper{
@@ -46,7 +46,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \combine \null \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -125,8 +126,8 @@ fingerRevert = \revert Fingering.staff-padding
 % abbreviation to tweak a fingering location
 % e.g. <cis'-\fngXY #'(0 . 0.5)-1>
 fngXY = #(define-scheme-function (parser location xy fng) (number-pair? string-or-music?) #{
-     \tweak extra-offset #xy #fng
-#})
+  \tweak extra-offset #xy #fng
+           #})
 
 % right hand fingers
 P = \rightHandFinger #1
@@ -148,8 +149,8 @@ stringRight = \set stringNumberOrientations = #'(right)
 
 % abbreviation to tweak sting number location
 strXY = #(define-scheme-function (parser location xy str) (number-pair? string-or-music?) #{
-     \tweak StringNumber.extra-offset #xy #str
-#})
+  \tweak StringNumber.extra-offset #xy #str
+           #})
 
 % harmonics
 headHarmonic = \override Staff.NoteHead.style = #'harmonic
@@ -183,32 +184,32 @@ my-diag-thickness = #'0.5
 
 % function to set fret-diagram properties from variables named above
 setFretDiagramProperties = #(define-music-function (parser location) () #{
- \override Voice.TextScript.fret-diagram-details.finger-code = \my-finger-code
- \override Voice.TextScript.fret-diagram-details.fret-label-font-mag = \my-font-mag
- \override Voice.TextScript.fret-diagram-details.orientation = \my-orientation
- \override Voice.TextScript.fret-diagram-details.mute-string = \my-mute-string
- \override Voice.TextScript.fret-diagram-details.dot-radius = \my-dot-radius
- \override Voice.TextScript.fret-diagram-details.xo-font-magnification = \my-xo-mag
- \override Voice.TextScript.size = \my-diag-size
- \override Voice.TextScript.thickness = \my-diag-thickness
-#} )
+  \override Voice.TextScript.fret-diagram-details.finger-code = \my-finger-code
+  \override Voice.TextScript.fret-diagram-details.fret-label-font-mag = \my-font-mag
+  \override Voice.TextScript.fret-diagram-details.orientation = \my-orientation
+  \override Voice.TextScript.fret-diagram-details.mute-string = \my-mute-string
+  \override Voice.TextScript.fret-diagram-details.dot-radius = \my-dot-radius
+  \override Voice.TextScript.fret-diagram-details.xo-font-magnification = \my-xo-mag
+  \override Voice.TextScript.size = \my-diag-size
+  \override Voice.TextScript.thickness = \my-diag-thickness
+                              #} )
 
 % let ring (laissez vibrer ties)
 lv = \laissezVibrer
 lvText = _\markup { \smaller \italic "laissez vibrer" }
 lvDown = \override LaissezVibrerTie.direction = #DOWN
 lvExtent = #(define-music-function (parser location further) (number?) #{
-     % from lilypond-user Nick Payne
-     \override LaissezVibrerTie.X-extent = #'(0 . 0)
-     \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
-     \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
-#})
+  % from lilypond-user Nick Payne
+  \override LaissezVibrerTie.X-extent = #'(0 . 0)
+  \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
+  \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
+              #})
 
 % rest rest abbreviation for upperVoice
 rr = {b,16\rest b,\rest}
 fr = #(define-music-function (parser location frets) (string?) #{
-     {b,16\rest^\markup{\fret-diagram-terse #frets } b,\rest}
-#})
+  {b,16\rest^\markup{\fret-diagram-terse #frets } b,\rest}
+        #})
 
 
 
@@ -421,12 +422,12 @@ lowerVoice = {
         \set Staff.midiInstrument = #"acoustic guitar (nylon)"
         \clef "treble"
         \context Voice = "1" { \voiceOne \upperVoice }
-       >>
+      >>
       \context Staff = "lower" \with { instrumentName = \lowerInstrument } <<
         \set Staff.midiInstrument = #"acoustic guitar (nylon)"
         \clef "treble"
         \context Voice = "2" { \voiceTwo \lowerVoice }
-       >>
+      >>
     >>
     \layout {}
     \midi {
@@ -523,8 +524,8 @@ uprVoice = {
 
 % abbreviations for mnemonic text
 mn = #(define-scheme-function (parser location text) (string?) #{
-     \markup { \italic #text }
-#})
+  \markup { \italic #text }
+        #})
 mns = \markup { \with-color #white I }
 
 lorVoice = {
@@ -606,8 +607,8 @@ lorVoice = {
 
 \bookpart {
   \header{
-   subtitle = \markup { "Précis of Transcription No. 1 of 3 for Fidelity" }
-   %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
+    subtitle = \markup { "Précis of Transcription No. 1 of 3 for Fidelity" }
+    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
@@ -623,11 +624,11 @@ lorVoice = {
       \context Staff = "upr" <<
         \clef "treble"
         \context Voice = "1" { \voiceOne \uprVoice }
-       >>
+      >>
       \context Staff = "lor" <<
         \clef "treble"
         \context Voice = "2" { \voiceTwo \lorVoice }
-       >>
+      >>
     >>
     \layout {}
   }
@@ -808,8 +809,8 @@ lorVoice = {
 
 \bookpart {
   \header{
-   subtitle = \markup { "Précis of Transcription No. 2 of 3 for Felicity" }
-   %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
+    subtitle = \markup { "Précis of Transcription No. 2 of 3 for Felicity" }
+    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
@@ -825,11 +826,11 @@ lorVoice = {
       \context Staff = "upr" <<
         \clef "treble"
         \context Voice = "1" { \voiceOne \uprVoice }
-       >>
+      >>
       \context Staff = "lor" <<
         \clef "treble"
         \context Voice = "2" { \voiceTwo \lorVoice }
-       >>
+      >>
     >>
     \layout {}
   }
@@ -1008,8 +1009,8 @@ loVoice = {
 
 \bookpart {
   \header{
-   subtitle = \markup { "Précis of Transcription No. 3 of 3 for Facility" }
-   %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
+    subtitle = \markup { "Précis of Transcription No. 3 of 3 for Facility" }
+    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
@@ -1025,11 +1026,11 @@ loVoice = {
       \context Staff = "upr" <<
         \clef "treble"
         \context Voice = "1" { \voiceOne \upVoice }
-       >>
+      >>
       \context Staff = "lor" <<
         \clef "treble"
         \context Voice = "2" { \voiceTwo \loVoice }
-       >>
+      >>
     >>
     \layout {}
   }

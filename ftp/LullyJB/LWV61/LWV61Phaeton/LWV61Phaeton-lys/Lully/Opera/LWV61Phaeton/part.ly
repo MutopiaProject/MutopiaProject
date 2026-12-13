@@ -8,14 +8,14 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       \italic Phaëton, tragédie mise en musique par Monsieur de Lully.
       Christophe Ballard, Paris, 1683.
       \with-url #"http://www.library.unt.edu/music/special-collections/lully/browse/phaeton-1st-edition-1683"
       \tiny \typewriter "http://www.library.unt.edu"
     }
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       \italic { Théâtre de Mr Quinault, } T. 5, contenant ses tragédies, comédies et opéras.
       P. Ribou, Paris, 1715.
       \with-url #"http://gallica.bnf.fr/ark:/12148/bpt6k73858n"
@@ -40,14 +40,16 @@
     \Score
     \override VerticalAlignment #'max-stretch =
     #(if (eqv? (*part*) 'voix)
-      ly:align-interface::calc-max-stretch
-      #f)
+         ly:align-interface::calc-max-stretch
+         #f)
   }
 }
 
-\paper { #(define page-breaking (if (eqv? (*part*) 'voix)
-                                    ly:optimal-breaking
-                                    ly:page-turn-breaking)) }
+\paper {
+  #(define page-breaking (if (eqv? (*part*) 'voix)
+                             ly:optimal-breaking
+                             ly:page-turn-breaking))
+}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {
@@ -55,11 +57,11 @@
   %% Title page
   \markup \null
   \pageBreak
-  
+
   %% notes
   \markup \null
   \pageBreak
-  
+
   %% Table of contents
   \markuplines \table-of-contents
 }
@@ -427,8 +429,8 @@
   \scene "Scène V"
   \sceneDescription \markup \wordwrap-center {
     \smallCaps { Théone, Merops, Clymène, }
-      les deux rois tributaires de Mérops, troupes de divers peuples,
-      troupes de pasteurs égyptiens et de bergères égyptiennes.
+    les deux rois tributaires de Mérops, troupes de divers peuples,
+    troupes de pasteurs égyptiens et de bergères égyptiennes.
   }
   \pieceToc \markup { Théone, Clymène : \italic { Changez ces doux concerts en des plaintes funèbres } }
   \includeScore "FEAtheoneClymene"

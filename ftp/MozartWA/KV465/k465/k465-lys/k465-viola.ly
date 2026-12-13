@@ -5,104 +5,104 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Viola."
+  instrument = "Viola."
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "viola-i.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\time 3/4
+    \time 3/4
 
-	\violaFirstMov
-	\context Voice = "markings" { \markingsI }
-    >>
+    \violaFirstMov
+    \context Voice = "markings" { \markingsI }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 40
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "viola-ii.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\time 3/4
+    \time 3/4
 
-	\violaSecondMov
-	\context Voice = "markings" { \markingsII }
-    >>
+    \violaSecondMov
+    \context Voice = "markings" { \markingsII }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 64
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "viola-iii.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\time 3/4
-	\partial 4
+    \time 3/4
+    \partial 4
 
-	\violaThirdMov
-	\context Voice = "markings" { \markingsIII }
-	\context Voice=markingsBis { \markingsIIIbis }
-    >>
+    \violaThirdMov
+    \context Voice = "markings" { \markingsIII }
+    \context Voice=markingsBis { \markingsIIIbis }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "viola-iv.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"viola"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"viola"
 
-	\time 2/4
-	\partial 4
+    \time 2/4
+    \partial 4
 
-	\violaFourthMov
-	\context Voice = "markings" { \markingsIV }
-    >>
+    \violaFourthMov
+    \context Voice = "markings" { \markingsIV }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 152
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

@@ -21,4 +21,4 @@ la,4. sol,8 fad,2 |
 sol,8 sol16 fa16 mib4. re8 |
 do4 sol4 si,4 |
 do2 re4 re,4 |
-sol,1 
+sol,1

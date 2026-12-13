@@ -14,11 +14,11 @@
   composer="F. Liszt"
   date="1853"
 
- mutopiasource = "Unknown"
+  mutopiasource = "Unknown"
 
- footer = "Mutopia-2014/02/23-236"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/23-236"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 tupletOff = {
@@ -1050,7 +1050,7 @@ PVIIRH = {
       \acciaccatura { d'' }
       \voiceOne
       c''[ b' c'' e'' ] \oneVoice
-      <e' ais' cis''>4 <b' d''>8 ) r8 
+      <e' ais' cis''>4 <b' d''>8 ) r8
       %12
       r8 <d'' g'' b''>8[( <g'' b'' d'''>8 <b'' d''' g'''> ]
       <g''b''e'''><e''g'' c'''><c'' e'' a''> <d'' fis'' b''> |
@@ -2649,7 +2649,7 @@ PXIIILH= {
         \tuplet 6/4 {
           dis eis fis gis ais b]
         }
-        
+
         cis8-. r8 \stemDown
         <dis ais fis e>4-> <e! ais, fis e>-> \stemUp |
       }
@@ -2871,7 +2871,7 @@ PXIVLH = {
         dis ( e gis
         b <gis e'> <e b'> <gis e'> |
         b <gis e'> <e b'> <gis e'> b4 <gis e'> |
-        <e b'>2 ) r2 
+        <e b'>2 ) r2
         \clef bass |
       }
       r4 b4^\pp <gis e'> <e b> |

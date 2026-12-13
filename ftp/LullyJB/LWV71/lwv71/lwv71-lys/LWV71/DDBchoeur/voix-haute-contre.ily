@@ -17,4 +17,4 @@ mi'4 r8 sol'8 la'8 la'8 fa'8 sib'8 |
 sol'4 r8 sol'16 sol'16 la'8 sib'16 la'16 sol'8 sol'16 la'16 |
 fa'4 r8 sol'8 la'8 la'8 fa'8 sib'8 |
 sol'4 r8 sol'16 sol'16 la'8 sib'16 la'16 sol'8 sol'16 la'16 |
-fa'2 
+fa'2

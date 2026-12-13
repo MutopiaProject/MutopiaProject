@@ -55,4 +55,4 @@ la'2 r4 r2. |
 R1. |
 r4 si' dod'' re'' re'' mi'' |
 dod''2 fad''4 mi''4. re''8 dod''4 |
-re''2 
+re''2

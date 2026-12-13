@@ -16,35 +16,45 @@ re'' si' mi'' ~|
 mi'' do'' fa'' ~|
 fa'' mi''8 re'' mi''4 ~|
 mi''8 fa'' re''4. do''8 |
-do''2 << { mi''4-"doux" |
-           mi'' ( re'' -\prall ) fa'' |
-           fa''( mi'' -\prall ) mi'' |
-           la'' si''8 do''' si'' la'' |
-           sold''4 la''8 si'' do''' la'' |
-           si''4 do'''8 si'' do''' la'' |
-           si''4 }
-         \\
-         { do''4 |
-           do'' ( si' -\prall ) re'' |
-           re'' ( do'' -\prall ) do'' |
-           do'' re''8 mi'' re'' do'' |
-           si'4 la''8 sold'' la'' fad'' |
-           sold''4 la''8 sold'' la'' fad'' |
-           sold''4 }
-       >> mi''4-"fort" la'' ~|
+do''2 <<
+  {
+    mi''4-"doux" |
+    mi'' ( re'' -\prall ) fa'' |
+    fa''( mi'' -\prall ) mi'' |
+    la'' si''8 do''' si'' la'' |
+    sold''4 la''8 si'' do''' la'' |
+    si''4 do'''8 si'' do''' la'' |
+    si''4
+  }
+  \\
+  {
+    do''4 |
+    do'' ( si' -\prall ) re'' |
+    re'' ( do'' -\prall ) do'' |
+    do'' re''8 mi'' re'' do'' |
+    si'4 la''8 sold'' la'' fad'' |
+    sold''4 la''8 sold'' la'' fad'' |
+    sold''4
+  }
+>> mi''4-"fort" la'' ~|
 la''8 sol'' fa'' mi'' re'' do'' |
 \appoggiatura do'' re''4 \appoggiatura do''8 si'4 mi'' ~|
 mi''8 fa'' si'4. la'8 |
-la'4 << { do'''8 si'' do''' la'' |
-          si''8. ( la''32 si'' ) do'''8 si'' do''' la'' |
-          si''4 }
-        \\
-        { la''8 sold'' la'' fad'' |
-          sold''8. ( fad''32 sold'' ) la''8 sold'' la'' fad'' |
-          sold''4 }
-      >> mi''4-"fort" la'' ~|
+la'4 <<
+  {
+    do'''8 si'' do''' la'' |
+    si''8. ( la''32 si'' ) do'''8 si'' do''' la'' |
+    si''4
+  }
+  \\
+  {
+    la''8 sold'' la'' fad'' |
+    sold''8. ( fad''32 sold'' ) la''8 sold'' la'' fad'' |
+    sold''4
+  }
+>> mi''4-"fort" la'' ~|
 la''8 sol'' fa'' mi'' re'' do'' |
 \appoggiatura do''2 re''4 \appoggiatura do''8 si'4 mi'' ~|
 mi''8 fa'' si'4. la'8 |
 la'4 |
-la'2. 
+la'2.

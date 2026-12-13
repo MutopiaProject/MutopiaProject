@@ -13,7 +13,7 @@ iiViolinGlobal =   {
 
   \repeat "volta" 2 {
     \partial 16
-    s16 | s1*11 | s16*15 
+    s16 | s1*11 | s16*15
   }
   \repeat "volta" 2 {
     s16 | s1*11 | s16*15 \bar "|."
@@ -32,10 +32,10 @@ iiViolinStaff =  \context Staff <<
 \score {
   \iiViolinStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 76
-    }
+  }
 
 
   \header {
@@ -43,4 +43,3 @@ iiViolinStaff =  \context Staff <<
     opus = ""
   }
 }
-

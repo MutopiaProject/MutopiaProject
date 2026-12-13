@@ -166,13 +166,15 @@ violinIImL = \relative c' {
   f2\> |
   <<
     {s2 s4. s8\p s1\ppp}
-    << {
-      f4( gf g2) |
-      af4( f df2)
-    } \\ {
-      fs4( gf e2)
-      f4( df df2)
-    } >>
+    <<
+      {
+        f4( gf g2) |
+        af4( f df2)
+      } \\ {
+        fs4( gf e2)
+        f4( df df2)
+      }
+    >>
   >>
   c2(~ c8 gf' f ef) |
   af,2\< <<df {s4 s\f}>> |
@@ -338,35 +340,39 @@ violamL = \relative c' {
   a4:32 a16 r8. r4 gs:32\> |
   a16\pp r8. a4:32 a16 r8. gs4:32 |
   s1*0 -\tweak #'self-alignment-X #1.5 -\markup\whiteout\pad-around#0.3 "div."
-  << {
-    e2( g) | e2(g) | e4 es2.~| es8
-  } \\ {
-    cs2( cs) | cs(cs) | cs4 cs2.\>~| cs8\!
-  } >> r8 r4 r2 |
+  <<
+    {
+      e2( g) | e2(g) | e4 es2.~| es8
+    } \\ {
+      cs2( cs) | cs(cs) | cs4 cs2.\>~| cs8\!
+    }
+  >> r8 r4 r2 |
   <cs gs'!>1\pp\ub~ |
   <cs gs'>\< |
   <cs gs'>\p\< |
   gs'16(\mf es) gs( es) fs(\< as) gs( es) fs( gs) gs( es) fs( gs) gs( es) |
   s1*0\f
-  << {
-    as16.[( bs32)-- gs8] as16.[(\< bs32)-- gs8]
-    as16.[( bs32)-- as16.( bs32])-- as16.[( bs32)-- as16.( bs32])-- |
-    \times4/6{ cs16\ff cs cs cs cs cs }
-    \repeat unfold 8 \times4/6 cs4.:16
-    s1*0\> \repeat unfold 3 \times4/6 cs4.:16 |
-    cs4\mp cs8.( e16 e4)\> cs8.( e16 | e4)\p\> cs8.( e16 e4) cs8.( e16\! |
-    \key df\major
-  \barNumberCheck#FivemL
-    s1*0^\markup{"4 violas"}
-    f1)\pp df df
-    df4( c) af2
-  } \\ {
-    fs8[ es] fs[ es] fs[ fs] fs[ fs] |
-    \times4/6{ a16 a a a a a } \repeat unfold 11 \times4/6 a4.:16
-    a4 a8.( cs16 cs4) a8.( cs16 | cs4) a8.( cs16 cs4) a8.( cs16 |
-    df1) df df,
-    ef4( af) af2
-  } >>
+  <<
+    {
+      as16.[( bs32)-- gs8] as16.[(\< bs32)-- gs8]
+      as16.[( bs32)-- as16.( bs32])-- as16.[( bs32)-- as16.( bs32])-- |
+      \times4/6{ cs16\ff cs cs cs cs cs }
+      \repeat unfold 8 \times4/6 cs4.:16
+      s1*0\> \repeat unfold 3 \times4/6 cs4.:16 |
+      cs4\mp cs8.( e16 e4)\> cs8.( e16 | e4)\p\> cs8.( e16 e4) cs8.( e16\! |
+      \key df\major
+      \barNumberCheck#FivemL
+      s1*0^\markup{"4 violas"}
+      f1)\pp df df
+      df4( c) af2
+    } \\ {
+      fs8[ es] fs[ es] fs[ fs] fs[ fs] |
+      \times4/6{ a16 a a a a a } \repeat unfold 11 \times4/6 a4.:16
+      a4 a8.( cs16 cs4) a8.( cs16 | cs4) a8.( cs16 cs4) a8.( cs16 |
+      df1) df df,
+      ef4( af) af2
+    }
+  >>
   gf8(^\markup{"2 violas" \italic"con sordini"}\> bf bf4 af8 f gf4) |
   gf8( bf af f gf2)\! |
   gf8( bf bf4 af8 f) r4\fermata |
@@ -375,11 +381,13 @@ violamL = \relative c' {
   df1\pp^\markup"1 viola" ~ |
   df |
   f8.(\<^\markup\italic"tutti" af16 af4) df8.( ef16 f4)\f |
-  << {
-    ef2(^\div af)
-  } \\ {
-    df,2(\> af)\p
-  } >>
+  <<
+    {
+      ef2(^\div af)
+    } \\ {
+      df,2(\> af)\p
+    }
+  >>
   R1*9
   <<
     R1
@@ -479,7 +487,7 @@ cellomL = \relative c {
       \times4/6{ e16 e e e e e } \repeat unfold 11 \times4/6 e4.:16
       e4 cs8.( e16 e4) cs8.( e16 | e4) cs8.( e16 e4) cs8.( e16|
       \key df\major
-  \barNumberCheck#FivemL
+      \barNumberCheck#FivemL
       s1*0\pp^\markup{"4 cellos"}
       f1) gf! f2 f2 gf( f)
     } \\ {
@@ -499,7 +507,8 @@ cellomL = \relative c {
   af8.( df16 ef8. df16 c4 bf8 bff) |
   s1*0^\markup\italic"tutti"
   af2\< f8.( gf16 af4)\f |
-  << df,1
+  <<
+    df,1
     {s2\> s2\p}
   >> R1*6
   \cueWhile "brassmL" "low brass" #UP {
@@ -591,12 +600,15 @@ bassmL = \relative c {
   \cueWhile "violin1mL" "violin" #UP R1*2
   \tag#'part \clef "bass_8"
   \grace s8
-  << { r2 s4^\div r4 | s2 s8 r8 r4 }
-  << {
-    s2 <af' f'>4 s | <af_~ f'~>2 <af f'>8
-  } \\ {
-    s2 <df, df'>4 s | <df~ df'~>2 <df df'>8
-  } >> >>
+  <<
+    { r2 s4^\div r4 | s2 s8 r8 r4 }
+    <<
+      {
+        s2 <af' f'>4 s | <af_~ f'~>2 <af f'>8
+      } \\ {
+        s2 <df, df'>4 s | <df~ df'~>2 <df df'>8
+      }
+    >>
+  >>
   \partPageBreak
 }
-

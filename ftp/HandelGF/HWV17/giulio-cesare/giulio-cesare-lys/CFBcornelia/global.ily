@@ -3,7 +3,7 @@
 s4.*13
 \scoreTempo \markup Andante.
 \scoreSegno
-s4.*44 
+s4.*44
 \scoreFine
 \bar "|."
 s4.*24

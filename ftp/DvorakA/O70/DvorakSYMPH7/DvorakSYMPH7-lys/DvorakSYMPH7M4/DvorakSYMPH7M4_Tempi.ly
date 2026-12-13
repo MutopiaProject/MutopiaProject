@@ -19,11 +19,13 @@
 
 % Définition des tempi
 
-TempoIV = {\tempo \markup {
-		\column {{\huge \bold "Finale"}
-		{\large \bold "Allegro"}
-		}
-	} 2 = 100
+TempoIV = {
+  \tempo \markup {
+    \column {
+      {\huge \bold "Finale"}
+      {\large \bold "Allegro"}
+    }
+  } 2 = 100
 }
 TempoIVPPCresc = {\tempo \markup {\normal-text \fontsize #4 \italic "P o c o     a     p o c o     c r e s c ."}}
 TempoIVRit = {\tempo \markup {\large \italic "ritard."}}

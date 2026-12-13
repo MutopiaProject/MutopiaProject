@@ -89,4 +89,4 @@ sol' sol' mi''4^\markup \italic \column {
   \line { lui arrache sur le champ de la main.) }
 } mi''8 \hippolyteMark do' do' do' |
 sol'4 \phedreMark do''8 do'' sol'4 sol'8 sol' |
-mi'8. 
+mi'8.

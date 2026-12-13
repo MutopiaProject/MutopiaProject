@@ -9,7 +9,7 @@
       \characterName \markup Renaud
       \set Staff . shortInstrumentName = "R."
       \global \voixHauteContre \includeNotes "renaud"
-      { 
+      {
         s1*4 s2. s1 s2. s1*6 s2.*3 s1*4 s2. s1 s1 s2. s1*2 s2.*4 s1
         s2. s1 s2.*16 s2.*11
         \set Staff . voltaOnThisStaff = ##t
@@ -23,9 +23,9 @@
       \includeFigures "chiffres"
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext } 
+    \context { \RemoveEmptyStaffContext }
   }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
 }

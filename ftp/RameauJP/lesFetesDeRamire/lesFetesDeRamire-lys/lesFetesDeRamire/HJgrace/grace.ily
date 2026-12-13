@@ -19,4 +19,4 @@ re'' r4 re''8 mib'' |
 si'4. si'8 do''4 re'' |
 \appoggiatura re''8 mib''2 do''4 sib'8 la' |
 re''4. do''16 sib' la'4 do''16 [ sib' ] la' [ sol' ]|
-fad'4 \appoggiatura mi'8 re'4 
+fad'4 \appoggiatura mi'8 re'4

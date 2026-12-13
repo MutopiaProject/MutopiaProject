@@ -3,35 +3,37 @@
 #(set-global-staff-size 10)
 
 \paper {
-%  #(set-paper-size "legal")
+  %  #(set-paper-size "legal")
 }
 
 \include "TenthRegiment.ly"
 
 \header {
-	dedication = \markup { \italic "Respectfully dedicated to the 10th Regt. Band of Albany, N. Y." }
+  dedication = \markup { \italic "Respectfully dedicated to the 10th Regt. Band of Albany, N. Y." }
 }
 
 \score {
   <<
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Flute 1 (Picc)"
       \set Staff.shortInstrumentName = "Fl 1"
-      
+
       \clef treble
-      << \rehearsalMarks
-	 \keepWithTag #'fluteOne \fluteOne >>
+      <<
+        \rehearsalMarks
+        \keepWithTag #'fluteOne \fluteOne
+      >>
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Flute 2"
       \set Staff.shortInstrumentName = "Fl 2"
-      
+
       \clef treble
       \fluteTwo
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Oboe"
       \set Staff.shortInstrumentName = "Oboe"
 
@@ -39,7 +41,7 @@
       \oboeOne
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Bassoon"
       \set Staff.shortInstrumentName = "Bsn"
 
@@ -47,15 +49,15 @@
       \bassoonOne
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Eb Clarinet"
       \set Staff.shortInstrumentName = "Eb Cl"
-      
+
       \clef treble
       \transpose ees c \keepWithTag #'clarEb \fluteOne
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Clarinet 1"
       \set Staff.shortInstrumentName = "Clar 1"
 
@@ -63,7 +65,7 @@
       \clarinetOne
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Clarinet 2"
       \set Staff.shortInstrumentName = "Clar 2"
 
@@ -79,7 +81,7 @@
       \clarinetThree
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Bass Clarinet"
       \set Staff.shortInstrumentName = "B. Clar"
 
@@ -87,7 +89,7 @@
       \clarinetBass
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Alto Sax"
       \set Staff.shortInstrumentName = "Alto"
 
@@ -95,7 +97,7 @@
       \saxAlto
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Tenor Sax"
       \set Staff.shortInstrumentName = "Tenor"
 
@@ -103,7 +105,7 @@
       \saxTenor
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Baritone Sax"
       \set Staff.shortInstrumentName = "Bari"
 
@@ -111,7 +113,7 @@
       \saxBaritone
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Trumpet 1"
       \set Staff.shortInstrumentName = "Tr 1"
 
@@ -119,7 +121,7 @@
       \trumpetOne
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Trumpet 2"
       \set Staff.shortInstrumentName = "Tr 2"
 
@@ -127,7 +129,7 @@
       \trumpetTwo
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Solo Cornet"
       \set Staff.shortInstrumentName = "Solo Cor"
 
@@ -135,7 +137,7 @@
       \cornetSolo
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Cornet 1"
       \set Staff.shortInstrumentName = "Cor 1"
 
@@ -143,63 +145,63 @@
       \cornetOne
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Cornet 2"
       \set Staff.shortInstrumentName = "Cor 2"
 
       \clef treble
       \cornetTwo
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Cornet 3"
       \set Staff.shortInstrumentName = "Cor 3"
 
       \clef treble
       \cornetThree
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Horn 1"
       \set Staff.shortInstrumentName = "Hn 1"
 
       \clef treble
-      \hornOne 
+      \hornOne
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Horn 2"
       \set Staff.shortInstrumentName = "Hn 2"
 
       \clef treble
       \hornTwo
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Horn 3"
       \set Staff.shortInstrumentName = "Hn 3"
 
       \clef treble
       \hornThree
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Horn 4"
       \set Staff.shortInstrumentName = "Hn 4"
 
       \clef treble
       \hornFour
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Trombone 1"
       \set Staff.shortInstrumentName = "Tb 1"
 
       \clef bass
       \tromboneOne
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Trombone 2"
       \set Staff.shortInstrumentName = "Tb 2"
 
@@ -207,46 +209,46 @@
       \tromboneTwo
     }
 
-    \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Trombone 3"
       \set Staff.shortInstrumentName = "Tb 3"
 
       \clef bass
       \tromboneThree
     }
-    
-    \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Euphonium"
       \set Staff.shortInstrumentName = "Euph"
 
       \clef bass
-       \transpose c bes,, \baritoneTC
+      \transpose c bes,, \baritoneTC
     }
 
-     \new Staff  { 
+    \new Staff  {
       \set Staff.instrumentName = "Basses"
       \set Staff.shortInstrumentName = "Bass"
 
       \clef bass
       \basses
     }
-    
-   \new DrumStaff  { 
+
+    \new DrumStaff  {
       \set Staff.instrumentName = "Drums"
       \set Staff.shortInstrumentName = "Drums"
-      
+
       \drumSnareBass
     }
-    
-     \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Bells"
       \set Staff.shortInstrumentName = "Bells"
 
       \clef treble
       \percBells
     }
-    
-     \new Staff  { 
+
+    \new Staff  {
       \set Staff.instrumentName = "Timpani"
       \set Staff.shortInstrumentName = "Timp"
 
@@ -254,7 +256,7 @@
       \percTimp
     }
   >>
-  
+
   \layout {
     short-indent = 1.5\cm
   }

@@ -1,4 +1,4 @@
 \relative c'{
-\compressFullBarRests
-R1*16
+  \compressFullBarRests
+  R1*16
 }

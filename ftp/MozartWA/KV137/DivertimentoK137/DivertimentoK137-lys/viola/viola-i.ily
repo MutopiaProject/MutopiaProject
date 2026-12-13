@@ -7,11 +7,11 @@
 %\include "expressions.ily"
 
 violaFirstMov =  \relative d' {
-    \clef "alto"
-    \key bf \major
-    \time 3/4
-    \tempo Andante
-    \repeat volta 2 {
+  \clef "alto"
+  \key bf \major
+  \time 3/4
+  \tempo Andante
+  \repeat volta 2 {
     R2. | % 2
     d4 \f -. ef-\tweak Y-offset #2.3 -. r | % 3
     R2. | % 4
@@ -43,9 +43,9 @@ violaFirstMov =  \relative d' {
     g2( f8) r | % 29
     bf4 <g g'>\f r | \barNumberCheck #30
     g8.(\p e16) f4 r |
-} % 31
-\partLineBreak
-\repeat volta 2 {
+  } % 31
+  \partLineBreak
+  \repeat volta 2 {
     bf8.(\p g16) f4 r | % 32
     f'8.( ef!32 d) c4 r | % 33
     r4 c8.( ef32 f) g4 | % 34
@@ -87,6 +87,5 @@ violaFirstMov =  \relative d' {
     c2( bf8) r | % 68
     r4 ef,\f r | % 69
     f4\p f r
+  }
 }
-    }
-

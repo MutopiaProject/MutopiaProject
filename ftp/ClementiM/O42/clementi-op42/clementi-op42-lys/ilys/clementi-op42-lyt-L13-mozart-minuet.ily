@@ -7,9 +7,9 @@
 \score {
   \new PianoStaff <<
     \set PianoStaff.instrumentName = #"Minuet"
-	\new Staff = "upper" \LessonXIIIUpperA
-	\new Staff = "lower" \LessonXIIILowerA
-   >>
+    \new Staff = "upper" \LessonXIIIUpperA
+    \new Staff = "lower" \LessonXIIILowerA
+  >>
   \layout {
     indent = 15\mm
   }

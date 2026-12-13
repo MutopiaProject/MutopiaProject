@@ -14,4 +14,4 @@ sol,2 sol4-"doux" sol |
 re2 r |
 r mib4. mib8 |
 \appoggiatura re do2 do4 re |
-sol,2. 
+sol,2.

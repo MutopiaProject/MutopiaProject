@@ -19,4 +19,4 @@ la2 sol4 |
 fa4. mi8 re4 |
 mi2. |
 la4 mi,2 |
-la,2 
+la,2

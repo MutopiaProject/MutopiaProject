@@ -15,4 +15,4 @@ do'4 do''8 sib'8 la'8 sol'8 |
 sol'4 mib'4 do'4 |
 re'8 mi'8 fad'4. -\prall sol'8 |
 sol'2 |
-sol'2. 
+sol'2.

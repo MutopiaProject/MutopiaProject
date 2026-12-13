@@ -58,8 +58,10 @@ re'8 re r re re' re'16 re' si8 sol |
 re'4 \clef "treble" r8 la' si'16 la' sol' fad' mi'8 \clef "bass" la |
 si16 la sol fad mi8 la re4 sol ~|
 sol8 fad16 mi fad8 re si si si la16 sol |
-re'4. \clef "treble" << { la'8 si'16 la' sol' fad' mi'8 }
-                        \\ { fad' sol'16 fad' mi' re' dod'8 } >> \clef "bass" fad |
+re'4. \clef "treble" <<
+  { la'8 si'16 la' sol' fad' mi'8 }
+  \\ { fad' sol'16 fad' mi' re' dod'8 }
+>> \clef "bass" fad |
 si si r mi la la r re |
 sol sol r mi fad fad r fad |
 fad16 mi re dod si,8 sol sol16 fad mi re dod8 la |

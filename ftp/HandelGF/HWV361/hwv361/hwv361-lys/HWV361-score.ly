@@ -7,11 +7,11 @@
 #(set-global-staff-size 19)
 
 \paper {
-linewidth = 17.8\cm
-topmargin = 0.5\cm
-bottommargin = 0.9\cm
-leftmargin = 1.7\cm
-firstpagenumber = 2
+  linewidth = 17.8\cm
+  topmargin = 0.5\cm
+  bottommargin = 0.9\cm
+  leftmargin = 1.7\cm
+  firstpagenumber = 2
 }
 
 \include "HWV361-header.ly"
@@ -28,125 +28,126 @@ firstpagenumber = 2
 
 \book
 {
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.instrument = \markup { "Violin" }
-		\set Staff.midiInstrument = #"violin"
-		
-		\removeWithTag #'vllayout \violinPartI
-	    }
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.midiInstrument = #"violin"
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.instrument = \markup { \hspace #-8 "Pianoforte" }
-		\set PianoStaff.midiInstrument = #"acoustic grand"
-		
-		\context Staff = upper \pianoRightPartI
-		\context Staff = lower \pianoLeftPartI
-	    >>
-	>>
+        \removeWithTag #'vllayout \violinPartI
+      }
 
-	\layout { \pianoLayout 
-	}
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.instrument = \markup { \hspace #-8 "Pianoforte" }
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\midi { \tempo 4 = 60 }
+        \context Staff = upper \pianoRightPartI
+        \context Staff = lower \pianoLeftPartI
+      >>
+    >>
 
+    \layout {
+      \pianoLayout
     }
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \midi { \tempo 4 = 60 }
 
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.midiInstrument = #"violin"
+  }
 
-		\removeWithTag #'vllayout \violinPartII
-	    }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.midiInstrument = #"acoustic grand"
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.midiInstrument = #"violin"
 
-		\context Staff = upper \pianoRightPartII
-		\context Staff = lower \pianoLeftPartII
-	    >>
-	>>
+        \removeWithTag #'vllayout \violinPartII
+      }
 
-	\layout { \pianoLayout }
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-	\midi { \tempo 4 = 120 }
-    }
+        \context Staff = upper \pianoRightPartII
+        \context Staff = lower \pianoLeftPartII
+      >>
+    >>
 
-    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \layout { \pianoLayout }
 
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.midiInstrument = #"violin"
+    \midi { \tempo 4 = 120 }
+  }
 
-		
-		 \removeWithTag #'vllayout \violinPartIII
-		
-		}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.midiInstrument = #"acoustic grand"
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.midiInstrument = #"violin"
 
-		\context Staff = upper \pianoRightPartIII
-		\context Staff = lower \pianoLeftPartIII
-	    >>
-	>>
 
-	\layout { \pianoLayout }
+        \removeWithTag #'vllayout \violinPartIII
 
-	\midi { \tempo 4 = 40 }
-    }
+      }
 
-   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.midiInstrument = #"acoustic grand"
 
-    \score {
-	\relative <<
-	    \new Staff \with
-	    {
-		fontSize = #-2
-		\override StaffSymbol #'staff-space = #(magstep -2)
-	    } { 
-		\set Score.skipBars = ##t
-		\set Staff.midiInstrument = #"violin"
+        \context Staff = upper \pianoRightPartIII
+        \context Staff = lower \pianoLeftPartIII
+      >>
+    >>
 
-		
-		 \removeWithTag #'vllayout \violinPartIV
-		
-		}
+    \layout { \pianoLayout }
 
-	    \new PianoStaff <<
-		\set Score.skipBars = ##t
-		\set PianoStaff.midiInstrument = #"acoustic grand"
+    \midi { \tempo 4 = 40 }
+  }
 
-		\context Staff = upper \pianoRightPartIV
-		\context Staff = lower \pianoLeftPartIV
-	    >>
-	>>
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-	\layout { \pianoLayout }
+  \score {
+    \relative <<
+      \new Staff \with
+      {
+        fontSize = #-2
+        \override StaffSymbol #'staff-space = #(magstep -2)
+      } {
+        \set Score.skipBars = ##t
+        \set Staff.midiInstrument = #"violin"
 
-	\midi { \tempo 4 = 110 }
-    }
+
+        \removeWithTag #'vllayout \violinPartIV
+
+      }
+
+      \new PianoStaff <<
+        \set Score.skipBars = ##t
+        \set PianoStaff.midiInstrument = #"acoustic grand"
+
+        \context Staff = upper \pianoRightPartIV
+        \context Staff = lower \pianoLeftPartIV
+      >>
+    >>
+
+    \layout { \pianoLayout }
+
+    \midi { \tempo 4 = 110 }
+  }
 }

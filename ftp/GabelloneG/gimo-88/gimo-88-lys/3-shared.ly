@@ -49,7 +49,7 @@ IIISharedF =  \relative c''' {
   \times 2/3 {bes16 c d c bes a g f e} | f8 f, r |
   \times 2/3 {bes'16 a bes} d8 gis, |
   %40 page 36
-  \grace gis? a4. | \times 2/3 {g!16 f g} bes8 e, | 
+  \grace gis? a4. | \times 2/3 {g!16 f g} bes8 e, |
   \grace e f4. |
   \times 2/3 {bes16 c d c bes a g f e} | f8 c16 a f' c |
   a'8 c,16 a f' c | \times 2/3 {d c bes} a8 g | a c16 a f' c |
@@ -68,16 +68,16 @@ IIISharedG =  \relative c' {
 %1+2
 IIISharedH =  \relative c' {
   %82 page 41
-   c16[ g'']  f[ e]  d[ c] |  b[ d]  g,[ b]  d[ f] | b, d g, b d f |
+  c16[ g'']  f[ e]  d[ c] |  b[ d]  g,[ b]  d[ f] | b, d g, b d f |
   e g f e d c | g'8 g, r | f'8 a16. f32 d16. f32 | e8 g16. e32 c16. e32 |
   %89 page 42
-   d16[ f]  e[ d]  c[ b] |
+  d16[ f]  e[ d]  c[ b] |
   %90 Note: Bars 90-91 were originally: "[c c'] [b a] [g f] | [e g] [f e] [d c]"
-   c[ c']  b[ a]  g[ e] |  d[ f]  e[ d]  c[ b] |
-  c8 c, r | f'  a16.[ f32]  d16.[ f32] | e8 g16. e32 c16. e32 | 
+  c[ c']  b[ a]  g[ e] |  d[ f]  e[ d]  c[ b] |
+  c8 c, r | f'  a16.[ f32]  d16.[ f32] | e8 g16. e32 c16. e32 |
   %95 page 43 Note: Bars 95-96 were originally "f8 [a16. f32 d16. f32] | e8 [g16. e32 c16. e32]"
   %Replaced by bars 89-90:
-   d16[ f]  e[ d]  c[ b] |  c[ c']  b[ a]  g[ e] 
+  d16[ f]  e[ d]  c[ b] |  c[ c']  b[ a]  g[ e]
   d16 f e d c b |
 }
 %m+1+2
@@ -97,9 +97,9 @@ IIISharedJ =  \relative c'' {
   %120 page 45
   cis8 cis cis | cis cis cis | d4 r8 | cis cis cis | d8 d16 e d c! |
   b8 b b | b? b b | c4 r8 |
-  %128 page 46 
+  %128 page 46
   b? b b | c4 r8 |
-  %130 Note: I have skipped two bars: "b? b b | c4 r8" 
+  %130 Note: I have skipped two bars: "b? b b | c4 r8"
   c' c c | bes!4 r8 |
   %132 page 47
   bes4 r8 | a8 c c | d bes a | a g r | c4 r8 | c4 r8 |
@@ -116,7 +116,7 @@ IIISharedL =  \relative c' {
   %151 page 50
   c8 c c | bes bes bes | a a a |
   %154 page 51
-  bes c c | f4 r8 | f4 r8 | bes,8 c c | f4 r8 | f4 r8 | bes, c c 
+  bes c c | f4 r8 | f4 r8 | bes,8 c c | f4 r8 | f4 r8 | bes, c c
 }
 %m+1+2
 IIISharedM =  \relative c' {
@@ -128,7 +128,7 @@ IIISharedM =  \relative c' {
 %m+1
 IIISharedN =  \relative c''' {
   %166
-   bes16[ c,]  a'[ c,]  g'[ c,] |
+  bes16[ c,]  a'[ c,]  g'[ c,] |
 }
 %m+1+2
 IIISharedO =  \relative c''' {
@@ -153,7 +153,3 @@ IIISharedQ =  \relative c'' {
   f \times 2/3 {f'16 g a f g a} | <f c f,>8 <f c f,> <f c f,> |
   <f c f,>4 r8^\fermata \bar "|." |
 }
-
-
-
-

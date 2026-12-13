@@ -303,4 +303,3 @@ bassoonIRondo = \relative c'
   bes4 r8 bes4 r8 |
   bes4 r8 r4 r8 |
 }
-

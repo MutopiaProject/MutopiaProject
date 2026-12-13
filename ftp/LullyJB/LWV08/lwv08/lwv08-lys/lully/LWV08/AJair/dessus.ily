@@ -11,4 +11,4 @@ sol''4. mi''8 la''2 |
 fad''2 -\prall fad''2 |
 fad''4. sol''8 la''4. si''8 |
 la''4. fad''8 si''2 |
-sol''1 
+sol''1

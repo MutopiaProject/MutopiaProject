@@ -102,8 +102,8 @@ allegroGlobal = {
   \set Timing.beatStructure = #'(1 1 1 1)
   \set Timing.beamExceptions =
   #'((end . ( ((1 . 8) . (4 4 4 ))   ;rule for 1/8 beams -- end each 1/2
-              ((1 . 16) . (4 4 4 ))  ;rule for 1/16 beams -- end each 1/4
-              )))
+                                     ((1 . 16) . (4 4 4 ))  ;rule for 1/16 beams -- end each 1/4
+                                     )))
 }
 
 allegroAViolinI = \relative e'' {

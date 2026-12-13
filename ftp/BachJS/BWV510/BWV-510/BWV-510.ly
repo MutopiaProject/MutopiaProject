@@ -15,14 +15,14 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2007/07/22-1006"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/07/22-1006"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 upper = \relative c'
 {
-  \clef treble 
+  \clef treble
   \key f \major
 
   % The source has a single-digit time signature of "3", which seems obviously wrong.
@@ -34,7 +34,7 @@ upper = \relative c'
     a2 bf		|
     c a			|
     d c			|
-    bf1			|       
+    bf1			|
     <<a\fermata f c>>	|
     f'2 e		|
     d  c		|
@@ -42,7 +42,7 @@ upper = \relative c'
     d1		        |
     <<c g e>>		|
   }
-  
+
   \repeat volta 2
   {
     \partial 2 d'2	|
@@ -66,7 +66,7 @@ lower = \relative f
   \clef bass
   \key f \major
   \time 2/2
-  
+
   \repeat volta 2
   {
     \partial 2 s2	|
@@ -78,11 +78,11 @@ lower = \relative f
     a'2 g		|
     f1 ~		|
     f2		        % Strange mark here in the source. Don't know what it is.
-    e4 f		| 
+    e4 f		|
     g2 g,		|
     <<c1 c,>>		% Bar check fails here. Maybe a lilypond bug?
   }
-  
+
   \repeat volta 2
   {
     \partial 2 bf''2	|
@@ -101,18 +101,18 @@ lower = \relative f
   }
 }
 
-\score 
+\score
 {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  
+
   \layout { }
-  \midi 
+  \midi
   {
-    \context 
+    \context
     {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 60 1)

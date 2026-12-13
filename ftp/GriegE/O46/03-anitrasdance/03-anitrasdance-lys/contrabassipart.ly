@@ -108,7 +108,8 @@ contrabassi =  \relative c {
 
 \score {
   \new Staff \with \contrabassiStaffSettings
-  { \transposition c
+  {
+    \transposition c
     \contrabassi
   }
 

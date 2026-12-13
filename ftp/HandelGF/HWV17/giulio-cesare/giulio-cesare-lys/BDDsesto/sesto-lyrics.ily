@@ -6,7 +6,7 @@ ta! sve -- glia -- te -- vi,
 sve -- glia te -- vi nel
 co -- re, fu -- rie d'un al -- "ma of" --
 fe -- sa, a far "d'un" tra -- di --
-tor as -- pra ven -- det -- 
+tor as -- pra ven -- det --
 ta,  sve -- glia -- te -- vi,
 sve -- glia -- te -- vi,
 sve -- glia -- te -- vi nel
@@ -14,7 +14,7 @@ co -- re,
 fu -- rie d'un al -- "ma of" --
 fe -- sa, sve -- glia -- te -- vi nel
 co -- re, fu -- rie d'un al -- "ma of" --
-fe -- sa, a far d'un tra -- di -- 
+fe -- sa, a far d'un tra -- di --
 tor, __ d'un tra -- di --
 tor as -- spra ven -- det -- ta,
 a far d'un tra -- di --
@@ -33,13 +33,13 @@ di -- ce: a
 "te il" ri -- gor,
 fi -- glio,
 "si a" -- spet -- ta;
-l'om -- 
+l'om --
 bra del
-ge -- ni -- 
+ge -- ni --
 to -- re
 acc -- cor -- "re a" mia di --
 fe -- sa, e
-di -- ce:a "te il" ri -- 
+di -- ce:a "te il" ri --
 gor,
 fi -- glio,
 fi -- glio,

@@ -14,4 +14,4 @@ si \clymeneMark r16 sol'' mi''8 mi'' si'8. mi''16 |
 %{%}<< { \voiceOne dod''4*3/4 \oneVoice } \new Voice { \voiceTwo r8 r16 } >>
 \phaetonMark la16 la[\melisma si dod' re'] mi'[ fa' sol' mi'] |
 fa'4 \melismaEnd sol'8 la' mi'2 |
-re'4 r2 
+re'4 r2

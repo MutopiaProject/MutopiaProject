@@ -29,7 +29,7 @@ violinISecondMov =  \relative g' {
   | d8( e c a) g4-\( \acciaccatura b16 a8 g-\)
 
   % 20
-  | g2 
+  | g2
 
   \bar "||" \break
   % Var. I
@@ -58,7 +58,7 @@ violinISecondMov =  \relative g' {
   | b, g' c, g' e, g' cis,, e' d, g b d d, c'! fis c
 
   % 40
-  | b g' d b g8 r 
+  | b g' d b g8 r
 
   \bar "||" \break
   % Var. II
@@ -139,7 +139,7 @@ violinISecondMov =  \relative g' {
   | e2) d ~
   | d8 c4 b a8(-. a-. a)-.
   | << { a1\fermata } { s2\< s4\!\> s4\! } >>
-  | b1\fermata\pp    
+  | b1\fermata\pp
 
   \bar "|."
 }

@@ -28,4 +28,4 @@ fa4. fa16 mi la8 la16 re |
 dod'4 mi'8 la la8. [ sol16 ] fa8 mi |
 \appoggiatura mi fa4 fa16 r la la re'8 re'16 fa' |
 si4 do'8 la16 la fa8 sol |
-do2 
+do2

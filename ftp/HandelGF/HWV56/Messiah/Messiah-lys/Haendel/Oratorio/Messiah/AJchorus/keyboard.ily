@@ -13,33 +13,49 @@
       mi''8 fad'' mi'' re'' dod'' << { si'32( dod'' re''16) } \\ sold'8 >> |
       <dod'' la' mi'>4 <si'' sold''>32( <dod''' la''> <re''' si''>16) << { dod'''[ si'' la''8] } \\ { la''[ mi''] } >> r8 |
       r4 <re'' si'>32 <mi'' dod''> <fad'' re''>16 <mi'' dod''> <re'' si'> <dod'' la'>8 <mi'' dod''>32 <fad'' re''> <sol'' mi''>16 |
-      << { fad'' mi'' re'' fad'' sold'' la'' sold'' fad'' mi'' sold'' la'' si'' |
-           la'' sold'' fad'' la'' si'' dod''' si'' la'' sold'' si'' dod''' re''' |
-           dod''' si'' la''8 si''32( dod''' re'''16) dod'''[ si'' la''8] }
-         \\ { re''8 la'16 re'' mi'' fad'' mi''8 si'16 mi'' fad'' sold'' |
-              fad''8 dod''16 fad'' sold'' la'' mi''8. sold''16 la'' si'' |
-              la''8 mi'' sold''32 ( la'' si''16 ) la''8[ mi''] } >> r8 |
+      <<
+        {
+          fad'' mi'' re'' fad'' sold'' la'' sold'' fad'' mi'' sold'' la'' si'' |
+          la'' sold'' fad'' la'' si'' dod''' si'' la'' sold'' si'' dod''' re''' |
+          dod''' si'' la''8 si''32( dod''' re'''16) dod'''[ si'' la''8]
+        }
+        \\ {
+          re''8 la'16 re'' mi'' fad'' mi''8 si'16 mi'' fad'' sold'' |
+          fad''8 dod''16 fad'' sold'' la'' mi''8. sold''16 la'' si'' |
+          la''8 mi'' sold''32 ( la'' si''16 ) la''8[ mi'']
+        }
+      >> r8 |
       r4 <re'' si'>32( <mi'' dod''> <fad'' re''>16) <mi'' dod''> <re'' si'> <dod'' la'>8 <la'' mi''> |
-      << { la''4. ~  la''4 la''8 |
-           la''16 sold'' fad''8 la'' sold''16 la'' si'' la'' sold'' fad'' |
-           mi''8 la''4 ~ la'' sold''8 |
-           la'' mi''16 re'' dod'' si' la'8 mi'' la'' |
-           re''4 mi''8 dod'' re'' mi'' | }
-         \\ { fad''16 mi'' re''8 fad'' mi''16 re'' dod''8 mi'' |
-              re''4. ~ re''4 re''8 |
-              dod''16 si' dod'' mi'' re'' dod'' si' la' si' dod'' re'' si' |
-              dod'' re'' dod'' si' la' sold' la' si' dod'' re'' mi'' dod'' |
-              la'4 <si' mi'>8 <mi' la'>4 la'8 | } >>
+      <<
+        {
+          la''4. ~  la''4 la''8 |
+          la''16 sold'' fad''8 la'' sold''16 la'' si'' la'' sold'' fad'' |
+          mi''8 la''4 ~ la'' sold''8 |
+          la'' mi''16 re'' dod'' si' la'8 mi'' la'' |
+          re''4 mi''8 dod'' re'' mi'' |
+        }
+        \\ {
+          fad''16 mi'' re''8 fad'' mi''16 re'' dod''8 mi'' |
+          re''4. ~ re''4 re''8 |
+          dod''16 si' dod'' mi'' re'' dod'' si' la' si' dod'' re'' si' |
+          dod'' re'' dod'' si' la' sold' la' si' dod'' re'' mi'' dod'' |
+          la'4 <si' mi'>8 <mi' la'>4 la'8 |
+        }
+      >>
       <fad'' re''> <sol'' mi''> <fad'' re''> <fad'' re''> <mi'' dod''>16 <mi'' dod''> <fad'' re''> <mi'' dod''> |
       <la'' re''> <si'' sol''> <la'' fad''> la' si' la' <sol'' dod''> <la'' re''> <sol'' dod''> la' si' la' |
       <fad'' re''> <sol'' mi''> <fad'' re''> <la' fad'> <si' sol'> <la' fad'> <dod'' mi'> <re'' fad'> <dod'' mi'>8 <mi'' dod''> |
       r4 <mi'' dod''>32( <fad'' re''> <sol'' mi''>16) << { fad''[ mi'' re''8] } \\ { re''8[ la'] } >> r |
-      r4 <sol'' mi''>32( <la'' fad''> <si'' sol''>16) << { <la'' fad''> <sol'' mi''> <fad'' re''> la'' si'' dod''' }
-                                                         \\ { re''8 la' <mi'' la''> } >> |
+      r4 <sol'' mi''>32( <la'' fad''> <si'' sol''>16) <<
+        { <la'' fad''> <sol'' mi''> <fad'' re''> la'' si'' dod''' }
+        \\ { re''8 la' <mi'' la''> }
+      >> |
       << { re'''8 dod''' si'' la'' sol'' fad'' } \\ { <fad'' re''>4 <sol'' re''>8 re''4 <re'' la'>8 } >> |
       <mi' re' si>4.~ <mi' re' si>8 <mi'' re'' si'> <mi'' re'' si'> |
-      << { mi''16 la'' dod''' la'' mi'' la'' dod'' re'' mi'' dod'' la' la'' }
-         \\ { dod''4. la'16 si' dod'' la' la'8 } >> |
+      <<
+        { mi''16 la'' dod''' la'' mi'' la'' dod'' re'' mi'' dod'' la' la'' }
+        \\ { dod''4. la'16 si' dod'' la' la'8 }
+      >> |
       si''8 la'' sol'' fad'' mi'' re'' |
       do'16 la' do'' la' fad' la' do' la' do'' la' fad' la' |
       do' la' do'' la' fad' la' do' la' do'' la' fad' la' |

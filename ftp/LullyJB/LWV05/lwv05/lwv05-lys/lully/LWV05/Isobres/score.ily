@@ -9,7 +9,7 @@
     entreeTitre = "Trois sobres, six ivrognes"
     entreeTexte = \markup \justify {
       Six crocheteurs à demi ivres louent des habits de masques pour se réjouir
-      au cabaret entre eux ; mais s'étant enivrés sortent et dansent ensembles, 
+      au cabaret entre eux ; mais s'étant enivrés sortent et dansent ensembles,
       chancellant souvent sans tomber ni sortir hors cadence, tant ils ont
       parmi le vin l'oreille faite au son des violon.
     }

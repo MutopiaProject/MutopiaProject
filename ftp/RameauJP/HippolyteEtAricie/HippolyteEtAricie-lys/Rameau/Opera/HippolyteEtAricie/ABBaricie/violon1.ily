@@ -30,4 +30,4 @@ dod''2 r4 |
 si''2-"doux" ~ si''8. ( la''16 )|
 sol''4. ( fad''8 ) mi''8. ( re''32 dod'' )|
 \appoggiatura dod''8 re'' fad''16 ( sol'' ) dod''4. si'8 |
-si'2 
+si'2

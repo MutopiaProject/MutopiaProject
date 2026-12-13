@@ -4,13 +4,14 @@
 
 % LESSON IX.  March in Judas Maccabeus, by Handel
 
-\book {   \bookOutputName "clementi-op42-les09-handel-march"
+\book {
+  \bookOutputName "clementi-op42-les09-handel-march"
   \score {
-	\unfoldRepeats % \articulate - articulate fail!
-	  \new PianoStaff <<
-	    \new Staff = "upper" \LessonIXUpper
-	    \new Staff = "lower" \LessonIXLower
-	  >>
-	  \midi { }
+    \unfoldRepeats % \articulate - articulate fail!
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonIXUpper
+      \new Staff = "lower" \LessonIXLower
+    >>
+    \midi { }
   }
 }

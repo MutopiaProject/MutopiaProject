@@ -196,7 +196,7 @@ SgMbFagottoII = \relative c' {
   \include "Common/Properties.ly"
 
   \set Staff.minimumPageTurnLength = #(ly:make-moment 8 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoII
 

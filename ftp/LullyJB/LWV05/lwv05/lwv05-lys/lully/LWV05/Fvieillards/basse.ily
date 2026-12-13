@@ -19,4 +19,4 @@ do4 sib,4 la,4 sol,4 |
 fa,4 fa4 re4 sol4 |
 do4 do'4 la4 fa4 |
 sib4 mib4 fa4 fa,4 |
-sib,1 
+sib,1

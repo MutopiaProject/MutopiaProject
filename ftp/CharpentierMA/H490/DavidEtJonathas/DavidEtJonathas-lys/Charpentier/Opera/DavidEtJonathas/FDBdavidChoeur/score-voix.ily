@@ -8,7 +8,7 @@
     >> \includeLyrics "paroles2"
     \newHaraKiriStaff \withLyrics <<
       \global \clef "vtaille" \includeNotes "voix-taille"
-      >> \includeLyrics "paroles3"
+    >> \includeLyrics "paroles3"
     \newHaraKiriStaff \withLyrics <<
       \global \clef "vbasse" \includeNotes "voix-basse"
     >> \includeLyrics "paroles4"

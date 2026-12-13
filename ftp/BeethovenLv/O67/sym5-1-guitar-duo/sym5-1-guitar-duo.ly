@@ -6,33 +6,33 @@
 % Thanks to guitarist Dennis Burns for his review and suggestions.
 
 \header {
- title = "Symphony No. 5 - Movement 1"
- subtitle = \markup { \smaller "Arranged for Guitar Duo" }
- piece = "Allegro con brio"
- opus = "Op. 67"
- composer = "Ludvig van Beethoven"
- arranger = "Arr: F. Liszt & J. J. Olson"
- style = "Classical"
- date = "1804-1808"
- source = "Leipzig: Breitkopf & Härtel, n.d.(1865). Plates 10668–10672"
- mytagline = ##f
+  title = "Symphony No. 5 - Movement 1"
+  subtitle = \markup { \smaller "Arranged for Guitar Duo" }
+  piece = "Allegro con brio"
+  opus = "Op. 67"
+  composer = "Ludvig van Beethoven"
+  arranger = "Arr: F. Liszt & J. J. Olson"
+  style = "Classical"
+  date = "1804-1808"
+  source = "Leipzig: Breitkopf & Härtel, n.d.(1865). Plates 10668–10672"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "BeethovenLv"
- mutopiatitle = "Symphony No. 5 - Movement 1"
- mutopiadate = "1804-1808"
- mutopiasource = "Leipzig: Breitkopf & Härtel, n.d.(1865). Plates 10668–10672"
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "BeethovenLv"
+  mutopiatitle = "Symphony No. 5 - Movement 1"
+  mutopiadate = "1804-1808"
+  mutopiasource = "Leipzig: Breitkopf & Härtel, n.d.(1865). Plates 10668–10672"
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2017/10/31-2202"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/10/31-2202"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper{
@@ -45,7 +45,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -65,13 +66,13 @@
 
 % function to color notes that are near or out of range
 #(define (color-pitch-range grob)
-  (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
-    (if pitch
-      (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
-        (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
-          (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
-            (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
-) ) ) ) ) ) )
+   (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
+     (if pitch
+         (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
+             (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
+                 (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
+                     (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
+                         ) ) ) ) ) ) )
 
 % guitar neck position indicators
 pI    = ^\markup { "I" }
@@ -168,8 +169,8 @@ stringRight = \set stringNumberOrientations = #'(right)
 % abbreviation to tweak sting number location
 % e.g. <c'-3 -\strXY #'(0 . -.2) \3 e'-4 -\strXY #'(0 . .2) \2>1
 strXY = #(define-scheme-function (parser location xy str) (number-pair? string-or-music?) #{
-     \tweak StringNumber.extra-offset #xy #str
-#})
+  \tweak StringNumber.extra-offset #xy #str
+           #})
 
 % harmonics
 headHarmonic = \override Staff.NoteHead.style = #'harmonic
@@ -201,11 +202,11 @@ revertStemLength = \revert Stem.details.beamed-lengths
 lv = \laissezVibrer
 lvDown = \override LaissezVibrerTie.direction = #DOWN
 lvExtent = #(define-music-function (parser location further) (number?) #{
-     % from lilypond-user Nick Payne
-     \override LaissezVibrerTie.X-extent = #'(0 . 0)
-     \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
-     \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
-#})
+  % from lilypond-user Nick Payne
+  \override LaissezVibrerTie.X-extent = #'(0 . 0)
+  \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
+  \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
+              #})
 
 % standard rehearsal marks
 markBox = \set Score.markFormatter = #format-mark-box-alphabet
@@ -645,12 +646,16 @@ rightOne = \transpose c c' {
   b8\rest <a-2>\pVI\pp[ a a] | %483
   e'8\rest <bes-4>[ bes bes] | %484
   e'8\rest <f'-1>[ f' f'] | %485
-  << { <d'-3>2~\> | <a'-1 d'>4\! s | } \\
-     \\ { cis''4\rest <bes'-1>( | s4) s | } >> %486-487
+  <<
+    { <d'-3>2~\> | <a'-1 d'>4\! s | } \\
+    \\ { cis''4\rest <bes'-1>( | s4) s | }
+  >> %486-487
   e'8\rest bes[ bes bes] | %488
   e'8\rest f'[ f' f'] | %489
-  << { d'2 | \stemDown a'8 \stemUp s4. | } \\
-     \\ { cis''4\rest bes'( | s4) s | } >> %490-491
+  <<
+    { d'2 | \stemDown a'8 \stemUp s4. | } \\
+    \\ { cis''4\rest bes'( | s4) s | }
+  >> %490-491
   s2 * 9 | %492-500
   <cis'-1 a-1 e-1 cis-4>4\arpeggio\bpII b\rest | %501
   <d'-3 a f-2>4\arpeggio b\rest | %502
@@ -661,7 +666,7 @@ rightOne = \transpose c c' {
 rightTwo = \transpose c c' {
   % within this body, c will show as middle C on a guitar staff
   \global
-%%{
+  %%{
   s2 * 6 | %1-6
   <f>2~ | %7
   <f>2~ | %8
@@ -852,7 +857,7 @@ rightTwo = \transpose c c' {
   s2 | %250
   b8\rest <a'-1 g'-4 a-3 g-0>\pV[ <a' g' a g> <a' g' a g>] | %251
   s2 * 2 | %252-253
-%}
+  %}
   s2 | %254
   \tieDown
   <f-3>2~ | %255
@@ -1098,480 +1103,480 @@ rightTwo = \transpose c c' {
 lowerInstrument = \markup{ \center-column{ "Guitar II  " \line \smaller {\circle 6 "= D"} } }
 leftOne = \transpose c' c' {
   \transpose c c' {
-  % within this body, c will show as middle C on a guitar staff
-  \global
-%%{
-  b8\rest <a,-0>\pII[ <a,> <a,>] | %1
-  <f,-2>2\fermata | %2
-  b8\rest <g,-4>[ <g,> <g,>] | %3
-  <e,-1>2~ | %4
-  <e,>2\fermata | %5
-  R | %6
-  b8\rest <bes-2>[ bes bes] | %7
-  <a-1>2~ | %8
-  <a>2~ | %9
-  <a>2 | %10
-  b8\rest <bes-2>[ bes bes] | %1
-  <a>2~ | %12
-  <a>2~ | %13
-  <a>2 | %14
-  b8\rest <f-1>[ f <g-4>] | %15
-  <a-4>2~\pIV | %16
-  a8[ f f g] | %17
-  a8\pIV <a cis>[ <a cis> <a cis>] %18
-  <a-4 d-1>4\pV b\rest | %19
-  <d-1 bes,-4>4 b\rest | %20
-  <cis-1 a,-4>4\pIV b\rest\fermata | %21
-  b8\rest <bes,-4>8\pV[ <bes,> <bes,>] | %22
-  <g,-1>2~ | %23
-  <g,>2\fermata | %24
+    % within this body, c will show as middle C on a guitar staff
+    \global
+    %%{
+    b8\rest <a,-0>\pII[ <a,> <a,>] | %1
+    <f,-2>2\fermata | %2
+    b8\rest <g,-4>[ <g,> <g,>] | %3
+    <e,-1>2~ | %4
+    <e,>2\fermata | %5
+    R | %6
+    b8\rest <bes-2>[ bes bes] | %7
+    <a-1>2~ | %8
+    <a>2~ | %9
+    <a>2 | %10
+    b8\rest <bes-2>[ bes bes] | %1
+    <a>2~ | %12
+    <a>2~ | %13
+    <a>2 | %14
+    b8\rest <f-1>[ f <g-4>] | %15
+    <a-4>2~\pIV | %16
+    a8[ f f g] | %17
+    a8\pIV <a cis>[ <a cis> <a cis>] %18
+    <a-4 d-1>4\pV b\rest | %19
+    <d-1 bes,-4>4 b\rest | %20
+    <cis-1 a,-4>4\pIV b\rest\fermata | %21
+    b8\rest <bes,-4>8\pV[ <bes,> <bes,>] | %22
+    <g,-1>2~ | %23
+    <g,>2\fermata | %24
 
-  R | %25
-  b8\rest <e-4>\pIV[ e e] | %26
-  <cis-1>2~ | %27
-  cis2 | %28
-  s2 | %29
-  b8\rest <e-4>[ e e] | %30
-  <cis-1>2~ | %31
-  cis2 | %32
-  s2 | %33
-  b8\rest <d,>[ <d,> <d,>] | %34
-  <d,>4 d\rest | %35
-  b8\rest <d,>[ <d,> <d,>] | %36
+    R | %25
+    b8\rest <e-4>\pIV[ e e] | %26
+    <cis-1>2~ | %27
+    cis2 | %28
+    s2 | %29
+    b8\rest <e-4>[ e e] | %30
+    <cis-1>2~ | %31
+    cis2 | %32
+    s2 | %33
+    b8\rest <d,>[ <d,> <d,>] | %34
+    <d,>4 d\rest | %35
+    b8\rest <d,>[ <d,> <d,>] | %36
 
-  d,4 <d-0 a,-0 f,-1>8\pIII( d,) | %37
-  d,4 <cis-1 g,-2>8\pIV( d,) | %38
-  d,4 <c!-1 a,-4>8\pIII( d,) | %39
-  d,4 <bes,-1 g,-4>8\pI( d,) | %40
-  d,4 <a,-0 fis,-3>8( d,) | %41
-  d,4 <bes,-1 g,-4>8( d,) | %42
-  d,4 <cis-1 g,-2>8\pIV( d,) | %43
-  d,8 <f'-1 d'-4 a-2>\pI[ <f' d' a> <f' d' a>] | %44
-  <d' a f-3>8 <a d-0>[ <a d> <a d>] | %45
-  <f-3 a,-0>8 <d-0 a,-0>[ <a,-0 f,-3> <a, f,>] | %46
-  <a, d,>8 <a, f,>[ <a, f,> <a, f,>] | %47
-  <a, e,-1>8 <g'-4 cis'-2 a-1>\pII[ <e'-0 cis' a> <e' cis' a>] | %48
-  <cis'-3 a-2>8 <a e-1 cis-4>[ <g-0 e cis> <g e cis>] | %49
-  <e cis-3>8 <cis g,-4>[ <a,-0 e,-1> <g,-4>] | %50
-  <a,-0>8 <g,-4> <f,-2> f, | %51
-  <b,-1 f,>8 <aes-1 f-4>\pVI[ <aes f> <aes f>] | %52
-  <f-1 d-4>8\pIII <d-0 b,-1>\pII[ <d b,> <d b,>] | %53
-  <b,>8 <aes,-4>\pIII[ <aes,> <aes,>] | %54
-  <f,-1>8 <d,-0>[ <d,> <d,>] | %55
-  <d,>4 b,\rest | %56
-  R2 | %57
-  <c-2 e,-1>4\pII b,\rest | %58
+    d,4 <d-0 a,-0 f,-1>8\pIII( d,) | %37
+    d,4 <cis-1 g,-2>8\pIV( d,) | %38
+    d,4 <c!-1 a,-4>8\pIII( d,) | %39
+    d,4 <bes,-1 g,-4>8\pI( d,) | %40
+    d,4 <a,-0 fis,-3>8( d,) | %41
+    d,4 <bes,-1 g,-4>8( d,) | %42
+    d,4 <cis-1 g,-2>8\pIV( d,) | %43
+    d,8 <f'-1 d'-4 a-2>\pI[ <f' d' a> <f' d' a>] | %44
+    <d' a f-3>8 <a d-0>[ <a d> <a d>] | %45
+    <f-3 a,-0>8 <d-0 a,-0>[ <a,-0 f,-3> <a, f,>] | %46
+    <a, d,>8 <a, f,>[ <a, f,> <a, f,>] | %47
+    <a, e,-1>8 <g'-4 cis'-2 a-1>\pII[ <e'-0 cis' a> <e' cis' a>] | %48
+    <cis'-3 a-2>8 <a e-1 cis-4>[ <g-0 e cis> <g e cis>] | %49
+    <e cis-3>8 <cis g,-4>[ <a,-0 e,-1> <g,-4>] | %50
+    <a,-0>8 <g,-4> <f,-2> f, | %51
+    <b,-1 f,>8 <aes-1 f-4>\pVI[ <aes f> <aes f>] | %52
+    <f-1 d-4>8\pIII <d-0 b,-1>\pII[ <d b,> <d b,>] | %53
+    <b,>8 <aes,-4>\pIII[ <aes,> <aes,>] | %54
+    <f,-1>8 <d,-0>[ <d,> <d,>] | %55
+    <d,>4 b,\rest | %56
+    R2 | %57
+    <c-2 e,-1>4\pII b,\rest | %58
 
-  R2 | %59
-  R2 | %60
-  R2 | %61
-  R2 | %62
-  <c-2>2\pIII~ | %63
-  c2 | %64
-  b,8\rest <c-2>[ <c> <c>] | %65
-  <f,-1>4 b,\rest | %66
-  <c-1 a,-4>2( | %67
-  <c g,-3>2) | %68
-  b,8\rest <c-2>[ <c> <c>] | %69
-  <f,-1>4 b,\rest | %70
-  <a-1 f-3 c-2>2\pII( | %71
-  <bes-1 g-4 c-1>2\bpIII) | %72
-  <e-2>2\pI( | %73
-  <a-2 f-4>2) | %74
-  R2 * 2 | %75-76
-  b,8\rest <d,-0>\pII[ <d,> <d,>] | %77
-  <g,-4>4 b,\rest | %78
-  R2 * 2 | %79-80
-  b,8\rest <f,-3>\pI[ <f,> <f,>] | %81
-  <bes,-1>4 b,\rest | %82
-  <d'-4 bes,-1>2 | %83
-  <d'-4 f-3>2\pII~ | %84
-  <d' f>2 | %85
-  <c'-4 f-1>2\bpIII~ | %86
-  <c' f>2 | %87
-  <b-3 f-1>2\pIII~ | %88
-  <b f>2 | %89
-  <b f>2~ | %90
-  <b f>2 | %91
-  <b-0 f-4>2\pI~ | %92
-  <b f>4 <b-0 aes-1 f-4 b,-2> | %93
-  <c'-1 g-0 e-2 c-3>2~ | %94
-  <c' g e c>4 <e-2 c-3> | %95
-  <f-4 c>4 b,\rest | %96
-  <g-0 c>4 b,\rest | %97
-  <a-2 c>4 b,\rest | %98
-  <g bes,-1>4 b,\rest | %99
-  <f-4 a,>4 b,\rest | %100
-  <c-3 e,-2>4 b,\rest | %101
-  <e-2 c-3>4 <g-0 e> | %102
-  <e c>4 <g e> | %103
-  <f-4 c>4 <a-2 f> | %104
-  <g c>4 <bes-4 e-2> | %105
-  <a-2 c-3>4 a,8[ <c-4>] | %106
-  <f,-3>8[ <bes,-1> f, bes,] | %107
-  f,8[ a, f, a,] | %108
-  <c-3 e,-2>4 s | %109
-  r8 a[ a a] | %110
-  f8 <c-3>[ c c] | %111
-  a,8 <f,-3>[ f, f,] | %112
-  r8 <c>[ <c> <c>] | %113
-  r8 a[ a a] | %114
-  f8 c[ c c] | %115
-  a,8 <f,-3>[ f, f,] | %116
-  b8\rest <c'-1 g e-2 c>[ <c'g e c> <c'g e c>] | %117
-  <c' a-2 f-4 c>4 b\rest | %118
-  b8\rest <c'g e c>[ <c'g e c> <c'g e c>] | %119
-  <c' a f c>4 b\rest | %120
-  b8\rest <c' g e c>[ <c' g e c> <c' g e c>] | %121
-  <f'-1 c'-1 a-2 f-3>4\bpI b\rest | %122
-  R2 | %123
-  R2 \bar ":|." %124
+    R2 | %59
+    R2 | %60
+    R2 | %61
+    R2 | %62
+    <c-2>2\pIII~ | %63
+    c2 | %64
+    b,8\rest <c-2>[ <c> <c>] | %65
+    <f,-1>4 b,\rest | %66
+    <c-1 a,-4>2( | %67
+    <c g,-3>2) | %68
+    b,8\rest <c-2>[ <c> <c>] | %69
+    <f,-1>4 b,\rest | %70
+    <a-1 f-3 c-2>2\pII( | %71
+    <bes-1 g-4 c-1>2\bpIII) | %72
+    <e-2>2\pI( | %73
+    <a-2 f-4>2) | %74
+    R2 * 2 | %75-76
+    b,8\rest <d,-0>\pII[ <d,> <d,>] | %77
+    <g,-4>4 b,\rest | %78
+    R2 * 2 | %79-80
+    b,8\rest <f,-3>\pI[ <f,> <f,>] | %81
+    <bes,-1>4 b,\rest | %82
+    <d'-4 bes,-1>2 | %83
+    <d'-4 f-3>2\pII~ | %84
+    <d' f>2 | %85
+    <c'-4 f-1>2\bpIII~ | %86
+    <c' f>2 | %87
+    <b-3 f-1>2\pIII~ | %88
+    <b f>2 | %89
+    <b f>2~ | %90
+    <b f>2 | %91
+    <b-0 f-4>2\pI~ | %92
+    <b f>4 <b-0 aes-1 f-4 b,-2> | %93
+    <c'-1 g-0 e-2 c-3>2~ | %94
+    <c' g e c>4 <e-2 c-3> | %95
+    <f-4 c>4 b,\rest | %96
+    <g-0 c>4 b,\rest | %97
+    <a-2 c>4 b,\rest | %98
+    <g bes,-1>4 b,\rest | %99
+    <f-4 a,>4 b,\rest | %100
+    <c-3 e,-2>4 b,\rest | %101
+    <e-2 c-3>4 <g-0 e> | %102
+    <e c>4 <g e> | %103
+    <f-4 c>4 <a-2 f> | %104
+    <g c>4 <bes-4 e-2> | %105
+    <a-2 c-3>4 a,8[ <c-4>] | %106
+    <f,-3>8[ <bes,-1> f, bes,] | %107
+    f,8[ a, f, a,] | %108
+    <c-3 e,-2>4 s | %109
+    r8 a[ a a] | %110
+    f8 <c-3>[ c c] | %111
+    a,8 <f,-3>[ f, f,] | %112
+    r8 <c>[ <c> <c>] | %113
+    r8 a[ a a] | %114
+    f8 c[ c c] | %115
+    a,8 <f,-3>[ f, f,] | %116
+    b8\rest <c'-1 g e-2 c>[ <c'g e c> <c'g e c>] | %117
+    <c' a-2 f-4 c>4 b\rest | %118
+    b8\rest <c'g e c>[ <c'g e c> <c'g e c>] | %119
+    <c' a f c>4 b\rest | %120
+    b8\rest <c' g e c>[ <c' g e c> <c' g e c>] | %121
+    <f'-1 c'-1 a-2 f-3>4\bpI b\rest | %122
+    R2 | %123
+    R2 \bar ":|." %124
 
-  R2 | %125
-  d8\rest <ees ees,>\bpI[ <ees ees,> <ees ees,>] | %126
-  <d-0 d,-0>2~ | %127
-  <d d,>2\fermata | %128
-  R2 | %129
-  <d-3>2\pIV~ | %130
-  d2~ | %131
-  d8 <ees-4>[ ees ees] | %132
-  d2 | %133
-  d2~ | %134
-  d2~ | %135
-  d8 ees[ ees ees] | %136
-  d2 | %137
-  <bes-1>8\pIII bes[ bes <c'-4>] | %138
-  \tieDown <d'-2>2\pII \tieUp | %139
-  bes8\pIII bes[ bes c'] | %140
-  d'2\pII | %141
-  s2 * 7 | %142-148
-  r8 <a-1>[ a <g-4>] | %149
-  <f-1>\pIII[ f f <e-1>]\pII | %150
-  s2 * 3 | %151-153
-  r8 <a-2 c-3>[ <a c> \fingerRight <b-0 d-0>] \fingerLeft | %154
-  <gis-1 e-2>2~ | %155
-  e8[ <a c> <a c> <b d>] | %156
-  <gis-1 e-2>8\pI e[ e \fingerDown <d-4>\pII] | %157
-  <c-2>8[ c c b,] | %158
-  <a,-0>8[ a, a, <g,-4>] | %159
-  <f,-2>8[ f, f, <e,-1>] | %160
-  <d,-0>8 <d-4>[ d <c-2>] | %161
-  <b,-1>8[ b, b, <a,-0>] | %162
-  <gis,-4>8\pIII[ gis, gis, <f,-2>\pII] | %163
-  \fingerLeft
-  <e,-1>[ e, e, d,] | %164
-  <e,-1>8\bpII <e-1>[ e <d-4>] | %165
-  <c-2>8[ c c <b,-1>] | %166
-  <a,-0>8[ <g,-4> <f,-2> <e,-1>] | %167
-  d,8\pZ <d,-0 b,-3 f-4 gis-2>[ <d, b, f gis> <d, b, f gis>] | %168
-  <d, b, f gis>8[ <d, b, f gis> <d, b, f gis> <d, b, f gis>] | %169
-  <d, b, f gis>8[ <d, b, f gis> <d, b, f gis> <d, b, f gis>] | %170
-  <d, b, f gis>4 d\rest | %171
-  d8\rest <dis,-1 c-3 fis-4 a-2>\pI[ <dis, c fis a> <dis, c fis a>] | %172
-  <dis, c fis a>8[ <dis, c fis a> <dis, c fis a> <dis, c fis a>] | %173
-  <dis, c fis a>8[ <dis, c fis a> <dis, c fis a> <dis, c fis a>] | %174
-  <dis, c fis a>4 d\rest | %175
-  d8\rest <e, c-2 e a>\BpII[ <e, c e a> <e, c e a>] | %176
-  <e, c e a>4 d\rest | %177
-  d4\rest <a-2 dis-1 c-3 fis,-4>8\pI[ <a dis c fis,>8] | %178
-  <a dis c fis,>4 <b-0 gis-1 e-3 e,-2>8[ <b gis e e,>] | %179
-  <b gis e e,>8 s4. | %180
-  s2 * 2 | %181-182
-  <e,-2>2 | %183
-  <gis d-0>4 <gis d> | %184
-  <e b,>4\bpII <e b,> | %185
-  <d-0 gis,-4>4\pIII <d gis,> | %186
-  <b, e,>4\bpII <e b,>8[ <e b,>] %187
-  <a-1 e cis-4>8 s4. | %188
-  s2 * 2 | %189-190
-  <a,-0>2 | %191
-  <cis'-1 g-4>4\bpII <cis' g> | %192
-  <a-1 e-1>4 <a e> | %193
-  <g-4 cis-3>4 <g cis> | %194
-  <e-1 a,-0>4\pII <a,-0 e,-2>8[ <a, e,>] | %195
-  <d-0 a,-0 fis,-4>8 s4. | %196
+    R2 | %125
+    d8\rest <ees ees,>\bpI[ <ees ees,> <ees ees,>] | %126
+    <d-0 d,-0>2~ | %127
+    <d d,>2\fermata | %128
+    R2 | %129
+    <d-3>2\pIV~ | %130
+    d2~ | %131
+    d8 <ees-4>[ ees ees] | %132
+    d2 | %133
+    d2~ | %134
+    d2~ | %135
+    d8 ees[ ees ees] | %136
+    d2 | %137
+    <bes-1>8\pIII bes[ bes <c'-4>] | %138
+    \tieDown <d'-2>2\pII \tieUp | %139
+    bes8\pIII bes[ bes c'] | %140
+    d'2\pII | %141
+    s2 * 7 | %142-148
+    r8 <a-1>[ a <g-4>] | %149
+    <f-1>\pIII[ f f <e-1>]\pII | %150
+    s2 * 3 | %151-153
+    r8 <a-2 c-3>[ <a c> \fingerRight <b-0 d-0>] \fingerLeft | %154
+    <gis-1 e-2>2~ | %155
+    e8[ <a c> <a c> <b d>] | %156
+    <gis-1 e-2>8\pI e[ e \fingerDown <d-4>\pII] | %157
+    <c-2>8[ c c b,] | %158
+    <a,-0>8[ a, a, <g,-4>] | %159
+    <f,-2>8[ f, f, <e,-1>] | %160
+    <d,-0>8 <d-4>[ d <c-2>] | %161
+    <b,-1>8[ b, b, <a,-0>] | %162
+    <gis,-4>8\pIII[ gis, gis, <f,-2>\pII] | %163
+    \fingerLeft
+    <e,-1>[ e, e, d,] | %164
+    <e,-1>8\bpII <e-1>[ e <d-4>] | %165
+    <c-2>8[ c c <b,-1>] | %166
+    <a,-0>8[ <g,-4> <f,-2> <e,-1>] | %167
+    d,8\pZ <d,-0 b,-3 f-4 gis-2>[ <d, b, f gis> <d, b, f gis>] | %168
+    <d, b, f gis>8[ <d, b, f gis> <d, b, f gis> <d, b, f gis>] | %169
+    <d, b, f gis>8[ <d, b, f gis> <d, b, f gis> <d, b, f gis>] | %170
+    <d, b, f gis>4 d\rest | %171
+    d8\rest <dis,-1 c-3 fis-4 a-2>\pI[ <dis, c fis a> <dis, c fis a>] | %172
+    <dis, c fis a>8[ <dis, c fis a> <dis, c fis a> <dis, c fis a>] | %173
+    <dis, c fis a>8[ <dis, c fis a> <dis, c fis a> <dis, c fis a>] | %174
+    <dis, c fis a>4 d\rest | %175
+    d8\rest <e, c-2 e a>\BpII[ <e, c e a> <e, c e a>] | %176
+    <e, c e a>4 d\rest | %177
+    d4\rest <a-2 dis-1 c-3 fis,-4>8\pI[ <a dis c fis,>8] | %178
+    <a dis c fis,>4 <b-0 gis-1 e-3 e,-2>8[ <b gis e e,>] | %179
+    <b gis e e,>8 s4. | %180
+    s2 * 2 | %181-182
+    <e,-2>2 | %183
+    <gis d-0>4 <gis d> | %184
+    <e b,>4\bpII <e b,> | %185
+    <d-0 gis,-4>4\pIII <d gis,> | %186
+    <b, e,>4\bpII <e b,>8[ <e b,>] %187
+    <a-1 e cis-4>8 s4. | %188
+    s2 * 2 | %189-190
+    <a,-0>2 | %191
+    <cis'-1 g-4>4\bpII <cis' g> | %192
+    <a-1 e-1>4 <a e> | %193
+    <g-4 cis-3>4 <g cis> | %194
+    <e-1 a,-0>4\pII <a,-0 e,-2>8[ <a, e,>] | %195
+    <d-0 a,-0 fis,-4>8 s4. | %196
 
-  s2 * 2 | %197-198
-  <fis-4 a,-0 d,-0>2 | %199
-  <g-0 d-0 bes,-1 g,-4>2 | %200
-  s2 * 2 | %201-202
-  <fis a, d,>2 | %203
-  <g d bes, g,>2 | %204
-  R2 * 2 | %205-206
-  <aes-1 ees-1 c-3 aes,-4>2\bpI | %207
-  <b-0 f-1 d-3 b,-4>2\pIII | %208
-  R2 * 2 | %209-210
-  <c'-2 g-0 ees-1 c-4>2\pI | %211
-  R2 | % 212
-  <des'-2 aes-1 f-3 des-4>2 | %213
-  R2 | %214
-  <ees'-2 bes-1 g-3 ees-4>2\pIII | %215
-  R2 | %216
-  <ees'-1 ces'-1 aes-4 ees-3>2\bpIV | %217
-  R2 | %218
-  <ees' ces' aes ees>2 | %219
-  R2 | %220
-  <ees' ces' aes ees>2 | %221
-  R2 | %222
-  <e'-2 b-1 gis-3 e-4>2\pIV | %223
-  R2 | %224
-  <e' b gis e>2 | %225
-  R2 | %226
-  <e' b gis e>2 | %227
-  R2 | %228
+    s2 * 2 | %197-198
+    <fis-4 a,-0 d,-0>2 | %199
+    <g-0 d-0 bes,-1 g,-4>2 | %200
+    s2 * 2 | %201-202
+    <fis a, d,>2 | %203
+    <g d bes, g,>2 | %204
+    R2 * 2 | %205-206
+    <aes-1 ees-1 c-3 aes,-4>2\bpI | %207
+    <b-0 f-1 d-3 b,-4>2\pIII | %208
+    R2 * 2 | %209-210
+    <c'-2 g-0 ees-1 c-4>2\pI | %211
+    R2 | % 212
+    <des'-2 aes-1 f-3 des-4>2 | %213
+    R2 | %214
+    <ees'-2 bes-1 g-3 ees-4>2\pIII | %215
+    R2 | %216
+    <ees'-1 ces'-1 aes-4 ees-3>2\bpIV | %217
+    R2 | %218
+    <ees' ces' aes ees>2 | %219
+    R2 | %220
+    <ees' ces' aes ees>2 | %221
+    R2 | %222
+    <e'-2 b-1 gis-3 e-4>2\pIV | %223
+    R2 | %224
+    <e' b gis e>2 | %225
+    R2 | %226
+    <e' b gis e>2 | %227
+    R2 | %228
 
-  <e' b gis e>8 s4. | %229
-  s2 * 4 | %230-233
-  R2 | %234
-  <bes-1 g-4 des-2 g,-3>2\pIII | %235
-  R2 | %236
-  <bes g des g,>2 | %237
-  R2 | %238
-  <bes g des g,>2 | %239
-  R2 | %240
-  <bes g des g,>8 <bes,-4>8\pV\ff[ bes, bes,] | %241
-  <g,-1>2~ | %242
-  <g,>8 s4. | %243
-  <g-1 g,-1>2~ | %244
-  <g g,>8 s4. | %243
-  <g-1 g,-1>8 <bes bes,>[ <bes bes,> <bes bes,>] | %246
-  <g g,>8 <bes bes,>[ <bes bes,> <bes bes,>] | %247
-  <g g,>8 <bes bes,>[ <bes bes,> <bes bes,>] | %248
-  <g g,>8 <a-4 a,-4>\pIV[ <a a,> <a a,>] | %249
-  \repeat tremolo 8 { <f-2 a,-0 f,-1>32\pIII\fermata <f a, f,> } | %250
-  d8\rest <a-1 g-4 a,-0 g,-3>\pII[ <a g a, g,> <a g a, g,>] | %251
-  \repeat tremolo 8 { <e-2 a,-0 e,-1>32 <e a, e,> } | %252
-  \repeat tremolo 8 { <e a, e,>32\fermata <e a, e,> } | %253
+    <e' b gis e>8 s4. | %229
+    s2 * 4 | %230-233
+    R2 | %234
+    <bes-1 g-4 des-2 g,-3>2\pIII | %235
+    R2 | %236
+    <bes g des g,>2 | %237
+    R2 | %238
+    <bes g des g,>2 | %239
+    R2 | %240
+    <bes g des g,>8 <bes,-4>8\pV\ff[ bes, bes,] | %241
+    <g,-1>2~ | %242
+    <g,>8 s4. | %243
+    <g-1 g,-1>2~ | %244
+    <g g,>8 s4. | %243
+    <g-1 g,-1>8 <bes bes,>[ <bes bes,> <bes bes,>] | %246
+    <g g,>8 <bes bes,>[ <bes bes,> <bes bes,>] | %247
+    <g g,>8 <bes bes,>[ <bes bes,> <bes bes,>] | %248
+    <g g,>8 <a-4 a,-4>\pIV[ <a a,> <a a,>] | %249
+    \repeat tremolo 8 { <f-2 a,-0 f,-1>32\pIII\fermata <f a, f,> } | %250
+    d8\rest <a-1 g-4 a,-0 g,-3>\pII[ <a g a, g,> <a g a, g,>] | %251
+    \repeat tremolo 8 { <e-2 a,-0 e,-1>32 <e a, e,> } | %252
+    \repeat tremolo 8 { <e a, e,>32\fermata <e a, e,> } | %253
 
-%}
-  R2 | %254
-  <d d,>2~ | %255
-  <d d,>2~ | %256
-  \slurUp
-  <d d,>4 <d d,>( | %257
-  <f f,>4\bpIII <d d,>) | %258
-  <cis-3 e,-1>2\pII~ | %259
-  <cis e,>2~ | %260
-  <cis e,>4 <a,-0 e,-1>( | %261
-  <cis-3 e,-1>4 <a,-0 e,-1>) | %262
-  <a, d,>2 | %263
-  <cis-1 e,-4>2\pIV | %264
-  <d-0 a,-0>2\pIII | %265
+    %}
+    R2 | %254
+    <d d,>2~ | %255
+    <d d,>2~ | %256
+    \slurUp
+    <d d,>4 <d d,>( | %257
+    <f f,>4\bpIII <d d,>) | %258
+    <cis-3 e,-1>2\pII~ | %259
+    <cis e,>2~ | %260
+    <cis e,>4 <a,-0 e,-1>( | %261
+    <cis-3 e,-1>4 <a,-0 e,-1>) | %262
+    <a, d,>2 | %263
+    <cis-1 e,-4>2\pIV | %264
+    <d-0 a,-0>2\pIII | %265
 
-  << {  } \\ {  } >> | %265
-  s2 * 3 | %266-268
-  \set Timing.timing = ##f
-  <a'-1 cis'-2 a-3 a,-0>4\bpV r\fermata
-  \set Timing.timing = ##t s2 | %269
+    << {  } \\ {  } >> | %265
+    s2 * 3 | %266-268
+    \set Timing.timing = ##f
+    <a'-1 cis'-2 a-3 a,-0>4\bpV r\fermata
+    \set Timing.timing = ##t s2 | %269
 
-  R | %270
-  b8\rest <e-4>\pIV[ e e] | %271
-  <cis-1>2~ | %272
-  cis2 | %273
-  s2 | %274
-  b8\rest <e-4>[ e e] | %275
-  <cis-1>2~ | %276
-  cis2 | %277
-  s2 | %278
-  b8\rest <d,>[ <d,> <d,>] | %279
-  <d,>4 d\rest | %280
-  b8\rest <d,>[ <d,> <d,>] | %281
+    R | %270
+    b8\rest <e-4>\pIV[ e e] | %271
+    <cis-1>2~ | %272
+    cis2 | %273
+    s2 | %274
+    b8\rest <e-4>[ e e] | %275
+    <cis-1>2~ | %276
+    cis2 | %277
+    s2 | %278
+    b8\rest <d,>[ <d,> <d,>] | %279
+    <d,>4 d\rest | %280
+    b8\rest <d,>[ <d,> <d,>] | %281
 
-  d,4 <d-0 a,-0 f,-1>8\pIII( d,) | %282
-  d,4 <cis-1 g,-2>8\pIV( d,) | %283
-  d,4 <c!-1 a,-4>8\pIII( d,) | %284
-  d,4 <bes,-1 g,-4>8\pI( d,) | %285
-  d,4 <a,-0 fis,-3>8( d,) | %286
-  d,4 <bes,-1 g,-4>8( d,) | %287
-  d,4 <cis-1 g,-2>8\pIV( d,) | %288
-  d,8 <f'-1 d'-4 a-2>\pI[ <f' d' a> <f' d' a>] | %289
-  <d' a f-3>8 <a d-0>[ <a d> <a d>] | %290
-  <f-3 a,-0>8 <d-0 a,-0>[ <a,-0 f,-3> <a, f,>] | %291
-  <a, d,>8 <a, f,>[ <a, f,> <a, f,>] | %292
-  <a, e,-1>8 <g'-4 cis'-2 a-1>\pII[ <e'-0 cis' a> <e' cis' a>] | %293
-  <cis'-3 a-2>8 <a e-1 cis-4>[ <g-0 e cis> <g e cis>] | %294
-  <e cis-3>8 <cis g,-4>[ <a,-0 e,-1> <g,-4>] | %295
-  <a,-0>8 <g,-4> <f,-2> f, | %296
-  <b,-1 f,>8 <f-3>[ <f> <f>] | %297
-  <d-4>8\pIII <b,-1>\pII[ <b,> <b,>] | %298
-  <gis,-4>8\pIII <f,-1>[ <f,> <f,>] | %299
-  <d,-0>8 <f,-1>[ <f,> <f,>] | %300
-  <d-3 gis,-4>4 b,\rest | %301
-  <cis-1 a,-4>4\pIV b,\rest | %302
+    d,4 <d-0 a,-0 f,-1>8\pIII( d,) | %282
+    d,4 <cis-1 g,-2>8\pIV( d,) | %283
+    d,4 <c!-1 a,-4>8\pIII( d,) | %284
+    d,4 <bes,-1 g,-4>8\pI( d,) | %285
+    d,4 <a,-0 fis,-3>8( d,) | %286
+    d,4 <bes,-1 g,-4>8( d,) | %287
+    d,4 <cis-1 g,-2>8\pIV( d,) | %288
+    d,8 <f'-1 d'-4 a-2>\pI[ <f' d' a> <f' d' a>] | %289
+    <d' a f-3>8 <a d-0>[ <a d> <a d>] | %290
+    <f-3 a,-0>8 <d-0 a,-0>[ <a,-0 f,-3> <a, f,>] | %291
+    <a, d,>8 <a, f,>[ <a, f,> <a, f,>] | %292
+    <a, e,-1>8 <g'-4 cis'-2 a-1>\pII[ <e'-0 cis' a> <e' cis' a>] | %293
+    <cis'-3 a-2>8 <a e-1 cis-4>[ <g-0 e cis> <g e cis>] | %294
+    <e cis-3>8 <cis g,-4>[ <a,-0 e,-1> <g,-4>] | %295
+    <a,-0>8 <g,-4> <f,-2> f, | %296
+    <b,-1 f,>8 <f-3>[ <f> <f>] | %297
+    <d-4>8\pIII <b,-1>\pII[ <b,> <b,>] | %298
+    <gis,-4>8\pIII <f,-1>[ <f,> <f,>] | %299
+    <d,-0>8 <f,-1>[ <f,> <f,>] | %300
+    <d-3 gis,-4>4 b,\rest | %301
+    <cis-1 a,-4>4\pIV b,\rest | %302
 
-  s2 * 6 | %303-308
-  b8\rest <a,>[\p a, a,] | %309
-  <d,>4 b\rest | %310
-  s2 * 4 | %311-314
-  <d-0 a,-0>2( | %315
-  <e-2 a,>2) | %316
-  b8\rest <a,>[\p a, a,] | %317
-  <d,>4 b\rest | %318
-  s2 * 4 | %319-322
-  <d-0 a,-0>2( | %323
-  <ees!-2 a,>2)\pI | %324
-  b8\rest <d,>\pII[ d, d,] | %325
-  <g,-4>4 b\rest | %326
-  <b,-1>2~ | %327
-  b,2 | %328
-  b8\rest <e,-1>[ e, e,] | %329
+    s2 * 6 | %303-308
+    b8\rest <a,>[\p a, a,] | %309
+    <d,>4 b\rest | %310
+    s2 * 4 | %311-314
+    <d-0 a,-0>2( | %315
+    <e-2 a,>2) | %316
+    b8\rest <a,>[\p a, a,] | %317
+    <d,>4 b\rest | %318
+    s2 * 4 | %319-322
+    <d-0 a,-0>2( | %323
+    <ees!-2 a,>2)\pI | %324
+    b8\rest <d,>\pII[ d, d,] | %325
+    <g,-4>4 b\rest | %326
+    <b,-1>2~ | %327
+    b,2 | %328
+    b8\rest <e,-1>[ e, e,] | %329
 
-  <a,-0>4 b\rest | %330
-  <bes,!-1>2~\pI | %331
-  <bes,>2 | %332
-  s2 | %333
-  <cis-4>2 | %334
-  s2 | %335
-  <e-2>2 | %336
-  s2 | %337
-  b8\rest <e,-1>\pII[ e, e,] | %338
-  <e,>4 b\rest | %339
-  s2 * 2 | %340-341
-  <b-4>4\pI( <a-3> | %342
-  <gis-1>4 a) | %343
-  <gis,-4>4\pII( <a,-0>) | %344
-  gis,4( a,) | %345
-  %\repeat tremolo 8 { <a-0 e-1>32 <e'-2> } | %346
-  <e-2 a,-0 e,-1>2~\arpeggio | %346
+    <a,-0>4 b\rest | %330
+    <bes,!-1>2~\pI | %331
+    <bes,>2 | %332
+    s2 | %333
+    <cis-4>2 | %334
+    s2 | %335
+    <e-2>2 | %336
+    s2 | %337
+    b8\rest <e,-1>\pII[ e, e,] | %338
+    <e,>4 b\rest | %339
+    s2 * 2 | %340-341
+    <b-4>4\pI( <a-3> | %342
+    <gis-1>4 a) | %343
+    <gis,-4>4\pII( <a,-0>) | %344
+    gis,4( a,) | %345
+    %\repeat tremolo 8 { <a-0 e-1>32 <e'-2> } | %346
+    <e-2 a,-0 e,-1>2~\arpeggio | %346
 
-  <e a, e,>8 b\rest <a-4 cis-1>4\pIV | %347
-  <a-4 d-1>4\pV b\rest | %348
-  <a-4 e-3>4 b\rest | %349
-  s4 <a-1 fis-3 d-4> | %350
-  s4 <g-0 d-0 b,-1> | %351
-  s4 <fis-1 d-2> | %352
-  <e-1 cis-3>8\pII b\rest b4\rest | %353
-  <e-1 a,-0>4 <e cis-3> | %354
-  <e a,>4 <e cis> | %355
-  <d-2 a,-4>4\pIV <fis-1 d> | %356
-  <e-4 a,-3>4 <g-1 e> | %357
-  <fis-2 a,-0>4 <fis,-1>8[ <a,-0>] | %358
-  <e,-1>8[\pII <g,-4> e, g,] | %359
-  <d,-0>8[ <fis,-3> d, fis,] | %360
-  <a,-0 e,-1>4 <g-0 e-2 a,-0> | %361
+    <e a, e,>8 b\rest <a-4 cis-1>4\pIV | %347
+    <a-4 d-1>4\pV b\rest | %348
+    <a-4 e-3>4 b\rest | %349
+    s4 <a-1 fis-3 d-4> | %350
+    s4 <g-0 d-0 b,-1> | %351
+    s4 <fis-1 d-2> | %352
+    <e-1 cis-3>8\pII b\rest b4\rest | %353
+    <e-1 a,-0>4 <e cis-3> | %354
+    <e a,>4 <e cis> | %355
+    <d-2 a,-4>4\pIV <fis-1 d> | %356
+    <e-4 a,-3>4 <g-1 e> | %357
+    <fis-2 a,-0>4 <fis,-1>8[ <a,-0>] | %358
+    <e,-1>8[\pII <g,-4> e, g,] | %359
+    <d,-0>8[ <fis,-3> d, fis,] | %360
+    <a,-0 e,-1>4 <g-0 e-2 a,-0> | %361
 
-  b8\rest <fis-4>[ fis fis] | %362
-  s2 | %363
-  s8 d,[ d, d,] | %364
-  <a,>2 | %365
-  s8 <fis'-1 fis-4>[ <fis' fis> <fis' fis>] | %366
-  <d'-2 d-0>8 <a-1 a,-0>[ <a a,> <a a,>] | %367
-  s2 | %368
-  <a,>2 | %369
-  <d-0 a,-0 fis,-1>4\pIV b\rest | %370
-  b8\rest <a,>[ <a,> <a,>] | %371
-  <d a, fis,>4 b\rest | %372
-  b8\rest <cis-1 a,-4>[ <cis a,> <cis a,>] | %373
+    b8\rest <fis-4>[ fis fis] | %362
+    s2 | %363
+    s8 d,[ d, d,] | %364
+    <a,>2 | %365
+    s8 <fis'-1 fis-4>[ <fis' fis> <fis' fis>] | %366
+    <d'-2 d-0>8 <a-1 a,-0>[ <a a,> <a a,>] | %367
+    s2 | %368
+    <a,>2 | %369
+    <d-0 a,-0 fis,-1>4\pIV b\rest | %370
+    b8\rest <a,>[ <a,> <a,>] | %371
+    <d a, fis,>4 b\rest | %372
+    b8\rest <cis-1 a,-4>[ <cis a,> <cis a,>] | %373
 
-  b8\rest <d>[ d d] | %374
-  <d>8 s4. | %375
-  s8 <d>[ d d] | %376
-  <d>8 s4. | %377
-  s8 <d>[ d d] | %378
-  <d>8 s4. | %379
-  s8 <d>[ d d] | %380
-  <d>8 s4. | %381
-  <g es-2 bes,>8\fff <g es bes,>[ <g es bes,> <g es bes,>] | %382
-  <g es bes,>8 <g-0 es-3 bes,-2 es,-1>[\pI <g es bes, es,> <g es bes, es,>] | %383
-  <g es bes, es,>8[ <g es bes, es,> <g es bes, es,> <g es bes, es,>] | %384
-  <g es bes, es,>8[ <g es bes, es,> <g es bes, es,> <g es bes, es,>] | %385
-  <g es bes, es,>4 b\rest | %386
-  b8\rest <g-1>[\p g g] | %387
-  <bes-4>4 b\rest | %388
-  s2 | %389
+    b8\rest <d>[ d d] | %374
+    <d>8 s4. | %375
+    s8 <d>[ d d] | %376
+    <d>8 s4. | %377
+    s8 <d>[ d d] | %378
+    <d>8 s4. | %379
+    s8 <d>[ d d] | %380
+    <d>8 s4. | %381
+    <g es-2 bes,>8\fff <g es bes,>[ <g es bes,> <g es bes,>] | %382
+    <g es bes,>8 <g-0 es-3 bes,-2 es,-1>[\pI <g es bes, es,> <g es bes, es,>] | %383
+    <g es bes, es,>8[ <g es bes, es,> <g es bes, es,> <g es bes, es,>] | %384
+    <g es bes, es,>8[ <g es bes, es,> <g es bes, es,> <g es bes, es,>] | %385
+    <g es bes, es,>4 b\rest | %386
+    b8\rest <g-1>[\p g g] | %387
+    <bes-4>4 b\rest | %388
+    s2 | %389
 
-  d8\rest <gis'-4 d'-3 gis-1>[\pI <gis' d' gis> <gis' d' gis>] | %390
-  <gis' d' gis>8 <gis'-4 b-0 gis-1 d-0 b,-2 f,-3>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %391
-  <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %392
-  <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %393
-  <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %394
-  <gis' b gis d b, f,>4 d\rest | %395
-  s2 * 23 | %396-418
-  <g bes g,>4\pIII-. <fis a fis,>\pII-. | %419
-  <g bes g,>4\pIII-. <a-3 cis'-4 a,-0>\pZ-. | %420
-  s2 * 2 | %421-422
+    d8\rest <gis'-4 d'-3 gis-1>[\pI <gis' d' gis> <gis' d' gis>] | %390
+    <gis' d' gis>8 <gis'-4 b-0 gis-1 d-0 b,-2 f,-3>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %391
+    <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %392
+    <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %393
+    <gis' b gis d b, f,>8 <gis' b gis d b, f,>[ <gis' b gis d b, f,> <gis' b gis d b, f,>] | %394
+    <gis' b gis d b, f,>4 d\rest | %395
+    s2 * 23 | %396-418
+    <g bes g,>4\pIII-. <fis a fis,>\pII-. | %419
+    <g bes g,>4\pIII-. <a-3 cis'-4 a,-0>\pZ-. | %420
+    s2 * 2 | %421-422
 
-  <d'-3 f'-1 d-0>2~ | %423
-  <d>2 | %424
-  <d-0 bes,-1>2~ | %425
-  <d bes,>2 | %426
-  <d-0 a,-0>2~ | %427
-  <d a,>2 | %428
-  <d-0 g,-4>2\pIII | %429
-  <f-2 d-4 f,-1>2 | %430
-  <e-2 cis-4 e,-1>2\pII | %431
-  %ossia
-  %<g-0 e-2 a,-0>2 | %432
-  <g-0 e-1 a,-0 g,-4>2 | %432
-  <f-2 d-4 f,-1>4_.\pIII d\rest | %433
-  <d-0 bes,-1 d,-0>4_.\pI d\rest | %434
-  <g-4 d-3 g,-2>4_.\pIV d\rest | %435
-  <e-1 d-4 e,-1>4_.\BpII d\rest | %436
-  <a-1 e-1 d-4>4_. d\rest | %437
-  <a-1 e-1 cis-4>4_. s | %438
-  <d-0 d,-0>2-^ | %439
-  s2 * 2  | %440-441
-  <d-0>4^.\pIII <d>^. | %442
-  <d>2^^ | %443
-  s2 * 2 | %444-445
-  <a-4>4^.\pIV <a>^. | %446
-  <a>2^^ | %447
-  s2 * 2 | %448-449
-  <a>4^. <a>^. | %450
-  <a>2^^ | %451
-  s2 * 4 | %452-455
-  <bes,-1 d,-0>4^^( <a,-0 d,>) | %456
-  <d-0 bes,-1>4^^( <d a,-0>) | %457
-  <bes-1 g-3>4^^\pIII( <a-1 f-2 d-4>\pII) | %458
-  <f d>4_. d\rest | %459
-  <e-1 cis-3>4_.\pII d\rest | %460
-  <d-3 d,-0>4\pIII( <c-1 a,-4> | %461
-  <bes,-1>4\pI <a,-0 f,-3> | %462
-  <g,-3>4\pIII <f,-1>) | %463
-  <bes-1 g-3>4^^( <a-1 d-0>\pII) | %464
-  <bes,-1>4^^\pI( <a,-0>) | %465
-  <g,-4>4^^\pIII( <f,-1>) | %466
-  <f-1 d-4 f,-1>4_.\bpIII b\rest | %467
-  <e-1 cis-4 e,-1>4_.\bpII b\rest | %468
-  <d-0 d,-0>8_. <a-2 a,-0>\pI[ <a a,> <a a,>] | %469
-  <a a,>2 | %470
-  s2 | %471
-  <g-0 e-1>4 <f-2 d-4> | %472
-  <e-1 cis-3>4 <g-0 e-1> | %473
-  <f-2 d-4>4 <e-1 cis-3> | %474
-  s2 | %475
-  b8\rest <a-1>[ <a> <a>] | %476
-  <a>8 <a a,-0>[ <a a,> <a a,>] | %477
-  <a a,>8[ <a a,> <a a,> <a a,>] | %478
-  \arpeggioArrowUp
-  <f-3 a,-0 f,-2>2\arpeggio\fermata | %479
-  d8\rest <g-3 g,-2>\pIV[ <g g,> <g g,>] | %480
-  <e-3 a,-0 e,-2>2~\arpeggio\pI | %481
-  <e a, e,>2\fermata | %482
+    <d'-3 f'-1 d-0>2~ | %423
+    <d>2 | %424
+    <d-0 bes,-1>2~ | %425
+    <d bes,>2 | %426
+    <d-0 a,-0>2~ | %427
+    <d a,>2 | %428
+    <d-0 g,-4>2\pIII | %429
+    <f-2 d-4 f,-1>2 | %430
+    <e-2 cis-4 e,-1>2\pII | %431
+    %ossia
+    %<g-0 e-2 a,-0>2 | %432
+    <g-0 e-1 a,-0 g,-4>2 | %432
+    <f-2 d-4 f,-1>4_.\pIII d\rest | %433
+    <d-0 bes,-1 d,-0>4_.\pI d\rest | %434
+    <g-4 d-3 g,-2>4_.\pIV d\rest | %435
+    <e-1 d-4 e,-1>4_.\BpII d\rest | %436
+    <a-1 e-1 d-4>4_. d\rest | %437
+    <a-1 e-1 cis-4>4_. s | %438
+    <d-0 d,-0>2-^ | %439
+    s2 * 2  | %440-441
+    <d-0>4^.\pIII <d>^. | %442
+    <d>2^^ | %443
+    s2 * 2 | %444-445
+    <a-4>4^.\pIV <a>^. | %446
+    <a>2^^ | %447
+    s2 * 2 | %448-449
+    <a>4^. <a>^. | %450
+    <a>2^^ | %451
+    s2 * 4 | %452-455
+    <bes,-1 d,-0>4^^( <a,-0 d,>) | %456
+    <d-0 bes,-1>4^^( <d a,-0>) | %457
+    <bes-1 g-3>4^^\pIII( <a-1 f-2 d-4>\pII) | %458
+    <f d>4_. d\rest | %459
+    <e-1 cis-3>4_.\pII d\rest | %460
+    <d-3 d,-0>4\pIII( <c-1 a,-4> | %461
+    <bes,-1>4\pI <a,-0 f,-3> | %462
+    <g,-3>4\pIII <f,-1>) | %463
+    <bes-1 g-3>4^^( <a-1 d-0>\pII) | %464
+    <bes,-1>4^^\pI( <a,-0>) | %465
+    <g,-4>4^^\pIII( <f,-1>) | %466
+    <f-1 d-4 f,-1>4_.\bpIII b\rest | %467
+    <e-1 cis-4 e,-1>4_.\bpII b\rest | %468
+    <d-0 d,-0>8_. <a-2 a,-0>\pI[ <a a,> <a a,>] | %469
+    <a a,>2 | %470
+    s2 | %471
+    <g-0 e-1>4 <f-2 d-4> | %472
+    <e-1 cis-3>4 <g-0 e-1> | %473
+    <f-2 d-4>4 <e-1 cis-3> | %474
+    s2 | %475
+    b8\rest <a-1>[ <a> <a>] | %476
+    <a>8 <a a,-0>[ <a a,> <a a,>] | %477
+    <a a,>8[ <a a,> <a a,> <a a,>] | %478
+    \arpeggioArrowUp
+    <f-3 a,-0 f,-2>2\arpeggio\fermata | %479
+    d8\rest <g-3 g,-2>\pIV[ <g g,> <g g,>] | %480
+    <e-3 a,-0 e,-2>2~\arpeggio\pI | %481
+    <e a, e,>2\fermata | %482
 
-  R2 | %483
-  \tieDown
-  <a,-0 d,-0>2~ | %484
-  <a, d,>2~ | %485
-  <a, d,>2 | %486
-  s2 | %487
-  <a, d,>2~ | %488
-  <a, d,>2~ | %489
-  <a, d,>2 | %490
-  s8 <a-2 e-1 a,-0>\pII[ <a e a,> <a e a,>] | %491
-  s2 | %492
-  d8\rest <a e a,>[ <a e a,> <a e a,>] | %493
-  s2 | %494
-  d8\rest <a e a,>[ <a e a,> <a e a,>] | %495
-  s4 <a e a,>-. | %496
-  s4 <a e a,>-. | %497
-  s4 <a e a,>-. | %498
-  <f-4 a,-0 f,-3>4-. <e-2 a,-0 e,-1>-. | %499
-  <d-0 a,-0 d,-0>4-. d\rest | %500
-  <e-2 a,-0 e,-1>4\arpeggio d\rest | %501
-  <d-0 a,-0 d,-0>4\arpeggio d\rest %502
+    R2 | %483
+    \tieDown
+    <a,-0 d,-0>2~ | %484
+    <a, d,>2~ | %485
+    <a, d,>2 | %486
+    s2 | %487
+    <a, d,>2~ | %488
+    <a, d,>2~ | %489
+    <a, d,>2 | %490
+    s8 <a-2 e-1 a,-0>\pII[ <a e a,> <a e a,>] | %491
+    s2 | %492
+    d8\rest <a e a,>[ <a e a,> <a e a,>] | %493
+    s2 | %494
+    d8\rest <a e a,>[ <a e a,> <a e a,>] | %495
+    s4 <a e a,>-. | %496
+    s4 <a e a,>-. | %497
+    s4 <a e a,>-. | %498
+    <f-4 a,-0 f,-3>4-. <e-2 a,-0 e,-1>-. | %499
+    <d-0 a,-0 d,-0>4-. d\rest | %500
+    <e-2 a,-0 e,-1>4\arpeggio d\rest | %501
+    <d-0 a,-0 d,-0>4\arpeggio d\rest %502
 
-  % above, c will show as middle C on a guitar staff
+    % above, c will show as middle C on a guitar staff
   } %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% END TRANSPOSE C C' %%% BTM UP
   % below, c' will show as middle C on a guitar staff
 
@@ -1582,303 +1587,303 @@ leftOne = \transpose c' c' {
 
 leftTwo = \transpose c' c' {
   \transpose c c' {
-  % within this body, c will show as middle C on a guitar staff
-  \global
-%%{
-  s2 * 6 | %1-6
-  <d-4>2~ | %7
-  d2~ | %8
-  d2~ | %9
-  d2 | %10
-  <cis-3>2~ | %11
-  cis2~ | %12
-  cis2~ | %13
-  cis2 | %14
-  <d-3>2\pIII | %15
-  <cis-1>2 | %16
-  <d-3>2\pIII | %17
-  cis8 s4. | %18
-  s2 * 6 | %19-24
+    % within this body, c will show as middle C on a guitar staff
+    \global
+    %%{
+    s2 * 6 | %1-6
+    <d-4>2~ | %7
+    d2~ | %8
+    d2~ | %9
+    d2 | %10
+    <cis-3>2~ | %11
+    cis2~ | %12
+    cis2~ | %13
+    cis2 | %14
+    <d-3>2\pIII | %15
+    <cis-1>2 | %16
+    <d-3>2\pIII | %17
+    cis8 s4. | %18
+    s2 * 6 | %19-24
 
-  s2 * 3 | %25-27
-  f,8\rest <a,-4>[ <a,> <a,>] | %28
-  <d-2>8 b\rest b4\rest | %29
-  s2 *2 | %30-31
-  f,8\rest <a,-0>[ <a,> <a,>] | %32
-  <d-0 d,-0>8 b\rest b4\rest | %33
-  s2 * 3 | %34-36
+    s2 * 3 | %25-27
+    f,8\rest <a,-4>[ <a,> <a,>] | %28
+    <d-2>8 b\rest b4\rest | %29
+    s2 *2 | %30-31
+    f,8\rest <a,-0>[ <a,> <a,>] | %32
+    <d-0 d,-0>8 b\rest b4\rest | %33
+    s2 * 3 | %34-36
 
-  s2 * 22 | %37-58
-  s2 * 14 | %59-72
-  <bes,-1>8 <c-3>[ c c] | %73
-  s2 * 10 | %74-83
-  b,8\rest <b,-1>[ <b,> <b,>] | %84
-  <b,>4 b,\rest | %85
-  b,8\rest <c-1>[ <c> <c>] | %86
-  <c>4 d\rest | %87
-  b,8\rest <des-2>[ <des> <des>] | %88
-  <des>4 d\rest | %89
-  b,8\rest <d!-4>[ <d> <d>] | %90
-  <d>4 b,\rest | %91
-  b,8\rest <d,>[ <d,> <d,>] | %92
-  <d,>2 | %93
-  %s2 | %94
-  %s4 <e c e,> | %95
-  %<f c f,>4 d\rest | %96
-  %<g c g,>4 d\rest | %97
-  %<a f c a,>4 d\rest | %98
-  %<bes g f bes,>4 d\rest | %99
-  %<a f c>4 d\rest | %100
-  %<c' g e c>8 d\rest d4\rest | %101
-  s2 * 15 | %94-108
-  s4 <bes,-1 e,> | %109
-  <f'-1 c'-1 a-2 f-4 f,-3>2\bpI | %110
-  s2 * 2 | %111-112
-  <c-3>2 | %113
-  <f' c' a f f,>2 | %114
-  s2 * 2 | %115-116
-  <c-3>2 | %117
-  s2 * 7 | %118-124
+    s2 * 22 | %37-58
+    s2 * 14 | %59-72
+    <bes,-1>8 <c-3>[ c c] | %73
+    s2 * 10 | %74-83
+    b,8\rest <b,-1>[ <b,> <b,>] | %84
+    <b,>4 b,\rest | %85
+    b,8\rest <c-1>[ <c> <c>] | %86
+    <c>4 d\rest | %87
+    b,8\rest <des-2>[ <des> <des>] | %88
+    <des>4 d\rest | %89
+    b,8\rest <d!-4>[ <d> <d>] | %90
+    <d>4 b,\rest | %91
+    b,8\rest <d,>[ <d,> <d,>] | %92
+    <d,>2 | %93
+    %s2 | %94
+    %s4 <e c e,> | %95
+    %<f c f,>4 d\rest | %96
+    %<g c g,>4 d\rest | %97
+    %<a f c a,>4 d\rest | %98
+    %<bes g f bes,>4 d\rest | %99
+    %<a f c>4 d\rest | %100
+    %<c' g e c>8 d\rest d4\rest | %101
+    s2 * 15 | %94-108
+    s4 <bes,-1 e,> | %109
+    <f'-1 c'-1 a-2 f-4 f,-3>2\bpI | %110
+    s2 * 2 | %111-112
+    <c-3>2 | %113
+    <f' c' a f f,>2 | %114
+    s2 * 2 | %115-116
+    <c-3>2 | %117
+    s2 * 7 | %118-124
 
-  s2 * 5 | %125-129
-  <g,-2>2~ | %130
-  g,2~ | %131
-  g,2 | %132
-  g,2 | %133
-  <fis,-1>2~ | %134
-  fis,2~ | %135
-  fis,2 | %136
-  fis,2 | %137
-  <d-0 g,-3>2 | %138
-  <a-1 d-0 fis,-3>2 | %139
-  <d g,>2 | %140
-  <a d fis,>2 | %141
-  <bes-1 g,-3>4\pIII <d-4>( | %142
-  <e-1>4\pII <f-2> | %143
-  <g-4>4 <gis-1>\pI | %144
-  <a-2>8) <a a,-0>[ <a a,> <g e-1>\pII] | %145
-  \slurUp
-  <f-2 d-4>2( | %146
-  <e-1 a,-0>8) <a-2 a,>[ <a a,> <g e>] | %147
-  <f d>2( | %148
-  <e a,>8) s4. | %149
-  \slurDown
-  <d-3>4 s | %150
+    s2 * 5 | %125-129
+    <g,-2>2~ | %130
+    g,2~ | %131
+    g,2 | %132
+    g,2 | %133
+    <fis,-1>2~ | %134
+    fis,2~ | %135
+    fis,2 | %136
+    fis,2 | %137
+    <d-0 g,-3>2 | %138
+    <a-1 d-0 fis,-3>2 | %139
+    <d g,>2 | %140
+    <a d fis,>2 | %141
+    <bes-1 g,-3>4\pIII <d-4>( | %142
+    <e-1>4\pII <f-2> | %143
+    <g-4>4 <gis-1>\pI | %144
+    <a-2>8) <a a,-0>[ <a a,> <g e-1>\pII] | %145
+    \slurUp
+    <f-2 d-4>2( | %146
+    <e-1 a,-0>8) <a-2 a,>[ <a a,> <g e>] | %147
+    <f d>2( | %148
+    <e a,>8) s4. | %149
+    \slurDown
+    <d-3>4 s | %150
 
-  %ossia
-  %<d-4>8 <f-2 d>[ <f d> <e-1 c-3>] | %151
-  %<d-0 b,-1>[ <d b,> <d b,> <c-1 a,-4>\pIII] | %152
-  %<b,-1 gis,-4>2\pII %153
-  %s2 * 4 | %154-157
+    %ossia
+    %<d-4>8 <f-2 d>[ <f d> <e-1 c-3>] | %151
+    %<d-0 b,-1>[ <d b,> <d b,> <c-1 a,-4>\pIII] | %152
+    %<b,-1 gis,-4>2\pII %153
+    %s2 * 4 | %154-157
 
-  <d-0>8\pI <d'-4 f-3>[ <d' f> <c'-1 e-2>] | %151
-  <b-3 d-4>\pII[ <b d> <b d> <a-1 c-2>] | %152
-  <gis-1 b,-2>2\pI %153
-  s2 * 4 | %154-157
-  s2 * 10 | %158-167
-  s2 * 12 | %168-179
-  s8 e[ e e] | %180
-  <a,-0>2 | %181
-  <b,-3>2 | %182
-  s2 * 5 | %183-187
-  s8 a[ a a] | %188
-  <d-4>2\pII | %189
-  <e-1>2 | %190
-  s2 * 5 | %191-195
-  s8 d[ d d] | %196
+    <d-0>8\pI <d'-4 f-3>[ <d' f> <c'-1 e-2>] | %151
+    <b-3 d-4>\pII[ <b d> <b d> <a-1 c-2>] | %152
+    <gis-1 b,-2>2\pI %153
+    s2 * 4 | %154-157
+    s2 * 10 | %158-167
+    s2 * 12 | %168-179
+    s8 e[ e e] | %180
+    <a,-0>2 | %181
+    <b,-3>2 | %182
+    s2 * 5 | %183-187
+    s8 a[ a a] | %188
+    <d-4>2\pII | %189
+    <e-1>2 | %190
+    s2 * 5 | %191-195
+    s8 d[ d d] | %196
 
-  <d-0 bes,-1>2\pI | %197
-  <ees-1 c-3>2 | %198
-  s2 * 30 | %199-228
+    <d-0 bes,-1>2\pI | %197
+    <ees-1 c-3>2 | %198
+    s2 * 30 | %199-228
 
-  s8 <e' e>[ <e' e> <e' e>] | %229
-  <cis'-2 e-1>2\pII | %230
-  <d'-3 e>2 | %231
-  <b-4 e>2~ | %232
-  <b e>2 | %233
-  s2 * 9 | %234-242
-  s8 <bes-4 bes,-4>[ <bes bes,> <bes bes,>] | %243
-  s2 | %244
-  s8 <bes-4 bes,-4>[ <bes bes,> <bes bes,>] | %245
-  s2 * 8 | %246-253
-%}
+    s8 <e' e>[ <e' e> <e' e>] | %229
+    <cis'-2 e-1>2\pII | %230
+    <d'-3 e>2 | %231
+    <b-4 e>2~ | %232
+    <b e>2 | %233
+    s2 * 9 | %234-242
+    s8 <bes-4 bes,-4>[ <bes bes,> <bes bes,>] | %243
+    s2 | %244
+    s8 <bes-4 bes,-4>[ <bes bes,> <bes bes,>] | %245
+    s2 * 8 | %246-253
+    %}
 
-  s2 * 4 | %254-257
-  s2 | %<f f,>4\bpIII <d d,>) | %258
-  s2 * 3 | %259-261
-  s2 | % <cis-3 e,-1>4 s | %262
-  s2 * 2 | %263-264
-  s8 f,[ f, g,] | %265
-  <cis-1 a,-4>8\pIV <cis a,>[ <d b,>\pII <e cis>] | %266
-  <f-1 d-4>4\pIII r | %267
-  <bes,-1 d,-0>4\pI r | %268
-  %s2 | %269
-  \set Timing.timing = ##f s2 | %269
-  \set Timing.timing = ##t s2 | %269
+    s2 * 4 | %254-257
+    s2 | %<f f,>4\bpIII <d d,>) | %258
+    s2 * 3 | %259-261
+    s2 | % <cis-3 e,-1>4 s | %262
+    s2 * 2 | %263-264
+    s8 f,[ f, g,] | %265
+    <cis-1 a,-4>8\pIV <cis a,>[ <d b,>\pII <e cis>] | %266
+    <f-1 d-4>4\pIII r | %267
+    <bes,-1 d,-0>4\pI r | %268
+    %s2 | %269
+    \set Timing.timing = ##f s2 | %269
+    \set Timing.timing = ##t s2 | %269
 
-  s2 * 3 | %270-272
-  f,8\rest <a,-4>[ <a,> <a,>] | %273
-  <d-2>8 b\rest b4\rest | %274
-  s2 *2 | %275-276
-  f,8\rest <a,-0>[ <a,> <a,>] | %277
-  <d-0 d,-0>8 b\rest b4\rest | %278
-  s2 * 3 | %279-281
+    s2 * 3 | %270-272
+    f,8\rest <a,-4>[ <a,> <a,>] | %273
+    <d-2>8 b\rest b4\rest | %274
+    s2 *2 | %275-276
+    f,8\rest <a,-0>[ <a,> <a,>] | %277
+    <d-0 d,-0>8 b\rest b4\rest | %278
+    s2 * 3 | %279-281
 
-  s2 * 21 | %282-302
+    s2 * 21 | %282-302
 
-  R2 | %303
-  R2 | %304
-  R2 | %305
-  <a,-0>2\pII | %306
-  \slurUp
-  <d-0 a,>2( | %307
-  <e-1 a,>2) | %308
-  s2 * 2 | %309-310
-  <a-1 fis-3 a,-0>2~( | %311
-  <g-0 e-1 a,>2) | %312
-  b8\rest a,[ a, a,] | %313
-  d4 b\rest | %314
-  <fis,-4>2 | %315
-  <e,-1>2 | %316
-  s2 * 2 | %317-318
-  <a fis a,>2~( | %319
-  <g e a,>2) | %320
-  b8\rest a,[ a, a,] | %321
-  d4 b\rest | %322
-  <fis,-4>2 | %323
-  <ees,-1>2 | %324
-  s2 * 2 | %325-326
-  <g,-4>2 | %327
-  <f,-2>2 | %328
-  s2 * 3 | %329-331
-  r8 <bes,>[ bes, bes,] | %332
-  <bes,>4 b\rest | %333
-  r8 <cis>[ cis cis] | %334
-  <cis>4 b\rest | %335
-  r8 <e>[ e e] | %336
-  <e>4 b\rest | %337
-  s2 * 2 | %338-339
-  b8\rest <e>[ e e] | %340
-  <e e,>4 b\rest | %341
-  s4 <e-2> | %342
-  s4 e | %343
-  s4 <e,-1> | %344
-  s4 e, | %345
+    R2 | %303
+    R2 | %304
+    R2 | %305
+    <a,-0>2\pII | %306
+    \slurUp
+    <d-0 a,>2( | %307
+    <e-1 a,>2) | %308
+    s2 * 2 | %309-310
+    <a-1 fis-3 a,-0>2~( | %311
+    <g-0 e-1 a,>2) | %312
+    b8\rest a,[ a, a,] | %313
+    d4 b\rest | %314
+    <fis,-4>2 | %315
+    <e,-1>2 | %316
+    s2 * 2 | %317-318
+    <a fis a,>2~( | %319
+    <g e a,>2) | %320
+    b8\rest a,[ a, a,] | %321
+    d4 b\rest | %322
+    <fis,-4>2 | %323
+    <ees,-1>2 | %324
+    s2 * 2 | %325-326
+    <g,-4>2 | %327
+    <f,-2>2 | %328
+    s2 * 3 | %329-331
+    r8 <bes,>[ bes, bes,] | %332
+    <bes,>4 b\rest | %333
+    r8 <cis>[ cis cis] | %334
+    <cis>4 b\rest | %335
+    r8 <e>[ e e] | %336
+    <e>4 b\rest | %337
+    s2 * 2 | %338-339
+    b8\rest <e>[ e e] | %340
+    <e e,>4 b\rest | %341
+    s4 <e-2> | %342
+    s4 e | %343
+    s4 <e,-1> | %344
+    s4 e, | %345
 
-  s2 * 4 | %346-349
-  <fis,-2>4\pII s | %350
-  <g,-4>4 s | %351
-  <a,-4>4\pIV s | %352
-  s2 * 9 | %353-361
+    s2 * 4 | %346-349
+    <fis,-2>4\pII s | %350
+    <g,-4>4 s | %351
+    <a,-4>4\pIV s | %352
+    s2 * 9 | %353-361
 
-  <d-0 a,-0 fis,-3>2 | %362
-  <d-0>8 <a,-0>[ a, a,] | %363
-  <fis,-3>8 s4. | %364
-  r8 <a,>[ <a,> <a,>] | %365
-  <d a, fis,-3>2 | %366
-  s2 | %367
-  <fis-4 fis,-3>8 <d d,>[ <d d,> <d d,>] | %368
-  b8\rest <a,>[ <a,> <a,>] | %369
-  s2 * 4 | %370-373
+    <d-0 a,-0 fis,-3>2 | %362
+    <d-0>8 <a,-0>[ a, a,] | %363
+    <fis,-3>8 s4. | %364
+    r8 <a,>[ <a,> <a,>] | %365
+    <d a, fis,-3>2 | %366
+    s2 | %367
+    <fis-4 fis,-3>8 <d d,>[ <d d,> <d d,>] | %368
+    b8\rest <a,>[ <a,> <a,>] | %369
+    s2 * 4 | %370-373
 
-  <d-2 fis,-1>2 | %374
-  s8 <a-4 d fis,>[ <a d fis,> <a d fis,>] | %375
-  <bes-4 d-1 g,-1>2\bpV | %376
-  s8 <bes d g,>[ <bes d g,> <bes d g,>] | %377
-  <fis-1 d-2 a,-4>2\pIV | %378
-  s8 <fis d a,>[ <fis d a,> <fis d a,>] | %379
-  <g-1 d-1 bes,-4>2\bpV | %380
-  s8 <g d bes,>[ <g d bes,> <g d bes,>] | %381
-  s2 * 5 | %382-386
-  s8 <g,-1>[\bpV g, g,] | %387
-  <bes,-4>4 s | %388
-  R2 | %389
-  s2 * 6 | %390-395
-  b8\rest <d-0>[ d d] | %396
-  <f-4>4 b\rest | %397
-  b8\rest <a-2 a,-0>[ <a a,> <a a,>] | %398
-  <f-4 a,-0 f,-3>2 | %399
+    <d-2 fis,-1>2 | %374
+    s8 <a-4 d fis,>[ <a d fis,> <a d fis,>] | %375
+    <bes-4 d-1 g,-1>2\bpV | %376
+    s8 <bes d g,>[ <bes d g,> <bes d g,>] | %377
+    <fis-1 d-2 a,-4>2\pIV | %378
+    s8 <fis d a,>[ <fis d a,> <fis d a,>] | %379
+    <g-1 d-1 bes,-4>2\bpV | %380
+    s8 <g d bes,>[ <g d bes,> <g d bes,>] | %381
+    s2 * 5 | %382-386
+    s8 <g,-1>[\bpV g, g,] | %387
+    <bes,-4>4 s | %388
+    R2 | %389
+    s2 * 6 | %390-395
+    b8\rest <d-0>[ d d] | %396
+    <f-4>4 b\rest | %397
+    b8\rest <a-2 a,-0>[ <a a,> <a a,>] | %398
+    <f-4 a,-0 f,-3>2 | %399
 
-  <g-4 g,-3>2\pIII | %400
-  <e-1 cis-3 e,-1>2~\BpII | %401
-  <e cis e,>8 <a'-4 a-1>[ <a' a> <a' a>] | %402
-  <f'-1 a-2 f-3>2\pI | %403
-  <g'-4 g-0>2 | %404
-  <e'-0 cis'-2 bes-3 e-1>2~\pII | %405
-  <e' cis' bes g e>8 <a'-4 a-1>[ <a' a> <a' a>] | %406
-  <f'-1 f-3>4\pI-. <g'-4 g-0>-. | %407
-  <e'-0 e-2>4-. <f'-1 f-3>-. | %408
-  <d'-4 d-0>4-. <e'-0 e-2>-. | %409
-  <c'-1 c-3>4-. <d'-4 d-0>-. | %410
-  <bes-3 d'-4 bes,-1>4-. <c'-1 e'-0 c-3>-. | %411
-  <a-2 c'-1 a,-0>4-. <bes-3 d'-4 bes,-1>-. | %412
-  <g-4 bes-1 g,-3>4\pIII-. <a-4 c'-1 a,-3>\pV-. | %413
-  <f-4 a-2 f,-3>4\pI-. <g-4 bes-1 g,-3>\pIII-. | %414
-  <e-2 g-0 e,-1>4\pII-. <d-4 f-1 d,-0>\pIII-. | %415
-  <cis-4 e-1 e,-1>4\bpII-. <d f d,>\pIII-. | %416
-  <e g e,>4\pII-. <d f d,>\pIII-. | %417
-  <e g e,>4\pII-. <fis-4 a-1 fis,-3>-. | %418
-  s2 * 2 | %419-420
-  <bes-3 d'-4 bes,-1>4\pI-. <a cis' a,>\pZ-. | %421
-  <bes d' bes,>4\pI-. <cis'-2 e'-0 cis-4>-. | %422
+    <g-4 g,-3>2\pIII | %400
+    <e-1 cis-3 e,-1>2~\BpII | %401
+    <e cis e,>8 <a'-4 a-1>[ <a' a> <a' a>] | %402
+    <f'-1 a-2 f-3>2\pI | %403
+    <g'-4 g-0>2 | %404
+    <e'-0 cis'-2 bes-3 e-1>2~\pII | %405
+    <e' cis' bes g e>8 <a'-4 a-1>[ <a' a> <a' a>] | %406
+    <f'-1 f-3>4\pI-. <g'-4 g-0>-. | %407
+    <e'-0 e-2>4-. <f'-1 f-3>-. | %408
+    <d'-4 d-0>4-. <e'-0 e-2>-. | %409
+    <c'-1 c-3>4-. <d'-4 d-0>-. | %410
+    <bes-3 d'-4 bes,-1>4-. <c'-1 e'-0 c-3>-. | %411
+    <a-2 c'-1 a,-0>4-. <bes-3 d'-4 bes,-1>-. | %412
+    <g-4 bes-1 g,-3>4\pIII-. <a-4 c'-1 a,-3>\pV-. | %413
+    <f-4 a-2 f,-3>4\pI-. <g-4 bes-1 g,-3>\pIII-. | %414
+    <e-2 g-0 e,-1>4\pII-. <d-4 f-1 d,-0>\pIII-. | %415
+    <cis-4 e-1 e,-1>4\bpII-. <d f d,>\pIII-. | %416
+    <e g e,>4\pII-. <d f d,>\pIII-. | %417
+    <e g e,>4\pII-. <fis-4 a-1 fis,-3>-. | %418
+    s2 * 2 | %419-420
+    <bes-3 d'-4 bes,-1>4\pI-. <a cis' a,>\pZ-. | %421
+    <bes d' bes,>4\pI-. <cis'-2 e'-0 cis-4>-. | %422
 
-  r8 <d,-0>[ <d,> <d,>] | %423
-  <d,>4 r4 | %424
-  r8 <d,>[ <d,> <d,>] | %425
-  <d,>4 r4 | %426
-  r8 <d,>[ <d,> <d,>] | %427
-  <d,>4 r | %428
-  r8 <d,>[ <d,> <d,>] | %429
-  s2 |%<d a,>4 cis\rest | %430
-  r8 <a,>[ <a,> <a,>] | %431
-  s2 * 6 | %432-437
-  s4 <a,-0>-. | %438
+    r8 <d,-0>[ <d,> <d,>] | %423
+    <d,>4 r4 | %424
+    r8 <d,>[ <d,> <d,>] | %425
+    <d,>4 r4 | %426
+    r8 <d,>[ <d,> <d,>] | %427
+    <d,>4 r | %428
+    r8 <d,>[ <d,> <d,>] | %429
+    s2 |%<d a,>4 cis\rest | %430
+    r8 <a,>[ <a,> <a,>] | %431
+    s2 * 6 | %432-437
+    s4 <a,-0>-. | %438
 
-  s2 | %439
-  <d''-4 d'-1>4_.\pVII <d'' d'>_. | %440
-  <d'' d'>2_^ | %441
-  <f,-1>4_. <g,-3>_. | %442
-  \slurDown
-  <a,-4>4( <f,-1>) | %443
-  <d'' d'>4_.\pVII <d'' d'>_. | %444
-  <d'' d'>2_^ | %445
-  <cis-1>4_. <d-2>_. | %446
-  <e-3>4( <cis-1>) | %447
-  <a-4 a,-0>4_. <a a,>_. | %448
-  <a a,>2_^ | %449
-  <cis>4_. <d>_. | %450
-  <e>4( <cis>) | %451
-  <a'-1 a-4>4_.\pV <a' a>_. | %452
-  \slurUp
-  <a' a>2_^( | %453
-  <f'-1 f-3>4\pI <f' f> | %454
-  <d'-4 d-0>4 <d' d>) | %455
-  s2 * 13 | %456-468
+    s2 | %439
+    <d''-4 d'-1>4_.\pVII <d'' d'>_. | %440
+    <d'' d'>2_^ | %441
+    <f,-1>4_. <g,-3>_. | %442
+    \slurDown
+    <a,-4>4( <f,-1>) | %443
+    <d'' d'>4_.\pVII <d'' d'>_. | %444
+    <d'' d'>2_^ | %445
+    <cis-1>4_. <d-2>_. | %446
+    <e-3>4( <cis-1>) | %447
+    <a-4 a,-0>4_. <a a,>_. | %448
+    <a a,>2_^ | %449
+    <cis>4_. <d>_. | %450
+    <e>4( <cis>) | %451
+    <a'-1 a-4>4_.\pV <a' a>_. | %452
+    \slurUp
+    <a' a>2_^( | %453
+    <f'-1 f-3>4\pI <f' f> | %454
+    <d'-4 d-0>4 <d' d>) | %455
+    s2 * 13 | %456-468
 
-  s2 | %469
-  r8 <g-0 e-1 a,-0>\pII[ <g e a,> <g e a,>] | %470
-  <g e a,>2 | %471
-  s2 | %472
-  s2 | %473
-  s2 %474
-  <f-2 d-4>2 | %475
-  s2 * 10 | %476-485
-  b4\rest <d-4\5>( | %486
-  <a,-0>4) b\rest | %487
-  s2 * 2 | %488-489
-  b4\rest d( | %490
-  a,8) s4. | %491
+    s2 | %469
+    r8 <g-0 e-1 a,-0>\pII[ <g e a,> <g e a,>] | %470
+    <g e a,>2 | %471
+    s2 | %472
+    s2 | %473
+    s2 %474
+    <f-2 d-4>2 | %475
+    s2 * 10 | %476-485
+    b4\rest <d-4\5>( | %486
+    <a,-0>4) b\rest | %487
+    s2 * 2 | %488-489
+    b4\rest d( | %490
+    a,8) s4. | %491
 
-  <d'-4 a-2 d-0>4-. d\rest | %492
-  s2 | %493
-  <d' a d>4-. d\rest | %494
-  s2 | %495
-  <d' a d>4-. s | %496
-  <d' a d>4-. s | %497
-  <d' a d>4-. s | %498
-  s2 * 4 | %499-502
+    <d'-4 a-2 d-0>4-. d\rest | %492
+    s2 | %493
+    <d' a d>4-. d\rest | %494
+    s2 | %495
+    <d' a d>4-. s | %496
+    <d' a d>4-. s | %497
+    <d' a d>4-. s | %498
+    s2 * 4 | %499-502
 
-  % above, c will show as middle C on a guitar staff
+    % above, c will show as middle C on a guitar staff
   } %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% END TRANSPOSE C C' %%% BTM DOWN
   % below, c' will show as middle C on a guitar staff
 
@@ -1898,7 +1903,7 @@ leftTwo = \transpose c' c' {
       \set Staff.midiInstrument = #"acoustic grand"
       %\override Staff.NoteHead.color = #color-pitch-range
       << \leftOne \\ \leftTwo >>
-     >>
+    >>
   >>
   \layout {}
   \midi {

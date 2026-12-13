@@ -198,7 +198,7 @@ hornMvtII = \relative c''
   R2.*2 |
   << des2.~ {s4\< s s} >> | des4\> r\! r |
   R2.*2 |
-  
+
   %H
   d2.~( | d2 ees4) |
   ees2.~( ees2 f4) |
@@ -233,4 +233,3 @@ hornMvtII = \relative c''
   R2.^\fermataMarkup |
   \key ees \major
 }
-

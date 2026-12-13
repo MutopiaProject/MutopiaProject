@@ -22,4 +22,4 @@ fad'4 si'8 si' ( lad' ) dod'' |
 dod'' ( si' ) re'' re'' ( dod'' ) mi'' |
 re''4 si''8 si'' la'' sol'' |
 fad'' fad' si' lad'4 si'8 |
-si'4 
+si'4

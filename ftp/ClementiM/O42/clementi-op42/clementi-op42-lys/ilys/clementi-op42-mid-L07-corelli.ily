@@ -5,13 +5,15 @@
 
 % LESSON VII: Gavotta by Corelli
 
-\book {   \bookOutputName "clementi-op42-les07-corelli-alleg"
-  \score{ % LESSON VII: Gavotte MIDI
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-	    \new Staff = "upper" \LessonVIIUpper
-	    \new Staff = "lower" \LessonVIILower
-	  >>
-	  \midi { }
+\book {
+  \bookOutputName "clementi-op42-les07-corelli-alleg"
+  \score{
+    % LESSON VII: Gavotte MIDI
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonVIIUpper
+      \new Staff = "lower" \LessonVIILower
+    >>
+    \midi { }
   }
 }

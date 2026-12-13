@@ -228,4 +228,3 @@ text = \lyricmode
   dort be -- gegn' ich ih -- rem Blick,
   dort be -- gegn' ich ih -- rem Blick.
 }
-

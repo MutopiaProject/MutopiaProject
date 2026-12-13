@@ -123,7 +123,7 @@ violinIThirdMov =  \relative es'' {
 
     % 110
     | as2( bes4)
-    | c2( d4) 
+    | c2( d4)
     | es2 g4-.
     | bes8( as g f es d)
     | c4-. c'-. bes-.

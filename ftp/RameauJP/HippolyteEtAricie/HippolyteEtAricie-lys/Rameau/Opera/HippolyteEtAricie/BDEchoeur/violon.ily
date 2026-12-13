@@ -11,31 +11,41 @@ mib''8 mib' sol' sib' reb''4 |
 do''8 mib' lab' do'' mib''4 |
 sib'16 do'' sib' lab' sol' lab' sol' fa' mib'8 mib' |
 mib'2 reb''4 | <<
-  { mib'' mib'' fa'' |
+  {
+    mib'' mib'' fa'' |
     solb''2 solb''8. lab''16 |
-    fa''8 lab'' fa'' reb'' lab' lab'' | }
-  \\ { do''4 do'' reb'' |
-       reb''2 reb''8. do''16 |
-       reb''8 fa'' reb'' lab' fa' fa'' | } >>
+    fa''8 lab'' fa'' reb'' lab' lab'' |
+  }
+  \\ {
+    do''4 do'' reb'' |
+    reb''2 reb''8. do''16 |
+    reb''8 fa'' reb'' lab' fa' fa'' |
+  }
+>>
 solb''8. lab''16 solb''8. fa''16 mib''8. reb''16 |
 do''2 reb''4. mib''8 fa''4. do''8 |
 reb'' sib' fa' reb' sib4 |
 R2.*2 |
 r4 r <<
-  { sol'' |
+  {
+    sol'' |
     sib'' lab'' sol'' |
     fa'' mib'' reb'' |
     do''8 lab' do'' mib'' lab'' mib'' ~|
     mib''4 reb''8. do''16 reb''8. mib''16 |
     reb''4 do''8. sib'16 do''8. reb''16 |
-    sib'8 mib'' sib' sol' sib' sol' | }
-  \\ { sib'4 |
-       reb'' do'' sib' |
-       lab' sol' sib' |
-       mib'8 mib' lab' do'' mib'' do'' ~|
-       do''4 sib'8. lab'16 sib'8. do''16 |
-       sib'4 lab'8. sol'16 lab'8. sib'16 |
-       sol'8 mib'' sib' sol' sib' sol' | } >>
+    sib'8 mib'' sib' sol' sib' sol' |
+  }
+  \\ {
+    sib'4 |
+    reb'' do'' sib' |
+    lab' sol' sib' |
+    mib'8 mib' lab' do'' mib'' do'' ~|
+    do''4 sib'8. lab'16 sib'8. do''16 |
+    sib'4 lab'8. sol'16 lab'8. sib'16 |
+    sol'8 mib'' sib' sol' sib' sol' |
+  }
+>>
 mib'2 mib''4 |
 mib'' mib'' mib'' |
 lab'' lab' solb' |

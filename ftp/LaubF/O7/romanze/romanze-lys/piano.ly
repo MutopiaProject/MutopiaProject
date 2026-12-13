@@ -3,15 +3,15 @@
 \include "header.ily"
 
 \header {
-	instrument = "Piano"
+  instrument = "Piano"
 }
 
 \include "notes.ily"
 
 \score{
-<<
-	\include "piano.ily"
->>
-	\midi {}
-	\layout {}
+  <<
+    \include "piano.ily"
+  >>
+  \midi {}
+  \layout {}
 }

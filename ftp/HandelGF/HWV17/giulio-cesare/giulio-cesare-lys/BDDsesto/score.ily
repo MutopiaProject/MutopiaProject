@@ -2,13 +2,15 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      { \skip 1*34
+      {
+        \skip 1*34
         \new Staff <<
           \set Staff.alignAboveContext = #"violino1"
           \keepWithTag #'(up flauti) \global
           \clef treble
           \includeNotes #"flauti"
-        >> }
+        >>
+      }
       \new InnerStaffGroup <<
         \instrStaffWithName "violino1" "Violino I." <<
           \keepWithTag #'(not-flauti violinoI) \global
@@ -24,7 +26,7 @@
       \lyricStaff \markup "Sesto." <<
         \keepWithTag #'(not-flauti) \global
         \sesto \includeNotes #"sesto"
-      >> \includeLyrics #"sesto-lyrics" 
+      >> \includeLyrics #"sesto-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \scoreInit

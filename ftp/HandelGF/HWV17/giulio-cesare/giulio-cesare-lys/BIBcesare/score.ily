@@ -26,7 +26,7 @@
       >> \includeLyrics #"cesare-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'(other down) \global
       \clef bass \includeNotes #"bassi"
       \includeFigures #"figures"

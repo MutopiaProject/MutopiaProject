@@ -44,4 +44,3 @@ koppFiftyThree = \relative c'
   aes8[\p \times 2/3 {ees16-. f-. g]-.} \times 2/3 {aes[-. bes-. c]-.} \times 2/3 {des[-. ees-. e]-.} f8( g,) |
   aes4 aes, r | \bar "|."
 }
-

@@ -14,4 +14,4 @@ sol'' ( fad'' ) mi'' |
 si'' do'''16 ( si'' ) la'' ( sol'' )|
 la''8 \appoggiatura sol'' fad'' la'' |
 la'' ( sol''16 la'' )\appoggiatura sol''8 fad'' |
-mi''4 fad''8 
+mi''4 fad''8

@@ -5,7 +5,7 @@ Ad -- em -- pi -- "to è il" com -- man -- do.
 %% C
 Giun -- "to è" Ce -- sa -- "re in" cor -- te?
 %% N
-Io vel con -- dus -- si, ed ei "già a" que -- ste so -- glie il 
+Io vel con -- dus -- si, ed ei "già a" que -- ste so -- glie il
 piè ri -- vo -- ge.
 %% C
 Mà dim -- mi: "è in" pron -- to la me -- di -- ta -- ta sce -- na?

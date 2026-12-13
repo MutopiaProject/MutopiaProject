@@ -19,9 +19,9 @@
   maintainerEmail = "beybladepiano@gmail.com"
   moreInfo = "Changed a few 'molto cresc.' and one 'dim.' for easier reading."
 
- footer = "Mutopia-2015/06/14-2014"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/14-2014"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global = {
@@ -406,20 +406,20 @@ left = \relative c' {
   \clef treble <g d'>2 | %m97
   <e b' e>2 | %m98
   <g d'>2 | %m99
-  <e b' e>2 | %m100 
+  <e b' e>2 | %m100
   <<
     {
-     d'2 | %m101
-     <e, e'>2 | %m102
-     d'4( cs) | %m103
-     <d, d'>2 | %m104
+      d'2 | %m101
+      <e, e'>2 | %m102
+      d'4( cs) | %m103
+      <d, d'>2 | %m104
     }
     \\
     {
-     g4( fs) | %m101
-     b4^( bf) | %m102
-     a2 | %m103
-     a4^( as)| %m104
+      g4( fs) | %m101
+      b4^( bf) | %m102
+      a2 | %m103
+      a4^( as)| %m104
     }
   >>
   \clef bass r8 <g, d'>4. | %m105
@@ -428,15 +428,15 @@ left = \relative c' {
   r8 <e b' e>4. | %m108
   <<
     {
-     r8 d'4. | %m109
-     r8 e4. | %m110
-     r8 \slashedGrace a,,8( d'4)( cs8) | %m111
+      r8 d'4. | %m109
+      r8 e4. | %m110
+      r8 \slashedGrace a,,8( d'4)( cs8) | %m111
     }
     \\
     {
-     r8 g4( fs8) | %m109
-     r8 <e b'>4^( bf'8) | %m110
-     r8 \stemUp \slashedGrace a,8~ \stemDown a4. | %m111
+      r8 g4( fs8) | %m109
+      r8 <e b'>4^( bf'8) | %m110
+      r8 \stemUp \slashedGrace a,8~ \stemDown a4. | %m111
     }
   >>
   r8 <d a' d>4. | %m112

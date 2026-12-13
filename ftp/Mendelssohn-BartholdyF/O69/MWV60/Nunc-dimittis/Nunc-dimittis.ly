@@ -7,7 +7,7 @@
 % the header including the information needed on www.mutopiaproject.org
 \header {
   title = \markup { \normal-text \fontsize #2.5 "Herr, nun lässest du deinen Diener in Frieden fahren" }
-  subtitle = \markup{ \normal-text "MWV 60 (op. 69, Nr. 1) „Nunc dimittis“" }  
+  subtitle = \markup{ \normal-text "MWV 60 (op. 69, Nr. 1) „Nunc dimittis“" }
   composer = "Felix Mendelssohn Bartholdy (1809-1847)"
 
   mutopiatitle = "Herr, nun lässest du deinen Diener in Frieden fahren"
@@ -23,9 +23,9 @@
   maintainerWeb "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 69 (MWV 60)"
 
- footer = "Mutopia-2016/10/28-2139"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/10/28-2139"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 % differences from the source edition comprise:
@@ -33,7 +33,7 @@
 %  + orthography was adapted to contemporary german, leaving the interpunction unaffected
 %  + slurs which follow the pattern a~ a( b) in the source were slurred
 %      a~( a b) instead, analogously the slurs a( b~) b were dealt with
-%  + the breaks were changed. Original breaks are stored in \oBreak and \oPageBreak 
+%  + the breaks were changed. Original breaks are stored in \oBreak and \oPageBreak
 %      in the soprano voice
 
 oBreak = {
@@ -55,7 +55,7 @@ oPageBreak = {
        (if (string=? (ly:grob-property grob 'glyph-name) "|")
            (set! (ly:grob-property grob 'glyph-name) ""))
        (ly:span-bar::print grob))
-    }
+  }
   \context {
     \Score
     \accepts SemiChoirStaff
@@ -165,12 +165,12 @@ sopTune = \relative c' {
   es1~ |
   es2 d |
   es1
-  
+
   % Solo
   g2\p es' |
   d c |
   b! c4. c8 |
-  d2 d4. d8 | 
+  d2 d4. d8 |
   g,2 r | \oBreak
   r as |
   g( c~ |
@@ -183,8 +183,8 @@ sopTune = \relative c' {
   g4. g8 c4. bes8 |
   a!4. a8 bes4. g8 |
   g1 |
-  fis2 
-  
+  fis2
+
   % Tutti
   r |
   r4 r8 a!8\f a4. a8 |
@@ -203,7 +203,7 @@ sopTune = \relative c' {
   bes, |
   a!2 g |
   fis fis |
-  d'2. d4 | 
+  d'2. d4 |
   g,1~ |
   g2 g |
   fis fis |
@@ -245,7 +245,7 @@ sopTune = \relative c' {
   es1~ |
   es |
   es | \oBreak
-  
+
   % Gloria Patri
   es'4 es d d |
   es2( bes~ |
@@ -268,7 +268,7 @@ sopTune = \relative c' {
   es2 d) |
   es1 |
 }
-  
+
 altTune = \relative c' {
   % Nunc dimittis
   R1 |
@@ -299,7 +299,7 @@ altTune = \relative c' {
   es1~ |
   es2 as4\f as |
   g2 f4 g |
-  e2. e4| 
+  e2. e4|
   f2( as~ |
   as) g~ |
   g bes |
@@ -319,7 +319,7 @@ altTune = \relative c' {
   c1 |
   bes |
   bes |
- 
+
   % Solo
   g'2 g |
   as g |
@@ -337,7 +337,7 @@ altTune = \relative c' {
   es4.( d8 c4.) g'8 |
   es2( d~ |
   d c) |
-  d 
+  d
 
   % Solo
   r |
@@ -399,7 +399,7 @@ altTune = \relative c' {
   es( c |
   bes c) |
   bes1 |
- 
+
   % Gloria Patri
   g'4 g f f |
   es1~ |
@@ -473,7 +473,7 @@ tenTune = \relative c {
   g) f |
   f as |
   g1 |
-  
+
   % Solo
   es'2\p es |
   f es |
@@ -492,7 +492,7 @@ tenTune = \relative c {
   c2) bes |
   bes c |
   r4 r8
-  
+
   % Tutti
   a!\f a4. a8 |
   d1~ |
@@ -553,7 +553,7 @@ tenTune = \relative c {
   bes( es,4 f |
   g2 as) |
   g1 |
-  
+
   % Gloria Patri
   d'4 d d c |
   g2( bes |
@@ -623,7 +623,7 @@ basTune = \relative c {
   as1 |
   bes |
   << { \voiceOne es } \new Voice { \voiceTwo es, } >> \oneVoice |
-  
+
   %Solo
   R1 |
   R1 |
@@ -634,15 +634,15 @@ basTune = \relative c {
   es f4. f8 |
   g2 g4. g8 |
   c,2 d |
-  es( bes~ 
+  es( bes~
   bes) c |
   d1 |
   es4. es8 es4.\< es8 |
   a,!2.\! bes4 |
   c2 d |
   es1 |
-  d2 
-  
+  d2
+
   % Tutti
   r |
   r4 r8 d\f d4. d8 |
@@ -696,13 +696,13 @@ basTune = \relative c {
   R1 |
   R1 |
   bes1\p |
-  es2 des4. des8 |  
+  es2 des4. des8 |
   c2 bes4 bes |
   as1~ |
   as2 as4 as |
   g2 as |
   << { \voiceOne es'1 es } \new Voice { \voiceTwo es,1 es } >> \oneVoice
-  
+
   % Gloria Patri
   es'4 g bes bes, |
   c2( g~ |
@@ -749,92 +749,92 @@ basVoice = <<
 % lyrics definitions
 
 sopLyrics = \lyricmode {
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du __ ver -- hei -- ßen hast,
   Herr, nun läs -- sest du
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du ver -- hei -- ßen hast, __
   ver -- hei -- ßen hast,
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du __ ver -- hei -- ßen hast,
   wie du __ ver -- hei -- ßen hast.
-  
-  Denn mein Au -- ge 
+
+  Denn mein Au -- ge
   hat dei -- nen Hei -- land ge -- seh’n
   den du __ be -- rei -- tet
-  vor al -- len Völ -- kern, 
+  vor al -- len Völ -- kern,
   al -- len Völ -- kern, __
-  be -- rei -- tet hast 
-  vor al -- len Völ -- kern, 
-  
+  be -- rei -- tet hast
+  vor al -- len Völ -- kern,
+
   dass er ein Licht, __ ein Licht sei den Hei -- den,
   dass er ein Licht, ein Licht sei den Hei -- den,
   und zu Preis und Eh -- re,
   und zu Preis und Eh -- re
   dei -- nes Vol -- kes, dei -- nes Vol -- kes Is -- ra -- el.
-  
-  Herr, nun läs -- sest du __ 
+
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
-  mein Au -- ge 
+  mein Au -- ge
   hat dei -- nen Hei -- land ge -- seh’n,
   wel -- chen du be -- rei -- tet,
   dass er ein Licht sei den Hei -- den,
   und zum Prei -- se dei -- nes Vol -- kes Is -- ra -- el.
-  
+
   Herr, nun läs -- sest du
   dei -- nen Die -- ner in Frie -- den fah -- ren.
-  
-  Eh -- re sei dem Va -- ter, und dem Soh -- ne, 
+
+  Eh -- re sei dem Va -- ter, und dem Soh -- ne,
   und dem hei -- li -- gen Geist,
   wie es war zu An -- fang, jetzt und im -- mer -- dar,
-  und von E -- wig -- keit zu E -- wig -- keit. 
+  und von E -- wig -- keit zu E -- wig -- keit.
   A -- men, A -- men, A -- men.
 }
 
 
 altLyrics = \lyricmode {
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren, in Frie -- den,
   wie du __ ver -- hei -- ßen hast, __
   ver -- hei -- ßen hast,
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren, __
   wie du __ ver -- hei -- ßen hast,
   wie du __ ver -- hei -- ßen hast,
   ver -- hei -- ßen hast.
-  
-  Denn mein Au -- ge 
+
+  Denn mein Au -- ge
   hat __ dei -- nen Hei -- land ge -- seh’n
   den du __ be -- rei -- tet hast
-  vor al -- len Völ -- kern, 
+  vor al -- len Völ -- kern,
   al -- len Völ -- kern,
-  
+
   dass er ein Licht, ein Licht sei den Hei -- den,
   dass er ein Licht __ sei den Hei -- den,
   dass er ein Licht, __ dass er ein Licht,
   und zum Preis __ dei -- nes Vol -- kes, dei -- nes Vol -- kes Is -- ra -- el.
-  
-  Herr, nun läs -- sest du __ 
+
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
-  denn mein Au -- ge __ 
+  denn mein Au -- ge __
   hat dei -- nen Hei -- land ge -- seh’n,
   wel -- chen du be -- rei -- tet,
   dass er ein Licht sei __ den Hei -- den,
   und zum Prei -- se dei -- nes Vol -- kes __ Is -- ra -- el.
-  Nun läs -- sest du __ 
+  Nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren.
-  
-  Eh -- re sei dem Va -- ter, und dem Soh -- ne, 
+
+  Eh -- re sei dem Va -- ter, und dem Soh -- ne,
   und dem hei -- li -- gen Geist,
   wie es war zu An -- fang, jetzt und im -- mer -- dar,
   und von E -- wig -- keit zu E -- wig -- keit. __
-  A -- men, A -- men, A -- men. 
+  A -- men, A -- men, A -- men.
 }
 
 tenLyrics = \lyricmode {
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   in Frie -- den,
   wie du __ ver -- hei -- ßen hast,
@@ -844,20 +844,20 @@ tenLyrics = \lyricmode {
   wie du, __ Herr, __ ver -- hei -- ßen hast,
   ver -- hei -- ßen hast,
   wie du, __ Herr, __ wie du __ ver -- hei -- ßen hast.
-  
-  Denn mein Au -- ge 
+
+  Denn mein Au -- ge
   hat dei -- nen Hei -- land __ ge -- seh’n
   den du __ be -- rei -- tet
-  vor al -- len Völ -- kern, 
+  vor al -- len Völ -- kern,
   al -- len, al -- len Völ -- kern,
-  
+
   dass er ein Licht, __ ein Licht sei den Hei -- den, __
   dass er ein Licht sei den Hei -- den,
-  und zu Preis und Eh --  re, 
+  und zu Preis und Eh --  re,
   und zu Preis und Eh --  re,
   dei -- nes Vol -- kes Is -- ra -- el.
-  
-  Herr, nun läs -- sest du __ 
+
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du ver -- hei -- ßen hast,
   denn mein Au -- ge
@@ -865,38 +865,38 @@ tenLyrics = \lyricmode {
   wel -- chen du be -- rei -- tet,
   dass er ein Licht sei den Hei -- den,
   und zum Preis dei -- nes Vol -- kes.
-  Herr, nun läs -- sest du __ 
+  Herr, nun läs -- sest du __
   dei -- nen Die -- ner __ in Frie -- den fah -- ren.
-  
-  Eh -- re sei dem Va -- ter, und dem Soh -- ne, 
+
+  Eh -- re sei dem Va -- ter, und dem Soh -- ne,
   und dem hei -- li -- gen Geist,
   wie es war zu An -- fang, jetzt und im -- mer -- dar,
   und von E -- wig -- keit zu E -- wig -- keit. __
-  A -- men, A -- men, A -- men. 
+  A -- men, A -- men, A -- men.
 }
 
 basLyrics = \lyricmode {
-  Herr, nun läs -- sest du __ 
-  dei -- nen Die -- ner in Frie -- den fah -- ren,  
+  Herr, nun läs -- sest du __
+  dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du __ ver -- hei -- ßen hast,
-  Herr, nun läs -- sest du __ 
-  dei -- nen Die -- ner in Frie -- den fah -- ren,  
+  Herr, nun läs -- sest du __
+  dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du ver -- hei -- ßen hast,
-  Herr, nun läs -- sest du 
-  dei -- nen Die -- ner in Frie -- den fah -- ren,  
+  Herr, nun läs -- sest du
+  dei -- nen Die -- ner in Frie -- den fah -- ren,
   wie du, __ wie du ver -- hei -- ßen hast.
-   
-  Denn mein Au -- ge 
+
+  Denn mein Au -- ge
   hat dei -- nen Hei -- land ge -- seh’n
   den du __ be -- rei -- tet
-  vor al -- len Völ -- kern, al -- len Völ -- kern, 
-  
+  vor al -- len Völ -- kern, al -- len Völ -- kern,
+
   dass er ein Licht sei, ein Licht sei den Hei -- den,
   dass er ein Licht, ein Licht sei den Hei -- den,
-  und zu Preis und Eh --  re, 
+  und zu Preis und Eh --  re,
   und zu Preis und Eh --  re,
   dei -- nes Vol -- kes, dei -- nes Vol -- kes Is -- ra -- el.
-  
+
   Herr, nun läs -- sest du
   dei -- nen Die -- ner in Frie -- den fah -- ren,
   mein Au -- ge hat dei -- nen Hei -- land ge -- seh’n,
@@ -905,12 +905,12 @@ basLyrics = \lyricmode {
   zum Preis dei -- nes Vol -- kes Is -- ra -- el.
   Herr, nun läs -- sest du
   dei -- nen Die -- ner in Frie -- den fah -- ren.
-  
-  Eh -- re sei dem Va -- ter, und dem Soh -- ne, 
+
+  Eh -- re sei dem Va -- ter, und dem Soh -- ne,
   und dem hei -- li -- gen Geist,
   wie es war zu An -- fang, jetzt und im -- mer -- dar,
-  und von E -- wig -- keit zu E -- wig -- keit. 
-  A -- men, A -- men. 
+  und von E -- wig -- keit zu E -- wig -- keit.
+  A -- men, A -- men.
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -924,7 +924,7 @@ basLyrics = \lyricmode {
 }
 \markup { \vspace #1 }
 
-  \score {
+\score {
   \new SemiChoirStaff <<
     \new Staff
     <<
@@ -956,7 +956,7 @@ basLyrics = \lyricmode {
   >> %end of SemiChoirStaff
 
   \layout { }
-  }% end of score
+}% end of score
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -964,101 +964,106 @@ basLyrics = \lyricmode {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-  % preliminary definitions
+% preliminary definitions
 
-  stafftovoice = \midi {
-    \tempo 4=100
-    \context {
-      \Staff
-      \remove "Staff_performer"
-    }
-    \context {
-      \Voice
-      \consists "Staff_performer"
-    }
+stafftovoice = \midi {
+  \tempo 4=100
+  \context {
+    \Staff
+    \remove "Staff_performer"
   }
-
-  backgroundVoice = {
-    \set Staff.midiInstrument = #"recorder"
+  \context {
+    \Voice
+    \consists "Staff_performer"
   }
+}
 
-  highlightedVoice= {
-    \set midiInstrument = #"trumpet"
-    \set Staff.midiMinimumVolume = #0.0
-    \set Staff.midiMaximumVolume = #1.0
-  }
+backgroundVoice = {
+  \set Staff.midiInstrument = #"recorder"
+}
 
-  \book { %   complete
-    \bookOutputSuffix "complete"
-    \score {
-      \unfoldRepeats
-      \new Staff <<
-        \backgroundVoice
-        \new Voice = "sopran" { \global \sopVoice }
-        \new Voice = "alt" { \global \altVoice}
-        \new Voice = "tenor" { \global \tenVoice }
-        \new Voice = "bass" { \global \basVoice }
-      >>
-      \stafftovoice
-    } % end of score
-  } %end of book   complete
+highlightedVoice= {
+  \set midiInstrument = #"trumpet"
+  \set Staff.midiMinimumVolume = #0.0
+  \set Staff.midiMaximumVolume = #1.0
+}
 
-  \book { % sopran
-    \bookOutputSuffix "sopran"
-    \score {
-      \unfoldRepeats
-      \new Staff <<
-        \backgroundVoice
-        \new Voice = "sopran" { \highlightedVoice  \global \sopVoice }
-        \new Voice = "alt" { \global \altVoice}
-        \new Voice = "tenor" { \global \tenVoice }
-        \new Voice = "bass" { \global \basVoice }
-      >>
-      \stafftovoice
-    } % end of score
-  } %end of book sopran
+\book {
+  %   complete
+  \bookOutputSuffix "complete"
+  \score {
+    \unfoldRepeats
+    \new Staff <<
+      \backgroundVoice
+      \new Voice = "sopran" { \global \sopVoice }
+      \new Voice = "alt" { \global \altVoice}
+      \new Voice = "tenor" { \global \tenVoice }
+      \new Voice = "bass" { \global \basVoice }
+    >>
+    \stafftovoice
+  } % end of score
+} %end of book   complete
 
-  \book { %   alt
-    \bookOutputSuffix "alt"
-    \score {
-      \unfoldRepeats
-      \new Staff <<
-        \backgroundVoice
-        \new Voice = "sopran" { \global \sopVoice }
-        \new Voice = "alt" { \highlightedVoice \global \altVoice}
-        \new Voice = "tenor" { \global \tenVoice }
-        \new Voice = "bass" { \global \basVoice }
-      >>
-      \stafftovoice
-    } % end of score
-  } %end of book alt
+\book {
+  % sopran
+  \bookOutputSuffix "sopran"
+  \score {
+    \unfoldRepeats
+    \new Staff <<
+      \backgroundVoice
+      \new Voice = "sopran" { \highlightedVoice  \global \sopVoice }
+      \new Voice = "alt" { \global \altVoice}
+      \new Voice = "tenor" { \global \tenVoice }
+      \new Voice = "bass" { \global \basVoice }
+    >>
+    \stafftovoice
+  } % end of score
+} %end of book sopran
 
-  \book { %   tenor
-    \bookOutputSuffix "tenor"
-    \score {
-      \unfoldRepeats
-      \new Staff <<
-        \backgroundVoice
-        \new Voice = "sopran" { \global \sopVoice }
-        \new Voice = "alt" { \global \altVoice}
-        \new Voice = "tenor" { \highlightedVoice  \global \tenVoice }
-        \new Voice = "bass" { \global \basVoice }
-      >>
-      \stafftovoice
-    } % end of score
-  } %end of book tenor
+\book {
+  %   alt
+  \bookOutputSuffix "alt"
+  \score {
+    \unfoldRepeats
+    \new Staff <<
+      \backgroundVoice
+      \new Voice = "sopran" { \global \sopVoice }
+      \new Voice = "alt" { \highlightedVoice \global \altVoice}
+      \new Voice = "tenor" { \global \tenVoice }
+      \new Voice = "bass" { \global \basVoice }
+    >>
+    \stafftovoice
+  } % end of score
+} %end of book alt
 
-  \book { %  bass
-    \bookOutputSuffix "bass"
-    \score {
-      \unfoldRepeats
-      \new Staff <<
-        \backgroundVoice
-        \new Voice = "sopran" { \global \sopVoice }
-        \new Voice = "alt" { \global \altVoice}
-        \new Voice = "tenor" { \global \tenVoice }
-        \new Voice = "bass" { \highlightedVoice \global \basVoice }
-      >>
-      \stafftovoice
-    } % end of score
-  } %end of book   bass
+\book {
+  %   tenor
+  \bookOutputSuffix "tenor"
+  \score {
+    \unfoldRepeats
+    \new Staff <<
+      \backgroundVoice
+      \new Voice = "sopran" { \global \sopVoice }
+      \new Voice = "alt" { \global \altVoice}
+      \new Voice = "tenor" { \highlightedVoice  \global \tenVoice }
+      \new Voice = "bass" { \global \basVoice }
+    >>
+    \stafftovoice
+  } % end of score
+} %end of book tenor
+
+\book {
+  %  bass
+  \bookOutputSuffix "bass"
+  \score {
+    \unfoldRepeats
+    \new Staff <<
+      \backgroundVoice
+      \new Voice = "sopran" { \global \sopVoice }
+      \new Voice = "alt" { \global \altVoice}
+      \new Voice = "tenor" { \global \tenVoice }
+      \new Voice = "bass" { \highlightedVoice \global \basVoice }
+    >>
+    \stafftovoice
+  } % end of score
+} %end of book   bass

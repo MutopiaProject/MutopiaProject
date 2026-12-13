@@ -4,11 +4,11 @@
 \include "header.ly"
 
 \score {
-	\header { piece = "I" }
-	\fluteI
+  \header { piece = "I" }
+  \fluteI
 }
 
 \score {
-	\header { piece = "II" }
-	\fluteII
+  \header { piece = "II" }
+  \fluteII
 }

@@ -14,8 +14,8 @@
   maintainer = "Keith OHara"
   title = "Suite Bergamasque – Clair de Lune"
   composer = "Claude Debussy"
- footer = "Mutopia-2010/12/21-1778"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2010/12/21-1778"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \paper {
@@ -171,12 +171,16 @@ lhDown= \relative c' \lhDownGrey
 
   \barNumberCheck#19
 
-  \tuplet 6/9 { <bf gf' bf>8[( <gf gf'>
-  %{ %} <af ef' af> <c c'> <bf gf' bf> <gf gf'>]) } |
+  \tuplet 6/9 {
+    <bf gf' bf>8[( <gf gf'>
+    %{ %} <af ef' af> <c c'> <bf gf' bf> <gf gf'>])
+  } |
   s8*9^\markup\italic"peu à peu,  cresc. et animé . . ." |
   r8*9/6 \stemDown \tuplet 6/9 {gf8[ af c bf gf] } |
-  << { \clef bass <af af,>2. s4.}
-  %{ %} {s4*9/6 \stemUp <c' ef>4*9/6 <ef gf>4*9/6 } >> |
+  <<
+    { \clef bass <af af,>2. s4.}
+    %{ %} {s4*9/6 \stemUp <c' ef>4*9/6 <ef gf>4*9/6 }
+  >> |
 
   r8 <gf c ef gf>-- <gf c ef gf>--
   %{ %} <gf c ef gf>-- <gf c ef gf>-- <af c ef af>-- <gf c ef gf>4.-- |
@@ -189,8 +193,10 @@ lhDown= \relative c' \lhDownGrey
   r8*9/6 \tuplet 6/9 {<gf gf'>8[( <af af'> <df df'> <bf bf'> <gf gf'>]) } |
   s8*9/6 df''4. s8*9/6 gf4*9/6 |
   \stemUp r8*9/6 \stemDown \tuplet 6/9 {gf8[ af df bf gf] } |
-  << { <bf bf,>2. s4.}
-  %{ %} {s8*9/6 \stemUp <bf' df>4. s8*9/6 <df gf>4*9/6 } >> |
+  <<
+    { <bf bf,>2. s4.}
+    %{ %} {s8*9/6 \stemUp <bf' df>4. s8*9/6 <df gf>4*9/6 }
+  >> |
 
   \stemNeutral
   r8 <gf bf ef gf>-- <gf bf ef gf>--
@@ -204,8 +210,10 @@ lhDown= \relative c' \lhDownGrey
   r8*9/6 \tuplet 6/9 {<gf gf'>8[( <af af'> <ef' ef'> <df df'> <bf bf'>]) } |
   s8*9/6 <bf, df>4.*9/6 <gf' bf>4*9/6 |
   \stemUp r8*9/6 \stemDown \tuplet 6/9 {gf8[ af ef' df bf] } |
-  << { <df df,>2. s4.}
-  %{ %} {s8*9/6 \stemUp <bf' df>4.*9/6 <gf' bf>4*9/6 } >> |
+  <<
+    { <df df,>2. s4.}
+    %{ %} {s8*9/6 \stemUp <bf' df>4.*9/6 <gf' bf>4*9/6 }
+  >> |
 
   \stemNeutral
   r8 <bf gf' bf>-- <bf gf' bf>-- <bf gf' bf>-- <bf gf' bf>--
@@ -357,7 +365,7 @@ lhDown= {\lhDown \relative c' \lhDownGrey }
   \barNumberCheck#43
   \tempo"Calmato" \key df \major \tieUp
   <df ef>2.( <ef gf>4 <ef gf bf>8) |
-	      \slurDown gf4(\pp af8 bf4 df8 c4.) |
+  \slurDown gf4(\pp af8 bf4 df8 c4.) |
   \key df \major
   af16( ef' af, ef' af, ef' af, ef' af, ef' af, ef' af, ef' af, ef' af, ef' |
   s8*9 |
@@ -564,12 +572,12 @@ lhDown= {\lhDown \relative c, \lhDownGrey }
       \time 9/8
       \override PianoStaff.PhrasingSlur.height-limit = #5
       \new Voice = "red" {
-	%{colorize } \override NoteHead.color = #red %}
-	\rhUp
+        %{colorize } \override NoteHead.color = #red %}
+        \rhUp
       }
       \new Voice = "green" {
-	%{colorize } \override NoteHead.color = #green %}
-	\rhDown
+        %{colorize } \override NoteHead.color = #green %}
+        \rhDown
       }
       \new Voice = "dynamics" {
       }
@@ -578,16 +586,16 @@ lhDown= {\lhDown \relative c, \lhDownGrey }
       \key df \major
       \time 9/8
       \new Voice = "blue" {
-	%{colorize } \override NoteHead.color = #blue %}
-	\lhUp
+        %{colorize } \override NoteHead.color = #blue %}
+        \lhUp
       }
       \new Voice = "grey" {
-	%{colorize } \override NoteHead.color = #grey %}
-	\lhDown
-	\bar "|."
+        %{colorize } \override NoteHead.color = #grey %}
+        \lhDown
+        \bar "|."
       }
       \new Voice = "pedal" {
-	\set Staff.pedalSustainStyle = #'bracket
+        \set Staff.pedalSustainStyle = #'bracket
       }
     >>
   >>
@@ -605,5 +613,3 @@ lhDown= {\lhDown \relative c, \lhDownGrey }
     }
   }
 }
-
-

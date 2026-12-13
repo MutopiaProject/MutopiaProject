@@ -36,10 +36,10 @@ iViolinStaff =  \context Staff <<
 \score {
   \iViolinStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 32
-    }
+  }
 
 
   \header {

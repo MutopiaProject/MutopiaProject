@@ -72,13 +72,12 @@ violinIMvtII = \relative c''
     bes4.( | b) |
     c4 des8 |
     d8.
-      \set stemLeftBeamCount = #1
-      \set stemRightBeamCount = #2
-      f16(
-      \set stemLeftBeamCount = #2
-      ees c) |
+    \set stemLeftBeamCount = #1
+    \set stemRightBeamCount = #2
+    f16(
+    \set stemLeftBeamCount = #2
+    ees c) |
   }
   bes8 <bes d,>\pp <bes d,> |
   <bes d,>4 r8 |
 }
-

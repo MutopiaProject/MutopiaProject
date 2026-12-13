@@ -84,8 +84,10 @@ R1*7 |
 
 
 
-<< { r4 mi' la' si' | do'' }
-  \\ { r2 r4 la' | mi' } >> mi''8 re'' do''4 re''8 mi'' |
+<<
+  { r4 mi' la' si' | do'' }
+  \\ { r2 r4 la' | mi' }
+>> mi''8 re'' do''4 re''8 mi'' |
 la'2 si'4 do'' |
 si'2. re''4 |
 sol''2 sol''4 sol''8 sol'' |
@@ -121,27 +123,39 @@ si' la'8 si' do'' re'' si' do'' |
 la' re'' do'' si' la' sol' fad' mi' |
 re'4 mi'8 fad' sol' la' si' do'' |
 la'2 r |
-<< { la'' la''4 la'' |
-     la'' la'' la'' sol'' |
-     la''2 la'4 sol' |
-     la' }
-\\ { do''2 do''4 do'' |
-     do'' do'' do'' do'' |
-     do''2 fa'4 mi' |
-     fa' } >> r fa'' re'' |
+<<
+  {
+    la'' la''4 la'' |
+    la'' la'' la'' sol'' |
+    la''2 la'4 sol' |
+    la'
+  }
+  \\ {
+    do''2 do''4 do'' |
+    do'' do'' do'' do'' |
+    do''2 fa'4 mi' |
+    fa'
+  }
+>> r fa'' re'' |
 sol''2. ( fad''8 ) mi'' |
 re''2 ~ re''8 mi'' re'' do'' |
 si'2 r4 r8 si' |
 la'2 la' |
 sol'1 |
-<< { do'''2 do'''4 do''' |
-     do''' do''' do''' si'' |
-     do'''2 mi''4 re'' |
-     mi'' }
-\\ { sol'2 sol'4 sol' |
-     sol' sol' sol' sol' |
-     sol'2 do''4 si' |
-     do'' } >> r sol' sol' |
+<<
+  {
+    do'''2 do'''4 do''' |
+    do''' do''' do''' si'' |
+    do'''2 mi''4 re'' |
+    mi''
+  }
+  \\ {
+    sol'2 sol'4 sol' |
+    sol' sol' sol' sol' |
+    sol'2 do''4 si' |
+    do''
+  }
+>> r sol' sol' |
 do''1 ~|
 do'' ~|
 do''2 r4 r8 do'' |
@@ -152,14 +166,20 @@ R1*3 |
 
 r4 re' mi' fad' |
 sol' la' si' dod'' |
-<< { re'''2 re'''4 re''' |
-     re''' re''' re''' dod''' |
-     re'''2 fad''4 mi'' |
-     fad'' }
-\\ { la'2 la'4 la' |
-     la' la' la' la' |
-     la'2 re''4 dod'' |
-     re'' } >> r re'' re'' |
+<<
+  {
+    re'''2 re'''4 re''' |
+    re''' re''' re''' dod''' |
+    re'''2 fad''4 mi'' |
+    fad''
+  }
+  \\ {
+    la'2 la'4 la' |
+    la' la' la' la' |
+    la'2 re''4 dod'' |
+    re''
+  }
+>> r re'' re'' |
 sol''4. fad''8 mi'' re'' do'' si' |
 mi''4. re''8 do'' si' la' sol' |
 fad' mi' re' mi' fad' sol' la' si' |

@@ -12,8 +12,8 @@
 %%% otherwise: A4
 
 #(set! paper-alist
-   (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
-         paper-alist))
+       (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
+             paper-alist))
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
@@ -47,12 +47,12 @@
 
   oddFooterMarkup = \markup \column {
     \fill-line {
-      %% put copyright only on pagenr. 1 
+      %% put copyright only on pagenr. 1
       \on-the-fly #(lambda (layout props arg)
-		     (if (and (= 1 (chain-assoc-get 'page:page-number props -1))
+                     (if (and (= 1 (chain-assoc-get 'page:page-number props -1))
                               (not (chain-assoc-get 'page:last?  props #f)))
-		         (interpret-markup layout props arg)
-		         empty-stencil))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:longcopyright
     }
     \fill-line {
@@ -68,7 +68,7 @@
     \fill-line {
       %% put notice on second page
       \on-the-fly #(lambda (layout props arg)
-		     (if (= 2 (chain-assoc-get 'page:page-number props -1))
+                     (if (= 2 (chain-assoc-get 'page:page-number props -1))
                          (interpret-markup layout props arg)
                          empty-stencil))
       \fill-line { \fromproperty #'header:notes }
@@ -88,12 +88,12 @@
 
 \layout {
   #(define (compute-indent amount)
-    (let ((indent (* amount mm)))
-      (if (or (eqv? #t (ly:get-option 'ancient-style))
-              (eqv? #t (ly:get-option 'non-incipit)))
-          (begin ;(format #t "~% indent: ~a" indent)
-           indent)
-          (+ indent (* incipit-width mm)))))
+     (let ((indent (* amount mm)))
+       (if (or (eqv? #t (ly:get-option 'ancient-style))
+               (eqv? #t (ly:get-option 'non-incipit)))
+           (begin ;(format #t "~% indent: ~a" indent)
+             indent)
+           (+ indent (* incipit-width mm)))))
 
   smallindent = #(compute-indent 10)
   noindent = #(compute-indent 0)
@@ -102,7 +102,7 @@
 
   \context {
     \Score
-    \override BarNumber #'padding = #2 
+    \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     \override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
     \accepts "StaffGroupNoBar"
@@ -162,15 +162,15 @@
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 3.0 License }
   }
-  
-  tagline = \markup { 
+
+  tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
     \box \center-align {
-      \small \line { 
+      \small \line {
         \copyright
         \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
         \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org" 
+        Typeset using \with-url #"http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
         #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
       }
@@ -184,11 +184,12 @@
         \italic Free to download, with the \italic freedom
         to distribute, modify and perform.
       }
-      \teeny \line { 
-        Licensed under the Creative Commons Attributio 3.0 License, 
-        for details see: \hspace #-0.5 
-        \with-url #"http://creativecommons.org/licenses/by/3.0" 
-        http://creativecommons.org/licenses/by/3.0 }
+      \teeny \line {
+        Licensed under the Creative Commons Attributio 3.0 License,
+        for details see: \hspace #-0.5
+        \with-url #"http://creativecommons.org/licenses/by/3.0"
+        http://creativecommons.org/licenses/by/3.0
+      }
     }
   }
 }
@@ -197,22 +198,21 @@ pageBreakCond =
 #(define-music-function (location parser paper-sizes) (list?)
    (if (memq (*paper-size*) paper-sizes)
        (make-music 'EventChord
-         'page-marker #t
-         'line-break-permission 'force
-         'page-break-permission 'force
-         'elements (list (make-music 'LineBreakEvent
-                           'break-permission 'force)
-                         (make-music 'PageBreakEvent
-                           'break-permission 'force)))
+                   'page-marker #t
+                   'line-break-permission 'force
+                   'page-break-permission 'force
+                   'elements (list (make-music 'LineBreakEvent
+                                               'break-permission 'force)
+                                   (make-music 'PageBreakEvent
+                                               'break-permission 'force)))
        (make-music 'Music 'void #t)))
 
 noPageBreakCond =
 #(define-music-function (location parser paper-sizes) (list?)
    (if (memq (*paper-size*) paper-sizes)
        (make-music 'EventChord
-         'page-marker #t
-         'page-break-permission 'forbid
-         'elements (list (make-music 'PageBreakEvent
-                           'break-permission '())))
+                   'page-marker #t
+                   'page-break-permission 'forbid
+                   'elements (list (make-music 'PageBreakEvent
+                                               'break-permission '())))
        (make-music 'Music 'void #t)))
-

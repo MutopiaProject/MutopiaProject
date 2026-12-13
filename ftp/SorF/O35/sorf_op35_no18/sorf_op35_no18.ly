@@ -19,9 +19,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2014/07/27-1989"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/07/27-1989"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 
@@ -114,29 +114,29 @@ upperVoice = \relative c' {
 
 altpair =
 #(define-music-function (parser location beamdim p1 p2)
-  (number-pair? ly:music? ly:music?)
+   (number-pair? ly:music? ly:music?)
    #{
-        \temporary \override Beam.positions = #beamdim
-        #p1 \once\stemUp #p2
-        \revert Beam.positions
+     \temporary \override Beam.positions = #beamdim
+     #p1 \once\stemUp #p2
+     \revert Beam.positions
    #})
 
 altppair =
 #(define-music-function (parser location beamdim p1 p2 p3 p4)
-  (number-pair? ly:music? ly:music? ly:music? ly:music?)
+   (number-pair? ly:music? ly:music? ly:music? ly:music?)
    #{
-        \temporary \override Beam.positions = #beamdim
-        #p1 \once\stemUp #p2 #p3 \once\stemUp #p4
-        \revert Beam.positions
+     \temporary \override Beam.positions = #beamdim
+     #p1 \once\stemUp #p2 #p3 \once\stemUp #p4
+     \revert Beam.positions
    #})
 
 raltpair =
 #(define-music-function (parser location beamdim p1 p2)
-  (number-pair? ly:music? ly:music?)
+   (number-pair? ly:music? ly:music?)
    #{
-        \temporary \override Beam.positions = #beamdim
-        \once\stemUp #p1 #p2
-        \revert Beam.positions
+     \temporary \override Beam.positions = #beamdim
+     \once\stemUp #p1 #p2
+     \revert Beam.positions
    #})
 
 
@@ -177,7 +177,7 @@ lowerVoice = \relative c' {
   \raltpair #'(0 . -3) c,8 <b' g> <c-1 a-3 fis,-2>4 |
   r8 <b-3 fis-2>4. |
   \altpair #'(-0.5 . 2.5) e8 <b e,-1>
-    \override Beam.positions = #'(-1 . 4 ) fis' \stemUp b,16 a \stemDown \revert Beam.positions |
+  \override Beam.positions = #'(-1 . 4 ) fis' \stemUp b,16 a \stemDown \revert Beam.positions |
 
   \altpair #'(0 . 2.5) g'8 <b, e,-2> \altpair #'(-1 . 2.8) e <b e,-2> |
   \altpair #'(-0.5 . 3) fis'8 <c-1 e,-2> fis <cis-3 e,-2> |
@@ -188,7 +188,7 @@ lowerVoice = \relative c' {
   \altpair #'(-0.5 . 1.5) e'8 <g, e> \altpair #'(-1 . 2.5) fis' <c-1 a-2> |
   \altpair #'(-1 . 2.5) dis8 <b-3 fis-2> \raltpair #'(-2 . -3.5) a, <b' fis> |
   \altpair #'(-1 . 2.5) e8 <b e,>
-    \override Beam.positions = #'(-0.5 . 4) fis' \stemUp b,16 a \stemDown \revert Beam.positions |
+  \override Beam.positions = #'(-0.5 . 4) fis' \stemUp b,16 a \stemDown \revert Beam.positions |
   \altpair #'(-0.5 . 2.5) g'8 <g, e-2> \altpair #'(-1 . 2.5) e' <g, e-2> |
   \altpair #'(-0.5 . 3) fis' <c-1 a-2> \altpair #'(-1.5 . 2) dis <a-1 fis-3> |
   <e-3>8 <b-2> e,4 |

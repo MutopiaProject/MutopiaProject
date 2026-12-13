@@ -4,65 +4,65 @@
 %
 % lilipond include file for text headings and paragraph macros
 
- 
+
 % define a \heading command for use within \markuplist{}
 #(define-markup-list-command (heading layout props args) (markup?)
    #:properties ((hdg-vspace 1) (hdg-absfontsize 14))
    (interpret-markup-list layout props
-     #{\markuplist { 
-       { \vspace #hdg-vspace }
-       \line \bold \abs-fontsize #hdg-absfontsize { #args }
-     } #}))
+                          #{\markuplist {
+                            { \vspace #hdg-vspace }
+                            \line \bold \abs-fontsize #hdg-absfontsize { #args }
+                          } #}))
 
 
 % define a \paragraph command for use within \markuplist{}
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    #:properties ((par-vspace 1) (par-indent 3) (par-absfontsize 14))
    (interpret-markup-list layout props
-     #{\markuplist {
-       { \vspace #par-vspace }
-       \justified-lines \abs-fontsize #par-absfontsize { \hspace #par-indent #args }
-     } #}))
+                          #{\markuplist {
+                            { \vspace #par-vspace }
+                            \justified-lines \abs-fontsize #par-absfontsize { \hspace #par-indent #args }
+                          } #}))
 
 
 % define a \continue-paragraph command for use within \markuplist{}
 #(define-markup-list-command (continue-paragraph layout props args) (markup-list?)
    #:properties ((par-absfontsize 14))
    (interpret-markup-list layout props
-     #{\markuplist {
-       \justified-lines \abs-fontsize #par-absfontsize { #args }
-     } #}))
+                          #{\markuplist {
+                            \justified-lines \abs-fontsize #par-absfontsize { #args }
+                          } #}))
 
 
 % define an \indent-lines command for use within \markuplist{}
 #(define-markup-list-command (indent-lines layout props amt args) (number? markup-list?)
    (interpret-markup-list layout props
-     #{\markuplist {
-       \translate #(cons amt 0)
-       \override-lines 
-       #(cons 'line-width 
-          (- (chain-assoc-get 'line-width props
-               (ly:output-def-lookup layout 'line-width)) amt))
-       { #args }
-     } #}))
- 
+                          #{\markuplist {
+                            \translate #(cons amt 0)
+                            \override-lines
+                            #(cons 'line-width
+                                   (- (chain-assoc-get 'line-width props
+                                                       (ly:output-def-lookup layout 'line-width)) amt))
+                            { #args }
+                          } #}))
+
 % define a \section-segno command for use within \markuplist{}
 #(define-markup-list-command (section-segno layout props) ()
    #:properties ((segno-vspace 1) (segno-absfontsize 16))
    (interpret-markup-list layout props
-     #{\markuplist { 
-       { \vspace #segno-vspace }
-       \fill-line \abs-fontsize #segno-absfontsize { \musicglyph #"scripts.segno" }
-     } #}))
- 
+                          #{\markuplist {
+                            { \vspace #segno-vspace }
+                            \fill-line \abs-fontsize #segno-absfontsize { \musicglyph #"scripts.segno" }
+                          } #}))
+
 % define a \section-coda command for use within \markuplist{}
 #(define-markup-list-command (section-coda layout props) ()
    #:properties ((coda-vspace 1) (coda-absfontsize 20))
    (interpret-markup-list layout props
-     #{\markuplist { 
-       { \vspace #coda-vspace }
-       \fill-line \abs-fontsize #coda-absfontsize { \musicglyph #"scripts.coda" }
-     } #}))
+                          #{\markuplist {
+                            { \vspace #coda-vspace }
+                            \fill-line \abs-fontsize #coda-absfontsize { \musicglyph #"scripts.coda" }
+                          } #}))
 
 
 % define a \bullet command for use within \markuplist{}
@@ -71,18 +71,19 @@
 #(define-markup-list-command (bullet layout props amt bull args) (number? markup? markup-list?)
    #:properties ((bull-vspace 0.5) (bull-hspace 2) (par-absfontsize 14))
    (interpret-markup-list layout props
-     #{\markuplist {
-       \translate #(cons amt 0)
-       \override-lines 
-          #(cons 'line-width 
-          (- (chain-assoc-get 'line-width props
-          (ly:output-def-lookup layout 'line-width)) amt))
-          { 
-            { \vspace #bull-vspace }
-            \justified-lines 
-            \abs-fontsize #par-absfontsize 
-            { \bold #bull \hspace #bull-hspace #args } }
-     } #}))
+                          #{\markuplist {
+                            \translate #(cons amt 0)
+                            \override-lines
+                            #(cons 'line-width
+                                   (- (chain-assoc-get 'line-width props
+                                                       (ly:output-def-lookup layout 'line-width)) amt))
+                            {
+                              { \vspace #bull-vspace }
+                              \justified-lines
+                              \abs-fontsize #par-absfontsize
+                              { \bold #bull \hspace #bull-hspace #args }
+                            }
+                          } #}))
 
 % circular bullet glyphs
 cirb = \markup {\translate #'(1 . .9) \draw-circle #.6 #.2 ##f}
@@ -97,11 +98,11 @@ balloon =
 #(define-scheme-function (parser location siz) (number?)
    #{\markup \with-color \balloon-color \draw-circle #siz #0 ##t #})
 
- 
+
 % define a balloon-like command for use within \markuplist{}
 #(define-markup-list-command (balloony layout props siz) (number?)
    (interpret-markup-list layout props
-     #{ \markuplist { \with-color \balloon-color \draw-circle #siz #0 ##t } #}))
+                          #{ \markuplist { \with-color \balloon-color \draw-circle #siz #0 ##t } #}))
 
 
 
@@ -111,9 +112,12 @@ bib =
   (parser location ttl url ids ref lic)
   (string? string? string? string? string?)
   #{
-    \markup{ \fontsize #0 \fill-with-pattern #1 #RIGHT . #ttl
-             \line { \override #'(line-width . 44) \fontsize #0 \fill-with-pattern #1 #RIGHT . 
-                     \with-url #(string-append url ids) #ref #lic } 
+    \markup{
+      \fontsize #0 \fill-with-pattern #1 #RIGHT . #ttl
+      \line {
+        \override #'(line-width . 44) \fontsize #0 \fill-with-pattern #1 #RIGHT .
+        \with-url #(string-append url ids) #ref #lic
+      }
     }
   #})
 

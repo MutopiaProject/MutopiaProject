@@ -23,7 +23,7 @@
          . ,(lambda (trans grob source)
               (for-each (lambda (mark)
                           (set! (ly:grob-parent mark X) grob))
-                texts))))
+                        texts))))
 
        (process-music
         . ,(lambda (trans)
@@ -72,12 +72,12 @@
                                                    grob 'outside-staff-priority 1500)))
                                  (for-each (lambda (stave)
                                              (ly:pointer-group-interface::add-grob grob
-                                               'side-support-elements stave)) staves)
+                                                                                   'side-support-elements stave)) staves)
                                  (set! (ly:grob-property grob
-                                         'outside-staff-priority) (+ my-priority priority-index))
+                                                         'outside-staff-priority) (+ my-priority priority-index))
                                  (set! priority-index (1+ priority-index))
                                  (set! final-texts (cons grob final-texts))))
-                     (reverse texts))
+                             (reverse texts))
                    (set! texts '())
                    (set! events '())))))
 
@@ -87,4 +87,4 @@
                   (for-each (lambda (grob)
                               (set! (ly:grob-property grob 'break-visibility)
                                     end-of-line-visible))
-                    final-texts)))))))
+                            final-texts)))))))

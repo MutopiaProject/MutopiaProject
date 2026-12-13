@@ -17,4 +17,4 @@ re'4. fa'8 la8 la8 |
 sib8 do'8 re'8 do'8 sib8 la8 |
 sol4. do'8 la8. la16 |
 re'8 re'8 mi'8 fa'8 fa'8[ mi'8] |
-fa'2 
+fa'2

@@ -28,4 +28,4 @@ sib'4. sib'8 do''4 re''4. mi''8 fa''4 |
 mi''4. fa''8 sol''4 sol'' la''2 |
 sol''4. fa''8 sol''4 sol'' la''2 |
 sol''4 la'' fa'' sol'' sol''4. fa''8 |
-fa''2. ~ fa''4. 
+fa''2. ~ fa''4.

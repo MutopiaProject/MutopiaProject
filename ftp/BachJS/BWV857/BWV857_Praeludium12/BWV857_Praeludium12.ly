@@ -20,8 +20,8 @@
 }
 
 \paper {
-   ragged-bottom = ##f
-   ragged-last-bottom = ##f
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 staffup       = { \change Staff = "up"  }
@@ -29,13 +29,14 @@ staffdown     = { \change Staff = "down"  }
 
 \include "articulate.ly"
 
-global = {  
- \key f \minor
- \time 4/4
+global = {
+  \key f \minor
+  \time 4/4
 }
 
 soprano = \new Voice  \relative f'
-{ \voiceOne
+{
+  \voiceOne
   |
   f16 as c f  g, f' e g  as, c f e f4 |
   des4 ~ des16 des c bes  as8. bes16  bes8.\prall as32 bes |
@@ -70,11 +71,12 @@ soprano = \new Voice  \relative f'
   e f g e bes' des, c bes as bes c f, d' as g f |
   e4 f4 r16 d b c r bes c e |
   f1\fermata
-  
+
 }
 
 alto = \new Voice \relative f'
-{ \voiceTwo
+{
+  \voiceTwo
   |
   f4 g as f'16 c bes as |
   des as g bes e,4 f8 r s4 |
@@ -91,7 +93,7 @@ alto = \new Voice \relative f'
 
   g16 c, f as d, f b, c b8. ^\prall c16 c8.^\prall%{^\markup{\natural}%} b32 c |
   d4 b es8 f r16 g as f |
-  %%%%%
+%%%%%
 
   es b c fis, g8. f16 ~ f f e g c,4 |
 
@@ -116,12 +118,13 @@ alto = \new Voice \relative f'
   g bes! as4 g8 f g4 |
   \staffup
   \voiceTwo
-  << c1 \\ a >> 
+  << c1 \\ a >>
 }
 
 
 tenor = \new Voice \relative f
-{ \voiceOne
+{
+  \voiceOne
   \staffdown
   as4 bes c as |
   bes g f16 as c f g, f' e f|
@@ -138,7 +141,7 @@ tenor = \new Voice \relative f
 
   as2 g16 b d g as, g' f as |
   b,8 d g4 c,2 ~ |
-  
+
   c4. b8 c g ~ g16 f e g |
   r8 f4 f8  bes,16 des f bes ~ bes bes as c |
 
@@ -151,17 +154,17 @@ tenor = \new Voice \relative f
   as f g e |
   \voiceThree <f as> <g bes> <as c> <f as> |
   <g bes> <e g> f2  |
-  
+
   g4 s s2 |
   f1
-  }
+}
 
 bass = \new Voice \relative f {
   \voiceTwo
-\staffdown
+  \staffdown
   f1 ~ |
   f2 f4 g |
-  
+
   as bes c, des |
   e c'8 c, f,4 ges|
 
@@ -186,46 +189,50 @@ bass = \new Voice \relative f {
   c4 r16 f b, d c,2 |
   f1_\fermata
   \bar "|."
-  }
+}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % MIDI
 \score {
   \articulate
-\new PianoStaff <<
-  \new Staff="up" \with {midiInstrument = #"harpsichord"}
-  << \global \clef treble
-     \soprano 
-     \alto
-     \tenor
-     \bass
-   >>
-  \new Staff="down" \with {midiInstrument = #"harpsichord"}
-  << \global \clef treble
-     s1
-   >>
->>  
+  \new PianoStaff <<
+    \new Staff="up" \with {midiInstrument = #"harpsichord"}
+    <<
+      \global \clef treble
+      \soprano
+      \alto
+      \tenor
+      \bass
+    >>
+    \new Staff="down" \with {midiInstrument = #"harpsichord"}
+    <<
+      \global \clef treble
+      s1
+    >>
+  >>
   \midi { \tempo 4=72 }
-  
+
 }
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Printed score
 \score {
-  \new PianoStaff << 
+  \new PianoStaff <<
     \new Staff="up"
-    << \global \clef treble
-       \soprano 
-       \alto
-       \tenor 
-       \bass
-     >>
+    <<
+      \global \clef treble
+      \soprano
+      \alto
+      \tenor
+      \bass
+    >>
     \new Staff="down"
-    << \global \clef bass
-       s1
-     >>
+    <<
+      \global \clef bass
+      s1
+    >>
   >>
   \layout { }
 }

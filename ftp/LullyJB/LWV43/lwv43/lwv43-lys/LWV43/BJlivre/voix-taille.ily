@@ -19,4 +19,4 @@ la4. la8 la4. la8 |
 si8 si8 si8 si8 do'4. do'8 |
 do'8 do'8 do'8 do'8 do'4 si8 si8 |
 la4. re'8 mi'8 mi'8 re'8. re'16 |
-re'4. \custosNote re8 
+re'4. \custosNote re8

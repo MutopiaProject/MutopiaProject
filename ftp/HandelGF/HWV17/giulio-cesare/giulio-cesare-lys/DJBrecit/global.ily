@@ -19,10 +19,12 @@
   \tag #'recit {
     s1 s1*6 s4
     s1 s1*3 s1
-    s2. s8 
+    s2. s8
     \once \override TextScript #'padding = #2
-    s8^\markup \scenic \right-align \column { "(Sesto e Cornelia"
-                                               "che s'inchinocchia.)" }
+    s8^\markup \scenic \right-align \column {
+      "(Sesto e Cornelia"
+      "che s'inchinocchia.)"
+    }
     s1 s1*7 s4
     s1 s4
     s2. s1*3 s4

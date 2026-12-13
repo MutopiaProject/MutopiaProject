@@ -25,4 +25,3 @@
 \layout {
   #(layout-set-staff-size 7.7)
 }
-

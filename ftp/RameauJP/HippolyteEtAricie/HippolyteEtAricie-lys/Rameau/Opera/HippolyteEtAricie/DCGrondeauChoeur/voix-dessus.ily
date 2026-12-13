@@ -34,7 +34,7 @@ lad'4. lad'8 r4 r8 dod'' re'' mi'' re'' dod'' |
 fad'' mi'' re'' dod'' re'' si' re''4*3/2 dod'' |
 si'2*3/2 r8 re'' re'' re'' dod'' re'' |
 mi''2*3/2 mi''8*3/2 r la' la' |
-fad'2*3/2 
+fad'2*3/2
 r8^\markup \huge Chœur la' la' la' la' la' |
 re'' re'' re'' fad'' fad'' fad'' la'' sol'' fad'' fad'' mi'' re'' |
 mi''2*3/2 r8^\markup \huge "La chasseresse" re'' re'' re'' dod'' re'' |

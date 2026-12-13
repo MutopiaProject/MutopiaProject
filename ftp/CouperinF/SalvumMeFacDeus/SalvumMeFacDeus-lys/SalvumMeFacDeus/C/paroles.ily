@@ -1,6 +1,6 @@
 Ve -- ni ve -- ni in al -- ti -- tu -- di -- nem ma -- ris
 in al -- ti -- tu -- di -- nem ma -- ris.
-Ve -- ni ve -- ni ve -- ni ve -- ni in al -- ti -- tu -- di -- nem 
+Ve -- ni ve -- ni ve -- ni ve -- ni in al -- ti -- tu -- di -- nem
 in al -- ti -- tu -- di -- nem ma -- ris
 in al -- ti -- tu -- di -- nem ma -- ris.
 Et tem -- pes __ tas de -- mer -- sit me

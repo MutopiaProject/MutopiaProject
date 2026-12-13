@@ -16,4 +16,4 @@ sol''4. sol''8 la''8 sib''8 do'''8 la''8 |
 sib''8 la''8 sol''8 fa''8 sol''8 fa''8 mi''8 re''8 |
 dod''4 re''8 mi''8 mi''4. re''8 |
 re''2. |
-re''1 r8 
+re''1 r8

@@ -68,8 +68,10 @@ staffSgMdTromboneIII = \new Staff \with {\RemoveEmptyStaves \override VerticalAx
 staffSgMdTimpani = \new Staff \with {\RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##f}{
   \voiceSgMdTimpani
 }
-staffSgMdViolinoI = \new Staff \with {\RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##f
-  \consists "Mark_engraver" \consists "Metronome_mark_engraver" \consists "Staff_collecting_engraver"}{
+staffSgMdViolinoI = \new Staff \with {
+  \RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##f
+  \consists "Mark_engraver" \consists "Metronome_mark_engraver" \consists "Staff_collecting_engraver"
+}{
   \voiceSgMdViolinoI
 }
 staffSgMdViolinoII = \new Staff \with {\RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##f}{

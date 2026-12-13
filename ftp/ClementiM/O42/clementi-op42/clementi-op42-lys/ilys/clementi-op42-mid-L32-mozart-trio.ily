@@ -3,14 +3,15 @@
 
 % LESSON XXXII.  Minuet and Trio by Mozart. TRIO
 
-\book {   \bookOutputName "clementi-op42-les32-mozart-trio"
+\book {
+  \bookOutputName "clementi-op42-les32-mozart-trio"
   \score {
-	  \new PianoStaff <<
-		\unfoldRepeats
-		    \new Staff = "upper" \LessonXXXIIUpperB
-		\unfoldRepeats
-		    \new Staff = "lower" \LessonXXXIILowerB
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \unfoldRepeats
+      \new Staff = "upper" \LessonXXXIIUpperB
+      \unfoldRepeats
+      \new Staff = "lower" \LessonXXXIILowerB
+    >>
+    \midi { }
   }
 }

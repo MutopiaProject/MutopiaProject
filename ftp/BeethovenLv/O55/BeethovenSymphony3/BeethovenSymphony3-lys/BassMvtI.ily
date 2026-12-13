@@ -41,8 +41,10 @@ bassMvtI = \relative c
     ees,2 g,4\sf |
     c( ees g) |
     c,2 ees,4\sf |
-    aes8 aes' \tremolos #8 {aes2 |
-    ges2.} |
+    aes8 aes' \tremolos #8 {
+      aes2 |
+      ges2.
+    } |
     f4 r r |
     R2. |
     f,4-.\p a-. c-. |
@@ -71,12 +73,16 @@ bassMvtI = \relative c
     g-. g4 g8-. aes-. a-. |
     bes bes aes aes g g |
     ges ges f f d d |
-    \tremolos #8 {ees2. |
-    ees2. |
-    f |
-    f} |
-    f,8 f' \tremolos #8 {f2 |
-    f2.} |
+    \tremolos #8 {
+      ees2. |
+      ees2. |
+      f |
+      f
+    } |
+    f,8 f' \tremolos #8 {
+      f2 |
+      f2.
+    } |
     f8-.\ff e'-. ees-. d-. c-. bes-. |
     a-. g-. f-. ees-. d-. c-. |
     bes4 r r |
@@ -97,12 +103,14 @@ bassMvtI = \relative c
     r f-. f-. |
     r f-. f-. |
     f-. f-. f-. |
-    \tremolos #8 {f2. |
-    f |
-    \crescTextCresc
-    f\< |
-    f |
-    f} |
+    \tremolos #8 {
+      f2. |
+      f |
+      \crescTextCresc
+      f\< |
+      f |
+      f
+    } |
     f8-. f-. f-. ees-. d-. c-. |
     bes\f f bes f bes f |
     bes f bes\sf f bes f |
@@ -213,8 +221,10 @@ bassMvtI = \relative c
   r8 des-. des-. r r4 |
   r8 des-. des-. r r4 |
   r8 c,-. c-. r r4 |
-  f,8\ff f' \tremolos #8 {f2 |
-  fes2.} |
+  f,8\ff f' \tremolos #8 {
+    f2 |
+    fes2.
+  } |
   ees4 r r |
   R2. |
   g4\p r r |
@@ -361,8 +371,10 @@ bassMvtI = \relative c
   r4 r bes |
   r r bes |
   R2.*6 |
-  bes8\f^\arco bes' \tremolos #8 {bes2 |
-  bes2.\ff} |
+  bes8\f^\arco bes' \tremolos #8 {
+    bes2 |
+    bes2.\ff
+  } |
   ees,4 r r |
   R2.*8 |
   r4 c^\pizz c |
@@ -389,14 +401,17 @@ bassMvtI = \relative c
   \crescHairpin
   aes-.\< bes-. aes-. g-. f-. ees-. |
   d-. c-. bes-. bes'-. bes-. bes-. |
-  \tremolos #8 {ees,2.\f |
-  ees} |
+  \tremolos #8 {
+    ees,2.\f |
+    ees
+  } |
   \repeat unfold 2 {\tremolos #8 {ees | ees2} ees8\sf ees |}
   \tremolos #8 {
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  ees2.\piuF |
-  \repeat unfold 3 {ees |}
-  ees2\ff} g8\sf g |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    ees2.\piuF |
+    \repeat unfold 3 {ees |}
+    ees2\ff
+  } g8\sf g |
   \repeat tremolo 4 ees8 bes8\sf bes |
   ees ees g g bes bes |
   \repeat tremolo 4 ees,8 g,8\sf g |
@@ -431,10 +446,12 @@ bassMvtI = \relative c
   c-. c4 c8-. d-. d-. |
   ees ees des' des c c |
   ces ces bes bes g g |
-  aes aes, \tremolos #8 {aes2 |
-  aes2. |
-  bes2. |
-  bes2.} |
+  aes aes, \tremolos #8 {
+    aes2 |
+    aes2. |
+    bes2. |
+    bes2.
+  } |
   bes4 r r |
   R2. |
   bes'8-.\ff a-. aes-. g-. f-. ees-. |
@@ -456,12 +473,14 @@ bassMvtI = \relative c
   r bes-. bes-. |
   r bes-. bes-. |
   bes-. bes-. bes-. |
-  \tremolos #8 {bes2. |
-  bes2. |
-  \crescTextCresc
-  bes2.\< |
-  bes2. |
-  bes2.} |
+  \tremolos #8 {
+    bes2. |
+    bes2. |
+    \crescTextCresc
+    bes2.\< |
+    bes2. |
+    bes2.
+  } |
   bes8-. bes-. bes-. aes'-. g-. f-. |
   ees\f bes ees bes ees bes |
   ees bes ees\sf bes ees bes |
@@ -541,7 +560,7 @@ bassMvtI = \relative c
   bes'2.~\sfp |
   bes4\<
   \repeat unfold 6 {a-. bes,-.}
-    bes'-.\< bes,-. | bes'-. bes,-. bes'-. |
+  bes'-.\< bes,-. | bes'-. bes,-. bes'-. |
   bes,-.\> bes'-. bes,-. | bes'-. bes,-. bes'-. |
   c,-.\p r r |
   r c-. c-. |
@@ -604,4 +623,3 @@ bassMvtI = \relative c
   ees' r r |
   ees, r r | \bar "|."
 }
-

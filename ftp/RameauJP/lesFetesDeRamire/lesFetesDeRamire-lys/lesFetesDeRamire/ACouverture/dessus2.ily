@@ -54,4 +54,4 @@ fa''16-"fort" mi'' re'' do'' sib' la' |
 sib'8 sol' do'' |
 fa'16 fa' la' la' do'' do'' |
 fa' fa' la' la' do'' do'' |
-fa'4. 
+fa'4.

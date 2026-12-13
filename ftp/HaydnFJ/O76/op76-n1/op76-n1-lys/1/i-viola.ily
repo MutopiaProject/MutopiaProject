@@ -70,7 +70,7 @@ violaFirstMov =  \relative d' {
     | e4 r f r
     | e r f r
     | d8(\f d') a-. f-. d( d') a-. f-.
-    | d( d') bes-. g-. d( d') bes-. g-. 
+    | d( d') bes-. g-. d( d') bes-. g-.
     | d( d') a-. f-. d( d') a-. f-.
     | d-. bes'-. d-. bes-. f-. d-. bes-. d-.
 
@@ -220,7 +220,7 @@ violaFirstMov =  \relative d' {
     | g8(\f g') d-. bes-. g( g') d-. bes-.
 
     % 180
-    | g( g') es-. c-. g( g') es-. c-. 
+    | g( g') es-. c-. g( g') es-. c-.
     | g( g') d-. bes-. g( bes) d-. g-.
     | bes,1\fz(
     | g8)-. bes-. es-. g-. bes-. g-. bes-. g-.

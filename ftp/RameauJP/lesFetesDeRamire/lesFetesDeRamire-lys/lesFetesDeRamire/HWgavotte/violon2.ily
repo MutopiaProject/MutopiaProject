@@ -18,4 +18,4 @@ re'' r sol' r |
 fad' r mi' r |
 re' r fad''-"fort" mi''8 re'' |
 dod''4 re''8 mi'' dod''4. re''8 |
-re''2 
+re''2

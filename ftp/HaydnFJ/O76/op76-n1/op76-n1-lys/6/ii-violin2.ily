@@ -97,8 +97,10 @@ violinIISecondMov =  \relative fis' {
   % 80
   | R2.
   | b'4( ais! b)
-  | << { cis8.( dis16 e4 dis) }
-  { s8 s8^\turn } >>
+  | <<
+    { cis8.( dis16 e4 dis) }
+    { s8 s8^\turn }
+  >>
   | dis8.( e16 fis4) e ~
   | e8( dis16 cis) dis8( cis dis gis)
   | gis4( fisis) gis8( b)
@@ -109,7 +111,7 @@ violinIISecondMov =  \relative fis' {
 
   % 90
   | e8.( dis16 cis8[ dis e d)]
-  | cis4( b cis) 
+  | cis4( b cis)
   | dis!8.( cis16 b8[ cis dis cis])
   | b4.( ais8 gis8[ ais16 b])
   | ais2( b4)
@@ -121,7 +123,7 @@ violinIISecondMov =  \relative fis' {
 
   % 100
   | dis2( e8 fis)
-  | fis2. ~ 
+  | fis2. ~
   | fis16( e dis cis) b8[( dis cis e)]
   | dis2( e8 fis)
   | fis2. ~

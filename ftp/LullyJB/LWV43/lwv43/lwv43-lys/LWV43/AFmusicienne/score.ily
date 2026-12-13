@@ -1,11 +1,14 @@
 
 \score {
   \new StaffGroupNoBar <<
-    \newStaffWithLyrics << \scoreInit \global
-                           \basDessus \includeNotes #"bas-dessus"
-                         >> \includeLyrics #"paroles"
-    \newStaff << \global \basse \includeNotes #"basse"
-                 \includeFigures #"chiffres" >>
+    \newStaffWithLyrics <<
+      \scoreInit \global
+      \basDessus \includeNotes #"bas-dessus"
+    >> \includeLyrics #"paroles"
+    \newStaff <<
+      \global \basse \includeNotes #"basse"
+      \includeFigures #"chiffres"
+    >>
   >>
   \header {
     petitTitre = "Une musicienne"

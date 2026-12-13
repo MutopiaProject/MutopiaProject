@@ -14,4 +14,3 @@ TromThreeMvtTwo = \relative c'
   g2. fs4 fs r r2 a2. a4 a2. g4 g2. fs4 fs2 fs fs1
   \fermata
 }
-

@@ -7,4 +7,4 @@ sol4. sol8 sol8 mi8 re8 re8 |
 re4 re'8 re'8 re'8 si8 do'8 do'8 |
 do'8 do'8 do'8 la8 la8 sol8 re'8. re'16 |
 mi'4. mi'8 mi'8 re'8 re'8 sol8 |
-sol4 
+sol4

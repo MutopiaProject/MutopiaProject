@@ -80,4 +80,3 @@
 \include "ilys/clementi-op42-mid-L49-corelli.ily"
 \include "ilys/clementi-op42-mid-L50-prel-cismin.ily"
 \include "ilys/clementi-op42-mid-L50-haydn.ily"
-

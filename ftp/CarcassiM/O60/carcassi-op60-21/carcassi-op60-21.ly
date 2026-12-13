@@ -16,14 +16,14 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2013/12/14-1893"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/12/14-1893"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 pf = #(make-dynamic-script "pf")
 rf = #(make-dynamic-script "rf")
 gpos = #(define-music-function (parser location text) (string?)
-	 #{ \mark\markup{\teeny\italic #text } #})
+          #{ \mark\markup{\teeny\italic #text } #})
 
 \paper {
   % add space between composer/opus markup and first staff
@@ -57,7 +57,7 @@ upperVoice = \relative c' {
   \set fingeringOrientations = #'(left)
   \key a \major
   \tempo "Andantino."
-  
+
   \set Timing.beamExceptions = #'()
   \set Timing.baseMoment = #(ly:make-moment 1 8)
   \set Voice.beatStructure = #'(3 1)
@@ -86,7 +86,7 @@ upperVoice = \relative c' {
   a8 <d e>\> <a' cis,>\!^\markup{\italic{"Fin."}} \bar "||"
   \set Timing.measureLength = #(ly:make-moment 1 8)
   \key c \major
-%  r8_\markup{\italic{\column{"il basso" "marcato"}}} |
+  %  r8_\markup{\italic{\column{"il basso" "marcato"}}} |
   r8_\markup{\italic{"il basso marcato"}} |
 
   \set Timing.measureLength = #(ly:make-moment 2 4)

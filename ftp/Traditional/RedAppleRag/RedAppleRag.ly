@@ -14,14 +14,14 @@
   maintainerWeb = "http://www.wildgardenseed.com/"
   lastupdated = "2012-11-15"
 
- footer = "Mutopia-2012/12/23-529"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
-} 
+  footer = "Mutopia-2012/12/23-529"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+}
 
 melody = \relative c' {
   \key g \major
   \partial 8*2 b8\upbow( a8 )
-  
+
   \repeat volta 2 {
     g8 a b c d fis g a |
     b8 d b a g e d b |
@@ -56,27 +56,27 @@ melody = \relative c' {
 }
 
 harmonies = \chordmode {
-   \partial 4 r4 |
-   g4 g g g |
-   g4 g g g |
-   c4 c c c |
-   c4 c c c |
-   d4 d d d |
-   d4 d d d |
-   d4 d d d |
-   g4 g g g |
-   g4 g g g |
+  \partial 4 r4 |
+  g4 g g g |
+  g4 g g g |
+  c4 c c c |
+  c4 c c c |
+  d4 d d d |
+  d4 d d d |
+  d4 d d d |
+  g4 g g g |
+  g4 g g g |
 
-   % Part 2
-   g4 g g g |
-   g4 g g g |
-   c4 c c c |
-   c4 c c c |
-   d4 d d d |
-   d4 d d d |
-   d4 d d d |
-   g4 g g g |
-   g4 g g g |
+  % Part 2
+  g4 g g g |
+  g4 g g g |
+  c4 c c c |
+  c4 c c c |
+  d4 d d d |
+  d4 d d d |
+  d4 d d d |
+  g4 g g g |
+  g4 g g g |
 }
 
 \score {

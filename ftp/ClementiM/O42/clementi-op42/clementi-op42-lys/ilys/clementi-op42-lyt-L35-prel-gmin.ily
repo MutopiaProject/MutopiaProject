@@ -4,9 +4,9 @@
 % LESSON XXXV. Prelude in G Minor.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVUpperA
-		    \new Staff = "lower" \LessonXXXVLowerA
-	  >>
-	  \layout{\context { \Staff \consists "Span_arpeggio_engraver"}}
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXVUpperA
+    \new Staff = "lower" \LessonXXXVLowerA
+  >>
+  \layout{\context { \Staff \consists "Span_arpeggio_engraver"}}
 }

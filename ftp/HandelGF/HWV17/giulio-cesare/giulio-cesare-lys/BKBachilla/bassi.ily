@@ -41,49 +41,49 @@ g a bes g a4 r |
 %35
 r2 g8 f r4 |
 r2 e8 d r4 |
-<< 
-    \tag #'no-basson {
-        a,4 r g, r |
-        a, r bes, r |
-        g, r8 bes, a, a d' g |
-        %%40
-        a4 a, bes, g |
+<<
+  \tag #'no-basson {
+    a,4 r g, r |
+    a, r bes, r |
+    g, r8 bes, a, a d' g |
+    %%40
+    a4 a, bes, g |
+  }
+  \tag #'basson <<
+    {
+      r8_"Bassons." cis'16( d' )e'8 d' r cis'16( d' )e'8 d' |
+      r cis'16( d' )e'8 d' r cis'16( d' )e'8 d' |
+      r cis'16( d' )e'8 d' cis' a d' g |
+      %%40
+      a4 \once \override TextScript #'extra-offset = #'(0 . -3)
+      s2.^"col parte." | \break
     }
-    \tag #'basson <<
-        { 
-            r8_"Bassons." cis'16( d' )e'8 d' r cis'16( d' )e'8 d' |
-            r cis'16( d' )e'8 d' r cis'16( d' )e'8 d' |
-            r cis'16( d' )e'8 d' cis' a d' g |
-            %%40
-            a4 \once \override TextScript #'extra-offset = #'(0 . -3)
-            s2.^"col parte." | \break
-        }
-        \new Staff {
-            \override Score.BreakAlignment #'break-align-orders = 
-            ##(; end-of-line:
-               (instrument-name left-edge ambitus breathing-sign
-                clef key-cancellation key-signature
-                time-signature custos staff-bar)
-               ; unbroken
-               (instrument-name left-edge ambitus breathing-sign
-                staff-bar clef key-cancellation key-signature
-                staff time-signature custos)
-               ; begin of line
-               (instrument-name left-edge ambitus breathing-sign
-                clef key-cancellation key-signature staff-bar
-                time-signature custos))
-            \override Staff.TimeSignature #'break-visibility = #all-invisible
-            \break
-            \clef bass 
-            \key d \minor
-            a,4 r g, r |
-            a, r bes, r |
-            g, r8 bes, a, a d' g |
-            %%40
-            a4 a, bes, g |
-        }
-    >>
->>    
+    \new Staff {
+      \override Score.BreakAlignment #'break-align-orders =
+      ##(; end-of-line:
+         (instrument-name left-edge ambitus breathing-sign
+                          clef key-cancellation key-signature
+                          time-signature custos staff-bar)
+         ; unbroken
+         (instrument-name left-edge ambitus breathing-sign
+                          staff-bar clef key-cancellation key-signature
+                          staff time-signature custos)
+         ; begin of line
+         (instrument-name left-edge ambitus breathing-sign
+                          clef key-cancellation key-signature staff-bar
+                          time-signature custos))
+      \override Staff.TimeSignature #'break-visibility = #all-invisible
+      \break
+      \clef bass
+      \key d \minor
+      a,4 r g, r |
+      a, r bes, r |
+      g, r8 bes, a, a d' g |
+      %%40
+      a4 a, bes, g |
+    }
+  >>
+>>
 e4 f d e |
 cis d bes4. bes8 |
 a4 r d' g |

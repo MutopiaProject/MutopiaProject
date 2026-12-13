@@ -80,9 +80,9 @@
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/08/15-1990"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/08/15-1990"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %----------- function for adding articulation to all notes
@@ -105,14 +105,14 @@
              (if (and (not tied?)
                       (or (ly:duration? (ly:music-property evt 'duration))
                           (memq 'NoteEvent
-                            (map (lambda(x) (ly:music-property x 'name)) es))))
+                                (map (lambda(x) (ly:music-property x 'name)) es))))
                  (ly:music-set-property! evt 'elements (append es (list ar))))
              (set! tied? #f)
              (for-each check-tie es))
             ((NoteEvent)
              (if (not tied?)
                  (ly:music-set-property! evt 'articulations
-                   (append ar-list (list ar))))
+                                         (append ar-list (list ar))))
              (set! tied? #f)
              (for-each check-tie ar-list))
             ((TieEvent) (set! tied? #t))
@@ -142,9 +142,9 @@ restoreStemLength = { \revert Stem.length-fraction }
 tenutoAlt =
 #(let ((m (make-articulation "tenuto")))
    (ly:music-set-property! m 'tweaks
-     (acons 'avoid-slur 'outside
-       (acons 'slur-padding 0.4
-         (ly:music-property m 'tweaks))))
+                           (acons 'avoid-slur 'outside
+                                  (acons 'slur-padding 0.4
+                                         (ly:music-property m 'tweaks))))
    m)
 
 %---------- Right hand parts
@@ -577,7 +577,8 @@ LHpattern = \relative c {
       \relative c {
         s4 |
         \once \override Rest.whiteout = ##t
-        r4 \omitDyn f--\mf ( \omitDyn e\p ) } \\
+        r4 \omitDyn f--\mf ( \omitDyn e\p )
+      } \\
       \relative c {
         \oneVoice \omitDyn d16--\mp ^( c
         bes -\tweak to-barline ##f \> a \voiceTwo |
@@ -678,13 +679,14 @@ LH = \relative c {
       %% FIXME: default slur / hairpin positions look awkward
       %% though I can't get nice looking hairpin either...
       <<
-        {  %% delicate!
+        {
+          %% delicate!
           s16.-\tweak extra-offset #'( 0 . -5.8)
-              -\tweak height 0.5
-              -\tweak whiteout ##t
-              -\tweak thickness 1.7
-              -\tweak rotation #'(-6 0 0)
-              ^\< s32\!
+          -\tweak height 0.5
+          -\tweak whiteout ##t
+          -\tweak thickness 1.7
+          -\tweak rotation #'(-6 0 0)
+          ^\< s32\!
         }
         { g16 ^( a }
       >>
@@ -818,8 +820,8 @@ LH = \relative c {
       \once \override TupletBracket.padding = 0.5
       \tuplet 3/2 {
         g32 -\tweak X-offset -4
-            -\tweak extra-offset #'(-3.75 . -4.75)
-            -\tweak whiteout ##t ^\ppp
+        -\tweak extra-offset #'(-3.75 . -4.75)
+        -\tweak whiteout ##t ^\ppp
         ( a bes
       } c8. ) c16-- |
       c16\tenutoAlt ( bes g a g8. )
@@ -987,8 +989,8 @@ Dynamics = {
     s4-\tweak X-offset -2 \mf s8\> s4.\! |
     s2. |
     s4-\tweak X-offset -4
-      -\tweak extra-offset #'(1.5 . -1)
-      -\tweak whiteout ##t \mf
+    -\tweak extra-offset #'(1.5 . -1)
+    -\tweak whiteout ##t \mf
     s8\> s4.\! |
     s2. |
     s8\p s8\< s4\! s4\> |
@@ -1145,4 +1147,3 @@ Dynamics = {
     }
   }
 }
-

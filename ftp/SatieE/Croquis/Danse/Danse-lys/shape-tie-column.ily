@@ -4,7 +4,7 @@
   snippet-title = "shape-tie-column"
   snippet-author = "David Nalesnik"
   snippet-source =
-    "http://www.mail-archive.com/lilypond-user%40gnu.org/msg89506.html"
+  "http://www.mail-archive.com/lilypond-user%40gnu.org/msg89506.html"
   snippet-description = \markup {
     Adjust the shape of each tie in a chord
   }

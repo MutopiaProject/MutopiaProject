@@ -12,5 +12,3 @@ Instrument = "Mandolin"
   \layout {\context {\Staff \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4) }}
   % no midi here, use score.ly for midi output.
 }
-
-

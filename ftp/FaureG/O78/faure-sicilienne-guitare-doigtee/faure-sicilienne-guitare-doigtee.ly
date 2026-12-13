@@ -10,9 +10,9 @@ A=\rightHandFinger #4
 % I use the Staff context instead of TabStaff, otherwise it doesn't work when TabStaff is commented.
 barre =
 #(define-music-function (parser location strg music)(number? ly:music?)
-  #{
-    \set Staff.minimumFret = $strg
-    \set Staff.restrainOpenStrings = ##t
+   #{
+     \set Staff.minimumFret = $strg
+     \set Staff.restrainOpenStrings = ##t
      \once\override TextSpanner.bound-details.left.text = #(format #f "B ~@r" strg)
      \once\override TextSpanner.font-shape = #'upright
      \once\override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
@@ -20,12 +20,12 @@ barre =
      \once\override TextSpanner.bound-details.right.text = \markup \draw-line #'(0 . -1)
      \once\override TextSpanner.to-barline = ##t
      \once\override TextSpanner.bound-details.right.padding = #1.5
-    <>\startTextSpan
-    $music
-    <>\stopTextSpan
-    \unset Staff.minimumFret
-    \unset Staff.restrainOpenStrings
-  #})
+     <>\startTextSpan
+     $music
+     <>\stopTextSpan
+     \unset Staff.minimumFret
+     \unset Staff.restrainOpenStrings
+   #})
 
 \header 	{
   title = "Sicilienne (Op 78)"
@@ -43,9 +43,9 @@ barre =
   maintainer = "Federico Bruni"
   lastupdated = "2005-11-20"
 
- footer = "Mutopia-2014/02/23-636"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/23-636"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 
@@ -138,30 +138,30 @@ second = \relative c {
 }
 
 music = {
-%  \new StaffGroup <<
-    \new Staff = "guitar" \with {
-      midiInstrument = "acoustic guitar (nylon)"
-      fingeringOrientations = #'(left)
-      \override StringNumber.add-stem-support = ##t
-      \override Fingering.add-stem-support = ##t
-      \override Fingering.whiteout = ##t
-      \override StringNumber.stencil = ##f
-      \override StrokeFinger.font-size = #-2
-      \override StrokeFinger.whiteout = ##t
-    }
-    <<
-      \context Voice = "first voice" { \clef "G_8" \voiceOne  \first }
-      \context Voice = "second voice" { \clef "G_8" \voiceTwo  \second }
-    >>
+  %  \new StaffGroup <<
+  \new Staff = "guitar" \with {
+    midiInstrument = "acoustic guitar (nylon)"
+    fingeringOrientations = #'(left)
+    \override StringNumber.add-stem-support = ##t
+    \override Fingering.add-stem-support = ##t
+    \override Fingering.whiteout = ##t
+    \override StringNumber.stencil = ##f
+    \override StrokeFinger.font-size = #-2
+    \override StrokeFinger.whiteout = ##t
+  }
+  <<
+    \context Voice = "first voice" { \clef "G_8" \voiceOne  \first }
+    \context Voice = "second voice" { \clef "G_8" \voiceTwo  \second }
+  >>
 
-%      \new TabStaff = "tab" \with {
-%        stringTunings = #guitar-drop-d-tuning
-%      }
-%        <<
-%          \context TabVoice = "tab first voice" { \voiceOne \first }
-%          \context TabVoice = "tab second voice" {\voiceTwo \second }
-%        >>
-%     >>
+  %      \new TabStaff = "tab" \with {
+  %        stringTunings = #guitar-drop-d-tuning
+  %      }
+  %        <<
+  %          \context TabVoice = "tab first voice" { \voiceOne \first }
+  %          \context TabVoice = "tab second voice" {\voiceTwo \second }
+  %        >>
+  %     >>
 }
 
 \score {

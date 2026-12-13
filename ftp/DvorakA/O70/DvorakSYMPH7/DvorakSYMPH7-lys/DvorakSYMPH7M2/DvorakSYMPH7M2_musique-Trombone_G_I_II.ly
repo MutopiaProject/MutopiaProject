@@ -121,11 +121,13 @@ SgMbTromboneII = \relative c {
   aes2. \ff g8 ( f )
   g4 ( aes ) f ( bes )
   <<
-    {bes4 ( c ) aes ( bes ~ bes ) f ( ges2
+    {
+      bes4 ( c ) aes ( bes ~ bes ) f ( ges2
 
-    \mark \default    % Mark C - mesure 44
+      \mark \default    % Mark C - mesure 44
 
-    f8 ) r r4 r2} % 3 mesures
+      f8 ) r r4 r2
+    } % 3 mesures
     {
       s4 s8 \once \override DynamicText #'stencil = ##f
       \dynamicSpannerOff s8 \p \dim s4 \! s4 s4 \p s8 s8 \> s4 s8 s8 \! s8 \pp
@@ -178,4 +180,3 @@ voiceSgMbTromboneIAII = \new Voice {
   \clef alto
   \partcombine \SgMbTromboneI \SgMbTromboneII
 }
-

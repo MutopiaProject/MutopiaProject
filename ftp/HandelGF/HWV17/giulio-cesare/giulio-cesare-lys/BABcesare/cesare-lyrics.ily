@@ -12,7 +12,7 @@ tor,
 pre -- "sti o" -- ma -- i
 l'E -- gi -- zia ter -- ra
 le sue pal -- me,
-%% 23 
+%% 23
 le sue pal -- _ _ _ _ _ _ _ _ me,
 %% 26
 le sue pal -- "me al" vin -- ci --
@@ -22,7 +22,7 @@ pal -- "me al" vin ci --
 tor, pre -- "sti o" -- mai __
 l'E -- gi -- zia ter --
 %% 34
-ra le sue pal -- _ _ _ _ _ _ 
+ra le sue pal -- _ _ _ _ _ _
 %% 40
 me, pre -- "sti o" --
 mai l'E -- gi -- zia ter -- ra le sue
@@ -33,5 +33,5 @@ le sue
 pal -- me, le sue
 pal -- "me al" vin -- ci -- tor;
 le sue
-pal -- "me al" vin -- ci -- 
+pal -- "me al" vin -- ci --
 tor!

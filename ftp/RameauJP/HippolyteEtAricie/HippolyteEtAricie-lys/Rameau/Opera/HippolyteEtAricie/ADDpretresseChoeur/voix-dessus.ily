@@ -19,14 +19,18 @@ r8 si' mi''4 |
 r8 dod'' fad''4 |
 r8 re'' sol'' sol''16 fad'' |
 fad''4 ( mi'' )|
-re'' r8 r16 << { \voiceOne la' la'8. la'16 la'8 la' |
-                 re'' re''16 sol' do''8 do''16 re'' |
-                 si'4 si'8 
-               }
-               \new Voice \with { autoBeaming = ##f } { \voiceTwo fad'16 fad'8. fad'16 fad'8 fad' |
-                 sol' sol'16 sol' sol'8 sol'16 fad' |
-                 sol'4 sol'8 
-               } >> \oneVoice r16 si' |
+re'' r8 r16 <<
+  {
+    \voiceOne la' la'8. la'16 la'8 la' |
+    re'' re''16 sol' do''8 do''16 re'' |
+    si'4 si'8
+  }
+  \new Voice \with { autoBeaming = ##f } {
+    \voiceTwo fad'16 fad'8. fad'16 fad'8 fad' |
+    sol' sol'16 sol' sol'8 sol'16 fad' |
+    sol'4 sol'8
+  }
+>> \oneVoice r16 si' |
 dod''8. dod''16 dod''8 dod'' |
 red'' red''16 red'' mi''8 mi''16 mi'' |
 mi''4. ( red''8 )|

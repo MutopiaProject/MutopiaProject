@@ -10,8 +10,10 @@ R |
 R |
 %%10
 c''8 bes'16 aes'  g'[ f']  ees'[ d'] c'4 r |
-aes'8 g'16 f' g'8 c'' b'4 r8 << { \voiceOne ees''}
-                                \new Voice { \voiceTwo g' } >> | \oneVoice
+aes'8 g'16 f' g'8 c'' b'4 r8 <<
+  { \voiceOne ees''}
+  \new Voice { \voiceTwo g' }
+>> | \oneVoice
 c''16[ bes']  aes'[ g'] g'8  f'16.[ ees'32] ees'4 r8 bes' |
 bes' aes' aes' aes'  aes'[ g'] r16  bes'[ aes' bes'] |
 c''[ bes' c'' bes']  aes'[ g' aes' g']  f'[ aes' g' aes']  f'[ aes' g' aes'] |

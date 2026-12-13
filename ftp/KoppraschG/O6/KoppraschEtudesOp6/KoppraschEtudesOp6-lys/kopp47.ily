@@ -36,4 +36,3 @@ koppFortySeven = \relative c
   \times 2/3 {c) c, dis'( e) c, fis'( g) c,, dis'( e) c, b''(} |
   \times 2/3 {c) c,, r} r8 r4 | \bar "|."
 }
-

@@ -51,4 +51,4 @@ do re re, |
 sol, la, sib, |
 do re mib |
 do re re, |
-sol,2 
+sol,2

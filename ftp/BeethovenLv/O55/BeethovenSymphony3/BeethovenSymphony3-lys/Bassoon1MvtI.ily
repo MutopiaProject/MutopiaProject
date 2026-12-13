@@ -461,4 +461,3 @@ bassoonOneMvtI = \relative c'
   bes-. d-.\ff \repeat unfold 10 {d-.} |
   ees4 r r | ees r r | ees, r r | \bar "|."
 }
-

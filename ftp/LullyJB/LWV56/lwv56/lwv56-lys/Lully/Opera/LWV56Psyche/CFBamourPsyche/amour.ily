@@ -32,7 +32,7 @@ re'8.[ do'16] do'4 ( si8 ) do'8 |
 si4 si4 r4 |
 do'2 re'8 mi'8 |
 si2 si8 do'8 |
-la2 r2 
+la2 r2
 R1*6
 R2.
 R1*7

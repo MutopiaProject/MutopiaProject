@@ -15,8 +15,8 @@ si ce doux es -- poir peut me sui -- vre
 dans l'af -- freu -- se nuit du tom -- beau.
 
 La chaî -- ne de l'hy -- men m'é -- ton -- ne,
-je crains les plus ai -- ma -- bles nœuds; 
-La 
+je crains les plus ai -- ma -- bles nœuds;
+La
 nœuds;
 Ah qu'un cœur de -- vient mal -- heu -- reux
 quand la li -- ber -- té l'a -- ban -- don -- ne.
@@ -28,10 +28,10 @@ vous ê -- tes plus sa -- vante en mon art que moi "- mê" -- me.
 De grands rois à vos pieds met -- tent leur di -- a -- dè -- me,
 qui vous voit un mo -- ment est pour ja -- mais char -- mé.
 Pou -- vez "- vous" mieux goû -- ter vo -- tre bon -- heur ex -- trê -- me
-qu'a -- vec un é -- poux que l'on ai -- me, 
+qu'a -- vec un é -- poux que l'on ai -- me,
 et qui soit di -- gne d'être ai -- mé?
 Pou -- vez "- vous" mieux goû -- ter vo -- tre bon -- heur ex -- trê -- me
-qu'a -- vec un é -- poux que l'on ai -- me, 
+qu'a -- vec un é -- poux que l'on ai -- me,
 et qui soit di -- gne d'être ai -- mé?
 
 Con -- tre mes en -- ne -- mis à mon gré je dé -- chaî -- ne
@@ -44,7 +44,7 @@ Mais je fais mon plus grand bon -- heur
 d'ê -- tre maî -- tres -- se de mon cœur.
 
 Bor -- nez "- vous" vos dé -- sirs à la gloi -- re cru -- el -- le
-des maux que fait vo -- tre beau -- té? 
+des maux que fait vo -- tre beau -- té?
 Bor -- nez
 "- té?"
 Ne fe -- rez "- vous" ja -- mais vo -- tre fé -- li -- ci -- té

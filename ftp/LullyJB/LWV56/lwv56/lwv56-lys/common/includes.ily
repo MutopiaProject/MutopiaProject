@@ -36,7 +36,7 @@
 %%%    file <name>.ily
 %%%
 %%%  (include-score parser name)
-%%%    Set the piece special variable to `name', then parse the 
+%%%    Set the piece special variable to `name', then parse the
 %%%    following LilyPond code:
 %%%       \include "<complete piece pathname>/score.ily"
 %%%
@@ -149,7 +149,7 @@
                   (include-pathname score-filename))))))
 
 #(define (make-piece piece-spec default-note-filename default-score-filename)
-  "Return an associative list defining a part piece, with the following keys:
+   "Return an associative list defining a part piece, with the following keys:
  - name          the piece name.
  - score         the part piece filename (without directory, nor extension)
                    Default: \"score\"
@@ -173,18 +173,18 @@ combination from the following list:
   #:score #:ragged #:indent #:tag #:notes #:instrument #:silence #:music
 where #:silence, when associated to a true value, forces the printing of rests
       #:music allows to include some extra music"
-  (let ((name (car piece-spec))
-        (score default-score-filename)
-        (from-templates #t)
-        (ragged #f)
-        (indent #f)
-        (tag #f)
-        (notes default-note-filename)
-        (instrument #f)
-        (music #f))
-    (let parse-props ((props (cdr piece-spec)))
-      (if (not (or (null? props) (null? (cdr props))))
-          (begin
+   (let ((name (car piece-spec))
+         (score default-score-filename)
+         (from-templates #t)
+         (ragged #f)
+         (indent #f)
+         (tag #f)
+         (notes default-note-filename)
+         (instrument #f)
+         (music #f))
+     (let parse-props ((props (cdr piece-spec)))
+       (if (not (or (null? props) (null? (cdr props))))
+           (begin
             (case (car props)
               ((#:notes) (set! notes (cadr props)))
               ((#:ragged) (set! ragged (cadr props)))
@@ -201,20 +201,20 @@ where #:silence, when associated to a true value, forces the printing of rests
               ((#:silence)
                (if (cadr props)
                    (begin
-                     (set! score "score-silence")
-                     (set! ragged #t)
-                     (set! notes "silence")
-                     (set! from-templates #t)))))
+                    (set! score "score-silence")
+                    (set! ragged #t)
+                    (set! notes "silence")
+                    (set! from-templates #t)))))
             (parse-props (cddr props)))))
-    `((name . ,name)
-      (score . ,score)
-      (from-templates . ,from-templates)
-      (ragged . ,ragged)
-      (indent . ,indent)
-      (tag . ,tag)
-      (notes . ,notes)
-      (instrument . ,instrument)
-      (music . ,music))))
+     `((name . ,name)
+       (score . ,score)
+       (from-templates . ,from-templates)
+       (ragged . ,ragged)
+       (indent . ,indent)
+       (tag . ,tag)
+       (notes . ,notes)
+       (instrument . ,instrument)
+       (music . ,music))))
 
 setPart =
 #(define-music-function (parser location name) (string?)
@@ -238,19 +238,19 @@ setPart =
            (*part-name* part-name)
            (*part-specs* (make-hash-table 150))
            (for-each (lambda (piece-spec)
-                      (add-piece! (*part-specs*) piece-spec #t default-notes default-score #f))
-                    piece-specs)
+                       (add-piece! (*part-specs*) piece-spec #t default-notes default-score #f))
+                     piece-specs)
            (for-each (lambda (fallback)
-                      (let* ((key (car fallback))
-                             (instrument (cadr fallback))
-                             (spec (assoc key (*all-part-specs*))))
-                        (if spec
-                            (let ((default-notes (cadddr spec))
-                                  (piece-specs (cddddr spec)))
-                              (for-each (lambda (piece-spec)
-                                         (add-piece! (*part-specs*) piece-spec #f default-notes default-score instrument))
-                                       piece-specs)))))
-                    fallbacks))
+                       (let* ((key (car fallback))
+                              (instrument (cadr fallback))
+                              (spec (assoc key (*all-part-specs*))))
+                         (if spec
+                             (let ((default-notes (cadddr spec))
+                                   (piece-specs (cddddr spec)))
+                               (for-each (lambda (piece-spec)
+                                           (add-piece! (*part-specs*) piece-spec #f default-notes default-score instrument))
+                                         piece-specs)))))
+                     fallbacks))
          (ly:warning "No `~a' part defined for this opus" part-key)))
    (make-music 'Music 'void #t))
 
@@ -258,29 +258,29 @@ setPart =
 %%% Music functions
 %%%
 
-global = 
+global =
 #(define-music-function (parser location) ()
-  (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
-         (global-music (ly:parser-lookup parser global-symbol)))
-   (if (not (ly:music? global-music))
-       (let* ((global-file (include-pathname "global")))
-         (set! global-music #{ \notemode { \staffStart \include $global-file } #})
-         (ly:parser-define! parser global-symbol global-music)))
-   (ly:music-deep-copy global-music)))
+   (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
+          (global-music (ly:parser-lookup parser global-symbol)))
+     (if (not (ly:music? global-music))
+         (let* ((global-file (include-pathname "global")))
+           (set! global-music #{ \notemode { \staffStart \include $global-file } #})
+           (ly:parser-define! parser global-symbol global-music)))
+     (ly:music-deep-copy global-music)))
 
-includeNotes = 
+includeNotes =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \notemode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \notemode { \include $include-file } #}))
 
-includeLyrics = 
+includeLyrics =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \lyricmode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \lyricmode { \include $include-file } #}))
 
-includeFigures = 
+includeFigures =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
+   (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =

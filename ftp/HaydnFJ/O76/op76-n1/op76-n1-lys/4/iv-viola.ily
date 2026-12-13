@@ -44,7 +44,7 @@ violaFourthMov =  \relative c' {
 
     % 30
     | g4-! a-! f-! d-!
-    | es8( d) c4-! d-! f-! 
+    | es8( d) c4-! d-! f-!
     | bes,-! r r f'-!
     | bes,-! des\fz f f
     | f r r
@@ -188,7 +188,7 @@ violaFourthMov =  \relative c' {
   | d es d c bes4-! c-!
   | c-! r r bes'-!
   | c8-. d-. c-. bes-. a-. bes-. a-. g-.
-  | f-. g-. f-. es-. d-. es-. d-. c-. 
+  | f-. g-. f-. es-. d-. es-. d-. c-.
   | bes c bes as g4-! r
   | R1
   | b'4\p r b r

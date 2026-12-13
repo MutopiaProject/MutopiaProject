@@ -138,8 +138,8 @@ bassoonOneMvtIII = \relative c'
     c2 c4 |
     c( aes g |
     f-.) r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      d'\pDolce |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    d'\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
     ees a, c |
@@ -280,4 +280,3 @@ bassoonOneMvtIII = \relative c'
   ees,\ff r r |
   R2.^\fermataMarkup |
 }
-

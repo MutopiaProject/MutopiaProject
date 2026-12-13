@@ -333,8 +333,9 @@ SgMdFlautoI = \relative c''' {
   bes ( g ) a-. a-.
   f2-^ g-^
   e8 a' a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -342,7 +343,8 @@ SgMdFlautoI = \relative c''' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -763,8 +765,9 @@ SgMdFlautoII = \relative c'' {
   bes ( g ) a-. a-.
   f2-^ g-^
   e8 a' a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -772,7 +775,8 @@ SgMdFlautoII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 

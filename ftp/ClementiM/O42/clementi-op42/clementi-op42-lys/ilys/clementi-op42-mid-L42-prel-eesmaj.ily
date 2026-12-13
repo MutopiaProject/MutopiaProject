@@ -3,12 +3,13 @@
 
 % LESSON XLII. Prelude in E flat Major.
 
-\book {   \bookOutputName "clementi-op42-les42-prel-eesmaj"
+\book {
+  \bookOutputName "clementi-op42-les42-prel-eesmaj"
   \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonXLIIUpperPrel }
-	  	  \new Staff = "lower" { \global \LessonXLIILowerPrel }
-	  >>
-	  \midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" { \global \LessonXLIIUpperPrel }
+      \new Staff = "lower" { \global \LessonXLIILowerPrel }
+    >>
+    \midi { }
   }
 }

@@ -25,7 +25,7 @@ la,8 \smallNotes {la,16 la, la,} la,8 fa,8 sib,8 \smallNotes {sib,16 sib, sib,} 
 do8 \smallNotes {do16 do do} do8 la,8 re8 sib,8 do8 do,8 |
 fa,2 fa8 \smallNotes {fa16 fa fa} fa8 fa8 |
 mi8 \smallNotes {mi16 mi mi} mi8 fa8 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sol,8 |
-re8 \smallNotes {re16 re re} re8 re8 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sib,8 
+re8 \smallNotes {re16 re re} re8 re8 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sib,8
 do8 \smallNotes {do16 do do} do8 do8 fa8 \smallNotes {fa16 fa fa} fa8 fa8 |
 mi8 \smallNotes {mi16 mi mi} mi8 fa8 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sol,8 |
 re8 \smallNotes {re16 re re} re8 re8 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sib,8 |
@@ -39,4 +39,4 @@ sol8 \smallNotes {sol16 sol sol} sol8 sol8 mi8 \smallNotes {mi16 mi mi} mi8 do8 
 fa8 \smallNotes {fa16 fa fa} fa8 fa16 mi16 re8. do16 sol,4 |
 do8 \smallNotes {do16 do do} do8 do8 fa8 fa16 mib16 re8 do8 |
 sib,8 \smallNotes {sib,16 sib, sib,} sib,8 sib,16 la,16 sol,8 sol,16 fa,16 do8 do,8 |
-fa,2 
+fa,2

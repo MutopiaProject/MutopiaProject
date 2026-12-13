@@ -738,7 +738,7 @@ SgMdOboeII = \relative c'' {
   d4 r r2
   f1-> \ff
   fis->  ~
-  fis 
+  fis
   fis-^ \ffz ~
   fis
   g-^ \ffz ~
@@ -822,4 +822,3 @@ voiceSgMdOboeIAII = \new Voice {
   \clef treble
   \partcombine \SgMdOboeI \SgMdOboeII
 }
-

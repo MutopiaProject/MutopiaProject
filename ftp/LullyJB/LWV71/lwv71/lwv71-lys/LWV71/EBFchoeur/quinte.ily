@@ -6,4 +6,4 @@ re'8 re'8 si8 re'8 sol8 do'8 do'8 si8 |
 si4 la8 la16 la16 si8 mi16 la16 si8. la16 |
 la8 mi'8 re'8 dod'8 re'8 sol8 sol8 sol8 |
 sol4 sol8 do'8 re'8 sol8 sol8. sol16 |
-sol2 
+sol2

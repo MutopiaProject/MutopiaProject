@@ -134,8 +134,10 @@ SgMbTromboneII = \relative c {
   r4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMbCornoII" #UP {s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
-                                      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuring #"scoreSgMbCornoII" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   <<{f2. ~}{s4 \fp \> s4 s8 s16 s16 \!}>>
@@ -165,11 +167,13 @@ SgMbTromboneII = \relative c {
       s4 s8 \once \override DynamicText #'stencil = ##f
       s8 \p \dim s4 s4 \! s4 \p s8 s8 \> s4 s8 s8 \! s8 \pp
     }
-    {bes4 ( c ) aes ( bes ) ~ bes f ( ges2 )
+    {
+      bes4 ( c ) aes ( bes ) ~ bes f ( ges2 )
 
-    \mark \default    % Mark C - mesure 44
+      \mark \default    % Mark C - mesure 44
 
-    f8 r r4 r2}
+      f8 r r4 r2
+    }
   >>
   R1 * 8
   r2 r4

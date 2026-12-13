@@ -1,35 +1,35 @@
 \version "2.18.2"
 
 \header {
- title = "The Lord Bless You and Keep You"
- subtitle = \markup { \smaller "In Memory of John Paul Goodman (1943-2018)" }
- subsubtitle = \markup { \smaller "For Guitar Duo Plus Optional Voice Duos" }
- composer = "Peter C. Lutkin"
- arranger = "Ed.: J. J. Olson"
- date = "1900"
- source = "Chicago: Clayton F. Summy Company" % IMSLP525535
- style = "Hymn"
- mytagline = ##f
+  title = "The Lord Bless You and Keep You"
+  subtitle = \markup { \smaller "In Memory of John Paul Goodman (1943-2018)" }
+  subsubtitle = \markup { \smaller "For Guitar Duo Plus Optional Voice Duos" }
+  composer = "Peter C. Lutkin"
+  arranger = "Ed.: J. J. Olson"
+  date = "1900"
+  source = "Chicago: Clayton F. Summy Company" % IMSLP525535
+  style = "Hymn"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "LutkinPC"
- mutopiatitle = "The Lord Bless You and Keep You"
- mutopiadate = "1900"
- mutopiasource = "Chicago: Clayton F. Summy Company" % IMSLP525535
- mutopiainstrument = "2 guitars and 2 optional voices"
- moreInfo = "In memory of John Paul Goodman (1943-2018), a widely beloved choir director in Colorado who always used this song as a farewell and godspeed, most poignantly whenever a fellow choir member passed away.  This edition allows two guitars to play all the notes in Lutkin's original version for SATB choir.  Reduced vocal parts are also provided in case the two guitarists also choose to sing as a duet (either tenor-bass, soprano-alto or soprano-bass). The LilyPond source file also contains snippets to (a) color any nearly out of range notes and (b) adjust formatting in response to paper size.  An <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2239'>arrangement for brass quartet</a> is also available."
+  mutopiacomposer = "LutkinPC"
+  mutopiatitle = "The Lord Bless You and Keep You"
+  mutopiadate = "1900"
+  mutopiasource = "Chicago: Clayton F. Summy Company" % IMSLP525535
+  mutopiainstrument = "2 guitars and 2 optional voices"
+  moreInfo = "In memory of John Paul Goodman (1943-2018), a widely beloved choir director in Colorado who always used this song as a farewell and godspeed, most poignantly whenever a fellow choir member passed away.  This edition allows two guitars to play all the notes in Lutkin's original version for SATB choir.  Reduced vocal parts are also provided in case the two guitarists also choose to sing as a duet (either tenor-bass, soprano-alto or soprano-bass). The LilyPond source file also contains snippets to (a) color any nearly out of range notes and (b) adjust formatting in response to paper size.  An <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2239'>arrangement for brass quartet</a> is also available."
 
- comptitle = \markup { \concat { \composer ": " \title } }
- footer = "Mutopia-2018/12/06-2235"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
- myfoot = \markup{ \override #'(font-name . "DejaVu Sans,sans-serif") \column { \vspace #2 \abs-fontsize #8 \fill-line { \line { \footer } \line { \comptitle } \line { \arranger } } } }
+  comptitle = \markup { \concat { \composer ": " \title } }
+  footer = "Mutopia-2018/12/06-2235"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
+  myfoot = \markup{ \override #'(font-name . "DejaVu Sans,sans-serif") \column { \vspace #2 \abs-fontsize #8 \fill-line { \line { \footer } \line { \comptitle } \line { \arranger } } } }
 }
 
 
@@ -43,7 +43,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #not-first-page \fromproperty #'header:myfoot }
     }
@@ -123,8 +124,8 @@ fingerRevert = \revert Fingering.staff-padding
 % abbreviation to tweak a fingering location
 % e.g. <cis'-\fngXY #'(0 . 0.5)-1>
 fngXY = #(define-scheme-function (parser location xy fng) (number-pair? string-or-music?) #{
-     \tweak extra-offset #xy #fng
-#})
+  \tweak extra-offset #xy #fng
+           #})
 
 % right hand fingers
 P = \rightHandFinger #1
@@ -141,8 +142,8 @@ rhRight = \set strokeFingerOrientations = #'(right)
 % abbreviation to tweak right hand finger location
 % e.g. <c'-3 -\rhXY #'(0 . -.2) \P e'-4 -\strXY #'(0 . .2) \2>1
 rhXY = #(define-scheme-function (parser location xy str) (number-pair? string-or-music?) #{
-     \tweak StrokeFinger.extra-offset #xy #str
-#})
+  \tweak StrokeFinger.extra-offset #xy #str
+          #})
 
 % string number locations
 stringUp    = \set stringNumberOrientations = #'(up)
@@ -153,8 +154,8 @@ stringRight = \set stringNumberOrientations = #'(right)
 % abbreviation to tweak sting number location
 % e.g. <c'-3 -\strXY #'(0 . -.2) \3 e'-4 -\strXY #'(0 . .2) \2>1
 strXY = #(define-scheme-function (parser location xy str) (number-pair? string-or-music?) #{
-     \tweak StringNumber.extra-offset #xy #str
-#})
+  \tweak StringNumber.extra-offset #xy #str
+           #})
 
 % string-number spanners (from snippets + dashed line)
 % use before \startTexSpan and \stopTextSpan
@@ -168,7 +169,7 @@ onOneString =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup  { \circle \number #strA }
+     \markup  { \circle \number #strA }
    #})
 onTwoStrings =
 #(define-music-function (parser location strA strB) (string? string?)
@@ -180,7 +181,7 @@ onTwoStrings =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup \concat { \circle \number #strA \circle \number #strB }
+     \markup \concat { \circle \number #strA \circle \number #strB }
    #})
 onThreeStrings =
 #(define-music-function (parser location strA strB strC) (string? string? string?)
@@ -192,7 +193,7 @@ onThreeStrings =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup \concat { \circle \number #strA \circle \number #strB \circle \number #strC }
+     \markup \concat { \circle \number #strA \circle \number #strB \circle \number #strC }
    #})
 
 % harmonics
@@ -213,13 +214,13 @@ hiB   = ^\markup{ \smaller B}
 
 % function to color notes that are near or out of range
 #(define (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)
-  (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
-    (if pitch
-      (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
-        (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
-          (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
-            (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
-) ) ) ) ) ) )
+   (let ((pitch (ly:event-property (event-cause grob) 'pitch) ))
+     (if pitch
+         (if (ly:pitch<? max-pitch pitch) (x11-color 'red)
+             (if (ly:pitch<? pitch min-pitch) (x11-color 'blue)
+                 (if (ly:pitch<? hi-pitch pitch) (x11-color 'orange)
+                     (if (ly:pitch<? pitch lo-pitch) (x11-color 'green)
+                         ) ) ) ) ) ) )
 
 % pitch limits for standard clasical guitar
 % absolute max and min attainable (b''' and d)
@@ -227,52 +228,52 @@ hiB   = ^\markup{ \smaller B}
 
 #(define (guitar-score-range grob) ; for std scores written +8va high
    (let ((max-pitch (ly:make-pitch  2 6 NATURAL) )  ; B6
-         (hi-pitch  (ly:make-pitch  2 2 NATURAL) )  ; E6
-         (lo-pitch  (ly:make-pitch -1 2 NATURAL) )  ; E3
-         (min-pitch (ly:make-pitch -1 1 NATURAL) )) ; D3
+                                                    (hi-pitch  (ly:make-pitch  2 2 NATURAL) )  ; E6
+                                                    (lo-pitch  (ly:make-pitch -1 2 NATURAL) )  ; E3
+                                                    (min-pitch (ly:make-pitch -1 1 NATURAL) )) ; D3
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (guitar-pitch-range grob) ; for actual pitch scores
    (let ((max-pitch (ly:make-pitch  1 6 NATURAL) )  ; B5
-         (hi-pitch  (ly:make-pitch  1 2 NATURAL) )  ; E5
-         (lo-pitch  (ly:make-pitch -2 2 NATURAL) )  ; E2
-         (min-pitch (ly:make-pitch -2 1 NATURAL) )) ; D2
+                                                    (hi-pitch  (ly:make-pitch  1 2 NATURAL) )  ; E5
+                                                    (lo-pitch  (ly:make-pitch -2 2 NATURAL) )  ; E2
+                                                    (min-pitch (ly:make-pitch -2 1 NATURAL) )) ; D2
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 % pitch limits for typical (non-pro) church choirs
 #(define (soprano-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  1 6 NATURAL) )  ; B5
-         (hi-pitch  (ly:make-pitch  1 4 NATURAL) )  ; G5
-         (lo-pitch  (ly:make-pitch  0 0 NATURAL) )  ; C4
-         (min-pitch (ly:make-pitch -1 6 FLAT   ) )) ; Bb3
+                                                    (hi-pitch  (ly:make-pitch  1 4 NATURAL) )  ; G5
+                                                    (lo-pitch  (ly:make-pitch  0 0 NATURAL) )  ; C4
+                                                    (min-pitch (ly:make-pitch -1 6 FLAT   ) )) ; Bb3
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (alto-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  1 2 NATURAL) )  ; E5
-         (hi-pitch  (ly:make-pitch  1 0 NATURAL) )  ; C5
-         (lo-pitch  (ly:make-pitch -1 4 NATURAL) )  ; G3
-         (min-pitch (ly:make-pitch -1 3 NATURAL) )) ; F3
+                                                    (hi-pitch  (ly:make-pitch  1 0 NATURAL) )  ; C5
+                                                    (lo-pitch  (ly:make-pitch -1 4 NATURAL) )  ; G3
+                                                    (min-pitch (ly:make-pitch -1 3 NATURAL) )) ; F3
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (tenor-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  0 5 NATURAL) )  ; A4
-         (hi-pitch  (ly:make-pitch  0 4 NATURAL) )  ; G4
-         (lo-pitch  (ly:make-pitch -1 0 NATURAL) )  ; C3
-         (min-pitch (ly:make-pitch -2 6 FLAT   ) )) ; Bb2
+                                                    (hi-pitch  (ly:make-pitch  0 4 NATURAL) )  ; G4
+                                                    (lo-pitch  (ly:make-pitch -1 0 NATURAL) )  ; C3
+                                                    (min-pitch (ly:make-pitch -2 6 FLAT   ) )) ; Bb2
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (baritone-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  0 3 NATURAL) )  ; F4
-         (hi-pitch  (ly:make-pitch  0 2 NATURAL) )  ; E4
-         (lo-pitch  (ly:make-pitch -2 5 NATURAL) )  ; A2
-         (min-pitch (ly:make-pitch -2 4 NATURAL) )) ; G2
+                                                    (hi-pitch  (ly:make-pitch  0 2 NATURAL) )  ; E4
+                                                    (lo-pitch  (ly:make-pitch -2 5 NATURAL) )  ; A2
+                                                    (min-pitch (ly:make-pitch -2 4 NATURAL) )) ; G2
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 #(define (bass-pitch-range grob)
    (let ((max-pitch (ly:make-pitch  0 2 NATURAL) )  ; E4
-         (hi-pitch  (ly:make-pitch  0 0 NATURAL) )  ; C4
-         (lo-pitch  (ly:make-pitch -2 3 NATURAL) )  ; F2
-         (min-pitch (ly:make-pitch -2 1 NATURAL) )) ; D2
+                                                    (hi-pitch  (ly:make-pitch  0 0 NATURAL) )  ; C4
+                                                    (lo-pitch  (ly:make-pitch -2 3 NATURAL) )  ; F2
+                                                    (min-pitch (ly:make-pitch -2 1 NATURAL) )) ; D2
      (color-pitch-range grob max-pitch hi-pitch lo-pitch min-pitch)))
 
 % tempo/dynamics
@@ -789,8 +790,8 @@ pageElse = {
 % (from Thomas Morley on lilypond-user email list)
 ifLetter =
 #(define-music-function (parser location musL musE) (ly:music? ly:music?)
-    (if (equal? (ly:output-def-lookup $defaultpaper 'papersizename) "letter")
-        musL musE))
+   (if (equal? (ly:output-def-lookup $defaultpaper 'papersizename) "letter")
+       musL musE))
 
 % score for guitar duo layout (without midi tempo controls)
 \score {
@@ -904,7 +905,8 @@ upperVlyrics = \lyricmode {
       >>
     }
   >>
-  \layout { %\context { \Voice \consists "Ambitus_engraver" }
+  \layout {
+    %\context { \Voice \consists "Ambitus_engraver" }
   }
   \midi {
   }
@@ -965,7 +967,8 @@ lowerVlyrics = \lyricmode {
       >>
     }
   >>
-  \layout { %\context { \Voice \consists "Ambitus_engraver" }
+  \layout {
+    %\context { \Voice \consists "Ambitus_engraver" }
   }
   \midi {
     %\transposition c % guitar plays octave lower than written
@@ -998,7 +1001,8 @@ lowerVlyrics = \lyricmode {
       >>
     }
   >>
-  \layout { %\context { \Voice \consists "Ambitus_engraver" }
+  \layout {
+    %\context { \Voice \consists "Ambitus_engraver" }
   }
   \midi {
   }
@@ -1030,7 +1034,8 @@ lowerVlyrics = \lyricmode {
       >>
     }
   >>
-  \layout { %\context { \Voice \consists "Ambitus_engraver" }
+  \layout {
+    %\context { \Voice \consists "Ambitus_engraver" }
   }
   \midi {
   }
@@ -1059,7 +1064,8 @@ lowerVlyrics = \lyricmode {
       \new Lyrics \lyricsto "lowerV" { \lowerVlyrics }
     >>
   >>
-  \layout { %\context { \Voice \consists "Ambitus_engraver" }
+  \layout {
+    %\context { \Voice \consists "Ambitus_engraver" }
   }
   \midi {
     \transposition c % guitar plays octave lower than written

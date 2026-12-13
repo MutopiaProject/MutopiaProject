@@ -6,4 +6,4 @@ mi' re'16 ( dod' ) re' ( si )|
 do' ( si ) si ( la ) la ( sold ) si8 |
 dod'4 mi' |
 la8 re'4 dod'8 |
-re'4 
+re'4

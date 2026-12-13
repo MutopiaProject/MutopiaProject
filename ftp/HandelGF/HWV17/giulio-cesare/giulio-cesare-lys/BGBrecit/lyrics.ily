@@ -1,7 +1,7 @@
 Quì no -- bi -- le don -- zel -- la chie -- de chi -- nar -- si
 al Ce -- sa -- re di Ro -- ma.
 Sen' ven -- ga pur.
-Tra stuol di da -- mi -- gel -- le 
+Tra stuol di da -- mi -- gel -- le
 io ser -- "vo a" Cle -- o -- pa -- tra,
 Li -- dia m'ap -- pel -- lo,
 e sot -- "to il" ciel d'E -- git -- to di no -- bil san -- gue na -- ta;
@@ -15,7 +15,7 @@ col -- lo -- che -- rò quest' al -- ma in si bel vol -- "to.)"
 A -- van -- "ti al" tuo co -- spet -- to, a -- van -- "ti a" Ro -- ma,
 me -- sta, af -- flit -- ta, e pian -- ge -- te chieg -- gio giu -- sti -- zia.
 "(Oh" Di -- o! co -- "me in" -- na -- mo -- "ra!)"
-Sfor -- tu -- na -- ta don -- zel -- la, 
+Sfor -- tu -- na -- ta don -- zel -- la,
 in bre -- ve d'o -- ra deg -- gio por -- tar -- "mi in" cor -- te,
 og -- gi co -- là sta -- bi -- li -- rò tua sor -- te.
 "(Che" bel "crin!)"

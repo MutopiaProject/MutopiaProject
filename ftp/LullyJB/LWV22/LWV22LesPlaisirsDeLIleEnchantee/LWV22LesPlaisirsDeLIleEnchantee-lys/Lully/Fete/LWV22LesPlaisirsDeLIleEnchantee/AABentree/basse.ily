@@ -16,4 +16,4 @@ sol,4 sol do' sib |
 la2 re'4. sol8 |
 fad4 sol do8 sib, la,4 |
 re sol, re,2 |
-sol, 
+sol,

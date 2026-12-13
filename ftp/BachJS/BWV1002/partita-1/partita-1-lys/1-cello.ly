@@ -28,7 +28,7 @@ iCelloScripts =  {
 }
 
 iCelloStaff =  \context Staff <<
-   \transpose c' f, \iNotes
+  \transpose c' f, \iNotes
   \iCelloGlobal
   \iCelloScripts
 >>
@@ -36,10 +36,10 @@ iCelloStaff =  \context Staff <<
 \score {
   \iCelloStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 32
-    }
+  }
 
 
   \header {

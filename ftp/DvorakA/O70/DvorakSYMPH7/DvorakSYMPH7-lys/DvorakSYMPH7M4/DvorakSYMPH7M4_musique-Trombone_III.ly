@@ -23,11 +23,11 @@ SgMdTromboneIII =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 4 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 4 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIV
 
@@ -43,7 +43,7 @@ SgMdTromboneIII =
   }
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #2
+  \once \override Score.RehearsalMark #'X-offset = #2
   \mark \default
 
   d1-^ \ff ~
@@ -68,7 +68,7 @@ SgMdTromboneIII =
   R1 * 3
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVRit
 
   R1
@@ -76,12 +76,12 @@ SgMdTromboneIII =
   \mark \default
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVIT
 
   R1 * 6
@@ -152,24 +152,24 @@ SgMdTromboneIII =
   e4 ) r r2
   R1 * 9
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIVPRit
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
   R1 * 4
 
   \mark \default
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #19
+  \once \override MultiMeasureRest #'minimum-length = #19
 
   R1 * 3
 
@@ -332,7 +332,7 @@ SgMdTromboneIII =
   d1-^ \ff
 
   \tag #'partScore
-    \noBreak  % pour ne pas couper le texte
+  \noBreak  % pour ne pas couper le texte
 
   bes-^
   d-^

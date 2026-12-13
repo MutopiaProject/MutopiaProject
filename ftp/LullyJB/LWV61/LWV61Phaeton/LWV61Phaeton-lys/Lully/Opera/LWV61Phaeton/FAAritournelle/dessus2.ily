@@ -10,4 +10,4 @@ do''2 do''4 do''8 sib' |
 la'4 la'8 sib' do'' sib' la' sol' |
 fa'4 sib'2 sib'8 la' |
 sol'4 la' sol'4. fa'8 |
-fa'2 
+fa'2

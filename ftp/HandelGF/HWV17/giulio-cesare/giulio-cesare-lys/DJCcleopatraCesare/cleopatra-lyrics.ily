@@ -27,4 +27,4 @@ da te di -- sciol -- _ _ _ _ _ to,
 da te di -- sciol -- to;
 in me non splen -- de -- rà
 "nè a" -- mor nè fe -- del -- tà __ _ _ _ _ _ _
-da te __ di -- sciol -- to.  
+da te __ di -- sciol -- to.

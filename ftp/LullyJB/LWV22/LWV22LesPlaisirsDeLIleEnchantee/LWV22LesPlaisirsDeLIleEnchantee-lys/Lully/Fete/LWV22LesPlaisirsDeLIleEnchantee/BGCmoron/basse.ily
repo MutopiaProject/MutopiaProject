@@ -26,4 +26,4 @@ re re,4 mi, |
 fa,2. fa4 |
 re2. fa,4 |
 sol,2 la, |
-re2. 
+re2.

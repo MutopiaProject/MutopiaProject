@@ -114,9 +114,9 @@ celloMvtII = \relative c
   g'-. f-. e-. c-. |
   g r r \times 2/3 {g''16-. fis-. g-.} |
   \times 2/3 {f-. e-. f-.}
-    \times 2/3 {d-. cis-. d-.}
-    \times 2/3 {b-. ais-. b-.}
-    \times 2/3 {f-. e-. f-.} |
+  \times 2/3 {d-. cis-. d-.}
+  \times 2/3 {b-. ais-. b-.}
+  \times 2/3 {f-. e-. f-.} |
   e8\p r r4 |
   \repeat unfold 4 {\times 2/3 {c16( e) g-.}} |
   \crescTextCresc
@@ -126,8 +126,8 @@ celloMvtII = \relative c
   \repeat unfold 2 {\times 2/3 {g,16( c) e-.}} \repeat unfold 2 {\times 2/3 {g,16( b) d-.}} |
   \repeat unfold 2 {\times 2/3 {e,16( g) c-.}} \repeat unfold 2 {\times 2/3 {f,16( a) d-.}} |
   \times 2/3 {g,16\f g' g}
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    \times 2/3 {g\semprePiuF g g} \times 4/6 {\repeat tremolo 6 g16} |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \times 2/3 {g\semprePiuF g g} \times 4/6 {\repeat tremolo 6 g16} |
   \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 g,16}} |
   <<
     \repeat unfold 2
@@ -229,8 +229,8 @@ celloMvtII = \relative c
   bes\> bes' bes, bes' |
   \dimHairpin
   ees,\p aes
-    \times 2/3 {ees16 c bes} \times 2/3 {aes g f} |
-    g'4( f8 ees) |
+  \times 2/3 {ees16 c bes} \times 2/3 {aes g f} |
+  g'4( f8 ees) |
   \crescTextCresc
   d2\< |
   \crescHairpin
@@ -316,4 +316,3 @@ celloMvtII = \relative c
   r8. \times 2/3 {g32(\f^\arco a b} c8) r16 \times 2/3 {g32(\> a b} |
   c4.)\fermata\p
 }
-

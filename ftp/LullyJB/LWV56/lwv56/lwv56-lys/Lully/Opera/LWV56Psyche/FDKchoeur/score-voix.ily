@@ -1,10 +1,10 @@
 \score {
   \new ChoirStaff <<
     \new Staff \withLyrics <<
-      \global \clef "vdessus" \includeNotes "voix-dessus" 
+      \global \clef "vdessus" \includeNotes "voix-dessus"
     >> \includeLyrics "paroles"
-    \new Staff \withLyrics << 
-      \global \clef "vhaute-contre" \includeNotes "voix-haute-contre" 
+    \new Staff \withLyrics <<
+      \global \clef "vhaute-contre" \includeNotes "voix-haute-contre"
     >> \includeLyrics "paroles"
     \new Staff \withLyrics <<
       \global \clef "vtaille" \includeNotes "voix-taille"

@@ -47,4 +47,4 @@ sib2 sib4 mib |
 fa1 |
 re4 re sol2 |
 sol4 mib fa fa |
-sib,2 
+sib,2

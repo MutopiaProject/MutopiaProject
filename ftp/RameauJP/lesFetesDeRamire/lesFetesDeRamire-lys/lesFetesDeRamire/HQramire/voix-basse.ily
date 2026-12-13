@@ -49,4 +49,3 @@ sol4 sol4. mi8 |
 la4 la8 la, si, dod |
 re sol, la,4. re8 |
 re2. |
-

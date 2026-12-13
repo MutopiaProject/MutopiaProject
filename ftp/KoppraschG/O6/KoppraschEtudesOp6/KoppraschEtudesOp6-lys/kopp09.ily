@@ -45,4 +45,3 @@ koppNine = \relative c''
     g-. g( a g) c-. c( d c) f,8 r |
   }
 }
-

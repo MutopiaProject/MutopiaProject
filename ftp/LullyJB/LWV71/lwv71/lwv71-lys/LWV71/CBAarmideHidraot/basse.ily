@@ -124,4 +124,4 @@ do4 do8 do8 do4 do4 |
 si,2. si,4 |
 mi4 mi8 mi8 mi4 do4 |
 re4 re8 re8 re4 re,4 |
-sol,1 
+sol,1

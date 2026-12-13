@@ -38,10 +38,10 @@ violinIIFirstMov =  \relative a {
     | d( g,4) r8 a'-\< ~
     | a-.-\! g[-\< ~ g]-.-\! f[-\< ~ f]-.-\! e[-\< ~ e]-.-\! f-.
     | \stemUp bes,2( a
-    | gis a4) \stemNeutral r8 c-\< ~ 
+    | gis a4) \stemNeutral r8 c-\< ~
 
     % 30
-    | c-.-\! d[-\< ~ d]-.-\! bes[-\< ~ bes]-.-\! c[-\< ~ c]-.-\! d-\< ~ 
+    | c-.-\! d[-\< ~ d]-.-\! bes[-\< ~ bes]-.-\! c[-\< ~ c]-.-\! d-\< ~
     | d4-.-\! r8 <bes e>-\< ~ <bes e>4-.-\! r8 g
     | <as, f'>4 c'8-. des-. c-. r r4
     | <g, e'! c'>8 r c'-. b-. c-. r r4
@@ -77,7 +77,7 @@ violinIIFirstMov =  \relative a {
   \repeat volta 2 {
     | r8 a,-.\f a-. a-. r c-. c-. c-.
     | r bes-. bes-. bes-. r a-. a-. a-.
-    | R1*2 
+    | R1*2
 
     % 61
     | es''2( g,)
@@ -153,7 +153,7 @@ violinIIFirstMov =  \relative a {
     | d4 d2 d4
     | d1 ~
     | d2 e4\fermata r8\fermata d-\< ~
-    | d4-.-\! r8 bes-\< ~ bes4-.-\! r8 a-\< ~ 
+    | d4-.-\! r8 bes-\< ~ bes4-.-\! r8 a-\< ~
     | a4-.-\! r8 g-\< ~ g4-.-\! r8 g'
     | f2\f bes,
     | c f,
@@ -172,7 +172,7 @@ violinIIFirstMov =  \relative a {
   }
 
   \alternative {
-    { 
+    {
       | <a d>1
     }
 
@@ -182,8 +182,8 @@ violinIIFirstMov =  \relative a {
   }
 
   % 141
-  | d4-.-\! r8 d-\< ~ d4-.-\! r8 c!-\< ~ 
-  | c4-.-\! r8 c-\< ~ c4-.-\! r8 bes-\< ~ 
+  | d4-.-\! r8 d-\< ~ d4-.-\! r8 c!-\< ~
+  | c4-.-\! r8 c-\< ~ c4-.-\! r8 bes-\< ~
   | bes4-.-\! r8 g'16(\f f e8) r f r
   | d2 gis
   | a16( e d e) cis(d cis e) d( e d f) e( f e g)

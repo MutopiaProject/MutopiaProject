@@ -18,4 +18,4 @@ do8 \smallNotes { do16 do16 do16 } do8 do'8 la8 fa8 sib8 sol8 |
 do'8 \smallNotes { do'16 do'16 do'16 } do'8 do'16 sib16 la8 sol16 fa16 do8 do16 do16 |
 fa,8 \smallNotes { fa,16 fa,16 fa,16 } fa,8 do'8 la8 fa8 sib8 sol8 |
 do'8 \smallNotes { do'16 do'16 do'16 } do'8 do'16 sib16 la8 sol16 fa16 do8 do16 do16 |
-fa,2 
+fa,2

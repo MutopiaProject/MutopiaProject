@@ -30,4 +30,3 @@ Instrument = "Mandolin II"
   \header {piece = "Allegro assai spiritoso" }
   \layout {}
 }
-

@@ -240,17 +240,19 @@ SgMdClarinettoI = \relative c' {
   r2
   \set Staff.soloText = #""
   \ignoreNoteCollision
-    \poly {
+  \poly {
     <<
       {\stemDown b'2 \stemNeutral}{
         s4 \startTrillSpan s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {b,2}{
         s4 \startTrillSpan s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   \notifyNoteCollision
   \set Staff.soloText = #"1."
@@ -934,4 +936,3 @@ voiceSgMdClarinettoIAII = \new Voice {
   \clef treble
   \partcombine \SgMdClarinettoI \SgMdClarinettoII
 }
-

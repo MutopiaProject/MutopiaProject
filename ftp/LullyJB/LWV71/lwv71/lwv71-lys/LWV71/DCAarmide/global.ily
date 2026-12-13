@@ -10,7 +10,7 @@
     s1*4 \break
     s1*3 \pageBreak
     s1*4 \break
-    s1*2 
+    s1*2
   %}
   { s1*33 \bar "|." }
 >>

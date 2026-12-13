@@ -51,4 +51,4 @@ do'8 sib la4. sol8 |
 sol2 re'4 |
 mib' re' do' ~|
 do'8 sib la4. sol8 |
-sol2 
+sol2

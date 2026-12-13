@@ -25,7 +25,7 @@
 thisInstrName = \thisInstrNameV     %----------- /common/variables.ily
 Part = \thisInstrName               %------------[fixed for parts]
 
-%---------------MOVEMENTS 
+%---------------MOVEMENTS
 %------- -------First Mov: Allegro
 \include "mov1/music.ily"
 thisTempo = \thisTempoMovI   %----------------- /common/variables.ily
@@ -41,4 +41,3 @@ thisIdentifier = \thisIdentifierMovII %-------- /common/variables.ily
 thisTempo = \thisTempoMovIII  %----------------- /common/variables.ily
 thisIdentifier = \thisIdentifierMovIII %-------- /common/variables.ily
 \bookpart { \include "common/parts-staff-keyboard.ily" }
-

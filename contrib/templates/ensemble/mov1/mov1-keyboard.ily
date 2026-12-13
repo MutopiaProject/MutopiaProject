@@ -80,10 +80,14 @@ upperKeyb = \relative c'' {
   %65
   | cis16 gis cis bis cis gis e cis gis'e cis gis e'^[ cis gis \staffDown e]
   | \staffUp r16 dis'' fis e fis dis bis gis dis'bis gis dis bis' gis dis bis
-  | << { r8 e'16 fis gis8[ e] cis[ e ais,! cis]          }
-    \\ { gis8\rest cis16 dis e8[ cis] ais[ cis fis, ais] } >>
-  | << { d8\rest d!16 e fis8[ d] b[ d gis,b]             }
-    \\ { e,8\rest b'16[ cis] d8[ b] gis[ b e, gis]       } >>
+  | <<
+    { r8 e'16 fis gis8[ e] cis[ e ais,! cis]          }
+    \\ { gis8\rest cis16 dis e8[ cis] ais[ cis fis, ais] }
+  >>
+  | <<
+    { d8\rest d!16 e fis8[ d] b[ d gis,b]             }
+    \\ { e,8\rest b'16[ cis] d8[ b] gis[ b e, gis]       }
+  >>
   | << { cis16[ d cis b] } \\ { a8 g\rest } >> cis16 a( gis a) d e d cis d_[ a( gis a])
   %70
   | e'16 fis e d e a,( gis a) fis'g fis e d cis b a
@@ -189,7 +193,7 @@ lowerKeyb = \relative c {
   | g,8 fis e d cis e16 d cis8[ e]
   | fis8 e d cis gis b16 a b8[ d]
   | cis8 cis' b b, ais ais'b cis
-    \setBeatStructureQuarter
+  \setBeatStructureQuarter
   | fis,16 g fis e d cis b ais b cis d e fis8 fis,
   | b8 b' r4 r2
   %50
@@ -209,8 +213,10 @@ lowerKeyb = \relative c {
   | dis,8 dis' r dis, gis,_[ fis'16 fis] e8 gis
   | cis,16-! gis'( fis gis a gis fis gis) dis-! gis( fis gis a gis fis gis)
   | e16-! gis( fis gis a gis fis e) fis8[ gis a dis,]
-  | << { \temporary\smallNotehead \noteLeft gis16[ bis \hideAccidental \noteLeft ais cis] \undo\smallNotehead } \\ 
-       { gis8[ ais] } >> bis!16 dis gis,fis e gis fis a \stemDown gis8 gis,
+  | <<
+    { \temporary\smallNotehead \noteLeft gis16[ bis \hideAccidental \noteLeft ais cis] \undo\smallNotehead } \\
+    { gis8[ ais] }
+  >> bis!16 dis gis,fis e gis fis a \stemDown gis8 gis,
   %65
   | cis8 cis' r4 r2
   | gis,8 gis' r4 r r8 gis
@@ -228,19 +234,19 @@ lowerKeyb = \relative c {
   | \stemDown dis16 e fis gis a8 fis dis!16 cis b cis dis8 fis
   | a16 gis fis e dis b cis dis e fis gis a b cis b a
   | gis16 a gis fis \stemNeutral e d cis b cis8[ d e e,]
-    \setBeatStructureHalf 
+  \setBeatStructureHalf
   | a8^[ a'] r4 r2
   %80
   | e8 e' r4 r2
   | r8 a,-! cis,-! e-! a,-! cis-! e,-! a-!
   | \stemUp cis,8 e a,a' d,d' r16 e^[ d cis]
-    \setBeatStructureQuarter
+  \setBeatStructureQuarter
   | b16 a gis a b8 cis d16 e d cis d8-! fis-!
   | b,8-![ d-! gis,-! b-!] \setBeatStructureQuarter cis16 d e d cis b a gis
   %85
   | fis8 fis'16 e d8 cis \stemNeutral b b'b, cis16 d
   | e,8 e'16 d cis8 b a a' a, b16 cis
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | b8 b'a a, gis_[ gis'] r16 gis a b
   | e,8 e,fis gis a fis d e
   | a8 a' r4 r2

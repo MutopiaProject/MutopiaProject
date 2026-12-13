@@ -1,33 +1,33 @@
 \version "2.18.2"
 
 \header {
- title = "Preludes in Progressive Keys"
- subtitle = "From “Méthode complète pour Guitare”, Op. 59"
- composer = "Matteo Carcassi" % b.1792 d.1853
- arranger = "Ed.: G. C. Santisteban" % b.1866 d.1919
- style = "Classical"
- date = "1836"
- source = "Bryn Mawr: Oliver Ditson Company, 1906."
- moreInfo = "This is the full set from Carcassi's original 1836 method book, as edited (and improved) by Santisteban in the 1906 edition."
- mytagline = ""
+  title = "Preludes in Progressive Keys"
+  subtitle = "From “Méthode complète pour Guitare”, Op. 59"
+  composer = "Matteo Carcassi" % b.1792 d.1853
+  arranger = "Ed.: G. C. Santisteban" % b.1866 d.1919
+  style = "Classical"
+  date = "1836"
+  source = "Bryn Mawr: Oliver Ditson Company, 1906."
+  moreInfo = "This is the full set from Carcassi's original 1836 method book, as edited (and improved) by Santisteban in the 1906 edition."
+  mytagline = ""
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "CarcassiM"
- mutopiatitle = "Preludes in Progressive Keys from Méthode complète pour Guitare"
- mutopiaopus = "Op. 59"
- mutopiadate = "1836"
- mutopiasource = "Bryn Mawr: Oliver Ditson Company, 1906."
- mutopiainstrument = "Guitar"
+  mutopiacomposer = "CarcassiM"
+  mutopiatitle = "Preludes in Progressive Keys from Méthode complète pour Guitare"
+  mutopiaopus = "Op. 59"
+  mutopiadate = "1836"
+  mutopiasource = "Bryn Mawr: Oliver Ditson Company, 1906."
+  mutopiainstrument = "Guitar"
 
- footer = "Mutopia-2017/12/30-2209"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/12/30-2209"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper {
@@ -39,7 +39,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -889,4 +890,3 @@ preludeSixteen = \context Staff = "S" <<
     \transposition c % guitar plays octave lower than written
   }
 }
-

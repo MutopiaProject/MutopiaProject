@@ -12,7 +12,7 @@ global = \includeNotes #"global"
         \keepWithTag #'() \global
         \clef treble
         \includeNotes #"tutti1"
-        >>
+      >>
       \new Staff <<
         \keepWithTag #'() \global
         \clef bass

@@ -1,32 +1,32 @@
 \version "2.18.2"
 
 \header {
- title = "Danzas Españolas No. 2, Oriental"
- subtitle = \markup { \smaller "Arranged for Guitar Duo" }
- composer = "Enrique Granados" % d.1916
- arranger = "Arr: Dennis Burns"
- style = "Romantic"
- date = "1890"
- source = "Barcelona: Casa Dostesio, n.d. (IMSLP01200)"
- mytagline = ##f
+  title = "Danzas Españolas No. 2, Oriental"
+  subtitle = \markup { \smaller "Arranged for Guitar Duo" }
+  composer = "Enrique Granados" % d.1916
+  arranger = "Arr: Dennis Burns"
+  style = "Romantic"
+  date = "1890"
+  source = "Barcelona: Casa Dostesio, n.d. (IMSLP01200)"
+  mytagline = ##f
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson & Dennis Burns"
- maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
- license = "CC-BY-SA-4.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson & Dennis Burns"
+  maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
+  license = "CC-BY-SA-4.0"
 
- mutopiacomposer = "GranadosE"
- mutopiatitle = "Danzas Españolas No. 2, Oriental"
- mutopiaopus = "Op. 37"
- mutopiadate = "1890"
- mutopiasource = "Barcelona: Casa Dostesio, n.d."
- mutopiainstrument = "2 Guitars"
+  mutopiacomposer = "GranadosE"
+  mutopiatitle = "Danzas Españolas No. 2, Oriental"
+  mutopiaopus = "Op. 37"
+  mutopiadate = "1890"
+  mutopiasource = "Barcelona: Casa Dostesio, n.d."
+  mutopiainstrument = "2 Guitars"
 
- footer = "Mutopia-2017/10/27-2200"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " ©" 2017 ""by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License" " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/10/27-2200"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " ©" 2017 ""by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License" " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper{
@@ -38,7 +38,8 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #3 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
@@ -214,7 +215,7 @@ onOneString =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup  { \circle \number #strA }
+     \markup  { \circle \number #strA }
    #})
 onTwoStrings =
 #(define-music-function (parser location strA strB) (string? string?)
@@ -226,7 +227,7 @@ onTwoStrings =
      \override TextSpanner.font-size = #-5
      \override TextSpanner.bound-details.left.stencil-align-dir-y = #CENTER
      \override TextSpanner.bound-details.left.text =
-       \markup \concat { \circle \number #strA \circle \number #strB }
+     \markup \concat { \circle \number #strA \circle \number #strB }
    #})
 noStrings = \stopTextSpan
 
@@ -235,11 +236,11 @@ lvib = \markup { \smaller \italic "laissez vibrer ..." }
 lv = \laissezVibrer
 lvDown = \override LaissezVibrerTie.direction = #DOWN
 lvExtent = #(define-music-function (parser location further) (number?) #{
-     % from lilypond-user Nick Payne
-     \override LaissezVibrerTie.X-extent = #'(0 . 0)
-     \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
-     \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
-#})
+  % from lilypond-user Nick Payne
+  \override LaissezVibrerTie.X-extent = #'(0 . 0)
+  \override LaissezVibrerTie.details.note-head-gap = #(/ further -2)
+  \override LaissezVibrerTie.extra-offset = #(cons (/ further 2) 0)
+              #})
 
 % standard rehearsal marks
 markBox = \set Score.markFormatter = #format-mark-box-alphabet
@@ -296,12 +297,14 @@ upperVoice = \transpose c c' {
     \set glissandoMap = #'((0 . 0))
     <c'' a'>\pVIII\gl <b' g'-2>4\pVII)\stopTextSpan | %5
     #(define afterGraceFraction (cons 15 16))
-    << {
-      r4 \afterGrace <g'-1>2\pIII\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %6
-       } \\ {
-      \fingerLeft
-      r4 <b-0>2
-    } >>
+    <<
+      {
+        r4 \afterGrace <g'-1>2\pIII\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %6
+      } \\ {
+        \fingerLeft
+        r4 <b-0>2
+      }
+    >>
     \ap { <c'-1\3>16\pV }
     \set glissandoMap = #'((1 . 1))
     <a'-2 f'-3>4\gl\startTextSpan
@@ -342,12 +345,14 @@ upperVoice = \transpose c c' {
   <d'' b'>\pX)\gl <d'' b'>8(\gl
   \set glissandoMap = #'((0 . 0))
   <c'' a'>\pVIII\gl <b' g'-2>4\stopTextSpan\pVII) | %21
-  << {
-    r4 \afterGrace <g'-1>2\<\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %22
-     } \\ {
-       \fingerLeft
-       r4 <b-0>2
-  } >>
+  <<
+    {
+      r4 \afterGrace <g'-1>2\<\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %22
+    } \\ {
+      \fingerLeft
+      r4 <b-0>2
+    }
+  >>
   \set glissandoMap = #'((0 . 0))
   <a'-1 f'-2>4\startTextSpan\pV\gl\!
   <c'' a'-3>\pVIII(\gl
@@ -384,12 +389,14 @@ upperVoice = \transpose c c' {
   \set glissandoMap = #'((0 . 0))
   <c' a>\stopTextSpan\pI
   \onTwoStrings "3" "4" <b-2 g-3>4~\startTextSpan)\pIII | %38
-  << {
-    <b g>4\stopTextSpan \afterGrace <g'-1>2\pIII\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %39
-     } \\ {
-       \fingerLeft
-       r4 <b-0>2
-  } >>
+  <<
+    {
+      <b g>4\stopTextSpan \afterGrace <g'-1>2\pIII\startTrillSpan( { <f'-4\2>16\stopTrillSpan g') } | %39
+    } \\ {
+      \fingerLeft
+      r4 <b-0>2
+    }
+  >>
   \onTwoStrings "2" "3"
   <a-1 f-2>4\startTextSpan\pII\gl( <c' a-3>4\pV\gl
   \set glissandoMap = #'()
@@ -402,19 +409,22 @@ upperVoice = \transpose c c' {
   <e c>2. | %43
 
   \mrk
-  << { \headHarmonic
-       a4^\arh( c' b | %44
-       a4) b( g | %45
-       e2.\fe) | %46
-       \markFine
-       e'2.\fe\pp | %47
-       \headRevert
-     } \\ {
-       d2.~_\rit | %44
-       d2. | %45
-       c2. | %46
-       e2. | %47
-  } >>
+  <<
+    {
+      \headHarmonic
+      a4^\arh( c' b | %44
+      a4) b( g | %45
+      e2.\fe) | %46
+      \markFine
+      e'2.\fe\pp | %47
+      \headRevert
+    } \\ {
+      d2.~_\rit | %44
+      d2. | %45
+      c2. | %46
+      e2. | %47
+    }
+  >>
   \bar "|."
 
   \time 6/8
@@ -442,21 +452,23 @@ upperVoice = \transpose c c' {
   \stringRight
 
   \mrk
-  << {
-    <a,-0>16(\pVIII <e'-3> <c''-2 a'-4> e' <c'' a'> e') <c'' a'>( e' <c''> <f'-3> <d''-4> <d'-1>) | %61
-    <a,-0>16(\bpVII <e'-3> <b'-1 g'-2> e' <b' g'> e') <b' g'>( <d'-1> <b' g'> <e'-3> <b' g'> <c'-4>) | %62
-    <a,-0>16(\pIV <d'-4> <a'-2 f'-3> d' <a' f'> d') <a' f'>( <c'-1> <a' f'> <d'-4> <a' f'> <b-1>) | %63
-    <a,-0>16(\ppIV <c'-2> <a'-4 e'-3> c' <a' e'> c') <a' e'>( <b-1> <a' e'> <c'-2> <a' e'>\pII <a-1>) | %64
-    <e,>16(\pVIII <e'-2> <c''-1 a'-3> e' <d''-4 gis'-3>_\red e') <d'' fis'-1>( e' <d'' gis'-3> <e'> <d''> <e'>) | %65
-    <a,>16( <e'-2> <c''-1 a'-3> e' <c'' a'> e') <c'' a'>( e' <c'' a'> e' <c'' a'> e') | %66
-  } \\ {
-    a,4. s16 e'8 f'8 d'16 | %61
-    a,4. s16 d'8 e'8 c'16 | %62
-    a,4. s16 c'8 d'8 <b>16 | %63
-    a,4. s16 b8 c'8 a16 | %64
-    e,2. | %65
-    a,2. | %66
-  } >>
+  <<
+    {
+      <a,-0>16(\pVIII <e'-3> <c''-2 a'-4> e' <c'' a'> e') <c'' a'>( e' <c''> <f'-3> <d''-4> <d'-1>) | %61
+      <a,-0>16(\bpVII <e'-3> <b'-1 g'-2> e' <b' g'> e') <b' g'>( <d'-1> <b' g'> <e'-3> <b' g'> <c'-4>) | %62
+      <a,-0>16(\pIV <d'-4> <a'-2 f'-3> d' <a' f'> d') <a' f'>( <c'-1> <a' f'> <d'-4> <a' f'> <b-1>) | %63
+      <a,-0>16(\ppIV <c'-2> <a'-4 e'-3> c' <a' e'> c') <a' e'>( <b-1> <a' e'> <c'-2> <a' e'>\pII <a-1>) | %64
+      <e,>16(\pVIII <e'-2> <c''-1 a'-3> e' <d''-4 gis'-3>_\red e') <d'' fis'-1>( e' <d'' gis'-3> <e'> <d''> <e'>) | %65
+      <a,>16( <e'-2> <c''-1 a'-3> e' <c'' a'> e') <c'' a'>( e' <c'' a'> e' <c'' a'> e') | %66
+    } \\ {
+      a,4. s16 e'8 f'8 d'16 | %61
+      a,4. s16 d'8 e'8 c'16 | %62
+      a,4. s16 c'8 d'8 <b>16 | %63
+      a,4. s16 b8 c'8 a16 | %64
+      e,2. | %65
+      a,2. | %66
+    }
+  >>
   \bar "||"
 
   \time 3/4
@@ -469,9 +481,9 @@ upperVoice = \transpose c c' {
   \bar"|."
 }
 
-  %<< {
-  %} \\ {
-  %} >>
+%<< {
+%} \\ {
+%} >>
 
 
 
@@ -541,73 +553,80 @@ lowerVoice = \transpose c c' {
   a,8( b, a, b, a, g,) | %42
   f,8( g, f, g, f, e,) | %43
 
-  << { \headHarmonic
-       f4_\arh( a g | %44
-       f4) g( b, | %45
-       \headRevert
-       a,2.\fe) | %46
-       \headHarmonic
-       c'2.\fe | %47
-       \headRevert
-     } \\ {
-       s2. | %44
-       s2. | %45
-       a,2. | %46
-       a,2. | %47
-  } >>
+  <<
+    {
+      \headHarmonic
+      f4_\arh( a g | %44
+      f4) g( b, | %45
+      \headRevert
+      a,2.\fe) | %46
+      \headHarmonic
+      c'2.\fe | %47
+      \headRevert
+    } \\ {
+      s2. | %44
+      s2. | %45
+      a,2. | %46
+      a,2. | %47
+    }
+  >>
 
 
   \time 6/8
-  << {
-    \fingerLeft
-    a,16\pI( e <c' a> e <c' a> e <c' a> e <c' a> e <c' a> e) | %48
-    a,16( e <c' a> e <c' a> e) <c' a>( e <c'> f <d'> d) | %49
-    a,16( e <b g> e <b g> e) <b g>( d <b g> e <b g> c) | %50
-    <a,-0>16(\pII <d-4> <a-1 f-2> d <a f> d) <a f>( <c-3> <a f> <d-4> <a f>\bpII b,) | %51
-    <a,-4>16(\BpII <c-2> <a-1 e-1> c <a e> c) <a e>( <b,-1> <a e> <c> <a e> a,) | %52
-    a,16\pI( e <d' a> e <d' gis> e <d' f> e <d' gis> e <d'> e) | %53
-    a,16( e <c' a> e <c' a> e <c' a> e <c' a> e <c' a> e) | %54
-    a,16( e <c' a> e <c' a> e) <c' a>( e <e' c'> g <c' a> fis) | %55
-    a,16\BpIV( dis <b fis> dis <b fis> dis) <b fis>( dis <b fis> cis <b fis> dis) | %56
-    a,16(\pI e <c' a> e <c' a> e) <e' c'>( g <c' a> fis <dis' a> dis) | %57
-    <a,-0>16(\pII f <d' a> f <e' a> e) <e' a>( e <dis' fis> e <dis' a> e) | %58
-    e,16(\pII e <d' b> e <d' a> e <d' gis>\pI e <d' gis> e <d'> e) | %59
-    a,16( e <c' a> e <c' a> e <c' a>^\dim e <c' a> e <c' a> e) | %60
-  } \\ {
-    a,2. | %48
-    a,4. s16 e8 f8 d16 | %49
-    a,4. s16 d8 e8 c16 | %50
-    a,4. s16 c8 d8 <b,-1>16 | %51
-    a,4. s16 b,8 c8 a,16 | %52
-    a,2. | %53
-    a,2. | %54
-    a,4. s16 e8 g8 fis16 | %55
-    a,4. s16 dis8 cis8 dis16 | %56
-    a,4. s16 g8 fis8 dis16 | %57
-    a,4. s16 e8 e8 e16 | %58
-    e,2. | %59
-    a,2. | %60
-  } \\ {
-  } \\ {
-    s2. * 12 | %48-59
-    \onOneString "4"
-    s4. s4 s16 \once \hideNotes e\gl\startTextSpan | % use voice 4 to start glissando
-  } >>
+  <<
+    {
+      \fingerLeft
+      a,16\pI( e <c' a> e <c' a> e <c' a> e <c' a> e <c' a> e) | %48
+      a,16( e <c' a> e <c' a> e) <c' a>( e <c'> f <d'> d) | %49
+      a,16( e <b g> e <b g> e) <b g>( d <b g> e <b g> c) | %50
+      <a,-0>16(\pII <d-4> <a-1 f-2> d <a f> d) <a f>( <c-3> <a f> <d-4> <a f>\bpII b,) | %51
+      <a,-4>16(\BpII <c-2> <a-1 e-1> c <a e> c) <a e>( <b,-1> <a e> <c> <a e> a,) | %52
+      a,16\pI( e <d' a> e <d' gis> e <d' f> e <d' gis> e <d'> e) | %53
+      a,16( e <c' a> e <c' a> e <c' a> e <c' a> e <c' a> e) | %54
+      a,16( e <c' a> e <c' a> e) <c' a>( e <e' c'> g <c' a> fis) | %55
+      a,16\BpIV( dis <b fis> dis <b fis> dis) <b fis>( dis <b fis> cis <b fis> dis) | %56
+      a,16(\pI e <c' a> e <c' a> e) <e' c'>( g <c' a> fis <dis' a> dis) | %57
+      <a,-0>16(\pII f <d' a> f <e' a> e) <e' a>( e <dis' fis> e <dis' a> e) | %58
+      e,16(\pII e <d' b> e <d' a> e <d' gis>\pI e <d' gis> e <d'> e) | %59
+      a,16( e <c' a> e <c' a> e <c' a>^\dim e <c' a> e <c' a> e) | %60
+    } \\ {
+      a,2. | %48
+      a,4. s16 e8 f8 d16 | %49
+      a,4. s16 d8 e8 c16 | %50
+      a,4. s16 c8 d8 <b,-1>16 | %51
+      a,4. s16 b,8 c8 a,16 | %52
+      a,2. | %53
+      a,2. | %54
+      a,4. s16 e8 g8 fis16 | %55
+      a,4. s16 dis8 cis8 dis16 | %56
+      a,4. s16 g8 fis8 dis16 | %57
+      a,4. s16 e8 e8 e16 | %58
+      e,2. | %59
+      a,2. | %60
+    } \\ {
+    } \\ {
+      s2. * 12 | %48-59
+      \onOneString "4"
+      s4. s4 s16 \once \hideNotes e\gl\startTextSpan | % use voice 4 to start glissando
+    }
+  >>
 
-  << {
-  } \\ {
-    s2. %61
-    \onOneString "5"
-    <g-2>4\startTextSpan
-  } \\ {
-  } \\ {
-    \fingerLeft
-    \stringRight
-    <c'-2>4\pIX % use voice 4 to complete glissando
-    c'8^>~ c'8([ \ap { \stemUp <b-1>32 <c'-2> <d'-4> \stemDown } c'8 b]\stopTextSpan | %61
-    \once \hideNotes g4) % and to terminate the slur
-  } >>
-   \ap { <f-2>16\pVII } <g-2>8^>~ g4.\pIX | %62
+  <<
+    {
+    } \\ {
+      s2. %61
+      \onOneString "5"
+      <g-2>4\startTextSpan
+    } \\ {
+    } \\ {
+      \fingerLeft
+      \stringRight
+      <c'-2>4\pIX % use voice 4 to complete glissando
+      c'8^>~ c'8([ \ap { \stemUp <b-1>32 <c'-2> <d'-4> \stemDown } c'8 b]\stopTextSpan | %61
+      \once \hideNotes g4) % and to terminate the slur
+    }
+  >>
+  \ap { <f-2>16\pVII } <g-2>8^>~ g4.\pIX | %62
   <f-2>8\stopTextSpan\pVII(
   \onOneString "4"
   <a-1>\startTextSpan \ap { <g-2>16\pIV } <a-2>8^>~ a\pVI[
@@ -630,13 +649,13 @@ lowerVoice = \transpose c c' {
       \clef "treble"
       \time 3/4
       \context Voice = "1" { \voiceOne \upperVoice }
-     >>
+    >>
     \context Staff = "dn" \with { instrumentName = \lowerInstrument } <<
       \set Staff.midiInstrument = #"acoustic grand"
       \clef "treble"
       \time 3/4
       \context Voice = "2" { \voiceTwo \lowerVoice }
-     >>
+    >>
   >>
   \layout { \set Score.tempoHideNote = ##t }
   \midi {

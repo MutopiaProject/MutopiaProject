@@ -39,8 +39,10 @@ SgMaFlautoI = \relative c'' {
   R1 * 6/8 * 15
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMaClarinettoI" #DOWN {s4 * 0 -\tweak #'extra-offset #'(9 . -1)
-    ^\markup { \fontsize #-3 "Clarinetti"} R1 * 6/8 * 4}
+  \cueDuring #"scoreSgMaClarinettoI" #DOWN {
+    s4 * 0 -\tweak #'extra-offset #'(9 . -1)
+    ^\markup { \fontsize #-3 "Clarinetti"} R1 * 6/8 * 4
+  }
   \oneMMRNumberOn
 
   d8 ( \mp f16 d a'8 ) r4 r8
@@ -375,7 +377,8 @@ SgMaFlautoI = \relative c'' {
 
   \mark \default    % Mark Q - mesure 301
 
-  \tag #'quoteCornoI {  % appel par citation
+  \tag #'quoteCornoI {
+    % appel par citation
     f,8 ( -\tweak #'stencil ##f \p cis d e f bes )
     d ( \> a bes d f gis ) \!
   }

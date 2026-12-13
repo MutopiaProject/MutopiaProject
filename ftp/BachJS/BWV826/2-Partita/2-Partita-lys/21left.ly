@@ -4,7 +4,7 @@
 \version "2.7.40"
 
 <g g,>8 r r4 r |
-r2. r 
+r2. r
 \clef treble
 r8 c16 d ef8 f g af |
 bf16 af g af bf8 c df g, |
@@ -70,11 +70,11 @@ bf16 af g f ef bf' f ef df bf' ef, df
 c bf af bf c8 d e f
 g16 f e d c g' d c bf g' c, bf
 af f' af, g f c' df g, a ef' f b, |
-c16 f ef d c g' af d, ef b' c f, 
+c16 f ef d c g' af d, ef b' c f,
 
 %%%% Left Hand measure 80
 g8 g, \clef treble r16 a'' b c b8 a |
-g8 g, r16 ef' f g f8 ef 
+g8 g, r16 ef' f g f8 ef
 d8 g, \clef bass r16 a b c b8 a |
 g8 g, \clef treble r8 g''16 f ef d c b |
 c8 \clef bass c,16[ d] ef8 f g af

@@ -6,8 +6,8 @@ global = \includeNotes #"global"
     \set Score.skipBars = ##t
     \keepWithTag #'partBoth \global
     \clef alto
-    \includeNotes #"viola" 
+    \includeNotes #"viola"
   >>
   \header { opus = "Aria. Tolomeo: Sì, spietata, il tuo rigore" }
-  \layout { indent = \smallindent } 
+  \layout { indent = \smallindent }
 }

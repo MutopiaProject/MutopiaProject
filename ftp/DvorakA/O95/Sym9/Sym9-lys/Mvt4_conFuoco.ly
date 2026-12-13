@@ -7,7 +7,7 @@
   ragged-last-bottom = ##f
   page-limit-inter-system-space = ##t
   system-separator-markup = \slashSeparator
-%  #(define page-breaking ly:minimal-breaking)
+  %  #(define page-breaking ly:minimal-breaking)
 }
 \include "header.ily"
 % Included files define one variable for each part

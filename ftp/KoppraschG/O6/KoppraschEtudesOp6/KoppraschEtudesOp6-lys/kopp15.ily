@@ -37,4 +37,3 @@ koppFifteen = \relative c''
     c8.( g32 e) c,4 r8
   }
 }
-

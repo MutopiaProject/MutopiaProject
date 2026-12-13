@@ -58,4 +58,3 @@ koppThirtyOne = \relative c'
   c-. c,( b c) c,4 r | \bar "|."
 
 }
-

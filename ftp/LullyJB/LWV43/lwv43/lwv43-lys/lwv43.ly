@@ -2,7 +2,7 @@
 \header {
   title = \markup \center-align { "Le Bourgeois" Gentilhomme }
   %%subtitle = "Comédie Ballet"
-  
+
   composer = "Jean Baptiste Lully"
   poet = "Molière"
   opus = "LWV 43"
@@ -11,8 +11,8 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
-      Jean-Baptiste Lully (1632-1687), 
+    \wordwrap {
+      Jean-Baptiste Lully (1632-1687),
       \italic {Le bourgeois gentilhomme} \hspace #-1 , comédie-ballet,
       donné par le Roy a toutte sa Cour dans le chasteau de Chambord
       au mois d'octobre 1670. [Partition musicale et texte manuscrits] ;
@@ -21,10 +21,10 @@
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF38831370.htm"
     }
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       Molière,
       \italic {Le bourgeois gentilhomme} : comédie-balet [sic] faite à
-      Chambort, pour le divertissement du Roy. Reproduction : Num. BNF 
+      Chambort, pour le divertissement du Roy. Reproduction : Num. BNF
       de l'éd. de, Paris : P. Le Monnier, 1671.
       \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37286296.htm"
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37286296.htm"
@@ -41,35 +41,35 @@
 
 \markup \fill-line {
   \null
-  \center-align { 
+  \center-align {
     \null
     \vspace #17
     \fontsize #6 \fill-line { \null ACTEURS. \null }
     \vspace #3
     \fill-line {
       \null
-       \override #'(linewidth . 50) \column {
-         \line { Monsieur Jourdain, bourgeois, }
-         \line { Madame Jourdain, sa femme, }
-         \line { Lucile, fille de Monsieur Jourdain, }
-         \line { Nicole, servante, }
-         \line { Cléonte, amoureux de Lucile, }
-         \line { Covielle, valet de Cléonte, }
-         \line { Dorante, compte, amant de Dorimène, }
-         \line { Dorimène, marquise, }
-         \line { Maître de musique, }
-         \line { Élève du maître de musique, }
-         \line { Maître à danser, }
-         \line { Maître d'armes, }
-         \line { Maître de philosophie, }
-         \line { Maître tailleur, }
-         \line { Garçon tailleur, }
-         \line { Deux laquais, }
-         \line { Plusieurs musiciens, musiciennes, joueurs d'instruments, }
-         \line { danseurs, cuisiniers, garçons tailleurs, }
-         \line { et autres personnages des intermèdes et du ballet. }
-       }
-      \null 
+      \override #'(linewidth . 50) \column {
+        \line { Monsieur Jourdain, bourgeois, }
+        \line { Madame Jourdain, sa femme, }
+        \line { Lucile, fille de Monsieur Jourdain, }
+        \line { Nicole, servante, }
+        \line { Cléonte, amoureux de Lucile, }
+        \line { Covielle, valet de Cléonte, }
+        \line { Dorante, compte, amant de Dorimène, }
+        \line { Dorimène, marquise, }
+        \line { Maître de musique, }
+        \line { Élève du maître de musique, }
+        \line { Maître à danser, }
+        \line { Maître d'armes, }
+        \line { Maître de philosophie, }
+        \line { Maître tailleur, }
+        \line { Garçon tailleur, }
+        \line { Deux laquais, }
+        \line { Plusieurs musiciens, musiciennes, joueurs d'instruments, }
+        \line { danseurs, cuisiniers, garçons tailleurs, }
+        \line { et autres personnages des intermèdes et du ballet. }
+      }
+      \null
     }
     \vspace #2
     \italic \fill-line {\null \line { La scène est à Paris. } \null }

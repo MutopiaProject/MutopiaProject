@@ -126,141 +126,187 @@
 \book {
   \header {  instrument = "Horn III" }
   %%{L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \hornIIImL \conductormL >>
-    \header { piece = \markup {
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-    \layout { system-count = 5 }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \hornIIImL \conductormL >>
+      \header {
+        piece = \markup {
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+      \layout { system-count = 5 }
+    }
+  } %}
   %%{S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \hornIIImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \hornIIImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \hornIIImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \hornIIImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
   %%{A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \hornIIImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \hornIIImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
 }
 #(define output-suffix "Horn4")
 #(define output-count 0)
 \book {
   \header { instrument = "Horn IV" }
   %%{L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \hornIVmL \conductormL >>
-    \header { piece = \markup {
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-    \layout { system-count = 5 }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \hornIVmL \conductormL >>
+      \header {
+        piece = \markup {
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+      \layout { system-count = 5 }
+    }
+  } %}
   %%{S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \hornIVmS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \hornIVmS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \hornIVmF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \hornIVmF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
   %%{A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \hornIVmA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \hornIVmA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
 }
 #(define output-suffix "Trumpet1")
 #(define output-count 0)
 \book {
   \header { instrument = "Trumpet I" }
   %%{L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \trumpetImL \conductormL >>
-    \header { piece = \markup {
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-    \layout { system-count = 5 }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \trumpetImL \conductormL >>
+      \header {
+        piece = \markup {
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+      \layout { system-count = 5 }
+    }
+  } %}
   %%{S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt
-    \new Staff << \trumpetImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt
+      \new Staff << \trumpetImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \trumpetImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \trumpetImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
   %%{A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \trumpetImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \trumpetImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
 }
 #(define output-suffix "Trumpet2")
 #(define output-count 0)
 \book {
   \header { instrument = "Trumpet II" }
   %%{L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \trumpetIImL \conductormL >>
-    \header { piece = \markup {
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-    \layout { system-count = 5 }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \trumpetIImL \conductormL >>
+      \header {
+        piece = \markup {
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+      \layout { system-count = 5 }
+    }
+  } %}
   %%{S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \removeWithTag #'alt \new Staff
-    << \trumpetIImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \removeWithTag #'alt \new Staff
+      << \trumpetIImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \trumpetIImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \trumpetIImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
   %%{A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \trumpetIImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \trumpetIImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
 }
 #(define output-suffix "AltoTrombone")
 #(define output-count 0)
 \book {
   \header { instrument = "Alto Trombone" }
   %%{A
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \tromboneImA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \tromboneImA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
   %%{L
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \tromboneImL \conductormL >>
-    \header { piece = \markup\huge"Movement II" }
-    \layout { system-count = 5 }
-  } \markup\huge{"Movement III Tacet"} } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \tromboneImL \conductormL >>
+      \header { piece = \markup\huge"Movement II" }
+      \layout { system-count = 5 }
+    } \markup\huge{"Movement III Tacet"}
+  } %}
   %%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \tromboneImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \tromboneImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "TenorTrombone")
 #(define output-count 0)
@@ -287,23 +333,31 @@
 #(define output-count 0)
 \book {
   \header { instrument = "Bass Trombone & Tuba" }
-  %%%{L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \bassTrombonemL \conductormL >>
-    \header { piece = \markup{
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-    \layout { system-count = 5 }
-  } \markup\huge{"Movement III Tacet"} } %}
-  %%%{F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \bassTrombonemF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
-  %%%{A
-  \bookpart { \paper { bookTitleMarkup = "" } \label #'mA \score {
-    \keepWithTag #'part \new Staff << \bassTrombonemA \conductormA >>
-    \header { piece = \markup\huge"Movement I" }
-  } } %}
+%%%{L
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \bassTrombonemL \conductormL >>
+      \header {
+        piece = \markup{
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+      \layout { system-count = 5 }
+    } \markup\huge{"Movement III Tacet"}
+  } %}
+%%%{F
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \bassTrombonemF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
+%%%{A
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \label #'mA \score {
+      \keepWithTag #'part \new Staff << \bassTrombonemA \conductormA >>
+      \header { piece = \markup\huge"Movement I" }
+    }
+  } %}
 }

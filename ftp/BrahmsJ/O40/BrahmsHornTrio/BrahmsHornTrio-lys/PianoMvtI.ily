@@ -10,10 +10,13 @@ funkyPart = \relative c'
 
   \clef treble
   <<
-    {\times 2/3 {
-      \revert Rest #'direction
-      \revert MultiMeasureRest #'staff-position r8
-      bes''8 \tieNeutral <f bes, aes>~} <f bes, aes>4}
+    {
+      \times 2/3 {
+        \revert Rest #'direction
+        \revert MultiMeasureRest #'staff-position r8
+        bes''8 \tieNeutral <f bes, aes>~
+      } <f bes, aes>4
+    }
     \\
     {\times 2/3 {s8 \tieUp bes4~} \stemUp bes4}
   >> |
@@ -84,12 +87,14 @@ funkyPart = \relative c'
     \tupletTransparent
     {\times 2/3 {d8 <bes f>~} <bes f>4}
   >> |
-  \repeat unfold 4 { r8*2/3 <<
-    {\times 2/3 {ees4~} ees4}
-    \\
-    \tupletTransparent
-    {\times 2/3 {ees8 ees,~} ees4}
-  >> |}
+  \repeat unfold 4 {
+    r8*2/3 <<
+      {\times 2/3 {ees4~} ees4}
+      \\
+      \tupletTransparent
+      {\times 2/3 {ees8 ees,~} ees4}
+    >> |
+  }
 }
 
 pianoRightMvtI = \relative c''
@@ -190,15 +195,17 @@ pianoRightMvtI = \relative c''
   <ees' f,>( \repeat unfold 3 {<d aes> <ees f,>} <d aes> <ees f,>) |
   <d fis,>( \repeat unfold 3 {<cis a> <d fis,>} <cis a> <d fis,>) |
   <cis a>( <bis fis> <cis a> <c fis,>[ <b g>])
-    <c' a c,>( <d b d,> <ees c ees,> <f d f,>) |
+  <c' a c,>( <d b d,> <ees c ees,> <f d f,>) |
   <g ees g,>4-. r8 <fis d fis,>4-. r8 r4. |
   r4. r4 << {cis,8~( cis4 d8)} \\ {r8 <a fis>4.} >> |
   << e'4. \\ <a, fis>4. >> r4 << {cis8~( cis4 d8)} \\ {r8 <bes g>4.} >> |
   << f' \\ <ces f,> >> r4 << {d8~( d4 ees8)} \\ {r8 <bes g>4.} >> |
-  << {aes'2.( g4.~ | g4. fis4)}
+  <<
+    {aes'2.( g4.~ | g4. fis4)}
     \\
-    {<d b aes>2.( <c g>4.~ | <ees g,> <a, fis>4)} >>
-    r8 fis8( <a a,> fis |
+    {<d b aes>2.( <c g>4.~ | <ees g,> <a, fis>4)}
+  >>
+  r8 fis8( <a a,> fis |
 
   %D
   \repeat unfold 3 {<a a,> <fis ees>} <g g,> <d bes> <g g,>) |
@@ -222,8 +229,8 @@ pianoRightMvtI = \relative c''
   <bes' bes,>8( <aes f> \repeat unfold 3 {<bes bes,> <aes f>} <bes bes,>) |
   R4.*3 |
   \times 3/2 {<bes, bes,>8( <aes f>}
-    \times 3/2 {<bes bes,> <aes f>}
-    \times 3/2 {<bes bes,> <aes f>)} |
+  \times 3/2 {<bes bes,> <aes f>}
+  \times 3/2 {<bes bes,> <aes f>)} |
 
   %2/4 Tempo I
   \key ees \major
@@ -291,8 +298,8 @@ pianoRightMvtI = \relative c''
   <des' des,>8( <ces aes> <des des,> <ces aes> <des des,> <ces aes> <des des,> <ces aes> <des des,>) |
   R4.*3 |
   \times 3/2 {<des, des,>8( <ces aes>}
-    \times 3/2 {<des des,> <ces aes>}
-    \times 3/2 {<des des,> <ces aes>)} |
+  \times 3/2 {<des des,> <ces aes>}
+  \times 3/2 {<des des,> <ces aes>)} |
 
   %2/4
   \key ges \major
@@ -501,7 +508,7 @@ pianoLeftMvtI = \relative c
   <ees' f,>8( \repeat unfold 3 {<d aes> <ees f,>} <d aes> <ees f,>) |
   <d fis,>( \repeat unfold 3 {<cis a> <d fis,>} <cis a> <d fis,>) |
   <cis a>( <bis fis> <cis a> <c fis,>[ <b g>])
-    <f f,> <f f,>( <ees ees,> <d d,>) |
+  <f f,> <f f,>( <ees ees,> <d d,>) |
   <c c,>4-. r8 <d a d,>4-. r8 r4. |
   R4.*3 |
   c4. r bes |
@@ -709,4 +716,3 @@ pianoLeftMvtI = \relative c
   r <g' ees bes g> |
   r <ees,, ees,> \fermata |
 }
-

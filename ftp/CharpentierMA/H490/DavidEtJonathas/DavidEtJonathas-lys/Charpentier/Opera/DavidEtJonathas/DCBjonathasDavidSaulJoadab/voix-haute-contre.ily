@@ -28,4 +28,4 @@ mi'2 r4 |
 R2. |
 r2 la'8 sol' |
 fa'4. sol'8 sol'4 |
-fa'2. ~ fa'4. 
+fa'2. ~ fa'4.

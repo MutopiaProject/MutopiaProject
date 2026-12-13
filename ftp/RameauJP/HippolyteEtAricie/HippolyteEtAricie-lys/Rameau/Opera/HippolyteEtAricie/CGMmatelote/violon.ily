@@ -18,4 +18,4 @@ r4 re'' fad' r |
 R1 |
 r4 sol' sol r |
 R1 |
-r4 sol' sol 
+r4 sol' sol

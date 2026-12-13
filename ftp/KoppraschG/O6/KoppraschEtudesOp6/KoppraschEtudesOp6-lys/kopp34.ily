@@ -48,4 +48,3 @@ koppThirtyFour = \relative c'
   f-. d'-. f( d) e( c) d( b) c( a) d( b) c( a) b( e,) |
   a2. \bar "|."
 }
-

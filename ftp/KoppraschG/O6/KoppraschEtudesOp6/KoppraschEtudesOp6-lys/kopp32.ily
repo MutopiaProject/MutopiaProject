@@ -77,4 +77,3 @@ koppThirtyTwo = \relative c
   \time 4/4
   << \high \low >>
 }
-

@@ -9,23 +9,23 @@ fluteOneMvtII = \relative c''''
   \partial 8 r8 |
   R2*44 |
 
-  g4(\p\< d8 f\! |        
-  ees4\> d8 c) |        
-  b\! r r4 |        
-  R2*2 |        
-  r8 g g(\sf c) |        
-  c\p r r4 |        
-  R2 |        
+  g4(\p\< d8 f\! |
+  ees4\> d8 c) |
+  b\! r r4 |
+  R2*2 |
+  r8 g g(\sf c) |
+  c\p r r4 |
+  R2 |
   \override DynamicTextSpanner #'dash-period = #-1.0
   \crescTextCresc
-  f4\< ees32[( d16.) c32( b16.]) |        
-  c8-.\f c-. r4 |        
+  f4\< ees32[( d16.) c32( b16.]) |
+  c8-.\f c-. r4 |
   \crescHairpin
-  r8 g'4(\< f16.\> d32) |        
-  c8\p r r4 |        
+  r8 g'4(\< f16.\> d32) |
+  c8\p r r4 |
   R2*3 |
-  d4\f d8.. d32 |        
-  ees4.(\sf\> d16 c) |        
+  d4\f d8.. d32 |
+  ees4.(\sf\> d16 c) |
   c4(\p b) |
   c8 r r4 |
   ees4( d8.. c32) |
@@ -64,8 +64,8 @@ fluteOneMvtII = \relative c''''
   \times 2/3 {r16 e,-. g-.} \times 2/3 {c-. e-. g-.} \times 2/3 {r d,-. g-.} \times 2/3 {b-. d-. g-.} |
   \times 2/3 {r16 g,-. c-.} \times 2/3 {e-. g-. gis-.} a16( f e d) |
   c8\f
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    e4(\semprePiuF g8) |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  e4(\semprePiuF g8) |
   g4. f16.( d32) |
   c4.\ff e8-.\sf |
   c4. e8-.\sf |
@@ -160,4 +160,3 @@ fluteOneMvtII = \relative c''''
   R2*9 |
   r4.\fermata
 }
-

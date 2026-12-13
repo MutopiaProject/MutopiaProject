@@ -18,7 +18,7 @@ melody = \relative f' {
       c8 f, e f |
       as[( g]) r c |
 
-% 10
+      % 10
       b c des8. bes16 |
       bes[( as]) g8 r c |
       b c des8. bes16 |
@@ -30,7 +30,7 @@ melody = \relative f' {
       c8 bes r4 |
       r8 des c e, |
 
-% 20
+      % 20
       f4 r |
       R2*2 |
       r4 r8
@@ -75,7 +75,7 @@ melody = \relative f' {
   f8 es16 es ges4-\fermata |
   r16 a, bes c des![( es]) es f |
   f[( es]) des[( c]) c[( bes]) as[( g]) |
-  as4 r8 
+  as4 r8
 
   as |
   es'8. es,16 es8. es16 |
@@ -127,6 +127,6 @@ melody = \relative f' {
   \appoggiatura des c4. e,8 |
   f4 r |
   R2
-  
+
   \bar "|."
 }

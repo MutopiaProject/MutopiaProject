@@ -4,7 +4,7 @@ IBasso =  \relative c' {
   \clef "bass"
   \key bes\major
   \time 4/4
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
 
   %page 2
   %page 20
@@ -36,4 +36,3 @@ IBasso =  \relative c' {
   r2 bes'8 bes, bes bes | f' f f f bes, bes bes bes | f f f f bes r bes r |
   r d es f g r bes, r | r d es f bes,4 r | bes8 bes16 bes bes8 bes bes4 r^\fermata \bar "|."
 }
-

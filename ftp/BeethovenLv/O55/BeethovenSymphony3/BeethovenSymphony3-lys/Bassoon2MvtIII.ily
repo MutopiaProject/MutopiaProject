@@ -7,7 +7,7 @@ bassoonTwoMvtIII = \relative c
   \key ees \major
   \clef bass
   \partial 4 r4 |
-  R2.*30 | 
+  R2.*30 |
   \repeat volta 2
   {
     R2.*28 |
@@ -44,7 +44,7 @@ bassoonTwoMvtIII = \relative c
     aes,-. aes'-. aes,-. |
     g'-. g,-. g'-. |
     aes,-. f'-. aes,-. |
-    bes-. g'-. bes,-. | 
+    bes-. g'-. bes,-. |
     bes'-. bes,-. bes'-. |
     ees, r r |
     R2.*3 |
@@ -69,7 +69,7 @@ bassoonTwoMvtIII = \relative c
     g-. r r |
     aes4 r r |
     f r r |
-    bes r r | 
+    bes r r |
     g r r |
     c r r |
     aes r r |
@@ -85,10 +85,10 @@ bassoonTwoMvtIII = \relative c
     bes\ff f' d |
     bes d' bes |
     bes, f'' d |
-    bes c d |  
+    bes c d |
   }
   \alternative
-  { 
+  {
     {
       ees\f r r |
       bes,\f r r |
@@ -108,7 +108,7 @@ bassoonTwoMvtIII = \relative c
   R2.*14 |
   r4 c'\p bes |
   ees, r r |
-  R2.*16 | 
+  R2.*16 |
   \repeat volta 2
   {
     R2. |
@@ -124,7 +124,7 @@ bassoonTwoMvtIII = \relative c
   \alternative
   {
     { R2.*6 |}
-    { R2.*1 |}  
+    { R2.*1 |}
   }
   R2.*61
   \once \override Staff.DynamicText #'self-alignment-X = #LEFT
@@ -225,4 +225,3 @@ bassoonTwoMvtIII = \relative c
   ees\ff r r |
   R2. |
 }
-

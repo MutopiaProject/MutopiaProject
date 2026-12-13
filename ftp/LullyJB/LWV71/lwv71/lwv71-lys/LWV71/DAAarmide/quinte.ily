@@ -29,4 +29,4 @@ la4. la8 fa4. fa8 |
 sol4 do'4 do'4 fa4 |
 sol4. sol8 la2 |
 la4 sib8 sib8 la8. la16 |
-la2. 
+la2.

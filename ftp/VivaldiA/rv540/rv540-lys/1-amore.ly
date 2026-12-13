@@ -2,22 +2,26 @@
 
 IAmore = \relative c {
   \key f \major
-  \time 2/4 
+  \time 2/4
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8) . (4))
-      ((1 . 16) . (4 4))
-    )))
+                                   (end . (
+                                            ((1 . 8) . (4))
+                                            ((1 . 16) . (4 4))
+                                            )))
   \set Score.skipBars = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
   \partial 8 r8 | R2*29 |
   r4 r8 <<d''8 \\ a >> |
   % 31
-  <<{d8 e16 f e8 f16 g | f8 e e e |
-  e f16 g \acciaccatura g8
-  f e | f d d f} \\
-  {a,4 a | a a8 a | a4 a | a a8 d}>>
+  <<
+    {
+      d8 e16 f e8 f16 g | f8 e e e |
+      e f16 g \acciaccatura g8
+      f e | f d d f
+    } \\
+    {a,4 a | a a8 a | a4 a | a a8 d}
+  >>
   % 35
   <f d >a a g16 f |
   % 36
@@ -29,9 +33,11 @@ IAmore = \relative c {
   % 39
   R2*6 |
   % 45
-  \times 2/3 {f16 a g f g a a, a' g f g a |
-  % 46
-  bes, a' g f g a c, a' g f g a} |
+  \times 2/3 {
+    f16 a g f g a a, a' g f g a |
+    % 46
+    bes, a' g f g a c, a' g f g a
+  } |
   % 47
   d,4 r |
   % 48
@@ -45,14 +51,22 @@ IAmore = \relative c {
   % 52
   R2*17 |
   % 69
-  <<{f,8 a16 bes
-  \acciaccatura{a[ bes]}
-  c8 bes} \\ {s f f f}>>
+  <<
+    {
+      f,8 a16 bes
+      \acciaccatura{a[ bes]}
+      c8 bes
+    } \\ {s f f f}
+  >>
   % 70
   <a f >16c d, c' e, d' c bes |
   % 71
-  <<{a8 a16 bes \acciaccatura{a[ bes]}
-  c8 bes} \\ {f f f f}>>
+  <<
+    {
+      a8 a16 bes \acciaccatura{a[ bes]}
+      c8 bes
+    } \\ {f f f f}
+  >>
   % 72
   <a f >16c d, c' e, d' c bes |
   % 73
@@ -66,12 +80,20 @@ IAmore = \relative c {
   % 77
   <<{a8 a \times 2/3 {a16 bes c c bes a}} \\ {f8 f f f}>>
   % 78
-  <<{\acciaccatura{bes16[ c]}
-  d8 c \times 2/3 {a16 bes c c bes a}} \\ {f8 f f f}>>
+  <<
+    {
+      \acciaccatura{bes16[ c]}
+      d8 c \times 2/3 {a16 bes c c bes a}
+    } \\ {f8 f f f}
+  >>
   % 79
-  <<{\acciaccatura{bes16[ c]}
-  d8 c \acciaccatura{bes16[ c]}
-  d8 c} \\ {f,8 f f f}>>
+  <<
+    {
+      \acciaccatura{bes16[ c]}
+      d8 c \acciaccatura{bes16[ c]}
+      d8 c
+    } \\ {f,8 f f f}
+  >>
   % 80
   R2*8
   % 88
@@ -134,7 +156,7 @@ IAmore = \relative c {
   d4 r |
   % 129
   R2*3 |
-  % 132 
+  % 132
   r16 <<{c16 bes8^\trill a16 c bes8^\trill} \\ {f16 f8 f16 f f8}>> |
   % 133
   <a f >16bes32 c d e f g a16 d, c8^\trill |

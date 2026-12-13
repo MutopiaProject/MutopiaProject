@@ -45,7 +45,7 @@
   \bookOutputSuffix "Rondo"
   \score {
     \new StaffGroup \keepWithTag #'score \part_rondo
-    \midi { 
+    \midi {
       \tempo 4 = 80
     }
   }

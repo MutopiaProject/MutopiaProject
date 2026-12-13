@@ -97,16 +97,16 @@ middleVoice = \relative c' {
     <<
       \new Staff = "Guitar"
       <<
-	\set Staff.midiInstrument = #"acoustic guitar (nylon)"
-	\clef "treble_8"
-	\key a \major \numericTimeSignature
-	\mergeDifferentlyHeadedOn
-	\mergeDifferentlyDottedOn
-	\context Voice = "upperVoice" \upperVoice
-	\context Voice = "lowerVoice" \lowerVoice
-	\context Voice = "middleVoice" \middleVoice
+        \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+        \clef "treble_8"
+        \key a \major \numericTimeSignature
+        \mergeDifferentlyHeadedOn
+        \mergeDifferentlyDottedOn
+        \context Voice = "upperVoice" \upperVoice
+        \context Voice = "lowerVoice" \lowerVoice
+        \context Voice = "middleVoice" \middleVoice
       >>
-%{
+      %{
       \new TabStaff = "guitar tab"
       <<
 	\clef moderntab
@@ -114,7 +114,7 @@ middleVoice = \relative c' {
 	\context TabVoice = "lowerVoice" \lowerVoice
 	\context TabVoice = "middleVoice" \middleVoice
       >>
-%}
+      %}
     >>
     \layout {
       % remove string numberings since we have developed a tablature
@@ -123,12 +123,12 @@ middleVoice = \relative c' {
     \midi {
       % don't double up if using tabs
       \context {
-	\TabStaff
-	\remove "Staff_performer"
+        \TabStaff
+        \remove "Staff_performer"
       }
       \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 110 4)
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 110 4)
       }
     }
   }

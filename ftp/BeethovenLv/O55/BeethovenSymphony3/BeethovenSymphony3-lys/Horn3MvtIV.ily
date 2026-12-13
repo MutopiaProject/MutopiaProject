@@ -229,4 +229,3 @@ hornThreeMvtIV = \relative c''
   \repeat unfold 2 {e8 r r4}
   c4 r \fermata
 }
-

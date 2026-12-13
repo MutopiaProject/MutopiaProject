@@ -7,24 +7,23 @@
 }
 
 \book {
-   \score {
-      \context Staff {
-         \set Staff.midiInstrument = "viola"
-         \set Staff.instrumentName = "Viola"
-         \clef "alto"
-         <<
-            {\viola}
-            {\global}
-         >>
-      }
-      \layout{}
-      
-  \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 30 4)
+  \score {
+    \context Staff {
+      \set Staff.midiInstrument = "viola"
+      \set Staff.instrumentName = "Viola"
+      \clef "alto"
+      <<
+        {\viola}
+        {\global}
+      >>
+    }
+    \layout{}
+
+    \midi {
+      \context {
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 30 4)
       }
     }
   }
 }
-

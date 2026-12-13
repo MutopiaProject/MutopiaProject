@@ -426,4 +426,3 @@
     Cela est admirable.
   }
 }
-

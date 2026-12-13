@@ -1,5 +1,5 @@
 \score {
-  \new Staff \withLyrics << 
+  \new Staff \withLyrics <<
     \global \includeNotes "fleuve-psyche"
   >> \includeLyrics "paroles"
   \layout { }

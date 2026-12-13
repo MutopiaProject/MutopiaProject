@@ -24,9 +24,9 @@ SgMbVioloncello =
 
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
@@ -50,7 +50,7 @@ SgMbVioloncello =
 
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2.5
+  \once \override Score.RehearsalMark #'X-offset = #-2.5
 
   \mark \default    % Mark A - mesure 11
 
@@ -63,11 +63,11 @@ SgMbVioloncello =
   c,16 \< g' c \! r g \f des' f r \Arco e, ( g \dim c e <<{g4 ) (}{s8. \p -\tweak #'minimum-length #8 \> s16 \!}>>
   bes8 ) \! r <<{c4 ^\markup {\italic {[espressivo]}} ( des4. e,8 )}{\rightDynamic s4 \pp \< s8 s8 \> s8 s8 \!}>>
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
   <<{e2 ~}{s4 \> s8 s16 s \!}>> e8 [\clef alto g' \< ( aes bes]) \!
   <<{des,2 \> ~ des8 [c \pp ( \stemDown \acciaccatura ees8 \stemNeutral des8. e,!16])}{s4 \> s8 s16 s \!}>>
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
   e2 ~ e8 \< g' ( a!16 c bes \! des, )
   <<{des2  ~}{s4 \> s8 s16 s \!}>> des8 g ( a16 \pp c bes des, )
   des1 ~
@@ -76,7 +76,7 @@ SgMbVioloncello =
     des8 <<{c4 (}{s16 s -\tweak #'minimum-length #8 \cresc}>> e4 ) \< f4 g8 \! ~
   }
   \elseTag #'partScore {
-    des8 <<{c4 (}{s16 s \cresc}>> e4 ) \< f4 g8 \! ~ 
+    des8 <<{c4 (}{s16 s \cresc}>> e4 ) \< f4 g8 \! ~
   }
 
   \tag #'partScore {
@@ -183,7 +183,7 @@ SgMbVioloncello =
   c'16^^ \ff c^^ r8 r4 c16^^ c^^ r8 r4
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.5
+  \override DynamicLineSpanner #'staff-padding = #3.5
 
   <<{<c, g'>2:32 <c c'>8: [<c bes'>: <c g'>: <c c'>:]}{s2 s4 \< s8 s16 s32 s \!}>>
   \tag #'partScore {
@@ -195,7 +195,7 @@ SgMbVioloncello =
   <<{q2: a'8 ( f16 e32 f a,8 d )}{s4 \p s \dim s \!}>>
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   c4 \pp ( b c \dim b )
   c ( b c b
@@ -203,7 +203,7 @@ SgMbVioloncello =
   R1 * 2
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   r2 <f, f'>2 \ppp
   r2 q
@@ -228,9 +228,9 @@ voiceSgMbVioloncello = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 "Violoncelli"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vlc."
+  \set Staff.shortInstrumentName = "Vlc."
   \set Staff.midiInstrument = "string ensemble 1"
   \key f \major
   \clef bass

@@ -4,9 +4,9 @@ global = \includeNotes #"global"
 \score {
   <<
     \lyricStaff \markup "Cornelia." <<
-        \keepWithTag #'partUp \global
-        \cornelia \includeNotes #"cornelia" 
-      >>  \includeLyrics #"cornelia-lyrics" 
+      \keepWithTag #'partUp \global
+      \cornelia \includeNotes #"cornelia"
+    >>  \includeLyrics #"cornelia-lyrics"
     \new PianoStaff <<
       \new Staff <<
         \keepWithTag #'() \global

@@ -73,11 +73,11 @@
   %70
   | R1*3
   | r8 d16[-\scrPiano-\hideP e] fis8 r r d16[ cis] b8 r
-    \setBeatStructureQuarter
+  \setBeatStructureQuarter
   | r8 b'16 cis d8 r r cis,16 d e8 r
   %75
   | r8 cis16 b a8 r r fis'[ b,] r
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | r8 dis'fis,b b,r r4
   | R1*2
   | r8 e8-\scrForte-\hideF a cis e, a cis, e
@@ -85,7 +85,7 @@
   | r8 e_[ b gis] gis' b d e,
   | a,8 e-\scrPiano-\hideP a r r a'cis, r
   | r2 r8 a[ d fis]
-    \setBeatStructureQuarter
+  \setBeatStructureQuarter
   | gis!8 d d cis16 d e8_[ b e,] r
   | r8 b''16 a gis8 r r e16 fis gis8 r
   %85
@@ -93,7 +93,7 @@
   | r2 r8 cis16 d e8 r
   | r2 r8 b16 a b8 fis
   | gis8 r r4 r2
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | r8 e'8-\scrSpiccatoLeft-\hideF a cis e, a cis, e
   %90
   | r8 e_[ b gis] gis'b d e,
@@ -109,9 +109,9 @@
   | r8 cis16 b cis8[ a] e a cis,e
   %100
   | a8 cis,a cis e a cis,e
-    \setBeatStructureQuarter \stemUp
+  \setBeatStructureQuarter \stemUp
   | a,8 b16 cis d8 b gis a16 b cis8 a
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | fis8 b4 \stemDown e8 e cis a e'
   | fis4 r8 fis e4 r8 e
   | d4 r8 d cis e e e

@@ -34,9 +34,9 @@
   % maintainerEmail = "shorne@hornetranslations.com"
   % maintainerWeb = "www.hornetranslations.com"
 
- maintainer = "Scott Horne and Keith OHara"
- footer = "Mutopia-2012/02/12-486"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  maintainer = "Scott Horne and Keith OHara"
+  footer = "Mutopia-2012/02/12-486"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \paper {
@@ -64,7 +64,7 @@ stopGraceMusic =  {
 }
 % More textual dynamics
 smorz= #(make-music 'CrescendoEvent 'span-direction START
-'span-type 'text 'span-text "smorzando.")
+                    'span-type 'text 'span-text "smorzando.")
 
 myPageBreak = {
   \pageBreak
@@ -149,19 +149,23 @@ treble =  \relative c' \context Voice = "treble" {
   <aes'!^2 a!^4> <d, bes'>}
   <aes'! f'>16[^2^5 aes32\rest <aes bes>]
   %}
-  << {
-    bes'8^>^3[ ~ bes16 ces^2^4]
-    bes16*2/3 ^1^3
-    \once \override NoteColumn #'force-hshift = #-0.9
-    a^2^4 bes
-    f'16^5[ s32 bes,]
-  } \\ {
-    des,8(_1[ \< d16)_1 aes' ]
-    \times 2/3 { d,16
-    \once \override Accidental #'Y-offset = #-0.3
-    aes'! d,\! }
-    aes'16^2 [ r32 aes ]
-  } >> %%}
+  <<
+    {
+      bes'8^>^3[ ~ bes16 ces^2^4]
+      bes16*2/3 ^1^3
+      \once \override NoteColumn #'force-hshift = #-0.9
+      a^2^4 bes
+      f'16^5[ s32 bes,]
+    } \\ {
+      des,8(_1[ \< d16)_1 aes' ]
+      \times 2/3 {
+        d,16
+        \once \override Accidental #'Y-offset = #-0.3
+        aes'! d,\!
+      }
+      aes'16^2 [ r32 aes ]
+    }
+  >> %%}
   |%14
   <ges bes>8^2^4( <aes ces> <ees ges>^1^2)
   \times 2/3 {<ges bes>16^3^5([ <f aes> <ges bes>}
@@ -228,11 +232,11 @@ treble =  \relative c' \context Voice = "treble" {
   |%25
   \allowPageTurn
   \unset subdivideBeams
-  \tempo\markup\italic"rit." 
+  \tempo\markup\italic"rit."
   des8 c bes^>-\tweak #'text #(markup #:tied-lyric "2~3") ^0 ~
   bes16\< aes^.\( bes^. c^.^1 des^. ees^.\! \myPageBreak
   |%26
-  \tempo\markup\italic"a tempo" 
+  \tempo\markup\italic"a tempo"
   f4.^5 _\markup\italic"dolce" ees8 des8. f,16
   |%27
   \stemDown
@@ -298,14 +302,16 @@ treble =  \relative c' \context Voice = "treble" {
   <b d>8^2^4 \> <a cis> \! \) <cis a' >^2^5-> ~ <cis  a'> \<
   <cis a'> <cis  a'> \!
   |%38
-  << {
-    gis'8^4 a8. gis16  fis8[ ~
-    \times 2/3 {fis16 <e_2> fis]} gis
-  } \\ {
-    cis,4._1 ~
-    \override Fingering #'staff-padding = ##f
-    \times 2/3 { cis16 [ <dis_2> <cis_1> } bis8._1 ]
-  } >>
+  <<
+    {
+      gis'8^4 a8. gis16  fis8[ ~
+      \times 2/3 {fis16 <e_2> fis]} gis
+    } \\ {
+      cis,4._1 ~
+      \override Fingering #'staff-padding = ##f
+      \times 2/3 { cis16 [ <dis_2> <cis_1> } bis8._1 ]
+    }
+  >>
   r32 <bis dis>^1^3 \(
   |%39
   <dis fis>8^2^4 [ \> ~
@@ -313,19 +319,23 @@ treble =  \relative c' \context Voice = "treble" {
   \times 2/3 {<e cis'>16^1^5 [ (<gis b> ) r32 <fis a>^3^5 ( ] }
   \times 2/3 {<e gis>16^2^4 [ ) \< <gis, gis'>^. <a gis'>^. ] }
   \times 2/3 {<ais^2 gis'^4>^. [ <b gis'>^. <bis gis'>^. ] }
-  \times 4/5 {<cis^2 gis'^4>32^. [ <cisis gis'>^.
-  <dis gis>^.^2^4 <e gis>^. <eis gis>^.^1^3 \! ] }
+  \times 4/5 {
+    <cis^2 gis'^4>32^. [ <cisis gis'>^.
+    <dis gis>^.^2^4 <e gis>^. <eis gis>^.^1^3 \! ]
+  }
   |%40
   <fis gis>8^2^3
   \acciaccatura {\slurUp b} <fis a> \( <fis gis>
   <fis dis'>16^. [ \) r16
   { \slurUp <e gis>8^.^1^4 \( \< <dis gis>^.^2^4 \) \! ] }
   |%41
-  << {
-    gis4\>^2^5 ( fis8 ) \!
-  } \\ {
-    dis4.
-  } >>
+  <<
+    {
+      gis4\>^2^5 ( fis8 ) \!
+    } \\ {
+      dis4.
+    }
+  >>
   \override Fingering #'staff-padding = ##f
   r8 \slurUp <c!_2 ees! ges^5>^.\<\( <ces_1 ees ges>^.\)\!
   \revert Fingering #'staff-padding
@@ -342,14 +352,16 @@ treble =  \relative c' \context Voice = "treble" {
   <a,,! cis fis>8 \! \acciaccatura fis' fis'8\noBeam\fz \>
   <a,, c fis> \!
   |%45
-  << {
-    \acciaccatura fis'\f fis'^5[\(\dim
-    \times 2/3 { ges!16 f^4 e ] }
-  } \new Voice {
-    \override NoteColumn #'ignore-collision = ##t
-    \hideNotes fis8_~ fis8 \unHideNotes
-    \revert NoteColumn #'ignore-collision
-  } >>
+  <<
+    {
+      \acciaccatura fis'\f fis'^5[\(\dim
+      \times 2/3 { ges!16 f^4 e ] }
+    } \new Voice {
+      \override NoteColumn #'ignore-collision = ##t
+      \hideNotes fis8_~ fis8 \unHideNotes
+      \revert NoteColumn #'ignore-collision
+    }
+  >>
   \times 2/3 { ges,!16^1 \> ees'^5 d^4 }
   \times 2/3 { des [ ees,^1 c'^5 ] }
   \times 2/3 { bes^4 [ a c, ] }
@@ -471,14 +483,16 @@ treble =  \relative c' \context Voice = "treble" {
   >>
   |%61
   ees4._>\f
-  << {
-    <aes, aes'>\(^\marcato 
-    |%62
-    des4-1\)\fz
-  } \\ {
-    \once\override NoteColumn #'force-hshift = #-0.25
-    <f-4>8. [ ees16 ] \times 2/3 { f ees des }
-  } >>
+  <<
+    {
+      <aes, aes'>\(^\marcato
+      |%62
+      des4-1\)\fz
+    } \\ {
+      \once\override NoteColumn #'force-hshift = #-0.25
+      <f-4>8. [ ees16 ] \times 2/3 { f ees des }
+    }
+  >>
   r8
   <des''-4>8^>_\markup\italic"dolciss."( g,4^1 )
   |%63
@@ -488,15 +502,17 @@ treble =  \relative c' \context Voice = "treble" {
   <bes-3>8-> ( e,4 )
   <beses'-5>8-> ( ees,4^2 )
   |%65
-  << {
-    aes2.-5 ~
-    aes4
-  } \\ {
-    r4 aes,16^.^1 \( bes^.^2 c^.^1 des^.^2 d^.^1
-    ees^. f^.^3 ges!^.^4
-    |%66
-    f4\)
-  } >>
+  <<
+    {
+      aes2.-5 ~
+      aes4
+    } \\ {
+      r4 aes,16^.^1 \( bes^.^2 c^.^1 des^.^2 d^.^1
+      ees^. f^.^3 ges!^.^4
+      |%66
+      f4\)
+    }
+  >>
   r8
   \ottava #1
   \stemDown
@@ -509,41 +525,43 @@ treble =  \relative c' \context Voice = "treble" {
   r beses'^2 \grace ges' ees,
   \stemNeutral
   \ottava #0
-  << \new Voice { 
-    \voiceOne
-    |%69a
-    <aes^4>2.^> ~
-    |%70a
-    aes4. \once\override DynamicLineSpanner #'staff-padding = #0.5
-    f16-2\<\( ges g_4 aes_3 c_5 bes \!
-    |%71a
-    aes4. -\tweak #'text #(markup #:tied-lyric "3~5") ^0 \) ~
-    aes16 \( g^4 ges^3 f^5 ees^4 f
-    |%72a
-    des4.^4 \) f16^5 \( ges^3 g^4 aes^3 c bes
-    |%73a
-    aes4. -\tweak #'text #(markup #:tied-lyric "3~5") ^0 \) ~
-    aes16 \( g^4 ges^3 f^5 ees^4 f
-    |%74a
-    des2. \)
-  } \new Voice {
-    \voiceTwo
-%   \override Fingering #'avoid-slur = #'outside 
-    |%69b
-    aes'4. ~ aes16 \( g^.-3 ges^.-2 f^.-1 ees^.-2 f^.-3
-    |%70b
-    des2. \)
-    |%71b
-    c16_1 ( des_2 d_1 ees_2 ges_4 f ees4 ) aes,8\(
-    |%72b
-    #(add-grace-property 'Voice 'Fingering 'font-size -6)
-    beses16_1-\tweak #'padding #3 \> aes_2 g aes
-    \stemUp \acciaccatura <c^3>8\stemDown bes16\! aes_1 aes4.\)
-    |%73b
-    c16_1 ( des_2 d_1 ees_2 ges_4 f ees4 ) aes,8
-    |%74b
-    f2.
-  } >> \noBreak
+  <<
+    \new Voice {
+      \voiceOne
+      |%69a
+      <aes^4>2.^> ~
+      |%70a
+      aes4. \once\override DynamicLineSpanner #'staff-padding = #0.5
+      f16-2\<\( ges g_4 aes_3 c_5 bes \!
+      |%71a
+      aes4. -\tweak #'text #(markup #:tied-lyric "3~5") ^0 \) ~
+      aes16 \( g^4 ges^3 f^5 ees^4 f
+      |%72a
+      des4.^4 \) f16^5 \( ges^3 g^4 aes^3 c bes
+      |%73a
+      aes4. -\tweak #'text #(markup #:tied-lyric "3~5") ^0 \) ~
+      aes16 \( g^4 ges^3 f^5 ees^4 f
+      |%74a
+      des2. \)
+    } \new Voice {
+      \voiceTwo
+      %   \override Fingering #'avoid-slur = #'outside
+      |%69b
+      aes'4. ~ aes16 \( g^.-3 ges^.-2 f^.-1 ees^.-2 f^.-3
+      |%70b
+      des2. \)
+      |%71b
+      c16_1 ( des_2 d_1 ees_2 ges_4 f ees4 ) aes,8\(
+      |%72b
+      #(add-grace-property 'Voice 'Fingering 'font-size -6)
+      beses16_1-\tweak #'padding #3 \> aes_2 g aes
+      \stemUp \acciaccatura <c^3>8\stemDown bes16\! aes_1 aes4.\)
+      |%73b
+      c16_1 ( des_2 d_1 ees_2 ges_4 f ees4 ) aes,8
+      |%74b
+      f2.
+    }
+  >> \noBreak
   |%75
   s1*0_\markup\italic"dolciss. e dim."
   \times 6/7 {
@@ -661,11 +679,13 @@ bass =  \relative c \context Voice = "bass" {
   |%20
   c^5\sustainOn \) ees' ges,^3 ees' aes,^2 ges
   \sustainOff
-  << {
-    beses,4.
-  } \\ {
-    beses16\sustainOn des' ees,^3 des' ges,^2 ees^3 \sustainOff
-  } >>
+  <<
+    {
+      beses,4.
+    } \\ {
+      beses16\sustainOn des' ees,^3 des' ges,^2 ees^3 \sustainOff
+    }
+  >>
   |%21
   aes,16\sustainOn aes' ees^3 aes ges_( aes,
   \sustainOff
@@ -676,28 +696,32 @@ bass =  \relative c \context Voice = "bass" {
   ees' ges,^3 ees' beses^2 ges\sustainOff\)
   ces,16\sustainOn\( ees' ges, ees' beses ges \sustainOff\)
   |%23
-  << {
-    % avoid a collision with the lower voice
-    \override Stem #'details #'beamed-minimum-free-lengths = #'(5.5)
-    s16*5
-    f8.[ e8]\!
-    \revert Stem #'beamed-minimum-free-lengths
-  } \\ {
-    ces16\sustainOn ees' f,^3 ees' aes, f^3\sustainOff
-    b,\sustainOn d' e,^4 d' gis,^2 e^3\sustainOff
-  } >>
+  <<
+    {
+      % avoid a collision with the lower voice
+      \override Stem #'details #'beamed-minimum-free-lengths = #'(5.5)
+      s16*5
+      f8.[ e8]\!
+      \revert Stem #'beamed-minimum-free-lengths
+    } \\ {
+      ces16\sustainOn ees' f,^3 ees' aes, f^3\sustainOff
+      b,\sustainOn d' e,^4 d' gis,^2 e^3\sustainOff
+    }
+  >>
   |%24
   a,\sustainOn cis' e,^3 cis' a e
   \sustainOff
   beses\sustainOn des'! ees,!^4 des' ges,!^2 ees^3
   \sustainOff
   |%25
-  << {
-    aes,!4.
-  } \\ {
-    aes!16\sustainOn c'! ees,^3 c' ges des^4
-    \sustainOff
-  } >>
+  <<
+    {
+      aes,!4.
+    } \\ {
+      aes!16\sustainOn c'! ees,^3 c' ges des^4
+      \sustainOff
+    }
+  >>
   aes16\sustainOn aes' c,^4 aes' ges aes,
   \sustainOff
   |%26
@@ -757,46 +781,48 @@ bass =  \relative c \context Voice = "bass" {
   gis,,_> e''' gis, e' cis e,
   \sustainOff
   |%40
-  << {
-    s2.^\cresc
-    s2.
-    s2.
-    s2.
-    c!4.  cis4 d4\!
-    ees!4
-  } \\ {
-    gis,16\sustainOn dis'' fis,^3 dis' bis dis,^5
-    gis,,-> dis''' fis, dis' bis dis,
-    \sustainOff
-    |%41
-    a->\sustainOn dis' fis,^3 dis' bis dis,^5
-    \sustainOff
-    a,->\sustainOn ees'''! ges,!^3 ees' ces ees,!^5
-    \sustainOff
-    |%42
-    bes!->\sustainOn ees' ges,^3 ees' bes ees,^4
-    \sustainOff
-    bes,->\sustainOn ees'' ges,^3 ees' bes ees,^4
-    \sustainOff
-    |%43
-    ces->\sustainOn ees' ges,^3 ees' beses ees,^4
-    \sustainOff
-    ces,->\sustainOn ees'' ges,^3 ees' beses ees,^4
-    \sustainOff
-    |%44
-    c!16\sustainOn ees' ges,^3 ees' a, ees^4
-    \sustainOff
-    \phrasingSlurUp
-    cis16\sustainOn [\( cis' fis,^3 a!\) ]
-    \sustainOff
-    d,16\sustainOn [\( c'
-    |%45
-    fis,^3 a\) ]
-    \sustainOff
-    ees!16\sustainOn\( c' ges! aes\)
-    aes, \( ges'' aes,^3 ges' c, ees,^5 \)
-    \sustainOff
-  } >>
+  <<
+    {
+      s2.^\cresc
+      s2.
+      s2.
+      s2.
+      c!4.  cis4 d4\!
+      ees!4
+    } \\ {
+      gis,16\sustainOn dis'' fis,^3 dis' bis dis,^5
+      gis,,-> dis''' fis, dis' bis dis,
+      \sustainOff
+      |%41
+      a->\sustainOn dis' fis,^3 dis' bis dis,^5
+      \sustainOff
+      a,->\sustainOn ees'''! ges,!^3 ees' ces ees,!^5
+      \sustainOff
+      |%42
+      bes!->\sustainOn ees' ges,^3 ees' bes ees,^4
+      \sustainOff
+      bes,->\sustainOn ees'' ges,^3 ees' bes ees,^4
+      \sustainOff
+      |%43
+      ces->\sustainOn ees' ges,^3 ees' beses ees,^4
+      \sustainOff
+      ces,->\sustainOn ees'' ges,^3 ees' beses ees,^4
+      \sustainOff
+      |%44
+      c!16\sustainOn ees' ges,^3 ees' a, ees^4
+      \sustainOff
+      \phrasingSlurUp
+      cis16\sustainOn [\( cis' fis,^3 a!\) ]
+      \sustainOff
+      d,16\sustainOn [\( c'
+      |%45
+      fis,^3 a\) ]
+      \sustainOff
+      ees!16\sustainOn\( c' ges! aes\)
+      aes, \( ges'' aes,^3 ges' c, ees,^5 \)
+      \sustainOff
+    }
+  >>
   |%46
   des, \sustainOn f'' aes,^3 f' des f,^4
   des f' aes, f' des f,
@@ -847,34 +873,36 @@ bass =  \relative c \context Voice = "bass" {
   des\sustainOn \(
   fes' bes,^3 fes' des g,^4\sustainOff \)
   |%63
-  << \context Voice {
-    des16\sustainOn \( ees' a,^3 ees' c ges!^4 \)
-    \sustainOff des16\sustainOn \( d' 
-    \once\override DynamicTextSpanner #'whiteout = ##t 
-    aes^3\dim d\! ces f,^4 \)
-    \sustainOff
-    |%64
-    des!16\sustainOn \( des'! g,^3 des' bes e,^4 \)
-    \sustainOff
-    des16\sustainOn \( des' ges,^3 des' beses ees,^4 \)
-    \sustainOff
-    |%65
-    des16\sustainOn(\p c' ges^3 c aes ees^4 )
-    des16 ( c' ges c aes ees ) \sustainOff
-    |%66
-    des,16\sustainOn f'' aes,^3 f' des f,^4\sustainOff
-    des16\sustainOn [ fes' bes, fes' des g,^4 ] \sustainOff
-    |%67
-    des16\sustainOn [ ees' a, ees' c ges!^4 ] \sustainOff
-    des16\sustainOn [ d' aes d ces f,^4 ] \sustainOff
-  } \new Voice {
-    \stemUp
-    des4.  des4.
-    des!4. des4.
-    des4.  des4.
-    s2 bes'4-3
-    s8 a4-3 s8 aes4-3
-  } >>
+  <<
+    \context Voice {
+      des16\sustainOn \( ees' a,^3 ees' c ges!^4 \)
+      \sustainOff des16\sustainOn \( d'
+      \once\override DynamicTextSpanner #'whiteout = ##t
+      aes^3\dim d\! ces f,^4 \)
+      \sustainOff
+      |%64
+      des!16\sustainOn \( des'! g,^3 des' bes e,^4 \)
+      \sustainOff
+      des16\sustainOn \( des' ges,^3 des' beses ees,^4 \)
+      \sustainOff
+      |%65
+      des16\sustainOn(\p c' ges^3 c aes ees^4 )
+      des16 ( c' ges c aes ees ) \sustainOff
+      |%66
+      des,16\sustainOn f'' aes,^3 f' des f,^4\sustainOff
+      des16\sustainOn [ fes' bes, fes' des g,^4 ] \sustainOff
+      |%67
+      des16\sustainOn [ ees' a, ees' c ges!^4 ] \sustainOff
+      des16\sustainOn [ d' aes d ces f,^4 ] \sustainOff
+    } \new Voice {
+      \stemUp
+      des4.  des4.
+      des!4. des4.
+      des4.  des4.
+      s2 bes'4-3
+      s8 a4-3 s8 aes4-3
+    }
+  >>
   |%68
   des,16\sustainOn des' g,^3 des' bes e,^4\sustainOff
   des\sustainOn des' ges,^3 des' beses ees,^4\sustainOff
@@ -945,9 +973,9 @@ bass =  \relative c \context Voice = "bass" {
       #(set-accidental-style 'piano 'PianoStaff)
       \treble
     }
-    \new Staff \with { 
+    \new Staff \with {
       pedalSustainStyle = #'mixed
-      \override Fingering #'avoid-slur = #'inside 
+      \override Fingering #'avoid-slur = #'inside
     } {
       \clef bass
       \key des \major

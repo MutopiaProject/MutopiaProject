@@ -4,7 +4,8 @@ hornsMvtII = \relative c''
 {
   \key c \major
   \transposition ees
-  << { g4.~ | g~ | g8 } \\ { g4.~\pp | g~ | g8 }
+  <<
+    { g4.~ | g~ | g8 } \\ { g4.~\pp | g~ | g8 }
   >> r8 r |
   r << {d' d} \\ {d g,} >> |
   R4.*22 |
@@ -17,4 +18,3 @@ hornsMvtII = \relative c''
   <d g,>8 <d g,>\pp <d g,> |
   <d g,>4 r8 |
 }
-

@@ -18,4 +18,4 @@ sol8 sol16 sol16 do'8 do'8 do'8 do'8 sib8 sib8 |
 do'8 do'16 do'16 do'8 do'16 do'16 do'8 sib16 do'16 do'8 do'16 do'16 |
 la8 la16 la16 la8 do'8 do'8 do'8 sib8 sib8 |
 do'8 do'16 do'16 do'8 do'8 do'8 sib16 do'16 do'8 do'16 do'16 |
-la2 
+la2

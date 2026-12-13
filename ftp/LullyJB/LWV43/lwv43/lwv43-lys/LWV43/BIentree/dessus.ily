@@ -19,4 +19,4 @@ fad''4 re''2 r8 re''8 |
 sol''4 mi''2 r8 mi''8 |
 la''2 r8 fad''8 sol''8 la''8 |
 si''4. la''8 la''4. sol''8 |
-sol''2. 
+sol''2.

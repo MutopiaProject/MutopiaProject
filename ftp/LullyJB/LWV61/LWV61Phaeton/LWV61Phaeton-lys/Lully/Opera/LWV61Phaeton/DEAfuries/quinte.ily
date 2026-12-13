@@ -18,4 +18,4 @@ sol4 la8. la16 la8. la16 sol4 |
 si8. si16 la2 la8 la |
 la re' re'8. re'16 si8 si la8. la16 |
 la2 r8 la la la |
-la2. ~ la8. 
+la2. ~ la8.

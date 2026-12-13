@@ -23,14 +23,20 @@
       sol''2 sol''4 |
       re''8 mi'' re'' mi'' re'' mi'' |
       fad''4 r8 mi'' re'' mi'' |
-      << { fad'' sol'' la''2 ~ |
-           la''4. mi''8 re'' mi'' |
-           fad'' sol'' la''2 ~|
-           la''4 } \\
-         { r4 r8 <mi'' la'> <re'' si'> <mi'' la'> |
-           fad'' sol'' <la'' mi''>4 r |
-           r r8 <mi'' la'> <re'' si'> <mi'' la'> |
-           fad'' sol'' la'' <mi'' la'> <re'' si'> <mi'' la'> } >> |
+      <<
+        {
+          fad'' sol'' la''2 ~ |
+          la''4. mi''8 re'' mi'' |
+          fad'' sol'' la''2 ~|
+          la''4
+        } \\
+        {
+          r4 r8 <mi'' la'> <re'' si'> <mi'' la'> |
+          fad'' sol'' <la'' mi''>4 r |
+          r r8 <mi'' la'> <re'' si'> <mi'' la'> |
+          fad'' sol'' la'' <mi'' la'> <re'' si'> <mi'' la'>
+        }
+      >> |
       <fad'' la'> <re'' fad'> <sol'' re'' sol'>4 <sol'' re'' sol'> |
       <sol'' dod'' mi''>4. <la'' mi'' la'>8 <fad'' re'' la'> <mi'' dod''> |
       <fad'' re''> <sol'' si' mi''> <mi'' dod'' la'>4. <re'' la'>8 |
@@ -61,10 +67,16 @@
       r r8 <si' mi'> <la' fad'> <si' sold'> |
       << { dod''8 re'' <mi'' si'> <si' sold'> <la' fad'> <si' sold'> } \\ { <mi' la'>4 mi' mi' } >>|
       <dod'' la' mi'>8 <re'' la' fad'> <mi'' si' sold'> mi'' re'' mi'' |
-      << { fad'' sold'' la''2 |
-           fad''8 sold'' la''2 | } \\
-         { r4 r8 <mi'' la'>8 <re'' si'> <mi'' dod''> |
-           <la' re''>8 <si' re''> <mi'' dod''> mi'' re'' mi'' } >>
+      <<
+        {
+          fad'' sold'' la''2 |
+          fad''8 sold'' la''2 |
+        } \\
+        {
+          r4 r8 <mi'' la'>8 <re'' si'> <mi'' dod''> |
+          <la' re''>8 <si' re''> <mi'' dod''> mi'' re'' mi''
+        }
+      >>
       fad'' sol''! la'' <mi'' dod''> <fad'' re''> <sol'' mi''> |
       <fad'' re'' la'>4 <mi'' dod'' la'> r |
       R2.*9 |
@@ -72,10 +84,16 @@
       <sold'' si'>8 <fad'' la'> <mi'' sold'> <sold'' si'> <fad'' la'> <mi'' sold'> |
       <la'' la'>2 <sol'' la'>4 |
       <fad'' la'>8 <mi'' sol'> <re'' fad'> <fad'' re''> <mi'' dod''> <re'' si'> |
-      << { mi''2 la''4 |
-           sold''8 fad'' mi'' sold'' fad'' mi'' | } \\
-         { la'8 re'' dod'' mi'' re'' dod'' |
-           si'2 si'4 | } >>
+      <<
+        {
+          mi''2 la''4 |
+          sold''8 fad'' mi'' sold'' fad'' mi'' |
+        } \\
+        {
+          la'8 re'' dod'' mi'' re'' dod'' |
+          si'2 si'4 |
+        }
+      >>
       la''4 re'''8 ( si'' ) la''8. sold''16 |
       la''4 re'''8 ( si'' ) la''8. sold''16 |
       la''4 re'''8 si'' la''8. sold''16 |
@@ -129,22 +147,40 @@
       <dod'' mi'>4. <dod'' mi'>8 <re'' fad'> <mi'' sol'> |
       <fad'' la'> <sol'' si'> <la'' dod''> <sol'' si'> <fad'' la'> <mi'' sol'> |
       <re'' fad'>4. <re'' fad'>8 <mi'' sol'> <fad'' la'> |
-      << { sol'' fad'' sol'' la'' si'' dod''' |
-           re'''4. fad''8 mi'' re'' | } \\
-         { si'4 <la' re''> sol'' |
-           fad''8 mi'' re'' r8 <la' fad'>4 |} >>
+      <<
+        {
+          sol'' fad'' sol'' la'' si'' dod''' |
+          re'''4. fad''8 mi'' re'' |
+        } \\
+        {
+          si'4 <la' re''> sol'' |
+          fad''8 mi'' re'' r8 <la' fad'>4 |
+        }
+      >>
       sold''8 fad'' mi'' sold'' fad'' mi'' |
       la''4 re'''8 ( si'' ) la''8.-\trill sold''16 |
       la''4 re'''8 ( si'' ) la''8.-\trill sold''16 |
       <la'' mi'' la'>4 r8 mi'' re'' mi'' |
-      << { fad'' sol'' la''2 |
-           la''4. mi''8 re'' mi'' | } \\
-         { r4 r8 mi'' re'' <mi'' la'> |
-           fad''8 sol'' <la'' mi''>4 r | } >>
-     << { fad''8 re'' sol''4. sol''8 |
-          sol''4. la''8 fad''4 | } \\
-        { r8 si' si' fad'' <mi'' dod''> re'' |
-          <dod'' mi''>4. si'16 dod'' re''4 | } >>
+      <<
+        {
+          fad'' sol'' la''2 |
+          la''4. mi''8 re'' mi'' |
+        } \\
+        {
+          r4 r8 mi'' re'' <mi'' la'> |
+          fad''8 sol'' <la'' mi''>4 r |
+        }
+      >>
+      <<
+        {
+          fad''8 re'' sol''4. sol''8 |
+          sol''4. la''8 fad''4 |
+        } \\
+        {
+          r8 si' si' fad'' <mi'' dod''> re'' |
+          <dod'' mi''>4. si'16 dod'' re''4 |
+        }
+      >>
       sol''4 mi''4. re''8 |
       re''2.\fermata |
       R2. |
@@ -157,20 +193,26 @@
       <sol'' si'>4. <fad'' si'>8 <sol'' mi'' la'> <mi'' la'> |
       <fad'' re'' la'> <sol'' mi'' la'> <fad'' re'' la'>4. <mi'' dod'' la'>8 |
       <mi'' dod'' la'>4 r8 mi'' re'' mi'' |
-      << { fad'' sol'' la''2 |
-           la''4. mi''8 re'' mi'' |
-           fad'' sol'' la''2 |
-           la''4. mi''8 re'' mi'' | } \\
-         { r4 r8 <mi'' la'> <re'' si'> <mi'' la'> |
-           fad'' sol'' <la'' mi''>4 r |
-           r r8 <mi'' la'> <re'' si'> <mi'' la'> |
-           fad'' sol'' la'' la' si' dod'' | } >>
+      <<
+        {
+          fad'' sol'' la''2 |
+          la''4. mi''8 re'' mi'' |
+          fad'' sol'' la''2 |
+          la''4. mi''8 re'' mi'' |
+        } \\
+        {
+          r4 r8 <mi'' la'> <re'' si'> <mi'' la'> |
+          fad'' sol'' <la'' mi''>4 r |
+          r r8 <mi'' la'> <re'' si'> <mi'' la'> |
+          fad'' sol'' la'' la' si' dod'' |
+        }
+      >>
       <fad'' la'> <re'' fad'> <sol'' re'' sol'>4-| <sol'' si' sol'>-| |
       <sol'' dod'' mi''>4. <la'' mi''>8 <fad'' re''> <mi'' dod''> |
       <fad'' re''> <sol'' si' mi''> <mi'' dod'' la'>4. <re'' la'>8 |
       <re'' fad' la'>2 \fermata r4 |
       R2.*57 |
-      
+
     }
   >>
   \new Staff = "down" <<

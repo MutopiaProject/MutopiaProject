@@ -58,7 +58,7 @@ soprano = \context Voice = "one"  \relative c' {
   r4 d'4 d c |
   bes4. a8 g4 f |
   e d d2~ | %15
-   d8[ cis16 d]  e8[ d]  cis[ b] cis4 |
+  d8[ cis16 d]  e8[ d]  cis[ b] cis4 |
   d1~ |
   d |
   d |
@@ -108,7 +108,7 @@ tenor = \context Voice = "three"  \relative c {
   c2 b |
   a4. b8 c4 b | %10
   a4. g8 f4 e |
-   d8[ e f g] a4 r4 |
+  d8[ e f g] a4 r4 |
   r4 g fis2 |
   g4. a8 bes4 a |
   g f e d | %15
@@ -150,25 +150,24 @@ bass = \context Voice = "four"  \relative c {
   <<
     \context PianoStaff <<
       \set PianoStaff.followVoice = ##t
-      \context Staff = "treble" << 
-        \global 
+      \context Staff = "treble" <<
+        \global
         \soprano
         \alto
-      >>	
+      >>
       \context Staff = "bass" <<
-        \global 
+        \global
         \tenor
-      >>   
+      >>
     >>
     \context Staff = "pedal" <<
-      \global 
+      \global
       \set Staff.minimumVerticalExtent = #'(-2 . 2)
       \bass
-    >>   
+    >>
   >>
   \midi {
     \tempo 4 = 90
   }
   \layout { linewidth = 19.0\cm }
 }
-

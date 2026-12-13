@@ -1,5 +1,5 @@
 \partial 4
-b4 
+b4
 a d' g d' |
 g' d' c' b |
 a2 b |

@@ -12,8 +12,8 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
-      Jean-Baptiste Lully (1632-1687), 
+    \wordwrap {
+      Jean-Baptiste Lully (1632-1687),
       \italic { Psiche} \hspace #-1 , Tragedie Representée
       par l'accademie
       Royalle de Musique. Copie de Philidor l'aîné.
@@ -53,13 +53,13 @@
 \sceneDescription \markup \wordwrap-center {
   La scène représente sur le devant un lieu champêtre,
   et dans l'enfoncement un rocher percé à jour, à travers
-  duquel on voit la mer en éloignement. 
+  duquel on voit la mer en éloignement.
   Flore paraît au milieu du théâtre, accompagnée de
   Vertumne, dieu des arbres et des fruits, et de Palaemon,
   dieu des eaux. Chacun de ces dieux conduit une troupe de
   divinités; l'un mène à sa suite des Dryades et des
-  Sylvains; et l'autre des Dieux des fleuves et des 
-  Naïades. 
+  Sylvains; et l'autre des Dieux des fleuves et des
+  Naïades.
   Flore chante ce récit pour inviter Vénus à descendre
   en terre.
 }
@@ -83,7 +83,7 @@
 \includeScore "AAGflore"
 \markup \title \fill-line {
   \line {
-    On reprend le chœur 
+    On reprend le chœur
     \italic { Nous goûtons une paix profonde }
     page \page-refII #'AACchoeur .
   }
@@ -119,7 +119,7 @@
   \new Staff {
     \keys re \minor
     \time 4/4
-    \clef "basse" 
+    \clef "basse"
     sol,4 sol, la, si, | \custosNote do4
   }
   \layout {
@@ -368,7 +368,9 @@
 \includeScore "FDZair"
 
 \markup \title \fill-line {
-  \line { On reprend le chœur \italic { Chantons les plaisirs charmants }
-          page \page-refIII #'FDKchoeur . }
+  \line {
+    On reprend le chœur \italic { Chantons les plaisirs charmants }
+    page \page-refIII #'FDKchoeur .
+  }
 }
 \actEnd \markup { FIN DU CINQUIÈME ET DERNIER ACTE. }

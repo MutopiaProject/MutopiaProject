@@ -11,8 +11,8 @@
   >>
   \layout{
     \context {
-	  \PianoStaff
-	  \consists #Span_stem_engraver
+      \PianoStaff
+      \consists #Span_stem_engraver
     }
   }
 }

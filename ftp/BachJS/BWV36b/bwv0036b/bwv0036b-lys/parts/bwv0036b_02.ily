@@ -1,6 +1,6 @@
 pieceName = "2. RECITATIV."
 instInfo = #(format "~A, ~A"
-  #'tenorName #'continuoName )
+                    #'tenorName #'continuoName )
 
 globalMarksBreaks = {
   s1*13 \bar "|."
@@ -71,4 +71,3 @@ contFigBass = \figuremode {
   r4 <6 4>8 <5 _+>
   <_>2
 }
-

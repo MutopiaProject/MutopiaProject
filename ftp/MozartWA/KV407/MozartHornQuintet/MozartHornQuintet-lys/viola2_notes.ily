@@ -330,7 +330,7 @@ violaTwoMvtIII = \relative c'
   bes8( c16 d ees8 g,) |
   c4( bes8 aes) |
   g4
-  
+
   %repeat
   r4 |
   r8 g4\fp g8 |
@@ -446,4 +446,3 @@ violaTwoMvtIII = \relative c'
   ees4 ees, |
   ees r |
 }
-

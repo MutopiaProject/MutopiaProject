@@ -2,14 +2,14 @@
 \include "header.ly"
 \include "cello.ly"
 
-BbTrombone =  \transpose bes c' \CelloStaff %\CelloNotes 
+BbTrombone =  \transpose bes c' \CelloStaff %\CelloNotes
 
 \score {
   <<
     \context Staff=Trombone \BbTrombone
   >>
   \header {
-       instrument = "Trombone"
-     }
-   \midi  {}
+    instrument = "Trombone"
+  }
+  \midi  {}
 }

@@ -20,9 +20,11 @@
 %-------Typeset music
 \score {
   \keepWithTag #'printed
-        <<
-          \new Staff = "Staff_viola"  { \set Staff.instrumentName = #"Viola"
-                                          \clef alto \global \condenseRests \viola }
-        >>
-    \layout{ }
+  <<
+    \new Staff = "Staff_viola"  {
+      \set Staff.instrumentName = #"Viola"
+      \clef alto \global \condenseRests \viola
+    }
+  >>
+  \layout{ }
 }

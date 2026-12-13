@@ -93,4 +93,3 @@ koppThirtySix = \relative c''
     f4 r | \bar "|."
   }
 }
-

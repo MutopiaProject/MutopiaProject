@@ -15,11 +15,12 @@
     instrument = "Violin I"
   }
   \pageBreak
-  \score { % First Movement
+  \score {
+    % First Movement
     \header {
- %     title = ##f
-  %    subtitle = ##f
-  %    composer = ##f
+      %     title = ##f
+      %    subtitle = ##f
+      %    composer = ##f
       instrument = ##f
     }
     \new Staff = "violin" \with {
@@ -34,7 +35,8 @@
     \midi {}
   }
 
-  \score { % Second Movement
+  \score {
+    % Second Movement
     \header {
       title = ##f
       subtitle = ##f
@@ -49,11 +51,12 @@
       \compressFullBarRests
       \keepWithTag #'partOnly
       \violinISecondMov
-   }
+    }
     \layout {}
     \midi {}
   }
-  \score { % Third Movement
+  \score {
+    % Third Movement
     \header {
       title = ##f
       subtitle = ##f
@@ -75,12 +78,12 @@
   \paper {
 
     page-breaking =  #ly:page-turn-breaking
-  %   first-page-number = #2
+    %   first-page-number = #2
     print-all-headers = ##t
     ragged-last-bottom = ##f
 
 
-%  #(set-paper-size "letter")
+    %  #(set-paper-size "letter")
     top-margin = 0.35\in
     left-margin = 0.4\in
     right-margin = 0.4\in

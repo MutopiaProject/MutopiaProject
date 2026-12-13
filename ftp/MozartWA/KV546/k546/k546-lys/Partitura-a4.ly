@@ -13,58 +13,58 @@
 #(set-global-staff-size 12.60)
 
 Primo = \new StaffGroup {
-	<<
-	\new Staff { \violinoIPmo }
-	\new Staff { \violinoIIPmo }
-	\new Staff { \violaPmo }
-	\new Staff { \celloPmo }
-	>>
+  <<
+    \new Staff { \violinoIPmo }
+    \new Staff { \violinoIIPmo }
+    \new Staff { \violaPmo }
+    \new Staff { \celloPmo }
+  >>
 }
 Secondo = \new StaffGroup {
-	<<
-	\new Staff { \violinoISndo }
-	\new Staff { \violinoIISndo }
-	\new Staff { \violaSndo }
-	\new Staff { \celloSndo }
-	>>
+  <<
+    \new Staff { \violinoISndo }
+    \new Staff { \violinoIISndo }
+    \new Staff { \violaSndo }
+    \new Staff { \celloSndo }
+  >>
 }
 
 \book {
-	\score {
-		<<
-		\Primo
-		\mI
-		\staffinstvlI
-		\staffinstvlII
-		\staffinstvla
-		\staffinstvlc
-		>>
-		\layout { indent = 1.4\cm }
-	}
-	\score {
-		\unfoldRepeats { \Primo }
-		\midi {
-			\context {
-				\Score
-				tempoWholesPerMinute = #(ly:make-moment 40 4)
-			}
-		}
-	}
-	\score {
-		<<
-		\Secondo
-		\mII
-		>>
-		\header { piece = "FUGA" }
-		\layout { }
-	}
-	\score {
-		\unfoldRepeats { \Secondo }
-		\midi {
-			\context {
-				\Score
-				tempoWholesPerMinute = #(ly:make-moment 112 4)
-			}
-		}
-	}
+  \score {
+    <<
+      \Primo
+      \mI
+      \staffinstvlI
+      \staffinstvlII
+      \staffinstvla
+      \staffinstvlc
+    >>
+    \layout { indent = 1.4\cm }
+  }
+  \score {
+    \unfoldRepeats { \Primo }
+    \midi {
+      \context {
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 40 4)
+      }
+    }
+  }
+  \score {
+    <<
+      \Secondo
+      \mII
+    >>
+    \header { piece = "FUGA" }
+    \layout { }
+  }
+  \score {
+    \unfoldRepeats { \Secondo }
+    \midi {
+      \context {
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 112 4)
+      }
+    }
+  }
 }

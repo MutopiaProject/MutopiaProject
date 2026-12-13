@@ -4,10 +4,10 @@
 % LESSON XLVII.  Allegretto by Couperin.
 
 \score {
-	  \new PianoStaff <<
-	  	    \set PianoStaff.connectArpeggios = ##t
-		    \new Staff = "upper" { \clef treble \global \LessonXLVIIUpper }
-		    \new Staff = "lower" { \clef bass \global \LessonXLVIILower }
-	  >>
-	  \layout{ }
+  \new PianoStaff <<
+    \set PianoStaff.connectArpeggios = ##t
+    \new Staff = "upper" { \clef treble \global \LessonXLVIIUpper }
+    \new Staff = "lower" { \clef bass \global \LessonXLVIILower }
+  >>
+  \layout{ }
 }

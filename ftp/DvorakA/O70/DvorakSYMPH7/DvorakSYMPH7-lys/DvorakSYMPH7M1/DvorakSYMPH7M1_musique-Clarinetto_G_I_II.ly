@@ -235,8 +235,8 @@ SgMaClarinettoI = \relative c'' {
   a!4 ( g8 f!4 e8 )
   d4 ( e8 c4 e8 )
   d8.
-    \footnote \markup {"(5)"} #'(1.5 . 0) \markup { \italic "5 - According to N. Simrock 1885"}
-    ^\markup {\italic "[con forza]"}
+  \footnote \markup {"(5)"} #'(1.5 . 0) \markup { \italic "5 - According to N. Simrock 1885"}
+  ^\markup {\italic "[con forza]"}
   e16 d e c4. \fz ~
   c8. d16 c d b4. \fz ~
   b8. c16 b c a4. \fz ~
@@ -318,13 +318,15 @@ SgMaClarinettoI = \relative c'' {
       {\stemDown bes2. \stemNeutral}{
         \once \override TrillSpanner #'outside-staff-priority = #500
         s4 \startTrillSpan ^\markup {\tiny \natural} s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {bes,2.}{
         s4 \startTrillSpan _\markup {\tiny \natural} s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   \set Staff.soloText = #"1."
   r8 bes' ([bes,]) bes ([bes,]) r
@@ -886,4 +888,3 @@ voiceSgMaClarinettoIAII = \new Voice {
   \clef treble
   \partcombine \SgMaClarinettoI \SgMaClarinettoII
 }
-

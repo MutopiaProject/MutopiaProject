@@ -72,12 +72,12 @@ nachschlag = {
 
 setUpPrallSpanner = {
   \override TrillSpanner.bound-details.left.text = \markup {
-      \halign #-1.1 \concat { 
-        \raise #1.0 
-        \smaller 
-        \musicglyph #"scripts.upprall" 
-        \hspace #-.6
-      }
+    \halign #-1.1 \concat {
+      \raise #1.0
+      \smaller
+      \musicglyph #"scripts.upprall"
+      \hspace #-.6
+    }
   }
   \override TrillSpanner.bound-details.right.padding = #'3.0
   \override TrillSpanner.bound-details.left.padding = #'0
@@ -141,7 +141,8 @@ smallNotehead = {
   \override NoteHead.font-size = #-4
   \override Accidental.font-size = #-4
   \override Beam.beam-thickness = #0.35
-  \override Beam.length-fraction = #0.7 }
+  \override Beam.length-fraction = #0.7
+}
 noteLeft = \once \override NoteColumn #'force-hshift = #-0.7
 longerStem = \once \override Stem #'length-fraction = #(magstep 2)
 hideAccidental = \once \override Voice.Accidental.stencil = ##f

@@ -16,7 +16,7 @@
     \bar "|."
   }
   \tag #'recit {
-    s2 s2  
+    s2 s2
     s4
     s2^\markup \scenic "(snuda il brando.)"
     s2
@@ -31,11 +31,11 @@
     s2. s1*5
     s2.
     s4 s1*4
-    s2 s2 s8. 
-    \once \override TextScript #'self-alignment-X = #1 
+    s2 s2 s8.
+    \once \override TextScript #'self-alignment-X = #1
     s16^\markup \scenic "(Cleopatra parte.)"
     s1 s1 s2
-    s2 s2 
+    s2 s2
     s2 s1*3
     s1 s1*2 s4
     s2. s1*2 s4

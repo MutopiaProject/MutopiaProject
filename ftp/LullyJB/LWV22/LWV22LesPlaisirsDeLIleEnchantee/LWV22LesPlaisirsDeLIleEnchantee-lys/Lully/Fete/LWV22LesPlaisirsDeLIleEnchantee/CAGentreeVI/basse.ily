@@ -16,4 +16,4 @@ do'2 sib |
 la2. sol8 fa |
 sib4 sib, la, sol, |
 re mib re re, |
-sol,2. 
+sol,2.

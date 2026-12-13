@@ -24,4 +24,4 @@ re'2 mi'8 mi' fa' sol' |
 do'2 re'4 re' |
 re' si mi'4. mi'8 |
 fa'4 sol' sol'4. sol'8 |
-mi'2 ~ mi'4. 
+mi'2 ~ mi'4.

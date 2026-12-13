@@ -23,4 +23,4 @@ sol2 sol4. sol8 |
 fa2. fa4 |
 sol2 sol4. sol8 |
 fa4 mi8 fa sol4. sol8 |
-sol2 ~ sol4. 
+sol2 ~ sol4.

@@ -35,10 +35,11 @@ SgMaCornoIII = \relative c {
 
   \TempoI
 
-  <<{
-    c'2. \pp ~
-    \repeat unfold 6 {c2. ~}
-    c8 r r r4 r8
+  <<
+    {
+      c'2. \pp ~
+      \repeat unfold 6 {c2. ~}
+      c8 r r r4 r8
     }
     \new Voice
     {
@@ -46,7 +47,8 @@ SgMaCornoIII = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 7 {s2.}
-  }>>
+    }
+  >>
   R1 * 6/8 * 2
 
   \tag #'quoteCornoIV {
@@ -55,7 +57,7 @@ SgMaCornoIII = \relative c {
   \elseTag #'quoteCornoIV {
     r8. e16 \p \Solo e,8 bes' r r
   }
-  
+
   r8. e16 e,8 bes'8 r r
   R1 * 6/8 * 4
   r4 r8 des4. \f
@@ -136,8 +138,12 @@ SgMaCornoIII = \relative c {
   c4. \< aes-> \!
   r8 r aes \f ~ aes4. ~
   <<{aes2.}{s4 \> s4 s8 s16 s16 \!}>>
-  <<{aes2. -\tweak #'minimum-length #11 ~}{\rightDynamic s8 \p s8 \bracketedHairpin s -\tweak #'X-offset #-1.8 \> s
-    s s16 s16}>>
+  <<
+    {aes2. -\tweak #'minimum-length #11 ~}{
+      \rightDynamic s8 \p s8 \bracketedHairpin s -\tweak #'X-offset #-1.8 \> s
+      s s16 s16
+    }
+  >>
   aes2. \pp
   \dynamicLineSpannerStandard
 
@@ -337,8 +343,9 @@ SgMaCornoIII = \relative c {
 
   \mark \default    % Mark P - mesure 287
 
-  <<{
-    \repeat unfold 9 {c,2. ~}
+  <<
+    {
+      \repeat unfold 9 {c,2. ~}
     }
     \new Voice
     {
@@ -346,7 +353,8 @@ SgMaCornoIII = \relative c {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 9 {s2.}
-  }>>
+    }
+  >>
   c4 r8 r4 r8
   R1 * 6/8 * 4
 
@@ -382,16 +390,17 @@ SgMaCornoIV = \relative c, {
 
   \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \transposition d'	% Ligne à modifier pour obtenir une transposition vers une autre tonalité
 
   \TempoI
 
-  <<{
-    c2. \pp ~|
-    \repeat unfold 6 {c2. ~}|
-    c8 r r r4 r8|
+  <<
+    {
+      c2. \pp ~|
+      \repeat unfold 6 {c2. ~}|
+      c8 r r r4 r8|
     }
     \new Voice
     {
@@ -399,16 +408,19 @@ SgMaCornoIV = \relative c, {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 7 {s2.}
-  }>>
+    }
+  >>
   R1 * 6/8 * 2
   \clef treble
 
   \transposition d
 
   \oneMMRNumberOff
-  
-  \cueDuring #"scoreSgMaCornoIII" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Corno III"}
-    \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2}
+
+  \cueDuring #"scoreSgMaCornoIII" #DOWN {
+    s4 * 0 ^\markup { \fontsize #-3 "Corno III"}
+    \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2
+  }
   \revert MultiMeasureRest #'staff-position
   \oneMMRNumberOn
 
@@ -477,17 +489,21 @@ SgMaCornoIV = \relative c, {
   R1 * 6/8 * 4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMaCornoI" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Corni I & II"}
-     \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2
-     \override MultiMeasureRest #'staff-position = #4 R1 * 6/8 * 3}
+  \cueDuring #"scoreSgMaCornoI" #DOWN {
+    s4 * 0 ^\markup { \fontsize #-3 "Corni I & II"}
+    \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2
+    \override MultiMeasureRest #'staff-position = #4 R1 * 6/8 * 3
+  }
   \oneMMRNumberOn
 
   R1 * 6/8 * 3
   \pageTurn
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMaCornoI" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Corni I & II"}
-    \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2}
+  \cueDuring #"scoreSgMaCornoI" #DOWN {
+    s4 * 0 ^\markup { \fontsize #-3 "Corni I & II"}
+    \override MultiMeasureRest #'staff-position = #6 R1 * 6/8 * 2
+  }
   \oneMMRNumberOn
 
   <<{g'2.}{s4 \f -\tweak #'minimum-length #5 \> s s8 s16 s16 \!}>>
@@ -545,14 +561,16 @@ SgMaCornoIV = \relative c, {
 
   \mark \default    % Mark I forcé - mesure 165
 
-  <<{
-    d2. ~
-    d
+  <<
+    {
+      d2. ~
+      d
     }
     {
       s4 \fp \> s s
       s s s8 s16 s \!
-  }>>
+    }
+  >>
   d2. \fp \> ~
   <<{d}{s4 s s8 s16 s \!}>>
   R1 * 6/8 * 9
@@ -681,8 +699,9 @@ SgMaCornoIV = \relative c, {
 
   \mark \default    % Mark P - mesure 287
 
-  <<{
-    \repeat unfold 9 {c,2. ~}
+  <<
+    {
+      \repeat unfold 9 {c,2. ~}
     }
     \new Voice
     {
@@ -690,14 +709,15 @@ SgMaCornoIV = \relative c, {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 9 {s2.}
-  }>>
+    }
+  >>
   c4 r8 r4 r8
   R1 * 6/8 * 3
   r4 r8 r4 c'8 \pp
 
   \mark \default    % Mark Q - mesure 301
 
-% Si appelé par le cor II, on ajoute le cor III et IV sur ce cor IV
+  % Si appelé par le cor II, on ajoute le cor III et IV sur ce cor IV
 
   \tag #'quoteCornoII
   {
@@ -706,15 +726,16 @@ SgMaCornoIV = \relative c, {
     s1. * 6
   }
   \elseTag #'quoteCornoII {
-    <<{
-      c2. ~
-      c ~
-      c ~
-      c ~
-      c ~
-      c ~
-      c \dim ~
-      c
+    <<
+      {
+        c2. ~
+        c ~
+        c ~
+        c ~
+        c ~
+        c ~
+        c \dim ~
+        c
       }
       \new Voice
       {
@@ -722,8 +743,9 @@ SgMaCornoIV = \relative c, {
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #2
         \repeat percent 8 {s2.}
-    }>>
-}    
+      }
+    >>
+  }
 
   \TempoIPocoRit    % Mesure 309
 

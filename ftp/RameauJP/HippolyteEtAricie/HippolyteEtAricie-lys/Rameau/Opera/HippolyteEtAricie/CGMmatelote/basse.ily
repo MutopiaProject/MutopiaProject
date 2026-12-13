@@ -18,4 +18,4 @@ r4 re' re r |
 r mib' re' do' |
 sib sol sib, r |
 r do' re' re |
-sol sol sol, 
+sol sol sol,

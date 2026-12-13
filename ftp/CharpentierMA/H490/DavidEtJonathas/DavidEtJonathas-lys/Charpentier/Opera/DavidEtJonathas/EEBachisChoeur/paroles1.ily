@@ -20,5 +20,5 @@ Que Da -- vid a -- vec nous s'u -- nis -- se.
 Cou -- rons, cou -- rons, cou -- rons, cou -- "rons :" cher -- chons dans les com -- bats
 cher -- chons dans les com -- bats
 ou le tri -- omphe ou le tré -- pas
-ou le tri -- omphe ou le tri -- omphe 
+ou le tri -- omphe ou le tri -- omphe
 ou le tri -- omphe ou le tré -- pas.

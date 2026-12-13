@@ -70,4 +70,4 @@ re''4 fa''2 ~|
 fa''4 mi''2 ~|
 mi''4. re''16 ( dod'' )\appoggiatura dod''2 re''4 |
 re'' dod''4. re''8 |
-re''4 
+re''4

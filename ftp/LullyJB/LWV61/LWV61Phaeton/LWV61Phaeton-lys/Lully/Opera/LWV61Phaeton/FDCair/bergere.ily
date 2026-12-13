@@ -26,4 +26,4 @@ sib'4. do''8 re''4 re''4. mi''8 fa''4 |
 sol''4. fa''8 mi''4 fa'' re''2 |
 mi''4. fa''8 sol''4 fa'' re''2 |
 mi''4 do'' fa'' sol'' mi''4. fa''8 |
-fa''2. ~ fa''4. 
+fa''2. ~ fa''4.

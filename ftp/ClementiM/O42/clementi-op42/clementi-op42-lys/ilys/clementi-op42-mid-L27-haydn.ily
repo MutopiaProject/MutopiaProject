@@ -3,13 +3,14 @@
 
 % LESSON XXVII. God Save the Emperor. Composed by Dr. Haydn.
 
-\book {   \bookOutputName "clementi-op42-les27-haydn-adag"
+\book {
+  \bookOutputName "clementi-op42-les27-haydn-adag"
   \score {
-	\unfoldRepeats
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXVIIUpper
-		    \new Staff = "lower" \LessonXXVIILower
-	  >>
-	  \midi { }
+    \unfoldRepeats
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXVIIUpper
+      \new Staff = "lower" \LessonXXVIILower
+    >>
+    \midi { }
   }
 }

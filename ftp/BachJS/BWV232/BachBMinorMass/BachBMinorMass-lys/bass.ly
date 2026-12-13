@@ -1,7 +1,7 @@
 \version "2.11.48"
 
-\include "defs.ily" 
-\include "bass_notes.ily" 
+\include "defs.ily"
+\include "bass_notes.ily"
 
 instrument = "Bass"
 
@@ -34,4 +34,3 @@ instrument = "Bass"
     >>
   }
 }
-

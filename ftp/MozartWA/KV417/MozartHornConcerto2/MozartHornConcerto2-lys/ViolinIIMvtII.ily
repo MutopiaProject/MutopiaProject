@@ -82,21 +82,20 @@ violinIIMvtII = \relative c'
   r aes aes |
   r g( bes) |
   bes8.
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    d16(
-    \set stemLeftBeamCount = #2
-    c a) |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  d16(
+  \set stemLeftBeamCount = #2
+  c a) |
   bes8 d, d |
   r d d |
   r ees( e) |
   f8.
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    d16(
-    \set stemLeftBeamCount = #2
-    ees c) |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  d16(
+  \set stemLeftBeamCount = #2
+  ees c) |
   bes8 bes\pp bes |
   bes4 r8 |
 }
-

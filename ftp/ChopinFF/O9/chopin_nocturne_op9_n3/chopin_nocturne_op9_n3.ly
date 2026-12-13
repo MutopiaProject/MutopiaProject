@@ -3,7 +3,7 @@
 % LilyPond template for keyboard solo piece
 %
 % For Javier's templating request project, Spring 2014
-% 
+%
 %%--------------------------------------------------------------------
 
 \version "2.18.2"
@@ -21,13 +21,13 @@
 #(set-global-staff-size 20)
 
 \paper {
-    top-margin = 8\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
-    ragged-bottom = ##f
-%    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
+  ragged-bottom = ##f
+  %    ragged-last-bottom = ##f
 }
 
 %---------------------------------------------------------------------
@@ -35,27 +35,27 @@
 %--for usage and possible values for header variables.
 %---------------------------------------------------------------------
 \header {
-    title = "Nocturne"
-    composer = "F. Chopin"
-    opus = "Opus 9, No. 3"
-    %piece = "Left-aligned header"
-    date = "1832"
-    style = "Romantic"
-    source = "G. Schirmer,1915"
+  title = "Nocturne"
+  composer = "F. Chopin"
+  opus = "Opus 9, No. 3"
+  %piece = "Left-aligned header"
+  date = "1832"
+  style = "Romantic"
+  source = "G. Schirmer,1915"
 
-    maintainer = "Glen Larsen"
-    maintainerEmail = "glenl.glx (at) gmail.com"
-    license = "CC-BY-SA-4.0"
+  maintainer = "Glen Larsen"
+  maintainerEmail = "glenl.glx (at) gmail.com"
+  license = "CC-BY-SA-4.0"
 
-    mutopiatitle = "Nocturne No. 3"
-    mutopiacomposer = "ChopinFF"
-    %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument
-    %--Multiple instruments are separated by a comma
-    mutopiainstrument = "Piano"
+  mutopiatitle = "Nocturne No. 3"
+  mutopiacomposer = "ChopinFF"
+  %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument
+  %--Multiple instruments are separated by a comma
+  mutopiainstrument = "Piano"
 
- footer = "Mutopia-2014/05/26-1955"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/05/26-1955"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -104,20 +104,22 @@ cadenzaB = {
 trebleCadenza = {
   \cadenzaOn
   \acciaccatura{b8} fis2~ fis8[ <b-1>] % \bar ""
-  << {
-    \override NoteHead.font-size = #-4
-    \override Accidental.font-size = #-4
-    \cadenzaA
-    \cadenzaB
-    \revert Accidental.font-size
-    \revert NoteHead.font-size
-  } \\ {
-    \override NoteHead.font-size = #-4
-    \override Accidental.font-size = #-4
-    #(skip-of-length cadenzaA) s16*42 bis16[ cis b] ais!16.[ e32] \bar ""
-    \revert Accidental.font-size
-    \revert NoteHead.font-size
-  } >>
+  <<
+    {
+      \override NoteHead.font-size = #-4
+      \override Accidental.font-size = #-4
+      \cadenzaA
+      \cadenzaB
+      \revert Accidental.font-size
+      \revert NoteHead.font-size
+    } \\ {
+      \override NoteHead.font-size = #-4
+      \override Accidental.font-size = #-4
+      #(skip-of-length cadenzaA) s16*42 bis16[ cis b] ais!16.[ e32] \bar ""
+      \revert Accidental.font-size
+      \revert NoteHead.font-size
+    }
+  >>
   \cadenzaOff
 }
 
@@ -258,7 +260,7 @@ upperStaff = \relative c'' {
   cis8[\trill r16 b( cis8] dis8)[ r16 cis( dis8] |
   fis8-!) e2-> e8( |
   e8[) \once\override TupletBracket.bracket-visibility = ##f
-       \tuplet 5/4 { gis,32 ais gis <fisis-1> gis ais <b-1> cis dis <e-1> <fis!-2> <fisis-3> ais gis fis <e-1> <dis-3> e dis cis dis32] e gis, dis'32.->( cis64) } |
+  \tuplet 5/4 { gis,32 ais gis <fisis-1> gis ais <b-1> cis dis <e-1> <fis!-2> <fisis-3> ais gis fis <e-1> <dis-3> e dis cis dis32] e gis, dis'32.->( cis64) } |
   \mybreak
 
   \once\override TupletBracket.bracket-visibility = ##f
@@ -269,7 +271,7 @@ upperStaff = \relative c'' {
 
   \once\override TupletBracket.bracket-visibility = ##f
   \tuplet 4/3 { <eis-1>16 fis gis <fis-1> <b-2> c c') <fis,,-3>( }
-    \tuplet 4/3 { <e-1> eis fis <eis-1> ais <b-1> b') eis,,( } |
+  \tuplet 4/3 { <e-1> eis fis <eis-1> ais <b-1> b') eis,,( } |
   e4.~) e4 dis8 |
   cis8( dis-> cis gis4 cis8 |
   ais'4.->) \tuplet 4/3 { gis8 fis eis dis }  |
@@ -293,8 +295,10 @@ upperStaff = \relative c'' {
   ais4 gis8) gis'4.~ |
   \mybreak
 
-  << { gis16( fis eis dis <cisis-1> <dis-3> \stemDown <e-4> <eis-5>) <gisis,-1> <ais-3> \tuplet 3/2 { b16 eis, ais } }
-     \new Voice{ \voiceTwo \stemUp s16*6 s16*4 \once\override TupletNumber.stencil = ##f \tuplet 3/2 { <b-4>16 <eis,-1> <ais-3> } } >> \oneVoice |
+  <<
+    { gis16( fis eis dis <cisis-1> <dis-3> \stemDown <e-4> <eis-5>) <gisis,-1> <ais-3> \tuplet 3/2 { b16 eis, ais } }
+    \new Voice{ \voiceTwo \stemUp s16*6 s16*4 \once\override TupletNumber.stencil = ##f \tuplet 3/2 { <b-4>16 <eis,-1> <ais-3> } }
+  >> \oneVoice |
   <gis-2>4.-> <fis-1>4~( fis16 <eis-2> |
   <eis-1>4) <ais-4>4.-> <ais-3>8 |
   <ais-2>8( b) r8 r4 r8 |
@@ -326,22 +330,29 @@ upperStaff = \relative c'' {
 
   b16( ais gis fis eis\trill <dis-2> <eis-3> <fis-4> <gis-5> <b,-1> <cis-4> <ais-2>16) |
   ais2.~-> |
-  << { ais4. \acciaccatura{b16 ais <gisis-1> <cis-2> }
-       \stemUp <dis-5>8*1/2^([
-         \override NoteHead.font-size = #-4
-         \override Accidental.font-size = #-4
-         d cis c
-         \revert NoteHead.font-size
-         \revert Accidental.font-size
-         <b-1>8]) \stemNeutral
-     }
-     \new Voice {\voiceTwo s4. dis4 b8 } >> |
+  <<
+    {
+      ais4. \acciaccatura{b16 ais <gisis-1> <cis-2> }
+      \stemUp <dis-5>8*1/2^([
+      \override NoteHead.font-size = #-4
+      \override Accidental.font-size = #-4
+      d cis c
+      \revert NoteHead.font-size
+      \revert Accidental.font-size
+      <b-1>8]) \stemNeutral
+    }
+    \new Voice {\voiceTwo s4. dis4 b8 }
+  >> |
   ais4( gis8) gis'4.~( |
   \mybreak
 
-  << { \tuplet 8/6 { gis16[ fis eis dis <cisis-1> <dis-4> <cisis-3> <cis-2>16]) }
-       \tuplet 9/6 { <cisis-1>16_[( <dis-3> <e-4> <eis-5> <gisis,-1> <ais-3> b eis, ais16]) } }
-     \new Voice { \voiceTwo s8*5 \stemUp <b-4>16*2/3[ <eis,-1> <ais-3> ] } >> |
+  <<
+    {
+      \tuplet 8/6 { gis16[ fis eis dis <cisis-1> <dis-4> <cisis-3> <cis-2>16]) }
+      \tuplet 9/6 { <cisis-1>16_[( <dis-3> <e-4> <eis-5> <gisis,-1> <ais-3> b eis, ais16]) }
+    }
+    \new Voice { \voiceTwo s8*5 \stemUp <b-4>16*2/3[ <eis,-1> <ais-3> ] }
+  >> |
   <gis-2>4.( <fis-1>4) r16 <eis-2>16 |
   <eis-1>8 ais2-> ais8 |
   ais8( cis) r r4 b8~ |
@@ -670,9 +681,13 @@ lowerStaff = \relative c {
   }                             % end of tuplet list
 
   % 2nd voice is strictly for the pedal notation (which didn't like the cross staff thing.)
-  << { \once\bareTuplet \tuplet 3/2 { \oneVoice eis8(<cis'-3> <b'-1> <gis-4> <cis-2> <b-3> }
-       \change Staff="upper" \once\stemDown <gis'_1>2) \change Staff="lower" } \\
-     { s8\sustainOn s8 s4 s4\sustainOff } >> |
+  <<
+    {
+      \once\bareTuplet \tuplet 3/2 { \oneVoice eis8(<cis'-3> <b'-1> <gis-4> <cis-2> <b-3> }
+      \change Staff="upper" \once\stemDown <gis'_1>2) \change Staff="lower"
+    } \\
+    { s8\sustainOn s8 s4 s4\sustainOff }
+  >> |
 
   \key b \major \time 6/8
 
@@ -716,24 +731,24 @@ lowerStaff = \relative c {
 
 %-------Typeset music and generate midi
 \score {
-    \context PianoStaff <<
-        %-Midi instrument values at
-        % http://lilypond.org/doc/v2.18/Documentation/snippets/midi#midi-demo-midiinstruments
-        \set PianoStaff.midiInstrument = "acoustic grand"
-        \new Staff = "upper" \with {
-          \consists "Span_arpeggio_engraver"
-        } {
-          \clef treble
-          \global
-          \upperStaff
-        }
-        \new Dynamics { \dynamicsMarkup }
-        \new Staff = "lower" {
-          \clef bass
-          \global
-          \lowerStaff
-        }
-    >>
-    \layout{ }
-    \midi  { \tempo 4. = 66 }
+  \context PianoStaff <<
+    %-Midi instrument values at
+    % http://lilypond.org/doc/v2.18/Documentation/snippets/midi#midi-demo-midiinstruments
+    \set PianoStaff.midiInstrument = "acoustic grand"
+    \new Staff = "upper" \with {
+      \consists "Span_arpeggio_engraver"
+    } {
+      \clef treble
+      \global
+      \upperStaff
+    }
+    \new Dynamics { \dynamicsMarkup }
+    \new Staff = "lower" {
+      \clef bass
+      \global
+      \lowerStaff
+    }
+  >>
+  \layout{ }
+  \midi  { \tempo 4. = 66 }
 }

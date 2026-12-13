@@ -18,43 +18,50 @@
 \include "Common/Version.ly"
 
 staffSgMbFlautoIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbFlautoIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbFlautoIAII
+}
 staffSgMbOboeIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbOboeIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbOboeIAII
+}
 staffSgMbClarinettoIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbClarinettoIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbClarinettoIAII
+}
 staffSgMbFagottoIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbFagottoIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbFagottoIAII
+}
 staffSgMbCornoIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbCornoIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbCornoIAII
+}
 staffSgMbCornoIIIAIV = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbCornoIIIAIV}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbCornoIIIAIV
+}
 staffSgMbTrombaIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbTrombaIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbTrombaIAII
+}
 staffSgMbTromboneIAII = \new Staff {
-	\set Staff.soloText = #"1."
-	\set Staff.soloIIText = #"2."
-	\voiceSgMbTromboneIAII}
+  \set Staff.soloText = #"1."
+  \set Staff.soloIIText = #"2."
+  \voiceSgMbTromboneIAII
+}
 staffSgMbTromboneIII = \new Staff {\voiceSgMbTromboneIII}
 staffSgMbTimpani = \new Staff {\voiceSgMbTimpani}
 staffSgMbViolinoI = \new Staff \with {\consists "Mark_engraver" \consists "Metronome_mark_engraver" \consists "Staff_collecting_engraver"}
-   {\voiceSgMbViolinoI}
+{\voiceSgMbViolinoI}
 staffSgMbViolinoII = \new Staff {\voiceSgMbViolinoII}
 staffSgMbViola = \new Staff {\voiceSgMbViola}
 staffSgMbVioloncello = \new Staff {\voiceSgMbVioloncello}
 staffSgMbContrabasso = \new Staff {\voiceSgMbContrabasso}
-

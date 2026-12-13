@@ -392,4 +392,3 @@ hornOneMvtI = \relative c''
   e r r |
   c r r | \bar "|."
 }
-

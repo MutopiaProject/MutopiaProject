@@ -44,8 +44,8 @@ staffOneVoiceOneNotes =
     <a c' e'>4 d'8-4 c' b4 ais-2
     %16
     <g b>4 b8.-> a!16-2 g4 b4\rest
-  } % repeat volta 
-}  
+  } % repeat volta
+}
 staffOneVoiceTwoNotes =
 \transpose c c'
 {
@@ -83,7 +83,7 @@ staffOneVoiceTwoNotes =
   %15
   d2 g4 cis-3
   %16
-  d4 d g 
+  d4 d g
 }
 staffOneVoiceThreeNotes =
 {

@@ -8,10 +8,10 @@ _
 
 En -- tre lui vous et moi
 en -- tre lui vous et moi ju -- rons ju -- rons ma bel -- le
-une ar -- deur 
+une ar -- deur
 une ar -- deur é -- ter -- nel -- le
-en -- tre lui 
+en -- tre lui
 en -- tre lui vous et moi ju -- rons ju -- rons ma bel -- le
-une ar -- deur 
+une ar -- deur
 une ar -- deur é -- ter -- nel -- le
 "- le."

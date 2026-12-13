@@ -48,4 +48,3 @@ koppEighteen = \relative c''
     c g e' g, c8
   }
 }
-

@@ -1,19 +1,19 @@
 \header {
-	title = "Mendelssohn"
-	composer = "Felix Mendelssohn-Bartholdy (1809-1847)"
-	mutopiatitle = "Mendelssohn (hymntune)"
-	mutopiacomposer = "Mendelssohn-BartholdyF"
-	mutopiainstrument = "Voice (SATB)"
-	license = "CC0-1.0"
-	date = ""
-	maintainer = "Steve Dunlop"
-	maintainerWeb = "http://www.nerstrand.net"
-	maintainerEmail = "music@nerstrand.net"
-	style = "Hymn"
-	source = "www.cyberhymnal.org"
-	lastupdated = "2008-01-12"
- footer = "Mutopia-2008/01/13-1261"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Mendelssohn"
+  composer = "Felix Mendelssohn-Bartholdy (1809-1847)"
+  mutopiatitle = "Mendelssohn (hymntune)"
+  mutopiacomposer = "Mendelssohn-BartholdyF"
+  mutopiainstrument = "Voice (SATB)"
+  license = "CC0-1.0"
+  date = ""
+  maintainer = "Steve Dunlop"
+  maintainerWeb = "http://www.nerstrand.net"
+  maintainerEmail = "music@nerstrand.net"
+  style = "Hymn"
+  source = "www.cyberhymnal.org"
+  lastupdated = "2008-01-12"
+  footer = "Mutopia-2008/01/13-1261"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 \version "2.10.10"
 % #(set-default-paper-size "letter")
@@ -24,43 +24,46 @@ Tenor = { { \key f \major a4 a a4. g8 f4 c' c'2 c'4 c' d' d' c' c' c'2 a4 a a4. 
 Bass = { { \key f \major f4 f f c8 c a,4 f, c2 a,4 a, bes, bes, c c f,2 f4 f f c8 c d4 c b,2 a,4 b, c e, f, g, c2 c'4 c' c' a e f c2 c'4 c' c' a e f c2 bes,4 bes, bes, bes, bes, d g2 bes4 ( bes ) a f8 f c4 c f,2 <<bes4 bes, >><<bes bes, >><<bes bes, >><<a bes, >>bes, d g f e bes bes f8 f c4 c f2  \bar "|." } }
 
 
-  \score {
-    \context GrandStaff <<
-      \context Staff = upper <<
-        \set Staff.printPartCombineTexts = ##f
-        \partcombine
-        {   #(set-accidental-style 'modern-cautionary) \Soprano }
-        { \Alto}
-      >>  
-      \context Staff = lower <<
-        \set Staff.printPartCombineTexts = ##f
-        \clef bass
-        \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
-        { \Bass }
-      >>  
+\score {
+  \context GrandStaff <<
+    \context Staff = upper <<
+      \set Staff.printPartCombineTexts = ##f
+      \partcombine
+      {   #(set-accidental-style 'modern-cautionary) \Soprano }
+      { \Alto}
     >>
-\midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 115 4 ) } }
-\layout {
-  between-system-space = 1\mm
-  \context {
-    \Score
-    % defaults
-    % (shortest-duration-space . 2.0)
-    % (spacing-increment . 1.2)
-    % (base-shortest-duration . ,(ly:make-moment 1 8))
-    % tighter spacing
-    \override SpacingSpanner #'shortest-duration-space = #2.8
-    \override SpacingSpanner #'spacing-increment = #0.6
-    \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
-    \remove "Bar_number_engraver"
-  }
-  \context { \Staff 
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-  }
+    \context Staff = lower <<
+      \set Staff.printPartCombineTexts = ##f
+      \clef bass
+      \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
+      { \Bass }
+    >>
+  >>
+  \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 115 4 ) } }
+  \layout {
+    between-system-space = 1\mm
+    \context {
+      \Score
+      % defaults
+      % (shortest-duration-space . 2.0)
+      % (spacing-increment . 1.2)
+      % (base-shortest-duration . ,(ly:make-moment 1 8))
+      % tighter spacing
+      \override SpacingSpanner #'shortest-duration-space = #2.8
+      \override SpacingSpanner #'spacing-increment = #0.6
+      \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
+      \remove "Bar_number_engraver"
+    }
+    \context {
+      \Staff
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+    }
   }
 }
-\paper {  first-page-number = 2
-  print-first-page-number = ##t }
+\paper {
+  first-page-number = 2
+  print-first-page-number = ##t
+}
 % -- ABC Source file follows --
 %X:1
 %T:Mendelssohn

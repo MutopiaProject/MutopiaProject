@@ -20,7 +20,7 @@ layoutStaffSize = #17.5
     system-count = #17
   }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \violaMusic \globalMarksBreaks >>
+  << \violaMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_02.ily"
@@ -59,7 +59,7 @@ instInfoThree = \instInfo
 \include "parts/bwv0036b_05.ily"
 \bookpart {
   \singleInstScore \layoutStaffSize \pieceName
-                   << \violaMusic \globalMarksBreaks >>
+  << \violaMusic \globalMarksBreaks >>
 }
 
 \include "parts/bwv0036b_06.ily"
@@ -75,5 +75,5 @@ instInfoSeven = \instInfo
   \tacet \pieceNameSeven \instInfoSeven
   \markup { \vspace #3 }
   \singleInstScore \layoutStaffSize \pieceName
-                   << \violaMusic \globalMarksBreaks >>
+  << \violaMusic \globalMarksBreaks >>
 }

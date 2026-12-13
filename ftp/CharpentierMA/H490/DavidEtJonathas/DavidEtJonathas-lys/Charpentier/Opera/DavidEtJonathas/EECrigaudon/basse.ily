@@ -18,4 +18,4 @@ la2. fad4 |
 sol la si sol |
 la sol fad si |
 sol2 la |
-re2. 
+re2.

@@ -7,18 +7,18 @@ violinISecondMov =  \relative a' {
 
   \repeat volta 2 {
     a8(-\markup { \italic { mezza voce } }
-    | fis[)-. fis]-. \acciaccatura a16 g16[( fis32 g]) 
-      a4^\markup { \italic { ten. } } b8\fz
+    | fis[)-. fis]-. \acciaccatura a16 g16[( fis32 g])
+    a4^\markup { \italic { ten. } } b8\fz
     | e,4 \acciaccatura e16 d16( cis32 b) a4 a'8(
-    | fis[)-. fis]-. \acciaccatura a16 g16[( fis32 g]) 
-      a4 b16.( e32)
+    | fis[)-. fis]-. \acciaccatura a16 g16[( fis32 g])
+    a4 b16.( e32)
     | d8 cis8.[(\trill\fz b32 cis] d8) r
   }
 
   \repeat volta 2 {
     fis16.( d32)
-    | b8[-. b]-. \acciaccatura d16 cis16[( b32 cis]) 
-      d8.[ e32( fis] e[ d cis b)]
+    | b8[-. b]-. \acciaccatura d16 cis16[( b32 cis])
+    d8.[ e32( fis] e[ d cis b)]
     | a16[( gis]) gis8[( e']) d[( cis]) e16.[( cis32)]
     | a8[-. a]-. a'16.[( fis32]) d8[-. d]-. fis16.[( d32)]
     | b8[-. b]-. fis'16.[( d32]) b8[-. b( bis])\fz
@@ -29,8 +29,8 @@ violinISecondMov =  \relative a' {
     | fis[)-. fis]-. a( fis[)-. fis]-. a(
     | fis[)-. fis]-. \acciaccatura a16 g16[( fis32 g]) a4 b8\fz
     | e,4 \acciaccatura e16 d16( cis32 b) a16 b32 cis d e fis g! a b a g
-    | fis8[-. fis]-. \acciaccatura a16 g16[( fis32 g]) 
-      a8.[( ais16]) b16.[(\turn e32)]
+    | fis8[-. fis]-. \acciaccatura a16 g16[( fis32 g])
+    a8.[( ais16]) b16.[(\turn e32)]
     | d8 cis8.[(\trill\fz b32 cis]) d4
   }
 
@@ -64,26 +64,26 @@ violinISecondMov =  \relative a' {
 
   | fis8[)-.\p fis-.] \acciaccatura a16 g16([ fis32 g)] a4 b8\fz
   | e,4 \acciaccatura e16 d16( cis32 b) a16 b32 cis d e fis g! a b a g
-  | fis8[-. fis]-. \acciaccatura a16 g16[( fis32 g]) 
-    a8.[( ais16]) b16.[(\turn e32)]
+  | fis8[-. fis]-. \acciaccatura a16 g16[( fis32 g])
+  a8.[( ais16]) b16.[(\turn e32)]
   | d8 cis8.[(\trill\fz b32 cis]) d8 r a
-  | fis32( d) a( d) fis( d) fis( d) g( d) g( d) 
-    a'( fis) d-. fis-. a fis d d' cis b a g
+  | fis32( d) a( d) fis( d) fis( d) g( d) g( d)
+  a'( fis) d-. fis-. a fis d d' cis b a g
   | fis e fis gis a b cis d e d b gis b a gis a gis a gis a g a g a
   | g fis e d cis d e fis g a b cis d e fis g gis a gis a ais b ais b
   | a! b a b cis d e fis g fis g e d8 r fis,16.( d32)
 
   % 40
-  | b32( fis') d-. cis-. b( fis') e-. d-. cis( e) g!-. e-. 
-    d( fis) d-. cis-. b fis' g fis e d cis b
+  | b32( fis') d-. cis-. b( fis') e-. d-. cis( e) g!-. e-.
+  d( fis) d-. cis-. b fis' g fis e d cis b
   | a gis b a cis b d cis e d fis e d8[( cis]) e16.[( cis32)]
   | a gis a cis a cis e cis a a' g! e d cis d fis d fis a fis g fis e d
   | cis b ais b g' fis e d cis b ais b g' fis e d cis b ais b bis16 bis
   | cis32 fis a gis fis cis a fis gis b gis eis fis8 r cis'16.( a32)
   | fis cis a cis a cis fis cis a' fis cis' a fis cis a cis a cis fis cis a' fis cis' a
   | fis\p cis a cis fis cis a cis a' cis, a cis fis cis a cis fis cis a cis a' cis, a cis
-  | fis( d) a( d) fis( d) fis( d) g( d) g( d) 
-    a'( fis) d-. fis-. a fis d d' cis b a g
+  | fis( d) a( d) fis( d) fis( d) g( d) g( d)
+  a'( fis) d-. fis-. a fis d d' cis b a g
   | fis e fis gis a b cis d e d b gis b a gis a gis a gis a g a g a
   | g fis e d cis d e fis g a b cis d e fis g gis a gis a ais b ais b
 
@@ -97,9 +97,9 @@ violinISecondMov =  \relative a' {
   | d4 cis cis8 cis
 
 
-  \cadenzaOn c8[\fz\fermata ~ \tuplet 3/2 { c16 a fis] } 
-  \tuplet 3/2 { dis[ fis a] } 
-  \small c16[ a fis dis fis a c8 a fis dis fis a] 
+  \cadenzaOn c8[\fz\fermata ~ \tuplet 3/2 { c16 a fis] }
+  \tuplet 3/2 { dis[ fis a] }
+  \small c16[ a fis dis fis a c8 a fis dis fis a]
   \normalsize c4\p\fermata r8 \cadenzaOff
 
   \set Score.currentBarNumber = #58
@@ -109,7 +109,7 @@ violinISecondMov =  \relative a' {
   | r4 fis32( g fis g) b8-. r16 b a32( g fis e)
   | d8-. r16 b' a32( g fis e) d8-. r16 b\pp a32( g fis e)
   | d8-. r16 b''32(\f a) g-. fis-. e-. d-.
-    cis-. b-. a-. g-. fis-. e-. d-. cis-. b-. a-. b-. cis-.
+  cis-. b-. a-. g-. fis-. e-. d-. cis-. b-. a-. b-. cis-.
   | d8 r d'([ cis)] r e(
   | d) r d([ a)] r a(
   | fis) r d'\p cis32-. d-. e-. fis-. g-. a-. b-. cis-. d-. e-. fis-. g-.

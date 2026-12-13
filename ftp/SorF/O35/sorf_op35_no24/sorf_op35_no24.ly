@@ -15,9 +15,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/12/23-2087"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2015 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2015/12/23-2087"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2015 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -56,7 +56,7 @@ mbreak = { \break }
 
 upperVoice = \relative c {
   \voiceOne
-%  \set fingeringOrientations = #'(up)
+  %  \set fingeringOrientations = #'(up)
   \tempo "Allegro moderato."
 
   e16 e' g, b g b g b e, e' g, b e, e' g, b |
@@ -150,7 +150,7 @@ upperVoice = \relative c {
 }
 
 lowerVoice = \relative c {
-%  \set fingeringOrientations = #'(down)
+  %  \set fingeringOrientations = #'(down)
   \voiceTwo
   e2 e4 e |
   e2 e2 |
@@ -234,7 +234,7 @@ lowerVoice = \relative c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "Guitar tabs"
     <<
       \clef "moderntab"
@@ -242,7 +242,7 @@ lowerVoice = \relative c {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {
@@ -252,12 +252,16 @@ lowerVoice = \relative c {
 
 % markup from the bottom of the first page of the score.
 \markuplist {
-  \wordwrap-lines { \italic {
-    n.b. Le doigt qui fait la plus haute note doit la conserver tant qu'il n'est
-    pas obligé d'en faire une autre.
-  }}
-  \wordwrap-lines { \italic {
-    Der Finger welcher die höchste Note greift muss sie so lange anhalten bis es nöthig wird eine andere zu nehmen.
-  }}
+  \wordwrap-lines {
+    \italic {
+      n.b. Le doigt qui fait la plus haute note doit la conserver tant qu'il n'est
+      pas obligé d'en faire une autre.
+    }
+  }
+  \wordwrap-lines {
+    \italic {
+      Der Finger welcher die höchste Note greift muss sie so lange anhalten bis es nöthig wird eine andere zu nehmen.
+    }
+  }
 
 }

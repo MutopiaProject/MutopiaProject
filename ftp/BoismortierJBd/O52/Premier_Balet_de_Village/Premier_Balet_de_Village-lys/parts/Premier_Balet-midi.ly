@@ -1,7 +1,7 @@
 %{
-  *                          
+  *
   * Generates midi parts, all movements
-  *                                                                     
+  *
 %}
 
 #(ly:set-option 'relative-includes #t)
@@ -14,19 +14,18 @@
 
 \include "../01/music.ily"
 \book {
-\bookOutputName \thisFilenameMovI
-\include "../01/midi.ily"
+  \bookOutputName \thisFilenameMovI
+  \include "../01/midi.ily"
 }
 
 \include "../02/music.ily"
 \book {
-\bookOutputName \thisFilenameMovII
-\include "../02/midi.ily"
+  \bookOutputName \thisFilenameMovII
+  \include "../02/midi.ily"
 }
 
 \include "../03/music.ily"
 \book {
-\bookOutputName \thisFilenameMovIII
-\include "../03/midi.ily"
+  \bookOutputName \thisFilenameMovIII
+  \include "../03/midi.ily"
 }
-

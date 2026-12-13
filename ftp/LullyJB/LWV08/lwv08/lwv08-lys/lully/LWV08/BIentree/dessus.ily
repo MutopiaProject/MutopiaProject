@@ -34,4 +34,4 @@ sol''1 |
 re''4 re''8 re''8 sib'4 sol'4 |
 re''4 sib'4 fa''4 re''4 |
 sol''4 mi''4 fad''4. -\prall sol''8 |
-sol''2. 
+sol''2.

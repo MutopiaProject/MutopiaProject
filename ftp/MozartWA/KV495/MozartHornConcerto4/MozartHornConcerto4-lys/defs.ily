@@ -2,23 +2,23 @@
 
 %Unfold all tremolo repeats for use with midi output.
 #(define (unfold-tremolos mus)
-  (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
-    (unfold-repeats mus)
-    mus))
+   (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
+       (unfold-repeats mus)
+       mus))
 unfoldTremolos = #(define-music-function (parser location mus) (ly:music?)
-  (music-map unfold-tremolos mus))
+                    (music-map unfold-tremolos mus))
 
 stop =
 #(define-music-function (parser location music) (ly:music?)
-  (set! (ly:music-property music 'tweaks)
-        (acons 'before-line-breaking
-               (lambda (grob)
-                 (let ((dots (ly:grob-object grob 'dot)))
-                   (ly:grob-set-property! grob 'duration-log 2)
-                   (and (ly:grob? dots)
-                        (ly:grob-set-property! dots 'dot-count 0))))
-               (ly:music-property music 'tweaks)))
-  music)
+   (set! (ly:music-property music 'tweaks)
+         (acons 'before-line-breaking
+                (lambda (grob)
+                  (let ((dots (ly:grob-object grob 'dot)))
+                    (ly:grob-set-property! grob 'duration-log 2)
+                    (and (ly:grob? dots)
+                         (ly:grob-set-property! dots 'dot-count 0))))
+                (ly:music-property music 'tweaks)))
+   music)
 
 tutti = \markup {Tutti}
 solo = \markup {Solo}
@@ -36,9 +36,9 @@ hornInstrumentName = \markup
 \center-column {\line {Solo Horn} \line {in E\flat}}
 
 rMark = #(define-music-function (parser location markp) (string?)
-#{
-  \mark \markup { \box \bold $markp }
-#})
+           #{
+             \mark \markup { \box \bold $markp }
+           #})
 
 outlineMvtI =
 {
@@ -168,4 +168,3 @@ outlineMvtIII =
     \remove "Dynamic_performer"
   }
 }
-

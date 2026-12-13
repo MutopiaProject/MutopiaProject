@@ -8,15 +8,15 @@ MvtIV = "Finale"
 
 % tremolo functions
 #(define (tremolo-repeat-count dur music)
-  (let* ((elements (ly:music-property music 'elements))
-         (music-dur (ly:music-property (car elements) 'duration))
-         (length (ly:duration-log music-dur))
-         (dots (ly:duration-dot-count music-dur))
-         (beats (* (- 2 (/ 1 (expt 2 dots))) (/ 4 (expt 2 length)))))
-      (* beats (/ dur 4))))
+   (let* ((elements (ly:music-property music 'elements))
+          (music-dur (ly:music-property (car elements) 'duration))
+          (length (ly:duration-log music-dur))
+          (dots (ly:duration-dot-count music-dur))
+          (beats (* (- 2 (/ 1 (expt 2 dots))) (/ 4 (expt 2 length)))))
+     (* beats (/ dur 4))))
 
 #(define (make-tremolo dur music)
-  (make-music
+   (make-music
     'TremoloRepeatedMusic
     'elements
     '()
@@ -26,32 +26,32 @@ MvtIV = "Finale"
     music))
 
 #(define (tremoloize dur music)
-  (if (eq? (ly:music-property music 'name) 'EventChord)
-    (make-tremolo dur music)
-    music))
+   (if (eq? (ly:music-property music 'name) 'EventChord)
+       (make-tremolo dur music)
+       music))
 
 %dur is 8, 16, 32, etc.
 tremolos = #(define-music-function (parser location dur mus) (integer? ly:music?)
-  (music-map (lambda (x) (tremoloize dur x)) mus))
+              (music-map (lambda (x) (tremoloize dur x)) mus))
 
 #(define (unfold-tremolos mus)
-  (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
-    (unfold-repeats mus)
-    mus))
+   (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
+       (unfold-repeats mus)
+       mus))
 
 unfoldTremolos = #(define-music-function (parser location mus) (ly:music?)
-  (music-map unfold-tremolos mus))
+                    (music-map unfold-tremolos mus))
 % end tremolo functions
 
 crescTextSempreCresc = {
-    \set crescendoText = \markup { \italic {sempre cresc.} }
-    \set crescendoSpanner = #'text
-    \override DynamicTextSpanner #'style = #'dashed-line
+  \set crescendoText = \markup { \italic {sempre cresc.} }
+  \set crescendoSpanner = #'text
+  \override DynamicTextSpanner #'style = #'dashed-line
 }
 crescTextDolceCresc = {
-    \set crescendoText = \markup { \italic {dolce cresc.} }
-    \set crescendoSpanner = #'text
-    \override DynamicTextSpanner #'style = #'dashed-line
+  \set crescendoText = \markup { \italic {dolce cresc.} }
+  \set crescendoSpanner = #'text
+  \override DynamicTextSpanner #'style = #'dashed-line
 }
 semprePiuP = #(make-dynamic-script (markup #:normal-text #:italic "sempre più" #:dynamic "p"))
 semprePiuF = #(make-dynamic-script (markup #:normal-text #:italic "sempre più" #:dynamic "f"))
@@ -75,16 +75,16 @@ staccatoFour = \markup{\musicglyph #"scripts.staccato" \musicglyph #"scripts.sta
 staccatoSix = \markup{\musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato"}
 
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score . RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \smaller \bold $markp }
-#})
+               #{
+                 \once \override Score . RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \smaller \bold $markp }
+               #})
 
 rMark = #(define-music-function (parser location markp) (string?)
-#{
-  \mark \markup { \box \bold $markp }
-#})
+           #{
+             \mark \markup { \box \bold $markp }
+           #})
 
 rehearsalMarksMvtI =
 {
@@ -168,24 +168,25 @@ rehearsalMarksMvtI =
 }
 
 outlineMvtI =
-<< \rehearsalMarksMvtI
-{
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
-  \time 3/4
-  \tempo "Allegro con brio" 2. = 60
-  s2.*4
-  \repeat volta 2
+<<
+  \rehearsalMarksMvtI
   {
-    s2.*147
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \time 3/4
+    \tempo "Allegro con brio" 2. = 60
+    s2.*4
+    \repeat volta 2
+    {
+      s2.*147
+    }
+    \alternative
+    {
+      {s2.*4}
+      {s2.*2}
+    }
+    s2.*538 \bar "|."
   }
-  \alternative
-  {
-    {s2.*4}
-    {s2.*2}
-  }
-  s2.*538 \bar "|."
-}
 >>
 
 rehearsalMarksMvtII =
@@ -213,7 +214,7 @@ rehearsalMarksMvtII =
 
   \rMark "E"
   s2*23 |
-  
+
   \rMark "F"
   s2*22 |
 
@@ -226,28 +227,29 @@ rehearsalMarksMvtII =
 }
 
 outlineMvtII =
-<< \rehearsalMarksMvtII
-{
-  #(override-auto-beam-setting '(end 1 24 2 4) 1 8)
-  #(override-auto-beam-setting '(end 1 24 2 4) 2 8)
-  #(override-auto-beam-setting '(end 1 24 2 4) 3 8)
-  #(override-auto-beam-setting '(end 1 48 2 4) 1 8)
-  #(override-auto-beam-setting '(end 1 48 2 4) 2 8)
-  #(override-auto-beam-setting '(end 1 48 2 4) 3 8)
-  \override Score.SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
-  \tempo "Adagio assai" 8 = 80
-  \time 2/4
-  \partial 8 s8
-  s2*68 \bar "||"
-  \tempoMark "Maggiore"
-  s2*36 \bar "||"
-  \tempoMark "Minore"
-  \grace {s32*3}
-  s2*142 |
-  s4. \bar "|."
-}
+<<
+  \rehearsalMarksMvtII
+  {
+    #(override-auto-beam-setting '(end 1 24 2 4) 1 8)
+    #(override-auto-beam-setting '(end 1 24 2 4) 2 8)
+    #(override-auto-beam-setting '(end 1 24 2 4) 3 8)
+    #(override-auto-beam-setting '(end 1 48 2 4) 1 8)
+    #(override-auto-beam-setting '(end 1 48 2 4) 2 8)
+    #(override-auto-beam-setting '(end 1 48 2 4) 3 8)
+    \override Score.SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \tempo "Adagio assai" 8 = 80
+    \time 2/4
+    \partial 8 s8
+    s2*68 \bar "||"
+    \tempoMark "Maggiore"
+    s2*36 \bar "||"
+    \tempoMark "Minore"
+    \grace {s32*3}
+    s2*142 |
+    s4. \bar "|."
+  }
 >>
 
 rehearsalMarksMvtIII =
@@ -299,51 +301,52 @@ rehearsalMarksMvtIII =
 }
 
 outlineMvtIII =
-<< \rehearsalMarksMvtIII
-{
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
-  \time 3/4
-  \tempo "Allegro vivace" 2. = 116
-  \partial 4 s4
-  s2.*30 |
-  \repeat volta 2
+<<
+  \rehearsalMarksMvtIII
   {
-    s2.*132 |
-  }
-  \alternative
-  {
-    { s2.*4 | }
-    { s2.*3 | s4 s \bar "||" }
-  }
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \time 3/4
+    \tempo "Allegro vivace" 2. = 116
+    \partial 4 s4
+    s2.*30 |
+    \repeat volta 2
+    {
+      s2.*132 |
+    }
+    \alternative
+    {
+      { s2.*4 | }
+      { s2.*3 | s4 s \bar "||" }
+    }
 
-  \tempoMark "Trio"
-  s4 |
-  s2.*32 |
-  \repeat volta 2
-  {
-    s2.*55 | \bar "||"
-    s2. |
+    \tempoMark "Trio"
+    s4 |
+    s2.*32 |
+    \repeat volta 2
+    {
+      s2.*55 | \bar "||"
+      s2. |
+    }
+    \alternative
+    {
+      { s2.*6 | }
+      { s2. | }
+    }
+    s2.*125 \bar "||"
+
+    \time 2/2
+    \tempo "Alla breve" 1 = 116
+    s1*4 \bar "||"
+
+    \time 3/4
+    \set Score.tempoHideNote = ##t
+    \tempo 2. = 116
+    s2.*38 |
+
+    \tempoMark "Coda"
+    s2.*20 | \bar "|."
   }
-  \alternative
-  {
-    { s2.*6 | }
-    { s2. | }
-  }
-  s2.*125 \bar "||"
-
-  \time 2/2
-  \tempo "Alla breve" 1 = 116
-  s1*4 \bar "||"
-
-  \time 3/4
-  \set Score.tempoHideNote = ##t
-  \tempo 2. = 116
-  s2.*38 |
-
-  \tempoMark "Coda"
-  s2.*20 | \bar "|."
-}
 >>
 
 rehearsalMarksMvtIV =
@@ -411,50 +414,50 @@ rehearsalMarksMvtIV =
 }
 
 outlineMvtIV =
-<< \rehearsalMarksMvtIV
-{
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
-  \time 2/4
-  \tempo "Allegro molto" 2 = 76
-  \grace {s16 s16}
-  s2*44 |
+<<
+  \rehearsalMarksMvtIV
+  {
+    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \time 2/4
+    \tempo "Allegro molto" 2 = 76
+    \grace {s16 s16}
+    s2*44 |
 
-  \repeat volta 2
-  {
-    s2*6 |
-  }
-  \alternative
-  {
-    { s2*2 | }
-    { s4 s8 }
-  }
-  \repeat volta 2
-  {
+    \repeat volta 2
+    {
+      s2*6 |
+    }
+    \alternative
+    {
+      { s2*2 | }
+      { s4 s8 }
+    }
+    \repeat volta 2
+    {
+      s8 |
+      s2*7 |
+      s4 s8
+    }
+    \repeat volta 2
+    {
+      s8 |
+      s2*7 |
+      s4 s8
+    }
+    \repeat volta 2
+    {
+      s8 |
+      s2*7 |
+      s4 s8
+    }
     s8 |
-    s2*7 |
-    s4 s8
+    s2*272
+    s4.
+    \tempo "Poco Andante" 8 = 108
+    s8 | \noBreak
+    s2*82 | \bar "||"
+    \tempo "Presto" 4 = 116
+    s2*43 | \bar "|."
   }
-  \repeat volta 2
-  {
-    s8 |
-    s2*7 |
-    s4 s8
-  }
-  \repeat volta 2
-  {
-    s8 |
-    s2*7 |
-    s4 s8
-  }
-  s8 |
-  s2*272
-  s4.
-  \tempo "Poco Andante" 8 = 108
-  s8 | \noBreak
-  s2*82 | \bar "||"
-  \tempo "Presto" 4 = 116
-  s2*43 | \bar "|."
-}
 >>
-

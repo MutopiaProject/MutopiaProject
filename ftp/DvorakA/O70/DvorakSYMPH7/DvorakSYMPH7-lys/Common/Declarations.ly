@@ -184,7 +184,7 @@ Marc = # (make-dynamic-script DMMarc)
 
 DMMarcato = \markup {\normal-text \italic " marcato"}
 Marcato = # (make-dynamic-script DMMarcato)
-            % ne pas confondre avec \marcato, sans majuscule, qui est une articulation
+% ne pas confondre avec \marcato, sans majuscule, qui est une articulation
 
 DMSempreCresc = \markup {\normal-text \italic "sempre cresc."}
 SempreCresc = #(make-dynamic-script DMSempreCresc)
@@ -298,7 +298,8 @@ bracketedCresc = #(make-dynamic-script MMbracketedCresc)
 
 % [sempre cresc.]
 MMbracketedSempreCresc = \markup {
-  \normal-text \bold \italic "[" \normal-text \italic "sempre cresc." \normal-text \bold \italic "]"}
+  \normal-text \bold \italic "[" \normal-text \italic "sempre cresc." \normal-text \bold \italic "]"
+}
 bracketedSempreCresc = #(make-dynamic-script MMbracketedSempreCresc)
 
 % [espressivo]
@@ -375,11 +376,11 @@ tupletOff = \override Voice.TupletNumber #'stencil = ##f
 tupletOn = \revert Voice.TupletNumber #'stencil
 stretchDynamicText = \once \override DynamicText #'extra-spacing-width = #'(0 . 0)
 bindDynamics = -\tweak #'stencil ##f \<
-  % ajoute un crescendo invisible de manière à aligner des nuances diverses
-  % Remplace normalement un \!
+% ajoute un crescendo invisible de manière à aligner des nuances diverses
+% Remplace normalement un \!
 dShort = \once \override Voice.Hairpin #'minimum-length = #1
-  % Permet de raccourcir au maximum le soufflet invisible créé par bindDynamics
-  % Se place AVANT la note ou le silence supportant bindDynamics
+% Permet de raccourcir au maximum le soufflet invisible créé par bindDynamics
+% Se place AVANT la note ou le silence supportant bindDynamics
 
 % Activer les 2 instructions suivantes pour obtenir des sauts de page conformes à l'original
 % sinon désactiver

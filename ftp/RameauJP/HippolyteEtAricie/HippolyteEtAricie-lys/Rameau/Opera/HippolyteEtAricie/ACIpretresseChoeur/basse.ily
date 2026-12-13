@@ -22,4 +22,4 @@ la2 r |
 la, r4 r8 re |
 sol4 r fa4. mi8 |
 fa4. sol8 la4 la, |
-re2 
+re2

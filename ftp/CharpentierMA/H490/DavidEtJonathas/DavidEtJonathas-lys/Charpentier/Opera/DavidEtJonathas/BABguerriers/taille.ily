@@ -44,4 +44,3 @@ re'2 r8 re' re' re' |
 re'2. re'8 re' |
 sol4 re' re' dod' |
 re'1 |
-

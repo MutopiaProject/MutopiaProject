@@ -1,6 +1,6 @@
 \version "2.14.2"
 
-\include "Definitions.ily" 
+\include "Definitions.ily"
 
 instrument = "Trombone 2"
 staffInstrument = "Trom 2"

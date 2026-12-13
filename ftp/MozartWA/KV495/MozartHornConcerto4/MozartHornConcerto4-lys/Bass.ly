@@ -12,4 +12,3 @@ mvtII = \bassMvtII
 mvtIII = \bassMvtIII
 
 \include "part.ily"
-

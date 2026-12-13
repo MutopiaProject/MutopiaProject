@@ -10,4 +10,4 @@ fa2. fa,8 sol,8 |
 la,2. fa,4 |
 sib,4. la,8 sol,2 |
 do2 re4 re,4 |
-sol,2. 
+sol,2.

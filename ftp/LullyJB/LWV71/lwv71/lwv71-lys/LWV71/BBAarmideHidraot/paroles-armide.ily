@@ -1,6 +1,6 @@
 La chaî -- ne de l'hy -- men m'é -- ton -- ne,
-je crains les plus ai -- ma -- bles nœuds; 
-La 
+je crains les plus ai -- ma -- bles nœuds;
+La
 nœuds;
 Ah qu'un cœur de -- vient mal -- heu -- reux
 quand la li -- ber -- té l'a -- ban -- don -- ne.

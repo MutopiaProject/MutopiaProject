@@ -15,10 +15,10 @@
   >>
   \header {opus = "Gimo 147"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
 }
@@ -29,10 +29,10 @@
     \context Staff = II \IIMandII
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 }

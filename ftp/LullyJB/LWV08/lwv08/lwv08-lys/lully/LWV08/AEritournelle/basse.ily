@@ -24,4 +24,4 @@ sib2. |
 mib2. |
 re2 mib4 |
 fa4 fa,2 |
-sib,2. 
+sib,2.

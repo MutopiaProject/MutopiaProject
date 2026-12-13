@@ -70,4 +70,4 @@ la,2 la4. sol8 |
 fa2 re2 |
 mi4. mi8 dod4 |
 re8 do8 si,8 la,8 mi8 mi,8 |
-la,2 
+la,2

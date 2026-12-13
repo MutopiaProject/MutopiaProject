@@ -22,9 +22,9 @@ global = \includeNotes #"global"
   }
   \layout {
     indent = \noindent
-    \context { 
+    \context {
       \Staff
-      \remove "Time_signature_engraver" 
+      \remove "Time_signature_engraver"
     }
   }
 }

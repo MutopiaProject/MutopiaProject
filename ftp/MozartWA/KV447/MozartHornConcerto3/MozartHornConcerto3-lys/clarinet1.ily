@@ -291,4 +291,3 @@ clarinetIRondo = \relative c''
   f4 r8 f4 r8 |
   f4 r8 r4 r8 |
 }
-

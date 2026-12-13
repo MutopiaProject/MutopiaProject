@@ -5,11 +5,12 @@
 %#(set-global-staff-size 14)
 
 \score {
-	\keepWithTag #'ViolinoPiccoloPart \music
-	\layout {}
-	\midi {\context {
-			\Score 
-			tempoWholesPerMinute = #(ly:make-moment 60 4)
-		}
-	}
+  \keepWithTag #'ViolinoPiccoloPart \music
+  \layout {}
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 60 4)
+    }
+  }
 }

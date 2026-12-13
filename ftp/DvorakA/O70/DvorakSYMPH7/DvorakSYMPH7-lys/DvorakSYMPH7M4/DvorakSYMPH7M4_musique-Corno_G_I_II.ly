@@ -615,4 +615,3 @@ voiceSgMdCornoIAII = \new Voice {
   \clef treble
   \partcombine \SgMdCornoI \SgMdCornoII
 }
-

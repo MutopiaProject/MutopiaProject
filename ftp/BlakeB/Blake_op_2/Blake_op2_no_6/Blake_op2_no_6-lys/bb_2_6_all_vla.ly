@@ -18,9 +18,9 @@ viola_minore = \relative c' {
   << { d4\p( aes') g } \\ {bes,2 bes4  } >> ees'16[( bes) g-| ees-|] g,[ bes ees bes] c[ ees d ees] bes ees d ees] aes,[ ees' d ees] g,[ ees' aes, ees'] bes[ ees bes d] ees,[ ees' bes g] ees8 r c'4\f b c8.[ d16 ees8 fis]
 
   g4 g,8[ b] c16[( ees) d( f]) ees8[ b] c16[( ees g) c-|] ees[ ees( d
-							       c]) b8
-< d, b' >4 < d b' >8 c'16[( g) aes( f]) g8[ g,] c,16[ c' g ees]
-c4-\tag #'vla _\markup{\italic "D.C." }\bar "||"
+  c]) b8
+  < d, b' >4 < d b' >8 c'16[( g) aes( f]) g8[ g,] c,16[ c' g ees]
+  c4-\tag #'vla _\markup{\italic "D.C." }\bar "||"
 
 }
 
@@ -123,8 +123,8 @@ viola_rondo = \relative c' {
   bes16-|[ d( f ees]) d8 r r16 f[( bes d]) c[( bes) d( bes]) ees,8. e16] f8[ f,] bes16[ bes' f d] bes[ aes g f] ees[( bes') ees( bes]) d[( bes) d( ees]) f[( g) ees( f]) d[( ees) c( d]) \grace { bes16^( } aes'4) \grace { aes16 } g16[( f g aes])
 
   bes[( c) aes( bes]) g[( aes) f( g]) \grace { ees16^( } ees'8.)[( d32
-								   c])
-<< { bes8[ c\trill] bes[ c\trill] bes } \\ { ees,4 ees4. } >> r8 g8.[(
+  c])
+  << { bes8[ c\trill] bes[ c\trill] bes } \\ { ees,4 ees4. } >> r8 g8.[(
   f32 ees]) << { d8[ ees] f8 s s4 } \\ { bes,8[ bes] bes[ bes]^( bes16)[ d^( f aes])-\tag #'vla _\markup{\italic "D.C."} } >>  \bar "||"
 
 }

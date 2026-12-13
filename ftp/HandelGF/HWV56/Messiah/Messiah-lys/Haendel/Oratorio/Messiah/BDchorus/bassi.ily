@@ -3,22 +3,27 @@ lab' reb'' |
 mi'1 |
 fa'2 sol' |
 %{%}<<
-{ lab'2. sib'4 |
-  do''1 |
-  r4 re'' sol'' fa'' |
-  mib'' re'' do'' si' |
-  do'' sol' do''2 ~|
-  do'' sib' ~|
-  sib' lab' |
-  sol' }
-\\ { r2 fa' |
-     mib' lab' |
-     si1 |
-     do'2 re' |
-     mib'2. fa'4 |
-     sol' fa' re' mi' |
-     fa' do' fa'2 ~|
-     fa' } >> \clef "bass" do' |
+  {
+    lab'2. sib'4 |
+    do''1 |
+    r4 re'' sol'' fa'' |
+    mib'' re'' do'' si' |
+    do'' sol' do''2 ~|
+    do'' sib' ~|
+    sib' lab' |
+    sol'
+  }
+  \\ {
+    r2 fa' |
+    mib' lab' |
+    si1 |
+    do'2 re' |
+    mib'2. fa'4 |
+    sol' fa' re' mi' |
+    fa' do' fa'2 ~|
+    fa'
+  }
+>> \clef "bass" do' |
 lab reb' |
 mi1 |
 fa2 sol |

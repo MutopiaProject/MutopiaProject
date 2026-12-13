@@ -3,7 +3,8 @@
 
 % LESSON XIX. Fal, lal, la.  Air in The Cherokee.
 
-\book {   \bookOutputName "clementi-op42-les20-air-fal-lal-la"
+\book {
+  \bookOutputName "clementi-op42-les20-air-fal-lal-la"
   \score {
     \unfoldRepeats
     \new PianoStaff <<

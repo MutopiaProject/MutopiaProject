@@ -3,12 +3,12 @@
 IVla = \relative c'' {
   \clef "alto"
   \key f \major
-  \time 2/4 
+  \time 2/4
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8) . (4))
-      ((1 . 16) . (4 4))
-    )))
+                                   (end . (
+                                            ((1 . 8) . (4))
+                                            ((1 . 16) . (4 4))
+                                            )))
   \set Score.skipBars = ##t
 
   \partial 8 r8 |

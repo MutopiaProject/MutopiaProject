@@ -64,8 +64,8 @@ timpaniMvtII = \relative c
   c r g r |
   c r c r |
   g\f
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    r\semprePiuF \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 g16}} |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  r\semprePiuF \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 g16}} |
   c4\trill\ff c8 r |
   c4\trill c8 r |
   c2\trill |
@@ -144,4 +144,3 @@ timpaniMvtII = \relative c
   R2*8 |
   r4.\fermata
 }
-

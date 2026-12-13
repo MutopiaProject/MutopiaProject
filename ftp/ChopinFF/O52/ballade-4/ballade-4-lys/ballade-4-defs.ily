@@ -30,13 +30,13 @@ rf = \markup { \dynamic rf }
 ls = { \change Staff = bass \stemUp }
 us = { \change Staff = treble \stemDown }
 trillSpanner = {
-    \override TextSpanner.style         = #'trill
-    \override TextSpanner.extra-offset  = #'(0 . 2.5)
-    \override TextSpanner.edge-text     = #(cons (make-musicglyph-markup "scripts.trill")  "")
+  \override TextSpanner.style         = #'trill
+  \override TextSpanner.extra-offset  = #'(0 . 2.5)
+  \override TextSpanner.edge-text     = #(cons (make-musicglyph-markup "scripts.trill")  "")
 }
-invisnext = { 
-    \once \override Stem.transparent = ##t 
-    \once \override NoteHead.transparent = ##t
+invisnext = {
+  \once \override Stem.transparent = ##t
+  \once \override NoteHead.transparent = ##t
 }
 
 pd = \sustainOn
@@ -121,14 +121,14 @@ subdivideBeam = {
 }
 
 setBeatStructureTuplets = {
-\set Voice.beamExceptions = #'()
-\set Voice.baseMoment = #(ly:make-moment 1/8)
-\set Voice.beatStructure = #'(1 1 1 1 1 1)
-\tupletSpan 8
+  \set Voice.beamExceptions = #'()
+  \set Voice.baseMoment = #(ly:make-moment 1/8)
+  \set Voice.beatStructure = #'(1 1 1 1 1 1)
+  \tupletSpan 8
 }
 
 setBeatStructureThreeSeize = {
-  \set Voice.beatStructure = #'(3 3) 
+  \set Voice.beatStructure = #'(3 3)
 }
 
 smAcciac = {

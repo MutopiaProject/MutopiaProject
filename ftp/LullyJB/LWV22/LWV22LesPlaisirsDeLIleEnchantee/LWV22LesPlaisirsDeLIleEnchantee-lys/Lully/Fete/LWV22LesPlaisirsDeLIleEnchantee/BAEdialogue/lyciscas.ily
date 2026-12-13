@@ -7,7 +7,7 @@ s1-" "
 s1
 s2.*8
 \once \override Voice . TextScript #'extra-offset = #(cons -5 0)
-s2.-\markup \column { 
+s2.-\markup \column {
   \line { Hé ! laissez-moi dormir encore }
   \line { un peu, je vous conjure. }
 }

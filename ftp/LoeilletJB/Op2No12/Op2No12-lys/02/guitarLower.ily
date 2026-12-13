@@ -1,7 +1,7 @@
 \relative c {
-\voiceTwo
-\partial 8
-\repeat volta 2 { 
+  \voiceTwo
+  \partial 8
+  \repeat volta 2 {
     r8
     g4  r8 c8  g4  r8 fis'8  |
     g4  b,8  c  d4  fis8  d  |
@@ -12,8 +12,8 @@
     g  e  fis  d  a  r8 d8  r8 |
     g8  r8 d8  r8 a8  r8 d8  r8 |
     a8  r8 d8  g  a8.  fis16  b8.  b,16  |
-%10
-    cis8  d  a  a  d4.  
+    %10
+    cis8  d  a  a  d4.
   }
   \repeat volta 2 {
     r8
@@ -26,30 +26,7 @@
     c  a  b  g  d'  r8 g,8  r8 |
     c8  r8 g8  r8 d'8  r8 g8  r8 |
     d8  r8 g,8  c  d8.  b16  e8.  e16  |
-%20
-    fis8  g  d  d  g,4. 
+    %20
+    fis8  g  d  d  g,4.
   }
-}  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+}

@@ -15,8 +15,8 @@
       >>
       \lyricStaff \markup "" <<
         \keepWithTag #'cesare \global
-        \cesare \includeNotes #"cesare" 
-      >> \includeLyrics #"cesare-lyrics" 
+        \cesare \includeNotes #"cesare"
+      >> \includeLyrics #"cesare-lyrics"
     >>
     \instrStaff \markup "" <<
       \scoreInit
@@ -32,7 +32,7 @@
       \Staff
       \remove "Axis_group_engraver"
       \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'() 
+      \override Beam #'auto-knee-gap = #'()
     }
     #(define tweak-key (*current-piece*))
   }

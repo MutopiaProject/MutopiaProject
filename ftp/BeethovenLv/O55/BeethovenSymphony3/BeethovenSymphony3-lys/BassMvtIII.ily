@@ -340,4 +340,3 @@ bassMvtIII = \relative c
   ees\ff r r |
   R2.^\fermataMarkup |
 }
-

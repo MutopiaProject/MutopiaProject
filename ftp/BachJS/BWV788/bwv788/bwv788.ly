@@ -1,7 +1,7 @@
 #(set-global-staff-size 20)
 
 \header {
-  title = "Sinfonia 2" 
+  title = "Sinfonia 2"
   composer = "Johann Sebastian Bach"
   opus = "BWV 788"
   mutopiatitle = "Sinfonia 2"
@@ -14,9 +14,9 @@
   maintainer = "Olivier Vermersch"
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2002-02-01"
-  
- footer = "Mutopia-2008/06/15-140"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+
+  footer = "Mutopia-2008/06/15-140"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.11.46"
@@ -26,7 +26,7 @@
 % a few macros for fine tuning
 %
 
-% explicit staff change 
+% explicit staff change
 su = { \change Staff = up}
 sd = { \change Staff = down}
 
@@ -96,11 +96,11 @@ meltwo =  \relative c' {
   d' c bes a g fis g4 r8 d4 r8
   a'4 r8 fis4 r8 g4 r8 r4.
 
-  r2. g8 d bes' bes g d' 
-  ees,4 r8 r4. f8 c a'! a f c' 
+  r2. g8 d bes' bes g d'
+  ees,4 r8 r4. f8 c a'! a f c'
   d,4 r8 r4. ees8 bes g' g ees bes'
 
-  d, bes f' f d bes' c, d ees f g a 
+  d, bes f' f d bes' c, d ees f g a
   bes,4 r8 r r g' ees4. ~ ees4 a8
   fis d'16 c bes a g a g f ees! d ees4. ~ ees8 a, c
 
@@ -113,7 +113,7 @@ meltwo =  \relative c' {
   ees8 c4 ~ c ees8 d2. ~
   d8 b4 ~ b4 d8 c2. ~
 
-  c4 r8 r4. r8 g16 f ees d c d c bes! aes! g 
+  c4 r8 r4. r8 g16 f ees d c d c bes! aes! g
   aes4 aes'8 ~ aes f b ~ b g c aes!4. ~
 
   aes8 g f ees d c f4 ees8 d4.
@@ -122,7 +122,7 @@ meltwo =  \relative c' {
 
   aes4. r8 r aes g4. ~ g4 aes8
   f2. ~ f16 g,16 a b c d ees d c d ees f
-  g4 r8 r ees d e2. 
+  g4 r8 r ees d e2.
 }
 
 melthree =  \relative c {
@@ -142,59 +142,59 @@ melthree =  \relative c {
   fis, ees' d c bes a bes4. g4. ~
   g8 fis g a bes c bes c bes a bes g
 
-  d' c bes a g fis g4 d'8 g,4 bes8 
-  c,4 r8 r4. r8 r c' f,4 a8 
-  bes,4 r8 r4. bes2.\prallprall ~ 
+  d' c bes a g fis g4 d'8 g,4 bes8
+  c,4 r8 r4. r8 r c' f,4 a8
+  bes,4 r8 r4. bes2.\prallprall ~
 
   bes2. ~ bes4. a ~
   a8 d16 c bes a g a g f ees d c8 ees'16 d c bes a bes a g fis e
-  d4. r8 r16 g a bes c bes c d ees c d ees d c bes a 
+  d4. r8 r16 g a bes c bes c d ees c d ees d c bes a
 
-  g4 r8 r4. r8 bes'16 aes! g f! \stemUp e f e d! c bes \stemNeutral 
+  g4 r8 r4. r8 bes'16 aes! g f! \stemUp e f e d! c bes \stemNeutral
   aes f' e d c bes aes bes aes g f e f4 r8 r4.
 
-  r2. r8 r g'' f4 ees8 
+  r2. r8 r g'' f4 ees8
   d4 aes'8 g4 f8 ees16 g, aes bes c d ees f ees d c bes
 
   aes2. ~ aes16 f g a b c d ees d c b a
   g2. ~ g16 ees f g a b c d c bes aes g
 
-  f2. ~ f4. ees4. ~ 
+  f2. ~ f4. ees4. ~
   ees16 g f ees d c b c b a g f ees4. f
 
-  g a b8 g c aes f g 
+  g a b8 g c aes f g
   c g ees' ees c g' f c aes' aes f c'
   \stemDown bes4 r8 r4. r2.
 
   f8 c aes' aes f c' ees, c g' g ees c'
   d, ees f g a b ees,2. ~
-  ees16 g f ees d c g'4 \stemUp g,8 c,2. 
+  ees16 g f ees d c g'4 \stemUp g,8 c,2.
 }
 
 
 \score {
-\context PianoStaff
+  \context PianoStaff
 
-<<
-  \context Staff = "up"   <<
-    \time 12/8 \key c \minor \clef G 
-    %\autochange 
-    \context Voice = VA { \voiceOne \melone }
-    \context Voice = VB { \voiceTwo \meltwo }>>
+  <<
+    \context Staff = "up"   <<
+      \time 12/8 \key c \minor \clef G
+      %\autochange
+      \context Voice = VA { \voiceOne \melone }
+      \context Voice = VB { \voiceTwo \meltwo }
+    >>
 
-  \context Staff = "down" <<
-    \time 12/8 \key c \minor \clef F \melthree>>
->>
+    \context Staff = "down" <<
+      \time 12/8 \key c \minor \clef F \melthree
+    >>
+  >>
 
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
     }
+  }
 
 
-\layout {}
+  \layout {}
 }
-
-

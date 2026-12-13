@@ -1,16 +1,16 @@
 
 \score {
   \new StaffGroupNoBar <<
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \scoreInit \global \voixDessus \includeNotes "voix-dessus"
     >>  \includeLyrics "paroles1"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global \voixHauteContre \includeNotes "voix-haute-contre"
     >>  \includeLyrics "paroles1"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global \voixTaille \includeNotes "voix-taille"
     >>  \includeLyrics "paroles1"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global \basse \includeNotes "voix-basse"
     >>  \includeLyrics "paroles1"
     \new StaffGroupNoBracket <<

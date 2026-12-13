@@ -18,8 +18,8 @@
   maintainer         = "Joel Mayes"
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
- footer = "Mutopia-2008/06/17-99"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/06/17-99"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 Global =  {
@@ -37,7 +37,8 @@ StaffUp = {
   \change Staff = Upper
 }
 
-VoiceI =  \relative c''' { \voiceOne 
+VoiceI =  \relative c''' {
+  \voiceOne
   \repeat volta 2 {
     b4 g
     d e8 fis g4 e
@@ -58,19 +59,20 @@ VoiceI =  \relative c''' { \voiceOne
     a b a g fis g a b
     c a b4 e, fis8 dis
     e2 b4 e
-    g2 c,8 b a g 
+    g2 c,8 b a g
     f' d e4 fis,!8 g a b
     c a b c d c d e
     a,2 c'4 a
     fis fis8 g a4 fis
-    d d8 e fis g a fis 
+    d d8 e fis g a fis
     g e a4 fis4.\prall g8
     g2
   }
 }
 
-VoiceII =  \relative c'' { \voiceTwo
-  \repeat volta 2 { 
+VoiceII =  \relative c'' {
+  \voiceTwo
+  \repeat volta 2 {
     d4 b
     a2 b4 g
     fis2 g4 a
@@ -92,7 +94,7 @@ VoiceII =  \relative c'' { \voiceTwo
     \StaffDown
     b b8 cis d4 b
     \StaffUp
-    \set PianoStaff.followVoice = ##f    
+    \set PianoStaff.followVoice = ##f
     s2 g'4 a
     g2 g4 b
     d2 s2
@@ -131,7 +133,7 @@ VoiceIII =  \relative c' {
     d c b a g a b c
     d a fis a d, e fis g
     a b a g fis g a b
-    c d c b a b c d 
+    c d c b a b c d
     e4 c d d,
     g2
   }

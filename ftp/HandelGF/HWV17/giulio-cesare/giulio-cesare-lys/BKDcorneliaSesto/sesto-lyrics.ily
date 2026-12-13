@@ -1,7 +1,7 @@
 Son na -- "to a" so -- spi -- rar,
 "e il" dol -- ce mio con -- for -- to,
-ah, sem -- pre pian -- ge -- rò, 
-ah, sem -- pre pian -- ge -- rò, 
+ah, sem -- pre pian -- ge -- rò,
+ah, sem -- pre pian -- ge -- rò,
 ah sem -- pre, ah sem -- pre, ah sem -- pre,
 sem -- _ pre pian -- ge -- rò;
 son na -- "ta a" so -- spi -- rar,

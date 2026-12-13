@@ -14,4 +14,4 @@ la,2 r4 |
 r r la |
 la2 sol8. dod16 |
 re8. sol,16 la,4 la, |
-re,2 
+re,2

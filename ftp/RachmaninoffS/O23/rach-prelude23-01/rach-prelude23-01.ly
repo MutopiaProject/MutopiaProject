@@ -59,15 +59,15 @@
 % #(set-global-staff-size 20)
 
 \paper {
-    top-margin = 8\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
+  top-margin = 8\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
 
-    ragged-last = ##f
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  ragged-last = ##f
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 %---------------------------------------------------------------------
@@ -75,27 +75,27 @@
 %--for usage and possible values for header variables.
 %---------------------------------------------------------------------
 \header {
-    title = "Prelude I"
-    composer = "Sergei Rachmaninoff (1873-1943)"
-    opus = "Op. 23, No 1"
-    date = "1903"
-    style = "Romantic"
-    source = "IMSLP - Muzyka and Gutheil editions"
-    license = "CC-BY-SA-4.0"
+  title = "Prelude I"
+  composer = "Sergei Rachmaninoff (1873-1943)"
+  opus = "Op. 23, No 1"
+  date = "1903"
+  style = "Romantic"
+  source = "IMSLP - Muzyka and Gutheil editions"
+  license = "CC-BY-SA-4.0"
 
-    maintainer = "Abel Cheung"
-    maintainerEmail = "abelcheung at gmail dot com"
-    mutopiatitle = "Prelude Op. 23, No. 1"
-    mutopiaopus = "Op. 23"
-    mutopiacomposer = "RachmaninoffS"
-    mutopiainstrument = "Piano"
+  maintainer = "Abel Cheung"
+  maintainerEmail = "abelcheung at gmail dot com"
+  mutopiatitle = "Prelude Op. 23, No. 1"
+  mutopiaopus = "Op. 23"
+  mutopiacomposer = "RachmaninoffS"
+  mutopiainstrument = "Piano"
 
-    % Footer, tagline, and copyright blocks are included here for reference
-    % and spacing purposes only.  There's no need to change these.
-    % These blocks will be overridden by Mutopia during the publishing process.
- footer = "Mutopia-2014/08/15-1958"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  % Footer, tagline, and copyright blocks are included here for reference
+  % and spacing purposes only.  There's no need to change these.
+  % These blocks will be overridden by Mutopia during the publishing process.
+  footer = "Mutopia-2014/08/15-1958"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 
@@ -110,20 +110,21 @@ subBeam = {
   \once \set baseMoment = #(ly:make-moment 1 8)
 }
 
-barLinePad = { % some dynamics sticking too close to bar lines
+barLinePad = {
+  % some dynamics sticking too close to bar lines
   \once \override Staff.BarLine.space-alist.next-note = #'(semi-fixed-space . 2.0)
 }
 
 % better midi contrast, default volume isn't apparent
 #(define (myMidiVolume dynamic)
    (cond
-     ((string=? dynamic "pp") 0.35)
-     ((string=? dynamic "p" ) 0.45)
-     ((string=? dynamic "mp") 0.55)
-     ((string=? dynamic "mf") 0.65)
-     ((string=? dynamic "f" ) 0.75)
-     ((string=? dynamic "ff") 0.85)
-     (else 0)))
+    ((string=? dynamic "pp") 0.35)
+    ((string=? dynamic "p" ) 0.45)
+    ((string=? dynamic "mp") 0.55)
+    ((string=? dynamic "mf") 0.65)
+    ((string=? dynamic "f" ) 0.75)
+    ((string=? dynamic "ff") 0.85)
+    (else 0)))
 
 % for moving cresc and dim horizontally
 moveDynSpan =
@@ -148,11 +149,11 @@ moveDyn =
 #(define my-script-alist (list-copy default-script-alist))
 #(set! my-script-alist
        (acons "tenutoalt"
-         (acons 'avoid-slur 'outside
-           (acons 'quantize-position #f
-             (acons 'padding 0.4
-              (assoc-ref default-script-alist "tenuto"))))
-         my-script-alist))
+              (acons 'avoid-slur 'outside
+                     (acons 'quantize-position #f
+                            (acons 'padding 0.4
+                                   (assoc-ref default-script-alist "tenuto"))))
+              my-script-alist))
 
 #(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
 
@@ -172,7 +173,7 @@ tenutoAlt = #(make-articulation "tenutoalt")
      (set-cdr! pt-three (+ Y-three (cdr pt-three)))
      (set-cdr! pt-four  (+ Y-four  (cdr pt-four )))
      (ly:grob-set-property! grob 'control-points
-       (list pt-one pt-two pt-three pt-four))))
+                            (list pt-one pt-two pt-three pt-four))))
 
 % broken slurs/ties are often ugly with wrong Y-offset, so attempt
 % to cure *only* if curve is broken across systems
@@ -185,10 +186,10 @@ tenutoAlt = #(make-articulation "tenutoalt")
              (cond
               ((eq? part 'first)
                (change-slur-offset (first siblings)
-                 Y-one Y-two Y-three Y-four))
+                                   Y-one Y-two Y-three Y-four))
               ((eq? part 'second)
                (change-slur-offset (second siblings)
-                 Y-one Y-two Y-three Y-four)))))))
+                                   Y-one Y-two Y-three Y-four)))))))
 
 
 %----------- function for adding articulation to all notes
@@ -211,14 +212,14 @@ tenutoAlt = #(make-articulation "tenutoalt")
              (if (and (not tied?)
                       (or (ly:duration? (ly:music-property evt 'duration))
                           (memq 'NoteEvent
-                            (map (lambda(x) (ly:music-property x 'name)) es))))
+                                (map (lambda(x) (ly:music-property x 'name)) es))))
                  (ly:music-set-property! evt 'elements (append es (list ar))))
              (set! tied? #f)
              (for-each check-tie es))
             ((NoteEvent)
              (if (not tied?)
                  (ly:music-set-property! evt 'articulations
-                   (append ar-list (list ar))))
+                                         (append ar-list (list ar))))
              (set! tied? #f)
              (for-each check-tie ar-list))
             ((TieEvent) (set! tied? #t))
@@ -242,7 +243,7 @@ graceStyle = \applyContext
    (map (lambda (x)
           (ly:context-pushpop-property
            context (cadr x) (caddr x) (cadddr x)))
-     (ly:context-property context 'graceSettings)))
+        (ly:context-property context 'graceSettings)))
 
 % unapply grace note style
 noGraceStyle = \applyContext
@@ -250,7 +251,7 @@ noGraceStyle = \applyContext
    (map (lambda (x)
           (ly:context-pushpop-property
            context (cadr x) (caddr x)))
-     (ly:context-property context 'graceSettings)))
+        (ly:context-property context 'graceSettings)))
 
 
 % Pretend to be grace note in bar 24.
@@ -278,7 +279,8 @@ LHgraceC = {
 
 %-------- Right Hand parts
 
-RHone = \relative c'' { % bar 21-23
+RHone = \relative c'' {
+  % bar 21-23
   \temporary \omit DynamicText
   r4 \ct <d d'>2--\mf \ct <dis dis'>4-- |
   r4 \ct <e e'>4-- r2 |
@@ -286,7 +288,8 @@ RHone = \relative c'' { % bar 21-23
   \revert DynamicText.stencil
 }
 
-RHtwo = \relative c { % bar 21-23
+RHtwo = \relative c {
+  % bar 21-23
   \temporary \omit DynamicText
   b2--\f \cb a--\mf |
   \cb gis4.-- \cb \tuplet 3/2 { gis16\f^( g gis } g2->) |
@@ -597,7 +600,8 @@ LHfour = \relative c'' {
   \revert DynamicText.stencil
 }
 
-LHfive = \relative c { % bar 24-31
+LHfive = \relative c {
+  % bar 24-31
   \temporary \omit DynamicText
 
   % padding for "grace notes"

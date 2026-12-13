@@ -10,47 +10,46 @@
 
 
 \header {
- instrument = "Violino I"
+  instrument = "Violino I"
 }
 
 
 % have pagebreaks only in parts, not in partiture
 partPageBreaks = {
- \time 3/8
- \partial 8
+  \time 3/8
+  \partial 8
   s8
   s4.*142 \pageBreak
 }
 
 \paper {
   print-page-number = ##t
-  tagline = "" 
+  tagline = ""
 }
 
 
 \score {
- \context StaffGroup {
+  \context StaffGroup {
     \context Staff = "ungTanzVvc"
     <<
       \context Voice = "text" \struktur
       \context Voice = "pb" \partPageBreaks
       \context Voice = vc \violinoone
     >>
-   }
+  }
 
-  \layout { 
+  \layout {
     \context {
       \Staff \RemoveEmptyStaves
       %% To use the setting globally, uncomment the following line:
       \override VerticalAxisGroup #'remove-first = ##t
-       
+
     }
   }
- \midi {  
+  \midi {
     \context {
       \Score
       %tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }   
+    }
   }
 }
-

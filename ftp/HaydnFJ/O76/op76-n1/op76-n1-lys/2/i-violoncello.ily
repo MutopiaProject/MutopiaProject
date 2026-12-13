@@ -127,7 +127,7 @@ celloFirstMov =  \relative d, {
     | f,!4 r r r8 d'-.
     | g,4 r r r8 bes-.
     | \repeat unfold 20 { a } a4 r8 d-\< ~
-    | d4-.-\! r8 g-\< ~ g4-\!-. r8 a-\< ~ 
+    | d4-.-\! r8 g-\< ~ g4-\!-. r8 a-\< ~
     | a4-\!-. r8 a,-\< ~ a4-\!-. r
     | \repeat unfold 16 { d8 }
 
@@ -136,7 +136,7 @@ celloFirstMov =  \relative d, {
     | d4 fis,16( d fis d) g( d g d) fis( d fis d)
     | g2( a)
     | b cis4\fermata r8\fermata d8-\< ~
-    | d4-\!-. r8 g,-\< ~ g4-\!-. r8 a-\< ~ 
+    | d4-\!-. r8 g,-\< ~ g4-\!-. r8 a-\< ~
     | a4-\!-. r8 a,-\< ~ a4-\!-. r8 a
     | bes\f bes bes bes bes bes bes bes
     | a a a a a a a a

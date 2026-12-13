@@ -106,7 +106,7 @@ celloFourthMov =  \relative a {
   | cis4-. r
   | R2
   | d ~
-  | d 
+  | d
   | e
   | e,
   | \repeat unfold 4 { a4 r8 e'-. }
@@ -184,7 +184,7 @@ celloFourthMov =  \relative a {
   | a, a a a-\!
   | d,4\f r8 a''-!
   | d4-! r8 a-!
-  | d4-! r8 a-! 
+  | d4-! r8 a-!
   | d-! a-! d-! a-!
   | d4-! r8 fis,-!
   | b-! fis-! b-! fis-!

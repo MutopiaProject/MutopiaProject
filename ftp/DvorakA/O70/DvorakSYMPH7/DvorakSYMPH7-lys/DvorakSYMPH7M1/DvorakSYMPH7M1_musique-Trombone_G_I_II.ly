@@ -183,7 +183,7 @@ SgMaTromboneI = \relative c' {
   d4.-> c-> ~
   c2.
   b2.-> \aII
-  cis-^ 
+  cis-^
 
   \mark \default    % Mark O - mesure 276
 
@@ -243,7 +243,7 @@ SgMaTromboneII = \relative c {
   \partcombineApart
   r4 r8 r d4 \pp ~
   d8 \tweak #'staff-position #-2 r \tweak #'staff-position #-2 r
-    \tweak #'staff-position #-2 r4 \tweak #'staff-position #-2 r8
+  \tweak #'staff-position #-2 r4 \tweak #'staff-position #-2 r8
   \partcombineAutomatic
   \repeat unfold 4 R1 * 6/8
 
@@ -446,4 +446,3 @@ voiceSgMaTromboneIAII = \new Voice {
   \clef alto
   \partcombine \SgMaTromboneI \SgMaTromboneII
 }
-

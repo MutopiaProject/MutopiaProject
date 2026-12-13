@@ -4,35 +4,35 @@
 %#(set-default-paper-size "letter")
 
 \paper {
-    top-margin = 8\mm                              %-minimum: 8 mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block 
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum: 8 mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 \header {
-    title = "Prelude X"
-    composer = "Sergei Rachmaninoff (1873-1943)"
-    opus = "Opus 23, No. 10"
-    date = "1901"
-    style = "Romantic"
-    source = "Bosworth & Co. 1896; Universal Edition 1910"
+  title = "Prelude X"
+  composer = "Sergei Rachmaninoff (1873-1943)"
+  opus = "Opus 23, No. 10"
+  date = "1901"
+  style = "Romantic"
+  source = "Bosworth & Co. 1896; Universal Edition 1910"
 
-    maintainer = "Joshua Nichols"
-    maintainerEmail = "josh.d.nichols (at) gmail.com"
-    license = "CC-BY-SA-4.0"
+  maintainer = "Joshua Nichols"
+  maintainerEmail = "josh.d.nichols (at) gmail.com"
+  license = "CC-BY-SA-4.0"
 
-    mutopiatitle = "Prelude Op. 23, No. 10"
-    mutopiaopus = "Op. 23"
-    mutopiacomposer = "RachmaninoffS"
-    mutopiainstrument = "Piano"
+  mutopiatitle = "Prelude Op. 23, No. 10"
+  mutopiaopus = "Op. 23"
+  mutopiacomposer = "RachmaninoffS"
+  mutopiainstrument = "Piano"
 
- footer = "Mutopia-2015/10/24-2058"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/10/24-2058"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 cAt = \set PianoStaff.connectArpeggios = ##t
@@ -66,26 +66,28 @@ right = \relative d' {
   r  <ees bes' des ees>( <ees aes des ees>\dim <f aes des> <ges! aes des>^[ <aes c>]) \slurNeutral
   r <ges bes des>\<( <f aes des> <ees ges aes>\!\> <f aes> des')\!
   <<
-    { \voiceOne 
+    {
+      \voiceOne
       r4 r des--
       ces2-- \shape #'(
-           (( 0 . 0) (0 . 0) (0 . 0.5) (0 . 1))
-           ((-3 . 3) (-2 . 2) (-1 . 1) (0 . 0))
-         ) Slur des4--(
+                        (( 0 . 0) (0 . 0) (0 . 0.5) (0 . 1))
+                        ((-3 . 3) (-2 . 2) (-1 . 1) (0 . 0))
+                        ) Slur des4--(
       bes--) fes'8( aes, g4 ~
       g aes8) r8 r4
       r r  ces--(
       bes2--) \shape #'(
-           (( 0 . 0) (0 . 0) (0 . 0) (-0.5 . -0.5))
-           ((1 . 2) (1 . 1) (0 . 1) (0 . 0))
-         ) Slur ces4(
+                         (( 0 . 0) (0 . 0) (0 . 0) (-0.5 . -0.5))
+                         ((1 . 2) (1 . 1) (0 . 1) (0 . 0))
+                         ) Slur ces4(
       aes) eeses'8( ges, f!4 ~
       f ges8) r r4
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       r8 <des f aes> <des f aes>  \override TieColumn.tie-configuration =
-    #'((-5 . -1) (-3.6 . -1) (0 . 1))  <ees ges aes> ~ <ees ges aes> <f aes>
+      #'((-5 . -1) (-3.6 . -1) (0 . 1))  <ees ges aes> ~ <ees ges aes> <f aes>
       r <des fes aes> <des fes aes> <ees ges aes> ~ < ees ges aes> <fes aes> \revert TieColumn.tie-configuration
       r\< <des fes>4 <des fes>\!\> <des ees>8\!
       <ces ees> <ces ees>4 <aes ees'> <aes ees'>8
@@ -113,7 +115,8 @@ right = \relative d' {
   q)\p <ges bes ees>4( <ges ees bes> <ges bes ees>8 ~
   q)\dim <ees ges des'>4--\! \tempo "rit." <ges ees aes,>-- <des f des'>8--
   <<
-    { \voiceOne
+    {
+      \voiceOne
       \tempo "a tempo" r4 ges'--( f-- ~
       f) f8.( ees16 des4 ~
       des) ces--( bes8.-- aes16--)
@@ -126,7 +129,8 @@ right = \relative d' {
       ees2.
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       \once\omit DynamicText r8\p\< <bes des>4 q\!\> q8\! ~
       q q4 q bes8
       r8 <bes ges ees>4 aes\dim <ges c,>8 ~
@@ -142,7 +146,8 @@ right = \relative d' {
   \oneVoice
   r4\p
   <<
-    { \voiceOne
+    {
+      \voiceOne
       ges8[( aes f ges]
       ees2 <des ces f,>4)
       b'8\rest\pp des,8[( ees f] ~ f ges
@@ -158,7 +163,8 @@ right = \relative d' {
       s2.
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       ees,4( eeses8 des)
       des( bes ces4) s4
       s8 bes4. des4
@@ -201,13 +207,15 @@ left = \relative d' {
   ces!2) des4(
   <aes des,,>2)\arpeggio des8( aes)
   <<
-    { \voiceOne
+    {
+      \voiceOne
       g4( aes bes)
       bes--( ces) r4
       s2
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       r4 r ees,--( ~
       <ees aes,>2)-- \slurUp ces'4(
       bes2) \slurNeutral
@@ -217,13 +225,15 @@ left = \relative d' {
   ces4(
   <ges ces,,>2)\arpeggio ces8( ges)
   <<
-    { \voiceOne
+    {
+      \voiceOne
       f4( ges aes)
       aes--( bes) r4
       s2
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       r4 r des,--( ~
       <des ges,>2--) ges4\pp(
       \stemUp bes,2) \stemNeutral
@@ -232,16 +242,16 @@ left = \relative d' {
   \oneVoice
   ges'4(
   ces, c) \shape #'(
-           (( 0 . 0) (0 . 0) (0 . 0) (-1 . -1))
-           ((-3 . 2) (-2.5 . 2.5) (1 . 1) (0 . 0))
-         ) Slur bes'(
+                     (( 0 . 0) (0 . 0) (0 . 0) (-1 . -1))
+                     ((-3 . 2) (-2.5 . 2.5) (1 . 1) (0 . 0))
+                     ) Slur bes'(
   des,2) bes'4(
   d, ees) des'!(
   e, f) des'(
   f, ges) \shape #'(
-           (( 0 . 0) (0 . 0) (0 . 0) (-1 . -1))
-           ((-3 . 2) (-2.5 . 2.5) (1 . 1) (0 . 0))
-         ) Slur eeses'(
+                     (( 0 . 0) (0 . 0) (0 . 0) (-1 . -1))
+                     ((-3 . 2) (-2.5 . 2.5) (1 . 1) (0 . 0))
+                     ) Slur eeses'(
   ges,2) ees'!4(
   g, aes) fes'(
   aes,) f'!( a,)
@@ -252,21 +262,23 @@ left = \relative d' {
   a[ bes ces c ees c])\!
   des2. ~
   <<
-    { \voiceOne
+    {
+      \voiceOne
       des4 ces!4.( bes8)
       \clef G r8 des ees f ~ f ges
       r8 des^\<( ees f ~ f\!\> ges\!) \clef F
       r8 bes, ces des ~ des ees ~
       ees r8 r4 r \clef G
       r8 des8( ees f ~ f ges)
-     \mergeDifferentlyDottedOn r8 des( ees f ges) r \mergeDifferentlyDottedOff
+      \mergeDifferentlyDottedOn r8 des( ees f ges) r \mergeDifferentlyDottedOff
       r8 ges4( ~ ges f8)
       r4 r8 ees4 ees8( ~
       ees[ d] ~ d) r8 r4
       ces4. ees8 ees4
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       r4 r des,,8\pp r
       ges'2-- des'4--(
       bes2--) des8.--( f,16--)
@@ -283,12 +295,14 @@ left = \relative d' {
   \oneVoice
   r4
   <<
-    { \voiceOne
+    {
+      \voiceOne
       bes8( aes4 ges8
       <ees aes,>2 <aes, des,>4)
     }
     \new Voice
-    { \voiceTwo
+    {
+      \voiceTwo
       ees'8[( c ces bes])
       s2.
     }
@@ -296,10 +310,11 @@ left = \relative d' {
   \oneVoice
   \set Timing.baseMoment = #(ly:make-moment 1/4)
   \set Timing.beatStructure = #'(1 1 1)
-  
-  
+
+
   <<
-    { \voiceOne
+    {
+      \voiceOne
       s2.
       s4 s ges''''4\arpeggio^\markup { \bold \italic \small m.s. }
       \omit TupletNumber
@@ -307,34 +322,39 @@ left = \relative d' {
       s2  \tuplet 3/2 { ges8 s g }
     }
     \new Voice
-    { \voiceTwo  \tieUp \slurUp
+    {
+      \voiceTwo  \tieUp \slurUp
       \shape #'(
-           (( 0 . 0) (-1 . 1) (2 . 1.8) (0 . 0.5))
-         ) Slur \tuplet 3/2 4 { ges,,8( des' f ges aes a  bes des, des' ~ } \omit TupletNumber
+                 (( 0 . 0) (-1 . 1) (2 . 1.8) (0 . 0.5))
+                 ) Slur \tuplet 3/2 4 { ges,,8( des' f ges aes a  bes des, des' ~ } \omit TupletNumber
       \once \override Beam.positions = #'(-4.5 . -4.5) \tieNeutral \slurNeutral \slurDown
       \tuplet 3/2 4 { des8)( \clef G des d ees fes f <ges des>)\arpeggio \slurDown des( \clef F des,) } \slurNeutral
       \shape #'(
-           (( 0 . 0) (0 . 0) (2.5 . 2.5) (0 . 1))
-         ) Slur \tuplet 3/2 4 { \stemUp ges,,8[( ges' \shape #'(
-           ((-1 . 0.5) (-0.5 . 1) (0.5 . 1) (1 . 0.5))
-         ) Tie des'] ~ \stemNeutral des ces' des <ces f> des aes') }
+                 (( 0 . 0) (0 . 0) (2.5 . 2.5) (0 . 1))
+                 ) Slur \tuplet 3/2 4 {
+        \stemUp ges,,8[( ges' \shape #'(
+                                         ((-1 . 0.5) (-0.5 . 1) (0.5 . 1) (1 . 0.5))
+                                         ) Tie des'] ~ \stemNeutral des ces' des <ces f> des aes')
+      }
       \shape #'(
-           (( 0 . 0) (0 . 0) (3 . 3) (0 . 1))
-         ) Slur \tuplet 3/2 4 { \stemUp ges,,,8[( ges' ees'] ~ \stemNeutral ees beses' c ees c g') }
+                 (( 0 . 0) (0 . 0) (3 . 3) (0 . 1))
+                 ) Slur \tuplet 3/2 4 { \stemUp ges,,,8[( ges' ees'] ~ \stemNeutral ees beses' c ees c g') }
     }
   >>
   \oneVoice \cAf
   \tuplet 3/2 4 { <ees, ges, ges,>8[(\arpeggio aes ces] <eeses f> ces ges') <des e>( des, <ces' f>) }
   \shape #'(
-           (( 0 . -1) (0 . 0) (2 . 1.8) (0 . -1.5))
-         ) Slur 	 \tuplet 3/2 4 { ges,,8[( ges' des'] bes' ces c des ges des,)
-                          \shape #'(
-           ((0 . 0) (-1 . 1) (1 . 1) (0 . 0))
-         ) Slur 	  ges,,( ges' des' aes' a bes ces des, ges, ~
-                          ges) \shape #'(
-           (( 0 . 0) (0 . 0) (1 . 1) (-1 . 1))
-           ((-2 . 3) (-3 . 3) (1 . 1) (0 . 0))
-         ) Slur ges,( ees'' ges g aes beses ees, ges, ~ }
+             (( 0 . -1) (0 . 0) (2 . 1.8) (0 . -1.5))
+             ) Slur 	 \tuplet 3/2 4 {
+    ges,,8[( ges' des'] bes' ces c des ges des,)
+    \shape #'(
+               ((0 . 0) (-1 . 1) (1 . 1) (0 . 0))
+               ) Slur 	  ges,,( ges' des' aes' a bes ces des, ges, ~
+    ges) \shape #'(
+                    (( 0 . 0) (0 . 0) (1 . 1) (-1 . 1))
+                    ((-2 . 3) (-3 . 3) (1 . 1) (0 . 0))
+                    ) Slur ges,( ees'' ges g aes beses ees, ges, ~
+  }
   \set Timing.baseMoment = #(ly:make-moment 1/4)
   \set Timing.beatStructure = #'(2 1)
   ges8) ges,( ges' eeses') des( des')
@@ -345,9 +365,9 @@ left = \relative d' {
   bes'2.-- ~
   bes4. r8 \clef F <ces, aes des,>4(--
   <ges des ges,>2.)^-
-      
-    
-  
+
+
+
 }
 
 \score {
@@ -355,18 +375,17 @@ left = \relative d' {
     \new Staff \with { \consists "Span_arpeggio_engraver"} { \right }
     \new Staff { \left }
   >>
-  
+
   \layout {
     \context {
       \Score
       %\omit BarNumber
       \override DynamicLineSpanner.staff-padding = #3
       \override DynamicTextSpanner.whiteout = ##t
-      \override DynamicTextSpanner #'style = #'none 
-       \override SpacingSpanner.common-shortest-duration =
-        #(ly:make-moment 1/12)
+      \override DynamicTextSpanner #'style = #'none
+      \override SpacingSpanner.common-shortest-duration =
+      #(ly:make-moment 1/12)
     }
   }
   \midi { }
 }
-  

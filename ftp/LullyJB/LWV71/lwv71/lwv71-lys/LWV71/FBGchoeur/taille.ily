@@ -22,4 +22,4 @@ r4 sol'4 fad'4 |
 sol'4 fa'4. fa'8 |
 mib'4 sol'4 fad'4 |
 sol'4 fad'4. sol'8 |
-sol'4 
+sol'4

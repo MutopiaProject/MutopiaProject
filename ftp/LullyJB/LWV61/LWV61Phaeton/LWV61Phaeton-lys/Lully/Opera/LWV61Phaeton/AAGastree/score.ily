@@ -24,9 +24,11 @@
     \newHaraKiriStaff \withLyrics <<
       \global \clef "vbas-dessus" \includeNotes "astree"
     >> \includeLyrics "paroles"
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  { s2.*10 s2. s2. s2.*11 \break }
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      { s2.*10 s2. s2. s2.*11 \break }
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

@@ -55,7 +55,7 @@ celloThirdMov =  \relative bes, {
     | bes-. f-. d-.
     | bes-. f-. d-.
     | es r f
-    | bes'\f-. f-. d-. 
+    | bes'\f-. f-. d-.
     | bes-. f-. d-.
     | es r f
   }

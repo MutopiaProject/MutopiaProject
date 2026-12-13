@@ -5,8 +5,8 @@
 #(set-global-staff-size 15)
 
 \paper {
-	ragged-last-bottom = ##f
-	ragged-bottom = ##f
+  ragged-last-bottom = ##f
+  ragged-bottom = ##f
 }
 %-----------------------------------------------------------------------
 \layout {
@@ -23,19 +23,19 @@
 %#######################################################################
 \book{
   \include "../header.ily"
-	\score {
-		\new StaffGroup <<
-			\new Staff << \globalMvtTrois \MvtTroisVoixUne >>
-			\new Staff << \globalMvtTrois \MvtTroisVoixDeux >>
-			\new Staff << \globalMvtTrois \MvtTroisVoixTrois >>
-			\new Staff << \globalMvtTrois \MvtTroisVoixQuatre >>
-		>>
-		\header {
-			%breakbefore = ##t
-		}
-		\layout {
-		}
-		\midi {
-		}
-	}
+  \score {
+    \new StaffGroup <<
+      \new Staff << \globalMvtTrois \MvtTroisVoixUne >>
+      \new Staff << \globalMvtTrois \MvtTroisVoixDeux >>
+      \new Staff << \globalMvtTrois \MvtTroisVoixTrois >>
+      \new Staff << \globalMvtTrois \MvtTroisVoixQuatre >>
+    >>
+    \header {
+      %breakbefore = ##t
+    }
+    \layout {
+    }
+    \midi {
+    }
+  }
 }

@@ -35,8 +35,10 @@
       \lyricsto "basse" \new Lyrics { \includeLyrics "paroles2" }
     >>
     \new Staff <<
-      { s2.*7 s2. s2. s2.*19 s2. s2. \break
-        s2.*8 s2.*16 \break }
+      {
+        s2.*7 s2. s2. s2.*19 s2. s2. \break
+        s2.*8 s2.*16 \break
+      }
       \global \clef "basse" \includeNotes "basse-continue"
       \includeFigures "chiffres"
     >>

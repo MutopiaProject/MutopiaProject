@@ -23,11 +23,11 @@ SgMcViolinoI =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIII
 
@@ -43,18 +43,18 @@ SgMcViolinoI =
     \override TextSpanner #'style = #'dashed-line
     \override TextSpanner #'dash-period = #0
     \override TextSpanner #'bound-details =
-      #`((left (text . ,#{ \markup {"[ " \raise #0.6 \musicglyph #"scripts.sforzato"} #})
-      (Y . 0)
-      (padding . -1.5)
-      (attach-dir . 0))
-      (right (text . ,#{ \markup\concat {\raise #0.6 \musicglyph #"scripts.sforzato" "]"} #})
-      (Y . 0)
-      (padding . 0)
-      (attach-dir . 0)))
+    #`((left (text . ,#{ \markup {"[ " \raise #0.6 \musicglyph #"scripts.sforzato"} #})
+             (Y . 0)
+             (padding . -1.5)
+             (attach-dir . 0))
+       (right (text . ,#{ \markup\concat {\raise #0.6 \musicglyph #"scripts.sforzato" "]"} #})
+              (Y . 0)
+              (padding . 0)
+              (attach-dir . 0)))
     \override Score.FootnoteItem #'annotation-line = ##f
     \footnote \markup {"13"} #'(-0.5 . 3.8) \markup {\italic "13 - According to N. Simrock 1885"}
     bes2 \fz -\tweak #'extra-offset #'(0 -1.5)
-      \startTextSpan e,4. -\tweak #'extra-offset #'(0 . 3.3)-> e8 \> f4-. ( g-.) \!
+    \startTextSpan e,4. -\tweak #'extra-offset #'(0 . 3.3)-> e8 \> f4-. ( g-.) \!
     a2 \fz -\tweak #'extra-offset #'(0 . 1.9)-> d,4. \fz \stopTextSpan d8 \< e4-. ( f-. ) \!
     \revert TextSpanner #'font-shape
     \revert TextSpanner #'style
@@ -70,8 +70,12 @@ SgMcViolinoI =
   R1.
 
   \tag #'partScore {
-    <<{c!4. ( d8 b d) c4. ( d8 b d )}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+    <<
+      {c!4. ( d8 b d) c4. ( d8 b d )}{
+        \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+        -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{c!4. ( d8 b d) c4. ( d8 b d )}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
@@ -96,7 +100,7 @@ SgMcViolinoI =
   c2 ( g4 \< e2 c4 ) \!
   <<{f'2. \PiuF d4 ( e f )}{s2 \startTrillSpan s8 s16 s \stopTrillSpan}>>
   \tag #'pocketScore
-    \break  % Pour assurer la synchronisation avec les \aIIP
+  \break  % Pour assurer la synchronisation avec les \aIIP
   <<{e2. \fz c4 ( d e )}{s2 \startTrillSpan s8 s16 s \stopTrillSpan}>>
   <<{d2. d2 cis4-.}{s2 \startTrillSpan s s8 s16 s \stopTrillSpan}>>
 
@@ -115,8 +119,12 @@ SgMcViolinoI =
   <<{e1.}{s4 \fp \bindDynamics s s s \< s s8 s \!}>>
 
   \tag #'partScore {
-    <<{fis1.}{s4 \fp s s s \< s s8 \once \override DynamicText #'self-alignment-X = #-1.3 s \ff
-      -\tweak #'stencil ##f -\tweak #'minimum-length #3 \<}>>
+    <<
+      {fis1.}{
+        s4 \fp s s s \< s s8 \once \override DynamicText #'self-alignment-X = #-1.3 s \ff
+        -\tweak #'stencil ##f -\tweak #'minimum-length #3 \<
+      }
+    >>
     \once \override DynamicText #'self-alignment-X = #-0.5 a4-> \fz g!4 fis a-> \fz g gis
   }
   \elseTag #'partScore {
@@ -216,7 +224,7 @@ SgMcViolinoI =
   fis1.
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
 
   <<{g1.}{s2. \< s2 s4 \!}>>
   <<{g1. ~ (}{s2. \> s2 s4 \!}>>
@@ -271,12 +279,12 @@ SgMcViolinoI =
   }
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3
+  \override DynamicLineSpanner #'staff-padding = #3
 
   d4-. a'8 ( ees ) d4-. a'8 ( \< ees ) \! d2-> \fz ~
   d4 bes'8 \dim ( a g fis! g a c bes a g )
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \times 6/9 {
     d8 \pp ( ees d ees d ees d ees d ees d ees d ees d ees d ees )
@@ -289,7 +297,7 @@ SgMcViolinoI =
   R1.
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-2
+  \once \override Score.RehearsalMark #'X-offset = #-2
 
   \mark \default  % Mark A
 
@@ -342,7 +350,7 @@ SgMcViolinoI =
   a4-. _\markup {\italic "con forza"} r bes-. r8 b c4-. cis-.
 
   \tag #'conductorScore \tag #'pocketScore
-    \noBreak  % Pour ne pas couper un trille altéré aux 4 bois
+  \noBreak  % Pour ne pas couper un trille altéré aux 4 bois
 
   d4 r8 dis-. e4-. r8 fis! g4-. gis-.
   a4 \ff r a r8 a a4-. a-.
@@ -365,11 +373,15 @@ SgMcViolinoI =
   R1.
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
 
   \tag #'partScore {
-    <<{c!4. ( d8 b d  c4. d8 b d )}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+    <<
+      {c!4. ( d8 b d  c4. d8 b d )}{
+        \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+        -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{c!4. ( d8 b d  c4. d8 b d )}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
@@ -379,7 +391,7 @@ SgMcViolinoI =
   a4. ( \pp bes8 gis a ) a4. ( bes8 gis a )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a4 ( e' d cis bes g! )
   f4 ( e d cis ) r r
@@ -397,21 +409,23 @@ SgMcViolinoI =
   \mark \default  % Mark A
 
   \tag #'partScore {
-    <<{\leftDynamic a2 (\MFespressivo <<{a ) ( b4 cis )}{s s -\tweak #'extra-offset #'(0 . 2) \< s s \!}>>}
+    <<
+      {\leftDynamic a2 (\MFespressivo <<{a ) ( b4 cis )}{s s -\tweak #'extra-offset #'(0 . 2) \< s s \!}>>}
       {
         \once \override MultiMeasureRest #'stencil = ##f
         \once \override MultiMeasureRest #'minimum-length = #20
         \set restNumberThreshold = #0
         R1.
         \set restNumberThreshold = #1   % ou reset restNumberThreshold
-      }>>
+      }
+    >>
     d2 ( a4 ) f2 \< ( d4 ) \!
   }
   \elseTag #'partScore {
     \leftDynamic a'2 \MFespressivo \bindDynamics <<{a ( b4 cis )}{s s \< s s \!}>>
     d2 ( a4 ) f2 \< ( d4 ) \!
   }
-  
+
   <<{d4 ( g a ) bes2 ( b4 )}{s2. s8 s \> s4 s \!}>>
   c2 ( g4 ) e2 \< ( c4 ) \!
   <<{f'2. \ff d4 ( e f )}{s2 \startTrillSpan s8 s16 s \stopTrillSpan}>>
@@ -420,7 +434,7 @@ SgMcViolinoI =
   d4 r r r r a'-. \mf
   d,4-. r r r r a'-.
   \tag #'pocketScore
-    \break  % pourassurer la synchronisation avec les \aIIP
+  \break  % pourassurer la synchronisation avec les \aIIP
   f4 \ff r f r8 f f4-. e-.
   f4 r f r8 f f4-. e-.
   f4-. e-. f-. e-. f-. e-.
@@ -460,11 +474,11 @@ SgMcViolinoI =
   R1. * 3
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIIIPPrB
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #22
+  \once \override MultiMeasureRest #'minimum-length = #22
   R1. * 6
 
   \TempoIIIiT
@@ -486,7 +500,7 @@ SgMcViolinoI =
   d4 r \times 2/3 {a''8 \ff ( gis a} bes4 ) a-. d,-.
 
   \tag #'pocketScore
-    \break  % pourassurer la synchronisation avec les \aIIP
+  \break  % pourassurer la synchronisation avec les \aIIP
 
   cis4-. r \times 2/3 {a'8 ( gis a} bes4 ) a-. c,-.
   b4-. r \times 2/3 {g'?8 ( fis g} a4 ) g-. gis-.
@@ -513,7 +527,7 @@ SgMcViolinoI =
 
 voiceSgMcViolinoI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini I"}
   \tag #'partScore

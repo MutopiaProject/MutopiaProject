@@ -164,4 +164,3 @@ violinIIMvtI = \relative c'
   <fis a,>4 r8 <g a,> <fis a,> <g a,> <fis a,> <g a,> |
   << {<fis a,>8 \voiceOne d, d d d4} \new Voice {s8 \voiceTwo d d d d4} >> \oneVoice r4 |
 }
-

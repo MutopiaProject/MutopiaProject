@@ -293,7 +293,7 @@
   }
 }
 \markup \column {
-  \personnage "Covielle" 
+  \personnage "Covielle"
   \didascalie \line { à Monsieur Jourdain. }
   \texte \justify {
     Monsieur, si elle veut écouter une parole en particulier,

@@ -4,9 +4,9 @@
 % LESSON XXXVI. Gavotta, by Corelli.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXVIUpperB
-		    \new Staff = "lower" \LessonXXXVILowerB
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXXXVIUpperB
+    \new Staff = "lower" \LessonXXXVILowerB
+  >>
+  \layout { }
 }

@@ -160,4 +160,3 @@ violinIMvtI = \relative c''
   d8 a16 fis g e a, cis' d a cis a d a cis a |
   << {d8 \voiceOne d,, d d d4} \new Voice {s8 \voiceTwo d d d d4} >> \oneVoice r4 |
 }
-

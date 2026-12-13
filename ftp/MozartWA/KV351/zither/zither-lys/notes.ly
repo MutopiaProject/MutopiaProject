@@ -4,7 +4,7 @@ Marks =  {
   \context Voice = A
   s2.*2 | s4. s4 \mark \markup{\musicglyph #"scripts.segno"} s8 |
   s2.*19 |
-  s2 
+  s2
   \override Staff.TextScript   #'self-alignment-X = #1
   s16
   \mark \markup{\musicglyph #"scripts.segno"}
@@ -22,17 +22,17 @@ Voice =  \relative c'' {
   r4 r8 r4 g8 |
   c4 c8  c[ b] c |
   a4 r8 r4 a8 |
-   d[ f] d  b[ a] b |
+  d[ f] d  b[ a] b |
   %7
   b4( c8) g4 r8 |
   c4.~c8 b a |
-   d[ g] b,  d[ c] a |
+  d[ g] b,  d[ c] a |
   g4. r4 r8 | R2.
   %12
   r4 r8 r4 g8 |
   d'4 d8  d[ c d] |
   e4. c4 b8 |
-   a[( b)] c \slurDashed  d[( e)] f |
+  a[( b)] c \slurDashed  d[( e)] f |
   \slurSolid c4( d8) b r g |
   %17
   e'4.~ e8[( d)] c |
@@ -90,8 +90,6 @@ Mand =  \relative c'' {
   c, e g c e g c c c c c c |
   f,, d' f d f, d' g, c e c g g |
   c c e c b c a c g c f, c' |
-  e, g c e g c a f d b g b | 
+  e, g c e g c a f d b g b |
   c8 <<{c c c4} {e,8 e e4} {c8 c c4}>>
 }
-
-

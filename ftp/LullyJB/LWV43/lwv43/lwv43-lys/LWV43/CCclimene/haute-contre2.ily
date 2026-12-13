@@ -23,4 +23,4 @@ si2 do'4 ~ |
 do'8 re'8 si2 |
 do'2 mi'4 |
 re'8[ do'8] si4. do'8 |
-do'2. 
+do'2.

@@ -13,9 +13,9 @@
   license = "CC0-1.0"
   maintainer = "stelios"
 
- footer = "Mutopia-2016/12/31-475"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-475"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 longStem = \override Stem.length = #8.0
@@ -120,16 +120,16 @@ upper = {
   <a' c'' a''> <e' bes' d''> <a' c'' a''> <e' bes' d''>
   \bar "|"
 
-  << { f''8 [ c'' ] } \\ { \longStem <f' a'>4 } >> 
+  << { f''8 [ c'' ] } \\ { \longStem <f' a'>4 } >>
   <f' bes' d''>4 <f' a' f''> <f' bes' d''>
-  << { f''8 [ c'' ] } \\ { \longStem <f' a'>4 } >> 
+  << { f''8 [ c'' ] } \\ { \longStem <f' a'>4 } >>
   <f' bes' d''>4
   \bar "|"
   \break
 
-  << { <g' c''>4 } \\ { ees'8 [ e' ] } >> 
+  << { <g' c''>4 } \\ { ees'8 [ e' ] } >>
   <c' f' a'>4 <d' f' bes'>
-  << { <g' c''>4 } \\ { ees'8 [ e' ] } >> 
+  << { <g' c''>4 } \\ { ees'8 [ e' ] } >>
   <c' f' a'>4
   << { bes'8 d'' } \\ { \longStem <d' f'>4 } >>
   \bar "|"

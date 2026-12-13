@@ -24,4 +24,4 @@ mi' r4 mi'8 re' |
 dod'4. dod'16 re' mi'2 |
 la'4 ( sold'8 ) r r4 mi'8 re' |
 dod'4. si16 la mi2 |
-la, 
+la,

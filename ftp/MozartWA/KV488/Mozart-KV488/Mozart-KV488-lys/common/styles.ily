@@ -43,64 +43,64 @@
   % first system of the next part, absent any separating title or
   % markup. 120 by default.
   score-system-spacing = #'(
-    (basic-distance . 14)
-    (minimum-distance . 8)
-    (padding . 1)
-    (stretchability . 80)
-  )
+                             (basic-distance . 14)
+                             (minimum-distance . 8)
+                             (padding . 1)
+                             (stretchability . 80)
+                             )
 
   % Determines the spacing between a title or top-level markup and the
   % subsequent system. 30 by default.
   markup-system-spacing = #'(
-    (basic-distance . 8) (padding . 1.5) (stretchability . 15)
-  )
+                              (basic-distance . 8) (padding . 1.5) (stretchability . 15)
+                              )
 
   % Determines the spacing between the last system and the subsequent
   % title or markup. 60 by default.
   score-markup-spacing = #'(
-    (basic-distance . 12)
-    (padding . 0.5)
-    (stretchability . 40)
-  )
+                             (basic-distance . 12)
+                             (padding . 0.5)
+                             (stretchability . 40)
+                             )
 
   % Determines the spacing between two titles or top-level markups.
   markup-markup-spacing = #'(
-    (basic-distance . 1) (padding . 0.5)
-  )
+                              (basic-distance . 1) (padding . 0.5)
+                              )
 
   % Determines the spacing between the top of the printable area and the
   % middle of the first system, absent any title.
   top-system-spacing = #'(
-    (basic-distance . 1)
-    (minimum-distance . 0)
-    (padding . 1)
-  )
+                           (basic-distance . 1)
+                           (minimum-distance . 0)
+                           (padding . 1)
+                           )
 
   % Determines the spacing between the top of the printable area and the
   % first title or top-level markup, absent any system at the top of the
   % page.
   top-markup-spacing = #'(
-    (basic-distance . 0)
-    (minimum-distance . 0)
-    (padding . 1)
-  )
+                           (basic-distance . 0)
+                           (minimum-distance . 0)
+                           (padding . 1)
+                           )
 
   % Determines the vertical inter-system spacing.
   system-system-spacing = #'(
-    (basic-distance . 12)
-    (minimum-distance . 12)
-    (padding . 2)
-    (stretchability . 60)
-  )
+                              (basic-distance . 12)
+                              (minimum-distance . 12)
+                              (padding . 2)
+                              (stretchability . 60)
+                              )
 
   % Determines the spacing between the last system on a page and the
   % footer.
   last-bottom-spacing = #'(
-    (basic-distance . 11)
-    (minimum-distance . 10)
-    (padding . 1)
-    (stretchability . 0)
-  )
+                            (basic-distance . 11)
+                            (minimum-distance . 10)
+                            (padding . 1)
+                            (stretchability . 0)
+                            )
 
   % Header settings
   thisPart = \markup { \center-column { \fontsize #3 \bold \Part } }
@@ -108,10 +108,14 @@
   oddHeaderMarkup = \markup {
     \column {
       \fill-line {
-        { \abs-fontsize #10 \on-the-fly #print-page-number-check-first
-        \fromproperty #'page:page-number-string }
-        { \center-column {
-          \lower #1 \fontsize #-1 \thisPart }
+        {
+          \abs-fontsize #10 \on-the-fly #print-page-number-check-first
+          \fromproperty #'page:page-number-string
+        }
+        {
+          \center-column {
+            \lower #1 \fontsize #-1 \thisPart
+          }
         }
         { " " }
       }
@@ -122,11 +126,15 @@
     \column {
       \fill-line {
         { " " }
-        { \center-column {
-          \lower #1 \fontsize #-1 \thisPart }
+        {
+          \center-column {
+            \lower #1 \fontsize #-1 \thisPart
+          }
         }
-        { \abs-fontsize #10 \on-the-fly #print-page-number-check-first
-        \fromproperty #'page:page-number-string }
+        {
+          \abs-fontsize #10 \on-the-fly #print-page-number-check-first
+          \fromproperty #'page:page-number-string
+        }
       }
     }
   }

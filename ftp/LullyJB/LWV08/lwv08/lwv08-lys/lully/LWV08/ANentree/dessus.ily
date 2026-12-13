@@ -28,4 +28,4 @@ fad''1 |
 sib''2. r8 la''8 |
 la''2. -\prall r8 sol''8 |
 sol''1 |
-sol''2. 
+sol''2.

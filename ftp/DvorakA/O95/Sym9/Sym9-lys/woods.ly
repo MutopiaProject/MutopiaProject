@@ -92,10 +92,12 @@
     \header { piece = \markup\huge"Movement III" }
   } %}
   %%{%F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \fluteImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \fluteImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "Flute2")
 #(define output-count 0)
@@ -114,15 +116,19 @@
     } %}
   }
   %%{%S
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \fluteIImS \conductormS >>
-    \header { piece = \markup\huge"Movement III" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \fluteIImS \conductormS >>
+      \header { piece = \markup\huge"Movement III" }
+    }
+  } %}
   %%{%F
-  \bookpart { \paper { bookTitleMarkup = "" } \score {
-    \keepWithTag #'part \new Staff << \fluteIImF \conductormF >>
-    \header { piece = \markup\huge"Movement IV" }
-  } } %}
+  \bookpart {
+    \paper { bookTitleMarkup = "" } \score {
+      \keepWithTag #'part \new Staff << \fluteIImF \conductormF >>
+      \header { piece = \markup\huge"Movement IV" }
+    }
+  } %}
 }
 #(define output-suffix "Oboe1")
 #(define output-count 0)
@@ -181,10 +187,12 @@
   %%{%L
   \score {
     \keepWithTag #'part \new Staff << \clarinetImL \conductormL >>
-    \header { piece = \markup{
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
+    \header {
+      piece = \markup{
+        \huge"Movement II"
+        \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+      }
+    }
   } %}
   %%{%S
   \score {
@@ -235,13 +243,17 @@
 \book {
   \header { instrument = "Bassoon I" }
   %%{%L
-  \bookpart { \score {
-    \keepWithTag #'part \new Staff << \bassoonImL \conductormL >>
-    \header { piece = \markup {
-      \huge"Movement II"
-      \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
-    } }
-  } } %}
+  \bookpart {
+    \score {
+      \keepWithTag #'part \new Staff << \bassoonImL \conductormL >>
+      \header {
+        piece = \markup {
+          \huge"Movement II"
+          \large{ "  (Movement I starts on page" \page-ref #'mA "0" "?" ".)" }
+        }
+      }
+    }
+  } %}
   \bookpart {
     \paper { bookTitleMarkup = "" }
     %%{%S

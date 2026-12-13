@@ -9,8 +9,10 @@
     \newHaraKiriStaffB \withLyrics <<
       \global \clef "vdessus" \includeNotes "libye"
     >> \includeLyrics "paroles"
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

@@ -4,13 +4,14 @@
 
 % LESSON XXIX. Tambourin by Rameau.
 
-\book {   \bookOutputName "clementi-op42-les29-rameau-tambourin"
+\book {
+  \bookOutputName "clementi-op42-les29-rameau-tambourin"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXIXUpper
-		    \new Staff = "lower" \LessonXXIXLower
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXIXUpper
+      \new Staff = "lower" \LessonXXIXLower
+    >>
+    \midi { }
   }
 }

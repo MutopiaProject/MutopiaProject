@@ -1,12 +1,18 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroup <<
-      \new Staff << \global \includeNotes "violino1"
-                    { \clef "treble" \instrumentName \markup "Violino I" \grace s8 } >>
-      \new Staff << \global \includeNotes "violino2"
-                    { \clef "treble" \instrumentName \markup "Violino II" \grace s8 } >>
-      \new Staff << \global \includeNotes "viola"
-                    { \clef "alto" \instrumentName \markup Viola \grace s8 } >>
+      \new Staff <<
+        \global \includeNotes "violino1"
+        { \clef "treble" \instrumentName \markup "Violino I" \grace s8 }
+      >>
+      \new Staff <<
+        \global \includeNotes "violino2"
+        { \clef "treble" \instrumentName \markup "Violino II" \grace s8 }
+      >>
+      \new Staff <<
+        \global \includeNotes "viola"
+        { \clef "alto" \instrumentName \markup Viola \grace s8 }
+      >>
     >>
     \new ChoirStaff <<
       \new Staff \withLyrics <<
@@ -27,9 +33,11 @@
         { \characterName \markup Basso \clef "bass" \grace s8 }
       >> \includeLyrics "lyrics4"
     >>
-    \new Staff << { \instrumentName \markup Bassi \clef "bass" \grace s8 }
-                  \global \includeNotes "bassi"
-                  \includeFigures "figures" >>
+    \new Staff <<
+      { \instrumentName \markup Bassi \clef "bass" \grace s8 }
+      \global \includeNotes "bassi"
+      \includeFigures "figures"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Voice \remove "Dynamic_performer" } }

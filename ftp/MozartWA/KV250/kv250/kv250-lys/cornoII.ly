@@ -3,11 +3,11 @@
 \include "header.ily"
 
 \header {
-	instrument = "Corno II"
+  instrument = "Corno II"
 }
 
 \layout {
-	\compressFullBarRests
+  \compressFullBarRests
 }
 
 includeFile = "cornodII.ily"

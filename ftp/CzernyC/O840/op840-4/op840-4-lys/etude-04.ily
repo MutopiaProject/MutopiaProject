@@ -15,7 +15,7 @@ RH= \relative c'' {
   \override Fingering.direction = #UP  %% für Einzelnoten!
   \override Voice.Fingering.padding = #1
   \mark \markup  "Allegro vivace"
-  \posTextB d4-1\p 
+  \posTextB d4-1\p
   \shpSlurD d2-1( g4-2 b2-4) b4-3 b2-3( a4 g) r r
   d'8-5( cis d b g) r
   \posSlurPriority \slashedGrace a8^( g4-3 fis-2 g-1) < g-1 b-3 >2.( < fis^2 a^4 >4) r r
@@ -122,13 +122,13 @@ LHII = \relative c' {
 }
 
 LH = {
-      <<
-      \new Voice = "first"
-      \relative c'
-      \LHI
-      \new Voice= "second"
-      \LHII
-    >>
+  <<
+    \new Voice = "first"
+    \relative c'
+    \LHI
+    \new Voice= "second"
+    \LHII
+  >>
 }
 
 dynamics = {

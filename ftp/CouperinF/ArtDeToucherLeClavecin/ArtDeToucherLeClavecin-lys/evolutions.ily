@@ -9,14 +9,15 @@
 }
 
 \score {
-  { \clef soprano
+  {
+    \clef soprano
     \time 4/4
     \partial 8*7
-    c'16( d'16 e'8 ) d'16 ( e'16 
+    c'16( d'16 e'8 ) d'16 ( e'16
     f'8 ) e'16 ( f'16 g'8 ) f'16 ( g'16  |
-    a'8 ) g'16 ( a'16 b'8 ) a'16 ( b'16 
+    a'8 ) g'16 ( a'16 b'8 ) a'16 ( b'16
     c''8 ) b'16 ( c''16 d''8 ) c''16 ( d''16  |
-    e''8 ) d''16 ( e''16 f''8 ) e''16 ( f''16 
+    e''8 ) d''16 ( e''16 f''8 ) e''16 ( f''16
     g''8 ) c''8 b'8.^\mordent ( a'32 b'32 ) |
     <e' g' c''>8 s8 \bar "||"
   }
@@ -25,14 +26,15 @@
 }
 
 \score {
-  { \clef treble
+  {
+    \clef treble
     \time 4/4
     \partial 8*7
-    c''16 ( b'16 a'8 ) bes'16 ( a'16  
+    c''16 ( b'16 a'8 ) bes'16 ( a'16
     g'8 ) a'16 ( g'16 f'8 ) g'16 ( f'16
-    e'8 ) f'16 ( e'16 d'8 ) e'16 ( d'16  
+    e'8 ) f'16 ( e'16 d'8 ) e'16 ( d'16
     c'8 ) d'16 ( c'16 b8 ) c'16 ( b16
-    a8. ) f'16 e'8. ^\mordent d'16  
+    a8. ) f'16 e'8. ^\mordent d'16
     e'4 ( d'8. ^\mordent c'32 d'32
     c'8 )  s8 \bar "||"
   }
@@ -41,11 +43,12 @@
 }
 
 \score {
-  { \clef soprano
+  {
+    \clef soprano
     \time 4/4
     \partial 16*15
-    c'16( d' e' f') d'( e' f' g') e'( f' g' a') f'( g' a' 
-    b') g'( a' b' c'') b' a' g' a' g' f' e' d'8.( c'32 d') 
+    c'16( d' e' f') d'( e' f' g') e'( f' g' a') f'( g' a'
+    b') g'( a' b' c'') b' a' g' a' g' f' e' d'8.( c'32 d')
     c'4 \bar "||"
   }
   \header { petitTitre = "Progrès de quartes en montant" }
@@ -53,12 +56,13 @@
 }
 
 \score {
-  { \clef soprano
+  {
+    \clef soprano
     \time 4/4
     \partial 16*15
-    c'''16  ( b''16 a''16 g''16 ) bes''16 ( a''16 g''16  
-    f''16 ) a''16 ( g''16 f''16 e''16 ) g''16 ( f''16 e''16    
-    d''16 ) f''16 ( e''16 d''16 c''16 ) e''16 ( d''16 c''16  
+    c'''16  ( b''16 a''16 g''16 ) bes''16 ( a''16 g''16
+    f''16 ) a''16 ( g''16 f''16 e''16 ) g''16 ( f''16 e''16
+    d''16 ) f''16 ( e''16 d''16 c''16 ) e''16 ( d''16 c''16
     b'16 ) g'16 c''16 d''16 b'8. (^\mordent a'32 b'32 )
     <e' g' c''>16 s8 \bar "||"
   }
@@ -67,17 +71,18 @@
 }
 
 \score {
-  { \clef soprano
+  {
+    \clef soprano
     \time 3/4
     \partial 4*2
-    c'8 d' e' f'  
-    g'4 d'8 e' f' g'  
-    a'4 f'8 g' a' b'  
-    c''4( b'4) -\mordent c''  
-    g'4 e''8 d'' c'' b'  
-    a'4 d''8 c'' b' a'  
-    g'4 c''8 b' a' g'  
-    f' e' d'4.(-\mordent c'16 d' ) 
+    c'8 d' e' f'
+    g'4 d'8 e' f' g'
+    a'4 f'8 g' a' b'
+    c''4( b'4) -\mordent c''
+    g'4 e''8 d'' c'' b'
+    a'4 d''8 c'' b' a'
+    g'4 c''8 b' a' g'
+    f' e' d'4.(-\mordent c'16 d' )
     c'4 s8 \bar "||"
   }
   \header { petitTitre = "Progrès de quintes en montant et en descendant" }
@@ -85,17 +90,18 @@
 }
 
 \score {
-  { \clef treble
+  {
+    \clef treble
     \time 3/4
     \partial 8*5
-    g'8[ a' b' c'' d''] 
-    e'' a' b' c'' d'' e'' 
-    f'' b' c'' d'' e'' f'' 
-    g''4 ( f''4 )-\mordent e''4 
-    d''8-\mordent g'' f'' e'' d'' c'' 
-    b'-\mordent f'' e'' d'' c'' b' 
-    a' e'' d'' c'' b' a' 
-    g' c'' b'4.-\mordent ( a'16 b' ) 
+    g'8[ a' b' c'' d'']
+    e'' a' b' c'' d'' e''
+    f'' b' c'' d'' e'' f''
+    g''4 ( f''4 )-\mordent e''4
+    d''8-\mordent g'' f'' e'' d'' c''
+    b'-\mordent f'' e'' d'' c'' b'
+    a' e'' d'' c'' b' a'
+    g' c'' b'4.-\mordent ( a'16 b' )
     c''8 s8 \bar "||"
   }
   \header { petitTitre = "Progrès de sixième" }
@@ -103,17 +109,18 @@
 }
 
 \score {
-  { \clef treble
+  {
+    \clef treble
     \time 2/2
     \partial 4*3
-    g''8[ f''8 e''8 d''8 c''8 b'8] 
-    a'4 f''8[ e''8 d''8 c''8 b'8 a'8] 
-    g'4 e''8[ d''8 c''8 b'8 a'8 g'8] 
-    f'8 g'8 e'8 f'8 d'4. g'8 
-    e'4-\mordent g'8[ a'8 b'8 c''8 d''8 e''8] 
-    f''4 a'8[ b'8 c''8 d''8 e''8 f''8] 
-    g''4 c''8[ d''8 e''8 f''8 g''8 a''8] 
-    b''4 c'''4 d''4.-\mordent c''8 
+    g''8[ f''8 e''8 d''8 c''8 b'8]
+    a'4 f''8[ e''8 d''8 c''8 b'8 a'8]
+    g'4 e''8[ d''8 c''8 b'8 a'8 g'8]
+    f'8 g'8 e'8 f'8 d'4. g'8
+    e'4-\mordent g'8[ a'8 b'8 c''8 d''8 e''8]
+    f''4 a'8[ b'8 c''8 d''8 e''8 f''8]
+    g''4 c''8[ d''8 e''8 f''8 g''8 a''8]
+    b''4 c'''4 d''4.-\mordent c''8
     <e' g' c''>4 s8 \bar "||"
   }
   \header { petitTitre = "Progrès de septièmes" }
@@ -121,7 +128,8 @@
 }
 
 \score {
-  { \clef treble
+  {
+    \clef treble
     \time 2/2
     \partial 8*7
     g'8[_1 a'_2 b'_3 c''_4 d''_3 e''_4 f''_3 ]
@@ -133,13 +141,14 @@
 }
 
 \score {
-  { \key a \major
+  {
+    \key a \major
     \clef treble
     \time 2/2
     \partial 8*7
     a'8 [_1 b'8 _2 cis''8 _3 d''8 _4 e''8 _2 fis''8 _3 gis''8 _4 ]
     a''8 _5 a''8 [_5 gis''8 _4 fis''8 _3 e''8 _2 d''8 _4 cis''8 _3 b'8 _2]
-    a'8 _1 s8  \bar "||" 
+    a'8 _1 s8  \bar "||"
   }
   \header { petitTitre = "Manière plus commode pour les tons dièsés et bémolisés." }
   \layout { indent = 0\mm }
@@ -151,11 +160,11 @@
     \time 3/4
     \new Voice {
       \voiceOne
-      g''8 ^4 a''8^4 g''8^4 a''8^4 g''8^4 a''8^4 
-      f''8^4 g''8^4 f''8^4 g''8^4 f''8^4 g''8^4 
-      e''2^3-\mordent r8 g''8^4 
-      f''8^4 e''8^4 d''4.^3-\mordent c''8^2 
-      c''2. \bar "||" 
+      g''8 ^4 a''8^4 g''8^4 a''8^4 g''8^4 a''8^4
+      f''8^4 g''8^4 f''8^4 g''8^4 f''8^4 g''8^4
+      e''2^3-\mordent r8 g''8^4
+      f''8^4 e''8^4 d''4.^3-\mordent c''8^2
+      c''2. \bar "||"
     }
     \new Voice {
       \voiceTwo
@@ -171,7 +180,7 @@
 }
 
 \markup \paragraphe {
-  Cette manière ancienne n'aurait nulle liaison. Celle qui suit est la 
+  Cette manière ancienne n'aurait nulle liaison. Celle qui suit est la
   vraie.
 }
 
@@ -181,11 +190,11 @@
     \time 3/4
     \new Voice {
       \voiceOne
-      g''8 ^4 a''8^5 g''8^4 a''8^5 g''8^4 a''8^5 
-      f''8^4 g''8^5 f''8^4 g''8^5 f''8^4 g''8^5 
-      e''2^3-\mordent r8 g''8^5 
-      f''8^4 e''8^3 d''4.^3-\mordent c''8^2 
-      c''2. \bar "||" 
+      g''8 ^4 a''8^5 g''8^4 a''8^5 g''8^4 a''8^5
+      f''8^4 g''8^5 f''8^4 g''8^5 f''8^4 g''8^5
+      e''2^3-\mordent r8 g''8^5
+      f''8^4 e''8^3 d''4.^3-\mordent c''8^2
+      c''2. \bar "||"
     }
     \new Voice {
       \voiceTwo
@@ -220,14 +229,14 @@
           \voiceOne \partial 8*7
           g''8[^5 f''8^4 e''8^3 d''8^4 c''8^3 b'8^4 a'8^3]
           g'8^4 g'8^4[ a'8^5 b'8^4 c''8^5 d''8^4 e''8^5 f''8^4]
-          g''8^5 
-          \bar "||" 
+          g''8^5
+          \bar "||"
         }
         \new Voice {
           \voiceTwo \partial 8*7
           e''8_3[ d''8_2 c''8_3 b'8_2 a'8_3 g'8_2 f'8_3]
           e'8_2 e'8_2[ f'8_3 g'8_2 a'8_3 b'8_2 c''8_3 d''8_2]
-          e''8_3 
+          e''8_3
         }
       >>
       \layout { ragged-right = ##t }
@@ -261,16 +270,17 @@
 }
 
 \score {
-  { \clef soprano
+  {
+    \clef soprano
     \time 2/2
     e'4.(_2^\mordent f'8 f'4._3^\mordent e'16 f' | \noPageBreak
-    g'4)(_\markup { \finger "4-3" } g'8.^\mordent f'32 g' 
+    g'4)(_\markup { \finger "4-3" } g'8.^\mordent f'32 g'
     a'4)(_\markup { \finger "4-3" } a'8.^\mordent g'32 a'32 | \noPageBreak
-    b'4)(_\markup { \finger "4-3" } b'8.^\mordent a'32 b'32 
+    b'4)(_\markup { \finger "4-3" } b'8.^\mordent a'32 b'32
     c''4^4) ~ c''8.^5 b'16 | \noPageBreak
     a'8 g'8 f'8 e'8 d'8 e'8 c'8 d'8 | \noPageBreak
     b4.*13/12(^\mordent c'32 b32 c'32 c'4.^\mordent b16 c'16 | \noPageBreak
-    d'4.*13/12)(^\markup { \finger "4-2" } e'32 d'32 e'32 
+    d'4.*13/12)(^\markup { \finger "4-2" } e'32 d'32 e'32
     e'4.*13/12^\mordent d'32 e'32 f'32 | \noPageBreak
     e'2)(^\markup { \finger "3-4" } d'4.)^\mordent c'16 d'16 | \noPageBreak
     c'1 \bar "||"
@@ -291,10 +301,11 @@
 \markup \fill-line {
   \null
   \score {
-    { \clef soprano
+    {
+      \clef soprano
       \time 3/4
-      s4 c''^\markup { \finger "4-3" } s4 \bar "|." 
-      s4 g'^\markup { \finger "3-4" } s4 \bar "|." 
+      s4 c''^\markup { \finger "4-3" } s4 \bar "|."
+      s4 g'^\markup { \finger "3-4" } s4 \bar "|."
     }
     \layout {
       ragged-right = ##t
@@ -305,7 +316,8 @@
   \null
 }
 \score {
-  { \clef bass
+  {
+    \clef bass
     \time 6/8
     \partial 8*5
     d8[( e] f)[ e( f]  | \noPageBreak
@@ -326,19 +338,20 @@
     e8( f g) a( b cis')  | \noPageBreak
     d( e8 f) g,( a, bes,)  | \noPageBreak
     e,( f, g,) a, g, a,  | \noPageBreak
-    d, \bar "||" 
+    d, \bar "||"
   }
   \header { petitTitre = "Progrès de tierces pour la main gauche" }
   \layout { indent = 0\mm }
 }
 
 \score {
-  { \clef bass
+  {
+    \clef bass
     \time 4/4
     \partial 4*3
     r16 d( e f g) e( f g a) a,( b, cis   | \noPageBreak
-    d8)-\mordent d,8 r16 d'( c' bes a) g( a bes c'8) c8  | \noPageBreak 
-    f8-\mordent f,8 r16 g( a bes c') f( e d c) c'( bes a  | \noPageBreak 
+    d8)-\mordent d,8 r16 d'( c' bes a) g( a bes c'8) c8  | \noPageBreak
+    f8-\mordent f,8 r16 g( a bes c') f( e d c) c'( bes a  | \noPageBreak
     g) c( bes, a, g,) g( f e d) d'( c' bes a) d( c bes,   | \noPageBreak
     a,8) a,8 r16 a,( b, cis d) b,( cis d e) cis( d e   | \noPageBreak
     f) d( e f g) e( f g a) f( g a b) g( a b   | \noPageBreak
@@ -350,7 +363,8 @@
 }
 
 \score {
-  { \clef bass
+  {
+    \clef bass
     \time 6/8
     \partial 8*5
     d16([ c bes, a,] g,8)[ c16( bes, a, g,]  | \noPageBreak
@@ -368,7 +382,8 @@
   \layout { indent = 0\mm }
 }
 \score {
-  { \clef bass
+  {
+    \clef bass
     \time 4/4
     r8 r16 a( g[ f e d] cis8)-\prall r16 a,( b,[ cis d e ] | \noPageBreak
     f8[)-\mordent d16] d'( c'[ bes a g]) fis8.[-\prall d16] e[( fis g a]  | \noPageBreak
@@ -391,11 +406,12 @@
 }
 
 \score {
-  { \clef bass
+  {
+    \clef bass
     \time 4/4
     \partial 8*7
     d'16[( c'] bes[ a g f] e8[) c'16( bes a g f e]  | \noPageBreak
-    d8[) bes16( a] g[ f e d] 
+    d8[) bes16( a] g[ f e d]
     cis8[)-\prall_" "_" "_\markup \italic "cadence imparfaite" d a a,]  | \noPageBreak
     bes,[ bes16( a g f e d] c8[) c'16( bes a g f e]  | \noPageBreak
     d8[) d'16( c' bes a g f]_\markup \italic "autre cadence" e8[) f c' c]  | \noPageBreak
@@ -418,7 +434,7 @@
   lorsqu'ils ont manqué.
 }
 \markup \paragraphe {
-  À propos des batteries, ou arpègements dont j'ai promis de parler 
+  À propos des batteries, ou arpègements dont j'ai promis de parler
   ci-devant, et dont l'origine vient des sonades, mon avis serait qu'on
   se bornât un peu sur la quantité qu'on en joue sur le clavecin.
   Cet instrument a ses propriétés, comme le violon a les siennes.
@@ -530,7 +546,7 @@
   auditeurs.
 }
 \markup \paragraphe {
-  Il faut surtout se rendre très délicat en claviers, et avoir 
+  Il faut surtout se rendre très délicat en claviers, et avoir
   toujours un instrument bien emplumé. Je comprends cependant
   qu'il y a des gens à qui cela peut être indifférent, parcequ'ils
   jouent également mal sur quelque instrument que ce soit.

@@ -148,20 +148,23 @@ SgMbFagottoI = \relative c' {
   \afterGrace {a4-> \startTrillSpan}{gis16 \stopTrillSpan ([a])}
   \afterGrace {ees'4-> \startTrillSpan}{d16 \stopTrillSpan ([ees])}
   \afterGrace {
-      \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
-      \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.8 )
-      \once \override TrillSpanner #'outside-staff-priority = #500
-    f,4-> ^\markup {\tiny \natural} \startTrillSpan}{e!16 \stopTrillSpan ([f])}
+    \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
+    \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.8 )
+    \once \override TrillSpanner #'outside-staff-priority = #500
+    f,4-> ^\markup {\tiny \natural} \startTrillSpan
+  }{e!16 \stopTrillSpan ([f])}
   \afterGrace {
-      \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
-      \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.8 )
-      \once \override TrillSpanner #'outside-staff-priority = #500
-  c'4-> ^\markup {\tiny \natural} \startTrillSpan}{b16 \stopTrillSpan ([c])}
+    \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
+    \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.8 )
+    \once \override TrillSpanner #'outside-staff-priority = #500
+    c'4-> ^\markup {\tiny \natural} \startTrillSpan
+  }{b16 \stopTrillSpan ([c])}
   \afterGrace {
-      \once \override TextScript #'extra-offset = #'(0.0 . 0)
-      \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
-      \once \override TrillSpanner #'outside-staff-priority = #500
-    d,4-> ^\markup {\lower #0.3 \tiny \flat} \startTrillSpan}{cis16 \stopTrillSpan ([d])}
+    \once \override TextScript #'extra-offset = #'(0.0 . 0)
+    \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
+    \once \override TrillSpanner #'outside-staff-priority = #500
+    d,4-> ^\markup {\lower #0.3 \tiny \flat} \startTrillSpan
+  }{cis16 \stopTrillSpan ([d])}
   \afterGrace {f4-> \startTrillSpan}{e!16 \stopTrillSpan ([f])} \partcombineAutomatic e8 r r4
   c16-^ \ff c-^ r8 r4 c16-^ c-^ r8 r4
   <<{c2-> \partcombineApart c8-> bes-> g-> c->}{s2 s4 %{\<%} s8 s16 s \!}>>
@@ -252,7 +255,7 @@ SgMbFagottoII = \relative c' {
   f8 r16 f' ( g f e f ) r2
   R1
   <<{d'4-> bes->}{s4 \f \< s8 s8 \!}>> \once \override NoteColumn #'force-hshift = #-0
-    \tweak Stem #'direction #UP g,4-> \ff c,->
+  \tweak Stem #'direction #UP g,4-> \ff c,->
   f4-> \ff aes-> des,-> bes->
   ees-> aes-> des,-> ges->
   <<{bes aes des, ges}{s4 s8 \rightDynamic s \dim s4 \> s \!}>>
@@ -346,4 +349,3 @@ voiceSgMbFagottoIAII = \new Voice {
   \clef bass
   \partcombine \SgMbFagottoI \SgMbFagottoII
 }
-

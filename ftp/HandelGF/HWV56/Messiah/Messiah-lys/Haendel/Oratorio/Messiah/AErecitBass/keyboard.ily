@@ -1,6 +1,6 @@
 \new PianoStaff \notemode <<
   \new Staff = "left" <<
-    \global 
+    \global
     {
       r8 <re' fa' la> <re' fa' la>8. <re' fa' la>16 <fa' la' re'>8. <fa' la' re'>16 <la' fa' re'>8. <la' fa' re'>16 |
       <re'' fa' la'>4 r r2 |
@@ -44,8 +44,9 @@
     }
   >>
   \new Staff = "right" <<
-    \global 
-    { \clef "bass"
+    \global
+    {
+      \clef "bass"
       r8 re re8. re16 re8. re16 re8. re16 |
       re4 r r2 |
       r r8 r16 re re8. re16 |

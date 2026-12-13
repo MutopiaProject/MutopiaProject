@@ -42,4 +42,4 @@ sol4 do2 |
 re4 re4 mib4 |
 fa4 ( fa,2 )|
 sib,2. |
-sib,4 
+sib,4

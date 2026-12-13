@@ -83,12 +83,16 @@ celloMvtI = \relative c
     g-. g4 g8-. aes-. a-. |
     bes bes aes aes g g |
     ges ges f f d d |
-    \tremolos #8 {ees2. |
-    ees2. |
-    f |
-    f} |
-    f,8 f' \tremolos #8 {f2 |
-    f2.} |
+    \tremolos #8 {
+      ees2. |
+      ees2. |
+      f |
+      f
+    } |
+    f,8 f' \tremolos #8 {
+      f2 |
+      f2.
+    } |
     f8-.\ff e'-. ees-. d-. c-. bes-. |
     a-. g-. f-. ees-. d-. c-. |
     bes4 r r |
@@ -414,8 +418,10 @@ celloMvtI = \relative c
   \crescHairpin
   aes-.\< bes-. aes-. g-. f-. ees-. |
   d-. c-. bes-. bes'-. bes-. bes-. |
-  \tremolos #8 {ees,2.\f |
-  ees} |
+  \tremolos #8 {
+    ees,2.\f |
+    ees
+  } |
   \repeat unfold 2 { \tremolos #8 {ees2. | ees2} ees8\sf ees |}
   \tremolos #8 {
     \once \override Staff.DynamicText #'self-alignment-X = #LEFT
@@ -459,10 +465,12 @@ celloMvtI = \relative c
   c-. c4 c8-. d-. d-. |
   ees ees des' des c c |
   ces ces bes bes g g |
-  aes aes, \tremolos #8 {aes2 |
-  aes2. |
-  bes2. |
-  bes2.} |
+  aes aes, \tremolos #8 {
+    aes2 |
+    aes2. |
+    bes2. |
+    bes2.
+  } |
   bes4 r r |
   R2. |
   bes'8-.\ff a-. aes-. g-. f-. ees-. |
@@ -626,4 +634,3 @@ celloMvtI = \relative c
   ees' r r |
   ees, r r | \bar "|."
 }
-

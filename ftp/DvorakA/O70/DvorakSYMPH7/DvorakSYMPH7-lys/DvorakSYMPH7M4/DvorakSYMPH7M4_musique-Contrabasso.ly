@@ -22,15 +22,15 @@ SgMdContrabasso =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
 
   \TempoIV
-  
+
   \transposition c
   r2 a \p
   <a, a'>1 \fz \> ~
@@ -52,40 +52,40 @@ SgMdContrabasso =
   a2-- ( a-- )
   a2-- ( a-- )
   a2-- ( a-- ) \<
-  
+
   \tag #'partScore {
     <<{a2.-- ( a4-- )}{\dShort s8 \! \bindDynamics s -\tweak #'minimum-length #8 \> s4 s s8 s \!}>>
   }
   \elseTag #'partSore {
     <<{a2.-- ( a4-- )}{\dShort s8 \! \bindDynamics s \> s4 s s8 s \!}>>
   }
-  
+
   a2-- ( a--
   a2-- a-- )
-  
+
   \TempoIVPPCresc
-  
+
   a2-. \pp a-.
-  
+
   \tag #'partScore
-    <<{a1}{s8 \fz \bindDynamics s s -\tweak #'minimum-length #8 \> s s s \!}>>
+  <<{a1}{s8 \fz \bindDynamics s s -\tweak #'minimum-length #8 \> s s s \!}>>
   \elseTag #'partScore
-    <<{a1}{s8 \fz s s \> s s s \!}>>
-  
+  <<{a1}{s8 \fz s s \> s s s \!}>>
+
   a2-. a-.
-  
+
   \tag #'partScore
-    <<{a1}  {s8 \fz \bindDynamics s -\tweak #'minimum-length #6 \> s s s s \!}>>
+  <<{a1}  {s8 \fz \bindDynamics s -\tweak #'minimum-length #6 \> s s s s \!}>>
   \elseTag #'partScore
-    <<{a1}  {s8 \fz s \> s s s s \!}>>
-  
+  <<{a1}  {s8 \fz s \> s s s s \!}>>
+
   <<{a2-. a-.}{s4 \< s s s8 s \!}>>
   a4 \f r r2
   R1 * 10
-  
+
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
-  
+  \pageTurn  % pour améliorer la mise en page
+
   bes1 ( \p aes2 g )
   gis \pp \< ( a?
   bes ) \fz r2
@@ -95,9 +95,9 @@ SgMdContrabasso =
   c2 \f r
   <<{b2 ( d )}{s4 \< s s s8 s \!}>>
   a4 \ff r r2
-  
+
   \mark \default
-  
+
   d1 \ffz
   d2 \ffz d'
   f,4 ( a ) f' ( d8 bes )
@@ -113,7 +113,7 @@ SgMdContrabasso =
   bis-. cis-.
   a-. r
   cis-. a-.
-  
+
   \tag #'partScore {
     fis2:8 \ff
     fis:
@@ -125,23 +125,23 @@ SgMdContrabasso =
     e8 e' e e a, a a a
     a a a a a a a a
   }
-  
+
   a4 r r2
   r8 g'8 \ff cis, d e g, a bes!
   gis4-. a-. r bes!-.
   r gis8-. gis-. bes4-. a-.
-  
+
   \TempoIVRit
-  
+
   r4 g!-^ e-^ a-^
-  
+
   \TempoIVIT
-  
+
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-3
-  
+  \once \override Score.RehearsalMark #'X-offset = #-3
+
   \mark \default
-  
+
   \tag #'partScore {
     d8 r \rightDynamic d4 \ff -\tweak #'minimum-length #8 \< ( bes' ) \! a8 a
   }
@@ -169,9 +169,9 @@ SgMdContrabasso =
   r gis-. e-. e'-.
   a,, r a' \dim r
   a, r a' \p r
-  
+
   \mark \default
-  
+
   a, \p r r2
   R1
   a'4 \f ( bes! \< ) b ( c! ) \!
@@ -190,11 +190,11 @@ SgMdContrabasso =
   }
   e4 r r2
   R1 * 3
-  
+
   \bar "||"
-  
+
   \mark \default
-  
+
   \key a \major
   a,4 \mp r gis r
   a r b r
@@ -211,7 +211,7 @@ SgMdContrabasso =
   d, d' d, d'
   d, d' d, d'
   d, r cis'2-> \Arco \f
-  
+
   cis,-> c->
   b'-> \fz b, \fz ~
   b bes
@@ -223,9 +223,9 @@ SgMdContrabasso =
     <<{a2 ( g )}{s8 s \< s4 s s8 s \!}>>
     <<{fis!2 ( f )}{s8 s \< s4 s s8 s \!}>>
   }
-  
+
   \mark \default
-  
+
   e8-. \ff cis'! ( e ) r d-. e ( d' ) r
   cis,-. e ( cis' ) r gis,-. e' ( gis ) r
   a,-. e' ( a ) r b,-. e ( b' ) r
@@ -239,7 +239,7 @@ SgMdContrabasso =
   a,4 r r2
   R1 * 2
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
   g'1-> \fz
   c,4 \fz r b \fz r
   a \fz r g \fz r
@@ -249,15 +249,15 @@ SgMdContrabasso =
   a \fz r g \fz r
   c \fz r d \fz r
   e \fz r e \fz r
-  
+
   \bar "||"
-  
+
   \mark \default
-  
+
   \key a \minor
   a,4. \ff c8-. a'4.-> c8-.
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
   a'4.-> c,8-. a4.-> c,8-.
   a1-> \fz \> ~
   <<{a}{s2 s4 s8 s \!}>>
@@ -276,17 +276,17 @@ SgMdContrabasso =
   R1
 
   \tag #'partScore
-    \TempoIVPRit
-  
+  \TempoIVPRit
+
   % allonger le silence multimesure pour placer correctementle tempo
   \tag #'partScore {
     \once \override Voice.MultiMeasureRest #'minimum-length = #18
   }
-  
+
   R1 * 4
-  
+
   \mark \default
-  
+
   R1 * 3
   ees'1 \pp ~
   ees ~
@@ -299,18 +299,19 @@ SgMdContrabasso =
   e4 r r2
   R1 * 6
   b,2 \pp ( e, )
-  <<{
-    fis2 ( g
-    fis1 )
-    fis2 ( g ~
-    g1 )
-    g2 ( aes
-    g1 )
-    g2 ( aes ~
-    aes1 )
-    a!2 ( bes ~
-    bes1 )
-    <<{bes2 ( b ~}{s2 s8 s s s16 s \<}>>
+  <<
+    {
+      fis2 ( g
+      fis1 )
+      fis2 ( g ~
+      g1 )
+      g2 ( aes
+      g1 )
+      g2 ( aes ~
+      aes1 )
+      a!2 ( bes ~
+      bes1 )
+      <<{bes2 ( b ~}{s2 s8 s s s16 s \<}>>
     }
     {
 
@@ -349,16 +350,17 @@ SgMdContrabasso =
         \once \override DynamicText #'self-alignment-X = #1.2
         s4 -\tweak #'transparent ##t \p -\tweak #'minimum-length #12 -\tweak #'extra-offset #'(-0.8 . 2) \< s s \!
       }
-  }>>
+    }
+  >>
   b2 ) b' \! ~
   b b,
   b4 \mf r b \cresc r
   b r b r \!
   b \f r r2
   R1
-  
+
   \mark \default
-  
+
   e1 \ff ~
   e2 e4. e8
   e'1 \fz
@@ -375,9 +377,9 @@ SgMdContrabasso =
   r4 d'8 d d, e f e
   a,4 \ff r a r
   a r a r
-  
+
   \mark \default
-  
+
   R1 * 6
   f'1 \fz
   b \fz
@@ -395,9 +397,9 @@ SgMdContrabasso =
   <<{cis4. ( dis16 eis fis4-. ) d-.}{s4. s8 \> s4 s8 s \!}>>
   cis4 \p r r2
   R1 * 3
-  
+
   \mark \default
-  
+
   fis,4-. \ppp r8 a-. fis4-. r8 a
   fis4-. r8 a-. fis4-. r8 d'
   a4 r8 cis \ppp fis4-. r8 cis'
@@ -421,7 +423,7 @@ SgMdContrabasso =
   ees ) ces (
   aes ) ges' (
   f ) d (
-  
+
   % insérer ici un crescendo sur 4 mesures
   \override TextSpanner #'staff-padding = #3.5
   \set crescendoText = \PocoCrescL
@@ -430,13 +432,13 @@ SgMdContrabasso =
   b2 \< ) fis' (
 
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
-  
+  \noBreak  % Pour ne pas couper le spanner
+
   eis ) d! (
-  
+
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
-  
+  \noBreak  % Pour ne pas couper le spanner
+
   b2 ) a' (
   gis4 ) d, ( f!4 ) <<{a (}{s8 s \!}>>
   \revert TextSpanner #'staff-padding
@@ -446,11 +448,11 @@ SgMdContrabasso =
   gis4 ) \< d4 ( f ) a (
   <<{gis ) r f r}{s4 s s s8 s16 s \!}>>
   d4-. \f r bes-. r
-  
+
   \bar "||"
-  
+
   \mark \default
-  
+
   \key d \minor
   a1 \ff
   a4 r8 f \< a4 r8 d
@@ -460,11 +462,12 @@ SgMdContrabasso =
   d4 r8 d, g4 r8 g,
   a'4 \ff r8 a, a'4 r8 a,
   a'4-. a,-. r a'-.
-  
-  
+
+
   \tag #'partScore
-  <<{
-    \repeat unfold 12 {r4 a, r a'}
+  <<
+    {
+      \repeat unfold 12 {r4 a, r a'}
     }
     \new Voice
     {
@@ -472,12 +475,13 @@ SgMdContrabasso =
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #1
       \repeat percent 12 {s1}
-  }>>
+    }
+  >>
   \elseTag #'partScore
   \repeat unfold 12 {r4 a,-. r a'-.}
-  
+
   \mark \default
-  
+
   a,4 \fz r r2
   R1 * 6
   a'4 \pp \Pizz r a, r
@@ -488,11 +492,11 @@ SgMdContrabasso =
   R1
   a'4 r a, r
   R1
-  
+
   \bar "||"
-  
+
   \key d \major
-  
+
   d'4 \bracketedP r cis r
   d \< r e r \!
   b r fis r
@@ -501,9 +505,9 @@ SgMdContrabasso =
   d \< r e r \!
   b r fis r
   fis' \> r fis, r \!
-  
+
   \TempoIVTran
-  
+
   b1 \p \Arco ~
   b
   b \pp ~
@@ -520,9 +524,9 @@ SgMdContrabasso =
     {d ( c )  b ( bes4 e, )}	% 2 mesures
     {s4 \bracketedHairpin s \< s2 s s8 s16 s \!}
   >>
-  
+
   \mark \default
-  
+
   fis8-. \ff d' ( fis ) r g,-. a ( g' ) r
   fis,-. a ( fis' ) r cis-. a' ( cis ) r
   d,-. a' ( d ) r e,-. a ( e' ) r
@@ -543,11 +547,11 @@ SgMdContrabasso =
   d r f-. e-.
   d r c r f, r g r
   a r a r
-  
+
   \bar "||"
-  
+
   \mark \default
-  
+
   \key d \minor
   d4.-> \ff f8 d4.-> f8
   d4.-> f8 d4.-> f8
@@ -581,9 +585,9 @@ SgMdContrabasso =
   bes1-^ \fz
   bes-^ \ffz
   e,-^ \ffz
-  
+
   \mark \default
-  
+
   \set tupletSpannerDuration = #(ly:make-moment 2 4)
   \times 4/6 {a2.:8 \ff a:}
   \dynamicLineSpannerStandard
@@ -615,9 +619,9 @@ SgMdContrabasso =
   r ees-. r g-.
   r bes,-. ees-. g-.
   bes-. r r2
-  
+
   \mark \default
-  
+
   g4-^fis-^ r2
   f4-.r e-. r
   a,-^ a'-^ r2
@@ -637,9 +641,9 @@ SgMdContrabasso =
   d-> a d,-> a
   d-> a' d-> a
   d,-> a d-> a'
-  
+
   \TempoIVMMaes
-  
+
   d, r d2 \ff
   fis,1->
   g-> ~
@@ -649,15 +653,15 @@ SgMdContrabasso =
   d-^ \fz
   d-^ \fz
   d-^ \fz
-  
-  
+
+
   \tag #'partScore {
     d4 \ffz r r2
   }
   \elseTag #'partScore {
     d4 _\footnote \markup {"(24)"} #'(1 . 0) \markup {\null} \ffz r r2
   }
-  
+
   \bar "|."
 }
 

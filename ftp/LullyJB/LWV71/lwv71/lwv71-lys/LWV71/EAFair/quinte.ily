@@ -10,4 +10,4 @@ re4 si4 do'4 do'4 si4 mi'4 |
 mi'4 re'4 do'4 do'4 fa4 mi8 fa8 |
 sol4 si4 do'4 do'4 si4 mi'4 |
 do'4 fa4 mi4 la4 fa4 sol4 |
-sol2 
+sol2

@@ -1,7 +1,7 @@
 violaFirstMov = \relative c' {
   \globalFirstMov
   \clef alto
-    b8 g b d b g b d
+  b8 g b d b g b d
   | b4 r8 b b b e cis
   | a4 cis a8 fis16 g a8 b16 cis
   | d8 fis,16 g a8 b16 cis d4 e
@@ -72,7 +72,7 @@ violaFirstMov = \relative c' {
 violaSecondMov = \relative c' {
   \globalSecondMov
   \clef alto
-    d8 d g g g g r g
+  d8 d g g g g r g
   | g d e d d4 r8 e
   | e d b b a e' d d
   | d d d d d e e a,
@@ -99,7 +99,7 @@ violaSecondMov = \relative c' {
 violaThirdMov = \relative d'{
   \globalThirdMov
   \clef alto
-    d8 d16 d d8 d d d
+  d8 d16 d d8 d d d
   | a a'16 a a8 a a a
   | b b16 b b8 b cis cis
   | a a16 a a8 a a a

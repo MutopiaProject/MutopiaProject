@@ -25,4 +25,3 @@
 \time 3/4 s2.
 \time 4/4 s1*2
 \midiTempo #160 \fractionTime \time 2/2 s2
-

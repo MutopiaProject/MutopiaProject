@@ -3,7 +3,8 @@
     \new StaffGroupNoBracket <<
       \newStaff <<
         \instrumentName \markup { \null \translate #'(0 . -10) Violons }
-        \global \dessus \includeNotes "dessus1" >>
+        \global \dessus \includeNotes "dessus1"
+      >>
       \newStaff << \global \dessus \includeNotes "dessus2" >>
     >>
     \newStaffWithLyrics <<
@@ -27,7 +28,7 @@
       }
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
     \context { \RemoveEmptyStaffContext }
   }

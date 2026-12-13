@@ -187,7 +187,7 @@ violinIIFirstMov =  \relative es' {
     | es,8)[-. r16 bes']( c,!8)[-. r16 as'](
     | bes,8)[-. r16 g']( as,8)[-. r16 f']
     | g,8.( bes16) es8. es16
-    | d2( 
+    | d2(
     | es
     | d)
 
@@ -283,12 +283,12 @@ violinIIFirstMov =  \relative es' {
   | g( f)
   | es( d)
   | es es'
-  | d2( 
+  | d2(
   | es
   | d
   | es)
-  | \slurUp <as,, d>-\<( 
-  | <g es'> 
+  | \slurUp <as,, d>-\<(
+  | <g es'>
 
   % 220
   | <bes d> \slurNeutral

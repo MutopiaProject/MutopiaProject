@@ -45,12 +45,12 @@ violin_duetto_i = \new Voice \relative c' {
   \set Timing.baseMoment = #(ly:make-moment 4 16)
   \set Timing.beatStructure = #'(4 4 4 4)
   \set Timing.beamExceptions =
-    #'(
-       (end .
-        (
-         ((1 . 16) . (4 4 4 4))
-         ((1 . 8) . (4 4))
-        )))
+  #'(
+      (end .
+           (
+             ((1 . 16) . (4 4 4 4))
+             ((1 . 8) . (4 4))
+             )))
 
   \partial4 {r4} |
   g8( d') b( d) c( d) b( d) |
@@ -160,7 +160,7 @@ violin_duetto_i = \new Voice \relative c' {
 violin_rondo = \new Voice \relative c' {
   \set Staff.midiInstrument = #"violin"
   \set Staff.instrumentName = #"Violin"
-  \tempo "Allegretto" 
+  \tempo "Allegretto"
   \clef treble
   \key g \major
   \time 2/4

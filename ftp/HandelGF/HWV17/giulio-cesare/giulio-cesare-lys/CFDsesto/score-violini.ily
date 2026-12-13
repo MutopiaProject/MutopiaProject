@@ -15,7 +15,7 @@ global = \includeNotes #"global"
       \includeNotes #"violino2"
     >>
   >>
-  \header { 
+  \header {
     opus = "Aria. Sesto: Cara speme, questo core tu cominci a lusingar"
   }
   \layout { }

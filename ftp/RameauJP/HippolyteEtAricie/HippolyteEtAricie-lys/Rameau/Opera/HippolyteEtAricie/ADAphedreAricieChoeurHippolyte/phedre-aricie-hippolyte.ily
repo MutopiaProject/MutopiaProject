@@ -40,4 +40,4 @@ dod''4 dod''8 dod'' re''4 re''8 mi'' |
 \appoggiatura mi'' fa''4. re''16 do'' si'4 si'16 si' si' do'' |
 la'4 la'8 \hippolyteMark do' do' do'16 do' fa'8 fa'16 do' |
 \appoggiatura do'8 re'4 ~ re'16 re' re' sol' mi'8. mi'16 mi'8 fa' |
-fa'4. 
+fa'4.

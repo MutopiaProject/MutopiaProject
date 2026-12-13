@@ -19,4 +19,4 @@ la4 re'4 re'2 |
 re'4 do'2 do'4 |
 do'4 re'2 re'4 |
 re'2 re'4 re'4 |
-re'2. 
+re'2.

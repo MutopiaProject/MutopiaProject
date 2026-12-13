@@ -20,7 +20,7 @@ celloThirdMov =  \relative d, {
 
   \repeat volta 2 {
     | r r d8( e)
-    | f4-. f-. g-. 
+    | f4-. f-. g-.
     | a-. a8( bes) g4-.
     | f-. c'8( d) bes( c)
     | a4-. r c-.
@@ -29,7 +29,7 @@ celloThirdMov =  \relative d, {
     | cis,-. cis-. d-.
     | e-. e(\turn f)
     | cis-. cis-. d-.
-    | e-. e(\turn f)	
+    | e-. e(\turn f)
     | r r d8( e)
     | f4-. f8( g f e)
     | d4-. d8( e f g)
@@ -39,7 +39,7 @@ celloThirdMov =  \relative d, {
     | cis8( e) a,4-. bes!-.
     | a-. f-. g-.
     | g8( f) e( d) cis4
-    | d4-. d-. e\turn 
+    | d4-. d-. e\turn
     | f-. f-. r
     | a-. a-. d,-.
     | e-. e8( f) d4-.
@@ -65,7 +65,7 @@ celloThirdMov =  \relative d, {
   \repeat volta 2 {
     | R2.
     | r4 r d''-._\markup { \dynamic p \italic { cresc. } }
-      ^\markup { \italic { sempre stacc. } }
+    ^\markup { \italic { sempre stacc. } }
     | d-. d-. d-.
     | d-. d-. d,-.\f
     | d-. d-. d-.

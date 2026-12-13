@@ -177,7 +177,7 @@ SgMbCornoII = \relative c {
   \repeat unfold 8 R1
   \dynamicSpannerOff
   r4 fis8 \p ([g dis' -\tweak #'minimum-length #6 \cresc e]) b ( \< [c
-   <<{a' g]) \! c2. ~}{s4 s4 \f s8 s \dim}>>
+  <<{a' g]) \! c2. ~}{s4 s4 \f s8 s \dim}>>
   \dynamicSpannerOff
 
   \mark \default    % Mark A - mesure 11
@@ -275,4 +275,3 @@ voiceSgMbCornoIAII = \new Voice {
   \clef treble
   \partcombine \SgMbCornoI \SgMbCornoII
 }
-

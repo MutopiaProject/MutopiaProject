@@ -19,12 +19,11 @@
 #(set-global-staff-size 20)
 
 \paper {
-    top-margin = 8\mm                              %-minimum: 8 mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block 
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum: 8 mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
-

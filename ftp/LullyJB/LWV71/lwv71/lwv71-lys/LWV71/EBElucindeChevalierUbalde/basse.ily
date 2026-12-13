@@ -12,4 +12,4 @@ sol4 sol8 fa8 mi8 do8 fa8 re8 |
 mi4 do4 si,8 la,8 mi8 mi,8 |
 la,8 la16 sol16 fa8 mi8 re8 do8 si,8 la,8 |
 sol,8 sol16 fa16 mi8 mi8 re8 do8 sol8 sol,8 |
-\custosNote do8 
+\custosNote do8

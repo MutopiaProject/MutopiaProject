@@ -16,7 +16,7 @@ fà più gra -- to il suo can -- tar; __ _ _ _
 se in __ fio -- ri -- to a -- me -- no __ _ pra -- to __ _
 l'au -- gel -- _ lin trà fio -- "ri e" fron -- de __ si na -- scon -- de, __
 fà più gra -- "to il" suo can -- tar,
-fà più gra -- "to il" suo can -- tar, __ _ _ _ _ 
+fà più gra -- "to il" suo can -- tar, __ _ _ _ _
 fà più gra -- "to il" suo can -- tar.
 
 %% 75

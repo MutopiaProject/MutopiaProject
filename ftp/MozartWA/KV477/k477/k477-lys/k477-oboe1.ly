@@ -5,15 +5,15 @@
 \include "k477-oboe1-part.ly"
 
 \score {
-    \new Staff {
-	\set Score.skipBars = ##t
+  \new Staff {
+    \set Score.skipBars = ##t
 
-	\set Staff.instrument = \markup { "Oboe I" }
-	\set Staff.midiInstrument = #"oboe"
+    \set Staff.instrument = \markup { "Oboe I" }
+    \set Staff.midiInstrument = #"oboe"
 
-	\new Voice { << { \oboeI } { \markings } >> }
-    }
+    \new Voice { << { \oboeI } { \markings } >> }
+  }
 
-    \layout { }
-    \include "k477-midi.ly"
+  \layout { }
+  \include "k477-midi.ly"
 }

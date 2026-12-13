@@ -26,11 +26,11 @@ SgMcViola =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIII
 
@@ -46,8 +46,12 @@ SgMcViola =
   R1.
 
   \tag #'partScore {
-    <<{a2. a ~}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+    <<
+      {a2. a ~}{
+        \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+        -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{a2. a ~}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
@@ -97,7 +101,7 @@ SgMcViola =
   r <d a'> <f d'> <d' f> <bes d> <f bes>
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-1.2  % Arco doit tomber précisément sur la note
+  \once \override Score.RehearsalMark #'X-offset = #-1.2  % Arco doit tomber précisément sur la note
   \mark \default  % Mark A
 
   a8 \mf \Arco a' a a a4-. r8 a \p a a a4-.
@@ -177,18 +181,18 @@ SgMcViola =
   a'1. \pp
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   a2. ( d, )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.6
+  \override DynamicLineSpanner #'staff-padding = #3.6
 
   <<{d1.}{s4 \< s2 s2 s4 \!}>>
   d2. \> ( g2 e4 ) \!
   e2 \pp ( d4 a'2 g4 )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.5
+  \override DynamicLineSpanner #'staff-padding = #2.5
 
   fis4 ( c'4. \< e8 ) e4 ( a,4. c8 ) \!
   c2. ( \> b2 a4 ) \!
@@ -197,7 +201,7 @@ SgMcViola =
     <<{gis1.}{\rightDynamic s4 \p \< s2 s2 s4 \!}>>
   }
   \elseTag #'partScore {
-     <<{gis1.}{s4 \p \< s2 s2 s4 \!}>>
+    <<{gis1.}{s4 \p \< s2 s2 s4 \!}>>
   }
 
   a2. c \f
@@ -212,7 +216,7 @@ SgMcViola =
   e1. \pp
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \mark \default  % Mark A
 
@@ -290,7 +294,7 @@ SgMcViola =
   R1.
 
   \tag #'partScore
-    \pageTurn
+  \pageTurn
 
   <d bes'>1.^^ \ff ~
   q
@@ -319,8 +323,12 @@ SgMcViola =
   R1.
 
   \tag #'partScore {
-    <<{a2. a ~}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
-      -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \! }>>
+    <<
+      {a2. a ~}{
+        \rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4
+        -\tweak #'minimum-length #4 \> s4 \! s4 \< s4 -\tweak #'minimum-length #4 \> s \!
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{a2. a ~}{\rightDynamic s4 \p -\tweak #'minimum-length #5 \< s4 \> s4 \! s4 \< s4 \> s \!}>>
@@ -367,7 +375,7 @@ SgMcViola =
   R1.
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.9
+  \override DynamicLineSpanner #'staff-padding = #2.9
 
   r4 c' ( \p des c2 \dim bes4 )
   \acciaccatura a8 d,1. \fp ~
@@ -382,7 +390,7 @@ SgMcViola =
   d2. ( cis ) \ppp
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   f1. \pp ~
   f
@@ -395,9 +403,9 @@ SgMcViola =
   f'2. \f \> des2 ( bes4 ) \!
 
   \tag #'partScore
-    \TempoIIIPPrB
+  \TempoIIIPPrB
   \elseTag #'partScore
-    \TempoIIIPPr
+  \TempoIIIPPr
 
   f2. \>( aes ) \! ( gis4 ) ( a8 \> gis! fisis gis \! ) b2. \p ~
   b \> a2 ( f!4 ) \!
@@ -465,13 +473,13 @@ SgMcViola =
 
 voiceSgMcViola = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 "Viole"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vle"
+  \set Staff.shortInstrumentName = "Vle"
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef alto

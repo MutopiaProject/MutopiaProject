@@ -22,49 +22,52 @@
 
 
 
-\score {<<
-	\set Score.skipBars = ##t
-	% doesn't change mark size?
-	%\override Score.RehearsalMark   #'font-size = #10
-% part=1violin
-	\context Staff = "violinone" <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoWinterOne
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % doesn't change mark size?
+    %\override Score.RehearsalMark   #'font-size = #10
+    % part=1violin
+    \context Staff = "violinone" <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoWinterOne
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro non Molto" }
+  \header { piece = "Allegro non Molto" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = "violinone" <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoWinterTwo
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = "violinone" <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoWinterTwo
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Largo" }
+  \header { piece = "Largo" }
 }
 
-\score {<<
-	\set Score.skipBars = ##t
-% part=1violin
-	\context Staff = "violinone" <<
-		\set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
-		\set Staff.midiInstrument = "violin"
-		\ViolinoPrimoWinterThree
-	>>
-% end
->>
+\score {
+  <<
+    \set Score.skipBars = ##t
+    % part=1violin
+    \context Staff = "violinone" <<
+      \set Staff.instrumentName = \markup { \column { "Violino" "Primo" } }
+      \set Staff.midiInstrument = "violin"
+      \ViolinoPrimoWinterThree
+    >>
+    % end
+  >>
   \layout {
   }
-	\header { piece = "Allegro" }
+  \header { piece = "Allegro" }
 }

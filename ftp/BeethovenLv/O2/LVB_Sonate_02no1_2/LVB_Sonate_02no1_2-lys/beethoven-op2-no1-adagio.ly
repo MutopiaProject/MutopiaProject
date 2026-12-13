@@ -11,37 +11,37 @@
 #(set-global-staff-size 18)
 
 \paper {
-    top-margin = 8\mm                              %-minimum: 8 mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #10        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block 
-    line-width = 192\mm
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
-    ragged-right = ##f
+  top-margin = 8\mm                              %-minimum: 8 mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #10        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
+  line-width = 192\mm
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
+  ragged-right = ##f
 }
 
 \header {
-    title = "Piano Sonata No.1"
-    composer = "L.V. Beethoven (1770-1827)"
-    opus = "Op.2 No.1"
-    date = "1794/95"
-    style = "Classical"
-    source = "Peters, 1910"
+  title = "Piano Sonata No.1"
+  composer = "L.V. Beethoven (1770-1827)"
+  opus = "Op.2 No.1"
+  date = "1794/95"
+  style = "Classical"
+  source = "Peters, 1910"
 
-    maintainer = "Javier Ruiz-Alma"
-    maintainerEmail = "javier (at) ruiz-alma.com"
-    license = "CC-BY-SA-4.0"
+  maintainer = "Javier Ruiz-Alma"
+  maintainerEmail = "javier (at) ruiz-alma.com"
+  license = "CC-BY-SA-4.0"
 
-    mutopiatitle = "Sonata No. 1 (2nd Movement: Adagio)"
-    mutopiaopus = "Op. 2, No. 1"
-    mutopiacomposer = "BeethovenLv"
-    mutopiainstrument = "Piano"
+  mutopiatitle = "Sonata No. 1 (2nd Movement: Adagio)"
+  mutopiaopus = "Op. 2, No. 1"
+  mutopiacomposer = "BeethovenLv"
+  mutopiainstrument = "Piano"
 
- footer = "Mutopia-2015/11/15-2070"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/11/15-2070"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \include "shapeII.ily"
@@ -78,16 +78,16 @@ textUnderSlur = {
 #(define-markup-command (tied-finger-up layout props f1 f2)
    (string? string?)
    (interpret-markup layout props
-     #{
-       \markup {
-       \override #'(baseline-skip . 1.2)
-       \center-column {
-         \scale #'(1 . -1) \musicglyph #"ties.lyric.default"
-         \concat { #f1 \hspace #0.6 #f2 }
-       }
-       }
-     #}
-   ))
+                     #{
+                       \markup {
+                         \override #'(baseline-skip . 1.2)
+                         \center-column {
+                           \scale #'(1 . -1) \musicglyph #"ties.lyric.default"
+                           \concat { #f1 \hspace #0.6 #f2 }
+                         }
+                       }
+                     #}
+                     ))
 
 fingerFourThree = \finger \markup { \tied-finger-up #"4" #"3" }
 fingerOneTwo = \finger \markup { \tied-finger-up #"1" #"2" }
@@ -122,8 +122,8 @@ shpSlurJ = \shape #'( ((0 . -1.5)(3 . 0.5)(-1 . 1)(-0.4 . -2))
 %-------------- Music definitions
 
 upperStaffA =   \relative c' {
-    \tempo "Adagio." \oneVoice
-    \partial 4 \omitDyn  c8.-2-\dolceP\p^\( c16-1
+  \tempo "Adagio." \oneVoice
+  \partial 4 \omitDyn  c8.-2-\dolceP\p^\( c16-1
   | a'4-3 \grace c16-5 bes8 a g f-1
   | f4-4 e8\)-.\noBeam c8-2^\( <d b> <e bes>-2-4
   | \slurUp \voiceOne f8-1\)( c'16-5) b\rest c8-4( bes16) b\rest bes8-4( a16) b\rest
@@ -191,27 +191,27 @@ upperStaffA =   \relative c' {
   %55
   | \voiceOne f4-5( e-4) e'-5
   | \tupletSpan 16 \tuplet 3/2 {
-         \hideTupletNumber \hideTupletBracket \staffDown \once\hideNotes \shpSlurC f,,32( s16
-         \undo\hideTupletNumber \tupletDown \staffUp \omitDyn f'32[\p a c])
-         \hideTupletNumber \staffDown \voiceTwo \once\hideNotes \shpSlurD f,32^( s16 \staffUp \undo\hideTupletNumber \tupletUp f'32 a c_5)
-         \shpSlurE c_4^( a bes \staffDown \hideTupletNumber \voiceOne  s16 \once\hideNotes f32)
-         \staffUp \undo\hideTupletNumber \oneVoice \tupletUp bes32_4^([ gis a] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes e32)
-         \staffUp \undo\hideTupletNumber \oneVoice \tupletUp a32_4^([ fis g] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes d32)
-         \staffUp \undo\hideTupletNumber \oneVoice \tupletUp g32_4^([ e f] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes c32) \staffUp
-         \resetShpSlur
-    }
+    \hideTupletNumber \hideTupletBracket \staffDown \once\hideNotes \shpSlurC f,,32( s16
+    \undo\hideTupletNumber \tupletDown \staffUp \omitDyn f'32[\p a c])
+    \hideTupletNumber \staffDown \voiceTwo \once\hideNotes \shpSlurD f,32^( s16 \staffUp \undo\hideTupletNumber \tupletUp f'32 a c_5)
+    \shpSlurE c_4^( a bes \staffDown \hideTupletNumber \voiceOne  s16 \once\hideNotes f32)
+    \staffUp \undo\hideTupletNumber \oneVoice \tupletUp bes32_4^([ gis a] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes e32)
+    \staffUp \undo\hideTupletNumber \oneVoice \tupletUp a32_4^([ fis g] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes d32)
+    \staffUp \undo\hideTupletNumber \oneVoice \tupletUp g32_4^([ e f] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes c32) \staffUp
+    \resetShpSlur
+  }
   | \oneVoice f4-4( e32-.)  % shown as 16th in source
-       c32-.-\shapeII #'(()(0 1))(-\shapeII #'((-0.3 0.5)(2 0.5)(-2 -1)())\( d-. e-. f-1-. g-. a-. bes-.) c b-3 c d c bes a g
+  c32-.-\shapeII #'(()(0 1))(-\shapeII #'((-0.3 0.5)(2 0.5)(-2 -1)())\( d-. e-. f-1-. g-. a-. bes-.) c b-3 c d c bes a g
   | f8-2\) r c16\finger "1  "-\shapeII #'(()(0 1.5))\(\pp^\txtNatTurnC d32-.-2-\shapeII #'(()(0 0.5))( e-. f-.-1 g-. a-. bes!-.) c b-3 c d c bes a g-1
   | g4.-3 \textUnderSlur g16.\finger "1  "^\txtSharpTurnE\< a32-3\! c16-5\> bes g-2 e\!
   %60
   | <e g>4-2-4\pp f8\) r r4
   | <g e c bes g>8-. r <f c a>-. r8*3\fermata
-   \bar "|."
+  \bar "|."
 }
 
 upperStaffB = \relative c' {
-    \partial 4 s4
+  \partial 4 s4
   | s8 s^\turn s2
   | s2.
   | \omitDyn f4\p g f
@@ -275,7 +275,7 @@ upperStaffB = \relative c' {
 }
 
 dynamics = {
-    \partial 4 s4
+  \partial 4 s4
   | s2.*4
   %5
   | s2.*4
@@ -325,11 +325,11 @@ dynamics = {
   %60
   | s2.
   | s2.\pp
-  
+
 }
 
 lowerStaffA = \relative c' {
-    \partial 4 \oneVoice r4 \voiceOne
+  \partial 4 \oneVoice r4 \voiceOne
   | \omitDyn c4-2\p\( d8 c bes a-4
   | a4-1 g8\) \oneVoice r8 r4
   | <c a>4_2 <c e,>_5 <c f,>_3
@@ -374,17 +374,19 @@ lowerStaffA = \relative c' {
   | <c c,>4. r8 r4
   | \tuplet 3/2 { f,16( a c d e ees) \hideTupletNumber r d-3( f) r f( c-4) r bes-3( e) r c-2( a)-4 }
   | \clef treble \undo\hideTupletNumber \tupletDown \tuplet 3/2 { bes-5\( d-3 f bes f d \hideTupletNumber bes c e g e c a c f a f c }
-  | \tuplet 3/2 { bes16\) d f g f d \clef bass c, f-3 a c a f
-                  \newSpacingSection % this command fixes unevenness in tuplet distance in LPv2.18
-                                     % not needed for versions 2.19+
-                  c g'-3 bes c bes g }
+  | \tuplet 3/2 {
+    bes16\) d f g f d \clef bass c, f-3 a c a f
+    \newSpacingSection % this command fixes unevenness in tuplet distance in LPv2.18
+    % not needed for versions 2.19+
+    c g'-3 bes c bes g
+  }
   | \tuplet 3/2 { f16 bes-3 c e c bes f a-4 c d c bes a c-2 bes a-1 g f }
   %40
   | \tuplet 3/2 { c16 g'-3 bes c bes g c, g' bes c bes g c, f-3 a c a f }
   | \tuplet 3/2 { c16 e-4 g c g e c e g c g e c f a c a f }
   | \tuplet 3/2 { c16 g'bes c bes g c,g'bes c bes g c,f a c a f }
   | \tuplet 3/2 { c16 e g c-1 e-2 d-3 \clef treble c_5 e g c c, e d_5 f c' e,_4 g c }
-    \voiceOne
+  \voiceOne
   | \tuplet 3/2 { f,16-5 a c f-1[ e-1 ees-2] d-2 f d c[ e-1 c-2] bes d bes-2 a[ c a-2] }
   %45
   | \clef bass f2 f4
@@ -401,11 +403,11 @@ lowerStaffA = \relative c' {
   %55
   | <c,c,>4 ~ \shpSlurJ <c c,>16\( d32_4 e f g a_3 bes c b_3 c_1 d_2 c_1 bes a g
   | \oneVoice \tupletUp \tupletSpan 16 \tuplet 3/2 { \omitDyn f32\)\p a c  } r16
-         \clef treble \tuplet 3/2 { f32 a c } r16 r
-         \tuplet 3/2 { cis32_3 d f } r16
-         \tuplet 3/2 { b,32_4 c e } r16
-         \tuplet 3/2 { a,32_4 bes d } r16
-         \tuplet 3/2 { gis,32_4_[ a c] }
+  \clef treble \tuplet 3/2 { f32 a c } r16 r
+  \tuplet 3/2 { cis32_3 d f } r16
+  \tuplet 3/2 { b,32_4 c e } r16
+  \tuplet 3/2 { a,32_4 bes d } r16
+  \tuplet 3/2 { gis,32_4_[ a c] }
   | <bes g! c,>4. r8 <bes g e c>4
   | <f a>8 r r4 <bes g e c>
   | \voiceOne bes4-3-\shapeII #'((0 2)()()(0 -0.3))\( c des-1\sf
@@ -415,7 +417,7 @@ lowerStaffA = \relative c' {
 }
 
 lowerStaffB = \relative c {
-    \partial 4 s4
+  \partial 4 s4
   | \omitDyn f2\p f4
   | c4. s4.
   | s2.*2
@@ -472,17 +474,17 @@ lowerStaff = <<{ \lowerStaffA } \\ { \lowerStaffB } >>
 
 %-------Typeset music and generate midi
 \score {
-    \new PianoStaff \with { connectArpeggios = ##t } <<
-        \set PianoStaff.midiInstrument = "acoustic grand"
-        \new Staff = "upper" { \clef treble \global \upperStaff }
-        \new Dynamics { \dynamics } 
-        \new Staff = "lower" { \clef bass \global \lowerStaff }
-    >>
-    \layout{ 
-       \context {
-         \Score
-         \consists "Span_arpeggio_engraver"
-       }
+  \new PianoStaff \with { connectArpeggios = ##t } <<
+    \set PianoStaff.midiInstrument = "acoustic grand"
+    \new Staff = "upper" { \clef treble \global \upperStaff }
+    \new Dynamics { \dynamics }
+    \new Staff = "lower" { \clef bass \global \lowerStaff }
+  >>
+  \layout{
+    \context {
+      \Score
+      \consists "Span_arpeggio_engraver"
     }
-    \midi  { \tempo 4 = 46 }
+  }
+  \midi  { \tempo 4 = 46 }
 }

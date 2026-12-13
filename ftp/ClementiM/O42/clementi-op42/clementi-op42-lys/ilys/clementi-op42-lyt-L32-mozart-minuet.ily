@@ -4,10 +4,10 @@
 % LESSON XXXII.  Minuet and Trio by Mozart.  MINUET
 
 \score {
-	  \new PianoStaff <<
-	  	   \set PianoStaff.instrumentName = #"Minuet"
-		    \new Staff = "upper" \LessonXXXIIUpperA
-		    \new Staff = "lower" \LessonXXXIILowerA
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \set PianoStaff.instrumentName = #"Minuet"
+    \new Staff = "upper" \LessonXXXIIUpperA
+    \new Staff = "lower" \LessonXXXIILowerA
+  >>
+  \layout { }
 }

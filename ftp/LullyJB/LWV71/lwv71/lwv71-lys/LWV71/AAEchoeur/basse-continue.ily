@@ -7,23 +7,23 @@
   la2 la8 sol8 |
   fa2 mi4 |
   re4 re4 do4 |
-  sol2 
+  sol2
 }
-\quinte { 
+\quinte {
   sol'4 |
   mi'4 re'4 do'4 |
   si4 do'4 sol'4 |
   fa'4 sol'4 sol'4 |
-  do'2 
+  do'2
 }
 \basse {
   do'4 |
   la4 la4 la4 |
   si2 sol4 |
   mi4 si,2 |
-  mi2 
+  mi2
 }
-\quinte { 
+\quinte {
   mi'4 |
   do'4 si4 la4 |
   sold4 la4 mi'4 |
@@ -39,7 +39,7 @@
   si2 sol8 sol8 |
   fad2 mi4 |
   red4 red4 mi4 |
-  si,2 
+  si,2
 }
 \quinte {
   si'8 la'8 |
@@ -52,7 +52,7 @@
   mi'8 re'8 |
   do'2 si4 |
   la4 la4 sol4 |
-  re2 
+  re2
 }
 \quinte {
   re'4 |
@@ -73,7 +73,7 @@
   do4 do4 do4 |
   fa2 fa4 |
   re4 mi4 mi4 |
-  la,2 
+  la,2
 }
 \quinte {
   la'8 sol'8 |
@@ -86,7 +86,7 @@
   re'8 do'8 |
   si2 la4 |
   sold4 sold4 la4 |
-  mi2 
+  mi2
 }
 \quinte {
   mi'4 |

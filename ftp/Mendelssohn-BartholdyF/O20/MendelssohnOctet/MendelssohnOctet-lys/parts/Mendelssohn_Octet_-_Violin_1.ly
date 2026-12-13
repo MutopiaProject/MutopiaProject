@@ -2,14 +2,14 @@
 \version "2.19.80"
 
 \header {
-    \include "../header.ly"
-    filename = "violin1.ly"
-    instrument = "Violin I"
-    head = "Violin I"
+  \include "../header.ly"
+  filename = "violin1.ly"
+  instrument = "Violin I"
+  head = "Violin I"
 }
 
 \paper {
- first-page-number = 2
+  first-page-number = 2
 }
 
 #(set-global-staff-size 16)
@@ -23,7 +23,7 @@
 \book {
   % 1st movement
   \score {
-     \context Voice = ViolinI {
+    \context Voice = ViolinI {
       \override Score.BarNumber.padding = #2
       \override Score.RehearsalMark.padding = #2
       \set Staff.midiInstrument="violin"
@@ -33,7 +33,7 @@
   }
   % 2nd movement
   \score {
-     \context Voice = ViolinI {
+    \context Voice = ViolinI {
       \override Score.BarNumber.padding = #2
       \override Score.RehearsalMark.padding = #2
       \set Staff.midiInstrument="violin"
@@ -43,7 +43,7 @@
   }
   % 3rd movement
   \score {
-     \context Voice = ViolinI {
+    \context Voice = ViolinI {
       \override Score.BarNumber.padding = #2
       \override Score.RehearsalMark.padding = #2
       \set Staff.midiInstrument="violin"
@@ -53,7 +53,7 @@
   }
   % 4th movement
   \score {
-     \context Voice = ViolinI {
+    \context Voice = ViolinI {
       \override Score.BarNumber.padding = #2
       \override Score.RehearsalMark.padding = #2
       \set Staff.midiInstrument="violin"

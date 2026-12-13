@@ -49,4 +49,3 @@ re''2. mib''8 re'' |
 do''4 fa'' fa''4. mi''8 |
 fa''4 fa''8 mib'' re''4 do''8 sib' |
 mib''2. r4 |
-

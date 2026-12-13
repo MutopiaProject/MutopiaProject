@@ -22,7 +22,7 @@
     }
     \layout { }
   }
-  
+
   % Second Movement, Andante un poco Allegretto
 
   \score {

@@ -213,8 +213,8 @@ bassoonOneMvtIV = \relative c'
   g r |
   R2*3 |
   r8
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    g(\pDolce b d) |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  g(\pDolce b d) |
   f r r4 |
   r8 g,( c e) |
   g r r4 |
@@ -250,7 +250,7 @@ bassoonOneMvtIV = \relative c'
   r4 d~\sf |
   d f~\sf |
   f4.\fermata
-  
+
   %poco andante
   r8 |
   bes,4\p bes |
@@ -290,10 +290,10 @@ bassoonOneMvtIV = \relative c'
   bes16( aes) f8-. aes16( g) ees8-. |
   g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. a-.} \times 2/3 {bes-. bes-. c-.}
-    \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
+  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
   aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. c-.} \times 2/3 {d-. d-. ees-.}
-    \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -384,4 +384,3 @@ bassoonOneMvtIV = \relative c'
   ees8 r r4 |
   ees4 r\fermata |
 }
-

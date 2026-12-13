@@ -32,4 +32,4 @@ sol2 r |
 r mib4 ( re )|
 do ( sib, ) la, ( sol, )|
 fad, ( sol, ) do, ( re, )|
-sol,2 
+sol,2

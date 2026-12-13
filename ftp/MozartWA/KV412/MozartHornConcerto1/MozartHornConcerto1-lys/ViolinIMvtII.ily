@@ -187,4 +187,3 @@ violinIMvtII = \relative c''
   e( fis g e cis e) d4 r8 |
   \repeat unfold 3 <d, d' d'>8 <d d' d'>4 r8
 }
-

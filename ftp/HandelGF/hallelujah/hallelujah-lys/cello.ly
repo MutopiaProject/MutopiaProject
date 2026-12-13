@@ -3,10 +3,10 @@
 
 celloNotes = \relative c {
 
-\clef bass  
+  \clef bass
   \key d \major
-  
-  \time 4/4 
+
+  \time 4/4
   %\[f]
   d8-\fb e fis d g d fis a |
   % 2
@@ -104,7 +104,7 @@ celloNotes = \relative c {
   % 50
   b gis a d, e e, r8 e' |
   % 51
-  cis4 a4 r2 | 
+  cis4 a4 r2 |
   r4 r8 cis'8 d a r8 cis |
   % 53
   d a r8 cis16 cis d8 a r8 cis16 cis |
@@ -180,6 +180,3 @@ celloNotes = \relative c {
   % 94
   d1-\fermata \bar "|."
 }
-
-
-

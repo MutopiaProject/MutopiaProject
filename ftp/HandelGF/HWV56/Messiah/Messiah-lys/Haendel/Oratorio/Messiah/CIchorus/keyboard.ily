@@ -31,12 +31,18 @@
       re'' re'' re'' re'' re'' dod''16 si' la'8 sol' |
       fad'4 r8 la' si'16 la' sol' fad' mi'8 la' |
       re' re''4 dod''8 fad' si' mi' la' |
-      re''4 re''8 re'' << { mi''4. fad''16 sold'' |
-                            la''8 la'' la'' la'' la'' la'' la'' la'' |
-                            la''8 sold''16 fad'' mi''8 re'' } \\
-                          { re'' mi''16 re'' dod''8 si' |
-                            dod'' mi'' fad'' mi''16 re'' mi''8 dod''16 re'' mi''8 re''16 dod'' |
-                            si'4 s } >> <dod'' mi'>8 fad'16 sold' la' si' dod'' re'' |
+      re''4 re''8 re'' <<
+        {
+          mi''4. fad''16 sold'' |
+          la''8 la'' la'' la'' la'' la'' la'' la'' |
+          la''8 sold''16 fad'' mi''8 re''
+        } \\
+        {
+          re'' mi''16 re'' dod''8 si' |
+          dod'' mi'' fad'' mi''16 re'' mi''8 dod''16 re'' mi''8 re''16 dod'' |
+          si'4 s
+        }
+      >> <dod'' mi'>8 fad'16 sold' la' si' dod'' re'' |
       mi'' la' si' dod'' re'' mi'' fad'' sold'' <la'' dod''>8 <mi'' si'>16 la' sold'8 fad'16 mi' |
       <la' mi'>8 sold'16 fad' mi' re' dod' si la8 la r8 mi'8 |
       fad'16 mi' re' dod' si8 mi' la16 si dod' re' mi'8 <mi'' sold'> |
@@ -45,16 +51,20 @@
       <fad'' si'>16 mi'' <si'' re''> <la'' dod''> << { sold'' fad'' mi'' re'' } \\ { si'8 si' } >>
       <dod'' mi'' la'>4 r |
       r re''8 fad''16 sol'' la''8 la'' la'' si''16 dod''' |
-      << { re'''8 re''' re''' re''' re''' dod'''16 si'' la''4 } \\
-         { la''8 sol''16 fad'' mi''8 re'' mi''4 la''8 sol'' } >>|
+      <<
+        { re'''8 re''' re''' re''' re''' dod'''16 si'' la''4 } \\
+        { la''8 sol''16 fad'' mi''8 re'' mi''4 la''8 sol'' }
+      >>|
       <la'' fad''>8 sol''16 fad'' mi''8 re'' mi''4 la' ~ |
       la'8 sol'16 fad' mi'8 <re' la'> <re' si'>16 la' <mi' sol'> <re' fad'> <dod' mi'>8 <dod' la'> |
       <re' fad'>8 mi'16 <fad' re'> <sol' mi'>8 <fad' re'>16 <mi' dod'> <fad' re'>8 sol'16 la' si'8 la'16 sol' |
       la'8 sol'16 fad' sol' fad' sol' mi' fad'4 r8 la''8 |
       si''16 la'' sol'' fad'' mi''8 la'' re'' re'''4 <dod''' mi''>8 |
       <re''' fad''>16 <dod''' mi''> <si'' re''> <la'' dod''> <sold'' si'>8 <mi'' sold'> ~
-      << { \voiceOne mi'' re''16 dod'' re''8 dod''16 re'' | mi''8 mi'' mi'' mi'' } \\
-         \new Voice { \voiceTwo la'4. la'8 | re''8 dod''16 si' dod''8 re''16 dod'' } >>
+      <<
+        { \voiceOne mi'' re''16 dod'' re''8 dod''16 re'' | mi''8 mi'' mi'' mi'' } \\
+        \new Voice { \voiceTwo la'4. la'8 | re''8 dod''16 si' dod''8 re''16 dod'' }
+      >>
       <si' mi'' la'>8 <la'' mi''> <sold'' mi''>8. <sold'' re''>16 |
       <la'' dod''> mi'' <la'' dod''> dod''' <dod'' la''> mi'' dod'' dod'''
       dod''' la'' fad'' dod''' si'' si' fad'' lad'' |
@@ -70,28 +80,40 @@
       fad'' re'' la' re'' fad'' re'' la' re'' la'' fad'' re'' fad'' la'' fad'' re'' fad'' |
       la'' fad'' re'' la'' la'' fad'' re'' re''' re''' la'' fad'' la'' si'' sol'' si'' re''' |
       re''' la'' fad'' la'' re''8 la'' si''16 la'' sol'' fad'' mi''8 la'' |
-      << { re'' re'''4 dod'''8 re''' la'' si'' dod'''16 re''' |
-           dod'''4 re'''8 re'' ~ re'' mi''16 fad'' sol''8 sol'' |
-           sol'' fad''16 mi'' } \\
-         { re''8 mi''16 fad'' sol'8 mi'' fad''16 mi'' re'' dod'' re''8 mi'' |
-           mi''16 mi'' fad'' sol'' la''8 <fad' la'> <fad' la'> <sol' re''> <sol' re''> <si' re''> |
-           la'4 } >> fad''8 <la' fad'> <si' sol'>16 <la' fad'> <sol' mi'> <fad' re'> <mi' dod'>8 <la' dod''> |
+      <<
+        {
+          re'' re'''4 dod'''8 re''' la'' si'' dod'''16 re''' |
+          dod'''4 re'''8 re'' ~ re'' mi''16 fad'' sol''8 sol'' |
+          sol'' fad''16 mi''
+        } \\
+        {
+          re''8 mi''16 fad'' sol'8 mi'' fad''16 mi'' re'' dod'' re''8 mi'' |
+          mi''16 mi'' fad'' sol'' la''8 <fad' la'> <fad' la'> <sol' re''> <sol' re''> <si' re''> |
+          la'4
+        }
+      >> fad''8 <la' fad'> <si' sol'>16 <la' fad'> <sol' mi'> <fad' re'> <mi' dod'>8 <la' dod''> |
       <re'' la'>16 sol' fad' mi' re'8 <sol'' re'' si'> <sol'' dod'' la'>16 fad'' mi'' re'' dod''8 <fad'' dod'' la'> |
       <fad'' si'>16 mi'' re'' dod'' si'8 <mi'' dod'' sol'> <mi'' la'>16 re'' dod'' si' la'8 <la' re'> |
-      << { re''8 re'' r si' mi'' mi'' r dod''
-           fad'' fad'' r re'' sol'' sol'' r mi'' |
-           la'' la'' r la'' } \\
-         { la'16 sol' fad' mi' re'8 re' si'16 la' sol' fad' mi'8 mi' |
-           dod''16 si' la' sol' fad'8 fad' re''16 dod'' si' la' sol'8 la' |
-           mi''16 re'' dod'' si' la'8 fad'' } >>
+      <<
+        {
+          re''8 re'' r si' mi'' mi'' r dod''
+          fad'' fad'' r re'' sol'' sol'' r mi'' |
+          la'' la'' r la''
+        } \\
+        {
+          la'16 sol' fad' mi' re'8 re' si'16 la' sol' fad' mi'8 mi' |
+          dod''16 si' la' sol' fad'8 fad' re''16 dod'' si' la' sol'8 la' |
+          mi''16 re'' dod'' si' la'8 fad''
+        }
+      >>
       <si'' fad''>16 <la'' mi''> <sol'' re''> <fad'' dod''> <mi'' si'> <re'' la'> <dod'' sol'> <si' fad'> |
       <la' mi''> re'' dod'' si' la'8 <la'' mi'' la'> <la'' fad'' la'>4 <si'' sol'' re''>8 <re''' mi'' si''> |
       <re''' fad'' la''>4 <dod''' mi'' la''> <re''' fad'' la''> r8 <mi'' dod'' la'> |
       <fad'' la' re''>2 <la'' mi''>4 <la'' mi''> |
       << { la''2 sold'' } \\ { <re'' si'>1 } >> |
-      <la'' dod'' mi''>1 
+      <la'' dod'' mi''>1
     }
-   >>
+  >>
   \new Staff = "down" <<
     \global \clef "bass"
     {

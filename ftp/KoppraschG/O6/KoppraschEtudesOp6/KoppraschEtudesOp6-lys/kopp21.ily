@@ -99,4 +99,3 @@ koppTwentyOne = \relative c'
     f4 f, r |
   }
 }
-

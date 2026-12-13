@@ -84,8 +84,10 @@ lad fad r |
 \clef "alto" r red' si |
 fad'4. mi'8 red'4 |
 sold' sold' lad' |
-si' si << { fad' | mi'4. sold'8 fad' mi' | red'4 }
-          \\ { red' | dod' sold lad | si } >>
+si' si <<
+  { fad' | mi'4. sold'8 fad' mi' | red'4 }
+  \\ { red' | dod' sold lad | si }
+>>
 \clef "bass" sold mi |
 si si, mi |
 red si, sold |
@@ -136,4 +138,3 @@ r2 la4 |
 re2. ~|
 re2 re4 |
 la,2. |
-

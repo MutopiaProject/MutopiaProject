@@ -16,8 +16,8 @@
   maintainer = "Ying-Chun Liu"
   maintainerEmail = "PaulLiu.bbs@bbs.cis.nctu.edu.tw"
   maintainerWeb = "http://www.cis.nctu.edu.tw/~is86007/"
- footer = "Mutopia-2013/01/05-366"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } } }
+  footer = "Mutopia-2013/01/05-366"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } } }
 }
 
 #(set-global-staff-size 16)
@@ -91,22 +91,22 @@ viola =  {
       \pslurUp
       \slurUp
       b8 \( [g' fis e]
-	    d <gis, b> <a cis>4\)
+      d <gis, b> <a cis>4\)
       b8 \( [g' fis e]
-	    d <gis, b> <a cis>4\)
+      d <gis, b> <a cis>4\)
       c8 \( [a b fis]
-	    g e <d fis>4\)
+      g e <d fis>4\)
       c'8 \( [a b fis]
-	     g e <d fis>4\)
+      g e <d fis>4\)
       fis8^"ritardando" \( [gis a b]
-			   cis <gis b> a4\)
+      cis <gis b> a4\)
       fis8^"ritardando" \( [gis a b]
-			   cis <gis b> a4\)
+      cis <gis b> a4\)
       b8^"(a tempo)" \( [g' fis e]
-			d <gis, b> <a cis>4\)
+      d <gis, b> <a cis>4\)
       b8 \( [g'^"ritardando" fis e]
-	    d <gis, b> s4
-	    g'4^\fermata \) r4
+      d <gis, b> s4
+      g'4^\fermata \) r4
     }
   }
 }
@@ -145,7 +145,7 @@ oboes =  {
       \stemUp d8 \change Staff=up \stemDown f16 d \change Staff=down \stemUp a8 \change Staff=up \stemDown cis16 a16
       \stemDown a'16 e fis \change Staff=down \stemUp ees \change Staff=up \stemDown g d ees \change Staff=down \stemUp c
       \change Staff=up \stemDown d b cis \change Staff=down \stemUp bes \change Staff=up \stemDown d a \change Staff=down \stemUp fis d
-\barNumberCheck #7
+      \barNumberCheck #7
       \change Staff=up \stemDown a''16 e fis \change Staff=down \stemUp ees \change Staff=up \stemDown g d ees \change Staff=down \stemUp c
       \change Staff=up \stemDown d b cis \change Staff=down \stemUp bes \change Staff=up \stemDown d a \change Staff=down \stemUp fis d
       \change Staff=up \stemDown d'16 b \change Staff=down \stemUp a gis fis e d \change Staff=up \stemDown fis'
@@ -188,9 +188,9 @@ bassvoices =  {
       d, d'
       d d
       b \( cis8 d
-	   e4 a \)
+      e4 a \)
       b, \( cis8 d
-	    e4 a \)
+      e4 a \)
       a,8 r8 cis' r8
       d r a r
       a, r cis' r

@@ -45,7 +45,7 @@ viiA =  {
   g''8  fis''8  e''8   d''8) \stemUp a'4 \stemNeutral <cis'' g' a>4 |
   % 20
   <d'' fis' d'>2.
-  
+
   \stemUp
   <fis'' d''>4 |
   % 21
@@ -81,11 +81,11 @@ viiA =  {
   % 35
   b''4  \stemUp d''4  d''4  <b'' d''>4  |
   % 36
-   cis''8[  dis''8  eis''8  fis''8] \stemNeutral gis''8  a''8  b''8  gis''8  |
+  cis''8[  dis''8  eis''8  fis''8] \stemNeutral gis''8  a''8  b''8  gis''8  |
   % 37
   \stemUp  b''8[ a''8  gis''8  fis''8] \stemNeutral  cis''4  eis''4  |
   % 38
-  fis''4  fis'8  g'8  fis'8  e'8  dis'8  cis'8 |  
+  fis''4  fis'8  g'8  fis'8  e'8  dis'8  cis'8 |
   % 39
   b4 a''  <dis'' fis' b>  a''  |
   % 40
@@ -97,7 +97,7 @@ viiA =  {
   % 43
   \stemUp ais'4 \stemNeutral e''4 \stemUp g'4 \stemNeutral e''4 \stemUp |
   % 44
-   fis'8[ ( cis''8  e''8)  d''8] \stemNeutral e''8  g''8  fis''8  e''8  |
+  fis'8[ ( cis''8  e''8)  d''8] \stemNeutral e''8  g''8  fis''8  e''8  |
   % 45
   d''8  cis''8  b'8  a'8  g'8  ais'8  b'8  cis''8  |
   % 46
@@ -117,7 +117,7 @@ viiA =  {
   % 53
   d''8(   cis''8)  d''8(   b'8)  fis'4  ais'4  |
   % 54
-  <b' fis' b>4  d''8  cis''8  b'4  b8 a8 | 
+  <b' fis' b>4  d''8  cis''8  b'4  b8 a8 |
   % 55
   g4 d''8  cis''8  b'8  ais'8  b'4  |
   % 56
@@ -147,7 +147,7 @@ viiA =  {
   <fis'' d''>4 e'' d'' e''8 cis'' |
   % 68
   <b' fis'>2.
-} 
+}
 
 viiB =  {
   s4
@@ -159,7 +159,7 @@ viiB =  {
   % 3
   d'4  e'4  fis'2  |
   % 4
-  <fis' b>4  s4*3  
+  <fis' b>4  s4*3
   % 5
   s1*5
   %10
@@ -220,7 +220,7 @@ viiB =  {
   b'4 e' fis' fis' |
   % 68
   b2.
-} 
+}
 
 viiStaff = \context Staff <<
   \context Voice=A \viiA

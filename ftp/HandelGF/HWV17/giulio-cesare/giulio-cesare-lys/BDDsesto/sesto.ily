@@ -22,7 +22,7 @@ r r8 c'' c''  d''16[ ees''] f''8 ees'' |
 d'' bes' r4 bes'8 c''16 d'' ees''8 d'' |
 %%20
 c'' c'' r c'' f'  f''16[ ees''] d''8 c'' |
- b'16[ a'] g'8 r4 ees''8 ees''16 d'' c''8 bes' |
+b'16[ a'] g'8 r4 ees''8 ees''16 d'' c''8 bes' |
 aes' g' r g' aes' f' d'' b' |
 f''2 ~ f''8 d'' b' g' |
 ees'4 r8 d'' ees''  d''16[ c''] b'4 |
@@ -42,12 +42,12 @@ R
 ees'4. ~ |
 ees'8 g' bes' |
 ees''4 f''8 |
- d''16.[ c''32] bes'4 |
+d''16.[ c''32] bes'4 |
 R1*3/8 |
 %%40
 r16 ees'' d'' c'' bes' aes' |
 g'8 f' r16 bes' |
- bes'[ a'] bes'8 r16 bes' |
+bes'[ a'] bes'8 r16 bes' |
 ees''8. c''16 a'8 |
 f'' bes' r |
 %%45
@@ -60,7 +60,7 @@ ees''8 ees' bes' |
 des''4 des''8 |
 des'' c'' r |
 r16 des'' c'' bes' aes' g' |
- aes'[ g'] f'8 r16 d'' |
+aes'[ g'] f'8 r16 d'' |
 b'8. b'16 c'' d'' |
 %%55
 ees''4 r8 |
@@ -72,5 +72,5 @@ g'4. |
 r16 g'  bes'[ a']  bes'[ a'32  g'] |
 d''4. |
 ees''8 d'' r16 c'' |
- bes'[ g']  a'4 |
+bes'[ g']  a'4 |
 g'4.

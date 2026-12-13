@@ -150,7 +150,7 @@ violinMvtII = \relative c'''
   bes2.~( | bes4 aes g) |
   bes( aes g) |
   bes( aes g) |
-  
+
   %F
   ees'4-.\f des-. bes-. |
   g-. ees-. des-. |
@@ -271,4 +271,3 @@ violinMvtII = \relative c'''
   %d.c.
   \key ges \major
 }
-

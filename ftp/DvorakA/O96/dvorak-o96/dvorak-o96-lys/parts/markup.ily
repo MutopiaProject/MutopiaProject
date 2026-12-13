@@ -48,18 +48,18 @@ tempoI=^\markup {\italic {Tempo I.}}
 trem=^\markup {\italic {trem.}}
 %
 dimi = #(make-music 'DecrescendoEvent
-             'span-direction START
-             'span-type 'text
-             'span-text "dim.")
+                    'span-direction START
+                    'span-type 'text
+                    'span-text "dim.")
 dimmolto = #(make-music 'DecrescendoEvent
-             'span-direction START
-             'span-type 'text
-             'span-text "dim. molto")
+                        'span-direction START
+                        'span-type 'text
+                        'span-text "dim. molto")
 cres = #(make-music 'CrescendoEvent
-             'span-direction START
-             'span-type 'text
-             'span-text "cresc.")
+                    'span-direction START
+                    'span-type 'text
+                    'span-text "cresc.")
 moltocresc = #(make-music 'CrescendoEvent
-             'span-direction START
-             'span-type 'text
-             'span-text "molto cresc.")
+                          'span-direction START
+                          'span-type 'text
+                          'span-text "molto cresc.")

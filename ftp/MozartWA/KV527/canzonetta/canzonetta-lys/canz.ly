@@ -13,20 +13,18 @@ Instrument = ""
       \set Staff.instrumentName = "Mandolin"
       \MandolinStaff
     >>
-      \context Staff = DonGiovanni <<
-        \set Staff.midiInstrument = #"koto"
-        \set Staff.instrumentName = "Don Giovanni"
-        \DonGiovanniStaff
-      >>
+    \context Staff = DonGiovanni <<
+      \set Staff.midiInstrument = #"koto"
+      \set Staff.instrumentName = "Don Giovanni"
+      \DonGiovanniStaff
+    >>
     \addlyrics \DonGiovanniLyrics
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 72
-    }
+  }
 
 
 }
-
-

@@ -9,4 +9,4 @@ mib4 mib8 mib8 re2 |
 re8 do16 sol16 la8 re8 re4 sol4 |
 sol2 fa4. do8 |
 do2 do8 sol16 do16 do8. do16 |
-do4. 
+do4.

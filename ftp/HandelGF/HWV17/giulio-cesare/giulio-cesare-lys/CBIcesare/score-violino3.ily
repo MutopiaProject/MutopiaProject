@@ -4,7 +4,7 @@ global = \includeNotes #"global"
 \score {
   \new StaffGroup <<
     \instrStaff \markup { Violino I. } <<
-    \set Score.skipBars = ##t
+      \set Score.skipBars = ##t
       \keepWithTag #'partUp \global
       \clef treble
       \includeNotes #"tutti"
@@ -21,7 +21,7 @@ global = \includeNotes #"global"
       \Staff
       \remove "Axis_group_engraver"
       \consists "Hara_kiri_engraver"
-      \override Beam #'auto-knee-gap = #'() 
+      \override Beam #'auto-knee-gap = #'()
     }
   }
 }

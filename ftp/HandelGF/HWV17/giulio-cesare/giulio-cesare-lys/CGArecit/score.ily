@@ -15,9 +15,10 @@
   >>
   \header {
     scene = "SCENA VII."
-    scenedescr = \markup { 
+    scenedescr = \markup {
       Luogo di delizie. \smallCaps Cleopatra,
-      e poi \smallCaps Cesare. }
+      e poi \smallCaps Cesare.
+    }
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }

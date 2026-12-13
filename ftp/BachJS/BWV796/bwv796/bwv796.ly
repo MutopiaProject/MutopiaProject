@@ -15,8 +15,8 @@
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2002-03-07"
 
- footer = "Mutopia-2008/06/15-205"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/06/15-205"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.11.46"
@@ -31,7 +31,7 @@ td = \tieDown
 tb = \tieNeutral
 
 
-% explicit staff change 
+% explicit staff change
 su = { \change Staff = up}
 sd = { \change Staff = down}
 
@@ -56,7 +56,7 @@ rbeamfive = \set stemRightBeamCount = # 5
 melone =  \relative c'' {
   % bars 1-3
   r8 g8. \lbeamone \rbeamtwo fis16 \lbeamtwo g a b c d b |
-  %%% r8 g8. \set stemLeftBeamCount = # 1 \set stemRightBeamCount = #2 fis16 \set stemLeftBeamCount = #2 g a b c d b |
+%%% r8 g8. \set stemLeftBeamCount = # 1 \set stemRightBeamCount = #2 fis16 \set stemLeftBeamCount = #2 g a b c d b |
   e d c b a g fis e d c' b a |
   b4 ~ b16 a b cis d4 ~ |
 
@@ -135,7 +135,7 @@ meltwo =  \relative c' {
   % bars 13-15
   e2. |
   d |
-   c8[ b]  a[ c]  b[ e] ~ |
+  c8[ b]  a[ c]  b[ e] ~ |
 
   % bars 16-18
   e c \sd \stemUp \tu a fis dis'4 ~ |
@@ -192,7 +192,7 @@ melthree =  \relative c {
   % bars 13-15
   gis a16 b  c8[ b]  a[ c] ~ |
   c b16 a gis8 b gis e |
-   fis[ gis]  a[ dis,]  e[ g] |
+  fis[ gis]  a[ dis,]  e[ g] |
 
   % bars 16-18
   \td \slurDown a2 ( a16) c! b a |
@@ -211,7 +211,7 @@ melthree =  \relative c {
 
   % bars 25-27
   c d c b a g fis e d c' b a |
-   g8[ b]  d[ fis]  g[ b] |
+  g8[ b]  d[ fis]  g[ b] |
   \tu c a d4 ~ d16 e d c |
 
   % bars 28-30
@@ -227,25 +227,27 @@ melthree =  \relative c {
 
 
 \score {
-\context PianoStaff
+  \context PianoStaff
 
-<<
-  \context Staff = "up"   <<
-    \time 3/4 \key g \major \clef G
-    \context Voice = VA { \voiceOne \melone }
-    \context Voice = VB { \voiceTwo \meltwo }>>
+  <<
+    \context Staff = "up"   <<
+      \time 3/4 \key g \major \clef G
+      \context Voice = VA { \voiceOne \melone }
+      \context Voice = VB { \voiceTwo \meltwo }
+    >>
 
-  \context Staff = "down" <<
-    \time 3/4 \key g \major \clef F \melthree>>
->>
+    \context Staff = "down" <<
+      \time 3/4 \key g \major \clef F \melthree
+    >>
+  >>
 
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 70 4)
-      }
     }
+  }
 
 
-\layout {}
+  \layout {}
 }

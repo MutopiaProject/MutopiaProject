@@ -21,9 +21,11 @@
         \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \instrumentName \markup { Basse continue }
-                  \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \instrumentName \markup { Basse continue }
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

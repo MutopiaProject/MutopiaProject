@@ -25,7 +25,8 @@
       >> \includeLyrics "paroles-basse"
     >>
     \new Staff <<
-      { s1*3 s2.*2 s1 s1. s1*2 s1*2 s2.*3 s1 s1 s2. s1*2 \break
+      {
+        s1*3 s2.*2 s1 s1. s1*2 s1*2 s2.*3 s1 s1 s2. s1*2 \break
         s1*19 \break
         s1*19 s2 \bar "" \break
         s2 s1*10 \break

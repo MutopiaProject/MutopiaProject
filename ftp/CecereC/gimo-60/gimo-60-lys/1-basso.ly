@@ -19,11 +19,11 @@ IBasso =  \relative c' {
   %6 page 3
   a a a a gis gis gis gis |
   a a a a gis gis gis gis |
-   a[ a]  g[ g]  fis[ fis]  b[ a] |
-   gis[ gis] gis r b b b b |
+  a[ a]  g[ g]  fis[ fis]  b[ a] |
+  gis[ gis] gis r b b b b |
   gis gis gis gis a a e e |
   %11 page 4
-  a, a a r b b b b | 
+  a, a a r b b b b |
   gis' gis gis gis a a e e, |
   a4 r r2 |
   R1*14 |
@@ -33,8 +33,8 @@ IBasso =  \relative c' {
   %30 page 8
   a a b b e, e gis gis |
   a a a a e e gis gis |
-   a[ b]  dis,[ dis]  e[ dis!]  e[ e] |
-   e[ dis]  e[ gis] a a b b, |
+  a[ b]  dis,[ dis]  e[ dis!]  e[ e] |
+  e[ dis]  e[ gis] a a b b, |
   e4 r r2 |
   %35 page 9
   R1*17

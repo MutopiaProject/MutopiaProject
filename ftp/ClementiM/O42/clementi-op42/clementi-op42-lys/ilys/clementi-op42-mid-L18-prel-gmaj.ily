@@ -3,7 +3,8 @@
 
 % LESSON XVIII. Prelude in G Major.
 
-\book {   \bookOutputName "clementi-op42-les18-prel-gmaj"
+\book {
+  \bookOutputName "clementi-op42-les18-prel-gmaj"
   \score {
     \new PianoStaff <<
       \new Staff = "upper" \LessonXVIIIUpperA

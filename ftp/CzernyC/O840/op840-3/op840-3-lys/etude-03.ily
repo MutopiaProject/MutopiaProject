@@ -12,15 +12,15 @@ RH= \relative c'' {
   \set Timing.beamExceptions = #'()
   \set Timing.baseMoment = #(ly:make-moment 1/8)
   \set Staff.beatStructure = #'(3 ) % abhängig vom Takt
-  < es, c' >8 
+  < es, c' >8
   q^\markup { \center-align \larger "Andantino con moto." } q
   <<
-    { 
+    {
       es'4-5( c8-3
       < h d >8^2^4)_[ q q]
     }
     \\
-    { 
+    {
       g4.-1
       s4.
     }
@@ -146,13 +146,13 @@ LHII = \relative c' {
 }
 
 LH = {
-   <<
+  <<
     \new Voice = "first"
     \relative c'
     \LHI
     \new Voice= "second"
     \LHII
-  >> 
+  >>
 }
 
 dynamics = { }

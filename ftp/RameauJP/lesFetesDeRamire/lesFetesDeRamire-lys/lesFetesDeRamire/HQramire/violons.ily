@@ -48,4 +48,4 @@ re''4 fa''8. mi''16 re''8. do''16 |
 si'4 mi''4. fa''8 |
 dod''4. dod''8 re''8. mi''16 |
 la'8. re''16 dod''4. re''8 |
-re''4 \custosNote la' 
+re''4 \custosNote la'

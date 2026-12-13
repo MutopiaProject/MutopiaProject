@@ -49,8 +49,8 @@ celloMvtIV = \relative c'
   bes8 r bes r |
   ees, r r4 |
   r8
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    ees-.\pDolce ees-. ees-. |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  ees-.\pDolce ees-. ees-. |
 
   \repeat volta 2
   {
@@ -386,7 +386,7 @@ celloMvtIV = \relative c'
   bes\p\< r bes,\> r |
   ees\! r r4 |
   s1*0\p \repeat unfold 7 { \times 2/3 {bes16 d f} \times 2/3 {aes f d} }
-    \times 2/3 {bes d f} \times 2/3 {aes, d f} |
+  \times 2/3 {bes d f} \times 2/3 {aes, d f} |
   \crescTextCresc
   s1*0\< \repeat unfold 2 { \times 2/3 {g,16 bes ees} \times 2/3 {g ees bes} } |
   \crescHairpin
@@ -404,10 +404,10 @@ celloMvtIV = \relative c'
   bes16( aes) f8-. aes16( g) ees8-. |
   g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes16-. bes-. a-.} \times 2/3 {bes-. bes-. c}
-    \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
+  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
   aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
   \times 2/3 {bes-. bes-. c} \times 2/3 {d-. d-. ees-.}
-    \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -426,7 +426,7 @@ celloMvtIV = \relative c'
   bes\< r r4 |
   \crescHairpin
   \times 2/3 {ees,16-. ees-. f-.} \times 2/3 {g-. g-. aes-.}
-    \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
+  \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
   aes8[-.\p r16 ees,]-. aes8[-. r16 ees]-. |
   bes'8[-. r16 ees,]-.  bes'8[-. r16 ees,]-. |
   g8[-. r16 ees]-.  g8[-. r16 ees]-. |
@@ -512,4 +512,3 @@ celloMvtIV = \relative c'
   ees,8 r r4 |
   ees4 r\fermata |
 }
-

@@ -17,21 +17,21 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2008/07/30-1497"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/07/30-1497"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "english.ly"
 
 longBeam = #(define-music-function (parser location left right) (number? number?)
-#{
-  \once \override Beam #'positions = #(cons $left $right)
-#})
+              #{
+                \once \override Beam #'positions = #(cons $left $right)
+              #})
 
 tiePosition = #(define-music-function (parser location position) (number?)
-#{
-  \once \override Tie #'staff-position = #$position
-#})
+                 #{
+                   \once \override Tie #'staff-position = #$position
+                 #})
 
 
 bc = % bass cleff
@@ -54,15 +54,15 @@ noHead = { \once \override NoteHead #'transparent  = ##t }
 
 
 hShift = #(define-music-function (parser location hshift) (number?)
-#{
-  \once \override NoteColumn #'force-hshift = #$hshift
-#}
-)
+            #{
+              \once \override NoteColumn #'force-hshift = #$hshift
+            #}
+            )
 
 
 upper = \relative c'
 {
-  \clef treble 
+  \clef treble
   \key e \minor
   \time 2/2
 
@@ -72,73 +72,121 @@ upper = \relative c'
 
     f'8.[ ds16]  e8.[ a,16]  g!8 r  fs! r | % 2
 
-    << { r8       r16 b  cs8.[      as16]  g'8.[       e16]  fs8.[       ds16]  } \\
-       { e,16[ fs g8] ~  g16[ e fs8] ~     fs16[ ds e8] ~    e16[ a, a'8] ~     } >> | % 3
+    <<
+      { r8       r16 b  cs8.[      as16]  g'8.[       e16]  fs8.[       ds16]  } \\
+      { e,16[ fs g8] ~  g16[ e fs8] ~     fs16[ ds e8] ~    e16[ a, a'8] ~     }
+    >> | % 3
 
-    << { c'8.[        as16]  b8.[         e,16]  d!8      r       cs      r     } \\
-       { a16[ fs g8] ~       g16[ e fs8] ~       fs16[ b, b'8] ~  b16[ gs cs!8] } >> | % 4
+    <<
+      { c'8.[        as16]  b8.[         e,16]  d!8      r       cs      r     } \\
+      { a16[ fs g8] ~       g16[ e fs8] ~       fs16[ b, b'8] ~  b16[ gs cs!8] }
+    >> | % 4
 
-    << { b16[ cs d8] ~     d16[ f, d'8] ~     d16[ b c8] ~     c16[ ef, c'8] ~    } \\
-       { b8.[        c16]  gs8.[        e16]  a8.[       g16]  fs8.[         d16] } >> | % 5
+    <<
+      { b16[ cs d8] ~     d16[ f, d'8] ~     d16[ b c8] ~     c16[ ef, c'8] ~    } \\
+      { b8.[        c16]  gs8.[        e16]  a8.[       g16]  fs8.[         d16] }
+    >> | % 5
 
-    << { c'16[ a b8] ~      b16[ fs' g8] ~      g16[ g, a8] ~     a16[ e' fs8] ~     } \\
-       { g,8.[       fs16]  e8.[         cs16]  fs8.[       e16]  ds8.[         b16] } >> | % 6
+    <<
+      { c'16[ a b8] ~      b16[ fs' g8] ~      g16[ g, a8] ~     a16[ e' fs8] ~     } \\
+      { g,8.[       fs16]  e8.[         cs16]  fs8.[       e16]  ds8.[         b16] }
+    >> | % 6
 
-    << { fs''16[ g, c8] ~     c16[ a b8] ~      b16[ gs a8] ~      a16[ d,! d'8] ~    } \\
-       { e,8.[          g16]  ds8.[      fs16]  e8.[        c'16]  fs,8.[        b16] } >> | % 7
+    <<
+      { fs''16[ g, c8] ~     c16[ a b8] ~      b16[ gs a8] ~      a16[ d,! d'8] ~    } \\
+      { e,8.[          g16]  ds8.[      fs16]  e8.[        c'16]  fs,8.[        b16] }
+    >> | % 7
 
-    << { d16[ b c8] ~     c16[ a \tiePosition #4
-			         b8] ~       b16[ e, e'8] ~      e16[ cs ds8]      } \\
-       { gs,8.[     a16]  g8.[       ds'16]  \longBeam #-3 #-4
-					     e8.[         c16]   a8.[         b16] } >> | % 8
+    <<
+      {
+        d16[ b c8] ~     c16[ a \tiePosition #4
+        b8] ~       b16[ e, e'8] ~      e16[ cs ds8]
+      } \\
+      {
+        gs,8.[     a16]  g8.[       ds'16]  \longBeam #-3 #-4
+        e8.[         c16]   a8.[         b16]
+      }
+    >> | % 8
 
-    << { e8.[    g16]  fs8.[    b16]  e,8.[    a16]  cs,8.[         g'!16] } \\
-       { g,8[ b]       a   [ b]       gs  [ a] ~     a16  [ e' a,8] ~      } >> | % 9
+    <<
+      { e8.[    g16]  fs8.[    b16]  e,8.[    a16]  cs,8.[         g'!16] } \\
+      { g,8[ b]       a   [ b]       gs  [ a] ~     a16  [ e' a,8] ~      }
+    >> | % 9
 
-    << { fs'8.[ fs16]  e8.[ a16]  d,8.[ g16]  b,8.[        f'16] } \\
-       { a,8[  b]      g[ a]      fs[ g] ~    g16[ d' g,8] ~     } >> | % 10
+    <<
+      { fs'8.[ fs16]  e8.[ a16]  d,8.[ g16]  b,8.[        f'16] } \\
+      { a,8[  b]      g[ a]      fs[ g] ~    g16[ d' g,8] ~     }
+    >> | % 10
 
-    << { e'8[ e]      a,[ d]      g,[ c]      fs,[ b]     } \\
-       { g8.[   e16]  fs8.[ d16]  e8.[  c16]  d8.[   b16] } >> | % 11
+    <<
+      { e'8[ e]      a,[ d]      g,[ c]      fs,[ b]     } \\
+      { g8.[   e16]  fs8.[ d16]  e8.[  c16]  d8.[   b16] }
+    >> | % 11
 
-    << { e8[ a] ~             a16[ d, g8] ~     g16[ fs32 e c'!8] ~      c16[ b32 as e'8] ~    } \\ 
-       { c,8.[  a16]  \bc \su b8.[        g16]  a8.[              fs16]  g8.[             e16] } >> | % 12
+    <<
+      { e8[ a] ~             a16[ d, g8] ~     g16[ fs32 e c'!8] ~      c16[ b32 as e'8] ~    } \\
+      { c,8.[  a16]  \bc \su b8.[        g16]  a8.[              fs16]  g8.[             e16] }
+    >> | % 12
 
-    << { 	 e''16[ d32 cs d16 cs32 b]  cs16[ d32 e d16 cs32 b]  as16[ gs32 fs g'!8] ~     g16[ e fs8] ~     } \\
-       { \bc \su fs,,4			    g8[	        gs]  	     fs8 	   b16\rest b  cs8.[       as16] } >> | % 13
+    <<
+      { 	 e''16[ d32 cs d16 cs32 b]  cs16[ d32 e d16 cs32 b]  as16[ gs32 fs g'!8] ~     g16[ e fs8] ~     } \\
+      { \bc \su fs,,4			    g8[	        gs]  	     fs8 	   b16\rest b  cs8.[       as16] }
+    >> | % 13
 
-    << { fs''16[ ds e8] ~     e16[ a, a'8] ~  	  a16[ fs g8] ~      g16[ e fs8] ~     } \\
-       { g,8.[ 		e16]  fs8.[ 	   ds16]  c'!8.[      as16]  b8.[ 	 e,16] } >> | % 14
+    <<
+      { fs''16[ ds e8] ~     e16[ a, a'8] ~  	  a16[ fs g8] ~      g16[ e fs8] ~     } \\
+      { g,8.[ 		e16]  fs8.[ 	   ds16]  c'!8.[      as16]  b8.[ 	 e,16] }
+    >> | % 14
 
-    << { fs'16[ b, b'8] ~  b16[ gs as8]      b8[ g]		 e[ fs       ] } \\
-       { d,!8	   r	   cs	   r \bc \su b8.[ \tc \sd d'16]  cs8.[  fs,16] } >> | % 15
+    <<
+      { fs'16[ b, b'8] ~  b16[ gs as8]      b8[ g]		 e[ fs       ] } \\
+      { d,!8	   r	   cs	   r \bc \su b8.[ \tc \sd d'16]  cs8.[  fs,16] }
+    >> | % 15
 
-    << { ds'8[ e] ~     e[ gs]       a[ fs]  	  d![ e]      } \\
-       { b8.[     d16]  gs,8.[ d'16]  cs8.[ cs16]  b8.[ e,16] } >> | % 16
+    <<
+      { ds'8[ e] ~     e[ gs]       a[ fs]  	  d![ e]      } \\
+      { b8.[     d16]  gs,8.[ d'16]  cs8.[ cs16]  b8.[ e,16] }
+    >> | % 16
 
-    << { cs'8[ d] ~      d[ fs]        g16[ d g8] ~      g16[ e fs8] ~    } \\
-       { a,8.[    c!16]  fs,8.[ c'16]  b8.[       b16]   c8.[        a16] } >> | % 17
+    <<
+      { cs'8[ d] ~      d[ fs]        g16[ d g8] ~      g16[ e fs8] ~    } \\
+      { a,8.[    c!16]  fs,8.[ c'16]  b8.[       b16]   c8.[        a16] }
+    >> | % 17
 
-    << { fs'16[ ds e8] ~     e16[ cs ds!8]        e16[ fs32 g a b c!16]  d,16[ e32 f g a b16] } \\
-       { b,8.[         g16]  a8.[          fs16]  g8.[            e16]   f8.[            d16] } >> | % 18
+    <<
+      { fs'16[ ds e8] ~     e16[ cs ds!8]        e16[ fs32 g a b c!16]  d,16[ e32 f g a b16] } \\
+      { b,8.[         g16]  a8.[          fs16]  g8.[            e16]   f8.[            d16] }
+    >> | % 18
 
-    << { c'16[ d32 e f g a16]  b,16[ c32 d e f! d16]         c8.[                b16]  c8.[       c16] } \\
-       { e,8.[           c16]  d8.[             b16] \bc \su a16[ \tc \sd e' a8] ~     a16[ e a8] ~    } >> | % 19
+    <<
+      { c'16[ d32 e f g a16]  b,16[ c32 d e f! d16]         c8.[                b16]  c8.[       c16] } \\
+      { e,8.[           c16]  d8.[             b16] \bc \su a16[ \tc \sd e' a8] ~     a16[ e a8] ~    }
+    >> | % 19
 
-    << { b8 r       a r          e' r        d! r       } \\
-       { a8.[ e16]  fs8.[ ds16]  c'8.[ a16]  b8.[ gs16] } >> | % 20
+    <<
+      { b8 r       a r          e' r        d! r       } \\
+      { a8.[ e16]  fs8.[ ds16]  c'8.[ a16]  b8.[ gs16] }
+    >> | % 20
 
-    << { gs'8 r        a r  	   r16 b, ds! e  r a,32 b c!16 b32 a } \\
-       { f '8.[ ds16]  e8.[ a,16]  g!8    r  	 fs!      r          } >> | % 21
+    <<
+      { gs'8 r        a r  	   r16 b, ds! e  r a,32 b c!16 b32 a } \\
+      { f '8.[ ds16]  e8.[ a,16]  g!8    r  	 fs!      r          }
+    >> | % 21
 
-    << { g8[     g]  ~  g[      g]  ~  g[      fs] ~  fs[    f]  ~ } \\
-       { r16 ds[ e8] ~  e16[ bf e8] ~  e16[ cs d8] ~  d16[ af d8] ~ } >> | % 22
+    <<
+      { g8[     g]  ~  g[      g]  ~  g[      fs] ~  fs[    f]  ~ } \\
+      { r16 ds[ e8] ~  e16[ bf e8] ~  e16[ cs d8] ~  d16[ af d8] ~ }
+    >> | % 22
 
-    << { f8[    e]  ~  e[       e]   ~  e[      ds] ~  ds[    g]  } \\
-       { d16[ b c8] ~  c16[ fs, c'8] ~  c16[ as b8] ~  b16[ b e8] } >> | % 23
+    <<
+      { f8[    e]  ~  e[       e]   ~  e[      ds] ~  ds[    g]  } \\
+      { d16[ b c8] ~  c16[ fs, c'8] ~  c16[ as b8] ~  b16[ b e8] }
+    >> | % 23
 
-    << { r8        a      r         as    r16 b32[ fs ds16 b32 as]  b16[ ds32 fs b8] } \\
-       { r16 b,16[ fs'8]  r16 cs16[ g'8]  s2					     } >> | % 24
+    <<
+      { r8        a      r         as    r16 b32[ fs ds16 b32 as]  b16[ ds32 fs b8] } \\
+      { r16 b,16[ fs'8]  r16 cs16[ g'8]  s2					     }
+    >> | % 24
   }
 
   \repeat volta 2
@@ -156,87 +204,135 @@ upper = \relative c'
 
     r8 r16 b'  a8.[ c16]  ds,8.[ fs16]  e8.[ g16] | % 31
 
-    as,8.[ c!16]  b8.[ ds16]  << { e8 r  fs r    } \\
-				 { r8 b,[ c b] ~ } >> | % 32
+    as,8.[ c!16]  b8.[ ds16]  <<
+      { e8 r  fs r    } \\
+      { r8 b,[ c b] ~ }
+    >> | % 32
 
-    << { g'16[ e e'8] ~  e16[ cs d8] ~      d32[ cs! b16 cs32 b a16]  a'32[ g! fs16 g32 fs e16] } \\
-       { b,16  r r b'    a8.[        fs16]  gs8          r 	      r4 		        } >> | % 33
+    <<
+      { g'16[ e e'8] ~  e16[ cs d8] ~      d32[ cs! b16 cs32 b a16]  a'32[ g! fs16 g32 fs e16] } \\
+      { b,16  r r b'    a8.[        fs16]  gs8          r 	      r4 		        }
+    >> | % 33
 
-    << { fs'16[ a, d8] ~  d16[ b c8] ~     c32[ b a16 b32 a g16]  g'32[ f e16 f32 e d16] } \\
-       { r8        r16 a  g8.[       e16]  fs8        r		  r4			 } >> | % 34
+    <<
+      { fs'16[ a, d8] ~  d16[ b c8] ~     c32[ b a16 b32 a g16]  g'32[ f e16 f32 e d16] } \\
+      { r8        r16 a  g8.[       e16]  fs8        r		  r4			 }
+    >> | % 34
 
-    << { e'8.[        e16]  f8.[       d16]  e8.[        c16]  d8.[        b16] } \\
-       { r16 g16[ c8] ~     c16[ a b8] ~     b16[ gs a8] ~     a16[ fs! g] ~    } >> | % 35
+    <<
+      { e'8.[        e16]  f8.[       d16]  e8.[        c16]  d8.[        b16] } \\
+      { r16 g16[ c8] ~     c16[ a b8] ~     b16[ gs a8] ~     a16[ fs! g] ~    }
+    >> | % 35
 
-    << { c8.[       a16]  b8.[       gs16]  a8[ b]      c[ cs]    } \\
-       { g16[ e f8] ~     f16[ d e8] ~      e8.[ gs!16] a8.[ g16] } >> | % 36
+    <<
+      { c8.[       a16]  b8.[       gs16]  a8[ b]      c[ cs]    } \\
+      { g16[ e f8] ~     f16[ d e8] ~      e8.[ gs!16] a8.[ g16] }
+    >> | % 36
 
-    << { ds'8[   e]    ds[ e]   fs8. [     b16]  a8.[        c16] } \\
-       { fs,,!8[ b] ~  b[  cs]  ds!16[ b a g]    fs16[ a c8] ~    } >> | % 37
+    <<
+      { ds'8[   e]    ds[ e]   fs8. [     b16]  a8.[        c16] } \\
+      { fs,,!8[ b] ~  b[  cs]  ds!16[ b a g]    fs16[ a c8] ~    }
+    >> | % 37
 
-    << { d8.[     fs16]  e8.[      g16]  as,8.[    c!16]  b8.[         ds16] } \\
-       { c16[ c b a]     g[ b e,8] ~     e16[ g fs e]     ds16[ fs a8] ~     } >> | % 38
+    <<
+      { d8.[     fs16]  e8.[      g16]  as,8.[    c!16]  b8.[         ds16] } \\
+      { c16[ c b a]     g[ b e,8] ~     e16[ g fs e]     ds16[ fs a8] ~     }
+    >> | % 38
 
-    << { e'8      r      fs     r      g4 ~         g16[ d fs8] } \\
-       { a,16[ fs g e']  a,[ e' b ds]  e,[ e' d c]  b4 ~        } >> | % 39
+    <<
+      { e'8      r      fs     r      g4 ~         g16[ d fs8] } \\
+      { a,16[ fs g e']  a,[ e' b ds]  e,[ e' d c]  b4 ~        }
+    >> | % 39
 
-    << { fs'16[ f e d]  c4 ~        c16[ c b a]  gs16[ b   d8] ~ } \\
-       { b4 ~           b16 e, a8 ~ a      r     r         r16 f } >> | % 40
+    <<
+      { fs'16[ f e d]  c4 ~        c16[ c b a]  gs16[ b   d8] ~ } \\
+      { b4 ~           b16 e, a8 ~ a      r     r         r16 f }
+    >> | % 40
 
-    << { d'16[ b c a']  d,[ a' d, gs]  a,[ ds e8] ~     e16[ ds e8] ~     } \\
-       { e,8[    c'] ~  c[     b]      a8.[       c16]  fs,8.[      g!16] } >> | % 41
+    <<
+      { d'16[ b c a']  d,[ a' d, gs]  a,[ ds e8] ~     e16[ ds e8] ~     } \\
+      { e,8[    c'] ~  c[     b]      a8.[       c16]  fs,8.[      g!16] }
+    >> | % 41
 
-    << { e'32[ ds cs16 ds32 cs b16]  b'32[ a g16 a32 g fs16]  g8.[          g16]  cs,!8.[     d16] } \\
-       { a8	  r		     r4			      r16 as16[ b8] ~     b16[ as b8] ~    } >> | % 42
+    <<
+      { e'32[ ds cs16 ds32 cs b16]  b'32[ a g16 a32 g fs16]  g8.[          g16]  cs,!8.[     d16] } \\
+      { a8	  r		     r4			      r16 as16[ b8] ~     b16[ as b8] ~    }
+    >> | % 42
 
-    << { e8 	       r	      r4			  r8      r16   e  c'!8.[      a!16] } \\
-       { b,32[ as gs16 as32 gs fs16]  fs'32[ e ds16 e32 ds cs16]  ds16[ b \tiePosition #2.5
-									  g'!8] ~  g16[ e fs8] ~     } >> | % 43
+    <<
+      { e8 	       r	      r4			  r8      r16   e  c'!8.[      a!16] } \\
+      {
+        b,32[ as gs16 as32 gs fs16]  fs'32[ e ds16 e32 ds cs16]  ds16[ b \tiePosition #2.5
+        g'!8] ~  g16[ e fs8] ~
+      }
+    >> | % 43
 
-    << { b8.[         g16]  a8.[          fs16]  g4 ~  		      g16[ fs32 e fs g a16] } \\
-       { fs16[ ds e8] ~     e16[ cs ds!8]        e16[ d32 c b c d16]  c4 		    } >> | % 44
+    <<
+      { b8.[         g16]  a8.[          fs16]  g4 ~  		      g16[ fs32 e fs g a16] } \\
+      { fs16[ ds e8] ~     e16[ cs ds!8]        e16[ d32 c b c d16]  c4 		    }
+    >> | % 44
 
-    << { ds16[ b' a   g]  fs[ a c8] ~     c16[ c, b a]     g[ b e8] ~    } \\
-       { r8       r16 b   a8.[      c16]  ds,8.[    fs16]  e8.[     g16] } >> | %45
+    <<
+      { ds16[ b' a   g]  fs[ a c8] ~     c16[ c, b a]     g[ b e8] ~    } \\
+      { r8       r16 b   a8.[      c16]  ds,8.[    fs16]  e8.[     g16] }
+    >> | %45
 
-    << { e'16[ g, fs e]     ds[ fs a!8] ~       a16[ fs g e']  a,[ e' a, ds] } \\
-       { as,8.[      c!16]  b8.[        ds!16]  e8      r      fs     r      } >> | % 46
+    <<
+      { e'16[ g, fs e]     ds[ fs a!8] ~       a16[ fs g e']  a,[ e' a, ds] } \\
+      { as,8.[      c!16]  b8.[        ds!16]  e8      r      fs     r      }
+    >> | % 46
 
-    << { e'16[ c b a]  g[  b \tieDown e,8] ~  \tieUp \tiePosition #-3 e4 ~  	       	   \tieDown e4 ~	   } \\
-       { g4            s4					      e16[ cs8.] ~     \hShift #-.5 cs8		   } \\
-       { s4	       s16 \sd  b'8. ~		     \hShift #-.5 \su b8[        bf] ~ \hShift #-.5 bf16[ g cs8] ~ } \\
-       { s4	       s4	      				      s4			    s 16  g8. ~    } >> | % 47
+    <<
+      { e'16[ c b a]  g[  b \tieDown e,8] ~  \tieUp \tiePosition #-3 e4 ~  	       	   \tieDown e4 ~	   } \\
+      { g4            s4					      e16[ cs8.] ~     \hShift #-.5 cs8		   } \\
+      { s4	       s16 \sd  b'8. ~		     \hShift #-.5 \su b8[        bf] ~ \hShift #-.5 bf16[ g cs8] ~ } \\
+      { s4	       s4	      				      s4			    s 16  g8. ~    }
+    >> | % 47
 
-    << {	 \sd e  16	    } \\
-       {		    	    } \\
-       { \hShift #-1 cs'16[ bf a g] } \\
-       { \hShift #-1 g  16	    } >>
+    <<
+      {	 \sd e  16	    } \\
+      {		    	    } \\
+      { \hShift #-1 cs'16[ bf a g] } \\
+      { \hShift #-1 g  16	    }
+    >>
 
-    << { f16[    a d,8] ~   		 d4 ~             \tieDown     d4 ~          	     } \\
-       { s4		    		 d16[ b!8.] ~     \hShift #-.5 b4                    } \\
-       { s16 \sd a'8. ~ \su \hShift #-.5 a8[       af] ~  \hShift #-.5 af16[ 	    f! b8] ~ } \\
-       { s4		    		 s4		  	       s16   \tieUp f8. ~    } >> | % 48
+    <<
+      { f16[    a d,8] ~   		 d4 ~             \tieDown     d4 ~          	     } \\
+      { s4		    		 d16[ b!8.] ~     \hShift #-.5 b4                    } \\
+      { s16 \sd a'8. ~ \su \hShift #-.5 a8[       af] ~  \hShift #-.5 af16[ 	    f! b8] ~ } \\
+      { s4		    		 s4		  	       s16   \tieUp f8. ~    }
+    >> | % 48
 
-    << { \sd d8[      c]   } \\
-       { 	    	   } \\
-       {     b'16[ gs a e] } \\
-       {     f8	    	   } >> 
+    <<
+      { \sd d8[      c]   } \\
+      { 	    	   } \\
+      {     b'16[ gs a e] } \\
+      {     f8	    	   }
+    >>
 
-    << { fs8.[         ds16]  c'8.[       a16]  b8.[                          gs!16] } \\
-       { r16 a,16[ b8] ~      b16[ gs a8] ~     a16[ \bc \su d,! \tc \sd d'8] ~      } >> | % 49
+    <<
+      { fs8.[         ds16]  c'8.[       a16]  b8.[                          gs!16] } \\
+      { r16 a,16[ b8] ~      b16[ gs a8] ~     a16[ \bc \su d,! \tc \sd d'8] ~      }
+    >> | % 49
 
-    << { f'8.[      ds16]  e8.[       a,16]  g!8		     r       fs!     r    } \\
-       { d16[ b c8] ~      c16[ a b8] ~      b16[ \bc \su e, \tc \sd e'8] ~  e16[ cs ds8] } >> | % 50
+    <<
+      { f'8.[      ds16]  e8.[       a,16]  g!8		     r       fs!     r    } \\
+      { d16[ b c8] ~      c16[ a b8] ~      b16[ \bc \su e, \tc \sd e'8] ~  e16[ cs ds8] }
+    >> | % 50
 
-    << { e8[         f] ~  		   f16[b, b'8] ~  b16[ gs a8] ~  		  a16[ gs! d'8] ~ } \\
-       { e,16[ d!8.] ~    \tiePosition #-8 d4 ~  	  d8[     c]	 \tiePosition #-6 f!4 ~	          } \\
-       { s4		   		   s8 f!8 ~	  f[	  e]	 		  s8	  b'      } \\
-       { s4		 		   s4		  s4		 		  s16  gs8. ~     } >> | % 51
+    <<
+      { e8[         f] ~  		   f16[b, b'8] ~  b16[ gs a8] ~  		  a16[ gs! d'8] ~ } \\
+      { e,16[ d!8.] ~    \tiePosition #-8 d4 ~  	  d8[     c]	 \tiePosition #-6 f!4 ~	          } \\
+      { s4		   		   s8 f!8 ~	  f[	  e]	 		  s8	  b'      } \\
+      { s4		 		   s4		  s4		 		  s16  gs8. ~     }
+    >> | % 51
 
-    << { \hShift #-.25 	  d'16[ b c8] ~   	c16[ fs, ds'8]  } \\
-       { \hShift #1  	  f,8[ e]	    	s16  fs8.	} \\
-       { 		    	          	  		} \\
-       { \hShift #.25 \su gs8[ a] ~  \sd \tieUp a8[	~    a]	} >>  r16 e'32[ b gs16 e32 ds]  e16[ gs32 b e8] | % 52
+    <<
+      { \hShift #-.25 	  d'16[ b c8] ~   	c16[ fs, ds'8]  } \\
+      { \hShift #1  	  f,8[ e]	    	s16  fs8.	} \\
+      { 		    	          	  		} \\
+      { \hShift #.25 \su gs8[ a] ~  \sd \tieUp a8[	~    a]	}
+    >>  r16 e'32[ b gs16 e32 ds]  e16[ gs32 b e8] | % 52
   }
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
@@ -302,21 +398,29 @@ lower =
 
     as,8.[ c!16]  b,8.[ ds16]  e8 r  fs r | % 26
 
-    << { s1							 } \\
-       { g16[ c' b a]  g[ b e8] ~  e16[ cs d8] ~  d16[ fs b,8] ~ } >>| % 27
+    <<
+      { s1							 } \\
+      { g16[ c' b a]  g[ b e8] ~  e16[ cs d8] ~  d16[ fs b,8] ~ }
+    >>| % 27
 
-    << { es8.[           g!16]  fs8.[         as16]  b8     r     s4 	       } \\
-       { b,16[ gs, as,8] ~      as,16[ cs e!8] ~      e16[ c d b]  e[ b fs as!] } >> | % 28
+    <<
+      { es8.[           g!16]  fs8.[         as16]  b8     r     s4 	       } \\
+      { b,16[ gs, as,8] ~      as,16[ cs e!8] ~      e16[ c d b]  e[ b fs as!] }
+    >> | % 28
 
     b4 ~  b16[ a! gs fs]  e8.[ d16]  c8.[ \prall b,16] | % 29
 
     a,8[ a] ~  a16[ g! fs! e]  d8.[ c16]  b,8.[ a,16] | % 30
 
-    << { b8[      g] ~  g[   fs]  ~  fs[      b]   ~  b[       g]   ~ } \\
-       { g,16[ b, e d]  c[ e a,8] ~  a,16[ fs, g,8] ~  g,16[ b, e,8] ~ } >> | % 31
+    <<
+      { b8[      g] ~  g[   fs]  ~  fs[      b]   ~  b[       g]   ~ } \\
+      { g,16[ b, e d]  c[ e a,8] ~  a,16[ fs, g,8] ~  g,16[ b, e,8] ~ }
+    >> | % 31
 
-    << { g8[       fs]   ~  fs        r        s2 			     } \\
-       { e,16[ cs, ds,8] ~  ds,16[ fs, a,8] ~  a,16[ fs, g, e]  a,[ e b, ds] } >> | % 32
+    <<
+      { g8[       fs]   ~  fs        r        s2 			     } \\
+      { e,16[ cs, ds,8] ~  ds,16[ fs, a,8] ~  a,16[ fs, g, e]  a,[ e b, ds] }
+    >> | % 32
 
     e8.[ g16]  fs8.[ b16]  e8.[ a16]  cs16[ e a, cs] | % 33
 
@@ -365,22 +469,22 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  
-  \layout 
+
+  \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"

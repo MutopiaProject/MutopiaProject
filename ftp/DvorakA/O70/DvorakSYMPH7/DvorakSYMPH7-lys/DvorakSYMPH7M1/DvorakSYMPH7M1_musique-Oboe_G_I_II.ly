@@ -224,14 +224,16 @@ SgMaOboeI = \relative c' {
   \mark \default    % Mark J - mesure 186
 
   \set Staff.soloText = #""
-  <<{
-    g2.
+  <<
+    {
+      g2.
     }
     {
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 -\tweak #'outside-staff-priority #500 \aIIP ^\markup {\tiny \natural} \startTrillSpan
       s s8 s16 s32 s64 \stopTrillSpan
-  }>>
+    }
+  >>
   \set Staff.soloText = #"1."
   \set Staff.aDueText = #""
   r8 g ( g, ) g' ( g, ) r
@@ -657,8 +659,8 @@ SgMaOboeII = \relative c' {
   f16 f ( ees8. ) ees16 ( d8. ) d16 ( cis8 )
   \override Score.FootnoteItem #'annotation-line = ##f
   d4.->  \ff
-    ^\footnote \markup {"(9)"} #'(0 . 1)
-    \markup { \italic "9 - Slur missing on our reference edition, but present in N. Simrock 1885"} ( bes'-> ~ )
+  ^\footnote \markup {"(9)"} #'(0 . 1)
+  \markup { \italic "9 - Slur missing on our reference edition, but present in N. Simrock 1885"} ( bes'-> ~ )
   bes8 a-. g-. f-. f-. f-.
   ees \aII \aIIP ( d cis ) d-. d-. cis!-.
   d-. cis-. d-. cis-. \> d-. cis-. \!
@@ -706,4 +708,3 @@ voiceSgMaOboeIAII = \new Voice {
   \clef treble
   \partcombine \SgMaOboeI \SgMaOboeII
 }
-

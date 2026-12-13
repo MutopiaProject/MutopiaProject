@@ -1,29 +1,29 @@
 % -*- mode: LilyPond ; coding: utf-8 -*-
 
 \version "2.6.4.3"
-\include "italiano.ly" 
+\include "italiano.ly"
 
 %% Version 3
 
 \header{
-    title = \markup {\center-align { "FUGUES, ET CAPRICES," "À QUATRE PARTIES" "mises en partition pour l'orgue" "dédiés aux amateurs de la Musique" " "} }
-    subtitle = \markup \huge {FUGUE 4\small\raise #0.8 {ME}}
-    piece = "" 
-    instrument = \markup {\center-align { "Orgue - Organ" " " " "}}
-    composer = "François Roberday (1624-1680)"
-    license = "CC-BY-SA-4.0"
-    source = "Archives des maîtres de l'orgue, vol.3, 1901, Alexandre Guilmant"
-    opus = ""
-    lastupdated = "2006-02-17"
-    enteredby = "Gérard Gréco"
-    maintainer = "Gérard Gréco"
-    mutopiatitle = "Fugue 4me"
-    mutopiacomposer = "RoberdayF"
-    mutopiainstrument = "Organ"
-    style="Baroque"
-    
-    footer = "Mutopia-2006/02/24-375"
-    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
+  title = \markup {\center-align { "FUGUES, ET CAPRICES," "À QUATRE PARTIES" "mises en partition pour l'orgue" "dédiés aux amateurs de la Musique" " "} }
+  subtitle = \markup \huge {FUGUE 4\small\raise #0.8 {ME}}
+  piece = ""
+  instrument = \markup {\center-align { "Orgue - Organ" " " " "}}
+  composer = "François Roberday (1624-1680)"
+  license = "CC-BY-SA-4.0"
+  source = "Archives des maîtres de l'orgue, vol.3, 1901, Alexandre Guilmant"
+  opus = ""
+  lastupdated = "2006-02-17"
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
+  mutopiatitle = "Fugue 4me"
+  mutopiacomposer = "RoberdayF"
+  mutopiainstrument = "Organ"
+  style="Baroque"
+
+  footer = "Mutopia-2006/02/24-375"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
 }
 
 soprano = \relative do' {
@@ -39,9 +39,9 @@ soprano = \relative do' {
   % 5 :
   si'1\rest si2\rest \stemUp \tieUp do2
   sol la1 si2
-  do mi, sol la 
+  do mi, sol la
   sol fa mi fa~
-  fa mi la sol 
+  fa mi la sol
   % 10 :
   sol1 sol
   sol la4 do si la
@@ -60,57 +60,57 @@ soprano = \relative do' {
   % --- Passage en ternaire.
   \once \override Score.MetronomeMark #'transparent = ##t \tempo 4 = 225
   \time 3/2
-  sol1. 
+  sol1.
   re1 sol2 ~
-  sol1 la2 
+  sol1 la2
   % 25 :
   si2 do1 ~
-  do2 re1 ~ 
+  do2 re1 ~
   re2 do1
   si2 fa'2\rest fa2\rest
   \override MultiMeasureRest #'staff-position = #4 R1.
   % 30 :
-  R1. 
   R1.
-  R1. 
+  R1.
+  R1.
   fa2\rest fa2\rest do2
   sol1 la2 ~
   % 35 :
   la2 si1
-  do2 mi,1 
+  do2 mi,1
   sol2 la1~
-  la2 sol2 fa2 
+  la2 sol2 fa2
   mi1 fa2 ~
   % 40 :
   fa2 mi1
-  la2 sol1 
-  sol1. 
+  la2 sol1
+  sol1.
   sol1. ~
-  sol1. 
+  sol1.
   % 45 :
-  la1. 
-  si2 do1 
-  la1 sol2 
-  sol1 re'2 
+  la1.
+  si2 do1
+  la1 sol2
+  sol1 re'2
   do1.
   % 50 :
   re2 mi2 do2
   la2 sol2 fa2
-  mi2 do'1 
+  mi2 do'1
   si1 la2
-  sol1. 
+  sol1.
   % 55 :
   R1.
-  sol'1. 
+  sol'1.
   do,1 re2 ~
-  re2 mi1 
+  re2 mi1
   fa1 la,2
   % 60 :
-  do2 si2 la2 
-  sol1. 
-  sol1. 
+  do2 si2 la2
+  sol1.
+  sol1.
   sol2 fa1
-  sol1. 
+  sol1.
   % 65 :
   la1.
 }
@@ -153,31 +153,31 @@ alto = \relative do' {
   fa2 mi1
   fa2 mi2 re2
   mi1.
-  r2 sol1 
+  r2 sol1
   do,1 re2 ~
   % 30 :
-  re2 mi1 
+  re2 mi1
   fa1 la,2
-  do1 re2 
+  do1 re2
   mi2 fa1 ~
   fa2 mi1 ~
   % 35 :
   mi2 re1
-  do1. 
+  do1.
   do2 si2 la2
   si2 mi2 re2 ~
   re2 do1
   % 40 :
-  re2 mi1 
+  re2 mi1
   fa2 mi2 re2
-  mi1. 
+  mi1.
   re1 re2
-  mi1. 
+  mi1.
   % 45 :
   fa1. ~
   fa2 mi2 do2 ~
   do2 re2 mi2
-  re1. 
+  re1.
   r2 do1
   % 50 :
   sol1 la2 ~
@@ -187,14 +187,14 @@ alto = \relative do' {
   fa2 mi1
   % 55 :
   fa2 mi2 re2
-  do1. 
+  do1.
   do2 fa1~
   fa2 mi2 sol2
   la1 fa2
   % 60 :
   mi2 fa1
   mi1 fa2
-  re1. 
+  re1.
   mi2 fa1 ~
   fa1 mi2 ~
   % 65 :
@@ -232,36 +232,36 @@ tenor = \relative do' {
   do2 si1 la2
   si2 do1 si4 la
   % --- Passage en ternaire.
-  si2 sol2 do2 
+  si2 sol2 do2
   \override MultiMeasureRest #'staff-position = #7 R1.
-  la2\rest do1 
+  la2\rest do1
   % 25 :
   sol1 la2 ~
-  la2 si1 
+  la2 si1
   do1 mi,2
-  sol2 fa2 mi2 
-  la2 sol2 fa2 
+  sol2 fa2 mi2
+  la2 sol2 fa2
   % 30 :
-  sol1 do,2 
+  sol1 do,2
   re2 fa1
-  mi2 la1 
+  mi2 la1
   sol2 la1
   si2 do1
   % 35 :
-  fa,2 mi2 re2 
-  la'1 sol2 
+  fa,2 mi2 re2
+  la'1 sol2
   mi2 fad1
-  sol1. 
+  sol1.
   sol2 la1
   % 40 :
-  si2 do2 do2 ~ 
+  si2 do2 do2 ~
   do2 re1 ~
   re2 do1 ~
   do2 si1
-  la2\rest la2\rest sol2 
+  la2\rest la2\rest sol2
   % 45 :
   do,1 re2 ~
-  re2 mi1 
+  re2 mi1
   fa1 mi2
   sol1.
   sol1 fa2 ~
@@ -269,8 +269,8 @@ tenor = \relative do' {
   fa2 mi1
   fa1.
   sol1.
-  sol1. 
-  sol1 la2 ~ 
+  sol1.
+  sol1 la2 ~
   % 55 :
   la2 sib1 ~
   sib2 la2 sol2
@@ -281,8 +281,8 @@ tenor = \relative do' {
   do2 re1 ~
   re2 do1 ~
   do1 si2 ~
-  si2 la1 
-  si2 do1 ~ 
+  si2 la1
+  si2 do1 ~
   % 65 :
   do2 si2 la2
 }
@@ -318,55 +318,55 @@ basse = \relative do {
   sol'1 do,2 re2 ~
   re2 mi2 fa1
   % --- Passage en ternaire.
-  fa1 mi2 
+  fa1 mi2
   sol1.
-  do,1. 
+  do,1.
   % 25 :
   \override MultiMeasureRest #'staff-position = #-2 R1.
-  R1. 
   R1.
-  \override MultiMeasureRest #'staff-position = #-4 R1. 
+  R1.
+  \override MultiMeasureRest #'staff-position = #-4 R1.
   R1.
   % 30 :
-  R1. 
   R1.
-  R1. 
+  R1.
+  R1.
   \override MultiMeasureRest #'staff-position = #-2 R1.
-  R1. 
+  R1.
   % 35 :
   \once \override MultiMeasureRest #'staff-position = #-4 R1.
-  R1. 
+  R1.
   \once \override MultiMeasureRest #'staff-position = #-4 R1.
-  R1. 
+  R1.
   do1.
   % 40 :
   sol1 la2 ~
   la2 si1
-  do1 mi,2 
+  do1 mi,2
   sol1.
-  do2 sib1 
+  do2 sib1
   % 45 :
   la2 sol2 fa2
   sol1 la2 ~
   la2 si2 do2 ~
-  do2 si1 
+  do2 si1
   mi1 la,2
   % 50 :
-  si2 do1 
+  si2 do1
   re1.
   mi1. ~
   mi2 re2 do2
-  si2 do1 
+  si2 do1
   % 55 :
   re1.
-  mi1. 
+  mi1.
   fa1.
-  sol1. 
+  sol1.
   fa1.
   % 60 :
   la2 re,2\rest re2\rest
   R1.
-  si2\rest sol'1 
+  si2\rest sol'1
   do,1 re2 ~
   re2 mi1
   % 65 :
@@ -411,33 +411,33 @@ sopranoCaprice = \relative do'' {
   % 25 :
   sol1 la2 sol
   \time 4/4
-  sol2 do4 sol4 
+  sol2 do4 sol4
   la2 si4 do4
-  mi,4 sol4 ~ sol8 [ mi8 ] do'4 
+  mi,4 sol4 ~ sol8 [ mi8 ] do'4
   % 30 :
   si4 mi2 la,4
-  si4 do4 ~ do2 
+  si4 do4 ~ do2
   sol2 ~ sol8 [ la8 ] si4
   do4 la4 sol2 ~
   sol2 si4\rest sol
   % 35 :
-  do, re2 mi4 
+  do, re2 mi4
   fa4 mi4 sol4 fa8 [ mi8 ]
-  fa2. mi8 [ re8 ] 
-  mi4 fa'4\rest fa2\rest 
-  \override MultiMeasureRest #'staff-position = #4 R1 
+  fa2. mi8 [ re8 ]
+  mi4 fa'4\rest fa2\rest
+  \override MultiMeasureRest #'staff-position = #4 R1
   % 40 :
   R1
-  fa4\rest do4 sol2 
+  fa4\rest do4 sol2
   la4 si4 do4 mi,4
-  sol4 re'4 mi4 si8 [ la8 ] 
+  sol4 re'4 mi4 si8 [ la8 ]
   si4 do2 la4
   % 45 :
-  re,4 mi8 [ fa8 ] sol4 la8 [ si8 ] 
-  do4 la4 si4 do4 
-  la4 sol4 ~ sol8 la4 la8 
+  re,4 mi8 [ fa8 ] sol4 la8 [ si8 ]
+  do4 la4 si4 do4
+  la4 sol4 ~ sol8 la4 la8
   sol2. fa4 ~
-  fa mi4 re2 
+  fa mi4 re2
   \override Script #'padding = # 0.8 mi1^\fermata
 }
 altoCaprice = \relative do' {
@@ -465,8 +465,8 @@ altoCaprice = \relative do' {
   R\breve
   \override MultiMeasureRest #'staff-position = #-6 R\breve
   R\breve
-  r1 mi2\rest sol2  
-  do,2 re1 mi2 
+  r1 mi2\rest sol2
+  do,2 re1 mi2
   % 20 :
   fa2 la,2 do2 fa2 ~
   fa2 mi2 re1
@@ -476,33 +476,33 @@ altoCaprice = \relative do' {
   % 25 :
   fa2 mi2 re1
   % --- passage en 4/4
-  mi2 mi2\rest 
+  mi2 mi2\rest
   \override MultiMeasureRest #'staff-position = #-4 R1
   \override MultiMeasureRest #'staff-position = #-6 R1
   si4\rest sol'4 do,4 re4 ~
   % 30 :
-  re4 mi4 fa4 la,4 
+  re4 mi4 fa4 la,4
   do4. re8 mi4 re4
-  do2 re4 mi4 ~ 
-  mi4 do2 si4 
-  do4 fa,4\rest fa2\rest 
+  do2 re4 mi4 ~
+  mi4 do2 si4
+  do4 fa,4\rest fa2\rest
   % 35 :
   fa4\rest do'4 sol4 la4 ~
-  la4 si4 do4 si4 
-  do4 mi4 do'4 la4 
+  la4 si4 do4 si4
+  do4 mi4 do'4 la4
   sib4. do8 la4 sol
   re2. do4
   % 40 :
-  do2 re4 mi4 
+  do2 re4 mi4
   R1
   si4\rest sol'4 do,4 re4 ~
   re4 mi4 fa4. la,8
-  si4 do8 [ re8 ] mi4 fa4 
+  si4 do8 [ re8 ] mi4 fa4
   % 45 :
-  mi4 fa2 mi4 
+  mi4 fa2 mi4
   fa4 mi8 [ re8 ] mi4 fa4 ~
   fa mi2 re4 ~
-  re do2 si4 
+  re do2 si4
   do1
 }
 
@@ -516,7 +516,7 @@ tenorCaprice = \relative do' {
   fa2 mi4 re mi2 do
   si do do1~
   %  5 :
-  do2 re2 la1 
+  do2 re2 la1
   R\breve
   r2 r4 mi'4 la,2. si4
   do4 re4 mi2. mi,4 fa2 ~
@@ -537,12 +537,12 @@ tenorCaprice = \relative do' {
   do,2 fa2 mi2 re4 do4
   si2 do2 si'1\rest
   \override MultiMeasureRest #'staff-position = #2 R\breve
-  la2\rest r4 si4 mi,2. fad4 
+  la2\rest r4 si4 mi,2. fad4
   sol4 la4 si2 do2 si4 la4
   % 25 :
   si2 do1 si2
   % --- Passage en 4/4
-  do2 la2\rest 
+  do2 la2\rest
   la4\rest do4 sol4 la4 ~
   la4 si4 do4 mi,4
   sol4 do4 la4 fa4
@@ -551,24 +551,24 @@ tenorCaprice = \relative do' {
   fa4 mi4 sol2 ~
   sol4 fa2 mi4 ~
   mi2 re4 mi'4\rest
-  \override MultiMeasureRest #'staff-position = #11 R1 
+  \override MultiMeasureRest #'staff-position = #11 R1
   % 35 :
   \override MultiMeasureRest #'staff-position = #7 R1
-  R1 
+  R1
   r4 sol,4 do,4 re4 ~
-  re4 mi4 fa4 mi8 [ fa8 ] 
+  re4 mi4 fa4 mi8 [ fa8 ]
   sol2 sol2
   % 40 :
-  la2 si4 do4 
+  la2 si4 do4
   fa,2 mi2
   re2 sol4 fa4
   sol2 la4 fa4 ~
   fa mi4 ~ mi8 [ re8 ] re4
   % 45 :
   do4 do'8\rest do8 sol4 la4 ~
-  la4 si4 do4 la4 
+  la4 si4 do4 la4
   si4 do4 la2
-  sol1 
+  sol1
   \override Script #'padding = # 1 sol1^\fermata
 }
 
@@ -591,7 +591,7 @@ basseCaprice = \relative do {
   % 10 :
   si2\rest mi2 la2 sol2 ~
   sol2 fa2 mi2 do'2
-  la2 mi2 la2 fa2 
+  la2 mi2 la2 fa2
   sol1 fa1
   si,2\rest la'2 re,2. mi4
   % 15 :
@@ -609,18 +609,18 @@ basseCaprice = \relative do {
   % 25 :
   re2 mi2 fa2 sol2
   % --- Passage en 4/4
-  do,1 
+  do,1
   \override MultiMeasureRest #'staff-position = #-2 R1
-  R1 
+  R1
   R1
   % 30 :
-  R1 
+  R1
   sol2\rest do4 sol4
-  la2 si4 do4 
+  la2 si4 do4
   mi,2 sol4 sol'4
-  la4 fa4 sib4 la8 [ sol8] 
+  la4 fa4 sib4 la8 [ sol8]
   % 35 :
-  la2 mi4 do4 
+  la2 mi4 do4
   re2 mi4 sol4
   do,4. sib8 la4 fa4
   sol2 la4 do4 ~
@@ -630,51 +630,51 @@ basseCaprice = \relative do {
   mi4 re2 do4 ~
   do4 si4 mi4 fa4 ~
   fa4 mi4 la,4. fa8
-  sol1 
+  sol1
   % 45 :
   do2 sol2\rest
   sol4\rest sol'4 do,4 re4 ~
   re4 mi4 fa2
-  si,4 do4 sol2 
+  si,4 do4 sol2
   \override Script #'padding = # 0.8 do1_\fermata
 }
-	    
+
 \book {
 
   \score {
     \context PianoStaff <<
       \context Staff = "dessus" <<
-	\clef violin
-	\set Staff.midiInstrument = "Church organ"
-	\context Voice = "soprano" {\voiceOne \soprano}
-	\context Voice = "alto" {\voiceTwo \alto}
+        \clef violin
+        \set Staff.midiInstrument = "Church organ"
+        \context Voice = "soprano" {\voiceOne \soprano}
+        \context Voice = "alto" {\voiceTwo \alto}
       >>
       \context Staff = "basse" <<
-	\clef bass
-	\set Staff.midiInstrument = "Church organ"
-	\context Voice = "tenor" {\voiceOne \tenor} 
-	\context Voice = "basse" {\voiceTwo \basse}
+        \clef bass
+        \set Staff.midiInstrument = "Church organ"
+        \context Voice = "tenor" {\voiceOne \tenor}
+        \context Voice = "basse" {\voiceTwo \basse}
       >>
     >>
     \layout {}
-    \midi { \tempo 4 = 150} 
+    \midi { \tempo 4 = 150}
   }
-	    
+
   \markup {\fontsize #3.5 "FUGUE, REVERS ET 2 AUTRES SUJETS."}
 
-   \score {
+  \score {
     \context PianoStaff <<
       \context Staff = "dessus" <<
-	\clef violin
-	\set Staff.midiInstrument = "Church organ"
-	\context Voice = "soprano" {\voiceOne \sopranoCaprice}
-	\context Voice = "alto" {\voiceTwo \altoCaprice}
+        \clef violin
+        \set Staff.midiInstrument = "Church organ"
+        \context Voice = "soprano" {\voiceOne \sopranoCaprice}
+        \context Voice = "alto" {\voiceTwo \altoCaprice}
       >>
       \context Staff = "basse" <<
-	\clef bass
-	\set Staff.midiInstrument = "Church organ"
-	\context Voice = "tenor" {\voiceOne \tenorCaprice} 
-	\context Voice = "basse" {\voiceTwo \basseCaprice}
+        \clef bass
+        \set Staff.midiInstrument = "Church organ"
+        \context Voice = "tenor" {\voiceOne \tenorCaprice}
+        \context Voice = "basse" {\voiceTwo \basseCaprice}
       >>
     >>
     \layout {}

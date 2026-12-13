@@ -24,7 +24,7 @@ f'16[ d' f' bes' bes'8] |
 ees'16[ c' ees' bes' bes'8] | %25
 d'16[ bes d' f' aes' f'] |
 g'[ ees' f' d' ees' c' |
-    d'] bes ees' d' ees' d' |
+d'] bes ees' d' ees' d' |
 ees'4 r8 |
 r16 ees' f' g' aes' f' | %30
 g'8. a'16 bes'8 ~ |
@@ -86,6 +86,6 @@ g'16[ d' g' bes' bes'8] |
 a'16[ d' a' c'' c''8] |
 bes'16[ g' c'' a' d'' bes'] |
 ees''[ d'' c'' bes' a'  g' |
-       d'8.^\fermata] a'16 bes'8 | %90
+d'8.^\fermata] a'16 bes'8 | %90
 a'16[ g'] fis'4 |
 g'4.

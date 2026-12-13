@@ -450,7 +450,7 @@
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Non, je ne veux ni prose ni vers.
-     }
+  }
 }
 \markup \column {
   \personnage "Maître de philosophie."
@@ -517,8 +517,10 @@
     Par ma foi ! Il y a plus de quarante ans que je dis de
     la prose sans que j'en susse rien, et je vous suis le
     plus obligé du monde de m'avoir appris cela. Je voudrais
-    donc lui mettre dans un billet : \italic { Belle marquise,
-    vos beaux yeux me font mourir d'amour } ; mais je voudrais
+    donc lui mettre dans un billet : \italic {
+      Belle marquise,
+      vos beaux yeux me font mourir d'amour
+    } ; mais je voudrais
     que cela fût mis d'une manière galante, que cela
     fût tourné gentiment.
   }
@@ -535,8 +537,10 @@
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Non, non, non, je ne veux point tout cela ; je ne
-    veux que ce que je vous ai dit : \italic { Belle marquise, vos
-    beaux yeux me font mourir d'amour. }
+    veux que ce que je vous ai dit : \italic {
+      Belle marquise, vos
+      beaux yeux me font mourir d'amour.
+    }
   }
 }
 \markup \column {
@@ -558,13 +562,23 @@
   \personnage "Maître de philosophie."
   \texte \justify {
     On les peut mettre premièrement comme vous avez
-    dit : \italic { Belle marquise, vos beaux yeux me font mourir
-    d'amour. } Ou bien : \italic { D'amour mourir me font, belle
-    marquise, vos beaux yeux. } Ou bien : \italic { Vos yeux beaux
-    d'amour me font, belle marquise, mourir. } Ou bien :
-    \italic { Mourir vos beaux yeux, belle marquise, d'amour me
-    font. } Ou bien : \italic { me font vos yeux beaux mourir, belle
-    marquise, d'amour. }
+    dit : \italic {
+      Belle marquise, vos beaux yeux me font mourir
+      d'amour.
+    } Ou bien : \italic {
+      D'amour mourir me font, belle
+      marquise, vos beaux yeux.
+    } Ou bien : \italic {
+      Vos yeux beaux
+      d'amour me font, belle marquise, mourir.
+    } Ou bien :
+    \italic {
+      Mourir vos beaux yeux, belle marquise, d'amour me
+      font.
+    } Ou bien : \italic {
+      me font vos yeux beaux mourir, belle
+      marquise, d'amour.
+    }
   }
 }
 \markup \column {
@@ -576,8 +590,10 @@
 \markup \column {
   \personnage "Maître de philosophie."
   \texte \justify {
-    Celle que vous avez dite : \italic { Belle marquise, vos beaux
-    yeux me font mourir d'amour. }
+    Celle que vous avez dite : \italic {
+      Belle marquise, vos beaux
+      yeux me font mourir d'amour.
+    }
   }
 }
 \markup \column {
@@ -623,7 +639,7 @@
 \markup \column {
   \scene "SCENE V."
   \scenePersonnages \justify {
-    Maître tailleur, Garçon tailleur portant l'habit de M. Jourdain, 
+    Maître tailleur, Garçon tailleur portant l'habit de M. Jourdain,
     Monsieur Jourdain, Laquais.
   }
   \vspace #1

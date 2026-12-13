@@ -17,4 +17,4 @@ mib''2 mib''4 do''2 re''4 |
 sib'2 sib'4 mib''4 do''4. sib'16 do''16 |
 re''2 re''4 r4 re''4 fa''4 |
 sib'2 sib'4 mib''4 do''4. sib'16 do''16 |
-re''2 re''4 
+re''2 re''4

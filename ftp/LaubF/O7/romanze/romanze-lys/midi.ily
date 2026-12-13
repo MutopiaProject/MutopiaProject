@@ -2,5 +2,5 @@
 \include "header.ily"
 
 \midi {
-	\tempo 4 = 80
+  \tempo 4 = 80
 }

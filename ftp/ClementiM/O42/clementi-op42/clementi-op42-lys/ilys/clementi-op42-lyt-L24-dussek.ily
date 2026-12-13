@@ -4,14 +4,14 @@
 % LESSON XXIV.  Andantino, ma Moderato e con espressione, by Dussek.
 
 \score {
-	  \new PianoStaff
-	  <<
-		    \new Staff = "upper" \with {\consists "Span_arpeggio_engraver"}
-		    \LessonXXIVUpper  
-		    \new Staff = "lower"
-		     \LessonXXIVLower 
-	  >>
-	  \layout { 
-	    system-count = #6
-	  }
+  \new PianoStaff
+  <<
+    \new Staff = "upper" \with {\consists "Span_arpeggio_engraver"}
+    \LessonXXIVUpper
+    \new Staff = "lower"
+    \LessonXXIVLower
+  >>
+  \layout {
+    system-count = #6
+  }
 }

@@ -8,16 +8,20 @@ re sol la la8 do' |
 si4 sol si dod' |
 re'2 r4 re |
 sol4. si8 la4. do'8 |
-\times 2/3 { si[\melisma do' si] la[ si sol] la[ si la] sol[ la fad] |
-             sol[ la sol] fad[ sol mi] fad[ sol fad] mi[ fad re] |
-             sol[ la sol] la[ si la] si[ do' si] la[ si sol] }|
+\times 2/3 {
+  si[\melisma do' si] la[ si sol] la[ si la] sol[ la fad] |
+  sol[ la sol] fad[ sol mi] fad[ sol fad] mi[ fad re] |
+  sol[ la sol] la[ si la] si[ do' si] la[ si sol]
+}|
 re'2\melismaEnd r4 re |
 re' dod'8 [ si ] la [ sol ] fad [ mi ]|
 re4 re r2 |
 r r4 re |
 sol si re'8 fa4 fa8 |
-\times 2/3 { mi [\melisma fa mi ] re [ mi do ] fad [ sol fad ] mi [ fad re ]|
-             sol [ la sol ] fad [ sol mi ] la [ si la ] sol [ la fad ]|}
+\times 2/3 {
+  mi [\melisma fa mi ] re [ mi do ] fad [ sol fad ] mi [ fad re ]|
+  sol [ la sol ] fad [ sol mi ] la [ si la ] sol [ la fad ]|
+}
 si16 [ la sol8 ]\melismaEnd si16 [ la sol8 ] si16 [ la sol8 ] si16 [ la sol8 ]|
 si2. la8 [ sol ]|
 re' [\melisma dod' re' dod' ] re' [ dod' re' la ]|
@@ -35,10 +39,12 @@ si8 sol4. r4 re' |
 re'4. do'8 si [ la ] sol [ fa ]|
 mi2. r8 sol |
 do'4. sol8 mi4 do |
-\times 2/3 { fa8 [\melisma sol fa ] mi [ fa re ] sol [ la sol ] fa [ sol mi ]|
-             la [ sib la ] sol [ la fa ] do' [ re' do' ] sol [ la sib ]|
-             la [ sib la ] sol [ la fa ] re' [ mi' re' ] la [ si do' ]|
-             si [ do' si ] la [ si sol ] do' [ re' do' ] mi [ re do ]|}
+\times 2/3 {
+  fa8 [\melisma sol fa ] mi [ fa re ] sol [ la sol ] fa [ sol mi ]|
+  la [ sib la ] sol [ la fa ] do' [ re' do' ] sol [ la sib ]|
+  la [ sib la ] sol [ la fa ] re' [ mi' re' ] la [ si do' ]|
+  si [ do' si ] la [ si sol ] do' [ re' do' ] mi [ re do ]|
+}
 sol4 \melismaEnd r8 si do' sol mi do |
 sol sol r si do' sol mi do |
 sol4 sol r sol |
@@ -60,9 +66,11 @@ la la8 si do'4 la |
 mi' r r mi8 mi |
 la4 si8 do' re'4 si8 la |
 sold4 mi r mi |
-\times 2/3 { la8 [\melisma si la ] sol [ la mi ] fa [ sol fa ] mi [ fa re ]|
-             sol [ la sol ] fa [ sol re ] mi [ fa mi ] re [ mi do ]|
-             fad [ sol fad ] mi [ fad re ] sold [ la sold ] fad [ sold mi ]|}
+\times 2/3 {
+  la8 [\melisma si la ] sol [ la mi ] fa [ sol fa ] mi [ fa re ]|
+  sol [ la sol ] fa [ sol re ] mi [ fa mi ] re [ mi do ]|
+  fad [ sol fad ] mi [ fad re ] sold [ la sold ] fad [ sold mi ]|
+}
 la4 \melismaEnd mi r si |
 do' \melisma si8 [ la ]\melismaEnd sold4. sold8 |
 la4 la r8 la la si |

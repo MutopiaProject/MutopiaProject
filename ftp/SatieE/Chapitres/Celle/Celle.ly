@@ -20,19 +20,19 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/06/23-2025"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/23-2025"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % -------------------
 % --- Definitions ---
 % -------------------
 
-octaveUp = { 
+octaveUp = {
   \set Staff.ottavation = #"8va pour la main droite seulement"
   \once \override Staff.OttavaBracket.direction = #UP
-  \set Voice.middleCPosition = #(- 6 5) % c'' 
+  \set Voice.middleCPosition = #(- 6 5) % c''
 }
 
 octaveOff = {
@@ -43,19 +43,19 @@ octaveOff = {
 shapeOne = \shape #'((-1 . 2.5) (0 . 2.5) (0 . 2) (0 . 2)) Slur
 
 % --- Put nonmusical text into variables
-phraseImpatience = "Marque d'impatience du pauvre mari" 
+phraseImpatience = "Marque d'impatience du pauvre mari"
 phrasePoorHusband = "Le pauvre mari (son thème)"
 phraseListen = "Ecoute-moi"
 phraseMsThing = "Madame Chose a un parapluie en os"
-phraseMissMachin = 
-  "Mademoiselle Machin épouse un homme qui est sec comme un coucou" 
+phraseMissMachin =
+"Mademoiselle Machin épouse un homme qui est sec comme un coucou"
 phraseMissMachinOne = "Mademoiselle Machin épouse un homme"
 phraseMissMachinTwo = "qui est sec comme un coucou"
-phraseSpeak = "Laissez moi parler" 
-phraseWoodHat = "J'ai envie d'un chapeau en acajou massif" 
+phraseSpeak = "Laissez moi parler"
+phraseWoodHat = "J'ai envie d'un chapeau en acajou massif"
 phraseListenTwo = "Ecoute-moi donc!"
-phrasePainSide = "La concierge a mal dans les côtés" 
-phraseHusbandDies = "La mari se meurt d'epuisement" 
+phrasePainSide = "La concierge a mal dans les côtés"
+phraseHusbandDies = "La mari se meurt d'epuisement"
 textImpatience = ^ \markup { \italic \phraseImpatience }
 textSpeak = _ \markup { \whiteout \phraseSpeak }
 textWoodHat = _ \markup { \whiteout \phraseWoodHat }
@@ -82,20 +82,20 @@ highVoice = \relative c'' {
   a8 -3 _ \phraseListen a8 -2 a -1 a -3 a a |
   a8 a a a a a |
   a8 a a a a a |
-  
+
   \barNumberCheck #8
-  
+
   s8 s \octaveUp d,8 ( ^ \phrasePoorHusband g4 ) g8 |
   g4. -.-- ~ g4 g8 |
   fs4 a8 d4 d8 |
   d2. ( |
   b4 ) \octaveOff s8 s f -2 a | \break
-  g8 f a g f a | 
+  g8 f a g f a |
   g8 f a g f a -5 |
   g8 ^ \phraseMsThing f8 e d e f |
-  
+
   \barNumberCheck #16
-  
+
   g8 f e d e f |
   g8 f e d e f |
   g8 g g g g g ^ \< |
@@ -104,17 +104,17 @@ highVoice = \relative c'' {
   e8 -3 f g e f g |
   d8 c b -3 a b ^ \> c |
   b8 c d b c d |
-  
+
   \barNumberCheck #24
-  
+
   c8 g -1 a bf a \! g |
   s2. ^ \phraseMissMachinOne |
   s2. |
   s2. ^ \phraseMissMachinTwo |
   s2. * 4 |
-  
+
   \barNumberCheck #32
-  
+
   s8 s bf ( d4 -. ) d8 -. |
   d4. -.-- ~ d4 ( d8 |
   c4 e8 g4 ) g8 -. |
@@ -123,9 +123,9 @@ highVoice = \relative c'' {
   s8 s <ef' f> -. <df fs> -. s s |
   s2. |
   s8 s <ef f> -. <df fs> -. s s |
-  
+
   \barNumberCheck #40
-  
+
   s2. |
   a8 a a a a a |
   a8 a a a a a |
@@ -134,12 +134,12 @@ highVoice = \relative c'' {
   g4. -.-- ~ g4 ( g8 |
   fs4 a8 d4 _ \ral ) d8 ( |
   d2. |
-  
+
   \barNumberCheck #48
-  
+
   b4 ) \octaveOff s8 s4. \fermata | \break
   s2. | s | s | s | s |
-  
+
   \barNumberCheck #54
 }
 
@@ -151,39 +151,39 @@ upperMiddle = \relative c'' {
   s4. s8 s <c, ef> -. |
   <df fs>8 -. s <c ef> -. <df fs> -. s <c ef> -. |
   <df fs>8 -. s s s4. |
-  
+
   \barNumberCheck #8
-  
+
   a'8 \textWoodHat c b b -3 d g, |
   c8 -3 d e d df c |
   a8 -5 d c b d g |
-  fs8 -3 e d a' g fs 
+  fs8 -3 e d a' g fs
   g8 -1 d b g s <bf, ds> -. |
   <c e>8 -. s <bf ds> -. <c e> -. s <bf ds> -. |
   <c e>8 -. s <bf ds> -. <c e> -. s <bf ds> -. |
   <c e>8 -. s s s4. |
-  
+
   \barNumberCheck #16
-  
-  s2. * 8 | 
-  
+
+  s2. * 8 |
+
   \barNumberCheck #24
-  
-  s2. * 4 | 
-  s4. ^ \< f8 ef df \! | 
+
+  s2. * 4 |
+  s4. ^ \< f8 ef df \! |
   cf8 ^ \> df ef df s s \! |
   s2. | s |
-  
+
   \barNumberCheck #32
-  
-  s2. | s | s | s | 
+
+  s2. | s | s | s |
   s4. c8 _ \md f a |
   b8 _ \ms a g b a g |
   a8 c b b d g, |
   b8 _ \phraseListenTwo a g b a g |
-  
+
   \barNumberCheck #40
-  
+
   a8 c b b d g, |
   s4. s8 s <c, ef> -. |
   <df fs>8 -. s <c ef> -. <df fs> -. s <c ef> -. |
@@ -192,24 +192,24 @@ upperMiddle = \relative c'' {
   c8 d e d df c |
   a8 d c b d g |
   fs8 e d a' g fs |
-  
+
   \barNumberCheck #48
-  
+
   g4 s8 s4. |
   s2. * 5 |
-  
+
   \barNumberCheck #54
 }
 
 lowerMiddle = \relative c' {
-  s2. * 7 | 
+  s2. * 7 |
   \barNumberCheck #8
-  s2. * 8 | 
+  s2. * 8 |
   \barNumberCheck #16
   s2. * 8 |
-  
+
   \barNumberCheck #24
-  
+
   s2. |
   s4. s8 s <af cs> -. |
   <bf d>8 -. s <af cs> -. <bf d> -. s <af cs> -. | \break
@@ -218,14 +218,14 @@ lowerMiddle = \relative c' {
   s4. s8 af gf |
   d8 \pp d d d d d |
   d8 d d s s s |
-  
+
   \barNumberCheck #32
   s2. * 8 |
   \barNumberCheck #40
   s2. * 8 |
-  
+
   \barNumberCheck #48
-  
+
   s2. |
   <<
     {
@@ -234,28 +234,28 @@ lowerMiddle = \relative c' {
       fs4 af8 d4 d8 |
       d2. |
       bf2 ) s4 |
-      
+
       \barNumberCheck #54
-      
+
     } \\ {
       s4. d,4. ~ |
       d2. |
       ds2. |
       e2. ~ |
       e2 s4 |
-      
-      \barNumberCheck #54      
-    
+
+      \barNumberCheck #54
+
     }
   >>
 }
 
 lowVoice = \relative c' {
-  s2. * 7 | 
+  s2. * 7 |
   \barNumberCheck #8
   s2. * 8 |
   \barNumberCheck #16
-  
+
   s8 s <af cs> -. <bf c> -. s s |
   s8 s <af cs> -. <bf c> -. s s |
   s2. |
@@ -264,9 +264,9 @@ lowVoice = \relative c' {
   <c c,>4. -> ~ q4 q8 -. |
   <b b,>4 -. <d d,>8 -. <g g,>4 -. q8 -. |
   <g g,>2. -> ( |
-  
+
   \barNumberCheck #24
-  
+
   <e e,>4 ) s8 s4. |
   f8 \p f f f f f |
   f8 f f f f f |
@@ -275,29 +275,29 @@ lowVoice = \relative c' {
   s2. |
   s8 s <fs,, fs,> -. <ef ef,> -. s <fs fs,> -. |
   <ef ef,> -. s s c' -5 d e |
-  
+
   \barNumberCheck #32
-  
+
   fs8 g fs e fs g |
   fs8 a d, a' g f |
   e8 -5 a -2 g e b' a |
   g8 f -1 e d c b |
   d8 f a s s s |
   s2. | s | s |
-  
+
   \barNumberCheck #40
-  
+
   s2. * 8 |
-  
+
   \barNumberCheck #48
-  
+
   s2. |
   s4. <c, g c,>4. ~ |
   q2. |
   <c af c,>2. |
   <c fs, c>2. ~ |
   q2. |
-  
+
   \barNumberCheck #54
 }
 
@@ -342,7 +342,7 @@ lower = {
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -353,7 +353,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -365,7 +365,7 @@ lower = {
       \new Staff \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4. = 144
   }
 }

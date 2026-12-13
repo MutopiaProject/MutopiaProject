@@ -1,6 +1,6 @@
 \score {
   \new Staff <<
-    \context Voice = "flore" \with { autoBeaming = ##f } << 
+    \context Voice = "flore" \with { autoBeaming = ##f } <<
       \characterName \markup Flore
       \global \clef "vbas-dessus" \includeNotes "flore"
     >>

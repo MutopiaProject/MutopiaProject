@@ -22,4 +22,4 @@ fa2. sib4 |
 la4. sib8 do' sib la4 |
 re'2. re'4 |
 re' do' la re'8 do' |
-sib2. 
+sib2.

@@ -68,8 +68,8 @@ hornTwoMvtII = \relative c''
   r c' r g |
   r c, r c |
   e\f
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    c'4\semprePiuF e16( c) |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  c'4\semprePiuF e16( c) |
   g4. g8 |
   e4.\ff g8-.\sf |
   e4. g8-.\sf |
@@ -154,4 +154,3 @@ hornTwoMvtII = \relative c''
   r8 c4\sf\> c8 |
   c4.\p\fermata
 }
-

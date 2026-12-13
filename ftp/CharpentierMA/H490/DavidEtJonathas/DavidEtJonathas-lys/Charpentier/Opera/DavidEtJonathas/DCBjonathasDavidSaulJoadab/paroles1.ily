@@ -9,7 +9,7 @@ Cru -- "el !" est- ce là le prix
 que tu dois à ma ten -- dres -- "se ?"
 Quand il faut sou -- la -- ger la dou -- leur qui me pres -- se,
 je ne re -- trou -- ve plus mon "fils ?"
- 
+
 %% DAVID
 Hé -- "las !"
 

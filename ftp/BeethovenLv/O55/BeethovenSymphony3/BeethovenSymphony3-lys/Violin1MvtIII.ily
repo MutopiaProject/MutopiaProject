@@ -32,7 +32,7 @@ violinOneMvtIII = \relative c'
   bes-. r bes-. |
   bes-. ces-. bes-. |
   ces-. bes-. ces-. |
-  
+
   \repeat volta 2
   {
     \once \override Staff.DynamicText #'self-alignment-X = #LEFT
@@ -424,4 +424,3 @@ violinOneMvtIII = \relative c'
   <g bes, ees, g,>\ff r r |
   R2.^\fermataMarkup
 }
-

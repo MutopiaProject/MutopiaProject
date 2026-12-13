@@ -1,7 +1,7 @@
 \header{
-filename =	 "corni-part.ly"
-enteredby =	"Felix Braun"
-license =	 "CC0-1.0"
+  filename =	 "corni-part.ly"
+  enteredby =	"Felix Braun"
+  license =	 "CC0-1.0"
 }
 
 \version "2.16.0"
@@ -11,11 +11,11 @@ license =	 "CC0-1.0"
 \include "sntheader.ly"
 
 \header {
-	instrument = "Corni"
+  instrument = "Corni"
 }
 
 \score {
-	\corniStaff
-	\include "sntpart-paper.ly"
-	\include "sntmidi.ly"
+  \corniStaff
+  \include "sntpart-paper.ly"
+  \include "sntmidi.ly"
 }

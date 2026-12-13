@@ -13,4 +13,4 @@ fad''2 re''2 |
 mib''4. mib''8 re''4. do''8 |
 sib'2 sol''2 |
 do''4. sib'8 la'4. -\prall sol'8 |
-sol'2. 
+sol'2.

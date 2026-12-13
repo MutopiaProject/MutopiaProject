@@ -5,13 +5,14 @@
 
 % LESSON X. Sarabanda by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les10-corelli-sarab"
+\book {
+  \bookOutputName "clementi-op42-les10-corelli-sarab"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-	    \new Staff = "upper" \LessonXUpper
-	    \new Staff = "lower" \LessonXLower
-	  >>
-	\midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXUpper
+      \new Staff = "lower" \LessonXLower
+    >>
+    \midi { }
   }
 }

@@ -7,4 +7,4 @@ re''2 re''4 |
 sol' do''8 re'' mi''4 |
 re''8 do'' si'4. do''8 |
 do''2 r4 |
-R2.*7 
+R2.*7

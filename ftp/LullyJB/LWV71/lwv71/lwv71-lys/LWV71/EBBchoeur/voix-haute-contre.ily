@@ -21,4 +21,4 @@ R1.*3 |
 
 r4 r4 sol'4 sol'4. sol'8 fa'8 mi'8 |
 fa'4 la'4 sol'4 sol'4 sol'4. sol'8 |
-mi'2 
+mi'2

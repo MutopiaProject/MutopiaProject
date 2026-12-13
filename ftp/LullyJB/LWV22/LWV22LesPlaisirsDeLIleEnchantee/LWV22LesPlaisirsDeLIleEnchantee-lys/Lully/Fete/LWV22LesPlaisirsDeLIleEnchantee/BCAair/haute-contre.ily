@@ -12,4 +12,4 @@ la'4. la'8 sol'8. la'16 fad'8. sol'16 |
 sol'2. r8 si' |
 la'4. la'8 la'4. sold'8 |
 la'4. la'8 sol'8. la'16 fad'8. sol'16 |
-sol'2. 
+sol'2.

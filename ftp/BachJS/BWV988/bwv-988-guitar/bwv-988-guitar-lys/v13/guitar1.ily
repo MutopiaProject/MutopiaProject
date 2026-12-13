@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarone = \relative c' {
- \set Staff.instrumentName = "Gtr1 "
- \repeat volta 1 {
+guitarone = \relative c' {
+  \set Staff.instrumentName = "Gtr1 "
+  \repeat volta 1 {
     b32 [ c b a \TUpa b8 ~ ] b32 [ fis g a b16 c ] \appoggiatura d32  c16 [ b16 a g ] | % 1
     d'32 [ e d cis \TUpa d8 ~ ] d32 [ cis d e fis16 g ]
     \SUpb \appoggiatura  a32 g16 [ fis e d ] | % 2
@@ -22,9 +22,9 @@
     b32 [ d ( cis d e d cis d ) ] b [ d a d g, d' fis, d' ] g, [ d' b d g, d' e, d' ] | % 14
     cis32 [ g fis g a g fis g ] e' [ cis b cis d cis b cis ] g' [ e d e a g fis e ] | % 15
     fis16 [ cis cis d ] d [ g, <g cis,> fis ] <fis d> 4 | % 16
-    }
-  
- \repeat volta 1 {
+  }
+
+  \repeat volta 1 {
     fis'32 [ g fis e fis8 ~ ] fis32 [ e fis g a16 b ]
     \grace  c32 b16 [ a g fis ] | % 17
     g32 [ a g fis g8 ~ ] g32 [ fis, g a b16 c ] \grace  d32 c16 [ b a g ] | % 18
@@ -43,6 +43,5 @@
     e32-. [ c ( b c d c b c ) ] d-. [ b ( a b c b a b) ] cis-. [ bes ( a bes c bes a g ) ] | % 30
     fis32-. [ c' ( b c d c b c )] fis-. [ c ( b c d c b c ) ] a'-. [ c, ( b c d c b a ) ] | % 31
     b16 [ ( fis ) fis (g) ] g [ (c,) c  (b) ] b4  | % 32
-    }
+  }
 }
-

@@ -18,4 +18,4 @@ sib,4 si,4 do8. do16 re8 mi8 |
 fa8 sol8 la16 fa16 sol16 la16 sib4 ~ sib16 sol16 la16 sib16 |
 do'4 ~ do'16 la16 sib16 do'16 re'8 sib8 do'8 do8 |
 fa4. r8 do'4 sib4 |
-fa2 
+fa2

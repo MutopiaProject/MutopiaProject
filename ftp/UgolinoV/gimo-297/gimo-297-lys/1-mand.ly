@@ -5,15 +5,21 @@ IMand =  \relative c'' {
   \key g\major
   \set Score.skipBars = ##t
 
-  <<{d4 d | d r8 b16 c |
-  d8 d d g | e d r b16 c | d8 d d g |
-  %6
-  e d r d | e d c b | b a r4 |
-  %9
-  a'8 g16 fis g8 fis16 e | fis8 d} \\
-  {b4 b | b s8 g16 a | b8 b b s | c b s g16 a | b8 b b s | c b s b |
-  %7
-  c b a g | g fis s s | fis' s e s | d s}>> <<{cis8 d} \\ s>> |
+  <<
+    {
+      d4 d | d r8 b16 c |
+      d8 d d g | e d r b16 c | d8 d d g |
+      %6
+      e d r d | e d c b | b a r4 |
+      %9
+      a'8 g16 fis g8 fis16 e | fis8 d
+    } \\
+    {
+      b4 b | b s8 g16 a | b8 b b s | c b s g16 a | b8 b b s | c b s b |
+      %7
+      c b a g | g fis s s | fis' s e s | d s
+    }
+  >> <<{cis8 d} \\ s>> |
   %11
   <<{a' s g s | fis d} \\ {fis g16 fis e8 fis16 e | d8 s}>> <<{cis8 d} \\ s>> |
   <<{g4 g | g8} \\ {e4 e | e8}>>  fis16[ e]  d[ cis b a] |
@@ -25,14 +31,20 @@ IMand =  \relative c'' {
   %20
   R2*9 |
   %29
-  <<{d4 d | d r8 b16 c | d8 d d s | e d r b16 c | d8 d d s | e d r d |
-  %35
-   e[ d]  c[ b] |  b[ a] r4 | a'8 s g s | fis d} \\
-  {b4 b | b s8 g16 a | b8 b b g' | c, b s g16 a | b8 b b g' | c, b s b |
-  %35
-  c b a g | g fis s s | fis' g16 fis e8 fis16 e | d8 s}>> cis d |
+  <<
+    {
+      d4 d | d r8 b16 c | d8 d d s | e d r b16 c | d8 d d s | e d r d |
+      %35
+      e[ d]  c[ b] |  b[ a] r4 | a'8 s g s | fis d
+    } \\
+    {
+      b4 b | b s8 g16 a | b8 b b g' | c, b s g16 a | b8 b b g' | c, b s b |
+      %35
+      c b a g | g fis s s | fis' g16 fis e8 fis16 e | d8 s
+    }
+  >> cis d |
   %39
-  <<{a'8 s g s | fis d} \\ {fis8 g16 fis e8 fis16 e | d8 s}>> cis d |  
+  <<{a'8 s g s | fis d} \\ {fis8 g16 fis e8 fis16 e | d8 s}>> cis d |
   <<{g4 g |  g8[ fis16 e]} \\ {e4 e | e8}>> d16 cis b a |
   <<{g'4 g |  g8[ fis16 e]} \\ {e4 e | e8}>>  d16[ cis b a] |
   %45
@@ -45,13 +57,15 @@ IMand =  \relative c'' {
   <d fis, d> r |
 
   %55
-  <d fis, d>4 <d fis, d> | <d fis, d> r8 <<{fis16 g | a8 a a d | b a} \\
-  {d,16 e | fis8 fis fis r | g fis}>> r d' | <<{a g fis e} \\ {fis e d cis}>> |
+  <d fis, d>4 <d fis, d> | <d fis, d> r8 <<
+    {fis16 g | a8 a a d | b a} \\
+    {d,16 e | fis8 fis fis r | g fis}
+  >> r d' | <<{a g fis e} \\ {fis e d cis}>> |
   %60
   fis16 e d cis d e fis g | a g a b a g a b |
   %62
   g fis g a g fis g a | fis e fis g fis e fis g | e d e fis e d e fis |
-  %65 
+  %65
   cis a cis e cis a cis e | cis a cis e cis a cis e |
   %67
   fis, d fis a fis d fis a | e g cis g e g cis g |
@@ -66,15 +80,17 @@ IMand =  \relative c'' {
   %77
   R2*9
   %86
-  <<{d4 d | d r8 b16 c | d8 d d g | e d r b16 c | d8 d d g} \\
-  {b,4 b | b s8 g16 a | b8 b b r | c b s g16 a | b8 b b r}>> |
+  <<
+    {d4 d | d r8 b16 c | d8 d d g | e d r b16 c | d8 d d g} \\
+    {b,4 b | b s8 g16 a | b8 b b r | c b s g16 a | b8 b b r}
+  >> |
   c b b a |
   %Page 7
   %92
-   b16[ c] d8 d g |  c,[ b b a] | <g' b, d,> fis16 e d c b a | b8 g r d' |
+  b16[ c] d8 d g |  c,[ b b a] | <g' b, d,> fis16 e d c b a | b8 g r d' |
   %96
   g,16 d' b d g d b d | g, d' b d g d b d |
-   <<{\once \override Flag #'stroke-style = #"grace" b8} \\ {g16 e' c e}>> g16 e c e |
+  <<{\once \override Flag #'stroke-style = #"grace" b8} \\ {g16 e' c e}>> g16 e c e |
   %99
   g, e' c e g e c e | g, d' b d g d b d | g, d' b d g d b d |
   %102
@@ -85,10 +101,14 @@ IMand =  \relative c'' {
   b,, g'' fis g a,, g'' fis g | <g b,>4 <g b,> | g8 fis16 e d c b a |
   %110
   <b d,>8 a16 g <a fis>8 g16 fis |
-  <g b,>4 r8 <<{a | b c4 a8 | b c4 a8 | b s} \\
-  {fis8 | g a4 fis8 | g a4 fis8 | 
-  % Note: Lilypond adds a tuplet bracket by default, which I don't want and hence must remove.
-  \override TupletBracket   #'bracket-visibility = ##f  g[ \times 2/3 {c16 b a]}}>>
+  <g b,>4 r8 <<
+    {a | b c4 a8 | b c4 a8 | b s} \\
+    {
+      fis8 | g a4 fis8 | g a4 fis8 |
+      % Note: Lilypond adds a tuplet bracket by default, which I don't want and hence must remove.
+      \override TupletBracket   #'bracket-visibility = ##f  g[ \times 2/3 {c16 b a]}
+    }
+  >>
   %112
   g8 fis | g' fis16 e d c b a |
   %116

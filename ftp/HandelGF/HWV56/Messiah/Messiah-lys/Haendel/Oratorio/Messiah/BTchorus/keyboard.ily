@@ -2,10 +2,16 @@
   \new Staff = "up" <<
     \global
     {
-      << { r4 sol''8-| re''-| mi''-| si'-| |
-           do'' sol' la'16 si' do''8 si'16 do'' re''8 | }
-         \\ { sol'-| re'-| mi'-| si-| do'-| sol-| |
-              la mi' fa' mi' re'16 mi' fa'8 | } >>
+      <<
+        {
+          r4 sol''8-| re''-| mi''-| si'-| |
+          do'' sol' la'16 si' do''8 si'16 do'' re''8 |
+        }
+        \\ {
+          sol'-| re'-| mi'-| si-| do'-| sol-| |
+          la mi' fa' mi' re'16 mi' fa'8 |
+        }
+      >>
       <mi' sol'>4 do'''8 <do'' sol''> <do'' la''> <do'' mi''> |
       <do'' fa''> <si' re''> <sol' mi''>16 fad'' <re'' sol''>8 <do'' fad''>16 sol'' <fad'' la''>8 |
       <re''' re'' sol''> <la'' fad''> <si'' sol''> fad'' sol'' la'' |
@@ -41,8 +47,10 @@
       <si' sol''>4 sol''-| mi''-| |
       do''-| la'8 fa'' ~ fa''16 sol'' fa'' mi'' |
       re'' mi'' re'' do'' si' do'' si' la' sol' la' sol' fa' |
-      << { r8 do'' ~ do''16 re'' do'' sib' la' sib' la' sol' }
-         \\ { mi'16 fa' mi' re' } >>|
+      <<
+        { r8 do'' ~ do''16 re'' do'' sib' la' sib' la' sol' }
+        \\ { mi'16 fa' mi' re' }
+      >>|
       fa' sol' fa' mi' re' mi' re' do' sib'8 re'' |
       << { sol''4-| mi''-| do''-| } \\ { do''8 sol' ~ sol'16 la' sol' fa' mi' fa' mi' re' } >>|
       <do''' do''>8 fa'' la''16 sol'' fa'' mi'' fa'' mi'' re'' do'' |

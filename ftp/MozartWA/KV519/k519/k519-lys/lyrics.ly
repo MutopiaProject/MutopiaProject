@@ -7,15 +7,15 @@ stanzaI = \lyrics {
 
   Die En -- gel Got -- tes wei -- nen,
   wo Lie -- ben -- de sich treu -- nen,
-  wie werd' ich le -- ben kön nen, 
+  wie werd' ich le -- ben kön nen,
   o __ Mäd -- chen, oh -- ne dich?
 
-  Ein Fremd ling al -- len Freu den, 
+  Ein Fremd ling al -- len Freu den,
   leb' ich fort -- an dem Lei den.
 
-  Und du? und du? __ Viel leicht auf e -- wig 
+  Und du? und du? __ Viel leicht auf e -- wig
   ver -- gisst Lu -- i -- sa mich,
-  viel leicht auf e -- wig 
+  viel leicht auf e -- wig
   ver -- gisst sie mich.
 }
 
@@ -30,9 +30,9 @@ stanzaII = \lyrics {
   ihn nen -- nen und ihn lo -- ben
   werd' ich vor Gott noch dro -- ben.
 
-  Und du? und du? __ Viel leicht auf e -- wig 
+  Und du? und du? __ Viel leicht auf e -- wig
   ver -- gisst Lu -- i -- sa mich,
-  viel leicht auf e -- wig 
+  viel leicht auf e -- wig
   ver -- gisst sie mich.
 }
 
@@ -47,9 +47,9 @@ stanzaIII = \lyrics {
   Ich zitt -- re, sie zu fas sen,
   und fin -- de mich ver -- las -- sen.
 
-  Und du? und du? __ Viel leicht auf e -- wig 
+  Und du? und du? __ Viel leicht auf e -- wig
   ver -- gisst Lu -- i -- sa mich,
-  viel leicht auf e -- wig 
+  viel leicht auf e -- wig
   ver -- gisst sie mich.
 }
 
@@ -64,9 +64,9 @@ stanzaIV = \lyrics {
   Ach! dein will ich ge -- den ken,
   bis sie in's Grab mich sen -- ken.
 
-  Und du? und du? __ Viel leicht auf e -- wig 
+  Und du? und du? __ Viel leicht auf e -- wig
   ver -- gisst Lu -- i -- sa mich,
-  viel leicht auf e -- wig 
+  viel leicht auf e -- wig
   ver -- gisst sie mich.
 
   Ver -- ges -- sen raubt in Stun -- den,
@@ -76,7 +76,7 @@ stanzaIV = \lyrics {
 
   Wenn neu -- e Hul -- di -- gun -- gen
   mein Bild bei ihr ver -- drun -- gen, o Gott!
-  Viel leicht auf e -- wig ver -- gisst 
+  Viel leicht auf e -- wig ver -- gisst
   Lu -- i -- sa __ mich.
 
   Ach denk' an un -- ser Schei den,

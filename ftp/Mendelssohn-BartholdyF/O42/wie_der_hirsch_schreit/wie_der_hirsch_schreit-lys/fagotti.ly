@@ -5,7 +5,7 @@
 instrument = "fagotti.ily"
 
 \header {
-	instrument = "Fagotti"
+  instrument = "Fagotti"
 }
 
 \include "notes1.ily"

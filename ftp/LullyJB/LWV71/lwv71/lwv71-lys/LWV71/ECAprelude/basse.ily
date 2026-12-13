@@ -7,4 +7,4 @@ si,8 si,8 si,8 si,8 mi8 do8 re8 re,8 |
 sol,8 re8 re8 re8 sol8 sol8 do'8 do'8 |
 la8 fa8 fa8 fa8 re8 re8 sol8 sol8 |
 mi4 mi8 mi8 la8 fa8 sol8 sol,8 |
-\custosNote do4 
+\custosNote do4

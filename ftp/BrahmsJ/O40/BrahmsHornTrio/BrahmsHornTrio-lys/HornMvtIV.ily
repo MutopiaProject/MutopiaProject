@@ -266,4 +266,3 @@ hornMvtIV = \relative c''
   e4 r8 r4. |
   c,2.\fermata |
 }
-

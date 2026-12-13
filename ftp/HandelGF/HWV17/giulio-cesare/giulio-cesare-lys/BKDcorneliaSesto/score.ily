@@ -45,10 +45,10 @@
       \lyricStaff \markup Cornelia. <<
         \keepWithTag #'() \global
         \cornelia \includeNotes #"cornelia"
-      >> \includeLyrics #"cornelia-lyrics"            
+      >> \includeLyrics #"cornelia-lyrics"
     >>
     \instrStaff \markup Bassi. <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'down \global
       \clef bass \includeNotes #"bassi"
     >>

@@ -5,9 +5,9 @@
 % LESSON VI: Allegro by Corelli
 
 \score {
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVIUpper
-	    \new Staff = "lower" \LessonVILower
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonVIUpper
+    \new Staff = "lower" \LessonVILower
+  >>
+  \layout { }
 }

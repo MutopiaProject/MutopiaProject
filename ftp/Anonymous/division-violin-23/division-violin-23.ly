@@ -15,8 +15,8 @@
   maintainer = "Allen Garvin"
   maintainerEmail = "allen.garvin@dal.tribalddb.com"
   maintainerWeb = "http://agarvin.nitfol.com"
- footer = "Mutopia-2009/02/22-93"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2009/02/22-93"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.10.0"
@@ -43,7 +43,7 @@ violin =  \relative c'' {
     g4(  g') d bf2 g4		|
     f(  f') c  a8[ bf] c4 a 	|
     f4(  f') c a4. bf8 c4 	|
-     bf8[ a bf c d e] f4. f,8 a4	|
+    bf8[ a bf c d e] f4. f,8 a4	|
     g4 a g bf2 f'4		|
     c2 bf4 a2 g4		|
     f(  f') c a2 f4		|
@@ -52,20 +52,20 @@ violin =  \relative c'' {
     c'4 a f c'  a8[ bf c a]	|
     d4 bf g  d'8[ c]  bf[ a] g4	|
     c4 a f  c'8[ bf a bf c a]	|
-     c[ bf a bf c a]  c[ bf a bf c a] |
-     d[ c bf c d bf]  c[ bf a bf c a] |
-     g[ f g a bf c] d2 f4	|
+    c[ bf a bf c a]  c[ bf a bf c a] |
+    d[ c bf c d bf]  c[ bf a bf c a] |
+    g[ f g a bf c] d2 f4	|
     c4.  d8[ bf c] a4.  bf8[ g a]	|
     f4(  f') c a2 f4		|
   }
   \repeat "volta" 2 {
-     c'8[ bf a g] f4  c'8[ bf a g] f4 	|
-     d'8[ c bf a] g4  d'8[ c bf a] g4	|
-     c8[ bf a g] f4  c'8[ bf a g] f4 	|
-     c'8[ bf a bf a c]  c[ bf a g a bf]	|
-     c[ d bf c d bf]  c[ bf a bf c a]	|
-     g[ f g a bf g]  bf[ a bf c d f]	|
-     c[ bf c d bf c]  a[ bf c a bf g]	|
+    c'8[ bf a g] f4  c'8[ bf a g] f4 	|
+    d'8[ c bf a] g4  d'8[ c bf a] g4	|
+    c8[ bf a g] f4  c'8[ bf a g] f4 	|
+    c'8[ bf a bf a c]  c[ bf a g a bf]	|
+    c[ d bf c d bf]  c[ bf a bf c a]	|
+    g[ f g a bf g]  bf[ a bf c d f]	|
+    c[ bf c d bf c]  a[ bf c a bf g]	|
     f4(  f') c a2 f4			|
   }
   \repeat "volta" 2 {
@@ -73,7 +73,7 @@ violin =  \relative c'' {
     g, g g' f4.  e16[ f] g4	|
     f, f f' a, a f'		|
     f c d  c8[ bf a bf c a]	|
-     bf[ a bf c d e] f4 f, a	|
+    bf[ a bf c d e] f4 f, a	|
     g g' g,  bf8[ a bf c d e]	|
     f4  g8[ f e d] c4  d8[ c bf a]|
     f4(  f') c a2 g4		|
@@ -89,13 +89,13 @@ violin =  \relative c'' {
     f4(  f') c a2 g4			|
   }
   \repeat "volta" 2 {
-     f8[ e f g a bf]  c[ bf a bf c a]	|
-     g[ f g a bf c]  d[ c bf c d bf]	|
-     f[ e f g a bf]  c[ bf a bf c a]	|
-     c[ bf a bf c a]  c[ bf a bf c a]	|
-     d[ c bf c d bf]  c[ bf a bf c a]	|
-     g[ f g a bf c]  d[ c bf c d f]	|
-     c[ bf c d bf c]  a[ bf c a bf g]	|
+    f8[ e f g a bf]  c[ bf a bf c a]	|
+    g[ f g a bf c]  d[ c bf c d bf]	|
+    f[ e f g a bf]  c[ bf a bf c a]	|
+    c[ bf a bf c a]  c[ bf a bf c a]	|
+    d[ c bf c d bf]  c[ bf a bf c a]	|
+    g[ f g a bf c]  d[ c bf c d f]	|
+    c[ bf c d bf c]  a[ bf c a bf g]	|
     f4(  f') c a2 f4			|
   }
   \repeat "volta" 2 {
@@ -141,7 +141,7 @@ groundbass =  \relative c {
     f2.( f) |
     f,( f) |
     bf f |
-    c' g2 d4 | 
+    c' g2 d4 |
     f2. f' |
     f,1. |
   }
@@ -171,7 +171,7 @@ groundbass =  \relative c {
     f2. f, |
     f'( f) |
     bf, f |
-    g( g) | 
+    g( g) |
     f( f) |
     f1. |
   }
@@ -214,48 +214,47 @@ groundbass =  \relative c {
     c' g |
     f( f) |
     f1.\fermata |
-  } 
+  }
 }
 
 \book {
 
-\score {
-   \context GrandStaff <<
-    \context Staff = "one" <<
-      \set Staff.instrumentName = \markup { "Violin" }
-      \violin
+  \score {
+    \context GrandStaff <<
+      \context Staff = "one" <<
+        \set Staff.instrumentName = \markup { "Violin" }
+        \violin
+      >>
     >>
-  >>
 
-  \layout{ }
+    \layout{ }
 
 
-  \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 160 2)
+    \midi {
+      \context {
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 160 2)
       }
     }
-}
+  }
 
-\score {
-   \context GrandStaff <<
-    \context Staff = "one" <<
-      \set Staff.instrumentName = \markup { \column { Ground Bass } }
-      \groundbass
+  \score {
+    \context GrandStaff <<
+      \context Staff = "one" <<
+        \set Staff.instrumentName = \markup { \column { Ground Bass } }
+        \groundbass
+      >>
     >>
-  >>
 
-  \layout{ }
+    \layout{ }
 
 
-  \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 160 2)
+    \midi {
+      \context {
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 160 2)
       }
     }
-}
+  }
 
 }
-

@@ -18,8 +18,8 @@
       >>
       \lyricStaff \markup Cleopatra. <<
         \keepWithTag #'() \global
-        \cleopatra \includeNotes #"cleopatra" 
-      >> \includeLyrics #"cleopatra-lyrics" 
+        \cleopatra \includeNotes #"cleopatra"
+      >> \includeLyrics #"cleopatra-lyrics"
     >>
     \instrStaff \markup "(Bassi.)" <<
       \scoreInit

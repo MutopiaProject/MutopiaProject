@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/11/11-1789"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/11/11-1789"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -53,7 +53,7 @@ mUpperVoice = \relative c' {
     r4 r8 <d bes g>8[ <d bes g>8 <d bes g>8] |
     r4 cis' cis8.[ cis16] |
     <d fis, d>4 r8 \slashedGrace{d8} <c e,>8[
-      \slashedGrace{c8} <b d,>8 \slashedGrace{b8} <a c,>8] |
+    \slashedGrace{c8} <b d,>8 \slashedGrace{b8} <a c,>8] |
     <g b,>2 <g b,>4 |
     fis2 fis4 |
     <g b,>2 <g b,>4 |
@@ -73,8 +73,10 @@ mLowerVoice = \relative c {
     <b' g>2 <c d,>4 |
     <b g,>2. |
     c,4 r r |
-    << { \voiceTwo d2 r4 } \\
-       { \voiceThree b'8[ bes] a4 r } >> |
+    <<
+      { \voiceTwo d2 r4 } \\
+      { \voiceThree b'8[ bes] a4 r }
+    >> |
     d,4 d d |
     g,4 r8 <g' b>8[ <fis c'> <g b>8] |
     d4 d d |
@@ -89,14 +91,22 @@ mLowerVoice = \relative c {
     \tuplet 3/2 { ees16[ g bes e g b] } r8 <g e>8 <g e>8[ <g e>8] |
     s4 r8 r8 r4 |
     r8 g,,[ b e d c ] |
-    << { \voiceThree\stemDown d2 d4 } \\
-       { \voiceTwo\stemDown \once\override Beam.positions=#'(-1 . -2) c'8.[b16]
-         \once\slurDown a(^[ gis) a b] \once\override Beam.positions=#'(-1.5 . -2.5)
-         \slurA c[^( b) c a] } >> |
+    <<
+      { \voiceThree\stemDown d2 d4 } \\
+      {
+        \voiceTwo\stemDown \once\override Beam.positions=#'(-1 . -2) c'8.[b16]
+        \once\slurDown a(^[ gis) a b] \once\override Beam.positions=#'(-1.5 . -2.5)
+        \slurA c[^( b) c a]
+      }
+    >> |
     r8 g,[ b e d c] |
-    << { \voiceThree\stemDown d2 d4 } \\
-       { \voiceTwo\stemDown \once\override Beam.positions=#'(-1.25 . -2) c'8.[b16] a^[ gis a b]
-         \once\override Beam.positions=#'(-1.5 . -2.25) \slurA c[^( b) c a] } >> |
+    <<
+      { \voiceThree\stemDown d2 d4 } \\
+      {
+        \voiceTwo\stemDown \once\override Beam.positions=#'(-1.25 . -2) c'8.[b16] a^[ gis a b]
+        \once\override Beam.positions=#'(-1.5 . -2.25) \slurA c[^( b) c a]
+      }
+    >> |
     g8 g g[ g] g g |
     <g' e>8. r16 r4 <d b e,> |
     << { \stemDown\shiftOn c8. c16\rest c4\rest <c a> } \\ { a,4 a\rest d} >> |
@@ -122,7 +132,7 @@ vUpperVoice = \relative c' {
     b16.[ d32] g8[ g] |
     cis,16.[ e32] a8[ a] |
     <d, fis,>4                  % Originally set with 3/8 measure,
-                                % pretty sure this should be 1/4 to match the starting partial
+    % pretty sure this should be 1/4 to match the starting partial
   }
   \repeat volta 2 {
     c'16.[ b32] |
@@ -210,7 +220,8 @@ vLowerVoice = \relative c' {
 %%%
 %%% SYSTEMS
 %%%
-\score {			% Minuet
+\score {
+  % Minuet
   <<
     \new Staff = "Guitar"
     <<
@@ -221,12 +232,13 @@ vLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "mUpperVoice" \mUpperVoice
       \context Voice = "mLowerVoice" \mLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
 
-\score {			% Waltz
+\score {
+  % Waltz
   <<
     \new Staff = "Guitar"
     <<
@@ -236,8 +248,8 @@ vLowerVoice = \relative c' {
       \mergeDifferentlyHeadedOn
       \context Voice = "vUpperVoice" \vUpperVoice
       \context Voice = "vLowerVoice" \vLowerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
 }
 

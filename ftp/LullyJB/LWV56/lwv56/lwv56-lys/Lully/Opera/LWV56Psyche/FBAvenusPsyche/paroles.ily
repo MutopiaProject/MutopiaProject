@@ -11,7 +11,7 @@ Pour -- quoi me rap -- pe -- ler au jour
 s'il ne m'est pas per -- mis de vi -- vre pour l'A -- mour?
 
 Quoi ton or -- gueil en -- cor jus -- qu'à mon fils a -- spi -- re?
-Mon fils est l'ob -- jer de tes vœux 
+Mon fils est l'ob -- jer de tes vœux
 et l'ob -- sta -- cle fa -- tal que j'ai mis à tes feux
 ne t'a point af -- fran -- chie en -- cor de son em -- pi -- re.
 Cet a -- mour de ton cœur ne peut être ar -- ra -- ché.

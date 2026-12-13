@@ -19,8 +19,8 @@
   maintainerEmail="helge dot hafting at ntebb dot no"
   moreInfo="Scanned public domain original downloaded from International Music Score Library Project IMSLP63468-PMLP129433-Halvorsen-Nordic-Songs-and-Dances-complete-vln-pno.pdf. Title of the original songbook is 'Norske Viser og Dandse (Norwegishe Volksweisen und Tänze)'"
 
- footer = "Mutopia-2013/12/07-1889"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/12/07-1889"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 vABAG = {a16. bes32 a16 g}
@@ -37,14 +37,14 @@ violin= \relative f'' {
   f) d-. e( cis) a8 a
   d16 e f g \vABAG
   f d e cis a8 a'8
-  d16 e f g \vABAG 
+  d16 e f g \vABAG
   f d e cis a8 d16 cis
   cis4(\( d8) a,-.\)
   <d a'>16 <e a> <f a> <g a> <a a>16.\flageolet-4 bes32 <a a>16 <g a>
   <f a> <d a'> <e a> <e cis> <e a,>8 a
   <f d'>16 <a e'> <a f'> <a g'> <a a'>16. <a bes'>32 <a a'>16 <a g'>
   <a f'> d <a e'> cis a8 d16 cis
-  cis4( d8) 
+  cis4( d8)
 }
 
 pianoupper= \relative c'' {
@@ -58,7 +58,7 @@ pianoupper= \relative c'' {
   e a f a c, a' cis, a'
   d, a' d, gis cis, a') r8
   \repeat unfold 2 {
-    r8 << <a, a'>4. \\ { f'4->( e8-.) } >> 
+    r8 << <a, a'>4. \\ { f'4->( e8-.) } >>
     r8 << {<gis, gis'>4->( <a a'>8)-.} \\ e'4.>>
   }
   <e a>16. bes'32 a16 g16 e8 r8
@@ -71,14 +71,14 @@ pianoupper= \relative c'' {
 
 pianolower= \relative c, {
   r8
-  <d a'>2     
+  <d a'>2
   <a' d f>8-. <a e'>4-> r8
-  <d, a'>2  
+  <d, a'>2
   <a' f'>8-. <a e'>4-> r8
-  <d, a'>2 
-  <d a'> 
+  <d, a'>2
   <d a'>
-  <e e'>4 <a e'>8 r8 
+  <d a'>
+  <e e'>4 <a e'>8 r8
   \repeat unfold 4 {
     d4( cis)
   }
@@ -100,7 +100,7 @@ music = <<
     \override StaffSymbol #'staff-space = #(magstep -2)
     %Needed when using the slightly smaller staff:
     \override Beam #'auto-knee-gap = #4.5
-  } { 
+  } {
     \tempo "Moderato."
     \set Staff.instrumentName = #"Violin"
     \set Staff.midiInstrument = #"violin"
@@ -113,14 +113,14 @@ music = <<
     \set PianoStaff.midiInstrument = #"acoustic grand"
     \new Staff = "upper" {
       \clef treble
-      \key d \minor 
+      \key d \minor
       \repeat volta 2 \pianoupper
     }
     \new Staff = "lower" {
       \clef bass
-      \key d \minor 
+      \key d \minor
       \repeat volta 2 \pianolower
-    } 
+    }
   >>
 >>
 

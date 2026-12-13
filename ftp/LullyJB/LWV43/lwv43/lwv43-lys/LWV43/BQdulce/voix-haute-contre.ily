@@ -15,4 +15,4 @@ do'2 do'4 do'4. re'8 si4 |
 do'2. la4 sib4 do'4 |
 re'4 mib'4 fa'4 sib2 mib'4 |
 do'2 re'4 sib4 do'4 la4 |
-sib2. ~ sib4. 
+sib2. ~ sib4.

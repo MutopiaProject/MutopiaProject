@@ -37,7 +37,8 @@ upperVoice = \relative c' {
       b8 gis'( e) cis a'( e) d b'( e,) b gis'( e) |
       cis8 a'( e) d b'( e,) e cis' e, cis a'( e) |
       b8 gis'( e) cis a'( e) d b'( e,) b gis'( e) |
-      cis8 a'( e) d b'( e,) }
+      cis8 a'( e) d b'( e,)
+    }
     cis'4
     \times 2/3 { e,8( dis) d_. } |
     \times 2/3 { cis8 cis, e a cis e( a) gis( fis) e_. d( cis) } |
@@ -64,7 +65,7 @@ middleVoice = \relative c {
   d4 a\rest e'2\rest |
   e,4 a\rest e'2\rest |
   a,4 a\rest a\rest
-      %2nd repeat
+  %2nd repeat
   a\rest |
 
   \repeat unfold 2 {
@@ -82,7 +83,7 @@ lowerVoice = \relative c' {
   \partial 4 { s4 | }
   s1*7
   s4*3
-    % 2nd repeat
+  % 2nd repeat
   s4
   b4 cis d b |
   cis4 d e cis |
@@ -99,16 +100,16 @@ lowerVoice = \relative c' {
     <<
       \new Staff = "Guitar"
       <<
-	\set Staff.midiInstrument = #"acoustic guitar (nylon)"
-	\clef "treble_8"
-	\key a \major \numericTimeSignature
-	\mergeDifferentlyHeadedOn
-	\mergeDifferentlyDottedOn
-	\context Voice = "upperVoice" \upperVoice
-	\context Voice = "lowerVoice" \lowerVoice
-	\context Voice = "middleVoice" \middleVoice
+        \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+        \clef "treble_8"
+        \key a \major \numericTimeSignature
+        \mergeDifferentlyHeadedOn
+        \mergeDifferentlyDottedOn
+        \context Voice = "upperVoice" \upperVoice
+        \context Voice = "lowerVoice" \lowerVoice
+        \context Voice = "middleVoice" \middleVoice
       >>
-%{
+      %{
       \new TabStaff = "guitar tab"
       <<
 	\clef moderntab
@@ -116,7 +117,7 @@ lowerVoice = \relative c' {
 	\context TabVoice = "lowerVoice" \lowerVoice
 	\context TabVoice = "middleVoice" \middleVoice
       >>
-%}
+      %}
     >>
     \layout {
       % remove string numberings since we have developed a tablature
@@ -125,12 +126,12 @@ lowerVoice = \relative c' {
     \midi {
       % don't double up if using tabs
       \context {
-	\TabStaff
-	\remove "Staff_performer"
+        \TabStaff
+        \remove "Staff_performer"
       }
       \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 110 4)
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 110 4)
       }
     }
   }

@@ -37,4 +37,4 @@ mi4 mi,2 |
 la,2. ~|
 la, |
 sol,4 fa,2 |
-mi,4 mi 
+mi,4 mi

@@ -12,10 +12,10 @@ qui rè -- gne dans votre â -- me.
 L'A -- mour n'o -- se trou -- bler la paix
 qui rè -- gne dans votre â -- me.
 
-Quel sort a plus d'ap -- pâts 
+Quel sort a plus d'ap -- pâts
 et qui peut être heu -- reux si vous ne l'ê -- tes pas?
-Quel sort a plus d'ap -- pâts 
-et qui peut être heu -- reux 
+Quel sort a plus d'ap -- pâts
+et qui peut être heu -- reux
 et qui peut être heu -- reux si vous ne l'ê -- tes pas?
 
 Si la guerre au -- jour -- d'hui fait crain -- dre ses ra -- va -- ges,
@@ -46,9 +46,9 @@ la con -- quet -- te d'un cœur si su -- perbe et si grand.
 
 Qu'im -- por -- te qu'un cap -- tif manque à vo -- tre vic -- toi -- re,
 on en voit dans vos fers as -- sez d'au -- tres té -- moins,
-et pour un es -- cla -- ve de moins 
+et pour un es -- cla -- ve de moins
 un tri -- om -- phe si beau per -- dra peu de sa gloi -- re,
-et pour un es -- cla -- ve de moins 
+et pour un es -- cla -- ve de moins
 un tri -- om -- phe si beau per -- dra peu de sa gloi -- re.
 
 Pour -- quoi vou -- lez "- vous" son -- ger

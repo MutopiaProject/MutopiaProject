@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/12/23-1797"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2015 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2015/12/23-1797"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2015 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -40,8 +40,8 @@ mbreak = {}
 
 upperVoice = \relative c' {
   \voiceOne
-%  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
-%  \mark "Grazioso"
+  %  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  %  \mark "Grazioso"
   \set minimumFret = 3
   r8^\markup{"III"} g[ b] d[ b g] |
   r8 fis[ c'] d[ c fis,] |
@@ -79,7 +79,7 @@ upperVoice = \relative c' {
   r8 a[ b] fis'[ b, a] |
   r8 g[ b] g'[ b, g] |
   r8 a[ c] fis[ c a] |
-%  \set minimumFret = 2
+  %  \set minimumFret = 2
   r8^\markup{"II"} g[ b] e[ b g] |
   \mbreak
   r8 fis[ b\3] dis[ b\3 fis] |
@@ -90,7 +90,7 @@ upperVoice = \relative c' {
   r8^\markup{"I"} a[ c] e[ c a] |
   r8 g[ cis] e[ cis g] |
   \mbreak
-%  \set minimumFret = 2
+  %  \set minimumFret = 2
   r8^\markup{"II"} g[ b] e[ b g] |
   r8 g[ b] e[ b g] |
   r8 fis[ a] e'[ a, fis] |
@@ -157,14 +157,14 @@ lowerVoice = \relative c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "guitar tab"
     <<
       \clef moderntab
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

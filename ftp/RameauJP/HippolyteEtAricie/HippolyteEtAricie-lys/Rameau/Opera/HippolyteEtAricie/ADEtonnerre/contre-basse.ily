@@ -43,4 +43,4 @@ re16 sol fad mi re sol fad mi |
 re sol fad mi re do si, la, |
 sol, sol, sol, sol, sol, sol, sol, sol, |
 sol, sol, sol, sol, sol, sol, sol, sol, |
-\custosNote sol,2 
+\custosNote sol,2

@@ -32,25 +32,25 @@ PartShort = "V-I"
 \include "common/parts-header.ily"
 \include "common/parts-paper.ily"
 
-%---------------MOVEMENTS 
+%---------------MOVEMENTS
 %---------------First Mov: Allegro
 \include "mov1/mov1-music.ily"
-  \bookpart {
-    \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovI } }  }
-    \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  I  " \char ##x2014 } } }
-    \include "common/parts-violin-1-staff.ily"
-  }
+\bookpart {
+  \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovI } }  }
+  \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  I  " \char ##x2014 } } }
+  \include "common/parts-violin-1-staff.ily"
+}
 %---------------Second Mov: Larghetto
 \include "mov2/mov2-music.ily"
-  \bookpart {
-    \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovII } }  }
-    \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  II  " \char ##x2014 } } }
-    \include "common/parts-violin-1-staff.ily"
-  }
+\bookpart {
+  \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovII } }  }
+  \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  II  " \char ##x2014 } } }
+  \include "common/parts-violin-1-staff.ily"
+}
 %--------------Third Mov: Allegro ma non tanto
 \include "mov3/mov3-music.ily"
-  \bookpart {
-    \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovIII } }  }
-    \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  III  " \char ##x2014 } } }
-    \include "common/parts-violin-1-staff.ily"
-  }
+\bookpart {
+  \header { piece = \markup { \fontsize #2 \raise #1 { \hspace #20 \tempoMovIII } }  }
+  \markup {\fill-line {\fontsize #3 \lower#7 \bold \concat { \char ##x2014 "  III  " \char ##x2014 } } }
+  \include "common/parts-violin-1-staff.ily"
+}

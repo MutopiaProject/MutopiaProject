@@ -18,10 +18,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro" opus="Gimo 145"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
 }
@@ -33,10 +33,10 @@ Instrument = ""
   >>
   \header {piece = "Larghetto. Andantino grazioso."}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
 }
@@ -48,10 +48,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro con molto Spirito"}
   \layout {}
-  
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 }

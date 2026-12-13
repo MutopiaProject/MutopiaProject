@@ -1,7 +1,7 @@
 \header{
-filename =	"violino-2-part.ly"
-enteredby =	"Felix Braun"
-license =	"CC0-1.0"
+  filename =	"violino-2-part.ly"
+  enteredby =	"Felix Braun"
+  license =	"CC0-1.0"
 }
 
 \version "2.16.0"
@@ -11,11 +11,11 @@ license =	"CC0-1.0"
 \include "sntheader.ly"
 
 \header {
-	instrument = "Violino II"
+  instrument = "Violino II"
 }
 
 \score {
-	\violinoCStaff
-	\include "sntpart-paper.ly"
-	\include "sntmidi.ly"
+  \violinoCStaff
+  \include "sntpart-paper.ly"
+  \include "sntmidi.ly"
 }

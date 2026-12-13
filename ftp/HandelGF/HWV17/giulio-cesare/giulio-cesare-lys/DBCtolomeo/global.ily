@@ -6,6 +6,6 @@ s1*9
 s1*40
 \scoreFine
 \bar "|."
-s1*22 
+s1*22
 \scoreDalSegnoAndText \markup "(parte.)"
 \bar "||"

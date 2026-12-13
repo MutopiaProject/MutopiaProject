@@ -12,4 +12,4 @@ si,1 |
 R1 |
 do2 r |
 do,2. re,4 |
-sol,2 \laissezVibrer 
+sol,2 \laissezVibrer

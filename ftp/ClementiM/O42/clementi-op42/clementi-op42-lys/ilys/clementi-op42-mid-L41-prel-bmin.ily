@@ -3,12 +3,13 @@
 
 % LESSON XLI. Prelude in B Minor.
 
-\book {   \bookOutputName "clementi-op42-les41-prel-bmin"
+\book {
+  \bookOutputName "clementi-op42-les41-prel-bmin"
   \score {
-	  \new PianoStaff  <<
-		    \new Staff = "upper" \LessonXLIUpperA
-		    \new Staff = "lower" \LessonXLILowerA
-	  >>
-	  \midi { }
+    \new PianoStaff  <<
+      \new Staff = "upper" \LessonXLIUpperA
+      \new Staff = "lower" \LessonXLILowerA
+    >>
+    \midi { }
   }
 }

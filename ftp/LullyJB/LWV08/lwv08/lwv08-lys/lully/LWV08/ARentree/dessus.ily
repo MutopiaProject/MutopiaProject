@@ -13,4 +13,4 @@ r8 re''8 re''8. mi''16 fad''8 sol''8 sol''8 ( -\prall fad''16 sol''16  )|
 la''8 re''8 sib''8 la''16 sol''16 fad''4  -\prall sol''4  |
 sol''8 re''8 re''8. mi''16 fad''8 sol''8 sol''8 ( -\prall fad''16 sol''16  )|
 la''8 re''8 sib''8 la''16 sol''16 fad''4  -\prall sol''4  |
-sol''1 
+sol''1

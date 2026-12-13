@@ -14,8 +14,8 @@ koppTwentyTwo = \relative c''
     d16( cis b a) e'( b) cis g' fis( cis) d ais b( fis g32 b g e) |
     fis8 a d ais b( fis) g16( fis g e) |
     << {a8. b16} {s8 s_\turn} >>
-      << {cis8.\< d16} {s8 s\turn} >>
-      e16 fis g e\! d cis b cis |
+    << {cis8.\< d16} {s8 s\turn} >>
+    e16 fis g e\! d cis b cis |
     d8.\> a16\! fis'8. e16 d4 r |
   }
   \repeat volta 2
@@ -26,14 +26,13 @@ koppTwentyTwo = \relative c''
     g4.( a16 g) fis4 r |
     \grace g,8 g'4~\p g8.[ \grace {\stemDown a32[ g fis g] \stemNeutral} a16] b8.( c32 b) a8 g |
     d'4( \grace {e16[ d])} cis16( d e d) a4
-      \once \override Script #'script-priority = #-100
-      \afterGrace b4^\markup{\teeny\natural}^\trill {a16[ b]} |
+    \once \override Script #'script-priority = #-100
+    \afterGrace b4^\markup{\teeny\natural}^\trill {a16[ b]} |
     c8 e, b' a g16[( a32 g fis16 g]) a\< b c d\! |
     c8\f b g' dis e b c16( e, b' a) |
     << {g8. a16} {s8 s_\turn} >>
-      << {b8.\< c16} {s8 s\turn} >>
-      cis16( d e\> d) c a e fis\! |
+    << {b8.\< c16} {s8 s\turn} >>
+    cis16( d e\> d) c a e fis\! |
     g8.\p d16 b'8. a16 g4 r |
   }
 }
-

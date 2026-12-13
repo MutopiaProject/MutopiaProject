@@ -15,9 +15,9 @@
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "With the forward: Let's see if that's that. Six short and easy pieces in stages, which aim to lead to what has generally been agreed are difficulties. Composed and dedicated to the person with the least patience, by Fernando Sor. Opus 45."
 
- footer = "Mutopia-2016/04/11-2111"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/04/11-2111"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -162,13 +162,19 @@ lowerVarA = \relative c {
   a16 c g c f, a fis a |
   g4 r |
 
-  << {\voiceTwo\shiftOnn r16 f d g e16 g b,8} \\
-     {\voiceThree\stemDown s4 s8 d'16 g,} >> |
-  << {\voiceTwo\shiftOnn c,8 d \once\override NoteColumn.force-hshift=#-1.3 e4 } \\
-     {\voiceThree\stemDown e'16[ c] f[ c] g' c, b bes } >> |
+  <<
+    {\voiceTwo\shiftOnn r16 f d g e16 g b,8} \\
+    {\voiceThree\stemDown s4 s8 d'16 g,}
+  >> |
+  <<
+    {\voiceTwo\shiftOnn c,8 d \once\override NoteColumn.force-hshift=#-1.3 e4 } \\
+    {\voiceThree\stemDown e'16[ c] f[ c] g' c, b bes }
+  >> |
   f4 g |
-  << {\voiceTwo\shiftOnn \once\override NoteColumn.force-hshift=#-1.2 c,4 c8 r } \\
-     {\voiceThree\stemDown c'16[ g] e'[ c] s4 } >> |
+  <<
+    {\voiceTwo\shiftOnn \once\override NoteColumn.force-hshift=#-1.2 c,4 c8 r } \\
+    {\voiceThree\stemDown c'16[ g] e'[ c] s4 }
+  >> |
 }
 
 
@@ -234,10 +240,14 @@ lowerVarB = \relative c' {
   r8 <a c>8[ <bes-4 d> <g d'>8] |
   <c-4>8 g <aes-1> <ees-1> |
   f8 aes g4 |
-  << {\voiceTwo <c,-4>4 c8\noBeam bes'} \\
-     {\voiceThree c,8 <ees-1 g> r8 s } >> |
-  << {\voiceTwo c4 c8 s} \\
-     {\voiceThree c8 <ees g> r8 g } >> |
+  <<
+    {\voiceTwo <c,-4>4 c8\noBeam bes'} \\
+    {\voiceThree c,8 <ees-1 g> r8 s }
+  >> |
+  <<
+    {\voiceTwo c4 c8 s} \\
+    {\voiceThree c8 <ees g> r8 g }
+  >> |
 }
 
 %% Variation 3
@@ -271,14 +281,16 @@ upperVarC = \relative c' {
     \mbreak
     \tuplet 3/2 {
       a,16 g'( f) g, f'( e) f, a d fis, a c |
-      b16 e d c a fis' } <b, g'>8[ g] |
+      b16 e d c a fis'
+    } <b, g'>8[ g] |
     \tuplet 3/2 {
       a16 f c' <d, b'> g d' <e, c'> g e' <b, d'> g' f' |
 
       \mbreak
       <c, e'>16 c' e <d, f'> c' f g e c e,, g' c |
       f,,16 f' a d e f g,, f' g b c d |
-      c16 e g, c e, g } c,8 r
+      c16 e g, c e, g
+    } c,8 r
   }
 
   \bar "|."
@@ -306,10 +318,14 @@ lowerVarC = \relative c' {
 
   \tuplet 3/2 {d16 e, a d e f} g,4 |
   s2 |
-  << {\voiceTwo b,4 s8 b} \\
-     {\voiceThree \tuplet 3/2 {b16 d g} s8 s4 } >> |
-  << {\voiceTwo c,4 s} \\
-     {\voiceThree \tuplet 3/2 {c16 f g } s8 s4 } >> |
+  <<
+    {\voiceTwo b,4 s8 b} \\
+    {\voiceThree \tuplet 3/2 {b16 d g} s8 s4 }
+  >> |
+  <<
+    {\voiceTwo c,4 s} \\
+    {\voiceThree \tuplet 3/2 {c16 f g } s8 s4 }
+  >> |
 
   <a-2>8[ <g-4>] <f-1>[ fis] |
   g8[ d] g r |

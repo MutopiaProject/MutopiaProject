@@ -236,4 +236,3 @@ violaMvtIII = \relative c'
   bes4 r8 ees4 r8 |
   ees,4 r8 r4. |
 }
-

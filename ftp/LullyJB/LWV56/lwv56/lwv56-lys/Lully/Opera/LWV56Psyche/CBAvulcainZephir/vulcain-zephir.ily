@@ -1,14 +1,14 @@
 \zephirMark {
   r8 si16 re'16 si8 si16 si16 sol8 sol16 sol16 sol8 sol16 fad16 |
   la8 la8 r16 la16 la16 si16 do'8 do'16 mi'16 do'8 do'16 si16 |
-  si4 
+  si4
 }
 \vulcainMark {
   r16 sol'16 sol'16 sol'16 mi'8 mi'8 |
   dod'4 dod'8 dod'8 re'4 re'8 mi'8 |
   fad'8 fad'8 re'8. re'16 re'4 do'8. do'16 |
   do'4 si8 do'8 la4 la8 si8 |
-  sol2 
+  sol2
 }
 \zephirMark {
   r8 si8 |
@@ -44,7 +44,7 @@
   re'4. re'8 re'8 re'8 |
   mi'4 fad'4. sol'8 |
   si4 ( la2 )|
-  sol4. 
+  sol4.
 }
 \vulcainMark {
   sol'8 re'8 re'8 |

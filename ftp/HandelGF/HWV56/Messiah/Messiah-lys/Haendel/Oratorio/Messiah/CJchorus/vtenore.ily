@@ -72,4 +72,3 @@ R1^\fermataMarkup |
 re'2 fad' |
 mi'1 |
 fad'\breve*1/2 |
-

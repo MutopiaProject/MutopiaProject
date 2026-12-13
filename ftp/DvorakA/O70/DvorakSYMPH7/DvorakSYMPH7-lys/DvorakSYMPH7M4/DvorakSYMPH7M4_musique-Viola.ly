@@ -23,18 +23,18 @@ SgMdViola =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
-  \tag #'partScore 
-    \cueEventType
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 1 2)
   \tag #'partScore
-    \oneMMRNumberOn
+  \cueEventType
+  \tag #'partScore
+  \oneMMRNumberOn
 
   \TempoIV
 
   R1
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3
+  \override DynamicLineSpanner #'staff-padding = #3
 
   <d f>1 \fz \> ~
   <<{q}{s4 s s s8 s \!}>>
@@ -46,7 +46,7 @@ SgMdViola =
   <f a>2-- ( \pp <g a>-- )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   <g a>2. f4--
   <e! g>2-- ( <f a>-- )
@@ -61,7 +61,7 @@ SgMdViola =
   q-. \bracketedPP <d f>-.
 
   \tag #'partScore
-    \noBreak  % Pour ne pas couper le spanner
+  \noBreak  % Pour ne pas couper le spanner
 
   \tag #'partScore {
     \override DynamicLineSpanner #'staff-padding = #3
@@ -79,7 +79,7 @@ SgMdViola =
   <b' d>4-. \f r r2
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   r2 r4 \times 2/3 {a8 \f ( d f}
   a4 ) r r2
@@ -127,7 +127,7 @@ SgMdViola =
   r g!4-^ e-^ a-^
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1
+  \once \override Score.MetronomeMark #'X-offset = #1
   \TempoIVIT
 
   \mark \default
@@ -139,7 +139,7 @@ SgMdViola =
   R1
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   r2 \times 2/3 {\once \override Hairpin #'rotation = #'(10 0 0) a8 \f \< ( cis e} a8-. \! ) [r16 a16-.]
   r4 d,2:16-^ \ff cis4:
@@ -238,12 +238,12 @@ SgMdViola =
   aes8: \ff c: e: f: r2
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.4
+  \override DynamicLineSpanner #'staff-padding = #1.4
 
   <b, d>1-> \fz
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.8
+  \override DynamicLineSpanner #'staff-padding = #1.8
 
   <g e'>4 \fz r <gis d'> \fz r
   <a c> \fz r <f b d> \fz r
@@ -254,7 +254,7 @@ SgMdViola =
   <c' a'> \fz r <b! d> \fz r
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \bar "||"
 
@@ -275,11 +275,11 @@ SgMdViola =
   R1
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVPRit
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #15
+  \once \override MultiMeasureRest #'minimum-length = #15
 
   R1 * 4
 
@@ -287,7 +287,7 @@ SgMdViola =
   \mark \default
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
 
   r2 e'4 \pp \Pizz r
@@ -323,62 +323,66 @@ SgMdViola =
   fis,: \pp g:
 
   \tag #'partScore {
-    <<{
-      fis2 ( g
-      fis1 )
-      fis2 ( g ~
-      g1 )
-      g2 ( aes
-      g1 )
-      g2 ( aes ~
-      aes1 )
-      a!2 ( bes ~
-      bes1 )
-      bes2 ( b )
-    }
-    {
-      \override DynamicLineSpanner #'staff-padding = #2.5
-      s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
-      s1
-      s2 \< s2 \!
-      s2 -\tweak #'minimum-length #5 \> s2 \!
-      s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
-      \dynamicLineSpannerStandard
-    }>>
+    <<
+      {
+        fis2 ( g
+        fis1 )
+        fis2 ( g ~
+        g1 )
+        g2 ( aes
+        g1 )
+        g2 ( aes ~
+        aes1 )
+        a!2 ( bes ~
+        bes1 )
+        bes2 ( b )
+      }
+      {
+        \override DynamicLineSpanner #'staff-padding = #2.5
+        s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
+        s1
+        s2 \< s2 \!
+        s2 -\tweak #'minimum-length #5 \> s2 \!
+        s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 -\tweak #'minimum-length #5 \> s s s8 \!
+        \dynamicLineSpannerStandard
+      }
+    >>
   }
   \elseTag #'partScore {
-    <<{
-      fis2 ( g
-      fis1 )
-      fis2 ( g ~
-      g1 )
-      g2 ( aes
-      g1 )
-      g2 ( aes ~
-      aes1 )
-      a!2 ( bes ~
-      bes1 )
-      bes2 ( b )
-    }
-    {
-      s4 \< s8 s16 s s8 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 \> s s s8 \!
-      s1
-      s2 \< s2 \!
-      s2 \> s2 \!
-      s4 \< s8 s16 s s8 \> s s s8 \!
-      s1
-      s4 \< s8 s16 s s8 \> s s s8 \!
-    }>>
+    <<
+      {
+        fis2 ( g
+        fis1 )
+        fis2 ( g ~
+        g1 )
+        g2 ( aes
+        g1 )
+        g2 ( aes ~
+        aes1 )
+        a!2 ( bes ~
+        bes1 )
+        bes2 ( b )
+      }
+      {
+        s4 \< s8 s16 s s8 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 \> s s s8 \!
+        s1
+        s2 \< s2 \!
+        s2 \> s2 \!
+        s4 \< s8 s16 s s8 \> s s s8 \!
+        s1
+        s4 \< s8 s16 s s8 \> s s s8 \!
+      }
+    >>
   }
 
   b2:32 \cresc b:
@@ -474,7 +478,7 @@ SgMdViola =
     aes: \< aes,:
 
     \tag #'partScore
-      \noBreak  % Pour ne pas couper le spanner
+    \noBreak  % Pour ne pas couper le spanner
 
     gis: b':
     b: b,:
@@ -530,7 +534,7 @@ SgMdViola =
   cis e e cis d f f d
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   g \< cis cis bes \! bes \> g g e \!
   cis \< e e cis d f f d \!
@@ -540,7 +544,7 @@ SgMdViola =
   <gis b>4 \ff r r \times 2/3 {a,8 d e}
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   f4 r r2
   R1 * 3
@@ -551,7 +555,7 @@ SgMdViola =
   R1 * 6
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \key d \major
   \leftDynamic <d fis>2 \MPespress \bindDynamics ( g4 e )
@@ -625,7 +629,7 @@ SgMdViola =
   c1^^ \fz
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #1.8
+  \override DynamicLineSpanner #'staff-padding = #1.8
 
   b'4. \fz d8 b4. \fz d8
   <d, b'>1:16 \fz
@@ -634,7 +638,7 @@ SgMdViola =
   <d f>1: \ffz
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   <gis d'>: \ffz
 
@@ -726,9 +730,9 @@ voiceSgMdViola = \new Voice {
   \time 2/2
   \set Staff.instrumentName = \markup {\fontsize #3 "Viole"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vle"
+  \set Staff.shortInstrumentName = "Vle"
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef alto

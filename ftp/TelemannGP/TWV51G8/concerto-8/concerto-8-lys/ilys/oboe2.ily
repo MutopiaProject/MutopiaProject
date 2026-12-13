@@ -1,135 +1,135 @@
 oboeIIFirstMov = \relative c'' {
   \globalFirstMov
-    g'8 b,16 c d8 e16 fis
-    g8 b,16 c d8 e16 fis
+  g'8 b,16 c d8 e16 fis
+  g8 b,16 c d8 e16 fis
   | g8 g, r d'
-    g g g a16 g
+  g g g a16 g
   | fis8 g16 fis e8 fis16 e
-    d8 d, d' d
+  d8 d, d' d
   | d8 d, d' d
-    d e16 fis g8 a16 g
+  d e16 fis g8 a16 g
   | fis8 g16 fis e8 fis16 e
-    d8 e16 d c8 d16 c
+  d8 e16 d c8 d16 c
   | b8 b b a
-    g g g a
+  g g g a
   | b8 b b a
-    g g g a
+  g g g a
   | b g d'4
-    b8 g g'4
+  b8 g g'4
   | b,8 a16 g a8 fis
-    g4 r
+  g4 r
 
-    % 10
+  % 10
   | R1*2
 
   | r2
-    g'8 b,16 c d8 e16 fis
+  g'8 b,16 c d8 e16 fis
   | g8 b,16 c d8 e16 fis
-    g8 g, r4
+  g8 g, r4
   | R1*5
 
   | a'8 cis,16 d e8 fis16 gis
-    a8 cis,16 d e8 fis16 gis
+  a8 cis,16 d e8 fis16 gis
 
-    % 20
+  % 20
   | a8 a, r cis
-    d4 r8 d
+  d4 r8 d
   | cis4 r8 cis
-    d4 r8 d
+  d4 r8 d
   | cis4 cis8 a
-    d4 d8 b
+  d4 d8 b
   | e4 e8 a,
-    d2~
+  d2~
   | d1~
 
   | d4 r
-    r2
+  r2
   | d8 fis,16 g a8 b16 cis
-    d8 fis,16 g a8 b16 cis
+  d8 fis,16 g a8 b16 cis
   | d8 d, r a'
-    d d d e16 d
+  d d d e16 d
   | cis8 d16 cis b8 cis16 b
-    a4 a8 a
+  a4 a8 a
   | a4 a8 a
-    a b16 cis d8 e16 d
+  a b16 cis d8 e16 d
 
-    % 30
+  % 30
   | cis8 d16 cis b8 cis16 b
-    a8 b16 a g8 a16 g
+  a8 b16 a g8 a16 g
   | fis8 fis fis e
-    d d d e
+  d d d e
   | fis8 fis fis e
-    d d d e
+  d d d e
   | fis d a'4
-    fis8 d d'4
+  fis8 d d'4
   | fis,8 g16 e e8. d16
-    d4 r
+  d4 r
   | R1*9
 
   | r8 c'16 d e8 fis16 gis
-    a8  c,16 d e8 fis16 gis
+  a8  c,16 d e8 fis16 gis
   | a8 a, r e'16 fis
-    g e e g g e e g
+  g e e g g e e g
   | fis8 d d, d'16 e
-    f d d f f d d f
+  f d d f f d d f
   | e8 c8 c, c'16 d
-    e c c e e c c e
+  e c c e e c c e
   | d a a d d a a d
-    b g g b b g g b
+  b g g b b g g b
   | a e e a a e e a
-    fis4 r8 fis
+  fis4 r8 fis
 
-    % 50
+  % 50
   | g4 r8 g
-    fis4 r8 fis
+  fis4 r8 fis
   | e4 r8 e
-    d4 r8 d
+  d4 r8 d
   | d4 r8 d
-    a'4 r8 a
+  a'4 r8 a
   | g4 r8 g
-    g4 e'8 c
+  g4 e'8 c
   | a4 b8 gis
-    e4 a8 fis
+  e4 a8 fis
   | g1~
 
   | g2~
-    g4 r
+  g4 r
   | r2
-    g'8 b,16 c d8 e16 fis
+  g'8 b,16 c d8 e16 fis
   | g8 b,16 c d8 e16 fis
-    g8 g, r4
+  g8 g, r4
   | b4 r
-    d r8 b
+  d r8 b
 
-    % 60
+  % 60
   | c4 r8 a
-    b4 r8 g
+  b4 r8 g
   | a4 r8 fis
-    g4 r8 fis
+  g4 r8 fis
   | g8 g16 a b a b c
-    a4 r
+  a4 r
   | R1*3
 
   | g'8 b,16 c d8 e16 fis
-    g8 g g a16 g
+  g8 g g a16 g
   | fis8 g16 fis e8 fis16 e
-    d8 e16 d c8 d16 c
+  d8 e16 d c8 d16 c
   | b8 b b a
-    g g g a
+  g g g a
   | b8 b b a
-    g g g a
+  g g g a
 
-    % 70
+  % 70
   | b g d'4
-    b8 g g'4
+  b8 g g'4
   | b,8 a16 g a8 fis
-    g4 r
+  g4 r
   \bar "|."
 }
 
 oboeIISecondMov = \relative c'' {
   \globalSecondMov
-    g8 g g b c b r8 b
+  g8 g g b c b r8 b
   | g g g fis g4 r8 g
   | fis fis e e e e a fis
   | g g fis fis g g e8. d16
@@ -151,7 +151,7 @@ oboeIISecondMov = \relative c'' {
 
 oboeIIThirdMov = \relative c'' {
   \globalThirdMov
-    g8 g16 a b8 g b g
+  g8 g16 a b8 g b g
   | d' d16 e fis8 d fis d
   | g g16 a b8 g e a
   | fis d16 e fis8 a fis d

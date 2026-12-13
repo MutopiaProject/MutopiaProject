@@ -4,21 +4,26 @@
       \new Staff <<
         \instrumentName \markup { Violons I }
         { s2.*40 s4. s4.^\markup { Violons I } }
-        \global \includeNotes "violon1" >>
+        \global \includeNotes "violon1"
+      >>
       \new Staff <<
         \instrumentName \markup { Violons II }
         { s2.*40 s4. s4.^\markup { Violons II } }
-        \global \includeNotes "violon2" >>
+        \global \includeNotes "violon2"
+      >>
       \newHaraKiriStaffB <<
         { s2.*40 s4. s4.^"Haute-contres" }
-        \global \includeNotes "haute-contre" >>
+        \global \includeNotes "haute-contre"
+      >>
       \newHaraKiriStaffB <<
         { s2.*40 s4. s4.^"Tailles" }
-        \global \includeNotes "taille" >>
+        \global \includeNotes "taille"
+      >>
       \new Staff <<
         \instrumentName \markup Bassons
         { s2.*40 s4. s4.^"Bassons" }
-        \global \includeNotes "basson" >>
+        \global \includeNotes "basson"
+      >>
     >>
     \newHaraKiriStaffB \withLyrics <<
       { s2.*40 s4. s4.^"Chœur" }
@@ -39,11 +44,13 @@
       \new Staff <<
         \instrumentName \markup { Basse continue }
         { s2.*40 s4. s4.^"Basse continue" }
-        \global \includeNotes "basse" >>
+        \global \includeNotes "basse"
+      >>
       \newHaraKiriStaffB <<
         { s2.*40 s4. s4.-"Contre-basse" }
-        \global \includeNotes "contre-basse" >>
+        \global \includeNotes "contre-basse"
       >>
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 92 4) } }

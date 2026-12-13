@@ -23,4 +23,4 @@ r4 fa'2 |
 r4 sol'2 |
 fa'4 fa'4 sol'4 |
 fa'4 fa'4. -\prall fa'8 |
-fa'2. 
+fa'2.

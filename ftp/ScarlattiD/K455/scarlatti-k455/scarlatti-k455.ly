@@ -17,17 +17,17 @@
   date = ""
   style = "Baroque"
   source = "Italian Digital Library www.internetculturale.it"
-  
+
   maintainer = "Knute Snortum"
   maintainerEmail = "knute (at) snortum (dot) net"
   license = "CC-BY-SA-4.0"
-  
+
   mutopiacomposer = "ScarlattiD"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2016/01/25-2104"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/01/25-2104"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 %--------Definitions
@@ -47,8 +47,8 @@ voltaOneUpper = \relative {
   | c8 b d, b' b a c, a'
   | a8 g b, g' g fs a, fs'
   | g8 d b g r2
-  
-    \barNumberCheck 11
+
+  \barNumberCheck 11
   | d'8 c c b b a a g
   | fs2 r
   | d'8 c c b b a a g
@@ -59,12 +59,12 @@ voltaOneUpper = \relative {
   | cs2. a'4
   | fs2. \prall e8 d
   | e2. a4
-  | fs2. \prall e8 d 
+  | fs2. \prall e8 d
   | e4 a fs e8 d
   | a4 a' fs e8 d
   | a8 a a a a a a a
-  
-    \barNumberCheck 25
+
+  \barNumberCheck 25
   | d8 a a a a a a a
   | e'8 a, a a a a a a
   | fs'8 a, a a a a a a
@@ -79,8 +79,8 @@ voltaOneUpper = \relative {
   | a'8 a, a a b' b, b b
   | cs'8 cs, cs cs d' d, d d
   | e8 b' g e fs a d, cs
-  
-    \barNumberCheck 39
+
+  \barNumberCheck 39
   | d8 d' fs, a a g g e
   | fs8 d' fs, a a g g e
   | fs8 d fs, a a g g e
@@ -93,19 +93,19 @@ voltaOneUpper = \relative {
 }
 
 voltaOneLower = \relative {
-    \clef treble
+  \clef treble
   | g'4 a b c
   | g4 a b c
   | g4 b a fs
   | g4 \clef bass g, d' d,
   | g4 g, d' d,
   | g,1
-  | \clef treble r4 b''' a fs 
+  | \clef treble r4 b''' a fs
   | g4 \clef bass g, d' d,
   | g4 g, d' d,
   | g,4 r d'''8 b g d
-  
-    \barNumberCheck 11
+
+  \barNumberCheck 11
   | g,2 c'2
   | d8 c c b b a a g
   | fs2 g2
@@ -117,11 +117,11 @@ voltaOneLower = \relative {
   | \clef bass d,8 cs cs d d cs cs d
   | a8 gs gs a a gs gs a
   | d,8 cs cs d d cs cs d
-  | a8 b cs a d e fs g 
+  | a8 b cs a d e fs g
   | a8 b cs a d e fs g
   | \parenthesize a4 a, a a
-  
-    \barNumberCheck 25
+
+  \barNumberCheck 25
   | << { a2 s } \\ { fs4 e fs d } >>
   | << { a'1 } \\ { cs,4 b cs a } >>
   | << { a'1 } \\ { d,4 e fs d } >>
@@ -136,10 +136,10 @@ voltaOneLower = \relative {
   | fs4 d g g,
   | a'4 g fs d
   | g4 e a a,
-  
-    \barNumberCheck 39
+
+  \barNumberCheck 39
   | d4 d' e a,
-  | d,4 d' e a, 
+  | d,4 d' e a,
   | d,4 fs e a,
   | d,4 fs' e a,
   | d4 g, a a,
@@ -152,7 +152,7 @@ voltaOneLower = \relative {
 % --- Second repeat, both hands
 
 voltaTwoUpper = \relative {
-    \barNumberCheck 48
+  \barNumberCheck 48
   | a''4 a, r8 a b g
   | a'4 a, r8 a b g
   | a'8 a, b g a' a, b g
@@ -164,8 +164,8 @@ voltaTwoUpper = \relative {
   | e8 d d c c b b a
   | gs2 r
   | e'8 d d c c b b a
-  
-    \barNumberCheck 59
+
+  \barNumberCheck 59
   | gs8 e e e e e e e
   | a8 e e e e e e e
   | b'8 e, e e e e e e
@@ -180,16 +180,16 @@ voltaTwoUpper = \relative {
   | ef'8 g, g g g g g g
   | d'8 f, f f c' f, f f
   | b8 af g f ef d c b
-  
-    \barNumberCheck 73
+
+  \barNumberCheck 73
   | \repeat unfold 6 { c'8 c, c c c c c c }
   | c'8 c, c c c' c, c c
   | c'8 c, c c b' b, b b
   | a'8 a, a a g' g, g g
   | fs'8 e d c b a b cs
   | d8 d d d d d d d
-  
-    \barNumberCheck 84
+
+  \barNumberCheck 84
   | g8 d d d d d d d
   | a'8 d, d d d d d d
   | b'8 d, d d d d d d
@@ -198,8 +198,8 @@ voltaTwoUpper = \relative {
   | e'8 e, e e fs' fs, fs fs
   | g'8 g, g g g' fs e d
   | c8 a b c b g fs a
-  
-    \barNumberCheck 92
+
+  \barNumberCheck 92
   | g8 d, d d d d d d
   | a'8 d, d d d d d d
   | b'8 d, d d d d d d
@@ -208,22 +208,22 @@ voltaTwoUpper = \relative {
   | e'8 e, e e fs' fs, fs fs
   | g'8 g, g g g' fs e d
   | c8 a b c b g fs a
-  
-    \barNumberCheck 100
+
+  \barNumberCheck 100
   | g8 g' b, d d c c a
-  | b8 g' b, d d c c a 
+  | b8 g' b, d d c c a
   | b8 g b, d d c c a
   | b8 g' b, d d c c a
   | b8 g' e c b g' a, fs'
   | g8 d b g a c d fs
-  | g8 d b g a c d fs 
+  | g8 d b g a c d fs
   | g16 [ d b g ] a8 fs' g16 [ d b g ] a8 fs'
   | \appoggiatura { fs16 } g1
 }
 
 voltaTwoLower = \relative {
-    \barNumberCheck 48
-    \clef treble
+  \barNumberCheck 48
+  \clef treble
   | d'4 e fs g
   | d4 e fs g
   | << { fs4 g fs g } \\ { d2 d } >>
@@ -234,8 +234,8 @@ voltaTwoLower = \relative {
   | << { fs4 b2. ~ | b4 a2. } \\ { ds,4 b e d | c2. d4 } >>
   | \clef bass e8 d d c c b b a
   | gs2 a
-  
-    \barNumberCheck 59
+
+  \barNumberCheck 59
   | e4 e, e' d
   | << { e1 } \\ { c4 b c a } >>
   | << { e'1 } \\ { gs,4 fs gs e } >>
@@ -250,8 +250,8 @@ voltaTwoLower = \relative {
   | c4 d ef c
   | f4 g af f
   | g4 g, r2
-  
-    \barNumberCheck 73
+
+  \barNumberCheck 73
   | << { c'1 } \\ { c,4 d e c } >>
   | << { c'1 } \\ { f,4 g af f } >>
   | << { c'1 } \\ { e,4 d e c } >>
@@ -263,8 +263,8 @@ voltaTwoLower = \relative {
   | c4 d e c
   | d4 fs g e
   | d4 d, d'' c
-  
-    \barNumberCheck 84
+
+  \barNumberCheck 84
   | << { d1 } \\ { b4 a b g } >>
   | << { d'1 } \\ { fs,4 e fs d } >>
   | << { d'1 } \\ { g,4 a b g } >>
@@ -273,8 +273,8 @@ voltaTwoLower = \relative {
   | c4 a d c
   | b4 a b g
   | c4 c, d d,
-  
-    \barNumberCheck 92
+
+  \barNumberCheck 92
   | g4 a b g
   | fs4 e fs d
   | g4 a b g
@@ -283,8 +283,8 @@ voltaTwoLower = \relative {
   | c4 a d c
   | << { g'1 } \\ { b,4 a b g } >>
   | c4 a d d,
-  
-    \barNumberCheck 100
+
+  \barNumberCheck 100
   | g4 g'' a d,
   | g,4 g' a d,
   | g,,4 g' a d,
@@ -296,7 +296,7 @@ voltaTwoLower = \relative {
   | <g g'>1
 }
 
-%-------Typeset music 
+%-------Typeset music
 
 global = {
   \time 2/2
@@ -306,7 +306,7 @@ global = {
 upperStaff = {
   \clef treble
   \global
-  \tempo "Allegro" 
+  \tempo "Allegro"
   \repeat volta 2 { \voltaOneUpper \pageBreak }
   \repeat volta 2 { \voltaTwoUpper }
 }
@@ -321,7 +321,7 @@ lowerStaff = {
 \score {
   \new PianoStaff <<
     \new Staff = "upper" { \upperStaff }
-    \new Staff = "lower" { \lowerStaff } 
+    \new Staff = "lower" { \lowerStaff }
   >>
   \layout {
   }

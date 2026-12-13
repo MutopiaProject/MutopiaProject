@@ -47,4 +47,4 @@ sol'2 mi'4 |
 r la si |
 do' re' mi' |
 mi' ( re'4. ) do'8 |
-do'4 
+do'4

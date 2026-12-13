@@ -23,7 +23,7 @@ violaSecondMov =  \relative g {
   | c16-. c,-. c-. c-.^\markup { \italic stacc. } c-. c-. c-. c-.
   | c c c c b b cis cis
   | d d d d d d d d
-  | d d d d cis cis cis cis 
+  | d d d d cis cis cis cis
 
   % 20
   | d d d d d d d d

@@ -5,10 +5,9 @@
 \include "flauto-2.ly"
 
 flautiStaff =   \context Staff = "flauti" <<
-	\set Staff.midiInstrument = #"flute"
-	\set Staff.instrumentName = #"Flauti"
-	\set Staff.shortInstrumentName = #"Fl."
-	\global
-	\context Voice = "one" \partcombine \flautoI \flautoII
+  \set Staff.midiInstrument = #"flute"
+  \set Staff.instrumentName = #"Flauti"
+  \set Staff.shortInstrumentName = #"Fl."
+  \global
+  \context Voice = "one" \partcombine \flautoI \flautoII
 >>
-

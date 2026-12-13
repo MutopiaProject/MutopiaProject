@@ -1,4 +1,4 @@
-% This typesetting is dedicated to Shaka Sankofa, a.k.a. Gary Graham, a 
+% This typesetting is dedicated to Shaka Sankofa, a.k.a. Gary Graham, a
 % juvenile murder defendant who was executed by Texas on the evening of
 % Friday June 22, 2000 after 19 years on death row.
 
@@ -8,10 +8,10 @@
 % I don't know if there's a piano arrangement which is out of copyright.
 
 \header {
-    \include "header.ly"
-    subtitle =	"for violin and strings (Violin 1)"
-    % Want "Violin 1" to appear in subtitle
-    filename = "violin1.ly"
+  \include "header.ly"
+  subtitle =	"for violin and strings (Violin 1)"
+  % Want "Violin 1" to appear in subtitle
+  filename = "violin1.ly"
 }
 
 \version "2.16.0"
@@ -23,58 +23,58 @@
 
 % 1st movement, printed version
 \score {
-     \context Voice = ViolinI {
-        \key e \major \timeB
-        \violinBB
-    }
-    \header {
-        piece = \pieceB
-        opus = ""
-    }
+  \context Voice = ViolinI {
+    \key e \major \timeB
+    \violinBB
+  }
+  \header {
+    piece = \pieceB
+    opus = ""
+  }
 }
 
 % 1st movement, midi version
 \score {
-     \context Voice = ViolinI {
-	\set Staff.midiInstrument = \violinMidiInstrument
-        \key e \major \timeB
-        \violinBBMidi
-    }
-    \midi {
-      \tempo 4 = 110
-    }
+  \context Voice = ViolinI {
+    \set Staff.midiInstrument = \violinMidiInstrument
+    \key e \major \timeB
+    \violinBBMidi
+  }
+  \midi {
+    \tempo 4 = 110
+  }
 }
 
 % 2nd movement
 \score {
-     \context Voice = ViolinI {
-        \set Staff.midiInstrument = \violinMidiInstrument
-	\key e \major \timeC
-        \violinBC
-    }
-    \header {
-        piece = \pieceC
-        opus = ""
-        }
-    \layout {}
-    \midi {
-      \tempo 4 = 50
-    }
+  \context Voice = ViolinI {
+    \set Staff.midiInstrument = \violinMidiInstrument
+    \key e \major \timeC
+    \violinBC
+  }
+  \header {
+    piece = \pieceC
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 50
+  }
 }
 
 % 3rd movement
 \score {
-     \context Voice = ViolinI {
-        \set Staff.midiInstrument = \violinMidiInstrument
-	\key e \major \timeD
-        \violinBD
-    }
-    \header {
-        piece = \pieceD
-        opus = ""
-        }
-    \layout {}
-    \midi {
-      \tempo 4 = 120
-    }
+  \context Voice = ViolinI {
+    \set Staff.midiInstrument = \violinMidiInstrument
+    \key e \major \timeD
+    \violinBD
+  }
+  \header {
+    piece = \pieceD
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 120
+  }
 }

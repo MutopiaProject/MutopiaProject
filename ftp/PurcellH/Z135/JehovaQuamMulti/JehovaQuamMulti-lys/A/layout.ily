@@ -1,34 +1,34 @@
-\time 2/2 
-\markUpBegin \mark \markup { \bold "5 Voc:" } 
+\time 2/2
+\markUpBegin \mark \markup { \bold "5 Voc:" }
 s1*21 | % 1-21
-\bar "||" 
+\bar "||"
 \mLineBreak
 
 %tenor
 \newSpacingSection
-\time 4/4 
-\markUpBegin \mark \markup { \bold "Solus"} 
+\time 4/4
+\markUpBegin \mark \markup { \bold "Solus"}
 s1*5 | % 22-26
-\bar "||" 
+\bar "||"
 
 \newSpacingSection
 \override Score.TimeSignature #'style = #'single-digit
-\time 3/2 
+\time 3/2
 \set Score.tempoHideNote = ##t
 \tempo 2 = 120
 s1.*12 |% 27-38
-\bar "||" 
+\bar "||"
 \mLineBreak
 
 %tutti
 \newSpacingSection
 \revert Score.TimeSignature #'style
-\time 4/4 
-\markUpBegin \mark \markup { \bold "5 Voc:" } 
+\time 4/4
+\markUpBegin \mark \markup { \bold "5 Voc:" }
 \set Score.tempoHideNote = ##t
 \tempo 4 = 90
 s1*14 | % 39-52
-\bar "||" 
+\bar "||"
 %\mLineBreak
 \newSpacingSection
 s1*14 | % 39-66
@@ -36,14 +36,14 @@ s1*14 | % 39-66
 \mLineBreak
 
 %basso
-\markUpBegin \mark \markup { \bold "Solus" } 
+\markUpBegin \mark \markup { \bold "Solus" }
 \newSpacingSection
 s1*5 |% 67-71
 \bar "||"
 
 \newSpacingSection
 \override Score.TimeSignature #'style = #'single-digit
-\time 3/2 
+\time 3/2
 \set Score.tempoHideNote = ##t
 \tempo 2 = 120
 s1.*18| % 72-89
@@ -51,19 +51,19 @@ s1.*18| % 72-89
 
 \newSpacingSection
 \revert Score.TimeSignature #'style
-\time 2/2 
+\time 2/2
 \set Score.tempoHideNote = ##t
 \tempo 4 = 90
 s1*7 |% 90-96
-\bar "||" 
+\bar "||"
 \mLineBreak
 
 %tutti
 \newSpacingSection
 \override Score.TimeSignature #'style = #'single-digit
-\time 3/2 
+\time 3/2
 \set Score.tempoHideNote = ##t
 \tempo 2 = 120
-\markUpBegin \mark \markup { \bold "5 Voc:" } 
+\markUpBegin \mark \markup { \bold "5 Voc:" }
 s1.*35 | % 97-131
-\bar "|." 
+\bar "|."

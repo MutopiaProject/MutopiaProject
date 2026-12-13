@@ -5,9 +5,9 @@
 % LESSON VII: Prelude in A minor
 
 \score {
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVIIUpperPrel
-	    \new Staff = "lower" \LessonVIILowerPrel
-	>>
-	\layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonVIIUpperPrel
+    \new Staff = "lower" \LessonVIILowerPrel
+  >>
+  \layout { }
 }

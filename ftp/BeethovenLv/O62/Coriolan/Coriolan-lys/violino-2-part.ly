@@ -8,7 +8,7 @@ instrument = "Violin II"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\violinoIIStaff 
-	\layout {}
-	\include "coriolan-midi.ly"
+  \violinoIIStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

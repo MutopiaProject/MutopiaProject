@@ -16,8 +16,8 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2013/09/22-1873"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/09/22-1873"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 global = {
@@ -27,7 +27,7 @@ global = {
 
 pf = #(make-dynamic-script "pf")
 gpos = #(define-music-function (parser location text) (string?)
-	 #{ \mark\markup{\teeny\italic #text } #})
+          #{ \mark\markup{\teeny\italic #text } #})
 
 \paper {
   % add space between composer/opus markup and first staff
@@ -105,9 +105,9 @@ upperVoice = \relative c' {
       <cis-3>16\f <a'-2> <e-0> e e e <b-1> <gis'-2> <e-0> <a,-1>\dim <fis'-2> <e-0> |
       <gis,-3>16 <e'-2> <e-0> fis, d' e e, cis' e d, b' e |
       cis,16
-        % don't hang the sf so far below the lower beam ...
-        \once\override DynamicLineSpanner #'Y-extent = #'(4 . 2) a'\sf
-        e' fis, ais fis' b,, b' d e,, gis' e' |
+      % don't hang the sf so far below the lower beam ...
+      \once\override DynamicLineSpanner #'Y-extent = #'(4 . 2) a'\sf
+      e' fis, ais fis' b,, b' d e,, gis' e' |
       gis,16\p d'_\markup{\italic "rall."}\> e e e e\!
     } <e cis a>8 b\rest
   }
@@ -164,7 +164,7 @@ lowerVoice = \relative c' {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "Guitar tabs"
     <<
       \clef "moderntab"
@@ -172,7 +172,7 @@ lowerVoice = \relative c' {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout { }
   \midi {

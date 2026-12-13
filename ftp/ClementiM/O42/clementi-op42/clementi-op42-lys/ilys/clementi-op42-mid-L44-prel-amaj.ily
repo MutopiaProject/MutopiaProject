@@ -3,12 +3,13 @@
 
 % LESSON XLIV. Prelude in A Major.
 
-\book {   \bookOutputName "clementi-op42-les44-prel-amaj"
- \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonXLIVUpperPrel }
-	  	  \new Staff = "lower" { \global \LessonXLIVLowerPrel }
-	  >>
-	  \midi { }
+\book {
+  \bookOutputName "clementi-op42-les44-prel-amaj"
+  \score {
+    \new PianoStaff <<
+      \new Staff = "upper" { \global \LessonXLIVUpperPrel }
+      \new Staff = "lower" { \global \LessonXLIVLowerPrel }
+    >>
+    \midi { }
   }
 }

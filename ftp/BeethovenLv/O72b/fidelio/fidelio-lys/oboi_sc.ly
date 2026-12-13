@@ -12,7 +12,7 @@
   \new Staff \with {
     midiInstrument = #"oboe"
   } {
-	\new Voice = "Oboes" \theOboes
+    \new Voice = "Oboes" \theOboes
   }
   \layout {}
   \midi {

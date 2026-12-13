@@ -17,8 +17,8 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2008/05/18-1080"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/05/18-1080"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 % Acknowledgments
@@ -29,7 +29,7 @@
 
 upper = \relative c'
 {
-  \clef treble 
+  \clef treble
   \key a \minor
   \time 3/8
 
@@ -307,14 +307,14 @@ lower =
   a,4. \fermata          | % 118
 }
 
-\score 
+\score
 {
-  \new PianoStaff 
+  \new PianoStaff
   <<
     \new Staff = "upper" \upper
     \new Staff = "lower" \lower
   >>
-  
+
   \layout { }
   \header { piece = "1. Prelude" }
   \midi   { }
@@ -322,32 +322,32 @@ lower =
 
 % Beam Count function
 bc = #(define-music-function (parser location left right) (integer? integer?)
-#{
-\set stemLeftBeamCount  = #$left
-\set stemRightBeamCount = #$right   
-#})
+        #{
+          \set stemLeftBeamCount  = #$left
+          \set stemRightBeamCount = #$right
+        #})
 
 % force-hshift function
 hs = #(define-music-function (parser location hshift) (number?)
-#{
-  \once \override NoteColumn #'force-hshift = #$hshift
-#})
+        #{
+          \once \override NoteColumn #'force-hshift = #$hshift
+        #})
 
 longStem = #(define-music-function (parser location length) (number?)
-#{
-  \once \override Stem #'length = #$length
-#})
+              #{
+                \once \override Stem #'length = #$length
+              #})
 
-noStem = 
-{ 
-  \once \override Stem #'transparent = ##t 
+noStem =
+{
+  \once \override Stem #'transparent = ##t
   \once \override Stem #'length      = #12
 }
 
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key a \minor
 
   \repeat volta 2
@@ -355,63 +355,85 @@ upper = \relative c''
     \partial 4 e8 ~ e32 d c b |
 
     % 1
-    c16 b32 a d 16 c32 b e16 d32 c f16. a,32 
+    c16 b32 a d 16 c32 b e16 d32 c f16. a,32
 
-    << {                          \stemUp   \tieUp   gs32[ a b d         ~                           d 8] \noBeam ~ d 8 ~ d16 c32 b } 
-       	 \new Voice { \voiceOne   \stemDown \tieDown s 16    b16 \noBeam ~ \stemUp \shiftOnn  \tieUp \override Stem #'length = #8
-                                                                                                     b 8  \noBeam ~ b 8   s8        }
+    <<
+      {                          \stemUp   \tieUp   gs32[ a b d         ~                           d 8] \noBeam ~ d 8 ~ d16 c32 b }
+      \new Voice {
+        \voiceOne   \stemDown \tieDown s 16    b16 \noBeam ~ \stemUp \shiftOnn  \tieUp \override Stem #'length = #8
+        b 8  \noBeam ~ b 8   s8
+      }
 
-       	 \new Voice { \voiceThree \stemDown \tieDown gs 8        \noBeam ~ \stemUp \shiftOnnn \tieUp gs8  \noBeam ~ gs8   s8        } 
-       	 \new Voice { \voiceTwo                      s  8                                            e 8  \noBeam ~ e 8   s8        } >>  |
+      \new Voice { \voiceThree \stemDown \tieDown gs 8        \noBeam ~ \stemUp \shiftOnnn \tieUp gs8  \noBeam ~ gs8   s8        }
+      \new Voice { \voiceTwo                      s  8                                            e 8  \noBeam ~ e 8   s8        }
+    >>  |
 
     % 2
-    << {            c'4 ~               c16. a32 d8      f, \prall e ~  e32[ g f e     a16 b32 c] ~ } \\
-       {            r32 b[ a gs a16 e]  f8.         f16  d8        c    s4                          } \\
-       { \voiceFour s4                  s8. \hs #.4 d16  s4             s16.     \tieUp e32 ~ e8           } >> |
-                                                                                 % The source has e8. here, 
-					      	                                 % but that's an abuse of notation 
-                                                                                 % that LilyPond doesn't support. 
-	 					                                      
+    <<
+      {            c'4 ~               c16. a32 d8      f, \prall e ~  e32[ g f e     a16 b32 c] ~ } \\
+      {            r32 b[ a gs a16 e]  f8.         f16  d8        c    s4                          } \\
+      { \voiceFour s4                  s8. \hs #.4 d16  s4             s16.     \tieUp e32 ~ e8           }
+    >> |
+    % The source has e8. here,
+    % but that's an abuse of notation
+    % that LilyPond doesn't support.
 
-% Without a line break here, measures 2 and 3 end up on the same line,
-% and then the e32 ~ e8 tie in measure 2 gets squeezed down to nothing,
-% and I couldn't find a good way to unsqueeze it.
-\break
+
+    % Without a line break here, measures 2 and 3 end up on the same line,
+    % and then the e32 ~ e8 tie in measure 2 gets squeezed down to nothing,
+    % and I couldn't find a good way to unsqueeze it.
+    \break
 
     % 3
-    << { c'4 ~              c32[ a g fs! b16 c32 d] ~  d4 ~                d32[ f e d      gs16 a32 b] } \\
-       { fs,16[ g32 a d,8]  s4                         gs16[ a32 b e,8] ~  e32  s16 d'32 ~ d8 ~        } >>  |
-                                                                                    % The source has d8. here.  
-                                                                                    %  cf. measure 2
+    <<
+      { c'4 ~              c32[ a g fs! b16 c32 d] ~  d4 ~                d32[ f e d      gs16 a32 b] } \\
+      { fs,16[ g32 a d,8]  s4                         gs16[ a32 b e,8] ~  e32  s16 d'32 ~ d8 ~        }
+    >>  |
+    % The source has d8. here.
+    %  cf. measure 2
 
     % 4
-    << { e8.            a16 ~ a16.[ f32 e16. d32] } \\
-       { d32[ d c b c8]       b4                  } >> \override Script #'padding = #2
-                                                       c8 \prall b16 a e'16.[ \bc #2 #3 d32 \bc #3 #3 c b c e]   |
+    <<
+      { e8.            a16 ~ a16.[ f32 e16. d32] } \\
+      { d32[ d c b c8]       b4                  }
+    >> \override Script #'padding = #2
+    c8 \prall b16 a e'16.[ \bc #2 #3 d32 \bc #3 #3 c b c e]   |
 
     % 5
-    g16.[ \bc #2 #3 d32 \bc #3 #3 c b c e] << { a4 ~            a32[ d, e fs g16. a32] b4 ~ } \\
-          				      { r16 c, d16. a32 b4                     s4   } >> |
+    g16.[ \bc #2 #3 d32 \bc #3 #3 c b c e] <<
+      { a4 ~            a32[ d, e fs g16. a32] b4 ~ } \\
+      { r16 c, d16. a32 b4                     s4   }
+    >> |
 
-% Without a page break here, the downprall in measure 6 gets pushed into the beams in measure 4.
-% The score takes 3 pages either way.
-\pageBreak
+    % Without a page break here, the downprall in measure 6 gets pushed into the beams in measure 4.
+    % The score takes 3 pages either way.
+    \pageBreak
 
     % 6
-    << { b'32[ e, fs gs a16. b32]   c16.[ fs,!32 g16. \downprall a32]  ds,16.[ \prall    cs32          b8] ~      b32[ b cs! ds! cs16. \prall b32] } \\
-       { r8             e, \noBeam  a8.               g16              fs 16.[ \bc #2 #3 e32 \bc #3 #3 ds e fs16] r8             fs!               } >> |
+    <<
+      { b'32[ e, fs gs a16. b32]   c16.[ fs,!32 g16. \downprall a32]  ds,16.[ \prall    cs32          b8] ~      b32[ b cs! ds! cs16. \prall b32] } \\
+      { r8             e, \noBeam  a8.               g16              fs 16.[ \bc #2 #3 e32 \bc #3 #3 ds e fs16] r8             fs!               }
+    >> |
 
     % 7
-    << { e'32[ b c! d! c16. \prall b32]  fs'4                            g,32[ e' fs! g fs16. \prall e32]  as4                              } \\
-       { s4                              \once \override Beam  #'positions = #'(-5 . -5)
-          			         fs32[ a, b c b16. ^\prall a32]  g4                                as'32[ e fs g fs16. ^\prall e32] } \\
-       { \voiceFour r8  e,8 \noBeam  ~   \once \override Beam  #'positions = #'(-7 . -7)  
-          			         \hs #-1 e8   \hs #.3 ds         s4                                s4                               } >> |
+    <<
+      { e'32[ b c! d! c16. \prall b32]  fs'4                            g,32[ e' fs! g fs16. \prall e32]  as4                              } \\
+      {
+        s4                              \once \override Beam  #'positions = #'(-5 . -5)
+        fs32[ a, b c b16. ^\prall a32]  g4                                as'32[ e fs g fs16. ^\prall e32]
+      } \\
+      {
+        \voiceFour r8  e,8 \noBeam  ~   \once \override Beam  #'positions = #'(-7 . -7)
+        \hs #-1 e8   \hs #.3 ds         s4                                s4
+      }
+    >> |
 
     % 8
-    << { ds'32[ a'! g fs g16. e32] ~  e8           fs16. ds32  ds8[( e ]) } \\
-       { ds4                          c16[ b32 a ~ a8]         a 8[  gs]  } \\
-       { s4                           s4                       b4         } >>
+    <<
+      { ds'32[ a'! g fs g16. e32] ~  e8           fs16. ds32  ds8[( e ]) } \\
+      { ds4                          c16[ b32 a ~ a8]         a 8[  gs]  } \\
+      { s4                           s4                       b4         }
+    >>
   }
 
   \repeat volta 2
@@ -419,42 +441,60 @@ upper = \relative c''
     \stemDown b16[ d!32 c b c d16] |
 
     % 9
-    << { s4                        s4                    c 16 d32 e32  ~       e8   s4                     } \\
-       { gs,16 a32 b e,16 gs!32 b  d16 c32 b f'16 e32 d  s 8                   a8 ~ a32[ b c d e16 f32 g!] } \\
-       { \voiceFour s4             s4                    c,8 ~ \noBeam \stemUp c8   s4                     } >> |
+    <<
+      { s4                        s4                    c 16 d32 e32  ~       e8   s4                     } \\
+      { gs,16 a32 b e,16 gs!32 b  d16 c32 b f'16 e32 d  s 8                   a8 ~ a32[ b c d e16 f32 g!] } \\
+      { \voiceFour s4             s4                    c,8 ~ \noBeam \stemUp c8   s4                     }
+    >> |
 
 
     % 10
-    << { s4                        s4                     s16 s32 \noStem a'32 ~ \longStem #8 a 8    s8         s16 s32 \noStem bf 32  ~ } \\
-       { cs,16 d32 e a,16 cs!32 e  g16 f32 e bf'16 a32 g  f16 g32         a 32                d,8 ~  d32[ f e d g16 a32         bf!  ]   } \\
-       { s4                        s4                     s8                                  f 8    s4                                  } >> |
+    <<
+      { s4                        s4                     s16 s32 \noStem a'32 ~ \longStem #8 a 8    s8         s16 s32 \noStem bf 32  ~ } \\
+      { cs,16 d32 e a,16 cs!32 e  g16 f32 e bf'16 a32 g  f16 g32         a 32                d,8 ~  d32[ f e d g16 a32         bf!  ]   } \\
+      { s4                        s4                     s8                                  f 8    s4                                  }
+    >> |
 
     % 11
-    << { bf4                           s8        s16 s32 \noStem a32 ~ a4                               s4                    } \\
-       { e16[ f32         g     c,8] ~ c32 e d c f16 g32         a32   d,16[ e32         f32   bf,8] ~  bf32 d c bf e16 f32 g } \\
-       { s16  s32 \noStem g32 ~ g 8    s4                              s 16  s32 \noStem f32 ~ f  8     s4                    } >> |
+    <<
+      { bf4                           s8        s16 s32 \noStem a32 ~ a4                               s4                    } \\
+      { e16[ f32         g     c,8] ~ c32 e d c f16 g32         a32   d,16[ e32         f32   bf,8] ~  bf32 d c bf e16 f32 g } \\
+      { s16  s32 \noStem g32 ~ g 8    s4                              s 16  s32 \noStem f32 ~ f  8     s4                    }
+    >> |
 
     % 12
-    << { a,32[ g' f e f16 d] ~  d[ cs32 d e d cs16]  d4                   s4                 } \\
-       { a4                     g4 ~                 g32[ g f e f g a16]  d,32[ f a c b16 a] } >> | 
+    <<
+      { a,32[ g' f e f16 d] ~  d[ cs32 d e d cs16]  d4                   s4                 } \\
+      { a4                     g4 ~                 g32[ g f e f g a16]  d,32[ f a c b16 a] }
+    >> |
 
     % 13
-    << { s4                  f'4 ~             f32[ f e d e16. c32]  a4 ~                   } \\
-       { b16.[ c32 b a b d]  r16 c16 d16. b32  c4                    r32 g32[ f e f16. d32] } >> | 
+    <<
+      { s4                  f'4 ~             f32[ f e d e16. c32]  a4 ~                   } \\
+      { b16.[ c32 b a b d]  r16 c16 d16. b32  c4                    r32 g32[ f e f16. d32] }
+    >> |
 
     % 14
-    << { a'32[ gs a b e, d' c b]  \override Tie #'staff-position = #'1.5
-                                  c  8[ ~     c  32 c b a]  gs!4 \prall              a8      b       } \\
-       { b,8          e           c'32[ a b c ds, 8]        r8          r32 f!32 e d r f e d r f e d } >> |
+    <<
+      {
+        a'32[ gs a b e, d' c b]  \override Tie #'staff-position = #'1.5
+        c  8[ ~     c  32 c b a]  gs!4 \prall              a8      b
+      } \\
+      { b,8          e           c'32[ a b c ds, 8]        r8          r32 f!32 e d r f e d r f e d }
+    >> |
 
     % 15
-    << { r32 a'[ b c b16. \prall a32]  r32 b[ c d c16. b32]  r32 e[ fs g! fs16. e32]  r32 a[ b c b a gs a] } \\
-       { c,,4                          gs'4                  a4                       ds4                  } >> |
-     
+    <<
+      { r32 a'[ b c b16. \prall a32]  r32 b[ c d c16. b32]  r32 e[ fs g! fs16. e32]  r32 a[ b c b a gs a] } \\
+      { c,,4                          gs'4                  a4                       ds4                  }
+    >> |
+
     % 16
-    << { d!32[ f e d e b c a]  r16 a b16. gs32  gs8 a  } \\
-       { s4                    e8[   d]         d[  c] } \\
-       { s4                    e4               e4     } >>
+    <<
+      { d!32[ f e d e b c a]  r16 a b16. gs32  gs8 a  } \\
+      { s4                    e8[   d]         d[  c] } \\
+      { s4                    e4               e4     }
+    >>
   }
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
@@ -472,15 +512,25 @@ lower =
     \partial 4 r16 a,16 c e  				   		       	    	       |
     a8[ b]  c'[ d']  e'[ ~ e'32 c' b a]  gs16[ a32 b e16 fs32 gs!]	       	    	       | % 1
     a8[ c']  d'[ g!]  c'[ ~ c'32 c e g]  c'8 ~ c'16 b32 a      		       	    	       | % 2
-    d'8[ ~ d'32 d fs a]  d'8 ~ d'16 c'32 b  e'8[ ~ e'32 c' b a]  << { gs4   ~ } \\
-       							            { gs8 e   } >> 	       | % 3
-    << { gs8[ a] ~  a[  gs]  \override Staff.NoteCollision #'merge-differently-dotted = ##t
-			     a4  ~                                   a 16. s32 s8         } \\
-       { c 8[ f]    d[  e ]  a16.[  % The source has a8. here, which is obviously wrong.
-			           \bc #2 #3 e32 \bc #3 #3 d c d e]  a,16.[ a32 g16. f32] } \\
-       { s4       f8 s8  s4                                      s4                       } >> | % 4
-    << { r8 g r a d' s s4                  } \\
-       { e4   fs  g ~  g32 a g fs! g e g b } >>                                	    	       | % 5
+    d'8[ ~ d'32 d fs a]  d'8 ~ d'16 c'32 b  e'8[ ~ e'32 c' b a]  <<
+      { gs4   ~ } \\
+      { gs8 e   }
+    >> 	       | % 3
+    <<
+      {
+        gs8[ a] ~  a[  gs]  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+        a4  ~                                   a 16. s32 s8
+      } \\
+      {
+        c 8[ f]    d[  e ]  a16.[  % The source has a8. here, which is obviously wrong.
+        \bc #2 #3 e32 \bc #3 #3 d c d e]  a,16.[ a32 g16. f32]
+      } \\
+      { s4       f8 s8  s4                                      s4                       }
+    >> | % 4
+    <<
+      { r8 g r a d' s s4                  } \\
+      { e4   fs  g ~  g32 a g fs! g e g b }
+    >>                                	    	       | % 5
     c'4 ~ c'16.[ c'32 b16. a32] b4 a                                           	    	       | % 6
     g4  fs  e8[ g]  cs16.[ e32 as16. fs!32]                                    	    	       | % 7
     c'!8 b16. a32 b8 b, e,4
@@ -492,35 +542,45 @@ lower =
     r16 e,16 fs, b, |
 
     % 9
-    << { r8 gs  b4      a4                 } \\
-       { e4     r8 e  8 a8[ ~ a32 b a gs!] } \\
-       { s4     s8 gs!8 s4                 } >> a16.[ e32 c16. e32] |
+    <<
+      { r8 gs  b4      a4                 } \\
+      { e4     r8 e  8 a8[ ~ a32 b a gs!] } \\
+      { s4     s8 gs!8 s4                 }
+    >> a16.[ e32 c16. e32] |
 
     % 10
-    << { r8   cs8 e4        d8    s8         } \\
-       { a,4.        a , 8  d8[ ~ d32 f e d] } \\ 
-       { s4       s8 cs ! 8 s4               } >> bf16.[ a32 bf16. g32] | 
+    <<
+      { r8   cs8 e4        d8    s8         } \\
+      { a,4.        a , 8  d8[ ~ d32 f e d] } \\
+      { s4       s8 cs ! 8 s4               }
+    >> bf16.[ a32 bf16. g32] |
 
     % 11
-    c'8[ ~ c'32 e d c]  a16.[ g32 a16. f32]  bf8[ ~ bf32 a g f]  e16.[ f32 g16. e32] | 
+    c'8[ ~ c'32 e d c]  a16.[ g32 a16. f32]  bf8[ ~ bf32 a g f]  e16.[ f32 g16. e32] |
 
     % 12
-    cs'8[ d'] a[ a,] << { r8 a4.      } \\
-		        { d4     f8 d } >> | 
+    cs'8[ d'] a[ a,] <<
+      { r8 a4.      } \\
+      { d4     f8 d }
+    >> |
 
     % 13
     g8[ d]  b,[ g,]  c4 ~  c16.[ cs32 d16. e32] |
 
     % 14
-    << { f8[ gs,]  a,[ fs,]  e,32 b, c d e8 ~  fs8[ gs] } \\
-       { s4        s4        s8  \noStem e8 ~  e4       } >> | 
+    <<
+      { f8[ gs,]  a,[ fs,]  e,32 b, c d e8 ~  fs8[ gs] } \\
+      { s4        s4        s8  \noStem e8 ~  e4       }
+    >> |
 
     % 15
-    a8[ e]  b[ e]  c'[ a]  fs[ gs16 a] | 
+    a8[ e]  b[ e]  c'[ a]  fs[ gs16 a] |
 
     % 16
-    << { gs8[ a]    } \\ 
-       { b,8  c16 d } >> e8[ e,]  a,4
+    <<
+      { gs8[ a]    } \\
+      { b,8  c16 d }
+    >> e8[ e,]  a,4
   }
 
   \override Staff.RehearsalMark #'direction = #-1
@@ -528,33 +588,33 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "2. Allemande" }
 
-  \midi   
+  \midi
   {
-    \context 
+    \context
     {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 40 4)
@@ -567,7 +627,7 @@ voiceFive = #(context-spec-music (make-voice-props-set 4) 'Voice)
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key a \minor
   \time 3/4
 
@@ -593,9 +653,11 @@ upper = \relative c''
     e8 c'16 d d4. \trill c16 d        	    | % 17
     e4 ~  e16 d c b  c e c a          	    | % 18
     gs16 b gs e  d f e d  c e c a     	    | % 19
-    << { \voiceOne   e'2 } \\
-       { \voiceThree b 2 } \\
-       { \voiceFive  gs2 } >>
+    <<
+      { \voiceOne   e'2 } \\
+      { \voiceThree b 2 } \\
+      { \voiceFive  gs2 }
+    >>
 
   }
 
@@ -672,10 +734,14 @@ lower =
     gs4  r8 r16 a16  b8. gs16          		 | % 16
     a8. g!16  f4.  e16 f               		 | % 17
     e16 gs b gs  e2 ~                  		 | % 18
-    e16 gs b gs << { r8 r16 gs!16  a8. fs16 } \\
-		   { e2 ~                   } >> | % 19
-    << { s4 e,4 } \\
-       { e4 s 4 } >>
+    e16 gs b gs <<
+      { r8 r16 gs!16  a8. fs16 } \\
+      { e2 ~                   }
+    >> | % 19
+    <<
+      { s4 e,4 } \\
+      { e4 s 4 }
+    >>
 
   }
 
@@ -725,31 +791,31 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "3. Courante" }
 
-  \midi   
+  \midi
   {
   }
 }
@@ -760,105 +826,167 @@ ttt = { \set tupletSpannerDuration = #(ly:make-moment 1 8) }
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key a \minor
   \time 3/4
 
   \repeat volta 2
   {
-    \partial 8*3 << { a8 gs \prall a } \\
-		    { r8 r4          } >> |
-    
-    << { e8[ \times 2/3 { f16 e d] }  e8 e   e e } \\
-       { r4                           r8 c8  b c } >> | % 1
+    \partial 8*3 <<
+      { a8 gs \prall a } \\
+      { r8 r4          }
+    >> |
 
-    << { c'8 b   r a   gs a } \\
-       { a 8 gs  r c,  b  c } >> | % 2
+    <<
+      { e8[ \times 2/3 { f16 e d] }  e8 e   e e } \\
+      { r4                           r8 c8  b c }
+    >> | % 1
 
-    << { d'8 c   r a   gs a } \\
-       { a 8 a   r c,  b  c } >> | % 3
+    <<
+      { c'8 b   r a   gs a } \\
+      { a 8 gs  r c,  b  c }
+    >> | % 2
 
-    << { f'8 e   r e   e e  } \\
-       { a,8 gs  r gs  a b  } >> | % 4
+    <<
+      { d'8 c   r a   gs a } \\
+      { a 8 a   r c,  b  c }
+    >> | % 3
 
-    << { e8[  \times 2/3 { f16 e d] }  e8[ \times 2/3 { g16 f e] }   f8[ \times 2/3 { a16 g f] } } \\
-       { c2. ~ 									                 } >> | % 5
+    <<
+      { f'8 e   r e   e e  } \\
+      { a,8 gs  r gs  a b  }
+    >> | % 4
 
-    << { g'2. ~ 							    } \\
-       { c,8[ \times 2/3 { d16 c b] }  c8[ \times 2/3 { e16 d c] }  g'8 bf, } >> | % 6
+    <<
+      { e8[  \times 2/3 { f16 e d] }  e8[ \times 2/3 { g16 f e] }   f8[ \times 2/3 { a16 g f] } } \\
+      { c2. ~ 									                 }
+    >> | % 5
 
-    << { g'8[ \times 2/3 { g16 f e] }  f8[ \times 2/3 { f16 e d] }  e8[ \times 2/3 { e16 d c] } } \\
-       { a4                            r8               b!          c4                          } >> | % 7
+    <<
+      { g'2. ~ 							    } \\
+      { c,8[ \times 2/3 { d16 c b] }  c8[ \times 2/3 { e16 d c] }  g'8 bf, }
+    >> | % 6
 
-    << { e 8 d  r c'  b c } \\
-       { c,8 b  r e   d e } >> | % 8
+    <<
+      { g'8[ \times 2/3 { g16 f e] }  f8[ \times 2/3 { f16 e d] }  e8[ \times 2/3 { e16 d c] } } \\
+      { a4                            r8               b!          c4                          }
+    >> | % 7
 
-    << { f8[ \times 2/3 { g16 f e] }  f8[ \set tupletSpannerDuration = #(ly:make-moment 1 8)
-	                                  \times 2/3 { a16 g f]  g[ f e]  f[ e d] } } \\
-       { b4                           r4                         r4                 } >> | % 9
+    <<
+      { e 8 d  r c'  b c } \\
+      { c,8 b  r e   d e }
+    >> | % 8
 
-    << { e 8[ \times 2/3 { f16 e d] }  e8 c'  b c } \\
-       { c,4                           r8 e   d e } >> | % 10
+    <<
+      {
+        f8[ \times 2/3 { g16 f e] }  f8[ \set tupletSpannerDuration = #(ly:make-moment 1 8)
+        \times 2/3 { a16 g f]  g[ f e]  f[ e d] }
+      } \\
+      { b4                           r4                         r4                 }
+    >> | % 9
 
-    << { d8[ \times 2/3 { f16 e d]  g[ f e]  f[ e d]  e[ d c]  d[ c b] } } \\
-       { b4                         r8       a        g        f         } >> | % 11
+    <<
+      { e 8[ \times 2/3 { f16 e d] }  e8 c'  b c } \\
+      { c,4                           r8 e   d e }
+    >> | % 10
 
-    << { c'4. } \\
-       { e,4. } >>
+    <<
+      { d8[ \times 2/3 { f16 e d]  g[ f e]  f[ e d]  e[ d c]  d[ c b] } } \\
+      { b4                         r8       a        g        f         }
+    >> | % 11
+
+    <<
+      { c'4. } \\
+      { e,4. }
+    >>
   }
 
   \repeat volta 2
   {
-    << { r8 r4 } \\
-       { r8 r4 } >> | % 12
+    <<
+      { r8 r4 } \\
+      { r8 r4 }
+    >> | % 12
 
-    r4  r8 << {                   g'8        f        e         } \\
-	      { \ttt \times 2/3 { e16[ d c]  d[ c b]  c[ b a] } } >> | % 13
+    r4  r8 <<
+      {                   g'8        f        e         } \\
+      { \ttt \times 2/3 { e16[ d c]  d[ c b]  c[ b a] } }
+    >> | % 13
 
-    << {              d8[         fs]        g  r  r4 } \\
-       { \times 2/3 { b,16[ a g]  c[ b a] }  b8 r  r4 } >> | % 14
+    <<
+      {              d8[         fs]        g  r  r4 } \\
+      { \times 2/3 { b,16[ a g]  c[ b a] }  b8 r  r4 }
+    >> | % 14
 
-    << { r4  r8 \ttt \times 2/3 { f'16[ e d]  e[d cs]  d[c b] } } \\
-       { r4  r8                   a           g        f        } >> | % 15
+    <<
+      { r4  r8 \ttt \times 2/3 { f'16[ e d]  e[d cs]  d[c b] } } \\
+      { r4  r8                   a           g        f        }
+    >> | % 15
 
-    << { \times 2/3 { cs'16[ b a]  d[ cs b] }  cs8               r8          r4                  } \\
-       {              e , 8[       gs]         a 8[ \times 2/3 { a16 b cs!]  cs[ d e]  e[ f g] } } >> | % 16
+    <<
+      { \times 2/3 { cs'16[ b a]  d[ cs b] }  cs8               r8          r4                  } \\
+      {              e , 8[       gs]         a 8[ \times 2/3 { a16 b cs!]  cs[ d e]  e[ f g] } }
+    >> | % 16
 
-    << {              r4                     r8 \times 2/3 { d16[ e f]  f[ g a]  a[ bf c] } } \\
-       { \times 2/3 { f,16[ e f]  g[ f e] }  f2 ~ 					    } >> | % 17
+    <<
+      {              r4                     r8 \times 2/3 { d16[ e f]  f[ g a]  a[ bf c] } } \\
+      { \times 2/3 { f,16[ e f]  g[ f e] }  f2 ~ 					    }
+    >> | % 17
 
-    << { \times 2/3 { bf16[ a bf]  c[ bf a] }  bf!8 \times 2/3 { c,16[ d e]  e[ f g]  g[ a bf!] } } \\
-       {              f4                       e2 ~						  } >> % 18
+    <<
+      { \times 2/3 { bf16[ a bf]  c[ bf a] }  bf!8 \times 2/3 { c,16[ d e]  e[ f g]  g[ a bf!] } } \\
+      {              f4                       e2 ~						  }
+    >> % 18
 
-    << { \times 2/3 { a16[ g a]  bf[ a g] }  a8 d, e cs } \\
-       {              e4                     d8 f, g e  } >> | % 19
+    <<
+      { \times 2/3 { a16[ g a]  bf[ a g] }  a8 d, e cs } \\
+      {              e4                     d8 f, g e  }
+    >> | % 19
 
-    << { d'4. f 8 f f } \\
-       { f,4. d'8 d d } >> | % 20
+    <<
+      { d'4. f 8 f f } \\
+      { f,4. d'8 d d }
+    >> | % 20
 
-    << { f4. f8 \times 2/3 { e16[ d e]  f[ e d] } } \\
-       { d4. d8              c          b         } >> | % 21
+    <<
+      { f4. f8 \times 2/3 { e16[ d e]  f[ e d] } } \\
+      { d4. d8              c          b         }
+    >> | % 21
 
-    << { e8[ d16 e]  c8 a' gs a } \\
-       { c,4         r8 s8 s4   } >> | % 22
+    <<
+      { e8[ d16 e]  c8 a' gs a } \\
+      { c,4         r8 s8 s4   }
+    >> | % 22
 
-    << { d8[ \times 2/3 { e16 d c]  d[ c b]  c[ b a]  b[ a gs]  a[ gs fs] } } \\
-       { s4.								     } >> | % 23
+    <<
+      { d8[ \times 2/3 { e16 d c]  d[ c b]  c[ b a]  b[ a gs]  a[ gs fs] } } \\
+      { s4.								     }
+    >> | % 23
 
-    << { \times 2/3 { gs16[ a b]  a[ gs fs] }  e8 c'  b   c } \\
-       {              s8          r8           r8 a   gs! a } >> | % 24
+    <<
+      { \times 2/3 { gs16[ a b]  a[ gs fs] }  e8 c'  b   c } \\
+      {              s8          r8           r8 a   gs! a }
+    >> | % 24
 
-    << { d 8[ \times 2/3 { c16 d e] }  d8[ \times 2/3 { b16 c d]  c[ d e]  d[ e f] } } \\
-       { b,4                           r8               gs        a        b         } >> | % 25
+    <<
+      { d 8[ \times 2/3 { c16 d e] }  d8[ \times 2/3 { b16 c d]  c[ d e]  d[ e f] } } \\
+      { b,4                           r8               gs        a        b         }
+    >> | % 25
 
-    << { \times 2/3 { e 16[ d e]  f[ e d] }  e8 a   gs a } \\
-       {              gs,4                   r8 e'  d  c } >> | % 26
+    <<
+      { \times 2/3 { e 16[ d e]  f[ e d] }  e8 a   gs a } \\
+      {              gs,4                   r8 e'  d  c }
+    >> | % 26
 
-    << { d8[ \times 2/3 { f16 e d]  e[ d c]  d[ c b]  c[ b a]  b[ a gs] } } \\
-       { b4                         r8       f        e        d          } >> | % 27
+    <<
+      { d8[ \times 2/3 { f16 e d]  e[ d c]  d[ c b]  c[ b a]  b[ a gs] } } \\
+      { b4                         r8       f        e        d          }
+    >> | % 27
 
-    << { a'4. } \\
-       { c,4. } >> % 28
+    <<
+      { a'4. } \\
+      { c,4. }
+    >> % 28
   }
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
@@ -902,13 +1030,19 @@ lower =
     d8[ a, d,] \ttt \times 2/3 { a16[ g f]  f[ e d]  d[ c b,] }      | % 20
     \times 2/3 { b,16[ a, g,]  g,[ a, b,]  b,[ c d]  d[ e f]}  g8 g, | % 21
 
-    \times 2/3 { c16[ d e]  e[ f g]  g[ a g] } << { e'8 d' c' } \\
-						  { c'8 b  a  } >>   | % 22
-    << { b 8 a  b  e' d' c' } \\
-       { gs8 fs gs a  f  d  } >>				     | % 23
+    \times 2/3 { c16[ d e]  e[ f g]  g[ a g] } <<
+      { e'8 d' c' } \\
+      { c'8 b  a  }
+    >>   | % 22
+    <<
+      { b 8 a  b  e' d' c' } \\
+      { gs8 fs gs a  f  d  }
+    >>				     | % 23
 
-    << { b8 s8 s2        } \\
-       { e8 e, e, e e e, } >>					     | % 24
+    <<
+      { b8 s8 s2        } \\
+      { e8 e, e, e e e, }
+    >>					     | % 24
 
     e8  e, e, e  e e,						     | % 25
     d8  d, d, c' b a						     | % 26
@@ -921,31 +1055,31 @@ lower =
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "4. Sarabande" }
 
-  \midi   
+  \midi
   {
   }
 }
@@ -964,211 +1098,273 @@ tc = % treble cleff
 
 voiceFive = #(context-spec-music (make-voice-props-set 4) 'Voice)
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper
     \relative c''
     {
-      \clef treble 
+      \clef treble
       \key a \minor
       \time 3/4
-      
+
       \repeat volta 2
       {
-	a8[ b]  b[ \prall a16 b]  c8[ gs] 	     	     | % 1
-	a4  e   a                          	     	     | % 2
-	b8[ c]  c8[ \prall b16 c]  d8[ a] 	     	     | % 3
-	b4  e   d                          	     	     | % 4
-	d16 c b c  << { f4          e       } \\
-		      { r16 a, g f  r g f e } \\
-		      { c'4         b       } >>     	     | % 5
-	
-	<< { b16 a     gs a       d4  c                } \\
-	   { f,8   \bc f,     \tc r16 f' e d   r e d c } \\
-	   { s4                   a'           g       }  >> | % 6
+        a8[ b]  b[ \prall a16 b]  c8[ gs] 	     	     | % 1
+        a4  e   a                          	     	     | % 2
+        b8[ c]  c8[ \prall b16 c]  d8[ a] 	     	     | % 3
+        b4  e   d                          	     	     | % 4
+        d16 c b c  <<
+          { f4          e       } \\
+          { r16 a, g f  r g f e } \\
+          { c'4         b       }
+        >>     	     | % 5
 
-	<< { r16 b a gs  a b c d  e d e f } \\
-	   { d,4         c8[ b]   c[  d]  } \\
-	   { f4          e        a8  r   } >>               | % 7
+        <<
+          { b16 a     gs a       d4  c                } \\
+          { f,8   \bc f,     \tc r16 f' e d   r e d c } \\
+          { s4                   a'           g       }
+        >> | % 6
 
-	<< { gs4.   fs8 e4      } \\
-	   { e8 f e d   c \bc b } >>                         | % 8
+        <<
+          { r16 b a gs  a b c d  e d e f } \\
+          { d,4         c8[ b]   c[  d]  } \\
+          { f4          e        a8  r   }
+        >>               | % 7
 
-	<< { c'2. ~                       } \\
-	   { r8 e,16 f  f8. e32 f  g8 c,  } >>               | % 9
+        <<
+          { gs4.   fs8 e4      } \\
+          { e8 f e d   c \bc b }
+        >>                         | % 8
 
-	<< { c'16 c b c  d c b c  a' c, b c } \\
-	   { a4          r        r         } >>             | % 10
+        <<
+          { c'2. ~                       } \\
+          { r8 e,16 f  f8. e32 f  g8 c,  }
+        >>               | % 9
 
-	<< { d2. ~                       } \\
-	   { r8 a16 b  b8. a32 b  c8  a  } >>                | % 11
+        <<
+          { c'16 c b c  d c b c  a' c, b c } \\
+          { a4          r        r         }
+        >>             | % 10
 
-	<< { d16 d c d  e d c d  b' d, c d } \\
-	   { b4         r        r         } >>              | % 12
+        <<
+          { d2. ~                       } \\
+          { r8 a16 b  b8. a32 b  c8  a  }
+        >>                | % 11
 
-	<< { e4      fs8 gs  a b } \\
-	   { r8 gs,  a   b   c d } >>                        | % 13
+        <<
+          { d16 d c d  e d c d  b' d, c d } \\
+          { b4         r        r         }
+        >>              | % 12
 
-	<< { c'16 a g! a    b g fs g  a fs e fs } \\
-	   { e8[    fs,] ~  fs[ e] ~  e[   ds]  } >>         | % 14
+        <<
+          { e4      fs8 gs  a b } \\
+          { r8 gs,  a   b   c d }
+        >>                        | % 13
 
-	<< { g'16 e ds e  fs4  ds! } \\
-	   { e,8    s     r c'4 b8 } >>                      | % 15
+        <<
+          { c'16 a g! a    b g fs g  a fs e fs } \\
+          { e8[    fs,] ~  fs[ e] ~  e[   ds]  }
+        >>         | % 14
+
+        <<
+          { g'16 e ds e  fs4  ds! } \\
+          { e,8    s     r c'4 b8 }
+        >>                      | % 15
       }
 
       \alternative
       {
-	{
-	  << { e2.       } \\
-	     { a,4( gs2) } >>                                | % 16
-	}
+        {
+          <<
+            { e2.       } \\
+            { a,4( gs2) }
+          >>                                | % 16
+        }
 
-	{
-	  << { e'2.      } \\
-	     { a,4( gs2) } >>                                | % 17
-	}
+        {
+          <<
+            { e'2.      } \\
+            { a,4( gs2) }
+          >>                                | % 17
+        }
       }
-	   
+
       \repeat volta 2
       {
-	b8[ c]  c[ \prall b16 c]  d8 b               	     | % 18
-	f8 e f d e b'                                	     | % 19
+        b8[ c]  c[ \prall b16 c]  d8 b               	     | % 18
+        f8 e f d e b'                                	     | % 19
 
-	<< { cs8[ d]  d[ \prall cs16 d]  e8[ cs] } \\
-	   { e,8[ f]  f[        e16  f]  g8  r   } >> 	     | % 20
+        <<
+          { cs8[ d]  d[ \prall cs16 d]  e8[ cs] } \\
+          { e,8[ f]  f[        e16  f]  g8  r   }
+        >> 	     | % 20
 
-	<< { bf8  a  bf g a g' } \\
-	   { cs,,4   cs   cs   } \\
-	   { e4      e    e    } >>                  	     | % 21
+        <<
+          { bf8  a  bf g a g' } \\
+          { cs,,4   cs   cs   } \\
+          { e4      e    e    }
+        >>                  	     | % 21
 
-	<< { f'16 d   cs d    bf'4          a         } \\
-	   { d,,8 \bc d, \tc  r16 d'' c bf  r c bf! a } \\
-	   { s4               f'            e         } >>   | % 22
+        <<
+          { f'16 d   cs d    bf'4          a         } \\
+          { d,,8 \bc d, \tc  r16 d'' c bf  r c bf! a } \\
+          { s4               f'            e         }
+        >>   | % 22
 
-	<< { e16 d cs d  g4           f       } \\
-	   { bf,8  bf,   r16 bf' a g  r a g f } \\
-	   { s4          d'           c       } >>           | % 23
+        <<
+          { e16 d cs d  g4           f       } \\
+          { bf,8  bf,   r16 bf' a g  r a g f } \\
+          { s4          d'           c       }
+        >>           | % 23
 
-	<< { f8    e      f  e  d cs } \\
-	   { g \bc g, \tc a' g  f e  } \\
-	   { bf'4         s     s    } >>                    | % 24
+        <<
+          { f8    e      f  e  d cs } \\
+          { g \bc g, \tc a' g  f e  } \\
+          { bf'4         s     s    }
+        >>                    | % 24
 
-	<< { d2.  } \\
-	   { f,2. } >>                                       | % 25
+        <<
+          { d2.  } \\
+          { f,2. }
+        >>                                       | % 25
 
-	<<            {           f'2. ~               }
-	   \new Voice { \voiceTwo r8 d a f \bc d \tc r } >>  | % 26
+        <<
+          {           f'2. ~               }
+          \new Voice { \voiceTwo r8 d a f \bc d \tc r }
+        >>  | % 26
 
-	f'16 b, a b  c b a b  d b a b                        | % 27
+        f'16 b, a b  c b a b  d b a b                        | % 27
 
-	<<            {           e2. ~                } 
-	   \new Voice { \voiceTwo r8 c g e \bc c \tc r } >>  | % 28
+        <<
+          {           e2. ~                }
+          \new Voice { \voiceTwo r8 c g e \bc c \tc r }
+        >>  | % 28
 
-	e'16 a, gs  a  	 b   a  gs a    c   a  gs a          | % 29
-	d 16 e  f8  ~  	 f16 e  d  c    d   c  b  a          | % 30
-	b 16 c  d8  ~  	 d16 c  b  a    b   a  gs fs         | % 31
-	e 16 gs fs  e  	 a   c  b  a    d   c  b  a          | % 32
-	e' 8    d16 c  	 b   a  gs fs   e   d  c  b          | % 33
-	r 16 e  d   e    fs  e  d  e    g   e  d  e          | % 34
-	r 16 fs e   fs   gs  fs e  fs   a   fs e  fs         | % 35
-	r 16 gs fs  gs   a   gs fs gs   b   gs fs gs         | % 36 
-	r 16 a  gs  a    b   a  gs a    cs  a  gs a          | % 37
-	d 16 a  gs  a    e'  a, gs a    f'4 ~                | % 38
-	f 16 d  c   d    e   c  b  c    d   b  a  b          | % 39
+        e'16 a, gs  a  	 b   a  gs a    c   a  gs a          | % 29
+        d 16 e  f8  ~  	 f16 e  d  c    d   c  b  a          | % 30
+        b 16 c  d8  ~  	 d16 c  b  a    b   a  gs fs         | % 31
+        e 16 gs fs  e  	 a   c  b  a    d   c  b  a          | % 32
+        e' 8    d16 c  	 b   a  gs fs   e   d  c  b          | % 33
+        r 16 e  d   e    fs  e  d  e    g   e  d  e          | % 34
+        r 16 fs e   fs   gs  fs e  fs   a   fs e  fs         | % 35
+        r 16 gs fs  gs   a   gs fs gs   b   gs fs gs         | % 36
+        r 16 a  gs  a    b   a  gs a    cs  a  gs a          | % 37
+        d 16 a  gs  a    e'  a, gs a    f'4 ~                | % 38
+        f 16 d  c   d    e   c  b  c    d   b  a  b          | % 39
 
-	c 16 a  gs  a    << { b4    gs    } \\
-			    { r8 f4    e8 } >>               | % 40
+        c 16 a  gs  a    <<
+          { b4    gs    } \\
+          { r8 f4    e8 }
+        >>               | % 40
 
-	<< { a2.    } \\
-	   { d,4 c2 } >>                                     | % 41
+        <<
+          { a2.    } \\
+          { d,4 c2 }
+        >>                                     | % 41
       }
-      
+
       \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
       \override Score.RehearsalMark #'extra-offset = #'( -0.6 . 0.0 )
       \mark \markup { \musicglyph #"scripts.ufermata" }
     }
-	 
+
     \new Staff = lower
     {
       \clef bass
       \key a \minor
       \time 3/4
-      
+
       \repeat volta 2
       {
-	<< \new Voice { \voiceOne   a 4 }
-	   \new Voice { \voiceTwo   a,4 }
-	   \new Voice { \voiceThree e 4 } 
-	   \new Voice { \voiceFive  c 4 } >> r r    | % 1 
+        <<
+          \new Voice { \voiceOne   a 4 }
+          \new Voice { \voiceTwo   a,4 }
+          \new Voice { \voiceThree e 4 }
+          \new Voice { \voiceFive  c 4 }
+        >> r r    | % 1
 
-	a8[ b]   b [ \prall a16 b ]  c'8[ a] 	    | % 2
-	gs4      a                   f       	    | % 3
-	e8[ fs]  fs[ \prall e16 fs]  gs8[ e] 	    | % 4
-	a8 a,    s4                  s4      	    | % 5
-	\skip 4*3                            	    | % 6
-	s4       s4                  << { a4 } \\
-					{ f4 } >>   | % 7
-	\skip 4*3                            	    | % 8
-	a4  a, e                                    | % 9
-	f4  a  g                                    | % 10
-	fs4 e  d                                    | % 11
-	g4  b  a                                    | % 12
-	gs16 f' e' d'  c' e' d' c'  b d' c' b       | % 13
-	a4  g  fs                                   | % 14
-	e8[ fs16 g]  a,4  b,                        | % 15
+        a8[ b]   b [ \prall a16 b ]  c'8[ a] 	    | % 2
+        gs4      a                   f       	    | % 3
+        e8[ fs]  fs[ \prall e16 fs]  gs8[ e] 	    | % 4
+        a8 a,    s4                  s4      	    | % 5
+        \skip 4*3                            	    | % 6
+        s4       s4                  <<
+          { a4 } \\
+          { f4 }
+        >>   | % 7
+        \skip 4*3                            	    | % 8
+        a4  a, e                                    | % 9
+        f4  a  g                                    | % 10
+        fs4 e  d                                    | % 11
+        g4  b  a                                    | % 12
+        gs16 f' e' d'  c' e' d' c'  b d' c' b       | % 13
+        a4  g  fs                                   | % 14
+        e8[ fs16 g]  a,4  b,                        | % 15
       }
-      
+
       \alternative
       {
-	{
-	  e,8 b, e d c b,                           | % 16
-	}
+        {
+          e,8 b, e d c b,                           | % 16
+        }
 
-	{
-	  e,4 b, e                                  | % 17
-	}
+        {
+          e,4 b, e                                  | % 17
+        }
       }
 
       \repeat volta 2
       {
-	<< { gs8[ a]  a[ gs16 a]  b8 r } \\
-	   { e2                   r4   } >>         | % 18
+        <<
+          { gs8[ a]  a[ gs16 a]  b8 r } \\
+          { e2                   r4   }
+        >>         | % 18
 
-	<< { b 4 b  b  } \\
-	   { gs4 gs gs } >>                         | % 19
+        <<
+          { b 4 b  b  } \\
+          { gs4 gs gs }
+        >>                         | % 19
 
-	g!2 r4                                      | % 20
-	\skip 4*3                                   | % 21
-	\skip 4*3                                   | % 22
-	\skip 4*3                                   | % 23
-	s  4          a             a,              | % 24
-	d  4          a,            d,              | % 25
-	r 16 d e f    g a b cs'     d' e' f' d'     | % 26
-	g' 4          g             r               | % 27
-	r 16 c d e    f g a b       c' d' e' c'     | % 28
-	f' 4          f             r               | % 29
-	r  8   b,     c     d       e     fs        | % 30
-	gs 8   e      fs    gs      a     b         | % 31
-	c' 8   b      c'    d'      gs    a         | % 32
-	gs16 a b8 ~   b16 a gs fs   e  d  c b,      | % 33
-	c  8   c'     b     c       cs    a         | % 34
-	d  8   d'     c'    d       ds    b         | % 35
-	e  8   e'     d'    e       f     d'        | % 36
-	c' 8   b      a     f'      g     e'        | % 37
+        g!2 r4                                      | % 20
+        \skip 4*3                                   | % 21
+        \skip 4*3                                   | % 22
+        \skip 4*3                                   | % 23
+        s  4          a             a,              | % 24
+        d  4          a,            d,              | % 25
+        r 16 d e f    g a b cs'     d' e' f' d'     | % 26
+        g' 4          g             r               | % 27
+        r 16 c d e    f g a b       c' d' e' c'     | % 28
+        f' 4          f             r               | % 29
+        r  8   b,     c     d       e     fs        | % 30
+        gs 8   e      fs    gs      a     b         | % 31
+        c' 8   b      c'    d'      gs    a         | % 32
+        gs16 a b8 ~   b16 a gs fs   e  d  c b,      | % 33
+        c  8   c'     b     c       cs    a         | % 34
+        d  8   d'     c'    d       ds    b         | % 35
+        e  8   e'     d'    e       f     d'        | % 36
+        c' 8   b      a     f'      g     e'        | % 37
 
-	f  8   d'     e     cs'     << { r8 d' } \\
-				       { d4 ~  } >> | % 38
+        f  8   d'     e     cs'     <<
+          { r8 d' } \\
+          { d4 ~  }
+        >> | % 38
 
-	<< { gs8 b4   a    gs8 } \\
-	   { d4     c   b,     } >>                 | % 39
+        <<
+          { gs8 b4   a    gs8 } \\
+          { d4     c   b,     }
+        >>                 | % 39
 
-	<< { a8  s      } \\
-	   { a,8 b,16 c } >> d,4 e,                 | % 40
+        <<
+          { a8  s      } \\
+          { a,8 b,16 c }
+        >> d,4 e,                 | % 40
 
-	<< { r4 e a } \\
-	   { a,2.   } >>                            | % 41
+        <<
+          { r4 e a } \\
+          { a,2.   }
+        >>                            | % 41
       }
 
       \override Staff.RehearsalMark #'direction = #-1
@@ -1176,24 +1372,24 @@ voiceFive = #(context-spec-music (make-voice-props-set 4) 'Voice)
       \mark \markup { \musicglyph #"scripts.dfermata" }
     }
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "5. Menuet" }
 
-  \midi   
+  \midi
   {
   }
 }
@@ -1225,243 +1421,337 @@ su = { \stemUp      }
 sn = { \stemNeutral }
 
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper
     \relative c'
     {
-      \clef treble 
+      \clef treble
       \key a \minor
       \time 12/8
-      
+
       \repeat volta 2
       {
-	\partial 8 e8 			        			   | 
-	a,8 c e    a   gs a   b, d  e   a  gs a 			   | % 1
-	c,8 e gs   a   b  c   d, c' a   bf d  a 			   | % 2
+        \partial 8 e8 			        			   |
+        a,8 c e    a   gs a   b, d  e   a  gs a 			   | % 1
+        c,8 e gs   a   b  c   d, c' a   bf d  a 			   | % 2
 
-	<< {     gs4. ~         gs8 fs g       a4. ~         a8 b  c  } \\
-	   { \bc e,, gs b   \tc e   ds e   \bc fs, a b   \tc e  ds! e } >> | % 3
+        <<
+          {     gs4. ~         gs8 fs g       a4. ~         a8 b  c  } \\
+          { \bc e,, gs b   \tc e   ds e   \bc fs, a b   \tc e  ds! e }
+        >> | % 3
 
-	<< {     b'4. ~          b8 ds e   c2. ~           } \\
-	   { \bc g,!8 b \tc ds   e  fs g   a, g' e   f a e } >>            | % 4
+        <<
+          {     b'4. ~          b8 ds e   c2. ~           } \\
+          { \bc g,!8 b \tc ds   e  fs g   a, g' e   f a e }
+        >>            | % 4
 
-	<< { c'8 b a   b   fs' a, ~   a   g fs   g4. ~  } \\
-	   { ds4. ~    ds8 cs  ds     e4. ~      e8 b d } >>		   | % 5
+        <<
+          { c'8 b a   b   fs' a, ~   a   g fs   g4. ~  } \\
+          { ds4. ~    ds8 cs  ds     e4. ~      e8 b d }
+        >>		   | % 5
 
-	<< { g8 a g    a   e' g, ~   g f e   f4. ~  } \\
-	   { cs4. ~    cs8 b  cs     d4. ~   d8 a c } >>		   | % 6
+        <<
+          { g8 a g    a   e' g, ~   g f e   f4. ~  } \\
+          { cs4. ~    cs8 b  cs     d4. ~   d8 a c }
+        >>		   | % 6
 
-	<< { f8 f e    f d'       f, ~ f   e d    e d' e, } \\
-	   { b4   c8   b4 \bc \su a8   gs4   b8   gs4.    } >>		   | % 7
+        <<
+          { f8 f e    f d'       f, ~ f   e d    e d' e, } \\
+          { b4   c8   b4 \bc \su a8   gs4   b8   gs4.    }
+        >>		   | % 7
 
-	<< {         c'4. ~              c8 b c   d4. ~    d8 e f } \\
-	   { \bc \su a,,4 \tc \sd gs'8   a4. ~    a4 gs8   b4. ~  } >>	   | % 8
+        <<
+          {         c'4. ~              c8 b c   d4. ~    d8 e f } \\
+          { \bc \su a,,4 \tc \sd gs'8   a4. ~    a4 gs8   b4. ~  }
+        >>	   | % 8
 
-	<< { e4. ~     e8 gs a   f2. ~ 		} \\
-	   { b,4 e,8   c'4. ~    c4 cs8   d4 c8 } >>			   | % 9
+        <<
+          { e4. ~     e8 gs a   f2. ~ 		} \\
+          { b,4 e,8   c'4. ~    c4 cs8   d4 c8 }
+        >>			   | % 9
 
-	<< { f8 e d   e b' d,   c2. ~          } \\
-	   { b2.                r8 a e   c e a } >>			   | % 10
+        <<
+          { f8 e d   e b' d,   c2. ~          } \\
+          { b2.                r8 a e   c e a }
+        >>			   | % 10
 
-	<< { c8 a fs   a fs d   b'2. ~         } \\
-	   { d,8 r r   r4   r8  r8 g d   b d g } >>			   | % 11
+        <<
+          { c8 a fs   a fs d   b'2. ~         } \\
+          { d,8 r r   r4   r8  r8 g d   b d g }
+        >>			   | % 11
 
-	<< { b8 g e   g e c   a'2. ~         } \\
-	   { c,8 r r  r4  r8  r8 e c   a c e } >>			   | % 12
+        <<
+          { b8 g e   g e c   a'2. ~         } \\
+          { c,8 r r  r4  r8  r8 e c   a c e }
+        >>			   | % 12
 
-	<< { a8  fs ds   fs ds b   g'4 e8   e'4. ~   } \\
-	   { b,8 r  r    r4    r8  \override Tie #'staff-position = #'-5
-	     			   g'4. ~   g8 fs! g } >>		   | % 13
+        <<
+          { a8  fs ds   fs ds b   g'4 e8   e'4. ~   } \\
+          {
+            b,8 r  r    r4    r8  \override Tie #'staff-position = #'-5
+            g'4. ~   g8 fs! g
+          }
+        >>		   | % 13
 
-	<< { e'4 ds8   fs4. ~   fs8 e fs  g4. ~    } \\
-	   { a,4. ~    a8 b c   b4. ~     b8 ds! e } >>			   | % 14
+        <<
+          { e'4 ds8   fs4. ~   fs8 e fs  g4. ~    } \\
+          { a,4. ~    a8 b c   b4. ~     b8 ds! e }
+        >>			   | % 14
 
-	<< { g4 gs8   a c g   fs2. ~ 		 } \\
-	   { c2. ~            c8 b a   b fs'! a, } >>			   | % 15
+        <<
+          { g4 gs8   a c g   fs2. ~ 		 } \\
+          { c2. ~            c8 b a   b fs'! a, }
+        >>			   | % 15
 
-	<< { fs'8 e ds   e4 b8   e2. ~ 	  	  } \\
-	   { g,2. ~              g8 a g   a e' g, } >>			   | % 16
+        <<
+          { fs'8 e ds   e4 b8   e2. ~ 	  	  } \\
+          { g,2. ~              g8 a g   a e' g, }
+        >>			   | % 16
 
-	<< { e'8 d cs   d4 a8   d2. ~		 } \\
-	   { f,2. ~             f8 g f   g d' f, } >>			   | % 17
+        <<
+          { e'8 d cs   d4 a8   d2. ~		 } \\
+          { f,2. ~             f8 g f   g d' f, }
+        >>			   | % 17
 
-	<< { d'8 c b   c4 gs8   a4. ~   a4 a8 } \\
-	   { e2. ~              e4 a,8  d4. ~ } >>			   | % 18
+        <<
+          { d'8 c b   c4 gs8   a4. ~   a4 a8 } \\
+          { e2. ~              e4 a,8  d4. ~ }
+        >>			   | % 18
 
-	<< { d'2. ~             d8 b' gs   e  b e  } \\
-	   { d,4 a'8   gs b a   b4    r8   r4   r8 } >>			   | % 19
+        <<
+          { d'2. ~             d8 b' gs   e  b e  } \\
+          { d,4 a'8   gs b a   b4    r8   r4   r8 }
+        >>			   | % 19
 
-	<< { a8 c e   a gs a   b, d e   a gs a } \\
-	   { r4   r8  e,4.     f4   e8  d4.    } >>			   | % 20
+        <<
+          { a8 c e   a gs a   b, d e   a gs a } \\
+          { r4   r8  e,4.     f4   e8  d4.    }
+        >>			   | % 20
 
-	<< { c'8 e gs   a b c   d, c' a   bf d a } \\
-	   { e,4   b8   c4  e8  a,4.      d4. ~  } >>			   | % 21
+        <<
+          { c'8 e gs   a b c   d, c' a   bf d a } \\
+          { e,4   b8   c4  e8  a,4.      d4. ~  }
+        >>			   | % 21
 
-	<< { gs'8 b! gs                e b  d   c e c   a e g  } \\
-	   { d8 \bc \su gs, b \tc \sd  e gs e   a4  r8  r4  r8 } >>	   | % 22
+        <<
+          { gs'8 b! gs                e b  d   c e c   a e g  } \\
+          { d8 \bc \su gs, b \tc \sd  e gs e   a4  r8  r4  r8 }
+        >>	   | % 22
 
-	<< { f8 a' f                   d a c   b d b   g d f  } \\
-	   { \bc \su r8 f, a \tc \sd   d f d   g4  r8  r4  r8 } >>	   | % 23
+        <<
+          { f8 a' f                   d a c   b d b   g d f  } \\
+          { \bc \su r8 f, a \tc \sd   d f d   g4  r8  r4  r8 }
+        >>	   | % 23
 
-	<< { e8 e'4 ~   e8 d4   e4. ~ e4  } \\
-	   { r8 r c     a4 b8   a4. ~ gs4 } >>
+        <<
+          { e8 e'4 ~   e8 d4   e4. ~ e4  } \\
+          { r8 r c     a4 b8   a4. ~ gs4 }
+        >>
       }
 
       \repeat volta 2
       {
-	r8 							  	   | % 24 The source has just a single whole rest.
-	r1. 								   | % 25
-	r2.		      r4      r8   r  r   e			   | % 26			
-	\skip 8*12							   | % 27
-	\skip 8*12							   | % 28
-	\skip 8*12							   | % 39
-	\skip 8*12							   | % 30
-	\skip 8*12							   | % 31
-	\skip 8*12							   | % 32
-	r 2.                  r 4     r8   r  r   b'			   | % 33
+        r8 							  	   | % 24 The source has just a single whole rest.
+        r1. 								   | % 25
+        r2.		      r4      r8   r  r   e			   | % 26
+        \skip 8*12							   | % 27
+        \skip 8*12							   | % 28
+        \skip 8*12							   | % 39
+        \skip 8*12							   | % 30
+        \skip 8*12							   | % 31
+        \skip 8*12							   | % 32
+        r 2.                  r 4     r8   r  r   b'			   | % 33
 
-	e 8 b  gs   e ds e    d'! b   gs!  e  ds! e			   | % 34
-	c'8 a  f    e gs a    f   d   b    gs e'  d			   | % 35
-	c 8 e  a    c gs a    c   fs, g    c  e,  fs!			   | % 36
-	b,8 d  g    b fs g    b   e,  fs   b  ds, e			   | % 37
-	a,8 c  e    a e  fs   a   ds, e    a  cs, ds!			   | % 38
-	g 8 e  b    g fs g    g'  e   d    cs b   cs			   | % 39
-	fs8 d  a    s s  s    fs' d   cs   b  as  b			   | % 40
-	\skip 8*9                          r8 r   fs''			   | % 41
-	b 8 fs d    b as b    a'! fs  ds   b  as! b     		   | % 42
-	g'8 e  c    b ds e    c   a   fs   << { r8  r b } \\
-					      { ds, b' a}  >>		   | % 43
+        e 8 b  gs   e ds e    d'! b   gs!  e  ds! e			   | % 34
+        c'8 a  f    e gs a    f   d   b    gs e'  d			   | % 35
+        c 8 e  a    c gs a    c   fs, g    c  e,  fs!			   | % 36
+        b,8 d  g    b fs g    b   e,  fs   b  ds, e			   | % 37
+        a,8 c  e    a e  fs   a   ds, e    a  cs, ds!			   | % 38
+        g 8 e  b    g fs g    g'  e   d    cs b   cs			   | % 39
+        fs8 d  a    s s  s    fs' d   cs   b  as  b			   | % 40
+        \skip 8*9                          r8 r   fs''			   | % 41
+        b 8 fs d    b as b    a'! fs  ds   b  as! b     		   | % 42
+        g'8 e  c    b ds e    c   a   fs   <<
+          { r8  r b } \\
+          { ds, b' a}
+        >>		   | % 43
 
-	<< { g8 r r   	r fs' g   gs4. ~ \prall gs8 fs! gs!  } \\
-	   { e8 b g   	e ds e    d'! b gs      e   ds! e    } >>	   | % 44
+        <<
+          { g8 r r   	r fs' g   gs4. ~ \prall gs8 fs! gs!  } \\
+          { e8 b g   	e ds e    d'! b gs      e   ds! e    }
+        >>	   | % 44
 
-	<< { a'4. ~     a8 b  c   d,4   f!8   	b,4     gs'8 } \\
-	   { c,8 a f!   e  gs a   f   d b     	gs  e'  d    } >>	   | % 45
-									         
-	<< { a''2. ~              a 2. ~      	             } \\	         
-	   { c,,4 r8   	r  b' c   cs4. ~ \prall	cs8 b   cs   } >>	   | % 46
-									         
-	<< { a'2.      	          g 2. ~      	             } \\	         
-	   { d4. ~     	d8 e f    e 4. ~      	e 8 cs  e    } >>	   | % 47
-									         
-	<< { g4   e8   	f4. ~     f4    e8     	f 4. ~       } \\	         
-	   { a,4. ~    	a4 cs8    d4. ~       	d 4     a 8  } >>	   | % 48
+        <<
+          { a'4. ~     a8 b  c   d,4   f!8   	b,4     gs'8 } \\
+          { c,8 a f!   e  gs a   f   d b     	gs  e'  d    }
+        >>	   | % 45
 
-	<< { f'4 b8    	b4 d,8    d4    b8     	b 4     e 8  } \\
-	   { d4  d8    	d4 b8     b4    gs8    	gs4     gs8  } >>	   | % 49
+        <<
+          { a''2. ~              a 2. ~      	             } \\
+          { c,,4 r8   	r  b' c   cs4. ~ \prall	cs8 b   cs   }
+        >>	   | % 46
 
-	<< { e'8 d c   	d c b     a4. ~       	a 4          } \\
-	   { a4. ~     	a4  gs8   a   e d      	cs4          } >>	     % 50
+        <<
+          { a'2.      	          g 2. ~      	             } \\
+          { d4. ~     	d8 e f    e 4. ~      	e 8 cs  e    }
+        >>	   | % 47
+
+        <<
+          { g4   e8   	f4. ~     f4    e8     	f 4. ~       } \\
+          { a,4. ~    	a4 cs8    d4. ~       	d 4     a 8  }
+        >>	   | % 48
+
+        <<
+          { f'4 b8    	b4 d,8    d4    b8     	b 4     e 8  } \\
+          { d4  d8    	d4 b8     b4    gs8    	gs4     gs8  }
+        >>	   | % 49
+
+        <<
+          { e'8 d c   	d c b     a4. ~       	a 4          } \\
+          { a4. ~     	a4  gs8   a   e d      	cs4          }
+        >>	     % 50
 
       }
-      
+
       \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
       \override Score.RehearsalMark #'extra-offset = #'( -0.6 . 0.0 )
       \mark \markup { \musicglyph #"scripts.ufermata" }
     }
-	 
+
     \new Staff = lower
     {
       \clef bass
       \key a \minor
       \time 12/8
-      
+
       \repeat volta 2
       {
-	\partial 8 r8 			      	           			 | 
-	r1.           			                   			 | % 1 The source has just a single whole rest.
-	r2.                          r4       r8  r   r  a 			 | % 2	 
-	\skip 2*3			                   			 | % 3
-	\skip 2*3			                   			 | % 4
-	\skip 2*3			                   			 | % 5
-	\skip 2*3			                   			 | % 6
-	    r2.                      r4       r8  r   r  e 			 | % 7
-	\sd a,8 c e    \sn a gs a    b,  d    e   a   gs a 			 | % 8
-	c8   e  gs    a  b  c'   d   c'  a    bf  d'  a	   			 | % 9
-	gs4     b!8   gs4   e8   a,  c   e    a   c'  a	   			 | % 10
-	fs8  a  d'    d  fs a    g,  b,  d    g   b   g	   			 | % 11
-	e8   g  c'    c  e  g    fs, a,  c    fs  a   fs   			 | % 12
-	ds8  fs b     b, ds fs   e,  g,  b,   e   ds! e	   			 | % 13
-	fs,8 a, b,    e  ds e    g,  b,  ds   e   fs  g	   			 | % 14
-	a,8  g  e     f! a  e    ds4. ~       ds8 cs  ds!  			 | % 15
-	e,8  g, b,    e  g  e    cs4. ~       cs8 b,  cs   			 | % 16
-	d,8  f, a,    d  f  d    b,4. ~       b,8 a,  b,   			 | % 17
-	c,8  e, g,    c  e  c    f,  a,  c    f   a   f    			 | % 18
-	b,8  d  f     b  d' b    e   gs  b    e'  gs' e'   			 | % 19
-	c'2.                     d'4     c'8  b4.          			 | % 20
-	a4. ~         a4    g!8  f2.                       			 | % 21
-	e4      r8    r4    r8   a,  c   e    a   c'  a    			 | % 22
-	d4      r8    r4    r8   g,  b,  d    g   b   g    			 | % 23
-	c4      a,8   f4    f,8  e,  gs, b,   e4
+        \partial 8 r8 			      	           			 |
+        r1.           			                   			 | % 1 The source has just a single whole rest.
+        r2.                          r4       r8  r   r  a 			 | % 2
+        \skip 2*3			                   			 | % 3
+        \skip 2*3			                   			 | % 4
+        \skip 2*3			                   			 | % 5
+        \skip 2*3			                   			 | % 6
+        r2.                      r4       r8  r   r  e 			 | % 7
+        \sd a,8 c e    \sn a gs a    b,  d    e   a   gs a 			 | % 8
+        c8   e  gs    a  b  c'   d   c'  a    bf  d'  a	   			 | % 9
+        gs4     b!8   gs4   e8   a,  c   e    a   c'  a	   			 | % 10
+        fs8  a  d'    d  fs a    g,  b,  d    g   b   g	   			 | % 11
+        e8   g  c'    c  e  g    fs, a,  c    fs  a   fs   			 | % 12
+        ds8  fs b     b, ds fs   e,  g,  b,   e   ds! e	   			 | % 13
+        fs,8 a, b,    e  ds e    g,  b,  ds   e   fs  g	   			 | % 14
+        a,8  g  e     f! a  e    ds4. ~       ds8 cs  ds!  			 | % 15
+        e,8  g, b,    e  g  e    cs4. ~       cs8 b,  cs   			 | % 16
+        d,8  f, a,    d  f  d    b,4. ~       b,8 a,  b,   			 | % 17
+        c,8  e, g,    c  e  c    f,  a,  c    f   a   f    			 | % 18
+        b,8  d  f     b  d' b    e   gs  b    e'  gs' e'   			 | % 19
+        c'2.                     d'4     c'8  b4.          			 | % 20
+        a4. ~         a4    g!8  f2.                       			 | % 21
+        e4      r8    r4    r8   a,  c   e    a   c'  a    			 | % 22
+        d4      r8    r4    r8   g,  b,  d    g   b   g    			 | % 23
+        c4      a,8   f4    f,8  e,  gs, b,   e4
       }
-      
+
       \repeat volta 2
       {
-	b8									 | % 24
-	e'8 b gs   e  ds e   d'!  b gs!   e   ds! e				 | % 25
-	c'8 a f    e  gs a   f    d b,    gs, e   d				 | % 26
+        b8									 | % 24
+        e'8 b gs   e  ds e   d'!  b gs!   e   ds! e				 | % 25
+        c'8 a f    e  gs a   f    d b,    gs, e   d				 | % 26
 
-	<< { \tc a'8  e' c'   \bc a  gs a   \tc g'! e' cs'   \bc a   gs! a  } \\
-	   { c4. ~                c8 b, c       cs4. ~           cs8 b,  cs } >> | % 27
+        <<
+          { \tc a'8  e' c'   \bc a  gs a   \tc g'! e' cs'   \bc a   gs! a  } \\
+          { c4. ~                c8 b, c       cs4. ~           cs8 b,  cs }
+        >> | % 27
 
-	<< { \tc f'8 d' bf   \bc a \tc \sd cs' d'   \bc \su bf g e   cs a g } \\
-	   {     d4. ~           d8        e   f            g, r r   a, r r } >> | % 28
+        <<
+          { \tc f'8 d' bf   \bc a \tc \sd cs' d'   \bc \su bf g e   cs a g } \\
+          {     d4. ~           d8        e   f            g, r r   a, r r }
+        >> | % 28
 
 
-	<< { f8  r  r    r4      r8   r8 fs g  	 b   d' f   } \\
-	   { d,8 a  f    d   a,  c    b,2. ~           	    } >>		 | % 29
-										       
-	<< { e8  r  r    r4      r8   r8 e  f    a   c' e   } \\		       
-	   { b,8 g  e    c   gs, b,   a,2. ~                } >>		 | % 30
-										       
-	<< { d8  r  r    r4      r8   r8 d  e    gs  b  d   } \\		       
-	   { a,8 f  d    b,  fs, a,   gs,2.                 } >> 		 | % 31
-										       
-	<< { c8  e  f    a   c'  e    d  fs g    b   d' f   } \\		       
-	   { a,4. ~      a,8 f,  a,   b,4. ~     b,8 g, b,  } >>		 | % 32
-										       
-	<< { e8  gs a    c'  e'  g    f  a  bf   d'  f' a   } \\		       
-	   { c4. ~     	 c8  a,  cs   d2. ~       	    } >>		 | % 33
-										       
-	<< { gs4.      	 a ~          a          gs         } \\		       
-	   { d4.       	 c	      b,	       	e   } >>		 | % 34
-										       
-	<< { a4.       	 r4      r8   r4    r8   b4. ~      } \\		       
-	   { a,4.      	 c	      d	       	 e	    } >>		 | % 35
-										       
-	<< { b8  c  e    a   b   c'   d' a  b    fs  g  a   } \\		       
-	   { a,4    r8   r4      r8   r2.		    } >>		 | % 36
-										       
-	<< { r8  b, d    g   a   b    c' g  a    e   fs g   } \\		       
-	   { g,4    r8   r4      r8   r2.		    } >>		 | % 37
-										       
-	<< { r8  a, c    fs  g   a    b  fs g    ds  e  fs! } \\
-	   { fs,4   r8   r4      r8   r2.		    } >>		 | % 38
+        <<
+          { f8  r  r    r4      r8   r8 fs g  	 b   d' f   } \\
+          { d,8 a  f    d   a,  c    b,2. ~           	    }
+        >>		 | % 29
 
-	 e,8 g,  b,   e ds e   a, cs e   a gs a					 | % 39
+        <<
+          { e8  r  r    r4      r8   r8 e  f    a   c' e   } \\
+          { b,8 g  e    c   gs, b,   a,2. ~                }
+        >>		 | % 30
 
-	 d,8 fs, a, << { fs es fs } \\
-		       { d  cs d  } >>   g, b, d   g fs! g			 | % 40
+        <<
+          { d8  r  r    r4      r8   r8 d  e    gs  b  d   } \\
+          { a,8 f  d    b,  fs, a,   gs,2.                 }
+        >> 		 | % 31
 
-	<< { \tc e' 8 cs' \bc as   e  ds e    e'  cs' b     as! gs as } \\
-	   {     cs,8 e,      g,   cs b, cs   fs, as, cs!   fs  es fs } >>	 | % 41
+        <<
+          { c8  e  f    a   c'  e    d  fs g    b   d' f   } \\
+          { a,4. ~      a,8 f,  a,   b,4. ~     b,8 g, b,  }
+        >>		 | % 32
 
-	<< { fs4.    r4    r8   b4.    r4      r8  } \\
-	   { d 4. ~  d8 cs d    ds4. ~ ds8 cs! ds! } >>				 | % 42
+        <<
+          { e8  gs a    c'  e'  g    f  a  bf   d'  f' a   } \\
+          { c4. ~     	 c8  a,  cs   d2. ~       	    }
+        >>		 | % 33
 
-	<< { b4.     r4    r8   s4.      s4.    } \\
-	   { e4. ~   e8 fs g    a8 r r   b8 r r } >>				 | % 43
+        <<
+          { gs4.      	 a ~          a          gs         } \\
+          { d4.       	 c	      b,	       	e   }
+        >>		 | % 34
 
-	e 8  r  r    r4 r8     	 r2.						 | % 44
-	r 2.                   	 r4     r8    r  r   e'				 | % 45
-	a'8  e' c'   a  gs  a  	 g'! e' cs'   a  gs! a				 | % 46
-	f'8  d' bf   a  cs' d'   bf! g  e     cs a   g				 | % 47
-	f 8  a  cs'  d' a   f    d   f  gs    a  f   d				 | % 48
-	b,!8 d  gs   a, d   f    gs, b, d     f  e   d				 | % 49
-	c 8  b, a,   e4     e,8  a,8 cs e     a4				   % 50
+        <<
+          { a4.       	 r4      r8   r4    r8   b4. ~      } \\
+          { a,4.      	 c	      d	       	 e	    }
+        >>		 | % 35
+
+        <<
+          { b8  c  e    a   b   c'   d' a  b    fs  g  a   } \\
+          { a,4    r8   r4      r8   r2.		    }
+        >>		 | % 36
+
+        <<
+          { r8  b, d    g   a   b    c' g  a    e   fs g   } \\
+          { g,4    r8   r4      r8   r2.		    }
+        >>		 | % 37
+
+        <<
+          { r8  a, c    fs  g   a    b  fs g    ds  e  fs! } \\
+          { fs,4   r8   r4      r8   r2.		    }
+        >>		 | % 38
+
+        e,8 g,  b,   e ds e   a, cs e   a gs a					 | % 39
+
+        d,8 fs, a, <<
+          { fs es fs } \\
+          { d  cs d  }
+        >>   g, b, d   g fs! g			 | % 40
+
+        <<
+          { \tc e' 8 cs' \bc as   e  ds e    e'  cs' b     as! gs as } \\
+          {     cs,8 e,      g,   cs b, cs   fs, as, cs!   fs  es fs }
+        >>	 | % 41
+
+        <<
+          { fs4.    r4    r8   b4.    r4      r8  } \\
+          { d 4. ~  d8 cs d    ds4. ~ ds8 cs! ds! }
+        >>				 | % 42
+
+        <<
+          { b4.     r4    r8   s4.      s4.    } \\
+          { e4. ~   e8 fs g    a8 r r   b8 r r }
+        >>				 | % 43
+
+        e 8  r  r    r4 r8     	 r2.						 | % 44
+        r 2.                   	 r4     r8    r  r   e'				 | % 45
+        a'8  e' c'   a  gs  a  	 g'! e' cs'   a  gs! a				 | % 46
+        f'8  d' bf   a  cs' d'   bf! g  e     cs a   g				 | % 47
+        f 8  a  cs'  d' a   f    d   f  gs    a  f   d				 | % 48
+        b,!8 d  gs   a, d   f    gs, b, d     f  e   d				 | % 49
+        c 8  b, a,   e4     e,8  a,8 cs e     a4				   % 50
       }
 
       \override Staff.RehearsalMark #'direction = #-1
@@ -1469,24 +1759,24 @@ sn = { \stemNeutral }
       \mark \markup { \musicglyph #"scripts.dfermata" }
     }
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \header { piece = "6. Gigue" }
 
-  \midi   
+  \midi
   {
   }
 }

@@ -34,4 +34,3 @@ koppTwentyFour = \relative c'
   c,8\p e16 g, f' g, d' g, e' g, c g d' g, b g |
   c g' d g e g d g c,4 r | \bar "|."
 }
-

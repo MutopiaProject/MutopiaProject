@@ -7,4 +7,3 @@ la'4 sol'2 ~|
 sol' fa'4 ~|
 fa' do'2 |
 do' r |
-

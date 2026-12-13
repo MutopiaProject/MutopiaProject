@@ -65,4 +65,3 @@ fad''4 sol''8.( fad''16) fad'' ( mi''8 sol''16 )|
 fad''2 ~ fad''8. mi''16 |
 red''2 r8 sol'' |
 sol''2. |
-

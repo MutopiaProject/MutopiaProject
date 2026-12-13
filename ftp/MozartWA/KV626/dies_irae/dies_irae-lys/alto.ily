@@ -35,72 +35,72 @@ altoVoice =  \relative c'' {
   a2 a2 |
   a4 a4 r4 a8 a8 |
   g4 a4 r4 a8 a8 |
-% BAR 6
+  % BAR 6
   a4 a4 r4 a8 a8 |
   g4 a4 bes4 a4 |
   a4 a4 r2 |
   R1 |
   a2. a4 |
   f4 c f a |
-% BAR 12
+  % BAR 12
   c2 a |
   d,2. g4 |
   d4 d g b |
   d2 b |
   a2 gis |
   a4( c2) b8( a) |
-% BAR 18
+  % BAR 18
   gis4 a a( gis) |
   a r4 r2 |
   R1*2 |
   c2 c |
-% BAR 23
+  % BAR 23
   b4 b r2 |
   b2 b2 |
   a4 a4 r a8 a |
   a4 a r a8 a |
   gis4 a r e8 e |
   a4 g f e |
-% BAR 29
+  % BAR 29
   e e r2 |
   R1 |
   g2. g4 |
   g4 g g g |
   g2 g |
   g2. e4 |
-% BAR 35
+  % BAR 35
   g4 g e a |
   a2 a |
   bes2 c4.( a8) |
   g2 a |
   bes b |
   a4 a r2 |
-% BAR 41
+  % BAR 41
   R1 |
   r2 e4. e8 |
   f4 e e4. e8 |
   f4 e r2 |
   R1 |
-% BAR 46
+  % BAR 46
   r2 a4. a8 |
   gis4 a a4. a8 |
   gis4 a r2 |
   R1 |
   r2 g4. g8 |
-% BAR 51
+  % BAR 51
   a( bes) a( bes) a( bes) a( bes) |
   e,4 a r a8 a |
   a4 a a a |
   a a r a8 a |
   a4 a a a |
   a a r2 |
-% BAR 57
+  % BAR 57
   r4 f2 f4 |
   a4 f r2 |
   r2 bes4. bes8 |
   a4 a a2 |
   a4 f2 f4 |
-% BAR 62
+  % BAR 62
   d'4 bes r2 |
   r2 bes4. bes8 |
   a4 a a2 |
@@ -109,12 +109,12 @@ altoVoice =  \relative c'' {
 }
 
 altoStaff =
-  \context Staff = "alto" <<
-    \clef treble
-    \set Staff.instrumentName = #"Alto"
-    \set Staff.shortInstrumentName = #"A"
-    \set Staff.midiInstrument = #"choir aahs"
+\context Staff = "alto" <<
+  \clef treble
+  \set Staff.instrumentName = #"Alto"
+  \set Staff.shortInstrumentName = #"A"
+  \set Staff.midiInstrument = #"choir aahs"
 
-      \new Voice = "alto" { \altoVoice }
-      \new Lyrics \lyricsto "alto" { \altoLyrics }
-  >>
+  \new Voice = "alto" { \altoVoice }
+  \new Lyrics \lyricsto "alto" { \altoLyrics }
+>>

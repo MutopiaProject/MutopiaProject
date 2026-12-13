@@ -6,23 +6,23 @@
         \instrStaff \markup "Violino I." <<
           \keepWithTag #'up \global
           \clef treble
-          \includeNotes #"violino1" 
+          \includeNotes #"violino1"
         >>
         \instrStaff \markup "Violino II." <<
           \keepWithTag #'() \global
           \clef treble
-          \includeNotes #"violino2" 
+          \includeNotes #"violino2"
         >>
         \instrStaff \markup "Viola" <<
           \keepWithTag #'() \global
           \clef alto
-          \includeNotes #"viola" 
+          \includeNotes #"viola"
         >>
       >>
       \lyricStaff \markup "Cesare." <<
         \keepWithTag #'() \global
-        \cesare \includeNotes #"cesare" 
-      >> \includeLyrics #"cesare-lyrics" 
+        \cesare \includeNotes #"cesare"
+      >> \includeLyrics #"cesare-lyrics"
     >>
     \instrStaff \markup "Bassi." <<
       \scoreInit
@@ -35,12 +35,18 @@
   \header {
     scene = "SCENA VII."
     scenedescr = \markup \center-align {
-      \line { Quartieri nel campo di \smallCaps Cesare con l'urna 
-              nel mezzo, ove }
-      \line { sono le ceneri del capo di \smallCaps Pompeo, sopra 
-              eminente cumulo di trofei. }
-      \line { \smallCaps Cesare, poi \smallCaps Curio, che introduce 
-              \smallCaps Cleopatra e \smallCaps Nireno. } 
+      \line {
+        Quartieri nel campo di \smallCaps Cesare con l'urna
+        nel mezzo, ove
+      }
+      \line {
+        sono le ceneri del capo di \smallCaps Pompeo, sopra
+        eminente cumulo di trofei.
+      }
+      \line {
+        \smallCaps Cesare, poi \smallCaps Curio, che introduce
+        \smallCaps Cleopatra e \smallCaps Nireno.
+      }
     }
     breakbefore = #(break-before?)
   }

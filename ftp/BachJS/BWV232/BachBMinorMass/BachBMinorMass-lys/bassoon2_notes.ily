@@ -129,4 +129,3 @@ bassoonTwoAria = \relative c
   %vivace
   fis4 r r |
 }
-

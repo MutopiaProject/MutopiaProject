@@ -13,4 +13,4 @@ re'2. r8 re'8 |
 sib2. fa'4 |
 mib'4. re'8 do'4. sib8 |
 do'4 re'4 do'4. -\prall re'8 |
-re'2. 
+re'2.

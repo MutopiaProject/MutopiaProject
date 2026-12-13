@@ -20,7 +20,7 @@ celloThirdMov =  \relative g {
   }
 
   \repeat volta 2 {
-    r4 
+    r4
     | d,\f r r
     | d r r
     | d r r

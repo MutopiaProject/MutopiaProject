@@ -339,8 +339,9 @@ SgMdOboeI = \relative c'' {
   r2 r4 a \ff
   f2-^ g-^
   e!8 a a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -348,7 +349,8 @@ SgMdOboeI = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -508,7 +510,7 @@ SgMdOboeII = \relative c'' {
 
   \include "Common/Properties.ly"
   \set Staff.minimumPageTurnLength = #(ly:make-moment 4 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoIV
 
@@ -666,7 +668,7 @@ SgMdOboeII = \relative c'' {
   \TempoIVIT
 
   R1 * 4
-   ees2 \pp -\tweak #'positions #'(1.5 . 0) ( ees' ~
+  ees2 \pp -\tweak #'positions #'(1.5 . 0) ( ees' ~
   ees a,4 c )
   a r r2
   R1 * 5
@@ -771,8 +773,9 @@ SgMdOboeII = \relative c'' {
   r2 r4 cis \ff
   d2-^ ees-^
   cis8 a' a,4 r8 a' a,4
-  <<{
-    \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
+  <<
+    {
+      \repeat unfold 13 {r8 a' a,4 r8 a' a,4}
     }
     \new Voice
     {
@@ -780,7 +783,8 @@ SgMdOboeII = \relative c'' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -903,16 +907,18 @@ SgMdOboeII = \relative c'' {
   d1 ~
   d4 r r2
   R1 * 2
-  <<{
-    a4 \f r a r
-    \repeat unfold 3 {a r a r}
+  <<
+    {
+      a4 \f r a r
+      \repeat unfold 3 {a r a r}
     }
     \new Voice {
       \set countPercentRepeats = ##t
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 4 {s1}
-  }>>
+    }
+  >>
   d4 r d r
   d r d r
 

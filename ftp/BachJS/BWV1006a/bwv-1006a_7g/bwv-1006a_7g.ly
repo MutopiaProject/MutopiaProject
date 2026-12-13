@@ -1,11 +1,11 @@
 \version "2.11.48"
 
 \paper {
-    page-top-space = #0.0
-    %indent = 0.0
-    line-width = 18.0\cm
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  page-top-space = #0.0
+  %indent = 0.0
+  line-width = 18.0\cm
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 % #(set-default-paper-size "a4")
@@ -13,29 +13,30 @@
 #(set-global-staff-size 19)
 
 \header {
-        title = "Suite E-Dur - Suite BWV 1006a"
-        subtitle = "\"Nach der Partita III für Violine BWV 1006\""
-        piece = "7. Gigue"
-        mutopiatitle = "Suite E-Dur - BWV 1006a - Gigue"
-        composer = "Johann Sebastian Bach (1685-1750)"
-        mutopiacomposer = "BachJS"
-        opus = "BWV 1006a"
-        mutopiainstrument = "Guitar"
-		arrangement = "Hajo Dezelski"
-        style = "Baroque"
-        source = "Bach-Gesellschaft Edition 1879 Band 42"
-        license = "CC-BY-SA-4.0"
-        maintainer = "Hajo Dezelski"
-		maintainerWeb = "http://www.roxele.de/"
-        maintainerEmail = "dl1sdz (at) gmail.com"
-	
- footer = "Mutopia-2008/07/31-1499"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  title = "Suite E-Dur - Suite BWV 1006a"
+  subtitle = "\"Nach der Partita III für Violine BWV 1006\""
+  piece = "7. Gigue"
+  mutopiatitle = "Suite E-Dur - BWV 1006a - Gigue"
+  composer = "Johann Sebastian Bach (1685-1750)"
+  mutopiacomposer = "BachJS"
+  opus = "BWV 1006a"
+  mutopiainstrument = "Guitar"
+  arrangement = "Hajo Dezelski"
+  style = "Baroque"
+  source = "Bach-Gesellschaft Edition 1879 Band 42"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Hajo Dezelski"
+  maintainerWeb = "http://www.roxele.de/"
+  maintainerEmail = "dl1sdz (at) gmail.com"
+
+  footer = "Mutopia-2008/07/31-1499"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 melodyOne =  \relative b'' {
-	\repeat volta 2 { % begin repeat
-		\partial 8 b8_\f  | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 b8_\f  | % 0
     gis8 [e b ] e,16 [ fis gis a b cis ] | % 1
     dis16 [ e fis8 fis ] a,16 [ gis a8 fis' ] | % 2
     b,,16 [ cis dis e fis gis ] a [ gis a cis b a ] | % 3
@@ -53,11 +54,12 @@ melodyOne =  \relative b'' {
     r16  e[ dis cis b ais ] fis'8 [ e16 dis cis dis ] | % 15
     b4. b4 s8 | % 16
 
-	} % end repeat
-	
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 fis'8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 fis'8 | %
     dis8 [ b fis16 gis ] a [ b cis dis e fis ] | % 17
     gis16 [ a b8 b ] d,16 [ cis d8 b' ] | % 18
     eis,,16 [ fis gis a b d ] cis [ dis eis fis gis b ]  | % 19
@@ -75,13 +77,14 @@ melodyOne =  \relative b'' {
     r16  a [gis fis e dis ] <e b'>8 [ a16 gis <dis fis> gis ] | % 31
     e4. <gis, b e>4 s8 | % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 
 melodyTwo =  \relative e {
-	\repeat volta 2 { % begin repeat
- 	\partial 8 r8 | % 0
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 r8 | % 0
     e4 r8 gis4 r8  | % 1
     fis4 r8 e4 r8 | % 2
     r4 r8 b'4 r8 | % 3
@@ -94,16 +97,17 @@ melodyTwo =  \relative e {
     b8 [ b b ] cis [ e gis, ]  | % 10
     ais8 [ dis b ] cis4 r8  | % 11
     e8 [ cis e ] fis [ ais b ]  | % 12
-	cis16 [  b cis8 cis] cis,16 [ e gis e cis e ] | % 13
+    cis16 [  b cis8 cis] cis,16 [ e gis e cis e ] | % 13
     fis,4 r8 ais16 [ cis e cis ais cis ] | % 14
     dis4 r8 dis8 [ e fis ] | % 15
     b,8 [ fis'16 e dis cis ] b4 s8 | % 16
 
-	} % end repeat
-	
+  } % end repeat
 
- 	\repeat volta 2 { % begin repeat
-	\partial 8 r8 | % 
+
+  \repeat volta 2 {
+    % begin repeat
+    \partial 8 r8 | %
     b4 r8 b4 r8 | % 17
     e,4 r8 gis4 r8 | % 18
     b4 r8 eis4 r8  | % 19
@@ -121,7 +125,7 @@ melodyTwo =  \relative e {
     gis,4 r8  <gis' b>8 [ a b ] | % 31
     e,8 [ b16 a gis fis ] e4 s8 | % 32
 
-	} % end repeat
+  } % end repeat
 
 }
 
@@ -130,11 +134,11 @@ melody = << \melodyOne \\ \melodyTwo >>
 % The score definition
 
 \score {
- 	\context Staff << 
-        \set Staff.instrumentName = "Laute"
-	\set Staff.midiInstrument = "acoustic guitar (nylon)"
-        { \clef treble \key e \major \time 6/8 \melody  }
-    >>
-	\layout { }
- 	 \midi { }
+  \context Staff <<
+    \set Staff.instrumentName = "Laute"
+    \set Staff.midiInstrument = "acoustic guitar (nylon)"
+    { \clef treble \key e \major \time 6/8 \melody  }
+  >>
+  \layout { }
+  \midi { }
 }

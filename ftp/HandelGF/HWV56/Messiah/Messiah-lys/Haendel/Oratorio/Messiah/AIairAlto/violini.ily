@@ -99,4 +99,4 @@ la'16 fad'' la'' fad'' do'' fad'' la' fad'' la'' fad'' do'' fad'' |
 la' fad'' la'' fad'' do'' fad'' la' fad'' la'' fad'' la' fad'' |
 re'4. r4 r8 |
 R2. |
-r4 r8 r4 
+r4 r8 r4

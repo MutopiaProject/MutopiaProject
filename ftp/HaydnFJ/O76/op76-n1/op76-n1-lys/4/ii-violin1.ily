@@ -8,7 +8,7 @@ violinISecondMov =  \relative es' {
 
   es4( d es)
   | f << { g2\fermata } { s4-\< s8-\!-\> s8-\! } >>
-  | f4( e f) 
+  | f4( e f)
   | g << { as2\fermata } { s4-\< s8-\!-\> s8-\! } >>
   | c4( b c)
   | \stemUp g as ~ as16 bes32( c bes as g f) \stemNeutral
@@ -35,12 +35,16 @@ violinISecondMov =  \relative es' {
   | \tuplet 3/2 { e16[( g bes) des-. bes-. g-.] e[( f a) c-. a-. f-.] } r4
   | \tuplet 3/2 { d16[( es! g) bes-. g-. es-.] cis[( d f) a!-. f-. d-.] } r4
   | \tuplet 3/2 { b16[( c! es) g-. es-. c-.] a![( bes d) f-. d-. bes-.] } bes'4 ~
-  | \tuplet 3/2 { bes16[ fis( g) d( es) b(] 
-    c[) fis,( g) d( es) b(] 
-  c[) es g b c g'] }
-  | \tuplet 3/2 { e,[( f! fis g as a)] 
-    bes![( f fis g as a)] 
-  bes[( d f! a! bes d)] }
+  | \tuplet 3/2 {
+    bes16[ fis( g) d( es) b(]
+    c[) fis,( g) d( es) b(]
+    c[) es g b c g']
+  }
+  | \tuplet 3/2 {
+    e,[( f! fis g as a)]
+    bes![( f fis g as a)]
+    bes[( d f! a! bes d)]
+  }
   | f4. f8[ f f]
   | f2.(-\>
 
@@ -48,9 +52,11 @@ violinISecondMov =  \relative es' {
   | bes,,4)-\! r r
   | r r bes(
   | a bes c)
-  | \tuplet 3/2 { d16[( f as c bes as)] 
-    g[( f es d c bes)] 
-  as[( g as c as f)] }
+  | \tuplet 3/2 {
+    d16[( f as c bes as)]
+    g[( f es d c bes)]
+    as[( g as c as f)]
+  }
   | es4( d8)-. r \tuplet 3/2 { a16[( bes b c des d)] }
   | es4( d es)
   | f-\< << { ges2\fermata } { s4-\!-\> s4-\! } >>
@@ -63,18 +69,26 @@ violinISecondMov =  \relative es' {
   | d!8.( f16) as4 ges8.(\trill f32 ges)
   | f4 r r
   | R2.
-  | \tuplet 3/2 { c'16[( des c) bes'-. g!-. e-.]
+  | \tuplet 3/2 {
+    c'16[( des c) bes'-. g!-. e-.]
     c[( as') e( f) b,( c)]
-    g[( as) e( f) as-. c-.] }
-  | \tuplet 3/2 { bes![( c bes) as'-. f-. d]-. 
+    g[( as) e( f) as-. c-.]
+  }
+  | \tuplet 3/2 {
+    bes![( c bes) as'-. f-. d]-.
     bes[( g') d( es) a,( bes)]
-    fis[( g) d( es) g-. bes-.] }
+    fis[( g) d( es) g-. bes-.]
+  }
   | as2( g4)
-  | \tuplet 3/2 { f16[( g) e( f) g( as)]
+  | \tuplet 3/2 {
+    f16[( g) e( f) g( as)]
     b[( c) e( f) g( as)]
-    b[( c bes as g f)] }
-  | es4( \tuplet 3/2 { d16[) es(-. f-. g-. as-. bes)]-.
-    c[(-. d-. es-. f-. g-. as)]-. }
+    b[( c bes as g f)]
+  }
+  | es4( \tuplet 3/2 {
+    d16[) es(-. f-. g-. as-. bes)]-.
+    c[(-. d-. es-. f-. g-. as)]-.
+  }
   | bes2( b4)
 
   % 50
@@ -91,17 +105,21 @@ violinISecondMov =  \relative es' {
 
   % 60
   | as2( g4)
-  | \tuplet 3/2 { f16[-. b( c) g( as) e(]
+  | \tuplet 3/2 {
+    f16[-. b( c) g( as) e(]
     f[) b,( c) g( as) e(]
-  f[) c'-. bes-. as-. g-. f-.] }
-  | \tuplet 3/2 { es![ bes' a as g f]
+    f[) c'-. bes-. as-. g-. f-.]
+  }
+  | \tuplet 3/2 {
+    es![ bes' a as g f]
     es[ es' d c bes as]
-  g[ bes d es g bes] }
+    g[ bes d es g bes]
+  }
   | bes4. bes8[ bes bes]
   | bes2.(-\>
-  | es,,4)-\!\fermata 
+  | es,,4)-\!\fermata
   r8 es'[\pp^\markup { "sul D" } es es]
-  | es2.( 
+  | es2.(
   | as,,4) r8 ces'[ ces ces]
   | bes4 r d,8-. r
   | es4( d es)
@@ -111,7 +129,7 @@ violinISecondMov =  \relative es' {
   | es4( d es)
   | f2.(
   | es4) <g, es'> <g es'>
-  | <g es'>2. 
+  | <g es'>2.
 
   \bar "|."
 }

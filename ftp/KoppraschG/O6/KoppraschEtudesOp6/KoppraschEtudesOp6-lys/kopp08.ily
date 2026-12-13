@@ -62,4 +62,3 @@ koppEight = \relative c'
     c( d) d( e) c8 r |
   }
 }
-

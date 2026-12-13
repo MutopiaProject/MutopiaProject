@@ -9,11 +9,11 @@
           \set Staff.voltaOnThisStaff = ##t
           \keepWithTag #'() \global
           \includeNotes #"tutti"
-        >>   
+        >>
       }
       \lyricStaffWithName #'("sesto" "Sesto.") <<
         \keepWithTag #'(full up) \global
-        \sesto \includeNotes #"sesto" 
+        \sesto \includeNotes #"sesto"
         {
           \skip 1*25 \skip 4 \bar "" \break
           \set Staff.voltaOnThisStaff = ##f

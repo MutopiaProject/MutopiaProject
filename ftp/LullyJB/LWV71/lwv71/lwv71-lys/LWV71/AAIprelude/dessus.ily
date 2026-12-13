@@ -6,4 +6,4 @@ re''2 si'4 |
 sol''4 sol''4 mi''4 |
 do''4 fa''4. fa''8 |
 mi''4 re''4. do''8 |
-do''4 
+do''4

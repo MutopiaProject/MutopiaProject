@@ -5,9 +5,10 @@
 
 % LESSON IV: Air in Saul de Handel.
 
-\book {   \bookOutputName "clementi-op42-les04-handel-air"
+\book {
+  \bookOutputName "clementi-op42-les04-handel-air"
   \score {
-  \unfoldRepeats \articulate
+    \unfoldRepeats \articulate
     \new PianoStaff <<
       \new Staff = "upper" \LessonIVUpper
       \new Staff = "lower" \LessonIVLower

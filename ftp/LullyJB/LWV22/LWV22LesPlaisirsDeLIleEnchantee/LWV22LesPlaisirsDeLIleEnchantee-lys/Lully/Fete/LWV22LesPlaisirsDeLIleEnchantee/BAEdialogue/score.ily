@@ -1,14 +1,15 @@
 \score {
   \new StaffGroupNoBar <<
-    \new Staff \with { \remove "Time_signature_engraver"
-                       \remove "Clef_engraver"
-                       \remove "Key_signature_engraver"
-                       \remove "Bar_engraver"
-                       \override StaffSymbol #'stencil = ##f
-                       \override StaffSymbol #'line-count = #1
-                     }
+    \new Staff \with {
+      \remove "Time_signature_engraver"
+      \remove "Clef_engraver"
+      \remove "Key_signature_engraver"
+      \remove "Bar_engraver"
+      \override StaffSymbol #'stencil = ##f
+      \override StaffSymbol #'line-count = #1
+    }
     {
-      \includeNotes "lyciscas"          
+      \includeNotes "lyciscas"
     }
     \new Staff \withLyrics <<
       \global \clef "vtaille" \includeNotes "voix-taille"

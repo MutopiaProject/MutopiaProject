@@ -94,8 +94,10 @@ violinISecondMov =  \relative cis' {
   | ais8.[( cis,16)] cis'8.[( b16)] ais8-. r r8. ais16
   | gis8.[( cis,16)] b'8.[( ais16)] gis8-. r r8. cis,16
   | cis'2 cis4(-. cis)-.
-  | << { \grace { bis32[( cis dis] } cis1) ~ }
-       { s2.-\< s8. s16-\! } >>
+  | <<
+    { \grace { bis32[( cis dis] } cis1) ~ }
+    { s2.-\< s8. s16-\! }
+  >>
   | << { cis1\fz } { s2.-\> s8. s16-\! } >>
 
   % 80

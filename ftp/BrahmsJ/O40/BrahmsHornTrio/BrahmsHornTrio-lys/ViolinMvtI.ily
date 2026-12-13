@@ -63,9 +63,11 @@ violinMvtI = \relative c'
   bes bes |
   R2*5 |
   \once \override TupletBracket #'direction = #UP
-  \times 2/3 {r8 r
+  \times 2/3 {
+    r8 r
     \once \override Script #'extra-offset = #'(0.0 . 1.3)
-    fis'~(\<\upbow_\mMPEspr} \times 2/3 {fis4\> g8)\!} |
+    fis'~(\<\upbow_\mMPEspr
+  } \times 2/3 {fis4\> g8)\!} |
 
   \key bes \major
   %"Poco più animato"
@@ -264,4 +266,3 @@ violinMvtI = \relative c'
   <ees g,>2 |
   <ees g,>\fermata |
 }
-

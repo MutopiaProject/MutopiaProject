@@ -105,4 +105,3 @@ violinTwoMvtII = \relative c'
   d4) bes\pp bes |
   bes r r |
 }
-

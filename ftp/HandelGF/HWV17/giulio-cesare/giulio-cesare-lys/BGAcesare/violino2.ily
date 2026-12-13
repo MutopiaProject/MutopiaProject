@@ -10,8 +10,8 @@ fisis'2 gis' ~ | %10
 gis'1 |
 cis' |
 e'2 dis' |
- s4 ais' b' gis'2 ~ |
- gis' a' | %15
+s4 ais' b' gis'2 ~ |
+gis' a' | %15
 gis'(  aes') ~ |
 aes'1 |
 ges'2 bes' ~ |
@@ -19,10 +19,10 @@ bes' aes' |
 aes'4 g' f'2 ~ | %20
 f'1 ~ |
 f'2 g' |
- ges' s4 ges' f' |
- f'1 |
+ges' s4 ges' f' |
+f'1 |
 e' | %25
 des''2 f' ~ |
 f' f'' ~ |
 f'' aes' |
- s4 aes' g' aes' r
+s4 aes' g' aes' r

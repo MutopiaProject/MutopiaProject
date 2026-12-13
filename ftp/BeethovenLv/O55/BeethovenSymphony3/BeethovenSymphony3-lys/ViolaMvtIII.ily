@@ -35,8 +35,8 @@ violaMvtIII = \relative c
   {
     R2. |
     r4 r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      ees-.\semprePP |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    ees-.\semprePP |
     ees-. aes-. ees-. |
     aes-. ees-. aes-. |
     ees aes ees |
@@ -429,4 +429,3 @@ violaMvtIII = \relative c
   <ees bes ees,>\ff r r |
   R2.^\fermataMarkup |
 }
-

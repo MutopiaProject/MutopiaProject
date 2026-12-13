@@ -47,4 +47,4 @@ la,4 sib,4 fa4 fa,4 |
 sib,2. sib,4 |
 mib2 fa4 fa,4 |
 sib,2 ~ sib,8 do8 sib,8 la,8 |
-\custosNote sol,4 
+\custosNote sol,4

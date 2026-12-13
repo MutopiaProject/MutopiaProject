@@ -414,7 +414,7 @@ SgMdTrombaII = \relative c'' {
   c1 \ffz ~
   c \aIIP
   c-^ \ffz ~
-  c 
+  c
   c-^ \ffz ~
   c
   c-^ \aII \ffz ~
@@ -464,4 +464,3 @@ voiceSgMdTrombaIAII = \new Voice {
   \clef treble
   \partcombine \SgMdTrombaI \SgMdTrombaII
 }
-

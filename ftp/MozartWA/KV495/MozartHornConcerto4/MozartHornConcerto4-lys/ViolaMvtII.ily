@@ -106,4 +106,3 @@ violaMvtII = \relative c'
   bes f\pp f |
   f r r |
 }
-

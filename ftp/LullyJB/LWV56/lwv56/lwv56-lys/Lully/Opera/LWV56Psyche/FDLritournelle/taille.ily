@@ -14,4 +14,4 @@ fa'2. fa'4 |
 fa'4. mi'8 mi'4. re'8 |
 dod'2. dod'4 |
 re'4. mi'8 dod'4. re'8 |
-re'2. 
+re'2.

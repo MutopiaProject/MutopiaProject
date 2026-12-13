@@ -114,4 +114,3 @@ IBasso =  \relative c {
   %137
   g8 g'16 g, g8 g g4 r^\fermata \bar "|."
 }
-

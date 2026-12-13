@@ -11,46 +11,46 @@ global = {
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Hajo Delzelski" }
-    \include "../mutopia-header.ily"
-    \paper {
-	print-first-page-number = ##t
-	system-system-spacing =
-	    #'((basic-distance . 25)
-	       (minimum-distance . 14)
-	       (padding . 2)
-	       (stretchability . 12))
-	top-system-spacing.basic-distance = #15
+  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    system-system-spacing =
+    #'((basic-distance . 25)
+       (minimum-distance . 14)
+       (padding . 2)
+       (stretchability . 12))
+    top-system-spacing.basic-distance = #15
+  }
+
+  \header {
+    title = "Variation 29"
+    subtitle = "   "
+    subsubtitle = "   "
+  }
+
+  \tocItem \markup { Variation 29 }
+
+  \score {
+    \new StaffGroup \with {
+      midiInstrument = #"acoustic guitar (nylon)"
+      \override StaffGrouper #'staff-staff-spacing =
+      #'((basic-distance . 12)
+         (minimum-distance . 8)
+         (padding . 4))
     }
+    <<
+      \new Staff << \new Voice { \spacing } \new Voice { \global \guitarone } >>
+      \new Staff << \global \guitartwo >>
+    >>
 
-    \header {
-	title = "Variation 29"
-	subtitle = "   "
-	subsubtitle = "   "
+    \layout {
+      \context {
+        \Score
+        \override NonMusicalPaperColumn #'line-break-permission = ##f
+        \override NonMusicalPaperColumn #'page-break-permission = ##f
+      }
     }
-
-    \tocItem \markup { Variation 29 }
-
-    \score {
-	\new StaffGroup \with {
-	    midiInstrument = #"acoustic guitar (nylon)"
-	    \override StaffGrouper #'staff-staff-spacing =
-		#'((basic-distance . 12)
-                   (minimum-distance . 8)
-                   (padding . 4))
-            }
-	<<
-	    \new Staff << \new Voice { \spacing } \new Voice { \global \guitarone } >>
-	    \new Staff << \global \guitartwo >>
-	>>
-
-	\layout {
-            \context {
-                \Score
-                    \override NonMusicalPaperColumn #'line-break-permission = ##f
-                    \override NonMusicalPaperColumn #'page-break-permission = ##f
-            }
-        }
-        \midi { \tempo 4 = 88 }
-    }
+    \midi { \tempo 4 = 88 }
+  }
 }

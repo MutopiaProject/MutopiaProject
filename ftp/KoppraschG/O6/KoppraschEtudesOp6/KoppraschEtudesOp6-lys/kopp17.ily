@@ -50,4 +50,3 @@ koppSeventeen = \relative c''
     c g e c4 r8 |
   }
 }
-

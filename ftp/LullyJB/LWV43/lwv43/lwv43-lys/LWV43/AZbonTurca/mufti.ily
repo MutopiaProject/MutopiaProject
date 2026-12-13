@@ -28,4 +28,4 @@ sol,4. sol8 sol4 sol4. sol8 re4 |
 sol4. sol8 sol4 sol4. sol8 re4 |
 sol4. sol8 sol4 sol4. sol8 re4 |
 mib4. mib8 mib4 do4. do8 re4 |
-sol,4. 
+sol,4.

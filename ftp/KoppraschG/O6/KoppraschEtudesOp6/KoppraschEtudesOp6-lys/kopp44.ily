@@ -24,7 +24,7 @@ koppFortyFour = \relative c''
   a4.(\trill \grace {g16[ a]} c8) b4.(\trill \grace {a16[ b]} d8)
   c4.(\trill \grace {b16[ c]} d8) e4 r8 c |
   fis,4.\trill\fermata \grace {e16[ fis]} a8 d4~\fermata
-    \grace {d32[ cis e d c b a g fis g a b c b d c]} e8\fermata fis, |
+  \grace {d32[ cis e d c b a g fis g a b c b d c]} e8\fermata fis, |
   g8\trill\fermata fis16( g) b g d b g4\fermata r |
 
   c4\p e g c |
@@ -105,4 +105,3 @@ koppFortyFour = \relative c''
   c4 r8 g, c e g c e c g e c g e g |
   c,2 r4 \bar "|."
 }
-

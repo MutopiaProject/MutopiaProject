@@ -6,7 +6,7 @@ sol''8 fa'' mi''4 re'' r |
 R1*9 |
 r4 r8 re'' sol'' sol'' sol'' sol'' |
 fa''16 sol'' fa'' mib'' fa'' re'' do'' re'' mib'' fa'' mib'' re'' mib'' do'' sib' do'' |
-re'' mib'' re'' do'' re'' sib' la' sib' do'' re'' do'' sib' do'' la' sol' la' | si'8 
+re'' mib'' re'' do'' re'' sib' la' sib' do'' re'' do'' sib' do'' la' sol' la' | si'8
 sol' do'' do'' do''4 si' |
 do'' r2 r8 sol' |
 do''4. do''8 si'4 si' |

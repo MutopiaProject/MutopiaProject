@@ -15,9 +15,9 @@
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "With the forward: Let's see if that's that. Six short and easy pieces in stages, which aim to lead to what has generally been agreed are difficulties. Composed and dedicated to the person with the least patience, by Fernando Sor. Opus 45."
 
- footer = "Mutopia-2016/04/11-2113"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/04/11-2113"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -27,13 +27,13 @@
   markup-markup-spacing #'padding = #1.2
   top-margin = #8
   bottom-margin = #12
-%  system-count = #8
+  %  system-count = #8
 }
 \layout {
   \context {
     \Voice
     \override Fingering.add-stem-support = ##t
-  }     
+  }
 }
 
 mbreak = {} % { \break }
@@ -75,7 +75,8 @@ u_motif_c = \relative {
   e8. d16 f8 <g, b> |
   c4 r8 e |
 }
-u_motif_d = \relative {         % 49
+u_motif_d = \relative {
+  % 49
   gis16 e' e,, e'' e, e' b e |
   a,16 e' e,, e'' e, e' c e |
   b16 e e, e' d e e,, e'' |
@@ -165,12 +166,15 @@ l_motif_c = \relative {
   << {\voiceTwo f4. f8 } \\ {\voiceThree r8 a4. } >> |
   << {\voiceTwo c,4 c8 r } \\ {\voiceThree e8 g s4} >> |
 }
-l_motif_d = \relative {         %49
+l_motif_d = \relative {
+  %49
   <b, gis'>4. <d b'>8 |
   c4. a'8 |
   gis4 b |
-  << {\voiceTwo\shiftOnn a,4. r8} \\
-     {\voiceThree\stemDown c'8 d s4 } >> |
+  <<
+    {\voiceTwo\shiftOnn a,4. r8} \\
+    {\voiceThree\stemDown c'8 d s4 }
+  >> |
   a,2 |
   d4 d |
   e4 e, |
@@ -230,7 +234,7 @@ lowerVoice = \relative c {
       instrumentName = #"Nº 5"
       \mergeDifferentlyDottedOn
       \mergeDifferentlyHeadedOn
-%      \override StringNumber #'stencil = ##f
+      %      \override StringNumber #'stencil = ##f
     } <<
       \global
       \clef "treble_8"
@@ -238,7 +242,7 @@ lowerVoice = \relative c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     % tabs are not completely developed
     \new TabStaff = "Guitar tabs" \with {
       restrainOpenStrings = ##t
@@ -248,7 +252,7 @@ lowerVoice = \relative c {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

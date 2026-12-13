@@ -28,4 +28,3 @@ instrument = "Horn"
     }
   }
 }
-

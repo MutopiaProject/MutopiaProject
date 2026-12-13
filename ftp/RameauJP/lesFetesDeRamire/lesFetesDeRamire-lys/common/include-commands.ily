@@ -31,37 +31,38 @@
 %%% Include the "global.ily" file of current piece
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-global = 
+global =
 #(define-music-function (parser location) ()
-  (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
-         (global-music (ly:parser-lookup parser global-symbol)))
-   (if (not (ly:music? global-music))
-       (let* ((global-file (include-pathname "global")))
-         (set! global-music #{ \context Voice = "" \notemode { \include $global-file } #})
-         (ly:parser-define! parser global-symbol global-music)))
-   (ly:music-deep-copy global-music)))
+   (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
+          (global-music (ly:parser-lookup parser global-symbol)))
+     (if (not (ly:music? global-music))
+         (let* ((global-file (include-pathname "global")))
+           (set! global-music #{ \context Voice = "" \notemode { \include $global-file } #})
+           (ly:parser-define! parser global-symbol global-music)))
+     (ly:music-deep-copy global-music)))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Commands for including notes, lyrics, figures
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-includeNotes = 
+includeNotes =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \context Voice = "" \notemode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \context Voice = "" \notemode { \include $include-file } #}))
 
-includeLyrics = 
+includeLyrics =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
-   #{ \lyricmode { \include $include-file } #}))
+   (let ((include-file (include-pathname pathname)))
+     #{ \lyricmode { \include $include-file } #}))
 
-includeFigures = 
+includeFigures =
 #(define-music-function (parser location pathname) (string?)
-  (let ((include-file (include-pathname pathname)))
+   (let ((include-file (include-pathname pathname)))
      #{ \figuremode {
-          \set Staff . figuredBassAlterationDirection = #RIGHT
-          \override Staff . BassFigureAlignment #'stacking-dir = #UP
-          \override Staff . BassFigureAlignmentPositioning #'direction = #DOWN
-          \include $include-file } #}))
+       \set Staff . figuredBassAlterationDirection = #RIGHT
+       \override Staff . BassFigureAlignment #'stacking-dir = #UP
+       \override Staff . BassFigureAlignmentPositioning #'direction = #DOWN
+       \include $include-file
+     } #}))
 
 currentOpus =
 #(define-music-function (parser location name title) (string? string?)

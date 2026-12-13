@@ -5,13 +5,14 @@
 
 % LESSON XXXIV. Andante with Variations by Cramer. (ANDANTE)
 
-\book {   \bookOutputName "clementi-op42-les34-cramer-theme"
+\book {
+  \bookOutputName "clementi-op42-les34-cramer-theme"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXIVUpperA
-		    \new Staff = "lower" \LessonXXXIVLowerA
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXIVUpperA
+      \new Staff = "lower" \LessonXXXIVLowerA
+    >>
+    \midi { }
   }
 }

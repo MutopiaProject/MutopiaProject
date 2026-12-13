@@ -1,4 +1,4 @@
-\clef "taille" R2.*2 
+\clef "taille" R2.*2
 
 si4 si8 si la la |
 la2. |

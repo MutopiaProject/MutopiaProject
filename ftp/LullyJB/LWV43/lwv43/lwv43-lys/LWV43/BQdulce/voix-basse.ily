@@ -15,4 +15,4 @@ lab4 lab4 fa4 sol2. |
 do4 re4 mib4 fa4 sol4 la4 |
 sib2 re4 mib2 do4 |
 fa2 re4 sol4 mib4 fa4 |
-sib,2. ~ sib,4. 
+sib,2. ~ sib,4.

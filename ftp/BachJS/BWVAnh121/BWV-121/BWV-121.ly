@@ -16,14 +16,14 @@
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
 
- footer = "Mutopia-2011/06/15-1613"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2011/06/15-1613"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 upper = \relative c
 {
-  \clef treble 
+  \clef treble
   \key c \minor
   \time 3/4
 
@@ -84,13 +84,17 @@ lower = \relative c
 
   \repeat volta 2
   {
-    << { r4 e f } \\
-       { c2.    } >>               | % 9 
+    <<
+      { r4 e f } \\
+      { c2.    }
+    >>               | % 9
     g'4 e c                        | % 10
     e4 c e                         | % 11
     f4. g8 f ef!                   | % 12
-    << { d2     ef4 } \\ 
-       { r4 bf2     } >>           | % 13
+    <<
+      { d2     ef4 } \\
+      { r4 bf2     }
+    >>           | % 13
     f'4 d c                        | % 14
     d4 bf d                        | % 15
     ef4. f8 ef d                   | % 16
@@ -102,7 +106,7 @@ lower = \relative c
     a4 af g                        | % 22
     ef'4 f g                       | % 23
     c,2.                           | % 24
-    
+
   }
 
   \override Staff.RehearsalMark #'direction = #-1
@@ -110,31 +114,31 @@ lower = \relative c
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
-  \midi   
+  \midi
   {
-    \context 
+    \context
     {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 108 4)

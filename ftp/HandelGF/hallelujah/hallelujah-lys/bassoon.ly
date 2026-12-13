@@ -3,10 +3,10 @@
 
 bassonoNotes =  \relative c {
 
-\clef bass  
+  \clef bass
   \key d \major
-  
-  \time 4/4 
+
+  \time 4/4
   %\[f]
   d8-\fb e fis d g d fis a |
   % 2
@@ -104,7 +104,7 @@ bassonoNotes =  \relative c {
   % 50
   b gis a d, e e, r8 e' |
   % 51
-  cis4 a4 r2 | 
+  cis4 a4 r2 |
   r4 r8 cis'8 d a r8 cis |
   % 53
   d a r8 cis16 cis d8 a r8 cis16 cis |
@@ -134,7 +134,7 @@ bassonoNotes =  \relative c {
   % 70
   fis4 a,4 d4 cis4 |
   % 71
-   b2 a4 r | 
+  b2 a4 r |
   %b2 a8 e'' a g |
   % 72
   r2 r8 d, g fis |
@@ -181,5 +181,3 @@ bassonoNotes =  \relative c {
   % 94
   d1-\fermata \bar "|."
 }
-
-

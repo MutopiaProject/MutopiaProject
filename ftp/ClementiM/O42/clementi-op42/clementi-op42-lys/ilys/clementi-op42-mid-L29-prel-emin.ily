@@ -3,12 +3,13 @@
 
 % LESSON XXIX. Prelude in E minor.
 
-\book {   \bookOutputName "clementi-op42-les29-prel-emin"
-  \score { 
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXIXUpperPrel
-		    \new Staff = "lower" \LessonXXIXLowerPrel
-	  >>
-	  \midi { }
+\book {
+  \bookOutputName "clementi-op42-les29-prel-emin"
+  \score {
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXIXUpperPrel
+      \new Staff = "lower" \LessonXXIXLowerPrel
+    >>
+    \midi { }
   }
 }

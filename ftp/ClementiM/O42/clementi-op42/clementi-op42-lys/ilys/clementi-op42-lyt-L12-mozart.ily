@@ -6,8 +6,8 @@
 
 \score {
   \new PianoStaff <<
-    \new Staff = "upper" \LessonXIIUpper 
+    \new Staff = "upper" \LessonXIIUpper
     \new Staff = "lower" \LessonXIILower
-   >>
+  >>
   \layout { }
 }

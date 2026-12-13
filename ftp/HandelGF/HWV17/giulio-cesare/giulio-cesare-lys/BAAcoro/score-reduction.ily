@@ -8,27 +8,31 @@ global = \includeNotes #"global"
         \includePageTweaks
         \keepWithTag #'other \global
         \clef treble
-        \includeNotes #"soprano" >> \includeLyrics #"soprano-lyrics"
+        \includeNotes #"soprano"
+      >> \includeLyrics #"soprano-lyrics"
       \lyricStaff \markup "" <<
         \keepWithTag #'other \global
         \clef alto
-        \includeNotes #"alto" >> \includeLyrics #"alto-lyrics"
+        \includeNotes #"alto"
+      >> \includeLyrics #"alto-lyrics"
       \lyricStaff \markup "" <<
         \keepWithTag #'other \global
         \clef tenor
-        \includeNotes #"tenor" >> \includeLyrics #"tenor-lyrics"
+        \includeNotes #"tenor"
+      >> \includeLyrics #"tenor-lyrics"
       \lyricStaff \markup "" <<
         \keepWithTag #'other \global
         \clef bass
-        \includeNotes #"bass" >> \includeLyrics #"bass-lyrics"
+        \includeNotes #"bass"
+      >> \includeLyrics #"bass-lyrics"
     >>
     \new PianoStaff <<
       \new Staff <<
         \keepWithTag #'other \global
         \clef treble
         \set Staff.printPartCombineTexts = ##f
-        \partcombine 
-        \includeNotes #"violino1" 
+        \partcombine
+        \includeNotes #"violino1"
         \includeNotes #"violino2"
       >>
       \new Staff <<

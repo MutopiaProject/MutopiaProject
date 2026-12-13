@@ -12,9 +12,9 @@ de -- stra e -- ter -- na
 fe -- de. Re -- i -- na, in --
 fau -- sti e -- ven -- ti! Che
 fi -- a? che tar -- di? Tron --
-car fè To -- lo -- meo il 
+car fè To -- lo -- meo il
 ca -- po... Ohi -- mè! di
-chi? Del gran Pom -- 
+chi? Del gran Pom --
 pe -- o. Stel -- le! co -- stui "che ap" --
 por -- ta? Per sta -- bi -- lir -- "si al"
 so -- glio a Ce -- sa -- re man --
@@ -28,7 +28,7 @@ ten -- de son ri -- sol -- ta por --
 tar -- mi, e tu, Ni --
 re -- no, mi ser -- vi -- rai di
 scor -- ta. Che di -- rà To -- lo --
-me -- o? Non pa -- ven -- 
+me -- o? Non pa -- ven --
 tar; col guar -- do
 me -- glio, ch'e -- gli non fe -- ce col
 ca -- po di Pom -- pe -- o,
@@ -39,11 +39,11 @@ ma -- no, e la re --
 gi -- na io so -- no.
 Tu di re -- gnar pre --
 ten -- di, don -- na su -- per -- ba "e al" --
-te -- ra? Io ciò ch'è mio con -- 
-ten -- do; e la co -- 
+te -- ra? Io ciò ch'è mio con --
+ten -- do; e la co --
 ro -- na do -- vu -- "ta al" -- la mia
 fron -- te giu -- sta -- men -- te pre --
-ten -- do. Van -- ne, e tor -- "na o" -- 
+ten -- do. Van -- ne, e tor -- "na o" --
 mai, fol -- le, a qual di don -- "na è"
 l'u -- so, di scet -- "tro in"
 ve -- ce a trat -- tar l'a -- "go, e il"

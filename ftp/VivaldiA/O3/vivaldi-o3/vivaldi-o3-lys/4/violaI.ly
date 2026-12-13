@@ -3,7 +3,7 @@
 \include "header.ily"
 
 \header {
-	instrument = "Viola I"
+  instrument = "Viola I"
 }
 
 \include "notes1.ily"

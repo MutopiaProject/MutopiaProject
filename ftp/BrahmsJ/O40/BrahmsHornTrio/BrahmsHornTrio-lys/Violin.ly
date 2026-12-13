@@ -55,4 +55,3 @@ instrument = "Violin"
     \header { piece = "Finale" }
   }
 }
-

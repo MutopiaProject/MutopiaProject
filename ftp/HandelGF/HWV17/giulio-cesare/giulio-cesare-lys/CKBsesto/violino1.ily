@@ -125,4 +125,3 @@ b' cis'' d'' b' g' a' b' g' e' fis' g' e' |
 %%105
 cis'2 r4 |
 R2.*2 |
-

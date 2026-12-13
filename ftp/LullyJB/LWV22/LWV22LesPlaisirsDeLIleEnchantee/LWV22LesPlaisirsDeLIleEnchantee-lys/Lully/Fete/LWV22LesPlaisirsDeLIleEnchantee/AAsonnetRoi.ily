@@ -29,7 +29,7 @@
     magnificence, et en font une maison accomplie.
   }
   \paragraph {
-    Ce fut dans ce beau lieu où toute la cour se rendit le 
+    Ce fut dans ce beau lieu où toute la cour se rendit le
     \concat { 5 \super è } mai, que le Roi traita plus de six cents
     personnes jusqu'au quatorzième, outre une infinité de gens nécessaires
     à la danse et à la comédie, et d'artisans de toute sorte venus de
@@ -69,7 +69,7 @@
     On fit donc en peu de jours orner un rond, où quatre grandes
     allées aboutissent entre de hautes palissades, de quatre
     portiques de trente cinq pieds d'élévation, et de vingt deux en
-    carré, et de diverses peintures avec les armes de sa Majesté. 
+    carré, et de diverses peintures avec les armes de sa Majesté.
   }
 }
 

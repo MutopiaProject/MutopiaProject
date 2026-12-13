@@ -156,4 +156,3 @@ do2 re |
 mi r4 r8 si, |
 do2 re |
 sol,1 |
-

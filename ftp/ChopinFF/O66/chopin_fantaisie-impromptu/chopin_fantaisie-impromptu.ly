@@ -12,25 +12,25 @@
   mutopiacomposer = "ChopinFF"
   mutopiainstrument = "Piano"
 
- footer = "Mutopia-2009/09/05-1693"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2009/09/05-1693"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
-\paper { 
+\paper {
   max-systems-per-page = 5
-  
-  system-system-spacing =
-    #'((basic-distance . 8) 
-       (minimum-distance . 4)
-       (padding . 2)
-       (stretchability . 60)) % defaults: 12, 8, 1, 60
 
-  last-bottom-spacing = 
-    #'((basic-distance . 6)
-       (minimum-distance . 4)
-       (padding . 3)
-       (stretchability . 30)) % defaults 1, 0, 1, 30
-    
+  system-system-spacing =
+  #'((basic-distance . 8)
+     (minimum-distance . 4)
+     (padding . 2)
+     (stretchability . 60)) % defaults: 12, 8, 1, 60
+
+  last-bottom-spacing =
+  #'((basic-distance . 6)
+     (minimum-distance . 4)
+     (padding . 3)
+     (stretchability . 30)) % defaults 1, 0, 1, 30
+
   top-system-spacing.minimum-distance = 10
 }
 
@@ -52,7 +52,7 @@ partAright = \relative c'' {
   %bar 5&83
   gis16\p( a gis fisis gis cis e dis cis dis cis bis cis e gis) |
   r16 gis,( a gis fisis gis cis e dis cis dis cis bis cis e gis) |
-  r16 a,(\< cis dis fis a cis dis\! 
+  r16 a,(\< cis dis fis a cis dis\!
   \override Staff.OttavaBracket.text = \markup \normal-text \italic "8va"
   \ottava #1 \once \override Staff.OttavaBracket.padding = #2.0
   b'\> a gis fis e dis fis cis)\! \ottava #0 |
@@ -63,7 +63,7 @@ partAright = \relative c'' {
   \crescHairpin dis(\< e dis cisis dis b' ais gis fisis\!) e'(\> dis cis b ais gis fisis\!) |
   \dimTextDim ais(\> gis b cisis,) e( dis gis ais,) cis( b dis fisis,) ais( gis fisis gis\!) |
   \break
-  
+
   %bar 13&91
   gis16->\f( gis' bis, cis) fis,->( fis' bis, cis) eis,->( eis' bis cis) fis,->( fis' bis, cis) |
   cis,->( cis' fis, a) dis,->( dis' fis, a) e->( e' gis, b) gis->( gis' b, e) |
@@ -75,12 +75,12 @@ partAright = \relative c'' {
   \crescTextCresc cis,\<( cis'-> fis, a) dis,( dis'-> fis, a) e( e'-> gis, b) gis( gis'-> b, e) |
   gis,( gis'-> bis, cis) fis,( fis'-> bis, cis) dis\!( dis'-> fis, a) cis,( cis'-> fis, a) |
   %bar 20&98
-  \dimHairpin cis,\>( cis'-> dis, fis) bis,( bis'-> dis, fis\!) \dimTextDim 
+  \dimHairpin cis,\>( cis'-> dis, fis) bis,( bis'-> dis, fis\!) \dimTextDim
   bis,\>( bis'-> dis, fis) bis,( bis'-> dis, fis) |
   c( c'-> dis, fis) b,( b'-> dis, fis) b,( b'-> dis, fis) ais,( ais'-> dis, fis) |
   ais,( ais'-> dis, fis) \repeat unfold 3 {a,( a'-> dis, fis)} |
   c\!( c' dis, fis) b,( b' dis, fis) b,( b' dis, fis) ais,( ais' dis, fis) |
-  ais,( ais' dis, fis) 
+  ais,( ais' dis, fis)
   \once \override DynamicLineSpanner.staff-padding = #4
   \dimHairpin a,_\markup{\italic "rit."}\>( a' dis, fis) a,( a' dis, fis) gis,( gis' dis fis\!) |
   \break
@@ -109,7 +109,7 @@ partAright = \relative c'' {
   #'((fixed-alignment-extra-space . 3))
   \break
   %bar 37&115
-  gis8)-!\sf r 
+  gis8)-!\sf r
   \ottava #1 \once \override Staff.OttavaBracket.padding = #2.0
   a'''16->(\ff gis e' e,) fis->( e cis' cis,) dis->( cis gis' gis,) \ottava #0 |
   a( gis e' e,) fis( e cis' cis,) dis( cis gis' gis,) a( gis e' e,) |
@@ -149,11 +149,11 @@ partBright = \relative c'' {
   ees2->( des4) r8 aes'8( |
   %bar 59
   aes,2)\sf bes8.(\trill a16\< bes8. c16 |
-  aes8)\! r8 c'4~(\sf 
+  aes8)\! r8 c'4~(\sf
   \once \override DynamicLineSpanner.staff-padding = #2
   \tuplet 7/4 {c8\> bes aes fes des bes8.)\! aes'16(} |
   ees,2)-> \acciaccatura{c'8} bes8.(\> a16 bes8. ees16 |
-  aes,4)\! r4 bes4(\pp 
+  aes,4)\! r4 bes4(\pp
   \once \override DynamicLineSpanner.staff-padding = #3
   \tuplet 3/2 {des8\> c bes\!)} |
   %bar 63
@@ -167,11 +167,11 @@ partBright = \relative c'' {
   ees2->( des4) r8 aes'8( |
   %bar 71
   aes,2)\sf bes8.(\trill a16\< bes8. c16 |
-  aes8)\f r8 c'4~(\sf 
+  aes8)\f r8 c'4~(\sf
   \once \override DynamicLineSpanner.staff-padding = #2
   \tuplet 7/4 {c8\> bes aes fes des bes8.)\! aes'16(} |
   ees,2)-> \acciaccatura{c'8} bes8.(\> a16 bes8. ees16 |
-  aes,4)\! r4 bes4(\pp 
+  aes,4)\! r4 bes4(\pp
   \once \override DynamicLineSpanner.staff-padding = #3
   \tuplet 3/2 {des8\> c bes\!)} |
   %bar 75
@@ -308,7 +308,7 @@ partAleft = \relative c {
     a->(\pd dis fis b fis dis)\pu ais->(\pd dis fis ais fis dis)\pu |
     b->(\pd dis fis a fis dis)\pu bis->(\pd dis fis gis fis dis)\pu |
 
-    %bar 25&103 
+    %bar 25&103
     cis(\pd gis' cis e cis gis) e( gis cis e cis gis)\pu |
     cis,(\pd gis' cis e cis gis) e( gis cis e cis gis)\pu |
     dis(\pd a' cis fis cis a) fis( cis' dis a' dis, cis)\pu |
@@ -334,7 +334,7 @@ partAleft = \relative c {
 
 %% part B %%
 
-partBleft = \relative c, { 
+partBleft = \relative c, {
   %Largo
   \key des \major
   \tuplet 6/4 {
@@ -426,14 +426,14 @@ lower = \relative c {
   \set Staff.beamExceptions = #'()
   \set Staff.baseMoment = #(ly:make-moment 1/2)
   \set Staff.beatStructure = 1,1
-  
+
   \tupletSpan 2
- 
+
   \dynamicUp
   <gis gis'>1~\sf\pd |
   <gis gis'>\pu |
   \tuplet 6/4 {
-    <cis, cis'>8\f\pd gis''([ cis e cis gis] 
+    <cis, cis'>8\f\pd gis''([ cis e cis gis]
     \once \override DynamicLineSpanner.staff-padding = #3
     cis,\> gis' cis e cis gis |
     cis, gis' cis e cis gis cis, gis' cis e cis gis\!)\pu |

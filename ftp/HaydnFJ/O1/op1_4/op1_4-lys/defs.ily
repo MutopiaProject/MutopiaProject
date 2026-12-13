@@ -39,9 +39,9 @@ global_e = {
   \set Timing.beamExceptions =
   #'(                        ;start of alist
       (end .                 ;entry for end of beams
-        (                    ;start of alist of end points
-          ((1 . 16) . (4))   ;rule for 1/32 beams -- end each 1/16
-          )))
+           (                    ;start of alist of end points
+             ((1 . 16) . (4))   ;rule for 1/32 beams -- end each 1/16
+             )))
 }
 
 mdc = {
@@ -115,4 +115,3 @@ pso = #(define-music-function
         #{
           \once \override PhrasingSlur.extra-offset = #offsets
         #})
-

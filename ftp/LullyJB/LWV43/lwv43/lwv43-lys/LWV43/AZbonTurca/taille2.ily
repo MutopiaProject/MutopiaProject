@@ -28,4 +28,4 @@ sol4. sib8 sib4 do'4. sib8 la4 |
 sib4. sib8 sib4 do'4. sib8 la4 |
 sib4. sol8 sol4 sol4. sol8 sib4 |
 sol4. sol8 sol4 do'4. do'8 la4 |
-sib4. 
+sib4.

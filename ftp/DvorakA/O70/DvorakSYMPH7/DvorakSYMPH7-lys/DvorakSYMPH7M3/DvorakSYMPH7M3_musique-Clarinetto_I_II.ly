@@ -224,11 +224,13 @@ SgMcClarinettoI = \relative c''' {
 
   \mark \default  % Mark A
 
-  <<{c4 c,2 ~ c2.}{
+  <<
+    {c4 c,2 ~ c2.}{
       s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s ^\markup {\lower #0.6 \tiny \flat} \startTrillSpan
-  }>>
+    }
+  >>
   \noBreak
   <<{c1.}{s4 s s s s s8 s \stopTrillSpan}>>
   c'4-. c,-. r c'-. c,-. r
@@ -535,11 +537,13 @@ SgMcClarinettoII = \relative c'''{
 
   \mark \default  % Mark A
 
-  <<{c4 c,2 ~ c2.}{
+  <<
+    {c4 c,2 ~ c2.}{
       s4 \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s ^\markup {\lower #1 \tiny \flat} \startTrillSpan
-  }>>
+    }
+  >>
   \noBreak
   <<{c1.}{s4 s s s s s8 s \stopTrillSpan}>>
   c4-. c,-. r c'-. c,-. r
@@ -553,8 +557,10 @@ SgMcClarinettoII = \relative c'''{
   R1 * 6/4 * 7
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcClarinettoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Clar I"} R1 * 6/4 r4 \mf}
+  \cueDuring #"scoreSgMcClarinettoI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Clar I"} R1 * 6/4 r4 \mf
+  }
   \oneMMRNumberOn
 
   aes' ( \> g f ees d \!
@@ -654,7 +660,7 @@ SgMcClarinettoII = \relative c'''{
 
 voiceSgMcClarinettoI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key f \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Clarinetto" I}}
@@ -666,7 +672,7 @@ voiceSgMcClarinettoI = \new Voice {
 
 voiceSgMcClarinettoII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key f \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Clarinetto" II}}

@@ -50,4 +50,3 @@ koppOne = \relative c'
     c2. r4 |
   }
 }
-

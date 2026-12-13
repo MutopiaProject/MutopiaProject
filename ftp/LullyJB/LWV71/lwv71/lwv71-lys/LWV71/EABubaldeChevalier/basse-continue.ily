@@ -31,4 +31,4 @@ re8 sib,8 mib8 mib16 re16 do16 sib,16 do16 re16 mib8 do8 |
 sol8 sol16 fa16 mib8 do8 fa4 la,4 |
 sib,8 sib8 sib8 re8 mib4. do8 |
 fa4 mib4 re8 sib,8 fa8 fa,8 |
-\custosNote sib,2 
+\custosNote sib,2

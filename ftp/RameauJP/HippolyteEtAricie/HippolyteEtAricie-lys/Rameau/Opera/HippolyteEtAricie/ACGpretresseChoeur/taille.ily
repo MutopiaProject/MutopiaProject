@@ -18,4 +18,4 @@ mi'2 re'4. re'8 |
 re'2 re'4. re'8 |
 re'2 la'4. la'8 |
 la'4 la' la' mi' |
-fad'2 
+fad'2

@@ -6,17 +6,17 @@
 \include "violoncello.ily"
 
 \score {
-    << 
-      \context Staff = violoncello \with {
-        midiInstrument = #"cello"
-        instrumentName = \markup {
-          \center-column { "Violoncello" }
-        }
-      } <<
-        \clef "bass"
-	\violoncello
-      >>
+  <<
+    \context Staff = violoncello \with {
+      midiInstrument = #"cello"
+      instrumentName = \markup {
+        \center-column { "Violoncello" }
+      }
+    } <<
+      \clef "bass"
+      \violoncello
     >>
-\include "paper.ily"
-\include "midi.ily"
+  >>
+  \include "paper.ily"
+  \include "midi.ily"
 }

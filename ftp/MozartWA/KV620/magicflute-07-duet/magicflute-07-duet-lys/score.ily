@@ -35,34 +35,34 @@ paminaStaff = \include "staff.ily"
 papagenoStaff = \include "staff.ily"
 
 windGroup = \new StaffGroup = "wind_group" <<
-	\clarinettiStaff
-	\fagottiStaff
-	\corniStaff
+  \clarinettiStaff
+  \fagottiStaff
+  \corniStaff
 >>
 
 violinGroup = \new GrandStaff = "string_group" <<
-	\violinoIStaff
-	\violinoIIStaff
+  \violinoIStaff
+  \violinoIIStaff
 >>
 
 stringGroup = \new StaffGroup = "string_group" <<
-	\violinGroup
-	\violaStaff
-	\violoncelloStaff
-	\contrabassoStaff
+  \violinGroup
+  \violaStaff
+  \violoncelloStaff
+  \contrabassoStaff
 >>
 
 vocalGroup = \new ChoirStaff = "vocal_group" <<
-	\paminaStaff
-	\papagenoStaff
+  \paminaStaff
+  \papagenoStaff
 >>
 
 \score {
-<<
-	\windGroup
-	\stringGroup
-	\vocalGroup
->>
-	\layout {}
-	\include \incmidi
+  <<
+    \windGroup
+    \stringGroup
+    \vocalGroup
+  >>
+  \layout {}
+  \include \incmidi
 }

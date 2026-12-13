@@ -1,23 +1,23 @@
 \version "2.16.1"
 \header {
- title = "2. Intermezzo"
- composer = "J. Brahms"
- opus = "Op. 118, No. 2"
- 
- mutopiatitle = "2. Intermezzo"
- mutopiacomposer = "BrahmsJ"
- mutopiaopus = "Op. 118, No. 2"
- mutopiainstrument = "Piano"
- date = "19th C."
- source = "N. Simrock, 1892"
- style = "Romantic"
- license = "CC0-1.0"
- maintainer = "Aron Fay"
- maintainerEmail = "mutopia.5.uigrad@spamgourmet.com"
- maintainerWeb = "http://www.uigrad.com/mutopia"
- 
- footer = "Mutopia-2013/03/23-535"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  title = "2. Intermezzo"
+  composer = "J. Brahms"
+  opus = "Op. 118, No. 2"
+
+  mutopiatitle = "2. Intermezzo"
+  mutopiacomposer = "BrahmsJ"
+  mutopiaopus = "Op. 118, No. 2"
+  mutopiainstrument = "Piano"
+  date = "19th C."
+  source = "N. Simrock, 1892"
+  style = "Romantic"
+  license = "CC0-1.0"
+  maintainer = "Aron Fay"
+  maintainerEmail = "mutopia.5.uigrad@spamgourmet.com"
+  maintainerWeb = "http://www.uigrad.com/mutopia"
+
+  footer = "Mutopia-2013/03/23-535"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 % TODO: Reduce distance between slur and tuplet bracket e.g. in bar 49
@@ -52,14 +52,14 @@ upper = \transpose c c' {
       <fis d'>2 cis'8( b) |
       <fis a'>2\arpeggio <fis a>8.\(( <f b>16) |
       <f b>8.( <e e'>16)
-        <e e'>4 <fis d'>\) |
+      <e e'>4 <fis d'>\) |
       <cis a>( <b, gis>) cis'8( b) |
 
       % measure 13, v1
       <a d'>2 cis'8( b) |
-       <a b fis' a'>2  <gis cis'>8.\(( <fis b dis'>16) |
+      <a b fis' a'>2  <gis cis'>8.\(( <fis b dis'>16) |
       <fis b dis'>8.( <e bis e'>16)
-        <e e'>4 <a, dis>8( a)\) |
+      <e e'>4 <a, dis>8( a)\) |
       <a, dis a>4( <gis, e gis>) e( |
 
       % measure 17, v1
@@ -106,20 +106,20 @@ upper = \transpose c c' {
       fis'->) d'4.( b8) |
       gis4( a) e~->^\markup { \bold \italic "più lento" }  |
       e2 e4~-> |
-      e2 cis'4~\( |   %    \bar "||" 
+      e2 cis'4~\( |   %    \bar "||"
 
       % measure 49, v1
-      \repeat volta 2 {  
-      cis'8 fis' e'4 d' |
-      cis' b8 d' gis' fis' |
-      b4 a8 cis' fis' e' |
-      a gis e' d' b gis\) |
+      \repeat volta 2 {
+        cis'8 fis' e'4 d' |
+        cis' b8 d' gis' fis' |
+        b4 a8 cis' fis' e' |
+        a gis e' d' b gis\) |
 
-      % measure 53, v1
-      <a cis'>\( a' gis'4 fis' | 
-      e' a8 cis' e' d' |
-      cis'4 fis8 gis a fis |
-      eis4 gis4._\markup { \italic \large "rit." } cis'8~\)\( |
+        % measure 53, v1
+        <a cis'>\( a' gis'4 fis' |
+        e' a8 cis' e' d' |
+        cis'4 fis8 gis a fis |
+        eis4 gis4._\markup { \italic \large "rit." } cis'8~\)\( |
 
       }
 
@@ -245,9 +245,9 @@ upper = \transpose c c' {
       % measure 17, v2
       <g, c>2   <g,! cis>4~  |
       <g, cis>2
-        <gis, d>4~          | 
+      <gis, d>4~          |
       <d e>4 <d e>  <d e>(  |
-      d2) <c f>4~           | 
+      d2) <c f>4~           |
 
       % measure 21, v2
       <c f>2 <c! dis>4~     |
@@ -290,20 +290,20 @@ upper = \transpose c c' {
       <a, a>2\arpeggio s4 |
 
       % measure 49, v2
-          \repeat volta 2 {
-      s2. |
-      s2. |
-      s2. |
-      s2. |
+      \repeat volta 2 {
+        s2. |
+        s2. |
+        s2. |
+        s2. |
 
-      % measure 53, v2
-      s2. |
-      gis4-.( fis-.) r4 |
-      e-.( dis-.) r |
-      cis s2 |
+        % measure 53, v2
+        s2. |
+        gis4-.( fis-.) r4 |
+        e-.( dis-.) r |
+        cis s2 |
 
-          }
-      
+      }
+
       % measure 57, v2
       <fis ais>4 s2 |
       s2. |
@@ -350,9 +350,9 @@ upper = \transpose c c' {
       % measure 85, v2
       <g, c>2   <g,! cis>4~  |
       <g, cis>2
-        <gis, d>4~          | 
+      <gis, d>4~          |
       <d e>4 <d e>  <d e>(  |
-      d2) <c f>4~           | 
+      d2) <c f>4~           |
 
       % measure 89, v2
       <c f>2 <c! dis>4~     |
@@ -392,7 +392,7 @@ upper = \transpose c c' {
       s2. |
       <cis e>2 cis8( b,) |
       s2 cis8( b,) |
-      <a, a>2\arpeggio 
+      <a, a>2\arpeggio
 
     }
   >>
@@ -427,7 +427,7 @@ lower = {
       s4 s4 s4 |
       s4 s4 s4 |
       s4
-        e8( fis) g4  |
+      e8( fis) g4  |
 
       % measure 13, v3
       s4 s4 s4 |
@@ -438,12 +438,12 @@ lower = {
       % measure 17, v3
       c[ e c g,]) e,( g,    |
       cis[ e cis g,]) b, e |
-      gis4 a b            | 
+      gis4 a b            |
       a,8[ e gis e] a,[\( c |
 
       % measure 21, v3
       f a f c\)] f,[\( c      |
-      dis a dis c\)] dis,\( c | 
+      dis a dis c\)] dis,\( c |
       a dis a c' fis' c'\)    |
       a\( c' a e c a,\)
 
@@ -464,7 +464,7 @@ lower = {
       % measure 35, v3
       s2. |
       s2. |
-      s2. | 
+      s2. |
       a,8([ e a gis]) fis8 [(a |
 
       % measure 39, v3
@@ -482,19 +482,19 @@ lower = {
       s2. |
 
       % measure 49, v3
-          \repeat volta 2 {
-      s4 (cis' fis' |
-      e'-. d'-.) r |
-      d'-.( cis'-.) r |
-      cis'-.( b-.) r |
+      \repeat volta 2 {
+        s4 (cis' fis' |
+        e'-. d'-.) r |
+        d'-.( cis'-.) r |
+        cis'-.( b-.) r |
 
-      % measure 53, v3
-      r cis' a' |
-      s2. |
-      s2. |
-      s2. |
+        % measure 53, v3
+        r cis' a' |
+        s2. |
+        s2. |
+        s2. |
 
-          }
+      }
 
       % measure 57, v3
       s2. |
@@ -507,13 +507,13 @@ lower = {
       s2. |
       s2. |
       s2. |
-      
+
       % measure 65, v3
       s4 e'! d'!^\markup { \italic { cresc. } } |
       cis' b8([ \u d' a' gis']) |
       \m b4 a8([ \u cis' gis' fis']) |
       \m a([ gis \u e' d' b gis]) |
-      
+
       % measure 69, v3
       \m r4 cis'8[ \u cis'' b' a'] |
       gis'4 fis' r |
@@ -541,12 +541,12 @@ lower = {
       % measure 85, v3
       c[ e c g,] e, g,    |
       cis[ e cis g,] b, e |
-      gis4 a b            | 
+      gis4 a b            |
       a,8[ e gis e] a,[\( c |
 
       % measure 89, v3
       f a f c\)] f,[\( c      |
-      dis a dis c\)] dis,\( c | 
+      dis a dis c\)] dis,\( c |
       a dis a c' fis' c'\)    |
       a\( c' a e c a,\)
 
@@ -567,7 +567,7 @@ lower = {
       % measure 103, v3
       s2. |
       s2. |
-      s2. | 
+      s2. |
       a,8([ e a gis]) fis8 [(a |
 
       % measure 107, v3
@@ -599,7 +599,7 @@ lower = {
       \oneVoice fis,4 s4 e,4 |
       dis,8[( b,)]  <dis fis>[( b)] <a, b,>( a) |
       <gis, b,>[( gis)] <a, fis>[( a)] \voiceFour b, fis |
-       e,2 a,4   |
+      e,2 a,4   |
 
       % measure 9, v4
       \oneVoice a,, s4 <a, d> |
@@ -660,25 +660,33 @@ lower = {
       <a,, cis>2\arpeggio r4 |
 
       % measure 49, v4
-          \repeat volta 2 {
-      \times 2/3 {
-        fis,8([ cis a] cis' a fis fis' a fis) } |
-      \times 2/3 {
-        e'([ a fis] d' a fis b, fis a) } |
-      \times 2/3 {
-        d'([ a fis] cis' a fis cis e a) } |
-      \times 2/3 {
-        cis'([ fis d] b fis gis, cis eis b) } |
+      \repeat volta 2 {
+        \times 2/3 {
+          fis,8([ cis a] cis' a fis fis' a fis)
+        } |
+        \times 2/3 {
+          e'([ a fis] d' a fis b, fis a)
+        } |
+        \times 2/3 {
+          d'([ a fis] cis' a fis cis e a)
+        } |
+        \times 2/3 {
+          cis'([ fis d] b fis gis, cis eis b)
+        } |
 
-      % measure 53, v4
-      \times 2/3 {
-        fis,([ a fis] cis' a fis a' a fis) } |
-      \times 2/3 {
-        d,([ a, d fis a d]) fis,( d a) } |
-      \times 2/3 {
-        gis,([ e gis]) gis,( dis fis bis fis dis) } |
-      \times 2/3 {
-        cis,([ gis, cis eis gis b] } eis'8) r |
+        % measure 53, v4
+        \times 2/3 {
+          fis,([ a fis] cis' a fis a' a fis)
+        } |
+        \times 2/3 {
+          d,([ a, d fis a d]) fis,( d a)
+        } |
+        \times 2/3 {
+          gis,([ e gis]) gis,( dis fis bis fis dis)
+        } |
+        \times 2/3 {
+          cis,([ gis, cis eis gis b]
+        } eis'8) r |
 
       }
 
@@ -696,7 +704,8 @@ lower = {
 
       % measure 65, v4
       \times 2/3 {
-        fis,8_\markup { \italic { tre corde } } ([ cis a!]) e'([ a fis]) d'([ a fis]) } |
+        fis,8_\markup { \italic { tre corde } } ([ cis a!]) e'([ a fis]) d'([ a fis])
+      } |
       \times 2/3 { cis'([ a fis]) b([ fis b,] b,, b, d) } |
       \times 2/3 { b([ fis cis]) a([ fis a,] a,, a, cis) } |
       <b, d>4 \times 2/3 { gis,8([ b fis]) cis,([ eis cis]) } |
@@ -722,7 +731,7 @@ lower = {
       % measure 81, v4
       fis,4 s4 e,4 |
       <dis, b,>8[( dis)] <fis, b,>[( fis)]  <a, b,>( b) |
-       gis,4 a, b, |
+      gis,4 a, b, |
       e,2 e,4~  |
 
       % measure 85, v4
@@ -745,8 +754,8 @@ lower = {
 
       % measure 97, v4
       s2. |
-      d,8([ fis <d a> <fis d'>])  
-           cis,8( b,, |
+      d,8([ fis <d a> <fis d'>])
+      cis,8( b,, |
       d,2) cis,8( b,, |
       d,2) cis,8( b,, |
       d,2) c,8(   b,, |
@@ -770,7 +779,7 @@ lower = {
       d fis a d' fis' d')] |
       e,( cis e a) e,,4 |
       e,,8[( e, a, d)] e,( d) |
-      <a,, cis>2\arpeggio 
+      <a,, cis>2\arpeggio
 
     }
   >>
@@ -813,9 +822,9 @@ dynamics = {
   s2. | s2. | s2. | s2. |
 
   % measure 29
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
   s2   s4\p |
   s2   s4\> |
   s2\! s4   |
@@ -823,47 +832,47 @@ dynamics = {
   % measure 35
   s16\< s16\! s16 s16 s16\> s16 s16\! s16 s8 s8 |
   s16\< s16\! s16 s16 s16\> s16 s16\! s16 s8 s8 |
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
 
   % measure 39
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 43
   s8\< s8   s8   s8   s8   s8   |
   s8   s8   s8   s8   s8   s8\! |
   s8   s8   s8   s8   s8   s8\> |
   s8   s8   s8   s8\!  s8\p s8  |
-  s2. | 
+  s2. |
   s4 s4 s4\p |
 
   % measure 49
-      \repeat volta 2 {
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  \repeat volta 2 {
+    s2. |
+    s2. |
+    s2. |
+    s2. |
 
-  % measure 53
-  s8\< s8\! s8\> s8   s8\! s8   |
-  s8   s8   s8   s8   s8   s8   |
-  s8   s8   s8   s8   s8\> s8   |
-  s8   s8   s8   s8\! s8   s8   |
+    % measure 53
+    s8\< s8\! s8\> s8   s8\! s8   |
+    s8   s8   s8   s8   s8   s8   |
+    s8   s8   s8   s8   s8\> s8   |
+    s8   s8   s8   s8\! s8   s8   |
 
   }
 
-\crescTextCresc
-\set crescendoText = \markup { \italic "rit." }
+  \crescTextCresc
+  \set crescendoText = \markup { \italic "rit." }
   % measure 57
   s4\pp s4    s4 |
   s4    s4    s4 |
   s4    s4    s4 |
   s8 s8\< s8 s8 s8 s8\! |
 
-\set crescendoText = \markup { \italic "rit." }
+  \set crescendoText = \markup { \italic "rit." }
   % measure 61
   s4\pp s4    s4 |
   s4    s4    s4 |
@@ -871,29 +880,29 @@ dynamics = {
   s8 s8 s8 s8 s8\! s8 |
 
   % measure 65
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 69
-  s2.\f | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2.\f |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 73
   s8 s8 s8\> s8 s8 s8\! |
-\set crescendoText = \markup { \italic "rit." }
+  \set crescendoText = \markup { \italic "rit." }
   s8\p s8\< s8 s8 s8 s8 |
-  s2. | 
+  s2. |
   s8\! s8 s8 s8 s8\pp s8 |
 
-\crescHairpin
+  \crescHairpin
   % measure 77
-  s2. | 
+  s2. |
   s8 s8 s8 s8 s8\f s8 |
-  s2. | 
+  s2. |
   s8\> s8 s8 s8\! s8 s8 |
 
   % measure 81
@@ -1001,121 +1010,121 @@ dynamicsB = {
   % measure 39
   s8\> s8\! s8   s8   s8\< s8\! |
   s8\> s8\! s8   s8   s8   s8   |
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
 
-\crescTextCresc
-\set crescendoText = \markup { \italic "rit." }
+  \crescTextCresc
+  \set crescendoText = \markup { \italic "rit." }
   % measure 43
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
   s4 s4\< s4 |
   s4 s4\! s4 |
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
 
   % measure 49
-          \repeat volta 2 {
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  \repeat volta 2 {
+    s2. |
+    s2. |
+    s2. |
+    s2. |
 
-  % measure 53
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+    % measure 53
+    s2. |
+    s2. |
+    s2. |
+    s2. |
 
   }
 
   % measure 57
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 61
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 65
   s4 s4\p s4 |
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
 
   % measure 69
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 73
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 77
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 81
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 85
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 89
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 93
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 97
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
+  s2. |
+  s2. |
+  s2. |
+  s2. |
 
   % measure 103
-  s2. | 
-  s2. | 
-  s2. | 
-\crescHairpin
+  s2. |
+  s2. |
+  s2. |
+  \crescHairpin
   s16 s16 s16 s16  s16 s16 s16 s16  s16^\markup { \italic { "cresc. un poco animato" } }\<
   s16 s16\! s16  |
 
   % measure 107
   s16\> s16 s16\! s16  s16 s16 s16 s16  s16\< s16 s16\! s16  |
   s16\> s16 s16\! s16  s16 s16 s16 s16  s16 s16 s16 s16  |
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
 
-\crescTextCresc
-\set crescendoText = \markup { \italic "rit." }
+  \crescTextCresc
+  \set crescendoText = \markup { \italic "rit." }
   % measure 111
-  s2. | 
-  s2. | 
+  s2. |
+  s2. |
   s8 s8 s8\< s8 s8 s8 |
   s8 s8 s8 s8\! s8   s8   |
   s8 s8 s8 s8   s8\> s8\! |
@@ -1133,7 +1142,7 @@ dynamicsB = {
     \context Staff = "up" \upper
     \context Dynamics = "dynamics" \dynamics
     \context Staff = "down" \lower
-%   \context Dynamics = "pedal" \pedal
+    %   \context Dynamics = "pedal" \pedal
   >>
   \layout {
   }
@@ -1147,8 +1156,8 @@ dynamicsB = {
     \context Staff = "up" \upper
     \context Staff = "down" \lower
   >>
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 }

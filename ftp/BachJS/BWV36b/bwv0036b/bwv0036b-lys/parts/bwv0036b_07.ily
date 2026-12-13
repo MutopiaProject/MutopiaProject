@@ -1,6 +1,6 @@
 pieceName = "7. ARIE."
 instInfo = #(format "~A, ~A, ~A, ~A"
-  #'sopranoName #'fluteName #'violinName #'continuoName )
+                    #'sopranoName #'fluteName #'violinName #'continuoName )
 
 global = {
   \key a \major
@@ -727,4 +727,3 @@ bassMarks = {
   s2.*68
   s4_\fermata
 }
-

@@ -11,13 +11,15 @@
 }
 
 \score {
-  \new DrumStaff  { 
-    \set Staff.midiInstrument = "synth drum" 
-    
-    << \rehearsalMarks 
-       \drumSnareBass >>
+  \new DrumStaff  {
+    \set Staff.midiInstrument = "synth drum"
+
+    <<
+      \rehearsalMarks
+      \drumSnareBass
+    >>
   }
-  
+
   \layout { }
   \midi {
     \tempo 4. = 120

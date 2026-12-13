@@ -20,7 +20,7 @@ IIVlnI =  \relative c'' {
   %17 page 22
   r2 g2 | f g | f4 r a8 a g g | a4 r a8 a g g |
   %21 page 23
-   f16[ f]  f[ f]
+  f16[ f]  f[ f]
   \IISharedC \IISharedD
   %29 page 25
   %Note: The r4 looks like a r8
@@ -32,7 +32,7 @@ IIVlnI =  \relative c'' {
   %33 page 26
   f'8 f f f g g g g | g f es d c c c es | d d d d c c c c |
   %36 page 27
-  d d d4 as' r | as r g r | as r as r | 
+  d d d4 as' r | as r g r | as r as r |
   %39 page 28
   g r bes r |
   %40 This bar was originally "bes r bes16 g e c bes g e c", does not make much sense
@@ -45,4 +45,3 @@ IIVlnI =  \relative c'' {
   bes16 bes bes bes r d, f bes
   \IISharedF \IISharedG
 }
-

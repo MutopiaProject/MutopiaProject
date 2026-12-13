@@ -54,4 +54,4 @@ re'2 do'4 |
 do'4. do'8 do'4 |
 do'4 mi'4 fa'4 |
 sol'4 sol'4 re'4 |
-mi'2 
+mi'2

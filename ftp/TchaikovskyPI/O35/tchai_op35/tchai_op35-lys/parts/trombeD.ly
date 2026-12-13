@@ -4,7 +4,7 @@
 \include "../header.ily"
 
 \header {
-    instrument = "Trombe (D)"
+  instrument = "Trombe (D)"
 }
 
 basedir = "../"
@@ -15,7 +15,7 @@ mvmt = "mvmt1"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "trombe"
+    \context Staff = "trombe"
     <<
       \barlines
       \theTrumpets
@@ -30,11 +30,10 @@ mvmt = "mvmt3"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "trombe"
+    \context Staff = "trombe"
     <<
       \barlines
       \theTrumpets
     >>
   }
 }
-

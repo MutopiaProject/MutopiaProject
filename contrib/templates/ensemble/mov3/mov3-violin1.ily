@@ -1,6 +1,6 @@
 
 \relative c'' {
-    \partial 8 e8
+  \partial 8 e8
   | a8. gis32 fis e d cis b
   | cis8~ cis32 b cis d cis b a gis
   | a8. gis32 fis e d cis b
@@ -70,7 +70,7 @@
   | gis8~ gis32 fis gis a gis fis e dis
   | e8. fis32 gis a b cis dis
   %60
-   \setBeatStructureHalf
+  \setBeatStructureHalf
   | e8-! b-! r
   | cis8-! fis-! r
   | dis8-! gis-! r

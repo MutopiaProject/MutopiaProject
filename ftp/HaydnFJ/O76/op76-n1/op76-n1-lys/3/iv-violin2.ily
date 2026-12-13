@@ -24,8 +24,8 @@ violinIIFourthMov =  \relative es' {
     | es-. r r2
     | <d, b'>2( <es c'>4) g
     | <d b'>2 << { c'2 ~ } \\ { es,4 es\rest } >>
-    | c1 ~ 
-    | c 
+    | c1 ~
+    | c
     | <d b' g'>4-. r <es c' g'>-. r
     | <d b' g'>-. r <es c' g'>-. r
 
@@ -176,8 +176,10 @@ violinIIFourthMov =  \relative es' {
   | <c es>2.\fz as4
 
   % 140
-  | \tuplet 3/2 { des8( c des) f( e f) 
-  as( g as) es( f es) } \noTupletNum
+  | \tuplet 3/2 {
+    des8( c des) f( e f)
+    as( g as) es( f es)
+  } \noTupletNum
   | \tuplet 3/2 { d!-. es-. f-. f ges as as bes ces ces bes as }
   | ges4 ges2 ges4
   | <d! f>2.\fz bes4

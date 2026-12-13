@@ -161,14 +161,14 @@ LHII = \relative c' {
 }
 
 LH = {
-     <<
-      \new Voice = "first"
-      \relative c'
-      \LHI
-      \new Voice= "second"
-      \LHII
-      \new Voice \Struktur
-    >> 
+  <<
+    \new Voice = "first"
+    \relative c'
+    \LHI
+    \new Voice= "second"
+    \LHII
+    \new Voice \Struktur
+  >>
 }
 
 dynamics = { }

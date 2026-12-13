@@ -223,14 +223,16 @@ SgMaOboeI = \relative c' {
 
   \mark \default    % Mark J - mesure 186
 
-  <<{
-    g2.
+  <<
+    {
+      g2.
     }
     {
       \once \override TextScript #'extra-offset = #'(0.0 . 0.6 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 \startTrillSpan ^\markup {\raise #-0.6 \tiny \natural} s s8 s16 s32 s64 \stopTrillSpan
-  }>>
+    }
+  >>
   r8 g ( g, ) g' ( g, ) r
   r g' ( g, ) g' ( g, ) r
   r aes' ( aes, ) aes' ( aes, ) r
@@ -384,7 +386,7 @@ SgMaOboeII = \relative c' {
 
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoI
 
@@ -554,13 +556,15 @@ SgMaOboeII = \relative c' {
   \once \override Score.RehearsalMark #'X-offset = #-2
   \mark \default    % Mark J - mesure 186
 
-  <<{
-    g2.
+  <<
+    {
+      g2.
     }
     {
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 \startTrillSpan ^\markup {\tiny \natural} s s8 s16 s32 s64 \stopTrillSpan
-  }>>
+    }
+  >>
   r8 g ( g, ) g' ( g, ) r
   r g' ( g, ) g' ( g, ) r
   r aes' ( aes, ) aes' ( aes, ) r

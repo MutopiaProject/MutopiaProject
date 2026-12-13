@@ -5,18 +5,18 @@
 \include "k477-horn1-part.ly"
 
 \score {
-    \new Staff {
-	\set Score.skipBars = ##t
+  \new Staff {
+    \set Score.skipBars = ##t
 
-	\set Staff.instrument = \markup {
-	    \column < "Corno I"
-		      { "in E" \smaller \flat } >
-	}
-	\set Staff.midiInstrument = #"french horn"
-
-	\new Voice { << { \hornI } { \markings } >> }
+    \set Staff.instrument = \markup {
+      \column < "Corno I"
+      { "in E" \smaller \flat } >
     }
+    \set Staff.midiInstrument = #"french horn"
 
-    \layout { }
-    \include "k477-midi.ly"
+    \new Voice { << { \hornI } { \markings } >> }
+  }
+
+  \layout { }
+  \include "k477-midi.ly"
 }

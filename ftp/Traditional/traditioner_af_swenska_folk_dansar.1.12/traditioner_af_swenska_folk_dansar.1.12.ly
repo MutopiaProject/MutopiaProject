@@ -1,41 +1,41 @@
 
 
 \header {
-    title = "Traditioner af Swenska Folk-Dansar"
-    opus = \markup {
-         \column  {
-          \right-align  "1st part, nr 12"
-   \right-align "polska from Västergötland, Sweden" 
-}
- } 
+  title = "Traditioner af Swenska Folk-Dansar"
+  opus = \markup {
+    \column  {
+      \right-align  "1st part, nr 12"
+      \right-align "polska from Västergötland, Sweden"
+    }
+  }
   source = "Traditioner af Swenska Folk-Dansar, 1st part, 1814"
 
 
 
-    enteredby = "Erik Sjölund"
-				% mutopia headers.
+  enteredby = "Erik Sjölund"
+  % mutopia headers.
 
-    mutopiatitle = "Traditioner af Swenska Folk-Dansar, 1st part, nr 12"
+  mutopiatitle = "Traditioner af Swenska Folk-Dansar, 1st part, nr 12"
 
-    mutopiacomposer = "Traditional"
-    mutopiainstrument = "Piano"
-    style = "Folk"
-    license = "CC-BY-4.0"
-    maintainer = "Erik Sjölund"
-    maintainerEmail = "erik.sjolund@gmail.com"
-
-
-
-
-    lastupdated = "2006-11-25"
- footer = "Mutopia-2006/12/01-818"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/2.5" http://creativecommons.org/licenses/by/2.5 } } } }
-  }
+  mutopiacomposer = "Traditional"
+  mutopiainstrument = "Piano"
+  style = "Folk"
+  license = "CC-BY-4.0"
+  maintainer = "Erik Sjölund"
+  maintainerEmail = "erik.sjolund@gmail.com"
 
 
 
 
-     \version "2.8.5"
+  lastupdated = "2006-11-25"
+  footer = "Mutopia-2006/12/01-818"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/2.5" http://creativecommons.org/licenses/by/2.5 } } } }
+}
+
+
+
+
+\version "2.8.5"
 
 
 
@@ -49,7 +49,7 @@ global={
   \key d \minor
   \time 3/4
 }
-    
+
 upper = {
   \global
   \repeat volta 2 {
@@ -78,15 +78,15 @@ lower = {
     <a e'>4. <a e'>8 <a cis'> <a cis'> |
     << { d'4 cis'4 } \\  {  bes8 g8 a8 a,8 } >> d8 e |
     f ( d )  f (  d )  a, (  cis ) |
-    d a, d a,16 f, d,4 
+    d a, d a,16 f, d,4
   }
 }
-    
-dynamics = { 
+
+dynamics = {
   \repeat volta 2 { s2.*4 }
   \repeat volta 2 { s2.*4 }
 }
-  
+
 
 
 
@@ -106,7 +106,7 @@ dynamics = {
       \name Dynamics
       \alias Voice % So that \cresc works, for example.
       \consists "Output_property_engraver"
-%      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+      %      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
       \consists "Piano_pedal_engraver"
       \consists "Script_engraver"
       \consists "Dynamic_engraver"
@@ -125,21 +125,21 @@ dynamics = {
     \context {
       \PianoStaff
       \accepts Dynamics
-   \override VerticalAlignment #'forced-distance = #7
-  \override SpanBar #'transparent = ##t
+      \override VerticalAlignment #'forced-distance = #7
+      \override SpanBar #'transparent = ##t
 
     }
   }
 }
 
-          
 
 
-mididynamics = { \dynamics } 
+
+mididynamics = { \dynamics }
 midiupper = { \upper }
 midilower = { \lower }
 
-          
+
 
 
 
@@ -160,16 +160,6 @@ midilower = { \lower }
       \PianoStaff
       \accepts Dynamics
     }
- \tempo 4=80    
+    \tempo 4=80
   }
 }
-
-
-
-
-
-
-  
-
-
-

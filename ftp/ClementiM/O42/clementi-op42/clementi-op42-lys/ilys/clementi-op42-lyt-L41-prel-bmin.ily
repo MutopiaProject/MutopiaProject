@@ -4,9 +4,9 @@
 % LESSON XLI. Prelude in B Minor.
 
 \score {
-	  \new PianoStaff  <<
-		    \new Staff = "upper" \LessonXLIUpperA
-		    \new Staff = "lower" \LessonXLILowerA
-	  >>
-	  \layout { }
+  \new PianoStaff  <<
+    \new Staff = "upper" \LessonXLIUpperA
+    \new Staff = "lower" \LessonXLILowerA
+  >>
+  \layout { }
 }

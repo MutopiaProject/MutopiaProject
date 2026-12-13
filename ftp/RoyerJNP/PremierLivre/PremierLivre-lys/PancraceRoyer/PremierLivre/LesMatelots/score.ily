@@ -19,12 +19,18 @@
           sol'2 \mordent re'' \mordent |
           do''8 ( sib' la' sol' ) sol' ( fa' mi' re' )|
           la'2 re'' |
-          << { re'' \suspension ( dod''8 )-\prall \oneVoice r \voiceOne mi''4 |
-               mi''8 re'' ~ re'' re'' re'' do'' ~ do'' do'' |
-               do''[ si'] } \\
-             { mi'2 s4 do'' |
-               do''8 si' mi' si' si' la' mi' la' |
-               la'[ sold'] } >> mi'4 r sold'8. la'16 |
+          <<
+            {
+              re'' \suspension ( dod''8 )-\prall \oneVoice r \voiceOne mi''4 |
+              mi''8 re'' ~ re'' re'' re'' do'' ~ do'' do'' |
+              do''[ si']
+            } \\
+            {
+              mi'2 s4 do'' |
+              do''8 si' mi' si' si' la' mi' la' |
+              la'[ sold']
+            }
+          >> mi'4 r sold'8. la'16 |
           \appoggiatura la'8 si'2 \mordent re'4 fa''-| |
           fa''8 ( mi'' do'' mi'' ) mi'' ( re'' si' re'' )|
           re'' ( do'' si' la' ) do'' ( si' la' sold' )|
@@ -35,12 +41,18 @@
           do''8 ( sib' la' sol' ) sol' ( fa' mi' re' )|
           la'2 re'' |
           <mi' re''>2 \suspension ( dod''8)-\prall r
-          << { la'4 |
-               la'8 sol' ~ sol' sol' sol' fa' ~ fa' fa' |
-               fa'[ mi'] } \\
-             { fa'4 |
-               fa'8 mi' la mi' mi' re' la re' |
-               re'[ dod'] } >> la4 r dod''8. re''16 |
+          <<
+            {
+              la'4 |
+              la'8 sol' ~ sol' sol' sol' fa' ~ fa' fa' |
+              fa'[ mi']
+            } \\
+            {
+              fa'4 |
+              fa'8 mi' la mi' mi' re' la re' |
+              re'[ dod']
+            }
+          >> la4 r dod''8. re''16 |
           \appoggiatura re''8 mi''2 \mordent sol'4 sib' |
           sib'8 ( la' fa' la' ) la' ( sol' mi' sol' )|
           sol' ( fa' mi' re' ) fa' ( mi' re' dod' )|
@@ -79,7 +91,7 @@
           do4 ( la ) si, ( sold )|
           la, do re \mordent mi |
           <la la,>2 r |
-R1 |
+          R1 |
           fa2\mordent do'\mordent |
           do'8 ( sib la sol ) sol ( fad mi re )|
           sol2 \mordent re' \mordent |
@@ -97,7 +109,7 @@ R1 |
           re, ( fa, ) sol, la, |
           < sib, sib,, > r sol, la, |
           re do8 -\prall sib, la, sol, fa, -\prall mi, |
-          < re, re fa la >1 
+          < re, re fa la >1
         }
       >>
     >>

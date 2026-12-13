@@ -4,10 +4,10 @@
 % LESSON XXV.  Allegro, by Handel.
 
 \score {
-	  \new PianoStaff
-	  <<
-		    \new Staff = "upper" \LessonXXVUpper  
-		    \new Staff = "lower" \LessonXXVLower 
-	  >>
-	  \layout { }
+  \new PianoStaff
+  <<
+    \new Staff = "upper" \LessonXXVUpper
+    \new Staff = "lower" \LessonXXVLower
+  >>
+  \layout { }
 }

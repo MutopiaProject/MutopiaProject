@@ -19,8 +19,10 @@
     \new Staff \withLyrics <<
       \global \clef "vbasse" \includeNotes "voix-basse"
     >> \includeLyrics "paroles-basse"
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

@@ -22,4 +22,4 @@ do''4. si'8 do''8. re''16 mi''8. fa''16 |
 sol''4. la''8 sib''4 la''8. sol''16 |
 la''4. sol''8 fa''8. mi''16 re''8. do''16 |
 fa''8. sol''16 mi''8. fa''16 re''4. do''8 |
-do''2. 
+do''2.

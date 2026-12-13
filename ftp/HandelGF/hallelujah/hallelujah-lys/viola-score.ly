@@ -5,7 +5,7 @@
   <<
     \context Staff=ViolaStaff \violaNotes
   >>
-	\header {
-		instrument = "Viola"
-	}
+  \header {
+    instrument = "Viola"
+  }
 }

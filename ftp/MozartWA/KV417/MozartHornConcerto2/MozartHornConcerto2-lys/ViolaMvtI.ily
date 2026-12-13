@@ -213,4 +213,3 @@ violaMvtI = \relative c'
   g4 r bes \grace bes16 aes8 g16 aes |
   g4 bes,8. bes16 bes4 r |
 }
-

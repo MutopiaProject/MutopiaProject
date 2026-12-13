@@ -27,4 +27,4 @@ sol' la' fa' |
 sol'2 sol'4 |
 do'' sib' la' |
 sol'8 la' la'4. sol'8 |
-sol'2 
+sol'2

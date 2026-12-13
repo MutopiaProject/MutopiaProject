@@ -30,9 +30,9 @@ SgMaTromboneIII =
     \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   }
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoI
 
@@ -58,7 +58,7 @@ SgMaTromboneIII =
   \mark \default    % Mark B - mesure 42
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
 
   R1 * 6/8 * 12
 
@@ -84,22 +84,22 @@ SgMaTromboneIII =
   R1 * 6/8 * 10
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIRit
 
   R1 * 6/8
 
   \tag #'partScore
-    \noBreak
-  
+  \noBreak
+
   \TempoIinTempo
 
   \mark \default    % Mark D - mesure 73
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #3
+  \once \override Score.MetronomeMark #'X-offset = #3
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
   R1 * 6/8 * 20
 
   \mark \default    % Mark E - mesure 93
@@ -159,7 +159,7 @@ SgMaTromboneIII =
   R1 * 6/8 * 21
 
   \tag #'partScore
-    \once \override Score.RehearsalMark #'X-offset = #-1
+  \once \override Score.RehearsalMark #'X-offset = #-1
   \mark \default    % Mark J - mesure 186
 
   \tag #'partScore {
@@ -196,7 +196,7 @@ SgMaTromboneIII =
 
   \key d \major
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #20
+  \once \override MultiMeasureRest #'minimum-length = #20
   R1 * 6/8 * 23
 
   \mark \default    % Mark M - mesure 237
@@ -235,10 +235,11 @@ SgMaTromboneIII =
   g ( f )
 
   \tag #'partScore {
-    <<{
-      f4. \fz ~ f8 d-. ees-.
-      f4. \fz ~ f8 d-. ees-.
-      \repeat unfold 2 {f4.-^ ~ f8 d-. ees-.}
+    <<
+      {
+        f4. \fz ~ f8 d-. ees-.
+        f4. \fz ~ f8 d-. ees-.
+        \repeat unfold 2 {f4.-^ ~ f8 d-. ees-.}
       }
       \new Voice
       {
@@ -246,7 +247,8 @@ SgMaTromboneIII =
         \override PercentRepeatCounter #'outside-staff-priority = #51
         \override PercentRepeat #'transparent = ##t
         \repeat percent 4 {s2.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     f4. \fz ~ f8 d-. ees-.
@@ -265,12 +267,12 @@ SgMaTromboneIII =
   f8 r r r4 r8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIPaPAcc
 
   R1 * 6/8
   \tag #'partScore
-    \noBreak
+  \noBreak
   r4 r8 r4 a,16 \ff a
   d8 f, a d f, a
   d f, a d f, a
@@ -292,11 +294,11 @@ SgMaTromboneIII =
   R1 * 6/8 * 3
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoITempoPrimo
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \mark \default    % Mark P - mesure 287
 
   R1 * 6/8 * 9
@@ -310,7 +312,7 @@ SgMaTromboneIII =
   R1 * 6/8 * 8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIPocoRit    % Mesure 309
 
   R1 * 6/8 * 5
@@ -333,4 +335,3 @@ voiceSgMaTromboneIII = \new Voice {
 }
 
 quoteScoreSgMaTromboneIII = \SgMaTromboneIII
-

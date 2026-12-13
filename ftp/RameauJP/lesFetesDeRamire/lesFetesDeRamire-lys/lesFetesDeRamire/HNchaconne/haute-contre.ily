@@ -59,4 +59,4 @@ r4 mi'-"doux" sol' |
 \appoggiatura fad'8 mi'4 sol' sol' |
 sol'4. r16 fad' si'4 |
 re'' re'' ( dod''8. ) re''16 |
-re''4 
+re''4

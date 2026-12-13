@@ -9,9 +9,11 @@
     \newStaffWithLyrics <<
       \global \includeNotes "basse"
     >> \includeLyrics "paroles3"
-    \newStaff << \scoreInit \global \includeNotes "basse-continue"
-                 \override Score . VerticalAxisGroup #'remove-first = ##t
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \scoreInit \global \includeNotes "basse-continue"
+      \override Score . VerticalAxisGroup #'remove-first = ##t
+      \includeFigures "chiffres"
+    >>
   >>
   \layout {
     indent = \noindent

@@ -1,4 +1,4 @@
-Re -- dou -- blons nos soins, 
+Re -- dou -- blons nos soins,
 gar -- dons "- nous" des pé -- rils a -- gré -- a -- bles,
 des pé -- rils a -- gré -- a -- bles.
 Les en -- chan -- te -- ments les plus doux

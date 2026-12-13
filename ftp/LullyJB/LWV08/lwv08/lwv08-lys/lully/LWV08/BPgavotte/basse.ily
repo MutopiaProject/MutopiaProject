@@ -10,4 +10,4 @@ re,8 re8 mi8 fad8 sol2 |
 do2 la,2 |
 re4 do8 sib,8 la,4. -\prall sol,8 |
 fad,4 sol,4 re,2 |
-sol,2 
+sol,2

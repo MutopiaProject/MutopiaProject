@@ -2,7 +2,8 @@
   \new Staff \withLyrics <<
     \characterName \markup Joadab
     \global \clef "vtaille"
-    { \includeNotes "joadab" 
+    {
+      \includeNotes "joadab"
       \once \override TextScript #'extra-offset = #'(4 . 5)
       s4 -\markup \column {
         \line { Ritournelle comme }

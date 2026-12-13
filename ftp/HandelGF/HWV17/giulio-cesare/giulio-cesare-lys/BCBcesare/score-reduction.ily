@@ -5,13 +5,13 @@ global = \includeNotes #"global"
   <<
     \lyricStaff \markup "Cesare." <<
       \keepWithTag #'partUp \global
-      \cesare \includeNotes #"cesare" 
-    >> \includeLyrics #"cesare-lyrics" 
+      \cesare \includeNotes #"cesare"
+    >> \includeLyrics #"cesare-lyrics"
     \new PianoStaff <<
       \new Staff <<
         \keepWithTag #'() \global
         \clef treble
-        \includeNotes #"tutti" 
+        \includeNotes #"tutti"
       >>
       \new Staff <<
         \keepWithTag #'partDown \global

@@ -1,12 +1,12 @@
 %% -*- mode: LilyPond-mode ; coding: utf-8 -*-
 %% VERSION 0 - Création.
 \version "2.10.33"
-\include "italiano.ly" 
+\include "italiano.ly"
 
 \header{
   title = \markup {\center-align { \medium " Annue Christe "  \medium "2e verset" }}
   subtitle = ""
-  piece = "" 
+  piece = ""
   instrument = ""
   composer = "Jean Titelouze (1563-1633)"
   license = "CC-BY-SA-4.0"
@@ -20,11 +20,11 @@
   mutopiainstrument = "Organ"
   style="Baroque"
   %% footer = "Mutopia-2008/??/??"
- footer = "Mutopia-2008/03/05-1364"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2008/03/05-1364"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
-				% macros von Urs Metzger
+% macros von Urs Metzger
 adjustSlash = { \once \override TextScript #'extra-offset = #'( -2 . 5 ) }
 halsdown = { \stemDown \tieDown \slurDown }
 halsneutral = { \stemNeutral \tieNeutral \slurNeutral }
@@ -50,26 +50,26 @@ staffup = { \change Staff = "dessus" \halsdown }
 std = { \change Staff = "basse" }
 stu = { \change Staff = "dessus" }
 
-				% macros von Roland Goretzki.
+% macros von Roland Goretzki.
 #(use-modules (ice-9 optargs))
 #(define*-public (mus:make-context context element #:key id (operations '()))
-  "Base function for building ContextSpeccedMusic objects."
-  (apply make-music (append (list 'ContextSpeccedMusic
-			     'property-operations operations
-			     'context-type context
-			     'element element)
-		     (if id (list 'context-id id) '()))))
+   "Base function for building ContextSpeccedMusic objects."
+   (apply make-music (append (list 'ContextSpeccedMusic
+                                   'property-operations operations
+                                   'context-type context
+                                   'element element)
+                             (if id (list 'context-id id) '()))))
 #(define*-public (mus:override context layout property val #:optional once)
-  (mus:make-context context (make-music 'OverrideProperty
-			     'once once
-			     'grob-property property
-			     'grob-value val
-			     'symbol layout)))
+   (mus:make-context context (make-music 'OverrideProperty
+                                         'once once
+                                         'grob-property property
+                                         'grob-value val
+                                         'symbol layout)))
 #(define* (silun dx dy #:optional once)
-  (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
+   (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
 
 #(define* (silaa dx #:optional once)
-  (ly:export (mus:override 'Bottom 'MultiMeasureRest 'staff-position dx once)))
+   (ly:export (mus:override 'Bottom 'MultiMeasureRest 'staff-position dx once)))
 
 
 \paper {
@@ -98,75 +98,75 @@ global = {
 }
 
 soprano =  \relative do' {
-  %%  1 : 
+  %%  1 :
   R1
   R1
   R1
   R1
-  %%  5 : 
+  %%  5 :
   R1
   R1
   #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 fa4 ~
-  fa4 mi4 re2 
-  do4. fa8 mi8 re8 mi8 fa8 
-  %% 10 : 
-  sol2 #(silun 0 -2 #t) r2 
+  fa4 mi4 re2
+  do4. fa8 mi8 re8 mi8 fa8
+  %% 10 :
+  sol2 #(silun 0 -2 #t) r2
   sol4 la4 si4 do4 ~
   do4 si2 la4 ~
-  la8 sol8 sol4 fad2 
-  sol2 la4 re,4 
-  %% 15 : 
-  #(silun 0 -2 #t) r4 sol2 la4 
-  si4 do8 si16 la16 sol4. la8 
+  la8 sol8 sol4 fad2
+  sol2 la4 re,4
+  %% 15 :
+  #(silun 0 -2 #t) r4 sol2 la4
+  si4 do8 si16 la16 sol4. la8
   si4. do8 re8 si8 mi4 ~
-  mi4 re4 do4 sold8 la8 
-  si4 do4 si8 mi8 do8 re8 
-  %% 20 : 
+  mi4 re4 do4 sold8 la8
+  si4 do4 si8 mi8 do8 re8
+  %% 20 :
   si8 do8 la2 sol4 ~
-  sol8 fa8 mi4 re4 si4 
-  mi4. re8 do8 re16 mi16 fa16 sol16 la16 si16 
-  do2 re4 si4 
-  do2 #(silun 0 -1 #t) r4 mi4 
-  %% 25 : 
+  sol8 fa8 mi4 re4 si4
+  mi4. re8 do8 re16 mi16 fa16 sol16 la16 si16
+  do2 re4 si4
+  do2 #(silun 0 -1 #t) r4 mi4
+  %% 25 :
   re4 do4 si8 do16 re16 mi4 ~
-  mi8 re8 do2 si4 
-  do8 si8 la2 sol4 
+  mi8 re8 do2 si4
+  do8 si8 la2 sol4
   sol2. fad4 ~
   fad4 sol2 la4 ~
-  %% 30 : 
-  la8 si8 do4 si2 
-  la4 si4 do4 re4 
-  sol,2 #(silun 0 -2 #t) r2 
-  #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 sol4 
-  la4 si4 do4. si16 la16 
-  %% 35 : 
-  sol4 la4 fa2 
-  mi2 fa8 mi8 la8 sol8 
+  %% 30 :
+  la8 si8 do4 si2
+  la4 si4 do4 re4
+  sol,2 #(silun 0 -2 #t) r2
+  #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 sol4
+  la4 si4 do4. si16 la16
+  %% 35 :
+  sol4 la4 fa2
+  mi2 fa8 mi8 la8 sol8
   fa4 sol4. fa8 mi4 ~
   mi8 mi8 re4 mi8 fa8 sol4 ~
-  sol4 fa8 sol8 la8 sol8 fa8 mi8 
-  %% 40 : 
-  fa4 mi4 sol2 
-  la2 sol2 
+  sol4 fa8 sol8 la8 sol8 fa8 mi8
+  %% 40 :
+  fa4 mi4 sol2
+  la2 sol2
   #(silun 0 -2 #t) r4 fa4 sol4 la4 ~
-  la8 sol8 fa8 mi8 re8 do8 fa8 re8 
-  mi2 #(silun 0 -1 #t) r4 la4 
-  %% 45 : 
-  si4 do2 si4 
-  do4. si8 la2 
-  R1 
-  R1 
+  la8 sol8 fa8 mi8 re8 do8 fa8 re8
+  mi2 #(silun 0 -1 #t) r4 la4
+  %% 45 :
+  si4 do2 si4
+  do4. si8 la2
+  R1
+  R1
   #(silun 0 -1 #t) r4 do4 re4 mi4 ~
-  %% 50 : 
-  mi8 re8 do8 si8 la8 si8 do8 re8 
+  %% 50 :
+  mi8 re8 do8 si8 la8 si8 do8 re8
   si4 mi8 re8 do8 si8 la4 ~
   la8 si8 do4. si8 la4 ~
   la4. sol8 fad4 sol4 ~
   sol4 fad8 sol8 la4 sol4 ~
-  %% 55 : 
+  %% 55 :
   sol4 la4 si4 do4 ~
-  do4 si4 la4 si4 
-  do4 si2 mi4 
+  do4 si4 la4 si4
+  do4 si2 mi4
   \once \override Script #'extra-offset = #'(0 . 1.3) mi1^\fermata
 }
 
@@ -177,70 +177,70 @@ alto = \relative do' {
   R1
   r2 r4 do4 ~
   %%  5 :
-  do4 si4 la2 
-  sol4 do4 si8 la8 si8 do8 
-  re4 do8 si8 la2 
-  r4 do2 si4 
-  la2 sol4 do4 
+  do4 si4 la2
+  sol4 do4 si8 la8 si8 do8
+  re4 do8 si8 la2
+  r4 do2 si4
+  la2 sol4 do4
   %% 10 :
-  si8 la8 si8 do8 re2 
-  mi4 fa4 re4 mi4 
-  fad4 sol4 mi2 
-  re4 dod4 re4. do8 
-  si4. do8 la2 
-  %% 15 : 
-  si2 #(silun 0 -1 #t) r4 mi4 
+  si8 la8 si8 do8 re2
+  mi4 fa4 re4 mi4
+  fad4 sol4 mi2
+  re4 dod4 re4. do8
+  si4. do8 la2
+  %% 15 :
+  si2 #(silun 0 -1 #t) r4 mi4
   re4 do4 si8 do16 re16 mi4 ~
   mi8 re8 sol2 fa8 mi8
-  fa2 mi2 
-  mi4. fa8 sol?2 
-  %% 20 : 
-  R1 
-  #(silaa -9 #t) R1 
-  #(silaa -9 #t) R1 
+  fa2 mi2
+  mi4. fa8 sol?2
+  %% 20 :
+  R1
+  #(silaa -9 #t) R1
+  #(silaa -9 #t) R1
   r4 la2 sol4 ~
-  sol4 fa4 mi8 fa8 sol8 la8 
-  %% 25 : 
-  si4 la4 sol4. la8 
-  si4 mi,4 fad4 sol4 
-  mi2 r4 mi8 re8 
+  sol4 fa4 mi8 fa8 sol8 la8
+  %% 25 :
+  si4 la4 sol4. la8
+  si4 mi,4 fad4 sol4
+  mi2 r4 mi8 re8
   do4 re4 mi4 re4 ~
-  re4 re4 mi4. re8 
-  %% 30 : 
-  do8 re8 mi8 fad8 sol8 fa16 mi16 re8 mi8 
-  fad4 sol2 fa4 
-  mi2 r4 mi4 
-  re4 do4 si8 do16 re16 mi4 
+  re4 re4 mi4. re8
+  %% 30 :
+  do8 re8 mi8 fad8 sol8 fa16 mi16 re8 mi8
+  fad4 sol2 fa4
+  mi2 r4 mi4
+  re4 do4 si8 do16 re16 mi4
   fad4 sol8 fa8 mi4 mi4 ~
-  %% 35 : 
-  mi8 re8 do4 re8 la4 si8 
-  do2 r4 do4 
-  re4 mi4. re8 do8 si8 
-  la4. si8 do8 si8 sol8 la8 
-  si8 do8 re4 do2 
-  %% 40 : 
+  %% 35 :
+  mi8 re8 do4 re8 la4 si8
+  do2 r4 do4
+  re4 mi4. re8 do8 si8
+  la4. si8 do8 si8 sol8 la8
+  si8 do8 re4 do2
+  %% 40 :
   si4 do4 si4 mi4 ~
-  mi4 re4 mi4 re4 
-  #(silaa -7 #t) R1 
-  #(silaa -8 #t) R1 
+  mi4 re4 mi4 re4
+  #(silaa -7 #t) R1
+  #(silaa -8 #t) R1
   r4 mi4 fa4 re4 ~
-  %% 45 : 
+  %% 45 :
   re4 mi4 fad4 sol4 ~
-  sol4 fa2 fa8 sol16 fa16 
-  mi4. mi8 fa8 sol8 la8 sol8 
-  fa4 mi4. re16 do16 re4 
-  mi2 r4 si'4 
-  %% 50 : 
-  do4 mi,4 fa4 sol4 
-  sol2 #(silun 0 +1 #t) r4 do,4 
+  sol4 fa2 fa8 sol16 fa16
+  mi4. mi8 fa8 sol8 la8 sol8
+  fa4 mi4. re16 do16 re4
+  mi2 r4 si'4
+  %% 50 :
+  do4 mi,4 fa4 sol4
+  sol2 #(silun 0 +1 #t) r4 do,4
   re4 mi4. re8 do8 [ si8 ]
-  la8 si8 dod4 re8 do8 si4 
-  la4 re2 re4 
-  %% 55 : 
+  la8 si8 dod4 re8 do8 si4
+  la4 re2 re4
+  %% 55 :
   mi4. fad8 sold4 la4 ~
-  la4 sol?8 fa8 mi8 fa8 sol4 
-  mi4. fad8 sol4 la8 si16 la16 
-  sold1 
+  la4 sol?8 fa8 mi8 fa8 sol4
+  mi4. fad8 sol4 la8 si16 la16
+  sold1
 }
 
 tenor = \relative do {
@@ -248,219 +248,219 @@ tenor = \relative do {
   fa2. mi4
   re2 do4 fa4 ~
   fa4 mi8 re8 mi8 fa8 sol4 ~
-  sol8 la8 fa4. mi8 la8 [ sol8 ] 
-  %%  5 : 
-  fad4 sol2 fa4 
+  sol8 la8 fa4. mi8 la8 [ sol8 ]
+  %%  5 :
+  fad4 sol2 fa4
   mi4 la4 sol4 sol4 ~
-  sol8 [ fa8 ] mi8 sol8 fa2 
-  sol4 la4 fad4 sol4 
-  mi4 fa4 do4. re8 
-  %% 10 : 
+  sol8 [ fa8 ] mi8 sol8 fa2
+  sol4 la4 fad4 sol4
+  mi4 fa4 do4. re8
+  %% 10 :
   mi8 fa8 sol4. la8 si8 [ la16 si16 ]
-  do2 #(silun 0 +1.2 #t) r4 sol4 
-  la4 si4 do4 la4 
+  do2 #(silun 0 +1.2 #t) r4 sol4
+  la4 si4 do4 la4
   si4 la8 sol8 si8 fad8 la4 ~
-  la8 sol8 sol4. fad16 mi16 fad16 sol16 fad8 
-  %% 15 : 
-  sol4. fa?8 mi4 re8 do8 
-  sol'2  #(silun 0 -1 #t) r2 
-  #(silun 0 -1 #t) r2 sol2 
+  la8 sol8 sol4. fad16 mi16 fad16 sol16 fad8
+  %% 15 :
+  sol4. fa?8 mi4 re8 do8
+  sol'2  #(silun 0 -1 #t) r2
+  #(silun 0 -1 #t) r2 sol2
   la4 si4 do4 si8 la8
-  sold4 la4 r4 mi'4 
-  %% 20 : 
-  re4 do4 si4 do4 
+  sold4 la4 r4 mi'4
+  %% 20 :
+  re4 do4 si4 do4
   si8 la8 la2 sol4 ~
-  sol8 la16 si16 do8 si8 la4 re8 do8 
-  la8 si8 do8 la8 si2 
-  la2 sol4 r4 
-  %% 25 : 
-  sol4 la4 si4 do8 si16 la16 
-  sold4 la4 re4 sol,!4 
-  la8 si8 do8 la8 si4 do4 
-  la2. la4 
-  si4. la8 sol8 fa8 mi4 
-  %% 30 : 
-  mi8 re8 do8 re8 mi8 fa8 sol4 
-  r4 sol4 la4 si4 
-  do8 si16 la16 sol8 la8 si8 do8 la4 
+  sol8 la16 si16 do8 si8 la4 re8 do8
+  la8 si8 do8 la8 si2
+  la2 sol4 r4
+  %% 25 :
+  sol4 la4 si4 do8 si16 la16
+  sold4 la4 re4 sol,!4
+  la8 si8 do8 la8 si4 do4
+  la2. la4
+  si4. la8 sol8 fa8 mi4
+  %% 30 :
+  mi8 re8 do8 re8 mi8 fa8 sol4
+  r4 sol4 la4 si4
+  do8 si16 la16 sol8 la8 si8 do8 la4
   si4 sol4. la16 si16 do4 ~
-  do4 si2 la8 si8 
-  %% 35 : 
-  do2 r4 fa,4 
-  sol4 la4. sol8 fa8 [ mi8 ] 
-  re4 do4 sol'4 la4 
-  fa2 mi2 
+  do4 si2 la8 si8
+  %% 35 :
+  do2 r4 fa,4
+  sol4 la4. sol8 fa8 [ mi8 ]
+  re4 do4 sol'4 la4
+  fa2 mi2
   re4. mi8 fa8 sol8 la4 ~
-  %% 40 : 
-  la4 sol2 mi4 
-  fa8 sol8 la8 si8 do4 si4 
-  do4 re2 do4 
-  la2 r4 fa4 
-  sol4 la4. sol8 fa8 mi8 
-  %% 45 : 
-  re4 sol4 la4 sol4 
+  %% 40 :
+  la4 sol2 mi4
+  fa8 sol8 la8 si8 do4 si4
+  do4 re2 do4
+  la2 r4 fa4
+  sol4 la4. sol8 fa8 mi8
+  %% 45 :
+  re4 sol4 la4 sol4
   la4. si8 do8 la8 re4 ~
-  re4 do2 do4 
-  re8 la8 do8 si8 la4. la8 
-  do2 si2 
-  %% 50 : 
+  re4 do2 do4
+  re8 la8 do8 si8 la4. la8
+  do2 si2
+  %% 50 :
   r4 do4 re4 mi4 ~
-  mi8 re8 do8 si8 la2 
-  fa4 sol4 la4 mi4 
-  fa4 mi4 re4. mi8 
-  fad8 sol8 la2 si4 
-  %% 55 : 
-  do2 si4 la4 
-  mi'4. re8 do4 si8 la8 
-  sol4. la8 si4 do4 
+  mi8 re8 do8 si8 la2
+  fa4 sol4 la4 mi4
+  fa4 mi4 re4. mi8
+  fad8 sol8 la2 si4
+  %% 55 :
+  do2 si4 la4
+  mi'4. re8 do4 si8 la8
+  sol4. la8 si4 do4
   \once \override Script #'extra-offset = #'(0 . 1.3) si1^\fermata
 }
 
 basse = \relative do {
-  %%  1 : 
+  %%  1 :
   r2  #(silun 0 +1 #t) r4 do4 ~
-  do4 si4 la2 
-  sol4 do2 si8 la8 
-  si8 do8 re4 la2 
-  %%  5 : 
-  re4 sol,4 re'4 la4 
-  do4. re8 mi4 re8 do8 
-  si4 do4 re2 
-  do4 la2 sol4 
-  la2 r2 
-  %% 10 : 
-  R1 
-  #(silun 0 +1.5 #t) r4 fa'2 mi4 
-  re2 do2 
+  do4 si4 la2
+  sol4 do2 si8 la8
+  si8 do8 re4 la2
+  %%  5 :
+  re4 sol,4 re'4 la4
+  do4. re8 mi4 re8 do8
+  si4 do4 re2
+  do4 la2 sol4
+  la2 r2
+  %% 10 :
+  R1
+  #(silun 0 +1.5 #t) r4 fa'2 mi4
+  re2 do2
   re4 mi4 re2 ~
-  re1 
-  %% 15 : 
-  sol,2 r2 
-  R1 
-  R1 
-  R1 
-  R1 
-  %% 20 : 
-  #(silun 0 +2 #t) r2 mi'2 
-  re4 do4 si8 do16 re16 mi4 
+  re1
+  %% 15 :
+  sol,2 r2
+  R1
+  R1
+  R1
+  R1
+  %% 20 :
+  #(silun 0 +2 #t) r2 mi'2
+  re4 do4 si8 do16 re16 mi4
   do2 fa2 ~
-  fa2 re4 mi4 
-  la,4. si8 do2 
-  %% 25 : 
-  #(silaa -2 #t) R1 
-  #(silaa -2 #t) R1 
-  #(silun 0 +1 #t) r4 do4 re4 mi4 
+  fa2 re4 mi4
+  la,4. si8 do2
+  %% 25 :
+  #(silaa -2 #t) R1
+  #(silaa -2 #t) R1
+  #(silun 0 +1 #t) r4 do4 re4 mi4
   fa4. mi16 re16 dod4 re4 ~
-  re4 sol,4 do4. si8 
-  %% 30 : 
-  la2 sol2 
+  re4 sol,4 do4. si8
+  %% 30 :
+  la2 sol2
   re'2 #(silun 0 +2 #t) r2
-  mi2 re4 do4 
-  si8 do16 re16 mi2. 
-  re2 do4 la4 
-  %% 35 : 
-  mi'4 fa4 re2 
-  do2 r2 
-  R1 
-  R1 
-  r2 r4 do4 
-  %% 40 : 
-  re4 mi4. re8 do8 si8 
-  la4 fa'4 do4 sol'4 
+  mi2 re4 do4
+  si8 do16 re16 mi2.
+  re2 do4 la4
+  %% 35 :
+  mi'4 fa4 re2
+  do2 r2
+  R1
+  R1
+  r2 r4 do4
+  %% 40 :
+  re4 mi4. re8 do8 si8
+  la4 fa'4 do4 sol'4
   la2 mi4 fa4 ~
   fa4 do4 fa8 mi8 re4 ~
-  re4 dod4 re2 
-  %% 45 : 
-  sol,2 re'2 
-  #(silun 0 +2 #t) r2 fa2 
-  sol4 la4. sol8 fa8 mi8 
-  re4 mi4 fa2 
-  mi4 la2 sold4 
-  %% 50 : 
-  la4. sol8 fa4 mi4 
-  sol4 do,4 fa4. mi8 
-  re4 do8 si8 la2 
-  re4 la4 si4 sol4 
-  re'4. mi8 fad!4 sol4 
-  %% 55 : 
+  re4 dod4 re2
+  %% 45 :
+  sol,2 re'2
+  #(silun 0 +2 #t) r2 fa2
+  sol4 la4. sol8 fa8 mi8
+  re4 mi4 fa2
+  mi4 la2 sold4
+  %% 50 :
+  la4. sol8 fa4 mi4
+  sol4 do,4 fa4. mi8
+  re4 do8 si8 la2
+  re4 la4 si4 sol4
+  re'4. mi8 fad!4 sol4
+  %% 55 :
   mi1 ~
   mi1 ~
   mi1 ~
   mi1
 }
 sopranomidi =  \relative do' {
-  %%  1 : 
+  %%  1 :
   R1
   R1
   R1
   R1
-  %%  5 : 
+  %%  5 :
   R1
   R1
   #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 fa4 ~
-  fa4 mi4 re2 
-  do4. fa8 mi8 re8 mi8 fa8 
-  %% 10 : 
-  sol2 #(silun 0 -2 #t) r2 
+  fa4 mi4 re2
+  do4. fa8 mi8 re8 mi8 fa8
+  %% 10 :
+  sol2 #(silun 0 -2 #t) r2
   sol4 la4 si4 do4 ~
   do4 si2 la4 ~
   %> la8 sol8 sol4 fad2
-  la8 sol16 r16 sol4 fad2  
-  sol2 la4 re,4 
-  %% 15 : 
-  #(silun 0 -2 #t) r4 sol2 la4 
-  si4 do8 si16 la16 sol4. la8 
+  la8 sol16 r16 sol4 fad2
+  sol2 la4 re,4
+  %% 15 :
+  #(silun 0 -2 #t) r4 sol2 la4
+  si4 do8 si16 la16 sol4. la8
   si4. do8 re8 si8 mi4 ~
-  mi4 re4 do4 sold8 la8 
-  si4 do4 si8 mi8 do8 re8 
-  %% 20 : 
+  mi4 re4 do4 sold8 la8
+  si4 do4 si8 mi8 do8 re8
+  %% 20 :
   si8 do8 la2 sol4 ~
-  sol8 fa8 mi4 re4 si4 
-  mi4. re8 do8 re16 mi16 fa16 sol16 la16 si16 
-  do2 re4 si4 
-  do2 #(silun 0 -1 #t) r4 mi4 
-  %% 25 : 
+  sol8 fa8 mi4 re4 si4
+  mi4. re8 do8 re16 mi16 fa16 sol16 la16 si16
+  do2 re4 si4
+  do2 #(silun 0 -1 #t) r4 mi4
+  %% 25 :
   re4 do4 si8 do16 re16 mi4 ~
-  mi8 re8 do2 si4 
-  do8 si8 la2 sol4 
+  mi8 re8 do2 si4
+  do8 si8 la2 sol4
   sol2. fad4 ~
   fad4 sol2 la4 ~
-  %% 30 : 
-  la8 si8 do4 si2 
-  la4 si4 do4 re4 
-  sol,2 #(silun 0 -2 #t) r2 
-  #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 sol4 
-  la4 si4 do4. si16 la16 
-  %% 35 : 
-  sol4 la4 fa2 
-  mi2 fa8 mi8 la8 sol8 
+  %% 30 :
+  la8 si8 do4 si2
+  la4 si4 do4 re4
+  sol,2 #(silun 0 -2 #t) r2
+  #(silun 0 -2 #t) r2 #(silun 0 -2 #t) r4 sol4
+  la4 si4 do4. si16 la16
+  %% 35 :
+  sol4 la4 fa2
+  mi2 fa8 mi8 la8 sol8
   fa4 sol4. fa8 mi4 ~
   %> mi8 mi8 re4 mi8 fa8 sol4 ~
   mi16 r16 mi8 re4 mi8 fa8 sol4 ~
-  sol4 fa8 sol8 la8 sol8 fa8 mi8 
-  %% 40 : 
-  fa4 mi4 sol2 
-  la2 sol2 
+  sol4 fa8 sol8 la8 sol8 fa8 mi8
+  %% 40 :
+  fa4 mi4 sol2
+  la2 sol2
   #(silun 0 -2 #t) r4 fa4 sol4 la4 ~
-  la8 sol8 fa8 mi8 re8 do8 fa8 re8 
-  mi2 #(silun 0 -1 #t) r4 la4 
-  %% 45 : 
-  si4 do2 si4 
-  do4. si8 la2 
-  R1 
-  R1 
+  la8 sol8 fa8 mi8 re8 do8 fa8 re8
+  mi2 #(silun 0 -1 #t) r4 la4
+  %% 45 :
+  si4 do2 si4
+  do4. si8 la2
+  R1
+  R1
   #(silun 0 -1 #t) r4 do4 re4 mi4 ~
-  %% 50 : 
-  mi8 re8 do8 si8 la8 si8 do8 re8 
+  %% 50 :
+  mi8 re8 do8 si8 la8 si8 do8 re8
   si4 mi8 re8 do8 si8 la4 ~
   la8 si8 do4. si8 la4 ~
   la4. sol8 fad4 sol4 ~
   sol4 fad8 sol8 la4 sol4 ~
-  %% 55 : 
+  %% 55 :
   sol4 la4 si4 do4 ~
-  do4 si4 la4 si4 
-  %> do4 si2 mi4 
-  do4 si2 mi8 ~ mi16 r16 
+  do4 si4 la4 si4
+  %> do4 si2 mi4
+  do4 si2 mi8 ~ mi16 r16
   \once \override Script #'extra-offset = #'(0 . 1.3) mi1^\fermata
 }
 
@@ -471,77 +471,77 @@ altomidi = \relative do' {
   R1
   r2 r4 do4 ~
   %%  5 :
-  do4 si4 la2 
-  sol4 do4 si8 la8 si8 do8 
-  re4 do8 si8 la2 
-  r4 do2 si4 
-  la2 sol4 do4 
+  do4 si4 la2
+  sol4 do4 si8 la8 si8 do8
+  re4 do8 si8 la2
+  r4 do2 si4
+  la2 sol4 do4
   %% 10 :
-  si8 la8 si8 do8 re2 
-  mi4 fa4 re4 mi4 
-  fad4 sol4 mi2 
-  re4 dod4 re4. do8 
-  si4. do8 la2 
-  %% 15 : 
-  si2 #(silun 0 -1 #t) r4 mi4 
+  si8 la8 si8 do8 re2
+  mi4 fa4 re4 mi4
+  fad4 sol4 mi2
+  re4 dod4 re4. do8
+  si4. do8 la2
+  %% 15 :
+  si2 #(silun 0 -1 #t) r4 mi4
   re4 do4 si8 do16 re16 mi4 ~
   mi8 re8 sol2 fa8 mi8
-  fa2 mi2 
-  mi4. fa8 sol?2 
-  %% 20 : 
-  R1 
-  #(silaa -9 #t) R1 
-  #(silaa -9 #t) R1 
+  fa2 mi2
+  mi4. fa8 sol?2
+  %% 20 :
+  R1
+  #(silaa -9 #t) R1
+  #(silaa -9 #t) R1
   r4 la2 sol4 ~
-  sol4 fa4 mi8 fa8 sol8 la8 
-  %% 25 : 
-  si4 la4 sol4. la8 
-  si4 mi,4 fad4 sol4 
-  mi2 r4 mi8 re8 
+  sol4 fa4 mi8 fa8 sol8 la8
+  %% 25 :
+  si4 la4 sol4. la8
+  si4 mi,4 fad4 sol4
+  mi2 r4 mi8 re8
   do4 re4 mi4 re4 ~
-  %> re4 re4 mi4. re8 
-  re8 ~ re16 r16 re4 mi4. re8 
-  %% 30 : 
-  do8 re8 mi8 fad8 sol8 fa16 mi16 re8 mi8 
-  fad4 sol2 fa4 
-  mi2 r4 mi4 
-  re4 do4 si8 do16 re16 mi4 
+  %> re4 re4 mi4. re8
+  re8 ~ re16 r16 re4 mi4. re8
+  %% 30 :
+  do8 re8 mi8 fad8 sol8 fa16 mi16 re8 mi8
+  fad4 sol2 fa4
+  mi2 r4 mi4
+  re4 do4 si8 do16 re16 mi4
   %> fad4 sol8 fa8 mi4 mi4 ~
   fad4 sol8 fa8 mi8 ~ mi16 r16 mi4 ~
-  %% 35 : 
-  mi8 re8 do4 re8 la4 si8 
-  do2 r4 do4 
-  re4 mi4. re8 do8 si8 
-  la4. si8 do8 si8 sol8 la8 
-  si8 do8 re4 do2 
-  %% 40 : 
+  %% 35 :
+  mi8 re8 do4 re8 la4 si8
+  do2 r4 do4
+  re4 mi4. re8 do8 si8
+  la4. si8 do8 si8 sol8 la8
+  si8 do8 re4 do2
+  %% 40 :
   si4 do4 si4 mi4 ~
-  mi4 re4 mi4 re4 
-  #(silaa -7 #t) R1 
-  #(silaa -8 #t) R1 
+  mi4 re4 mi4 re4
+  #(silaa -7 #t) R1
+  #(silaa -8 #t) R1
   r4 mi4 fa4 re4 ~
-  %% 45 : 
+  %% 45 :
   re4 mi4 fad4 sol4 ~
-  sol4 fa2 fa8 sol16 fa16 
-  %> mi4. mi8 fa8 sol8 la8 sol8 
-  mi4 r8 mi8 fa8 sol8 la8 sol8 
-  fa4 mi4. re16 do16 re4 
-  mi2 r4 si'4 
-  %% 50 : 
-  do4 mi,4 fa4 sol4 
-  sol2 #(silun 0 +1 #t) r4 do,4 
+  sol4 fa2 fa8 sol16 fa16
+  %> mi4. mi8 fa8 sol8 la8 sol8
+  mi4 r8 mi8 fa8 sol8 la8 sol8
+  fa4 mi4. re16 do16 re4
+  mi2 r4 si'4
+  %% 50 :
+  do4 mi,4 fa4 sol4
+  sol2 #(silun 0 +1 #t) r4 do,4
   re4 mi4. re8 do8 [ si8 ]
-  la8 si8 dod4 re8 do8 si4 
-  %> la4 re2 re4 
-  la4 re4. r8 re4 
-  %% 55 : 
+  la8 si8 dod4 re8 do8 si4
+  %> la4 re2 re4
+  la4 re4. r8 re4
+  %% 55 :
   mi4. fad8 sold4 la4 ~
-  la4 sol?8 fa8 mi8 fa8 sol4 
-  mi4. fad8 sol4 la8 si16 la16 
-  sold1 
+  la4 sol?8 fa8 mi8 fa8 sol4
+  mi4. fad8 sol4 la8 si16 la16
+  sold1
 }
 
-\score { 
+\score {
   <<
     \new Staff {
       \set Staff.midiInstrument = "pan flute"
@@ -549,7 +549,7 @@ altomidi = \relative do' {
     }
     \new Staff {
       \set Staff.midiInstrument = "recorder"
-      \transpose do do' 
+      \transpose do do'
       \sopranomidi
     }
     \new Staff {
@@ -558,7 +558,7 @@ altomidi = \relative do' {
     }
     \new Staff {
       \set Staff.midiInstrument = "recorder"
-      \transpose do do' 
+      \transpose do do'
       \altomidi
     }
     \new Staff {
@@ -567,7 +567,7 @@ altomidi = \relative do' {
     }
     \new Staff {
       \set Staff.midiInstrument = "recorder"
-      \transpose do do' 
+      \transpose do do'
       \tenor
     }
     \new Staff {
@@ -576,16 +576,16 @@ altomidi = \relative do' {
     }
     \new Staff {
       \set Staff.midiInstrument = "pan flute"
-      \transpose do do, 
+      \transpose do do,
       \basse
     }
-%%$    \new Staff { % tempo staff
-%%$      \tempo 4 = 72 s1* 54
-%%$      \tempo 4 = 47 s1 
-%%$      \tempo 4 = 45 s1 
-%%$      \tempo 4 = 35 s1 
-%%$      \tempo 4 = 30 s1
-%%$    }
+    %%$    \new Staff { % tempo staff
+    %%$      \tempo 4 = 72 s1* 54
+    %%$      \tempo 4 = 47 s1
+    %%$      \tempo 4 = 45 s1
+    %%$      \tempo 4 = 35 s1
+    %%$      \tempo 4 = 30 s1
+    %%$    }
 
   >>
   \midi {
@@ -594,7 +594,7 @@ altomidi = \relative do' {
       tempoWholesPerMinute = #(ly:make-moment 112 4)
     }
   }
-}  
+}
 
 
 \score {
@@ -603,21 +603,19 @@ altomidi = \relative do' {
       \override PianoStaff.VerticalAlignment #'forced-distance = #14
       \context Staff = "dessus" <<
         \global
-        \clef violin 
-	\context Voice = "soprano" {\voiceOne \soprano}
-	\context Voice = "alto" {\voiceTwo \alto}
+        \clef violin
+        \context Voice = "soprano" {\voiceOne \soprano}
+        \context Voice = "alto" {\voiceTwo \alto}
       >>
       \context Staff = "basse" <<
-        \global    
+        \global
         \clef bass
-	\context Voice = "tenor" {\voiceOne \tenor} 
-	\context Voice = "basse" {\voiceTwo \basse}
+        \context Voice = "tenor" {\voiceOne \tenor}
+        \context Voice = "basse" {\voiceTwo \basse}
       >>
     >>
     \bar "|."
   }
   \layout { }
-  
+
 }
-
-

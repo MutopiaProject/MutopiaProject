@@ -2,16 +2,16 @@
   \new StaffGroup <<
     \newStaff <<
       \global \includeNotes "dessus1"
-      \instrumentName \markup \instruments { 
+      \instrumentName \markup \instruments {
         \line { \concat { P \super rs } Violons }
-        "et flûtes" 
+        "et flûtes"
       }
     >>
     \newStaff <<
       \global \includeNotes "dessus2"
-      \instrumentName \markup \instruments { 
+      \instrumentName \markup \instruments {
         \line { \concat { 2 \super es } Violons }
-        "et flûtes" 
+        "et flûtes"
       }
     >>
     \newStaff <<

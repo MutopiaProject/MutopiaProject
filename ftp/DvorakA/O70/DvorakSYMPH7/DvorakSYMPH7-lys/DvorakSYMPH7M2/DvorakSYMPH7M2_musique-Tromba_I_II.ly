@@ -38,8 +38,10 @@ SgMbTrombaI = \relative c'' {
   r4
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {s4 * 0 -\tweak #'extra-offset #'(-1 . -2 )
-                                                      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -2 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   <<{g2. ~}{\rightDynamic {s4 \MFp s8 s \dim}}>>
@@ -91,8 +93,12 @@ SgMbTrombaI = \relative c'' {
   a4-> f-> d8 r r4
   R1
 
-  <<{r2 g}{s2 s8.. -\tweak #'X-offset #-3 \ff
-       \override DynamicLineSpanner #'staff-padding = #2 s32 -\tweak #'minimum-length #4 \< s8 s16 s \!}>>
+  <<
+    {r2 g}{
+      s2 s8.. -\tweak #'X-offset #-3 \ff
+      \override DynamicLineSpanner #'staff-padding = #2 s32 -\tweak #'minimum-length #4 \< s8 s16 s \!
+    }
+  >>
   g2-^ \ffz e'8. \> e,32 e e16 e e e \!
   e'8. \p e,32 e e16 \dim e e e e8 \pp r r4
   \dynamicLineSpannerStandard
@@ -117,7 +123,7 @@ SgMbTrombaII = \relative c'{
 
   \include "Common/Properties.ly"
   \set Staff.minimumPageTurnLength = #(ly:make-moment 8 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoII
 
@@ -127,16 +133,19 @@ SgMbTrombaII = \relative c'{
   r4
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {s4 * 0 -\tweak #'extra-offset #'(-1 . -2 )
-                                                      ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -2 )
+    ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
-  <<{
-    g2. ~
+  <<
+    {
+      g2. ~
 
-    \mark \default    % Mark A - mesure 11
+      \mark \default    % Mark A - mesure 11
 
-    g8 r r4 r2
+      g8 r r4 r2
     }
     {\rightDynamic s4 \MFp s8 s8 \dim s4 \leftDynamic s8 \pp}
   >>

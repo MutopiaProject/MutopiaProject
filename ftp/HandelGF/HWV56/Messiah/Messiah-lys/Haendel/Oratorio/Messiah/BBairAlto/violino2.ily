@@ -63,6 +63,7 @@ mib' re' mib' \fermata r |
   lab' lab' lab' lab' lab' lab' lab' lab' lab' lab' lab' lab' sol' sol' sol' sol' |
   sol' sol' sol' sol' sol' sol' sol' sol' sol' sol' sol' sol' fad' fad' fad' fad' |
   fad' fad' fad' fad' fad' fad' fad' fad' sol' sol' sol' sol' do'' do'' do'' do'' |
-  sib' sib' sib' sib' la' la' la' la' sol' sol' sol' sol' sol' sol' sol' sol' | }
+  sib' sib' sib' sib' la' la' la' la' sol' sol' sol' sol' sol' sol' sol' sol' |
+}
 sol'4 r r2 |
 r4 re'' re' r |

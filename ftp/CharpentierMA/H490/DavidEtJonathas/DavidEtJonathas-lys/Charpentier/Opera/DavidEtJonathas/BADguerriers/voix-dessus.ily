@@ -23,26 +23,28 @@ la'4 si' dod'' |
 re''2. |
 R2.*12 |
 %{%}<<
-{ r4 \voiceOne sol''2 | \oneVoice
-  r4 \voiceOne re''2 | \oneVoice
-  r4 \voiceOne fad''2 | \oneVoice
-  r8 \voiceOne dod'' dod'' dod'' dod'' re'' |
-  mi''4 mi''8 mi'' re'' dod'' |
-  si'4 si'4. dod''8 |
-  re''4 la'4. la'8 |
-  mi''4 fad'' re'' |
-  dod'' }
-\new Voice \with { autoBeaming = ##f } {
-  \voiceTwo s4 si'2 |
-  s4 fad'2 |
-  s4 la'2 |
-  s8 mi' mi' mi' mi' fad' |
-  sol'4 sol'8 sol' fad' mi' |
-  re'4 re'4. mi'8 |
-  fad'4 fad'4. sol'8 |
-  la'4 la' sold' |
-  la' 
-}
+  {
+    r4 \voiceOne sol''2 | \oneVoice
+    r4 \voiceOne re''2 | \oneVoice
+    r4 \voiceOne fad''2 | \oneVoice
+    r8 \voiceOne dod'' dod'' dod'' dod'' re'' |
+    mi''4 mi''8 mi'' re'' dod'' |
+    si'4 si'4. dod''8 |
+    re''4 la'4. la'8 |
+    mi''4 fad'' re'' |
+    dod''
+  }
+  \new Voice \with { autoBeaming = ##f } {
+    \voiceTwo s4 si'2 |
+    s4 fad'2 |
+    s4 la'2 |
+    s8 mi' mi' mi' mi' fad' |
+    sol'4 sol'8 sol' fad' mi' |
+    re'4 re'4. mi'8 |
+    fad'4 fad'4. sol'8 |
+    la'4 la' sold' |
+    la'
+  }
 >> \oneVoice la''2 |
 r4 mi''2 |
 r4 sol''2 |

@@ -1,4 +1,4 @@
-				% -*- LilyPond -*-
+% -*- LilyPond -*-
 
 \include "defs.ly"
 \version "2.10.10"
@@ -19,7 +19,7 @@
     \context Voice = "markings" { \markingsI }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -27,8 +27,8 @@
     }
   }
 
-  \layout { 
-    indent = 3.0\cm 
+  \layout {
+    indent = 3.0\cm
   }
 }
 
@@ -48,7 +48,7 @@
     \context Voice = "markings" { \markingsII }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -56,8 +56,8 @@
     }
   }
 
-  \layout { 
-    indent = 3.0\cm 
+  \layout {
+    indent = 3.0\cm
   }
 }
 
@@ -79,7 +79,7 @@
     \context Voice=markingsBis { \markingsIIIbis }
   >>
 
-  
+
   \midi {
     \context {
       \Score
@@ -87,8 +87,8 @@
     }
   }
 
-  \layout { 
-    indent = 3.0\cm 
+  \layout {
+    indent = 3.0\cm
   }
 }
 
@@ -107,7 +107,7 @@
     \clarinetFourthMov
     \context Voice = "markings" { \markingsIV }
   >>
-  
+
   \midi {
     \context {
       \Score
@@ -115,7 +115,7 @@
     }
   }
 
-  \layout { 
-    indent = 3.0\cm 
+  \layout {
+    indent = 3.0\cm
   }
 }

@@ -624,8 +624,8 @@
 \markup \column {
   \personnage "Lucile."
   \texte \justify {
-  Sachez que ce matin...
-}
+    Sachez que ce matin...
+  }
 }
 \markup \column {
   \personnage "Cléonte."

@@ -70,4 +70,4 @@ mi4 mi8 r8 do'8 do'16 do'16 do'8 mi'8 |
 la4 la8 la8 si4 si8 si8 |
 sold8 sold8 r8 sold16 si16 mi8 mi16 la16 |
 fad8 fad8 sold8 la8 la8 sold8 |
-la2 
+la2

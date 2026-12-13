@@ -36,8 +36,10 @@ SgMbOboeI = \relative c'' {
   r4
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
-                                                      ^\markup { \fontsize #-3 "Corno II"} r4 r2 r4}
+  \cueDuringWithClef #"scoreSgMbCornoII" #UP #"bass" {
+    s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+    ^\markup { \fontsize #-3 "Corno II"} r4 r2 r4
+  }
   \oneMMRNumberOn
 
   \override DynamicLineSpanner #'staff-padding = #2
@@ -368,4 +370,3 @@ voiceSgMbOboeII = \new Voice {
 
 quoteScoreSgMbOboeI = \SgMbOboeI
 quoteScoreSgMbOboeII = \SgMbOboeII
-

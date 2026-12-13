@@ -11,14 +11,16 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
     \set Staff.midiInstrument = "trumpet"
 
     \clef treble
-    << \rehearsalMarks 
-       \cornetThree >>
+    <<
+      \rehearsalMarks
+      \cornetThree
+    >>
   }
-  
+
   \layout { }
   \midi {
     \tempo 4. = 120

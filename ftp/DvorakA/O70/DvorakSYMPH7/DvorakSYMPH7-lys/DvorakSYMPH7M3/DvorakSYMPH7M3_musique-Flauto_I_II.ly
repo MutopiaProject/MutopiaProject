@@ -158,9 +158,10 @@ SgMcFlautoI = \relative c''' {
   gis2 \pp ( fisis4 a2 gis4
   e ) r r r2 r4
   R1 * 6/4
-  \tag #'quoteTimpani {	% appel pour citation
-      e'4-. \mp b'8 ( f ) e4-. b'8 ( f ) e2 -> ~
-      e4 c'8 ( b a gis a b d c a g! )
+  \tag #'quoteTimpani {
+    % appel pour citation
+    e'4-. \mp b'8 ( f ) e4-. b'8 ( f ) e2 -> ~
+    e4 c'8 ( b a gis a b d c a g! )
   }
   \elseTag #'quoteTimpani {
     e4-. \mp b'8 ( f ) e4-. b'8 ( f ) e2 -> ~
@@ -591,8 +592,10 @@ SgMcFlautoII = \relative c''{
   \TempoIIIiT
 
   \oneMMRNumberOff
-  \cueDuringWithClef #"scoreSgMcVioloncello" #DOWN "bass" {s4 * 0 -\tweak #'extra-offset #'(0 . -1)
-    ^\markup { \fontsize #-3 "Vlc."} R1 * 6/4 * 2}
+  \cueDuringWithClef #"scoreSgMcVioloncello" #DOWN "bass" {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -1)
+    ^\markup { \fontsize #-3 "Vlc."} R1 * 6/4 * 2
+  }
   \oneMMRNumberOn
 
   <<{d'1. ~}{s4 \mp -\tweak #'minimum-length #8 \< s s s s s \!}>>
@@ -627,7 +630,7 @@ SgMcFlautoII = \relative c''{
 
 voiceSgMcFlautoI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Flauto" I}}
@@ -639,7 +642,7 @@ voiceSgMcFlautoI = \new Voice {
 
 voiceSgMcFlautoII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Flauto" II}}

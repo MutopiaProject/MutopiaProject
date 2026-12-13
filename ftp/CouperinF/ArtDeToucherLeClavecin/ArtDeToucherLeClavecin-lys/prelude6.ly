@@ -70,7 +70,7 @@ global = {
         c''16 c''16-5 b'8.-\markup \finger "4-5" b'16 |
         ais'8 b'8 cis''8 |
         fis'16 \clef soprano ais'16 b'16-\mordent cis''16 d''8 ~|
-        d''4 ~ d''16 cis''16 
+        d''4 ~ d''16 cis''16
         %% 46
         b'8. b'16 e''8 ~|
         e''4 ~ e''16 d''16 |
@@ -87,7 +87,7 @@ global = {
         e'16 d'16 cis'16 e'16 d'16 ais16 |
         b4 b16 ais16 |
         b4. ~|
-        b4. 
+        b4.
       }
       \new Voice {
         \voiceTwo
@@ -152,15 +152,17 @@ global = {
         %% 56
         ais16 s16 s4  |
         b16 d16  ~ d16 cis16  ~ cis8  |
-        r16 e16  << { \voiceOne d16 fis16  ~ fis8  ~ | fis4.  }
-                    \\ { \voiceTwo d4  ~ | d4.  } >> 
+        r16 e16  <<
+          { \voiceOne d16 fis16  ~ fis8  ~ | fis4.  }
+          \\ { \voiceTwo d4  ~ | d4.  }
+        >>
       }
     >>
     \new Staff <<
       \global
       \new Voice {
         \clef "alto"
-        \oneVoice 
+        \oneVoice
         b4 -\markup \finger "1-5" -\mordent b'8  (|
         ais'4  )-\prall a'8  (-\mordent |
         gis'4  )-\prall g'8  -\mordent |
@@ -202,8 +204,10 @@ global = {
         b'4 a'8 |
         b'8 cis''8 cis'8 |
         fis'16 \clef bass g16 fis16 e16 dis16 -\prall cis16 |
-        << { r8 b8 a8-\markup \finger "2-1" ~ | a8. } 
-           \\ { b,4. | b,8. } >> g,16 fis,16 -\prall e,16 |
+        <<
+          { r8 b8 a8-\markup \finger "2-1" ~ | a8. }
+          \\ { b,4. | b,8. }
+        >> g,16 fis,16 -\prall e,16 |
         a,16 fis,16 b,16 a,16 b,8 |
         << { r8 r8 e8 } \\ { e,4. } >> |
         a,16 a16 b16 cis'16 d'16 d16 |

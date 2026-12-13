@@ -19,4 +19,4 @@ mi''4 mi''4. mi''8 |
 la''4 la''4. si''8 |
 sold''4. fad''8 mi''4 |
 re''8 do''8 si'4. la'8 |
-la'2 
+la'2

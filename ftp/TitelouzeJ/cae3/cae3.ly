@@ -5,26 +5,26 @@
 % Written with the most secourable help of lyqi ! Try it !
 
 \header{
-     title = "Ad Cœnam"
-     mutopiatitle = "Ad Cœnam (3e verset)"
-     subtitle = "3e verset"
-     piece = ""
-     instrument = "Orgue - Organ"
-     composer = "Jean Titelouze (1563-1633)"
-     mutopiainstrument = "Organ"
-     mutopiacomposer = "TitelouzeJ"
-     style = "Baroque"
-     %copyright = "Public Domain"
-     source = "Edition Schott 1869 - Alexandre Guilmant"
-     opus = ""
-     enteredby = "Gérard Gréco"
-     maintainer = "Gérard Gréco"
-     license = "CC-BY-SA-4.0"
-     mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"
+  title = "Ad Cœnam"
+  mutopiatitle = "Ad Cœnam (3e verset)"
+  subtitle = "3e verset"
+  piece = ""
+  instrument = "Orgue - Organ"
+  composer = "Jean Titelouze (1563-1633)"
+  mutopiainstrument = "Organ"
+  mutopiacomposer = "TitelouzeJ"
+  style = "Baroque"
+  %copyright = "Public Domain"
+  source = "Edition Schott 1869 - Alexandre Guilmant"
+  opus = ""
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
+  license = "CC-BY-SA-4.0"
+  mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"
 
- footer = "Mutopia-2015/06/14-2016"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/14-2016"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 halsdown = { \stemDown \tieDown \slurDown }
@@ -114,7 +114,7 @@ ouah = \relative do' {
   fa mi do'8 [si] la si
   dod4 re2 dod4
   \once \override Script #'padding = # 1  re1^\fermata \bar "|."
-  
+
 }
 
 ouahmidi = \relative do' {
@@ -190,13 +190,13 @@ ouahmidi = \relative do' {
   fa mi do'8 [si] la si
   dod4 re2 dod4
   \once \override Script #'padding = # 1  re1^\fermata \bar "|."
-  
+
 }
 
 
 
 meuh = \relative do' {
-  \global \staffdown 
+  \global \staffdown
   %  1 :
   \once\override MultiMeasureRest  #'staff-position = #+6 R1
   la2\rest la
@@ -271,7 +271,7 @@ meuh = \relative do' {
 }
 
 meuhmidi = \relative do' {
-  \global \staffdown 
+  \global \staffdown
   %  1 :
   \once\override MultiMeasureRest  #'staff-position = #+6 R1
   la2\rest la4.~la16 r16
@@ -483,9 +483,9 @@ miaoumidi = \relative do {
   fa sol la4. sol8 fa4
   mi re mi la8. r16
   \once \override Script #'padding = # 1  la1^\fermata \bar "|."
-  }
+}
 
-  coincoin = \relative do {
+coincoin = \relative do {
   \global \halsdown
   %  1 :
   \override MultiMeasureRest  #'staff-position = #-4 R1*6
@@ -551,7 +551,7 @@ miaoumidi = \relative do {
   re1
 }
 
- coincoinmidi = \relative do {
+coincoinmidi = \relative do {
   \global \halsdown
   %  1 :
   \override MultiMeasureRest  #'staff-position = #-4 R1*6
@@ -619,7 +619,7 @@ miaoumidi = \relative do {
 
 
 \score{
-  \new PianoStaff 
+  \new PianoStaff
   <<
     %\set PianoStaff.systemStartDelimiterHierarchy = #'(SystemStartBar (SystemStartBrace a b ))
 
@@ -627,12 +627,12 @@ miaoumidi = \relative do {
       \ouah
       \meuh
     >>
-    
-    \new Staff = "basse" << 
-      \clef "bass" 
+
+    \new Staff = "basse" <<
+      \clef "bass"
       \miaou
       \coincoin
-      >>
+    >>
   >>
 
   \layout{
@@ -643,31 +643,30 @@ miaoumidi = \relative do {
   \unfoldRepeats {
     <<
       \new Staff {
-	\set Staff.midiInstrument = "soprano sax"
-      \ouahmidi
-    }
-     \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \ouahmidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "soprano sax"
-      \meuhmidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "baritone sax"
-      \miaoumidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "baritone sax"
-      \coincoinmidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \coincoinmidi
-    }
-  >>
-}
+        \set Staff.midiInstrument = "soprano sax"
+        \ouahmidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \ouahmidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "soprano sax"
+        \meuhmidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "baritone sax"
+        \miaoumidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "baritone sax"
+        \coincoinmidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \coincoinmidi
+      }
+    >>
+  }
   \midi{\tempo 4 = 90}
 }
-  

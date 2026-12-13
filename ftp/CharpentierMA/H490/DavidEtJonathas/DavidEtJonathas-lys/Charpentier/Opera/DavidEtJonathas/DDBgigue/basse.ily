@@ -30,4 +30,4 @@ mib2 mib4 re2 re4 |
 do8 sib, la, sol, fa,4 sib, do2 |
 fa, fa4 sol la2 |
 sib4. do'8 re'4 sib do' do |
-fa2. ~ fa4. 
+fa2. ~ fa4.

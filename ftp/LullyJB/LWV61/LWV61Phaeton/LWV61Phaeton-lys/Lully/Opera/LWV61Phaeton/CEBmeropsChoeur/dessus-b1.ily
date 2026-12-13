@@ -26,4 +26,4 @@ fad''2 fad''4 |
 sol'' sol'' la'' |
 sib'' re'' sol'' |
 la'' fad''4. sol''8 |
-sol''4 
+sol''4

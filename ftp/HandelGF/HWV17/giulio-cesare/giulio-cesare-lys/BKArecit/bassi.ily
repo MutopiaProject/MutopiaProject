@@ -1,6 +1,6 @@
-gis,2 ~ 
-gis,1 ~ 
-gis,2 c 
+gis,2 ~
+gis,1 ~
+gis,2 c
 e1 ~ | % ->5
 e |
 f |

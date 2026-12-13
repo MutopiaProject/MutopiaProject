@@ -122,7 +122,7 @@ violaFirstMov =  \relative f {
   | es4 r d r
   | d r r8 d'-. r bes-.
   | r es-. r c-. r  a-. r a-.
-  | bes-! bes-. 
+  | bes-! bes-.
   bes-.-\markup { \italic "(poco a poco decresc.)" } bes-.
   bes-. r a-. r
   | g,-. g'-. g-. g-. g-. r f-. r
@@ -190,7 +190,7 @@ violaFirstMov =  \relative f {
   % 150
   | f
   | es2 bes8(\< a bes des)
-  | f16-!\!\f f( e f) c-. f-. bes,-. f'-. 
+  | f16-!\!\f f( e f) c-. f-. bes,-. f'-.
   a,-. f'( e f) c-. f-. bes,-. f'-.
   | a,-. f'( e f) c-. f-. bes,-. f'-. a,2
   | bes8-. r d,-! es-! f-! r d[-. \grace { f16[( es d] } es8)]

@@ -24,7 +24,7 @@ mib2 mib4 do4 |
 fa2 fa4 fa,4 |
 sib,2 sib,4 r4 |
 
-R1 R1 R2.*2 R1*3 
+R1 R1 R2.*2 R1*3
 r2 r4 fa4 |
 sib2 sib,4 sib,4 |
 mib4 mib4 mib4 mib4 |
@@ -50,7 +50,7 @@ mib2 mib4 do4 |
 fa2 fa4 fa,4 |
 sib,2 sib,4 r4 |
 
-R1 R2.*5 
+R1 R2.*5
 r2 r4 fa4 |
 sib2 sib,4 sib,4 |
 mib4 mib4 mib4 mib4 |

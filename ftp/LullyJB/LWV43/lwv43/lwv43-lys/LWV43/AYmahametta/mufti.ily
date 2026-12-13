@@ -26,4 +26,4 @@ sol2 sol4 r4 r8 sol8 sol4 |
 sol2 sol4 sib2 sol4 |
 re'2 re'4 sib2 sol4 |
 mib'2 do'4 re'2 re4 |
-sol2 sol2 
+sol2 sol2

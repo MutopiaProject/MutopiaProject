@@ -17,15 +17,15 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2016/12/31-475"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/12/31-475"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 allegretto = {
   \once
   \override Score.RehearsalMark.self-alignment-X = #LEFT
-  \mark "Allegretto non troppo, capriccioso" 
+  \mark "Allegretto non troppo, capriccioso"
 }
 
 conEspress = \markup { \italic "con espressione" }
@@ -48,7 +48,7 @@ highVoice = \relative c' {
   | gs'8 ( b16 as ) gs-. fs-. es-. ds-. css-. ds-. es-. ds-. gs-. fs-. es-. ds-.
   \oneVoice
   | <gs, b gs'>4 ( <fs b ds>8 ) r <gs b gs'>4 ( <fs b ds>8 ) r
-  
+
   \barNumberCheck #8
   | <g cs a'>4 <fs cs' ds>8 r \voiceOne a'8 ( cs16 b ) a-. gs-. fs-. e-.
   \oneVoice
@@ -63,7 +63,7 @@ highVoice = \relative c' {
   | as,4. ( b8 bs fs' ) bs, ( b )
   \shape #'((0 . 3) (0 . 2) (0 . 1) (0 . 0)) Slur
   | as4 ( ~ as8 b16 cs b8 ) b'16-. gs-. fs-. d-. b-. fs-.
-  
+
   \barNumberCheck #16
   | as4. ( b8 bs es ds es )
   \voiceOne
@@ -73,12 +73,12 @@ highVoice = \relative c' {
   \shape #'((0 . 0) (0 . -1) (1 . -1) (0 . 0)) Slur
   | \slurDown as4 ( ~ \stemUp as8 b16 cs ) \slurNeutral \stemNeutral b4 ( as16 b cs d )
   \voiceOne
-  | g4 ( ~ g16 fs a g cs, css ds e fs e a g ) 
+  | g4 ( ~ g16 fs a g cs, css ds e fs e a g )
   | g4 ( ~ g16 fs a g cs, css ds e fs e fs g )
   | fs4 ( b,16 bs cs d ) fs4 ( b,16 bs cs d )
-  | \stemDown <g, cs a'>4 \mf ( \stemUp <fs cs' ds>8 ) cs''16 ( [ b ] ) 
-    a-. g-. fs-. e-. ds-. cs-. b-. a-.
-  
+  | \stemDown <g, cs a'>4 \mf ( \stemUp <fs cs' ds>8 ) cs''16 ( [ b ] )
+  a-. g-. fs-. e-. ds-. cs-. b-. a-.
+
   \barNumberCheck #24
   \oneVoice
   | <g cs a'>4 ( <fs cs' ds>8  ) e''16 ( [ ds ] ) cs-. b-. a-. g-. fs-. e-. ds-. cs-.
@@ -98,15 +98,15 @@ upperMiddle = \relative c' {
   | <fs b>4 ( <es b'>8 ) r <fs b>4 ( <es b'>8 ) r
   | s1
   | <gs b>4 ~ q8 r <gs b>4 ~ q8 r
-  | s1 
-  
+  | s1
+
   \barNumberCheck #8
   | s2 <g cs>4 ( <fs cs' ds>8 ) r
   | s2 <g cs>4 ( <fs cs' ds>8 ) r
   | s1 * 2
   | <fs b>4 ( <es b'>8 ) r <fs b>4 ( <es b'>8 ) r
   | s1 * 3
-  
+
   \barNumberCheck #16
   | s1
   | gs4 gs gs gs
@@ -115,7 +115,7 @@ upperMiddle = \relative c' {
   | <g b>2 q4 <g as>8 r
   | <fs bs>4 ( <e gs> ) <fs bs>4 ( <e gs> )
   | s4 s8 r <gs cs>4 ( fs8 ) r
-  
+
   \barNumberCheck #24
   | s1 * 4
   | <fs b>4 ( <es b'>8 ) r <fs b>4 ( <es b'>8 ) r
@@ -125,12 +125,12 @@ upperMiddle = \relative c' {
 
 lowerMiddle = \relative c' {
   | s1 * 7
-  
+
   \barNumberCheck #8
   | e4 ( ds8 ) s e4 ( ds8 ) s
   | e4 ( ds8 ) s e4 ( ds8 ) s
   | s1 * 6
-  
+
   \barNumberCheck #16
   | s1
   | es4 ( fs8 ) s es4 ( fs8 ) s
@@ -139,7 +139,7 @@ lowerMiddle = \relative c' {
   | d4 ( b ) e ( cs8 ) s
   | s1
   | e4 ( ds8 ) s e4 ( ds8 ) s
-  
+
   \barNumberCheck #24
   | e4 ( ds8 ) s e4 ( ds8 ) s
   | s1 * 6
@@ -148,14 +148,14 @@ lowerMiddle = \relative c' {
 lowVoice = \relative c' {
   \oneVoice
   \slurDown
-  | \repeat unfold 4 { 
+  | \repeat unfold 4 {
     <b ds>4 ( <gs ds'>8 ) r <b ds>4 ( <gs ds'>8 ) r
   }
   \slurNeutral
   | \repeat unfold 3 {
     <cs, es'>4 ( <gs' ds'>8 ) r <cs, es'>4 ( <gs' ds'>8 ) r
   }
-  
+
   \barNumberCheck #8
   | <cs,_~ a'_~>4 q8 r <cs_~ a'_~>4 q8 r
   | <cs_~ a'_~>4 q8 r <cs_~ a'_~>4 q8 r
@@ -166,7 +166,7 @@ lowVoice = \relative c' {
   | as16 ( b css ds es fs as b css ds es fs ) r4
   | <ds, fs>4. q8 <d fs>4 q8 q
   | <ds fs>2 <d fs>4 ~ q8 r
-  
+
   \barNumberCheck #16
   | <ds fs>2 <gs, fs'>
   \clef bass
@@ -181,7 +181,7 @@ lowVoice = \relative c' {
   \oneVoice
   | <ds bs'>4 ( <gs d'> ) <ds bs'>4 ( <gs d'> )
   | <cs,_~ a'_~>4 q8 r <cs_~ a'_~>4 q8 r
-  
+
   \barNumberCheck #24
   | <cs_~ a'_~>4 q8 r <cs_~ a'_~>4 q8 r
   | <cs es'>4 ( <gs' ds'>8 ) r <cs, es'>4 ( <gs' ds'>8 ) r

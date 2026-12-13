@@ -1,4 +1,4 @@
-\figuremode {  
-s4.*3
-<6>8 s4
+\figuremode {
+  s4.*3
+  <6>8 s4
 }

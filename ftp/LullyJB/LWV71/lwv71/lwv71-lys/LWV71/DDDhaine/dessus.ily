@@ -9,4 +9,4 @@ do''4 do''8 la'8 la'8 fad'8 fad'4 |
 sol'8 la'16 sib'16 la'8. sol'16 sol'2 |
 sol'2 la'4 la'8 la'8 |
 sol'8 mi'8 mi'4 fa'8 sol'16 la'16 sol'8. fa'16 |
-fa'4. 
+fa'4.

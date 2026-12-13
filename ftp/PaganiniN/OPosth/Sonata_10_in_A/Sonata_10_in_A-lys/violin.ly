@@ -3,19 +3,19 @@
 \include "header.ily"
 
 \header {
-	instrument = "Violin"
+  instrument = "Violin"
 }
 
 \layout {
-	\compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "notes.ily"
 
 \score{
-<<
-	\include "violin.ily"
->>
-	\midi {}
-	\layout {}
+  <<
+    \include "violin.ily"
+  >>
+  \midi {}
+  \layout {}
 }

@@ -31,4 +31,3 @@ mi'4 mi' mi' |
 do' do' do' |
 re' si4. do'8 |
 do'2. |
-

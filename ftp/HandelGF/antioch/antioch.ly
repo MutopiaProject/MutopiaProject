@@ -1,19 +1,19 @@
 \header {
-	title = "Antioch"
-	composer = "George Frederick Handel & Lowell Mason (1792-1872)"
-	mutopiatitle = "Antioch (hymntune)"
-	mutopiacomposer = "HandelGF"
-	mutopiainstrument = "Voice (SATB)"
-	license = "CC0-1.0"
-	date = ""
-	maintainer = "Steve Dunlop"
-	maintainerWeb = "http://www.nerstrand.net"
-	maintainerEmail = "music@nerstrand.net"
-	style = "Hymn"
-	source = "www.cyberhymnal.org"
-	lastupdated = "2008-01-12"
- footer = "Mutopia-2008/01/13-1223"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Antioch"
+  composer = "George Frederick Handel & Lowell Mason (1792-1872)"
+  mutopiatitle = "Antioch (hymntune)"
+  mutopiacomposer = "HandelGF"
+  mutopiainstrument = "Voice (SATB)"
+  license = "CC0-1.0"
+  date = ""
+  maintainer = "Steve Dunlop"
+  maintainerWeb = "http://www.nerstrand.net"
+  maintainerEmail = "music@nerstrand.net"
+  style = "Hymn"
+  source = "www.cyberhymnal.org"
+  lastupdated = "2008-01-12"
+  footer = "Mutopia-2008/01/13-1223"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 \version "2.10.10"
 % #(set-default-paper-size "letter")
@@ -24,43 +24,46 @@ Tenor = { { \key d \major d'4 d'8. d'16 d'4. b8 a4. a,8 fis4. d'8 d'4. d'8 a4. a
 Bass = { { \key d \major d4 d8. d16 d4. g,8 a,2 d4. fis8 g4. g8 a4. a8 d4. d8 d4 d d4. d8 d4 d d4. r2 d8 d d d d a4. ( a, ) a,8 a, d4. d8 d4. g,8 a,4 a, d2  \bar "|." } }
 
 
-  \score {
-    \context GrandStaff <<
-      \context Staff = upper <<
-        \set Staff.printPartCombineTexts = ##f
-        \partcombine
-        {   #(set-accidental-style 'modern-cautionary) \Soprano }
-        { \Alto}
-      >>  
-      \context Staff = lower <<
-        \set Staff.printPartCombineTexts = ##f
-        \clef bass
-        \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
-        { \Bass }
-      >>  
+\score {
+  \context GrandStaff <<
+    \context Staff = upper <<
+      \set Staff.printPartCombineTexts = ##f
+      \partcombine
+      {   #(set-accidental-style 'modern-cautionary) \Soprano }
+      { \Alto}
     >>
-\midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 95 4 ) } }
-\layout {
-  between-system-space = 1\mm
-  \context {
-    \Score
-    % defaults
-    % (shortest-duration-space . 2.0)
-    % (spacing-increment . 1.2)
-    % (base-shortest-duration . ,(ly:make-moment 1 8))
-    % tighter spacing
-    \override SpacingSpanner #'shortest-duration-space = #2.8
-    \override SpacingSpanner #'spacing-increment = #0.6
-    \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
-    \remove "Bar_number_engraver"
-  }
-  \context { \Staff 
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-  }
+    \context Staff = lower <<
+      \set Staff.printPartCombineTexts = ##f
+      \clef bass
+      \partcombine	{  #(set-accidental-style 'modern-cautionary) \Tenor }
+      { \Bass }
+    >>
+  >>
+  \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 95 4 ) } }
+  \layout {
+    between-system-space = 1\mm
+    \context {
+      \Score
+      % defaults
+      % (shortest-duration-space . 2.0)
+      % (spacing-increment . 1.2)
+      % (base-shortest-duration . ,(ly:make-moment 1 8))
+      % tighter spacing
+      \override SpacingSpanner #'shortest-duration-space = #2.8
+      \override SpacingSpanner #'spacing-increment = #0.6
+      \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
+      \remove "Bar_number_engraver"
+    }
+    \context {
+      \Staff
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+    }
   }
 }
-\paper {  first-page-number = 2
-  print-first-page-number = ##t }
+\paper {
+  first-page-number = 2
+  print-first-page-number = ##t
+}
 % -- ABC Source file follows --
 %X:1
 %T:Antioch

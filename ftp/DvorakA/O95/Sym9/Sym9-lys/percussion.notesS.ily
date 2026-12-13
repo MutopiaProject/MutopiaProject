@@ -43,32 +43,34 @@ conductormS = \relative c {
   % Include an alternate ending in every music stream,
   %  so that cue notes appear at consistent times,
   % but we can remove the alternate ending braces with \removeWithTag#'alt
-  << {
-    \repeat volta 2 {
-      s2.*16
+  <<
+    {
+      \repeat volta 2 {
+        s2.*16
+      }
+      % This grace synchronizes the repeat bar with hidden grace in the violins
+      \tag#'score \tag#'part \tag#'alt \grace s4
+      % Parts with no alternate should have a \thinSkip at this moment
+      s2
+      % All the alternate endings together count as one bar
+      \decrementBarNumber
+      s4
     }
-    % This grace synchronizes the repeat bar with hidden grace in the violins
-    \tag#'score \tag#'part \tag#'alt \grace s4
-    % Parts with no alternate should have a \thinSkip at this moment
-    s2
-    % All the alternate endings together count as one bar
-    \decrementBarNumber
-    s4
-  }
-  \tag#'score \tag#'part \tag#'alt {
-    \repeat volta 2 {
-      s2.*15
-    } \alternative {
-      s2.
-      {
-        % All the alternate endings together count as one bar
-        \decrementBarNumber
-        \grace s4 s2
-        \incrementBarNumber
-        s4
+    \tag#'score \tag#'part \tag#'alt {
+      \repeat volta 2 {
+        s2.*15
+      } \alternative {
+        s2.
+        {
+          % All the alternate endings together count as one bar
+          \decrementBarNumber
+          \grace s4 s2
+          \incrementBarNumber
+          s4
+        }
       }
     }
-  } >>
+  >>
   \mark \default
   \barNumberCheck#FivemS
   % Temporarily beam 8ths in three separate beats
@@ -122,11 +124,13 @@ timpanimS = \relative c {
   e8 e r4 e | r4 e8 e e4 |
   e8 e r4 e | e8\ff e e4 e |
   e8 e e4 e | e8 e e4 e | e4 r r R2.*28
-  << \tag#'part {
-    \clef "treble^8"
-    \cueWhile "flute1mS" "flute" #UP s2.*4
-    \clef bass
-  } R2.*4 >>
+  <<
+    \tag#'part {
+      \clef "treble^8"
+      \cueWhile "flute1mS" "flute" #UP s2.*4
+      \clef bass
+    } R2.*4
+  >>
   e4\p r b4 | \repeat unfold 5 { e4 r b4 }
   b4 b8 b e4
   \barNumberCheck#TwomS
@@ -213,7 +217,7 @@ trianglemS = {
   }
   <<
     \tag#'part \trCueWhile "flute1mS" "flute" #UP c
-      \context CueVoice { \slurDown s2.*7 s4 s2\stopSlurSpan }
+    \context CueVoice { \slurDown s2.*7 s4 s2\stopSlurSpan }
     R2.*8
   >>
   \drummode <<
@@ -241,15 +245,16 @@ trianglemS = {
   \drummode << s2. \tag#'score {tri4 r r} \tag#'part \thinSkip >>
   \barNumberCheck#FivemS
   R2.*23
-  << R2.*8
-  \tag#'part \repeat unfold 4 {
-    \trCueWhile "violin1mS" "strings" #UP c s2.
-    \transposedCueDuring "flute1mS" #UP c {
-      s1*0_\markup\tiny"winds"
-      \context CueVoice {\stemDown s2. }
+  <<
+    R2.*8
+    \tag#'part \repeat unfold 4 {
+      \trCueWhile "violin1mS" "strings" #UP c s2.
+      \transposedCueDuring "flute1mS" #UP c {
+        s1*0_\markup\tiny"winds"
+        \context CueVoice {\stemDown s2. }
+      }
     }
-  }
->>
+  >>
   \drummode <<
     { s2.\pp s s s s s s s s\< }
     \repeat unfold 14 { \times 4/6 { tri2.:8 } tri8 r }
@@ -263,4 +268,3 @@ trianglemS = {
   s2. %coda
   R2.*22 R2.*30 \partPageBreak
 }
-

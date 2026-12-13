@@ -6,10 +6,8 @@
   <<
     \context Staff=CelloStaff \celloNotes
   >>
-  
-    \header {
-       instrument = "Cello"
-    }
+
+  \header {
+    instrument = "Cello"
+  }
 }
-
-

@@ -1,4 +1,4 @@
-\key do \major 
+\key do \major
 \time 4/4 s1*7
 \time 3/4 s2.*2
 \time 2/2 s1

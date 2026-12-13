@@ -70,4 +70,4 @@ re fa,2 |
 sol,4 mi,2 |
 fa,2. |
 sol,4 la, la, |
-re, 
+re,

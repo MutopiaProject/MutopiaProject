@@ -96,18 +96,18 @@ SgMdClarinettoI = \relative c' {
   g4 r r2
   R1 * 3
 
-  
+
   \noBreak
   \TempoIVRit
 
   R1
 
   \mark \default
-  
+
   \noBreak
   \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
-  
+
   R1 * 4
   g2-> \f g->
   g-> r
@@ -203,12 +203,14 @@ SgMdClarinettoI = \relative c' {
   g-. \! fis-. ees-. \dim c-. aes-. g-. fis-. ees-. \!
   c4 r r2
   \tag #'quoteClarinettoII {
-    r4 \times 2/3 {\once \override Hairpin #'rotation = #'(7 0 -6)
-      g8 ( -\tweak #'stencil ##f \p \< c ees} \times 2/3 {g c ees} g8. ) \! [g16-.]
+    r4 \times 2/3 {
+      \once \override Hairpin #'rotation = #'(7 0 -6)
+      g8 ( -\tweak #'stencil ##f \p \< c ees
+    } \times 2/3 {g c ees} g8. ) \! [g16-.]
   }
   \elseTag #'quoteClarinettoII {
     r4 \times 2/3 {\once \override Hairpin #'rotation = #'(6 -2.5 0) g,,8 ( \< c ees}
-      \times 2/3 {g c ees} g8. ) \! [g16-.]
+    \times 2/3 {g c ees} g8. ) \! [g16-.]
   }
 
   <<{fis1}{s4 \fz -\tweak #'minimum-length #7 \> s s s8 s \!}>>
@@ -218,9 +220,9 @@ SgMdClarinettoI = \relative c' {
     <<{fis1}{ s4 \p \> s s s \!}>>
   }
   \elseTag #'quoteClarinettoII {
-     <<{fis1}{ s4 \p -\tweak #'minimum-length #7 \> ( s s s \!}>>
+    <<{fis1}{ s4 \p -\tweak #'minimum-length #7 \> ( s s s \!}>>
   }
- 
+
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdClarinettoII" #DOWN {s4 * 0 _\markup { \fontsize #-3 "Clar. II"} g4 ) \! r r2 R1 * 2}
   \oneMMRNumberOn
@@ -239,8 +241,10 @@ SgMdClarinettoI = \relative c' {
   \TempoIVIT
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdClarinettoII" #DOWN {s4 * 0 -\tweak #'X-offset #2 
-    ^\markup { \fontsize #-3 "Clar. II"} R1 * 4}
+  \cueDuring #"scoreSgMdClarinettoII" #DOWN {
+    s4 * 0 -\tweak #'X-offset #2
+    ^\markup { \fontsize #-3 "Clar. II"} R1 * 4
+  }
   \oneMMRNumberOn
 
   R1 * 2
@@ -259,7 +263,7 @@ SgMdClarinettoI = \relative c' {
   \cueDuring #"scoreSgMdCornoI" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Corno I"} R1 * 2}
   \oneMMRNumberOn
 
-  %%%%%%-
+%%%%%%-
   d''8-. -> \f a-. d-. d,-. d4 r
   d'8-. -> bes!-. d-. d,-. d4 r
   ees8-> \fz c r4 a'8-> \fz fis r4
@@ -348,8 +352,9 @@ SgMdClarinettoI = \relative c' {
   des ( bes ) c-. c-.
   aes2-^ bes-^
   g8 c c,4 r8 c' c,4
-  <<{
-    \repeat unfold 13 {r8 c' c,4 r8 c' c,4}
+  <<
+    {
+      \repeat unfold 13 {r8 c' c,4 r8 c' c,4}
     }
     \new Voice
     {
@@ -357,7 +362,8 @@ SgMdClarinettoI = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 
@@ -546,7 +552,7 @@ SgMdClarinettoII = \relative c' {
 
   \include "Common/Properties.ly"
   \set Staff.minimumPageTurnLength = #(ly:make-moment 8 4)
-\cueEventType  \oneMMRNumberOn
+  \cueEventType  \oneMMRNumberOn
 
   \TempoIV
 
@@ -732,8 +738,10 @@ SgMdClarinettoII = \relative c' {
   c4 r r2
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdClarinettoI" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Clar I"}
-    \override MultiMeasureRest #'staff-position = #7 R1 * 4}
+  \cueDuring #"scoreSgMdClarinettoI" #DOWN {
+    s4 * 0 ^\markup { \fontsize #-3 "Clar I"}
+    \override MultiMeasureRest #'staff-position = #7 R1 * 4
+  }
   \oneMMRNumberOn
 
   <<{g1-> ~}{s4 \pp -\tweak #'minimum-length #8 \> s s s8 s \!}>>
@@ -854,8 +862,9 @@ SgMdClarinettoII = \relative c' {
   des ( bes ) c-. c-.
   aes2-^ bes-^
   g8 c c,4 r8 c' c,4
-  <<{
-    \repeat unfold 13 {r8 c' c,4 r8 c' c,4}
+  <<
+    {
+      \repeat unfold 13 {r8 c' c,4 r8 c' c,4}
     }
     \new Voice
     {
@@ -863,7 +872,8 @@ SgMdClarinettoII = \relative c' {
       \override PercentRepeat #'transparent = ##t
       \override PercentRepeatCounter #'staff-padding = #2
       \repeat percent 13 {s1}
-  }>>
+    }
+  >>
 
   \mark \default
 

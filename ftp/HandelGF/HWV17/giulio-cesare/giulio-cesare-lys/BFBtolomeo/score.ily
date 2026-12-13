@@ -6,22 +6,22 @@
         \instrStaff \markup "(Violino I.)" <<
           \keepWithTag #'up \global
           \clef treble
-          \includeNotes #"violino1" 
+          \includeNotes #"violino1"
         >>
         \instrStaff \markup "(Violino II.)  " <<
           \keepWithTag #'() \global
           \clef treble
-          \includeNotes #"violino2" 
+          \includeNotes #"violino2"
         >>
         \instrStaff \markup "(Viola.)" <<
           \keepWithTag #'() \global
           \clef alto
-          \includeNotes #"viola" 
+          \includeNotes #"viola"
         >>
       >>
       \lyricStaff \markup "Tolomeo." <<
         \keepWithTag #'tolomeo \global
-        \tolomeo \includeNotes #"tolomeo" 
+        \tolomeo \includeNotes #"tolomeo"
       >> \includeLyrics #"tolomeo-lyrics"
     >>
     \instrStaff \markup "(Bassi.)" <<

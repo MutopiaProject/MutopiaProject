@@ -1,7 +1,7 @@
 %% Recit. Cleopatra: Voi, che mie fide ancelle
 \score {
   \new OrchestraStaffGroup <<
-    \new InstrumentStaffGroup << 
+    \new InstrumentStaffGroup <<
       \instrStaff \markup Oboe <<
         \override Score.VerticalAxisGroup #'remove-first = ##t
         \keepWithTag #'up \global
@@ -24,7 +24,7 @@
       >>
       \lyricStaff \markup "" <<
         \keepWithTag #'cleopatra \global
-        \cleopatra \includeNotes #"cleopatra" 
+        \cleopatra \includeNotes #"cleopatra"
       >> \includeLyrics #"cleopatra-lyrics"
     >>
     \instrStaff \markup Bassi. <<
@@ -43,11 +43,11 @@
     }
     breakbefore = #(break-before?)
   }
-  \layout { 
+  \layout {
     \context {
       \RemoveEmptyStaffContext
-      \consists "Mark_engraver" 
-    } 
+      \consists "Mark_engraver"
+    }
     #(define tweak-key (*current-piece*))
   }
   \midi { \tempo 4 = 80 }

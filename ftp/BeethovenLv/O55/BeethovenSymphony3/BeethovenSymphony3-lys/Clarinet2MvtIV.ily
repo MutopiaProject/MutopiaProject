@@ -337,4 +337,3 @@ clarinetTwoMvtIV = \relative c''
   c8 r r4 |
   a4 r\fermata |
 }
-

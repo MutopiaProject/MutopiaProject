@@ -229,4 +229,3 @@ bassMvtIII = \relative c
   ees4 r8 ees4 r8 |
   ees4 r8 r4. |
 }
-

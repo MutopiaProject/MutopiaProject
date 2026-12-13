@@ -12,40 +12,40 @@ global = {
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Benjamin Esham" }
-    \include "../mutopia-header.ily"
-    \paper {
-        print-first-page-number = ##t
-        top-system-spacing.basic-distance = #13
-        ragged-bottom = ##f
+  \header { maintainer = "Steve Shorter and Benjamin Esham" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    top-system-spacing.basic-distance = #13
+    ragged-bottom = ##f
+  }
+
+  \header {
+    title = "Variation 18"
+    subtitle = "   "
+    %	subsubtitle = "   "
+    meter = "Canon at the Sixth"
+    %       poet  = "   "
+    %        piece = "  "
+  }
+
+  \tocItem \markup { "Variation 18" \hspace #10 "Canon at the Sixth" }
+
+  \score {
+    \new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
+    <<
+      \new Staff << \new Voice { \spacing } \new Voice { \global \guitarone } >>
+      \new Staff << \global \guitartwo >>
+      \new Staff << \global \guitarthree >>
+    >>
+
+    \layout {
+      \context {
+        \Score
+        %\override NonMusicalPaperColumn #'line-break-permission = ##f
+        \override NonMusicalPaperColumn #'page-break-permission = ##f
+      }
     }
-
-    \header {
-	title = "Variation 18"
-	subtitle = "   "
-%	subsubtitle = "   "
-	meter = "Canon at the Sixth"
-%       poet  = "   "
-%        piece = "  "
-    }
-
-    \tocItem \markup { "Variation 18" \hspace #10 "Canon at the Sixth" }
-
-    \score {
-	\new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
-	<<
-	    \new Staff << \new Voice { \spacing } \new Voice { \global \guitarone } >>
-	    \new Staff << \global \guitartwo >>
-	    \new Staff << \global \guitarthree >>
-	>>
-
-	\layout {
-            \context {
-                \Score
-                    %\override NonMusicalPaperColumn #'line-break-permission = ##f
-                    \override NonMusicalPaperColumn #'page-break-permission = ##f
-            }
-        }
-        \midi { \tempo 2 = 89 }
-    }
- }
+    \midi { \tempo 2 = 89 }
+  }
+}

@@ -149,7 +149,7 @@ hornThreeMvtIII = \relative c''
   g g g |
   g g g |
   g g g |
-  c\f r r 
+  c\f r r
   g\f r r |
   R2.*12 |
   r4 g\< g |
@@ -161,4 +161,3 @@ hornThreeMvtIII = \relative c''
   c\ff r r |
   R2.^\fermataMarkup |
 }
-

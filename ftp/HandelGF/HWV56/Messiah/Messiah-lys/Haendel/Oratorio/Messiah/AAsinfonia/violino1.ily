@@ -95,4 +95,4 @@ do'' re'' do'' si' la' sol' fad' mi' |
 red''2 r4 si' |
 mi''4. re''16 do'' si'4 la' |
 sol'4. la'8 fad'4. mi'8 |
-mi'1 
+mi'1

@@ -22,4 +22,4 @@ mi''4. r4 r8 |
 R2. |
 r8 mi' mi' mi' mi' mi' |
 mi'2. ~|
-mi'4 
+mi'4

@@ -41,7 +41,7 @@
   annotate-spacing = #(*write-tweaks*)
   %% Opera custom titling
   \include "common/titling.ily"
-  
+
   page-top-space = #(* 5 mm)
   left-margin = 15\mm
   right-margin = 15\mm
@@ -51,11 +51,11 @@
 
   #(define-public book-title (marked-up-title 'operaBookTitleMarkup))
   #(define-public score-title (marked-up-title 'operaScoreTitleMarkup))
-  
-  #(define make-header (marked-up-headfoot 'operaOddHeaderMarkup 
-                        'operaEvenHeaderMarkup))
-  #(define make-footer (marked-up-headfoot 'operaOddFooterMarkup 
-                        'operaEvenFooterMarkup))
+
+  #(define make-header (marked-up-headfoot 'operaOddHeaderMarkup
+                                           'operaEvenHeaderMarkup))
+  #(define make-footer (marked-up-headfoot 'operaOddFooterMarkup
+                                           'operaEvenFooterMarkup))
 }
 
 \layout {
@@ -66,8 +66,8 @@
 
   \context {
     \Score
-    \remove "Mark_engraver" 
-    \override BarNumber #'padding = #2 
+    \remove "Mark_engraver"
+    \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     \accepts "OrchestraStaffGroup"
   }

@@ -57,9 +57,9 @@ celloFirstMov =  \relative g {
     | << { a ~ } { s2. s4_\markup { \italic poco \dynamic f } } >>
     | a1 ~
     | a ~
-    | a ~ 
     | a ~
-    | a 
+    | a ~
+    | a
     | d2 r
     | a1
 

@@ -19,4 +19,4 @@ la2 la4 sib4 do'8 sib8 la8 sol8 |
 fad2 fad4 sol4. fa8 mib8 re8 |
 do2 do4 re4 re,2 |
 sol,2 sol4 do'4 sol2 |
-sol,2. ~ sol,4 
+sol,2. ~ sol,4

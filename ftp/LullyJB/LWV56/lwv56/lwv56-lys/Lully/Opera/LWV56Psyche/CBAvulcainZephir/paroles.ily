@@ -18,7 +18,7 @@ C'est donc Psy -- ché pour qui je pré -- pa -- re ces lieux
 l'a -- gré -- a -- ble nou -- vel -- le
 C'est Psy -- ché que mal -- gré le ti -- tre d'im -- mor -- tel -- le
 Ve -- nus ne sau -- rait voir que d'un œil en -- vi -- eux.
-Al -- lez je fe -- rai de mon mieux 
+Al -- lez je fe -- rai de mon mieux
 et suis ra -- vi de m'em -- ploy -- er pour el -- le.
 
 Ve -- nus me fait d'é -- tran -- ges tours sur la foi con -- ju -- ga -- le

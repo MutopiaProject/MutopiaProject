@@ -8,7 +8,7 @@ RH= \relative c'' {
   \accidentalStyle modern
   \override Flag.stroke-style = ##f
   \partial 4   %----------------------- beginning a partial measure with a grace note in v2.18.2
-               %----------------------- generates "Going back in MIDI time" error, but OK output is rendered
+  %----------------------- generates "Going back in MIDI time" error, but OK output is rendered
   \omitDynamic \slashedGrace a'8\p^\markup { \huge "Allegro giocoso." } g8.(-3 fis16
   g8)-.-1 r \acciaccatura g8 e'-. r g,-.-1 r \acciaccatura g8 d'8-. r
   g,8-. r \acciaccatura g8 e'-. r \slashedGrace a,8 g8.-3( fis16 g8. fis16-2
@@ -18,8 +18,8 @@ RH= \relative c'' {
   g,8-. r \acciaccatura g8 c-. r \shpSlurE \slashedGrace a8^( g8.-3[ fis16-2 g8.-3 a16-4)]
   \set fingeringOrientations = #'(left)
   < d,-1 h'-5 >8-. < e-1 c'-5 >-. <  f d' >-. < g e' >-.
-      \set fingeringOrientations = #'(left up right down)
-      \ottava #1 < a f' >-. < h g' >-. < c a' >-. < d h' >8-.
+  \set fingeringOrientations = #'(left up right down)
+  \ottava #1 < a f' >-. < h g' >-. < c a' >-. < d h' >8-.
   < e c' >8-. \ottava #0 r r4 r
   \bar ":..:" \break
   \omitDynamic \slashedGrace a,,8\p g8._3( fis16
@@ -29,10 +29,10 @@ RH= \relative c'' {
   \shpSlurF \shpSlurG < g,_~ d' f >2(\(\> < g c e >8)\)\!  r \omitDynamic \slashedGrace a'8\p \omitDynamic g8.(\p fis16
   g8-.) r \shpSlurB \appoggiatura g8 e'-. r g,-.-1 r \shpSlurB \appoggiatura g8 d'8-. r
   g,8-. r \shpSlurB \appoggiatura g8 c-. r r
-    \ottava #1 \set fingeringOrientations = #'(left)
-    \omitDynamic < g'-1 e'-5 >8-.\f < f-1 d'-5 >-. <  e c' >-.
+  \ottava #1 \set fingeringOrientations = #'(left)
+  \omitDynamic < g'-1 e'-5 >8-.\f < f-1 d'-5 >-. <  e c' >-.
   < d h' >-. < c a' >8-. < h g' >-. <  a f' >-.
-    \ottava #0 < g e' >8-. < f d' >-. <  e c' >-. < d h' >-.
+  \ottava #0 < g e' >8-. < f d' >-. <  e c' >-. < d h' >-.
   <  e c' >-. r r4 r4^\markup "Fine." \bar ":..:"
   \key c \minor
   \mark \markup \fontsize #-1.5 { \bold "C Moll." \italic "(Ut mineur.)" }
@@ -147,4 +147,3 @@ dynamics = {
   s4 \posTextA s2.-\markup { \italic \small "cresc." }
   s2 s2\f
 }
-

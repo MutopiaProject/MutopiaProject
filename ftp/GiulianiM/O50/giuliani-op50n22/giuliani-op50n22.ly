@@ -13,8 +13,8 @@
   license           = "CC-BY-4.0"
   maintainer        = "Stephen Rhen"
   maintainerEmail   = "srhen@verizon.net"
- footer = "Mutopia-2008/03/05-1350"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
+  footer = "Mutopia-2008/03/05-1350"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
 }
 
 saprano = \relative d'' {
@@ -25,25 +25,25 @@ saprano = \relative d'' {
   cis16( d) b cis a( gis) a b
   cis16( d) e fis g( e) a g
   fis16( g) e( fis) d a d e
-%5
+  %5
   fis16( g) e fis d fis e d
   cis16( d) b cis a( gis) a b
   cis16 d e fis g e a cis,
   r16 d a fis d8 a''
   g16( a) e a g( a) e a
-%10
+  %10
   fis16( g) a fis d a d fis
   a16( g) dis e g( fis) cis d
   e16 cis d b a cis e a
   gis16( a) e a g( a) e a
   fis16 g a fis d fis e d
-%15
+  %15
   e16 a e cis e d b gis
   r16 a gis a b cis d e
   fis16( g) e fis d fis e d
   cis16 d b cis a gis a b
   cis16( d) e fis g( e) a g
-%20
+  %20
   fis16( g) e fis d a d e
   fis16( g) e fis d fis e d
   r16 b( cis) d e( fis) g e
@@ -58,25 +58,25 @@ bass = \relative d' {
   a4 a
   a4 a
   d4 d
-%5
+  %5
   d4 d
   a4 a
   a4 a
   d4 d8 r
   a4 a
-%10
+  %10
   d4 d
   a4 d
   a4 r
   a4 a
   d4 d
-%15
+  %15
   a4 e
   a4 r
   d4 d
   a4 a
   a4 a
-%20
+  %20
   d4 d
   d4 d
   g,4 r
@@ -105,4 +105,3 @@ bass = \relative d' {
     }
   }
 }
-  

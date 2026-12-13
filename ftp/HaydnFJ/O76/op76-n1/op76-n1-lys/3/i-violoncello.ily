@@ -137,8 +137,8 @@ celloFirstMov =  \relative b {
     | g,1
     | c4\f r8 c,16 c' g8 b' r8 \acciaccatura c16 b16( a32 b)
     | c8 c,, r c16 c' g8 b' r8 \acciaccatura c16 b16( a32 b)
-    | c16 \noBeam \clef tenor g' g g g4:16 g2: 
-    | g1: \clef bass 
+    | c16 \noBeam \clef tenor g' g g g4:16 g2:
+    | g1: \clef bass
     | c,8 c c e, f8.[(\trill e32 f)] g8[-. g-.]
   }
 

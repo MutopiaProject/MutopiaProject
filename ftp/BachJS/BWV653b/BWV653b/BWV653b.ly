@@ -1,27 +1,27 @@
 % -*- mode: LilyPond-mode ; coding: utf-8 -*-
 \version "2.8.1"
-\include "italiano.ly" 
+\include "italiano.ly"
 
 %% v. 2
 
 \header{
-    title = \markup {\center-align { "An Wasserflüssen Babylon" "Sur les rives du fleuve en Babylone " "By the rivers of Babylon" " "} }
-    subtitle = ""
-    piece = "" 
-    instrument = ""
-    composer = "Johann Sebastian Bach (1685-1750)"
-    license = "CC-BY-SA-4.0"
-    source = "J.S. Bach, 5e cahier de chorals variés, n° 30, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils."
-    opus = "BWV 653b"
-    lastupdated = "2006-05-14"
-    enteredby = "Gérard Gréco"
-    maintainer = \enteredby
-    mutopiatitle = "An Wasserflüssen Babylon"
-    mutopiacomposer = "BachJS"
-    mutopiainstrument = "Organ"
-    style="Baroque"
- footer = "Mutopia-2006/05/15-451"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
+  title = \markup {\center-align { "An Wasserflüssen Babylon" "Sur les rives du fleuve en Babylone " "By the rivers of Babylon" " "} }
+  subtitle = ""
+  piece = ""
+  instrument = ""
+  composer = "Johann Sebastian Bach (1685-1750)"
+  license = "CC-BY-SA-4.0"
+  source = "J.S. Bach, 5e cahier de chorals variés, n° 30, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils."
+  opus = "BWV 653b"
+  lastupdated = "2006-05-14"
+  enteredby = "Gérard Gréco"
+  maintainer = \enteredby
+  mutopiatitle = "An Wasserflüssen Babylon"
+  mutopiacomposer = "BachJS"
+  mutopiainstrument = "Organ"
+  style="Baroque"
+  footer = "Mutopia-2006/05/15-451"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
 }
 
 global =  {
@@ -33,7 +33,7 @@ choral =  \relative do'' {
   \global
   \tieUp\stemDown
   %  1 :
-  \override MultiMeasureRest #'staff-position = #+2 
+  \override MultiMeasureRest #'staff-position = #+2
   \once\override Voice.TextScript #'extra-offset = #'(-10 . 2) R2.^\markup{ \large \bold "(a 5 voci)"} R2.*5
   %%  7 :
   re4 mi re8 mi16 do
@@ -85,7 +85,7 @@ choral =  \relative do'' {
   \stemUp la,2 \stemDown re4 |
   do  \once \override Script #'extra-offset = #'(0 . 0.5) \dotsDown si4. \prall \stemUp la16 si |
   \tieDown la2.~ |
-  %% 60 :  
+  %% 60 :
   la4 r4 r4
   R2.*4
   %% 65 :
@@ -117,7 +117,7 @@ alto = \relative do'' {
   do si la2
   %%\stemDown la sol~sol4 fad |
   sol4 \once \override Rest #'extra-offset = #'( 0.0 . -0.8 ) r4 r8 re'8 |
-  mi4 fad2 | 
+  mi4 fad2 |
   %% 10 :
   sol4. sol8 fad mi |
   fad4 mi2 |
@@ -130,7 +130,7 @@ alto = \relative do'' {
   la, si dod |
   re4. do!8 [ si la] |
   %%\stemDown \tieDown la sol~ sol4 fad |
-  do si la2 
+  do si la2
   %% 20 :
   sol4 \once \override Rest #'extra-offset = #'( 0.0 . -0.8 ) r4 r8 re'8 |
   mi4 fad2 |
@@ -147,7 +147,7 @@ alto = \relative do'' {
   re4. do!8 si4 |
   do8 si la2 |
   sol2 \once \override Rest #'extra-offset = #'( 0.0 . -1.8 ) r4 |
-  re'4 mi re8 do | 
+  re'4 mi re8 do |
   si4. \dotsDown do8 re4 ~ |
   %% 35 :
   re do8[ si do re] |
@@ -177,7 +177,7 @@ alto = \relative do'' {
   mi8 la, re do re mi |
   do[ dod] ~ dod[ re] mi4~ |
   mi4 re \once \override Rest #'extra-offset = #'( 0.0 . -1.0 ) r4 |
-  mi fa mi8 re | 
+  mi fa mi8 re |
   do4. re8 mi4 ~ |
   %% 60 :
   mi re8 do re mi |
@@ -187,7 +187,7 @@ alto = \relative do'' {
   do8 re16 do si2 |
   %% 65 :
   la8[ mi'] ~ mi[ sol! ] la4 |
-  re, mi re8 do | 
+  re, mi re8 do |
   \dotsUp si4. dod8 re4 ~ |
   re4. mi8 dod4 |
   re8 la si4 do! |
@@ -205,7 +205,7 @@ alto = \relative do'' {
 
 tenor = \relative do'' {
   \global
-  \stemDown 
+  \stemDown
   %%1 :
   si4 la8 sol fad4 |
   sol fad8 mi re4 |
@@ -230,7 +230,7 @@ tenor = \relative do'' {
   fad8 sol la4 re, |
   %%\stemUp do'8 si la2 |
   la'8 sol ~ sol 4 fad
-  %% 20 : 
+  %% 20 :
   sol8[ re'] ~ re[ do] ~ do[ si] ~ |
   si8 sol do4 re ~ |
   re8 sol, si4 dod |
@@ -308,7 +308,7 @@ basse = \relative do' {
   %%1 :
   r8 re8 [do si] la4 |
   sol8 fad sol la si4 |
-  r8 sol8 [la sol la si] | 
+  r8 sol8 [la sol la si] |
   sol4 si la8 sol |
   %%5 :
   \tieUp fad4 sol la~
@@ -339,14 +339,14 @@ basse = \relative do' {
   re8 si mi fa sol la~ |
   la[  re,] ~ re[ re mi fa] |
   mi sol fad mi re4~ |
-  re mi8 fad sol la | 
+  re mi8 fad sol la |
   %% 30 :
   si4. do8[ re mi~] |
   mi re mi4 re8 do |
   si4 do8\rest do8[ si la] |
   sol4 la8\rest sol8[ fad mi] |
   re mi re do si4 |
-  %% 35 : 
+  %% 35 :
   \once \override Rest #'extra-offset = #'( 0.0 . -2.0 ) r8 si8[ do mi re do] |
   re4 mi re~ |
   re do'8\rest si8[ la sol] |
@@ -389,16 +389,16 @@ basse = \relative do' {
   la8\rest la8[ sol fa mi la~ ] |
   la sol fad mi re4~ |
   %% 70 :
-  re8 fad sol la si do | 
+  re8 fad sol la si do |
   la sol \once \override NoteColumn #'force-hshift = #2.5 la si do re |
   si re do si la4 |
   sol r8 la8[ sol fa] |
-  mi4. fa8 sol4~ 
+  mi4. fa8 sol4~
   %% 75 :
-  sol4 fa8 mi fad sol~ 
-  sol re mib4 re8 do | 
+  sol4 fa8 mi fad sol~
+  sol re mib4 re8 do |
   re4 r4 r4
-} 
+}
 
 dbasse = \relative do' {
   \global
@@ -423,7 +423,7 @@ dbasse = \relative do' {
   %% 15 :
   do4 la re |
   sol8[ fad! mi re dod la ]
-  re  [ re, sol mi ] la4 | 
+  re  [ re, sol mi ] la4 |
   re,2 r4
   sol8\rest sol[ do! la re re,] |
   %% 20 :
@@ -496,7 +496,7 @@ dbasse = \relative do' {
   sol~
   sol~
   sol4_\fermata r4 r4
-} 
+}
 
 \paper {
   %betweensystempadding = 1\mm
@@ -506,7 +506,7 @@ dbasse = \relative do' {
   %headsep = 1\mm
   %aftertitlespace = 1\mm
   indent = 3\cm
-  %bottommargin = 4\mm 
+  %bottommargin = 4\mm
   topmargin = 2\mm
 }
 
@@ -518,24 +518,24 @@ dbasse = \relative do' {
       \set PianoStaff.systemStartDelimiterHierarchy = #'(SystemStartBar (SystemStartBrace a b ))
       \set PianoStaff.instrument = \markup {\large\italic \center-align {"à 2" "CLAVIERS" " " " " " " " " " " " " "2 PÉDALES" } \hspace #1 }
 
-      \new Staff = "dessus" << 
-	\clef "violin"
-	\choral
+      \new Staff = "dessus" <<
+        \clef "violin"
+        \choral
       >>
       \new Staff = "basse" {
-	<<
-	  \clef "violin" 
-	  \alto \\
-	  \tenor
-	>>
+        <<
+          \clef "violin"
+          \alto \\
+          \tenor
+        >>
       }
       \new Staff = "pedale" {
-	%\set Staff.instrument = \markup {  \large \italic "2 PÉDALES" }
-	<<
-	  \clef "bass"
-	  \basse \\
-	  \dbasse
-	>>
+        %\set Staff.instrument = \markup {  \large \italic "2 PÉDALES" }
+        <<
+          \clef "bass"
+          \basse \\
+          \dbasse
+        >>
       }
     >>
   }
@@ -550,72 +550,72 @@ choralmidi =  \relative do'' {
   R2.*6
   %%  7 :
   re4 mi re8 mi16 do
-  si4. do8 re4 ~ 
-  re do8 si do re 
+  si4. do8 re4 ~
+  re do8 si do re
   % 10 :
   si2 r4
-  %%la4 si dod8.^\prallprall si32 dod 
+  %%la4 si dod8.^\prallprall si32 dod
   la4 si \times 6/9 {dod32 re dod re dod re dod re dod} si32 dod |
-  re4. do!8 si4 
-  %%do8 ( re16 mi ) la,4.^\prall sol16 la 
-  do8 re16 mi la,32 si32 la16 ~ la4 sol16 la 
-  sol2. ~ 
+  re4. do!8 si4
+  %%do8 ( re16 mi ) la,4.^\prall sol16 la
+  do8 re16 mi la,32 si32 la16 ~ la4 sol16 la
+  sol2. ~
   %% 15 :
-  sol4 r4 r4 
+  sol4 r4 r4
   R2.*3
-  re'4 mi re8 do 
+  re'4 mi re8 do
   % 20 :
-  si4. do8 re4 ~ 
-  re do8 si do re 
+  si4. do8 re4 ~
+  re do8 si do re
   si2 r4
-  la4 si  \times 6/9 {dod32 re dod re dod re dod re dod} si32 dod 
-  re4. do!8 si4 
+  la4 si  \times 6/9 {dod32 re dod re dod re dod re dod} si32 dod
+  re4. do!8 si4
   % 25 :
-  do8 ( re16 mi ) la,32 si32 la16 ~ la4 sol16 la 
+  do8 ( re16 mi ) la,32 si32 la16 ~ la4 sol16 la
   sol2 r4
   R2.*7
   %% 34 :
-  sol4 la si 
+  sol4 la si
   % 35 :
-  do8 re16 mi la,2 
-  si8 do la32 si32 la16 ~ la4 sol16 la  
+  do8 re16 mi la,2
+  si8 do la32 si32 la16 ~ la4 sol16 la
   sol4 r4 r4
   R2.*2
   %% 40 :
-  sol4 si dod 
-  re4. dod16 si mi4 
-  si16 dod si dod re32 dod re dod re dod re dod re dod re dod ~ dod8 |  
+  sol4 si dod
+  re4. dod16 si mi4
+  si16 dod si dod re32 dod re dod re dod re dod re dod re dod ~ dod8 |
   re4 r4 r4
   R2.*2
   %% 46 :
-  si4 re mi 
-  re2 si4 
-  do2. 
-  si2.~ 
+  si4 re mi
+  re2 si4
+  do2.
+  si2.~
   % 50 :
   si4 r4 r4
   R2.*5
   %% 56
   mi8. r16  mi8. r16  mi4 |
-  la,2 re4 
+  la,2 re4
   do4 si32 do32 si16 ~ si4 la16 si |
-  la2.~ 
-  %% 60 :  
+  la2.~
+  %% 60 :
   la4 r4 r4
   R2.*4
   %% 65 :
-  r4 r4 do4 
-  si2 la4 
+  r4 r4 do4
+  si2 la4
   sol4. sib8  la sol
-  fa16 sol fa mi32 r32 mi32 fa mi4~mi16 re16 mi | 
+  fa16 sol fa mi32 r32 mi32 fa mi4~mi16 re16 mi |
   re2 r4
   %% 70 :
   R2.*3
-  re4 sol4. la8 
-  si8. do16 \times 6/7 {re32 do re do re do re}  do16 ~ do8  si16 do | 
-  re4. do8 si4 
-  do8 ( re16 mi ) la,32 si32 la16 ~ la4 sol16 la 
-  sol4 r4 r4 
+  re4 sol4. la8
+  si8. do16 \times 6/7 {re32 do re do re do re}  do16 ~ do8  si16 do |
+  re4. do8 si4
+  do8 ( re16 mi ) la,32 si32 la16 ~ la4 sol16 la
+  sol4 r4 r4
 
 }
 
@@ -632,7 +632,7 @@ altomidi = \relative do'' {
   do si la2
   %%\stemDown la sol~sol4 fad |
   sol4 r4 r8 re'8 |
-  mi4 fad2 | 
+  mi4 fad2 |
   %% 10 :
   sol4 ~ sol16 r16 sol8 fad mi |
   fad4 mi2 |
@@ -645,7 +645,7 @@ altomidi = \relative do'' {
   la, si dod |
   re4. do!8 [ si la] |
   %%\stemDown \tieDown la sol~ sol4 fad |
-  do si la2 
+  do si la2
   %% 20 :
   sol4  r4 r8 re'8 |
   mi4 fad2 |
@@ -662,7 +662,7 @@ altomidi = \relative do'' {
   re4. do!8 si4 |
   do8 si la2 |
   sol2 r4 |
-  re'4 mi re8 do | 
+  re'4 mi re8 do |
   si4. do8 re4 ~ |
   %% 35 :
   re do8[ si do re] |
@@ -692,7 +692,7 @@ altomidi = \relative do'' {
   mi8 la, re do re mi |
   do[ dod] ~ dod[ re] mi4~ |
   mi4 re r4 |
-  mi fa mi8 re | 
+  mi fa mi8 re |
   do4. re8 mi4 ~ |
   %% 60 :
   mi re8 do re mi |
@@ -702,7 +702,7 @@ altomidi = \relative do'' {
   do8 re16 do si2 |
   %% 65 :
   la8[ mi'] ~ mi[ sol! ] la4 |
-  re, mi re8 do | 
+  re, mi re8 do |
   si4. dod8 re4 ~ |
   re4. mi8 dod4 |
   re8 la si4 do! |
@@ -744,7 +744,7 @@ tenormidi = \relative do'' {
   fad8 sol la4 re, |
   %%\stemUp do'8 si la2 |
   la'8 sol ~ sol 4 fad
-  %% 20 : 
+  %% 20 :
   sol8[ re'] ~ re[ do] ~ do[ si] ~ |
   si8 sol do4 re ~ |
   re8 sol, si4 dod |
@@ -816,49 +816,50 @@ tenormidi = \relative do'' {
   si4 r4 r4
 }
 
-\score { 
+\score {
   \unfoldRepeats {
-  <<
-    \new Staff {
-      \set Staff.midiInstrument = "bassoon"
-      \choralmidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \altomidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "recorder"
-      \transpose do do' 
-      \altomidi
+    <<
+      \new Staff {
+        \set Staff.midiInstrument = "bassoon"
+        \choralmidi
       }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \tenormidi
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "recorder"
-      \transpose do do' 
-      \tenormidi
-       }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \transpose do do' 
-      \basse
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \basse
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "pan flute"
-      \dbasse
-    }
-    \new Staff { % tempo staff
-      s2.*75 \tempo 8 = 70 s2. \tempo 8 = 30 s2.
-    }
-  >>
-}
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \altomidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "recorder"
+        \transpose do do'
+        \altomidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \tenormidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "recorder"
+        \transpose do do'
+        \tenormidi
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \transpose do do'
+        \basse
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \basse
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "pan flute"
+        \dbasse
+      }
+      \new Staff {
+        % tempo staff
+        s2.*75 \tempo 8 = 70 s2. \tempo 8 = 30 s2.
+      }
+    >>
+  }
   \midi{ \tempo 8 = 85 }
 
 }

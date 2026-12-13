@@ -6,9 +6,9 @@ hornMvtI = \relative c''
   g8.\f g16
   c2 g4-. e-. |
   c-.
-    \clef bass
-    \set Staff.middleCPosition = #-1
-    c,-. r2 |
+  \clef bass
+  \set Staff.middleCPosition = #-1
+  c,-. r2 |
   R1*7 |
   r2 r4 \clef treble g''8.\f g16 |
   c2 g4 e |
@@ -186,4 +186,3 @@ hornMvtI = \relative c''
   c,,4 r c r |
   c r r
 }
-

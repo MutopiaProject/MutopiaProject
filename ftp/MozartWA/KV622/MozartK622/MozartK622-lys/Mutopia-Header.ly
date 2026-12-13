@@ -1,13 +1,13 @@
 \header {
-    mutopiatitle = "Clarinet concerto"
-		mutopiaopus = "KV 622"
-    mutopiacomposer = "MozartWA"
-    mutopiainstrument = "Orchestra: Flute, Bassoon, Horn, Violin, Alto, Cello, DoubleBass"
-    source = "Breitkopf - Leipzig (1877-1910  Plate B.517)"
-    style = "Classical"
-    license = "CC0-1.0"
-    maintainer = "M. Leménager"
-		maintainerEmail = "philhar1825 <at> orange.fr
+  mutopiatitle = "Clarinet concerto"
+  mutopiaopus = "KV 622"
+  mutopiacomposer = "MozartWA"
+  mutopiainstrument = "Orchestra: Flute, Bassoon, Horn, Violin, Alto, Cello, DoubleBass"
+  source = "Breitkopf - Leipzig (1877-1910  Plate B.517)"
+  style = "Classical"
+  license = "CC0-1.0"
+  maintainer = "M. Leménager"
+  maintainerEmail = "philhar1825 <at> orange.fr
 		moreInfo = "Orchestral parts only."
 
  footer = "Mutopia-2009/06/03-1635"

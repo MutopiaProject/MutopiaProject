@@ -40,7 +40,7 @@ hornMvtIII = \relative c''
   ees,8(^\mDim bes' ces bes ees, ges |
   aes ges) r fis( b c |
   b) r r fis( b c |
-  
+
   %B
   b) r r r g(\< b |
   d\> c)\! r r c(\< ees |
@@ -70,9 +70,9 @@ hornMvtIII = \relative c''
   des4 r8 c4 r8 |
   c,4.( g')\espressivo |
   e'8[(\< b c])
-    \set Score.beatLength = #(ly:make-moment 3 16)
-    des8.( c16) f aes |
-    \set Score.beatLength = #(ly:make-moment 3 8)
+  \set Score.beatLength = #(ly:make-moment 3 16)
+  des8.( c16) f aes |
+  \set Score.beatLength = #(ly:make-moment 3 8)
 
   %D
   c4(\ff c,8) g'4( g,8) |
@@ -89,4 +89,3 @@ hornMvtIII = \relative c''
   ees,~\p |
   ees4 r8 r4. |
 }
-

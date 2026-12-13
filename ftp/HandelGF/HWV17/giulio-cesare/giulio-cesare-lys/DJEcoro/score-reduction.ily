@@ -7,7 +7,7 @@ global = \includeNotes #"global"
       \lyricStaff \markup "" <<
         \keepWithTag #'(partUp other with-breaks) \global
         \clef treble
-        \includeNotes #"soprano1" 
+        \includeNotes #"soprano1"
       >> \includeLyrics #"soprano1-lyrics"
       \lyricStaff \markup "" <<
         \keepWithTag #'other \global

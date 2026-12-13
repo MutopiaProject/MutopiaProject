@@ -86,4 +86,3 @@ violinMvtIII = \relative c'''
   <ees bes>~\p |
   <ees bes>4 r8 r4. |
 }
-

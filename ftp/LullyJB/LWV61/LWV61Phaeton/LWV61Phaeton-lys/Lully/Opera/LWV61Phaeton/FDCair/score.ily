@@ -13,9 +13,11 @@
       \lyricsto "bergere" \new Lyrics \includeLyrics "paroles1"
       \lyricsto "bergere" \new Lyrics \includeLyrics "paroles2"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  { s4. s1.*9 s2. s4. s4. s1.*19 s2. s4. \break }
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      { s4. s1.*9 s2. s4. s4. s1.*19 s2. s4. \break }
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { }
   \midi { }

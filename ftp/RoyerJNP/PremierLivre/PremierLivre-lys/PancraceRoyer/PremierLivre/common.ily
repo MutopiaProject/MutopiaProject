@@ -15,13 +15,13 @@
 
 piece=
 #(define-music-function (parser location title) (string?)
-  (increase-rehearsal-major-number)
-  (add-page-break parser)
-  (add-toc-item parser 'tocPieceMarkup title)
-  (add-even-page-header-text parser (string-upper-case (*opus-title*)) #t)
-  (add-odd-page-header-text parser  (string-upper-case title) #t)
-  (add-no-page-break parser)
-  (make-music 'Music 'void #t))
+   (increase-rehearsal-major-number)
+   (add-page-break parser)
+   (add-toc-item parser 'tocPieceMarkup title)
+   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #t)
+   (add-odd-page-header-text parser  (string-upper-case title) #t)
+   (add-no-page-break parser)
+   (make-music 'Music 'void #t))
 
 updown = { \change Staff = "down" \voiceOne }
 upup = { \change Staff = "up" \oneVoice }
@@ -31,8 +31,8 @@ downdown = { \change Staff = "down" \oneVoice }
 %% Suspension
 #(define-markup-command (suspension layout props) ()
    (interpret-markup layout props
-     (make-with-dimensions-markup '(-0.4 . 1.6) '(0 . 1.3)
-       (make-postscript-markup "
+                     (make-with-dimensions-markup '(-0.4 . 1.6) '(0 . 1.3)
+                                                  (make-postscript-markup "
   0.2 setlinewidth
   1.6 -0.2 moveto
   0.6 -0.2 1 0 180 arc
@@ -44,14 +44,14 @@ suspension=^\markup \suspension
 
 %% Coulé
 #(define-public (coule-note-head grob)
-  (ly:stencil-combine-at-edge
-   (ly:note-head::print grob)
-   1
-   -1
-   (ly:make-stencil
-    (list 'draw-line 0.1 -0.5 -0.1 2.0 0.2)
-    '(0 . 0)
-    '(0 . 0))))
+   (ly:stencil-combine-at-edge
+    (ly:note-head::print grob)
+    1
+    -1
+    (ly:make-stencil
+     (list 'draw-line 0.1 -0.5 -0.1 2.0 0.2)
+     '(0 . 0)
+     '(0 . 0))))
 
 coule =
 #(define-music-function (parser location note) (ly:music?)
@@ -61,14 +61,14 @@ coule =
    note)
 
 #(define-public (coule2-note-head grob)
-  (ly:stencil-combine-at-edge
-   (ly:note-head::print grob)
-   1
-   -1
-   (ly:make-stencil
-    (list 'draw-line 0.1 -0.5 -0.5 2.0 -0.2)
-    '(0 . 0)
-    '(0 . 0))))
+   (ly:stencil-combine-at-edge
+    (ly:note-head::print grob)
+    1
+    -1
+    (ly:make-stencil
+     (list 'draw-line 0.1 -0.5 -0.5 2.0 -0.2)
+     '(0 . 0)
+     '(0 . 0))))
 
 couleB =
 #(define-music-function (parser location note) (ly:music?)
@@ -78,14 +78,14 @@ couleB =
    note)
 
 #(define-public (coule3-note-head grob)
-  (ly:stencil-combine-at-edge
-   (ly:note-head::print grob)
-   1
-   -1
-   (ly:make-stencil
-    (list 'draw-line 0.1 -0.5 1.5 2.0 1.8)
-    '(0 . 0)
-    '(0 . 0))))
+   (ly:stencil-combine-at-edge
+    (ly:note-head::print grob)
+    1
+    -1
+    (ly:make-stencil
+     (list 'draw-line 0.1 -0.5 1.5 2.0 1.8)
+     '(0 . 0)
+     '(0 . 0))))
 
 couleC =
 #(define-music-function (parser location note) (ly:music?)
@@ -95,14 +95,14 @@ couleC =
    note)
 
 #(define-public (barre-note-head grob)
-  (ly:stencil-combine-at-edge
-   (ly:note-head::print grob)
-   1
-   -1
-   (ly:make-stencil
-    (list 'draw-line 0.1 -0.2 3.0 2.3 1.4)
-    '(0 . 0)
-    '(0 . 0))))
+   (ly:stencil-combine-at-edge
+    (ly:note-head::print grob)
+    1
+    -1
+    (ly:make-stencil
+     (list 'draw-line 0.1 -0.2 3.0 2.3 1.4)
+     '(0 . 0)
+     '(0 . 0))))
 
 barre =
 #(define-music-function (parser location note) (ly:music?)
@@ -112,14 +112,14 @@ barre =
    note)
 
 #(define-public (barre2-note-head grob)
-  (ly:stencil-combine-at-edge
-   (ly:note-head::print grob)
-   1
-   -1
-   (ly:make-stencil
-    (list 'draw-line 0.1 -0.2 1.4 2.3 3.0)
-    '(0 . 0)
-    '(0 . 0))))
+   (ly:stencil-combine-at-edge
+    (ly:note-head::print grob)
+    1
+    -1
+    (ly:make-stencil
+     (list 'draw-line 0.1 -0.2 1.4 2.3 3.0)
+     '(0 . 0)
+     '(0 . 0))))
 
 barreB =
 #(define-music-function (parser location note) (ly:music?)

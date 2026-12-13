@@ -16,9 +16,9 @@
   maintainer = "Nigel Holmes"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
 
- footer = "Mutopia-2014/04/03-814"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/04/03-814"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 #(set-global-staff-size 18)
@@ -53,12 +53,12 @@ melody = \relative c' \context Voice = "singer"
     a8 d d c b16(a) g8 g a a a a g a d,(e)
     f g a16. b32 a16 g f8 e16 e d4. e8
     \once \override Score.BreakAlignment.break-align-orders = #(make-vector  3
-                                                                 '(span-bar
-                                                                   breathing-sign
-                                                                   staff-bar
-                                                                   key
-                                                                   clef
-                                                                   time-signature))
+                                                                             '(span-bar
+                                                                               breathing-sign
+                                                                               staff-bar
+                                                                               key
+                                                                               clef
+                                                                               time-signature))
     \once \override Staff.KeyCancellation.X-offset = #-1
     \key c \major \bar ":|."
 
@@ -153,7 +153,7 @@ lower = \relative c {
     \midi {
       \tempo 2 = 38
     }
-    
+
   }
   \markup {
     \small \override #'(baseline-skip . 2.5) {

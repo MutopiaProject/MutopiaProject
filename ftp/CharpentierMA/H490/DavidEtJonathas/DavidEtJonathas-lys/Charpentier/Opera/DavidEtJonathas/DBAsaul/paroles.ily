@@ -25,4 +25,3 @@ pé -- ris -- sons pé -- ris -- sons
 et puis -- qu'il faut pé -- rir, pé -- ris -- sons no -- ble -- ment
 pé -- ris -- sons no -- ble -- ment
 pé -- ris -- sons no -- ble -- ment.
-

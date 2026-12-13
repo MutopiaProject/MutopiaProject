@@ -19,12 +19,17 @@ e'' fis'' gis''4 fis''16 e'' a''8 b'' gis''4 | %50
 fis'' r8 b'' cis'' a''16 gis'' fis'' e'' dis'' cis'' |
 b'8 gis'' r e'' cis''' cis'''16 b'' a'' gis'' fis'' e'' |
 dis''8 e''4 a''8 gis''8. fis''16 fis''4 |
-e'' r8 << { gis'' fis'' b'' a'' gis'' |
-            fis'' b'' a'' gis'' fis'' b'' a'' gis'' | } %55
-          \\ 
-          { e'' dis'' gis'' fis'' e'' |
-            dis'' gis'' fis'' e'' dis'' gis'' fis'' e'' |
-        } >>
+e'' r8 <<
+  {
+    gis'' fis'' b'' a'' gis'' |
+    fis'' b'' a'' gis'' fis'' b'' a'' gis'' |
+  } %55
+  \\
+  {
+    e'' dis'' gis'' fis'' e'' |
+    dis'' gis'' fis'' e'' dis'' gis'' fis'' e'' |
+  }
+>>
 cis''' b'' r dis'' e'' a'' fis''4 |
 e''8 e''16. dis''32 e''8 fis'' b'4 r |
 r2 r4 r8 b'_\f |

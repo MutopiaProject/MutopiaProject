@@ -4,13 +4,15 @@
       \new Staff <<
         \instrumentName \markup \center-align {
           \line { Hautbois I }
-          \line { Musettes I } }
+          \line { Musettes I }
+        }
         \global \includeNotes "hautbois1"
       >>
       \new Staff <<
         \instrumentName \markup \center-align {
           \line { Hautbois II }
-          \line { Musettes II } }
+          \line { Musettes II }
+        }
         \global \includeNotes "hautbois2"
       >>
       \new Staff <<

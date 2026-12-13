@@ -9,4 +9,4 @@ re'2 mi'2 la2 |
 la2. ~ la2 la'4 |
 la'2 la'2 la'2 |
 la'4 la'8 sol'8 fad'4 mi'2 la4 |
-la2. ~ la2 
+la2. ~ la2

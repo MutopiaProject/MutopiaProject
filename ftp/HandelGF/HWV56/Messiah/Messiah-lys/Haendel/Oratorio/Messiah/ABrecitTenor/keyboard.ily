@@ -1,13 +1,15 @@
 \new PianoStaff \notemode <<
   \new Staff = "left" <<
-    \global 
-    { 
+    \global
+    {
       <mi' sold' si>8-. ( <mi' sold' si>-. <mi' sold' si>-. <mi' sold' si>-. )
       << { si'4 ~ si'8. la'32 sold' } \\ { <mi' si>8-. ( <mi' si>-. <mi' si>-. <mi' si>-. ) } >> |
       <mi' fad' si> <mi' fad' si> <red' fad' si> <red' fad' si>
       << { la'4 ~ la'8. sold'32 fad' } \\ { <red' la>8 <red' la> <red' la> <red' la> } >> |
-      << { mi'8 mi'16. -\trill red'32 mi'8 la' sold'4 fad'8. mi'16 }
-         \\ { si8 si la <mi' la> <mi' si> <mi' si> <red' la> <red' la> } >> |
+      <<
+        { mi'8 mi'16. -\trill red'32 mi'8 la' sold'4 fad'8. mi'16 }
+        \\ { si8 si la <mi' la> <mi' si> <mi' si> <red' la> <red' la> }
+      >> |
       <mi' sold>4 r <sold'' si''>8. <fad'' la''>16 <mi'' sold''>4 |
       <mi' sold' si>8-.( <mi' sold' si>-. <mi' sold' si>-. <mi' sold' si>-. )
       << { si'4 ~ si'8. la'32 sold' } \\ { <mi' si>8 <mi' si> <mi' si> <mi' si> } >>|

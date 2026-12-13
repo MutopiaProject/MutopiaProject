@@ -11,8 +11,8 @@ oboeTwoMvtIII = \relative c''
   {
     R2.*26 |
     r4 r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      d4-.\semprePP |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    d4-.\semprePP |
     d-. d-. g,-. |
     d'-. r c-. |
     bes-. bes-. cis-. |
@@ -127,8 +127,8 @@ oboeTwoMvtIII = \relative c''
   }
   R2.*59 |
   r4 r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    d-.\semprePP |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  d-.\semprePP |
   d-. d-. g,-. |
   d'-. r c-. |
   bes-. bes-. cis-. |
@@ -210,4 +210,3 @@ oboeTwoMvtIII = \relative c''
   g,\ff r r |
   R2.^\fermataMarkup |
 }
-

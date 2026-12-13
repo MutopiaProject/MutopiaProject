@@ -12,11 +12,15 @@ taggedVioliniOne = \relative c''' {
   \once \override Script #'outside-staff-priority = #100
   \once \override TextScript #'outside-staff-priority = #500
 
-  \tag #'violinioneI { e2. \pp\fermata^"divisi"~
-                       e4 }
+  \tag #'violinioneI {
+    e2. \pp\fermata^"divisi"~
+    e4
+  }
 
-  \tag #'violinioneII { gis,2. ~
-                        gis4 }
+  \tag #'violinioneII {
+    gis,2. ~
+    gis4
+  }
 
   r\fermata r
   R2.*3
@@ -39,21 +43,26 @@ taggedVioliniOne = \relative c''' {
     % 2
     \acciaccatura { e16 fis } e4-. r r
     R2.
-    e8\<^"pizz."fis g a\! b4^\accent\f }
+    e8\<^"pizz."fis g a\! b4^\accent\f
+  }
   \alternative {
     { e4^\accent r e,^"arco"\p} { e'4^\accent r r }
   }
   \repeat volta 2 {
-    \tag #'violinioneI { f!4.\p^"divisi"^"arco"\( (  e8) e(  d)\)
-                         d4.\( ( e8)\< e(  f)\)\!
-                         f2.(
-                         e4) r r }
+    \tag #'violinioneI {
+      f!4.\p^"divisi"^"arco"\( (  e8) e(  d)\)
+      d4.\( ( e8)\< e(  f)\)\!
+      f2.(
+      e4) r r
+    }
 
-    \tag #'violinioneII { d4.\p \( (  c8) c(  b)\)
-                          b4.\( (  c8)\< c(  d)\)\!
-                          \override Hairpin.to-barline=##f
-                          d2.\> ~
-                          d4\! r r }
+    \tag #'violinioneII {
+      d4.\p \( (  c8) c(  b)\)
+      b4.\( (  c8)\< c(  d)\)\!
+      \override Hairpin.to-barline=##f
+      d2.\> ~
+      d4\! r r
+    }
 
     r r r8 f8^\accent\downbow(
 
@@ -61,16 +70,20 @@ taggedVioliniOne = \relative c''' {
     r8 d-.^\downbow(  b)-. a-.(  gis)-. r
     R2.
 
-    \tag #'violinioneI { bes'4._"divisi"\( (  a8) a(  g)\)
-                         g4.\<\( (  a8) a(  bes)\)\!
-                         bes2.(
-                         a4) r r }
+    \tag #'violinioneI {
+      bes'4._"divisi"\( (  a8) a(  g)\)
+      g4.\<\( (  a8) a(  bes)\)\!
+      bes2.(
+      a4) r r
+    }
 
-    \tag #'violinioneII { g4.\( (  f8) f(  e)\)
-                          e4.\<\( (  f8) f(  g)\)\!
-                          \override Hairpin.to-barline=##f
-                          g2. \> ~
-                          g4\! r r }
+    \tag #'violinioneII {
+      g4.\( (  f8) f(  e)\)
+      e4.\<\( (  f8) f(  g)\)\!
+      \override Hairpin.to-barline=##f
+      g2. \> ~
+      g4\! r r
+    }
 
     r r r8 bes^\accent^\downbow(
     g)-. f-.(  e)-. r r4
@@ -111,20 +124,24 @@ taggedVioliniOne = \relative c''' {
     b8 ais b c d e
     f^"poco rit."\( (  f,)  b2\)\tenuto
 
-    \tag #'violinioneI { r4 r e4\p^\upbow
-                         \acciaccatura { a16^"a tempo"b }
-                         a8-. gis-. a-. b-.( c-.  d)-.
-                         e(  a) e4\tenuto( d16 e d e)
-                         c8(  e) c4\upbow b16( c b c
-                         % 5
-                         a2) r4 }
+    \tag #'violinioneI {
+      r4 r e4\p^\upbow
+      \acciaccatura { a16^"a tempo"b }
+      a8-. gis-. a-. b-.( c-.  d)-.
+      e(  a) e4\tenuto( d16 e d e)
+      c8(  e) c4\upbow b16( c b c
+      % 5
+      a2) r4
+    }
 
-    \tag #'violinioneII { r4 r e,4\p^\upbow^"divisi"
-                          \acciaccatura { a16 b } a8-. gis-. a-. b-.( c-.  d)-.
-                          e(  a) e4\tenuto( d16 e d e)
-                          c8(  e) c4\upbow b16( c b c
-                          % 5
-                          a2) r4 }
+    \tag #'violinioneII {
+      r4 r e,4\p^\upbow^"divisi"
+      \acciaccatura { a16 b } a8-. gis-. a-. b-.( c-.  d)-.
+      e(  a) e4\tenuto( d16 e d e)
+      c8(  e) c4\upbow b16( c b c
+      % 5
+      a2) r4
+    }
 
     a'8\downbow^\accent\crM( c a4\tenuto g16 a g a)
     fis8\( (  c')  fis,2\)\tenuto
@@ -142,17 +159,20 @@ taggedVioliniOne = \relative c''' {
     \acciaccatura { a16 b }
     a4-. r r
     R2.
-    a8\<^"pizz."b c d\! e4\f^\accent }
+    a8\<^"pizz."b c d\! e4\f^\accent
+  }
   \alternative {
     {a4^\accent r r}
-    {a4^\accent r r
-     R2.
-     % should say "arco" here.
-     \tag #'violinioneI {
-       \once \override Script #'outside-staff-priority = #100
-       \once \override TextScript #'outside-staff-priority = #500
-       a2.^"divisi"\pp\fermata ~ a4 r r }
-     \tag #'violinioneII { c,2. ~ c4 r r }
+    {
+      a4^\accent r r
+      R2.
+      % should say "arco" here.
+      \tag #'violinioneI {
+        \once \override Script #'outside-staff-priority = #100
+        \once \override TextScript #'outside-staff-priority = #500
+        a2.^"divisi"\pp\fermata ~ a4 r r
+      }
+      \tag #'violinioneII { c,2. ~ c4 r r }
     }
   }
 }

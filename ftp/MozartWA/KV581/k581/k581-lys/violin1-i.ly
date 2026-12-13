@@ -1,5 +1,5 @@
 #(ly:set-option 'old-relative)
-				% -*- LilyPond -*-
+% -*- LilyPond -*-
 
 \version "2.10.10"
 
@@ -52,14 +52,16 @@ violinIFirstMov =  \relative e'' {
     | b4 r r2
     | r8 \grace {
       \override Stem   #'stroke-style = #"grace"
-      b32[( a  gis)] 
-      \revert Stem #'stroke-style }
+      b32[( a  gis)]
+      \revert Stem #'stroke-style
+    }
     \stemUp  a8[( c b]  a[ g fis  e)]
     | dis4 r r2
     | r8 \grace {
       \override Stem   #'stroke-style = #"grace"
-      b'32[( a  gis)] 
-      \revert Stem #'stroke-style }
+      b'32[( a  gis)]
+      \revert Stem #'stroke-style
+    }
     a8[( c b]  a[ g fis  e)]
     | dis4 \stemNeutral r a' r
 
@@ -93,8 +95,10 @@ violinIFirstMov =  \relative e'' {
     | \stemDown  e16[ e,( fis gis]  a[ b cis dis]
     e)[ b( cis dis]  e[ fis gis  a)]
     |  b8[(  gis) e'-. e-.]  e[(  b) gis-. e-.] \stemNeutral
-    | << dis1\f\startTrillSpan
-	 { s2. s8\stopTrillSpan \tiny \stemUp cis16[ dis] \stemNeutral \normalsize } >>
+    | <<
+      dis1\f\startTrillSpan
+      { s2. s8\stopTrillSpan \tiny \stemUp cis16[ dis] \stemNeutral \normalsize }
+    >>
     | e4 r b_\markup { \dynamic p \italic dolce } b
     | cis4.( dis8  e[ dis cis  b)]
     |  b[( a]  gis4) r b
@@ -110,8 +114,9 @@ violinIFirstMov =  \relative e'' {
     | fis4( gis a  fis)
     | e2 \grace {
       \override Stem   #'stroke-style = #"grace"
-      gis8 
-      \revert Stem #'stroke-style }
+      gis8
+      \revert Stem #'stroke-style
+    }
     \raiseScript  fis8.[(\f\trill e16 fis8.  gis16)]
     | e4 <b gis'> <b e> r
   }
@@ -132,25 +137,25 @@ violinIFirstMov =  \relative e'' {
     |  f16[( a f  d)]  b[( d b  g)]  f[( a f  d)]  b[( d b  g)]
     | c4 g''( e  c') ~
     |  c8.[(  b16)] d2  f,8.[(^\markup
-			      {
-				\center-align {
-				  \tiny \natural
-				  \musicglyph #"scripts.trill"
-				}
-			      } e32  f)]
+    {
+      \center-align {
+        \tiny \natural
+        \musicglyph #"scripts.trill"
+      }
+    } e32  f)]
     | e4 g2 g4 ~
-    | g 
+    | g
     << { a,2 a4 | a } \\ { g2( e4) | f } >>
     a'2 a4 ~
     | a << { b,2 ~ b4 } \\ { a2(  fis!4) } >>
     | <g b>8  g,[( b  e)]  g[( b e  g)]
-    | gis!16[( b gis  eis)]  cis[( eis cis  b)] 
+    | gis!16[( b gis  eis)]  cis[( eis cis  b)]
     gis![( b gis  eis)]  cis[( eis cis  b)]
     | a1\fp ~
 
 %%% 100
     | a
-    |  ais''!16[(\fp cis ais  fis)]  fis[( ais fis  cis)] 
+    |  ais''!16[(\fp cis ais  fis)]  fis[( ais fis  cis)]
     cis[( fis cis  ais)]  ais[( cis ais  fis)]
     | cis1\fp
     | <fis b>\fp ~
@@ -159,7 +164,7 @@ violinIFirstMov =  \relative e'' {
     | gis1\fp
     | <a e'>\fp ~
     | <a e'>
-    |  a'16[( dis a  fis)]  fis[( a fis  dis)] 
+    |  a'16[( dis a  fis)]  fis[( a fis  dis)]
     dis[( fis dis  a)]  a[( dis a  fis)]
 
 %%% 110
@@ -199,14 +204,16 @@ violinIFirstMov =  \relative e'' {
     | e4 r r2
     | r8 \grace {
       \override Stem   #'stroke-style = #"grace"
-      e'32[( d  cis)] 
-      \revert Stem #'stroke-style }
+      e'32[( d  cis)]
+      \revert Stem #'stroke-style
+    }
     d8[( \> f  e\!]  d[ c b  a)]
     |  gis8[ \grace {
       \override Stem   #'stroke-style = #"grace"
-      \cue fis'!32 
-      \revert Stem #'stroke-style }
-	     e16( dis]  e8[ fis]  gis[ a b  cis)]
+      \cue fis'!32
+      \revert Stem #'stroke-style
+    }
+    e16( dis]  e8[ fis]  gis[ a b  cis)]
     | d1 ~
     | d4 r a,2(\fp
     |  gis4) r d2\fp ~

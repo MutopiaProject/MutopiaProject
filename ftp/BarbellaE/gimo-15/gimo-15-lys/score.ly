@@ -15,10 +15,10 @@ Instrument = ""
     \context Staff = II \IMandII
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
   \header { piece = "Allegro" opus = "Gimo 15"}
@@ -30,10 +30,10 @@ Instrument = ""
     \context Staff = II \IIMandII
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 144
-    }
+  }
 
 
   \header { piece = "Andantino" }

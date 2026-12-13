@@ -39,12 +39,12 @@
 
   oddFooterMarkup = \markup \column {
     \fill-line {
-      %% put copyright only on pagenr. 1 
+      %% put copyright only on pagenr. 1
       \on-the-fly #(lambda (layout props arg)
-		     (if (and (= 1 (chain-assoc-get 'page:page-number props -1))
+                     (if (and (= 1 (chain-assoc-get 'page:page-number props -1))
                               (not (chain-assoc-get 'page:last?  props #f)))
-		         (interpret-markup layout props arg)
-		         empty-stencil))
+                         (interpret-markup layout props arg)
+                         empty-stencil))
       \fromproperty #'header:longcopyright
     }
     \fill-line {
@@ -60,7 +60,7 @@
     \fill-line {
       %% put notice on second page
       \on-the-fly #(lambda (layout props arg)
-		     (if (= 2 (chain-assoc-get 'page:page-number props -1))
+                     (if (= 2 (chain-assoc-get 'page:page-number props -1))
                          (interpret-markup layout props arg)
                          empty-stencil))
       \fill-line { \fromproperty #'header:notes }
@@ -88,7 +88,7 @@
 
   \context {
     \Score
-    \override BarNumber #'padding = #2 
+    \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     \accepts "StaffGroupNoBar"
   }
@@ -130,30 +130,34 @@
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 3.0 License }
   }
-  
-  tagline = \markup { 
+
+  tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
     \box \center-align {
-      \small \line { 
+      \small \line {
         \copyright
         \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
         \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org" 
+        Typeset using \with-url #"http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
         #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
       }
       \small \line {
         Sheet music from \with-url #"http://www.MutopiaProject.org"
-        \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 
-                \teeny .org \hspace #0.5 }
+        \line {
+          \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0
+          \teeny .org \hspace #0.5
+        }
         • \hspace #0.5 \italic Free to download, with the \italic freedom
-        to distribute, modify and perform. } 
-      
-      \teeny \line { 
-        Licensed under the Creative Commons Attributio 3.0 License, 
-        for details see: \hspace #-0.5 
-        \with-url #"http://creativecommons.org/licenses/by/3.0" 
-        http://creativecommons.org/licenses/by/3.0 }
+        to distribute, modify and perform.
+      }
+
+      \teeny \line {
+        Licensed under the Creative Commons Attributio 3.0 License,
+        for details see: \hspace #-0.5
+        \with-url #"http://creativecommons.org/licenses/by/3.0"
+        http://creativecommons.org/licenses/by/3.0
+      }
     }
   }
 }

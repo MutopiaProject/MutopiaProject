@@ -15,14 +15,14 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2007/07/30-1015"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/07/30-1015"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key f \major
   \time 3/4
 
@@ -30,26 +30,26 @@ upper = \relative c''
   {
     f8\mordent f16 g \appoggiatura g16 a8 g16 a bf a g f                   | % 1
     g8 g16 a \appoggiatura g16 f8 e16 d e8\mordent c                       | % 2
-    \appoggiatura bf8 a4 
-                         
-                         % The source has a schleifer on the d4,
-                         % which LilyPond appears not to implement.
-                         % I pieced one together from a prall and a slur.
-                         \once \override Slur #'extra-offset = #'(  0.0  . -0.50 )
-                         \grace { \hideNotes \stemDown a16^([ bf] \unHideNotes }
-                         \once \override Script #'extra-offset = #'( -3.50 . -2.70 )
-                         d4) \prall 
+    \appoggiatura bf8 a4
 
-                                    c                                      | % 3
-    bf8( 
-         \once \override Script #'padding = #1.0
-         c16\mordent d) \appoggiatura c16 bf8 a16 g a8\mordent f           | % 4
-    a8( 
-        \once \override Script #'padding = #0.5
-        bf16\mordent c) d8 d16 e \appoggiatura d8 c4                       | % 5
-    \appoggiatura c16 bf8( 
-                           \once \override Script #'padding = #1
-                           c16\mordent d) \appoggiatura c16 bf8 a16 g a8 f | % 6
+    % The source has a schleifer on the d4,
+    % which LilyPond appears not to implement.
+    % I pieced one together from a prall and a slur.
+    \once \override Slur #'extra-offset = #'(  0.0  . -0.50 )
+    \grace { \hideNotes \stemDown a16^([ bf] \unHideNotes }
+    \once \override Script #'extra-offset = #'( -3.50 . -2.70 )
+    d4) \prall
+
+    c                                      | % 3
+    bf8(
+    \once \override Script #'padding = #1.0
+    c16\mordent d) \appoggiatura c16 bf8 a16 g a8\mordent f           | % 4
+    a8(
+    \once \override Script #'padding = #0.5
+    bf16\mordent c) d8 d16 e \appoggiatura d8 c4                       | % 5
+    \appoggiatura c16 bf8(
+    \once \override Script #'padding = #1
+    c16\mordent d) \appoggiatura c16 bf8 a16 g a8 f | % 6
     f'8 f16 e d8 c bf a                                                    | % 7
     g16 bf a g \appoggiatura g8 f2                                         | % 8
   }
@@ -76,7 +76,7 @@ lower = \relative f
   \clef bass
   \key f \major
   \time 3/4
-  
+
   \repeat volta 2
   {
     f8 a c a f c'                    | % 1
@@ -106,27 +106,27 @@ lower = \relative f
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \midi   { }
 }

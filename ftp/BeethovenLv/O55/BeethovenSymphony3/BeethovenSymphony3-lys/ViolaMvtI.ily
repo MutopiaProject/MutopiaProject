@@ -9,16 +9,20 @@ violaMvtI = \relative c'
   \clef alto
   <ees g,>4-.\f r r |
   <ees g,>4-. r r |
-  \tremolos #8 {bes2.\p |
-  bes2.} |
+  \tremolos #8 {
+    bes2.\p |
+    bes2.
+  } |
   \repeat volta 2
   {
-    \tremolos #8 {bes2. |
-    bes2. |
-    \override DynamicTextSpanner #'dash-period = #-1.0
-    \crescTextCresc
-    bes2.\< |
-    bes2.} |
+    \tremolos #8 {
+      bes2. |
+      bes2. |
+      \override DynamicTextSpanner #'dash-period = #-1.0
+      \crescTextCresc
+      bes2.\< |
+      bes2.
+    } |
     bes4 r r |
     aes'2.~\sf\> |
     aes2\p g4( |
@@ -26,12 +30,16 @@ violaMvtI = \relative c'
     g8(\< bes aes g f ees) |
     \crescHairpin
     d( bes ees bes aes f) |
-    g8-.\p <g ees>-. \tremolos #8 {<g ees>2_\staccatoFour |
-    <g ees>2._\staccatoSix |
-    <g ees>2._\staccatoSix} |
-    g8 g \tremolos #8 {<bes g>2 |
-    <aes f>2. |
-    <aes f>2 } <des bes>8 <des bes> |
+    g8-.\p <g ees>-. \tremolos #8 {
+      <g ees>2_\staccatoFour |
+      <g ees>2._\staccatoSix |
+      <g ees>2._\staccatoSix
+    } |
+    g8 g \tremolos #8 {
+      <bes g>2 |
+      <aes f>2. |
+      <aes f>2
+    } <des bes>8 <des bes> |
     \tremolos #8 {<c aes>2.} |
     \crescTextCresc
     <c aes>8\< c c c ces ces |
@@ -57,9 +65,11 @@ violaMvtI = \relative c'
     ees4( g bes) |
     ees,2 g,4\sf |
     c( ees g) |
-    c,2 \tremolos #16 {des4\sf |
-    c2. |
-    c8 bes a bes c bes} |
+    c,2 \tremolos #16 {
+      des4\sf |
+      c2. |
+      c8 bes a bes c bes
+    } |
     a8-. f(\p a f a f) |
     \repeat unfold 3 {a8( f a f a f) |}
     \repeat unfold 4 {bes8( f bes f bes f) |}
@@ -87,14 +97,18 @@ violaMvtI = \relative c'
     d-. bes4 ees8-. c-. f-. |
     f bes aes aes g g |
     ges ges f f d d |
-    d16 bes bes bes \tremolos #16 {bes4 b |
-    c8 b d c f ees |
-    d f e ees d c |
-    bes c cis d c bes} |
-    a16 <c ees> <c ees> <c ees> \tremolos #16 {<c ees>2
-    <c ees>2. |
-    a8\ff e' ees d c bes |
-    a g f ees d c'} |
+    d16 bes bes bes \tremolos #16 {
+      bes4 b |
+      c8 b d c f ees |
+      d f e ees d c |
+      bes c cis d c bes
+    } |
+    a16 <c ees> <c ees> <c ees> \tremolos #16 {
+      <c ees>2
+      <c ees>2. |
+      a8\ff e' ees d c bes |
+      a g f ees d c'
+    } |
     bes4 r r |
     R2.*3 |
     r4 ees-.(\p ees-.) |
@@ -129,11 +143,13 @@ violaMvtI = \relative c'
     r8 \tremolos #16 {ees f c' ees ees,} |
     r8 \tremolos #16 {ees f a c a} |
     <bes f'>4 r r |
-    r4 r8 \tremolos #16 {ees, e f |
-    g f ees\sf g c, g' |
-    fis\sf a d, aes' g\sf bes |
-    ees, bes' a\sf c f, c' |
-    bes d} g,16 g' g g \tremolos #16 {g4} |
+    r4 r8 \tremolos #16 {
+      ees, e f |
+      g f ees\sf g c, g' |
+      fis\sf a d, aes' g\sf bes |
+      ees, bes' a\sf c f, c' |
+      bes d
+    } g,16 g' g g \tremolos #16 {g4} |
     fis4 fis-. g-. |
     r d-. ees-. |
     r e-. f-. |
@@ -170,8 +186,10 @@ violaMvtI = \relative c'
     {
       d2(\pp ces'4 |
       a2 bes4\sfp |
-      ees,8) bes'-. \tremolos #8 {bes2 |
-      bes2.} |
+      ees,8) bes'-. \tremolos #8 {
+        bes2 |
+        bes2.
+      } |
     }
     {
       d,2(\pp ces'4 |
@@ -201,15 +219,17 @@ violaMvtI = \relative c'
   b( g d' g, d' g,) |
   d'( g, b g b g) |
   b( g d' g, d' g,) |
-  c16\pp <ees c> <ees c> <ees c> \tremolos #16 {<ees c>2 |
-  <ees c>2. |
-  <ees c> |
-  \crescTextCresc
-  <ees c>\< |
-  <e cis>\p |
-  <e cis> |
-  <e cis> |
-  <e cis>2\< <f c>4} |
+  c16\pp <ees c> <ees c> <ees c> \tremolos #16 {
+    <ees c>2 |
+    <ees c>2. |
+    <ees c> |
+    \crescTextCresc
+    <ees c>\< |
+    <e cis>\p |
+    <e cis> |
+    <e cis> |
+    <e cis>2\< <f c>4
+  } |
   d2(\ff f4 | d2 a4) |
   d2( f4 | d2 a4) |
   e2( g4 | e2 a,4) |
@@ -242,8 +262,10 @@ violaMvtI = \relative c'
   r8 f,-. f-. r r4 |
   r8 ees,16( f) ees8-. r r4 |
   r8 aes16( bes) aes8-. r r4 |
-  f16\ff f' f f \tremolos #16 {f2 |
-  fes2.} |
+  f16\ff f' f f \tremolos #16 {
+    f2 |
+    fes2.
+  } |
   ees8-. ees,(\p g ees g ees) |
   \repeat unfold 3 {g( ees g ees g ees) |}
   \repeat unfold 4 {aes( ees aes ees aes ees) |}
@@ -410,10 +432,14 @@ violaMvtI = \relative c'
   r4 r bes |
   r r bes |
   R2.*6 |
-  bes16^\arco\f f' f f \tremolos #16 {f2 |
-  bes2.\ff} |
-  ees,8\fp bes \tremolos #8 {bes2 |
-  \repeat unfold 3 {bes2.} } |
+  bes16^\arco\f f' f f \tremolos #16 {
+    f2 |
+    bes2.\ff
+  } |
+  ees,8\fp bes \tremolos #8 {
+    bes2 |
+    \repeat unfold 3 {bes2.}
+  } |
   \crescTextCresc
   bes8\< g'4 g g8~ |
   g g4 g g8~ |
@@ -421,14 +447,18 @@ violaMvtI = \relative c'
   f~)\p |
   f4( e d) |
   \afterGrace e2.(\trill {d16[ e])} |
-  f8 f, \tremolos #8 {f2 |
-  \repeat unfold 3 {f2. |}
-  \repeat unfold 2 {<g e> |}
-  f\< |
-  f} |
-  f8\p <f des> \tremolos #8 {<f des>2 |
-  \repeat unfold 3 {<f des>2. |}
-  \repeat unfold 2 {<ges ees> |} }
+  f8 f, \tremolos #8 {
+    f2 |
+    \repeat unfold 3 {f2. |}
+    \repeat unfold 2 {<g e> |}
+    f\< |
+    f
+  } |
+  f8\p <f des> \tremolos #8 {
+    <f des>2 |
+    \repeat unfold 3 {<f des>2. |}
+    \repeat unfold 2 {<ges ees> |}
+  }
   <f des>8\< des4 des des8( |
   \dimTextDecresc
   ees8)\> ees4 ees ees8 |
@@ -440,17 +470,19 @@ violaMvtI = \relative c'
   aes-. d,-. f-. aes-. c-. bes-. |
   aes-.\< bes-. aes-. g-. f-. ees-. |
   d-. c-. bes-. bes'-. bes-. bes-. |
-  ees,16\f <bes g> <bes g> <bes g> \tremolos #16 {<bes g>2 |
-  <bes g>2. |
-  <bes g>2. |
-  <bes g>2 <des g,>4\sf |
-  <c aes>2. |
-  <c aes>2 <c a>4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  <des bes>2\piuF <g bes,>4 |
-  <des bes>2 <g bes,>4 |
-  <ees ces>4 <aes ces,>2 |
-  << f2. \\ {ces4 bes2} >> } |
+  ees,16\f <bes g> <bes g> <bes g> \tremolos #16 {
+    <bes g>2 |
+    <bes g>2. |
+    <bes g>2. |
+    <bes g>2 <des g,>4\sf |
+    <c aes>2. |
+    <c aes>2 <c a>4\sf |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    <des bes>2\piuF <g bes,>4 |
+    <des bes>2 <g bes,>4 |
+    <ees ces>4 <aes ces,>2 |
+    << f2. \\ {ces4 bes2} >>
+  } |
   <ees bes>8\ff ees ees ees g\sf g |
   \tremolos #8 {ees2} bes8\sf bes |
   ees ees g g bes bes |
@@ -486,13 +518,17 @@ violaMvtI = \relative c'
   g-. c4 c8-. bes-. bes-. |
   ees ees bes' bes aes aes |
   fis fis g g ees ees |
-  ees16 ees, ees ees \tremolos #16 {ees4 e |
-  f8 e g f bes aes |
-  \repeat unfold 2 {<g ees>2.} } |
+  ees16 ees, ees ees \tremolos #16 {
+    ees4 e |
+    f8 e g f bes aes |
+    \repeat unfold 2 {<g ees>2.}
+  } |
   <aes d,>4 r r |
-  \tremolos #16 {d8\< ees f ees d c |
-  bes\ff a aes g f ees |
-  d c' bes aes g f} |
+  \tremolos #16 {
+    d8\< ees f ees d c |
+    bes\ff a aes g f ees |
+    d c' bes aes g f
+  } |
   ees4 r r |
   R2.*3 |
   r4 aes-.( aes-.) |
@@ -526,10 +562,12 @@ violaMvtI = \relative c'
   r \tremolos #16 {aes bes d f aes,} |
   r \tremolos #16 {aes d f aes d,} |
   ees4 r r |
-  r4 r8 aes,16 aes \tremolos #16 {bes4 |
-  ees,8 bes' aes\sf c f, c' |
-  b\sf d g, des' c\sf ees |
-  aes, ees' d\sf f bes, f'} |
+  r4 r8 aes,16 aes \tremolos #16 {
+    bes4 |
+    ees,8 bes' aes\sf c f, c' |
+    b\sf d g, des' c\sf ees |
+    aes, ees' d\sf f bes, f'
+  } |
   ees16 g g g g c c c \tremolos #16 {c4} |
   b4-. <g g,>-.\ff <g g,>-. |
   r g,-. aes-. |
@@ -598,7 +636,7 @@ violaMvtI = \relative c'
   \crescTextCresc
   bes4\<
   \repeat unfold 6 {a-. bes,-.}
-    bes'-.\< bes,-. | bes'-. bes,-. bes'-. |
+  bes'-.\< bes,-. | bes'-. bes,-. bes'-. |
   \dimTextDecresc
   bes,-.\> bes'-. bes,-. | bes'-. bes,-. bes'-. |
   \dimHairpin
@@ -656,10 +694,11 @@ violaMvtI = \relative c'
   f4 aes2~\f |
   aes4 d,2\f |
   f2\f f4-.\f |
-  f4 \tremolos #16 {bes,2\ff |
-  \repeat unfold 3 {bes2.} } |
+  f4 \tremolos #16 {
+    bes,2\ff |
+    \repeat unfold 3 {bes2.}
+  } |
   ees4 r r |
   <ees' ees, g,> r r |
   ees,, r r | \bar "|."
 }
-

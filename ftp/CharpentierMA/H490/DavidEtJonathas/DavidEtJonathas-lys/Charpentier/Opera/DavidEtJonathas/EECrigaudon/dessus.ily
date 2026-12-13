@@ -18,4 +18,4 @@ mi''2. fad''4 |
 si' dod'' re'' mi''8 re'' |
 dod''4 si'8 la' la''4 re'' |
 sol''2 mi'' |
-re''2. 
+re''2.

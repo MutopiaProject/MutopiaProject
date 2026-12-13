@@ -394,20 +394,20 @@ violinTwoMvtIV = \relative c''
   <g bes>8 g\p r bes |
   r ees r g |
   \times 2/3 {aes16(\< bes) c-.} \times 2/3 {bes-. aes-. g-.}
-    \times 2/3 {f-. g-. aes-.} \times 2/3 {g-. f-. ees-.} |
+  \times 2/3 {f-. g-. aes-.} \times 2/3 {g-. f-. ees-.} |
   \times 2/3 {d-. ees f-.} \times 2/3 {ees-. d-. c-.}
-    \times 2/3 {bes-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
+  \times 2/3 {bes-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
   ees8\p g r bes |
   r ees r g |
   \times 2/3 {aes16(\< bes) c-.} \times 2/3 {bes-. aes-. g-.}
-    \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
+  \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
   g8~ \times 2/3 {g16 des'-. c-.} \times 2/3 {bes-. aes-. g-.} \times 2/3 {f-. ees-. des-.} |
   c16-.\p <c ees>-. <c ees>8~ <c ees>16 <c ees>-. <c ees>8~ | %The way this rhythm was notated in the source was confusing.
   <c ees>16 <des ees>-. <des ees>8~ <des ees>16 <des ees>-. <des ees>8~ |
   <des ees>16 <des ees>-. <des ees>8~ <des ees>16 <des ees>-. <des ees~>8_( |
   <c ees>16) <c ees>-. <c ees>8~ \repeat unfold 4 <c ees>16 |
   \times 2/3 {<c ees>16 c( ees) } \times 2/3 {r c(\< ees) }
-    \times 2/3 {r bes( ees) } \times 2/3 {r des( ees) } |
+  \times 2/3 {r bes( ees) } \times 2/3 {r des( ees) } |
   \repeat unfold 5 {\times 2/3 {r16 c( ees)}}
   \repeat unfold 7 {\times 2/3 {r16 ees( ges)}} |
   << {s1*0\<} {\repeat unfold 5 {\times 2/3 {r16 ees( ges)}}} >>
@@ -436,30 +436,40 @@ violinTwoMvtIV = \relative c''
   r8 c'16\pp c r8 c,16 c |
 
   %presto
-  <bes g'>32\ff g'' g g g g g g \tremolos #32 { g4 |
-  g16 f ees d ees d c bes |
-  c bes a g aes g f ees |
-  d ees f ees d bes c d |}
+  <bes g'>32\ff g'' g g g g g g \tremolos #32 {
+    g4 |
+    g16 f ees d ees d c bes |
+    c bes a g aes g f ees |
+    d ees f ees d bes c d |
+  }
   ees8 r r4 |
   R2 |
-  \tremolos #32 {ees16 bes ees g bes g ees bes |
-  d8 f16 aes d aes f d |
-  ees8 g16 bes ees bes g ees |
-  f8 aes16 d f d aes f |}
-  ees32 bes' bes bes \tremolos #32 {bes8 bes4 |
-  \repeat unfold 3 {bes bes |}
-  bes bes\sf |
-  bes\sf bes\sf |}
-  bes16 ees,32 ees \tremolos #32 {f16 g aes\sf g aes a |
-  bes\sf a bes b c\sf b c d |
-  ees c b c g aes c aes |
-  e f aes f a bes d bes |
-  b\sf c ees c g aes c aes |
-  e f aes f a bes d bes |}
-  ees16 bes,32 bes \tremolos #32 {ees16 bes ees bes g'\sf ees |
-  g ees g ees g ees bes\sf g |
-  bes g ees'\sf bes ees bes g'\sf ees |
-  g ees bes'\sf g bes g ees'\sf bes |}
+  \tremolos #32 {
+    ees16 bes ees g bes g ees bes |
+    d8 f16 aes d aes f d |
+    ees8 g16 bes ees bes g ees |
+    f8 aes16 d f d aes f |
+  }
+  ees32 bes' bes bes \tremolos #32 {
+    bes8 bes4 |
+    \repeat unfold 3 {bes bes |}
+    bes bes\sf |
+    bes\sf bes\sf |
+  }
+  bes16 ees,32 ees \tremolos #32 {
+    f16 g aes\sf g aes a |
+    bes\sf a bes b c\sf b c d |
+    ees c b c g aes c aes |
+    e f aes f a bes d bes |
+    b\sf c ees c g aes c aes |
+    e f aes f a bes d bes |
+  }
+  ees16 bes,32 bes \tremolos #32 {
+    ees16 bes ees bes g'\sf ees |
+    g ees g ees g ees bes\sf g |
+    bes g ees'\sf bes ees bes g'\sf ees |
+    g ees bes'\sf g bes g ees'\sf bes |
+  }
   \once \override Staff.DynamicText #'self-alignment-X = #LEFT
   ees32\semprePiuF g g g g g g g \repeat tremolo 8 g32 |
   g32 \repeat unfold 7 <ees ees'> \repeat tremolo 8 <ees ees'> |
@@ -476,4 +486,3 @@ violinTwoMvtIV = \relative c''
   <g bes, ees, g,>8 r r4 |
   <ees ees, g,>4 r\fermata
 }
-

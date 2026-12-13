@@ -12,4 +12,4 @@ mi' re' re'4. do'8 |
 si2. r8 re' |
 re'4 mi' fad' mi' |
 mi' re' re'4. do'8 |
-si2. 
+si2.

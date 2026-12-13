@@ -12,13 +12,13 @@ Est "-ce" qu'ai -- mer est né -- ces -- sai -- re?
 
 D'un jeu -- ne cœur c'est la plus douce af -- fai -- re.
 
-Ai -- mez, ai -- mez, il n'est de beaux ans 
+Ai -- mez, ai -- mez, il n'est de beaux ans
 que dans l'a -- mou -- reux em -- pi -- re,
 qui laisse é -- chap -- per le temps
 quel -- que fois trop tard sou -- pi -- re.
-Ai -- mez, il n'est de beaux ans 
+Ai -- mez, il n'est de beaux ans
 que dans l'a -- mou -- reux em -- pi -- re.
-Ai -- mez, ai -- mez, il n'est de beaux ans 
+Ai -- mez, ai -- mez, il n'est de beaux ans
 que dans l'a -- mou -- reux em -- pi -- re.
 
 Et qui veut "-on" me faire ai -- mer?
@@ -37,7 +37,7 @@ ou ma perte aus -- si -- tôt vous cou -- te -- ra des lar -- mes.
 
 Et le moy -- en d'ai -- mer ce qu'on ne voit ja -- mais?
 
-Pour me mon -- trer à vous je vais dans ce pa -- lais 
+Pour me mon -- trer à vous je vais dans ce pa -- lais
 pren -- dre d'un mor -- tel la fi -- gu -- re.
 
 Ah! ve -- nez donc n'im -- por -- te sous quels traits

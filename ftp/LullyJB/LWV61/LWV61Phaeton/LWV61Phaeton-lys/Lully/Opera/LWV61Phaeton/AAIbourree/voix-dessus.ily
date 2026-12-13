@@ -15,4 +15,4 @@ do''4 la' mi''4. mi''8 |
 fa''4 fa'' mi''4. fa''8 |
 re''4 re'' re'' sol'' |
 mi'' fa'' re''4. do''8 |
-do''2. 
+do''2.

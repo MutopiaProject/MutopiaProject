@@ -66,22 +66,24 @@ SgMbCornoIII = \relative c'' {
   \mark \default    % Mark B - mesure 32
 
   \override DynamicLineSpanner #'staff-padding = #2
-  <<{
-    <<{g2.c8. c16}{s4 \pp \< s s8 s16 s \bindDynamics s \mf}>>
-    c ( b a b ) \! <<{b2.}{s64 s64 \> s32 s16 s8 s4 s8 s16 s32 s \!}>>
-    <<{g2.c8. c16}{s4 \pp \< s s8 s16 s \bindDynamics s \mf}>>
-    c ( b a b ) \! <<{b2.}{s4 \> s s16 s \bindDynamics}>>
-    <<{g1 ~}{s4 \pp s \> s s8 s \!}>>
-  }
-  {
-    \override MultiMeasureRest #'stencil = ##f
-    \override MultiMeasureRest #'minimum-length = #15
-    \oneMMRNumberOff
-    R1 * 5
-    \oneMMRNumberOn
-    \revert MultiMeasureRest #'stencil
-    \revert MultiMeasureRest #'minimum-length
-  }>>
+  <<
+    {
+      <<{g2.c8. c16}{s4 \pp \< s s8 s16 s \bindDynamics s \mf}>>
+      c ( b a b ) \! <<{b2.}{s64 s64 \> s32 s16 s8 s4 s8 s16 s32 s \!}>>
+      <<{g2.c8. c16}{s4 \pp \< s s8 s16 s \bindDynamics s \mf}>>
+      c ( b a b ) \! <<{b2.}{s4 \> s s16 s \bindDynamics}>>
+      <<{g1 ~}{s4 \pp s \> s s8 s \!}>>
+    }
+    {
+      \override MultiMeasureRest #'stencil = ##f
+      \override MultiMeasureRest #'minimum-length = #15
+      \oneMMRNumberOff
+      R1 * 5
+      \oneMMRNumberOn
+      \revert MultiMeasureRest #'stencil
+      \revert MultiMeasureRest #'minimum-length
+    }
+  >>
 
   \dynamicLineSpannerStandard
   g8 r r4 r2
@@ -181,7 +183,7 @@ SgMbCornoIV = \relative c {
   \TempoII
 
   \transposition f
-  
+
   R1 * 8
 
   \oneMMRNumberOff

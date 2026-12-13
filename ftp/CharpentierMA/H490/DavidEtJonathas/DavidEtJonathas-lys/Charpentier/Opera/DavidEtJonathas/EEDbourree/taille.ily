@@ -19,4 +19,4 @@ mi' re'8 mi' dod'4 dod' |
 red'2. mi'8 re' |
 dod'2. re'8 re' |
 re'4 mi' dod'4. re'8 |
-re'2. 
+re'2.

@@ -12,4 +12,3 @@ mib'4 mib'8 mib' sib4 sib8 do' |
 re'4 \theseeMark fa'4. re'8 re' re'16 re' |
 sol4 sol8 sol do'4 do'8 do' |
 la1 |
-

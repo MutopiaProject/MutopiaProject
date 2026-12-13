@@ -4,10 +4,10 @@
 % LESSON XXVIII. Rondo in the Gipsy stile, by Dr. Haydn.
 
 \score {
-	  \new PianoStaff
-	  <<
-		    \new Staff = "upper" \LessonXXVIIIUpper 
-		    \new Staff = "lower" \LessonXXVIIILower 
-	  >>
-	  \layout { }
+  \new PianoStaff
+  <<
+    \new Staff = "upper" \LessonXXVIIIUpper
+    \new Staff = "lower" \LessonXXVIIILower
+  >>
+  \layout { }
 }

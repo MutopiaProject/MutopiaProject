@@ -20,7 +20,7 @@ ivCelloScripts =  {
 }
 
 ivCelloStaff =  \context Staff <<
-   \transpose c' f, \ivStaff
+  \transpose c' f, \ivStaff
   \ivCelloGlobal
   \ivCelloScripts
 >>
@@ -28,10 +28,10 @@ ivCelloStaff =  \context Staff <<
 \score {
   \ivCelloStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 109
-    }
+  }
 
 
   \header {
@@ -39,4 +39,3 @@ ivCelloStaff =  \context Staff <<
     opus = ""
   }
 }
-

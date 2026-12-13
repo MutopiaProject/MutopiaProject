@@ -19,7 +19,7 @@ continuoAria = \relative c
   d d,16 cis d8 e16 fis g8 fis16 g |
   a4 r8 d d e16 d |
   cis8 d16 cis b8 cis16 b a8 r |
-  r d, e fis g a 
+  r d, e fis g a
   b g e fis16 g a8 a |
   d,4 r r |
   r8 d'16 cis d8 b e d16 e |
@@ -267,4 +267,3 @@ continuoAriaFiguredBass = \figuremode
   %vivace
   r2. |
 }
-

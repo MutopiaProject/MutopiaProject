@@ -11,10 +11,10 @@ IVlnI =  \relative c'' {
 
   %page 12
   \partial 8 f8 | <bes d, f,>4 r8 d,16 es  f8[ \times 2/3 {bes16 a g]}
-     f8[ \times 2/3 {bes16 a g]} |
+  f8[ \times 2/3 {bes16 a g]} |
   %2
   f4 r8 d,16 es  f8[ \times 2/3 {bes16 a g]}
-     f8[ \times 2/3 {bes16 a g]} |
+  f8[ \times 2/3 {bes16 a g]} |
   %3
   f4 r8 f'16 fis g8. g16 f es d c |
   \times 2/3 { d16[ es f} f8] r f,16 fis g8. g16 f? es d c |
@@ -29,15 +29,15 @@ IVlnI =  \relative c'' {
   %13
   d8. f16 bes a g f es d c bes bes'8 bes |
   bes8. f16 bes a g f es d c bes bes'8 bes |
-   bes8[ r16 d,] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
+  bes8[ r16 d,] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
   %16
-   bes8[ r16 d,] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
-   bes8[ <d bes>16 <d bes>] <d bes>8 <d bes> <d bes>4 r4 |
+  bes8[ r16 d,] d16. bes32 bes16. d32  c8[ r16 g'] f es d c |
+  bes8[ <d bes>16 <d bes>] <d bes>8 <d bes> <d bes>4 r4 |
   %18
   r8 d d d d d d d | r d d d d d d d |
-   d[ d']  c[ a] \times 2/3 { bes16[ c d} d8] f, d' |
+  d[ d']  c[ a] \times 2/3 { bes16[ c d} d8] f, d' |
   %21
-   d[ d]  c[ a] \times 2/3 { bes16[ a bes} bes8] f8 d | r a' a a g g g g |
+  d[ d]  c[ a] \times 2/3 { bes16[ a bes} bes8] f8 d | r a' a a g g g g |
   f f f f f e \times 4/6 { c'16[ g f e f g]} | e8 e e e e4 r |
   %25
   f8 f f f f4 r | e8 e e e e4 r | e8 e e e f4 r | r8 a a a r bes bes bes |
@@ -46,18 +46,18 @@ IVlnI =  \relative c'' {
   a d c bes <<a4 \\ f>> r | f8 d c c <f a,>4 r |
   %34
   f8 d c c <f' c f,>4 r8 a,16 bes |
-   c8[ \times 2/3 {f16 e d]}  c8[ \times 2/3 {f16 e d]} c4 r8 e!16 g |
+  c8[ \times 2/3 {f16 e d]}  c8[ \times 2/3 {f16 e d]} c4 r8 e!16 g |
   %36
   bes a g f e d c bes bes8 a r e'!16 g |
   bes a g f e d c bes  a8[ \times 2/3 {a'16 bes c]} \times 4/6 { c[ c c c c c]} |
-   c8[ r16 c,16]  c8.[ bes32 a]  g8[ \times 2/3 {g'16 a bes]}
-    \times 4/6 { bes[ bes bes bes bes bes]} |
-   bes8[ r16 bes,16] bes8.^\trill a32 g  a8[ r16 c16] f c c a |
+  c8[ r16 c,16]  c8.[ bes32 a]  g8[ \times 2/3 {g'16 a bes]}
+  \times 4/6 { bes[ bes bes bes bes bes]} |
+  bes8[ r16 bes,16] bes8.^\trill a32 g  a8[ r16 c16] f c c a |
   %40
   a' f f c c' a a es d4. bes'8 |
   \times 4/6 { a16[ g f e d c]  a'[ a a g g g]}  f8[ \times 2/3 {a16 bes c]}
-    \times 4/6 { c[ c c c c c]} |
-   c8[ \times 2/3 {a,16 bes c]} \times 4/6 { c[ c c c c c]} c4 r4 |
+  \times 4/6 { c[ c c c c c]} |
+  c8[ \times 2/3 {a,16 bes c]} \times 4/6 { c[ c c c c c]} c4 r4 |
   %43
   r8 a a a % Note: Here the bars get out of sync by s2
   r a a a | a a g e f a a a | a a g e f4 r | r8 g g g d4 r16 d fis? a |
@@ -75,7 +75,7 @@ IVlnI =  \relative c'' {
   r es16 c d bes c a bes8 d r g |
   %59
   r es16 c d bes c a  g8[ r16 g16] f es d c | bes8^"Dolce" d d d r d d d |
-  
+
   %61 page 13
   r d d d r d d d | r d d d d d' c a |
   %63

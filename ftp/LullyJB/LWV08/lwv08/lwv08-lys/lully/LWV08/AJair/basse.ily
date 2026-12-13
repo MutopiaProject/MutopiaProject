@@ -11,4 +11,4 @@ do2 la,2 |
 re2 re,2 |
 re2 dod2 -\prall |
 re2 sol,2 |
-sol,1 
+sol,1

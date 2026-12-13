@@ -3,16 +3,20 @@
     \new StaffGroupNoBracket <<
       \new Staff <<
         \instrumentName \markup { Violons I }
-        \global \includeNotes "violon1" >>
+        \global \includeNotes "violon1"
+      >>
       \new Staff <<
         \instrumentName \markup { Violons II }
-        \global \includeNotes "violon2" >>
+        \global \includeNotes "violon2"
+      >>
       \new Staff <<
         \instrumentName \markup Haute-contres
-        \global \includeNotes "haute-contre" >>
+        \global \includeNotes "haute-contre"
+      >>
       \new Staff <<
         \instrumentName \markup Tailles
-        \global \includeNotes "taille" >>
+        \global \includeNotes "taille"
+      >>
     >>
     \new Staff \withLyrics <<
       \characterName \markup Thésée
@@ -20,7 +24,8 @@
     >> \includeLyrics "paroles"
     \new Staff <<
       \instrumentName \markup { Basse continue }
-      \global \includeNotes "basse" >>
+      \global \includeNotes "basse"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }

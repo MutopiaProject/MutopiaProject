@@ -22,4 +22,4 @@ do'2 mi'4 mi'4 |
 mi'4. fa'8 sol'4 mi'4 |
 fa'2. fa'4 |
 fa'4 sol'4 sol'4. fa'8 |
-mi'2. 
+mi'2.

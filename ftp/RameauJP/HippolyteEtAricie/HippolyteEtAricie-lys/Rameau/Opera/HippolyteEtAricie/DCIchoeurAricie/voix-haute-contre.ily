@@ -10,4 +10,4 @@ sib'2 la'4 sol' |
 fad'2 fad'8 r r4 |
 r2 sol'4. sol'8 |
 sol'2 sol'4 fad' |
-sol'2. 
+sol'2.

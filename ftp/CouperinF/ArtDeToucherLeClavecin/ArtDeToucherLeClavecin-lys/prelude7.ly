@@ -17,13 +17,13 @@ global = {
   s1*2 \bar "|."
 }
 
-forceBeamedStemLength = 
+forceBeamedStemLength =
 #(define-music-function (parser location length) (number?)
-  #{
-  \override Voice.Stem #'details #'beamed-lengths = #(list $length)
-  \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
-  \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
-  #})
+   #{
+     \override Voice.Stem #'details #'beamed-lengths = #(list $length)
+     \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
+     \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
+   #})
 
 revertBeamedStemLength = {
   \revert Voice.Stem #'details #'beamed-lengths
@@ -46,13 +46,13 @@ revertBeamedStemLength = {
         a8 -\prall \appoggiatura g8 f8 r16 r32 g32[ a32 bes32 c'32 d'32] \appoggiatura d'8 es'8.[ -\mordent \compressMusic #'(2 . 3) { es'32 f'32 g'32] } \appoggiatura g'8 f'8. -\prall g'16 |
         d'8 -\prall \appoggiatura c'8 bes8 bes'16.[ a'32 g'32 f'32 e'32 d'32] e'8 -\prall \appoggiatura d'8 c'8 c''16.[ -\mordent bes'32 a'32 g'32 f'32 e'32] |
         %% 5
-        \appoggiatura e'8 f'8 -\mordent \appoggiatura e'8 d'8 
+        \appoggiatura e'8 f'8 -\mordent \appoggiatura e'8 d'8
         d''16.[ -\mordent c''32 bes'32 a'32 g'32 f'32]
         \voiceOne e'16-\prall c'16 f'8 ~ f'8 f'16. e'32 |
         %% 6
-        \appoggiatura e'8 f'4( % TODO: ~ 
-        f'16) \mark "Mesuré, moins lent" \clef soprano a'16[ bes'16 -\mordent c''16] ~ 
-        c''16  c''8.( % TODO: ~ 
+        \appoggiatura e'8 f'4( % TODO: ~
+        f'16) \mark "Mesuré, moins lent" \clef soprano a'16[ bes'16 -\mordent c''16] ~
+        c''16  c''8.( % TODO: ~
         c''16) a'16 bes'16 -\mordent c''16 ~|
         %% 7
         c''16 c''8. ~ c''16 f'16 bes'16 a'16 \oneVoice g'16 f'16 es'16 d'16 \appoggiatura d'8 c'8 -\prall bes16 c'16 |
@@ -62,16 +62,16 @@ revertBeamedStemLength = {
         \appoggiatura f'8 g'8 -\mordent \appoggiatura f'8 es'8 \voiceOne r8 bes'8 r8 b'8 r8 b'8 |
         %% 11
         r8 d''8 r8 f'8 \clef alto r8 d'8 s8 g8 ~|
-        g4( % TODO: ~ 
+        g4( % TODO: ~
         g16) \clef soprano \voiceTwo \slurUp b'16[ c''16 ^\mordent d''16] ~ d''16 d''16 ( es''16 ) g'16 ~ g'16 g'16 as'16 g'16 ~| \slurDown
         %% 13
-        \voiceOne g'16 g'16( fis'16) a'16 ~ \oneVoice a'16 a'16 b'16 -\mordent c''16 ~ 
+        \voiceOne g'16 g'16( fis'16) a'16 ~ \oneVoice a'16 a'16 b'16 -\mordent c''16 ~
         \voiceTwo \slurUp c''16 c''16( d''16) f'16 ~ \oneVoice f'16 f'16 g'16 f'16 ~|
-        \voiceOne \slurDown f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~ 
+        \voiceOne \slurDown f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~
         bes'16 e'16 fis'16 c''16 ~ c'' ees' g' c'' ~ |
         %% 15
         c'' d' a' c'' ~ c'' bes' c'' a' bes' fis' g'8 ~ g' g'16 fis' |
-        \appoggiatura fis'8 g'4 r16 d'' ees'' f'' ~ 
+        \appoggiatura fis'8 g'4 r16 d'' ees'' f'' ~
         f'' f''( ees''8) ~ ees''16 c'' d'' ees'' ~ |
         %% 17
         ees''16 ees''( d''8) ~ d''16 bes' c'' d'' ~ d'' d''( c''8) ~ c'' c'' ~ |
@@ -80,14 +80,14 @@ revertBeamedStemLength = {
         %% 19
         aes' aes bes f' ~ f' f' g'^\mordent aes' ~ aes' aes8 aes16 ~ aes aes bes8 ~ |
         bes4( % TODO: ~
-        bes16) g' a'^\mordent bes' ~ bes' bes'8.( % TODO: ~ 
+        bes16) g' a'^\mordent bes' ~ bes' bes'8.( % TODO: ~
         bes'16) g' a'^\mordent bes' ~ |
         %% 21
         bes' bes c' g' ~ g' g' a'^\mordent bes' ~ bes' bes8 bes16 ~ bes bes c'8 ~ |
-        c'4 \oneVoice r16 f'32[( ees' d' c' bes a]) 
+        c'4 \oneVoice r16 f'32[( ees' d' c' bes a])
         bes[( c' bes a g]) r32 r16 r16 g'32[( f' ees' d' c' bes]) |
         %% 23
-        a[( bes a g f]) r32 r16 \clef soprano r16 \voiceOne f'8 g'16 
+        a[( bes a g f]) r32 r16 \clef soprano r16 \voiceOne f'8 g'16
         <ees' a'>8 <f' bes'> ~ <f' bes'> <ees' bes'>16 a' |
         \appoggiatura a'8 bes'4 bes' ~ bes'2 |
       }
@@ -113,7 +113,7 @@ revertBeamedStemLength = {
         s8 \voiceOne bes16 d' \voiceTwo s16 d''8. ~ d''8. c''16 ~ c'' c''8. ~ |
         %% 17
         c''8. bes'16 ~ bes' bes'8. ~ bes'8. bes'16 ~ bes' bes'8 bes'16 ~|
-        bes' bes' a'8 \oneVoice r16 f' g'^\mordent aes' ~ 
+        bes' bes' a'8 \oneVoice r16 f' g'^\mordent aes' ~
         \voiceTwo aes' aes' f' bes ~ bes s8. |
         %% 19
         \set tieWaitForNote = ##t
@@ -206,7 +206,7 @@ revertBeamedStemLength = {
         \oneVoice bes8 r32 c bes, a, \voiceTwo g,4
         \oneVoice c'8 r32 d c bes, \voiceTwo a,4 |
         %% 5
-        \oneVoice d'8 r32 ees d c \voiceTwo bes,4 ~ 
+        \oneVoice d'8 r32 ees d c \voiceTwo bes,4 ~
         bes,8 a,16 bes, c8 c, |
         f,2 f, |
         %% 7

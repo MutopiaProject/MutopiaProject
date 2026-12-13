@@ -119,4 +119,3 @@ fluteTwoMvtII = \relative c'''
   R2*18 |
   r4.\fermata
 }
-

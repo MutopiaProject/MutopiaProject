@@ -20,4 +20,4 @@ sol'4. la'8 sib'4 |
 la'2. |
 sol'2. |
 la'2 re'4 |
-re'2 
+re'2

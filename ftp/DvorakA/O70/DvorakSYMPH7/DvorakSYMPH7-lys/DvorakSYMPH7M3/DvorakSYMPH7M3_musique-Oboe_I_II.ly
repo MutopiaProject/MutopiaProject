@@ -112,7 +112,7 @@ SgMcOboeI = \relative c'' {
   f \fz f f \fz f f \fz f
   a r r a r r
   <<{d,,1.}{s2. -\tweak #'minimum-length #10 \> s2 s4 \!}>>
- 
+
   \bar "||"
 
   \TempoIIIMM
@@ -333,7 +333,7 @@ SgMcOboeII = \relative c''{
 
   \include "Common/Properties.ly"
 
-\cueEventType
+  \cueEventType
   \oneMMRNumberOn
 
   \TempoIII
@@ -425,7 +425,7 @@ SgMcOboeII = \relative c''{
   <<{d,1. ~}{s2. -\tweak #'minimum-length #10 \> s2 s4 \!}>>
 
   \bar "||"
- 
+
   \TempoIIIMM
 
   \key g \major
@@ -436,8 +436,10 @@ SgMcOboeII = \relative c''{
   \mark \default  % Mark A
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcClarinettoI" #DOWN {s4 * 0 -\tweak #'X-offset #2
-    ^\markup { \fontsize #-3 "Clarinetto I"} R1 * 6/4}
+  \cueDuring #"scoreSgMcClarinettoI" #DOWN {
+    s4 * 0 -\tweak #'X-offset #2
+    ^\markup { \fontsize #-3 "Clarinetto I"} R1 * 6/4
+  }
   \oneMMRNumberOn
 
   <<{g1. ~}{s4 \f -\tweak #'minimum-length #8 \> s s s s s8 s \!}>>
@@ -455,8 +457,10 @@ SgMcOboeII = \relative c''{
   R1 * 6/4 * 6
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcOboeI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2)
-    ^\markup { \fontsize #-3 "Oboe I"} R1 * 6/4 * 2}
+  \cueDuring #"scoreSgMcOboeI" #UP {
+    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    ^\markup { \fontsize #-3 "Oboe I"} R1 * 6/4 * 2
+  }
   \oneMMRNumberOn
 
   ees'1. \p (
@@ -481,8 +485,10 @@ SgMcOboeII = \relative c''{
   \mark \default  % Mark A
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMcClarinettoI" #DOWN {s4 * 0 -\tweak #'X-offset #2
-    ^\markup { \fontsize #-3 "Clarinetto I"} R1 * 6/4}
+  \cueDuring #"scoreSgMcClarinettoI" #DOWN {
+    s4 * 0 -\tweak #'X-offset #2
+    ^\markup { \fontsize #-3 "Clarinetto I"} R1 * 6/4
+  }
   \oneMMRNumberOn
 
   <<{f1. ~}{s4 \f -\tweak #'minimum-length #6 \> s s s s s8 s \!}>>
@@ -632,7 +638,7 @@ SgMcOboeII = \relative c''{
 
 voiceSgMcOboeI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Oboe" I}}
@@ -644,7 +650,7 @@ voiceSgMcOboeI = \new Voice {
 
 voiceSgMcOboeII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Oboe" II}}

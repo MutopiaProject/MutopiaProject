@@ -7,11 +7,11 @@
 % \include "expressions.ily"
 
 violaSecondMov =  \relative bf {
-    \clef "alto"
-    \key bf \major
-    \time 4/4
-    \tempo "Allegro di molto"
-    \repeat volta 2 {
+  \clef "alto"
+  \key bf \major
+  \time 4/4
+  \tempo "Allegro di molto"
+  \repeat volta 2 {
     bf8_\parenF bf8 bf8 bf8 bf8 bf8 bf8 bf8
     | % 2
     bf8 bf8 bf8 bf8 bf8 bf8 bf8 bf8 | % 3
@@ -39,10 +39,10 @@ violaSecondMov =  \relative bf {
     a4 r4 r2 | % 24
     r2 c4 bf4 | % 25
     a4 c4 f4 r4 |
-}
-\partLineBreak
-\repeat volta 2 {
-% 26
+  }
+  \partLineBreak
+  \repeat volta 2 {
+    % 26
     f,8\p f8 f8 f8 \counting "1" f8 f8 f8 f8 | % 27
     f8 f8 f8 f8 \counting "2" f8 f8 f8 f8 | % 28
     f8 f8 f8 f8 \counting "3" f8 f8 f8 f8 | % 29
@@ -85,5 +85,5 @@ violaSecondMov =  \relative bf {
     d4 r4 r2 | % 63
     r2 f4 ef4 | % 64
     d4 bf4 bf4 r4
-    }
-    }
+  }
+}

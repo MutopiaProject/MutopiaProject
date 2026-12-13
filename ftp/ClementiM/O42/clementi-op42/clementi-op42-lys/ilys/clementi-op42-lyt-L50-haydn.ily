@@ -4,14 +4,14 @@
 % LESSON L. Minuet by Haydn in C sharp minor.
 
 \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonLUpper }
-	  	  \new Staff = "lower" { \global \LessonLLower }
-	  >>
-	  \layout {
-	    \context {
-                \PianoStaff
-                \consists #Span_stem_engraver
-            }
-  	  }
+  \new PianoStaff <<
+    \new Staff = "upper" { \global \LessonLUpper }
+    \new Staff = "lower" { \global \LessonLLower }
+  >>
+  \layout {
+    \context {
+      \PianoStaff
+      \consists #Span_stem_engraver
+    }
+  }
 }

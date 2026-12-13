@@ -33,7 +33,7 @@ global = {
         cis'8 cis'8 r16 b16 cis'16 d'16 ~ d'16 d'16 cis'8 ~ cis'16 e'16 dis'8 ~|
         dis'16 dis'16 e'8 ~ e'16 e'16 d'16 -\prall cis'16 ~ cis'16 cis'16 d'8 ~ d'16 d'16 cis'16 ais16 ~|
         ais16 ais16 b8 ~ b16 \clef soprano ais'16 b'16 cis''16 \appoggiatura cis''8 \oneVoice d''8.(-\mordent \compressMusic #'(2 . 3) { cis''32 d''32 e''32  } e''8.  -\prall d''32 e''32)|
-        fis''16-4 g''16-5 fis''16-4 e''16-3 d''16-3 cis''16-2 b'16-3 a'16-2 gis'8\( -\prall -3 \appoggiatura fis'8 e'32-1 b'32 cis''32 d''32 d''8.-\prall cis''32 d''32  \)| 
+        fis''16-4 g''16-5 fis''16-4 e''16-3 d''16-3 cis''16-2 b'16-3 a'16-2 gis'8\( -\prall -3 \appoggiatura fis'8 e'32-1 b'32 cis''32 d''32 d''8.-\prall cis''32 d''32  \)|
         e''16 fis''16 e''16 d''16 cis''16 b'16 a'16 gis'16 fis'8.-\prall \compressMusic #'(2 . 3) { gis'32 fis'32 gis'32 } \voiceOne \appoggiatura gis'8 \voiceOne a'8. b'16 |
         gis'16-\prall fis'32 e'32-1 fis'32-2 gis'32-3 a'32-3 b'32-4 \appoggiatura b'8 cis''4-5 ~ cis''8. d''16 ~ d''16 cis''16-5 b'8-4 ~|
         b'8. cis''16 \appoggiatura b'8 a'4 ~ a'4-5 << { b16 d'16 ~ d'8 } { s8 a'16-5 gis'16-4 ~ } >> |
@@ -41,7 +41,7 @@ global = {
       }
       \new Voice {
         \voiceTwo s4 s8 b8 ~ b4 ~ b16 s8. |
-        s16 b16 ~ b16 b16 a16 s8. a4 s32 s128 \stemUp fis4*1/32_( s128 a4*1/32 ~ \stemDown <fis a>8.\noBeam_) ~| 
+        s16 b16 ~ b16 b16 a16 s8. a4 s32 s128 \stemUp fis4*1/32_( s128 a4*1/32 ~ \stemDown <fis a>8.\noBeam_) ~|
         <fis a>8. \compressMusic #'(2 . 3) { a32[ gis fis] } fis8.-\markup \finger "3-2"-\mordent fis16 ~ fis16 fis16 gis8 s4 |
         cis'16 ( b16 a8 )~ a4 s4 s8 a'16 cis'16 ~|
         cis'16 cis'16 b8 ~ b8. b16 ~ b16 b16 cis'8 ~ cis'8. cis'16 ~|
@@ -63,7 +63,7 @@ global = {
         s1 |
         s2. s16 e'16 dis'8 |
         s16 s32 e'32 e'8 ~ e'8. e'16 ~ e'16 e'16 fis'8 ~ fis'8. fis'16 ~|
-        fis'16 fis'16 e'8 ~ e'4 ~ e'16. gis'32-4 fis'32-3 e'32-2 d'32-3 cis'32-2 \slurUp \appoggiatura cis'8 b4 
+        fis'16 fis'16 e'8 ~ e'4 ~ e'16. gis'32-4 fis'32-3 e'32-2 d'32-3 cis'32-2 \slurUp \appoggiatura cis'8 b4
         << {s8 a'16 e'16 ~ e'4 ~ e'2 } { s4 cis'4 ~ cis'2 } >>
       }
     >>
@@ -109,7 +109,7 @@ global = {
         a,8 b,8 cis4-\markup \finger "3-5" b,2 |
         e4 e, b,2-\markup \finger "3-5" |
         e4( fis)-\mordent d( e)-\mordent |
-        a,2 e2 | 
+        a,2 e2 |
         %%
         a4( b)-\mordent \slurNeutral g( a)-\mordent |
         d2 e |

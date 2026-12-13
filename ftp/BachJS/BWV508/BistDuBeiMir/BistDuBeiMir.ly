@@ -19,12 +19,12 @@
   maintainer = "Shamim Mohamed"
   maintainerEmail = "shamim-mu@languid.org"
 
- footer = "Mutopia-2007/07/08-257"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/07/08-257"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \score {
-   \context Staff = staffA {
+  \context Staff = staffA {
     \time 3/4
     \clef treble
     \key c \major
@@ -37,7 +37,7 @@
       g4--^\markup { \italic "espressivo e legato" } \mf \< c4.( d8) \! |
       b2 \> r4 \! |
       c4( \< f,4) f4-- \! |
-      f2( \> e4) \! | 
+      f2( \> e4) \! |
 
       \mark \default r8 g8-\p b8[ \( ( g8) ] fis8[( g8)\) ] |
       d8[-( g8)-- ] b8[ \( ( g8) ] fis8[( g8)\) ] |
@@ -86,20 +86,19 @@
 
       g8[-- \< c8] e8[( c8)] b8[( c8\!)] |
       f,4-- d'4.( \< e16 f16\!) |
-      e8.[(\f d16])_\markup{ \italic "rit. al fine" } c8.[( d16)] g,8.[( b16)] | 
+      e8.[(\f d16])_\markup{ \italic "rit. al fine" } c8.[( d16)] g,8.[( b16)] |
       c2.^\fermata \bar "|."
     }
   }
   \header { piece = "Moderato" }
-  
+
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 108 4)
-      }
     }
+  }
 
 
   \layout {}
 }
-

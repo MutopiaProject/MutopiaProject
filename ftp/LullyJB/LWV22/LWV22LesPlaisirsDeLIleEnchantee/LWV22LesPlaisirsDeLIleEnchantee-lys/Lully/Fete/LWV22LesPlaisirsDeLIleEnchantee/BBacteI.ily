@@ -13,8 +13,10 @@
       \line { EURYALE, ou le prince d'Ithaque : \italic { Le sieur de La Grange } }
       \line { ARISTOMÈNE, ou le prince de Messène : \italic { Le sieur du Croisy } }
       \line { THÉOCLE, ou le prince de Pyle : \italic { Le sieur Béjart } }
-      \line { ARBATE, gouverneur du prince d'Ithaque : 
-              \italic { Le sieur de la Thorillière. } }
+      \line {
+        ARBATE, gouverneur du prince d'Ithaque :
+        \italic { Le sieur de la Thorillière. }
+      }
       \line { MORON, plaisant de la princesse : \italic { Le sieur de Molière } }
       \line { UN SUIVANT : \italic { Le sieur Prévost. } }
     }

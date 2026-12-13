@@ -8,4 +8,4 @@ fa''4 fa'' fa''8 mi'' |
 re''4 do''4. re''8 |
 mi''4 mi'' fad'' |
 sol'' sol''4. la''8 |
-fad''4 re'' 
+fad''4 re''

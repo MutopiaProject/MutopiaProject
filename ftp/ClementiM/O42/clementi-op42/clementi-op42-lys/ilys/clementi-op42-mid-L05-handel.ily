@@ -5,13 +5,15 @@
 
 % LESSON V: Dead March in Saul de Handel.
 
-\book {   \bookOutputName "clementi-op42-les05-handel-grave"
-  \score{ % LESSON V: MIDI
-	\unfoldRepeats \articulate
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVUpper
-	    \new Staff = "lower" \LessonVLower
-	  >>
+\book {
+  \bookOutputName "clementi-op42-les05-handel-grave"
+  \score{
+    % LESSON V: MIDI
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonVUpper
+      \new Staff = "lower" \LessonVLower
+    >>
     \midi { }
   }
 }

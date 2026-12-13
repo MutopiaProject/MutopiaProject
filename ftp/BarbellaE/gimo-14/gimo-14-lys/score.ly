@@ -18,10 +18,10 @@ Instrument = ""
   >>
 
   \layout {}
-  
+
   \midi {
     \tempo 4 = 80
-    }
+  }
 
 
   \header { piece = "Andante, e con espressione" opus = "Gimo 14"}
@@ -34,10 +34,10 @@ Instrument = ""
   >>
 
   \layout {}
-  
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
   \header { piece = "Allegro" }
@@ -49,12 +49,11 @@ Instrument = ""
     \context Staff = II \IIIMandII
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 144
-    }
+  }
 
 
   \header { piece = "Gavotta Allegro" }
 }
-

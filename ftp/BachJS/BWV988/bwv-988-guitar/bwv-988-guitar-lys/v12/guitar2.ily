@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitartwo = \relative c' {
- \set Staff.instrumentName = "Gtr2 "
- \repeat volta 2 {
+guitartwo = \relative c' {
+  \set Staff.instrumentName = "Gtr2 "
+  \repeat volta 2 {
     R1*3/4 | % 1
     r8 d16 [ e ] d8 [ c16 b ] a [ b c d ] | % 2
     g,16 [ c b a ] g [ fis e d ] cis8 r8 | % 3
@@ -19,16 +19,16 @@
     e16 [ fis e d ] e [ cis d e ] fis4 ~ | % 14
     fis8 [ g, a b ] cis [ e, ] | % 15
     d'4. e8 fis16 [ cis d8 ] % 16
- }        
+  }
 
- \repeat volta 2 {
+  \repeat volta 2 {
     r8 d16 [ e ] d8 [ c16 b ] a [ b c d ] | % 17
     d,4 ~ d16 [ e c d ] e [ d f8 ] | % 18
     \grace f16 e8 ~ [ e32 f e dis ] e8 [ c' ] r8 e,8 | % 19
     dis16 [ e dis cis ] dis [ e fis g ] a [ b cis dis ] | % 20
     \TUpo e2. ~ | % 21
     e8 [ e16 dis ] e8 [ e ] e [ dis16 cis ] | % 22
-    dis4 r4 \TUpb fis4 ~ | % 23 
+    dis4 r4 \TUpb fis4 ~ | % 23
     fis16 [ e dis fis ] e [ d  cis c ] b [ a  g fis ] % 24
     g8 r8 r4 r4 | % 25
     r16 a'16 [ gis fis ] gis [ f e d ] e [ d c b ] | % 26
@@ -38,5 +38,5 @@
     g4 ~ g16 [ b a g ] fis [ e d c ] | % 30
     b16 [ d g b ] d8 [ \TDno g, ~ ] g16 [ a fis8 ] | % 31
     g4 r4 r4 | % 32
- } 
+  }
 }

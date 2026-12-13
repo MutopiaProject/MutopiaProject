@@ -1,6 +1,6 @@
 
 \relative c {
-    \partial 8 a8^\scrTutti
+  \partial 8 a8^\scrTutti
   | a'8( a gis)
   | a8( a e)
   | fis8-! d-! e-!
@@ -74,7 +74,7 @@
   | e,8 r r
   | R1*3/8
   | r8 r b'^\scrTuttiCtrPar-\scrForteParCtr-\hideF
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | e8( e e)
   | e8( dis) r
   %75

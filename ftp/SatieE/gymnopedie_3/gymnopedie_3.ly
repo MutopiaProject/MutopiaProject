@@ -14,7 +14,7 @@
   % with translations from the French typed on them.  The translations
   % are all that is new (copyrighted), and are not included in this
   % file.
-  
+
   style = "Classical"
   license = "CC0-1.0"
 
@@ -23,8 +23,8 @@
   maintainerEmail = "nitfol@my-deja.com"
   lastupdated = "2000-10-25"
 
- footer = "Mutopia-2012/12/23-39"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2012/12/23-39"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 global =  {
@@ -46,8 +46,10 @@ top = \relative c''' {
   e d  c\! |
   e2.) |
   g2( \<  g4\! |
-  <<\context Voice = "othervoice" {\stemDown r4 <a, f>2 | s2.}
-    { d2. \> ~ |  d2.\! } >> |
+  <<
+    \context Voice = "othervoice" {\stemDown r4 <a, f>2 | s2.}
+    { d2. \> ~ |  d2.\! }
+  >> |
   <<  d2.) \context Voice = "othervoice" {\stemDown r4 <a f>2}>> |
 
   r4 c( f \< |
@@ -106,45 +108,45 @@ middle = \context Voice = "accomp" \relative c'' {
   \override NoteColumn   #'horizontal-shift = #1
   \stemDown
   r4 <a  e c>2\p |
- r4 <g e b>2 |
+  r4 <g e b>2 |
   r4 <a e c>2 |
- r4 <g e b>2 |
+  r4 <g e b>2 |
   r4 <a e c>2 |
- r4 <a e c>2 |
+  r4 <a e c>2 |
   r4 <g d bes>2 |
- r4 <f d a>2 |
+  r4 <f d a>2 |
   \change Staff=bass
   \stemUp
   r4 <e c a>2 |
- r4 <e b g>2 |
+  r4 <e b g>2 |
   r4 <b g d>2 |
- r4 <f' c a>2 |
+  r4 <f' c a>2 |
   r4 <b, g d>2 |
 
   r4 <f' c a>2 |
- r4 <g e b>2 |
+  r4 <g e b>2 |
   r4 <f c a>2 |
- r4 <e c a>2 |
+  r4 <e c a>2 |
   r4 <f c a>2 |
- r4 <f c a>2 |
+  r4 <f c a>2 |
   r4 <g e b>2 |
 
   \change Staff=treble
   \stemDown
   r4 <a  e c>2\pp |
   r4 <g e b>2 |
- r4 <a e c>2 |
+  r4 <a e c>2 |
   r4 <g e b>2 |
- r4 <a e c>2 |
+  r4 <a e c>2 |
   r4 <g e b>2 |
- r4 <f c a>2 |
+  r4 <f c a>2 |
 
   r4 <g  e b>2\pp |
- r4 <a e c>2 |
-  r4 <g e b>2 |
- r4 <a  e c>2\p |
   r4 <a e c>2 |
- r4 <g d bes>2 |
+  r4 <g e b>2 |
+  r4 <a  e c>2\p |
+  r4 <a e c>2 |
+  r4 <g d bes>2 |
   \change Staff=bass
   \stemUp
   r4 <f d a>2 |
@@ -253,7 +255,7 @@ bottom = \context Staff \relative c {
 
 \score {
   \context PianoStaff <<
-    \context Staff = "treble" << 
+    \context Staff = "treble" <<
       \global
       \clef treble
       \top

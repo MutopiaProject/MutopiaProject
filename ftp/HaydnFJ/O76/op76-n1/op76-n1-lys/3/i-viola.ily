@@ -160,7 +160,7 @@ violaFirstMov =  \relative g' {
     | g8 e c e' d d d8.(\trill c32 d)
 
     % 120
-    | c8 c c8.(\trill b32 c) 
+    | c8 c c8.(\trill b32 c)
     d8 d d8.(\trill c32 d)
     | c8 e, g e f8.(\trill e32 f) g8-. d-.
   }

@@ -3,34 +3,34 @@
 % Acknowledgments:
 % This typesetting was done from IMSLP item 293004 which was contributed
 % by the Gaylord Music Library at Washington University, St. Louis.
-% It remains true to Alier's plate with the exception that four typographical 
+% It remains true to Alier's plate with the exception that four typographical
 % errors have been corrected in this typesetting (see "%Alier" in comments below).
 
 \header {
- title = "CLARO DE LUNA"
- subtitle = "Adagio Sostenuto de la Sonata Op. 27 № 2 de Beethoven"
- composer = "Arr: de F. Tárrega"
- style = "Classical"
- date = "c.1885" % Beethoven d.1827, Tarrega d.1909, Alier d.1938
- source = "Madrid: Ildefonso Alier, n.d. Plate 5754" % via IMSLP293004
- mytagline = \markup{ \column { \vspace #2 \smaller \italic "Ildefonso Alier (1864-1938), Editor de Musica, Madrid.  Placa № 5754. IMSLP № 293004."} }
+  title = "CLARO DE LUNA"
+  subtitle = "Adagio Sostenuto de la Sonata Op. 27 № 2 de Beethoven"
+  composer = "Arr: de F. Tárrega"
+  style = "Classical"
+  date = "c.1885" % Beethoven d.1827, Tarrega d.1909, Alier d.1938
+  source = "Madrid: Ildefonso Alier, n.d. Plate 5754" % via IMSLP293004
+  mytagline = \markup{ \column { \vspace #2 \smaller \italic "Ildefonso Alier (1864-1938), Editor de Musica, Madrid.  Placa № 5754. IMSLP № 293004."} }
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~ 
- maintainer = "Jeffrey Olson"
- maintainerEmail = "gmail's jjocanoe"
- license = "CC0-1.0" 
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson"
+  maintainerEmail = "gmail's jjocanoe"
+  license = "CC0-1.0"
 
- mutopiacomposer = "TarregaF"
- mutopiatitle = "Claro de Luna (Beethoven's Moonlight Sonata)"
- mutopiadate = "c.1885"
- mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
- mutopiainstrument = "Guitar"
+  mutopiacomposer = "TarregaF"
+  mutopiatitle = "Claro de Luna (Beethoven's Moonlight Sonata)"
+  mutopiadate = "c.1885"
+  mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
+  mutopiainstrument = "Guitar"
 
- footer = "Mutopia-2015/12/03-2074"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/12/03-2074"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \paper{
@@ -44,8 +44,9 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup { \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } } 
+  oddFooterMarkup = \markup {
+    \column {
+      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
     }
   }
@@ -69,24 +70,24 @@ capo =
                  (cons (make-music 'TextSpanEvent 'span-direction 1)
                        (ly:music-property last-element 'articulations))))))
    #{
-       \textSpannerUp
-       \once \override TextSpanner #'font-size = #-2
-       \once \override TextSpanner #'font-shape = #'upright
-       \once \override TextSpanner #'staff-padding = #3
-       \once \override TextSpanner #'style = #'dashed-line
-       \once \override TextSpanner #'to-barline = ##f
-       \once \override TextSpanner #'bound-details =
-            #`((left
-                (text . ,#{ #(format #f "C.~d " str) #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . -1))
-	       (right
-		(text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-		(Y . 0)
-		(padding . 0.25)
-		(attach-dir . 1)))
-       $music
+     \textSpannerUp
+     \once \override TextSpanner #'font-size = #-2
+     \once \override TextSpanner #'font-shape = #'upright
+     \once \override TextSpanner #'staff-padding = #3
+     \once \override TextSpanner #'style = #'dashed-line
+     \once \override TextSpanner #'to-barline = ##f
+     \once \override TextSpanner #'bound-details =
+     #`((left
+         (text . ,#{ #(format #f "C.~d " str) #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . -1))
+        (right
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . 1)))
+     $music
    #})
 
 

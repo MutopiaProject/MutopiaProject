@@ -91,5 +91,3 @@ si4 si8 si8 si16 [ la16 ] si8 |
 do'8. si16 la8 sol8 fad8. si16 |
 sold2 r4 |
 R2.*3 |
-
-

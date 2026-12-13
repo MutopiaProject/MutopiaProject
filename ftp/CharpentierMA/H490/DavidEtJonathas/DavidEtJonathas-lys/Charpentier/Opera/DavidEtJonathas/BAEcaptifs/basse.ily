@@ -27,4 +27,4 @@ fad2 fad4 |
 sol4. fad8 mi4 |
 la2 re4 |
 sol, la,2 |
-\custosNote re4 
+\custosNote re4

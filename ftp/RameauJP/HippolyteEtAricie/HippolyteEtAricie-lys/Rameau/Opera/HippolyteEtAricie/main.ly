@@ -7,7 +7,7 @@
   notes = \markup \column {
     \line { Documents originaux :}
     \hspace #1
-    \wordwrap { 
+    \wordwrap {
       Jean-Philippe Rameau, \italic { Hippolyte et Aricie, }
       tragédie en cinq actes, livret de Simon-Joseph Pellegrin.
     }
@@ -86,7 +86,7 @@
 \includeScore "ACIpretresseChoeur"
 \markup \title \fill-line {
   \line {
-    On reprend la première gavotte 
+    On reprend la première gavotte
     page \page-refII #'ACFgavotte .
   }
 }
@@ -104,8 +104,10 @@
 \includeScore "ADEtonnerre"
 %%
 \scene "Scène V"
-\sceneDescription \markup { \smallCaps Diane, et les acteurs
-                            de la scène précédente. }
+\sceneDescription \markup {
+  \smallCaps Diane, et les acteurs
+  de la scène précédente.
+}
 \pieceToc \markup { Diane, Aricie, Hippolyte }
 \includeScore "AEAdianeAricieHippolyte"
 %%
@@ -133,7 +135,7 @@
 \includeScore "BACtisiphone"
 \pieceToc \markup { Thésée, Tisiphone }
 \includeScore "BADtheseeTisiphone"
-\pieceToc \markup { Thésée, Tisiphone : \italic { Contente-toi d’une victime. } } 
+\pieceToc \markup { Thésée, Tisiphone : \italic { Contente-toi d’une victime. } }
 \includeScore "BAEtheseeTisiphone"
 %%
 \scene "Scène II"
@@ -172,7 +174,7 @@
 %%
 \scene "Scène IV"
 \sceneDescription \markup \wordwrap-center {
-  \smallCaps Thésée, \smallCaps Tisiphone, les acteurs de le scène 
+  \smallCaps Thésée, \smallCaps Tisiphone, les acteurs de le scène
   précédente.
 }
 \pieceToc \markup { Thésée, Tisiphone }
@@ -364,7 +366,7 @@
 \includeScore "EAAaricie"
 \pieceToc \markup { Aricie : \italic { Quels doux Concerts } }
 \includeScore "EABaricie"
-%% 
+%%
 \scene "Scène II"
 \sceneDescription \markup \wordwrap-center {
   Troupe de bergers et de bergères et \smallCaps Aricie.
@@ -373,14 +375,14 @@
 \includeScore "EBAchoeur"
 \includeScore "EBBaricie"
 \includeScore "EBCaricieChoeur"
-%% 
+%%
 \scene "Scène III"
 \sceneDescription \markup \wordwrap-center {
   \smallCaps Diane seule.
 }
 \pieceToc \markup { Diane : \italic { Peuples toujours soumis à mon obéissance } }
 \includeScore "ECAdiane"
-%% 
+%%
 \scene "Scène IV"
 \sceneDescription \markup \wordwrap-center {
   \smallCaps Diane seule.

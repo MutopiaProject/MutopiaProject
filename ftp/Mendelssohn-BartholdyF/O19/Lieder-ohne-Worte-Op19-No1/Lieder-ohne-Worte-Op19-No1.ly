@@ -344,4 +344,3 @@ left =  <<
   \layout { }
   \midi { }
 }
-

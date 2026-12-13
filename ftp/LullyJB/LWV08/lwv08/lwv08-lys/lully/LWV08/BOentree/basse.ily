@@ -22,4 +22,4 @@ la4 la,4. sol,8 |
 fad,2 sol,4 |
 do4 re2 |
 sol,2. |
-sol,2 
+sol,2

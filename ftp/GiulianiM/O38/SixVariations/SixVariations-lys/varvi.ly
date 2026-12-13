@@ -34,10 +34,10 @@ upperVoice = \relative c' {
   \set Timing.measureLength = #(ly:make-moment 4 4)
   r16\f a, cis e dis e \acciaccatura gis8 fis16 e d e b e d e b e |
   cis16 e( a) gis_. \appoggiatura{fis[ gis]} fis e d cis
-    \appoggiatura{b[ cis]} b a( gis) fis_. \appoggiatura{e[ fis]} e d cis( b) |
+  \appoggiatura{b[ cis]} b a( gis) fis_. \appoggiatura{e[ fis]} e d cis( b) |
   r16 a' cis e a cis e( cis) d( b) gis e d e b e |
   cis16 e( a) gis \appoggiatura{fis[ gis]} fis e d( cis)
-    \appoggiatura{b[ cis]} b a( gis) fis \appoggiatura{e[ fis]} e d cis( b) |
+  \appoggiatura{b[ cis]} b a( gis) fis \appoggiatura{e[ fis]} e d cis( b) |
   r16 a' cis e a( e) cis e a( e) cis'( e,) e'( e,) cis'( e,) |
   r16 a, cis e a( e) cis e a( e) cis'( e,) e'( e,) cis'( e,) |
   a4 r <cis,, e a> q |
@@ -131,16 +131,16 @@ middleVoice = \relative c' {
     <<
       \new Staff = "Guitar"
       <<
-	\set Staff.midiInstrument = #"acoustic guitar (nylon)"
-	\clef "treble_8"
-	\key a \major \numericTimeSignature
-	\mergeDifferentlyHeadedOn
-	\mergeDifferentlyDottedOn
-	\context Voice = "upperVoice" \upperVoice
-	\context Voice = "lowerVoice" \lowerVoice
-	\context Voice = "middleVoice" \middleVoice
+        \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+        \clef "treble_8"
+        \key a \major \numericTimeSignature
+        \mergeDifferentlyHeadedOn
+        \mergeDifferentlyDottedOn
+        \context Voice = "upperVoice" \upperVoice
+        \context Voice = "lowerVoice" \lowerVoice
+        \context Voice = "middleVoice" \middleVoice
       >>
-%{
+      %{
       \new TabStaff = "guitar tab"
       <<
 	\clef moderntab
@@ -148,7 +148,7 @@ middleVoice = \relative c' {
 	\context TabVoice = "lowerVoice" \lowerVoice
 	\context TabVoice = "middleVoice" \middleVoice
       >>
-%}
+      %}
     >>
     \layout {
       % remove string numberings since we have developed a tablature
@@ -157,12 +157,12 @@ middleVoice = \relative c' {
     \midi {
       % don't double up if using tabs
       \context {
-	\TabStaff
-	\remove "Staff_performer"
+        \TabStaff
+        \remove "Staff_performer"
       }
       \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 110 4)
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 110 4)
       }
     }
   }

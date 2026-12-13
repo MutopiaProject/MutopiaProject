@@ -11,8 +11,8 @@ violinISecondMov =  \relative fis' {
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
-  \LowerText  fis8[(_\markup { \dynamic p \italic { con sordino } } 
-		    d fis d fis  d)]
+  \LowerText  fis8[(_\markup { \dynamic p \italic { con sordino } }
+  d fis d fis  d)]
   | g[( d g d g  d)]
   | g[( e  g) g( fis  e)]
   | d4( fis8)[ d'( cis c)]
@@ -41,9 +41,11 @@ violinISecondMov =  \relative fis' {
   | b[( a g  fis)] fis4 r
   | a8[( d cis g fis  b)]
   | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
-  | fis32[( b a g]  fis[ a g  e)] 
-  << { d4(  fis8[ e16.  d32)] }
-     \context Voice = "x" { s8 \lowerScript s8\turn s4 } >>
+  | fis32[( b a g]  fis[ a g  e)]
+  <<
+    { d4(  fis8[ e16.  d32)] }
+    \context Voice = "x" { s8 \lowerScript s8\turn s4 }
+  >>
   | d16-.  a'[( fis  d)] r  g[( e  cis)] r  fis[( d  b)]
   | r  e[( d cis]  b[ a gis  g)]  e'[( g, fis  d')]
   | r  e,[( g  b)]  b[( a g  fis)]  fis[( e a  cis,)]
@@ -60,14 +62,16 @@ violinISecondMov =  \relative fis' {
   cis[ dis eis fis]  eis[ fis eis  fis)]
   | b,4 ~  b8.[ \grace {
     \override Stem   #'stroke-style = #"grace"
-    cis32[ b ais b] 
-    \revert Stem #'stroke-style }
-		cis16] 
+    cis32[ b ais b]
+    \revert Stem #'stroke-style
+  }
+  cis16]
   d8.[ \grace {
     \override Stem   #'stroke-style = #"grace"
-    e32[ d cis d] 
-    \revert Stem #'stroke-style }
-       e16]
+    e32[ d cis d]
+    \revert Stem #'stroke-style
+  }
+  e16]
   | fis8[( a gis fis e  d)]
 
 %%% 40
@@ -115,18 +119,30 @@ violinISecondMov =  \relative fis' {
   | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
   | fis32[( b a g]  fis[ a g  e)]
   << { d4(  fis8[ e16.  d32)] } \\ { s8 \lowerScript s8\turn s4 } >>
-  | \times 2/3 {  d16[ a'( g]  fis[ e  d)] r  g[( fis]  e[ d  cis)] 
-		  r  fis[( e]  d[ cis  b)] } \noTupletNum
-  | \times 2/3 { r16  e[( d]  cis[ b  a)]  g[( fis e]  d[ cis  b)]
-		 a[( cis e]  g[ fis  d')] }
-  | \times 2/3 { r16  e,[( g]  b[ g  e)] r  d[( fis]  a[ fis  d)] 
-		 r  cis[( e]  g[ e  cis)] }
-  | \times 2/3 {  d16[( fis a]  d[ cis  d)]  d,[( fis a]
-		  d[ cis  d)]  d,[( fis a]  c[ b  c)] }
-  | \times 2/3 {  d,16[( fis a]  b[ a  b)]  d,[( fis g]  bes[ a  bes)]
-		  d,[( fis g]  a[ g  a)] }
-  | \times 2/3 {  b,!16[( d f]  gis[ f  d)]  bes[( cis! e]  g[ e  cis)]
-		  a[( cis d]  fis[ d  fis)] } \tupletNum
+  | \times 2/3 {
+    d16[ a'( g]  fis[ e  d)] r  g[( fis]  e[ d  cis)]
+    r  fis[( e]  d[ cis  b)]
+  } \noTupletNum
+  | \times 2/3 {
+    r16  e[( d]  cis[ b  a)]  g[( fis e]  d[ cis  b)]
+    a[( cis e]  g[ fis  d')]
+  }
+  | \times 2/3 {
+    r16  e,[( g]  b[ g  e)] r  d[( fis]  a[ fis  d)]
+    r  cis[( e]  g[ e  cis)]
+  }
+  | \times 2/3 {
+    d16[( fis a]  d[ cis  d)]  d,[( fis a]
+    d[ cis  d)]  d,[( fis a]  c[ b  c)]
+  }
+  | \times 2/3 {
+    d,16[( fis a]  b[ a  b)]  d,[( fis g]  bes[ a  bes)]
+    d,[( fis g]  a[ g  a)]
+  }
+  | \times 2/3 {
+    b,!16[( d f]  gis[ f  d)]  bes[( cis! e]  g[ e  cis)]
+    a[( cis d]  fis[ d  fis)]
+  } \tupletNum
   | e4(-. e-.  e)-.
   | d8 r d' r d r
   | d2 r4\fermata

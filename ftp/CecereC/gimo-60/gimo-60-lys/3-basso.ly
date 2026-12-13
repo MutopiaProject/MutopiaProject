@@ -7,10 +7,10 @@ IIIBasso =  \relative c' {
 
   \set Score.skipBars = ##t
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (3))
-    ((1 . 24) . (3 3 3))
-    ((1 . 32) . (12))
-  )))
+                                           ((1 . 8) . (3))
+                                           ((1 . 24) . (3 3 3))
+                                           ((1 . 32) . (12))
+                                           )))
 
   %1 page 19
   a8 a a | a a a | gis gis gis | a a a |
@@ -28,7 +28,7 @@ IIIBasso =  \relative c' {
   e'8 e e | e e e | dis dis dis | e gis gis | a b dis, |
   e e e |
   %59 page 25
-  gis gis gis | gis gis gis | a a a | 
+  gis gis gis | gis gis gis | a a a |
   %62 Note: Bar 62 has been inserted (was not present in the manuscript)
   ais ais ais | ais ais ais | b b b |
   dis, dis dis | e e e | a b a | g g g | fis e dis | b dis dis |

@@ -96,7 +96,7 @@ violinIFourthMov =  \relative f'' {
   | f c f c f4 f8( bes)
   | des( bes a c) bes4-! bes,8( ges')
   | f( bes, a es') des4-! d-!
-  | es( f ges) ges-! 
+  | es( f ges) ges-!
   | a,,2.\fz a'8( bes)
   | c4-. c8( des) es4-. es8( f)
   | ges2.\fz es8(\p f)
@@ -167,7 +167,7 @@ violinIFourthMov =  \relative f'' {
   | bes!4-! r r8 d( e fis)
   | g( fis g a) bes( c, d e)
   | f!( e f g) as4 d,-!\f
-  | es!-! f-! g-! b,-! 
+  | es!-! f-! g-! b,-!
   | c-! d-! es8-! g( f es
   | d)es( d c bes)g'( f es
   | d) es( d c bes) g'( f es
@@ -216,7 +216,7 @@ violinIFourthMov =  \relative f'' {
   | d( es d c) bes-. bes'-.\ff a-. g-.
   | f-. g-. f-. es-. d-. bes'-. a-. g-.
   | f-. g-. f-. es-. d d' c bes
-  | a bes a g f g f es 
+  | a bes a g f g f es
   | d es d c bes c bes a
   | g as g f es f es d
   | c1

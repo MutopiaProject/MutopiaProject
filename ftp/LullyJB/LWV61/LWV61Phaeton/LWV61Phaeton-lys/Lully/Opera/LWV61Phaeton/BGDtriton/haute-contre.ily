@@ -63,4 +63,4 @@ mi'2 sold'4 si' |
 la'2 la'4 la' |
 la'2 la'4 si' |
 sold' la' %{ sol'4. %} sold'4. la'8 |
-la'1 
+la'1

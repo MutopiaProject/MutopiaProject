@@ -18,4 +18,4 @@ do''2. re''8 mib'' |
 re''4 do'' sib' la' |
 re'' mi''8 fad'' sol''4 sol' |
 re' do'' sib' la' |
-sol'2. 
+sol'2.

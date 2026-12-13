@@ -5,46 +5,69 @@
       r4 r8 <la'' fad'' re''> <re''' la'' re''>4 <la'' fad'' re''> |
       <si'' re'' si'> <la'' dod'' mi''>8 <sol'' dod'' mi''> <fad'' re''> <re'' si''> << sol''4 \\ { <dod'' mi''>8 <si' re''> } >> |
       <sol'' mi'' la'>4 <fad'' la' re''> << { mi''4. re''8 } \\ { <la' re''>4 <mi' dod''> } >> |
-      << { re''4 la'' re''' la'' |
-           si'' la''8 sol'' fad''4 mi'' |
-           la'' mi'' fad'' mi''8 re'' |
-           dod'' mi'' la'' mi'' fad'' mi''16 re'' dod''8 si'16 dod'' |
-           re''8 mi'' fad'' sol'' la'' la' si' la'16 si' |
-           dod''4 re''2 dod''4 | } \\
-         { s8 la' re'' la' si' la'16 sol' fad'8 mi'16 fad' |
-           sol'8 si' dod'' si'16 dod'' re''8 re' la' mi' |
-           fad' mi'16 re' dod'8 si16 dod' re'8 fad' sold' fad'16 sold' |
-           la'4 dod''8. si'16 la'4. sol'!8 |
-           fad'4. mi''8 re''4 sol'8 fad' |
-           mi'4 la' sol'4. sol'8 |
-         } >>
+      <<
+        {
+          re''4 la'' re''' la'' |
+          si'' la''8 sol'' fad''4 mi'' |
+          la'' mi'' fad'' mi''8 re'' |
+          dod'' mi'' la'' mi'' fad'' mi''16 re'' dod''8 si'16 dod'' |
+          re''8 mi'' fad'' sol'' la'' la' si' la'16 si' |
+          dod''4 re''2 dod''4 |
+        } \\
+        {
+          s8 la' re'' la' si' la'16 sol' fad'8 mi'16 fad' |
+          sol'8 si' dod'' si'16 dod'' re''8 re' la' mi' |
+          fad' mi'16 re' dod'8 si16 dod' re'8 fad' sold' fad'16 sold' |
+          la'4 dod''8. si'16 la'4. sol'!8 |
+          fad'4. mi''8 re''4 sol'8 fad' |
+          mi'4 la' sol'4. sol'8 |
+        }
+      >>
 
-      
+
       <re'' fad'>4 la' re'' la' |
       si' la'8 sol' << { r8 la' re'' la' } \\ fad'2 >> |
-      << { si'8 la'16 sol' fad'8 mi'16 fad' sol'8 la' si' do'' |
-           re''4 sol''2 fad''4 |
-           mi'' r r2 | } \\
-         { re'4. do'8 si4. la'8 |
-           sol'4. mi''8 la'4 \change Staff = "down" \voiceOne re'4 ~ |
-           re'4 \change Staff = "up" \voiceTwo dod'8 si dod' re' mi' la | } >>
+      <<
+        {
+          si'8 la'16 sol' fad'8 mi'16 fad' sol'8 la' si' do'' |
+          re''4 sol''2 fad''4 |
+          mi'' r r2 |
+        } \\
+        {
+          re'4. do'8 si4. la'8 |
+          sol'4. mi''8 la'4 \change Staff = "down" \voiceOne re'4 ~ |
+          re'4 \change Staff = "up" \voiceTwo dod'8 si dod' re' mi' la |
+        }
+      >>
       r8 si' mi'' si' dod'' si'16 la' sold'8 fad'16 sold' |
-      la'8 si' dod'' re'' mi''4 << { dod''8 si' |
-                                     la'2 <la' fad'>4 si' | } \\
-                                   { mi'4 |
-                                     dod' mi' fad' mi'8 re' } >>
+      la'8 si' dod'' re'' mi''4 <<
+        {
+          dod''8 si' |
+          la'2 <la' fad'>4 si' |
+        } \\
+        {
+          mi'4 |
+          dod' mi' fad' mi'8 re'
+        }
+      >>
       <mi' dod'>4 re' ~ re' dod'8 re' |
       << { mi'4. mi'8 } \\ { r8 si mi' si } >> <dod' mi'> \change Staff = "down" \voiceOne si16 la sold8 fad16 sold |
       la8 fad si la \change Staff = "up" \oneVoice si'8\rest mi' la' mi' |
       fad' mi'16 re' dod'8 si16 dod' re'8 dod' si mi' |
       r8 mi''8[ la'' mi''] << { fad'' mi''16 re'' dod''8 si'16 dod'' } \\ { la'4. sol'8 } >>|
       re''8 mi'' fad'' sol'' la'' la'16 si' do''8 re''16 do'' |
-      << { si'4 mi''8 re'' dod''4 fad''8 mi'' |
-           re'' mi''16 fad'' sol''4 ~ sol''8 fad''16 mi'' fad''8 mi''16 re'' |
-           dod''8 re'' mi''4 la'8 si'16 la' sol'8 fad' | } \\
-         { re'8 mi'16 fad' sol'8 fad' mi' fad'16 sol' la'8 sol' |
-           fad'4 mi''8 re'' la'2 |
-           la'4. sol'8 fad' sol'16 fad' mi'8 re' } >>
+      <<
+        {
+          si'4 mi''8 re'' dod''4 fad''8 mi'' |
+          re'' mi''16 fad'' sol''4 ~ sol''8 fad''16 mi'' fad''8 mi''16 re'' |
+          dod''8 re'' mi''4 la'8 si'16 la' sol'8 fad' |
+        } \\
+        {
+          re'8 mi'16 fad' sol'8 fad' mi' fad'16 sol' la'8 sol' |
+          fad'4 mi''8 re'' la'2 |
+          la'4. sol'8 fad' sol'16 fad' mi'8 re'
+        }
+      >>
       <mi' dod'>8 <mi' dod'> <mi' dod' la> mi' fad' << { s8 la'4 } \\ { la'8[ la' <mi' sol'>8] } >> |
       << { re''4 la' si' la'8 sol' } \\ { <fad' re'>4. dod'8 re'8 sol'16 fad' mi'8 re'16 mi' } >>|
       <la fad'>4 <mi' la>8 <fad' la> <sol' re' si>4 <la' fad' re'> |

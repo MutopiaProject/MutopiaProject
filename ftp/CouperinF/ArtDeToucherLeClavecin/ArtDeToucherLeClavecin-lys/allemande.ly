@@ -10,7 +10,7 @@ global = {
   \repeat volta 2 {
     s16*11 s1*2 \noPageBreak
     s1*2 \noPageBreak
-    s1*2 s16*5 
+    s1*2 s16*5
   }
 }
 
@@ -18,9 +18,12 @@ global = {
   \context PianoStaff <<
     \new Staff <<
       \global
-      { s16*11^\markup { \null \translate #'(-4 . 2) \italic Légèrement }
-        s1*5 s16*5 s4_\markup \italic \large "Reprise" }
-      { \clef treble
+      {
+        s16*11^\markup { \null \translate #'(-4 . 2) \italic Légèrement }
+        s1*5 s16*5 s4_\markup \italic \large "Reprise"
+      }
+      {
+        \clef treble
         a'16 b' cis'' d'' a' f' a' d' f'' e'' d'' |
         cis''8-\prall a' r16 e'' a'' cis'' d'' g'' f'' g'' e'' a'' g'' a'' |
         f''8-\prall d'' r16 a' bes' a' g' bes' f' bes' e' d'' c'' bes' |
@@ -39,7 +42,8 @@ global = {
     >>
     \new Staff <<
       \global
-      { \clef bass
+      {
+        \clef bass
         r16 r8 r4 r16 d f g |
         a e cis e a,8 a b d'( cis')-\prall a |
         d'16 a f a d8 d' e' d' c' c |
@@ -53,7 +57,7 @@ global = {
         d8 c bes, g, a,16 a g a f a f a |
         cis e a e c8 a bes,16 d g b, a, g fis d |
         g, d g f e d cis b, a,8 f, g, a, |
-        d4-\prall ~ <d d,>16 
+        d4-\prall ~ <d d,>16
       }
     >>
   >>
@@ -63,7 +67,7 @@ global = {
     breakbefore = ##t
   }
   \layout {
-  %%  indent = 3.0\cm 
+    %%  indent = 3.0\cm
   }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) } }
 }

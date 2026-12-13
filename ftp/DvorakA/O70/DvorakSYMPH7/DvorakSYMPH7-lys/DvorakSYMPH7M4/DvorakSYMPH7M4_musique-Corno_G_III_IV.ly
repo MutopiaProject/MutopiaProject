@@ -468,8 +468,8 @@ SgMdCornoIV = \relative c {
   r4 c' \p %{(%} b2
   c4 %{)%} r r2
   r4 c %{(%} b2
-  c4 \! %{)%} r \once \override NoteColumn #'force-hshift = #1.1 \once \override Slur #'positions = #'(0 . -5) d,2-^ 
-    -\tweak #'X-offset #-3.5 \f (
+  c4 \! %{)%} r \once \override NoteColumn #'force-hshift = #1.1 \once \override Slur #'positions = #'(0 . -5) d,2-^
+  -\tweak #'X-offset #-3.5 \f (
   d,1 )
   r2 d-> -\tweak #'X-offset #-4 \fz ~
   d2. r4
@@ -706,4 +706,3 @@ voiceSgMdCornoIIIAIV = \new Voice {
   \clef treble
   \partcombine \SgMdCornoIII \SgMdCornoIV
 }
-

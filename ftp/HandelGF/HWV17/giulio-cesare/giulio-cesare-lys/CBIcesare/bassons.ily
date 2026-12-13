@@ -1,7 +1,7 @@
- << {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
- << {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
- << {b8. c'16 d'8 c' b a g d'} \\ {g8. a16 b8 a g fis g b} >> |
- << {d'8 c' c' b a4} \\ {b8 a a g d4} >> r4 |
+<< {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
+<< {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
+<< {b8. c'16 d'8 c' b a g d'} \\ {g8. a16 b8 a g fis g b} >> |
+<< {d'8 c' c' b a4} \\ {b8 a a g d4} >> r4 |
 %%5
 R1 |
 R1 |
@@ -43,9 +43,9 @@ s1*4/4 |
 s1*4/4 |
 s1*4/4 |
 s1*4/4 |
- << {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
+<< {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
 %%40
- << {b8. c'16 d'8 c' b a g fis} \\ {g8. a16 b8 a g d b, d} >> |
+<< {b8. c'16 d'8 c' b a g fis} \\ {g8. a16 b8 a g d b, d} >> |
 g4 g, s2 |
 s1*4/4 |
 s1*4/4 |
@@ -81,9 +81,9 @@ s1*4/4 |
 s1*4/4 |
 s1*4/4 |
 %%70
- << {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
- << {b8. c'16 d'8 c' b a g d'} \\ {g8. a16 b8 a g fis g b} >> |
- << {d'8 c' c' b a4} \\ {b8 a a g fis4} >> r8 b |
+<< {b8. c'16 d'8 c' b a g a} \\ {g8. a16 b8 a g d b, d} >> |
+<< {b8. c'16 d'8 c' b a g d'} \\ {g8. a16 b8 a g fis g b} >> |
+<< {d'8 c' c' b a4} \\ {b8 a a g fis4} >> r8 b |
 c' b a g s2 |
 s1*4/4 |
 %%75

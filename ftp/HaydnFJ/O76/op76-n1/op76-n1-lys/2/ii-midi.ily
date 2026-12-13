@@ -1,7 +1,5 @@
 \version "2.18.0"
 
-  \midi {
-    \tempo 4 = 48
-    }
-
-
+\midi {
+  \tempo 4 = 48
+}

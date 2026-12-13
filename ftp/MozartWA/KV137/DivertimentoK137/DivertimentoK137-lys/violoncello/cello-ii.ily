@@ -7,11 +7,11 @@
 %\include "expressions.ily"
 
 celloSecondMov =  \relative bf, {
-    \clef "bass"
-    \key bf \major
-    \time 4/4
-    \tempo "Allegro di molto"
-    \repeat volta 2 {
+  \clef "bass"
+  \key bf \major
+  \time 4/4
+  \tempo "Allegro di molto"
+  \repeat volta 2 {
     bf8_\parenF bf8 bf8 bf8 bf8 bf8 bf8 bf8
     | % 2
     bf8 bf8 bf8 bf8 bf8 bf8 bf8 bf8 | % 3
@@ -38,9 +38,9 @@ celloSecondMov =  \relative bf, {
     f4 r4 r2 | % 24
     r2 c'4 c,4 | % 25
     f4 f4 f4 r4 |
-}
-\partLineBreak
-\repeat volta 2 {
+  }
+  \partLineBreak
+  \repeat volta 2 {
     % 26
     f'4 \p r4 r2 | % 27
     f,4 r4 r2 | % 28
@@ -81,6 +81,5 @@ celloSecondMov =  \relative bf, {
     bf4 r4 r2 | % 63
     r2 f'4 f,4 | % 64
     bf4 bf4 bf4 r4
-    }
+  }
 }
-

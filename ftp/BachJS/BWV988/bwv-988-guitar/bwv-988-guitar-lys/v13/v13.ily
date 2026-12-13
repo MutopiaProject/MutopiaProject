@@ -11,30 +11,30 @@ global = {
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Hajo Delzelski" }
-    \include "../mutopia-header.ily"
-    \paper {
-        print-first-page-number = ##t
-        ragged-bottom = ##f
-	top-system-spacing.basic-distance = #11
-    }
+  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    ragged-bottom = ##f
+    top-system-spacing.basic-distance = #11
+  }
 
-    \header {
-	title = "Variation 13"
+  \header {
+    title = "Variation 13"
 
-    }
+  }
 
-    \tocItem \markup { Variation 13 }
+  \tocItem \markup { Variation 13 }
 
-    \score {
-	\new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
-	<<
-	\new Staff << \global \guitarone >>
-	\new Staff << \global \guitartwo >>
-	\new Staff << \global \guitarthree >>
-	>>
+  \score {
+    \new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
+    <<
+      \new Staff << \global \guitarone >>
+      \new Staff << \global \guitartwo >>
+      \new Staff << \global \guitarthree >>
+    >>
 
-	\layout { }
-	\midi { \tempo 4 = 49 }
-     }
- }
+    \layout { }
+    \midi { \tempo 4 = 49 }
+  }
+}

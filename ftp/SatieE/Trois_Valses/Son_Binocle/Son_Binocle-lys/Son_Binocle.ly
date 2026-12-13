@@ -22,9 +22,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/06/22-2020"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/22-2020"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % ------------------------------
@@ -42,7 +42,7 @@
     \line { \hspace #32 Nos vieilles moeurs intèrdisaient au jeune homme }
     \line { \hspace #30 pubère de se montrer nu dans le bain, et la pudeur }
     \line { \hspace #30 jetait ainsi de profondes racines dans les ames. }
-    \line { \hspace #28 "(CICERON: \"De la République\" traduction Victor POUPIN)." } 
+    \line { \hspace #28 "(CICERON: \"De la République\" traduction Victor POUPIN)." }
     \line { \null }
   }
 }
@@ -52,16 +52,16 @@
 % -------------------
 
 forceHShift = \once \override NoteColumn.force-hshift = 0.25
-tweakPliez = \once \override TextScript.extra-offset = #'(0 . -5.1) 
-tweakP = \once \override DynamicText.extra-offset = #'(-1.5 . -6) 
+tweakPliez = \once \override TextScript.extra-offset = #'(0 . -5.1)
+tweakP = \once \override DynamicText.extra-offset = #'(-1.5 . -6)
 tweakPTwo = \once \override DynamicText.extra-offset = #'(-1 . -5)
 tweakPp = \once \override DynamicText.extra-offset = #'(0 . -5)
 tweakAmi = \once \override TextScript.extra-offset = #'(0 . 0)
 tweakRal = \once \override TextScript.extra-offset = #'(-1 . -4)
 shapeOne = { \shape #'((0 . 0) (0 . 1) (0 . 4) (0 . 4)) Slur }
 shapeTwo = \shapeTieColumn #' (
-             (( (2 . 0.25) (1.25 . 0.5) (0.5 . 0.5) (0 . 0.25) ))
-           )
+                                (( (2 . 0.25) (1.25 . 0.5) (0.5 . 0.5) (0 . 0.25) ))
+                                )
 
 % --- Text
 nettoie = \markup { \upright "Il le nettoie tous les jours." }
@@ -94,7 +94,7 @@ highVoice = \relative {
   b4 c d |
   b4 c d |
   b2 b4 |
-  
+
   \barNumberCheck 9
   e2 b4 ~ |
   b2 a4 |
@@ -104,7 +104,7 @@ highVoice = \relative {
   gs4 b2 |
   gs4 b2 |
   gs4 b2 |
-  
+
   \barNumberCheck 17
   c4 a bf |
   c4 d e |
@@ -114,7 +114,7 @@ highVoice = \relative {
   e2 cs4 |
   e2 cs4 |
   e2 ) r4 |
-  
+
   \barNumberCheck 25
   r4 r e ( |
   d4 g e |
@@ -138,23 +138,27 @@ upperMiddle = \relative {
   c4 <d g>2 |
   g,4 <d' fs>2 |
   c4 <d g>2 |
-  
+
   \barNumberCheck 9
   s2. * 8 |
-  
+
   \barNumberCheck 17
   s2. * 8 |
-  
+
   \barNumberCheck 25
   s2. * 4 |
   g,4 <d' fs>2 |
   c4 <d g>2 |
   g,4 <d' fs>2 |
   c4 <d g>2 |
-  \tag #'written { <fs'~ a~ cs^~ fs^~>2. \shapeTwo |
-                   q2 s4 | }
-  \tag #'played { <fs' a cs fs>2. ~ |
-                  q2 s4 | }
+  \tag #'written {
+    <fs'~ a~ cs^~ fs^~>2. \shapeTwo |
+    q2 s4 |
+  }
+  \tag #'played {
+    <fs' a cs fs>2. ~ |
+    q2 s4 |
+  }
 }
 
 lowerMiddle = \relative {
@@ -164,7 +168,7 @@ lowerMiddle = \relative {
 lowVoice = \relative {
   \partial 4 s4
   s2. * 8 |
-  
+
   \barNumberCheck 9
   e4 <b' ds>2 |
   a4 <b e>2 |
@@ -174,7 +178,7 @@ lowVoice = \relative {
   a4 <b e>2 |
   e,4 <b' ds>2 |
   a4 <b e>2 |
-  
+
   \barNumberCheck 17
   f?4 <c' e>2 |
   bf4 <c f>2 |
@@ -184,7 +188,7 @@ lowVoice = \relative {
   d4 <e a>2 |
   a,4 <e' gs>2 |
   d4 <e a>2 |
-  
+
   \barNumberCheck 25
   f,?4 <c'? e>2 |
   bf4 <c f>2 |
@@ -197,25 +201,25 @@ lowVoice = \relative {
 % --- Dynamics, text, and musical terms
 
 dynamicsHigh = {
-  \partial 4 \tweakP s4 \p 
+  \partial 4 \tweakP s4 \p
   s2. |
   \tweakPliez s2. -\pliez |
   s2. * 6 |
-  
+
   \barNumberCheck 9
   s2. -\binocole |
   s2. * 7 |
-  
+
   \barNumberCheck 17
   s2. -\dame |
   s2. * 3 |
   s4 s -\beaux s |
   s2. * 3 |
-  
+
   \barNumberCheck 25
-  \tweakAmi s2 -\ami \tweakPp s4 \pp 
+  \tweakAmi s2 -\ami \tweakPp s4 \pp
   s2. * 2 |
-  s2 \tweakPTwo s4 \p 
+  s2 \tweakPTwo s4 \p
   s2. * 2 |
   \tweakRal s2. -\ral
   s2. |
@@ -227,17 +231,17 @@ dynamics = {
   \partial 4 s4 |
   s4 s -\nettoie s |
   s2. * 7 |
-  
+
   \barNumberCheck 9
   s2. -\changez |
   s2. * 7 |
-  
+
   \barNumberCheck 17
   s2. -\pale |
   s2. * 4 |
   s2. -\creux |
   s2. * 2 |
-  
+
   \barNumberCheck 25
   s2. * 4 |
   s4 s -\etui s |
@@ -278,7 +282,7 @@ lower = {
   markup-system-spacing.basic-distance = #6      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
   last-bottom-spacing.basic-distance = #11       %-pads music from copyright block
-  
+
   % --- Set these to false after all editing is finished
   ragged-bottom = ##f
   ragged-last-bottom = ##f
@@ -293,7 +297,7 @@ lower = {
     \new Dynamics { \global \dynamics }
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -304,7 +308,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -317,7 +321,7 @@ lower = {
       \new Staff = "lower" \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 120
   }
 }

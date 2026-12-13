@@ -82,7 +82,7 @@ celloThirdMov =  \relative es' {
   | as g-. f ~
   | f es-. bes-.
   | g-. es-. c8( es)
-  | g2 as8( c) 
+  | g2 as8( c)
   | es2 b'4
   | c( a bes!)
   | g-. es-. r

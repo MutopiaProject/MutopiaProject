@@ -2,7 +2,7 @@ Ly -- cas vient à nous.
 
 Son vi -- sa -- ge nous mar -- "que u" -- ne vi -- ve dou -- leur.
 
-Ah, prin -- ces -- ses, 
+Ah, prin -- ces -- ses,
 
 de quel mal -- heur ce sou -- pir est -- il le pré -- sa -- ge?
 
@@ -22,7 +22,7 @@ mais mal -- gré lui le grand prêtre a par -- lé
 ah pour -- quoi n'a -- t'il pu se tai -- re
 voi -- ci ce qu'il a ré -- vé -- lé
 et l'ar -- rêt qui nous dé -- ses -- pè -- re
-Vous al -- lez voir au -- gmen -- ter les mal -- heurs 
+Vous al -- lez voir au -- gmen -- ter les mal -- heurs
 qui vous ont coû -- té tant de pleurs
 si Psy -- ché sur le mont pour ex -- pi -- er son cri -- me
 n'at -- tend que le ser -- pent la pren -- ne pour vic -- ti -- me
@@ -30,11 +30,11 @@ n'at -- tend que le ser -- pent la pren -- ne pour vic -- ti -- me
 Et Psy -- ché ne sait rien de ce fu -- neste ar -- rêt
 
 Pour se ren -- dre Ve -- nus pro -- pi -- ce
-el -- le croit n'a -- voir in -- té -- rêt 
-qu'à ve -- nir en ces lieux 
+el -- le croit n'a -- voir in -- té -- rêt
+qu'à ve -- nir en ces lieux
 of -- frir un sa -- cri -- fi -- ce
 
-Voi -- là l'ef -- fet de ce nom de Ve -- nus 
+Voi -- là l'ef -- fet de ce nom de Ve -- nus
 on trai -- tait Psy -- ché d'im -- mor -- tel -- le
 
 C'est de là que nos maux et les siens sont ve -- nus

@@ -7,9 +7,9 @@
       \timpaniNotes
     }
   >>
-  
+
   \header {
-       instrument = "Tampani in A und D"
+    instrument = "Tampani in A und D"
   }
 
 }

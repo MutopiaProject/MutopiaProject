@@ -11,10 +11,10 @@ IIIVlnII =  \relative c''' {
   % beams can start anywhere
   % separate triplet beams by default
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (3))
-    ((1 . 24) . (3 3 3))
-    ((1 . 32) . (12))
-  )))
+                                           ((1 . 8) . (3))
+                                           ((1 . 24) . (3 3 3))
+                                           ((1 . 32) . (12))
+                                           )))
 
   %1 page 19
   \times 2/3 {a16 e d} cis8 cis |
@@ -38,7 +38,7 @@ IIIVlnII =  \relative c''' {
   %21
   \grace e8 d4. |
   e8 d16 cis b a |
-  \times 2/3 {d16 cis b cis b a gis a b} | 
+  \times 2/3 {d16 cis b cis b a gis a b} |
   %24
   a4 a,8 |
   a a a |
@@ -105,7 +105,7 @@ IIIVlnII =  \relative c''' {
   a4 r8 |
   %91 page 28
   a e dis |
-  e gis gis | 
+  e gis gis |
   a a a |
   gis gis gis |
   a a a |

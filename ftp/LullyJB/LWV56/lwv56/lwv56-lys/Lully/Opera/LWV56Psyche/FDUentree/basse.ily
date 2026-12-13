@@ -16,4 +16,4 @@ sib,2 la,4 re4 |
 sol,2 sol2 |
 la4 re4 la,2 |
 re2. |
-re1 r8 
+re1 r8

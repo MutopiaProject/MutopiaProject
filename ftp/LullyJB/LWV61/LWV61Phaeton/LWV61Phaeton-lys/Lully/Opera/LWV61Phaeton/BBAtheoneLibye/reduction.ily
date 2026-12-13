@@ -6,7 +6,7 @@ do''8 do'' mib''8. mib''16 mib''8 re'' |
 re'' re'' re'' re''16 mib'' do''8. do''16 do''8 re'' |
 si'4 \libyeMark r16 sol' sol' sol' do''8. do''16 do''8 si' |
 do''2 r |
-R1.*3 R1 R1. R1 R1. R1 R1. R1*3  R1. R1 
+R1.*3 R1 R1. R1 R1. R1 R1. R1*3  R1. R1
 r4 \libyeMark do''8 do'' dod''4 dod''8 dod'' |
 re''4 re''8 re'' mi''4 mi''8 mi'' |
 fa''4 r sib'8 sib' |

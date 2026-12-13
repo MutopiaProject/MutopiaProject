@@ -13,12 +13,14 @@ hornImL = \relative c'' {
   a\< a | a1\f\>~ | a8\! \partcombineAutomatic r r4 r2
   R1*15
   \barNumberCheck#OnemL
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN gs {
-      s2 s2^\markup\tiny"flute 8va"
-    }
-    \transposedCueDuring "flute1mL" #UP gs s1
-  } R1*2 >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN gs {
+        s2 s2^\markup\tiny"flute 8va"
+      }
+      \transposedCueDuring "flute1mL" #UP gs s1
+    } R1*2
+  >>
   \partcombineApart r2 cs2\p\< | d\fz\< b | e->\ff e~ |
   e\>~ e8\pp \partcombineUnisono r r4 | \partcombineAutomatic
   R1*7 R2
@@ -39,16 +41,20 @@ hornImL = \relative c'' {
   R1*3
   \barNumberCheck#FivemL
   R1*6
-  << \fermataSection
-  R1*5 >>
-  << \tag#'part {
-    \trCueWhile "violin1mL" "violin" #UP gs' { s2*3 }
-    \trCueWhile "oboe1mL" "oboe" #UP gs' { s2 }
-    \trCueWhile "clarinet1mL" "clarinet" #UP gs' { s2 }
-  } {
-    R1*2
-    r2
-  } >>
+  <<
+    \fermataSection
+    R1*5
+  >>
+  <<
+    \tag#'part {
+      \trCueWhile "violin1mL" "violin" #UP gs' { s2*3 }
+      \trCueWhile "oboe1mL" "oboe" #UP gs' { s2 }
+      \trCueWhile "clarinet1mL" "clarinet" #UP gs' { s2 }
+    } {
+      R1*2
+      r2
+    }
+  >>
   a2\p | r a\pp\>~ | a1~ | a8\! r r4 r2 |
   R1*2 R1*6 R1*2 \partPageBreak
 }
@@ -61,11 +67,13 @@ hornIImL = \relative c' {
   R1*15
   \barNumberCheck#OnemL
   R1*2
-  << \tag#'part {
-    \cueWhile "horn1mL" "horn I" #UP {s1 s1 s2}
-  } {
-    R1*2 r2
-  } >> cs'\ff~ |cs\>~ cs8\pp r r4 |
+  <<
+    \tag#'part {
+      \cueWhile "horn1mL" "horn I" #UP {s1 s1 s2}
+    } {
+      R1*2 r2
+    }
+  >> cs'\ff~ |cs\>~ cs8\pp r r4 |
   R1*7 R2
   R1*6
   \trCueWhile "violin1mL" "violin" #UP gs' R1
@@ -145,13 +153,15 @@ hornIVmL = \relative c' {
   \transposition e
   R1*15 -\tag #'part _\markup\large{\italic"muta in" "E"}
   \barNumberCheck#OnemL
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN gs
-    { s2 s2^\markup\tiny "flute 8va" }
-    \transposedCueDuring "flute1mL" #UP gs s1*3
-    \inE
-    \cueWhile "horn3mL" "h III" #UP s2
-  } { R1*4 r2} >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN gs
+      { s2 s2^\markup\tiny "flute 8va" }
+      \transposedCueDuring "flute1mL" #UP gs s1*3
+      \inE
+      \cueWhile "horn3mL" "h III" #UP s2
+    } { R1*4 r2}
+  >>
   a\ff ~ | a2\>~ a8\pp r r4 |
   \tag #'score \set Staff.shortInstrumentName
   = \markup\center-column {"H34" "(C)"}
@@ -191,13 +201,15 @@ trumpetImL = \relative c' {
   c2\ppp df | c df | c\< d | e1->\f\>~ | e8\! r r4 r2 |
   R1*15
   \barNumberCheck#OnemL
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN gs
-    { s2 s2^\markup\tiny"flute 8va" }
-    \transposedCueDuring "flute1mL" #UP gs s2*7
-  } {
-    R1*4 r2
-  } >> cs'\ff ~ | cs\>~ cs8\p r r4 |
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN gs
+      { s2 s2^\markup\tiny"flute 8va" }
+      \transposedCueDuring "flute1mL" #UP gs s2*7
+    } {
+      R1*4 r2
+    }
+  >> cs'\ff ~ | cs\>~ cs8\p r r4 |
   \tag #'score \set Staff.shortInstrumentName="T(C)"
   \transposition c
   R1*7 -\tag #'part ^\markup\large{\italic"muta in" "C"}
@@ -222,13 +234,15 @@ trumpetIImL = \relative c' {
   \removeWithTag#'score \inE
   c2\ppp df | c df | c\< d | e1->\f\>~ | e8\! r r4 r2 |
   R1*15
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN gs
-    { s2 s2^\markup\tiny"flute 8va" }
-    \transposedCueDuring "flute1mL" #UP gs s2*7
-  } {
-    R1*4 r2
-  } >> a\ff ~ | a\>~ a8\p r r4 |
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN gs
+      { s2 s2^\markup\tiny"flute 8va" }
+      \transposedCueDuring "flute1mL" #UP gs s2*7
+    } {
+      R1*4 r2
+    }
+  >> a\ff ~ | a\>~ a8\p r r4 |
   \transposition c
   R1*7 -\tag #'part ^\markup\large{\italic"muta in" "C"}
   R2
@@ -251,12 +265,14 @@ tromboneImL = \relative c' {
   \clef alto
   gs2\ppp f | gs f | \scoreDynamicsOff
   ff\< bff | af1->\f\>~af8\! r r4 r2 R1*15
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN c
-    { s2 s2^\markup\tiny"flute 8va" }
-    \transposedCueDuring "flute1mL" #UP c
-    {s1*3 s2}
-  } {R1*4 r2} >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN c
+      { s2 s2^\markup\tiny"flute 8va" }
+      \transposedCueDuring "flute1mL" #UP c
+      {s1*3 s2}
+    } {R1*4 r2}
+  >>
   df\ff~ |df\>~ df8\p r r4 |
   R1*7
   R2
@@ -288,12 +304,14 @@ tromboneIImL = \relative c {
   \key df\major
   \tag#'part \clef tenor
   b2\ppp bf | b df | df\< df4 ef | f1->\f\>~f8\! r r4 r2 R1*15
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN c,
-    { s2 s2^\markup\tiny"flute 15ma" }
-    \transposedCueDuring "flute1mL" #UP c,
-    {s1*3 s2}
-  } {R1*4 r2} >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN c,
+      { s2 s2^\markup\tiny"flute 15ma" }
+      \transposedCueDuring "flute1mL" #UP c,
+      {s1*3 s2}
+    } {R1*4 r2}
+  >>
   af\ff~ |af\>~ af8\p r r4 |
   R1*7
   R2
@@ -330,12 +348,14 @@ bassTrombonemL = \relative c {
   \tag#'part \mark "Trombone & Tuba"
   e,2\ppp d | e df | a'\< gf | df1->\f\>~ | df8\! r r4 r2 |
   R1*15
-  << \tag#'part {
-    \transposedCueDuring "flute1mL" #DOWN c,
-    { s2 s2^\markup\tiny"flute 15ma" }
-    \transposedCueDuring "flute1mL" #UP c,
-    {s1*3 s2}
-  } {R1*4 \partcombineSoloIOnce r2} >>
+  <<
+    \tag#'part {
+      \transposedCueDuring "flute1mL" #DOWN c,
+      { s2 s2^\markup\tiny"flute 15ma" }
+      \transposedCueDuring "flute1mL" #UP c,
+      {s1*3 s2}
+    } {R1*4 \partcombineSoloIOnce r2}
+  >>
   \tag#'part s1*0^\markup\huge"Bass Trombone"
   df'2\ff~ | df\>~ df8\p r r4 |
   R1*7

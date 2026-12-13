@@ -57,4 +57,3 @@ koppFortySix = \relative c''
   c8 a'32( bes) g e c,8 b''32( c) bes g |
   f8 e32( f) c-. a-. f8-. \bar "|."
 }
-

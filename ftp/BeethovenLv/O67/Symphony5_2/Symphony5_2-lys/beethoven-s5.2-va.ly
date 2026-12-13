@@ -10,7 +10,7 @@
 
 
 \header {
- instrument = "Viola"
+  instrument = "Viola"
 }
 
 
@@ -22,27 +22,26 @@
 
 
 \score {
- \context StaffGroup {
+  \context StaffGroup {
     \context Staff = "ungTanzVvc"
     <<
       \context Voice = "text" \struktur
       \context Voice = vc \viola
     >>
-   }
+  }
 
-  \layout { 
+  \layout {
     \context {
       \Staff \RemoveEmptyStaves
       %% To use the setting globally, uncomment the following line:
       \override VerticalAxisGroup #'remove-first = ##t
-       
+
     }
   }
- \midi {  
+  \midi {
     \context {
       \Score
       %tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }   
+    }
   }
 }
-

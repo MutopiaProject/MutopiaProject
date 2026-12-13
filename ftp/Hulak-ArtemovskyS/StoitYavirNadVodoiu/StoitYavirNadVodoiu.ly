@@ -38,13 +38,14 @@
   system-system-spacing.stretchability = #10
 }
 
-showMultiRests = { % http://lsr.di.unimi.it/LSR/Item?id=312
- \set Staff.keepAliveInterfaces = #'(
-    rhythmic-grob-interface
-    multi-measure-rest-interface
-    lyric-interface
-    stanza-number-interface
-    percent-repeat-interface)
+showMultiRests = {
+  % http://lsr.di.unimi.it/LSR/Item?id=312
+  \set Staff.keepAliveInterfaces = #'(
+                                       rhythmic-grob-interface
+                                       multi-measure-rest-interface
+                                       lyric-interface
+                                       stanza-number-interface
+                                       percent-repeat-interface)
 }
 
 global = {
@@ -58,7 +59,7 @@ global = {
     s2*4 \break
     s2*4 \break
 
-      \barNumberCheck 17 \pageBreak
+    \barNumberCheck 17 \pageBreak
 
     s2*4 \break
     s2*4 \break
@@ -68,28 +69,28 @@ global = {
 melody = \relative c {
   R2*8 |
 
-    \barNumberCheck 9
+  \barNumberCheck 9
 
   d8\mf e f g |
   a8. f16 \acciaccatura { e16[ f g] } f8[( e16)] d16 |
   g8 g a8[( \acciaccatura { bes16[ a] } g16)] a |
   bes8.[( a16)] g8 r |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   f8 \acciaccatura f bes8 a g |
   f8 \acciaccatura f g8 f e |
   f8. g16 a16[( g)] f[( e)] |
   d8.[( e16)] f8.[( g16)]
 
-    \barNumberCheck 17
+  \barNumberCheck 17
 
   a8 a bes cis |
   d8.\fermata c!16 bes8 a16[( g)] |
   a16[( bes)] g[( a)] f[( g)] e[( f)] |
   d4 d8 r |
 
-    \barNumberCheck 21
+  \barNumberCheck 21
 
   \showMultiRests R2*3 |
   R2^\markup \musicglyph "scripts.ufermata" |
@@ -137,28 +138,28 @@ upper = \relative c {
   << { g8 g a a } \\ { bes,8\rest <bes d> bes\rest <d fis> } >> |
   << { bes'8. a16 g8 } \\ { bes,8\rest <bes d g>16 <c fis> bes8 } >> r8 |
 
-    \barNumberCheck 5
+  \barNumberCheck 5
 
   <d a'>8 <g a cis> <d a' d> <e a e'> |
   <f a f'>8. <g e'>16 << { d'8 <a c>16 <g bes> } \\ { <f a>8 d } >> |
   <d f a>8 <g a e'>16 <f a d> <d a' cis> <g bes e> <f a d> <e g cis> |
   <d f a d>4 \acciaccatura d'8 d'4\fermata |
 
-    \barNumberCheck 9
+  \barNumberCheck 9
 
   <f,,, a d>8( <e a e'> <f a f'> <a cis g'>) |
   r8 <a d a'> r <a d f> |
   r8 <bes d g> r <c d fis a> |
   <bes d bes'>8.( <c fis a>16 <bes g'>8) r |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   <a d a'>8_( <bes cis e bes'> <a d a'> <a cis g'> |
   <a d f>8[ <d g> <d f> <bes d e bes'>] |
   <a d f a>8) r <a cis e a>4 |
   <f a d>8( <a e'> <a f'> <a cis g'>) |
 
-    \barNumberCheck 17
+  \barNumberCheck 17
 
   r8 <a d a'>( <d g bes> <e g bes cis>) |
   <d a' d>8.\fermata( <d a' c!>16 <d g bes>8 <bes d g>) |
@@ -172,7 +173,7 @@ upper = \relative c {
     }
   >> |
 
-    \barNumberCheck 21
+  \barNumberCheck 21
 
   \stemUp a'8^( <bes cis> <a d> <a e'>) \stemNeutral |
   <a f'>8.( <a f'>16 <a d>8 <a c>16 <g bes>) |
@@ -186,7 +187,7 @@ lower = \relative c, {
   <bes, bes'>8 <bes' d g> <d, d'> <d' fis a> |
   <g, g'>8. <d d'>16 <g, g'>8 r |
 
-    \barNumberCheck 5
+  \barNumberCheck 5
 
   <f' f'>8 <e e'> <f f'> <cis cis'> |
   <d d'>8 <e e'> <f f'> <g g'> |
@@ -200,28 +201,28 @@ lower = \relative c, {
     }
   >>
 
-    \barNumberCheck 9
+  \barNumberCheck 9
 
   <d d'>8( <cis cis'> <d d'> <e e'>) |
   <f f'>8 r <d d'> r |
   <g, g'>8 r <d' d'> r |
   <g, g'>8.( <d' d'>16 <g g'>8) r |
 
-    \barNumberCheck 13
+  \barNumberCheck 13
 
   <f f'>8_( <g g'> <f f'> <e e'> |
   <d d'>8 <bes' bes'> <a a'>^[ <g g'>] |
   a8) r <a, a'>4 |
   <d d'>8( <cis cis'> <d d'> <e e'>) |
 
-    \barNumberCheck 17
+  \barNumberCheck 17
 
   <f f'>8 r <g g'>4 |
   <f f'>8.\fermata( <fis fis'>16 <g g'>4) |
   <a, a'>4. <a a'>8 |
   <d d'>4. r8 |
 
-    \barNumberCheck 21
+  \barNumberCheck 21
 
   \change Staff = "upper" \stemDown a'''8_( g f cis) \stemNeutral \change Staff = "lower" |
   <<
@@ -243,31 +244,31 @@ dynamics = {
   s8-#(make-dynamic-script (markup #:dynamic "p" #:normal-text #:italic "legato")) s4. |
   s2*3 |
 
-    \barNumberCheck 5
+  \barNumberCheck 5
 
   s8\p\< s4. |
   s8\f\> s s\! s |
   s2 |
   s4 s\p |
 
-    \barNumberCheck  9
+  \barNumberCheck  9
 
   s8\mf s4. |
   s2*3 |
 
-    \barNumberCheck 13 |
+  \barNumberCheck 13 |
 
   s2*3 |
   s8\< s s s |
 
-    \barNumberCheck 17
+  \barNumberCheck 17
 
   s8 s s s\! |
   s2 |
   s8\> s s s |
   s2\! |
 
-    \barNumberCheck 21
+  \barNumberCheck 21
 
   s8\p\< s4. |
   s8.\> s16 s8 s16 s\! |

@@ -5,11 +5,11 @@
       \scoreInit \global
       \voixHauteContre \includeNotes "haute-contre"
     >>  \includeLyrics "paroles"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixTaille \includeNotes "taille1"
     >>  \includeLyrics "paroles"
-    \newStaffWithLyrics << 
+    \newStaffWithLyrics <<
       \global
       \voixTaille \includeNotes "taille2"
     >>  \includeLyrics "paroles"

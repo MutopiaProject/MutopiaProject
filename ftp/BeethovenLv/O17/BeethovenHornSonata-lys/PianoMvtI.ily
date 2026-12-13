@@ -43,14 +43,14 @@ pianoRightMvtI = \relative c''
   <e ais e'>2. r4 |
   <g b e>-.( <g b e>-. <a b dis>-. <a b dis>-.) |
   <g b e>2. \clef treble
-    <<
-      {c'8. d16}
-      {
-        s8
-        \once \override TextScript #'script-priority = #-100
-        s^\turn^\markup{ \teeny \natural }
-      }
-    >> |
+  <<
+    {c'8. d16}
+    {
+      s8
+      \once \override TextScript #'script-priority = #-100
+      s^\turn^\markup{ \teeny \natural }
+    }
+  >> |
   e4-.( <e c g>-. <e c g>-. <e c g>-.) |
   <e c g>2. << {e8. f16} { s8 s^\turn } >> |
   g4-.( <g e ais,>-. <g e ais,>-. <g e ais,>-.) |
@@ -70,15 +70,15 @@ pianoRightMvtI = \relative c''
   <d d,>4 <cis cis,>-. <e e,>2~\sf |
   <e e,>4 <d d,>-. <f f,>2~\sf |
   <f f,>8 r16 <f c a>[ r <f c a> r <e b g>]
-    r <d a f>[ r <c g e> r <b f d> r <a e c>] |
+  r <d a f>[ r <c g e> r <b f d> r <a e c>] |
   r <g d b>[ r <f c a> r <e b g> r <d a f>]
-    r <c g e>[ r <b f d> r <a e c> r <g d b>] |
+  r <c g e>[ r <b f d> r <a e c> r <g d b>] |
   <fis ees c a>2( <f d b gis>) |
   <e c a>4^( <ees c a fis> <d c g> <g d b g>) |
   <e c g>8 r16 <e'' c g>[ r <e c g> r <d a f>]
-    r <c g e>[ r <b f d> r <a e c> r <g d b>] |
+  r <c g e>[ r <b f d> r <a e c> r <g d b>] |
   r <f c a>[ r <e b g> r <d a f> r <c g e>]
-    r <b f d>[ r <a e c> r <g d b> r <fis ees c a>] |
+  r <b f d>[ r <a e c> r <g d b> r <fis ees c a>] |
   <f d b gis>2( <e c a>) |
   <ees c a fis>^( <d c g>4 <g d b g>) |
   \clef bass
@@ -90,14 +90,14 @@ pianoRightMvtI = \relative c''
   \repeat unfold 4 {f g b g} |
   r2 \times 2/3 {r8 \clef treble \grace d'''8( c8 b)} \times 2/3 {c-. d-. e-.} |
   \times 2/3 {f-. e-. d-.}
-    \times 2/3 {c-. b-. a-.}
-    \times 2/3 {g-. f-. e-.}
-    \times 2/3 {d-. c-. b-.} |
+  \times 2/3 {c-. b-. a-.}
+  \times 2/3 {g-. f-. e-.}
+  \times 2/3 {d-. c-. b-.} |
   c4 r r8 g'16( a b c d b) |
   c4 r r8
-    \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} | c8-.
-    \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} c8-.
-    \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} |
+  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} | c8-.
+  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} c8-.
+  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} |
   c4 r <c, g e> r |
   c, r r %repeat
 
@@ -186,15 +186,15 @@ pianoRightMvtI = \relative c''
   <g g,>4 <fis fis,> <a a,>2~\sf |
   <a a,>4 <g g,> <bes bes,>2~\sf |
   <bes bes,>8 r16 <d, f bes>[ r <d f bes> r <c e a>]
-    r <bes d g>[ r <a c f> r <g bes e> r <f a d>] |
+  r <bes d g>[ r <a c f> r <g bes e> r <f a d>] |
   r <e g c>[ r <d f bes> r <c e a> r <bes d g>]
-    r <a c f>[ r <g bes e> r <f a d> r <e g c>] |
+  r <a c f>[ r <g bes e> r <f a d> r <e g c>] |
   <f aes b>2 <f aes d> |
   <f g c> <e g c> |
   <f a c>8 r16 <a'' c f>[ r <a c f> r <g bes e>]
-    r <f a d>[ r <e g c> r <d f bes> r <c e a>] |
+  r <f a d>[ r <e g c> r <d f bes> r <c e a>] |
   r <bes d g>[ r <a c f> r <g bes e> r <f a d>]
-    r <e g c>[ r <d f b> r <des f bes> r <c f a>] |
+  r <e g c>[ r <d f b> r <des f bes> r <c f a>] |
   <b d f aes>2 <f bes f'> |
   <g c f> <g c e> |
   <a c f>4 r r2 |
@@ -205,9 +205,9 @@ pianoRightMvtI = \relative c''
   R1 |
   r2 \times 2/3 {r8 \grace g8 f( e)} \times 2/3 {f-. g-. a-.} |
   \times 2/3 {bes-. a-. g-.}
-    \times 2/3 {f-. e-. d-.}
-    \times 2/3 {c-. bes-. a-.}
-    \times 2/3 {g-. f-. e-.} |
+  \times 2/3 {f-. e-. d-.}
+  \times 2/3 {c-. bes-. a-.}
+  \times 2/3 {g-. f-. e-.} |
   f4 r bes'16( a g f e d c bes) |
   a4 r e'16( f g a bes c d e) |
   f4 r e,16( f g a bes c d e) |
@@ -277,17 +277,17 @@ pianoLeftMvtI = \relative c''
   e, e' e e' e, e' d, d' c, c' b, b' a, a' g, g' |
   f, f' f f' f, f' e, e' d, d' c, c' b, b' a, a' |
   <g g,>8 \clef treble <a' c f>16[ r <a c f> r <g b e>] r
-    <f a d>[ r <e g c> r <d f b> r <c e a>] r |
+  <f a d>[ r <e g c> r <d f b> r <c e a>] r |
   \clef bass
   <b d g>[ r <a c f> r <g b e> r <f a d>] r
-    <e g c>[ r <d f b> r <c e a> r <b d g>] r |
+  <e g c>[ r <d f b> r <c e a> r <b d g>] r |
   <a c ees fis>2( <gis b d f>) |
   <a c e>4( <fis a c e> <g c d> <g b d>) |
   <c c,>8 \clef treble <g'' c e>16[ r <g c e> r <f a d>] r
-    <e g c>[ r <d f b> r <c e a> r <b d g>] r |
+  <e g c>[ r <d f b> r <c e a> r <b d g>] r |
   \clef bass
   <a c f>[ r <g b e> r <f a d> r <e g c>] r
-    <d f b>[ r <c e a> r <b d g> r <a c ees fis>] r |
+  <d f b>[ r <c e a> r <b d g> r <a c ees fis>] r |
   <gis b d f>2( <a c e>) |
   <fis a c ees>( <g c d>4 <g b d>) |
   <c c,>4 r r2 |
@@ -392,15 +392,15 @@ pianoLeftMvtI = \relative c''
   a, a' a a' a, a' g, g' f, f' e, e' d, d' c, c' |
   bes, bes' bes bes' bes, bes' a, a' g, g' f, f' e, e' d, d' |
   <c c,>8 \clef treble <d' f bes>16[ r <d f bes> r <c e a>] r
-    <bes d g>[ r <a c f> r \clef bass <g bes e> r <f a d>] r |
+  <bes d g>[ r <a c f> r \clef bass <g bes e> r <f a d>] r |
   <e g c>[ r <d f bes> r <c e a> r <bes d g>] r
-    <a c f>[ r <g bes e> r <f a d> r <e g c>] r |
+  <a c f>[ r <g bes e> r <f a d> r <e g c>] r |
   <d f b>2 <b f' aes> |
   <c f g> <c e g> |
   <f f,>8 \clef treble <a'' c f>16[ r <a c f> r <g bes e>] r
-    <f a d>[ r <e g c> r <d f bes> r <c e a>] r |
+  <f a d>[ r <e g c> r <d f bes> r <c e a>] r |
   <bes d g>[ r <a c f> r \clef bass <g bes e> r <f a d>] r
-    <e g c>[ r <d f b> r <des f bes> r <c f a>] r |
+  <e g c>[ r <d f b> r <des f bes> r <c f a>] r |
   <b d f aes>2 <b aes f des> |
   <c g f c> <c g e c> |
   \repeat unfold 2
@@ -507,4 +507,3 @@ pianoDynamicsMvtI =
 pianoPedalsMvtI =
 {
 }
-

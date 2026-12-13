@@ -54,4 +54,3 @@ si4 ( dod' ) re' |
 dod'2 si4 |
 la2. ~|
 la |
-

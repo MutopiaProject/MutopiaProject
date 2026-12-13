@@ -43,4 +43,4 @@ sol, la, |
 fa,4 mi,8 re, la,2 |
 re,1 |
 \once \set Staff.whichBar = "|" re2 ~ re8 re do sib, |
-\custosNote la,2 
+\custosNote la,2

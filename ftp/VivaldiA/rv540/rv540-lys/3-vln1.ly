@@ -234,5 +234,5 @@ IIIVlnI = \relative c'' {
   % 328
   d f e a a, cis |
   % 329
-  d4.^\fermata \bar "|." 
+  d4.^\fermata \bar "|."
 }

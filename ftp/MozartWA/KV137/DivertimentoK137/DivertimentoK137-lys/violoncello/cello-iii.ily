@@ -67,10 +67,10 @@ celloThirdMov =  \relative bf, {
     f'16 ( g16 f16 ) ef16-\tweak Y-offset #1.7 -. d16-\tweak Y-offset #1.3 -.
     c16 -. | \barNumberCheck #50
     \tag #'scoreOnly {
-    \footnote #'(-0.3 . 1)
-                           "Adjusted from original to match
+      \footnote #'(-0.3 . 1)
+      "Adjusted from original to match
 corresponding passages in violin parts."
-                           Script
+      Script
     }
     d16 -.  f16 -\tweak Y-offset #2.3 -. ef16 -\tweak Y-offset #1.7 -.
     d16 -\tweak Y-offset #1.3 -. c16 -\tweak Y-offset #0.7 -.

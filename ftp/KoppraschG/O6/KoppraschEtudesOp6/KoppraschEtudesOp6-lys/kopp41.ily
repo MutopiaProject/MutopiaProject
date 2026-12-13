@@ -39,4 +39,3 @@ koppFortyOne = \relative c
   g-.) dis( e-.) b( c-.) fis,( g-.) b,( |
   c4) r | \bar "|."
 }
-

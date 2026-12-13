@@ -104,4 +104,4 @@ re, ~|
 re,4. r4 fad8 |
 sol4. mi |
 la la, |
-re re,4 \laissezVibrer 
+re re,4 \laissezVibrer

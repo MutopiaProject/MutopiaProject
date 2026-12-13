@@ -4,9 +4,9 @@ global = \includeNotes #"global"
 \score {
   <<
     \lyricStaffWithName #'("sesto" "Sesto.") <<
-        \keepWithTag #'(full partUp) \global
-        \sesto \includeNotes #"sesto" 
-      >> \includeLyrics #"sesto-lyrics"
+      \keepWithTag #'(full partUp) \global
+      \sesto \includeNotes #"sesto"
+    >> \includeLyrics #"sesto-lyrics"
 
     \new PianoStaff <<
       \new Staff <<

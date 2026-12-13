@@ -15,4 +15,4 @@ mib2. |
 do2. |
 sib,8 do8 re4 re,4 |
 sol,2 |
-sol,2. 
+sol,2.

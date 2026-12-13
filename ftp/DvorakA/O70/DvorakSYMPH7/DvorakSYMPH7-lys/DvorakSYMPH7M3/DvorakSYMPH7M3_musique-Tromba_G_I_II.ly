@@ -287,11 +287,11 @@ SgMcTrombaII = \relative c'{
   \repeat unfold 5 R1 * 6/4
   \mark \default  % Mark A
   \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d4-. \pp \< a'-.
-    \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
-    \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
   \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
-    \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
-    \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-. \!
+  \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
+  \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
+  \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-.
+  \once \override NoteColumn #'force-hshift = #0 \tweak Stem #'direction #UP d,-. a'-. \!
   d, \f r r r2 r4
   \repeat unfold 15 R1 * 6/4
   \TempoIIIPPr
@@ -328,7 +328,7 @@ SgMcTrombaII = \relative c'{
 
 voiceSgMcTrombaIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Trombe (C)" I+II}}
   \tag #'conductorScore \tag #'pocketScore {\set Staff.shortInstrumentName = \markup {\center-column {"Trb. (C)" I+II}}}
@@ -337,4 +337,3 @@ voiceSgMcTrombaIAII = \new Voice {
   \clef treble
   \partcombine \SgMcTrombaI \SgMcTrombaII
 }
-

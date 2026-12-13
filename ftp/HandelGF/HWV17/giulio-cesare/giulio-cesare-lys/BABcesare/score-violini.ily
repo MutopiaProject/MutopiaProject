@@ -5,7 +5,7 @@ global = \includeNotes #"global"
     \instrStaff \markup { "" \raise #-10 "Tutti." } <<
       \keepWithTag #'partUp \global
       \clef treble
-      \includeNotes #"tutti1" 
+      \includeNotes #"tutti1"
     >>
     \instrStaff \markup "" <<
       \keepWithTag #'() \global

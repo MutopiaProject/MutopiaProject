@@ -3,7 +3,8 @@
 
 % LESSON XVII.  Sarabanda, by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les17-corelli-sarab"
+\book {
+  \bookOutputName "clementi-op42-les17-corelli-sarab"
   \score {
     \unfoldRepeats
     \new PianoStaff <<

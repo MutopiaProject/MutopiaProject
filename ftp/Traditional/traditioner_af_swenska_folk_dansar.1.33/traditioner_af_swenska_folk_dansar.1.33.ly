@@ -1,41 +1,41 @@
 
 
 \header {
-    title = "Traditioner af Swenska Folk-Dansar"
-    opus = \markup {
-         \column  {
-          \right-align  "1st part, nr 33"
-   \right-align "polska from Östergötland, Sweden" 
-}
- } 
+  title = "Traditioner af Swenska Folk-Dansar"
+  opus = \markup {
+    \column  {
+      \right-align  "1st part, nr 33"
+      \right-align "polska from Östergötland, Sweden"
+    }
+  }
   source = "Traditioner af Swenska Folk-Dansar, 1st part, 1814"
 
 
 
-    enteredby = "Erik Sjölund"
-				% mutopia headers.
+  enteredby = "Erik Sjölund"
+  % mutopia headers.
 
-    mutopiatitle = "Traditioner af Swenska Folk-Dansar, 1st part, nr 33"
+  mutopiatitle = "Traditioner af Swenska Folk-Dansar, 1st part, nr 33"
 
-    mutopiacomposer = "Traditional"
-    mutopiainstrument = "Piano"
-    style = "Folk"
-    license = "CC-BY-4.0"
-    maintainer = "Erik Sjölund"
-    maintainerEmail = "erik.sjolund@gmail.com"
-
-
-
-
-    lastupdated = "2006-11-25"
- footer = "Mutopia-2006/12/01-825"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/2.5" http://creativecommons.org/licenses/by/2.5 } } } }
-  }
+  mutopiacomposer = "Traditional"
+  mutopiainstrument = "Piano"
+  style = "Folk"
+  license = "CC-BY-4.0"
+  maintainer = "Erik Sjölund"
+  maintainerEmail = "erik.sjolund@gmail.com"
 
 
 
 
-     \version "2.8.5"
+  lastupdated = "2006-11-25"
+  footer = "Mutopia-2006/12/01-825"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2006. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/2.5" http://creativecommons.org/licenses/by/2.5 } } } }
+}
+
+
+
+
+\version "2.8.5"
 
 
 
@@ -49,45 +49,47 @@ global={
   \time 3/4
 }
 
-upperdacapo = { bes8 bes'16 a' bes'8 bes c' bes' |
+upperdacapo = {
+  bes8 bes'16 a' bes'8 bes c' bes' |
   d' bes'16 a' bes'8 d' ees' g'' | \break
   f'' g''16 a'' bes'' a'' g'' f'' ees'' d'' c'' bes' |
-  f' bes' a' c'' <ees' c''>4 <d' bes'> 
+  f' bes' a' c'' <ees' c''>4 <d' bes'>
 }
 
 
 upper =  {
   \global
   \repeat volta 2 {
-    bes8 bes'16 a' bes'8 bes c' bes' 
+    bes8 bes'16 a' bes'8 bes c' bes'
     d' bes'16 a' bes'8 d' ees' g'' |
-    f'' g''16 a'' bes'' a'' g'' f'' ees'' d'' c'' bes' | 
-    bes' a' bes' d'' c'' bes' a' g' f' ees' d' c'  \mark \markup { \musicglyph #"scripts.segno" }  
-    \upperdacapo 
+    f'' g''16 a'' bes'' a'' g'' f'' ees'' d'' c'' bes' |
+    bes' a' bes' d'' c'' bes' a' g' f' ees' d' c'  \mark \markup { \musicglyph #"scripts.segno" }
+    \upperdacapo
   }
 
   \repeat volta 2 {
     f'8 f''16 e'' f''8 f' g' f'' |
     a' f''16 e'' f''8 a' bes' bes'' |
-   \once \override Script #'padding = #0.3  a''  \trill c'''16 e'' \once \override Script #'padding = #0.3 f''8 \trill  a''16 c'' d''8 \staccatissimo bes'' |
+    \once \override Script #'padding = #0.3  a''  \trill c'''16 e'' \once \override Script #'padding = #0.3 f''8 \trill  a''16 c'' d''8 \staccatissimo bes'' |
     a''16 g'' f'' e'' f''8 c''16 a' f'4 |
-%5
+    %5
     << { f''16 g'' aes'' g'' aes''8 f''8 ees'' d''    ees''16 f'' g'' f'' ees''8 bes' g' ees'         ees''16 f'' g'' f'' g''8 ees'' c'' a'  } \\ { c'4.  aes'8 g' f' g'4. bes'8 g' ees'  g'4. ees''8 c'' a'    } >> <<   {  } \\ { } >> |
-    bes'16 a' bes' d'' c'' bes' a' g' f' ees' d' c'   
+    bes'16 a' bes' d'' c'' bes' a' g' f' ees' d' c'
   }
 }
-     
-lowerdacapo = { 	<bes,, bes,>4. <d, d>8 <ees, ees> <ees, ees> |
+
+lowerdacapo = {
+  <bes,, bes,>4. <d, d>8 <ees, ees> <ees, ees> |
   <f, f>4. <f, f>8 <g, g> <ees, ees> |
   <d, d>4. bes,8 d g |
 
 
 
-     \override Score.RehearsalMark
-       #'break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark
+  #'break-visibility = #begin-of-line-invisible
   f f, bes,2
-     \once \override Score.RehearsalMark #'self-alignment-X = #right
-   \mark \markup { \small  \italic "Fin." }
+  \once \override Score.RehearsalMark #'self-alignment-X = #right
+  \mark \markup { \small  \italic "Fin." }
 
 
 }
@@ -99,7 +101,7 @@ lower =  {
     <f, f>4. <f, f>8 <g, g> <ees, ees> |
     <d, d>4. bes,8 ( d e ) |
     f f, r <f, f> <f, f> <f, f>  \mark \markup { \musicglyph #"scripts.segno" }
-%5
+    %5
     \lowerdacapo
   }
 
@@ -115,33 +117,34 @@ lower =  {
 
 
 
-     \override Score.RehearsalMark
-       #'break-visibility = #begin-of-line-invisible
-    <bes d'>4. <f, f>8 <f, f> <f, f> 
-     \once \override Score.RehearsalMark #'self-alignment-X = #right
-  
+    \override Score.RehearsalMark
+    #'break-visibility = #begin-of-line-invisible
+    <bes d'>4. <f, f>8 <f, f> <f, f>
+    \once \override Score.RehearsalMark #'self-alignment-X = #right
 
 
 
- \mark \markup {  \small \italic "D.C. al  " \null \tiny  \musicglyph #"scripts.segno" }
+
+    \mark \markup {  \small \italic "D.C. al  " \null \tiny  \musicglyph #"scripts.segno" }
 
   }
 }
 
-dynamicsdacapo = {   
- s2. 
- s2. \sf 
- s2. \sf 
- s2    s4    }
-  
+dynamicsdacapo = {
+  s2.
+  s2. \sf
+  s2. \sf
+  s2    s4
+}
+
 dynamics = {
   \repeat volta 2 {
- s2. \sf
- s2. \sf 
- s2. \sf 
- s2. 
+    s2. \sf
+    s2. \sf
+    s2. \sf
+    s2.
 
-\dynamicsdacapo   
+    \dynamicsdacapo
   }
   \repeat volta 2 {
 
@@ -176,7 +179,7 @@ dynamics = {
       \name Dynamics
       \alias Voice % So that \cresc works, for example.
       \consists "Output_property_engraver"
-%      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
+      %      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
       \consists "Piano_pedal_engraver"
       \consists "Script_engraver"
       \consists "Dynamic_engraver"
@@ -195,22 +198,22 @@ dynamics = {
     \context {
       \PianoStaff
       \accepts Dynamics
-   \override VerticalAlignment #'forced-distance = #7
-  \override SpanBar #'transparent = ##t
+      \override VerticalAlignment #'forced-distance = #7
+      \override SpanBar #'transparent = ##t
 
     }
   }
 }
 
-          
 
 
-mididynamics = { \dynamics \dynamicsdacapo } 
+
+mididynamics = { \dynamics \dynamicsdacapo }
 midiupper = { \upper \upperdacapo }
 midilower = { \lower \lowerdacapo }
 
 
-          
+
 
 
 
@@ -231,15 +234,6 @@ midilower = { \lower \lowerdacapo }
       \PianoStaff
       \accepts Dynamics
     }
- \tempo 4=80    
+    \tempo 4=80
   }
 }
-
-
-
-
-
-
-  
-
-

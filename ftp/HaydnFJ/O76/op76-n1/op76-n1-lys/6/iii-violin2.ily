@@ -19,9 +19,9 @@ violinIIThirdMov =  \relative bes' {
     | r4 c'-.\f r
     | r as-. r
     | r c,-. r
-    | <as d>-. <as d>-. <as d>-. 
-    | <g es'>-. <g es'>-. <g es'>-. 
-    | <as f'>-. <as f'>-. <as f'>-. 
+    | <as d>-. <as d>-. <as d>-.
+    | <g es'>-. <g es'>-. <g es'>-.
+    | <as f'>-. <as f'>-. <as f'>-.
     | <g es'>-. r
   }
 
@@ -72,8 +72,8 @@ violinIIThirdMov =  \relative bes' {
     | des'-.\mf des-. bes-.
     | c-. r r
     | <as, d!>-. <as d>-. <as d>-.
-    | <g es'>-. <g es'>-. <g es'>-. 
-    | <as f'>-. <as f'>-. <as f'>-. 
+    | <g es'>-. <g es'>-. <g es'>-.
+    | <as f'>-. <as f'>-. <as f'>-.
     | g''8(-\markup { \italic "cresc." } f) es( d) c( bes)
     | as2 r4
     | g'8(-\markup { \italic "più " \dynamic "f" } f) es( d) c( bes)

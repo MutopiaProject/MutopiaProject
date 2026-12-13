@@ -71,4 +71,3 @@ staffSgMdViolinoII = \new Staff \with {\override VerticalAxisGroup #'remove-empt
 staffSgMdViola = \new Staff \with {\override VerticalAxisGroup #'remove-empty = ##f}{\voiceSgMdViola}
 staffSgMdVioloncello = \new Staff \with {\override VerticalAxisGroup #'remove-empty = ##f}{\voiceSgMdVioloncello}
 staffSgMdContrabasso = \new Staff \with {\override VerticalAxisGroup #'remove-empty = ##f}{\voiceSgMdContrabasso}
-

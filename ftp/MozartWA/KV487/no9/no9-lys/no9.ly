@@ -3,8 +3,8 @@
 \include "header.ily"
 
 global =  {
-    \time 3/4
-    \key c \major
+  \time 3/4
+  \key c \major
 }
 
 hornI = \relative c'' {
@@ -60,7 +60,7 @@ hornII = \relative c' {
   \repeat volta 2 {
     \key f \major
     a'8 c a c a c \repeat unfold 6 {  bes c }
-     \repeat unfold 6 {  a c }
+    \repeat unfold 6 {  a c }
     b2 c4 f, r g g2( c,8) r
   }
 

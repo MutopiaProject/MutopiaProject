@@ -4,11 +4,11 @@
 TrumpetIInotes = \relative c {
 
   \key d \major
-  
-  \time 4/4 
-  
 
- \stemDown	
+  \time 4/4
+
+
+  \stemDown
 
   R1 * 13|
   r2 r4 r8 a''16 a |
@@ -24,7 +24,7 @@ TrumpetIInotes = \relative c {
   d8 d16 d a'8 fis16 fis d8 fis16 fis fis8 fis16 fis |
   % 22
   d4 r4 r2 |
-  R1 * 2 | 
+  R1 * 2 |
   r8 a'16 a a8 a fis d16 d a'8 a16 a |
   % 26
   a4 r8 d8 e4. e8 |
@@ -103,4 +103,3 @@ TrumpetIInotes = \relative c {
   % 94
   fis1-\fermata \bar "|."
 }
-

@@ -2,8 +2,10 @@
   \new ChoirStaff <<
     \new Staff <<
       \new Voice = "dessus" \with { autoBeaming = ##f } <<
-        { s2.*7 s2. s2. s2.*19 s2. s2. 
-          s2.*8 s2.*16 \break }
+        {
+          s2.*7 s2. s2. s2.*19 s2. s2.
+          s2.*8 s2.*16 \break
+        }
         \global \clef "vdessus" \includeNotes "voix-dessus"
       >>
       \lyricsto "dessus" \new Lyrics { \includeLyrics "paroles1" \includeLyrics "paroles1" }

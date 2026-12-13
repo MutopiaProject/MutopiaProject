@@ -178,8 +178,10 @@ violaFourthMov =  \relative es' {
     | d2.\fz(
     | es8) g,-. g-. g-. g-. es'-.
     | d2.\fz
-    | << { es2. ~ | es4 f f | f r r8 bes8\f } 
-    { s2 s4-\< s2. s2 s4-\! } >>
+    | <<
+      { es2. ~ | es4 f f | f r r8 bes8\f }
+      { s2 s4-\< s2. s2 s4-\! }
+    >>
     | as8-. g-. f-. es-. d-. c'-.
 
     % 140

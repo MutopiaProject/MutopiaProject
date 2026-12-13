@@ -15,11 +15,11 @@ violinIIMvtIIIMain = \relative c'
   g4( f8) d4( ees16 f) |
   g8( ees) bes a4 ees'8 |
   d8.(
-    \set stemLeftBeamCount = #1
-    \set stemRightBeamCount = #2
-    bes16
-    \set stemLeftBeamCount = #2
-    c a) bes4 aes8 |
+  \set stemLeftBeamCount = #1
+  \set stemRightBeamCount = #2
+  bes16
+  \set stemLeftBeamCount = #2
+  c a) bes4 aes8 |
   g( bes) bes-. bes( ees) ees-. |
   ees( g f) d4( ees16 f) |
   g8 ees ees ees4 d8 |
@@ -151,8 +151,8 @@ violinIIMvtIII = \relative c'
   ees g, g g4 r8 |
 
   bes'8\p r bes16 bes
-    \repeat unfold 12 {bes8 r bes16 bes}
-    bes8 r aes\f |
+  \repeat unfold 12 {bes8 r bes16 bes}
+  bes8 r aes\f |
   g4.:16 bes:16 |
   bes2.:16 | bes2.:16 |
   bes8 r r g\p r r |
@@ -161,4 +161,3 @@ violinIIMvtIII = \relative c'
   <ees, g,> r r <g' bes, ees,> r r |
   <ees, g,> r r r4. |
 }
-

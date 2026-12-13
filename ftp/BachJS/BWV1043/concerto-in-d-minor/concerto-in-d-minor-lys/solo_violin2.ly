@@ -4,10 +4,10 @@
 % I don't know if there's a piano arrangement which is out of copyright.
 
 \header {
-    \include "header.ly"
-    subtitle =	"for two violins and strings (Solo Violin 2)"
-    % Want "Solo Violin 2" to appear in subtitle
-    filename = "solo_violin2.ly"
+  \include "header.ly"
+  subtitle =	"for two violins and strings (Solo Violin 2)"
+  % Want "Solo Violin 2" to appear in subtitle
+  filename = "solo_violin2.ly"
 }
 
 \include "solo_violin2_1.ly"
@@ -18,56 +18,56 @@
 
 % 1st movement
 \score {
-     \context Voice = SoloViolinII {
-        \set Staff.midiInstrument = "violin"
-        \key d \minor
-        \time 4/4
-        \soloViolinCB
-    }
-    \header {
-	piece = "Vivace"
-        opus = ""
-    }
-    \layout {}
-    \midi {
-      \tempo 4 = 100
-    }
+  \context Voice = SoloViolinII {
+    \set Staff.midiInstrument = "violin"
+    \key d \minor
+    \time 4/4
+    \soloViolinCB
+  }
+  \header {
+    piece = "Vivace"
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 100
+  }
 }
 
 
 % 2nd movement
 \score {
-     \context Voice = SoloViolinII {
-        \set Staff.midiInstrument = "violin"
-        \key f \major
-        \time 12/8
-        \soloViolinCC
-    }
-    \header {
-	piece = "Largo ma non tanto"
-        opus = ""
-    }
-    \layout {}
-    \midi {
-      \tempo 4 = 48
-    }
+  \context Voice = SoloViolinII {
+    \set Staff.midiInstrument = "violin"
+    \key f \major
+    \time 12/8
+    \soloViolinCC
+  }
+  \header {
+    piece = "Largo ma non tanto"
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 48
+  }
 }
 
 
 % 3rd movement
 \score {
-     \context Voice = SoloViolinII {
-        \set Staff.midiInstrument = "violin"
-        \key d \minor
-        \time 3/4
-        \soloViolinCD
-    }
-    \header {
-	piece = "Allegro"
-        opus = ""
-    }
-    \layout {}
-    \midi {
-      \tempo 4 = 110
-    }
+  \context Voice = SoloViolinII {
+    \set Staff.midiInstrument = "violin"
+    \key d \minor
+    \time 3/4
+    \soloViolinCD
+  }
+  \header {
+    piece = "Allegro"
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 110
+  }
 }

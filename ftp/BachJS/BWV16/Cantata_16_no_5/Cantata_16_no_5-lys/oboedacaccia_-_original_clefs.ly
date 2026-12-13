@@ -6,11 +6,12 @@
 #(set-global-staff-size 18)
 
 \score {
-	\keepWithTag #'OboeDaCacciaPart \music
-	\layout {}
-	\midi {\context {
-			\Score 
-			tempoWholesPerMinute = #(ly:make-moment 60 4)
-		}
-	}
+  \keepWithTag #'OboeDaCacciaPart \music
+  \layout {}
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 60 4)
+    }
+  }
 }

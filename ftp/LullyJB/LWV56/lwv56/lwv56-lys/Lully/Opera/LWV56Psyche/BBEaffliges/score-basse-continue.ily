@@ -1,10 +1,10 @@
 \score {
   \new StaffGroupNoBar <<
-    \newTinyHaraKiriStaff \withLyrics << 
+    \newTinyHaraKiriStaff \withLyrics <<
       \global
       \clef "vpetite-haute-contre" \includeNotes "petite-haute-contre"
     >> \includeLyrics "paroles1"
-    \newTinyStaff \withLyrics << 
+    \newTinyStaff \withLyrics <<
       \global \clef "vbasse" \includeNotes "voix-basse"
     >> \includeLyrics "paroles2"
     \new Staff << \global \clef "basse" \includeNotes "basse" >>

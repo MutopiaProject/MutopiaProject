@@ -1,7 +1,7 @@
 #(set-global-staff-size 20)
 
 \header {
-  title = "Sinfonia 3" 
+  title = "Sinfonia 3"
   composer = "Johann Sebastian Bach"
   opus = "BWV 789"
   mutopiatitle = "Sinfonia 3"
@@ -15,8 +15,8 @@
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2001-12-30"
 
- footer = "Mutopia-2008/06/15-143"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/06/15-143"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.11.46"
@@ -31,7 +31,7 @@ td = \tieDown
 tb = \tieNeutral
 
 
-% explicit staff change 
+% explicit staff change
 su = { \change Staff = up}
 sd = { \change Staff = down}
 
@@ -42,37 +42,37 @@ melone =  \relative c'' {
   a d16 e fis8 a, g16 fis' e d cis b' a g |
   fis e d e fis e fis gis a4 e ~ |
   e d ~ d cis ~ |
-  cis16 e d cis b8 gis' a2 ~ | 
+  cis16 e d cis b8 gis' a2 ~ |
 
   % bars 6-9
   a16 cis, d e fis g fis e dis b cis! dis e fis e d  |
-  cis a b cis d e d cis b4 e ~  | 
-   e8[ a,]  d8.[ e16] cis b a b cis b cis dis |
-   e8[ b]  e8.[ fis16] d! cis b cis d cis d e | 
+  cis a b cis d e d cis b4 e ~  |
+  e8[ a,]  d8.[ e16] cis b a b cis b cis dis |
+  e8[ b]  e8.[ fis16] d! cis b cis d cis d e |
 
   % bars 10-13
   fis e d e fis8 a,! \stemDown gis cis16 d e8 g, \stemUp |
-  fis b16 cis d8 fis, e16 d' cis b \stemDown ais g' fis e | 
+  fis b16 cis d8 fis, e16 d' cis b \stemDown ais g' fis e |
   d cis b cis d b cis d \stemUp eis, gis a b cis4 ~ |
-  cis16 fis, gis a b4 ~ b16 eis, fis gis a4 ~ | 
+  cis16 fis, gis a b4 ~ b16 eis, fis gis a4 ~ |
 
   % bars 14-17
   a16 a gis fis eis4 fis8 fis'16 g! a8 c, |
-  b4 fis' ~ fis16 g fis e dis c' b a | 
+  b4 fis' ~ fis16 g fis e dis c' b a |
   g a g fis e fis g e cis!8 e16 fis g8 b, |
-  a2(   a16) g fis g a g a b | 
+  a2(   a16) g fis g a g a b |
 
   % bars 18-21
   c b c d e d c b a g a b c b c d |
-  b a g a b c d8 ~ d4 c ~ | 
+  b a g a b c d8 ~ d4 c ~ |
   c b ~  b8[ g']  a,[ fis']  |
-  g16 d e fis g b a g fis e d e fis g fis e  | 
+  g16 d e fis g b a g fis e d e fis g fis e  |
 
   % bars 22-25
   dis b cis! dis e fis e d cis a b cis d e d cis |
-  b a g fis e8 cis' d fis16 g a8 c, | 
+  b a g fis e8 cis' d fis16 g a8 c, |
   b e16 fis g8 b, a d16 e fis8 a,  |
-  g16 fis' e d cis4 d2\fermata \bar "|." | 
+  g16 fis' e d cis4 d2\fermata \bar "|." |
 }
 
 meltwo =  \relative c'' {
@@ -120,7 +120,7 @@ melthree =  \relative c' {
   fis4 r8 d  b'[ g]  a[ a,] |
   d d' cis b a16 gis a b cis d cis b |
   ais fis gis ais b cis b a gis e fis gis a b a g |
-   fis8[ d] \stemUp  e[ e,] a16 b cis d \stemDown e fis g! e |
+  fis8[ d] \stemUp  e[ e,] a16 b cis d \stemDown e fis g! e |
 
   % bars 6-9
   fis e fis g a8 c, b e16 fis g8 b, |
@@ -139,7 +139,7 @@ melthree =  \relative c' {
   a g a b c fis, g a dis,8 fis16 g a8 dis, |
   e4 r8 e16 fis g fis g a b e, fis g |
   cis,8 e16 fis g8 cis, \stemUp d a16 b c8 e, \stemDown |
- 
+
   % bars 18-21
   d1 |
   g8 b'16 c d8 f, e a16 b c8 e, |
@@ -150,33 +150,34 @@ melthree =  \relative c' {
   a g ~ g fis ~  |
   fis16 e fis g a g fis e d cis d e fis g fis e |
   \stemUp dis b cis! dis \stemDown e fis e d \stemUp cis a b cis \stemDown d e d cis |
-   b8[ g']  a[ a,] \stemUp d,2\fermata 
+  b8[ g']  a[ a,] \stemUp d,2\fermata
 }
 
 
 \score {
-\context PianoStaff
+  \context PianoStaff
 
-<<
-  \override Score.TimeSignature   #'style = #'C
-  \context Staff = "up"   <<
-    \override Staff.NoteCollision   #'merge-differently-dotted = ##t
-    \time 4/4 \key d \major \clef G 
-    \context Voice = VA { \voiceOne \melone }
-    \context Voice = VB { \voiceTwo \meltwo }>>
+  <<
+    \override Score.TimeSignature   #'style = #'C
+    \context Staff = "up"   <<
+      \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+      \time 4/4 \key d \major \clef G
+      \context Voice = VA { \voiceOne \melone }
+      \context Voice = VB { \voiceTwo \meltwo }
+    >>
 
-  \context Staff = "down" <<
-    \time 4/4 \key d \major \clef F \melthree>>
->>
+    \context Staff = "down" <<
+      \time 4/4 \key d \major \clef F \melthree
+    >>
+  >>
 
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 70 4)
-      }
     }
+  }
 
 
-\layout {}
+  \layout {}
 }
-

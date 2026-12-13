@@ -494,4 +494,3 @@ violinIIRondo = \relative c'
   <ees bes' g'>4 r8 <ees bes' bes'>4 r8 |
   <ees g,>4 r8 r4 r8 |
 }
-

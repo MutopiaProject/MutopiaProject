@@ -4,13 +4,14 @@
 
 % LESSON XXX. Minuetto by Scarlatti.
 
-\book {   \bookOutputName "clementi-op42-les30-scarlatti-minuett"
+\book {
+  \bookOutputName "clementi-op42-les30-scarlatti-minuett"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXXXUpper
-		    \new Staff = "lower" \LessonXXXLower
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonXXXUpper
+      \new Staff = "lower" \LessonXXXLower
+    >>
+    \midi { }
   }
 }

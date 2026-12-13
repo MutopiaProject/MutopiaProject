@@ -72,4 +72,4 @@ fa'' fa'' fa'' mi'' |
 re''2. re''4 |
 dod''2. dod''4 |
 re'' mi'' mi''4. re''8 |
-re''2 
+re''2

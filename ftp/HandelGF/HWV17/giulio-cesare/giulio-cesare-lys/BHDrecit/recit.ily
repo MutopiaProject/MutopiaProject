@@ -1,5 +1,5 @@
 \partial 2
-r4 bes'8 bes' 
+r4 bes'8 bes'
 ees''4 ees''8 f'' d'' d'' r d''16 f'' |
 aes'4 bes'8 f' g' g' r g' |
 bes'4 bes'8 c''16 d'' ees''8 ees'' r ees'' |

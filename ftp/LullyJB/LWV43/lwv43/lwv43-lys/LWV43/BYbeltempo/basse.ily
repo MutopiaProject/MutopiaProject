@@ -67,4 +67,4 @@ sol2 sol4 |
 re2 re4 |
 mi2. |
 do4 re4 re,4 |
-sol,2. 
+sol,2.

@@ -1,16 +1,18 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
-      \new Staff = "dessus" << 
+      \new Staff = "dessus" <<
         \global
         \instrumentName \markup \instruments { "Flûtes et" violons }
         \notemode {
           \includeNotes "dessus-debut"
           \break
           <<
-            \new Staff \with { \remove "Time_signature_engraver" 
-                               alignAboveContext = "dessus" }
-            << 
+            \new Staff \with {
+              \remove "Time_signature_engraver"
+              alignAboveContext = "dessus"
+            }
+            <<
               \key sol \minor \solUn
               s1^"Flutes"
               \includeNotes "flutes-fin"
@@ -19,8 +21,10 @@
               s1^\markup { \concat { P \super rs } violons }
               \includeNotes "violon1-fin"
             >>
-            \new Staff \with { \remove "Time_signature_engraver" 
-                               alignBelowContext = "dessus" }
+            \new Staff \with {
+              \remove "Time_signature_engraver"
+              alignBelowContext = "dessus"
+            }
             <<
               \key sol \minor
               s1^\markup { \concat { 2 \super es } violons }

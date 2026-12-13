@@ -13,4 +13,4 @@ fa''2 ~ fa''8 fa'' |
 re''4. re''8 mi'' fad'' |
 sol''2 fa''4 |
 fa'' ( mi''4. ) re''8 |
-re'' 
+re''

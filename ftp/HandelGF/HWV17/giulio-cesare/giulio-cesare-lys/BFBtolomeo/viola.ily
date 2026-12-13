@@ -68,4 +68,3 @@ bes' ees' r |
 R4.*6 |
 d'4^\fermata d'8 | %90
 R4.*2 |
-

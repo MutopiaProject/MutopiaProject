@@ -11,7 +11,7 @@
     s1 s1 s4 s1*2
     s8 s8^\markup \scenic \column {
       "(pone la spada sopra"
-      "una tavola.)" 
+      "una tavola.)"
     } s2.
     s1 s2.
     s4 s1
@@ -28,11 +28,11 @@
   \tag #'down {
     s1
     s1 s4
-    s1*14 s2. 
+    s1*14 s2.
     \once \override TextScript #'self-alignment-X = #1
     \once \override TextScript #'padding = #2
-    s4_\markup \scenic \column { 
-      "(Mentre Sesto vuol prendere la spada di Tolomeo," 
+    s4_\markup \scenic \column {
+      "(Mentre Sesto vuol prendere la spada di Tolomeo,"
       "vien sorpreso da Achilla, che entra in furia, e la prende.)"
     }
   }

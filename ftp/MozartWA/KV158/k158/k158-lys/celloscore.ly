@@ -21,7 +21,7 @@
     }
     \layout { }
   }
-  
+
   % Second Movement, Andante un poco Allegretto
 
   \score {
@@ -31,10 +31,10 @@
       s1*0^\markup{ \huge{ "Andante un poco Allegretto." } }
       \celloAndante
     }
-    \layout { 
-%	\context { \Staff
-%		\override VerticalAlignment #'between-system-space = #'1\cm
-%	}
+    \layout {
+      %	\context { \Staff
+      %		\override VerticalAlignment #'between-system-space = #'1\cm
+      %	}
     }
   }
 
@@ -47,13 +47,13 @@
       s1*0^\markup{ \huge{ "Tempo di Minuetto." } }
       \celloMinuetto
     }
-    \layout { 
-%	\context { \Staff
-%		\override VerticalAlignment #'between-system-space = #'1\cm
-%	}
+    \layout {
+      %	\context { \Staff
+      %		\override VerticalAlignment #'between-system-space = #'1\cm
+      %	}
     }
   }
   \paper {
-  	between-system-space = 1.75\cm
+    between-system-space = 1.75\cm
   }
 }

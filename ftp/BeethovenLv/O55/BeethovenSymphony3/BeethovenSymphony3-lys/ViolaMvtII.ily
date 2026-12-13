@@ -92,7 +92,7 @@ violaMvtII = \relative c
   \crescTextCresc
   gis-. gis'-.\< b-. e,-. |
   c' \times 2/3 {e,,16( a) c-.} \times 2/3 {d,( g) b-.}
-    \times 2/3 {d,( a') c-.} |
+  \times 2/3 {d,( a') c-.} |
   <<
     {s1*0\ff}
     \repeat unfold 2
@@ -103,33 +103,33 @@ violaMvtII = \relative c
   \repeat unfold 2 {<g, g'>8-. b-.\sf} |
   <g g'>-. r r4 |
   << {s1*0\p} \repeat unfold 7 {\times 2/3 {e16( g) c-.}} >>
-    \times 2/3 {g( bes) c-.} |
+  \times 2/3 {g( bes) c-.} |
   \times 2/3 {a(\< c) a-.} \times 2/3 {f( a) c-.}
-    \times 2/3 {e,( g) c-.} \times 2/3 {g( bes) c-.} |
+  \times 2/3 {e,( g) c-.} \times 2/3 {g( bes) c-.} |
   \times 2/3 {f,( a) c-.} \times 2/3 {f,( a) c-.}
-    \times 2/3 {e,( g) c-.} \times 2/3 {g( bes) c-.} |
+  \times 2/3 {e,( g) c-.} \times 2/3 {g( bes) c-.} |
   \times 2/3 {a16\p a a} \times 2/3 {r a a}
-    \times 2/3 {r a a} \times 2/3 {r g g} |
+  \times 2/3 {r a a} \times 2/3 {r g g} |
   \times 2/3 {r a a} \times 2/3 {r g g}
-    \times 2/3 {r a a} \times 2/3 {r a a} |
+  \times 2/3 {r a a} \times 2/3 {r a a} |
   \repeat unfold 2
   {
     \times 2/3 {d,( g) b-.} \times 2/3 {d,( g) b-.}
-      \times 2/3 {e,( g) c-.} \times 2/3 {e,( g) c-.} |
+    \times 2/3 {e,( g) c-.} \times 2/3 {e,( g) c-.} |
   }
   <b d,>8 r r \times 2/3 {g'16-. fis-. g-.} |
   \times 2/3 {f16-. e-. f-.} \times 2/3 {d16-. cis-. d-.}
-    \times 2/3 {b16-. ais-. b-.} \times 2/3 {f16-. e-. f-.} |
+  \times 2/3 {b16-. ais-. b-.} \times 2/3 {f16-. e-. f-.} |
   << {s1*0\p} {\repeat unfold 8 {\times 2/3 {e16( g) c-.}}} >> |
   << {s1*0\<} {\repeat unfold 4 {\times 2/3 {c,16( f) a-.}}} >> |
   \repeat unfold 4 {\times 2/3 {f( a) c-.}} |
   \repeat unfold 2 {\times 2/3 {e,( g) c-.}}
-    \repeat unfold 2 {\times 2/3 {d,( g) b-.}} |
+  \repeat unfold 2 {\times 2/3 {d,( g) b-.}} |
   \repeat unfold 2 {\times 2/3 {g( c) e-.}}
-    \repeat unfold 2 {\times 2/3 {d,( a') c-.}} |
+  \repeat unfold 2 {\times 2/3 {d,( a') c-.}} |
   \times 2/3 {<c e,>16 <e g,> <e g,>}
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    \times 2/3 {<e g,>\semprePiuF <e g,> <e g,>}
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \times 2/3 {<e g,>\semprePiuF <e g,> <e g,>}
   \times 4/6 {\repeat tremolo 6 <e g,>} |
   \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <f g,>}} |
   <<
@@ -204,20 +204,20 @@ violaMvtII = \relative c
   <ees c>2\ff |
   \repeat unfold 8 {\times 4/6 {\repeat tremolo 6 <ees c>16}} |
   \times 2/3 {<ees c> <fis a> <fis a>} \times 2/3 {<fis a> <fis a> <fis a>}
-    \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 <fis a>}} |
+  \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 <fis a>}} |
   \repeat unfold 4 {\times 4/6 {\repeat tremolo 6 <f aes>}} |
   \times 2/3 {f <b d> <b d>} \times 2/3 {<b d>\> <b d> <b d>}
-    << {s4 | s\p} {\repeat unfold 9 {\times 4/6 {\repeat tremolo 6 <b d>16}}} >> | %Added 'p' to be consistent with violins.
+  << {s4 | s\p} {\repeat unfold 9 {\times 4/6 {\repeat tremolo 6 <b d>16}}} >> | %Added 'p' to be consistent with violins.
   \repeat unfold 7 {\times 4/6 {\repeat tremolo 6 c}}
-    \times 4/6 {\repeat tremolo 6 b} |
+  \times 4/6 {\repeat tremolo 6 b} |
   \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <aes f>}} |
   \crescTextCresc
   \times 2/3 {<aes f> <b d> <b d>} \times 2/3 {<b d>\< <b d> <b d>}
-    \times 4/6 {\repeat tremolo 6 <b d>} |
+  \times 4/6 {\repeat tremolo 6 <b d>} |
   \times 2/3 {<bes d>\> <bes d> <bes d>}
-    \repeat unfold 3 {\times 2/3 {r bes bes}} |
+  \repeat unfold 3 {\times 2/3 {r bes bes}} |
   \times 2/3 {r bes\p bes} \times 2/3 {r c c}
-    \times 2/3 {bes c bes} \times 2/3 {aes g f} |
+  \times 2/3 {bes c bes} \times 2/3 {aes g f} |
   bes4( aes8 g) |
   f2\< |
   \dimHairpin
@@ -288,4 +288,3 @@ violaMvtII = \relative c
   ees8 r <c c'>\f r |
   c4.\fermata
 }
-

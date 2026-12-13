@@ -264,28 +264,28 @@ alto = {
   la'2. sol'4 |
   la'4 la'2 la'4 |
 
- %7
- si'2. la'4 |
- la'4 la'2 la'4 |
- sol'2. fa'4 |
- mi' fa'2 mi'4 |
- fad'2 mi'2 |
+  %7
+  si'2. la'4 |
+  la'4 la'2 la'4 |
+  sol'2. fa'4 |
+  mi' fa'2 mi'4 |
+  fad'2 mi'2 |
 
- re'4 re' mi' mi' |
- dod'2 mi' |
- mi'4( re'8) dod'  si4( fa'8[ re')] |
- dod'2. mi'4
- fad'4 la'2 la'4 |
+  re'4 re' mi' mi' |
+  dod'2 mi' |
+  mi'4( re'8) dod'  si4( fa'8[ re')] |
+  dod'2. mi'4
+  fad'4 la'2 la'4 |
 
- lad'2.. si'8 |
- la'!4 la'2 la'8[ sol'] |
- fad'4 r la'2 |
- la'2 dod'2 |
- re'1
+  lad'2.. si'8 |
+  la'!4 la'2 la'8[ sol'] |
+  fad'4 r la'2 |
+  la'2 dod'2 |
+  re'1
 
 }
 tenor = {
-    r4
+  r4
   R1*4
   r4 r8 re'8 re'4 dod'4 |
 
@@ -378,7 +378,7 @@ tenor = {
   re'4 re'2 dod'4 |
   re'4 r dod'2 |
   re'2 la2 |
-   la1
+  la1
 }
 bass = {
   la8. la16 |
@@ -491,56 +491,56 @@ sephardi =\lyricmode{
   \tag #'bass {
     Lam -- na -- tse -- ach, mas -- kil lib -- ney  ko -- rach.
   }
-Ke -- a -- yal, ta -- a -- rog al  a -- fi -- kei ma -- yim ken
+  Ke -- a -- yal, ta -- a -- rog al  a -- fi -- kei ma -- yim ken
   naf -- shi ta -- a -- rog e -- le -- ko e -- lo -- him.
 
-Tza -- me -- ah naf -- shi, le -- lo -- him le -- el chai:
+  Tza -- me -- ah naf -- shi, le -- lo -- him le -- el chai:
   Ma -- tai a -- vo; ve -- e -- ra -- eh pe -- nei e -- lo -- him.
 
-Ha -- ye -- tah li dim -- a -- ti le -- chem, yo -- mam va -- lay -- lah
+  Ha -- ye -- tah li dim -- a -- ti le -- chem, yo -- mam va -- lay -- lah
   Be -- e -- mor ei -- loy kol ha -- yom, a -- yeh, a -- yeh  e -- lo -- he -- cha?
-                                A -- yeh, a -- yeh, a -- yeh  e -- lo -- he -- cha?
+  A -- yeh, a -- yeh, a -- yeh  e -- lo -- he -- cha?
 
-El -- leh ez -- ke -- rah,  ve -- esh -- pe -- chah a -- lay naf -- shi
+  El -- leh ez -- ke -- rah,  ve -- esh -- pe -- chah a -- lay naf -- shi
   Ki e -- e -- vor ba -- sach, e -- dad -- dem ad -- beit e -- lo -- him:
   Be -- kol rin -- nah ve -- to -- dah; ha -- mon cho -- geg.
 
-\tag #'bass {
-  Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi a -- lay
-}
-Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi a -- lay:
+  \tag #'bass {
+    Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi a -- lay
+  }
+  Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi a -- lay:
   Ho -- chi -- li le -- lo -- him! Ki od o -- den -- nu ye -- shu -- ot pa -- nav,
   ye -- shu -- ot po -- nov, ye -- shu -- ot po -- nov, ye -- shu -- ot pa -- pav!
   Ho -- chi -- li le -- lo -- him, ki od o -- den -- nu ye -- shu -- ot pa -- nav,
-                             	     ye -- shu -- ot pa -- nav, pa -- nav, pa -- nav!
+  ye -- shu -- ot pa -- nav, pa -- nav, pa -- nav!
 }
 ashkenazi =\lyricmode{
   % similar to manuscript but internationalized
   \tag #'bass {
     Lam -- na -- tse -- ach, mas -- kil lib -- ney  ko -- rach.
   }
-Ke -- a -- yal, ta -- a -- rog al   a -- fi -- kei mo -- yim ken
+  Ke -- a -- yal, ta -- a -- rog al   a -- fi -- kei mo -- yim ken
   naf -- shi ta -- a -- rog e -- le -- ko e -- lo -- him.
 
-Tzo -- me -- oh naf -- shi, le -- lo -- him le -- el choi:
+  Tzo -- me -- oh naf -- shi, le -- lo -- him le -- el choi:
   Mo -- sai o -- vo; ve -- e -- ro -- eh pe -- nei e -- lo -- him.
 
-Ho -- ye -- soh li dim -- o -- si le -- chem, yo -- mom vo -- loy -- loh
+  Ho -- ye -- soh li dim -- o -- si le -- chem, yo -- mom vo -- loy -- loh
   Be -- e -- mor ei -- loy kol ha -- yom, a -- yeh, a -- yeh  e -- lo -- he -- cho?
-                                A -- yeh, a -- yeh, a -- yeh  e -- lo -- he -- cho?
+  A -- yeh, a -- yeh, a -- yeh  e -- lo -- he -- cho?
 
-El -- leh ez -- ke -- rah,  ve -- esh -- pe -- chah a -- lay naf -- shi
+  El -- leh ez -- ke -- rah,  ve -- esh -- pe -- chah a -- lay naf -- shi
   Ki e -- e -- vor ba -- sach, e -- dad -- dem ad -- beit e -- lo -- him:
   Be -- kol rin -- nah ve -- to -- do; ha -- mon cho -- geg.
 
-\tag #'bass {
-  Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi o -- lay
-}
-Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi o -- lay:
+  \tag #'bass {
+    Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi o -- lay
+  }
+  Mah tish -- to -- cha -- chi, naf -- shi vat -- te -- he -- mi o -- lay:
   Ho -- chi -- li le -- lo -- him! Ki od o -- den -- nu ye -- shu -- ot po -- nov,
   ye -- shu -- ot po -- nov, ye -- shu -- ot po -- nov, ye -- shu -- ot po -- nov!
   Ho -- chi -- li le -- lo -- him, ki od o -- den -- nu ye -- shu -- ot po -- nov,
-                             	     ye -- shu -- ot po -- nov, po -- nov, po -- nov!
+  ye -- shu -- ot po -- nov, po -- nov, po -- nov!
 }
 
 paroles = \sephardi % Define lyrics type

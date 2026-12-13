@@ -123,7 +123,8 @@ violoncelliI =  \relative c {
     \acciaccatura { a16  b }
     a4-. r r
     R2.
-    r4 r e'4^\accent\f^\markup{\whiteout "pizz."} }
+    r4 r e'4^\accent\f^\markup{\whiteout "pizz."}
+  }
   \alternative {
     {a4^\accent r r } {a4^\accent r e,\pp a, r r R2.\fermataMarkup R }
   }
@@ -239,10 +240,9 @@ violoncelliII =  \relative c {
     e, r e'
     a, r r
     R2.
-    r4 r e\f^\accent }
+    r4 r e\f^\accent
+  }
   \alternative {
     {a4^\accent r r } { a4^\accent r e\pp a, r r R2.\fermataMarkup R }
   }
 }
-
-

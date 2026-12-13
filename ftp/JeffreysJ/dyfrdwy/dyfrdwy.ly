@@ -5,7 +5,7 @@ globalDyfrdwy = {
   \override Staff.TimeSignature #'style = #'()
   \time 4/4
   \partial 4
-  \skip 4*8 \bar "||" \skip 4*8 \bar "||" \break 
+  \skip 4*8 \bar "||" \skip 4*8 \bar "||" \break
   \skip 4*8 \bar "||" \skip 4*5 \partial 4*3 \skip 4*3 \bar "|."
 }
 
@@ -38,7 +38,7 @@ tbAmenDyfrdwy = {
 lyrAmen = \lyricmode {
   A -- men.
 }
-  
+
 verseA = \lyricmode {
   Y Sawl ni rod -- ia, ded -- wydd yw,
   Yn ol drwg ys -- tryw gyng -- hor;
@@ -78,37 +78,41 @@ verseC = \lyricmode {
   maintainer = "Brian M. Ames"
   maintainerEmail = "bmames@apk.net"
   maintainerWeb = "http://junior.apk.net/~bmames"
- footer = "Mutopia-2007/09/11-1033"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2007/09/11-1033"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
-\score { 
+\score {
 
   \context ChoirStaff <<
-    \context Staff = sa { << 
-      \clef treble
-      {\globalDyfrdwy \globalAmenDyfrdwy }
-      \context Voice = VA { \saMusicDyfrdwy \saAmenDyfrdwy }
-      \lyricsto "VA" \context Lyrics = lyricsUno {\set stanza = "1." \verseA \lyrAmen}
-      \lyricsto "VA" \context Lyrics = lyricsDue {\set stanza = "2." \verseB}
-      \lyricsto "VA" \context Lyrics = lyricsTre {\set stanza = "3." \verseC}
-    >> }
-    \context Staff = tb { << 
-      \clef bass
-      \globalDyfrdwy
-      \context Voice = VC { \tbMusicDyfrdwy \tbAmenDyfrdwy }
-    >> }
+    \context Staff = sa {
+      <<
+        \clef treble
+        {\globalDyfrdwy \globalAmenDyfrdwy }
+        \context Voice = VA { \saMusicDyfrdwy \saAmenDyfrdwy }
+        \lyricsto "VA" \context Lyrics = lyricsUno {\set stanza = "1." \verseA \lyrAmen}
+        \lyricsto "VA" \context Lyrics = lyricsDue {\set stanza = "2." \verseB}
+        \lyricsto "VA" \context Lyrics = lyricsTre {\set stanza = "3." \verseC}
+      >>
+    }
+    \context Staff = tb {
+      <<
+        \clef bass
+        \globalDyfrdwy
+        \context Voice = VC { \tbMusicDyfrdwy \tbAmenDyfrdwy }
+      >>
+    }
   >>
 
   \midi {
     \context {
       \Score tempoWholesPerMinute = #(ly:make-moment 92 4)
-    } 
+    }
   }
-  
+
   \layout {
     indent = 0.0\pt
     pagenumber = 1
   }
-  
+
 }

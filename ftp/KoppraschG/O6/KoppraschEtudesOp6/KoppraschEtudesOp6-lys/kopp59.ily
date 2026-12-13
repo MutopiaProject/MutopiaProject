@@ -59,4 +59,3 @@ koppFiftyNine = \relative c'
   a8 r a' r |
   a,4. r16 \bar "|."
 }
-

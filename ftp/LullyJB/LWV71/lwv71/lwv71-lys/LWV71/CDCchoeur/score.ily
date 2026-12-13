@@ -9,10 +9,12 @@
     \newStaffWithLyrics <<
       \global \voixHauteContre \includeNotes "voix-haute-contre"
     >> \includeLyrics "paroles-haute-contre"
-    \newStaff << \global \quinte \includeNotes "quinte"
-                 \includeFigures "chiffres" >>
+    \newStaff <<
+      \global \quinte \includeNotes "quinte"
+      \includeFigures "chiffres"
+    >>
   >>
-  \layout { 
+  \layout {
     indent = \noindent
     \context { \Staff \remove "Time_signature_engraver" }
   }

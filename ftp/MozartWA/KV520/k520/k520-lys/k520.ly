@@ -10,7 +10,7 @@
   subtitle = "Lied for voice and piano, KV 520"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
   piece = "Andante."
-  
+
   mutopiatitle = "Als Luise die Briefe ihres ungetreuen Liebhabers verbrannte"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 520"
@@ -52,16 +52,16 @@
           \set Staff.midiInstrument = #"clarinet"
           \set Staff.instrumentName = \markup { "Singstimme." }
 
-	  \autoBeamOff
+          \autoBeamOff
           \melody
         }
         \new Lyrics \lyricsto mel { \text }
       >>
-      
+
       \new PianoStaff <<
         \set PianoStaff.midiInstrument = #"acoustic grand"
         \set PianoStaff.instrumentName = \markup { "Pianoforte." }
-        
+
         \context Staff = upper \upper
         \context Dynamics=dynamics \dynamics
         \context Staff = lower <<
@@ -70,10 +70,10 @@
         >>
       >>
     >>
-    
+
     \layout {
       \context { \Staff \RemoveEmptyStaves }
-    }  
+    }
 
     \midi
     {
@@ -87,7 +87,7 @@
         \PianoStaff
         \accepts Dynamics
       }
-      \tempo 4 = 60 
-    }  
+      \tempo 4 = 60
+    }
   }
 }

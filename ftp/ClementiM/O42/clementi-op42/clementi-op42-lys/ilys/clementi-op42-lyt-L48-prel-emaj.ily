@@ -4,9 +4,9 @@
 % LESSON XLVIII. Prelude in F minor.
 
 \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonXLVIIIUpperPrel }
-	  	  \new Staff = "lower" { \global \LessonXLVIIILowerPrel }
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" { \global \LessonXLVIIIUpperPrel }
+    \new Staff = "lower" { \global \LessonXLVIIILowerPrel }
+  >>
+  \layout { }
 }

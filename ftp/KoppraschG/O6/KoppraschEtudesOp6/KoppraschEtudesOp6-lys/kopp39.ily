@@ -34,4 +34,3 @@ koppThirtyNine = \relative c'
   c,-. e( g e) e'-. e,( g e) g'-. e,( g e) e'-. e,( g e) |
   c'-. e,( g e) c-. e( g e) c4 r | \bar "|."
 }
-

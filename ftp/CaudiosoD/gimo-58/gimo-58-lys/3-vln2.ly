@@ -55,10 +55,10 @@ IIIVlnII =  \relative c'' {
   R2*6 |
   %139
   b4 b~ | b ais | b r | d \grace{e16[ fis]}
- g4 | fis16 e d8 r e | c a d, c' |
-  %145 Note: The e has a dot over it, but I assume it's just a drop of ink that got there by mistake.  
+  g4 | fis16 e d8 r e | c a d, c' |
+  %145 Note: The e has a dot over it, but I assume it's just a drop of ink that got there by mistake.
   b16 c d8 r e | c a d, c' | b16 a g8 a a | bes2 | a4 as | g2 | f | g4 es |
-   d8[ d']  bes[ g] | <fis' a, d,>4 <g bes, d,> |
+  d8[ d']  bes[ g] | <fis' a, d,>4 <g bes, d,> |
   %155 page 28
   <fis a, d,>8 d bes g | <fis' a, d,>4 <g bes, d,> | <fis a, d,>8 d bes g |
   %158
@@ -82,4 +82,3 @@ IIIVlnII =  \relative c'' {
   %235 Note: One bar somewhere should be removed.
   <g' b, d,>2 \bar "|."
 }
-

@@ -23,19 +23,22 @@ SgMdTimpani =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 2 1)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 2 1)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoIV
 
   \tag #'partScore {
-    <<{
-      \once \override MultiMeasureRest #'minimum-length = #14
-      R1}
-      {s2 s1 * 0 ^\markup {"[in D & A]"}}>>
+    <<
+      {
+        \once \override MultiMeasureRest #'minimum-length = #14
+        R1
+      }
+      {s2 s1 * 0 ^\markup {"[in D & A]"}}
+    >>
   }
   \elseTag #'partScore {
     <<{R1}{s1 * 0 ^\markup {"[in D & A]"}}>>
@@ -128,7 +131,7 @@ SgMdTimpani =
   R1 * 3
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVRit
 
   R1
@@ -136,13 +139,13 @@ SgMdTimpani =
   \grace {d16[d16]}	% placer les gracenote AVANT la marque d'avancement et le tempo
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
 
   \mark \default
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   d4 \f r r2
   R1 * 4
@@ -159,7 +162,7 @@ SgMdTimpani =
   r4 a8 \f a d4 d8 d
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a4 d a d
   a d
@@ -252,24 +255,24 @@ SgMdTimpani =
   R1 * 9
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIVPRit
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
 
   R1 * 4
 
   \mark \default
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIVIT
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #16
+  \once \override MultiMeasureRest #'minimum-length = #16
   R1 * 39
 
   \mark \default
@@ -326,7 +329,7 @@ SgMdTimpani =
 
   d1 \<
   \tag #'partScore
-    \noBreak
+  \noBreak
   d1
   d1
   d1
@@ -354,9 +357,10 @@ SgMdTimpani =
   r8 d a4 r2
 
   \tag #'partScore {
-    <<{
-      r2 a4 \f r
-      \repeat unfold 12 {r2 a4 r}
+    <<
+      {
+        r2 a4 \f r
+        \repeat unfold 12 {r2 a4 r}
       }
       \new Voice
       {
@@ -364,7 +368,8 @@ SgMdTimpani =
         \override PercentRepeatCounter #'outside-staff-priority = #51
         \override PercentRepeat #'transparent = ##t
         \repeat percent 13 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     r2 a4 \f r
@@ -374,12 +379,13 @@ SgMdTimpani =
   \mark \default
 
   \tag #'partScore {
-    <<{
-      a1 \fpp \startTrillSpan
-      \repeat unfold 5 a1
-      a1 \ppp
-      \repeat unfold 7 a1
-      <<{a1}{s4 s s s8 s \stopTrillSpan}>>
+    <<
+      {
+        a1 \fpp \startTrillSpan
+        \repeat unfold 5 a1
+        a1 \ppp
+        \repeat unfold 7 a1
+        <<{a1}{s4 s s s8 s \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -388,7 +394,8 @@ SgMdTimpani =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #2
         \repeat percent 15 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     a1 \fpp \startTrillSpan
@@ -467,14 +474,15 @@ SgMdTimpani =
   a r a r
 
   \tag #'partScore {
-    <<{
-      \repeat unfold 3 {
+    <<
+      {
+        \repeat unfold 3 {
+          d1 \ffz \startTrillSpan
+          <<{d1}{s4 s4 s4 s8 s16 s \stopTrillSpan}>>
+        }
         d1 \ffz \startTrillSpan
+        d1
         <<{d1}{s4 s4 s4 s8 s16 s \stopTrillSpan}>>
-      }
-      d1 \ffz \startTrillSpan
-      d1
-      <<{d1}{s4 s4 s4 s8 s16 s \stopTrillSpan}>>
 
       }
       \new Voice
@@ -484,7 +492,8 @@ SgMdTimpani =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #2
         \repeat percent 9 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     \repeat unfold 3 {
@@ -542,11 +551,12 @@ SgMdTimpani =
   d r r2
 
   \tag #'partScore {
-    <<{
-      d1 \ff \startTrillSpan
-      \repeat unfold 3 d1
-      <<{d1}{s4 s4 s4 s8 s16 s \stopTrillSpan}>>
-      \repeat unfold 3 <<{d1 \ffz}{s4 \startTrillSpan s4 s4 s8 s16 s \stopTrillSpan}>>
+    <<
+      {
+        d1 \ff \startTrillSpan
+        \repeat unfold 3 d1
+        <<{d1}{s4 s4 s4 s8 s16 s \stopTrillSpan}>>
+        \repeat unfold 3 <<{d1 \ffz}{s4 \startTrillSpan s4 s4 s8 s16 s \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -555,7 +565,8 @@ SgMdTimpani =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #2
         \repeat percent 8 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     d1 \ff \startTrillSpan

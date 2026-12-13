@@ -5,7 +5,7 @@
       \set Staff.shortInstrumentName = \markup { \concat { 1 \super è } N }
       \global \clef "vdessus" \includeNotes "nymphe1"
     >> \includeLyrics "paroles1"
-    \newHaraKiriStaff \withLyrics << 
+    \newHaraKiriStaff \withLyrics <<
       \characterName \markup \center-align \smallCaps { Deuxième Nymphe }
       \set Staff.shortInstrumentName = \markup { \concat { 2 \super è } N }
       \global \clef "vbas-dessus" \includeNotes "nymphe2"

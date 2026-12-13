@@ -32,4 +32,4 @@ sol2 r |
 r mib4 (-"doux" re )|
 do4. ( sib,8 ) la,4 ( sol, )|
 fad, ( sol, ) do, ( re, )|
-sol,2 
+sol,2

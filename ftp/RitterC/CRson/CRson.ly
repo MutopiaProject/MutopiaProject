@@ -17,17 +17,17 @@
   maintainer = "Tim Knigge"
   maintainerEmail = "tim@asset-control.com"
   lastupdated = "2005-01-02"
-  
+
   footer = "Mutopia-2005/01/02-130"
   tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
-}  
+}
 
 #(set-global-staff-size 20)
 \include "nederlands.ly"
 
 \layout {
   indent = 0
-%  interscorelinefill = 3.0\pt
+  %  interscorelinefill = 3.0\pt
 }
 
 global =  {
@@ -47,7 +47,7 @@ upOne = \context Voice = "one"  \relative c' {
   \set Staff.midiInstrument = "church organ"
 
   s2  d32[ a d e f g e f]  d[ e f g a b cis a] |
-   d16[ cis32 b a g f e] s2. |
+  d16[ cis32 b a g f e] s2. |
   r1 d'~ |
   d2 e <d f> <cis e> |
   d2. c4 bes2 a~ |
@@ -102,18 +102,18 @@ upOne = \context Voice = "one"  \relative c' {
   cis2 d~ d cis |
   d1 |
   r16  f'[ e d]  c[ d c  bes]  a[ d c bes]  a[ bes a g] |
-   f[ bes a g]  f[ g e g]  f[ g e g]  f[ g e g] |
-   f[ c d e]  f[ g a bes]  c8.[ bes16]  a[ g f g] |
-   e[ c' d e]  f[ g a bes]  c8.[ bes16]  a[ g f g] |
-   e[ f g8] r16 f r e r d r c r bes r a |
+  f[ bes a g]  f[ g e g]  f[ g e g]  f[ g e g] |
+  f[ c d e]  f[ g a bes]  c8.[ bes16]  a[ g f g] |
+  e[ c' d e]  f[ g a bes]  c8.[ bes16]  a[ g f g] |
+  e[ f g8] r16 f r e r d r c r bes r a |
   r g r f r e r f <e g>2 |
   r16  c''[ bes a]  g[ a g f]  e[ a g f]  e[ f e d] |
-   c[ f e d]  c[ d c bes]  a[ d c bes]  a[ bes a g] |
-   f[ bes a g]  f[ g f e]  d[ e cis e]  d[ e cis e] |
-   d[ e cis e]  d[ e cis e]  d[ a b cis]  d[ e f g] |
-   a8.[ g16]  f[ e d e]  cis[ a' b cis]  d[ e f g] |
-   a8.[ g16]  f16[ e d e]  cis[ d e8]  a,16[ d g, c] |
-   f,[ bes e, a]  d,[ g c, f]  bes,[ e a, d]  g,[ cis] r d |
+  c[ f e d]  c[ d c bes]  a[ d c bes]  a[ bes a g] |
+  f[ bes a g]  f[ g f e]  d[ e cis e]  d[ e cis e] |
+  d[ e cis e]  d[ e cis e]  d[ a b cis]  d[ e f g] |
+  a8.[ g16]  f[ e d e]  cis[ a' b cis]  d[ e f g] |
+  a8.[ g16]  f16[ e d e]  cis[ d e8]  a,16[ d g, c] |
+  f,[ bes e, a]  d,[ g c, f]  bes,[ e a, d]  g,[ cis] r d |
   <cis e>2\fermata r |
   r4 a'4 a a~ |
   a  g8[\trill fis] g2~ |
@@ -208,7 +208,7 @@ upTwo = \context Voice = "two"  \relative c' {
   cis2 d |
   d cis |
   s1 |
-  s | 
+  s |
 }
 
 downOne = \context Voice = "three"  \relative c {
@@ -272,18 +272,18 @@ downOne = \context Voice = "three"  \relative c {
   e2 f e1 |
   d |
   r2 r16  f'[ e d]  c[ d c bes] |
-   a[ d c bes]  a[ bes g bes]   a[ bes g bes]  a[ bes g bes] |
-   a8.[ <g bes>16] <f a c>4 r16  c[ d e]  f[ g a bes] |
-   c8.[ bes16]  a[ g f g]  e[ c' d e] \clef treble  f[ g a bes] |
-   c8.[ <bes d>16] <a c>8[ <g bes>] <f a>[ <e g> <d f> <c e>] |
+  a[ d c bes]  a[ bes g bes]   a[ bes g bes]  a[ bes g bes] |
+  a8.[ <g bes>16] <f a c>4 r16  c[ d e]  f[ g a bes] |
+  c8.[ bes16]  a[ g f g]  e[ c' d e] \clef treble  f[ g a bes] |
+  c8.[ <bes d>16] <a c>8[ <g bes>] <f a>[ <e g> <d f> <c e>] |
   \clef bass <bes d>[ <a c> <g bes> <f a>] \stemUp <c g'>2 |
   \clef treble \stemDown r2 r16  c''[ bes a]  g[ a g f] |
-   e[ a g f]  e[ f e d]  c[ f e d]  c[ d c bes] |
+  e[ a g f]  e[ f e d]  c[ f e d]  c[ d c bes] |
   \clef bass  a[ d c bes]  a[ bes a g]  f[ g e g]  f[ g e g] |
-   f[ g e g]  f[ g e g]  f8.[ <e g>16] <d f a>4 |
+  f[ g e g]  f[ g e g]  f8.[ <e g>16] <d f a>4 |
   r16  a16[ b cis]  d[ e f g]  a8.[ g16]  f[ e d e] |
-   cis[ a' b cis]  d[ e f g]  a8.[ g16]  f8[ e] |
-   d[ c bes a]  g[ f e <d f>] |
+  cis[ a' b cis]  d[ e f g]  a8.[ g16]  f8[ e] |
+  d[ c bes a]  g[ f e <d f>] |
   <a e'>2 r |
   r4 \stemUp <a' c> <a c> <a c> |
   bes1 |
@@ -294,7 +294,7 @@ downOne = \context Voice = "three"  \relative c {
   a2 a4. a8 |
   bes4  c8[ bes] a4 g  |
   <fis a>1 |
- }
+}
 
 downTwo = \context Voice = "four"  \relative c {
   \clef bass
@@ -304,7 +304,7 @@ downTwo = \context Voice = "four"  \relative c {
   s1 |
   s2. r16  d16[ d,8] |
   r1 <d a'>~ |
-  <d a'>~ <d a'> |  
+  <d a'>~ <d a'> |
   s\breve |
   s\breve |
   s2 g' f d |
@@ -473,21 +473,21 @@ bass = \context Voice = "five"  \relative c, {
     \context PianoStaff <<
       \set PianoStaff.followVoice = ##t
       \context Staff = "treble" <<
-        \global 
+        \global
         \upOne
         \upTwo
-      >>	
+      >>
       \context Staff = "bass" <<
-        \global 
+        \global
         \downOne
         \downTwo
-      >>   
+      >>
     >>
     \context Staff = "pedal" <<
-      \global 
+      \global
       \set Staff.minimumVerticalExtent = #'(-3 . 3)
       \bass
-    >>   
+    >>
   >>
   \midi {
     \tempo 4=120
@@ -496,4 +496,3 @@ bass = \context Voice = "five"  \relative c, {
     linewidth = 19.0\cm
   }
 }
-

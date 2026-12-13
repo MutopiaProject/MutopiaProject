@@ -166,4 +166,3 @@ violinIIMvtII = \relative c'
   \repeat unfold 3 <cis e,>8 <d d,>4 r8 |
   \repeat unfold 3 <fis a,>8 <fis a,>4 r8 |
 }
-

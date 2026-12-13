@@ -2,12 +2,12 @@
 
 ILute = \relative c {
   \key f \major
-  \time 2/4 
+  \time 2/4
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8) . (4))
-      ((1 . 16) . (4 4))
-    )))
+                                   (end . (
+                                            ((1 . 8) . (4))
+                                            ((1 . 16) . (4 4))
+                                            )))
   \set Score.skipBars = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
@@ -31,9 +31,11 @@ ILute = \relative c {
   a4 r |
   % 46
   R2 |
-  \times 2/3 {f'16 a g f g a a, a' g f g a |
-  % 48
-  bes, a' g f g a c, a' g f g a} |
+  \times 2/3 {
+    f'16 a g f g a a, a' g f g a |
+    % 48
+    bes, a' g f g a c, a' g f g a
+  } |
   % 49
   d,4 r |
   % 50
@@ -55,16 +57,18 @@ ILute = \relative c {
   % 83
   gis, f' e d gis, f' e d |
   % 84
-  \times 2/3 {c16 a' b c b a c, a' b c b a |
-  % 85
-  d, a' b c b a e a b c b a |
-  % 86
-  f a b c b a c, a' b c b a |
-  % 87
-  d, a' b c b a e gis a b a gis} |
+  \times 2/3 {
+    c16 a' b c b a c, a' b c b a |
+    % 85
+    d, a' b c b a e a b c b a |
+    % 86
+    f a b c b a c, a' b c b a |
+    % 87
+    d, a' b c b a e gis a b a gis
+  } |
   % 88
   a4 r |
-  % 89 
+  % 89
   R2 |
   % 90
   r4 \times 2/3 {r16 c, d e fis gis} |
@@ -84,7 +88,7 @@ ILute = \relative c {
   <d a f>8 d16 e f d a' cis, |
   % 110
   d4 r |
-  % 111 
+  % 111
   R2 |
   % 112
   r16 a'16 e a cis, a' b, a' |
@@ -157,14 +161,16 @@ ILute = \relative c {
   % 148
   a f e d a8 cis |
   % 149
-  \times 2/3 {d16 d e f e d d e f f e d |
-  % 150
-  d e f f e d d e f f e d} |
+  \times 2/3 {
+    d16 d e f e d d e f f e d |
+    % 150
+    d e f f e d d e f f e d
+  } |
   % 151
   d16 f e d a8 cis |
   % 152
   d4 r |
-  % 153 
+  % 153
   R2*29 |
   % 182
   R2^\fermataMarkup

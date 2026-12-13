@@ -8,7 +8,7 @@ instrument = "Trumpet"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\trombeStaff 
-	\layout {}
-	\include "coriolan-midi.ly"
+  \trombeStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

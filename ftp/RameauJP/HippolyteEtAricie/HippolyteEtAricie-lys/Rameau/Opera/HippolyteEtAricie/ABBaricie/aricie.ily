@@ -30,4 +30,4 @@ r4 r fad''8 sol'' |
 sol''2 fad''8 mi''16 [ red'' ]|
 \appoggiatura red''8 mi''2 dod''8. si'32 [ lad' ]|
 si'8 [ la'16 sol' ] fad'4. si'8 |
-si'4 
+si'4

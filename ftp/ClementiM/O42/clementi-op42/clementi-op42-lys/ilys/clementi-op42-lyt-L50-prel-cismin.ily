@@ -6,9 +6,9 @@
 %---------------------------DEFINITIONS
 
 \score {
-	  \new PianoStaff <<
-	  	  \new Staff = "upper" { \global \LessonLPrelUpper }
-	  	  \new Staff = "lower" { \global \LessonLPrelLower }
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" { \global \LessonLPrelUpper }
+    \new Staff = "lower" { \global \LessonLPrelLower }
+  >>
+  \layout { }
 }

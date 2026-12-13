@@ -15,9 +15,9 @@
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "From section IV of this book which contains 12 studies."
 
- footer = "Mutopia-2016/10/25-2138"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/10/25-2138"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -27,7 +27,7 @@
   markup-markup-spacing #'padding = #1.2
   top-margin = #8
   bottom-margin = #12
-%  system-count = #8
+  %  system-count = #8
 }
 
 mbreak = {} % { \break }
@@ -118,7 +118,7 @@ upperVoice = \fixed c {
   r8 <a d' fis'>8[ r <a\4 cis'\3 a'>8] |
   <<{\voiceOne <fis' d''\1>4 <fis a d'>8 q}\\{\voiceThree\stemDown d'4\3 s}>> |
   d'2
-  
+
   \bar "|."
 }
 
@@ -201,7 +201,7 @@ lowerVoice = \fixed c {
       \context Voice = "lowerVoice" \lowerVoice
     >>
     \new Dynamics { \mydynamics }
-%{
+    %{
     % tabs have been developed, just uncomment this section
     \new TabStaff = "Guitar tabs" \with {
       restrainOpenStrings = ##t
@@ -211,7 +211,7 @@ lowerVoice = \fixed c {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

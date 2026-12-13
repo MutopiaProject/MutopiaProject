@@ -12,7 +12,7 @@ pianoRightMvtIII = \relative c'
   << {aes4(\arpeggio a8 bes4\arpeggio f8)} \\ {<ees ces>4.\arpeggio d\arpeggio} >>
   \clef treble
   << {<bes'' ges>8( <aes f> <ges ees> <aes f>4 ges8)} \\ {bes,4. d4 ees8} >> |
-  %TODO: swap the notes in the voices for the last half of this measure. I 
+  %TODO: swap the notes in the voices for the last half of this measure. I
   %couldn't figure out how to make the slur cross voices.
   << {<bes' ges>8( <aes f> <ges ees> g4 aes8)} \\ {bes,4. <ces ces'>} >> |
   << {<ees' bes>4. <ees ees,>} \\ {ees,4. g4( aes8)} >> |
@@ -63,16 +63,16 @@ pianoRightMvtIII = \relative c'
   bes'''8( f' ges f bes, des |
   ees des bes des ees f) |
   <ges ges,>( <f f,> <des des,>
-    #(set-octavation 1)
-    <f f,> <ges ges,> <aes aes,>) |
+  #(set-octavation 1)
+  <f f,> <ges ges,> <aes aes,>) |
 
   %9/8
   <bes bes,>( <aes aes,> <f f,> <aes aes,> <bes bes,> <c aes c,>~) <c aes c,> <c aes c,>4 |
 
   %6/8
   <des aes des,>4
-    #(set-octavation 0)
-    <des, fes, des>8~ <des fes, des> <des, aes>4 |
+  #(set-octavation 0)
+  <des, fes, des>8~ <des fes, des> <des, aes>4 |
   <cis a>4 <a' cis, a>8~ <a cis, a> <e' a, e>4 |
   <fis a, fis>4 <a, fis a,>8~ <a fis a,> <a, fis>4 |
   <d a>4 <a' d, a>8~ <a d, a> <d a d,>4 |
@@ -99,11 +99,11 @@ pianoRightMvtIII = \relative c'
   %The slur becomes wild without this tweak.
   \once \override Slur #'positions = #'(6 . 0)
   <ees, ces>16*2/3( <ges ces> <ees ces>
-    <ges ces> <ees ces> <ges ces>
-    <ees bes> <ges bes> <ees bes>
-    <f bes> <des bes> <f bes>
-    <bes, f> <des f> <bes f>
-    <c f> <a f> <c f>) |
+  <ges ces> <ees ces> <ges ces>
+  <ees bes> <ges bes> <ees bes>
+  <f bes> <des bes> <f bes>
+  <bes, f> <des f> <bes f>
+  <c f> <a f> <c f>) |
   <<
     {
       \repeat unfold 9 {<aes f>16*2/3 <d f>}
@@ -119,7 +119,7 @@ pianoRightMvtIII = \relative c'
     {s16*2/3( s16*2/3*16 s16*2/3)}
   >> |
   <ees, ces>16 <ges ces> <ees ces> <ges ces> <ees bes> <ges bes>
-    <des bes> <f bes> <des bes> f <c a> f |
+  <des bes> <f bes> <des bes> f <c a> f |
   <aes, f>( \repeat unfold 5 {<f' ees> <aes, f>} <f' d>) |
   \clef bass
   <aes, f>8( \repeat unfold 4 {<ces ees> <aes f>} <bes d> <aes f> <bes d>) |
@@ -181,7 +181,7 @@ pianoRightMvtIII = \relative c'
   <d d,>8( <a' a,> <bes bes,> <a a,> <d, d,> <f f,> |
   <g g,> <f f,> <d d,> <f f,> <g g,> <a a,>~) |
   <a a,>4 r8 r8. \clef bass d,,,,16~( <f d>8) |
-  r16 <f d> <d' f,>8 r16 \clef treble <f d>16 <d' f,>8 r16 <f d f,>16 <d' aes f des>8 | 
+  r16 <f d> <d' f,>8 r16 \clef treble <f d>16 <d' f,>8 r16 <f d f,>16 <d' aes f des>8 |
   r8. <bes, g>16 <g' ees bes g>8 r8. <fes fes,>16 <bes ges fes bes,>8 |
   r8. <ees, ces aes>16 <aes ees ces>8 r8. <ees bes ges>16 <ges ees bes>8 |
   r8. <ces, aes fes>16 <fes ces aes>8 r8. <ces ges ees>16 <ees ces ges>8 |
@@ -315,23 +315,23 @@ pianoLeftMvtIII = \relative c
   <d, d,>( <bes' bes,> <ces ces,>) |
   \set autoBeaming = ##f
   <ees, ees,>16 <bes'' g ees> <ees bes g>4
-    <des,, des,>16 <bes'' g fes> <fes' bes, g>4 |
+  <des,, des,>16 <bes'' g fes> <fes' bes, g>4 |
   <ces, ces,>16 <ces' aes ees> <ees ces aes>4
-    <bes, bes,>16 <bes' ges ees> <ees bes ges>4 |
+  <bes, bes,>16 <bes' ges ees> <ees bes ges>4 |
   <aes,, aes,>16 <aes' fes ces> <ces aes fes>4
-    <ges, ges,>16 <ges' ees ces> <ces ges ees>4 |
+  <ges, ges,>16 <ges' ees ces> <ces ges ees>4 |
   <f,, f,>16 <f' ees ces> <ces' f, ees>4
-    <bes, bes,>16 <f' bes,> <bes f>4 |
+  <bes, bes,>16 <f' bes,> <bes f>4 |
   <ees, ees,>16 <g ees>[ <bes g>8] <des, des,>
-    <ces ces,>16 <aes' fes>[ <ces aes>8] <aes, aes,> |
+  <ces ces,>16 <aes' fes>[ <ces aes>8] <aes, aes,> |
 
   %D
   <ges ges,>16 \clef treble <ges'' ees bes> <bes ges ees>4
-    \clef bass <f,, f,>16 <des'' bes f> <f des bes>4 |
+  \clef bass <f,, f,>16 <des'' bes f> <f des bes>4 |
   <ees,, ees,>16 <ges' ees> <bes ges>4
-    <des,, des,>16 <des' bes> <f des>4 |
+  <des,, des,>16 <des' bes> <f des>4 |
   <ces, ces,>16 <ees ces>~ <ces' ees, ces>4
-    <c, c,>16 <ees c>~ <c' ees, c>4 |
+  <c, c,>16 <ees c>~ <c' ees, c>4 |
 
   %Tempo I
   \set autoBeaming = ##t
@@ -344,4 +344,3 @@ pianoLeftMvtIII = \relative c
   \repeat unfold 3 {<ees ees,>4( <d d,>8 <ees ees,>4.~) |}
   <ees ees,>4 r8 r4. |
 }
-

@@ -30,25 +30,25 @@ mfp = #(make-dynamic-script "mf p")
 fSpaceP = #(make-dynamic-script "f p")
 
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \smaller \bold $markp }
-#})
+               #{
+                 \once \override Score.RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \smaller \bold $markp }
+               #})
 
 smallTempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'direction = #down
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \small $markp }
-#})
+                    #{
+                      \once \override Score.RehearsalMark #'self-alignment-X = #left
+                      \once \override Score.RehearsalMark #'direction = #down
+                      \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                      \mark \markup { \small $markp }
+                    #})
 
 #(define (format-mark-a-tempo mark context)
-  (make-bold-markup
+   (make-bold-markup
     (make-left-align-markup (make-column-markup
-      `(,(make-markletter-markup (1- mark))
-      ,(make-smaller-markup "a Tempo"))))))
+                             `(,(make-markletter-markup (1- mark))
+                                ,(make-smaller-markup "a Tempo"))))))
 
 outline =
 {
@@ -124,7 +124,7 @@ outline =
   \time 2/2
   \tempoMark "Très animé et en serrant le Mouvt jusqu'à la fin"
   s1*13 |
-  
+
   \mark \default
   s1*22 | \bar "|."
 }
@@ -188,8 +188,7 @@ midiOutline =
   %Très animé et en serrant le Mouvt jusqu'à la fin
   \tempo 2=160
   s1*13 |
-  
+
   %H
   s1*22 |
 }
-

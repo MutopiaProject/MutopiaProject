@@ -10,7 +10,7 @@ layoutStaffSize = #16.5
   inner-margin = 1.85\cm
 }
 \header {
-    scoretype = \violinSoloName
+  scoretype = \violinSoloName
 }
 scoreFile = "violinIScore.ily"
 
@@ -18,5 +18,5 @@ scoreFile = "violinIScore.ily"
 \bookpart {
   \include "common/title_section.ily"
   \singleInstScore \layoutStaffSize \pieceName
-                   << \violinMusic \violinMarks \globalMarksBreaks >>
+  << \violinMusic \violinMarks \globalMarksBreaks >>
 }

@@ -1,17 +1,17 @@
 \version "2.18.0"
 
 \score{
-<<
-	\include \includeFile
->>
-	\layout {}
+  <<
+    \include \includeFile
+  >>
+  \layout {}
 }
 
 \score{
-<<
-	\unfoldRepeats {
-	\include \includeFile
-	}
->>
-	\midi {\tempo 4=\midiTempo}
+  <<
+    \unfoldRepeats {
+      \include \includeFile
+    }
+  >>
+  \midi {\tempo 4=\midiTempo}
 }

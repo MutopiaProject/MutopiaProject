@@ -6,7 +6,7 @@ global = \includeNotes #"global"
     \lyricStaff \markup "Cleopatra." <<
       \keepWithTag #'partUp \global
       { R4.*10 }
-      \cleopatra \includeNotes #"cleopatra" 
+      \cleopatra \includeNotes #"cleopatra"
     >> \includeLyrics #"cleopatra-lyrics"
     \new Staff \with {
       fontSize = #-2

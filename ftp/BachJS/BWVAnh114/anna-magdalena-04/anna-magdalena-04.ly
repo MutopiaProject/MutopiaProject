@@ -18,9 +18,9 @@
   mutopiadate =       "1725"
   mutopiamoreInfo =  "<p>A guitar arrangement and a trumpet duet transcription of this piece can both be found in the Mutopia archive.</p>"
 
- footer = "Mutopia-2017/01/19-75"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2017/01/19-75"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 #(set-global-staff-size 21)
 
@@ -62,11 +62,12 @@ voiceone =  \relative c'' {
     d4  g,8[ fis] g4 |
     e'4  g,8[ fis] g4 | \break
     d'4 c b |
-     a8[ g fis g] a4 |
-     d,8[ e fis g a b] |
+    a8[ g fis g] a4 |
+    d,8[ e fis g a b] |
     c4 b^\prall a |
-     b8[ d] g,4 fis |
-    << { \stemUp g2. \stemNeutral }
+    b8[ d] g,4 fis |
+    <<
+      { \stemUp g2. \stemNeutral }
       { \context Voice = "ii" { << \stemDown { <d b> } >> } }
     >> |
   }
@@ -78,10 +79,11 @@ voicetwo =  \relative c' {
   \key g \major
 
   \repeat "volta" 2 {
-    << { \stemUp { <b d>2 } \stemNeutral }
+    <<
+      { \stemUp { <b d>2 } \stemNeutral }
       { \context Voice = "ii" { << \stemDown g2 >> } }
     >> a4 |
-%     <g b d>2 a4 |
+    %     <g b d>2 a4 |
     b2. |
     c2. |
     b2. |
@@ -107,15 +109,18 @@ voicetwo =  \relative c' {
     b4 d cis |
     d fis, a |
     d d, c'! |
-    << { \stemUp { r4 d2 } \stemNeutral }
+    <<
+      { \stemUp { r4 d2 } \stemNeutral }
       { \context Voice = "ii" { << \stemDown { b2 b4 } >> } }
     >> |
-    << { \stemUp { r4 e2 } \stemNeutral }
+    <<
+      { \stemUp { r4 e2 } \stemNeutral }
       { \context Voice = "ii" { << \stemDown { c2 c4 } >> } }
     >> |
     b4 a g |
     d'2 r4 |
-    << { \stemUp { r4 r fis, } \stemNeutral }
+    <<
+      { \stemUp { r4 r fis, } \stemNeutral }
       { \context Voice = "ii" { << \stemDown d2. >> } }
     >> |
     e4 g fis |
@@ -126,9 +131,9 @@ voicetwo =  \relative c' {
 
 \paper{
 }
-  
+
 \score {
-   \context GrandStaff << 
+  \context GrandStaff <<
     \context Staff = "one" <<
       \voiceone
     >>
@@ -138,10 +143,9 @@ voicetwo =  \relative c' {
   >>
 
   \layout{}
-  
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 }
-

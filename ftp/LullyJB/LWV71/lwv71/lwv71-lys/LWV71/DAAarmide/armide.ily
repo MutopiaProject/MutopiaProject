@@ -29,4 +29,4 @@ mi''4. la'16 la'16 fa''4 fa''8 la'8 |
 sib'4 sib'8 do''8 la'4 la'8 re''8 |
 si'4 si'8 mi''8 dod''8. dod''16 dod''8 mi''8 |
 la'8. fa''16 fa''8. mi''16 mi''8. re''16 |
-re''2. 
+re''2.

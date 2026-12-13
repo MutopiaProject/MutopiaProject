@@ -13,4 +13,4 @@ sol fa fa4. fa8 |
 fa4. do'8 do'8. sol16 sol8. sol16 |
 fa2 sib8. sib16 lab4 |
 sol fa fa4. fa8 |
-fa2 
+fa2

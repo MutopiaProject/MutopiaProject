@@ -11,17 +11,19 @@ layoutStaffSize = #13.5
 \include "common/continuoStaff.ily"
 
 \header {
-    scoretype = "Klavierauszug / Vocal Score"
+  scoretype = "Klavierauszug / Vocal Score"
 }
 
 \include "parts/bwv0036b_01.ily"
 keybMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \oboeName }
-           \line { \violinsName }
-           \line { \violaName }
-           \line { \continuoName } }
+  \center-column {
+    \fluteName
+    \line { \oboeName }
+    \line { \violinsName }
+    \line { \violaName }
+    \line { \continuoName }
+  }
 }
 \bookpart {
   \include "common/title_section.ily"
@@ -33,10 +35,10 @@ keybMarkup = \markup {
     <<
       \set Score.tempoHideNote = ##t
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
-                 \tenorMusic \tenorLyrics \bassMusic \bassLyrics
+      \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \keybStaff \keybMarkup
-                 \markup { } << \trebKeybA \globalMarksBreaks \\ \trebKeybB >>
-                 { } \markup { } << \bassKeybA \marksBottom \\ \bassKeybB >>
+      \markup { } << \trebKeybA \globalMarksBreaks \\ \trebKeybB >>
+      { } \markup { } << \bassKeybA \marksBottom \\ \bassKeybB >>
     >>
     \layout {
       incipit-width = 1.0\cm
@@ -79,8 +81,8 @@ keybMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \tenorStaff << \tenorMusic \globalMarksBreaks >> \tenorLyrics
       \keybStaff \markup { }
-                 \oboeMarkup \oboeMusic \keybDynamics
-                 \continuoMarkup << \continuoMusic \marksTopBottom >>
+      \oboeMarkup \oboeMusic \keybDynamics
+      \continuoMarkup << \continuoMusic \marksTopBottom >>
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
@@ -103,9 +105,9 @@ keybMarkup = \markup {
       \continuoStaff \continuoMusic \contFigBass
     >>
     \layout {
-        #(layout-set-staff-size 15.5)
-        indent = 1.7\cm
-        incipit-width = 0.7\cm
+      #(layout-set-staff-size 15.5)
+      indent = 1.7\cm
+      incipit-width = 0.7\cm
     }
   }
 }
@@ -113,10 +115,12 @@ keybMarkup = \markup {
 \include "parts/bwv0036b_05.ily"
 keybMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \violinsName }
-           \line { \violaName }
-           \line { \continuoName } }
+  \center-column {
+    \fluteName
+    \line { \violinsName }
+    \line { \violaName }
+    \line { \continuoName }
+  }
 }
 \bookpart {
   \score {
@@ -125,9 +129,9 @@ keybMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \altoStaff << \altoMusic \globalMarksBreaks >> \altoLyrics
       \keybStaff \keybMarkup
-                 \markup { } << \global \trebKeybA \\ \trebKeybB >>
-                 \keybDynamics 
-                 \markup { } << \global \bassKeybA \\ \bassKeybB >>
+      \markup { } << \global \trebKeybA \\ \trebKeybB >>
+      \keybDynamics
+      \markup { } << \global \bassKeybA \\ \bassKeybB >>
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
@@ -148,9 +152,9 @@ keybMarkup = \markup {
       \continuoStaff \continuoMusic \contFigBass
     >>
     \layout {
-        #(layout-set-staff-size 15.5)
-        indent = 1.7\cm
-        incipit-width = 0.7\cm
+      #(layout-set-staff-size 15.5)
+      indent = 1.7\cm
+      incipit-width = 0.7\cm
     }
   }
 }
@@ -158,8 +162,10 @@ keybMarkup = \markup {
 \include "parts/bwv0036b_07.ily"
 keybMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \violinName } }
+  \center-column {
+    \fluteName
+    \line { \violinName }
+  }
 }
 \bookpart {
   \score {
@@ -168,9 +174,9 @@ keybMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \sopranoStaff << \sopranoMusic \globalMarksBreaks >> \sopranoLyrics
       \keybStaff \keybMarkup
-                 \markup { } << \violinMusic \trebleMarks >>
-                 \keybDynamics
-                 \markup { } << \continuoMusic \globalMarksBreaks \bassMarks >>
+      \markup { } << \violinMusic \trebleMarks >>
+      \keybDynamics
+      \markup { } << \continuoMusic \globalMarksBreaks \bassMarks >>
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
@@ -190,11 +196,13 @@ keybMarkup = \markup {
 \include "parts/bwv0036b_08.ily"
 keybMarkup = \markup {
   \override #'(baseline-skip . 2.5)
-  \center-column { \fluteName
-           \line { \oboeName }
-           \line { \violinsName }
-           \line { \violaName }
-           \line { \continuoName } }
+  \center-column {
+    \fluteName
+    \line { \oboeName }
+    \line { \violinsName }
+    \line { \violaName }
+    \line { \continuoName }
+  }
 }
 \bookpart {
   \paper {
@@ -205,11 +213,11 @@ keybMarkup = \markup {
     <<
       \set Score.tempoHideNote = ##t
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
-                 \tenorMusic \tenorLyrics \bassMusic \bassLyrics
+      \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \keybStaff \keybMarkup
-                 \markup { } << \global \trebKeybA \\ \trebKeybB >>
-                 \keybDynamics
-                 \markup { } << \global \bassKeybA \\ \bassKeybB >>
+      \markup { } << \global \trebKeybA \\ \trebKeybB >>
+      \keybDynamics
+      \markup { } << \global \bassKeybA \\ \bassKeybB >>
     >>
     \layout {
       incipit-width = 1.0\cm
@@ -223,4 +231,3 @@ keybMarkup = \markup {
     }
   }
 }
-

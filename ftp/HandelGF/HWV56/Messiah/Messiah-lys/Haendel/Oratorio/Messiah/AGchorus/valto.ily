@@ -46,4 +46,3 @@ sol' la' sib' la' sol'4. sol'8 |
 la'4 sol' sol' fad' |
 sol'2 r |
 R1*2 |
-

@@ -49,7 +49,7 @@ violinIFirstMov =  \relative a' {
   | a( g) g'( e c bes) a( bes c d e f)
   | g8( bes) e,-. f-. r r
   | g16-. a-. bes-. c-. d-. e-. f8 r r
-  | \ottava #1 g16-. a-. bes-. c-. d-. e-. f8 
+  | \ottava #1 g16-. a-. bes-. c-. d-. e-. f8
   \ottava #0 r r
   | R2.*2
   | r8 r d,, g8.( fis16 g8)
@@ -57,13 +57,13 @@ violinIFirstMov =  \relative a' {
   % 40
   | a(-\> fis-\! d) bes'8.( a16 bes8)
   | c(-\> a-\! f!) d'\f ~ d16 c32-. bes-. a-. g-. f-. es-.
-  | d8[ r16 \lbcOne f-! bes-! d]-! es8 ~ 
+  | d8[ r16 \lbcOne f-! bes-! d]-! es8 ~
   es16 d32-. c-. bes-. a-. g-. f-.
-  | es8[ r16 \lbcOne f-! a-! c]-! d8 ~ 
+  | es8[ r16 \lbcOne f-! a-! c]-! d8 ~
   d16 c32-. bes-. a-. g-. f-. es-.
-  | d8[ r16 \lbcOne f-! bes-! d]-! es8 ~ 
+  | d8[ r16 \lbcOne f-! bes-! d]-! es8 ~
   es16 d32-. c-. bes-. a-. g-. f-.
-  | es8[ r16 \lbcOne f-! a-! c]-! f8 ~ 
+  | es8[ r16 \lbcOne f-! a-! c]-! f8 ~
   f32 es-. d-. c-. bes-. as-. g-. f-.
   | es8-! g'-! r r4 r8
   | c,8.(\p b16 c8) es( d c)

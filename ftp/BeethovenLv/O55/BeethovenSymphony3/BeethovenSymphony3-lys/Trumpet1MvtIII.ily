@@ -4,7 +4,7 @@
 
 trumpetOneMvtIII = \relative c''
 {
-  \transposition ees 
+  \transposition ees
   r4
   R2.*30 |
   \repeat volta 2
@@ -115,4 +115,3 @@ trumpetOneMvtIII = \relative c''
   e\ff r r |
   R2.^\fermataMarkup |
 }
-

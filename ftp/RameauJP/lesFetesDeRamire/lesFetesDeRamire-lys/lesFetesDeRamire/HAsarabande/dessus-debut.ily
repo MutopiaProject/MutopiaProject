@@ -18,4 +18,4 @@ sib' sol' sib' |
 mib'' do''4. do''8 |
 fa''4 re'' mib''8. fa''16 |
 \appoggiatura fa''8 sol''4 sol''4. lab''8 |
-fa''2 
+fa''2

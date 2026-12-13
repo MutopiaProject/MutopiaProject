@@ -1,5 +1,5 @@
 \key la \minor
-<< 
+<<
   {
     \time 4/4 s1*8
     \time 3/4 s2.
@@ -23,4 +23,3 @@
     s1*3 \break
   %}
 >>
-    

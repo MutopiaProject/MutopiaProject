@@ -69,9 +69,9 @@ iiiA =  {
   % 31
   fis'8(  ais'8   cis''8)  e''8  d''8  b'8  |
   % 32
-  cis''8(  ais'8   fis'4.) 
+  cis''8(  ais'8   fis'4.)
 
-    cis''8  |
+  cis''8  |
   % 33
   cis''8  fis''8  cis''8  ais'8  fis'8  d'8  |
   % 34
@@ -163,7 +163,7 @@ iiiA =  {
   % 77
   g''8(  fis''8   eis''8)  fis''8  cis''8(  d''8  |
   % 78
-   e''!8)  ais'8(  b'8   cis''8)  fis'8  ais'8  |
+  e''!8)  ais'8(  b'8   cis''8)  fis'8  ais'8  |
   % 79
   b8  d'8  fis'8  b'8  d''8  fis''8  |
   % 80

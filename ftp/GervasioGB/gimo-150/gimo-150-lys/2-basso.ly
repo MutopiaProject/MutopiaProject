@@ -5,7 +5,7 @@ IIBasso =  \relative c {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \key g\major
   \time 2/2
-%page 4
+  %page 4
   \partial 4 r4 |
   g'4 g g g |
   g g g g |
@@ -38,6 +38,6 @@ IIBasso =  \relative c {
   %24
   d d, g, r4 |
   g' r g c, |
-  d d, g2 
+  d d, g2
   \bar "|."
 }

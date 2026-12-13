@@ -103,7 +103,7 @@ violinTwoMvtI = \relative c''
   bes8 bes bes bes bes bes bes bes |
   \repeat tremolo 8 bes16 \repeat tremolo 8 bes,16 |
   \repeat tremolo 4 c \repeat tremolo 4 ees\<
-    \repeat tremolo 4 c' \repeat tremolo 4 ees |
+  \repeat tremolo 4 c' \repeat tremolo 4 ees |
 
   %E
   d4\f bes, r8 bes'16( d f8) d-. |
@@ -113,7 +113,7 @@ violinTwoMvtI = \relative c''
   d f ees d ees f g a bes c d ees f g a bes |
   \repeat tremolo 8 <g bes,>16 \repeat tremolo 8 <g des> |
   << {\voiceOne f8 d16 bes} \new Voice {\voiceTwo d8} >> \oneVoice
-    f8 d16 bes f4 <f c' a'> |
+  f8 d16 bes f4 <f c' a'> |
   <d bes' bes'>4 r8 bes(\p d4) r8 d |
   f4 r8 f aes4.(\f f16\p d) |
   b8 r d r g4.(\f f16\p d) |
@@ -220,7 +220,7 @@ violinTwoMvtI = \relative c''
   aes4 r r8 f f f |
   \repeat unfold 8 g16 \repeat tremolo 8 g, |
   \repeat tremolo 4 aes\< \repeat tremolo 4 d
-    \repeat tremolo 4 f \repeat tremolo 4 aes |
+  \repeat tremolo 4 f \repeat tremolo 4 aes |
   g16\f ees' ees ees \repeat tremolo 4 ees \repeat tremolo 8 ees |
   \repeat unfold 10 {\repeat tremolo 8 ees} |
   \repeat unfold 4 {\repeat tremolo 8 <ees ees,>} |
@@ -247,4 +247,3 @@ violinTwoMvtI = \relative c''
   g r <bes, g' ees'> r |
   <g ees'>2 r |
 }
-

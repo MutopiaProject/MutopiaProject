@@ -293,4 +293,3 @@ clarinetIIRondo = \relative c''
   a4 r8 a4 r8 |
   a4 r8 r4 r8 |
 }
-

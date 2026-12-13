@@ -1,34 +1,34 @@
 \version "2.18.2"
 
 \header {
- title = "Recuerdos de la Luna"
- subtitle = \markup { \center-column { { "Un arreglo sencillo de “Recuerdos de la Alhambra” por Francisco Tárrega" } { "en homenaje a “Claro de Luna” por Beethoven" } } }
- %composer = "Arreglo:  Jeffrey Olson"
- %arranger = "Dedos:  Dennis Burns"
- composer = ##f
- arranger = \markup { \abs-fontsize #10 \right-column { { "Arreglo:  Jeffrey Olson" } { "Dedos:  Dennis Burns" } } }
- myfoot = ##f
- style = "Romantic"
- date = "1802,1896,2017" % (by Beethoven, Tárrega, Olson)
- mutopiadate = "1896"
- source = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102" % via IMSLP24052
- mutopiasource = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102"
- moreInfo = "This simple arrangement combines Tárrega's “Recuerdos de la Alhambra” with the triplets of Beethoven's “Moonlight Sonata”.  It was originally developed as one of many sight reading exercises in “Chromatic Fretboard Exercises” to be playable in a single fixed position (either VII or IX), but it sounds best with the indicated fingering by Dennis Burns which allows each triplet arpeggio to ring freely."
+  title = "Recuerdos de la Luna"
+  subtitle = \markup { \center-column { { "Un arreglo sencillo de “Recuerdos de la Alhambra” por Francisco Tárrega" } { "en homenaje a “Claro de Luna” por Beethoven" } } }
+  %composer = "Arreglo:  Jeffrey Olson"
+  %arranger = "Dedos:  Dennis Burns"
+  composer = ##f
+  arranger = \markup { \abs-fontsize #10 \right-column { { "Arreglo:  Jeffrey Olson" } { "Dedos:  Dennis Burns" } } }
+  myfoot = ##f
+  style = "Romantic"
+  date = "1802,1896,2017" % (by Beethoven, Tárrega, Olson)
+  mutopiadate = "1896"
+  source = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102" % via IMSLP24052
+  mutopiasource = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102"
+  moreInfo = "This simple arrangement combines Tárrega's “Recuerdos de la Alhambra” with the triplets of Beethoven's “Moonlight Sonata”.  It was originally developed as one of many sight reading exercises in “Chromatic Fretboard Exercises” to be playable in a single fixed position (either VII or IX), but it sounds best with the indicated fingering by Dennis Burns which allows each triplet arpeggio to ring freely."
 
- %            o_
- %       (\___\/_____/)
- %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
- maintainer = "Jeffrey Olson & Dennis Burns"
- maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
- license = "CC0-1.0"
+  %            o_
+  %       (\___\/_____/)
+  %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
+  maintainer = "Jeffrey Olson & Dennis Burns"
+  maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
+  license = "CC0-1.0"
 
- mutopiacomposer = "OlsonJJ"
- mutopiatitle = "Recuerdos de la Luna"
- mutopiainstrument = "Guitar"
+  mutopiacomposer = "OlsonJJ"
+  mutopiatitle = "Recuerdos de la Luna"
+  mutopiainstrument = "Guitar"
 
- footer = "Mutopia-2017/10/29-2201"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
- tagline = ##f
+  footer = "Mutopia-2017/10/29-2201"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
+  tagline = ##f
 }
 
 \paper{
@@ -41,7 +41,8 @@
   bottom-margin = 12\mm
   ragged-last-bottom = ##f
   print-first-page-number = ##f
-  oddFooterMarkup = \markup { \column {
+  oddFooterMarkup = \markup {
+    \column {
       \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
       \fill-line { \on-the-fly #last-page \fromproperty #'header:myfoot }
     }
@@ -124,8 +125,8 @@ fingerRevert = \revert Fingering.staff-padding
 % abbreviation to tweak a fingering location
 % e.g. <cis'-\fngXY #'(0 . 0.5)-1>
 fngXY = #(define-scheme-function (parser location xy fng) (number-pair? string-or-music?) #{
-     \tweak extra-offset #xy #fng
-#})
+  \tweak extra-offset #xy #fng
+           #})
 
 % right hand fingers
 P = \rightHandFinger #1

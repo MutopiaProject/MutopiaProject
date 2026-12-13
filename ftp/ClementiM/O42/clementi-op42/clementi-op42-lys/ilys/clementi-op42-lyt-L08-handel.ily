@@ -4,7 +4,7 @@
 
 % LESSON VIII: Air, in Judas Maccabeus, by Handel
 
-\score { 
+\score {
   \new PianoStaff <<
     \new Staff = "upper" \LessonVIIIUpper
     \new Staff = "lower" \LessonVIIILower

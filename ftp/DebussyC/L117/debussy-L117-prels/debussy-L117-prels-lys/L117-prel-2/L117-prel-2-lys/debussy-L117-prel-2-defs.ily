@@ -49,15 +49,15 @@ rapide = \markup { \italic "(rapide)" }
 
 #(define (myDynamics dynamic)
    (cond
-     ;; each (<test> <expression> …) sequence must be wrapped
-     ;; into brackets
-     ((equal? dynamic pTresDouxMarkup)
-      0.55)
-     ((equal? dynamic piuPMarkup)
-      0.52)
-     ;; and so forth: insert as many as you like
-     (else
-      (default-dynamic-absolute-volume dynamic))))
+    ;; each (<test> <expression> …) sequence must be wrapped
+    ;; into brackets
+    ((equal? dynamic pTresDouxMarkup)
+     0.55)
+    ((equal? dynamic piuPMarkup)
+     0.52)
+    ;; and so forth: insert as many as you like
+    (else
+     (default-dynamic-absolute-volume dynamic))))
 
 hidePP = \tweak #'stencil ##f \pp
 touPP = \markup { \dynamic { \normal-text { \italic "toujours " } pp } }
@@ -72,22 +72,22 @@ hairpinAdjustOne = \once \override Hairpin.X-offset = #1
 
 %-- Custom Spanners
 #(define (text-spanner-start-stop mus)
-    (let ((elts (ly:music-property mus 'elements)))
-    (make-music 'SequentialMusic 'elements 
-       (append  
-          (list (make-music 'TextSpanEvent 'span-direction -1))
-          (reverse (cdr (reverse elts)))
-          (list (make-music 'TextSpanEvent 'span-direction 1))
-          (list (last elts))))))
+   (let ((elts (ly:music-property mus 'elements)))
+     (make-music 'SequentialMusic 'elements
+                 (append
+                  (list (make-music 'TextSpanEvent 'span-direction -1))
+                  (reverse (cdr (reverse elts)))
+                  (list (make-music 'TextSpanEvent 'span-direction 1))
+                  (list (last elts))))))
 
 stringSpanner =
 #(define-music-function (parser location left music)(string? ly:music?)
-  #{
+   #{
      \override TextSpanner.bound-details.left.text = $left
-     \override TextSpanner.bound-details.right.text = 
-         \markup { \musicglyph #"scripts.caesura.straight" }
+     \override TextSpanner.bound-details.right.text =
+     \markup { \musicglyph #"scripts.caesura.straight" }
      $(text-spanner-start-stop music)
-  #})
+   #})
 %-- End Spanners
 
 caesura = {
@@ -104,9 +104,9 @@ shapeSlurFive = \shape #'((0.5 . -3) (0.5 . 4) (0 . 4) (0 . -0.5)) PhrasingSlur
 shapeSlurSix = \shape #'((0.5 . 1) (1 . 3) (0 . 2) (1 . -0.5)) PhrasingSlur
 shapeSlurSeven = \shape #'((0 . 0) (0 . 0) (1 . 3) (0 . 0)) Slur
 shapeSlurEight = \shape #'(
-                            ((0 . 0) (0 . 0) (0 . 0) (0 . 0)) 
+                            ((0 . 0) (0 . 0) (0 . 0) (0 . 0))
                             ((0 . 0) (0 . 0) (0 . 0) (1 . 4))
-                          ) PhrasingSlur
+                            ) PhrasingSlur
 shapeSlurNine = \shape #'((0 . 0) (1 . -1.5) (1 . -2.5) (2 . 8)) Slur
 shapeSlurTen = \shape #'((0 . 0) (1 . -1) (1 . -2.5) (2 . 4)) Slur
 shapeSlurEleven = \shape #'((0 . 0) (0 . -0.5) (0 . -2) (0 . 3)) Slur
@@ -120,9 +120,9 @@ shapeSlurSeventeen = \shape #'((0 . 0) (0 . 1) (1 . 2) (0 . 3)) Slur
 flagHide = \once \override Voice.Flag.transparent = ##t
 textAdjustOne = \once \override TextScript.Y-offset = #2.5
 
-cueBassClefLow = { 
-  \once \override Staff.CueClef.Y-offset = #-4 
-  \cueClef bass 
+cueBassClefLow = {
+  \once \override Staff.CueClef.Y-offset = #-4
+  \cueClef bass
 }
 
 cueClefUnbrokenVisibility = {
@@ -130,36 +130,36 @@ cueClefUnbrokenVisibility = {
   \override Staff.CueClef.break-visibility = ##( #f #t #t ) % #f #f #f
 }
 
-ottavaEight = { 
-  \ottava #1 
-  \set Staff.ottavation = #"8" 
+ottavaEight = {
+  \ottava #1
+  \set Staff.ottavation = #"8"
 }
 ottavaAdjustOne = \once \override Staff.OttavaBracket.Y-offset = #8
 
 legendOne = \markup { \center-align \smaller "doux et soutenu" }
 legendTwo = \markup { \center-align \italic \smaller "doux mais en dehors" }
 legendThree = \markup { \italic "doucement en dehors" }
-dansUnRythme = "(Dans un rythme sans rigueur et caressant)" 
+dansUnRythme = "(Dans un rythme sans rigueur et caressant)"
 tresApaise = \markup { \bold "Très apaisé et très atténué jusqu’à la fin" }
 
-configLVTiesOne = \override 
-  LaissezVibrerTieColumn.tie-configuration
-     = #`((-6 . ,DOWN)
-          (-4 . ,DOWN)
-          (-2 . ,UP)
-          (0 . ,UP)) 
-     
-configLVTiesTwo = \override 
-  LaissezVibrerTieColumn.tie-configuration
-     = #`((1 . ,DOWN)
-          (5 . ,UP)
-          (7 . ,UP))  
-     
-configLVTiesThree = \override 
-  LaissezVibrerTieColumn.tie-configuration
-     = #`((6 . ,DOWN)
-          (8 . ,UP)
-          (13 . ,UP))      
+configLVTiesOne = \override
+LaissezVibrerTieColumn.tie-configuration
+= #`((-6 . ,DOWN)
+     (-4 . ,DOWN)
+     (-2 . ,UP)
+     (0 . ,UP))
+
+configLVTiesTwo = \override
+LaissezVibrerTieColumn.tie-configuration
+= #`((1 . ,DOWN)
+     (5 . ,UP)
+     (7 . ,UP))
+
+configLVTiesThree = \override
+LaissezVibrerTieColumn.tie-configuration
+= #`((6 . ,DOWN)
+     (8 . ,UP)
+     (13 . ,UP))
 
 breathFermata = \override BreathingSign.text = \markup {
   \override #'(direction . 1)

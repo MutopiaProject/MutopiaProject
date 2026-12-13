@@ -53,7 +53,7 @@ breakVoice = { \break }
   \ViolinII_d
   \header {
     opus = " "
-piece = \markup { \fill-line { \center-column { \abs-fontsize #16 \bold \raise #3 { "IV. Menuetto" } } } }
+    piece = \markup { \fill-line { \center-column { \abs-fontsize #16 \bold \raise #3 { "IV. Menuetto" } } } }
   }
   \layout { indent = 10 \mm }
 }

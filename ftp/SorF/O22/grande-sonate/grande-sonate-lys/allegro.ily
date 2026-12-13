@@ -31,21 +31,31 @@ allegroTrebleI = {
   \repeat unfold 2 {<d' f'>2 <c' e'> |}
   r8 <f' a'> <e' g'> <d' f'> q <c' e'> q  <g d'> |
   <e g c'>8 r r4 r2 |
-  << {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
-     \\ {\midVoice e'8 g' e' g' e'4 d'\rest} >> |
+  <<
+    {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
+    \\ {\midVoice e'8 g' e' g' e'4 d'\rest}
+  >> |
   g'8 <f' g'> q q q q q q |
 
   \mbreak
-  << {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
-     \\ {\midVoice e'8 g' e' g' e'4 d'\rest} >> |
+  <<
+    {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
+    \\ {\midVoice e'8 g' e' g' e'4 d'\rest}
+  >> |
   g'8 <f' g'> q q q q q q |
-  << {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
-     \\ {\midVoice e'8 g' e' g' e'4 d'\rest} >> |
-  << {g'4 g'4. \tuplet 6/2 {b'8[ a' g'} fis' e']}
-     \\ {\midVoice b8 d' b d' b4 a\rest} >> |
+  <<
+    {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']}
+    \\ {\midVoice e'8 g' e' g' e'4 d'\rest}
+  >> |
+  <<
+    {g'4 g'4. \tuplet 6/2 {b'8[ a' g'} fis' e']}
+    \\ {\midVoice b8 d' b d' b4 a\rest}
+  >> |
   d'4 <c' d'> q q |
-  << {g'4 g'4. \tuplet 6/2 {b'8[ a' g'} fis' e']}
-     \\ {\midVoice b8 d' b d' b4 a\rest} >> |
+  <<
+    {g'4 g'4. \tuplet 6/2 {b'8[ a' g'} fis' e']}
+    \\ {\midVoice b8 d' b d' b4 a\rest}
+  >> |
 
   \mbreak
   d'4 <c' d'> q q |
@@ -102,35 +112,55 @@ allegroTrebleI = {
   \mbreak
   << {e''4( d'') r8 \acciaccatura{e''8} d''8 cis'' d''(} \\ {s1}>> |
   \voiceOne
-  << {g'4) g' g' gis'}
-     \\ {\midVoice b4\rest \override Beam.positions=#'(-2 . -1) b8 d' b[ d'] b d'} >> |
-  << {a'4 a' a' \stemDown cis''16( d'' d'' d'')\stemUp}
-     \\ {\midVoice \override Beam.positions=#'(-1 . -0.5) c'8 d' c'[ d'] c'4 s} >> |
-  << {\acciaccatura{d''8} g'4 g' g' gis'}
-     \\ {\midVoice \override Beam.positions=#'(-2 . -1) e4\rest b8 d' b[ d'] b d'} >> |
+  <<
+    {g'4) g' g' gis'}
+    \\ {\midVoice b4\rest \override Beam.positions=#'(-2 . -1) b8 d' b[ d'] b d'}
+  >> |
+  <<
+    {a'4 a' a' \stemDown cis''16( d'' d'' d'')\stemUp}
+    \\ {\midVoice \override Beam.positions=#'(-1 . -0.5) c'8 d' c'[ d'] c'4 s}
+  >> |
+  <<
+    {\acciaccatura{d''8} g'4 g' g' gis'}
+    \\ {\midVoice \override Beam.positions=#'(-2 . -1) e4\rest b8 d' b[ d'] b d'}
+  >> |
   <c' a'>8. <b gis'>16 <c' a'>8. <d' b'>16 <c' a'>4 r |
-  << {b'4 b'4. d''16( c'') b'8[ a']}
-     \\ {dis'8 f' dis' f' dis' b\rest b4\rest} >> |
+  <<
+    {b'4 b'4. d''16( c'') b'8[ a']}
+    \\ {dis'8 f' dis' f' dis' b\rest b4\rest}
+  >> |
 
   \mbreak
-  << {gis'4. gis'8 a' b' c'' a'}
-     \\ {\midVoice \override Beam.positions=#'(-1 . -1 ) b8 d' b d' c' e' c' e'} >> |
-  << {g'4. b'8 a'[ \acciaccatura{b'} a'16 g'16] a'8 b'}
-     \\ {\midVoice b8 d' b d' c' d' c' d' } >> |
-  << {g'4 g' g'8 \acciaccatura{e''} d'' cis'' d''}
-     \\ {\midVoice\stemUp \revert Beam.positions b8 d' b[ d'] b b\rest b4\rest} >> |
+  <<
+    {gis'4. gis'8 a' b' c'' a'}
+    \\ {\midVoice \override Beam.positions=#'(-1 . -1 ) b8 d' b d' c' e' c' e'}
+  >> |
+  <<
+    {g'4. b'8 a'[ \acciaccatura{b'} a'16 g'16] a'8 b'}
+    \\ {\midVoice b8 d' b d' c' d' c' d' }
+  >> |
+  <<
+    {g'4 g' g'8 \acciaccatura{e''} d'' cis'' d''}
+    \\ {\midVoice\stemUp \revert Beam.positions b8 d' b[ d'] b b\rest b4\rest}
+  >> |
   \acciaccatura{d''8} g'4 <d' g'> q <d' gis'> |
   <c' d' a'>4 q q ais'16( b') c'' b' |
 
   \mbreak
   \acciaccatura{a'8} g'4 <d' g'> q <d' gis'> |
   <c' d' a'>4 q q b\rest |
-  << {b'4 b'4. d''16( c'') b'8[ a']}
-     \\ {\midVoice dis'8 f' dis' f' d' b\rest b4\rest } >> |
-  << { gis'2 gis'4 gis'}
-     \\ {\midVoice \override Beam.positions=#'(-1 . -1) b8 d' b d' b d' b d'} >> |
-  << {a'4 a' g' g'}
-     \\ {\midVoice \override Beam.positions=#'(-2 . -2) c'8 e' c' e' bes e' bes e'} >> |
+  <<
+    {b'4 b'4. d''16( c'') b'8[ a']}
+    \\ {\midVoice dis'8 f' dis' f' d' b\rest b4\rest }
+  >> |
+  <<
+    { gis'2 gis'4 gis'}
+    \\ {\midVoice \override Beam.positions=#'(-1 . -1) b8 d' b d' b d' b d'}
+  >> |
+  <<
+    {a'4 a' g' g'}
+    \\ {\midVoice \override Beam.positions=#'(-2 . -2) c'8 e' c' e' bes e' bes e'}
+  >> |
   <a d' fis'>4 <fis' a'> <g' bes'> <g' cis''> |
 
   \mbreak
@@ -143,19 +173,27 @@ allegroTrebleI = {
 
   \mbreak
   \repeat unfold 2 {
-    << {s1} \\
-       {\midVoice <b d'>8. g'16 b'8 <b d'> <c' e'>8. g'16 c''8 <c' e'>} >> |
-    << {s2 a'8 a'16( g') a'8 b'} \\
-       {\midVoice <b d'>8. g'16 b'8 g' c' d' c' d'} >> |
+    <<
+      {s1} \\
+      {\midVoice <b d'>8. g'16 b'8 <b d'> <c' e'>8. g'16 c''8 <c' e'>}
+    >> |
+    <<
+      {s2 a'8 a'16( g') a'8 b'} \\
+      {\midVoice <b d'>8. g'16 b'8 g' c' d' c' d'}
+    >> |
   }
   <g, b g'>8. d'16 g'8. b'16 a'8. g'16 fis'8. e'16 |
 
   \mbreak
-  << {dis'4 dis' dis' dis'}
-     \\ {\midVoice s4 \stemUp fis8 a fis[ a] fis a \stemDown } >> |
+  <<
+    {dis'4 dis' dis' dis'}
+    \\ {\midVoice s4 \stemUp fis8 a fis[ a] fis a \stemDown }
+  >> |
   <c g e'>4 b\rest <cis bes e' g'> b\rest |
-  << {g'4. b'8 a'8 a'16 g' a'8 b'} \\
-     {\midVoice \override Beam.positions=#'(-1.2 . -1.2) b d' b d' c' d' c' d'} >> |
+  <<
+    {g'4. b'8 a'8 a'16 g' a'8 b'} \\
+    {\midVoice \override Beam.positions=#'(-1.2 . -1.2) b d' b d' c' d' c' d'}
+  >> |
   \oneVoice <g b g'>8. g'16 c''8. b'16 a'8. g'16 fis'8. e'16 | \voiceOne
   d'4 <c' d'> q q |
 
@@ -307,15 +345,27 @@ allegroTrebleII = {
   \bar "||" \key ees \major
   \voiceOne
   ees'1 |
-  << {g'2 g'4 g'4} \\
-     {\midVoice \override Beam.positions=#'(-1.1 . -1.1)
-      bes8 des' bes des' bes des' bes des'} >> |
-  << {aes'1} \\
-     {\midVoice\stemUp\override Beam.positions=#'(2.3 . 2.3)
-      aes8 c' aes c' aes c' aes c'} >> |
-  << {f'2 f'4 f'} \\
-     {\midVoice\stemUp\revert Beam.positions
-      aes8 d' aes8[ d'] aes8 d' aes8[ d'] } >> |
+  <<
+    {g'2 g'4 g'4} \\
+    {
+      \midVoice \override Beam.positions=#'(-1.1 . -1.1)
+      bes8 des' bes des' bes des' bes des'
+    }
+  >> |
+  <<
+    {aes'1} \\
+    {
+      \midVoice\stemUp\override Beam.positions=#'(2.3 . 2.3)
+      aes8 c' aes c' aes c' aes c'
+    }
+  >> |
+  <<
+    {f'2 f'4 f'} \\
+    {
+      \midVoice\stemUp\revert Beam.positions
+      aes8 d' aes8[ d'] aes8 d' aes8[ d']
+    }
+  >> |
 
   \mbreak
   << {ees'1-4} \\ {\midVoice\stemUp g8 bes-3 g bes g bes g bes} >> |
@@ -389,13 +439,17 @@ allegroTrebleII = {
   <d' f'>2 <c' e'> |
   r8 <f' a'> <e' g'> <d' f'> q <c' e'> q <g d'> |
   <e g c'>8 r r4 r2 |
-  << {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']} \\
-     {\midVoice e'8 g' e' g' e'4 s} >> |
+  <<
+    {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']} \\
+    {\midVoice e'8 g' e' g' e'4 s}
+  >> |
   g'8 <f' g'> q q q[ q q q] |
 
   \mbreak
-  << {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']} \\
-     {\midVoice e'8 g' e' g' e'4 s} >> |
+  <<
+    {c''4 c''4. \tuplet 6/2 {e''8[ d'' c''} b' a']} \\
+    {\midVoice e'8 g' e' g' e'4 s}
+  >> |
   g'8 <f' g'> q q q[ q q q] |
   \oneVoice
   \tuplet 3/2 {
@@ -404,13 +458,13 @@ allegroTrebleII = {
 
     \mbreak
     <a c' e' a'>16[\arpeggio a' a'] \repeat unfold 5 {<a c' e' a'>16[ a' a']}
-      <e bes c' g'>16[\arpeggio g' g'] <e bes c' g'>16[ g' g'] |
+    <e bes c' g'>16[\arpeggio g' g'] <e bes c' g'>16[ g' g'] |
     <f a c' f'>16[\arpeggio f' f'] \repeat unfold 3 {<f a c' f'>16[f' f']}
-      <f g c' g'>16[\arpeggio g' g'] \repeat unfold 3 {<f g c' g'>16[ g' g']} |
+    <f g c' g'>16[\arpeggio g' g'] \repeat unfold 3 {<f g c' g'>16[ g' g']} |
 
     \mbreak
     <f c' d' a'>16[\arpeggio a' a'] \repeat unfold 3 {<f c' d' a'>16[ a' a']}
-      <fis c' ees' a'>16\arpeggio[ a' a'] \repeat unfold 3 {<fis c' ees' a'>16[ a' a']} |
+    <fis c' ees' a'>16\arpeggio[ a' a'] \repeat unfold 3 {<fis c' ees' a'>16[ a' a']} |
   }
   \voiceOne
   \repeat unfold 2 {<b d' g'>4 <d' f' b'> <c' e' c''> <c' ees' fis'> |}
@@ -423,29 +477,41 @@ allegroTrebleII = {
   g8 c'4 e'8 d' c' b a |
   g4 <f g> q q |
   g8. c'16 e'8 g a8. c'16 f'8 a |
-  << {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
-     {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]} >> |
+  <<
+    {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
+    {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]}
+  >> |
 
   \mbreak
   g8. c'16 e'8 g a8. c'16 f'8 a' |
-  << {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
-     {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]} >> |
+  <<
+    {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
+    {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]}
+  >> |
   c'8. g16 c'8. e'16 d'8. c'16 b8. a16 |
-  << {gis4 gis gis gis} \\
-     {\midVoice\stemUp\revert Beam.positions b,4\rest b,8[ d] b, d b,[ d]} >> |
+  <<
+    {gis4 gis gis gis} \\
+    {\midVoice\stemUp\revert Beam.positions b,4\rest b,8[ d] b, d b,[ d]}
+  >> |
   \oneVoice <f, c a>4 r <fis, ees a c'> r \voiceOne |
-  << {c'4 c' d'8 d'16( c') d'8 e'} \\
-     {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) e8[ g] e g f[ g] f g} >> |
+  <<
+    {c'4 c' d'8 d'16( c') d'8 e'} \\
+    {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) e8[ g] e g f[ g] f g}
+  >> |
 
   \mbreak
   \repeat unfold 2 {
     g8. c'16 e'8 g a8. c'16 f'8 a |
-    << {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
-       {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]} >> |
+    <<
+      {g8. c'16 e'8 c' d' d'16( c') d'8 e'} \\
+      {\midVoice\stemUp\override Beam.positions=#'(0 . 0.25) s2 f8[ g] f[ g]}
+    >> |
   }
   c'8. g16 c'8. e'16 d'8. c'16 b8. a16 |
-  << {gis4 gis gis gis} \\
-     {\midVoice\stemUp\revert Beam.positions b,4\rest b,8[ d] b, d b,[ d]} >> |
+  <<
+    {gis4 gis gis gis} \\
+    {\midVoice\stemUp\revert Beam.positions b,4\rest b,8[ d] b, d b,[ d]}
+  >> |
 
   \mbreak
   \oneVoice <f, c a>4 r <fis, ees a c'> r \voiceOne |
@@ -610,15 +676,15 @@ allegroBass = \fixed c {
 %%%
 
 allegroScore =
-  \new Staff = "Guitar" \with {
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-  } <<
-    \time 4/4
-    \clef "treble_8"
-    \context Voice = "allegroTreble" \allegroTreble
-    \context Voice = "allegroBass" \allegroBass
-  >>
+\new Staff = "Guitar" \with {
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+} <<
+  \time 4/4
+  \clef "treble_8"
+  \context Voice = "allegroTreble" \allegroTreble
+  \context Voice = "allegroBass" \allegroBass
+>>
 
 allegroMidi = <<
   \new Staff = "midi-guitar" \with {

@@ -6,7 +6,7 @@
 %
 %                     FRANZ SCHUBERT: Gesang "Erlkönig", für eine Singstimme mit Klavierbegleitung
 %                                           AVEC SORTIES PARTITION ET MIDI SEPAREES
-%                                                  
+%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \version "2.11.65"
@@ -16,35 +16,35 @@
 
 % PAPIER: FORMAT MIXTE ADAPTÉ POUR A4 ET LETTER US
 \paper {
- %paper-height = 279\mm
- %paper-width = 210\mm
- line-width = 180\mm
- between-system-padding = #0.1
- between-system-spacing = #0.1
- ragged-last-bottom = ##f
- ragged-bottom = ##f
-% system-count = #30
+  %paper-height = 279\mm
+  %paper-width = 210\mm
+  line-width = 180\mm
+  between-system-padding = #0.1
+  between-system-spacing = #0.1
+  ragged-last-bottom = ##f
+  ragged-bottom = ##f
+  % system-count = #30
 }
 
 \header {
- title = \markup { \fontsize #1.5 "Erlkönig" }
- subtitle = \markup { \fontsize #0.1 \bold "Johann Wolfgang von Goethe" \small "(1749-1832)" }
- subsubtitle = " "
- composer = \markup \center-column { \fontsize #3 \bold "Franz Schubert" \small "(1797-1828)" "D 328 (Op. 1, 1815)" }
-% MUTOPIA
- mutopiatitle = "Erlkönig (alternative typesetting)"
- mutopiacomposer = "SchubertF"
- mutopiapoet = "Johann Wolfgang von Goethe (1749-1832)"
- mutopiaopus = "D.328 (Op. 1)"
- mutopiainstrument = "Voice, Piano"
- date = "1815"
- source = "C.F. Peters (Band I)"
- style = "Romantic"
- license = "CC0-1.0"
- maintainer = "Franz Volhard, Ph. Raynaud"
- moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
- footer = "Mutopia-2009/01/11-1621"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = \markup { \fontsize #1.5 "Erlkönig" }
+  subtitle = \markup { \fontsize #0.1 \bold "Johann Wolfgang von Goethe" \small "(1749-1832)" }
+  subsubtitle = " "
+  composer = \markup \center-column { \fontsize #3 \bold "Franz Schubert" \small "(1797-1828)" "D 328 (Op. 1, 1815)" }
+  % MUTOPIA
+  mutopiatitle = "Erlkönig (alternative typesetting)"
+  mutopiacomposer = "SchubertF"
+  mutopiapoet = "Johann Wolfgang von Goethe (1749-1832)"
+  mutopiaopus = "D.328 (Op. 1)"
+  mutopiainstrument = "Voice, Piano"
+  date = "1815"
+  source = "C.F. Peters (Band I)"
+  style = "Romantic"
+  license = "CC0-1.0"
+  maintainer = "Franz Volhard, Ph. Raynaud"
+  moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
+  footer = "Mutopia-2009/01/11-1621"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -92,26 +92,26 @@ noletSansCrochet = \override TupletBracket #'transparent = ##t
 
 % NOLET SUR DEUX PORTEES
 noletTraversantO = {
-% \LLstemUp
- \once \override Stem #'length = #17
- \once \override Stem #'cross-staff = ##t
- \once \override Stem #'flag-style = #'no-flag
+  % \LLstemUp
+  \once \override Stem #'length = #17
+  \once \override Stem #'cross-staff = ##t
+  \once \override Stem #'flag-style = #'no-flag
 }
 noletTraversant = {
-% \LLstemUp
- \override Stem #'length = #17
- \override Stem #'cross-staff = ##t
- \override Stem #'flag-style = #'no-flag
+  % \LLstemUp
+  \override Stem #'length = #17
+  \override Stem #'cross-staff = ##t
+  \override Stem #'flag-style = #'no-flag
 }
 noletTraversantL = {
-% \LLstemUp
- \override Stem #'length = #22
- \override Stem #'cross-staff = ##t
- \override Stem #'flag-style = #'no-flag
+  % \LLstemUp
+  \override Stem #'length = #22
+  \override Stem #'cross-staff = ##t
+  \override Stem #'flag-style = #'no-flag
 }
 noletNormal = {
- \revert   Stem #'length
- \override Stem #'cross-staff = ##f
+  \revert   Stem #'length
+  \override Stem #'cross-staff = ##f
 }
 
 % SUPPRESSION DU PointAndClick
@@ -175,20 +175,20 @@ ROIDESAULNES = \set Staff.midiInstrument = "pan flute"
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LA PARTITION
 meloNotePart = {
- \clef treble
- \time 4/4
- \key sib \major
- \set autoBeaming = ##f
- \meloNote
- \pageBreak \skip 1*3
+  \clef treble
+  \time 4/4
+  \key sib \major
+  \set autoBeaming = ##f
+  \meloNote
+  \pageBreak \skip 1*3
 }
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LE MIDI
 meloNoteMidi = {
- \set Staff.midiInstrument = "trumpet"
- \set Staff.midiMinimumVolume = #0
- \set Staff.midiMaximumVolume = #1
- \meloNote
+  \set Staff.midiInstrument = "trumpet"
+  \set Staff.midiMinimumVolume = #0
+  \set Staff.midiMaximumVolume = #1
+  \meloNote
 }
 
 
@@ -210,21 +210,21 @@ meloNoteMidi = {
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LA PARTITION
 pianoHautNotePart = {
- \clef treble
- \time 4/4
- \key sib \major
- \set autoBeaming = ##f
- s1*0^\markup {
-  { \bold \large { \hspace #-3.0 \italic "Schnell. " } }
-  { (\smaller \general-align #Y #DOWN \note #"4" #1 = 152) }
- }
- \pianoHautNote
+  \clef treble
+  \time 4/4
+  \key sib \major
+  \set autoBeaming = ##f
+  s1*0^\markup {
+    { \bold \large { \hspace #-3.0 \italic "Schnell. " } }
+    { (\smaller \general-align #Y #DOWN \note #"4" #1 = 152) }
+  }
+  \pianoHautNote
 }
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LE MIDI
 pianoHautNoteMidi = {
- \set Staff.midiInstrument = "acoustic grand"
- \unfoldRepeats { \pianoHautNote }
+  \set Staff.midiInstrument = "acoustic grand"
+  \unfoldRepeats { \pianoHautNote }
 }
 
 
@@ -235,17 +235,17 @@ pianoHautNoteMidi = {
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LA PARTITION
 pianoBasNotePart = {
- \clef bass
- \time 4/4
- \key sib \major
- \set autoBeaming = ##f
- \pianoBasNoteA \pianoBasNoteB \pianoBasNoteC
+  \clef bass
+  \time 4/4
+  \key sib \major
+  \set autoBeaming = ##f
+  \pianoBasNoteA \pianoBasNoteB \pianoBasNoteC
 }
 
 %%%%%%%%%%%%%%%%%%%% RÉSUMÉ POUR LE MIDI
 pianoBasNoteMidi = {
- \set Staff.midiInstrument = "acoustic grand"
- \unfoldRepeats { \pianoBasNoteA \pianoBasNoteB \pianoBasNoteC }
+  \set Staff.midiInstrument = "acoustic grand"
+  \unfoldRepeats { \pianoBasNoteA \pianoBasNoteB \pianoBasNoteC }
 }
 
 
@@ -264,59 +264,59 @@ pianoBasNoteMidi = {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \score {
-\transpose sol mi {
- <<
-  \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \pageBreak \skip 1*3>>
-  \new Lyrics \lyricsto "mel" \poeme
-  \new PianoStaff <<
-   \new Staff = "up" << \pianoHautNotePart >>
-	%	pianoHautNote
-	%		C1.
-   \new Dynamics = "dynamics" \pianoDynPart
-   \new Staff = "down" << \pianoBasNotePart >>
-	%	\pianoBasNoteA
-	%		C2. bis Takt 49 einschl
-	%	\pianoBasNoteB	C2. 50-71
-	%		pianoBasHaut
-	%		pianoBasBas
-	%	\pianoBasNoteC
-	%		C2. 72-148
-   \new Dynamics = "downdyn" \pianoBasDynPart
-  >>
- >>
-}
- \layout {
-% 	\context { \RemoveEmptyStaffContext }
- 	\context {
-   \Score
-   \override VerticalAxisGroup #'remove-first = ##t
-	  \override SpacingSpanner #'spacing-increment = #1.0
-	 }
-  \context {
-   \type "Engraver_group"
-   \name Dynamics
-   \alias Voice % So that \cresc works, for example.
-   \consists "Output_property_engraver"
-
-   \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-   \override DynamicLineSpanner #'Y-offset = #0
-
-   \consists "Script_engraver"
-   \consists "Dynamic_engraver"
-   \consists "Text_engraver"
-
-   \override TextScript #'font-size = #2
-   \override TextScript #'font-shape = #'italic
-
-   \consists "Skip_event_swallow_translator"
-
-   \consists "Axis_group_engraver"
+  \transpose sol mi {
+    <<
+      \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \pageBreak \skip 1*3>>
+      \new Lyrics \lyricsto "mel" \poeme
+      \new PianoStaff <<
+        \new Staff = "up" << \pianoHautNotePart >>
+        %	pianoHautNote
+        %		C1.
+        \new Dynamics = "dynamics" \pianoDynPart
+        \new Staff = "down" << \pianoBasNotePart >>
+        %	\pianoBasNoteA
+        %		C2. bis Takt 49 einschl
+        %	\pianoBasNoteB	C2. 50-71
+        %		pianoBasHaut
+        %		pianoBasBas
+        %	\pianoBasNoteC
+        %		C2. 72-148
+        \new Dynamics = "downdyn" \pianoBasDynPart
+      >>
+    >>
   }
-  \context {
-   \PianoStaff
-   \accepts Dynamics
+  \layout {
+    % 	\context { \RemoveEmptyStaffContext }
+    \context {
+      \Score
+      \override VerticalAxisGroup #'remove-first = ##t
+      \override SpacingSpanner #'spacing-increment = #1.0
+    }
+    \context {
+      \type "Engraver_group"
+      \name Dynamics
+      \alias Voice % So that \cresc works, for example.
+      \consists "Output_property_engraver"
+
+      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
+      \override DynamicLineSpanner #'Y-offset = #0
+
+      \consists "Script_engraver"
+      \consists "Dynamic_engraver"
+      \consists "Text_engraver"
+
+      \override TextScript #'font-size = #2
+      \override TextScript #'font-shape = #'italic
+
+      \consists "Skip_event_swallow_translator"
+
+      \consists "Axis_group_engraver"
+    }
+    \context {
+      \PianoStaff
+      \accepts Dynamics
+    }
   }
- }
 }
 
 
@@ -325,22 +325,23 @@ pianoBasNoteMidi = {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \score {
- <<
-  \new Voice = "mel" << \meloNoteMidi \meloDynMidi >>
-  \new PianoStaff <<
-   \new Staff = "up" << \pianoHautNoteMidi \pianoHautDynMidi >>
-   \new Staff = "down" << \pianoBasNoteMidi \pianoBasDynMidi >>
+  <<
+    \new Voice = "mel" << \meloNoteMidi \meloDynMidi >>
+    \new PianoStaff <<
+      \new Staff = "up" << \pianoHautNoteMidi \pianoHautDynMidi >>
+      \new Staff = "down" << \pianoBasNoteMidi \pianoBasDynMidi >>
+    >>
   >>
- >>
   \midi {
-	  \context { \Score
-	  tempoWholesPerMinute = #(ly:make-moment 152 4)
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 152 4)
+    }
+    \context {
+      \PianoStaff
+      \accepts Dynamics
+    }
   }
-  \context {
-   \PianoStaff
-   \accepts Dynamics
-  }
- }
 }
 
 

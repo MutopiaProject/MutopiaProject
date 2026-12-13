@@ -14,4 +14,3 @@ sib'4. sib'8 do''4. re''8 mib''4. fa''8 |
 re''1. |
 sol''4. re''8 do''4. sib'8 la'4. -\prall sol'8 |
 sol'1. |
-

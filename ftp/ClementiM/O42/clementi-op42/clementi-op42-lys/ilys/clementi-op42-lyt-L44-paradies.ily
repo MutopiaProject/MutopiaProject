@@ -6,14 +6,14 @@
 
 \score {
   \new PianoStaff <<
-	  \new Staff = "upper" { \clef treble \global \LessonXLIVsoprano }
-	  \new Staff = "lower" \with { \consists "Mark_engraver" } 
-		{ \clef bass \global \LessonXLIVbass }
+    \new Staff = "upper" { \clef treble \global \LessonXLIVsoprano }
+    \new Staff = "lower" \with { \consists "Mark_engraver" }
+    { \clef bass \global \LessonXLIVbass }
   >>
-	  
+
   \layout{
     \context {
-      \PianoStaff 
+      \PianoStaff
       \consists #Span_stem_engraver
     }
   }

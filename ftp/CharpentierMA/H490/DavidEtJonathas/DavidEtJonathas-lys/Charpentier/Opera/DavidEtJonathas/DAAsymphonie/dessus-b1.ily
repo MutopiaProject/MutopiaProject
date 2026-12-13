@@ -5,4 +5,3 @@ la'4 fa' fa'4. fa'8 |
 fa'2 mi' |
 fa'4 la' sib'4. do''8 |
 re''4 mi'' fa''4. sol''8 |
-

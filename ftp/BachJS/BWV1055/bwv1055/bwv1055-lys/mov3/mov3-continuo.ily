@@ -1,6 +1,6 @@
 
 continuo = \relative c {
-    \partial 8 a8^\scrTutti
+  \partial 8 a8^\scrTutti
   | a'8( a gis)
   | a8( a e)
   | fis8-! d-! e-!
@@ -74,7 +74,7 @@ continuo = \relative c {
   | e,8 r r
   | R1*3/8
   | r8 r b'^\scrTuttiCtrPar-\scrForteParCtr-\hideF
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | e8( e e)
   | e8( dis) r
   %75
@@ -224,9 +224,9 @@ continuo = \relative c {
 }
 
 figuredContinuo = \figuremode {
-    \bassFigureStaffAlignmentDown
-    \set figuredBassAlterationDirection = #RIGHT
-    \partial 8 s8
+  \bassFigureStaffAlignmentDown
+  \set figuredBassAlterationDirection = #RIGHT
+  \partial 8 s8
   | s4 <6>8
   | s4 <6>8
   | <5>8 <6 5>4

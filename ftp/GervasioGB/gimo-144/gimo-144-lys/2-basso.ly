@@ -8,9 +8,9 @@ IIBasso =  \relative c' {
 
   % end beams on quarters by default
   \set Timing.beamExceptions =
-    #'( (end . (
-      ((1 . 8) . (2 2 2 2))
-    )))
+  #'( (end . (
+               ((1 . 8) . (2 2 2 2))
+               )))
 
   \partial 8 r8 |
   %1 page 6
@@ -38,5 +38,3 @@ IIBasso =  \relative c' {
   %35
   \times 4/6 {g16 d c bes c d g d c bes c d} g,4 r^\fermata \bar "|."
 }
-
-

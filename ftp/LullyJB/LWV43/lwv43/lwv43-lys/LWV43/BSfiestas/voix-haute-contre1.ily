@@ -35,4 +35,4 @@ do'4 sib2 |
 la2. |
 re'4 sib4 do'4 |
 sib4 ( la2 )|
-sib4 
+sib4

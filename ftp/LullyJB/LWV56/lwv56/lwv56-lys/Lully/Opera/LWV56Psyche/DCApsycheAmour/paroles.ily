@@ -8,16 +8,16 @@ Ce que l'a -- mour à tous les cœurs ins -- pi -- re
 il a sen -- ti pour mes fai -- bles at -- traits.
 Si le plai -- sir d'ai -- mer est un plai -- sir ex -- trê -- me
 quels char -- mes n'a "-t-il" pas quand c'est l'A -- mour qu'on ai -- me.
-Quoi c'est l'A -- mour que j'ai -- me, quel bon -- heur 
+Quoi c'est l'A -- mour que j'ai -- me, quel bon -- heur
 ah pour le re -- con -- naî -- tre sans le voir
 dans l'é -- clat où je le vois pa -- raî -- tre
 ne suf -- fi -- sait "- il" pas de cet -- te prompte ar -- deur
 qu'il a si vi -- ve -- ment fait naî -- tre dans mon cœur.
 Si le plai -- sir d'ai -- mer est un plai -- sir ex -- trê -- me
 quels char -- mes n'a "-t-il" pas quand c'est l'A -- mour qu'on ai -- me.
-Ja -- mais a -- mant ne fut si beau 
+Ja -- mais a -- mant ne fut si beau
 si di -- gne de tou -- cher un cœur fi -- dèle et ten -- dre
-et le moy -- en de se dé -- fen -- dre 
+et le moy -- en de se dé -- fen -- dre
 de l'a -- do -- rer jus -- qu'au tom -- beau.
 Si le plai -- sir d'ai -- mer est un plai -- sir ex -- trê -- me
 quels char -- mes n'a "-t-il" pas quand c'est l'A -- mour qu'on ai -- me.

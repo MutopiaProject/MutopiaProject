@@ -421,4 +421,3 @@ violinMvtIII = \relative c'''
   <g bes, ees,>4 <ees, g,>8. <ees g,>16 |
   <ees g,>4 r |
 }
-

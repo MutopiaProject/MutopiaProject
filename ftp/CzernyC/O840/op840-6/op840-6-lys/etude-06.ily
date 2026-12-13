@@ -5,8 +5,8 @@
 \include "defn.ily"
 
 RH= \relative c'' {
-  %\accidentalStyle modern 
- 
+  %\accidentalStyle modern
+
   \time 6/8
   \key c \major \partial 8
   \set Timing.beamExceptions = #'()
@@ -71,12 +71,12 @@ RH= \relative c'' {
   \bar ":..:" %}
 }
 
-LHI = \relative c' { 
+LHI = \relative c' {
   \clef bass \key c \major \partial 8
   \voiceOne
   \mergeDifferentlyHeadedOn
   \mergeDifferentlyDottedOn
-   \set fingeringOrientations = #'(left) %% für Akkorde!
+  \set fingeringOrientations = #'(left) %% für Akkorde!
   \override Fingering.direction = #UP  %% für Einzelnoten!
   \override Fingering.padding = #0.8
   \override Fingering.staff-padding = #'()
@@ -100,11 +100,11 @@ LHI = \relative c' {
   \omitDynamic e\p < a c > q e < gis d' > q
   s4. s4
   \key a \major
- %}
+  %}
 }
 
 LHII = \relative c' {
-  
+
   \partial 8
   \voiceTwo
   \set fingeringOrientations = #'(left)   %% Akkorde
@@ -153,7 +153,7 @@ LHII = \relative c' {
   d,8\rest_\markup "D.C. sino al fine."
 }
 
-Struktur= { 
+Struktur= {
   \slashedGrace { s8 }
   s16 s16
   s2.*4 s2. \break
@@ -169,18 +169,17 @@ Struktur= {
   s2.*3 s2 s8
   \bar ":..:" \pageBreak
   s8 s2.*4 \break
- 
+
 }
 
 LH = {
-     <<
-      \new Voice = "first"
-      \LHI
-      \new Voice= "second"
-      \LHII
-      \new Voice \Struktur
-    >> 
+  <<
+    \new Voice = "first"
+    \LHI
+    \new Voice= "second"
+    \LHII
+    \new Voice \Struktur
+  >>
 }
 
 dynamics = { }
-

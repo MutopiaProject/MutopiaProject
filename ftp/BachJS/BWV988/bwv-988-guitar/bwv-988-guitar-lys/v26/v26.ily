@@ -5,37 +5,37 @@
 \include "guitar3.ily"
 
 global = {
-   \key g \major
-   \clef "G_8"
+  \key g \major
+  \clef "G_8"
 }
 
 \bookpart {
-    \header { maintainer = "Steve Shorter and Hajo Delzelski" }
-    \include "../mutopia-header.ily"
-    \paper {
-        print-first-page-number = ##t
-        system-system-spacing.padding = #7
-        top-system-spacing.basic-distance = #15
-    }
+  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \include "../mutopia-header.ily"
+  \paper {
+    print-first-page-number = ##t
+    system-system-spacing.padding = #7
+    top-system-spacing.basic-distance = #15
+  }
 
-    \header {
-	title = "Variation 26"
-	subtitle = "   "
-	subsubtitle = "   "
-	poet = "   "
-    }
+  \header {
+    title = "Variation 26"
+    subtitle = "   "
+    subsubtitle = "   "
+    poet = "   "
+  }
 
-    \tocItem \markup { Variation 26 }
+  \tocItem \markup { Variation 26 }
 
-    \score {
-	\new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
-	<<
-	    \new Staff << \global \guitarone >>
-	    \new Staff << \global \guitartwo >>
-	    \new Staff << \global \guitarthree >>
-	>>
+  \score {
+    \new StaffGroup \with { midiInstrument = #"acoustic guitar (nylon)" }
+    <<
+      \new Staff << \global \guitarone >>
+      \new Staff << \global \guitartwo >>
+      \new Staff << \global \guitarthree >>
+    >>
 
-	\layout { }
-	\midi { \tempo 4 = 83 }
-    }
+    \layout { }
+    \midi { \tempo 4 = 83 }
+  }
 }

@@ -5,15 +5,15 @@
 \include "k477-violin2-part.ly"
 
 \score {
-    \new Staff {
-	\set Score.skipBars = ##t
+  \new Staff {
+    \set Score.skipBars = ##t
 
-	\set Staff.instrument = \markup { "Violino II" }
-	\set Staff.midiInstrument = #"orchestral strings"
+    \set Staff.instrument = \markup { "Violino II" }
+    \set Staff.midiInstrument = #"orchestral strings"
 
-	\new Voice { << { \violinII } { \markings } >> }
-    }
+    \new Voice { << { \violinII } { \markings } >> }
+  }
 
-    \layout { }
-    \include "k477-midi.ly"
+  \layout { }
+  \include "k477-midi.ly"
 }

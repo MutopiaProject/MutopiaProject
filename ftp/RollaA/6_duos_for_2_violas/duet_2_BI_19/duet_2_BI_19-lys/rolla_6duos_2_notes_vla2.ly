@@ -1,6 +1,7 @@
 \version "2.16.1"
 
-twoviolatwomoderato = \new Voice { \relative c' {
+twoviolatwomoderato = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 2"
     \set Staff.midiInstrument = "viola"
     \clef alto
@@ -66,9 +67,11 @@ twoviolatwomoderato = \new Voice { \relative c' {
 
     c,8[( ees c ees)] des[( ees des ees)] des2( c4)_Segue \bar ":|:"
 
-}}
+  }
+}
 
-twoviolatwominuetto = \new Voice { \relative c' {
+twoviolatwominuetto = \new Voice {
+  \relative c' {
     \set Staff.instrumentName = "Viola 2"
     \set Staff.midiInstrument = "viola"
     \clef alto
@@ -200,9 +203,9 @@ twoviolatwominuetto = \new Voice { \relative c' {
     aes[ c aes ees] c8 r r4 \bar ":|:"
     \repeat volta 2 {
       ges''4. ees16[( c)] aes8.[ aes16]
- %{comment - end of line 8 in the manuscript%}
+      %{comment - end of line 8 in the manuscript%}
 
- %{comment - start bar 61%}
+      %{comment - start bar 61%}
       aes'4. bes16[( aes32 ges)] f8[ des']
       des8[ c bes( aes bes) c]
       des4. c16[( bes)] aes8 r
@@ -216,124 +219,124 @@ twoviolatwominuetto = \new Voice { \relative c' {
       %{comment - start bar 69%}
       <aes ges>2 <aes f>4
       ges8 r aes r aes r
-  }
+    }
 
-  \alternative {
-    {<aes ees>4. <<{aes8 }\\{f16[ ges] }>> <aes f>8 r8}{<aes f>2 r4}
-  }
+    \alternative {
+      {<aes ees>4. <<{aes8 }\\{f16[ ges] }>> <aes f>8 r8}{<aes f>2 r4}
+    }
 
-  c,8_"Sotto Voce"[( aes') c,( aes') c,( aes')]
-  des,8[( aes') des,( aes') des,( aes')]
-  f8[( aes) f( aes) g( bes)]
-  g[(aes)] aes2
-  \times 2/3{bes'8-.[( aes-. ges-.]}
-  \times 2/3{f8[ ees des]}
-  \times 2/3{c8[ des bes)]}
-  %{comment - end of line 10 and first page in the manuscript%}
+    c,8_"Sotto Voce"[( aes') c,( aes') c,( aes')]
+    des,8[( aes') des,( aes') des,( aes')]
+    f8[( aes) f( aes) g( bes)]
+    g[(aes)] aes2
+    \times 2/3{bes'8-.[( aes-. ges-.]}
+    \times 2/3{f8[ ees des]}
+    \times 2/3{c8[ des bes)]}
+    %{comment - end of line 10 and first page in the manuscript%}
 
-  %{comment - start bar 77 and second page%}
-  \times 2/3{<c aes>8-|[ <c aes >8( <c ees>8)]}
-  \times 2/3{<bes des>8-|[ <bes des>8( <des f>8)]}
-  \times 2/3{<c ees>8-|[ ges'8( aes8)]}
+    %{comment - start bar 77 and second page%}
+    \times 2/3{<c aes>8-|[ <c aes >8( <c ees>8)]}
+    \times 2/3{<bes des>8-|[ <bes des>8( <des f>8)]}
+    \times 2/3{<c ees>8-|[ ges'8( aes8)]}
 
-  ees4\p( bes) aes8.[(  c16)]
-  bes16[( aes ges aes)]
-  \times 2/3{ges8[( aes bes]}
-  \times 2/3{c8[ des d)]}
+    ees4\p( bes) aes8.[(  c16)]
+    bes16[( aes ges aes)]
+    \times 2/3{ges8[( aes bes]}
+    \times 2/3{c8[ des d)]}
 
-  ees4 ees ees
-  e8[( f)] f4. ees8
-  des4. f16[( ees)] \acciaccatura {ges8} f8[ ees16( des)]
-  b8[( c)] c2
-  \times 2/3{ des'8-.[( c-. bes]}
-  \times 2/3{ aes-. ges-. f-.]}
-  \times 2/3{ ees-. f-. des)]}
-  %{comment - end of line 1 - second page in the manuscript%}
+    ees4 ees ees
+    e8[( f)] f4. ees8
+    des4. f16[( ees)] \acciaccatura {ges8} f8[ ees16( des)]
+    b8[( c)] c2
+    \times 2/3{ des'8-.[( c-. bes]}
+    \times 2/3{ aes-. ges-. f-.]}
+    \times 2/3{ ees-. f-. des)]}
+    %{comment - end of line 1 - second page in the manuscript%}
 
-  %{comment - start bar 85 %}
-  \times 2/3{c8-|[ c( ees)]}
-  \times 2/3{des8-|[ des( f)]}
-  \times 2/3{ees8-|[ ges( aes)]}
-  \times 2/3{f8[( des bes)]} aes4 ges
-  ges2( aes8) r
-  aes16[ ees' c ees] aes,16[ ees' c ees] aes,16[ ees' c ees]
-  ges,16[ ees' bes ees] ges,16[ ees' bes ees] ges,16[ ees' bes ees]
-  d,16[ bes' f bes] d,16[ bes' f bes] d,16[ bes' f bes]
-  ees,16[ bes' ges bes] ees,16[ bes' aes ges] f16[ ees d ees]
-  %{comment - end of line 2 - second page in the manuscript%}
+    %{comment - start bar 85 %}
+    \times 2/3{c8-|[ c( ees)]}
+    \times 2/3{des8-|[ des( f)]}
+    \times 2/3{ees8-|[ ges( aes)]}
+    \times 2/3{f8[( des bes)]} aes4 ges
+    ges2( aes8) r
+    aes16[ ees' c ees] aes,16[ ees' c ees] aes,16[ ees' c ees]
+    ges,16[ ees' bes ees] ges,16[ ees' bes ees] ges,16[ ees' bes ees]
+    d,16[ bes' f bes] d,16[ bes' f bes] d,16[ bes' f bes]
+    ees,16[ bes' ges bes] ees,16[ bes' aes ges] f16[ ees d ees]
+    %{comment - end of line 2 - second page in the manuscript%}
 
-  %{comment - start bar 92 %}
+    %{comment - start bar 92 %}
 
-  \times 2/3{d8[ <aes' d> <aes d>]}
-  \times 2/3{<aes d>8[ <aes d> <aes d>]}
-  \times 2/3{<aes d>8[ <aes d> <aes d>]}
+    \times 2/3{d8[ <aes' d> <aes d>]}
+    \times 2/3{<aes d>8[ <aes d> <aes d>]}
+    \times 2/3{<aes d>8[ <aes d> <aes d>]}
 
-  \times 2/3{<ges ees'>8[ bes-.( a-.]}
-  \times 2/3{aes8-.[ ges-. f-.)]}
-  \times 2/3{e8-.[ f-. ees-.]}
+    \times 2/3{<ges ees'>8[ bes-.( a-.]}
+    \times 2/3{aes8-.[ ges-. f-.)]}
+    \times 2/3{e8-.[ f-. ees-.]}
 
-  \times 2/3{d8[ <aes' d> <aes d>]}
-  \times 2/3{<aes d>8[ <aes d> <aes d>]}
-  \times 2/3{<aes d>8[ <aes d> <aes d>]}
+    \times 2/3{d8[ <aes' d> <aes d>]}
+    \times 2/3{<aes d>8[ <aes d> <aes d>]}
+    \times 2/3{<aes d>8[ <aes d> <aes d>]}
 
-  \times 2/3{<ges ees'>8[ bes-. a-.]}
-  \times 2/3{aes8-.[ ges-. f-.]}
-  \times 2/3{ees8-.[ f-. ges-.]}
+    \times 2/3{<ges ees'>8[ bes-. a-.]}
+    \times 2/3{aes8-.[ ges-. f-.]}
+    \times 2/3{ees8-.[ f-. ges-.]}
 
-  aes8[( c) aes( c) aes( c)]
-  f,[ aes f aes f d]
-  ees[ c'16( aes)] ges4 d'
-  %{comment - end of line 3 - second page in the manuscript%}
+    aes8[( c) aes( c) aes( c)]
+    f,[ aes f aes f d]
+    ees[ c'16( aes)] ges4 d'
+    %{comment - end of line 3 - second page in the manuscript%}
 
-  %{comment - start bar 99 %}
-  des2( ees8) r
-  f16[ \grace{ges16[ f d]} f8 ges16] aes16[ \grace{bes16[ aes ges]} aes8 bes16] c8-.[ c-.]
-  c8.[ bes16] bes8 bes4 bes8
-  bes16[( ges) f( aes)] ees4 d
-  \times 2/3{ ees8[ <bes ges>8 <bes ges>8]}
-  \times 2/3{<bes ges>8[ <aes f>8 <ges ees>8]} <aes f>4
+    %{comment - start bar 99 %}
+    des2( ees8) r
+    f16[ \grace{ges16[ f d]} f8 ges16] aes16[ \grace{bes16[ aes ges]} aes8 bes16] c8-.[ c-.]
+    c8.[ bes16] bes8 bes4 bes8
+    bes16[( ges) f( aes)] ees4 d
+    \times 2/3{ ees8[ <bes ges>8 <bes ges>8]}
+    \times 2/3{<bes ges>8[ <aes f>8 <ges ees>8]} <aes f>4
 
-  \times 2/3{<ges ees>8[ <ges bes>8 <ges bes>8]}
-  \times 2/3{<ges bes>8[ <aes f>8 <ges ees>8]} <aes f>4
+    \times 2/3{<ges ees>8[ <ges bes>8 <ges bes>8]}
+    \times 2/3{<ges bes>8[ <aes f>8 <ges ees>8]} <aes f>4
 
-  \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
-  \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
-  \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
-  %{comment - end of line 4 - second page in the manuscript%}
+    \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
+    \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
+    \times 2/3{<ges ees>8[ <ges bes>8 <aes f>8]}
+    %{comment - end of line 4 - second page in the manuscript%}
 
-  %{comment - start bar 106 %}
-  <ges ees>2\fermata_"arbitrio" r4
-  r2.
+    %{comment - start bar 106 %}
+    <ges ees>2\fermata_"arbitrio" r4
+    r2.
 
-  c,8[( aes') c,( aes') c,( aes')]
-  des,8[( aes') des,( aes') des,( aes')]
-  f8[( aes) f( aes) ges( bes)]
-  ges[(aes)] aes2
-  \times 2/3{bes'8-.\sf[ aes-. ges-.]}
-  \times 2/3{f8-.[ ees-. des-.]}
-  \times 2/3{c8-.[ des-. bes-.]}
+    c,8[( aes') c,( aes') c,( aes')]
+    des,8[( aes') des,( aes') des,( aes')]
+    f8[( aes) f( aes) ges( bes)]
+    ges[(aes)] aes2
+    \times 2/3{bes'8-.\sf[ aes-. ges-.]}
+    \times 2/3{f8-.[ ees-. des-.]}
+    \times 2/3{c8-.[ des-. bes-.]}
 
-  \times 2/3{aes8-|[ aes( c)]}
-  \times 2/3{bes8-|[ bes( des)]} c8.[ c,16]
-  des4 ees ees
-  %{comment - end of line 5 - second page in the manuscript%}
+    \times 2/3{aes8-|[ aes( c)]}
+    \times 2/3{bes8-|[ bes( des)]} c8.[ c,16]
+    des4 ees ees
+    %{comment - end of line 5 - second page in the manuscript%}
 
-  %{comment - start bar 114 %}
-  <d aes'>2.\p
-  <des ges>2.
-  <c aes'>8[ <des aes'>] <ees aes>4 <ees ges>4
-  \times 2/3{c8[ees aes]}
-  \times 2/3{c8[ees, aes]}
-  \times 2/3{ges8[des ees]}
+    %{comment - start bar 114 %}
+    <d aes'>2.\p
+    <des ges>2.
+    <c aes'>8[ <des aes'>] <ees aes>4 <ees ges>4
+    \times 2/3{c8[ees aes]}
+    \times 2/3{c8[ees, aes]}
+    \times 2/3{ges8[des ees]}
 
-  \times 2/3{c8[ees aes]}
-  \times 2/3{c8[ees, aes]}
-  \times 2/3{ges8[des ees]}
+    \times 2/3{c8[ees aes]}
+    \times 2/3{c8[ees, aes]}
+    \times 2/3{ges8[des ees]}
 
 
-  c4 <<{ees2}\\{c'4 c4}>>
-  <ees, c'>2_"Finis" r4
-  \bar ":|:"
+    c4 <<{ees2}\\{c'4 c4}>>
+    <ees, c'>2_"Finis" r4
+    \bar ":|:"
 
   }
 }

@@ -5,7 +5,7 @@
 IBasso =  \relative c {
   \clef "bass"
   \key f\major
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
 
   \partial 8 r8 |
   %1 page 2
@@ -62,6 +62,4 @@ IBasso =  \relative c {
   %Note: The original has 2 measures too much, so I have commented out two measures:
   %c, c c c f f f f | f f f f f g a bes |
   c c c, c f r f r | f f f f f4 r^\fermata \bar "|."
-} 
-
-
+}

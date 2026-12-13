@@ -49,4 +49,4 @@ red''4. si'8 mi''8 si'8 |
 do''8 do''8 do''8 si'8 la'8 sol'8 |
 fad'4. fad''8 fad''8. sol''16 |
 mi''4. r16 mi''16 fad''8 sol''8 |
-mi''4 mi''8 r8 
+mi''4 mi''8 r8

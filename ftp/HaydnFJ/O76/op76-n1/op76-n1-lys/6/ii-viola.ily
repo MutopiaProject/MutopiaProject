@@ -93,8 +93,10 @@ violaSecondMov =  \relative dis' {
   | e( dis! e)
 
   % 80
-  | << { fis8.( gis16 a4 gis8 fis) }
-  { s8 s8^\turn } >>
+  | <<
+    { fis8.( gis16 a4 gis8 fis) }
+    { s8 s8^\turn }
+  >>
   | e4.( fis8 e dis)
   | cis8[( b] ais) fis'4( dis8)
   | bis( gis' dis bis) cis cis' ~

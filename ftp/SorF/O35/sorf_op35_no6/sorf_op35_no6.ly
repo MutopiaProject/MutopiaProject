@@ -15,8 +15,8 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2013/12/01-1876"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/12/01-1876"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 \paper {
@@ -41,13 +41,13 @@ upperVoice = \relative c' {
   <cis-1 e-0>4 <d fis-1>8 <e g-1> |
   <fis a-1>4 <g b-1>8 <fis a-1> |
   <e-0 g-3>8 <cis-1 e-0> <d-2 fis-1>
-    \once\override Fingering #'extra-offset = #'(0 . 1.0)
-    \acciaccatura {a'-4} <e-3 g-1> |
+  \once\override Fingering #'extra-offset = #'(0 . 1.0)
+  \acciaccatura {a'-4} <e-3 g-1> |
   <d-2 fis-1>8 <cis-1 e-0> <d-2 fis-1> <e-3 g-1> |
 
   <cis-2 e-0>4
-    \once\override Fingering #'extra-offset = #'(0 . .35)
-    <d-2 fis-1>8 <e-4 g-2> |
+  \once\override Fingering #'extra-offset = #'(0 . .35)
+  <d-2 fis-1>8 <e-4 g-2> |
   <fis-4 a-1>4 <e-3 g-1>8 <d-2 fis-1> |
   \once\override Fingering #'extra-offset = #'(0 . .35)
   <cis-2 e-0>8 <a-1 cis> <b-3 d-2> <gis-1 b-0> |
@@ -66,15 +66,23 @@ upperVoice = \relative c' {
   <a fis>4 <b g>8 <a fis> |
   <gis eis>8 <g e> <fis d> <f d> |
 
-  << { e4 <fis-2 d-3>8 <g-1 e-3> } \\
-     { \once\override Fingering #'extra-offset = #'(0 . 1.0)
-       \stemDown\shiftOn <cis,-2>8[ <a-1>8] s4 } >> |
+  <<
+    { e4 <fis-2 d-3>8 <g-1 e-3> } \\
+    {
+      \once\override Fingering #'extra-offset = #'(0 . 1.0)
+      \stemDown\shiftOn <cis,-2>8[ <a-1>8] s4
+    }
+  >> |
   <e'-0 cis-2>4 <fis-1 d-2>8 <g-2 e-4> |
- \once\override Fingering #'extra-offset = #'(0 . -1.5)
-    <a-1 fis-4 d,>4 <g-2>8 <e-0> 
-  << { <d-2>8 <fis-1> <e-0> <cis-1> } \\
-     { \set fingeringOrientations = #'(right) 
-       \stemUp\shiftOn <a-1>4 s } >> |
+  \once\override Fingering #'extra-offset = #'(0 . -1.5)
+  <a-1 fis-4 d,>4 <g-2>8 <e-0>
+  <<
+    { <d-2>8 <fis-1> <e-0> <cis-1> } \\
+    {
+      \set fingeringOrientations = #'(right)
+      \stemUp\shiftOn <a-1>4 s
+    }
+  >> |
   <d-1>4 s |
 
   \bar "|."
@@ -130,7 +138,7 @@ lowerVoice = \relative c {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "Guitar tabs"
     <<
       \clef "moderntab"
@@ -138,7 +146,7 @@ lowerVoice = \relative c {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

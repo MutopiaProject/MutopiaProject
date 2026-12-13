@@ -37,7 +37,7 @@ IBasso =  \relative c {
   d, r \clef "bass" d r | d r d r |
   %55 page 8
   d r d'8 cis b a | b a g fis g4 a | d, r r a | d, r r a' |
-   d8[ d']  d,[ d'] g,4 a |  d,8[ d']  d,[ d'] g,4 a |  d,8[ d']  d,[ d'] g,4 a |
+  d8[ d']  d,[ d'] g,4 a |  d,8[ d']  d,[ d'] g,4 a |  d,8[ d']  d,[ d'] g,4 a |
   %62
   d,4 d d8 d d d | d4 r r2_\fermata \bar "|."
 }

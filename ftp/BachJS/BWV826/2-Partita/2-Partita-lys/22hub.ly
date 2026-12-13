@@ -4,8 +4,8 @@
 
 \version "2.8.4"
 
-\paper { 
-	#(set-paper-size "letter")
+\paper {
+  #(set-paper-size "letter")
 }
 
 % The following file is so I can write things
@@ -16,16 +16,16 @@
 cu = {\change Staff = "up" }
 cd = {\change Staff = "down" }
 global =
- {
-    \key ef \major
-    \time 2/2
+{
+  \key ef \major
+  \time 2/2
   % The following makes the beaming group on every quarter note,
   % instead of on each whole measure or eigth note or something:
   #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
   #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
   #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
   #(override-auto-beam-setting '(end * * * *) 1 1 'Staff)
- }
+}
 
 
 %************************************
@@ -40,33 +40,33 @@ global =
 %************************************
 %************************************
 
-\score 
+\score
 {
   \context PianoStaff
-  
-%% This is supposedly to set up the staves so we can do staff switches:
-<<
+
+  %% This is supposedly to set up the staves so we can do staff switches:
+  <<
     \new Staff = "up" {
       \skip 1 * 10  % keep staff alive
-      }
-        \new Staff = "down" {
+    }
+    \new Staff = "down" {
       \skip 1 * 10  % idem
-          }
-%>>
+    }
+    %>>
 
-			%<<
+    %<<
     \context Staff = up
     {
       \set Staff.midiInstrument = #"harpsichord"
       \global
-	\TopVoice
+      \TopVoice
     }
     \context Staff = down
     {
       \set Staff.midiInstrument = #"harpsichord"
       \global
       \clef bass
-        \BottomVoice
+      \BottomVoice
     }
   >>
   \layout { }

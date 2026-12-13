@@ -12,4 +12,4 @@ do'4. do8 lab4 mi |
 fa4. re16 mib fa8 re sol8. do16 |
 sol8 sol16 fa mib8 do'16 sib lab8 sol fa mib |
 re do si, do sol,2 |
-do4 
+do4

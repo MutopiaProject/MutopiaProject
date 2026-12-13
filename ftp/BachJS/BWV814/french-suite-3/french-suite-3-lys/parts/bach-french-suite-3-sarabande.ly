@@ -213,8 +213,8 @@ lower = {
   \header { title = "Sarabande" }
   \score {
     \new PianoStaff \with {
-                                % Added to prevent warning: "no viable initial configuration found: may
-                                % not find good beam slope"
+      % Added to prevent warning: "no viable initial configuration found: may
+      % not find good beam slope"
       \override StaffGrouper #'staff-staff-spacing #'basic-distance = #11
     }
     <<

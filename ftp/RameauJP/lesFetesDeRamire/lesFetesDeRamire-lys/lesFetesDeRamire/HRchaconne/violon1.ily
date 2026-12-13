@@ -70,4 +70,4 @@ la'4 re''8. ( do''16 ) re''8. ( do''16 )|
 si'4 \appoggiatura si'8 do''4. re''8 |
 dod''4. mi''8 la'4 |
 sib' la'2 |
-la'4 
+la'4

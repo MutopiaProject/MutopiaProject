@@ -9,5 +9,4 @@ sib4 ~ sib16 sol sol sol la8 mi |
 \appoggiatura mi fa4 fa8 \phedreMark la' si' dod'' re'' mi'' |
 fa''4. fa''8 fad''4 fad''8 fad''16 sol'' |
 sol''4 r8 mi''16 mi'' dod''4 dod''8 re'' |
-\appoggiatura re'' mi''4. 
-
+\appoggiatura re'' mi''4.

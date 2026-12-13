@@ -34,4 +34,4 @@ la' sib'8. sib'16 |
 sib'8 la'8. la'16 |
 fad'8. fad'16 sol'8 ~|
 sol'16 la' fad'8. sol'16 |
-sol'4 
+sol'4

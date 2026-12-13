@@ -21,9 +21,9 @@
       \includeFigures "chiffres"
     >>
   >>
-  \layout { 
+  \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext } 
+    \context { \RemoveEmptyStaffContext }
   }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
 }

@@ -112,4 +112,3 @@ hornMvtII = \relative c''
   g' g16 f e d c4 r8 |
   R2.*3 |
 }
-

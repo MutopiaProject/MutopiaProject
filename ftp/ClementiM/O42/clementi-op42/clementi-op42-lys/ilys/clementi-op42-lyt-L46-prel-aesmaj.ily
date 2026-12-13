@@ -4,9 +4,9 @@
 % LESSON XLVI. Prelude in A flat, Major.
 
 \score {
-	  \new PianoStaff <<
-		    \new Staff = "upper" \LessonXLVIUpperPrel
-		    \new Staff = "lower" \LessonXLVILowerPrel
-	  >>
-	  \layout { }
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonXLVIUpperPrel
+    \new Staff = "lower" \LessonXLVILowerPrel
+  >>
+  \layout { }
 }

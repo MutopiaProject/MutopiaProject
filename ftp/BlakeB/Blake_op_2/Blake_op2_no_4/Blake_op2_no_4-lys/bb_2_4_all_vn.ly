@@ -33,7 +33,7 @@ violin_rondo = \relative c' {
 
   f'16[( d) c( ees]) d[( bes) a( c]) bes8[ < d, bes' >  < d bes'  >] r << { d'4 g g( fis8[) ees-|] } \\ { bes2 a4 s } >> ees'4( d8[) c-|] c[( bes) a( g]) g\p[( fis g) cis,-|] d[( ees d) c-|] bes[ g g' g,] d'[ d'] d,4
 
-   << { d'4\f g g( fis8[) ees-|] } \\ { bes2 a4 s } >> ees'4( d8[) c-|] c[( bes) a( g]) bes16[ d g bes] a[( d,) c'( d,]) bes'[( d,) d'( d,]) c'[ a fis d] g[( d) ees( c]) bes8[ a\trill] g2\fermata_\markup{\italic "D.C."} \bar "||"
+  << { d'4\f g g( fis8[) ees-|] } \\ { bes2 a4 s } >> ees'4( d8[) c-|] c[( bes) a( g]) bes16[ d g bes] a[( d,) c'( d,]) bes'[( d,) d'( d,]) c'[ a fis d] g[( d) ees( c]) bes8[ a\trill] g2\fermata_\markup{\italic "D.C."} \bar "||"
 
 }
 
@@ -139,4 +139,4 @@ violin_duetto_iv = \relative c' {
 
   bes4 r f\p a bes8-|[ f-| d( bes]) f'4 a bes8-|[ f-| d( bes]) g'8.[( bes16) a8.( c16]) bes8-|[ bes'( a g]) f8.[( d16]) \grace { d16 } c\trill[( bes c d]) bes4 < d, bes' > < d bes' > s \bar ":|"
 
-  }
+}

@@ -4,15 +4,15 @@ IIIBasso =  \relative c' {
   \clef "bass"
   \time 3/8
   \key bes \major
-  \set Score.skipBars = ##t 
-  
+  \set Score.skipBars = ##t
+
   %page 3
   %page 21
   \partial 8 r8 bes bes, bes' | bes a f | bes bes, bes' | bes a f |
   %5
   bes bes, bes' | bes bes, bes' | bes bes, bes' | a a, a' | a a, a' |
   %10
-  g g, g' | g e c | f f, f' | 
+  g g, g' | g e c | f f, f' |
   %13
   f f, f | % Note: cello part measure 13 is: f f f,
   f' f, f | f' f, f | f' f, f |
@@ -43,5 +43,5 @@ IIIBasso =  \relative c' {
   %151
   r d d | es4 r8 | r d f |  bes,8[ bes16 bes bes bes] |
   %155
-   bes8[ bes16 bes bes bes] | bes4 r8^\fermata \bar "|."
+  bes8[ bes16 bes bes bes] | bes4 r8^\fermata \bar "|."
 }

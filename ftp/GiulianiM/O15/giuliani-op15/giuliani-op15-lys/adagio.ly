@@ -185,29 +185,37 @@ lowerVoice = \relative c' {
   r32\f gis\> a cis e a cis e e d cis b a g fis e\! |
 
   d8[_\dolce g,] a a |
-  << {
-    \voiceTwo d16\p d_\sempre d d d d d d
-  } \\ {
-    \voiceThree\stemDown s4 s8 \once\override Beam.positions = #'(-1.5 . -1.5) d'16.[ d32]
-  } >> |
-  << {
-    \voiceTwo d,16\sf d d d d d d d
-  } \\ {
-    \voiceThree\stemDown \override Beam.positions = #'(-1.5 . -1.5)
-    <c' ees>8 q b\rest q16.[ q32] \revert Beam.positions
-  } >> |
-  << {
-    \voiceTwo d,16\sf d d d d d d d
-  } \\ {
-    \voiceThree\stemDown \override Beam.positions = #'(-2 . -2)
-    <bes' d>8 q b\rest q16.[ q32]
-  } >> |
-  << {
-    \voiceTwo d,16\sf d d d d d d d
-  } \\ {
-    \voiceThree\stemDown \override Beam.positions = #'(-1.5 . -1.5)
-    <bes' cis>8 q q q
-  } >> |
+  <<
+    {
+      \voiceTwo d16\p d_\sempre d d d d d d
+    } \\ {
+      \voiceThree\stemDown s4 s8 \once\override Beam.positions = #'(-1.5 . -1.5) d'16.[ d32]
+    }
+  >> |
+  <<
+    {
+      \voiceTwo d,16\sf d d d d d d d
+    } \\ {
+      \voiceThree\stemDown \override Beam.positions = #'(-1.5 . -1.5)
+      <c' ees>8 q b\rest q16.[ q32] \revert Beam.positions
+    }
+  >> |
+  <<
+    {
+      \voiceTwo d,16\sf d d d d d d d
+    } \\ {
+      \voiceThree\stemDown \override Beam.positions = #'(-2 . -2)
+      <bes' d>8 q b\rest q16.[ q32]
+    }
+  >> |
+  <<
+    {
+      \voiceTwo d,16\sf d d d d d d d
+    } \\ {
+      \voiceThree\stemDown \override Beam.positions = #'(-1.5 . -1.5)
+      <bes' cis>8 q q q
+    }
+  >> |
 
   d,16\sf d d d d\p d d d |
   \repeat unfold 3 { d16 d d d d d d d } |

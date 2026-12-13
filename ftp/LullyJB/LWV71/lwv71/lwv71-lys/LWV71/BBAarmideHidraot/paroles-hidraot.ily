@@ -19,14 +19,14 @@ vous ê -- tes plus sa -- vante en mon art que moi "- mê" -- me.
 De grands rois à vos pieds met -- tent leur di -- a -- dè -- me,
 qui vous voit un mo -- ment est pour ja -- mais char -- mé.
 Pou -- vez "- vous" mieux goû -- ter vo -- tre bon -- heur ex -- trê -- me
-qu'a -- vec un é -- poux que l'on ai -- me, 
+qu'a -- vec un é -- poux que l'on ai -- me,
 et qui soit di -- gne d'être ai -- mé?
 Pou -- vez "- vous" mieux goû -- ter vo -- tre bon -- heur ex -- trê -- me
-qu'a -- vec un é -- poux que l'on ai -- me, 
+qu'a -- vec un é -- poux que l'on ai -- me,
 et qui soit di -- gne d'être ai -- mé?
 
 Bor -- nez "- vous" vos dé -- sirs à la gloi -- re cru -- el -- le
-des maux que fait vo -- tre beau -- té? 
+des maux que fait vo -- tre beau -- té?
 Bor -- nez
 "- té?"
 Ne fe -- rez "- vous" ja -- mais vo -- tre fé -- li -- ci -- té

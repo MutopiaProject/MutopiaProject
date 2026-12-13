@@ -112,13 +112,13 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
            (let* ((parent (ly:grob-parent grob X))
                   (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
                   (symbols (filter identity (map (lambda (elt)
-                    (ly:grob-property elt 'break-align-symbol #f))
-                     elts))))
+                                                   (ly:grob-property elt 'break-align-symbol #f))
+                                                 elts))))
              (and (= (ly:item-break-dir grob) RIGHT)
                   (not (memq 'staff-bar symbols))
                   (ly:grob-translate-axis! grob (interval-length
-              (ly:grob-extent parent parent X)) X))
-               (ly:side-position-interface::move-to-extremal-staff grob)))
+                                                 (ly:grob-extent parent parent X)) X))
+             (ly:side-position-interface::move-to-extremal-staff grob)))
       }
       \context {
         \CueVoice
@@ -128,7 +128,7 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
     \midi {
     }
   }
-  
+
   \label #'MvmtII
   \markup {\fill-line {\fontsize #3 \lower#10 \bold "II"}}
   \noPageBreak
@@ -144,13 +144,13 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
            (let* ((parent (ly:grob-parent grob X))
                   (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
                   (symbols (filter identity (map (lambda (elt)
-                    (ly:grob-property elt 'break-align-symbol #f))
-                     elts))))
+                                                   (ly:grob-property elt 'break-align-symbol #f))
+                                                 elts))))
              (and (= (ly:item-break-dir grob) RIGHT)
                   (not (memq 'staff-bar symbols))
                   (ly:grob-translate-axis! grob (interval-length
-              (ly:grob-extent parent parent X)) X))
-               (ly:side-position-interface::move-to-extremal-staff grob)))
+                                                 (ly:grob-extent parent parent X)) X))
+             (ly:side-position-interface::move-to-extremal-staff grob)))
       }
       \context {
         \CueVoice
@@ -160,7 +160,7 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
     \midi {
     }
   }
-  
+
   \label #'MvmtIII
   \markup {\fill-line {\fontsize #3 \lower#10 \bold "III"}}
   \noPageBreak
@@ -175,13 +175,13 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
            (let* ((parent (ly:grob-parent grob X))
                   (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
                   (symbols (filter identity (map (lambda (elt)
-                    (ly:grob-property elt 'break-align-symbol #f))
-                     elts))))
+                                                   (ly:grob-property elt 'break-align-symbol #f))
+                                                 elts))))
              (and (= (ly:item-break-dir grob) RIGHT)
                   (not (memq 'staff-bar symbols))
                   (ly:grob-translate-axis! grob (interval-length
-              (ly:grob-extent parent parent X)) X))
-               (ly:side-position-interface::move-to-extremal-staff grob)))
+                                                 (ly:grob-extent parent parent X)) X))
+             (ly:side-position-interface::move-to-extremal-staff grob)))
       }
       \context {
         \CueVoice
@@ -191,7 +191,7 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
     \midi {
     }
   }
-  
+
   \label #'MvmtIV
   \markup {\fill-line {\fontsize #3 \lower#10 \bold "IV "}}
   \noPageBreak
@@ -206,13 +206,13 @@ staffSgMdClarinettoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceS
            (let* ((parent (ly:grob-parent grob X))
                   (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
                   (symbols (filter identity (map (lambda (elt)
-                    (ly:grob-property elt 'break-align-symbol #f))
-                     elts))))
+                                                   (ly:grob-property elt 'break-align-symbol #f))
+                                                 elts))))
              (and (= (ly:item-break-dir grob) RIGHT)
                   (not (memq 'staff-bar symbols))
                   (ly:grob-translate-axis! grob (interval-length
-              (ly:grob-extent parent parent X)) X))
-               (ly:side-position-interface::move-to-extremal-staff grob)))
+                                                 (ly:grob-extent parent parent X)) X))
+             (ly:side-position-interface::move-to-extremal-staff grob)))
       }
       \context {
         \CueVoice

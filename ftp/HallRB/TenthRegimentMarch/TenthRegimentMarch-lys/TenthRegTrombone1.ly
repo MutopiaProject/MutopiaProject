@@ -11,15 +11,17 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
     \set Staff.midiInstrument = "trombone"
 
     \clef bass
-    
-    << \rehearsalMarks 
-       \tromboneOne >>
+
+    <<
+      \rehearsalMarks
+      \tromboneOne
+    >>
   }
-  
+
   \layout { }
   \midi {
     \tempo 4. = 120

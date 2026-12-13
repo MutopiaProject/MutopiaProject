@@ -133,7 +133,8 @@ SgMcTrombaI = \relative c'' {
   \cueDuring #"scoreSgMcCornoI" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Corni I II"} R1 * 6/4 * 2}
   \oneMMRNumberOn
 
-  \tag #'quoteTimpani \tag #'quoteCornoIV \tag #'quoteFlautoII {  % appel pour citation, différent de la partition normale
+  \tag #'quoteTimpani \tag #'quoteCornoIV \tag #'quoteFlautoII {
+    % appel pour citation, différent de la partition normale
     \rightDynamic <bes' d,>4 \pp \< ( <c f,>4. <d bes>8 \! ) <d bes>4 ( \> <c f,>4. <bes d,>8 ) \!
   }
   \elseTag #'quoteTimpani \elseTag #'quoteCornoIV  \elseTag #'quoteFlautoII {
@@ -441,7 +442,7 @@ SgMcTrombaII = \relative c'{
 
 voiceSgMcTrombaI = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Tromba I" "in C"}}
   \set Staff.shortInstrumentName = ""
@@ -452,7 +453,7 @@ voiceSgMcTrombaI = \new Voice {
 
 voiceSgMcTrombaII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Tromba II" "in C"}}
   \set Staff.shortInstrumentName = ""

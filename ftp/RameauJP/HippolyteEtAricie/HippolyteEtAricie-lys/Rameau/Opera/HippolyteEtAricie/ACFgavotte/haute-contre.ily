@@ -8,4 +8,4 @@ mi'2 la'4. la'8 |
 mi'4 fad'8 r la'4.-"doux" la'8 |
 mi'4 fad'8 r la'4.-"fort" la'8 |
 la'4 la' la' mi' |
-fad'2 
+fad'2

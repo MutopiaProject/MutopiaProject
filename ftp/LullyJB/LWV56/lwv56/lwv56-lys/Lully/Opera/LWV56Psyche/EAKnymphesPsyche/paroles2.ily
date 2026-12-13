@@ -10,13 +10,13 @@ Il doit ê -- tre bien doux d'ai -- mer com -- me vous fai -- tes.
 
 L'A -- mour a -- ni -- me l'u -- ni -- vers
 tout cède aux ar -- deurs qu'il ins -- pi -- re "- re."
-Et jus -- que dans les En -- fers 
+Et jus -- que dans les En -- fers
 on re -- con -- nait on re -- con -- nait son em -- pi -- re
-et jus -- que dans les En -- fers 
+et jus -- que dans les En -- fers
 on re -- con -- nait son em -- pi -- re
-et jus -- que dans les En -- fers 
+et jus -- que dans les En -- fers
 on re -- con -- nait son em -- pi -- re
-et jus -- que dans les En -- fers 
+et jus -- que dans les En -- fers
 on re -- con -- nait son em -- pi -- re.
 
 Per -- dez l'ef -- froi dont vos sens sont gla -- cés

@@ -46,8 +46,10 @@ rondoTreble = {
   \voiceOne
   d'8[ d'16 e'] d'8 <d' fis'> |
   g'8 a' b' cis'' |
-  << {d''4 s8 <d' fis'>8} \\
-     {\midVoice fis'8 d'16 d' d'8 c'} >> |
+  <<
+    {d''4 s8 <d' fis'>8} \\
+    {\midVoice fis'8 d'16 d' d'8 c'}
+  >> |
 
   \mbreak
   g'8[ a' b' cis''] |
@@ -179,8 +181,10 @@ rondoTreble = {
   c'16( d') e' f' fis'( g') a' g' |
 
   \mbreak
-  << {f'8 f' <c' e'> q} \\
-     {\midVoice d'8 d'16_(b) s4 } >> |
+  <<
+    {f'8 f' <c' e'> q} \\
+    {\midVoice d'8 d'16_(b) s4 }
+  >> |
   <b d'>8 <ais cis'> <b d'> g |
   <e c'>8. <g e'>16 <f d'>8. <g e'>16 |
   c'16( d') e' f' fis'8 g' |
@@ -243,7 +247,7 @@ rondoTreble = {
     <c e g c'>8[ q q q] |
     <d f g b>8 fis'16([ g')] e'( g') f' d' |
   }
-  
+
   \mbreak
   <c e g c'>4 <f c' d' a'> |
   <g c' e' g'>4 <g, f g b> |
@@ -464,17 +468,17 @@ rondo_B = \fixed c {
 %%%
 
 rondoScore =
-  \new Staff = "Guitar" \with {
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-  } <<
-    \time 2/4
-    \key c \major
-    \clef "treble_8"
-    \tempo "Allegretto."
-    \context Voice = "rondoTreble" \rondo_T
-    \context Voice = "rondoBass" \rondo_B
-  >>
+\new Staff = "Guitar" \with {
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+} <<
+  \time 2/4
+  \key c \major
+  \clef "treble_8"
+  \tempo "Allegretto."
+  \context Voice = "rondoTreble" \rondo_T
+  \context Voice = "rondoBass" \rondo_B
+>>
 
 rondoMidi = <<
   \new Staff = "midi-guitar" \with {

@@ -16,4 +16,4 @@ re'4 re'4 do'4 re'4 |
 re'2 re'8 mi'8 mi'4 |
 mi'4 re'4 dod'4. re'8 |
 re'2. |
-re'1 r8 
+re'1 r8

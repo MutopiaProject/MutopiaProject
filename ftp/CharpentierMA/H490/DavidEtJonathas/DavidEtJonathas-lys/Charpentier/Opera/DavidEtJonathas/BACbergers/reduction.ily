@@ -17,4 +17,3 @@ si' sol'' fad'' mi'' sol''8 [ fad'' ] mi'' [ re'' ]|
 dod''4. dod''8 re''4 si' re''8 [ dod'' ] si' [ lad' ]|
 si'2. r |
 R1.*37
- 

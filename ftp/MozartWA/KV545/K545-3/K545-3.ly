@@ -14,10 +14,10 @@
   source = "IMSLP"
   maintainer = "Alejandro Sierra"
   maintainerEmail = "algsierra@gmail.com"
- footer = "Mutopia-2007/08/22-1027"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2007/08/22-1027"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
-  
+
 %{ Abreviations
   Suffixes rh = right hand
            lh = left hand
@@ -34,7 +34,7 @@
 %%% Right Hand
 
 ptrh = \relative c'' {
-  <e^3 g-5>8-.\p <e g>-. 
+  <e^3 g-5>8-.\p <e g>-.
   <c-1 e-3>-. r <d-2 f-4>-. <d-2 f-4>-.
   <b-1 d-2>-. r  c16-3\( d e c
   a\< b c-1 cis  d e f\! d-3\>
@@ -46,7 +46,7 @@ ptrh = \relative c'' {
 }
 
 strh = \relative c'' {
-  e16(-2 fis g) g-.-3 
+  e16(-2 fis g) g-.-3
   a16(-4 g fis e)  d-.-3 d-.-2 d-.-1 d-.-2
   e(-4 d c b)  e'\(-4 d c b
 
@@ -69,7 +69,7 @@ strh = \relative c'' {
   c b a g\) <e' g>8-.\p <e g>-.
   <c e>-. r <f a>-. <f a>-.
   <b, d>-. r a'16->\mf\( g f e
-  cis d e f a, c b d  
+  cis d e f a, c b d
 }
 
 mtrh = \relative c'' {
@@ -84,7 +84,7 @@ mtrh = \relative c'' {
   e-3 d-. f-3 e-.  g-3 f-. f-3 e-.
   e-3 dis-. c'4(-5 dis,8-2
   e)-. r b'16(-5 gis-4 e-2 d)
-  c-2( e-3 a-5 gis a e-3 c a 
+  c-2( e-3 a-5 gis a e-3 c a
   gis-2 b-1 e-2 gis-4 b gis-4 e-2 d
 
   c-2 e-3 a-5 gis a e-3 c a
@@ -139,7 +139,7 @@ ptlh = \relative c' {
 
   <g-2 b-1>-.  <g b>-. <e-4 c-5>-. r
   <f-5 a-3>4.\mf( <g-4 f'>8
-  <c-2 e-1>-.) c,-. 
+  <c-2 e-1>-.) c,-.
 }
 
 stlh = \relative c' {
@@ -174,7 +174,7 @@ stlh = \relative c' {
 mtlh = \relative c' {
   <c e>-. c, <c'-3 e-1>-.\mp <c e>-.
   <a c>-. r <b-2 d-1>-. <b d>-.
-  <gis-4 b-2>-. r r4  
+  <gis-4 b-2>-. r r4
   e'16\p dis f e r4
   e16 dis f e  \clef treble <c-5 e-3>4
   <d f> <e g>
@@ -209,7 +209,7 @@ cllha = \relative c {
   f16\pp b g b
   e, c' g c   f, b g b
   e, c' g c   f, d' g, d'
-  g, e' c e   g, f' d f  
+  g, e' c e   g, f' d f
 }
 
 cllhb = \relative c' {
@@ -230,7 +230,7 @@ cllh =  {
 \score {
   \new PianoStaff <<
     \time 2/4
-    \new Staff { 
+    \new Staff {
       \override Fingering #'avoid-slur = #'inside
       \keepWithTag #'first
       \repeat volta 2 {	\partial 4 \ptrh }
@@ -239,9 +239,9 @@ cllh =  {
       r4\fermata \ptrh
       \clrh
     }
-    \new Staff { 
+    \new Staff {
       \override Fingering #'avoid-slur = #'inside
-      \repeat volta 2 { \partial 4 \ptlh }       
+      \repeat volta 2 { \partial 4 \ptlh }
       \stlh
       \mtlh
       r4\fermata \ptlh

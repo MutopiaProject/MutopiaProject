@@ -25,9 +25,9 @@ SgMbViolinoI =
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
 
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
@@ -213,13 +213,13 @@ SgMbViolinoI =
   des,2 ) \> ~ \stemDown des8 \! [c ( \acciaccatura ees8 des8. e,!16]) \stemNeutral
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.5
+  \override DynamicLineSpanner #'staff-padding = #3.5
 
   e2 \pp ~ e8 g' \< ( a!16 c bes des, ) \!
   des2 \> ~ des8 \! g \cresc ( aes16 \! des ces d, )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   d2 \< ( ~ d8 g! ) \! aes16 ( des ces d, )
   ees8-^ \ff bes'-^( ~ bes16 des c? e, ) f8-^c'-^( ~ c16 ees d! fis, )
@@ -262,9 +262,9 @@ SgMbViolinoI =
   r2 a,8 \pp ( f16 e32 f a,8 d )
   c4 ( d ) a'8 ( f16 e32 f a,8 d )
   \once \override DynamicText #'self-alignment-X = #-0.75 a'1:32 \PPPMorendo
-  
+
   \tag #'partScore
-    \noBreak  % Pour ne pas couper la nuance
+  \noBreak  % Pour ne pas couper la nuance
 
   a2.: f4:
   f2: d:
@@ -296,9 +296,9 @@ voiceSgMbViolinoI = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 "Violini I"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "1.Viol."
+  \set Staff.shortInstrumentName = "1.Viol."
   \set Staff.midiInstrument = "string ensemble 1"
   \key f \major
   \clef treble

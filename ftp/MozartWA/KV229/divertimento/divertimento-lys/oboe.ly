@@ -2,7 +2,7 @@
 
 \include "includes/header.ly"
 \header {
-   instrument = "Oboe"
+  instrument = "Oboe"
 }
 
 \include "includes/definitions.ly"
@@ -15,52 +15,52 @@
 \layout { }
 
 \score {
-   \oboeAllegro
-   \header {
-      opus = "(1756 - 1791)"
-      piece = "Allegro"
-   }
+  \oboeAllegro
+  \header {
+    opus = "(1756 - 1791)"
+    piece = "Allegro"
+  }
 }
 
 \pageBreak
 \score {
-   \context Staff = "ob" <<
-   \oboeMenuettoOne
-   \textUpMenuettoOne
-   \textDownMenuettoOne
-   >>
-   \header {
-      piece = "Menuetto"
-   }
+  \context Staff = "ob" <<
+    \oboeMenuettoOne
+    \textUpMenuettoOne
+    \textDownMenuettoOne
+  >>
+  \header {
+    piece = "Menuetto"
+  }
 }
 
 \pageBreak
 \score {
-   \oboeLarghetto
-   \header {
-      piece = "Larghetto"
-   }
+  \oboeLarghetto
+  \header {
+    piece = "Larghetto"
+  }
 }
 
 \pageBreak
 \score {
-   \context Staff = "ob" <<
-   \oboeMenuettoTwo
-   \textUpMenuettoTwo
-   \textDownMenuettoTwo
-   >>
-   \header {
-      piece = "Menuetto"
-   }
+  \context Staff = "ob" <<
+    \oboeMenuettoTwo
+    \textUpMenuettoTwo
+    \textDownMenuettoTwo
+  >>
+  \header {
+    piece = "Menuetto"
+  }
 }
 
 \pageBreak
 \score {
-<<
-   \override Score.BarNumber.padding = #2
-   \oboeRondo
->>
-   \header {
-      piece = "Rondo"
-   }
+  <<
+    \override Score.BarNumber.padding = #2
+    \oboeRondo
+  >>
+  \header {
+    piece = "Rondo"
+  }
 }

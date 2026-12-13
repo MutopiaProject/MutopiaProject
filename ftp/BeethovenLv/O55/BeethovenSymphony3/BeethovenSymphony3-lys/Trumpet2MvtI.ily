@@ -240,4 +240,3 @@ trumpetTwoMvtI = \relative c'
   c r r |
   c r r | \bar "|."
 }
-

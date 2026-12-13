@@ -16,6 +16,6 @@
     }
     \violintwo
   >>
-\include "paper.ily"
-\include "midi.ily"
+  \include "paper.ily"
+  \include "midi.ily"
 }

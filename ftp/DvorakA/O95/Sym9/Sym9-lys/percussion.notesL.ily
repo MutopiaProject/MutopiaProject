@@ -12,10 +12,10 @@ conductormL = \relative c {
   \time 2/4
   % Beam four 8th notes in 2/4 time
   \set Timing.beamExceptions = #'(
-    (end . (
-      ((1 . 8)  . (4))
-      ((1 . 12)  . (3 3))
-  )))
+                                   (end . (
+                                            ((1 . 8)  . (4))
+                                            ((1 . 12)  . (3 3))
+                                            )))
   s2
   \time 4/4
   s1*11 \bar "||"
@@ -67,10 +67,12 @@ timpanimL = \relative c {
   \cueWhile "trombonemL" "brass" #UP R1*3
   r4 df2.\startTrillSpan\fz\> ~ |
   df8\stopTrillSpan\! r r4 r2 R1*15
-  << \tag#'part \cueWhile "flute1mL" "flute" #UP {
-    s2 \clef treble s2 s1*3
-    \clef bass
-  } R1*4 >>
+  <<
+    \tag#'part \cueWhile "flute1mL" "flute" #UP {
+      s2 \clef treble s2 s1*3
+      \clef bass
+    } R1*4
+  >>
   r2 df2\f\startTrillSpan |
   df2(\> df8)\stopTrillSpan\p r r4 |
   R1*7 R2 R1*11 R1*8 R1*10 R1*14 R1*12
@@ -92,4 +94,3 @@ timpanimL = \relative c {
   df1*7/8\fz\>\startTrillSpan s8\stopTrillSpan |
   df4\p r r2 R1 R1*2
 }
-

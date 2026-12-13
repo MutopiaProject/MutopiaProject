@@ -11,7 +11,7 @@
 
   mutopiatitle = "Sun Flower Slow Drag"
   mutopiacomposer = "JoplinS"
-% ... and "Scott Hayden (1882-1915)"
+  % ... and "Scott Hayden (1882-1915)"
   mutopiainstrument = "Piano"
   mutopiasource = "Reproduction of original edition (1901)"
   mutopiamoreInfo = "This piece was written with Scott Hayden (1882-1915)."
@@ -23,30 +23,30 @@
   maintainer = "Daniel Škarda"
   maintainerEmail = "0rfelyus@ucw.cz"
 
-% This file is maintained using GNU Arch (http://www.gnuarch.org):
-%
-%  Archive and version: 0rfelyus@hobitin.ucw.cz--2004-music/joplin-sun-flower-slow-drag--main--1.0
-%  ArchiveLocation:     http://www.ucw.cz/~0rfelyus/{archives}/0rfelyus@hobitin.ucw.cz--2004-music
+  % This file is maintained using GNU Arch (http://www.gnuarch.org):
+  %
+  %  Archive and version: 0rfelyus@hobitin.ucw.cz--2004-music/joplin-sun-flower-slow-drag--main--1.0
+  %  ArchiveLocation:     http://www.ucw.cz/~0rfelyus/{archives}/0rfelyus@hobitin.ucw.cz--2004-music
 
-% Changes:
-%
-%  Oct 21 2004
-%
-%   serious errors:
-%	LH 18: <b g c> => <b g c,> !!!!
-%
-%   accidentals - use ! to force all  accidentals which were present in original typeset
-%	RH: 7, 8, 12, 15, 43, 44, 47, 50, 61, 69, 73, 90
-%	LH: 12, 19, 37, 47, 53, 57, 74, 91
-%
-%   decrescendo => crescendo (23)
-%
-%   minor fixies:
-%	beams (LH 22, L+R 39)
-%	stem orientation (LH 35, 43, 47, 54, 67, 72)
+  % Changes:
+  %
+  %  Oct 21 2004
+  %
+  %   serious errors:
+  %	LH 18: <b g c> => <b g c,> !!!!
+  %
+  %   accidentals - use ! to force all  accidentals which were present in original typeset
+  %	RH: 7, 8, 12, 15, 43, 44, 47, 50, 61, 69, 73, 90
+  %	LH: 12, 19, 37, 47, 53, 57, 74, 91
+  %
+  %   decrescendo => crescendo (23)
+  %
+  %   minor fixies:
+  %	beams (LH 22, L+R 39)
+  %	stem orientation (LH 35, 43, 47, 54, 67, 72)
 
- footer = "Mutopia-2013/03/03-465"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/03/03-465"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 % ---- Helpers ... ---------------------------------------------------
@@ -65,7 +65,7 @@ upper =  \relative c'' {
   \key bes \major
   \time 2/4
 
-									% INTRO
+  % INTRO
   {
     d16 f8 bes,16 d4 | g,16 a bes d, ~ d4				%1
     es16 f g es d c8 f16 |
@@ -148,7 +148,8 @@ upper =  \relative c'' {
 
   \oBreak
 
-  {									%40
+  {
+    %40
     <bes bes'>16 d f <a a,> ~ <a a,> <g g,>8 <d bes> 16 |
     <f f,> <d bes> <g g,> <f f,> ~ <f f,> d bes f |
     g' g, ( gis a bes ) g'! g, e' |
@@ -179,11 +180,15 @@ upper =  \relative c'' {
     \key es \major
 
     \stemUp \mergeDiffHeads
-    << { <f as d>16 <f as d>8 <f as des>16 <f as c>
-	 <f as c> <f as ces> <f as bes> ~ |
-	 <f as bes>8 [ <as f'>16 bes ]
-	 <as f'>16 bes <as f'> bes  | } \\
-       { s2 | s8 as8 as8 as8 \noBeam | } >>
+    <<
+      {
+        <f as d>16 <f as d>8 <f as des>16 <f as c>
+        <f as c> <f as ces> <f as bes> ~ |
+        <f as bes>8 [ <as f'>16 bes ]
+        <as f'>16 bes <as f'> bes  |
+      } \\
+      { s2 | s8 as8 as8 as8 \noBeam | }
+    >>
     \oBreak
 
 
@@ -257,12 +262,13 @@ lower =  \relative c' {
   \key bes \major
   \time 2/4
 
-									% INTRO
-    d16 f8 bes,16 d4 | g,16 a bes d, ~ d4				%1
-    es16 f g es d c8 f16 |
-    f,8 <f' f,>-^[ <es es,>-^ <c c,>-^ ]
+  % INTRO
+  d16 f8 bes,16 d4 | g,16 a bes d, ~ d4				%1
+  es16 f g es d c8 f16 |
+  f,8 <f' f,>-^[ <es es,>-^ <c c,>-^ ]
 
-  \repeat volta 2 {							%5
+  \repeat volta 2 {
+    %5
     \stemDown <bes bes,>8-^ <f' bes d> f,  <f' bes d> |
     \stemNeutral bes, <f' bes d>   d <f bes d> |
     <es es'> <bes bes'> <c c'> <cis cis'> |
@@ -284,13 +290,13 @@ lower =  \relative c' {
     {
       \stemDown
       <bes bes,> <f f,>16 <g g,> ~ \stemUp
-	<g  g,> <f f,> <d d,> <c c,> |
+      <g  g,> <f f,> <d d,> <c c,> |
       <bes bes,>8 <f' f,>-^ <es es,>-^ <c c,>-^ |
     }
     {
       \stemDown
       <bes' bes,>8 <f f,>16 <g g,> ~ \stemUp
-        <g g,> <f f,> <d d,> <c c,> |
+      <g g,> <f f,> <d d,> <c c,> |
       <bes bes,>8 <f f'> \stemDown <g g'> [ <gis gis'> ] |
     }
   }
@@ -346,15 +352,15 @@ lower =  \relative c' {
     <bes bes,>8 r <bes bes,> r |
   }
   {
-      \key es \major
+    \key es \major
 
-      \stemUp
-      <bes bes,> <b b,> <c c,> <cis cis,> |
-      <d d,> <bes! bes,!> <c! c,!> <d d,> |
+    \stemUp
+    <bes bes,> <b b,> <c c,> <cis cis,> |
+    <d d,> <bes! bes,!> <c! c,!> <d d,> |
 
-      \stemDown								%58
-      <es es,> <g g,>16 <as as,> <a a,> <bes bes,> <c c,> <d d,> |
-      \stemUp <es es,>8 <bes, bes,> <g g,> <ges ges,> |
+    \stemDown								%58
+    <es es,> <g g,>16 <as as,> <a a,> <bes bes,> <c c,> <d d,> |
+    \stemUp <es es,>8 <bes, bes,> <g g,> <ges ges,> |
   }
 
   \repeat volta 2 {
@@ -465,10 +471,10 @@ dynamics =  {
     \context Staff = "upper" \unfoldRepeats \upper
     \context Dynamics = "dynamics" \unfoldRepeats \dynamics
     \context Staff = "lower" \unfoldRepeats \lower
-   >>
+  >>
 
   \midi {
-   \tempo 4 = 72
+    \tempo 4 = 72
     \context {
       \type "Performer_group"
       \name Dynamics

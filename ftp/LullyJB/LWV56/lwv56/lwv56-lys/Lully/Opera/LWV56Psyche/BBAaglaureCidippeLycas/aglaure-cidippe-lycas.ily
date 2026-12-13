@@ -1,29 +1,29 @@
 \aglaureMark {
   r4 r8 re''8 sib'4 sib'8 sib'8 |
-  sol'4 
-} 
-\cidippeMark { 
+  sol'4
+}
+\cidippeMark {
   sib'8 re''8 sib'4 sib'8 sib'8 |
   sol'4 sol'8 sol'8 do''4 do''8 la'8 |
-  fad'4 
+  fad'4
 }
 \lycasMark {
   re'4 r8 fad8 |
-  sol4 sol4 
+  sol4 sol4
 }
 \aglaureMark {
   r8 re''8 re''8 re''8 |
   mib''4 do''8 do''8 do''8. sib'16 sib'8 sib'16 la'16 |
-  la'8 la'8 
+  la'8 la'8
 }
 \lycasMark {
   r16 do'16 do'16 do'16 la8 do'8 |
   fa4 fa8 mib8 mib4 mib8 re8 |
-  re4 
+  re4
 }
 \cidippeMark {
   re''16 re''16 re''16 fa''16 sib'8 sib'16 fa'16 |
-  sol'4 sol'4 
+  sol'4 sol'4
 }
 \lycasMark {
   r4 mib'8 mib'8 |
@@ -52,24 +52,24 @@
   re'8. la16 la8 sib8 do'8 la8 |
   sib4 sib8 re'8 re'8. re'16 re'8 re'8 |
   mib'8. mib'16 la8 la8 la8 sib8 |
-  sol4 sol8 
+  sol4 sol8
 }
 \cidippeMark {
   re''16 re''16 sib'8 sib'16 re''16 |
   sol'4 sol'8 sol'16 sol'16 do''8 sol'8 |
-  la'4 
+  la'4
 }
 \lycasMark {
   fad8 fad8 sol8 sol8 sol8 sol16 sol16 |
   mi8 mi8 r8 mi16 mi16 fa8. fa16 sol8 la16 sib16 |
   la4 la8 sib8 do'4 do'8 do'8 |
   re'8 sib8 sol4 sol8 sol16 la16 |
-  fa8 fa8 
+  fa8 fa8
 }
 \aglaureMark {
   r16 do''16 do''16 do''16 la'8 la'16 la'16 sib'8 sib'16 sib'16 |
   sol'4 mib''16 mib''16 mib''16 mib''16 si'4 si'8 do''8 |
-  do''4 do''8 
+  do''4 do''8
 }
 \cidippeMark {
   mib''16 sol''16 mib''8 mib''16 mib''16 |
@@ -118,4 +118,3 @@ re'4 re'4 re'4 sol4 |
 fad2. sol4 |
 re2. re4 |
 sol,1 |
-

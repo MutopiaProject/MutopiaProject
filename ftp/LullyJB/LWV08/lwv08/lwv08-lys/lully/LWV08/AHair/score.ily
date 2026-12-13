@@ -3,7 +3,7 @@
   \dessusHauteContreTailleQuinteBasse
   \header {
     titre = "Deuxième air pour les mêmes."
-    petitTitre = "Sarabande." 
+    petitTitre = "Sarabande."
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }

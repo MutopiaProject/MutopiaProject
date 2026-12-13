@@ -14,9 +14,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2017/06/28-2188"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2017/06/28-2188"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2017 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -38,18 +38,24 @@ nineT = \fixed c {
 
   r16 a\sf( b\3) a\p e a cis a e a cis a |
   r16 a( b\3) a \fixed c' {cis8 e\p a gis} |
-  << {a16\rest a\sf( b\3) a fis a d\p a fis a d a} \\
-     {\voiceThree fis'4 r r} >>  |
+  <<
+    {a16\rest a\sf( b\3) a fis a d\p a fis a d a} \\
+    {\voiceThree fis'4 r r}
+  >>  |
 
   \mbreak
   r16 a\sf( b\3) a \fixed c' {d8 fis a fis} |
-  << {a16\rest a\sf( b\3) a e a cis\p a e a cis a} \\
-     {\voiceThree e'4 r r} >> |
+  <<
+    {a16\rest a\sf( b\3) a e a cis\p a e a cis a} \\
+    {\voiceThree e'4 r r}
+  >> |
   r16 a\sf( b) a \fixed c' {cis8 e fis e} |
 
   \mbreak
-  << {a16\rest e\sf( fis) e\p b, e gis, e b, e gis, e} \\
-     {\voiceThree d'4 r r} >> |
+  <<
+    {a16\rest e\sf( fis) e\p b, e gis, e b, e gis, e} \\
+    {\voiceThree d'4 r r}
+  >> |
   a16\rest e( fis) e\sf gis e b e e' e d' e |
   cis'16_! e'( fis') e' d' e'_! b e' gis e' b e' |
 
@@ -61,13 +67,17 @@ nineT = \fixed c {
   \mbreak
   r16 a\sf( b\3) a_! e\p a cis a e a cis a |
   r16 a\sf( b\3) a \fixed c' {cis8\p e a gis} |
-  << {a16\rest a\sf( b\3) a\p fis a d a fis a d a} \\
-     {\voiceThree fis'4 r r} >>  |
+  <<
+    {a16\rest a\sf( b\3) a\p fis a d a fis a d a} \\
+    {\voiceThree fis'4 r r}
+  >>  |
 
   \mbreak
   r16 a\sf( b\3) a_! \fixed c' {d8 fis\p a fis} |
-  << {a16\rest a\sf( b\3) a e a cis a e a cis a} \\
-     {\voiceThree e'4 r r} >> |
+  <<
+    {a16\rest a\sf( b\3) a e a cis a e a cis a} \\
+    {\voiceThree e'4 r r}
+  >> |
   r16 a\sf( b\3) a_! \fixed c' {cis8 e\p fis e} |
 
   \mbreak
@@ -160,7 +170,7 @@ nine_tabs = {
     } <<
       \nine
     >>
-%    \new TabStaff { \nine_tabs }
+    %    \new TabStaff { \nine_tabs }
   >>
   \layout {}
   \midi {

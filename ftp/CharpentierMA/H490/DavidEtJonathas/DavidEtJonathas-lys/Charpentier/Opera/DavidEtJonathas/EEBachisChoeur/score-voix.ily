@@ -11,7 +11,7 @@
         \global \clef "vtaille" \includeNotes "voix-taille"
       >> \includeLyrics "paroles3"
       \newHaraKiriStaff \withLyrics <<
-        \characterName \markup Achis 
+        \characterName \markup Achis
         \global \clef "vbasse" \includeNotes "achis"
       >> \includeLyrics "paroles"
     >>

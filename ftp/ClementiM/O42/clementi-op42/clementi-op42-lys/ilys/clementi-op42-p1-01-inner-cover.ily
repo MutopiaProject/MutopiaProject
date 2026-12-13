@@ -1,17 +1,18 @@
 \version "2.16.1"
 
-innerCover = \markup {      
-	\column { \small {
-		\line { \vspace #35 }
-		\line { \bold \larger "Acknowledgements for this edition" \postscript #"0 0 moveto 60 0 rlineto stroke" }
-		\line { \vspace #0 }
-                \line { \larger "My gratitude to the LilyPond User Forum and the Mutopia Project, for making this project" }
-                \line { \larger "possible; especially:" }
-                \line { \larger "Nicolas Sceaux, Chris Sawer, Glen Larsen, Mats Bengtsson, Mike Solomon, Jakob Lund," }
-                \line { \larger "Janek Warchoł, Keith OHara, Nick Payne, David Nalesnik, Reinhold Kainhofer," }
-                \line { \larger "David Kastrup, Shane Brandes, Xavier Scheuer, Eluze, Robin Bannister, Phil Holmes, " }
-                \line { \larger "Thomas Morley, Federico Bruni, Felix Janda, Bas Wassink, and Edward Neeman." }
-                %{
+innerCover = \markup {
+  \column {
+    \small {
+      \line { \vspace #35 }
+      \line { \bold \larger "Acknowledgements for this edition" \postscript #"0 0 moveto 60 0 rlineto stroke" }
+      \line { \vspace #0 }
+      \line { \larger "My gratitude to the LilyPond User Forum and the Mutopia Project, for making this project" }
+      \line { \larger "possible; especially:" }
+      \line { \larger "Nicolas Sceaux, Chris Sawer, Glen Larsen, Mats Bengtsson, Mike Solomon, Jakob Lund," }
+      \line { \larger "Janek Warchoł, Keith OHara, Nick Payne, David Nalesnik, Reinhold Kainhofer," }
+      \line { \larger "David Kastrup, Shane Brandes, Xavier Scheuer, Eluze, Robin Bannister, Phil Holmes, " }
+      \line { \larger "Thomas Morley, Federico Bruni, Felix Janda, Bas Wassink, and Edward Neeman." }
+      %{
                 \line { \vspace #2 }
 		\line { \bold "1803 English edition cover (Sibley Music Library)" \postscript #"0 0 moveto 39.8 0 rlineto stroke" }
 		\line { \vspace # 0 }
@@ -31,7 +32,7 @@ innerCover = \markup {
 		\line { "Where may be had as a SUPPLEMENT to the above Work " }
 		\line { "CLEMENTI'S Six Progressive fingered SONATINAS." }
 		\line { \vspace #3 }
-		
+
 		\line { \bold "1820 German edition cover (Bavarian State Library) " \postscript #"0 0 moveto 36.5 0 rlineto stroke" }
 		\line { \vspace #0 }
 		\line \bold \larger {"M. Clementi's"}
@@ -68,9 +69,9 @@ innerCover = \markup {
 		____________
 		Gera
 		bey C.G. Menzel.
-		%}
+      %}
 
-		\line { \vspace #5 }
-		}
-	}
+      \line { \vspace #5 }
+    }
   }
+}

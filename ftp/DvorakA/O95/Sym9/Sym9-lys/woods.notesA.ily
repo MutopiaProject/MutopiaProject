@@ -18,11 +18,12 @@ motifWninetyone=\transpose c c' {
   g8( bf) bf16( a g8) a16(\fz c') c'( a) c'4-> |
   bf8( g) g16( a bf8) a16(\fz\> bf a f g4)\! ~
 }
-motifWthreesixteen = { % to be used inside \transpose
-gs8-.\p b-. b16( as gs8) as16( cs') cs'( as) cs'4 |
-b8-. gs-. gs16( as b8) as16( b as fs gs4) |
-gs8-. b-. b16( as gs8) as16( cs') cs'( as) cs'4 |
-b8-. gs-. gs16( as b8) as16( b as fs gs b ds' b |
+motifWthreesixteen = {
+  % to be used inside \transpose
+  gs8-.\p b-. b16( as gs8) as16( cs') cs'( as) cs'4 |
+  b8-. gs-. gs16( as b8) as16( b as fs gs4) |
+  gs8-. b-. b16( as gs8) as16( cs') cs'( as) cs'4 |
+  b8-. gs-. gs16( as b8) as16( b as fs gs b ds' b |
 }
 
 fluteImA = \relative c''' {
@@ -166,7 +167,7 @@ fluteImA = \relative c''' {
   \barNumberCheck#rehearsalThirteen
   \key e \minor
   %\cueWhile "trumpet1mA" "trumpets" #DOWN {
-    e?2\fff ~e ~e ~e( e) ~e ~e ~e
+  e?2\fff ~e ~e ~e( e) ~e ~e ~e
   %}
   \repeat unfold 4 { ef4 r8 ef16 ef }
   ds2\sfz ~ds ~ds ~ds
@@ -335,7 +336,7 @@ fluteIImA = \relative c''' {
   \barNumberCheck#rehearsalThirteen
   \key e \minor
   %\cueWhile "trumpet1mA" "trumpets" #DOWN {
-    cs2\fff ~cs ~cs ~cs( c) ~c ~c ~c
+  cs2\fff ~cs ~cs ~cs( c) ~c ~c ~c
   % }
   \repeat unfold 4 { c4 r8 c16 c }
   a2\sfz ~a ~a ~a
@@ -939,10 +940,12 @@ clarinetIImA = \relative c' {
   cs8 r cs r | cs r cs r | cs r cs r | d r ds r |
   e8 r r4 R2*15
   \barNumberCheck#rehearsalNine
-  << R2*3 {
-    \cueWhile "horn3mA" "" #DOWN R2
-    \cueWhile "horn3mA" "horn" #DOWN R2*2
-  } >>
+  <<
+    R2*3 {
+      \cueWhile "horn3mA" "" #DOWN R2
+      \cueWhile "horn3mA" "horn" #DOWN R2*2
+    }
+  >>
   r4 r8 g,\p
   \repeat unfold 3 { g8.-> bf16-. bf8-. fs-. }
   g8 r8 r4 R2*7
@@ -1291,4 +1294,3 @@ bassoonIImA = \relative c {
   r4 e8[ r16 e] |
   \repeat unfold 3 {e8 r r4 }
 }
-

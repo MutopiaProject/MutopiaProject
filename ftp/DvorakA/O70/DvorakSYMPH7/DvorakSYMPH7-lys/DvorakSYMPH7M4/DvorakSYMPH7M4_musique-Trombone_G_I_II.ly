@@ -440,7 +440,7 @@ SgMdTromboneII = \relative c' {
   d1-^ \ffz ~
   d \aIIP
   c-^ \ffz ~
-  c 
+  c
   b-^ \ffz ~
   b
   bes-^ \aII \ffz ~
@@ -456,7 +456,7 @@ SgMdTromboneII = \relative c' {
   d1-^\ff
   bes-^
   d-^ \aII \aIIP
-  bes-^ 
+  bes-^
   d2 r
   \repeat unfold 6 R1
   d,4 \f r d r
@@ -492,4 +492,3 @@ voiceSgMdTromboneIAII = \new Voice {
   \clef alto
   \partcombine \SgMdTromboneI \SgMdTromboneII
 }
-

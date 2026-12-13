@@ -7,11 +7,11 @@
 \include "notes.ily"
 
 \score{
-<<
-	\include "violinsolo.ily"
-	\include "violin.ily"
-	\include "cello.ily"
->>
-	\midi {}
-	\layout {}
+  <<
+    \include "violinsolo.ily"
+    \include "violin.ily"
+    \include "cello.ily"
+  >>
+  \midi {}
+  \layout {}
 }

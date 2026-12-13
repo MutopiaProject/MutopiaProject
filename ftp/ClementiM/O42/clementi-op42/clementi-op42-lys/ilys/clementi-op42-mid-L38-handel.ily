@@ -4,13 +4,14 @@
 
 % LESSON XXXVIII. March in the Occasional Oratorio, by Handel.
 
-\book {   \bookOutputName "clementi-op42-les38-handel-march"
+\book {
+  \bookOutputName "clementi-op42-les38-handel-march"
   \score {
-	\unfoldRepeats \articulate
-	  \new PianoStaff   <<
-		    \new Staff = "upper" \LessonXXXVIIIUpperA
-		    \new Staff = "lower" \LessonXXXVIIILowerA
-	  >>
-	  \midi { }
+    \unfoldRepeats \articulate
+    \new PianoStaff   <<
+      \new Staff = "upper" \LessonXXXVIIIUpperA
+      \new Staff = "lower" \LessonXXXVIIILowerA
+    >>
+    \midi { }
   }
 }

@@ -18,4 +18,4 @@ mi''4 mi''8. re''16 re''8. re''16 si'4 |
 si'8 la'16 sol' la'4 la' la'8 re'' |
 re''4 re''8 re'' re'' mi'' dod''8. re''16 |
 re''2 r8 dod'' la'4 |
-re''2. ~ re''8. 
+re''2. ~ re''8.

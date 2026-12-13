@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarone = \relative c'' {
- \set Staff.instrumentName = "Gtr1 "
- \repeat volta 2 {
+guitarone = \relative c'' {
+  \set Staff.instrumentName = "Gtr1 "
+  \repeat volta 2 {
     g,8\mordent r8
     \tieUp  \once \override Script #'padding = #1
     g''4.\upprall^~ g16 [ fis32 g ] | % 1
@@ -26,14 +26,14 @@
     \stemDown fis''16 [ e32 d e16 a32 g ] a16 [ d,32 cis d16 g32 fis ] g16 [ cis,32 b cis16 fis32 e ] | % 15
     fis16 [ d cis d ]
     fis32 [ e d16 a'32 g fis16 ] d'8 r8 | % 16
- } 
-  
- \repeat volta 2 {
+  }
+
+  \repeat volta 2 {
     fis,16 [ a d a ] fis [ a d, fis ] a [ fis g a ] | % 17
     d,16 [ g b g ] d [ g  b, d ] g [ b, c d ] | % 18
     g,16 [ c e c ] a [ c fis, a ] c [ fis, g a] | % 19
     \stemUp dis,16 [ fis b fis ] dis [ fis b, dis ] fis [ dis e fis ] | % 20
-    b,16 [ e g e ] b [ e g, b ] e [ dis e g ] | % 21   
+    b,16 [ e g e ] b [ e g, b ] e [ dis e g ] | % 21
     c,16 [ f a f ] c [ f a, c ] f [ e f a ] | % 22
     dis,16 [ fis a fis ] dis [ fis b, dis ] fis, [ a g fis ] | % 23
     g16 [ b e b ] g [ b e, fis ] g [ e g b ] | % 24
@@ -56,6 +56,5 @@
 
     d'16 [ c32 b c16 b32 a ] b16 [ bes32 a bes16 a32 g ] a16 [ d32 c d16 g,32 fis ] | % 31
     g32 [ a b c  d c b a ] g16 [ b d, g ] g,8 r8 | % 32
- }
+  }
 }
-

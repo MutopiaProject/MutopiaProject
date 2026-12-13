@@ -1,6 +1,6 @@
 
 viola = \relative c'' {
-    \partial 8 a8
+  \partial 8 a8
   | e8( e e)
   | e8( e e)
   | cis8( b b)
@@ -70,7 +70,7 @@ viola = \relative c'' {
   | b8( gis a)
   | gis8( gis fis)
   %60
-    \setBeatStructureHalf
+  \setBeatStructureHalf
   | e8-! e'-! r
   | a,8-! cis-! r
   | b8^[-! dis]-! r

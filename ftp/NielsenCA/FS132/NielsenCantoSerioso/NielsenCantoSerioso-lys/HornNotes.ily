@@ -27,20 +27,20 @@ horn = \relative c'
   f8) r r4 c8( f \times 2/3 {bes,16 aes bes} \times 2/3 {aes g aes} |
   g8) r \times 2/3 {f'16( e f} \times 2/3 {ees d ees} d4 g8) r |
   \times 2/3 {r16 e'-.\< cis-.} \times 2/3 {a-. e-. cis-.}
-    \times 2/3 {r16 fis'-. d-.} \times 2/3 {a-. fis-. d-.}
-    \times 2/3 {r16 ees'-.\f\> bes-.} \times 2/3 {ges-. ees-. bes-.}
-    \times 2/3 {ees16 ges-. bes-.} \times 2/3 {bes-. bes-. bes-.\!} |
+  \times 2/3 {r16 fis'-. d-.} \times 2/3 {a-. fis-. d-.}
+  \times 2/3 {r16 ees'-.\f\> bes-.} \times 2/3 {ges-. ees-. bes-.}
+  \times 2/3 {ees16 ges-. bes-.} \times 2/3 {bes-. bes-. bes-.\!} |
   \times 2/3 {r16 c,-.\< e-.} \times 2/3 {g-. c-. e-.}
-    \times 2/3 {r16 c,-. f-.} \times 2/3 {a-. c-. f-.}
-    \times 2/3 {r16 a,,-.\f\> cis-.} \times 2/3 {fis-. a-. cis-.}
-    \times 2/3 {a fis-. cis-.} \times 2/3 {cis-. cis-. cis-.\!} |
+  \times 2/3 {r16 c,-. f-.} \times 2/3 {a-. c-. f-.}
+  \times 2/3 {r16 a,,-.\f\> cis-.} \times 2/3 {fis-. a-. cis-.}
+  \times 2/3 {a fis-. cis-.} \times 2/3 {cis-. cis-. cis-.\!} |
   \times 2/3 {cis-.\< cis-. cis-.} \repeat unfold 5 { \times 2/3 {cis-. cis-. cis-.} } cis4(\f |
   \times 2/3 {d16-.) d-. ees-.} \times 2/3 {d-. ees-. d-.}
-    \times 2/3 {c16-. bes-. bes-.} \repeat unfold 3 { \times 2/3 {bes-. bes-. bes-.} }
-    \times 2/3 {bes-. bes'-. bes-.} \times 2/3 {bes-. bes-. bes-.} |
+  \times 2/3 {c16-. bes-. bes-.} \repeat unfold 3 { \times 2/3 {bes-. bes-. bes-.} }
+  \times 2/3 {bes-. bes'-. bes-.} \times 2/3 {bes-. bes-. bes-.} |
   \override TextSpanner #'edge-text = #'("poco rall. " . "")
   \times 2/3 {bes-.\fz bes-. bes-.} \times 2/3 {bes-.-\mdim bes-. bes-.} \times 2/3 {bes-.\startTextSpan bes-. bes-.}
-    bes16 bes~( bes8 a) r4\stopTextSpan |
+  bes16 bes~( bes8 a) r4\stopTextSpan |
   r2 r8 \times 2/3 {r16 f'->\f d->} \times 2/3 {bes-> f-> d->} \times 2/3 {d-> d-> d->} |
   \times 2/3 {d-> d-> d->} d8~->( d8.. d'32) d4.( \breathe c32 b a g) |
   f'2~ f16 \breathe e8-> ees16-> des( ees des ces |
@@ -69,4 +69,3 @@ horn = \relative c'
   \breathe c,1~\f | c \breathe |
   c,~-\mdim^\pocorall | c~ | c\fermata-\mdim |
 }
-

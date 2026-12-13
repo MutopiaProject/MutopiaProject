@@ -11,7 +11,7 @@
   r8^"Autre homme du bel air" la8 fad8. re'16 la8. re'16 |
   si4. sol8 do'8 do'8 re'8. mi'16 |
   la4 si8. do'16 sol8 la8 la8 la16 sold16 |
-  la4 
+  la4
 }
 \voixDessus {
   r8^"Femme du bel air" mi''8 do''8 do''16 do''16 do''8 do''16 si'16 |
@@ -157,11 +157,11 @@
 }
 \voixTaille {
   si4^"Gascon" si16 si16 do'16 re'16 |
-  mi'4 
+  mi'4
 }
 \voixTaille {
   r8^"Autre Gascon" mi'8 do'8 do'8 do'8 do'8 |
-  la4 la4 
+  la4 la4
 }
 \voixTaille {
   re'4^"Suisse" re'16 re'16 re'16 re'16 |
@@ -169,11 +169,11 @@
   la4.
 }
 \voixTaille {
-  la8^"Gascon" fad4. 
+  la8^"Gascon" fad4.
 }
 \voixTaille {
   re'8 |
-  la8 la8 la8 si8 do'4 do'8 
+  la8 la8 la8 si8 do'4 do'8
 }
 \voixTaille {
   mi'8^"Suisse" |

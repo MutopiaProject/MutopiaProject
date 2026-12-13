@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2014/02/23-1932"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/23-1932"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global = {
@@ -27,7 +27,7 @@ global = {
 
 pf = #(make-dynamic-script "pf")
 gpos = #(define-music-function (parser location text) (string?)
-	 #{ \mark\markup{\teeny\italic #text } #})
+          #{ \mark\markup{\teeny\italic #text } #})
 
 \paper {
   % add space between composer/opus markup and first staff
@@ -108,23 +108,25 @@ upperVoice = \relative c' {
       ais16( cis) e g ais cis e g fis \slashedGrace {a8} g16 fis e |
       dis16( b) ais b fis' d b fis eis fis dis b |
     }
-    << { \voiceOne b16 b' ais b fis' dis b8 r r |
-         \repeat unfold 2 {
-           b,16 b' ais b ais b r8 r4 |
-         }
-         b,16 b' dis, b' fis b b, b' d, b' fis b |
-         \override TextSpanner.bound-details.left.text = #"VII "
-         g,16 b d g b <d-1>\startTextSpan \stemDown <g-2> b d c b a \stemNeutral |
-       }
-       \new Voice {
-         \voiceTwo
-         b,,8 r r b'16 fis eis fis dis b |
-         b4.    b16 fis' eis fis dis b |
-         b4. b16 fis' eis fis eis d |
-         b8 dis fis b, d fis |
-         g,4 s s |
-       }
-     >> \oneVoice
+    <<
+      {
+        \voiceOne b16 b' ais b fis' dis b8 r r |
+        \repeat unfold 2 {
+          b,16 b' ais b ais b r8 r4 |
+        }
+        b,16 b' dis, b' fis b b, b' d, b' fis b |
+        \override TextSpanner.bound-details.left.text = #"VII "
+        g,16 b d g b <d-1>\startTextSpan \stemDown <g-2> b d c b a \stemNeutral |
+      }
+      \new Voice {
+        \voiceTwo
+        b,,8 r r b'16 fis eis fis dis b |
+        b4.    b16 fis' eis fis dis b |
+        b4. b16 fis' eis fis eis d |
+        b8 dis fis b, d fis |
+        g,4 s s |
+      }
+    >> \oneVoice
     g''16 fis a g f\stopTextSpan <e-0> \slashedGrace {e8} d16 cis d e f fis |
 
     \repeat unfold 2 { g16( e) c g e c } |
@@ -138,9 +140,13 @@ upperVoice = \relative c' {
     \override TextSpanner.bound-details.left.text = #"III "
     g16 c f g c e <g,,-1>\startTextSpan <d'-3> <g-4> <b-2> <d-1>\stopTextSpan <g-1> |
 
-    << {\override TextSpanner.bound-details.left.text = #"VIII "
-      <c,,-1>16\startTextSpan <g'-3> <c-4> <e-2> <g-1> <c-1>\stopTextSpan c,4 b8\rest }
-       \\  { s4. c,4 s8 }>>
+    <<
+      {
+        \override TextSpanner.bound-details.left.text = #"VIII "
+        <c,,-1>16\startTextSpan <g'-3> <c-4> <e-2> <g-1> <c-1>\stopTextSpan c,4 b8\rest
+      }
+      \\  { s4. c,4 s8 }
+    >>
   }
 }
 

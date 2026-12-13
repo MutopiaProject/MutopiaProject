@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2015/08/14-1786"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/08/14-1786"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 \layout {
@@ -140,7 +140,8 @@ vUpperVoice = \relative c' {
   }
   \alternative {
     { <d f,>4 r8 | }
-    { \set Timing.measureLength = #(ly:make-moment 1/4)
+    {
+      \set Timing.measureLength = #(ly:make-moment 1/4)
       <d f,>8 s8
       \set Timing.measureLength = #(ly:make-moment 3/8)
     }
@@ -191,7 +192,8 @@ vLowerVoice = \relative c, {
   }
   \alternative {
     { d4 r8 | }
-    { \set Timing.measureLength = #(ly:make-moment 1/4)
+    {
+      \set Timing.measureLength = #(ly:make-moment 1/4)
       d4
       \set Timing.measureLength = #(ly:make-moment 3/8)
     }
@@ -241,7 +243,8 @@ vInnerVoice = \relative c {
   }
   \alternative {
     {s4.}
-    { \set Timing.measureLength = #(ly:make-moment 1/4)
+    {
+      \set Timing.measureLength = #(ly:make-moment 1/4)
       s4
       \set Timing.measureLength = #(ly:make-moment 3/8)
     }
@@ -283,8 +286,8 @@ vInnerVoice = \relative c {
       \context Voice = "mUpperVoice" \mUpperVoice
       \context Voice = "mLowerVoice" \mLowerVoice
       \context Voice = "mInnerVoice" \mInnerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
   \midi {
     \tempo 4 = 120
@@ -303,8 +306,8 @@ vInnerVoice = \relative c {
       \context Voice = "vUpperVoice" \vUpperVoice
       \context Voice = "vLowerVoice" \vLowerVoice
       \context Voice = "vInnerVoice" \vInnerVoice
-   >>
- >>
+    >>
+  >>
   \layout {}
   \midi {
     \tempo 4 = 100

@@ -6,10 +6,10 @@
 violinIIFirstMov =  \relative cis'' {
   \key a \major
   \clef violin
-  
+
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  
+
   \repeat volta 2 {
     cis2(\p a
     | d,  cis)
@@ -20,7 +20,7 @@ violinIIFirstMov =  \relative cis'' {
     | cis4 r r2
     | <b gis'>1\sfp
     | cis'2(\p a
-    
+
 %%% 10
     | d,  cis)
     | fis4( ais b  fis)
@@ -85,8 +85,10 @@ violinIIFirstMov =  \relative cis'' {
     | e\f  gis!8[-. b-.] e,4  gis8[-. b-.]
     | e,4 r r16  gis[( a b]  cis[ dis e  fis)]
     |  gis8[(  e) gis-. gis-.]  gis[(  e) b-. gis-.]
-    | << a1\f\startTrillSpan
-	 { s2. s8\stopTrillSpan \tiny \stemUp gis16[ a] \stemNeutral \normalsize } >>
+    | <<
+      a1\f\startTrillSpan
+      { s2. s8\stopTrillSpan \tiny \stemUp gis16[ a] \stemNeutral \normalsize }
+    >>
     | gis4 r e\p e
     | e1
     | dis4(  e) r e
@@ -133,7 +135,7 @@ violinIIFirstMov =  \relative cis'' {
 %%% 100
     | <cis fis>
     | cis\fp
-    |  cis'16[(\fp fis cis  ais)]  ais[( cis ais  fis)] 
+    |  cis'16[(\fp fis cis  ais)]  ais[( cis ais  fis)]
     fis[( ais fis  cis)]  cis[( fis cis  ais)]
     | b1\fp ~
     | b
@@ -158,7 +160,7 @@ violinIIFirstMov =  \relative cis'' {
     | r <gis b>-[ <gis b> <gis b>-] <gis b>-[ <gis b> <gis b> <gis b>-]
     | a2( e
     | d  cis)
-    
+
 %%% 120
     | b4( e d  fis)
     | b,2(  cis)
@@ -170,7 +172,7 @@ violinIIFirstMov =  \relative cis'' {
     | a'2(\p gis
     | fis  e)
     | d(  cis)
-    
+
 %%% 130
     | b4 r r2
     | R1*2
@@ -181,7 +183,7 @@ violinIIFirstMov =  \relative cis'' {
     | r  e[ e e] r  d[ d d]
     | r  cis[ cis cis] r  b[ b b]
     | dis2.(\fp  a4)
-    
+
 %%% 140
     | gis! r r2
     | a'2.(\fp  gis!8[  a)]
@@ -193,7 +195,7 @@ violinIIFirstMov =  \relative cis'' {
     | gis4-.  b8[-. b-.] b4 r
     | <cis,, e>1\p ~
     | <cis e>
-    
+
 %%% 150
     | <b d> ~
     | <b d>
@@ -205,7 +207,7 @@ violinIIFirstMov =  \relative cis'' {
     | e d4 d d d8 ~
     | d d4 d d d8(
     |  c) c4 c(  a) a8(
-    
+
 %%% 160
     |  bes) bes4 bes bes bes8(
     |  a) a4 a a a8 ~
@@ -217,7 +219,7 @@ violinIIFirstMov =  \relative cis'' {
     | gis'!2(->  fis!4) b,
     |  a8[(  cis!)] e2(  gis4)
     | a r cis, cis
-    
+
 %%% 170
     | d4.( e8  fis[ e d  cis)]
     |  cis[( b]  a4) r a
@@ -229,7 +231,7 @@ violinIIFirstMov =  \relative cis'' {
     | r a r e
     | r a r a
     | r a2(  b4)
-    
+
 %%% 180
     | b r r2
     | R1
@@ -241,12 +243,14 @@ violinIIFirstMov =  \relative cis'' {
     | r4 a2(\fp  fis8) r
     | dis r a r a r c, r
     | cis!4\parentF r r16  cis[(\f d e]  fis[ gis a b]
-    
+
 %%% 190
     |  cis8[  a) a'-. a-.]  a[(  e) cis'-. cis-.]
     | cis-. r e,-. r cis-. r a-. r
-    | << gis1\f\startTrillSpan
-	 { s2. s8\stopTrillSpan \tiny \stemUp fis16[ gis] \stemNeutral \normalsize } >>
+    | <<
+      gis1\f\startTrillSpan
+      { s2. s8\stopTrillSpan \tiny \stemUp fis16[ gis] \stemNeutral \normalsize }
+    >>
     | a4 r a2(\p
     | e  cis)
     | d4( e fis  d)

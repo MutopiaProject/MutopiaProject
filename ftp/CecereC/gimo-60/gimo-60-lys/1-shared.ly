@@ -19,9 +19,11 @@ ISharedC =  \relative c'' {
   %6 page 3
   cis8 b16 a cis8 dis e16 gis gis b b d, cis b |
   cis e e a a cis, b a b d d gis gis d cis b |
-  \times 4/6 {cis a a a a a e' cis cis cis cis cis
+  \times 4/6 {
+    cis a a a a a e' cis cis cis cis cis
     d d, d d d d fis' dis dis dis dis dis |
-  e b a gis a b} e,8 a' a16 gis gis fis fis e e dis |
+    e b a gis a b
+  } e,8 a' a16 gis gis fis fis e e dis |
   dis? e e8 ~ e \times 2/3 {d!16 cis b} \times 4/6 {cis b a fis' e d cis b a gis a b} |
   %11 page 4
   \times 4/6 {a e d cis d e} a,8 a'' a16 gis gis fis fis e e dis |
@@ -45,9 +47,9 @@ ISharedF =  \relative c'' {
   %30 page 8
   \times 4/6 {cis16 e a a e cis cis e a a e cis} cis8 b e4 ~ |
   e8 dis16. e32 \times 4/6 {fis16 e dis cis b a}
-    <<{<e' b>8 \times 2/3 { fis16[ gis a]}} \\ s \\ gis,4>>
-    \times 4/6 {gis16 b gis e e e} |
-  e8 \times 2/3 {fis16 gis a} \times 4/6 {gis b gis e e e} 
+  <<{<e' b>8 \times 2/3 { fis16[ gis a]}} \\ s \\ gis,4>>
+  \times 4/6 {gis16 b gis e e e} |
+  e8 \times 2/3 {fis16 gis a} \times 4/6 {gis b gis e e e}
 }
 %1+2
 ISharedG =  \relative c' {
@@ -60,7 +62,7 @@ ISharedH =  \relative c' {
   e16_\f gis b gis e4
 }
 ISharedI =  \relative c' {
-   a8[ a a a] | 
+  a8[ a a a] |
   %47 page 11
   a4
 }

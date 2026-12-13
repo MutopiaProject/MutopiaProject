@@ -95,4 +95,3 @@ oboesMvtI = \relative c''
   <d fis>4 r8 <cis g'> <d fis> <cis g'> <d fis> <cis g'> |
   << {fis8 d, d d d4} \\ {d'8 d, d d d4} >> r4 |
 }
-

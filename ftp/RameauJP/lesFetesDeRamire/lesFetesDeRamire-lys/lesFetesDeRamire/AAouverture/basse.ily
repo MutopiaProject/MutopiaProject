@@ -17,4 +17,4 @@ do'8. do'16 re'8. mi'16 fa'4 fa'4 |
 mi'8. mi'16 re'8. do'16 si4 sol4 |
 \faQuatre do'8. do'16 do'8. do'16 do'4 mi4  |
 sol2 sol,2  |
-do2 r2  | 
+do2 r2  |

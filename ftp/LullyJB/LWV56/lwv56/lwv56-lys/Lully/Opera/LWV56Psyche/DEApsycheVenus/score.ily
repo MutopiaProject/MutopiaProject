@@ -1,6 +1,6 @@
 \score {
   \new StaffGroupNoBar <<
-    \new Staff \withLyrics << 
+    \new Staff \withLyrics <<
       \global \includeNotes "psyche-venus"
     >> \includeLyrics "paroles"
     \new Staff <<

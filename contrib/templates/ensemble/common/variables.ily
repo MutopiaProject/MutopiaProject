@@ -50,13 +50,10 @@ thisInstrNameIII = "Viola"
 thisInstrNameIV = "Continuo"
 thisInstrNameV = "Keyboard"
 
-   %------------------set clefs for single-staff parts
+%------------------set clefs for single-staff parts
 thisClefInstrI = \clef treble
 thisClefInstrII = \clef treble
 thisClefInstrIII = \clef alto
 thisClefInstrIV = \clef bass
 thisClefInstrVu = \clef treble
 thisClefInstrVd = \clef bass
-
-
-

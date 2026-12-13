@@ -35,14 +35,16 @@ fluteImF = \relative c''' {
   r4 \times2/3{bf8\p\> a bf} r4 \times2/3{bf8 a bf} |
   df8( c df c df c df c) |
   df1\pp~df8 r r4 r2 R1 R1*7 \partcombineSoloI
-  << \tag#'part {
-    s2.
-    \cueWhile "clarinet1mF" "clarinet" #UP
-    \context CueVoice {s4 s1*2 s1\stopSlurSpan}
-  } {
-    R1*3
-    r2 r4 f,(\p
-  } >>
+  <<
+    \tag#'part {
+      s2.
+      \cueWhile "clarinet1mF" "clarinet" #UP
+      \context CueVoice {s4 s1*2 s1\stopSlurSpan}
+    } {
+      R1*3
+      r2 r4 f,(\p
+    }
+  >>
   f\< e g\> f | f2)\! r2 R1*9\partcombineAutomatic
   g'2(\f b) | d1*7/8\startTrillSpan\< s8\stopTrillSpan
   \barNumberCheck#FourmF
@@ -262,11 +264,13 @@ fluteIImF = \relative c''' {
   b-. cs-. e-. e-. | b-. cs-. e-. e-. | e-. a,-. e'-. b-. | a-. a-. g-. fs-.|
   b1->\ff | bf->\fz | b->\fz | cs->\fz | a-> | a-> |
   b1->\fff~b~b4 r r2 R1*13
-  << R1*6 {
-    \cueWhile "horn1mF" "horn" #DOWN s1*4
-    \cueWhile "violin1mF" "violin" #DOWN s1
-    \cueWhile "violin1mF" "violin" #UP s1
-  } >>
+  <<
+    R1*6 {
+      \cueWhile "horn1mF" "horn" #DOWN s1*4
+      \cueWhile "violin1mF" "violin" #DOWN s1
+      \cueWhile "violin1mF" "violin" #UP s1
+    }
+  >>
   e2\f fs4-. g-. | fs4. e8 e2 | d1-> | c2-> d-> | e1\fff~e
   e1-> | c-> | e-> | c-> |
   \repeat unfold 6 { b4-. c-. }
@@ -376,11 +380,13 @@ oboeImF = \relative c'' {
   b-. e,-. g-. g-. | b-. e,-. g-. g-. | bf-. a-. gs-. b-. | a-. a-. g-. fs-. |
   g1->\ff | bf->\fz | g->\fz | gs->\fz | a-> | a-> |
   b1->\fff~b e,1\>~e e,\p~e\>~e4\! r r2 R1*9
-  << R1*6 {
-    \cueWhile "horn1mF" "horn" #DOWN s1*4
-    \cueWhile "violin1mF" "violin" #DOWN s1
-    \cueWhile "violin1mF" "violin" #UP s1
-  } >>
+  <<
+    R1*6 {
+      \cueWhile "horn1mF" "horn" #DOWN s1*4
+      \cueWhile "violin1mF" "violin" #DOWN s1
+      \cueWhile "violin1mF" "violin" #UP s1
+    }
+  >>
   e'2\f fs4-. g-. | fs4. e8 e2 | a1-> | a2-> a-> | b1\fff~b
   b1-> | c-> | b-> | c-> |
   \repeat unfold 6 { gs4-. gs-. }
@@ -489,11 +495,13 @@ oboeIImF = \relative c'' {
   f-. cs-. e-. e-. | f-. cs-. e-. e-. | g-. fs-. e-. d-. | fs-. f-. e-. ds-. |
   e1->\ff | f->\fz | e->\fz | es->\fz | e-> | f-> |
   g1->\fff~g e1\>~e e,\p~e\>~e4\! r r2 R1*9
-  << R1*6 {
-    \cueWhile "horn1mF" "horn" #DOWN s1*4
-    \cueWhile "violin1mF" "violin" #DOWN s1
-    \cueWhile "violin1mF" "violin" #UP s1
-  } >>
+  <<
+    R1*6 {
+      \cueWhile "horn1mF" "horn" #DOWN s1*4
+      \cueWhile "violin1mF" "violin" #DOWN s1
+      \cueWhile "violin1mF" "violin" #UP s1
+    }
+  >>
   e'2\f fs4-. g-. | fs4. e8 e2 | fs1-> | fs2-> fs-> | gs1\fff~gs
   gs1-> | fs4.-> es8 es2-> | gs1-> | fs4.-> es8 es2-> |
   \repeat unfold 6 { e4-. f-. }
@@ -512,7 +520,7 @@ clarinetImF = \relative c'''{
   g4 r r2 | g4 r r2 | g4 r fs r | g2\ff ~ g8 r r4 |
   g r r2 | g4 r r2 | g4 r f r | g r r2 |
   g4 r r2 | g4 r r2 | g4 r fs r | g2 ~ g8 r r4 R1*7
- \grace s8 % match acciaccatura in Violin I
+  \grace s8 % match acciaccatura in Violin I
   r2 r4 d\ff |
   \barNumberCheck#OnemF
   g2-> a4-. bf-. |
@@ -755,7 +763,7 @@ bassoonImF = \relative c {
   e4 r r2 | a4 r r2 | g4 r4 fs r4 | e2\ff~e8 r r4 |
   e4 r r2 |a4 r r2 | e4 r4 g r4 | e r r2 |
   e4 r r2 |a4 r r2 | g4 r4 fs r | e2~e8 r r4 R1*7
- \grace s8 % match acciaccatura in Violin I
+  \grace s8 % match acciaccatura in Violin I
   r2 r4 b'4\ff |
   \barNumberCheck#OnemF
   e2-> fs4-. g-. | fs4.-> e8 e2 | e d4 b8 d | e2. e4 |

@@ -20,7 +20,7 @@ ivViolaScripts =  {
 }
 
 ivViolaStaff =  \context Staff <<
-   \transpose c' f \ivStaff
+  \transpose c' f \ivStaff
   \ivViolaGlobal
   \ivViolaScripts
 >>
@@ -28,10 +28,10 @@ ivViolaStaff =  \context Staff <<
 \score {
   \ivViolaStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 109
-    }
+  }
 
 
   \header {
@@ -39,4 +39,3 @@ ivViolaStaff =  \context Staff <<
     opus = ""
   }
 }
-

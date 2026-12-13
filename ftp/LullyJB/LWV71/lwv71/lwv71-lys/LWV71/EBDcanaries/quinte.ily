@@ -16,4 +16,4 @@ sol4 do'8 si4 si8 |
 do'4 do'8 la4 la8 |
 sol8. la16 si8 do'8. re'16 mi'8 |
 la4 la8 si8. do'16 re'8 |
-do'4. 
+do'4.

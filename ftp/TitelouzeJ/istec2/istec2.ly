@@ -5,27 +5,27 @@
 % Written with the most secourable help of lyqi ! Try it !
 
 \header{
-     title = "Iste Confessor"
-     mutopiatitle = "Iste Confessor (2e verset)"
-     subtitle = "2e verset"
-     piece = ""
-     instrument = "Orgue - Organ"
-     composer = "Jean Titelouze (1563-1633)"
-     mutopiainstrument = "Organ"
-     mutopiacomposer = "TitelouzeJ"
-     style = "Baroque"
-     %copyright = "Public Domain"
-     source = "Edition Schott 1869 - Alexandre Guilmant"
-     opus = ""
-     enteredby = "Gérard Gréco"
-     maintainer = "Gérard Gréco"
-     license = "CC-BY-SA-4.0"
-     lastupdated = "2015-06-21"
-     mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"
+  title = "Iste Confessor"
+  mutopiatitle = "Iste Confessor (2e verset)"
+  subtitle = "2e verset"
+  piece = ""
+  instrument = "Orgue - Organ"
+  composer = "Jean Titelouze (1563-1633)"
+  mutopiainstrument = "Organ"
+  mutopiacomposer = "TitelouzeJ"
+  style = "Baroque"
+  %copyright = "Public Domain"
+  source = "Edition Schott 1869 - Alexandre Guilmant"
+  opus = ""
+  enteredby = "Gérard Gréco"
+  maintainer = "Gérard Gréco"
+  license = "CC-BY-SA-4.0"
+  lastupdated = "2015-06-21"
+  mutopialicense = "Creative Commons Attribution-ShareAlike 4.0"
 
- footer = "Mutopia-2015/08/21-2045"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/08/21-2045"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 halsdown = { \stemDown \tieDown \slurDown }
@@ -124,7 +124,7 @@ ouah = \relative do'' {
 }
 
 ouahmidi = \relative do'' {
-\global \halsup
+  \global \halsup
   %  1 :
   \override MultiMeasureRest  #'staff-position = #+4 R1*4
   %  5 :
@@ -203,7 +203,7 @@ ouahmidi = \relative do'' {
 
 
 meuh = \relative do' {
-  \global \halsdown 
+  \global \halsdown
   %  1 :
   mi2 re
   mi4 re8 do si do re si
@@ -331,40 +331,40 @@ miaou = \relative do' {
   si2 do
   re4\rest si4 re2
   % 35 :
-mi4. re8 do4 si
-la sold la mi
-mi1
-fa4\rest si fad sol~
-sol8 la si4 la2
-% 40 :
-sol fa8 mi re4
-mi4. fa8 sol la si do~
-do si la sol fa2
-sol4 do2 la4
-re do2 si8 la
-% 45 :
-do4. si8 la4 la~
-la sol fa2
-mi fa4\rest fa
-mi sol fa2
-mi4. fa8 sol fa mi re
-% 50 :
-mi fa mi fa sol4. la8
-si4. la8 sol2~
-sol4 la2 sold4
-la4. si8 do si mi4~
-mi8 re do si do si la sol
-% 55 :
-la sol4 fad8 sol2
-la4. sol8 fad4 sol
-mi2. fad4
-sol la si4. la8
-sol la4 sold8 la2
-% 60 :
-re,4 sol2 re4
-sol mi la mi8 fad
-sol la si4 sol8 fa mi re
-\once \override Script #'padding = # 1  mi1^\fermata \bar "|."
+  mi4. re8 do4 si
+  la sold la mi
+  mi1
+  fa4\rest si fad sol~
+  sol8 la si4 la2
+  % 40 :
+  sol fa8 mi re4
+  mi4. fa8 sol la si do~
+  do si la sol fa2
+  sol4 do2 la4
+  re do2 si8 la
+  % 45 :
+  do4. si8 la4 la~
+  la sol fa2
+  mi fa4\rest fa
+  mi sol fa2
+  mi4. fa8 sol fa mi re
+  % 50 :
+  mi fa mi fa sol4. la8
+  si4. la8 sol2~
+  sol4 la2 sold4
+  la4. si8 do si mi4~
+  mi8 re do si do si la sol
+  % 55 :
+  la sol4 fad8 sol2
+  la4. sol8 fad4 sol
+  mi2. fad4
+  sol la si4. la8
+  sol la4 sold8 la2
+  % 60 :
+  re,4 sol2 re4
+  sol mi la mi8 fad
+  sol la si4 sol8 fa mi re
+  \once \override Script #'padding = # 1  mi1^\fermata \bar "|."
 
 
 
@@ -373,160 +373,162 @@ sol la si4 sol8 fa mi re
 
 miaoumidi = \relative do {
   % pas nécessaire.
-  }
+}
 
 coincoin = \relative do {
   \global \halsdown
   %  1 :
   \override MultiMeasureRest  #'staff-position = #-2 R1*8
   r2 mi
-% 10 :  
-re mi4 re8 do
-si do re si do2
-si la4 re
-sol, do8 si la4 re
-do2 la~
-% 15 :
-la sol
-sol4\rest la2 sold4
-la sol8 fa mi fa sol mi
-fa2 mi4 mi'~
-mi si do re~
-% 20 :
-re dod re si
-la2 sol\rest
-R1
-la4 re2 do4
-fa2 mi
-% 25 :
-re la'
-re,4 dod r re
-la'2 sol
-do4 si la sold
-<< { la4 mi2 \once\override Stem.length = #5 la4 }
-   \new Voice{ s2. \halsdown \once\override NoteHead.font-size = #-2 la,4 }
->>
-% 30 :
-mi'2 r
-R1
-si2\rest mi
-sol la4. sol8
-fa4 mi re2
-% 35 :
-do4 mi2 mi8 re
-do4 si la sol!8 fa
-mi2 r
-\once\override MultiMeasureRest  #'staff-position = #-4 R1
-si'2 re
-% 40 :
-mi4. re8 do4 si
-la2 mi'
-fa4. mi8 re2
-do si\rest
-si\rest fa'
-% 45 :
-mi4 sol fa2
-mi4. do8 re2
-la4 sold la2
-sol4\rest do la re
-do2 si
-% 50 :
-sol4\rest la mi'2
-si do4 re
-mi2 si\rest
-r4 fa' mi2
-sol mi
-% 55 :
-re mi4. re8
-do si la4 re sol,
-do si la2
-mi' re4 si
-do mi la,2
-% 60 :
-sol4. la8 si2
-do4. si8 la2
-mi'2. la,4
-mi1
+  % 10 :
+  re mi4 re8 do
+  si do re si do2
+  si la4 re
+  sol, do8 si la4 re
+  do2 la~
+  % 15 :
+  la sol
+  sol4\rest la2 sold4
+  la sol8 fa mi fa sol mi
+  fa2 mi4 mi'~
+  mi si do re~
+  % 20 :
+  re dod re si
+  la2 sol\rest
+  R1
+  la4 re2 do4
+  fa2 mi
+  % 25 :
+  re la'
+  re,4 dod r re
+  la'2 sol
+  do4 si la sold
+  <<
+    { la4 mi2 \once\override Stem.length = #5 la4 }
+    \new Voice{ s2. \halsdown \once\override NoteHead.font-size = #-2 la,4 }
+  >>
+  % 30 :
+  mi'2 r
+  R1
+  si2\rest mi
+  sol la4. sol8
+  fa4 mi re2
+  % 35 :
+  do4 mi2 mi8 re
+  do4 si la sol!8 fa
+  mi2 r
+  \once\override MultiMeasureRest  #'staff-position = #-4 R1
+  si'2 re
+  % 40 :
+  mi4. re8 do4 si
+  la2 mi'
+  fa4. mi8 re2
+  do si\rest
+  si\rest fa'
+  % 45 :
+  mi4 sol fa2
+  mi4. do8 re2
+  la4 sold la2
+  sol4\rest do la re
+  do2 si
+  % 50 :
+  sol4\rest la mi'2
+  si do4 re
+  mi2 si\rest
+  r4 fa' mi2
+  sol mi
+  % 55 :
+  re mi4. re8
+  do si la4 re sol,
+  do si la2
+  mi' re4 si
+  do mi la,2
+  % 60 :
+  sol4. la8 si2
+  do4. si8 la2
+  mi'2. la,4
+  mi1
 
 }
 
 coincoinmidi = \relative do {
   \global \halsdown
- \override MultiMeasureRest  #'staff-position = #-2 R1*8
+  \override MultiMeasureRest  #'staff-position = #-2 R1*8
   r2 mi
-% 10 :  
-re mi4 re8 do
-si do re si do2
-si la4 re
-sol, do8 si la4 re
-do2 la~
-% 15 :
-la sol
-sol4\rest la2 sold4
-la sol8 fa mi fa sol mi
-fa2 mi4 mi'~
-mi si do re~
-% 20 :
-re dod re si
-la2 sol\rest
-R1
-la4 re2 do4
-fa2 mi
-% 25 :
-re la'
-re,4 dod r re
-la'2 sol
-do4 si la sold
-<< { la4 mi2 \once\override Stem.length = #5 la4 }
-   \new Voice{ s2. \halsdown \once\override NoteHead.font-size = #-2 la,4 }
->>
-% 30 :
-mi'2 r
-R1
-si2\rest mi
-sol la4. sol8
-fa4 mi re2
-% 35 :
-do4 mi4.~mi16 r16 mi8 re
-do4 si la sol!8 fa
-mi2 r
-\once\override MultiMeasureRest  #'staff-position = #-4 R1
-si'2 re
-% 40 :
-mi4. re8 do4 si
-la2 mi'
-fa4. mi8 re2
-do si\rest
-si\rest fa'
-% 45 :
-mi4 sol fa2
-mi4. do8 re2
-la4 sold la2
-sol4\rest do la re
-do2 si
-% 50 :
-sol4\rest la mi'2
-si do4 re
-mi2 si\rest
-r4 fa' mi2
-sol mi
-% 55 :
-re mi4. re8
-do si la4 re sol,
-do si la2
-mi' re4 si
-do mi la,2
-% 60 :
-sol4. la8 si2
-do4. si8 la2
-mi'2. la,4
-mi1
-  
+  % 10 :
+  re mi4 re8 do
+  si do re si do2
+  si la4 re
+  sol, do8 si la4 re
+  do2 la~
+  % 15 :
+  la sol
+  sol4\rest la2 sold4
+  la sol8 fa mi fa sol mi
+  fa2 mi4 mi'~
+  mi si do re~
+  % 20 :
+  re dod re si
+  la2 sol\rest
+  R1
+  la4 re2 do4
+  fa2 mi
+  % 25 :
+  re la'
+  re,4 dod r re
+  la'2 sol
+  do4 si la sold
+  <<
+    { la4 mi2 \once\override Stem.length = #5 la4 }
+    \new Voice{ s2. \halsdown \once\override NoteHead.font-size = #-2 la,4 }
+  >>
+  % 30 :
+  mi'2 r
+  R1
+  si2\rest mi
+  sol la4. sol8
+  fa4 mi re2
+  % 35 :
+  do4 mi4.~mi16 r16 mi8 re
+  do4 si la sol!8 fa
+  mi2 r
+  \once\override MultiMeasureRest  #'staff-position = #-4 R1
+  si'2 re
+  % 40 :
+  mi4. re8 do4 si
+  la2 mi'
+  fa4. mi8 re2
+  do si\rest
+  si\rest fa'
+  % 45 :
+  mi4 sol fa2
+  mi4. do8 re2
+  la4 sold la2
+  sol4\rest do la re
+  do2 si
+  % 50 :
+  sol4\rest la mi'2
+  si do4 re
+  mi2 si\rest
+  r4 fa' mi2
+  sol mi
+  % 55 :
+  re mi4. re8
+  do si la4 re sol,
+  do si la2
+  mi' re4 si
+  do mi la,2
+  % 60 :
+  sol4. la8 si2
+  do4. si8 la2
+  mi'2. la,4
+  mi1
+
 }
 
 
 \score{
-  \new PianoStaff 
+  \new PianoStaff
   <<
     %\set PianoStaff.systemStartDelimiterHierarchy = #'(SystemStartBar (SystemStartBrace a b ))
 
@@ -534,12 +536,12 @@ mi1
       \ouah
       \meuh
     >>
-    
-    \new Staff = "basse" << 
-      \clef "bass" 
+
+    \new Staff = "basse" <<
+      \clef "bass"
       \miaou
       \coincoin
-      >>
+    >>
   >>
 
   \layout{
@@ -550,33 +552,32 @@ mi1
   \unfoldRepeats {
     <<
       \new Staff {
-	\set Staff.midiInstrument = "soprano sax"
-         %\ouah
-         \ouahmidi
-    }
-    % \new Staff {
-     % \set Staff.midiInstrument = "pan flute"
+        \set Staff.midiInstrument = "soprano sax"
+        %\ouah
+        \ouahmidi
+      }
+      % \new Staff {
+      % \set Staff.midiInstrument = "pan flute"
       %\ouahmidi
-    %}
-    \new Staff {
-      \set Staff.midiInstrument = "soprano sax"
-      \meuh
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "soprano sax"
-      \miaou
-    }
-    \new Staff {
-      \set Staff.midiInstrument = "soprano sax"
-      %\coincoin
-      \coincoinmidi
-    }
-    %\new Staff {
-     % \set Staff.midiInstrument = "pan flute"
+      %}
+      \new Staff {
+        \set Staff.midiInstrument = "soprano sax"
+        \meuh
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "soprano sax"
+        \miaou
+      }
+      \new Staff {
+        \set Staff.midiInstrument = "soprano sax"
+        %\coincoin
+        \coincoinmidi
+      }
+      %\new Staff {
+      % \set Staff.midiInstrument = "pan flute"
       %\coincoinmidi
-    %}
-  >>
-}
+      %}
+    >>
+  }
   \midi{\tempo 4 = 100}
 }
-  

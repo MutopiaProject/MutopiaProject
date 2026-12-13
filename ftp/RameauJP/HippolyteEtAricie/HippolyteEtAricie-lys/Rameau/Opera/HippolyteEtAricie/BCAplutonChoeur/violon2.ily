@@ -66,7 +66,7 @@ sol  ( la  ) si  ( do'  ) si  ( la  ) sol  ( la  ) si  ( do'  ) re'  ( si  )|
 do'  ( re'  ) mib'  ( fa'  ) mib'  ( re'  ) do'  ( re'  ) mib'  ( fa'  ) mib'  ( re'  )|
 do'4. r2 *3/4 |
 do'16  ( re'  ) mib'  ( fa'  ) mib'  ( re'  ) do'  ( re'  ) mib'  ( do'  ) re'  ( fa'  )|
-sib4. r2 *3/4 | 
+sib4. r2 *3/4 |
 mib'16  ( fa'  ) sol'  ( lab'  ) sol'  ( fa'  ) mib'  ( fa'  ) mi'  ( fa'  ) sol'8  |
 do'4. r2 *3/4 |
 fa'16 ( sol' ) lab' ( sib' ) lab' ( sol' ) fa' ( sol' ) fad' ( sol' ) la'8 |

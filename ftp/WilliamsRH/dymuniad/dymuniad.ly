@@ -38,8 +38,8 @@ tbAmenDymuniad = {
 lyrAmen = \lyricmode {
   A -- men.
 }
-  
-verseA = \lyricmode { 
+
+verseA = \lyricmode {
   O Arg -- lwydd! na che -- ri -- dda fi
   Yn mhoeth -- ni dy gyn -- dda -- redd;
   Ac na chos -- ba fi in dy lid,
@@ -67,56 +67,60 @@ verseD = \lyricmode {
   Am hyn fe haed o -- go -- niant.
 }
 
-  \header {
-    title = "O Arglwydd! Na Cherydda Fi"
-    subtitle = "Dymuniad M.S."
-    incipit = "13215 43223 45432"
-    poet = "Edmund Prys (1543-1623)"
-    composer = "Robert H. Williams (1805-1876)"
-    instrument = "Quartet and Piano"
-    lastupdated = "2007-09-07"
-    mutopiatitle = "Dymuniad"
-    mutopiacomposer = "WilliamsRH"
-    mutopiainstrument = "Quartet and Piano"
-    date = "1835"
-    source = "‘Y Drysorfa,’ Ionawr, 1835, o dan yr enw ‘Deisyfiad.’"
-    style = "Hymn"
-    license = "CC-BY-SA-4.0"
-    maintainer = "Brian M. Ames"
-    maintainerEmail = "bmames@apk.net"
-    maintainerWeb = "http://junior.apk.net/~bmames"
- footer = "Mutopia-2007/09/08-1032"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
-  }
+\header {
+  title = "O Arglwydd! Na Cherydda Fi"
+  subtitle = "Dymuniad M.S."
+  incipit = "13215 43223 45432"
+  poet = "Edmund Prys (1543-1623)"
+  composer = "Robert H. Williams (1805-1876)"
+  instrument = "Quartet and Piano"
+  lastupdated = "2007-09-07"
+  mutopiatitle = "Dymuniad"
+  mutopiacomposer = "WilliamsRH"
+  mutopiainstrument = "Quartet and Piano"
+  date = "1835"
+  source = "‘Y Drysorfa,’ Ionawr, 1835, o dan yr enw ‘Deisyfiad.’"
+  style = "Hymn"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Brian M. Ames"
+  maintainerEmail = "bmames@apk.net"
+  maintainerWeb = "http://junior.apk.net/~bmames"
+  footer = "Mutopia-2007/09/08-1032"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+}
 
-\score { 
+\score {
 
   \context ChoirStaff <<
-    \context Staff = sa { << 
-      \clef treble
-      {\globalDymuniad \globalAmenDymuniad }
-      \context Voice = VA { \saMusicDymuniad \saAmenDymuniad }
-      \lyricsto "VA" \context Lyrics = lyricsUno {\verseA \lyrAmen}
-      \lyricsto "VA" \context Lyrics = lyricsDue {\verseB}
-      \lyricsto "VA" \context Lyrics = lyricsTre {\verseC}
-      \lyricsto "VA" \context Lyrics = lyricsQua {\verseD}
-    >> }
-    \context Staff = tb { << 
-      \clef bass
-      \globalDymuniad
-      \context Voice = VC { \tbMusicDymuniad \tbAmenDymuniad }
-    >> }
+    \context Staff = sa {
+      <<
+        \clef treble
+        {\globalDymuniad \globalAmenDymuniad }
+        \context Voice = VA { \saMusicDymuniad \saAmenDymuniad }
+        \lyricsto "VA" \context Lyrics = lyricsUno {\verseA \lyrAmen}
+        \lyricsto "VA" \context Lyrics = lyricsDue {\verseB}
+        \lyricsto "VA" \context Lyrics = lyricsTre {\verseC}
+        \lyricsto "VA" \context Lyrics = lyricsQua {\verseD}
+      >>
+    }
+    \context Staff = tb {
+      <<
+        \clef bass
+        \globalDymuniad
+        \context Voice = VC { \tbMusicDymuniad \tbAmenDymuniad }
+      >>
+    }
   >>
 
   \midi {
-%{    \context {
+    %{    \context {
       \Score tempoWholesPerMinute = #(ly:make-moment 92 4)
     } %}
   }
-  
+
   \layout {
     indent = 0.0\pt
     pagenumber = 1
   }
-  
+
 }

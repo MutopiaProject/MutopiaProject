@@ -15,8 +15,8 @@ Voice =  \relative c' {
   \time 6/8
   %1
   r4 r8 r4 d8 |  d'[( b)] g  e[( c')] a |
-   fis[( d')] c b4 b8 |
-   a[( d)] a \appoggiatura a16 g8[( fis)] e |
+  fis[( d')] c b4 b8 |
+  a[( d)] a \appoggiatura a16 g8[( fis)] e |
   %5
   d4 r8 r4 d'8 |
   a4 a8  b[( a)] b |
@@ -26,10 +26,10 @@ Voice =  \relative c' {
   %10
   b4 b8  c[( b)] c |
   d4 dis8 e4 e8 |
-   d![( fis,)] fis  g[( c)] a |
+  d![( fis,)] fis  g[( c)] a |
   g4.~  g8[( b)] a |
   %14
-  g4 r8 r4 
+  g4 r8 r4
 }
 
 Lyr = \context Lyrics \lyricmode {
@@ -84,7 +84,7 @@ LeftHand =  \relative c' {
   c4. b8 c4 |
   d4. d, |
   %14
-  g4 r8 r4 
+  g4 r8 r4
 }
 
 Piano = \context PianoStaff <<

@@ -24,11 +24,14 @@
       \newStaff <<
         \override Score . VerticalAxisGroup #'remove-first = ##t
         { s2 s2.*41 \break }
-        \global \includeNotes "violons" >>
+        \global \includeNotes "violons"
+      >>
       \newStaff << \global \includeNotes "violon2" >>
       \newStaff << \global \includeNotes "haute-contre-taille" >>
-      \newStaff << \global \includeNotes "basse"
-                   \includeFigures "chiffres" >>
+      \newStaff <<
+        \global \includeNotes "basse"
+        \includeFigures "chiffres"
+      >>
     >>
   >>
   \layout { \context { \RemoveEmptyStaffContext } }

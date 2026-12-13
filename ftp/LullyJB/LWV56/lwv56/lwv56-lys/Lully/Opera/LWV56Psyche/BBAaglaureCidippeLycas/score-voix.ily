@@ -1,13 +1,13 @@
 \score {
   \new StaffGroupNoBar <<
-    \newHaraKiriStaffB \withLyrics << 
+    \newHaraKiriStaffB \withLyrics <<
       \global
       \clef "vbas-dessus" \includeNotes "aglaure"
     >> \includeLyrics "paroles-aglaure"
-    \newHaraKiriStaffB \withLyrics << 
-      \global \clef "vbas-dessus" \includeNotes "cidippe" 
+    \newHaraKiriStaffB \withLyrics <<
+      \global \clef "vbas-dessus" \includeNotes "cidippe"
     >> \includeLyrics "paroles-cidippe"
-    \newHaraKiriStaff \withLyrics << 
+    \newHaraKiriStaff \withLyrics <<
       \global \includeNotes "aglaure-cidippe-lycas"
     >> \includeLyrics "paroles"
   >>

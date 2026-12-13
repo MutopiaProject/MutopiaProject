@@ -11,57 +11,57 @@
 \include "cello-i.ily"
 
 \score {
-    <<
+  <<
 
-	\context StaffGroup = "strings" <<
+    \context StaffGroup = "strings" <<
 
-	    \context Staff = violinI <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino I."
-		\set Staff.shortInstrumentName = "Vl.I"
+      \context Staff = violinI <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino I."
+        \set Staff.shortInstrumentName = "Vl.I"
 
-		\violinIFirstMov
-		\context Voice = "markings" { \markingsI }
-	    >>
+        \violinIFirstMov
+        \context Voice = "markings" { \markingsI }
+      >>
 
-	    \context Staff = violinII <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino II."
-		\set Staff.shortInstrumentName = "Vl.II"
+      \context Staff = violinII <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino II."
+        \set Staff.shortInstrumentName = "Vl.II"
 
-		\violinIIFirstMov
-	    >>
+        \violinIIFirstMov
+      >>
 
-	    \context Staff = "viola" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Viola."
-		\set Staff.shortInstrumentName = "Vla"
+      \context Staff = "viola" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Viola."
+        \set Staff.shortInstrumentName = "Vla"
 
-		\violaFirstMov
-	    >>
+        \violaFirstMov
+      >>
 
-	    \context Staff = "cello" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Violoncello."
-		\set Staff.shortInstrumentName = "Vc."
+      \context Staff = "cello" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Violoncello."
+        \set Staff.shortInstrumentName = "Vc."
 
-		\celloFirstMov
-	    >>
-	>>
+        \celloFirstMov
+      >>
     >>
+  >>
 
-    
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -71,56 +71,56 @@
 \include "cello-ii.ily"
 
 \score {
-    <<
+  <<
 
-	\context StaffGroup = "strings" <<
-	    \context Staff = violinI <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino I."
-		\set Staff.shortInstrumentName = "Vl.I"
+    \context StaffGroup = "strings" <<
+      \context Staff = violinI <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino I."
+        \set Staff.shortInstrumentName = "Vl.I"
 
-		\violinISecondMov
-		\context Voice = "markings" { \markingsII }
-	    >>
+        \violinISecondMov
+        \context Voice = "markings" { \markingsII }
+      >>
 
-	    \context Staff = violinII <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino II."
-		\set Staff.shortInstrumentName = "Vl.II"
+      \context Staff = violinII <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino II."
+        \set Staff.shortInstrumentName = "Vl.II"
 
-		\violinIISecondMov
-	    >>
+        \violinIISecondMov
+      >>
 
-	    \context Staff = "viola" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Viola."
-		\set Staff.shortInstrumentName = "Vla"
+      \context Staff = "viola" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Viola."
+        \set Staff.shortInstrumentName = "Vla"
 
-		\violaSecondMov
-	    >>
+        \violaSecondMov
+      >>
 
-	    \context Staff = "cello" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Violoncello."
-		\set Staff.shortInstrumentName = "Vc."
+      \context Staff = "cello" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Violoncello."
+        \set Staff.shortInstrumentName = "Vc."
 
-		\celloSecondMov
-	    >>
-	>>
+        \celloSecondMov
+      >>
     >>
+  >>
 
-    
+
   \midi {
     \tempo 4 = 70
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -132,57 +132,57 @@
 
 
 \score {
-    <<
+  <<
 
-	\context StaffGroup = "strings" <<
-	    \context Staff = violinI <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino I."
-		\set Staff.shortInstrumentName = "Vl.I"
+    \context StaffGroup = "strings" <<
+      \context Staff = violinI <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino I."
+        \set Staff.shortInstrumentName = "Vl.I"
 
-		\violinIThirdMov
-		\context Voice = "markings" { \markingsIII }
-	    >>
+        \violinIThirdMov
+        \context Voice = "markings" { \markingsIII }
+      >>
 
-	    \context Staff = violinII <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino II."
-		\set Staff.shortInstrumentName = "Vl.II"
+      \context Staff = violinII <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino II."
+        \set Staff.shortInstrumentName = "Vl.II"
 
-		\violinIIThirdMov
-	    >>
+        \violinIIThirdMov
+      >>
 
-	    \context Staff = "viola" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Viola."
-		\set Staff.shortInstrumentName = "Vla"
+      \context Staff = "viola" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Viola."
+        \set Staff.shortInstrumentName = "Vla"
 
-		\violaThirdMov
-	    >>
+        \violaThirdMov
+      >>
 
-	    \context Staff = "cello" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Violoncello."
-		\set Staff.shortInstrumentName = "Vc."
+      \context Staff = "cello" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Violoncello."
+        \set Staff.shortInstrumentName = "Vc."
 
-		\celloThirdMov
-		\context Voice=markingsBis { \markingsIIIbis }
-	    >>
-	>>
+        \celloThirdMov
+        \context Voice=markingsBis { \markingsIIIbis }
+      >>
     >>
+  >>
 
-    
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -193,55 +193,55 @@
 
 
 \score {
-    <<
+  <<
 
-	\context StaffGroup = "strings" <<
+    \context StaffGroup = "strings" <<
 
-	    \context Staff = violinI <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino I."
-		\set Staff.shortInstrumentName = "Vl.I"
+      \context Staff = violinI <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino I."
+        \set Staff.shortInstrumentName = "Vl.I"
 
-		\violinIFourthMov	
-		\context Voice = "markings" { \markingsIV }
-	    >>
+        \violinIFourthMov
+        \context Voice = "markings" { \markingsIV }
+      >>
 
-	    \context Staff = violinII <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = "Violino II."
-		\set Staff.shortInstrumentName = "Vl.II"
+      \context Staff = violinII <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = "Violino II."
+        \set Staff.shortInstrumentName = "Vl.II"
 
-		\violinIIFourthMov
-	    >>
+        \violinIIFourthMov
+      >>
 
-	    \context Staff = "viola" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Viola."
-		\set Staff.shortInstrumentName = "Vla"
+      \context Staff = "viola" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Viola."
+        \set Staff.shortInstrumentName = "Vla"
 
-		\violaFourthMov
-	    >>
+        \violaFourthMov
+      >>
 
-	    \context Staff = "cello" <<
-	        \set Staff.autoBeaming = ##f
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = "Violoncello."
-		\set Staff.shortInstrumentName = "Vc."
+      \context Staff = "cello" <<
+        \set Staff.autoBeaming = ##f
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = "Violoncello."
+        \set Staff.shortInstrumentName = "Vc."
 
-		\celloFourthMov
-	    >>
-	>>
+        \celloFourthMov
+      >>
     >>
+  >>
 
-    
+
   \midi {
     \tempo 4 = 100
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

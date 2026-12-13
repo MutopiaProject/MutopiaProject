@@ -1,3 +1,3 @@
 \header {
-	subtitle 			= "III. Finale"
+  subtitle 			= "III. Finale"
 }

@@ -14,8 +14,8 @@
   maintainer = "Romain Behar"
   maintainerEmail = "at gmail dot com (add first and last name at beginning)"
 
- footer = "Mutopia-2013/12/14-1895"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/12/14-1895"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 global = {
@@ -51,75 +51,75 @@ right = \relative c'' {
   \override TupletNumber #'transparent = ##t
   \override TupletBracket #'bracket-visibility = ##f
   \times 2/3 {
-  a aes g f f'^5 b,^2							| % 11
-  c\> ees des c f,_1 g\!						| % 12
-  aes)_\markup { \italic { sempre legatissimo } }
-  e_1( f a \crescTextCresc b^4\< c^1					| % 13
-  des d f ees aes,_1 bes						| % 14
-  c) g_1( aes b c^1 ees^2						| % 15
-  e f^4 fis^3 g^5 d^2 f^4						| % 16
-  e) b( c des bes f'							| % 17
-  e) b( c des bes f'							| % 18
-  e\!) \dimTextDim b\>\(( c des) c( d					| % 19
-  f) e f aes g aes							| % 20
+    a aes g f f'^5 b,^2							| % 11
+    c\> ees des c f,_1 g\!						| % 12
+    aes)_\markup { \italic { sempre legatissimo } }
+    e_1( f a \crescTextCresc b^4\< c^1					| % 13
+    des d f ees aes,_1 bes						| % 14
+    c) g_1( aes b c^1 ees^2						| % 15
+    e f^4 fis^3 g^5 d^2 f^4						| % 16
+    e) b( c des bes f'							| % 17
+    e) b( c des bes f'							| % 18
+    e\!) \dimTextDim b\>\(( c des) c( d					| % 19
+    f) e f aes g aes							| % 20
   }
   f\!\p\) r r2								| % 21
   \times 2/3 {
-  ees4^2( f^4 ees^3 f ees f						| % 22
-  des^2 ees^4 des^3 ees des ees						| % 23
-  \crescHairpin
-  c^2 des^4\< c^3 des c des						| % 24
-  b^1)\! fis_2( g_1 aes_3 f_2 c'^5					| % 25
+    ees4^2( f^4 ees^3 f ees f						| % 22
+    des^2 ees^4 des^3 ees des ees						| % 23
+    \crescHairpin
+    c^2 des^4\< c^3 des c des						| % 24
+    b^1)\! fis_2( g_1 aes_3 f_2 c'^5					| % 25
 
-  \pageBreak
+    \pageBreak
 
-  b) fis_2(\> g_1 aes_3 f_2 c'						| % 26
-  b) \dimTextDecresc fis( g_1 aes_3 g_2 a				| % 27
-  c^5 b^1 c ees d ees							| % 28
+    b) fis_2(\> g_1 aes_3 f_2 c'						| % 26
+    b) \dimTextDecresc fis( g_1 aes_3 g_2 a				| % 27
+    c^5 b^1 c ees d ees							| % 28
   }
   c\!\p) r4 r2								| % 29
   \times 2/3 {
-  bes4^2( c^4 bes^3 c bes c						| % 30
-  aes^2 \crescTextCresc bes^4\< aes^3 bes aes bes			| % 31
-  ges_2 aes_4 ges_2 aes_3 ges aes					| % 32
-  f\!) f'^5(_\markup { \italic { dolce } } ees des aes_1 bes		| % 33
-  \crescHairpin
-  ces^1\< bes'^5 aes ges ees^2 ges^4\!					| % 34
-  aes, ges'^5 f ees_\markup { \italic { dim. } } ces^2 ees^4		| % 35
-  \dimHairpin
-  f, ees'^5 des\> ces aes ces^5\!					| % 36
-  bes,) \crescTextCresc f'_5(\< e ees d f				| % 37
-  bes, ces'_5 bes_3 a aes f'_5						| % 38
-  ees_3 d_1 ces'_5 bes_4 a aes						| % 39
-  f^1 des^3 ces bes^1 des,_3 ces\!					| % 40
-  bes\f) d_2(_\markup { \italic { agitato } } ees f_1 ges a		| % 41
-  bes^4 ces a bes des,_1 ces_2						| % 42
-  bes_1 d f ees_1 ees' a,_2						| % 43
-  bes des ces b ees,_1 f						| % 44
-  ges)_\markup { \italic { più } } d_1(\< ees ges bes^5 b^1		| % 45
-  c^2 des b c^5 ees,_2 des_1						| % 46
-  c_2 e_3 ges_4 f_1 f'^5 b,^2						| % 47
-  c ees^5 des c g bes							| % 48
-  a\!) e_1\rfz( f ges ees_2 bes'_5					| % 49
-  a) e_1( f ges ees_2 c'_5						| % 50
-  \crescHairpin
-  b)_\markup { \italic { più } } fis_2\f( g_1\< aes_3 f_2 c'^5		| % 51
-  b) fis_2( g_1 aes_2 f_1 aes'^5\!					| % 52
-  \dimHairpin
-  g\> f e f^4 ees des							| % 53
-  ees des c bes^4  aes ges\!						| % 54
-  \dimTextDim f_1\> e_2 b'^4 des^5 c^4 d				| % 55
-  f e f aes g^2 aes\!							| % 56
+    bes4^2( c^4 bes^3 c bes c						| % 30
+    aes^2 \crescTextCresc bes^4\< aes^3 bes aes bes			| % 31
+    ges_2 aes_4 ges_2 aes_3 ges aes					| % 32
+    f\!) f'^5(_\markup { \italic { dolce } } ees des aes_1 bes		| % 33
+    \crescHairpin
+    ces^1\< bes'^5 aes ges ees^2 ges^4\!					| % 34
+    aes, ges'^5 f ees_\markup { \italic { dim. } } ces^2 ees^4		| % 35
+    \dimHairpin
+    f, ees'^5 des\> ces aes ces^5\!					| % 36
+    bes,) \crescTextCresc f'_5(\< e ees d f				| % 37
+    bes, ces'_5 bes_3 a aes f'_5						| % 38
+    ees_3 d_1 ces'_5 bes_4 a aes						| % 39
+    f^1 des^3 ces bes^1 des,_3 ces\!					| % 40
+    bes\f) d_2(_\markup { \italic { agitato } } ees f_1 ges a		| % 41
+    bes^4 ces a bes des,_1 ces_2						| % 42
+    bes_1 d f ees_1 ees' a,_2						| % 43
+    bes des ces b ees,_1 f						| % 44
+    ges)_\markup { \italic { più } } d_1(\< ees ges bes^5 b^1		| % 45
+    c^2 des b c^5 ees,_2 des_1						| % 46
+    c_2 e_3 ges_4 f_1 f'^5 b,^2						| % 47
+    c ees^5 des c g bes							| % 48
+    a\!) e_1\rfz( f ges ees_2 bes'_5					| % 49
+    a) e_1( f ges ees_2 c'_5						| % 50
+    \crescHairpin
+    b)_\markup { \italic { più } } fis_2\f( g_1\< aes_3 f_2 c'^5		| % 51
+    b) fis_2( g_1 aes_2 f_1 aes'^5\!					| % 52
+    \dimHairpin
+    g\> f e f^4 ees des							| % 53
+    ees des c bes^4  aes ges\!						| % 54
+    \dimTextDim f_1\> e_2 b'^4 des^5 c^4 d				| % 55
+    f e f aes g^2 aes\!							| % 56
   }
   f1^1\p)								| % 57
   \times 2/3 {
-  ees4^2\pp( f^4 ees^3 f ees f						| % 58
-  des^2 ees^4\< des^3 ees des ees\!					| % 59
-  ces^2\< des^4 ces^3 des ces des\!					| % 60
-  \dimHairpin
-  bes^2\> c^4 bes^3 c bes c\!						| % 61
-  \dimTextDim bes\> c^5 bes c bes^4 f_2					| % 62
-  g aes g aes_5 g_4 bes,_1						| % 63
+    ees4^2\pp( f^4 ees^3 f ees f						| % 58
+    des^2 ees^4\< des^3 ees des ees\!					| % 59
+    ces^2\< des^4 ces^3 des ces des\!					| % 60
+    \dimHairpin
+    bes^2\> c^4 bes^3 c bes c\!						| % 61
+    \dimTextDim bes\> c^5 bes c bes^4 f_2					| % 62
+    g aes g aes_5 g_4 bes,_1						| % 63
   }
   des2_3 <e c g>)							| % 64
   <f c aes> r\!								| % 65
@@ -188,7 +188,8 @@ left = {
   f,\sustainOn c^3 g^1 bes^3 c' bes g^1 c^2\sustainOff			| % 55
   f,\sustainOn c g bes c' bes g c\sustainOff				| % 56
   f,\sustainOn c f aes
-    << { c' aes f c\sustainOff }
+  <<
+    { c' aes f c\sustainOff }
     \new Staff \with {
       \override StaffSymbol #'staff-space = #(magstep -3)
       \override StaffSymbol #'thickness = #(magstep -3)
@@ -196,10 +197,12 @@ left = {
       \remove "Clef_engraver"
       \remove "Key_engraver"
       \remove "Time_signature_engraver"
-      }
-      { \clef bass \key as \major f' c' a f \stopStaff } >>		| % 57
-  f,\sustainOn c f aes 
-    << { c' aes f c\sustainOff }
+    }
+    { \clef bass \key as \major f' c' a f \stopStaff }
+  >>		| % 57
+  f,\sustainOn c f aes
+  <<
+    { c' aes f c\sustainOff }
     \new Staff \with {
       \override StaffSymbol #'staff-space = #(magstep -3)
       \override StaffSymbol #'thickness = #(magstep -3)
@@ -210,7 +213,8 @@ left = {
     }
     {
       \clef bass \key as \major e' c' a f \stopStaff
-    } >>								| % 58
+    }
+  >>								| % 58
   f,\sustainOn des f^1 aes^3 des' aes f des\sustainOff			| % 59
   f,\sustainOn des f aes des' aes f des\sustainOff			| % 60
   ges,\sustainOn des ges^1 bes^3 des'^2 bes ges^1 des\sustainOff	| % 61

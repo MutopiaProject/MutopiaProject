@@ -291,7 +291,7 @@ SgMcCornoIV = \relative c'{
   \include "Common/Properties.ly"
 
   \oneMMRNumberOn
-\cueEventType
+  \cueEventType
   \TempoIII
 
   \transposition d
@@ -421,7 +421,7 @@ SgMcCornoIV = \relative c'{
   g: g:
   c4 \f r r r2 r4
   R1 * 6/4
-%  \pageTurn
+  %  \pageTurn
 
   \mark \default  % Mark A
 
@@ -522,7 +522,7 @@ SgMcCornoIV = \relative c'{
 
 voiceSgMcCornoIII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corno III" "in D"}}
   \set Staff.shortInstrumentName = ""
@@ -533,7 +533,7 @@ voiceSgMcCornoIII = \new Voice {
 
 voiceSgMcCornoIV = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Corno IV" "in D"}}
   \set Staff.shortInstrumentName = ""

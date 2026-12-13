@@ -58,8 +58,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Clarinets"
-                      \line { "in B" \smaller \flat} } }
+            \column {
+              "Clarinets"
+              \line { "in B" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Cl."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \clarinetOneMvtII}
@@ -83,8 +86,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Horns I,II"
-                      \line { "in C" } } }
+            \column {
+              "Horns I,II"
+              \line { "in C" }
+            }
+          }
           \set Staff.shortInstrumentName = "Hn."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \hornOneMvtII}
@@ -95,8 +101,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Horn III"
-                      \line { "in E" \smaller \flat} } }
+            \column {
+              "Horn III"
+              \line { "in E" \smaller \flat}
+            }
+          }
           \set Staff.shortInstrumentName = "Hn.III"
           \hornThreeMvtII
         }
@@ -104,8 +113,11 @@ instrument = "Orchestra"
         {
           #(set-accidental-style 'modern)
           \set Staff.instrumentName = \markup {
-            \column { "Trumpets"
-                      \line { "in C" } } }
+            \column {
+              "Trumpets"
+              \line { "in C" }
+            }
+          }
           \set Staff.shortInstrumentName = "Tr."
           <<
             \new Voice {\voiceOne \dynamicUp \keepWithTag #'score \trumpetOneMvtII}
@@ -253,4 +265,3 @@ instrument = "Orchestra"
     }
   }
 }
-

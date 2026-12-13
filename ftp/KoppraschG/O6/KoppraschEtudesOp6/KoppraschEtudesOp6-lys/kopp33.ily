@@ -63,4 +63,3 @@ koppThirtyThree = \relative c'
   c-. aes'-. g-. g,-. |
   c4 r8 \bar "|."
 }
-

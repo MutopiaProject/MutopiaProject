@@ -26,4 +26,3 @@ instrument = "Voice"
     \new Lyrics \lyricsto "singstimme" {\text}
   >>
 }
-

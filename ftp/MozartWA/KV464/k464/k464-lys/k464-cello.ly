@@ -5,102 +5,102 @@
 \include "defs.ily"
 
 \header {
-    instrument = "Cello."
+  instrument = "Cello."
 }
 
 \layout {
-    \compressFullBarRests
+  \compressFullBarRests
 }
 
 \include "cello-i.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
 
-	\time 3/4
-	\partial 4
+    \time 3/4
+    \partial 4
 
-	\celloFirstMov
-	\context Voice = "markings" { \markingsI }
-    >>
+    \celloFirstMov
+    \context Voice = "markings" { \markingsI }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 140
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "cello-ii.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
 
-	\time 3/4
+    \time 3/4
 
-	\celloSecondMov
-	\context Voice = "markings" { \markingsII }
-	\context Voice=markingsBis { \markingsIIbis }
-    >>
+    \celloSecondMov
+    \context Voice = "markings" { \markingsII }
+    \context Voice=markingsBis { \markingsIIbis }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "cello-iii.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
 
-	\time 2/4
-	\partial 4
+    \time 2/4
+    \partial 4
 
-	\removeWithTag #'score \celloThirdMov
-	\context Voice = "markings" { \markingsIII }
-    >>
+    \removeWithTag #'score \celloThirdMov
+    \context Voice = "markings" { \markingsIII }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 44
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }
 
 \include "cello-iv.ily"
 
 \score {
-    \context Staff <<
-	\set Staff.autoBeaming = ##f
-        \set Staff.midiInstrument = #"cello"
+  \context Staff <<
+    \set Staff.autoBeaming = ##f
+    \set Staff.midiInstrument = #"cello"
 
-	\removeWithTag #'score \celloFourthMov
-	\context Voice = "markings" { \markingsIV }
-    >>
+    \removeWithTag #'score \celloFourthMov
+    \context Voice = "markings" { \markingsIV }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 160
-    }
+  }
 
 
 
-    \layout { }
+  \layout { }
 }

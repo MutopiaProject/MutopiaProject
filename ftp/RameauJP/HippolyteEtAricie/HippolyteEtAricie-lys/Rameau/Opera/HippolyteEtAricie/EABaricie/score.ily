@@ -21,9 +21,11 @@
     \newHaraKiriStaff \withLyrics <<
       \characterName \markup Aricie
       \global \includeNotes "aricie"
-      >> \includeLyrics "paroles"
-    \new Staff << \instrumentName \markup { Basse continue }
-                  \global \includeNotes "basse" >>
+    >> \includeLyrics "paroles"
+    \new Staff <<
+      \instrumentName \markup { Basse continue }
+      \global \includeNotes "basse"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 96 4) } }

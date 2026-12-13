@@ -104,4 +104,4 @@ sold2 sold la |
 mi2. mi4 fa2 |
 re mi mi, |
 la,4. sib,8 la, sol, |
-\once \set Staff.whichBar = "|" fa,2. \laissezVibrer 
+\once \set Staff.whichBar = "|" fa,2. \laissezVibrer

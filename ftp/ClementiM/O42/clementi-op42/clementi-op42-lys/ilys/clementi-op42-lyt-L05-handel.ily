@@ -5,9 +5,9 @@
 % LESSON V: Dead March in Saul de Handel.
 
 \score {
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVUpper
-	    \new Staff = "lower" \LessonVLower
-	  >>
+  \new PianoStaff <<
+    \new Staff = "upper" \LessonVUpper
+    \new Staff = "lower" \LessonVLower
+  >>
   \layout { }
 }

@@ -11,12 +11,14 @@
 }
 
 \score {
-  \new Staff  { 
+  \new Staff  {
 
     \clef treble
-    << \rehearsalMarks 
-       \percBells >>
+    <<
+      \rehearsalMarks
+      \percBells
+    >>
   }
-  
+
   \layout { }
 }

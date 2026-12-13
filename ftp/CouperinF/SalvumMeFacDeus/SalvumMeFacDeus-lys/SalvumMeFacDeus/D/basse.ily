@@ -1,4 +1,4 @@
-\faQuatre 
+\faQuatre
 \repeat unfold 14 {
   fa fa fa8 lab sol fa |
   mi re do sib, lab, sol, lab, fa, |

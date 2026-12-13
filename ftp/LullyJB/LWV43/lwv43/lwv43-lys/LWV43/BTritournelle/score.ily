@@ -3,9 +3,9 @@
   \new StaffGroup <<
     \newStaff << \scoreInit \global \dessus \includeNotes #"dessus1" >>
     \newStaff << \global \dessus \includeNotes #"dessus2" >>
-    \newStaff << 
-      \global \basse \includeNotes #"basse" 
-      \includeFigures #"chiffres" 
+    \newStaff <<
+      \global \basse \includeNotes #"basse"
+      \includeFigures #"chiffres"
     >>
   >>
   \header {

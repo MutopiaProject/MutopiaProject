@@ -4,21 +4,21 @@
 % LESSON XLIII: Prelude in C minor
 
 \score {
-	\new PianoStaff <<
-		\new Staff = "upper"
-		<<
-			\new Voice = "ufirst" 
-			{ \voiceOne \global \LessonXLIIIUpperPrelvoiceOne }
-			\new Voice = "usecond"
-			{ \voiceTwo \global \LessonXLIIIUpperPrelvoiceTwo }
-		>>
-		\new Staff = "lower"
-		<<
-			\new Voice = "lfirst" 
-			{ \voiceOne \global \LessonXLIIILowerPrelvoiceOne }
-			\new Voice = "lsecond"
-			{ \voiceTwo \global \LessonXLIIILowerPrelvoiceTwo }
-		>>
-	 >>
-	\layout { }
+  \new PianoStaff <<
+    \new Staff = "upper"
+    <<
+      \new Voice = "ufirst"
+      { \voiceOne \global \LessonXLIIIUpperPrelvoiceOne }
+      \new Voice = "usecond"
+      { \voiceTwo \global \LessonXLIIIUpperPrelvoiceTwo }
+    >>
+    \new Staff = "lower"
+    <<
+      \new Voice = "lfirst"
+      { \voiceOne \global \LessonXLIIILowerPrelvoiceOne }
+      \new Voice = "lsecond"
+      { \voiceTwo \global \LessonXLIIILowerPrelvoiceTwo }
+    >>
+  >>
+  \layout { }
 }

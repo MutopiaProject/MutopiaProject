@@ -1,12 +1,13 @@
 <<
-  { \oldKey re \minor
+  {
+    \oldKey re \minor
     \newKey do \minor
     \time 2/2
     \overrideBeamSettings #'Staff #'(2 . 2) #'end
     #'((* . (1 1))
-    ((1 . 8) . (4 4))
-    ((1 . 16) . (4 4 4 4))
-    ((1 . 32) . (8 8 8 8)))
+       ((1 . 8) . (4 4))
+       ((1 . 16) . (4 4 4 4))
+       ((1 . 32) . (8 8 8 8)))
     \midiTempo #132
     \tempo "Fièrement"
     s1
@@ -30,7 +31,8 @@
     \set Score.repeatCommands = #'((volta "2.")) s2
     \set Score.repeatCommands = #'((volta #f)) s2
     s1*60
-    s2. s8. \mark A s16 \bar "|." }
+    s2. s8. \mark A s16 \bar "|."
+  }
   \whenLetter {
     s1*41 \pageBreak
     s1*26 \pageBreak

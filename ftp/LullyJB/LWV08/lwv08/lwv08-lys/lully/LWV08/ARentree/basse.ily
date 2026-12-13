@@ -13,4 +13,4 @@ sib,4 sib,4 la,4 -\prall sol,4 |
 fad,4 sol,4 re4 sol,4 |
 sol,4 sib,4 la,4 -\prall sol,4 |
 fad,4 sol,4 re4 sol,4 |
-sol,1 
+sol,1

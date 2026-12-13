@@ -3,7 +3,8 @@
 
 % LESSON XV. Prelude in D Minor.
 
-\book {   \bookOutputName "clementi-op42-les15-prel-dmin"
+\book {
+  \bookOutputName "clementi-op42-les15-prel-dmin"
   \score {
     \new PianoStaff <<
       \new Staff = "upper" \LessonXVUpperA

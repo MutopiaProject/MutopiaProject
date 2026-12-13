@@ -8,9 +8,11 @@
       \characterName \markup \center-column \smallCaps { Seconde Captive }
       \global \clef "vdessus" \includeNotes "voix-dessus2"
     >> \includeLyrics "paroles2"
-    \new Staff << \instrumentName \markup { Basse continue }
-                  \global \clef "basse" \includeNotes "basse"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \instrumentName \markup { Basse continue }
+      \global \clef "basse" \includeNotes "basse"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

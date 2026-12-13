@@ -9,4 +9,3 @@ r8 mi'' fad'' sol'' la''2 |
 r8 fad'' sol'' la'' si'' la'' sol'' fad'' |
 mi'' fad'' sol'' fad'' mi''4. re''8 |
 re''1 |
-

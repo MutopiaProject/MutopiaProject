@@ -1,4 +1,4 @@
-% This typesetting is dedicated to Shaka Sankofa, a.k.a. Gary Graham, a 
+% This typesetting is dedicated to Shaka Sankofa, a.k.a. Gary Graham, a
 % juvenile murder defendant who was executed by Texas on the evening of
 % Friday June 22, 2000 after 19 years on death row.
 
@@ -8,10 +8,10 @@
 % I don't know if there's a piano arrangement which is out of copyright.
 
 \header {
-    \include "header.ly"
-    subtitle =	"for violin and strings (Viola)"
-    % Want "Viola" to appear in subtitle
-    filename = "viola.ly"
+  \include "header.ly"
+  subtitle =	"for violin and strings (Viola)"
+  % Want "Viola" to appear in subtitle
+  filename = "viola.ly"
 }
 
 \include "viola_1.ly"
@@ -22,58 +22,58 @@
 
 % 1st movement, printed version
 \score {
-     \context Voice = Viola {
-        \key e \major \timeB \clef "alto"
-        \violaB
-    }
-    \header {
-        piece = \pieceB
-        opus = ""
-    }
+  \context Voice = Viola {
+    \key e \major \timeB \clef "alto"
+    \violaB
+  }
+  \header {
+    piece = \pieceB
+    opus = ""
+  }
 }
 
 % 1st movement, midi version
 \score {
-     \context Voice = Viola {
-	\set Staff.midiInstrument = \violaMidiInstrument
-        \key e \major \timeB \clef "alto"
-        \violaBMidi
-    }
-    \midi {
-      \tempo 4 = 110
-    }
+  \context Voice = Viola {
+    \set Staff.midiInstrument = \violaMidiInstrument
+    \key e \major \timeB \clef "alto"
+    \violaBMidi
+  }
+  \midi {
+    \tempo 4 = 110
+  }
 }
 
 % 2nd movement
 \score {
-     \context Voice = Viola {
-        \set Staff.midiInstrument = \violaMidiInstrument
-	\key e \major \timeC \clef "alto"
-        \violaC
-    }
-    \header {
-        piece = \pieceC
-        opus = ""
-    }
-    \layout {}
-    \midi {
-      \tempo 4 = 50
-    }
+  \context Voice = Viola {
+    \set Staff.midiInstrument = \violaMidiInstrument
+    \key e \major \timeC \clef "alto"
+    \violaC
+  }
+  \header {
+    piece = \pieceC
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 50
+  }
 }
 
 % 3rd movement
 \score {
-     \context Voice = Viola {
-        \set Staff.midiInstrument = \violaMidiInstrument
-	\key e \major \timeD \clef "alto"
-        \violaD
-    }
-    \header {
-        piece = \pieceD
-        opus = ""
-    }
-    \layout {}
-    \midi {
-      \tempo 4 = 120
-    }
+  \context Voice = Viola {
+    \set Staff.midiInstrument = \violaMidiInstrument
+    \key e \major \timeD \clef "alto"
+    \violaD
+  }
+  \header {
+    piece = \pieceD
+    opus = ""
+  }
+  \layout {}
+  \midi {
+    \tempo 4 = 120
+  }
 }

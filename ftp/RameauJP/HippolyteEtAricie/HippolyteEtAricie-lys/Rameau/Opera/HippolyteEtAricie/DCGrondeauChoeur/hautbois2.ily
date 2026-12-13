@@ -19,7 +19,7 @@ r8 la'' la'' la'' la'' la'' la''2*3/2 |
 r8 fad'' fad'' fad'' fad'' fad'' fad'' la' la' la' la' la' |
 re'' re'' re'' fad'' fad'' fad'' la'' sol'' fad'' fad'' mi'' re'' |
 mi'' la' la' la' la' la' la'2*3/2 |
-r8 la'' la'' la'' la'' la'' la''2*3/2 | 
+r8 la'' la'' la'' la'' la'' la''2*3/2 |
 r8 fad'' fad'' fad'' fad'' fad'' fad'' la' la' la' la' la' |
 re'' re'' re'' fad'' fad'' fad'' la'' sol'' fad'' fad'' mi'' re'' |
 re'' la' la' fad' fad' fad' re'2*3/2 |

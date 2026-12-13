@@ -58,4 +58,3 @@ do4 do4 do4 |
 si,4 sib,2 |
 la,4 si,4 do4 |
 sol,2 do4 |
-

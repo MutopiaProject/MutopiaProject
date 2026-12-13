@@ -10,13 +10,13 @@
     instrumentName = #"Oboe I"
     midiInstrument = #"oboe"
   } <<
-	\set Score.skipBars = ##t
+    \set Score.skipBars = ##t
     \override Score.BarNumber.padding = #3
     \compressFullBarRests
 
-	\time 2/4
+    \time 2/4
     \tempo "Andante."
-	\oboeIPart
+    \oboeIPart
   >>
 
   \midi {

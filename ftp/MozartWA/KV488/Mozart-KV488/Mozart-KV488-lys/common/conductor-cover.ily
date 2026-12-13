@@ -35,8 +35,8 @@ TocSource = \markup { \abs-fontsize #11 \medium \thisSource }
 
 % Table of Contents functions
 #(define-markup-command (toc-line layout props label text) (symbol? markup?)
-  (interpret-markup layout props
-    (markup #:abs-fontsize 14  #:fill-line (text #:page-ref label "8" "?"))))
+   (interpret-markup layout props
+                     (markup #:abs-fontsize 14  #:fill-line (text #:page-ref label "8" "?"))))
 
 
 % Title page text layout
@@ -73,30 +73,29 @@ CoverA = \markup {
 
 PageToc = \markup {
   \override #'(line-width . 145)
-    \fontsize #3
-    \column {
-      \fill-line { \lower #27 \TocComposer }
-      \fill-line { \lower #7 \TocTitle }
-      \fill-line { \lower #6 \TocTonality }
-      \fill-line { \lower #22 \TocHeading }
-      \fill-line { \lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0) }
-      \fill-line { \null }
-      \fill-line {
-        \override #'(line-width . 70) \lower #10 \toc-line \thisLabelMovI
-        \concat { \hspace #3.2 \thisIdentifierMovI \hspace #3 \thisTempoMovI }
-      }
-      \fill-line {
-        \override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovII
-        \concat { \hspace #1.5 \thisIdentifierMovII \hspace #3 \thisTempoMovII }
-      }
-      \fill-line {
-        \override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovIII
-        \concat { \hspace #0 \thisIdentifierMovIII \hspace #3 \thisTempoMovIII }
-      }
-      \fill-line { \lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0) }
-      \fill-line { \lower #20 \concat { "Source: " \TocSource } }
-      \fill-line { \lower #25 \coverGenre }
-      \combine \null \vspace #4.4
+  \fontsize #3
+  \column {
+    \fill-line { \lower #27 \TocComposer }
+    \fill-line { \lower #7 \TocTitle }
+    \fill-line { \lower #6 \TocTonality }
+    \fill-line { \lower #22 \TocHeading }
+    \fill-line { \lower #6 \override #'(thickness . 3) \draw-line #'(70 . 0) }
+    \fill-line { \null }
+    \fill-line {
+      \override #'(line-width . 70) \lower #10 \toc-line \thisLabelMovI
+      \concat { \hspace #3.2 \thisIdentifierMovI \hspace #3 \thisTempoMovI }
+    }
+    \fill-line {
+      \override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovII
+      \concat { \hspace #1.5 \thisIdentifierMovII \hspace #3 \thisTempoMovII }
+    }
+    \fill-line {
+      \override #'(line-width . 70) \lower #6 \toc-line \thisLabelMovIII
+      \concat { \hspace #0 \thisIdentifierMovIII \hspace #3 \thisTempoMovIII }
+    }
+    \fill-line { \lower #8 \override #'(thickness . 3) \draw-line #'(70 . 0) }
+    \fill-line { \lower #20 \concat { "Source: " \TocSource } }
+    \fill-line { \lower #25 \coverGenre }
+    \combine \null \vspace #4.4
   }
 }
-

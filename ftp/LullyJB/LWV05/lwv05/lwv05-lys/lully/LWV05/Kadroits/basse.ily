@@ -33,4 +33,4 @@ re,2 sol,2 |
 sol2 sol,8 la,8 sib,8 do8 |
 re2 do4 sib,8 la,8 |
 sol,4. fa,8 mib,4 do,4 |
-re,2 sol,2 
+re,2 sol,2

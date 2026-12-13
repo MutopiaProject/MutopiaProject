@@ -103,4 +103,3 @@ horn = \relative c''
   g2(\> b8 c) |
   c2.\! \fermata |
 }
-

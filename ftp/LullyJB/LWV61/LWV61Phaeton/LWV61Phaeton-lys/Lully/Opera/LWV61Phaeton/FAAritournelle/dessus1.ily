@@ -11,4 +11,4 @@ mi''4 mi''8 fa'' sol'' fa'' mi'' re'' |
 do''4 fa''2 fa''8 mi'' |
 re''4 sol'' sol'' sol''8 fa'' |
 mi''4 fa'' mi''4. fa''8 |
-fa''2 
+fa''2

@@ -235,4 +235,3 @@ violinTwoMvtIII = \relative c'
   <ees g,>4 r8 <ees bes' g'>4 r8 |
   <ees g,>4 r8 r4. |
 }
-

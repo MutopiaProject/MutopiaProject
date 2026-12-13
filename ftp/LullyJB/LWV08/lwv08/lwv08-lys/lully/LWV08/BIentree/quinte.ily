@@ -34,4 +34,4 @@ re'1 |
 sib2 sib4 mib'4 |
 re'2 do'4 fa'4 |
 sol'4 sol'4 re'4. re'8 |
-re'2. 
+re'2.

@@ -55,14 +55,14 @@
         instrumentName = #"Contrabassi"
         shortInstrumentName = #"Cb."
         %\property Staff.transposing = #-12
-        } <<
-          \transposition c 
-          \clef "bass"
-          \new Voice=contrabassi \contrabassi
-        >>
+      } <<
+        \transposition c
+        \clef "bass"
+        \new Voice=contrabassi \contrabassi
+      >>
     >>
->>
+  >>
 
-\include "paper.ly"
-\include "midi.ly"
+  \include "paper.ly"
+  \include "midi.ly"
 }

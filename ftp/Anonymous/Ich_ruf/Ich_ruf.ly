@@ -3,20 +3,20 @@
 #(set-default-paper-size "a4" 'landscape)
 
 \header {
- title = "Ich ruf zu dir, Herr Jesus Christ"
- mutopiatitle = "Ich ruf zu dir, Herr Jesus Christ"
- mutopiacomposer = "Anonymous"
- mutopiainstrument = "Organ"
- date = "18th C."
- source = "audio transcription"
- style = "Baroque"
- license = "CC0-1.0"
- maintainer = "Kilian A. Foth"
- lastupdated = "2005-05-10"
- moreInfo = "Falsely ascribed to J. S. Bach"
- 
- footer = "Mutopia-2005/08/07-578"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  title = "Ich ruf zu dir, Herr Jesus Christ"
+  mutopiatitle = "Ich ruf zu dir, Herr Jesus Christ"
+  mutopiacomposer = "Anonymous"
+  mutopiainstrument = "Organ"
+  date = "18th C."
+  source = "audio transcription"
+  style = "Baroque"
+  license = "CC0-1.0"
+  maintainer = "Kilian A. Foth"
+  lastupdated = "2005-05-10"
+  moreInfo = "Falsely ascribed to J. S. Bach"
+
+  footer = "Mutopia-2005/08/07-578"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 % Sopran
@@ -35,7 +35,7 @@ S = \relative c'' {
     c8) bes16c as8c des bes|c bes as bes c bes|c d16e f8 es d g|
     e d16c c'8 es,es16d es8|d16 c bes8bes'des,des16c des8|
     c16 bes as8as'es as,f'|bes,16as g f es8 bes' as4(|as16)g f e f8f'4 es8|
-    des16c bes a bes8e4f8| g16f e d c8c16bes c8bes|as g16as f8 as bes g 
+    des16c bes a bes8e4f8| g16f e d c8c16bes c8bes|as g16as f8 as bes g
   }
   as g16as f8f'es des|c8 bes16c as8 es'as,es'|
   ges16f es des es8 as,16g as8as16g|as4.es'8as,es'|
@@ -125,19 +125,17 @@ B = \relative c {
   f g as|bes c c,|f2.\bar"|."
 }
 
-\score { << 
-  \time 3/4
-  \new PianoStaff <<
-    \new Staff { \key f \minor << \S \\ \A >> }
-    \new Staff { \key f \minor \clef alto \T }
+\score {
+  <<
+    \time 3/4
+    \new PianoStaff <<
+      \new Staff { \key f \minor << \S \\ \A >> }
+      \new Staff { \key f \minor \clef alto \T }
+    >>
+    \new Staff { \key f \minor \clef bass \B }
   >>
-  \new Staff { \key f \minor \clef bass \B }
->> 
 
-\layout { }
-\midi { \tempo 4 = 80 }
+  \layout { }
+  \midi { \tempo 4 = 80 }
 
 }
-
-
-

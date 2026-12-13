@@ -23,4 +23,3 @@ dis'4 r8 dis'' b'16 dis'' b' dis'' gis' b' gis' b' |
 %%20
 cis'4 r8 cis'' ais'2 |
 R1*2 |
-

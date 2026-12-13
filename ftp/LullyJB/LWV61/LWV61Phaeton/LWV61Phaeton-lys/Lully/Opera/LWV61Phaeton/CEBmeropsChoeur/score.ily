@@ -22,8 +22,10 @@
       >> \includeLyrics "paroles-basse"
     >>
     \new Staff <<
-      { s1 s2. s1*10 s1.*6 s1 s1.*2 s1 s2.*2 \break
-        s2.*28 \break }
+      {
+        s1 s2. s1*10 s1.*6 s1 s1.*2 s1 s2.*2 \break
+        s2.*28 \break
+      }
       \global \clef "basse" \includeNotes "basse-continue"
       \includeFigures "chiffres"
     >>

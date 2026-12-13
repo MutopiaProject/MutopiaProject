@@ -18,88 +18,92 @@
 \include "basso-i.ly"
 
 \score {
-    <<
-	\override Score.BarNumber.padding = #3
+  <<
+    \override Score.BarNumber.padding = #3
 
-	\context StaffGroup = "winds" <<
+    \context StaffGroup = "winds" <<
 
-	    \context Staff = "oboi" <<
-          \set Staff.midiInstrument = #"flute"
-		      \set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
-		      \time 4/4
-		      \partcombine \fluteIFirstMov \fluteIIFirstMov
-	    >>
+      \context Staff = "oboi" <<
+        \set Staff.midiInstrument = #"flute"
+        \set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
+        \time 4/4
+        \partcombine \fluteIFirstMov \fluteIIFirstMov
+      >>
 
-	    \context Staff = hornsC {
+      \context Staff = hornsC {
         \set Staff.midiInstrument = #"french horn"
-		    \set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
-		    \time 4/4
-		    \partcombine \hornIFirstMov \hornIIFirstMov
-	    }
+        \set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
+        \time 4/4
+        \partcombine \hornIFirstMov \hornIIFirstMov
+      }
 
-	    \context Staff = hornsF {
-         \set Staff.midiInstrument = #"french horn"
-		      \transposition f' 
-		      \set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
-		      \time 4/4
-          \partcombine \hornIIIFirstMov \hornIVFirstMov 
-	    }
-	>>
-
-	\context StaffGroup = "strings" <<
-
-	    \context Staff = violinI <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino I." } }
-
-		\time 4/4
-
-		\violinIFirstMov
-	    >>
-
-	    \context Staff = violinII <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino II." } }
-
-		\time 4/4
-
-		\violinIIFirstMov
-	    >>
-
-	    \context Staff = "viola" <<
-                \set Staff.midiInstrument = #"viola"
-		\set Staff.instrumentName = \markup { \center-column { "Viola." } }
-
-		\time 4/4
-
-		\violaFirstMov
-	    >>
-
-	    \context Staff = "basso" <<
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = \markup { \center-column { "Violoncello"
-				     "e Basso." } }
-
-
-		\time 4/4
-
-		\bassoFirstMov
-	    >>
-	>>
+      \context Staff = hornsF {
+        \set Staff.midiInstrument = #"french horn"
+        \transposition f'
+        \set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
+        \time 4/4
+        \partcombine \hornIIIFirstMov \hornIVFirstMov
+      }
     >>
 
-    
+    \context StaffGroup = "strings" <<
+
+      \context Staff = violinI <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino I." } }
+
+        \time 4/4
+
+        \violinIFirstMov
+      >>
+
+      \context Staff = violinII <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino II." } }
+
+        \time 4/4
+
+        \violinIIFirstMov
+      >>
+
+      \context Staff = "viola" <<
+        \set Staff.midiInstrument = #"viola"
+        \set Staff.instrumentName = \markup { \center-column { "Viola." } }
+
+        \time 4/4
+
+        \violaFirstMov
+      >>
+
+      \context Staff = "basso" <<
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = \markup {
+          \center-column {
+            "Violoncello"
+            "e Basso."
+          }
+        }
+
+
+        \time 4/4
+
+        \bassoFirstMov
+      >>
+    >>
+  >>
+
+
   \midi {
     \tempo 4 = 124
-    }
+  }
 
 
 
-    \header {
-	piece = "Allegro."
-    }
+  \header {
+    piece = "Allegro."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -115,101 +119,105 @@
 \include "basso-ii.ly"
 
 \score {
-    <<
-	\override Score.BarNumber.padding = #3
+  <<
+    \override Score.BarNumber.padding = #3
 
-	\context StaffGroup = "winds" <<
+    \context StaffGroup = "winds" <<
 
-	    \context Staff = "oboi" <<
-                \set Staff.midiInstrument = #"flute"
-		\set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
+      \context Staff = "oboi" <<
+        \set Staff.midiInstrument = #"flute"
+        \set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
 
-		\time 3/8
-		
-		\partcombine \fluteISecondMov \fluteIISecondMov
+        \time 3/8
 
-	    >>
+        \partcombine \fluteISecondMov \fluteIISecondMov
 
-	    \context Staff = hornsC {
-                \set Staff.midiInstrument = #"french horn"
-		\transposition f' 
-		\set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
+      >>
 
-		\time 3/8
-    \partcombine \hornISecondMov \hornIISecondMov
-		%\context Voice = "one" \XXpartcombine Voice
-		%\context Voice = "one" { \hornISecondMov }
-		%\context Voice = "two" { \hornIISecondMov }
-	    }
+      \context Staff = hornsC {
+        \set Staff.midiInstrument = #"french horn"
+        \transposition f'
+        \set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
 
-	    \context Staff = hornsF {
-                \set Staff.midiInstrument = #"french horn"
-		\transposition ais 
-		\set Staff.instrumentName = \markup { \center-column { "Corni" "in B" } }
+        \time 3/8
+        \partcombine \hornISecondMov \hornIISecondMov
+        %\context Voice = "one" \XXpartcombine Voice
+        %\context Voice = "one" { \hornISecondMov }
+        %\context Voice = "two" { \hornIISecondMov }
+      }
 
-		\time 3/8
-    \partcombine \hornIIISecondMov \hornIVSecondMov
+      \context Staff = hornsF {
+        \set Staff.midiInstrument = #"french horn"
+        \transposition ais
+        \set Staff.instrumentName = \markup { \center-column { "Corni" "in B" } }
 
-		%\context Voice = "one" \XXpartcombine Voice
-		%\context Voice = "one" { \hornIIISecondMov }
-		%\context Voice = "two" { \hornIVSecondMov }
-	    }
-	>>
+        \time 3/8
+        \partcombine \hornIIISecondMov \hornIVSecondMov
 
-	\context StaffGroup = "strings" <<
-
-	    \context Staff = violinI <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino I." } }
-
-		\time 3/8
-
-		\violinISecondMov
-	    >>
-
-	    \context Staff = violinII <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino II." } }
-
-		\time 3/8
-
-		\violinIISecondMov
-	    >>
-
-	    \context Staff = "viola" <<
-                \set Staff.midiInstrument = #"viola"
-		\set Staff.instrumentName = \markup { \center-column { "Viola." } }
-
-		\time 3/8
-
-		\violaSecondMov
-	    >>
-
-	    \context Staff = "basso" <<
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = \markup { \center-column { "Violoncello"
-				     "e Basso." } }
-
-
-		\time 3/8
-
-		\bassoSecondMov
-	    >>
-	>>
+        %\context Voice = "one" \XXpartcombine Voice
+        %\context Voice = "one" { \hornIIISecondMov }
+        %\context Voice = "two" { \hornIVSecondMov }
+      }
     >>
 
-    
+    \context StaffGroup = "strings" <<
+
+      \context Staff = violinI <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino I." } }
+
+        \time 3/8
+
+        \violinISecondMov
+      >>
+
+      \context Staff = violinII <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino II." } }
+
+        \time 3/8
+
+        \violinIISecondMov
+      >>
+
+      \context Staff = "viola" <<
+        \set Staff.midiInstrument = #"viola"
+        \set Staff.instrumentName = \markup { \center-column { "Viola." } }
+
+        \time 3/8
+
+        \violaSecondMov
+      >>
+
+      \context Staff = "basso" <<
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = \markup {
+          \center-column {
+            "Violoncello"
+            "e Basso."
+          }
+        }
+
+
+        \time 3/8
+
+        \bassoSecondMov
+      >>
+    >>
+  >>
+
+
   \midi {
     \tempo 4 = 42
-    }
+  }
 
 
 
-    \header {
-	piece = "Andantino grazioso."
-    }
+  \header {
+    piece = "Andantino grazioso."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 
@@ -225,102 +233,102 @@
 \include "basso-iii.ly"
 
 \score {
-    <<
-	\override Score.BarNumber.padding = #3
+  <<
+    \override Score.BarNumber.padding = #3
 
-	\context StaffGroup = "winds" <<
+    \context StaffGroup = "winds" <<
 
-	    \context Staff = "oboi" <<
-                \set Staff.midiInstrument = #"flute"
-		\set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
+      \context Staff = "oboi" <<
+        \set Staff.midiInstrument = #"flute"
+        \set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
 
-		\time 3/4
-		\partial 4
-		\partcombine \fluteIThirdMov \fluteIIThirdMov
-		
-
-		\context Voice = "markings" { \markingsIII }
-	    >>
-
-	    \context Staff = hornsC {
-                \set Staff.midiInstrument = #"french horn"
-		\set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
-
-		\time 3/4
-		\partial 4
-      \partcombine \hornIThirdMov \hornIIThirdMov
-	    }
-
-	    \context Staff = hornsF {
-                \set Staff.midiInstrument = #"french horn"
-		\transposition f' 
-		\set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
-
-		\time 3/4
-		\partial 4
-    \partcombine \hornIIIThirdMov \hornIVThirdMov
-
-	    }
-	>>
-
-	\context StaffGroup = "strings" <<
-
-	    \context Staff = violinI <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino I." } }
-
-		\time 3/4
-		\partial 4
-
-		\violinIThirdMov
-	    >>
-
-	    \context Staff = violinII <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino II." } }
-
-		\time 3/4
-		\partial 4
-
-		\violinIIThirdMov
-	    >>
-
-	    \context Staff = "viola" <<
-                \set Staff.midiInstrument = #"viola"
-		\set Staff.instrumentName = \markup { \center-column { "Viola." } }
-
-		\time 3/4
-		\partial 4
-
-		\violaThirdMov
-	    >>
-
-	    \context Staff = "basso" <<
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = \markup { \center-column { "Violoncello" "e Basso." } }
+        \time 3/4
+        \partial 4
+        \partcombine \fluteIThirdMov \fluteIIThirdMov
 
 
-		\time 3/4
-		\partial 4
+        \context Voice = "markings" { \markingsIII }
+      >>
 
-		\bassoThirdMov
-		\context Voice = "markings" { \markingsIIIbis }
-	    >>
-	>>
+      \context Staff = hornsC {
+        \set Staff.midiInstrument = #"french horn"
+        \set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
+
+        \time 3/4
+        \partial 4
+        \partcombine \hornIThirdMov \hornIIThirdMov
+      }
+
+      \context Staff = hornsF {
+        \set Staff.midiInstrument = #"french horn"
+        \transposition f'
+        \set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
+
+        \time 3/4
+        \partial 4
+        \partcombine \hornIIIThirdMov \hornIVThirdMov
+
+      }
     >>
 
-    
+    \context StaffGroup = "strings" <<
+
+      \context Staff = violinI <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino I." } }
+
+        \time 3/4
+        \partial 4
+
+        \violinIThirdMov
+      >>
+
+      \context Staff = violinII <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino II." } }
+
+        \time 3/4
+        \partial 4
+
+        \violinIIThirdMov
+      >>
+
+      \context Staff = "viola" <<
+        \set Staff.midiInstrument = #"viola"
+        \set Staff.instrumentName = \markup { \center-column { "Viola." } }
+
+        \time 3/4
+        \partial 4
+
+        \violaThirdMov
+      >>
+
+      \context Staff = "basso" <<
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = \markup { \center-column { "Violoncello" "e Basso." } }
+
+
+        \time 3/4
+        \partial 4
+
+        \bassoThirdMov
+        \context Voice = "markings" { \markingsIIIbis }
+      >>
+    >>
+  >>
+
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
 
-    \header {
-	piece = "MENUETTO."
-    }
+  \header {
+    piece = "MENUETTO."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "flute1-iv.ly"
@@ -335,100 +343,98 @@
 \include "basso-iv.ly"
 
 \score {
-    <<
-	\override Score.BarNumber.padding = #3
+  <<
+    \override Score.BarNumber.padding = #3
 
-	\context StaffGroup = "winds" <<
+    \context StaffGroup = "winds" <<
 
-	    \context Staff = "flutes" <<
-                \set Staff.midiInstrument = #"flute"
-		\set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
+      \context Staff = "flutes" <<
+        \set Staff.midiInstrument = #"flute"
+        \set Staff.instrumentName = \markup { \center-column { "2 Flauti" } }
 
-		\time 4/4
-		
-		\partcombine \fluteIFourthMov \fluteIIFourthMov
+        \time 4/4
 
-	    >>
+        \partcombine \fluteIFourthMov \fluteIIFourthMov
 
-	    \context Staff = hornsC {
-                \set Staff.midiInstrument = #"french horn"
-		\set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
+      >>
 
-		\time 4/4
-		\partcombine \hornIFourthMov \hornIIFourthMov
+      \context Staff = hornsC {
+        \set Staff.midiInstrument = #"french horn"
+        \set Staff.instrumentName = \markup { \center-column { "Corni in" "C alto" } }
 
-		%\context Voice = "one" \XXpartcombine Voice
-		%\context Voice = "one" { \hornIFourthMov }
-		%\context Voice = "two" { \hornIIFourthMov }
-	    }
+        \time 4/4
+        \partcombine \hornIFourthMov \hornIIFourthMov
 
-	    \context Staff = hornsF {
-                \set Staff.midiInstrument = #"french horn"
-		\transposition f' 
-		\set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
+        %\context Voice = "one" \XXpartcombine Voice
+        %\context Voice = "one" { \hornIFourthMov }
+        %\context Voice = "two" { \hornIIFourthMov }
+      }
 
-		\time 4/4
+      \context Staff = hornsF {
+        \set Staff.midiInstrument = #"french horn"
+        \transposition f'
+        \set Staff.instrumentName = \markup { \center-column { "Corni" "in F" } }
 
-		\partcombine \hornIIIFourthMov \hornIVFourthMov
-		%\context Voice = "one" \XXpartcombine Voice
-		%\context Voice = "one" { \hornIIIFourthMov }
-		%\context Voice = "two" { \hornIVFourthMov }
-	    }
-	>>
+        \time 4/4
 
-	\context StaffGroup = "strings" <<
-
-	    \context Staff = violinI <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino I." } }
-
-		\time 4/4
-
-		\violinIFourthMov
-	    >>
-
-	    \context Staff = violinII <<
-                \set Staff.midiInstrument = #"violin"
-		\set Staff.instrumentName = \markup { \center-column { "Violino II." } }
-
-		\time 4/4
-
-		\violinIIFourthMov
-	    >>
-
-	    \context Staff = "viola" <<
-                \set Staff.midiInstrument = #"viola"
-		\set Staff.instrumentName = \markup { \center-column { "Viola." } }
-
-		\time 4/4
-
-		\violaFourthMov
-	    >>
-
-	    \context Staff = "basso" <<
-                \set Staff.midiInstrument = #"cello"
-		\set Staff.instrumentName = \markup { \center-column { "Violoncello" "e Basso." } }
-
-
-		\time 4/4
-
-		\bassoFourthMov
-	    >>
-	>>
+        \partcombine \hornIIIFourthMov \hornIVFourthMov
+        %\context Voice = "one" \XXpartcombine Voice
+        %\context Voice = "one" { \hornIIIFourthMov }
+        %\context Voice = "two" { \hornIVFourthMov }
+      }
     >>
 
-    
+    \context StaffGroup = "strings" <<
+
+      \context Staff = violinI <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino I." } }
+
+        \time 4/4
+
+        \violinIFourthMov
+      >>
+
+      \context Staff = violinII <<
+        \set Staff.midiInstrument = #"violin"
+        \set Staff.instrumentName = \markup { \center-column { "Violino II." } }
+
+        \time 4/4
+
+        \violinIIFourthMov
+      >>
+
+      \context Staff = "viola" <<
+        \set Staff.midiInstrument = #"viola"
+        \set Staff.instrumentName = \markup { \center-column { "Viola." } }
+
+        \time 4/4
+
+        \violaFourthMov
+      >>
+
+      \context Staff = "basso" <<
+        \set Staff.midiInstrument = #"cello"
+        \set Staff.instrumentName = \markup { \center-column { "Violoncello" "e Basso." } }
+
+
+        \time 4/4
+
+        \bassoFourthMov
+      >>
+    >>
+  >>
+
+
   \midi {
     \tempo 4 = 180
-    }
+  }
 
 
 
-    \header {
-	piece = "Allegro molto."
-    }
+  \header {
+    piece = "Allegro molto."
+  }
 
-    \layout { }
+  \layout { }
 }
-
-

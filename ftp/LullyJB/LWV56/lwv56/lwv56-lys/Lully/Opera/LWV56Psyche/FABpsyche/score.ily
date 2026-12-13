@@ -1,8 +1,8 @@
 \score {
   \new StaffGroupNoBar <<
-    \new Staff \withLyrics << 
+    \new Staff \withLyrics <<
       \characterName \markup Psyché
-      \global \clef "vbas-dessus" \includeNotes "psyche" 
+      \global \clef "vbas-dessus" \includeNotes "psyche"
     >> \includeLyrics "paroles"
     \new Staff << \global \clef "basse" \includeNotes "basse" >>
   >>

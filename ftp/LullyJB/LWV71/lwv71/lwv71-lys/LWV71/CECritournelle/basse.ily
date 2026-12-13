@@ -17,4 +17,4 @@ fad8 re8 sol8 do8 re8 re,8 |
 sol,8 sol8 mi4. mi8 |
 la8 sol8 fad8 mi8 red8 dod8 |
 si,8 sol,8 fad,8 mi,8 si,4 |
-\custosNote mi,4 
+\custosNote mi,4

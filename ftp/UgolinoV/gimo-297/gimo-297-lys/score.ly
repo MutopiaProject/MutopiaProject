@@ -23,24 +23,28 @@ Instrument = ""
     \context StaffGroup = Score <<
       \context Staff <<\IGlobal>>
       \context Staff <<
-	\set Staff.instrumentName = "Mandolin"
-        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IMand>>
+        \set Staff.instrumentName = "Mandolin"
+        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IMand
+      >>
       \context Staff = ViolinI <<
-	\set Staff.instrumentName = "Violin I"
-        \set Staff.midiInstrument = "violin" \IViolinI>>
+        \set Staff.instrumentName = "Violin I"
+        \set Staff.midiInstrument = "violin" \IViolinI
+      >>
       \context Staff = ViolinII <<
-	\set Staff.instrumentName = "Violin II"
-        \set Staff.midiInstrument = "violin" \IViolinII>>
+        \set Staff.instrumentName = "Violin II"
+        \set Staff.midiInstrument = "violin" \IViolinII
+      >>
       \context Staff = Basso <<
-	\set Staff.instrumentName = "Basso"
-        \set Staff.midiInstrument = "contrabass" \IBasso>>
+        \set Staff.instrumentName = "Basso"
+        \set Staff.midiInstrument = "contrabass" \IBasso
+      >>
     >>
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4 = 90
-    }
+  }
 
 
 
@@ -52,25 +56,29 @@ Instrument = ""
     \context StaffGroup = Score <<
       \context Staff <<\IIGlobal>>
       \context Staff <<
-	\set Staff.instrumentName = "Mandolin"
-        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IIMand>>
+        \set Staff.instrumentName = "Mandolin"
+        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IIMand
+      >>
       \context Staff = ViolinI <<
-	\set Staff.instrumentName = "Violin I"
-        \set Staff.midiInstrument = "violin" \IIViolinI>>
+        \set Staff.instrumentName = "Violin I"
+        \set Staff.midiInstrument = "violin" \IIViolinI
+      >>
       \context Staff = ViolinII <<
-	\set Staff.instrumentName = "Violin II"
-        \set Staff.midiInstrument = "violin" \IIViolinII>>
+        \set Staff.instrumentName = "Violin II"
+        \set Staff.midiInstrument = "violin" \IIViolinII
+      >>
       \context Staff = Basso <<
-	\set Staff.instrumentName = "Basso"
-        \set Staff.midiInstrument = "contrabass" \IIBasso>>
+        \set Staff.instrumentName = "Basso"
+        \set Staff.midiInstrument = "contrabass" \IIBasso
+      >>
     >>
   >>
   \layout {}
 
-  
+
   \midi {
     \tempo 4 = 40
-    }
+  }
 
 
   \header { piece = "Largo"}
@@ -81,24 +89,28 @@ Instrument = ""
     \context StaffGroup = Score <<
       \context Staff <<\IIIGlobal>>
       \context Staff <<
-	\set Staff.instrumentName = "Mandolin"
-        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IIIMand>>
+        \set Staff.instrumentName = "Mandolin"
+        \set Staff.midiInstrument = "acoustic guitar (nylon)" \IIIMand
+      >>
       \context Staff = ViolinI <<
-	\set Staff.instrumentName = "Violin I"
-        \set Staff.midiInstrument = "violin" \IIIViolinI>>
+        \set Staff.instrumentName = "Violin I"
+        \set Staff.midiInstrument = "violin" \IIIViolinI
+      >>
       \context Staff = ViolinII <<
-	\set Staff.instrumentName = "Violin II"
-        \set Staff.midiInstrument = "violin" \IIIViolinII>>
+        \set Staff.instrumentName = "Violin II"
+        \set Staff.midiInstrument = "violin" \IIIViolinII
+      >>
       \context Staff = Basso <<
-	\set Staff.instrumentName = "Basso"
-        \set Staff.midiInstrument = "contrabass" \IIIBasso>>
+        \set Staff.instrumentName = "Basso"
+        \set Staff.midiInstrument = "contrabass" \IIIBasso
+      >>
     >>
   >>
   \layout {}
-  
+
   \midi {
     \tempo 4. = 68
-    }
+  }
 
 
   \header { piece = "Allegro"}

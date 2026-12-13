@@ -10,4 +10,4 @@ re'2 re'4 sol'4 |
 sol'4 sol'4 la'4 la'4 |
 la'4 re'4 re'4. re'8 |
 re'8 do'8 sib8 do'8 re'4. re'8 |
-re'2 
+re'2

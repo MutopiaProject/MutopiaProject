@@ -42,4 +42,4 @@ re,16 sol' re' sol' re' sol' re' sol' |
 re' sol' re' sol' re' sol' re' sol' |
 sol8\> sol sol sol |
 sol sol sol sol \! |
-sol r r4 
+sol r r4

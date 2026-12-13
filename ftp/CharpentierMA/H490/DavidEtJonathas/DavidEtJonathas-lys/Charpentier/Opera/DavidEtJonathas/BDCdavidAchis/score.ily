@@ -1,18 +1,30 @@
 \score {
   \new StaffGroupNoBar <<
     \new StaffGroup <<
-      \newHaraKiriStaffB << \global \clef "dessus"
-                    { \includeNotes "dessus1-A" \break
-                      \includeNotes "dessus-B"
-                      \includeNotes "dessus-C" } >>
-      \newHaraKiriStaffB << \global \clef "dessus"
-                            \includeNotes "dessus2-A" >>
-      \newHaraKiriStaffB << \global \clef "haute-contre"
-                            \includeNotes "haute-contre" >>
-      \newHaraKiriStaffB << \global \clef "taille"
-                            \includeNotes "taille" >>
-      \newHaraKiriStaffB << \global \clef "basse"
-                            \includeNotes "basse" >>
+      \newHaraKiriStaffB <<
+        \global \clef "dessus"
+        {
+          \includeNotes "dessus1-A" \break
+          \includeNotes "dessus-B"
+          \includeNotes "dessus-C"
+        }
+      >>
+      \newHaraKiriStaffB <<
+        \global \clef "dessus"
+        \includeNotes "dessus2-A"
+      >>
+      \newHaraKiriStaffB <<
+        \global \clef "haute-contre"
+        \includeNotes "haute-contre"
+      >>
+      \newHaraKiriStaffB <<
+        \global \clef "taille"
+        \includeNotes "taille"
+      >>
+      \newHaraKiriStaffB <<
+        \global \clef "basse"
+        \includeNotes "basse"
+      >>
     >>
     \new ChoirStaff <<
       \newHaraKiriStaffB \withLyrics <<
@@ -30,8 +42,10 @@
         \global \clef "vbasse" \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \global \clef "basse" \includeNotes "basse-continue"
-                  \includeFigures "chiffres" >>
+    \new Staff <<
+      \global \clef "basse" \includeNotes "basse-continue"
+      \includeFigures "chiffres"
+    >>
   >>
   \layout { indent = \largeindent }
   \midi { }

@@ -1,27 +1,27 @@
 \version "2.6.5"
 \header {
- title    = "25 Progressive Lessons"
- opus     = "Opus 60.1"
- composer = "Fernando Sor"
+  title    = "25 Progressive Lessons"
+  opus     = "Opus 60.1"
+  composer = "Fernando Sor"
 
- mutopiatitle      = "25 Leçons Progressives, no 1"
- mutopiacomposer   = "SorF"
- mutopiaopus       = "O 60"
- mutopiainstrument = "Guitar"
- source            = "http://fernandosor.free.fr/op60/sorf-op60-n01.gif"
- date              = "19th C."
- style             = "Classical"
- license           = "CC-BY-SA-4.0"
- maintainer        = "Fabrice De Volder"
- maintainerEmail   = "fabrice.devolder@fr.sfr.com"
- lastupdated       = "2006-02-10"
- filename          = "sor_op60_01.ly"
+  mutopiatitle      = "25 Leçons Progressives, no 1"
+  mutopiacomposer   = "SorF"
+  mutopiaopus       = "O 60"
+  mutopiainstrument = "Guitar"
+  source            = "http://fernandosor.free.fr/op60/sorf-op60-n01.gif"
+  date              = "19th C."
+  style             = "Classical"
+  license           = "CC-BY-SA-4.0"
+  maintainer        = "Fabrice De Volder"
+  maintainerEmail   = "fabrice.devolder@fr.sfr.com"
+  lastupdated       = "2006-02-10"
+  filename          = "sor_op60_01.ly"
 
- source            = "http://fernandosor.free.fr/op60/sorf-op60-n01.gif"
- enterdby          = "Fabrice De Volder"
+  source            = "http://fernandosor.free.fr/op60/sorf-op60-n01.gif"
+  enterdby          = "Fabrice De Volder"
 
- footer = "Mutopia-2006/02/10-666"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2005. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
+  footer = "Mutopia-2006/02/10-666"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2005. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
 }
 
 oneVoice = \relative c' {
@@ -55,6 +55,6 @@ oneVoice = \relative c' {
     \set Staff.midiInstrument ="acoustic guitar (nylon)"
     \oneVoice
   >>
-\layout {}
-\midi { \tempo 4=160}
+  \layout {}
+  \midi { \tempo 4=160}
 }

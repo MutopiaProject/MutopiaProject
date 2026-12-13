@@ -63,4 +63,3 @@ staffSgMaViolinoII = \new Staff {\voiceSgMaViolinoII}
 staffSgMaViola = \new Staff {\voiceSgMaViola}
 staffSgMaVioloncello = \new Staff {\voiceSgMaVioloncello}
 staffSgMaContrabasso = \new Staff {\voiceSgMaContrabasso}
-

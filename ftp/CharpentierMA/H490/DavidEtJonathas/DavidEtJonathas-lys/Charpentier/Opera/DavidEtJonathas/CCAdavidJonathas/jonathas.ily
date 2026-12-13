@@ -103,35 +103,50 @@ r4 mi'' mi'' |
 re'' re'' mi'' |
 fa''4. mi''8 re''4 |
 mi'' re''4. mi''8 |
-mi''4 << { \voiceOne si' mi'' |
-           dod''4. re''8 mi''4 |
-           fa''4. }
-         \new Voice \with { autoBeaming = ##f } {
-           \voiceTwo sold'4 sold' |
-           la'4. si'8 dod''4 |
-           re''4. } >> \oneVoice sol''8 fa'' [ mi'' ]|
+mi''4 <<
+  {
+    \voiceOne si' mi'' |
+    dod''4. re''8 mi''4 |
+    fa''4.
+  }
+  \new Voice \with { autoBeaming = ##f } {
+    \voiceTwo sold'4 sold' |
+    la'4. si'8 dod''4 |
+    re''4.
+  }
+>> \oneVoice sol''8 fa'' [ mi'' ]|
 re'' [ do'' ] si'4. do''8 |
 la'2 r4 |
 R2.*3 |
-r4 << { \voiceOne fa'' fa'' |
-        mi'' mi'' fad'' |
-        sol''4. mi''8 fa''4 |
-        mi'' re''4. re''8 |
-        dod''4 }
-      \new Voice \with { autoBeaming = ##f } {
-        \voiceTwo la' la' |
-        sol' sol' la' |
-        sib'4. sib'8 la'4 |
-        la' la'4. sol'8 |
-        la'4 } >> \oneVoice dod'' dod'' |
+r4 <<
+  {
+    \voiceOne fa'' fa'' |
+    mi'' mi'' fad'' |
+    sol''4. mi''8 fa''4 |
+    mi'' re''4. re''8 |
+    dod''4
+  }
+  \new Voice \with { autoBeaming = ##f } {
+    \voiceTwo la' la' |
+    sol' sol' la' |
+    sib'4. sib'8 la'4 |
+    la' la'4. sol'8 |
+    la'4
+  }
+>> \oneVoice dod'' dod'' |
 re''4. mi''8 fad''4 |
-sol''4. << { \voiceOne fad''8 sol'' [ fa'' ]|
-             mi'' [ re'' ] dod''4. re''8 |
-             re''4 }
-           \new Voice \with { autoBeaming = ##f } {
-             \voiceTwo la'8 sib'[ la'] |
-             sol'[ fa'] mi'4. la'8 |
-             fad'4 } >> \oneVoice re''8 do'' re'' la' |
+sol''4. <<
+  {
+    \voiceOne fad''8 sol'' [ fa'' ]|
+    mi'' [ re'' ] dod''4. re''8 |
+    re''4
+  }
+  \new Voice \with { autoBeaming = ##f } {
+    \voiceTwo la'8 sib'[ la'] |
+    sol'[ fa'] mi'4. la'8 |
+    fad'4
+  }
+>> \oneVoice re''8 do'' re'' la' |
 sib'4 do''8 [ sib' ] la' [ sol' ]|
 fad'4. mi'8 fad'4 |
 sol' mib''8 [ re'' ] do'' [ sib' ]|

@@ -45,30 +45,42 @@ la4 r la''16 sol'' fa'' mib'' re'' do'' sib' la' |
 sib'2 ~ sib'8. la'16 sol' fa' mi' re' |
 sol'4 r16 sol' la' sib' mi'4. mi'16 fa' |
 \appoggiatura mi'8 re'2 r |
-%{%}<< { sol''1  | la''  ~|
-la''  | sol''  ~|
-sol''  ~| sol''  ~|
-sol''  ~| sol''  ~| fad''2  } 
-\\ { sib'1 | do'' ~|
-     do'' | sib' ~|
-     sib' ~| sib' ~|
-     sib' ~| la' ~|
-     la'2 } >> r |
+%{%}<<
+  {
+    sol''1  | la''  ~|
+    la''  | sol''  ~|
+    sol''  ~| sol''  ~|
+    sol''  ~| sol''  ~| fad''2
+  }
+  \\ {
+    sib'1 | do'' ~|
+    do'' | sib' ~|
+    sib' ~| sib' ~|
+    sib' ~| la' ~|
+    la'2
+  }
+>> r |
 r1 |
-%{%}<< { sol'' ~| sol'' |
-     lab''2 sol'' ~| sol''1 ~|
-     sol'' | fa''1. ~|
-     fa''1 ~ fa''4 mib'' ~| mib''1 |
-     re'' | sib'' ~|
-     sib''2 la'' ~| la'' fad'' |
-     sol''1 | fad''2 }
-\\ { si'1 | do'' |
-     re'' | do'' ~|
-     do'' ~| do''1. |
-     sib'1 ~ sib'4 r | fa'1 ~|
-     fa' | sib' ~|
-     sib'2 do'' ~| do''1 |
-     sib'2 ( mib'' )| la' } >> re''4.-"doux" re''8 |
+%{%}<<
+  {
+    sol'' ~| sol'' |
+    lab''2 sol'' ~| sol''1 ~|
+    sol'' | fa''1. ~|
+    fa''1 ~ fa''4 mib'' ~| mib''1 |
+    re'' | sib'' ~|
+    sib''2 la'' ~| la'' fad'' |
+    sol''1 | fad''2
+  }
+  \\ {
+    si'1 | do'' |
+    re'' | do'' ~|
+    do'' ~| do''1. |
+    sib'1 ~ sib'4 r | fa'1 ~|
+    fa' | sib' ~|
+    sib'2 do'' ~| do''1 |
+    sib'2 ( mib'' )| la'
+  }
+>> re''4.-"doux" re''8 |
 sol''2 sol''4. do''8 |
 \appoggiatura do'' re''2 r |
 r sib'4. sib'8 |

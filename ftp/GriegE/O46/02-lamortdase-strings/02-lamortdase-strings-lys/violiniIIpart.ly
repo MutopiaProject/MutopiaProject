@@ -6,7 +6,7 @@
 \include "violiniII.ly"
 
 \score {
-  << 
+  <<
     \new Staff = violiniII \with {
       midiInstrument = #"violin"
       instrumentName = \markup {
@@ -16,6 +16,6 @@
     }
     \partcombine \violinitwoI \violinitwoII
   >>
-\include "paper.ly"
-\include "midi.ly"
+  \include "paper.ly"
+  \include "midi.ly"
 }

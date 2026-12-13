@@ -2,18 +2,18 @@
 
 ignoreClash = \once\override NoteColumn #'ignore-collision = ##t
 
-graceSchleifer = 
+graceSchleifer =
 #(define-music-function (parser location note) (ly:music?)
-  (make-music 'SequentialMusic
-   'elements (list #{
-              \once \override Voice.NoteHead #'stencil = #ly:text-interface::print
-              \once \override Voice.NoteHead #'X-extent = #'(-2 . -0)
-              \once \override Voice.NoteHead #'text =
-              #(markup #:large #:halign 0.4 #:raise 0.0 #:combine #:halign 1.1 #:musicglyph "scripts.prall"
-              #:rotate 120 #:normalsize #:raise 2.4 #:musicglyph "flags.u3")
-              \once \override Flag #'style = #'no-flag 
-              \once \override Voice.Stem #'stencil = ##f #}
-              note)))
+   (make-music 'SequentialMusic
+               'elements (list #{
+                 \once \override Voice.NoteHead #'stencil = #ly:text-interface::print
+                 \once \override Voice.NoteHead #'X-extent = #'(-2 . -0)
+                 \once \override Voice.NoteHead #'text =
+                 #(markup #:large #:halign 0.4 #:raise 0.0 #:combine #:halign 1.1 #:musicglyph "scripts.prall"
+                          #:rotate 120 #:normalsize #:raise 2.4 #:musicglyph "flags.u3")
+                 \once \override Flag #'style = #'no-flag
+                 \once \override Voice.Stem #'stencil = ##f #}
+                               note)))
 
 TIn =  \shape #'((0.8 . 0.0)(0.0 . 0.0)(0.0 . 0.0)(-0.8 . 0.0)) Tie
 TIna =  \shape #'((0.8 . 0.0)(0.0 . 0.0)(0.0 . 0.0)(0.0 . 0.0)) Tie

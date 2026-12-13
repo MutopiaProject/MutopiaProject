@@ -22,12 +22,14 @@
     scene = "SCENA IX."
     scenedescr = \markup \center-align {
       \line { Camera nel Serraglio. }
-      \line { \smallCaps Tolomeo circondato dalla sue favorite, 
-              e \smallCaps Cornelia frà loro, e poi \smallCaps Sesto. }
+      \line {
+        \smallCaps Tolomeo circondato dalla sue favorite,
+        e \smallCaps Cornelia frà loro, e poi \smallCaps Sesto.
+      }
     }
-    breakbefore = #(break-before?) 
+    breakbefore = #(break-before?)
   }
-  \layout { 
+  \layout {
     \context { \RemoveEmptyStaffContext }
     #(define tweak-key (*current-piece*))
   }

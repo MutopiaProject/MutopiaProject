@@ -20,17 +20,17 @@
       \context Voice = "marks" \markings
       \removeWithTag #'four-hands \context Voice = "one" \voiceI
       \removeWithTag #'four-hands \context Voice = "two" \voiceII
-    >>  
+    >>
 
     \new Staff = "down" <<
       \clef bass
       \removeWithTag #'four-hands \context Voice = "three" \voiceIII
       \removeWithTag #'four-hands \context Voice = "four" \voiceIV
-    >>  
+    >>
   >>
- 
+
   \layout {}
- 
+
   \midi {
     \context {
       \Score

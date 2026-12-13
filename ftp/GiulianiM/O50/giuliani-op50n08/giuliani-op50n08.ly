@@ -13,8 +13,8 @@
   license           = "CC-BY-4.0"
   maintainer        = "Stephen Rhen"
   maintainerEmail   = "srhen@verizon.net"
- footer = "Mutopia-2008/03/05-1336"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
+  footer = "Mutopia-2008/03/05-1336"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
 }
 
 
@@ -25,25 +25,25 @@ saprano = \relative c'' {
   b4 g8 r4 b8
   a4 d8 d4 d8
   b4. r4 b8
-%5
+  %5
   c4 a8 r4 a8
   b4 g8 r4 b8
   a4 d8 d4 d8
   g,4. r4 g'8
   e4 c8 r4 e8
-%10
+  %10
   d4. b4 g'8
   e4 c8 g'4 e8
   d4. r4 b8
   c4 a8 r4 a8
   b4 g8 r4 b8
-%15
+  %15
   a4 d8 d4 d8
   b4. r4 b8
   c4 a8 r4 a8
   b4 g8 r4 b8
   a4 d8 d4 d8
-%20
+  %20
   <g, b>4. <a c>
   <g b>4. <a c>
   <g b>4. r
@@ -55,31 +55,31 @@ bass = \relative g {
   g,8 b d g, b d
   fis,8 a d fis, a d
   g,8 b d g, b d
-%5
+  %5
   fis,8 a d fis, a d
   g,8 b d g, b d
   fis,8 a d fis, a d
   g,8 b d g, b d
   c8 e g c, e g
-%10
+  %10
   b,8 d g b, d g
   c,8 e g c, e g
   b,8 d g g, b d
   fis,8 a d fis, a d
   g,8 b d g, b d
-%15
+  %15
   fis,8 a d fis, a d
   g,8 b d g, b d
   fis,8 a d fis, a d
   g,8 b d g, b d
   fis,8 a d fis, a d
-%20
+  %20
   g,8 b d fis, a d
   g,8 b d fis, a d
   <g, b d>4. r
 }
-  
-  
+
+
 \score {
   {
     \key g \major
@@ -104,5 +104,4 @@ bass = \relative g {
       tempoWholesPerMinute = #(ly:make-moment 132 4)
     }
   }
-}  
-  
+}

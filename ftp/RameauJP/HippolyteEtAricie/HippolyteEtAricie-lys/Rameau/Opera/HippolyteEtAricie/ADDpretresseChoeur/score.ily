@@ -1,14 +1,22 @@
 \score {
   <<
     \new StaffGroup <<
-      \new Staff << \instrumentName \markup { Violons I }
-                   \global \includeNotes "dessus1" >>
-      \new Staff << \instrumentName \markup { Violons II }
-                   \global \includeNotes "dessus2" >>
-      \new Staff << \instrumentName \markup Haute-contres
-                    \global \includeNotes "haute-contre" >>
-      \new Staff << \instrumentName \markup Tailles
-                    \global \includeNotes "taille" >>
+      \new Staff <<
+        \instrumentName \markup { Violons I }
+        \global \includeNotes "dessus1"
+      >>
+      \new Staff <<
+        \instrumentName \markup { Violons II }
+        \global \includeNotes "dessus2"
+      >>
+      \new Staff <<
+        \instrumentName \markup Haute-contres
+        \global \includeNotes "haute-contre"
+      >>
+      \new Staff <<
+        \instrumentName \markup Tailles
+        \global \includeNotes "taille"
+      >>
     >>
     \new ChoirStaff <<
       \new Staff \withLyrics <<
@@ -30,10 +38,14 @@
       >> \includeLyrics "paroles-basse"
     >>
     \new StaffGroup <<
-      \new Staff << \instrumentName \markup Basses
-                    \global \includeNotes "basse" >>
-      \new Staff << \instrumentName \markup Contre-basse
-                    \global \includeNotes "contre-basse" >>
+      \new Staff <<
+        \instrumentName \markup Basses
+        \global \includeNotes "basse"
+      >>
+      \new Staff <<
+        \instrumentName \markup Contre-basse
+        \global \includeNotes "contre-basse"
+      >>
     >>
   >>
   \layout { indent = \largeindent }

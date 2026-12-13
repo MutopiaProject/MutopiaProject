@@ -22,45 +22,45 @@ instrument = "Orchestra"
 
 
 legniGroup =  \context StaffGroup = legni_group <<
-	\flautiStaff
-	\oboiStaff
-	\clarinettiStaff
-	\fagottiStaff
+  \flautiStaff
+  \oboiStaff
+  \clarinettiStaff
+  \fagottiStaff
 >>
 
 ottoniGroup =  \context StaffGroup = otonni_group <<
-	\corniStaff
-	\trombeStaff
+  \corniStaff
+  \trombeStaff
 >>
 
 timpaniGroup =  \context StaffGroup = timpani_group <<
-	\override StaffGroup.SystemStartBracket #'collapse-height = #1
-	\timpaniStaff
+  \override StaffGroup.SystemStartBracket #'collapse-height = #1
+  \timpaniStaff
 >>
 
 violiniGroup =  \context GrandStaff = violini_group <<
-	\violinoIStaff
-	\violinoIIStaff
+  \violinoIStaff
+  \violinoIIStaff
 >>
 
 archiGroup =  \context StaffGroup = archi_group <<
-	\violiniGroup
-	\violeGroup
-	\bassiGroup
+  \violiniGroup
+  \violeGroup
+  \bassiGroup
 >>
 
 
 \include "coriolan-paper.ly"
 \score{
-	<<
-		\legniGroup
-		\ottoniGroup
-		\timpaniGroup
-		\archiGroup
-	>>
-	\header{
-		instrument = ""
-	}
-	\layout {}
-	\include "coriolan-midi.ly"
+  <<
+    \legniGroup
+    \ottoniGroup
+    \timpaniGroup
+    \archiGroup
+  >>
+  \header{
+    instrument = ""
+  }
+  \layout {}
+  \include "coriolan-midi.ly"
 }

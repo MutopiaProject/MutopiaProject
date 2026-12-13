@@ -1,14 +1,15 @@
 
 \score {
   \new StaffGroupNoBar <<
-    \newStaffWithLyrics << \scoreInit
-                           \global \basDessus \includeNotes #"bas-dessus" 
-                         >> \includeLyrics #"paroles"
+    \newStaffWithLyrics <<
+      \scoreInit
+      \global \basDessus \includeNotes #"bas-dessus"
+    >> \includeLyrics #"paroles"
     \newStaff << \global \basse \includeNotes #"basse" >>
   >>
   \header {
     titre = "Chansons contre les jaloux"
-    petitTitre = \markup { 
+    petitTitre = \markup {
       chantée par M \translate #'(-0.5 . 0.5) \tiny elle Hylaire,
       suivante des coquettes
     }

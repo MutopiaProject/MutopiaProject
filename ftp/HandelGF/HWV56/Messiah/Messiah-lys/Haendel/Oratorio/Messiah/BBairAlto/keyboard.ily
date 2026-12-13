@@ -45,8 +45,10 @@
       <lab' fa' re'>4 <sol' mib' sol> r2 |
       R1 |\allowPageTurn
       r4 r8 <sib' sol'>\f << { mib''4 fa'' } \\ { sol'8 sib' <mib'' do''> <re'' sib'> } >> |
-      <sol'' mib'' sib'> <fa'' re'' sib'> r <sol'' re''> << { lab'' sol''16 fa'' sol''8 mib'' }
-                                                            \\ { mib'' <re'' sib'> sib' do'' } >> |
+      <sol'' mib'' sib'> <fa'' re'' sib'> r <sol'' re''> <<
+        { lab'' sol''16 fa'' sol''8 mib'' }
+        \\ { mib'' <re'' sib'> sib' do'' }
+      >> |
       <re'' fa' sib'> <mib'' sol' sib'> r <mib'' do'' mib'> <reb'' sib' sol'> <do'' lab' mib'> r <reb'' sib' sol'> |
       <do'' lab' mib'> <sib' sol' sib> r <sib' sol' sib> <lab' fa' re'> <sol' mib' sib> r <lab' fa' re'> |
       <sol' mib'> <fa' re'> r8 sib''8 solb''([ re'' mib'']) <sib' re' fa'> |
@@ -71,7 +73,7 @@
         <re'' sib' sol'> <re'' la' re'> <do'' sol'> <sib' sol' re'> |
       }
       <la' sol' mi'>4 r r2 |
-      r4 <fad'' re'' la'> <sol'' re'' sib'> r 
+      r4 <fad'' re'' la'> <sol'' re'' sib'> r
     }
   >>
   \new Staff <<
@@ -140,7 +142,8 @@
         lab lab lab lab lab lab lab lab mib mib mib mib mib mib mib mib |
         mib mib mib mib mib mib mib mib re re re re re re re re |
         do do do do do' do' do' do' sib sib sib sib fad fad fad fad |
-        sol sol sol sol fa fa fa fa mib mib mib mib re re re re | }
+        sol sol sol sol fa fa fa fa mib mib mib mib re re re re |
+      }
       dod4 r r2 |
       r4 re sol, r |
 

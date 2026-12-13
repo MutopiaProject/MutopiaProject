@@ -19,4 +19,4 @@ sol4 sol,4 do2 ~|
 do4 re4 mib4 do4 |
 re4 do4 sib,2 |
 do8 re8 mib8 do8 re4 re,4 |
-sol,2. 
+sol,2.

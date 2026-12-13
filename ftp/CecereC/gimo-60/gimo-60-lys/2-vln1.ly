@@ -10,8 +10,8 @@ IIVlnI =  \relative c'' {
 
   % end beams on quarters by default
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (2 2 2 2))
-  )))
+                                           ((1 . 8) . (2 2 2 2))
+                                           )))
 
   \IISharedA
   \IISharedB
@@ -20,7 +20,7 @@ IIVlnI =  \relative c'' {
   %7 page 15
   r8  e[ gis b]  a[ a, a a] |
   gis gis gis a b b fis' fis |
-   e[ gis b gis]  e[ e e fis] |
+  e[ gis b gis]  e[ e e fis] |
   r  dis![ dis dis]  dis[ dis dis dis] |
   %11 page 16
   dis dis dis ais'

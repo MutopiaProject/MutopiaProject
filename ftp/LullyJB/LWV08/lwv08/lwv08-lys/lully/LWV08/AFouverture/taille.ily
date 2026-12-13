@@ -45,4 +45,4 @@ fa'2 re'4 |
 sol'2 mi'4 |
 la'1 |
 sol'4 do''4 la'2 |
-sol'1 
+sol'1

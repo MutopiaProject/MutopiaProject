@@ -88,7 +88,7 @@
 \markuplines {
   \personnage Lyciscas
   \didascalie { en s'éveillant. }
-  \texte { 
+  \texte {
     Par la morbleu vous êtes de grands braillards vous autres, et vous
     avez la gueule ouverte de bon matin ?
   }
@@ -123,7 +123,7 @@
 }
 \pieceTocTitle "Entrée de valets de chiens endormis"
 \includeScore "BAFentree"
-\pieceTocAndTitle \markup \center-align { 
+\pieceTocAndTitle \markup \center-align {
   \line { DEUXIÈME AIR DES VALETS DE CHIENS }
   \line { ET DES CHASSEURS AVEC DES CORS DE CHASSE }
 }  \markup { Deuxième air des valets de chiens et des chasseurs }

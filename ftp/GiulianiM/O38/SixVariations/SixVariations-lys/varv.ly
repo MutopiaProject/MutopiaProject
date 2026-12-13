@@ -13,7 +13,7 @@ upperVoice = \relative c' {
     fis,16 fis'\p d, d' a, a' d, d' fis, fis' d, d' b b' a, a' |
     gis,\f gis' e, e' d d' b, b' gis, gis' e, e' d, d' b,\> b' |
     a,16 a'\p cis, cis' e, e' gis, gis' a4
-    
+
   }
   \repeat volta 2 {
     r8\sf cis,,16 cis'|
@@ -22,7 +22,7 @@ upperVoice = \relative c' {
     d,16 d'\! ais, ais' b, b' e,, e' f, f' fis, fis' g, g' gis, gis' |
     \barNumberCheck #12
     a,16 \once\override DynamicTextSpanner #'style = #'none
-       a'\cresc b, b' cis, cis' d, d' dis, dis' e, e' d, d' b,\sf\> b' |
+    a'\cresc b, b' cis, cis' d, d' dis, dis' e, e' d, d' b,\sf\> b' |
     e,16 e'\p cis, cis' a, a' cis, cis' e, e' cis, cis' e, e' a,\sf\> a' |
     fis,16 fis'\p d, d' a, a' d, d' fis, fis' d, d' b b' a, a' |
     gis,16\f gis' e, e' d d' b, b' gis, gis' e, e' d, d' b, b' |
@@ -67,23 +67,23 @@ lowerVoice = \relative c' {
     <<
       \new Staff = "Guitar"
       <<
-	\set Staff.midiInstrument = #"acoustic guitar (nylon)"
-	\clef "treble_8"
-	\key a \major \numericTimeSignature
-	\mergeDifferentlyHeadedOn
-	\mergeDifferentlyDottedOn
-	\set Timing.beamExceptions = #'()
-	\context Voice = "upperVoice" \upperVoice
-	\context Voice = "lowerVoice" \lowerVoice
+        \set Staff.midiInstrument = #"acoustic guitar (nylon)"
+        \clef "treble_8"
+        \key a \major \numericTimeSignature
+        \mergeDifferentlyHeadedOn
+        \mergeDifferentlyDottedOn
+        \set Timing.beamExceptions = #'()
+        \context Voice = "upperVoice" \upperVoice
+        \context Voice = "lowerVoice" \lowerVoice
       >>
-%{
+      %{
       \new TabStaff = "guitar tab"
       <<
 	\clef moderntab
 	\context TabVoice = "upperVoice" \upperVoice
 	\context TabVoice = "lowerVoice" \lowerVoice
       >>
-%}
+      %}
     >>
     \layout {
       % remove string numberings since we have developed a tablature
@@ -92,12 +92,12 @@ lowerVoice = \relative c' {
     \midi {
       % don't double up if using tabs
       \context {
-	\TabStaff
-	\remove "Staff_performer"
+        \TabStaff
+        \remove "Staff_performer"
       }
       \context {
-	\Score
-	tempoWholesPerMinute = #(ly:make-moment 100 4)
+        \Score
+        tempoWholesPerMinute = #(ly:make-moment 100 4)
       }
     }
   }

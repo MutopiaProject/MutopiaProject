@@ -43,8 +43,10 @@
       <re'' sib' fa''>8 <sib'' sol''> <la'' do'' fa''>4 |
       <sib'' re'' fa''>16 mib'' re'' mib'' <sib' fa''> <do'' fa''> <sib' sol''> <do'' la''>
       <sib'' re''> mib'' re'' mib'' fa'' fa'' sol'' la'' |
-      << { sib''8 fa'' fa''4 fa''8 mib''16 re'' do''4-\trill } \\
-         { re''16 mib'' re'' do'' sib' do'' sib' do'' <la' do''>8 sib' sib' <la' fa'> } >> |
+      <<
+        { sib''8 fa'' fa''4 fa''8 mib''16 re'' do''4-\trill } \\
+        { re''16 mib'' re'' do'' sib' do'' sib' do'' <la' do''>8 sib' sib' <la' fa'> }
+      >> |
       <sib' fa' re'>4 r r2 |
     }
   >>

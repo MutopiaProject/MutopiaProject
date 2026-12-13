@@ -8,7 +8,7 @@ instrument = "Bassoon"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\fagottiStaff
-	\layout{}
-	\include "coriolan-midi.ly"
+  \fagottiStaff
+  \layout{}
+  \include "coriolan-midi.ly"
 }

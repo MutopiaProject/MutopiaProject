@@ -18,13 +18,13 @@
 #(set-global-staff-size 28)
 
 \paper {
-    top-margin = 8\mm                              %-minimum top-margin: 8mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #20      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
-%    ragged-bottom = ##f
-%    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum top-margin: 8mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #20      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.basic-distance = #12       %-pads music from copyright block
+  %    ragged-bottom = ##f
+  %    ragged-last-bottom = ##f
 }
 
 %---------------------------------------------------------------------
@@ -32,39 +32,39 @@
 %--FOR:q usage and possible values for header variables.
 %---------------------------------------------------------------------
 \header {
-    title = "Spanish Fandango"
-    subtitle = "As published by J. Church & Co. 1882"
-    composer = "H. Worrall, Arr. by J.T.R."
-    opus = ""
-    piece = "Open G tuning"
-    %piece = "Left-aligned header"
-    date = "1882"
-    style = "Classical"
-    source = "J. Church & Co. version, 1882"
+  title = "Spanish Fandango"
+  subtitle = "As published by J. Church & Co. 1882"
+  composer = "H. Worrall, Arr. by J.T.R."
+  opus = ""
+  piece = "Open G tuning"
+  %piece = "Left-aligned header"
+  date = "1882"
+  style = "Classical"
+  source = "J. Church & Co. version, 1882"
 
-    maintainer = "David McNamara"
-    maintainerEmail = "mapadofu@github"
-    license = "CC0-1.0"
+  maintainer = "David McNamara"
+  maintainerEmail = "mapadofu@github"
+  license = "CC0-1.0"
 
-    %mutopiatitle = ""  % default to plain title
-    %mutopiaopus = "Op.0" % default to plain opus 
-    mutopiacomposer = "WorrallH"
-    %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument
-    %--Multiple instruments are separated by a comma
-    mutopiainstrument = "Guitar"
+  %mutopiatitle = ""  % default to plain title
+  %mutopiaopus = "Op.0" % default to plain opus
+  mutopiacomposer = "WorrallH"
+  %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument
+  %--Multiple instruments are separated by a comma
+  mutopiainstrument = "Guitar"
 
-    % Footer, tagline, and copyright blocks are included here for reference
-    % and spacing purposes only.  There's no need to change these.
-    % These blocks will be overridden by Mutopia during the publishing process.
- footer = "Mutopia-2015/07/23-2036"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  % Footer, tagline, and copyright blocks are included here for reference
+  % and spacing purposes only.  There's no need to change these.
+  % These blocks will be overridden by Mutopia during the publishing process.
+  footer = "Mutopia-2015/07/23-2036"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %--------Definitions
 global = {
   \key g \major
-  \time 6/8 
+  \time 6/8
 }
 
 
@@ -87,24 +87,24 @@ bbarre =
                  (cons (make-music 'TextSpanEvent 'span-direction 1)
                        (ly:music-property last-element 'articulations))))))
    #{
-       \once \override TextSpanner.font-size = #-2
-       \once \override TextSpanner.font-shape = #'upright
-       \once \override TextSpanner.staff-padding = #3
-       \once \override TextSpanner.style = #'line
-       \once \override TextSpanner.to-barline = ##f
-       \once \override TextSpanner.bound-details =
-            #`((left
-                (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . -2))
-               (right
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . 2)))
-%% uncomment this line for make full barred
-       \once  \override TextSpanner.bound-details.left.text =  \markup { #str }
-       $music
+     \once \override TextSpanner.font-size = #-2
+     \once \override TextSpanner.font-shape = #'upright
+     \once \override TextSpanner.staff-padding = #3
+     \once \override TextSpanner.style = #'line
+     \once \override TextSpanner.to-barline = ##f
+     \once \override TextSpanner.bound-details =
+     #`((left
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . -2))
+        (right
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . 2)))
+     %% uncomment this line for make full barred
+     \once  \override TextSpanner.bound-details.left.text =  \markup { #str }
+     $music
    #})
 
 %% %%%%%%%  Cut here ----- End 'bbarred.ly'
@@ -123,31 +123,31 @@ bannote =
                  (cons (make-music 'TextSpanEvent 'span-direction 1)
                        (ly:music-property last-element 'articulations))))))
    #{
-       \once \override TextSpanner.font-size = #-2
-       \once \override TextSpanner.font-shape = #'upright
-       \once \override TextSpanner.staff-padding = #3
-       \once \override TextSpanner.style = #'none
-       \once \override TextSpanner.to-barline = ##f
-       \once \override TextSpanner.bound-details =
-            #`((left
-                (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . -2))
-               (right
-                (Y . 0)
-                (padding . 0.25)
-                (attach-dir . 2)))
-%% uncomment this line for make full barred
-       \once  \override TextSpanner.bound-details.left.text =  \markup { #str }
-       $music
+     \once \override TextSpanner.font-size = #-2
+     \once \override TextSpanner.font-shape = #'upright
+     \once \override TextSpanner.staff-padding = #3
+     \once \override TextSpanner.style = #'none
+     \once \override TextSpanner.to-barline = ##f
+     \once \override TextSpanner.bound-details =
+     #`((left
+         (text . ,#{ \markup { \draw-line #'( 0 . -.5) } #})
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . -2))
+        (right
+         (Y . 0)
+         (padding . 0.25)
+         (attach-dir . 2)))
+     %% uncomment this line for make full barred
+     \once  \override TextSpanner.bound-details.left.text =  \markup { #str }
+     $music
    #})
 
 
 %% Syntaxe: \bbarre #"text" { notes } - text = any number of box
 
 
-% tune is a set of 8 bar sections; 
+% tune is a set of 8 bar sections;
 % break after each one (or set to empty to avoid breaks)
 endSection={ }
 
@@ -163,14 +163,16 @@ aOne={
   \repeat unfold 2 {
     \relative c''' {
       b4. a4. |
-      g4. d4. | 
+      g4. d4. |
       d4. d4. |
-    }    
+    }
   }
   \alternative{
     { d''4. d''4. | }
-    { \once \override NoteColumn #'ignore-collision = ##t 
-      g8 g' b' <g' b' g''>4. | }
+    {
+      \once \override NoteColumn #'ignore-collision = ##t
+      g8 g' b' <g' b' g''>4. |
+    }
 
   }
 }
@@ -182,13 +184,13 @@ bMarks={
 }
 aTwo= {
   \repeat unfold 2 {
-    g8 g' b'   d' g' b'  | 
+    g8 g' b'   d' g' b'  |
     g8 g' b'   g8 g' b'  |
     d' a' c''  d' a' c'' |
   }
   \alternative{
     {g8 g' b'   g8 g' b'  | }
-    { g4. g4. \bar "||" }  
+    { g4. g4. \bar "||" }
   }
 }
 
@@ -204,7 +206,7 @@ bOne={
     b4. d,4. |
     d4. d4. |
   }
-  g16 g' b' d'' e'' d'' <g g' b' g''>4. 
+  g16 g' b' d'' e'' d'' <g g' b' g''>4.
 }
 
 bTwo={
@@ -237,10 +239,10 @@ cOne={
   a''4. a''4. |
   d''4.  d''4. |
 
-  fis''4. fis''4. 
+  fis''4. fis''4.
   g''4. g''4. |
   a''4. a''4. |
-  g16 g' b' d'' e'' d'' <g g' b' g''>4. 
+  g16 g' b' d'' e'' d'' <g g' b' g''>4.
 }
 
 cTwo={
@@ -290,7 +292,7 @@ eOne={
   \repeat unfold 2 {
     r8 <g' b' d''> <g' b' d''> r8 <g' b' d''> <g' b' d''>
     r8 <g' b' d''> <g' b' d''> r8 <g' b' d''> <g' b' d''>
-    r8 <a' c'' d''> <a' c'' d''> r8 <a' c'' d''> <a' c'' d''> 
+    r8 <a' c'' d''> <a' c'' d''> r8 <a' c'' d''> <a' c'' d''>
   }
   \alternative{
     { r8 <g' b' d''> <g' b' d''> r8 <g' b' d''> <g' b' d''>}
@@ -298,15 +300,15 @@ eOne={
   }
 }
 eTwo={
-    g'4. fis' |
-    e'4. d'   |
-    d'4. d'   |
-    g4.  g    |
-    
-    g'4. a' |
-    b'4. d' |
-    d'4. d'   |
-    g4.  g    \bar "||"
+  g'4. fis' |
+  e'4. d'   |
+  d'4. d'   |
+  g4.  g    |
+
+  g'4. a' |
+  b'4. d' |
+  d'4. d'   |
+  g4.  g    \bar "||"
 
 }
 
@@ -354,10 +356,10 @@ gOne={
   r16 g' b' g'' r16 g' b' d'' |
   r8 <a' c'' d''> r8 <a' c'' d''>  |
   r16 g' b' d'' r8 <g' b' d''> |
-  
+
   r16 g' b' b'' r16 g' b' a''  |
   r16 g' b' g'' r8 <g' b' d''> |
-  r16 a' c'' d'' r16 a' c'' d''  | 
+  r16 a' c'' d'' r16 a' c'' d''  |
   r8 <g' b' g''> < g' b' g''>4  \bar "||"
 }
 
@@ -399,7 +401,7 @@ hTwo={
   }
   \alternative{
     { g4  g | }
-    { g4  r \bar "||"} 
+    { g4  r \bar "||"}
   }
 }
 
@@ -445,7 +447,7 @@ iTwo={
 \score {
   <<
     \new Dynamics {
-      \time 6/8 
+      \time 6/8
       \aMarks \bMarks \cMarks \dMarks \eMarks \fMarks
       \time 2/4
       \gMarks \hMarks \iMarks
@@ -454,24 +456,28 @@ iTwo={
       \key g \major
       \time 6/8
       <<
-        \new Voice { \voiceOne 
+        \new Voice {
+          \voiceOne
           \aOne \bOne \cOne \dOne \eOne \fOne
         }
-        \new Voice { \voiceTwo 
-          \aTwo \bTwo \cTwo \dTwo \eTwo \fTwo 
+        \new Voice {
+          \voiceTwo
+          \aTwo \bTwo \cTwo \dTwo \eTwo \fTwo
         }
       >>
       \time 2/4
       <<
-        \new Voice { \voiceOne 
+        \new Voice {
+          \voiceOne
           \gOne \hOne \iOne
         }
-        \new Voice { \voiceTwo
+        \new Voice {
+          \voiceTwo
           \gTwo \hTwo \iTwo
         }
       >> % end 2/4 section
     } %end staff
   >>
-   \layout{ }
-    \midi  { \tempo 4 = 70 }
+  \layout{ }
+  \midi  { \tempo 4 = 70 }
 }

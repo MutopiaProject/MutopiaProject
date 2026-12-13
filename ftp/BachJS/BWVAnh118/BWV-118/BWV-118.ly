@@ -15,14 +15,14 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
- footer = "Mutopia-2007/07/30-1014"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2007/07/30-1014"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 upper = \relative c''
 {
-  \clef treble 
+  \clef treble
   \key bf \major
   \time 3/4
 
@@ -44,7 +44,7 @@ upper = \relative c''
     }
 
     {
-      c2.                     	    | % 9 
+      c2.                     	    | % 9
     }
   }
 
@@ -60,7 +60,7 @@ upper = \relative c''
     f2.                             | % 17
     f4 bf bf16( c d8)               | % 18
     f,4 c' c16( d ef8)              | % 19
-    d8 f ef d c bf                  | % 20 
+    d8 f ef d c bf                  | % 20
     a4 g8 a f4                      | % 21
     bf4 bf a                        | % 22
     g4 f8 ef d4                     | % 23
@@ -88,12 +88,12 @@ lower = \relative f
   \clef bass
   \key bf \major
   \time 3/4
-  
+
   \repeat volta 2
   {
     bf,8 c d c d bf    | % 1
     c bf c f, bf4      | % 2
-    ef,8 g' f ef d c   | % 3 
+    ef,8 g' f ef d c   | % 3
     f8 c ef d c bf     | % 4
     a8 c bf a g f      | % 5
     bf4 c d            | % 6
@@ -146,27 +146,27 @@ lower = \relative f
   \mark \markup { \musicglyph #"scripts.dfermata" }
 }
 
-\score 
+\score
 {
   \new PianoStaff
   <<
     \new Staff = upper \upper
     \new Staff = lower \lower
   >>
-  
+
   \layout
   {
-    \context 
+    \context
     {
       \Score
       \remove "Mark_engraver"
     }
-    \context 
+    \context
     {
       \Staff
       \consists "Mark_engraver"
     }
-  } 
+  }
 
   \midi   { }
 }

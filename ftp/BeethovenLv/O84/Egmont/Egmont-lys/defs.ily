@@ -3,7 +3,7 @@
 %---Definitions
 
 softPageBreak = {
- %\allowPageTurn 
+  %\allowPageTurn
 }
 
 hardPageBreak = {

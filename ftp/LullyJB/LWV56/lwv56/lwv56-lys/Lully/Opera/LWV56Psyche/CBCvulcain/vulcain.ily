@@ -65,4 +65,3 @@ si4 sol4 do'4 |
 do'4 re'8 [ do'8 ] re'8 [ si8 ]|
 do'2 r4 |
 R2.*7 |
-

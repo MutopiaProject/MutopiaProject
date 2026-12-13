@@ -14,9 +14,9 @@
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "Score found at http://imslp.org/wiki/Allegro_in_G_major_(Aguado,_Dionisio) on 2016-07-16 and verified by Devin Ulibarri (devin at devinulibarri.com)"
 
- footer = "Mutopia-2016/07/19-2090"
- copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
- tagline = ##f
+  footer = "Mutopia-2016/07/19-2090"
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  tagline = ##f
 }
 
 \paper {
@@ -80,7 +80,7 @@ upperVoice = \relative c' {
   fis8 \slashedGrace{g8} fis16 e fis8[ \slashedGrace{<a, fis'>8} <c a'>8] |
   <b g'>4 r^\markup{\italic "Fine."} |
   \bar "||" \key c \major
-  
+
   \override TextSpanner.bound-details.left.text = \markup{\small\upright\smallCaps "IV "}
   g'8.\startTextSpan a16 g4~ |
   g8\stopTextSpan\noBeam c16 b \tuplet 3/2 { d8 c a } |
@@ -154,10 +154,14 @@ lowerVoice = \relative c' {
   c4 r |
   r4 r8 gis, |
   a8 b c cis |
-  << { \voiceTwo d4 g, |
-       c4. r8 | }
-     \\ { \voiceThree\stemUp s4 f8 g | e8 g e4 } >> |
-  
+  <<
+    {
+      \voiceTwo d4 g, |
+      c4. r8 |
+    }
+    \\ { \voiceThree\stemUp s4 f8 g | e8 g e4 }
+  >> |
+
   <c' e>4. <b f'>8 |
   <c e>8 r8 r4 |
   <c e>4. b8 |
@@ -166,14 +170,15 @@ lowerVoice = \relative c' {
   a8 b c cis |
   <<
     { \voiceTwo d4 g, | c4. r8_\markup{\italic "D.C."} } \\
-    { \voiceThree s4 f8 g | e8 g e4 } >> |
+    { \voiceThree s4 f8 g | e8 g e4 }
+  >> |
 }
 
 \score {
   <<
     \new Staff = "Guitar" \with {
       midiInstrument = #"acoustic guitar (nylon)"
-%      \override StringNumber #'stencil = ##f
+      %      \override StringNumber #'stencil = ##f
     } <<
       \global
       \clef "treble_8"
@@ -181,7 +186,7 @@ lowerVoice = \relative c' {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     % tabs are not completely developed
     \new TabStaff = "Guitar tabs" \with {
       restrainOpenStrings = ##t
@@ -191,7 +196,7 @@ lowerVoice = \relative c' {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

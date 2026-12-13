@@ -128,4 +128,3 @@ oboesMvtII = \relative c''
   <cis e>8 <cis e> <cis e> << d4 \\ d >> r8 |
   <fis a,>8 <fis a,> <fis a,> <fis a,>4 r8 |
 }
-

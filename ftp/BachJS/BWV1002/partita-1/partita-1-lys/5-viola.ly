@@ -22,7 +22,7 @@ vViolaScripts =  {
 }
 
 vViolaStaff =  \context Staff <<
-   \transpose c' f \vStaff
+  \transpose c' f \vStaff
   \vViolaGlobal
   \vViolaScripts
 >>
@@ -30,10 +30,10 @@ vViolaStaff =  \context Staff <<
 \score {
   \vViolaStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 55
-    }
+  }
 
 
   \header {
@@ -41,4 +41,3 @@ vViolaStaff =  \context Staff <<
     opus = ""
   }
 }
-

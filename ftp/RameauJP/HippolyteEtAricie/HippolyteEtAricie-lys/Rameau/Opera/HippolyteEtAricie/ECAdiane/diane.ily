@@ -34,4 +34,4 @@ la'2 r8 do'' |
 do''4. do''8 do'' do'' |
 sol'4 r si'^\markup \italic { à Aricie } |
 fad' fad'8 r r sol'16 la' |
-re'2 \custosNote re''4 
+re'2 \custosNote re''4

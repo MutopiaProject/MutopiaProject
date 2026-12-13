@@ -18,4 +18,4 @@ re''2.  |
 sib''4. la''8 sol''8 fa''8  |
 mi''4.  -\prall do''8 fa''4 ~ |
 fa''8 sol''8 sol''4.  -\prall fa''8  |
-fa''2 
+fa''2

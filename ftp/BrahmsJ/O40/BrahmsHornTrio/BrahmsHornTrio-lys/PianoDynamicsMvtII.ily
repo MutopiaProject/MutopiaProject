@@ -158,4 +158,3 @@ pianoPedalsMvtII =
   s2.*44 |
   %Scherzo D.C. sin'al Fine
 }
-

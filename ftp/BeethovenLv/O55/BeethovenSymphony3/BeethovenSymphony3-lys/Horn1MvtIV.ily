@@ -168,9 +168,9 @@ hornOneMvtIV = \relative c''
   d') |
   c4\p r |
   \times 2/3 {r16 g' g}
-    \times 2/3 {g g g}
-    \times 2/3 {g( e) e-.}
-    \times 2/3 {e( c) c-.} |
+  \times 2/3 {g g g}
+  \times 2/3 {g( e) e-.}
+  \times 2/3 {e( c) c-.} |
   c2\< |
   c2~ | c~\p | c~ | c~ |
   c8 c-. c-. c-. |
@@ -231,4 +231,3 @@ hornOneMvtIV = \relative c''
   c8 r r4 |
   c4 r\fermata |
 }
-

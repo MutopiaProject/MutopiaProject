@@ -18,4 +18,4 @@ mi8 fad16 sol dod4 re8 mi16 fad sol,4 |
 sol8 la16 si fad2 fad16 sol fad mi |
 re dod re mi fad mi fad re sol8 mi la la, |
 re2 la,4. la8 |
-re2. ~ re8. 
+re2. ~ re8.

@@ -25,4 +25,4 @@ sol4. la8 si2 do'2 |
 sol2 sol2 sol4. la8 |
 si4. do'8 re'2 sol4. re'8 |
 re'1 |
-re'1 ~ re'2. 
+re'1 ~ re'2.

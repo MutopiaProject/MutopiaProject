@@ -45,4 +45,4 @@ red'4 red'8 red' mi'4 mi'8 fad' |
 \appoggiatura fad' sol'4 sol'16 \aricieMark si' si' do'' fad'4 fad'8 fad'16 sol' |
 \appoggiatura fad'8 mi'4 mi'16 r mi''8 \appoggiatura re'' dod''4 dod''8 dod''16 dod'' |
 sold'4 si'8 si'16 si' si'8. lad'16 |
-lad'2 
+lad'2

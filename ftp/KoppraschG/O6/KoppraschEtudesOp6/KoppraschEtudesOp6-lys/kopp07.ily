@@ -35,4 +35,3 @@ koppSeven = \relative c'
     c2\fermata r |
   }
 }
-

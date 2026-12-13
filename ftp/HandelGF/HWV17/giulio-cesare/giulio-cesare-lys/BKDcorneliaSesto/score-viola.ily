@@ -11,4 +11,3 @@ global = \includeNotes #"global"
   }
   \layout { indent = \smallindent }
 }
-

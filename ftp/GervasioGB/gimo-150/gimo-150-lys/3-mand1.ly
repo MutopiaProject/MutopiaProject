@@ -4,7 +4,7 @@ IIIMandI =  \relative c' {
   \clef "treble"
   \key d\major
   \time 6/8
-%page 13
+  %page 13
   d4. a''8 b a |
   a g fis a b a |
   a b a g fis e |
@@ -45,8 +45,8 @@ IIIMandI =  \relative c' {
   g fis e g fis e |
   %32
   fis4 a8
-% page 14
-    a g fis |
+  % page 14
+  a g fis |
   e4 g8 g fis e |
   fis g a a g fis |
   e4. r4 r8 |

@@ -37,4 +37,4 @@ do2. |
 re2. do4 |
 sib,4 sol,4 re8 re,8 |
 sol,2 sol,8. la,16 |
-\custosNote sib,4 
+\custosNote sib,4

@@ -84,27 +84,29 @@ violinImA = \relative c' {
     { d'2-\flageolet\ppp ~d2 ~d2 ~d2 ~d2 ~d2 ~d2 ~d2 }
     \tag#'part { \repeat percent 8 s2 }
   >>
-  << \tag #'part {
-    \bar "|" \partPageBreak
-    s32 ^\markup\large {
-      "Left blank for two-side booklet printing,"
-      " so page 1 can be detached"
-    }
-    \bar "" \partPageBreak
-    s32 ^\markup\large{
-      "Left blank for two-side booklet printing,"
-      " so next pages can be laid open if page 1 was detached"
-    }
-    \bar "" \partPageBreak
-    % rewind Timing to reprint the bar number
-    \set Timing.measurePosition = #(ly:make-moment 0 16)
-    d4*3/4(\db\ppp d'4
-    % put Timing back in sync with the music
-    \set Timing.measurePosition = #(ly:make-moment 8 16)
-    \bar"|"
-  } \tag#'score \tag#'quote {
-    d,4(\db\ppp d' |
-  } s2 >> d,4 d') |
+  <<
+    \tag #'part {
+      \bar "|" \partPageBreak
+      s32 ^\markup\large {
+        "Left blank for two-side booklet printing,"
+        " so page 1 can be detached"
+      }
+      \bar "" \partPageBreak
+      s32 ^\markup\large{
+        "Left blank for two-side booklet printing,"
+        " so next pages can be laid open if page 1 was detached"
+      }
+      \bar "" \partPageBreak
+      % rewind Timing to reprint the bar number
+      \set Timing.measurePosition = #(ly:make-moment 0 16)
+      d4*3/4(\db\ppp d'4
+      % put Timing back in sync with the music
+      \set Timing.measurePosition = #(ly:make-moment 8 16)
+      \bar"|"
+    } \tag#'score \tag#'quote {
+      d,4(\db\ppp d' |
+    } s2
+  >> d,4 d') |
   d,4( d' d, d') |
   d,4( d' d, d') |
   d,4( d' d,8 d' bf16 a g d |
@@ -383,26 +385,28 @@ violinIImA = \relative c' {
     { d2:16\ppp \repeat unfold 7 d:16 }
     \tag#'part { \repeat percent 8 s2 }
   >>
- << \tag #'part {
-    \bar "|" \partPageBreak
-    s32 ^\markup\large {
-      "Left blank for two-side booklet printing,"
-      " so page 1 can be detached"
-    }
-    \bar "" \partPageBreak
-    s32 ^\markup\large{
-      "Left blank for two-side booklet printing,"
-      " so next pages can be laid open if page 1 was detached"
-    }
-    \bar "" \partPageBreak
-    % rewind Timing to reprint the bar number
-    \set Timing.measurePosition = #(ly:make-moment 0 16)
-    g8*1/2(\ppp bf8
-    % put Timing back in sync with the music
-    \set Timing.measurePosition = #(ly:make-moment 4 16)
-  } \tag#'score \tag#'quote {
-    g8(\ppp bf
-  } s4 >> bf16 a g8) | a16\(( c) c( a) c4->\) |
+  <<
+    \tag #'part {
+      \bar "|" \partPageBreak
+      s32 ^\markup\large {
+        "Left blank for two-side booklet printing,"
+        " so page 1 can be detached"
+      }
+      \bar "" \partPageBreak
+      s32 ^\markup\large{
+        "Left blank for two-side booklet printing,"
+        " so next pages can be laid open if page 1 was detached"
+      }
+      \bar "" \partPageBreak
+      % rewind Timing to reprint the bar number
+      \set Timing.measurePosition = #(ly:make-moment 0 16)
+      g8*1/2(\ppp bf8
+      % put Timing back in sync with the music
+      \set Timing.measurePosition = #(ly:make-moment 4 16)
+    } \tag#'score \tag#'quote {
+      g8(\ppp bf
+    } s4
+  >> bf16 a g8) | a16\(( c) c( a) c4->\) |
   bf8( g g16 a bf8) a16( bf a f g4->) |
   g8( bf bf16 a g8) a16\(( c) c( a) c4->\) |
   bf8( g g16 a bf8) a16( bf a f g a bf a) |
@@ -645,17 +649,19 @@ violamA = \relative c' {
   fs16( g) a a a4:16
   a16( b) c c c4:16
   a16( b) c c c4:16
-  <<{
-    c16( d) e-. e-.
-    c16(\< d) e-. e-.
-    c16( d) e-. e-.
-    c16( d) e-. e-.\!
-  }\\{
-    a,16( b) c-. c-.
-    a16( b) c-. c-.
-    a16( b) c-. c-.
-    a16( b) c-. c-.
-  }>>
+  <<
+    {
+      c16( d) e-. e-.
+      c16(\< d) e-. e-.
+      c16( d) e-. e-.
+      c16( d) e-. e-.\!
+    }\\{
+      a,16( b) c-. c-.
+      a16( b) c-. c-.
+      a16( b) c-. c-.
+      a16( b) c-. c-.
+    }
+  >>
   fs8:16\ff e:16 fs:16 e:16
   fs8:16 d:16 fs:16 e:16
   g8:16 e:16 g:16 e:16
@@ -918,11 +924,13 @@ violamA = \relative c' {
   <a ds>2:16\ff \repeat unfold 3 <a ds>:16
   <g e'>16\fz <e g> <e g> <e g> <e g>4:16 |
   <e g>2:16
-  <<{
-    c'2:16 c:16 b:16 b:16 c:16 c:16
-  } \\ {
-    \repeat unfold 6 <e, g>2:16
-  }>>
+  <<
+    {
+      c'2:16 c:16 b:16 b:16 c:16 c:16
+    } \\ {
+      \repeat unfold 6 <e, g>2:16
+    }
+  >>
   s2*0\fz \repeat unfold 4 { c'8:16 d:16 ds:16 e:16 }
   <e, g>8 r <e c'> r <ds a'> r <e g> r |
   <fs c'>8 r <e g> r <a ds> r <b e> r |
@@ -1039,8 +1047,10 @@ cellomA = \relative c {
   ds2\fz ~ds\> ~ds
   <<
     ds~
-    { s4\p
-    s4\> }
+    {
+      s4\p
+      s4\>
+    }
   >>
   ds2 ~ds\pp ~ds e4 r4 R2*3 %\partPageBreak
   e2\ppp~e e~e |
@@ -1331,4 +1341,3 @@ bassmA = \relative c {
   r4 e8[\ub( r16 e])
   \repeat unfold 3 {e8 r8 r4}
 }
-

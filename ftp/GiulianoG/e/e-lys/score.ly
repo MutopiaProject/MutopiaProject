@@ -18,10 +18,10 @@ Instrument = ""
   >>
   \header {piece = "Allegro"}
   \layout {\context{\Score \override BarNumber.extra-offset = #'(0 . 1)} \context {\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 60
-    }
+  }
 
 
 }
@@ -33,10 +33,10 @@ Instrument = ""
   >>
   \header {piece = "Largo"}
   \layout {\context{\Score \override BarNumber.extra-offset = #'(0 . 1)} \context {\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 60
-    }
+  }
 
 
 }
@@ -48,10 +48,10 @@ Instrument = ""
   >>
   \header {piece = "Minuetto"}
   \layout {\context{\Score \override BarNumber.extra-offset = #'(0 . 1)} \context {\Staff \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4) }}
-  
+
   \midi {
     \tempo 4 = 120
-    }
+  }
 
 
 }

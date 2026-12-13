@@ -35,4 +35,4 @@ fa2. |
 do4 fa la |
 do' do do |
 fa fa, fa, |
-fa, r r 
+fa, r r

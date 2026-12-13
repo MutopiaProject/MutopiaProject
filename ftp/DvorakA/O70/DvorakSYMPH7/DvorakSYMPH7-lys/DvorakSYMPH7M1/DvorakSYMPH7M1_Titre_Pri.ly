@@ -21,15 +21,15 @@
     \left-align
     \column
     \center-align {\lower #4 \concat { \fontsize #6 \thisOrchester \hspace #2 \fontsize #6 \thisTonality}}
- }
+  }
   composer = \markup \center-column {\fontsize #5 \thisComposer}
   opus = \markup \center-column {\fontsize #4 \lower #3 \thisOpus}
   subsubtitle = \markup {
     \left-align
     \column
     \center-align {\fontsize #6 \lower #6 "-- I --"}
- }
-  
+  }
+
   % Pour publication dans MUTOPIA
   mutopiatitle = "Symphony Nr. 7"
   mutopiatitle = "DvořákA"
@@ -44,4 +44,3 @@
   maintainerWeb = "http://www.espace-midi.com"
   moreInfo = "Compiled with LilyPond 2.16.2 - Unzip using the original directory structure"
 }
-

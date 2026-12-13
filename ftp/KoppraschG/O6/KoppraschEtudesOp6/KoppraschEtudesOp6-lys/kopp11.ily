@@ -23,4 +23,3 @@ koppEleven = \relative c'
     g2\f g,, r |
   }
 }
-

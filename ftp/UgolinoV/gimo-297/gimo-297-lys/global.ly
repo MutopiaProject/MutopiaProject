@@ -10,7 +10,7 @@ IGlobal =  {
   }
 }
 
-IIGlobal =  { 
+IIGlobal =  {
   \time 4/4
   s1 * 8 \bar "|."
 }
@@ -24,5 +24,3 @@ IIIGlobal =  {
     s4.*45 \bar "|."
   }
 }
-
-

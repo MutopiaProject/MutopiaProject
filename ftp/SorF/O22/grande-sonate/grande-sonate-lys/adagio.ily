@@ -21,17 +21,27 @@ adagioTreble = {
   }
   \repeat volta 2 {
     b8\rest |
-    << {e'8 e' e' e'4 e'8} \\
-       {\midVoice bes16 c' bes c' bes c' bes c' bes c' bes c'} >> |
+    <<
+      {e'8 e' e' e'4 e'8} \\
+      {\midVoice bes16 c' bes c' bes c' bes c' bes c' bes c'}
+    >> |
 
     \mbreak
-    << {f'4 g'8 aes'4 bes8\rest} \\
-       {\midVoice\override Beam.positions=#'(-2.5 . -2.5) aes16[ c' aes c' bes c'] <aes c'>4 s8} >> |
-    << {fis'8 fis' fis' fis'4 fis'8} \\
-       {\midVoice\override NoteColumn.force-hshift=#-1.25 d4. d
-        \revert NoteColumn.force-hshift} >>|
-    << {g'8 g' g' <bes d' g'>4 g8} \\
-       {\midVoice b16 d' b d' b d' s4.} >>  |
+    <<
+      {f'4 g'8 aes'4 bes8\rest} \\
+      {\midVoice\override Beam.positions=#'(-2.5 . -2.5) aes16[ c' aes c' bes c'] <aes c'>4 s8}
+    >> |
+    <<
+      {fis'8 fis' fis' fis'4 fis'8} \\
+      {
+        \midVoice\override NoteColumn.force-hshift=#-1.25 d4. d
+        \revert NoteColumn.force-hshift
+      }
+    >>|
+    <<
+      {g'8 g' g' <bes d' g'>4 g8} \\
+      {\midVoice b16 d' b d' b d' s4.}
+    >>  |
     \oneVoice <f aes>8 r q q r q \voiceOne |
     <b f'>4\sf ees'32 d' c' b c'4 bes8-> |
 
@@ -52,23 +62,35 @@ adagioTreble = {
   \mbreak
   e'4. g'4 r8 |
   ees'4 g'8 bes'8 aes'16 g' f' ees' |
-  << {c''4. bes'} \\
-     {\midVoice\stemUp f'16\rest ees'_\markup{"rinf."} c' ees' c' ees'
-      f'\rest ees' bes ees' bes ees'} >> |
-  << {a'8 a' a' a'4 a'8} \\
-     {\midVoice f4. f} >> |
+  <<
+    {c''4. bes'} \\
+    {
+      \midVoice\stemUp f'16\rest ees'_\markup{"rinf."} c' ees' c' ees'
+      f'\rest ees' bes ees' bes ees'
+    }
+  >> |
+  <<
+    {a'8 a' a' a'4 a'8} \\
+    {\midVoice f4. f}
+  >> |
   bes'8-2 bes' bes' bes' bes' bes' |
 
   \mbreak
   bes'8\pp bes' bes' bes' bes' bes' |
   \repeat unfold 2 {bes'8 bes' bes' bes' bes' bes' |}
   bes'8-1 bes' bes' bes' bes' bes' |
-  << {bes'8-1 bes' bes' bes' bes' bes'} \\
-     {\midVoice <ees' g'>4. <e' g'>} >> |
-  << {bes'8 bes' bes' bes' bes' bes'} \\
-     {\midVoice <f' aes'>4. bes4\rest bes8\rest} >> |
-  << {bes'8 bes' bes' bes' bes' bes'} \\
-     {\midVoice <ees' g'>4. <ees' ges'>} >> |
+  <<
+    {bes'8-1 bes' bes' bes' bes' bes'} \\
+    {\midVoice <ees' g'>4. <e' g'>}
+  >> |
+  <<
+    {bes'8 bes' bes' bes' bes' bes'} \\
+    {\midVoice <f' aes'>4. bes4\rest bes8\rest}
+  >> |
+  <<
+    {bes'8 bes' bes' bes' bes' bes'} \\
+    {\midVoice <ees' g'>4. <ees' ges'>}
+  >> |
 
   \mbreak
   bes'8 bes' bes' bes' b'16[ c'' cis'' d''] |
@@ -132,24 +154,34 @@ adagioTreble = {
   \set fingeringOrientations = #'(left)
   <f'-4 aes'-2>4. <f' aes'>4 q8 |
   q4. <d' f'> |
-   <ees' g'>4. q4 q8 |
-   q4. <c' ees'> |
-   <d' f'>4. <c'-3 ees'> |
-   d'8 g' g' g'[ aes'16 a' bes'! b'] |
+  <ees' g'>4. q4 q8 |
+  q4. <c' ees'> |
+  <d' f'>4. <c'-3 ees'> |
+  d'8 g' g' g'[ aes'16 a' bes'! b'] |
 
   \mbreak
-  << {c''8 c''\poco c'' c''4\f d''8} \\
-     {\midVoice \repeat unfold 2 {ees'16 g' ees' g' ees' g'}} >> |
-  << {c''4. <g' b'>16 s s4} \\
-     {\midVoice f'16 g' f' g' f' g' f' aes' g' aes' bes' b'} >> |
-  << {c''8 c''\poco c'' c''4\f d''8} \\
-     {\midVoice \repeat unfold 2 {ees'16 g' ees' g' ees' g'}} >> |
-  << {c''4. <g' b'>16 s s4} \\
-     {\midVoice f'16 g' f' g' f' g' f' aes' g' aes' bes' b'} >> |
+  <<
+    {c''8 c''\poco c'' c''4\f d''8} \\
+    {\midVoice \repeat unfold 2 {ees'16 g' ees' g' ees' g'}}
+  >> |
+  <<
+    {c''4. <g' b'>16 s s4} \\
+    {\midVoice f'16 g' f' g' f' g' f' aes' g' aes' bes' b'}
+  >> |
+  <<
+    {c''8 c''\poco c'' c''4\f d''8} \\
+    {\midVoice \repeat unfold 2 {ees'16 g' ees' g' ees' g'}}
+  >> |
+  <<
+    {c''4. <g' b'>16 s s4} \\
+    {\midVoice f'16 g' f' g' f' g' f' aes' g' aes' bes' b'}
+  >> |
 
   \mbreak
-  << {c''8 c'' c'' bes'4 bes'8} \\
-     {\midVoice c4 s s} >> |
+  <<
+    {c''8 c'' c'' bes'4 bes'8} \\
+    {\midVoice c4 s s}
+  >> |
   aes'4 g'8 fis'4. |
   \repeat unfold 2 { g'8.[ fis'16 g' fis']} |
   \oneVoice
@@ -167,8 +199,10 @@ adagioTreble = {
   \mbreak
   b'4. \acciaccatura{c''8} b'8 a' b' |
   <ees' c''>4 r8 r4 r8 |
-  << {b4.^\markup{\italic "lento"} aes'8 g' b} \\
-     {\midVoice g,2.} >> |
+  <<
+    {b4.^\markup{\italic "lento"} aes'8 g' b} \\
+    {\midVoice g,2.}
+  >> |
   <ees c'>4 <g ees'>8 <ees c'>4 <g ees'>8 |
   <ees c'>4 r8 q4 r8 |
   q4 r8 r4 r8
@@ -240,7 +274,7 @@ adagioBass = {
 
   \repeat unfold 2 {
     ees8 g f ees d c |
-    \once\override NoteColumn.force-hshift=#2 
+    \once\override NoteColumn.force-hshift=#2
     f16 aes f aes f aes f aes f aes f aes |
   }
   ees4 s s |
@@ -314,16 +348,16 @@ adagio_B = \fixed c {
 %%%
 
 adagioScore =
-  \new Staff = "Guitar" \with {
-    \mergeDifferentlyDottedOn
-    \mergeDifferentlyHeadedOn
-  } <<
-    \time 6/8
-    \key ees \major
-    \clef "treble_8"
-    \context Voice = "adagioTreble" \adagio_T
-    \context Voice = "adagioBass" \adagio_B
-  >>
+\new Staff = "Guitar" \with {
+  \mergeDifferentlyDottedOn
+  \mergeDifferentlyHeadedOn
+} <<
+  \time 6/8
+  \key ees \major
+  \clef "treble_8"
+  \context Voice = "adagioTreble" \adagio_T
+  \context Voice = "adagioBass" \adagio_B
+>>
 
 adagioMidi = <<
   \new Staff = "midi-guitar" \with {

@@ -6,16 +6,16 @@ IIIVlnII =  \relative c''' {
   \clef "treble"
   \key f\major
   \time 3/8
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
 
   % Triplets are in groups of 3.
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \set Timing.beamExceptions = #'((end . (
-    ((1 . 8) . (3))
-    ((1 . 16) . (6))
-    ((1 . 24) . (3 3 3))
-    ((1 . 32) . (12))
-  )))
+                                           ((1 . 8) . (3))
+                                           ((1 . 16) . (6))
+                                           ((1 . 24) . (3 3 3))
+                                           ((1 . 32) . (12))
+                                           )))
 
   %1 page 32
   \IIISharedA \IIISharedB
@@ -35,7 +35,7 @@ IIIVlnII =  \relative c''' {
   d'16 e f g a c, | b? a g8 r |
   <<\IIISharedG s4_"Colla parte">> |
   %72 page 40
-  f'8 e16 d c b? | e8 d16 c b? a | d e f g a c, | 
+  f'8 e16 d c b? | e8 d16 c b? a | d e f g a c, |
   %75 Note: This bar is marked //. I chose to copy it from mandolin, could just as well be copied as "g8 g g" from the violin.
   b16 a g8 r |
   g16 b d f e d |
@@ -52,7 +52,7 @@ IIIVlnII =  \relative c''' {
   %143 Note: Bar 143 was originally "d8 d d", copied with // from vln1
   bes8 bes bes | a a a | bes4 r8 |
   %146 page 49
-  b? b b | c c c | b? b b | c4 r8 | 
+  b? b b | c c c | b? b b | c4 r8 |
   %150 Note: I have skipped the six bars of IIISharedK.
   %\IIISharedK
   %150 page 50
@@ -62,10 +62,9 @@ IIIVlnII =  \relative c''' {
   bes'8 a g |
   \IIISharedO
   %172 Note: Originally the following block, taken from 170-173 of mand+vln1
-% \times 2/3 {bes16 a bes} d8 gis, |
-% \grace gis?8 a4. | \times 2/3 {g16 f g} bes8 e, |
+  % \times 2/3 {bes16 a bes} d8 gis, |
+  % \grace gis?8 a4. | \times 2/3 {g16 f g} bes8 e, |
   % Replaced by \IIISharedP:
   \IIISharedP
   \IIISharedQ
 }
-

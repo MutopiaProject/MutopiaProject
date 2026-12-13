@@ -16,9 +16,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2014/02/22-1939"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/22-1939"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans { " " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution ShareAlike 3.0 (Unported) License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global = {
@@ -27,7 +27,7 @@ global = {
 
 pf = #(make-dynamic-script "pf")
 gpos = #(define-music-function (parser location text) (string?)
-	 #{ \mark\markup{\teeny\italic #text } #})
+          #{ \mark\markup{\teeny\italic #text } #})
 
 \paper {
   % add space between composer/opus markup and first staff
@@ -146,10 +146,10 @@ upperVoice = \relative c {
     fis16 a,, d_( fis) a d,_( fis) a d fis, a d fis a, d fis |
     \override TextSpanner.bound-details.left.text = #"VII "
     a,,16 b' d e <gis-3>\startTextSpan <cis-4>_( <b-1>) gis\stopTextSpan
-      \override TextSpanner.bound-details.left.text = #"IV "
-      a,, <d'-4>\startTextSpan <e-2> <gis-1>\stopTextSpan
-      \override TextSpanner.bound-details.left.text = #"IX "
-      b e_(\startTextSpan d) b\stopTextSpan |
+    \override TextSpanner.bound-details.left.text = #"IV "
+    a,, <d'-4>\startTextSpan <e-2> <gis-1>\stopTextSpan
+    \override TextSpanner.bound-details.left.text = #"IX "
+    b e_(\startTextSpan d) b\stopTextSpan |
     cis16 a,,_( cis) e a cis, e a cis e, a cis e a, cis e |
 
     \oneVoice a,,16( cis) e a cis fis( e) cis a, e' g cis e a( g) e |
@@ -173,17 +173,17 @@ upperVoice = \relative c {
     \set fingeringOrientations = #'(up)
     \override TextSpanner.bound-details.left.text = #"IX "
     a,,16^[ <e''-1>\startTextSpan <a-3> <cis-2>16] <d-4>( cis) a e\stopTextSpan
-      \override TextSpanner.bound-details.left.text = #"III "
-      e,,\startTextSpan <b''-2> <d-1> <gis-3> <a-4>( gis) d b\stopTextSpan |
+    \override TextSpanner.bound-details.left.text = #"III "
+    e,,\startTextSpan <b''-2> <d-1> <gis-3> <a-4>( gis) d b\stopTextSpan |
     <cis a'>16( e) e e <a cis>( e) e e <gis e'>( e) e e <b' d>( e,) e e |
 
     a,,16^[ e'' a cis ] d( cis) a e e,, b'' d gis a( gis) d b |
     \override TextSpanner.bound-details.left.text = #"III "
     a,16 <cis'-2>\startTextSpan <e-1> <a-1> <b-4>( a) e cis\stopTextSpan
-      \override TextSpanner.bound-details.left.text = #"IX "
-      gis, a( cis) e a cis e <a-3>\startTextSpan |
+    \override TextSpanner.bound-details.left.text = #"IX "
+    gis, a( cis) e a cis e <a-3>\startTextSpan |
     a,,16^[ e'' a cis ] d( cis) a\stopTextSpan e
-      bis,( cis) e a cis e <a-2>\startTextSpan <cis-1>\stopTextSpan |
+    bis,( cis) e a cis e <a-2>\startTextSpan <cis-1>\stopTextSpan |
 
     \override TextSpanner.bound-details.left.text = #"XII "
     \once\stemUp a,,16 <a''-2>\startTextSpan <cis-3> <e-1> <fis-4>( e) cis a\stopTextSpan dis,,( e) a cis e <a-2> <cis-1> <e-4> |

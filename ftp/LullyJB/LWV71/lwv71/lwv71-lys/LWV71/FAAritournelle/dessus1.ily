@@ -6,4 +6,4 @@ fa''4 fa''8. fa''16 fa''8. mib''16 mib''8. mib''16 |
 re''4 re''8 do''16 sib'16 la'8. la'16 la'8. re''16 |
 si'4 re''8 sol''8 mib''4 lab''8 fa''8 |
 re''4 mib''8. mib''16 mib''8. re''16 re''8. do''16 |
-do''2 
+do''2

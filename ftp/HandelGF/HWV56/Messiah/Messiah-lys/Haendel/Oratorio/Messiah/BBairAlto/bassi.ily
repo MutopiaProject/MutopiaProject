@@ -61,6 +61,7 @@ sib4 sib, mib, \fermata r |
   lab lab lab lab lab lab lab lab mib mib mib mib mib mib mib mib |
   mib mib mib mib mib mib mib mib re re re re re re re re |
   do do do do do' do' do' do' sib sib sib sib fad fad fad fad |
-  sol sol sol sol fa fa fa fa mib mib mib mib re re re re | }
+  sol sol sol sol fa fa fa fa mib mib mib mib re re re re |
+}
 dod4 r r2 |
 r4 re sol, r |

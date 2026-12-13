@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitarthree = \relative c'  {
- \set Staff.instrumentName = "Gtr3 "
- \repeat volta 1 {
+guitarthree = \relative c'  {
+  \set Staff.instrumentName = "Gtr3 "
+  \repeat volta 1 {
     %1-4
     r4 g8 a b4 c |
     d4 d, d'2 |
@@ -23,9 +23,9 @@
     ais4 gis8 ais b a g fis
     g4 e a a
     d, a' d2
-  }       
+  }
 
- \repeat volta 1 {
+  \repeat volta 1 {
     r4 d8 e fis4 d
     g4 g, g' a8 b
     c4 b a g8 a
@@ -42,7 +42,5 @@
     dis4 cis8 dis e d c b
     c4 a d d,
     g d' g2
- }
+  }
 }
-
-

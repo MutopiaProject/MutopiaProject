@@ -10,8 +10,12 @@ IVlnII =  \relative c''' {
   % end beams on quarters by default, and on halfs for eights.
 
   %1 page 23
-  <g b, d,>8  g,16[ a]  b8[ b] <<{\slashedGrace c 
- b a16 g \slashedGrace b8 a g16 fis} \\ {d2}>> |
+  <g b, d,>8  g,16[ a]  b8[ b] <<
+    {
+      \slashedGrace c
+      b a16 g \slashedGrace b8 a g16 fis
+    } \\ {d2}
+  >> |
   <g' b, d,>8  g,16[ a]  b8[ b] <<{\slashedGrace c b a16 g \slashedGrace b8 a g16 fis} \\ {d2}>> |
   g8 g, r d'' e16( c b  c) e( c b  c) |
   e8 e r e r g g, g' |
@@ -122,7 +126,7 @@ IVlnII =  \relative c''' {
   g d es cis d fis d fis |
   %96
   <fis' a, d,>4 fis,16 a g fis g,8 g' g, g' |
-  g,4 g' g,2:8 | 
+  g,4 g' g,2:8 |
   g: g8. b'16 a g fis e |
   d8 d' d, d' d,4 d' |
   d,2: d: |
@@ -161,7 +165,7 @@ IVlnII =  \relative c''' {
   g8 g4 g g e8 |
   \times 2/3 {a,16 g fis} fis8 r16 d' e fis  g8[ d' b g] |
   %131 Note: The f? is a fis! in the manuscript.
-   e[ c' a fis] g d'16 b g8 f? |
+  e[ c' a fis] g d'16 b g8 f? |
   e c'16 a g8 fis! g8. fis32 e d8 cis |
   g'8. fis32 e d8 cis d d, r d' |
   c!8. b32 c a'8 c, b8. a32 b g'8 g,~ |

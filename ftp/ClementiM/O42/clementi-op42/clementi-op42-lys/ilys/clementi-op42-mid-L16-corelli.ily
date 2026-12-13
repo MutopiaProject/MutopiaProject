@@ -3,7 +3,8 @@
 
 % LESSON XVI. Allemanda, by Corelli.
 
-\book {   \bookOutputName "clementi-op42-les16-corelli-alleman"
+\book {
+  \bookOutputName "clementi-op42-les16-corelli-alleman"
   \score {
     \unfoldRepeats
     \new PianoStaff <<

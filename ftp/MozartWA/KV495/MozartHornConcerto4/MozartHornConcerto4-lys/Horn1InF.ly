@@ -12,4 +12,3 @@ mvtII = \transpose f ees {\key c \major \hornOneMvtII}
 mvtIII = \transpose f ees {\key c \major \hornOneMvtIII}
 
 \include "part.ily"
-

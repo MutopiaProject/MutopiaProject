@@ -5,9 +5,9 @@
 
 \score {
   \new PianoStaff <<
-	\set PianoStaff.instrumentName = #"Trio"
-	\new Staff = "upper" \LessonXIIIUpperB 
-	\new Staff = "lower" \LessonXIIILowerB
+    \set PianoStaff.instrumentName = #"Trio"
+    \new Staff = "upper" \LessonXIIIUpperB
+    \new Staff = "lower" \LessonXIIILowerB
   >>
   \layout {
     indent = 10\mm

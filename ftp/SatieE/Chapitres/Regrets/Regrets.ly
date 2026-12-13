@@ -20,9 +20,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/06/24-2027"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/24-2027"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % -------------
@@ -30,7 +30,7 @@
 % -------------
 
 % Because of Satie's dislike of time signatures and bar lines, some of the
-% rhythms and phrasings are ambiguous.  I have attempted to make the 
+% rhythms and phrasings are ambiguous.  I have attempted to make the
 % engraving as well as the MIDI file look and sound as I might interpret
 % the phrasing.  Other interpretations are also valid.
 
@@ -38,7 +38,7 @@
 % --- Changes from the score ---
 % ------------------------------
 
-% Bar 28: Added bass clef 
+% Bar 28: Added bass clef
 % Bar 36: Changed f,4 to f,8
 % Bar 38: Change last beat s8 to r8
 
@@ -50,7 +50,7 @@ staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
 % --- Put nonmusical text into variables
-textOmbre = "Ils sont assis dans l'ombre" 
+textOmbre = "Ils sont assis dans l'ombre"
 textReflect = "Ils réfléchissent"
 textMarin = "Jonas dit: Je suis le Latude marin"
 textFrancais = "Latude dit: Je suis le Jonas français"
@@ -78,7 +78,7 @@ highVoice = \relative c' {
   \autoBeamOff
   \partial 8 s8
   s2 * 4 |
-  
+
   \barNumberCheck #5
   <d f bf>8-. ^\textOmbre s <e g>-. s |
   <d f d'>8-. s <c ef g>-. s |
@@ -88,21 +88,21 @@ highVoice = \relative c' {
   <a c a'>8-. s <g bf d>-. s |
   <a c a'>8-. s <g bf d>-. s |
   <a c a'>8-. s <g bf d>-. s |
-  
+
   \barNumberCheck #13
   s8 a' ( c [ d ] |
   e!4 a |
   e8 [ f? e d ] |
   c4 b |
   a8 ) \bar "" \break
-  
+
   \barNumberCheck #17
   s s4 ^\textReflect |
   s2 |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #21
   \time 2/4
   <ds, fs ds'>8-. s <cs e gs>-. s |
@@ -110,7 +110,7 @@ highVoice = \relative c' {
   <ds fs ds'>8-. s <cs e gs>-. s |
   \time 3/4
   <ds fs ds'>8-. s <cs e gs>-. \bar ""
-  
+
   \barNumberCheck #24
   c'!8 ( e [ f! ] |
   \time 2/4
@@ -118,28 +118,28 @@ highVoice = \relative c' {
   g8 [ a! g f ] |
   e?4 d |
   c8 ) \bar ""
-  
+
   \barNumberCheck #28
   f,8 ^\pp ( ef [ d ] |
   c8 ) f ( ef [ d ] |
   c8 ) f ( ef [ d ] |
   c8 ) f ( ef [ d ] |
   c8 ) \bar ""
-  
+
   \barNumberCheck #32
   s8 ^\textMarin s4 |
   bf'4-> a-> |
   g4-> f-> |
   e4-> c-> |
   <f, a d>8 \bar ""
-  
+
   \barNumberCheck #36
   s8 ^\textFrancais s4
   <a cs e>8-. r <a d f>-. r |
   <bf d f bf>4-> s |
   \time 3/4
   <c g' c>8-. r <f a d f>-. r <g c e g>-. r |
-  
+
   \barNumberCheck #40
   \time 2/4
   <fs' a fs'>8-. ^\pp s <e g b>-. s |
@@ -148,13 +148,13 @@ highVoice = \relative c' {
   <fs a! fs'>8-. s \! <e! g! b!>-. s |
   <fs a fs'>8-. s <e g b>-. s |
   <fs a fs'>8-. s <e g b>-. \bar ""
-  
+
   \barNumberCheck #45
   s8 |
   s2 * 3 |
   \time 3/4
   s4 s8 \bar ""
-  
+
   \barNumberCheck #49
   \clef bass
   ef,,8 ( g [ af ] |
@@ -163,7 +163,7 @@ highVoice = \relative c' {
   bf8 [ c bf af ] |
   g4 f |
   ef8 ) s4. |
-  
+
   \barNumberCheck #54
   \clef treble
   fs''8 ^\f [ fs fs gs ] ( |
@@ -173,7 +173,7 @@ highVoice = \relative c' {
   <e! gs cs>8-. r <es as cs>-. r |
   e'8 ( [ ds cs fs ] |
   ds8 [ cs ] b ) r |
-  
+
   \barNumberCheck #60
   \clef treble
   s8 s ^\< s4 |
@@ -184,14 +184,14 @@ highVoice = \relative c' {
   <f! a>8-. s <e g>-. s |
   <d f!>8-. s8 s4 |
   s8 \bar "" \break
-  
+
   \barNumberCheck #67
   g, ^\textSortir \p ( b [ c ] |
   d4 g ^\< |
   d8 [ e d c ] \! |
   b4 a |
   b2-> ) ^\f |
-  
+
   \barNumberCheck #72
   s2 ^\impression |
   s2 * 3 |
@@ -200,57 +200,57 @@ highVoice = \relative c' {
 upperMiddle = \relative c'' {
   \partial 8 s8
   s2 * 4 |
-  
+
   \barNumberCheck #5
   s2 * 8 |
-  
+
   \barNumberCheck #13
   s2 |
   c4 ( c |
   b?4 b |
   gs4 a |
   a8 ) \bar "" \break
-  
+
   \barNumberCheck #17
   s s4 |
   s2 |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #21
   \time 2/4
   s2 * 3 |
   \time 3/4
   s4 s8 \bar ""
-  
+
   \barNumberCheck #24
   s8 s4 |
-  \time 2/4 
+  \time 2/4
   f'4 f |
   df4 c |
   bf2 |
   bf8 \bar ""
-  
+
   \barNumberCheck #28
   s8 s4 |
   s2 * 3 |
   s8 \bar ""
-  
+
   \barNumberCheck #32
   s8 s4 |
   s8 <d,? f> s <c f> |
   s8 <c e> s <a d> |
   s8 <bf c> s <e, bf'!> |
   s8 \bar ""
-  
+
   \barNumberCheck #36
   s8 s4 |
   s2 |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #40
   \time 2/4
   cs''4 ( b |
@@ -259,24 +259,24 @@ upperMiddle = \relative c'' {
   df4 cf |
   df4 cf |
   df4 cf8 ) \bar ""
-  
+
   \barNumberCheck #45
   s8 |
   s2 * 3 |
   \time 3/4
   s4 s8 \bar ""
-  
+
   \barNumberCheck #49
   s8 s4 |
-  \time 2/4  
+  \time 2/4
   s2 * 4 |
-  
+
   \barNumberCheck #54
   s2 * 4 |
   \clef bass
   <gs b>8-. s <e! a!>-. s |
   <fs b>8-. s <ds gs>8-. s |
-  
+
   \barNumberCheck #60
   \clef treble
   r8 a'' ( cs d! |
@@ -285,8 +285,8 @@ upperMiddle = \relative c'' {
   a8 ( [ gs g fs ] |
   f!8 [ e ds d ] |
   cs8 [ c b bf ] |
-  a8 ) 
-  
+  a8 )
+
   \barNumberCheck #67
   s s4 |
   s2 |
@@ -294,7 +294,7 @@ upperMiddle = \relative c'' {
   a b8 a |
   gs4 fs |
   gs2 |
-  
+
   \barNumberCheck #72
   s2 * 4 |
 }
@@ -306,10 +306,10 @@ lowerMiddle = \relative c' {
   <af d>4 <bf e> |
   <af d>4 <bf e> |
   <af d>4 <bf e>8 ) s8 |
-  
+
   \barNumberCheck #5
   s2 * 8 |
-  
+
   \barNumberCheck #13
   s2 |
   \clef treble
@@ -317,7 +317,7 @@ lowerMiddle = \relative c' {
   g4 fs |
   e4 f! |
   fs8 ) \bar "" \break
-  
+
   \barNumberCheck #17
   \clef bass
   s8 <ef, af>4 ( |
@@ -325,13 +325,13 @@ lowerMiddle = \relative c' {
   <f bf>4 <ef af> |
   \time 3/4
   <f bf>4 <ef af> <f bf>8 ) s | \break
-  
+
   \barNumberCheck #21
   \time 2/4
   s2 * 3 |
   \time 3/4
   s4 s8 \bar ""
-  
+
   \barNumberCheck #24
   s8 s4 |
   \clef treble
@@ -340,29 +340,29 @@ lowerMiddle = \relative c' {
   b!4 a!4 |
   g4 fs |
   g8 ) \bar ""
-  
+
   \barNumberCheck #28
   s8 s4 |
   s2 * 3 |
   s8 \bar ""
-    
+
   \barNumberCheck #32
   s8 s4 |
   s2 * 3 |
   s8 \bar ""
-  
+
   \barNumberCheck #36
   s8 s4 |
   s2 |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #40
   \time 2/4
   s2 * 5 |
   s4 s8 \bar ""
-  
+
   \barNumberCheck #45
   s8 ^\p |
   <cs,, fs>4 ( <d? g!>4 |
@@ -370,7 +370,7 @@ lowerMiddle = \relative c' {
   <cs fs>4 <d? g!>4 |
   \time 3/4
   <cs fs>4 <d g>8 ) \bar ""
-  
+
   \barNumberCheck #49
   s8 s4 |
   \time 2/4
@@ -378,22 +378,22 @@ lowerMiddle = \relative c' {
   df8 ) af ( bf [ c ] |
   df8 ) af ( bf [ c ] |
   df8 ) af ( bf [ c ] |
-  
+
   \barNumberCheck #54
   df8 ) s s4 |
   s2 * 5 |
-  
+
   \barNumberCheck #60
   s4 s ^\textSoleil
   s2 * 6 |
-  
+
   \barNumberCheck #67
   s2 |
   d''4 ef |
   f4 fs |
   e!8 s s4 |
   s2 |
-  
+
   \barNumberCheck #72
   <g,! c f>2-.-- |
   <f a d>2-.-- |
@@ -403,12 +403,12 @@ lowerMiddle = \relative c' {
 
 lowVoice = \relative c {
   \autoBeamOff
-  \partial 8 c8 ( 
+  \partial 8 c8 (
   e8 [ f ] g ) c, ( |
   e8 [ f ] g ) c, ( |
   e8 [ f ] g ) c, ( |
   e8 [ f ] g ) s |
-  
+
   \barNumberCheck #5
   bf4 ( c |
   a4 g ) |
@@ -418,7 +418,7 @@ lowVoice = \relative c {
   f4 ef |
   f4 ef |
   f4 ef ) |
-  
+
   \barNumberCheck #13
   s2 |
   \clef treble
@@ -426,7 +426,7 @@ lowVoice = \relative c {
   e4 b |
   d2 |
   cs8 ) \bar "" \break
-  
+
   \barNumberCheck #17
   \clef bass
   g,!8 ( b? [ c? ] |
@@ -434,7 +434,7 @@ lowVoice = \relative c {
   d8 ) g, ( b [ c ] |
   \time 3/4
   d8 ) g, ( b [ c ] d ) s |
-  
+
   \barNumberCheck #21
   \time 2/4
   b'!4 ( a! |
@@ -442,7 +442,7 @@ lowVoice = \relative c {
   b4 a |
   \time 3/4
   b4 a8 ) \bar ""
-  
+
   \barNumberCheck #24
   s8 s4 |
   \clef treble
@@ -451,7 +451,7 @@ lowVoice = \relative c {
   f4 ef |
   d?2 |
   e?8 ) \bar ""
-  
+
   \barNumberCheck #28
   \clef bass
   s8 <g, b!>4 ( |
@@ -459,39 +459,39 @@ lowVoice = \relative c {
   <f a>4 <g b> |
   <f a>4 <g b> |
   <f a>8 ) \bar ""
-  
+
   \barNumberCheck #32
   f,8 ^\p ( a [ bf ] |
   c4 f |
   c8 [ d c bf ] |
   a4 g |
   f8 ) \bar ""
-  
+
   \barNumberCheck #36
   <d, d'>8-. <f f'>-. [ <g g'>-. ] |
   <a a'>8-. r <d d'> r |
   <g, g'>8-. [ <a a'>-. <g g'>-. <f f'>-. ] |
   \time 3/4
   <e e'>8-. r <d d'>-. r <c c'> r |
-  
+
   \barNumberCheck #40
   \time 2/4
   s2 * 5 |
   s4 s8 \bar ""
-  
+
   \barNumberCheck #45
   e'?8 ( |
   gs8 [ a ] b ) e, ( |
   gs8 [ a ] b ) e, ( |
   gs8 [ a ] b ) e, ( |
-  \time 3/4 
+  \time 3/4
   gs8 [ a ] b ) \bar ""
-  
+
   \barNumberCheck #49
   s8 s4 |
   \time 2/4
   s2 * 4 |
-  
+
   \barNumberCheck #54
   s4 <b'! d!> ( |
   <a? c?> <gs b> ) |
@@ -499,17 +499,17 @@ lowVoice = \relative c {
   <cs cs'>8-. r <as as'>-. r |
   <e! e'!>8-. s <a! a'!>-. s |
   <b b'>8-. s <gs gs'>-. r |
-  
+
   \barNumberCheck #60
   s2 * 7 |
-  
+
   \barNumberCheck #67
   s2 |
   b''4 ( c |
   d4 -\retenant b |
   e!4 b |
   e2-> ) |
-  
+
   % \barNumberCheck #72
   \grace { c,,,8 [ g'! c ] } <c g'! c>2 |
   \grace { a,8 [ f' c' ] } <c f c'>2 |
@@ -519,25 +519,25 @@ lowVoice = \relative c {
 
 % --- Includes musical terms
 dynamics = {
-  \partial 8 s8 \pp 
-  s2 * 4 | 
-  
+  \partial 8 s8 \pp
+  s2 * 4 |
+
   \barNumberCheck #5
   s2 -\sortez
   s2 * 7 |
-  
+
   \barNumberCheck #13
   s8 s \p s4 |
   s2 * 3 |
   s8 \bar ""
-  
+
   \barNumberCheck #17
   s8 \pp s4 |
   s2 |
   s2 |
   \time 3/4
   s2. |
-  
+
   \barNumberCheck #21
   \time 2/4
   s8 \p s -\apparent s4
@@ -545,49 +545,49 @@ dynamics = {
   s2 |
   \time 3/4
   s4 s8 \bar ""
-  
+
   \barNumberCheck #24
   s8 s4 |
   \time 2/4
   s2 * 3 |
   s8 \bar ""
-    
+
   \barNumberCheck #28
   s8 s4 |
   s2 * 3 |
   s8 \bar ""
-  
+
   \barNumberCheck #32
   s8 s4 |
   s2 |
   s4. s8 \>
   s2 |
   s8 \bar ""
-  
+
   \barNumberCheck #36
   s8 \f s4 |
   s2 |
   s8 \< s4. |
   \time 3/4
   s2 s4 \! |
-  
+
   \barNumberCheck #40
   \time 2/4
   s2 -\dehors |
   s2 * 4 |
   s4 s8 \bar ""
-  
+
   \barNumberCheck #45
   s8 -\sombre |
   s2 * 3 |
   \time 3/4
   s4 s8
-  
+
   \barNumberCheck #49
   s8 \pp s4 |
   \time 2/4
   s2 * 4 |
-  
+
   \barNumberCheck #54
   s2 |
   s2 |
@@ -595,7 +595,7 @@ dynamics = {
   s2 |
   s2 \p \< |
   s2 \! |
-  
+
   \barNumberCheck #60
   s8 s8 \f s4 |
   s2 |
@@ -604,7 +604,7 @@ dynamics = {
   s2 |
   s2 |
   s8 s -\temps s4 |
-  
+
   \barNumberCheck #67
 }
 
@@ -650,7 +650,7 @@ lower = {
     \new Dynamics \dynamics
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -661,7 +661,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -673,7 +673,7 @@ lower = {
       \new Staff = "lower" \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 80
   }
 }
@@ -703,7 +703,7 @@ lower = {
     \line { \hspace #2 \bold \phraseImpression - Broaden your feeling }
     \line { \null }
     \line { Nonmusical Terms: }
-    \line { \hspace #2 \bold \textOmbre - They sit in the shade }    
+    \line { \hspace #2 \bold \textOmbre - They sit in the shade }
     \line { \hspace #2 \bold \textReflect - They reflect }
     \line { \hspace #2 \bold \textMarin - Jonas said, I am the sailor Latude }
     \line { \hspace #2 \bold \textFrancais - Latude said, I am the Frenchman Jonas }

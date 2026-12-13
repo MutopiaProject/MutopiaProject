@@ -110,7 +110,7 @@ SgMbOboeI = \relative c'' {
   cis16 dis-. cis8 ~ cis16 bis-. \cresc cis8 ~ cis16 bis-. cis8 ~ cis16 e-. d!8 \! ~
   d16 dis-. e8 ~ e16 eis-. fis8 \f ~ fis16 ( e! d! b! gis8 ) r
   \partcombineChordsOnce r4 \partcombineAutomatic \rightDynamic <gis e>8 %{\p \<%} (
-    <fis dis> eis4 %{\f%} fis8 g! )	% directice
+  <fis dis> eis4 %{\f%} fis8 g! )	% directice
   %	r4 \rightDynamic gis8 \p \< ( fis eis4 \f fis8 g! )	% parties
   <<{gis1 (}{s8 s %{\>%} s4 s8. s16 \!}>>
   a8 ) r c4 \p ( d4. f8 ) \once \override Hairpin #'rotation = #'(-8 -1 0) a ( \> f c a c2 \! )
@@ -140,13 +140,15 @@ SgMbOboeI = \relative c'' {
     f4-> ^\markup {\lower #0.3 \tiny \natural} \startTrillSpan
   }
   {
-    e!16 \stopTrillSpan ([f])}
+    e!16 \stopTrillSpan ([f])
+  }
   \once \override Voice.DynamicText #'extra-offset = #'(0.0 . -3.0 ) fis4->
   \afterGrace {
     \once \override TextScript #'extra-offset = #'(0.0 . -0.5)
     \once \override TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
     \once \override TrillSpanner #'outside-staff-priority = #500
-    d4-> ^\markup {\tiny \flat} \startTrillSpan}{cis16 \stopTrillSpan ([d])}
+    d4-> ^\markup {\tiny \flat} \startTrillSpan
+  }{cis16 \stopTrillSpan ([d])}
   \afterGrace {f4-> \startTrillSpan}{e!16 \stopTrillSpan ([f])} \partcombineChords e8 r r4
   \partcombineApartOnce e,16-^ %{\ff%} \partcombineApartOnce e-^ r8 r4 bes'16-^ bes-^ r8 r4
   <<{bes2-> bes'}{s2 s4 \ff \< s8 s16 s \!}>>
@@ -247,7 +249,7 @@ SgMbOboeII = \relative c' {
       s8 \once \override DynamicLineSpanner #'avoid-slur = #'inside
       \once \override DynamicLineSpanner #'outside-staff-priority = ##f
       s \dim s4 s \p
-   }
+    }
   >>
   d4 r r2
   R1
@@ -282,11 +284,15 @@ SgMbOboeII = \relative c' {
   \override  MultiMeasureRest #'staff-position = #-4
   r2 e'2 \ff
   f4 \fz
-  \afterGrace {\once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -12 )
-               ees4 \startTrillSpan}{\stemDown d16 \stopTrillSpan ([ees])}
+  \afterGrace {
+    \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -12 )
+    ees4 \startTrillSpan
+  }{\stemDown d16 \stopTrillSpan ([ees])}
   bes4 \fz
-  \afterGrace {\once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -11 )
-               c4 \startTrillSpan}{\stemDown b16 \stopTrillSpan ([c])}
+  \afterGrace {
+    \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -11 )
+    c4 \startTrillSpan
+  }{\stemDown b16 \stopTrillSpan ([c])}
   g4 \fz des' \fz bes8 r r4
   e,16-^ \ff e-^ r8 r4 f16-^ f-^ r8 r4
   <<{g2-> e'}{s2 s4 \ff \< s8 s16 s \!}>>
@@ -324,4 +330,3 @@ voiceSgMbOboeIAII = \new Voice {
   \clef treble
   \partcombine \SgMbOboeI \SgMbOboeII
 }
-

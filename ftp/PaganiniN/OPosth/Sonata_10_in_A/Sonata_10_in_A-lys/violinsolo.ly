@@ -3,22 +3,23 @@
 \include "header.ily"
 
 \header {
-	instrument = "Violin Solo"
+  instrument = "Violin Solo"
 }
 
 \layout {
-	\compressFullBarRests
-	\context { \Staff
-		\override InstrumentName.stencil = ##f
-	}
+  \compressFullBarRests
+  \context {
+    \Staff
+    \override InstrumentName.stencil = ##f
+  }
 }
 
 \include "notes.ily"
 
 \score{
-<<
-	\include "violinsolo.ily"
->>
-	\midi {}
-	\layout {}
+  <<
+    \include "violinsolo.ily"
+  >>
+  \midi {}
+  \layout {}
 }

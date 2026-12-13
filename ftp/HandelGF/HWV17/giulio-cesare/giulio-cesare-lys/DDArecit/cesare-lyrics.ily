@@ -8,4 +8,4 @@ o -- ve son le le -- gio -- ni, "che a" tan -- te mie vit -- to --
 "me a" -- re -- ne al mo -- nar -- ca del mon -- do er -- rar con --
 vie -- ne?
 
-Au -- re,  
+Au -- re,

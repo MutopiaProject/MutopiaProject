@@ -118,7 +118,7 @@
     les désordres ont tant de répugnance avec la gloire de notre
     sexe. J'en prétends soutenir l'honneur jusqu'au dernier moment de
     ma "vie :" et ne veux point du tout me commettre à ces gens qui
-    font les esclaves auprès de nous, pour devenir un jour nos 
+    font les esclaves auprès de nous, pour devenir un jour nos
     "tyrans :" toutes ces larmes, tous ces soupirs, tous ces hommages,
     tous ces respects sont des embûches qu'on tend à notre cœur, et
     qui souvent l'engagent à commettre des lâchetés. Pour moi, quand
@@ -210,7 +210,7 @@
   }
   \personnage MORON
   \texte {
-    Et pourquoi non ? Est-ce qu'on n'est pas assez bien fait pour 
+    Et pourquoi non ? Est-ce qu'on n'est pas assez bien fait pour
     "cela ?" Je pense que ce visage est assez passable, et que pour le
     bel air, Dieu merci, nous ne le cédons à personne.
   }
@@ -295,7 +295,7 @@
   }
   \personnage Aristomène
   \texte {
-    Pour moi, Madame, vous êtes le seul prix que je me propose 
+    Pour moi, Madame, vous êtes le seul prix que je me propose
     "partout :" c'est vous que je crois disputer dans ces combats
     d'adresse, et je n'aspire maintenant à remporter l'honneur de
     cette course, que pour obtenir un degré de gloire qui m'approche
@@ -340,7 +340,7 @@
     Je vous avoue que cela m'a donné de l'émotion, et que je
     souhaiterais fort de trouver les moyens de châtier cette
     hauteur. Je n'avais pas beaucoup d'envie de me trouver à cette
-    "course ;" mais j'y veux aller exprès, et employer toute chose 
+    "course ;" mais j'y veux aller exprès, et employer toute chose
     pour lui donner de l'amour.
   }
   \personnage Cynthie

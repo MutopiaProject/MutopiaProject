@@ -11,12 +11,12 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Fabien Mirloup"
   maintainerEmail = "mirloup.fabien@gmail.com"
-  
+
   title = "Gavotte"
   composer = "Martini, Giovanni Battista (1706-1784)"
 
- footer = "Mutopia-2011/09/17-1785"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  footer = "Mutopia-2011/09/17-1785"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \paper{
@@ -145,11 +145,11 @@ violin = \relative do'' {
 right = \relative do'' {
   \global
   r2
-  si,4-.-1\mf do-. re(sol)  
+  si,4-.-1\mf do-. re(sol)
   si,8-2(la)si-. do-. re2
   si4-2 do re(do8 si
   la2)r2
-  si4-. do-. re(sol)  
+  si4-. do-. re(sol)
   si,8(la)si-. do-. re4.-5(do8-4)
   \change Staff = "left"
   \stemUp si4-3^(la8 sol la4-4 sol8 fad
@@ -372,41 +372,40 @@ pianoPart = \new PianoStaff \with {
 
 \score {
   <<
-  \new Staff \with {
-    fontSize = #3 \override
-    StaffSymbol #'staff-space = #(magstep 3)
-    instrumentName = "Violin"
-    shortInstrumentName = "Vl."
-    midiInstrument = "Violin"
-  } \violin
->>
-\layout { }
+    \new Staff \with {
+      fontSize = #3 \override
+      StaffSymbol #'staff-space = #(magstep 3)
+      instrumentName = "Violin"
+      shortInstrumentName = "Vl."
+      midiInstrument = "Violin"
+    } \violin
+  >>
+  \layout { }
 }
 
 
 \score {
   <<
-  \new Staff \with {
-    fontSize = #-3 \override
-    StaffSymbol #'staff-space = #(magstep -3)
-    instrumentName = "Violin"
-    shortInstrumentName = "Vl."
-    midiInstrument = "Violin"
-  } \violin
-  \new PianoStaff \with {
-  fontSize = #1.5 \override
-  StaffSymbol #'staff-space = #(magstep 1.5)
-  instrumentName = "Piano"
-  shortInstrumentName = "Pno."
-} <<
-  \new Staff = "right" \with {
-    midiInstrument = "acoustic grand"
-  } \right
-  \new Staff = "left" \with {
-    midiInstrument = "acoustic grand"
-  } { \clef bass \left }
+    \new Staff \with {
+      fontSize = #-3 \override
+      StaffSymbol #'staff-space = #(magstep -3)
+      instrumentName = "Violin"
+      shortInstrumentName = "Vl."
+      midiInstrument = "Violin"
+    } \violin
+    \new PianoStaff \with {
+      fontSize = #1.5 \override
+      StaffSymbol #'staff-space = #(magstep 1.5)
+      instrumentName = "Piano"
+      shortInstrumentName = "Pno."
+    } <<
+      \new Staff = "right" \with {
+        midiInstrument = "acoustic grand"
+      } \right
+      \new Staff = "left" \with {
+        midiInstrument = "acoustic grand"
+      } { \clef bass \left }
+    >>
   >>
->>
-\layout { }
+  \layout { }
 }
-

@@ -150,4 +150,4 @@ si'4 si' do'' |
 re'' la' si' |
 do''4. sol'8 la' si' |
 do'' si' la'4. sol'8 |
-sol'4 
+sol'4

@@ -22,4 +22,4 @@ fa,2 fa4 sol |
 la2 ~ la8 sol fa4 |
 sib2 fad |
 sol4 do re re, |
-sol,2. 
+sol,2.

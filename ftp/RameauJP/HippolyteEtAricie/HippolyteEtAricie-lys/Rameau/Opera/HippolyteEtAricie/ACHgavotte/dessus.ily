@@ -10,4 +10,4 @@ dod''2 mi''4 fa'' |
 mi'' la'' la'' ( sol''8 ) fa'' |
 mi''4 \appoggiatura re''8 dod'' r re''4. mi''8 |
 la'4. fa''8 mi''4. re''8 |
-re''2 
+re''2

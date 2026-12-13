@@ -50,7 +50,7 @@ RH= \relative c'' {
   \set Staff.beatStructure = #'(4)
   \omitHairpin\omitDynamic d\mf\> d'-5 c!-4 a-3 )
   \omitDynamic g-2\p ( d h' g-3 fis a d, fis
- 
+
   \set Staff.beatStructure = #'(2 2)
   g  \slashedGrace a8 g16 fis g8 h )
   \omitHairpin d[\< d d d] \omitDynamic c-1\f \shpSlurD a'16-5 ( g fis e d-1 c-4
@@ -89,7 +89,7 @@ RH= \relative c'' {
   b_( a ) c-5_( fis,-2 )
   a4_( g8 )
   \bar ":..:"
- %}
+  %}
 }
 
 LH = \relative c' {

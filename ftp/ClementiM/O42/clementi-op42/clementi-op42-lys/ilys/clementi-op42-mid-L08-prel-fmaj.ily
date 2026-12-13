@@ -4,12 +4,13 @@
 
 % LESSON VIII: Prelude in F Major
 
-\book {   \bookOutputName "clementi-op42-les08-prel-fmaj"
+\book {
+  \bookOutputName "clementi-op42-les08-prel-fmaj"
   \score {
-	\new PianoStaff <<
-	    \new Staff = "upper" \LessonVIIIUpperPrel
-	    \new Staff = "lower" \LessonVIIILowerPrel
-	 >>
-	\midi { }
+    \new PianoStaff <<
+      \new Staff = "upper" \LessonVIIIUpperPrel
+      \new Staff = "lower" \LessonVIIILowerPrel
+    >>
+    \midi { }
   }
 }

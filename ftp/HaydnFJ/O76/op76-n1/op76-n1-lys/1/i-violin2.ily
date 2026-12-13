@@ -121,7 +121,7 @@ violinIIFirstMov =  \relative d' {
 
     % 100
     | g'2-. r
-    | b-. r 
+    | b-. r
     | c1 ~
     | <a c>
     | b ~
@@ -134,7 +134,7 @@ violinIIFirstMov =  \relative d' {
     % 110
     | c, c' c c
     | b, b' b b
-    | b, b' b b 
+    | b, b' b b
     | a, a' a a
     | d, d' d d
     | c r <e, cis'>-.\ff r
@@ -258,7 +258,7 @@ violinIIFirstMov =  \relative d' {
     | gis( a) fis( g) ~
     | g( a g fis)
     | g-. r r g,-.
-    | gis( a) bes( a) 
+    | gis( a) bes( a)
 
     % 220
     | c( b!) d( d)

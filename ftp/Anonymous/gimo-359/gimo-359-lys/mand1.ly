@@ -29,4 +29,3 @@ Instrument = "Mandolin I"
   \header {piece = "Allegro"}
   \layout {}
 }
-

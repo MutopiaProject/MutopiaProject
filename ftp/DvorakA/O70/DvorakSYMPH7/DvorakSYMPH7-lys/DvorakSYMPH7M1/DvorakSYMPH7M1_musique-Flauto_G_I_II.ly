@@ -74,7 +74,7 @@ SgMaFlautoI = \relative c'' {
   \once \override TextScript #'script-priority = #-100
   \once \override TextScript #'Y-offset = #11.0
   a4 ^\markup {\center-column {\musicglyph #"scripts.trill" \raise #1 \tiny \flat}} \ff
-    a,4 \trill a,8-. d'16-. \ff ([e-.]
+  a,4 \trill a,8-. d'16-. \ff ([e-.]
   f8 e f d e g )
   f ( e f d8. ) e16-. c8-.
   d4.-^ ~ d8 [r16 e-. c8-.]
@@ -133,9 +133,9 @@ SgMaFlautoI = \relative c'' {
   r16 bes,-. \p \> bes ( d f bes ) \! c4 \pp \startTrillSpan ~ c16 \stopTrillSpan bes-.
   r16 bes,-. bes ( d f bes ) c4 \pp \startTrillSpan ~ c16 \stopTrillSpan bes-.
   r16 bes,-. \< bes ( d f bes ) \!
-    \once \override TextScript #'script-priority = #-100
-    \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
-    \once \override TrillSpanner #'outside-staff-priority = #500 des4.  ^\markup {\tiny \flat} \fz \> \startTrillSpan ~
+  \once \override TextScript #'script-priority = #-100
+  \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -0.5 )
+  \once \override TrillSpanner #'outside-staff-priority = #500 des4.  ^\markup {\tiny \flat} \fz \> \startTrillSpan ~
   <<{des4. \! des16 \p  ( bes g bes des bes}{s4 s16 s \stopTrillSpan}>>
   g16 \> bes des bes g bes des8 bes g ) \!
   bes8 \pp ( g e! des e g16 bes )
@@ -200,7 +200,7 @@ SgMaFlautoI = \relative c'' {
   \once \override Hairpin #'rotation = #'(5.5 0 0) b16 \< [g' fis g] e[ b' ais b] b[ e dis e] \!
   \once \override Slur #'outside-staff-priority = #200 fis4 \fz ( eis8 \> g!4 fis8
   <<{e!4}{s16 s32 s64 \! \once \override DynamicLineSpanner #'outside-staff-priority = #150 s \dim}>>
-     cis8 ais4 d!8 \!
+  cis8 ais4 d!8 \!
   b ) r r r4 r8
   \partcombineUnisono
   r4 r8 r4 d,16 \f ( e
@@ -253,14 +253,16 @@ SgMaFlautoI = \relative c'' {
 
   \mark \default    % Mark J - mesure 186
 
-  <<{
-    g2.
+  <<
+    {
+      g2.
     }
     {
       \once \override TextScript #'extra-offset = #'(0.0 . 1.0 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 \startTrillSpan ^\markup {\tiny \natural} s s8 s16 s32 s64 \stopTrillSpan
-  }>>
+    }
+  >>
   r8 g ( g, ) g ( g, ) r
   r g'' ( g, ) g ( g, ) r
   r aes'' ( aes, ) aes ( aes, ) r
@@ -374,7 +376,7 @@ SgMaFlautoI = \relative c'' {
   \TempoIPaPAcc
 
   R1 * 6/8
-  
+
   \partcombineUnisono
   r4 r8 r4 d16-. \ff e-.
   f8-> d-. e-. f-> d-. e-.
@@ -493,7 +495,7 @@ SgMaFlautoII = \relative c'' {
   \once \override TextScript #'script-priority = #-100
   \once \override TextScript #'Y-offset = #9.5
   a'4 ^\markup {\center-column {\musicglyph #"scripts.trill" \raise #1.5 \tiny \flat}} \ff
-    a,4 \trill a,8-. d'16-. \ff ([e-.]
+  a,4 \trill a,8-. d'16-. \ff ([e-.]
   f8 e f d e g )
   f \aII  ( e f d8. ) e16-. c8-.
   d4.-^ ~ d8 [r16 e-. c8-.]
@@ -625,16 +627,18 @@ SgMaFlautoII = \relative c'' {
 
   \mark \default    % Mark J - mesure 186
 
-  <<{
-    g2.
-   }
+  <<
+    {
+      g2.
+    }
     {
       \once \override TextScript #'extra-offset = #'(0.0 . 0.05)
       \once \override TrillSpanner #'extra-offset = #'(0.0 . -1.8)
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 -\tweak #'outside-staff-priority #600 \aIIP \startTrillSpan ^\markup {\raise #-0.9 \tiny \natural}
       s s8 s16 s32 s64 \stopTrillSpan
- }>>
+    }
+  >>
   r8 g ( g, ) g ( g, ) r
   r g'' ( g, ) g ( g, ) r
   r aes'' \aII  ( aes, ) aes ( aes, ) r
@@ -770,4 +774,3 @@ voiceSgMaFlautoIAII = \new Voice {
   \clef treble
   \partcombine \SgMaFlautoI \SgMaFlautoII
 }
-

@@ -18,8 +18,8 @@
   maintainer        = "Bas Wassink"
   maintainerEmail   = "basvanlola@zonnet.com"
 
- footer = "Mutopia-2013/07/07-210"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/07/07-210"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 flat = \markup {\small \flat}
@@ -33,82 +33,82 @@ Bass = \clef bass
 
 vOne =  \relative c'' {
   \repeat volta 2 {
-  bes4 ~ bes16 g as f g es f d
-  es8-| bes-| g-| bes-| es-|  g-|
-   bes4 ~ bes16 g as f g es f d
-  es8 <g es'>[ <g es'> <g es'> <g es'> <g es'>]
+    bes4 ~ bes16 g as f g es f d
+    es8-| bes-| g-| bes-| es-|  g-|
+    bes4 ~ bes16 g as f g es f d
+    es8 <g es'>[ <g es'> <g es'> <g es'> <g es'>]
 
-  \voiceOne es'2 ( d4)
-  \oneVoice r8 <des bes'>[ <des bes'> <des bes'> <des bes'> <des bes'>]
-  <des bes' >4( <c as'>8)\noBeam bes32 ( g'16.) as,32 ( f'16.) f,32 ( d'!16.)
-  g,32 ( es'16.) r8 r4 r
+    \voiceOne es'2 ( d4)
+    \oneVoice r8 <des bes'>[ <des bes'> <des bes'> <des bes'> <des bes'>]
+    <des bes' >4( <c as'>8)\noBeam bes32 ( g'16.) as,32 ( f'16.) f,32 ( d'!16.)
+    g,32 ( es'16.) r8 r4 r
 
-  bes4 ~ bes16 g as f g es f d
-  es8-|  g-|  bes-|  es-|  g16 ( es) es8\trill
-  as16 ( es) es8\trill g16 ( es) es8\trill c'16 ( es,) es8\trill
-  bes'4 r8 c16 ( bes as g f  es)
+    bes4 ~ bes16 g as f g es f d
+    es8-|  g-|  bes-|  es-|  g16 ( es) es8\trill
+    as16 ( es) es8\trill g16 ( es) es8\trill c'16 ( es,) es8\trill
+    bes'4 r8 c16 ( bes as g f  es)
 
-  es4 ( d8) g16 ( f es d c  bes)
-  bes4 ( as8) es'16 ( d c bes as  g)
-  g4 ( f8) c'16 ( bes as g f  es)
-  d8. ( es32  f) es4 r
+    es4 ( d8) g16 ( f es d c  bes)
+    bes4 ( as8) es'16 ( d c bes as  g)
+    g4 ( f8) c'16 ( bes as g f  es)
+    d8. ( es32  f) es4 r
 
-  g'4 ~ g16 b c as g f es d
-  c b d c es d f es g8 r
-  f4 ~ f16 a bes g f es d c
-  bes a c bes d c es d f8 r
+    g'4 ~ g16 b c as g f es d
+    c b d c es d f es g8 r
+    f4 ~ f16 a bes g f es d c
+    bes a c bes d c es d f8 r
 
-  b,16 ( c des d es e f fis  g8)\turn g16. a32 (
-  [ bes8)-| r16 a (] g8)-|[ r16 f (] es8)-|[ r16 d]
-  d4\trill ( c4) r
-  <d f>4. <es g >16( <c es>) <bes d>8-| <c es\turn>
+    b,16 ( c des d es e f fis  g8)\turn g16. a32 (
+    [ bes8)-| r16 a (] g8)-|[ r16 f (] es8)-|[ r16 d]
+    d4\trill ( c4) r
+    <d f>4. <es g >16( <c es>) <bes d>8-| <c es\turn>
 
-  <d f> bes'-| r <f a> r <es g>-|
-  <d f>4. <es g >16( <c es>)  <bes d>8-|  <c es\turn>
-  <d f>-| <bes' d>-| r <g bes>-| r <es g>-|
-  \slashedGrace d8 f2 e16 ( f g  f)
+    <d f> bes'-| r <f a> r <es g>-|
+    <d f>4. <es g >16( <c es>)  <bes d>8-|  <c es\turn>
+    <d f>-| <bes' d>-| r <g bes>-| r <es g>-|
+    \slashedGrace d8 f2 e16 ( f g  f)
 
-  f2 e16 ( f g  f)
-  bes2 e,16 ( f g  f)
-  f2 fis16 ( g a  g)
-  g2 a16 ( bes c  bes)
+    f2 e16 ( f g  f)
+    bes2 e,16 ( f g  f)
+    f2 fis16 ( g a  g)
+    g2 a16 ( bes c  bes)
 
-  bes4 ~ bes8 d16 ( c bes a g  f)
-  f8\turn g16 ( es) d4 c\trill
-   bes8-|  bes'-| a\prall ( g) f\prall ( e)
-  \tempo "Adagio."
-   e2 ~ e16 ( f g  f)
+    bes4 ~ bes8 d16 ( c bes a g  f)
+    f8\turn g16 ( es) d4 c\trill
+    bes8-|  bes'-| a\prall ( g) f\prall ( e)
+    \tempo "Adagio."
+    e2 ~ e16 ( f g  f)
 
-  f2\fermata \tempo "Allegro." e16( f) g ( f)
-  d ( es) d ( es) c ( d) es ( d) b ( c) d ( c)
-  c2 c16 ( d es  d)
-  d2 d16 ( es f  es)
+    f2\fermata \tempo "Allegro." e16( f) g ( f)
+    d ( es) d ( es) c ( d) es ( d) b ( c) d ( c)
+    c2 c16 ( d es  d)
+    d2 d16 ( es f  es)
 
-  es2 \times 2/3 { f,16[ ( a c]} \times 2/3 { es[ f a]}
-   bes4) ~ bes16 a g f es d c bes
-  b ( c es  c) bes4 a\trill
-  bes16 bes bes8\trill es16 ( bes) bes8\trill d16 ( bes) bes8\trill
+    es2 \times 2/3 { f,16[ ( a c]} \times 2/3 { es[ f a]}
+    bes4) ~ bes16 a g f es d c bes
+    b ( c es  c) bes4 a\trill
+    bes16 bes bes8\trill es16 ( bes) bes8\trill d16 ( bes) bes8\trill
 
-  g'16 ( bes,) bes8\trill bes'4 ~ \times 4/6 { bes16[ a g f es d]}
-  \times 4/6 { c[ g' f es d c]} \times 4/6 { d[ f es d c bes]} \times 4/6 { a[ g f es d c]}
-  bes4.  a8[ ( <c es>) <a c>]
-  <bes d>4. <a  c>8[( <es' g>) <c es>]
+    g'16 ( bes,) bes8\trill bes'4 ~ \times 4/6 { bes16[ a g f es d]}
+    \times 4/6 { c[ g' f es d c]} \times 4/6 { d[ f es d c bes]} \times 4/6 { a[ g f es d c]}
+    bes4.  a8[ ( <c es>) <a c>]
+    <bes d>4. <a  c>8[( <es' g>) <c es>]
 
-  <d f>4. \slashedGrace f8 f'[-| \slashedGrace g, g'-| \slashedGrace a, a'-|]
-  \slashedGrace bes, bes'-| \slashedGrace c, c'-| \slashedGrace d, d'4-| r
-  r8  g,,,[ ( es'  g)]  c,8.[ ( a16)]
-  a4 ( bes) r
+    <d f>4. \slashedGrace f8 f'[-| \slashedGrace g, g'-| \slashedGrace a, a'-|]
+    \slashedGrace bes, bes'-| \slashedGrace c, c'-| \slashedGrace d, d'4-| r
+    r8  g,,,[ ( es'  g)]  c,8.[ ( a16)]
+    a4 ( bes) r
   }
 
   f''4 ~ f16 d es c d bes c a
-   bes8-|  f-| d-| f-|  bes-|  d-|
-   \tieNeutral <f as!>4 ~ <f as>8 <es g>-| <d f>-| <c es>-|
+  bes8-|  f-| d-| f-|  bes-|  d-|
+  \tieNeutral <f as!>4 ~ <f as>8 <es g>-| <d f>-| <c es>-|
   <bes d>-| c32 ( es16.)  d32[ ( f16.) es32 ( g16.)]  f32[ ( as16.) g32 ( bes16.)]
 
   \slashedGrace as8 c4 ( c8) bes4 as8
   g4 ~ g16 es f d es c d b
-   c8-|  g-|  es-|  g-|  c-|  es-|
-   g4 ~ g16 es f d es c d b
+  c8-|  g-|  es-|  g-|  c-|  es-|
+  g4 ~ g16 es f d es c d b
 
   c8 <g es'>[ <g es'> <g es'> <g es'> <g es'>]
   \voiceOne es'2 ( d4)
@@ -128,7 +128,7 @@ vOne =  \relative c'' {
   d2 d16 ( es f  es)
   es2 es16 ( f g  f)
   f2 f,32 ( as b d \times 2/3 { f16[ as b]}
-   c4) ~ c16 bes! as! g f es d c
+  c4) ~ c16 bes! as! g f es d c
 
   es ( d f  d) c4 b\trill
   \voiceOne as'16 ( des,) des8\trill f16 ( as,) as8\trill d16 ( f,) \once \override Script #'script-priority = #-100 f8^\trill^\flat
@@ -141,9 +141,9 @@ vOne =  \relative c'' {
   <es g>4. c'32 ( as16.)  bes32[ ( g16.) as32 ( f16.)]
 
   <e g>4. des'32 ( bes16.)  c32[ ( as16.) bes32 ( g16.)]
-   as32[ ( f16.) g32 ( es16.)]  f32[ ( d16.) es32 ( c16.)]  d32[ ( bes16.) c32 ( a16.)]
+  as32[ ( f16.) g32 ( es16.)]  f32[ ( d16.) es32 ( c16.)]  d32[ ( bes16.) c32 ( a16.)]
   bes8 \slashedGrace as! as'![-| \slashedGrace bes, bes'-| \slashedGrace d, d'-| \slashedGrace
-   f, f'-| \slashedGrace g, g'-|] \slashedGrace as,8
+  f, f'-| \slashedGrace g, g'-|] \slashedGrace as,8
   as'2. ~
 
   as16 g bes as c bes as g f es d c
@@ -177,9 +177,9 @@ vOne =  \relative c'' {
   <g bes>4. <as  c>16( <f as>) <es g>8-| <f as\turn>
 
   <g bes>8-|  es'-|  r <c es>-| r  <as c>-|
-   <g bes>4. <as  c>16( <f as>) <es g>8-| <f as\turn>
+  <g bes>4. <as  c>16( <f as>) <es g>8-| <f as\turn>
   <g bes>8-| <es' g> r <c es>-| r  <as c>-|
-   \slashedGrace g8 bes2 a16 ( bes c  bes)
+  \slashedGrace g8 bes2 a16 ( bes c  bes)
 
   bes2 a16 ( bes c  bes)
   es2 a,16 ( bes c  bes)
@@ -188,7 +188,7 @@ vOne =  \relative c'' {
 
   es4 ~ es8 g16 ( f es d c  bes)
   bes8\turn c16 ( as) g4 f\trill
-   es8-|  es'-| d\prall ( c) bes\prall ( a)
+  es8-|  es'-| d\prall ( c) bes\prall ( a)
   \tempo "Adagio."
   a2 ~ a16 ( bes c  bes)
 
@@ -198,7 +198,7 @@ vOne =  \relative c'' {
   g2 g16 ( as bes  as)
 
   as2 bes,32 ( d f as \times 2/3 { d16[ f as]}
-   c8.) bes16 as g f es d c bes as
+  c8.) bes16 as g f es d c bes as
   \voiceOne g8 s s2
   \oneVoice e16 ( f as  f) es4 d\trill
 
@@ -214,13 +214,13 @@ vOne =  \relative c'' {
 
   d4 ( es) r
   \bar "|."
-  }
+}
 
 vTwo =  \relative c, {
   r8  es[-| g-| bes-|  es-|  as-|]
   g4 r r
-   r8  es,[-| g-| bes-|  es-|  as-|]
-   g4 r r
+  r8  es,[-| g-| bes-|  es-|  as-|]
+  g4 r r
 
   \staffUp \voiceTwo f'2.
   \staffDown \voiceOne bes
@@ -247,10 +247,10 @@ vTwo =  \relative c, {
   bes4 a \oneVoice r
   r8 \Bass bes,,, ( bes'4) r
 
-   \Treble bes''8-| r bes-| r bes-| r
+  \Treble bes''8-| r bes-| r bes-| r
   r \Bass bes,,, ( bes'4) r
   \Treble bes''8-| r bes-| r bes-| r
-   r <bes d>[ <bes d> <bes d> <bes d> <bes d>]
+  r <bes d>[ <bes d> <bes d> <bes d> <bes d>]
 
   r <a c>[ <a c> <a c> <a c> <a c>]
   r <g bes>[ <g bes> <g bes> <g bes> <g bes>]
@@ -282,9 +282,9 @@ vTwo =  \relative c, {
   es,, r <f es'>
   \voiceOne es' ( d) \oneVoice r
 
-%rep volta
+  %rep volta
   r8  bes[-|  d-|  f-|  bes-|  es-|]
-   d4 r r
+  d4 r r
   \Treble \voiceOne r8 d es4 f8 g
   as2.
 
@@ -330,10 +330,10 @@ vTwo =  \relative c, {
 
   <bes d f as>
   r8  es,[-| g-|  bes-|  es-|  as-|]
-   g4 r r
+  g4 r r
   r8  es,[-| g-|  bes-|  es-|  as-|]
 
-   g4 r r
+  g4 r r
   \staffUp \voiceTwo f'2.
   \staffDown \voiceOne bes2.
   \Bass \oneVoice r8 as,,16 as' as, as' as, as' bes, bes' bes, bes'
@@ -386,7 +386,7 @@ vTwo =  \relative c, {
   \oneVoice es c' bes
   as \voiceOne r <es' g>
   \oneVoice <as, c>-| bes-| \voiceOne bes,-|
-   r8 es, ( es'4) r
+  r8 es, ( es'4) r
 
   \oneVoice r8 es, ( es'4) r
   r8 es, ( es') g-| as-| f-|
@@ -394,7 +394,7 @@ vTwo =  \relative c, {
   as, r <bes as'>
 
   \voiceOne as'4 ( g) r
-  }
+}
 
 vThree =  \relative c'' {
   s2. s s s
@@ -531,28 +531,28 @@ vThree =  \relative c'' {
   s
 
   es2 s4
-  }
-
-\score { {
-\context PianoStaff <<
-  \set PianoStaff.midiInstrument = "bright acoustic"
-  \context Staff = "up" <<
-    \Global \clef treble
-    \context Voice=VoiceI \vOne
-  >>
-  \context Staff = "down" <<
-    \Global \clef bass
-    \context Voice=VoiceI \vTwo
-    \context Voice=VoiceII \vThree
-  >>
->>
 }
-\layout {}
+
+\score {
+  {
+    \context PianoStaff <<
+      \set PianoStaff.midiInstrument = "bright acoustic"
+      \context Staff = "up" <<
+        \Global \clef treble
+        \context Voice=VoiceI \vOne
+      >>
+      \context Staff = "down" <<
+        \Global \clef bass
+        \context Voice=VoiceI \vTwo
+        \context Voice=VoiceII \vThree
+      >>
+    >>
+  }
+  \layout {}
 
   \midi {
     \tempo 4 = 108
-    }
+  }
 
 
 }
-

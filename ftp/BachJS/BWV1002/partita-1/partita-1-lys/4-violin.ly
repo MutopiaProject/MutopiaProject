@@ -28,10 +28,10 @@ ivViolinStaff =  \context Staff <<
 \score {
   \ivViolinStaff
   \layout { }
-  
+
   \midi {
     \tempo 4 = 109
-    }
+  }
 
 
   \header {
@@ -39,4 +39,3 @@ ivViolinStaff =  \context Staff <<
     opus = ""
   }
 }
-

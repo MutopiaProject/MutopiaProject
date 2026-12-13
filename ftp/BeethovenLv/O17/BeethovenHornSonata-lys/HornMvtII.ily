@@ -20,4 +20,3 @@ hornMvtII = \relative c''
   r8 \repeat unfold 4 {g,16.\sf g32 g8} g'^\mcresc g, g |
   g4\fermata r\fermata |
 }
-

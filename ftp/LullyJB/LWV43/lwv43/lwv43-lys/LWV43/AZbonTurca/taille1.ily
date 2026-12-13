@@ -28,4 +28,4 @@ sib4. re'8 re'4 re'4. re'8 re'4 |
 re'4. re'8 re'4 re'4. re'8 re'4 |
 re'4. sib8 sib4 sib4. sib8 sib4 |
 sib4. sib8 sib4 mib'4. mib'8 re'4 |
-re'4. 
+re'4.

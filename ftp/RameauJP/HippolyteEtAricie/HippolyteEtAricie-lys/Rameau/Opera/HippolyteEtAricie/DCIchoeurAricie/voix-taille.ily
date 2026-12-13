@@ -10,4 +10,4 @@ re'2 do'4 do' |
 do'2 do'8 r r4 |
 r2 sib4. sib8 |
 mib'2 mib'4 re' |
-sib2. 
+sib2.

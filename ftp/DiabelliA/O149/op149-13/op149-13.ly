@@ -18,8 +18,8 @@
   maintainerEmail = "ambs@cpan.org"
   maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"
 
- footer = "Mutopia-2013/01/06-419"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  footer = "Mutopia-2013/01/06-419"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
 
 \paper {
@@ -176,123 +176,123 @@ secondoUp =  {
       <c e>([ g <c e> g)]
       <d'-3 f-5>([ g, <d' f> g,)]
       <g c-2 e-4>[-. c(-3 b-2 c])-3
-       c4(-2 e-4
-       f c)
-       e(-4 c-2
-       g c)
-       c(-2 e-4
-       f c)
-       <bes c e-4> <bes c e>
-       <a-1 c-2 f-5> r
-     }
-      e'8([-5 c-3 bes-2 c)]
-      a([-1 c-3 f c)]
-      \set fingeringOrientations = #'(left)
-      <g-1 bes-2 c-3 e-5> r <g bes c e> r
-      <a-1 c-3 f-5> r <a c f> r
-      \set fingeringOrientations = #'(top)
-      e'([-5 c-3 bes c)]
-      a([-1 c-3 f c)]
-      \set fingeringOrientations = #'(left)
-      <g-1 bes-2 c-3 e-5> r <g bes c e> r
-      \set fingeringOrientations = #'(top)
-      f'([-5 c-2 a-1 c)]
-      f([ c a c)]
-      f4 r
-      \set fingeringOrientations = #'(left)
-      <f, a c-4> r
-      <f a c>2 \fermata \bar "|."
+      c4(-2 e-4
+      f c)
+      e(-4 c-2
+      g c)
+      c(-2 e-4
+      f c)
+      <bes c e-4> <bes c e>
+      <a-1 c-2 f-5> r
     }
-    \pageBreak
+    e'8([-5 c-3 bes-2 c)]
+    a([-1 c-3 f c)]
+    \set fingeringOrientations = #'(left)
+    <g-1 bes-2 c-3 e-5> r <g bes c e> r
+    <a-1 c-3 f-5> r <a c f> r
+    \set fingeringOrientations = #'(top)
+    e'([-5 c-3 bes c)]
+    a([-1 c-3 f c)]
+    \set fingeringOrientations = #'(left)
+    <g-1 bes-2 c-3 e-5> r <g bes c e> r
+    \set fingeringOrientations = #'(top)
+    f'([-5 c-2 a-1 c)]
+    f([ c a c)]
+    f4 r
+    \set fingeringOrientations = #'(left)
+    <f, a c-4> r
+    <f a c>2 \fermata \bar "|."
   }
+  \pageBreak
+}
 
-  secondoDown =  {
-    \time 2/4
-    \clef bass
-    \key f \major
-    \relative c, {
-      \accidentalStyle "modern"
-      \repeat volta 2 {
-	<f c' f>2 ~
-	<f c' f>
-	<f c' f>2 ~
-	<f c' f>
-	<f c' f>2 ~
-	<f c' f>
-	<c c'>4 <c c'>
-	<f f'> r
-      }
-      \repeat volta 2 {
-	<c g' c>4 r
-	<c g' c> r
-	<c g' c> r
-	<c g' c> r
+secondoDown =  {
+  \time 2/4
+  \clef bass
+  \key f \major
+  \relative c, {
+    \accidentalStyle "modern"
+    \repeat volta 2 {
+      <f c' f>2 ~
+      <f c' f>
+      <f c' f>2 ~
+      <f c' f>
+      <f c' f>2 ~
+      <f c' f>
+      <c c'>4 <c c'>
+      <f f'> r
+    }
+    \repeat volta 2 {
+      <c g' c>4 r
+      <c g' c> r
+      <c g' c> r
+      <c g' c> r
 
-	<c g' c> r
-	<c g' c> r
-	<g g'> <g g'>
-	<c c'> r
-	<f c' f>2 ~
-	<f c' f>
-	<f c' f>2 ~
-	<f c' f>
-	<f c' f>2 ~
-	<f c' f>
-	<c c'>4 <c c'>
-	<f f'> r
-      }
+      <c g' c> r
+      <c g' c> r
+      <g g'> <g g'>
       <c c'> r
+      <f c' f>2 ~
+      <f c' f>
+      <f c' f>2 ~
+      <f c' f>
+      <f c' f>2 ~
+      <f c' f>
+      <c c'>4 <c c'>
       <f f'> r
-      c8 r c' r
-      f, r f' r
-      <c, c'>4 r
-      <f f'> r
-      <c c'>8 r <c c'> r
-      <f c' f> r <f c' f> r
-      <f c' f> r <f c' f> r
-      <f c' f>4 r
-      <f, f'>4 r
-      <f f'>2\fermata \bar "|."
     }
+    <c c'> r
+    <f f'> r
+    c8 r c' r
+    f, r f' r
+    <c, c'>4 r
+    <f f'> r
+    <c c'>8 r <c c'> r
+    <f c' f> r <f c' f> r
+    <f c' f> r <f c' f> r
+    <f c' f>4 r
+    <f, f'>4 r
+    <f f'>2\fermata \bar "|."
   }
+}
 
-  \score{
-    \context PianoStaff  <<
-      \set PianoStaff.instrumentName = "Secondo"
-      \context Staff = "up"   \secondoUp
-      \context Dynamics = "dynamics" \secondoDynamics
-      \context Staff = "down" \secondoDown
+\score{
+  \context PianoStaff  <<
+    \set PianoStaff.instrumentName = "Secondo"
+    \context Staff = "up"   \secondoUp
+    \context Dynamics = "dynamics" \secondoDynamics
+    \context Staff = "down" \secondoDown
+  >>
+  \layout { }
+  \header { piece = "Allegro." }
+}
+
+\score{
+  \context PianoStaff <<
+    \set PianoStaff.instrumentName = "Primo"
+    \context Staff = "up"   \primoUp
+    \context Dynamics = "dynamics" \primoDynamics
+    \context Staff = "down" \primoDown
+  >>
+
+  \layout { }
+  \header { piece = "Allegro." }
+}
+
+\score{
+  \context PianoStaff  <<
+    \context Staff = "up"   <<
+      \applyMusic #unfold-repeats \primoUp
+      \applyMusic #unfold-repeats \secondoUp
     >>
-    \layout { }
-    \header { piece = "Allegro." }
-  }
-
-  \score{
-    \context PianoStaff <<
-      \set PianoStaff.instrumentName = "Primo"
-      \context Staff = "up"   \primoUp
-      \context Dynamics = "dynamics" \primoDynamics
-      \context Staff = "down" \primoDown
+    \context Staff = "down" <<
+      \applyMusic #unfold-repeats \primoDown
+      \applyMusic #unfold-repeats \secondoDown
     >>
+  >>
 
-    \layout { }
-    \header { piece = "Allegro." }
+  \midi {
+    \tempo 4 = 120
   }
 
-  \score{
-    \context PianoStaff  <<
-      \context Staff = "up"   <<
-	\applyMusic #unfold-repeats \primoUp
-	\applyMusic #unfold-repeats \secondoUp
-      >>
-      \context Staff = "down" <<
-	\applyMusic #unfold-repeats \primoDown
-	\applyMusic #unfold-repeats \secondoDown
-      >>
-    >>
-
-    \midi {
-      \tempo 4 = 120
-    }
-
-  }
+}

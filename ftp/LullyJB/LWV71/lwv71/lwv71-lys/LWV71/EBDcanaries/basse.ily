@@ -16,4 +16,4 @@ do8. si,16 la,8 sold,4. |
 la,8. si,16 do8 re8. mi16 fa8 |
 sol8. fa16 sol8 mi8. re16 do8 |
 fa,4. sol,4. |
-do,4. 
+do,4.

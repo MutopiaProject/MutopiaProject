@@ -6,11 +6,12 @@
 #(set-global-staff-size 17)
 
 \score {
-	\keepWithTag #'TenoreGermanTPart \music
-	\layout {}
-	\midi {\context {
-			\Score 
-			tempoWholesPerMinute = #(ly:make-moment 60 4)
-		}
-	}
+  \keepWithTag #'TenoreGermanTPart \music
+  \layout {}
+  \midi {
+    \context {
+      \Score
+      tempoWholesPerMinute = #(ly:make-moment 60 4)
+    }
+  }
 }

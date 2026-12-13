@@ -4,14 +4,14 @@ IIIViolinII =  \relative c''' {
   \clef "treble"
   \key g\major
 
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
   g8 g g | g g,16 a b c | d8 e fis | g g,16 a b c |
   %5
   d8 e fis | g g, r | b'16 a g fis e d |
   %8
   c8 a' c, | a'16 g fis e d c | b8 d g | fis a, c |
   %12
-  b d g | fis a, c | 
+  b d g | fis a, c |
   %14 Note: Written clearly as b8 d g in the manuscript, but must be b8 d fis.
   b8 d fis | g fis16 e d c |
   %16

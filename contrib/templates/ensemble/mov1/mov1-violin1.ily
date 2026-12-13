@@ -89,14 +89,14 @@
   | r8 gis'16 a b8 r r a,16 b cis8 r
   %75
   | r8 fis,16 gis a8 r r fis'16 gis a8 r
-    \setBeatStructureHalf \stemDown
+  \setBeatStructureHalf \stemDown
   | r8 a dis,fis b, dis fis,a \stemNeutral
   | dis,8 fis b, r r2
   | R1
   | r8 cis'16-\scrForte-\hideF d e8[ a] cis,e a,cis
   %80
   | r8 b16 cis d8[ b'] d, gis b, d
-    \setBeatStructureQuarter
+  \setBeatStructureQuarter
   | cis8 cis,16-\scrPiano-\hideP d e8 r r e16 fis g8 r
   | r2 r8 fis16-\scrPiano g a8^[ d]
   | gis,![ b d, gis] b,gis'16 a \once \stemUp b8 r

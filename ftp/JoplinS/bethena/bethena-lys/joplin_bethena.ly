@@ -1,10 +1,10 @@
 \version "2.18.2"
 
 
-                                %                   "BETHENA"
-                                %                by SCOTT JOPLIN
-                                %
-                                %  Please see "header.ly" for more information
+%                   "BETHENA"
+%                by SCOTT JOPLIN
+%
+%  Please see "header.ly" for more information
 
 \include "english.ly"
 \include "header.ly"
@@ -26,230 +26,230 @@ paperON = { \set Score.skipTypesetting = ##f }
 \include "outro.ly"
 
 playSilent =  {
-                                % 1-8
-    \introSilent      \bar "||" \break
+  % 1-8
+  \introSilent      \bar "||" \break
 
-                                % 9-24
-    \partOneSilent    \bar "||" \break
-                                % 25-28
-    \segueOneSilent
+  % 9-24
+  \partOneSilent    \bar "||" \break
+  % 25-28
+  \segueOneSilent
 
-                                % 29-45
-    \partTwoSilent
-                                % 46-52
-    \segueTwoSilent   \bar "||" \break
+  % 29-45
+  \partTwoSilent
+  % 46-52
+  \segueTwoSilent   \bar "||" \break
 
-                                % 53-68
-    \partThreeSilent  \bar "||" \break
-                                % 69-76
-    \segueThreeSilent  \bar "||" \break
+  % 53-68
+  \partThreeSilent  \bar "||" \break
+  % 69-76
+  \segueThreeSilent  \bar "||" \break
 
-                                % 77-97
-    \partFourSilent   \bar "||" \break
-                                % 98- 101
-    \segueFourSilent  \bar "||" \break
+  % 77-97
+  \partFourSilent   \bar "||" \break
+  % 98- 101
+  \segueFourSilent  \bar "||" \break
 
-                                % 102-118
-    \partFiveSilent
+  % 102-118
+  \partFiveSilent
 
-                                % 119-135
-    \partSixSilent
-                                % 136-140
-    \segueSixSilent   \bar "||" \break
+  % 119-135
+  \partSixSilent
+  % 136-140
+  \segueSixSilent   \bar "||" \break
 
-                                % 141-155
-    \partSevenSilent
-                                % 156-164
-    \outroSilent
+  % 141-155
+  \partSevenSilent
+  % 156-164
+  \outroSilent
 
-                                % Place a closing fermata over the final bar line
-    \once \override Score.RehearsalMark.self-alignment-X = #0.5
-    \once \override Score.RehearsalMark.Y-offset = #-3.5
-    \once \override Score.RehearsalMark.outside-staff-priority = #100
-    \mark \markup { \fermata }
+  % Place a closing fermata over the final bar line
+  \once \override Score.RehearsalMark.self-alignment-X = #0.5
+  \once \override Score.RehearsalMark.Y-offset = #-3.5
+  \once \override Score.RehearsalMark.outside-staff-priority = #100
+  \mark \markup { \fermata }
 
-    \bar "|."
+  \bar "|."
 }
 
 playSuper =  {
-    \introSuper
-    \partOneSuper
-    \segueOneSuper
-    \partTwoSuper
-    \segueTwoSuper
-    \partThreeSuper
-    \segueThreeSuper
-    \partFourSuper
-    \segueFourSuper
-    \partFiveSuper
-    \partSixSuper
-    \segueSixSuper
-    \partSevenSuper
-    \outroSuper
+  \introSuper
+  \partOneSuper
+  \segueOneSuper
+  \partTwoSuper
+  \segueTwoSuper
+  \partThreeSuper
+  \segueThreeSuper
+  \partFourSuper
+  \segueFourSuper
+  \partFiveSuper
+  \partSixSuper
+  \segueSixSuper
+  \partSevenSuper
+  \outroSuper
 }
 
 playRH =  {
-    \time 3/4
-    \key g \major
-    \clef treble
-    \introRH
-    \partOneRH
-    \segueOneRH
-    \key bf \major
-    \partTwoRH
-    \segueTwoRH
-    \key g \major
-    \partThreeRH
-    \segueThreeRH
-    \key f \major
-    \partFourRH
-    \segueFourRH
-    \key d \major
-    \partFiveRH
-    \partSixRH
-    \segueSixRH
-    \key g \major
-    \partSevenRH
-    \outroRH
+  \time 3/4
+  \key g \major
+  \clef treble
+  \introRH
+  \partOneRH
+  \segueOneRH
+  \key bf \major
+  \partTwoRH
+  \segueTwoRH
+  \key g \major
+  \partThreeRH
+  \segueThreeRH
+  \key f \major
+  \partFourRH
+  \segueFourRH
+  \key d \major
+  \partFiveRH
+  \partSixRH
+  \segueSixRH
+  \key g \major
+  \partSevenRH
+  \outroRH
 }
 
 playDynamics =  {
-    \introDynamics
-    \partOneDynamics
-    \segueOneDynamics
-    \partTwoDynamics
-    \segueTwoDynamics
-    \partThreeDynamics
-    \segueThreeDynamics
-    \partFourDynamics
-    \segueFourDynamics
-    \partFiveDynamics
-    \partSixDynamics
-    \segueSixDynamics
-    \partSevenDynamics
-    \outroDynamics
+  \introDynamics
+  \partOneDynamics
+  \segueOneDynamics
+  \partTwoDynamics
+  \segueTwoDynamics
+  \partThreeDynamics
+  \segueThreeDynamics
+  \partFourDynamics
+  \segueFourDynamics
+  \partFiveDynamics
+  \partSixDynamics
+  \segueSixDynamics
+  \partSevenDynamics
+  \outroDynamics
 }
 
 playLH =  {
-    \time 3/4
-    \key g \major
-    \clef bass
-    \introLH
-    \partOneLH
-    \segueOneLH
-    \key bf \major
-    \partTwoLH
-    \segueTwoLH
-    \key g \major
-    \partThreeLH
-    \segueThreeLH
-    \key f \major
-    \partFourLH
-    \segueFourLH
-    \key d \major
-    \partFiveLH
-    \partSixLH
-    \segueSixLH
-    \key g \major
-    \partSevenLH
-    \outroLH
+  \time 3/4
+  \key g \major
+  \clef bass
+  \introLH
+  \partOneLH
+  \segueOneLH
+  \key bf \major
+  \partTwoLH
+  \segueTwoLH
+  \key g \major
+  \partThreeLH
+  \segueThreeLH
+  \key f \major
+  \partFourLH
+  \segueFourLH
+  \key d \major
+  \partFiveLH
+  \partSixLH
+  \segueSixLH
+  \key g \major
+  \partSevenLH
+  \outroLH
 }
 
 playSub =  {
-    \introSub
-    \partOneSub
-    \segueOneSub
-    \partTwoSub
-    \segueTwoSub
-    \partThreeSub
-    \segueThreeSub
-    \partFourSub
-    \segueFourSub
-    \partFiveSub
-    \partSixSub
-    \segueSixSub
-    \partSevenSub
-    \outroSub
+  \introSub
+  \partOneSub
+  \segueOneSub
+  \partTwoSub
+  \segueTwoSub
+  \partThreeSub
+  \segueThreeSub
+  \partFourSub
+  \segueFourSub
+  \partFiveSub
+  \partSixSub
+  \segueSixSub
+  \partSevenSub
+  \outroSub
 }
 
 scoreSuper =  {
-    \new Dynamics = "super" {
-        <<
-            \playSilent
-            \playSuper
-        >>
-    }
+  \new Dynamics = "super" {
+    <<
+      \playSilent
+      \playSuper
+    >>
+  }
 }
 
 scoreRH =  {
-    \new Staff = "rh" {
-        <<
-            \playSilent
+  \new Staff = "rh" {
+    <<
+      \playSilent
 %%%            \playSuper
-            \playRH
-        >>
-    }
+      \playRH
+    >>
+  }
 }
 
 scoreDynamics =  {
-    \new Dynamics = "dyn" {
-        <<
-            \playSilent
-            \playDynamics
-        >>
-    }
+  \new Dynamics = "dyn" {
+    <<
+      \playSilent
+      \playDynamics
+    >>
+  }
 }
 
 scoreLH =  {
-    \new Staff = "lh" {
-        \set Staff.pedalSustainStyle = #'mixed
-        <<
-            \playSilent
-            \playLH
+  \new Staff = "lh" {
+    \set Staff.pedalSustainStyle = #'mixed
+    <<
+      \playSilent
+      \playLH
 %%%            \playSub
-        >>
-    }
+    >>
+  }
 }
 
 scoreSub =  {
-    \new Dynamics = "sub" {
-        <<
-            \playSilent
-            \playSub
-        >>
-    }
+  \new Dynamics = "sub" {
+    <<
+      \playSilent
+      \playSub
+    >>
+  }
 }
 
 scoreAll =  {
-    \new PianoStaff {
-        \set PianoStaff.midiInstrument = "honky-tonk"
-        %% \set PianoStaff.followVoice = ##t
-        \set PianoStaff.connectArpeggios = ##t
-        %% \accidentalStyle piano
-        <<
-            \scoreSuper
-            \scoreRH
-            \scoreDynamics
-            \scoreLH
-            \scoreSub
-        >>
-    }
+  \new PianoStaff {
+    \set PianoStaff.midiInstrument = "honky-tonk"
+    %% \set PianoStaff.followVoice = ##t
+    \set PianoStaff.connectArpeggios = ##t
+    %% \accidentalStyle piano
+    <<
+      \scoreSuper
+      \scoreRH
+      \scoreDynamics
+      \scoreLH
+      \scoreSub
+    >>
+  }
 }
 
-                                % PAPER ONLY, NO MIDI
+% PAPER ONLY, NO MIDI
 \score {
-    \scoreAll
-    \layout { }
+  \scoreAll
+  \layout { }
 }
 
 
 
-                                % ALL REPEATS, MIDI ONLY
+% ALL REPEATS, MIDI ONLY
 \score {
-    \unfoldRepeats \scoreAll
-    \midi {
-        \tempo 4=150
-    }
+  \unfoldRepeats \scoreAll
+  \midi {
+    \tempo 4=150
+  }
 }
 
 

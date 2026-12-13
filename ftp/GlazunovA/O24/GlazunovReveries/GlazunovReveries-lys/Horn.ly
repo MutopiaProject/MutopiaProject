@@ -18,4 +18,3 @@ instrument = "Horn in F"
     << \horn \outline >>
   }
 }
-

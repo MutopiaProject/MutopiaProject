@@ -20,7 +20,7 @@ l'a -- stu -- to cac -- cia -- tor.
 
 E "chi é a" mal far di -- spo -- sto,
 non bra -- ma che si ve -- da l'in -- gan -- no del suo cor, __
-l'in -- gan -- no del suo cor, __ _ 
+l'in -- gan -- no del suo cor, __ _
 l'in -- gan -- no del suo cor;
 
 e "chi é a" mal far di -- spo -- sto,

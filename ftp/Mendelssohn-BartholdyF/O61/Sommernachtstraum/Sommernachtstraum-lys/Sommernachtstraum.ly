@@ -1,7 +1,7 @@
 \header{
-filename =	"Sommernachtstraum.ly"
-enteredby =	"Felix Braun"
-license =	"CC0-1.0"
+  filename =	"Sommernachtstraum.ly"
+  enteredby =	"Felix Braun"
+  license =	"CC0-1.0"
 }
 
 \version "2.16.0"
@@ -22,30 +22,30 @@ license =	"CC0-1.0"
 \include "sntheader.ly" % must come last
 
 violini = \context GrandStaff = violini_group <<
-	\violinoBStaff
-	\violinoCStaff
+  \violinoBStaff
+  \violinoCStaff
 >>
 
 bassi = \context GrandStaff = bassi_group <<
-	\violoncelloStaff
-	\contrabassoStaff
+  \violoncelloStaff
+  \contrabassoStaff
 >>
 
 \score{
-        << 
-	  \context StaffGroup <<
-		\flautiStaff
-		\oboiStaff
-		\clarinettiStaff
-		\fagottiStaff
-		\corniStaff
-	  >>
-	  \context StaffGroup <<
-		\violini
-		\violaStaff
-		\bassi
-	   >>
->>
-	\include "sntpaper.ly"
-	\include "sntmidi.ly"
+  <<
+    \context StaffGroup <<
+      \flautiStaff
+      \oboiStaff
+      \clarinettiStaff
+      \fagottiStaff
+      \corniStaff
+    >>
+    \context StaffGroup <<
+      \violini
+      \violaStaff
+      \bassi
+    >>
+  >>
+  \include "sntpaper.ly"
+  \include "sntmidi.ly"
 }

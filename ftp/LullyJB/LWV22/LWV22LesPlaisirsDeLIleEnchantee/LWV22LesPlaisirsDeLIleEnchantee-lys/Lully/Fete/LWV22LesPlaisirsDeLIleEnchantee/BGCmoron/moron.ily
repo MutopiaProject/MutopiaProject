@@ -26,4 +26,4 @@ re2 r |
 r r4 la |
 re2. la4 |
 sib8 [ la ] sol [ fa ] mi4. fa8 |
-re2. 
+re2.

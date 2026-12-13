@@ -25,8 +25,10 @@
         \global \includeNotes "voix-basse"
       >> \includeLyrics "paroles-basse"
     >>
-    \new Staff << \instrumentName \markup Basses
-                  \global \includeNotes "basse" >>
+    \new Staff <<
+      \instrumentName \markup Basses
+      \global \includeNotes "basse"
+    >>
   >>
   \layout {
     indent = \largeindent

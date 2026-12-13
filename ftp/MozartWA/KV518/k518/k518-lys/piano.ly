@@ -53,8 +53,10 @@ lower = \relative a {
   r4 r8 f' d g |
   e4 r8 es c f |
   d( c bes) a4 bes8 |
-  << { c4. f8( e es) | d( c bes) a } 
-     { c,4. f8 e es | d c bes a } >> r \clef violin <d' bes'> |
+  <<
+    { c4. f8( e es) | d( c bes) a }
+    { c,4. f8 e es | d c bes a }
+  >> r \clef violin <d' bes'> |
   << { a'16 c a c bes c a8 } \\ { c,4. f8 } >> r
 
   \bar "|."

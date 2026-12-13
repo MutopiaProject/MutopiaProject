@@ -24,11 +24,11 @@ SgMaContrabasso =
 
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 3 8)
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoI
 
@@ -48,37 +48,37 @@ SgMaContrabasso =
   d8 r r r4 r8
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   r4 r8 c \Pizz r r
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   r4 r8 c r r
   R1 * 6/8 * 2
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   r8 fis,-. \Arco \pp \< a-. r c-. ees-. \!
   c'8-.  ees,16-. \f \< ([c-.])a'8-. c,16-. ([a-.])ees'8-. a16-. ([fis-.]) \!
   d'8-. \ff r r ees, r r
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   r4 r8 r4 g,8 \ff
   R1 * 6/8 * 5
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   r4 r8 b4. \ff
   c4. \fz \< ~ c8 \! r r
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   \override DynamicLineSpanner #'staff-padding = #2
   r4 r8 r4 a16 \f fis
@@ -99,7 +99,7 @@ SgMaContrabasso =
   d-> \fz ~
 
   \tag #'partScore
-     \noPageTurn
+  \noPageTurn
 
   <<{d ~}{s8 s \< s4 s8 s8 \!}>>
   d8 d-. \f \< [f-.] bes4-> \! a8-> ~
@@ -124,7 +124,7 @@ SgMaContrabasso =
   R1 * 6/8
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \mark \default    % Mark C - mesure 54
 
@@ -153,16 +153,16 @@ SgMaContrabasso =
   f8 \pp r r r f' \Pizz r8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #1
+  \once \override Score.MetronomeMark #'X-offset = #1
   \TempoIRit
 
   R1 * 6/8
   \tag #'partScore
-    \noBreak
+  \noBreak
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \TempoIinTempo
 
   \mark \default    % Mark D - mesure 73
@@ -180,7 +180,7 @@ SgMaContrabasso =
     \dynamicLineSpannerStandard
   }
   \elseTag #'partScore {
-     r4 r8 c'4. \p ( f,2.
+    r4 r8 c'4. \p ( f,2.
     _\footnote \markup {"(4)"} #'(1 . 0) \markup {\italic "4 - According to N. Simrock 1885"} \bracketedPP
     ) ~
   }
@@ -189,16 +189,20 @@ SgMaContrabasso =
   r bes' \Pizz \pp f r c' bes
   r f' d r c ees
   r \< ees d r ees d
-  
-  <<{r ees r c,4.\Arco ~}{s4. 
 
-  \tag #'partScore {
-    s4 \fp -\tweak #'minimum-length #8 \>
-  }
-  \elseTag #'partScore {
-    s4 \fp \>
-  }
-  s16 s \!}>>
+  <<
+    {r ees r c,4.\Arco ~}{
+      s4.
+
+      \tag #'partScore {
+        s4 \fp -\tweak #'minimum-length #8 \>
+      }
+      \elseTag #'partScore {
+        s4 \fp \>
+      }
+      s16 s \!
+    }
+  >>
   c8 \! r r r4 r8
   c \bracketedPP \Pizz r r c r r
   c r r r4 r8
@@ -305,13 +309,14 @@ SgMaContrabasso =
   fis ( \< [d]) b' ([fis]) d' ([b])\!
 
   \tag #'partScore {
-    <<{
-      c!8 \f ( c, ) c4 r8 r
-      c'8 \ff ( c, ) c4 r8 r
-      c'8 ( c, ) c4 r8 r
-      c'8 ( c, ) c4 r8 r
-      c'8 ( c, ) c4 r8 r
-      c'8 ( c, ) c4 r8 r
+    <<
+      {
+        c!8 \f ( c, ) c4 r8 r
+        c'8 \ff ( c, ) c4 r8 r
+        c'8 ( c, ) c4 r8 r
+        c'8 ( c, ) c4 r8 r
+        c'8 ( c, ) c4 r8 r
+        c'8 ( c, ) c4 r8 r
       }
       \new Voice
       {
@@ -319,7 +324,8 @@ SgMaContrabasso =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #2
         \repeat percent 6 {s2.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     c'!8 \f ( c, ) c4 r8 r
@@ -423,7 +429,7 @@ SgMaContrabasso =
   R1 * 6/8 * 9
 
   \tag #'partScore
-    \pageTurn  % pour améliorer la mise en page
+  \pageTurn  % pour améliorer la mise en page
 
   \mark \default    % Mark M - mesure 237
 
@@ -486,13 +492,13 @@ SgMaContrabasso =
   f4.: f8 r r
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIPaPAcc
 
   R1 * 6/8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   r4 r8 r4 f'16-. \ff a-.
   d8-> f, a d-> f, a
@@ -519,21 +525,22 @@ SgMaContrabasso =
   \mark \default    % Mark P - mesure 287
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'padding = #2 % Pour éviter la confusion avec les répétitions
+  \once \override Score.MetronomeMark #'padding = #2 % Pour éviter la confusion avec les répétitions
 
   \TempoITempoPrimo
 
   \tag #'partScore {
-    <<{
-      d2. ~
-      d ~
-      d ~
-      d ~
-      d ~
-      d ~
-      d ~
-      d \dim ~
-      d ~
+    <<
+      {
+        d2. ~
+        d ~
+        d ~
+        d ~
+        d ~
+        d ~
+        d ~
+        d \dim ~
+        d ~
       }
       \new Voice
       {
@@ -541,7 +548,8 @@ SgMaContrabasso =
         \override PercentRepeat #'transparent = ##t
         \override PercentRepeatCounter #'staff-padding = #1
         \repeat percent 9 {s2.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     d2. ~
@@ -586,9 +594,9 @@ voiceSgMaContrabasso = \new Voice {
   \time 6/8
   \set Staff.instrumentName = \markup {\fontsize #3 "Contrabassi"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Cb."
+  \set Staff.shortInstrumentName = "Cb."
   \set Staff.midiInstrument = "string ensemble 1"
   \key d \minor
   \clef bass

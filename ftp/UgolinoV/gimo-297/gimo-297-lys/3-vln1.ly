@@ -4,7 +4,7 @@ IIIViolinI =  \relative c''' {
   \clef "treble"
   \key g\major
 
-  \set Score.skipBars = ##t 
+  \set Score.skipBars = ##t
   g8 g g | g g,16 a b c | d8 e fis | g g,16 a b c |
   %5
   d8 e fis | g g, r | b'16 a g fis e d |

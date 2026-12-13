@@ -21,9 +21,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/07/02-2029"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/07/02-2029"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % ------------------------------
@@ -43,7 +43,7 @@
     \line { \hspace #32 Le premier soin du propriétaire, quand il est arrivé à }
     \line { \hspace #30 sa ferme, doit etre de saluer ses Pénates domestiques; }
     \line { \hspace #30 puis le meme jour, s'il en a le loisir, qu'il fasse le }
-    \line { \hspace #30 tour de son domaine; qu'il voie l'état des cultures; les } 
+    \line { \hspace #30 tour de son domaine; qu'il voie l'état des cultures; les }
     \line { \hspace #30 travaux achevés, ceux qui ne le sont pas. }
     \line { \hspace #28 (CATON: "De ne rustica" traduction A. JEANROY et A. PEUCH) }
     \line { \null }
@@ -61,20 +61,20 @@ forceHShiftOne = \once \override NoteColumn.force-hshift = -1
 forceHShiftTwo = \once \override NoteColumn.force-hshift = -0.3
 forceHShiftThree = \once \override NoteColumn.force-hshift = -1.6
 
-tweakF = \once \override DynamicText.extra-offset = #'(-1.75 . -4) 
+tweakF = \once \override DynamicText.extra-offset = #'(-1.75 . -4)
 tweakTempo = \once \override TextScript.extra-offset = #'(-2 . 2)
-tweakFTwo = \once \override DynamicText.extra-offset = #'(0 . -4) 
+tweakFTwo = \once \override DynamicText.extra-offset = #'(0 . -4)
 tweakDanse = \once \override TextScript.extra-offset = #'(0 . -1.5)
-tweakPp = \once \override DynamicText.extra-offset = #'(-3 . -2) 
+tweakPp = \once \override DynamicText.extra-offset = #'(-3 . -2)
 tweakRest = \once \override Rest.extra-offset = #'(0.5 . 0)
 tweakP = \once \override DynamicText.extra-offset = #'(-1 . -1)
 tweakCombien = \once \override TextScript.extra-offset = #'(0 . 2)
 tweakPTwo = \once \override DynamicText.extra-offset = #'(0 . -2.5)
 tweakHairpin = \once \override Hairpin.extra-offset = #'(0 . -2.5)
 tweakFThree = \once \override DynamicText.extra-offset = #'(-2 . -1)
-tweakFFour = \once \override DynamicText.extra-offset = #'(0 . -1) 
+tweakFFour = \once \override DynamicText.extra-offset = #'(0 . -1)
 
-shapeOne = \shape #'((0 . 1.5) (0 . 1.5) (0 . 1.5) (0 . 1.5)) Slur 
+shapeOne = \shape #'((0 . 1.5) (0 . 1.5) (0 . 1.5) (0 . 1.5)) Slur
 shapeTwo = \shape #'((0 . -1.25) (0 . 0) (0 . 0) (0 . 0)) Slur
 shapeThree = \shape #'((0 . -0.75) (0 . -.25) (0 . 0) (0 . 0)) Slur
 shapeFour = \shape #'((0 . -3) (0 . 0) (0 . 0) (0 . -3)) Slur
@@ -116,7 +116,7 @@ highVoice = \relative {
   b4 e,8 fs a4 |
   e8 fs a4 ) s4 |
   s2. |
-  
+
   \barNumberCheck 9
   s2. * 4 |
   \staffDown
@@ -125,7 +125,7 @@ highVoice = \relative {
   \staffUp
   a4 ( b d |
   a4 b d ) |
-  
+
   \barNumberCheck 17
   fs'8 ( a ) r4 fs!8 ( a ) |
   r4 fs8 ( a ) r4 |
@@ -135,7 +135,7 @@ highVoice = \relative {
   fs4 cs 2 |
   b2 d4 ~ |
   d4 b2 ) |
-  
+
   \barNumberCheck 25
   b8 ( g f?4 b8 g |
   f?4 b8 g f?4 ) |
@@ -147,17 +147,17 @@ highVoice = \relative {
   <g a>4 ( <gs b> <a d> ) |
   <g a>4 ( <gs b> <a d> ) |
   \staffUp
-  
+
   \barNumberCheck 33
   r4 ( fs''8 cs' fs4 ) |
   r4 ( e,8 b'? d4 ) |
   r4 ( fs,8 cs' fs4 ) |
   r4 ( e,8 b'? d4 ) |
-  b,4\rest ds,8 ( es gs4 ) | 
+  b,4\rest ds,8 ( es gs4 ) |
   b4\rest ds,8 ( es gs4 ) |
   b4\rest ds,8 ( es gs4 ) |
   b4\rest ds,8 ( es gs4 ) |
-  
+
   % \barNumberCheck 41
   \staffDown
   \acciaccatura { <b,, b'>8 } <b fs' b>4-> ~ q8 r r4 |
@@ -173,7 +173,7 @@ highVoice = \relative {
 
 upperMiddle = \relative {
   s2. * 8 |
-  
+
   \barNumberCheck 9
   s2. * 4
   \staffDown
@@ -182,7 +182,7 @@ upperMiddle = \relative {
   \staffUp
   f'!4 g a |
   f4 g a |
-  
+
   \barNumberCheck 17
   b4 ( cs e |
   b4 cs e |
@@ -192,27 +192,27 @@ upperMiddle = \relative {
   e4 fs a ) |
   \shapeThree d,4 ( e g  |
   d4 e g ) |
-  
+
   \barNumberCheck 25
   r4 b,2-> |
   b2-> b4-> |
   r4 a2-> |
   a2-> a4-> |
   s2. * 4 |
-  
+
   \barNumberCheck 33
-  s4 <bf' d> <bf! d> | 
+  s4 <bf' d> <bf! d> |
   s4 <bf c!> q |
-  s4 <bf d> <bf! d> | 
+  s4 <bf d> <bf! d> |
   s4 <bf c!> q |
   s2. * 4 |
-  
+
   \barNumberCheck 41
 }
 
 lowerMiddle = \relative {
   s2. * 8 |
-  
+
   \barNumberCheck 9
   c!8 ( d fs4 c8 d |
   fs4 c8 d fs!4 |
@@ -221,7 +221,7 @@ lowerMiddle = \relative {
   b,2 f'4\rest |
   b,2 f'4\rest |
   s2. * 2 |
-  
+
   \barNumberCheck 17
   s2. * 4 |
   \staffUp
@@ -230,10 +230,10 @@ lowerMiddle = \relative {
   a2. _~ |
   a2 \tweakRest a4\rest |
   \staffDown
-  
+
   \barNumberCheck 25
   s2. * 8 |
-  
+
   \barNumberCheck 33
   \staffUp
   \shapeSix fs'2. _( |
@@ -245,7 +245,7 @@ lowerMiddle = \relative {
   fs'2_> g,4\rest |
   fs'2_> g,4\rest |
   fs'2_> g,4\rest |
-  
+
   \barNumberCheck 41
 }
 
@@ -260,19 +260,19 @@ lowVoice = \relative {
   fss,4 <cs' d> <b? d> |
   <gs, gs'>4-> <fs fs'>-. <e e'>-. |
   <d d'>4-> <cs cs'>-. <b b'>-.
-  
+
   \barNumberCheck 9
   \forceHShiftThree <bf bf'>4-> <bf! bf'!>-. \forceHShiftThree <bf! bf'!>-. |
   <bf bf'>4-> \forceHShiftThree <bf! bf'!>-. <bf! bf'!>-. |
   \forceHShiftThree <bf bf'>4-> <bf! bf'!>-. \forceHShiftThree <bf! bf'!>-. |
   <bf bf'>4-> \forceHShiftThree <bf! bf'!>-. <bf! bf'!>-. |
-  \forceHShiftTwo a'2 ( e4 
+  \forceHShiftTwo a'2 ( e4
   \forceHShiftTwo a2 )r4 |
   s2. * 2 |
-  
+
   \barNumberCheck 17
   s2. * 8 |
-  
+
   \barNumberCheck 25
   \shapeFour fs'4 ( g _\indig a |
   fs4 g a ) |
@@ -282,14 +282,14 @@ lowVoice = \relative {
   <d d'>4-. <c? c'?>-. <b b'>-. |
   <e e'>4-. <d d'>-. <c c'>-. |
   <e e'>2-> r4 |
-  
+
   \barNumberCheck 33
   s2. * 4 |
   f''4\rest <b, c?> q |
   f'4\rest <b, c?> q |
   f'4\rest <b, c?> q |
   f'4\rest <b, c?> q |
-  
+
   \barNumberCheck 41
   <b,,, b'>4-> <cs cs'>-. <e e'>-. |
   <b' b'>4-> <cs cs'>-. <e e'>-. |
@@ -307,31 +307,31 @@ lowVoice = \relative {
 dynamicsHigh = {
   \tweakF \tweakTempo s2. \f -\determine |
   s2. * 3 |
-  \tweakFTwo s2. \f 
+  \tweakFTwo s2. \f
   \tweakDanse s2 -\danseOne s4 |
   \break
   s2. -\danseTwo |
   s2. |
-  
+
   \barNumberCheck 9
   s2. * 4 |
   \break
   s2. -\noir |
   s2. * 3 |
-  
+
   \barNumberCheck 17
   \tweakPp s2. \pp |
   s2. * 3 |
   s4 s -\rebond s |
   s2. * 3 |
   \break
-  
+
   \barNumberCheck 25
   \tweakP s2. \p |
   s2. * 3 |
   \tweakFFour s4 \f s-\toussez s |
   s2. * 3 |
-  
+
   \barNumberCheck 33
   s2. \p |
   s2. * 2 |
@@ -341,7 +341,7 @@ dynamicsHigh = {
   s4 \tweakHairpin s \< s |
   s2 s4 \! |
   s2 -\refuse s4 -\remuez |
-  
+
   \barNumberCheck 41
   s2. * 3 |
   s2. -\prison |
@@ -350,7 +350,7 @@ dynamicsHigh = {
 dynamics = {
   s2 s4 -\fier |
   s2. * 7 |
-  
+
   \barNumberCheck 9
   s4 s -\plates s |
   s2. * 3 |
@@ -358,20 +358,20 @@ dynamics = {
   s2. |
   s2. -\mains |
   s2. |
-  
+
   \barNumberCheck 17
   s2. -\porter |
   s2. * 3 |
   s2. -\glissent |
   s2. * 3 |
-  
+
   \barNumberCheck 25
   s2. * 8 |
-  
+
   \barNumberCheck 33
   s2. -\embrasse |
   s2. * 7 |
-  
+
   \barNumberCheck 41
   \tweakFThree s2. \f |
   s2. * 3 |
@@ -413,7 +413,7 @@ lower = {
   markup-system-spacing.basic-distance = #6      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
   last-bottom-spacing.basic-distance = #11       %-pads music from copyright block
-  
+
   % --- Set these to false after all editing is finished
   ragged-bottom = ##f
   ragged-last-bottom = ##f
@@ -427,7 +427,7 @@ lower = {
     \new Dynamics { \global \dynamics }
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -438,7 +438,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -450,7 +450,7 @@ lower = {
       \new Staff = "lower" \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 208
   }
 }

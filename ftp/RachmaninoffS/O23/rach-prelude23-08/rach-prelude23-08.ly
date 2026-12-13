@@ -6,36 +6,36 @@
 #(set-global-staff-size 18)
 
 \paper {
-    top-margin = 8\mm                              %-minimum: 8 mm
-    top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
-    markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
-    top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-    last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
-    ragged-bottom = ##f
-    ragged-last-bottom = ##f
+  top-margin = 8\mm                              %-minimum: 8 mm
+  top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
+  markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
+  top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
+  last-bottom-spacing.padding = #2               %-min #1.5 -pads music from copyright block
+  ragged-bottom = ##f
+  ragged-last-bottom = ##f
 }
 
 \header {
-    title = "Prelude VIII"
-    composer = "Sergei Rachmaninoff (1873-1943)"
-    opus = "Op. 23"
-    %piece = "Left-aligned header"
-    date = "1901"
-    style = "Romantic"
-    source = "Gutheil, 1904"
+  title = "Prelude VIII"
+  composer = "Sergei Rachmaninoff (1873-1943)"
+  opus = "Op. 23"
+  %piece = "Left-aligned header"
+  date = "1901"
+  style = "Romantic"
+  source = "Gutheil, 1904"
 
-    maintainer = "Glen Larsen"
-    maintainerEmail = "glenl.glx at gmail.com"
-    license = "CC-BY-SA-4.0"
+  maintainer = "Glen Larsen"
+  maintainerEmail = "glenl.glx at gmail.com"
+  license = "CC-BY-SA-4.0"
 
-    mutopiatitle = "Prelude Op. 23, No. 8"
-    mutopiaopus = "Op. 23"
-    mutopiacomposer = "RachmaninoffS"
-    mutopiainstrument = "Piano"
+  mutopiatitle = "Prelude Op. 23, No. 8"
+  mutopiaopus = "Op. 23"
+  mutopiacomposer = "RachmaninoffS"
+  mutopiainstrument = "Piano"
 
- footer = "Mutopia-2015/10/21-2057"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/10/21-2057"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 %--------Definitions
@@ -69,7 +69,7 @@ global = {
 upperStaffA =   \relative c' {
   \setBeatStructureFourth \slurDown
   \partial 2.
-    c16( a' fis a,) des( bes' g bes,) d( b' aes b,)
+  c16( a' fis a,) des( bes' g bes,) d( b' aes b,)
   | b'4\rest ees,16( c' aes c,) aes'( f' des f,) g( ees'c ees,) b'\rest_\scrCresc c( aes c,) b'\rest des( aes des,)
   | b'16\rest ees( aes, c,) aes'( f' c f,) c'( g' ees g,) c( aes' f aes,) des( bes' g bes,) ees( c' aes c,)
   | b4\rest ees,16( c' aes c,) aes'( ees' des f,) g( ees'c ees,) b'\rest_\scrCresc c( aes c,) b'\rest des( aes des,)
@@ -193,7 +193,7 @@ upperStaffA =   \relative c' {
 
 upperStaffB =   \relative c' {
   \partial 2.
-    c4 des des
+  c4 des des
   | s4 ees aes g s2
   | s4 aes c c des ees
   | s4 ees,\p aes g s2
@@ -333,7 +333,7 @@ upperStaffC = {
 
 midDynamics = {
   \partial 2.
-    s16 s8.\< s4 s16 s8.\f
+  s16 s8.\< s4 s16 s8.\f
   | s1.\p
   | s2. s2\< s8. s16\!
   | s1.
@@ -430,7 +430,7 @@ midDynamics = {
 
 lowerStaffA = \relative c, {
   \partial 2. \oneVoice
-    r4 r2
+  r4 r2
   | aes4^> ees''\( aes c f fes
   | ees4 c aes f fes ees\)
   | aes,,4^> ees''\( aes c f fes
@@ -548,7 +548,7 @@ lowerStaffA = \relative c, {
 
 lowerStaffB = \relative c'{
   \partial 2.
-    s2.
+  s2.
   | s1.*4
   %5
   | s2 \shpSlurA f4( ees) \shpSlurA des( c)
@@ -653,15 +653,15 @@ lowerStaff = <<{ \lowerStaffA }\\{ \lowerStaffB }>>
 
 %-------Typeset music and generate midi
 \score {
-    \context PianoStaff \with {
-      \mergeDifferentlyHeadedOn
-      \mergeDifferentlyDottedOn
-    } <<
-        \set PianoStaff.midiInstrument = "acoustic grand"
-        \new Staff = "upper" { \clef treble \global \upperStaff }
-        \new Dynamics        { \midDynamics                     }
-        \new Staff = "lower" { \clef bass   \global \lowerStaff }
-    >>
-    \layout{ }
-    \midi  { }
+  \context PianoStaff \with {
+    \mergeDifferentlyHeadedOn
+    \mergeDifferentlyDottedOn
+  } <<
+    \set PianoStaff.midiInstrument = "acoustic grand"
+    \new Staff = "upper" { \clef treble \global \upperStaff }
+    \new Dynamics        { \midDynamics                     }
+    \new Staff = "lower" { \clef bass   \global \lowerStaff }
+  >>
+  \layout{ }
+  \midi  { }
 }

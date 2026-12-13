@@ -14,9 +14,9 @@
     \set Score.skipBars = ##t
     \compressFullBarRests
 
-	\time 2/4
+    \time 2/4
     \tempo "Andante."
-	\violaPart
+    \violaPart
   >>
 
   \midi {

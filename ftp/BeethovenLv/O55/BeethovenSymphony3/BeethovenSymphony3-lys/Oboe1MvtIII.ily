@@ -151,8 +151,8 @@ oboeOneMvtIII = \relative c'''
     \repeat unfold 3 {c2 c4 |}
     c4 r r |
     r r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      f\pDolce |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    f\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
     ees a, c |
@@ -306,4 +306,3 @@ oboeOneMvtIII = \relative c'''
   ees\ff r r |
   R2.^\fermataMarkup |
 }
-

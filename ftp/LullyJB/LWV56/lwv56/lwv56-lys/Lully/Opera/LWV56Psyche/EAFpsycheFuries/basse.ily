@@ -98,5 +98,3 @@ do1 |
 sol,2 re4 |
 do4 sib,4 fa,2 |
 sib,4. |
-
-

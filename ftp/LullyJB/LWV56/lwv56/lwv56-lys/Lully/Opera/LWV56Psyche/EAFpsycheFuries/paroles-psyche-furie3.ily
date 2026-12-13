@@ -12,7 +12,7 @@ non non non non n'at -- tends rien de fa -- vo -- ra -- ble
 ja -- mais dans les en -- fers on ne fut pi -- toy -- a -- ble.
 
 Ah lais -- sez "-vous" tou -- cher à mes tris -- tes dou -- leurs
-je ne viens point dans vos de -- meu -- res som -- bres 
+je ne viens point dans vos de -- meu -- res som -- bres
 trou -- bler le si -- len -- ce des om -- bres
 j'y viens par -- ler de mes mal -- heurs.
 

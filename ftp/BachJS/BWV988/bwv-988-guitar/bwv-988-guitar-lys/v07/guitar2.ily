@@ -1,8 +1,8 @@
 \version "2.18.0"
 
- guitartwo = \relative c {
- \set Staff.instrumentName = "Gtr2 "
- \repeat volta 2 {
+guitartwo = \relative c {
+  \set Staff.instrumentName = "Gtr2 "
+  \repeat volta 2 {
     %1-4
     g4 ^\mordent g'8 g,4. ~ ^\mordent |
     g4. fis8. ^\prall [ e16 d8 ] |
@@ -20,13 +20,13 @@
     g8. [ a16 fis8 ] e8. [ fis16 g8 ] |
     a8. [ g16 fis8 ] b8. [ g16 a8 ] |
     d,8. [ fis16 a8 ] d4.
- }        
+  }
 
-\pageBreak
+  \pageBreak
 
- \repeat volta 2 {
+  \repeat volta 2 {
     %17-20
-    d4 d,8 d'4 c8 | 
+    d4 d,8 d'4 c8 |
     b8. ^\prall [ a16 b8 ] g8. [ a16 b8 ] |
     c8. [ d16 b8 ] a8. [ b16 c8 ] |
     b4. b8. [ a16 b8 ] |
@@ -45,5 +45,5 @@
     c8. [ d16 b8 ] a8. [ b16 c8 ]
     d8. [ c16 b8 ] e8. [ c16 d8 ] |
     g,8. [ d'16 b8 ] g4. |
- } 
+  }
 }

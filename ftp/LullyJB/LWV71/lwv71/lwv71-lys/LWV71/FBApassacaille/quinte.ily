@@ -146,4 +146,4 @@ sol8 la8 sib8 do'8 re'4 |
 re'4 re'8 mib'8 fa'4 |
 sib4 do'4. do'8 |
 do'8 sib16 do'16 re'4. re'8 |
-re'4 
+re'4

@@ -136,7 +136,7 @@ hornMvtIII = \relative c''
   \repeat unfold 4 { \times 2/3 {g,8 g' g} \times 2/3{g g g} } |
   g,4\f r r2 |
   \times 2/3 {g8\ff g'\< g} \times 2/3{g g g} %NOTE: I like a crescendo here.
-    \times 2/3 {g a b} \times 2/3{c d e} |
+  \times 2/3 {g a b} \times 2/3{c d e} |
   f1~\sf\> |
   f2\fermata g,4\pp g |
   c2 c, |
@@ -150,7 +150,7 @@ hornMvtIII = \relative c''
   \repeat unfold 2
   {
     c8 g'16( e) \times 2/3 {c8-. g-. e-.}
-      c8 g''16 e c g e c |
+    c8 g''16 e c g e c |
     g4 r r2 |
   }
   r4 g-. c-. e-. |
@@ -177,11 +177,10 @@ hornMvtIII = \relative c''
   g4 r \times 2/3 {g,8 g' g} \times 2/3 {g g g} |
   g4 r r2 |
   \times 2/3 {c,8\ff g' e} \times 2/3 {c e c}
-    \times 2/3 {g c g} \times 2/3 {e g e} |
+  \times 2/3 {g c g} \times 2/3 {e g e} |
   c4 r
-    \clef bass
-    \set Staff.middleCPosition = #-1
-    c, r |
-    c r
+  \clef bass
+  \set Staff.middleCPosition = #-1
+  c, r |
+  c r
 }
-

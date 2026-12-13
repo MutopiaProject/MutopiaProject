@@ -5,12 +5,13 @@
 
 markupInstrumentName =
 #(define-scheme-function
-   (parser location text)
-   (markup?)
-   #{ \markup{
-     \override #'(font-name . "Linux Libertine O Bold")
-     #text }
-   #} )
+  (parser location text)
+  (markup?)
+  #{ \markup{
+    \override #'(font-name . "Linux Libertine O Bold")
+    #text
+     }
+  #} )
 \include "common/cantataInstrumentNames.ily"
 \include "common/woodwindStaves.ily"
 \include "common/stringStaves.ily"
@@ -49,12 +50,18 @@ markupInstrumentName =
   \bookOutputName "bwv0036b_03"
   \score {
     <<
-      \oboeStaff { \oboeMusicPartial \oboeMusicOne \oboeMusicTwo
-                   \oboeMusicOne \oboeMusicEnd }
-      \tenorStaff { \tenorMusicPartial \tenorMusicOne \tenorMusicTwo
-                    \tenorMusicOne \tenorMusicEnd } { }
-      \continuoStaff { \continuoMusicPartial \continuoMusicOne \continuoMusicTwo
-      \continuoMusicOne \continuoMusicEnd } { }
+      \oboeStaff {
+        \oboeMusicPartial \oboeMusicOne \oboeMusicTwo
+        \oboeMusicOne \oboeMusicEnd
+      }
+      \tenorStaff {
+        \tenorMusicPartial \tenorMusicOne \tenorMusicTwo
+        \tenorMusicOne \tenorMusicEnd
+      } { }
+      \continuoStaff {
+        \continuoMusicPartial \continuoMusicOne \continuoMusicTwo
+        \continuoMusicOne \continuoMusicEnd
+      } { }
     >>
     \midi { }
   }
@@ -127,4 +134,3 @@ markupInstrumentName =
     \midi { }
   }
 }
-

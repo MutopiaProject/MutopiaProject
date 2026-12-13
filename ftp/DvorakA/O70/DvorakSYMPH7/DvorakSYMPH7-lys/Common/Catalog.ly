@@ -21,22 +21,22 @@ Catalog = \markup {
     \bold
     \fill-line {
       "Existing titles"
-   }
+    }
     % Entrée 01
     \lower #0	% nécessaire pour garder un interligne constant ???
     \fill-line {
       \fill-with-pattern #1 #RIGHT . "J. Brahms - Serenade nr 1 in D major, op.11" "001-BraSr1"
-   }
+    }
     % Entrée 02
     \lower #0
     \fill-line {
       \fill-with-pattern #1 #RIGHT . "J. Brahms - Serenade nr 2 in A major, op.16" "002-BraSr2"
-   }
+    }
     % Entrée 03
     \lower #0
     \fill-line {
       \fill-with-pattern #1 #RIGHT . "A. Dvořák - Symphony nr 7 in D minor, op.70" "003-DvoSy7"
-   }
+    }
     % Entrée 04
     \lower #0
     \fill-line {
@@ -99,5 +99,5 @@ Catalog = \markup {
     % Entrée 2
     \lower #0
     \null
- }
+  }
 }

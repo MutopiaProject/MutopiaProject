@@ -8,7 +8,7 @@
       >>
       \lyricStaff \markup Sesto. <<
         \keepWithTag #'() \global
-        \sesto \includeNotes #"sesto" 
+        \sesto \includeNotes #"sesto"
       >> \includeLyrics #"sesto-lyrics"
     >>
     \instrStaff \markup Bassi. <<

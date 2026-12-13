@@ -87,4 +87,4 @@ re' re' r fa' re' re' r re'16 re' |
 mib'8 do' sol' sol' sol' la' |
 sib'4 sib'8 re' re' re'16 re' sol'8 sol'16 la' |
 fad'4. re'8 sol' la'16 sib' la'8 la'16 sib' |
-sol'2 
+sol'2

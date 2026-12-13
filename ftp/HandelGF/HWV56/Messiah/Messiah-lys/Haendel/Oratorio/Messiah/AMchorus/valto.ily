@@ -69,4 +69,3 @@ fad'4. fad'8 sol'4 r8 sol' |
 sol' sol' fad' sol' la' sol'4 sol'8 |
 fad'4. re'8 re'2 |
 R1*8 |
-

@@ -4,7 +4,7 @@ global = \includeNotes #"global"
   \instrStaff \markup "" <<
     \keepWithTag #'partBoth \global
     \clef treble
-    \includeNotes #"violino2" 
+    \includeNotes #"violino2"
   >>
   \header {
     opus = "Aria. Cornelia: Priva son d'ogni conforto"

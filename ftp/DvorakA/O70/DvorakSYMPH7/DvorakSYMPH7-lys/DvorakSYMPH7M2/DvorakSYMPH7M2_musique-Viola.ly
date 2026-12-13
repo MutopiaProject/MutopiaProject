@@ -24,9 +24,9 @@ SgMbViola =
 
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
@@ -59,13 +59,13 @@ SgMbViola =
   f,,2 \pp ( g!4 a )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.8
+  \override DynamicLineSpanner #'staff-padding = #2.8
 
   bes ( f2. ) \<
   <<{fis2 ( g )}{s16 s \! s8 s4 s16 s \dim}>>
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2
+  \override DynamicLineSpanner #'staff-padding = #2
 
   g4 \p c8. ( f,!16 fis2 )
   g4 \pp ( ees'8. ees,16 e2 )
@@ -83,7 +83,7 @@ SgMbViola =
   des8 ) \! r r4 r2
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1
   r4 <bes f'>4 \pp \Pizz q r
@@ -93,7 +93,7 @@ SgMbViola =
   r16 c, ( f a ) \cresc r c, ( e c' ) r c, ( f c' ) r d, ( f d' )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #2.8
+  \override DynamicLineSpanner #'staff-padding = #2.8
 
   \tag #'partScore {
     r16 d, ( f d' )<<{c2.-> ~}{s2 \f s8 -\tweak #'minimum-length #6 \> s16 s \!}>>
@@ -108,14 +108,14 @@ SgMbViola =
   <bes des>16-> \ff q-> r8 r4 <c, c'>8 r r g''16 \dim ( f \!
   e8 ) r g,16 \p ( f e ) r c' \dim ( des e, f g8 ) \! r
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   R1 * 2
 
   \mark \default    % Mark B - mesure 32
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.3
+  \override DynamicLineSpanner #'staff-padding = #3.3
 
   \tag #'partScore {
     <<{f2. ( c4 ) \! ~}{s2. \pp -\tweak #'minimum-length #6.5 \< s8 \bracketedFz \dim}>>
@@ -153,30 +153,34 @@ SgMbViola =
   \repeat tremolo 8 {des32 \pp ( f} \repeat tremolo 8 {des32 f )}
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.8
+  \override DynamicLineSpanner #'staff-padding = #3.8
 
   \tag #'partScore {
-    <<{\repeat tremolo 4 {des32 ( f )} \repeat tremolo 12 {f32 ( aes )}}
-      {s8 s -\tweak #'minimum-length #5 \< s8 s16 s \!}>>
+    <<
+      {\repeat tremolo 4 {des32 ( f )} \repeat tremolo 12 {f32 ( aes )}}
+      {s8 s -\tweak #'minimum-length #5 \< s8 s16 s \!}
+    >>
     \repeat tremolo 8 {\rightDynamic f32 \mf -\tweak #'minimum-length #6 \< ( aes \! )}
-      \repeat tremolo 8 {f32 \> ( aes \! )}
+    \repeat tremolo 8 {f32 \> ( aes \! )}
   }
   \elseTag #'partScore {
-    <<{\repeat tremolo 4 {des,32 ( f )} \repeat tremolo 12 {f32 ( aes )}}
-      {s8 s \< s8 s16 s \!}>>
+    <<
+      {\repeat tremolo 4 {des,32 ( f )} \repeat tremolo 12 {f32 ( aes )}}
+      {s8 s \< s8 s16 s \!}
+    >>
     \repeat tremolo 8 {f32 \mf \< ( aes \! )} \repeat tremolo 8 {f32 \> ( aes \! )}
   }
 
   \repeat tremolo 4 {cis,32 \p \> ( e! )} cis32 ( e cis e dis e cis \! e ) \repeat tremolo 4 {e32 ( \pp gis}
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \repeat tremolo 4 {fis32 a? )}
   gis8 r r4 r16 e8 \pp ^\markup {\italic \fontsize #1 "Leggio I."} ( fis32 gis ) r16 gis-- ( a-- b )
 
   \tag #'partScore
-    \override DynamicLineSpanner #'staff-padding = #3.3
+  \override DynamicLineSpanner #'staff-padding = #3.3
 
   r b8 \< ( cis32 dis e16 ) e-- ( fis-- gis-- ) \! r8 fis16-- \> ( e-- ) r8 b \!
   r16 e,-. \cresc e'-. gis, ~ gis b-. gis'-. b, ~ b e-. b'-. e, \dim ~ e b-. gis'-. gis,-.
@@ -209,7 +213,7 @@ SgMbViola =
   <a! c!>:^^ \fz <a,? c?>:^^ \fz <a dis>:^^ \fz <a' dis>:^^ \fz
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   gis8. ( a32 gis ) gis8. \dim ( a32 gis ) a8. ( b32 a ) a8. ( b32 a )
   \clef treble e'8. \p \dim ( fis32 e ) e8. ( fis32 e ) dis2 \pp (
@@ -238,7 +242,7 @@ SgMbViola =
     }
     {
       \stemUp \tweak Flag #'stencil ##f \tweak Beam #'stencil ##f gis,8 (
-        \tweak Flag #'stencil ##f fis \stemDown eis4 )fis8 ( g! )
+      \tweak Flag #'stencil ##f fis \stemDown eis4 )fis8 ( g! )
       gis1
     }
     \notifyNoteCollision
@@ -251,7 +255,7 @@ SgMbViola =
     }
     {
       \stemUp \tweak Flag #'stencil ##f \tweak Beam #'stencil ##f gis,8 (
-        \tweak Flag #'stencil ##f fis \stemDown eis4 )fis8 ( g! )
+      \tweak Flag #'stencil ##f fis \stemDown eis4 )fis8 ( g! )
       gis1
     }
     \notifyNoteCollision
@@ -260,7 +264,7 @@ SgMbViola =
   <a c!>2 \pp f4 ( g! )
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   a2 ( \dim g )
   f8 \! r
@@ -306,7 +310,7 @@ SgMbViola =
   <g bes>: \fz <f? des'>: \fz <c g' e'>8 r16. bes'32 \f
 
   \tag #'partScore
-    \dynamicLineSpannerStandard
+  \dynamicLineSpannerStandard
 
   \override TrillSpanner #'outside-staff-priority = #500
   \once \override TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
@@ -346,9 +350,9 @@ voiceSgMbViola = \new Voice {
   \time 4/4
   \set Staff.instrumentName = \markup {\fontsize #3 "Viole"}
   \tag #'partScore
-    \set Staff.shortInstrumentName = ""
+  \set Staff.shortInstrumentName = ""
   \elseTag #'partScore
-    \set Staff.shortInstrumentName = "Vle."
+  \set Staff.shortInstrumentName = "Vle."
   \set Staff.midiInstrument = "string ensemble 1"
   \key f \major
   \clef alto

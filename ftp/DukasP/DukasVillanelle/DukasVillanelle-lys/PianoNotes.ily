@@ -77,7 +77,7 @@ rightHand = \relative c''
   \change Staff=LH \stemUp <c fis,>4. <bes e,>) \stemNeutral | \change Staff=RH
   r8 \stemUp <c'' f,>-.^( <c f,>-. <d f,>-. <c f,>-. <a f>-. |
   <bes f>-. <a f>-. <f c>-. <g c,>-. <f c>-. <c bes>-. |
-  %EDIT: Surely the phrase mark here should be same as beginning and bass 
+  %EDIT: Surely the phrase mark here should be same as beginning and bass
   %below it.
   \stemNeutral <c a>-.) <c f,>-.( <c f,>-. <d f,>-. <c f,>-. <a f>-. |
   <bes f>-. <a f>-. <f c>-. <g c,>-. <f c>-. <c bes>-.) |
@@ -96,8 +96,8 @@ rightHand = \relative c''
 
   %3/2
   \repeat tremolo 6 {<bes' des,>16*2/3( bes,)}
-    \repeat tremolo 6 {<bes' des,>16*2/3( bes,)}
-    \repeat tremolo 3 {<bes' des,>16*2/3(-> bes,)} <f' b,>4->\arpeggio |
+  \repeat tremolo 6 {<bes' des,>16*2/3( bes,)}
+  \repeat tremolo 3 {<bes' des,>16*2/3(-> bes,)} <f' b,>4->\arpeggio |
 
   %2/2
   r4
@@ -152,7 +152,7 @@ rightHand = \relative c''
       <g c,>-.-^ r r2 |
     }
   >>
-  
+
   %horn enters
   r4 r2 |
   R1*3 |
@@ -297,7 +297,7 @@ rightHand = \relative c''
   bes4-.) a8( bes b4-.) ais8( b |
   c4) c,-^ f-^ g-^ |
   c1~-^ |
-  %NOTE: It seems odd to me to mark these as 6-lets when the same rhythm earlier in 
+  %NOTE: It seems odd to me to mark these as 6-lets when the same rhythm earlier in
   %the piece was two groups of triplets.
   \override TupletNumber #'text = "6"
   \times 2/3 {c4 bes a g a f} |
@@ -518,7 +518,7 @@ leftHand = \relative c''
       ees2) fes~-> fes4 des->\arpeggio |
     }
   >>
-  
+
   %2/2
   c,1~-> | c~ | c~ | c |
   <<
@@ -577,12 +577,12 @@ leftHand = \relative c''
     \\
     { c,2.~-^ | c1~ | c4 }
   >>
-    %A kluge to fix the bass clef collision (see lilypond issue 110 at
-    %code.google.com).
-    \override Score.NonMusicalPaperColumn #'allow-loose-spacing = ##f
-    r4
-    \clef bass <f, f,>-. r |
-    \revert Score.NonMusicalPaperColumn #'allow-loose-spacing
+  %A kluge to fix the bass clef collision (see lilypond issue 110 at
+  %code.google.com).
+  \override Score.NonMusicalPaperColumn #'allow-loose-spacing = ##f
+  r4
+  \clef bass <f, f,>-. r |
+  \revert Score.NonMusicalPaperColumn #'allow-loose-spacing
   c-. r r2 |
   R1 |
   << {s1 | d'4-.-^ r c-.-^ r} \\ {c,,1~-> | c} >> |
@@ -643,8 +643,8 @@ leftHand = \relative c''
     \new Voice
     {
       <f' c>~\arpeggio | <f c> |
-    <fis c>~\arpeggio | <fis c> |
-  }
+      <fis c>~\arpeggio | <fis c> |
+    }
   >>
   <fis cis>1~ | <fis cis> |
   <a ees> |
@@ -725,7 +725,7 @@ leftHand = \relative c''
   <c, c,>1~-> | <c c,>~ | <c c,>~ | <c c,> |
 
   %6/8
-  %TODO: This measure should have a grace note slurred from the low f up to 
+  %TODO: This measure should have a grace note slurred from the low f up to
   %the tremolo and tied to the f dotted half.
   <<
     {
@@ -757,7 +757,7 @@ leftHand = \relative c''
     \\
     { ees4. d4( des8) | }
   >>
-  
+
   %2/2
   <a' f c>4 r \clef bass c,,2-^ |
   f-^ g-^ |
@@ -912,4 +912,3 @@ pianoDynamics =
   s4 s2.\ff |
   s1*3 |
 }
-

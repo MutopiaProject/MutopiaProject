@@ -8,17 +8,17 @@ date = #(strftime "%d-%b-%Y" (localtime (current-time)))
 
 % A function to display tempo markings:
 tempoMark = #(define-music-function (parser location markp) (string?)
-#{
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \mark \markup { \smaller \bold $markp }
-#})
+               #{
+                 \once \override Score.RehearsalMark #'self-alignment-X = #left
+                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \mark \markup { \smaller \bold $markp }
+               #})
 
 % define a \paragraph command for use within \markuplist{}
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    #:properties ((par-indent 2))
    (interpret-markup-list layout props
-     #{\markuplist \justified-lines { \hspace #par-indent #args } #}))
+                          #{\markuplist \justified-lines { \hspace #par-indent #args } #}))
 
 
 metMark = \markup { \normal-text \concat { "(" \hspace #0.2 "M." \hspace #.5 "M. " \smaller \general-align #Y #DOWN \note #"4" #1 \hspace #0.5 " = 60 to 108.)" } }

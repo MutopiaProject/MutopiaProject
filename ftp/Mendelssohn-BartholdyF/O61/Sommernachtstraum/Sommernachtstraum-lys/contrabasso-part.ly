@@ -1,7 +1,7 @@
 \header{
-filename =	 "contrabasso-part.ly"
-enteredby =	"Felix Braun"
-license =	 "CC0-1.0"
+  filename =	 "contrabasso-part.ly"
+  enteredby =	"Felix Braun"
+  license =	 "CC0-1.0"
 }
 
 \version "2.16.0"
@@ -11,11 +11,11 @@ license =	 "CC0-1.0"
 \include "sntheader.ly"
 
 \header {
-	instrument = "Contrabasso"
+  instrument = "Contrabasso"
 }
 
 \score {
-	\contrabassoStaff
-	\include "sntpart-paper.ly"
-	\include "sntmidi.ly"
+  \contrabassoStaff
+  \include "sntpart-paper.ly"
+  \include "sntmidi.ly"
 }

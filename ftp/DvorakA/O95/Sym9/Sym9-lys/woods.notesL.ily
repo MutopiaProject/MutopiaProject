@@ -85,7 +85,7 @@ fluteIImL = \relative c' {
   R1*18
   \cueWhile "clarinet1mL" "clarinet" #UP {
     R1*2
-  \barNumberCheck#OnemL
+    \barNumberCheck#OnemL
     r2
   } \times2/3{r8(\pp f af} \times2/3{ df f af) } |
   af2( g) af(\< bf) bf2\fz\< bf4-> c-> | df1->\ff~df4 r r2 R1*7
@@ -272,16 +272,18 @@ oboeIImL = \relative c'' {
   \key df\major
   \barNumberCheck#FivemL
   s1*0\markEH
-  << \fermataSection {
-    c8.(\p ef16 ef4 c8. bf16 af4)|
-    bf8.( c16 ef8. c16 bf2)|
-    c8.( ef16 ef4 c8. bf16 af4)|
-    bf8( c bf8. af16 af2)~| af2\pp~af8 r r4
-    \tag #'score \set Staff.shortInstrumentName="Ob"
-    \tag #'score \set Staff.soloIIText="Oboe II"
-    \transposition c'
-    R1 R1 R1 R1
-  } >> R1*13
+  <<
+    \fermataSection {
+      c8.(\p ef16 ef4 c8. bf16 af4)|
+      bf8.( c16 ef8. c16 bf2)|
+      c8.( ef16 ef4 c8. bf16 af4)|
+      bf8( c bf8. af16 af2)~| af2\pp~af8 r r4
+      \tag #'score \set Staff.shortInstrumentName="Ob"
+      \tag #'score \set Staff.soloIIText="Oboe II"
+      \transposition c'
+      R1 R1 R1 R1
+    }
+  >> R1*13
   \trCueWhile "cellomL" "cello 8vb" #DOWN c'' R1
   s1*0\markOboe
   df1(\p\> df1)\pp~df4 r r2 R1
@@ -487,10 +489,12 @@ bassoonImL = \relative c {
   >> %
   \trCueWhile "oboe1mL" "oboe 8va" #UP c R1
   df2(\p af) df2(\> af)\pp | af1~af8 r r4 r2 R1
-  << R1 {
-    \cueWhile "violin1mL" "" #UP s2
-    \cueWhile "violin1mL" "violin" #UP s2
-  } >>
+  <<
+    R1 {
+      \cueWhile "violin1mL" "" #UP s2
+      \cueWhile "violin1mL" "violin" #UP s2
+    }
+  >>
   df2\pp b df bf\< | gf ef df1->\f\> df'\p\> ~ df4\! r r2
   R1*2 \partPageBreak
 }
@@ -539,4 +543,3 @@ bassoonIImL = \relative c {
   df2\pp b df bf\< | gf ef df1->\f\> df'\p\> ~ df4\! r r2
   R1*2 \partPageBreak
 }
-

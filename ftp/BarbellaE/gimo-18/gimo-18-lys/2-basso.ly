@@ -11,9 +11,9 @@ IIBasso =  \relative c {
   }
 
   \repeat "volta" 2 {
-  %9
-  b4 g g | c g' c, | cis a a |
-  %12 page 7
-  d a' d, | g g g | d d d | d d d | g g g | c d d, | g,2 r4_\fermata \bar "|."
+    %9
+    b4 g g | c g' c, | cis a a |
+    %12 page 7
+    d a' d, | g g g | d d d | d d d | g g g | c d d, | g,2 r4_\fermata \bar "|."
   }
 }

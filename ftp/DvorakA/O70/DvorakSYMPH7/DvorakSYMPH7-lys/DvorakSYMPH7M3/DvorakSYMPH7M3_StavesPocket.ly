@@ -60,7 +60,8 @@ staffSgMcTimpani = \new Staff \with {\RemoveEmptyStaves \override VerticalAxisGr
 }
 staffSgMcViolinoI = \new Staff \with {
   \consists "Mark_engraver" \consists "Metronome_mark_engraver" \consists "Staff_collecting_engraver"
-  \override VerticalAxisGroup #'remove-empty = ##f}{
+  \override VerticalAxisGroup #'remove-empty = ##f
+}{
   \voiceSgMcViolinoI
 }
 staffSgMcViolinoII = \new Staff \with {\RemoveEmptyStaves \override VerticalAxisGroup #'remove-first = ##f}{\voiceSgMcViolinoII}

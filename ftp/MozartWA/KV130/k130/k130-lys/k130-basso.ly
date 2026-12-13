@@ -7,113 +7,113 @@
 \include "basso-i.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Basso" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Basso"
 
-	\time 4/4
+    \time 4/4
 
-	\bassoFirstMov
-    >>
+    \bassoFirstMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 124
-    }
+  }
 
 
 
-    \header {
-	meter = "Allegro."
-    }
+  \header {
+    meter = "Allegro."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "basso-ii.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Basso" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Basso"
 
-	\time 3/8
+    \time 3/8
 
-	\bassoSecondMov
-    >>
+    \bassoSecondMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 42
-    }
+  }
 
 
 
-    \header {
-	piece = "Andantino grazioso."
-    }
+  \header {
+    piece = "Andantino grazioso."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "basso-iii.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Basso" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Basso"
 
-	\time 3/4
-	\partial 4
+    \time 3/4
+    \partial 4
 
-	\bassoThirdMov
-	\context Voice=markingsBis { \markingsIIIbis }
-    >>
+    \bassoThirdMov
+    \context Voice=markingsBis { \markingsIIIbis }
+  >>
 
-    
+
   \midi {
     \tempo 4 = 130
-    }
+  }
 
 
 
-    \header {
-	piece = "MENUETTO."
-    }
+  \header {
+    piece = "MENUETTO."
+  }
 
-    \layout { }
+  \layout { }
 }
 
 \include "basso-iv.ly"
 
 \score {
-    \context Staff <<
-        \override Score.BarNumber.padding = #3
-	\set Score.skipBars = ##t
-        \set Staff.midiInstrument = #"string ensemble 1"
-	\set Staff.instrumentName = #"Basso" 
+  \context Staff <<
+    \override Score.BarNumber.padding = #3
+    \set Score.skipBars = ##t
+    \set Staff.midiInstrument = #"string ensemble 1"
+    \set Staff.instrumentName = #"Basso"
 
-	\time 4/4
+    \time 4/4
 
-	\bassoFourthMov
-    >>
+    \bassoFourthMov
+  >>
 
-    
+
   \midi {
     \tempo 4 = 180
-    }
+  }
 
 
 
-    \header {
-	piece = "Allegro molto."
-    }
+  \header {
+    piece = "Allegro molto."
+  }
 
-    \layout { }
+  \layout { }
 }

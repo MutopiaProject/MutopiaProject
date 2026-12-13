@@ -6,7 +6,7 @@
 
 Un coeur, dans l'a -- mou -- reux em -- pi -- re,
 de mil -- le soins est tou -- jours a -- gi -- té
-un 
+un
 "té :"
 
 on dit qu'a -- vec plai -- sir on lan -- guit, on sou -- pi -- "re ;"

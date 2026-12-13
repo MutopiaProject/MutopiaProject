@@ -10,4 +10,4 @@ la'2 dod'4 re' |
 la fa' mi'4. re'8 |
 sol'4 r fa'4. mi'8 |
 fa'4. sol'8 la'4 la |
-re'2 
+re'2

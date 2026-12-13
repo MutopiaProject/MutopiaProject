@@ -4,7 +4,8 @@
 
 % LESSON XXI. Larghetto, by Pleyel.
 
-\book {   \bookOutputName "clementi-op42-les21-pleyel-lrghetto"
+\book {
+  \bookOutputName "clementi-op42-les21-pleyel-lrghetto"
   \score {
     \unfoldRepeats \articulate
     \new PianoStaff <<

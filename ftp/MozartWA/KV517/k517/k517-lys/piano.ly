@@ -9,15 +9,19 @@ upper = \relative b {
 
   \small r16 <b e g>8 <b dis fis>
   | <b e> r <b e b'> <b fis' a>
-  | <b e g> r << { \normalsize b'8 c16 b | a8 b16 a g8 a16 g | fis8 } \\
-		{ \small g8 e | fis dis e fis16 e | dis8 } >> \small r8 <fis b> <fis cis'>
+  | <b e g> r <<
+    { \normalsize b'8 c16 b | a8 b16 a g8 a16 g | fis8 } \\
+    { \small g8 e | fis dis e fis16 e | dis8 }
+  >> \small r8 <fis b> <fis cis'>
   | <fis d'> <e cis'>16 <d b'> <e ais cis>4
   | <d b'> <d b'>
   | <f b d> <e a c>8 <e gis b>
   | << { \small <gis b>-( <a c>-) } \\ { \small e4 } >> <c a'>4
   | <e a c> <d g b>8 <d fis a>
-  | << { \small <fis a>8-( <g b>-) d'4 ~ | d8[ c b a] } \\ 
-      { \small d,4 <d g> | <e g> <d g>8 <c fis> } >>
+  | <<
+    { \small <fis a>8-( <g b>-) d'4 ~ | d8[ c b a] } \\
+    { \small d,4 <d g> | <e g> <d g>8 <c fis> }
+  >>
   | <b g'>8 r << { \small e8 fis | g c a4 } \\ { \small c,4 | b8 e g fis } >>
   | g8 r <d g> <fis a> << { \small g8[ c d c16 b] } \\ { \small g4. a16 g } >>
   | <g b>8-( <fis a>-) <b, e> <dis fis>

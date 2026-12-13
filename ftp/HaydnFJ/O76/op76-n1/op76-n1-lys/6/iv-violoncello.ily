@@ -49,7 +49,7 @@ celloFourthMov =  \relative es {
     | bes2.\fz
     | bes,8-. bes'-. bes-. bes-. bes-. bes-.
     | bes2.\fz
-    | bes,8-.-\markup { \italic "cresc." } bes'-. 
+    | bes,8-.-\markup { \italic "cresc." } bes'-.
     bes-. bes-. as!-. as-.
     | g2(\f c,4)
 

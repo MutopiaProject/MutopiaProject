@@ -16,4 +16,4 @@ do'4 la2 la2 la8 sol8 |
 fa4 fa2 fa4. fa8 sol8 do8 |
 do4. re8 mi4 fa4 re2 |
 mi4 fa2 sol8 do8 do4. do8 |
-do2. ~ do2 
+do2. ~ do2

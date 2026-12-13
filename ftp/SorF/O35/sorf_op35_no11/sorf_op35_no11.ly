@@ -15,9 +15,9 @@
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"
 
- footer = "Mutopia-2014/03/08-1942"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/03/08-1942"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 
@@ -110,13 +110,15 @@ lowerVoice = \relative c' {
 
   <cis,-1 e'-3>8 r <c-1 ees'-2> r |
   <b-1 d'-2>8 r <bes d'-3> r |
-  << { a2 | }
-     \new Voice
-     {
-       \voiceThree\stemDown
-       \set fingeringOrientations = #'(left)
-       <cis'-2>8 <d-3>4 <cis-2>8 |
-     } >>
+  <<
+    { a2 | }
+    \new Voice
+    {
+      \voiceThree\stemDown
+      \set fingeringOrientations = #'(left)
+      <cis'-2>8 <d-3>4 <cis-2>8 |
+    }
+  >>
   d,8 s <f'-2 a-1> s |
   <c-1 e-1 c'-4>8 s <c-3 ees-2> q |
   <bes-1 d-1>8 s <bes-3 d-4> s |
@@ -137,17 +139,19 @@ lowerVoice = \relative c' {
   <fis-1 d d,>8 r <f-1 d gis,> q |
 
   <cis-2 a-1>8 r <e-1 cis-2 a,> r |
-  << {
-    a,,2~ |
-    a8 r <a cis' e> r |
-    a2 |
-  } \new Voice {
-    \voiceThree\stemDown
-    \set fingeringOrientations = #'(left)
-    <f''-2 d-3>4 <e-2 cis>8 <d-1 b> |
-    <e-1 cis-2>8 <a,-3> s4 |
-    <f' d-3>4 <e-2 cis>8 <d-3 b> |
-  } >>
+  <<
+    {
+      a,,2~ |
+      a8 r <a cis' e> r |
+      a2 |
+    } \new Voice {
+      \voiceThree\stemDown
+      \set fingeringOrientations = #'(left)
+      <f''-2 d-3>4 <e-2 cis>8 <d-1 b> |
+      <e-1 cis-2>8 <a,-3> s4 |
+      <f' d-3>4 <e-2 cis>8 <d-3 b> |
+    }
+  >>
   <e-1 cis-2 a,-3>8 r <a-1 f d-3> r |
   <a e cis>8 r <a g e> r |
 
@@ -171,7 +175,7 @@ lowerVoice = \relative c' {
       \context Voice = "upperVoice" \upperVoice
       \context Voice = "lowerVoice" \lowerVoice
     >>
-%{
+    %{
     \new TabStaff = "Guitar tabs"
     <<
       \clef "moderntab"
@@ -179,7 +183,7 @@ lowerVoice = \relative c' {
       \context TabVoice = "upperVoice" \upperVoice
       \context TabVoice = "lowerVoice" \lowerVoice
     >>
-%}
+    %}
   >>
   \layout {}
   \midi {

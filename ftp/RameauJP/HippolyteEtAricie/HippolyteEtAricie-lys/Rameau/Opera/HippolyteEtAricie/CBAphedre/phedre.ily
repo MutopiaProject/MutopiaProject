@@ -5,4 +5,4 @@ dod''2 dod''4 r8 mi'' |
 mi''8. si'16 re''4 sold' sold'8 la' |
 la'2 r4 re'' |
 sol' sol'8 si' la'8. [ sol'16 ] sol'8 sol' |
-\appoggiatura fad' mi' mi' 
+\appoggiatura fad' mi' mi'

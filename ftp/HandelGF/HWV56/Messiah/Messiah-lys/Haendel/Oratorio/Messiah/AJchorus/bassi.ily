@@ -3,8 +3,10 @@ r4 r8 r4 la8 \f |
 re4 mi8 dod re mi |
 fad4 sol8 la si dod' |
 re' mi' re' dod'4 dod'8 |
-si4 sold8 la4 \clef "treble" << { mi''8 | la'4 si'8 sold' la' }
-                                \\ { mi' | fad'4 re'8 mi' fad' } >> \clef "bass" mi' |
+si4 sold8 la4 \clef "treble" <<
+  { mi''8 | la'4 si'8 sold' la' }
+  \\ { mi' | fad'4 re'8 mi' fad' }
+>> \clef "bass" mi' |
 la4 si8 sold la si |
 dod' re' dod' si4 mi8 |
 la4 r8 r4 re8 |

@@ -47,4 +47,4 @@ re4. mi8 fad8 re8 |
 sol4. fa8 mi8 re8 |
 do4. si,8 la,4 |
 sol,4 re4 re,4 |
-sol,2 
+sol,2

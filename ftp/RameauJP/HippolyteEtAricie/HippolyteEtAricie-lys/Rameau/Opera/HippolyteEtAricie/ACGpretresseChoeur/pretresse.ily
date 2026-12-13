@@ -14,4 +14,4 @@ si'4 la'8 r re''4. mi''8 |
 mi''4 ( fad''8 ) sol'' mi''4. re''8 |
 re''2 r |
 R1*5 |
-r2 
+r2

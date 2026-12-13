@@ -17,8 +17,9 @@
     scene = "SCENA I."
     scenedescr = \markup \center-align {
       \line { Bosco vicino alla città di Alessandria. }
-      \line { \smallCaps Achilla con seguito di Soldati. } }
-    breakbefore = #(break-before?) 
+      \line { \smallCaps Achilla con seguito di Soldati. }
+    }
+    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi {\tempo 4 = 120}

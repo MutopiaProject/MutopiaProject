@@ -20,9 +20,9 @@
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 
- footer = "Mutopia-2015/06/22-2023"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/06/22-2023"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 % ------------------------------
@@ -81,7 +81,7 @@ ralentir = "ralentir"
 
 highVoice = \relative {
   s2. * 8 |
-  
+
   \barNumberCheck 9
   s4 <e'' g>8 ( <d f> <e g>4 ) |
   <bf d>8 ( <a c> <bf! d>4 ) <a a'>-> |
@@ -91,7 +91,7 @@ highVoice = \relative {
   r8 a,,! ( cs e a cs ) |
   r8 f,, ( a c! f a ) |
   r8 d,,! ( fs a d fs ) |
-  
+
   \barNumberCheck 17
   s4 <g, a>8-. q-. q4-. |
   q8-> q-. q4-. s |
@@ -99,7 +99,7 @@ highVoice = \relative {
   q8-> q-. q4-. s |
   s2. -\doigts |
   s2. * 3 |
-  
+
   \barNumberCheck 25
   r4 ^\f <d' f>8-. q-. q4-. |
   <c ef>8-. q-. q4-. <a c> |
@@ -110,18 +110,18 @@ highVoice = \relative {
   <b! d?> ^\ff ) q-. q-. q-. q-. q-. |
   <b d>4-. \acciaccatura { c8 } <g b>4-. <f a>-. |
   \acciaccatura { a8 } <e g>4-. <d? f>-. <c e>-. |
-  
+
   \barNumberCheck 34
   b'4\rest g8-. g-. g4-. |
   af8-. af-. af4-. c-. |
   b4\rest d,8-. d-. d4-. |
   ef8-. ef-. ef4-. g-. |
   s2. * 4 |
-  
+
   \barNumberCheck 42
   s2. * 4 |
   s2. ^\arret |
-  
+
   \barNumberCheck 47
   r4 ^\pp f''8-. f-. f4-. |
   d8-. d-. d4-. c-. |
@@ -131,7 +131,7 @@ highVoice = \relative {
   q8-> q q4 s4 |
   s4 <fs b>8 q q4 |
   q8-> q q4 b\rest |
-  
+
   \barNumberCheck 55
   b,8 ( d b4 ~ b8 ) g'\rest |
   b,8 ( d b4 ~ b8 ) g'\rest |
@@ -141,7 +141,7 @@ highVoice = \relative {
   d8-. d-. d4-. c-. |
   b?8 ( a c a b a |
   c4 ) s2 |
-  
+
   \barNumberCheck 63
   \clef bass
   s4 ^\p <a, cs> q |
@@ -153,7 +153,7 @@ highVoice = \relative {
   b'4\rest <cs, ef>8 ( q <d g>4 ) |
   b'4\rest b,8 ( <c! e!> b4 ) |
   b'4\rest <cs, ef>8 ( q <d g>4 ) |
-  
+
   \barNumberCheck 71
   \staffDown
   f,,8 ( bf c f bf c |
@@ -164,7 +164,7 @@ highVoice = \relative {
   <d fs>4-> <b e> <a! cs> |
   <b e>4-> <a cs> <b e> ) |
   s2. |
-  
+
   \barNumberCheck 78
   s2. * 3 |
   <a, d g>4-> <a c d>-. <a d f>-. |
@@ -175,7 +175,7 @@ highVoice = \relative {
 
 upperMiddle = \relative {
   s2. * 8 |
-  
+
   \barNumberCheck 9
   s4 <c' f> q |
   s4 <c e> <cs ef>-> |
@@ -185,10 +185,10 @@ upperMiddle = \relative {
   g2 f4 |
   ef2 df4 |
   c2 bf4 ) |
-  
+
   \barNumberCheck 17
   s2. * 8 |
-  
+
   \barNumberCheck 25
   s4 <a c f> q |
   <bf ef g>2 s4 |
@@ -197,7 +197,7 @@ upperMiddle = \relative {
   s2. * 2 |
   s4 <f' g> q |
   s2. * 2 |
-  
+
   \barNumberCheck 34
   s4 <df f> q |
   s4 <df f> <d f> |
@@ -206,13 +206,13 @@ upperMiddle = \relative {
   s4 <af c> <a c> |
   \staffUp
   s2. * 4 |
-  
+
   \barNumberCheck 42
   s2. * 5 |
-  
+
   \barNumberCheck 47
   s2. * 8 |
-  
+
   \barNumberCheck 55
   a2 ~ a8 a\rest |
   a2 ~ a8 a\rest |
@@ -222,7 +222,7 @@ upperMiddle = \relative {
   s4 <a c f> q |
   s4 <a c f> q |
   s4 a8 ( c f4 ) |
-  
+
   \barNumberCheck 63
   \clef bass
   g,2. ( |
@@ -230,45 +230,45 @@ upperMiddle = \relative {
   e,2. ( |
   fs4 \forceHShift g! ) r |
   s2. * 4 |
-  
+
   \barNumberCheck 71
   s2. * 3 |
   <c' e>4-> ( <df f> <g, b> |
   <af c>4-> <d, fs> <ef g> |
   <d fs>4-> <ef g> <d fs!> ) |
   s2. |
-  
+
   \barNumberCheck 78
 }
 
 lowerMiddle = \relative {
   \repeat unfold 4 { <e g>4 ( <f a> <g b> ) | }
   \repeat unfold 4 { s4 a8-. a-. a-. c-. | }
-  
+
   \barNumberCheck 9
   \staffUp
   a2. _( |
   bf2 ) s4 |
   \staffDown
   s2. * 6 |
-  
+
   \barNumberCheck 17
   s2. * 4 |
   <c, ef>4 ( <df f> <ef! g> ) |
   <c ef>4 ( <df f> <ef! g> ) |
   <f af>4 ( <gf bf> <af c> ) |
   <f af>4 ( <gf bf> <af c> ) |
-  
+
   \barNumberCheck 25
   s2. * 4 |
-  \staffUp \voiceTwo 
+  \staffUp \voiceTwo
   c!8 ( cs d ef e f |
   fs g gs a bf b |
   \voiceThree
   df,2_> ) c,4\rest |
-  \staffDown 
+  \staffDown
   s2. * 2 |
-  
+
   \barNumberCheck 34
   g'2.-> _\> _( |
   af4 ) s \! s |
@@ -278,11 +278,11 @@ lowerMiddle = \relative {
   b4-> b-. a-. |
   c4-> b-. g-. |
   e2-> r4 |
-  
+
   \barNumberCheck 42
   \repeat unfold 4 { <e g>4 ( <f a> <g b> ) | }
   s2.
-  
+
   \barNumberCheck 47
   \clef treble
   s4 <bf' d> q |
@@ -291,30 +291,30 @@ lowerMiddle = \relative {
   s4 <gs c> q |
   \clef bass
   s2. * 4 |
-  
+
   \barNumberCheck 55
   s2. * 8 |
-  
+
   \barNumberCheck 63
-  s2. * 8 | 
-  
+  s2. * 8 |
+
   \barNumberCheck 71
   s2. * 7 |
-  
+
   \barNumberCheck 78
   <d, f!>4 ( <ef g> <f a> ) |
   <d f>4 ( <ef g> <f a> ) |
   s2. |
-  
+
 }
 
 lowVoice = \relative {
   \repeat unfold 4 { r4 b,8-. b-. e4-. | }
   \repeat unfold 4 { f,4 <c' f> q | }
-  
+
   \barNumberCheck 9
   s2. * 8 |
-  
+
   \barNumberCheck 17
   f!4-> <g c> c, |
   <g' c>4-> f <g c> |
@@ -324,7 +324,7 @@ lowVoice = \relative {
   r4 g8-. g-. c4-. |
   r4 c8-. c-. f4-. |
   r4 c8-. c-. f4-. |
-  
+
   \barNumberCheck 25
   <a,,! a'!>4-.-- s2 |
   s2. |
@@ -332,30 +332,30 @@ lowVoice = \relative {
   s2. * 4 |
   <f' f'>4 <g' b? df> q |
   <df, df'>4 <f' g b> q |
-  
+
   \barNumberCheck 34
   s2. * 4 |
   <g,, g'>4-> <a a'>-. <c c'>-. |
   <b b'>4-> q-. <a a'>-. |
   <c c'>4-> <b b'>-. <g g'>-. |
   <e e'>2 r4 |
-  
+
   \barNumberCheck 42
   \repeat unfold 4 { r4 b''8-. b-. e4-. | }
   s2.
-  
+
   \barNumberCheck 47
   \clef treble
   gf'2. ( |
   f2. |
   e2. |
   d2 ) r4 |
-  \clef bass 
+  \clef bass
   a4-> <b e> e, |
   <b' e>4-> a <b e> |
   e,4-> <b' e> a |
   <b e>4-> e, <b'e> |
-  
+
   \barNumberCheck 55
   <e,, e'>-> <d d'>-. <f! f'!>-. |
   <e e'>-> <d d'>-. <f f'>-. |
@@ -365,7 +365,7 @@ lowVoice = \relative {
   <c c'>4 s2 |
   <c c'>4 s2 |
   <c c'>4 s2 |
-  
+
   \barNumberCheck 63
   r4 f'8-. f-. f4-. |
   e8-. e-. e4-. d-. |
@@ -375,12 +375,12 @@ lowVoice = \relative {
   <b b'>2 ( <a a'>4 ) |
   <gs gs'>2 ( <a a'>4 ) |
   <b b'>2 ( <a a'>4 ) |
-  
+
   \barNumberCheck 71
   <c,! c'!>2. ~ |
   q2 s4 |
   s2. * 5 |
-  
+
   \barNumberCheck 78
   r4 a''8-. a-. d4-. |
   r4 a8-. a-. d4-. |
@@ -396,52 +396,52 @@ lowVoice = \relative {
 dynamicsHigh = {
   s2. -\valse |
   s2. * 7 |
-  
+
   \barNumberCheck 9
   s2. * 8 |
-  
+
   \barNumberCheck 17
   s2. \pp |
   s2. * 7 |
-  
+
   \barNumberCheck 25
   s4 s2 -\puerta |
   s2. * 5 |
   s8 s -\ceBon s2 |
   s4 \> s -\retenir s |
   s2 s8 s \! |
-  
+
   \barNumberCheck 34
   s8 \p s -\aTempo s2 |
   s2. * 3 |
   s2. -\alcade
   s2. * 3 |
-  
+
   \barNumberCheck 42
-  s2. * 5 | 
-  
+  s2. * 5 |
+
   \barNumberCheck 47
   s4 s -\plaza s
   s2. * 7 |
-  
+
   \barNumberCheck 55
   s2. \f
   s2. * 3 |
   s2. -\rue
   s2. * 3 |
-  
+
   \barNumberCheck 63
   s8 s -\cigar s2
   s2. * 3 |
-  s2. \p 
+  s2. \p
   s2. \<
   s2 s4 \!
   s2. |
-  
+
   \barNumberCheck 71
   s2. -\tweak Y-offset 2 -\usted |
   s2. * 6 |
-  
+
   \barNumberCheck 78
   s2. * 3 |
   s8 \f s -\aTempo s2 |
@@ -452,45 +452,45 @@ dynamics = {
   s2. * 3 |
   s4 s2 -\sous |
   s2. * 3 |
-  
+
   \barNumberCheck 9
   s2. -\seville
   s2. * 3 |
   \break
   s4 s8 s -\carmen s4 |
   s2. * 3 |
-  
+
   \barNumberCheck 17
   s2. * 8 |
-  
+
   \barNumberCheck 25
   s2. * 9 |
-  
+
   \barNumberCheck 34
   s2. * 4 |
   s2. \f |
   s2. * 3 |
-  
+
   \barNumberCheck 42
-  s2. \p 
+  s2. \p
   s2. * 4 |
-  
+
   \barNumberCheck 47
   s2. * 8 |
-  
+
   \barNumberCheck 55
   s2. * 8 |
-  
+
   \barNumberCheck 63
   s2. * 8 |
-  
+
   \barNumberCheck 71
   s2. \f |
   s2. * 3 |
   s4 s -\diminez s |
   s2. |
   s2. -\arret |
-  
+
   \barNumberCheck 78
   s4 \p s -\ralentir s |
   s2. |
@@ -536,7 +536,7 @@ lower = {
   markup-system-spacing.basic-distance = #6      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
   last-bottom-spacing.basic-distance = #11       %-pads music from copyright block
-  
+
   % --- Set these to false after all editing is finished
   ragged-bottom = ##f
   ragged-last-bottom = ##f
@@ -550,7 +550,7 @@ lower = {
     \new Dynamics { \global \dynamics }
     \new Staff = "lower" \lower
   >>
-  \layout { 
+  \layout {
     \context {
       \Score
       \hide BarLine
@@ -561,7 +561,7 @@ lower = {
       \Staff
       \remove "Time_signature_engraver"
     }
-  } 
+  }
 }
 
 \include "articulate.ly"
@@ -573,7 +573,7 @@ lower = {
       \new Staff = "lower" \lower
     >>
   >>
-  \midi { 
+  \midi {
     \tempo 4 = 200
   }
 }

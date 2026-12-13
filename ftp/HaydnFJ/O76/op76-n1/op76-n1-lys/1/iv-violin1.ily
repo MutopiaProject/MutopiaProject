@@ -43,9 +43,9 @@ violinIFourthMov =  \relative g' {
     | d-. \tuplet 3/2 { f8-. g-. f-. } bes4-. \tuplet 3/2 { bes8-.\fz c-. bes-. }
 
     % 30
-    | \tuplet 3/2 { a-.[ bes-. c-.] bes-.[ a-. g-.] } 
+    | \tuplet 3/2 { a-.[ bes-. c-.] bes-.[ a-. g-.] }
     f4 \tuplet 3/2 { bes8-.\fz c-. bes-. }
-    | \tuplet 3/2 { a-.[ bes-. c-.] bes-.[ a-. g-.] } 
+    | \tuplet 3/2 { a-.[ bes-. c-.] bes-.[ a-. g-.] }
     f4 \tuplet 3/2 { bes8-. c-. bes-. }
     | \tuplet 3/2 { es[-.-\mf c-. a-.] c[-. a-. f-.] es-.[ d-. es]-. a,-.[ c-. f-.] }
     | \tuplet 3/2 { d[ c bes] a[ c f] bes,[ c bes] a[ c f] }
@@ -59,23 +59,25 @@ violinIFourthMov =  \relative g' {
     % 40
     | \tuplet 3/2 { f,[ es' es] es[ es es] es,[ d' d] d[ d d] }
     | \tuplet 3/2 { es,[ c' c] es,[ c' c] d,[ bes' bes] es,[ a a] }
-    | bes4 \grace { f'32([ es d] } es4)->( 
-    d8) r \grace { f32([ es d] } es4)->( 
-    | d8) r r4 r \grace { f32([ es d] } es4)->\p( 
-    | d8) r \grace { f32[( es d] } es4)->( 
-    d8) r \grace { f32[( es d] } es4)->( 
+    | bes4 \grace { f'32([ es d] } es4)->(
+    d8) r \grace { f32([ es d] } es4)->(
+    | d8) r r4 r \grace { f32([ es d] } es4)->\p(
+    | d8) r \grace { f32[( es d] } es4)->(
+    d8) r \grace { f32[( es d] } es4)->(
     | d8) r r4 r d8. d16
     | g2\cresc r4 d8. d16
     | bes'2 r4 bes8. bes16
     | es2 r4 es8. es16
-    | \tuplet 3/2 { es8[\f d c] bes[ a g] 
-    f[ g a] bes[ c d] }
+    | \tuplet 3/2 {
+      es8[\f d c] bes[ a g]
+      f[ g a] bes[ c d]
+    }
 
     % 50
     | \tuplet 3/2 { es[ d c] bes[ a g] f[ g a] bes[ c d] }
     | \tuplet 3/2 { es[-\< d c] d[ c bes] es[ d c] d[ c bes]-\! }
     | \tuplet 3/2 { es,\ff g' g g g g e, g' g g g g }
-    | \tuplet 3/2 { f,[ bes d] f[ d bes] } f4 \afterGrace c'4(\trill {bes16[ c)]} 
+    | \tuplet 3/2 { f,[ bes d] f[ d bes] } f4 \afterGrace c'4(\trill {bes16[ c)]}
     | bes4-. es,,2(\fz f4)-.
     | \acciaccatura as8 ges4\p( f \slashedGrace as8 ges4 f)
     | ges2( f4 es)
@@ -148,7 +150,7 @@ violinIFourthMov =  \relative g' {
 
   % 110
   | \repeat unfold 4 { a4-.\fz \tuplet 3/2 { e8( f e) } }
-  | g!4-.\fz \tuplet 3/2 { e8( f e) } 
+  | g!4-.\fz \tuplet 3/2 { e8( f e) }
   \repeat unfold 3 { g4-.\fz \tuplet 3/2 { e8( f e) } }
   | cis'4-.\ff \tuplet 3/2 { cis8( d cis) } bes'!4-.\fz \tuplet 3/2 { e,8( f e) }
   | g4-.\f \tuplet 3/2 { cis,8( d cis) } e4-.\fz \tuplet 3/2 { a,8( bes a) }
@@ -187,8 +189,10 @@ violinIFourthMov =  \relative g' {
 
   % 140
   % The cautionary natural before the C is repeated two times as well
-  | \repeat unfold 2 { c'!4( a d,) 
-  \acciaccatura e8 \tuplet 3/2 { d( cis d) } }
+  | \repeat unfold 2 {
+    c'!4( a d,)
+    \acciaccatura e8 \tuplet 3/2 { d( cis d) }
+  }
   | d'4( b g8.[) d'16] \acciaccatura e8 \tuplet 3/2 { d[( cis d)] }
   | g4( d b g)
   | e( c a e)
@@ -200,8 +204,10 @@ violinIFourthMov =  \relative g' {
 
   % 150
   | \repeat unfold 3
-  { \tuplet 3/2 { fis8[-. g-. a-.] g[-. fis-. e-.] } 
-  d4 \tuplet 3/2 { g8[-.\fz a-. g-.] } }
+  {
+    \tuplet 3/2 { fis8[-. g-. a-.] g[-. fis-. e-.] }
+    d4 \tuplet 3/2 { g8[-.\fz a-. g-.] }
+  }
   | \tuplet 3/2 { fis[-. c'-. a]-. g[-. fis-. e]-. d[-. e-. d]-. c[-. b-. a]-. }
   | \repeat unfold 2
   {

@@ -13,9 +13,11 @@
   \context { \Score \override VerticalAlignment #'max-stretch = ##f }
 }
 
-\paper { #(define page-breaking (if (eqv? (*part*) 'vocal)
-                                    ly:optimal-breaking
-                                    ly:page-turn-breaking)) }
+\paper {
+  #(define page-breaking (if (eqv? (*part*) 'vocal)
+                             ly:optimal-breaking
+                             ly:page-turn-breaking))
+}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {

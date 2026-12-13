@@ -9,72 +9,72 @@
 \include "clo.ly"
 
 \score {
-     {
-        <<
-            {
-                \tempo 4=100
-                s2.*7
-                \tempo 4=50
-                s4
-                \tempo 4=100
-                s2
-                \tempo 4=50
-                s1*13
-            }
-            \context Staff = "vi" { 
-                \set Staff.midiInstrument = #"violin"
-                \viI 
-            }
-            \context Staff = "vii" { 
-                \set Staff.midiInstrument = #"violin"
-                \viiI
-            }
-            \context Staff = "vla" { 
-                \set Staff.midiInstrument = #"viola"
-                \vlaI
-            }
-            \context Staff = "clo" { 
-                \set Staff.midiInstrument = #"cello"
-                \cloI
-            }
-        >>
-    }
-    
+  {
+    <<
+      {
+        \tempo 4=100
+        s2.*7
+        \tempo 4=50
+        s4
+        \tempo 4=100
+        s2
+        \tempo 4=50
+        s1*13
+      }
+      \context Staff = "vi" {
+        \set Staff.midiInstrument = #"violin"
+        \viI
+      }
+      \context Staff = "vii" {
+        \set Staff.midiInstrument = #"violin"
+        \viiI
+      }
+      \context Staff = "vla" {
+        \set Staff.midiInstrument = #"viola"
+        \vlaI
+      }
+      \context Staff = "clo" {
+        \set Staff.midiInstrument = #"cello"
+        \cloI
+      }
+    >>
+  }
+
   \midi {
-    }
+  }
 }
 
 \score {
-     {
-        <<
-            {
-                \tempo 4=130
-                s1*21 s1*21
-                s1*21 s1*19 s4
-                \tempo 4=110
-                s2. s1
-            }
-            \context Staff = "vi" { 
-                \set Staff.midiInstrument = #"violin"
-                \unfoldRepeats { \viII }
-            }
-%{            \context Staff = "vii" { 
+  {
+    <<
+      {
+        \tempo 4=130
+        s1*21 s1*21
+        s1*21 s1*19 s4
+        \tempo 4=110
+        s2. s1
+      }
+      \context Staff = "vi" {
+        \set Staff.midiInstrument = #"violin"
+        \unfoldRepeats { \viII }
+      }
+      %{            \context Staff = "vii" {
                 \set Staff.midiInstrument = #"violin"
                 \unfoldRepeats { \viiII }
             }
-            \context Staff = "vla" { 
+            \context Staff = "vla" {
                 \set Staff.midiInstrument = #"viola"
                 \unfoldRepeats { \vlaII }
             }
-            \context Staff = "clo" { 
+            \context Staff = "clo" {
                 \set Staff.midiInstrument = #"cello"
                 \unfoldRepeats { \cloII }
             }%}
-        >>
-    }
-    
+    >>
+  }
+
   \midi {
-    }
+  }
 }
 
 %{\score {
@@ -105,25 +105,25 @@
                 s4 s4
                 s1*2
             }
-            \context Staff = "vi" { 
+            \context Staff = "vi" {
                 \set Staff.midiInstrument = #"violin"
                 \viIII
             }
-            \context Staff = "vii" { 
+            \context Staff = "vii" {
                 \set Staff.midiInstrument = #"violin"
                 \viiIII
             }
-            \context Staff = "vla" { 
+            \context Staff = "vla" {
                 \set Staff.midiInstrument = #"viola"
                 \vlaIII
             }
-            \context Staff = "clo" { 
+            \context Staff = "clo" {
                 \set Staff.midiInstrument = #"cello"
                 \cloIII
             }
         >>
     }
-    
+
   \midi {
     }
 }
@@ -140,25 +140,25 @@
                 \tempo 4=155
                 s2.*2
             }
-            \context Staff = "vi" { 
+            \context Staff = "vi" {
                 \set Staff.midiInstrument = #"violin"
                 \unfoldRepeats { \viIV }
             }
-            \context Staff = "vii" { 
+            \context Staff = "vii" {
                 \set Staff.midiInstrument = #"violin"
                 \unfoldRepeats { \viiIV }
             }
-            \context Staff = "vla" { 
+            \context Staff = "vla" {
                 \set Staff.midiInstrument = #"viola"
                 \unfoldRepeats { \vlaIV }
             }
-            \context Staff = "clo" { 
+            \context Staff = "clo" {
                 \set Staff.midiInstrument = #"cello"
                 \unfoldRepeats { \cloIV }
             }
         >>
     }
-    
+
   \midi {
     }
 }
@@ -175,25 +175,25 @@
                 \tempo 1=30
                 s1
             }
-            \context Staff = "vi" { 
+            \context Staff = "vi" {
                 \set Staff.midiInstrument = #"violin"
                 \unfoldRepeats { \viV }
             }
-            \context Staff = "vii" { 
+            \context Staff = "vii" {
                 \set Staff.midiInstrument = #"violin"
                 \unfoldRepeats { \viiV }
             }
-            \context Staff = "vla" { 
+            \context Staff = "vla" {
                 \set Staff.midiInstrument = #"viola"
                 \unfoldRepeats { \vlaV }
             }
-            \context Staff = "clo" { 
+            \context Staff = "clo" {
                 \set Staff.midiInstrument = #"cello"
                 \unfoldRepeats { \cloV }
             }
         >>
     }
-    
+
   \midi {
     }
 }
@@ -209,25 +209,25 @@
                 \tempo 4=75
                 s1
             }
-            \context Staff = "vi" { 
+            \context Staff = "vi" {
                 \set Staff.midiInstrument = #"violin"
                 { \viVI }
             }
-            \context Staff = "vii" { 
+            \context Staff = "vii" {
                 \set Staff.midiInstrument = #"violin"
                 { \viiVI }
             }
-            \context Staff = "vla" { 
+            \context Staff = "vla" {
                 \set Staff.midiInstrument = #"viola"
                 { \vlaVI }
             }
-            \context Staff = "clo" { 
+            \context Staff = "clo" {
                 \set Staff.midiInstrument = #"cello"
                 { \cloVI }
             }
         >>
     }
-    
+
   \midi {
     }
 }%}

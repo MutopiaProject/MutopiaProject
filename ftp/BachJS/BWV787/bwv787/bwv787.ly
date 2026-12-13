@@ -1,7 +1,7 @@
 #(set-global-staff-size 20)
 
 \header {
-  title = "Sinfonia 1" 
+  title = "Sinfonia 1"
   composer = "Johann Sebastian Bach"
   opus = "BWV 787"
   mutopiatitle = "Sinfonia 1"
@@ -15,8 +15,8 @@
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
   lastupdated = "2001-12-30"
 
- footer = "Mutopia-2008/06/15-142"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  footer = "Mutopia-2008/06/15-142"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \version "2.11.46"
@@ -31,19 +31,19 @@ td = \tieDown
 tb = \tieNeutral
 
 
-% explicit staff change 
+% explicit staff change
 su = { \change Staff = up}
 sd = { \change Staff = down}
 
 
 %
 % Warning: if you change papersize you may tune the last tie on bar 17.
-% This is not very good but I didn't find a better way to handle properly 
+% This is not very good but I didn't find a better way to handle properly
 % the collision.
 %
-% One may print the whole score on one page by removing the \break and 
+% One may print the whole score on one page by removing the \break and
 % using paper16 (and good eyes :) )
-% 
+%
 
 melone =  \relative c'' {
   % bars 1-4
@@ -67,12 +67,12 @@ melone =  \relative c'' {
   % bars 14-17
   \stemUp f g f e d cis d e f4 fis |
   g f! ~ f8 e16 d e4 ~ | \break
-   e8[ d] ~  d[ c] ~ c b16\prall a b8 d |
+  e8[ d] ~  d[ c] ~ c b16\prall a b8 d |
   g4 ~ g16 a f g a4 b | \break
 
   % bars 17-21
   c bes a r16 e d c |
-  b d e f g2 ~ g16 c, f e | \break 
+  b d e f g2 ~ g16 c, f e | \break
   f4 e d2 ~ |
   d16 f e d c2 b!4 |
   c1\fermata \bar "|."
@@ -104,13 +104,13 @@ meltwo =  \relative c' {
   r16 f g a b c d e f e f g f a g f |
 
   % bars 17-18
-   e8[ a] ~  a[ g] ~ g16 c, d e
+  e8[ a] ~  a[ g] ~ g16 c, d e
   \once \override Tie #'staff-position = #-0.5
-  f4 ~ | f 
+  f4 ~ | f
   r16 f e d c d c bes a4 ~ |
 
   % bars 19-21
-   a8[ d] ~  d[ c] ~ c b16 a b c d b |
+  a8[ d] ~  d[ c] ~ c b16 a b c d b |
   g4 r16 bes a g f g f e f d e f |
   e1 |
 }
@@ -150,27 +150,28 @@ melthree =  \relative c {
 
 
 \score {
-\context PianoStaff
+  \context PianoStaff
 
-<<
-  \override Score.TimeSignature   #'style = #'C
-  \context Staff = "up"   <<
-    \time 4/4 \key c \major \clef G 
-    \context Voice = VA { \voiceOne \melone }
-    \context Voice = VB { \voiceTwo \meltwo }>>
+  <<
+    \override Score.TimeSignature   #'style = #'C
+    \context Staff = "up"   <<
+      \time 4/4 \key c \major \clef G
+      \context Voice = VA { \voiceOne \melone }
+      \context Voice = VB { \voiceTwo \meltwo }
+    >>
 
-  \context Staff = "down" <<
-    \time 4/4 \key c \major \clef F \melthree>>
->>
+    \context Staff = "down" <<
+      \time 4/4 \key c \major \clef F \melthree
+    >>
+  >>
 
   \midi {
     \context {
       \Score
       tempoWholesPerMinute = #(ly:make-moment 70 4)
-      }
     }
+  }
 
 
-\layout {}
+  \layout {}
 }
-

@@ -13,9 +13,11 @@
     \line { Documents originaux :}
     \hspace #1
     \wordwrap {
-      Jean-Baptiste Lully (1632-1687), 
-      \italic { Les Plaisirs De L'Isle Enchantée, Festes Galantes, et
-      Magnifiques, faites par Le Roy à Versailles, le 7e May 1664. }
+      Jean-Baptiste Lully (1632-1687),
+      \italic {
+        Les Plaisirs De L'Isle Enchantée, Festes Galantes, et
+        Magnifiques, faites par Le Roy à Versailles, le 7e May 1664.
+      }
       Copié par Philidor L'aisné.
       \with-url #"http://gallica.bnf.fr/document?O=N207210"
       \tiny \typewriter "http://gallica.bnf.fr"
@@ -23,8 +25,10 @@
     \hspace #1
     \wordwrap {
       Molière (1622-1673),
-      \italic { Les Plaisirs de l'Isle Enchantée, course de bague
-      faite par le Roy à Versailles, le 6 May 1664. }
+      \italic {
+        Les Plaisirs de l'Isle Enchantée, course de bague
+        faite par le Roy à Versailles, le 6 May 1664.
+      }
       Robert Ballard, Paris, 1664.
       \with-url #"http://gallica.bnf.fr/notice?N=FRBNF33539523"
       \tiny \typewriter "http://gallica.bnf.fr"
@@ -32,11 +36,13 @@
     \hspace #1
     \wordwrap {
       Molière (1622-1673),
-      \italic { La princesse d'Elide : comédie du Sieur Mollière [sic]
-      : les plaisirs de l'isle enchantée, course de bague, collation
-      ornée de machines, mêlée de dances & de musique, ballet du
-      palais d'Alcine, feu d'artifice, et autres fêtes galantes de
-      Versailles. }
+      \italic {
+        La princesse d'Elide : comédie du Sieur Mollière [sic]
+        : les plaisirs de l'isle enchantée, course de bague, collation
+        ornée de machines, mêlée de dances & de musique, ballet du
+        palais d'Alcine, feu d'artifice, et autres fêtes galantes de
+        Versailles.
+      }
       Paris, 1684.
       \with-url #"http://gallica.bnf.fr/notice?N=FRBNF37242581"
       \tiny \typewriter "http://gallica.bnf.fr"

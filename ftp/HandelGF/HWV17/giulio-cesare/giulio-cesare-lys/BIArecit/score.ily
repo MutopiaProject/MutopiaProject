@@ -6,7 +6,7 @@
       \includeNotes #"recit"
     >> \includeLyrics #"lyrics"
     \instrStaff \markup "" <<
-      \scoreInit 
+      \scoreInit
       \keepWithTag #'() \global
       \clef bass \includeNotes #"bassi"
     >>
@@ -16,10 +16,13 @@
     scenedescr = \markup \center-align {
       \line { Atrio nel Palagio de' Tolomei. }
       \line { \smallCaps Cesare con seguito di Romani, \smallCaps Tolomeo }
-      \line { ed \smallCaps Achilla con seguito d'Egizii. } }
+      \line { ed \smallCaps Achilla con seguito d'Egizii. }
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*)) }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi { \tempo 4 = 120 }
 }

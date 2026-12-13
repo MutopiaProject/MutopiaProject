@@ -18,4 +18,4 @@ re4 re8 do8 si,2 |
 do4 do8 si,8 la,2 |
 re4 re8 do8 si,2 |
 mi4 do4 re4 re,4 |
-sol,2. 
+sol,2.

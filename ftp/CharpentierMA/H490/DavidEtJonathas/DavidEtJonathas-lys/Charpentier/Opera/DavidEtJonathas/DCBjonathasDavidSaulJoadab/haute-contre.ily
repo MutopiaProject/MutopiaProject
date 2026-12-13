@@ -28,4 +28,4 @@ sol'2 r4 |
 R2. |
 r2 la'8 sib' |
 do''4. re''8 do''4 |
-do''2. ~ do''4. 
+do''2. ~ do''4.

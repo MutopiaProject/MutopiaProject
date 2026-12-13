@@ -59,4 +59,4 @@ r4 la mi |
 sol dod mi |
 fad,4. r16 fad sol4 |
 sol8. ( fad32 sol ) la4 la, |
-re 
+re

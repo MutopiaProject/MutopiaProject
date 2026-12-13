@@ -306,11 +306,3 @@ berceuse =
   \new Dynamics {  \dynamicsAboveBass }
   \new Staff {  \bassStaff }
 >> % stop berceuse PianoStaff
-
-
-
-
-
-
-
-

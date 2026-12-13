@@ -41,8 +41,8 @@ oboeOneMvtI = \relative c'''
     aes2. |
     bes4 r r |
     r
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-      g4.(\pDolce f8 |
+    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    g4.(\pDolce f8 |
     e4) r r |
     R2.*2 |
     r4 g4.( f8 |
@@ -136,10 +136,10 @@ oboeOneMvtI = \relative c'''
   \alternative
   {
     {
-       R2.*4 |
+      R2.*4 |
     }
     {
-       R2.*2 |
+      R2.*2 |
     }
   }
   R2.*2 |
@@ -148,12 +148,12 @@ oboeOneMvtI = \relative c'''
   f4 r r |
   R2.*7 |
   r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    a4.(\pDolce g8 | fis4) r r |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  a4.(\pDolce g8 | fis4) r r |
   R2.*2 |
   r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-    a4.(\pDolce g8 | fis4) r r |
+  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  a4.(\pDolce g8 | fis4) r r |
   R2.*2 |
   r4 g,2~\sf |
   g8-. a-. b-. c-. d-. e-. |
@@ -445,4 +445,3 @@ oboeOneMvtI = \relative c'''
   aes4-. aes-.\ff \repeat unfold 10 {aes-.} |
   g r r | ees r r | ees r r | \bar "|."
 }
-

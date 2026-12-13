@@ -6,4 +6,4 @@ fad'4 re''8 mi'' fa'' sol'' |
 mi''4. mi''8 la'' sol'' |
 fad''4 mi''8 fad'' sol''4 ~|
 sol''8 la'' fad''4. sol''8 |
-sol''2. 
+sol''2.

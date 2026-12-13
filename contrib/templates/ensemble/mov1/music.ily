@@ -23,4 +23,3 @@ violinII  = \include "mov1-violin2.ily"
 viola     = \include "mov1-viola.ily"
 continuo  = \include "mov1-continuo.ily"
 \include "mov1-keyboard.ily"
-

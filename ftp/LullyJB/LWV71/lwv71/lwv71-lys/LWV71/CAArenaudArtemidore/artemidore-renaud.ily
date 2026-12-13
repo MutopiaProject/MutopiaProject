@@ -6,7 +6,7 @@
   sol4 sol8 re'8 mi'8. re'16 do'16 si16 la16 sol16 |
   fad2 la8 la16 la16 si8 do'8 |
   re'4 do'8 si8 la4 la8 re'8 |
-  si2 
+  si2
 }
 \voixHauteContre {
   r8. sol'16^\markup \smallCaps Renaud |
@@ -53,7 +53,7 @@
   si2 si4 sol8 mi8 |
   la4 la8 re'8 si4. sol8 |
   do'2 do'4 do'8 si8 |
-  do'2 
+  do'2
 }
 \voixHauteContre {
   sol'4.^\markup \smallCaps Renaud sol'8 |

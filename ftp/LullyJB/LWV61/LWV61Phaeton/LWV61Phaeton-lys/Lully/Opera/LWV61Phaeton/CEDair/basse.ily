@@ -34,4 +34,4 @@ fad8 fa4 |
 mi8 mib4 |
 re sol,8 ~|
 sol, re,4 |
-sol, 
+sol,

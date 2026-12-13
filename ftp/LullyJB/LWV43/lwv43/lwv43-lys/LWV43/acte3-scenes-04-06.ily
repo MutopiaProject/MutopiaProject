@@ -88,7 +88,7 @@
 \markup \column {
   \personnage "Monsieur Jourdain."
   \texte \justify {
-    Vous me faites beaucoup d'honneur, monsieur. 
+    Vous me faites beaucoup d'honneur, monsieur.
     \italic { À Madame Jourdain. } Dans la chambre du roi !
   }
 }

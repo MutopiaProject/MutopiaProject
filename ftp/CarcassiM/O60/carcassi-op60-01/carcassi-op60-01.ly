@@ -22,52 +22,52 @@
   maintainer =         "Jeff Covey"
   maintainerEmail =    "jeff.covey@pobox.com"
 
- footer = "Mutopia-2015/08/18-13"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2015/08/18-13"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global =  { \time 4/4  \skip 1*43  \bar "|." }
 midiStuff = {
   \set Staff.midiInstrument = "acoustic guitar (nylon)"
   \transposition c  % guitar music actually sounds an
-                    % octave lower than written.
+  % octave lower than written.
 }
 
 melody =  \relative c'' {
   \stemUp
 
-   c,8[ c' b a]  g[ f e d]
-   c[ e'd c]  b[ a g f]
-   e[ g' f e]  d[ c b a]
-   g[ fis e d]  c[ b a d]
+  c,8[ c' b a]  g[ f e d]
+  c[ e'd c]  b[ a g f]
+  e[ g' f e]  d[ c b a]
+  g[ fis e d]  c[ b a d]
   %5
-   g,[ g' fis e]  d[ c b a]
-   g[ b' a g]  fis[ e d c]
-   b[ d' c b]  a[ g f e]
-   d[ c b a]  g[ f' e d]
+  g,[ g' fis e]  d[ c b a]
+  g[ b' a g]  fis[ e d c]
+  b[ d' c b]  a[ g f e]
+  d[ c b a]  g[ f' e d]
   %9
-   c[ c' d e]  f[ g a b]
-   c[ b a g]  f[ e d c]
+  c[ c' d e]  f[ g a b]
+  c[ b a g]  f[ e d c]
   b r8 r4 r2
   \skip 1*1
   %13
-   a,8[ a' b c]  d[ e fis gis]
-   a[ g f e]  f[ e d c]
+  a,8[ a' b c]  d[ e fis gis]
+  a[ g f e]  f[ e d c]
   b r8 r4 r2
   \skip 1*1
   %17
-   c,8[ c' d e]  f[ e d c]
+  c,8[ c' d e]  f[ e d c]
   b r8 r4 r2
-   c,8[ e' fis g]  a[ g fis e]
+  c,8[ e' fis g]  a[ g fis e]
   dis r8 r4 r2
   %27
   r8  g,[ b e]  dis[ e dis e]
   r8  g,[ b f']  e[ f e f]
-   e[ g f e]  d[ f e d]
-   c[ e d c]  b[ d c b]
-   a[ b c b]  c[ cis d cis]
-   d[ e f e]  d[ c b a]
+  e[ g f e]  d[ f e d]
+  c[ e d c]  b[ d c b]
+  a[ b c b]  c[ cis d cis]
+  d[ e f e]  d[ c b a]
   r  g[ a b]  c[ d e f]
   g r r4 r2
   %29
@@ -79,15 +79,15 @@ melody =  \relative c'' {
   r  g,[ c e] r  e,[ gis d']
   r  e,[ a c] r  f,[ a d]
   r  e,[ g c] r  d,[ g b]
-   c[ c, d e]  f[ g a b]
-   c,[ c' d e]  f[ g a b]
-   c,[ c' b a]  g[ f e d]
-   c,[ c' b a]  g[ f e d]
+  c[ c, d e]  f[ g a b]
+  c,[ c' d e]  f[ g a b]
+  c,[ c' b a]  g[ f e d]
+  c,[ c' b a]  g[ f e d]
   c4
   \skip 4*3
   <c' g e>4
   \skip 4*1
-   <e c g>
+  <e c g>
   \skip 4*1
   <c g e>2
   \skip 2*1
@@ -113,12 +113,12 @@ bass =  \relative c' {
   c
   \skip 4*7
   r8  e,[ fis gis]  a[ b c d]
-   e[ dis e f]  e[ d c b]
+  e[ dis e f]  e[ d c b]
   %13
   a4
   \skip 4*7
   r8  g[ a b]  c[ d e fis]
-   g[ fis g a]  g[ f e d]
+  g[ fis g a]  g[ f e d]
   %17
   c4
   \skip 4*3
@@ -147,26 +147,26 @@ bass =  \relative c' {
 
 
 \score {
-      \context Staff = "guitar" <<
-        \global
-        \context Voice = "melody" { \melody }
-        \context Voice = "bass"   { \bass   }
-      >>
+  \context Staff = "guitar" <<
+    \global
+    \context Voice = "melody" { \melody }
+    \context Voice = "bass"   { \bass   }
+  >>
   \layout {
-        line-width = 18.0 \cm
+    line-width = 18.0 \cm
   }
 }
 \score {
-      \context Staff = "guitar" <<
-        \midiStuff
-        \global
-        \melody
-        \bass
-      >>
+  \context Staff = "guitar" <<
+    \midiStuff
+    \global
+    \melody
+    \bass
+  >>
 
   \midi {
     \tempo 4 = 160
-    }
+  }
 
 
 }

@@ -19,10 +19,16 @@
           <sol' si'>( <fad' la'>) r <sol' si'>( <fad' la'>16) r r8 |
           r <sol' si'> <sol' si'> <la' do''> ~ <la' do''> <sold' si'> |
           <sold' si'>4( <la' do''>8) r <sol' si'>4 |
-          << { \slurDown \appoggiatura si'8 \voiceOne <mi'' do''>4 re'' sol'' |
-               \slurDown \appoggiatura fad''8 mi''4 fad'' \mordent sol''8 la''32 sol'' fad'' sol'' } \\
-             { sol'4 si' re'' |
-               re'' do'' re''8 r } >>|
+          <<
+            {
+              \slurDown \appoggiatura si'8 \voiceOne <mi'' do''>4 re'' sol'' |
+              \slurDown \appoggiatura fad''8 mi''4 fad'' \mordent sol''8 la''32 sol'' fad'' sol''
+            } \\
+            {
+              sol'4 si' re'' |
+              re'' do'' re''8 r
+            }
+          >>|
           sol''4(-\prall fad''16 ) r re''8 re'' sol' |
           sol'4 ( la'8) \mordent re'' re'' sol' |
           sol'4 ( la'8 )\mordent re'' re'' sol' |
@@ -44,46 +50,68 @@
           r8 sol \mordent sol,4 \clef "treble" r8 sol' |
           sol4 r8 sol' fad' -\prall mi' |
           re'4 \clef "bass" re \clef "treble"
-          << { sol'8 re'' |
-               fad' re'' mi' dod'' re' mi''32 re'' dod'' re'' |
-               re''4 -\prall ( dod''8 ) \oneVoice r \voiceOne la'4 |
-               sol'8 si' ( dod''16 ) r \oneVoice r8 \voiceOne la'4 |
-               si' dod'' re'' ~|
-               re'' \appoggiatura re''8 dod''4.-\prall r8 } \\
-             { sol'4 |
-               fad' mi' re' |
-               la'4. s8 fad'4 |
-               sol'4. s8 fad'4 |
-               sol'4. s8 fad'4 |
-               mi' la' re' |
-               <sol' si'> la'2 } >>
-          \clef "bass" re'4\mordent re8 r r4 
+          <<
+            {
+              sol'8 re'' |
+              fad' re'' mi' dod'' re' mi''32 re'' dod'' re'' |
+              re''4 -\prall ( dod''8 ) \oneVoice r \voiceOne la'4 |
+              sol'8 si' ( dod''16 ) r \oneVoice r8 \voiceOne la'4 |
+              si' dod'' re'' ~|
+              re'' \appoggiatura re''8 dod''4.-\prall r8
+            } \\
+            {
+              sol'4 |
+              fad' mi' re' |
+              la'4. s8 fad'4 |
+              sol'4. s8 fad'4 |
+              sol'4. s8 fad'4 |
+              mi' la' re' |
+              <sol' si'> la'2
+            }
+          >>
+          \clef "bass" re'4\mordent re8 r r4
           re' re8 r r4 |
           r8 re \mordent re, r r re' |
           re4 r8 re' do' -\prall si |
           la4 la,8 r \clef "treble" mi'4 \mordent |
           do' sol'8. la'16 si'4 \mordent |
-          do''8. si'16 la'4 -\prall << { si'8 do''32 si' la' si' |
-                                         si'4 -\prall ( la'16) r } \\
-                                       { sol'4 | re'2 } >> si4 |
-          << { do'8 mi' ( fad'16 ) r \oneVoice r8 \voiceOne re'4 |
-               do'8 mi' ( fad'16 ) r \oneVoice r8 \voiceOne re'4 |
-               mi' fad' sol' |
-               <mi' sol'> \appoggiatura sol'8 fad'4. -\prall r8 | } \\
-             { do'4. s8 si4 |
-               do'4. s8 si4 |
-               la re' sol |
-               do' re'2 |} >>
+          do''8. si'16 la'4 -\prall <<
+            {
+              si'8 do''32 si' la' si' |
+              si'4 -\prall ( la'16) r
+            } \\
+            { sol'4 | re'2 }
+          >> si4 |
+          <<
+            {
+              do'8 mi' ( fad'16 ) r \oneVoice r8 \voiceOne re'4 |
+              do'8 mi' ( fad'16 ) r \oneVoice r8 \voiceOne re'4 |
+              mi' fad' sol' |
+              <mi' sol'> \appoggiatura sol'8 fad'4. -\prall r8 |
+            } \\
+            {
+              do'4. s8 si4 |
+              do'4. s8 si4 |
+              la re' sol |
+              do' re'2 |
+            }
+          >>
           \clef "bass" sol4\mordent sol,8 r r4 |
           sol sol,8 r fad,4 |
-          << { sol,8 si, ( do16 ) r \oneVoice r8 \voiceOne la,4 |
-               sol,8 si, ( do16 ) r \oneVoice r8 \voiceOne la,4 |
-               si, do re ~|
-               <si, re> \appoggiatura re8 do4. -\prall r8 | } \\
-             { sol,4. s8 fad,4 |
-               sol,4. s8 fad,4 |
-               mi, la, re, |
-               sol, la,2 } >>
+          <<
+            {
+              sol,8 si, ( do16 ) r \oneVoice r8 \voiceOne la,4 |
+              sol,8 si, ( do16 ) r \oneVoice r8 \voiceOne la,4 |
+              si, do re ~|
+              <si, re> \appoggiatura re8 do4. -\prall r8 |
+            } \\
+            {
+              sol,4. s8 fad,4 |
+              sol,4. s8 fad,4 |
+              mi, la, re, |
+              sol, la,2
+            }
+          >>
           <sol, si, re sol>2.
         }
       >>

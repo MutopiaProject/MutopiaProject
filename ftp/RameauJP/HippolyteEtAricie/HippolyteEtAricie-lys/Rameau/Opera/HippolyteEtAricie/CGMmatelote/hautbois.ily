@@ -18,4 +18,4 @@ la' r r2 |
 r4 fad' sol' re' |
 R1 |
 r4 mib' re' fad' |
-sol' r r 
+sol' r r

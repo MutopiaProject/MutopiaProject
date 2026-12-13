@@ -14,11 +14,15 @@
   >>
   \header {
     scene = "SCENA VI."
-    scenedescr = \markup { \smallCaps Sesto, 
-                           e \smallCaps Nireno. }
+    scenedescr = \markup {
+      \smallCaps Sesto,
+      e \smallCaps Nireno.
+    }
     breakbefore = #(break-before?)
   }
-  \layout { indent = \smallindent
-            #(define tweak-key (*current-piece*)) }
+  \layout {
+    indent = \smallindent
+    #(define tweak-key (*current-piece*))
+  }
   \midi {\tempo 4 = 120}
 }

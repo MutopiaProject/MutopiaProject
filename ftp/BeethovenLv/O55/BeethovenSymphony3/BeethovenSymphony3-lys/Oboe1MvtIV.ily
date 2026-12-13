@@ -327,7 +327,7 @@ oboeOneMvtIV = \relative c'''
     }
     {
       \repeat tremolo 4 bes16^\staccatoFour
-        \repeat unfold 7 {\repeat tremolo 4 bes16} |
+      \repeat unfold 7 {\repeat tremolo 4 bes16} |
     }
   >>
   bes16 ees, f g aes\sf g aes a |
@@ -355,4 +355,3 @@ oboeOneMvtIV = \relative c'''
   bes8 r r4 |
   g4 r\fermata |
 }
-

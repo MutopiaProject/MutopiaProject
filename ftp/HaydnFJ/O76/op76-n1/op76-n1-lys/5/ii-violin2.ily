@@ -66,7 +66,7 @@ violinIISecondMov =  \relative cis' {
 
   % 50
   | << c2.\fermata { s2-\> s4-\! } >> r4
-  | g'8(-.\p g-. g-. g)-. 
+  | g'8(-.\p g-. g-. g)-.
   g(-. g-. g-. g)-.
   | g g g g fis fis a a
   | a a g g g g g g

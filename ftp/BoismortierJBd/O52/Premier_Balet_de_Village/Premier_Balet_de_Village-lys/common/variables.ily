@@ -41,6 +41,3 @@ thisInstrNameIII = "Guitar"
 thisMidiInstrumentIII = "acoustic guitar (nylon)"
 thisInstrShortNameIII = ""
 thisClefInstrIII = \clef "G_8"
-
-
-

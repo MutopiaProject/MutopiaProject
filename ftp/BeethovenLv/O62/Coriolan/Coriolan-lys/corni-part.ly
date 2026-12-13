@@ -8,7 +8,7 @@ instrument = "French Horn"
 
 \include "coriolan-part-paper.ly"
 \score{
-	\corniStaff
-	\layout {}
-	\include "coriolan-midi.ly"
+  \corniStaff
+  \layout {}
+  \include "coriolan-midi.ly"
 }

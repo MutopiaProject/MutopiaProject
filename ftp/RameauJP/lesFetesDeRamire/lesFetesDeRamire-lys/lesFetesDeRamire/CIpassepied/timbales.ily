@@ -8,4 +8,4 @@ la,4 re8 |
 re la,4 |
 re-\fermata r8 |
 R4.*7 |
-r4 re8 
+r4 re8

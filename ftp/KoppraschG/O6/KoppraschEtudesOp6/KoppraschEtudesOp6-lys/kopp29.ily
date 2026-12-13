@@ -52,4 +52,3 @@ koppTwentyNine = \relative c''
   \once \override Score.RehearsalMark #'self-alignment-X = #right
   \mark \markup{\bold {Da Capo al Fine.} }
 }
-

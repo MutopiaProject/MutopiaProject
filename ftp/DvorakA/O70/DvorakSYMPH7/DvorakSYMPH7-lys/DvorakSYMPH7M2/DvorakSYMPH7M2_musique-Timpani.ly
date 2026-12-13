@@ -24,25 +24,29 @@ SgMbTimpani =
 
   %   \set Staff.minimumPageTurnLength n'est pas défini dans cette partie
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoII
 
   \tag #'partScore {
-    <<{
-      \once \override MultiMeasureRest #'minimum-length = #30
-      R1 * 8
-      r4
+    <<
+      {
+        \once \override MultiMeasureRest #'minimum-length = #30
+        R1 * 8
+        r4
 
-      \oneMMRNumberOff
-      \cueDuring #"scoreSgMbCornoII" #UP {s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
-                                          ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
-      \oneMMRNumberOn
+        \oneMMRNumberOff
+        \cueDuring #"scoreSgMbCornoII" #UP {
+          s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+          ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
+        }
+        \oneMMRNumberOn
 
-      s1 * 0 ^\markup {"[in F & C]"}
-    }>>
+        s1 * 0 ^\markup {"[in F & C]"}
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{R1 * 9}{s1 * 0 ^\markup {"[in F & C]"}}>>
@@ -76,13 +80,14 @@ SgMbTimpani =
   \mark \default    % Mark B - mesure 32
 
   \tag #'partScore {
-    <<{
-      f1 \pp \startTrillSpan
-      f1
-      f1
-      f1
-      f1
-      <<{f1}{s4 s4 s4 s8 s16 s32 \stopTrillSpan}>>
+    <<
+      {
+        f1 \pp \startTrillSpan
+        f1
+        f1
+        f1
+        f1
+        <<{f1}{s4 s4 s4 s8 s16 s32 \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -91,7 +96,8 @@ SgMbTimpani =
         \override PercentRepeatCounter #'staff-padding = #3
         \override PercentRepeat #'transparent = ##t
         \repeat percent 6 {s1}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     f1 \pp \startTrillSpan
@@ -105,8 +111,12 @@ SgMbTimpani =
   f4 r r2
 
   \tag #'partScore {
-    <<{r2 c'2 \trill}{s4 s \bracketedHairpin s4 \f -\tweak #'minimum-length #6 -\tweak #'X-offset #2 \<
-      s8 s \bindDynamics}>>
+    <<
+      {r2 c'2 \trill}{
+        s4 s \bracketedHairpin s4 \f -\tweak #'minimum-length #6 -\tweak #'X-offset #2 \<
+        s8 s \bindDynamics
+      }
+    >>
   }
   \elseTag #'partScore {
     <<{r2 c2}{s4 s \bracketedHairpin s4 \startTrillSpan \f -\tweak #'X-offset #2 \< s8 s16 \! s \stopTrillSpan}>>
@@ -157,15 +167,17 @@ SgMbTimpani =
     <<{e1 \pp}{s4 \startTrillSpan s4 s4 s8 s16 s32 s \stopTrillSpan}>>
   }
 
-  <<{\once \override MultiMeasureRest #'minimum-length = #17 R1 * 20}
-    {s1 * 0 -\tweak #'extra-offset #'(0 . -1.5 ) ^\markup {"[E muta in C]"}}>>
+  <<
+    {\once \override MultiMeasureRest #'minimum-length = #17 R1 * 20}
+    {s1 * 0 -\tweak #'extra-offset #'(0 . -1.5 ) ^\markup {"[E muta in C]"}}
+  >>
 
   \tag #'partScore {
 
     \oneMMRNumberOff
     \cueDuring #"scoreSgMbTromboneIII" #UP {s4 * 0 ^\markup { \fontsize #-3 "Trbi"} r2}
     \oneMMRNumberOn
-   
+
     \override DynamicLineSpanner #'staff-padding = #2
     <<{c2}{s4 \trill \ff s8 s16 s32 \!}>>
   }
@@ -232,4 +244,3 @@ voiceSgMbTimpani = \new Voice {
 }
 
 quoteScoreSgMbTimpani = \SgMbTimpani
-

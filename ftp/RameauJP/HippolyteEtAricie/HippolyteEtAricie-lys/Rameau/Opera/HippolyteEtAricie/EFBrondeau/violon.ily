@@ -46,4 +46,4 @@ do'' \appoggiatura do''8 re''4 si' |
 si'4. si'8 dod''4 |
 \appoggiatura dod''8 re''4. si'8 mi''4 |
 \appoggiatura re''8 dod''4 fad''4. sol''8 |
-red''4 
+red''4

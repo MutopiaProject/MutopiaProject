@@ -23,24 +23,25 @@ SgMaTimpani =
   \include "Common/Properties.ly"
 
   \tag #'partScore
-    \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
+  \set Staff.minimumPageTurnLength = #(ly:make-moment 16 8)
   \set Score.markFormatter = #format-mark-box-alphabet	% pour utiliser la lettre I
   \tag #'partScore
-    \cueEventType
+  \cueEventType
   \tag #'partScore
-    \oneMMRNumberOn
+  \oneMMRNumberOn
 
   \TempoI
 
   \tag #'partScore {
-    <<{
-      d2. \pp \startTrillSpan ^\markup {"in D & A"}
-      d
-      d
-      d
-      d
-      d
-      <<{d2.}{s4 s4 s8 s16 s32 s \stopTrillSpan}>>
+    <<
+      {
+        d2. \pp \startTrillSpan ^\markup {"in D & A"}
+        d
+        d
+        d
+        d
+        d
+        <<{d2.}{s4 s4 s8 s16 s32 s \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -48,7 +49,8 @@ SgMaTimpani =
         \override PercentRepeatCounter #'outside-staff-priority = #51
         \override PercentRepeat #'transparent = ##t
         \repeat percent 7 {s2.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     d2. \pp \startTrillSpan ^\markup {"[in D & A]"}
@@ -63,7 +65,7 @@ SgMaTimpani =
   R1 * 6/8 * 10
 
   \tag #'partScore
-    \noPageTurn
+  \noPageTurn
 
   r4 r8 r d4 \startTrillSpan \pp
   d4. \> d4 \! \stopTrillSpan r8
@@ -74,7 +76,7 @@ SgMaTimpani =
   R1 * 6/8 * 4
 
   \tag #'partScore
-    \noPageTurn
+  \noPageTurn
 
   d4 \f r8 d4 r8
   d4 r8 d4 r8
@@ -92,8 +94,8 @@ SgMaTimpani =
   R1 * 6/8 * 9
 
   \tag #'partScore
-    \noPageTurn
-  
+  \noPageTurn
+
   a4 \f r8 a4 r8
   a4 r8 a8 r r
   R1 * 6/8
@@ -114,14 +116,14 @@ SgMaTimpani =
     <<{d4.-> \startTrillSpan \fz d8 r r ^\markup {"[muta in B & F]"}}{s4 s16 s \stopTrillSpan}>>
   }
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #15
+  \once \override MultiMeasureRest #'minimum-length = #15
   R1 * 6/8 * 13
 
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIRit
 
   R1 * 6/8
@@ -129,9 +131,9 @@ SgMaTimpani =
   \mark \default    % Mark D - mesure 73
 
   \tag #'partScore
-    \once \override Score.MetronomeMark #'X-offset = #2
+  \once \override Score.MetronomeMark #'X-offset = #2
   \tag #'partScore
-    \noBreak
+  \noBreak
   \TempoIinTempo
 
   R1 * 6/8 * 20
@@ -141,12 +143,14 @@ SgMaTimpani =
   R1 * 6/8 * 18
 
   \tag #'partScore
-    \noPageTurn
+  \noPageTurn
 
   \tag #'partScore {
     \oneMMRNumberOff
-    \cueDuringWithClef #"scoreSgMaFlautoI" #UP "treble" {s4 * 0 -\tweak #'extra-offset #'(0 . -1.5 )
-      ^\markup { \fontsize #-4 "Flauto I"} R1 * 6/8 * 2}
+    \cueDuringWithClef #"scoreSgMaFlautoI" #UP "treble" {
+      s4 * 0 -\tweak #'extra-offset #'(0 . -1.5 )
+      ^\markup { \fontsize #-4 "Flauto I"} R1 * 6/8 * 2
+    }
     \oneMMRNumberOn
   }
   \elseTag #'partScore {
@@ -167,7 +171,7 @@ SgMaTimpani =
   <<{bes2.-> \pp \startTrillSpan ^\markup {"[in B & F]"}}{s4 s4 s8 s16 s32 s \stopTrillSpan}>>
   bes4 r8 r4 r8
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   R1 * 6/8
   f4 \mf r8 r4 r8
@@ -207,16 +211,16 @@ SgMaTimpani =
   bes8 r r bes r r
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   bes r r bes ^\markup {"[muta in D & A]"} r r
 
   \tag #'partScore
-    \once \override MultiMeasureRest #'minimum-length = #15
+  \once \override MultiMeasureRest #'minimum-length = #15
   R1 * 6/8 * 2
 
- \tag #'partScore
-   \pageTurn
+  \tag #'partScore
+  \pageTurn
 
   \mark \default    % Mark H - mesure 139
 
@@ -236,8 +240,10 @@ SgMaTimpani =
 
   \tag #'partScore {
     \oneMMRNumberOff
-    \cueDuring #"scoreSgMaTromboneIII" #DOWN {s4 * 0 ^\markup { \fontsize #-3 "Tromboni"} R1 * 6/8 * 3
-     r4 -\tweak #'X-offset #-4 ^\markup {"[in D & A]"} r8}
+    \cueDuring #"scoreSgMaTromboneIII" #DOWN {
+      s4 * 0 ^\markup { \fontsize #-3 "Tromboni"} R1 * 6/8 * 3
+      r4 -\tweak #'X-offset #-4 ^\markup {"[in D & A]"} r8
+    }
     \oneMMRNumberOn
   }
   \elseTag #'partScore {
@@ -277,8 +283,10 @@ SgMaTimpani =
 
   \tag #'partScore {
     \oneMMRNumberOff
-    \cueDuringWithClef #"scoreSgMaViolinoI" #UP "treble" {s4 * 0 ^\markup { \fontsize #-3 "Vl. I all'ottava"}
-      R1 * 6/8 * 6}
+    \cueDuringWithClef #"scoreSgMaViolinoI" #UP "treble" {
+      s4 * 0 ^\markup { \fontsize #-3 "Vl. I all'ottava"}
+      R1 * 6/8 * 6
+    }
     \oneMMRNumberOn
   }
   \elseTag #'partScore {
@@ -348,14 +356,14 @@ SgMaTimpani =
   a8 r r r4 r8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   \TempoIPaPAcc
 
   R1 * 6/8
 
   \tag #'partScore
-    \noBreak
+  \noBreak
 
   r4 r8 r4 a16 \ff a
   d8 d a16 a d8 d a16 a
@@ -389,16 +397,17 @@ SgMaTimpani =
   \TempoITempoPrimo
 
   \tag #'partScore {
-    <<{
-      d2. \startTrillSpan
-      d2.
-      d2.
-      d2.
-      d2.
-      d2.
-      d2.
-      d2.
-      <<{d2.}{s4 s4 s8 s16 s32 s \stopTrillSpan}>>
+    <<
+      {
+        d2. \startTrillSpan
+        d2.
+        d2.
+        d2.
+        d2.
+        d2.
+        d2.
+        d2.
+        <<{d2.}{s4 s4 s8 s16 s32 s \stopTrillSpan}>>
       }
       \new Voice
       {
@@ -406,7 +415,8 @@ SgMaTimpani =
         \override PercentRepeatCounter #'outside-staff-priority = #51
         \override PercentRepeat #'transparent = ##t
         \repeat percent 9 {s2.}
-    }>>
+      }
+    >>
   }
   \elseTag #'partScore {
     d2. \startTrillSpan
@@ -447,7 +457,7 @@ SgMaTimpani =
   \TempoIPocoRit    % Mesure 309
 
   <<{d4. \dim ( d8 )r r}{s4 s8 s16 s16 \stopTrillSpan}>>
-  
+
   \tag #'partScore {
     d4. \! \trill ( d8 )r r
   }

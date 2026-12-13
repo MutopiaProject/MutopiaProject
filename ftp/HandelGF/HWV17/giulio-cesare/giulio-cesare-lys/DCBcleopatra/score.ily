@@ -27,12 +27,12 @@
       \lyricStaff \markup Cleopatra. <<
         \keepWithTag #'() \global
         {
-          \cleopatra \includeNotes #"cleopatra-1" 
-          \cleopatra \includeNotes #"cleopatra-2" 
+          \cleopatra \includeNotes #"cleopatra-1"
+          \cleopatra \includeNotes #"cleopatra-2"
         }
-      >> { 
+      >> {
         \includeLyrics #"cleopatra-lyrics-1"
-        \includeLyrics #"cleopatra-lyrics-2" 
+        \includeLyrics #"cleopatra-lyrics-2"
       }
     >>
     \new InstrumentStaffGroup <<
@@ -45,10 +45,12 @@
         \keepWithTag #'() \global
         \clef bass
         \override Score.VerticalAxisGroup #'remove-first = ##t
-        { 
-          s4.*47 
-          << s1^\markup "Violoncello."
-             \includeNotes #"cello-2" >>
+        {
+          s4.*47
+          <<
+            s1^\markup "Violoncello."
+            \includeNotes #"cello-2"
+          >>
         }
       >>
       \instrStaff \markup "Bassi." <<

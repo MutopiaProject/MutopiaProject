@@ -7,80 +7,80 @@
 
 \version "2.6.0"
 \header {
-	filename="SpiritOfGod.ly"
-	enteredby = "David Bolton"
-	composer = "Anonymous"
-	metre = "12 11 12 11 12 11"
-	title = "The Spirit of God"
-	poet = "William Wines Phelps (1792--1872)"
+  filename="SpiritOfGod.ly"
+  enteredby = "David Bolton"
+  composer = "Anonymous"
+  metre = "12 11 12 11 12 11"
+  title = "The Spirit of God"
+  poet = "William Wines Phelps (1792--1872)"
 
-	meter=\metre
-	mutopiatitle = "The Spirit of God"
-	mutopiacomposer = \composer
-	mutopiapoet = "W. W. Phelps (1792--1872)"
-	mutopiainstrument = "Voice (SB)"
-	date = "19th century"
-	source = "J. C. Little and G. B. Gardner Hymnbook (Bellows Falls, Vermont: 1844)"
-	style = "Hymn"
-	license = "CC0-1.0"
-	maintainer = "David Bolton"
-	maintainerWeb = "http://davidbolton.info/"
-	lastupdated = "2005-08-16"
+  meter=\metre
+  mutopiatitle = "The Spirit of God"
+  mutopiacomposer = \composer
+  mutopiapoet = "W. W. Phelps (1792--1872)"
+  mutopiainstrument = "Voice (SB)"
+  date = "19th century"
+  source = "J. C. Little and G. B. Gardner Hymnbook (Bellows Falls, Vermont: 1844)"
+  style = "Hymn"
+  license = "CC0-1.0"
+  maintainer = "David Bolton"
+  maintainerWeb = "http://davidbolton.info/"
+  lastupdated = "2005-08-16"
 
-	piece = " "
-	footer = "Mutopia-2005/08/18-593"
-	tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  piece = " "
+  footer = "Mutopia-2005/08/18-593"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 global= {
-	\set Staff.midiInstrument = #"acoustic grand"
-	\key c \major
-	\override Staff.TimeSignature   #'style = #'numbered
-	\time 4/4
-	
-}
-
-upper = 
-	\relative c'' {
-	\slurDown
-	\clef "treble"
-	\partial 4 g4 | c2 d4 d | e2 d4 c | c2 b4 a | g4.( a8) g4
-	f | e( g) c e |d( g,) a f' | e( d) c b | c2 
-	\break
-	%Chorus
-	r4 g^\markup{CHORUS} | g4.( f8) e4 g | g4.( f8) e4 g | c( e) d c | b( a) g
-	g | c2 d4 e | a,2 a4 a | f'2 e4. e8 | d2 r4
-	e8. d16 | c2 d4 e | a,2 f'4 e | d4. e8 d4 c | b( a) g
-	g | c( d) e c | a( f') e d | c2 b4 d | c2. \bar "|."
+  \set Staff.midiInstrument = #"acoustic grand"
+  \key c \major
+  \override Staff.TimeSignature   #'style = #'numbered
+  \time 4/4
 
 }
 
-lower = 
-	\relative c {
-	\clef "bass"
-	\partial 4 c4 | c2 g'4 g | c2 g4 g | c,2 d4 d | e4.( f8) e4
-	d | c2 e4 c | f( d) e f | g2 g4 g | c,2
-	\break
-	%Chorus
-	r4 c | c2 c4 c | c2 c4 c | f2 e4 f | g2 g4
-	g | a2 g4 g | f2 e4 e | d2 c4 e | g2 r4
-	c, | c2 d4 e | f2 f4 e | d2 d4 f | g2 g4
-	g | c,2 e4 c | f( d) e f | g2 g4 g | c,2. \bar "|."
+upper =
+\relative c'' {
+  \slurDown
+  \clef "treble"
+  \partial 4 g4 | c2 d4 d | e2 d4 c | c2 b4 a | g4.( a8) g4
+  f | e( g) c e |d( g,) a f' | e( d) c b | c2
+  \break
+  %Chorus
+  r4 g^\markup{CHORUS} | g4.( f8) e4 g | g4.( f8) e4 g | c( e) d c | b( a) g
+  g | c2 d4 e | a,2 a4 a | f'2 e4. e8 | d2 r4
+  e8. d16 | c2 d4 e | a,2 f'4 e | d4. e8 d4 c | b( a) g
+  g | c( d) e c | a( f') e d | c2 b4 d | c2. \bar "|."
+
+}
+
+lower =
+\relative c {
+  \clef "bass"
+  \partial 4 c4 | c2 g'4 g | c2 g4 g | c,2 d4 d | e4.( f8) e4
+  d | c2 e4 c | f( d) e f | g2 g4 g | c,2
+  \break
+  %Chorus
+  r4 c | c2 c4 c | c2 c4 c | f2 e4 f | g2 g4
+  g | a2 g4 g | f2 e4 e | d2 c4 e | g2 r4
+  c, | c2 d4 e | f2 f4 e | d2 d4 f | g2 g4
+  g | c,2 e4 c | f( d) e f | g2 g4 g | c,2. \bar "|."
 }
 
 verbaone = \context Lyrics = "verbaone" \lyricmode {
-	The4 spi2 -- rit4 of God2 like4 a fire2. is4 burn2 -- ing;4
-	The4 lat2 -- ter4 day glo2 -- ry4 be -- gins2 to4 come forth;2.
-	%chorus
-	We'll4 sing2 and4 we'll shout2 with4 the arm2 -- ies4 of hea2 -- ven;4
-	Ho4 -- san2 -- na,4 Ho -- san2 -- na4 to God2 and4. the8 Lamb!2.
-	Let4 glo2 -- ry4 to them2 in4 the high2 -- est4 be giv2 -- en,4
-	Hence4 -- forth2 and4 for -- ev2 -- er,4 a -- men2 and4 a -- men2.
+  The4 spi2 -- rit4 of God2 like4 a fire2. is4 burn2 -- ing;4
+  The4 lat2 -- ter4 day glo2 -- ry4 be -- gins2 to4 come forth;2.
+  %chorus
+  We'll4 sing2 and4 we'll shout2 with4 the arm2 -- ies4 of hea2 -- ven;4
+  Ho4 -- san2 -- na,4 Ho -- san2 -- na4 to God2 and4. the8 Lamb!2.
+  Let4 glo2 -- ry4 to them2 in4 the high2 -- est4 be giv2 -- en,4
+  Hence4 -- forth2 and4 for -- ev2 -- er,4 a -- men2 and4 a -- men2.
 }
 
 verbatwo = \context Lyrics = "verbatwo" \lyricmode {
-	The4 vis2 -- ions4 and bles2 -- ings4 of old2 are4 re -- turn2 --ing:4
-	The4 an2 -- gels4 are com2 -- ing4 to vi2 -- it4 the earth,2.
+  The4 vis2 -- ions4 and bles2 -- ings4 of old2 are4 re -- turn2 --ing:4
+  The4 an2 -- gels4 are com2 -- ing4 to vi2 -- it4 the earth,2.
 }
 
 % verbaone = \context Lyrics = "verbaone" \lyricmode {
@@ -97,16 +97,16 @@ verbatwo = \context Lyrics = "verbatwo" \lyricmode {
 %    A2 -- men.
 %    }
 
-\score{ 
-    \context ChoirStaff {
-        <<
-        \new Staff { \upper }
-        \new Lyrics { \verbaone }
-        \new Staff { \lower }
-        >>
-    }
+\score{
+  \context ChoirStaff {
+    <<
+      \new Staff { \upper }
+      \new Lyrics { \verbaone }
+      \new Staff { \lower }
+    >>
+  }
 
-\layout{ }
+  \layout{ }
 
-\midi { \tempo 4 = 112 }
+  \midi { \tempo 4 = 112 }
 }

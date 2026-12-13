@@ -14,13 +14,13 @@ horn = \relative c''
   r ees\(\pp des8 c bes a( |
   c4\< bes2)\) f'4~( |
   f\! g,)
-    \once \override Beam #'positions = #'(3.5 . 3.5) %Avoid beam collisions
-    aes8[\( \grace {bes32[( aes])} g16 aes] des8 c\) |
+  \once \override Beam #'positions = #'(3.5 . 3.5) %Avoid beam collisions
+  aes8[\( \grace {bes32[( aes])} g16 aes] des8 c\) |
   \crescTextCresc
   bes2~ bes8 bes(\<
   \crescHairpin
-    \once \override Stem #'stroke-style = #"grace"
-    \grace d8 c8 bes) |
+  \once \override Stem #'stroke-style = #"grace"
+  \grace d8 c8 bes) |
   bes2~ \times 2/3 {bes8 a( bes} \times 2/3 {d c bes)} |
   bes8(\f g' d ees) b16( c g aes b, c g' f) |
   ees8 r fis(\< g bes4.\> d,8) |
@@ -49,8 +49,8 @@ horn = \relative c''
   a8. f16 e( f) a-. c-. f4.( ees8) |
   ees4( des2) c4-> |
   bes-> aes-> g->
-    \once \override Beam #'positions = #'(2.5 . 2.5)
-    f8[\( \grace {g32[( f])} e16 f]\) |
+  \once \override Beam #'positions = #'(2.5 . 2.5)
+  f8[\( \grace {g32[( f])} e16 f]\) |
 
   %Tempo I
   g2 r4 g\pp |
@@ -109,4 +109,3 @@ horn = \relative c''
   aes2 \clef "bass^8" aes,~ |
   aes4 r r2\fermata |
 }
-

@@ -33,19 +33,25 @@ clarinetSecondMov =  \relative c'' {
   | e4 bes'''4.(  a8)
   |  fis16[( g bes  d)] f,4( \grace {
     \override Stem   #'stroke-style = #"grace"
-    \cue a32 
-    \revert Stem #'stroke-style }
+    \cue a32
+    \revert Stem #'stroke-style
+  }
   g8.[  f16)]
 
 %%% 20
   | f4 r r
-  | << 
-    { r8 c4 ~  c16.[(  d32)]
-      e16.[(  f32) g16.(  a32)] }
-    { s4. s16 \once \override TextScript #'script-priority = #-100 
-      s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16 
-      \once \override TextScript #'script-priority = #-100 
-      s16^\turn^\markup { \tiny ( \sharp ) } } >>
+  | <<
+    {
+      r8 c4 ~  c16.[(  d32)]
+      e16.[(  f32) g16.(  a32)]
+    }
+    {
+      s4. s16 \once \override TextScript #'script-priority = #-100
+      s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16
+      \once \override TextScript #'script-priority = #-100
+      s16^\turn^\markup { \tiny ( \sharp ) }
+    }
+  >>
   | bes4 r r
   | r8 f,,8 ~  f32[ f'( g a]  bes[ c d  e)]  f[( e g f]  a[ g bes  a)]
   | c4( bes  a)
@@ -56,29 +62,31 @@ clarinetSecondMov =  \relative c'' {
 
 %%% 30
   | a'4.( \<  g16[  f\!)]  f16[( \> e d  cis\!)]
-  | << {  d8.[(  e16)] }
-       \context Voice = "x"         {
-	 s8 s8^\markup 
-	 {
-	   \center-align {
-	     \musicglyph #"scripts.turn"
-	     \teeny \semisharp 
-	   }
-	 }
-       }
-     >> f4 r
+  | <<
+    {  d8.[(  e16)] }
+    \context Voice = "x"         {
+      s8 s8^\markup
+      {
+        \center-align {
+          \musicglyph #"scripts.turn"
+          \teeny \semisharp
+        }
+      }
+    }
+  >> f4 r
   | g4 \< ~  g16[(  a32\! \> g f16  e\!)]  e[( d c!  b!)]
-  | << {  c8.[(  d16)] }
-       \context Voice = "x"         {
-	 s8 s8^\markup 
-	 {
-	   \center-align {
-	     \musicglyph #"scripts.turn"
-	     \teeny \semisharp 
-	   }
-	 }
-       }
-     >> e4 r
+  | <<
+    {  c8.[(  d16)] }
+    \context Voice = "x"         {
+      s8 s8^\markup
+      {
+        \center-align {
+          \musicglyph #"scripts.turn"
+          \teeny \semisharp
+        }
+      }
+    }
+  >> e4 r
   | a2.
   | g
   | f
@@ -89,13 +97,15 @@ clarinetSecondMov =  \relative c'' {
 %%% 41
   | d4 ~  d8.[ \grace {
     \override Stem   #'stroke-style = #"grace"
-    e32[ d cis d] 
-    \revert Stem #'stroke-style }
-	       e16]  f8.[ \grace {
-		 \override Stem   #'stroke-style = #"grace"
-		 g32[ f e f] 
-		 \revert Stem #'stroke-style }
-			  g16 ]
+    e32[ d cis d]
+    \revert Stem #'stroke-style
+  }
+  e16]  f8.[ \grace {
+    \override Stem   #'stroke-style = #"grace"
+    g32[ f e f]
+    \revert Stem #'stroke-style
+  }
+  g16 ]
   |  a8[( c b a g  f)]
   |  e16[( f fis g]  e[ f fis  g)]  a[( bes b  c)]
   |  a[( bes b  c)] << d,2 \context Voice = "x" { s4. \tiny \stemUp  c16[(  d)] } >>
@@ -129,19 +139,25 @@ clarinetSecondMov =  \relative c'' {
   | e4 bes'''4.(  a8)
   |  fis16[( g a  bes)] f4( \grace {
     \override Stem   #'stroke-style = #"grace"
-    \cue a32 
-    \revert Stem #'stroke-style }
+    \cue a32
+    \revert Stem #'stroke-style
+  }
   g8.[  f16)]
 
 %%% 70
   | f4 r r
-  | << 
-    { r8 c4 ~  c16.[(  d32)]
-      e16.[(  f32) g16.(  a32)] }
-    { s4. s16 \once \override TextScript #'script-priority = #-100 
-      s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16 
-      \once \override TextScript #'script-priority = #-100 
-      s16^\turn^\markup { \tiny ( \sharp ) } } >>
+  | <<
+    {
+      r8 c4 ~  c16.[(  d32)]
+      e16.[(  f32) g16.(  a32)]
+    }
+    {
+      s4. s16 \once \override TextScript #'script-priority = #-100
+      s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16
+      \once \override TextScript #'script-priority = #-100
+      s16^\turn^\markup { \tiny ( \sharp ) }
+    }
+  >>
   | bes4 r r
   | r8 f,,8 ~  f32[ f'( g a]  bes[ c d  e)]  f[( e g f]  a[ g bes  a)]
   | c4( bes  a)

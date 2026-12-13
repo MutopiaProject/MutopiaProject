@@ -16,9 +16,9 @@
   maintainerEmail = "tim@asset-control.com"
   lastupdated = "2003-03-14"
 
- footer = "Mutopia-2014/02/24-304"
- copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
- tagline = ##f
+  footer = "Mutopia-2014/02/24-304"
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #12 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond" " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain" " by the typesetter " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  tagline = ##f
 }
 
 global =  {
@@ -34,17 +34,17 @@ global =  {
 
 upOne = \relative c'' {
   \voiceOne
-%{
+  %{
   \stemUp
   \tieUp
   \slurUp
   \shiftOff
-%}
+  %}
 
   s1 |
   s |
   s8 g fis8. g16 d8  c16[ d]  e16[ d c b] |
-   a[ b c a]  d[ c b a] s2 |
+  a[ b c a]  d[ c b a] s2 |
   s1 |							   %5
   s |
   s |
@@ -52,28 +52,28 @@ upOne = \relative c'' {
   r2 r4 r8 d' |
   cis8. d16  b8[ g'] fis8. g16 d8  c16[ d] |		   %10
   e8  d16[ e] c8  b16[ c] d8  c16[ d]  a[ b c d] |
-   e[ d c b]  a[ b c b]  d[ c b a]  g[ a b c] |
+  e[ d c b]  a[ b c b]  d[ c b a]  g[ a b c] |
   d8. e16 f8 r8 r2 |
   s1 |
   s |							   %15
   g,8  f16[ g]  d[ e f g]  a[ b c d]  e[ f] g8 |
   fis8. g16 d8  c16[ d ] e8  d16[ e] c8  b16[ c] |
-   d[ c b a]  g[ a b g]  a[ b c d]  e[ f] g8 |
+  d[ c b a]  g[ a b g]  a[ b c d]  e[ f] g8 |
   fis4 g r2 |
   r8 d, cis8. d16  a[ b c d] e8  d16[ e] |		   %20
-   b[ c d e]  f[ g] a8 a4 a |
+  b[ c d e]  f[ g] a8 a4 a |
   r2 r8 a[ gis8. a16]|
-   e[ fis g a] b8  a16[ b] g8  f16[ g] a8  g16[ a] |
-   d,[ e f g]  a[ b] c8 b4 c |
+  e[ fis g a] b8  a16[ b] g8  f16[ g] a8  g16[ a] |
+  d,[ e f g]  a[ b] c8 b4 c |
   r1 |							   %25
   r8 d[ cis8. d16]  a[ b c d] e8  d16[ e] |
-   b[ c d e] f8  e16[ d]  c[ d e c]  d[ c b a] |
-   g8[ g'] fis8. g16  d8[ g] fis8. fis16 |
+  b[ c d e] f8  e16[ d]  c[ d e c]  d[ c b a] |
+  g8[ g'] fis8. g16  d8[ g] fis8. fis16 |
   g8 r r4 r8 f[ e8. e16] |
   d8 r8 r4 r8 e[ e8. d16] |				   %30
   cis8 r8 r4 r8 f[ e8. e16] |
-   e8[ e] d8. d16  cis8[ b] cis8. cis16 |
-   d8[ d] d8. c16 b8  a16[ b]  c[ d e f] |
+  e8[ e] d8. d16  cis8[ b] cis8. cis16 |
+  d8[ d] d8. c16 b8  a16[ b]  c[ d e f] |
   g2 g4. fis8 |
   g1 |							   %35
   g,2 b4 c |
@@ -91,7 +91,7 @@ upOne = \relative c'' {
   r1 |
   r4 g b c |
   d4. d8 c4 d~ |					   %50
-   d8[ c b d]  c[ b b a] |
+  d8[ c b d]  c[ b b a] |
   a2 g4 a |
   g2 r |
   r4 g a  b16[ c d b] |
@@ -148,39 +148,39 @@ upOne = \relative c'' {
   r r16  g[ b c ]  d8[ c] b4 |				   %105
   a b  a16[ b c d] b4 |
   r16  d[ e f]  g8[ f] e4 r16  g,[ a b] |
-   c8[ b] a4 r16  a[ b c]  d8[ c] |
+  c8[ b] a4 r16  a[ b c]  d8[ c] |
   b4 r16  d[ e f] g4~  g16[ f e d] |
-   e[ d c b]  c[ g a b]  g[ f e d]  e[ g a b] |		   %110
-   c[ d e f]  g[ d g f]  e[ d c b]  c[ a d b] |
+  e[ d c b]  c[ g a b]  g[ f e d]  e[ g a b] |		   %110
+  c[ d e f]  g[ d g f]  e[ d c b]  c[ a d b] |
   e4 r16  g,[ a b]  c[ d e f]  g[ f e d] |
-   g[ f e d]  g[ f e d]  c[ b a b]  c[ b c a] |
-   b[ d e f]  g[ g, a b]  c[ g a b]  c[ d e fis] |
-   g[ f e d]  c[ b c a]  b32[ c d e fis g a g]  g[ fis g fis g fis e fis] |	%115
+  g[ f e d]  g[ f e d]  c[ b a b]  c[ b c a] |
+  b[ d e f]  g[ g, a b]  c[ g a b]  c[ d e fis] |
+  g[ f e d]  c[ b c a]  b32[ c d e fis g a g]  g[ fis g fis g fis e fis] |	%115
   g1 |
 }
 
 upTwo = \relative c''' {
   \voiceTwo
-%{
+  %{
   \stemDown
   \tieDown
   \slurDown
   \shiftOn
-%}
+  %}
   g4 fis8. g16 d8  c16[ d] e8  d16[ e] |
   c8  b16[ c] d8  c16[ d]  a[ b c a]  d[ c b a] |
   g8 s s4 s2 |  s1 |
   s |		 					   %5
   r8 \stemUp g8 fis8. g16  d8[ c16 d]  e[ d c b] |
-   a[ b c a]  d[ c b a]  g[ a b c] a8.  b32[ c] |
+  a[ b c a]  d[ c b a]  g[ a b c] a8.  b32[ c] |
   d8  c16[ d]  a8[ b] c  b16[ c]  g[ a b g] |
-   a[ b c  d]  e[ f] g8 \stemDown fis8. g16  d8[ g] |
-   e[ a]  g16[ a b c]  d8[ d,] b'  a16[ b] |		   %10
+  a[ b c  d]  e[ f] g8 \stemDown fis8. g16  d8[ g] |
+  e[ a]  g16[ a b c]  d8[ d,] b'  a16[ b] |		   %10
   g8  f16[ g] a8  g16[ a]  d,8[ e] f  e16[ f] |
   c8  d16[ e]  f[ g a g] fis8  g16[ fis]  e[ fis] g8 |
-   a[ b] a  f16[ g] a8  e16[ f] g8  f16[ g] |
+  a[ b] a  f16[ g] a8  e16[ f] g8  f16[ g] |
   e8  d16[ e] f8  e16[ f]  c8[ d] e  d16[ e]|
-   b[ c d b]  c[ b a g]  f[ g a b]  c[ d e f] |		   %15
+  b[ c d b]  c[ b a g]  f[ g a b]  c[ d e f] |		   %15
   s1 |
   s |  s |
   d'4 d r2 |
@@ -190,14 +190,14 @@ upTwo = \relative c''' {
   s |
   r2 g,4 g |
   r2 r8 g[ fis8. g16] |					   %25
-   d[ e f g]  a8[ e] f  e16[ d]  c[ d e f] |
+  d[ e f g]  a8[ e] f  e16[ d]  c[ d e f] |
   g8  f16[ g]  d[ e f g]  a[ g f e] d8  e16[ fis] |
   g4 r r8 d'[ d8. c16] |
   b8 r r4 r8 d[ cis8. cis16] |
   d8 r r4 r8 c[ c8. b16] |				   %30
-   a8[ c] b8. c16  g8[ c] b8. b16 |
-   c8[ c] gis8. gis16  a8[ gis] a8. g16 |
-   fis8[ g] fis8. fis16 g4 r |
+  a8[ c] b8. c16  g8[ c] b8. b16 |
+  c8[ c] gis8. gis16  a8[ gis] a8. g16 |
+  fis8[ g] fis8. fis16 g4 r |
   r16  f'[ e d] c8  b16[ c] d4. c8 |
   b1 |							   %35
   r |
@@ -209,7 +209,7 @@ upTwo = \relative c''' {
   d2 c4 b |
   c d2 \change Staff = bass \stemUp c4~ |
   c b a b~ |
-   b8[ g] c4 d \change Staff = treble \stemDown c~ |	   %45
+  b8[ g] c4 d \change Staff = treble \stemDown c~ |	   %45
   c  b8[ c] d4  c8[ b] |
   s4 d4 e f |
   g4. g8 f4.  g16[ f] |
@@ -232,7 +232,7 @@ upTwo = \relative c''' {
   a g4 a |						   %65
   b2 a4 g~ |
   g f  e8[ d c f~] |
-   f[ f] e4 d e |
+  f[ f] e4 d e |
   d2 e4 d |
   d1 |							   %70
   s1. |
@@ -270,7 +270,7 @@ upTwo = \relative c''' {
   b2 r4 r16  g[ a b] |
   c4 b r2 |
   r r16  d,[ e f] g4~ |
-   g8[ fis] g4 d2 |
+  g8[ fis] g4 d2 |
   r4 r16  g[ a b] c4 r |
   r16  c,[ d e] fis4 r r16  d[ e fis] |
   g4 r r16  g[ b g~] g4 |
@@ -285,45 +285,45 @@ upTwo = \relative c''' {
 
 downOne = \relative c' {
   \voiceOne
-%{
+  %{
   \stemUp
   \tieUp
   \slurUp
   \shiftOff
-%}
+  %}
   s1 |
   s |
   s |
   s2 g8  fis16[ g] d8  c16[ d] |
-   e[ d c b]  a[ b c a]  b[ a c b]  d[ c b a] |		   %5
-   g[ a b g]  d'8[ d,] r2 | |
+  e[ d c b]  a[ b c a]  b[ a c b]  d[ c b a] |		   %5
+  g[ a b g]  d'8[ d,] r2 | |
   r2 r8 g' fis8. g16 |
-   d8[ e] f  e16[ f]  c8[ d] e8  d16[ e] |
-   c[ d e f]  g[ a b c]  d8[ d,]  b'[ g] |
+  d8[ e] f  e16[ f]  c8[ d] e8  d16[ e] |
+  c[ d e f]  g[ a b c]  d8[ d,]  b'[ g] |
   a4 r r2|						   %10
   r1 |
   r2 r4 r8 \stemDown g8 |
   fis8. g16  d8[ d'] cis8. d16] g,8  a16[ g] |
   c8  b16[ c]  f,8[ g] a  g16[ a]  e8[ f] |
   g  f16[ g]  a[ g f e]  d[ e f d]  e[ b c d] |		   %15
-   e[ f g a]  b[ g a b]  c[ d e f] \change Staff = treble  g[ a b c] |
-   d8[ d,~]  d16[ e f d]  g[ e f g]  a[ g f e] |
-   d8[ g16 f]  e[ d c b ] \change Staff = bass \stemUp  a[ g f e]  d[ c] b8 |
+  e[ f g a]  b[ g a b]  c[ d e f] \change Staff = treble  g[ a b c] |
+  d8[ d,~]  d16[ e f d]  g[ e f g]  a[ g f e] |
+  d8[ g16 f]  e[ d c b ] \change Staff = bass \stemUp  a[ g f e]  d[ c] b8 |
   d4 d r8 g[ fis8. g16] |
-   d[ e f g]  a8[ e]  f[ e16 d]  c[ d e f] |		   %20
-   g[ a b c] \change Staff = treble \stemDown  d[ e] f8 e4 fis |
+  d[ e f g]  a8[ e]  f[ e16 d]  c[ d e f] |		   %20
+  g[ a b c] \change Staff = treble \stemDown  d[ e] f8 e4 fis |
   \change Staff = bass \stemUp r8 d[ cis8. d16]  a[ b c d]  e8[ b] |
   c  b16[ a]  g[ g' f g]  e[ d c b]  a[ b c a] |
-   b[ c d e]  f[ g8.] s2 |
+  b[ c d e]  f[ g8.] s2 |
   s1 |							   %25
   s |
   s |
   r2 r8 \change Staff = treble \stemDown \shiftOn b[ a8. a16] |
-   g8[ g] fis8. g16  d8[ f] a8. a16 |
+  g8[ g] fis8. g16  d8[ f] a8. a16 |
   a8 r8 r4 r8 e8[ e8. e16] |				   %30
   e8 s8 s4 s8 a[ g8. f16] |
-   e8[ e] e8. e16  e8[ e] e8. e16 |
-   d8[ d] d8. d16 d4 s |
+  e8[ e] e8. e16  e8[ e] e8. e16 |
+  d8[ d] d8. d16 d4 s |
   \change Staff = bass \stemUp \shiftOff r g a2 |
   g1 |					   %35
   r |
@@ -411,12 +411,12 @@ downOne = \relative c' {
 
 downTwo = \relative c {
   \voiceThree
-%{
+  %{
   \stemDown
   \tieDown
   \slurDown
   \shiftOn
-%}
+  %}
 
   s1 |
   s |
@@ -447,10 +447,10 @@ downTwo = \relative c {
   s |
   r2 r8 d'[ d8. d16] |
   d8 r r4 r8 d[ e8. e16] |
-   fis8[ d] cis8.[ d16]  a8[ a] gis8. gis16|		   %30
+  fis8[ d] cis8.[ d16]  a8[ a] gis8. gis16|		   %30
   a8 r r4 r8 a[ d8. d16] |
-   c8[ c] b8. b16  a8[ b] a8. a16 |
-   a8[ b] a8. a16 g4 r |
+  c8[ c] b8. b16  a8[ b] a8. a16 |
+  a8[ b] a8. a16 g4 r |
   r d' d2 |
   d1 |					   %35
   r |
@@ -530,19 +530,19 @@ downTwo = \relative c {
   r8 g g4 r8 g g4 |					   %110
   \stemDown r4 r8 g  g[ g g g] |
   g4 e8\rest \stemUp r16 g  a[ b c d]  e[ f g f] |
-   e[ d g f]  e[ d g f]  e[ d c d]  e[ d e fis] |
-   g[ f e d]  c[ b c d]  e[ f e d]  c[ b c a] |
+  e[ d g f]  e[ d g f]  e[ d c d]  e[ d e fis] |
+  g[ f e d]  c[ b c d]  e[ f e d]  c[ b c a] |
   b4 c b a |						   %115
   <b d>1 |
 }
 
 bass = \relative c {
   \voiceTwo
-%{
+  %{
   \stemDown
   \tieDown
   \slurDown
-%}
+  %}
 
   s1 |
   s |
@@ -575,8 +575,8 @@ bass = \relative c {
   g,8 r r4 r8 d'[ a'8. a16] |
   d,8 r r4 r8 a[ e'8. e16] |				   %30
   a,8 r r4 r8 f'[ g8. g16] |
-   c,8[ a] e'8. e16  a,8[ e'] a,8. a16 |
-   d8[ g,] d'8. d16 g,4 r |
+  c,8[ a] e'8. e16  a,8[ e'] a,8. a16 |
+  d8[ g,] d'8. d16 g,4 r |
   r g d' d, |
   g1  |							   %35
   r |

@@ -27,7 +27,7 @@ instrument = "Full Score"
 \include "Header.ily"
 
 
-\book 
+\book
 {
   \score
   {
@@ -69,7 +69,7 @@ instrument = "Full Score"
     }
   }
 
-  
+
   \score
   {
     \context StaffGroup {
@@ -109,8 +109,8 @@ instrument = "Full Score"
       \context { \Score tempoWholesPerMinute = #(ly:make-moment 66 2) }
     }
   }
-  
-  
+
+
   \score
   {
     \context StaffGroup {

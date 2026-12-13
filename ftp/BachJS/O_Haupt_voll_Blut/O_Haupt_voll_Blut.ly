@@ -17,8 +17,8 @@
   maintainer = "dwb"
   maintainerEmail = "dwbrand@worldonline.nl"
 
- footer = "Mutopia-2013/03/22-107"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/03/22-107"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 
@@ -41,12 +41,12 @@ soprano =  \relative c'' {
   g2 a4\fermata  e' |
   f f  e8[ d] e4 |
   d2.\fermata  f4 |
-   e8[ d] c4 d e |
-   \barNumberCheck #10
+  e8[ d] c4 d e |
+  \barNumberCheck #10
   f2 f4\fermata  c |
   d c  bes8[ a] bes4 |
   a2.\fermata f'!4 |
-   e8[ f] g4 f e |
+  e8[ f] g4 f e |
   d2 e4\fermata  a, |
   \barNumberCheck #15
   bes a g c |
@@ -57,24 +57,24 @@ soprano =  \relative c'' {
 alto =  \relative c' {
   \voiceTwo
   f4 |
-   f8[ g] a4  d,8[ e] f4 |
+  f8[ g] a4  d,8[ e] f4 |
   f(  e) f a |
   a a a  a8[ g] |
   f2.  f4 |
   \barNumberCheck #5
-   f8[ g] a4  d,8[ e] f4 |
+  f8[ g] a4  d,8[ e] f4 |
   f(  e) f  a |
   a a a  a8[ g] |
   f2.  a4 |
   g  g8[ f] f4 bes |
   \barNumberCheck #10
   bes(  a8[  g)] a4  a |
-   a8[ g] a4  g8[ fis] g4 |
+  a8[ g] a4  g8[ fis] g4 |
   fis2.  g4 |
   g c c c |
   c(  b) c   f,8[ e] |
   \barNumberCheck #15
-   d8[ e] f4 f e |
+  d8[ e] f4 f e |
   f2.  \bar "|."
 }
 
@@ -82,12 +82,12 @@ alto =  \relative c' {
 tenore =  \relative c' {
   \voiceOne
   d4 |
-   d8[ e] f4 g c, |
+  d8[ e] f4 g c, |
   d(  c) c e |
   e d d cis |
   a2.  d4 |
   \barNumberCheck #5
-   d8[ e] f4 g c, |
+  d8[ e] f4 g c, |
   d(  c) c  e |
   e d d cis |
   a2.   d8[ c!] |
@@ -96,7 +96,7 @@ tenore =  \relative c' {
   d4(  c8[  bes)] c4  f8[ es] |
   d4 d d d |
   d2.  d4 |
-   c8[ d] e4 f g |
+  c8[ d] e4 f g |
   a(  g) g c, |
   \barNumberCheck #15
   bes c  c8[( bes16  a)]  g8[ c] |
@@ -106,15 +106,15 @@ tenore =  \relative c' {
 
 basso =  \relative c {
   \voiceTwo
-   d'8[ c] |
+  d'8[ c] |
   bes4 a g f |
   bes,(  c) f\fermata cis |
-   d8[ e]  f[ g] a4 a, |
+  d8[ e]  f[ g] a4 a, |
   d2.\fermata   d'8[ c] |
   \barNumberCheck #5
   bes4 a g f |
   bes,(  c) f\fermata  cis |
-   d8[ e]  f[ g] a4 a,4 |
+  d8[ e]  f[ g] a4 a,4 |
   d2.\fermata  d4 |
   g a  bes8[ a] g4 |
   \barNumberCheck #10
@@ -151,7 +151,8 @@ textTwo = \lyricmode {
       \context Staff = "women" <<
         \set Staff.midiInstrument = #"choir aahs"
         \set Staff.instrumentName = \markup{
-	  \smaller \column{"SOPRANO." \line{"ALTO."}}}
+          \smaller \column{"SOPRANO." \line{"ALTO."}}
+        }
         \set Staff.shortInstrumentName = #'""
         \Key
         \context Voice = "one" \soprano
@@ -159,22 +160,23 @@ textTwo = \lyricmode {
       >>
 
       \context Staff = "men" <<
-	\clef bass
-	\set Staff.midiInstrument = #"choir aahs"
-	\set Staff.instrumentName = \markup{
-	  \smaller \column{"TENORE." \line{"BASSO."}}}
-	\set Staff.autoBeaming = ##f
-	\unset Staff.melismaBusyProperties
-	\set Staff.shortInstrumentName = #'""
-	\Key
-	\context Voice = "tenore" \tenore
-	\context Voice = "basso" \basso
+        \clef bass
+        \set Staff.midiInstrument = #"choir aahs"
+        \set Staff.instrumentName = \markup{
+          \smaller \column{"TENORE." \line{"BASSO."}}
+        }
+        \set Staff.autoBeaming = ##f
+        \unset Staff.melismaBusyProperties
+        \set Staff.shortInstrumentName = #'""
+        \Key
+        \context Voice = "tenore" \tenore
+        \context Voice = "basso" \basso
       >>
       \new Lyrics \lyricsto "basso" {
-	\set stanza = #"1." \textOne
+        \set stanza = #"1." \textOne
       }
       \new Lyrics \lyricsto "basso" {
-	\set stanza = #"2." \textTwo
+        \set stanza = #"2." \textTwo
       }
     >>
   >>

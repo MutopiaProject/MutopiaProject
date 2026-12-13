@@ -235,4 +235,3 @@ bassMvtI = \relative c
   ees ees' bes g |
   ees2 r |
 }
-

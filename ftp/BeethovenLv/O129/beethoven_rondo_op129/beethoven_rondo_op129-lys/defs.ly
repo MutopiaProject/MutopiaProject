@@ -27,28 +27,28 @@ ottavaOff = \ottava #0
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% rewrite some spanners (see /usr/share/lilypond/2.2.2/ly/spanners-init.ly)
 crescTextCresc = {
-    \set crescendoText = \markup { \italic "cresc." }
-    \set crescendoSpanner = #'text
-    \set decrescendoText = \markup { \italic "decr." }
-    \set decrescendoSpanner = #'text
+  \set crescendoText = \markup { \italic "cresc." }
+  \set crescendoSpanner = #'text
+  \set decrescendoText = \markup { \italic "decr." }
+  \set decrescendoSpanner = #'text
 }
 dimTextDecresc = {
-    \crescTextCresc
+  \crescTextCresc
 }
 dimTextDim = {
-    \crescTextCresc
-    \set decrescendoText = \markup { \italic "dim." }
-    \set decrescendoSpanner = #'text
+  \crescTextCresc
+  \set decrescendoText = \markup { \italic "dim." }
+  \set decrescendoSpanner = #'text
 }
 crescHairpin = {
-    \unset crescendoText
-    \unset crescendoSpanner
-    \unset decrescendoText
-    \unset decrescendoSpanner
+  \unset crescendoText
+  \unset crescendoSpanner
+  \unset decrescendoText
+  \unset decrescendoSpanner
 }
 noCrescSpanner = {
-    \set crescendoSpanner = #'none
-    \set decrescendoSpanner = #'none
+  \set crescendoSpanner = #'none
+  \set decrescendoSpanner = #'none
 }
 
 
@@ -60,7 +60,7 @@ pup =  #(make-span-event 'SustainEvent STOP)
 %For partial measures after begining of piece
 partialA = \set Timing.measurePosition = #(ly:make-moment 7/8)
 
-posHairpinA = \once \override Hairpin.extra-offset = #'( 0 . 0 ) 
+posHairpinA = \once \override Hairpin.extra-offset = #'( 0 . 0 )
 posBeamA = \once \override Beam.positions = #'(1.2 . -1.0)
 
 %Modify beat structure

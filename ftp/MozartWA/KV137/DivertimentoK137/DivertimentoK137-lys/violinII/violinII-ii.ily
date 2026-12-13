@@ -7,11 +7,11 @@
 %\include "expressions.ily"
 
 violinIISecondMov =  \relative bf {
-    \clef "treble"
-    \key bf \major
-    \time 4/4
-    \tempo "Allegro di molto"
-    \repeat volta 2 {
+  \clef "treble"
+  \key bf \major
+  \time 4/4
+  \tempo "Allegro di molto"
+  \repeat volta 2 {
     <bf f' d'>2_\parenF bf'4. c8 | % 2
     cs8( d8) d4. -> f8 bf,8 c8 | % 3
     cs8( d8) d4 -. f,8 f8 f8 f8 | % 4
@@ -41,10 +41,10 @@ violinIISecondMov =  \relative bf {
     bf8-\tweak Y-offset #-1.4 -. a8-\tweak Y-offset #-1.8 -.
     g8-\tweak Y-offset #-2.4 -. f8-\tweak Y-offset #-2.7 -. e4 \grace a'16 g8 f16 e16 | % 25
     f4 <f, c'>4 <f c'>4 r4 |
-}
-\scoreLineBreak
-\partLineBreak
-\repeat volta 2 {
+  }
+  \scoreLineBreak
+  \partLineBreak
+  \repeat volta 2 {
     % 26
     d8\p( f8 d8 f8) d8 ( f8 d8 f8 ) | % 27
     bf,8 ( f'8 bf,8  d8 ) c8 (f8 c8 bf8 ) | % 28
@@ -89,5 +89,5 @@ violinIISecondMov =  \relative bf {
     c8-\tweak Y-offset #1.7 -. bf8-\tweak Y-offset #1.4 -.
     a4 \grace d16 c8 bf16 a16 | % 64
     bf4 <bf, f' d'>4 <bf f' d'>4 r4
+  }
 }
-    }

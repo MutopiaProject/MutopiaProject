@@ -62,10 +62,12 @@ pianoRight = \relative c'
     }
   >>
   \times 2/3 {bes8( c bes} \times 2/3 {c bes c} \times 2/3 {bes a bes)} |
-  \times 2/3 {beses8( aes beses} \times 2/3 {aes bes
+  \times 2/3 {beses8( aes beses} \times 2/3 {
+    aes bes
     %NOTE: Workaround for Lilypond issue 110
     \override Score.NonMusicalPaperColumn #'allow-loose-spacing = ##f
-    aes)} \clef treble
+    aes)
+  } \clef treble
   <<
     {
       \times 2/3 {des8( ees f)} |
@@ -82,36 +84,36 @@ pianoRight = \relative c'
       bes2 bes4 |
       \times 2/3 {c8( des ees} \times 2/3 {des c des~)} \times 2/3 {des8( c des)} |
     }
-    >> |
-    \revert Score.NonMusicalPaperColumn #'allow-loose-spacing
-    \times 2/3 {bes8 <ees bes'> bes} \times 2/3 {<ees bes'> bes <ees bes'>} \times 2/3 {aes, <f' aes> aes,} |
-    \clef bass
-    \times 2/3 {<bes f'> f <bes f'>} \times 2/3 {f <bes f'> f} \times 2/3 {<bes ees> ees, <beses' ees>} |
-    \times 2/3 {f <aes c> f} \times 2/3 {<aes c> f <aes c>} \times 2/3 {f <aes bes> f} |
-    \repeat tremolo 12 {bes32 ges} |
-    \repeat tremolo 4 {<bes des>32 ges} \repeat tremolo 8 {<bes des ges>32 ges} |
-    \repeat tremolo 12 {<bes des f>32 ges} |
-    <ges aes c f>8 r r4 \clef treble \times 2/3 {ees'8 c' aes'} |
-    <des, f,>8^( <ees aes,> << {\voiceOne f8) f bes8.( f16)} \new Voice {\voiceTwo des4 <des f>} >> |
-    \oneVoice
-    <c ees aes>4 << {ges'4.( des8)} \\ {<des bes>2} >> |
-    <aes des f>2
-    <<
-      {<bes des>4 | <c ees> <des ges> <ges bes> | <bes des>}
-      \\
-      {
-        \times 2/3 {des,,8( f des)} |
-        \times 2/3 {ees( aes ees)} \times 2/3 {ges( bes ges)} \times 2/3 {bes( ees bes)} |
-      }
-    >> r2 |
-    R2.*4 |
-    \clef bass
-    <aes, c f>4 <ges c ees>4.( <f aes des>8) |
-    <f aes des>2
-      \clef treble
-      \set tieWaitForNote = ##t
-      \times 2/3 {\change Staff=LH \stemUp des'8 \change Staff=RH aes'~ f'~} |
-    << \new Voice {\voiceOne des'2.\fermata} {\voiceTwo <f, aes,>2.} >> |
+  >> |
+  \revert Score.NonMusicalPaperColumn #'allow-loose-spacing
+  \times 2/3 {bes8 <ees bes'> bes} \times 2/3 {<ees bes'> bes <ees bes'>} \times 2/3 {aes, <f' aes> aes,} |
+  \clef bass
+  \times 2/3 {<bes f'> f <bes f'>} \times 2/3 {f <bes f'> f} \times 2/3 {<bes ees> ees, <beses' ees>} |
+  \times 2/3 {f <aes c> f} \times 2/3 {<aes c> f <aes c>} \times 2/3 {f <aes bes> f} |
+  \repeat tremolo 12 {bes32 ges} |
+  \repeat tremolo 4 {<bes des>32 ges} \repeat tremolo 8 {<bes des ges>32 ges} |
+  \repeat tremolo 12 {<bes des f>32 ges} |
+  <ges aes c f>8 r r4 \clef treble \times 2/3 {ees'8 c' aes'} |
+  <des, f,>8^( <ees aes,> << {\voiceOne f8) f bes8.( f16)} \new Voice {\voiceTwo des4 <des f>} >> |
+  \oneVoice
+  <c ees aes>4 << {ges'4.( des8)} \\ {<des bes>2} >> |
+  <aes des f>2
+  <<
+    {<bes des>4 | <c ees> <des ges> <ges bes> | <bes des>}
+    \\
+    {
+      \times 2/3 {des,,8( f des)} |
+      \times 2/3 {ees( aes ees)} \times 2/3 {ges( bes ges)} \times 2/3 {bes( ees bes)} |
+    }
+  >> r2 |
+  R2.*4 |
+  \clef bass
+  <aes, c f>4 <ges c ees>4.( <f aes des>8) |
+  <f aes des>2
+  \clef treble
+  \set tieWaitForNote = ##t
+  \times 2/3 {\change Staff=LH \stemUp des'8 \change Staff=RH aes'~ f'~} |
+  << \new Voice {\voiceOne des'2.\fermata} {\voiceTwo <f, aes,>2.} >> |
 }
 
 pianoLeft = \relative c
@@ -305,7 +307,7 @@ pianoDynamics =
   s4\!
   \crescTextCresc
   \once \override DynamicTextSpanner #'dash-period = #-1.0
-    s2\< |
+  s2\< |
   \crescHairpin
   s2. |
   s2 s4\ff |
@@ -329,4 +331,3 @@ pianoDynamics =
 pianoPedals =
 {
 }
-

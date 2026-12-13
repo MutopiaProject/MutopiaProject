@@ -103,4 +103,4 @@ fa8 re8 sol8 do8 re4. re8 |
 si,8. do16 si,8 la,8 sold,4 la,4 |
 mi4 mi8 re8 do4. do8 |
 re4 si,8 mi8 la,4 la,8 si,8 |
-\custosNote do4 
+\custosNote do4

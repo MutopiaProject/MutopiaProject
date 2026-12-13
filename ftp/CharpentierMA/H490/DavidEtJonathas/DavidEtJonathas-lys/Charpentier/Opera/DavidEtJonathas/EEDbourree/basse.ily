@@ -19,4 +19,4 @@ la2. fad4 |
 si2. mi4 |
 la2. re4 |
 sol sol la la, |
-re2. 
+re2.

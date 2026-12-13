@@ -19,8 +19,8 @@
   maintainerEmail = "alexandre-beneteau@fr.st"
   maintainerWeb = "http://www.alexandre-beneteau.fr.st/"
 
- footer = "Mutopia-2013/02/21-353"
- tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  footer = "Mutopia-2013/02/21-353"
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
 
 % General macros
@@ -59,11 +59,15 @@ sop =  \relative do'' {
   \barNumberCheck #16
   si8
   <<
-    { <si sol>4 ~ si16 si_([ la sol)] la4~ \once\shiftOn la8 la ~
-      la si16 do sold8. sold16 la4. sol8 }
+    {
+      <si sol>4 ~ si16 si_([ la sol)] la4~ \once\shiftOn la8 la ~
+      la si16 do sold8. sold16 la4. sol8
+    }
     \\
-    { s4 s2 \once\stemUp re'4
-      la s2.}
+    {
+      s4 s2 \once\stemUp re'4
+      la s2.
+    }
   >>
   fad2 ~ fad16 fad mi8 fa4 ~
   fa8. fa16 mi4 re ~ re
@@ -94,21 +98,26 @@ alt =  \relative do' {
   s2 r8 si8[ fad8. sol16]
   \barNumberCheck #9
   <<
-    {\once\stemDown la4 la s2
-     s2 la,8\rest mi'_[ si8. dod16]}
+    {
+      \once\stemDown la4 la s2
+      s2 la,8\rest mi'_[ si8. dod16]
+    }
     \\
-    {r8 re4. sol2
-     fad2~ \stemUp\once\shiftOn fad8 mi^~ mi4 \stemNeutral }
+    {
+      r8 re4. sol2
+      fad2~ \stemUp\once\shiftOn fad8 mi^~ mi4 \stemNeutral
+    }
   >>
   dod4 s mid ~ mid16 fad8. ~
   fad8 fad fad mi re2
   re4 dod re mi
   \barNumberCheck #14
   r8 fad[ re8. mi16] fad2
-  << { s2 \once\shiftOn r16 fad sol8 \once\shiftOn sol8. fad16 }
-     \\
-     { fad4 re ~ re2 }
-   >>
+  <<
+    { s2 \once\shiftOn r16 fad sol8 \once\shiftOn sol8. fad16 }
+    \\
+    { fad4 re ~ re2 }
+  >>
   s2 <si re>4.
   % Second part
   s8
@@ -377,11 +386,11 @@ alt =  \relative do' {
   la2. \stemDown sol4 sol4. fad8
   sol4 ~ sol sol fad mi2
   red4. si'8 ~ si4. si8 si4 la
-    <<
+  <<
     {\shiftOn la2 s1}
     \\
     {red,4. red8 mi2 mi4. red8}
-    >>
+  >>
   s2. <sold, si>2 s4
 }
 
@@ -429,7 +438,8 @@ md =  {
   % merge quarter head of quarter dotted and non-dotted
   % (more readable in this piece....)
   \mergeDifferentlyDottedOn
-  \simultaneous { \alt \sop } }
+  \simultaneous { \alt \sop }
+}
 mg =  { \simultaneous { \bas \ten } }
 
 \score {
@@ -471,16 +481,16 @@ sop =  \relative do'' {
   sold2. sold4 la2
   do4 re8 mi si1
   la2 do2. do4
-    <<
+  <<
     { do2 si2. re4 re2 do2. } \\
     { \stemUp \shiftOn la2 la sol si si2. }
-    >>
-    <la do>4
+  >>
+  <la do>4
   <sol si>2 <mi sol la>1
   <fad la>2 sol1~ | sol4 sol fad2. fad4 |
   fad8_( mi4.) mi2. red4
   mi1 r4 re'
-    << { re2 do 2. } \\ { \stemUp \shiftOn si2 si2. } >> <la do>4
+  << { re2 do 2. } \\ { \stemUp \shiftOn si2 si2. } >> <la do>4
   <sol si>2 <mi sol la>1
   <fad la>2  sol1~ | sol4 sol fad2. fad4
   fad8_( mi4.) mi2. red4
@@ -536,15 +546,19 @@ ten =  \relative do {
   r2 si'1 ~
   si2 la1
   s1.
-    <<
-    { r4 fad4 si1 ~
-    \once\shiftOn si4 s s1
-    s2 }
+  <<
+    {
+      r4 fad4 si1 ~
+      \once\shiftOn si4 s s1
+      s2
+    }
     \\
-    { \stemUp s1.
-    mi,1. ~
-    mi2 }
-    >>
+    {
+      \stemUp s1.
+      mi,1. ~
+      mi2
+    }
+  >>
   mi1 ~
   mi4 mi la1
   re,1.
@@ -596,13 +610,13 @@ mg =  { \simultaneous { \bas \ten } }
 
 \score {
   \new PianoStaff <<
-  \context Staff = "md" { \md }
-  \context Staff = "mg" { \clef bass \mg }
+    \context Staff = "md" { \md }
+    \context Staff = "mg" { \clef bass \mg }
   >>
   \header { piece = "Sarabande" }
   \layout { }
 
   \midi {
     \tempo 4 = 88
-    }
+  }
 }

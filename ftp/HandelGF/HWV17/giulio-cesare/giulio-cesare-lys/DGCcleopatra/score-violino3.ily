@@ -6,7 +6,7 @@ global = \includeNotes #"global"
     \set Score.skipBars = ##t
     \keepWithTag #'partBoth \global
     \clef treble
-    \includeNotes #"violini" 
+    \includeNotes #"violini"
   >>
   \header { opus = "Aria. Cleopatra: Da tempeste il legno infranto" }
   \layout { }

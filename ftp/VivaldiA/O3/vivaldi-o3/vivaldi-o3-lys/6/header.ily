@@ -3,6 +3,6 @@
 \include "../header.ily"
 
 \header {
-	subtitle = "Concerto VI"
-	opus = "519"
+  subtitle = "Concerto VI"
+  opus = "519"
 }

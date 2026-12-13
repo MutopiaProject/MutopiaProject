@@ -139,8 +139,8 @@ CouvertureA = \markup {
       \fill-line {\lower #24 \couvGenre}
       \fill-line {\lower #34 \couvSigle}
       \vspace #6
-   }
- }
+    }
+  }
 }
 
 %%% Table des matières
@@ -173,12 +173,12 @@ PageToc = \markup {
           \column {
             \italic \medium \abs-fontsize #8 \thisTypesetting
             \italic \medium \abs-fontsize #8 \thisLocation
-         }
-       }
-     }
+          }
+        }
+      }
       \vspace #3.7
-   }
- }
+    }
+  }
 }
 
 %%% Page d'orchestration
@@ -208,8 +208,8 @@ PageOrch = \markup {
       \fill-line {\lower #12 \couvDuration}
       \fill-line {\lower #19 \couvVolutes}
       \vspace #10
-   }
- }
+    }
+  }
 }
 
 %%% Remarques éditoriales
@@ -298,7 +298,7 @@ EditorialRemark =
 
   % Second column
   \abs-fontsize #6.4
-  \override #'(line-width . 95) 
+  \override #'(line-width . 95)
   \column {
     \vspace #2.2
     \line \bold \smallCaps {Notes éditoriales}
@@ -389,7 +389,8 @@ CouvertureC =
 
     \line \bold \caps {The Mutopia project}
     \vspace #1.5
-    \justify {\bold
+    \justify {
+      \bold
       http://www.mutopiaproject.org/
     }
     \justify \italic {
@@ -447,7 +448,8 @@ CouvertureC =
   \column {
     \line \bold \caps {Le projet Mutopia}
     \vspace #1.5
-   \justify {\bold
+    \justify {
+      \bold
       http://www.mutopiaproject.org/
     }
     \justify \italic {
@@ -481,13 +483,13 @@ CouvertureC =
     \vspace #1.5
     \justify \italic {
       Les différences entre les parties et la conductrice
-       sont maintenues autant que possible, optimisées, soit pour l'exécutant ou pour le dirigeant.
+      sont maintenues autant que possible, optimisées, soit pour l'exécutant ou pour le dirigeant.
     }
     \vspace #1.5
     \justify \italic {
-       Malgré de nombreuses relectures, des erreurs peuvent exister dans les copies.
-       En cas de doute, vérifiez les partitions sur le site IMSLP, la références de l'éditeur et du numéro
-       de plaque étant fournie avec chaque partition.
+      Malgré de nombreuses relectures, des erreurs peuvent exister dans les copies.
+      En cas de doute, vérifiez les partitions sur le site IMSLP, la références de l'éditeur et du numéro
+      de plaque étant fournie avec chaque partition.
     }
     \vspace #1.5
     \justify \italic {
@@ -510,8 +512,8 @@ blocTitre = \markup {
       \fill-line {\lower #6 \line {\thisWork "  -  " \thisTonality "  -  " \InfoRecueil}}
       \fill-line {\lower #6 \SousTitre}
       \fill-line {\lower #14 \couvSigleMini}
-   }
- }
+    }
+  }
 }
 
 blocAvailable = \markup {
@@ -524,7 +526,7 @@ blocAvailable = \markup {
     "-   Parts scores : "
     \italic "Flauti I, II, Oboi I, II, Clarinette I, II, Fagotti I, II, Corni I, II, III, IV"
     \italic "Trombe I, II, Tromboni I, II, III, Timpani, Violino I, II, Viola, Violoncello, Contrabasso"
- }
+  }
 }
 
 blocLilypond = \markup {
@@ -532,7 +534,7 @@ blocLilypond = \markup {
   \column {
     \fill-line {"LilyPond is a free Software available"}
     \fill-line {"under GNU License"}
- }
+  }
 }
 
 blocPermission = \markup {
@@ -542,30 +544,32 @@ blocPermission = \markup {
     \center-align {
       \line {
         "This music has been typeset and placed in the public domain"
-     }
+      }
       \line {
         "(under GNU license) by J.F. Lucarelli"
-     }
+      }
       \line {
         \with-url #"http://www.espace-midi.com/lilypond/en" \thisWebSite
-     }
+      }
       \line {
         "Unrestricted modification and redistribution is permitted and encouraged."
-     }
+      }
       \line {
         "Copy this music and share it!"
-     }
+      }
       \line {
         "Send comments or remarks to " \thisAddress
-     }
-      \line {\italic
+      }
+      \line {
+        \italic
         #(string-append "Engraved with LilyPond " (lilypond-version))
-     }
-      \line {\italic
+      }
+      \line {
+        \italic
         "http://www.LilyPond.org"
-     }
-   }
- }
+      }
+    }
+  }
 }
 
 blocIdentification = \markup {
@@ -577,16 +581,16 @@ blocIdentification = \markup {
       \catalogIdentification
       "    "
       \DateEdition
-   }
+    }
     \vspace #1
- }
+  }
 }
 
 %%% Page 4
 
 Pocket_Catalog = \markup {
-    \override #'(line-width . 180 )
-    \Catalog
+  \override #'(line-width . 180 )
+  \Catalog
 }
 
 CouvertureD = \markup {
@@ -599,26 +603,25 @@ CouvertureD = \markup {
         \fill-line {
           \lower #4
           \blocTitre
-       }
+        }
         \fill-line {
           \lower #7
           \blocAvailable
-       }
+        }
         \fill-line {
           \lower #7
           \blocLilypond
-       }
+        }
         \lower #20
         \fill-line {\Pocket_Catalog}
         \fill-line {
           \lower #5
           \blocPermission
-       }
-%        \lower #1
+        }
+        %        \lower #1
         \blocIdentification
         \null
-     }
-   }
- }
+      }
+    }
+  }
 }
-

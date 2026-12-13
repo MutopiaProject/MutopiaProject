@@ -58,26 +58,30 @@ SgMcOboeI = \relative c'' {
     <<
       {\stemDown f2. %{\ff%} \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2. \ff}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \notifyNoteCollision
@@ -123,26 +127,30 @@ SgMcOboeI = \relative c'' {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \notifyNoteCollision
@@ -262,7 +270,8 @@ SgMcOboeI = \relative c'' {
     }
   >>
   <<
-    {a1.}{s4 s s s s s8 s \stopTrillSpan
+    {a1.}{
+      s4 s s s s s8 s \stopTrillSpan
     }
   >>
   a4-. a,-. r a'-. a,-. r
@@ -296,26 +305,30 @@ SgMcOboeI = \relative c'' {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan %{\ff%} s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2.}{
         s4 \startTrillSpan \ff s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \poly {
     <<
       {\stemDown f2. \stemNeutral}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   {
     <<
       {d2.}{
         s4 \startTrillSpan s s8 s16 s32 s64 \stopTrillSpan
-    }>>
+      }
+    >>
   }
   r8 f8 f4-. e-.
   \notifyNoteCollision
@@ -548,7 +561,8 @@ SgMcOboeII = \relative c''{
       \once \override Voice.TrillSpanner #'extra-offset = #'(0.0 . -1.5 )
       \once \override TrillSpanner #'outside-staff-priority = #500
       s4 ^\markup {\lower #1 \tiny \flat} \startTrillSpan
-  }>>
+    }
+  >>
   <<{a1.}{s4 s s s s s8 s \stopTrillSpan}>>
   a4-. a,-. r a'-. a,-. r
   a'-. a,-. r a'-. a,-. r
@@ -648,7 +662,7 @@ SgMcOboeII = \relative c''{
 
 voiceSgMcOboeIAII = \new Voice {
   \time 6/4
-  % Permet de prendre en compte la levée dans le comptage des mesures 
+  % Permet de prendre en compte la levée dans le comptage des mesures
   \set Timing.measurePosition = #(ly:make-moment 3 4)
   \key d \minor
   \set Staff.instrumentName = \markup {\fontsize #3 \center-column {"Oboi" I+II}}
@@ -657,4 +671,3 @@ voiceSgMcOboeIAII = \new Voice {
   \clef treble
   \partcombine \SgMcOboeI \SgMcOboeII
 }
-

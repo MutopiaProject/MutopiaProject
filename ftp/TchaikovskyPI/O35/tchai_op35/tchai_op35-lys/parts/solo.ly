@@ -6,7 +6,7 @@
 #(ly:set-option 'relative-includes #t)
 
 \header {
-    instrument = "Violino Solo"
+  instrument = "Violino Solo"
 }
 
 basedir = "../"
@@ -17,7 +17,7 @@ mvmt = "mvmt1"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "vs"
+    \context Staff = "vs"
     <<
       \barlines
       \theSolo
@@ -32,7 +32,7 @@ mvmt = "mvmt2"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "vs"
+    \context Staff = "vs"
     <<
       \barlines
       \theSolo
@@ -47,11 +47,10 @@ mvmt = "mvmt3"
 \bookpart {
   \include #(string-append basedir mvmt "/header.ily")
   \score {
-  \context Staff = "vs"
+    \context Staff = "vs"
     <<
       \barlines
       \theSolo
     >>
   }
 }
-

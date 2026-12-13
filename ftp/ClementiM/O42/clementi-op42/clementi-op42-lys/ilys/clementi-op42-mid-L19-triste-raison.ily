@@ -4,7 +4,8 @@
 
 % LESSON XIX. Triste Raison.
 
-\book {   \bookOutputName "clementi-op42-les19-triste-raison"
+\book {
+  \bookOutputName "clementi-op42-les19-triste-raison"
   \score {
     \unfoldRepeats \articulate
     \new PianoStaff <<

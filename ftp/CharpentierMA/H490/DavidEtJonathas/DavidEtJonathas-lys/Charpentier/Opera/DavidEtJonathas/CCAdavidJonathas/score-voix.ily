@@ -12,7 +12,8 @@
         \global \clef "vdessus" \includeNotes "jonathas"
       >> \includeLyrics "paroles-dessus"
       \newHaraKiriStaffB \withLyrics <<
-        { s1*5 s2.*15 \break
+        {
+          s1*5 s2.*15 \break
           s1*25 \break
           s2.*8 \break
         }

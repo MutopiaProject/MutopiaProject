@@ -41,4 +41,3 @@ sol4. ( lab16 [ sib ]) mi4 do' |
 do'2. do4 |
 fa4. sol8 lab4 ( sol8. )[ fa16 ]|
 fa2 r |
-

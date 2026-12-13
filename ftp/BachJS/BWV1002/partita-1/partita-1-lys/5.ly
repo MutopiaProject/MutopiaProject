@@ -1,10 +1,10 @@
-% Movement 5, Sarabande 
+% Movement 5, Sarabande
 \version "2.24.3"
 
 % Notes:
-% Measure 30: the c' and e' of the first chord are according to Werner Icking's edition quarters, not eighths 
+% Measure 30: the c' and e' of the first chord are according to Werner Icking's edition quarters, not eighths
 
-vA =  { 
+vA =  {
   \stemUp
   fis''4  g''  fis''8  e''8  |
   % 2
@@ -54,23 +54,23 @@ vA =  {
   % 24
   fis'4.  s8*3 | s2. |
   % 26
-  e'8( gis'8   b'8)  d''8  gis''8  d''8  |  
+  e'8( gis'8   b'8)  d''8  gis''8  d''8  |
   % 27
   e'4  d'4  cis'4  |
   % 28
   \stemDown
-   ais'8[( b'8   cis''8)  e''8  ais''8  e''8]  |
+  ais'8[( b'8   cis''8)  e''8  ais''8  e''8]  |
   \stemNeutral
   % 29
   <b'' d'' fis'>4  <a''! cis'' e'>  <g'' b' d'> |
   % 30
   \stemUp
-   ais'8[  g''8  fis''8  e''8] <d'' fis'>4  |
+  ais'8[  g''8  fis''8  e''8] <d'' fis'>4  |
   % 31
   r8  cis''8  cis''4.  b'8  |
   % 32
-  <b' fis'>2.  
-} 
+  <b' fis'>2.
+}
 
 vB =  {
   \stemDown
@@ -105,7 +105,7 @@ vB =  {
   <a'' cis'' e' a>4.   g''!8[  fis''8  e''8]  |
   % 13
   \stemUp
-   dis''8[  c'''8  b''8  e''8]   dis''8[  a''8]  |
+  dis''8[  c'''8  b''8  e''8]   dis''8[  a''8]  |
   % 14
   c''16(  b'16  c''16   a'16)  b'8  a''8  g''4  |
   % 15
@@ -133,7 +133,7 @@ vB =  {
   % 26
   d''8 s8*5
   % 27
-   cis''16[ b'16(  cis''8)]  d''16[ cis''16(  d''8)] <e'' b' e'>4 |
+  cis''16[ b'16(  cis''8)]  d''16[ cis''16(  d''8)] <e'' b' e'>4 |
   % 28
   \stemUp <e'' fis'>4 s2 | s2. |
   \stemDown
@@ -143,7 +143,7 @@ vB =  {
   e'4  fis'2  |
   % 32
   b2.
-} 
+}
 
 vStaff = \context Staff <<
   \context Voice=A \vA

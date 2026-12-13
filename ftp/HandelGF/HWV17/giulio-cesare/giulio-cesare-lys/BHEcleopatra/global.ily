@@ -8,15 +8,17 @@ s2 s8.
   \once \override Staff . RehearsalMark #'self-alignment-X = #1
   \once \override Staff . RehearsalMark #'no-spacing-rods = ##t
   \once \override Staff . RehearsalMark #'padding = #2
-  \mark \markup { \null \translate #(cons 0 1) 
-                  \tempo "    Allegro, mà non troppo." }
+  \mark \markup {
+    \null \translate #(cons 0 1)
+    \tempo "    Allegro, mà non troppo."
+  }
 }
 s16
 \scoreSegno
 s2.*71 s4. s4
 \scoreFine
-\bar "|." 
+\bar "|."
 s8
-s2.*18 
+s2.*18
 \scoreDalSegnoAndText \markup "(parte.)"
 \bar "||"
