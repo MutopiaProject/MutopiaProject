@@ -1,5 +1,4 @@
 global = {
-  #(override-auto-beam-setting '(end * * 6 4) 3 4 'Score)
   \time 6/4
   \key d \minor
   s1.*18
