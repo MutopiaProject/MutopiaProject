@@ -82,8 +82,8 @@
         \new Staff {
           \clef treble
           s4
-          c''8^\mordent^\markup \center-align { \italic "Signe" }
-          _\markup \center-align { \italic "pincé simple" }
+          c''8^\mordent^\markup \center-column { \italic "Signe" }
+          _\markup \center-column { \italic "pincé simple" }
           s4
           \bar "|"
         }
@@ -91,7 +91,7 @@
           \clef treble
           s4
           \acciaccatura { c''8[ b'] }
-          c''8_\markup \center-align { \italic "effet" }
+          c''8_\markup \center-column { \italic "effet" }
           s4
         }
       >>
@@ -103,7 +103,7 @@
     }
     \hspace #2
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \override #'(box-padding . 1) \box
       \override #'(line-width . 40) \justify{
         C'est la valeur des notes qui doit, en général, déterminer la durée
@@ -118,7 +118,7 @@
           \clef treble
           s4
           c''2*1/2^\mordent^\markup \italic \hspace #1
-          _\markup \center-align { \italic "pincé double" }
+          _\markup \center-column { \italic "pincé double" }
           s2
           \bar "|"
         }
@@ -126,7 +126,7 @@
           \clef treble
           s4
           \acciaccatura { c''8[ b' c'' b' c'' b'] }
-          c''2*1/2_\markup \center-align { \italic "effet" }
+          c''2*1/2_\markup \center-column { \italic "effet" }
           s2
         }
       >>
@@ -148,7 +148,7 @@
 }
 \markup \fill-line {
   \null
-  \center-align {
+  \center-column {
     \italic Exemple
     \score {
       \new Staff {
@@ -209,7 +209,7 @@
     }
     \hspace #2
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \override #'(box-padding . 1) \box
       \override #'(line-width . 30) \justify {
         Manière pour lier plusieurs pincés de suite par degrés conjoints, en
@@ -280,7 +280,7 @@
     }
     \hspace #2
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \override #'(box-padding . 1) \box
       \override #'(line-width . 30) \justify{
         Même manière pour les pincés-liés de la main gauche.
@@ -377,7 +377,7 @@
     }
     \hspace #2
     \column {
-      \vspace #2
+      \combine \null \vspace #2
       \override #'(box-padding . 1) \box
       \override #'(line-width . 40) \justify {
         Je ne passe la manière ancienne que dans les occasions où la main se
@@ -490,7 +490,7 @@
 
 \markup \fill-line {
   \null
-  \center-align {
+  \center-column {
     \italic Exemple
     \score {
       \new BracketStaffGroup <<
@@ -509,7 +509,7 @@
           s4
           e''2(^\markup { \null \raise #0.5 "1" }
           \grace {
-            d''16[ e'' d''_\markup \center-align { \italic "effet" }
+            d''16[ e'' d''_\markup \center-column { \italic "effet" }
             e''^"2" d'' e'']
           }
           d''8)^\markup { \null \raise #0.5 "3" }

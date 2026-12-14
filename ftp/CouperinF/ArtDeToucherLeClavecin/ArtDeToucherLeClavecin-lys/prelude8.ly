@@ -2,7 +2,7 @@
 global = {
   \time 6/8
   \key e \minor
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   s2.*2 \break
   s2.*3 \break
   s2.*3 \break
@@ -22,7 +22,7 @@ global = {
       \clef "soprano"
       \global
       \new Voice {
-        \override Score.RehearsalMark #'X-offset = #0.0
+        \override Score.RehearsalMark.X-offset = #0.0
         \mark "Inspiré et léger"
         r16 g'16 fis'16 g'16 e'16 g'16 dis'16-\prall fis'16 e'16 fis'16 dis'16 fis'16 |
         b16 b'16 a'16 b'16 e'16 b'16 c''16 b'16 a'16 g'16 a'16 fis'16 |
@@ -214,5 +214,5 @@ global = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 52 4) } }
+  \midi { \tempo 4 = 52 }
 }

@@ -11,7 +11,7 @@ global = {
       \global
       \clef soprano
       \new Voice {
-        \override Score.RehearsalMark #'X-offset = #0.0
+        \override Score.RehearsalMark.X-offset = #0.0
         \mark "Mesuré"
         \oneVoice r8 d'' c'' a' bes' fis' g' d' es' c' d' a
         bes g bes c' d' e' \voiceOne f'4 g'4. a'8
@@ -105,5 +105,5 @@ global = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }
