@@ -1,7 +1,7 @@
 # Build of every piece and of the website with the Makefile, deployed to
-# GitHub Pages from master.  The pieces are split over SHARDS jobs by a hash
-# of their paths, and each job caches its outputs, so a push engraves only
-# the pieces whose files changed.
+# GitHub Pages from master.  The pieces are split over the jobs of the
+# matrix by a hash of their paths, and each job caches its outputs, so a
+# push engraves only the pieces whose files changed.
 on:
   push:
     branches: [master]
@@ -22,6 +22,9 @@ jobs:
         shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      # Shard of the job, as make takes it
+      SHARD: ${{ matrix.shard }}/${{ strategy.job-total }}
     steps:
       - uses: actions/checkout@main
       - uses: cachix/install-nix-action@master
@@ -36,11 +39,11 @@ jobs:
             build/meta
             build/logs
             dist/ftp
-          key: pieces-${{ matrix.shard }}-of-16-${{ github.sha }}
-          restore-keys: pieces-${{ matrix.shard }}-of-16-
+          key: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-${{ github.sha }}
+          restore-keys: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-
       # Outputs of pieces deleted since the cache was saved
-      - run: nix develop --command make prune SHARD=${{ matrix.shard }}/16
-      - run: nix develop --command make --jobs="$(nproc)" pack SHARD=${{ matrix.shard }}/16
+      - run: nix develop --command make prune
+      - run: nix develop --command make --jobs="$(nproc)" pack
       - uses: actions/upload-artifact@main
         with:
           name: shard-${{ matrix.shard }}
@@ -67,10 +70,11 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - run: nix develop --command make summary >>"$GITHUB_STEP_SUMMARY"
-      # Failed pieces mark the run without holding back the deployment
+      # Failed pieces mark the run without holding back the deployment.
+      # --keep-going runs the other checks after one fails.
       - name: Check that every piece engraved
         continue-on-error: true
-        run: nix develop --command make check
+        run: nix develop --command make --keep-going check
       - uses: actions/upload-pages-artifact@main
         with:
           path: dist
