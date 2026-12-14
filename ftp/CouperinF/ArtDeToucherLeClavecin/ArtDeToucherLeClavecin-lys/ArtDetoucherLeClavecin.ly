@@ -7,16 +7,9 @@
   date = "1716"
 }
 
-\newPage
-\newChapter
 \include "preface.ily"
-\newChapter
 \include "plan-methode.ily"
-\newChapter
 \include "agrements.ily"
-\newChapter
 \include "evolutions.ily"
-\newPage
 \include "doigter.ily"
-\newChapter
 \include "preludes.ily"
