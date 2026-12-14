@@ -326,7 +326,6 @@
         \key a \major
         \time 6/4
         \clef treble
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         s4 fis''2^\markup { \finger "4-5"} ~
         fis''8 fis'' e''2^\markup { \finger "4-5"} ~ |
         e''8 e''^5 d''2^\markup { \finger "4-5"} ~
@@ -336,7 +335,6 @@
       }
       \new Voice {
         \voiceTwo
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         cis''8 ^\mordent ^2 g'' fis'' e'' d'' cis'' b'4 r8 d'' cis'' b' |
         s4 r8 cis'' b' a' gis'4 r8 b' a' gis' |
         fis'4 r8 a' gis' fis' e'
@@ -348,7 +346,6 @@
         \key a \major
         \time 6/4
         \clef bass
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         a2 a4 gis2 gis4 |
         fis2 fis4 e2 e4 |
         d2 d4 \oneVoice cis8 d' cis' b a gis
