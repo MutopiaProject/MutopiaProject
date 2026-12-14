@@ -73,7 +73,6 @@
       \reperes											%% voir Foncions.ily
       \set Score.soloText = #"I."
       \set Score.soloIIText = #"II."
-      \override Score.VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
 
       \new Staff {
         \set Staff.instrumentName = "Petite Flûte"
