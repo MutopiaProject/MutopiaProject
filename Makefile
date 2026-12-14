@@ -1,8 +1,8 @@
 # Build of the Mutopia Project: the engraved pieces and the website, into
-# $(DIST), ready to deploy as static files.  Run it in the development shell
-# of the flake, which provides every program it needs:
+# $(DIST), ready to deploy as static files.  It needs LilyPond, jq, zip,
+# Haunt, and Pagefind on the PATH, which the shell of the flake provides:
 #
-#   nix develop --command make -j"$(nproc)"
+#   nix develop --command make --jobs="$(nproc)"
 #
 # Each part of the repository keeps its rules in a makefile of its own,
 # which this one includes, so that make sees one dependency graph:
@@ -34,9 +34,15 @@ FTP_URL ?= $(SITE_PATH)ftp
 # Engrave only every Nth piece starting with the Kth, as K/N
 SHARD ?= 1/1
 
+# Version of the LilyPond on the PATH, which the stamps of the pieces and
+# the catalog record
 ifndef LILYPOND_VERSION
-$(error LILYPOND_VERSION is not set; run make in the shell of nix develop)
+LILYPOND_VERSION := $(shell lilypond --version 2>/dev/null | sed -nE '1s/^GNU LilyPond ([0-9][0-9.]*).*/\1/p')
 endif
+ifeq ($(LILYPOND_VERSION),)
+$(error LilyPond is not on the PATH; run make in the shell of nix develop)
+endif
+export LILYPOND_VERSION
 
 include ftp/ftp.mk
 include site/site.mk
@@ -53,4 +59,4 @@ help: ## Show the targets and variables
 	@printf 'Targets:\n'
 	@sed -nE 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand -t 18
 	@printf '\nVariables, with their values:\n'
-	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER,printf '  %-16s%s\n' '$(v)' '$($(v))';)
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)

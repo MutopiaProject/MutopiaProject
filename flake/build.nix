@@ -16,6 +16,5 @@
         # Search index of the website
         pkgs.pagefind
       ];
-      shell.env.LILYPOND_VERSION = pkgs.lilypond.version;
     };
 }

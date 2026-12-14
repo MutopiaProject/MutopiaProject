@@ -31,7 +31,7 @@ fi
 here=$(dirname -- "${BASH_SOURCE[0]}")
 
 # Inputs of every piece: the LilyPond version and the engraving recipe
-common="lilypond ${LILYPOND_VERSION:?is not set; run make in nix develop}
+common="lilypond ${LILYPOND_VERSION:?is not set; run the script from make}
 $(sha256sum <"$here/engrave-piece.sh" | cut -d' ' -f1)  build-aux/engrave-piece.sh"
 
 # Hash of every file under ftp/ but hidden files, sorted by path, so that

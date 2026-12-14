@@ -40,7 +40,7 @@ series_of() {
   [[ $1 =~ ^[0-9]+\.[0-9]+ ]] && printf '%s\n' "${BASH_REMATCH[0]}"
 }
 
-series=$(series_of "${LILYPOND_VERSION:?is not set; run make in nix develop}")
+series=$(series_of "${LILYPOND_VERSION:?is not set; run the script from make}")
 bom=$'\xef\xbb\xbf'
 version_re="^(${bom})?[[:space:]]*\\\\version[[:space:]]*\"([0-9]+(\\.[0-9]+)*)\""
 
