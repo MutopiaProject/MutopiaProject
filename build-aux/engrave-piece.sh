@@ -101,20 +101,21 @@ version_of() {
 }
 
 # Files that LilyPond runs on, as piece finds them: X/X.ly or X/X-lys/X.ly
-# for a piece directory X, or else each .ly file at the top of the piece or
-# of its -lys directory that no file of the piece includes, other than a
-# header such as Mutopia-Header.ly
+# for a piece directory X unless another file of the piece includes it, or
+# else each .ly file at the top of the piece or of its -lys directory that
+# no file of the piece includes, other than a header such as
+# Mutopia-Header.ly
 entries_of() {
   local dir=$1 base=${1##*/} included file entry
+  included=$(sources_under "$dir" |
+    xargs -r -d '\n' grep -ohE '\\include[[:space:]]+"[^"]+"' |
+    sed -E 's/.*"([^"]+)"$/\1/; s#.*/##' | sort -u) || true
   for file in "$dir/$base.ly" "$dir/$base-lys/$base.ly"; do
-    if [[ -f $file ]]; then
+    if [[ -f $file ]] && ! grep -qxF -- "$base.ly" <<<"$included"; then
       printf '%s\n' "$file"
       return 0
     fi
   done
-  included=$(sources_under "$dir" |
-    xargs -r -d '\n' grep -ohE '\\include[[:space:]]+"[^"]+"' |
-    sed -E 's/.*"([^"]+)"$/\1/; s#.*/##' | sort -u) || true
   for file in "$dir"/*.ly "$dir"/*-lys/*.ly; do
     entry=${file##*/}
     if [[ -f $file && ${entry,,} != *header* ]] &&
