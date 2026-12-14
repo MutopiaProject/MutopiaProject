@@ -14,6 +14,22 @@
 #
 # NAME is the last component of PIECE.  PostScript is no longer published.
 #
+# The scores of the piece are the files that LilyPond runs on, each in its
+# own directory and named by its file name without .ly: X/X.ly or
+# X/X-lys/X.ly for a piece directory X unless another file of the piece
+# includes it, or else each .ly file at the top of the piece or of its -lys
+# directory that no file of the piece includes, other than a header such as
+# Mutopia-Header.ly.  A piece that this rule does not fit lists its scores
+# in a file named scores in the piece directory, one per line: a LilyPond
+# file relative to the -lys directory of the piece, which LilyPond runs in,
+# then optionally the name of the output, by default the file without .ly,
+# and options of the form -dNAME=VALUE, as in
+#
+#   Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-voix -dpart=voix
+#
+# Empty lines and lines that begin with # are left out.  An output name
+# with a directory, such as 1/score, keeps it in the archives.
+#
 # It then writes the metadata of the piece as JSON to META and the messages
 # of LilyPond to LOG.  A piece whose files declare a LilyPond version of an
 # older series is converted with convert-ly in a scratch copy first, and the
@@ -125,6 +141,36 @@ entries_of() {
   done
 }
 
+# Scores of the piece, as in the comment at the top, one per line with tabs
+# between the directory that LilyPond runs in, the file, the output name,
+# the key of the seed of the PDF, and the options
+scores_of() {
+  local dir=$1 lys=$1/${1##*/}-lys file output options
+  if [[ -f $dir/scores ]]; then
+    while read -r file output options; do
+      [[ -n $file && $file != '#'* ]] || continue
+      output=${output:-${file%.ly}}
+      printf '%s\t%s\t%s\t%s\t%s\n' "$lys" "$file" "$output" "${lys#"$dir"/}/$file $output" "$options"
+    done <"$dir/scores"
+  else
+    entries_of "$dir" | while IFS= read -r file; do
+      output=${file##*/}
+      printf '%s\t%s\t%s\t%s\t\n' "${file%/*}" "${file##*/}" "${output%.ly}" "${file#"$dir"/}"
+    done
+  fi
+}
+
+# Whether a listed score writes only into the output directory: an output
+# name that neither is absolute nor goes up, and only -d options
+contained() {
+  local output=$1 option
+  shift
+  [[ $output != /* && /$output/ != */../* ]] || return 1
+  for option; do
+    [[ $option == -d?* ]] || return 1
+  done
+}
+
 # Conversion of every LilyPond file of a directory from its version, or from
 # the lowest version of the piece for a file that declares none, as piece
 # upgrade does it
@@ -143,18 +189,19 @@ convert_tree() {
   done < <(sources_under "$dir")
 }
 
-# One file copied to the output as NAME-SUFFIX, or several zipped into
-# NAME-ZIPSUFFIX, printing the name of what it wrote
+# One file of the directory DIR copied to the output as NAME-SUFFIX, or
+# several zipped into NAME-ZIPSUFFIX with their paths under DIR, printing
+# the name of what it wrote
 publish() {
-  local suffix=$1 zipsuffix=$2
-  shift 2
+  local indir=$1 suffix=$2 zipsuffix=$3
+  shift 3
   if (($# == 1)); then
-    cp -- "$1" "$out/$name$suffix"
+    cp -- "$indir/$1" "$out/$name$suffix"
     printf '%s\n' "$name$suffix"
   elif (($# > 1)); then
     # zip records the time of each file
-    touch --date=@"$epoch" -- "$@"
-    zip --quiet --junk-paths -X "$out/$name$zipsuffix" "$@"
+    (cd -- "$indir" && touch --date=@"$epoch" -- "$@" &&
+      zip --quiet -X "$out/$name$zipsuffix" "$@")
     printf '%s\n' "$name$zipsuffix"
   fi
 }
@@ -188,8 +235,8 @@ elif [[ $(series_of "$lowest") != "$series" || $(series_of "${declared##*$'\n'}"
   fi
 fi
 
-mapfile -t entries < <(entries_of "$dir")
-if ((${#entries[@]} == 0)); then
+mapfile -t scores < <(scores_of "$dir")
+if ((${#scores[@]} == 0)); then
   printf 'no file to engrave\n' >>"$log"
   status=failed
 fi
@@ -200,49 +247,55 @@ for field in "${mutopia_fields[@]}"; do headers+=(--header="mutopia${field,,}");
 
 first=
 if [[ $status == ok ]]; then
-  for entry in "${entries[@]}"; do
-    base=${entry##*/}
-    base=${base%.ly}
+  for score in "${scores[@]}"; do
+    IFS=$'\t' read -r root file output key options <<<"$score"
+    read -ra extra <<<"$options"
+    if ! contained "$output" "${extra[@]}"; then
+      printf 'scores: %s %s %s: the output name must be relative without .., and the options -d options\n' "$file" "$output" "$options" >>"$log"
+      status=failed
+      break
+    fi
     for paper in a4 letter; do
       # Seed of the name of the temporary file of LilyPond, from which and
       # SOURCE_DATE_EPOCH Ghostscript derives the ID of the PDF: the same on
-      # every build, and different for each piece, entry, and paper size
-      seed=$(printf '%s %s %s\n' "$piece" "${entry#"$dir"/}" "$paper" | cksum | cut --delimiter=' ' --fields=1)
+      # every build, and different for each piece, score, and paper size
+      seed=$(printf '%s %s %s\n' "$piece" "$key" "$paper" | cksum | cut --delimiter=' ' --fields=1)
       opts=(--loglevel=WARNING -dno-point-and-click -drandom-seed="$seed" -dpaper-size="$paper")
       if [[ $paper == a4 && -z $first ]]; then
-        # Preview and header fields from the first entry only
+        # Preview and header fields from the first score only
         opts+=(-dpreview "${headers[@]}")
       fi
       tag=${paper/letter/let}
-      mkdir -p -- "$work/$tag"
+      mkdir -p -- "$(dirname -- "$work/$tag/$output")"
       # Own TMPDIR, so that pieces engraved in parallel share no temporary file
-      if ! (cd -- "${entry%/*}" &&
+      if ! (cd -- "$root" &&
         SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
-          lilypond "${opts[@]}" --output="$work/$tag/$base" "$base.ly" </dev/null) 2>>"$log"; then
+          lilypond "${opts[@]}" "${extra[@]}" --output="$work/$tag/$output" "$file" </dev/null) 2>>"$log"; then
         status=failed
         break 2
       fi
     done
-    first=${first:-$base}
+    first=${first:-$output}
   done
 fi
 
 files=()
 if [[ $status == ok ]]; then
-  # PDFs without the previews, MIDI from the A4 run, then the sources
-  mapfile -t a4 < <(find "$work/a4" -maxdepth 1 -name '*.pdf' ! -name '*.preview.pdf' | LC_ALL=C sort)
-  mapfile -t let < <(find "$work/let" -maxdepth 1 -name '*.pdf' ! -name '*.preview.pdf' | LC_ALL=C sort)
-  for midi in "$work"/a4/*.midi; do
-    [[ -e $midi ]] && mv -- "$midi" "${midi%.midi}.mid"
-  done
-  mapfile -t mids < <(find "$work/a4" -maxdepth 1 -type f -name '*.mid' | LC_ALL=C sort)
+  # PDFs without the previews, MIDI from the A4 run, then the sources, each
+  # with its path under the directory of its paper size
+  mapfile -t a4 < <(find "$work/a4" -name '*.pdf' ! -name '*.preview.pdf' -printf '%P\n' | LC_ALL=C sort)
+  mapfile -t let < <(find "$work/let" -name '*.pdf' ! -name '*.preview.pdf' -printf '%P\n' | LC_ALL=C sort)
+  while IFS= read -r midi; do
+    mv -- "$midi" "${midi%.midi}.mid"
+  done < <(find "$work/a4" -name '*.midi')
+  mapfile -t mids < <(find "$work/a4" -type f -name '*.mid' -printf '%P\n' | LC_ALL=C sort)
   if ((${#a4[@]} == 0 || ${#let[@]} == 0)); then
     printf 'LilyPond wrote no PDF\n' >>"$log"
     status=failed
   else
-    files+=("a4=$(publish -a4.pdf -a4-pdfs.zip "${a4[@]}")")
-    files+=("letter=$(publish -let.pdf -let-pdfs.zip "${let[@]}")")
-    ((${#mids[@]} == 0)) || files+=("midi=$(publish .mid -mids.zip "${mids[@]}")")
+    files+=("a4=$(publish "$work/a4" -a4.pdf -a4-pdfs.zip "${a4[@]}")")
+    files+=("letter=$(publish "$work/let" -let.pdf -let-pdfs.zip "${let[@]}")")
+    ((${#mids[@]} == 0)) || files+=("midi=$(publish "$work/a4" .mid -mids.zip "${mids[@]}")")
     if [[ $(find "$work/src/$name" -type f | wc -l) == 1 && -f $work/src/$name/$name.ly ]]; then
       cp -- "$work/src/$name/$name.ly" "$out/$name.ly"
       files+=("source=$name.ly")
