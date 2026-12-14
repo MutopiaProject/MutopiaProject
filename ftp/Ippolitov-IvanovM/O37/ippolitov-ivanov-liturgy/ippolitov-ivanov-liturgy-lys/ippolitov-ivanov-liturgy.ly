@@ -3,18 +3,6 @@
 #(set-global-staff-size 18)
 
 \paper {
-  % Note: we need fonts that contains "yat" (Unicode 0x0463), hence Times Ten Cyrillic.
-  % Yat is a character that was removed from Russian orthography in 1918.
-  % Some fonts (incl. Linux Libertine) include this character, but don't handle the
-  % italic form well (it looks completely different from the roman glyph).
-  % For an example image, see http://en.wikipedia.org/wiki/Yat .
-  % Good serif choices:
-  %   Palatino Linotype (WinXP), Constantia (Office2007), Times Ten Cyrillic (Adobe), Times New Roman (WinVista)
-  % The Lazov font (an early-Cyrillic display font) is available here:
-  %   http://clover.slavic.pitt.edu/~repertorium/resources/fonts/lazov04.ttf
-
-  %#(define fonts (make-pango-font-tree "Times Ten Cyrillic" "Myriad Pro" "Lazov" 0.9))
-  #(define fonts (make-pango-font-tree "DejaVu Serif" "DejaVu Sans" "Lazov" 0.9))
   %#(define page-breaking optimal-page-breaks)
   ragged-last-bottom = ##f
   between-system-padding = 0\in
