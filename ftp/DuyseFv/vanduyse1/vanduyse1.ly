@@ -358,213 +358,243 @@ tekst = \lyricmode {
   ``Va -- der, mach ic__ naer Hal -- wi -- ne gaen?
   Va -- der, mach ic__ naer Hal -- wi -- ne gaen?''
   Neen, mi -- ne doch -- ter, neen, ghi siet;
-  die daer gaen, en kee -- ren niet."
-Here Ha -- le -- wijn sanc een lie -- de -- kijn;
-al wie dat hoor -- de wou der bi sijn,
-al wie dat hoor -- de wou der bi sijn.	 
+  die daer gaen, en kee -- ren "niet.\""
+  Here Ha -- le -- wijn sanc een lie -- de -- kijn;
+  al wie dat hoor -- de wou der bi sijn,
+  al wie dat hoor -- de wou der bi sijn.
 }
 
 organUp = \relative c'' {
-\partial 4*3 
-cis4(\p ais b |
-% 1
-<cis fis,>2 <e gis,>4 << { dis cis b } \\ fis2. >> |
-% 2
-<cis' fis,>2\fermata) r4 cis( ais b | 
-% 3
-<< { cis2 cis4 dis cis b } \\ fis1. >> |
-% 4-
-<fis ais>2.) 
-% 4+..6-
-<< { cis'4( b ais gis4 fis gis\< ais b cis\! dis2.)} 
-\\ {fis,2. dis2.  fis2. fis2.} >> 
-% 6+ .. 8-
-<< {dis'4( e dis cis2\> dis4\!_\markup {\italic { rall.} } cis-- ais-- b-- cis)} \\ 
-{fis,2. fis2. dis <fis cis>2.\fermata} >> 
-% 8+ .. 10-
-<< {b4( gis b dis2. dis4 cis b cis2.)\fermata} \\ 
-{ dis,2.~-"tempo" dis2. ~ dis4 fis2 fis2. } >> 
-% 10+ .. 12-
-<< { cis'4(\p dis cis e2-> e4 dis2 cis4 b2.)} \\ 
-{fis2. gis2. fis2.\> dis2.\!} >> 
-% 12+ .. 14-
-<< {b'4( cis b dis2 dis4 dis cis b dis2.)\fermata} \\ 
-{ gis,2. ~ gis2. gis2. fis2. } >>
-% 14+ .. 16-
-<< {b4( cis b dis2 gis,4 dis' cis b dis2.)\fermata} \\ 
-{ gis,2.-"tempo" ~ gis2. gis2. fis2. } >>
-% 16+ .. 18-
-<< {cis'4( ais b cis2 cis4 dis cis b ais2.)} \\ {s2. fis1. fis2.} >> 
-% 18+ .. 20-
-<< { cis'4( b ais gis4 fis gis\< ais b cis \! dis2.)} \\ { fis,2. dis2.  fis2. fis2.} >>
-% 20+ .. 22-
-<< {dis'4( e dis cis2\> dis4\!_\markup {\italic { rall.} } cis-- ais-- b-- <cis fis,>2.)\fermata} \\ 
-{fis,2. fis2. dis  cis2.} >> 
-% 22+ .. 24-
-<< {b'4( gis b dis2. dis4 cis b cis2.)\fermata} \\ 
-{ dis,2.~-"tempo" dis2. ~ dis4 fis2 fis2. } >> 
-% 24+ .. 26-
-<< { cis'4(\p dis cis e2-> e4 dis2 cis4 b2.)} \\ 
-{fis2. gis2. fis2.\> dis2.\!} >> 
-% 26+ .. 28-
-<< {b'4( cis b dis2 dis4 dis cis b dis2.)\fermata } \\ 
-{ gis,2. ~ gis2. gis2. fis2. } >>
-% 28+ .. 30-
-<< {b4( cis b dis2 gis,4 dis' cis b dis2)\fermata} \\ 
-{ gis,2.-"tempo" ~ gis2. gis2. fis2 } >>
-% 30+ .. 32-
-<< {cis'4( cis ais b cis2 cis4 dis cis b ais2.)} \\ {s1 fis1. fis2.} >> 
-% 32+ .. 34-
-<< { cis'4( b ais gis4 fis gis\< ais b cis \! dis2.->)} \\ { fis,2. dis2.  fis2. fis2.} >>
-% 34+ .. 36
-<< {dis'4( e dis cis2\> dis4\! cis-- ais-- b-- <cis fis,>1.)\fermata} \\ 
-{fis,2.\p fis2. dis cis1.} >>  \bar"|."
+  \partial 4*3
+  cis4(\p ais b |
+  % 1
+  <cis fis,>2 <e gis,>4 << { dis cis b } \\ fis2. >> |
+  % 2
+  <cis' fis,>2\fermata) r4 cis( ais b |
+  % 3
+  << { cis2 cis4 dis cis b } \\ fis1. >> |
+  % 4-
+  <fis ais>2.)
+  % 4+..6-
+  <<
+    { cis'4( b ais gis4 fis gis\< ais b cis\! dis2.)}
+    \\ {fis,2. dis2.  fis2. fis2.}
+  >>
+  % 6+ .. 8-
+  <<
+    {dis'4( e dis cis2\> dis4\!_\markup {\italic { rall.} } cis-- ais-- b-- cis)} \\
+    {fis,2. fis2. dis <fis cis>2.\fermata}
+  >>
+  % 8+ .. 10-
+  <<
+    {b4( gis b dis2. dis4 cis b cis2.)\fermata} \\
+    { dis,2.~-"tempo" dis2. ~ dis4 fis2 fis2. }
+  >>
+  % 10+ .. 12-
+  <<
+    { cis'4(\p dis cis e2-> e4 dis2 cis4 b2.)} \\
+    {fis2. gis2. fis2.\> dis2.\!}
+  >>
+  % 12+ .. 14-
+  <<
+    {b'4( cis b dis2 dis4 dis cis b dis2.)\fermata} \\
+    { gis,2. ~ gis2. gis2. fis2. }
+  >>
+  % 14+ .. 16-
+  <<
+    {b4( cis b dis2 gis,4 dis' cis b dis2.)\fermata} \\
+    { gis,2.-"tempo" ~ gis2. gis2. fis2. }
+  >>
+  % 16+ .. 18-
+  << {cis'4( ais b cis2 cis4 dis cis b ais2.)} \\ {s2. fis1. fis2.} >>
+  % 18+ .. 20-
+  << { cis'4( b ais gis4 fis gis\< ais b cis \! dis2.)} \\ { fis,2. dis2.  fis2. fis2.} >>
+  % 20+ .. 22-
+  <<
+    {dis'4( e dis cis2\> dis4\!_\markup {\italic { rall.} } cis-- ais-- b-- <cis fis,>2.)\fermata} \\
+    {fis,2. fis2. dis  cis2.}
+  >>
+  % 22+ .. 24-
+  <<
+    {b'4( gis b dis2. dis4 cis b cis2.)\fermata} \\
+    { dis,2.~-"tempo" dis2. ~ dis4 fis2 fis2. }
+  >>
+  % 24+ .. 26-
+  <<
+    { cis'4(\p dis cis e2-> e4 dis2 cis4 b2.)} \\
+    {fis2. gis2. fis2.\> dis2.\!}
+  >>
+  % 26+ .. 28-
+  <<
+    {b'4( cis b dis2 dis4 dis cis b dis2.)\fermata } \\
+    { gis,2. ~ gis2. gis2. fis2. }
+  >>
+  % 28+ .. 30-
+  <<
+    {b4( cis b dis2 gis,4 dis' cis b dis2)\fermata} \\
+    { gis,2.-"tempo" ~ gis2. gis2. fis2 }
+  >>
+  % 30+ .. 32-
+  << {cis'4( cis ais b cis2 cis4 dis cis b ais2.)} \\ {s1 fis1. fis2.} >>
+  % 32+ .. 34-
+  << { cis'4( b ais gis4 fis gis\< ais b cis \! dis2.->)} \\ { fis,2. dis2.  fis2. fis2.} >>
+  % 34+ .. 36
+  <<
+    {dis'4( e dis cis2\> dis4\! cis-- ais-- b-- <cis fis,>1.)\fermata} \\
+    {fis,2.\p fis2. dis cis1.}
+  >>  \bar"|."
 }
 
 organDown = \relative c {
-\clef bass
-\partial 4*3 
-r2 r4 |
-% 1
-<fis ais>2( <e b'>4 << { b' cis dis } \\ b2. >> |
-% 2
-<cis fis,>2\fermata) r4 r2 r4 |
-% 3
-<fis, ais>2.( <dis b'>2. |
-% 4
-<fis cis'>2.) <fis ais>2.( |
-% 5
-<gis b>2. <fis cis'>2. |
-% 6
-<b, b'>2.) <b b'>2.( |
-% 7
-<ais' fis>2. <fis b,>2. |
-% 8-
-<fis cis fis,>2.)\fermata 
-% 8+ .. 10-
-<< {<gis ~ fis>2.( gis2 ais4 b cis dis cis2.)\fermata} \\ 
-{s2. fis,1.~ fis2.\fermata} >> 
-% 10+
-<fis ais>2.( |
-% 11
-<e b'>2.-> <fis ais> |
-% 12
-<gis b>2.) <e gis>2.( |
-% 13
-<b b'>2. <e b'>2.^\markup {\italic { rall.} } |
-% 14
-<b b'>2.)\fermata <e gis>2.( |
-% 15
-<b b'>2. <b gis'> |
-% 16
-<b b'>2.) r2. |
-% 17
-<fis' ais>2.( <dis b'>2. |
-% 18
-<fis cis'>2.) 
-<< {ais2.( b cis b->)} \\ { fis2. gis fis b,} >> 
-% 20+
-<b b'>2.( |
-% 21
-<ais' fis>2. <fis b,>2. |
-% 22-
-<fis cis fis,>2.)\fermata 
-% 22+ .. 24-
-<< {gis2.(~  gis2 ais4 b cis dis cis2.)\fermata} \\ 
-{s2. fis,1.~ fis2.\fermata} >>
-% 24+
-<fis ais>2.( |
-% 25
-<e b'>2.-> <fis ais> |
-% 26
-<gis b>2.) <e gis>2.( |
-% 27
-<b b'>2. <e b'>2.^\markup {\italic { rall.} } |
-% 28
-<b b'>2.)\fermata <e gis>2.( |
-% 29
-<b b'>2. <b gis'> |
-% 30
-<b b'>2)\fermata cis'4( cis ais b |
-% 31
-<fis ais>2. <dis b'>2. |
-% 32
-<fis cis'>2.) <fis ais>2.( |
-% 33
-<gis b>2. <fis cis'>2. |
-% 34
-<b, b'>2.)-> <b b'>2.( |
-% 35
-<< {s2 s4^\markup {\italic { rall.} } s2 s4 } \\
-{<ais' fis>2. <fis b,>2.} >> |
-% 36
-<fis cis fis,>1.)\fermata  \bar"|."
+  \clef bass
+  \partial 4*3
+  r2 r4 |
+  % 1
+  <fis ais>2( <e b'>4 << { b' cis dis } \\ b2. >> |
+  % 2
+  <cis fis,>2\fermata) r4 r2 r4 |
+  % 3
+  <fis, ais>2.( <dis b'>2. |
+  % 4
+  <fis cis'>2.) <fis ais>2.( |
+  % 5
+  <gis b>2. <fis cis'>2. |
+  % 6
+  <b, b'>2.) <b b'>2.( |
+  % 7
+  <ais' fis>2. <fis b,>2. |
+  % 8-
+  <fis cis fis,>2.)\fermata
+  % 8+ .. 10-
+  <<
+    {<gis ~ fis>2.( gis2 ais4 b cis dis cis2.)\fermata} \\
+    {s2. fis,1.~ fis2.\fermata}
+  >>
+  % 10+
+  <fis ais>2.( |
+  % 11
+  <e b'>2.-> <fis ais> |
+  % 12
+  <gis b>2.) <e gis>2.( |
+  % 13
+  <b b'>2. <e b'>2.^\markup {\italic { rall.} } |
+  % 14
+  <b b'>2.)\fermata <e gis>2.( |
+  % 15
+  <b b'>2. <b gis'> |
+  % 16
+  <b b'>2.) r2. |
+  % 17
+  <fis' ais>2.( <dis b'>2. |
+  % 18
+  <fis cis'>2.)
+  << {ais2.( b cis b->)} \\ { fis2. gis fis b,} >>
+  % 20+
+  <b b'>2.( |
+  % 21
+  <ais' fis>2. <fis b,>2. |
+  % 22-
+  <fis cis fis,>2.)\fermata
+  % 22+ .. 24-
+  <<
+    {gis2.(~  gis2 ais4 b cis dis cis2.)\fermata} \\
+    {s2. fis,1.~ fis2.\fermata}
+  >>
+  % 24+
+  <fis ais>2.( |
+  % 25
+  <e b'>2.-> <fis ais> |
+  % 26
+  <gis b>2.) <e gis>2.( |
+  % 27
+  <b b'>2. <e b'>2.^\markup {\italic { rall.} } |
+  % 28
+  <b b'>2.)\fermata <e gis>2.( |
+  % 29
+  <b b'>2. <b gis'> |
+  % 30
+  <b b'>2)\fermata cis'4( cis ais b |
+  % 31
+  <fis ais>2. <dis b'>2. |
+  % 32
+  <fis cis'>2.) <fis ais>2.( |
+  % 33
+  <gis b>2. <fis cis'>2. |
+  % 34
+  <b, b'>2.)-> <b b'>2.( |
+  % 35
+  <<
+    {s2 s4^\markup {\italic { rall.} } s2 s4 } \\
+    {<ais' fis>2. <fis b,>2.}
+  >> |
+  % 36
+  <fis cis fis,>1.)\fermata  \bar"|."
 }
 
 \score {
-	<<
-		\new ChoirStaff {
-			<<
-			\new Staff = sopStaff { 
-			    \set Staff.instrumentName = "Sopraan" 
-			    \set Staff.midiInstrument = "voice oohs"
-			    \new Voice = sopVoice { 
-				\global 
-				\autoBeamOff \dynamicUp
-				\sop
-			    } 
-			}
-			\new Lyrics \lyricsto sopVoice \tekst
-			
-			\new Staff = altStaff { 
-			    \set Staff.instrumentName = "Alt"
-			    \set Staff.midiInstrument = "voice oohs"
-			    \new Voice = altVoice { 
-				\global
-				\autoBeamOff \dynamicUp
-				\alt
-			    } 
-			}
-			\new Lyrics \lyricsto altVoice \tekst
-		
-			\new Staff = tenorStaff { 
-			    \set Staff.instrumentName = "Tenor"
-			    \set Staff.midiInstrument = "voice oohs"
-			    \new Voice = tenorVoice { 
-				\global 
-        			\autoBeamOff \dynamicUp
-				\tenor
-			    } 
-			}
-			\new Lyrics \lyricsto tenorVoice \tekst
-		
-			\new Staff = bassStaff { 
-			    \set Staff.instrumentName = "Bas"
-			    \set Staff.midiInstrument = "voice oohs"
-			    \new Voice = basVoice { 
-				\global 
-        			\autoBeamOff \dynamicUp
-				\bas
-			    } 
-			}
-			\new Lyrics \lyricsto basVoice \tekst
-		
-			>>
-		}
-			\new PianoStaff <<
-		        \set PianoStaff.midiInstrument = "reed organ"
-		        \set PianoStaff.instrumentName = "Harmonium"
-		        \new Staff = "up" {
-			  \global
-		          \organUp
-		        }
-		        \new Staff = "down" {
-			  \global
-		          \organDown
-		        }
-			>>
-	>>
-    
+  <<
+    \new ChoirStaff {
+      <<
+        \new Staff = sopStaff {
+          \set Staff.instrumentName = "Sopraan"
+          \set Staff.midiInstrument = "voice oohs"
+          \new Voice = sopVoice {
+            \global
+            \autoBeamOff \dynamicUp
+            \sop
+          }
+        }
+        \new Lyrics \lyricsto sopVoice \tekst
+
+        \new Staff = altStaff {
+          \set Staff.instrumentName = "Alt"
+          \set Staff.midiInstrument = "voice oohs"
+          \new Voice = altVoice {
+            \global
+            \autoBeamOff \dynamicUp
+            \alt
+          }
+        }
+        \new Lyrics \lyricsto altVoice \tekst
+
+        \new Staff = tenorStaff {
+          \set Staff.instrumentName = "Tenor"
+          \set Staff.midiInstrument = "voice oohs"
+          \new Voice = tenorVoice {
+            \global
+            \autoBeamOff \dynamicUp
+            \tenor
+          }
+        }
+        \new Lyrics \lyricsto tenorVoice \tekst
+
+        \new Staff = bassStaff {
+          \set Staff.instrumentName = "Bas"
+          \set Staff.midiInstrument = "voice oohs"
+          \new Voice = basVoice {
+            \global
+            \autoBeamOff \dynamicUp
+            \bas
+          }
+        }
+        \new Lyrics \lyricsto basVoice \tekst
+
+      >>
+    }
+    \new PianoStaff <<
+      \set PianoStaff.midiInstrument = "reed organ"
+      \set PianoStaff.instrumentName = "Harmonium"
+      \new Staff = "up" {
+        \global
+        \organUp
+      }
+      \new Staff = "down" {
+        \global
+        \organDown
+      }
+    >>
+  >>
+
   \layout {
     \context {
       \RemoveEmptyStaffContext
@@ -574,7 +604,7 @@ r2 r4 |
   \midi {
     \context {
       \Score
-          tempoWholesPerMinute = #(ly:make-moment 145 4)
+      tempoWholesPerMinute = #(ly:make-moment 145 4)
     }
   }
 }
