@@ -82,11 +82,7 @@ oddFooterMarkup = \markup {
     }
     \fill-line {
       % put tagline only on last page
-      \on-the-fly #(lambda (layout props arg)
-                     (if (chain-assoc-get 'page:last?  props #f)
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fromproperty #'header:tagline
+      \if \on-last-page \fromproperty #'header:tagline
     }
   }
 }
@@ -104,11 +100,7 @@ evenFooterMarkup = \markup {
     }
     \fill-line {
       % put tagline only on last page
-      \on-the-fly #(lambda (layout props arg)
-                     (if (chain-assoc-get 'page:last?  props #f)
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fromproperty #'header:tagline
+      \if \on-last-page \fromproperty #'header:tagline
     }
   }
 }
