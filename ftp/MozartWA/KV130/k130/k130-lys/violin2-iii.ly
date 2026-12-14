@@ -58,7 +58,7 @@ violinIIThirdMov =  \relative c' {
     | r d'\p d
     | r c c
     | r d d
-    | es8( d) es(\deprecatedcresc d) es( d)
+    | es8( d) es( <>\cresc d) es( d)
     | e!4\f c b\trill
     | c2
   }
