@@ -34,7 +34,6 @@ lowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.0)
 
 LowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.5)
 
-cresc = #'(italic "cresc.")
 decresc = #'(italic "decresc.")
 staccato = #'(italic "staccato")
 legato = #'(italic "legato")
@@ -130,7 +129,6 @@ parentShift = \once \override TextScript.extra-offset = #'(-1.0 . 0.0)
 
 ParentShift = \once \override TextScript.extra-offset = #'(-1.5 . 0.0)
 
-cresc = \markup { \large { \italic cresc. } }
 decresc = \markup { \large { \italic decresc. } }
 
 % General markings and annotations for each movement
