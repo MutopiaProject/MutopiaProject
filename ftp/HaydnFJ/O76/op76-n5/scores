@@ -1,0 +1,6 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+5/score.ly score
+5/violin1.ly violin1
+5/violin2.ly violin2
+5/viola.ly viola
+5/violoncello.ly violoncello

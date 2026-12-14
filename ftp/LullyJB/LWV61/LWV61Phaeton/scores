@@ -1,0 +1,10 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+Lully/Opera/LWV61Phaeton/main.ly LWV61Phaeton -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-dessus1 -dpart=dessus1 -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-dessus2 -dpart=dessus2 -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-haute-contre -dpart=haute-contre -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-taille -dpart=taille -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-quinte -dpart=quinte -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-basse -dpart=basse -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part.ly LWV61Phaeton-voix -dpart=voix -dinclude-settings=LWV61Phaeton-header.ly
+Lully/Opera/LWV61Phaeton/part-bc.ly LWV61Phaeton-basse-continue -dpart=basse-continue -dinclude-settings=LWV61Phaeton-header.ly

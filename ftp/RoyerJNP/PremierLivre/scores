@@ -1,0 +1,2 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+PancraceRoyer/PremierLivre/main.ly PremierLivre -dinclude-settings=PremierLivre-header.ly

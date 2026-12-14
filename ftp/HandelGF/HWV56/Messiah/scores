@@ -1,0 +1,15 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+Haendel/Oratorio/Messiah/main.ly Messiah -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-violino1 -dpart=violino1 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-violino2 -dpart=violino2 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-violino3 -dpart=violino3 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-viola -dpart=viola -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-oboe1 -dpart=oboe1 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-oboe2 -dpart=oboe2 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part.ly Messiah-bassi -dpart=bassi -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-tromba.ly Messiah-tromba1 -dpart=tromba1 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-tromba.ly Messiah-tromba2 -dpart=tromba2 -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-tympani.ly Messiah-tympani -dpart=tympani -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-vocal.ly Messiah-vocal -dpart=vocal -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-keyboard.ly Messiah-keyboard -dpart=keyboard -dinclude-settings=Messiah-header.ly
+Haendel/Oratorio/Messiah/part-vocal-keyboard.ly Messiah-vocal-keyboard -dpart=vocal-keyboard -dinclude-settings=Messiah-header.ly

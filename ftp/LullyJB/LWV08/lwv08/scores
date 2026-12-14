@@ -1,0 +1,2 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+lully/lwv08.ly lwv08 -drelative-includes=#f -dinclude-settings=lully/lwv08-header.ly

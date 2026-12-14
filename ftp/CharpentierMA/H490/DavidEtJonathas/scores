@@ -1,0 +1,9 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+Charpentier/Opera/DavidEtJonathas/main.ly DavidEtJonathas -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-dessus1 -dpart=dessus1 -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-dessus2 -dpart=dessus2 -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-haute-contre -dpart=haute-contre -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-taille -dpart=taille -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-basse -dpart=basse -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part.ly DavidEtJonathas-voix -dpart=voix -dinclude-settings=DavidEtJonathas-header.ly
+Charpentier/Opera/DavidEtJonathas/part-bc.ly DavidEtJonathas-basse-continue -dpart=basse-continue -dinclude-settings=DavidEtJonathas-header.ly
