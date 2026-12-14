@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 % Antonín Dvořák
 \include "header.ily"
 
@@ -68,8 +68,8 @@
 
 \paper {
   #(layout-set-staff-size 19)
-  system-system-spacing #'basic-distance = #18
-  score-markup-spacing #'basic-distance = #20
+  system-system-spacing.basic-distance = #18
+  score-markup-spacing.basic-distance = #20
 }
 #(define output-suffix "Flute1")
 #(define output-count 0)

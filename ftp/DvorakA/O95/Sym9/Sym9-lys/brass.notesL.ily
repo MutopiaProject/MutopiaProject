@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 % The fermatas seven measures after mark 5
 % This goes in parallel << >> with the music starting at mark 5
 fermataSection = {
@@ -8,9 +8,9 @@ fermataSection = {
 hornImL = \relative c'' {
   \transposition e
   \removeWithTag #'score \inE
-  \partcombineApart
+  \partCombineApart
   g2\ppp fs | g a |
-  a\< a | a1\f\>~ | a8\! \partcombineAutomatic r r4 r2
+  a\< a | a1\f\>~ | a8\! \partCombineAutomatic r r4 r2
   R1*15
   \barNumberCheck#OnemL
   <<
@@ -21,8 +21,8 @@ hornImL = \relative c'' {
       \transposedCueDuring "flute1mL" #UP gs s1
     } R1*2
   >>
-  \partcombineApart r2 cs2\p\< | d\fz\< b | e->\ff e~ |
-  e\>~ e8\pp \partcombineUnisono r r4 | \partcombineAutomatic
+  \partCombineApart r2 cs2\p\< | d\fz\< b | e->\ff e~ |
+  e\>~ e8\pp \partCombineUnisono r r4 | \partCombineAutomatic
   R1*7 R2
   R1*6 |
   \trCueWhile "violin1mL" "violins" #UP gs' R1
@@ -81,15 +81,15 @@ hornIImL = \relative c' {
   a8.(\p\< cs16 cs4) a8( e cs4)\!|
   a'8.( cs16 cs4) a8( e cs4)|
   a'8.( cs16 cs4)\> a8.( cs16 cs4)\! |
-  \tag#'score \once\override NoteColumn #'ignore-collision = ##t
-  a4 \partcombineApartOnce r4 r2
+  \tag#'score \once\override NoteColumn.ignore-collision = ##t
+  a4 \once \partCombineApart r4 r2
   \barNumberCheck#TwomL
   R1*18 R1*26
   \barNumberCheck#FourmL
   R1*5
   \cueWhile "trumpet1mL" "trumpet" #UP R1
   s1*0^\markup\italic"senza sordini"
-  f'2.\ff f8. f16 |d c8. f2.\ff | \partcombineSoloI
+  f'2.\ff f8. f16 |d c8. f2.\ff | \partCombineSoloI
   R1*3 %\stopStaff
   R1*19 R1*6 R1*2 \partPageBreak
 }
@@ -107,8 +107,8 @@ hornIIImL = \relative c'' {
   \barNumberCheck#OnemL
   a1\pp~ |
   a8 r r4 r2 |
-  R1*2 \partcombineApart
-  a2->\ff cs~ | cs\>~ cs8\pp \partcombineUnisono r r4 | \partcombineAutomatic
+  R1*2 \partCombineApart
+  a2->\ff cs~ | cs\>~ cs8\pp \partCombineUnisono r r4 | \partCombineAutomatic
   R1*7 -\tag #'part ^\markup\large{\italic"muta in" "C"}
   \tag #'score \set Staff.shortInstrumentName
   = \markup\center-column {"H34" "(C)"}
@@ -294,8 +294,8 @@ tromboneImL = \relative c' {
   >>
   R1*8
   \cueWhile "violin1mL" "violin" #UP R1*2
-  \partcombineChords df2\pp d | df d\< | \partcombineApart df ef |
-  \partcombineChords f1->\f\> s1*0\p
+  \partCombineChords df2\pp d | df d\< | \partCombineApart df ef |
+  \partCombineChords f1->\f\> s1*0\p
   R1*2 |
   R1*2
 }
@@ -354,7 +354,7 @@ bassTrombonemL = \relative c {
       { s2 s2^\markup\tiny"flute 15ma" }
       \transposedCueDuring "flute1mL" #UP c,
       {s1*3 s2}
-    } {R1*4 \partcombineSoloIOnce r2}
+    } {R1*4 \once \partCombineSoloI r2}
   >>
   \tag#'part s1*0^\markup\huge"Bass Trombone"
   df'2\ff~ | df\>~ df8\p r r4 |

@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 % Antonín Dvořák
 \include "header.ily"
 
@@ -65,8 +65,8 @@
 \addQuote "bassoonmF" \keepWithTag#'quote << \bassoonImF \bassoonIImF >>
 
 \paper {
-  system-system-spacing #'basic-distance = #18
-  score-markup-spacing #'basic-distance = #20
+  system-system-spacing.basic-distance = #18
+  score-markup-spacing.basic-distance = #20
 }
 #(define output-suffix "Horn1")
 #(define output-count 0)

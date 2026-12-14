@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 violinImS = \relative c''' {
   \key e\minor
@@ -40,7 +40,7 @@ violinImS = \relative c''' {
   r fs-.\ub a-. |
   g8 fs e4 e8 b |
   \barNumberCheck#OnemS
-  \override PercentRepeatCounter #'direction = #DOWN
+  \override PercentRepeatCounter.direction = #DOWN
   <<
     s2.\ff
     \repeat unfold 7 e2.:16
@@ -136,9 +136,9 @@ violinImS = \relative c''' {
   a2.*5/6\startTrillSpan\> s8\stopTrillSpan
   g8\((\pp e' g,) r fs\) r |
   g2.*5/6\startTrillSpan s8\stopTrillSpan R2.*8
-  \times2/3{ b8\((\ub\p g' b, } g') r fs\) r |
+  \tuplet3/2{ b8\((\ub\p g' b, } g') r fs\) r |
   e2.*5/6\startTrillSpan s8\stopTrillSpan
-  \times2/3{ b8\((\ub g' b, } g') r fs\) r |
+  \tuplet3/2{ b8\((\ub g' b, } g') r fs\) r |
   e2.*5/6\startTrillSpan s8\stopTrillSpan
   \acciaccatura b8 b'2.(~b2.~b2 b,4)
   b2~\startTrillSpan\pp^\markup\sharp b8\stopTrillSpan r R2.
@@ -147,7 +147,7 @@ violinImS = \relative c''' {
   f2~\startTrillSpan f8\stopTrillSpan r R2.
   <<
     {s2.\pp s s s s s s s s\< s s s s s s\fz }
-    \repeat unfold 16 { \times2/3{ g8( a g }\times2/3{ a g a } g) r }
+    \repeat unfold 16 { \tuplet3/2{ g8( a g }\tuplet3/2{ a g a } g) r }
     \repeat percent 16 s2.
   >>
   \barNumberCheck#SixmS
@@ -161,7 +161,7 @@ violinImS = \relative c''' {
   as8 as b4 c8 c |
   cs4\f\< d8 d ds4 s2.*0\!
   s2.%coda
-  \override PercentRepeatCounter #'direction = #UP
+  \override PercentRepeatCounter.direction = #UP
   <<
     {s2.\ff s\> s\p\> s s\pp }
     \repeat unfold 12 e,,2.:16
@@ -352,36 +352,36 @@ violinIImS = \relative c'' {
       a2-\tag#'score ^\div a8 s | g2 g8 s | a2 a8 s | g2 g8 s |
     }
   >>
-  \times2/3{ b8\((\pp g' b, } g') r fs\) r |
+  \tuplet3/2{ b8\((\pp g' b, } g') r fs\) r |
   e2.*5/6\startTrillSpan s8\stopTrillSpan
-  \times2/3{ b8\((g' b, } g') r fs\) r |
+  \tuplet3/2{ b8\((g' b, } g') r fs\) r |
   e2\pp\startTrillSpan ~e8 \stopTrillSpan r8 R2.
   b2\startTrillSpan ~b8 \stopTrillSpan r8 R2.
   d2\startTrillSpan ~d8 \stopTrillSpan r8 R2.
   d2\startTrillSpan ~d8 \stopTrillSpan r8 R2.
-  \override PercentRepeatCounter #'padding = #1.8
+  \override PercentRepeatCounter.padding = #1.8
   <<
     {s2.\pp s s s s s s s s\< s s s s s s\fz }
     {
-      \repeat unfold 5 { \times2/3{ e8( c e }\times2/3{ c e c } e) r }
-      \times2/3{ f8( b, f' }\times2/3{ b, f' b, } f') r
-      \repeat unfold 6 { \times2/3{ e8( c e }\times2/3{ c e c } e) r }
-      \times2/3{ e8( b e }\times2/3{ b e b } e) r
-      \times2/3{ f8( b, f' }\times2/3{ b, f' b, } f') r
-      \repeat unfold 2 { \times2/3{ e8( c e }\times2/3{ c e c } e) r }
+      \repeat unfold 5 { \tuplet3/2{ e8( c e }\tuplet3/2{ c e c } e) r }
+      \tuplet3/2{ f8( b, f' }\tuplet3/2{ b, f' b, } f') r
+      \repeat unfold 6 { \tuplet3/2{ e8( c e }\tuplet3/2{ c e c } e) r }
+      \tuplet3/2{ e8( b e }\tuplet3/2{ b e b } e) r
+      \tuplet3/2{ f8( b, f' }\tuplet3/2{ b, f' b, } f') r
+      \repeat unfold 2 { \tuplet3/2{ e8( c e }\tuplet3/2{ c e c } e) r }
     } \tag#'part {
       \repeat percent 5 s2.
       s2.
       \repeat percent 6 s2.
     }
   >>
-  \revert PercentRepeatCounter #'padding
+  \revert PercentRepeatCounter.padding
   \barNumberCheck#SixmS
-  s2.*0\pp \repeat unfold 6 \times2/3 g,4.:8 |
-  \repeat unfold 6 \times2/3 af4.:8 |
-  s2.*0\< \repeat unfold 6 \times2/3 <b ds,>4.:8 |
-  \repeat unfold 5 \times2/3 <ds fs,>4.:8 \times2/3 <fs a,>4.:8 |
-  s2*0\f\< \repeat unfold 3 \times2/3 <fs a,>4.:8
+  s2.*0\pp \repeat unfold 6 \tuplet3/2 g,4.:8 |
+  \repeat unfold 6 \tuplet3/2 af4.:8 |
+  s2.*0\< \repeat unfold 6 \tuplet3/2 <b ds,>4.:8 |
+  \repeat unfold 5 \tuplet3/2 <ds fs,>4.:8 \tuplet3/2 <fs a,>4.:8 |
+  s2*0\f\< \repeat unfold 3 \tuplet3/2 <fs a,>4.:8
   s2.*0\!
   s2.%coda
   <<
@@ -532,8 +532,8 @@ violamS = \relative c' {
   \barNumberCheck#FivemS
   \trCueWhile "violin2mS" "violin II 8va" #UP c R2.*4
   \trCueWhile "violin2mS" "" #DOWN c R2.*4
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \times2/3 {
+  \tupletSpan 4
+  \tuplet3/2 {
     g4.:8 a:8 b:8 c:8 c,:8 c':8 | a:8 d,:8 fs:8 g:8 g,:8 g':8 |
     c,:8 d:8 e:8 f:8 f,:8 f':8| ds:8 b:8 ds:8 e:8 b:8 e,:8 |
   }
@@ -562,11 +562,11 @@ violamS = \relative c' {
   c8\fz c g' g e e |
   c8 c g g e c |
   \barNumberCheck#SixmS
-  s2.*0\pp \repeat unfold 6 \times2/3 <c ef>4.:8 |
-  \repeat unfold 6 \times2/3 <cf ef>4.:8 |
-  s2.*0\< \repeat unfold 6 \times2/3 <b ds>4.:8 |
-  \repeat unfold 5 \times2/3 <ds fs>4.:8 \times2/3 <fs a>4.:8 |
-  s2.*0\f\< \repeat unfold 3 \times2/3 <fs a>4.:8 s2.*0\!
+  s2.*0\pp \repeat unfold 6 \tuplet3/2 <c ef>4.:8 |
+  \repeat unfold 6 \tuplet3/2 <cf ef>4.:8 |
+  s2.*0\< \repeat unfold 6 \tuplet3/2 <b ds>4.:8 |
+  \repeat unfold 5 \tuplet3/2 <ds fs>4.:8 \tuplet3/2 <fs a>4.:8 |
+  s2.*0\f\< \repeat unfold 3 \tuplet3/2 <fs a>4.:8 s2.*0\!
   s2.%coda
   <<
     {s2.\ff s\> s\p\> s s\pp }
@@ -584,25 +584,25 @@ violamS = \relative c' {
   a'2.:16 cs:16
   \clef treble fs:16\f\< a:16 a:16\fff a:16 a:16 a:16 |
   gs8 r \clef alto
-  \unset tupletSpannerDuration
-  \times2/3{ gs,,8( b gs } \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tupletSpan \default
+  \tuplet3/2{ gs,,8( b gs } \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   s2.*0\>
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   s2.*0\p
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
   s2.*0\>
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   <e g>2.:16\p
   <e g>2.:16\>
   <e g>2.:16
   <e g>2.:16
   \repeat unfold 12 <e g>8 |
-  \times6/5{ <e g>8(\ppp\ub <e g> <e g> <e g> <e g>) } |
-  \times3/4{ <e g>4( <e g> <e g> <e g>) } |
+  \tuplet5/6{ <e g>8(\ppp\ub <e g> <e g> <e g> <e g>) } |
+  \tuplet4/3{ <e g>4( <e g> <e g> <e g>) } |
   <e g>4(-. <e g>-. <e g>)-. |
   <e g>4 r r R2.
   <g e' b'>4\ff r r\partPageBreak
@@ -674,7 +674,7 @@ cellomS = \relative c' {
   a8 a16 r r4 cs8 cs16 r |
   e8\fp e16 r r4 gs8\pp gs16 r |
   e8 e16 r r4 e8 e16 r |
-  gs8(\p b b2~ | b) \times2/3{ cs8(\< b fs } |
+  gs8(\p b b2~ | b) \tuplet3/2{ cs8(\< b fs } |
   e2 fs4) |
   gs8( b b2~ | b8)\mf e( ds cs b4~ | b8) gs( fs gs b\> gs |
   fs gs e2)
@@ -721,8 +721,8 @@ cellomS = \relative c' {
   a4-. d,-. fs-. g-. g,-. g'-. |
   a,4-.\p r c-. | d-.\> d'-. d,-. |
   e4-.\pp r b-. | e-. e'-. e,-. |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \times2/3 {
+  \tupletSpan 4
+  \tuplet3/2 {
     g4.:8 a:8 b:8 c:8 c,:8 c':8 | a:8 d,:8 fs:8 g:8 g,:8 g':8 |
     c,:8 d:8 e:8 f:8 f,:8 f':8| ds:8 b:8 ds:8 e:8 b:8 e,:8 |
   }
@@ -772,18 +772,18 @@ cellomS = \relative c' {
   >>
   f2.:16\fff f:16 f:16 f:16 |
   e8 r
-  \unset tupletSpannerDuration
-  \times2/3{ gs8( b gs } \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tupletSpan \default
+  \tuplet3/2{ gs8( b gs } \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   s2.*0\>
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   s2.*0\p
-  \times4/6\repeat tremolo 3 {b8( gs} \times2/3{ b gs b } |
+  \tuplet6/4\repeat tremolo 3 {b8( gs} \tuplet3/2{ b gs b } |
   s2.*0\>
-  \times4/6\repeat tremolo 3 {gs8 b} \times2/3{ gs b gs) } |
+  \tuplet6/4\repeat tremolo 3 {gs8 b} \tuplet3/2{ gs b gs) } |
   e4\! r r R2.
   r4 b''8\p b b4 | e,4 r r R2.*7
   <e, b' g'>4\ff r r \partPageBreak
@@ -796,7 +796,7 @@ bassmS = \relative c {
   b4 r r R2.
   e8\f\db e e2 |
   b8\fz\db b b2~ | b2.
-  \override PercentRepeatCounter #'padding = #1.5
+  \override PercentRepeatCounter.padding = #1.5
   <<
     {s2.\fz\>\db s\p s\> s\pp s\> s\ppp}
     { \repeat unfold 12 b2.~ b2. }
