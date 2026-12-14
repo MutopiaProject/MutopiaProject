@@ -9,7 +9,7 @@
 #   NAME.mid                    MIDI, or NAME-mids.zip when there are several
 #   NAME.ly                     source, or NAME-lys.zip with every file of
 #                               the piece when it has more than one
-#   NAME-preview.png            first system of the first score, or
+#   NAME-preview.png            first system of the first printed score, or
 #   NAME-preview.svg            the preview.png or preview.svg of the piece
 #
 # NAME is the last component of PIECE.  PostScript is no longer published.
@@ -245,7 +245,10 @@ headers=(--evaluate="$header_text")
 for field in "${fields[@]}"; do headers+=(--header="$field"); done
 for field in "${mutopia_fields[@]}"; do headers+=(--header="mutopia${field,,}"); done
 
+# First score that LilyPond writes a PDF of, or else the first score,
+# which gives the preview and the header fields
 first=
+earliest=
 if [[ $status == ok ]]; then
   for score in "${scores[@]}"; do
     IFS=$'\t' read -r root file output key options <<<"$score"
@@ -262,7 +265,6 @@ if [[ $status == ok ]]; then
       seed=$(printf '%s %s %s\n' "$piece" "$key" "$paper" | cksum | cut --delimiter=' ' --fields=1)
       opts=(--loglevel=WARNING -dno-point-and-click -drandom-seed="$seed" -dpaper-size="$paper")
       if [[ $paper == a4 && -z $first ]]; then
-        # Preview and header fields from the first score only
         opts+=(-dpreview "${headers[@]}")
       fi
       tag=${paper/letter/let}
@@ -275,8 +277,10 @@ if [[ $status == ok ]]; then
         break 2
       fi
     done
-    first=${first:-$output}
+    [[ -n $first || ! -f $work/a4/$output.pdf ]] || first=$output
+    earliest=${earliest:-$output}
   done
+  first=${first:-$earliest}
 fi
 
 files=()
@@ -316,7 +320,7 @@ if [[ $status == ok ]]; then
   fi
 fi
 
-# Header field of the first entry as LilyPond wrote it, or nothing
+# Header field of the first score as LilyPond wrote it, or nothing
 header() {
   local file=$work/a4/$first.$1
   [[ -n $first && -f $file ]] && cat -- "$file"
