@@ -1,0 +1,65 @@
+@node Building
+@chapter Building the archive and the website
+
+The @file{Makefile} at the root engraves every piece and builds the
+website into @file{dist/}, which is deployed as static files.  It needs
+LilyPond, jq, taplo, zip, Haunt, and Pagefind on the @env{PATH}, which
+the shell of the flake provides (@pxref{Shell}):
+
+@example
+nix develop --command make --jobs="$(nproc)"
+@end example
+
+@samp{nix build} runs the same Makefile in the Nix sandbox and installs
+the website into @file{result/}.  It engraves every piece each time,
+where make reuses the pieces of earlier builds.
+
+@menu
+* Pieces::                      Engraving the pieces.
+* Website::                     Building the website.
+* Deployment::                  How GitHub Actions deploys the website.
+@end menu
+
+@node Pieces
+@section Pieces
+
+@samp{make pieces} engraves the pieces under @file{ftp/} into
+@file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source,
+and a preview of each.  A piece that declares an older LilyPond version
+is converted with @command{convert-ly} in a scratch copy, and the files
+in @file{ftp/} stay as they are.  make engraves a piece again only when
+its files, LilyPond, or the engraving script change, whatever the
+modification times of the files.
+
+@code{PIECES_UNDER} limits a build to the pieces under a directory.  To
+engrave one piece and fail if LilyPond fails on it:
+
+@example
+nix develop --command make PIECES_UNDER=ftp/BachJS/BWV776/bach-invention-05 check-pieces
+@end example
+
+Each directory directly under @file{ftp/} is the key of a composer in
+@file{datafiles/composers.toml}, which gives the name and the dates that
+the website shows.  @samp{make check} lists the pieces that did not
+engrave, with their logs in @file{build/logs/}, the pieces whose scores
+lack characters, and the composers that have no entry in
+@file{datafiles/composers.toml}.
+
+@node Website
+@section Website
+
+@samp{make site} builds the website from the metadata of the pieces and
+the data files in @file{datafiles/} with
+@uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
+for search with @uref{https://pagefind.app/, Pagefind}.
+@samp{make serve} serves @file{dist/} on @url{http://localhost:8000},
+and @samp{make install prefix=@var{dir}} copies it into @var{dir}.
+@samp{make help} lists the targets and variables.
+
+@node Deployment
+@section Deployment
+
+On every push to master, GitHub Actions splits the pieces over 16 jobs
+that each run @samp{make pack} and cache their output.  One more job
+runs @samp{make unpack} and @samp{make site} on the outputs of all of
+them and deploys @file{dist/} to GitHub Pages.

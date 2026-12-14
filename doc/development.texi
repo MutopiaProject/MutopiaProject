@@ -1,0 +1,62 @@
+@node Development
+@chapter Development environment
+
+The @uref{https://nixos.org/, Nix} flake at the root of the repository
+sets up an environment for working on the archive.  You do not need it
+to contribute: any installation of LilyPond is enough.
+
+@menu
+* Shell::                       LilyPond and the other programs of the flake.
+* Formatting::                  What @command{nix fmt} does.
+* Checks::                      What @command{nix flake check} tests.
+* Manual::                      How to build this manual.
+@end menu
+
+@node Shell
+@section Shell
+
+@samp{nix develop} enters a shell with LilyPond, its tools such as
+@command{convert-ly}, and the programs that the build needs.  With
+@uref{https://direnv.net/, direnv}, @samp{direnv allow} loads the shell
+whenever you enter the repository.
+
+The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that
+the official LilyPond binaries bundle.  DejaVu draws the characters that
+TeX Gyre lacks, such as Cyrillic and music signs in text.  LilyPond in
+the shell ignores the fonts of the host, so a score engraves the same on
+every machine.
+
+@node Formatting
+@section Formatting
+
+@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, and
+LilyPond files.  For the LilyPond files it runs @samp{ly reformat} from
+@uref{https://github.com/frescobaldi/python-ly, python-ly}, the library
+behind Frescobaldi, which reindents a file, breaks lines at braces, and
+removes trailing whitespace without changing the music.  sed then gives
+each LilyPond file LF line endings, no blank lines at the end, and a
+final newline.  The shell provides the @command{ly} command too.
+
+Git checks out the formatted files with LF line endings on every system,
+as @file{.gitattributes} sets.
+
+@node Checks
+@section Checks
+
+@samp{nix flake check} fails if a file is not formatted or if ShellCheck
+finds a problem in a shell script.  It also engraves a short score to
+check that LilyPond finds its fonts, tests @command{lint-commits}, builds
+this manual, and builds five pieces and the website around them.  GitHub
+Actions runs it on GNU/Linux and macOS for each pull request and each
+push to master.
+
+GitHub Actions also runs @command{lint-commits} on the commits of each
+pull request, as described in @ref{Commit messages}.
+
+@node Manual
+@section Manual
+
+This manual is written in Texinfo, in @file{doc/}.
+@samp{nix build .#manual} builds it as Info and HTML into
+@file{result/}, and @samp{info result/share/info/mutopia.info} reads it.
+The shell provides @command{makeinfo} and @command{info} too.

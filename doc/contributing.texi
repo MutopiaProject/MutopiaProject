@@ -4,7 +4,8 @@
 The @uref{https://github.com/MutopiaProject/MutopiaProject/wiki, wiki}
 describes how to contribute through GitHub.  The
 @uref{http://www.mutopiaproject.org/contribute.html, contribution page}
-on the website describes how to submit music by email.
+on the website describes how to submit music by email.  To engrave a
+piece the way the website does, see @ref{Pieces}.
 
 @menu
 * Commit messages::             The format of commit messages.
@@ -16,6 +17,12 @@ on the website describes how to submit music by email.
 
 Write the subject line as @samp{@var{area}: @var{description}}, as in
 the Linux kernel and Nixpkgs.  Keep the subject to about 72 characters.
+
+GitHub Actions runs @command{lint-commits} on each pull request.  It
+checks that every subject has the form @samp{@var{area}: @var{description}}
+and that no commit is a merge or a fixup.  @samp{lint-commits origin/master},
+in the shell of @command{nix develop} (@pxref{Shell}), runs the same check
+on a local branch.
 
 @subsection Area
 

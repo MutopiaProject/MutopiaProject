@@ -23,8 +23,12 @@ tooling that engraves the archive and builds the website.
 
 @menu
 * Contributing::                Submitting music and writing commits.
+* Development::                 The Nix flake, formatting, and checks.
+* Building::                    Engraving the pieces and building the website.
 @end menu
 
 @include contributing.texi
+@include development.texi
+@include building.texi
 
 @bye
