@@ -4,6 +4,9 @@
 #
 #   nix develop --command make --jobs="$(nproc)"
 #
+# The package of the flake runs this Makefile too, so "nix build" gives the
+# same website in result/.
+#
 # Each part of the repository keeps its rules in a makefile of its own,
 # which this one includes, so that make sees one dependency graph:
 #
@@ -33,6 +36,8 @@ SITE_PATH ?= /
 FTP_URL ?= $(SITE_PATH)ftp
 # Engrave only every Nth piece starting with the Kth, as K/N
 SHARD ?= 1/1
+# Directory that "make install" copies $(DIST) into, below DESTDIR
+prefix ?=
 
 # Version of the LilyPond on the PATH, which the stamps of the pieces and
 # the catalog record
@@ -44,11 +49,26 @@ $(error LilyPond is not on the PATH; run make in the shell of nix develop)
 endif
 export LILYPOND_VERSION
 
+# Checked before anything is built
+ifneq ($(filter install,$(MAKECMDGOALS)),)
+ifeq ($(strip $(prefix)),)
+$(error make install needs prefix, the directory to install the website into)
+endif
+endif
+
 include ftp/ftp.mk
 include site/site.mk
 
 .PHONY: all
 all: site ## Engrave every piece and build the website into $(DIST)
+
+.PHONY: check
+check: check-pieces ## Fail if the build has a problem, such as a failed piece
+
+.PHONY: install
+install: all ## Copy $(DIST) into $(DESTDIR)$(prefix)
+	mkdir -p -- '$(DESTDIR)$(prefix)'
+	cp -r -- $(DIST)/. '$(DESTDIR)$(prefix)/'
 
 .PHONY: clean
 clean: ## Remove $(DIST) and $(BUILD)
@@ -59,4 +79,4 @@ help: ## Show the targets and variables
 	@printf 'Targets:\n'
 	@sed -nE 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand -t 18
 	@printf '\nVariables, with their values:\n'
-	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER SHARDS LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER SHARDS prefix LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)

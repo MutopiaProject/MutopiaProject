@@ -50,26 +50,36 @@ Building the archive and the website
 ------------------------------------
 
 The ``Makefile`` at the root engraves every piece and builds the website
-into ``dist/``, which is deployed as static files.  Run it in the shell
-of the flake, which provides every program it needs::
+into ``dist/``, which is deployed as static files.  It needs LilyPond, jq,
+zip, Haunt, and Pagefind on the ``PATH``, which the shell of the flake
+provides::
 
-    nix develop --command make -j"$(nproc)"
+    nix develop --command make --jobs="$(nproc)"
+
+The package of the flake runs the same Makefile in the Nix sandbox and
+installs the website into ``result/``, without the reuse of earlier
+builds that make gives::
+
+    nix build
 
 ``make pieces`` engraves the pieces under ``ftp/`` into ``dist/ftp/``,
 with A4 and US letter PDFs, MIDI, the LilyPond source, and a preview of
 each.  A piece that declares an older LilyPond version is converted with
 ``convert-ly`` in a scratch copy, and the files in ``ftp/`` stay as they
 are.  ``PIECES_UNDER=ftp/BachJS`` limits a build to the pieces under a
-directory.  ``make check-pieces`` lists the pieces that did not engrave,
-with their logs in ``build/logs/``.
+directory.  ``make check`` lists the pieces that did not engrave, with
+their logs in ``build/logs/``.
 
 ``make site`` builds the website from the metadata of the pieces with
 `Haunt <https://dthompson.dev/projects/haunt.html>`_ and indexes it for
 search with `Pagefind <https://pagefind.app>`_.  ``make serve`` serves
-``dist/`` on ``http://localhost:8000``.  ``make help`` lists the targets
-and variables.
+``dist/`` on ``http://localhost:8000``, and ``make install prefix=DIR``
+copies it into ``DIR``.  ``make help`` lists the targets and variables.
 
 make engraves a piece again only when its files, LilyPond, or the
 engraving script change, whatever the modification times of the files.
-On every push to master, GitHub Actions splits the pieces over 16 jobs,
-caches the output of each, and deploys ``dist/`` to GitHub Pages.
+On every push to master, GitHub Actions splits the pieces over 16 jobs
+that each run ``make pack`` and cache their output.  One more job runs
+``make unpack`` and ``make site`` on the outputs of all of them and
+deploys ``dist/`` to GitHub Pages.  ``nix flake check`` builds three
+pieces and the website around them.

@@ -27,6 +27,9 @@
       };
     in
     {
+      # Engraver of the website in build.nix
+      packages.lilypond = lilypond;
+
       shell.packages = [
         lilypond
         pkgs.python3Packages.python-ly # ly command, which formats LilyPond files
