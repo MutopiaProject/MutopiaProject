@@ -65,16 +65,9 @@
             patchShebangs build-aux
           '';
 
-          # LilyPond caches its fonts under HOME, and finds no font
-          # configuration in the sandbox but this one
+          # LilyPond and Fontconfig cache the fonts under HOME
           preBuild = ''
             export HOME=$TMPDIR
-            export FONTCONFIG_FILE=$TMPDIR/fonts.conf
-            cat >"$FONTCONFIG_FILE" <<EOF
-            <?xml version="1.0"?>
-            <!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
-            <fontconfig><cachedir>$TMPDIR/fontconfig</cachedir></fontconfig>
-            EOF
           '';
         }
       ) { };
