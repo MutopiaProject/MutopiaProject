@@ -536,15 +536,27 @@
 ;;;
 ;;; The title is how the website shows the collection, and #:ids lists the
 ;;; Mutopia IDs of its pieces, each once.  A piece may belong to more than
-;;; one collection.
+;;; one collection.  The optional #:description describes the collection
+;;; as a list of SXML nodes, as in
+;;;
+;;;   #:description '((p "The pieces of F. Sor's " (i "Opus 1") "."))
 
 ;; Entries of the catalog of collections, the last first, as for the
 ;; composers
 (define catalog-collections '())
 
+;; Whether NODE is a node of SXML: a string, or a list of a symbol, which
+;; names an element or is @ for the attributes, and nodes
+(define (sxml-node? node)
+  (or (string? node)
+      (and (pair? node)
+           (list? node)
+           (symbol? (car node))
+           (every sxml-node? (cdr node)))))
+
 ;; Entry of the collection KEY, a symbol, which the collection form adds
 ;; after it checks the fields
-(define* (add-collection! key title #:key (ids '()))
+(define* (add-collection! key title #:key (ids '()) description)
   (define (check ok? message . irritants)
     (unless ok?
       (apply error
@@ -559,8 +571,17 @@
          "the IDs are not a list of Mutopia IDs:" ids)
   (check (= (length ids) (length (delete-duplicates ids)))
          "an ID is given twice:" ids)
+  (check (or (not description)
+             (and (pair? description)
+                  (list? description)
+                  (every sxml-node? description)))
+         "the description is not a list of SXML nodes:" description)
   (set! catalog-collections
-        (acons key `((title . ,title) (ids . ,ids)) catalog-collections)))
+        (acons key
+               `((title . ,title)
+                 (ids . ,ids)
+                 ,@(if description `((description . ,description)) '()))
+               catalog-collections)))
 
 ;; Entry of the collection KEY, as in the example above
 (define-syntax-rule (collection key title arg ...)
