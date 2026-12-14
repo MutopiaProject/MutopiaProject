@@ -1,9 +1,9 @@
-\version "2.14.0"
+\version "2.26.0"
 
 conductormF = \relative c {
   \commonConductor
-  \tag #'score \override Score.SpacingSpanner #'shortest-duration-space = #1.5
-  \tag #'part \override Score.SpacingSpanner #'shortest-duration-space = #1.7
+  \tag #'score \override Score.SpacingSpanner.shortest-duration-space = #1.5
+  \tag #'part \override Score.SpacingSpanner.shortest-duration-space = #1.7
   % Relative to the original score, the durations are doubled so that the beat
   %  is the more common quarter-note rather than an eighth note.
   % A vi replacement pattern to help restore the original durtions :
@@ -40,16 +40,16 @@ conductormF = \relative c {
   \tag#'score \tempo "Poco meno mosso"
   s1*13
   \bar "||" \tempo "Tempo I"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #12
+  \once\override Staff.MultiMeasureRest.minimum-length = #12
   s1*24
   \mark \default \barNumberCheck#TenmF
   \tag#'part \tempo "Sostenuto"
   \tag#'score \tempo "Un poco sostenuto"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #14
+  \once\override Staff.MultiMeasureRest.minimum-length = #14
   s1*21
-  \tag#'part \tempo \markup\medium\small\italic"stringendo"
-  \tag#'score \tempo \markup\medium\italic"poco stringendo"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #12
+  \tag#'part \tempo \markup\normal-weight\small\italic"stringendo"
+  \tag#'score \tempo \markup\normal-weight\italic"poco stringendo"
+  \once\override Staff.MultiMeasureRest.minimum-length = #12
   s1*3
   \mark \default \barNumberCheck#ElevenmF
   \tempo "Tempo I"
@@ -58,11 +58,11 @@ conductormF = \relative c {
   s1*19
   \mark \default \barNumberCheck#TwelvemF
   s1*22
-  \tag#'part \tempo \markup\medium\italic"rit."
-  \tag#'score \tempo \markup\medium\italic"poco a poco ritardando"
+  \tag#'part \tempo \markup\normal-weight\italic"rit."
+  \tag#'score \tempo \markup\normal-weight\italic"poco a poco ritardando"
   s1*4
-  \tempo \markup\medium\italic "a tempo"
-  %\once\override Staff.MultiMeasureRest #'minimum-length = #10
+  \tempo \markup\normal-weight\italic "a tempo"
+  %\once\override Staff.MultiMeasureRest.minimum-length = #10
   s1*2
   \barNumberCheck#MenoMossomF
   \tag#'part \tempo "Meno"
@@ -159,14 +159,14 @@ timpanimF = \relative c {
   \trCueWhile "clarinetsmF" "clarinet 15ma" #DOWN c, R1
   e1:32\pp e:32 e:32 e:32\< \barNumberCheck#ElevenmF \partPageBreak
   e4\f r r2 R1*3
-  \override PercentRepeatCounter #'direction = #DOWN
+  \override PercentRepeatCounter.direction = #DOWN
   <<
     s1\ff
     \repeat unfold 8 b1:32
     \tag#'part \repeat percent 8 s1
   >> R1*6
   \trCueWhile "violin1mF" "violin" #UP c,, R1*2
-  \revert PercentRepeatCounter #'direction
+  \revert PercentRepeatCounter.direction
   b4\ff e e e | b e e e | e r r2 | r4 e b b | \barNumberCheck#TwelvemF
   e8->\ff b-> e-> b-> e-> b-> e-> r R1
   e8->\ff b-> e-> b-> e-> b-> e-> r R1*3
@@ -178,7 +178,7 @@ timpanimF = \relative c {
   \trCueWhile "clarinetsmF" "clarinet 8va" #UP c {
     R1*7
     r2 r4
-  } \times2/3 {b8\pp b b}
+  } \tuplet3/2 {b8\pp b b}
   \repeat unfold 8 { e8 e r4 }
   e1:32\< e1 e4\ff r r2 R1
   <<

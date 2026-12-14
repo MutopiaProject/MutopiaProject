@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 \include "header.ily"
 
 \include "woods.notesA.ily"
@@ -48,7 +48,7 @@
 \addQuote "violamF" \keepWithTag#'quote \violamF
 
 \paper {
-  score-markup-spacing #'basic-distance = #20
+  score-markup-spacing.basic-distance = #20
 }
 #(define output-suffix "Violin1")
 #(define output-count 0)
@@ -62,7 +62,7 @@
       \header { piece = \markup\huge"Movement I" }
       \layout {
         \context {
-          \Score \override SpacingSpanner #'spacing-increment = #1.0
+          \Score \override SpacingSpanner.spacing-increment = #1.0
         }
       }
     }
@@ -116,7 +116,7 @@
       \header { piece = \markup\huge"Movement III" }
       \layout {
         \context {
-          \Score \override SpacingSpanner #'spacing-increment = #1.0
+          \Score \override SpacingSpanner.spacing-increment = #1.0
         }
       }
     }

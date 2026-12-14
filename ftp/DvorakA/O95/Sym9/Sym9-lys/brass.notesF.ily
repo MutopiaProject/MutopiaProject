@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 inE = <<
   \tag#'part \mark "in E"
   \tag#'score s1*0^\markup\whiteout\pad-around#0.3 \large\halign #1.5 "in E"
@@ -25,8 +25,8 @@ hornImF = \relative c'' {
   r8 ef\f r bf r8 ef r8 bf | r8 ef r f r g r8 a! |
   r8 f r f f r r4 | r8 ef r bf r ef r bf |
   r8 ef\f r4 r2 | r8 d\f r4 r2 |
-  \times2/3 {ef8\f ef ef} r4 \times2/3 {c8\f c c} r4
-  \times2/3 {a8\f a a} r4 \times2/3 {ef'8\f ef ef} r4
+  \tuplet3/2 {ef8\f ef ef} r4 \tuplet3/2 {c8\f c c} r4
+  \tuplet3/2 {a8\f a a} r4 \tuplet3/2 {ef'8\f ef ef} r4
   R1*6
   \barNumberCheck#ThreemF
   R1*17 \partPageBreak
@@ -35,13 +35,13 @@ hornImF = \relative c'' {
   \barNumberCheck#FourmF
   \tag #'score \set Staff.instrumentName="H"
   ef1->\ff d1-> ef1-> d2-> ef ef1-> d1-> ef1-> d2 ef4. r8 R1*4
-  ef1->\f bf2\< \times2/3{ ef8\! bf g } ef8 r |
+  ef1->\f bf2\< \tuplet3/2{ ef8\! bf g } ef8 r |
   r4 g'2->~\ff g8 r | r4 g2->~ g8 r |
   r4 g2->~ g8 r | r4 g2->~\f g8 r
   \tag #'score \set Staff.shortInstrumentName=\markup"H(F)"
   \transposition f
   R1*12 %-\tag#'part -\markup\large{\italic"muta" "in F"}
-  R1*8 \partcombineSoloIOnce
+  R1*8 \once \partCombineSoloI
   \cueWhile "oboe1mF" "oboe" #UP R1*2
   \inF
   bf,2->\f c4-. d c4. bf8 bf2 | a4-. g-.\> a-. bf-. |
@@ -74,12 +74,12 @@ hornImF = \relative c'' {
   c2\(\p d4 ef d4. c8 c2\) | c2\(\> bf4 g8 bf\) | c1\pp
   R1*9
   R1*2
-  \trCueWhile "flute1mF" "flute 8va" #UP af R1*2 \partcombineSoloIOnce
+  \trCueWhile "flute1mF" "flute 8va" #UP af R1*2 \once \partCombineSoloI
   r2 f2\mf ~ f2\( e4 d\) | d4.\( c8\) e2\> ~e4 r\! r2 R1*8
   d2\p b e1 | f2\< d g1->\fz | e2\f \scoreDynamicsOff c2 ~c1\> | c( b)\p |
   \barNumberCheck#TenmF \partPageBreak
   R1*12
-  \partcombineSoloIOnce
+  \once \partCombineSoloI
   <<
     \tag#'part \repeat unfold 2 {
       \cueDuring "cellomF" #DOWN { s2^\markup\tiny"cello" }
@@ -91,8 +91,8 @@ hornImF = \relative c'' {
   e8 r c4. c8-. a-. g ~g4\! r r2 |
   c8-.\p e-. d-. c-. e-. d-. c-. e-. | d-. c-. e-. d-. c-. e-. d-. c-. |
   e16\< e d8 c e d c16 c e8 d |
-  \times2/3{ c8( e) d-. } \times2/3{ c8 d e }
-  \times2/3{ d8( c) d-. } \times2/3{ e8 g c }
+  \tuplet3/2{ c8( e) d-. } \tuplet3/2{ c8 d e }
+  \tuplet3/2{ d8( c) d-. } \tuplet3/2{ e8 g c }
   \barNumberCheck#ElevenmF
   c8\ff r r4 r2 R1*3
   c,2->\fff d4-. ef-. d4. c8 c2 | c2-> bf4 g8 bf c1-> |
@@ -111,7 +111,7 @@ hornImF = \relative c'' {
   f1->\ff f2-> f-> e1\fff ~ e
   e1-> d4. cs8 cs2 | e1-> d4. cs8 cs2 |
   \repeat unfold 12 e4-.
-  \repeat unfold 8 { e4 \times2/3 e4.:8 }
+  \repeat unfold 8 { e4 \tuplet3/2 e4.:8 }
   e4-. r r2 | e4-. r e-. r | e4-. r r2 | e4-. r r2 |
   << e1\fermata {s2\> s\ppp} >>
 }
@@ -137,8 +137,8 @@ hornIImF = \relative c'' {
   r8 ef\f r bf r8 ef r8 bf | r8 ef r f r g r8 a! |
   r8 d, r d d r r4 | r8 ef r bf r ef r bf |
   r8 c\f r4 r2 | r8 bf\f r4 r2 |
-  \times2/3 {ef8\f ef ef} r4 \times2/3 {c8\f c c} r4
-  \times2/3 {a8\f a a} r4 \times2/3 {c8\f b! c} r4 R1*6
+  \tuplet3/2 {ef8\f ef ef} r4 \tuplet3/2 {c8\f c c} r4
+  \tuplet3/2 {a8\f a a} r4 \tuplet3/2 {c8\f b! c} r4 R1*6
   \barNumberCheck#ThreemF
   R1*17\partPageBreak
   \trCueWhile "violin1mF" "violin 8va" #UP af R1*4
@@ -147,13 +147,13 @@ hornIImF = \relative c'' {
   \tag #'score \set Staff.instrumentName="H"
   bf1->\ff b1-> c4-> b-> c-> a-> af2-> g->
   bf1-> b1-> c4-> b-> c-> a-> af2 g4. r8 R1*4
-  ef'1->\f bf2\< \times2/3{ ef8\! bf g } ef8 r |
+  ef'1->\f bf2\< \tuplet3/2{ ef8\! bf g } ef8 r |
   r4 g2->~\ff g8 r | r4 g2->~ g8 r |
   r4 g2->~ g8 r | r4 g2->~\f g8 r
   \tag #'score \set Staff.shortInstrumentName=\markup"H(F)"
   \transposition f
   R1*12 %-\tag #'part _\markup\large{\italic"muta in" "F"}
-  R1*6 \partcombineSoloIIOnce
+  R1*6 \once \partCombineSoloII
   \trCueWhile "oboe1mF" "oboe 8va" #UP g R1*4
   \inF
   bf2->\f c4-. d c4. bf8 bf2 | a4-. g-.\> a-. bf-. |
@@ -191,8 +191,8 @@ hornIImF = \relative c'' {
   \cueWhile "horn1mF" "horn I" #UP R1*4
   e'8-.\p c'-. g-. e-. c'-. g-. e-. c'-. |g-. e-. c'-. g-. e-. c'-. g-. e-. |
   c'16\< c g8 e c' g e16 e c'8 g |
-  \times2/3{ e8( c') g-. } \times2/3{ e8 g c }
-  \times2/3{ g8( e) g-. } \times2/3{ c8 e c }
+  \tuplet3/2{ e8( c') g-. } \tuplet3/2{ e8 g c }
+  \tuplet3/2{ g8( e) g-. } \tuplet3/2{ c8 e c }
   \barNumberCheck#ElevenmF
   c8\ff r r4 r2 R1*3
   c2->\fff d4-. ef-. d4. c8 c2 | c2-> bf4 g8 bf c1-> |
@@ -200,8 +200,8 @@ hornIImF = \relative c'' {
   \repeat unfold 4 { c4-> g8-. bf-. }
   c4-. c-. c-. c-. | c4-. c-. c-. c-. |
   c1\ff ~ c cs ~ cs | b4 r g r c r b r |
-  df4-. \partcombineApartOnce c-. c-. c-. |
-  df-. \partcombineApartOnce c-. c-. c-. |
+  df4-. \once \partCombineApart c-. c-. c-. |
+  df-. \once \partCombineApart c-. c-. c-. |
   ef4-. d-. c-. bf-. d-. df-. c-. b-. |
   \barNumberCheck#TwelvemF
   c1->\ffz df->\fz c->\fz cs->\fz af-> af-> c->\fff ~ c
@@ -211,7 +211,7 @@ hornIImF = \relative c'' {
   f,1->\ff f2-> f-> g1\fff ~ g
   g1-> d'4. cs8 cs2 | g1-> d'4. cs8 cs2 |
   \repeat unfold 12 e,4-.
-  \repeat unfold 8 { g4 \times2/3 g4.:8 }
+  \repeat unfold 8 { g4 \tuplet3/2 g4.:8 }
   g4-. r r2 | g4-. r g-. r | g4-. r r2 | g4-. r r2 |
   << g1\fermata {s2\> s\ppp} >>
 }
@@ -224,10 +224,10 @@ hornIIImF = \relative c'' {
   r4 b-.\f b-. b-. b1\<
   c2->\ff d4-. ef-. d4.-> c8 c2 |
   c2 bf4 g8 bf c2.-> c4 | c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2\ff ~c8 r r4 |
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2\ff ~c8 r r4 |
   c2-> d4-. ef-. d4.-> c8 c2 |
   c2 bf4 g8 bf c2 r4 c4 | c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2 ~c8 r r4 R1*8
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2 ~c8 r r4 R1*8
   c4\ff r r2 | c4 r r2 | c4 r bf r | c4 r r2 |
   c4 r r2 | c2 c2 | c2 c4 g | c2 c4 g |
   c4 c8 g8 c4 c8 g8 | c4 c8-. g-. c-. g-. c-. g-. |
@@ -245,10 +245,10 @@ hornIIImF = \relative c'' {
   \tag #'score \set Staff.instrumentName="H"
   R1*11
   \trCueWhile "violin1mF" "violin 8va" #UP af R1
-  ef1->\f bf2\< \times2/3{ ef8\! bf g } ef8 r |
+  ef1->\f bf2\< \tuplet3/2{ ef8\! bf g } ef8 r |
   r4 g2->~\ff g8 r | r4 g2->~ g8 r |
   r4 g2->~ g8 r | r4 g2->~\f g8 r
-  g8-| a-| b-| g-| c-| g-| ef-| c-| g'-| a-| b-| g-| c-| g-| ef-| c-| |
+  g8-! a-! b-! g-! c-! g-! ef-! c-! g'-! a-! b-! g-! c-! g-! ef-! c-! |
   bf1->\fp\> ~bf g'1\mp\> ~ g g\p\> ~ g
   ~g4\! r r2 %-\tag #'part ^\markup\large{\italic"muta in" "F"}
   \tag #'score \set Staff.shortInstrumentName=\markup"H(F)"
@@ -313,12 +313,12 @@ hornIIImF = \relative c'' {
   c1->\ffz bf->\fz c->\fz cs->\fz c2-> f, df'-> df,4-. f-. |
   g1->\fff ~ g g1\> ~ g ~g4\! r r2
   R1*15
-  R1*2 \partcombineSoloIOnce
+  R1*2 \once \partCombineSoloI
   \trCueWhile "violin1mF" "violin 15ma" #UP af, R1*2
   d'1->\ff d2-> d-> c1\fff ~ c
   c,4.-> e8-. g-. c4.-> e1-> | c,4.-> e8-. g-. c4.-> e1-> |
   \repeat unfold 6 { c4-> bf-> }
-  \repeat unfold 8 { c4 \times2/3 c4.:8 }
+  \repeat unfold 8 { c4 \tuplet3/2 c4.:8 }
   c4-. r r2 | c4-. r c-. r | c4-. r r2 | c4-. r r2 |
   << c1\fermata {s2\> s\ppp} >>
 }
@@ -331,10 +331,10 @@ hornIVmF = \relative c' {
   r4 b-.\f b-. b-. b'1\<
   c2->\ff d4-. ef-. d4.-> c8 c2 |
   c2 bf4 g8 bf c2.-> c4 | c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2 ~c8 r r4 |
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2 ~c8 r r4 |
   c2-> d4-. ef-. d4.-> c8 c2 |
   c2 bf4 g8 bf c2 r4 c4 | c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2\ff ~c8 r r4 R1*8
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2\ff ~c8 r r4 R1*8
   \barNumberCheck#OnemF
   c4\ff r r2 | c4 r r2 | c4 r bf r | c4 r r2 |
   c4 r r2 | c,2 c2 | c2 c4 g | c2 c4 g |
@@ -362,10 +362,10 @@ hornIVmF = \relative c' {
     \tag#'part \repeat percent 8 s1
   >>
   R1*4
-  ef'1->\f bf2\< \times2/3{ ef8\! bf g } ef8 r |
+  ef'1->\f bf2\< \tuplet3/2{ ef8\! bf g } ef8 r |
   r4 g,2->~\ff g8 r | r4 g2->~ g8 r |
   r4 g2->~ g8 r | r4 g2->~\f g8 r
-  g8-| a-| b-| g-| c-| g-| ef'-| c-| g-| a-| b-| g-| c-| g-| ef'-| c-| |
+  g8-! a-! b-! g-! c-! g-! ef'-! c-! g-! a-! b-! g-! c-! g-! ef'-! c-! |
   bf1->\fp\> ~bf g1\mp\> ~ g g\p\> ~ g ~g4\! r r2
   \tag #'score \set Staff.shortInstrumentName=\markup"H(F)"
   \transposition f
@@ -422,17 +422,17 @@ hornIVmF = \relative c' {
   c4-. c-. c-. c-. | c4-. c-. c-. c-. |
   c,1\ff ~c df ~df
   d4 r ef r f r g r | bf4-. a-. c,-. c-. bf'-. a-. c,-. c-. |
-  c4-. \partcombineApartOnce f-. c-. ef-. |
-  \partcombineApartOnce bf'-. af-. g-. g-.
+  c4-. \once \partCombineApart f-. c-. ef-. |
+  \once \partCombineApart bf'-. af-. g-. g-.
   \barNumberCheck#TwelvemF
   g1->\ffz gf->\fz g->\fz a->\fz c2-> f, df'-> df,4-. f-. |
   c1->\fff ~ c c1\> ~ c ~c4\! r r2 R1*15
-  \trCueWhile "violin1mF" "violin 8va" #DOWN af R1 \partcombineSoloIIOnce
+  \trCueWhile "violin1mF" "violin 8va" #DOWN af R1 \once \partCombineSoloII
   \trCueWhile "violin1mF" "" #UP af R1*3
   bf'1->\ff bf2-> bf-> c,1\fff ~ c
   c4.-> e8-. g-. c4.-> e1-> | c,4.-> e8-. g-. c4.-> e1-> |
   \repeat unfold 6 { c,4-> bf-> }
-  \repeat unfold 8 { c'4 \times2/3 c4.:8 }
+  \repeat unfold 8 { c'4 \tuplet3/2 c4.:8 }
   c4-. r r2 | c4-. r c-. r | c4-. r r2 | c4-. r r2 |
   << c,1\fermata {s2\> s\ppp} >>
 }
@@ -445,11 +445,11 @@ trumpetImF = \relative c' {
   c,2->\ff d4-. ef-. | d4.->\ff c8 c2 |
   c bf4 g8 bf | c2.-> c4 |
   c2-> d4-. ef-. | d4.-> c8-. c2-. |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2\ff ~ c8 r r4 |
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2\ff ~ c8 r r4 |
   c'2-> d4-. ef-. | d4.-> c8 c2 |
   c bf4 g8 bf | c2 r4 c |
   c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2~c8 r r4 R1*8
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2~c8 r r4 R1*8
   g4\ff r r2 | c4 r r2 | g4 r4 g r4 | g r4 r2 |
   g4 r4 r2 | f4-> ef8-. f-. g2-> |
   af-> af4-. g-. | af2-> af4-. g-. |
@@ -467,16 +467,16 @@ trumpetImF = \relative c' {
   g-. g-. r8 g16 g g8 g | d4 d8. d16 g4 r4 |
   g2 r8 g16 g g8 g | d2 r4 d |
   g g r8 g16 g g8 g | d4 d8. d16 g4 r4 |
-  g2\f r8 g16 g g8 g | d2 r4 \times2/3{ d8 d d } |
-  g4-. g-. r8 g16 g g8 g | d4 \times2/3{ d8 d d } d4 d |
-  g4. g16 g g8 g16 g g8 g | d r8 \times2/3{ d8 d d } g4 r4 |
+  g2\f r8 g16 g g8 g | d2 r4 \tuplet3/2{ d8 d d } |
+  g4-. g-. r8 g16 g g8 g | d4 \tuplet3/2{ d8 d d } d4 d |
+  g4. g16 g g8 g16 g g8 g | d r8 \tuplet3/2{ d8 d d } g4 r4 |
   R1*16 R1*10 \cueWhile "horn1mF" "horn" #UP R1*3
   bf4.\pp bf16-. bf-. bf4-. bf-. | bf r r2 R1*7
   \tag #'score \set Staff.shortInstrumentName=\markup\concat{"T(E"\flat")"}
   \transposition ef
   R1*24
   R1*4
-  \transposedCueDuring "violin1mF" #DOWN a, R1*2 \partcombineSoloIOnce
+  \transposedCueDuring "violin1mF" #DOWN a, R1*2 \once \partCombineSoloI
   \trCueWhile "violin1mF" "violin 15ma" #UP a, R1*2
   \inEf
   e,4.\ff g8 g2 | e4. e8 c2
@@ -526,7 +526,7 @@ trumpetImF = \relative c' {
   c2-> d4 e | d4.-> cs8 cs2 |
   c-> d4 e | d4.-> cs8 cs2 |
   \repeat unfold 6 {c4-. df-.}
-  \repeat unfold 8 {c4 \times2/3 c4.:8 }
+  \repeat unfold 8 {c4 \tuplet3/2 c4.:8 }
   c4 r r2 | c4-. r c-. r | c-. r r2 | c4-. r r2 |
   << c1\fermata {s2\> s\ppp} >>
 }
@@ -539,11 +539,11 @@ trumpetIImF = \relative c' {
   c2->\ff d4-. ef-. | d4.->\ff c8 c2 |
   c bf4 g8 bf | c2.-> c4 |
   c2-> d4-. ef-. | d4.-> c8-. c2-. |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2\ff ~ c8 r r4 |
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2\ff ~ c8 r r4 |
   c2-> d4-. ef-. | d4.-> c8 c2 |
   c bf4 g8 bf | c2 r4 c |
   c2-> d4-. ef-. | d4.-> c8 c2 |
-  c4 \times2/3{ ef8 c ef } g4 g, | c2~c8 r r4 R1*8
+  c4 \tuplet3/2{ ef8 c ef } g4 g, | c2~c8 r r4 R1*8
   \barNumberCheck#OnemF
   g'4\ff r r2 c,4 r r2 g'4 r4 g r4 | g r4 r2 |
   g4 r4 r2 | f4-> ef8-. f-. g2-> |
@@ -552,9 +552,9 @@ trumpetIImF = \relative c' {
   \barNumberCheck#TwomF
   c,\f r8 r4 c8 r8 r4 | c8 r r4 r2 R1
   c8\f r8 r4 c8 r8 r4 | c8 r8 r4 r4 c8 r8 |
-  \partcombineApartOnce g' r8 \partcombineApartOnce g r8 c, r r4 R1*4
+  \once \partCombineApart g' r8 \once \partCombineApart g r8 c, r r4 R1*4
   c8\f r8 r4 c8 r8 r4 | c8 r r4 r2 R1
-  c8\f r8 \partcombineApartOnce ef r8 c r8 \partcombineApartOnce ef r8 |
+  c8\f r8 \once \partCombineApart ef r8 c r8 \once \partCombineApart ef r8 |
   c r r4 r2 g8 r r4 r2 | r4 c4--\f r4 c-- | r4 c--\f r4 c-- |
   R1*6 R1*19
   \trCueWhile "violin1mF" "violin 15ma" #DOWN af, R1*5
@@ -564,9 +564,9 @@ trumpetIImF = \relative c' {
   g-. g-. r8 g16 g g8 g | d4 d8. d16 g4 r4 |
   g2 r8 g16 g g8 g | d2 r4 d |
   g g r8 g16 g g8 g | d4 d8. d16 g4 r4 |
-  g2\f r8 g16 g g8 g | d2 r4 \times2/3{ d8 d d } |
-  g4-. g-. r8 g16 g g8 g | d4 \times2/3{ d8 d d } d4 d |
-  g4. g16 g g8 g16 g g8 g | d r8 \times2/3{ d8 d d } g4 r4 |
+  g2\f r8 g16 g g8 g | d2 r4 \tuplet3/2{ d8 d d } |
+  g4-. g-. r8 g16 g g8 g | d4 \tuplet3/2{ d8 d d } d4 d |
+  g4. g16 g g8 g16 g g8 g | d r8 \tuplet3/2{ d8 d d } g4 r4 |
   R1*16 R1*10 \cueWhile "horn1mF" "horn" #UP R1*3
   bf,4.\pp bf16-. bf-. bf4-. bf-. | bf r r2 R1*7
   \tag #'score \set Staff.shortInstrumentName=\markup\concat{"T(E"\flat")"}
@@ -620,7 +620,7 @@ trumpetIImF = \relative c' {
   c2-> d4 e | d4.-> cs8 cs2 |
   c-> d4 e | d4.-> cs8 cs2 |
   \repeat unfold 6 {c,4-. df-.}
-  \repeat unfold 8 {c4 \times2/3 c4.:8 }
+  \repeat unfold 8 {c4 \tuplet3/2 c4.:8 }
   c4 r r2 | c4-. r c-. r | c-. r r2 | c4-. r r2 |
   << c1\fermata {s2\> s\ppp} >>
 }
@@ -718,13 +718,13 @@ tromboneIImF = \relative c' {
   g4 r r2 | c2-> g-> | a a4-. fs-. | a2 a4-. fs-. |
   a a8-. fs-. a4 a8-. fs-. | a4 a8-. fs-. a-. fs-. a-. fs-. |
   \barNumberCheck#TwomF
-  e\f r8 \partcombineApartOnce b' r8 e, r8 \partcombineApartOnce b' r8 |
+  e\f r8 \once \partCombineApart b' r8 e, r8 \once \partCombineApart b' r8 |
   e, r8 fs r8 g r8 a r8 | d, r8 d r8 d r r4 |
-  e8 r8 \partcombineApartOnce b' r8 e, r8 \partcombineApartOnce b' r8 |
+  e8 r8 \once \partCombineApart b' r8 e, r8 \once \partCombineApart b' r8 |
   e, r8 fs r8 g r8 a r8 | g r8 fs r8 g r r4 R1*4
-  e8\f r8 \partcombineApartOnce b' r8 e, r8 \partcombineApartOnce b' r8 |
+  e8\f r8 \once \partCombineApart b' r8 e, r8 \once \partCombineApart b' r8 |
   e, r8 fs r8 g r8 a r8 |  d, r8 d r8 d r r4 |
-  e8 r8 \partcombineApartOnce b' r8 e, r8 \partcombineApartOnce b' r8 |
+  e8 r8 \once \partCombineApart b' r8 e, r8 \once \partCombineApart b' r8 |
   g r r4 r2 | fs8 r r4 r2 |
   r4 bf4\fz r4 g\fz | r4 cs,\fz r4 cs\fz R1*6
   R1*20 %\partPageBreak
@@ -768,10 +768,10 @@ tromboneIImF = \relative c' {
   >>
   e2->\ff fs4-. g-. |\key e\minor
   fs4. e8 e2 |
-  e-> d4-> \partcombineApartOnce b'8-. d,-. | e1-> |
-  e2-> d4-> \partcombineApartOnce b'8-. d,-. | e1-> |
-  e4-> \partcombineApartOnce b'8-. d,-. e4-> \partcombineApartOnce b'8-. d,-. |
-  e4-> \partcombineApartOnce b'8-. d,-. e4-> \partcombineApartOnce b'8-. d,-. |
+  e-> d4-> \once \partCombineApart b'8-. d,-. | e1-> |
+  e2-> d4-> \once \partCombineApart b'8-. d,-. | e1-> |
+  e4-> \once \partCombineApart b'8-. d,-. e4-> \once \partCombineApart b'8-. d,-. |
+  e4-> \once \partCombineApart b'8-. d,-. e4-> \once \partCombineApart b'8-. d,-. |
   e r r4 r2 R1
   e4.->\ff g8-. c-. e4.-> | g-> e8 d c4. |
   af1\fff~af2. af4 | a r b r | c r4 a r4 |

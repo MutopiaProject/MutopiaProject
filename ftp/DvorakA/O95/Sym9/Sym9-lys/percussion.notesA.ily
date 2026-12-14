@@ -1,9 +1,9 @@
-\version "2.14.0"
+\version "2.26.0"
 
 conductormA = \relative c {
   \commonConductor
-  \tag #'score \override Score.SpacingSpanner #'shortest-duration-space = #1.5
-  \tag #'part \override Score.SpacingSpanner #'shortest-duration-space = #1.7
+  \tag #'score \override Score.SpacingSpanner.shortest-duration-space = #1.5
+  \tag #'part \override Score.SpacingSpanner.shortest-duration-space = #1.7
   % Relative to the original score, the durations are doubled so that the beat
   %  is the more common quarter-note rather than an eighth note.
   % A vi replacement pattern to help restore the original durtions :
@@ -15,9 +15,9 @@ conductormA = \relative c {
     s1*23
     \tag#'score {s1*8 \scoreBreak s1*14 \scoreBreak s1 }
   >>
-  \once\override Score.RehearsalMark #'break-visibility
+  \once\override Score.RehearsalMark.break-visibility
   = #begin-of-line-invisible
-  \once\override Score.RehearsalMark #'self-alignment-X = #RIGHT
+  \once\override Score.RehearsalMark.self-alignment-X = #RIGHT
   \mark\markup\small\italic"attacca"
   \newSpacingSection
   \barNumberCheck#allegroMolto
@@ -202,7 +202,7 @@ timpanimA = \relative c {
   \trCueWhile "horn1mA" "horn 8va" #UP c
   R2*4
   \barNumberCheck#rehearsalThirteen
-  \override PercentRepeatCounter #'direction = #DOWN
+  \override PercentRepeatCounter.direction = #DOWN
   <<
     { e2\startTrillSpan\fff e e e e e e e }
     \tag #'part { \repeat percent 8 s2 }

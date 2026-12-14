@@ -1,10 +1,10 @@
-\version "2.14.0"
+\version "2.26.0"
 
 violinImL = \relative c' {
   % Give 32nd notes a sudivided quarter-note-long beam
   \set Staff.subdivideBeams = ##t
-  \set Staff.baseMoment = #(ly:make-moment 1 8)
-  \set Staff.beatStructure = #'(2 2 2 2)
+  \set Staff.beatBase = #1/8
+  \set Staff.beatStructure = 2,2,2,2
   \key df \major
   \trCueWhile "brassmL" "brass 8vb" #DOWN c'' R1 *4 |
   s1*0^\markup\italic"con sordino"
@@ -60,13 +60,13 @@ violinImL = \relative c' {
   a32( cs a cs a cs a cs a16) r8. r4 fs32( gs fs gs fs) r16. |
   \repeat tremolo 12 { e32( gs) } e(\> gs e gs e gs cs ds)\! |
   \barNumberCheck#ThreemL
-  \times2/3{ e8(\pp ds cs) } cs4(~ cs8 e ds cs) |
-  \times2/3{ e8(\< ds cs) } cs4(~ cs8 e ds cs) |
-  \times2/3{ b8( gs b } cs4)\ub a16(\f\> cs b a b4)\ub |
-  gs4( \times2/3{ b8 gs b) } cs2\pp\ub |
-  \times2/3{ e8( ds cs) } cs4(~ cs8\< e ds cs) |
-  \times2/3{ e8( ds cs) } cs4(~ cs8 e d! cs) |
-  \times2/3{ fs8( e d } d4)\ub a'8(\f fs e\ub d) |
+  \tuplet3/2{ e8(\pp ds cs) } cs4(~ cs8 e ds cs) |
+  \tuplet3/2{ e8(\< ds cs) } cs4(~ cs8 e ds cs) |
+  \tuplet3/2{ b8( gs b } cs4)\ub a16(\f\> cs b a b4)\ub |
+  gs4( \tuplet3/2{ b8 gs b) } cs2\pp\ub |
+  \tuplet3/2{ e8( ds cs) } cs4(~ cs8\< e ds cs) |
+  \tuplet3/2{ e8( ds cs) } cs4(~ cs8 e d! cs) |
+  \tuplet3/2{ fs8( e d } d4)\ub a'8(\f fs e\ub d) |
   d'(\ff cs bs b) as(\> a gs fss) |
   a(\mf gs fs e ds\>\ub cs bs fs') |
   e4(\fp ds2) d4~ |
@@ -83,24 +83,24 @@ violinImL = \relative c' {
   b4.(\mf cs16 b) b( gs8.~ gs8 e) |
   fs4.( gs8) a4(\> e) |
   e(\pp ds) fs(e8\prall ds) |
-  \times2/3{ e8(\pp ds cs } cs4~ cs8 e( ds cs) |
-  \times2/3{ e8( ds cs } cs4~ cs8 e( ds cs) |
-  \times2/3{ e8( ds cs) } <cs gs'>2.~ |
+  \tuplet3/2{ e8(\pp ds cs } cs4~ cs8 e( ds cs) |
+  \tuplet3/2{ e8( ds cs } cs4~ cs8 e( ds cs) |
+  \tuplet3/2{ e8( ds cs) } <cs gs'>2.~ |
   \barNumberCheck#FourmL
   <cs gs'>8 r r4 r2 R1*2
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \times2/3{
+  \tupletSpan 8
+  \tuplet3/2{
     es'16[->\p fs gs] es[ ds cs]  ds[ es fs] es[ ds cs]
     ds[\< es fs] es[ gs] r  fs[ es ds] es cs] r |
-  } \unset tupletSpannerDuration
-  \once\override Script #'script-priority = #100
+  } \tupletSpan \default
+  \once\override Script.script-priority = #100
   gs'8(\mf\trill^\markup\tiny\sharp cs16)
   r bs8(\trill cs16) r
   fs\prall(\< ds cs) r bs8(\trill cs16) r |
-  \times4/6{ gs16(\f gs') gs gs gs gs }
-  \times 4/6 gs4.:16\<
-  \times2/3{ gs,16[(\ub gs') gs]-. }
-  \repeat unfold 3 \times2/3{ gs,[(gs') gs]-. } |
+  \tuplet6/4{ gs16(\f gs') gs gs gs gs }
+  \tuplet 6/4 gs4.:16\<
+  \tuplet3/2{ gs,16[(\ub gs') gs]-. }
+  \repeat unfold 3 \tuplet3/2{ gs,[(gs') gs]-. } |
   \acciaccatura a,8\db a'2.\ff\ub \acciaccatura a,8 a'8. a16-. |
   fs16 e8. \acciaccatura a,8 a'2.\ff |
   a4 a8.\> a16 fs e8. a8. a16 |
@@ -214,19 +214,19 @@ violinIImL = \relative c' {
   gs1\>~ |
   gs8\! r r4 r2 R1
   <cs gs'>1\ub\pp\< |
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \times2/3{
+  \tupletSpan 8
+  \tuplet3/2{
     es16[\p fs gs] es[ ds cs]  ds[ es fs] es[ ds cs]
     ds[\< es fs] es[ gs] r  fs[ es ds] es cs] r |
-  } \unset tupletSpannerDuration
-  \once\override Script #'script-priority = #100
+  } \tupletSpan \default
+  \once\override Script.script-priority = #100
   gs'8(\mf\trill^\markup\tiny\sharp cs16)
   r bs8(\trill cs16) r
   fs\prall(\< ds cs) r bs8(\trill cs16) r |
-  \times4/6{ gs16(\f gs') gs gs gs gs }
-  \times 4/6 gs4.:16\<
-  \times2/3{ gs,16[(\ub gs') gs]-. }
-  \repeat unfold 3 \times2/3{ gs,[(gs') gs]-. } |
+  \tuplet6/4{ gs16(\f gs') gs gs gs gs }
+  \tuplet 6/4 gs4.:16\<
+  \tuplet3/2{ gs,16[(\ub gs') gs]-. }
+  \repeat unfold 3 \tuplet3/2{ gs,[(gs') gs]-. } |
   \acciaccatura a,8 a'2.\ff\ub \acciaccatura a,8 a'8. a16-. |
   fs16 e8. \acciaccatura a,8 a'2.\ff |
   a4 a8.\> a16 fs e8. a8. a16 |
@@ -265,10 +265,10 @@ violinIImL = \relative c' {
 violamL = \relative c' {
   \key df\major
   \clef alto
-  \once\override Staff.MultiMeasureRest #'minimum-length = #20
+  \once\override Staff.MultiMeasureRest.minimum-length = #20
   R1*4
   s1*0^\markup\italic"con sordino"
-  -\tweak #'self-alignment-X #1.8 _\markup\whiteout\pad-around#0.3 "div."
+  -\tweak self-alignment-X #1.8 _\markup\whiteout\pad-around#0.3 "div."
   <<
     {
       af4.\((\ppp af8)-- af2(--\ub |
@@ -314,7 +314,7 @@ violamL = \relative c' {
   cs2:32\pp a:32\< |
   cs2:32 a':32 |
   cs,4:32 b:32 a2:32 |
-  \times2/3{ cs,8(\f gs' cs }\times2/3{ e gs cs) } cs2\>~ |
+  \tuplet3/2{ cs,8(\f gs' cs }\tuplet3/2{ e gs cs) } cs2\>~ |
   cs8\pp r8 r4 r2 |
   R1*7
   \trCueWhile "flute1mL" "flute 8va" #UP c R1*2
@@ -339,7 +339,7 @@ violamL = \relative c' {
   r4 b':32\mf b16 r8. r4 |
   a4:32 a16 r8. r4 gs:32\> |
   a16\pp r8. a4:32 a16 r8. gs4:32 |
-  s1*0 -\tweak #'self-alignment-X #1.5 -\markup\whiteout\pad-around#0.3 "div."
+  s1*0 -\tweak self-alignment-X #1.5 -\markup\whiteout\pad-around#0.3 "div."
   <<
     {
       e2( g) | e2(g) | e4 es2.~| es8
@@ -356,9 +356,9 @@ violamL = \relative c' {
     {
       as16.[( bs32)-- gs8] as16.[(\< bs32)-- gs8]
       as16.[( bs32)-- as16.( bs32])-- as16.[( bs32)-- as16.( bs32])-- |
-      \times4/6{ cs16\ff cs cs cs cs cs }
-      \repeat unfold 8 \times4/6 cs4.:16
-      s1*0\> \repeat unfold 3 \times4/6 cs4.:16 |
+      \tuplet6/4{ cs16\ff cs cs cs cs cs }
+      \repeat unfold 8 \tuplet6/4 cs4.:16
+      s1*0\> \repeat unfold 3 \tuplet6/4 cs4.:16 |
       cs4\mp cs8.( e16 e4)\> cs8.( e16 | e4)\p\> cs8.( e16 e4) cs8.( e16\! |
       \key df\major
       \barNumberCheck#FivemL
@@ -367,7 +367,7 @@ violamL = \relative c' {
       df4( c) af2
     } \\ {
       fs8[ es] fs[ es] fs[ fs] fs[ fs] |
-      \times4/6{ a16 a a a a a } \repeat unfold 11 \times4/6 a4.:16
+      \tuplet6/4{ a16 a a a a a } \repeat unfold 11 \tuplet6/4 a4.:16
       a4 a8.( cs16 cs4) a8.( cs16 | cs4) a8.( cs16 cs4) a8.( cs16 |
       df1) df df,
       ef4( af) af2
@@ -419,7 +419,7 @@ cellomL = \relative c {
     af1
   >> R1*2
   \barNumberCheck#OnemL
-  \times2/3{ r8(\pp df, af' } \times2/3{ df f af } df) r r4
+  \tuplet3/2{ r8(\pp df, af' } \tuplet3/2{ df f af } df) r r4
   R1*4 %\partPageBreak
   r2 df\ppp(~ |
   df8 f f4) ef8( c df4) |
@@ -449,9 +449,9 @@ cellomL = \relative c {
   \tag#'part \clef tenor
   \tag#'score \clef treble
   gs''2\p\< cs\fz |
-  cs2\f\>~ \times2/3{ cs8( gs e }
+  cs2\f\>~ \tuplet3/2{ cs8( gs e }
   \clef bass
-  \times2/3{ cs gs cs,) }
+  \tuplet3/2{ cs gs cs,) }
   cs8\pp r r4 r2 R1*9%\partPageBreak
   R1*8
   \trCueWhile "violin1mL" "violin 15ma" #UP c, R1*4
@@ -474,8 +474,8 @@ cellomL = \relative c {
   <cs gs'>\pp ~ |
   <cs gs'>\< ~ |
   <cs gs'>\p\< |
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \times2/3 {
+  \tupletSpan 8
+  \tuplet3/2 {
     es'16[\mf fs gs] es[ ds cs] ds[\< es fs] es[ ds cs]
     ds[ es fs] es[ gs] r fs[ es ds] es[ cs] r\! |
     fs[\f es ds] es[ cs] r fs[\< es ds] es[ cs] r
@@ -484,14 +484,14 @@ cellomL = \relative c {
   <<
     { s1^\div s1 s4 s2.\> s2\mp s2\> s1\p\> }
     {
-      \times4/6{ e16 e e e e e } \repeat unfold 11 \times4/6 e4.:16
+      \tuplet6/4{ e16 e e e e e } \repeat unfold 11 \tuplet6/4 e4.:16
       e4 cs8.( e16 e4) cs8.( e16 | e4) cs8.( e16 e4) cs8.( e16|
       \key df\major
       \barNumberCheck#FivemL
       s1*0\pp^\markup{"4 cellos"}
       f1) gf! f2 f2 gf( f)
     } \\ {
-      \times4/6{ cs16 cs cs cs cs cs } \repeat unfold 11 \times4/6 cs4.:16
+      \tuplet6/4{ cs16 cs cs cs cs cs } \repeat unfold 11 \tuplet6/4 cs4.:16
       cs4 a8.( cs16 cs4) a8.( cs16 | cs4) a8.( cs16 cs4) a8.( cs16 |
       df1) df df2 f, gf4( af df2)
     }
@@ -523,7 +523,7 @@ cellomL = \relative c {
 bassmL = \relative c {
   \key df\major
   \clef "bass_8"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #20
+  \once\override Staff.MultiMeasureRest.minimum-length = #20
   \trCueWhile "brassmL" "brass" #UP c R1*4
   s1*0^\markup\italic"con sordino"
   df4.(\ppp df8-- df2--~ |
@@ -568,18 +568,18 @@ bassmL = \relative c {
   cs1\>~ |
   \barNumberCheck#FourmL
   cs8\! r r4 r2 R1*3
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \times2/3 {
+  \tupletSpan 8
+  \tuplet3/2 {
     es16[\mf fs gs] es[ ds cs] ds[\< es fs] es[ ds cs]
     ds[ es fs] es[ gs] r fs[ es ds] es[ cs] r |
     fs[\f es ds] es[ cs] r fs[\< es ds] es[ cs] r
     fs[ es ds] fs[ es ds] fs[ es ds] fs[ es ds] |
   } s1*0\ff
-  \unset tupletSpannerDuration
+  \tupletSpan \default
   <<
     { s1\ff s1 s4 s2.\> s2\mp s2\> s1\p\> s1*0\!}
     {
-      \times4/6{ cs16 cs cs cs cs cs } \repeat unfold 11 \times4/6 cs4.:16
+      \tuplet6/4{ cs16 cs cs cs cs cs } \repeat unfold 11 \tuplet6/4 cs4.:16
       cs2( e, | a1)(
     }
   >>
