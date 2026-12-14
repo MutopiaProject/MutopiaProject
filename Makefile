@@ -59,4 +59,4 @@ help: ## Show the targets and variables
 	@printf 'Targets:\n'
 	@sed -nE 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand -t 18
 	@printf '\nVariables, with their values:\n'
-	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER SHARDS LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)

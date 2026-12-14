@@ -40,14 +40,11 @@ jobs:
           restore-keys: pieces-${{ matrix.shard }}-of-16-
       # Outputs of pieces deleted since the cache was saved
       - run: nix develop --command make prune SHARD=${{ matrix.shard }}/16
-      - run: nix develop --command make --jobs="$(nproc)" pieces SHARD=${{ matrix.shard }}/16
-      - run: |
-          mkdir -p dist/ftp
-          tar --create --file=shard.tar build/stamps build/meta build/logs dist/ftp
+      - run: nix develop --command make --jobs="$(nproc)" pack SHARD=${{ matrix.shard }}/16
       - uses: actions/upload-artifact@main
         with:
           name: shard-${{ matrix.shard }}
-          path: shard.tar
+          path: build/shard.tar
           retention-days: 1
   site:
     needs: pieces
@@ -64,23 +61,16 @@ jobs:
         with:
           pattern: shard-*
           path: shards
-      # The stamps keep the times of their shards, so make engraves nothing
-      - run: for f in shards/*/shard.tar; do tar --extract --file="$f"; done
+      - run: nix develop --command make unpack SHARDS='shards/*/shard.tar'
       - run: nix develop --command make site SITE_URL="$SITE_URL" SITE_PATH="${BASE_PATH%/}/"
         env:
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
-      - name: Summary
-        run: |
-          {
-            printf '## Pieces\n\n'
-            jq --raw-output '"\(.count) engraved, \(.failed | length) failed:\n"' build/catalog.json
-            jq --raw-output '.failed[] | "- \(.)"' build/catalog.json
-          } >>"$GITHUB_STEP_SUMMARY"
+      - run: nix develop --command make summary >>"$GITHUB_STEP_SUMMARY"
       # Failed pieces mark the run without holding back the deployment
       - name: Check that every piece engraved
         continue-on-error: true
-        run: nix develop --command make check-pieces
+        run: nix develop --command make check
       - uses: actions/upload-pages-artifact@main
         with:
           path: dist

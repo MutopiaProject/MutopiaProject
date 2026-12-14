@@ -23,6 +23,10 @@ $(CATALOG): $(PIECE_META) $(DATAFILES) site/catalog.jq
 .PHONY: catalog
 catalog: $(CATALOG) ## Join the metadata of the pieces into $(CATALOG)
 
+.PHONY: summary
+summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown
+	@jq --raw-output '"## Pieces\n\n\(.count) engraved, \(.failed | length) failed:\n", (.failed[] | "- \(.)")' $(CATALOG)
+
 # The home page stands for the whole site
 $(DIST)/index.html: $(CATALOG) $(SITE_SOURCES)
 	rm -rf -- $(BUILD)/site

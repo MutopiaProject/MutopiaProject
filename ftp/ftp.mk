@@ -56,3 +56,22 @@ endif
 	@mkdir -p -- $(BUILD)
 	$(file >$(BUILD)/pieces.list,$(PIECES))
 	@build-aux/prune-pieces.sh $(BUILD)/pieces.list $(BUILD) $(DIST)
+
+# A build split over several machines engraves each shard with "make pack",
+# and the machine that builds the site gathers the archives and runs
+# "make unpack" before "make site".  tar keeps the times of the files, so
+# each piece's metadata stays newer than its stamp and make engraves
+# nothing again.
+SHARD_TAR := $(BUILD)/shard.tar
+# Archives of the shards for unpack, as a glob such as shards/*/shard.tar
+SHARDS ?=
+
+.PHONY: pack
+pack: $(PIECE_META) ## Engrave the shard and archive its outputs in $(BUILD)/shard.tar
+	@mkdir -p -- $(STAMPS) $(META) $(LOGS) $(DIST)/ftp
+	tar --create --file=$(SHARD_TAR) $(STAMPS) $(META) $(LOGS) $(DIST)/ftp
+
+.PHONY: unpack
+unpack: ## Extract the archives of the shards that $(SHARDS) matches
+	$(if $(wildcard $(SHARDS)),,$(error unpack found no archive matching SHARDS, which is "$(SHARDS)"))
+	for f in $(wildcard $(SHARDS)); do tar --extract --file="$$f"; done
