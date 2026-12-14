@@ -3,11 +3,6 @@
 #(set-global-staff-size 18)
 
 \paper {
-  % We need a font with the Cyrillic "yat" character (U+0463).
-  % I wish we had a better free font than DejaVu for this.
-  % Adobe's Times Ten Cyrillic is ideal, but not free.
-  % Or you could use the version of Times New Roman that ships with Windows Vista.
-  #(define fonts (make-pango-font-tree "DejaVu Serif Condensed" "DejaVu Sans Condensed" "DejaVu Sans Mono" 0.9))
   ragged-last-bottom = ##f
   between-system-padding = 0
   indent = 1\in
