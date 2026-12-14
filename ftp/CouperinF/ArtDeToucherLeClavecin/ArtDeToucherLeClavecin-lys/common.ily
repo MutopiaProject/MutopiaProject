@@ -51,7 +51,6 @@
 %%% Layout and paper
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \include "loop-guile.ily"
-\include "book-page-layout.ily"
 \include "book-toc.ily"
 
 
