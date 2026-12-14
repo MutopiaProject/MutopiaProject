@@ -245,6 +245,6 @@ lower = \relative c' {
     \context Staff = lower \lower
   >>
 
-  \layout {betweensystemspace = 5\mm }
+  \layout { }
   \midi { \tempo 4=60 }
 }
