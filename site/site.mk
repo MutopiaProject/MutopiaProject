@@ -42,11 +42,8 @@ check-composers: $(COMPOSERS) ## Fail if the composer of a piece has no entry in
 	@jq --raw-input --raw-output --slurpfile composers $(COMPOSERS) \
 	  'splits(" ") | select(length > 0 and (in($$composers[0]) | not))' \
 	  $(BUILD)/composers.list >$(BUILD)/unknown-composers.txt
-	@if [[ -s $(BUILD)/unknown-composers.txt ]]; then \
-	  printf '%s of %s composer directories have no entry in datafiles/composers.toml:\n' \
-	    "$$(wc -l <$(BUILD)/unknown-composers.txt)" '$(words $(PIECE_COMPOSERS))' >&2; \
-	  cat $(BUILD)/unknown-composers.txt >&2; exit 1; \
-	fi
+	@build-aux/report-failures.sh $(BUILD)/unknown-composers.txt $(words $(PIECE_COMPOSERS)) \
+	  'composer directories have no entry in datafiles/composers.toml'
 
 .PHONY: summary
 summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown
