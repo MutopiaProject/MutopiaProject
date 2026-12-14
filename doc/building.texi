@@ -109,8 +109,9 @@ for @samp{Voice (SATB) and Organ or Piano} is filed under Voice, Organ,
 and Piano.
 
 Each collection has an entry in @file{catalog/collections.scm}, with the
-title that the website shows and the Mutopia IDs of its pieces, in the
-form that @file{catalog/schema.scm} describes.
+title that the website shows, the Mutopia IDs of its pieces, and its
+description, if it has one, in the form that @file{catalog/schema.scm}
+describes.
 
 @samp{make check} lists the pieces that did not engrave, with their logs
 in @file{build/logs/}, the pieces whose scores lack characters, the
