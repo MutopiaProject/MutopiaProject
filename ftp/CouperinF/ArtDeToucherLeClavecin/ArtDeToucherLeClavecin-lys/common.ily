@@ -105,18 +105,11 @@
   }
 }
 
-%% for date year:
-#(use-modules (srfi srfi-19))
-
 \header {
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
-  copyright = #(markup "Copyright ©"
-                       (if (defined? 'copyrightYear)
-                           (format #f "~a-~a" copyrightYear (date-year (current-date)))
-                           (format #f "~a" (date-year (current-date))))
-                       maintainer)
+  copyright = #(markup "Copyright © 2007" maintainer)
   longcopyright = \markup \center-align {
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 2.5 License }
