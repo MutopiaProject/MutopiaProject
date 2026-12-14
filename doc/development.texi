@@ -22,7 +22,8 @@ whenever you enter the repository.
 
 The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that
 the official LilyPond binaries bundle.  DejaVu draws the characters that
-TeX Gyre lacks, such as Cyrillic and music signs in text.  LilyPond in
+TeX Gyre lacks, such as Cyrillic and music signs in text, and the IPA
+fonts draw Japanese text.  LilyPond in
 the shell ignores the fonts of the host, so a score engraves the same on
 every machine.
 

@@ -31,6 +31,37 @@ in @file{ftp/} stay as they are.  make engraves a piece again only when
 its files, LilyPond, or the engraving script change, whatever the
 modification times of the files.
 
+LilyPond runs on each score of a piece in the directory of the score.
+The scores are @file{@var{X}/@var{X}.ly} or
+@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X}
+unless another file of the piece includes it, or else each @file{.ly}
+file at the top of the piece or of its @file{-lys} directory that no file
+of the piece includes, other than a header such as
+@file{Mutopia-Header.ly}.  The PDFs and MIDI files take the names of the
+scores, and a piece with several of them publishes each kind in a zip
+archive.  The first score that gives a PDF gives the preview and the
+metadata of the piece.
+
+A piece that this rule does not fit lists its scores in a file named
+@file{scores} in the piece directory, one per line: a LilyPond file
+relative to the @file{-lys} directory of the piece, which LilyPond runs
+in, then optionally the name of the output, by default the file without
+@file{.ly}, and options of the form @option{-d@var{name}=@var{value}}.
+Empty lines and lines that begin with @samp{#} are left out.  For
+example, @file{ftp/LullyJB/LWV56/lwv56/scores} engraves the opera and
+each of its parts from the same files, and includes the Mutopia header,
+which no file of the edition includes:
+
+@example
+Lully/Opera/LWV56Psyche/main.ly LWV56Psyche -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-voix -dpart=voix -dinclude-settings=lwv56-header.ly
+@end example
+
+The @file{-lys} directory of a piece can be a symbolic link to that of
+another piece: the six quartets of @file{ftp/HaydnFJ/O76} share the
+sources of @file{op76-n1}, and the @file{scores} file of each quartet
+names the files of its own directory.
+
 @code{PIECES_UNDER} limits a build to the pieces under a directory.  To
 engrave one piece and fail if LilyPond fails on it:
 
