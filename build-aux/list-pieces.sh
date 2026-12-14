@@ -3,8 +3,9 @@
 #
 # Prints the pieces under ftp/, one path relative to ftp/ per line, and
 # writes a stamp file STAMPDIR/PIECE.stamp for each piece.  A stamp lists
-# the SHA-256 of every file of the piece, the LilyPond version, and the hash
-# of the engraving script, and it is rewritten only when that list changes.
+# the SHA-256 of every file of the piece, the LilyPond version, and the
+# hashes of the lilypond on the PATH and of the engraving script, and it is
+# rewritten only when that list changes.
 # A piece's output depends on its stamp alone, so make rebuilds exactly the
 # pieces whose inputs changed, whatever the modification times of the
 # sources, which Git sets to the time of the checkout.
@@ -30,8 +31,9 @@ if [[ ! $shard =~ ^([0-9]+)/([0-9]+)$ ]] ||
 fi
 here=$(dirname -- "${BASH_SOURCE[0]}")
 
-# Inputs of every piece: the LilyPond version and the engraving recipe
+# Inputs of every piece: LilyPond and the engraving recipe
 common="lilypond ${LILYPOND_VERSION:?is not set; run the script from make}
+${LILYPOND_HASH:?is not set; run the script from make}  lilypond
 $(sha256sum <"$here/engrave-piece.sh" | cut -d' ' -f1)  build-aux/engrave-piece.sh"
 
 # Hash of every file under ftp/ but hidden files, sorted by path, so that

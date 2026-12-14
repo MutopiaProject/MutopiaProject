@@ -50,6 +50,10 @@ ifeq ($(LILYPOND_VERSION),)
 $(error LilyPond is not on the PATH; run make in the shell of nix develop)
 endif
 export LILYPOND_VERSION
+# Hash of the lilypond on the PATH, which the stamps of the pieces record.
+# For the wrapper of the flake, it changes with the fonts as well.
+LILYPOND_HASH := $(shell sha256sum <"$$(command -v lilypond)" | cut --delimiter=' ' --fields=1)
+export LILYPOND_HASH
 
 # Checked before anything is built
 ifneq ($(filter install,$(MAKECMDGOALS)),)
