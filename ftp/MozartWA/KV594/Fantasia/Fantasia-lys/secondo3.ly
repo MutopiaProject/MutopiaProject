@@ -39,6 +39,6 @@ secondoLeftiii = {
 
 secondoDynamicsiii = {
   s4\p s2 | s2.*3 | \setTextCresc s4\< s2 | s s4\!\f |
-  s2.*17 | \setTextCresc s2.\< | s2.*3 | s2.\!\f | s2.\p | s2.*6 | s-smorzando |
+  s2.*17 | \setTextCresc s2.\< | s2.*3 | s2.\!\f | s2.\p | s2.*6 | s-"smorzando" |
   s2.
 }
