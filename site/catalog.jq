@@ -5,8 +5,7 @@
 # Input: an array with the metadata of each piece, as engrave-piece writes
 # it.  Named arguments: $lilypond; $composers, an array that holds
 # datafiles/composers.toml converted to JSON, as --slurpfile reads it; and
-# the text of the other data files as $instruments, $styles, and
-# $collections.
+# $collections, the text of datafiles/collections.dat.
 #
 # The catalog gives each composer the name that the website shows in
 # composers, and the fields of its entry in datafiles/composers.toml in

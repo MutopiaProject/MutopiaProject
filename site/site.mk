@@ -10,7 +10,7 @@
 
 CATALOG := $(BUILD)/catalog.json
 COMPOSERS := $(BUILD)/composers.json
-DATAFILES := $(addprefix datafiles/,instruments.dat styles.dat collections.dat)
+COLLECTIONS := datafiles/collections.dat
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
@@ -22,12 +22,12 @@ $(COMPOSERS): datafiles/composers.toml
 
 # The list of metadata files goes through a file, since a recipe is one
 # argument of the shell, which Linux limits to 128 KiB
-$(CATALOG): $(PIECE_META) $(COMPOSERS) $(DATAFILES) site/catalog.jq
+$(CATALOG): $(PIECE_META) $(COMPOSERS) $(COLLECTIONS) site/catalog.jq
 	@mkdir -p -- $(@D)
 	$(file >$@.list,$(PIECE_META))
 	xargs --arg-file=$@.list cat -- | jq --slurp --sort-keys --from-file site/catalog.jq \
 	  --arg lilypond '$(LILYPOND_VERSION)' --slurpfile composers $(COMPOSERS) \
-	  $(foreach f,$(DATAFILES),--rawfile $(basename $(notdir $(f))) $(f)) >$@.tmp
+	  --rawfile collections $(COLLECTIONS) >$@.tmp
 	mv -- $@.tmp $@
 	rm -f -- $@.list
 
