@@ -6,17 +6,17 @@ global = {
 }
 
 forceBeamedStemLength =
-#(define-music-function (parser location length) (number?)
+#(define-music-function (length) (number?)
    #{
-     \override Voice.Stem #'details #'beamed-lengths = #(list $length)
-     \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
-     \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
+     \override Voice.Stem.details.beamed-lengths = #(list length)
+     \override Voice.Stem.details.beamed-minimum-free-lengths = #(list length)
+     \override Voice.Stem.details.beamed-extreme-minimum-free-lengths = #(list length)
    #})
 
 revertBeamedStemLength = {
-  \revert Voice.Stem #'details #'beamed-lengths
-  \revert Voice.Stem #'details #'beamed-minimum-free-lengths
-  \revert Voice.Stem #'details #'beamed-extreme-minimum-free-lengths
+  \revert Voice.Stem.details.beamed-lengths
+  \revert Voice.Stem.details.beamed-minimum-free-lengths
+  \revert Voice.Stem.details.beamed-extreme-minimum-free-lengths
 }
 
 \score {
@@ -25,7 +25,7 @@ revertBeamedStemLength = {
       \global
       \clef alto
       \new Voice {
-        \override Staff.NoteCollision #'merge-differently-dotted = ##t
+        \override Staff.NoteCollision.merge-differently-dotted = ##t
         s1
         s2 \voiceOne es'4.^\markup { \finger "3-4"} f'8^5
         \appoggiatura es'8 d'2^\markup { \finger "3-4"} ~ d'8 d'^3 \appoggiatura d' es'^4 f'^5
@@ -62,14 +62,14 @@ revertBeamedStemLength = {
         r8 c'4 s8 s2
         s1
         s4 \voiceThree c'8\rest
-        \override Voice.Stem #'details #'lengths = #'(3.0)
-        c'8 ~ \revert Voice.Stem #'details #'lengths
+        \override Voice.Stem.details.lengths = #'(3.0)
+        c'8 ~ \revert Voice.Stem.details.lengths
         \forceBeamedStemLength #1.5 \tieUp c'4 ~ c'8 b ~ |
         b4 ~ \forceBeamedStemLength #1.0
         b8 a ~ a4 ~ a8 g ~ |
         g4.
-        \override Voice.Stem #'details #'lengths = #'(2.5)
-        \tieDown g8 ~ \revert Voice.Stem #'details #'lengths
+        \override Voice.Stem.details.lengths = #'(2.5)
+        \tieDown g8 ~ \revert Voice.Stem.details.lengths
         \voiceTwo \revertBeamedStemLength g a ~ a g ~ |
         \voiceTwo
         g f ~ f e ~ e d ~ d4 |
@@ -122,7 +122,7 @@ revertBeamedStemLength = {
         bes,8 bes16 a g f e d \tieUp c4 ~ c8 \tieNeutral bes,16^\prall a, |
         g,16 a g f d16.^\prall c32 d e f g a4^\mordent r16 a, bes, c |
         d,4 e,-\prall f,8 g, a,16 bes, a, bes, |
-        c4.( \times 2/3 { bes,32 a, g, f, e, d, } c,2) |
+        c4.( \tuplet 3/2 { bes,32 a, g, f, e, d, } c,2) |
         f,1
       }
       \new Voice {
@@ -158,5 +158,5 @@ revertBeamedStemLength = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }

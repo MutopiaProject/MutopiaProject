@@ -1,4 +1,4 @@
-\version "2.11.9"
+\version "2.26.0"
 
 
 #(use-modules (srfi srfi-39))
@@ -69,7 +69,7 @@
 
   \context {
     \Score
-    \override BarNumber #'padding = #2
+    \override BarNumber.padding = #2
     scriptDefinitions =
     #(append '(("mordent" .
                  ((script-stencil . (feta . ("mordent" . "mordent")))
@@ -100,24 +100,24 @@
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   copyright = #(markup "Copyright © 2007" maintainer)
-  longcopyright = \markup \center-align {
+  longcopyright = \markup \center-column {
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 2.5 License }
   }
 
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \box \center-align {
+    \box \center-column {
       \small \line {
         \copyright
-        \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
+        \with-url "http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
         \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org"
+        Typeset using \with-url "http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+        $(string-append "version " (lilypond-version)) \hspace #-1 .
       }
       \small \line {
-        Sheet music from \with-url #"http://www.MutopiaProject.org"
+        Sheet music from \with-url "http://www.MutopiaProject.org"
         \line {
           \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0
           \teeny .org \hspace #0.5
@@ -129,7 +129,7 @@
       \teeny \line {
         Licensed under the Creative Commons Attributio 2.5 License,
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
+        \with-url "http://creativecommons.org/licenses/by/2.5"
         http://creativecommons.org/licenses/by/2.5
       }
     }

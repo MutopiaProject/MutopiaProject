@@ -436,7 +436,7 @@
         \time 6/8
         \clef tenor
         \partial 8*5
-        \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
+        \once \override Voice.TextScript.extra-offset = #'(-10 . -0.5)
         e8^1_\markup \italic { "P" \super "er" " couplet." } gis-\mordent^3 b4.^5 ~
         b8^4( a^3) gis^2 a4.-\mordent^3 ~
         a8^4( gis-\prall^3) fis^2 gis-\mordent^3 a^4 b^5
@@ -458,7 +458,7 @@
       \clef tenor
       \partial 8*5
       \voiceOne
-      \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
+      \once \override Voice.TextScript.extra-offset = #'(-10 . -0.5)
       a'8^4(_\markup \italic { "2" \super "eme" } gis'-\prall^3) fis'4.^5 ~
       fis'8 gis'^4( fis'^3-\prall) e'4.^5 ~
       e'8 fis'^5 cis'^3 d'4.^5 ~
