@@ -17,7 +17,7 @@ violinIIFirstMov =  \relative b {
     | b ~ b8 r r4
     | r2 fis''8\p r e r
     | ais,2(->  b4) r
-    | e,2->\f e-
+    | e,2->\f e-!
     | e-> ~ e4 r
     | r2 dis8\p r e r
     \tag #'autograph {
