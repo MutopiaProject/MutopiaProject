@@ -1,9 +1,9 @@
-\version "2.14.0"
+\version "2.26.0"
 
 conductormS = \relative c {
   \commonConductor
-  \tag #'score \override Score.SpacingSpanner #'shortest-duration-space = #1.5
-  \tag #'part \override Score.SpacingSpanner #'shortest-duration-space = #1.7
+  \tag #'score \override Score.SpacingSpanner.shortest-duration-space = #1.5
+  \tag #'part \override Score.SpacingSpanner.shortest-duration-space = #1.7
   \time 3/4
   \tag#'score \tempo "Molto Vivace" 2. = 80
   \tag#'part \tempo "Molto Vivace"
@@ -19,21 +19,21 @@ conductormS = \relative c {
   \bar "||"
   \tag#'score \tempo "Poco Sostenuto"
   \tag#'part \tempo "Poco Sost."
-  \once\override Staff.MultiMeasureRest #'minimum-length = #14
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 200 4)
+  \once\override Staff.MultiMeasureRest.minimum-length = #14
+  \set Score.tempoWholesPerMinute = #200/4
   s2.*31
   \scoreBreak
   \mark \default \tempo "a tempo"
-  %\once\override Staff.MultiMeasureRest #'minimum-length = #12
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 240 4)
+  %\once\override Staff.MultiMeasureRest.minimum-length = #12
+  \set Score.tempoWholesPerMinute = #240/4
   \barNumberCheck#TwomS
   s2.*24
   \bar "||" \mark\default
   \barNumberCheck#ThreemS
   s2.*19
-  \once\override Score.RehearsalMark #'break-visibility
+  \once\override Score.RehearsalMark.break-visibility
   = #begin-of-line-invisible
-  \bar "||" \mark \markup\musicglyph #"scripts.coda"
+  \bar "||" \mark \markup\musicglyph "scripts.coda"
   s2.*12
   \mark \default
   \barNumberCheck#FourmS
@@ -84,21 +84,21 @@ conductormS = \relative c {
   \unset Timing.beamExceptions
   s2.*9
   \bar "||"
-  \once\override Score.RehearsalMark #'break-visibility
+  \once\override Score.RehearsalMark.break-visibility
   = #begin-of-line-invisible
-  \mark \markup{"D.C. al " \raise #1.0 \musicglyph #"scripts.coda"}
+  \mark \markup{"D.C. al " \raise #1.0 \musicglyph "scripts.coda"}
   % break before coda
   \decrementBarNumber \thinSkip \bar""
   \break
-  \once\override Score.RehearsalMark #'break-align-symbols = #'(left-edge clef)
-  \mark \markup{\musicglyph #"scripts.coda" "Coda"}
+  \once\override Score.RehearsalMark.break-align-symbols = #'(left-edge clef)
+  \mark \markup{\musicglyph "scripts.coda" "Coda"}
   s2.*22
   \mark \default
   \barNumberCheck#SevenmS
   s2.*28
-  \once\override Score.RehearsalMark #'self-alignment-X = #-1.4
+  \once\override Score.RehearsalMark.self-alignment-X = #-1.4
   \mark \markup{\italic "G. P."}
-  \once\override Staff.MultiMeasureRest #'minimum-length = #7
+  \once\override Staff.MultiMeasureRest.minimum-length = #7
   R2.
   s2. \bar "|."
 }
@@ -170,7 +170,7 @@ timpanimS = \relative c {
     \tag#'score { c4\p r r }
     \tag#'part {
       \thinSkip
-      \once\override Score.BarLine #'break-visibility
+      \once\override Score.BarLine.break-visibility
       = #end-of-line-invisible
       \pageBreak
     }
@@ -201,7 +201,7 @@ timpanimS = \relative c {
   >>
   e4\pp r r |
   \repeat unfold 3 { r4 e8 e e4 | e4 r r } R2.*3
-  %\override MultiMeasureRest #'minimum-length = #8
+  %\override MultiMeasureRest.minimum-length = #8
   R2.
   e4\ff r r
 }
@@ -257,7 +257,7 @@ trianglemS = {
   >>
   \drummode <<
     { s2.\pp s s s s s s s s\< }
-    \repeat unfold 14 { \times 4/6 { tri2.:8 } tri8 r }
+    \repeat unfold 14 { \tuplet 6/4 { tri2.:8 } tri8 r }
     \repeat percent 14 s2.
   >>
   \drummode {

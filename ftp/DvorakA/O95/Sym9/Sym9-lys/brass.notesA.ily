@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 % Variables to hold common motifs.
 % Names end in B for brass, then the measure number
@@ -55,13 +55,13 @@ hornImA = \relative c'' {
   g2->\ff~g g->~g g4 g8 f | g f g f |
   g r f r g, r r4 R2*2
   \barNumberCheck#rehearsalSix
-  g'8 r ef r R2*7 \partcombineSoloIOnce
+  g'8 r ef r R2*7 \once \partCombineSoloI
   \trCueWhile "violin1mA" "violins 8va" #DOWN af R2*4
   c4.\p c8 a g4. c8. e16-. g8-. g-. | g2-> ~g4 r4 R2*15
   \barNumberCheck#rehearsalSeven \partPageBreak
   \cueWhile "trumpet1mA" "trumpet" #UP R2*4
   d2->\ff ~d ~d ~d
-  d4.\ff d8 bf a4. d4. f8 \times2/3{ d8( f) a-. } a4(\fz |
+  d4.\ff d8 bf a4. d4. f8 \tuplet3/2{ d8( f) a-. } a4(\fz |
   f2)\ff ~f ~f ~f
   f8 r8 r4 | f8 r8 r4 | ff8 r8 r4 | e8 r8 r4 | e8\fz r8 r4 R2*3
   d2\ff ~d d->\fz ~ d R2*4
@@ -69,7 +69,7 @@ hornImA = \relative c'' {
   ef2\ff ~ef ef->\fz ~ef R2*4
   e4\ff r8 ds8 | e4 r8 ds8 | e4 r8 e8 | f4 r8 f8 |
   \repeat unfold 6 { fs8 r }
-  \times2/3{ g8\ff\< g g} \times2/3{ gs gs gs }
+  \tuplet3/2{ g8\ff\< g g} \tuplet3/2{ gs gs gs }
   a\fz r r4 R2*15
   \barNumberCheck#rehearsalNine
   R2*8
@@ -154,7 +154,7 @@ hornIImA = \relative c'' {
   \barNumberCheck#rehearsalSeven
   \cueWhile "trumpet1mA" "trumpets" #UP R2*4
   b2->\ff ~b ~b ~b
-  d4.\ff d8 bf-> a4.-> d4. f8 \times2/3{ d8( f) a-. } a4(\fz |
+  d4.\ff d8 bf-> a4.-> d4. f8 \tuplet3/2{ d8( f) a-. } a4(\fz |
   d,2)\ff ~d ~d ~d
   d8 r8 r4 | d8 r8 r4 | df8 r8 r4 | cs8 r8 r4 | cs8\fz r8 r4 R2*3
   b2\ff ~b b->\fz ~ b R2*4
@@ -162,7 +162,7 @@ hornIImA = \relative c'' {
   c2\ff ~c c->\fz ~c R2*4
   cs4\ff r8 bs8 | cs4 r8 bs8 | cs4 r8 cs8 | d4 r8 d8 |
   \repeat unfold 6 { d8 r }
-  \times2/3{ ef8\ff\< ef ef} \times2/3{ e e e }
+  \tuplet3/2{ ef8\ff\< ef ef} \tuplet3/2{ e e e }
   f\fz r r4 R2*15
   \barNumberCheck#rehearsalNine
   R2*8
@@ -174,9 +174,9 @@ hornIImA = \relative c'' {
   c4\fz r R2
   c4\fz r R2*5
   \barNumberCheck#rehearsalTen
-  R2*12 \partcombineSoloIIOnce
+  R2*12 \once \partCombineSoloII
   \cueWhile "flute2mA" "flute" #UP R2*4
-  g2\pp a4-| fs4-| b2-| b,2-|
+  g2\pp a4-! fs4-! b2-! b,2-!
   g'2 a4 fs b4. b,8 | b2 | e,2 ~e\< ~e ~e R2*6\!
   \barNumberCheck#rehearsalEleven
   \trCueWhile "violin1mA" "violins 8va" #UP gs R2*4
@@ -213,7 +213,7 @@ hornIIImA = \relative c'' {
   b16\f r8. r4 b16 r8. r4 |
   b16\f r8. r4 c16 r8. r4 |
   e8-> g8-> e8-> c8-> bf8-> g8->
-  \cueWhile "horn1mA" "horn I" #UP \times 2/3 {e cs' cs} |
+  \cueWhile "horn1mA" "horn I" #UP \tuplet 3/2 {e cs' cs} |
   e16 r8. b16 r8. r2 |
   R1 |
   \barNumberCheck#allegroMolto
@@ -236,7 +236,7 @@ hornIIImA = \relative c'' {
   d4.-> r8 | r4 r8 d,\ff |
   g4.-> r8 | e2\ff R2 e2\ff R2
   \barNumberCheck#rehearsalTwo
-  R2*10 \partcombineSoloIOnce
+  R2*10 \once \partCombineSoloI
   \trCueWhile "clarinet1mA" "clarinet 8va" #UP c R2*4
   \barNumberCheck#rehearsalThree
   <<
@@ -308,7 +308,7 @@ hornIVmA = \relative c'' {
   \cueWhile "cellomA" "cello" #UP {
     R1*3 r8..
   } e32\fz\> e2.~e4\pp r r2
-  R1*4 \partcombineSoloIIOnce
+  R1*4 \once \partCombineSoloII
   r8.. fs,32\ff fs2 r4
   r8.. fs32 fs2 r4
   r8.. fs32 fs8. r16 r8.. fs32 fs8. r16 |
@@ -320,8 +320,8 @@ hornIVmA = \relative c'' {
   b16\f r8. r4 b16 r8. r4 |
   b16\f r8. r4 c16 r8. r4 |
   c8-> g'8-> e8-> c8-> bf8-> g8->
-  \cueWhile "horn1mA" "horn I" #UP \times 2/3 {e cs cs} |
-  e16 r8. \partcombineApartOnce b'16 r8. r2 |
+  \cueWhile "horn1mA" "horn I" #UP \tuplet 3/2 {e cs cs} |
+  e16 r8. \once \partCombineApart b'16 r8. r2 |
   R1 |
   \barNumberCheck#allegroMolto
   e,4.\mf g8\< \noBreak b e4.-> |
@@ -339,7 +339,7 @@ hornIVmA = \relative c'' {
   b8-. b,-. b-.\< b-. b-. b-. b-. b-. |
   \barNumberCheck#rehearsalOne
   e4.\ff g8-. b-. e4.-> | g4->\fz e8-. c-. b-. e,4. |
-  e4 r8 \partcombineApartOnce b' e,4 r8 \partcombineApartOnce b' |
+  e4 r8 \once \partCombineApart b' e,4 r8 \once \partCombineApart b' |
   e,8 r r b'\ff |
   e4. r8 | r4 r8 e,\ff |
   a4.-> r8 | r4 r8 a\ff |
@@ -399,8 +399,8 @@ hornIVmA = \relative c'' {
   d2-> ~d ~d ~d
   s2*0\ff \repeat unfold 4 { c2 R2 }
   \repeat unfold 4 { f4 r }
-  \partcombineApartOnce g8 r f r |
-  \partcombineApartOnce f r \partcombineApartOnce ef r |
+  \once \partCombineApart g8 r f r |
+  \once \partCombineApart f r \once \partCombineApart ef r |
   f8 r ef r g r g r | af4 r4 |
   g8 r g r | c,4 r | f8 r g r |
   c4 r8 b | c4 r8 b | \repeat unfold 4 {c b}
@@ -453,15 +453,15 @@ trumpetImA = \relative c'' {
   R2*2
   \barNumberCheck#rehearsalSix
   g8\ff r g r R2*2
-  r8 b16\f b \times 2/3 {b8 b b} | b r r4 R2*2
-  r8 b16\p\> b \times 2/3 {b8 b b} | b\! r r4 R2*3
+  r8 b16\f b \tuplet 3/2 {b8 b b} | b r r4 R2*2
+  r8 b16\p\> b \tuplet 3/2 {b8 b b} | b\! r r4 R2*3
   \cueWhile "horn1mA" "horn" #DOWN R2*4
   \trCueWhile "flute2mA" "piccolo 15ma" #UP c { R2*3 e,8.\pp gs16 b8 b8 }
   b2~b4 r8 gs16 gs | gs2 ~gs4 r8 e16 e |
   e4 r8 e16 e | e2 | r4 r8 e16 e | e2 | r4 r8 e16 e | e2\< |
   r4\! r8 e16\mf e | e2\< |
   \barNumberCheck#rehearsalSeven
-  f4.\f f8 d8 c4. f4. a8 \times2/3{ f8 a c } c4->~ |
+  f4.\f f8 d8 c4. f4. a8 \tuplet3/2{ f8 a c } c4->~ |
   c2\ff ~c ~c ~c a8 r8 r4 R2*3
   c2\ff ~c ~c ~c c8 r8 r4 | c8 r r4 c8 r r4 | f,8 r r4 R2*4
   bf2\ff ~bf gf2( bf)
@@ -559,15 +559,15 @@ trumpetIImA = \relative c' {
   R2*2
   \barNumberCheck#rehearsalSix
   g8\ff r g r R2*2
-  r8 b16\f b \times 2/3 {b8 b b} | b r r4 R2*2
-  r8 b16\p\> b \times 2/3 {b8 b b} | b\! r r4 R2*3
+  r8 b16\f b \tuplet 3/2 {b8 b b} | b r r4 R2*2
+  r8 b16\p\> b \tuplet 3/2 {b8 b b} | b\! r r4 R2*3
   \cueWhile "horn1mA" "horn" #DOWN R2*4
   \trCueWhile "flute2mA" "piccolo 8va" #UP c { R2*3 e,8.\pp gs16}
   b8 b8 | b2~b4 r8 gs16 gs | gs2 ~gs4 r8 e16 e |
   e4 r8 e16 e | e2 | r4 r8 e16 e | e2 | r4 r8 e16 e | e2\< |
   r4\! r8 e16\mf e | e2\< |
   \barNumberCheck#rehearsalSeven
-  f4.\f f8 d8 c4. f4. a8 \times2/3{ f8 a c } c4->~ |
+  f4.\f f8 d8 c4. f4. a8 \tuplet3/2{ f8 a c } c4->~ |
   c2\ff ~c ~c ~c a8 r8 r4 R2*3
   c2\ff ~c ~c ~c c8 r8 r4 | c8 r r4 c8 r r4 | f,8 r r4 R2*4
   gf2\ff ~gf gf2( gf)
@@ -608,7 +608,7 @@ trumpetIImA = \relative c' {
   fs2-> ~fs fs-> ~fs
   \repeat unfold 4 { e8 g16\< c e4-^ ~e2\! }
   \repeat unfold 4 { c4 r }
-  e,8 r e r \partcombineApartOnce a r e r a r g r b r b r | c4 r4
+  e,8 r e r \once \partCombineApart a r e r a r g r b r b r | c4 r4
   b8 r b r | e,4 r | c'8 r b r |
   b4 r8 b | b4 r8 b16 b| \repeat unfold 4 {b8 b16 b16}
   b2->\fz ~b c->\fz ~c \repeat unfold 4 {c8 c16 c16~}
@@ -677,7 +677,7 @@ tromboneImA = \relative c' {
   \key gs\minor
   R2*34
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   \trCueWhile "violin1mA" "violin 15ma" #UP c, R2*4
   a2\f ~a\> ~a ~a4.\p r8 R2*4
   \key af\major
@@ -720,7 +720,7 @@ tromboneIImA = \relative c' {
   \cueWhile "trumpet1mA" "trumpet" #UP R2*2
   \barNumberCheck#rehearsalOne
   e,4.->\ff g8 b e,4.-> |
-  g4-> \partcombineApart e8 c' \partcombineAutomatic b e,4.-> |
+  g4-> \partCombineApart e8 c' \partCombineAutomatic b e,4.-> |
   g4 r8 fs g4 r8 fs g8 r r4 R2*11
   R2*14
   R2*30
@@ -759,7 +759,7 @@ tromboneIImA = \relative c' {
   \key gs\minor
   R2*34
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   \trCueWhile "violin1mA" "violin 15ma" #UP c, R2*4
   c,2\f ~c\> ~c ~c4.\p r8 R2*4
   \key af\major
@@ -775,7 +775,7 @@ tromboneIImA = \relative c' {
   a2 ~a ~a ~a g\f R2 a\f R2 g\f R2 a\f R2
   \repeat unfold 4 { a4 r }
   g8 r e r |ds r e r |fs r e r | a r b r |
-  a4 r | \partcombineApartOnce b8 r fs r | e4 r |
+  a4 r | \once \partCombineApart b8 r fs r | e4 r |
   a8 r fs r | g4 r8 fs | g4 r8 fs |
   \repeat unfold 4 {g8 fs}
   e4.->\fz g8 b e4.-> g4-> e8 c8 g8 e4 c'8 |
@@ -826,7 +826,7 @@ bassTrombonemA = \relative c {
   ds4-> fs8-. b,-. |
   \barNumberCheck#rehearsalEight
   e4\ff r4 R2*3
-  s2*0\f \repeat unfold 3 {e4-| g-|} e-| g8 c, |
+  s2*0\f \repeat unfold 3 {e4-! g-!} e-! g8 c, |
   f8 r r c f r r c f r r c fs r r c |
   \repeat unfold 6 {c8 r}
   cs8 r d r |
@@ -845,7 +845,7 @@ bassTrombonemA = \relative c {
   \key gs\minor
   R2*34
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   \trCueWhile "violin1mA" "violin 15ma" #UP c, R2*4
   f,2\f ~f\> ~f ~f4.\p r8 R2*4
   \key af\major

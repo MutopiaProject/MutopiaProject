@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 fluteImS = \relative c''' {
   \key e\minor
@@ -29,7 +29,7 @@ fluteImS = \relative c''' {
   e4-. r r R2.*8
   \key e\major
   gs,8(\p b b2~ |
-  b \times2/3{ cs8 b fs }
+  b \tuplet3/2{ cs8 b fs }
   e2) fs4( |
   gs8 b b2~ |
   b8) e( ds cs b4~ |
@@ -38,14 +38,14 @@ fluteImS = \relative c''' {
   fs gs e2~ |
   e4) r r R2.*7 |
   r4 cs'8(\f\< e e4~ |
-  e2)\! \times2/3{ fs8( e cs }
+  e2)\! \tuplet3/2{ fs8( e cs }
   b8 gs8 b2\>~ |
   b2.)\! |
   r4 cs8(\< e e4~ |
-  e2)\! \times2/3{ fs8( e cs }
+  e2)\! \tuplet3/2{ fs8( e cs }
   b8 gs8 b2\>~ |
   b)\! r4 |
-  \override PercentRepeatCounter #'padding = #2.5
+  \override PercentRepeatCounter.padding = #2.5
   <<
     {s2.\p s s\< s s\f s2 s4\> s2 s8 s8\!}
     \tag#'part \repeat percent 7 s2.
@@ -82,7 +82,7 @@ fluteImS = \relative c''' {
   e4 r r |
   R2. |
   e4 r2 |
-  R2. |\partcombineSoloI
+  R2. |\partCombineSoloI
   g,2.\fp\>~ |
   g4 r2\! |
   R2.*10 \partPageBreak
@@ -98,7 +98,7 @@ fluteImS = \relative c''' {
     \context CueVoice {s2.*3 s4 s\stopSlurSpan }
     { R2.*3 r4 r }
   >> af'4(\p |
-  g b,!) r R2.*4 \partcombineAutomatic
+  g b,!) r R2.*4 \partCombineAutomatic
   r4 r c,4\p |
   c4. c8 e-. r |
   e4. e8 g-. r |
@@ -148,7 +148,7 @@ fluteImS = \relative c''' {
   c4 r r R2.*9
   s2. %coda
   R2.*20
-  \trCueWhile "horn1mS" "horn 8vb" #UP c'' R2.*2 \partcombineSoloIOnce
+  \trCueWhile "horn1mS" "horn 8vb" #UP c'' R2.*2 \once \partCombineSoloI
   \cueWhile "oboe1mS" "oboe" #UP R2.*2
   fs,2\f\< a4-. |
   cs-. fs2-> |
@@ -172,7 +172,7 @@ fluteIImS = \relative c''' {
   e8\f e e2~ |
   e2. |
   b8 b b2~ |
-  b2. R2.*8 \partcombineSoloIIOnce
+  b2. R2.*8 \once \partCombineSoloII
   r4 b8-.\p b-. b4-. |
   e,-. e-. r |
   r fs-. a-. |
@@ -206,14 +206,14 @@ fluteIImS = \relative c''' {
   R2.*11
   \cueWhile "clarinet1mS" "clarinet" #UP R2.*5
   r4 a,8(\f\< cs cs4~ |
-  cs2)\! \times2/3{ ds8( cs a }
+  cs2)\! \tuplet3/2{ ds8( cs a }
   gs8 e8 gs2\>~ |
   gs2.)\! |
   r4 a8(\< cs cs4~ |
-  cs2)\! \times2/3{ ds8( cs a }
+  cs2)\! \tuplet3/2{ ds8( cs a }
   gs8 e8 gs2\>~ |
   gs)\! r4 |
-  \override PercentRepeatCounter #'padding = #2.5
+  \override PercentRepeatCounter.padding = #2.5
   <<
     {s2.\p s s\< s s\f s2 s4\> s2 s8 s8\!}
     \tag#'part \repeat percent 7 s2.
@@ -311,12 +311,12 @@ fluteIImS = \relative c''' {
   \barNumberCheck#SixmS
   R2.*9
   s2. %coda
-  R2.*4 \partcombineSoloII
+  R2.*4 \partCombineSoloII
   \trCueWhile "horn3mS" "horn 8vb" #UP c'' R2.*4
   r4 g8\p g g4-. | c,4-. c-. r |
   r4 g'8 g g4-. | c,4-. c-. r R2.*4
   r4 gs'8 gs gs4-. | cs,4-. cs-. r |
-  r4 gs'8 gs gs4-. | cs,4-. cs-. r R2.*4 \partcombineAutomatic
+  r4 gs'8 gs gs4-. | cs,4-. cs-. r R2.*4 \partCombineAutomatic
   fs2\f\< a4-. |
   cs-. fs2-> |
   a->\ff fs4-. |
@@ -339,7 +339,7 @@ oboeImS = \relative c'' {
   e8\f e e2~ |
   e2. |
   b8 b b2~ |
-  b2. R2.*8 \partcombineSoloIOnce
+  b2. R2.*8 \once \partCombineSoloI
   r4 b'8-.\p b-. b4-. |
   e,-. e-. r |
   r fs-. a-. |
@@ -374,16 +374,16 @@ oboeImS = \relative c'' {
   e4-. r r R2.*8
   \key e\major
   gs,8(\p b) b2~ |
-  b2\! \times2/3{ cs8( b fs }
+  b2\! \tuplet3/2{ cs8( b fs }
   e2) fs4( | gs8 b b2~ |
   b8) e( ds cs b4~ | b8) cs( b gs b4 ~ |
   b8) gs( fs gs b gs | fs gs e2~ | e4) r r R2.*7
   r4 cs'8(\f\< e e4~ |
-  e2)\! \times2/3{ fs8( e cs }
+  e2)\! \tuplet3/2{ fs8( e cs }
   b8 gs8 b2\>~ |
   b2.)\! |
   r4 cs8(\< e e4~ |
-  e2)\! \times2/3{ fs8( e cs }
+  e2)\! \tuplet3/2{ fs8( e cs }
   b8 gs8 b2\>~ |
   b)\! r4 |
   gs'8\p gs gs gs a[ a] | gs gs gs gs a[ a] |
@@ -419,7 +419,7 @@ oboeImS = \relative c'' {
   e2.(\fp\> | e4) r\! r |
   R2.*10
   \barNumberCheck#FourmS
-  R2.*11 \partcombineSoloI
+  R2.*11 \partCombineSoloI
   <<
     \tag#'part {
       \cueWhile "violamS" "viola" #DOWN
@@ -428,7 +428,7 @@ oboeImS = \relative c'' {
     } {
       R2.*5 r4 r4
     }
-  >> af4(\p | g b,) r | R2.*3 \partcombineAutomatic
+  >> af4(\p | g b,) r | R2.*3 \partCombineAutomatic
   r4 r c4\p |
   c4. c8 e-. r |
   e4. e8 g-. r |
@@ -456,11 +456,11 @@ oboeImS = \relative c'' {
   c2.*5/6\startTrillSpan s8\stopTrillSpan |
   b8( g' b,) r a r |
   g2~\startTrillSpan g8\stopTrillSpan r R2.*7
-  \partcombineSoloI
+  \partCombineSoloI
   \repeat unfold 4 {
     \cueWhile "violin1mS" "strings" #UP R2.
     \cueWhile "flute1mS" "winds" #UP R2.
-  } \partcombineAutomatic
+  } \partCombineAutomatic
   c4.\p c8 e r |
   e4. e8 g r |
   g2.~ |
@@ -480,12 +480,12 @@ oboeImS = \relative c'' {
   \barNumberCheck#SixmS
   R2.*9
   s2. %coda
-  R2.*4 \partcombineSoloI
+  R2.*4 \partCombineSoloI
   \trCueWhile "horn3mS" "horn 8vb" #UP c'' R2.*4
   r4 g8\p g g4-. | c,4-. c-. r |
   r4 g'8 g g4-. | c,4-. c-. r R2.*4
   r4 gs'8 gs gs4-. | cs,4-. cs-. r |
-  r4 gs'8 gs gs4-. | cs,4-. cs-. r R2.*2 \partcombineAutomatic
+  r4 gs'8 gs gs4-. | cs,4-. cs-. r R2.*2 \partCombineAutomatic
   fs,2\f a4-. |
   cs-. fs2-> |
   fs,2\< a4-. |
@@ -540,11 +540,11 @@ oboeIImS = \relative c'' {
   R2.*11
   \trCueWhile "clarinet1mS" "clarinet 8va" #UP c R2.*5
   r4 a,8(\f\< cs cs4~ |
-  cs2)\! \times2/3{ ds8( cs a }
+  cs2)\! \tuplet3/2{ ds8( cs a }
   gs8 e8 gs2\>~ |
   gs2.)\! |
   r4 a8(\< cs cs4~ |
-  cs2)\! \times2/3{ ds8( cs a }
+  cs2)\! \tuplet3/2{ ds8( cs a }
   gs8 e8 gs2\>~ |
   gs)\! r4 |
   e'8\p e e e ds[ ds] | e e e e ds[ ds] |
@@ -613,7 +613,7 @@ oboeIImS = \relative c'' {
   c8( e c) r b r |
   a2.*5/6\startTrillSpan s8\stopTrillSpan |
   g8( b g) r fs r |
-  e2~\startTrillSpan e8\stopTrillSpan r \partcombineSoloIIOnce R2.*15
+  e2~\startTrillSpan e8\stopTrillSpan r \once \partCombineSoloII R2.*15
   c'4.\p c8 c r |
   c4. c8 e r |
   e2.~ | e2 e4 |
@@ -659,7 +659,7 @@ clarinetImS = \relative c''{
   \tag #'part \mark "in A"
   \transposition a
   g'8\f g g2~ | g2. |
-  d8 d d2~ | d2. R2.*8 \partcombineSoloIOnce
+  d8 d d2~ | d2. R2.*8 \once \partCombineSoloI
   \cueWhile "oboe1mS" "flute & oboe" #UP {
     R2. r4
   } d8-.\p d-. d4-. | g,-. g-. r |
@@ -689,7 +689,7 @@ clarinetImS = \relative c''{
     \context CueVoice {s2. s4 s2\stopSlurSpan}
     R2.*2
   >>
-  b8(\mp\< d d2~ | d) \times2/3{ e8(\mf d b } | g2 a4) |
+  b8(\mp\< d d2~ | d) \tuplet3/2{ e8(\mf d b } | g2 a4) |
   b8(\< d) d2~ | d8\! g( fs e) d4~ | d8 e( d b) d4~ |
   d8 b(\> a b d b | a b g2)\! R2.*8
   <<
@@ -722,7 +722,7 @@ clarinetImS = \relative c''{
   bf2.\pp~ | bf~ | bf~ | bf~ |
   \barNumberCheck#FourmS
   bf4 r r
-  R2.*2 \partcombineSoloI
+  R2.*2 \partCombineSoloI
   \trCueWhile "flute1mS" "flute I 8va" #UP ef {
     R2. r4 r
   }g''(\p | fs bf,!) r R2.*11
@@ -730,7 +730,7 @@ clarinetImS = \relative c''{
     \tag#'part \cueWhile "violin1mS" "violin" #UP
     \context CueVoice {s2.*4 s2 s4\stopSlurSpan}
     R2.*5
-  >> \partcombineAutomatic
+  >> \partCombineAutomatic
   bf4.\p bf8 bf-. r | bf4. bf8 bf-. r |
   bf2. ~ | bf2 bf4 |
   bf4. bf8 ef4 |
@@ -752,8 +752,8 @@ clarinetImS = \relative c''{
   bf2\startTrillSpan ~ bf8\stopTrillSpan r R2.*8
   d2\startTrillSpan ~ d8\stopTrillSpan r R2.
   d2\startTrillSpan ~ d8\stopTrillSpan r R2.
-  \times4/6 f2.:8 f8 r R2.
-  \times4/6 f2.:8 f8 r |
+  \tuplet6/4 f2.:8 f8 r R2.
+  \tuplet6/4 f2.:8 f8 r |
   bf4.\p bf8 bf r | bf4. bf8 bf r |
   bf2. ~ | bf2 bf4 |
   bf4. bf8 ef r |
@@ -817,7 +817,7 @@ clarinetIImS = \relative c'' {
   g4-. r r R2.*8
   \key g\major
   R2.*8
-  b8(\mp\< d d2~ | d) \times2/3{ e8(\mf d b } | g2 a4) |
+  b8(\mp\< d d2~ | d) \tuplet3/2{ e8(\mf d b } | g2 a4) |
   b8(\< d) d2~ | d8\! g( fs e) d4~ | d8 e( d b) d4~ |
   d8 b(\> a b d b | a b g2)\! R2.*8
   b2:8\p c4:8 b2:8 c4:8 b2:8\< c4:8 b2:8 c4:8 b2.:8\f
@@ -877,8 +877,8 @@ clarinetIImS = \relative c'' {
   g2\startTrillSpan ~ g8\stopTrillSpan r R2.*8
   g2\startTrillSpan\p ~ g8\stopTrillSpan r R2.
   g2\startTrillSpan ~ g8\stopTrillSpan r R2.
-  \times4/6 f2.:8 f8 r R2.
-  \times4/6 f2.:8 f8 r |
+  \tuplet6/4 f2.:8 f8 r R2.
+  \tuplet6/4 f2.:8 f8 r |
   g'4.\p g8 g r | g4. g8 g r |
   g2. ~ | g2 g4 |
   g4. g8 g r |
@@ -937,14 +937,14 @@ bassoonImS = \relative c' {
   b-> e,4->~ | e e'2-> |
   d-> cs4->~ | cs c2-> |
   b8 a g4 c | b8 a g4 c | b8 a g4 c | b8 a g4 r R2.*4
-  \partcombineSoloIOnce r4 e'8(\p c b) r |
+  \once \partCombineSoloI r4 e'8(\p c b) r |
   r4 e8( c b) r |
   r4 e8( c b) r |
   r4 e8( cs b) r |
   \key e\major
   r4 e8( cs b4~ | b2.)~ | b2.~ | b4 r r R2.*4
   r4 e8(\p cs b4~ | b2.)~ | b2.~ | b2.~ | b4 r r R2.*11
-  gs8(\p b) b2~ | b \times2/3{ cs8(\< b fs } |
+  gs8(\p b) b2~ | b \tuplet3/2{ cs8(\< b fs } |
   e2 fs4) |
   gs8( b b2~ | b8)\f e( ds cs) b4~ | b8 gs( fs gs b\> gs |
   fs gs e2) s2.*0\!
@@ -982,7 +982,7 @@ bassoonImS = \relative c' {
   c2.( | b4) r r
   R2.*4
   \barNumberCheck#FourmS
-  R2.*3\partcombineSoloI
+  R2.*3\partCombineSoloI
   <<
     {
       \trCueWhile "flute1mS" "flute 15ma" #UP c, {s2. s2}
@@ -991,7 +991,7 @@ bassoonImS = \relative c' {
       R2.*3
     }
   >>
-  r4 af'2\p~ | af2.~ | af2 r4 R2.*8\partcombineAutomatic
+  r4 af'2\p~ | af2.~ | af2 r4 R2.*8\partCombineAutomatic
   <<
     \tag#'part \trCueWhile "violin1mS" "violin 15ma" #UP c,
     \context CueVoice {s2.*4 s2 s4\stopSlurSpan}
@@ -1065,7 +1065,7 @@ bassoonIImS = \relative c {
   \key e\major
   R2.*20
   \trCueWhile "oboe1mS" "oboe 8va" #UP c R2.*4
-  gs8(\p b) b2~ | b \times2/3{ cs8(\< b fs } |
+  gs8(\p b) b2~ | b \tuplet3/2{ cs8(\< b fs } |
   e2 fs4) |
   gs8( b b2~ | b8)\p e( ds cs) b4~ | b8 gs( fs gs b\> gs |
   fs gs e2) s2.*0\!

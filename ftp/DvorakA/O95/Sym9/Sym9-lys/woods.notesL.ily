@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 % The fermatas seven measures after mark 5
 % This goes in parallel << >> with the music starting at mark 5
@@ -17,58 +17,58 @@ fluteImL = \relative c' {
       \barNumberCheck#OnemL
       r2
     }
-  >> \times2/3{r8(\pp f af} \times2/3{ df f af) } |
+  >> \tuplet3/2{r8(\pp f af} \tuplet3/2{ df f af) } |
   df2( d)\scoreDynamicsOff df(\< d) df2\fz\< ef | f1->\ff~f4 r r2 R1*7
-  R2 R1*7 \partcombineSoloIOnce
-  \trCueWhile "hornsmL" "horn 8vb" #UP dff'' R1*3 \partcombineSoloIOnce
+  R2 R1*7 \once \partCombineSoloI
+  \trCueWhile "hornsmL" "horn 8vb" #UP dff'' R1*3 \once \partCombineSoloI
   \transposedCueDuring "horn1mL" #UP dff'' R1
   \key cs\minor
   \barNumberCheck#TwomL
-  \times2/3{e,8(\pp ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{e8(\< ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{ b8( gs b } cs4\f a16 cs b a b4)\> |
-  gs \times2/3{ b8( gs b } cs2)\p |
-  \times2/3{e8(\p\< ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{e8( ds cs} cs4~cs8 e8 ds cs) |
-  cs16( e) gs-. gs-. gs4. fs8( \times4/5{ e16[ fs a gs fs] } cs'1)-^\f\>
+  \tuplet3/2{e,8(\pp ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{e8(\< ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{ b8( gs b } cs4\f a16 cs b a b4)\> |
+  gs \tuplet3/2{ b8( gs b } cs2)\p |
+  \tuplet3/2{e8(\p\< ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{e8( ds cs} cs4~cs8 e8 ds cs) |
+  cs16( e) gs-. gs-. gs4. fs8( \tuplet5/4{ e16[ fs a gs fs] } cs'1)-^\f\>
   s1*0\! R1*5
   e,2(\p\< fs4 gs b4. cs16 b) b16(gs8.~gs4) |
   fs4.(\> gs8 a4 e) |
   e2(\pp fs4 e8.\prall cs16 cs1)\>~ |
   \barNumberCheck#ThreemL
-  cs8\! r \times2/3{ cs8( ds e } fs2 | gs8) r
-  \times2/3{ cs,8(\< ds e } fs2) | gs2( a4)\f gs~ |
+  cs8\! r \tuplet3/2{ cs8( ds e } fs2 | gs8) r
+  \tuplet3/2{ cs,8(\< ds e } fs2) | gs2( a4)\f gs~ |
   gs8(\> fs ds e~e fs e ds | cs)\! r
-  \times2/3{ e(\p\< fs gs } a2 | gs8)\! r
-  \times2/3{ e(\< fs gs } \acciaccatura b8 a2)\f |
+  \tuplet3/2{ e(\p\< fs gs } a2 | gs8)\! r
+  \tuplet3/2{ e(\< fs gs } \acciaccatura b8 a2)\f |
   \acciaccatura b8 a2\< \acciaccatura e'8 d2
   \acciaccatura a'8 gs2.(\fz\> e8 cs) | bs8\! r r4 r2 R1*5
   R1*12 \partPageBreak
   \barNumberCheck#FourmL
   \cueWhile "oboe1mL" "oboe" #UP R1
-  \override Script #'script-priority = #0
+  \override Script.script-priority = #0
   gs8(\p\trill^\markup\tiny\sharp cs16)
   r bs8(\trill cs16) r
   fs\prall(ds cs) r bs8(\trill cs16) r |
-  \times4/6{ es16[-. fs-. gs-. es-. ds-. cs]-. }
-  \times4/6{ ds16[-. es-. fs-. es-. ds-. cs]-. }
-  \times2/3{ ds->[ es fs] } \times2/3{ es-> gs r }
-  \times2/3{ fs->[ es ds] } \times2/3{ es-> cs r }
-  \once\override Script #'outside-staff-priority = #40
-  \once\override TextScript #'outside-staff-priority = #200
+  \tuplet6/4{ es16[-. fs-. gs-. es-. ds-. cs]-. }
+  \tuplet6/4{ ds16[-. es-. fs-. es-. ds-. cs]-. }
+  \tuplet3/2{ ds->[ es fs] } \tuplet3/2{ es-> gs r }
+  \tuplet3/2{ fs->[ es ds] } \tuplet3/2{ es-> cs r }
+  \once\override Script.outside-staff-priority = #40
+  \once\override TextScript.outside-staff-priority = #200
   gs'1*7/8\trill^\markup\tiny\sharp\< s8\!
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   e2\ff~e8 r r4
-  r4 a,16.[\ff cs32] \times2/3{ e16-. e-. e-. } e2 |
-  r4 a,16.[ cs32] \times2/3{ e16-.\> e-. e-. } e4
-  a,16.[ cs32] \times2/3{ e16-. e-. e-. } |
+  r4 a,16.[\ff cs32] \tuplet3/2{ e16-. e-. e-. } e2 |
+  r4 a,16.[ cs32] \tuplet3/2{ e16-.\> e-. e-. } e4
+  a,16.[ cs32] \tuplet3/2{ e16-. e-. e-. } |
   e1~e8\! r r4 r2
   \key df\major
   \barNumberCheck#FivemL
@@ -87,7 +87,7 @@ fluteIImL = \relative c' {
     R1*2
     \barNumberCheck#OnemL
     r2
-  } \times2/3{r8(\pp f af} \times2/3{ df f af) } |
+  } \tuplet3/2{r8(\pp f af} \tuplet3/2{ df f af) } |
   af2( g) af(\< bf) bf2\fz\< bf4-> c-> | df1->\ff~df4 r r2 R1*7
   R2 R1*11
   \key cs\minor
@@ -102,15 +102,15 @@ fluteIImL = \relative c' {
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs''16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs''16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   e2\ff~e8 r r4
-  r4 a,16.[\ff cs32] \times2/3{ e16-. e-. e-. } e2 |
-  r4 a,16.[ cs32] \times2/3{ e16-.\> e-. e-. } e4
-  a,16.[ cs32] \times2/3{ cs16-. cs-. cs-. } |
+  r4 a,16.[\ff cs32] \tuplet3/2{ e16-. e-. e-. } e2 |
+  r4 a,16.[ cs32] \tuplet3/2{ e16-.\> e-. e-. } e4
+  a,16.[ cs32] \tuplet3/2{ cs16-. cs-. cs-. } |
   cs1~cs8\! r r4 r2
   \key df\major
   \barNumberCheck#FivemL
@@ -118,7 +118,7 @@ fluteIImL = \relative c' {
     R1*22
     \fermataSection
   >>
-  \partcombineSoloIIOnce
+  \once \partCombineSoloII
   \trCueWhile "cellomL" "cello 8vb" #DOWN c'' R1
   \cueWhile "violin1mL" "violin" #UP R1
   df1\pp~df4 r r2 R1
@@ -134,51 +134,51 @@ oboeImL = \relative c'' {
   \transposedCueDuring "horn1mL" #DOWN dff' R1
   \key cs\minor
   \barNumberCheck#TwomL
-  \times2/3{e8(\pp ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{e8(\< ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{ b8( gs b } cs4\f a16 cs b a b4)\> |
-  gs \times2/3{ b8( gs b } cs2)\p |
-  \times2/3{e8(\p\< ds cs} cs4~cs8 e8 ds cs) |
-  \times2/3{e8( ds cs} cs4~cs8 e8 ds cs) |
-  cs16( e) gs-. gs-. gs4. fs8( \times4/5{ e16[ fs a gs fs] }
+  \tuplet3/2{e8(\pp ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{e8(\< ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{ b8( gs b } cs4\f a16 cs b a b4)\> |
+  gs \tuplet3/2{ b8( gs b } cs2)\p |
+  \tuplet3/2{e8(\p\< ds cs} cs4~cs8 e8 ds cs) |
+  \tuplet3/2{e8( ds cs} cs4~cs8 e8 ds cs) |
+  cs16( e) gs-. gs-. gs4. fs8( \tuplet5/4{ e16[ fs a gs fs] }
   cs'1*7/8)-^\f\> s8\!
   gs,2(\pp a4 gs)| a1\<~a4\! gs2(~gs8\> a) |
   a4( fs a gs)\pp gs1 |
   e'2(\p\< fs4 gs b4. cs16 b) b16(gs8.~gs4) |
   fs4.(\> gs8 a4 e) |
   e2(\pp fs4 e8.\prall cs16 cs1)\>~ |
-  cs8\! r \times2/3{ cs8( ds e } fs2 | gs8) r
-  \times2/3{ cs,8(\< ds e } fs2) | gs2( a4)\f gs~ |
+  cs8\! r \tuplet3/2{ cs8( ds e } fs2 | gs8) r
+  \tuplet3/2{ cs,8(\< ds e } fs2) | gs2( a4)\f gs~ |
   gs8(\> fs ds e~e fs e ds | cs)\! r
-  \times2/3{ e(\p\< fs gs } a2 | gs8)\! r
-  \times2/3{ e(\< fs gs } \acciaccatura b8 a2)\f |
+  \tuplet3/2{ e(\p\< fs gs } a2 | gs8)\! r
+  \tuplet3/2{ e(\< fs gs } \acciaccatura b8 a2)\f |
   \acciaccatura b8 a2\< \acciaccatura e8 d2
   \acciaccatura a'8 gs2.(\fz\> e8 cs) | bs8\! r r4 r2 R1*5
   % tag to avoid warning due to simltaneous grace note in cello
   R1*9 \tag#'part \pageBreak
   \cueWhile "violin1mL" "violin" #DOWN R1*3
   \barNumberCheck#FourmL
-  \times4/6{ es16[-. fs-. gs-. es-. ds-. cs]-. }
-  \times4/6{ ds16[-. es-. fs-. es-. ds-. cs]-. }
-  \times2/3{ ds[ es fs] } \times2/3{ es[ gs] r }
-  \times2/3{ fs[ es ds] } \times2/3{ es[ cs] r } |
+  \tuplet6/4{ es16[-. fs-. gs-. es-. ds-. cs]-. }
+  \tuplet6/4{ ds16[-. es-. fs-. es-. ds-. cs]-. }
+  \tuplet3/2{ ds[ es fs] } \tuplet3/2{ es[ gs] r }
+  \tuplet3/2{ fs[ es ds] } \tuplet3/2{ es[ cs] r } |
   gs1\p
-  \override Script #'script-priority = #0
+  \override Script.script-priority = #0
   gs8(\p\trill^\markup\tiny\sharp cs16) r bs8(\trill cs16) r
   fs\prall(ds cs) r bs8(\trill cs16) r |
   gs'1*7/8\trill^\markup\tiny\sharp\< s8\!
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   a2\ff~a8 r r4
-  r4 a,16.[\ff cs32] \times2/3{ e16-. e-. e-. } e2 |
-  r4 a,16.[ cs32] \times2/3{ e16-.\> e-. e-. } e4
-  a,16.[ cs32] \times2/3{ e16-. e-. e-. } |
+  r4 a,16.[\ff cs32] \tuplet3/2{ e16-. e-. e-. } e2 |
+  r4 a,16.[ cs32] \tuplet3/2{ e16-.\> e-. e-. } e4
+  a,16.[ cs32] \tuplet3/2{ e16-. e-. e-. } |
   e1~e8\! r r4 r2
   \key df\major
   \barNumberCheck#FivemL
@@ -187,10 +187,10 @@ oboeImL = \relative c'' {
     \fermataSection
   >>
   \cueWhile "violin1mL" "violin" #DOWN R1*2
-  \partcombineSoloI R1
+  \partCombineSoloI R1
   r2 af,8\(\p df f af bf2 af4.\) r8 R1*8
   \trCueWhile "cellomL" "cello 8vb" #DOWN c'' R1
-  \partcombineAutomatic
+  \partCombineAutomatic
   f1(\p\> af)\pp~af4 r r2 R1
 }
 
@@ -249,22 +249,22 @@ oboeIImL = \relative c'' {
   cs8\! r r4 r2 R1*25 \partPageBreak
   \cueWhile "oboe1mL" "oboe I" #UP R1
   gs1\p
-  \override Script #'script-priority = #0
+  \override Script.script-priority = #0
   gs8(\p\trill^\markup\tiny\sharp cs16) r bs8(\trill cs16) r
   fs\prall(ds cs) r bs8(\trill cs16) r |
   gs'1*7/8\trill^\markup\tiny\sharp\< s8\!
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   e2\ff~e8 r r4
-  r4 a,16.[\ff cs32] \times2/3{ e16-. e-. e-. } e2 |
-  r4 a,16.[ cs32] \times2/3{ e16-.\> e-. e-. } e4
-  a,16.[ cs32] \times2/3{ cs16-. cs-. cs-. } |
+  r4 a,16.[\ff cs32] \tuplet3/2{ e16-. e-. e-. } e2 |
+  r4 a,16.[ cs32] \tuplet3/2{ e16-.\> e-. e-. } e4
+  a,16.[ cs32] \tuplet3/2{ cs16-. cs-. cs-. } |
   cs1~cs8\! r r4 r2
   \tag #'score \set Staff.shortInstrumentName="E H"
   \tag #'score \set Staff.soloIIText="English horn"
@@ -306,7 +306,7 @@ clarinetImL = \relative c'{
   ef1 g2(\pp a) g1\< af!\fz\< bf->\ff~bf4 r4 r2 R1*7
   R2
   R1 \cueWhile "oboe2mL" "English Horn" #UP R1*4
-  f8.[(\p\> ef16 f8 c] ef2) s1*0\! \partcombineUnisonoOnce
+  f8.[(\p\> ef16 f8 c] ef2) s1*0\! \once \partCombineUnisono
   \tag #'score \set Staff.shortInstrumentName="Cl(A)"
   \transposition a
   R1*5
@@ -315,7 +315,7 @@ clarinetImL = \relative c'{
   \cueWhile "flute1mL" "flute" #UP R1*2
   \inA g,1\p\< g1*7/8\f\> s8\!
   e'2(\pp fs4 g) b(\< a2 c4~ c4)\! b~b8 a8(~a g) |
-  \tag#'score \once\override PhrasingSlur #'direction = #UP
+  \tag#'score \once\override PhrasingSlur.direction = #UP
   g4\(\> fs a g8\prall\pp fs | g16 e8.~ e2.~ e1\)\< a2\fz( d,) |
   f4.(\> d8 g4 b,) c2.(\pp b4) | b1*7/8\> s8\!
   e,16(\pp g b g e g b g c, e a e c e a e)|
@@ -330,29 +330,29 @@ clarinetImL = \relative c'{
   b,2(\pp e) | g4( f2 a4~a) g4(~g8 fs4 e8) |
   e2. ds8(b') b2~b8 r b,(ds) |
   e2(\< fs4 g) | a2(\mf g) f(\> g4 e) |
-  \tag#'score \once\override PhrasingSlur #'direction = #UP
+  \tag#'score \once\override PhrasingSlur.direction = #UP
   e2.\(\p\> ds4 e8\)\! r r4 r2 R1*2 \partPageBreak
   \cueWhile "oboe1mL" "oboe" #UP R1
-  \times4/6{ gs16[( a b gs fs e] }
-  \times4/6{ fs16[ gs a gs fs e]) }
-  \times2/3{ fs->[( gs a] } \times2/3{ gs-> b) r }
-  \times2/3{ a->[( gs fs] } \times2/3{ gs-> e) r }
+  \tuplet6/4{ gs16[( a b gs fs e] }
+  \tuplet6/4{ fs16[ gs a gs fs e]) }
+  \tuplet3/2{ fs->[( gs a] } \tuplet3/2{ gs-> b) r }
+  \tuplet3/2{ a->[( gs fs] } \tuplet3/2{ gs-> e) r }
   b'16-. b-. b-. b-. b4:16-.\< b:16-. b:16-.
-  \override Script #'script-priority = #0
+  \override Script.script-priority = #0
   b8(\f\trill^\markup\tiny\sharp e16) r ds8(\trill\< e16) r
   a\prall(fs e) r ds8(\trill e16) r\!|
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ b16[ b b b b b16]~ }
-      \repeat unfold 5 \times4/6 b4.:16~
-      \times 4/6 b:16
+      \repeat unfold 2 \tuplet6/4{ b16[ b b b b b16]~ }
+      \repeat unfold 5 \tuplet6/4 b4.:16~
+      \tuplet 6/4 b:16
     }
   >>
   g'2\ff~g8 r r4
-  r4 c,16.[\ff e32] \times2/3{ g16 g g } g2 |
-  r4 c,16.[ e32] \times2/3{ g16\> g g } g4
-  c,16.[ e32] \times2/3{ g16 g g } |
+  r4 c,16.[\ff e32] \tuplet3/2{ g16 g g } g2 |
+  r4 c,16.[ e32] \tuplet3/2{ g16\> g g } g4
+  c,16.[ e32] \tuplet3/2{ g16 g g } |
   g1~g8\! r r4 r2
   \tag #'score \set Staff.shortInstrumentName=
   \markup\concat{"Cl(B"\flat")"}
@@ -390,13 +390,13 @@ clarinetIImL = \relative c' {
   \key e\minor
   R1*4
   \cueWhile "flute1mL" "flute" #UP R1*2
-  \tag#'part \inA \partcombineApart
+  \tag#'part \inA \partCombineApart
   e1\p\< b1*7/8\f\> s8\!
   e'1\pp g4(\< f2 a4~ a4)\! g~g8 fs8(~fs e) |
-  \tag#'score \once\override PhrasingSlur #'direction = #DOWN
+  \tag#'score \once\override PhrasingSlur.direction = #DOWN
   e2.\(\> ds4\pp | e16 g,8.~ g2.~ g4\) r r2 | d'2\fz( g,) |
   f'4.(\> d8 g4 b,) c2.(\pp b8 a) | g1*7/8\> s8\!
-  \barNumberCheck#ThreemL \partcombineAutomatic
+  \barNumberCheck#ThreemL \partCombineAutomatic
   e16(\pp g b g e g b g c, e a e c e a e)|
   e16( g b g e\< g b g c, e a e c e a e)|
   b16( d fs d b e g e a,\f g' fs\> e d fs b fs)|
@@ -407,32 +407,32 @@ clarinetIImL = \relative c' {
   b,(\fz g') g(b,) b(g')\> g(b,) b(g') g(b,) b(g') g(b,) |
   b,8\! r8 r4 r2 R1*5 \partPageBreak
   g2(\pp c4 b) | c1 c4(b2) b8(c) |
-  c4( a c b) | b2 ~ b8 r \partcombineApart r4 |\partcombineAutomatic
+  c4( a c b) | b2 ~ b8 r \partCombineApart r4 |\partCombineAutomatic
   b2(\< e2) | fs2(\mf d) | c4.(\> d8 e4 b) |
-  \tag#'score \once\override PhrasingSlur #'direction = #DOWN
+  \tag#'score \once\override PhrasingSlur.direction = #DOWN
   c2.\(\p\> b4~b8\)\! r r4 r2 R1*2
   \barNumberCheck#FourmL
   \cueWhile "oboe1mL" "oboe" #UP R1
-  \times4/6{ gs'16[(\p a b gs fs e] }
-  \times4/6{ fs16[ gs a gs fs e]) }
-  \times2/3{ fs->[( gs a] } \times2/3{ gs-> b) r }
-  \times2/3{ a[( gs fs] } \times2/3{ gs e) r }
+  \tuplet6/4{ gs'16[(\p a b gs fs e] }
+  \tuplet6/4{ fs16[ gs a gs fs e]) }
+  \tuplet3/2{ fs->[( gs a] } \tuplet3/2{ gs-> b) r }
+  \tuplet3/2{ a[( gs fs] } \tuplet3/2{ gs e) r }
   e16-. e-. e-. e-. e4:16-.\< e:16-. e:16-.
-  \override Script #'script-priority = #0
+  \override Script.script-priority = #0
   b8(\f\trill^\markup\tiny\sharp e16) r ds8(\trill\< e16) r
   a\prall(fs e) r ds8(\trill e16) r\!|
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ b'16[ b b b b b16]~ }
-      \repeat unfold 5 \times4/6 b4.:16~
-      \times 4/6 b:16
+      \repeat unfold 2 \tuplet6/4{ b'16[ b b b b b16]~ }
+      \repeat unfold 5 \tuplet6/4 b4.:16~
+      \tuplet 6/4 b:16
     }
   >>
   c2\ff~c8 r r4
-  r4 c16.[\ff e32] \times2/3{ g16 g g } g2 |
-  r4 c,16.[ e32] \times2/3{ e16\> e e } e4
-  \partcombineChordsOnce c16.[ e32] \times2/3{ e16 e e } |
+  r4 c16.[\ff e32] \tuplet3/2{ g16 g g } g2 |
+  r4 c,16.[ e32] \tuplet3/2{ e16\> e e } e4
+  \once \partCombineChords c16.[ e32] \tuplet3/2{ e16 e e } |
   e1~e8\! r r4 r2
   \tag #'score \set Staff.shortInstrumentName
   = \markup\concat{"Cl(B"\flat")"}
@@ -471,15 +471,15 @@ bassoonImL = \relative c {
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs'16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs'16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   e1\ff
-  r4 a16.[\ff cs32] \times2/3{ e16 e e } e2 |
-  r4 a,16.[ cs32] \times2/3{ e16\> e e } e4
-  a,16.[ cs32] \times2/3{ e16 e e } |
+  r4 a16.[\ff cs32] \tuplet3/2{ e16 e e } e2 |
+  r4 a,16.[ cs32] \tuplet3/2{ e16\> e e } e4
+  a,16.[ cs32] \tuplet3/2{ e16 e e } |
   e1~e8\! r r4 r2
   \key df\major
   \barNumberCheck#FivemL
@@ -521,15 +521,15 @@ bassoonIImL = \relative c {
   <<
     { s1\mf\< s1\f\< }
     {
-      \repeat unfold 2 \times4/6{ gs16[ gs gs gs gs gs16]~ }
-      \repeat unfold 5 \times4/6 gs4.:16~
-      \times 4/6 gs:16
+      \repeat unfold 2 \tuplet6/4{ gs16[ gs gs gs gs gs16]~ }
+      \repeat unfold 5 \tuplet6/4 gs4.:16~
+      \tuplet 6/4 gs:16
     }
   >>
   cs1\ff
-  r4 a'16.[\ff cs32] \times2/3{ e16 e e } e2 |
-  r4 a,16.[ a32] \times2/3{ cs16\> cs cs } cs4
-  \partcombineChordsOnce a16.[ a32] \times2/3{ cs16 cs cs } |
+  r4 a'16.[\ff cs32] \tuplet3/2{ e16 e e } e2 |
+  r4 a,16.[ a32] \tuplet3/2{ cs16\> cs cs } cs4
+  \once \partCombineChords a16.[ a32] \tuplet3/2{ cs16 cs cs } |
   cs1~cs8\! r r4 r2
   \key df\major
   \barNumberCheck#FivemL

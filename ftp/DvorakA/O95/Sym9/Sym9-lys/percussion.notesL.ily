@@ -1,9 +1,9 @@
-\version "2.14.0"
+\version "2.26.0"
 
 conductormL = \relative c {
   \commonConductor
-  \tag #'score \override Score.SpacingSpanner #'shortest-duration-space = #1.5
-  \tag #'part \override Score.SpacingSpanner #'shortest-duration-space = #1.7
+  \tag #'score \override Score.SpacingSpanner.shortest-duration-space = #1.5
+  \tag #'part \override Score.SpacingSpanner.shortest-duration-space = #1.7
   \time 4/4
   \tag#'score \tempo "Largo" 4 = 52
   \tag#'part \tempo "Largo"
@@ -20,25 +20,25 @@ conductormL = \relative c {
   \time 4/4
   s1*11 \bar "||"
   \mark \default \barNumberCheck#TwomL
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 68 4)
+  \set Score.tempoWholesPerMinute = #68/4
   \tag#'score \tempo "Un poco più mosso"
   \tag#'part \tempo "Più mosso"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #12
+  \once\override Staff.MultiMeasureRest.minimum-length = #12
   s1*7
-  \once\override Score.RehearsalMark #'self-alignment-X = #LEFT
-  \tag#'score \tempo\markup\medium\italic"poco ritard."
-  \tag#'part \tempo\markup\medium\italic"rit."
+  \once\override Score.RehearsalMark.self-alignment-X = #LEFT
+  \tag#'score \tempo\markup\normal-weight\italic"poco ritard."
+  \tag#'part \tempo\markup\normal-weight\italic"rit."
   s1
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 64 4)
+  \set Score.tempoWholesPerMinute = #64/4
   \tag#'score \tempo "Poco meno mosso"
   \tag#'part \tempo "Meno"
   s1*10
   \mark \default \barNumberCheck#ThreemL
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 68 4)
+  \set Score.tempoWholesPerMinute = #68/4
   \tag#'score \tempo "Poco più mosso"
   \tag#'part \tempo "Più"
   s1*14
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4)
+  \set Score.tempoWholesPerMinute = #60/4
   \tempo "Meno"
   s1*12
   \scoreBreak
@@ -48,16 +48,16 @@ conductormL = \relative c {
   \mark \default \barNumberCheck#FivemL
   \tag#'part \tempo "Tempo I"
   \tag#'score \tempo "Meno mosso, Tempo I"
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 52 4)
+  \set Score.tempoWholesPerMinute = #52/4
   s1*18
-  \tempo\markup\medium\italic"rit."
+  \tempo\markup\normal-weight\italic"rit."
   s1
-  \tempo\markup\medium\italic"a tempo"
+  \tempo\markup\normal-weight\italic"a tempo"
   s1*5
-  \tempo\markup\medium\italic"rit."
+  \tempo\markup\normal-weight\italic"rit."
   s1
   \tempo "Molto Adagio"
-  \once\override Staff.MultiMeasureRest #'minimum-length = #16
+  \once\override Staff.MultiMeasureRest.minimum-length = #16
   s1*2 \bar "|."
 }
 

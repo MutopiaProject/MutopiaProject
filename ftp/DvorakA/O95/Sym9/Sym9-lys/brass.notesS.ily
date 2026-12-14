@@ -1,17 +1,17 @@
-\version "2.14.0"
+\version "2.26.0"
 
 hornImS = \relative c' {
   \transposition e
   \tag#'part \mark "in E"
   r8 c'\f c2~ | c2. |
-  r8 g g2~ | g2. \partcombineUnisono R2.*28
+  r8 g g2~ | g2. \partCombineUnisono R2.*28
   <<
     \tag#'part {
       \transposedCueDuring "violin1mS" #DOWN af
       {s2.*4^\markup\tiny"violin 8va"}
       \transposedCueDuring "violin1mS" #UP af {s2.*4 s4 }
     }{
-      R2.*8 r4 \partcombineAutomatic
+      R2.*8 r4 \partCombineAutomatic
     }
   >> c2->\ff |
   bf-> a4->~ | a af2-> |
@@ -27,13 +27,13 @@ hornImS = \relative c' {
   c8 c c4 d |
   c8 c c4 d |
   c r r R2.*8
-  R2.*20 \partcombineSoloIOnce
+  R2.*20 \once \partCombineSoloI
   \trCueWhile "flute1mS" "flute 8va" #UP af R2.*4
   c8\p c c c b[ b] | c c c c b[ b] |
   c\< c c c b[ b] | c c c c b[ b] |
   c\mf c c c b[ b] | c c c c b[\> b] |
   b[ b] c c c c\!
-  \barNumberCheck#TwomS R2.*10 \partcombineSoloIOnce
+  \barNumberCheck#TwomS R2.*10 \once \partCombineSoloI
   \trCueWhile "violin1mS" "violin 8va" #UP af R2.*4
   bf2\mf df4 |
   b2\< d4 |
@@ -114,13 +114,13 @@ hornIImS = \relative c {
   c c'2->\ff |
   c c4~ | c c2 |
   c c4~ | c c2 |
-  c c4~ | c c2 | \partcombineApart
+  c c4~ | c c2 | \partCombineApart
   c8 c c4 c |
   c8 c c4 c |
   c8 c c4 c |
-  c \partcombineAutomatic r r R2.*8 R2.*31
+  c \partCombineAutomatic r r R2.*8 R2.*31
   \barNumberCheck#TwomS
-  R2.*8 \partcombineSoloIIOnce
+  R2.*8 \once \partCombineSoloII
   \trCueWhile "violin1mS" "violin 8va" #UP af R2.*6
   g2\mf g4 |
   gs2\< gs4 |
@@ -183,16 +183,16 @@ hornIImS = \relative c {
 hornIIImS = \relative c'' {
   \transposition e
   \tag#'part \mark "in E"
-  R2.*12 \partcombineSoloIOnce
+  R2.*12 \once \partCombineSoloI
   \trCueWhile "oboe1mS" "oboe 8va" #UP af R2.*8
   c2.->\p ~ | c4 r r R2.*2
-  c2.->\p ~ | c4 r r R2.*6 \partcombineUnisono
+  c2.->\p ~ | c4 r r R2.*6 \partCombineUnisono
   <<
     {
       \cueWhile "violin1mS" "violin" #UP {s2.*4 s4}
       \trCueWhile "violin1mS" "violin 8va" #UP af {s2 s2.*3 s4 }
     }{
-      R2.*8 r4 \partcombineAutomatic
+      R2.*8 r4 \partCombineAutomatic
     }
   >> c2->\ff | bf2-> a!4->~| a4 af2-> |
   g2 c,4~| c4 c'2-> | bf2-> a4-> ~| a4 af2-> | g2 c,4~ |
@@ -301,7 +301,7 @@ hornIVmS = \relative c' {
       R2.*8 r4
     }
   >> c2->\ff | c2-> c4->~| c4 c2-> |
-  c2 \partcombineApart c4~| c4 \partcombineAutomatic  c2-> |
+  c2 \partCombineApart c4~| c4 \partCombineAutomatic  c2-> |
   c2-> c4-> ~| c c2-> | c c4~ |
   \barNumberCheck#OnemS
   c4 g'8\ff g g4 | c, c r |
