@@ -28,7 +28,8 @@
 ;;;   unknown-styles
 ;;;                 Path of each piece whose style field matches no style,
 ;;;                 followed by the field
-;;;   collections   Key, title, and Mutopia IDs of each collection
+;;;   collections   Key, title, and Mutopia IDs of each collection, and
+;;;                 its description when it has one
 ;;;   pieces        Pieces that engraved
 ;;;
 ;;; A piece takes each field from the header field mutopiaX when it has

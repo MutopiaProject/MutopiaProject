@@ -8,3 +8,4 @@
 *.log
 *.mp3
 *.ogg
+!mozstrq/notes-*.png
