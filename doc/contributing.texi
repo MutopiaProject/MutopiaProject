@@ -1,0 +1,85 @@
+@node Contributing
+@chapter Contributing
+
+The @uref{https://github.com/MutopiaProject/MutopiaProject/wiki, wiki}
+describes how to contribute through GitHub.  The
+@uref{http://www.mutopiaproject.org/contribute.html, contribution page}
+on the website describes how to submit music by email.
+
+@menu
+* Commit messages::             The format of commit messages.
+@end menu
+
+@node Commit messages
+@section Commit messages
+
+Write the subject line as @samp{@var{area}: @var{description}}, as in
+the Linux kernel and Nixpkgs.  Keep the subject to about 72 characters.
+
+@subsection Area
+
+The area is the deepest directory that contains every file the commit
+changes.  Paths under @file{ftp/} are written relative to @file{ftp/}.
+All other paths are written relative to the repository root.
+
+@table @asis
+@item One piece
+The piece directory, as in
+@samp{BachJS/BWV776/bach-invention-05: fix left-hand note in bar 17}.
+
+@item Several pieces in one opus
+@samp{@var{Composer}/@var{Opus}}, as in
+@samp{BurgmullerJFF/O100: update to LilyPond 2.24}.
+
+@item Several pieces by one composer
+@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}.
+
+@item Pieces by several composers
+@samp{treewide}, as in @samp{treewide: remove \pointAndClickOff}.
+
+@item Files outside @file{ftp/}
+The directory or file, as in
+@samp{datafiles: add collection to collections.dat}.
+@end table
+
+The area ends at the piece directory and never includes a @file{-lys}
+directory or a file name.  For example, the area for
+@file{ftp/ChopinFF/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys/chopin-op23-ballade-1-defs.ly}
+is @samp{ChopinFF/O23/chopin-op23-ballade-1}.
+
+Directory names are copied exactly, including case, and are not
+abbreviated or translated.  If the subject is too long, shorten the
+description.  A new piece uses the directory that the commit creates for
+it.  The area is the path that @samp{git log -- ftp/@var{area}} accepts.
+
+A commit whose files belong to two unrelated areas, such as a new piece
+and its entry in @file{datafiles/collections.dat}, is split into two
+commits.
+
+@subsection Description
+
+The description begins with a lowercase verb in the imperative mood and
+has no final period.  A commit that adds a new piece uses the
+description @samp{init}, as Nixpkgs does for a new package, because the
+area already names the piece.
+
+@table @asis
+@item New piece
+@samp{Hulak-ArtemovskyS/StoitYavirNadVodoiu: init}
+
+@item Note correction
+@samp{BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9}
+
+@item LilyPond update
+@samp{ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.24}
+@end table
+
+The commit body states what changed and cites the source edition, with
+the page or bar number.
+
+@subsection Pull requests
+
+Pull request titles use the same format.  A squash merge uses the pull
+request title as the commit subject.  A pull request that adds several
+pieces keeps one @samp{init} commit per piece and is merged by rebasing
+instead of squashing.

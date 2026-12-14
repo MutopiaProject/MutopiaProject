@@ -1,0 +1,30 @@
+\input texinfo
+@setfilename mutopia.info
+@documentencoding UTF-8
+@settitle Mutopia Project Manual
+
+@dircategory Music
+@direntry
+* Mutopia: (mutopia).           Contributing to the Mutopia Project.
+@end direntry
+
+@titlepage
+@title Mutopia Project Manual
+@end titlepage
+
+@contents
+
+@node Top
+@top Mutopia Project Manual
+
+The Mutopia Project offers sheet music based on editions in the public
+domain.  This manual is for contributors to its archive and to the
+tooling that engraves the archive and builds the website.
+
+@menu
+* Contributing::                Submitting music and writing commits.
+@end menu
+
+@include contributing.texi
+
+@bye
