@@ -38,7 +38,7 @@
   | \tuplet 3/2 { f16[ \fingerNoPad gis---1^\scrI_2_\scrII a---2] b( a b) d,(_2 c d) } b'16._\scrI[ d,32] \tuplet 3/2 { \undo\fingerUnderSlur d16-3( c b) } c8 ~ \tuplet 3/2 { c16[ e--\open fis---1] gis!( a-1 b) }
   | c4 ~ \tuplet 3/2 { c16 b-- a-- } bes8 ~ \tuplet 3/2 { bes16 a---2 gis---1 } a8-1 ~ \tuplet 3/2 { a16[ g-- f!--] e( dis e) }
   | \tuplet 3/2 { d'16([ c b]) } c16. a32 b8.\trill_( a16) a4 r
-  \mark
+  \mark \default
   | R1*1
   \mbreak
   %30
@@ -53,7 +53,7 @@
   \mbreak
   | \tuplet 3/2 { c16[ bes'( aes)] c,--\( aes'( g)\) b,!--\([ g'( f)\)] c--\( f-3( ees)\) d( fis g) } g,8 r4
   | R1*2
-  \mark \undo \fingerNoStaffPad \revFingerNoStaffPad
+  \mark \default \undo \fingerNoStaffPad \revFingerNoStaffPad
   | a4-4\p ~ \tuplet 3/2 {  a16[ f\( e] f a-1 d\) } d8\(^[ g,^\scrTrillPar-2] ~ \tuplet 3/2 { g16\)[ e\(-1 d] e g-1 c\) }
   \mbreak
   %40
