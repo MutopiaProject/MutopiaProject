@@ -81,5 +81,5 @@ engraving script change, whatever the modification times of the files.
 On every push to master, GitHub Actions splits the pieces over 16 jobs
 that each run ``make pack`` and cache their output.  One more job runs
 ``make unpack`` and ``make site`` on the outputs of all of them and
-deploys ``dist/`` to GitHub Pages.  ``nix flake check`` builds three
+deploys ``dist/`` to GitHub Pages.  ``nix flake check`` builds five
 pieces and the website around them.

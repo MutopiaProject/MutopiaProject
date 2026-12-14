@@ -48,6 +48,19 @@ check-pieces: $(PIECE_META) ## Fail if a piece did not engrave, listing them
 	  cat $(BUILD)/failed.txt >&2; exit 1; \
 	fi
 
+# LilyPond warns of each character that no font it finds can draw, and
+# leaves the character out of the score
+.PHONY: check-glyphs
+check-glyphs: $(PIECE_META) ## Fail if a score lacks characters for want of a font, listing them
+	$(file >$(BUILD)/logs.list,$(PIECES:%=$(LOGS)/%.log))
+	@xargs --arg-file=$(BUILD)/logs.list awk '/warning: no glyph for character/ { print FILENAME; nextfile }' | \
+	  sed -e 's|^$(LOGS)/||' -e 's|\.log$$||' | sort >$(BUILD)/glyphs.txt
+	@if [[ -s $(BUILD)/glyphs.txt ]]; then \
+	  printf '%s of %s pieces lack characters, with logs in $(LOGS):\n' \
+	    "$$(wc -l <$(BUILD)/glyphs.txt)" '$(words $^)' >&2; \
+	  cat $(BUILD)/glyphs.txt >&2; exit 1; \
+	fi
+
 .PHONY: prune
 prune: ## Remove the outputs of the pieces that no longer exist
 ifneq ($(strip $(PIECES_UNDER)),)
