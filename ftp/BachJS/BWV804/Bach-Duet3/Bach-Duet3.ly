@@ -117,3 +117,4 @@ staffHarpsichord = \new PianoStaff {
   line-width = 18.0\cm
   ragged-bottom = ##f
   ragged-last-bottom = ##f
+}
