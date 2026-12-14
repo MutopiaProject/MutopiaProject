@@ -1,7 +1,8 @@
 # Composers of the archive, one table each.  The key of a table is the
-# directory of the composer under ftp/.  site/catalog.jq writes the name
-# that the website shows from the fields: the name, the real name in
-# parentheses, and the dates in parentheses.
+# directory of the composer under ftp/, and "make check-composers" fails
+# when a directory of a piece has no table here.  site/catalog.jq writes
+# the name that the website shows from the fields: the name, the real name
+# in parentheses, and the dates in parentheses.
 #
 # Fields, of which only name is required:
 #

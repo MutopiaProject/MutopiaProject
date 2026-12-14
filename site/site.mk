@@ -12,6 +12,8 @@ CATALOG := $(BUILD)/catalog.json
 COMPOSERS := $(BUILD)/composers.json
 DATAFILES := $(addprefix datafiles/,instruments.dat styles.dat collections.dat)
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
+# Keys of the composers of the pieces, which are their first directories
+PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
 $(COMPOSERS): datafiles/composers.toml
 	@mkdir -p -- $(@D)
@@ -31,6 +33,20 @@ $(CATALOG): $(PIECE_META) $(COMPOSERS) $(DATAFILES) site/catalog.jq
 
 .PHONY: catalog
 catalog: $(CATALOG) ## Join the metadata of the pieces into $(CATALOG)
+
+# Keys of the composers go through a file, as the lists of check-pieces do.
+# jq reads the file as one line of keys separated by spaces.
+.PHONY: check-composers
+check-composers: $(COMPOSERS) ## Fail if the composer of a piece has no entry in datafiles/composers.toml, listing them
+	$(file >$(BUILD)/composers.list,$(PIECE_COMPOSERS))
+	@jq --raw-input --raw-output --slurpfile composers $(COMPOSERS) \
+	  'splits(" ") | select(length > 0 and (in($$composers[0]) | not))' \
+	  $(BUILD)/composers.list >$(BUILD)/unknown-composers.txt
+	@if [[ -s $(BUILD)/unknown-composers.txt ]]; then \
+	  printf '%s of %s composer directories have no entry in datafiles/composers.toml:\n' \
+	    "$$(wc -l <$(BUILD)/unknown-composers.txt)" '$(words $(PIECE_COMPOSERS))' >&2; \
+	  cat $(BUILD)/unknown-composers.txt >&2; exit 1; \
+	fi
 
 .PHONY: summary
 summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown

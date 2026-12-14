@@ -70,7 +70,9 @@ are.  ``PIECES_UNDER=ftp/BachJS`` limits a build to the pieces under a
 directory.  Each directory directly under ``ftp/`` is the key of a
 composer in ``datafiles/composers.toml``, which gives the name and the
 dates that the website shows.  ``make check`` lists the pieces that did
-not engrave, with their logs in ``build/logs/``.
+not engrave, with their logs in ``build/logs/``, the pieces whose scores
+lack characters, and the composers that have no entry in
+``datafiles/composers.toml``.
 
 ``make site`` builds the website from the metadata of the pieces and the
 data files in ``datafiles/`` with
