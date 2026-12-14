@@ -1,21 +1,30 @@
 # Website, included by the Makefile at the root.
 #
 # The catalog in $(BUILD)/catalog.json joins the metadata of the pieces
-# with the data files.  Haunt reads it with site/haunt.scm and writes the
-# pages into $(BUILD)/site, which replaces everything in $(DIST) but ftp/.
-# Pagefind then indexes the piece pages for the search page.
+# with the data files in datafiles/.  taplo first converts the composers in
+# datafiles/composers.toml to JSON for jq, and the catalog gives each the
+# name that the website shows.  Haunt reads the catalog with site/haunt.scm
+# and writes the pages into $(BUILD)/site, which replaces everything in
+# $(DIST) but ftp/.  Pagefind then indexes the piece pages for the search
+# page.
 
 CATALOG := $(BUILD)/catalog.json
-DATAFILES := $(addprefix datafiles/,composers.dat instruments.dat styles.dat collections.dat)
+COMPOSERS := $(BUILD)/composers.json
+DATAFILES := $(addprefix datafiles/,instruments.dat styles.dat collections.dat)
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
+
+$(COMPOSERS): datafiles/composers.toml
+	@mkdir -p -- $(@D)
+	taplo get --file-path=$< --output-format=json >$@.tmp
+	mv -- $@.tmp $@
 
 # The list of metadata files goes through a file, since a recipe is one
 # argument of the shell, which Linux limits to 128 KiB
-$(CATALOG): $(PIECE_META) $(DATAFILES) site/catalog.jq
+$(CATALOG): $(PIECE_META) $(COMPOSERS) $(DATAFILES) site/catalog.jq
 	@mkdir -p -- $(@D)
 	$(file >$@.list,$(PIECE_META))
 	xargs --arg-file=$@.list cat -- | jq --slurp --sort-keys --from-file site/catalog.jq \
-	  --arg lilypond '$(LILYPOND_VERSION)' \
+	  --arg lilypond '$(LILYPOND_VERSION)' --slurpfile composers $(COMPOSERS) \
 	  $(foreach f,$(DATAFILES),--rawfile $(basename $(notdir $(f))) $(f)) >$@.tmp
 	mv -- $@.tmp $@
 	rm -f -- $@.list

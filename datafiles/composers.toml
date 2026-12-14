@@ -1,0 +1,1664 @@
+# Composers of the archive, one table each.  The key of a table is the
+# directory of the composer under ftp/.  site/catalog.jq writes the name
+# that the website shows from the fields: the name, the real name in
+# parentheses, and the dates in parentheses.
+#
+# Fields, of which only name is required:
+#
+#   name            Name as printed, such as "J. S. Bach"
+#   real-name       Real name behind the pseudonym in name
+#   born, died      Years of birth and death, each shown as ? when missing
+#   born-approx,    Approximation of the year: "circa" for c.1582,
+#   died-approx     "uncertain" for 1687?, or "century" for 15??, whose
+#                   year is then 1500
+#   born-alt,       Other possible year, shown as 1582/83 within the same
+#   died-alt        century and as "1599 or 1601" otherwise
+#   living          True for a living composer, shown without a death year
+#   floruit         Years of activity instead of the dates, as [first, last]
+#                   or [year]
+#   floruit-approx  "circa" for fl. c.1750
+#   undated         True for a collective name, such as Anonymous, shown
+#                   without dates
+
+[AbtF]
+name = "F. Abt"
+born = 1819
+died = 1885
+
+[AdamA]
+name = "A. Adam"
+born = 1803
+died = 1856
+
+[AdamsS]
+name = "S. Adams"
+born = 1844
+died = 1913
+
+[AguadoD]
+name = "D. Aguado"
+born = 1784
+died = 1849
+
+[AlbenizIMF]
+name = "I. M. F. Albéniz"
+born = 1860
+died = 1909
+
+[AlkanCV]
+name = "C.-V. Alkan"
+born = 1813
+died = 1888
+
+[AllegriG]
+name = "G. Allegri"
+born = 1582
+born-approx = "circa"
+died = 1652
+
+[AlyabyevA]
+name = "A. Alyabyev"
+born = 1787
+died = 1851
+
+[AmendolaA]
+name = "A. Amendola"
+
+[AndreJ]
+name = "J. André"
+born = 1741
+died = 1799
+
+[ArbanJB]
+name = "J.-B. Arban"
+born = 1825
+died = 1889
+
+[ArbeauT]
+name = "T. Arbeau"
+born = 1519
+died = 1595
+
+[ArchangelskyA]
+name = "A. Archangelsky"
+born = 1846
+died = 1924
+
+[AriostiOA]
+name = "O. A. Ariosti"
+born = 1666
+died = 1729
+
+[ArneT]
+name = "T. Arne"
+born = 1710
+died = 1788
+
+[AscherJ]
+name = "J. Ascher"
+born = 1829
+died = 1869
+
+[BachCPE]
+name = "C. P. E. Bach"
+born = 1714
+died = 1788
+
+[BachJS]
+name = "J. S. Bach"
+born = 1685
+died = 1750
+
+[BainJLM]
+name = "J. L. M. Bain"
+born = 1840
+born-approx = "circa"
+died = 1925
+
+[BaltzarT]
+name = "T. Baltzar"
+born = 1631
+born-approx = "circa"
+died = 1663
+
+[BanchieriA]
+name = "A. Banchieri"
+born = 1567
+born-approx = "circa"
+died = 1634
+
+[BanisterJ]
+name = "J. Banister"
+born = 1624
+born-approx = "circa"
+died = 1679
+
+[BanksJK]
+name = "J. K. Banks"
+born = 1987
+living = true
+
+[BarbellaE]
+name = "E. Barbella"
+born = 1718
+died = 1777
+
+[BartokB]
+name = "B. Bartók"
+born = 1881
+died = 1945
+
+[BeethovenLv]
+name = "L. V. Beethoven"
+born = 1770
+died = 1827
+
+[BehrF]
+name = "F. Behr"
+born = 1837
+died = 1898
+
+[BendaJA]
+name = "J. A. Benda"
+born = 1722
+died = 1795
+
+[BenoitP]
+name = "P. Benoit"
+born = 1834
+died = 1901
+
+[BishopHR]
+name = "H. R. Bishop"
+born = 1786
+died = 1855
+
+[BizetG]
+name = "G. Bizet"
+born = 1838
+died = 1875
+
+[BlakeB]
+name = "B. Blake"
+born = 1751
+died = 1827
+
+[BlissPP]
+name = "P. P. Bliss"
+born = 1838
+died = 1876
+
+[BlumenthalJ]
+name = "J. Blumenthal"
+born = 1829
+died = 1908
+
+[BoismortierJBd]
+name = "J. B. de Boismortier"
+born = 1689
+died = 1755
+
+[BortnianskyD]
+name = "D. Bortniansky"
+born = 1751
+died = 1825
+
+[BourgeoisL]
+name = "L. Bourgeois"
+born = 1510
+born-approx = "circa"
+died = 1560
+
+[BradburyWB]
+name = "W. B. Bradbury"
+born = 1816
+died = 1868
+
+[BrahmsJ]
+name = "J. Brahms"
+born = 1833
+died = 1897
+
+[BreyC]
+name = "C. Brey"
+born = 1954
+living = true
+
+[BrownCJ]
+name = "C. J. Brown"
+born = 1947
+died = 2016
+
+[BruchM]
+name = "M. Bruch"
+born = 1838
+died = 1920
+
+[BrucknerA]
+name = "A. Bruckner"
+born = 1824
+died = 1896
+
+[BurgmullerJFF]
+name = "J. F. F. Burgmüller"
+born = 1806
+died = 1874
+
+[BurnsD]
+name = "D. Burns"
+born = 1959
+living = true
+
+[BuxtehudeD]
+name = "D. Buxtehude"
+born = 1637
+born-approx = "circa"
+died = 1707
+
+[CarcassiM]
+name = "M. Carcassi"
+born = 1792
+died = 1853
+
+[CareyH]
+name = "H. Carey"
+born = 1687
+born-approx = "uncertain"
+died = 1743
+
+[CarulliF]
+name = "F. Carulli"
+born = 1770
+died = 1841
+
+[CaudiosoD]
+name = "D. Caudioso"
+born = 1700
+born-approx = "century"
+
+[CavalliniE]
+name = "E. Cavallini"
+born = 1807
+died = 1874
+
+[CecereC]
+name = "C. Cecere"
+born = 1706
+died = 1761
+
+[CeresiniG]
+name = "G. Ceresini"
+born = 1584
+died = 1659
+
+[ChabrierEA]
+name = "E. A. Chabrier"
+born = 1841
+died = 1894
+
+[CharpentierMA]
+name = "M.-A. Charpentier"
+born = 1643
+died = 1704
+
+[ChopinFF]
+name = "F. F. Chopin"
+born = 1810
+died = 1849
+
+[Claribel]
+name = "Claribel"
+real-name = "C. A. Barnard"
+born = 1830
+died = 1869
+
+[ClarkFS]
+name = "F. S. Clark"
+born = 1840
+died = 1883
+
+[ClementiM]
+name = "M. Clementi"
+born = 1752
+died = 1832
+
+[CocchiG]
+name = "G. Cocchi"
+born = 1712
+died = 1796
+
+[ComeauO]
+name = "O. Comeau"
+born = 1924
+died = 1971
+
+[CorelliA]
+name = "A. Corelli"
+born = 1653
+died = 1713
+
+[CorneliusP]
+name = "P. Cornelius"
+born = 1824
+died = 1874
+
+[CosteN]
+name = "N. Coste"
+born = 1805
+died = 1883
+
+[CouperinF]
+name = "F. Couperin"
+born = 1668
+died = 1733
+
+[CroftW]
+name = "W. Croft"
+born = 1678
+died = 1727
+
+[CrottiA]
+name = "Arcangelo Crotti"
+born = 1500
+born-approx = "century"
+died = 1606
+
+[CrugerJ]
+name = "J. Cruger"
+born = 1598
+died = 1662
+
+[CzernyC]
+name = "C. Czerny"
+born = 1791
+died = 1857
+
+[DandrieuJ]
+name = "J.-F. Dandrieu"
+born = 1681
+died = 1738
+
+[DebussyC]
+name = "C. Debussy"
+born = 1862
+died = 1918
+
+[DelmetP]
+name = "P. Delmet"
+born = 1862
+died = 1904
+
+[DevienneF]
+name = "F. Devienne"
+born = 1759
+died = 1803
+
+[DiabelliA]
+name = "A. Diabelli"
+born = 1781
+died = 1858
+
+[DickinsonCJ]
+name = "C. J. Dickinson"
+born = 1822
+died = 1883
+
+[DoaneWH]
+name = "W. H. Doane"
+born = 1832
+died = 1915
+
+[DonizettiG]
+name = "G. Donizetti"
+born = 1797
+died = 1848
+
+[DoonanSC]
+name = "S. C. Doonan"
+born = 1952
+living = true
+
+[DowlandJ]
+name = "J. Dowland"
+born = 1563
+died = 1626
+
+[DubuqueA]
+name = "Alexandre Dubuque"
+born = 1812
+died = 1898
+
+[DukasP]
+name = "P. Dukas"
+born = 1865
+died = 1935
+
+[DussekJL]
+name = "J. L. Dussek"
+born = 1760
+died = 1812
+
+[DuyseFv]
+name = "F. Van Duyse"
+born = 1843
+died = 1910
+
+[DvorakA]
+name = "A. Dvořák"
+born = 1841
+died = 1904
+
+[DykesJB]
+name = "J. B. Dykes"
+born = 1823
+died = 1876
+
+[EcclesH]
+name = "H. Eccles"
+born = 1670
+died = 1742
+
+[ElgarE]
+name = "E. Elgar"
+born = 1857
+died = 1934
+
+[EllorJ]
+name = "J. Ellor"
+born = 1819
+died = 1899
+
+[ElveyGJ]
+name = "G. J. Elvey"
+born = 1816
+died = 1893
+
+[EmmettDD]
+name = "D. D. Emmett"
+born = 1815
+died = 1904
+
+[FarinelM]
+name = "M. Farinel"
+born = 1649
+died = 1726
+
+[FaureG]
+name = "G. Fauré"
+born = 1845
+died = 1924
+
+[FieldJ]
+name = "J. Field"
+born = 1782
+died = 1837
+
+[FischerJKF]
+name = "J. K. F. Fischer"
+born = 1665
+died = 1746
+
+[FosterSC]
+name = "S. C. Foster"
+born = 1826
+died = 1864
+
+[FranckC]
+name = "C. Franck"
+born = 1822
+died = 1890
+
+[FranzR]
+name = "R. Franz"
+born = 1815
+died = 1862
+
+[FriedrichII]
+name = "Friedrich II of Prussia"
+born = 1712
+died = 1786
+
+[FrobergerJJ]
+name = "J. J. Froberger"
+born = 1616
+died = 1667
+
+[FuchsR]
+name = "R. Fuchs"
+born = 1847
+died = 1927
+
+[GabelloneG]
+name = "G. Gabellone"
+born = 1727
+died = 1796
+
+[GalileiV]
+name = "V. Galilei"
+born = 1520
+died = 1591
+
+[GastoldiG]
+name = "G. Gastoldi"
+born = 1556
+died = 1622
+
+[GauntlettHJ]
+name = "H. J. Gauntlett"
+born = 1805
+died = 1876
+
+[GershwinG]
+name = "G. Gershwin"
+born = 1898
+died = 1937
+
+[GervasioGB]
+name = "G. B. Gervasio"
+born = 1725
+born-approx = "circa"
+died = 1785
+died-approx = "circa"
+
+[GesualdoC]
+name = "C. Gesualdo"
+born = 1566
+died = 1613
+
+[GiardiniFd]
+name = "Felice de Giardini"
+born = 1716
+died = 1796
+
+[GibbonsO]
+name = "O. Gibbons"
+born = 1583
+died = 1625
+
+[GigoutE]
+name = "E. Gigout"
+born = 1844
+died = 1925
+
+[GiordanoG]
+name = "G. Giordano"
+born = 1748
+died = 1798
+
+[GiulianiM]
+name = "M. Giuliani"
+born = 1781
+died = 1829
+
+[GiulianoG]
+name = "G. Giuliano"
+floruit = [1750]
+floruit-approx = "circa"
+
+[GlaserCG]
+name = "C. G. Glaser"
+born = 1784
+died = 1829
+
+[GlazunovA]
+name = "A. Glazunov"
+born = 1865
+died = 1936
+
+[GlinkaM]
+name = "Mikhail Glinka"
+born = 1804
+died = 1857
+
+[GloverCW]
+name = "C. W. Glover"
+born = 1797
+died = 1868
+
+[GobbaertsL]
+name = "L. Streabbog"
+real-name = "J. L. Gobbaerts"
+born = 1835
+died = 1886
+
+[GossJ]
+name = "J. Goss"
+born = 1800
+died = 1880
+
+[GossecFJ]
+name = "F.-J. Gossec"
+born = 1734
+died = 1829
+
+[GottschalkLM]
+name = "L. M. Gottschalk"
+born = 1829
+died = 1869
+
+[GounodC]
+name = "C. Gounod"
+born = 1818
+died = 1893
+
+[GranadosE]
+name = "Enrique Granados"
+born = 1867
+died = 1916
+
+[GrandiA]
+name = "A. Grandi"
+born = 1577
+died = 1630
+
+[GreiterM]
+name = "M. Greiter"
+born = 1500
+died = 1552
+
+[GreatorexHW]
+name = "H. W. Greatorex"
+born = 1816
+died = 1853
+
+[GriegE]
+name = "E. Grieg"
+born = 1843
+died = 1907
+
+[GrignyNd]
+name = "N. de Grigny"
+born = 1672
+died = 1703
+
+[GruberFX]
+name = "F. X. Gruber"
+born = 1787
+died = 1863
+
+[HallRB]
+name = "R. B. Hall"
+born = 1858
+died = 1907
+
+[HandelGF]
+name = "G. F. Handel"
+born = 1685
+died = 1759
+
+[HanonCL]
+name = "C. L. Hanon"
+born = 1819
+died = 1900
+
+[HasseJA]
+name = "J. A. Hasse"
+born = 1699
+died = 1783
+
+[HastingsT]
+name = "T. Hastings"
+born = 1784
+died = 1872
+
+[HattonJ]
+name = "J. Hatton"
+died = 1793
+
+[HaydnFJ]
+name = "F. J. Haydn"
+born = 1732
+died = 1809
+
+[HaydnJM]
+name = "J. M. Haydn"
+born = 1737
+died = 1806
+
+[HeiseP]
+name = "P. Heise"
+born = 1830
+died = 1879
+
+[HildachE]
+name = "E. Hildach"
+born = 1849
+died = 1924
+
+[HolstGT]
+name = "G. T. Holst"
+born = 1874
+died = 1934
+
+[HoretzkyF]
+name = "F. Horetzky"
+born = 1796
+died = 1870
+
+[HorsleyCE]
+name = "C. E. Horsley"
+born = 1822
+died = 1876
+
+[HughesJ]
+name = "J. Hughes"
+born = 1873
+died = 1932
+
+[Hulak-ArtemovskyS]
+name = "Semen Hulak-Artemovsky"
+born = 1813
+died = 1873
+
+[HullahJ]
+name = "J. Hullah"
+born = 1812
+died = 1884
+
+[HumperdinckE]
+name = "E. Humperdinck"
+born = 1873
+died = 1916
+
+[HunterC]
+name = "C. Hunter"
+born = 1876
+died = 1906
+
+[IlievGK]
+name = "G. K. Iliev"
+born = 1977
+living = true
+
+[InallsJ]
+name = "J. Inalls"
+born = 1764
+died = 1828
+
+[Ippolitov-IvanovM]
+name = "M. Ippolitov-Ivanov"
+born = 1859
+died = 1935
+
+[JamesJ]
+name = "J. James"
+born = 1833
+died = 1902
+
+[JanequinC]
+name = "C. Janequin"
+born = 1485
+born-approx = "circa"
+died = 1558
+
+[JapartJ]
+name = "J. Japart"
+floruit = [1474, 1507]
+
+[JarmanT]
+name = "T. Jarman"
+born = 1776
+died = 1861
+
+[JeffreysJ]
+name = "J. Jeffreys"
+born = 1718
+died = 1798
+
+[JohnsonD]
+name = "D. Johnson"
+living = true
+
+[JolyD]
+name = "D. Joly"
+died = 1879
+
+[JoplinS]
+name = "S. Joplin"
+born = 1868
+died = 1917
+
+[JudeWH]
+name = "W. H. Jude"
+born = 1851
+died = 1922
+
+[KeyperFJ]
+name = "Franz Joseph Keyper"
+born = 1756
+died = 1815
+
+[KiallmarkGF]
+name = "G. F. Kiallmark"
+born = 1804
+died = 1887
+
+[KnappPP]
+name = "P. P. Knapp"
+born = 1839
+died = 1908
+
+[KnjzeF]
+name = "F. Knjze"
+born = 1784
+died = 1840
+
+[KocherC]
+name = "C. Kocher"
+born = 1786
+died = 1872
+
+[KoenigJB]
+name = "J. B. Koenig"
+born = 1691
+died = 1758
+
+[KoppraschG]
+name = "G. Kopprasch"
+born = 1800
+born-approx = "circa"
+died = 1833
+died-approx = "circa"
+
+[KopylovA]
+name = "A. Kopylov"
+born = 1854
+died = 1911
+
+[KosenkoV]
+name = "Viktor Kosenko"
+born = 1896
+died = 1938
+
+[Kruetzer]
+name = "Kruetzer"
+
+[KuffnerJ]
+name = "J. Küffner"
+born = 1776
+died = 1856
+
+[KuhlauF]
+name = "F. Kuhlau"
+born = 1786
+died = 1832
+
+[KuhnauJ]
+name = "J. Kuhnau"
+born = 1660
+died = 1722
+
+[KuhnelA]
+name = "A. Kuhnel"
+born = 1645
+died = 1700
+
+[KumarR]
+name = "R. Kumar"
+born = 1988
+living = true
+
+[LachnerF]
+name = "F. Lachner"
+born = 1803
+died = 1890
+
+[LaloE]
+name = "E. Lalo"
+born = 1823
+died = 1892
+
+[LassusOd]
+name = "O. de Lassus"
+born = 1530
+born-alt = 1532
+died = 1594
+
+[LaubF]
+name = "F. Laub"
+born = 1832
+died = 1875
+
+[LeoL]
+name = "L. Leo"
+born = 1694
+died = 1744
+
+[LisztF]
+name = "F. Liszt"
+born = 1811
+died = 1886
+
+[LoeilletJB]
+name = "J. B. Loeillet"
+born = 1680
+died = 1730
+
+[LottiA]
+name = "A. Lotti"
+born = 1667
+born-approx = "circa"
+died = 1740
+
+[LowryR]
+name = "R. Lowry"
+born = 1826
+died = 1899
+
+[LullyJB]
+name = "J. B. Lully"
+born = 1632
+died = 1687
+
+[LutherM]
+name = "M. Luther"
+born = 1483
+died = 1546
+
+[LutkinPC]
+name = "P. C. Lutkin"
+born = 1858
+died = 1931
+
+[LysenkoM]
+name = "Mykola Lysenko"
+born = 1842
+died = 1912
+
+[MagnenatS]
+name = "S. Magnenat"
+born = 1980
+living = true
+
+[MajorJ]
+name = "J. Major"
+
+[ManciniF]
+name = "F. Mancini"
+born = 1672
+died = 1737
+
+[MannAH]
+name = "A. H. Mann"
+born = 1850
+died = 1929
+
+[MarcelloB]
+name = "B. Marcello"
+born = 1686
+died = 1739
+
+[MarenzioL]
+name = "L. Marenzio"
+born = 1553
+born-approx = "uncertain"
+died = 1599
+
+[MarshSB]
+name = "S. B. Marsh"
+born = 1798
+died = 1875
+
+[MartiniGB]
+name = "G. B. Martini"
+born = 1706
+died = 1784
+
+[MasonL]
+name = "L. Mason"
+born = 1792
+died = 1872
+
+[MatiegkaWT]
+name = "W. T. Matiegka"
+born = 1773
+died = 1830
+
+[MehulEN]
+name = "E. N. Méhul"
+born = 1763
+died = 1817
+
+[Mendelssohn-BartholdyF]
+name = "F. Mendelssohn-Bartholdy"
+born = 1809
+died = 1847
+
+[MercadanteS]
+name = "S. Mercadante"
+born = 1795
+died = 1870
+
+[MertzJK]
+name = "J. K. Mertz"
+born = 1806
+died = 1856
+
+[MessiterAH]
+name = "A. H. Messiter"
+born = 1834
+died = 1916
+
+[MethfesselA]
+name = "A. Methfessel"
+born = 1785
+died = 1869
+
+[MilanL]
+name = "L. Milan"
+born = 1536
+died = 1561
+
+[MinkusLA]
+name = "L. A. Minkus"
+born = 1826
+died = 1917
+
+[MonkWH]
+name = "W. H. Monk"
+born = 1823
+died = 1889
+
+[MontePd]
+name = "P. de Monte"
+born = 1521
+died = 1603
+
+[MonteverdiC]
+name = "C. Monteverdi"
+born = 1567
+died = 1643
+
+[MooreT]
+name = "T. Moore"
+born = 1779
+died = 1833
+
+[MorelandC]
+name = "C. Moreland"
+
+[MorleyT]
+name = "T. Morley"
+born = 1557
+born-approx = "circa"
+died = 1602
+
+[MozartWA]
+name = "W. A. Mozart"
+born = 1756
+died = 1791
+
+[MuellerAE]
+name = "A. E. Müller"
+born = 1767
+died = 1817
+
+[MuellerW]
+name = "W. Müller"
+born = 1767
+died = 1835
+
+[MuffatG]
+name = "G. Muffat"
+born = 1653
+died = 1704
+
+[MullenJW]
+name = "J. W. Mullen"
+
+[MurrayJR]
+name = "J. R. Murray"
+born = 1841
+died = 1905
+
+[MussorgskyM]
+name = "M. Mussorgsky"
+born = 1839
+died = 1881
+
+[NaujalisJ]
+name = "J. Naujalis"
+born = 1869
+died = 1934
+
+[NeithardtA]
+name = "A. Neithardt"
+born = 1793
+died = 1861
+
+[NeumarkG]
+name = "G. Neumark"
+born = 1621
+died = 1681
+
+[NicolaiP]
+name = "P. Nicolai"
+
+[NielsenCA]
+name = "C. A. Nielsen"
+born = 1865
+died = 1931
+
+[OlsonJJ]
+name = "Jeffrey Olson"
+born = 1947
+living = true
+
+[PachelbelJ]
+name = "J. Pachelbel"
+born = 1653
+died = 1706
+
+[PaganiniN]
+name = "N. Paganini"
+born = 1782
+died = 1840
+
+[PapezikR]
+name = "R. Papezik"
+born = 1974
+living = true
+
+[PeaceAL]
+name = "A. L. Peace"
+born = 1844
+died = 1912
+
+[PeaseAH]
+name = "A. H. Pease"
+born = 1838
+died = 1882
+
+[PejacsevichD]
+name = "D. Pejacsevich"
+born = 1885
+died = 1923
+
+[PergolesiGB]
+name = "G. B. Pergolesi"
+born = 1710
+died = 1736
+
+[PezeliusJ]
+name = "J. Pezelius"
+born = 1639
+died = 1694
+
+[PleyelIJ]
+name = "I. J. Pleyel"
+born = 1757
+died = 1831
+
+[PorporaN]
+name = "N. Porpora"
+born = 1686
+died = 1768
+
+[Powlwheel]
+name = "Mr. Powlwheel"
+
+[PresJd]
+name = "J. des Prés"
+born = 1440
+born-approx = "circa"
+died = 1521
+
+[PriuliG]
+name = "G. Priuli"
+born = 1500
+born-approx = "century"
+died = 1600
+died-approx = "century"
+
+[PurcellH]
+name = "H. Purcell"
+born = 1658
+died = 1695
+
+[QuantzJJ]
+name = "J. J. Quantz"
+born = 1697
+died = 1773
+
+[RachmaninoffS]
+name = "S. Rachmaninoff"
+born = 1873
+died = 1943
+
+[RameauJP]
+name = "J. P. Rameau"
+born = 1683
+died = 1764
+
+[Reddings]
+name = "Mr. Reddings"
+
+[RednerLH]
+name = "L. H. Redner"
+born = 1830
+died = 1908
+
+[RegerM]
+name = "M. Reger"
+born = 1873
+died = 1916
+
+[RiedingO]
+name = "O. Rieding"
+born = 1840
+died = 1918
+
+[RiesF]
+name = "F. Ries"
+born = 1784
+died = 1838
+
+[Rimsky-KorsakovN]
+name = "N. Rimsky-Korsakov"
+born = 1844
+died = 1908
+
+[RitterC]
+name = "C. Ritter"
+born = 1645
+born-approx = "uncertain"
+died = 1725
+died-approx = "uncertain"
+
+[RoberdayF]
+name = "F. Roberday"
+born = 1624
+died = 1680
+
+[RollaA]
+name = "A. Rolla"
+born = 1757
+died = 1841
+
+[RootGF]
+name = "G. F. Root"
+born = 1820
+died = 1895
+
+[RossiniG]
+name = "G. Rossini"
+born = 1792
+died = 1868
+
+[RougetdeLisleCJ]
+name = "C. J. Rouget de Lisle"
+born = 1760
+died = 1836
+
+[RoyerJNP]
+name = "J.-N.-P. Royer"
+born = 1705
+died = 1755
+
+[RudorffE]
+name = "E. Rudorff"
+born = 1840
+died = 1916
+
+[Saint-SaensC]
+name = "C. Saint-Saëns"
+born = 1835
+died = 1921
+
+[SancesGF]
+name = "G. F. Sances"
+born = 1600
+died = 1679
+
+[SantistebanGC]
+name = "G. C. Santisteban"
+born = 1866
+died = 1919
+
+[SanzG]
+name = "G. Sanz"
+born = 1640
+died = 1710
+
+[SardainL]
+name = "L. Sardain"
+born = 1979
+living = true
+
+[SatieE]
+name = "E. Satie"
+born = 1866
+died = 1925
+
+[ScarlattiD]
+name = "D. Scarlatti"
+born = 1685
+died = 1757
+
+[ScheidemannH]
+name = "H. Scheidemann"
+born = 1595
+born-approx = "circa"
+died = 1663
+
+[SchmelzerJH]
+name = "J. H. Schmelzer"
+born = 1623
+born-approx = "circa"
+died = 1680
+
+[SchopJ]
+name = "J. Schop"
+born = 1590
+born-approx = "circa"
+died = 1665
+died-approx = "circa"
+
+[SchreckG]
+name = "G. Schreck"
+born = 1849
+died = 1918
+
+[SchubertF]
+name = "F. Schubert"
+born = 1797
+died = 1828
+
+[SchulzJAP]
+name = "J. A. P. Schulz"
+born = 1747
+died = 1800
+
+[SchumannR]
+name = "R. Schumann"
+born = 1810
+died = 1856
+
+[ScottCHF]
+name = "C. H. F. Scott"
+born = 1841
+died = 1897
+
+[ScriabinA]
+name = "A. Scriabin"
+born = 1872
+died = 1915
+
+[SherwinWF]
+name = "W. F. Sherwin"
+born = 1826
+died = 1888
+
+[SidwellA]
+name = "A. Sidwell"
+born = 1989
+living = true
+
+[SilcherF]
+name = "F. Silcher"
+born = 1789
+died = 1860
+
+[SittH]
+name = "H. Sitt"
+born = 1850
+died = 1922
+
+[SmallwoodW]
+name = "W. Smallwood"
+born = 1831
+died = 1897
+
+[SmartHT]
+name = "H. T. Smart"
+born = 1813
+died = 1879
+
+[SorF]
+name = "F. Sor"
+born = 1778
+died = 1839
+
+[SousaJP]
+name = "J. P. Sousa"
+born = 1854
+died = 1932
+
+[Spagnoletti]
+name = "Spagnoletti"
+
+[SpeerD]
+name = "D. Speer"
+born = 1636
+died = 1707
+
+[SpohrL]
+name = "L. Spohr"
+born = 1784
+died = 1859
+
+[StainerJ]
+name = "J. Stainer"
+born = 1840
+died = 1901
+
+[StanchinskyAV]
+name = "A. V. Stanchinsky"
+born = 1888
+died = 1914
+
+[StetsenkoK]
+name = "Spyrydon Cherkasenko"
+born = 1882
+died = 1922
+
+[StraussF]
+name = "F. Strauss"
+born = 1822
+died = 1905
+
+[StraussJJ]
+name = "J. Strauss Jr."
+born = 1825
+died = 1899
+
+[SullivanA]
+name = "A. Sullivan"
+born = 1842
+died = 1900
+
+[SuterH]
+name = "H. Suter"
+born = 1870
+died = 1926
+
+[SzervacA]
+name = "A. Szervác"
+born = 1973
+living = true
+
+[TallisT]
+name = "T. Tallis"
+born = 1510
+died = 1585
+
+[TarregaF]
+name = "F. Tarrega"
+born = 1852
+died = 1909
+
+[TchaikovskyPI]
+name = "P. I. Tchaikovsky"
+born = 1840
+died = 1893
+
+[TelemannGP]
+name = "G. P. Telemann"
+born = 1681
+died = 1767
+
+[TeschnerM]
+name = "M. Teschner"
+born = 1584
+died = 1635
+
+[TiddemanM]
+name = "M. Tiddeman"
+born = 1837
+died = 1909
+
+[TitelouzeJ]
+name = "J. Titelouze"
+born = 1563
+died = 1633
+
+[TourjeeLE]
+name = "L. E. Tourjee"
+born = 1858
+died = 1913
+
+[TownerDB]
+name = "D. B. Towner"
+born = 1833
+died = 1896
+
+[TurpinT]
+name = "T. Turpin"
+born = 1873
+died = 1922
+
+[UgolinoV]
+name = "V. Ugolino"
+
+[VaccaiN]
+name = "Nicola Vaccai"
+born = 1790
+died = 1848
+
+[ValentiniG]
+name = "G. Valentini"
+born = 1582
+born-alt = 1583
+died = 1649
+
+[ValvasensiLG]
+name = "L. G. Valvasensi"
+born = 1585
+died = 1661
+
+[VeliumovA]
+name = "A. Veliumov"
+
+[VerdiG]
+name = "G. Verdi"
+born = 1813
+died = 1901
+
+[VictoriaTLd]
+name = "T. L. de Victoria"
+born = 1549
+died = 1611
+
+[VidalPA]
+name = "P. A. Vidal"
+born = 1863
+died = 1931
+
+[VinciL]
+name = "L. Vinci"
+born = 1690
+died = 1730
+
+[VitaliF]
+name = "F. Vitali"
+born = 1599
+born-approx = "circa"
+died = 1653
+
+[VivaldiA]
+name = "A. Vivaldi"
+born = 1678
+died = 1741
+
+[VolkmannR]
+name = "R. Volkmann"
+born = 1815
+died = 1883
+
+[WadeJF]
+name = "J. F. Wade"
+born = 1711
+died = 1786
+
+[WanhalJ]
+name = "J. Wanhal"
+born = 1739
+died = 1813
+
+[WeckmannM]
+name = "M. Weckmann"
+born = 1621
+died = 1674
+
+[WeelkesT]
+name = "T. Weelkes"
+born = 1576
+died = 1623
+
+[WernerH]
+name = "H. Werner"
+born = 1800
+died = 1833
+
+[WidorC]
+name = "C. Widor"
+born = 1845
+died = 1937
+
+[WilliamsR]
+name = "R. Williams"
+born = 1782
+died = 1818
+
+[WilliamsRH]
+name = "R. H. Williams"
+born = 1805
+died = 1876
+
+[WillisRS]
+name = "R. S. Willis"
+born = 1819
+died = 1900
+
+[WittCF]
+name = "C. F. Witt"
+born = 1660
+died = 1716
+
+[WorrallH]
+name = "H. Worrall"
+born = 1825
+died = 1902
+
+[WyethJ]
+name = "J. Wyeth"
+born = 1770
+died = 1858
+
+[Yaniewicz]
+name = "Yaniewicz"
+born = 1762
+died = 1848
+
+[ZanoniM]
+name = "M. Zanoni"
+born = 1964
+living = true
+
+[Anonymous]
+name = "Anonymous"
+undated = true
+
+[Traditional]
+name = "Traditional"
+undated = true

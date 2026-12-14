@@ -7,6 +7,8 @@
       programs = [
         config.packages.lilypond
         pkgs.jq
+        # Converter of datafiles/composers.toml to JSON for jq
+        pkgs.taplo
         pkgs.zip
         # Website generator, written in Guile, and the JSON reader of
         # site/haunt.scm.  The setup hook of guile sets GUILE_LOAD_PATH.

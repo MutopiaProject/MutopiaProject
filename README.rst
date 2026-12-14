@@ -51,8 +51,8 @@ Building the archive and the website
 
 The ``Makefile`` at the root engraves every piece and builds the website
 into ``dist/``, which is deployed as static files.  It needs LilyPond, jq,
-zip, Haunt, and Pagefind on the ``PATH``, which the shell of the flake
-provides::
+taplo, zip, Haunt, and Pagefind on the ``PATH``, which the shell of the
+flake provides::
 
     nix develop --command make --jobs="$(nproc)"
 
@@ -67,10 +67,13 @@ with A4 and US letter PDFs, MIDI, the LilyPond source, and a preview of
 each.  A piece that declares an older LilyPond version is converted with
 ``convert-ly`` in a scratch copy, and the files in ``ftp/`` stay as they
 are.  ``PIECES_UNDER=ftp/BachJS`` limits a build to the pieces under a
-directory.  ``make check`` lists the pieces that did not engrave, with
-their logs in ``build/logs/``.
+directory.  Each directory directly under ``ftp/`` is the key of a
+composer in ``datafiles/composers.toml``, which gives the name and the
+dates that the website shows.  ``make check`` lists the pieces that did
+not engrave, with their logs in ``build/logs/``.
 
-``make site`` builds the website from the metadata of the pieces with
+``make site`` builds the website from the metadata of the pieces and the
+data files in ``datafiles/`` with
 `Haunt <https://dthompson.dev/projects/haunt.html>`_ and indexes it for
 search with `Pagefind <https://pagefind.app>`_.  ``make serve`` serves
 ``dist/`` on ``http://localhost:8000``, and ``make install prefix=DIR``

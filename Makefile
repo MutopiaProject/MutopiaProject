@@ -1,6 +1,7 @@
 # Build of the Mutopia Project: the engraved pieces and the website, into
-# $(DIST), ready to deploy as static files.  It needs LilyPond, jq, zip,
-# Haunt, and Pagefind on the PATH, which the shell of the flake provides:
+# $(DIST), ready to deploy as static files.  It needs LilyPond, jq, taplo,
+# zip, Haunt, and Pagefind on the PATH, which the shell of the flake
+# provides:
 #
 #   nix develop --command make --jobs="$(nproc)"
 #
@@ -11,7 +12,8 @@
 # which this one includes, so that make sees one dependency graph:
 #
 #   ftp/ftp.mk     engraving of the pieces into $(DIST)/ftp
-#   site/site.mk   catalog, website, and search index
+#   site/site.mk   catalog of the pieces and the data files, website, and
+#                  search index
 #
 # Run "make help" for the targets and variables.
 
