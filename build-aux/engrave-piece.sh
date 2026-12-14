@@ -213,8 +213,9 @@ out=$work/out
 start=$SECONDS
 
 # Scratch copy, with a fixed modification time so that the archive of the
-# sources is the same on every machine
-cp -r -- "$src" "$work/src/$name"
+# sources is the same on every machine, and with the files that symbolic
+# links point to
+cp --recursive --dereference -- "$src" "$work/src/$name"
 find "$work/src" -exec touch --no-dereference --date=@"$epoch" {} +
 cp -r -- "$work/src/$name" "$work/ly/$name"
 dir=$work/ly/$name

@@ -37,8 +37,10 @@ ${LILYPOND_HASH:?is not set; run the script from make}  lilypond
 $(sha256sum <"$here/engrave-piece.sh" | cut -d' ' -f1)  build-aux/engrave-piece.sh"
 
 # Hash of every file under ftp/ but hidden files, sorted by path, so that
-# the files of each piece come together
-find ftp -type f ! -name '.*' -print0 |
+# the files of each piece come together.  find follows symbolic links, as
+# the -lys directories of HaydnFJ/O76/op76-n2 to op76-n6, which link to that
+# of op76-n1, so that each piece lists the files it shares.
+find -L ftp -type f ! -name '.*' -print0 |
   LC_ALL=C sort -z |
   xargs -0 -r sha256sum |
   LC_ALL=C awk -v stampdir="$stampdir" -v common="$common" -v shard="$shard" '
