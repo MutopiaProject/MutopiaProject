@@ -56,7 +56,7 @@ celloFourthMov =  \relative e, {
     | \tuplet 3/2 { bes,[ d f] bes[-> a g] f[ es d] c[\p bes a] }
     | \tuplet 3/2 { bes[ c bes] a[ c f] bes,[ c bes] a[ c f] }
     | \tuplet 3/2 { bes,[ d f] bes[-> a g] f[ es d] c[ bes a] }
-    | \deprecatedcresc \tuplet 3/2 { g[ bes d] g[ f es] d[ c bes] a![ g f] }
+    | \tuplet 3/2 { g[\cresc bes d] g[ f es] d[ c bes] a![ g f] }
     | \tuplet 3/2 { es[ g bes] es[ d c] bes[ as g] f[ es d] }
     | \tuplet 3/2 { c[ es g] c[ es g] c[ d c] bes[ c bes] }
     | a2\f bes
