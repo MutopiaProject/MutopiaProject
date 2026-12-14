@@ -306,7 +306,7 @@ basse = \relative do, {
       \autoBeamOff
       \melodie
     }
-    \context Lyrics \chant
+    \context Lyrics \with { associatedVoice = #"melodie" } \chant
     \override VerticalAlignment #'forced-distance = #3
     \context PianoStaff
     <<
