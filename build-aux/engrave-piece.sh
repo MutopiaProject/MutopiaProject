@@ -44,6 +44,10 @@ series=$(series_of "${LILYPOND_VERSION:?is not set; run the script from make}")
 bom=$'\xef\xbb\xbf'
 version_re="^(${bom})?[[:space:]]*\\\\version[[:space:]]*\"([0-9]+(\\.[0-9]+)*)\""
 
+# Time of the files in the archives, and of the PDFs through
+# SOURCE_DATE_EPOCH: 1980-01-01, the earliest time that zip records
+epoch=315532800
+
 # Header fields that the site reads.  A field mutopiaX takes the place of X.
 fields=(title subtitle composer opus poet lyricist instrument style source
   license licence copyright date metre meter arranger maintainer
@@ -147,6 +151,8 @@ publish() {
     cp -- "$1" "$out/$name$suffix"
     printf '%s\n' "$name$suffix"
   elif (($# > 1)); then
+    # zip records the time of each file
+    touch --date=@"$epoch" -- "$@"
     zip --quiet --junk-paths -X "$out/$name$zipsuffix" "$@"
     printf '%s\n' "$name$zipsuffix"
   fi
@@ -154,14 +160,14 @@ publish() {
 
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
-mkdir -p -- "$work/src" "$work/ly" "$work/out" "$(dirname -- "$meta")" "$(dirname -- "$log")"
+mkdir -p -- "$work/src" "$work/ly" "$work/out" "$work/tmp" "$(dirname -- "$meta")" "$(dirname -- "$log")"
 out=$work/out
 start=$SECONDS
 
 # Scratch copy, with a fixed modification time so that the archive of the
 # sources is the same on every machine
 cp -r -- "$src" "$work/src/$name"
-find "$work/src" -exec touch --no-dereference --date=@315532800 {} +
+find "$work/src" -exec touch --no-dereference --date=@"$epoch" {} +
 cp -r -- "$work/src/$name" "$work/ly/$name"
 dir=$work/ly/$name
 
@@ -197,15 +203,21 @@ if [[ $status == ok ]]; then
     base=${entry##*/}
     base=${base%.ly}
     for paper in a4 letter; do
-      opts=(--loglevel=WARNING -dno-point-and-click -dpaper-size="$paper")
+      # Seed of the name of the temporary file of LilyPond, from which and
+      # SOURCE_DATE_EPOCH Ghostscript derives the ID of the PDF: the same on
+      # every build, and different for each piece, entry, and paper size
+      seed=$(printf '%s %s %s\n' "$piece" "${entry#"$dir"/}" "$paper" | cksum | cut --delimiter=' ' --fields=1)
+      opts=(--loglevel=WARNING -dno-point-and-click -drandom-seed="$seed" -dpaper-size="$paper")
       if [[ $paper == a4 && -z $first ]]; then
         # Preview and header fields from the first entry only
         opts+=(-dpreview "${headers[@]}")
       fi
       tag=${paper/letter/let}
       mkdir -p -- "$work/$tag"
+      # Own TMPDIR, so that pieces engraved in parallel share no temporary file
       if ! (cd -- "${entry%/*}" &&
-        lilypond "${opts[@]}" --output="$work/$tag/$base" "$base.ly" </dev/null) 2>>"$log"; then
+        SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
+          lilypond "${opts[@]}" --output="$work/$tag/$base" "$base.ly" </dev/null) 2>>"$log"; then
         status=failed
         break 2
       fi
