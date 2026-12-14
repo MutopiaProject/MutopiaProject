@@ -1,6 +1,5 @@
 % -*- Mode: Scheme -*-
-#(use-modules (scm layout-page-dump)
-              (ice-9 format)
+#(use-modules (ice-9 format)
               (ice-9 pretty-print))
 
 #(define (book-post-process-pages layout pages)
