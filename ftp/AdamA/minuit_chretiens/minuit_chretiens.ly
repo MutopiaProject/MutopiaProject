@@ -153,7 +153,6 @@ chant = \lyricmode {
 
 
 dessus = \relative do {
-  % \override TupletBracket #'number-visibility = ##f
   \repeat unfold 2 {
     \zza \zza
   }
