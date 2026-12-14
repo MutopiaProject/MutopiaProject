@@ -1,6 +1,6 @@
 % -*- mode: LilyPond ; coding: utf-8 -*-
 
-\version "2.6.4.3"
+\version "2.6.4"
 \include "italiano.ly"
 
 %% Version 3

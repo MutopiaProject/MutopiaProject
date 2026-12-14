@@ -7,7 +7,7 @@
 
 
 \include "english.ly"
-%\version "2.10.10"
+\version "2.10.10"
 
 
 \header {
