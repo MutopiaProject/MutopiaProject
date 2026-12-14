@@ -15,6 +15,10 @@
 #   site/site.mk   catalog of the pieces and the data files, website, and
 #                  search index
 #
+# A recipe that takes a long list, such as the metadata files of the
+# pieces, reads it from a file that $(file ...) writes, since a recipe is
+# one argument of the shell, which Linux limits to 128 KiB.
+#
 # Run "make help" for the targets and variables.
 
 SHELL := bash

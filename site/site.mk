@@ -20,8 +20,6 @@ $(COMPOSERS): datafiles/composers.toml
 	taplo get --file-path=$< --output-format=json >$@.tmp
 	mv -- $@.tmp $@
 
-# The list of metadata files goes through a file, since a recipe is one
-# argument of the shell, which Linux limits to 128 KiB
 $(CATALOG): $(PIECE_META) $(COMPOSERS) $(COLLECTIONS) site/catalog.jq
 	@mkdir -p -- $(@D)
 	$(file >$@.list,$(PIECE_META))
@@ -34,8 +32,7 @@ $(CATALOG): $(PIECE_META) $(COMPOSERS) $(COLLECTIONS) site/catalog.jq
 .PHONY: catalog
 catalog: $(CATALOG) ## Join the metadata of the pieces into $(CATALOG)
 
-# Keys of the composers go through a file, as the lists of check-pieces do.
-# jq reads the file as one line of keys separated by spaces.
+# jq reads the list of composers as one line of keys separated by spaces
 .PHONY: check-composers
 check-composers: $(COMPOSERS) ## Fail if the composer of a piece has no entry in datafiles/composers.toml, listing them
 	$(file >$(BUILD)/composers.list,$(PIECE_COMPOSERS))

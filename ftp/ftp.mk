@@ -35,8 +35,6 @@ $(META)/%.json: $(STAMPS)/%.stamp
 .PHONY: pieces
 pieces: $(PIECE_META) ## Engrave the pieces into $(DIST)/ftp
 
-# Lists of files go through a file, since a recipe is one argument of the
-# shell, which Linux limits to 128 KiB
 .PHONY: check-pieces
 check-pieces: $(PIECE_META) ## Fail if a piece did not engrave, listing them
 	$(file >$(BUILD)/meta.list,$^)
