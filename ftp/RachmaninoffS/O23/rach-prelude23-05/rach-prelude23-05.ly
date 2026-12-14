@@ -745,7 +745,7 @@ dynamics = {
 
   % page 3 | m. 35 - 44
   \tempo "Un poco meno mosso."
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 56 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 56 4)
   \dyn -3 s1\pp | s |
   s1 | s |
   s8 \dyn -1 s\cresc s2. |
@@ -762,7 +762,7 @@ dynamics = {
   \dyn #'(4.5 . -5)
   s1\ppp | s2 s |
   \tempo \markup \italic "poco a poco accelerando e cresc. al Tempo I"
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4)
   \set Score.tempoHideNote = ##t
   s \tempo 4 = 64 s2
   \tempo 4 = 68 s \tempo 4 = 72  s
@@ -774,7 +774,7 @@ dynamics = {
   \tempo 4 = 100 s \tempo 4 = 104 s
   \unset Score.tempoHideNote
   \tempo "Tempo I."
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 108 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 108 4)
   s1\f | s2 s\cresc |\break
   s1*2 | \dyn -1.5 s1\ff |
   s1 | s\f | s | \break | s1*3 |\break
