@@ -59,7 +59,7 @@ upper = \relative c'' {
   \times 2/3 {b8\( gis e\)} \times 2/3 {ais8\( b cis\)} \times 2/3 {dis8\( b gis\)} \times 2/3 {ais8\( b cis\)} | % 2.4 - 27
   \times 2/3 {dis8\( b gis\)} \once\override DynamicLineSpanner #'padding = #1.5  \times 2/3 {b'8\(\< cis b\)} \times 2/3 {b8\( cis b\)} \times 2/3 {b8\( cis b\)\!} |
   b4 \once\override Staff.OttavaBracket #'padding = #1 #(set-octavation 1) \times 2/3 {<e gis>8-. <dis fis>-. <cis e>-.} <b dis>8\noBeam r <a cis> r |
-  <gis b> r \times 2/3 {<cis e>8-. <b dis>-. <a cis>-.} <gis b>8 r <fis a> r #(set-octavation 0)| % 2.5 - 30
+  <gis b> r \times 2/3 {<cis e>8-. <b dis>-. <a cis>-.} <gis b>8 r <fis a> r #(set-octavation 0) | % 2.5 - 30
   <e gis> r <e gis b e>->\f r e,4-> r |
   \once\override DynamicLineSpanner #'padding = #2
   fis'4->-3\p( e8-2) r fis4->( e8) r |
@@ -112,7 +112,7 @@ upper = \relative c'' {
   \times 2/3 {b8\( gis e\)} \times 2/3 {ais8\( b cis\)} \times 2/3 {dis8\( b gis\)} \times 2/3 {ais8\( b cis\)} | % 5.3 - 77
   \times 2/3 {dis8\( b gis\)} \once\override DynamicLineSpanner #'padding = #1.5  \times 2/3 {b8\(\< cis b\)} \times 2/3 {b8\( cis b\)} \times 2/3 {b8\( cis b\)\!} |
   b4 \once\override Staff.OttavaBracket #'padding = #1 #(set-octavation 1) \times 2/3 {<e' gis>8-. <dis fis>-. <cis e>-.} <b dis>8\noBeam r <a cis> r | % 5.4 - 79
-  <gis b> r \times 2/3 {<cis e>8-. <b dis>-. <a cis>-.} <gis b>8 r <fis a> r #(set-octavation 0)|
+  <gis b> r \times 2/3 {<cis e>8-. <b dis>-. <a cis>-.} <gis b>8 r <fis a> r #(set-octavation 0) |
   \override TupletNumber #'transparent = ##f
   \tupletUp
   \times 2/3 {<e gis>8\noBeam <cis cis'>\f <b b'>} \times 2/3 {r8 <cis cis'> <b b'>} \times 2/3 {r8 <cis cis'> <b b'>} \times 2/3 {r8 <cis cis'> <b b'>} | % 5.5 - 81
