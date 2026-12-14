@@ -205,7 +205,7 @@ upper = \relative c'' {
   \noBreak
   f\( ees des ees\) f\( ees des ees\) f\( ees des c\) des\( ees f ges\) |
   \once\override TextScript #'padding = #2 aes\(-3_\markup{\italic "cres."} ges f ees\)-2 f\(-1 ges aes bes\) c\(-5 bes aes g\) aes\( bes c-1 des-3\) | % 8.5 - 176
-  \once\override DynamicLineSpanner #'padding = #1.5 ees-4\(\< des c b ees des ees f-1\) ges-4\( f ees d-º ees-2 f-1 ges aes\) |
+  \once\override DynamicLineSpanner #'padding = #1.5 ees-4\(\< des c b ees des ees f-1\) ges-4\( f ees d-"º" ees-2 f-1 ges aes\) |
   bes-4\( aes ges f ges aes bes c\) des\( c bes a bes c des ees\)\! | % 8.6 - 178
   #(set-octavation 1)
   \once\override DynamicLineSpanner #'padding = #1.5 \repeat "tremolo" 4 {<fes des>16\ff g,16} \repeat "tremolo" 4 {<fes' des>16 g,} |
