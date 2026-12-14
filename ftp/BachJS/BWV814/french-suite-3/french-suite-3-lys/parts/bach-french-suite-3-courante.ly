@@ -40,7 +40,6 @@ revertDots = {
 }
 
 suggestAcc = {
-  \override Staff.AccidentalSuggestion.X-extent = #ly:accidental-interface::width
   \set suggestAccidentals = ##t
 }
 
