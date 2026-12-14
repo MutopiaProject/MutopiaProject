@@ -76,13 +76,15 @@
       packages.default = website;
 
       # Build of a few pieces that cover a single file, -lys directories,
-      # several scores, and conversion from an older LilyPond, with the
-      # website around them
+      # several scores, conversion from an older LilyPond, the Mutopia
+      # footer, and Cyrillic lyrics, with the website around them
       checks.website = website.override {
         pieces = [
+          "AbtF/Vocalise1"
           "AlkanCV/O75/toccatina"
           "Anonymous/gimo-359"
           "BachJS/BWV776/bach-invention-05"
+          "KopylovA/kopylov-gladsome-light"
         ];
       };
 
