@@ -14,7 +14,8 @@ typesetters, instruments, and styles, under which the website lists
 their pieces, and the collections that the website lists.
 
 @item collections/
-A directory for each collection, with its description.
+A directory for each collection with files that its description links
+to, such as the LilyPond source of a book.
 
 @item contrib/templates/
 Templates for a new piece, for a keyboard solo and for an ensemble.  The
