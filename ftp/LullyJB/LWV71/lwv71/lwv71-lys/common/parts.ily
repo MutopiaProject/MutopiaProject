@@ -3,11 +3,11 @@
 \layout {
   \context {
     \Score skipBars = ##t
-    %% \override SeparationItem #'padding = #2
+    %% \override SeparationItem.padding = #2
   }
   \context {
     \Staff
-    \override Clef #'full-size-change = ##t
+    \override Clef.full-size-change = ##t
   }
 }
 
@@ -31,7 +31,7 @@
 }
 
 currentOpus =
-#(define-music-function (parser location name title) (string? string?)
+#(define-music-function (name title) (string? string?)
    (*current-opus* name)
    (*current-opus-title* (string-append title " - " (*instrument*)))
    (make-music 'SequentialMusic 'void #t))
@@ -44,7 +44,6 @@ currentOpus =
 
 #(define-public (include-score parser name)
    (collect-music-for-book
-    parser
     (make-music 'Music
                 'page-marker #t
                 'page-label (string->symbol name)))
@@ -71,22 +70,22 @@ currentOpus =
            (parameterize ((*current-note-filename* note-filename))
              ;;(format #t "~%### ~a --> ~a~%" (*current-piece*) pathname)
              (ly:parser-parse-string
-              (ly:parser-clone parser)
+              (ly:parser-clone)
               (format #f "\\include \"~a\"" pathname)))))))
 
 partPageBreak =
-#(define-music-function (parser location syms) (list?)
+#(define-music-function (syms) (list?)
    (if (memq (ly:get-option 'part) syms)
-       (add-page-break parser))
+       (add-page-break (*parser*)))
    (make-music 'Music 'void #t))
 
 partDoublePageBreak =
-#(define-music-function (parser location syms) (list?)
+#(define-music-function (syms) (list?)
    (if (memq (ly:get-option 'part) syms)
        (begin
-        (add-page-break parser)
-        (add-toplevel-markup parser (markup #:null))
-        (add-page-break parser)))
+        (add-page-break (*parser*))
+        (add-toplevel-markup (*parser*) (markup #:null))
+        (add-page-break (*parser*))))
    (make-music 'Music 'void #t))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -94,24 +93,24 @@ partDoublePageBreak =
 %%%
 \paper {
   bookTitleMarkup = \markup \when-property #'header:title \column {
-  \vspace #6
+  \combine \null \vspace #6
   \fill-line { \fontsize #8 \italic \fromproperty #'header:composer
 }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #8 \italic \fromproperty #'header:poet }
-\vspace #6
+\combine \null \vspace #6
 \fill-line { \fontsize #9 \fromproperty #'header:title }
-\vspace #6
-\fill-line { \postscript #"-20 0 moveto 40 0 rlineto stroke" }
-\vspace #6
+\combine \null \vspace #6
+\fill-line { \postscript "-20 0 moveto 40 0 rlineto stroke" }
+\combine \null \vspace #6
 \fill-line { \fontsize #4 \fromproperty #'header:opus }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #4 \fromproperty #'header:date }
-\vspace #6
+\combine \null \vspace #6
 \fill-line { \fontsize #4 \fromproperty #'header:instrument }
 \fill-line {
   \when-property #'header:arrangement \column {
-    \vspace #3
+    \combine \null \vspace #3
     \fill-line { \fontsize #3 \fromproperty #'header:arrangement }
   }
 }

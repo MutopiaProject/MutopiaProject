@@ -11,7 +11,7 @@
     \wordwrap {
       \italic Armide, tragédie lyrique mise en musique par Monsieur de Lully.
       Christophe Ballard, Paris, 1686.
-      \with-url #"http://www.library.unt.edu/music/lully/Armide.pdf"
+      \with-url "http://www.library.unt.edu/music/lully/Armide.pdf"
       \tiny \typewriter "http://www.library.unt.edu"
     }
   }
@@ -23,7 +23,6 @@
 %{
 #(define-public (include-score parser name)
   (collect-music-for-book
-   parser
    (make-music 'Music
     'page-marker #t
     'page-label (string->symbol name)))
@@ -40,7 +39,7 @@
 %% Préface
 %{
 \pageBreak
-\markuplines \override-lines #'(baseline-skip . 2) \column-lines {
+\markuplist \override-lines #'(baseline-skip . 2) \column-lines {
   \act \line { Au Roi }
   \vspace #2
   \huge Sire,
@@ -75,7 +74,7 @@
 
 %%% Table of contents
 \pageBreak
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 
 %%% Prologue
 \prologue "Prologue"

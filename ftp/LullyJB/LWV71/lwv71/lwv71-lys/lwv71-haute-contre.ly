@@ -1,4 +1,4 @@
-\version "2.11.30"
+\version "2.26.0"
 
 % Part haute-contre with modern clefs, as -dpart=haute-contre -dmodern-clefs of the
 % Makefile set

@@ -1,4 +1,4 @@
-\version "2.11.30"
+\version "2.26.0"
 
 % Part basse-continue with modern clefs, as -dpart=basse-continue -dmodern-clefs of the
 % Makefile set

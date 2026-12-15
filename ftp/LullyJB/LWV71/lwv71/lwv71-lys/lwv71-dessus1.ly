@@ -1,4 +1,4 @@
-\version "2.11.30"
+\version "2.26.0"
 
 % Part dessus1 with modern clefs, as -dpart=dessus1 -dmodern-clefs of the
 % Makefile set

@@ -1,5 +1,5 @@
 \score {
   \dessusHauteContreTailleQuinteBasse
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 240 4) } }
+  \midi { \tempo 4 = 240 }
 }

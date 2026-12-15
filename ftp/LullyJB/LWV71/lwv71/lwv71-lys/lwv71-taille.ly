@@ -1,4 +1,4 @@
-\version "2.11.30"
+\version "2.26.0"
 
 % Part taille with modern clefs, as -dpart=taille -dmodern-clefs of the
 % Makefile set

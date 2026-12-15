@@ -1,4 +1,4 @@
-\version "2.11.30"
+\version "2.26.0"
 
 % Part quinte with modern clefs, as -dpart=quinte -dmodern-clefs of the
 % Makefile set

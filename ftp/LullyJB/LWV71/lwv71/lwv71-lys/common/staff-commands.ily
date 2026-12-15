@@ -19,47 +19,43 @@
                                    (string->list (number->string var-idx)))))))))
 
 newStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff << $music >> #})
 
 newSmallStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
      fontSize = #-2
-     \override StaffSymbol #'staff-space = #(magstep -2)
+     \override StaffSymbol.staff-space = #(magstep -2)
       } << $music >> #})
 
 newHaraKiriStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
-     \remove "Axis_group_engraver"
-     \consists "Hara_kiri_engraver"
-     \override Beam #'auto-knee-gap = #'()
-     \override VerticalAxisGroup #'remove-empty = ##t
-     \override VerticalAxisGroup #'remove-first = ##t
+     \override Beam.auto-knee-gap = #'()
+     \override VerticalAxisGroup.remove-empty = ##t
+     \override VerticalAxisGroup.remove-first = ##t
       } $music #})
 
 newHaraKiriSmallStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
      fontSize = #-2
-     \override StaffSymbol #'staff-space = #(magstep -2)
-     \remove "Axis_group_engraver"
-     \consists "Hara_kiri_engraver"
-     \override Beam #'auto-knee-gap = #'()
-     \override VerticalAxisGroup #'remove-empty = ##t
-     \override VerticalAxisGroup #'remove-first = ##t
+     \override StaffSymbol.staff-space = #(magstep -2)
+     \override Beam.auto-knee-gap = #'()
+     \override VerticalAxisGroup.remove-empty = ##t
+     \override VerticalAxisGroup.remove-first = ##t
       } $music #})
 
 newStaffWithLyrics =
-#(define-music-function (parser location music lyrics) (ly:music? ly:music?)
+#(define-music-function (music lyrics) (ly:music? ly:music?)
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name <<
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -67,7 +63,7 @@ newStaffWithLyrics =
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 dessusHauteContreTailleBasse =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    #{ \new StaffGroup <<
      \newStaff << \global \dessus \includeNotes #"dessus" >>
      \newStaff << \global \hauteContre \includeNotes #"haute-contre" >>
@@ -76,7 +72,7 @@ dessusHauteContreTailleBasse =
    >> #})
 
 dessusHauteContreTailleQuinteBasse =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    #{ \new StaffGroup <<
      \newStaff << \global \dessus \includeNotes #"dessus" >>
      \newStaff << \global \hauteContre \includeNotes #"haute-contre" >>

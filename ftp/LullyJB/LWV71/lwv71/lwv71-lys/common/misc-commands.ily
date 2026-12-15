@@ -18,7 +18,7 @@ belongs to list2 under test."
        (and (list? x) (every symbol? x))))
 
 keepWithTag =
-#(define-music-function (parser location tags music)
+#(define-music-function (tags music)
    (symbol-or-symbols? ly:music?)
    (music-filter
     (lambda (m)
@@ -33,7 +33,7 @@ keepWithTag =
     music))
 
 tag =
-#(define-music-function (parser location tags arg)
+#(define-music-function (tags arg)
    (symbol-or-symbols? ly:music?)
    "Add @var{tags} (a single tag or a list of tags) to the @code{tags} 
 property of @var{arg}."
@@ -47,10 +47,10 @@ property of @var{arg}."
 %%% Repeat alternatives
 %%%
 firstAndSecondTime =
-#(define-music-function (parser location first second) (ly:music? ly:music?)
+#(define-music-function (first second) (ly:music? ly:music?)
    #{ \set Score.repeatCommands = #'((volta "1."))
       $first
-      \bar ":|"
+      \bar ":|."
       \set Score.repeatCommands = #'((volta #f) (volta "2."))
       $second
       \set Score.repeatCommands = #'((volta #f))
@@ -60,7 +60,7 @@ firstAndSecondTime =
 %%% smaller notes
 %%%
 smallNotes =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (let ((note-count 0))
      (music-map (lambda (event)
                   (if (eqv? (ly:music-property event 'name) 'NoteEvent)
@@ -79,34 +79,34 @@ smallNotes =
                       event)
                     music)))
    #{
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Stem #'font-size = #-3
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Accidental #'font-size = #-4
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Stem.font-size = #-3
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Accidental.font-size = #-4
      $music
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Stem #'font-size
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Accidental #'font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Stem.font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Accidental.font-size
    #})
 
 %%%
 %%% Custos note heads
 %%%
 custosNote =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (make-music 'SequentialMusic
                'elements (list #{
-                 \once \override Voice.NoteHead #'stencil =
+                 \once \override Voice.NoteHead.stencil =
                  #ly:text-interface::print
-                 \once \override Voice.NoteHead #'text =
+                 \once \override Voice.NoteHead.text =
                  #(markup #:null #:raise 0.0
                           #:musicglyph "custodes.mensural.u0")
-                 \once \override Voice.Stem #'stencil = ##f #}
+                 \once \override Voice.Stem.stencil = ##f #}
                                note)))
 
 cosmeticPageBreak =
-#(define-music-function (parser location sym) (symbol?)
+#(define-music-function (sym) (symbol?)
    (if (or (eqv? sym 'all)
            (and (eqv? sym 'letter) (ly:get-option 'letter))
            (and (eqv? sym 'a4) (not (ly:get-option 'letter))))

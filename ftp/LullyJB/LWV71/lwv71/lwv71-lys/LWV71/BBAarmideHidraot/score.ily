@@ -8,7 +8,7 @@
       \newStaff << \global \dessus \includeNotes "violon2" >>
     >>
     \newStaffWithLyrics <<
-      %%\override Score.VerticalAxisGroup #'remove-first = ##t
+      %%\override Score.VerticalAxisGroup.remove-first = ##t
       \characterName \markup "Armide"
       \set Staff . shortInstrumentName = "A."
       \global \basDessus \includeNotes "armide"
@@ -31,7 +31,7 @@
   >>
   \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

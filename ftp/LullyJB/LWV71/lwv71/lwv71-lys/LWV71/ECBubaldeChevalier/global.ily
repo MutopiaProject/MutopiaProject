@@ -5,7 +5,7 @@
     \time 2/2 s1*17
     \time 3/4 s2.
     \time 6/4 s1.*15
-    \time 2/2 s1 \bar "|:" s1*5 \firstAndSecondTime s1*2 s1 s1*10
+    \time 2/2 s1 \bar ".|:-|" s1*5 \firstAndSecondTime s1*2 s1 s1*10
     \time 4/4 s1
     \time 2/2 s1
     \time 4/4 s1
