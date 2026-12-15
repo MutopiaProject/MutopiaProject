@@ -1,4 +1,4 @@
-\version "2.10.25"
+\version "2.26.0"
 
 %#(set-default-paper-size "a4")
 %#(set-default-paper-size "letter")
@@ -18,40 +18,40 @@
   maintainer = "Neil Puttock"
   maintainerEmail = "n.puttock@gmail.com"
   footer = "Mutopia-2007/06/19-989"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %Macros
 
-manualBeam = #(define-music-function (parser location beg end)(number? number?)
-                #{ \once \override Beam #'positions = #(cons $beg $end) #})
+manualBeam = #(define-music-function (beg end)(number? number?)
+                #{ \once \override Beam.positions = #(cons beg end) #})
 
-dynaShift = #(define-music-function (parser location x y) (number? number?)
-               #{ \once \override DynamicText #'extra-offset = #(cons $x $y) #})
+dynaShift = #(define-music-function (x y) (number? number?)
+               #{ \once \override DynamicText.extra-offset = #(cons x y) #})
 
-dynShiftY = #(define-music-function (parser location padding) (number?)
+dynShiftY = #(define-music-function (padding) (number?)
                #{
-                 \once \override DynamicLineSpanner #'padding = #$padding
+                 \once \override DynamicLineSpanner.padding = #padding
                #})
 
-textShift = #(define-music-function (parser location x y) (number? number?)
-               #{ \once \override TextScript #'extra-offset = #(cons $x $y) #})
+textShift = #(define-music-function (x y) (number? number?)
+               #{ \once \override TextScript.extra-offset = #(cons x y) #})
 
-tieShift = #(define-music-function (parser location position) (number?)
-              #{ \once \override Tie #'staff-position = #$position #})
+tieShift = #(define-music-function (position) (number?)
+              #{ \once \override Tie.staff-position = #position #})
 
-dotShift = #(define-music-function (parser location x y) (number? number?)
-              #{ \once \override Dots #'extra-offset = #(cons $x $y) #})
+dotShift = #(define-music-function (x y) (number? number?)
+              #{ \once \override Dots.extra-offset = #(cons x y) #})
 
-noteShift = \once \override NoteColumn #'force-hshift = #1
+noteShift = \once \override NoteColumn.force-hshift = #1
 staffUp = \change Staff = upper
 staffDown = \change Staff = lower
-stemExtend = \once \override Stem #'length = #22
-noStem = \once \override Stem #'length = #0
-noFlag = \once \override Stem #'flag-style = #'no-flag
+stemExtend = \once \override Stem.length = #22
+noStem = \once \override Stem.length = #0
+noFlag = \once \override Flag.style = #'no-flag
 wipeNote = {
-  \once \override NoteHead #'transparent = ##t
-  \once \override Stem #'transparent = ##t
+  \once \override NoteHead.transparent = ##t
+  \once \override Stem.transparent = ##t
 }
 crescTxt = \markup { \halign #-0.9 cresc. }
 dimTxt = \markup { \halign #-0.8 dim. }
@@ -72,7 +72,7 @@ dimTxt = \markup { \halign #-0.8 dim. }
 
 
 upper = \relative c' {
-  \override Staff.NoteCollision #'merge-differently-headed = ##t %Set to ##f if you prefer the melodic line & accompaniment to be split
+  \override Staff.NoteCollision.merge-differently-headed = ##t %Set to ##f if you prefer the melodic line & accompaniment to be split
 
   \clef treble \key fis \minor \time 6/4 \partial 4
   \repeat volta 1 {
@@ -95,8 +95,8 @@ upper = \relative c' {
         %11-15
         b) r cis( d dis e | fis g gis a cis b) |
         b( ais) g g( fis) e | e( dis d) d( cis! c) |
-        b d( c b) \once \override PhrasingSlur #'rotation = #'(-19 0 0)
-        \override PhrasingSlur #'after-line-breaking = #my-callback %Performs rotation on second half of slur
+        b d( c b) \once \override PhrasingSlur.rotation = #'(-19 0 0)
+        \override PhrasingSlur.after-line-breaking = #my-callback %Performs rotation on second half of slur
         e\( c \break |
 
         %16-20
@@ -144,9 +144,9 @@ upper = \relative c' {
     %31-35
     r8
     %The following tweak is for A4 size only. If using Letter size, comment out.
-    \once \override Slur #'control-points = #'((0.5 . 1.3) (3 . 3) (64 . 19.5) (84.3 . -2.8)) %Tames wayward slur
+    \once \override Slur.control-points = #'((0.5 . 1.3) (3 . 3) (64 . 19.5) (84.3 . -2.8)) %Tames wayward slur
     %If using Letter size, uncomment the next line.
-    %\once \override Slur #'control-points = #'((0.5 . 1.3) (3 . 3) (64 . 20) (87.2 . -2.8))
+    %\once \override Slur.control-points = #'((0.5 . 1.3) (3 . 3) (64 . 20) (87.2 . -2.8))
     cis!( d e fis d e fis gis e fis gis | a cis d e fis d e fis gis e fis gis |
     \manualBeam #0 #-2.5 a e cis a e cis a[ e cis a)
   }
@@ -189,19 +189,19 @@ upper = \relative c' {
   <cis fis>4 r8 fis,( cis' eis fis4) r8 fis( cis' eis |
   fis4) r8 dis( bis a! \stemDown fis dis bis a fis dis) |
   \stemNeutral cis4 r8 cis8( gis' b! ais4) r8 cis\( fis ais |
-  \override Script #'extra-offset = #'(0.2 . -1.3)
+  \override Script.extra-offset = #'(0.2 . -1.3)
   cis_\espressivo b\) r b,,( fis' a! gis4) r8 b( e gis |
   b_\espressivo a) r8 a,,( e' gis fisis4) r8 ais( dis fisis |
   a!_\espressivo gis) r8 gis,,( dis' fis eis4) r8 gis\( cis eis |
-  \revert Script #'extra-offset
+  \revert Script.extra-offset
 
   %46-50
-  \once \override TextScript #'font-size = #1 \textShift #-2.8 #0
+  \once \override TextScript.font-size = #1 \textShift #-2.8 #0
   gis^\markup { \bold "Agitato" } fis\) r fis,( b e! d4->) r8 \stemDown a( gis cis |
   \stemNeutral gis' fis) r fis,( b e! d4->) r8 a( gis cis |
-  \stemUp b4) r8 b,( e ais b4) \stemNeutral r8 b,\( \override Script #'extra-offset = #'(0.2 . 1.8) e-> ais |
+  \stemUp b4) r8 b,( e ais b4) \stemNeutral r8 b,\( \override Script.extra-offset = #'(0.2 . 1.8) e-> ais |
   b\) b,( e_> ais b) b,( e_> ais b) b,( e_> ais) |
-  \revert Script #'extra-offset
+  \revert Script.extra-offset
 
   %51-55
   <<
@@ -341,9 +341,9 @@ lower = \relative c {
     }
     \context Voice="2" {
       \voiceTwo
-      \once \override Tie #'staff-position = #-4.5 a,,2. ~ \noFlag \once \override Stem #'length = #0 a8 s8*5 |
+      \once \override Tie.staff-position = #-4.5 a,,2. ~ \noFlag \once \override Stem.length = #0 a8 s8*5 |
       s1. |
-      a'2. ~ \noFlag \once \override Stem #'length = #0 a8 s8*5 |
+      a'2. ~ \noFlag \once \override Stem.length = #0 a8 s8*5 |
       a'4( <e gis> <d fis> <cis e> <c dis> <b d>  |
       <a cis!>)
       \oneVoice
@@ -513,7 +513,7 @@ dynamics = {
   %61-65
   s1. | s2. s4 s2^\markup { \halign #-0.9 dolce } |
   s1. | s2. s8*5\< s8\! |
-  s16 \once \override Hairpin #'extra-offset = #'(-1.5 . 2) s\> s8 s2\! s2. |
+  s16 \once \override Hairpin.extra-offset = #'(-1.5 . 2) s\> s8 s2\! s2. |
 
   %66-70
   s1. | \textShift #-0.3 #-1.6 s^\markup { cresc. } |
@@ -522,7 +522,7 @@ dynamics = {
 
   %71-75
   s1.\sf | s2.\f s8*5\< s8\! |
-  s2.\sf \once \override Hairpin #'extra-offset = #'(1.6 . 2) s8*4\> s8\! s | s1. |
+  s2.\sf \once \override Hairpin.extra-offset = #'(1.6 . 2) s8*4\> s8\! s | s1. |
   s2 s4^\markup { dim. } s2. |
 
   %76-80
@@ -549,27 +549,7 @@ pedal = {}
   >>
   \layout {
     \context { \Score \remove Bar_number_engraver }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice %So that \cresc works, for example.
-      \consists "Output_property_engraver"
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-      pedalSustainStrings = #'("Ped." "*Ped." "*")
-      pedalUnaCordaStrings = #'("una corda" "" "tre corde")
-      \consists "Piano_pedal_engraver"
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-
-      \override TextScript #'font-size = #1
-      \override TextScript #'font-shape = #'italic
-      \override TextScript #'extra-offset = #'(0 . -1.2)
-      \override DynamicText #'extra-offset = #'(0 . 2.5)
-      \override Hairpin #'extra-offset = #'(0 . 2)
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -596,6 +576,6 @@ pedal = {}
 }
 
 \paper {
-  between-system-padding = #1
+  obsolete-between-system-padding = #1  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
   ragged-last-bottom = ##f
 }
