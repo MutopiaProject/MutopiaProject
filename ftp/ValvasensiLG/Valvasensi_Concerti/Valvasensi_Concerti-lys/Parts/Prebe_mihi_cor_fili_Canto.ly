@@ -1,6 +1,6 @@
 \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName=""
   \set Staff.midiInstrument="oboe"
@@ -10,7 +10,7 @@
     \context Voice = "melodySop" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 4 2)
+      \set Score.measureLength = #4/2
       r4 a8 a a2. a8 h c4 c |
       r4 h8 h h2. h8 c d4 d |
       e4. h8 d4 d8 c h2 a |
@@ -20,13 +20,13 @@
       a,2 g r1 |
       a2 a4 g8. g16 fis2 fis |
       r r4 a a2. a8 a |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       a2 a b1 a |
-      \set Score.measureLength = #(ly:make-moment 4 2)
+      \set Score.measureLength = #4/2
       r2 r4 a a8. a16 g8. f16 e2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       d1 r r |
-      \set Score.measureLength = #(ly:make-moment 4 2)
+      \set Score.measureLength = #4/2
       h'4. h8 d2. c8. h16 h4 h |
       d8 d e4~ e h8 g h2 h4 d~ |
       d a8 g a4 a r1 |
@@ -49,11 +49,11 @@
       h4 h a2 a r |
       r4 a a2. g4 g2~ |
       g4 f f2 e d4 g |
-      \set Score.measureLength = #(ly:make-moment 4 4)
+      \set Score.measureLength = #4/4
       f8.[\melisma e16] d[ e f g] a[ h c d~] d4~ |
       d8[ e16 d] c8[ d16 c] h8[ c16 h] a8[ h16 a] |
       gis4 e~ e16[ f g a] h[ c d e] |
-      \set Score.measureLength = #(ly:make-moment 5 1)
+      \set Score.measureLength = 5
       gis,4 a h2\melismaEnd a\longa |
     }
 

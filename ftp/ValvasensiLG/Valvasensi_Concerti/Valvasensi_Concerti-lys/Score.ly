@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \header {
   title = "Brevi concerti ecclesiastici"
@@ -14,7 +14,7 @@
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
 
   footer = "Mutopia-2009/06/13-1681"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \paper {
@@ -33,7 +33,7 @@
 
 
 \pageBreak
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 
 
 
@@ -42,7 +42,7 @@
 \score {
   <<
     \include "Parts/O_quam_dulcis_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/O_quam_dulcis_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/O_quam_dulcis_Lyrics.ly" } }
 
     \include "Parts/O_quam_dulcis_Basso.ly"
   >>
@@ -58,7 +58,7 @@
 \score {
   <<
     \include "Parts/Alleluia_haec_dies_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Alleluia_haec_dies_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Alleluia_haec_dies_Lyrics.ly" } }
 
     \include "Parts/Alleluia_haec_dies_Basso.ly"
   >>
@@ -74,7 +74,7 @@
 \score {
   <<
     \include "Parts/Gaudete_omnes_laetamini_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Gaudete_omnes_laetamini_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Gaudete_omnes_laetamini_Lyrics.ly" } }
 
     \include "Parts/Gaudete_omnes_laetamini_Basso.ly"
   >>
@@ -90,7 +90,7 @@
 \score {
   <<
     \include "Parts/Quid_vidistis_Pastores_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Quid_vidistis_Pastores_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Quid_vidistis_Pastores_Lyrics.ly" } }
 
     \include "Parts/Quid_vidistis_Pastores_Basso.ly"
   >>
@@ -101,7 +101,7 @@
   \layout  {
     \context {
       \Score
-      \override PaperColumn #'keep-inside-line = ##t
+      \override PaperColumn.keep-inside-line = ##t
     }
   }
 }
@@ -110,7 +110,7 @@
 \score {
   <<
     \include "Parts/Alleluia_Gaudeamus_omnes_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Alleluia_Gaudeamus_omnes_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Alleluia_Gaudeamus_omnes_Lyrics.ly" } }
 
     \include "Parts/Alleluia_Gaudeamus_omnes_Basso.ly"
   >>
@@ -126,7 +126,7 @@
 \score {
   <<
     \include "Parts/O_quam_pulchra_es_amica_mea_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/O_quam_pulchra_es_amica_mea_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/O_quam_pulchra_es_amica_mea_Lyrics.ly" } }
 
     \include "Parts/O_quam_pulchra_es_amica_mea_Basso.ly"
   >>
@@ -142,7 +142,7 @@
 \score {
   <<
     \include "Parts/Domine_ne_in_furore_tuo_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Domine_ne_in_furore_tuo_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Domine_ne_in_furore_tuo_Lyrics.ly" } }
 
     \include "Parts/Domine_ne_in_furore_tuo_Basso.ly"
   >>
@@ -158,7 +158,7 @@
 \score {
   <<
     \include "Parts/Si_bona_suscepimus_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Si_bona_suscepimus_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Si_bona_suscepimus_Lyrics.ly" } }
 
     \include "Parts/Si_bona_suscepimus_Basso.ly"
   >>
@@ -174,7 +174,7 @@
 \score {
   <<
     \include "Parts/Gaudeant_Angeli_canentes_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Gaudeant_Angeli_canentes_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Gaudeant_Angeli_canentes_Lyrics.ly" } }
 
     \include "Parts/Gaudeant_Angeli_canentes_Basso.ly"
   >>
@@ -185,7 +185,7 @@
   \layout  {
     \context {
       \Score
-      \override PaperColumn #'keep-inside-line = ##t
+      \override PaperColumn.keep-inside-line = ##t
     }
   }
 }
@@ -194,7 +194,7 @@
 \score {
   <<
     \include "Parts/Benedicta_sit_Sancta_Trinitas_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Benedicta_sit_Sancta_Trinitas_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Benedicta_sit_Sancta_Trinitas_Lyrics.ly" } }
 
     \include "Parts/Benedicta_sit_Sancta_Trinitas_Basso.ly"
   >>
@@ -210,7 +210,7 @@
 \score {
   <<
     \include "Parts/Recordare_Domine_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Recordare_Domine_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Recordare_Domine_Lyrics.ly" } }
 
     \include "Parts/Recordare_Domine_Basso.ly"
   >>
@@ -226,7 +226,7 @@
 \score {
   <<
     \include "Parts/Peccavi_Canto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Parts/Peccavi_Lyrics.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Parts/Peccavi_Lyrics.ly" } }
 
     \include "Parts/Peccavi_Basso.ly"
   >>
@@ -242,7 +242,7 @@
 \score {
   <<
     \include "Parts/Gaudent_in_caelis_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Gaudent_in_caelis_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Gaudent_in_caelis_Lyrics.ly" } }
 
     \include "Parts/Gaudent_in_caelis_Basso.ly"
   >>
@@ -258,7 +258,7 @@
 \score {
   <<
     \include "Parts/Adoramus_te_Christe_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Adoramus_te_Christe_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Adoramus_te_Christe_Lyrics.ly" } }
 
     \include "Parts/Adoramus_te_Christe_Basso.ly"
   >>
@@ -274,7 +274,7 @@
 \score {
   <<
     \include "Parts/Ecce_Sacerdos_magnus_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Ecce_Sacerdos_magnus_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Ecce_Sacerdos_magnus_Lyrics.ly" } }
 
     \include "Parts/Ecce_Sacerdos_magnus_Basso.ly"
   >>
@@ -290,7 +290,7 @@
 \score {
   <<
     \include "Parts/Vulnerasti_cor_meum_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Vulnerasti_cor_meum_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Vulnerasti_cor_meum_Lyrics.ly" } }
 
     \include "Parts/Vulnerasti_cor_meum_Basso.ly"
   >>
@@ -306,7 +306,7 @@
 \score {
   <<
     \include "Parts/O_quam_metuendus_est_locus_iste_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/O_quam_metuendus_est_locus_iste_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/O_quam_metuendus_est_locus_iste_Lyrics.ly" } }
 
     \include "Parts/O_quam_metuendus_est_locus_iste_Basso.ly"
   >>
@@ -322,7 +322,7 @@
 \score {
   <<
     \include "Parts/Veni_Sponsa_Christi_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Veni_Sponsa_Christi_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Veni_Sponsa_Christi_Lyrics.ly" } }
 
     \include "Parts/Veni_Sponsa_Christi_Basso.ly"
   >>
@@ -338,7 +338,7 @@
 \score {
   <<
     \include "Parts/Ave_verum_Corpus_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Ave_verum_Corpus_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Ave_verum_Corpus_Lyrics.ly" } }
 
     \include "Parts/Ave_verum_Corpus_Basso.ly"
   >>
@@ -349,7 +349,7 @@
   \layout  {
     \context {
       \Score
-      \override PaperColumn #'keep-inside-line = ##t
+      \override PaperColumn.keep-inside-line = ##t
     }
   }
 }
@@ -358,7 +358,7 @@
 \score {
   <<
     \include "Parts/Prebe_mihi_cor_fili_Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Parts/Prebe_mihi_cor_fili_Lyrics.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Parts/Prebe_mihi_cor_fili_Lyrics.ly" } }
 
     \include "Parts/Prebe_mihi_cor_fili_Basso.ly"
   >>
