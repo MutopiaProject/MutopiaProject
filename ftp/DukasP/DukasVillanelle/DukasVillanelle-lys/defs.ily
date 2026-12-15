@@ -29,18 +29,18 @@ pStaccLeggiero = \markup {\dynamic p \italic {stacc. leggiero}}
 mfp = #(make-dynamic-script "mf p")
 fSpaceP = #(make-dynamic-script "f p")
 
-tempoMark = #(define-music-function (parser location markp) (string?)
+tempoMark = #(define-music-function (markp) (string?)
                #{
-                 \once \override Score.RehearsalMark #'self-alignment-X = #left
-                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \once \override Score.RehearsalMark.self-alignment-X = #left
+                 \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                  \mark \markup { \smaller \bold $markp }
                #})
 
-smallTempoMark = #(define-music-function (parser location markp) (string?)
+smallTempoMark = #(define-music-function (markp) (string?)
                     #{
-                      \once \override Score.RehearsalMark #'self-alignment-X = #left
-                      \once \override Score.RehearsalMark #'direction = #down
-                      \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                      \once \override Score.RehearsalMark.self-alignment-X = #left
+                      \once \override Score.RehearsalMark.direction = #down
+                      \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                       \mark \markup { \small $markp }
                     #})
 
@@ -52,8 +52,8 @@ smallTempoMark = #(define-music-function (parser location markp) (string?)
 
 outline =
 {
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+  \override Score.PaperColumn.keep-inside-line = ##t
+  \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
   \time 6/8
   \tempoMark "Très modéré"
   s2.*18
@@ -104,13 +104,13 @@ outline =
   \tempoMark "Poco rit."
   s1*4
 
-  \once \override Score.RehearsalMark #'self-alignment-X = #left
-  \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
-  \set Score.markFormatter = #format-mark-a-tempo
+  \once \override Score.RehearsalMark.self-alignment-X = #left
+  \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
+  \set Score.rehearsalMarkFormatter = #format-mark-a-tempo
   \mark \default
   s1*22
 
-  \set Score.markFormatter = #format-mark-letters
+  \set Score.rehearsalMarkFormatter = #format-mark-letters
   \mark \default
   s1*24
 
