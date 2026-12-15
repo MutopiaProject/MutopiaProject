@@ -13,7 +13,6 @@
       de leurs enfants ne les connaissant plus viennent leur
       faire force ruses et malices.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

@@ -13,7 +13,6 @@
       demoiselles pour aller danser une entrée à la première assemblée du
       quartier.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

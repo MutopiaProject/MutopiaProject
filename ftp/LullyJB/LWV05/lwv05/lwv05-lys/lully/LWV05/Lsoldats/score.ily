@@ -12,7 +12,6 @@
       se déguisent en notaires pour leur faire prêter argent en s'obligeant par
       corps, pour ensuite les faire mettre en prison pour se vanger d'eux.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

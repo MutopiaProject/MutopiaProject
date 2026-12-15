@@ -10,7 +10,6 @@
       et commande à la servante de porter les habits derrière la toile
       pour habiller les balladins.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

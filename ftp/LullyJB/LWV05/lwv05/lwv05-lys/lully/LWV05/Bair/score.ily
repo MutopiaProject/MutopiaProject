@@ -16,7 +16,6 @@
       d'habits, fait le récit.
     }
     titre = "Récit d'une revendeuse"
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 120 }
