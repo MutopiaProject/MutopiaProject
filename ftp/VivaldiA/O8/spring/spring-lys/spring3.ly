@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \version "2.12.3"
 ViolinoPrincipaleSpringThree =  {
   \clef violin
@@ -35,7 +34,7 @@ ViolinoPrincipaleSpringThree =  {
     <<
       \context Voice = "soloup" { \stemUp cis4. }
       \context Voice = "solodown" { \stemDown e,8._"Tutti" fis16 e8 }
-    >> e,4 fis8
+    >> e4 fis8
     fis4. ( gis4) fis8 |
     e8. fis16 e8 e4 fis8	fis4. ( gis4) fis8 |
     e8. fis16 gis8 gis8. fis16 e8	e4.\trill dis4. |
@@ -92,7 +91,7 @@ ViolinoPrincipaleSpringThree =  {
         gis8 fis e  gis fis e
       }
     >>
-    b8 gis b  b16 ( cis  dis8) e-| |
+    b'8 gis b  b16 ( cis  dis8) e-| |
     b8 gis b  b16 ( cis  dis8) e-|	a, fis a  a16 ( b  cis8) dis-| |
     % 50
     a fis a  a16 ( b  cis8) dis-|	gis, e gis  gis16 ( a  b8) cis-| |
@@ -134,7 +133,7 @@ ViolinoPrincipaleSpringThree =  {
       \context Voice = "solodown" { \stemDown b,4. }
     >>
     \key e \major
-    gis8._"Tutti" a16 gis8  gis4 a8 |
+    gis'8._"Tutti" a16 gis8  gis4 a8 |
     % 80
     a4. ( b4) a8	gis8. a16 gis8  gis4 a8 |
     a4. ( b4) a8	gis8. a16 b8  b8. a16 gis8 |
