@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrincipaleSummerOne =  {
   \key g \minor
   \clef violin
@@ -94,8 +94,8 @@ ViolinoPrincipaleSummerOne =  {
     d[( g) d( g)] 	 d[( g) d( g)] 	 d[( g) d( g)] |
     d4.\trill |
     \mark "D"
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
-    \times 2/3 {
+    \tupletSpan 8
+    \tuplet 3/2 {
       bes16_"Piano" ( c  d)	bes ( c  d)	bes ( c  d) |
       a ( bes  c)	a ( bes  c) 	a ( bes  c) |
       bes16 ( c  d)	bes ( c  d)	bes ( c  d) |	% 80

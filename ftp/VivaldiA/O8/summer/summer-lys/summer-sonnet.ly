@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 % Sotto dura Staggion dal Sole accesa
 % Langue L'huom, langue 'l gregge, ed arde il Pino;
 % Scioglie il Cucco la Voce, e tosto intesa
@@ -19,7 +19,7 @@
 
 
 SonnetSummerOne = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "A"
   s4.^ \markup{"Sotto dura Staggion dal Sole accesa  Langue L'huom, langue 'l gregge, ed arde il Pino;"}
   s4.*29
@@ -44,14 +44,14 @@ SonnetSummerOne = \new Voice {
 }
 
 SonnetSummerTwo = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "F"
   s1^ \markup{\hspace #-15 \smaller "Toglie alle membra lasse il Suo riposo  Il timore de'Lampi, e tuoni fieri  E de mosche, e mossoni il Stuol furioso!"}
   s1*21
 }
 
 SonnetSummerThree = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "G"
   s2.^ \markup{\hspace #-15 \smaller "Ah che pur troppo I Suoi timor Son veri  Tuona e fulmina il ciel e grandinoso  Tronca il capo alle Spiche e a'grani alteri."}
 }

@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 \include "summer1.ly"
 \include "summer1a.ly"
 \include "summer1b.ly"
@@ -73,10 +73,7 @@
   % part=x
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 150 8)
-    }
+    \tempo 4. = 50
   }
 
 
@@ -138,10 +135,7 @@
   % part=x
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 45 4)
-    }
+    \tempo 4 = 45
   }
 
 
@@ -203,10 +197,7 @@
   % part=x
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 150 4)
-    }
+    \tempo 4 = 150
   }
 
 
