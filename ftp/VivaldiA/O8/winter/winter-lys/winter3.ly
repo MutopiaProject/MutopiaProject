@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrincipaleWinterThree =  {
 
   \clef violin
@@ -46,11 +46,11 @@ ViolinoPrincipaleWinterThree =  {
     a! ( a a) |
     bes ( bes bes) |
     b! ( b b) |
-    c-| ( c-|  c)-| |
+    c-! ( c-!  c)-! |
     % 35
-    c-| ( c-|  c)-| |
-    c-| ( c-|  c)-| |
-    c-| ( c-|  c)-| |
+    c-! ( c-!  c)-! |
+    c-! ( c-!  c)-! |
+    c-! ( c-!  c)-! |
     bes-. ( bes-.  bes)-. |
     aes4 r8 |
     % 40
@@ -104,7 +104,7 @@ ViolinoPrincipaleWinterThree =  {
     b' d32 (  c) b16 f g,, f'' |
     b d32 (  c) b16 f g,, b''! |
     % 80
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
+    \set tupletSpannerDuration = #1/8
     \times 2/3 {
       c[ ( b  c) ]  b[ ( a  b) ]  aes[ ( g  aes) ] |
       g[ ( f  g) ]  f[ ( ees  f) ]  ees[ ( d  ees) ] |
@@ -169,8 +169,6 @@ ViolinoPrincipaleWinterThree =  {
     r aes16 ( g  f8) |
     % 120
     \mark "N"
-    #(override-auto-beam-setting '(end 1 32 3 8 )  1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8 )  2 8)
     % "the wind Borea and all the winds"
     ees32_"Solo"^\markup{\translate #'(1 . 0) "Il Vento Borea e tutti li Venti"} bes c d?	ees f g aes	bes aes g f |  % First edition has d flat; d natural as in bars 121 to 123, in E flat major
     ees d c bes	c bes aes g	aes g f ees |

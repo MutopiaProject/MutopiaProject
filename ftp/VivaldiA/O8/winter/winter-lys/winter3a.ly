@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrimoWinterThree =  {
   \clef violin
   \key f \minor
@@ -23,11 +23,11 @@ ViolinoPrimoWinterThree =  {
     a ( a a) |
     bes ( bes bes) |
     b-. ( b-. b)-. |
-    c-| ( c-|  c)-| |
+    c-! ( c-!  c)-! |
     % 35
-    c-| ( c-|  c)-| |
-    c-| ( c-|  c)-| |
-    c-| ( c-|  c)-| |
+    c-! ( c-!  c)-! |
+    c-! ( c-!  c)-! |
+    c-! ( c-!  c)-! |
     bes-. ( bes-.  bes)-. |
     aes4 r8 |
     % 40
@@ -122,8 +122,6 @@ ViolinoPrimoWinterThree =  {
     r aes16 ( g  f8) |
     % 120
     \mark "N"
-    #(override-auto-beam-setting '(end 1 32 3 8 )  1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8 )  2 8)
     ees4 r8 |
     R4.*3 |
     f32 f f f 	f f f f 	f f f f |
