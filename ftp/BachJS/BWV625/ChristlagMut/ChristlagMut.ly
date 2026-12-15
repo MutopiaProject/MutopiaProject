@@ -80,7 +80,7 @@ ofmm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 ofmmm = {\once \override Fingering #'extra-offset = #'( 0 . -3 )}
 
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 choral = \relative do'' {
   \global
@@ -231,13 +231,13 @@ pedale = \relative do {
   \repeat volta 2 {
     r8 re_\a
     %1
-    mi16^\q fa^\a re_\a mi^\a   do_\a  \os re^\a si_\a do^\a   la8_\a la'4^\q sold8^\a
+    mi16^\qq fa^\a re_\a mi^\a   do_\a  \os re^\a si_\a do^\a   la8_\a la'4^\qq sold8^\a
     |%2
-    la8^\q [do,_\a]   re_\q [mi^\a]   la,4_\a r8 la_\a
+    la8^\qq [do,_\a]   re_\qq [mi^\a]   la,4_\a r8 la_\a
     |%3
-    re16^\q mi^\a do_\a re^\a   sib8_\a do^\a   fa,_\a la_\q sib16_\a \os do^\a la_\a sib^\a
+    re16^\qq mi^\a do_\a re^\a   sib8_\a do^\a   fa,_\a la_\qq sib16_\a \os do^\a la_\a sib^\a
     |%4
-    sol8_\q mi8_\a la4^\a
+    sol8_\qq mi8_\a la4^\a
   }
   \alternative {
     { re,4_\a}
@@ -248,17 +248,17 @@ pedale = \relative do {
   }
   re'4_\a  ~ re16 mi^\a \osm do!_\a re^\a   sib!_\a \os do^\a la_\a sib^\a  sol4_\a
   %6
-  re'16^\q mi^\a \osm do_\a re^\a   sib8_\a do^\a  fa,4_\a r
+  re'16^\qq mi^\a \osm do_\a re^\a   sib8_\a do^\a  fa,4_\a r
   |%7
-  r8 re'_\a   la'16^\q sib^\a sol_\a la^\a   fa8_\q [fad_\a]   sol^\q [sold^\a]
+  r8 re'_\a   la'16^\qq sib^\a sol_\a la^\a   fa8_\qq [fad_\a]   sol^\qq [sold^\a]
   |%8
-  la^\q do,16_\a re^\q mi8^\a mi,_\a   la4^\a   r8 re_\a
+  la^\qq do,16_\a re^\qq mi8^\a mi,_\a   la4^\a   r8 re_\a
   |%9
-  la'16^\q sib^\a sol_\a la^\a   fa4_\a ~  fa8^\a fa,_\a  do'16^\q \os re^\a sib_\a do^\a
+  la'16^\qq sib^\a sol_\a la^\a   fa4_\a ~  fa8^\a fa,_\a  do'16^\qq \os re^\a sib_\a do^\a
   |%10
   la8_\a [sib^\a] sol_\a [la^\a]  re,4_\a re'^\a ~
   %11
-  re16 mi^\q \osm do_\a re^\a    sib8_\a do^\a    la_\a [ sib^\a] sol_\a [la^\a]
+  re16 mi^\qq \osm do_\a re^\a    sib8_\a do^\a    la_\a [ sib^\a] sol_\a [la^\a]
   \once \override Script #'padding = # 1 re,2._\a \fermata
 }
 
@@ -298,19 +298,19 @@ pedale = \relative do {
       <<
         \context Staff = dessus <<
           \new Voice
-          \set Staff.midiInstrument = "oboe" \choral
+          { \set Staff.midiInstrument = "oboe" } \choral
           \new Voice
-          \set Staff.midiInstrument = "church organ" \alto
+          { \set Staff.midiInstrument = "church organ" } \alto
         >>
         \context Staff = basse {
           \new Voice
-          \set Staff.midiInstrument = "church organ" \tenor
+          { \set Staff.midiInstrument = "church organ" } \tenor
         }
       >>
     }
     \context Staff = pedal {
       \context Voice
-      \set Staff.midiInstrument = "church organ"\pedale
+      { \set Staff.midiInstrument = "church organ" }\pedale
     }
     \new Staff {
       \set Staff.midiInstrument = "church organ"
