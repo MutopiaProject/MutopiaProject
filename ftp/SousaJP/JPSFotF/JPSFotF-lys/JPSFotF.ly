@@ -1,4 +1,4 @@
-\version "2.11.63"
+\version "2.26.0"
 
 piccoloInDb = \relative c''' {
   \clef treble
@@ -6,10 +6,10 @@ piccoloInDb = \relative c''' {
   \time 2/4
 
   \grace { a16[( b cis] } d8.)\f-> a16 b8 g | a8.-> fis16 b8 g8 |
-  fis16 e d e fis8 e | d8 r r \times 2/3 {a16( b cis)} | \bar "||"
+  fis16 e d e fis8 e | d8 r r \tuplet 3/2 {a16( b cis)} | \bar "||"
   d8\f e fis a | d8.-> cis16 d8 b | a8. gis16 a8 fis | a4. d,16-. fis-. |
   b8 b16 b b8 d,16 fis | b8 b16 b b8 d,16 fis |
-  b8 b b cis | a4.\< \times 2/3 {a,16(\! b cis} |
+  b8 b b cis | a4.\< \tuplet 3/2 {a,16(\! b cis} |
   d8->) e fis a | d8.-> cis16 d8 b | a8. gis16 a8 fis | a4. fis16-. a16-. |
   cis8 cis16 cis cis8 fis,16 a | cis8 cis16 cis cis8 eis,16 gis |
   \repeat tremolo 4 cis8 | cis8 r cis4(\< | d8.->)\! a16 b8 g | a8.-> fis16 b8 g |
@@ -43,7 +43,7 @@ piccoloInDb = \relative c''' {
     b8) e e dis | e8 e16 dis e dis e fis |
     g16 fis e8 fis dis | e8 r r4 | e,8-> a-> r4 | e8 a e a |
     e8-> a-> r4 | b2 | a8 d d cis | d8 d16 cis d cis d e |
-    fis16 e d8 e cis | d8 r r \times 2/3 { a16( b cis) } |
+    fis16 e d8 e cis | d8 r r \tuplet 3/2 { a16( b cis) } |
     d8.-> a16 b8 g | a8. fis16 b8 g |
     fis16 e d e fis8 e-> | d8 r d4\ff( |
     d'2) | g,4( b | e2) | b2 |
@@ -65,10 +65,10 @@ fluteInC = \relative c''' {
   \time 2/4
 
   \grace { bes16[( c d] } ees8.)-> bes16 c8 aes | bes8.-> g16 c8 aes8 |
-  g16 f ees f g8 f | ees8 r r \times 2/3 {bes16(\f c d)} | \bar "||"
+  g16 f ees f g8 f | ees8 r r \tuplet 3/2 {bes16(\f c d)} | \bar "||"
   ees8 f g bes | ees8.-> d16 ees8 c | bes8. a16 bes8 g | bes4. ees,16 g |
   c8 c16 c c8 ees,16 g | c8 c16 c c8 ees,16 g |
-  c8 c c d | bes4. \times 2/3 {bes,16(\< c d)} |
+  c8 c c d | bes4. \tuplet 3/2 {bes,16(\< c d)} |
   ees8-^\! f g bes | ees8. d16 ees8 c | bes8. a16 bes8 g | bes4. g16-. bes16-. |
   d8 d16 d d8 g,16 bes | d8 d16 d d8 fis,16 a |
   \repeat tremolo 4 d8 | d8 r d4( | ees8.->) bes16 c8 aes | bes8.-> g16 c8 aes |
@@ -108,7 +108,7 @@ fluteInC = \relative c''' {
     c8) f f e | f8 f16 e f e f g |
     aes16 g f8 g e | f8 r r4 | f,8-> bes-> r4 | f8 bes f bes |
     f8-> bes-> r4 | ces2 | bes8 ees ees d | ees8 ees16 d ees( d ees f |
-    g16) f ees8 f d | ees8 r r \times 2/3 { bes16( c d) } |
+    g16) f ees8 f d | ees8 r r \tuplet 3/2 { bes16( c d) } |
     ees8.-> bes16 c8 aes | bes8. g16 c8 aes |
     g16 f ees f g8 f-> | ees8 r ees4\ff |
     ees'2( | aes,4 c) | f2( | c2) |
@@ -166,7 +166,7 @@ oboeOne = \relative c'' {
     c,8) f f e | f8 f16 e f e f g | aes16 g f8 g e | f8 r r4 |
     f8-> bes-> r4 | f8 bes f bes | f8-> bes-> r4 | f2( |
     bes,8) ees ees d | ees8 ees16 d ees d ees f |
-    g16( f ees8) f d | ees8 r r \times 2/3 { bes16( c d) } |
+    g16( f ees8) f d | ees8 r r \tuplet 3/2 { bes16( c d) } |
     ees8. bes'16 c8 aes | bes8. g16 c8 aes | g16 f ees f g8 f | ees8 r ees4->\ff |
     r8 ees16 ees ees8 ees | r8 ees r ees | r8 ees16 ees ees8 ees8 | r8 ees r ees |
     r8 ees16 ees ees8 ees | r8 ees r ees | r8 ees16 ees ees8 ees8 | r8 ees r ees |
@@ -224,7 +224,7 @@ oboeTwo = \relative c'' {
     c8) f f e | f8 f16 e f e f g | aes16 g f8 g e | f8 r r4 |
     f8-> bes-> r4 | f8 bes f bes | f8-> bes-> r4 | ees,2( |
     bes8) ees ees d | ees8 ees16 d ees d ees f |
-    g16( f ees8) f d | ees8 r r \times 2/3 { bes16( c d) } |
+    g16( f ees8) f d | ees8 r r \tuplet 3/2 { bes16( c d) } |
     ees8. bes'16 c8 aes | bes8. g16 c8 aes | g16 f ees f g8 f | ees8 r des4->\ff |
     r8 c16 c c8 c | r8 c r c | r8 c16 c c8 c8 | r8 c r c |
     r8 des16 des des8 des | r8 des r des | r8 c16 c c8 c8 | r8 c r c |
@@ -349,10 +349,10 @@ clarinetInEb = \relative c''' {
   \time 2/4
 
   \grace { g16[( a b] } c8.)\f-> g16 a8 f | g8. e16 a8 f8 |
-  e16 d c d e8 d | c8 r r \times 2/3 {g16( a b)} | \bar "||"
+  e16 d c d e8 d | c8 r r \tuplet 3/2 {g16( a b)} | \bar "||"
   c8\f d e g | c8.-> b16 c8 a | g8. fis16 g8 e | g4. c,16( e |
   a4.) c,16( e | a4.) c,16( e |
-  a8) a a b | g4. \times 2/3 {g,16(\< a b} |
+  a8) a a b | g4. \tuplet 3/2 {g,16(\< a b} |
   c8->\!) d e g | c8.-> b16 c8 a | g8. fis16 g8 e | g4. e16( g16 |
   b4.) e,16( g | b4.) dis,16( fis |
   b8) b b b | b8 r b4->( | c8.->) g16 a8 f | g8.-> e16 a8 f |
@@ -386,7 +386,7 @@ clarinetInEb = \relative c''' {
     a8 d d cis | d8 d16 cis d cis d e |
     f16 e d8 e cis | d8 r r4 | d,8-> g-> r4 | d8 g d g |
     d8-> g-> r4 | aes2( | g8) c c b | c8 c16 b c b c d |
-    e16( d c8) d b | c8 r r \times 2/3 { g16( a b) } |
+    e16( d c8) d b | c8 r r \tuplet 3/2 { g16( a b) } |
     c8.-> g16 a8 f | g8. e16 a8 f |
     e16 d c d e8 d-> | c8 r c4\ff |
     c'2( | f,4 a) | d2( | a2) |
@@ -407,18 +407,18 @@ clarinetInBbSOne = \relative c''' {
   \key f \major
   \time 2/4
 
-  #(set-octavation 1)
+  \ottava #1
   \grace { c16[( d e] } f8.)\ff-> c16 d8 bes | c8. a16 d8 bes8 |
-  a16 g f g a8 g | f8 r r \times 2/3 {c16\f( d e)} | \bar "||"
+  a16 g f g a8 g | f8 r r \tuplet 3/2 {c16\f( d e)} | \bar "||"
   f8-> g a c | f8.-> e16 f8 d | c8. b16 c8 a | c4. f,16 a |
   d4. f,16 a | d4. f,16 a |
-  d8 d d e | c4. \times 2/3 {c,16( d e) } |
+  d8 d d e | c4. \tuplet 3/2 {c,16( d e) } |
   f8-> g a c | f8.-> e16 f8 d | c8. b16 c8 a | c4. a16 c16 |
   e4. a,16 c | e4. gis,16 b |
   \repeat tremolo 4 e8 | e8 r e4->( | f8.->) c16 d8 bes | c8.-> a16 d8 bes |
   a16 g f g a8 g | f8 g a c | f8. c16 d8 bes | c8. a16 d8 bes |
   a16 g f g a8 g | f8 r
-  #(set-octavation 0)
+  \ottava #0
   f4->\f( |
   \repeat volta 2 {
     e8) g e4~ | e8 e16( f g8) f16( g |
@@ -448,7 +448,7 @@ clarinetInBbSOne = \relative c''' {
     d8) g-. g-. fis-. | g8 g16-. fis-. g-.\< fis-. g-. a-.\! |
     bes16-. a-. g8 a-. fis-. | g8 r r4 | g8-> c-> r4 | g8-> c-> g-> c-> |
     g8-> c-> r4 | des2 | c,8 f f e | f8 f16 e f e f g |
-    a16 g f8 g e | f8 r r \times 2/3 { c'16( d e) } |
+    a16 g f8 g e | f8 r r \tuplet 3/2 { c'16( d e) } |
     f8.-> c16 d8 bes | c8. a16 d8 bes |
     a16 g f g a8 g-> | f8-> r f4\ff |
     f'2 | bes,4 d | g2 | d2 |
@@ -470,10 +470,10 @@ clarinetInBbTwo = \relative c'' {
   \time 2/4
 
   \grace { c16[( d e] } f8.)\ff-> c16 d8 bes | c8. a16 d8 bes8 |
-  a16 g f g a8 g | f8 r r \times 2/3 {c16( d e)} | \bar "||"
+  a16 g f g a8 g | f8 r r \tuplet 3/2 {c16( d e)} | \bar "||"
   f8-^ g a c | f8. e16 f8 d | c8. b16 c8 a | c4. f,16 a |
   d8 d16 d d8 f,16 a | d8 d16 d d8 f,16 a |
-  a8 a b b | c8 c c \times 2/3 {c,16( d e) } |
+  a8 a b b | c8 c c \tuplet 3/2 {c,16( d e) } |
   f8-^ g a c | f8.-> e16 f8 d | c8. b16 c8 a | c4. a16( c16) |
   e8 e16 e e8 a,16 c | e8 e16 e e8 gis,16 b |
   e8 e e e | e8 r e4( | f8.) c16 d8 bes | c8.-> a16 d8 bes |
@@ -503,16 +503,16 @@ clarinetInBbTwo = \relative c'' {
   f8( d) r4 | f8( c) r4 | \repeat tremolo 4 d8 | d8 r bes'4->
   \repeat volta 2 {
     fis8->\ff fis-> r4 | a8 d a d | fis,8-> fis-> r4 | a2 |
-    #(set-octavation 1)
+    \ottava #1
     d8 d d d | d8 d c4 | d8 d d d | d8
-    #(set-octavation 0)
+    \ottava #0
     r8 r4 |
     e,8-> e-> r4 | g8 c g c |
     e,8-> e-> r4 | g2 |
     \repeat tremolo 2 c8 \repeat tremolo 2 c8 |
     \repeat tremolo 2 c8 \repeat tremolo 2 b8 |
     \repeat tremolo 2 c8 \repeat tremolo 2 c8 |
-    c8 r r \times 2/3 { c16( d e) } |
+    c8 r r \tuplet 3/2 { c16( d e) } |
     f8.-> c16 d8 bes | c8. a16 d8 bes |
     a16 g f g a8 g | f8 r f4\ff |
     f2 | bes,4 d | g2 | d2 |
@@ -533,10 +533,10 @@ clarinetInBbThree = \relative c'' {
   \time 2/4
 
   \grace { c16[( d e] } f8.)\ff-> c16 d8 bes | c8. a16 d8 bes8 |
-  a16 g f g a8 g | f8 r r \times 2/3 {c16( d e)} | \bar "||"
+  a16 g f g a8 g | f8 r r \tuplet 3/2 {c16( d e)} | \bar "||"
   f8-^ g a c | f8. e16 f8 d | c8. b16 c8 a | c4. f,16 a |
   d8 a16 a a8 f16 a | d8 a16 a a8 f16 a |
-  f8 f f f | e8 e e \times 2/3 {c16( d e) } |
+  f8 f f f | e8 e e \tuplet 3/2 {c16( d e) } |
   f8-^ g a c | f8.-> e16 f8 d | c8. b16 c8 a | c4. a16( c16) |
   e8 c16 c c8 a16 c | e8 d16 d d8 gis,16 b |
   c8 c c c | c8 r c4( | f8.) c16 d8 bes | c8.-> a16 d8 bes |
@@ -566,16 +566,16 @@ clarinetInBbThree = \relative c'' {
   f'8( d) r4 | f8( c) r4 | \repeat tremolo 4 f,8 | f8 r bes'4->
   \repeat volta 2 {
     d,8->\ff d-> r4 | a'8 d a d | d,8-> d-> r4 | g2 |
-    #(set-octavation 1)
+    \ottava #1
     g8 g c c | bes8 bes bes4 | bes8 bes c c | bes8
-    #(set-octavation 0)
+    \ottava #0
     r8 r4 |
     c,8-> c-> r4 | g'8 c g c |
     c,8-> c-> r4 | f2 |
     \repeat tremolo 2 f8 \repeat tremolo 2 bes8 |
     \repeat tremolo 2 a8 \repeat tremolo 2 gis8 |
     \repeat tremolo 2 a8 \repeat tremolo 2 bes8 |
-    a8 r r \times 2/3 { c16( d e) } |
+    a8 r r \tuplet 3/2 { c16( d e) } |
     f8.-> c16 d8 bes | c8. a16 d8 bes |
     a16 g f g a8 g | f8 r f4\ff |
     f2 | bes,4 d | g2 | d2 |
@@ -700,30 +700,30 @@ sopranoSax = \relative c'' {
 
   \addQuote clarOne { \clarinetInBbSOne }
   \grace { c16[( d e] } f8.)\ff-> c16 d8 bes | c8.-> a16 d8 bes8 |
-  a16 g f g a8 g | f8 r r \times 2/3 {c16( d e)} | \bar "||"
+  a16 g f g a8 g | f8 r r \tuplet 3/2 {c16( d e)} | \bar "||"
   f8\f g a c | f8.-> e16 f8 d | c8.-> b16 c8 a | c4. f,16-.( a-. |
   d4.) f,16-.( a-. | d4.) f,16-. a-. |
-  d8 d d e | c4.\< \times 2/3 {c,16(\! d e) } |
+  d8 d d e | c4.\< \tuplet 3/2 {c,16(\! d e) } |
   f8-> g a c | f8.-> e16 f8 d | c8. b16 c8 a | c4. a16-. c16-. |
   e4. a,16-. c-. | e4. gis,16-. b-. |
   e8-> e-> e-> e-> | e8 r e4->\<( |
   f8.->\ff) c16_\markup {\italic "giocoso"} d8 bes | c8.-> a16 d8 bes |
   a16 g f g a8 g | f8 g a c | f8.-> c16 d8 bes | c8. a16 d8 bes |
   a16 g f g a8 g | f8 r
-  #(set-octavation 1)
+  \ottava #1
   f'4->\f( |
   \repeat volta 2 {
     e8) g e4~ | e8 e16( f g8) f16( g |
     a8) c a4~ | a8 a16( bes c8) b16( c |
     d8) c d4~ | d8\<
-    #(set-octavation 0)
+    \ottava #0
     c,16( d e8) d16( e\! |
     f8) f16( g a8) a16\>( g | f8)
-    #(set-octavation 1)
+    \ottava #1
     c' a\! f |
     e8 g e4~ | e8 e16( f g8) f16( g |
     a8) c a4~ | a8\ff a16( bes c8) b16( c) |
-    #(set-octavation 0)
+    \ottava #0
     \repeat unfold 2 { \acciaccatura e,8 d8 cis d4 | }
     \acciaccatura e8 d8 cis d d | e8 r e4->( |
     f8.) c16 d8 bes | c8. a16 d8 bes |
@@ -786,7 +786,6 @@ altoSaxophoneInEb = \relative c'' {
 
   \key f \major
 
-  #(override-auto-beam-setting '(end 1 8 2 4) 2 4)
   r8 a\p( f a) | r8 f( c f) | r8 a( f a) | r8 f( c f) |
   r8 e( c e) | r8 c( bes c) | r8 a'( f a) | r8 f( c f) |
   r8 d( c d) | r8 d( c g') | r8 a( f a) | r8 f( c f) |
@@ -819,10 +818,10 @@ tenorSaxophoneInBb = \relative c'' {
   \time 2/4
 
   \grace { c16[( d e] } f8.)\ff->( c16 d8 bes) | c8.->( a16 d8 bes8) |
-  a16 g f g a8 g | f8 r r \times 2/3 {c16\f( d e)} | \bar "||"
+  a16 g f g a8 g | f8 r r \tuplet 3/2 {c16\f( d e)} | \bar "||"
   f8-> g a c | f8.->( e16 f8 d) | c8.-> b16 c8 a | c4. f,16( a |
   d4.->) f,16( a | d4.->) f,16( a |
-  d8) d d e | c4. \times 2/3 {c,16( d e } |
+  d8) d d e | c4. \tuplet 3/2 {c,16( d e } |
   f8->) g a c | f8.->( e16 f8 d) | c8.->( b16 c8 a) | c4.-> a16( c16 |
   e4.->) a,16( c | e4.->) gis,16 b |
   \repeat tremolo 4 e8\< | e8\! r e4\<( |
@@ -839,7 +838,6 @@ tenorSaxophoneInBb = \relative c'' {
 
   \key bes \major
 
-  #(override-auto-beam-setting '(end 1 8 2 4) 2 4)
   r8 f\p( d f) | r8 d( bes d) | r8 g( d g) | r8 d( bes d) |
   r8 c( a c) | r8 ees( c ees) | r8 f( d f) | r8 d( bes d) |
   r8 ees( d f) | r8 ees( c f) | r8 f( d f) | r8 d( bes d) |
@@ -872,9 +870,9 @@ baritoneSaxophoneInEb = \relative c'' {
   \time 2/4
 
   \grace { g'16[( a b] } c8.->\ff)( g16 a8 f) | g8.->( e16 a8 f8) |
-  e16( d c d e8 d | c8) r r \times 2/3 { g16\ff( a b) } | \bar "||"
+  e16( d c d e8 d | c8) r r \tuplet 3/2 { g16\ff( a b) } | \bar "||"
   c8( d e g) | c8.->( b16 c8 a) | g8.->( fis16 g8 e) | g4. c,16( e |
-  a4.->) c,16( e | a4.->) c,16( e) | a8 a a b | g4. \times 2/3 { g,16( a b) } |
+  a4.->) c,16( e | a4.->) c,16( e) | a8 a a b | g4. \tuplet 3/2 { g,16( a b) } |
   c8( d e g) | c8.->( b16 c8 a) | g8.->( fis16 g8 e) | g4. e16( g |
   b4.->) e,16( g | b4.->) dis,16( fis) | \repeat tremolo 4 b8 | b8 r b4\<( |
   c8.->\!)( g16 a8 f) | g8.->( e16 a8 f) | e16( d c d e8 d) | c8( d e g) |
