@@ -1,18 +1,18 @@
-\version "2.7.29"
+\version "2.26.0"
 \include "global.ly"
 \header {
   title = "Concerto for Bassoon and Orchestra in B-flat major"
   opus ="K. 191"
   instrument = "2nd Violin"
-  composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+  composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
 }
 
 tutti = \mark \markup{ \small TUTTI }
 solo = \mark \markup{ \small SOLO }
-tri = \override Script #'padding = #1
-violinIIa =  \relative {
-  \set Staff.instrument =\markup {
-    \center-align {
+tri = \override Script.padding = #1
+violinIIa =  \relative c' {
+  \set Staff.instrumentName =\markup {
+    \center-column {
       "Violino II"
     }
   }
@@ -37,8 +37,8 @@ violinIIa =  \relative {
   c8( a) f8 f4 f f8 f4 f2 f4~f g( f e) f r r2
   r2 r4 c\p bes( g a c) bes( g) a8( c) f-. c'-. bes4 r8 fis( g4) r8 d(
   e4) r8 b( c) e4 e8 f f c' c bes bes f f f f f f f f e e f4 r r c(
-  bes) r d r g8 r d' r d r d r r f f f f f f f << f2:16 { \setTextCresc s16\< s s\! } >> e2:16 \tutti
-  \once \override DynamicLineSpanner #'padding = #1
+  bes) r d r g8 r d' r d r d r r f f f f f f f << f2:16 { \crescTextCresc s16\< s s\! } >> e2:16 \tutti
+  \once \override DynamicLineSpanner.padding = #1
   f16\f c c c c c c c a c c c f, c' c c bes c c c c c c c g c c c e, c' c c c4 c'16 a f c a' f c a f' c a f
   c' a f c \grace bes' a8\p g16 f e8-. e( f g) e( f) c''16\f a f c a' f c a f' c a f c'4 r r2 r4 \grace d16 c8\p bes16 a bes8[ bes] \grace c16 bes8 a16 g
   a8[ a] \grace bes16 a8 g16 f g8[ g] \grace a16 g8 f16 e f8[ f] \grace d' c8 bes16 a bes8[ bes] \grace c16 bes8 a16 g \solo f8( f aes) aes-. aes( g f ees) ees( d) d4. ( aes'8 g f )
@@ -59,11 +59,11 @@ violinIIa =  \relative {
   r2 r4 f ees( c d f) ees( c) d8-. f( d) bes' bes4 r8 b( c4) r8 g(
   a4) r8 e( f4) r8 c d bes4 bes' bes, bes'8~bes bes bes bes bes bes a a bes4 r d8-. f-. f,4(
   ees) r g r g8 r g r g r c r bes4 r r2 R1
-  r8 bes bes bes bes bes bes bes bes16 bes bes bes \setTextCresc bes\< bes bes\! bes a2:16 \tutti bes4 bes'16\f f d bes f' d bes f d' bes f d bes' f d bes \grace ees16 d8\p c16 bes a8-. a( bes c)
+  r8 bes bes bes bes bes bes bes bes16 bes bes bes \crescTextCresc bes\< bes bes\! bes a2:16 \tutti bes4 bes'16\f f d bes f' d bes f d' bes f d bes' f d bes \grace ees16 d8\p c16 bes a8-. a( bes c)
   cis( d) bes''16\f f d bes f' d bes f d' bes f d bes'4 r r2 r4 \grace g16 f8\p ees16 d ees8[ ees] \grace f16 ees8 d16 c d8[ d] \grace ees16 d8 c16 bes c8[ c] \grace d16 c8 bes16 a
   bes8[ bes] \grace g'16 f8\p ees16 d ees8[ ees] \grace f16 ees8 d16 c \stemUp
   bes16 \stemNeutral d'\f d d d d d d d d d d d d d d d2 r\fermata \tutti d,16 f f f f f f f d f f f bes, f' f f
   ees f f f f f f f c f f f a, f' f f <f' bes, d,>4. g8\trill f4. bes,8 a\fp( bes a g f g f ees) d\fp( g f ees d ees d c)
   bes-. bes'-.\f bes-. bes-. bes-. bes-. bes-. bes-. bes4.( c16 d) \grace d16 c4 \grace bes16 a4 bes16 bes, c d ees f g a bes c d a bes c d a bes16 bes, c d ees f g a bes c d a bes c d a
-  bes4 <d f, bes,> bes, r \bar ".|."
+  bes4 <d f, bes,> bes, r \bar ".."
 }

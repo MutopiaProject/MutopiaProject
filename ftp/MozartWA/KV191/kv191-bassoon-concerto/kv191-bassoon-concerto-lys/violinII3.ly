@@ -1,28 +1,28 @@
-\version "2.7.29"
+\version "2.26.0"
 \include "global.ly"
 \header {
   title = "Concerto for Bassoon and Orchestra in B-flat major"
   opus ="K. 191"
   instrument = "2nd Violin"
-  composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+  composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
 }
 tutti = \mark \markup{ \small TUTTI }
 solo = \mark \markup{ \small SOLO }
-pad = \once \override Script #'padding = #1.5
-violinIIc = \relative {
-  \set Staff.instrument =\markup {
-    \center-align {
+pad = \once \override Script.padding = #1.5
+violinIIc = \relative c' {
+  \set Staff.instrumentName =\markup {
+    \center-column {
       "Violino II"
     }
   }
   \key bes \major
   \time 3/4 \set Staff.midiInstrument = "violin"
   \globalc
-  f2\f ees8( d) g4 bes,( c) bes8( d) d( bes') g[( ees]) d( c bes a bes c) d4( f) ees8( d) g4 bes,( c) f d c <bes' d,>2 r4 \bar ":|"
+  f2\f ees8( d) g4 bes,( c) bes8( d) d( bes') g[( ees]) d( c bes a bes c) d4( f) ees8( d) g4 bes,( c) f d c <bes' d,>2 r4 \bar ":|."
   a,2 bes8( g) b( c) c2 bes c8( a) cis( d) d2
   f2 ees8( d) g4 bes,( c) bes8( d) d( bes') g[( ees]) d( c bes a bes c) d4( f) ees8( d) g4 bes,( c) f d c <bes' d,>2 r4 \solo
-  d,4 bes'8.( f16) d'4 a, c'8.( a16) f4 f bes g f \times 2/3 { d8[ c bes] } \times 2/3 { a[ bes c] }
-  d4 bes'8.( f16) d'4 a, c'8.( a16) f4 f g a \times 2/3 { bes8[ f d] } \times 2/3 { d[ ees f] } bes,4
+  d,4 bes'8.( f16) d'4 a, c'8.( a16) f4 f bes g f \tuplet 3/2 { d8[ c bes] } \tuplet 3/2 { a[ bes c] }
+  d4 bes'8.( f16) d'4 a, c'8.( a16) f4 f g a \tuplet 3/2 { bes8[ f d] } \tuplet 3/2 { d[ ees f] } bes,4
   r8 f' f f d'[( f,]) r f f f c'[( f,]) r e e e bes'[( g]) \grace g16 f4 e r
   r c( a') g g,( e') f c( a') bes g,( e')
   f8 r f r c r d2( e4) f a,( g) f'8 r c' r c, r d4( bes g) r r r8 r16 e' f4 a,4( bes)
@@ -40,8 +40,8 @@ violinIIc = \relative {
   r8 d16 ees f8 d( c bes) a8-. a16( gis) a8-. a-. bes( d) b(c) c2 r8 bes16( a) bes8-. bes-. c( ees) cis( d) d2
   f2 ees8( d) g4 c( a) bes8( d) d,( bes') g[( ees]) d( c bes a bes c) d4( f) ees8( d) g4 c( a) bes8.( c32 d) d,4( c)
   d f( d') ees c,( a') bes f( d') ees c,( a')
-  bes8 r f r bes, r g'4( ees c) bes8 bes' bes bes a a bes r bes r f r g4( ees c) R2. bes8 bes bes bes bes bes \setTextCresc a16 a a\< a << a2: { s8\! } >> \tutti
+  bes8 r f r bes, r g'4( ees c) bes8 bes' bes bes a a bes r bes r f r g4( ees c) R2. bes8 bes bes bes bes bes \crescTextCresc a16 a a\< a << a2: { s8\! } >> \tutti
   <bes f>2\f ees,8( d) g4 bes,( c) bes8( d) d( bes') g[( ees]) d( c bes a bes c) d4( f) ees8( d) g4 bes,( c) f d c
   <f' bes, d,>8. g32 a bes16 a g f ees d c bes c d ees c bes c d bes a bes c a <f' bes, d,>8. g32 a bes16 a g f ees d c bes c d ees c bes c d bes a bes c a
-  bes4 <d f, bes,> <d f, bes,> <d f, bes,> bes, r \bar ".|."
+  bes4 <d f, bes,> <d f, bes,> <d f, bes,> bes, r \bar ".."
 }

@@ -1,15 +1,15 @@
-\version "2.7.29"
+\version "2.26.0"
 #(set-default-paper-size "letter")
 #(set-global-staff-size 16)
 \paper {
   #(set-paper-size "letter")
-  headsep = 1 \cm
-  linewidth = 16 \cm
-  horizontalshift = 0.5 \cm
-  bottommargin = 1 \cm
-  betweensystempadding=#2
-  raggedbottom=##t
-  raggedlastbottom=##f
+  head-separation = 1 \cm
+  line-width = 16 \cm
+  horizontal-shift = 0.5 \cm
+  bottom-margin = 1 \cm
+  obsolete-between-system-padding=#2  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
+  ragged-bottom=##t
+  ragged-last-bottom=##f
 }
 
 \include "oboe1.ly"
@@ -36,17 +36,17 @@
 \layout {
   \context {
     \Score
-    \override BarNumber #'extra-offset = #'(0 . 2)
-    \override BarNumber #'font-size = #1
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
+    \override BarNumber.extra-offset = #'(0 . 2)
+    \override BarNumber.font-size = #1
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
   }
   \context {
     \Staff
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)
+    \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4)
   }
   \context {
     \StaffGroup
-    \override SystemStartBracket #'collapse-height = #1
+    \override SystemStartBracket.collapse-height = #1
   }
 }
 \book {
@@ -54,86 +54,86 @@
     title="Concerto for Bassoon and Orchestra in B-flat major"
     opus = "K. 191"
     instrument = " "
-    composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+    composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
   }
 
 
   \score {
-    \relative
+    \relative c'
     <<
       \new StaffGroup <<
-        \new Staff << { \set Staff.instr = #"Ob. " \oboea } >>
-        \new Staff << { \set Staff.instr = #"Cor. " \horna } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Ob. " \oboea } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Cor. " \horna } >>
       >>
 
       <<
         \new StaffGroup <<
-          \new Staff << { \set Staff.instr = #"Fag.   " \bassoona } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Fag.   " \bassoona } >>
         >>
         \new StaffGroup <<
           \new GrandStaff <<
 
-            \new Staff << { \set Staff.instr = #"Vno. I    " \violinIa } >>
-            \new Staff << { \set Staff.instr = #"Vno. II    " \violinIIa  } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. I    " \violinIa } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. II    " \violinIIa  } >>
           >>
 
-          \new Staff << { \set Staff.instr = #"Vla.    " \violaa } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vla.    " \violaa } >>
 
-          \new Staff << { \set Staff.instr = #"Vc. e Cb. " \bassa  } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vc. e Cb. " \bassa  } >>
         >>
       >>
     >>
 
   }
   \score {
-    \relative
+    \relative c'
     <<
       \new StaffGroup <<
-        \new Staff << { \set Staff.instr = #"Ob. " \oboeb } >>
-        \new Staff << { \set Staff.instr = #"Cor. " \hornb } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Ob. " \oboeb } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Cor. " \hornb } >>
       >>
 
       <<
         \new StaffGroup <<
-          \new Staff << { \set Staff.instr = #"Fag.   " \bassoonb } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Fag.   " \bassoonb } >>
         >>
         \new StaffGroup <<
           \new GrandStaff <<
 
-            \new Staff << { \set Staff.instr = #"Vno. I    " \violinIb } >>
-            \new Staff << { \set Staff.instr = #"Vno. II    " \violinIIb  } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. I    " \violinIb } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. II    " \violinIIb  } >>
           >>
 
-          \new Staff << { \set Staff.instr = #"Vla.    " \violab } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vla.    " \violab } >>
 
-          \new Staff << { \set Staff.instr = #"Vc. e Cb. " \bassb  } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vc. e Cb. " \bassb  } >>
         >>
       >>
     >>
 
   }
   \score {
-    \relative
+    \relative c'
     <<
       \new StaffGroup <<
-        \new Staff << { \set Staff.instr = #"Ob. " \oboec } >>
-        \new Staff << { \set Staff.instr = #"Cor. " \hornc } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Ob. " \oboec } >>
+        \new Staff << { \set Staff.shortInstrumentName = #"Cor. " \hornc } >>
       >>
 
       <<
         \new StaffGroup <<
-          \new Staff << { \set Staff.instr = #"Fag.   " \bassoonc } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Fag.   " \bassoonc } >>
         >>
         \new StaffGroup <<
           \new GrandStaff <<
 
-            \new Staff << { \set Staff.instr = #"Vno. I    " \violinIc } >>
-            \new Staff << { \set Staff.instr = #"Vno. II    " \violinIIc  } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. I    " \violinIc } >>
+            \new Staff << { \set Staff.shortInstrumentName = #"Vno. II    " \violinIIc  } >>
           >>
 
-          \new Staff << { \set Staff.instr = #"Vla.    " \violac } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vla.    " \violac } >>
 
-          \new Staff << { \set Staff.instr = #"Vc. e Cb. " \bassc  } >>
+          \new Staff << { \set Staff.shortInstrumentName = #"Vc. e Cb. " \bassc  } >>
         >>
       >>
     >>
