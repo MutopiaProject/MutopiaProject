@@ -28,7 +28,7 @@
        (and (list? x) (every symbol? x))))
 
 keepWithTag =
-#(define-music-function (parser location tags music)
+#(define-music-function (tags music)
    (symbol-or-symbols? ly:music?)
    (music-filter
     (lambda (m)
@@ -43,7 +43,7 @@ keepWithTag =
     music))
 
 tag =
-#(define-music-function (parser location tags arg)
+#(define-music-function (tags arg)
    (symbol-or-symbols? ly:music?)
    "Add @var{tags} (a single tag or a list of tags) to the @code{tags} 
 property of @var{arg}."
@@ -58,14 +58,14 @@ property of @var{arg}."
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 global =
-#(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a" (*current-piece*))))
-          (global-music (ly:parser-lookup parser global-symbol)))
+#(define-music-function () ()
+   (let* ((global-symbol (string->symbol (format #f "global~a" (*current-piece*))))
+          (global-music (ly:parser-lookup global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
            (set! global-music
                  #{ \context Voice = "" \notemode { \include $global-file } #})
-           (ly:parser-define! parser global-symbol global-music)))
+           (ly:parser-define! global-symbol global-music)))
      (ly:music-deep-copy global-music)))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -73,7 +73,7 @@ global =
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 scoreInit =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-music 'SequentialMusic))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -84,63 +84,63 @@ scoreInit =
 
 #(define *use-modern-clefs* (make-parameter (ly:get-option 'modern-clefs)))
 
-ancientClef = #(define-music-function (parser location) ()
+ancientClef = #(define-music-function () ()
                  (*use-modern-clefs* #f)
                  (make-music 'SequentialMusic 'void #t))
 
-modernClef = #(define-music-function (parser location) ()
+modernClef = #(define-music-function () ()
                 (*use-modern-clefs* #t)
                 (make-music 'SequentialMusic 'void #t))
 
-withClefTag = #(define-music-function (parser location music) (ly:music?)
-                 #{ \removeWithTag #$(*remove-clef-tag*) $music #})
+withClefTag = #(define-music-function (music) (ly:music?)
+                 #{ \removeWithTag #(*remove-clef-tag*) $music #})
 
 %%% Clefs
 
 solDeux =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef treble #}
        #{ \clef treble #}))
 
 solUn =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef treble #}
        #{ \clef french #}))
 
 utUn =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef treble #}
        #{ \clef soprano #}))
 
 utDeux =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef alto #}
        #{ \clef mezzosoprano #}))
 
 utTrois =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef alto #}
        #{ \clef alto #}))
 
 utQuatre =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef "G_8" #}
        #{ \clef tenor #}))
 
 faTrois =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef bass #}
        #{ \clef varbaritone #}))
 
 faQuatre =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-modern-clefs*)
        #{ \clef bass #}
        #{ \clef bass #}))
@@ -149,10 +149,10 @@ faQuatre =
 %% Repeats
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-firstAndSecondTime = #(define-music-function (parser location first second) (ly:music? ly:music?)
+firstAndSecondTime = #(define-music-function (first second) (ly:music? ly:music?)
                         #{ \set Score.repeatCommands = #'((volta "1."))
                            $first
-                           \bar ":|"
+                           \bar ":|."
                            \set Score.repeatCommands = #'((volta #f) (volta "2."))
                            $second
                            \set Score.repeatCommands = #'((volta #f))
@@ -175,44 +175,44 @@ firstAndSecondTime = #(define-music-function (parser location first second) (ly:
                   name ".ily"))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \context Voice = "" \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \figuremode {
        \set Staff . figuredBassAlterationDirection = #RIGHT
-       \override Staff . BassFigureAlignment #'stacking-dir = #UP
-       \override Staff . BassFigureAlignmentPositioning #'direction = #DOWN
+       \override Staff.BassFigureAlignment.stacking-dir = #UP
+       \override Staff.BassFigureAlignmentPositioning.direction = #DOWN
        \include $include-file
      } #}))
 
-currentOpus = #(define-music-function (parser location name) (string?)
+currentOpus = #(define-music-function (name) (string?)
                  (*current-opus* name)
                  (make-music 'SequentialMusic 'void #t))
 
 #(define *include-score?* (make-parameter #t))
 
-includeScore = #(define-music-function (parser location name) (string?)
+includeScore = #(define-music-function (name) (string?)
                   (if (*include-score?*)
                       (parameterize ((*current-piece* name))
-                        (ly:parser-parse-string (ly:parser-clone parser)
+                        (ly:parser-parse-string (ly:parser-clone)
                                                 (format #f "\\include \"~a\""
                                                         (include-pathname "score")))))
                   (make-music 'SequentialMusic 'void #t))
 
-IncludeScores = #(define-music-function (parser location) ()
+IncludeScores = #(define-music-function () ()
                    (*include-score?* #t)
                    (make-music 'SequentialMusic 'void #t))
 
-dontIncludeScores = #(define-music-function (parser location) ()
+dontIncludeScores = #(define-music-function () ()
                        (*include-score?* #f)
                        (make-music 'SequentialMusic 'void #t))
 
@@ -233,28 +233,28 @@ dontIncludeScores = #(define-music-function (parser location) ()
                                                   (string->list (number->string var-idx)))))))))
 
 newStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff << $music >> #})
 
 newHaraKiriStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
      \remove "Axis_group_engraver"
      \consists "Hara_kiri_engraver"
-     \override Beam #'auto-knee-gap = #'()
-     \override VerticalAxisGroup #'remove-empty = ##t
-     \override VerticalAxisGroup #'remove-first = ##t
+     \override Beam.auto-knee-gap = #'()
+     \override VerticalAxisGroup.remove-empty = ##t
+     \override VerticalAxisGroup.remove-first = ##t
       } $music #})
 
 newStaffWithLyrics =
-#(define-music-function (parser location music lyrics) (ly:music? ly:music?)
+#(define-music-function (music lyrics) (ly:music? ly:music?)
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name <<
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -296,19 +296,19 @@ newStaffWithLyrics =
                        (markup  #:right-pad 1 #:instruments (char-markup)))))
 
 instrumentName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{
-     \set Staff . instrumentName = #(markup #:instrument-name $name)
+     \set Staff . instrumentName = #(markup #:instrument-name name)
    #})
 
 characterName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{
-     \set Staff . instrumentName = #(markup #:character-name $name)
+     \set Staff . instrumentName = #(markup #:character-name name)
    #})
 
 characterMark =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    #{
      s1*0 ^\markup { \null \translate #'(-4 . 2) \huge \smallCaps $name }
    #})
@@ -420,18 +420,18 @@ characterMark =
 #(define *page-break-next* (make-parameter #f))
 
 pageBreakNext =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (*page-break-next* #t)
    (make-music 'SequentialMusic 'void #t))
 
 pageBreakNextAFour =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (not (*use-letter-paper*))
        (*page-break-next* #t))
    (make-music 'SequentialMusic 'void #t))
 
 pageBreakNextLetter =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-letter-paper*)
        (*page-break-next* #t))
    (make-music 'SequentialMusic 'void #t))
@@ -445,32 +445,31 @@ pageBreakNextLetter =
 
 #(define (page-break-hack parser)
    #{
-     \overrideProperty #"Score.NonMusicalPaperColumn"
-     #'line-break-system-details #'((void . #t) (break-before . #t))
+     \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details #'((void . #t) (break-before . #t))
      r
    #})
 
 pageBreakHack =
-#(define-music-function (parser location) ()
-   (page-break-hack parser)
+#(define-music-function () ()
+   (page-break-hack (*parser*))
    (make-music 'SequentialMusic 'void #t))
 
 pageBreakHackAFour =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (not (*use-letter-paper*))
-       (page-break-hack parser))
+       (page-break-hack (*parser*)))
    (make-music 'SequentialMusic 'void #t))
 
 pageBreakHackLetter =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (*use-letter-paper*)
-       (page-break-hack parser))
+       (page-break-hack (*parser*)))
    (make-music 'SequentialMusic 'void #t))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% smaller notes
 smallNotes =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (let ((first-chord-already-found #f)
          (last-chord #f)
          (start-beam (make-music 'BeamEvent
@@ -507,28 +506,28 @@ smallNotes =
                       event)
                     music)))
    #{
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Stem #'font-size = #-3
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Accidental #'font-size = #-4
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Stem.font-size = #-3
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Accidental.font-size = #-4
      $music
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Stem #'font-size
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Accidental #'font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Stem.font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Accidental.font-size
    #})
 
 %% Custos note heads
 custosNote =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (make-music 'SequentialMusic
                'elements (list #{
-                 \once \override Voice.NoteHead #'stencil =
+                 \once \override Voice.NoteHead.stencil =
                  #ly:text-interface::print
-                 \once \override Voice.NoteHead #'text =
+                 \once \override Voice.NoteHead.text =
                  #(markup #:null #:raise 0.0
                           #:musicglyph "custodes.mensural.u0")
-                 \once \override Voice.Stem #'stencil = ##f #}
+                 \once \override Voice.Stem.stencil = ##f #}
                                note)))
 
 %%%
@@ -536,54 +535,54 @@ custosNote =
 %%%
 
 markUpBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 markDownBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 markDownEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 
 segnoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #CENTER
-  \mark \markup \musicglyph #"scripts.segno"
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #CENTER
+  \mark \markup \musicglyph "scripts.segno"
 }
 
 fineMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #right
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #right
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup \italic Fin.
 }
 
 dalSegnoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #right
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #right
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup \italic "Dal Segno."
 }
 
 dacapoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #right
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #right
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup \italic "Da Capo."
 }
