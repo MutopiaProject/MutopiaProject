@@ -1,5 +1,4 @@
-#(ly:set-option 'old-relative)
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrimoSpringThree =  {
   \clef violin
   \key e \major

@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrincipaleSpringOne =  {
   \clef violin
   \key e \major
@@ -67,18 +67,18 @@ ViolinoPrincipaleSpringOne =  {
     b'32[ ( cis dis e fis gis a  b) ] r4 	 b,32[ ( cis dis e fis gis a  b) ] r4 |
     b,,32[ b b b b b b b ] 	 b[ b b b b b b b ] 	 a[ a a a a a a a ] 	 a[ a a a a a a a ]  |
 %%%#(XXXOLD_override_auto_beam_setting '(end 1 24 * * )  1 8)
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
-    \times 2/3 {
+    \tupletSpan 8
+    \tuplet 3/2 {
       b''16_"Solo"[ gis b]  e[ b e]  b[ gis b]  e[ b e]	b[ gis b]  dis[ b dis]  b[ gis b]  dis[ b dis] |
-    } cis4 r	\times 2/3 {
+    } cis4 r	\tuplet 3/2 {
       cis16[ ais cis]  fis[ cis fis]  cis[ ais! cis]  fis[ cis fis] |
       cis[ ais cis]  e[ cis e]  cis[ ais! cis]  e[ cis e]
     }	dis4 r |
     % 50
-    \times 2/3 {
+    \tuplet 3/2 {
       dis16[ bis dis]  gis[ dis gis]  dis[ bis! dis]  gis[ dis gis]	dis[ bis! dis]  fis[ dis fis]  dis[ bis! dis]  fis[ dis fis]
     } |
-    e4 r	\times 2/3 {
+    e4 r	\tuplet 3/2 {
       e16[ cis e]  gis[ e gis]  e[ cis e]  gis[ e gis] |
       dis[ b dis]  gis[ dis gis]  dis[ b dis]  gis[ dis gis]	cis,[ a cis]  fis[ cis fis]  cis[ a cis]  fis[ cis fis] |
       b,[ gis b]  e[ b e]  b[ gis b]  e[ b e] 	a,[ fis a]  dis[ a dis]  a[ fis a]  dis[ a dis] |

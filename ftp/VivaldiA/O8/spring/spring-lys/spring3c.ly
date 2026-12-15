@@ -1,5 +1,4 @@
-#(ly:set-option 'old-relative)
-\version "2.12.3"
+\version "2.26.0"
 AltoViolaSpringThree =  {
   \clef alto
   \key e \major
