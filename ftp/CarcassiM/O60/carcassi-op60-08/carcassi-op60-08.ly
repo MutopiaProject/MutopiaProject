@@ -1,6 +1,6 @@
 % Updated to Lilypond 2.4.2 by Ruud van Silfhout <Ruud.vanSilfhout@mutopiaproject.org> (31/Jan/2005)
 % Corrected Opus Number by Nick Payne, updated to v2.14.2 by Javier Ruiz-Alma
-\version "2.14.2"
+\version "2.26.0"
 
 \header {
   title =       "Etude 8"
@@ -21,7 +21,7 @@
 
 
   footer = "Mutopia-2012/12/01-15"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 global = {
@@ -31,31 +31,10 @@ global = {
   \set Staff.instrumentName = "Guitar"
   {
     \clef violin \time 2/4 \key e \major
-    \override TextScript   #'padding = #3
+    \override TextScript.padding = #3
     \repeat volta 2 { s2^\markup { "Moderato" } \skip 2*7  }
     \repeat volta 2 { \skip 2*16 }
   }
-}
-
-dim =  {
-  #(ly:export (make-event-chord (list (make-span-event 'DecrescendoEvent START))))
-  \set decrescendoText = \markup { \italic "dim." }
-  \set decrescendoSpanner = #'nil
-}
-enddim =  {
-  #(ly:export (make-event-chord (list (make-span-event 'DecrescendoEvent STOP))))
-  \unset decrescendoText
-  \unset decrescendoSpanner
-}
-cresc =  {
-  #(ly:export (make-event-chord (list (make-span-event 'CrescendoEvent START))))
-  \set crescendoText = \markup { \italic "cresc." }
-  \set crescendoSpanner = #'nil
-}
-endcresc =  {
-  #(ly:export (make-event-chord (list (make-span-event 'CrescendoEvent STOP))))
-  \unset crescendoText
-  \unset crescendoSpanner
 }
 
 melody =  \relative c' {
@@ -99,18 +78,18 @@ melody =  \relative c' {
 bass =  \relative c' {
   \stemDown
 
-  e4_\p e fis fis gis gis \deprecatedcresc a a
-  ais ais b b \deprecatedendcresc cis_\f cis dis b8 r
+  e4_\p e fis fis gis gis a\cresc a
+  ais ais b b cis\!_\f cis dis b8 r
 
   % 9
 
-  dis,4_\p dis e e \deprecatedcresc fis fis g g
-  a a \deprecatedendcresc ais_\f ais fis fis b, b8 r
+  dis,4_\p dis e e fis\cresc fis g g
+  a a ais\!_\f ais fis fis b, b8 r
 
   % 17
 
   e4_\fp e dis b \<  dis\! dis e \<  e,\!
-  \deprecatedcresc e' d cis c \deprecatedendcresc b_\f  b \deprecateddim e \deprecatedenddim e,8 r
+  e'\cresc d cis c b\!_\f  b e\dim e,8\! r
 
 }
 
@@ -124,10 +103,7 @@ bass =  \relative c' {
   \layout { }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 50 4)
-    }
+    \tempo 4 = 50
   }
 
 
