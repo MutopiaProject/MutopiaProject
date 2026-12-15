@@ -1,4 +1,4 @@
-\version "2.7.40"
+\version "2.26.0"
 % The second movement of the first Partita of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 8/30/2004.
 % Updated from version 2.2.5 to 2.4.1 on 1/29/2005.
@@ -48,7 +48,7 @@ TopVoice =  \relative f'' {
       r e f b, c8 bes <a c>4..
     }
   >>
-  \bar ":|:"
+  \bar ":..:"
 
   c'16 |
   c='' a f e f a c, f a, c f, a c es a bes |
@@ -127,19 +127,19 @@ BottomVoice =  \relative c {
 %%%%%% Bottom measure 10 %%%%%%%%%%%%%%%%%%%%
 
   e,=
-  % \once \override Staff.Clef #'extra-offset = #'(-0.5 . 0)
+  % \once \override Staff.Clef.extra-offset = #'(-0.5 . 0)
   %\clef "G"
   % let's try this instead:
   \cu \stemDown
   e'[ g bes] a
-  % \once \override Staff.Clef #'extra-offset = #'(-0.5 . 0)
+  % \once \override Staff.Clef.extra-offset = #'(-0.5 . 0)
   % \clef "bass"
   \cd \stemNeutral
   a,[ c e] |
   d,
   %\clef "G"
   \cu \stemDown d'[ f a] g
-  % \once \override Staff.Clef #'extra-offset = #'(-0.5 . 0)
+  % \once \override Staff.Clef.extra-offset = #'(-0.5 . 0)
   % \clef "bass"
   \cd \stemNeutral
   g,[ bes d] |
@@ -194,7 +194,7 @@ BottomVoice =  \relative c {
   bes= d g, c f, bes es, f |
   bes, aes' d f bes,, bes' es g |
   bes,, \cu \stemDown c'[ es a] bes16 d, c bes f'8
-  %\once \override Staff.Clef #'extra-offset = #'(-0.5 . 0)
+  %\once \override Staff.Clef.extra-offset = #'(-0.5 . 0)
   %\clef "bass"
   \cd \stemNeutral
   f, \autoBeamOn |
@@ -239,5 +239,10 @@ BottomVoice =  \relative c {
   >>
   \layout { }
   \header { piece = "2. Allemande" }
-  \midi { \tempo 4 = 60 }
+
+  \midi {
+    \tempo 4 = 60
+  }
+
+
 }
