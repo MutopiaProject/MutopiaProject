@@ -1,0 +1,130 @@
+/* Style of the Mutopia Project website.  The page follows the color scheme
+   of the browser, light or dark, as its color-scheme meta element allows,
+   unless the theme button sets the color-scheme of the root element.
+   Links have the blue of the Modus themes, and the gray of the rules
+   suits either scheme. */
+
+:root {
+  font:
+    14px / 1.4 Helvetica,
+    Arial,
+    sans-serif;
+}
+
+/* One column in the middle of the window */
+body {
+  max-width: 70em;
+  margin: auto;
+  padding: 0.5em 1em;
+}
+
+a {
+  color: light-dark(#3548cf, #79a8ff);
+}
+
+/* Headings and the name of the site in a book face, as on an engraved
+   title page */
+h1,
+h2,
+.brand {
+  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-weight: normal;
+}
+
+.brand {
+  font-size: 1.5em;
+}
+
+body > header,
+h2 {
+  border-bottom: 1px solid #8888;
+}
+
+/* Footer centered, as the tagline of an engraved score, with the lines of
+   a wrapped paragraph of even length */
+footer {
+  border-top: 1px solid #8888;
+  text-align: center;
+  text-wrap: balance;
+}
+
+body > header a {
+  margin-right: 1em;
+}
+
+/* Links of the header, and the current category of the search, in the
+   color of the text */
+body > header a,
+[aria-current] {
+  color: inherit;
+  text-decoration: none;
+}
+
+[aria-current] {
+  font-weight: bold;
+}
+
+/* Menu beside the name of the site if it all fits, or else on the lines
+   below it */
+body > header nav {
+  display: inline-block;
+}
+
+/* Theme button at the right of the line of the name of the site */
+#theme {
+  float: right;
+}
+
+.meta {
+  opacity: 0.7;
+}
+
+/* Details of a piece, each term beside its description, which breaks a
+   long address rather than widen the page.  The tables of the manual,
+   which are outside an article, can give a description several terms. */
+article dl {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin-inline-start: 1em;
+  overflow-wrap: anywhere;
+}
+
+/* Previews, which are transparent, fit narrow screens */
+img {
+  max-width: 100%;
+  background: #fff;
+}
+
+.index {
+  columns: 16em;
+}
+
+/* Filters of the search in columns of labels and menus, as many pairs on
+   a row as fit.  A hidden fieldset keeps the display of hidden. */
+fieldset:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(
+      auto-fill,
+      6em minmax(min(18em, 100% - 6.5em), 1fr)
+    );
+  gap: 0.3em 0.5em;
+}
+
+fieldset label {
+  display: contents;
+}
+
+/* Tables, such as the licenses of the scripts, aligned as the text */
+th,
+td {
+  text-align: start;
+  padding-inline-end: 1em;
+}
