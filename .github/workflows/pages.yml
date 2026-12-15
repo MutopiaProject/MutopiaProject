@@ -1,0 +1,98 @@
+# Build of every piece and of the website with the Makefile, deployed to
+# GitHub Pages from master.  The pieces are split over the jobs of the
+# matrix by a hash of their paths, and each job caches its outputs, so a
+# push engraves only the pieces whose files changed.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.ref }}
+  # Let a deployment in progress finish
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  pieces:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      # Shard of the job, as make takes it
+      SHARD: ${{ matrix.shard }}/${{ strategy.job-total }}
+    steps:
+      - uses: actions/checkout@main
+      - uses: cachix/install-nix-action@master
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+      # Stamps and outputs of the last build of the shard.  make engraves
+      # the pieces whose stamps change, whatever the times of the checkout.
+      - uses: actions/cache@main
+        with:
+          path: |
+            build/stamps
+            build/meta
+            build/logs
+            dist/ftp
+          key: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-${{ github.sha }}
+          restore-keys: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-
+      # Outputs of pieces deleted since the cache was saved
+      - run: nix develop --command make prune
+      - run: nix develop --command make --jobs="$(nproc)" pack
+      - uses: actions/upload-artifact@main
+        with:
+          name: shard-${{ matrix.shard }}
+          path: build/shard.tar
+          retention-days: 1
+  site:
+    needs: pieces
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # Settings of GitHub Pages, which configure-pages reads
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@main
+      - uses: cachix/install-nix-action@master
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+      - id: pages
+        uses: actions/configure-pages@main
+      - uses: actions/download-artifact@main
+        with:
+          pattern: shard-*
+          path: shards
+      - run: nix develop --command make unpack SHARDS='shards/*/shard.tar'
+      - run: nix develop --command make site SITE_URL="$SITE_URL" SITE_PATH="${BASE_PATH%/}/"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - run: nix develop --command make summary >>"$GITHUB_STEP_SUMMARY"
+      # Failed pieces mark the run without holding back the deployment.
+      # --keep-going runs the other checks after one fails.
+      - name: Check that every piece engraved
+        continue-on-error: true
+        run: nix develop --command make --keep-going check
+      - uses: actions/upload-pages-artifact@main
+        with:
+          path: dist
+  deploy:
+    needs: site
+    if: github.ref == 'refs/heads/master'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@main
