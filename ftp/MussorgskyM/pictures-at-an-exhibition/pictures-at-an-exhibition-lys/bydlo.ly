@@ -1,6 +1,5 @@
 \version "2.18.2"
 \language "english"
-\include "multi-mark-engraver.ily"
 
 \header {
   %title        = "Bydlo"
@@ -45,19 +44,9 @@ adjustPpp = {
 forceShiftOn = \override NoteColumn.force-hshift = #1.4
 forceShiftOff = \override NoteColumn.force-hshift = #0
 
-markDown =
-#(define-music-function (parser location text) (markup?)
-   (make-music 'MarkEvent
-               'direction DOWN
-               'label text))
-
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
   \mark \markup { \musicglyph #"scripts.ufermata" }
-}
-
-lastFermataDown = {
-  \markDown \markup { \musicglyph #"scripts.dfermata" }
 }
 
 highVoice = \relative c {
@@ -277,7 +266,7 @@ lowVoice = \relative c, {
   | gs4-- b--
 
   \barNumberCheck #64
-  | gs4-- b-- \lastFermataDown
+  | gs4-- b--
 }
 
 global = {
@@ -310,13 +299,7 @@ lower = {
       \new Staff = "up" \upper
       \new Staff = "down" \lower
     >>
-    \layout {
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \consists #multi-mark-engraver
-      }
-    }
+    \layout { }
     \midi {
       \tempo 4 = 50
     }
