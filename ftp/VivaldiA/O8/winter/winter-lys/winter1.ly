@@ -13,16 +13,16 @@ ViolinoPrincipaleWinterOne =  {
       R1*3
       { s1_"Allegro non molto" s s }
     >>
-    bes8-.\trill \(  bes\)-.\trill bes-.\trill \(  bes\)-.\trill	bes8-.\trill \(  bes\)-.\trill bes-.\trill \(  bes\)-.\trill |
+    bes8\trill \(  bes\)\trill bes\trill \(  bes\)\trill	bes8\trill \(  bes\)\trill bes\trill \(  bes\)\trill |
     % 5
-    bes8-.\trill \(  bes\)-.\trill bes-.\trill \(  bes\)-.\trill	bes8-.\trill \(  bes\)-.\trill bes-.\trill \(  bes\)-.\trill |
-    aes8-.\trill \(  aes\)-.\trill aes-.\trill \(  aes\)-.\trill	aes8-.\trill \(  aes\)-.\trill aes-.\trill \(  aes\)-.\trill |
-    des,8-.\trill \(  des\)-.\trill des-.\trill \(  des\)-.\trill	des8-.\trill \(  des\)-.\trill des-.\trill \(  des\)-.\trill |
-    ees8-.\trill \(  ees\)-.\trill ees-.\trill \(  ees\)-.\trill	ees8-.\trill \(  ees\)-.\trill ees-.\trill \(  ees\)-.\trill |
-    d8-.\trill \(  d\)-.\trill d-.\trill \(  d\)-.\trill	d8-.\trill \(  d\)-.\trill d-.\trill \(  d\)-.\trill |
+    bes8\trill \(  bes\)\trill bes\trill \(  bes\)\trill	bes8\trill \(  bes\)\trill bes\trill \(  bes\)\trill |
+    aes8\trill \(  aes\)\trill aes\trill \(  aes\)\trill	aes8\trill \(  aes\)\trill aes\trill \(  aes\)\trill |
+    des,8\trill \(  des\)\trill des\trill \(  des\)\trill	des8\trill \(  des\)\trill des\trill \(  des\)\trill |
+    ees8\trill \(  ees\)\trill ees\trill \(  ees\)\trill	ees8\trill \(  ees\)\trill ees\trill \(  ees\)\trill |
+    d8\trill \(  d\)\trill d\trill \(  d\)\trill	d8\trill \(  d\)\trill d\trill \(  d\)\trill |
     % 10
-    ees8-.\trill \(  ees\)-.\trill ees-.\trill \(  ees\)-.\trill	ees8-.\trill \(  ees\)-.\trill ees-.\trill \(  ees\)-.\trill |
-    d8-.\trill \(  d\)-.\trill d-.\trill \(  d\)-.\trill	d8-.\trill \(  d\)-.\trill d-.\trill \(  d\)-.\trill |
+    ees8\trill \(  ees\)\trill ees\trill \(  ees\)\trill	ees8\trill \(  ees\)\trill ees\trill \(  ees\)\trill |
+    d8\trill \(  d\)\trill d\trill \(  d\)\trill	d8\trill \(  d\)\trill d\trill \(  d\)\trill |
   }
   \mark "B"
   \newSpacingSection
@@ -127,7 +127,7 @@ ViolinoPrincipaleWinterOne =  {
     c8-. \(  c\)-.	c-. \(  c\)-.
     ees16-. \( ees-. ees-.  ees\)-.	ees-. \( ees-. ees-.  ees\)-. |
     d!8-. \(  d\)-. d-. \(  d\)-.
-    aes'16-. \( aes-. aes-.  aes\)-.	aes-. \( aes-. aes-.  aes\)-. |
+    aes'16-. \( aes-. aes-. aes-. aes-. aes-. aes-. aes\)-. |
     g \( ees'-| ees-|  bes\)-|	bes-| \( g-| g-|  ees\)-|
     ees8 ( g bes  des) |
     % 45
@@ -159,38 +159,38 @@ ViolinoPrincipaleWinterOne =  {
     <<
       \context Voice = VA {
         \stemUp \voiceOne
-        des2:32 g2: |
-        g: f: |
+        d2 g2 |
+        g f |
         % 50
-        f: ees: |
-        des: c:  |
-        bes: aes: |
-        g: f:  |
+        f ees |
+        des c |
+        bes aes |
+        g f |
       }
       \context Voice = VB {
         \stemDown \voiceTwo
-        bes2:32 ~ bes: |
-        aes: ~ aes: |
+        bes2 ~ bes |
+        aes ~ aes |
         % 50
-        g: c: ~ |
-        c4: bes2: aes4: ~ |
-        aes4: g2: f4: ~ |
-        f4: ees2: des!4: |
+        g c ~ |
+        c4 bes2 aes4 ~ |
+        aes4 g2 f4 ~ |
+        f4 ees2 des!4 |
       }
     >> |
     <<
       \context Voice = VA {
         \stemUp \voiceOne
-        e!8:32 e: f: f: g: g: aes: aes: |  % I wish the tremelo looked better
+        e!8 e f f g g aes aes |
         % 55
-        bes: bes: aes: aes: g: g: f: f: |
+        bes bes aes aes g g f f |
         e!4 s
       }
       \context Voice = VB {
         \stemDown \voiceTwo
-        c2:32 ~ c2:32 ~ |
+        c2 ~ c2 ~ |
         % 55
-        c1:32 |
+        c1 |
         c16[_"Tutti" g'32 g g g g g ]	g16 g g g
       }
     >>

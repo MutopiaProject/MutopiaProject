@@ -13,7 +13,7 @@ ViolinoPrincipaleWinterTwo =  {
     % 5
     d4 ~	d16 bes ( a!  bes)	f'4 ~	f16 bes, ( a!  bes) |
     g'4 ~	g16 bes, ( a!  bes) 	a'!4 ~	a16 f ( ees  f) |
-    bes8 bes,	r bes'	bes16 (  aes) g (  f)	ees (  d) c (  bes) |
+    bes8 bes,	r bes'	bes16 (  a) g (  f)	ees (  d) c (  bes) |
     c4.\trill bes8 bes4 r |
     bes8 f'16 ees	d8 c16 bes	c8 f,	r f |
     % 10

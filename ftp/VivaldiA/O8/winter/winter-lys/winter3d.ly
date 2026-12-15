@@ -104,9 +104,9 @@ VioloncelloWinterThree =  {
     g4. ~ |
     g4.  |
     % 85
-    g4. ~ |
-    g4. ~ |
-    g4. ~ |
+    g4. |
+    g4. |
+    g4. |
     g4. |
     \mark "L"
     g8 r r32 b' c d |
