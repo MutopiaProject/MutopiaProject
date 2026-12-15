@@ -16,7 +16,11 @@
   lastmodified = "2005/Jan/23"
 
   footer = "Mutopia-2005/01/23-178"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 %{
@@ -34,7 +38,7 @@
 	find).  Some sources put the composition date as 1803.
 %}
 
-\version "2.4.0"
+\version "2.26.0"
 
 global =  {
   \set Staff.autoBeaming = ##f
@@ -73,7 +77,7 @@ guitar=\chordmode {
   d d d d |
   g g g g |
   c c c c |
-  d:sus d:sus d d:7 |
+  d:5 d:5 d d:7 |
   g g g g
 }
 
@@ -129,7 +133,7 @@ alto=\relative c' {
   r4. c8 |
   d d d d |
   fis4.
-  \once \override BreathingSign #'extra-offset = #'(-0.0 . -5.0)
+  \once \override BreathingSign.extra-offset = #'(-0.0 . -5.0)
   \breathe
   fis8 |
   g2 ( ~ |
@@ -199,7 +203,7 @@ bass=\relative c' {
     \context ChordNames {
       \set midiInstrument = "acoustic guitar (nylon)"
       \set chordChanges = ##t
-      \override ChordName   #'style = #`banter
+      \override ChordName.style = #`banter
       \guitar
     }
     \context Staff = "upper" <<
@@ -216,7 +220,10 @@ bass=\relative c' {
   \layout{
     indent = 0.0\mm
   }
+
   \midi {
-    \tempo 4=100
+    \tempo 4 = 100
   }
+
+
 }
