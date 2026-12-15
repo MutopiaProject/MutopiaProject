@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -11,7 +11,7 @@ hornOneMvtII = \relative c'''
   g4 g8 g |
   g4. r8 |
   R2 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   f2~\p\< |
   f8 r r4 |
@@ -64,7 +64,7 @@ hornOneMvtII = \relative c'''
   c c~ |
   c8 r r4 |
   R2 |
-  s1*0\p \repeat unfold 2 {d4 e8 \times 2/3 {c16 e c} |}
+  s1*0\p \repeat unfold 2 {d4 e8 \tuplet 3/2 {c16 e c} |}
   d2~ | d |
   c4(\p e | g2) |
   c,2~\< |
@@ -72,7 +72,7 @@ hornOneMvtII = \relative c'''
   r e r d |
   r c r c |
   c\f
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   e4\semprePiuF g16( e) |
   d4. d8 |
   c4.\ff e8-.\sf |

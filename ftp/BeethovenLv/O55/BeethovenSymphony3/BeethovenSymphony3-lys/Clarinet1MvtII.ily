@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,7 +12,7 @@ clarinetOneMvtII = \relative c''
   a4 d8 d |
   d(\< b\> cis)\! r |
   bes4 r |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   bes8 r bes4~\<
   \dimTextDecresc

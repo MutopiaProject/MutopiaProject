@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,7 +12,7 @@ oboeTwoMvtI = \relative c''
   \repeat volta 2
   {
     R2.*8 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     ees2.(\p\< |
     f4 ees d |
@@ -207,7 +207,7 @@ oboeTwoMvtI = \relative c''
   ees2 des4\sf |
   c c c |
   c2 c4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   bes2.\piuF |
   c |
   ces~ | ces4 bes bes |

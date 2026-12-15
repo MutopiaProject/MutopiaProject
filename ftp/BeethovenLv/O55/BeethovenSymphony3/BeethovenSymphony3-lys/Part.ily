@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -14,7 +14,7 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Score.skipBars = ##t
       << \keepWithTag #'part \notesMvtI \outlineMvtI >>
     }
@@ -24,7 +24,7 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Score.skipBars = ##t
       << \keepWithTag #'part \notesMvtII \outlineMvtII >>
     }
@@ -34,7 +34,7 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Score.skipBars = ##t
       << \keepWithTag #'part \notesMvtIII \outlineMvtIII >>
     }
@@ -44,7 +44,7 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Score.skipBars = ##t
       << \keepWithTag #'part \notesMvtIV \outlineMvtIV >>
     }

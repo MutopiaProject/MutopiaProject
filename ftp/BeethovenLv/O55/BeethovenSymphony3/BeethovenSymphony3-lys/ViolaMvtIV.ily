@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -73,28 +73,28 @@ violaMvtIV = \relative c'
   \repeat volta 2
   {
     bes''16(\p aes) |
-    \times 2/3 {g8-. bes-. aes-.} \times 2/3 {g-. f-. ees-.} |
-    \times 2/3 {d-. f-. aes-.} \times 2/3 {g-. f-. ees-.} |
-    \times 2/3 {d-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
-    \times 2/3 {ees-. g-. aes-.} \times 2/3 {bes-. c-. d-.} |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \tuplet 3/2 {g8-. bes-. aes-.} \tuplet 3/2 {g-. f-. ees-.} |
+    \tuplet 3/2 {d-. f-. aes-.} \tuplet 3/2 {g-. f-. ees-.} |
+    \tuplet 3/2 {d-. c-. bes-.} \tuplet 3/2 {aes-. g-. f-.} |
+    \tuplet 3/2 {ees-. g-. aes-.} \tuplet 3/2 {bes-. c-. d-.} |
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
-    \times 2/3 {ees\< g g} \times 2/3 {aes aes aes} |
-    \times 2/3 {g g g} \times 2/3 {g g g} |
-    \times 2/3 {f\p f f} \times 2/3 {f ees ees} |
+    \tuplet 3/2 {ees\< g g} \tuplet 3/2 {aes aes aes} |
+    \tuplet 3/2 {g g g} \tuplet 3/2 {g g g} |
+    \tuplet 3/2 {f\p f f} \tuplet 3/2 {f ees ees} |
     d4 r8
   }
   \repeat volta 2
   {
     r8 |
-    \times 2/3 {r8 aes'( g)} \times 2/3 {f-. f( ees)} |
-    \times 2/3 {d-. d( c)} bes8 r |
-    \times 2/3 {r8 c'(\< bes)} \times 2/3 {aes-. aes( g)} |
+    \tuplet 3/2 {r8 aes'( g)} \tuplet 3/2 {f-. f( ees)} |
+    \tuplet 3/2 {d-. d( c)} bes8 r |
+    \tuplet 3/2 {r8 c'(\< bes)} \tuplet 3/2 {aes-. aes( g)} |
     f4.\fermata\p f8 |
-    \times 2/3 {g8\< bes bes} \times 2/3 {bes bes bes} |
-    \times 2/3 {aes c c} \times 2/3 {ces ces ces} |
-    \times 2/3 {aes\p f g} \times 2/3 {aes g aes} |
-    \times 2/3 {g g g} ees8
+    \tuplet 3/2 {g8\< bes bes} \tuplet 3/2 {bes bes bes} |
+    \tuplet 3/2 {aes c c} \tuplet 3/2 {ces ces ces} |
+    \tuplet 3/2 {aes\p f g} \tuplet 3/2 {aes g aes} |
+    \tuplet 3/2 {g g g} ees8
   }
   r8 |
   r ees\p ees ees |
@@ -177,7 +177,7 @@ violaMvtIV = \relative c'
   c4 r |
   d2\f |
   g4-. g,-. |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees-.\piuF ees'-. |
   e-. e,-. |
   d-. d'~ |
@@ -201,20 +201,20 @@ violaMvtIV = \relative c'
   g8( fis) r4 |
   a8( g) r4 |
   gis8( a) gis( a) |
-  \times 2/3 {d,8 a'' g} \times 2/3 {fis e d} |
-  \times 2/3 {bes8(\sf a) a-.} \times 2/3 {g'\sf g g} |
-  \times 2/3 {b,8( a) a-.} \times 2/3 {cis'\sf cis cis} |
-  \times 2/3 {bes,8( a) a-.} \times 2/3 {e''\sf e e} |
-  \times 2/3 {b,8( a) a-.} \times 2/3 {a8( g) g-.} |
-  \times 2/3 {g( fis) fis-.} \times 2/3 {fis' fis fis} |
-  \times 2/3 {a,(\sf g) g-.} \times 2/3 {g' g g} |
-  \times 2/3 {a, a' a} \times 2/3 {a a a} |
+  \tuplet 3/2 {d,8 a'' g} \tuplet 3/2 {fis e d} |
+  \tuplet 3/2 {bes8(\sf a) a-.} \tuplet 3/2 {g'\sf g g} |
+  \tuplet 3/2 {b,8( a) a-.} \tuplet 3/2 {cis'\sf cis cis} |
+  \tuplet 3/2 {bes,8( a) a-.} \tuplet 3/2 {e''\sf e e} |
+  \tuplet 3/2 {b,8( a) a-.} \tuplet 3/2 {a8( g) g-.} |
+  \tuplet 3/2 {g( fis) fis-.} \tuplet 3/2 {fis' fis fis} |
+  \tuplet 3/2 {a,(\sf g) g-.} \tuplet 3/2 {g' g g} |
+  \tuplet 3/2 {a, a' a} \tuplet 3/2 {a a a} |
   d,4 r |
-  \times 2/3 {c8\ff c' c} \times 2/3 {c c c} |
-  \times 2/3 {b d, d} \times 2/3 {f f f} |
-  \times 2/3 {fis fis fis} \times 2/3 {<d a,> <d a,> <d a,>} |
+  \tuplet 3/2 {c8\ff c' c} \tuplet 3/2 {c c c} |
+  \tuplet 3/2 {b d, d} \tuplet 3/2 {f f f} |
+  \tuplet 3/2 {fis fis fis} \tuplet 3/2 {<d a,> <d a,> <d a,>} |
   d8 r r4 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g,16\sempreF g d d g g d d |
   a' a d, d a' a d, d |
   fis fis d d fis fis d d |
@@ -370,59 +370,59 @@ violaMvtIV = \relative c'
   \crescTextCresc
   ees16\< bes( a bes aes g f ees) |
   bes'8\p r r4 |
-  \times 2/3 {r16 bes-. bes-.} \times 2/3 {bes-. bes-. bes-.}
-  \times 2/3 {aes-. g-. f-.} \times 2/3 {ees-. d-. c'-.} |
+  \tuplet 3/2 {r16 bes-. bes-.} \tuplet 3/2 {bes-. bes-. bes-.}
+  \tuplet 3/2 {aes-. g-. f-.} \tuplet 3/2 {ees-. d-. c'-.} |
   bes8 r r4 |
-  \times 2/3 {r16 aes aes} \times 2/3 {aes aes g}
-  \times 2/3 {f ees' d} \times 2/3 {c bes aes} |
-  g8 r \times 2/3 {r16 g'-.\< ees-.} \times 2/3 {bes-. ees-. g,-.} |
-  aes8 r \times 2/3 {r16 aes'-. f-.} \times 2/3 {c-. f-. aes,-.} |
-  bes8\p r \times 2/3 {r16 bes bes} \times 2/3 {bes bes bes} |
-  ees8 r r \times 2/3 {g,16\ff g g} |
-  \repeat unfold 3 {\times 2/3 {bes bes bes}} \times 2/3 {g g g} |
-  \repeat unfold 3 {\times 2/3 {f f f}} \times 2/3 {aes aes aes} |
-  \times 4/6 {\repeat tremolo 6 bes16}
-  \times 2/3 {\repeat tremolo 3 bes} \times 2/3 {\repeat tremolo 3 aes} |
-  \times 4/6 {\repeat tremolo 6 g}
-  \times 2/3 {\repeat tremolo 3 g} \times 2/3 {\repeat tremolo 3 bes} |
-  \times 4/6 {\repeat tremolo 6 ees} \times 4/6 {\repeat tremolo 6 f}
-  \times 4/6 {\repeat tremolo 6 ees}
-  \times 2/3 {\repeat tremolo 3 ees} \times 2/3 {\repeat tremolo 3 bes} |
-  \repeat unfold 6 {\times 4/6 {\repeat tremolo 6 bes}} |
-  \times 2/3 {f'16 f g} \times 2/3 {aes aes g} \times 2/3 {f f ees} \times 2/3 {d d c} |
-  \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 bes}} |
-  \repeat unfold 3 {\times 2/3 {bes16 f' f}} \times 2/3 {fis fis fis} |
-  \times 2/3 {g ees ees} \times 2/3 {ees ees ees} \times 2/3 {ees ees ees} \times 2/3 {bes bes bes} |
-  \times 4/6 {\repeat tremolo 6 aes} \times 2/3 {aes c c} \times 2/3 {aes aes aes} |
-  \times 2/3 {g <bes ees> <bes ees>} \times 2/3 {<bes ees> <bes ees> <bes ees>} \times 4/6 {\repeat tremolo 6 <bes d>} |
+  \tuplet 3/2 {r16 aes aes} \tuplet 3/2 {aes aes g}
+  \tuplet 3/2 {f ees' d} \tuplet 3/2 {c bes aes} |
+  g8 r \tuplet 3/2 {r16 g'-.\< ees-.} \tuplet 3/2 {bes-. ees-. g,-.} |
+  aes8 r \tuplet 3/2 {r16 aes'-. f-.} \tuplet 3/2 {c-. f-. aes,-.} |
+  bes8\p r \tuplet 3/2 {r16 bes bes} \tuplet 3/2 {bes bes bes} |
+  ees8 r r \tuplet 3/2 {g,16\ff g g} |
+  \repeat unfold 3 {\tuplet 3/2 {bes bes bes}} \tuplet 3/2 {g g g} |
+  \repeat unfold 3 {\tuplet 3/2 {f f f}} \tuplet 3/2 {aes aes aes} |
+  \tuplet 6/4 {\repeat tremolo 6 bes16}
+  \tuplet 3/2 {\repeat tremolo 3 bes} \tuplet 3/2 {\repeat tremolo 3 aes} |
+  \tuplet 6/4 {\repeat tremolo 6 g}
+  \tuplet 3/2 {\repeat tremolo 3 g} \tuplet 3/2 {\repeat tremolo 3 bes} |
+  \tuplet 6/4 {\repeat tremolo 6 ees} \tuplet 6/4 {\repeat tremolo 6 f}
+  \tuplet 6/4 {\repeat tremolo 6 ees}
+  \tuplet 3/2 {\repeat tremolo 3 ees} \tuplet 3/2 {\repeat tremolo 3 bes} |
+  \repeat unfold 6 {\tuplet 6/4 {\repeat tremolo 6 bes}} |
+  \tuplet 3/2 {f'16 f g} \tuplet 3/2 {aes aes g} \tuplet 3/2 {f f ees} \tuplet 3/2 {d d c} |
+  \repeat unfold 2 {\tuplet 6/4 {\repeat tremolo 6 bes}} |
+  \repeat unfold 3 {\tuplet 3/2 {bes16 f' f}} \tuplet 3/2 {fis fis fis} |
+  \tuplet 3/2 {g ees ees} \tuplet 3/2 {ees ees ees} \tuplet 3/2 {ees ees ees} \tuplet 3/2 {bes bes bes} |
+  \tuplet 6/4 {\repeat tremolo 6 aes} \tuplet 3/2 {aes c c} \tuplet 3/2 {aes aes aes} |
+  \tuplet 3/2 {g <bes ees> <bes ees>} \tuplet 3/2 {<bes ees> <bes ees> <bes ees>} \tuplet 6/4 {\repeat tremolo 6 <bes d>} |
   <bes ees>8 ees,\p r g |
   r bes r ees |
-  f r \times 2/3 {f16-.\< g-. aes-.} \times 2/3 {g-. f-. ees-.} |
-  \times 2/3 {d16-. ees-. g-.} \times 2/3 {ees-. d-. c-.}
-  \times 2/3 {bes-. c-. bes-.} \times 2/3 {aes-. g-. f-.} |
+  f r \tuplet 3/2 {f16-.\< g-. aes-.} \tuplet 3/2 {g-. f-. ees-.} |
+  \tuplet 3/2 {d16-. ees-. g-.} \tuplet 3/2 {ees-. d-. c-.}
+  \tuplet 3/2 {bes-. c-. bes-.} \tuplet 3/2 {aes-. g-. f-.} |
   ees8\p ees r g |
   r bes r ees |
-  \times 2/3 {aes16(\< bes) c-.} \times 2/3 {bes-. aes-. g-.}
-  \times 2/3 {f-. ees-. d-.} \times 2/3 {c-. bes-. aes-.} |
-  \times 2/3 {g-. ees-. f-.} \times 2/3 {g-. g-. aes-.}
-  \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
+  \tuplet 3/2 {aes16(\< bes) c-.} \tuplet 3/2 {bes-. aes-. g-.}
+  \tuplet 3/2 {f-. ees-. d-.} \tuplet 3/2 {c-. bes-. aes-.} |
+  \tuplet 3/2 {g-. ees-. f-.} \tuplet 3/2 {g-. g-. aes-.}
+  \tuplet 3/2 {bes-. c-. des-.} \tuplet 3/2 {ees-. f-. g-.} |
   aes16\p ees,-. ees8~ ees16 ees-. ees8~ | %Clarified rhythm
   \repeat unfold 2 {ees16 ees-. ees8~ ees16 ees-. ees8~ |}
   ees16 ees-. ees8~ ees16 aes-. c-. ees-. |
-  \times 2/3 {aes16 aes,( c)} \times 2/3 {r aes(\< c)}
-  \times 2/3 {r g( bes)} \times 2/3 {r bes( des)} |
-  \repeat unfold 4 {\times 2/3 {r aes( c)}} |
-  \times 2/3 {r a( c)} \repeat unfold 7 {\times 2/3 {r c( ees)}} |
-  \times 2/3 {r bes(\< ees)} \times 2/3 {r bes( ees)}
-  \times 2/3 {r bes( ees)} \times 2/3 {r ces( ees)} |
-  \times 2/3 {r bes( ees)} \repeat unfold 3 {\times 2/3 {r ees( ges)}} |
-  \times 2/3 {r ees(\f ges)} \repeat unfold 3 {\times 2/3 {r ees( ges)}} |
-  \repeat unfold 4 {\times 2/3 {r fis( a)}} |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  << {s1*0\semprePiuF} {\repeat unfold 4 {\times 2/3 {r16 a( fis)}}} >> |
-  \times 2/3 {d16 a' a} \times 2/3 {a a a} \times 4/6 {\repeat tremolo 6 a} |
-  \times 2/3 {g\ff <d d'> <d d'>} \times 2/3 {<d d'> <d d'> <d d'>} \times 4/6 {\repeat tremolo 6 <d d'>} |
-  \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <d c'>}} |
+  \tuplet 3/2 {aes16 aes,( c)} \tuplet 3/2 {r aes(\< c)}
+  \tuplet 3/2 {r g( bes)} \tuplet 3/2 {r bes( des)} |
+  \repeat unfold 4 {\tuplet 3/2 {r aes( c)}} |
+  \tuplet 3/2 {r a( c)} \repeat unfold 7 {\tuplet 3/2 {r c( ees)}} |
+  \tuplet 3/2 {r bes(\< ees)} \tuplet 3/2 {r bes( ees)}
+  \tuplet 3/2 {r bes( ees)} \tuplet 3/2 {r ces( ees)} |
+  \tuplet 3/2 {r bes( ees)} \repeat unfold 3 {\tuplet 3/2 {r ees( ges)}} |
+  \tuplet 3/2 {r ees(\f ges)} \repeat unfold 3 {\tuplet 3/2 {r ees( ges)}} |
+  \repeat unfold 4 {\tuplet 3/2 {r fis( a)}} |
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
+  << {s1*0\semprePiuF} {\repeat unfold 4 {\tuplet 3/2 {r16 a( fis)}}} >> |
+  \tuplet 3/2 {d16 a' a} \tuplet 3/2 {a a a} \tuplet 6/4 {\repeat tremolo 6 a} |
+  \tuplet 3/2 {g\ff <d d'> <d d'>} \tuplet 3/2 {<d d'> <d d'> <d d'>} \tuplet 6/4 {\repeat tremolo 6 <d d'>} |
+  \repeat unfold 2 {\tuplet 6/4 {\repeat tremolo 6 <d c'>}} |
   <d bes'>8 g16-.\p g-. r8 d16-. d-. |
   r8 <c ees>16-. <c ees>-. r8 <a fis>16-. <a fis>-. |
   r8 <a fis>16 <a fis> r8 <c ees>16 <c ees> |
@@ -469,7 +469,7 @@ violaMvtIV = \relative c'
   g-. ees-. g-. ees-. g-. ees-. bes'-.\sf g-. |
   bes g ees'\sf bes ees bes g'\sf ees |
   g ees bes'\sf g bes g ees'\sf bes |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees-.\semprePiuF ees-. d-. c-. bes-. aes-. g-. f-. |
   ees-. ees-. d-. c-. bes-. aes-. g-. f-. |
   ees-. ees-. f-. g-. aes-. bes-. c-. d-. |

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -49,7 +49,7 @@ celloMvtIV = \relative c'
   bes8 r bes r |
   ees, r r4 |
   r8
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees-.\pDolce ees-. ees-. |
 
   \repeat volta 2
@@ -76,7 +76,7 @@ celloMvtIV = \relative c'
     bes'8( |
     aes bes b c) |
     ees,4( d8) r |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r bes(\< d f) |
     \crescHairpin
@@ -91,29 +91,29 @@ celloMvtIV = \relative c'
   {
     r8 |
     R2*3 |
-    \times 2/3 {r8 c'-.\p bes-.} \times 2/3 {aes-. g-. f-.} |
+    \tuplet 3/2 {r8 c'-.\p bes-.} \tuplet 3/2 {aes-. g-. f-.} |
     \crescTextCresc
-    \times 2/3 {ees-.\< ees'-. ees-.} \times 2/3 {f-. f-. f-.} |
+    \tuplet 3/2 {ees-.\< ees'-. ees-.} \tuplet 3/2 {f-. f-. f-.} |
     \crescHairpin
-    \times 2/3 {ees-. ees-. des-.} \times 2/3 {c-. c-. c-.} |
-    \times 2/3 {c-. c-. ces-.} \times 2/3 {bes-. bes-. bes-.} |
-    \times 2/3 {bes-. a-. bes-.} bes,8-.
+    \tuplet 3/2 {ees-. ees-. des-.} \tuplet 3/2 {c-. c-. c-.} |
+    \tuplet 3/2 {c-. c-. ces-.} \tuplet 3/2 {bes-. bes-. bes-.} |
+    \tuplet 3/2 {bes-. a-. bes-.} bes,8-.
   }
 
   \repeat volta 2
   {
     bes16( c) |
-    \times 2/3 {d8-. d( ees)} \times 2/3 {f-. f( g)} |
+    \tuplet 3/2 {d8-. d( ees)} \tuplet 3/2 {f-. f( g)} |
     aes4 r8 bes16( c) |
     \crescTextCresc
-    \times 2/3 {d8-.\< d( ees)} \times 2/3 {f-. f( g)} |
+    \tuplet 3/2 {d8-.\< d( ees)} \tuplet 3/2 {f-. f( g)} |
     \crescHairpin
     aes4.\fermata\p bes,8 |
     \crescTextCresc
-    \times 2/3 {ees8\< ees ees} \times 2/3 {ees8 ees ees} |
+    \tuplet 3/2 {ees8\< ees ees} \tuplet 3/2 {ees8 ees ees} |
     \crescHairpin
-    \times 2/3 {ees8 ees ees} \times 2/3 {ees8 ees ees} |
-    \times 2/3 {ees8\p ees ees} \times 2/3 {ees8 ees ees} |
+    \tuplet 3/2 {ees8 ees ees} \tuplet 3/2 {ees8 ees ees} |
+    \tuplet 3/2 {ees8\p ees ees} \tuplet 3/2 {ees8 ees ees} |
     ees4 r8
   }
 
@@ -198,7 +198,7 @@ celloMvtIV = \relative c'
   ees c'16 b c bes aes g |
   fis8 d16 cis d c bes a |
   g8 g'16 fis g a bes g |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees8\piuF ees16 d ees f ees d |
   cis8 cis16 b cis d e cis |
   d8 e16 f g a b cis |
@@ -227,22 +227,22 @@ celloMvtIV = \relative c'
   fis r |
   g r |
   a8 r a, r |
-  \times 2/3 {d8^\arco a' g} \times 2/3 {fis e d} |
-  \times 2/3 {bes8(\sf a) a-.} r4 |
-  \times 2/3 {b8( a) a-.} r4 |
-  \times 2/3 {bes8( a) a-.} r4 |
-  \times 2/3 {b8( a) a-.} \times 2/3 {a8( g) g-.} |
-  \times 2/3 {g8( fis) fis-.} \times 2/3 {fis'8 fis fis} |
-  \times 2/3 {a,8( g) g-.} \times 2/3 {g'8 g g} |
-  \times 2/3 {a,8 a' a} \times 2/3 {a,8 a' a} |
+  \tuplet 3/2 {d8^\arco a' g} \tuplet 3/2 {fis e d} |
+  \tuplet 3/2 {bes8(\sf a) a-.} r4 |
+  \tuplet 3/2 {b8( a) a-.} r4 |
+  \tuplet 3/2 {bes8( a) a-.} r4 |
+  \tuplet 3/2 {b8( a) a-.} \tuplet 3/2 {a8( g) g-.} |
+  \tuplet 3/2 {g8( fis) fis-.} \tuplet 3/2 {fis'8 fis fis} |
+  \tuplet 3/2 {a,8( g) g-.} \tuplet 3/2 {g'8 g g} |
+  \tuplet 3/2 {a,8 a' a} \tuplet 3/2 {a,8 a' a} |
   d,4 r |
-  \times 4/6 {\repeat tremolo 6 c'8\ff} |
-  \times 2/3 {b8 b b} \times 2/3 {bes bes bes} |
-  \times 2/3 {a a a} \times 2/3 {a, a a} |
+  \tuplet 6/4 {\repeat tremolo 6 c'8\ff} |
+  \tuplet 3/2 {b8 b b} \tuplet 3/2 {bes bes bes} |
+  \tuplet 3/2 {a a a} \tuplet 3/2 {a, a a} |
   d8 r r4 |
   <<
     {
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+      \once \override Staff.DynamicText.self-alignment-X = #LEFT
       s2*4_\mSempreF
       s2*4_\moltoMarcato
     }
@@ -260,10 +260,10 @@ celloMvtIV = \relative c'
   >>
   \repeat unfold 2
   {
-    \times 2/3 {g8 g' g} \times 2/3 {g ees c} |
-    \times 2/3 {g g' g} \times 2/3 {g d b} |
-    \times 2/3 {g g' fis} \times 2/3 {g a b} |
-    \times 2/3 {c g ees} \times 2/3 {g ees c} |
+    \tuplet 3/2 {g8 g' g} \tuplet 3/2 {g ees c} |
+    \tuplet 3/2 {g g' g} \tuplet 3/2 {g d b} |
+    \tuplet 3/2 {g g' fis} \tuplet 3/2 {g a b} |
+    \tuplet 3/2 {c g ees} \tuplet 3/2 {g ees c} |
     aes2\sf |
     fis\sf |
     d4-. d-. |
@@ -385,13 +385,13 @@ celloMvtIV = \relative c'
   aes, r aes' r |
   bes\p\< r bes,\> r |
   ees\! r r4 |
-  s1*0\p \repeat unfold 7 { \times 2/3 {bes16 d f} \times 2/3 {aes f d} }
-  \times 2/3 {bes d f} \times 2/3 {aes, d f} |
+  s1*0\p \repeat unfold 7 { \tuplet 3/2 {bes16 d f} \tuplet 3/2 {aes f d} }
+  \tuplet 3/2 {bes d f} \tuplet 3/2 {aes, d f} |
   \crescTextCresc
-  s1*0\< \repeat unfold 2 { \times 2/3 {g,16 bes ees} \times 2/3 {g ees bes} } |
+  s1*0\< \repeat unfold 2 { \tuplet 3/2 {g,16 bes ees} \tuplet 3/2 {g ees bes} } |
   \crescHairpin
-  \repeat unfold 2 { \times 2/3 {aes c f} \times 2/3 {aes f c} } |
-  \times 2/3 {bes\p ees g} \times 2/3 {bes g ees} \times 2/3 {bes bes' bes,} \times 2/3 {bes bes bes} |
+  \repeat unfold 2 { \tuplet 3/2 {aes c f} \tuplet 3/2 {aes f c} } |
+  \tuplet 3/2 {bes\p ees g} \tuplet 3/2 {bes g ees} \tuplet 3/2 {bes bes' bes,} \tuplet 3/2 {bes bes bes} |
   ees8 r r ees\ff |
 
   %F
@@ -402,12 +402,12 @@ celloMvtIV = \relative c'
   bes4-. bes-. |
   bes4.\sf g8 |
   bes16( aes) f8-. aes16( g) ees8-. |
-  g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
-  \times 2/3 {bes16-. bes-. a-.} \times 2/3 {bes-. bes-. c}
-  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
-  aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
-  \times 2/3 {bes-. bes-. c} \times 2/3 {d-. d-. ees-.}
-  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  g4( f8) \tuplet 3/2 {bes,16-. bes-. a-.} |
+  \tuplet 3/2 {bes16-. bes-. a-.} \tuplet 3/2 {bes-. bes-. c}
+  \tuplet 3/2 {d-. d-. ees-.} \tuplet 3/2 {f-. f-. g-.} |
+  aes8-. aes-. aes-. \tuplet 3/2 {bes,16-. bes-. a-.} |
+  \tuplet 3/2 {bes-. bes-. c} \tuplet 3/2 {d-. d-. ees-.}
+  \tuplet 3/2 {f-. f-. g-.} \tuplet 3/2 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -417,16 +417,16 @@ celloMvtIV = \relative c'
   ees8 r r4 |
   ees8\p r r4 |
   \crescTextCresc
-  bes8 r \times 4/6 {f'16-.\< g-. aes-. g-. f-. ees-.} |
+  bes8 r \tuplet 6/4 {f'16-.\< g-. aes-. g-. f-. ees-.} |
   \crescHairpin
-  \times 4/6 {d-. ees-. f-. ees-. d-. c-.} \times 4/6 {bes-. c-. bes-. aes-. g-. f-.} |
+  \tuplet 6/4 {d-. ees-. f-. ees-. d-. c-.} \tuplet 6/4 {bes-. c-. bes-. aes-. g-. f-.} |
   ees4\p r |
   ees'8 r ees r |
   \crescTextCresc
   bes\< r r4 |
   \crescHairpin
-  \times 2/3 {ees,16-. ees-. f-.} \times 2/3 {g-. g-. aes-.}
-  \times 2/3 {bes-. c-. des-.} \times 2/3 {ees-. f-. g-.} |
+  \tuplet 3/2 {ees,16-. ees-. f-.} \tuplet 3/2 {g-. g-. aes-.}
+  \tuplet 3/2 {bes-. c-. des-.} \tuplet 3/2 {ees-. f-. g-.} |
   aes8[-.\p r16 ees,]-. aes8[-. r16 ees]-. |
   bes'8[-. r16 ees,]-.  bes'8[-. r16 ees,]-. |
   g8[-. r16 ees]-.  g8[-. r16 ees]-. |
@@ -447,7 +447,7 @@ celloMvtIV = \relative c'
   d,-. fis-. a-. d-. |
   d,-.\ff g-. bes-. d-. |
   d, d' d, d' |
-  \times 2/3 {g,,16\fp g g} \times 2/3 {g g g} \times 4/6 {\repeat tremolo 6 g16} |
+  \tuplet 3/2 {g,,16\fp g g} \tuplet 3/2 {g g g} \tuplet 6/4 {\repeat tremolo 6 g16} |
   <<
     {
       s2 | s |
@@ -462,7 +462,7 @@ celloMvtIV = \relative c'
       s\> | s\pp |
       \dimHairpin
     }
-    { \repeat unfold 20 {\times 4/6 {\repeat tremolo 6 g16}} | }
+    { \repeat unfold 20 {\tuplet 6/4 {\repeat tremolo 6 g16}} | }
   >>
 
   %presto

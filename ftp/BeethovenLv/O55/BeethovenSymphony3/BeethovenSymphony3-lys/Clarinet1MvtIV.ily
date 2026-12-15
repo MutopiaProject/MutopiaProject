@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -72,7 +72,7 @@ clarinetOneMvtIV = \relative c''
   bes4.( e,8) |
   e4.( bes'8) |
   c4.( a8) |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   c4-.(\< c-.) |
   a8( c4\sf d8~) |
@@ -146,9 +146,9 @@ clarinetOneMvtIV = \relative c''
   %B
   gis4\p r |
   R2*23 |
-  \repeat unfold 3 {r4 \times 2/3 {a,8\sf a a} |}
-  r4 \times 2/3 {b8 b b} |
-  \repeat unfold 2 {r4 \times 2/3 {e8 e e} |}
+  \repeat unfold 3 {r4 \tuplet 3/2 {a,8\sf a a} |}
+  r4 \tuplet 3/2 {b8 b b} |
+  \repeat unfold 2 {r4 \tuplet 3/2 {e8 e e} |}
   e8 r dis r |
   e r r4 |
   e2\ff |
@@ -254,13 +254,13 @@ clarinetOneMvtIV = \relative c''
   a\p g4 f8~ |
   \crescHairpin
   << {s8\< s\> s\!} {f4( e8) r} >> |
-  \repeat unfold 4 {\times 2/3 {g,,16 bes c} \times 2/3 {e c bes}} |
-  \repeat unfold 2 {\times 2/3 {bes c e} \times 2/3 {g e c}} |
-  \times 2/3 {bes c e} \repeat unfold 3 {\times 2/3 {g e c}} |
+  \repeat unfold 4 {\tuplet 3/2 {g,,16 bes c} \tuplet 3/2 {e c bes}} |
+  \repeat unfold 2 {\tuplet 3/2 {bes c e} \tuplet 3/2 {g e c}} |
+  \tuplet 3/2 {bes c e} \repeat unfold 3 {\tuplet 3/2 {g e c}} |
   \crescTextCresc
-  \times 2/3 {c\< f a} \times 2/3 {c f a} \times 2/3 {c a f} \times 2/3 {c a f} |
-  \times 2/3 {d g bes} \times 2/3 {d g bes} \times 2/3 {d bes g} \times 2/3 {d bes g} |
-  \times 2/3 {a c f} \times 2/3 {a g f} \times 2/3 {e d c} \times 2/3 {bes a g} |
+  \tuplet 3/2 {c\< f a} \tuplet 3/2 {c f a} \tuplet 3/2 {c a f} \tuplet 3/2 {c a f} |
+  \tuplet 3/2 {d g bes} \tuplet 3/2 {d g bes} \tuplet 3/2 {d bes g} \tuplet 3/2 {d bes g} |
+  \tuplet 3/2 {a c f} \tuplet 3/2 {a g f} \tuplet 3/2 {e d c} \tuplet 3/2 {bes a g} |
   a8 r r4 |
   c,16-.\p bes'8-> a16-. a-. g8-> f16-. |
   f-. e8-> f16-. g-. a-. bes-. c-. |
@@ -314,7 +314,7 @@ clarinetOneMvtIV = \relative c''
   aes2 |
   aes4-.\f aes-. |
   aes2 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   b,4-.\semprePiuF b-. |
   d2 |
   c\ff |
@@ -347,7 +347,7 @@ clarinetOneMvtIV = \relative c''
   a-. f-. a-. f-. a f c'\sf a |
   c a f'\sf c f c a'\sf f |
   a f a\sf f a f a\sf f |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a2\semprePiuF |
   a |
   a16 f, g a bes c d e |

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -60,7 +60,7 @@ hornOneMvtIV = \relative c''
   g' |
   g, |
   c |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   c4\< d |
   c4. e8-. |
@@ -167,10 +167,10 @@ hornOneMvtIV = \relative c''
   g2(\< |
   d') |
   c4\p r |
-  \times 2/3 {r16 g' g}
-  \times 2/3 {g g g}
-  \times 2/3 {g( e) e-.}
-  \times 2/3 {e( c) c-.} |
+  \tuplet 3/2 {r16 g' g}
+  \tuplet 3/2 {g g g}
+  \tuplet 3/2 {g( e) e-.}
+  \tuplet 3/2 {e( c) c-.} |
   c2\< |
   c2~ | c~\p | c~ | c~ |
   c8 c-. c-. c-. |
@@ -212,7 +212,7 @@ hornOneMvtIV = \relative c''
   e-. c-. r8 r g'16-.\sf e-. |
   g e c\sf g c g e'\sf c |
   e c g'\sf e g e g\sf e |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   e2\semprePiuF |
   e2 |
   \repeat tremolo 4 e8 |

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 %define movement names.
 MvtI = ""
@@ -8,50 +8,50 @@ MvtIV = "Finale"
 
 % tremolo functions
 #(define (tremolo-repeat-count dur music)
-   (let* ((elements (ly:music-property music 'elements))
-          (music-dur (ly:music-property (car elements) 'duration))
-          (length (ly:duration-log music-dur))
-          (dots (ly:duration-dot-count music-dur))
-          (beats (* (- 2 (/ 1 (expt 2 dots))) (/ 4 (expt 2 length)))))
-     (* beats (/ dur 4))))
+   (* dur (ly:moment-main (ly:music-length music))))
 
+% The repeated note or chord takes the duration of one stroke, as in
+% \repeat tremolo.
 #(define (make-tremolo dur music)
-   (make-music
-    'TremoloRepeatedMusic
-    'elements
-    '()
-    'repeat-count
-    (tremolo-repeat-count dur music)
-    'element
-    music))
+   (let ((body (ly:music-deep-copy music)))
+     (for-each
+      (lambda (note)
+        (set! (ly:music-property note 'duration)
+              (ly:make-duration (ly:intlog2 dur))))
+      (extract-named-music body 'NoteEvent))
+     (make-music
+      'TremoloRepeatedMusic
+      'repeat-count
+      (tremolo-repeat-count dur music)
+      'element
+      body)))
 
 #(define (tremoloize dur music)
-   (if (eq? (ly:music-property music 'name) 'EventChord)
-       (make-tremolo dur music)
-       music))
+   (and (memq (ly:music-property music 'name) '(EventChord NoteEvent))
+        (make-tremolo dur music)))
 
 %dur is 8, 16, 32, etc.
-tremolos = #(define-music-function (parser location dur mus) (integer? ly:music?)
-              (music-map (lambda (x) (tremoloize dur x)) mus))
+tremolos = #(define-music-function (dur mus) (integer? ly:music?)
+              (map-some-music (lambda (x) (tremoloize dur x)) mus))
 
 #(define (unfold-tremolos mus)
    (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
-       (unfold-repeats mus)
+       (unfold-repeats '() mus)
        mus))
 
-unfoldTremolos = #(define-music-function (parser location mus) (ly:music?)
+unfoldTremolos = #(define-music-function (mus) (ly:music?)
                     (music-map unfold-tremolos mus))
 % end tremolo functions
 
 crescTextSempreCresc = {
   \set crescendoText = \markup { \italic {sempre cresc.} }
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line
+  \override DynamicTextSpanner.style = #'dashed-line
 }
 crescTextDolceCresc = {
   \set crescendoText = \markup { \italic {dolce cresc.} }
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line
+  \override DynamicTextSpanner.style = #'dashed-line
 }
 semprePiuP = #(make-dynamic-script (markup #:normal-text #:italic "sempre più" #:dynamic "p"))
 semprePiuF = #(make-dynamic-script (markup #:normal-text #:italic "sempre più" #:dynamic "f"))
@@ -71,17 +71,17 @@ pizz = \markup{\italic pizz.}
 arco = \markup{\italic arco}
 sottoVoce = \markup{\italic {sotto voce}}
 moltoMarcato = \markup{\italic {molto marcato}}
-staccatoFour = \markup{\musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato"}
-staccatoSix = \markup{\musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato"}
+staccatoFour = \markup{\musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato"}
+staccatoSix = \markup{\musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato"}
 
-tempoMark = #(define-music-function (parser location markp) (string?)
+tempoMark = #(define-music-function (markp) (string?)
                #{
-                 \once \override Score . RehearsalMark #'self-alignment-X = #left
-                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \once \override Score.RehearsalMark.self-alignment-X = #left
+                 \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                  \mark \markup { \smaller \bold $markp }
                #})
 
-rMark = #(define-music-function (parser location markp) (string?)
+rMark = #(define-music-function (markp) (string?)
            #{
              \mark \markup { \box \bold $markp }
            #})
@@ -171,8 +171,8 @@ outlineMvtI =
 <<
   \rehearsalMarksMvtI
   {
-    \override Score.PaperColumn #'keep-inside-line = ##t
-    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
     \time 3/4
     \tempo "Allegro con brio" 2. = 60
     s2.*4
@@ -230,15 +230,9 @@ outlineMvtII =
 <<
   \rehearsalMarksMvtII
   {
-    #(override-auto-beam-setting '(end 1 24 2 4) 1 8)
-    #(override-auto-beam-setting '(end 1 24 2 4) 2 8)
-    #(override-auto-beam-setting '(end 1 24 2 4) 3 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 1 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 2 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 3 8)
-    \override Score.SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
-    \override Score.PaperColumn #'keep-inside-line = ##t
-    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \override Score.SpacingSpanner.base-shortest-duration = \musicLength 16
+    \override Score.PaperColumn.keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
     \tempo "Adagio assai" 8 = 80
     \time 2/4
     \partial 8 s8
@@ -304,8 +298,8 @@ outlineMvtIII =
 <<
   \rehearsalMarksMvtIII
   {
-    \override Score.PaperColumn #'keep-inside-line = ##t
-    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
     \time 3/4
     \tempo "Allegro vivace" 2. = 116
     \partial 4 s4
@@ -417,8 +411,8 @@ outlineMvtIV =
 <<
   \rehearsalMarksMvtIV
   {
-    \override Score.PaperColumn #'keep-inside-line = ##t
-    \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
+    \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
     \time 2/4
     \tempo "Allegro molto" 2 = 76
     \grace {s16 s16}

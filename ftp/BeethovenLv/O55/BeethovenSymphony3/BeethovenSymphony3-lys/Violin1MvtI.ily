@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,7 +12,7 @@ violinOneMvtI = \relative c'''
   \repeat volta 2
   {
     R2.*2 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r8\p\< g4 g g8~ |
     \crescHairpin
@@ -503,7 +503,7 @@ violinOneMvtI = \relative c'''
     ees,2 e4\sf |
     f aes c |
     f,2 fis4 |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     g\piuF bes des |
     aes c ees |
     aes, d f |

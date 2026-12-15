@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -18,15 +18,15 @@ trumpetOneMvtII = \relative c''
   R2*11 |
   r8 c16.\p c32 c8 c |
   c8 r r4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   r8 c16.\< c32 c8 c |
   \crescHairpin
   c c r g |
   r c r c |
-  \times 2/3 {c16\f c, e} \times 2/3 {g e g}
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  \times 2/3 {c\semprePiuF g c} \times 2/3 {e c e} |
+  \tuplet 3/2 {c16\f c, e} \tuplet 3/2 {g e g}
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
+  \tuplet 3/2 {c\semprePiuF g c} \tuplet 3/2 {e c e} |
   g4. g,8 |
   c4.\ff g8-.\sf |
   c4. g8-.\sf |
