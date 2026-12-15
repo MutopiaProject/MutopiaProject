@@ -1,5 +1,5 @@
 %Violin 1, 4th movement
-\version "2.19.80"
+\version "2.26.0"
 
 FirstViolinFourthMovement =
 {
@@ -42,11 +42,11 @@ FirstViolinFourthMovement =
     c' bes aes g f ees d f |
     ees d ees f g ees aes f |
     g f ees f g ees aes f |
-    g f ees d \deprecatedcresc ees f g ees |
+    g f ees d ees\cresc f g ees |
     c' bes aes g f ees d f |
     ees d ees f ees f g ees |
     c'\mf bes aes g f ees d f |
-    \deprecatedcresc ees d ees f ees f g ees |
+    ees\cresc d ees f ees f g ees |
     c'\f bes aes g f ees d f |
     ees4 r r2 |
     r2 \grace {a'16} bes4\p r |
@@ -118,7 +118,7 @@ FirstViolinFourthMovement =
     g c,) |
     f1\sf~ |
     f1~ |
-    f4 \deprecatedcresc f( ges f |
+    f4 f\cresc( ges f |
 
     %% Bar 140
     fis g! aes! a) |
@@ -134,11 +134,11 @@ FirstViolinFourthMovement =
     f1~ |
     f4 f( ges f |
     fis g! aes! a) |
-    \deprecatedcresc bes1~ |
+    bes1\cresc~ |
     bes~ |
     bes4 bes( ces bes |
     b c! des d) |
-    \deprecatedcresc ees1~ |
+    ees1\cresc~ |
     ees |
     e~\f |
     e |
@@ -164,9 +164,9 @@ FirstViolinFourthMovement =
     d f aes g f ees d c |
     bes a bes c d ees f g |
     aes! g f ees d c bes a |
-    \deprecatedcresc bes c d ees f g aes! bes |
+    bes\cresc c d ees f g aes! bes |
     c bes aes g f ees d c |
-    \deprecatedcresc bes a bes c d ees d ees |
+    bes\cresc a bes c d ees d ees |
     f g f g aes! bes c bes |
     aes g f ees d ees f g |
     aes g f g aes bes c d |
@@ -367,18 +367,18 @@ FirstViolinFourthMovement =
     aes g bes aes c bes aes g |
     f ees! d c bes aes f aes |
     g\p f ees f g ees aes f |
-    g f ees f \deprecatedcresc g ees aes f |
+    g f ees f g\cresc ees aes f |
     g f ees d ees f g ees |
     c' bes aes g f ees d f |
-    ees d ees f \deprecatedcresc g ees aes f |
+    ees d ees f g\cresc ees aes f |
     g f ees f g ees aes f |
     g f ees d ees f g ees |
     c' bes aes g f ees d f |
     ees\mf d ees f ees f g ees |
-    c' bes aes g \deprecatedcresc f ees d f |
+    c' bes aes g f\cresc ees d f |
     ees d ees f ees f g ees |
     c'\f bes aes g f ees d ees |
-    \deprecatedcresc c' bes aes g f ees d ees |
+    c'\cresc bes aes g f ees d ees |
     c' bes aes g f ees d ees |
     ees'\ff ees, ees' ees, ees' ees, ees' ees, |
     d' ees, d' ees, c' ees, c' ees, |

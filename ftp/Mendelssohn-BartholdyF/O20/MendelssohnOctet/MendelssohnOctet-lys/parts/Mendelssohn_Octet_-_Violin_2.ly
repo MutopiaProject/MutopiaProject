@@ -1,5 +1,5 @@
 % This file creates the part for violin 2.
-\version "2.19.80"
+\version "2.26.0"
 
 \header {
   \include "../header.ly"

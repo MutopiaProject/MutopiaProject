@@ -1,5 +1,5 @@
 %Viola 2, 3rd movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondViolaThirdMovement =
 {
@@ -140,7 +140,7 @@ SecondViolaThirdMovement =
     c2~ |
     c8 c-.( c-. c-.) |
     b2~ |
-    b8 \deprecateddim b-.( b-. b-.) |
+    b8 b\dim-.( b-. b-.) |
     b2~ |
     b8 b-.( b-. b-.) |
     c16(\pp ees des ees c ees des ees |
@@ -244,7 +244,7 @@ SecondViolaThirdMovement =
     d r g r bes r ees,, r |
     d r bes' r cis r d r |
     g r bes r d r d,, r |
-    g r \deprecateddim g r g r g r |
+    g r g\dim r g r g r |
     g r g r g r g r |
     g\! r r8 r4 |
     \bar "|."
