@@ -1,7 +1,7 @@
 #(ly:set-option 'relative-includes #t)
 
 layoutStaffSize = #13.5
-#(set-global-staff-size #'layoutStaffSize)
+#(set-global-staff-size layoutStaffSize)
 \include "common/bwv0036b.ily"
 
 \include "common/woodwindStaves.ily"

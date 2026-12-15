@@ -1,6 +1,6 @@
 pieceName = "6. RECITATIV."
-instInfo = #(format "~A, ~A"
-                    #'sopranoName #'continuoName )
+instInfo = #(format #f "~A, ~A"
+                    sopranoName continuoName )
 
 global = {
   \key d \major

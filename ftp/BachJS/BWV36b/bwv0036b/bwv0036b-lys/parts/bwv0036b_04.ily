@@ -1,6 +1,6 @@
 pieceName = "4. RECITATIV."
-instInfo = #(format "~A, ~A, ~A"
-                    #'altoName #'stringsName #'continuoName )
+instInfo = #(format #f "~A, ~A, ~A"
+                    altoName stringsName continuoName )
 
 global = {
   \key d \major \time 4/4

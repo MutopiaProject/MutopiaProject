@@ -9,22 +9,22 @@
   markup-system-spacing.minimum-distance = #10
   oddHeaderMarkup = \markup \fill-line {
     " "
-    \on-the-fly #not-part-first-page \fromproperty #'header:instrument
+    \unless \on-first-page-of-part \fromproperty #'header:instrument
     \override #'(font-name . "Linux Libertine O")
     \fontsize #5
-    \on-the-fly #print-page-number-check-first
+    \if \should-print-page-number
     \fromproperty #'page:page-number-string
   }
   evenHeaderMarkup = \markup \fill-line {
     \override #'(font-name . "Linux Libertine O")
     \fontsize #5
-    \on-the-fly #print-page-number-check-first
+    \if \should-print-page-number
     \fromproperty #'page:page-number-string
-    \on-the-fly #not-part-first-page \fromproperty #'header:instrument
+    \unless \on-first-page-of-part \fromproperty #'header:instrument
     " "
   }
   oddFooterMarkup = \markup {
-    \on-the-fly #part-first-page {
+    \if \on-first-page-of-part {
       \vspace #1 \fill-line {
         " "
         \fromproperty #'header:copyright " "
@@ -70,7 +70,7 @@ tacet =
 \layout {
   \context {
     \Lyrics
-    \override LyricText #'font-size = #1
+    \override LyricText.font-size = #1
   }
   \context {
     \Staff
@@ -84,16 +84,16 @@ tacet =
   }
   \context {
     \Score
-    \override LyricText #'font-name = #"Linux Libertine O"
-    \override BarNumber #'font-name = "Linux Libertine O Semibold Italic"
-    \override TextScript #'font-name = "Linux Libertine O Italic"
-    \override TextSpanner #'font-name = "Linux Libertine O Italic"
-    \override DynamicTextSpanner #'font-name = "Linux Libertine O Italic"
-    \override MultiMeasureRestText #'font-name = "Linux Libertine O Italic"
-    \override MetronomeMark #'font-name = "Linux Libertine O Bold"
-    \override TupletNumber #'font-name = "Linux Libertine O Bold Italic"
-    \override FootnoteItem #'font-name = "Linux Libertine O"
-    \override OttavaBracket #'font-name = "Linux Libertine O Semibold Italic"
+    \override LyricText.font-name = #"Linux Libertine O"
+    \override BarNumber.font-name = "Linux Libertine O Semibold Italic"
+    \override TextScript.font-name = "Linux Libertine O Italic"
+    \override TextSpanner.font-name = "Linux Libertine O Italic"
+    \override DynamicTextSpanner.font-name = "Linux Libertine O Italic"
+    \override MultiMeasureRestText.font-name = "Linux Libertine O Italic"
+    \override MetronomeMark.font-name = "Linux Libertine O Bold"
+    \override TupletNumber.font-name = "Linux Libertine O Bold Italic"
+    \override Footnote.font-name = "Linux Libertine O"
+    \override OttavaBracket.font-name = "Linux Libertine O Semibold Italic"
     \override BarNumber.Y-offset = #3.5
     \override BarNumber.font-size = #2
     \override MetronomeMark.font-size = #2
