@@ -73,7 +73,7 @@ violaFirstMov =  \relative cis {
         | \oneVoice d,)
       }
     >> g4 g g g8 ~
-    | \lowerText  g[\cresc g g g] g4 r
+    | g[\cresc g g g] g4 r
     | r8  gis![ gis gis] gis4 r
     | r8  a[ a a] a4 r
 
