@@ -19,7 +19,7 @@ withLyrics =
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name \with { autoBeaming = ##f } $music
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 withRecit =
@@ -45,7 +45,7 @@ withRecit =
                              time-signature custos))
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 newHaraKiriStaff =
@@ -55,9 +55,7 @@ newHaraKiriStaff =
     'create-new #t
     'property-operations '((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #f remove-first)
-                           (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver"))
+                           (push Beam () auto-knee-gap))
     'context-type 'Staff
     'element music))
 
@@ -69,8 +67,6 @@ newTinyHaraKiriStaff =
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #f remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Page_turn_engraver")
                            (push StaffSymbol ,(magstep -2) staff-space)
                            (assign fontSize -2))
@@ -85,8 +81,6 @@ newSmallHaraKiriStaff =
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #f remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Page_turn_engraver")
                            (push StaffSymbol ,(magstep -1) staff-space)
                            (assign fontSize -1))
@@ -100,9 +94,7 @@ newHaraKiriStaffB =
     'create-new #t
     'property-operations '((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #t remove-first)
-                           (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver"))
+                           (push Beam () auto-knee-gap))
     'context-type 'Staff
     'element music))
 
@@ -114,8 +106,6 @@ newTinyHaraKiriStaffB =
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #t remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Page_turn_engraver")
                            (push StaffSymbol ,(magstep -2) staff-space)
                            (assign fontSize -2))
@@ -130,8 +120,6 @@ newSmallHaraKiriStaffB =
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #t remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Page_turn_engraver")
                            (push StaffSymbol ,(magstep -1) staff-space)
                            (assign fontSize -1))
