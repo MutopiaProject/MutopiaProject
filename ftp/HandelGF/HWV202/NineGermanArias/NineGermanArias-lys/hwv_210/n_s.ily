@@ -39,7 +39,7 @@
   e8 a16[ h] cis[ a]  |
   d8.[ \melisma cis16 d32 cis h16]  |
   cis8.[ h16 cis32( h a16)]  |
-  \times 2/3{fis'[( e fis)]} \times 2/3{d[( cis d)]} \times 2/3{h[( a h)]}  |
+  \tuplet 3/2{fis'[( e fis)]} \tuplet 3/2{d[( cis d)]} \tuplet 3/2{h[( a h)]}  |
   gis16[ fis e8. fis16]  |
   gis[ a32 h] a8.[ h32 cis]  |
   h16[ d32 cis] d8.[ cis32 h]  |
