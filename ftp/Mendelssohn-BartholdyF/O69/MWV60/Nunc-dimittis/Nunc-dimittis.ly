@@ -20,7 +20,7 @@
   license = "CC0-1.0"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
-  maintainerWeb "www.jonathan-scholbach.de"
+  maintainerWeb = "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 69 (MWV 60)"
 
   footer = "Mutopia-2016/10/28-2139"
