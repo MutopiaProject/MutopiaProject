@@ -168,8 +168,6 @@ SgMbVioloncello =
   \set Timing.beatStructure = #'(2 2 2 2)
   c16 \dim ( des \times 2/3 {bes16 g f}
   \unset subdivideBeams
-  \unset baseMoment
-  \unset Timing.beatStructure
   e8 ) \pp r r4 r2
   r4 <des, aes' des>4-- \pp ^\markup {\italic "[ten."} ( q-- )^\markup {\italic "ten.]"} r
   r <f bes>-- ^\markup {\italic "[sim.]"} (q--) r

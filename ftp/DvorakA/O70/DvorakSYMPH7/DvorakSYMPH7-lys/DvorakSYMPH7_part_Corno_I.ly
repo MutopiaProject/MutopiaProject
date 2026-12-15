@@ -103,21 +103,6 @@ staffSgMdCornoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceSgMdCo
     \staffSgMaCornoI
     \layout {
       \context {
-        \Score
-        \override RehearsalMark #'after-line-breaking =
-        #(lambda (grob)
-           (let* ((parent (ly:grob-parent grob X))
-                  (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
-                  (symbols (filter identity (map (lambda (elt)
-                                                   (ly:grob-property elt 'break-align-symbol #f))
-                                                 elts))))
-             (and (= (ly:item-break-dir grob) RIGHT)
-                  (not (memq 'staff-bar symbols))
-                  (ly:grob-translate-axis! grob (interval-length
-                                                 (ly:grob-extent parent parent X)) X))
-             (ly:side-position-interface::move-to-extremal-staff grob)))
-      }
-      \context {
         \CueVoice
         \override TupletBracket #'bracket-visibility = ##f
       }
@@ -136,18 +121,6 @@ staffSgMdCornoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceSgMdCo
       \context {
         \Score
         \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
-        \override RehearsalMark #'after-line-breaking =
-        #(lambda (grob)
-           (let* ((parent (ly:grob-parent grob X))
-                  (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
-                  (symbols (filter identity (map (lambda (elt)
-                                                   (ly:grob-property elt 'break-align-symbol #f))
-                                                 elts))))
-             (and (= (ly:item-break-dir grob) RIGHT)
-                  (not (memq 'staff-bar symbols))
-                  (ly:grob-translate-axis! grob (interval-length
-                                                 (ly:grob-extent parent parent X)) X))
-             (ly:side-position-interface::move-to-extremal-staff grob)))
       }
       \context {
         \CueVoice
@@ -166,21 +139,6 @@ staffSgMdCornoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceSgMdCo
     \staffSgMcCornoI
     \layout {
       \context {
-        \Score
-        \override RehearsalMark #'after-line-breaking =
-        #(lambda (grob)
-           (let* ((parent (ly:grob-parent grob X))
-                  (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
-                  (symbols (filter identity (map (lambda (elt)
-                                                   (ly:grob-property elt 'break-align-symbol #f))
-                                                 elts))))
-             (and (= (ly:item-break-dir grob) RIGHT)
-                  (not (memq 'staff-bar symbols))
-                  (ly:grob-translate-axis! grob (interval-length
-                                                 (ly:grob-extent parent parent X)) X))
-             (ly:side-position-interface::move-to-extremal-staff grob)))
-      }
-      \context {
         \CueVoice
         \override TupletBracket #'bracket-visibility = ##f
       }
@@ -196,21 +154,6 @@ staffSgMdCornoI = \new Staff \with {\consists "Page_turn_engraver"}{\voiceSgMdCo
     \keepWithTag #'partScore
     \staffSgMdCornoI
     \layout {
-      \context {
-        \Score
-        \override RehearsalMark #'after-line-breaking =
-        #(lambda (grob)
-           (let* ((parent (ly:grob-parent grob X))
-                  (elts (ly:grob-array->list (ly:grob-object parent 'elements)))
-                  (symbols (filter identity (map (lambda (elt)
-                                                   (ly:grob-property elt 'break-align-symbol #f))
-                                                 elts))))
-             (and (= (ly:item-break-dir grob) RIGHT)
-                  (not (memq 'staff-bar symbols))
-                  (ly:grob-translate-axis! grob (interval-length
-                                                 (ly:grob-extent parent parent X)) X))
-             (ly:side-position-interface::move-to-extremal-staff grob)))
-      }
       \context {
         \CueVoice
         \override TupletBracket #'bracket-visibility = ##f
