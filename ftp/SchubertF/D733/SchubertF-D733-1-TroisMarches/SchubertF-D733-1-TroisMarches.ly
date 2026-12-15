@@ -147,8 +147,8 @@ DACAPO = \markup { \bold \large "Marcia D.C." }
 SFORZATO = \markup { \musicglyph #"scripts.sforzato" }
 CLEFBASS = \markup { \musicglyph #"clefs.F_change" }
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- CRESCENDOS
 CRESCM    = \markup { \bold \italic "cresc." }
 CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \set crescendoSpanner = #'dashed-line }
