@@ -266,7 +266,7 @@ basse = \relative do {
   sol\breve sol1
   fa1 mi re
   %% 20 :
-  #(BogenKurve -1.2 #f) mi\breve. ~
+  mi\breve. ~
   mi\breve. ~
   mi\breve. ~
   mi\breve. ~
