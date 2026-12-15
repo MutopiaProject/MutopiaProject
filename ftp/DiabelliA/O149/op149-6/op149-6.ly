@@ -259,7 +259,7 @@ secondoAllegroDown =  {
 
 primoTrioDynamics =  {
   s2.\p s2. s2. s2. s2.\f s2. s2. s2.
-  s2.\p s2. s2. \deprecatedcresc s2. s2 \deprecatedendcresc s4 s2\f s2 s2_\markup{Da Capo al fine}
+  s2.\p s2. s2. <>\cresc s2. s2 <>\! s4 s2\f s2 s2_\markup{Da Capo al fine}
 }
 
 primoTrioUp =  {
@@ -316,7 +316,7 @@ primoTrioDown =  {
 
 secondoTrioDynamics =  {
   s2.\p s2. s2. s2. s2.\f s2. s2. s2.
-  s2.\p s2. s2. \deprecatedcresc s2. s2 \deprecatedendcresc s4 s2.\f  s2._\markup{Da Capo al fine}
+  s2.\p s2. s2. <>\cresc s2. s2 <>\! s4 s2.\f  s2._\markup{Da Capo al fine}
 }
 
 secondoTrioUp =  {
