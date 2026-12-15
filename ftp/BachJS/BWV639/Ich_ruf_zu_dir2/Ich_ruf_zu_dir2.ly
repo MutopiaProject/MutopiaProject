@@ -187,9 +187,7 @@ titre = "Ich ruf zu Dir, Herr Jesus Christ "
 \score{
   \new StaffGroup \with { systemStartDelimiter = #'SystemStartBar  }
   <<
-    \new PianoStaff\with {
-      \override VerticalAlignment #'forced-distance = #8
-    }
+    \new PianoStaff
     <<
       \new Staff = "dessus"   \choral
       \new Staff {      \clef "bass"  \altop }
