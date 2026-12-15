@@ -30,7 +30,7 @@
 % LilyPond template for keyboard solo piece
 %%--------------------------------------------------------------------
 
-\version "2.18.0"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -77,7 +77,7 @@
   mutopiainstrument = "Piano"
 
   footer = "Mutopia-2014/08/15-1993"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
 
@@ -101,7 +101,7 @@ ottavaUp = { \ottava #1 \set Staff.ottavation = #"8" }
 basicSlur = \once \override Slur.positions = #'(0 . 0)
 slurPos =
 #(define-music-function
-  (parser location start end)
+  (start end)
   (integer? integer?)
   #{ \once \override Slur.positions = #(cons start end) #})
 
@@ -112,13 +112,13 @@ ppLeft = \tweak X-offset -4 \tweak whiteout ##t \pp
 % for moving cresc and dim horizontally
 moveDynSpan =
 #(define-music-function
-  (parser location offset)
+  (offset)
   (number?)
   #{ \once \override DynamicTextSpanner.bound-details.left.stencil-offset = #(cons offset 0) #})
 % delicate positioning of dynamic text
 moveDyn =
 #(define-music-function
-  (parser location initial real)
+  (initial real)
   (number? number-pair?)
   (set-car! real (- (car real) initial))
   #{
