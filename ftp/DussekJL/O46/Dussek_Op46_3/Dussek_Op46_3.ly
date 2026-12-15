@@ -1,6 +1,6 @@
 \header {
   filename=  "Dussek_Op46_3"
-  title =    \markup \center-align {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
+  title =    \markup \center-column {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
   opus =     "Opus 46 no. 3 (Craw 19)"
   subtitle=  "Sonate III"
   composer="J. L. Dussek (1760-1812)"
@@ -14,9 +14,9 @@
   maintainerEmail = "kris.vanbruwaene@gmail.com"
   lastupdated = "2008-12-27"
   footer = "Mutopia-2009/01/05-1608"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
-\version "2.10.33"
+\version "2.26.0"
 
 globalAllegro = {
   \time 4/4
@@ -33,9 +33,9 @@ TopVoiceAllegro = \relative g' {
   %4
   g f e f f4 r8 f |
   %5
-  f2( a,8) f'-| f-| f-| |
+  f2( a,8) f'-! f-! f-! |
   %6
-  f2( bes,8) bes'-| bes-| bes-| |
+  f2( bes,8) bes'-! bes-! bes-! |
   %7
   <bes g>4 <a f>8 <es g> <d f>4 <c es> |
   %8
@@ -55,9 +55,9 @@ TopVoiceAllegro = \relative g' {
   %15
   c4 <a f'> <a f'> r |
   %16
-  c'8 c'16 b c8-| c-| c-| c-| c-| c-| |
+  c'8 c'16 b c8-! c-! c-! c-! c-! c-! |
   %17
-  c c c c c-| c( c e) |
+  c c c c c-! c( c e) |
   %18
   f4 <a, f>4 <g e>( <f d>) |
   %19
@@ -85,7 +85,7 @@ TopVoiceAllegro = \relative g' {
   %30
   <e g,>4. c8 e c e c |
   %31
-  f4 f f r \bar ":|:" |
+  f4 f f r \bar ":..:" |
   %32
   c2 c8 d e f |
   %33 error corrected: original has no accidental natural E here but E flat
@@ -177,8 +177,8 @@ TopVoiceAllegro = \relative g' {
   %76
   <a a,>4. f8 a f a f |
   %77
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  bes 4 <bes d,> <bes d,> r \bar ":|"\mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  bes 4 <bes d,> <bes d,> r \bar ":|."\mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 BottomVoiceAllegro = \relative g {
@@ -218,7 +218,7 @@ BottomVoiceAllegro = \relative g {
   %17
   <c e> <bes d> <a c> <g bes> | \clef bass
   %18
-  <a f>8 c16 b c8-| c-| c-| c-| c-| c-| |
+  <a f>8 c16 b c8-! c-! c-! c-! c-! c-! |
   %19
   c c c, c d d e e |
   %20
@@ -244,7 +244,7 @@ BottomVoiceAllegro = \relative g {
   %30
   <g bes>4 c <g bes> c |
   %31
-  <c a> <c a> <c a> r \bar ":|:" |
+  <c a> <c a> <c a> r \bar ":..:" |
   %32
   f,8[ a f a] f a f a |
   %33
@@ -334,7 +334,7 @@ BottomVoiceAllegro = \relative g {
   %76
   <c es>4 f <c es>4 f | \clef bass
   %77
-  bes,4 bes, bes' r \bar ":|"
+  bes,4 bes, bes' r \bar ":|."
 }
 
 globalRondo = {
@@ -359,7 +359,7 @@ TopVoiceRondo = \relative g' {
   %7
   a[ g a f g a] bes f d' f, f' f, |
   %8
-  a[ g a f g a] bes4 \bar":|:" f8 |
+  a[ g a f g a] bes4 \bar":..:" f8 |
   %9
   d4 f16 d c8 c16 f a c |
   %10
@@ -411,7 +411,7 @@ TopVoiceRondo = \relative g' {
   %
   a[ g a f g a] bes f d' f, f' f, |
   %
-  a[ g a f g a] bes4 \bar ":|"
+  a[ g a f g a] bes4 \bar ":|."
 }
 
 BottomVoiceRondo = \relative a {
@@ -432,7 +432,7 @@ BottomVoiceRondo = \relative a {
   %7
   f[ c' es] <bes d>4 r8 |
   %8
-  f[ c' es] <bes d>4 \bar":|:" r8 | \clef G
+  f[ c' es] <bes d>4 \bar":..:" r8 | \clef G
   %9
   bes16[ f' bes, f' bes, f'] a,16 f' a, f' a, f' |
   %10
@@ -484,13 +484,13 @@ BottomVoiceRondo = \relative a {
   %
   f[ c' es] <d bes>4 r8 |
   %
-  f,[ c' es] <d bes>4 \bar ":|"
+  f,[ c' es] <d bes>4 \bar ":|."
 }
 
 #(set-global-staff-size 19)
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAllegro
@@ -505,14 +505,12 @@ BottomVoiceRondo = \relative a {
   \layout {}
   \header {piece = \markup{ \bold {Andantino}} }
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }
+    \tempo 4 = 100
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalRondo
@@ -527,8 +525,6 @@ BottomVoiceRondo = \relative a {
   \layout {}
   \header {piece = \markup{ \bold {Rondo Allegretto}}}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 90 4)
-    }
+    \tempo 4 = 90
   }
 }
