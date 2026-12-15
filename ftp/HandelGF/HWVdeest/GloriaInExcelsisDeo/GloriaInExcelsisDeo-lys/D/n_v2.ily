@@ -1,4 +1,4 @@
 \relative c'{
-  \compressFullBarRests
+  \compressEmptyMeasures
   R1*16
 }
