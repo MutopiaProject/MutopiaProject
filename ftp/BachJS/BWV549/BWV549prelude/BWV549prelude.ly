@@ -1,27 +1,27 @@
 % -*- coding: utf-8 -*-
-\version "2.10.16"
+\version "2.26.0"
 \include "italiano.ly"
 
 
 
 % la seconde ligne colore chaque voix et numérote toutes les mesures :
 al = {} te = {} ba = {} nu = {}
-%al =   { \override NoteHead #'color = #red \override Fingering #'color = #red  \override TextScript #'color = #red }  te =   { \override NoteHead #'color = #green  \override Fingering #'color = #green  \override TextScript #'color = #green }   ba =  {\override NoteHead #'color = #blue  \override Fingering #'color = #blue  \override TextScript #'color = #blue }  nu = { \override Score.BarNumber  #'break-visibility = #end-of-line-invisible }
+%al =   { \override NoteHead.color = #red \override Fingering.color = #red  \override TextScript.color = #red }  te =   { \override NoteHead.color = #green  \override Fingering.color = #green  \override TextScript.color = #green }   ba =  {\override NoteHead.color = #blue  \override Fingering.color = #blue  \override TextScript.color = #blue }  nu = { \override Score.BarNumber.break-visibility = #end-of-line-invisible }
 
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otttt = {\once \override TextScript #'extra-offset = #'( 0 . 4 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-ottm = {\once \override TextScript #'extra-offset = #'( 0 . -2 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-offf = {\once \override Fingering #'extra-offset = #'( 0 . 3 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offfm = {\once \override Fingering #'extra-offset = #'( 0 . -2.5 )}
-offffm = {\once \override Fingering #'extra-offset = #'( 0 . -4 )}
-ofp = \override Fingering #'extra-offset = #'( 0 . 1.5 )
-ofr = \revert Fingering #'extra-offset
-e = { \once \override TextScript #'font-name = #"Emmentaler"}
+ot = {\once \override TextScript.extra-offset = #'( 0 . 1 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otttt = {\once \override TextScript.extra-offset = #'( 0 . 4 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+ottm = {\once \override TextScript.extra-offset = #'( 0 . -2 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+offf = {\once \override Fingering.extra-offset = #'( 0 . 3 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offfm = {\once \override Fingering.extra-offset = #'( 0 . -2.5 )}
+offffm = {\once \override Fingering.extra-offset = #'( 0 . -4 )}
+ofp = \override Fingering.extra-offset = #'( 0 . 1.5 )
+ofr = \revert Fingering.extra-offset
+e = { \once \override TextScript.font-name = #"Emmentaler"}
 
 
 \header{
@@ -37,12 +37,12 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-12"
 
-  title =  \markup\center-align{" " " " " " " " " " " " " " " " "Prélude et fugue en ut mineur" "Prélude" }
-  composer = \markup\center-align{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 549"}
-  subtitle = \markup\center-align{ " " " " "" " " "à un clavier et pédale"}
+  title =  \markup\center-column{" " " " " " " " " " " " " " " " "Prélude et fugue en ut mineur" "Prélude" }
+  composer = \markup\center-column{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 549"}
+  subtitle = \markup\center-column{ " " " " "" " " "à un clavier et pédale"}
 
   footer = "Mutopia-2008/01/04-1202"
-  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %\header {
@@ -52,7 +52,7 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
 \paper {
   top-margin = 4.00
   head-separation = 0\mm
-  page-top-space = 0\mm
+  obsolete-page-top-space = 0\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   system-count = 7
   ragged-bottom=##f
   ragged-last-bottom=##f
@@ -61,7 +61,7 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
 }
 
 global = {
-  \override Score.VerticalAxisGroup #'remove-first = ##t
+  \override Score.VerticalAxisGroup.remove-first = ##t
   \key do \minor
   \set Staff.midiInstrument = "church organ"
 }
@@ -69,8 +69,8 @@ global = {
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 19)
 
-fu = \override Fingering #'direction = #UP
-fd = \override Fingering #'direction = #DOWN
+fu = \override Fingering.direction = #UP
+fd = \override Fingering.direction = #DOWN
 
 hu = {
   \stemUp
@@ -212,7 +212,7 @@ tenor = \relative do, {
   |%20
   s2.  \hd mib8.-3 mib16-3
   |%21
-  sol4-1 ~sol8. sol16  \times 2/3 { mib-3 [fa-2 sol-1] } \times 2/3 {  do,-4 [re-3 mib-2] }  sol,-5 [do-1]  \times 2/3 { mib-3 fa-2 sol-1 }
+  sol4-1 ~sol8. sol16  \tuplet 3/2 { mib-3 [fa-2 sol-1] } \tuplet 3/2 {  do,-4 [re-3 mib-2] }  sol,-5 [do-1]  \tuplet 3/2 { mib-3 fa-2 sol-1 }
   |%22
   \hu
   s2 s4  \ofm mib8. mib16
@@ -275,19 +275,19 @@ basse =    \relative do {
   <mi sol>4
 }
 
-os = {\once \override Script #'extra-offset = #'( 0 . 1 )}
+os = {\once \override Script.extra-offset = #'( 0 . 1 )}
 
 pieds =    \relative do {
   \global
   \clef "bass"
   \nu
   \set Staff.instrumentName = "Pédale   "
-  do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" }%^\markup\right-align\huge {"Prélude    "}
-  r16 sol16\ltoe do\rtoe si\ltoe do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do\ltoe mib\rtoe re\ltoe
+  do4_\markup{ " " \musicglyph "scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph "scripts.dpedaltoe" " " \musicglyph "scripts.dpedaltoe" }%^\markup\right-align\huge {"Prélude    "}
+  r16 sol16\ltoe do\rtoe si\ltoe do4_\markup{ " " \musicglyph "scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph "scripts.dpedaltoe" " " \musicglyph "scripts.dpedaltoe" } r16 do\ltoe mib\rtoe re\ltoe
   |%2
-  mib4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16  mib\ltoe sol\rtoe fa\ltoe  sol4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" }  r16 sol\ltoe do\rtoe si\ltoe
+  mib4_\markup{ " " \musicglyph "scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph "scripts.dpedaltoe" " " \musicglyph "scripts.dpedaltoe" } r16  mib\ltoe sol\rtoe fa\ltoe  sol4_\markup{ " " \musicglyph "scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph "scripts.dpedaltoe" " " \musicglyph "scripts.dpedaltoe" }  r16 sol\ltoe do\rtoe si\ltoe
   |%3
-  do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do\rtoe sol\ltoe sib!\rtoe  lab\ltoe do\rtoe fa,\ltoe lab\rtoe  re,\ltoe sib'\rtoe lab\ltoe sib\rtoe
+  do4_\markup{ " " \musicglyph "scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph "scripts.dpedaltoe" " " \musicglyph "scripts.dpedaltoe" } r16 do\rtoe sol\ltoe sib!\rtoe  lab\ltoe do\rtoe fa,\ltoe lab\rtoe  re,\ltoe sib'\rtoe lab\ltoe sib\rtoe
   |%4
   sol sib mib, sol   do, lab' sol lab   fa lab re, fa   si, sol' fa sol
   |%5
@@ -298,11 +298,11 @@ pieds =    \relative do {
   do mib lab, fa'   re fa si, sol'   mib sol do, la'   re, si' mib, do'
   |%8
   fa,\ltoe lab\rtoe re,\ltoe fa\rtoe   mib\ltoe sol\rtoe do,\ltoe mib\rtoe  \stemDown  fa,\ltoe [lab'\rtoe sol32\rheel lab\rtoe
-  \once \override TextScript #'Y-offset = #-5
-  fa16_\markup{ \musicglyph #"scripts.dpedaltoe"  \raise #4 {  \hspace #0.5 \huge\sharp } \translate #(cons -1 1.5)  \musicglyph #"scripts.dpedaltoe" }
+  \once \override TextScript.Y-offset = #-5
+  fa16_\markup{ \musicglyph "scripts.dpedaltoe"  \raise #4 {  \hspace #0.5 \huge\sharp } \translate #(cons -1 1.5)  \musicglyph "scripts.dpedaltoe" }
   ]
   \stemNeutral
-  sol8^\mordent^\markup {  \musicglyph #"scripts.dpedaltoe"  " "   \musicglyph #"scripts.dpedaltoe" }
+  sol8^\mordent^\markup {  \musicglyph "scripts.dpedaltoe"  " "   \musicglyph "scripts.dpedaltoe" }
   sol,\ltoe
   |%9
   do1\rtoe~
@@ -368,14 +368,11 @@ pieds =    \relative do {
 
     \header{ breakbefore = ##t}
     \layout {
-      \context { \RemoveEmptyStaffContext }
+      \context { \Staff \RemoveEmptyStaves }
     }
 
     \midi {
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 4)
-      }
+      \tempo 4 = 72
     }
   }
 }
