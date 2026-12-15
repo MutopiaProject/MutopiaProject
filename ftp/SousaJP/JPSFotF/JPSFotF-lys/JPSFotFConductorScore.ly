@@ -1,4 +1,4 @@
-\version "2.11.63"
+\version "2.26.0"
 #(set-global-staff-size 13)
 
 \include "JPSFotF.ly"
@@ -17,7 +17,7 @@
   maintainerEmail = "gfitzger@nyx.net"
   maintainerWeb = "http://blog.donnael.com/"
   footer = "Mutopia-2009/05/31-1643"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \score {
@@ -44,7 +44,7 @@
           \set Staff.instrumentName = "Oboe"
           \set Staff.shortInstrumentName = "Oboe"
 
-          \partcombine \oboeOne \oboeTwo
+          \partCombine \oboeOne \oboeTwo
         >>
       }
 
@@ -54,7 +54,7 @@
           \set Staff.instrumentName = "Bassoon"
           \set Staff.shortInstrumentName = "Bass."
 
-          \partcombine \bassoonOne \bassoonTwo
+          \partCombine \bassoonOne \bassoonTwo
         >>
       }
 
@@ -80,7 +80,7 @@
           \set Staff.instrumentName = "2nd & 3rd Bb Clarinet"
           \set Staff.shortInstrumentName = "Clar. 2&3"
 
-          \partcombine \clarinetInBbTwo \clarinetInBbThree
+          \partCombine \clarinetInBbTwo \clarinetInBbThree
         >>
       }
 
