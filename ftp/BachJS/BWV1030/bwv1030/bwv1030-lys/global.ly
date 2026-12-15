@@ -1,7 +1,7 @@
 globalA = {
   \key h \minor
   \time 4/4
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 }
 
 globalB = {
