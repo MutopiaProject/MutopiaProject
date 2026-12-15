@@ -17,7 +17,7 @@
         Louis le Grand le XXV. fevrier 1688.
       }
       Recueilli par Philidor Laisné en 1690.
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF39618321"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF39618321"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
     \hspace #1
@@ -29,7 +29,7 @@
         le XXVIII. février
       }
       Collège de Louis-le-Grand (Paris).
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF33336938"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF33336938"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
   }
@@ -56,7 +56,7 @@
   \pageBreak
 
 %%% Table of contents
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Prologue
@@ -65,7 +65,7 @@
   \includeScore "AAAouverture"
 
   \actn "Prologue"
-  \markuplines {
+  \markuplist {
     \paragraph {
       Il est rapporté dans la Sainte Écriture, que Saül, voyant que le
       Ciel ne lui répondait point touchant le succès de la bataille qui se
@@ -119,7 +119,7 @@
 \bookpart {
   \resetHeaders
 
-  \markuplines {
+  \markuplist {
     \act "DAVID ET JONATAS"
     \scene "TRAGÉDIE"
     \paragraph {
@@ -155,7 +155,7 @@
 %%% Acte Premier
 \bookpart {
   \act "Acte Premier"
-  \markuplines \paragraph {
+  \markuplist \paragraph {
     David ayant vaincu les Amalécites est rappelé dans le camp des
     Philistins, d'où il avait été renvoyé par la jalousie des chefs de
     l'armée. Une troupe de guerriers, de captifs et de pasteurs qu'il a
@@ -221,7 +221,7 @@
 %%% Acte Second
 \bookpart {
   \act "Acte Second"
-  \markuplines \paragraph {
+  \markuplist \paragraph {
     Le premier soin de David et de Jonathas est de demander à se voir
     durant la trève. Joadab jaloux de la gloire de David, et espérant de
     le faire périr plus aisément dans une bataille, s'efforce de lui
@@ -266,7 +266,7 @@
 %%% Acte Troisième
 \bookpart {
   \act "Acte Troisième"
-  \markuplines \paragraph {
+  \markuplist \paragraph {
     Saül souçonnant tout de David et cherchant toujours l'occasion de
     le perdre, ajoute aisément foi à l'accusation de Joadab. Il
     demande pour dondition de la paix qu'on lui livre David. Achis sûr
@@ -307,7 +307,7 @@
 %%% Acte Quatrième
 \bookpart {
   \act "Acte Quatrième"
-  \markuplines \paragraph {
+  \markuplist \paragraph {
     Saül, d'autant plus animé contre David, qu'il le voit plus soutenu
     par le roi des Philistins, et prenant de là même de nouveaux
     soupçons, se déclare enfin pour la bataille. Achis y est fortement
@@ -356,7 +356,7 @@
 %%% Acte Cinquième
 \bookpart {
   \act "Acte Cinquième"
-  \markuplines \paragraph {
+  \markuplist \paragraph {
 
     La bataille se donne, et Saül la perd. Jonathas blessé à mort est
     rencontré par "Saül ;" quel désespoir pour ce prince et ce père
