@@ -1,11 +1,11 @@
 showBrackets = {
-  \override TupletBracket #'bracket-visibility = ##t
+  \override TupletBracket.bracket-visibility = ##t
 }
 
 hideBrackets = {
-  \override TupletBracket #'bracket-visibility = ##f
+  \override TupletBracket.bracket-visibility = ##f
 }
 
 showTripletNumber = {
-  \set tupletNumberFormatFunction = #denominator-tuplet-formatter
+  \override TupletNumber.text = #tuplet-number::calc-denominator-text
 }

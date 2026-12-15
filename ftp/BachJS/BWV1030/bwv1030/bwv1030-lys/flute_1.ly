@@ -31,9 +31,9 @@ fluteA =  \relative h' {
   %% Takt 20 =============================================
   h,8 g'16 fis e d cis h h4 r8 fis'
   d'32 cis h16 \appoggiatura h8 cis8~ cis16 h32  cis d cis h ais h ais g16^\markup \fontsize #-6 { \sharp? } fis8~ fis16 gis32 ais h16 cis
-  d32  cis h16 \appoggiatura h8 cis8~ cis16 h32( cis d cis h ais) h8 h, \times 2/3 { r16 h[ cis] d e fis }
-  g16 h, a fis' g, e' gis, d' d32 cis h16 \appoggiatura h16 cis8~ \times 2/3 { cis16[ a h] cis d e }
-  fis16 a, g e' fis, d' a c c32 h ais16 \appoggiatura ais8 h8~ \times 2/3 {
+  d32  cis h16 \appoggiatura h8 cis8~ cis16 h32( cis d cis h ais) h8 h, \tuplet 3/2 { r16 h[ cis] d e fis }
+  g16 h, a fis' g, e' gis, d' d32 cis h16 \appoggiatura h16 cis8~ \tuplet 3/2 { cis16[ a h] cis d e }
+  fis16 a, g e' fis, d' a c c32 h ais16 \appoggiatura ais8 h8~ \tuplet 3/2 {
     h16 g a h cis d
     %% Takt 25 ---------------------------------------------
     e16 g fis e d cis h ais h cis d e fis d e fis gis ais h fis gis ais h cis
@@ -55,17 +55,17 @@ fluteA =  \relative h' {
   a16 fis' h, eis fis cis gis' h, a fis' h, eis fis cis gis' h,
   a16 fis' h, gis' a, fis' gis, eis' \appoggiatura eis8 fis4~ fis16 e dis cis
   %% Takt 40 =============================================
-  dis8 dis dis d d h'~ \times 2/3 { \showTripletNumber h16[ a gis] fis e d }
-  cis8 cis cis c c a'~ \times 2/3 {
+  dis8 dis dis d d h'~ \tuplet 3/2 { \showTripletNumber h16[ a gis] fis e d }
+  cis8 cis cis c c a'~ \tuplet 3/2 {
     a16[ g fis] e d c!
     h16[ ais h] cis[ h ais]
   } h8 h' ais a gis g
   fis8 a, gis e'~ e16 d32 cis d16 e e8.\trill d32 e
   fis4 r8 fis eis16 gis d8~ d16 cis h'32 a gis16
   %% Takt 45 ---------------------------------------------
-  gis16( a) r8 r4 r8 d,~ \times 2/3 { \showTripletNumber d16[ cis e } b8~]
+  gis16( a) r8 r4 r8 d,~ \tuplet 3/2 { \showTripletNumber d16[ cis e } b8~]
   b16 a g'32 fis e16 e fis h8 ais16 cis g8~ g16 fis e'32( d cis16)
-  cis16( d) r8 r4 r8 g,~ \times 2/3 { g16[ fis a } es8~]
+  cis16( d) r8 r4 r8 g,~ \tuplet 3/2 { g16[ fis a } es8~]
   es16 d c'32 h a16 a( h) r8 r2
   %%\neueSeite
   r4 r8 fis, g  ais h d
@@ -78,10 +78,10 @@ fluteA =  \relative h' {
   %% Takt 55 ---------------------------------------------
   fis8 fis, r fis' d'8 d d d
   d32 cis h16 \appoggiatura h8 cis4 e,8 c'8 c c c
-  %%c32 h ais16 h4 \new Voice { \stemUp h,8~ \times 2/3 { h16[ a gis } \stemDown fis'16 eis] } fis gis32 a gis16 h,
-  c32 h ais16 h4 \stemUp h,8~ \times 2/3 { h16[ a gis } \stemDown fis'16 eis] \stemNeutral fis gis32 a gis16 h,
+  %%c32 h ais16 h4 \new Voice { \stemUp h,8~ \tuplet 3/2 { h16[ a gis } \stemDown fis'16 eis] } fis gis32 a gis16 h,
+  c32 h ais16 h4 \stemUp h,8~ \tuplet 3/2 { h16[ a gis } \stemDown fis'16 eis] \stemNeutral fis gis32 a gis16 h,
   a16 gis32 fis gis16 fis' eis8. fis16 fis4 r8 gis
-  \times 2/3 {
+  \tuplet 3/2 {
     a16 cis h a fis gis a cis h a fis gis a  c h a g fis e dis e fis g a
     %% Takt 60 =============================================
     g16 h a g e fis g h a g e fis g h a g fis e d cis d e fis g
@@ -89,7 +89,7 @@ fluteA =  \relative h' {
     d16 h cis d e fis g e fis g a h c d c h a g fis e d c h a
   }
   h16 g' c, fis g d a' c, h g' c, fis g d a' c,
-  h16 g' c, a' h, g' a, fis' g8 [d~] \times 2/3 { \showTripletNumber d16[ d' c] h[ a g] }
+  h16 g' c, a' h, g' a, fis' g8 [d~] \tuplet 3/2 { \showTripletNumber d16[ d' c] h[ a g] }
   %% Takt 65 ---------------------------------------------
   fis8 a d a r d, f h
   r8 g c g r c, e a
@@ -98,16 +98,16 @@ fluteA =  \relative h' {
   h'8 h4 a32 h c16 h8 h4 a32 h c16
   %% Takt 70 =============================================
   h8 c h a g fis16 g e8 r
-  \times 2/3 { \showTripletNumber r16 c[ d] e[ fis g] } a,8 a'~ \times 2/3 { a16[ fis g] a[ h c] } d,8 d'~
-  \times 2/3 { d16[ h, c] d[ e fis] } g,8 g'~ \times 2/3 { g16[ e fis] g[ a h] } c,8 c'~
-  \times 2/3 { c16 a, h c d e fis, dis' e fis g a h, fis' g a h c dis,! h cis dis e fis }
+  \tuplet 3/2 { \showTripletNumber r16 c[ d] e[ fis g] } a,8 a'~ \tuplet 3/2 { a16[ fis g] a[ h c] } d,8 d'~
+  \tuplet 3/2 { d16[ h, c] d[ e fis] } g,8 g'~ \tuplet 3/2 { g16[ e fis] g[ a h] } c,8 c'~
+  \tuplet 3/2 { c16 a, h c d e fis, dis' e fis g a h, fis' g a h c dis,! h cis dis e fis }
   g32 fis e16 fis8~ fis16 e32 fis g fis e dis e dis cis16 h8~ h16 cis32 dis e16 fis
   %% Takt 75 ---------------------------------------------
   g32 fis e16 fis8~ fis16 e32 fis g fis e dis e8  a( g) c
   ais8( h) r4 r8 h, a d
   h8( c) r4 r8 e( d) g
   e8 f dis( e) ais( h) e,( d)
-  h'2\trill \times 2/3 { \showTripletNumber ais16 cis h ais gis fis e g fis e d cis }
+  h'2\trill \tuplet 3/2 { \showTripletNumber ais16 cis h ais gis fis e g fis e d cis }
   %% Takt 80 =============================================
   d16 h' e, ais h fis cis' e, d h' e, ais h fis cis' e,
   d16 h' e, cis' d, h' cis, ais' h fis e fis d8 r
@@ -118,14 +118,14 @@ fluteA =  \relative h' {
   fis'8 fis4 e32( fis g16) fis8 fis4 e32( fis g16)
   fis8 g fis e d\trill cis16 d h4~
   h8 e~ e16 d cis h cis8 cis cis c
-  c8 a'~ \times 2/3 { \showTripletNumber a16[ g fis] e d c } h8 h h h
-  h8 g'~ \times 2/3 { g16[ fis e] d[ c h] a[ gis a] h[ a gis] } a8 a'
+  c8 a'~ \tuplet 3/2 { \showTripletNumber a16[ g fis] e d c } h8 h h h
+  h8 g'~ \tuplet 3/2 { g16[ fis e] d[ c h] a[ gis a] h[ a gis] } a8 a'
   %% Takt 90 =============================================
   gis8 g fis f e g, fis e'~
   e16 d32 cis d16 e e8.\trill d32 e fis8 h ais16 cis g8~
-  g16 fis e'32 d cis16 cis( d) g,8~ \times 2/3 { \showTripletNumber g16[ fis a } es8~] es16 d c'32 h a16
+  g16 fis e'32 d cis16 cis( d) g,8~ \tuplet 3/2 { \showTripletNumber g16[ fis a } es8~] es16 d c'32 h a16
   a16( h) r8 r4 r8 e, dis16 fis c8~
-  c16 h a'32 g fis16 fis g c,8~ \times 2/3 { c16[ h d } as8~] as16 g f'32 e d16
+  c16 h a'32 g fis16 fis g c,8~ \tuplet 3/2 { c16[ h d } as8~] as16 g f'32 e d16
   %% Takt 95 ---------------------------------------------
   d16( e) r8 r8 e f( gis a) c
   dis8 g fis a, g fis16 e g fis e dis
@@ -135,22 +135,22 @@ fluteA =  \relative h' {
   %% Takt 100 ============================================
   d'32 cis h16 cis8~ cis16 h32 cis d cis h ais h ais gis16 fis8~ fis16 gis32 ais h16 cis
   d32  cis h16 cis8~ cis16 h32 cis d cis h ais h8 h, r fis'8
-  \times 2/3 { d16 h cis d e fis g a h a g fis e cis d e fis gis ais h cis h ais gis }
+  \tuplet 3/2 { d16 h cis d e fis g a h a g fis e cis d e fis gis ais h cis h ais gis }
   fis8 h r d a g' r e
   a,8 fis' r d g, e' r cis
   %% Takt 105 --------------------------------------------
-  \times 2/3 { \showTripletNumber fis,16 d' cis h a g fis e dis e fis g a c h a g fis e dis! cis dis e fis }
-  g,8[ g'~] \times 2/3 { \showTripletNumber g16 e fis g a h } cis8[ cis,~] \times 2/3 { cis16 a h cis d e }
-  fis,8[ fis'~] \times 2/3 { \showTripletNumber fis16 d e fis gis ais } h8[ h,~] \times 2/3 {
+  \tuplet 3/2 { \showTripletNumber fis,16 d' cis h a g fis e dis e fis g a c h a g fis e dis! cis dis e fis }
+  g,8[ g'~] \tuplet 3/2 { \showTripletNumber g16 e fis g a h } cis8[ cis,~] \tuplet 3/2 { cis16 a h cis d e }
+  fis,8[ fis'~] \tuplet 3/2 { \showTripletNumber fis16 d e fis gis ais } h8[ h,~] \tuplet 3/2 {
     h16 g a h cis d
     e,16 cis' d e fis g g fis gis ais h cis cis cis, d e fis g g fis gis ais! h cis
   }
-  d8[ d d d] \times 2/3 { \showTripletNumber d16 c h c h a g fis e dis e g }
+  d8[ d d d] \tuplet 3/2 { \showTripletNumber d16 c h c h a g fis e dis e g }
   %% Takt 110 ============================================
   c8 c c c c32 h ais16 \appoggiatura ais8 h4 d,8~
   d16 cis cis c c( h) h( ais) ais( g') g( fis) fis( ais) ais( h)
   h8. cis16 ais8. h16 h2~
-  \times 2/3 { h16[ ais gis] ais[ gis fis] } g8 c ais!( h) r4
+  \tuplet 3/2 { h16[ ais gis] ais[ gis fis] } g8 c ais!( h) r4
   r8 d cis fis dis( e) r4
   %% Takt 115 --------------------------------------------
   r8 g, fis h ais( h) e,( fis)

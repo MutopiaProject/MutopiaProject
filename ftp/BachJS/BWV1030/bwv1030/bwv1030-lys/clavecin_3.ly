@@ -140,7 +140,7 @@ topC = \relative fis' {
     %% Takt 115 -------------------------------------------------
     a8 cis'16 cis, fis eis <<
       \new Voice {
-        \override Staff.NoteCollision #'merge-differently-dotted = ##t
+        \override Staff.NoteCollision.merge-differently-dotted = ##t
         \stemUp fis8. s8
       }
       \new Voice {
