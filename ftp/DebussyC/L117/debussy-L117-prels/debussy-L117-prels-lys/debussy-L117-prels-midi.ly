@@ -17,7 +17,6 @@
 }
 
 % --- Prelude 3
-\include "./L117-prel-3/L117-prel-3-lys/shapeII.ily"
 \include "./L117-prel-3/L117-prel-3-lys/debussy-L117-prel-3-mus.ily"
 \book {
   \bookOutputName "L117-prel-3"

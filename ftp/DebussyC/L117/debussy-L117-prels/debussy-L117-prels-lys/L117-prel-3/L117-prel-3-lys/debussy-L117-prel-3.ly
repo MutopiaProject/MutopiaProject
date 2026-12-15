@@ -1,9 +1,8 @@
-\version "2.18.2"
+\version "2.26.0"
 
 #(set-global-staff-size 18)
 
 %-------Definitions
-\include "shapeII.ily"
 \include "debussy-L117-prel-3-heads.ily"
 \include "debussy-L117-prel-3-mus.ily"
 
