@@ -34,10 +34,7 @@ voiceone =  \relative c' {
   a'8[ b cis16\mordent d] |					% bar 4
   cis8[\prall
   \grace {
-    \override Stem   #'stroke-style = #"grace"
-    \override Stem   #'stroke-style = #() b
-    \revert Stem #'stroke-style
-    \revert Stem #'stroke-style
+    b
   }
 
   a cis16 d] |						% bar 5
