@@ -1,5 +1,5 @@
 % -*- coding: utf-8 -*-
-\version "2.10.16"
+\version "2.26.0"
 \include "italiano.ly"
 %les ligatures de phrasé ont été remplacées par des souffles, ça allège la partition
 %titres sur une première page et musique sur deux pages par book
@@ -7,7 +7,7 @@
 
 al = {} te = {} ba = {} nu = {}
 %ligne suivante activée colore les voix et affiche les numéros de mesures
-%al =   { \override NoteHead #'color = #red \override Stem #'color = #red \override Fingering #'color = #red  \override TextScript #'color = #red }  te =   { \override NoteHead #'color = #green  \override Fingering #'color = #green  \override TextScript #'color = #green }   ba =  {\override NoteHead #'color = #blue  \override Fingering #'color = #blue  \override TextScript #'color = #blue }  nu = { \override Score.BarNumber  #'break-visibility = #end-of-line-invisible  \override Score.BarNumber #'X-offset = #2  \override Score.BarNumber #'font-shape = #'italic \override Score.BarNumber #'Y-offset = #-13    \override Score.BarNumber #'color = #magenta    }
+%al =   { \override NoteHead.color = #red \override Stem.color = #red \override Fingering.color = #red  \override TextScript.color = #red }  te =   { \override NoteHead.color = #green  \override Fingering.color = #green  \override TextScript.color = #green }   ba =  {\override NoteHead.color = #blue  \override Fingering.color = #blue  \override TextScript.color = #blue }  nu = { \override Score.BarNumber.break-visibility = #end-of-line-invisible  \override Score.BarNumber.X-offset = #2  \override Score.BarNumber.font-shape = #'italic \override Score.BarNumber.Y-offset = #-13    \override Score.BarNumber.color = #magenta    }
 
 \header{
   mutopiatitle = "Final de la sixième sonate"
@@ -22,12 +22,12 @@ al = {} te = {} ba = {} nu = {}
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2008-04"
 
-  title =  \markup\fontsize #3 \center-align{ " " " " " " " " " " " " "Final de la sixième sonate" }
-  composer = \markup\fontsize #3 \bold \center-align{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}
-  subtitle = \markup\fontsize #3 \center-align{ " " " "  " " "pour orgue à un clavier et pédale"}
+  title =  \markup\fontsize #3 \center-column{ " " " " " " " " " " " " "Final de la sixième sonate" }
+  composer = \markup\fontsize #3 \bold \center-column{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}
+  subtitle = \markup\fontsize #3 \center-column{ " " " "  " " "pour orgue à un clavier et pédale"}
 
   footer = "Mutopia-2008/04/21-1383"
-  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
   breakbefore = ##t
 }
 
@@ -36,7 +36,7 @@ al = {} te = {} ba = {} nu = {}
   %annotate-spacing = ##t
   top-margin = 2\mm
   head-separation = 0\mm
-  page-top-space = 0\mm
+  obsolete-page-top-space = 0\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   system-count = 6
   ragged-bottom=##f
   ragged-last-bottom=##f
@@ -50,25 +50,25 @@ al = {} te = {} ba = {} nu = {}
 global = {
   \key re \major
   \time 6/8
-  \override Staff.NoteCollision #'merge-differently-headed = ##t
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
-  \override Script #'avoid-slur = #'inside
-  \override Fingering #'font-size = #'-4
+  \override Staff.NoteCollision.merge-differently-headed = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
+  \override Script.avoid-slur = #'inside
+  \override Fingering.font-size = #'-4
 }
 
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
+ot = {\once \override TextScript.extra-offset = #'( 0 . 1 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
 
-e = { \once \override TextScript #'font-name = #"Emmentaler"}
+e = { \once \override TextScript.font-name = #"Emmentaler"}
 
 
-fu = \override Fingering #'direction = #UP
-fd = \override Fingering #'direction = #DOWN
+fu = \override Fingering.direction = #UP
+fd = \override Fingering.direction = #DOWN
 
 hu = {
   \stemUp
@@ -253,7 +253,7 @@ tenor = \relative do' {
   \hu
   \fd
   \otm
-  la8  ^\markup { \musicglyph #"p" \italic { \null\null\null\null "(legato e dolce)" } } ~
+  la8  ^\markup { \musicglyph "p" \italic { \null\null\null\null "(legato e dolce)" } } ~
   |%1
   la4. s8 \of dod-1 si
   |%2tenor
@@ -490,19 +490,19 @@ pieds =    \relative do {
     \new PianoStaff {
       <<
         \context Staff = dessus <<
-          \new Voice  \set Staff.midiInstrument = "oboe" \soprano
-          \new Voice  \set Staff.midiInstrument = "church organ" \alto
+          \new Voice  { \set Staff.midiInstrument = "oboe" } \soprano
+          \new Voice  { \set Staff.midiInstrument = "church organ" } \alto
         >>
         \context Staff = gauche <<
-          \new Voice \set Staff.midiInstrument = "church organ" \tenor
-          \new Voice \set Staff.midiInstrument = "church organ" \basse
+          \new Voice { \set Staff.midiInstrument = "church organ" } \tenor
+          \new Voice { \set Staff.midiInstrument = "church organ" } \basse
         >>
       >>
     }
     \context Staff = pedal <<
-      \new Voice \set Staff.midiInstrument = "church organ" \pieds
-      \new Voice  \set Staff.midiInstrument = "clarinet" \transpose do' do \pieds
+      \new Voice { \set Staff.midiInstrument = "church organ" } \pieds
+      \new Voice  { \set Staff.midiInstrument = "clarinet" } \transpose do' do \pieds
     >>
   >>
-  \midi {  tempoWholesPerMinute = #(ly:make-moment 50 4) }
+  \midi {  tempoWholesPerMinute = #50/4 }
 }
