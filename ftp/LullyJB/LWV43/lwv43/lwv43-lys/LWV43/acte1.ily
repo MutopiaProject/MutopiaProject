@@ -177,7 +177,7 @@
     Monsieur Jourdain, deux laquais, Maître de musique,
     Maître à danser, violons, musique et danseurs.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Hé bien, messieurs ? Qu'est-ce ? Me ferez-vous voir

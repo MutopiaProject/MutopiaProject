@@ -1,6 +1,6 @@
 
 \header {
-  title = \markup \center-align { "Le Bourgeois" Gentilhomme }
+  title = \markup \center-column { "Le Bourgeois" Gentilhomme }
   %%subtitle = "Comédie Ballet"
 
   composer = "Jean Baptiste Lully"
@@ -17,7 +17,7 @@
       donné par le Roy a toutte sa Cour dans le chasteau de Chambord
       au mois d'octobre 1670. [Partition musicale et texte manuscrits] ;
       copié par Philidor l'aîné.
-      \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF38831370.htm"
+      \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF38831370.htm"
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF38831370.htm"
     }
     \hspace #1
@@ -26,7 +26,7 @@
       \italic {Le bourgeois gentilhomme} : comédie-balet [sic] faite à
       Chambort, pour le divertissement du Roy. Reproduction : Num. BNF
       de l'éd. de, Paris : P. Le Monnier, 1671.
-      \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37286296.htm"
+      \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37286296.htm"
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37286296.htm"
     }
   }
@@ -38,11 +38,11 @@
 
 \markup \fill-line {
   \null
-  \center-align {
+  \center-column {
     \null
-    \vspace #17
+    \combine \null \vspace #17
     \fontsize #6 \fill-line { \null ACTEURS. \null }
-    \vspace #3
+    \combine \null \vspace #3
     \fill-line {
       \null
       \override #'(linewidth . 50) \column {
@@ -68,7 +68,7 @@
       }
       \null
     }
-    \vspace #2
+    \combine \null \vspace #2
     \italic \fill-line {\null \line { La scène est à Paris. } \null }
   }
   \null

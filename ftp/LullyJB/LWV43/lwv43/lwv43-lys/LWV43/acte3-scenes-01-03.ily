@@ -5,7 +5,7 @@
   \scenePersonnages \justify {
     Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Suivez-moi, que j'aille un peu montrer mon habit
@@ -35,7 +35,7 @@
   \scenePersonnages \justify {
     Nicole, Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Nicole !
@@ -300,7 +300,7 @@
   \scenePersonnages \justify {
     Madame Jourdain, Monsieur Jourdain, Nicole, laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Madame Jourdain."
   \texte \justify {
     Ah, ah ! Voici une nouvelle histoire. Qu'est-ce que
