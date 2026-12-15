@@ -17,10 +17,10 @@
   maintainerEmail = "Felix.Braun@mail.McGill.ca"
   lastupdated = "2006-05-02"
   footer = "Mutopia-2006/05/08-758"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
-\version "2.7.40"
+\version "2.26.0"
 
 \include "deutsch.ly"                 % for correct parsing of note names
 
@@ -47,9 +47,9 @@ melody = \relative c' {
   <<
     {\voiceTwo \autoBeamOff fis8~ fis fis4 fis8~ fis fis( eis4)}\\
     {
-      \voiceOne a8 \appoggiatura h16 a8]^| a[^>
-      \appoggiatura h16 a8]^| a^>
-      \appoggiatura h16 a8^| a8^>[( gis16 a gis cis])
+      \voiceOne a8 \appoggiatura h16 a8]^! a[^>
+      \appoggiatura h16 a8]^! a^>
+      \appoggiatura h16 a8^! a8^>[( gis16 a gis cis])
     }
   >>
   %15
@@ -63,20 +63,20 @@ melody = \relative c' {
   <fis ais>16.\( cis32 cis'8~ cis16. cis,32 cis'8~|
   cis16. cis,32 cis'8 <<{gis16 h ais gis}{eis gis fis eis\)}>> |
   fis16.\( cis32 fis8~ fis16. cis32 fis8~ |
-  fis16. cis32 fis8~ fis16. cis32 fis8\) \bar ":|"|
+  fis16. cis32 fis8~ fis16. cis32 fis8\) \bar ":|."|
   %25
-  \appoggiatura a32 <g e>8-| <g e>4 <g e>8~ |
+  \appoggiatura a32 <g e>8-! <g e>4 <g e>8~ |
   <<{g16 a g a h a g}{e( fis e fis g fis e)}>> r |
-  \appoggiatura <e g> e'8-| <e, g>4
-  <<{g8~g[ a16( g)]}\\{e8~\voiceTwo e[ e]}>> \appoggiatura<e g>16 e'8-| <e,g>|
-  \appoggiatura<e g>16 <d fis>8-| <d fis>4 <d fis>8~|
+  \appoggiatura <e g> e'8-! <e, g>4
+  <<{g8~g[ a16( g)]}\\{e8~\voiceTwo e[ e]}>> \appoggiatura<e g>16 e'8-! <e,g>|
+  \appoggiatura<e g>16 <d fis>8-! <d fis>4 <d fis>8~|
   <<{fis16 g fis g a g fis}{d( e d e fis e d)}>> r |
   %31
-  \appoggiatura<d fis>16 d'8-| <d, fis>4
-  <<{fis8~fis[ g16( fis)]}\\{d8~d4}>> \appoggiatura<d fis>16 d'8-| <d, fis>|
-  \appoggiatura<d fis>16 <c e>8-| <c e>4 <c e>8~ |
+  \appoggiatura<d fis>16 d'8-! <d, fis>4
+  <<{fis8~fis[ g16( fis)]}\\{d8~d4}>> \appoggiatura<d fis>16 d'8-! <d, fis>|
+  \appoggiatura<d fis>16 <c e>8-! <c e>4 <c e>8~ |
   <c e>16( fis e a c h a) r |
-  \appoggiatura<d, fis>16 <c e>8-| <c e>4
+  \appoggiatura<d, fis>16 <c e>8-! <c e>4
   <<{e8~e[ fis16 e] a[ g g fis]}\\{c8~c4 <c d>8[ <c d>]}>> |
   %37
   <h d g>8 <h' d>4 <h d>8~|
@@ -89,13 +89,13 @@ melody = \relative c' {
   \appoggiatura c h16.( a32) \appoggiatura h32 a16.( g32) |
   g8 <g e>4->
   <<{g8(fis)fis~fis fis-.}\\{e8~e16(dis)dis(c)dis8 dis-.}>>|
-  e-| <e, g>-|
-  <g h>-| <h e>-| |
+  e-! <e, g>-!
+  <g h>-! <h e>-! |
   \appoggiatura e32 d16.( c32) \appoggiatura d c16.( h32)
   \appoggiatura c h16.( a32) \appoggiatura h32 a16.( g32) |
   %47
   g8 <e g>4->
-  <<{g8( fis) fis~fis fis-|}\\{e~e16 dis dis  c dis8 dis-|}>> |
+  <<{g8( fis) fis~fis fis-!}\\{e~e16 dis dis  c dis8 dis-!}>> |
   e16.-. h32( e8)~ e16.( h32 e8)~ |
   e16. h32 e8~ e16 h( e fis) |
   g16. h,32 <e g>8~ <e g>16. h32 <e g>8~|
@@ -112,8 +112,8 @@ melody = \relative c' {
     {
       \oneVoice <h d>16.[( g32 <h d>8]~ <h d>16.[ g32 <h d>8]~|
       <h d>16.[ g32 <h d>8]~ <h d>16. g32 \voiceOne d'8)(
-      \appoggiatura e16) d8]-| d[->( \appoggiatura e16) d8]-| d->(
-      \appoggiatura e16) d8-| d->( cis16 d cis fis)
+      \appoggiatura e16) d8]-! d[->( \appoggiatura e16) d8]-! d->(
+      \appoggiatura e16) d8-! d->( cis16 d cis fis)
     }\\
     {s2 s4. h,8~ h h4 h8~h h( ais4)}
   >>|
@@ -130,26 +130,26 @@ melody = \relative c' {
   h16.\( fis32 h8~ h16. fis32 h8~ |
   %72
   h16. fis32 h8~ h16. fis32 h8\)( |
-  \appoggiatura d32) c8-| c4-> c8(|
+  \appoggiatura d32) c8-! c4-> c8(|
   \appoggiatura d16) c16.\( h32 \appoggiatura c h16. a32
   \appoggiatura h a16. g32 \appoggiatura a g16. fis32\)( |
-  g8-| g4-> g8( |
+  g8-! g4-> g8( |
   \appoggiatura a32 g16.\( fis32 \appoggiatura g fis16. e32
   \appoggiatura fis e16. d32 \appoggiatura e d16. cis32\) |
   %77
-  cis8-| cis4-> cis8~ |
-  cis cis16 dis \grace {cis32[( dis]} \times 8/7 {e)( dis cis h dis cis h)} |
-  h8-| h4 h8~ |
+  cis8-! cis4-> cis8~ |
+  cis cis16 dis \grace {cis32[( dis]} \tuplet 7/8 {e)( dis cis h dis cis h)} |
+  h8-! h4 h8~ |
   h h'4 h8( |
-  \appoggiatura d16) c8-| c4-> c8( |
+  \appoggiatura d16) c8-! c4-> c8( |
   \appoggiatura d16) c16.\( h32 \appoggiatura c h16. a32
   \appoggiatura h a16. g32 \appoggiatura a g16. fis32\)( |
-  g8-| g4-> g8( |
+  g8-! g4-> g8( |
   \appoggiatura a32) g16.\( fis32 \appoggiatura g fis16. e32
   \appoggiatura fis e16. d32 \appoggiatura e d16. cis32\) |
-  cis8-| cis4-> cis8~ |
-  cis cis16 dis \grace {cis32[( dis]} \times 8/7 {e)( dis cis h dis cis h)} |
-  h8-| h4 h8~ |
+  cis8-! cis4-> cis8~ |
+  cis cis16 dis \grace {cis32[( dis]} \tuplet 7/8 {e)( dis cis h dis cis h)} |
+  h8-! h4 h8~ |
   h h4 <h dis fis>8^dolce |
   <h cis gis'> <h cis gis'>4 <h cis gis'>8~ |
   <h cis gis'> <h cis gis'> <<{gis'16( fis) fis( e)}\\{<ais, cis>8 <ais cis>}>> |
@@ -191,9 +191,9 @@ accompaniment = \relative c {
   cis-. < fis a-. > cis-. < gis' h-. > |
   %15
   fis, <cis' fis a> fis, <cis' fis a> |
-  fis, <cis' fis a> fis,-| <d' gis h> |
+  fis, <cis' fis a> fis,-! <d' gis h> |
   fis, <cis' fis a> fis, <cis' fis a> |
-  fis, <cis' fis a> fis,-| <d' gis h> |
+  fis, <cis' fis a> fis,-! <d' gis h> |
   %19
   fis, <cis' fis ais> fis, <cis' fis ais> |
   fis, <cis' fis ais> cis, <cis' gis' h> |
@@ -250,9 +250,9 @@ accompaniment = \relative c {
   %62
   fis-. <h d-.> fis-. <cis' e-.>|
   h, <fis' h d> h, <fis' h d>|
-  h, <fis' h d> h,-| <g'cis e>|
+  h, <fis' h d> h,-! <g'cis e>|
   h, <fis' h d> h, <fis' h d>|
-  h, <fis' h d> h,-| <g'cis e>|
+  h, <fis' h d> h,-! <g'cis e>|
   %67
   h, <fis' h dis> h, <fis' h dis>|
   h, <fis' h dis> fis, <fis' cis' e>|
@@ -302,24 +302,24 @@ accompaniment = \relative c {
 ffz = #(make-dynamic-script "ffz")
 
 dynamics = {
-  s2\pp | s2 | \setTextCresc s2-\< | s2 | s2\f | s2*4 |
-  s4 \setTextDecresc s\> | s4\p s16. \setTextDecresc s32\> s8 | s2 | s2\pp| s2
+  s2\pp | s2 | \crescTextCresc s2-\< | s2 | s2\f | s2*4 |
+  s4 \dimTextDecresc s\> | s4\p s16. \dimTextDecresc s32\> s8 | s2 | s2\pp| s2
   s16. s32\mf s4. | s4 s4\ffz | s4\mf s4 | s4 s4\ffz |
   s4\pp s4 | s2*3 | s2\pp | s2 | % :|
   s2\f | s2 | s2\fz | s2 | s2\fz | s2 | s2\fz | s2 | s2\fz | s2 | s2\fz |
   s2 | s2\pp | s2*7 | s2\ff | s2*3 | s2\p | s2 |
-  \setTextCresc s2\< | s2 | s2\f | s2*4 | s4 \setTextDecresc s4\> |
-  s4\p s16. \setTextDecresc s32\> s8 | s2 | s2\pp |
+  \crescTextCresc s2\< | s2 | s2\f | s2*4 | s4 \dimTextDecresc s4\> |
+  s4\p s16. \dimTextDecresc s32\> s8 | s2 | s2\pp |
   s2 | s2\mf | s4 s4\ffz | s2\mf | s4 s4\ffz |
   % 67
-  s2\pp | s2*3 | s4 \setTextCresc s4\< | s2 | s2\f | s2*3 |
-  s2\ff | s2 | s8 \setTextDecresc s4.\> | s2 | s2\pp | s2*14 |
-  s8 \setTextDim s4.\> | s2*6 | s2\!
+  s2\pp | s2*3 | s4 \crescTextCresc s4\< | s2 | s2\f | s2*3 |
+  s2\ff | s2 | s8 \dimTextDecresc s4.\> | s2 | s2\pp | s2*14 |
+  s8 \dimTextDim s4.\> | s2*6 | s2\!
 }
 
 \score {
   \new PianoStaff <<
-    #(set-accidental-style 'piano)
+    \accidentalStyle piano
     \new Staff = "right" {
       <<
         \global \clef violin
@@ -327,7 +327,7 @@ dynamics = {
       >>
     }
     \new Dynamics = "dynamics" {
-      \override DynamicTextSpanner #'dash-period = #-1.0
+      \override DynamicTextSpanner.style = #'none
       \dynamics
     }
     \new Staff = "left" {
@@ -339,26 +339,7 @@ dynamics = {
   >>
 
   \layout{
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-
-      \override TextScript #'font-size = #2
-      \override TextScript #'font-shape = #'italic
-      \override DynamicTextSpanner #'extra-offset = #'(0 . 2.5)
-      \override DynamicText #'extra-offset = #'(0 . 2.5)
-      \override Hairpin #'extra-offset = #'(0 . 2.5)
-      \consists "Skip_event_swallow_translator"
-
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -370,7 +351,10 @@ dynamics = {
     \new Staff = "left" << \global \melody >>
     \new Staff = "right" << \global \accompaniment >>
   >>
+
   \midi {
     \tempo 4 = 76
   }
+
+
 }
