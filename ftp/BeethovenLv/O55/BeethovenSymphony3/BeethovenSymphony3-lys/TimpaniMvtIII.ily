@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -29,7 +29,7 @@ timpaniMvtIII = \relative c
     ees4\p r r |
     ees r r |
     R2.*2 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes4\< r r |
     bes r r |
@@ -104,5 +104,5 @@ timpaniMvtIII = \relative c
   ees4\ff r r |
   bes\ff r r |
   ees\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

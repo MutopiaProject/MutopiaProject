@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -69,7 +69,7 @@ clarinetTwoMvtIV = \relative c''
   }
   r8 |
   R2*4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   a4-.(\< bes-.) |
   f8( a4\sf c8)( |
@@ -135,12 +135,12 @@ clarinetTwoMvtIV = \relative c''
   %B
   e4\p r |
   R2*23 |
-  r4 \times 2/3 {a8\sf a a} |
-  r4 \times 2/3 {fis8\sf fis fis} |
-  r4 \times 2/3 {a8\sf a a} |
-  r4 \times 2/3 {fis8 fis fis} |
-  r4 \times 2/3 {b8 b b} |
-  r4 \times 2/3 {cis8 cis cis} |
+  r4 \tuplet 3/2 {a8\sf a a} |
+  r4 \tuplet 3/2 {fis8\sf fis fis} |
+  r4 \tuplet 3/2 {a8\sf a a} |
+  r4 \tuplet 3/2 {fis8 fis fis} |
+  r4 \tuplet 3/2 {b8 b b} |
+  r4 \tuplet 3/2 {cis8 cis cis} |
   b8 r a r |
   gis r r4 |
   gis2\ff |
@@ -242,12 +242,12 @@ clarinetTwoMvtIV = \relative c''
   R2*6 |
   f,4(\p\< e8.\> g16) |
   f8\! r r4 |
-  \repeat unfold 8 {\times 2/3 {bes,16 c e} \times 2/3 {g e c}} |
+  \repeat unfold 8 {\tuplet 3/2 {bes,16 c e} \tuplet 3/2 {g e c}} |
   \crescTextCresc
-  << {s1*0\<} {\repeat unfold 2 {\times 2/3 {a16 c f} \times 2/3 {a f c}}} >> |
-  \repeat unfold 2 {\times 2/3 {bes16 d g} \times 2/3 {bes g d}} |
+  << {s1*0\<} {\repeat unfold 2 {\tuplet 3/2 {a16 c f} \tuplet 3/2 {a f c}}} >> |
+  \repeat unfold 2 {\tuplet 3/2 {bes16 d g} \tuplet 3/2 {bes g d}} |
   \crescHairpin
-  \times 2/3 {a\p\< c f} \times 2/3 {a f c} \times 2/3 {bes\> c e} \times 2/3 {g e bes} |
+  \tuplet 3/2 {a\p\< c f} \tuplet 3/2 {a f c} \tuplet 3/2 {bes\> c e} \tuplet 3/2 {g e bes} |
   \crescTextCresc
   a8\! r r f'\ff |
 
@@ -269,11 +269,11 @@ clarinetTwoMvtIV = \relative c''
   f,4(\sf a8. g16) |
 
   %G
-  << {s1*0\fp} {\repeat unfold 4 {\times 2/3 {a,16 c f} \times 2/3 {a f c}}} >> |
-  \times 2/3 {bes e g} \times 2/3 {bes g e} bes8 r |
+  << {s1*0\fp} {\repeat unfold 4 {\tuplet 3/2 {a,16 c f} \tuplet 3/2 {a f c}}} >> |
+  \tuplet 3/2 {bes e g} \tuplet 3/2 {bes g e} bes8 r |
   R2 |
-  << {s1*0\p} {\repeat unfold 4 {\times 2/3 {a16 c f} \times 2/3 {a f c}}} >> |
-  \times 2/3 {bes e g} \times 2/3 {bes g e} bes8 r |
+  << {s1*0\p} {\repeat unfold 4 {\tuplet 3/2 {a16 c f} \tuplet 3/2 {a f c}}} >> |
+  \tuplet 3/2 {bes e g} \tuplet 3/2 {bes g e} bes8 r |
   R2*5 |
   \crescTextCresc
   f'4-.\< f-. |
@@ -284,7 +284,7 @@ clarinetTwoMvtIV = \relative c''
   aes2 |
   aes4-.\f aes-. |
   aes2 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   gis4-.\semprePiuF gis-. |
   gis2 |
   a\ff |
@@ -318,7 +318,7 @@ clarinetTwoMvtIV = \relative c''
   a-. f-. a-. f-. a f c'\sf a |
   c a f\sf c f c a'\sf f |
   a f a\sf f a f a\sf f |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   f2\semprePiuF |
   f |
   f16 f g a bes c d e |

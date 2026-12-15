@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -14,7 +14,7 @@ bassoonTwoMvtII = \relative c
   << {s8\< s\>} c'4( >> b8)\! r |
   f4 r |
   b, r |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \dimTextDecresc
   bes8( d\> ees f) |
   ees8\p aes16. aes32 ees8 r |
@@ -79,7 +79,7 @@ bassoonTwoMvtII = \relative c
   g4 f |
   e( f16 a g f) |
   e8\f
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c'4\semprePiuF( e8) |
   f4. g,16.( f32) |
   e4.\ff e8-.\sf |

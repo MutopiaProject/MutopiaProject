@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -134,7 +134,7 @@ trumpetTwoMvtI = \relative c'
   g\ff |
   c4 r r |
   R2.*29 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   r4 r g8\< g |
   \repeat tremolo 6 g8 |
@@ -144,7 +144,7 @@ trumpetTwoMvtI = \relative c'
   c r r |
   r c c |
   c2 c4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2.\piuF |
   c |
   c~ |
@@ -214,9 +214,9 @@ trumpetTwoMvtI = \relative c'
   g-.\p g-. g-. |
   c-. r r |
   R2.*14 |
-  r4 r \times 2/3 {g8 g g} |
-  g4\< r \times 2/3 {\repeat tremolo 3 g8} |
-  \repeat unfold 7 {g4 r \times 2/3 {\repeat tremolo 3 g8} |}
+  r4 r \tuplet 3/2 {g8 g g} |
+  g4\< r \tuplet 3/2 {\repeat tremolo 3 g8} |
+  \repeat unfold 7 {g4 r \tuplet 3/2 {\repeat tremolo 3 g8} |}
   c2\f e4 |
   c2 g4 |
   c e g, |

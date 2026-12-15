@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -51,7 +51,7 @@ hornTwoMvtIII = \relative c'
     d' r r |
     d r r |
     e r r |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     e\< r r |
     c, r r |
@@ -219,5 +219,5 @@ hornTwoMvtIII = \relative c'
   c\ff r r |
   g\ff r r |
   c,\ff r r |
-  R2.^\fermataMarkup
+  R2.^\fermata
 }

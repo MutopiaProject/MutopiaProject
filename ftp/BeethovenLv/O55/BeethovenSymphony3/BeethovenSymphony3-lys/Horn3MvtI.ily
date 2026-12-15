@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -11,7 +11,7 @@ hornThreeMvtI = \relative c''
   \repeat volta 2
   {
     R2.*17 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r4 c\p\< d |
     d4\fp r r |
@@ -169,7 +169,7 @@ hornThreeMvtI = \relative c''
   c2 r4 |
   r c c |
   c2 c4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2.\piuF |
   c |
   c~ |
