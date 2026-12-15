@@ -1,11 +1,11 @@
-\version "2.18.2"
+\version "2.26.0"
 
 \score {
   \removeWithTag #'played
   \context PianoStaff \with {
     midiInstrument = "acoustic grand"
-    \override StaffGrouper #'staff-staff-spacing #'padding = #0.4
-    \override StaffGrouper #'staff-staff-spacing #'basic-distance = #16
+    \override StaffGrouper.staff-staff-spacing.padding = #0.4
+    \override StaffGrouper.staff-staff-spacing.basic-distance = #16
   } <<
     \new Staff = "upper" {
       \clef treble
@@ -15,7 +15,7 @@
       \new Voice="upperOne" { \upperOne }
     }
     \new Dynamics \with {
-      \override VerticalAxisGroup #'nonstaff-relatedstaff-spacing #'padding = #0.2
+      \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #0.2
     } { \midDynamics }
     \new Staff = "lower" {
       \clef treble
@@ -31,7 +31,7 @@
     }
     \context {
       \Score
-      \override SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/16)
+      \override SpacingSpanner.common-shortest-duration = \musicLength 16
     }
   }
 }

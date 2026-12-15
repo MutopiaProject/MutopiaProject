@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 
 #(set-global-staff-size 18)
 

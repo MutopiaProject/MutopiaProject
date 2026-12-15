@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 
 \include "nederlands.ly"
 
@@ -40,7 +40,7 @@ upperOne = \relative c' {
 
   \ottava #1 <des ees ges bes>8-.( <bes c ees ges>-. <ges bes des ees>-. <ees ges bes c>-.
   \ottava #0 <des ees ges bes>8-. <bes c ees ges>-. <ges bes des ees>-. <ees ges bes c>-. |
-  \override BreathingSign.text = \markup { \musicglyph #"scripts.caesura.straight" }
+  \override BreathingSign.text = \markup { \musicglyph "scripts.caesura.straight" }
   <des ees ges bes>8-. <bes c ees ges>-. \clef bass <ges bes des ees>-.
   <ees ges bes c>-.^\markup{"Cédez"} <des ees ges bes>2--) \breathe |
   \break
@@ -218,7 +218,7 @@ upperOne = \relative c' {
   \ottava #1 <bes' ges ees des>8-.( <ges ees c bes>-. <ees des bes ges>-. <c bes ges ees>-.
   \ottava #0 <bes ges ees des>8-. <ges ees c bes>-. <ees des bes ges>-. <c bes ges ees>-.) |
   \override TextSpanner.bound-details.left.text=\markup{\upright "Cédez "}
-  \override TextSpanner.bound-details.right.text=\markup{\concat { " " \raise #0.7 \musicglyph #"scripts.caesura.straight" } }
+  \override TextSpanner.bound-details.right.text=\markup{\concat { " " \raise #0.7 \musicglyph "scripts.caesura.straight" } }
   <bes ges ees des>8-.(\startTextSpan <ges ees c bes>-. \clef bass <ees des bes ges>-. <c bes ges ees>-.)\stopTextSpan
   \clef treble \tuplet 6/4 {
     \staffDown\stemUp bes16 \staffUp\stemDown ces(^\markup{"a tempo"} bes' ces bes ces,
@@ -230,7 +230,7 @@ upperOne = \relative c' {
   <<
     {
       \override TextSpanner.bound-details.left.text=\markup{\upright "Cédez "}
-      \override TextSpanner.bound-details.right.text=\markup{\concat { " " \raise #0.7 \musicglyph #"scripts.caesura.straight" } }
+      \override TextSpanner.bound-details.right.text=\markup{\concat { " " \raise #0.7 \musicglyph "scripts.caesura.straight" } }
       \stemDown <bes ges ees des>8-.(\startTextSpan <ges ees c bes>-. \clef bass <ees des bes ges>-. <c bes ges ees>-.)\stopTextSpan
       \clef treble \tuplet 6/4 {
         \omit TupletBracket
