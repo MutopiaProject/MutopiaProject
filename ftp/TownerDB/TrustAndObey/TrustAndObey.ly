@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \header {
   filename="TrustAndObey.ly"
   enteredby = "Peter Chubb"
@@ -20,12 +19,16 @@
   lastupdated = "2005-01-11"
 
   footer = "Mutopia-2005/01/18-96"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \line { "It has been typeset and placed in the public domain by" \concat { \fromproperty #'header:maintainer "." } }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 % $Id: TrustAndObey.ly,v 1.7 2005/01/11 10:03:22 peterc Exp $
 
-\version "2.4.0"
+\version "2.26.0"
 
 global= {
   \set Staff.midiInstrument = #"acoustic grand"
@@ -244,11 +247,11 @@ Accomp=\chordmode{
 }
 
 Words=	<<
-  \lyricsto sop \context Lyrics = vOne \verseOne
-  \lyricsto sop \context Lyrics = vTwo   \verseTwo
-  \lyricsto sop \context Lyrics = vThree { \verseThree  \Refrain }
-  \lyricsto sop \context Lyrics = vFour  \verseFour
-  \lyricsto sop \context Lyrics = vFive \verseFive
+  \context Lyrics = vOne \lyricsto sop \verseOne
+  \context Lyrics = vTwo   \lyricsto sop \verseTwo
+  \context Lyrics = vThree \lyricsto sop { \verseThree  \Refrain }
+  \context Lyrics = vFour  \lyricsto sop \verseFour
+  \context Lyrics = vFive \lyricsto sop \verseFive
 >>
 
 
@@ -273,11 +276,14 @@ Words=	<<
     textheight = 273.0\mm
     \context {
       \ChordNames
-      %		 \override ChordName #'word-space = #1
-      %		 \override ChordName #'style = #'american
+      %		 \override ChordName.word-space = #1
+      %		 \override ChordName.style = #'american
     }
   }
+
   \midi {
-    \tempo 4=120
+    \tempo 4 = 120
   }
+
+
 }
