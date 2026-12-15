@@ -16,9 +16,9 @@
   mutopiastyle = "Romantic"
 
   footer = "Mutopia-2013/02/21-598"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2013. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } } }
 }
-\version "2.16.1"
+\version "2.26.0"
 
 global = {
   \time 4/4
@@ -26,17 +26,17 @@ global = {
 }
 
 sopranoMelody = \relative c'' {
-  c4\p\< c c a\! d\> c8 bes8 a2\! f4\pp( g a ) c bes2 a a4 c\deprecatedcresc c f f e8 e\noBeam f2\f
+  c4\p\< c c a\! d\> c8 bes8 a2\! f4\pp( g a ) c bes2 a a4 c c\cresc f f e8 e\noBeam f2\f
   r1 f,4\p( g a ) c bes2 a \crescTextCresc d4\< ( e\! f2 ) (f4 e d2 c4 d) g,2
   a4\p (b c) e d2 \crescTextCresc fis,4\< g~\! g ( a bes) d c2 bes a4\f ( b cis ) e
-  d2 c\deprecateddim r4 d2\p d4 d b \crescTextCresc e\< d8\! c\noBeam b2 a4 ( b
+  d2 c r4\dim d2\p d4 d b \crescTextCresc e\< d8\! c\noBeam b2 a4 ( b
   c) e d2\f ( \dimTextDim c b )\> a1\p\!  r \crescTextCresc c4\< c\! c a
   d\sf c8 bes\noBeam a2 bes4\f ( c d ) f es2 d \dimTextDim c4\> ( d\! e g f2 e d ) c
   f,4\p ( g a ) c bes2 a d,4\pp ( e f ) a g1 f\fermata \bar "|."
 }
 
 altoMelody = \relative c' {
-  f4\p e\< f f\! f\> e8 e\! f2 c4\pp e f2 ( f4 ) (c) c2 f4 e\deprecatedcresc f\! f g g8 g\noBeam f2\f
+  f4\p e\< f f\! f\> e8 e\! f2 c4\pp e f2 ( f4 ) (c) c2 f4 e f\cresc\! f g g8 g\noBeam f2\f
   r2 f4\p ( e d ) bes c2 d r2 r1  g4\f g g e \dimTextDim a\> g8\! f\noBeam e2
   f2\p e \crescTextCresc fis4 (g d2\< g4\! f8[ es] ) d2 e4 (f) g (bes) r2 a4\f a \dimTextDim
   a f bes\> a8\! g\noBeam  fis4\p ( c' bes a gis2 \crescTextCresc a4\<) f\! e e \crescHairpin a\< g8 f\!\noBeam
@@ -178,7 +178,7 @@ bassTotal = <<
   line-width = #(* mm 160)
   indent = 8\mm
   interscoreline = 2.\mm
-  obsolete-between-system-space = 15\mm  system-system-spacing #'basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing #'basic-distance = #(/ obsolete-between-system-space staff-space)
+  obsolete-between-system-space = 15\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   ragged-bottom = ##t
 }
 % EOF
