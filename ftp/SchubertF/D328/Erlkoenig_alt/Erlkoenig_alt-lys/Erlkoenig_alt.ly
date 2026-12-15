@@ -266,7 +266,7 @@ pianoBasNoteMidi = {
 \score {
   \transpose sol mi {
     <<
-      \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \pageBreak \skip 1*3>>
+      \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \skip 1*3>>
       \new Lyrics \lyricsto "mel" \poeme
       \new PianoStaff <<
         \new Staff = "up" << \pianoHautNotePart >>
