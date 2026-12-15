@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 \header {
@@ -23,14 +23,14 @@
   lastupdated =	 "2006-06-27"
 
   footer = "Mutopia-2007/01/12-569"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 #(set-global-staff-size 17)
 
-tieHigh = \once \override Tie #'extra-offset = #'(0 . 2.0)
-tieLow = \once \override Tie #'extra-offset = #'(0 . -0.5)
-scriptHigh = \once \override Script #'padding = #2
+tieHigh = \once \override Tie.extra-offset = #'(0 . 2.0)
+tieLow = \once \override Tie.extra-offset = #'(0 . -0.5)
+scriptHigh = \once \override Script.padding = #2
 
 staffOne = \change Staff = one
 staffTwo = \change Staff = two
@@ -238,22 +238,17 @@ bass = \relative sol {
 #(define letter #f)
 
 \paper {
-  between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
-  #(if (equal? paper-width (* 8.5 in)) (define letter #t) (define system-count 19))
-  #(if (equal? paper-width (* 210 mm)) (define system-count 14))
+  obsolete-between-system-padding = 2\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 2\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 1\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
 }
 
 \score
 {
   \new PianoStaff \with {
-    \override VerticalAlignment #'forced-distance =
+    \override VerticalAlignment.forced-distance =
     #(cond (letter 11.5) (else 10.5))
   }
   <<
-    %#(set-accidental-style 'piano)
-    #(override-auto-beam-setting '(end * * * *) 1 4 'PianoStaff)
-    #(override-auto-beam-setting '(end * * * *) 1 2 'PianoStaff)
-    #(override-auto-beam-setting '(end * * * *) 3 4 'PianoStaff)
+    %\accidentalStyle piano
     \context Staff = "one" {
       \set Staff.extraNatural = ##t
       \time 4/4
@@ -269,6 +264,11 @@ bass = \relative sol {
       \bass
     }
   >>
-  \midi { \tempo 4 = 96 }
+
+  \midi {
+    \tempo 4 = 96
+  }
+
+
   \layout { }
 }
