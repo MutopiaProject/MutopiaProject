@@ -4,12 +4,12 @@
       \new Staff = "up" <<
         \global
         {
-          r4 r8 <sol' si'>-| <sol' si'>-| <la' do''>-| |
+          r4 r8 <sol' si'>-! <sol' si'>-! <la' do''>-! |
           <la' do''>4( <si' re''>16)_\mordent r <do'' mi''>8( <si' re''>16) r r8 |
           r < do'' mi'' >~ < do'' mi'' > < si' re'' > < si' re'' > < dod'' sol'' >|
           < dod'' sol'' >4( < re'' fad'' >16) r r8 \grace { sol''16[ la'' ]} si''4 |
           la'' sol'' -\prall fad''8 sol''32 fad'' mi'' fad'' |
-          fad''4 -\prall mi''8 la''-| la'' re'' |
+          fad''4 -\prall mi''8 la''-! la'' re'' |
           re''4 ( mi''8 )\mordent la'' la'' re'' |
           re''4 ( mi''8 )\mordent la'' la'' re'' |
           \appoggiatura { mi''16 [ fad'' ]} sol''4. mi''8 \appoggiatura mi'' fad''4 \mordent ~|

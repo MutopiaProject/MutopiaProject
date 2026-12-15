@@ -71,7 +71,7 @@
             }
           >> r re''4 | %%
           <sib re' sol'>2 <re' \couleB sol' sib'>4 |
-          \override Staff.NoteCollision #'merge-differently-dotted = ##t
+          \override Staff.NoteCollision.merge-differently-dotted = ##t
           \slurUp << <do' mi'>4. { <sol' sib'>4\suspension( <fad' la'>8) } >> r <sol sib \coule re' sol'>4 |
           << <la do' mib'>4. { sol'4\suspension( fad'8) } >> r \slurNeutral
           <<

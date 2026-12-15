@@ -16,7 +16,7 @@
               \grace fa' mib'4 -\prall
             }
           >>
-          \oneVoice \grace re'8 do'8. sol'16 \times 2/3 { sol'8 ( mib' sol' ) } \times 2/3 { mib' ( re' sol' )}|
+          \oneVoice \grace re'8 do'8. sol'16 \tuplet 3/2 { sol'8 ( mib' sol' ) } \tuplet 3/2 { mib' ( re' sol' )}|
           \grace sol' <do' mib' lab' \barreB do''>4. r16 do'' do''8*2/3( re'' ) sib'
           \appoggiatura { do''16 [ re'' ]} \voiceOne mib''8. mib''16 |
           mib''4 ( re''16 ) r8 re''16 re''8*2/3 mi'' do'' fa''8. fa''16 |

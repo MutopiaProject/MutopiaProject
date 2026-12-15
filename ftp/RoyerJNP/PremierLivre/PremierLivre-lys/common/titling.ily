@@ -101,45 +101,45 @@
 %%%
 
 #(define-public (add-page-break parser)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'line-break-permission 'force
-                          'page-break-permission 'force)))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'line-break-permission 'force
+                'page-break-permission 'force)))
 
 #(define-public (add-no-page-break parser)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'page-break-permission 'forbid)))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'page-break-permission 'forbid)))
 
 #(define-public (add-no-page-turn parser)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'page-turn-permission 'forbid)))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'page-turn-permission 'forbid)))
 
 #(define-public (add-page-turn parser)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'line-break-permission 'force
-                          'page-break-permission 'force
-                          'page-turn-permission 'force)))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'line-break-permission 'force
+                'page-break-permission 'force
+                'page-turn-permission 'force)))
 
 #(define-public (add-allow-page-turn parser)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'line-break-permission 'force
-                          'page-turn-permission 'allow)))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'line-break-permission 'force
+                'page-turn-permission 'allow)))
 
 #(define-public (add-toplevel-markup parser text)
-   (add-text parser text))
+   (add-text text))
 
 #(define-public (add-toc-item parser markup-symbol text)
-   (add-music parser
-              (add-toc-item! markup-symbol text)))
+   (add-music
+    (add-toc-item! markup-symbol text)))
 
 %%%
 %%% Rehearsal numbers
@@ -220,9 +220,9 @@
                                         default))))
 \paper {
   tocTitleMarkup = \markup \column {
-    \vspace #2
+    \combine \null \vspace #2
     \fontsize #6 \fill-line { \paper-prop #'tocTitle "TABLE OF CONTENTS" }
-    \vspace #2
+    \combine \null \vspace #2
   }
   tocPieceMarkup = \markup \fill-line {
     \line-width-ratio #(if (< (*staff-size*) 18) 0.7 0.8) \fill-line {
@@ -240,9 +240,9 @@
     \fill-line { \fromproperty #'toc:text }
   }
   tocActMarkup = \markup \large \italic \column {
-    \vspace #1
+    \combine \null \vspace #1
     \fontsize #2 \fill-line { \fromproperty #'toc:text }
-    \vspace #1
+    \combine \null \vspace #1
   }
 }
 
@@ -252,23 +252,23 @@
 
 %%% Pieces
 pieceToc =
-#(define-music-function (parser location title) (markup?)
+#(define-music-function (title) (markup?)
    (let ((rehearsal (rehearsal-number)))
-     (add-toc-item parser 'tocPieceMarkup
+     (add-toc-item (*parser*) 'tocPieceMarkup
                    (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                        (markup #:rehearsal-number-toc rehearsal title)
                        title))
      (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
          (begin
-          (add-toplevel-markup parser
+          (add-toplevel-markup (*parser*)
                                (markup #:rehearsal-number rehearsal
                                        #:hspace 1
                                        #:huge title))
-          (add-no-page-break parser)))
+          (add-no-page-break (*parser*))))
      (make-music 'Music 'void #t)))
 
 inMusicPieceToc =
-#(define-music-function (parser location title) (markup?)
+#(define-music-function (title) (markup?)
    (let ((rehearsal (rehearsal-number)))
      (add-toc-item! 'tocPieceMarkup
                     (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
@@ -276,75 +276,75 @@ inMusicPieceToc =
                         title))))
 
 pieceTocTitle =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (let ((rehearsal (rehearsal-number)))
-     (add-toc-item parser 'tocPieceMarkup
+     (add-toc-item (*parser*) 'tocPieceMarkup
                    (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                        (markup #:rehearsal-number-toc rehearsal title)
                        title))
-     (add-toplevel-markup parser
+     (add-toplevel-markup (*parser*)
                           (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                               (markup #:rehearsal-number rehearsal
                                       #:hspace 1
                                       #:huge (string-upper-case title))
                               (markup #:title (string-upper-case title))))
-     (add-no-page-break parser)
+     (add-no-page-break (*parser*))
      (make-music 'Music 'void #t)))
 
 pieceTitle =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (let ((rehearsal (rehearsal-number)))
-     (add-toplevel-markup parser
+     (add-toplevel-markup (*parser*)
                           (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                               (markup #:rehearsal-number rehearsal
                                       #:hspace 1
                                       #:huge (string-upper-case title))
                               (markup #:title (string-upper-case title))))
-     (add-no-page-break parser)
+     (add-no-page-break (*parser*))
      (make-music 'Music 'void #t)))
 
 pieceSimpleTitle =
-#(define-music-function (parser location title) (string?)
-   (add-toplevel-markup parser
+#(define-music-function (title) (string?)
+   (add-toplevel-markup (*parser*)
                         (markup #:title (string-upper-case title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 pieceSTitle =
-#(define-music-function (parser location title) (markup?)
+#(define-music-function (title) (markup?)
    (let ((rehearsal (rehearsal-number)))
-     (add-toplevel-markup parser
+     (add-toplevel-markup (*parser*)
                           (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                               (markup #:rehearsal-number rehearsal
                                       #:hspace 1
                                       #:huge title)
                               (markup #:small-title title)))
-     (add-no-page-break parser)
+     (add-no-page-break (*parser*))
      (make-music 'Music 'void #t)))
 
 pieceTocAndTitle =
-#(define-music-function (parser location title toc-title) (markup? markup?)
+#(define-music-function (title toc-title) (markup? markup?)
    (let ((rehearsal (rehearsal-number)))
-     (add-toc-item parser 'tocPieceMarkup
+     (add-toc-item (*parser*) 'tocPieceMarkup
                    (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                        (markup #:rehearsal-number-toc rehearsal toc-title)
                        toc-title))
-     (add-toplevel-markup parser
+     (add-toplevel-markup (*parser*)
                           (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                               (markup #:rehearsal-number rehearsal
                                       #:hspace 1
                                       #:huge title)
                               (markup #:title title)))
-     (add-no-page-break parser)
+     (add-no-page-break (*parser*))
      (make-music 'Music 'void #t)))
 
 pieceNoTitle =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (let ((rehearsal (rehearsal-number)))
      (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
          (begin
-          (add-toplevel-markup parser (markup #:rehearsal-number rehearsal))
-          (add-no-page-break parser)))
+          (add-toplevel-markup (*parser*) (markup #:rehearsal-number rehearsal))
+          (add-no-page-break (*parser*))))
      (make-music 'Music 'void #t)))
 
 %%% Sections
@@ -353,85 +353,85 @@ pieceNoTitle =
 #(define-public *act-title* (make-parameter ""))
 
 opusTitle =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (*opus-title* (if (*part*)
                      (string-append title ", " (*part-name*))
                      title))
    (make-music 'Music 'void #t))
 
 ouverture =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (let ((rehearsal (rehearsal-number)))
-     (add-page-break parser)
-     (add-toc-item parser 'tocPieceMarkup
+     (add-page-break (*parser*))
+     (add-toc-item (*parser*) 'tocPieceMarkup
                    (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
                        (markup #:rehearsal-number-toc rehearsal title)
                        title))
-     (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
-     (add-odd-page-header-text parser (string-upper-case title) #f)
-     (add-toplevel-markup parser (markup #:act (string-upper-case title)))
-     (add-no-page-break parser)
+     (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
+     (add-odd-page-header-text (*parser*) (string-upper-case title) #f)
+     (add-toplevel-markup (*parser*) (markup #:act (string-upper-case title)))
+     (add-no-page-break (*parser*))
      (if (eqv? #t (ly:get-option 'use-rehearsal-numbers))
          (begin
-          (add-toplevel-markup parser (markup #:rehearsal-number rehearsal))
-          (add-no-page-break parser))))
+          (add-toplevel-markup (*parser*) (markup #:rehearsal-number rehearsal))
+          (add-no-page-break (*parser*)))))
    (make-music 'Music 'void #t))
 
 act =
-#(define-music-function (parser location act-title) (string?)
+#(define-music-function (act-title) (string?)
    (increase-rehearsal-major-number)
-   (add-page-break parser)
-   (add-toc-item parser 'tocActMarkup act-title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocActMarkup act-title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
    (*act-title* act-title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a" (string-upper-case (*act-title*)))
     #f)
-   (add-toplevel-markup parser
+   (add-toplevel-markup (*parser*)
                         (markup #:act (string-upper-case act-title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 actn =
-#(define-music-function (parser location act-title) (string?)
-   (add-page-break parser)
-   (add-toc-item parser 'tocActMarkup act-title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
+#(define-music-function (act-title) (string?)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocActMarkup act-title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
    (*act-title* act-title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a" (string-upper-case (*act-title*)))
     #f)
-   (add-toplevel-markup parser
+   (add-toplevel-markup (*parser*)
                         (markup #:act (string-upper-case act-title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 actEnd =
-#(define-music-function (parser location text) (markup?)
-   (add-no-page-break parser)
-   (add-toplevel-markup parser (markup #:fontsize 4 #:fill-line (text)))
-   (add-no-page-break parser)
-   (add-toplevel-markup parser (markup #:null))
+#(define-music-function (text) (markup?)
+   (add-no-page-break (*parser*))
+   (add-toplevel-markup (*parser*) (markup #:fontsize 4 #:fill-line (text)))
+   (add-no-page-break (*parser*))
+   (add-toplevel-markup (*parser*) (markup #:null))
    (make-music 'Music 'void #t))
 
 scene =
-#(define-music-function (parser location title) (string?)
-   (add-toc-item parser 'tocSceneMarkup title)
+#(define-music-function (title) (string?)
+   (add-toc-item (*parser*) 'tocSceneMarkup title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a, ~a."
             (string-upper-case (*act-title*))
             (string-upper-case title))
     #t)
-   (add-toplevel-markup parser
+   (add-toplevel-markup (*parser*)
                         (markup #:scene (string-upper-case title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 inMusicScene =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (let ((label-music (make-music 'SimultaneousMusic
                                   'elements (list (in-music-add-odd-page-header-text
                                                    (format #f "~a, ~a."
@@ -440,53 +440,53 @@ inMusicScene =
                                                    #t)
                                                   (add-toc-item! 'tocSceneMarkup title)))))
      #{ $label-music
-        \once \override Score . RehearsalMark #'font-size = #0
+        \once \override Score.RehearsalMark.font-size = #0
         \mark \markup \scene $(string-upper-case title) #}))
 
 sceneDescription =
-#(define-music-function (parser location description) (markup?)
-   (add-toplevel-markup parser
+#(define-music-function (description) (markup?)
+   (add-toplevel-markup (*parser*)
                         (markup #:scene-description description))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 sceneDescriptionBottom =
-#(define-music-function (parser location description) (markup?)
-   (add-toplevel-markup parser
+#(define-music-function (description) (markup?)
+   (add-toplevel-markup (*parser*)
                         (markup #:scene-description description))
-   (add-allow-page-turn parser)
+   (add-allow-page-turn (*parser*))
    (make-music 'Music 'void #t))
 
 %%% Conditionnal page breaks
 partPageBreak =
-#(define-music-function (parser location parts) (list?)
+#(define-music-function (parts) (list?)
    (if (memq (*part*) parts)
-       (add-page-break parser))
+       (add-page-break (*parser*)))
    (make-music 'Music 'void #t))
 
 partNoPageBreak =
-#(define-music-function (parser location parts) (list?)
+#(define-music-function (parts) (list?)
    (if (memq (*part*) parts)
-       (add-no-page-break parser))
+       (add-no-page-break (*parser*)))
    (make-music 'Music 'void #t))
 
 partBlankPageBreak =
-#(define-music-function (parser location parts) (list?)
+#(define-music-function (parts) (list?)
    (if (memq (*part*) parts)
        (begin
-        (add-page-break parser)
-        (add-toplevel-markup parser (markup #:null))
-        (add-page-break parser)))
+        (add-page-break (*parser*))
+        (add-toplevel-markup (*parser*) (markup #:null))
+        (add-page-break (*parser*))))
    (make-music 'Music 'void #t))
 
 partNoPageTurn =
-#(define-music-function (parser location parts) (list?)
+#(define-music-function (parts) (list?)
    (if (memq (*part*) parts)
-       (add-no-page-turn parser))
+       (add-no-page-turn (*parser*)))
    (make-music 'Music 'void #t))
 
 partPageTurn =
-#(define-music-function (parser location parts) (list?)
+#(define-music-function (parts) (list?)
    (if (memq (*part*) parts)
-       (add-page-turn parser))
+       (add-page-turn (*parser*)))
    (make-music 'Music 'void #t))

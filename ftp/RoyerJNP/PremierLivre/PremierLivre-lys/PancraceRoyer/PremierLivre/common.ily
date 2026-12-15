@@ -14,13 +14,13 @@
 \opusTitle "Premier Livre"
 
 piece=
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (increase-rehearsal-major-number)
-   (add-page-break parser)
-   (add-toc-item parser 'tocPieceMarkup title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #t)
-   (add-odd-page-header-text parser  (string-upper-case title) #t)
-   (add-no-page-break parser)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocPieceMarkup title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #t)
+   (add-odd-page-header-text (*parser*)  (string-upper-case title) #t)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 updown = { \change Staff = "down" \voiceOne }
@@ -54,7 +54,7 @@ suspension=^\markup \suspension
      '(0 . 0))))
 
 coule =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (set! (ly:music-property note 'tweaks)
          (acons 'stencil coule-note-head
                 (ly:music-property note 'tweaks)))
@@ -71,7 +71,7 @@ coule =
      '(0 . 0))))
 
 couleB =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (set! (ly:music-property note 'tweaks)
          (acons 'stencil coule2-note-head
                 (ly:music-property note 'tweaks)))
@@ -88,7 +88,7 @@ couleB =
      '(0 . 0))))
 
 couleC =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (set! (ly:music-property note 'tweaks)
          (acons 'stencil coule3-note-head
                 (ly:music-property note 'tweaks)))
@@ -105,7 +105,7 @@ couleC =
      '(0 . 0))))
 
 barre =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (set! (ly:music-property note 'tweaks)
          (acons 'stencil barre-note-head
                 (ly:music-property note 'tweaks)))
@@ -122,7 +122,7 @@ barre =
      '(0 . 0))))
 
 barreB =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (set! (ly:music-property note 'tweaks)
          (acons 'stencil barre2-note-head
                 (ly:music-property note 'tweaks)))
@@ -132,6 +132,6 @@ barreB =
   indent = 3.0 \cm
   \context {
     \PianoStaff
-    \override InstrumentName #'font-size = #2
+    \override InstrumentName.font-size = #2
   }
 }

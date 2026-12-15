@@ -65,9 +65,9 @@
               lab' sol' sib' lab'4 -\prall sib'8
             }
           >>
-          \appoggiatura re'' do''4. -\prall fa''8-| la' \turn sib' |
-          sol''-| sib' \turn do'' la''-| do'' \turn re'' |
-          sib''-| re'' \turn mib'' ~ mib'' do''' mib'' |
+          \appoggiatura re'' do''4. -\prall fa''8-! la' \turn sib' |
+          sol''-! sib' \turn do'' la''-! do'' \turn re'' |
+          sib''-! re'' \turn mib'' ~ mib'' do''' mib'' |
           mib'' re'' sib'' do''4 -\prall sib'8 |
           sib'4 \mordent <<
             {

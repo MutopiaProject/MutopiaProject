@@ -112,8 +112,8 @@
         \global \clef "bass"
         {
           r8 |
-          \override Staff.NoteCollision #'merge-differently-dotted = ##t
-          %%\override Staff.NoteCollision #'merge-differently-headed = ##t
+          \override Staff.NoteCollision.merge-differently-dotted = ##t
+          %%\override Staff.NoteCollision.merge-differently-headed = ##t
           << { re'8.( mi'16) } \\ re8 >> \clef "treble" fa'8. ( sol'16 ) la'8. ( mi'16 )|
           << { fa'8. fad'16 } \\ re'8 >> sol'8. mi'16 fa'8. dod'16
           re'4 \clef "bass" re r |

@@ -16,8 +16,8 @@
             { si lab fa \tieDown si ~| \oneVoice <si re'> re' sol si^\prall }
           >>
           do' sol mib do' |
-          mib ( re mib ) do'-| mib ( re mib ) do'-| |
-          mib ( re mib ) do'-| mib do' re si-\pralldown |
+          mib ( re mib ) do'-! mib ( re mib ) do'-! |
+          mib ( re mib ) do'-! mib do' re si-\pralldown |
           <mib sol do'>4\fermata \clef "treble" mib'\mordent mib' mib' |
           %%
           <<
@@ -31,8 +31,8 @@
               sib do'\mordent mi' sib r do' fa' do' |
             }
           >>
-          lab ( sol lab ) fa'-| lab ( sol lab ) fa'-| |
-          lab ( sol lab ) fa'-| lab fa' sol mi'-\pralldown |
+          lab ( sol lab ) fa'-! lab ( sol lab ) fa'-! |
+          lab ( sol lab ) fa'-! lab fa' sol mi'-\pralldown |
           fa' do' lab' do' ~ do' re'\mordent lab' do' ~|
           do' si sol' re' r si-\pralldown do' si |
           r la fa' do' fa lab si re' ~|
@@ -103,7 +103,7 @@
           mi' do'' sol' mi' <mi'' sol''> do'''[ sol'' mi''] <do'' mi''> sol'' [ mi'' do'' ] <sol' do''> mi''[ do'' sol']|
           <mi' sol'> do'' [ sol' mi' ] <do' mi'> sol' [ mi' do' ]
           \change Staff = "down" <sol do'> mi' [ do' sol ] <mi sol> do' [ sol mi ]|
-          \change Staff = "up" r4 <mi' sol' do''>-| r <re' fa' sol' si'>-| |
+          \change Staff = "up" r4 <mi' sol' do''>-! r <re' fa' sol' si'>-! |
           r2 do'''4.^"Petit clavier"_\suspension r8 |
           r4 mib'\mordent mib' mib' |
           mib'16 do' mib' do'' fa' do' fa' do'' sol' do' sol' do'' lab' do' lab' do'' |
@@ -288,7 +288,7 @@
           \repeat unfold 4 { re, re fa re }|
           do,4 s2. |
           s1
-          <do, do>4 r sol,-| r |
+          <do, do>4 r sol,-! r |
           do r s2 |
           r4 sol8 fa sol fa sol\mordent sol, |
           %%
