@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 % -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIFirstMov =  \relative e'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     e2(\p cis
@@ -51,16 +50,16 @@ violinIFirstMov =  \relative e'' {
     |  b8[(  ais)] ais4(-. ais-.  ais)-.
     | b4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       b32[( a  gis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     \stemUp  a8[( c b]  a[ g fis  e)]
     | dis4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       b'32[( a  gis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a8[( c b]  a[ g fis  e)]
     | dis4 \stemNeutral r a' r
@@ -113,9 +112,9 @@ violinIFirstMov =  \relative e'' {
     | fis  e)
     | fis4( gis a  fis)
     | e2 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     \raiseScript  fis8.[(\f\trill e16 fis8.  gis16)]
     | e4 <b gis'> <b e> r
@@ -138,9 +137,9 @@ violinIFirstMov =  \relative e'' {
     | c4 g''( e  c') ~
     |  c8.[(  b16)] d2  f,8.[(^\markup
     {
-      \center-align {
+      \center-column {
         \tiny \natural
-        \musicglyph #"scripts.trill"
+        \musicglyph "scripts.trill"
       }
     } e32  f)]
     | e4 g2 g4 ~
@@ -203,15 +202,15 @@ violinIFirstMov =  \relative e'' {
 %%% 140
     | e4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       e'32[( d  cis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d8[( \> f  e\!]  d[ c b  a)]
     |  gis8[ \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue fis'!32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     e16( dis]  e8[ fis]  gis[ a b  cis)]
     | d1\> ~

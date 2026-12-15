@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 clarinetFirstMov =  \relative g {
   \key c \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     R1*6
@@ -23,9 +22,9 @@ clarinetFirstMov =  \relative g {
     | c4 r r2
     | R1
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue d'32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     c16[( b]  c8[ d] \<  e[ f fis  g\!)]
 
@@ -41,16 +40,16 @@ clarinetFirstMov =  \relative g {
 
 %%% 35
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d16[( cis]  d8[ e]  fis[ g a  b)]
     | c1
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e,32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d16[( cis]  d8[ e]  fis[ g a  b)]
     | c1 ~
@@ -146,14 +145,14 @@ clarinetFirstMov =  \relative g {
 %%% 120
     | d4( e f  d)
     | b2(  c)
-    | a4(  c) \times 2/3 {  g8[ c e]  g[ c e,] }
+    | a4(  c) \tuplet 3/2 {  g8[ c e]  g[ c e,] }
     | g2( f4.\trill  e16[  f)]
     | e4 r r2
     | R1
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue d32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     c16[(\p b]  c8[ d]  e[ f fis  g)]
     |  a[( g fis g]  fis[ g a  b)]
@@ -168,17 +167,17 @@ clarinetFirstMov =  \relative g {
 
 %%% 140
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue a'32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     g16[( fis]  g8[ a]  b[ c d  e)]
     | << f! \context Voice = "x" { s4 \> s2  s4\! } >>
     | R1
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       g32[( f  e)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8[( \> as g]  f[ es\! d  c)]
     |  b16[ a g a\<]  b[ c d  es\!]  f[ g \> as g]  f[ es d  c\!]
@@ -221,23 +220,21 @@ clarinetFirstMov =  \relative g {
 %%% 180
     | b4.(  c8) b( a4  b8)
     | a( g4  a8) g( f4  g8)
-    \override Script
-    #'extra-offset = #'(0.0 . 1.0)
+    \override Script.extra-offset = #'(0.0 . 1.0)
     | e4.(\trill  d16[  e)] f4.(\trill  e16[  f)]
     | g4.(\trill  f16[  g)] a4.(\trill  g16[  a)]
     | b4.(\trill\cresc  a16[  b)] c4 r
-    \revert Script
-    #'extra-offset
+    \revert Script.extra-offset
     | r8  a,,[-\parenthesize \f f a]  c[ f a c]
     |  f[ a c a]  f[ c a f]
     | r  c[ a fis]  a[ c es fis]
     |  a[ c es fis]  a[ b c
-    \once \override Beam   #'direction = #-1 fis,,,]
+    \once \override Beam.direction = #-1 fis,,,]
     | g4 r r2
 
 %%% 190
     |  g8[ a16 b]  c[ d e! f!]  g8[ a16 b]  c[ d e f]
-    | \times 2/3 {  g8[ c b]  bes[ a as]  g[ fis f]  e[ d c] }
+    | \tuplet 3/2 {  g8[ c b]  bes[ a as]  g[ fis f]  e[ d c] }
     | <<
       d1\f\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp c16[ d] \stemNeutral \normalsize }

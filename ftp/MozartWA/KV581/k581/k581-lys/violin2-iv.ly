@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIIFourthMov =  \relative cis'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     cis4-.\p cis-. a-. a-.
@@ -60,28 +59,28 @@ violinIIFourthMov =  \relative cis'' {
   % Var. II
 
   \repeat volta 2 {
-    | \times 2/3 {  cis8[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
+    | \tuplet 3/2 {  cis8[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
     \noTupletNum
-    | \times 2/3 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
-    | \times 2/3 {  cis[( d  e)]  e[ e e]  gis[( a  b)]  b[ b b] }
-    | \times 2/3 {  b[ b b]  a[ a a]  gis[-. fis-. e-.]  d[-. cis-. b-.] }
-    | \times 2/3 {  cis[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
-    | \times 2/3 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
-    | \times 2/3 {  cis[( d  e)]  e[ e e]  d[( e  fis)]  fis[ fis fis] }
+    | \tuplet 3/2 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {  cis[( d  e)]  e[ e e]  gis[( a  b)]  b[ b b] }
+    | \tuplet 3/2 {  b[ b b]  a[ a a]  gis[-. fis-. e-.]  d[-. cis-. b-.] }
+    | \tuplet 3/2 {  cis[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
+    | \tuplet 3/2 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {  cis[( d  e)]  e[ e e]  d[( e  fis)]  fis[ fis fis] }
 
 %%% 40
-    | \times 2/3 {  b,[-. b( cis]  d[ e  d)] } cis4 r
+    | \tuplet 3/2 {  b,[-. b( cis]  d[ e  d)] } cis4 r
   }
 
   \repeat volta 2 {
-    | \times 2/3 {  b8[(\f e  gis)]  b[\p b b]  b[ b b]  cis[ cis cis] }
-    | \times 2/3 {  gis[(\f b  d)]  gis[\p gis gis]  gis[ gis gis]  a[ a a] }
-    | \times 2/3 {  gis[(\f b,  gis)]  b,[\p b b]  b[ b b]  a[ a a] }
+    | \tuplet 3/2 {  b8[(\f e  gis)]  b[\p b b]  b[ b b]  cis[ cis cis] }
+    | \tuplet 3/2 {  gis[(\f b  d)]  gis[\p gis gis]  gis[ gis gis]  a[ a a] }
+    | \tuplet 3/2 {  gis[(\f b,  gis)]  b,[\p b b]  b[ b b]  a[ a a] }
     | gis4 r r2
-    | \times 2/3 {  cis8[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
-    | \times 2/3 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
-    | \times 2/3 {  cis[( d  e)]  e[ e e]  d[( e  fis)]  fis[ fis fis] }
-    | \times 2/3 {  b,[-. b( cis]  d[ e  d)] } cis4 r \tupletNum
+    | \tuplet 3/2 {  cis8[( d  e)]  e[ e e]  a[( b  cis)]  cis[ cis cis] }
+    | \tuplet 3/2 {  b[( cis  d)]  d[ d d]  b,[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {  cis[( d  e)]  e[ e e]  d[( e  fis)]  fis[ fis fis] }
+    | \tuplet 3/2 {  b,[-. b( cis]  d[ e  d)] } cis4 r \tupletNum
   }
 
   % Var. III

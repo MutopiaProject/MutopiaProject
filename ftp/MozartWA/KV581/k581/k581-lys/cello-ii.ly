@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 celloSecondMov =  \relative d {
   \key d \major
   \clef bass
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 
   d2.\p
   | g,
@@ -98,7 +97,7 @@ celloSecondMov =  \relative d {
   | d ~
   | d
   | d,
-  | \times 2/3 {
+  | \tuplet 3/2 {
     d16[( fis a]  d[ cis  d)] \noTupletNum
     d,[( fis a]  d[ cis  d)]
     d,[( fis a]  d[ cis  d)]

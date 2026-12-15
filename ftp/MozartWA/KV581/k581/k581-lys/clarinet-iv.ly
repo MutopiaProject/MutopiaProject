@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 clarinetFourthMov =  \relative c'' {
   \key c \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     R1*2
@@ -126,12 +125,12 @@ clarinetFourthMov =  \relative c'' {
     | g4.(  e8)  c16[( d e f!]  g[ a b  c)]
 
 %%% 90
-    | \times 2/3 {  c8[( b bes] }  a16[ as g  fis)] f4 r8. d16
-    | e8 g4 c8 ~ \times 2/3 {  c8[ d, e]  f[ g a] }
+    | \tuplet 3/2 {  c8[( b bes] }  a16[ as g  fis)] f4 r8. d16
+    | e8 g4 c8 ~ \tuplet 3/2 {  c8[ d, e]  f[ g a] }
     | c,4( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d8.[  c16)] c4 r
   }

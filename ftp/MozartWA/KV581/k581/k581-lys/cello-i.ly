@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 celloFirstMov =  \relative a, {
   \key a \major
   \clef bass
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     a2(\p cis
@@ -35,9 +34,9 @@ celloFirstMov =  \relative a, {
 %%% 20
     | R1*6
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue fis32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     e16[(\p dis]  e8[ fis]  gis[ a ais  b)]
     |  cis[( b ais b]  ais[ b cis  dis)]
@@ -162,9 +161,9 @@ celloFirstMov =  \relative a, {
 %%% 131
     | r2 r8  a,8[-.\f b-. cis-.]
     |  d[-. \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d16( cis]  d8[ e]  fis[ g gis  a)]
     |  b[( a gis a]  gis[ a b  cis)]

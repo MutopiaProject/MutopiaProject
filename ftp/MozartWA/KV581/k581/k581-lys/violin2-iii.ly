@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIIThirdMov =  \relative a' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     \lowerText a4\f-\markup { \italic { senza sordino } }
@@ -139,7 +138,7 @@ violinIIThirdMov =  \relative a' {
 
   \repeat volta 2 {
     r
-    | <<b\p gis'^\markup { pizz. }>> <b gis'> r
+    | <<b\p gis'^\markup { pizz. }>> <b, gis'> r
     | <a a'> <a a'> r
     | <gis' b> <gis b> <a cis>
     | <gis b> <gis b> r
