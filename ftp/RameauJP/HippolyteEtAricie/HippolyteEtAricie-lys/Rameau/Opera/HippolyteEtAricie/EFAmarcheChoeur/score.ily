@@ -2,14 +2,14 @@
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
       \new Staff <<
-        \instrumentName \markup \center-align {
+        \instrumentName \markup \center-column {
           \line { Hautbois I }
           \line { Musettes I }
         }
         \global \includeNotes "hautbois1"
       >>
       \new Staff <<
-        \instrumentName \markup \center-align {
+        \instrumentName \markup \center-column {
           \line { Hautbois II }
           \line { Musettes II }
         }
@@ -59,5 +59,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 132 4) } }
+  \midi { \tempo 4 = 132 }
 }

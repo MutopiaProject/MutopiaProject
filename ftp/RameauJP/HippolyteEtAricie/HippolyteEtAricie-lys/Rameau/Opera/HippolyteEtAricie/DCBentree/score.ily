@@ -2,7 +2,7 @@
   \new StaffGroup <<
     \new Staff <<
       \instrumentName \markup Dessus
-      \once \override Staff . VerticalAxisGroup #'minimum-Y-extent = #'(-5 . 4)
+      \once \override Staff.VerticalAxisGroup.minimum-Y-extent = #'(-5 . 4)
       \keepWithTag #'autres \global
       \includeNotes "dessus"
     >>
@@ -28,5 +28,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 180 4) } }
+  \midi { \tempo 4 = 180 }
 }

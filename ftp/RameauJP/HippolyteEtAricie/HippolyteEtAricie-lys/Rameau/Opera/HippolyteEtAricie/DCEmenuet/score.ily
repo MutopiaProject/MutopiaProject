@@ -1,7 +1,7 @@
 \score {
   \new StaffGroup <<
     \new Staff <<
-      \instrumentName \markup \center-align { Hautbois Violons }
+      \instrumentName \markup \center-column { Hautbois Violons }
       { s2.*8 \break }
       \keepWithTag #'autres \global
       \includeNotes "dessus"
@@ -22,11 +22,11 @@
       \includeNotes "taille"
     >>
     \new Staff <<
-      \instrumentName \markup \center-align { Bassons Basses }
+      \instrumentName \markup \center-column { Bassons Basses }
       \keepWithTag #'autres \global
       \includeNotes "basse"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 180 4) } }
+  \midi { \tempo 4 = 180 }
 }

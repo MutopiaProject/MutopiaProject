@@ -1,7 +1,7 @@
 \score {
   \new StaffGroup <<
     \new Staff <<
-      \instrumentName \markup \center-align { Trompettes Hautbois }
+      \instrumentName \markup \center-column { Trompettes Hautbois }
       \global \includeNotes "trompettes-hautbois"
     >>
     \new Staff <<
@@ -30,5 +30,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

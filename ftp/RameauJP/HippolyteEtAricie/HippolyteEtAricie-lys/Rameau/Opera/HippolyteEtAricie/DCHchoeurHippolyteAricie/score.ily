@@ -36,7 +36,7 @@
       \global \includeNotes "hippolyte-aricie"
     >> \includeLyrics "paroles"
     \new Staff <<
-      \instrumentName \markup \center-align { Basses Bassons }
+      \instrumentName \markup \center-column { Basses Bassons }
       \global \includeNotes "basse"
     >>
     \new Staff <<
@@ -45,5 +45,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

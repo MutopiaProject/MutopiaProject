@@ -32,12 +32,12 @@
       \global \includeNotes "thesee"
     >> \includeLyrics "paroles"
     \new Staff <<
-      \instrumentName \markup \center-align {
+      \instrumentName \markup \center-column {
         "Basse du" "petit chœur" "Contre-basse"
       }
       \global \includeNotes "contre-basse"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }
