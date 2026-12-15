@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 
 \header {
   title = "Et resurrexit"
@@ -15,7 +15,7 @@
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"
   footer = "Mutopia-2010/05/17-1774"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2010. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2010. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -29,7 +29,7 @@ verseSII= \lyricmode {
 
 staffSopranoI = \new Staff  {
   \time 3/2
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 2 = 200
   \set Staff.instrumentName=\markup {\smallCaps Canto "Primo"}
   \set Staff.midiInstrument="oboe"
@@ -39,7 +39,7 @@ staffSopranoI = \new Staff  {
     \context Voice = "melodySopI" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       h2\melisma c4 d e d c h a2\melismaEnd d4 c |
       h2 g r c4 h a1 |
       g r r |
@@ -104,7 +104,7 @@ staffSopranoII = \new Staff  {
     \context Voice = "melodySopII" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       g2\melisma a4 h c h a g fis2\melismaEnd g4 a |
       g2 e r a4 g fis1 |
       g r r |
@@ -166,7 +166,7 @@ staffViolinoI = \new Staff {
   \key c \major
   \clef treble
   \relative c'' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     R\breve.*2 |
     h2 c4 d e d c h a2 d4 c |
     h2 g r f'4 e d1 |
@@ -222,7 +222,7 @@ staffViolinoII = \new Staff {
   \key c \major
   \clef treble
   \relative c'' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     R\breve.*2 |
     g2 a4 h c h a g fis2 g4 a |
     g2 e r a4 c h2. a8 h |
@@ -278,7 +278,7 @@ staffBC = \new Staff {
   \key c \major
   \clef bass
   \relative c' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     g1 c, d |
     e1. c2 d1 |
     g c, d |
