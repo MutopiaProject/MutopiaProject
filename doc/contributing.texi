@@ -31,9 +31,13 @@ progress, but every check of CI must pass before it is merged.
 
 @subsection Area
 
-The area is the deepest directory that contains every file the commit
-changes.  Paths under @file{ftp/} are written relative to @file{ftp/}.
-All other paths are written relative to the repository root.
+The area is the deepest directory that contains the files of the main
+change of the commit.  Files that only support that change, such as the
+manual that describes it, the flake or workflow that runs it, or
+@file{.gitignore}, do not count: a commit that adds a command to
+@file{flake/} and describes it in @file{doc/} has the area @samp{flake}.
+Paths under @file{ftp/} are written relative to @file{ftp/}.  All other
+paths are written relative to the repository root.
 
 @table @asis
 @item One piece
@@ -47,7 +51,7 @@ to LilyPond 2.26}.
 @item Several pieces by one composer
 @samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}.
 
-@item Pieces by several composers, or files in several top-level directories
+@item Pieces by several composers, or one change across several top-level directories
 @samp{treewide}, as in @samp{treewide: remove \pointAndClickOff}.
 
 @item Files outside @file{ftp/}
@@ -55,8 +59,8 @@ The directory or file, as in @samp{datafiles: add collection to
 collections.dat}.
 @end table
 
-The area ends at the piece directory and never includes a @file{-lys}
-directory or a file name.  For example, the area for
+The area of a piece ends at the piece directory and never includes a
+@file{-lys} directory or a file name.  For example, the area for
 @file{ftp/ChopinFF/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys/chopin-op23-ballade-1-defs.ly}
 is @samp{ChopinFF/O23/chopin-op23-ballade-1}.
 
