@@ -9,7 +9,6 @@
   >>
   \header {
     petitTitre = "Le même air pour les violons"
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

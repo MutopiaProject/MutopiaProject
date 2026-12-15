@@ -15,7 +15,6 @@
       divertir la compagnie en se contrefaisant l'un l'autre agréablement
       et en cadence.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

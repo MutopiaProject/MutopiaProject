@@ -12,7 +12,6 @@
       travesti en Polichinelle, qui faisait le poltron en fuyant devant eux,
       à la fin les frotte d'importance.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }
