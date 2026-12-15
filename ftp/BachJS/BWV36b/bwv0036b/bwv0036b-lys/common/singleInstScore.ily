@@ -7,7 +7,7 @@ singleInstScore =
       \header { piece = #pieceNm }
       <<
         \set Score.tempoHideNote = ##t
-        \compressFullBarRests
+        \compressEmptyMeasures
         \new Staff <<
           \new Voice { #notes }
         >>

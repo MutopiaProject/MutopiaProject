@@ -1,6 +1,6 @@
 pieceName = "7. ARIE."
-instInfo = #(format "~A, ~A, ~A, ~A"
-                    #'sopranoName #'fluteName #'violinName #'continuoName )
+instInfo = #(format #f "~A, ~A, ~A, ~A"
+                    sopranoName fluteName violinName continuoName )
 
 global = {
   \key a \major

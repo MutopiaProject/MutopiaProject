@@ -1,6 +1,6 @@
 pieceName = "5. ARIE."
-instInfo = #(format "~A, ~A, ~A, ~A"
-                    #'altoName #'fluteName #'stringsName #'continuoName )
+instInfo = #(format #f "~A, ~A, ~A, ~A"
+                    altoName fluteName stringsName continuoName )
 
 globalNoTimeSig = {
   \key d \major
