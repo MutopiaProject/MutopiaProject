@@ -4,6 +4,7 @@
 *.ly text eol=lf
 *.md text eol=lf
 *.nix text eol=lf
+*.scm text eol=lf
 *.sh text eol=lf
 *.texi text eol=lf
 *.toml text eol=lf
