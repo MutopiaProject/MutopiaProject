@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 %% modifications et suggestions de corrections par G. Greco.
@@ -25,12 +25,12 @@
   lastupdated =	 "2005-08-26"
 
   footer = "Mutopia-2006/07/02-597"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 #(set-global-staff-size 17)
 
-tieHigh = \once \override Tie #'Y-offset = #2.0
+tieHigh = \once \override Tie.Y-offset = #2.0
 
 staffOne = \change Staff = one
 staffTwo = \change Staff = two
@@ -92,7 +92,7 @@ soprano = \relative do'' {
   mid,4 fadd sold8 fad mid red |
   dodd4 red ~ red8 dod si lad |
   si lad sold4 ~ sold8 fad16 mid fad8 sold |
-  lad4 red, ~ red8 % \once \override NoteColumn #'force-hshift = #1
+  lad4 red, ~ red8 % \once \override NoteColumn.force-hshift = #1
   dodd red mid |
   %45
   fad mid red4 lad' red, ~ |
@@ -130,7 +130,7 @@ soprano = \relative do'' {
   red sold ~ sold8 sold fadd fad! ~ |
   fad fad mid mi! red4 dod |
   %# si4. si8 lad4. fad'8 |
-  si4. si8 \once \override NoteColumn  #'force-hshift = #0.3 lad4. fad'8 |
+  si4. si8 \once \override NoteColumn.force-hshift = #0.3 lad4. fad'8 |
 
   %75
   sold,2 ~ sold8 fad16 mid fad8 sold |
@@ -204,8 +204,8 @@ tenor = \relative do' {
   sold8 fad mid red mid4 fadd |
   sold8 fad mid red dodd4 red8 mid |
   fad mid fad sold
-  \once \override Beam #'beamed-stem-shorten = #'(-0.3 -0.3 -0.3)
-  lad[ \once \override NoteColumn #'force-hshift = #0.1 sold] fad mid16 red |
+  \once \override Beam.beamed-stem-shorten = #'(-0.3 -0.3 -0.3)
+  lad[ \once \override NoteColumn.force-hshift = #0.1 sold] fad mid16 red |
   %45
   dodd8 sold'4 fad16 mid fadd8 sold lad dod, |
   si dod red mi! red4 \st sold, ~ |
@@ -241,7 +241,7 @@ tenor = \relative do' {
   sold2 fad4 si ~ |
   si8 red dod si lad si dod4 |
   sold dod ~ dod8 si lad4 ~ |
-  lad8 red, sold4 ~ \once \override NoteColumn  #'force-hshift = #-0.8 sold8 sold fad4 ~ |
+  lad8 red, sold4 ~ \once \override NoteColumn.force-hshift = #-0.8 sold8 sold fad4 ~ |
   %75
   fad8 fad mi red dodd4 red ~ |
   red8 dodd16 sid dodd8 mid lad4. si8 |
@@ -344,7 +344,7 @@ bass = \relative do {
   sold8 lad16 si dod,8 red16 mi! fad,8 fad'4 fadd8 |
   sold fadd sold lad si lad sold fad! |
   mid fad mid red dodd dodd'16 red mi!8 lad, |
-  si \once \override Script #'padding = #1 sid\prallmordent dod lad fadd sold4 fadd8 |
+  si \once \override Script.padding = #1 sid\prallmordent dod lad fadd sold4 fadd8 |
   sold fad mi! red dod dodd red lad |
   %75
   si sid dod sold lad2 ~ |
@@ -364,7 +364,7 @@ bass = \relative do {
 }
 
 \paper {
-  between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
+  obsolete-between-system-padding = 2\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 2\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 1\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
   %#(if (equal? paper-width (* 8.5 in)) (define system-count 13))
 }
 
@@ -373,7 +373,7 @@ bass = \relative do {
     \new PianoStaff
     <<
       \context Staff = "one" {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##t
         \time 4/4
         %# >
@@ -383,7 +383,7 @@ bass = \relative do {
       }
 
       \context Staff = "two" {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##t
         %# >
         \key red \minor
@@ -393,6 +393,11 @@ bass = \relative do {
       }
     >>
   }
-  \midi { \tempo 4 = 74 }
+
+  \midi {
+    \tempo 4 = 74
+  }
+
+
   \layout { }
 }
