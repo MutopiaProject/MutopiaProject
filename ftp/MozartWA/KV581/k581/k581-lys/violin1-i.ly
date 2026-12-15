@@ -85,7 +85,7 @@ violinIFirstMov =  \relative e'' {
     | e e4 e e e8(
     |  d) d4 d d d8 ~
     | d f4 f f f8(
-    | \lowerText   e)[\cresc e e e] e4 r
+    | e)[\cresc e e e] e4 r
     | r8  e[ e e] e4 r
     | r8  fis![ fis fis] fis4 r
 

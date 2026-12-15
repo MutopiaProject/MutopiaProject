@@ -76,7 +76,7 @@ celloFirstMov =  \relative a, {
     | a, e' a r
     | d,,! a' d r
     | g, d' g r
-    | r8  c,[_\markup { \raise #-0.5 { \italic cresc. } }^\markup { arco }
+    | r8  c,[\cresc^\markup { arco }
     c c] c4 r
     | r8  c[ c c] c4 r
     | r8  c[ c c] c4 r
