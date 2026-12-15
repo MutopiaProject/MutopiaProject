@@ -49,7 +49,6 @@ unten = \change Staff = down
 
 rechts = \relative c'{
   \new Voice = "rechts"
-  \override Fingering #'staff-padding = #'()
   \tempo "Allegro." 4 = 144
   \voiceOne
   a'16-4 %FINGER
