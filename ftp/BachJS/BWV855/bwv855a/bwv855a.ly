@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 \header {
@@ -36,7 +36,7 @@
     }
   }
   footer = "Mutopia-2006/07/02-545"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 #(set-global-staff-size 18)
@@ -46,12 +46,9 @@ staffTwo = \change Staff = two
 
 
 soprano =  {
-  \override Score.MetronomeMark #'stencil = #'()
+  \override Score.MetronomeMark.stencil = #'()
   \relative do'' {
     \voiceOne
-    #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-    #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-    #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
     mi2 ~ mi8[ fad32 mi red mi] mi8.^\prall red32 mi |
     fad1 ~ |
     fad16 mi red( mi) fad( mi) sol( fad) la4 ~ la32[ do si la sol16 la32 fad] |
@@ -100,7 +97,7 @@ soprano =  {
     si16 dod red mi fad sol la si do!2 |
     dod red |
     mi16 re do si la sol fad mi do' si la sol fad mi red dod |
-    \override Staff.NoteCollision #'merge-differently-dotted = ##t
+    \override Staff.NoteCollision.merge-differently-dotted = ##t
     red si fad'8 r16 mi8 red16 mi2
   }
 }
@@ -228,8 +225,7 @@ left =  {
   si, \bsi si, \bla
   si, \bsol si, \bfad
   \overrideProperty
-  #"Score.NonMusicalPaperColumn"
-  #'line-break-system-details
+  Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 5)) \break
   sol si la sol fad mi red fad
   <<
@@ -244,22 +240,20 @@ left =  {
 }
 
 \paper {
-  between-system-padding = 1\mm between-system-space = 1\mm ragged-last-bottom = ##f after-title-space = 0.5\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
-  #(if (equal? paper-width (* 8.5 in)) (define system-count 13))
-  #(if (equal? paper-width (* 210 mm)) (define system-count 14))
+  obsolete-between-system-padding = 1\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 1\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 0.5\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
 }
 
 \score {
-  \context PianoStaff \with { \override VerticalAlignment #'forced-distance = #9.5 }
+  \context PianoStaff \with { \override VerticalAlignment.forced-distance = #9.5 }
   <<
-    #(set-accidental-style 'piano)
+    \accidentalStyle piano
     \context Staff = "one" {
       \time 4/4
       \key mi \minor
       \clef treble
       << \soprano \\ \alto >>
-      \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-      \mark \markup { \musicglyph #"scripts.ufermata" } \bar "|."
+      \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+      \mark \markup { \musicglyph "scripts.ufermata" } \bar "|."
     }
 
     \context Staff = "two" {
@@ -267,6 +261,11 @@ left =  {
       \bar "|."
     }
   >>
-  \midi { \tempo 4 = 66}
+
+  \midi {
+    \tempo 4 = 66
+  }
+
+
   \layout {}
 }
