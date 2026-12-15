@@ -119,8 +119,6 @@ AltoViolaSummerOne =  {
     g g g g g g |
     e' e f f g g |
     a, a a a a d |
-    #(override-auto-beam-setting '(end 1 32 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8) 2 8)
     d32 g f ees	d ees d c	bes c bes a |  % 175
     g g' f ees	d ees d c 	bes c bes a |
     g g' f ees	d ees d c 	bes c bes a |

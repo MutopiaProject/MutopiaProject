@@ -67,8 +67,6 @@ ViolinoSecondoSummerOne =  {
     g4 r8 |
     R4.*5 |
     \mark "D"
-    #(override-auto-beam-setting '(end 1 24 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 24 3 8) 2 8)
     \times 2/3 {
       g16_"Piano" ( a  bes)	g ( a  bes)	g ( a  bes) |
       fis ( g  a)	fis ( g  a) 	fis ( g  a) |
@@ -83,8 +81,6 @@ ViolinoSecondoSummerOne =  {
     e16._"Pianissimo" f32 e16. f32 e16. f32 |
     d16._"Piano" e32 d16. e32 d16. e32 |
     d16._"Pianissimo" e32 d16. e32 d16. e32 |
-    #(override-auto-beam-setting '(end 1 32 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8) 2 8)
     d32_"Forte"^"Venti" bes' a g	f bes a g	f e d cis |  % 90
     d f e d 	cis f e! d 	cis! b a g |
     f8	d32 e f d 	f g a f |
