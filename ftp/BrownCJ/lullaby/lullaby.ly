@@ -1,11 +1,11 @@
-\version "2.12.2"
+\version "2.26.0"
 
 overrides = {
-  \override TextScript #'padding = #2.0
-  \override DynamicLineSpanner #'padding = #2.0
-  \override Staff.TimeSignature  #'style = #'numbered
-  \override Score.Hairpin #'after-line-breaking = ##t
-  #(set-accidental-style 'modern-cautionary)
+  \override TextScript.padding = #2.0
+  \override DynamicLineSpanner.padding = #2.0
+  \override Staff.TimeSignature.style = #'numbered
+  \override Score.Hairpin.after-line-breaking = ##t
+  \accidentalStyle modern-cautionary
 }
 
 pCantab=_\markup{\dynamic p \italic cantabile}
@@ -21,7 +21,7 @@ collaParte=_\markup{\italic {colla parte}}
 
 fluteMus={
   \time 4/4 \repeat volta 2 {
-    f'8 -\tag #'notguitar \( \tenuto -\tag #'midi \p \pCantab ^\markup{\note #"4" #.75 = 84 tempo rubato} ees'8 -\tag #'notguitar \) ees'4 \tenuto des'2 \tenuto|f'8 -\tag #'notguitar \( \tenuto ees'8 -\tag #'notguitar \) ees'4 \tenuto des'2 \tenuto|ges'8 -\tag #'notguitar \( \tenuto f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto|ges'8 -\tag #'notguitar \( \tenuto f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto
+    f'8 -\tag #'notguitar \( \tenuto -\tag #'midi \p \pCantab ^\markup{\note {4} #.75 = 84 tempo rubato} ees'8 -\tag #'notguitar \) ees'4 \tenuto des'2 \tenuto|f'8 -\tag #'notguitar \( \tenuto ees'8 -\tag #'notguitar \) ees'4 \tenuto des'2 \tenuto|ges'8 -\tag #'notguitar \( \tenuto f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto|ges'8 -\tag #'notguitar \( \tenuto f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto
     aes'8 -\tag #'notguitar \( \tenuto ges'8 -\tag #'notguitar \) ges'4 \tenuto f'2 \tenuto|aes'8 -\tag #'notguitar \( \tenuto ges'8 -\tag #'notguitar \) ges'4 \tenuto f'2 \tenuto|
   }ges'8 -\tag #'notguitar \( \tenuto \mp f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto|ges'8 -\tag #'notguitar \( \tenuto f'8 -\tag #'notguitar \) f'4 \tenuto ees'2 \tenuto
   aes'8 -\tag #'notguitar \( \tenuto ges'8 -\tag #'notguitar \) ges'4 \tenuto \poco f'2 \tenuto|aes'8 -\tag #'notguitar \( \tenuto ges'8 -\tag #'notguitar \) ges'4 \tenuto \apoco f'2 \tenuto|bes'8 -\tag #'notguitar \( \tenuto aes'8 -\tag #'notguitar \) \cresc aes'4 \tenuto ges'2 \tenuto|bes'8 -\tag #'notguitar \( \tenuto aes'8 -\tag #'notguitar \) \< aes'4 \tenuto ges'2 \tenuto
@@ -73,7 +73,7 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
     subtitle=\theSubtitle
     composer="Chris Brown"
     dedication="To Tristram"
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { $(ly:wide-char->utf-8 #xA9) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
     mutopiacomposer="BrownCJ"
     mutopiainstrument="Flute, and 'Cello or Guitar"
     date="December 2008"
@@ -84,7 +84,7 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
     maintainerWeb="http://ssb22.user.srcf.net/"
 
     footer = "Mutopia-2009/03/05-1638"
-    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
+    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
   }
   \paper {
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t
@@ -115,7 +115,7 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
     composer="Chris Brown"
     dedication="To Tristram"
     tagline = ""
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { $(ly:wide-char->utf-8 #xA9) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
   }
   \paper {
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t
@@ -132,20 +132,20 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
         \new Staff { \set Staff.instrumentName = "Guitar" \clef "G_8" \key des \major \overrides \keepWithTag #'guitar \celloMus }
         \new TabStaff {
           \set Staff.instrumentName = "Guitar"
-          \override TextScript #'padding = #2.0
-          \override DynamicLineSpanner #'padding = #2.0
-          \override Staff.TimeSignature  #'style = #'numbered
-          \override Score.Hairpin #'after-line-breaking = ##t
+          \override TextScript.padding = #2.0
+          \override DynamicLineSpanner.padding = #2.0
+          \override Staff.TimeSignature.style = #'numbered
+          \override Score.Hairpin.after-line-breaking = ##t
           \keepWithTag #'guitar \celloMus
         }
 
         %{  \new TabStaff {
 \set Staff.instrumentName = "Mandolin"
 \set TabStaff.stringTunings = #mandolin-tuning
-\override TextScript #'padding = #2.0
-\override DynamicLineSpanner #'padding = #2.0
-\override Staff.TimeSignature  #'style = #'numbered
-\override Score.Hairpin #'after-line-breaking = ##t
+\override TextScript.padding = #2.0
+\override DynamicLineSpanner.padding = #2.0
+\override Staff.TimeSignature.style = #'numbered
+\override Score.Hairpin.after-line-breaking = ##t
 \keepWithTag #'guitar \transpose c c' { \celloMus } } %}
       >>
     >>
@@ -160,7 +160,7 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
     composer="Chris Brown"
     dedication="To Tristram"
     tagline = ""
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { $(ly:wide-char->utf-8 #xA9) "Chris Brown, 18 Dec 2008.  Licensed under Creative Commons Attribution 3.0." }
   }
   \paper{
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t
@@ -190,6 +190,6 @@ theSubtitle=\markup { Inspired by the Mongolian folksong \italic { Grassland Ode
     }
   >>
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 84 4) }
+    \tempo 4 = 84
   }
 }
