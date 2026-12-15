@@ -1,7 +1,7 @@
 koppFiftyFive = \relative c'
 {
   \transposition f
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
   \time 2/4
   c4\p e8 g |
   c8.[ \grace {d32[ c b c]} d16] e8 r64 g,-.\< a-. b-. c-. d-. e-. f-. |
@@ -10,7 +10,7 @@ koppFiftyFive = \relative c'
   g8 e16 c g4\fermata |
   \clef treble
   b'4\p d8 g |
-  b8.[ \grace {c32[ b a b]} c16] d8 \times 2/3 {r32 g,,\f g'} \times 2/3 {b d f} |
+  b8.[ \grace {c32[ b a b]} c16] d8 \tuplet 3/2 {r32 g,,\f g'} \tuplet 3/2 {b d f} |
   a8. f16 d b g f |
   e c'32( g) e c g e c4\fermata |
   \appoggiatura c'32 e'8.\fp b16 c( gis a e) |
@@ -48,15 +48,15 @@ koppFiftyFive = \relative c'
   g16\p f ees d c ees,( f fis) g\f g, aes'( g) b g, c'( ees) |
   f g,, ees''( c) b g, ees'( c) |
   \appoggiatura g8 g'2\fermata |
-  \appoggiatura c,16 e'8.(\fz b16) \times 2/3 {d16( c gis)} \times 2/3 {b( a e)} |
+  \appoggiatura c,16 e'8.(\fz b16) \tuplet 3/2 {d16( c gis)} \tuplet 3/2 {b( a e)} |
   f16\p
   \set stemLeftBeamCount = #2
   \set stemRightBeamCount = #3
-  \times 2/3 {g32( \set stemLeftBeamCount = #3 f e)} \times 2/3 {f16\< fis g a b c cis d e} |
-  \appoggiatura e,16 f'8.->\fz cis16 \times 2/3 {e16( d) ais c( b) fis} |
-  g8.[(\p \grace {a32[ g fis g]} a16]) \times 2/3 {b16\< c d e f fis} |
-  \times 2/3 {g\f\> e c bes g e c\p d e f g aes} |
-  \times 2/3 {a bes b c_\markup{\italic cresc.} cis d dis e f fis g gis} |
+  \tuplet 3/2 {g32( \set stemLeftBeamCount = #3 f e)} \tuplet 3/2 {f16\< fis g a b c cis d e} |
+  \appoggiatura e,16 f'8.->\fz cis16 \tuplet 3/2 {e16( d) ais c( b) fis} |
+  g8.[(\p \grace {a32[ g fis g]} a16]) \tuplet 3/2 {b16\< c d e f fis} |
+  \tuplet 3/2 {g\f\> e c bes g e c\p d e f g aes} |
+  \tuplet 3/2 {a bes b c_\markup{\italic cresc.} cis d dis e f fis g gis} |
   a8 r fis,,4->(\f |
   g32) e' c g' e c' g e' fis, c' a ees' a, c fis, a |
   g4\trill a8\trill \afterGrace b(\trill {a16[ b])} |

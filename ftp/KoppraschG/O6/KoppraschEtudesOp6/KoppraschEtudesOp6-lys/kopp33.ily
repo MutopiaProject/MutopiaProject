@@ -3,7 +3,7 @@ koppThirtyThree = \relative c'
   \transposition f
   \time 2/4
   \partial 8 g8(\p
-  \override Beam #'auto-knee-gap = #1
+  \override Beam.auto-knee-gap = #1
   c16) r c'8( e16) r c,8( |
   b16) r d'8( f16) r g,,8( |
   c16) r e'8( g16) r e,8( |

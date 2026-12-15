@@ -3,7 +3,7 @@
 koppFiftyNine = \relative c'
 {
   \transposition f
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
   \time 2/4
   \partial 8 e8\p
   a e c'16( d32 c) b16 a |
@@ -28,19 +28,19 @@ koppFiftyNine = \relative c'
   \tempoMark "Variation."
   e16 |
   a32 e fis gis a gis a b c( d64 c) b32 c d c b a |
-  \times 2/3 {gis16 e fis gis a ais} b8 r16 e, |
+  \tuplet 3/2 {gis16 e fis gis a ais} b8 r16 e, |
   b'32( e, dis e) gis b, e gis b e, gis b d( e64 d) c32 b |
-  \times 2/3 {a16\< b c cis d dis\!} e8 r16 e |
-  a8.\f e32 c \times 2/3 {a16 e d c b a} |
-  \times 2/3 {gis b d} f32 gis b d f8 r16 b, |
-  \times 2/3 {c16->(\p b) a dis->( c) a e'( c) a e fis gis} |
-  \times 2/3 {a c d dis->( e) c} a8 r16 \bar "||"
+  \tuplet 3/2 {a16\< b c cis d dis\!} e8 r16 e |
+  a8.\f e32 c \tuplet 3/2 {a16 e d c b a} |
+  \tuplet 3/2 {gis b d} f32 gis b d f8 r16 b, |
+  \tuplet 3/2 {c16->(\p b) a dis->( c) a e'( c) a e fis gis} |
+  \tuplet 3/2 {a c d dis->( e) c} a8 r16 \bar "||"
 
   g16\p |
   c32 c, e g c e, g c e( f64 e d32 e) f( e d c) |
-  \times 2/3 {b16 d b g d b} g8 r16 g' |
+  \tuplet 3/2 {b16 d b g d b} g8 r16 g' |
   d'32( g, fis g) b( g b d) f( g64 f e32 f) g( f e d) |
-  \times 2/3 {c16 g' e c g e} c8 r16 g\f |
+  \tuplet 3/2 {c16 g' e c g e} c8 r16 g\f |
   c32( g) c e g c e g bes g e c \afterGrace bes8\trill {a16[( bes])} |
   a16 b32 cis d e f g a( e f e) g( f) a, d |
   c64 g a b c d e f g32( e) c g f( d) b g fis( g) a b |

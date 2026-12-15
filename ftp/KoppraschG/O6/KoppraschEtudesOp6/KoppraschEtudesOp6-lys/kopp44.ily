@@ -5,7 +5,7 @@ koppFortyFour = \relative c''
   \partial 4 c4\p |
   d( c d c |
   d8 c d c d c d c |
-  \times 2/3 {\cresc d8 c d} \times 2/3 {c d c} \times 2/3 {d c d} \times 2/3 {c d c} |
+  \tuplet 3/2 {d8\cresc c d} \tuplet 3/2 {c d c} \tuplet 3/2 {d c d} \tuplet 3/2 {c d c} |
   \repeat unfold 8 {d16 c} |
   d\f \repeat unfold 6 {c d} c b c) |
   e4. c8 g\> a16 g\! e8 c |
@@ -14,7 +14,7 @@ koppFortyFour = \relative c''
   d'4\p |
   e( d e d |
   e8 d e d e d e d |
-  \times 2/3 {\cresc e8 d e} \times 2/3 {d e d} \times 2/3 {e d e} \times 2/3 {d e d} |
+  \tuplet 3/2 {e8\cresc d e} \tuplet 3/2 {d e d} \tuplet 3/2 {e d e} \tuplet 3/2 {d e d} |
   \repeat unfold 8 {e16 d} |
   e\f \repeat unfold 6 {d e} d c d) |
   f4. d8 b( c16 b) g8 f |
@@ -57,13 +57,13 @@ koppFortyFour = \relative c''
   g,4\p |
   a( g a g |
   \repeat unfold 4 {a8 g} |
-  \repeat unfold 2 {\times 2/3 {a8 g a} \times 2/3 {g a g}} |
+  \repeat unfold 2 {\tuplet 3/2 {a8 g a} \tuplet 3/2 {g a g}} |
   \repeat unfold 15 {a16 g} fis g) |
   b4. g8 d( e16 d) b8 g |
   g( fis) fis4 r a'\p |
   b( a b a |
   \repeat unfold 4 {b8 a} |
-  \repeat unfold 2 {\times 2/3 {b8 a b} \times 2/3 {a b a}} |
+  \repeat unfold 2 {\tuplet 3/2 {b8 a b} \tuplet 3/2 {a b a}} |
   \repeat unfold 15 {b16 a} gis a) |
   c4. a8 fis g16 fis d8 c |
   c( b) b4 r g'\f |

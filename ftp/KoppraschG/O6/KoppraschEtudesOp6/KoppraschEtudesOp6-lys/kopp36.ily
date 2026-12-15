@@ -27,7 +27,7 @@ koppThirtySix = \relative c''
     bes g a f g8 c\f |
     f16 d e c d bes c a |
     d\p bes c a bes g a f |
-    e\cresc g f a g bes a c |
+    e g\cresc f a g bes a c |
     b d c e d f e g |
     f\f a d, f e g c, e |
     d f b, d c e g, bes |
@@ -49,7 +49,7 @@ koppThirtySix = \relative c''
     g bes a c bes fis g8 |
     des'16 g, bes e, g c, d e |
     f a g bes a e f8 |
-    e16\cresc g f a g bes a cis |
+    e16 g\cresc f a g bes a cis |
     d f e g f a f d |
     e\f cis e bes e a, e' g, |
     f a g bes a cis d8 |
