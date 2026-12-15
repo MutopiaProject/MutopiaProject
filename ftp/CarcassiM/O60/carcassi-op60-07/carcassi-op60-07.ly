@@ -1,7 +1,7 @@
 % Updated to Lilypond 2.4.2 by Ruud van Silfhout <Ruud.vanSilfhout@mutopiaproject.org> (31/Jan/2005)
 % Corrected Opus Number by Nick Payne, updated to v2.14.2 by Javier Ruiz-Alma
 
-\version "2.14.2"
+\version "2.26.0"
 
 \header {
   title =       "Etude 7"
@@ -21,7 +21,7 @@
   lastupdated = "2012-02-16"
 
   footer = "Mutopia-2012/12/01-300"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-0.5 MutopiaProject \hspace #-0.5 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-0.5 LilyPond \hspace #-0.5 \teeny .org } by \maintainer \hspace #-0.6 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 global = {
@@ -31,20 +31,11 @@ global = {
   \set Staff.instrumentName = "Guitar"
   {
     \clef violin \time 4/4 \key a \minor
-    \override TextScript   #'padding = #3
+    \override TextScript.padding = #3
     s1^\markup { "Allegro" }
-    \skip 1*7 \bar "||:" \break
+    \skip 1*7 \bar ".|:-||" \break
     \repeat volta 2 { \skip 1*20 }
   }
-}
-
-dim =  {
-  \set decrescendoText = \markup { \italic "dim." }
-  \set decrescendoSpanner = #'nil
-}
-cresc =  {
-  \set crescendoText = \markup { \italic "cresc." }
-  \set crescendoSpanner = #'nil
 }
 
 melody =  \relative c' {
@@ -57,7 +48,7 @@ melody =  \relative c' {
 
   % 5
 
-  \override TextSpanner #'(bound-details left text) = #"poco riten. "
+  \override TextSpanner.bound-details.left.text = #"poco riten. "
 
   a,[ a' a a]  c,[ a' a a]  f[ a a a]  e[ a a a]
   d,[ a' f' a,] c, a' e' a,]  b,[ gis' d' gis,]  a,[ a' c a]
@@ -66,7 +57,7 @@ melody =  \relative c' {
 
   % 9
 
-  \override TextSpanner #'(bound-details left text) = #" a tempo  "
+  \override TextSpanner.bound-details.left.text = #" a tempo  "
 
   c,,16[ \startTextSpan c' c c]  e,[ c' c c]
   a[ c c c]  g[ c c c \stopTextSpan ]
@@ -87,7 +78,7 @@ melody =  \relative c' {
 
   % 21
 
-  \override TextSpanner #'(bound-details left text) = #"poco riten. "
+  \override TextSpanner.bound-details.left.text = #"poco riten. "
 
   a,,16[ a' a a]  c,[ a' a a]  f[ a a a]  e[ a a a]
   d,[ a' f' a,] c, a' e' a,]  b,[ gis' d' gis,]  a,[ a' c a]
@@ -104,22 +95,22 @@ bass =  \relative c' {
   \stemDown
 
   a4_\f c f e |
-  \deprecateddim d \> c  b a \! |
-  d \deprecatedcresc dis \< e f \! | e e, \deprecateddim e'\> e, \! |
+  d\dim c  b a \! |
+  d dis\cresc e f \! | e e, e'\dim e, \! |
   a_\f c f e | d c b a |
-  d \< dis \deprecateddim e\!\>  e, a2\!_\p r
+  d \< dis e\!\dim  e, a2\!_\p r
 
   % 9
 
   c4_\f e a g | f e d d |
   g g, a b | c_\mf d e c |
-  f e\>  d\! fis \> | g\! f \>  e\! gis \> | a\! \deprecatedcresc a, \< d dis \!
+  f e\>  d\! fis \> | g\! f \>  e\! gis \> | a\! a,\cresc d dis \!
 
   % 16
 
   e_\mf s s s   e,2 d''8 c b a
   e4 s s s  e,2 d''8 c b a
-  \deprecatedcresc gis \< f e dis e d c b \!
+  gis\cresc f e dis e d c b \!
 
   % 21
 
@@ -142,10 +133,7 @@ bass =  \relative c' {
   \layout { }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 110 4)
-    }
+    \tempo 4 = 110
   }
 
 
