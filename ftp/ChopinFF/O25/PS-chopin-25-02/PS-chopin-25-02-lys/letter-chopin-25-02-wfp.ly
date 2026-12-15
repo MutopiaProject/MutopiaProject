@@ -15,7 +15,7 @@
 % deshalb habe ich eine Fein-Einstellung vorgenommen mit:
 %    (Y-offset . 52)
 % Das geht natuerlich nur im Zusammenhang mit:
-%    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+%    \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
 
 %%%   Tips for editing in English:   %%%
 %%%
@@ -32,7 +32,7 @@
 % fine by lilypond, so I've fine-tuned them with:
 %    (Y-offset . 52)
 % This is only possible together with:
-%    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+%    \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
 
 % Anmerkung zum Notentext auf Deutsch:
 % Das "dim. e piu rit." (Takt 66-67) habe ich ersetzt durch ein "dim.", aus
@@ -63,14 +63,14 @@
 %lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
-\version "2.8.1"
+\version "2.26.0"
 
 \header {
   filename      =       "letter-chopin-25-02-wfp.ly"
   title         =       \markup \fontsize #1 { "Etüde f-moll" }
   %subsubtitle   =       \lastupdated
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
-  opus          =       \markup \center-align { \fontsize #-11 " " \normalsize "Opus 25 Nr. 2" }
+  opus          =       \markup \center-column { \fontsize #-11 " " \normalsize "Opus 25 Nr. 2" }
   enteredby     =       "Roland Goretzki"
 
   mutopiatitle = "Etüde f-moll"
@@ -87,7 +87,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   lastupdated = "2006-05-09"
 
   footer = "Mutopia-2006/05/10-757"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -107,17 +107,17 @@ global = {
 \paper{
   % letter
   top-margin = .6\cm                  % letter
-  page-top-space = .8\cm              % letter
+  obsolete-page-top-space = .8\cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)              % letter
   left-margin = 1\cm                  % letter
   line-width = 19.79\cm               % letter
   paper-width = 8.5\in                % letter
   paper-height = 11\in                % letter
-  before-title-space = 0\cm           % letter
-  %after-title-space = 1\cm           % letter
-  printfirst-page-number = ##f        % letter
+  obsolete-before-title-space = 0\cm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)           % letter
+  %obsolete-after-title-space = 1\cm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)           % letter
+  print-first-page-number = ##f        % letter
   print-page-number = ##t             % letter
-  %between-system-space = 1\cm        % letter
-  between-system-padding = #.7        % letter
+  %obsolete-between-system-space = 1\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)        % letter
+  obsolete-between-system-padding = #.7  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)        % letter
   ragged-bottom=##f                   % letter
   ragged-last-bottom=##f              % letter
   bottom-margin = .6\cm               % letter
@@ -128,14 +128,14 @@ global = {
 %%%%%%%%%   Beginn des Definitionsteils   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %                                                                       %
 %
-TriolenZahlOben = \override TupletBracket #'direction = #1
-TriolenZahlUnten = \override TupletBracket #'direction = #-1
-KlammerWeg = \override TupletBracket #'bracket-visibility = ##f
-TriolenZahlWeg = \override TupletNumber #'transparent = ##t
-TriolenZahl = \override TupletNumber #'transparent = ##f
+TriolenZahlOben = \override TupletBracket.direction = #1
+TriolenZahlUnten = \override TupletBracket.direction = #-1
+KlammerWeg = \override TupletBracket.bracket-visibility = ##f
+TriolenZahlWeg = \override TupletNumber.transparent = ##t
+TriolenZahl = \override TupletNumber.transparent = ##f
 %
-HalbeSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 2)
-ViertelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 4)
+HalbeSpanner = \tupletSpan 2
+ViertelSpanner = \tupletSpan 4
 %
 oben = \change Staff = up
 unten = \change Staff = down
@@ -158,8 +158,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Text dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once)))
+$(define* (Text dx dy #:optional once)
+   (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -179,8 +179,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Bogen dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once)))
+$(define* (Bogen dx dy #:optional once)
+   (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -200,8 +200,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (PhrasierungsBogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once)))
+$(define* (PhrasierungsBogenKurve dy #:optional once)
+   (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -221,8 +221,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (BogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'height-limit dy once)))
+$(define* (BogenKurve dy #:optional once)
+   (mus:override 'Bottom 'Slur 'height-limit dy once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -242,8 +242,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (KlammerZahl dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once)))
+$(define* (KlammerZahl dx dy #:optional once)
+   (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -263,8 +263,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Finger dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once)))
+$(define* (Finger dx dy #:optional once)
+   (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -284,8 +284,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Dynamik dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once)))
+$(define* (Dynamik dx dy #:optional once)
+   (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -305,8 +305,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Akzent dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once)))
+$(define* (Akzent dx dy #:optional once)
+   (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -326,8 +326,8 @@ unten = \change Staff = down
                                          'grob-property property
                                          'grob-value val
                                          'symbol layout)))
-#(define* (Triole dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once)))
+$(define* (Triole dx dy #:optional once)
+   (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once))
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %                                                                       %
 %%%%%%%%%   Ende des Definitionsteils   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -339,292 +339,290 @@ unten = \change Staff = down
 rechts = \relative c'{
   \set Staff.midiMinimumVolume = #-.5
   \set Staff.midiMaximumVolume = #1
-  \context Voice = "rechts"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
-  \override GrandStaff.InstrumentName #'font-size = #'3
-  \set GrandStaff.instrument = \markup { \number { 14. } }
-  \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3.5)
-  \override Score.RehearsalMark #'self-alignment-X = #'-1
-  \mark \markup {
-    Presto {
-      (
-      \fontsize #'-2 { \general-align #Y #DOWN \note #"2" #.8 = 112 } )
+  \context Voice = "rechts" {
+    \override GrandStaff.InstrumentName.extra-offset = #'(-1.7 . -.6)
+    \override GrandStaff.InstrumentName.font-size = #'3
+    \set GrandStaff.instrumentName = \markup { \number { 14. } }
+    \once\override Score.RehearsalMark.extra-offset = #'(0 . 3.5)
+    \override Score.RehearsalMark.self-alignment-X = #'-1
+    \mark \markup {
+      Presto {
+        (
+        \fontsize #'-2 { \general-align #Y #DOWN \note {2} #.8 = 112 } )
+      }
     }
-  }
 %%%%%%%%%%%%%%%%%%%%%%
 %%%   Beginn   :   %%%
-  %
-  \set Staff.extraNatural = ##f
-  #(BogenKurve 5 #f)
-  #(Text -.4 1.8 #t)
-  #(Dynamik 0 -2.5 #t)
-  \once\override Voice.DynamicText #'transparent = ##t
-  c'4
-  \p
-  (
-  % _______________ % Auftakt __ >
-  \KlammerWeg\ViertelSpanner\TriolenZahlOben
-  \times 2/3 {
-    \override Fingering #'avoid-slur = #'inside
-    c8
-    -\markup { \dynamic p \italic { molto \hspace #'-.04 legato } }
-    des h c es des
-    #(Triole 0 .6 #t)
-    c des h!
-    #(Triole 0 1 #t)
-    c fis g
-    % ______________________________________ % Takt  1 __ >
-    \TriolenZahlWeg
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt  2 __ >
-    e f e dis e g b c b a b des!
-    % ______________________________________ % Takt  3 __ >
-    c des c h c g as b as g as e
-    % ______________________________________ % Takt  4 __ >
-    f g f e f c des es des c des h
-    % ______________________________________ % Takt  5 __ >
-    c des c h c g as b as g as f
-    % ______________________________________ % Takt  6 __ >
-    e g b des e g b des c b as g
-    % ______________________________________ % Takt  7 __ >
-    b c as g as f e g f e f des!
-    % ______________________________________ % Takt  8 __ >
-    c des h c es des c des h c fis g
-    % ______________________________________ % Takt  9 __ >
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt 10 __ >
-    es! f es d es g b c b a b f'
-    % ______________________________________ % Takt 11 __ >
-    es f es d es h c des c h c g
-    % ______________________________________ % Takt 12 __ >
-    as b! as g as e f g f e f des
-    % ______________________________________ % Takt 13 __ >
-    c des b g as b c des es f g as
-    % ______________________________________ % Takt 14 __ >
-    g as f es f des c des b c f, g
-    % ______________________________________ % Takt 15 __ >
-    as b as g as a b c b c f,!  g
-    % ______________________________________ % Takt 16 __ >
-    as! b as g as a b c b c f,! g
-    % ______________________________________ % Takt 17 __ >
-    as! b as g as b c des c h c des
-    % ______________________________________ % Takt 18 __ >
-    c des c h c des c des c des c des )
-    % ______________________________________ % Takt 19 __ >
-    c ( des h c es des c des h c fis g
-    % ______________________________________ % Takt 20 __ >
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt 21 __ >
-    e f e dis e g b c b a b des!
-    % ______________________________________ % Takt 22 __ >
-    c des c h c g as b as g as e
-    % ______________________________________ % Takt 23 __ >
-    f g f e f c des es des c des h
-    % ______________________________________ % Takt 24 __ >
-    c des c h c g as b as g as f
-    % ______________________________________ % Takt 25 __ >
-    e g b des e g b des c b as g
-    % ______________________________________ % Takt 26 __ >
-    b c as g as f e g f e f des
-    % ______________________________________ % Takt 27 __ >
-    c des h c es!  des c des h c fis g
-    % ______________________________________ % Takt 28 __ >
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt 29 __ >
-    es! f es d es g b c b a b f'
-    % ______________________________________ % Takt 30 __ >
-    es f es d es h c des c h c g
-    % ______________________________________ % Takt 31 __ >
-    as b! as g as e f g f e f des
-    % ______________________________________ % Takt 32 __ >
-    c des b g as b c des es f g as
-    % ______________________________________ % Takt 33 __ >
-    g as f es f des c des b c f, g
-    % ______________________________________ % Takt 34 __ >
-    as b as g as a b c b c f,!  g
-    % ______________________________________ % Takt 35 __ >
-    as! b as g as a b c b c f,! g
-    % ______________________________________ % Takt 36 __ >
-    as! b as g as b c des c h c des
-    % ______________________________________ % Takt 37 __ >
-    es f es f es des c des c des g,!  a
-    % ______________________________________ % Takt 38 __ >
-    b c b a b h c des c des g,!  a
-    % ______________________________________ % Takt 39 __ >
-    b! c b a b h c des c des g,! a
-    % ______________________________________ % Takt 40 __ >
-    b c b a b c d es d cis d es
-    % ______________________________________ % Takt 41 __ >
-    f g f g f es d es d es a, h
-    % ______________________________________ % Takt 42 __ >
-    c des! c h c g' as b! as g as e
-    % ______________________________________ % Takt 43 __ >
-    f g f es! des c b as g f g as
-    % ______________________________________ % Takt 44 __ >
-    g des' c h c g' as b!  as g as e
-    % ______________________________________ % Takt 45 __ >
-    f g f es! des c b as g f g as
-    % ______________________________________ % Takt 46 __ >
-    g g' f e des c b as g f g as
-    % ______________________________________ % Takt 47 __ >
-    g g' f e des c b as g f g as
-    % ______________________________________ % Takt 48 __ >
-    g des' c h c des c des c h c des
-    % ______________________________________ % Takt 49 __ >
-    c des c h c des c des c des c des)
-    % ______________________________________ % Takt 50 __ >
-    c8 ( des h c es des c des
-    % Vor dem folgenden h sollte ein Auflösungszeichen stehen:
-    h c fis g
-    % ______________________________________ % Takt 51 __ >
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt 52 __ >
-    e f e dis e g b c b a b des!
-    % ______________________________________ % Takt 53 __ >
-    c des c h c g as b as g as e
-    % ______________________________________ % Takt 54 __ >
-    f g f e f c des es des c des h
-    % ______________________________________ % Takt 55 __ >
-    c des c h c g as b as g as f
-    % ______________________________________ % Takt 56 __ >
-    e g b des e g
-    \override Fingering #'avoid-slur = #'outside
-    #(Text 0 1.3 #t)
-    b
-    ^\markup { \italic { poco rit. } }
-    )
-    \override Fingering #'avoid-slur = #'outside
-    des-. ( c-. b-. as-. g-. )
-    % ______________________________________ % Takt 57 __ >
-    #(Finger -.6 -2.1 #t)
-    #(BogenKurve 4 #t)
-    b
-    ^\markup { \italic { a tempo } }
-    ( c as g as f e g f e f
-    des
-    % ______________________________________ % Takt 58 __ >
-    c des h c es! des c des h c fis g
-    % ______________________________________ % Takt 59 __ >
-    c, des h c es des c des h c as' f
-    % ______________________________________ % Takt 60 __ >
-    e f e dis e g b c b a b des!
-    % ______________________________________ % Takt 61 __ >
-    c as' g ges f e es d des c ces b
-    % ______________________________________ % Takt 62 __ >
-    a as g f' des b g f des b g des'
-    % ______________________________________ % Takt 63 __ >
-    c des h c as b c des c des f es
-    % ______________________________________ % Takt 64 __ >
-    c des b! c es des b c as b des c
-    % ______________________________________ % Takt 65 __ >
-    #(Akzent 0 2 #t) #(Bogen 0 3 #t)
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=110
-    \override Fingering #'avoid-slur = #'outside
-    f,^> )
-    #(PhrasierungsBogenKurve 7 #t)
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=108
-    c'' \(
-    \override Fingering #'avoid-slur = #'inside
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=105
-    b
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=102
-    as
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=98
-    g
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=94
-    f
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=90
-    es
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=85
-    des
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=80
-    c
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=75
-    b
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=70
-    c
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=65
-    des
-    % ______________________________________ % Takt 66 __ >
-    c c' b as g f es des c b
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=35
-    c
-    \once\override Score.MetronomeMark #'transparent = ##t \tempo 2=10
+    %
+    \set Staff.extraNatural = ##f
+    #(BogenKurve 5 #f)
+    #(Text -.4 1.8 #t)
+    #(Dynamik 0 -2.5 #t)
+    \once\override Voice.DynamicText.transparent = ##t
+    c'4
+    \p
+    (
+    % _______________ % Auftakt __ >
+    \KlammerWeg\ViertelSpanner\TriolenZahlOben
+    \tuplet 3/2 {
+      \override Fingering.avoid-slur = #'inside
+      c8
+      -\markup { \dynamic p \italic { molto \hspace #'-.04 legato } }
+      des h c es des
+      #(Triole 0 .6 #t)
+      c des h!
+      #(Triole 0 1 #t)
+      c fis g
+      % ______________________________________ % Takt  1 __ >
+      \TriolenZahlWeg
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt  2 __ >
+      e f e dis e g b c b a b des!
+      % ______________________________________ % Takt  3 __ >
+      c des c h c g as b as g as e
+      % ______________________________________ % Takt  4 __ >
+      f g f e f c des es des c des h
+      % ______________________________________ % Takt  5 __ >
+      c des c h c g as b as g as f
+      % ______________________________________ % Takt  6 __ >
+      e g b des e g b des c b as g
+      % ______________________________________ % Takt  7 __ >
+      b c as g as f e g f e f des!
+      % ______________________________________ % Takt  8 __ >
+      c des h c es des c des h c fis g
+      % ______________________________________ % Takt  9 __ >
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt 10 __ >
+      es! f es d es g b c b a b f'
+      % ______________________________________ % Takt 11 __ >
+      es f es d es h c des c h c g
+      % ______________________________________ % Takt 12 __ >
+      as b! as g as e f g f e f des
+      % ______________________________________ % Takt 13 __ >
+      c des b g as b c des es f g as
+      % ______________________________________ % Takt 14 __ >
+      g as f es f des c des b c f, g
+      % ______________________________________ % Takt 15 __ >
+      as b as g as a b c b c f,!  g
+      % ______________________________________ % Takt 16 __ >
+      as! b as g as a b c b c f,! g
+      % ______________________________________ % Takt 17 __ >
+      as! b as g as b c des c h c des
+      % ______________________________________ % Takt 18 __ >
+      c des c h c des c des c des c des )
+      % ______________________________________ % Takt 19 __ >
+      c ( des h c es des c des h c fis g
+      % ______________________________________ % Takt 20 __ >
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt 21 __ >
+      e f e dis e g b c b a b des!
+      % ______________________________________ % Takt 22 __ >
+      c des c h c g as b as g as e
+      % ______________________________________ % Takt 23 __ >
+      f g f e f c des es des c des h
+      % ______________________________________ % Takt 24 __ >
+      c des c h c g as b as g as f
+      % ______________________________________ % Takt 25 __ >
+      e g b des e g b des c b as g
+      % ______________________________________ % Takt 26 __ >
+      b c as g as f e g f e f des
+      % ______________________________________ % Takt 27 __ >
+      c des h c es!  des c des h c fis g
+      % ______________________________________ % Takt 28 __ >
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt 29 __ >
+      es! f es d es g b c b a b f'
+      % ______________________________________ % Takt 30 __ >
+      es f es d es h c des c h c g
+      % ______________________________________ % Takt 31 __ >
+      as b! as g as e f g f e f des
+      % ______________________________________ % Takt 32 __ >
+      c des b g as b c des es f g as
+      % ______________________________________ % Takt 33 __ >
+      g as f es f des c des b c f, g
+      % ______________________________________ % Takt 34 __ >
+      as b as g as a b c b c f,!  g
+      % ______________________________________ % Takt 35 __ >
+      as! b as g as a b c b c f,! g
+      % ______________________________________ % Takt 36 __ >
+      as! b as g as b c des c h c des
+      % ______________________________________ % Takt 37 __ >
+      es f es f es des c des c des g,!  a
+      % ______________________________________ % Takt 38 __ >
+      b c b a b h c des c des g,!  a
+      % ______________________________________ % Takt 39 __ >
+      b! c b a b h c des c des g,! a
+      % ______________________________________ % Takt 40 __ >
+      b c b a b c d es d cis d es
+      % ______________________________________ % Takt 41 __ >
+      f g f g f es d es d es a, h
+      % ______________________________________ % Takt 42 __ >
+      c des! c h c g' as b! as g as e
+      % ______________________________________ % Takt 43 __ >
+      f g f es! des c b as g f g as
+      % ______________________________________ % Takt 44 __ >
+      g des' c h c g' as b!  as g as e
+      % ______________________________________ % Takt 45 __ >
+      f g f es! des c b as g f g as
+      % ______________________________________ % Takt 46 __ >
+      g g' f e des c b as g f g as
+      % ______________________________________ % Takt 47 __ >
+      g g' f e des c b as g f g as
+      % ______________________________________ % Takt 48 __ >
+      g des' c h c des c des c h c des
+      % ______________________________________ % Takt 49 __ >
+      c des c h c des c des c des c des)
+      % ______________________________________ % Takt 50 __ >
+      c8 ( des h c es des c des
+      % Vor dem folgenden h sollte ein Auflösungszeichen stehen:
+      h c fis g
+      % ______________________________________ % Takt 51 __ >
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt 52 __ >
+      e f e dis e g b c b a b des!
+      % ______________________________________ % Takt 53 __ >
+      c des c h c g as b as g as e
+      % ______________________________________ % Takt 54 __ >
+      f g f e f c des es des c des h
+      % ______________________________________ % Takt 55 __ >
+      c des c h c g as b as g as f
+      % ______________________________________ % Takt 56 __ >
+      e g b des e g
+      \override Fingering.avoid-slur = #'outside
+      #(Text 0 1.3 #t)
+      b
+      ^\markup { \italic { poco rit. } }
+      )
+      \override Fingering.avoid-slur = #'outside
+      des-. ( c-. b-. as-. g-. )
+      % ______________________________________ % Takt 57 __ >
+      #(Finger -.6 -2.1 #t)
+      #(BogenKurve 4 #t)
+      b
+      ^\markup { \italic { a tempo } }
+      ( c as g as f e g f e f
+      des
+      % ______________________________________ % Takt 58 __ >
+      c des h c es! des c des h c fis g
+      % ______________________________________ % Takt 59 __ >
+      c, des h c es des c des h c as' f
+      % ______________________________________ % Takt 60 __ >
+      e f e dis e g b c b a b des!
+      % ______________________________________ % Takt 61 __ >
+      c as' g ges f e es d des c ces b
+      % ______________________________________ % Takt 62 __ >
+      a as g f' des b g f des b g des'
+      % ______________________________________ % Takt 63 __ >
+      c des h c as b c des c des f es
+      % ______________________________________ % Takt 64 __ >
+      c des b! c es des b c as b des c
+      % ______________________________________ % Takt 65 __ >
+      #(Akzent 0 2 #t) #(Bogen 0 3 #t)
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=110
+      \override Fingering.avoid-slur = #'outside
+      f,^> )
+      #(PhrasierungsBogenKurve 7 #t)
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=108
+      c'' \(
+      \override Fingering.avoid-slur = #'inside
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=105
+      b
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=102
+      as
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=98
+      g
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=94
+      f
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=90
+      es
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=85
+      des
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=80
+      c
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=75
+      b
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=70
+      c
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=65
+      des
+      % ______________________________________ % Takt 66 __ >
+      c c' b as g f es des c b
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=35
+      c
+      \once\override Score.MetronomeMark.transparent = ##t \tempo 2=10
 %%%% ------------------------------------------ --- % MIDI
 %%%%   BEGINN    AUSTAUSCH - BLOCK   M I D I    --- % MIDI
 %%%%                                            --- % MIDI
-    %\times 2/3 { %                                     % MIDI
-    %\once\override Score.MetronomeMark %               % MIDI
-    %#'transparent = ##t \tempo 2=35 %                  % MIDI
-    %es16 %                                             % MIDI
-    %\once\override Score.MetronomeMark %               % MIDI
-    %#'transparent = ##t \tempo 2=15 %                  % MIDI
-    %des16. %                                           % MIDI
-    %\once\override Score.MetronomeMark %               % MIDI
-    %#'transparent = ##t \tempo 2=8 %                   % MIDI
-    %c32 %                                              % MIDI
-    %\once\override Score.MetronomeMark %               % MIDI
-    %#'transparent = ##t \tempo 2=50 %                  % MIDI
-    %} } %                                              % MIDI
-    %\stemUp                                            % MIDI
-    %\override Fingering #'avoid-slur = #'inside        % MIDI
-    %#(Dynamik .5 -2.4 #t)                              % MIDI
-    %c2-\f                                              % MIDI
-    %\arpeggio                                          % MIDI
-    %c4-\p c-\pp                                        % MIDI
+      %\tuplet 3/2 { %                                     % MIDI
+      %\once\override Score.MetronomeMark %               % MIDI
+      %#'transparent = ##t \tempo 2=35 %                  % MIDI
+      %es16 %                                             % MIDI
+      %\once\override Score.MetronomeMark %               % MIDI
+      %#'transparent = ##t \tempo 2=15 %                  % MIDI
+      %des16. %                                           % MIDI
+      %\once\override Score.MetronomeMark %               % MIDI
+      %#'transparent = ##t \tempo 2=8 %                   % MIDI
+      %c32 %                                              % MIDI
+      %\once\override Score.MetronomeMark %               % MIDI
+      %#'transparent = ##t \tempo 2=50 %                  % MIDI
+      %} } %                                              % MIDI
+      %\stemUp                                            % MIDI
+      %\override Fingering.avoid-slur = #'inside        % MIDI
+      %#(Dynamik .5 -2.4 #t)                              % MIDI
+      %c2-\f                                              % MIDI
+      %\arpeggio                                          % MIDI
+      %c4-\p c-\pp                                        % MIDI
 %%%%                                            --- % MIDI
 %%%%    Ende     AUSTAUSCH - BLOCK   M I D I    --- % MIDI
 %%%% ------------------------------------------ --- % MIDI
 %%% ------------------------------------------ --- % no-midi
 %%%   BEGINN    AUSTAUSCH - BLOCK nicht-midi   --- % no-midi
 %%%                                            --- % no-midi
-    \override Slur #'direction = #1 %                  % no-midi
-    \set fontSize = #-2 %                              % no-midi
-    #(Bogen -.2 1.5 #t) %                              % no-midi
-    \grace es ( %                                      % no-midi
-    <<
-      {
-        %                                             % no-midi
-        \unset fontSize %                                  % no-midi
-        des %                                              % no-midi
-        \once\override Score.MetronomeMark %               % no-midi
-        #'transparent = ##t \tempo 2=50 %                  % no-midi
-      } {
-        %                                              % no-midi
-        s16 %                                              % no-midi
-        \set fontSize = #-2 %                              % no-midi
-        \grace c8 ) %                                      % no-midi
-      }
-    >>
-  } %                                           % no-midi
-  \unset fontSize %                                  % no-midi
-  % ______________________________________ % Takt 67 __ >
-  \stemUp %                                          % no-midi
-  \override Fingering #'avoid-slur = #'inside %      % no-midi
-  #(Dynamik .7 -2 #t) %                              % no-midi
-  c2 -\pp \arpeggio c4 c %                           % no-midi
+      \override Slur.direction = #1 %                  % no-midi
+      \set fontSize = #-2 %                              % no-midi
+      #(Bogen -.2 1.5 #t) %                              % no-midi
+      \grace es ( %                                      % no-midi
+      <<
+        {
+          %                                             % no-midi
+          \unset fontSize %                                  % no-midi
+          des %                                              % no-midi
+          \once\override Score.MetronomeMark.transparent = ##t \tempo 2=50 % no-midi
+        } {
+          %                                              % no-midi
+          s16 %                                              % no-midi
+          \set fontSize = #-2 %                              % no-midi
+          \grace c8 ) %                                      % no-midi
+        }
+      >>
+    } %                                           % no-midi
+    \unset fontSize %                                  % no-midi
+    % ______________________________________ % Takt 67 __ >
+    \stemUp %                                          % no-midi
+    \override Fingering.avoid-slur = #'inside %      % no-midi
+    #(Dynamik .7 -2 #t) %                              % no-midi
+    c2 -\pp \arpeggio c4 c %                           % no-midi
 %%%                                            --- % no-midi
 %%%    Ende     AUSTAUSCH - BLOCK nicht-midi   --- % no-midi
 %%% ------------------------------------------ --- % no-midi
-  #(Finger .8 6.3 #t)
-  #(Akzent 0 .5 #t)
-  c1
-  ^\fermata
-  \)
-  % ______________________________________ % Takt 68 - % Takt 69 __ >
+    #(Finger .8 6.3 #t)
+    #(Akzent 0 .5 #t)
+    c1
+    ^\fermata
+    \)
+    % ______________________________________ % Takt 68 - % Takt 69 __ >
+  }
 }
 
 forte = \markup { \fontsize #-1.2 \dynamic f }
-cresc = \markup { \italic cresc. }
-dim = \markup { \italic dim. }
 rit = \markup { \italic rit. }
 
 keile = \relative c'{
   \stemUp
-  \override Score.DynamicTextSpanner #'font-size = #'0
+  \override Score.DynamicTextSpanner.font-size = #'0
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   s4
-  \times 2/3 {
+  \tuplet 3/2 {
     \TriolenZahlWeg\KlammerWeg\ViertelSpanner
     \hideNotes
     g8
@@ -632,12 +630,12 @@ keile = \relative c'{
     s s         s s s       s s s       s s s             % Takt  1
     s s s         s s s       s s s       s s s             % Takt  2
     s^\< s s      s s s       s s s       s s \! s          % Takt  3
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     #'((Y-offset . 44.7)) % mit Zeilen-Korrektur
     s^\> s s      s s s       s s s       s s s             % Takt  4
     s s s         s s s       s s s       s s \! s          % Takt  5
     s s s         s s s       s s s       s s s             % Takt  6
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     #'((Y-offset . 71.1)) % mit Zeilen-Korrektur
     s^\< s s      s s s       s s s       s s \! s          % Takt  7
     s^\> s s      s s s       s s s       s s \! s          % Takt  8
@@ -666,14 +664,14 @@ keile = \relative c'{
     s s s         s s s       s s s       s s s             % Takt 29
     s^\< s s      s s s       s s s       s s \! s          % Takt 30
     s s^\> s      s s s       s s s       s s s             % Takt 31
-    %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    %\overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     %#'(Y-offset . 31.5)
     s s s         s s s       s s s       s s s \!          % Takt 32
     s s s         s^\< s s    s s s       s s \! s          % Takt 33
     s^\> s s      s s s       s s s       s \! s s          % Takt 34
     #(Dynamik .5 3.4 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 35
-    %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    %\overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     %#'(Y-offset . 60)
     s2^\markup {
       \italic {
@@ -684,29 +682,31 @@ keile = \relative c'{
     s8 s s        s s s       s
     s^\< s    s s s             % Takt 37
     s s s \!      s^\> s s    s s s       s s s \!          % Takt 38
-    %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    %\overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     %#'(Y-offset . 89)
-    \setTextCresc
+    \crescTextCresc
     \set crescendoText = \markup { \raise #'-.5 \italic "cre" \hspace #3 }
-    \override DynamicTextSpanner #'dash-period = #'7.5
-    \override DynamicTextSpanner #'dash-fraction = #'.1
+    \override DynamicTextSpanner.dash-period = #'7.5
+    \override DynamicTextSpanner.dash-fraction = #'.1
     s s s         s s s       s^\< s s    s s s \!          % Takt 39
-    \setTextCresc
+    \crescTextCresc
     \set crescendoText = \markup { \raise #'-.5 \italic "scen" \hspace #2 }
     s s^\< s      s s s       s s s       s \!
     s^\markup { \italic do } s                            % Takt 40
+    \crescHairpin
     s s s         s s^\< s    s s s       s s s             % Takt 41
     s s s \!     ^\> s s s    s s s       s s \! s          % Takt 42
     s^\f s s      s^\< s s    s \! s s    s s s             % Takt 43
     s^\> s s      s s s       s s s       s s \! s          % Takt 44
     s^\p s s      s^\< s s    s s \! s    s s s             % Takt 45
     s^\> s s      s s \! s    s s s       s s s             % Takt 46
-    \setTextCresc
-    \override DynamicTextSpanner #'dash-period = #'8.7
+    \crescTextCresc
+    \override DynamicTextSpanner.dash-period = #'8.7
     \set crescendoText = \markup { \raise #-.5 \italic "smorz." \hspace #1 }
     s s s         s s s       s s s       s^\< s s          % Takt 47
     s s s         s s s       s s s       s s s             % Takt 48
     s s s \!      s s s       s
+    \crescHairpin
     s^\< s       s s s          % Takt 49
     s s s      s \!^\> s s    s s s       s s s \!          % Takt 50
     s^\markup { \italic { sempre \hspace #2.6 piano } }
@@ -724,14 +724,14 @@ keile = \relative c'{
     #(Text 1 2 #t)
     s^\markup { \italic poco \hspace #1 \dynamic rfz }
     s s         s s s       s s s       s s s             % Takt 62
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+    \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
     #'((Y-offset . 83.9)) % mit Zeilen-Korrektur
     s s s         s^\> s s    s s s       s s \! s          % Takt 63
     s^\p s s      s s s       s s s       s s s             % Takt 64
     s s s         s s s       s s s       s s s             % Takt 65
-    \setTextCresc
-    \override DynamicTextSpanner #'dash-period = #'8.7
-    \override DynamicTextSpanner #'dash-fraction = #'.13
+    \crescTextCresc
+    \override DynamicTextSpanner.dash-period = #'8.7
+    \override DynamicTextSpanner.dash-fraction = #'.13
     \set crescendoText = \markup { \raise #-.5 { \italic "dim." \hspace #.3 } }
     s s s         s s s       s s s       s^\< s s          % Takt 66
     s s s         s s s       s s s       s s s \!          % Takt 67
@@ -741,267 +741,268 @@ keile = \relative c'{
 }
 
 links = \relative c{
-  \context Voice = "links"
-  \set Staff.midiMinimumVolume = #-.5
-  \set Staff.midiMaximumVolume = #1
-  \once\override Voice.DynamicText #'transparent = ##t
-  r4^\ppp
-  % _______________ % Auftakt __ >
-  \KlammerWeg\HalbeSpanner\TriolenZahlOben
-  \times 2/3 {
-    \override Slur #'ratio = #'1
-    #(BogenKurve 4 #f)
-    #(KlammerZahl .3 -.5 #f)
-    e ( g' c, )
-    #(KlammerZahl .3 -.4 #t)
-    b! ( g' c, )
-    % _______________ % Takt  1 __ >
-    f, ( as' c, )
-    #(KlammerZahl .3 -.4 #t)
-    as ( as' c, )
-    % _______________ % Takt  2 __ >
-    \TriolenZahlUnten
-    #(Triole 0 2 #t)
-    \override Slur #'ratio = #'.25
-    #(BogenKurve 3 #f)
-    #(KlammerZahl -1 -6 #t)
-    \clef violin
-    g (
-    \once\override Stem #'direction = #1
-    b' e, )
-    #(Triole 0 1 #t)
-    #(KlammerZahl -.5 -6 #f)
-    des! (
-    \once\override Stem #'direction = #1
-    b' e, )
-    % _______________ % Takt  3 __ >
-    #(Triole 0 1.6 #t)
-    as, ( as' f )
-    #(Triole 0 1 #t)
-    c ( as' f )
-    % _______________ % Takt  4 __ >
-    \TriolenZahlOben
-    \override Slur #'ratio = #'1
-    #(BogenKurve 4 #f)
-    #(KlammerZahl -.2 -.3 #f)
-    \clef bass
-    b,, ( des' g, )
-    #(KlammerZahl .3 -.3 #t)
-    f ( des' g, )
-    % _______________ % Takt  5 __ >
-    c, ( c' as )
-    #(KlammerZahl .3 -.3 #t)
-    f ( c' as )
-    % _______________ % Takt  6 __ >
-    #(Bogen 0 .2 #t)
-    c, ( e' b )
-    #(KlammerZahl .3 -.3 #t)
-    g ( e' b )
-    % _______________ % Takt  7 __ >
-    \TriolenZahlWeg
-    #(Bogen 0 -.3 #f)
-    f ( f' c) as ( f' des )
-    % _______________ % Takt  8 __ >
-    e, ( g' c,) b ( g' c, )
-    % _______________ % Takt  9 __ >
-    f, ( as' c,) as ( as' c, )
-    % _______________ % Takt 10 __ >
-    \override Slur #'ratio = #'.25
-    \clef violin
-    #(Bogen 0 0 #f)
-    g (
-    \once\override Stem #'direction = #1
-    b' es,!) des! (
-    \once\override Stem #'direction = #1
-    b' es, )
-    % _______________ % Takt 11 __ >
-    #(BogenKurve 3 #f)
-    #(Bogen 0 0 #f)
-    as, ( as' es) c ( as' es )
-    % _______________ % Takt 12 __ >
-    \clef bass
-    \override Slur #'ratio = #'1
-    #(Bogen 0 -.3 #f)
-    des, ( f' b,) as ( f' b, )
-    % _______________ % Takt 13 __ >
-    es, ( es' c) as ( es' c )
-    % _______________ % Takt 14 __ >
-    es, ( es' des) g, ( es' des )
-    % _______________ % Takt 15 __ >
-    as, ( c' es,) fes-> ( des' es, )
-    % _______________ % Takt 16 __ >
-    as, ( c' es,) fes-> ( des' es, )
-    % _______________ % Takt 17 __ >
-    as, ( c' es, )
-    #(Bogen 0 0 #f)
-    c ( g' b
-  }
-  % _______________ % Takt 18 __ >
-  e) r r2
-  % _______________ % Takt 19 __ >
-  \KlammerWeg\HalbeSpanner\TriolenZahlOben
-  \times 2/3 {
-    #(Bogen 0 -.4 #f)
-    e,4 ( g' c,) b ( g' c, )
-    % _______________ % Takt 20 __ >
-    f, ( as' c,) as ( as' c, )
-    % _______________ % Takt 21 __ >
-    \clef violin
-    \override Slur #'ratio = #'.25
-    #(Bogen 0 0 #f)
-    g (
-    \once\override Stem #'direction = #1
-    b' e,) des! (
-    \once\override Stem #'direction = #1
-    b' e, )
-    % _______________ % Takt 22 __ >
-    as, ( as' f) c ( as' f )
-    % _______________ % Takt 23 __ >
-    \clef bass
-    \override Slur #'ratio = #'1
-    b,, ( des' g,) f ( des' g, )
-    % _______________ % Takt 24 __ >
-    c, ( c' as) f ( c' as )
-    % _______________ % Takt 25 __ >
-    c, ( e' b) g ( e' b )
-    % _______________ % Takt 26 __ >
-    #(Bogen 0 -.4 #f)
-    f ( f' c )
-    #(Bogen 0 0 #f)
-    as ( f' des )
-    % _______________ % Takt 27 __ >
-    #(Bogen 0 -.4 #f)
-    e, ( g' c,) b ( g' c, )
-    % _______________ % Takt 28 __ >
-    f, ( as' c,) as ( as' c, )
-    % _______________ % Takt 29 __ >
-    \clef violin
-    \override Slur #'ratio = #'.25
-    #(Bogen 0 0 #f)
-    g (
-    \once\override Stem #'direction = #1
-    b' es,!) des! (
-    \once\override Stem #'direction = #1
-    b' es, )
-    % _______________ % Takt 30 __ >
-    as, ( as' es) c ( as' es )
-    % _______________ % Takt 31 __ >
-    \clef bass
-    \override Slur #'ratio = #'1
-    des, ( f' b,) as ( f' b, )
-    % _______________ % Takt 32 __ >
-    es, ( es' c) as ( es' c )
-    % _______________ % Takt 33 __ >
-    es, ( es' des) g, ( es' des )
-    % _______________ % Takt 34 __ >
-    as, ( c' es,) fes-> ( des' es, )
-    % _______________ % Takt 35 __ >
-    as, ( c' es,) fes-> ( des' es, )
-    % _______________ % Takt 36 __ >
-    as, ( c' es,) ges, ( es'' b )
-    % _______________ % Takt 37 __ >
-    ges ( es' b) f ( es' a, )
-    % _______________ % Takt 38 __ >
-    b, ( des' f,) ges-> ( es'  f, )
-    % _______________ % Takt 39 __ >
-    b, ( des' f,) ges-> ( es'  f, )
-    % _______________ % Takt 40 __ >
-    b, ( des' f,) as,!  ( c' f, )
-    % _______________ % Takt 41 __ >
-    d ( c' f,) g, ( h' f )
-    % _______________ % Takt 42 __ >
-    c ( e' b!) as ( f' c )
-    % _______________ % Takt 43 __ >
-    c, ( des' as) f ( des' as )
-    % _______________ % Takt 44 __ >
-    c, ( e' b!) as ( f' c )
-    % _______________ % Takt 45 __ >
-    c, ( des' as) f ( des' as )
-    % _______________ % Takt 46 __ >
-    c, ( e' g,) f ( des' as )
-    % _______________ % Takt 47 __ >
-    c, ( e' g,) f ( des' as )
-    % _______________ % Takt 48 __ >
-    c, ( g' e')
-  } r2
-  % _______________ % Takt 49 __ >
-  r1
-  % _______________ % Takt 50 __ >
-  \KlammerWeg\HalbeSpanner\TriolenZahlOben
-  \times 2/3 {
-    #(Bogen 0 -.4 #f)
-    e,4 ( g' c,) b ( g' c, )
-    % _______________ % Takt 51 __ >
-    f, ( as' c,) as ( as' c, )
-    % _______________ % Takt 52 __ >
-    \clef violin
-    \override Slur #'ratio = #'.25
-    #(Bogen 0 0 #f)
-    g (
-    \once\override Stem #'direction = #1
-    b' e,) des! (
-    \once\override Stem #'direction = #1
-    b' e, )
-    % _______________ % Takt 53 __ >
-    as, ( as' f) c ( as' f )
-    % _______________ % Takt 54 __ >
-    \clef bass
-    \override Slur #'ratio = #'1
-    b,, ( des' g,) f ( des' g, )
-    % _______________ % Takt 55 __ >
-    c, ( c' as) f ( c' as )
-    % _______________ % Takt 56 __ >
-    c, ( e' b) g ( e' b )
-    % _______________ % Takt 57 __ >
-    f ( f' c) as ( f' des )
-    % _______________ % Takt 58 __ >
-    #(Bogen 0 -.4 #f)
-    e, ( g' c,) b ( g' c, )
-    % _______________ % Takt 59 __ >
-    f, ( as' c,) as ( as' c, )
-    % _______________ % Takt 60 __ >
-    \clef violin
-    \override Slur #'ratio = #'.25
-    #(Bogen 0 0 #f)
-    g (
-    \once\override Stem #'direction = #1
-    b' e,) des! (
-    \once\override Stem #'direction = #1
-    b' e, )
-    % _______________ % Takt 61 __ >
-    as, ( as' f) c ( as' f )
-    % _______________ % Takt 62 __ >
-    \clef bass
-    \override Slur #'ratio = #'1
-    b,, ( des' g,) f ( des' g, )
-    % _______________ % Takt 63 __ >
-    c, ( f' c) as ( f' des )
-    % _______________ % Takt 64 __ >
-    c, ( es'!  g,) f ( des' e, )
-    % _______________ % Takt 65 __ >
-    f ( as' c,) b ( g' des )
-    % _______________ % Takt 66 __ >
-    f, ( as' c,) b ( g' des )
-  }
-  % _______________ % Takt 67 __ >
-  <<
-    {
-      \tieNeutral
-      \set fingeringOrientations = #'(left)
-      #(Finger -1 0 #t)
-      <f, c' >1
-      \arpeggio
-      ~
-      #(Akzent 0 .8 #t)
-      <f c'>^\fermata
-    } \\ {
-      \oben \tieDown
-      \set fingeringOrientations = #'(left)
-      #(Finger -1 .2 #t)
-      <f' as > ~ <f as>
+  \context Voice = "links" {
+    \set Staff.midiMinimumVolume = #-.5
+    \set Staff.midiMaximumVolume = #1
+    \once\override Voice.DynamicText.transparent = ##t
+    r4^\ppp
+    % _______________ % Auftakt __ >
+    \KlammerWeg\HalbeSpanner\TriolenZahlOben
+    \tuplet 3/2 {
+      \override Slur.ratio = #'1
+      #(BogenKurve 4 #f)
+      #(KlammerZahl .3 -.5 #f)
+      e ( g' c, )
+      #(KlammerZahl .3 -.4 #t)
+      b! ( g' c, )
+      % _______________ % Takt  1 __ >
+      f, ( as' c, )
+      #(KlammerZahl .3 -.4 #t)
+      as ( as' c, )
+      % _______________ % Takt  2 __ >
+      \TriolenZahlUnten
+      #(Triole 0 2 #t)
+      \override Slur.ratio = #'.25
+      #(BogenKurve 3 #f)
+      #(KlammerZahl -1 -6 #t)
+      \clef violin
+      g (
+      \once\override Stem.direction = #1
+      b' e, )
+      #(Triole 0 1 #t)
+      #(KlammerZahl -.5 -6 #f)
+      des! (
+      \once\override Stem.direction = #1
+      b' e, )
+      % _______________ % Takt  3 __ >
+      #(Triole 0 1.6 #t)
+      as, ( as' f )
+      #(Triole 0 1 #t)
+      c ( as' f )
+      % _______________ % Takt  4 __ >
+      \TriolenZahlOben
+      \override Slur.ratio = #'1
+      #(BogenKurve 4 #f)
+      #(KlammerZahl -.2 -.3 #f)
+      \clef bass
+      b,, ( des' g, )
+      #(KlammerZahl .3 -.3 #t)
+      f ( des' g, )
+      % _______________ % Takt  5 __ >
+      c, ( c' as )
+      #(KlammerZahl .3 -.3 #t)
+      f ( c' as )
+      % _______________ % Takt  6 __ >
+      #(Bogen 0 .2 #t)
+      c, ( e' b )
+      #(KlammerZahl .3 -.3 #t)
+      g ( e' b )
+      % _______________ % Takt  7 __ >
+      \TriolenZahlWeg
+      #(Bogen 0 -.3 #f)
+      f ( f' c) as ( f' des )
+      % _______________ % Takt  8 __ >
+      e, ( g' c,) b ( g' c, )
+      % _______________ % Takt  9 __ >
+      f, ( as' c,) as ( as' c, )
+      % _______________ % Takt 10 __ >
+      \override Slur.ratio = #'.25
+      \clef violin
+      #(Bogen 0 0 #f)
+      g (
+      \once\override Stem.direction = #1
+      b' es,!) des! (
+      \once\override Stem.direction = #1
+      b' es, )
+      % _______________ % Takt 11 __ >
+      #(BogenKurve 3 #f)
+      #(Bogen 0 0 #f)
+      as, ( as' es) c ( as' es )
+      % _______________ % Takt 12 __ >
+      \clef bass
+      \override Slur.ratio = #'1
+      #(Bogen 0 -.3 #f)
+      des, ( f' b,) as ( f' b, )
+      % _______________ % Takt 13 __ >
+      es, ( es' c) as ( es' c )
+      % _______________ % Takt 14 __ >
+      es, ( es' des) g, ( es' des )
+      % _______________ % Takt 15 __ >
+      as, ( c' es,) fes-> ( des' es, )
+      % _______________ % Takt 16 __ >
+      as, ( c' es,) fes-> ( des' es, )
+      % _______________ % Takt 17 __ >
+      as, ( c' es, )
+      #(Bogen 0 0 #f)
+      c ( g' b
     }
-  >>
-  % _______________ % Takt 69 __ >
+    % _______________ % Takt 18 __ >
+    e) r r2
+    % _______________ % Takt 19 __ >
+    \KlammerWeg\HalbeSpanner\TriolenZahlOben
+    \tuplet 3/2 {
+      #(Bogen 0 -.4 #f)
+      e,4 ( g' c,) b ( g' c, )
+      % _______________ % Takt 20 __ >
+      f, ( as' c,) as ( as' c, )
+      % _______________ % Takt 21 __ >
+      \clef violin
+      \override Slur.ratio = #'.25
+      #(Bogen 0 0 #f)
+      g (
+      \once\override Stem.direction = #1
+      b' e,) des! (
+      \once\override Stem.direction = #1
+      b' e, )
+      % _______________ % Takt 22 __ >
+      as, ( as' f) c ( as' f )
+      % _______________ % Takt 23 __ >
+      \clef bass
+      \override Slur.ratio = #'1
+      b,, ( des' g,) f ( des' g, )
+      % _______________ % Takt 24 __ >
+      c, ( c' as) f ( c' as )
+      % _______________ % Takt 25 __ >
+      c, ( e' b) g ( e' b )
+      % _______________ % Takt 26 __ >
+      #(Bogen 0 -.4 #f)
+      f ( f' c )
+      #(Bogen 0 0 #f)
+      as ( f' des )
+      % _______________ % Takt 27 __ >
+      #(Bogen 0 -.4 #f)
+      e, ( g' c,) b ( g' c, )
+      % _______________ % Takt 28 __ >
+      f, ( as' c,) as ( as' c, )
+      % _______________ % Takt 29 __ >
+      \clef violin
+      \override Slur.ratio = #'.25
+      #(Bogen 0 0 #f)
+      g (
+      \once\override Stem.direction = #1
+      b' es,!) des! (
+      \once\override Stem.direction = #1
+      b' es, )
+      % _______________ % Takt 30 __ >
+      as, ( as' es) c ( as' es )
+      % _______________ % Takt 31 __ >
+      \clef bass
+      \override Slur.ratio = #'1
+      des, ( f' b,) as ( f' b, )
+      % _______________ % Takt 32 __ >
+      es, ( es' c) as ( es' c )
+      % _______________ % Takt 33 __ >
+      es, ( es' des) g, ( es' des )
+      % _______________ % Takt 34 __ >
+      as, ( c' es,) fes-> ( des' es, )
+      % _______________ % Takt 35 __ >
+      as, ( c' es,) fes-> ( des' es, )
+      % _______________ % Takt 36 __ >
+      as, ( c' es,) ges, ( es'' b )
+      % _______________ % Takt 37 __ >
+      ges ( es' b) f ( es' a, )
+      % _______________ % Takt 38 __ >
+      b, ( des' f,) ges-> ( es'  f, )
+      % _______________ % Takt 39 __ >
+      b, ( des' f,) ges-> ( es'  f, )
+      % _______________ % Takt 40 __ >
+      b, ( des' f,) as,!  ( c' f, )
+      % _______________ % Takt 41 __ >
+      d ( c' f,) g, ( h' f )
+      % _______________ % Takt 42 __ >
+      c ( e' b!) as ( f' c )
+      % _______________ % Takt 43 __ >
+      c, ( des' as) f ( des' as )
+      % _______________ % Takt 44 __ >
+      c, ( e' b!) as ( f' c )
+      % _______________ % Takt 45 __ >
+      c, ( des' as) f ( des' as )
+      % _______________ % Takt 46 __ >
+      c, ( e' g,) f ( des' as )
+      % _______________ % Takt 47 __ >
+      c, ( e' g,) f ( des' as )
+      % _______________ % Takt 48 __ >
+      c, ( g' e')
+    } r2
+    % _______________ % Takt 49 __ >
+    r1
+    % _______________ % Takt 50 __ >
+    \KlammerWeg\HalbeSpanner\TriolenZahlOben
+    \tuplet 3/2 {
+      #(Bogen 0 -.4 #f)
+      e,4 ( g' c,) b ( g' c, )
+      % _______________ % Takt 51 __ >
+      f, ( as' c,) as ( as' c, )
+      % _______________ % Takt 52 __ >
+      \clef violin
+      \override Slur.ratio = #'.25
+      #(Bogen 0 0 #f)
+      g (
+      \once\override Stem.direction = #1
+      b' e,) des! (
+      \once\override Stem.direction = #1
+      b' e, )
+      % _______________ % Takt 53 __ >
+      as, ( as' f) c ( as' f )
+      % _______________ % Takt 54 __ >
+      \clef bass
+      \override Slur.ratio = #'1
+      b,, ( des' g,) f ( des' g, )
+      % _______________ % Takt 55 __ >
+      c, ( c' as) f ( c' as )
+      % _______________ % Takt 56 __ >
+      c, ( e' b) g ( e' b )
+      % _______________ % Takt 57 __ >
+      f ( f' c) as ( f' des )
+      % _______________ % Takt 58 __ >
+      #(Bogen 0 -.4 #f)
+      e, ( g' c,) b ( g' c, )
+      % _______________ % Takt 59 __ >
+      f, ( as' c,) as ( as' c, )
+      % _______________ % Takt 60 __ >
+      \clef violin
+      \override Slur.ratio = #'.25
+      #(Bogen 0 0 #f)
+      g (
+      \once\override Stem.direction = #1
+      b' e,) des! (
+      \once\override Stem.direction = #1
+      b' e, )
+      % _______________ % Takt 61 __ >
+      as, ( as' f) c ( as' f )
+      % _______________ % Takt 62 __ >
+      \clef bass
+      \override Slur.ratio = #'1
+      b,, ( des' g,) f ( des' g, )
+      % _______________ % Takt 63 __ >
+      c, ( f' c) as ( f' des )
+      % _______________ % Takt 64 __ >
+      c, ( es'!  g,) f ( des' e, )
+      % _______________ % Takt 65 __ >
+      f ( as' c,) b ( g' des )
+      % _______________ % Takt 66 __ >
+      f, ( as' c,) b ( g' des )
+    }
+    % _______________ % Takt 67 __ >
+    <<
+      {
+        \tieNeutral
+        \set fingeringOrientations = #'(left)
+        #(Finger -1 0 #t)
+        <f, c' >1
+        \arpeggio
+        ~
+        #(Akzent 0 .8 #t)
+        <f c'>^\fermata
+      } \\ {
+        \oben \tieDown
+        \set fingeringOrientations = #'(left)
+        #(Finger -1 .2 #t)
+        <f' as > ~ <f as>
+      }
+    >>
+    % _______________ % Takt 69 __ >
+  }
 }
 
 %%%%%%%% Ende der einzelnen Stimmen
@@ -1023,7 +1024,7 @@ links = \relative c{
     >>
   >>
   \layout{
-    \context { \Score \override SpacingSpanner #'spacing-increment = #1.4 }
+    \context { \Score \override SpacingSpanner.spacing-increment = #1.4 }
   }
   \midi {
     \tempo 2=112
