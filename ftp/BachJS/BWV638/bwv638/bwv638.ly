@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "Es ist das Heil uns kommen her"
@@ -17,7 +17,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 638"
   footer = "Mutopia-2007/12/01-709"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -25,15 +25,15 @@
 global = {
   \key d \major
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 #(set-default-paper-size "a4" 'landscape)
 
 halsup        = { \stemUp \tieUp \slurUp }
 halsdown      = { \stemDown \tieDown \slurDown }
-shifttieupp   = { \once \override Tie #'extra-offset = #'( 0 . 0.9 ) }
+shifttieupp   = { \once \override Tie.extra-offset = #'( 0 . 0.9 ) }
 staffup       = { \change Staff = "right" \halsdown }
 staffdown     = { \change Staff = "left" \halsup }
 
@@ -143,10 +143,6 @@ left = {
 pedal = {
   \global
   \clef "bass"
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
-  #(override-auto-beam-setting '(end * * * *) 4 4)
   \relative d {
     \partial 4 d8 e
     \repeat volta 2 {
@@ -217,9 +213,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 62 4)
-    }
+    \tempo 4 = 62
   }
 }
