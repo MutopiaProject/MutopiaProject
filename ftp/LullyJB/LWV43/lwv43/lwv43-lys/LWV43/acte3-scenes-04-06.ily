@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Dorante, Monsieur Jourdain, Madame Jourdain, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorante."
   \texte \justify {
     Mon cher ami, Monsieur Jourdain, comment vous
@@ -481,7 +481,7 @@
   \scenePersonnages \justify {
     Dorante, Madame Jourdain, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorante."
   \texte \justify {
     Vous me semblez toute mélancolique : qu'avez-vous,
@@ -566,7 +566,7 @@
   \scenePersonnages \justify {
     Monsieur Jourdain, Madame Jourdain, Dorante, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Voilà deux cents louis bien comptés.

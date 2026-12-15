@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Madame Jourdain, Cléonte, Lucile, Covielle, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Madame Jourdain."
   \texte \justify {
     Je suis bien aise de vous voir, Cléonte, et vous voilà
@@ -28,7 +28,7 @@
     Monsieur Jourdain, Madame Jourdain, Cléonte,
     Lucile, Covielle, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Cléonte."
   \texte \justify {
     Monsieur, je n'ai voulu prendre personne pour vous
@@ -232,7 +232,7 @@
   \scenePersonnages \justify {
     Cléonte, Covielle.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Covielle."
   \texte \justify {
     Vous avez fait de belles affaires avec vos beaux
@@ -334,7 +334,7 @@
   \scenePersonnages \justify {
     Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Que diable est-ce là ! Ils n'ont rien que les grands
@@ -366,7 +366,7 @@
   \scenePersonnages \justify {
     Dorimène, Dorante, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Laquais."
   \texte \justify {
     Monsieur dit comme cela qu'il va venir ici tout à
@@ -479,7 +479,7 @@
   \scenePersonnages \justify {
     Monsieur Jourdain, Dorimène, Dorante, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain"
   \didascalie \justify {
     après avoir fait deux révérences, se trouvant

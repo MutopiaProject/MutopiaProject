@@ -3,9 +3,9 @@
   \new StaffGroupNoBar <<
     \newStaffWithLyrics <<
       \scoreInit \global
-      \override Staff . Clef #'full-size-change = ##t
+      \override Staff.Clef.full-size-change = ##t
       \set Staff . explicitClefVisibility = #end-of-line-invisible
-      \override Score.BreakAlignment #'break-align-orders =
+      \override Score.BreakAlignment.break-align-orders =
       ##(;; end-of-line:
          (instrument-name left-edge ambitus breathing-sign
                           clef key-cancellation key-signature
@@ -18,7 +18,7 @@
          (instrument-name left-edge ambitus breathing-sign
                           clef key-cancellation key-signature staff-bar
                           time-signature custos))
-      \override Score.PaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
       \includeNotes "voix"
     >>  \includeLyrics "paroles"
     \newStaff << \global \basse \includeNotes "basse" >>
@@ -27,5 +27,10 @@
     #(define tweak-key (*current-piece*))
     indent = \noindent
   }
-  \midi { \tempo 4 = 108 }
+
+  \midi {
+    \tempo 4 = 108
+  }
+
+
 }

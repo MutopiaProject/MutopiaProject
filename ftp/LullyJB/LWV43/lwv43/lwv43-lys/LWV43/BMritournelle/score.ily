@@ -8,11 +8,11 @@
     <<
       \context Voice = "haute-contre" <<
         \set Voice . autoBeaming = ##f
-        \override Score.VerticalAxisGroup #'remove-first = ##t
+        \override Score.VerticalAxisGroup.remove-first = ##t
         \global \voixHauteContre \includeNotes "voix-haute-contre"
       >>
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "paroles2" }
     >>
 
     \newStaffWithLyrics <<
@@ -30,7 +30,12 @@
   }
   \layout {
     #(define tweak-key (*current-piece*))
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \tempo 4 = 132 }
+
+  \midi {
+    \tempo 4 = 132
+  }
+
+
 }

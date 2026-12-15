@@ -27,5 +27,10 @@
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 144 }
+
+  \midi {
+    \tempo 4 = 144
+  }
+
+
 }

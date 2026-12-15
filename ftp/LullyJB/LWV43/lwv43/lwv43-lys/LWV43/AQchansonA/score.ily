@@ -7,8 +7,8 @@
         \scoreInit \global
         \voixHauteContre \includeNotes "haute-contre"
       >>
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "haute-contre-paroles1"
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "haute-contre-paroles2"
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "haute-contre-paroles1" }
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "haute-contre-paroles2" }
     >>
     <<
       \context Voice = "basse" <<
@@ -16,8 +16,8 @@
         \global
         \basse \includeNotes "voix-basse"
       >>
-      \lyricsto "basse" \new Lyrics \includeLyrics "basse-paroles1"
-      \lyricsto "basse" \new Lyrics \includeLyrics "basse-paroles2"
+      \new Lyrics \lyricsto "basse" { \includeLyrics "basse-paroles1" }
+      \new Lyrics \lyricsto "basse" { \includeLyrics "basse-paroles2" }
     >>
 
     \new Staff << \global \basse \includeNotes "basse" >>
@@ -27,5 +27,10 @@
     breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 2 = 80 }
+
+  \midi {
+    \tempo 2 = 80
+  }
+
+
 }

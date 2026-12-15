@@ -1,5 +1,5 @@
 \include "italiano.ly"
-\version "2.9.2"
+\version "2.26.0"
 
 %% Staff size
 #(set-global-staff-size 16)
@@ -7,7 +7,6 @@
 \include "common/loop-guile.ily"
 \include "common/figured-bass.ily"
 \include "common/functions.ily"
-\include "common/page-layout.ily"
 
 \layout {
   noindent = 0\mm
@@ -18,8 +17,8 @@
   \context {
     \Score
     \remove "Mark_engraver"
-    \override BarNumber #'padding = #2
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
+    \override BarNumber.padding = #2
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
     \accepts "StaffGroupNoBar"
   }
   \context {
@@ -56,13 +55,12 @@
   %%$  #(define page-breaking (if precomputed-number-of-lines-per-page
   %%$                             precomputed-page-breaks
   %%$                             naive-page-breaks))
-  #(define page-breaking naive-page-breaks)
 
-  after-title-space = 0.1 \mm
-  before-title-space = 0.1 \mm
-  between-title-space = 0.1 \mm
+  obsolete-after-title-space = 0.1 \mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)
+  obsolete-before-title-space = 0.1 \mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
+  obsolete-between-title-space = 0.1 \mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space)
 
-  between-system-space = 12 \mm
+  obsolete-between-system-space = 12 \mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
 
   ragged-bottom = ##t
   ragged-last-bottom = ##t
@@ -88,7 +86,7 @@
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   copyright = \markup \line { Copyright © 2005-2006 \maintainer }
-  longcopyright = \markup \center-align {
+  longcopyright = \markup \center-column {
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 2.5 License }
   }
@@ -96,17 +94,17 @@
 
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \box \center-align {
+    \box \center-column {
       \small \line {
         \copyright
-        \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux.free.fr>"
+        \with-url "http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux.free.fr>"
         \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org"
+        Typeset using \with-url "http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
+        $(string-append "version " (lilypond-version)) \hspace #-1 .
       }
       \small \line {
-        Sheet music from \with-url #"http://www.MutopiaProject.org"
+        Sheet music from \with-url "http://www.MutopiaProject.org"
         \line {
           \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0
           \teeny .org \hspace #0.5
@@ -118,7 +116,7 @@
       \teeny \line {
         Licensed under the Creative Commons Attributio 2.5 License,
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
+        \with-url "http://creativecommons.org/licenses/by/2.5"
         http://creativecommons.org/licenses/by/2.5
       }
     }

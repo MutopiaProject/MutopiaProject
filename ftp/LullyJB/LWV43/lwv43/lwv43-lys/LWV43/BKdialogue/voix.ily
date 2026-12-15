@@ -1,4 +1,4 @@
-\override TextScript #'padding = #2
+\override TextScript.padding = #2
 \voixTaille {
   re8^"Homme du bel air" sol8 sol8 sol8 la8 |
   si4. si8 si8 si8 do'8 re'8 |

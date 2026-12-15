@@ -33,7 +33,7 @@
         }
       >>
       \new Lyrics {
-        \override LyricText #'self-alignment-X = #LEFT
+        \override LyricText.self-alignment-X = #LEFT
         \includeLyrics "mufti-paroles"
       }
     >>
@@ -55,5 +55,10 @@
     >> \includeLyrics "paroles"
   >>
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 2 = 120 }
+
+  \midi {
+    \tempo 2 = 120
+  }
+
+
 }
