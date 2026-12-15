@@ -13,5 +13,5 @@
     indent = \noindent
     #(define tweak-key (*current-piece*))
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 132 4) } }
+  \midi { \tempo 4 = 132 }
 }
