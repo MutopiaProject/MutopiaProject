@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -30,7 +30,7 @@ trumpetOneMvtIII = \relative c''
     c'4\p r r |
     c r r |
     R2.*2 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     g4\< r r |
     g r r |
@@ -113,5 +113,5 @@ trumpetOneMvtIII = \relative c''
   c\ff r r |
   g\ff r r |
   e\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

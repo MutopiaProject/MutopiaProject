@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -35,7 +35,7 @@ violaMvtIII = \relative c
   {
     R2. |
     r4 r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     ees-.\semprePP |
     ees-. aes-. ees-. |
     aes-. ees-. aes-. |
@@ -61,7 +61,7 @@ violaMvtIII = \relative c
     bes4( d) bes-. |
     a( c) a-. |
     g( bes) bes-. |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     a-.\semprePP fis-. d'-. |
     d-. bes-. g-. |
     fis-. d'-. d-. |
@@ -85,7 +85,7 @@ violaMvtIII = \relative c
     ees bes c |
     f a c |
     g g a |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes-.\< c-. d-. |
     \crescHairpin
@@ -301,7 +301,7 @@ violaMvtIII = \relative c
   bes4( d) bes-. |
   a( c) a-. |
   g( bes) bes-. |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a-.\semprePP fis-. d'-. |
   d-. bes-. g-. |
   fis-. d'-. d-. |
@@ -427,5 +427,5 @@ violaMvtIII = \relative c
   ees4\ff r r |
   bes\ff r r |
   <ees bes ees,>\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

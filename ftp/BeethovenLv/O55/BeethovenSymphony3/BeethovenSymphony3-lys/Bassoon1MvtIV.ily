@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -74,7 +74,7 @@ bassoonOneMvtIV = \relative c'
   f4.( bes,8) |
   bes4.( f'8) |
   g4.( ees8) |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   ees4-.(\< d-.) |
   ees4.\sf e8-. |
@@ -153,10 +153,10 @@ bassoonOneMvtIV = \relative c'
   d' d, f' f, |
   fis'4\p r |
   R2*23 |
-  \repeat unfold 3 {r4 \times 2/3 {a,8\sf a a} |}
-  r4 \times 2/3 {g8 g g} |
-  r4 \times 2/3 {fis8 fis fis} |
-  r4 \times 2/3 {g8 g g} |
+  \repeat unfold 3 {r4 \tuplet 3/2 {a,8\sf a a} |}
+  r4 \tuplet 3/2 {g8 g g} |
+  r4 \tuplet 3/2 {fis8 fis fis} |
+  r4 \tuplet 3/2 {g8 g g} |
   a8 r a r |
   d r r4 |
   d2\ff |
@@ -165,7 +165,7 @@ bassoonOneMvtIV = \relative c'
   d16 d,( e fis g a bes c) | %Made slur start on second note like other parts
   \repeat unfold 2
   {
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4-.\sempreF d8.-. d16-. |
     d4-. d8.-. d16-. |
     d8.-. c16-. bes8.-. a16-. |
@@ -213,7 +213,7 @@ bassoonOneMvtIV = \relative c'
   g r |
   R2*3 |
   r8
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g(\pDolce b d) |
   f r r4 |
   r8 g,( c e) |
@@ -288,12 +288,12 @@ bassoonOneMvtIV = \relative c'
   bes4-. bes-. |
   bes4.\sf g8 |
   bes16( aes) f8-. aes16( g) ees8-. |
-  g4( f8) \times 2/3 {bes,16-. bes-. a-.} |
-  \times 2/3 {bes-. bes-. a-.} \times 2/3 {bes-. bes-. c-.}
-  \times 2/3 {d-. d-. ees-.} \times 2/3 {f-. f-. g-.} |
-  aes8-. aes-. aes-. \times 2/3 {bes,16-. bes-. a-.} |
-  \times 2/3 {bes-. bes-. c-.} \times 2/3 {d-. d-. ees-.}
-  \times 2/3 {f-. f-. g-.} \times 2/3 {aes-. aes-. g-.} |
+  g4( f8) \tuplet 3/2 {bes,16-. bes-. a-.} |
+  \tuplet 3/2 {bes-. bes-. a-.} \tuplet 3/2 {bes-. bes-. c-.}
+  \tuplet 3/2 {d-. d-. ees-.} \tuplet 3/2 {f-. f-. g-.} |
+  aes8-. aes-. aes-. \tuplet 3/2 {bes,16-. bes-. a-.} |
+  \tuplet 3/2 {bes-. bes-. c-.} \tuplet 3/2 {d-. d-. ees-.}
+  \tuplet 3/2 {f-. f-. g-.} \tuplet 3/2 {aes-. aes-. g-.} |
   aes4.( a8) |
   bes4.\sf g8 |
   f4.\sf c'8 |
@@ -315,7 +315,7 @@ bassoonOneMvtIV = \relative c'
   R2*6 |
   ces4-.\f ces-. |
   c2 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   cis4-.\semprePiuF cis-. |
   d2 |
   d4.\ff bes16 g |
@@ -368,7 +368,7 @@ bassoonOneMvtIV = \relative c'
   g-. ees-. g-. ees-. g ees bes'\sf g |
   bes g ees\sf bes ees bes g'\sf ees |
   g ees bes'\sf g bes g ees'\sf bes |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees-.\semprePiuF ees-. d-. c-. bes-. aes-. g-. f-. |
   ees-. ees-. d-. c-. bes-. aes-. g-. f-. |
   ees-. ees-. f-. g-. aes-. bes-. c-. d-. |

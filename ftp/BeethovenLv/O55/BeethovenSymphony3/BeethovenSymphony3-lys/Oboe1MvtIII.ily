@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -35,7 +35,7 @@ oboeOneMvtIII = \relative c'''
     d4 r r |
     R2.*2 |
     d2.-> |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4\semprePP r fis-. |
     g-. bes-. g-. |
     fis-. r a-. |
@@ -54,7 +54,7 @@ oboeOneMvtIII = \relative c'''
     ees |
     d4( f) d-. |
     c( ees) c-. |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes-.\< c-. d-. |
     ees\ff ees ees |
@@ -151,7 +151,7 @@ oboeOneMvtIII = \relative c'''
     \repeat unfold 3 {c2 c4 |}
     c4 r r |
     r r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     f\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
@@ -206,7 +206,7 @@ oboeOneMvtIII = \relative c'''
   d4 r r |
   R2.*2 |
   d2.-> |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4\semprePP r fis-. |
   g-. bes-. g-. |
   fis-. r a-. |
@@ -304,5 +304,5 @@ oboeOneMvtIII = \relative c'''
   bes\ff r r |
   f\ff r r |
   ees\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

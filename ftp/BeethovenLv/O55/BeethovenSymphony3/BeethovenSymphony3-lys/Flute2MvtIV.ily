@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -70,7 +70,7 @@ fluteTwoMvtIV = \relative c'''
 
   r8 |
   R2*4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   ees4(\< f) |
   ees4\sf r |
@@ -138,18 +138,18 @@ fluteTwoMvtIV = \relative c'''
   R2*8 |
   \repeat unfold 3
   {
-    r4 \times 2/3 {cis8\sf cis cis} |
+    r4 \tuplet 3/2 {cis8\sf cis cis} |
   }
-  r4 \times 2/3 {cis8 cis cis} |
-  r4 \times 2/3 {d8 d d} |
-  r4 \times 2/3 {b8 b b} |
+  r4 \tuplet 3/2 {cis8 cis cis} |
+  r4 \tuplet 3/2 {d8 d d} |
+  r4 \tuplet 3/2 {b8 b b} |
   a8 r a r |
   a r r4 |
   d2\ff |
   d4 d( |
   fis) g, |
   fis16( d e fis g a bes c) |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4-.\sempreF d8.-. d16-. |
   d4-. d8.-. d16-. |
   d8.-. c16-. bes8.-. a16-. |
@@ -259,7 +259,7 @@ fluteTwoMvtIV = \relative c'''
   \repeat tremolo 4 bes16) r16 bes bes bes |
   bes8 r r4 |
   R2*19 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   cis4-.\semprePiuF cis-. |
   c2 |
   bes\ff |
@@ -289,7 +289,7 @@ fluteTwoMvtIV = \relative c'''
   g-. ees-. g-. ees-. g ees bes'\sf g |
   bes g ees'\sf bes ees bes g\sf ees |
   \repeat unfold 2 {g ees g\sf ees} |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees'2\semprePiuF |
   ees |
   ees |

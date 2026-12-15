@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,7 +12,7 @@ clarinetTwoMvtI = \relative c''
   \repeat volta 2
   {
     R2.*17 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r4\< f f |
     c'2\fp g4( |
@@ -205,7 +205,7 @@ clarinetTwoMvtI = \relative c''
   a4\sf a a | a2 a4 |
   a a a | a2 a4\sf |
   bes bes bes | bes2 b4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2.\piuF | bes2. |
   bes2.~ | bes4 bes bes |
   a2\ff a4\sf |

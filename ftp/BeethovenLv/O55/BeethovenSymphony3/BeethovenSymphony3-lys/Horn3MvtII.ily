@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -10,7 +10,7 @@ hornThreeMvtII = \relative c''
   c2\p | c |
   c4 c8 c |
   R2*3 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \dimTextDecresc
   r8 g\> g g |
   c\p c16. c32 c8 r |
@@ -60,9 +60,9 @@ hornThreeMvtII = \relative c''
   e e |
   e8 r r4 |
   R2*7 |
-  \times 2/3 {r16 e\f e}
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  \times 2/3 {e\semprePiuF e e} \times 2/3 {\repeat tremolo 6 e16} |
+  \tuplet 3/2 {r16 e\f e}
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
+  \tuplet 3/2 {e\semprePiuF e e} \tuplet 3/2 {\repeat tremolo 6 e16} |
   e4. e8 |
   e4.\ff e8-.\sf |
   e4. e8-.\sf |

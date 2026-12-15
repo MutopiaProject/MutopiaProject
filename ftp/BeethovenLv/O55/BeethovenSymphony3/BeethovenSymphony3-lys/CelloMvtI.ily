@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -14,7 +14,7 @@ celloMvtI = \relative c
   {
     ees4( g bes) |
     ees,2( d4 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     cis2.~)\< |
     cis |
@@ -249,7 +249,7 @@ celloMvtI = \relative c
   e4-. bes'4.( g8) |
   e4-. g4.( c,8) |
   f8 f16( g) aes8-. f-. des-. c-. |
-  b[ \times 2/3 {g16( a b])} c8-. d-. c-. bes-. |
+  b[ \tuplet 3/2 {g16( a b])} c8-. d-. c-. bes-. |
   a8 g'16( a) b8-. g-. a-. b-. |
   c-. c16( b) c8-. d-. ees-. fis-. |
   g4 r r |
@@ -424,7 +424,7 @@ celloMvtI = \relative c
   } |
   \repeat unfold 2 { \tremolos #8 {ees2. | ees2} ees8\sf ees |}
   \tremolos #8 {
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     ees2.\piuF
   } |
   \tremolos #8 {\repeat unfold 3 {ees |}}

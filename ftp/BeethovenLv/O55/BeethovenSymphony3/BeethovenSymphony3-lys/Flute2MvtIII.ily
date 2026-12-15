@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -50,7 +50,7 @@ fluteTwoMvtIII = \relative c'''
     c r r |
     c r r |
     aes r r |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     d\< r r |
     bes r r |
@@ -166,5 +166,5 @@ fluteTwoMvtIII = \relative c'''
   ees\ff r r |
   d\ff r r |
   ees\ff r r |
-  R2.^\fermataMarkup
+  R2.^\fermata
 }
