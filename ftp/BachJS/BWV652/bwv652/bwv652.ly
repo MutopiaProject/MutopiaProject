@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -11,11 +11,11 @@
   lastupdated = "2008-02-23"
 
   title = "Komm, heiliger Geist, Herre Gott"
-  subtitle = \markup { \center-align { \normalsize "(Alio modo)" \large "a 2 Clav. e Pedale" } }
+  subtitle = \markup { \center-column { \normalsize "(Alio modo)" \large "a 2 Clav. e Pedale" } }
   composer = "Johann Sebastian Bach"
   opus="BWV 652"
   footer = "Mutopia-2008/02/25-1325"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -23,8 +23,8 @@
 global = {
   \key g \major
   \time 3/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
@@ -36,8 +36,8 @@ global = {
 #(set-global-staff-size 18)
 halsup            = { \stemUp \tieUp \slurUp }
 halsdown          = { \stemDown \tieDown \slurDown }
-shiftscriptright  = { \once \override Script #'extra-offset = #'( 0.5 . 0 ) }
-tsdown            = { \once \override TextScript #'extra-offset = #'(0 . -0.8) }
+shiftscriptright  = { \once \override Script.extra-offset = #'( 0.5 . 0 ) }
+tsdown            = { \once \override TextScript.extra-offset = #'(0 . -0.8) }
 
 sopran = {
   \new Voice \relative d'' {
@@ -45,7 +45,7 @@ sopran = {
     \partial 4 r4
     R2.*14
     %% Takt 15 ==================================================
-    r4 r4 \tsdown d^\markup { \hspace #0.3 \musicglyph #"scripts.mordent" \hspace #0.5 \musicglyph #"scripts.turn" }
+    r4 r4 \tsdown d^\markup { \hspace #0.3 \musicglyph "scripts.mordent" \hspace #0.5 \musicglyph "scripts.turn" }
     e4 d4.\prallprall c8
     h4.\prallprall c8 d4
     a2.
@@ -60,7 +60,7 @@ sopran = {
     R2.*10
     %% Takt 35 ==================================================
     R2.
-    d8.( e32 f) e4 \tsdown d8.^\markup { \hspace #2 \musicglyph #"scripts.turn" } e16
+    d8.( e32 f) e4 \tsdown d8.^\markup { \hspace #2 \musicglyph "scripts.turn" } e16
     a,4.\lineprall h8 c4
     h8. c32 a a4.\prallprall g16 a
     g2.~
@@ -78,7 +78,7 @@ sopran = {
     d2 r4
     R2.*19
     %% Takt 85 ==================================================
-    d4 \compressMusic #'( 5 . 6 ) g8. \set stemLeftBeamCount = #1 \set stemRightBeamCount = #3 a32 \set stemLeftBeamCount = #3 g a a4\prallmordent
+    d4 \scaleDurations #'( 5 . 6 ) g8. \set stemLeftBeamCount = #1 \set stemRightBeamCount = #3 a32 \set stemLeftBeamCount = #3 g a a4\prallmordent
     h4. c8 d4~
     d8. f32 e \appoggiatura d8 c2~
     c8 h a4.\prallprall g16 a
@@ -149,7 +149,7 @@ sopran = {
     e16 g a h c e, f g c, h' a h32 g
     fis!16 a h c d fis, g a d, c' h c32 a
     h16 d e fis g h, c d g, h a h32 g
-    \once \override Tie #'staff-position = #2 c2.~\mordent c4~ c16 d, e fis g a h c
+    \once \override Tie.staff-position = #2 c2.~\mordent c4~ c16 d, e fis g a h c
     %% Takt 195 =================================================
     d16 c d e a,4.\prallprall g16 a
     g2.~
@@ -164,10 +164,10 @@ alt = {
     \global
     \halsup
     \partial 4 h4\rest
-    \once \override MultiMeasureRest #'staff-position = #6 R2.
-    \once \override MultiMeasureRest #'staff-position = #4 R2.
-    \once \override MultiMeasureRest #'staff-position = #4 R2.
-    \once \override MultiMeasureRest #'staff-position = #4 R2.
+    \once \override MultiMeasureRest.staff-position = #6 R2.
+    \once \override MultiMeasureRest.staff-position = #4 R2.
+    \once \override MultiMeasureRest.staff-position = #4 R2.
+    \once \override MultiMeasureRest.staff-position = #4 R2.
     %% Takt  5 ==================================================
     h4\rest h\rest g
     h4 a4.\downprall g8
@@ -250,7 +250,7 @@ alt = {
     dis8 e fis4. g8
     a4. h8 g4
     fis4 e2~
-    e4 \once \override Tie #'staff-position = #3.2 d2~
+    e4 \once \override Tie.staff-position = #3.2 d2~
     d4. cis8 d e
     %% Takt 75 ==================================================
     a,4 d e
@@ -389,7 +389,7 @@ alt = {
     c8 cis d e d c
     d4 \clef "treble" fis'16\rest d e fis g4~
     g4 fis16\rest g, a h c4
-    a4 \clef "alto" g16\rest a, h c \once \override Tie #'staff-position = #2 d4~
+    a4 \clef "alto" g16\rest a, h c \once \override Tie.staff-position = #2 d4~
     %% Takt 190 =================================================
     d4 h'16\rest d, e fis g4~
     g4 h16\rest g a h c4
@@ -412,7 +412,7 @@ altzwei = {
     s2.*186
     s2 h8\rest \stemUp h
     \shiftOn c4 e,\rest e8\rest e
-    fis4 \clef "alto" f,\rest f8\rest \once \override Stem #'length = #6.3 fis
+    fis4 \clef "alto" f,\rest f8\rest \once \override Stem.length = #6.3 fis
     %% Takt 190 =================================================
     g4 a\rest c8\rest h
     c4 a\rest c8\rest e
@@ -425,7 +425,7 @@ tenor = {
     \global
     \halsdown
     \partial 4 d4
-    e4 \once \override Script #'extra-offset = #'(0 . 1.3) d4.\downprall c8
+    e4 \once \override Script.extra-offset = #'(0 . 1.3) d4.\downprall c8
     h4.\downprall c8 d4
     a2.
     h8. cis16 cis4.\prallprall h16 cis
@@ -696,7 +696,7 @@ pedal = {
     %% Takt 15 ==================================================
     g8 d' g f e d
     c4. h8 a4
-    g4 \once \override Tie #'staff-position = #4 g'2~
+    g4 \once \override Tie.staff-position = #4 g'2~
     g4 fis2
     g4 e a,
     %% Takt 20 ==================================================
@@ -724,8 +724,8 @@ pedal = {
     g8 h, c h c d
     g,8 a h g c d
     %% Takt 40 ==================================================
-    e8 c \once \override Tie #'staff-position = #4 g'2~
-    \once \override Tie #'staff-position = #4 g2.~
+    e8 c \once \override Tie.staff-position = #4 g'2~
+    \once \override Tie.staff-position = #4 g2.~
     g4 r r
     R2.
     R2.
@@ -927,9 +927,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 72 4)
-    }
+    \tempo 4 = 72
   }
 }
