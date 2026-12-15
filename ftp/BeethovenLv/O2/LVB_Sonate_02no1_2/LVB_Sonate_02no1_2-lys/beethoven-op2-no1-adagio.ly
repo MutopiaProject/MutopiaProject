@@ -4,7 +4,7 @@
 % for new additions
 %%--------------------------------------------------------------------
 
-\version "2.18.2"
+\version "2.26.0"
 
 %#(set-default-paper-size "letter")
 
@@ -40,7 +40,7 @@
   mutopiainstrument = "Piano"
 
   footer = "Mutopia-2015/11/15-2070"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
 
@@ -56,16 +56,16 @@ staffDown = \change Staff = "lower"
 dolceP = \markup \whiteout \concat { \italic dolce \hspace #0.4 \dynamic p }
 rf = #(make-dynamic-script "rf")
 txtRH = \markup \center-align \larger \italic "  R.H."
-txtSharpTurn = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "4321" \normalsize \musicglyph #"scripts.turn" \sharp } }
-txtNatTurnA = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column { \musicglyph #"scripts.turn" \tiny \natural } }
-txtNatTurnB = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph #"scripts.turn" \tiny \natural } }
-txtNatTurnC = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph #"scripts.turn" \tiny \natural } }
-txtTurnD = \markup { \override #'( baseline-skip . 2 ) \center-column { \musicglyph #"scripts.turn" \finger "4323" } }
-txtSharpTurnE = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "432" \normalsize \musicglyph #"scripts.turn" \sharp } }
+txtSharpTurn = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "4321" \normalsize \musicglyph "scripts.turn" \sharp } }
+txtNatTurnA = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column { \musicglyph "scripts.turn" \tiny \natural } }
+txtNatTurnB = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph "scripts.turn" \tiny \natural } }
+txtNatTurnC = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph "scripts.turn" \tiny \natural } }
+txtTurnD = \markup { \override #'( baseline-skip . 2 ) \center-column { \musicglyph "scripts.turn" \finger "4323" } }
+txtSharpTurnE = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "432" \normalsize \musicglyph "scripts.turn" \sharp } }
 
 omitDyn = \once\omit DynamicText
-scriptUnderSlur = \temporary \override TextScript #'avoid-slur = #'inside
-csBracket = \override PianoStaff.Arpeggio.stencil = #ly:arpeggio::brew-chord-bracket
+scriptUnderSlur = \temporary \override TextScript.avoid-slur = #'inside
+csBracket = \override PianoStaff.Arpeggio.stencil = #ly:chord-bracket::print
 hideTupletBracket = \temporary \override TupletBracket.bracket-visibility = ##f
 hideTupletNumber = \temporary \override TupletNumber.transparent = ##t
 textUnderSlur = {
@@ -80,7 +80,7 @@ textUnderSlur = {
                        \markup {
                          \override #'(baseline-skip . 1.2)
                          \center-column {
-                           \scale #'(1 . -1) \musicglyph #"ties.lyric.default"
+                           \scale #'(1 . -1) \musicglyph "ties.lyric.default"
                            \concat { #f1 \hspace #0.6 #f2 }
                          }
                        }
