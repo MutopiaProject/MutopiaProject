@@ -12,11 +12,9 @@
   %linewidth
   line-width = #(- paper-width (+ left-margin right-margin))
   %fonts
-  #(define fonts
-     (make-pango-font-tree "Georgia"
-                           "Trebuchet"
-                           "Courier"
-                           (/ mystaffsize 20)))
+  property-defaults.fonts.serif = "Georgia"
+  property-defaults.fonts.sans = "Trebuchet"
+  property-defaults.fonts.typewriter = "Courier"
   %footer
   oddFooterMarkup = \markup {
     \fill-line {
@@ -34,8 +32,8 @@
   \context {
     \Score
     %	bass figures settings
-    %	\override BassFigure #'font-size = #+1
-    \override BassFigure #'font-name = #'"Georgia"
+    %	\override BassFigure.font-size = #+1
+    \override BassFigure.font-name = #'"Georgia"
     figuredBassAlterationDirection = #RIGHT
     figuredBassPlusDirection = #RIGHT
     ignoreFiguredBassRest = ##f
