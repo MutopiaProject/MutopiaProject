@@ -124,7 +124,7 @@ theScore =  {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \score
 {
-  { \applyMusic #unfold-repeats \theScore }
+  { \unfoldRepeats \theScore }
   \midi{
     \tempo 2=72
     %\context { \defMidiDynamics }

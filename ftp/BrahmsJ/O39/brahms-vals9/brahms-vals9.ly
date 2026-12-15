@@ -111,8 +111,8 @@ StaffAVoiceB = \relative c {
 }
 \score {
   <<
-    \applyMusic #unfold-repeats \StaffAVoiceA
-    \applyMusic #unfold-repeats \StaffAVoiceB
+    \unfoldRepeats \StaffAVoiceA
+    \unfoldRepeats \StaffAVoiceB
   >>
   \midi {
     \tempo 4 = 136
