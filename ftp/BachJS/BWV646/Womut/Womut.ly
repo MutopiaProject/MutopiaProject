@@ -16,7 +16,7 @@
 
 \include "italiano.ly"
 \header {
-  title = \markup\center-align {"Wo soll ich fliehen hin" \fontsize #-1 \normal-text "Choral Schübler"}
+  title = \markup\center-column {"Wo soll ich fliehen hin" \fontsize #-1 \normal-text "Choral Schübler"}
   composer = "Bach"
   opus = "BWV 646"
   mutopiatitle = "Wo soll ich fliehen hin ?"
@@ -30,12 +30,12 @@
   maintainerEmail = "pierre@ssji.net"
   lastupdated = "2007-02-09"
   footer = "Mutopia-2007/03/15-925"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 \paper {
-  between-system-space = 1.0\cm
+  obsolete-between-system-space = 1.0\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   top-margin = 0.0\cm
   bottom-margin = 1.0 \cm
   raggedbottom=##f
@@ -45,7 +45,7 @@
   print-page-number = ##f
 }
 
-\version "2.10.10"
+\version "2.26.0"
 
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 19)
@@ -210,11 +210,11 @@ pieds = \relative do {
   %10
   si\rtoe la\rheel sol\rtoe sol8
 
-  ^\markup {"  "  \musicglyph #"scripts.upedalheel"}
+  ^\markup {"  "  \musicglyph "scripts.upedalheel"}
   %ça sert à écarter les doigtés pédale de la liaison
 
   (fad)
-  ^\markup {"  "  \musicglyph #"scripts.dpedaltoe"}
+  ^\markup {"  "  \musicglyph "scripts.dpedaltoe"}
   |
   fad2\rtoe r2 |
   %12
@@ -263,7 +263,7 @@ pieds = \relative do {
     \remove System_start_delimiter_engraver
   }
   <<
-    \new InnerStaffGroup
+    \new StaffGroup
     \with {systemStartDelimiter = #'SystemStartBrace }
     <<
       \new Staff
@@ -299,10 +299,7 @@ pieds = \relative do {
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 16)
-    }
+    \tempo 16 = 80
   }
 
 
