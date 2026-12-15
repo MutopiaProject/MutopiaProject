@@ -1,15 +1,14 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 violinPartI = \relative g {
   \key g \major
   \time 2/4
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \override Score.RehearsalMark
-  #'break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
 
   \repeat volta 2 {
     R2*8

@@ -1,6 +1,6 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 \include "defs.ly"
 
@@ -17,7 +17,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.instrumentName = \markup { "Violin" }
       \set Staff.midiInstrument = #"violin"
 
       \violinPartI
@@ -32,7 +32,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.instrumentName = \markup { "Violin" }
       \set Staff.midiInstrument = #"violin"
 
       \violinPartII
@@ -47,7 +47,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Violin" }
+      \set Staff.instrumentName = \markup { "Violin" }
       \set Staff.midiInstrument = #"violin"
 
       <<
