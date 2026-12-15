@@ -7,13 +7,13 @@
   fis8 d16( h) gis( h)  |
   e8 cis16( a) fis( a)  |
   gis16 h a cis h a  |
-  gis16 e32( \srbcsq fis \slbcsq gis fis e16) cis'8 -|  |
-  r16 fis,32( \srbcsq gis \slbcsq  a gis fis16) d'8 -|  |
-  r16 gis,32( \srbcsq a \slbcsq  h a gis16) e'8 -|  |
+  gis16 e32( \srbcsq fis \slbcsq gis fis e16) cis'8 -!  |
+  r16 fis,32( \srbcsq gis \slbcsq  a gis fis16) d'8 -!  |
+  r16 gis,32( \srbcsq a \slbcsq  h a gis16) e'8 -!  |
   r16 a,32 \srbcsq h \slbcsq cis( h a16) d32( cis h16)  |
   gis'16 e32( \srbcsq fis \slbcsq  gis fis e16) cis'32( h a16)  |
-  e8[ -| r16 a32( \srbcsq h \slbcsq  cis h a16)]  |
-  d,8[ -| r16 gis32( \srbcsq a \slbcsq h a gis16)]  |
+  e8[ -! r16 a32( \srbcsq h \slbcsq  cis h a16)]  |
+  d,8[ -! r16 gis32( \srbcsq a \slbcsq h a gis16)]  |
   a16 fis gis8. \trill a16  |
   a8[ r16 a,32( \srbcsq h \slbcsq cis h a16)]  |
   e8[ r16 a32( \srbcsq h \slbcsq cis h a16)]  |
@@ -26,7 +26,7 @@
   r16 e32( \srbcsq fis \slbcsq gis fis e16) a32( gis fis16)  |
   h16 e,32( \srbcsq fis \slbcsq gis fis e16) cis'32( h a16)  |
   e'4 r8  |
-  r16 e32( \srbcsq fis \slbcsq gis fis e16) h'8 -|  |
+  r16 e32( \srbcsq fis \slbcsq gis fis e16) h'8 -!  |
   R4.  |
   r16 h,32( \srbcsq cis \slbcsq dis cis h16) fis'8  |
   R4.  |
