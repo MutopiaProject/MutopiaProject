@@ -15,8 +15,6 @@ pianoRightPartIV = \relative c' {
   \override PianoStaff.NoteCollision #'merge-differently-dotted = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
-  \pageBreak
-
   % 1st Voice
   \voiceOne
   <<
