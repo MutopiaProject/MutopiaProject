@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "Wir glauben all an einen Gott"
@@ -17,7 +17,7 @@
   composer = \markup { \raise #1.2 "Johann Sebastian Bach" }
   opus = "BWV 681"
   footer = "Mutopia-2008/04/16-1377"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -25,14 +25,14 @@
 global = {
   \key h \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.0 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
@@ -50,16 +50,16 @@ sopran = {
     \global
     \halsup
     \partial 16 d16\rest
-    \override MultiMeasureRest #'staff-position = #4 R1
+    \override MultiMeasureRest.staff-position = #4 R1
     R1
     d4\rest d8\rest d16\rest e, h'8. a16 h8~ h32 a g fis
-    \once \override Tie #'staff-position = #-0.5 g2~ \once \override Tie #'staff-position = #-0.5 g8~ g32 g fis e \once \override Tie #'staff-position = #-2.5 fis4~
+    \once \override Tie.staff-position = #-0.5 g2~ \once \override Tie.staff-position = #-0.5 g8~ g32 g fis e \once \override Tie.staff-position = #-2.5 fis4~
     %% Takt  5 ==================================================
     fis d'8\rest d16\rest h e8.\mordent dis16 e8~ e32 d c h
     c4 cis\upmordent d8~ d32 d e fis fis8.\prallprall e32 fis
     g8. fis16 g8. a16 d,8. dis16 e8. fis16
-    h,8. h16 c8~ c32 h c d \once \override Tie #'staff-position = #4.5 e4~ \once \override Tie #'staff-position = #4.5 e8~ e32 g fis e
-    dis4 fis8\rest fis16\rest d cis!8.\prall h16 \once \override Tie #'staff-position = #1.5 c4~
+    h,8. h16 c8~ c32 h c d \once \override Tie.staff-position = #4.5 e4~ \once \override Tie.staff-position = #4.5 e8~ e32 g fis e
+    dis4 fis8\rest fis16\rest d cis!8.\prall h16 \once \override Tie.staff-position = #1.5 c4~
     %% Takt 10 ==================================================
     c8. fis,16 h4~ h8. e16 a,4~
     a8~ a32 a g fis g4~ g8 c32( h16.) a32( g16.) fis32( e16.)
@@ -75,7 +75,7 @@ sopran = {
     d8\rest d16\rest h e4~ e8. fis16 dis8.\prall e16
     e4~ e8~ e32 d! c! h c8~ c32 h a gis a8. dis,16
     %% Takt 15 ==================================================
-    dis8( \once \override Script #'extra-offset = #'( 0 . 0.5 ) e)^\fermata r4
+    dis8( \once \override Script.extra-offset = #'( 0 . 0.5 ) e)^\fermata r4
     \bar "|."
   }
 }
@@ -85,9 +85,9 @@ alt = {
     \global
     \halsdown
     \partial 16 c16\rest
-    c4\rest c8\rest c16\rest h \once \override Script #'extra-offset = #'( 0 . -3.5 ) e8.\mordent dis16 e8~ e32 d! c! h
+    c4\rest c8\rest c16\rest h \once \override Script.extra-offset = #'( 0 . -3.5 ) e8.\mordent dis16 e8~ e32 d! c! h
     c4 cis d8~ d32 e fis g a8. c,!16
-    c8~ c32 h cis dis e4~ \once \override Tie #'staff-position = #-5.5 e8~ e32 dis! cis! dis dis4_\prallmordent
+    c8~ c32 h cis dis e4~ \once \override Tie.staff-position = #-5.5 e8~ e32 dis! cis! dis dis4_\prallmordent
     e8~ e32 fis e dis e4~ e~ e8~ e32 e dis! cis
     %% Takt  5 ==================================================
     dis4 e\rest e\rest e8\rest e16\rest e
@@ -102,7 +102,7 @@ alt = {
     g4~ g8. fis16 g8. a16 fis4
     e2~ e4 \down \halsdown f,8\rest f16\rest a
     %% Takt 15 ==================================================
-    \once \override Slur #'extra-offset = #'( 0 . 0.2 ) a8( gis) d4\rest
+    \once \override Slur.extra-offset = #'( 0 . 0.2 ) a8( gis) d4\rest
   }
 }
 
@@ -112,8 +112,8 @@ bass = {
     \partial 16 e16
     h'8.\mordent a16 h8~ h32 a g fis g4 gis\prallmordent
     a8. g!16 a8~ a32 g fis e fis4 fis\upprall
-    \once \override Tie #'staff-position = #4 g4~ g8~ g32 fis g a h2~
-    h4~ h8~ h32 d! cis h \once \override Script #'extra-offset = #'( 0 . 0.5 ) ais4~\prall ais8~ ais32 fis gis ais
+    \once \override Tie.staff-position = #4 g4~ g8~ g32 fis g a h2~
+    h4~ h8~ h32 d! cis h \once \override Script.extra-offset = #'( 0 . 0.5 ) ais4~\prall ais8~ ais32 fis gis ais
     %% Takt  5 ==================================================
     h8. ais16 h8~ h32 a g! fis g4 gis\prall
     a4 r8 r16 a d8. cis!16 d8~ d32 c h a
@@ -139,7 +139,7 @@ bass = {
       }
       \new Voice {
         \halsdown h8. h,16
-        \once \override Tie #'staff-position = #0 e2~ e4 e,\rest
+        \once \override Tie.staff-position = #0 e2~ e4 e,\rest
         e4_\fermata e\rest
       }
     >>
@@ -191,9 +191,6 @@ left = {
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 60 4)
-    }
+    \tempo 4 = 60
   }
 }
