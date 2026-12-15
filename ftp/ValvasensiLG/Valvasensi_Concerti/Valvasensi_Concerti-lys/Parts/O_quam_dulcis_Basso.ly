@@ -4,7 +4,7 @@
   \key d \minor
   \clef bass
   \relative c' {
-    \set Score.measureLength = #(ly:make-moment 4 2)
+    \set Score.measureLength = #4/2
     g2 es d1 |
     d b4 c d es8 d |
     f1 f, |
@@ -21,9 +21,9 @@
     f d f2 b,1 |
     f'2 es d1 |
     b2 c d1 |
-    \set Score.measureLength = #(ly:make-moment 4 1)
+    \set Score.measureLength = 4
     c d1. d2 g,4 es' c d8 es |
-    \set Score.measureLength = #(ly:make-moment 4 2)
+    \set Score.measureLength = #4/2
     f2 d4 e8 f g2 c,4 d |
     es f g2 c,2. c4 |
     f2 es d2. d4 |
@@ -37,21 +37,21 @@
     f,4. g8 a4 b c f, c' f, |
     r1 d'2 c |
     g4. a8 b4 c d g, d' g, |
-    \set Score.measureLength = #(ly:make-moment 5 2)
+    \set Score.measureLength = #5/2
     r1
-    \once \override Staff.TimeSignature #'style = #'single-digit
+    \once \override Staff.TimeSignature.style = #'single-number
     \time 3/2
-    \set Score.measureLength = #(ly:make-moment 5 2)
+    \set Score.measureLength = #5/2
     f2 f g |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     a f g c2. c4 c2 |
     es es f g es f |
-    \set Score.measureLength = #(ly:make-moment 5 2)
+    \set Score.measureLength = #5/2
     b,2. b4 b2
     \time 4/4
-    \set Score.measureLength = #(ly:make-moment 5 2)
+    \set Score.measureLength = #5/2
     b1 |
-    \set Score.measureLength = #(ly:make-moment 7 1)
+    \set Score.measureLength = 7
     c d~ d g,\longa |
     \bar "|."
   }
