@@ -23,10 +23,10 @@
 \score {
   <<
     \include "Duetto-1/Soprano.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Duetto-1/VerseS.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Duetto-1/VerseS.ly" } }
 
     \include "Duetto-1/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Duetto-1/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Duetto-1/VerseA.ly" } }
 
     \include "Duetto-1/Basso.ly"
   >>
@@ -42,10 +42,10 @@
 \score {
   <<
     \include "Duetto-2/Soprano.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Duetto-2/VerseS.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Duetto-2/VerseS.ly" } }
 
     \include "Duetto-2/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Duetto-2/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Duetto-2/VerseA.ly" } }
 
     \include "Duetto-2/Basso.ly"
   >>
@@ -64,10 +64,10 @@
 \score {
   <<
     \include "Duetto-3/Soprano.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Duetto-3/VerseS.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Duetto-3/VerseS.ly" } }
 
     \include "Duetto-3/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Duetto-3/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Duetto-3/VerseA.ly" } }
 
     \include "Duetto-3/Basso.ly"
   >>

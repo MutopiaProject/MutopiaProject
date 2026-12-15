@@ -22,7 +22,7 @@
 \score {
   <<
     \include "1-Rec/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "1-Rec/Lyrics.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "1-Rec/Lyrics.ly" } }
 
     \include "1-Rec/BC.ly"
   >>
@@ -41,7 +41,7 @@
 \score {
   <<
     \include "2-Aria/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "2-Aria/Lyrics.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "2-Aria/Lyrics.ly" } }
 
     \include "2-Aria/BC.ly"
   >>
@@ -60,7 +60,7 @@
 \score {
   <<
     \include "3-Rec/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "3-Rec/Lyrics.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "3-Rec/Lyrics.ly" } }
 
     \include "3-Rec/BC.ly"
   >>
@@ -79,7 +79,7 @@
 \score {
   <<
     \include "4-Aria/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "4-Aria/Lyrics.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "4-Aria/Lyrics.ly" } }
 
     \include "4-Aria/BC.ly"
   >>
