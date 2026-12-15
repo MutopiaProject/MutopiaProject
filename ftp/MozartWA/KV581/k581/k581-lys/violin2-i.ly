@@ -75,7 +75,7 @@ violinIIFirstMov =  \relative cis'' {
     |  c) c4 c c c8 ~
     | c c4 c c c8(
     |  b) <b d>4 <b d> <b d> <b d>8(
-    | \lowerText   c)[\cresc c c c] c4 r
+    | c)[\cresc c c c] c4 r
     | r8  c[ c c] c4 r
     | r8  dis[ dis dis] dis4 r
 

@@ -33,8 +33,6 @@ lowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.0)
 
 LowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.5)
 
-cresc = #'(italic "cresc.")
-
 RaiseText = \once \override TextScript.extra-offset = #'(0 . 3)
 
 raiseText = \once \override TextScript.extra-offset = #'(0 . 1)
