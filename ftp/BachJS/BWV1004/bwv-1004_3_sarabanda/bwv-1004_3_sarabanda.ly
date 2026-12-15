@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 up = { \stemUp \slurUp \phrasingSlurUp \tieUp }
 down = { \stemDown \slurDown \phrasingSlurDown \tieDown }
@@ -9,7 +9,7 @@ sarabanda = \relative c'' {
   \key d \minor
   \time 3/4
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   <<
     {
@@ -23,9 +23,9 @@ sarabanda = \relative c'' {
       d8 a g'4 g16 f_( e f)
       s8 d4*1/2 cis8 b cis4		% kludge to avoid colliding with the e2. in the other voice
 
-      \bar ":|"
+      \bar ":|."
 
-      \up e8.( f32 g) \once \override Script #'extra-offset = #'(0.6 . 0.0) cis,4.-\trill cis8
+      \up e8.( f32 g) \once \override Script.extra-offset = #'(0.6 . 0.0) cis,4.-\trill cis8
       \repeat volta 2 {
         d16 c_( b c) b8 ~ b16 d( \neutral e g f a32 g)
         \up g4 f8 e f g
@@ -45,7 +45,7 @@ sarabanda = \relative c'' {
       \alternative {
         {
           d8. c16( bes a g f e d cis d32 e)
-          \up e'8.( f32 g) \once \override Script #'extra-offset = #'(0.6 . 0.0) cis,4.-\trill cis8
+          \up e'8.( f32 g) \once \override Script.extra-offset = #'(0.6 . 0.0) cis,4.-\trill cis8
         } {
           \neutral d16 d, f a g( f e d c bes) c( a)
         }
@@ -62,7 +62,7 @@ sarabanda = \relative c'' {
       f4 <e cis'> <d d'>
       << e'2. \\ a,2. >>
 
-      \bar ":|"
+      \bar ":|."
 
       <a cis>4 g2
       \repeat volta 2 {
@@ -120,13 +120,13 @@ sarabanda = \relative c'' {
   maintainerEmail = "bdesham@gmail.com"
 
   footer = "Mutopia-2008/10/29-1427"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \score {
   \sarabanda
   \layout {
-    \context { \Score \override SpacingSpanner #'spacing-increment = #1.0 }
+    \context { \Score \override SpacingSpanner.spacing-increment = #1.0 }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 60 4) } }
+  \midi { \tempo 4 = 60 }
 }
