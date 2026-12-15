@@ -1,4 +1,4 @@
-﻿\version "2.8.1"
+﻿\version "2.26.0"
 
 \header {
   mutopiatitle = "Schmücke dich, o liebe Seele"
@@ -18,32 +18,27 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 654"
   footer = "Mutopia-2006/05/07-753"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
 
 halsdown = { \stemDown \tieDown \slurDown }
 halsup = { \stemUp \tieUp \slurUp}
-mmrestdownn = { \once \override MultiMeasureRest #'staff-position = #-4 }
-mmrestup = { \once \override MultiMeasureRest #'staff-position = #4 }
-scriptdow = { \once \override Script #'extra-offset = #'(0 . -0.3) }
-scriptdownh = { \once \override Script #'extra-offset = #'(0 . -1.8) }
-scriptdownnn = { \once \override Script #'extra-offset = #'(0 . -3.3) }
+mmrestdownn = { \once \override MultiMeasureRest.staff-position = #-4 }
+mmrestup = { \once \override MultiMeasureRest.staff-position = #4 }
+scriptdow = { \once \override Script.extra-offset = #'(0 . -0.3) }
+scriptdownh = { \once \override Script.extra-offset = #'(0 . -1.8) }
+scriptdownnn = { \once \override Script.extra-offset = #'(0 . -3.3) }
 
 global = {
   \key es \major
   \time 3/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
-#(define set-script-property (lambda (script property value)
-                               (append! (cdr (assoc script default-script-alist))
-                                        (list (cons property value)))))
-#(set-script-property "prall" 'avoid-slur 'inside)
-
 sopran = {
   \new Voice \relative g' {
     \global
@@ -566,7 +561,7 @@ pedal = {
 \score {
   <<
     \new PianoStaff{
-      \set PianoStaff.instrument = \markup { \large "Manuale." }
+      \set PianoStaff.instrumentName = \markup { \large "Manuale." }
       <<
         \context Staff = right {
           \right
@@ -577,7 +572,7 @@ pedal = {
       >>
     }
     \context Staff = pedal {
-      \set Staff.instrument = \markup { \large "Pedale." \hspace #1.8 }
+      \set Staff.instrumentName = \markup { \large "Pedale." \hspace #1.8 }
       \pedal
     }
   >>
@@ -607,5 +602,10 @@ pedal = {
       }
     >>
   }
-  \midi{ \tempo 4 = 56 }
+
+  \midi {
+    \tempo 4 = 56
+  }
+
+
 }
