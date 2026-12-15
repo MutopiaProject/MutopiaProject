@@ -11,14 +11,14 @@
     \wordwrap {
       \italic Phaëton, tragédie mise en musique par Monsieur de Lully.
       Christophe Ballard, Paris, 1683.
-      \with-url #"http://www.library.unt.edu/music/special-collections/lully/browse/phaeton-1st-edition-1683"
+      \with-url "http://www.library.unt.edu/music/special-collections/lully/browse/phaeton-1st-edition-1683"
       \tiny \typewriter "http://www.library.unt.edu"
     }
     \hspace #1
     \wordwrap {
       \italic { Théâtre de Mr Quinault, } T. 5, contenant ses tragédies, comédies et opéras.
       P. Ribou, Paris, 1715.
-      \with-url #"http://gallica.bnf.fr/ark:/12148/bpt6k73858n"
+      \with-url "http://gallica.bnf.fr/ark:/12148/bpt6k73858n"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
   }
@@ -55,12 +55,12 @@ page lviii manquante (mesures 73 à 79)
   \pageBreak
 
   %% Table of contents
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {
   \paper { #(define page-breaking ly:minimal-breaking) }
-  \markuplines {
+  \markuplist {
     \with-line-width-ratio #0.6
     \override-lines #'(baseline-skip . 3.5) {
       \vspace #3

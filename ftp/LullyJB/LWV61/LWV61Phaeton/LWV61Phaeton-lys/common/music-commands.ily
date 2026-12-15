@@ -1,4 +1,4 @@
-\version "2.11.57"
+\version "2.26.0"
 %%% -*- Mode: scheme -*-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -22,7 +22,7 @@ belongs to list2 under test."
        (and (list? x) (every symbol? x))))
 
 keepWithTag =
-#(define-music-function (parser location tags music)
+#(define-music-function (tags music)
    (symbol-or-symbols? ly:music?)
    (if tags
        (music-filter
@@ -39,7 +39,7 @@ keepWithTag =
        music))
 
 tag =
-#(define-music-function (parser location tags arg)
+#(define-music-function (tags arg)
    (symbol-or-symbols? ly:music?)
    "Add @var{tags} (a single tag or a list of tags) to the @code{tags} 
 property of @var{arg}."
@@ -55,11 +55,11 @@ property of @var{arg}."
 %%%
 
 alternatives =
-#(define-music-function (parser location first second) (ly:music? ly:music?)
+#(define-music-function (first second) (ly:music? ly:music?)
    #{
      \set Score.repeatCommands = #'((volta "1."))
      $first
-     \bar ":|"
+     \bar ":|."
      \set Score.repeatCommands = #'((volta #f) (volta "2."))
      $second
      \set Score.repeatCommands = #'((volta #f))
@@ -71,7 +71,7 @@ alternatives =
 %%%
 
 smallNotes =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (let ((note-count 0))
      (music-map (lambda (event)
                   (if (eqv? (ly:music-property event 'name) 'NoteEvent)
@@ -86,19 +86,19 @@ smallNotes =
                                  (dot-count (ly:duration-dot-count duration))
                                  (log (ly:duration-log duration)))
                             (set! (ly:music-property event 'duration)
-                                  (ly:make-duration log dot-count 2 3))))
+                                  (ly:make-duration log dot-count 2/3))))
                       event)
                     music)))
    #{
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Stem #'font-size = #-3
-     \override Voice.NoteHead #'font-size = #-3
-     \override Voice.Accidental #'font-size = #-4
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Stem.font-size = #-3
+     \override Voice.NoteHead.font-size = #-3
+     \override Voice.Accidental.font-size = #-4
      $music
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Stem #'font-size
-     \revert Voice.NoteHead #'font-size
-     \revert Voice.Accidental #'font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Stem.font-size
+     \revert Voice.NoteHead.font-size
+     \revert Voice.Accidental.font-size
    #})
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -107,13 +107,13 @@ smallNotes =
 %%%
 
 custosNote =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (make-music 'SequentialMusic
                'elements (list #{
-                 \once \override Voice.NoteHead #'stencil = #ly:text-interface::print
-                 \once \override Voice.NoteHead #'text =
+                 \once \override Voice.NoteHead.stencil = #ly:text-interface::print
+                 \once \override Voice.NoteHead.text =
                  #(markup #:null #:raise 0.0 #:musicglyph "custodes.mensural.u0")
-                 \once \override Voice.Stem #'stencil = ##f #}
+                 \once \override Voice.Stem.stencil = ##f #}
                                note)))
 
 %%%
@@ -121,54 +121,53 @@ custosNote =
 %%%
 
 forceStemLength =
-#(define-music-function (parser location length music) (number? ly:music?)
+#(define-music-function (length music) (number? ly:music?)
    #{
-     \override Voice.Stem #'details = #`((lengths . (,$length))
-                                         (beamed-lengths . (,(- $length 1.0)))
-                                         (beamed-minimum-free-lengths . (,(- $length 1.0)))
-                                         (beamed-extreme-minimum-free-lengths . (,(- $length 1.0)))
-                                         (stem-shorten . (1.0 0.5)))
+     \override Voice.Stem.details = #`((lengths . (,length))
+                                       (beamed-lengths . (,(- length 1.0)))
+                                       (beamed-minimum-free-lengths . (,(- length 1.0)))
+                                       (beamed-extreme-minimum-free-lengths . (,(- length 1.0)))
+                                       (stem-shorten . (1.0 0.5)))
      $music
-     \revert Voice.Stem #'details
+     \revert Voice.Stem.details
    #})
 
-shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
+shiftOnce = { \once \override NoteColumn.horizontal-shift = #1 }
 
 %%%
 %%% Misc utilities
 %%%
 
 altKeys =
-#(define-music-function (parser location fractions) (list?)
+#(define-music-function (fractions) (list?)
    (let ((num1 (number->string (car fractions)))
          (den1 (number->string (cadr fractions)))
          (num2 (number->string (caddr fractions)))
          (den2 (number->string (cadddr fractions))))
      #{
-       \once \override Staff.TimeSignature #'stencil = #ly:text-interface::print
-       \once \override Staff.TimeSignature #'text =
+       \once \override Staff.TimeSignature.stencil = #ly:text-interface::print
+       \once \override Staff.TimeSignature.text =
        #(markup #:override '(baseline-skip . 0)
-                #:number #:line (#:center-column ($num1 $den1)
+                #:number #:line (#:center-column (num1 den1)
                                                  #:hspace 0.5
-                                                 #:center-column ($num2 $den2)))
+                                                 #:center-column (num2 den2)))
      #}))
 
-fractionTime = \once \override Staff.TimeSignature #'style = #'numbered
-cTime = \once \override Staff.TimeSignature #'style = #'C
-digitTime = \once \override Staff.TimeSignature #'style = #'single-digit
+fractionTime = \once \override Staff.TimeSignature.style = #'numbered
+cTime = \once \override Staff.TimeSignature.style = #'C
+digitTime = \once \override Staff.TimeSignature.style = #'single-number
 
 instrumentName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{ \set Staff.instrumentName = \markup \large $name #})
 
 characterName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{ \set Staff . instrumentName = \markup \large \smallCaps $name #})
 
 midiTempo =
-#(define-music-function (parser location quater-nb-par-min) (number?)
-   #{ \set Score . tempoWholesPerMinute =
-      #(ly:make-moment $(/ quater-nb-par-min 4) 1 0 1) #})
+#(define-music-function (quater-nb-par-min) (number?)
+   #{ \set Score.tempoWholesPerMinute = #(/ quater-nb-par-min 4) #})
 
 %%%
 %%% On-demand hara-kiri
@@ -187,12 +186,12 @@ revertNoHaraKiri = \unset Staff.keepAliveInterfaces
 
 %%%
 ifLetter =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (eqv? #t (ly:get-option 'letter))
        music
        (make-music 'Music 'void #t)))
 unlessLetter =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (not (eqv? #t (ly:get-option 'letter)))
        music
        (make-music 'Music 'void #t)))
