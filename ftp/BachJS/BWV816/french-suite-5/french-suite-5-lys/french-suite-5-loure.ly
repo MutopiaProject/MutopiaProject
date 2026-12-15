@@ -1,4 +1,4 @@
-\version "2.11.46"
+\version "2.26.0"
 
 \header {
   title        = "French Suite V: Loure"
@@ -19,7 +19,7 @@
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
   footer = "Mutopia-2008/06/17-99"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
@@ -42,25 +42,25 @@ StaffDown = {
 }
 
 NoCut = {
-  \override Grace.Stem   #'stroke-style = #'()
+  \override Grace.Flag.stroke-style = #'()
 }
 VoiceI =  \relative c'' {
   \voiceOne
   \repeat volta 2 {
     d8 b4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut a8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     g2.~ g4. a8 b4
     a2.~ a4. b8 c4
     d4. g8 e4 c4.\prall b8 c16 a b8
     b4.\prall a8 g4 g4.\arpeggio b8 d4
     g4.\mordent a8 b4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut d,8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     c4. e8 a4
     dis,16 e fis g a c b a g a fis8 g2.~
@@ -70,16 +70,16 @@ VoiceI =  \relative c'' {
   \repeat volta 2 {
     a'8 fis4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut e8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d2.~ d4. e8 fis4
     g2.~ g4. a8 b4
     c16 b a gis a8. e16 f4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut c8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     b4. f'8 e4
     c4.\prall b8 a4 a4~ a16 c b a e'4
@@ -104,7 +104,7 @@ VoiceXa =  \relative c' {
     s1.
     \stemUp \tieUp \shiftOff
     b8 \rest  d8[ b g] s1
-    \revert Rest #'extra-offset
+    \revert Rest.extra-offset
     s1.*5
     \shiftOn
     d2.~ d4.
@@ -122,11 +122,11 @@ VoiceXb =  \relative c'' {
     s4.
     s1.
     s4
-    \override Stem   #'thickness = #0.0
-    \override NoteHead   #'transparent  = ##t
+    \override Stem.thickness = #0.0
+    \override NoteHead.transparent  = ##t
     b4 ~
-    \revert Stem #'thickness
-    \revert NoteHead #'transparent
+    \revert Stem.thickness
+    \revert NoteHead.transparent
     \shiftOnn
     b~ b4  s2
     s1.*5
@@ -146,13 +146,13 @@ VoiceXc =  \relative c'' {
     s4.
     s1.
     s8
-    \override Stem   #'thickness = #0.0
-    \override NoteHead   #'transparent  = ##t
-    \override Dots   #'transparent = ##t
+    \override Stem.thickness = #0.0
+    \override NoteHead.transparent  = ##t
+    \override Dots.transparent = ##t
     d4.~
-    \revert Stem #'thickness
-    \revert NoteHead #'transparent
-    \revert Dots #'transparent
+    \revert Stem.thickness
+    \revert NoteHead.transparent
+    \revert Dots.transparent
     \shiftOn
     d4~ d4 s2
     s1.*5
@@ -164,9 +164,9 @@ VoiceII =  \relative c' {
   \repeat volta 2 {
     s4.
     \StaffDown \stemDown r4 r8 d8 b4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut a8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     g4. fis8 g16 b \StaffUp d g
     fis2.~ fis4. g8 a4~
@@ -174,9 +174,9 @@ VoiceII =  \relative c' {
     g2. b,4.\arpeggio s
     s2. e2 s4
     s2. r4 r8 e'8 cis4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut b8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a2. g4 fis e
     fis2.~ fis4.
@@ -203,9 +203,9 @@ VoiceIII =  \relative c {
     s1.
     r4 r8
     a fis4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \NoCut e8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d4. d'8 c4
     b e c a16 c b a d4 d,4
