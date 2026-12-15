@@ -1,7 +1,7 @@
 \score {
   <<
     \new StaffGroupNoBar <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \newHaraKiriStaff << \global \dessus \includeNotes "sagesse-instr-dessus1" >>
         \newHaraKiriStaff << \global \dessus \includeNotes "sagesse-instr-dessus2" >>
         \newHaraKiriStaff << \global \taille \includeNotes "sagesse-instr-taille" >>
@@ -24,7 +24,7 @@
       >>
     >>
     \new StaffGroupNoBar <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \newStaff << \global \dessus \includeNotes "violons-dessus" >>
         \newStaff << \global \hauteContre \includeNotes "violons-haute-contre" >>
         \newStaff << \global \taille \includeNotes "violons-taille" >>
@@ -53,5 +53,5 @@
     >>
   >>
   \layout { indent = \noindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 240 4) } }
+  \midi { \tempo 4 = 240 }
 }

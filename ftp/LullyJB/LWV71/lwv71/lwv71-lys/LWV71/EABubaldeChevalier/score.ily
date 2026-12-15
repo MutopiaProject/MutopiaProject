@@ -16,15 +16,15 @@
       \global \basse \includeNotes "ubalde"
     >> \includeLyrics "paroles-ubalde"
     \newStaff <<
-      \override Score.VerticalAxisGroup #'remove-first = ##t
+      \override Score.VerticalAxisGroup.remove-first = ##t
       \global \basse \includeNotes "basse-continue"
       \includeFigures "chiffres"
     >>
   >>
   \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
     \context { \Staff \remove "Time_signature_engraver" }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

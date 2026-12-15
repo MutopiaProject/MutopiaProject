@@ -24,7 +24,7 @@
 
 %%% Table of contents
 \pageBreak
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Prologue

@@ -18,11 +18,11 @@
       \newStaff << \global \quinte \includeNotes "quinte" >>
       \newStaff <<
         \global \basse \includeNotes "basse"
-        \override Score . VerticalAxisGroup #'remove-first = ##t
+        \override Score.VerticalAxisGroup.remove-first = ##t
         \includeFigures "chiffres"
       >>
     >>
   >>
-  \layout { \context { \RemoveEmptyStaffContext } }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 140 4) } }
+  \layout { \context { \Staff \RemoveEmptyStaves } }
+  \midi { \tempo 4 = 140 }
 }

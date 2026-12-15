@@ -18,7 +18,7 @@
     \time 3/4 s2.
     \time 4/4 s1
     \key do \major
-    \time 3/4 s2.*17 \bar "|:" s2.*10 \firstAndSecondTime s2.*2 s2. s2.*12
+    \time 3/4 s2.*17 \bar ".|:-|" s2.*10 \firstAndSecondTime s2.*2 s2. s2.*12
     \key sol \minor
     s2.*44
     \time 4/4 s1*35

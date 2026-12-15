@@ -4,7 +4,7 @@
 <<
   {
     s2 s1*5 \firstAndSecondTime s1 s1
-    \bar "|:" s1*11 \firstAndSecondTime s1 s2 \bar "|."
+    \bar ".|:-|" s1*11 \firstAndSecondTime s1 s2 \bar "|."
   }
   %{
     s1 s1*3 \break
