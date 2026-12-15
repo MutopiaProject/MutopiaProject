@@ -23,7 +23,6 @@
 
 \paper {
   %% Margins, line width
-  page-top-space = #(* 5 mm)
   left-margin = 12\mm
   right-margin = 12\mm
   #(define line-width (- paper-width (* 24 mm)))
