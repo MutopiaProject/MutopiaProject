@@ -1,4 +1,4 @@
-\version "2.13.3"
+\version "2.26.0"
 mystaffsize = #20
 \include "style.ily"
 \include "common.ily"
@@ -30,25 +30,18 @@ mystaffsize = #20
 \layout{
   \context {
     \Score
-    %	\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
-    \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+    %	\override VerticalAlignment.max-stretch = #ly:align-interface::calc-max-stretch
+    \override SpacingSpanner.common-shortest-duration = \musicLength 8
   }
   \context {
     \Staff
-    %	\override VerticalAxisGroup #'minimum-Y-extent = #'(-4.0 . 4.0)
-    %	beatLength = #(ly:make-moment 1 2)
+    %	\override VerticalAxisGroup.minimum-Y-extent = #'(-4.0 . 4.0)
+    %	beatLength = \musicLength 2
   }
 }
 global={
   \key d \dorian
   \set Score.skipBars = ##t
-}
-qBeam = {
-  %8tel in Halben, 16 in 4tel
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4 'Staff)
 }
 
 \bookpart {
@@ -57,7 +50,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef treble \include "./A/n_vg1.ily"}
+      \new Voice {\global \clef treble \include "./A/n_vg1.ily"}
     >>
   }
 }
@@ -68,7 +61,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef alto \include "./A/n_vg2.ily"}
+      \new Voice {\global \clef alto \include "./A/n_vg2.ily"}
     >>
   }
 }
@@ -79,7 +72,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef alto \include "./A/n_vg3.ily"}
+      \new Voice {\global \clef alto \include "./A/n_vg3.ily"}
     >>
   }
 }
@@ -90,7 +83,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef alto \include "./A/n_vg4.ily"}
+      \new Voice {\global \clef alto \include "./A/n_vg4.ily"}
     >>
   }
 }
@@ -101,7 +94,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef bass \include "./A/n_vg5.ily"}
+      \new Voice {\global \clef bass \include "./A/n_vg5.ily"}
     >>
   }
 }
@@ -112,7 +105,7 @@ qBeam = {
     \new Staff
     <<
       \new Voice {\include "./A/layout.ily"}
-      \new Voice {\global \qBeam \clef bass \include "./A/n_vn.ily"}
+      \new Voice {\global \clef bass \include "./A/n_vn.ily"}
     >>
   }
 }
