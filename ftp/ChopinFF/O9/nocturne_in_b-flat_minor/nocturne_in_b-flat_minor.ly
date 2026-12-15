@@ -1,4 +1,4 @@
-\version "2.6.0"
+\version "2.26.0"
 
 % Nocturne No. 1 in B-flat minor
 % F. Chopin - Op. 9, No. 1
@@ -29,22 +29,22 @@ sreset = {\stemNeutral \slurNeutral \tieNeutral \phrasingSlurNeutral}
 
 % don't display the numbers (or brackets) on tuplets
 tupletNumbersOff = {
-  \override TupletBracket #'bracket-visibility = ##f
+  \override TupletBracket.bracket-visibility = ##f
 }
 
 % reset \tupletNumbersOff
 tupletNumbersOn = {
-  \revert TupletBracket #'bracket-visibility
+  \revert TupletBracket.bracket-visibility
 }
 
 % options for breaking up tuplets
-quarterTuplets = { \set tupletSpannerDuration = #(ly:make-moment 1 4) }
-halfBarTuplets = { \set tupletSpannerDuration = #(ly:make-moment 3 4) }
-wholeBarTuplets = { \set tupletSpannerDuration = #(ly:make-moment 6 4) }
+quarterTuplets = { \tupletSpan 4 }
+halfBarTuplets = { \tupletSpan 2. }
+wholeBarTuplets = { \tupletSpan 1*6/4 }
 
 % shorter versions of the pedal commands
-pd = \sustainDown
-pu = \sustainUp
+pd = \sustainOn
+pu = \sustainOff
 
 %%
 %% MUSIC
@@ -61,9 +61,9 @@ rightNotes = \relative c'''{
 
     \partial 2. bes8_\markup{\dynamic p \italic espress.}( c des a bes ges
     f4-.-\<)( f-. f-.) f-\! ges8-\>( f ees c-\!)
-    des2-\>( bes4-\!) \times 6/11 { bes'8( c des a bes a gis a c bes ges) }
+    des2-\>( bes4-\!) \tuplet 11/6 { bes'8( c des a bes a gis a c bes ges) }
     \wholeBarTuplets
-    \times 12/22 { f8[( ges e f bes-. a-. aes-. g-. ges-. f-. e-. ees-. d-. des-. c des c b c f e ees]) }
+    \tuplet 22/12 { f8[( ges e f bes-. a-. aes-. g-. ges-. f-. e-. ees-. d-. des-. c des c b c f e ees]) }
     des2->( bes4) bes'4-.-\<( bes-. bes-.-\!)
     % measure 5
     aes2._\markup{\dynamic{fz p}}( ~ <<
@@ -81,29 +81,29 @@ rightNotes = \relative c'''{
     f2.) bes8-\p-\>\( c des a \acciaccatura c8 bes ges-\!\)
     f4-.-\<( f-. f-.-\!) f( ges8-\> f ees c-\!)
     % measure 10
-    des2->( bes4) \times 6/11 {
-      bes'8( c des a bes \once \override Hairpin #'extra-offset = #'(0.0 . -1.0)
+    des2->( bes4) \tuplet 11/6 {
+      bes'8( c des a bes \once \override Hairpin.extra-offset = #'(0.0 . -1.0)
       a-\< gis a c bes ges)
     }
-    \once \override Hairpin #'extra-offset = #'(0.0 . -1.0)
-    \once \override TextScript #'extra-offset = #'(0.0 . 0.8)
-    \once \override OttavaBracket #'extra-offset = #'(0.0 . 1.0)
-    \tupletNumbersOff \quarterTuplets \times 2/3 {
-      f8-|-\!-\>_\markup{\italic legatissimo}[
-      #(set-octavation 1) f''( e] ees[ des c] bes[ ges f] e[ ees des] c-\![ bes a]
-      #(set-octavation 0) ges-\>[ f c-\!])
+    \once \override Hairpin.extra-offset = #'(0.0 . -1.0)
+    \once \override TextScript.extra-offset = #'(0.0 . 0.8)
+    \once \override OttavaBracket.extra-offset = #'(0.0 . 1.0)
+    \tupletNumbersOff \quarterTuplets \tuplet 3/2 {
+      f8-!-\!-\>_\markup{\italic legatissimo}[
+      \ottava #1 f''( e] ees[ des c] bes[ ges f] e[ ees des] c-\![ bes a]
+      \ottava #0 ges-\>[ f c-\!])
     } \tupletNumbersOn
     des2-\>( bes4-\!) bes'4-.-\<( bes-. bes-.-\!)
     bes2->( d,4) ees-\trill( d8 ees ges8.-> f16)
-    f2-\>( e4-\!) \acciaccatura { f16[ ges] } \halfBarTuplets \times 6/7 { f8-\<\( e f g a-. bes-. c-.-\! }
+    f2-\>( e4-\!) \acciaccatura { f16[ ges] } \halfBarTuplets \tuplet 7/6 { f8-\<\( e f g a-. bes-. c-.-\! }
     % measure 15
-    \tupletNumbersOff des2_\markup{\dynamic f \italic appassionato} \times 2/3 { bes8( ges? bes,)\) } des2->( c4)
+    \tupletNumbersOff des2_\markup{\dynamic f \italic appassionato} \tuplet 3/2 { bes8( ges? bes,)\) } des2->( c4)
     \tupletNumbersOn
-    \acciaccatura bes8 f''4.->_\markup{\italic cresc.}( des8 \noBeam \times 2/3 { bes ges bes,) }  des2->( c4)
-    \acciaccatura bes8 #(set-octavation 1) des''4_\markup{\italic{con forza}} ~ \tupletNumbersOff
-    \times 2/3 { des8[ bes-. ges-.] #(set-octavation 0) des-.[ bes-. bes,-.] } ces2->( a4-\p \tupletNumbersOn
+    \acciaccatura bes8 f''4.->_\markup{\italic cresc.}( des8 \noBeam \tuplet 3/2 { bes ges bes,) }  des2->( c4)
+    \acciaccatura bes8 \ottava #1 des''4_\markup{\italic{con forza}} ~ \tupletNumbersOff
+    \tuplet 3/2 { des8[ bes-. ges-.] \ottava #0 des-.[ bes-. bes,-.] } ces2->( a4-\p \tupletNumbersOn
     bes2.) r2 r4
-    \once \override TextScript #'extra-offset = #'(0.0 . 1.6)
+    \once \override TextScript.extra-offset = #'(0.0 . 1.6)
     <f f'>2.-\pp^\markup{\italic{sotto voce}}( <fes fes'>
     % measure 20
     <ees ees'>8 <f? f'?> <ees ees'>4 <c c'> <bes bes'> <aes aes'>2->
@@ -205,25 +205,25 @@ rightNotes = \relative c'''{
     <des f>1._\markup{\italic smorz.}
     % measure 70
     r2_\markup{\italic{rall. e dolciss.}} r4 bes'8( c des a-> bes-> ges)
-    \once \override TextScript #'extra-offset = #'(0.0 . 1.4)
+    \once \override TextScript.extra-offset = #'(0.0 . 1.4)
     f4-.^\markup{\italic{a tempo}}( f-. f-.) f( ges8 f ees c
-    des2 bes4) bes'8( c des a \times 2/3 { c8 bes ges) }
-    \tupletNumbersOff \times 2/3 {
-      f8[( ges e] f[) #(set-octavation 1) f''_\markup{\italic legatissimo}( e]
+    des2 bes4) bes'8( c des a \tuplet 3/2 { c8 bes ges) }
+    \tupletNumbersOff \tuplet 3/2 {
+      f8[( ges e] f[) \ottava #1 f''_\markup{\italic legatissimo}( e]
       ees[ des c]
-    } \tupletNumbersOn \halfBarTuplets \times 6/20 {
+    } \tupletNumbersOn \halfBarTuplets \tuplet 20/6 {
       bes a ges f e ees des c bes a ges
-      #(set-octavation 0) f ges e? f b, c e ees des)
+      \ottava #0 f ges e? f b, c e ees des)
     }
     des2( bes4-\<) bes'4-.( bes-. bes-.-\!)
     % measure 75
-    bes2-\>( d,4-\!) \times 6/7 { ees8( f ees d ees ges8.-> f16) }
+    bes2-\>( d,4-\!) \tuplet 7/6 { ees8( f ees d ees ges8.-> f16) }
     f2-\>( e4-\!) f4^\trill^\markup{\flat} \grace { e16[( f] } g8-\<)-.( a-. bes-. c-.-\!)
-    des2-\f( \times 2/3 { bes8 ges? bes,) } des2->( c4)
-    \acciaccatura bes8 f''4._\markup{\italic cresc.}( des8 \noBeam \times 2/3 { bes ges bes,) }  des2->( c4)
-    \acciaccatura bes8 #(set-octavation 1) des''4-\ff ~ \tupletNumbersOff \times 2/3 {
+    des2-\f( \tuplet 3/2 { bes8 ges? bes,) } des2->( c4)
+    \acciaccatura bes8 f''4._\markup{\italic cresc.}( des8 \noBeam \tuplet 3/2 { bes ges bes,) }  des2->( c4)
+    \acciaccatura bes8 \ottava #1 des''4-\ff ~ \tupletNumbersOff \tuplet 3/2 {
       des8[ bes-. ges-.]
-      #(set-octavation 0) des-.[ bes-. bes,-.]
+      \ottava #0 des-.[ bes-. bes,-.]
     } ces2->( a4_\markup{\italic dimin.}
     % measure 80
     bes2.-\p) ces2->( a4
@@ -292,7 +292,7 @@ leftNotes = \relative c {
         ees8\pd^( ges ces ees\pu) f, ees'
       }
     >>
-    \once \override TextScript #'extra-offset = #'(0.0 . -1.6)
+    \once \override TextScript.extra-offset = #'(0.0 . -1.6)
     bes,8\pd-\<( f' des' bes f' des-\! bes_\markup{\italic smorz.} f des bes f\pu ees)
     des\pd( aes' des aes' des, aes\pu) des,\pd( aes' des aeses' des, aes\pu)
     % measure 20
@@ -352,7 +352,7 @@ leftNotes = \relative c {
     % measure 65
     des( aes' des aes des, aes) des( aes' des aes des, aes)
     des( aes' des aes des, aes) des( aes' des aes des, aes)
-    \once \override TextScript #'extra-offset = #'(0.0 . -1.0)
+    \once \override TextScript.extra-offset = #'(0.0 . -1.0)
     des_\markup{\italic sempre \dynamic pp}( aes' des aes des,\pu) a\pd( des a' des a des,\pu) aes\pd(
     des aes' des aes des,\pu) ges,\pd( des' ges des' ges, des\pu) aes\pd(
     des aes' des aes des,\pu) a\pd( des a' des a des,\pu) a\pd(
@@ -439,13 +439,13 @@ leftNotes = \relative c {
   lastupdated = "2005-08-07"
 
   footer = "Mutopia-2005/08/08-582"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2005. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2005. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5 } } } }
 
 }
 
 \score {
   \context PianoStaff <<
-    \set PianoStaff.instrument = \markup{\fontsize #4 {1.} \hspace #1.0 }
+    \set PianoStaff.instrumentName = \markup{\fontsize #4 {1.} \hspace #1.0 }
     \context Staff = "up" <<
       \rightNotes
     >>
@@ -455,8 +455,13 @@ leftNotes = \relative c {
   >>
 
   \layout {
-    \context { \Score \override SpacingSpanner #'spacing-increment = #1.2 }
+    \context { \Score \override SpacingSpanner.spacing-increment = #1.2 }
   }
 
-  \midi { \tempo 4 = 116 }
+
+  \midi {
+    \tempo 4 = 116
+  }
+
+
 }
