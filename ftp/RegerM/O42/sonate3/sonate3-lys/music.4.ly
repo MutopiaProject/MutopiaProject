@@ -1,5 +1,5 @@
-\version "2.12.2"
-\relative {
+\version "2.26.0"
+\relative c' {
   \time 2/4
   \key b \minor
   \set Staff.midiInstrument = "soprano sax"
@@ -8,14 +8,14 @@
 
   b'''='''4-.-> \ff b,-.->
   b,-.-> b,-.->
-  fs'8-. e16( g) fs8-. \noBeam \times 2/3 { e16( d cs) } |
+  fs'8-. e16( g) fs8-. \noBeam \tuplet 3/2 { e16( d cs) } |
   b16( d) fs-. b-. <d fs>8.( b'16) |
   b,,8-. <fs' d' b'>-._\markup { \italic sempre \dynamic ff } fs-. <cs' a'>-. |
 
 %%%%%% measure 6 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-  gs,( <ds' bs' gs'>-.) \times 8/7 { cs64([ ds es fs gs\< as bs] }
-  \times 8/7 { cs[ ds es fs gs as bs)\! ] } |
+  gs,( <ds' bs' gs'>-.) \tuplet 7/8 { cs64([ ds es fs gs\< as bs] }
+  \tuplet 7/8 { cs[ ds es fs gs as bs)\! ] } |
   cs4( cs'-.)_\markup { \italic sempre \dynamic ff } |
   b-.->\downbow b,-.->
   b,-.-> b,-.-> |
@@ -25,8 +25,8 @@
 
   a16( d) fs-. a-. <d fs>8.( b'16) |
   g,,8-. <e' d' b'>-. a,-. <e' cs' g'>-. |
-  d( <a' fs'>-.) \times 8/7 { d,64([ e fs g\< a b cs] }
-  \times 8/7 { d[ e fs g a b cs)]\! } |
+  d( <a' fs'>-.) \tuplet 7/8 { d,64([ e fs g\< a b cs] }
+  \tuplet 7/8 { d[ e fs g a b cs)]\! } |
   d4(_\markup { \italic sempre \dynamic ff } d'-.) |
   fs,,--(^\markup { \center-column { \line { sul E } } } \upbow \p \< fs--)^\markup { A } |
 
@@ -89,11 +89,11 @@
 %%%%%% measure 51 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
   fs( b) d-. e-. fs8( b-.) |
-  \times 2/3 { fs,16(\( g fs) } b8\) \times 2/3 { fs,16( g fs } b8) |
+  \tuplet 3/2 { fs,16(\( g fs) } b8\) \tuplet 3/2 { fs,16( g fs } b8) |
   <<
     {
       g16( fs e g) fs( e d fs) |
-      e( d cs e) d8( \times 2/3 { e16 d cs) } |
+      e( d cs e) d8( \tuplet 3/2 { e16 d cs) } |
     }
     \\
     {
@@ -154,15 +154,15 @@
   <d, cs>16-. <d cs>-. <g b,>8-. <cs, b>16-.\pp <cs b>-. <fs as,>8-. |
   b8.(\ff b'16) b,,8.( b'16) |
   b,,8.( b'16) b,8.( d16) |
-  fs8-. e16( g) fs8-.\noBeam \times 2/3 { e16( d cs) } |
+  fs8-. e16( g) fs8-.\noBeam \tuplet 3/2 { e16( d cs) } |
 
 %%%%%% measure 88 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
   b16( d) fs-. b-. <d fs>8.( b'16) |
   b,,8-._\markup { \raise #0 \hspace #-9 \italic sempre \dynamic ff }
   <fs' d' b'>-. fs-. <cs' a'>-. |
-  gs,( <ds' bs' gs'>-.) \times 4/7 { cs32[(\< ds es fs gs as bs] }
-  \times 4/7 { cs32[ ds es fs gs as bs])\! } |
+  gs,( <ds' bs' gs'>-.) \tuplet 7/4 { cs32[(\< ds es fs gs as bs] }
+  \tuplet 7/4 { cs32[ ds es fs gs as bs])\! } |
   cs4(_\markup { \italic sempre \dynamic ff } cs'-.)
   b-.-> \downbow b,-.->
   b,-.-> b,-.->
@@ -175,7 +175,7 @@
     \italic sempre \dynamic ff
   } |
   g,,8-. <e' d' b'>-. a,-. <e' cs' g'>-.
-  d( <a' fs'>-.) \times 4/7 { d,32[(\< e fs g a b cs] } \times 4/7 { d e fs g a b cs)\! }
+  d( <a' fs'>-.) \tuplet 7/4 { d,32[(\< e fs g a b cs] } \tuplet 7/4 { d e fs g a b cs)\! }
 
 %%%%%% measure 98 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
