@@ -41,7 +41,6 @@ Bass = { { \key d \major d4 d d8 g fis e d2 d a,4 a, a,8 a, a, a, d1 d4 d d8 g f
   >>
   \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 112 4 ) } }
   \layout {
-    between-system-space = 1\mm
     \context {
       \Score
       % defaults
