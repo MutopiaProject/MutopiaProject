@@ -1,7 +1,7 @@
 root = true
 
 # Files as the formatters write them
-[{*.ily,*.ly,*.md,*.nix,*.sh,*.toml,*.yml,.envrc,flake.lock}]
+[{*.ily,*.ly,*.md,*.nix,*.sh,*.texi,*.toml,*.yml,.envrc,flake.lock}]
 charset = utf-8
 end_of_line = lf
 insert_final_newline = true
@@ -16,3 +16,7 @@ indent_style = space
 [{*.sh,.envrc}]
 indent_size = 2
 indent_style = space
+
+# Fill column of flake/format-texinfo.awk
+[*.texi]
+max_line_length = 72
