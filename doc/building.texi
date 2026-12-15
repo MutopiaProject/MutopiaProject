@@ -1,0 +1,107 @@
+@c SPDX-License-Identifier: GFDL-1.3-or-later
+@node Building
+@chapter Building the archive and the website
+
+The @file{Makefile} at the root engraves every piece and builds the
+website into @file{dist/}, which is deployed as static files.  It needs
+LilyPond, jq, dhall-to-json, zip, Haunt, Pagefind, and makeinfo on the
+@env{PATH}, which the shell of the flake provides (@pxref{Shell}):
+
+@example
+nix develop --command make --jobs="$(nproc)"
+@end example
+
+@samp{nix build} runs the same Makefile in the Nix sandbox and installs
+the website into @file{result/}.  It engraves every piece each time,
+where make reuses the pieces of earlier builds.
+
+@menu
+* Pieces::                      Engraving the pieces.
+* Website::                     Building the website.
+* Deployment::                  How CI deploys the website.
+@end menu
+
+@node Pieces
+@section Pieces
+
+@samp{make pieces} engraves the pieces under @file{ftp/} into
+@file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source,
+and a preview of each.  A piece that declares an older LilyPond version
+is converted with @command{convert-ly} in a scratch copy, and the files
+in @file{ftp/} stay as they are.  make engraves a piece again only when
+its files, LilyPond, or the engraving script change, whatever the
+modification times of the files.
+
+LilyPond runs on each score of a piece in the directory of the score.
+The scores are @file{@var{X}/@var{X}.ly} or
+@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X}
+unless another file of the piece includes it, or else each @file{.ly}
+file at the top of the piece or of its @file{-lys} directory that no
+file of the piece includes, other than a header such as
+@file{Mutopia-Header.ly}.  The PDFs and MIDI files take the names of the
+scores, and a piece with several of them publishes each kind in a zip
+archive.  The first score that gives a PDF gives the preview and the
+metadata of the piece.
+
+A piece that this rule does not fit lists its scores in a file named
+@file{scores} in the piece directory, one per line: a LilyPond file
+relative to the @file{-lys} directory of the piece, which LilyPond runs
+in, then optionally the name of the output, by default the file without
+@file{.ly}, and options of the form @option{-d@var{name}=@var{value}}.
+Empty lines and lines that begin with @samp{#} are left out.
+
+The @file{-lys} directory of a piece can be a symbolic link to that of
+another piece.  The six quartets of @file{ftp/HaydnFJ/O76} share the
+sources of @file{op76-n1}, and the @file{scores} file of each quartet
+names its score and parts, for example in @file{op76-n2}:
+
+@example
+2/score.ly score
+2/violin1.ly violin1
+2/violin2.ly violin2
+2/viola.ly viola
+2/violoncello.ly violoncello
+@end example
+
+The @file{scores} file of @file{ftp/LullyJB/LWV56/lwv56} engraves the
+opera from @file{main.ly} and each of its parts from @file{part.ly} with
+@option{-dpart}, and includes the Mutopia header, which no file of the
+edition includes, with @option{-dinclude-settings}.
+
+@code{PIECES_UNDER} limits a build to the pieces under a directory.  To
+engrave one piece and fail if LilyPond fails on it:
+
+@example
+nix develop --command \
+  make PIECES_UNDER=ftp/BachJS/BWV776/bach-invention-05 check-pieces
+@end example
+
+Each directory directly under @file{ftp/} is the key of a composer in
+the file @file{datafiles/composers.dhall}, which gives the name and the
+dates that the website shows, with the types in
+@file{datafiles/Composer.dhall}.  @samp{make check} lists the pieces
+that did not engrave, with their logs in @file{build/logs/}, the pieces
+whose scores lack characters, and the composers that have no entry in
+@file{datafiles/composers.dhall}.
+
+@node Website
+@section Website
+
+@samp{make site} builds the website from the metadata of the pieces and
+the data files in @file{datafiles/} with
+@uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
+for search with @uref{https://pagefind.app/, Pagefind}.  @samp{make
+serve} serves @file{dist/} on @url{http://localhost:8000}, and
+@samp{make install prefix=@var{dir}} copies it into @var{dir}.
+@samp{make help} lists the targets and variables.
+
+The website includes this manual as one HTML page at @file{manual/},
+which @file{doc/Makefile} builds (@pxref{Manual}).
+
+@node Deployment
+@section Deployment
+
+On every push to master, CI splits the pieces over 16 jobs that each run
+@samp{make pack} and cache their output.  One more job runs @samp{make
+unpack} and @samp{make site} on the outputs of all of them and deploys
+@file{dist/} as the website.

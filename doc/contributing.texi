@@ -5,7 +5,8 @@
 The @uref{https://github.com/MutopiaProject/MutopiaProject/wiki, wiki}
 describes how to contribute through GitHub.  The
 @uref{https://www.mutopiaproject.org/contribute.html, contribution page}
-on the website describes how to submit music by email.
+on the website describes how to submit music by email.  To engrave a
+piece the way the website does, see @ref{Pieces}.
 
 @menu
 * Commit messages::             The format of commit messages.
