@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIFourthMov =  \relative e'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     e4-.\p e-. cis-. cis-.
@@ -80,7 +79,7 @@ violinIFourthMov =  \relative e'' {
     | r4 d2(\fp  cis8) r
     | r4 d'2(\fp  cis8) r
     | r4 d,,2(\fp  cis8) r
-    | \times 2/3 {  b8[ e fis]  g[ gis a]  ais[ b c]  cis[ d dis] }
+    | \tuplet 3/2 {  b8[ e fis]  g[ gis a]  ais[ b c]  cis[ d dis] }
     | e4..(  cis16) a'4-. r8. a16
     | gis4.(  a16[  b)] d,4 r8. b16
     |  cis8.[(  e16)] a4-.\f  b,8.[(\p  d16)] fis4-.\f
@@ -175,9 +174,9 @@ violinIFourthMov =  \relative e'' {
 
 %%% 100
     | a,!4( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue cis32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     b8.[  a16)] a8 r r4
   }

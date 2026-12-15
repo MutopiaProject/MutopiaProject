@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIIFirstMov =  \relative cis'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     cis2(\p a
@@ -64,7 +63,7 @@ violinIIFirstMov =  \relative cis'' {
     | <b e>
     | <cis fis>
     | << { b ~ b } \\ { fis'(  e) } >>
-    | <fis' a>
+    | <fis a>
     | << { a4( gis2  fis4) } \\ b,1 >>
     | e8 b4\pp b b b8 ~
     | b b4 b b b8(

@@ -1,6 +1,6 @@
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 \include "defs.ly"
 
@@ -10,7 +10,7 @@
 
 \score {
   \context Staff <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
     \set Score.skipBars = ##t
     \set Staff.autoBeaming = ##f
     \set Staff.midiInstrument = #"violin"
@@ -23,10 +23,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 120 4)
-    }
+    \tempo 4 = 120
   }
 
   \layout { }
@@ -36,7 +33,7 @@
 
 \score {
   \context Staff <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
     \set Score.skipBars = ##t
     \set Staff.autoBeaming = ##f
     \set Staff.midiInstrument = #"violin"
@@ -49,10 +46,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 70 4)
-    }
+    \tempo 4 = 70
   }
 
   \layout { }
@@ -62,7 +56,7 @@
 
 \score {
   \context Staff <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
     \set Score.skipBars = ##t
     \set Staff.autoBeaming = ##f
     \set Staff.midiInstrument = #"violin"
@@ -77,10 +71,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 140 4)
-    }
+    \tempo 4 = 140
   }
 
   \layout { }
@@ -90,7 +81,7 @@
 
 \score {
   \context Staff <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
     \set Score.skipBars = ##t
     \set Staff.autoBeaming = ##f
     \set Staff.midiInstrument = #"violin"
@@ -103,10 +94,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 140 4)
-    }
+    \tempo 4 = 140
   }
 
   \layout { }

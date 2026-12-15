@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violaThirdMov =  \relative e' {
   \key a \major
   \clef alto
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     e4\f
@@ -97,20 +96,20 @@ violaThirdMov =  \relative e' {
     | r r  d8[(  b)]
     | c4-. e(  a,)
     | r a'( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f4)
     | r \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d4( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue c8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     b4)
 

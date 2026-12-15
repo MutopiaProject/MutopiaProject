@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violaFourthMov =  \relative e' {
   \key a \major
   \clef alto
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     R1*2
@@ -62,31 +61,31 @@ violaFourthMov =  \relative e' {
   % Var. II
 
   \repeat volta 2 {
-    | \times 2/3 {  a8[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
+    | \tuplet 3/2 {  a8[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
     \noTupletNum
-    | \times 2/3 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
-    | \times 2/3 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
-    | \times 2/3 {
+    | \tuplet 3/2 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
+    | \tuplet 3/2 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {
       e[( fis  gis)]  a[( fis  dis)]
       e[-. d-. cis-.]  b[-. a-. gis-.]
     }
-    | \times 2/3 {  a[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
-    | \times 2/3 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
-    | \times 2/3 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {  a[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
+    | \tuplet 3/2 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
+    | \tuplet 3/2 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
 
 %%% 40
-    | \times 2/3 {  gis,[-. gis( a]  b[ cis  b)] } a4 r
+    | \tuplet 3/2 {  gis,[-. gis( a]  b[ cis  b)] } a4 r
   }
 
   \repeat volta 2 {
-    | \times 2/3 {  gis8[(\f b  e)]  gis[\p gis gis]  gis[ gis gis]  a[ a a] }
-    | \times 2/3 {  e[(\f gis  b)]  b[\p b b]  b[ b b]  cis[ cis cis] }
-    | \times 2/3 {  b[(\f gis  b,)]  gis[\p gis gis]  gis[ gis gis]  a[ e e] }
+    | \tuplet 3/2 {  gis8[(\f b  e)]  gis[\p gis gis]  gis[ gis gis]  a[ a a] }
+    | \tuplet 3/2 {  e[(\f gis  b)]  b[\p b b]  b[ b b]  cis[ cis cis] }
+    | \tuplet 3/2 {  b[(\f gis  b,)]  gis[\p gis gis]  gis[ gis gis]  a[ e e] }
     | e4 r r2
-    | \times 2/3 {  a8[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
-    | \times 2/3 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
-    | \times 2/3 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
-    | \times 2/3 {  gis,[-. gis( a]  b[ cis  b)] } a4 r
+    | \tuplet 3/2 {  a8[( b  cis)]  cis[ cis cis]  cis[( d  e)]  e[ e e] }
+    | \tuplet 3/2 {  gis[( a  b)]  b[ b b]  gis,[( a  b)]  b[ b b] }
+    | \tuplet 3/2 {  a[( b  cis)]  cis[ cis cis]  b[( cis  d)]  d[ d d] }
+    | \tuplet 3/2 {  gis,[-. gis( a]  b[ cis  b)] } a4 r
   } \tupletNum
 
   % Var. III
@@ -95,87 +94,87 @@ violaFourthMov =  \relative e' {
 
   \repeat volta 2 {
     |  e'8[( a c gis]  a[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
 
 %%% 50
     |  e[( b' d gis,]  b[ e, \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8 e]
     \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     |  e[( a c gis]  a[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     |  e[( b' d gis,]  b[ e, \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8 e]
     \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
   }
@@ -188,44 +187,44 @@ violaFourthMov =  \relative e' {
 %%% 60
     | e r r2
     |  e8[( a c gis]  a[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     |  e[( b' d gis,]  b[ e, \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
     | r  e[( \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8 e]
     \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8[ e \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue g32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     f8  e)]
   }
