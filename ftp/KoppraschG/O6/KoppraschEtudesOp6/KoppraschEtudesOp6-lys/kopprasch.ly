@@ -1,4 +1,4 @@
-\version "2.11.34"
+\version "2.26.0"
 
 \include "kopp01.ily"
 \include "kopp02.ily"
@@ -90,7 +90,7 @@
     lastupdated = "2007-12-04"
     source = "B&H c 5407, d 5407. 1832/1833"
     footer = "Mutopia-2007/12/08-1186"
-    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
   }
   %Junk midi file inorder to get correct numeric suffix.
   \score
@@ -102,18 +102,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.1. Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.1. Moderato}}
       \koppOne
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -125,18 +121,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.2. Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.2. Moderato}}
       \koppTwo
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 2)
-      }
+      \tempo 2 = 72
       \context
       {
         \Voice
@@ -148,8 +140,8 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.3. \line {Poco Allegro}}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.3. \line {Poco Allegro}}}
       \koppThree
     }
     \layout
@@ -158,11 +150,7 @@
     }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 4)
-      }
+      \tempo 4 = 72
       \context
       {
         \Voice
@@ -174,18 +162,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.4. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.4. Allegro}}
       \koppFour
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -199,7 +183,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppFourArticulations
@@ -209,18 +193,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Staff.instrumentName = \markup{\bold {No.5.}}
       \koppFive
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -232,18 +212,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.6. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.6. Allegro vivace}}
       \koppSix
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -257,7 +233,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppSixArticulations
@@ -267,18 +243,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.7. Adagio}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.7. Adagio}}
       \koppSeven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -290,18 +262,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.8. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.8. Allegro}}
       \koppEight
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -315,7 +283,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppEightArticulations
@@ -325,18 +293,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.9. Tempo Giusto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.9. Tempo Giusto}}
       \koppNine
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -348,18 +312,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.10. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.10. Allegro vivace}}
       \koppTen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -373,7 +333,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppTenArticulations
@@ -383,18 +343,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.11. Maestoso}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.11. Maestoso}}
       \koppEleven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -406,18 +362,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.12. Allegro Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.12. Allegro Moderato}}
       \koppTwelve
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -431,7 +383,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppTwelveArticulations
@@ -441,18 +393,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.13. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.13. Allegro}}
       \koppThirteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 96 4)
-      }
+      \tempo 4 = 96
       \context
       {
         \Voice
@@ -464,18 +412,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.14. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.14. Allegro vivace}}
       \koppFourteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -487,18 +431,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.15. Adagio}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.15. Adagio}}
       \koppFifteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -510,18 +450,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.16. Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.16. Moderato}}
       \koppSixteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -533,18 +469,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.17. Allegro molto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.17. Allegro molto}}
       \koppSeventeen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -556,18 +488,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.18. Vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.18. Vivace}}
       \koppEighteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -579,18 +507,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.19. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.19. Allegro}}
       \koppNineteen
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 144 8)
-      }
+      \tempo 4. = 48
       \context
       {
         \Voice
@@ -602,18 +526,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.20. Moderato risoluto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.20. Moderato risoluto}}
       \koppTwenty
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
       \context
       {
         \Voice
@@ -625,18 +545,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.21. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.21. Allegro vivace}}
       \koppTwentyOne
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
       \context
       {
         \Voice
@@ -648,18 +564,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.22. Adagio espressivo}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.22. Adagio espressivo}}
       \koppTwentyTwo
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 100 8)
-      }
+      \tempo 8 = 100
       \context
       {
         \Voice
@@ -671,18 +583,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.23. Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.23. Moderato}}
       \koppTwentyThree
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
       \context
       {
         \Voice
@@ -694,18 +602,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.24. Allegro risoluto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.24. Allegro risoluto}}
       \koppTwentyFour
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 4)
-      }
+      \tempo 4 = 72
       \context
       {
         \Voice
@@ -717,18 +621,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.25. Andantino}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.25. Andantino}}
       \koppTwentyFive
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 220 8)
-      }
+      \tempo 8 = 220
       \context
       {
         \Voice
@@ -740,18 +640,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.26. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.26. Allegro vivace}}
       \koppTwentySix
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 96 4)
-      }
+      \tempo 4 = 96
       \context
       {
         \Voice
@@ -763,18 +659,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.27. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.27. Allegro}}
       \koppTwentySeven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
+      \tempo 4 = 92
       \context
       {
         \Voice
@@ -786,18 +678,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.28. Maestoso}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.28. Maestoso}}
       \koppTwentyEight
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 4)
-      }
+      \tempo 4 = 72
       \context
       {
         \Voice
@@ -809,18 +697,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.29. Andante}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.29. Andante}}
       \koppTwentyNine
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -832,18 +716,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.30. Presto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.30. Presto}}
       \koppThirty
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -855,18 +735,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.31. Allegro moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.31. Allegro moderato}}
       \koppThirtyOne
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
       \context
       {
         \Voice
@@ -878,18 +754,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.32. Moderato}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.32. Moderato}}
       \koppThirtyTwo
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -901,18 +773,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.33. Adagio}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.33. Adagio}}
       \koppThirtyThree
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -924,18 +792,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.34. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.34. Allegro}}
       \koppThirtyFour
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
       \context
       {
         \Voice
@@ -947,18 +811,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.35. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.35. Allegro}}
       \koppThirtyFive
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -970,18 +830,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.36. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.36. Allegro}}
       \koppThirtySix
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 4)
-      }
+      \tempo 4 = 72
       \context
       {
         \Voice
@@ -995,7 +851,7 @@
     \with
     {
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     {
       \koppThirtySixArticulations
@@ -1005,18 +861,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.37. Allegro}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.37. Allegro}}
       \koppThirtySeven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 60 4)
-      }
+      \tempo 4 = 60
       \context
       {
         \Voice
@@ -1028,18 +880,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.38. Presto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.38. Presto}}
       \koppThirtyEight
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1051,18 +899,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.39. Allegro molto.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.39. Allegro molto.}}
       \koppThirtyNine
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1074,18 +918,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.40. Presto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.40. Presto}}
       \koppForty
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 220 8)
-      }
+      \tempo 8 = 220
       \context
       {
         \Voice
@@ -1098,18 +938,14 @@
     \new Staff
     {
       %This make is less readable
-      %#(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.41. Allegro moderato.}}
+      %\accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.41. Allegro moderato.}}
       \koppFortyOne
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1121,18 +957,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.42. Allegro moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.42. Allegro moderato.}}
       \koppFortyTwo
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
+      \tempo 4 = 92
       \context
       {
         \Voice
@@ -1144,18 +976,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.43. Allegretto.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.43. Allegretto.}}
       \koppFortyThree
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 240 8)
-      }
+      \tempo 4. = 80
       \context
       {
         \Voice
@@ -1167,18 +995,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.44. Allegro.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.44. Allegro.}}
       \koppFortyFour
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
+      \tempo 4 = 92
       \context
       {
         \Voice
@@ -1190,18 +1014,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.45. Allegro vivace}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.45. Allegro vivace}}
       \koppFourtyFive
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 72 2)
-      }
+      \tempo 2 = 72
       \context
       {
         \Voice
@@ -1213,18 +1033,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.46. Adagio con espressione.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.46. Adagio con espressione.}}
       \koppFortySix
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 52 4)
-      }
+      \tempo 4 = 52
       \context
       {
         \Voice
@@ -1236,18 +1052,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.47. Moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.47. Moderato.}}
       \koppFortySeven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 52 4)
-      }
+      \tempo 4 = 52
       \context
       {
         \Voice
@@ -1259,18 +1071,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.48. Allegro Moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.48. Allegro Moderato.}}
       \koppFortyEight
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 96 4)
-      }
+      \tempo 4 = 96
       \context
       {
         \Voice
@@ -1282,18 +1090,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.49. Adagio.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.49. Adagio.}}
       \koppFortyNine
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 52 4)
-      }
+      \tempo 4 = 52
       \context
       {
         \Voice
@@ -1305,18 +1109,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.50. Presto}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.50. Presto}}
       \koppFifty
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 116 4)
-      }
+      \tempo 4 = 116
       \context
       {
         \Voice
@@ -1328,18 +1128,14 @@
   {
     \new Staff
     {
-      %#(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.51. Moderato}}
+      %\accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.51. Moderato}}
       \koppFiftyOne
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1351,18 +1147,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.52. Allegro vivace.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.52. Allegro vivace.}}
       \koppFiftyTwo
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 100 4)
-      }
+      \tempo 4 = 100
       \context
       {
         \Voice
@@ -1374,18 +1166,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.53. Largo.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.53. Largo.}}
       \koppFiftyThree
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 52 4)
-      }
+      \tempo 4 = 52
       \context
       {
         \Voice
@@ -1397,18 +1185,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.54. Allegro con spirito.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.54. Allegro con spirito.}}
       \koppFiftyFour
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
+      \tempo 4 = 92
       \context
       {
         \Voice
@@ -1420,18 +1204,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.55. Largo.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.55. Largo.}}
       \koppFiftyFive
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 52 4)
-      }
+      \tempo 4 = 52
       \context
       {
         \Voice
@@ -1443,18 +1223,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.56. Moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.56. Moderato.}}
       \koppFiftySix
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1466,18 +1242,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.57. Moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.57. Moderato.}}
       \koppFiftySeven
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 88 4)
-      }
+      \tempo 4 = 88
       \context
       {
         \Voice
@@ -1489,18 +1261,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.58. Allegro.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.58. Allegro.}}
       \koppFiftyEight
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 92 4)
-      }
+      \tempo 4 = 92
       \context
       {
         \Voice
@@ -1512,18 +1280,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.59. Larghetto.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.59. Larghetto.}}
       \koppFiftyNine
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 48 4)
-      }
+      \tempo 4 = 48
       \context
       {
         \Voice
@@ -1535,18 +1299,14 @@
   {
     \new Staff
     {
-      #(set-accidental-style 'modern)
-      \set Staff.instrumentName = \markup{\bold \center-align {No.60. Moderato.}}
+      \accidentalStyle modern
+      \set Staff.instrumentName = \markup{\bold \center-column {No.60. Moderato.}}
       \koppSixty
     }
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 80 4)
-      }
+      \tempo 4 = 80
       \context
       {
         \Voice

@@ -46,7 +46,7 @@ koppEight = \relative c'
     aes( g) g( fis) g8 r |
 
     g16(\p a) a( b) b( c) c( d) |
-    b(\cresc c) c( d) d( e) e( f) |
+    b( c\cresc) c( d) d( e) e( f) |
     e(\f e,) e( gis) gis( b) b( e) |
     e( e,) e( a) a( c) c( e) |
     e(\> f) f( d) d( b) b( g) |
