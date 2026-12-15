@@ -19,7 +19,7 @@ horn = \relative c''
   g8.( a16 g2) |
   e4\< a4. c8 |
   e2. |
-  f4(\f\> a, d)\dim |
+  f4(\f\> a, d) <>\dim |
   c2( b8 a |
   b2.)(\p |
   c2.) |
