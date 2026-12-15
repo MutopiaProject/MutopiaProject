@@ -5,14 +5,14 @@
   line-width = 180.\mm
 }
 
-I = "1-" + \instr + ".ly"
-II = "2-" + \instr + ".ly"
-III = "3-" + \instr + ".ly"
-IV = "4-" + \instr + ".ly"
-V = "5-" + \instr + ".ly"
-VI = "6-" + \instr + ".ly"
-VII = "7-" + \instr + ".ly"
-VIII = "8-" + \instr + ".ly"
+I = #(string-append "1-" instr ".ly")
+II = #(string-append "2-" instr ".ly")
+III = #(string-append "3-" instr ".ly")
+IV = #(string-append "4-" instr ".ly")
+V = #(string-append "5-" instr ".ly")
+VI = #(string-append "6-" instr ".ly")
+VII = #(string-append "7-" instr ".ly")
+VIII = #(string-append "8-" instr ".ly")
 
 \include \I
 \include \II
