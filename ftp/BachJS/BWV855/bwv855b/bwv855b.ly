@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 \header {
@@ -23,7 +23,7 @@
   lastupdated =	 "2005-03-27"
 
   footer = "Mutopia-2006/07/02-546"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 #(set-global-staff-size 17)
@@ -137,7 +137,7 @@ lower = \relative do {
 }
 
 \paper {
-  between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
+  obsolete-between-system-padding = 2\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 2\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 1\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
 }
 
 \score {
@@ -148,8 +148,8 @@ lower = \relative do {
       \key mi \minor
       \clef treble
       \upper
-      \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-      \mark \markup { \musicglyph #"scripts.ufermata" } \bar "|."
+      \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+      \mark \markup { \musicglyph "scripts.ufermata" } \bar "|."
     }
 
     \context Staff = "two" {
@@ -160,6 +160,11 @@ lower = \relative do {
       \bar "|."
     }
   >>
-  \midi { \tempo 4 = 120 }
-  \layout { \context { \RemoveEmptyStaffContext } }
+
+  \midi {
+    \tempo 4 = 120
+  }
+
+
+  \layout { \context { \Staff \RemoveEmptyStaves } }
 }
