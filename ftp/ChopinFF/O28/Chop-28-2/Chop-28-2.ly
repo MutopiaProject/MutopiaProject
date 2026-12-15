@@ -4,7 +4,6 @@
 %% especially in the score section.
 
 
-%% #(ly:set-option 'old-relative)
 \version "2.16.1"
 
 \header {
