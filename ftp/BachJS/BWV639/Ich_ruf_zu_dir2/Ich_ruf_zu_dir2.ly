@@ -1,5 +1,5 @@
 % -*- mode: LilyPond-mode ; coding: utf-8 -*-
-\version "2.12.0"
+\version "2.26.0"
 \include "italiano.ly"
 
 #(set-default-paper-size "a4" 'landscape)
@@ -9,16 +9,16 @@ global = {  \key fa \minor   \time 4/4 }
 
 choral = \relative do'' {
   \global
-  \override Script #'script-priority = #1
+  \override Script.script-priority = #1
   %1
   \repeat volta 2 {
     \partial 4
     do4-5
-    \once \override TextScript #'extra-offset = #'(-7 . 0)   lab4^\markup\tiny\italic{"Choral"}
+    \once \override TextScript.extra-offset = #'(-7 . 0)   lab4^\markup\tiny\italic{"Choral"}
     sib4 lab8. sol16 fa8.-1 sol16
     %2
-    \override TextScript #'font-name = #"Emmentaler"{
-      lab16-3 sib lab-1 sib-2  \once \override TextScript #'extra-offset = #'(1 . -1) sib8.^\markup\combine\raise#'1.3 " 3 3 3 " "  2 2 2"  \trill lab32-1 sib-2 \stemUp do4-3 \fermata \stemNeutral do8.-3 reb16
+    \override TextScript.font-name = #"Emmentaler"{
+      lab16-3 sib lab-1 sib-2  \once \override TextScript.extra-offset = #'(1 . -1) sib8.^\markup\combine\raise#'1.3 " 3 3 3 " "  2 2 2"  \trill lab32-1 sib-2 \stemUp do4-3 \fermata \stemNeutral do8.-3 reb16
     }
     %3
     mib4-5 \appoggiatura reb16 do8. sib16 lab4-1 sib8-2 do8-1
@@ -28,7 +28,7 @@ choral = \relative do'' {
   \alternative{
     { do4 \fermata  }
     {
-      \set Score.measurePosition = #(ly:make-moment 2 4 )
+      \set Score.measurePosition = \musicLength 4*2
       do4 \fermata mib4-3
     }
   }
@@ -57,9 +57,9 @@ choral = \relative do'' {
 altop = \relative do' {
   \global
   \clef treble
-  \override Fingering #'direction = #DOWN
+  \override Fingering.direction = #DOWN
   \repeat volta 2 {
-    \partial 4 \once \override TextScript #'extra-offset = #'(-4 . 0)   lab16-5^\markup\tiny\italic{"sempre legato"}
+    \partial 4 \once \override TextScript.extra-offset = #'(-4 . 0)   lab16-5^\markup\tiny\italic{"sempre legato"}
 
     do fa-1 mi
     |%1
@@ -103,7 +103,7 @@ basse = \relative do, {
   \global
   \clef "bass"
   \repeat volta 2 {
-    \partial 4 \once \override TextScript #'extra-offset = #'(-4 . 0)  fa8\ltoe ^\markup\tiny\italic{"sempre staccato"} fa
+    \partial 4 \once \override TextScript.extra-offset = #'(-4 . 0)  fa8\ltoe ^\markup\tiny\italic{"sempre staccato"} fa
 
     %1
     fa'\rtoe [ fa ] fa\rtoe [ mi!\ltoe ] fa\rtoe [ fa ] fa mib!\rtoe
@@ -142,7 +142,7 @@ basse = \relative do, {
 titre = "Ich ruf zu Dir, Herr Jesus Christ "
 
 \header{
-  title = \markup {\center-column { """""""""""""" \small "Petit livre d'orgue" \medium "Ich ruf ' zu dir, Herr Jesu Christ." \small\medium "Je crie vers Toi, Seigneur Jésus." \medium\small "Unto Thee I cry, Lord Jesus." " "} }
+  title = \markup {\center-column { """""""""""""" \small "Petit livre d'orgue" \normal-weight "Ich ruf ' zu dir, Herr Jesu Christ." \small\normal-weight "Je crie vers Toi, Seigneur Jésus." \normal-weight\small "Unto Thee I cry, Lord Jesus." " "} }
   subtitle = "à deux claviers et pédale"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   lastupdated = "2006-05-02"
@@ -157,17 +157,17 @@ titre = "Ich ruf zu Dir, Herr Jesus Christ "
   mutopiaopus = "BWV 639"
   mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
   footer = "Mutopia-2009/11/01-997"
-  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 
 
 \paper {
   %annotate-spacing = ##t
-  page-top-space = 0\mm
+  obsolete-page-top-space = 0\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   head-separation = 0\mm
-  between-system-space = 0.1\cm
-  between-system-padding = #0
+  obsolete-between-system-space = 0.1\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  obsolete-between-system-padding = #0  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
   system-count = #4
   tagline = ##f
   print-page-number = ##f
@@ -220,7 +220,7 @@ titre = "Ich ruf zu Dir, Herr Jesus Christ "
         }
         \alternative {
           { s4 }
-          {\set Score.measurePosition = #(ly:make-moment 2 4 )  s2 }
+          {\set Score.measurePosition = \musicLength 4*2  s2 }
         }
         s1*9
         \partial 2.
