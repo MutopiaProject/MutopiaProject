@@ -111,7 +111,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-1-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-1-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-1-Rec/Verse.ly" } }
 
     \include "I-1-Rec/Basso.ly"
   >>
@@ -131,7 +131,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-2-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-2-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-2-Rec/Verse.ly" } }
 
     \include "I-2-Rec/Basso.ly"
   >>
@@ -171,7 +171,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-3-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-3-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-3-Rec/Verse.ly" } }
 
     \include "I-3-Rec/Basso.ly"
   >>
@@ -192,7 +192,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-3-Aria/ViolinoII.ly"
     \include "I-3-Aria/Viola.ly"
     \include "I-3-Aria/Semiramide.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "I-3-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "I-3-Aria/Verse.ly" } }
 
     \include "I-3-Aria/Basso.ly"
   >>
@@ -215,7 +215,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-4-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-4-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-4-Rec/Verse.ly" } }
 
     \include "I-4-Rec/Basso.ly"
   >>
@@ -236,7 +236,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-4-Aria/ViolinoII.ly"
     \include "I-4-Aria/Viola.ly"
     \include "I-4-Aria/Scitalce.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-4-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-4-Aria/Verse.ly" } }
 
     \include "I-4-Aria/Basso.ly"
   >>
@@ -259,7 +259,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-5-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-5-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-5-Rec/Verse.ly" } }
 
     \include "I-5-Rec/Basso.ly"
   >>
@@ -280,7 +280,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-5-Aria/ViolinoII.ly"
     \include "I-5-Aria/Viola.ly"
     \include "I-5-Aria/Tamiri.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-5-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-5-Aria/Verse.ly" } }
 
     \include "I-5-Aria/Basso.ly"
   >>
@@ -303,7 +303,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-6-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-6-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-6-Rec/Verse.ly" } }
 
     \include "I-6-Rec/Basso.ly"
   >>
@@ -324,7 +324,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-6-Aria/ViolinoII.ly"
     \include "I-6-Aria/Viola.ly"
     \include "I-6-Aria/Ircano.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "I-6-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "I-6-Aria/Verse.ly" } }
 
     \include "I-6-Aria/Basso.ly"
   >>
@@ -347,7 +347,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-7-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-7-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-7-Rec/Verse.ly" } }
 
     \include "I-7-Rec/Basso.ly"
   >>
@@ -368,7 +368,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-7-Aria/ViolinoII.ly"
     \include "I-7-Aria/Viola.ly"
     \include "I-7-Aria/Mirteo.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-7-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-7-Aria/Verse.ly" } }
 
     \include "I-7-Aria/Basso.ly"
   >>
@@ -391,7 +391,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-8-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-8-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-8-Rec/Verse.ly" } }
 
     \include "I-8-Rec/Basso.ly"
   >>
@@ -414,7 +414,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-8-Aria/ViolinoII.ly"
     \include "I-8-Aria/Viola.ly"
     \include "I-8-Aria/Sibari.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "I-8-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "I-8-Aria/Verse.ly" } }
 
     \include "I-8-Aria/Basso.ly"
   >>
@@ -439,7 +439,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-9-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-9-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-9-Rec/Verse.ly" } }
 
     \include "I-9-Rec/Basso.ly"
   >>
@@ -461,7 +461,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-10-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-10-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-10-Rec/Verse.ly" } }
 
     \include "I-10-Rec/Basso.ly"
   >>
@@ -481,7 +481,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-11-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-11-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-11-Rec/Verse.ly" } }
 
     \include "I-11-Rec/Basso.ly"
   >>
@@ -502,7 +502,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-11-Aria/ViolinoII.ly"
     \include "I-11-Aria/Viola.ly"
     \include "I-11-Aria/Scitalce.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-11-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-11-Aria/Verse.ly" } }
 
     \include "I-11-Aria/Basso.ly"
   >>
@@ -525,7 +525,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-12-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-12-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-12-Rec/Verse.ly" } }
 
     \include "I-12-Rec/Basso.ly"
   >>
@@ -546,7 +546,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-12-Aria/ViolinoII.ly"
     \include "I-12-Aria/Viola.ly"
     \include "I-12-Aria/Tamiri.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-12-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-12-Aria/Verse.ly" } }
 
     \include "I-12-Aria/Basso.ly"
   >>
@@ -569,7 +569,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-13-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-13-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-13-Rec/Verse.ly" } }
 
     \include "I-13-Rec/Basso.ly"
   >>
@@ -590,7 +590,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-13-Aria/ViolinoII.ly"
     \include "I-13-Aria/Viola.ly"
     \include "I-13-Aria/Semiramide.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "I-13-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "I-13-Aria/Verse.ly" } }
 
     \include "I-13-Aria/Basso.ly"
   >>
@@ -609,7 +609,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "I-14-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-14-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-14-Rec/Verse.ly" } }
 
     \include "I-14-Rec/Basso.ly"
   >>
@@ -634,7 +634,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-14-Aria/ViolinoII.ly"
     \include "I-14-Aria/Viola.ly"
     \include "I-14-Aria/Ircano.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "I-14-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "I-14-Aria/Verse.ly" } }
 
     \include "I-14-Aria/Basso.ly"
   >>
@@ -657,7 +657,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-15-Rec/ViolinoII.ly"
     \include "I-15-Rec/Viola.ly"
     \include "I-15-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-15-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-15-Rec/Verse.ly" } }
 
     \include "I-15-Rec/Basso.ly"
   >>
@@ -676,7 +676,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "I-15-Aria/Violino.ly"
     \include "I-15-Aria/Viola.ly"
     \include "I-15-Aria/Mirteo.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "I-15-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "I-15-Aria/Verse.ly" } }
 
     \include "I-15-Aria/Basso.ly"
   >>
@@ -706,7 +706,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-1-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-1-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-1-Rec/Verse.ly" } }
 
     \include "II-1-Rec/Basso.ly"
   >>
@@ -726,7 +726,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-2-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-2-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-2-Rec/Verse.ly" } }
 
     \include "II-2-Rec/Basso.ly"
   >>
@@ -762,7 +762,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-2-Rec-2/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-2-Rec-2/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-2-Rec-2/Verse.ly" } }
 
     \include "II-2-Rec-2/Basso.ly"
   >>
@@ -783,7 +783,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-2-Aria/ViolinoII.ly"
     \include "II-2-Aria/Viola.ly"
     \include "II-2-Aria/Tamiri.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-2-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-2-Aria/Verse.ly" } }
 
     \include "II-2-Aria/Basso.ly"
   >>
@@ -810,7 +810,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-3-Rec/ViolinoII.ly"
     \include "II-3-Rec/Viola.ly"
     \include "II-3-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-3-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-3-Rec/Verse.ly" } }
 
     \include "II-3-Rec/Basso.ly"
   >>
@@ -832,7 +832,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-3-Aria/ViolinoII.ly"
     \include "II-3-Aria/Viola.ly"
     \include "II-3-Aria/Scitalce.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-3-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-3-Aria/Verse.ly" } }
 
     \include "II-3-Aria/Basso.ly"
   >>
@@ -855,7 +855,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-4-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-4-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-4-Rec/Verse.ly" } }
 
     \include "II-4-Rec/Basso.ly"
   >>
@@ -876,7 +876,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-4-Aria/ViolinoII.ly"
     \include "II-4-Aria/Viola.ly"
     \include "II-4-Aria/Ircano.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "II-4-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "II-4-Aria/Verse.ly" } }
 
     \include "II-4-Aria/Basso.ly"
   >>
@@ -897,7 +897,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-5-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-5-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-5-Rec/Verse.ly" } }
 
     \include "II-5-Rec/Basso.ly"
   >>
@@ -917,7 +917,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-6-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-6-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-6-Rec/Verse.ly" } }
 
     \include "II-6-Rec/Basso.ly"
   >>
@@ -942,7 +942,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-6-Aria/ViolinoII.ly"
     \include "II-6-Aria/Viola.ly"
     \include "II-6-Aria/Semiramide.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "II-6-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "II-6-Aria/Verse.ly" } }
 
     \include "II-6-Aria/Basso.ly"
   >>
@@ -966,7 +966,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-7-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-7-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-7-Rec/Verse.ly" } }
 
     \include "II-7-Rec/Basso.ly"
   >>
@@ -987,7 +987,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-7-Aria/ViolinoII.ly"
     \include "II-7-Aria/Viola.ly"
     \include "II-7-Aria/Sibari.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "II-7-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "II-7-Aria/Verse.ly" } }
 
     \include "II-7-Aria/Basso.ly"
   >>
@@ -1012,7 +1012,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-8-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-8-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-8-Rec/Verse.ly" } }
 
     \include "II-8-Rec/Basso.ly"
   >>
@@ -1032,7 +1032,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-9-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-9-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-9-Rec/Verse.ly" } }
 
     \include "II-9-Rec/Basso.ly"
   >>
@@ -1053,7 +1053,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-9-Aria/ViolinoII.ly"
     \include "II-9-Aria/Viola.ly"
     \include "II-9-Aria/Mirteo.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-9-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-9-Aria/Verse.ly" } }
 
     \include "II-9-Aria/Basso.ly"
   >>
@@ -1082,7 +1082,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-10-Rec/ViolinoII.ly"
     \include "II-10-Rec/Viola.ly"
     \include "II-10-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-10-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-10-Rec/Verse.ly" } }
 
     \include "II-10-Rec/Basso.ly"
   >>
@@ -1103,7 +1103,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "II-11-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-11-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-11-Rec/Verse.ly" } }
 
     \include "II-11-Rec/Basso.ly"
   >>
@@ -1124,7 +1124,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-11-Aria/ViolinoII.ly"
     \include "II-11-Aria/Viola.ly"
     \include "II-11-Aria/Tamiri.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-11-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-11-Aria/Verse.ly" } }
 
     \include "II-11-Aria/Basso.ly"
   >>
@@ -1151,7 +1151,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-12-Rec/ViolinoII.ly"
     \include "II-12-Rec/Viola.ly"
     \include "II-12-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-12-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-12-Rec/Verse.ly" } }
 
     \include "II-12-Rec/Basso.ly"
   >>
@@ -1173,7 +1173,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-12-Aria/ViolinoII.ly"
     \include "II-12-Aria/Viola.ly"
     \include "II-12-Aria/Semiramide.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "II-12-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "II-12-Aria/Verse.ly" } }
 
     \include "II-12-Aria/Basso.ly"
   >>
@@ -1199,7 +1199,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-13-Rec/ViolinoII.ly"
     \include "II-13-Rec/Viola.ly"
     \include "II-13-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-13-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-13-Rec/Verse.ly" } }
 
     \include "II-13-Rec/Basso.ly"
   >>
@@ -1219,7 +1219,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "II-13-Aria/ViolinoII.ly"
     \include "II-13-Aria/Viola.ly"
     \include "II-13-Aria/Scitalce.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "II-13-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "II-13-Aria/Verse.ly" } }
 
     \include "II-13-Aria/Basso.ly"
   >>
@@ -1247,7 +1247,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-1-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-1-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-1-Rec/Verse.ly" } }
 
     \include "III-1-Rec/Basso.ly"
   >>
@@ -1269,7 +1269,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-2-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-2-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-2-Rec/Verse.ly" } }
 
     \include "III-2-Rec/Basso.ly"
   >>
@@ -1293,7 +1293,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-3-Rec/ViolinoII.ly"
     \include "III-3-Rec/Viola.ly"
     \include "III-3-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-3-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-3-Rec/Verse.ly" } }
 
     \include "III-3-Rec/Basso.ly"
   >>
@@ -1321,7 +1321,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-3-Aria/ViolinoII.ly"
     \include "III-3-Aria/Viola.ly"
     \include "III-3-Aria/Ircano.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "III-3-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "III-3-Aria/Verse.ly" } }
 
     \include "III-3-Aria/Basso.ly"
   >>
@@ -1347,7 +1347,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-4-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-4-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-4-Rec/Verse.ly" } }
 
     \include "III-4-Rec/Basso.ly"
   >>
@@ -1367,7 +1367,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-5-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-5-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-5-Rec/Verse.ly" } }
 
     \include "III-5-Rec/Basso.ly"
   >>
@@ -1387,7 +1387,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-5-Aria/Violini.ly"
     \include "III-5-Aria/Viola.ly"
     \include "III-5-Aria/Sibari.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "III-5-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "III-5-Aria/Verse.ly" } }
 
     \include "III-5-Aria/Basso.ly"
   >>
@@ -1410,7 +1410,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-6-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-6-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-6-Rec/Verse.ly" } }
 
     \include "III-6-Rec/Basso.ly"
   >>
@@ -1431,7 +1431,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-6-Aria/ViolinoII.ly"
     \include "III-6-Aria/Viola.ly"
     \include "III-6-Aria/Semiramide.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "III-6-Aria/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "III-6-Aria/Verse.ly" } }
 
     \include "III-6-Aria/Basso.ly"
   >>
@@ -1456,7 +1456,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-7-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-7-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-7-Rec/Verse.ly" } }
 
     \include "III-7-Rec/Basso.ly"
   >>
@@ -1476,7 +1476,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-8-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-8-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-8-Rec/Verse.ly" } }
 
     \include "III-8-Rec/Basso.ly"
   >>
@@ -1497,7 +1497,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-8-Aria/ViolinoII.ly"
     \include "III-8-Aria/Viola.ly"
     \include "III-8-Aria/Scitalce.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-8-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-8-Aria/Verse.ly" } }
 
     \include "III-8-Aria/Basso.ly"
   >>
@@ -1519,7 +1519,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-9-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-9-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-9-Rec/Verse.ly" } }
 
     \include "III-9-Rec/Basso.ly"
   >>
@@ -1540,7 +1540,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-9-Aria/ViolinoII.ly"
     \include "III-9-Aria/Viola.ly"
     \include "III-9-Aria/Tamiri.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-9-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-9-Aria/Verse.ly" } }
 
     \include "III-9-Aria/Basso.ly"
   >>
@@ -1563,7 +1563,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-10-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-10-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-10-Rec/Verse.ly" } }
 
     \include "III-10-Rec/Basso.ly"
   >>
@@ -1584,7 +1584,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-10-Aria/ViolinoII.ly"
     \include "III-10-Aria/Viola.ly"
     \include "III-10-Aria/Mirteo.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-10-Aria/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-10-Aria/Verse.ly" } }
 
     \include "III-10-Aria/Basso.ly"
   >>
@@ -1609,7 +1609,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-11-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-11-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-11-Rec/Verse.ly" } }
 
     \include "III-11-Rec/Basso.ly"
   >>
@@ -1631,7 +1631,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-12-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-12-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-12-Rec/Verse.ly" } }
 
     \include "III-12-Rec/Basso.ly"
   >>
@@ -1651,7 +1651,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-13-Rec/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-13-Rec/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-13-Rec/Verse.ly" } }
 
     \include "III-13-Rec/Basso.ly"
   >>
@@ -1676,13 +1676,13 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
     \include "III-13-Coro/ViolinoII.ly"
     \include "III-13-Coro/Viola.ly"
     \include "III-13-Coro/Soprano.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-13-Coro/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-13-Coro/Verse.ly" } }
 
     \include "III-13-Coro/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "III-13-Coro/Verse.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "III-13-Coro/Verse.ly" } }
 
     \include "III-13-Coro/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "III-13-Coro/Verse.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "III-13-Coro/Verse.ly" } }
 
     \include "III-13-Coro/Basso.ly"
   >>
@@ -1697,7 +1697,7 @@ Irc = {\set Staff.forceClef = ##t \clef "G_8" \mark \markup {\smallCaps Irc:}}
 \score {
   <<
     \include "III-13-Rec-2/Voices.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "III-13-Rec-2/Verse.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "III-13-Rec-2/Verse.ly" } }
 
     \include "III-13-Rec-2/Basso.ly"
   >>
