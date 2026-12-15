@@ -1,6 +1,6 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 \include "defs.ly"
 
@@ -19,7 +19,7 @@
   \score {
     \new PianoStaff <<
       \set Score.skipBars = ##t
-      \set PianoStaff.instrument = \markup { "Pianoforte." }
+      \set PianoStaff.instrumentName = \markup { "Pianoforte." }
       \set PianoStaff.midiInstrument = #"acoustic grand"
 
       \context Staff = upper \pianoRightPartI
@@ -37,7 +37,7 @@
   \score {
     \new PianoStaff <<
       \set Score.skipBars = ##t
-      \set PianoStaff.instrument = \markup { "Pf." }
+      \set PianoStaff.instrumentName = \markup { "Pf." }
       \set PianoStaff.midiInstrument = #"acoustic grand"
 
       \context Staff = upper \pianoRightPartII
@@ -55,7 +55,7 @@
   \score {
     \new PianoStaff <<
       \set Score.skipBars = ##t
-      \set PianoStaff.instrument = \markup { "Pf." }
+      \set PianoStaff.instrumentName = \markup { "Pf." }
       \set PianoStaff.midiInstrument = #"acoustic grand"
 
       \context Staff = upper <<
