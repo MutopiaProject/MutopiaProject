@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -15,7 +15,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 659"
   footer = "Mutopia-2008/02/19-1189"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -23,14 +23,14 @@
 global = {
   \key g \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.2 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
@@ -76,7 +76,7 @@ sopran = {
     R1
     R1
     R1
-    r4 g \once \override TextScript #'extra-offset = #'(0 . -0.8) g^\markup { \hspace #0.3 \musicglyph #"scripts.mordent" \hspace #1 \musicglyph #"scripts.turn" } fis8 g16 a
+    r4 g \once \override TextScript.extra-offset = #'(0 . -0.8) g^\markup { \hspace #0.3 \musicglyph "scripts.mordent" \hspace #1 \musicglyph "scripts.turn" } fis8 g16 a
     b4~ b16 g g32\prall fis g16 c4~ c16 a a32\prall g a16
     %% Takt 30 ==================================================
     d4~ d16 g,32 a b c d16 es8. d16 c b32 a a16 b32 c
@@ -139,7 +139,7 @@ altzwei = {
   \new Voice \relative h {
     \global
     s1*33
-    s16 \stemDown \tieDown \once \override Staff.NoteCollision #'merge-differently-dotted = ##t h8.~ \stemUp \shiftOn h16 h c8 h!2
+    s16 \stemDown \tieDown \once \override Staff.NoteCollision.merge-differently-dotted = ##t h8.~ \stemUp \shiftOn h16 h c8 h!2
   }
 }
 
@@ -186,10 +186,10 @@ tenor = {
     a4 f8\rest g~ g c a4
     g8 a h! g~ g[ f] es[ d16 es]
     c8 es d fis! g4~ g8 fis
-    \once\override Tie #'control-points = #'( ( 0.5 . -2.5 )
-                                              ( 2.5 . -4.5 )
-                                              ( 12.5 . -4.5 )
-                                              ( 14.5 . -2.5 ) ) g4~ g8. fis16 g2
+    \once\override Tie.control-points = #'( ( 0.5 . -2.5 )
+                                            ( 2.5 . -4.5 )
+                                            ( 12.5 . -4.5 )
+                                            ( 14.5 . -2.5 ) ) g4~ g8. fis16 g2
   }
 }
 
@@ -357,7 +357,7 @@ tenormidi = {
     %% Takt 25 ==================================================
     g8 g16 fis g( a) a( b!) b2~
     b8 a16 g a( h) h( c) c2~
-    c2~ c8. d16 c32. h64 \times 2/3 { c64 h c h c h~ } h16 a!32 h |
+    c2~ c8. d16 c32. h64 \tuplet 3/2 { c64 h c h c h~ } h16 a!32 h |
     c8 f,\rest f4\rest f2\rest
     h,8\rest d g4 d\rest d8\rest c'~
     %% Takt 30 ==================================================
@@ -384,13 +384,13 @@ sopranmidi = {
     R1
     %% Takt 10 ==================================================
     R1
-    g8 b16 a \times 2/3 { b32 a b~ } b8. c4~ c16 b a b
+    g8 b16 a \tuplet 3/2 { b32 a b~ } b8. c4~ c16 b a b
     c16 d es8~ es16 c b c d es f8~ f16 d c d
     es16 f g8~ g16 c, d es b a g f f'4~
     f16 g32 f es f d16 es4~ es16 a32 b c16 es, es d8.~
     %% Takt 15 ==================================================
     d16 g, a128 g a g f32 g16 c32 b a16 b32 a g16 f16 g32 a b c d es f4~
-    f16 g32 f es d c b d8 \times 2/3 { d64 c d } c16 b32 b2
+    f16 g32 f es d c b d8 \tuplet 3/2 { d64 c d } c16 b32 b2
     R1
     R1
     b8 c32 b a b c8 d32 c b c d16 b a b b16 f'8 es32 d
@@ -404,14 +404,14 @@ sopranmidi = {
     R1
     R1
     R1
-    r4 g g64 fis g16.~ g32 \times 3/5 { a32 g fis g a } g16 fis64 g fis32 g16 a |
+    r4 g g64 fis g16.~ g32 \tuplet 5/3 { a32 g fis g a } g16 fis64 g fis32 g16 a |
     a16 b64 a b32~ b8~ b16 g a128 g a g fis32 g16 c64 b c8..~ c16 a b128 a b a g32 a16 |
     %% Takt 30 ==================================================
-    c16 \times 2/3 { d32 c d~ } d8~ d16 g,32 a b c d16 d16 es8 d16 c b32 a a16 b32 c
-    g16 fis e d \times 2/3 { g32 fis g~ } g8.~ g32 a g fis! g c a16 g8 \times 4/5 { fis64 g fis g fis~ } \tempo 4 = 24 fis32 g32
+    c16 \tuplet 3/2 { d32 c d~ } d8~ d16 g,32 a b c d16 d16 es8 d16 c b32 a a16 b32 c
+    g16 fis e d \tuplet 3/2 { g32 fis g~ } g8.~ g32 a g fis! g c a16 g8 \tuplet 5/4 { fis64 g fis g fis~ } \tempo 4 = 24 fis32 g32
     \tempo 4 = 33 g16 g' f!8~ f16 es!32 d g f es d f es d c b'!8~ b32 a b c b a g a
     g32 fis g a a16~ a64 c,32.~ c32 es d c d c b \tempo 4 = 24 a \tempo 4 = 28
-    b16 g'32 \tempo 4 = 32 es cis d g,16 \tempo 4 = 30 \times 2/3 { g32 a b~ } b16 b128 a b a g32 \tempo 4 = 28 a16
+    b16 g'32 \tempo 4 = 32 es cis d g,16 \tempo 4 = 30 \tuplet 3/2 { g32 a b~ } b16 b128 a b a g32 \tempo 4 = 28 a16
     <<
       \new Voice { g1 }
       \new Voice { \tempo 4 = 24 s16 \tempo 4 = 28 s4. \tempo 4 = 20 s }
@@ -449,10 +449,7 @@ sopranmidi = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 34 4)
-    }
+    \tempo 4 = 34
   }
 }
 
