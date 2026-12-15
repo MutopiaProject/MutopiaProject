@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 \header {
@@ -20,7 +20,7 @@
   mantainerweb = "www.liceonovello.it/Members/kastel"
   lastupdated =	 "2006-06-27"
   footer = "Mutopia-2006/07/02-550"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 staffOne = \change Staff = one
@@ -34,7 +34,7 @@ right =  {
   \clef treble
 
   \relative do'' {
-    \override Score.MetronomeMark #'stencil = #'()
+    \override Score.MetronomeMark.stencil = #'()
     \repeat unfold 2 { do16 mib, re mib do mib re mib }
     \repeat unfold 2 { lab fa mi fa do fa mi fa }
     \repeat unfold 2 { si fa mib fa re fa mib fa }
@@ -93,7 +93,7 @@ right =  {
     lab \staffOne \stemUp do fa re fa lab do si do sol fa re
     <<
       mi4^\fermata \\
-      \stemUp \once\override Script #'extra-offset = #'(0.3 . -1) \override Script #'font-size = #-1.5 s4_\mordent
+      \stemUp \once\override Script.extra-offset = #'(0.3 . -1) \override Script.font-size = #-1.5 s4_\mordent
     >>
   }
 }
@@ -102,7 +102,7 @@ right =  {
 left =  {
   \clef bass
   \key do \minor
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   \relative do {
     \repeat unfold 2 { do16 sol' fa sol mib sol fa sol }
     \repeat unfold 2 { do, lab' sol lab fa lab sol lab }
@@ -147,10 +147,10 @@ left =  {
     do mib re mib fa, re' do re mib, do' si do re, si' la si |
     << \stemUp \shiftOff sib4 \\ { \stemUp \shiftOn sol r4 } \\ { \stemDown \shiftOff do,\arpeggio r4 } >>
     <<
-      { #(set-accidental-style 'default 'Staff) \stemUp \shiftOff lab' }
+      { \accidentalStyle Staff.default \stemUp \shiftOff lab' }
       \\ { \stemUp \shiftOn fa r4 } \\ { \shiftOff \stemDown do\arpeggio r4 }
     >> |
-    #(set-accidental-style 'piano 'Staff)
+    \accidentalStyle Staff.piano
     r16 <<
       \new Voice { \shiftOff \stemUp \tieDown do,16 si'8 ~ \shiftOn si4 ~ si2 }
       \new Voice { \shiftOff \stemDown \tieDown do,8. ~ \shiftOn do4 ~ do2 }
@@ -165,11 +165,11 @@ left =  {
 }
 
 \paper {
-  between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
+  obsolete-between-system-padding = 2\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 2\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 1\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
 }
 \score {
   \new PianoStaff  <<
-    #(set-accidental-style 'piano)
+    \accidentalStyle piano
     \context Staff = "one" {
       \right
       \bar "|."
@@ -181,7 +181,12 @@ left =  {
     }
   >>
 
-  \midi { \tempo 4 = 120 }
+
+  \midi {
+    \tempo 4 = 120
+  }
+
+
 
   \layout {}
 }
