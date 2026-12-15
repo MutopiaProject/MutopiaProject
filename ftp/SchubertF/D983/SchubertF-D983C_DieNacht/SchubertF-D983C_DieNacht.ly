@@ -700,7 +700,7 @@ dynPartBassoII = {
 \score {
   <<
     \new ChoirStaff
-    \relative <<
+    \relative do' <<
       \new Voice = "tenoreI"   << \notePartTenoreI  \dynPartTenoreI  >>
       \new Lyrics \lyricsto "tenoreI" \poemeI
       \new Voice = "tenoreII"  << \notePartTenoreII \dynPartTenoreII >>
