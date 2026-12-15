@@ -38,7 +38,7 @@ global={\key b \major }
   \header { piece = \markup \fontsize #1 \bold "5. Qui tollis peccata mundi" }
   \layout { }
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) }
+    \tempo 4 = 80
     \context { \Voice \remove "Dynamic_performer"}
   }
 }

@@ -1,5 +1,5 @@
 \relative c{
-  g'4 -| g -| g -|  |
+  g'4 -! g -! g -!  |
   c,4 r r |
   f4 f f  |
   b,4 r r |

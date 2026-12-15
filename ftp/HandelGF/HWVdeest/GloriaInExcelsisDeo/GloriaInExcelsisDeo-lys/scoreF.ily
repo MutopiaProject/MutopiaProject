@@ -38,7 +38,7 @@ global={\key b \major }
   \header { piece = \markup \fontsize #1 \bold "6. Quoniam tu solus sanctus" }
   \layout { }
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) }
+    \tempo 4 = 80
     \context { \Voice \remove "Dynamic_performer"}
   }
 }

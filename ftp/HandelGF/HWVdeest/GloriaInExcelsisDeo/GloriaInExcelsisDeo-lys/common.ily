@@ -1,33 +1,33 @@
 markUpBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markDownBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markUpEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 markDownEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #1
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #1
 }
 
 addIncipitClef =
-#(define-music-function (parser location a b)  (string? string?)
+#(define-music-function (a b)  (string? string?)
    #{
      \set Staff . instrumentName = \markup{
        \score{
