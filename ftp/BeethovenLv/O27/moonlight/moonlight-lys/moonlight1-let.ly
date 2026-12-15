@@ -16,14 +16,14 @@
   date = "1802"
   source = "Berners, 1908 (edited by A. Winterberger)"
   style = "Classical"
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 2.5"
+  mutopiacopyright = "Creative Commons Attribution-ShareAlike 4.0"
 
   maintainer = "Stewart Holmes"
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
   lastupdated = "2007-02-11"
 
-  copyright = \markup { \teeny \center-align { "Copyright © 2007" "Licensed under the Creative Commons Attribution-ShareAlike 2.5 License" "http://creativecommons.org/licenses/by-sa/2.5." } }
+  copyright = \markup { \teeny \center-align { "Copyright © 2007" "Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License" "http://creativecommons.org/licenses/by-sa/4.0." } }
   footer = "Mutopia-2007/02/11-276"
   tagline = ""
 }

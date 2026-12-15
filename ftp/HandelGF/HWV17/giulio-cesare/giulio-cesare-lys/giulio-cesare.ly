@@ -26,7 +26,7 @@
   copyright = \markup \line { Copyright © 2005-2006 \maintainer }
   longcopyright = \markup \center-align {
     \line { \copyright \hspace #-1 . }
-    \line { Licensed under the Creative Commons Attribution 2.5 License }
+    \line { Licensed under the Creative Commons Attribution 4.0 International License }
   }
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
@@ -50,10 +50,10 @@
         to distribute, modify and perform.
       }
       \teeny \line {
-        Licensed under the Creative Commons Attributio 2.5 License,
+        Licensed under the Creative Commons Attribution 4.0 International License,
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
-        http://creativecommons.org/licenses/by/2.5
+        \with-url #"http://creativecommons.org/licenses/by/4.0"
+        http://creativecommons.org/licenses/by/4.0
       }
     }
   }

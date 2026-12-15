@@ -16,7 +16,7 @@
   poet = " "
   dedication = " "
   lastupdated = "2007-02-13"
-  tagline =  \markup \center-column \fontsize #-3 {\line { Published under the \with-url "http://creativecommons.org/licenses/by-sa/2.5" Creative Commons Attribution-ShareAlike license} \line { "Last update:" \lastupdated }    }
+  tagline =  \markup \center-column \fontsize #-3 {\line { Published under the \with-url "http://creativecommons.org/licenses/by-sa/4.0" Creative Commons Attribution-ShareAlike license} \line { "Last update:" \lastupdated }    }
   oddheader = " "
 
 
