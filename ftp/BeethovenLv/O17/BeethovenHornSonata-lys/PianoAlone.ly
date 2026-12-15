@@ -1,4 +1,4 @@
-\version "2.11.13"
+\version "2.26.0"
 
 \include "PianoMvtI.ily"
 \include "PianoMvtII.ily"
@@ -9,8 +9,8 @@ instrument = "Piano"
 
 \paper
 {
-  between-system-padding = #0.1
-  %between-system-space = #0.1
+  obsolete-between-system-padding = #0.1  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
+  %obsolete-between-system-space = #0.1  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   ragged-last-bottom = ##f
 }
 
@@ -23,7 +23,7 @@ instrument = "Piano"
     <<
       \new Staff="RH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         \pianoRightMvtI
       }
@@ -32,7 +32,7 @@ instrument = "Piano"
 
       \new Staff="LH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         << \pianoLeftMvtI \pianoPedalsMvtI >>
       }
@@ -43,33 +43,7 @@ instrument = "Piano"
     >>
     \layout
     {
-      \context
-      {
-        \type "Engraver_group"
-        \name "Dynamics"
-        \alias Voice
-        \consists "Output_property_engraver"
-
-        \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-        pedalSustainStrings = #'("Ped." "*Ped." "*")
-        pedalUnaCordaStrings = #'("una corda" "" "tre corde")
-
-        \consists "Piano_pedal_engraver"
-        \consists "Script_engraver"
-        \consists "Dynamic_engraver"
-        \consists "Text_engraver"
-        \consists "Text_spanner_engraver"
-
-        %\override TextScript #'font-size = #2
-        %\override TextScript #'font-shape = #'italic
-        \override TextScript #'extra-offset = #'(0 . 1.75)
-        \override DynamicText #'extra-offset = #'(0 . 2.5)
-        \override Hairpin #'extra-offset = #'(0 . 2.5)
-
-        \consists "Skip_event_swallow_translator"
-
-        \consists "Axis_group_engraver"
-      }
+      % [Convert-ly] The Dynamics context is now included by default.
       \context
       {
         \PianoStaff
@@ -86,7 +60,7 @@ instrument = "Piano"
     <<
       \new Staff="RH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         \pianoRightMvtII
       }
@@ -95,7 +69,7 @@ instrument = "Piano"
 
       \new Staff="LH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         << \pianoLeftMvtII \pianoPedalsMvtII >>
       }
@@ -106,32 +80,7 @@ instrument = "Piano"
     >>
     \layout
     {
-      \context
-      {
-        \type "Engraver_group"
-        \name "Dynamics"
-        \alias Voice
-        \consists "Output_property_engraver"
-
-        \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-        pedalSustainStrings = #'("Ped." "*Ped." "*")
-        pedalUnaCordaStrings = #'("una corda" "" "tre corde")
-
-        \consists "Piano_pedal_engraver"
-        \consists "Script_engraver"
-        \consists "Dynamic_engraver"
-        \consists "Text_engraver"
-
-        %\override TextScript #'font-size = #2
-        %\override TextScript #'font-shape = #'italic
-        \override TextScript #'extra-offset = #'(0 . 1.75)
-        \override DynamicText #'extra-offset = #'(0 . 2.5)
-        \override Hairpin #'extra-offset = #'(0 . 2.5)
-
-        \consists "Skip_event_swallow_translator"
-
-        \consists "Axis_group_engraver"
-      }
+      % [Convert-ly] The Dynamics context is now included by default.
       \context
       {
         \PianoStaff
@@ -148,7 +97,7 @@ instrument = "Piano"
     <<
       \new Staff="RH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         << \outlineMvtIII \pianoRightMvtIII >>
       }
@@ -157,7 +106,7 @@ instrument = "Piano"
 
       \new Staff="LH"
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.extraNatural = ##f
         << \outlineMvtIII \pianoLeftMvtIII \pianoPedalsMvtIII >>
       }
@@ -167,33 +116,7 @@ instrument = "Piano"
     >>
     \layout
     {
-      \context
-      {
-        \type "Engraver_group"
-        \name "Dynamics"
-        \alias Voice
-        \consists "Output_property_engraver"
-
-        \override VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
-        pedalSustainStrings = #'("Ped." "*Ped." "*")
-        pedalUnaCordaStrings = #'("una corda" "" "tre corde")
-
-        \consists "Piano_pedal_engraver"
-        \consists "Script_engraver"
-        \consists "Dynamic_engraver"
-        \consists "Text_engraver"
-        \consists "Text_spanner_engraver"
-
-        %\override TextScript #'font-size = #2
-        %\override TextScript #'font-shape = #'italic
-        \override TextScript #'extra-offset = #'(0 . 1.75)
-        \override DynamicText #'extra-offset = #'(0 . 2.5)
-        \override Hairpin #'extra-offset = #'(0 . 2.5)
-
-        \consists "Skip_event_swallow_translator"
-
-        \consists "Axis_group_engraver"
-      }
+      % [Convert-ly] The Dynamics context is now included by default.
       \context
       {
         \PianoStaff

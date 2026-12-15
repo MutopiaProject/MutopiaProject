@@ -10,10 +10,10 @@ pianoRightMvtI = \relative c''
   fis2( g8) c,( bes' a) |
   a( g) g-. g-. g8( a16 g) f8-. g-. |
   <gis e>2( <a f>8) f( c' bes) |
-  \override Script #'avoid-slur = #'outside
+  \override Script.avoid-slur = #'outside
   bes\prall( a) a\prall( g) g\prall( f) f\prall( e)
   e\prall( d) d\prall( c) c\prall( bes) bes\prall( a)
-  \revert Script #'avoid-slur
+  \revert Script.avoid-slur
   \grace {g16[ a bes]} a8.( g16) d'2\sf c16( bes a g) |
   g4( <<f2 {s4 s\turn}>> g8. f16) |
   <f' f,>2 <c c,>4-. <a a,>-. |
@@ -47,7 +47,7 @@ pianoRightMvtI = \relative c''
     {c'8. d16}
     {
       s8
-      \once \override TextScript #'script-priority = #-100
+      \once \override TextScript.script-priority = #-100
       s^\turn^\markup{ \teeny \natural }
     }
   >> |
@@ -88,16 +88,16 @@ pianoRightMvtI = \relative c''
   g8( f) e( d) d( c) c( b) |
   c8 \clef bass c,16 g \repeat unfold 3 {e g c g} |
   \repeat unfold 4 {f g b g} |
-  r2 \times 2/3 {r8 \clef treble \grace d'''8( c8 b)} \times 2/3 {c-. d-. e-.} |
-  \times 2/3 {f-. e-. d-.}
-  \times 2/3 {c-. b-. a-.}
-  \times 2/3 {g-. f-. e-.}
-  \times 2/3 {d-. c-. b-.} |
+  r2 \tuplet 3/2 {r8 \clef treble \grace d'''8( c8 b)} \tuplet 3/2 {c-. d-. e-.} |
+  \tuplet 3/2 {f-. e-. d-.}
+  \tuplet 3/2 {c-. b-. a-.}
+  \tuplet 3/2 {g-. f-. e-.}
+  \tuplet 3/2 {d-. c-. b-.} |
   c4 r r8 g'16( a b c d b) |
   c4 r r8
-  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} | c8-.
-  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} c8-.
-  \times 2/3 {f16( e d} \times 2/3 {c b a} \times 2/3 {g a b)} |
+  \tuplet 3/2 {f16( e d} \tuplet 3/2 {c b a} \tuplet 3/2 {g a b)} | c8-.
+  \tuplet 3/2 {f16( e d} \tuplet 3/2 {c b a} \tuplet 3/2 {g a b)} c8-.
+  \tuplet 3/2 {f16( e d} \tuplet 3/2 {c b a} \tuplet 3/2 {g a b)} |
   c4 r <c, g e> r |
   c, r r %repeat
 
@@ -203,11 +203,11 @@ pianoRightMvtI = \relative c''
   c8( bes) a( g) g( f) f( e) |
   f4 r r2 |
   R1 |
-  r2 \times 2/3 {r8 \grace g8 f( e)} \times 2/3 {f-. g-. a-.} |
-  \times 2/3 {bes-. a-. g-.}
-  \times 2/3 {f-. e-. d-.}
-  \times 2/3 {c-. bes-. a-.}
-  \times 2/3 {g-. f-. e-.} |
+  r2 \tuplet 3/2 {r8 \grace g8 f( e)} \tuplet 3/2 {f-. g-. a-.} |
+  \tuplet 3/2 {bes-. a-. g-.}
+  \tuplet 3/2 {f-. e-. d-.}
+  \tuplet 3/2 {c-. bes-. a-.}
+  \tuplet 3/2 {g-. f-. e-.} |
   f4 r bes'16( a g f e d c bes) |
   a4 r e'16( f g a bes c d e) |
   f4 r e,16( f g a bes c d e) |
@@ -434,7 +434,7 @@ pianoDynamicsMvtI =
   s1*3\f |
   s1*2\ff |
   s4 s\p s s | s1*3 |
-  \override TextSpanner #'edge-text = #'("calando " . "")
+  \override TextSpanner.edge-text = #'("calando " . "")
   s4\startTextSpan s s s8. s16\stopTextSpan |
   s1\pp |
   s1*4 |
@@ -479,7 +479,7 @@ pianoDynamicsMvtI =
   s1\mcresc |
   s1*5 |
   s1*4\p |
-  \override TextSpanner #'edge-text = #'("calando " . "")
+  \override TextSpanner.edge-text = #'("calando " . "")
   s4\startTextSpan s s s8. s16\stopTextSpan |
   s1\pp |
   s1*4 |
