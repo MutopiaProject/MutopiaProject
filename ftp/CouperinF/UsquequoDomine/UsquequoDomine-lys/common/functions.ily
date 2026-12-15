@@ -59,7 +59,7 @@ property of @var{arg}."
 
 global =
 #(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a" (*current-piece*))))
+   (let* ((global-symbol (string->symbol (format #f "global~a" (*current-piece*))))
           (global-music (ly:parser-lookup parser global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
@@ -74,7 +74,7 @@ global =
 
 scoreInit =
 #(define-music-function (parser location) ()
-   #{ \scoreTweak #$(*current-piece*) #})
+   (make-music 'SequentialMusic))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Clefs
@@ -254,7 +254,7 @@ newStaffWithLyrics =
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -372,10 +372,6 @@ characterMark =
                      (make-column-markup (map-in-order (lambda (m)
                                                          (make-ver-markup m))
                                                        markups))))
-
-#(define-markup-command (verInv layout props arg1 arg2) (markup? markup?)
-   (interpret-markup layout props
-                     (markup #:ver #:line (#:invisible arg1 arg2))))
 
 #(define-markup-command (personnage layout props markp) (markup?)
    (interpret-markup layout props
