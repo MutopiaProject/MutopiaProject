@@ -16,9 +16,9 @@
       >> r <si' mi''> |
       <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> r <mi'' sold''> |
       <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> r <si'' sold''>\p |
-      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-| \f |
+      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-! \f |
       << { sold''8. la''16 fad''4-\trill } \\ { <si' mi''>8 <dod'' mi''> mi'' red''8 } >> <sold' mi''>4 r8 <si' sold'>\p |
-      <dod'' la'>( <si' sold'>) <dod'' la'>( <si' sold'>) <dod'' la'> <si' sold'> <dod'' la'> <fad' red'>-| \f |
+      <dod'' la'>( <si' sold'>) <dod'' la'>( <si' sold'>) <dod'' la'> <si' sold'> <dod'' la'> <fad' red'>-! \f |
       << { sold'8. la'16 fad'4-\trill } \\ { <si mi'>8 <dod' mi'> mi' <si red'> } >> <sold mi'>4 r |
       R1 |
       << { mi''4 fad'' } \\ { <sold' si'>8 <si' mi''> <dod'' mi''> <si' red''> } >> <si' sold'' mi''>8.( <mi'' si'' sold''>16) <mi'' si'' sold''>4 |
@@ -52,7 +52,7 @@
       <mi'' dod'' lad'> <mi'' si'> <mi'' dod'' lad'> <mi'' si'> <mi'' dod'' lad'> <mi'' si'> <mi'' dod'' lad'> <mi'' si'> |
       <mi'' dod'' lad'>4 <red'' si'> r2 |\allowPageTurn
       r8 <fad' red' si>\p <sold' mi' si>( <fad' red' si>) <sold' mi' si>( <fad' red' si>) <sold' mi' si>( <fad' red' si>) |
-      <sold'' mi''>( <fad'' red''>) <sold'' mi''>( <fad'' red''>) <sold'' mi''>( <fad'' red''>) <sold'' mi''> <dod'' lad' fad'>-| \f |
+      <sold'' mi''>( <fad'' red''>) <sold'' mi''>( <fad'' red''>) <sold'' mi''>( <fad'' red''>) <sold'' mi''> <dod'' lad' fad'>-! \f |
       << { red''8. mi''16 dod''4-\trill } \\ { <fad' si'>8 <sold' si'> si' lad' } >> <red' fad' si'>4 r |
       R1 |\allowPageTurn
       <mi'' si' sold'>4\f <sold'' mi'' si'> <la'' mi''> la' |
@@ -81,7 +81,7 @@
       <red'' la' fad'>4 <mi'' si' sold'> r2 |
       R1 |
       r8 <si'' sold''>\p <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) |
-      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <fad'' red'' si'>-| \f |
+      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <fad'' red'' si'>-! \f |
       << { sold''8. la''16 fad''4 } \\ { <si' mi''>8 <dod'' mi''> mi'' <si' red''>8 } >> <sold' mi''>4 r |
       <lad'' mi'' dod''> r <fad'' red'' si'>-\fermata r |
       R1*2 |
@@ -99,9 +99,9 @@
       >> r <si' mi''> |
       <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> <dod'' fad''>\prall <si' mi''> r <mi'' sold''> |
       <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> <red'' la''>\prall <mi'' sold''> r <si'' sold''>\p |
-      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-| \f |
+      <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''>( <si'' sold''>) <dod''' la''> <si' fad'' red''>-! \f |
       << { sold''8. la''16 fad''4-\trill } \\ { <si' mi''>8 <dod'' mi''> mi'' red''8 } >> <sold' mi''>4 r8 <si' sold'>\p |
-      <dod'' la'>( <si' sold'>) <dod'' la'>( <si' sold'>) <dod'' la'> <si' sold'> <dod'' la'> <fad' red'>-| \f |
+      <dod'' la'>( <si' sold'>) <dod'' la'>( <si' sold'>) <dod'' la'> <si' sold'> <dod'' la'> <fad' red'>-! \f |
       << { sold'8. la'16 fad'4-\trill } \\ { <si mi'>8 <dod' mi'> mi' <si red'> } >> <sold mi'>4-\fermata r |
     }
   >>

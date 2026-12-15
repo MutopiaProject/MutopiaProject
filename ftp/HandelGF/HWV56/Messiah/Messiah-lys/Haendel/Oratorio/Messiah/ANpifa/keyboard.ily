@@ -2,7 +2,7 @@
   \new Staff = "up" <<
     \global
     {
-      \override Staff.NoteCollision #'merge-differently-dotted = ##t
+      \override Staff.NoteCollision.merge-differently-dotted = ##t
       << { do''( re''8) } \\ do''4. >> <mi'' do''>4( <fa'' re''>8) <sol'' mi''>4. <la'' fa''> |
       <sol'' mi''>8. <fa'' re''>16 <mi'' do''>8 <fa'' re''>4.-\trill
       <mi'' do''>-\trill <fa'' re''>16( <sol'' mi''> <la'' fa''>4) |

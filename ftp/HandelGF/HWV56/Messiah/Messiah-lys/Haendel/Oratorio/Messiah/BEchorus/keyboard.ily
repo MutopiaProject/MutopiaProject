@@ -77,8 +77,8 @@
         }
       >> <fa'' la' do''>8 <fa'' sib'> |
       << { fa''4 fa'8 la' sib'4 re''8 mib'' } \\ { do''8 la' re' mib' fa'4 fa' } >>|
-      fa''8 re'' <fa'' sib' re''> <sol'' mib'' do''> <la'' mib'' do''>4-| <sib'' re'' sib'>-| |
-      <sib'' do'' sol''>-| <la'' do'' fa''>-| <sib'' re'' fa''>-| s |
+      fa''8 re'' <fa'' sib' re''> <sol'' mib'' do''> <la'' mib'' do''>4-! <sib'' re'' sib'>-! |
+      <sib'' do'' sol''>-! <la'' do'' fa''>-! <sib'' re'' fa''>-! s |
       s <re' fa'>8 <mib' la> <fa' sib> <re' fa> <fa' sib> <sol' sib> |
       <do' la>4 <la' do'>8 <sib' mi'> <do'' fa'> la' do'' re'' |
       << { mi'' do'' mi'' fa'' sol''2 } \\ { r2 r4 <mi'' sol'>8 <fa'' si'> } >> |
@@ -112,8 +112,8 @@
       <re''' sib''> <do''' la''> <re''' sib''> <do''' la''> <sib'' sol''> <la'' fa''> <sib'' sol''> <la'' fa''>
       <sol'' mi''>8[ <sol'' mi''>8] \change Staff = "down" \voiceOne do' re' |
       mi'[ do'] \change Staff = "up" \oneVoice fa'[ sol'] la' fa' la' sib' |
-      do'' la' <do'' la' fa'> <re'' la' fa'> <mi'' sol' mi'>4-| <fa'' la' do''>-| |
-      <fa'' sol' do''>-| <mi'' sol' do''>-| <fa'' la' do''>-| <do''' la'' fa''>8 <do''' la'' fa''> |
+      do'' la' <do'' la' fa'> <re'' la' fa'> <mi'' sol' mi'>4-! <fa'' la' do''>-! |
+      <fa'' sol' do''>-! <mi'' sol' do''>-! <fa'' la' do''>-! <do''' la'' fa''>8 <do''' la'' fa''> |
       <do''' sol'' do''> <do''' sol'' do''> <do''' sol'' do''> <do''' sol'' do''> <si'' fa''>4 <do''' mi'' sol''> |
       <do''' re'' sol''>2 <si'' re'' sol''> |
       <do''' mi''> r |

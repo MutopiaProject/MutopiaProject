@@ -11,7 +11,7 @@ si8. ( dod'16 ) si8. ( dod'16 ) si8. ( dod'16 )|
 la8. ( si16 ) la8. ( si16 ) la8. ( si16 )|
 sold4. r16 sold' fad'8. -\trill mi'16 |
 red'4. r16 la'' sold''8. -\trill fad''16 |
-\times 2/3 { sold''8 fad'' mi'' } red''4. mi''8 |
+\tuplet 3/2 { sold''8 fad'' mi'' } red''4. mi''8 |
 mi'4. fad'8 sold' la' |
 si'4. ( dod''16 red'' mi''8 red''16 dod'' )|
 si' dod'' la'8 sold'4 fad'8. mi'16 |
@@ -61,8 +61,8 @@ dod''2 ~ dod''8 red'' |
 mi''4. mi'8 red' dod' |
 si8. ( dod'16 ) si8. ( dod'16 ) si8. ( dod'16 )|
 la8. si16 la8. si16 la8. la'16 |
-sold'4. fad'8 \times 2/3 { mi' fad' sold' }|
-\times 2/3 { la' sold' fad' } red'4. mi'8 |
+sold'4. fad'8 \tuplet 3/2 { mi' fad' sold' }|
+\tuplet 3/2 { la' sold' fad' } red'4. mi'8 |
 mi'2 r4 |
 R2.*2 |
 r4 r8 mi' \p red' dod' |
@@ -116,7 +116,7 @@ R2.*3 |
 r2 si''4 \p |
 lad''8. si''16 lad''8. si''16 lad''8. si''16 |
 mi''2 la''4 |
-\times 2/3 { sold''8 fad'' mi'' } sold''4 fad''8. mi''16 |
+\tuplet 3/2 { sold''8 fad'' mi'' } sold''4 fad''8. mi''16 |
 mi''2 r4 |
 R2.*5 |
 r2 si'4 |
@@ -130,7 +130,7 @@ la'4. sold'8 la'4 |
 sold' r8 sold'' fad'' mi'' |
 si'4 r8 mi' red' dod' |
 si4. r16 la'' sold''8. fad''16 |
-\times 2/3 { sold''8 fad'' mi'' } red''4. mi''8 |
+\tuplet 3/2 { sold''8 fad'' mi'' } red''4. mi''8 |
 mi'4. fad'8 sold' la' |
 si'4. dod''16 red'' mi''8 red''16 dod'' |
 si' dod'' la'8 sold'4 fad'8. mi'16 |

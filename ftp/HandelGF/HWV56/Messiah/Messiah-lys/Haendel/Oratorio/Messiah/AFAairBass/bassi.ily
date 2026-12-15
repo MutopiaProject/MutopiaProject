@@ -3,8 +3,8 @@ r4 la8 |
 re8. mi16 dod8 |
 re4 mi8 |
 fa4 sol8 |
-do^| r fa |
-sib,^| r sib |
+do^! r fa |
+sib,^! r sib |
 la r re |
 sol r sol, |
 fa, r fa |

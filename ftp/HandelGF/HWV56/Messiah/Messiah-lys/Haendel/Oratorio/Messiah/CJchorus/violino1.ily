@@ -5,7 +5,7 @@ re'' sol''2 fad''4 |
 si''4. dod'''16 si'' dod'''8 la'' re''' fad'' |
 sol'' mi'' la'' sol'' fad'' re'' fad'' sold'' |
 la'' mi'' la''2 sold''4 |
-la'' r8 la'' sold''4-| dod'''-| |
+la'' r8 la'' sold''4-! dod'''-! |
 r8 dod''' si'' la'' sold'' si'' mi''4 r8 la'' re'''2 dod'''4 |
 si''2 la'' |
 re'''4 r8 dod''' re'''4 la'' ~|
@@ -62,7 +62,7 @@ re''4. mi''8 fad'' sol'' la''4 |
 sol''4. la''8 si'' dod''' re''' la'' |
 si'' la'' sol'' fad'' mi'' re''' dod''' si'' |
 dod'''2 dod''' |
-R1^\fermataMarkup |
+R1^\fermata |
 re'''2 re''' |
 re''' dod''' |
 re'''\breve*1/2 |

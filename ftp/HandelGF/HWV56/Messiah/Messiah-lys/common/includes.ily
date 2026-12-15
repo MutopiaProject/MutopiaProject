@@ -110,13 +110,13 @@
       ".ily")))
 
 #(define*-public (include-score parser name #:optional label)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'page-label (string->symbol (or label name))))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'page-label (string->symbol (or label name))))
    (parameterize ((*piece* name))
      (ly:parser-parse-string
-      (ly:parser-clone parser)
+      (ly:parser-clone)
       (format #f "\\include \"~a\""
               (include-pathname "score")))))
 
@@ -142,13 +142,13 @@
                                      score-filename
                                      from-templates
                                      #:optional label)
-   (add-music parser
-              (make-music 'Music
-                          'page-marker #t
-                          'page-label (string->symbol (or label name))))
+   (add-music
+    (make-music 'Music
+                'page-marker #t
+                'page-label (string->symbol (or label name))))
    (parameterize ((*piece* name))
      (ly:parser-parse-string
-      (ly:parser-clone parser)
+      (ly:parser-clone)
       (format #f "\\include \"~a\""
               (if from-templates
                   (string-append "templates/" score-filename ".ily")
@@ -235,7 +235,7 @@ The keyword arguments give default values to be used when non-specified in `piec
        (music . ,music))))
 
 piecePartSpecs =
-#(define-music-function (parser location piece-specs) (list?)
+#(define-music-function (piece-specs) (list?)
    "Define the part spec for a piece, by setting the *piece-description* special variable"
    (define (get-part-opus-spec part)
      (let ((spec (assoc part (*opus-part-specs*))))
@@ -278,7 +278,7 @@ piecePartSpecs =
    (make-music 'Music 'void #t))
 
 opusPartSpecs =
-#(define-music-function (parser location opus-specs) (list?)
+#(define-music-function (opus-specs) (list?)
    (let* ((silence-specs '(silence "" ()
                                    (#:ragged #t #:notes "silence"
                                              #:score-template "score-silence")))
@@ -286,7 +286,8 @@ opusPartSpecs =
                                (cons silence-specs opus-specs)
                                opus-specs)))
      (*opus-part-specs* full-opus-specs))
-   (let* ((name (ly:get-option 'part))
+   (let* ((name (let ((part (ly:get-option 'part)))
+                  (if (string? part) (string->symbol part) part)))
           (spec (assoc name (*opus-part-specs*))))
      (cond (spec
             (*part* name)
@@ -300,37 +301,37 @@ opusPartSpecs =
 %%%
 
 global =
-#(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
-          (global-music (ly:parser-lookup parser global-symbol)))
+#(define-music-function () ()
+   (let* ((global-symbol (string->symbol (format #f "global~a~a" (*opus*) (*piece*))))
+          (global-music (ly:parser-lookup global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
            (set! global-music #{ \notemode { \staffStart \include $global-file } #})
-           (ly:parser-define! parser global-symbol global-music)))
+           (ly:parser-define! global-symbol global-music)))
      (ly:music-deep-copy global-music)))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (*composer* name)
    (make-music 'Music 'void #t))
 
 setCategory =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)$" name)))
      (if match
          (begin ;; composer/category
@@ -341,7 +342,7 @@ setCategory =
    (make-music 'Music 'void #t))
 
 setOpus =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)/(.*)$" name)))
      (if match
          (begin ;; composet/category/opus
@@ -367,7 +368,7 @@ setOpus =
            ;; the parts defined for this piece.
            ;; It should contain a call to \piecePartSpec
            ;; which set *piece-description*
-           (ly:parser-parse-string (ly:parser-clone parser)
+           (ly:parser-parse-string (ly:parser-clone)
                                    (format #f "\\include \"~a\""
                                            (include-pathname "parts")))
            (let ((piece (*piece-description*)))
@@ -393,26 +394,26 @@ setOpus =
    (make-music 'Music 'void #t))
 
 includeScore =
-#(define-music-function (parser location name) (string?)
-   (include-score-helper parser name #f #t))
+#(define-music-function (name) (string?)
+   (include-score-helper (*parser*) name #f #t))
 
 includeScoreNoPageTurn =
-#(define-music-function (parser location name) (string?)
-   (include-score-helper parser name #f #f))
+#(define-music-function (name) (string?)
+   (include-score-helper (*parser*) name #f #f))
 
 reIncludeScore =
-#(define-music-function (parser location name label) (string? string?)
-   (include-score-helper parser name label #t))
+#(define-music-function (name label) (string? string?)
+   (include-score-helper (*parser*) name label #t))
 
 %%%
 %%%
 %%%
-#(define (toplevel-score-handler parser score)
-   (cond ((ly:parser-lookup parser '$current-bookpart)
-          ((ly:parser-lookup parser 'bookpart-score-handler)
-           (ly:parser-lookup parser '$current-bookpart) score))
-         ((ly:parser-lookup parser '$current-book)
-          ((ly:parser-lookup parser 'book-score-handler)
-           (ly:parser-lookup parser '$current-book) score))
+#(define (toplevel-score-handler score)
+   (cond ((ly:parser-lookup '$current-bookpart)
+          ((ly:parser-lookup 'bookpart-score-handler)
+           (ly:parser-lookup '$current-bookpart) score))
+         ((ly:parser-lookup '$current-book)
+          ((ly:parser-lookup 'book-score-handler)
+           (ly:parser-lookup '$current-book) score))
          (else
-          (collect-scores-for-book parser score))))
+          (collect-scores-for-book score))))
