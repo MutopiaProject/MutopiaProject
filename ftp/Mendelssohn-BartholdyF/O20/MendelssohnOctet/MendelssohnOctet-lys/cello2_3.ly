@@ -1,5 +1,5 @@
 %Cello 2, 3rd movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondCelloThirdMovement =
 {
@@ -138,7 +138,7 @@ SecondCelloThirdMovement =
     c2~ |
     c8 c-.( c-. c-.) |
     d2~ |
-    d8 \deprecateddim d-.( d-. d-.) |
+    d8 d\dim-.( d-. d-.) |
     d2~ |
     d8 d-.( d-. d-.) |
     ees,2\pp~ |
@@ -242,7 +242,7 @@ SecondCelloThirdMovement =
     d r g r bes r ees,, r |
     d r bes' r cis r d r |
     g r bes r d r d,, r |
-    g r \deprecateddim g r g r g r |
+    g r g\dim r g r g r |
     g r g r g r g r |
     g\! r r8 r4 |
     \bar "|."

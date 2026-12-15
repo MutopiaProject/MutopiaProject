@@ -1,5 +1,5 @@
 %Violin 1, 3rd movement
-\version "2.19.80"
+\version "2.26.0"
 
 FirstViolinThirdMovement =
 {
@@ -153,7 +153,7 @@ FirstViolinThirdMovement =
     ees'8) d\trill( \grace {c16[ d]} c8) \afterGrace {bes\trill( }{a16[ bes]} |
     a2)( |
     f'8) ees\trill( \grace {d16[ ees]} d8) \afterGrace {c\trill( } {b16[ c]} |
-    \deprecateddim b2)( |
+    b2\dim)( |
     f'8) ees\trill( \grace {d16[ ees]} d8) \afterGrace {c\trill( } {b16[ c]} |
     b2)( |
     \revert Script.padding
@@ -269,7 +269,7 @@ FirstViolinThirdMovement =
     d r g r bes r ees,, r |
     d r bes' r cis r d r |
     g r bes r d r fis,, r |
-    g g \deprecateddim bes bes d d fis fis |
+    g g bes\dim bes d d fis fis |
     g g bes bes d d fis fis |
     g\! r r8 r4 |
     \bar "|."

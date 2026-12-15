@@ -1,5 +1,5 @@
 %Cello 2, 2nd movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondCelloSecondMovement =
 {
@@ -23,7 +23,7 @@ SecondCelloSecondMovement =
     %% Bar 20
     f,8( g f) ees-. f4\accent |
     g8-. a4\accent b8\p^\markup{\bold\italic "pizz."} c g |
-    r4 r8 r \deprecateddim g g\! |
+    r4 r8 r g\dim g\! |
     r4 r8 c\pp(^\markup{\bold\italic "arco"} b bes |
     a aes g) c r r |
     r4 r8 r f,( g) |
@@ -37,12 +37,12 @@ SecondCelloSecondMovement =
     d4) r8 g4.~ |
     g aes!( |
     a4.) bes~ |
-    bes \deprecatedcresc bes |
+    bes bes\cresc |
     bes8 bes bes bes16\f bes bes\< bes bes bes |
     \undo \omit TupletNumber
 
-    \tuplet 3/2 {aes'\ff[ aes g]} \tuplet 3/2 {f[ f ees]} \tuplet 3/2 {d[ d d]} \deprecateddim \omit TupletNumber \tuplet 3/2 {ees8.:16} \tuplet 3/2 {f8.:16} \tuplet 3/2 {g8.:16} |
-    aes8\p r r  \tuplet 3/2 {ees,8.:16} \deprecateddim \tuplet 3/2 {f8.:16} \tuplet 3/2 {g8.:16} |
+    \tuplet 3/2 {aes'\ff[ aes g]} \tuplet 3/2 {f[ f ees]} \tuplet 3/2 {d[ d d]} <>\dim \omit TupletNumber \tuplet 3/2 {ees8.:16} \tuplet 3/2 {f8.:16} \tuplet 3/2 {g8.:16} |
+    aes8\p r r  \tuplet 3/2 {ees,8.:16} <>\dim \tuplet 3/2 {f8.:16} \tuplet 3/2 {g8.:16} |
     \undo \omit TupletNumber
 
     %% Bar 40
@@ -67,9 +67,9 @@ SecondCelloSecondMovement =
     des g, a bes4) c8\( |
     f,2. |
     << {ees!4. d!4\)} {s8.\< s8.\> s4\!} >> r8 |
-    \deprecatedcresc g2. |
+    g2.\cresc |
     r4 r8 \tuplet 3/2 {r16 bes\(\<[ c]} \tuplet 3/2 {des\>[ bes aes]\!} \tuplet 3/2 {g[ f ees]\)} |
-    \deprecatedcresc aes2.~ |
+    aes2.\cresc~ |
     \omit TupletNumber aes8 r \tuplet 3/2 {r16 c'[\<\( d!\!]} \tuplet 3/2 {ees[\> c aes]\)\!} r8 \tuplet 3/2 {r16 c,([ ees])} |
     g,16\f[ r32 g a16 r32 a b16 r32 b] c16[ r32 c ees16 r32 ees c16 r32 c] |
     g16[ r32 g fis16 r32 fis f16 r32 f] ees16[ r32 ees c16 r32 c ees16 r32 c] |
@@ -80,7 +80,7 @@ SecondCelloSecondMovement =
     %% Bar 71
     g8-.\p( g-. g-. g-. g-. g-.) |
     g-.( g-. g-. c-. c-. c-.) |
-    g r g'-.( \deprecateddim a-. a-. a-.) |
+    g r g'-.( a\dim-. a-. a-.) |
     b-.(\pp b-. g-.) r g, r |
     R2. |
     c,2.( |

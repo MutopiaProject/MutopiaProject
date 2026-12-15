@@ -1,5 +1,5 @@
 %Violin 4, 2nd movement
-\version "2.19.80"
+\version "2.26.0"
 
 FourthViolinSecondMovement =
 {
@@ -30,7 +30,7 @@ FourthViolinSecondMovement =
     r4 r8 \tuplet 3/2 {c8.:16\pp} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {c8.:16[} \tuplet 3/2 {c8.:16]} \tuplet 3/2 {b16( d f)} ees8 r r |
     r4 r8 \tuplet 3/2 {c8.:16[} \tuplet 3/2 {c8.:16]} \tuplet 3/2 {b16( d f)} |
-    \tuplet 3/2 {ees8.:16} \tuplet 3/2 {f8.:16} \tuplet 3/2 {f8.:16} \deprecateddim \tuplet 3/2 {f8.:16} \tuplet 3/2 {e8.:16} \tuplet 3/2 {d8.:16} |
+    \tuplet 3/2 {ees8.:16} \tuplet 3/2 {f8.:16} \tuplet 3/2 {f8.:16} <>\dim \tuplet 3/2 {f8.:16} \tuplet 3/2 {e8.:16} \tuplet 3/2 {d8.:16} |
     e8\! r r r16 <c ees>~\ff <c ees c'>\accent r r8 |
     r16 <c ees>~ <c ees c'> r r8 r16 <f aes>~ <f aes f'>\accent r r8 |
     r16 <f aes>~ <f aes f'>\accent r r8 ges4.(\pp |
@@ -44,7 +44,7 @@ FourthViolinSecondMovement =
     ees!4 ges,8 f) r r |
     R2. |
     \tuplet 3/2 {cis'8.:16} \tuplet 3/2 {d8.:16} \tuplet 3/2 {e8.:16} \tuplet 3/2 {f8.:16\f} \tuplet 3/2 {ges8.:16\<} \tuplet 3/2 {f8.:16} |
-    \tuplet 3/2 {bes,8.:16\ff} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \deprecateddim \tuplet 3/2 {bes8.:16} \tuplet 3/2 {aes8.:16} \tuplet 3/2 {bes8.:16} |
+    \tuplet 3/2 {bes,8.:16\ff} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} <>\dim \tuplet 3/2 {bes8.:16} \tuplet 3/2 {aes8.:16} \tuplet 3/2 {bes8.:16} |
     aes4.(\p g8) r r |
 
     %% Bar 40
@@ -67,13 +67,13 @@ FourthViolinSecondMovement =
     bes'4.( f~) |
     f( g4) r8 |
     R2. |
-    f'4.( \deprecatedcresc des)~ |
+    f'4.( des\cresc)~ |
 
     %% Bar 60
     des( a4) r8 |
-    \deprecatedcresc d,!2.( |
+    d,!2.\cresc( |
     ees16) r \tuplet 3/2 {r bes'\<\([ c\!] } \tuplet 3/2 {des\>[ bes g]\!} ees16\) r \tuplet 3/2 {r ees'[ ees]} \tuplet 3/2 {ees[ ees ees]} |
-    \deprecatedcresc fes2. |
+    fes2.\cresc |
     r8 \tuplet 3/2 {r16 d[\<\( ees]\!} \tuplet 3/2 {f!\>[ d b\!]} ees8\) \tuplet 3/2 {r16 ees,16\<[\(_\markup{\large\bold\italic "cresc."} f]\!} \tuplet 3/2 {ges[\> ees c\)\!]\!} |
     \tuplet 3/2 {g'!8.:16\f} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g16[ g g]} \tuplet 3/2 {g-.[ a-. b-.]} \tuplet 3/2 {c-.[ aes-. fis-.]} |
     \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {<g, g'>8.:16} \tuplet 3/2 {<g g'>8.:16} \tuplet 3/2 {<g g'>8.:16} |

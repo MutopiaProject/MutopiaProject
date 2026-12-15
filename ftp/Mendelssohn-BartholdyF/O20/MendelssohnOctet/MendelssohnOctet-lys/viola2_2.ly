@@ -1,5 +1,5 @@
 %Viola 2, 2nd movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondViolaSecondMovement =
 {
@@ -20,7 +20,7 @@ SecondViolaSecondMovement =
     aes2. |
     bes4( c8 des) r r |
     R2. |
-    r8 g, g \deprecatedcresc b4( c8) |
+    r8 g, g b4\cresc( c8) |
     d4( ees8) r4 r8 |
     \tuplet 3/2 {f,16\f([ aes b])} \tuplet 3/2 {f([ aes b)]} \tuplet 3/2 {ees,([ g c)]} \tuplet 3/2 {f,([ aes d)]} \tuplet 3/2 {f,([ aes d)]} \tuplet 3/2 {g,([ c ees)]} |
     \tuplet 3/2 {aes,[( f aes)]} \tuplet 3/2 {r aes([ g)]} \tuplet 3/2 {r aes([ g])} c,8 aes'4\accent |
@@ -39,9 +39,9 @@ SecondViolaSecondMovement =
     g8( fis) r \set doubleSlurs = ##t <bes, d>4.( |
     <bes ees>) \set doubleSlurs = ##f << { e4( f8)} \\ {c4.} >> |
     r4 r8 aes'!4.\( |
-    ges \deprecatedcresc f |
+    ges f\cresc |
     e8 \tuplet 3/2 {f16\)[ d d]} \tuplet 3/2 {e[ e e]} \tuplet 3/2 {f8.:16\f} \tuplet 3/2 {ees8.:16\<} \tuplet 3/2 {d8.:16} |
-    \tuplet 3/2 {<bes d>8.:16\ff} \tuplet 3/2 {<bes d>8.:16} \tuplet 3/2 {f'8.:16} \deprecateddim \tuplet 3/2 {bes,8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
+    \tuplet 3/2 {<bes d>8.:16\ff} \tuplet 3/2 {<bes d>8.:16} \tuplet 3/2 {f'8.:16} <>\dim \tuplet 3/2 {bes,8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
     aes8\p r r r4 r8 |
 
     %% Bar 40
@@ -71,8 +71,8 @@ SecondViolaSecondMovement =
     %% Bar 60
     R2. |
     r4 \tuplet 3/2 {r16 bes,[\(\<^\markup{\large\bold\italic "cresc."} c\!]} \tuplet 3/2 {d\> bes g\!} \tuplet 3/2 {d\)[ d' d]} \tuplet 3/2 {d[ d d]} |
-    \deprecatedcresc des2. |
-    r4 \tuplet 3/2 {r16 fes,[\<\( ges]\!} \tuplet 3/2 {aes\>[ fes des]\!\)} \tuplet 3/2 {r \deprecatedcresc des''[ des]} \tuplet 3/2 {des[ des des]} |
+    des2.\cresc |
+    r4 \tuplet 3/2 {r16 fes,[\<\( ges]\!} \tuplet 3/2 {aes\>[ fes des]\!\)} \tuplet 3/2 {r des''\cresc[ des]} \tuplet 3/2 {des[ des des]} |
     d!4. c8(\< ees4) |
     g,16\f[ r32 g, a16 r32 a b16 r32 b] c16[ r32 c, ees16 r32 ees c16 r32 c] |
     \stemUp \tuplet 3/2 {g'8.:16} \tuplet 3/2 {a8.:16} \tuplet 3/2 {b8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \stemNeutral |
@@ -84,7 +84,7 @@ SecondViolaSecondMovement =
     \tuplet 3/2 {r f-.([ f-.)]} \tuplet 3/2 {r g-.([ g-.)]} \tuplet 3/2 {r g-.([ g-.)]} \tuplet 3/2 {r aes-.([ aes-.)]} r8 r |
     r4 r8 ees4.( |
     d8) r r g4.~ |
-    g8 r b-.( \deprecateddim c-. c-. c-.) |
+    g8 r b-.( c\dim-. c-. c-.) |
     d-.(\pp d-. f-.) r f r |
     R2. |
     c'8( b16 a g f e d c b a g) |
@@ -103,11 +103,11 @@ SecondViolaSecondMovement =
     \undo \omit TupletNumber
     \tuplet 3/2 {c8.:16} \omit TupletNumber \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {b16[\( d f]} |
     \tuplet 3/2 {ees\)[ c c]} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {b16[\( d f]} |
-    \tuplet 3/2 {ees\)[ c c]} \deprecateddim \tuplet 3/2 {c[ c c]} \tuplet 3/2 {b[\( d f]} \tuplet 3/2 {ees\)[ c c]} \tuplet 3/2 {c8.:16\pp} \tuplet 3/2 {c8.:16} |
+    \tuplet 3/2 {ees\)[ c c]} <>\dim \tuplet 3/2 {c[ c c]} \tuplet 3/2 {b[\( d f]} \tuplet 3/2 {ees\)[ c c]} \tuplet 3/2 {c8.:16\pp} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {c8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} |
-    \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \deprecateddim \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {c8.:16} |
+    \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} <>\dim \tuplet 3/2 {des8.:16} \tuplet 3/2 {des8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {b8.:16} \tuplet 3/2 {b8.:16} \tuplet 3/2 {b8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {c8.:16\pp} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c16[ c c]\(} \tuplet 3/2 {des\)[^\markup{\bold\italic "espress."} des des]} \tuplet 3/2 {des[ des des]} \tuplet 3/2 {des[ des des]\(} |
     \tuplet 3/2 {c\)[ c c]} \tuplet 3/2 {c[ c c]} \tuplet 3/2 {c[ c c]\(} \tuplet 3/2 {des\)[\< des des]} \tuplet 3/2 {des\![ des\> des]\(} \tuplet 3/2 {c\)[ c c]\!} |

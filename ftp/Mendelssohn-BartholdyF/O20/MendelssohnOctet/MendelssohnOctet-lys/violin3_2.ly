@@ -1,5 +1,5 @@
 %Violin 3, 2nd movement
-\version "2.19.80"
+\version "2.26.0"
 
 ThirdViolinSecondMovement =
 {
@@ -32,10 +32,10 @@ ThirdViolinSecondMovement =
     \tuplet 3/2 {c8.:16[ } \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16] } r4 r8 |
     \omit TupletNumber
     \tuplet 3/2 {g''16-.\(\p[ g-. g-.]} \tuplet 3/2 {g-.[ f-. ees-.]} \tuplet 3/2 {d-.[ ees-. d-.]} \tuplet 3/2 {c-.\)[ g-.\( g-.]} \tuplet 3/2 {g-.[ g-. g-.]} \tuplet 3/2 {g-.[ g-. g-.\)]} |
-    \deprecateddim \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} g8\! r r |
+    <>\dim \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} g8\! r r |
     r4 r8 \tuplet 3/2 {c,8.:16\pp} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
     \tuplet 3/2 {c8.:16[} \tuplet 3/2 {c8.:16]} \tuplet 3/2 {b16([ d f)]} ees8 r r |
-    \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \deprecateddim \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
+    \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} <>\dim \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} \tuplet 3/2 {c8.:16} |
     c8 \tuplet 3/2 {r16 ees![\(\ff f]} \tuplet 3/2 {ges[ ees c]\)} bes8\( \tuplet 3/2 {a16[\) ees'\( f]} \tuplet 3/2 {ges[ ees c\)]} |
     bes8\( \tuplet 3/2 {a16\)[ aes'!\( bes]} \tuplet 3/2 {ces[ aes f\)] } ees8\( \tuplet 3/2 {d!16\)[ aes'\( bes]} \tuplet 3/2 {ces[ aes f\)]} |
     ees8( d!16) r r8 bes'4.\pp( |
@@ -49,10 +49,10 @@ ThirdViolinSecondMovement =
     c4. \tuplet 3/2 {bes8.:16-.} \tuplet 3/2 {bes8.:16-.} \tuplet 3/2 {bes8.:16-.} |
     \tuplet 3/2 {bes8.:16}
     \omit TupletNumber
-    \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \deprecatedcresc \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
+    \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} <>\cresc \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
     \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16\f[} \tuplet 3/2 {bes8.:16]\<} \tuplet 3/2 {bes16[ bes b]} |
-    \tuplet 3/2 {d[\ff d d]} \tuplet 3/2 {d[ d ees]} \tuplet 3/2 {f[ f f]} \deprecateddim \tuplet 3/2 {bes,8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
-    c4.\(\p \tuplet 3/2 {bes16\)[ bes, bes]} \deprecateddim \tuplet 3/2 {aes8.:16[} \tuplet 3/2 {bes8.:16]} |
+    \tuplet 3/2 {d[\ff d d]} \tuplet 3/2 {d[ d ees]} \tuplet 3/2 {f[ f f]} <>\dim \tuplet 3/2 {bes,8.:16} \tuplet 3/2 {bes8.:16} \tuplet 3/2 {bes8.:16} |
+    c4.\(\p \tuplet 3/2 {bes16\)[ bes, bes]} <>\dim \tuplet 3/2 {aes8.:16[} \tuplet 3/2 {bes8.:16]} |
 
     %% Bar 40
     ces4.(\pp <ces d> |
@@ -74,13 +74,13 @@ ThirdViolinSecondMovement =
     ees'4.( ces)~ |
     ces( bes4) r8 |
     f( e ees d des c) |
-    c'4.( \deprecatedcresc bes)~ |
+    c'4.( bes\cresc)~ |
 
     %% Bar 60
     bes( c4) r8 |
     r \tuplet 3/2 {r16 bes[\<\(_\markup{\large\bold\italic "cresc."} c\!]} \tuplet 3/2 {d\>[ bes g]\!} d8\) \tuplet 3/2 {r16 bes'[ bes]} \tuplet 3/2 {bes[ bes bes]} |
-    \deprecatedcresc bes2. |
-    r8 \tuplet 3/2 {r16 fes[\(\< ges\!]} \tuplet 3/2 {aes!\>[ fes des]\!} aes!8\) \tuplet 3/2 {r16 \deprecatedcresc aes''[ aes] } \tuplet 3/2 {aes[ aes aes]} |
+    bes2.\cresc |
+    r8 \tuplet 3/2 {r16 fes[\(\< ges\!]} \tuplet 3/2 {aes!\>[ fes des]\!} aes!8\) \tuplet 3/2 {r16 aes''\cresc[ aes] } \tuplet 3/2 {aes[ aes aes]} |
     b4.(\< c)\! |
     \tuplet 3/2 {g16\f[ g, g]} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g16[ g g]} \tuplet 3/2 {g-.[ a-. b-.]} \tuplet 3/2 {c-.[ aes!-. fis-.]} |
     \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g8.:16} \tuplet 3/2 {g16[ g g]} \tuplet 3/2 {g-.[ a-. b-.]} \tuplet 3/2 {c-.[ aes!-. fis-.]} |

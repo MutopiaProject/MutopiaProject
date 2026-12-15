@@ -1,5 +1,5 @@
 %Viola 1, 3rd movement
-\version "2.19.80"
+\version "2.26.0"
 
 FirstViolaThirdMovement =
 {
@@ -150,7 +150,7 @@ FirstViolaThirdMovement =
     ees2~ |
     ees8 ees-.( ees-. ees-.) |
     f2~ |
-    f8 \deprecateddim f-.( f-. f-.) |
+    f8 f\dim-.( f-. f-.) |
     f2~ |
     f8 f-.( f-. f-.) |
     aes16\pp( c bes c aes c bes c |
@@ -257,7 +257,7 @@ FirstViolaThirdMovement =
     d r g r bes r ees,, r |
     d r bes' r cis r d r |
     g r bes r d r fis,, r |
-    g r \deprecateddim g r bes r bes r |
+    g r g\dim r bes r bes r |
     bes r bes r bes r bes r |
     bes\! r r8 r4 |
     \bar "|."
