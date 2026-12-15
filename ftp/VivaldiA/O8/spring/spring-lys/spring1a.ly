@@ -1,5 +1,4 @@
-#(ly:set-option 'old-relative)
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrimoSpringOne =  {
   \clef violin
   \key e \major
@@ -27,8 +26,8 @@ ViolinoPrimoSpringOne =  {
     e4 r |
     R1 |
     % 15
-    r2	b'4-|_"Solo"^"Canto dè gl' Vcelli" \( b\)-| |
-    b-| \( b\)-| b-| \( b\)-| |
+    r2	b'4-!_"Solo"^"Canto dè gl' Vcelli" \( b\)-! |
+    b-! \( b\)-! b-! \( b\)-! |
     b8-. \( b-. b-. b-. 	b-. b-. b-.  b\)-. |
     b8-. \( b-. b-. b-. 	b-. b-.  b\)-. cis16 dis |
     e dis cis b a gis fis e 	r4 r8 e'8 (	% slur is different in solo and primo parts
@@ -40,8 +39,8 @@ ViolinoPrimoSpringOne =  {
     b4 ~ b16 ( e) b ( cis)	b ( e) b ( cis) b ( e) b ( cis) |
     % 25
     b ( e) b ( cis) b ( e) b ( cis)	b8 e, r4 |
-    e'4-| ( e)-| 	e2\trill |
-    e4-| ( e)-| 	e4\trill r8 e,8_"Tutti" |
+    e'4-! ( e)-! 	e2\trill |
+    e4-! ( e)-! 	e4\trill r8 e,8_"Tutti" |
     b'8 a16 gis a8 b 	cis b4 e,8 |
     b' a16 gis a8 b 	cis b4 e,8 |
     % 30
