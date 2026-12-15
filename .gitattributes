@@ -5,6 +5,7 @@
 *.md text eol=lf
 *.nix text eol=lf
 *.sh text eol=lf
+*.texi text eol=lf
 *.toml text eol=lf
 *.yml text eol=lf
 .envrc text eol=lf
