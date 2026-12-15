@@ -1,4 +1,4 @@
-\version "2.11.37"
+\version "2.26.0"
 
 \include "horn_notes.ily"
 \include "defs.ily"
@@ -16,7 +16,7 @@ instrument = "Horn in E"
 {
   \new Staff
   {
-    #(set-accidental-style 'modern)
+    \accidentalStyle modern
     \set Score.skipBars = ##t
     \clef treble
     << \horn \outline >>
