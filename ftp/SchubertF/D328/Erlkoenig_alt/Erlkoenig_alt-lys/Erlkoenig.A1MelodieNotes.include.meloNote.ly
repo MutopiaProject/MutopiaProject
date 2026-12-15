@@ -67,7 +67,7 @@ meloNote = \relative do'' {
   re2. re4
   %63
   fa2 do
-  do4(  \times 2/3 { si8[ do re] ) } do4 mi,
+  do4(  \tuplet 3/2 { si8[ do re] ) } do4 mi,
   fa2. fa4
   %66
   do'2. dod4
