@@ -1,4 +1,4 @@
-\version "2.14.2"
+\version "2.26.0"
 
 \include "italiano.ly"
 
@@ -16,7 +16,7 @@
   composer = "Martini, Giovanni Battista (1706-1784)"
 
   footer = "Mutopia-2011/09/17-1785"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \paper{
@@ -26,15 +26,15 @@
 }
 
 tempoMark = {
-  \once \override Score.RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score.RehearsalMark #'break-align-symbols = #'(time-signature key-signature)
-  \once \override Staff.TimeSignature #'break-align-anchor-alignment = #LEFT
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.break-align-symbols = #'(time-signature key-signature)
+  \once \override Staff.TimeSignature.break-align-anchor-alignment = #LEFT
   \mark \markup \bold "Allegro moderato"
 }
 
 global = {
   #(set-global-staff-size 19)
-  #(set-accidental-style 'modern)
+  \accidentalStyle modern
   \tempoMark
   \key sol \major
   \time 2/2
@@ -129,7 +129,7 @@ violin = \relative do'' {
   si4(la8 sol)la4(sol8 fad)
   sol2 fad'4\p(mi8 re)
   mi4(re8 do)re4(do8 si)
-  do2 \deprecatedcresc la'4(sol8 fa)
+  do2 la'4\cresc(sol8 fa)
   sol4(fa8 mi)fa4\trill(mi8 re)
   do2\f si4-.\p(do-.)
   re(sol)si,8(la)si-. do-.
@@ -232,7 +232,7 @@ right = \relative do'' {
   re4(do8 si) do4(si8 la)
   sol4-1(si-2)re-4\p(do8-2 si-1)
   sol'4-5(fa8 mi)fa4(mi8 re)
-  mi4(re8 do)\deprecatedcresc fa4(mi8 re)
+  mi4(re8 do) fa4\cresc(mi8 re)
   mi4(re8 do8)re4-3(do8 si)
   do2\f r2
   si4-.\p do-. re(sol)
@@ -363,10 +363,7 @@ pianoPart = \new PianoStaff \with {
   >>
   \layout { }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 100 4)
-    }
+    \tempo 4 = 100
   }
 }
 
@@ -374,7 +371,7 @@ pianoPart = \new PianoStaff \with {
   <<
     \new Staff \with {
       fontSize = #3 \override
-      StaffSymbol #'staff-space = #(magstep 3)
+      StaffSymbol.staff-space = #(magstep 3)
       instrumentName = "Violin"
       shortInstrumentName = "Vl."
       midiInstrument = "Violin"
@@ -388,14 +385,14 @@ pianoPart = \new PianoStaff \with {
   <<
     \new Staff \with {
       fontSize = #-3 \override
-      StaffSymbol #'staff-space = #(magstep -3)
+      StaffSymbol.staff-space = #(magstep -3)
       instrumentName = "Violin"
       shortInstrumentName = "Vl."
       midiInstrument = "Violin"
     } \violin
     \new PianoStaff \with {
       fontSize = #1.5 \override
-      StaffSymbol #'staff-space = #(magstep 1.5)
+      StaffSymbol.staff-space = #(magstep 1.5)
       instrumentName = "Piano"
       shortInstrumentName = "Pno."
     } <<
