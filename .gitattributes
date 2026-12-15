@@ -1,5 +1,6 @@
 # Formatted files keep LF line endings in every checkout, as the formatters
 # write them.
+*.dhall text eol=lf
 *.ily text eol=lf
 *.ly text eol=lf
 *.md text eol=lf

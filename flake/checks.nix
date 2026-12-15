@@ -8,6 +8,7 @@
       treefmt = {
         projectRootFile = "flake.nix";
         programs = {
+          dhall.enable = true;
           nixfmt.enable = true;
           rumdl-format.enable = true;
           shellcheck.enable = true;
