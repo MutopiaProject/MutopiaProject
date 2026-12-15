@@ -1,4 +1,4 @@
-\version "2.6.4"
+\version "2.26.0"
 \include "deutsch.ly"
 \include "global.ly"
 \include "triolen.ly"
@@ -38,9 +38,12 @@ neueSeite = { }
     indent = 0.6\cm
   }
 
+
   \midi {
     \tempo 4 = 68
   }
+
+
 }
 
 %2nd movement (Largo e dolce, layout only)
@@ -71,9 +74,12 @@ neueSeite = { }
       \clavecinB
     >>
   }
+
   \midi {
     \tempo 8 = 60
   }
+
+
 }
 %}
 
@@ -109,7 +115,10 @@ neueSeite = { }
     >>
   }
 
+
   \midi {
     \tempo 2 = 104
   }
+
+
 }

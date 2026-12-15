@@ -1,6 +1,5 @@
 topA = \relative e' {
   \globalA
-  \tripletBeams
   \tupletUp
   \set Staff.midiInstrument = "harpsichord"
   \clef treble
@@ -71,11 +70,11 @@ topA = \relative e' {
     }
   >>
   fis''32 e d16 \appoggiatura d8 e8~ e16 d32 e fis e d cis d cis h16 a8~ a16 h32 cis d16 e
-  fis32  e d16 \appoggiatura d16 e8~ e16 d32 e fis e d cis d8 d, \times 2/3 { \hideTripletNumber \hideBrackets r16 d e fis g a }
-  h16 d, dis a' \times 2/3 { g16 e fis gis a h } cis16 e, eis h' \times 2/3 { a16 fis gis ais h cis }
+  fis32  e d16 \appoggiatura d16 e8~ e16 d32 e fis e d cis d8 d, \tuplet 3/2 { \hideTripletNumber \hideBrackets r16 d e fis g a }
+  h16 d, dis a' \tuplet 3/2 { g16 e fis gis a h } cis16 e, eis h' \tuplet 3/2 { a16 fis gis ais h cis }
   %% Takt 30 =============================================
-  d16 eis, fis cis' \times 2/3 { h16 d cis h a gis fis eis dis eis fis gis } cis,16 eis gis h
-  \times 2/3 {
+  d16 eis, fis cis' \tuplet 3/2 { h16 d cis h a gis fis eis dis eis fis gis } cis,16 eis gis h
+  \tuplet 3/2 {
     h16 a gis a h cis d fis e d cis h a gis fis gis a h cis e d cis h a
     gis16 fis eis fis gis a h d cis h a gis fis eis dis eis fis gis cis, d cis h a gis
   }
@@ -89,14 +88,14 @@ topA = \relative e' {
   cis8 d cis h a gis16 a fis4~
   %% Takt 40 =============================================
   fis8 h~ h16 a gis fis gis8 gis gis g
-  g8 e'~ \times 2/3 { e16 d cis h a g } fis8 fis fis fis
-  fis8 d'~ \times 2/3 { d16 cis h a g fis e dis e fis [e dis] } e8 e'
+  g8 e'~ \tuplet 3/2 { e16 d cis h a g } fis8 fis fis fis
+  fis8 d'~ \tuplet 3/2 { d16 cis h a g fis e dis e fis [e dis] } e8 e'
   dis8 d cis c h d, cis h'~
   h16 a32 gis a16 h h8.\prall a32 h cis8 fis, eis16 gis d8~
   %% Takt 45 ---------------------------------------------
-  d16 cis h'32a gis16 gis a d,8~ \times 2/3 { \showTripletNumber d16[ cis e } b8]~ b16 a g'32 fis e16
+  d16 cis h'32a gis16 gis a d,8~ \tuplet 3/2 { \showTripletNumber d16[ cis e } b8]~ b16 a g'32 fis e16
   e16( fis) r8 r4 r8 h ais16 cis g8~
-  g16 fis e'32 d cis16 cis d g,8~ \times 2/3 { g16[ fis a } es8]~ es16 d c'32 h a16
+  g16 fis e'32 d cis16 cis d g,8~ \tuplet 3/2 { g16[ fis a } es8]~ es16 d c'32 h a16
   a16( h) r8 r h, c dis( e) g
   ais8 d cis e, d cis16 h d cis h ais
   %% Takt 50 =============================================
@@ -130,7 +129,7 @@ topA = \relative e' {
     }
   >>
   d'8 d4 c32 d e16 d8 d4 c32( d e16)
-  d8 e d c h\prall a16 h \times 2/3 {
+  d8 e d c h\prall a16 h \tuplet 3/2 {
     \showTripletNumber g16 h a \hideTripletNumber g fis e
     %% Takt 65 ---------------------------------------------
     <<
@@ -144,9 +143,9 @@ topA = \relative e' {
   }
   g16 e' a, dis e h fis' a, g e' a, dis e h fis' a,
   %% Takt 70 =============================================
-  g16 e' a, fis' g, e' fis, dis' e h' a h \times 2/3 { \showTripletNumber g16 e fis g a h }
-  c,8 c'~ \times 2/3 { \hideTripletNumber c16 a h c d e } fis,8 fis'~ \times 2/3 { fis16 d, e fis g a }
-  h,8 h'~ \times 2/3 { h16 g a h c d } e,8 e'~ \times 2/3 {
+  g16 e' a, fis' g, e' fis, dis' e h' a h \tuplet 3/2 { \showTripletNumber g16 e fis g a h }
+  c,8 c'~ \tuplet 3/2 { \hideTripletNumber c16 a h c d e } fis,8 fis'~ \tuplet 3/2 { fis16 d, e fis g a }
+  h,8 h'~ \tuplet 3/2 { h16 g a h c d } e,8 e'~ \tuplet 3/2 {
     e16 c, d e fis g
     a,16 fis' g a h c c h cis dis e fis fis dis, e fis g a a g a h cis dis
   }
@@ -166,17 +165,17 @@ topA = \relative e' {
   %% Takt 85 ---------------------------------------------
   d16 h' e, ais h fis cis' e, d h' e, ais h fis cis' e,
   d16 h' e, cis' d, h' cis, ais' h4~ h16 a g fis
-  g8 g g g g e'~ \times 2/3 { \showTripletNumber e16 d cis h a g }
-  fis8 fis fis f f d'~ \times 2/3 {
+  g8 g g g g e'~ \tuplet 3/2 { \showTripletNumber e16 d cis h a g }
+  fis8 fis fis f f d'~ \tuplet 3/2 {
     d16 c h a g f
     e16 dis e fis e dis
   } e8 e' dis d cis c
   %% Takt 90 =============================================
   h8 d, cis a'~ a16 g32 fis g16 a a8. g32 a
-  h4 r8 h~ \times 2/3 { h16[ ais cis } g8~] g16 fis e'32( d cis16)
-  cis16( d) r8 r4 r8 g,~ \times 2/3 { g16[ fis a } es8~]
-  es16 d c'32 h a16 a( h) e,8~ \times 2/3 { e16[ dis fis } c8~] c16 h a'32 g fis16
-  fis16( g) r8 r4 r8 c,~ \times 2/3 { c16[ h d } as8~]
+  h4 r8 h~ \tuplet 3/2 { h16[ ais cis } g8~] g16 fis e'32( d cis16)
+  cis16( d) r8 r4 r8 g,~ \tuplet 3/2 { g16[ fis a } es8~]
+  es16 d c'32 h a16 a( h) e,8~ \tuplet 3/2 { e16[ dis fis } c8~] c16 h a'32 g fis16
+  fis16( g) r8 r4 r8 c,~ \tuplet 3/2 { c16[ h d } as8~]
   %% Takt 95 ---------------------------------------------
   as16 g f'32 e d16 d( e) r8 r2
   r4 r8 h c dis( e g)
@@ -187,18 +186,18 @@ topA = \relative e' {
   r4 r8 fis d'32 cis h16 cis8~ cis16 h32 cis d cis h ais
   h32 ais gis16 fis8~ fis16 gis32 ais h16 cis d32 cis h16 cis8~ cis16 h32 cis d cis h ais
   h8 h, r h' h ais r cis~
-  \times 2/3 {
+  \tuplet 3/2 {
     \showTripletNumber cis16 h cis d e fis \hideTripletNumber g a h a g fis e cis d e fis g a h cis h a g
     fis16 a g fis e d cis h ais h cis d e g fis e d cis h ais gis ais h cis
   }
   %% Takt 105 --------------------------------------------
   d8 g, r g fis dis' r fis,~
-  \times 2/3 { fis16 g a h cis d } e8 e,~ \times 2/3 { e16 cis d e fis g } a,8 a'~
-  \times 2/3 { a16 fis g a h cis } d8[ d,~] \times 2/3 {d16 h cis d e fis } g,8 g'~
-  \times 2/3 { g16 e fis g a h cis, ais' h cis d e } ais,8 r r4
-  \times 2/3 { \showTripletNumber r16 h a g fis e \hideTripletNumber d fis e d cis h } g'8 g g g
+  \tuplet 3/2 { fis16 g a h cis d } e8 e,~ \tuplet 3/2 { e16 cis d e fis g } a,8 a'~
+  \tuplet 3/2 { a16 fis g a h cis } d8[ d,~] \tuplet 3/2 {d16 h cis d e fis } g,8 g'~
+  \tuplet 3/2 { g16 e fis g a h cis, ais' h cis d e } ais,8 r r4
+  \tuplet 3/2 { \showTripletNumber r16 h a g fis e \hideTripletNumber d fis e d cis h } g'8 g g g
   %% Takt 110 ============================================
-  \times 2/3 { g16 fis e fis e d c h a gis a c } fis8 fis fis fis
+  \tuplet 3/2 { g16 fis e fis e d c h a gis a c } fis8 fis fis fis
   fis32 e dis16 \appoggiatura dis8 e4 e'8~ e16 cis ais h h cis32( d cis16) e,
   d16 cis32 h cis16 g' fis e d cis h8 e d g
   eis8( fis) r4 r8 fis e a
@@ -214,7 +213,6 @@ topA = \relative e' {
 bottomA = \relative h {
   \set Staff.midiInstrument = "harpsichord"
   \globalA
-  \tripletBeams
   \tupletUp
   \clef bass
 
@@ -331,7 +329,7 @@ bottomA = \relative h {
   h8 e fis fis, h cis d h
   e16( d cis h) cis8 e a16( g fis e) fis8 a
   d,16( c h a) h8 d g16( f e d) e8 g
-  c,8 h c16 e a g fis8[ f] \times 2/3 { \showTripletNumber e16 dis e fis e dis }
+  c,8 h c16 e a g fis8[ f] \tuplet 3/2 { \showTripletNumber e16 dis e fis e dis }
   %% Takt 90 =============================================
   e16( h') h( ais) ais a a h c( e,) e( d) d c c h
   h( h') h( a) a( g) g( fis) fis4 r8 ais
@@ -376,7 +374,7 @@ clavecinA = \context PianoStaff <<
       \remove "Time_signature_engraver"
       \remove "System_start_engraver"
       fontSize = #-2
-      \override StaffSymbol #'staff-space = #(magstep -2)
+      \override StaffSymbol.staff-space = #(magstep -2)
       firstClef = ##f
    }
    \relative c' {
