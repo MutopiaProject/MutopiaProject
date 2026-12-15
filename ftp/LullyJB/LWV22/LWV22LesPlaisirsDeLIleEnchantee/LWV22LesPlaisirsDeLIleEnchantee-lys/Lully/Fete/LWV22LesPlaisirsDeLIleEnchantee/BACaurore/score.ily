@@ -5,8 +5,8 @@
         \global
         \clef "vbas-dessus" \includeNotes "aurore"
       >>
-      \lyricsto "aurore" \new Lyrics \lyricmode { \includeLyrics "paroles1" }
-      \lyricsto "aurore" \new Lyrics \lyricmode { \includeLyrics "paroles2" }
+      \new Lyrics \lyricsto "aurore" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "aurore" { \includeLyrics "paroles2" }
     >>
     \new Staff <<
       \global
@@ -15,5 +15,5 @@
     >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 208 4) } }
+  \midi { \tempo 4 = 208 }
 }

@@ -19,7 +19,7 @@
         Magnifiques, faites par Le Roy à Versailles, le 7e May 1664.
       }
       Copié par Philidor L'aisné.
-      \with-url #"http://gallica.bnf.fr/document?O=N207210"
+      \with-url "http://gallica.bnf.fr/document?O=N207210"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
     \hspace #1
@@ -30,7 +30,7 @@
         faite par le Roy à Versailles, le 6 May 1664.
       }
       Robert Ballard, Paris, 1664.
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF33539523"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF33539523"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
     \hspace #1
@@ -44,7 +44,7 @@
         Versailles.
       }
       Paris, 1684.
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF37242581"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF37242581"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
   }
@@ -68,7 +68,7 @@
 \pageBreak
 
 %%% Table of contents
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 \pageBreak
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
