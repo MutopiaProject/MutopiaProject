@@ -12,52 +12,52 @@
                              #:line (#:characteri name #:huge " " #:huge #:italic text))))
 
 hippolyteMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "Hippolyte"))
 
 aricieMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Aricie"))
 
 phedreMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Phèdre"))
 
 dianeMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Diane"))
 
 dianeMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vbas-dessus"
                         (markup #:character-text "Diane" text)))
 
 theseeMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Thésée"))
 
 theseeMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vbasse"
                         (markup #:character-text "Thésée" text)))
 
 tisiphoneMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Tisiphone"))
 
 plutonMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Pluton"))
 
 mercureMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vtaille" "Mercure"))
 
 oenoneMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Œnone"))
 
 oenoneMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vbas-dessus"
                         (markup #:character-text "Œnone" text)))

@@ -1,9 +1,9 @@
-\version "2.11.39"
+\version "2.26.0"
 \include "titling.ily"
 
 \paper { tocTitle = "TABLE DES MATIÈRES" }
 #(ly:set-option 'use-rehearsal-numbers #t)
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 
 \opusTitle "Titre de l'œuvre"
 \ouverture "Ouverture"
