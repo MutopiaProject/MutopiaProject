@@ -6,11 +6,11 @@
         \characterName \markup Silene
         \global \clef "vtaille" \includeNotes "silene"
       >>
-      \lyricsto "silene" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "silene" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "silene" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "silene" { \includeLyrics "paroles2" }
     >>
     \new Staff << \global \clef "basse" \includeNotes "basse" >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 112 2) } }
+  \midi { \tempo 2 = 112 }
 }

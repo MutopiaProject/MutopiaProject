@@ -17,7 +17,7 @@
       \italic { Psiche} \hspace #-1 , Tragedie Representée
       par l'accademie
       Royalle de Musique. Copie de Philidor l'aîné.
-      \with-url #"http://www.bibliotheques.versailles.fr/ClientBookLineVVER/recherche/NoticesDetaillees.asp?iNotice=9"
+      \with-url "http://www.bibliotheques.versailles.fr/ClientBookLineVVER/recherche/NoticesDetaillees.asp?iNotice=9"
       \tiny \typewriter "http://www.bibliotheques.versailles.fr"
     }
   }
@@ -28,16 +28,9 @@
 
 \include "italiano.ly"
 \include "common/common18.ily"
-\layout {
-  \context {
-    \Score
-    \override VerticalAlignment #'max-stretch = ##f
-  }
-}
-
 \include "Lully/Opera/LWV56Psyche/personnages.ily"
 \include "Lully/Opera/LWV56Psyche/part-specs.ily"
-\setPart #(symbol->string (ly:get-option 'part))
+\setPart #(ly:get-option 'part)
 \setOpus "Lully/Opera/LWV56Psyche"
 \opusTitle "Psyché"
 
@@ -51,7 +44,7 @@
 \pageBreak
 
 %%% Table of contents
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 \pageBreak
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 

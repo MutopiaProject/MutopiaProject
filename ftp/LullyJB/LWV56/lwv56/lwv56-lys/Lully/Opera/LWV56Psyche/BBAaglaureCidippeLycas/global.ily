@@ -24,7 +24,7 @@
 \time 3/4 s2.
 \time 2/2 s1
 \time 3/4 s2.*2
-\time 2/2 s1 \bar "|:" s1*6 \alternatives s1 s1 s1*11
+\time 2/2 s1 \bar ".|:-|" s1*6 \alternatives s1 s1 s1*11
 \time 4/4 s1*5
 \time 2/2 s1*31
 \bar "|."

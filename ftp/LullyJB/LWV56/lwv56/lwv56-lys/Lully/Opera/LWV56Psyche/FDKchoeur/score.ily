@@ -48,12 +48,12 @@
     >>
     \new StaffGroup <<
       \new Staff <<
-        \instrumentName \markup \center-align { Basse continue }
+        \instrumentName \markup \center-column { Basse continue }
         \global \clef "basse" \includeNotes "basse-continue"
         \includeFigures "chiffres"
       >>
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }
