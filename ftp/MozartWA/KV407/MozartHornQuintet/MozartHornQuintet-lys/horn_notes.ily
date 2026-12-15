@@ -380,8 +380,8 @@ hornMvtIII = \relative c'''
     c8 c16 c c8 c |
     c2 |
   }
-  \times 2/3 {g8 c e} \times 2/3 {g c e} |
-  \times 2/3 {g8 e c'} \times 2/3 {g e c} |
+  \tuplet 3/2 {g8 c e} \tuplet 3/2 {g c e} |
+  \tuplet 3/2 {g8 e c'} \tuplet 3/2 {g e c} |
   g'4 f16( e d c) |
   d2\trill |
   c4 r |
