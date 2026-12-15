@@ -1,4 +1,4 @@
-\version "2.11.40"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -17,8 +17,8 @@
   {
     \new Staff %\with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesMvtI \outlineMvtI >>
     }
@@ -27,8 +27,8 @@
   {
     \new Staff %\with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesMvtII \outlineMvtII >>
     }
@@ -37,8 +37,8 @@
   {
     \new Staff %\with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesMvtIII \outlineMvtIII >>
     }

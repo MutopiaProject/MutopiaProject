@@ -150,7 +150,7 @@ violinMvtII = \relative c''
   ees8.( d32 c b8) |
   c16.( d32 ees8) e |
   e16( f g f ees d) |
-  \times 2/3 {c16( ees g)} bes,8 c\trill |
+  \tuplet 3/2 {c16( ees g)} bes,8 c\trill |
   bes4 r8 |
   R4.*4 |
   bes8( ees g) |
@@ -214,7 +214,7 @@ violinMvtII = \relative c''
   g8.( f32 ees d8) |
   d( ees e) |
   e16( f) ees8 d |
-  \times 2/3 {c16( ees g)} bes,8 a |
+  \tuplet 3/2 {c16( ees g)} bes,8 a |
   bes r r |
   g'16.( a32 bes8) r |
   f16.( ees32 d8) r |
