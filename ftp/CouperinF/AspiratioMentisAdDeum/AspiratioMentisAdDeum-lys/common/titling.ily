@@ -32,7 +32,7 @@ oddFooterMarkup = \markup {
                          empty-stencil))
       \column {
         \fromproperty #'header:notes
-        \vspace #2
+        \combine \null \vspace #2
         \fromproperty #'header:tagline
       }
     }
@@ -49,7 +49,7 @@ evenFooterMarkup = \markup {
                          empty-stencil))
       \column {
         \fill-line { \fromproperty #'header:notes }
-        \vspace #2
+        \combine \null \vspace #2
         \fill-line { \fromproperty #'header:tagline }
       }
     }
