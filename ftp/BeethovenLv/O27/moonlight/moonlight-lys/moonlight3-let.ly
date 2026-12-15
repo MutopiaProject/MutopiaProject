@@ -1,4 +1,4 @@
-\version "2.10.16"
+\version "2.26.0"
 
 #(set-global-staff-size 20)
 #(set-default-paper-size "letter")
@@ -22,10 +22,10 @@
   lastupdated = "2007-02-11"
 
   tagline = \markup 	{
-    \center-align
+    \center-column
     \fontsize #-3.5
     {
-      \center-align
+      \center-column
       {
         \fill-line {  "" "Creative Commons Attribution-ShareAlike 2.5 License" "" "Typeset by Chris Sawer and Stewart Holmes" "" }
         \fill-line { "" "Music from The Mutopia Project (www.mutopiaproject.org)" "" "Engraving by GNU LilyPond (www.lilypond.org)" "" }
@@ -36,71 +36,71 @@
   copyright = ""
 }
 
-moveTie = #(define-music-function (parser location shift) (pair?)
+moveTie = #(define-music-function (shift) (pair?)
              #{
-               \once \override Tie #'extra-offset = $shift
+               \once \override Tie.extra-offset = $shift
              #})
 
-tieHeadGap  = #(define-music-function (parser location shift) (number?)
+tieHeadGap  = #(define-music-function (shift) (number?)
                  #{
-                   \once \override Tie #'details #'note-head-gap = #$shift
+                   \once \override Tie.details.note-head-gap = #shift
                  #})
 
 blank =
 {
-  \override NoteHead #'transparent  = ##t
-  \override Stem #'transparent = ##t
+  \override NoteHead.transparent  = ##t
+  \override Stem.transparent = ##t
 }
 unblank =
 {
-  \revert NoteHead #'transparent
-  \revert Stem #'transparent
+  \revert NoteHead.transparent
+  \revert Stem.transparent
 }
 
 clearTuplet =
 {
-  \override TupletNumber #'transparent = ##t
-  \override TupletBracket #'bracket-visibility = ##f
+  \override TupletNumber.transparent = ##t
+  \override TupletBracket.bracket-visibility = ##f
 }
 
 revertTuplet =
 {
-  \revert TupletNumber #'transparent
-  \revert TupletBracket #'bracket-visibility
+  \revert TupletNumber.transparent
+  \revert TupletBracket.bracket-visibility
 }
 
 noAvoid =
 {
-  \once \override Fingering #'avoid-slur = #'none
+  \once \override Fingering.avoid-slur = #'none
 }
 
-pedalShift = #(define-music-function (parser location shift) (pair?)
+pedalShift = #(define-music-function (shift) (pair?)
                 #{
-                  \once \override Staff.SustainPedal #'extra-offset = $shift
+                  \once \override Staff.SustainPedal.extra-offset = $shift
                 #})
 
 fingercol = { c4-\markup { \override #'(baseline-skip . 1.4) \finger \column { "5" "4" } } }
 
-moveFingering = #(define-music-function (parser location shift) (pair?)
+moveFingering = #(define-music-function (shift) (pair?)
                    #{
-                     \once \override Fingering #'extra-offset = $shift
+                     \once \override Fingering.extra-offset = $shift
                    #})
 
-moveDynamics = #(define-music-function (parser location shift) (pair?)
+moveDynamics = #(define-music-function (shift) (pair?)
                   #{
-                    \once \override DynamicText #'extra-offset = $shift
+                    \once \override DynamicText.extra-offset = $shift
                   #})
 
-moveSlur = #(define-music-function (parser location shift) (pair?)
+moveSlur = #(define-music-function (shift) (pair?)
               #{
-                \once \override Voice.Slur #'extra-offset = $shift
+                \once \override Voice.Slur.extra-offset = $shift
               #})
 
 topmain =  \relative c'
 {
 
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \key cis \minor
   \time 4/4
@@ -130,7 +130,7 @@ topmain =  \relative c'
     \moveFingering #'(0 . -2.5) gis,-1 gis'-5 gis, gis' gis, gis' ais, gis' bis, gis' cis, gis' dis gis bis, gis' |
     dis gis cis, gis' fis gis e gis dis gis cis, gis' bis, gis' a,! fisis' |
     gis, gis'-5 a, fisis'-4 gis, gis' a, fisis' gis, gis' a, fisis' gis, gis' a, fisis' | %13
-    <gis gis,>4-. \once \override DynamicText #'extra-offset = #'(0 . 0.2) gis,,2._\sf^\fermata \clef bass |
+    <gis gis,>4-. \once \override DynamicText.extra-offset = #'(0 . 0.2) gis,,2._\sf^\fermata \clef bass |
     r16_\p gis, cis \moveFingering #'(0 . 2) e_4 gis cis, e gis-3 cis e, gis cis-4 \clef treble e gis, cis e_4 |
 
     %end of page
@@ -140,14 +140,14 @@ topmain =  \relative c'
     fisis cis e fisis_3 cis' e, fisis \moveFingering #'(0 . 2) cis'_4 |			%17
     e fisis, cis' e-4 fisis cis e fisis-3
     cis' e, fisis cis'-4 <e e,>8-.-\sf <e e,>-. \clef bass |
-    r16 \once \override Slur #'control-points = #'((0.5 . 1) (1.5 . 9) (36 . 7.5) (46.4 . 4.3))
+    r16 \once \override Slur.control-points = #'((0.5 . 1) (1.5 . 9) (36 . 7.5) (46.4 . 4.3))
     dis,,,-(_\markup {\italic "cresc."} ais' \moveFingering #'(0 . -2) cis-4 dis ais cis \moveFingering #'(0 . -2.3) dis-3 \clef treble
     ais' cis, dis \moveFingering #'(0 . 1) ais'_4 cis dis, ais' \moveFingering #'(0 . 2) cis_4) |
-    \once \override Slur #'control-points = #'((1 . 1.8) (15 . 9) (39 . 7.5) (48.1 . 0.5))
+    \once \override Slur.control-points = #'((1 . 1.8) (15 . 9) (39 . 7.5) (48.1 . 0.5))
     dis-( ais cis \moveFingering #'(0 . -3.5) dis-3 ais' cis, dis \moveFingering #'(0 . -3) ais'-4 cis ais dis, cis ais' dis, cis ais-) |
     b4-.-\p
-    \once \override Slur #'control-points = #'((1.75 . 1.6) (11 . 5) (22 . 6) (35 . 3.6))
-    \once \override TextScript #'extra-offset = #'(-1 . 0)
+    \once \override Slur.control-points = #'((1.75 . 1.6) (11 . 5) (22 . 6) (35 . 3.6))
+    \once \override TextScript.extra-offset = #'(-1 . 0)
     dis2-\markup { \finger "4 - 5" } ( \moveFingering #'(0 . 1) b8._4 gis16_2) |					%21
     \grace { fisis(-[ gis ais)-] } gis4-3-( fisis-2) ~ fisis8 \moveFingering #'(-0.5 . -4.5) fisis-1( dis'8. fisis,16-) |
     ais4-3( gis-2) ~ gis8 gis-( dis'8. gis,16-) |
@@ -160,10 +160,10 @@ topmain =  \relative c'
     <gis gis,> <gis gis,>-. <dis' dis,>-. <gis, gis,>-. |
     <b b,>-. <ais ais,>4 <ais ais,>8 ~ <ais ais,> <ais ais,>-. <dis dis,>-. <ais ais,>-. |
     <bis bis,>2-\sf <cis cis,>-\sf |				%29
-    \once \override Script #'extra-offset = #'(0 . 1) <ais ais,>4^\trill \grace { gis16-3(-[ ais-4)-] } <b! b,!>2.-\sf |
+    \once \override Script.extra-offset = #'(0 . 1) <ais ais,>4^\trill \grace { gis16-3(-[ ais-4)-] } <b! b,!>2.-\sf |
     <gis gis,>2-\sf <a! a,!>-\sf |
-    \once \override Script #'extra-offset = #'(0 . 1) <fisis fisis,>4^\trill \grace { eis16-3(-[ fisis-4)-] } <gis gis,>2.-\sf |
-    <a! e cis a!>2-\ff ~ <a e cis a>16 \once \override DynamicText #'extra-offset = #'(-0.3 . -0.75) e-1\p fis gis a-1 b-3 cis-4 b-3 |	%33
+    \once \override Script.extra-offset = #'(0 . 1) <fisis fisis,>4^\trill \grace { eis16-3(-[ fisis-4)-] } <gis gis,>2.-\sf |
+    <a! e cis a!>2-\ff ~ <a e cis a>16 \once \override DynamicText.extra-offset = #'(-0.3 . -0.75) e-1\p fis gis a-1 b-3 cis-4 b-3 |	%33
     a-2 e-1 fis gis a b cis b a e fis gis a b cis b |
     a e_\markup {\italic "cresc."} fis gis a-1 b cis d e-5 dis-3 e-5 dis-3 e-5 cis-3 b-2 a-1 |
     gis2-2\p \moveFingering #'(-3 . -1.5) ais-3^\trill \grace { gis16-(-[ ais-)-] } |
@@ -172,7 +172,7 @@ topmain =  \relative c'
     a e_\markup {\italic "cresc."} fis gis a b cis b a e fis gis a b cis b |
     a e fis gis \moveFingering #'(0 . -2) a-1 b cis d-1 e fis gis a-1 b cis d-1 dis |
     <e-5 e,>2-\f <gis,-5 gis,>-\f |							%41
-    <b-5 b,>-\f <fisis,-\tweak #'extra-offset  #'(-0.5 . -3)-5 cis fisis,>-\f |
+    <b-5 b,>-\f <fisis,-\tweak extra-offset  #'(-0.5 . -3)-5 cis fisis,>-\f |
     <gis b, gis>8-5 <b dis,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "5" "1" } }-.-[-\p <b dis,>-. <b dis,>-.-]
     <b dis,>-. <b dis,>-. <ais dis,>-4-. <gis dis>-3-. |
     <fisis dis>-2 <dis' fisis,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "5" "1" } }-[ <dis fisis,> <dis fisis,>-]
@@ -197,9 +197,9 @@ topmain =  \relative c'
 
     r <b dis,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "4" "1" } }-._\markup {\italic "cresc."} <b dis,>-( <dis gis,>-) r <a! cis,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "4" "1" } }-. <a cis,>-( <cis e,>-) |
     r <gis b,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "4" "1" } }-. <gis b,>-( <b dis,>-)
-    \once \override TextScript #'extra-offset = #'(-1.7 . 0) r_\markup {\italic "decresc."} <fisis ais,>-4-. \moveSlur #'(0 . 0.5) <fisis ais,>-( <ais cis,>-) |
+    \once \override TextScript.extra-offset = #'(-1.7 . 0) r_\markup {\italic "decresc."} <fisis ais,>-4-. \moveSlur #'(0 . 0.5) <fisis ais,>-( <ais cis,>-) |
     <gis b,>4-\p r r b,8._4( gis16-) |							%57
-    fisis4 <dis' fisis,-\tweak #'extra-offset #'(0 . 1)-2 cis>-.-( <dis fisis, cis>-. <dis fisis, cis>-.-) |
+    fisis4 <dis' fisis,-\tweak extra-offset #'(0 . 1)-2 cis>-.-( <dis fisis, cis>-. <dis fisis, cis>-.-) |
     \grace { b,16-[ gis'-3-] } dis'2.-5 b'8.-4-( gis16-) |
     fisis4 <dis' fisis, cis>-.-( <dis fisis, cis>-. <dis fisis, cis>-.-) |
     \stemDown \grace { b,16-[ gis'-3-] } dis'2 \stemDown \grace { cis,16-[ fisis-2-] } dis'2 |			%61
@@ -224,7 +224,7 @@ topmain =  \relative c'
   r16 cis,,,-( gis' b-) \clef treble cis-. cis-( gis' b-)
   cis-. cis-( gis' b-) <cis b gis cis,>8-.-\sf <cis b gis cis,>-. |
   <cis a fis cis>4-.
-  \once \override Slur #'control-points = #'((1.55 . 1.3) (11 . 5) (22 . 6) (33.8 . 2.65))
+  \once \override Slur.control-points = #'((1.55 . 1.3) (11 . 5) (22 . 6) (33.8 . 2.65))
   cis,2-5-(-\p a8._4 fis16-) |
 
   %end of page 5
@@ -236,11 +236,11 @@ topmain =  \relative c'
   gis_1 \moveFingering #'(0 . 2) cis_4 \moveFingering #'(0 . 1) b_3 \moveFingering #'(0 . 2) cis_4 gis cis b cis gis cis b cis gis cis b cis |		%77
   fis,_1 \moveFingering #'(0 . 2) cis'_4 \moveFingering #'(0 . 1) a_2 \moveFingering #'(0 . 2) cis_4 fis, cis' a cis fis, cis' a cis fis, cis' a cis |
   fis,_1_\markup {\italic "cresc."} \moveFingering #'(0 . 2) d'_5 \moveFingering #'(0 . 1) a_2 \moveFingering #'(0 . 2) d_5 fis, d' a d \moveFingering #'(0 . 1) a_1 \moveFingering #'(0 . 2) d_4 \moveFingering #'(0 . 1) c_3 \moveFingering #'(0 . 2) d_4 a d c d |
-  \once \override DynamicText #'extra-offset = #'(0 . -1) g,_1-\fp \moveFingering #'(0 . 2) d'_4 \moveFingering #'(0 . 1) b_2 \moveFingering #'(0 . 2) d_4 g, d' b d g, d' b d g, d' b d |
+  \once \override DynamicText.extra-offset = #'(0 . -1) g,_1-\fp \moveFingering #'(0 . 2) d'_4 \moveFingering #'(0 . 1) b_2 \moveFingering #'(0 . 2) d_4 g, d' b d g, d' b d g, d' b d |
   \stemDown \moveFingering #'(0 . -2) a-1 d-4 \moveFingering #'(0 . -1) c-3 d-4 a d c d a d c d a d c d |					%81
   \moveFingering #'(0 . -2) g,-1 d'-4 \moveFingering #'(0 . -1) b-2 d-4 g, d' b d g, d' b d fis, d' b d |
   \moveFingering #'(0 . -2) gis,!-1 d'-4 \moveFingering #'(0 . -1) b-2 d-4 gis, cis b cis \moveFingering #'(0 . -2) gis-1 cis-3 \moveFingering #'(0 . -1) b-2 cis-3 gis cis b cis |
-  \stemUp \once \override DynamicText #'extra-offset = #'(0 . -1.2) fis,_1-\f \moveFingering #'(0 . 2) cis'_4 \moveFingering #'(0 . 1) a_2 \moveFingering #'(0 . 2) cis_4 fis, cis' a cis \stemDown fis,-\sf fis' \moveFingering #'(0 . -2) a,-2 fis' fis, fis' a, fis' |
+  \stemUp \once \override DynamicText.extra-offset = #'(0 . -1.2) fis,_1-\f \moveFingering #'(0 . 2) cis'_4 \moveFingering #'(0 . 1) a_2 \moveFingering #'(0 . 2) cis_4 fis, cis' a cis \stemDown fis,-\sf fis' \moveFingering #'(0 . -2) a,-2 fis' fis, fis' a, fis' |
   \stemNeutral fis, fis' <dis! gis,> fis fis, fis' <dis gis,> fis
   fis, fis' <dis gis,> fis fis, fis' <dis gis,> fis |			%85
   e,-\sf e' cis e e, e' cis e e,-\sf e' cis e e, e' cis e |
@@ -260,15 +260,15 @@ topmain =  \relative c'
   <bis-4 fis dis>2-\p-\< <cis-5 e, cis>-\! |
   \grace { bis,16-[ fis'-]-( } <dis' fis,>2.-\>-) <cis e, cis>4-\! |
 
-  \once \override DynamicLineSpanner   #'padding = #0.2
+  \once \override DynamicLineSpanner.padding = #0.2
   <bis fis dis>-.-\<-( <bis fis dis>-. <cis e, cis>-. <cis e, cis>-.-\!-) | %97
 
-  \grace { bis,16-[ fis'-]-( } \once \override DynamicLineSpanner   #'padding = #2.1 <dis' fis,>2.-\>-) <e, cis>8-( cis'-\!-) |
+  \grace { bis,16-[ fis'-]-( } \once \override DynamicLineSpanner.padding = #2.1 <dis' fis,>2.-\>-) <e, cis>8-( cis'-\!-) |
 
 
   <fis, dis>-(_\markup {\italic "cresc."} bis-) <fis dis>-( bis-) <e, cis>-( cis'-) <e, cis>-( cis'-) |
   <fis, bis,>-( dis'-) <fis, bis,>-( dis'-)
-  \once \override TextScript #'extra-offset = #'(0 . -0.6) <e, cis>-(_\markup {\italic "decresc."} cis'-) <e, cis>-( cis'-) |
+  \once \override TextScript.extra-offset = #'(0 . -0.6) <e, cis>-(_\markup {\italic "decresc."} cis'-) <e, cis>-( cis'-) |
   <a dis, cis a>1-\p |							%101
   <gis dis bis gis>-\pp \clef bass |
   r16 gis,,-\fp cis e gis cis, e gis cis e, gis cis \clef treble e gis, cis e |
@@ -292,7 +292,7 @@ topmain =  \relative c'
   gis, gis' gis, gis' gis, gis' ais, gis' bis, gis' cis, gis' dis gis bis, gis' | %113
   dis gis cis, gis' fis gis e gis dis gis cis, gis' bis, gis' a,! fisis' |
   gis, gis' a, fisis' gis, gis' a, fisis' gis, gis' a, fisis' gis, gis' a, fisis' |
-  <gis gis,>4-. \once \override DynamicText #'extra-offset = #'(0 . 0.4) gis,,2._\sf^\fermata |
+  <gis gis,>4-. \once \override DynamicText.extra-offset = #'(0 . 0.4) gis,,2._\sf^\fermata |
 
   %end of page 7
 
@@ -326,7 +326,7 @@ topmain =  \relative c'
   d a b cis d_\markup {\italic "cresc."} e fis e d a b cis d e fis e |
   d a b cis d_1 e fis g_1 a b cis d-1 e fis g-1 gis-4 |
   <a a,>2-\f <cis, cis,>-\f |
-  <e e,>-\f \once \override Staff.Clef #'extra-offset = #'( -2 . 0 ) \clef bass <bis, fis bis,>-\f |				%137
+  <e e,>-\f \once \override Staff.Clef.extra-offset = #'( -2 . 0 ) \clef bass <bis, fis bis,>-\f |				%137
   <cis e, cis>8 \clef treble <e-5 gis,>-[-.-\p <e gis,>-. <e gis,>-.-]
   <e gis,>-. <e gis,>-. \moveFingering #'(0 . -1) <dis gis,>-4-. \moveFingering #'(0 . -1.5) <cis gis>-5-. |
   \moveFingering #'(0 . -2) <bis gis>-2 <gis' bis,>^\markup { \override #'(baseline-skip . 1.4) \finger \column { "4" "2" } }-[ <gis bis,> <gis bis,>-] <gis bis,> <gis bis,_1> <gis cis,_2> <gis dis_1> |
@@ -345,7 +345,7 @@ topmain =  \relative c'
   <bis dis, bis> <bis dis, bis> <cis e, cis> <dis fis, dis> |
   <e gis, e> <cis gis>-[-.-\p <cis gis>-( <gis e>-)-] r <cis a>-. <cis a>-( <a fis>-) |
   r <gis e>-. <gis e>-( <e cis>-) r <gis dis>-. <gis dis>-( <dis bis>-) |	%149
-  r \once \override TextScript #'extra-offset = #'(0 . -0.6)<gis cis,>-._\markup {\italic "cresc."} <gis cis,>-( <e gis,>-) r <fis a,>-. <fis a,>-( <d fis,>-) |
+  r \once \override TextScript.extra-offset = #'(0 . -0.6)<gis cis,>-._\markup {\italic "cresc."} <gis cis,>-( <e gis,>-) r <fis a,>-. <fis a,>-( <d fis,>-) |
   r <e gis,>-. <e gis,>-( <cis e,>-)_\markup {\italic "decresc."} r <dis! fis,>-. <dis fis,>-( <bis dis,>-) |
   <cis e,>4-\p r r e,8._4 cis16 |
 
@@ -366,40 +366,40 @@ topmain =  \relative c'
   cis e, gis cis e gis, cis e
   gis cis, e gis <cis gis e cis>8-.-\sf <cis gis e cis>-. \clef bass |
 
-  \override Beam #'positions = #'(-5 . -4)
+  \override Beam.positions = #'(-5 . -4)
   \stemDown r cis,,,32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ <cis ais fisis e cis>8
-  \revert Beam #'positions
+  \revert Beam.positions
 
-  \override Beam #'positions = #'(-8 . -7)
+  \override Beam.positions = #'(-8 . -7)
   \stemDown \clef treble cis32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ |
-  \revert Beam #'positions
+  \revert Beam.positions
 
   <cis ais fisis e cis>8
 
-  \override Beam #'positions = #'(-4 . -3)
+  \override Beam.positions = #'(-4 . -3)
   \stemDown cis32 e fisis ais \stemUp
-  \revert Beam #'positions
+  \revert Beam.positions
 
   <cis ais fisis e cis>2.^\fermata-\sf \clef bass |				%165
 
 
   \stemDown r8
 
-  \override Beam #'positions = #'(-6 . -5)
+  \override Beam.positions = #'(-6 . -5)
   a,,,!32 bis dis fis
-  \revert Beam #'positions
+  \revert Beam.positions
 
   \stemUp <a! fis dis bis a>4 ~ <a fis dis bis a>8
 
-  \override Beam #'positions = #'(-9 . -8	)
+  \override Beam.positions = #'(-9 . -8	)
   \stemDown \clef treble a32 bis dis fis \stemUp <a fis dis bis a>4 ~ |
-  \revert Beam #'positions
+  \revert Beam.positions
 
   %end of page
 
-  \override Beam #'positions = #'(-6 . -5)
-  \stemDown <a fis dis bis a>16 a bis dis \stemDown \once \override DynamicText #'extra-offset = #'(0.15 . 2.1) \once \override Script #'extra-offset = #'(0.7 . 0.5) <a' dis, bis a>2.^\fermata^\sf \stemNeutral |
-  \revert Beam #'positions
+  \override Beam.positions = #'(-6 . -5)
+  \stemDown <a fis dis bis a>16 a bis dis \stemDown \once \override DynamicText.extra-offset = #'(0.15 . 2.1) \once \override Script.extra-offset = #'(0.7 . 0.5) <a' dis, bis a>2.^\fermata^\sf \stemNeutral |
+  \revert Beam.positions
 
   r16-\p gis, e gis cis, gis' e gis cis, gis' e gis cis, gis' e gis |
   dis gis fis gis dis gis fis gis dis gis fis gis dis gis fis gis |		%169
@@ -412,37 +412,37 @@ topmain =  \relative c'
   <fis fis,>8-5-(_\markup {\italic "cresc."} <e e,>-) <cis' cis,>-. <e, e,>-.
   <fis fis,>-( <eis eis,>-) <cis' cis,>-. <eis, eis,>-. |
 
-  \override Fingering #'avoid-slur = #'none
+  \override Fingering.avoid-slur = #'none
 
   <gis gis,>-( \moveFingering #'(0 . 0.6) <fis fis,>-4-) <cis' cis,>-. <fis, fis,>-.
   <a a,>-( \moveFingering #'(0 . 0.6) <gis gis,>-4-) <cis cis,>-. <gis gis,>-. |				%177
 
-  \times 2/3 { \once \override Slur #'control-points = #'((1.5 . 3.75) (7 . 5) (14 . 5) (19.4 . 1.5))  a8-5-(-\f fis cis } \clearTuplet \times 2/3 {
+  \tuplet 3/2 { \once \override Slur.control-points = #'((1.5 . 3.75) (7 . 5) (14 . 5) (19.4 . 1.5))  a8-5-(-\f fis cis } \clearTuplet \tuplet 3/2 {
     a \moveFingering #'(0 . 0) fis_4 cis-) \slurUp
 
-    \once \override Slur #'control-points = #'((1.5 . 3) (7 . 4.5) (15.5 . 3) (20 . -8))
+    \once \override Slur.control-points = #'((1.5 . 3) (7 . 4.5) (15.5 . 3) (20 . -8))
     a'-( fis cis
     \stemUp
     \change Staff = "down"
     a \moveFingering #'(0 . 2) fis_4 cis-)
   } | %3/5
-  \once \override Slur #'control-points = #'((1.5 . 5.5) (15 . 22) (40 . 20) (50.2 . 12.5))   a'16-( fis-4 cis a cis fis-4 a-1 cis
+  \once \override Slur.control-points = #'((1.5 . 5.5) (15 . 22) (40 . 20) (50.2 . 12.5))   a'16-( fis-4 cis a cis fis-4 a-1 cis
   \stemNeutral
   \change Staff = "up"
   \moveFingering #'(0 . -3) fis-4 \moveFingering #'(0 . -2) a-1 cis fis a fis cis a-) |
-  \times 2/3 {
-    \once \override Slur #'control-points = #'((1.5 . 3.75) (7 . 5) (14 . 5) (20.6 . 1.5)) a'8-(-\f fis d a fis d-4-)
+  \tuplet 3/2 {
+    \once \override Slur.control-points = #'((1.5 . 3.75) (7 . 5) (14 . 5) (20.6 . 1.5)) a'8-(-\f fis d a fis d-4-)
 
-    \once \override Slur #'control-points = #'((1.5 . 3) (7 . 4.5) (15.5 . 3) (20.5 . -8)) a'-( fis d
+    \once \override Slur.control-points = #'((1.5 . 3) (7 . 4.5) (15.5 . 3) (20.5 . -8)) a'-( fis d
     \stemUp
     \change Staff = "down"
     a fis-4 d-)
   } |
-  \once \override Slur #'control-points = #'((1.5 . 5.5) (15 . 22) (43 . 20) (49.8 . 12.3)) a'16-( fis-4 d a d fis-4 a-1 d
+  \once \override Slur.control-points = #'((1.5 . 5.5) (15 . 22) (43 . 20) (49.8 . 12.3)) a'16-( fis-4 d a d fis-4 a-1 d
   \stemNeutral
   \change Staff = "up"
   \moveFingering #'(0 . -3) fis-4 \moveFingering #'(0 . -2) a-1 d fis a fis d a-) |							%181
-  \times 2/3 { \once \override Slur #'control-points = #'((1.5 . 4.75) (6 . 5.5) (14 . 4) (19.2 . 2)) \moveFingering #'(0 . 0.5) cis'8-4-(-\f ais fisis e \moveFingering #'(0 . -1) cis-3 \moveFingering #'(0 . -2) ais-2-) \moveFingering #'(0 . 0.5) e'-5-( cis ais } fisis16 e_1 cis_3 ais_2-) |
+  \tuplet 3/2 { \once \override Slur.control-points = #'((1.5 . 4.75) (6 . 5.5) (14 . 4) (19.2 . 2)) \moveFingering #'(0 . 0.5) cis'8-4-(-\f ais fisis e \moveFingering #'(0 . -1) cis-3 \moveFingering #'(0 . -2) ais-2-) \moveFingering #'(0 . 0.5) e'-5-( cis ais } fisis16 e_1 cis_3 ais_2-) |
 
   \revertTuplet
 
@@ -450,18 +450,18 @@ topmain =  \relative c'
 
   \stemDown
 
-  \once \override Slur #'control-points = #'((1.5 . -1.25) (20 . 10) (49 . 10) (54.2 . 2.5))
+  \once \override Slur.control-points = #'((1.5 . -1.25) (20 . 10) (49 . 10) (54.2 . 2.5))
 
   \moveFingering #'(0 . -3.5) e'-5-( cis
   \stemUp
   \change Staff = "down"
-  ais fisis \moveFingering #'(0 . 2) e_1 \moveFingering #'(0 . 1) cis_2 \moveFingering #'(0 . 2) e_1 fisis \once \override TupletNumber #'extra-offset = #'(0 . 11) \times 4/6 {
+  ais fisis \moveFingering #'(0 . 2) e_1 \moveFingering #'(0 . 1) cis_2 \moveFingering #'(0 . 2) e_1 fisis \once \override TupletNumber.extra-offset = #'(0 . 11) \tuplet 6/4 {
     ais-[
     \stemDown
     \change Staff = "up"
     cis \moveFingering #'(0 . -3.5) e-1 fisis ais cis-] e-1-[ fisis ais cis ais e-]-)
   } |
-  \clearTuplet \times 2/3 { \once \override Slur #'control-points = #'((2 . 5.5) (30 . 11) (80 . 4) (97.5 . -7.5)) e'8-( \moveFingering #'(0 . 1.5) cis-4 gis } \times 2/3 { e \moveFingering #'(0 . -1) cis-4 gis e' cis gis } \stemUp e16 \moveFingering #'(0 . 2) cis'_4 gis e | \revertTuplet
+  \clearTuplet \tuplet 3/2 { \once \override Slur.control-points = #'((2 . 5.5) (30 . 11) (80 . 4) (97.5 . -7.5)) e'8-( \moveFingering #'(0 . 1.5) cis-4 gis } \tuplet 3/2 { e \moveFingering #'(0 . -1) cis-4 gis e' cis gis } \stemUp e16 \moveFingering #'(0 . 2) cis'_4 gis e | \revertTuplet
   cis_2 gis'_5 e cis
   \stemUp
   \change Staff = "down"
@@ -470,27 +470,27 @@ topmain =  \relative c'
   \phrasingSlurUp
   \slurDown
 
-  \once \override PhrasingSlur #'control-points = #'((1.5 . 2.5) (28 . 12) (64 . 21) (98.6 . 18.75)) gis_2-\( a_1 ais b bis cis cisis dis e eis fis fisis gis a! ais b |
+  \once \override PhrasingSlur.control-points = #'((1.5 . 2.5) (28 . 12) (64 . 21) (98.6 . 18.75)) gis_2-\( a_1 ais b bis cis cisis dis e eis fis fisis gis a! ais b |
 
   %187
   \change Staff = "up"
   bis16 cis cisis dis
-  \times 4/5 { e16-( eis fis fisis gis-) }
-  \times 4/5 { a16-[-( ais b! bis cis-]-) }
-  \times 2/3 { d16-[-( dis e-]-) }
+  \tuplet 5/4 { e16-( eis fis fisis gis-) }
+  \tuplet 5/4 { a16-[-( ais b! bis cis-]-) }
+  \tuplet 3/2 { d16-[-( dis e-]-) }
   eis32 (fis fisis gis-)\) |
 
   a1*3/4^\trill \grace {
-    \stemDown \once \override PhrasingSlur #'control-points = #'((1.25 . 2.75)(15 . 5)(35 . 3)(43 . -10.25)) gis8 \([fis e dis fis cis bis dis a gis fis a e dis fis cis bis dis
+    \stemDown \once \override PhrasingSlur.control-points = #'((1.25 . 2.75)(15 . 5)(35 . 3)(43 . -10.25)) gis8 \([fis e dis fis cis bis dis a gis fis a e dis fis cis bis dis
     \stemUp
     \change Staff = "down"
     a gis fis a e dis fis cis bis] dis4-.-( a-. gis-.-)\)
-  } \once \override TextScript #'extra-offset = #'(0 . -1) s4_\markup { \translate #(cons -6 0) { \italic "decresc."} } |
+  } \once \override TextScript.extra-offset = #'(0 . -1) s4_\markup { \translate #(cons -6 0) { \italic "decresc."} } |
   \change Staff = "up"
   s1^\markup {"Adagio"} |						%189
   \change Staff = "down"
   s1 |
-  \once \override DynamicText #'extra-offset = #'(0 . 1.5) \once \override TextScript #'extra-offset = #'(0 . 9.5) cis4-2-.^\p^\markup {"Tempo I"}
+  \once \override DynamicText.extra-offset = #'(0 . 1.5) \once \override TextScript.extra-offset = #'(0 . 9.5) cis4-2-.^\p^\markup {"Tempo I"}
   \stemNeutral
   \change Staff = "up"
   r r \moveFingering #'(0 . -1) e'8._4-( \moveFingering #'(0 . -1) cis16_2-) |
@@ -500,8 +500,8 @@ topmain =  \relative c'
   \grace { e,16-[ cis'-] } gis'2_\markup {\italic "cresc."} \grace { fis,16-[ bis-] } gis'2 |
   \grace { e,16-[ cis'-] } gis'2 \grace { fis,16-[ bis-] } gis'2 |
   \grace { e,16-[ cis'-] } \slurUp gis'16-( \f \moveFingering #'(0 . -3) e,-1 gis cis e \moveFingering #'(0 . -2) gis,-1 cis e gis \moveFingering #'(0 . -1) cis,-1 e gis cis e,-1 gis cis-) | %197
-  \once \override Slur #'control-points = #'((1.5 . 5.5) (12 . 7) (36 . 7.5) (43.35 . 2.75)) e-5-(-\sf cis gis e \moveFingering #'(0 . -0.2) cis'-5 gis e cis gis'-5 e cis gis \moveFingering #'(-0.5 . -2) e'-5 cis gis e-) |
-  \slurUp \once \override Slur #'control-points = #'((1.5 . 3.25)(12.5 . 4)(35 . 2)(45.6 . -6.75)) cis'-5-( gis e cis \moveFingering #'(-1 . -3) gis'-5 e cis gis
+  \once \override Slur.control-points = #'((1.5 . 5.5) (12 . 7) (36 . 7.5) (43.35 . 2.75)) e-5-(-\sf cis gis e \moveFingering #'(0 . -0.2) cis'-5 gis e cis gis'-5 e cis gis \moveFingering #'(-0.5 . -2) e'-5 cis gis e-) |
+  \slurUp \once \override Slur.control-points = #'((1.5 . 3.25)(12.5 . 4)(35 . 2)(45.6 . -6.75)) cis'-5-( gis e cis \moveFingering #'(-1 . -3) gis'-5 e cis gis
   \stemUp
   \change Staff = "down"
   \moveFingering #'(-1.5 . -3) e'-5 cis gis e \moveFingering #'(-1.5 . -3) cis'-5 gis e gis-) \slurNeutral |
@@ -514,7 +514,7 @@ topmain =  \relative c'
 
 topsecondary =  \relative c' {
 
-  \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
 
   s1*163
 
@@ -652,24 +652,24 @@ bottom =  \relative c {
   a-3 cis a cis a cis a cis a cis a cis a cis a cis |
   \moveFingering #'(0 . -1) eis,-5 cis' eis, cis' eis, cis' eis, cis' eis, cis' eis, cis' eis, cis' eis, cis' |
   fis,4-4-. cis'2-1-( a8.-2 fis16-4-) |
-  fis4-3-( eis-) ~ eis8 \once \override Slur #'control-points = #'((1 . 1.5) (5 . 5.5) (12 . 5.5) (15.5 . 1.5)) eis-( cis'8. eis,16-) |		%77
-  gis4-2-( fis-) ~ fis8 \once \override Slur #'control-points = #'((1 . 2) (5 . 5.5) (12 . 5.5) (15.75 . 1.8)) fis-4-( cis'8. fis,16-4-) |
-  fis8-3-. \once \override Slur #'control-points = #'((1 . 2) (3 . 7) (12 . 7) (15.5 . 2.)) fis-4-( d'8. fis,16-4-) fis8-3-.
-  \once \override Slur #'control-points = #'((1 . 1.85) (5 . 6.5) (12 . 6.5) (15.5 . 1.85)) fis-4-( d'8. fis,16-4-) |
+  fis4-3-( eis-) ~ eis8 \once \override Slur.control-points = #'((1 . 1.5) (5 . 5.5) (12 . 5.5) (15.5 . 1.5)) eis-( cis'8. eis,16-) |		%77
+  gis4-2-( fis-) ~ fis8 \once \override Slur.control-points = #'((1 . 2) (5 . 5.5) (12 . 5.5) (15.75 . 1.8)) fis-4-( cis'8. fis,16-4-) |
+  fis8-3-. \once \override Slur.control-points = #'((1 . 2) (3 . 7) (12 . 7) (15.5 . 2.)) fis-4-( d'8. fis,16-4-) fis8-3-.
+  \once \override Slur.control-points = #'((1 . 1.85) (5 . 6.5) (12 . 6.5) (15.5 . 1.85)) fis-4-( d'8. fis,16-4-) |
   g4-3-. d2-1-( b8.-2 g16-4-) |
   \slurDown
   g4-3-( fis-4-) ~ fis8 fis-( d'8. fis,16-) |			%81
   a4-2-( g-) ~ g8 g-( d'8. fis,16-4-) |
   fis4-3-( eis-4-) ~ eis8 eis-( cis'8. eis,16-) |
-  \override Fingering #'extra-offset = #'(0 . -0.5)
+  \override Fingering.extra-offset = #'(0 . -0.5)
   fis8-3-. fis-2-( a-1 fis-2-)
-  \override Fingering #'extra-offset = #'(0 . -1)
+  \override Fingering.extra-offset = #'(0 . -1)
   d-4-. d-2-( fis-1 d-2-) |
-  \override Fingering #'extra-offset = #'(0 . -1.5)
+  \override Fingering.extra-offset = #'(0 . -1.5)
   bis2-4 ~ bis8 bis-( dis-2 bis-) |				%85
   cis-3-. cis-2-( e-1 cis-2-) a-4-. a-2-( cis-1 a-2-) |
   fis-4-. fis-3-( a-1 fis-4-) fisis-3-. fisis-4-( ais-2 fisis-4-) |
-  \revert Fingering #'extra-offset
+  \revert Fingering.extra-offset
   \stemDown \moveFingering #'(0 . -5) gis16-3 gis' \moveFingering #'(0 . -5) gis,-5 gis' gis, gis' gis, gis' gis, gis' gis, gis' gis, gis' gis, gis' |
   << { <cis' a>2 <b gis> } \\ { gis,,16 gis' gis, gis' gis, gis' gis, gis' gis, gis' gis, gis' gis, gis' gis, gis' } >> | %89
   <<
@@ -752,7 +752,7 @@ bottom =  \relative c {
   <cis, cis,>-. <e cis>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "2" "4" } }-.-[ <e cis>-( <gis e>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "3" } }-)-] fis,-. <fis' cis>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "2" "4" } }-.-[ <fis cis>-( <a fis>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "3" } }-)-] |
   gis,-. <e' cis>-.-[ <e cis>-( <gis e>-)-] gis,-. <dis' bis>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "2" "4" } }-.-[ <dis bis>-( <gis dis>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "3" } }-)-] |
   <cis, cis,> <gis' cis,>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "5" } }-[ <gis cis,> <gis cis,>-] <gis cis,> <gis cis,> <gis dis>_4 <gis e>_3 |
-  <gis-\tweak #'extra-offset #'(-2 . -2)-1 fis-\tweak #'extra-offset #'(-1.4 . -2)-2 gis,-5> <fis' gis,>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "5" } }-[ <fis gis,> <fis gis,>-]
+  <gis-\tweak extra-offset #'(-2 . -2)-1 fis-\tweak extra-offset #'(-1.4 . -2)-2 gis,-5> <fis' gis,>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "5" } }-[ <fis gis,> <fis gis,>-]
   <fis gis,> <fis gis,> <e gis,>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "1" "5" } } <dis gis,>-\markup { \override #'(baseline-skip . 1.4) \finger \column { "2" "5" } } |						%145
   <cis, cis,> <gis' cis,>-[ <gis cis,> <gis cis,>-] <gis cis,> <gis cis,> <gis dis> <gis e> |
   <gis fis gis,> <fis' gis,>-[ <fis gis,> <fis gis,>-] <fis gis,> <fis gis,> <e gis,> <dis gis,> |
@@ -780,36 +780,36 @@ bottom =  \relative c {
 
   fisis,4 ~ fisis8 \stemDown
 
-  \override Beam #'positions = #'(-11 . -10)
+  \override Beam.positions = #'(-11 . -10)
   fisis32 ais cis e
-  \revert Beam #'positions
+  \revert Beam.positions
 
   \stemUp <fisis e cis ais fisis>4 ~ <fisis e cis ais fisis>8 \stemDown
 
-  \override Beam #'positions = #'(-8 . -7)
+  \override Beam.positions = #'(-8 . -7)
   fisis32 ais cis e |
-  \revert Beam #'positions
+  \revert Beam.positions
 
   \stemUp <fisis e cis ais fisis>4 \stemNeutral <e' cis ais fisis>2.^\fermata |	%165
   \stemUp fis,,,!4 ~ fis8 \stemDown
 
-  \override Beam #'positions = #'(-11 . -10)
+  \override Beam.positions = #'(-11 . -10)
   fis32 a bis dis \stemUp
-  \revert Beam #'positions
+  \revert Beam.positions
 
   <fis dis bis a fis>4 ~ <fis dis bis a fis>8 \stemDown
 
-  \override Beam #'positions = #'(-8 . -7)
+  \override Beam.positions = #'(-8 . -7)
   fis32 a bis dis
-  \revert Beam #'positions |
+  \revert Beam.positions |
 
   %end of page
 
-  \stemUp <fis dis bis a fis>4 \stemNeutral \moveDynamics #'(0.2 .  0) \once \override Script #'extra-offset = #'(0.7 . 0.5) <dis' bis a fis>2.^\fermata_\sf |
+  \stemUp <fis dis bis a fis>4 \stemNeutral \moveDynamics #'(0.2 .  0) \once \override Script.extra-offset = #'(0.7 . 0.5) <dis' bis a fis>2.^\fermata_\sf |
   cis,4-. gis'2-1-( e8.-2 cis16-4-) |
-  \tieDown cis4-3-( bis-4-) ~ bis8 \once \override Slur #'control-points = #'((1 . 0) (4 . 4) (12 . 4) (15.5 . 0)) bis-( gis'8. bis,16-) \tieNeutral |				%169
-  dis4-2-( cis-3-) ~ cis8 \once \override Slur #'control-points = #'((1 . 0.25) (5 . 4.5) (12 . 4.5) (16 . 0.25)) cis-4-( gis'8. cis,16-) |
-  e4-2-( dis-3-) ~ dis8 \once \override Slur #'control-points = #'((1 . 0.75) (5 . 5) (12 . 5) (15.5 . 0.75)) dis-4-( gis8. dis16-) |
+  \tieDown cis4-3-( bis-4-) ~ bis8 \once \override Slur.control-points = #'((1 . 0) (4 . 4) (12 . 4) (15.5 . 0)) bis-( gis'8. bis,16-) \tieNeutral |				%169
+  dis4-2-( cis-3-) ~ cis8 \once \override Slur.control-points = #'((1 . 0.25) (5 . 4.5) (12 . 4.5) (16 . 0.25)) cis-4-( gis'8. cis,16-) |
+  e4-2-( dis-3-) ~ dis8 \once \override Slur.control-points = #'((1 . 0.75) (5 . 5) (12 . 5) (15.5 . 0.75)) dis-4-( gis8. dis16-) |
   \moveFingering #'(0 . -1) e-3 gis e gis e gis e gis e gis e gis e gis e gis |
   fis-2 gis fis gis fis gis fis gis fis gis fis gis fis gis fis gis |			%173
   \moveFingering #'(0 . -1) e-3 gis e gis e gis e gis e gis e gis e gis e gis |
@@ -831,7 +831,7 @@ bottom =  \relative c {
   s1 |
   R |
   <fis'' bis, gis> |
-  <fisis,, fisis,-\tweak #'extra-offset #'(0 . -4)-5> |									%189
+  <fisis,, fisis,-\tweak extra-offset #'(0 . -4)-5> |									%189
   <gis gis,-"4-5"> |
   \stemDown cis,16_3 cis'_1 gis_2 cis_1 \stemNeutral cis,_5 cis' gis cis cis, cis' gis cis cis, cis' gis cis |
   cis, dis' gis, dis' cis, dis' gis, dis' cis, dis' gis, dis' cis, dis' gis, dis' |
@@ -843,7 +843,7 @@ bottom =  \relative c {
   \slurDown
   <cis gis cis,> e-5-(-[ gis cis-] e gis,-5 cis e \clef treble gis cis,-5 e gis cis e,-5 gis cis-) |	%197
 
-  \override Fingering #'avoid-slur = #'none
+  \override Fingering.avoid-slur = #'none
 
   \moveFingering #'(0 . 3) e_1-( cis gis e \moveFingering #'(0 . 2) cis'_1 gis e cis \clef bass gis'-1 e cis gis e'-1 cis gis e-) |
   \slurDown cis'-1-( gis e cis \moveFingering #'(0 . 3) gis'_1 e cis gis \stemDown \moveFingering #'(-1.3 . -2) e'-1 cis gis e \moveFingering #'(-1.4 . -3) cis'-1 gis e gis-) \slurNeutral |
@@ -853,7 +853,7 @@ bottom =  \relative c {
 
 bottomsecondary =  \relative c {
 
-  \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
 
   s1*163
 
@@ -976,41 +976,41 @@ lineBreaks =
 
 sustain =
 {
-  \override Staff.SustainPedalLineSpanner #'staff-padding = #5
+  \override Staff.SustainPedalLineSpanner.staff-padding = #5
 
-  s1 | s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp |
-  s1 | s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp |
-  s1 | s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp |
-  s2. s8-\sustainDown \pedalShift #'(2 . 0) s-\sustainUp | s2. s8-\sustainDown \pedalShift #'(1 . 0) s-\sustainUp |
+  s1 | s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff |
+  s1 | s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff |
+  s1 | s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff |
+  s2. s8-\sustainOn \pedalShift #'(2 . 0) s-\sustainOff | s2. s8-\sustainOn \pedalShift #'(1 . 0) s-\sustainOff |
   s1 | s | s | s | s | s | s |
 
-  s2. s8-\sustainDown \pedalShift #'(4 . 0) s-\sustainUp | s1 |
-  s2. s8-\sustainDown \pedalShift #'(4 . 0) s-\sustainUp | s1 | % bar 19
+  s2. s8-\sustainOn \pedalShift #'(4 . 0) s-\sustainOff | s1 |
+  s2. s8-\sustainOn \pedalShift #'(4 . 0) s-\sustainOff | s1 | % bar 19
   s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s
 
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | s1 |
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | s2. s8-\sustainDown \pedalShift #'(4 . 0) s-\sustainUp |
-  s2. s8-\sustainDown \pedalShift #'(2.6 . -1) s-\sustainUp | % bar 71
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | s1 |
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | s2. s8-\sustainOn \pedalShift #'(4 . 0) s-\sustainOff |
+  s2. s8-\sustainOn \pedalShift #'(2.6 . -1) s-\sustainOff | % bar 71
   s1 s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | s1 |
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | s1 |
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | s2. s8-\sustainDown \pedalShift #'(4 . 0) s-\sustainUp |
-  s2. s8-\sustainDown \pedalShift #'(4 . 0) s-\sustainUp | % bar 110
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | s1 |
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | s1 |
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | s2. s8-\sustainOn \pedalShift #'(4 . 0) s-\sustainOff |
+  s2. s8-\sustainOn \pedalShift #'(4 . 0) s-\sustainOff | % bar 110
   s1*12
   s1*15
   s1*16
   s1*5
 
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp | % bar 159
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff | % bar 159
   s1 |
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp |
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff |
   s1 |
-  s2. s8-\sustainDown \pedalShift #'(3 . 0) s-\sustainUp |
+  s2. s8-\sustainOn \pedalShift #'(3 . 0) s-\sustainOff |
 
-  s1\sustainDown
-  s4 \pedalShift #'(5.9 . 0) s2.\sustainUp |
-  s1\sustainDown |
-  s4 \pedalShift #'(8 . 0) s2.\sustainUp |
+  s1\sustainOn
+  s4 \pedalShift #'(5.9 . 0) s2.\sustainOff |
+  s1\sustainOn |
+  s4 \pedalShift #'(8 . 0) s2.\sustainOff |
   s1*8
   s1*10
   s1*16
@@ -1025,7 +1025,7 @@ sustain =
     %annotate-spacing = ##t
     head-separation = 0.5\mm
     top-margin = 4\mm
-    page-top-space = 6.8\mm
+    obsolete-page-top-space = 6.8\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
     bottom-margin = 8\mm
     first-page-number = 8
     print-first-page-number = ##t
