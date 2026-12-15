@@ -1,4 +1,4 @@
-\version "2.6.0"
+\version "2.26.0"
 
 % Updated to LilyPond 2.6 syntax by Chris Sawer, January 2006
 
@@ -23,7 +23,7 @@
 
   lastupdated = "2006-01-02"
   footer = "Mutopia-2006/01/02-27"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 adagio =  \relative c'' {
@@ -35,7 +35,7 @@ adagio =  \relative c'' {
   r4_\markup { \italic "espressivo" }
   es,( f des' c as8 bes ces4 bes8 as |
   g4)
-  \once \override TextScript #'padding = #2.5
+  \once \override TextScript.padding = #2.5
   es4\pp^"sons bouchés"(  f des' c as8 bes ces4 bes8 as |
   % in the original, sons bouchés is accompanied by a bracket.
   g4) r4 r2 |
@@ -126,51 +126,51 @@ themeAndVarations =  \relative c' {
   R2. * 11
   \mark \default
 
-  \times 2/3 {
+  \tuplet 3/2 {
     g8(\p c) es  es( d) c
-    \override TupletBracket #'transparent = ##t
+    \override TupletBracket.transparent = ##t
     c( bes) as  as( g) c,
   } es4
   r8 c |
-  \times 2/3 { d\( ( f) es\)  d\( ( f) g\)  as\( ( d) c\) }
+  \tuplet 3/2 { d\( ( f) es\)  d\( ( f) g\)  as\( ( d) c\) }
   b4( g) r
 
-  \times 2/3  { es8( c es) }  g2
-  \times 2/3 { as8( f as) } c2
-  \times 2/3 { es8( c es)   d( b d) c( a c) }
+  \tuplet 3/2  { es8( c es) }  g2
+  \tuplet 3/2 { as8( f as) } c2
+  \tuplet 3/2 { es8( c es)   d( b d) c( a c) }
   g2 r4
-  \times 2/3 {
+  \tuplet 3/2 {
     g8\f( c es)
     \acciaccatura { f16 } es8 d( c)
     \acciaccatura { d16 } c8 bes( as)
     \acciaccatura { bes16 } as8 g( es)
   } c4. c8 |
 
-  \times 2/3 { f,8( as c  f as c  es d c)  }
+  \tuplet 3/2 { f,8( as c  f as c  es d c)  }
   b4( g) r
-  \times 2/3 {
+  \tuplet 3/2 {
     g8( e c g c e g c bes)
     a( d c  b a b
   }  c4)
-  \times 2/3 { c8( es d) } c4 b
+  \tuplet 3/2 { c8( es d) } c4 b
   c2 r4 |
-  \times 2/3 { bes8\p( c d }  es) es4 es8
-  \times 2/3 { es8( d c }  d2) |
-  \times 2/3 { g,8 ( as bes } c8) c4 c8
-  \times 2/3 { c8( f, c' }  bes2)
-  \times 2/3 {
+  \tuplet 3/2 { bes8\p( c d }  es) es4 es8
+  \tuplet 3/2 { es8( d c }  d2) |
+  \tuplet 3/2 { g,8 ( as bes } c8) c4 c8
+  \tuplet 3/2 { c8( f, c' }  bes2)
+  \tuplet 3/2 {
     bes8( g es   bes g as  bes c d
     es8 f g as bes c d es bes)
   }
   des2.-> (
-  \times 2/3 { c8) b[->( c]) } c2
-  \times 2/3 { r8 b[->( c]) } c2
-  \times 2/3 { es8( c es)  d( b d)  c( a c)}
+  \tuplet 3/2 { c8) b[->( c]) } c2
+  \tuplet 3/2 { r8 b[->( c]) } c2
+  \tuplet 3/2 { es8( c es)  d( b d)  c( a c)}
   g2.
   R2. \bar "||"
   \mark \default
   R2.*10
-  \override TupletBracket #'transparent = ##f
+  \override TupletBracket.transparent = ##f
 
   \relative c' {
     c16\f( es) g c es8-> d16 c bes( c) bes as
@@ -244,32 +244,32 @@ finale =  \relative c'' {
   \slurNeutral
   g'1-^( g,4) r r2
 
-  r4 \times 2/3 {
+  r4 \tuplet 3/2 {
     c,8\f( e g)  c( d) c  b( c) b |
-    \override TupletBracket #'transparent = ##t
+    \override TupletBracket.transparent = ##t
     a( b) a g( a) g f( g) f e( f) e |
     d( fis) a c( b) a
   }  d2
-  \times 2/3 { g,8( b) d f( e) d } g2
-  r4 \times 2/3 {
+  \tuplet 3/2 { g,8( b) d f( e) d } g2
+  r4 \tuplet 3/2 {
     e,8 g c  e( f) e d( e) d |
     c( d) c b( c) b a( b) a g( a) g |
     fis( a) c d( fis) a
   } c2
-  \times 2/3 {
+  \tuplet 3/2 {
     f,,8 ( g) b d( f) g
   } b2
   \mark \default
-  \times 2/3 {
+  \tuplet 3/2 {
     g,8 ( c) c  c( b) b b( d) d d( c) c |
     c( e) e e( d) d d( f) f f( e) e
   } |
-  e4 \times 2/3 {
+  e4 \tuplet 3/2 {
     e8( d) c e( d) c e( d) c
     e( \<  d) c e( d) c e( d) c e( d)  c\!
   }
   e4 r r2 |
-  \once \override TextScript #'padding = #4.0
+  \once \override TextScript.padding = #4.0
   r2_\ff_"Tutta forza" g,4. e8 c'4 r c4. g8
   e'4 r e4. c8
   g'1-^ ~
@@ -287,13 +287,13 @@ finale =  \relative c'' {
   {
     \set Score.midiInstrument = "french horn"
     \set Score.skipBars = ##t
-    \set Score.markFormatter = #format-mark-numbers
-    \set tupletSpannerDuration = #(ly:make-moment 1 4)
+    \set Score.rehearsalMarkFormatter = #format-mark-numbers
+    \tupletSpan 4
 
-    \override Score.MetronomeMark #'transparent = ##t
-    \override Staff.TimeSignature #'style = #'()
-    \override TextScript #'padding = #1.0
-    \override DynamicLineSpanner #'padding = #1.0
+    \override Score.MetronomeMark.transparent = ##t
+    \override Staff.TimeSignature.style = #'numbered
+    \override TextScript.padding = #1.0
+    \override DynamicLineSpanner.padding = #1.0
 
     \themeAndVarations
     \bar "||"
