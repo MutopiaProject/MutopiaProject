@@ -216,7 +216,7 @@ note with the tie symbole)"
 
 #(if (and (defined? 'cPCheckForTies)
           (not cPCheckForTies))
-     (define (check-for-ties pattern) pattern))
+     (set! check-for-ties (lambda (pattern) pattern)))
 
 #(define (change-pitch pattern newnotes)
    "The scheme function of \\changePitch, `pattern and `newnotes as music."
