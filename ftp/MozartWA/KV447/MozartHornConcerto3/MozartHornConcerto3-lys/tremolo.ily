@@ -1,3 +1,4 @@
+\version "2.26.0"
 % tremolo functions
 #(define (tremolo-repeat-count dur music)
    (let* ((elements (ly:music-property music 'elements))
@@ -25,13 +26,13 @@
        music))
 
 %dur is 8, 16, 32, etc.
-tremolos = #(define-music-function (parser location dur mus) (integer? ly:music?)
+tremolos = #(define-music-function (dur mus) (integer? ly:music?)
               (music-map (lambda (x) (tremoloize dur x)) mus))
 
 #(define (unfold-tremolos mus)
    (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
-       (unfold-repeats mus)
+       (unfold-repeats '() mus)
        mus))
 
-unfoldTremolos = #(define-music-function (parser location mus) (ly:music?)
+unfoldTremolos = #(define-music-function (mus) (ly:music?)
                     (music-map unfold-tremolos mus))
