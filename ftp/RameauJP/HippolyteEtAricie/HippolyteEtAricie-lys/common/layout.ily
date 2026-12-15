@@ -156,7 +156,7 @@
   copyright = \markup \copyright
   longcopyright = \markup \center-align {
     \line { \copyright \hspace #-1 . }
-    \line { Licensed under the Creative Commons Attribution 3.0 License }
+    \line { Licensed under the Creative Commons Attribution 4.0 International License }
   }
 
   tagline = \markup {
@@ -181,10 +181,10 @@
         to distribute, modify and perform.
       }
       \teeny \line {
-        Licensed under the Creative Commons Attributio 3.0 License,
+        Licensed under the Creative Commons Attribution 4.0 International License,
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/3.0"
-        http://creativecommons.org/licenses/by/3.0
+        \with-url #"http://creativecommons.org/licenses/by/4.0"
+        http://creativecommons.org/licenses/by/4.0
       }
     }
   }

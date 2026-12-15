@@ -20,7 +20,7 @@
       \fill-line {
         \fontsize #2 \override #'(baseline-skip . 3) {
           \column { "©2009 Martin Straeten"  "martin.straeten@gmx.de" \vspace #4 }
-          { "Creative Commons Attribution-ShareAlike 3.0" }
+          { "Creative Commons Attribution-ShareAlike 4.0" }
         }
       }
     }

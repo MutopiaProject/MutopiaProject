@@ -27,7 +27,7 @@
     {
       \center-align
       {
-        \fill-line {  "" "Creative Commons Attribution-ShareAlike 2.5 License" "" "Typeset by Chris Sawer and Stewart Holmes" "" }
+        \fill-line {  "" "Creative Commons Attribution-ShareAlike 4.0 International License" "" "Typeset by Chris Sawer and Stewart Holmes" "" }
         \fill-line { "" "Music from The Mutopia Project (www.mutopiaproject.org)" "" "Engraving by GNU LilyPond (www.lilypond.org)" "" }
 
       }
