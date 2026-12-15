@@ -2167,7 +2167,7 @@ dynMidiPiano = {
 \score {
   <<
     \new ChoirStaff
-    \relative <<
+    \relative do' <<
       \new Voice = "sopranohaut" << \notePartSopranoH \dynPartSoprano >>
       \new Lyrics \lyricsto "sopranohaut" \poemeSopranoH
       \new Voice = "sopranobas" << \notePartSopranoB >>
