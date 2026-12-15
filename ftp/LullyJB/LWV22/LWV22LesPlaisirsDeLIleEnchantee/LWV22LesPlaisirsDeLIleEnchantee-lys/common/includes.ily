@@ -108,13 +108,12 @@
 
 #(define-public (include-score parser name)
    (collect-music-for-book
-    parser
     (make-music 'Music
                 'page-marker #t
                 'page-label (string->symbol name)))
    (parameterize ((*piece* name))
      (ly:parser-parse-string
-      (ly:parser-clone parser)
+      (ly:parser-clone)
       (format #f "\\include \"~a\""
               (include-pathname "score")))))
 
@@ -140,13 +139,12 @@
                                     score-filename
                                     from-templates)
    (collect-music-for-book
-    parser
     (make-music 'Music
                 'page-marker #t
                 'page-label (string->symbol name)))
    (parameterize ((*piece* name))
      (ly:parser-parse-string
-      (ly:parser-clone parser)
+      (ly:parser-clone)
       (format #f "\\include \"~a\""
               (if from-templates
                   (string-append "templates/" score-filename ".ily")
@@ -231,7 +229,7 @@ The keyword arguments give default values to be used when non-specified in `piec
        (music . ,music))))
 
 setPart =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (define (add-piece! pieces-htable piece-spec forced instrument . defaults)
      (let ((piece-name (car piece-spec)))
        (if (or forced (not (hashq-ref pieces-htable piece-name #f)))
@@ -273,37 +271,37 @@ setPart =
 %%%
 
 global =
-#(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
-          (global-music (ly:parser-lookup parser global-symbol)))
+#(define-music-function () ()
+   (let* ((global-symbol (string->symbol (format #f "global~a~a" (*opus*) (*piece*))))
+          (global-music (ly:parser-lookup global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
            (set! global-music #{ \notemode { \staffStart \include $global-file } #})
-           (ly:parser-define! parser global-symbol global-music)))
+           (ly:parser-define! global-symbol global-music)))
      (ly:music-deep-copy global-music)))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (*composer* name)
    (make-music 'Music 'void #t))
 
 setCategory =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)$" name)))
      (if match
          (begin ;; composer/category
@@ -314,7 +312,7 @@ setCategory =
    (make-music 'Music 'void #t))
 
 setOpus =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)/(.*)$" name)))
      (if match
          (begin ;; composet/category/opus
@@ -331,7 +329,7 @@ setOpus =
    (make-music 'Music 'void #t))
 
 includeScore =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (if (*part*)
        ;; a part score
        (let ((piece (hashq-ref (*part-specs*)
@@ -350,10 +348,10 @@ includeScore =
                         (*figures* (assoc-ref piece 'figures))
                         (*clef* (or (assoc-ref piece 'clef) (*clef*) "treble"))
                         (*score-extra-music* (assoc-ref piece 'music)))
-           (include-part-score parser
+           (include-part-score (*parser*)
                                name
                                (assoc-ref piece 'score)
                                (assoc-ref piece 'from-templates))))
        ;; conductor score
-       (include-score parser name))
+       (include-score (*parser*) name))
    (make-music 'Music 'void #t))
