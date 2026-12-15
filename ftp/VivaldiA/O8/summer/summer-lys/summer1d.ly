@@ -166,8 +166,6 @@ VioloncelloSummerOne =  {
     c c' c, c c c |
     cis cis'? cis, cis cis cis |	% top c not marked sharp
     \stemUp d d' d, d d d \stemNeutral |
-    #(override-auto-beam-setting '(end 1 32 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8) 2 8)
     g,32 g' f ees	d ees d c 	bes c bes a |  % 170
     g g' f ees	d ees d c 	bes c bes a |
     g g' f ees	d ees d c 	bes c bes a |
