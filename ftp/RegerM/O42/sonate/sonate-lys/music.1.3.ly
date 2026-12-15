@@ -2,20 +2,20 @@
 % #1, 3rd movement.
 % Carl M. Bolstad, 10/7/2007
 
-\relative {
+\relative c' {
   \time 3/4
   \key d \minor
   \set Staff.midiInstrument = "violin"
 
   <<
     {
-      \once \override TextScript #'padding = #-2
+      \once \override TextScript.padding = #-2
       <f'='' d'>4-.^\markup { \hspace #-6 { \column { { \bold { \line { Prestissimo assai. } } } arco } } }
       r <e a>-.^\markup { arco }
     }
     \\
     {
-      r4\ff <d,=' a'>-._\markup { \center-align { pizz. } } r
+      r4\ff <d,=' a'>-._\markup { \center-column { pizz. } } r
     }
   >>
 
@@ -24,13 +24,13 @@
     {
       <f'='' d'>-.
       r
-      \once \override TextScript #'extra-offset = #'(-4 . -4)
+      \once \override TextScript.extra-offset = #'(-4 . -4)
       <a f'>8(^\markup { arco } <g e'>)
     }
     \\
     {
       r4
-      <a,=' d,>4-._\markup { \center-align { pizz. } }
+      <a,=' d,>4-._\markup { \center-column { pizz. } }
       r
     }
   >>
@@ -40,13 +40,13 @@
     {
       <f' d'>4-.
       r
-      \once \override TextScript #'extra-offset = #'(-4 . -4)
+      \once \override TextScript.extra-offset = #'(-4 . -4)
       <e c'>8(^\markup { arco } <g bf>) |
     }
     \\
     {
       r4
-      <a, d,>-._\markup { \center-align { pizz. } }
+      <a, d,>-._\markup { \center-column { pizz. } }
       r4 |
     }
   >>
@@ -59,11 +59,11 @@
     \\
     {
       r4
-      <a, d,>-._\markup { \center-align { pizz. } }
+      <a, d,>-._\markup { \center-column { pizz. } }
     }
   >>
 
-  \once \override TextScript #'extra-offset = #'(0 . -1)
+  \once \override TextScript.extra-offset = #'(0 . -1)
   a,=8( ^\markup { arco } \p \< cs)
 
   % measure 5 **********************************************************************************
@@ -75,22 +75,22 @@
   % measure 7 **********************************************************************************
   <<
     {
-      \once \override Staff.Hairpin #'extra-offset = #'(0 . 1)
+      \once \override Staff.Hairpin.extra-offset = #'(0 . 1)
       <g bf,>4-.^\< r <d a>-.^\markup { arco } |
       <g bf,>-.\! r <bf d,>8(^\markup { arco } <a c,>) |
-      \set hairpinToBarline = ##f
+      \override Hairpin.to-barline = ##f
       <g bf,>4-. r
-      \once \override TextScript #'extra-offset = #'(-1.5 . 0)
+      \once \override TextScript.extra-offset = #'(-1.5 . 0)
       <f a,>8(^\markup { arco } <ef c>)^\> |
       <d bf>4-.\! r
-      \set hairpinToBarline = ##t
+      \override Hairpin.to-barline = ##t
     }
     \\
     {
-      r4\ff <d,=' g,>-._\markup { \center-align { pizz. } } r |
-      r4 <d=' g,>-._\markup { \center-align { pizz. } } r |
-      r4 <d=' g,>-._\markup { \center-align { pizz. } } r |
-      r4 <d=' g,>-._\markup { \center-align { pizz. } }
+      r4\ff <d,=' g,>-._\markup { \center-column { pizz. } } r |
+      r4 <d=' g,>-._\markup { \center-column { pizz. } } r |
+      r4 <d=' g,>-._\markup { \center-column { pizz. } } r |
+      r4 <d=' g,>-._\markup { \center-column { pizz. } }
     }
   >>
 
@@ -103,8 +103,8 @@
   <d f>( cs d) <e cs>-. <fs d>-. <a fs>-. |
   <bf g>( cs d) ef-. <e g,>-. <fs a,>-. \! |
   g,,,=8.( \ff g'16_0 <d bf'' bf'>4-.) r |
-  r r <c g' bf e>-. \p ^\markup { \center-align { pizz. } } |
-  <f a f'>-. r r \bar ":|:" |
+  r r <c g' bf e>-. \p ^\markup { \center-column { pizz. } } |
+  <f a f'>-. r r \bar ":..:" |
 
   % measure 18 **********************************************************************************
   d4->( \ff ^\markup { arco } <a' f' d'>) a,-.->
@@ -144,9 +144,9 @@
   d,->( bf' g') a,-. c,-. a'-. |
   g'( g, bf,->) g'-. d'-. g,-. \! |
   a,->( \ff f' gs,->) f'-. \< d'-. b'-. \! |
-  \once \override TextScript #'extra-offset = #'(-3 . -2.25)
+  \once \override TextScript.extra-offset = #'(-3 . -2.25)
   d(_\markup { \italic { sempre } } e f) \ff a,,='( bf) a,( |
-  a') cs,( d4-.) r_\markup { \italic Fine. } \bar ":|:"
+  a') cs,( d4-.) r_\markup { \italic Fine. } \bar ":..:"
 
 %%%%%%%%%%%%% Different Section (Bb major) %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -161,7 +161,7 @@
     }
     \\
     {
-      \once \override TextScript #'extra-offset = #'(0.7 . 0.8)
+      \once \override TextScript.extra-offset = #'(0.7 . 0.8)
       bf,=2_\markup { \italic \tiny espress. } \p \< r4
       bf2 \! r4
       bf2\> r4 \!
@@ -184,8 +184,8 @@
     }
   >>
 
-  \set hairpinToBarline = ##f
-  <c a'>2( \> <bf e>4) | <a f'>2-- \! r4 \bar ":|:"
+  \override Hairpin.to-barline = ##f
+  <c a'>2( \> <bf e>4) | <a f'>2-- \! r4 \bar ":..:"
 
   % measure 57 **********************************************************************************
   <<
@@ -202,7 +202,7 @@
       d,='2 r4
       d2 r4
       d2 \> r4
-      \set hairpinToBarline = ##f
+      \override Hairpin.to-barline = ##f
       s2. \<
       d2 \! r4
       d2 \f r4
@@ -227,7 +227,7 @@
       bf=2 \p \< r4 \!
       bf2 r4
       bf2\> r4 \!
-      \set hairpinToBarline = ##f
+      \override Hairpin.to-barline = ##f
       s2. \<
       bf=2 r4 | bf2 \! r4 | a2 r4 \> | bf2 r4 \! |
     }
@@ -247,7 +247,7 @@
 
   % measure 73 **********************************************************************************
   <f d'>2( <ef c'>4) \>
-  \once \override TextScript #'extra-offset = #'(0 . -1)
+  \once \override TextScript.extra-offset = #'(0 . -1)
   <bf d bf'>2-- \! _\markup { \italic { D.C. al Fine. } } r4
-  \bar ":|" \key f \major
+  \bar ":|." \key f \major
 }
