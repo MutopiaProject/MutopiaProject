@@ -3,7 +3,7 @@
 % by Carl Bolstad on 7/14/2004.
 % updated from lilypond version 2.2.5 to version 2.4.1 on 1/29/2005.
 
-\version "2.7.40"
+\version "2.26.0"
 
 %*************************************
 TopVoice =  \relative b' {
@@ -139,5 +139,10 @@ BottomVoice =  \relative d' {
   >>
   \layout { }
   \header { piece = "1. Praeludium" }
-  \midi { \tempo 8 = 80 }
+
+  \midi {
+    \tempo 8 = 80
+  }
+
+
 }

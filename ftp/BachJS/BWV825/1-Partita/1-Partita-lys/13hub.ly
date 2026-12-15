@@ -1,4 +1,4 @@
-\version "2.8.4"
+\version "2.26.0"
 % The third movement of the first Partita of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 9/25/2004.
 
@@ -56,7 +56,7 @@ TopVoice =  \relative b' {
   f=' a e f c f a c e, |
   f a e f c f a c es, |
   d bes' g e4. f8 |
-  <a, c f>2 \bar ":|:" s4*2/3 f'8*2/3 |
+  <a, c f>2 \bar ":..:" s4*2/3 f'8*2/3 |
   f a e f c f a c g |
 
   %************************************
@@ -112,7 +112,7 @@ TopVoice =  \relative b' {
   f bes es, f d f bes d a |
   bes d a bes f bes d f aes, |
   g es' c a4. \prall bes8 |
-  <d, f bes>2 \bar ":|"
+  <d, f bes>2 \bar ":|."
 }
 
 %************************************
@@ -264,5 +264,10 @@ BottomVoice =  \relative c' {
   >>
   \layout { }
   \header { piece = "3. Corrente" }
-  \midi { \tempo 4 = 107 }
+
+  \midi {
+    \tempo 4 = 107
+  }
+
+
 }
