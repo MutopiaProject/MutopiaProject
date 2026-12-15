@@ -1,40 +1,41 @@
-\version "2.8.0"
+\version "2.26.0"
 
 %set to 19.5 - at 20, page breaking goes weird with letter
 #(set-global-staff-size 19.5)
 #(set-default-paper-size "letter")
 
-moveFingering = #(define-music-function (parser location shift) (pair?)
+moveFingering = #(define-music-function (shift) (pair?)
                    #{
-                     \once \override Fingering #'extra-offset = $shift
+                     \once \override Fingering.extra-offset = $shift
                    #})
 
-moveStringNumber = #(define-music-function (parser location shift) (pair?)
+moveStringNumber = #(define-music-function (shift) (pair?)
                       #{
-                        \once \override StringNumber #'extra-offset = $shift
+                        \once \override StringNumber.extra-offset = $shift
                       #})
 
-barre = #(define-music-function (parser location padding text shorten) (number? string? pair?)
+barre = #(define-music-function (padding text shorten) (number? string? pair?)
            #{
-             %\once \override TextSpanner #'enclose-bounds = #1
-             \once \override TextSpanner #'dash-fraction = #'()
-             \once \override TextSpanner #'font-shape = #'upright
-             \once \override TextSpanner #'edge-height = #'(0 . 1)
-             \once \override TextSpanner #'padding = #$padding
-             \once \override TextSpanner #'edge-text = #`( ,$text . "")
-             \once \override TextSpanner #'shorten-pair = $shorten
+             %\once \override TextSpanner.enclose-bounds = #1
+             \once \override TextSpanner.dash-fraction = #'()
+             \once \override TextSpanner.font-shape = #'upright
+             \once \override TextSpanner.bound-details.right.text = \markup { \draw-line #'(0 . 1) }
+
+             \once \override TextSpanner.padding = #padding
+             \once \override TextSpanner.edge-text = #`( ,text . "")
+             \once \override TextSpanner.shorten-pair = $shorten
            #})
 
-rightAlignMark = #(define-music-function (parser location text padding) (string? number?)
+rightAlignMark = #(define-music-function (text padding) (string? number?)
                     #{
-                      \once \override Score.RehearsalMark #'padding = #$padding
-                      \once \override Score.RehearsalMark #'self-alignment-X = #right
-                      \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
+                      \once \override Score.RehearsalMark.padding = #padding
+                      \once \override Score.RehearsalMark.self-alignment-X = #right
+                      \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
                       \mark \markup { \fontsize #-2 $text }
                     #})
-padMarkup = #(define-music-function (parser location padding) (number?)
+padMarkup = #(define-music-function (padding) (number?)
                #{
-                 \once \override TextScript #'padding = #$padding
+                 \once \override TextScript.padding = #padding
                #})
 
 \header
@@ -52,8 +53,8 @@ padMarkup = #(define-music-function (parser location padding) (number?)
   title = "Recuerdos de la Alhambra"
   composer =  "Francisco Tárrega (1852-1909)"
 
-  copyright = \markup { \teeny \center-align { "Copyright © 2009" "Licensed under the Creative Commons Attribution-ShareAlike 3.0 License" "http://creativecommons.org/licenses/by-sa/3.0." } }
-  tagline = \markup { \teeny \center-align { "Typeset by Stewart Holmes" "Music from The Mutopia Project (www.mutopiaproject.org)" "Engraving by Lilypond (www.lilypond.org)" } }
+  copyright = \markup { \teeny \center-column { "Copyright © 2009" "Licensed under the Creative Commons Attribution-ShareAlike 3.0 License" "http://creativecommons.org/licenses/by-sa/3.0." } }
+  tagline = \markup { \teeny \center-column { "Typeset by Stewart Holmes" "Music from The Mutopia Project (www.mutopiaproject.org)" "Engraving by Lilypond (www.lilypond.org)" } }
   footer = "Mutopia-2009/05/09-810"
   mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
 
@@ -67,7 +68,7 @@ top = \relative c
   a32
 
   \set stringNumberOrientations = #'(down)
-  \override Voice.TupletBracket #'bracket-visibility = ##f
+  \override Voice.TupletBracket.bracket-visibility = ##f
   \set fingeringOrientations = #'(down)
 
   \moveFingering #'(0 . 3) <e''-4\2> e e \moveStringNumber #'(0 . -3) <e,> e' e e c e e e e, e' e e b \moveFingering #'(0 . 2.2) <d-2> d d e, d' d d |
@@ -81,22 +82,22 @@ top = \relative c
   f, \moveFingering #'(0 . 4.9) <c''-1> c c c, c' c c a c c c c, c' c c g \moveFingering #'(0 . 4.9) <b-1> b b c, b' b b |
   f, \moveFingering #'(0 . 4.4) <a'-3> a a c, a' a a f a a a c, a' a a d,, \moveFingering #'(0 . 4.9) <b''-3> b b f b b b | % bar 10
 
-  e,,, \moveFingering #'(0 . 4.3) <a''-2> a a b, a'  \times 2/3 { \slurDown \slurDashed a ( \moveFingering #'(0 . 5.9) <b-4> a) } e32 \moveFingering #'(0 . 4.0) <gis-2> gis gis b, gis' gis gis e gis gis gis b, gis' gis gis |
+  e,,, \moveFingering #'(0 . 4.3) <a''-2> a a b, a'  \tuplet 3/2 { \slurDown \slurDashed a ( \moveFingering #'(0 . 5.9) <b-4> a) } e32 \moveFingering #'(0 . 4.0) <gis-2> gis gis b, gis' gis gis e gis gis gis b, gis' gis gis |
   e,, gis'' gis gis d gis gis gis e gis gis gis d gis gis gis e gis gis gis d gis gis gis |
 
   %end of page 1
 
-  \override Beam #'positions = #'(7.5 . 7.5) % tweak - collision with flat symbol
-  a,, \moveFingering #'(0 . 4.4) <bes''-3> bes bes cis, bes' bes bes e, bes' bes bes cis, bes' bes bes \revert Beam #'positions e, \moveFingering #'(0 . 4.3) <a-1> a a cis, a' a a |
+  \override Beam.positions = #'(7.5 . 7.5) % tweak - collision with flat symbol
+  a,, \moveFingering #'(0 . 4.4) <bes''-3> bes bes cis, bes' bes bes e, bes' bes bes cis, bes' bes bes \revert Beam.positions e, \moveFingering #'(0 . 4.3) <a-1> a a cis, a' a a |
   cis,, \moveFingering #'(0 . 4.1) <g''-2> g g a, g' g g e g g g a, g' g g f \moveFingering #'(0 . 4.0) <a-1> a a a, a' a a |
-  d,, \moveFingering #'(0 . 3.9) <g'-1> g g e g \times 2/3 { g ( \moveFingering #'(0 . 5.5) <a-4> g) } d32 \moveFingering #'(0 . 3.3) <f-1> f f a, f' f f d f f f a, f' f f | % bar 15
+  d,, \moveFingering #'(0 . 3.9) <g'-1> g g e g \tuplet 3/2 { g ( \moveFingering #'(0 . 5.5) <a-4> g) } d32 \moveFingering #'(0 . 3.3) <f-1> f f a, f' f f d f f f a, f' f f | % bar 15
   d, f' f f a, f' f f d f f f a, f' f f d f f f a, f' f f |
   d, \moveFingering #'(0 . 3) <e'-4> e e a, e' e e b e e e a, e' e e b \moveFingering #'(0 . 2.2) <d-2> d d a d d d |
   f,, \moveFingering #'(0 . 2.0) <c''-1> c c dis, c' c c a c c c dis, c' c c a \moveFingering #'(0 . 2.1) <d-4> d d dis, d' d d |
-  e,, \moveFingering #'(0 . 1.9) <c''-1> c c e, c' \times 2/3 { c ( \moveFingering #'(0 . 5.5) <d-4> c) } gis32 \moveStringNumber #'(0 . -2) \moveFingering #'(0 . 1.15) <b-0\2> b b e, b' b b gis b b b e, b' b b |
+  e,, \moveFingering #'(0 . 1.9) <c''-1> c c e, c' \tuplet 3/2 { c ( \moveFingering #'(0 . 5.5) <d-4> c) } gis32 \moveStringNumber #'(0 . -2) \moveFingering #'(0 . 1.15) <b-0\2> b b e, b' b b gis b b b e, b' b b |
   e,, b'' b b e, b' b b gis b b b e, b' b b gis b b b e, b' b b | % bar 20
 
-  \bar ":|"
+  \bar ":|."
   \key a \major
 
   \repeat volta 2
@@ -110,7 +111,7 @@ top = \relative c
 
     %end of page 2
 
-    a,, fis'' fis fis d fis \times 2/3 { fis ( \moveFingering #'(0 . 5.8) <gis-4> fis) } cis32 e e e e, e' e e cis e e e e, e' e e |
+    a,, fis'' fis fis d fis \tuplet 3/2 { fis ( \moveFingering #'(0 . 5.8) <gis-4> fis) } cis32 e e e e, e' e e cis e e e e, e' e e |
     a,, e'' e e e, e' e e cis e e e e, e' e e cis e e e e, e' e e |
     fis,, \moveFingering #'(0 . 4.1) <a''-4> a a fis, a' a a a, a' a a cis, a' a a a, a' a a fis, a' a a |
     gis,, \moveFingering #'(0 . 4.0) <gis''-1> gis gis gis, gis' gis gis bis, gis' gis gis dis gis gis gis bis, dis dis dis gis, dis' dis dis | % bar 30
@@ -119,7 +120,7 @@ top = \relative c
     cis, e' e e gis, e' e e cis e e e gis, e' e e cis e e e gis, e' e e |
     b, \moveFingering #'(0 . 2.7) <d'-4> d d f, d' d d f, d' d d d, d' d d e, d' d d f, d' d d |
     e,, \moveFingering #'(0 . 2.2) <cis''-2> cis cis e, cis' cis cis e, cis' cis cis e, cis' cis cis e,, \moveFingering #'(0 . 1.7) <b''-0> b b d, b' b b |
-    a, b' b b e, b' \times 2/3 { b ( \moveFingering #'(0 . 6.0) <cis-2> b) } e,32 \moveFingering #'(0 . 0.9) <a-1> a a e a a a fis a a a gis a a a | % bar 35
+    a, b' b b e, b' \tuplet 3/2 { b ( \moveFingering #'(0 . 6.0) <cis-2> b) } e,32 \moveFingering #'(0 . 0.9) <a-1> a a e a a a fis a a a gis a a a | % bar 35
   }
   \alternative
   {
@@ -163,12 +164,12 @@ top = \relative c
   \moveStringNumber #'(0 . 2)
 
   <e'-4\1 a,-2\2>2. |
-  <a,,-1 e-\tweak #'extra-offset #'(0 . 0.2) -1>2. % bar 57
+  <a,,-1 e-\tweak extra-offset #'(0 . 0.2) -1>2. % bar 57
 }
 
 pedal = \relative c
 {
-  \override Fingering #'extra-offset = #'(-2 . 1.6)
+  \override Fingering.extra-offset = #'(-2 . 1.6)
 
   \set stringNumberOrientations = #'(down)
   \set fingeringOrientations = #'(down)
@@ -185,7 +186,7 @@ pedal = \relative c
   d | <f,-1> | \break
   e | e | \break %18
 
-  \bar ":|"
+  \bar ":|."
   \key a \major
 
   \repeat volta 2
@@ -200,12 +201,12 @@ pedal = \relative c
     <b-1> | e, | \break %32
     a
 
-    \once \override Score.RehearsalMark #'padding = #6
-    \once \override Score.RehearsalMark #'self-alignment-X = #right
-    \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-    \once \override Score.RehearsalMark #'extra-offset = #'(1.05 . 2)
+    \once \override Score.RehearsalMark.padding = #6
+    \once \override Score.RehearsalMark.self-alignment-X = #right
+    \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+    \once \override Score.RehearsalMark.extra-offset = #'(1.05 . 2)
 
-    \mark \markup { \musicglyph #"scripts.coda" } |
+    \mark \markup { \musicglyph "scripts.coda" } |
   }
   \alternative
   {
@@ -214,19 +215,19 @@ pedal = \relative c
     }
     {
       a
-      \once \override Score.RehearsalMark #'padding = #2
-      \once \override Score.RehearsalMark #'self-alignment-X = #right
-      \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-      \once \override Score.RehearsalMark #'direction = #-1
-      \once \override Score.RehearsalMark #'extra-offset = #'(0.95 . -2)
+      \once \override Score.RehearsalMark.padding = #2
+      \once \override Score.RehearsalMark.self-alignment-X = #right
+      \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+      \once \override Score.RehearsalMark.direction = #-1
+      \once \override Score.RehearsalMark.extra-offset = #'(0.95 . -2)
 
-      \mark \markup { \fontsize #-2 "D.C. al" \hspace #1 \raise #0.75 { \musicglyph #"scripts.coda" } }
+      \mark \markup { \fontsize #-2 "D.C. al" \hspace #1 \raise #0.75 { \musicglyph "scripts.coda" } }
     }
   }
   \bar "||"
 
-  \once \override TextScript #'extra-offset = #'(-1.45 . 2)
-  \padMarkup #6 a2.^\markup { \fontsize #2 \musicglyph #"scripts.coda" } | %nasty hack used here - Lilypond can't add 2 rehearsal marks to 1 barline
+  \once \override TextScript.extra-offset = #'(-1.45 . 2)
+  \padMarkup #6 a2.^\markup { \fontsize #2 \musicglyph "scripts.coda" } | %nasty hack used here - Lilypond can't add 2 rehearsal marks to 1 barline
 
   a2. | a | \pageBreak
   a | a | \break
@@ -242,15 +243,15 @@ pedal = \relative c
   \set stringNumberOrientations = #'(down)
   \set fingeringOrientations = #'(left)
 
-  \revert Fingering #'extra-offset
+  \revert Fingering.extra-offset
   \moveStringNumber #'(0 . -2)
 
-  <cis'-3\4 a,-0\5> | <cis,-\tweak #'extra-offset #'(0 . -0.12) -3 a-\tweak #'extra-offset #'(0 . -0.4) -4>2. \bar "|."
+  <cis'-3\4 a,-0\5> | <cis,-\tweak extra-offset #'(0 . -0.12) -3 a-\tweak extra-offset #'(0 . -0.4) -4>2. \bar "|."
 }
 
 bottom = \relative c
 {
-  \override Fingering #'font-shape = #'italic
+  \override Fingering.font-shape = #'italic
 
   \set stringNumberOrientations = #'(down)
   \set fingeringOrientations = #'(left)
@@ -281,7 +282,7 @@ bottom = \relative c
   s8 \moveFingering #'(0 . 0.1) <e-2> \moveFingering #'(1.3 . 1.6) <gis-1> \moveFingering #'(0 . 0.1) <e-2> gis e |
   s8 e gis e gis e | % bar 20
 
-  \bar ":|"
+  \bar ":|."
   \key a \major
 
   \repeat volta 2
@@ -342,7 +343,7 @@ bottom = \relative c
 
 dynamics =
 {
-  \override DynamicLineSpanner #'padding = #4.3
+  \override DynamicLineSpanner.padding = #4.3
 
   \padMarkup #3
   s8^\markup { \bold "Andante" } \> s s s s s32 s s s\! |
@@ -351,13 +352,13 @@ dynamics =
   s8\< s s s s s32 s s s\! |
   s2.*49
 
-  \once \override TextScript #'padding = #3
+  \once \override TextScript.padding = #3
   s2._\markup { \italic "Rit." }
 }
 
 fingering =
 {
-  \override TextScript #'padding = #2.6
+  \override TextScript.padding = #2.6
   s32 s^\markup { \hspace #0.08 \italic \small "a" } s^\markup { \hspace #-0.08 \italic \small "m" } s^\markup { \hspace #0.2 \italic \small "i" }
   s s^\markup { \hspace #0.09 \italic \small "cont. sim" }
 }
@@ -401,7 +402,7 @@ barring =
   s2\startTextSpan s8 s16 s32 s\stopTextSpan | % bar 18
   s2. | s | % bar 20, end of 1st section
 
-  \override Staff.VoltaBracket #'padding = #2.2
+  \override Staff.VoltaBracket.padding = #2.2
 
   \repeat volta 2
   {
@@ -457,8 +458,8 @@ thescore = \score
       \time 3/4
       \key c \major
 
-      \override Staff.NoteCollision  #'merge-differently-headed = ##t
-      \override Staff.NoteCollision  #'merge-differently-dotted = ##t
+      \override Staff.NoteCollision.merge-differently-headed = ##t
+      \override Staff.NoteCollision.merge-differently-dotted = ##t
 
       <<
         \context Voice = "1" { \voiceOne \top }
@@ -495,9 +496,11 @@ thescore = \score
       ragged-last = ##f
     }
 
-    \midi
-    {
+
+    \midi {
       \tempo 4 = 74
     }
+
+
   }
 }
