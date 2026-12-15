@@ -13,7 +13,7 @@
       et symphonies de Mr Couperin,
       copie de l'atelier Philidor, Ca 1705.
     }
-    \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF39579545.htm" \typewriter "http://gallica.bnf.fr"
+    \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF39579545.htm" \typewriter "http://gallica.bnf.fr"
   }
 }
 
