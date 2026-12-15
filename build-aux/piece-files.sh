@@ -15,7 +15,7 @@ series_of() {
 # LilyPond files under a path, without hidden and backup files, in the
 # same order in every locale
 sources_under() {
-  find "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
+  find -L "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
 }
 
 # First version that a file declares

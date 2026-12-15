@@ -9,6 +9,7 @@ not need it to contribute: any installation of LilyPond is enough.
 
 @menu
 * Shell::                       LilyPond and the other programs of the flake.
+* Piece command::               Engraving and upgrading single pieces.
 * Formatting::                  What @command{nix fmt} does.
 * Checks::                      What @command{nix flake check} tests.
 * Manual::                      How to build this manual.
@@ -27,6 +28,47 @@ the official LilyPond binaries bundle.  DejaVu draws the characters that
 TeX Gyre lacks, such as Cyrillic and music signs in text, and the IPA
 fonts draw Japanese text.  LilyPond in the shell ignores the fonts of
 the host, so a score engraves the same on every machine.
+
+@node Piece command
+@section Piece command
+
+The shell provides @command{piece}, which @samp{nix run .#piece --} also
+runs.  It writes PDF and MIDI files to @file{engraved/}, or to the
+directory that @option{--output} names, of the scores that the archive
+engraves (@pxref{Pieces}), with the composers of the catalog.  A path
+names a piece, a file of one, or a directory such as a composer or an
+opus.
+
+@example
+piece engrave ftp/BachJS/BWV776/bach-invention-05
+piece build ftp/BachJS/BWV776/bach-invention-05
+piece upgrade ftp/BurgmullerJFF/O100
+@end example
+
+@samp{piece engrave} runs the LilyPond of the shell directly, which is
+faster.  @samp{piece build} engraves each piece with @samp{nix build} in
+the Nix sandbox, as CI does, and so gives the most accurate result.  Nix
+sees only the files that Git tracks.  The same build is available
+without @command{piece}, with the output linked at @file{result}.  A
+directory name that contains a dot is quoted.
+
+@example
+nix build .#ftp.BachJS.BWV776.bach-invention-05
+nix build '.#ftp.BachJS."Nun_komm.28"'
+@end example
+
+@samp{piece upgrade} converts every file of each piece to the release of
+LilyPond in the flake with @command{convert-ly}, formats it as @samp{nix
+fmt} does, and then engraves the piece.  The diff and the PDFs need
+review before a commit, as @command{convert-ly} cannot convert every
+construct and a converted piece can engrave differently.
+
+For each pull request, CI builds every changed piece that declares the
+same stable series as the LilyPond in the flake with @samp{piece build},
+and fails if LilyPond fails.  A changed piece that declares an older
+version is reported and skipped, so that a correction to an old piece
+does not require its upgrade.  CI keeps the PDFs of each run as the
+@samp{engraved} artifact.
 
 @node Formatting
 @section Formatting
@@ -64,10 +106,10 @@ as @file{.gitattributes} sets.
 
 @samp{nix flake check} fails if a file is not formatted or if ShellCheck
 finds a problem in a shell script.  It also engraves a short score to
-check that LilyPond finds its fonts, tests @command{lint-commits},
-builds and checks this manual, and builds five pieces and the website
-around them.  CI runs it on GNU/Linux and macOS for each pull request
-and each push to master.
+check that LilyPond finds its fonts, tests @command{lint-commits} and
+@command{piece}, builds and checks this manual, and builds five pieces
+and the website around them.  CI runs it on GNU/Linux and macOS for each
+pull request and each push to master.
 
 CI also runs @command{lint-commits} on the commits of each pull request,
 as described in @ref{Commit messages}.
