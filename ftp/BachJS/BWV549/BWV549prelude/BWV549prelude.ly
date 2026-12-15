@@ -278,7 +278,7 @@ basse =    \relative do {
 
 os = {\once \override Script #'extra-offset = #'( 0 . 1 )}
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 pieds =    \relative do {
   \global
@@ -300,7 +300,7 @@ pieds =    \relative do {
   |%7
   do mib lab, fa'   re fa si, sol'   mib sol do, la'   re, si' mib, do'
   |%8
-  fa,_\a lab^\a re,_\a fa^\a   mib_\a sol^\a do,_\a mib^\a  \stemDown  fa,_\a [lab'^\a sol32^\q lab^\a
+  fa,_\a lab^\a re,_\a fa^\a   mib_\a sol^\a do,_\a mib^\a  \stemDown  fa,_\a [lab'^\a sol32^\qq lab^\a
   \once \override TextScript #'Y-offset = #-5
   fa16_\markup{ \musicglyph #"scripts.dpedaltoe"  \raise #4 {  \hspace #0.5 \huge\sharp } \translate #(cons -1 1.5)  \musicglyph #"scripts.dpedaltoe" }
   ]
@@ -318,17 +318,17 @@ pieds =    \relative do {
   |%13
   re1
   |%14
-  re,2~re16 re'^\q mib!^\a re^\q   do_\a sib^\a la^\q sol_\q
+  re,2~re16 re'^\qq mib!^\a re^\qq   do_\a sib^\a la^\qq sol_\qq
   |%15
   fad1_\a
   |%16
-  sol_\q ~
+  sol_\qq ~
   |%17
   sol~
   |%18
   sol^\a
   |%19
-  mi2_\a fa_\q ~
+  mi2_\a fa_\qq ~
   |%20
   fa mib!_\a ~
   |%21
