@@ -41,7 +41,6 @@ Bass = { \transpose ees d { \key ees \major ees4 bes, ees c bes, ees2. ees4 aes 
   >>
   \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 115 4 ) } }
   \layout {
-    between-system-space = 1\mm
     \context {
       \Score
       % defaults
