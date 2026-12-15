@@ -14,8 +14,6 @@ pianoRightPartIII = \relative c' {
 
   % 1st Voice
 
-  \pageBreak
-
   \voiceOne
   | <<
     {
