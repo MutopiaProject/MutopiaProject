@@ -1,11 +1,11 @@
-\version "2.10.0"
+\version "2.26.0"
 
 \include "functions.ly"
 
 viola = \new Voice {
   \set Staff.midiInstrument = "viola"
-  \set Score.markFormatter = #format-mark-box-barnumbers
-  \override MultiMeasureRest #'expand-limit = 1
+  \set Score.rehearsalMarkFormatter = #format-mark-box-barnumbers
+  \override MultiMeasureRest.expand-limit = 1
 
   \clef alto
   \key g \major
@@ -35,9 +35,9 @@ viola = \new Voice {
       c,4 c8 c a4 a8 a
       g\sf g g g g\p g g g %% sforzando
       g\sf g g g g\p g g g
-      g g' g g \cresc g g a a
+      g g' g g g\cresc g a a
       g g fis fis g g e e
-      \endcresc \repeat tremolo 8 <a d,>16\f \repeat tremolo 8 <a e> %% forte
+      <>\! \repeat tremolo 8 <a d,>16\f \repeat tremolo 8 <a e> %% forte
       \repeat tremolo 8 <a d,> \repeat tremolo 8 <a e>
       fis8 g a g fis g a fis
       b a g a b a gis b
@@ -126,9 +126,9 @@ viola = \new Voice {
     c,4 c8 c a4 a8 a
     g\sf g g g g\p g g g %% sforzando
     g\sf g g g g\p g g g
-    g g' g g \cresc g g a a
+    g g' g g g\cresc g a a
     g g fis fis g g e e
-    \endcresc \repeat tremolo 8 <a d,>16\f \repeat tremolo 8 <a e> %% forte
+    <>\! \repeat tremolo 8 <a d,>16\f \repeat tremolo 8 <a e> %% forte
     \repeat tremolo 8 <a d,> \repeat tremolo 8 <a e>
     \repeat tremolo 4 <a d,> \repeat tremolo 4 <a e> \repeat tremolo 4 <a d,> \repeat tremolo 4 <a e>
     <a d,>8 d,, d d d4 r

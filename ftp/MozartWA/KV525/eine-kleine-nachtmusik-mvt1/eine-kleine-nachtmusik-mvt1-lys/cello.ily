@@ -1,11 +1,11 @@
-\version "2.10.0"
+\version "2.26.0"
 
 \include "functions.ly"
 
 cello = \new Voice {
   \set Staff.midiInstrument = "cello"
-  \set Score.markFormatter = #format-mark-box-barnumbers
-  \override MultiMeasureRest #'expand-limit = 1
+  \set Score.rehearsalMarkFormatter = #format-mark-box-barnumbers
+  \override MultiMeasureRest.expand-limit = 1
 
   \clef bass
   \key g \major
@@ -35,9 +35,9 @@ cello = \new Voice {
       c4 c d d
       g8\sf g g g g\p g g g %% sforzando
       g\sf g g g g\p g g g
-      g g g g \cresc g g g g
+      g g g g g\cresc g g g
       g g fis fis g g e e
-      \endcresc d1\f
+      d1\!\f
       d
       d8 e fis e d e fis d
       g a b a g a b gis
@@ -125,9 +125,9 @@ cello = \new Voice {
     c4 c d d
     g8\sf g g g g\p g g g %% sforzando
     g\sf g g g g\p g g g
-    g g g g \cresc g g g g
+    g g g g g\cresc g g g
     g g fis fis g g e e
-    \endcresc d1\f
+    d1\!\f
     d
     d8 d d d d d d d
     d d d d d4 r

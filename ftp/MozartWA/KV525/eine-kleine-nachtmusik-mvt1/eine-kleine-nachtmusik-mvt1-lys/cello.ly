@@ -1,4 +1,4 @@
-\version "2.10.0"
+\version "2.26.0"
 
 \include "cello.ily"
 
@@ -15,7 +15,7 @@
     \layout {}
   }
   \paper {
-    #(layout-set-staff-size (* 6 mm))
+    #(layout-set-absolute-staff-size (* 6 mm))
     ragged-bottom = ##f
     ragged-last-bottom = ##f
   }
