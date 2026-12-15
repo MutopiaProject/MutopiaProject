@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -15,7 +15,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 616"
   footer = "Mutopia-2007/11/04-1089"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -23,8 +23,8 @@
 global = {
   \key a \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
@@ -38,12 +38,12 @@ global = {
 halsup        = { \stemUp \tieUp }
 halsdown      = { \stemDown \tieDown }
 halsneutral   = { \stemNeutral \tieNeutral }
-mmrestdown    = { \once \override MultiMeasureRest #'staff-position = #-2 }
-mmrestdownn   = { \once \override MultiMeasureRest #'staff-position = #-4 }
-mmrestup      = { \once \override MultiMeasureRest #'staff-position = #4 }
-mmrestupp     = { \once \override MultiMeasureRest #'staff-position = #6 }
-shifttiedown  = { \once \override Tie #'extra-offset = #'( 0 . -0.5 ) }
-shifttieup    = { \once \override Tie #'extra-offset = #'( 0 . 0.5 ) }
+mmrestdown    = { \once \override MultiMeasureRest.staff-position = #-2 }
+mmrestdownn   = { \once \override MultiMeasureRest.staff-position = #-4 }
+mmrestup      = { \once \override MultiMeasureRest.staff-position = #4 }
+mmrestupp     = { \once \override MultiMeasureRest.staff-position = #6 }
+shifttiedown  = { \once \override Tie.extra-offset = #'( 0 . -0.5 ) }
+shifttieup    = { \once \override Tie.extra-offset = #'( 0 . 0.5 ) }
 staffup       = { \change Staff = "right" \halsdown }
 staffdown     = { \change Staff = "left" \halsup }
 
@@ -66,9 +66,9 @@ sopran = {
     \shifttieup a4~ a16 b32 c d16 e32 f g,4 g
     a2\fermata g
     f4 d8.\prallprall c!32 d c4 f
-    e8 d e4 \override Tie #'extra-offset = #'( 0 . 1.2 ) d2~
+    e8 d e4 \override Tie.extra-offset = #'( 0 . 1.2 ) d2~
     %% Takt 15 ==================================================
-    d2~ d4~ d16 \tempo 4=22 d32 cis \tempo 4=8 \override Script #'padding = #0.5 d8_\fermata \bar "|."
+    d2~ d4~ d16 \tempo 4=22 d32 cis \tempo 4=8 \override Script.padding = #0.5 d8_\fermata \bar "|."
   }
 }
 
@@ -94,7 +94,7 @@ alt = {
     cis8 \staffup d~ d16 cis32 h cis8 d16 c32 b c16 \staffdown b32 a b16 a32 g a16 g32 fis
     %% Takt 15 ==================================================
     <<
-      \new Voice { \stemUp f'4\rest b, \override Stem #'details #'beamed-lengths = #'( 4.5 ) a8. a32 g a4 }
+      \new Voice { \stemUp f'4\rest b, \override Stem.details.beamed-lengths = #'( 4.5 ) a8. a32 g a4 }
       \new Voice { \stemUp \tieDown \shiftOn g2~ g16[ fis32 e \shifttiedown fis8~] fis4 }
     >>
   }
@@ -182,10 +182,10 @@ pedal = {
   \layout{
     indent = 1\cm
     \context {
-      \PianoStaff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 4)
+      \PianoStaff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 4)
     }
     \context {
-      \Staff      \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+      \Staff      \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
     }
   }
 }
@@ -216,9 +216,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 48 4)
-    }
+    \tempo 4 = 48
   }
 }
