@@ -1,4 +1,4 @@
-\version "2.10.23"
+\version "2.26.0"
 
 \header {
   title = "Fantasia et Fuga"
@@ -17,7 +17,7 @@
   title = "Fantasia et Fuga in g"
   composer = "Johann Sebastian Bach, BWV 542"
   footer = "Mutopia-2007/05/20-984"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -25,53 +25,53 @@
 \paper {
   left-margin = 0.7 \cm
   right-margin = 0.7 \cm
-  page-top-space = 0 \cm
-  before-title-space = 0 \cm
-  after-title-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
+  obsolete-before-title-space = 0 \cm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
+  obsolete-after-title-space = 0 \cm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
 
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
-diffdot           = { \override Staff.NoteCollision #'merge-differently-dotted = ##t }
-forceshift        = { \once \override NoteColumn #'force-hshift = #1 }
+diffdot           = { \override Staff.NoteCollision.merge-differently-dotted = ##t }
+forceshift        = { \once \override NoteColumn.force-hshift = #1 }
 halsdown          = { \stemDown \tieDown \slurDown }
 halsneutral       = { \stemNeutral \tieNeutral \slurNeutral }
 halsup            = { \stemUp \tieUp \slurUp}
-mmrestdow         = { \once \override MultiMeasureRest #'extra-offset = #'(0 . -1) }
-mmrestdown        = { \once \override MultiMeasureRest #'staff-position = #-2 }
-mmrestdownn       = { \once \override MultiMeasureRest #'staff-position = #-4 }
-mmrestdownnn      = { \once \override MultiMeasureRest #'staff-position = #-6 }
-mmrestdownnnn     = { \once \override MultiMeasureRest #'staff-position = #-8 }
-mmrestup          = { \once \override MultiMeasureRest #'staff-position = #4 }
-mmrestupp         = { \once \override MultiMeasureRest #'staff-position = #6 }
-mmrestuppp        = { \once \override MultiMeasureRest #'staff-position = #8 }
+mmrestdow         = { \once \override MultiMeasureRest.extra-offset = #'(0 . -1) }
+mmrestdown        = { \once \override MultiMeasureRest.staff-position = #-2 }
+mmrestdownn       = { \once \override MultiMeasureRest.staff-position = #-4 }
+mmrestdownnn      = { \once \override MultiMeasureRest.staff-position = #-6 }
+mmrestdownnnn     = { \once \override MultiMeasureRest.staff-position = #-8 }
+mmrestup          = { \once \override MultiMeasureRest.staff-position = #4 }
+mmrestupp         = { \once \override MultiMeasureRest.staff-position = #6 }
+mmrestuppp        = { \once \override MultiMeasureRest.staff-position = #8 }
 staffdown         = { \change Staff = "left" \halsup }
 staffup           = { \change Staff = "right" \halsdown }
-shifttiedown      = { \once \override Tie #'extra-offset = #'( 0 . -0.5 ) }
-shifttieup        = { \once \override Tie #'extra-offset = #'( 0 . 0.5 ) }
-shifttieupp       = { \once \override Tie #'extra-offset = #'( 0 . 1 ) }
-shifttieuppp      = { \once \override Tie #'extra-offset = #'( 0 . 1.5 ) }
-shifttieupppp     = { \once \override Tie #'extra-offset = #'( 0 . 2 ) }
+shifttiedown      = { \once \override Tie.extra-offset = #'( 0 . -0.5 ) }
+shifttieup        = { \once \override Tie.extra-offset = #'( 0 . 0.5 ) }
+shifttieupp       = { \once \override Tie.extra-offset = #'( 0 . 1 ) }
+shifttieuppp      = { \once \override Tie.extra-offset = #'( 0 . 1.5 ) }
+shifttieupppp     = { \once \override Tie.extra-offset = #'( 0 . 2 ) }
 oben              = { \staffup \halsup }
 unten             = { \staffdown \halsdown }
 
 global = {
   \key g \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override DynamicText #'transparent = ##t
-  \override TupletNumber #'transparent = ##t
-  \override TupletBracket #'transparent = ##t
+  \accidentalStyle default
+  \override DynamicText.transparent = ##t
+  \override TupletNumber.transparent = ##t
+  \override TupletBracket.transparent = ##t
 }
 
 sopranForte = {
   \new Voice \relative g'' {
     \global
-    \once \override Script #'extra-offset = #'(0 . 0.7) % Mordent etwas h�her
-    g8~[\mordent g32 b a g] fis[ g fis g g16.\prallprall \times 2/3 { fis64 g a] }
-    es8~[ es32 f es d] c[ d c d d16.\prallprall \times 2/3 { c64 d es] }
+    \once \override Script.extra-offset = #'(0 . 0.7) % Mordent etwas h�her
+    g8~[\mordent g32 b a g] fis[ g fis g g16.\prallprall \tuplet 3/2 { fis64 g a] }
+    es8~[ es32 f es d] c[ d c d d16.\prallprall \tuplet 3/2 { c64 d es] }
     h8[ g32 h a! g] d'[ c h f' es d as' g] f8[ es32 d c h!] c[ g c d es c d es]
     g,8[ fis32 a c es] d[ c c'16~ c32 b! a g] fis[ g a c, d es a, b] c[ fis,! g a c, es d c] \break
     b32 \unten g[ fis g a b] \oben c d es c \unten g[ a h c] \oben d es
@@ -91,7 +91,7 @@ sopranForte = {
     %% Takt 15 ==================================================
     e8[ d] d32\rest h[ ais h h16.\prallprall ais64 h ] d32[ h ais h h16.\prallprall ais64 h ] \shifttieupp as'4~
     as8[ g]~ g32[ f es d es g h,16] c32[ d c h c es g,16] as32[ b as g as c es16]
-    c'8\rest es, \shifttieuppp d4~ d~  \override Stem #'details #'beamed-lengths = #'( 4.5 ) d8 c~ \revert Stem #'details #'beamed-lengths
+    c'8\rest es, \shifttieuppp d4~ d~  \override Stem.details.beamed-lengths = #'( 4.5 ) d8 c~ \revert Stem.details.beamed-lengths
     c4~c16[ c' b32 a b c] fis,16[ es!8 d16] cis[ b' a32 g a b]
     es,16 d8 c!16 b8 f'32\rest b, a g cis8[ d] e[ g,~]
     %% Takt 20 ==================================================
@@ -112,9 +112,9 @@ sopranForte = {
     es2 des
     %% Takt 35 ==================================================
     fes4 fes8\rest fes dis4 \shifttieup e~ \break
-    \shifttieup e4~ \override Stem #'details #'beamed-lengths = #'( 3.9 ) e8 dis~ dis~ e~ e[ dis] \revert Stem #'details #'beamed-lengths
-    e4 fis~ \override Stem #'details #'beamed-lengths = #'( 4.3 ) fis8 e16 dis \revert Stem #'details #'beamed-lengths e4~
-    \override Stem #'details #'beamed-lengths = #'( 3.9 ) e8 d! \revert Stem #'details #'beamed-lengths fis4~ fis8 e16 fis gis4~
+    \shifttieup e4~ \override Stem.details.beamed-lengths = #'( 3.9 ) e8 dis~ dis~ e~ e[ dis] \revert Stem.details.beamed-lengths
+    e4 fis~ \override Stem.details.beamed-lengths = #'( 4.3 ) fis8 e16 dis \revert Stem.details.beamed-lengths e4~
+    \override Stem.details.beamed-lengths = #'( 3.9 ) e8 d! \revert Stem.details.beamed-lengths fis4~ fis8 e16 fis gis4~
     gis16 g! f! as g f es! d \shifttieup es2~ \break
     %% Takt 40 ==================================================
     es4 d~ d16 c b d c b a g
@@ -123,11 +123,11 @@ sopranForte = {
     d16[ c!32 h c8~] c32[ b a16 b32 a g16~] g32[ fis! e! fis g c a16] g8 fis16. g32
     g4 d'32\rest e,![ dis e e16.\prallprall dis64 e ] b'!32[ e, dis e e16.\prallprall dis64 e ] des'4~
     %% Takt 45 ==================================================
-    \override Stem #'details #'beamed-lengths = #'( 4.4 ) des8 c~ \revert Stem #'details #'beamed-lengths
+    \override Stem.details.beamed-lengths = #'( 4.4 ) des8 c~ \revert Stem.details.beamed-lengths
     c32[ b as! g as c e,16] f32[ g f e f as c,16] des32[ es des c des f as16] \break
     f'8\rest as, \shifttieupppp g4~ g32[ f' es d es g h,16] c4~
     c32[ b! c d c es fis,16] g32[ b a g a c b a] b[ g a b c d e fis] \shifttieup g4~
-    \shifttieup g4~ g8 g\rest g4\rest g8\rest \once \override Stem #'length = #'7.5 fis!
+    \shifttieup g4~ g8 g\rest g4\rest g8\rest \once \override Stem.length = #'7.5 fis!
     g1
   }
 }
@@ -201,7 +201,7 @@ altForte = {
     %% Takt 35 ==================================================
     \shiftOn des4 b8\rest \halsup des a!4 ais
     h!4 a! g c!
-    h!4 c~ \override Stem #'details #'beamed-lengths = #'( 4.0 ) c8 h \revert Stem #'details #'beamed-lengths ais4~
+    h!4 c~ \override Stem.details.beamed-lengths = #'( 4.0 ) c8 h \revert Stem.details.beamed-lengths ais4~
     ais8 h! h\rest c! \tieDown h!4~ \halsdown h8 d~
     d2~ d16 c h d c b a! g
     %% Takt 40 ==================================================
@@ -278,7 +278,7 @@ altZweiForte = {
     g!4 e8\rest g fis4 e8 fis
     g4~ g8 fis \staffdown e4 \staffup fis
     g4 <<
-      \new Voice { \halsup \shiftOnn a~ \override Stem #'details #'beamed-lengths = #'( 4.0 ) a8[ e] \revert Stem #'details #'beamed-lengths }
+      \new Voice { \halsup \shiftOnn a~ \override Stem.details.beamed-lengths = #'( 4.0 ) a8[ e] \revert Stem.details.beamed-lengths }
       \new Voice { \halsdown fis4 s4 }
     >> g4~
     g8 fis fis\rest a! gis4 s4
@@ -604,6 +604,7 @@ pedalPiano = {
       \Score
       % **** Turns off bar numbering
       \remove "Dynamic_engraver"
+      \remove "Dynamic_align_engraver"
     }
     indent = 0.6\cm
   }
@@ -680,10 +681,7 @@ pedalPiano = {
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 36 4)
-    }
+    \tempo 4 = 36
   }
 }
 
@@ -691,9 +689,9 @@ pedalPiano = {
 globalFuga = {
   \key g \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \override TupletBracket  #'bracket-visibility = #'if-no-beam
+  \accidentalStyle default
+  \tupletSpan 8
+  \override TupletBracket.bracket-visibility = #'if-no-beam
 }
 
 sopranFuga = {
@@ -719,7 +717,7 @@ sopranFuga = {
     %% Takt 15 ==================================================
     f!8 g a b a4~ a16 g f e!
     d4 r8 e f4~ f16 f g a
-    b16 a g f  e8.^\markup{ \hspace #1 \bracket { \musicglyph #"scripts.prall" } } d16 d4 a'4\rest
+    b16 a g f  e8.^\markup{ \hspace #1 \bracket { \musicglyph "scripts.prall" } } d16 d4 a'4\rest
     \mmrestup R1
     \mmrestup R1
     %% Takt 20 ==================================================
@@ -791,7 +789,7 @@ sopranFuga = {
     %% Takt 75 ==================================================
     es16 f d es c es d c h c a! h g f' es d
     c16 g d' g, es' g, f' g, g' g, a' g, h'8 g
-    g1~ ^\markup{ \hspace #1 \bracket { \musicglyph #"scripts.trill" } }
+    g1~ ^\markup{ \hspace #1 \bracket { \musicglyph "scripts.trill" } }
     g16 es f g as4~ as16 d, es f g4~
     g16 b as g f es d es d8 f b, d
     %% Takt 80 ==================================================
@@ -972,7 +970,7 @@ altFuga = {
     %% Takt 100 =================================================
     \mmrestdownnn R1
     \mmrestdownnnn R1
-    \once \override MultiMeasureRest #'staff-position = #-8 \once \override MultiMeasureRest #'extra-offset = #'(-1 . 0) R1
+    \once \override MultiMeasureRest.staff-position = #-8 \once \override MultiMeasureRest.extra-offset = #'(-1 . 0) R1
     r4 r8 d, \staffdown b16 c a b g8 \staffup g'
     fis16 g e fis d8 g16 d es8 c \staffdown f,! \staffup f'!
     %% Takt 105 =================================================
@@ -1311,9 +1309,6 @@ left = {
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 4)
-    }
+    \tempo 4 = 80
   }
 }
