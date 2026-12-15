@@ -1,14 +1,13 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 pianoRightPartII = \relative g' {
   \key g \minor
   \time 3/4
   \noTupletBracket
 
-  \override Score.RehearsalMark
-  #'break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
 
   \set Score.currentBarNumber = #50
 
@@ -186,9 +185,9 @@ pianoRightPartII = \relative g' {
     | g4 r r
   }
 
-  \mark \markup { \musicglyph #"scripts.ufermata" }
+  \mark \markup { \musicglyph "scripts.ufermata" }
 
-  \bar ":|"
+  \bar ":|."
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -363,7 +362,7 @@ pianoLeftPartII = \relative g {
     r r
   }
 
-  \bar ":|"
+  \bar ":|."
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

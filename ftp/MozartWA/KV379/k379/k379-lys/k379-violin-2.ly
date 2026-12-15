@@ -1,6 +1,6 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 violinPartII = \relative b' {
   \key g \minor
@@ -15,9 +15,9 @@ violinPartII = \relative b' {
     | R2.-\fermata
     | g4-\mf^\markup {
       \hspace #0.15
-      \center-align {
+      \center-column {
         { \italic "a tempo" }
-        { \musicglyph #"scripts.turn" }
+        { \musicglyph "scripts.turn" }
         { \fontsize #-3.0 \sharp }
       }
     }
@@ -58,11 +58,11 @@ violinPartII = \relative b' {
     | es2( d4)
     | c bes(-- a)--
     | bes'(-\> f)-\! r
-    | \once \override DynamicText #'transparent = ##t % For MIDI output
+    | \once \override DynamicText.transparent = ##t % For MIDI output
     \raiseScript d8.(-\p-\trill es16)-. f4 r
     | R2.
     | bes4(-\> d,)-\! r
-    | \once \override DynamicText #'transparent = ##t % For MIDI output
+    | \once \override DynamicText.transparent = ##t % For MIDI output
     bes8.(-\p-\trill c16)-. d4 r
 
     % 100
@@ -99,9 +99,9 @@ violinPartII = \relative b' {
     % 130
     | g4-\f^\markup {
       \hspace #0.15
-      \center-align {
+      \center-column {
         { \italic "a tempo" }
-        { \musicglyph #"scripts.turn" }
+        { \musicglyph "scripts.turn" }
         { \fontsize #-3.0 \sharp }
       }
     }
@@ -153,13 +153,13 @@ violinPartII = \relative b' {
     | bes'4( g8. d16)-. bes4
     | es8.[(-\p c16) bes8.(-\( d16) c8.( a16])-\)
     | g'4(-\> d)-\! r
-    | \once \override DynamicText #'transparent = ##t % For MIDI output
+    | \once \override DynamicText.transparent = ##t % For MIDI output
     bes8.(-\p-\trill c16)-. d4 r
 
     % 180
     | R2.
     | g4(-\> bes,)-\! r
-    | \once \override DynamicText #'transparent = ##t % For MIDI output
+    | \once \override DynamicText.transparent = ##t % For MIDI output
     g8.(-\p-\trill a16)-. bes4 r
     | R2.
     | r4 r8 d[(-\p bes g)]
@@ -175,6 +175,6 @@ violinPartII = \relative b' {
     | <g, g'>4 r r
   }
 
-  \mark \markup { \musicglyph #"scripts.ufermata" }
-  \bar ":|"
+  \mark \markup { \musicglyph "scripts.ufermata" }
+  \bar ":|."
 }
