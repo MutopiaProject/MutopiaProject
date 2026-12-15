@@ -17,5 +17,5 @@
     \new Staff << \global \clef "basse" \includeNotes "basse" >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 192 4) } }
+  \midi { \tempo 4 = 192 }
 }

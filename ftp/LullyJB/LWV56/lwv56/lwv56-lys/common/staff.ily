@@ -15,68 +15,60 @@
                                    (string->list (number->string var-idx)))))))))
 
 withLyrics =
-#(define-music-function (parser location music lyrics) (ly:music? ly:music?)
+#(define-music-function (music lyrics) (ly:music? ly:music?)
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name <<
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 newHaraKiriStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (make-music
     'ContextSpeccedMusic
     'create-new #t
     'property-operations '((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #f remove-first)
-                           (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver"))
+                           (push Beam () auto-knee-gap))
     'context-type 'Staff
     'element music))
 
 newTinyHaraKiriStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (make-music
     'ContextSpeccedMusic
     'create-new #t
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #f remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (push StaffSymbol ,(magstep -2) staff-space)
                            (assign fontSize -2))
     'context-type 'Staff
     'element music))
 
 newHaraKiriStaffB =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (make-music
     'ContextSpeccedMusic
     'create-new #t
     'property-operations '((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #t remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Instrument_name_engraver"))
     'context-type 'Staff
     'element music))
 
 newTinyHaraKiriStaffB =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (make-music
     'ContextSpeccedMusic
     'create-new #t
     'property-operations `((push VerticalAxisGroup #t remove-empty)
                            (push VerticalAxisGroup #t remove-first)
                            (push Beam () auto-knee-gap)
-                           (consists "Hara_kiri_engraver")
-                           (remove "Axis_group_engraver")
                            (remove "Instrument_name_engraver")
                            (push StaffSymbol ,(magstep -2) staff-space)
                            (assign fontSize -2))
@@ -84,21 +76,21 @@ newTinyHaraKiriStaffB =
     'element music))
 
 newSmallStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
      fontSize = #-1
-     \override StaffSymbol #'staff-space = #(magstep -1)
+     \override StaffSymbol.staff-space = #(magstep -1)
       } << $music >> #})
 
 newTinyStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff \with {
      fontSize = #-2
-     \override StaffSymbol #'staff-space = #(magstep -2)
+     \override StaffSymbol.staff-space = #(magstep -2)
       } << $music >> #})
 
 dessusHauteContreTailleQuinteBasse =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    #{ \new StaffGroup <<
      \new Staff << \global \clef "dessus" \includeNotes "dessus" >>
      \new Staff << \global \clef "haute-contre" \includeNotes "haute-contre" >>
