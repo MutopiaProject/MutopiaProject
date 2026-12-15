@@ -142,28 +142,6 @@ parenthesizedHairpin = \hairpinBetweenText \markup "(" \markup ")"
 % idem entre crochets
 bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
 
-% Augmenter la longueur des \laisserVibrer
-
-
-#(define factor 2)
-
-#(define (enlarged-extent-laissez-vibrer::print grob)
-   (let* ((stil (laissez-vibrer::print grob))
-          (stil-ext (ly:stencil-extent stil X))
-          (stil-length (interval-length stil-ext))
-          (new-stil-length (* stil-length factor))
-          (scale-factor (/ new-stil-length stil-length))
-          (new-stil (ly:stencil-scale stil scale-factor 1))
-          (new-stil-ext (ly:stencil-extent new-stil X))
-          (x-corr (- (car stil-ext) (car new-stil-ext))))
-     (ly:stencil-translate-axis
-      new-stil
-      x-corr
-      X)))
-
-#(assoc-set! (assoc-ref all-grob-descriptions 'LaissezVibrerTie)
-             'stencil enlarged-extent-laissez-vibrer::print)
-
 
 %%% Guile does not deal with accented letters
 
