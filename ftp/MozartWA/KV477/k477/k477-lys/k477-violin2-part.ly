@@ -2,7 +2,7 @@ violinII = \relative es'
 {
   \key c \minor
   \time 2/2
-  \override Staff.Hairpin #'minimum-length = #5
+  \override Staff.Hairpin.minimum-length = #5
 
   R1*8
   | es1-\p
@@ -24,7 +24,7 @@ violinII = \relative es'
   | ges'1-\p
   | f4 r r ges8.( f16)
   | f4 r r ges8.( f16)
-  | f4 \once \override TextScript #'extra-offset = #'(0 . -1.5)
+  | f4 \once \override TextScript.extra-offset = #'(0 . -1.5)
   f(-\markup { \italic "cresc." } g! as)
   | g-\p es2 d4
   | es2. f8( b)

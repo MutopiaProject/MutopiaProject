@@ -3,7 +3,7 @@ clarinet = \relative es''
   \key d \minor
   \time 2/2
   \transposition bes
-  \override Staff.Hairpin #'minimum-length = #5
+  \override Staff.Hairpin.minimum-length = #5
 
   | R1*4
   | << { c1-\p ~ } { s2-\< s2-\> } >>
