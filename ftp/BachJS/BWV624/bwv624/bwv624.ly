@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "Hilf Gott, dass mir's gelinge"
@@ -18,7 +18,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 624"
   footer = "Mutopia-2007/11/10-1133"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -26,14 +26,14 @@
 global = {
   \key g \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.2 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
@@ -44,9 +44,9 @@ global = {
 halsup        = { \stemUp \tieUp \slurUp }
 halsdown      = { \stemDown \tieDown \slurDown }
 halsneutral   = { \stemNeutral \tieNeutral }
-shifttiedown  = { \once \override Tie #'extra-offset = #'( 0 . -0.4 ) }
-shifttieup    = { \once \override Tie #'extra-offset = #'( 0 . 0.4 ) }
-shifttieupp   = { \once \override Tie #'extra-offset = #'( 0 . 0.9 ) }
+shifttiedown  = { \once \override Tie.extra-offset = #'( 0 . -0.4 ) }
+shifttieup    = { \once \override Tie.extra-offset = #'( 0 . 0.4 ) }
+shifttieupp   = { \once \override Tie.extra-offset = #'( 0 . 0.9 ) }
 staffup       = { \change Staff = "right" \halsdown }
 staffdown     = { \change Staff = "left" \halsup }
 
@@ -100,28 +100,20 @@ alt = {
     r4 d e8 fis g4
     %% Takt 15 ==================================================
     f!4 es! d c~
-    c4. h16 a \once \override Script #'extra-offset = #'(0 . -4.1) h4\fermata
+    c4. h16 a \once \override Script.extra-offset = #'(0 . -4.1) h4\fermata
   }
 }
 
 tenor = {
   \new Voice \relative d' {
     \global
-    #(override-auto-beam-setting '(end * * * *) 1 8)
-    #(override-auto-beam-setting '(end * * * *) 2 8)
-    #(override-auto-beam-setting '(end * * * *) 3 8)
-    #(override-auto-beam-setting '(end * * * *) 4 8)
-    #(override-auto-beam-setting '(end * * * *) 5 8)
-    #(override-auto-beam-setting '(end * * * *) 6 8)
-    #(override-auto-beam-setting '(end * * * *) 7 8)
-    #(override-auto-beam-setting '(end * * * *) 8 8)
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
-    \override TupletBracket #'bracket-visibility = ##f
+    \tupletSpan 8
+    \override TupletBracket.bracket-visibility = ##f
     \tupletUp
-    \partial 4 \times 2/3
+    \partial 4 \tuplet 3/2
     {
       r16 d c b a g
-      \override TupletNumber #'transparent = ##t
+      \override TupletNumber.transparent = ##t
       cis h a d c b a g f e d e     d a' g f e d fis e d g f es
       d b' a g f es d c b es d c    f as g f es d es g f es d c
       b es d c b a! g b c d e fis   g fis g a b c \clef "treble" d c d es! d es~
@@ -146,7 +138,7 @@ tenor = {
       g f es es d c g' f es d es c
     }
     % tenor has 1/8 more than other voices in this last bar
-    \times 1/2 { \tempo 4=30 d16[ g d] h[ c \tempo 4 = 18 d] \tempo 4 = 5 g,8\fermata }
+    \tuplet 2/1 { \tempo 4=30 d16[ g d] h[ c \tempo 4 = 18 d] \tempo 4 = 5 g,8\fermata }
   }
 }
 
@@ -210,10 +202,10 @@ pedal = {
 
   \layout{
     \context {
-      \PianoStaff \override VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
+      \PianoStaff \override VerticalAxisGroup.minimum-Y-extent = #'(-3 . 3)
     }
     \context {
-      \Staff      \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 3.5)
+      \Staff      \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 3.5)
     }
     indent = 1.0\cm
   }
@@ -241,9 +233,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 50 4)
-    }
+    \tempo 4 = 50
   }
 }
