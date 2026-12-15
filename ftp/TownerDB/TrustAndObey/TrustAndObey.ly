@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \header {
   filename="TrustAndObey.ly"
   enteredby = "Peter Chubb"
@@ -21,7 +20,11 @@
   lastupdated = "2005-01-11"
 
   footer = "Mutopia-2005/01/18-96"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \line { "It has been typeset and placed in the public domain by" \concat { \fromproperty #'header:maintainer "." } }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 % $Id: TrustAndObey.ly,v 1.7 2005/01/11 10:03:22 peterc Exp $
