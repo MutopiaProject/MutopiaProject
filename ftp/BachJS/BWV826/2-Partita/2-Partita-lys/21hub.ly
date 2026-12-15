@@ -1,7 +1,7 @@
 % The first movement of the second Partita of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 3/4/2005.
 
-\version "2.8.4"
+\version "2.26.0"
 
 \paper {
   #(set-paper-size "letter")
@@ -58,7 +58,7 @@ MiddleVoice = \relative g' {
 %% Right Hand as a single voice, measure 7 (middle) to the end: %%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-RHtoEnd = \relative {
+RHtoEnd = \relative c' {
   % Let's try this with explicit voices:
   \stemNeutral
   <<
@@ -93,7 +93,7 @@ RHtoEnd = \relative {
 
 %%%% T meas. 22
   bf a g fs~ fs16 g~ g d8 ef16~ ef b8 c16~ c32 bf af g af16 c |
-  fs,32 ef' d c bf'16 a g8(  \once \override Script #'padding = #1.5  % to raise the trill sign.
+  fs,32 ef' d c bf'16 a g8(  \once \override Script.padding = #1.5  % to raise the trill sign.
   fs16.) \prall g32 g4~ g32 f g af g f ef d  |
   f ef d c g'8~ g32 ef f g f ef d c ef d c bf g'8~ g32 d ef f ef d c bf |
 
@@ -103,7 +103,7 @@ RHtoEnd = \relative {
   fs16 ef!8 d16 g d8 c16 a' c,8 bf16~ bf32 d c bf g' bf, a g=' |
 
 %%%% T meas. 28
-  \once \override Script #'extra-offset = #'(0 . 1) % This is to move the fermata up.
+  \once \override Script.extra-offset = #'(0 . 1) % This is to move the fermata up.
   bf'8~ \fermata bf32 a g fs g bf a g fs e d c bf d c e d g fs e d c bf a bf d bf g |
   r16 e'=''32 fs fs32. \prall e64 fs32 g bf,32 a g fs
   <<
@@ -126,7 +126,7 @@ RHtoEnd = \relative {
 %************************************
 %************************************
 % Bass part, left hand:
-BottomVoice = \relative {
+BottomVoice = \relative c' {
   <c g ef c>4_\markup { \huge { Grave Adagio } } r <c, d f af b> r r <b' f d c> <c, ef g c> r |
 
 %%%% B meas. 3
@@ -174,7 +174,7 @@ BottomVoice = \relative {
   c8 c, bf bf' fs d g ef
 
 %%%% B meas. 28
-  \once \override Script #'extra-offset = #'(0 . 1) % This is to move the fermata up.
+  \once \override Script.extra-offset = #'(0 . 1) % This is to move the fermata up.
   <cs e g>4\fermata r
   <<
     { <g' bf d>2 | cs4~ cs8. cs16 d8 c16 bf << { a16 bf c8 } \\ { a4 } >> }
@@ -199,9 +199,6 @@ BottomVoice = \relative {
     \context Staff = "up" {
       \set Staff.midiInstrument = #"harpsichord"
       {
-        % The following makes the beaming group on every quarter note,
-        % instead of on each whole measure or eigth note or something:
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \key ef \major
         \time 4/4
         \context Staff
@@ -215,8 +212,6 @@ BottomVoice = \relative {
     }
     \context Staff = "down" {
       \set Staff.midiInstrument = #"harpsichord"
-      % The following makes the beaming group on every quarter note,
-      % instead of on each whole measure:
       % #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \key ef \major
       \time 4/4
@@ -226,5 +221,10 @@ BottomVoice = \relative {
   >>
   \layout { }
   \header { piece = "1. Sinfonia" }
-  \midi { \tempo 4 = 107 }
+
+  \midi {
+    \tempo 4 = 107
+  }
+
+
 }

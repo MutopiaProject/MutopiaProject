@@ -2,7 +2,7 @@
 % and print them without headers.
 % Engraved by LilyPond, edited by Carl M. Bolstad on 8/7/2006.
 
-\version "2.8.4"
+\version "2.26.0"
 
 
 % Now just pull in the files for the different movements by reference:

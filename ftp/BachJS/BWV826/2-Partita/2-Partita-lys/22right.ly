@@ -1,7 +1,7 @@
 % This is the file for just the notes of the right hand for the 2nd Partita,
 % 2nd movement.
 
-\version "2.8.4"
+\version "2.26.0"
 
 TopVoice = \relative c''' {
   \partial 4 s16 af g f
@@ -88,7 +88,7 @@ TopVoice = \relative c''' {
 
   %% measure 30
   ef g'( af, g) f af'16( g af g fs g) |
-  \once \override Script #'padding = #1 %% This is to raise the trill sign a little
+  \once \override Script.padding = #1 %% This is to raise the trill sign a little
   fs4.~
   \prall fs16 e32 fs g16 d f ef d c b a |
   g8 <g c ef g>\arpeggio
@@ -97,5 +97,5 @@ TopVoice = \relative c''' {
     \\
     { <g c>8 <b f> }
   >>
-  <ef, g c>4 \bar ":|"
+  <ef, g c>4 \bar ":|."
 }

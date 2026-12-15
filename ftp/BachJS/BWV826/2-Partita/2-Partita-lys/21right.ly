@@ -1,7 +1,7 @@
 % This is the file for just the notes of the right hand for the 2nd Partita,
 % starting at the 3/4 in measure 30.
 
-\version "2.7.40"
+\version "2.26.0"
 
 <g d b>8 g16 a b8 c d ef |
 f16 ef d ef f8 g af d, |
