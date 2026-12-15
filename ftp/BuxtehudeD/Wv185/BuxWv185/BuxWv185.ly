@@ -1,25 +1,25 @@
 % -*- mode: LilyPond-mode ; coding: utf-8 -*-
-\version "2.12.3"
+\version "2.26.0"
 \include "italiano.ly"
-fu = \override Fingering #'direction = #UP
-fd = \override Fingering #'direction = #DOWN
+fu = \override Fingering.direction = #UP
+fd = \override Fingering.direction = #DOWN
 
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-offf = {\once \override Fingering #'extra-offset = #'( -1.5 . 3 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+offf = {\once \override Fingering.extra-offset = #'( -1.5 . 3 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
 
 global = {
-  \key sol \minor   %\override Score.Fingering #'color = #white
-  \override Score.Fingering #'font-size = #-3
+  \key sol \minor   %\override Score.Fingering.color = #white
+  \override Score.Fingering.font-size = #-3
 }
 e = {
-  % \once \override TextScript #'color = #white
-  \once \override TextScript #'font-size = #1
-  \override TextScript #'font-name = #"Emmentaler"
+  % \once \override TextScript.color = #white
+  \once \override TextScript.font-size = #1
+  \override TextScript.font-name = #"Emmentaler"
 }
 choral = \relative do'' {
   \global \fd
@@ -93,8 +93,8 @@ ttt = \relative do' {
   |%7 ttt
   r mib \offm fa-2 fa
   |%8 ttt
-  \once \override TextScript #'extra-offset = #'( 4 . 0 ) sol4.^\markup\teeny MD
-  \once \override TextScript #'extra-offset = #'( 0 . 0.5 )
+  \once \override TextScript.extra-offset = #'( 4 . 0 ) sol4.^\markup\teeny MD
+  \once \override TextScript.extra-offset = #'( 0 . 0.5 )
   \e  lab8^"1" re,4 sol4~
   |%9 ttt
   sol fa8-2 \prall mi-3 fa2-2_"-4"~
@@ -117,7 +117,7 @@ ttt = \relative do' {
   |%18 ttt
   re4 si'\rest si2\rest
   |%19 ttt
-  si4\rest sol fa8 sol fa^\markup\teeny MD  \once \override Fingering #'direction = #UP mib-2
+  si4\rest sol fa8 sol fa^\markup\teeny MD  \once \override Fingering.direction = #UP mib-2
   |%20 ttt
   re do-3 re-1 mi-2 \fo <fa-1>4 \ufo si\rest
   |%21 ttt
@@ -143,7 +143,7 @@ bbb = \relative do' {
   |%4 bbb
   re-1-5 sol2-3 fad4-5
   |%5 bbb
-  \once \override Fingering #'extra-offset = #'( 0.3 . 1.5 )
+  \once \override Fingering.extra-offset = #'( 0.3 . 1.5 )
   sol2_"4--5"_"2--3" ~sol8 la16-2-4 sib-1-"3-4"  do8.-2-3 sib16-4
   |%6 bbb
   la8-5 sib4-1-4 la8-5 sib4-4 sib
@@ -265,19 +265,19 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
   opus = "BuxWV 185"
 
   footer = "Mutopia-2010/04/04-1745"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \paper {
   % system-count = #4
-  between-system-space = 40
+  obsolete-between-system-space = 40  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   %page-count = #2
   %tagline = ##f
   print-page-number = ##t
   print-first-page-number = ##f
   %oddHeaderMarkup = \markup \fill-line { " " }
   %evenHeaderMarkup = \markup \fill-line { " " }
-  %oddFooterMarkup = \markup {  \on-the-fly #print-page-number-check-first  \bold \fontsize #-1 {  \titre " page " } \bold \on-the-fly #print-page-number-check-first    \fromproperty #'page:page-number-string \bold \on-the-fly #print-page-number-check-first "sur 2" }
+  %oddFooterMarkup = \markup {  \if \should-print-page-number  \bold \fontsize #-1 {  \titre " page " } \bold \if \should-print-page-number    \fromproperty #'page:page-number-string \bold \if \should-print-page-number "sur 2" }
   ragged-bottom = ##f
   ragged-last-bottom = ##t
   %top-margin = 0.0\cm
