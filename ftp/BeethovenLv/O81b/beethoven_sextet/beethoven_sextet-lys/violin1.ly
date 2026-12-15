@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 \include "defs.ly"
 
 \include "beet_sextetv1_1.ly"

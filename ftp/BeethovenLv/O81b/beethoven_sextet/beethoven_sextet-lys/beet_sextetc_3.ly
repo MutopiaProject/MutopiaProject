@@ -3,7 +3,7 @@ CelloIII = \relative c
   \key ees \major
   \clef bass
   \time 6/8
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \partial 8
 

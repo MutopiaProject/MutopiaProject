@@ -3,7 +3,7 @@ firstViolinIII = \relative c
   \key ees \major
   \clef treble
   \time 6/8
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \partial 8
 

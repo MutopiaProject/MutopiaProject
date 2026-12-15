@@ -16,8 +16,8 @@
   {
     \new Staff \with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesI \tempoMark "Allegro con brio" >>
       \pageBreak
@@ -28,8 +28,8 @@
   {
     \new Staff \with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesII \tempoMark "Adagio">>
       \pageBreak
@@ -40,8 +40,8 @@
   {
     \new Staff \with { \consists "Page_turn_engraver" }
     {
-      \override Score.PaperColumn #'keep-inside-line = ##t
-      \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+      \override Score.PaperColumn.keep-inside-line = ##t
+      \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
       \set Score.skipBars = ##t
       << \notesIII \tempoMark "Allegro">>
     }

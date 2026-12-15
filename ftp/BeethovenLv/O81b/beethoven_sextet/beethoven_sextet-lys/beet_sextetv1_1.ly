@@ -3,7 +3,7 @@ firstViolinI = \relative c
   \key ees \major
   \clef treble
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
 
   %Page 1
@@ -109,7 +109,7 @@ firstViolinI = \relative c
   r g16 (aes bes aes) g4 r
   r aes'-. r g-.
   r f-. r ees-.
-  r d-. r\cresc ees-.
+  r d-. r ees\cresc-.
   r f-. r g-.
   aes\! r r2
   r1
