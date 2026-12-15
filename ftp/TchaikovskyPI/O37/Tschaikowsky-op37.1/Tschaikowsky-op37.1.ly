@@ -1,4 +1,4 @@
-\version "2.11.0"
+\version "2.26.0"
 \header {
   filename = "Tschaikowsky-op37,1.ly"
   title = \markup {
@@ -18,7 +18,7 @@
   maintainer = "Till Rettig"
   lastupdated = "2006-11-24"
   footer = "Mutopia-2007/11/26-1171"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %#(set-default-paper-size "a4")
@@ -35,28 +35,9 @@ sdown = {\stemUp \slurDown }
 sup = {\stemUp \slurUp }
 smid = {\stemDown \slurDown }
 mBreak = { }
-stemExtend = \once \override Stem #'length = #21
-noFlag = \once \override Stem #'flag-style = #'no-flag
-connekt = \once \override Stem #'cross-staff  = ##t
-
-beaminga = {
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-}
-
-beamingb = {
-  #(revert-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(revert-auto-beam-setting '(end * * * *) 2 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-}
-
-beamingc = {
-  #(revert-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(revert-auto-beam-setting '(end * * * *) 3 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-}
+stemExtend = \once \override Stem.length = #21
+noFlag = \once \override Flag.style = #'no-flag
+connekt = \once \override Stem.cross-staff  = ##t
 
 %Oberstimme: Oben
 %Teil A
@@ -131,10 +112,10 @@ upperc = \relative c''{
   f'4-> bes,-> es->
   as-> d,-> g-> \mBreak
   b,4^\markup{\italic {poco riten.} }  s \stemDown <e, g>\arpeggio
-  \stemUp b'4 s \times 2/3 {g'8\arpeggio\( e c\)}
+  \stemUp b'4 s \tuplet 3/2 {g'8\arpeggio\( e c\)}
   b4 s \stemDown <e, g>\mBreak
-  \stemUp b'4\( ais8[ b]\) \grace {b16[\( c b ais b]\)} \times 2/3 {as'8\( g8. f16\)}
-  f4\( \times 2/3 {e16[\)\( dis e g fis g]} \stemDown c8-.\) r\fermata
+  \stemUp b'4\( ais8[ b]\) \grace {b16[\( c b ais b]\)} \tuplet 3/2 {as'8\( g8. f16\)}
+  f4\( \tuplet 3/2 {e16[\)\( dis e g fis g]} \stemDown c8-.\) r\fermata
   \stemUp e,4-> d8\( c b ais\) \mBreak
   s2.
   e'4-> d8\( c b ais\) s2. \mBreak
@@ -147,9 +128,9 @@ upperc = \relative c''{
   gis,-> s4 <e fis>4
   fis'\( d! dis\) \mBreak
   g,->\( fis\) \clef bass g,\(
-  \stemUp fis8\)~ \times 2/3 {fis16[(\( eis fis]) } \stemDown g16[ gis a ais] b[ cis8 d16~]\)
+  \stemUp fis8\)~ \tuplet 3/2 {fis16[(\( eis fis]) } \stemDown g16[ gis a ais] b[ cis8 d16~]\)
   d8\( dis~ dis[ e] eis[ fis]\)
-  R2.^\fermataMarkup \bar "||" \mBreak \clef treble
+  R2.^\fermata \bar "||" \mBreak \clef treble
   %Teil 1 fängt wieder an
 }
 
@@ -168,7 +149,7 @@ upperd = \relative c'' {
   a4\( g8[ f e dis]\)
   s2 a''4->~
   a4\( g8[ f e dis]\)
-  s2 #(set-octavation 1) s8 e''~
+  s2 \ottava #1 s8 e''~
   e2.~
   e2.\fermata \bar "|."
 }
@@ -249,7 +230,7 @@ middlec = \relative c' {
   <e g>2.
   s2. \mBreak
   r4 <e g>2
-  r4 \once \override NoteColumn #'force-hshift = #1 <e fis>2
+  r4 \once \override NoteColumn.force-hshift = #1 <e fis>2
   s2.
   s4 \m r4 \stemDown <b, fis' ais>4\arpeggio
   %Seite 6
@@ -428,72 +409,68 @@ lowerb = {
 lowerc = \relative c {
   \key g \major
   <c g' c>2. \mBreak
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \set subdivideBeams = ##t
-  \set Voice.beatLength = #(ly:make-moment 1 8)
-  %Der hat mich viel Zeit gekostet!Macht den Takt zu einem 6/8-Takt!War als Score, jetzt nur auf Voice beschränkt
-  \override Voice.TupletBracket #'bracket-visibility = ##f
-  \override Voice.TupletNumber #'transparent = ##f
-  \times 2/3 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
-  \override Voice.TupletNumber #'transparent = ##t
+  \override Voice.TupletBracket.bracket-visibility = ##f
+  \override Voice.TupletNumber.transparent = ##f
+  \tuplet 3/2 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
+  \override Voice.TupletNumber.transparent = ##t
   \clef bass <c,,, g' c>2.
-  \times 2/3 {r16 e,16\( b' g' \u b e a[ g e \m c b g] c,[ b g]\)} e8-.
+  \tuplet 3/2 {r16 e,16\( b' g' \u b e a[ g e \m c b g] c,[ b g]\)} e8-.
   <c' g' c>2. \mBreak
-  \times 2/3 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
+  \tuplet 3/2 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
   \clef bass <c,,, g' c>2.
   r4 <c g' c>2
-  \times 2/3 {r16 des\( as' des \u f as\) \m r des,,\([ es bes' \u es g\)] \m  r c,, es c' \u es as} \m
+  \tuplet 3/2 {r16 des\( as' des \u f as\) \m r des,,\([ es bes' \u es g\)] \m  r c,, es c' \u es as} \m
   \mBreak
   %Seite 5
-  \times 2/3 {r16 bes,,\( f' bes \u des f\)}  \m r4 <es, g>
-  \times 2/3 {r16 des\( as' des \u f as\) \m r des,,[\( es bes' \u es g\)] \m r c,,\( es c' \u es as\)} \m
-  \times 2/3 {r16 f,\( c' f \u as c\) \m r f,,\([ g d' \u g b\)] \m r es,,\( g fes' \u g c\)} \m
-  \override Voice.TupletNumber #'transparent = ##f
-  \stemDown \times 2/3 {r16 des,,[\( g] des' \u b[ f']} \stemUp ais8[ b] e\arpeggio c\) \m
-  \stemDown \times 2/3 {r16 des,,[\( g] des' \u b[ f']} \stemUp ais8[ b]\) \m <c,, g' e'>4\arpeggio
-  \override Voice.TupletNumber #'transparent = ##t
-  \stemDown \times 2/3 {r16 des[\( g] des' \u b[ f']} \stemUp ais8[ b] e[ c]\) \m
-  \stemDown \times 2/3 {r16 des,,[\( g] des' \u b[ f']\)} \m r4 r \stemUp
-  \stemNeutral \times 2/3 {r16 c,[\( g'] e'[ \u g c]\)} \m r4 r4\fermata
+  \tuplet 3/2 {r16 bes,,\( f' bes \u des f\)}  \m r4 <es, g>
+  \tuplet 3/2 {r16 des\( as' des \u f as\) \m r des,,[\( es bes' \u es g\)] \m r c,,\( es c' \u es as\)} \m
+  \tuplet 3/2 {r16 f,\( c' f \u as c\) \m r f,,\([ g d' \u g b\)] \m r es,,\( g fes' \u g c\)} \m
+  \override Voice.TupletNumber.transparent = ##f
+  \stemDown \tuplet 3/2 {r16 des,,[\( g] des' \u b[ f']} \stemUp ais8[ b] e\arpeggio c\) \m
+  \stemDown \tuplet 3/2 {r16 des,,[\( g] des' \u b[ f']} \stemUp ais8[ b]\) \m <c,, g' e'>4\arpeggio
+  \override Voice.TupletNumber.transparent = ##t
+  \stemDown \tuplet 3/2 {r16 des[\( g] des' \u b[ f']} \stemUp ais8[ b] e[ c]\) \m
+  \stemDown \tuplet 3/2 {r16 des,,[\( g] des' \u b[ f']\)} \m r4 r \stemUp
+  \stemNeutral \tuplet 3/2 {r16 c,[\( g'] e'[ \u g c]\)} \m r4 r4\fermata
   \stemNeutral <c,, g' c>2. \mBreak
-  \times 2/3 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
+  \tuplet 3/2 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
   \clef bass \stemNeutral <c,,, g' c>2.
-  \times 2/3 {r16 e,16\( b' g' \u b e a[ g e \m c b g] c,[ b g]\)} \stemDown e8-.\stemNeutral
+  \tuplet 3/2 {r16 e,16\( b' g' \u b e a[ g e \m c b g] c,[ b g]\)} \stemDown e8-.\stemNeutral
   r4 <c' g' c>2
   r4 <c fis c'>2
-  \times 2/3 {r16 b\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
-  \times 2/3 {r16 b,,[\( eis b' \u cis eis] } \stemUp ais8[ b] dis\arpeggio cis\) \m \mBreak
+  \tuplet 3/2 {r16 b\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
+  \tuplet 3/2 {r16 b,,[\( eis b' \u cis eis] } \stemUp ais8[ b] dis\arpeggio cis\) \m \mBreak
   %Seite 6
-  \times 2/3 {r16 b,,\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
-  \times 2/3 {r16 b,,[\( eis b' \u cis eis] } \stemUp ais8[ b] dis\arpeggio cis\) \m
-  \times 2/3 {r16 b,,\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
-  \times 2/3 {r16 b,,\( eis g \u b d\) \m r16 b,[\( g' b \u cisis dis]\) \m r16 b,,\( eis g \u b d\)} \m
-  \times 2/3 {r16 b,[\( fis'] \stemDown dis'\) r r } r4 r4
+  \tuplet 3/2 {r16 b,,\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
+  \tuplet 3/2 {r16 b,,[\( eis b' \u cis eis] } \stemUp ais8[ b] dis\arpeggio cis\) \m
+  \tuplet 3/2 {r16 b,,\( g' dis' \u fis b\) \m r16 b,,[\( g' b \u d! g]\) \m r16 b,,\( g' b \u dis fis\) } \m
+  \tuplet 3/2 {r16 b,,\( eis g \u b d\) \m r16 b,[\( g' b \u cisis dis]\) \m r16 b,,\( eis g \u b d\)} \m
+  \tuplet 3/2 {r16 b,[\( fis'] \stemDown dis'\) r r } r4 r4
   R2.
-  R2.^\fermataMarkup \bar "||" \mBreak
-  %Den Dreivierteltakt wieder herstellen
-  \set Voice.beatLength = #(ly:make-moment 1 4)
+  R2.^\fermata \bar "||" \mBreak
   %ab hier dann lowerab, Reprise
 }
 
 bassstimme = \relative c {
   \stemDown
-  \override Voice.TupletBracket #'bracket-visibility = ##f
-  \override Voice.TupletNumber #'transparent = ##t
+  \override Voice.TupletBracket.bracket-visibility = ##f
+  \override Voice.TupletNumber.transparent = ##t
   s2.*8
   %Takt 38
-  \times 2/3 {s16 des8 s4 des8 s4 c8 s8. }
+  \tuplet 3/2 {s16 des8 s4 des8 s4 c8 s8. }
   s2.
-  \times 2/3 {s16 des8 s4 des8 s4 c8 s8. }
-  \times 2/3 {s16 f8 s4 f8 s4 es8 s8. }
+  \tuplet 3/2 {s16 des8 s4 des8 s4 c8 s8. }
+  \tuplet 3/2 {s16 f8 s4 f8 s4 es8 s8. }
   s2.*11
   %Takt 53
-  \times 2/3 {s16 b8 s4 b8 s4 b8 s8. }
-  \times 2/3 {s16 b8 } s2 s8
-  \times 2/3 {s16 b8 s4 b8 s4 b8 s8. }
-  \times 2/3 {s16 b8 } s2 s8
-  \times 2/3 {s16 b8 s4 b8 s4 b8 s8. }
-  \times 2/3 {s16 b8 s4 b8 s8. } s4
+  \tuplet 3/2 {s16 b8 s4 b8 s4 b8 s8. }
+  \tuplet 3/2 {s16 b8 } s2 s8
+  \tuplet 3/2 {s16 b8 s4 b8 s4 b8 s8. }
+  \tuplet 3/2 {s16 b8 } s2 s8
+  \tuplet 3/2 {s16 b8 s4 b8 s4 b8 s8. }
+  \tuplet 3/2 {s16 b8 s4 b8 s8. } s4
   s2.*3
 }
 
@@ -507,17 +484,16 @@ lowerd = \relative c{
   e,8-. r <<{r \stemUp a'\( fisis gis\)}\\{r4 e}>> \mBreak
   e,8-. r r \stemDown fis'16\( f e8\) fis,16\( f
   e2\)\( e'4\)
-  \override Voice.TupletBracket #'bracket-visibility = ##f
-  \override Score.TupletNumber #'transparent = ##f
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \set Voice.beatLength = #(ly:make-moment 1 8)
+  \override Voice.TupletBracket.bracket-visibility = ##f
+  \override Score.TupletNumber.transparent = ##f
+  \tupletSpan 4
   \set subdivideBeams = ##t
-  \stemUp \times 2/3 { a,,16\( e' a \u cis e a\) \m dis,[\( e a \u bis cis e]\)} \m r4
+  \stemUp \tuplet 3/2 { a,,16\( e' a \u cis e a\) \m dis,[\( e a \u bis cis e]\)} \m r4
   \stemDown <f, c>2.->
-  \override Score.TupletNumber #'transparent = ##t
-  \stemUp \times 2/3 {a,16\( e' a \u dis e a\) \m \clef treble dis,[\( e a \u bis cis e]\)} \m s4
+  \override Score.TupletNumber.transparent = ##t
+  \stemUp \tuplet 3/2 {a,16\( e' a \u dis e a\) \m \clef treble dis,[\( e a \u bis cis e]\)} \m s4
   <f, c'>2.->
-  \times 2/3 {r16 a,\( e' a \u cis dis fis[ e cis]\) \m a'[\( cis e \u gis a cis]\) } s8 \m
+  \tuplet 3/2 {r16 a,\( e' a \u cis dis fis[ e cis]\) \m a'[\( cis e \u gis a cis]\) } s8 \m
   <a,, cis>4-.\( <a cis>-. <a cis>-.\)
   <a cis>2._\fermata \bar "|."
 }
@@ -621,59 +597,33 @@ dynamicc = {
     \set PianoStaff.connectArpeggios = ##t
     \new Staff = "upper"  <<
       \new Voice =
-      "oben" { \voiceOne << {\beaminga \upperaa \uppera \upperb \beamingb \upperc \beamingc \upperab \uppera  \upperd}  >> }
+      "oben" { \voiceOne << {\upperaa \uppera \upperb \upperc \upperab \uppera  \upperd}  >> }
       \new Voice =
-      "unten" { \voiceTwo << {\beaminga \middleaa \middlea \middleb \middlec \middleab \middlea \middled} >> }
+      "unten" { \voiceTwo << {\middleaa \middlea \middleb \middlec \middleab \middlea \middled} >> }
       \new Voice = "Dynamics" { \voiceFour { \dynamica \dynamicb \dynamica \dynamicc } }
     >>
-    \new Staff = "lower" {\beaminga \loweraa \lowera \lowerb << \lowerc \bassstimme >> \lowerab \lowera  \lowerd}
+    \new Staff = "lower" {\loweraa \lowera \lowerb << \lowerc \bassstimme >> \lowerab \lowera  \lowerd}
   >>
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 72 4)
-    }
+    \tempo 4 = 72
   }
 
   \layout {
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \cresc works, for example.
-      \consists "Output_property_engraver"
-
-
-      %\override VerticalAxisGroup #'minimum-Y-extent = #'(0.5 . 0.5)
-      %\override DynamicLineSpanner #'Y-offset = #0
-
-      %\consists "Script_engraver"
-      %\consists "Dynamic_engraver"
-      %\consists "Text_engraver"
-
-      %\override TextScript #'font-size = #2
-      %\override TextScript #'font-shape = #'italic
-
-      %\consists "Skip_event_swallow_translator"
-
-      %\consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAxisGroup
-      #'keep-fixed-while-stretching = ##t
-      %\override VerticalAlignment #'forced-distance = #6
+      \override VerticalAxisGroup.keep-fixed-while-stretching = ##t
+      %\override VerticalAlignment.forced-distance = #6
     }
     \context {
       \Score
-      \override SpacingSpanner
-      #'base-shortest-duration = #(ly:make-moment 1 8)
-      \override SpacingSpanner #'common-shortest-duration = #(ly:make-moment 1 4)
-      %\override SpacingSpanner #'packed-spacing = ##t
+      \override SpacingSpanner.base-shortest-duration = \musicLength 8
+      \override SpacingSpanner.common-shortest-duration = \musicLength 4
+      %\override SpacingSpanner.packed-spacing = ##t
     }
   }
 }
 %{
-\context PianoStaff \with { \override VerticalAxisGroup
-#'keep-fixed-while-stretching = ##t }
+\context PianoStaff \with { \override VerticalAxisGroup.keep-fixed-while-stretching = ##t }
 %}
