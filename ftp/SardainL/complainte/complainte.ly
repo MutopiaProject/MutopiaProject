@@ -1,4 +1,4 @@
-\version "2.4.2"
+\version "2.26.0"
 \include "catalan.ly"
 #(set-global-staff-size 16)
 
@@ -20,12 +20,16 @@
   lastupdated = "2005-02-25"
 
   footer = "Mutopia-2005/02/25-507"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 clarinette =  \relative do' {
   \time 6/8
-  \once\override TextScript #'extra-offset = #'(-3.5 . 2)
+  \once\override TextScript.extra-offset = #'(-3.5 . 2)
   r4^\markup { \fontsize #2.0 Andante}
   fad8(\mp fad4 mid8 |
   mid4. dodd4) r8 |
@@ -51,7 +55,7 @@ clarinette =  \relative do' {
   mi8 mi fadd sold fad mi |
   red8-.) r8 fadd( sold4.~ |
   sold~ sold4) r8 |
-  r4.\cresc sold4.( |
+  r4. sold4.\cresc( |
   la si |
   mi~ mi4 re8 |
   mid4. re |
@@ -270,13 +274,18 @@ pianog =  \relative do {
     >>
   >>
   \layout {}
-  \midi { \tempo 8=180 }
+
+  \midi {
+    \tempo 4. = 60
+  }
+
+
 }
 
 \paper {
-  topmargin = 1.0\cm
-  bottommargin = 1.0\cm
-  leftmargin = 2.5\cm
-  linewidth = 16.0\cm
-  raggedbottom = ##t
+  top-margin = 1.0\cm
+  bottom-margin = 1.0\cm
+  left-margin = 2.5\cm
+  line-width = 16.0\cm
+  ragged-bottom = ##t
 }
