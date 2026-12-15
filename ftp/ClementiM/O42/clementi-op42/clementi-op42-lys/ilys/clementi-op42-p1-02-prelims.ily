@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreBlankStaff = \markup {
   " " \general-align #Y #CENTER
@@ -27,9 +27,8 @@ inlineScoreLedgerLines = \markup {
       firstClef = ##f
     }
     {
-      \override NoteHead #'transparent = ##t
-      \override Stem #'transparent = ##t
-      \override Flag #'transparent = ##t
+      \override NoteHead.transparent = ##t
+      \override Stem.transparent = ##t
       a''4 c''' c' a
     }
     \layout {

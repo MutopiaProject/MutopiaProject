@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXIV. Andante with Variations by Cramer. (Variation 1)
@@ -11,10 +11,10 @@ LessonXXXIVUpperB=\relative c'{
   \repeat volta 2{
     %LINE 1
     \partial 8
-    \stemUp f16-\tweak #'stencil ##f\mf f' \stemNeutral
+    \stemUp f16-\tweak stencil ##f\mf f' \stemNeutral
     d-4 f,-1 bes-2 f-1 c'-3 g-1 a-2 f-1|bes-2 f'-5 d-4  bes-2 f-1 d-2 ees-3 f-4|
     d-1 f-2 bes-4 g-2 f-1[ a-2] bes-3[ d-5]|\stemDown d-4( f,-1 bes-2 d-4 c-3 a d a) \stemNeutral|
-    \once \override Slur #'control-points = #'( ( 0.6641 . 2.988) ( 7.638 . 6.199) ( 31.105 . 7.527) ( 44.389 . 4.095) )
+    \once \override Slur.control-points = #'( ( 0.6641 . 2.988) ( 7.638 . 6.199) ( 31.105 . 7.527) ( 44.389 . 4.095) )
     d( bes f'ees d bes <ees a,> c|
     %LINE 2
     \stemUp <f bes,> f,_1 g_2 a_3 bes_4 f_1 bes_5 d,_1)
@@ -42,7 +42,7 @@ LessonXXXIVLowerB=\relative c'{
   \time 2/4
   \repeat volta 2{
     \partial 8
-    r8-\tweak #'stencil ##f \mf
+    r8-\tweak stencil ##f \mf
     r8 <bes d> <ees ees,> <c f,>|
     <bes d>4 r8 <f^~ a,>|\stemUp <f bes,>8 d16 ees <d bes>8 bes \stemNeutral|
     f' f, r fis'^\markup{\italic "rf"}|g g,g'f16 ees|
@@ -59,10 +59,10 @@ LessonXXXIVLowerB=\relative c'{
     \change Staff = "upper" \stemDown e\rest bes'~ bes <aes bes,>|
     <aes ees~>4 <g ees>8 d\rest|
     \change Staff = "lower" ees,[ d ees] <fis fis,>|
-    <g g,>4. \stemDown g,8(|a[ bes) ees,-| f-|]
+    <g g,>4. \stemDown g,8(|a[ bes) ees,-! f-!]
     \partial 4.
     g16\rest bes[ a bes] \stemNeutral
-    \once \override NoteColumn #'ignore-collision = ##t
+    \once \override NoteColumn.ignore-collision = ##t
     bes,8
   }
 }

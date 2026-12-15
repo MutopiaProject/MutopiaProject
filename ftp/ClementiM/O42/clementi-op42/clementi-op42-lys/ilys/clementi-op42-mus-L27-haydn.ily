@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXVII. God Save the Emperor. Composed by Dr. Haydn.
@@ -14,11 +14,11 @@ LessonXXVIIUpper = \relative c''{
     <<
       {
         <g d b>4.-1-2-4^(\arpeggio <a d,>8-2-5|b4^\markup{\finger "4-3"}^\markup{\finger 5} a-2-4^)
-        \once \override Slur #'control-points = #'( ( 1.9925 . 3.387) ( 6.7746 . 5.047) ( 11.291 . 5.047) ( 15.01 . 2.258) )
+        \once \override Slur.control-points = #'( ( 1.9925 . 3.387) ( 6.7746 . 5.047) ( 11.291 . 5.047) ( 15.01 . 2.258) )
         <a c>-1-3-5^( <b g>-2-4|
         a8-1-3 fis-2 g4-3^) e'-3-5^( d^\markup{\finger "2-3"}^\markup{\finger "4-5"}|
         <c fis,>^\markup{\finger 2}^\markup{\finger "4-5"} <b g>-2-4^)
-        \once \override Slur #'control-points = #'( ( 1.2619 . 3.254) ( 2.6567 . 4.117) ( 5.5126 . 4.117) ( 6.7082 . 2.59) )
+        \once \override Slur.control-points = #'( ( 1.2619 . 3.254) ( 2.6567 . 4.117) ( 5.5126 . 4.117) ( 6.7082 . 2.59) )
         a-1-3^( b8-4 g-2^)|
       }
       \\

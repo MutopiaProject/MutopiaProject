@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreBassClef = \markup {
   " " \general-align #Y #CENTER

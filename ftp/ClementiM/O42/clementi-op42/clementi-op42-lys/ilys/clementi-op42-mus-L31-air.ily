@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXI. Lindor - an Air.
@@ -23,7 +23,7 @@ LessonXXXIUpper = \relative c''{
     <<
       {
         c4-1-2 c8-2 ees-4|ees-4[ d-3 d-3 f-5]|f-5[ c-2 c-2 ees-4]|
-        \once \override Slur #'control-points = #'( ( 1.8113 . 2.717) ( 2.8076 . 2.988) ( 3.985 . 2.988) ( 5.253 . 2.535) )
+        \once \override Slur.control-points = #'( ( 1.8113 . 2.717) ( 2.8076 . 2.988) ( 3.985 . 2.988) ( 5.253 . 2.535) )
         ees4-4( d8-.-3) s|a'8.-4 bes32-5 a-4 g8-3 f-2|a8. bes32 a g8 f|
       }\\{	f,2|f|f|f4. f'8-2|c2|c|	}
     >>

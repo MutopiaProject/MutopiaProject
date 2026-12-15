@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L39-beethoven.ily"
 
 % LESSON XXXIX. Waltz, by Beethoven.

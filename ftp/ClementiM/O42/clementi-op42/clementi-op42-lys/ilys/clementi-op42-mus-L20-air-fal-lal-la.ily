@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XIX. Fal, lal, la.  Air in The Cherokee.
@@ -68,7 +68,7 @@ LessonXXLower= \relative c'{
     d' d,|
     d'4.^\switchOneFive c'8-1|
     b8.-2[ g16-4 b8-2] r\fermata|
-    \tweak #'font-size #-4 g16 d' b d  g, d' b d|
+    \tweak font-size #-4 g16 d' b d  g, d' b d|
     g, d' b d  g, d' b d|
     fis, d' d, d' g, d' b d|
     \partial 4.

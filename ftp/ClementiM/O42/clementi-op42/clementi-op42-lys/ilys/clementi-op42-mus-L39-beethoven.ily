@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXIX. Waltz, by Beethoven.
@@ -102,11 +102,11 @@ LessonXXXIXLowerVoltaA=\relative c'{
       \\{
         <fis d>2 <fis d>4
         <g d>2 <g d>4
-        \once \override NoteColumn #'force-hshift = #1.6 <g d>2 \once \override NoteColumn #'force-hshift = #1.6 <g d>4
+        \once \override NoteColumn.force-hshift = #1.6 <g d>2 \once \override NoteColumn.force-hshift = #1.6 <g d>4
         <fis d>2<fis d>4
         <fis d>2<fis d>4
         <g d>2 <g d>4
-        \once \override NoteColumn #'force-hshift = #1.6 <g d>2 \once \override NoteColumn #'force-hshift = #1.6 <g d>4
+        \once \override NoteColumn.force-hshift = #1.6 <g d>2 \once \override NoteColumn.force-hshift = #1.6 <g d>4
         \partial 2
         d2
       }
@@ -130,7 +130,7 @@ LessonXXXIXLowerVoltaA=\relative c'{
         <cis a>4 s2
         d,2 d4
         <g d>2<g d>4
-        \once \override NoteColumn #'force-hshift = #1.6 <g d>2 \once \override NoteColumn #'force-hshift = #1.6 <g d>4
+        \once \override NoteColumn.force-hshift = #1.6 <g d>2 \once \override NoteColumn.force-hshift = #1.6 <g d>4
       }
     >>
   }

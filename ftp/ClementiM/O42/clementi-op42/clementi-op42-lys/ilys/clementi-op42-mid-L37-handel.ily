@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "articulate.ly"
 \include "clementi-op42-mus-L37-handel.ily"
 

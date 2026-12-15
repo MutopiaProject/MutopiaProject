@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 %LESSON III. Air del'Opera Atalante de HANDEL
@@ -10,7 +10,7 @@ LessonIIIUpper = \relative c''{
   \tempo 4 = 80 \hideTempo
   \repeat volta 2 {
     \partial 2
-    e4-3-\tweak #'stencil ##f \mf f8-4 e-3|
+    e4-3-\tweak stencil ##f \mf f8-4 e-3|
     d4-2 g-5 c,-1 d8-2 e-3|
     d2-2 f4-4 g8-5 f-4|
     \grace f8-4 e4-3 d8-2 c-1 \preTrill d2^\trill^\trillThree|

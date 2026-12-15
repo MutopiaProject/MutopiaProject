@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreRightHandFingering = \markup {
   \general-align #Y #CENTER
@@ -13,7 +13,7 @@ inlineScoreRightHandFingering = \markup {
       c-1 d-2 e-3 f-4    g-5 f-4 e-3 d-2
       c4-1
       \stopStaff
-      \override TextScript #'extra-offset = #'(0.1 . 4.7 )
+      \override TextScript.extra-offset = #'(0.1 . 4.7 )
       \hideNotes c-\markup{and so on, a great many times.}
     }
     \layout {
@@ -32,10 +32,10 @@ inlineScoreLeftHandFingering = \markup {
       \time 2/4
       \stemDown
       c16-5 d-4 e-3 f-2  g-1 f-2 e-3 d-4
-      \override TextScript #'extra-offset = #'(1.6 . 4.9 )
+      \override TextScript.extra-offset = #'(1.6 . 4.9 )
       c4-5-\markup{etc.}
       \stopStaff
-      \override TextScript #'extra-offset = #'(1.6 . 7.0 )
+      \override TextScript.extra-offset = #'(1.6 . 7.0 )
       \hideNotes c-\markup{
         \column{
           \line{\larger {N.B.} Let every note be played even, in }

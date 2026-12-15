@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXIII. Gavotta in Otho, by Handel.
@@ -13,12 +13,12 @@ LessonXXXIIIUpper=\relative c''{
     \partial 2
     d4-2 g-5
     \grace g8-5 f4-4 ees8-3 d-2 c4-1 d8-4 bes-2|
-    a4^3_\prallmordent-\tweak #'stencil ##f \prallmordent g8-2 f-1 bes-3 f-1 bes-3 d-5|c-4 f,-1 a-2 c-4 bes-3 f bes d|
+    a4^3_\prallmordent-\tweak stencil ##f \prallmordent g8-2 f-1 bes-3 f-1 bes-3 d-5|c-4 f,-1 a-2 c-4 bes-3 f bes d|
     c-4 f, a c bes4-2 g'-5|
     \grace g8-5 f4-4 ees8 d c4 d8 bes|
     %LINE 2
     a4\prallmordent g8
-    \once \override Slur #'control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
+    \once \override Slur.control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
     f_( \grace{c'16-3[ d-4]} ees4-5_) d8-4 c-3|
     \grace ees8-5 d4-4 c8-3 bes-2 \preTrill a4.\trill^\trillFour bes8-4|
     \partial 2
@@ -47,7 +47,7 @@ LessonXXXIIIUpper=\relative c''{
     <<{<f' c>2-1-3-5<f d>-2-4-5|<f c>-1-3-5 s|}\\{a, bes|a bes4^\markup{\finger 2} g'^\markup{\finger 5}|}>>
     \grace g8 f4 ees8 d c4 d8 bes|
     a4_\prallmordent g8
-    \once \override Slur #'control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
+    \once \override Slur.control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
     f_( \grace{c'16[ d]} ees4_) d8 c|\grace ees8 d4 c8 bes a4.\trill bes8|
     \partial 2
     <bes f d>2

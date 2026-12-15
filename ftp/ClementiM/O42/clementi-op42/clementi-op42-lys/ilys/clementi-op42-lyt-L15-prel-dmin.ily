@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L15-prel-dmin.ily"
 
 % LESSON XV. Prelude in D Minor.

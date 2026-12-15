@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 
 inlineScoreBarExample = \markup {
   " " \general-align #Y #CENTER
@@ -27,7 +27,7 @@ inlineScoreSimpleCommon = \markup {
       \clef treble
       \cadenzaOn
       \hideNotes
-      \override TextScript #'extra-offset = #'(1 . 6.5)
+      \override TextScript.extra-offset = #'(1 . 6.5)
       c''64-\markup{\whiteout \pad-markup #0.5 "or"}
       c''64
       \time 2/2
@@ -48,13 +48,13 @@ inlineScoreSimpleCommonExample = \markup {
       \time 4/4
       \clef treble
       \hideNotes
-      \override TextScript #'extra-offset = #'(1 . 5.6)
+      \override TextScript.extra-offset = #'(1 . 5.6)
       c''64-\markup{\whiteout \pad-markup #0.5 "or"}
       c''64
       \time 2/2
       c''64
       \unHideNotes
-      \set Timing.measureLength = #(ly:make-moment 4 4)
+      \set Timing.measureLength = #4/4
       c''1 \noBreak
       c''2 c''2 \noBreak
       c''2. c''4 \noBreak
@@ -399,21 +399,21 @@ inlineScoreTripletsExample = \markup {
       \stemDown
       \tupletUp
       \set Staff.instrumentName = #'"thus"
-      \override TextScript #'extra-offset = #'(1 . 4.7)
-      \override TupletBracket #'control-points = #'( ( 1.8264 . 3.736) ( 4.4001 . 4.732) ( 6.4757 . 3.902) ( 7.555 . 2.158) )
-      \override TupletNumber #'extra-offset = #'(1.6 . -0.9 )
+      \override TextScript.extra-offset = #'(1 . 4.7)
+      \override TupletBracket.control-points = #'( ( 1.8264 . 3.736) ( 4.4001 . 4.732) ( 6.4757 . 3.902) ( 7.555 . 2.158) )
+      \override TupletNumber.extra-offset = #'(1.6 . -0.9 )
 
-      \override TupletBracket #'stencil = #ly:slur::print
-      \hideNotes c16 \unHideNotes  \times 2/3 {c4 e g,}
-      \times 2/3 {b d g,} \bar "|" \noBreak
-      \override TupletBracket #'control-points = #'( ( 1.5774 . 3.819) ( 3.3208 . 4.483) ( 5.3134 . 4.068) ( 6.0606 . 2.822) )
-      \override TupletNumber #'extra-offset = #'(1.5 . -1 )
+      \override TupletBracket.stencil = #ly:slur::print
+      \hideNotes c16 \unHideNotes  \tuplet 3/2 {c4 e g,}
+      \tuplet 3/2 {b d g,} \bar "|" \noBreak
+      \override TupletBracket.control-points = #'( ( 1.5774 . 3.819) ( 3.3208 . 4.483) ( 5.3134 . 4.068) ( 6.0606 . 2.822) )
+      \override TupletNumber.extra-offset = #'(1.5 . -1 )
       \hideNotes b4-\markup{\whiteout \pad-markup #0.4 "or"} \unHideNotes
-      \times 2/3 {c8[ e g,]} \times  2/3 {b[ d g,]} \bar "|"  \noBreak
-      \override TupletNumber #'extra-offset = #'(1.1 . -1.1 )
-      \override TupletBracket #'control-points = #'( ( 1.2453 . 3.819) ( 2.4076 . 4.483) ( 3.819 . 4.317) ( 4.4832 . 3.486) )
+      \tuplet 3/2 {c8[ e g,]} \tuplet  3/2 {b[ d g,]} \bar "|"  \noBreak
+      \override TupletNumber.extra-offset = #'(1.1 . -1.1 )
+      \override TupletBracket.control-points = #'( ( 1.2453 . 3.819) ( 2.4076 . 4.483) ( 3.819 . 4.317) ( 4.4832 . 3.486) )
       \hideNotes b4-\markup{\whiteout \pad-markup #0.4 "or"} \unHideNotes
-      \times 2/3 {c16[ e g,]} \times  2/3 {b[ d g,]} \bar "|"
+      \tuplet 3/2 {c16[ e g,]} \tuplet  3/2 {b[ d g,]} \bar "|"
     }
     \layout {
       indent = 0.1\in

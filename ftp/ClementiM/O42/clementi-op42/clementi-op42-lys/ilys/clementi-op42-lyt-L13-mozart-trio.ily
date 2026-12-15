@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L13-mozart-trio.ily"
 
 % LESSON XIII. Minuet and Trio, by Mozart.  TRIO

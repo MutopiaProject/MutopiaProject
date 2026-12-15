@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLI. Giga, by Corelli.
@@ -23,7 +23,7 @@ LessonXLIUpperB= \relative c''{
     { \stemDown \ignoreClashNote fis4.-4~ \stemUp fis8-4 e-3 d-2 e4-3 fis8-4 fis2.-5}
     \\{  <ais,_2>4.  <b_1>2.  <ais_2>2.}
   >> \noBreak
-  \bar ":|:"
+  \bar ":..:"
   %}
   %\repeat volta 2 {
   a'8-4 fis-2 g  a fis g  a e a  a e a \noBreak
@@ -40,7 +40,7 @@ LessonXLIUpperB= \relative c''{
   gis-3 ais b cis,-1 b'-5 ais b,-1 d-5 b-4 \stemNeutral fis-2 b-5 fis-2
   g-3 b-5 g-3 fis-2 b fis e-1 b' e, fis-2 b fis
   g-3 b g fis-2 b-5 ais-4 \stemUp b2.-5
-  \bar ":|"
+  \bar ":|."
   %LINE 5
 
   %}

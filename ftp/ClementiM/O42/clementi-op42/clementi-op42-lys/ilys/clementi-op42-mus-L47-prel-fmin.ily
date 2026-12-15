@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLVII. Prelude in F minor.
@@ -25,7 +25,7 @@ LessonXLVIILowerPrel=\relative c,{
   aes-3 c-1 des-2 bes-3) c4.(-1 bes8)-3		| %2
   des-2 g,-5 aes-2 bes-2 c-1 e,-5 f-3 g-1		| %3
   aes-3 bes-2 c-1 des-2 \stemDown <c_1>4.
-  \once \override Voice.Fingering #'extra-offset = #'(0.0 . -5.3 )
+  \once \override Voice.Fingering.extra-offset = #'(0.0 . -5.3 )
   <aes,-5>8					| %4
   <f'_1>4. \stemUp f,8 \stemDown f'2		| %5
 }

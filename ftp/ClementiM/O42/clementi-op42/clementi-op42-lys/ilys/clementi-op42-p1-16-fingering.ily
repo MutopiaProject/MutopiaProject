@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props

@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXX. Prelude in B flat, Major.
@@ -10,11 +10,11 @@ LessonXXXUpperPrel= \relative c''{
   \tempo 2=55 \hideTempo
   <<
     {
-      \set tupletSpannerDuration = #(ly:make-moment 2 4)
-      \times 4/6 {b8\rest f[ bes d bes f]}
-      \override TupletNumber #'stencil = ##f
-      \override TupletBracket #'stencil = ##f
-      \times 4/6 {
+      \tupletSpan 1*2/4
+      \tuplet 6/4 {b8\rest f[ bes d bes f]}
+      \override TupletNumber.stencil = ##f
+      \override TupletBracket.stencil = ##f
+      \tuplet 6/4 {
         d'\rest bes[ c e c bes]
         f'\rest a,[ c f c a] f'\rest a,[ c f c a]
         f'\rest b,[ d f d b] f'\rest c[ ees g ees c]

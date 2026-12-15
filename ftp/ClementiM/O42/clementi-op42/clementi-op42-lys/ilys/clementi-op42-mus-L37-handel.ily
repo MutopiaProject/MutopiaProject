@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXVII. Minuet in Ariadne, by Handel.
@@ -18,15 +18,15 @@ LessonXXXVIIUpperABegToSegno=\relative c''{
   a4-4 a8-4 g-3 g-4 fis-3|\grace fis8-4 <e cis>2.-2-3|
   a2^\switchFiveTwo b16-3( cis d8)|
   \grace d8 cis4 b16 a8. g4-1|fis-3 e8 d cis-3 b|a2.|
-  %\once \override Slur #'control-points = #'( ( 0.5977 . 2.291) ( 3.8854 . 3.387) ( 9.1656 . 3.287) ( 11.457 . 2.391) )
+  %\once \override Slur.control-points = #'( ( 0.5977 . 2.291) ( 3.8854 . 3.387) ( 9.1656 . 3.287) ( 11.457 . 2.391) )
   d4-5\p( d,-1 e)|\grace g8-4 fis4-3( e8 d) g4|
   %LINE 3
   fis8-3( e-2) \preTrill e4.\trill^\trillThree d8-1|d2 r4|d2.-2_\pp|
   e2-3 fis4|
   g4-5 \preTrill e4.\trill^\trillFourTwo d8-1|
   d2.\arpeggio-2-3-5|
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \mark \markup { \musicglyph #"scripts.segno" }
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \mark \markup { \musicglyph "scripts.segno" }
 }
 LessonXXXVIIUpperASegnoToFine=\relative c'{
   <<{a'2 b16. cis32 d8|}\\{fis,2\f g4|}>>
@@ -39,16 +39,16 @@ LessonXXXVIIUpperASegnoToFine=\relative c'{
   >>
   a'2^\switchFiveTwo b16-3 cis d8|d16 cis8. b16 a8. g4-1|
   fis-3 e8-2 d-1 \grace d-4 cis-3 b-2|a2.|
-  %\once \override Slur #'control-points = #'( ( 0.7472 . 2.117) ( 2.6152 . 3.362) ( 7.0984 . 3.486) ( 9.4645 . 2.366) )
+  %\once \override Slur.control-points = #'( ( 0.7472 . 2.117) ( 2.6152 . 3.362) ( 7.0984 . 3.486) ( 9.4645 . 2.366) )
   d4(\pp d,e^)|
   %LINE 5
   \grace g8 fis4( e8 d) g4|fis8( e) e4.\trill d8|d2 r4|
   d2.-2\f|e2-3 fis4-4|
   \grace {b,16-1[ e-3]} g4-5 \preTrill e4.\trill^\trillFourTwo d8-1|
   d2.\arpeggio_\markup{\italic\left-align "Fine"} |\bar "|."
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \override Score.RehearsalMark #'direction = #UP
-  \mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark.direction = #UP
+  \mark \markup { \musicglyph "scripts.ufermata" }
 }
 LessonXXXVIIUpperA={\LessonXXXVIIUpperABegToSegno \LessonXXXVIIUpperASegnoToFine}
 
@@ -64,7 +64,7 @@ LessonXXXVIIUpperB=\relative c'{
   a4-3 \preTrill a4.\trill^\trillFour gis16-2 a-1|
   %LINE 7
   b4-3 b2|<b gis>-2-3 <cis a>4-1-4|\grace {fis,16-2[ b-4]} d4-5 \preTrill b4.\trill^\trillFourTwo a8-1|
-  <a e cis>2.-2-3-5|s2._\markup {"Da Capo al Segno   "\smaller \musicglyph #"scripts.segno" "  "} |
+  <a e cis>2.-2-3-5|s2._\markup {"Da Capo al Segno   "\smaller \musicglyph "scripts.segno" "  "} |
 }
 
 LessonXXXVIILowerABegToSegno=\relative c{
@@ -82,9 +82,9 @@ LessonXXXVIILowerABegToSegno=\relative c{
   <<
     {
       % stems may overlap the other staff
-      \once \override Stem #'cross-staff = ##t
+      \once \override Stem.cross-staff = ##t
       % extend the stems to reach the other staff
-      \once \override Stem #'length = #12
+      \once \override Stem.length = #12
       \ignoreClashNote
       <a' fis>2.\arpeggio|
     }
@@ -101,8 +101,8 @@ LessonXXXVIILowerASegnoToFine=\relative c{
   <<
     {
       \ignoreClashNote <fis' a>2.\arpeggio|
-      %\override Staff.RehearsalMark #'direction = #DOWN
-      %\mark \markup { \musicglyph #"scripts.dfermata" }   ----------> Causing warnings and compile errors
+      %\override Staff.RehearsalMark.direction = #DOWN
+      %\mark \markup { \musicglyph "scripts.dfermata" }   ----------> Causing warnings and compile errors
     }\\{\stemUp d,|}
   >>
 }

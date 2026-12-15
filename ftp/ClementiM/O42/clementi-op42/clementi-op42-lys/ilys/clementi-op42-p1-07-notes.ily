@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 %\include "definitions.ily"
 
@@ -13,15 +13,15 @@ inlineScoreNotesRests = \markup {
         \remove Clef_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = "Notes"
+        \new Voice = "upper"
         \relative c''{
           \cadenzaOn
           s4 c1 \bar "|" c2 \bar "|" c4 \bar "|" c8 \bar "|" c16 \bar "|" c32 \bar "||"
         }
       }
       \new Lyrics \lyricsto "upper"
-      \lyricmode { Semibreve, minim, crotchet, quaver, semiquaver, demi-semi-quaver }
+      { Semibreve, minim, crotchet, quaver, semiquaver, demi-semi-quaver }
       \new Staff
       \with {
         \remove Time_signature_engraver
@@ -226,7 +226,7 @@ inlineScoreDottedMinim = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -250,7 +250,7 @@ inlineScoreDottedCrotchetRest = \markup {
       \remove Time_signature_engraver
       \remove Clef_engraver
       \remove Staff_symbol_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -274,7 +274,7 @@ inlineScoreCrotchetQuaverRests = \markup {
       \remove Time_signature_engraver
       \remove Clef_engraver
       \remove Staff_symbol_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -297,7 +297,7 @@ inlineScoreDoubleDottedCrotchet = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -320,7 +320,7 @@ inlineScoreTie = \markup {
       \remove Time_signature_engraver
       \remove Clef_engraver
       \remove Staff_symbol_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c''{
@@ -343,7 +343,7 @@ inlineScoreDottedMinimDown = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -366,7 +366,7 @@ inlineScoreTiedMinimCrotchet = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c''{
@@ -389,7 +389,7 @@ inlineScoreTiedCrotchets = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c''{
@@ -412,7 +412,7 @@ inlineScoreDoubleDottedMinim = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -434,7 +434,7 @@ inlineScoreTiedMinimCrotchetQuaver = \markup {
     \new Staff \with {
       \remove Time_signature_engraver
       \remove Clef_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c''{

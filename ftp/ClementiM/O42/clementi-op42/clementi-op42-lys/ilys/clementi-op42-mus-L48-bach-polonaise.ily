@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLVIII. Polonaise (E Maj) by Bach (BWV 817).
@@ -11,15 +11,15 @@ pieceLegend = #"Polonaise"
 tenFive = \markup { \override #'( baseline-skip . 0 )  \column { \center-align{ \finger "  5"  \small "  ten" }}}
 setTempo = { \tempo 4=100 \hideTempo }
 
-angleBeamOne = \once \override Beam #'positions = #'( 0.0 . -0.3 )
-angleBeamTwo = \once \override Beam #'positions = #'( -2.7 . -0.1 )
-angleBeamThree = \once \override Beam #'positions = #'( -1.2 . -2.3 )
-angleBeamFour = \once \override Beam #'positions = #'( 0.0 . -0.2 )
-angleBeamFive = \once \override Beam #'positions = #'( -3.1 . -3.3 )
-angleBeamSix = \once \override Beam #'positions = #'( -1.0 . -2.2 )
-angleBeamSeven = \once \override Beam #'positions = #'( 0.9 . 0.8 )
-angleBeamEight = \once \override Beam #'positions = #'( 2.5 . 2.9 )
-angleBeamNine = \once \override Beam #'positions = #'( 0.6 . 1.4 )
+angleBeamOne = \once \override Beam.positions = #'( 0.0 . -0.3 )
+angleBeamTwo = \once \override Beam.positions = #'( -2.7 . -0.1 )
+angleBeamThree = \once \override Beam.positions = #'( -1.2 . -2.3 )
+angleBeamFour = \once \override Beam.positions = #'( 0.0 . -0.2 )
+angleBeamFive = \once \override Beam.positions = #'( -3.1 . -3.3 )
+angleBeamSix = \once \override Beam.positions = #'( -1.0 . -2.2 )
+angleBeamSeven = \once \override Beam.positions = #'( 0.9 . 0.8 )
+angleBeamEight = \once \override Beam.positions = #'( 2.5 . 2.9 )
+angleBeamNine = \once \override Beam.positions = #'( 0.6 . 1.4 )
 
 nb = \noBreak
 

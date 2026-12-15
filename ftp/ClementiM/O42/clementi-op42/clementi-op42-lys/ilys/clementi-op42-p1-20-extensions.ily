@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 %\include "definitions.ily"
 
 inlineScoreExtensionsExOne = \markup {
@@ -10,32 +10,32 @@ inlineScoreExtensionsExOne = \markup {
       \set Staff.instrumentName = \markup{\larger{\concat{R.H. \super d}}}
       \cadenzaOn
       \clef treble
-      \once \override Beam #'auto-knee-gap = #1
-      \once \override Beam #'positions = #'(-1.3 . -1.3)
+      \once \override Beam.auto-knee-gap = #1
+      \once \override Beam.positions = #'(-1.3 . -1.3)
       c8-1[ c'-5]
       b-1[ a'-5] g-4[ c,-1] c'4-5
       \bar "||"
       \stopStaff
-      \once \override TextScript #'extra-offset = #'(0.8 . 5.2 )
+      \once \override TextScript.extra-offset = #'(0.8 . 5.2 )
       \hideNotes
       b,4-\markup{\larger{\concat{L.H. \super d}}} b2.
       \startStaff
       \clef bass
       \unHideNotes
-      \once \override Beam #'auto-knee-gap = #1
-      \once \override Beam #'positions = #'( 1.0 . 1.2 )
+      \once \override Beam.auto-knee-gap = #1
+      \once \override Beam.positions = #'( 1.0 . 1.2 )
       c,8-1[ c,-5]
       d-1[ e,-5] f-4[ c'-1] c,4-5
       \bar "||"
       \stopStaff
-      \once \override TextScript #'extra-offset = #'(0.8 . 5.2 )
+      \once \override TextScript.extra-offset = #'(0.8 . 5.2 )
       \hideNotes
       d'4-\markup{\larger{\concat{R.H. \super d}}} d2.
       \startStaff
       \clef treble
       \unHideNotes
-      \once \override Beam #'auto-knee-gap = #1
-      \once \override Beam #'positions = #'(-1 . -1)
+      \once \override Beam.auto-knee-gap = #1
+      \once \override Beam.positions = #'(-1 . -1)
       c'16-1[ c'-5]
       c-1[ c'-5]
       \bar "||"
@@ -57,12 +57,12 @@ inlineScoreExtensionsExTwo = \markup {
       \clef bass
       \unHideNotes
       c,,16-5[ c'-1]
-      \once \override Beam #'auto-knee-gap = #1
-      \once \override Beam #'positions = #'(1.7 . 1.7)
+      \once \override Beam.auto-knee-gap = #1
+      \once \override Beam.positions = #'(1.7 . 1.7)
       c-5[ c'-1]
       \bar "||"
       \stopStaff
-      \once \override TextScript #'extra-offset = #'(0.8 . 5.2 )
+      \once \override TextScript.extra-offset = #'(0.8 . 5.2 )
       \hideNotes
       d,4-\markup{\larger{\concat{R.H. \super d}}} d2.
       \startStaff

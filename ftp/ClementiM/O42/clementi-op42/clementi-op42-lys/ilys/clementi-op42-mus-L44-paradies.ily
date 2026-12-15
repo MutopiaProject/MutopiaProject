@@ -1,38 +1,38 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLIV. Andante Allegretto by Paradies.
 
 %--------------------------Score-specific definitions
 global = { \key a \major \time 2/4 }
-shortenStemOne = \once \override Stem #'length-fraction = #(magstep -2.2 )
-shortenStemTwo = \once \override Stem #'length-fraction = #(magstep -2.0 )
-shortenStemThree = \once \override Stem #'length-fraction = #(magstep -2.5)
-alignBeamOne = \override Beam #'positions = #'(-4.8 . -5.8 )
-alignBeamTwo = \once \override Beam #'positions = #'(-4.2 . -2.7 )
-alignBeamThree = \once \override Beam #'positions = #'(-1.8 . -1.0 )
-alignBeamFour = \once \override Beam #'positions = #'( 0.2 . -1.0 )
-alignBeamFive = \once \override Beam #'positions = #'( 0.6 . 0.4 )
-moveFingeringOne = \once \override Voice.Fingering #'extra-offset = #'(0.0 . 0.5 )
-moveFingeringTwo = \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.5 )
-moveRestOne = \once \override  Voice.Rest #'extra-offset = #'( 0.6 . 0 )
-moveRestTwo = \once \override Voice.Rest #'extra-offset = #'(0.5 . 0)
-moveRestThree = \once \override Voice.Rest #'extra-offset = #'(1.2 . 0.1 )
-moveRestFour = \once \override Voice.Rest #'extra-offset = #'(0.8 . 0.0 )
-moveDynTxtOne = \once \override Voice.DynamicText #'extra-offset = #'(-1.9 . 1.9 )
-alwaysLessScriptPriority = \override Script #'script-priority = #-100
-ignoreRestCollision = \once \override Rest #'ignore-collision = ##t
-forceNoteShift = \once \override NoteColumn #'force-hshift = #-0.4
+shortenStemOne = \once \override Stem.length-fraction = #(magstep -2.2 )
+shortenStemTwo = \once \override Stem.length-fraction = #(magstep -2.0 )
+shortenStemThree = \once \override Stem.length-fraction = #(magstep -2.5)
+alignBeamOne = \override Beam.positions = #'(-4.8 . -5.8 )
+alignBeamTwo = \once \override Beam.positions = #'(-4.2 . -2.7 )
+alignBeamThree = \once \override Beam.positions = #'(-1.8 . -1.0 )
+alignBeamFour = \once \override Beam.positions = #'( 0.2 . -1.0 )
+alignBeamFive = \once \override Beam.positions = #'( 0.6 . 0.4 )
+moveFingeringOne = \once \override Voice.Fingering.extra-offset = #'(0.0 . 0.5 )
+moveFingeringTwo = \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.5 )
+moveRestOne = \once \override  Voice.Rest.extra-offset = #'( 0.6 . 0 )
+moveRestTwo = \once \override Voice.Rest.extra-offset = #'(0.5 . 0)
+moveRestThree = \once \override Voice.Rest.extra-offset = #'(1.2 . 0.1 )
+moveRestFour = \once \override Voice.Rest.extra-offset = #'(0.8 . 0.0 )
+moveDynTxtOne = \once \override Voice.DynamicText.extra-offset = #'(-1.9 . 1.9 )
+alwaysLessScriptPriority = \override Script.script-priority = #-100
+ignoreRestCollision = \once \override Rest.ignore-collision = ##t
+forceNoteShift = \once \override NoteColumn.force-hshift = #-0.4
 
-hidePiano = \tweak #'stencil ##f\p
+hidePiano = \tweak stencil ##f\p
 
-shapeTieOne = { \shape Tie #'((0 . 0.3) (0 . 0.9) (0 . 0.9) (0 . 0)) }
+shapeTieOne = { \shape #'((0 . 0.3) (0 . 0.9) (0 . 0.9) (0 . 0)) Tie }
 
 fingerThreeFive = \markup { \finger \concat { "3" \hspace #0.4 "5" } }
 fingerThreeTwo = \markup { \center-align \finger \concat { "  3" \hspace #0.4 "2" } }
-DCfermataText = \markup { \halign #-1.3 \raise #-4 \abs-fontsize #11 \override #'( baseline-skip . 2.2 ) \column { \halign #-1 "D.C."  \concat { "sin'" \hspace #0.3 "al  " \raise #0.8 \halign #-0.5 \musicglyph #"scripts.ufermata" } } }
+DCfermataText = \markup { \halign #-1.3 \raise #-4 \abs-fontsize #11 \override #'( baseline-skip . 2.2 ) \column { \halign #-1 "D.C."  \concat { "sin'" \hspace #0.3 "al  " \raise #0.8 \halign #-0.5 \musicglyph "scripts.ufermata" } } }
 DCalFine = \markup { \halign #-2.2 \raise #-6 \override #'(baseline-skip . 1.8)  \abs-fontsize #11 \column { \halign #-1 \concat{ "D.C." \hspace #0.3 "sin'" } "al  Fine." } }
-spacedPiano = \markup{ \column { \musicglyph #"p" \vspace #0.1 } }
+spacedPiano = \markup{ \column { \musicglyph "p" \combine \null \vspace #0.1 } }
 
 %----------------------------------------------------
 
@@ -138,15 +138,15 @@ LessonXLIVUpperTwo= \relative c'' {
   <d^3> \allowFingeringInStaff \moveFingeringTwo
   <a^1>]                                                                       | %18
   s2 \staffDown \stemUp                                                        | %19
-  \revert Beam #'positions
+  \revert Beam.positions
   d8\rest ais[ b fis]                                                          | %20
   s2                                                                           | %21
   c'8\rest gis s4                                                              | %22
   \once \allowFingeringInStaff \stemDown
   <e_1>2                                                                       | %23
   \staffUp s2                                                                  | %24  -Must move one voice to uppers staff for proper double-fermata layout
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \mark \markup { \musicglyph "scripts.ufermata" }
   s2                                                                           | %25
   s2                                                                           | %26
   s2                                                                           | %27
@@ -338,7 +338,7 @@ LessonXLIVLowerOne= \relative c {
   e4 e\rest                                                                    | %61
   s2                                                                           | %62
   s2                                                                           | %63
-  \once \override Stem #'no-stem-extend = ##t \shortenStemThree
+  \once \override Stem.no-stem-extend = ##t \shortenStemThree
   \stemDown cis2 ~                                                             | %64
   \shiftOff cis                                                                | %65
   a8\rest^\spacedPiano \stemUp cis, fis4 ~                                     | %66
@@ -383,8 +383,8 @@ LessonXLIVLowerTwo= \relative c {
   fis8-4[ e'-1 fis-2 d-3]                                                      | %22
   \stemDown b,4\rest e                                                         | %23
   \stemUp a,2                                                                  | %24
-  % \override Staff.RehearsalMark #'direction = #DOWN
-  % \mark \markup { \musicglyph #"scripts.dfermata" }  ------------> This is causing warnings
+  % \override Staff.RehearsalMark.direction = #DOWN
+  % \mark \markup { \musicglyph "scripts.dfermata" }  ------------> This is causing warnings
   s2 \stemNeutral                                                              | %25
   <e''_3>2                                                                     | %26
   s2                                                                           | %27
@@ -397,7 +397,7 @@ LessonXLIVLowerTwo= \relative c {
   b4 r                                                                         | %45
   a4 gis8 a                                                                    | %46
   b2                                                                           | %47
-  \once \override  Voice.Tie #'transparent = ##t
+  \once \override  Voice.Tie.transparent = ##t
   e,2 ~ \hideNotes                                                             | %48
   %-----holding the note for spacing only
   e2 \unHideNotes                                                              | %49

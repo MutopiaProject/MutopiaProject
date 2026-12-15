@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 %\include "articulate.ly"  %--articulate script generates MIDI errors and misalignemnt in sound output (v2.16.1)- disabled
 \include "clementi-op42-mus-L15-scarlatti.ily"
 

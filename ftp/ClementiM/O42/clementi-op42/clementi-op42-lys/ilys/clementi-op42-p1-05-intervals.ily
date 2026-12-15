@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreSemitones = \markup {
   " " \general-align #Y #CENTER
@@ -34,7 +34,7 @@ inlineScoreDiatonicScale = \markup {
         \clef bass
         \cadenzaOn
         \stemDown
-        \override TextScript #'extra-offset = #'(2 . 4)
+        \override TextScript.extra-offset = #'(2 . 4)
         \stemDown
         c4(_\markup{whole}_\markup{tone}
         d)(_\markup{whole}_\markup{tone}
@@ -68,7 +68,7 @@ inlineScoreIntervals = \markup {
         \clef bass
         \cadenzaOn
         \stemDown
-        \override TextScript #'extra-offset = #'(2 . 4)
+        \override TextScript.extra-offset = #'(2 . 4)
         \stemDown
         c4(_\markup{" 2" \super d} d) \bar "|"
         c(_\markup{" 3" \super d} e)  \bar "|"
@@ -91,7 +91,7 @@ inlineScoreHarmonyExample = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c'{

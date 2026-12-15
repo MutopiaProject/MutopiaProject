@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXVI. Minuet in Samson, by Handel.
@@ -42,8 +42,8 @@ LessonXXVIUpperAii = \relative c'{
   %UPPER SEGNO TO FIRST VOLTA & FINE
   %LINE 2  FROM SEGNO
   <g' d b>4.|
-  \once \override Score.RehearsalMark #'font-size = #2
-  \mark \markup { \musicglyph #"scripts.segno" }
+  \once \override Score.RehearsalMark.font-size = #2
+  \mark \markup { \musicglyph "scripts.segno" }
   b,8-1 c8.\trill b32 c|
   d16-3 c d b e8^\switchFourOne|
   fis-2 g8.\trill fis32 g|
@@ -79,7 +79,7 @@ LessonXXVIUpperAii = \relative c'{
     }
   >>
   <g' d b>4.|
-  \bar ":|:"
+  \bar ":..:"
 }
 
 LessonXXVIUpperA ={ \repeat volta 2 { \LessonXXVIUpperAi \LessonXXVIUpperAii } }
@@ -160,8 +160,8 @@ LessonXXVIUpperB = \relative c''{
     }
   >>
   <g' d b>4.|
-  \once \override Score.RehearsalMark #'font-size = #2
-  \mark \markup {\musicglyph #"scripts.segno" }
+  \once \override Score.RehearsalMark.font-size = #2
+  \mark \markup {\musicglyph "scripts.segno" }
   %\markup {"D.C. al Segno"}
   \bar "|."
 }
@@ -193,8 +193,8 @@ LessonXXVILowerAi = \relative c'{
 LessonXXVILowerAii = \relative c{
   %LOWER SEGNO TO FIRST VOLTA & FINE
   g-3 b-2 d-1|
-  \once \override Score.RehearsalMark #'font-size = #2
-  \mark \markup {\musicglyph #"scripts.segno" }
+  \once \override Score.RehearsalMark.font-size = #2
+  \mark \markup {\musicglyph "scripts.segno" }
   g-2 a-1 d,-5|
   b'-1 g-3 c-1|
   a-2 b-1 g-2|
@@ -216,7 +216,7 @@ LessonXXVILowerAii = \relative c{
   g d e|
   c d d,|
   <<{g4.|}\\{s4 s16 s32 s32^\markup{\right-align "Fine."}|}>>|
-  \bar ":|:"
+  \bar ":..:"
 }
 LessonXXVILowerA= { \repeat volta 2 { \LessonXXVILowerAi \LessonXXVILowerAii } }
 

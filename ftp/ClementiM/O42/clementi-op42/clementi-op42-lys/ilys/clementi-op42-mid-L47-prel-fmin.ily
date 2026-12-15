@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L47-prel-fmin.ily"
 
 % LESSON XLVII. Prelude in F minor.

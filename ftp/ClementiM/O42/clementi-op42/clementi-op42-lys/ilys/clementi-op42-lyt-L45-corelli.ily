@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L45-corelli.ily"
 
 % LESSON XLIV. Adagio by Corelli (in F # Minor).

@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L24-dussek.ily"
 
 % LESSON XXIV.  Andantino, ma Moderato e con espressione, by Dussek.

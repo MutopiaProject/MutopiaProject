@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLIX. Gavotta by Corelli.
@@ -10,8 +10,8 @@ global = { \key e \major \time 2/4 }
 setTempo = { \tempo 4=105 \hideTempo }
 staffDown = \change Staff = "lower"
 paddedPiano = \markup { \column { " " \dynamic "p" } }
-hideP = \tweak #'stencil ##f\p
-angleBeamOne = \once \override Beam #'positions = #'( -1.2 . 0.2 )
+hideP = \tweak stencil ##f\p
+angleBeamOne = \once \override Beam.positions = #'( -1.2 . 0.2 )
 nb = \noBreak
 
 %--------------------------- TYPESET

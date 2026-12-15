@@ -1,10 +1,10 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLIII: Minuet by Scarlatti
 
 %-------definitions
-adjustSlurOne = \once \override Slur #'control-points = #'( ( 1.1556 . 2.191) ( 1.5143 . 2.291) ( 2.0722 . 2.012) ( 2.132 . 1.594) )
+adjustSlurOne = \once \override Slur.control-points = #'( ( 1.1556 . 2.191) ( 1.5143 . 2.291) ( 2.0722 . 2.012) ( 2.132 . 1.594) )
 
 global = {\key c \minor  \time 3/4}
 
@@ -36,9 +36,9 @@ LessonXLIIIUpperVoiceOne= \relative c''{
     d,-1 d'-5 c b c-5 g-2  | %18
     f-1 d'-5 f,d'ees,c' |  %19
     d,-1 d'-5 c b c-5 g-2 | % 20
-    \once \override Beam #'positions = #'(3.7 . 3.7)
+    \once \override Beam.positions = #'(3.7 . 3.7)
     \stemUp f8-1 f' ees d ees-5 g,-2 | %21
-    \once \override Beam #'positions = #'(0.2 . 0)
+    \once \override Beam.positions = #'(0.2 . 0)
     f8-1[ \stemDown f'] \stemUp \grace f16 \stemNeutral ees8[ d] ees-4[ c-2] | %22
     d8-3 f-5 c4-3( b)\trill | %23
     \hideAccidental b2( c4) | %24
