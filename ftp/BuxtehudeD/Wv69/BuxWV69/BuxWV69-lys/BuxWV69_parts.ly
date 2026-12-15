@@ -1,4 +1,4 @@
-\version "2.13.3"
+\version "2.26.0"
 mystaffsize = #20
 \include "style.ily"
 \include "common.ily"
@@ -30,13 +30,13 @@ mystaffsize = #20
 \layout{
   \context {
     \Score
-    %	\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
-    \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+    %	\override VerticalAlignment.max-stretch = #ly:align-interface::calc-max-stretch
+    \override SpacingSpanner.common-shortest-duration = \musicLength 8
   }
   \context {
     \Staff
-    %	\override VerticalAxisGroup #'minimum-Y-extent = #'(-4.0 . 4.0)
-    %	beatLength = #(ly:make-moment 1 2)
+    %	\override VerticalAxisGroup.minimum-Y-extent = #'(-4.0 . 4.0)
+    %	beatLength = \musicLength 2
   }
 }
 global={
