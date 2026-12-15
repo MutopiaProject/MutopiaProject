@@ -12,7 +12,6 @@
   >>
   \header {
     titre = "Les suivantes des coquettes"
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 208 }
