@@ -13,7 +13,6 @@
       chantée par M \translate #'(-0.5 . 0.5) \tiny elle Hylaire,
       suivante des coquettes
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

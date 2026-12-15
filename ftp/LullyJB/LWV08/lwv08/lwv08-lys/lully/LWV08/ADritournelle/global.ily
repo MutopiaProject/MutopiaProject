@@ -1,6 +1,6 @@
 \key re \minor
 \time 3/4
 s2.*13
-\bar ":|:"
+\bar ":..:"
 s2.*13
-\bar ":|"
+\bar ":|."
