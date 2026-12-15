@@ -20,7 +20,7 @@
 % because of in the current form some lines are shifted vertically for a better
 % design.
 
-\version "2.10.12"
+\version "2.26.0"
 %lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
@@ -28,7 +28,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   filename      =       "chp-10-01-a4.ly"
   title         =       \markup \fontsize #1 { Etüde C-Dur }
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
-  opus          =       \markup \center-align { \fontsize #-11 " " \normalsize "Opus 10 Nr. 1" }
+  opus          =       \markup \center-column { \fontsize #-11 " " \normalsize "Opus 10 Nr. 1" }
   enteredby     =       "Roland Goretzki"
 
   mutopiatitle           =       "Etüde C-Dur"
@@ -45,7 +45,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   lastupdated            =       "2007-01-25"
 
   footer = "Mutopia-2007/01/25-914"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -56,16 +56,16 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   % A4
   top-margin = .6\cm            % A4
   left-margin = 1\cm            % A4
-  page-top-space = .8\cm        % A4
+  obsolete-page-top-space = .8\cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)        % A4
   line-width = 19.3\cm          % A4
   paper-width = 21\cm           % A4
   paper-height = 29.7\cm        % A4
-  before-title-space = 0\cm     % A4
+  obsolete-before-title-space = 0\cm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)     % A4
   print-first-page-number = ##f % A4
   print-page-number = ##t       % A4
   % fuer sichtbares midi:        % A4
-  %between-system-padding = #30  % A4
-  between-system-padding = #4   % A4
+  %obsolete-between-system-padding = #30  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  % A4
+  obsolete-between-system-padding = #4  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)   % A4
   ragged-bottom=##f             % A4
   ragged-last-bottom=##f        % A4
   bottom-margin = .6\cm         % A4
@@ -83,13 +83,13 @@ unten = \change Staff = down
 rauf = { \stemNeutral\oben }
 runter = { \unten }
 %
-PH = \sustainUp
-PR = \sustainDown
+PH = \sustainOff
+PR = \sustainOn
 %
 OKTAVA = \markup { \bold\fontsize #3.5 \italic "8" }
 %
-ACHTan = #(set-octavation 1)
-ACHTaus = #(set-octavation 0)
+ACHTan = \ottava #1
+ACHTaus = \ottava #0
 %
 FF = \markup { \dynamic ff }
 FORTE = \markup { \dynamic f }
@@ -118,78 +118,78 @@ md = \markup { \italic m.d. }
 ms = \markup { \italic m.s. }
 mg = \markup { \italic m.g. }
 %
-rot = \once\override TextScript #'color = #red
-rotfinger = \override Fingering #'color = #red
-gruenfinger = \override Fingering #'color = #green
+rot = \once\override TextScript.color = #red
+rotfinger = \override Fingering.color = #red
+gruenfinger = \override Fingering.color = #green
 %
 oktava = \markup { \finger\bold\fontsize #1.8 \italic "8" }
 %
-KopfMerge = \override Staff.NoteCollision #'merge-differently-headed = ##t
-einzelKopfMerge = \once\override Staff.NoteCollision #'merge-differently-headed = ##t
-PunktMerge = \override Staff.NoteCollision #'merge-differently-dotted = ##t
-einzelPunktMerge = \once\override Staff.NoteCollision #'merge-differently-dotted = ##t
+KopfMerge = \override Staff.NoteCollision.merge-differently-headed = ##t
+einzelKopfMerge = \once\override Staff.NoteCollision.merge-differently-headed = ##t
+PunktMerge = \override Staff.NoteCollision.merge-differently-dotted = ##t
+einzelPunktMerge = \once\override Staff.NoteCollision.merge-differently-dotted = ##t
 %
-Axdefault = #(set-accidental-style 'default)
-Axforget = #(set-accidental-style 'forget)
-Axpiano = #(set-accidental-style 'piano)
-Axmodern = #(set-accidental-style 'modern)
-AxpianoVorsicht = #(set-accidental-style 'piano-cautionary)
+Axdefault = \accidentalStyle default
+Axforget = \accidentalStyle forget
+Axpiano = \accidentalStyle piano
+Axmodern = \accidentalStyle modern
+AxpianoVorsicht = \accidentalStyle piano-cautionary
 %
-VollRatio = \once\override Slur #'ratio = #'1
+VollRatio = \once\override Slur.ratio = #'1
 %
 %Triole = #(override-auto-beam-setting '(end * * 2 3) 1 8)
 %
-%ViertelBalken = \set Staff.beatLength = #(ly:make-moment 1 4)
+%ViertelBalken = \set Staff.beatLength = \musicLength 4
 %
-TriolenZahlOben = \override TupletBracket #'direction = #1
-TriolenZahlUnten = \override TupletBracket #'direction = #-1
-KlammerOben = \override TupletBracket #'direction = #1
-KlammerUnten = \override TupletBracket #'direction = #-1
-KlammerWeg = \override TupletBracket #'bracket-visibility = ##f
-KlammerAn = \override TupletBracket #'bracket-visibility = ##t
-TriolenZahlWeg = \override TupletNumber #'transparent = ##t
-TriolenZahl = \override TupletNumber #'transparent = ##f
+TriolenZahlOben = \override TupletBracket.direction = #1
+TriolenZahlUnten = \override TupletBracket.direction = #-1
+KlammerOben = \override TupletBracket.direction = #1
+KlammerUnten = \override TupletBracket.direction = #-1
+KlammerWeg = \override TupletBracket.bracket-visibility = ##f
+KlammerAn = \override TupletBracket.bracket-visibility = ##t
+TriolenZahlWeg = \override TupletNumber.transparent = ##t
+TriolenZahl = \override TupletNumber.transparent = ##f
 %
 KlammerUndZahlWeg = {
-  \override TupletNumber #'transparent = ##t \override
-  TupletBracket #'bracket-visibility = ##f
+  \override TupletNumber.transparent = ##t \override
+  TupletBracket.bracket-visibility = ##f
 }
 %
 KlammerUndZahlAn = {
-  \override TupletNumber #'transparent = ##f \override
-  TupletBracket #'bracket-visibility = ##t
+  \override TupletNumber.transparent = ##f \override
+  TupletBracket.bracket-visibility = ##t
 }
 %
-HalbeSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 2)
-ViertelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 4)
-AchtelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 8)
+HalbeSpanner = \tupletSpan 2
+ViertelSpanner = \tupletSpan 4
+AchtelSpanner = \tupletSpan 8
 %
-SehrBreitKeil = \override Hairpin #'height = #'.95
-BreitKeil = \override Hairpin #'height = #'.8
-SchmalKeil = \override Hairpin #'height = #'.5
-NormalKeil = \revert Hairpin #'height
-onceSehrBreitKeil = \once\override Hairpin #'height = #'.95
-onceBreitKeil = \once\override Hairpin #'height = #'.8
-onceSchmalKeil = \once\override Hairpin #'height = #'.5
+SehrBreitKeil = \override Hairpin.height = #'.95
+BreitKeil = \override Hairpin.height = #'.8
+SchmalKeil = \override Hairpin.height = #'.5
+NormalKeil = \revert Hairpin.height
+onceSehrBreitKeil = \once\override Hairpin.height = #'.95
+onceBreitKeil = \once\override Hairpin.height = #'.8
+onceSchmalKeil = \once\override Hairpin.height = #'.5
 %
-NormalePause = \revert Staff.Rest #'extra-offset
-NormalerText = \revert TextScript #'extra-offset
-NormaleDynamik = \revert DynamicText #'extra-offset
-NormalerBogen = \revert Slur #'extra-offset
+NormalePause = \revert Staff.Rest.extra-offset
+NormalerText = \revert TextScript.extra-offset
+NormaleDynamik = \revert DynamicText.extra-offset
+NormalerBogen = \revert Slur.extra-offset
 %
-KlammerR = \markup { \fontsize #'-2 \musicglyph #"accidentals.rightparen" }
-KlammerL = \markup { \fontsize #'-2 \musicglyph #"accidentals.leftparen" }
+KlammerR = \markup { \fontsize #'-2 \musicglyph "accidentals.rightparen" }
+KlammerL = \markup { \fontsize #'-2 \musicglyph "accidentals.leftparen" }
 KlammerPaar = \markup {
   \fontsize #'-2 {
-    \musicglyph #"accidentals.leftparen" \hspace #1 \musicglyph #"accidentals.rightparen"
+    \musicglyph "accidentals.leftparen" \hspace #1 \musicglyph "accidentals.rightparen"
   }
 }
 %
 FingerKursiv = {
-  \once\override Fingering #'font-encoding = #'text
-  \once\override Fingering #'font-series = #'bold
-  \once\override Fingering #'font-size = #-1
-  \once\override Fingering #'font-shape = #'italic
+  \once\override Fingering.font-encoding = #'text
+  \once\override Fingering.font-series = #'bold
+  \once\override Fingering.font-size = #-1
+  \once\override Fingering.font-shape = #'italic
 }
 %
 %
@@ -212,115 +212,115 @@ FingerKursiv = {
                                          'symbol layout)))
 %
 % Artikel: --------------------------------------------------------------- %
-#(define* (Artikel dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once)))
+$(define* (Artikel dx dy #:optional once)
+   (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once))
 %
 % Balken: --------------------------------------------------------------- %
-#(define* (Balken dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Beam 'positions (cons dx dy) once)))
+$(define* (Balken dx dy #:optional once)
+   (mus:override 'Bottom 'Beam 'positions (cons dx dy) once))
 %
 % BogenKurve: --------------------------------------------------------------- %
-#(define* (BogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'height-limit dy once)))
+$(define* (BogenKurve dy #:optional once)
+   (mus:override 'Bottom 'Slur 'height-limit dy once))
 %
 % Bogen: --------------------------------------------------------------- %
-#(define* (Bogen dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once)))
+$(define* (Bogen dx dy #:optional once)
+   (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once))
 %
 % Dynamik: --------------------------------------------------------------- %
-#(define* (Dynamik dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once)))
+$(define* (Dynamik dx dy #:optional once)
+   (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once))
 %
 % Finger: --------------------------------------------------------------- %
-#(define* (Finger dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once)))
+$(define* (Finger dx dy #:optional once)
+   (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once))
 %
 % GanztaktPause: --------------------------------------------------------------- %
-#(define* (GanztaktPause dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once)))
+$(define* (GanztaktPause dx dy #:optional once)
+   (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once))
 %
 % Hals: --------------------------------------------------------------- %
-#(define* (Hals dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Stem 'length dy once)))
+$(define* (Hals dy #:optional once)
+   (mus:override 'Bottom 'Stem 'length dy once))
 %
 % HalteBogenKurve: --------------------------------------------------------------- %
-#(define* (HalteBogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Tie 'height-limit dy once)))
+$(define* (HalteBogenKurve dy #:optional once)
+   (mus:override 'Bottom 'Tie 'height-limit dy once))
 %
 % Tie: --------------------------------------------------------------- %
-#(define* (Tie dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once)))
+$(define* (Tie dx dy #:optional once)
+   (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once))
 %
 % Keil: --------------------------------------------------------------- %
-#(define* (Keil dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once)))
+$(define* (Keil dx dy #:optional once)
+   (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once))
 %
 % KeilWinkel: --------------------------------------------------------------- %
-#(define* (KeilWinkel dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Hairpin 'height dy once)))
+$(define* (KeilWinkel dy #:optional once)
+   (mus:override 'Bottom 'Hairpin 'height dy once))
 %
 % Oktave: --------------------------------------------------------------- %
-#(define* (Oktave dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'OttavaBracket 'extra-offset (cons dx dy) once)))
+$(define* (Oktave dx dy #:optional once)
+   (mus:override 'Bottom 'OttavaBracket 'extra-offset (cons dx dy) once))
 %
 % Pause: --------------------------------------------------------------- %
-#(define* (Pause dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
+$(define* (Pause dx dy #:optional once)
+   (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once))
 %
 % pause: --------------------------------------------------------------- %
-#(define* (pause dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Rest 'Y-offset dy once)))
+$(define* (pause dy #:optional once)
+   (mus:override 'Bottom 'Rest 'Y-offset dy once))
 %
 % Pedal: --------------------------------------------------------------- %
-#(define* (Pedal dx dy #:optional once)
-   (ly:export (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once)))
+$(define* (Pedal dx dy #:optional once)
+   (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once))
 %
 % PhrasierungsBogenKurve: --------------------------------------------------------------- %
-#(define* (PhrasierungsBogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once)))
+$(define* (PhrasierungsBogenKurve dy #:optional once)
+   (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once))
 %
 % PhBogen: --------------------------------------------------------------- %
-#(define* (PhBogen dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once)))
+$(define* (PhBogen dx dy #:optional once)
+   (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once))
 %
 % Ratio: --------------------------------------------------------------- %
-#(define* (Ratio dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'ratio dy once)))
+$(define* (Ratio dy #:optional once)
+   (mus:override 'Bottom 'Slur 'ratio dy once))
 %
 % Text: --------------------------------------------------------------- %
-#(define* (Text dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once)))
+$(define* (Text dx dy #:optional once)
+   (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once))
 %
 % Triole: --------------------------------------------------------------- %
-#(define* (Triole dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once)))
+$(define* (Triole dx dy #:optional once)
+   (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once))
 %
 % Klammer: --------------------------------------------------------------- %
-#(define* (Klammer dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once)))
+$(define* (Klammer dx dy #:optional once)
+   (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once))
 %
 %%%%%%%%%%%%%%%%%%%%%%   Ende des Definitionsteils   %%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-OKTplusIpunktVIII = { \once\override Staff.OttavaBracket #'extra-offset = #'(0 . 1.8) }
+OKTplusIpunktVIII = { \once\override Staff.OttavaBracket.extra-offset = #'(0 . 1.8) }
 
 rechts = \context Staff \relative c'{
   \context Voice = "rechts"
-  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
-  \override GrandStaff.InstrumentName #'font-size = #'3
+  { \override GrandStaff.InstrumentName.extra-offset = #'(-1.7 . -.6) }
+  \override GrandStaff.InstrumentName.font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 1 \hspace #-1 . } }
-  \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
-  \override Score.RehearsalMark #'self-alignment-X = #'-1
+  \once\override Score.RehearsalMark.extra-offset = #'(0 . 3)
+  \override Score.RehearsalMark.self-alignment-X = #'-1
   \mark \markup {
     Allegro {
       ( \fontsize #'-3 {
-        \general-align #Y #DOWN \note #"4" #.8
+        \general-align #Y #DOWN \note {4} #.8
       } \fontsize #'-2 { = 176 } )
     }
   }
-  \override Score.TextScript #'font-size = #0
-  \override Score.DynamicTextSpanner #'font-size = #0
-  \override Score.TextScript #'font-shape = #'italic
+  \override Score.TextScript.font-size = #0
+  \override Score.DynamicTextSpanner.font-size = #0
+  \override Score.TextScript.font-shape = #'italic
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   % =============== % TAKT  1:
   % ---- 1. Gruppe:
@@ -355,7 +355,7 @@ rechts = \context Staff \relative c'{
   c%N
   -4%F
   % ---- 4. Gruppe:
-  \once\override Staff.OttavaBracket #'extra-offset = #'(0 . .5)
+  \once\override Staff.OttavaBracket.extra-offset = #'(0 . .5)
   \ACHTan
   e->%N
   -5%F
@@ -437,7 +437,7 @@ rechts = \context Staff \relative c'{
   c%N
   %-X%F
   % ---- 4. Gruppe:
-  \override Staff.OttavaBracket #'extra-offset = #'(0 . 1)
+  \override Staff.OttavaBracket.extra-offset = #'(0 . 1)
   \ACHTan
   f->%N
   %-X%F
@@ -479,7 +479,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d%N
   -5%F
   c%N
@@ -560,7 +560,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -582,7 +582,7 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(.9 . 3.4)
+  \once\override Beam.positions = #'(.9 . 3.4)
   d%N
   -5%F
   c%N
@@ -644,7 +644,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   \runter
@@ -725,7 +725,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -823,7 +823,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -902,7 +902,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d%N
   -5%F
   h%N
@@ -984,7 +984,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -1145,7 +1145,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -1185,7 +1185,7 @@ rechts = \context Staff \relative c'{
   c%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Staff.OttavaBracket #'shorten-pair = #'(0 . .1)
+  \once\override Staff.OttavaBracket.shorten-pair = #'(0 . .1)
   \ACHTan
   e%N
   %-X%F
@@ -1225,7 +1225,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   \stemUp
   dis%N
   -5%F
@@ -1305,7 +1305,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   h%N
@@ -1327,7 +1327,7 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(2.3 . 3.8)
+  \once\override Beam.positions = #'(2.3 . 3.8)
   g'!%N
   -5%F
   e%N
@@ -1375,7 +1375,7 @@ rechts = \context Staff \relative c'{
   e%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(2.3 . -.7)
+  \once\override Beam.positions = #'(2.3 . -.7)
   g%N
   -5%F
   c,%N
@@ -1388,7 +1388,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   fis'%N
   -5%F
   c%N
@@ -1470,7 +1470,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   \stemUp
   f%N
   -5%F
@@ -1535,7 +1535,7 @@ rechts = \context Staff \relative c'{
   _1%F2
   #(Text .6 -1.1 #t)
   c%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 2. Gruppe:
   \ACHTaus
@@ -1550,17 +1550,17 @@ rechts = \context Staff \relative c'{
   _1%F2
   #(Text .6 -1.1 #t)
   c%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 3. Gruppe:
   #(Text .6 3 #t)
   es%N
   -5%F
-  -\markup \center-align { { \finger 5 } }%F2
+  -\markup \center-column { { \finger 5 } }%F2
   #(Text .6 1.2 #t)
   b%N
   -4%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   es,%N
   -2%F
   _1%F2
@@ -1574,17 +1574,17 @@ rechts = \context Staff \relative c'{
   _5%F2
   #(Text .6 -1.1 #t)
   b%N
-  ^\markup \center-align { { \finger 4 } }%F
+  ^\markup \center-column { { \finger 4 } }%F
   _2%F2
   \runter
   #(Text .6 2.1 #t)
   es,%N
   -2%F
-  -\markup \center-align { { \finger 1 } }%F2
+  -\markup \center-column { { \finger 1 } }%F2
   #(Text .6 1.1 #t)
   c%N
   -1%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   % =============== % TAKT 31:
   % ---- 1. Gruppe:
   r%N
@@ -1595,11 +1595,11 @@ rechts = \context Staff \relative c'{
   #(Text .6 2 #t)
   es%N
   -2%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   #(Text .6 3.3 #t)
   a%N
   -4%F
-  -\markup \center-align { { \finger 5 } }%F2
+  -\markup \center-column { { \finger 5 } }%F2
   % ---- 2. Gruppe:
   \rauf
   es'%N
@@ -1620,7 +1620,7 @@ rechts = \context Staff \relative c'{
   _3%F2
   #(Text .6 -1.1 #t)
   c%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _1%F2
   es%N
   -2%F
@@ -1637,7 +1637,7 @@ rechts = \context Staff \relative c'{
   _3%F2
   #(Text .6 -1.1 #t)
   c%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   %_X%F2
   es%N
   -2%F
@@ -1649,41 +1649,41 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   es'%N
   -5%F
-  -\markup \center-align { { \finger 4 } }%F2
+  -\markup \center-column { { \finger 4 } }%F2
   as,%N
   -3%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   es%N
   -2%F
   _1%F2
   #(Text .6 -1.1 #t)
   ces%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 2. Gruppe:
   \ACHTaus
   es!%N
   -5%F
-  -\markup \center-align { { \finger 5 } }%F2
+  -\markup \center-column { { \finger 5 } }%F2
   as,%N
   -3%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   es%N
   -2%F
   _1%F2
   #(Text .6 -1.1 #t)
   ces%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 3. Gruppe:
   #(Text .6 3 #t)
   es%N
   -5%F
-  -\markup \center-align { { \finger 5 } }%F2
+  -\markup \center-column { { \finger 5 } }%F2
   #(Text .6 1.1 #t)
   as,%N
   -3%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   es%N
   -2%F
   _1%F2
@@ -1691,7 +1691,7 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemUp
   es%N
   -5%F
@@ -1700,11 +1700,11 @@ rechts = \context Staff \relative c'{
   #(Text .6 3.5 #t)
   as,%N
   -3%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   #(Text .6 2 #t)
   es%N
   -2%F
-  _\markup \center-align { { \finger 1 } }%F2
+  _\markup \center-column { { \finger 1 } }%F2
   #(Text 1.5 1.8 #t)
   ces!%N
   -1%F
@@ -1721,7 +1721,7 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(1.1 . 3)
+  \once\override Beam.positions = #'(1.1 . 3)
   #(Text .3 -1.7 #t)
   d%N
   -5%F
@@ -1784,7 +1784,7 @@ rechts = \context Staff \relative c'{
   b%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   \stemUp
   d%N
   -5%F
@@ -1899,7 +1899,7 @@ rechts = \context Staff \relative c'{
   -1%F
   _2%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam.positions = #'(9.8 . 6.8)
   \stemUp
   cis%N
   -5%F
@@ -2255,7 +2255,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -2289,7 +2289,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis%N
   -5%F
   \runter
@@ -2315,11 +2315,11 @@ rechts = \context Staff \relative c'{
   #(Text .6 2 #t)
   e%N
   -2%F
-  -\markup \center-align { { \finger 1 } }%F2
+  -\markup \center-column { { \finger 1 } }%F2
   #(Text .6 3 #t)
   gis%N
   -3%F
-  -\markup \center-align { { \finger 2 } }%F2
+  -\markup \center-column { { \finger 2 } }%F2
   % ---- 2. Gruppe:
   \rauf
   e'%N
@@ -2340,7 +2340,7 @@ rechts = \context Staff \relative c'{
   _5%F2
   #(Text .6 -1.1 #t)
   h%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   e%N
   -2%F
@@ -2355,7 +2355,7 @@ rechts = \context Staff \relative c'{
   _5%F2
   #(Text .6 -1.1 #t)
   h%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   e%N
   -2%F
@@ -2376,7 +2376,7 @@ rechts = \context Staff \relative c'{
   _1%F2
   #(Text .6 -1.1 #t)
   h%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 2. Gruppe:
   \ACHTaus
@@ -2393,14 +2393,14 @@ rechts = \context Staff \relative c'{
   _1%F2
   #(Text .6 -1.1 #t)
   h%N
-  ^\markup \center-align { { \finger 1 } }%F
+  ^\markup \center-column { { \finger 1 } }%F
   _3%F2
   % ---- 3. Gruppe:
   #(Text .6 3 #t)
   #(Keil -.6 5.7 #t)
   e%N
   -5%F
-  -\markup \center-align { { \finger 5 } }%F2
+  -\markup \center-column { { \finger 5 } }%F2
   \>
   gis,%N
   -3%F
@@ -2414,7 +2414,7 @@ rechts = \context Staff \relative c'{
   _3%F2
   _\KlammerR
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(12.3 . 9.3)
+  \once\override Beam.positions = #'(12.3 . 9.3)
   f'!%N
   -5%F
   h,%N
@@ -2497,7 +2497,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -2579,7 +2579,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 8.3)
+  \once\override Beam.positions = #'(10.3 . 8.3)
   d%N
   -5%F
   c%N
@@ -2660,7 +2660,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -2682,7 +2682,7 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(1.2 . 3.1)
+  \once\override Beam.positions = #'(1.2 . 3.1)
   d%N
   -5%F
   c%N
@@ -2743,7 +2743,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   \runter
@@ -2824,7 +2824,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -2847,11 +2847,11 @@ rechts = \context Staff \relative c'{
   #(Text .6 2.3 #t)
   f%N
   -2%F
-  _\markup \center-align { { \finger 2 } }%F2
+  _\markup \center-column { { \finger 2 } }%F2
   #(Text .6 4.3 #t)
   c'%N
   -4%F
-  _\markup \center-align { { \finger 5 } }%F2
+  _\markup \center-column { { \finger 5 } }%F2
   % ---- 2. Gruppe:
   \rauf
   f%N
@@ -2924,7 +2924,7 @@ rechts = \context Staff \relative c'{
   c%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   es->%N
   -5%F
   c%N
@@ -3081,7 +3081,7 @@ rechts = \context Staff \relative c'{
   h,%N
   -1%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   h%N
@@ -3160,7 +3160,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e%N
   -5%F
   h%N
@@ -3241,7 +3241,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   f%N
   -5%F
   h,%N
@@ -3332,7 +3332,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   \!
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   #(Keil -.6 5.5 #t)
   f!%N
   -5%F
@@ -3416,7 +3416,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam.positions = #'(9.8 . 6.8)
   d%N
   -5%F
   \runter
@@ -3667,7 +3667,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   \!
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(12.8 . 9.8)
+  \once\override Beam.positions = #'(12.8 . 9.8)
   \stemUp
   c%N
   -5%F
@@ -3694,7 +3694,7 @@ rechts = \context Staff \relative c'{
 
 links =  \context Staff \relative c{
   \context Voice = "links"
-  { \override NoteColumn #'force-hshift = #0 }
+  { \override NoteColumn.force-hshift = #0 }
   #(Tie 0 -.3 #t)
   <c, c'>1 ~                                       % TAKT  1
   <c c'>                                           % TAKT  2
@@ -3766,7 +3766,7 @@ links =  \context Staff \relative c{
   \stemNeutral <h h'>2. \stemDown
   #(Finger -.2 -.3 #t) <h-2>4                    % TAKT 46
   \break
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 2))
   \stemNeutral <e, e'>1 ~                          % TAKT 47
   <e e'>2. <d d'>4                                 % TAKT 48
@@ -3807,23 +3807,23 @@ links =  \context Staff \relative c{
   <e' e'>-\markup { \finger 5 - \finger 4 }        % TAKT 66
   d-\markup { \finger 5 - \finger 2 }              % TAKT 67
   <g, g'>                                          % TAKT 68
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -2))                 % ohne Zeilen-Korrektur
   c-\markup { \finger 2 - \finger 5 } ~            % TAKT 69
   <c c'>                                           % TAKT 70
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -1) (Y-offset . 25)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . -1))                 % ohne Zeilen-Korrektur
   c-\markup { \finger 3 - \finger 2 }              % TAKT 71
   <g g'>                                           % TAKT 72
   <g g'> ~                                         % TAKT 73
   <g g'>                                           % TAKT 74
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 5) (Y-offset . 82)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . 5))                 % ohne Zeilen-Korrektur
   <g g'> ~                                         % TAKT 75
   <g g'>                                           % TAKT 76
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 0) (Y-offset . 112)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
   <c, c'> \PR ~                                    % TAKT 77
@@ -3833,21 +3833,21 @@ links =  \context Staff \relative c{
 
 MIDIrechts = \context Staff \relative c'{
   \context Voice = "MIDIrechts"
-  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
-  \override GrandStaff.InstrumentName #'font-size = #'3
+  { \override GrandStaff.InstrumentName.extra-offset = #'(-1.7 . -.6) }
+  \override GrandStaff.InstrumentName.font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 1 \hspace #-1 . } }
-  \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
-  \override Score.RehearsalMark #'self-alignment-X = #'-1
+  \once\override Score.RehearsalMark.extra-offset = #'(0 . 3)
+  \override Score.RehearsalMark.self-alignment-X = #'-1
   \mark \markup {
     Allegro {
       ( \fontsize #'-3 {
-        \general-align #Y #DOWN \note #"4" #.8
+        \general-align #Y #DOWN \note {4} #.8
       } \fontsize #'-2 { = 176 } )
     }
   }
-  \override Score.TextScript #'font-size = #0
-  \override Score.DynamicTextSpanner #'font-size = #0
-  \override Score.TextScript #'font-shape = #'italic
+  \override Score.TextScript.font-size = #0
+  \override Score.DynamicTextSpanner.font-size = #0
+  \override Score.TextScript.font-shape = #'italic
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   % ============================================= % MIDIrechts Takt  1:
   %         \set Score.skipTypesetting = ##t %%%% AB HIER
@@ -3859,7 +3859,7 @@ MIDIrechts = \context Staff \relative c'{
   e-> c g c,
   \ACHTaus e-> c g c,
   \stemDown e-> c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemNeutral e-> c \runter g c,
   % ============================================= % MIDIrechts Takt  3:
   \stemUp r c a' c
@@ -3870,7 +3870,7 @@ MIDIrechts = \context Staff \relative c'{
   e c a c,
   \ACHTaus e c a c,
   \stemDown e c a c,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   \stemNeutral d c \runter a c,
   % ============================================= % MIDIrechts Takt  5:
   \stemUp r h g' h
@@ -3882,13 +3882,13 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus d a fis c
   \stemDown d a fis c
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d \runter a fis c
   % ============================================= % MIDIrechts Takt  7:
   \stemUp r
-  \once\override Beam #'positions = #'(-5.4 . -3.4)
+  \once\override Beam.positions = #'(-5.4 . -3.4)
   c f!  as
-  \once\override Beam #'positions = #'(.9 . 3.4)
+  \once\override Beam.positions = #'(.9 . 3.4)
   \rauf d c f as
   d c f as
   \ACHTan d c f as
@@ -3896,7 +3896,7 @@ MIDIrechts = \context Staff \relative c'{
   d g, f h,
   \ACHTaus d g, f h,
   d g, f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis-> \runter g, f h,
   % ============================================= % MIDIrechts Takt  9:
   \stemUp r c g' c
@@ -3908,7 +3908,7 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus e c g c,
   \stemDown e c g c,
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e c \runter g c,
   % ============================================= % MIDIrechts Takt 11:
   \stemUp r c f c'
@@ -3920,7 +3920,7 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus e c fis, c
   \stemDown e c fis, c
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e c \runter fis, c
   % ============================================= % MIDIrechts Takt 13:
   \stemUp r c g' c
@@ -3931,7 +3931,7 @@ MIDIrechts = \context Staff \relative c'{
   d h g h,
   \ACHTaus d h g h,
   d h g h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d h \runter g h,
   % ============================================= % MIDIrechts Takt 15:
   \stemUp r d g d'
@@ -3942,11 +3942,11 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 17:
   \stemUp r
-  \once\override Beam #'positions = #'(-1.2 . .8)
+  \once\override Beam.positions = #'(-1.2 . .8)
   e c' \rauf e
   f e c' e
   f e c' e
@@ -3967,7 +3967,7 @@ MIDIrechts = \context Staff \relative c'{
   e c a c,
   \ACHTaus e c a c,
   \stemDown e c a c,
-  %\once\override Beam #'positions = #'(10.8 . 7.8)
+  %\once\override Beam.positions = #'(10.8 . 7.8)
   \stemNeutral e c a c,
   %\stemNeutral e c \runter a c,
   % ============================================= % MIDIrechts Takt 21:
@@ -3980,7 +3980,7 @@ MIDIrechts = \context Staff \relative c'{
   dis h a h,
   \ACHTaus dis h a h,
   dis h a h,
-  %\once\override Beam #'positions = #'(10.3 . 7.3)
+  %\once\override Beam.positions = #'(10.3 . 7.3)
   \stemUp dis h a h,
   %\stemUp dis \runter h a h,
   % ============================================= % MIDIrechts Takt 23:
@@ -3993,21 +3993,21 @@ MIDIrechts = \context Staff \relative c'{
   e h gis h,
   \ACHTaus e h gis h,
   e h gis h,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e h \runter gis h,
   % ============================================= % MIDIrechts Takt 25:
   \stemUp r e a cis
-  \once\override Beam #'positions = #'(2.3 . 3.8)
+  \once\override Beam.positions = #'(2.3 . 3.8)
   \rauf g'!  e a cis
   g'!  e a cis
   g'!  cis, a e
   % ============================================= % MIDIrechts Takt 26:
   g' c,!  a e
   g c, a e
-  \once\override Beam #'positions = #'(2.3 . -.7)
+  \once\override Beam.positions = #'(2.3 . -.7)
   g c, \runter a e
   \rauf
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   fis' c \runter a d,
   % ============================================= % MIDIrechts Takt 27:
   \stemUp r d g c
@@ -4019,7 +4019,7 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus f h, g d
   \stemDown f h, g d
   \stemNeutral
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   \stemUp f \runter h, g d
   % ============================================= % MIDIrechts Takt 29:
   r c g' b
@@ -4030,7 +4030,7 @@ MIDIrechts = \context Staff \relative c'{
   es b es, c
   \ACHTaus es!  b es, c
   es b es, c
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemUp es b \runter es, c
   % ============================================= % MIDIrechts Takt 31:
   r c es a
@@ -4041,11 +4041,11 @@ MIDIrechts = \context Staff \relative c'{
   es' as, es ces
   \ACHTaus es!  as, es ces
   es as, es ces
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemUp es \runter as, es ces!
   % ============================================= % MIDIrechts Takt 33:
   r b f' as
-  \once\override Beam #'positions = #'(1.1 . 3)
+  \once\override Beam.positions = #'(1.1 . 3)
   \rauf d -\cresc b f' as
   d b f' as
   \ACHTan d b f' as
@@ -4053,7 +4053,7 @@ MIDIrechts = \context Staff \relative c'{
   d gis, e!  b
   \ACHTaus d gis, e b
   d gis, e b
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   \stemUp d \runter gis, e b!
   % ============================================= % MIDIrechts Takt 35:
   r a e' a
@@ -4064,7 +4064,7 @@ MIDIrechts = \context Staff \relative c'{
   cis a e a,
   \ACHTaus cis -\dimin a e a,
   cis a e a,
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam.positions = #'(9.8 . 6.8)
   \stemUp cis \runter a e a,
   % ============================================= % MIDIrechts Takt 37:
   r a d fis
@@ -4089,7 +4089,7 @@ MIDIrechts = \context Staff \relative c'{
   %         \set Score.skipTypesetting = ##f %%%% BIS HIER
   % ============================================= % MIDIrechts Takt 41:
   \stemUp r f h d
-  \once\override Beam #'positions = #'(-.7 . .8)
+  \once\override Beam.positions = #'(-.7 . .8)
   a' f h \rauf d
   \stemNeutral a' f h d
   a' f h d
@@ -4111,13 +4111,13 @@ MIDIrechts = \context Staff \relative c'{
   % ============================================= % MIDIrechts Takt 45:
   d a f h,
   d a f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d \runter a f h,
   \stemUp r4
   % ============================================= % MIDIrechts Takt 46:
   \rauf dis'''16 a fis h,
   dis a fis h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis \runter a fis h,
   \stemUp r4
   % ============================================= % MIDIrechts Takt 47:
@@ -4129,7 +4129,7 @@ MIDIrechts = \context Staff \relative c'{
   e' gis, e h
   \ACHTaus e -\dim gis, e h
   e gis, e h
-  %\once\override Beam #'positions = #'(12.3 . 9.3)
+  %\once\override Beam.positions = #'(12.3 . 9.3)
   f'!  h, g!  d
   %f'!  h, \runter g!  d
 %%%%%%%%%%%%%%%%%%%%%%%%%  REPRISE  %%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -4143,7 +4143,7 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 51:
   \stemUp r c a' c
@@ -4154,7 +4154,7 @@ MIDIrechts = \context Staff \relative c'{
   e c a c,
   \ACHTaus e c a c,
   \stemDown e c a c,
-  \once\override Beam #'positions = #'(10.3 . 8.3)
+  \once\override Beam.positions = #'(10.3 . 8.3)
   \stemNeutral d c \runter a c,
   % ============================================= % MIDIrechts Takt 53:
   \stemUp r h g' h
@@ -4165,12 +4165,12 @@ MIDIrechts = \context Staff \relative c'{
   d a fis c
   \ACHTaus d a fis c
   \stemDown d a fis c
-  %\once\override Beam #'positions = #'(10.3 . 7.3)
+  %\once\override Beam.positions = #'(10.3 . 7.3)
   \stemNeutral d a fis c
   %\stemNeutral d \runter a fis c
   % ============================================= % MIDIrechts Takt 55:
   \stemUp r c f!  as
-  \once\override Beam #'positions = #'(1.2 . 3.1)
+  \once\override Beam.positions = #'(1.2 . 3.1)
   d c f as
   %\rauf d c f as
   d c f as
@@ -4179,7 +4179,7 @@ MIDIrechts = \context Staff \relative c'{
   d g, f h,
   \ACHTaus d g, f h,
   d g, f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis-> \runter g, f h,
   % ============================================= % MIDIrechts Takt 57:
   \stemUp r c g' c
@@ -4190,7 +4190,7 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 59:
   \stemUp r c f c'
@@ -4201,7 +4201,7 @@ MIDIrechts = \context Staff \relative c'{
   e c fis, c
   \ACHTaus e c fis, c
   es c fis, c
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   es-> c \runter fis, c
   % ============================================= % MIDIrechts Takt 61:
   \stemUp r c g' c
@@ -4212,7 +4212,7 @@ MIDIrechts = \context Staff \relative c'{
   d h g h,
   \ACHTaus d h g h,
   d h g h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   d h \runter g h,
   % ============================================= % MIDIrechts Takt 63:
   \stemUp r c a' c
@@ -4223,7 +4223,7 @@ MIDIrechts = \context Staff \relative c'{
   es c a c,
   \ACHTaus es c a c,
   dis-> h a h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   dis-> h \runter a h,
   % ============================================= % MIDIrechts Takt 65:
   \stemUp r h gis' h
@@ -4234,7 +4234,7 @@ MIDIrechts = \context Staff \relative c'{
   e h gis h,
   \ACHTaus e h gis h,
   e h gis h,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
+  \once\override Beam.positions = #'(10.8 . 7.8)
   e h \runter gis h,
   % ============================================= % MIDIrechts Takt 67:
   \stemUp r d a' c
@@ -4245,7 +4245,7 @@ MIDIrechts = \context Staff \relative c'{
   f h, g d
   \ACHTaus f h, g d
   \stemDown f h, g d
-  \once\override Beam #'positions = #'(11.3 . 8.3)
+  \once\override Beam.positions = #'(11.3 . 8.3)
   \stemNeutral f h, \runter g d
   % ============================================= % MIDIrechts Takt 69:
   \stemUp r c g' c
@@ -4256,7 +4256,7 @@ MIDIrechts = \context Staff \relative c'{
   fis' c a es
   \stemUp fis c a es
   \stemNeutral f' h, gis d
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam.positions = #'(10.3 . 7.3)
   f! h, \runter gis d
   % ============================================= % MIDIrechts Takt 71:
   \stemUp r c g'!  c
@@ -4267,7 +4267,7 @@ MIDIrechts = \context Staff \relative c'{
   es' a, fis c
   es a, fis c
   d' as f h,
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam.positions = #'(9.8 . 6.8)
   d \runter as f h,
   % ============================================= % MIDIrechts Takt 73:
   \stemUp r b e!  g
@@ -4287,7 +4287,7 @@ MIDIrechts = \context Staff \relative c'{
   % ============================================= % MIDIrechts Takt 76:
   h' f d g, \ACHTaus
   h -\dim f d g,
-  %\once\override Beam #'positions = #'(14.8 . 11.8)
+  %\once\override Beam.positions = #'(14.8 . 11.8)
   \stemUp h f d g,
   %\stemUp h f d \runter g,
   h f d g,
@@ -4300,7 +4300,7 @@ MIDIrechts = \context Staff \relative c'{
   % ============================================= % MIDIrechts Takt 78:
   c g e g,
   \ACHTaus c g e g,
-  \once\override Beam #'positions = #'(12.8 . 9.8)
+  \once\override Beam.positions = #'(12.8 . 9.8)
   \stemUp c g e \runter g,
   c g e g, \rauf
   % ============================================= % MIDIrechts Takt 79:
@@ -4309,7 +4309,7 @@ MIDIrechts = \context Staff \relative c'{
 
 MIDIlinks =  \context Staff \relative c{
   \context Voice = "MIDIlinks"
-  { \override NoteColumn #'force-hshift = #0 }
+  { \override NoteColumn.force-hshift = #0 }
   \tieDown
   #(Tie 0 -.3 #t)
   <<
@@ -4435,15 +4435,15 @@ Y = { \Z\Z\Z }
 viertel = { \Z\Z\Z\Z }
 halbeNote = { \Z\Z\Z\Z\Z\Z\Z\Z }
 
-rPR = { d16\rest\sustainDown }
-sPR = { s16\sustainDown }
+rPR = { d16\rest\sustainOn }
+sPR = { s16\sustainOn }
 
-rPH = { d16\rest\sustainUp }
+rPH = { d16\rest\sustainOff }
 
 pedalA = \context Staff \relative c,{
-  \override Voice.Rest #'transparent = ##t
-  \override NoteColumn #'force-hshift = #0
-  \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
+  \override Voice.Rest.transparent = ##t
+  \override NoteColumn.force-hshift = #0
+  \override Staff.SustainPedal.extra-offset = #'(.9 . 0)
   #(Pedal .9 1 #t) \sPR \Y \halbeNote \viertel %  1
   s \Y \halbeNote \Y #(Pedal .5 2 #t)\rPH %  2
   \sPR \Y \halbeNote \Y #(Pedal .9 1 #t) \rPH %  3
@@ -4524,9 +4524,9 @@ pedalA = \context Staff \relative c,{
 }
 
 pedalB = \context Staff \relative c,{
-  \override Voice.Rest #'transparent = ##t
-  \override NoteColumn #'force-hshift = #0
-  \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
+  \override Voice.Rest.transparent = ##t
+  \override NoteColumn.force-hshift = #0
+  \override Staff.SustainPedal.extra-offset = #'(.9 . 0)
   \sPR \Y \halbeNote \viertel % 77
   s \Y \halbeNote \viertel % 78
   \halbeNote \viertel s8. \rPH % 79
@@ -4738,7 +4738,7 @@ linkeDynamik =  \context Staff \relative c{
     >>
   >>
   \layout {
-    \context { \Score \override SpacingSpanner #'spacing-increment = #1.6 }
+    \context { \Score \override SpacingSpanner.spacing-increment = #1.6 }
   }
 }
 
@@ -4761,6 +4761,6 @@ linkeDynamik =  \context Staff \relative c{
     >>
   >>
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 176 4) }
+    \tempo 4 = 176
   }
 }
