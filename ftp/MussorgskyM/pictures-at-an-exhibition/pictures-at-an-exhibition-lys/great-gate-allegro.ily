@@ -2,7 +2,6 @@
 \version "2.18.2"
 \language "english"
 \include "shape-tie-column.ily"
-\include "multi-mark-engraver.ily"
 
 pocoCresc = \markup { \whiteout { \italic "poco a poco più cresc." } }
 senza = \markup \large \italic "senza espressione"
@@ -23,19 +22,9 @@ adjustOctaveTie =
                     ( () )
                     ( ((-0.5 . -0.5) (0 . -1) (0 . -1.5) (.7 . -1.7)) ) )
 
-markDown =
-#(define-music-function (parser location text) (markup?)
-   (make-music 'MarkEvent
-               'direction DOWN
-               'label text))
-
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
   \mark \markup { \musicglyph #"scripts.ufermata" }
-}
-
-lastFermataDown = {
-  \markDown \markup { \musicglyph #"scripts.dfermata" }
 }
 
 allegroUpper = \relative c' {
@@ -483,7 +472,6 @@ allegroLower = \relative c {
   \clef bass
   | f16 ef d c bf af g f ef d c bf af g f ef
   | d16 c bf af g f ef d c r r8 r4
-  \lastFermataDown
 }
 
 allegroGlobal = {
