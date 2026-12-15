@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 AltoViolaWinterThree =  {
   \clef alto
   \key f \minor
@@ -19,28 +19,28 @@ AltoViolaWinterThree =  {
     f4. |
     e8 ( f  g) |
     % 30
-    f-| ( f-|  f)-| |
-    ees-| ( ees-|  ees)-| |
-    des-| ( des-|  des)-| |
-    des-| ( des-|  des)-| |
-    c-| ( c'-|  c)-| |
+    f-! ( f-!  f)-! |
+    ees-! ( ees-!  ees)-! |
+    des-! ( des-!  des)-! |
+    des-! ( des-!  des)-! |
+    c-! ( c'-!  c)-! |
     % 35
-    bes-| ( bes-|  bes)-| |
-    aes-| ( aes-|  aes)-| |
-    g-| ( g-|  g)-| |
+    bes-! ( bes-!  bes)-! |
+    aes-! ( aes-!  aes)-! |
+    g-! ( g-!  g)-! |
     g-. ( g-.  e)-. |
     c4. ~ |
     % 40
     \mark "H"
     c4. ~ |
     c4. |
-    e8-| ( e-|  e)-| |
-    e-| ( e-|  e)-| |
-    f-| ( f-|  f)-| |
+    e8-! ( e-!  e)-! |
+    e-! ( e-!  e)-! |
+    f-! ( f-!  f)-! |
     % 45
-    f-| ( f-|  f)-| |
-    f-| ( f-|  f)-| |
-    e-| ( e-|  e)-| |
+    f-! ( f-!  f)-! |
+    f-! ( f-!  f)-! |
+    e-! ( e-!  e)-! |
     c8 des'16 c bes aes |
     g f e d c bes |
     % 50
@@ -111,8 +111,6 @@ AltoViolaWinterThree =  {
     r aes' bes |
     % 120
     \mark "N"
-    #(override-auto-beam-setting '(end 1 32 3 8 )  1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8 )  2 8)
     ees,4 r8 |
     R4.*3
     bes'32 bes bes bes 	bes bes bes bes 	bes bes bes bes |

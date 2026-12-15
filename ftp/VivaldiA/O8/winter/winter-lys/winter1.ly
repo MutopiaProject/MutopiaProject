@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 #(define smalltrill '((font-relative-size . -1) (music "scripts.trill")))
 
 ViolinoPrincipaleWinterOne =  {
@@ -26,7 +26,7 @@ ViolinoPrincipaleWinterOne =  {
   }
   \mark "B"
   \newSpacingSection
-  \override Voice.SpacingSpanner #'common-shortest-duration = #(ly:make-moment 1 8)
+  \override Voice.SpacingSpanner.common-shortest-duration = \musicLength 8
   \relative f'' {
     c32_"Solo"^\markup{\translate #'(1 . 0) "Orrido Vento"} c' c g	g ees ees c	c c' c g	g ees ees c
     c c' bes aes 	g f ees d!	c c' bes aes 	g f ees d! |
@@ -128,12 +128,12 @@ ViolinoPrincipaleWinterOne =  {
     ees16-. \( ees-. ees-.  ees\)-.	ees-. \( ees-. ees-.  ees\)-. |
     d!8-. \(  d\)-. d-. \(  d\)-.
     aes'16-. \( aes-. aes-. aes-. aes-. aes-. aes-. aes\)-. |
-    g \( ees'-| ees-|  bes\)-|	bes-| \( g-| g-|  ees\)-|
+    g \( ees'-! ees-!  bes\)-!	bes-! \( g-! g-!  ees\)-!
     ees8 ( g bes  des) |
     % 45
-    c16 \( f-| f-|  c\)-|	c-| \( a-| a-|  f\)-|
+    c16 \( f-! f-!  c\)-!	c-! \( a-! a-!  f\)-!
     f8 ( a! c  ees) |
-    d!16 \( g-| g-|  d\)-|	d-| \( b!-| b-|  g\)-|
+    d!16 \( g-! g-!  d\)-!	d-! \( b!-! b-!  g\)-!
     g8 ( b! d  f) |
   }
   \newSpacingSection
