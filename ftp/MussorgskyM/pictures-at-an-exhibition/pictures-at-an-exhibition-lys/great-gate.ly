@@ -48,13 +48,7 @@
         \menoLower
       }
     >>
-    \layout {
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \consists #multi-mark-engraver
-      }
-    }
+    \layout { }
   }
 }
 
