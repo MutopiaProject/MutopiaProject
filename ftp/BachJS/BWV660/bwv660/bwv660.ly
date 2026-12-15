@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "Nun komm, der Heiden Heiland"
@@ -18,7 +18,7 @@
   composer = "Johann Sebastian Bach"
   opus = \markup { \lower #3 "BWV 660" }
   footer = "Mutopia-2008/02/19-1190"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -26,38 +26,27 @@
 global = {
   \key g \minor
   \time 4/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.2 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
 
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
-#(define set-script-property (lambda (script property value)
-                               (append! (cdr (assoc script default-script-alist))
-                                        (list (cons property value)))))
-#(set-script-property "mordent" 'avoid-slur 'outside)
-#(set-script-property "prall" 'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-
-shifttiedown    = { \once \override Tie #'extra-offset = #'( 0 . -0.4 ) }
-shifttieup      = { \once \override Tie #'extra-offset = #'( 0 . 0.4 ) }
-shifttieup      = { \once \override Tie #'extra-offset = #'( 0 . 0.9 ) }
+shifttiedown    = { \once \override Tie.extra-offset = #'( 0 . -0.4 ) }
+shifttieup      = { \once \override Tie.extra-offset = #'( 0 . 0.4 ) }
+shifttieup      = { \once \override Tie.extra-offset = #'( 0 . 0.9 ) }
 
 right = {
   \new Voice \relative g' {
     \global
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     \clef "treble"
     R1*4
     %% Takt  5 ==================================================
@@ -67,8 +56,8 @@ right = {
     g4~ g16 b a32 b g16 fis4. g32 fis e d
     b'4~ b16 a b c a c b a g fis g a
     %% Takt 10 ==================================================
-    \once \override TextScript #'extra-offset = #'(0.8 . -0.6 )
-    a2.~^\markup { \musicglyph #"scripts.prall" \hspace #-0.4 \musicglyph #"scripts.prall" } a8. g32 a % prallprallprall
+    \once \override TextScript.extra-offset = #'(0.8 . -0.6 )
+    a2.~^\markup { \musicglyph "scripts.prall" \hspace #-0.4 \musicglyph "scripts.prall" } a8. g32 a % prallprallprall
     g4 r r2
     R1
     R1
@@ -84,8 +73,8 @@ right = {
     R1
     R1
     R1
-    b4~\mordent b16 c b c \once \override TextScript #'extra-offset = #'(0.8 . -0.6 )
-    c4.~^\markup { \musicglyph #"scripts.prall" \hspace #-0.4 \musicglyph #"scripts.prall" } c16 b32 c
+    b4~\mordent b16 c b c \once \override TextScript.extra-offset = #'(0.8 . -0.6 )
+    c4.~^\markup { \musicglyph "scripts.prall" \hspace #-0.4 \musicglyph "scripts.prall" } c16 b32 c
     %% Takt 25 ==================================================
     d4~ d16 es d c b\prall a b8~ b16 a b g
     c16 d32 es d16 c b fis' g c, \appoggiatura b16 a4.~\prall a16 g32 a
@@ -127,7 +116,7 @@ left = {
     r16 g f! g es! g c, es a,8 fis d' d,
     g16 g' f! g es f d es c8 a' d d
     %% Takt 10 ==================================================
-    d8 cis f!4 \once \override Script #'extra-offset = #'(0 . 0.3) e~\prall e16 e d f
+    d8 cis f!4 \once \override Script.extra-offset = #'(0 . 0.3) e~\prall e16 e d f
     b,8 g a cis, d f g b,
     c!8 e f a, b d e! g,
     a8 cis d f, \tieDown g2~
@@ -135,7 +124,7 @@ left = {
     %% Takt 15 ==================================================
     <<
       \new Voice { \stemDown d,8 }
-      \new Voice { \stemUp \shiftOnn \once \override Stem #'length = #5 fis8 }
+      \new Voice { \stemUp \shiftOnn \once \override Stem.length = #5 fis8 }
       \new Voice { \stemUp \shiftOn a8 }
       \new Voice { \stemUp d8 }
     >> \tempo 4 = 68 r r4 r8 g, g fis!
@@ -173,7 +162,7 @@ left = {
     g16 g' es c b g' \tempo 4 = 60 a, \tempo 4 = 48 fis'
     <<
       \new Voice { \stemDown g,8 }
-      \new Voice { \stemUp \once \override Stem #'length = #5 \shiftOnn b8 }
+      \new Voice { \stemUp \once \override Stem.length = #5 \shiftOnn b8 }
       \new Voice { \stemUp \shiftOn d8 }
       \new Voice { \stemUp g8 }
     >> r r4
@@ -296,10 +285,7 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 68 4)
-    }
+    \tempo 4 = 68
   }
 }
 
