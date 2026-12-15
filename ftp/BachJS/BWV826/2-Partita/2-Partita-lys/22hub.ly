@@ -2,7 +2,7 @@
 % The movement 2 of Partita 2 of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 7/29/2006.
 
-\version "2.8.4"
+\version "2.26.0"
 
 \paper {
   #(set-paper-size "letter")
@@ -65,5 +65,10 @@ global =
   >>
   \layout { }
   \header { piece = "2. Allemande" }
-  \midi { \tempo 4=80 }
+
+  \midi {
+    \tempo 4 = 80
+  }
+
+
 }

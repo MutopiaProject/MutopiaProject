@@ -1,7 +1,7 @@
 % Left-hand part, notes only, for 2nd Partita,
 % starting at the 3/4.
 
-\version "2.7.40"
+\version "2.26.0"
 
 <g g,>8 r r4 r |
 r2. r
