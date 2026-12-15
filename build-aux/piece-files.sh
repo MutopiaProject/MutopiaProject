@@ -16,7 +16,7 @@ series_of() {
 # LilyPond files under a path, without hidden and backup files, in the
 # same order in every locale
 sources_under() {
-  find "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
+  find -L "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
 }
 
 # First version that a file declares
@@ -87,7 +87,7 @@ scores_of() {
 # commented out, as in the \header of a \bookpart.  Such a piece is
 # engraved without the catalog of composers.
 sets_composer() {
-  grep --recursive --quiet --extended-regexp --include='*.ly' --include='*.ily' \
+  grep --dereference-recursive --quiet --extended-regexp --include='*.ly' --include='*.ily' \
     --include='*.lyi' --exclude='.*' -- '^([^%]*[{[:space:]])?composer[[:space:]]*=' "$1"
 }
 
