@@ -1,5 +1,5 @@
-\version "2.4.0"
-\encoding "latin1"
+\version "2.26.0"
+
 
 \include "defs.ly"
 
@@ -26,14 +26,14 @@
 \book
 {
   \score {
-    \relative <<
+    \relative c' <<
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.instrumentName = \markup { "Violin" }
         \set Staff.midiInstrument = #"violin"
 
         \violinPartI
@@ -42,10 +42,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Viola" }
+        \set Staff.instrumentName = \markup { "Viola" }
         \set Staff.midiInstrument = #"violin"
 
         \violaPartI
@@ -54,10 +54,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Cello" }
+        \set Staff.instrumentName = \markup { "Cello" }
         \set Staff.midiInstrument = #"cello"
 
         \celloPartI
@@ -65,7 +65,7 @@
 
       \new PianoStaff <<
         \set Score.skipBars = ##t
-        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.instrumentName = \markup { "Pianoforte." }
         \set PianoStaff.midiInstrument = #"acoustic grand"
 
         \context Staff = upper \pianoRightPartI
@@ -82,14 +82,14 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
   \score {
-    \relative <<
+    \relative c' <<
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.instrumentName = \markup { "Violin" }
         \set Staff.midiInstrument = #"violin"
 
         \violinPartII
@@ -98,10 +98,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Viola" }
+        \set Staff.instrumentName = \markup { "Viola" }
         \set Staff.midiInstrument = #"violin"
 
         \violaPartII
@@ -110,10 +110,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Cello" }
+        \set Staff.instrumentName = \markup { "Cello" }
         \set Staff.midiInstrument = #"cello"
 
         \celloPartII
@@ -121,7 +121,7 @@
 
       \new PianoStaff <<
         \set Score.skipBars = ##t
-        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.instrumentName = \markup { "Pianoforte." }
         \set PianoStaff.midiInstrument = #"acoustic grand"
 
         \context Staff = upper \pianoRightPartII
@@ -139,14 +139,14 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
   \score {
-    \relative <<
+    \relative c' <<
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Violin" }
+        \set Staff.instrumentName = \markup { "Violin" }
         \set Staff.midiInstrument = #"violin"
 
         \violinPartIII
@@ -155,10 +155,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Viola" }
+        \set Staff.instrumentName = \markup { "Viola" }
         \set Staff.midiInstrument = #"violin"
 
         \violaPartIII
@@ -167,10 +167,10 @@
       \new Staff \with
       {
         fontSize = #-2
-        \override StaffSymbol #'staff-space = #(magstep -2)
+        \override StaffSymbol.staff-space = #(magstep -2)
       } {
         \set Score.skipBars = ##t
-        \set Staff.instrument = \markup { "Cello" }
+        \set Staff.instrumentName = \markup { "Cello" }
         \set Staff.midiInstrument = #"cello"
 
         \celloPartIII
@@ -178,7 +178,7 @@
 
       \new PianoStaff <<
         \set Score.skipBars = ##t
-        \set PianoStaff.instrument = \markup { "Pianoforte." }
+        \set PianoStaff.instrumentName = \markup { "Pianoforte." }
         \set PianoStaff.midiInstrument = #"acoustic grand"
 
         \context Staff = upper \pianoRightPartIII

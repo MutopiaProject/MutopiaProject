@@ -2,7 +2,7 @@ celloPartII = \relative bes, {
   \key bes \major
   \time 3/8
   \clef bass
-  \override Hairpin #'minimum-length = #5
+  \override Hairpin.minimum-length = #5
   \noTupletBracket
 
   R4.*8

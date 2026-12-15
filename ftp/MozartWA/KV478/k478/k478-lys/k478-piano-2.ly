@@ -1,10 +1,10 @@
 pianoRightPartII = \relative f'' {
   \key bes \major
   \time 3/8
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 16)
+  \tupletSpan 16
 
   << { f4( es8 ~ | es d c) } { d4 a8 | c bes g } >>
   | << { g16.( c32) } { s16 s16^\turnSharp } >> bes8( a)
@@ -16,7 +16,7 @@ pianoRightPartII = \relative f'' {
   | <<
     { c16.( d32 \oneVoice f16 es d c) } \\
     {
-      g16 \once \override TextScript #'extra-offset = #'(0 . -3.5)
+      g16 \once \override TextScript.extra-offset = #'(0 . -3.5)
       s^\turnNatural s4
     }
   >>
@@ -107,11 +107,11 @@ pianoRightPartII = \relative f'' {
     { c16.( d32 \oneVoice f16) <g, es'>( <f d'> <es c'>) } \\
     { g8 s4 } \\
     {
-      s16 \once \override TextScript #'extra-offset = #'(0 . -3.5)
+      s16 \once \override TextScript.extra-offset = #'(0 . -3.5)
       s^\turnNatural s4
     }
   >>
-  | bes8(\noBeam \times 2/3 { a32[ f g gis a bes] b[ c cis d es e]) }
+  | bes8(\noBeam \tuplet 3/2 { a32[ f g gis a bes] b[ c cis d es e]) }
   | << { f4( es8 ~ | es d c) } { d4 a8 c bes g } >>
   | << { g16.( c32) } { s16 s16^\turnSharp } >> bes8( a)
   | << { bes16.[( c32 d16)\noBeam] } { s16 s16-\turn s16 } >>
@@ -188,7 +188,7 @@ pianoLeftPartII = \relative c' {
   \key bes \major
   \clef bass
   \time 3/8
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
   <<

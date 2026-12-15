@@ -1,2 +1,5 @@
 \header { piece = "Allegro" }
-\midi { \tempo 4 = 130 }
+
+\midi {
+  \tempo 4 = 130
+}
