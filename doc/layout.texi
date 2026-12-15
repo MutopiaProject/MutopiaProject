@@ -1,0 +1,38 @@
+@c SPDX-License-Identifier: GFDL-1.3-or-later
+@node Layout
+@chapter Layout of the repository
+
+@table @file
+@item ftp/
+The pieces, each in a directory under the key of its composer, such as
+@file{ftp/BachJS/BWV776/bach-invention-05}.  Some pieces keep notes in a
+readme of their own.
+
+@item datafiles/
+The collections that the website lists.
+
+@item collections/
+A directory for each collection, with its description.
+
+@item contrib/templates/
+Templates for a new piece, for a keyboard solo and for an ensemble.  The
+ensemble template has a readme,
+@uref{https://github.com/MutopiaProject/MutopiaProject/blob/master/contrib/templates/ensemble/readme.md,
+@file{contrib/templates/ensemble/readme.md}}.
+
+@item unfinished/
+Archives of pieces that are not finished.
+
+@item cc-rdfs/
+RDF descriptions of the Creative Commons licenses of the pieces.
+
+@item flake.nix
+@itemx flake/
+The Nix flake (@pxref{Development}).
+
+@item doc/
+This manual (@pxref{Manual}).
+
+@item .github/workflows/
+The configuration of CI.
+@end table
