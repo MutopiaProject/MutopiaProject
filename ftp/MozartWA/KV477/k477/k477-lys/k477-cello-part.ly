@@ -3,7 +3,7 @@ cello = \relative c
   \key c \minor
   \clef bass
   \time 2/2
-  \override Staff.Hairpin #'minimum-length = #5
+  \override Staff.Hairpin.minimum-length = #5
 
   R1*8
   | c1-\p

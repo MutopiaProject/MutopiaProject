@@ -1,4 +1,4 @@
-\version "2.4.0"
+\version "2.26.0"
 
 \include "k477-header.ly"
 \include "k477-defs.ly"
@@ -8,7 +8,7 @@
   \new Staff {
     \set Score.skipBars = ##t
 
-    \set Staff.instrument = \markup { "Oboe I" }
+    \set Staff.instrumentName = \markup { "Oboe I" }
     \set Staff.midiInstrument = #"oboe"
 
     \new Voice { << { \oboeI } { \markings } >> }

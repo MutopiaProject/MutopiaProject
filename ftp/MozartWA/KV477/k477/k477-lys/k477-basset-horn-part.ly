@@ -4,7 +4,7 @@ bassetHorn = \relative g
   \time 2/2
   \clef bass
   \transposition f
-  \override Staff.Hairpin #'minimum-length = #5
+  \override Staff.Hairpin.minimum-length = #5
 
   | R1*2
   | << { d1(-\p } { s2-\< s2-\> } >>
