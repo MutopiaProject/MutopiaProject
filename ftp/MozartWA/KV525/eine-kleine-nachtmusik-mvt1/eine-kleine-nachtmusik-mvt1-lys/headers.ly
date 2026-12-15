@@ -1,4 +1,4 @@
-\version "2.10.0"
+\version "2.26.0"
 \include "mutopiaheaders.ly"
 title = "Eine kleine Nachtmusik"
 subtitle = "Movement 1"
