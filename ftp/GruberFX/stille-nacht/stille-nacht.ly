@@ -1,4 +1,4 @@
-\version "2.4.2"
+\version "2.26.0"
 \header {
   title = "Stille Nacht"
   subtitle = "Silent Night"
@@ -16,7 +16,13 @@
   lastupdated = "2005-01-21"
 
   footer = "Mutopia-2005/01/21-521"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\thefooter\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset by " + \maintainer + ". Copyright \\copyright \\ The Mutopia Project \\& "+ \maintainer + " 2004.} \\makebox[188mm][c]{\\footnotesize This work is licensed under the Creative Commons Attribution-ShareAlike License. To view a copy of that license visit} \\makebox[188mm][c]{\\texttt{http://creativecommons.org/licenses/by-sa/2.0/} \\footnotesize or write to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset by " \fromproperty #'header:maintainer ". Copyright © The Mutopia Project & " \fromproperty #'header:maintainer " 2004." }
+    "This work is licensed under the Creative Commons Attribution-ShareAlike License."
+    \line { "To view a copy of that license visit" "http://creativecommons.org/licenses/by-sa/2.0/" }
+    "or write to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA."
+  }
 }
 
 melody = \relative c'' {
@@ -56,7 +62,10 @@ filling = \relative c' {
     { << { \melody } \\ { \filling } >> }
   >>
   \layout { }
+
   \midi {
-    \tempo 4=60
+    \tempo 4 = 60
   }
+
+
 }
