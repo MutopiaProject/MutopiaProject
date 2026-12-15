@@ -4,7 +4,7 @@
 % for new additions
 %%--------------------------------------------------------------------
 
-\version "2.18.2"
+\version "2.26.0"
 
 %#(set-default-paper-size "letter")
 
@@ -40,11 +40,9 @@
   mutopiainstrument = "Piano"
 
   footer = "Mutopia-2015/11/15-2070"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2015 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
-
-\include "shapeII.ily"
 
 %--------Definitions
 global = {
@@ -58,16 +56,16 @@ staffDown = \change Staff = "lower"
 dolceP = \markup \whiteout \concat { \italic dolce \hspace #0.4 \dynamic p }
 rf = #(make-dynamic-script "rf")
 txtRH = \markup \center-align \larger \italic "  R.H."
-txtSharpTurn = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "4321" \normalsize \musicglyph #"scripts.turn" \sharp } }
-txtNatTurnA = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column { \musicglyph #"scripts.turn" \tiny \natural } }
-txtNatTurnB = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph #"scripts.turn" \tiny \natural } }
-txtNatTurnC = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph #"scripts.turn" \tiny \natural } }
-txtTurnD = \markup { \override #'( baseline-skip . 2 ) \center-column { \musicglyph #"scripts.turn" \finger "4323" } }
-txtSharpTurnE = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "432" \normalsize \musicglyph #"scripts.turn" \sharp } }
+txtSharpTurn = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "4321" \normalsize \musicglyph "scripts.turn" \sharp } }
+txtNatTurnA = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column { \musicglyph "scripts.turn" \tiny \natural } }
+txtNatTurnB = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph "scripts.turn" \tiny \natural } }
+txtNatTurnC = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny {  \finger "432" \normalsize \musicglyph "scripts.turn" \tiny \natural } }
+txtTurnD = \markup { \override #'( baseline-skip . 2 ) \center-column { \musicglyph "scripts.turn" \finger "4323" } }
+txtSharpTurnE = \markup { \override #'( baseline-skip . 0.8 ) \center-align \center-column \tiny { \finger "432" \normalsize \musicglyph "scripts.turn" \sharp } }
 
 omitDyn = \once\omit DynamicText
-scriptUnderSlur = \temporary \override TextScript #'avoid-slur = #'inside
-csBracket = \override PianoStaff.Arpeggio.stencil = #ly:arpeggio::brew-chord-bracket
+scriptUnderSlur = \temporary \override TextScript.avoid-slur = #'inside
+csBracket = \override PianoStaff.Arpeggio.stencil = #ly:chord-bracket::print
 hideTupletBracket = \temporary \override TupletBracket.bracket-visibility = ##f
 hideTupletNumber = \temporary \override TupletNumber.transparent = ##t
 textUnderSlur = {
@@ -82,7 +80,7 @@ textUnderSlur = {
                        \markup {
                          \override #'(baseline-skip . 1.2)
                          \center-column {
-                           \scale #'(1 . -1) \musicglyph #"ties.lyric.default"
+                           \scale #'(1 . -1) \musicglyph "ties.lyric.default"
                            \concat { #f1 \hspace #0.6 #f2 }
                          }
                        }
@@ -102,13 +100,8 @@ scriptDownA = \once \override TextScript.extra-offset = #'( 0 . -2 )
 
 algnBeamA = \once \override Beam.positions = #'(4.5 . 5.3)
 
-resetShpPSlur = \shapeII #'(()) PhrasingSlur
-resetShpSlur  = \shapeII #'(()) Slur
 shpSlurA = \shape #'((0 . 2.2) (0 . 2.3) (0 . 1.7) (0 . 1.7)) Slur
 shpSlurB = \shape #'((0 . 1) (0 . 3) (0 . 2.1) (0 . 2)) PhrasingSlur
-shpSlurC = \shapeII #'( (head 0 2 ) ( ) ( ) ( ) ) Slur
-shpSlurD = \shapeII #'((head 0.4 5)()(-1 1.5)(head 0 1)) Slur
-shpSlurE = \shapeII #'((head)(0 1)()(head)) Slur
 shpSlurF = \shape #'((0.4 . -1.4) (2 . 2) (0 . 3.5) (0 . -1)) PhrasingSlur
 shpSlurG = \shape #'( ((0 . 0)(0 . 0)(0 . 0)(0 . 0))
                       ((0 . 1)(0 . 2)(0 . 2)(0 . -0.5)) ) PhrasingSlur
@@ -135,27 +128,27 @@ upperStaffA =   \relative c' {
   | <e g>4-2-4 f8\)  r \shpSlurG c'8.-1\( f16-4
   | f4-3 e f8.-3 a16-2
   %10
-  | c4-4 b16-3\)-\shapeII #'(()(0 1.5))\( c d c-3 bes a g-3 f-2
+  | c4-4 b16-3\)\( c d c-3 bes a g-3 f-2
   | f4-3 e f16.-3 g32-2 a16. b32-2
-  | d8-4 c~\)-\shapeII #'(()(0 1)(0 2)(0 -0.3)) \( \omitDyn c16\pp b d c c-4 bes a bes
-  | a4-2\)-\shapeII #'((0 -2)(0 1.5))^\( \grace c16-5 bes8 <a f> <g e>-2-4 f-3
+  | d8-4 c~\)\( \omitDyn c16\pp b d c c-4 bes a bes
+  | a4-2\)^\( \grace c16-5 bes8 <a f> <g e>-2-4 f-3
   | <e c>4-1-4 <bes d>8-2-3\) r <d d'>8.\( <c c'>16-4
   %15
   | c'16-2 f e d cis \slashedGrace e8 d16 c-1 bes-3 a c bes g
   | \fingerLeft <g-5 bes,-2>4 <f a,>8-4\) r \shpSlurA a4-3(
   | \voiceOne d4-4) s <d d,>8.\( <d d,>16
   | <d d,>4 <cis cis,>8-4\) r \fingerLift <cis-2>8.\( d16 \undo\fingerLift
-  | e4\) s g,8.-3-\shapeII #'(()(0 1))\( g16-2
+  | e4\) s g,8.-3\( g16-2
   %20
   | g4-3 f8\) r f4-3\(
   | d'4-5\) s \oneVoice <f f,>8.\( <f f,>16
   | <f f,>8-5\)([ <e e,>-4)] <e e,>-5([ <d d,>-4)] <d d,>-5([ <c c,>-4)]
   | \voiceOne c8-3( b) ~ b32( c d c b c d b-1 c16 d e c)
-  | \grace { b32-1-\shapeII #'(()(0 0.5))_( c-2 d-4 } c8-3)( b!) ~ b32\( c d c b c d b-1 \oneVoice c-2 d e d c b a-3 g-1
+  | \grace { b32-1_( c-2 d-4 } c8-3)( b!) ~ b32\( c d c b c d b-1 \oneVoice c-2 d e d c b a-3 g-1
   %25
   | \shpSlurH gis32-2\)\( a-3 c-5 b a g f e-2 g-4 f a g f e d cis-2 d-1 e-3 f-4 e g f e d
   | c!32-1 d-4 c-3 b c g a b c-1 d e f g fis-3 g fis g16-.-5 f-. e-. d-.
-  | c8-.\)\noBeam \clef bass c,-2-\shapeII #'((0.3 -1)(0 1))\( <a f'>[ <g_1 e'^4> <f a d>-5 <e g c>-4]
+  | c8-.\)\noBeam \clef bass c,-2\( <a f'>[ <g_1 e'^4> <f a d>-5 <e g c>-4]
   | \voiceOne c'4-5 b-4\) \oneVoice <b g f d>-4\(
   | <c e,>8-.-5\) \clef treble \tupletSpan 8 \tuplet 3/2 { \scriptDownA c16_1([^\txtNatTurnB e g_5]) g_4( f) r f_4( e) r e_4( d) r d_4( c) r }
   %30
@@ -165,44 +158,43 @@ upperStaffA =   \relative c' {
   | \voiceOne f4-4 e8^.\)\noBeam c-2\( <d b>-3 < e bes>^4_2
   | f16-1\)( c'-5) \dotsUp c-4-. c-3-. c-4( bes) bes-.-4 bes-.-3 bes-4( a) a-.-4 a-.-3
   %35
-  | a8.-4( bes32 a g8)\noBeam \oneVoice \tupletSpan 8 \tuplet 3/2 { c,16-._2-\shapeII #'((0.3 0.3)(2 -1.1)(0.5 -3.1)(0 0.2))\( cis-. d-._1 ees-. e-._1 f-. fis-.[ g-._1 gis-._2] }
-  | a4-3\)-\shapeII #'((0 3)(0 3)(0 3)(-0.5 3)) ^( \tuplet 3/2 { c16_3)(^[ bes)] r bes_3( a) r a_3( g) r g_3( f) r }
-  | d'4-1-\shapeII #'(()(0 2))\( e g32-4 f e f e f g f
-  | e d-1 cis-3 d e d c bes a4\)-\shapeII #'(()(3 1.8)(2 1)(0 2))^\( c16 bes g e
-  | <g^3>4 f8\) r c'8.-1-\shapeII #'(()(2 2.5)(-2 2.5)(-0.5 0.5))\( f16-4
+  | a8.-4( bes32 a g8)\noBeam \oneVoice \tupletSpan 8 \tuplet 3/2 { c,16-._2\( cis-. d-._1 ees-. e-._1 f-. fis-.[ g-._1 gis-._2] }
+  | a4-3\)^( \tuplet 3/2 { c16_3)(^[ bes)] r bes_3( a) r a_3( g) r g_3( f) r }
+  | d'4-1\( e g32-4 f e f e f g f
+  | e d-1 cis-3 d e d c bes a4\)^\( c16 bes g e
+  | <g^3>4 f8\) r c'8.-1\( f16-4
   %40
   | f4-3 e f8. a16-2
   | c4-4 \shpSlurI b16-3\)\( c d c-3 bes a g-3 f-2
   | f4-3 e32 f e d e-4 c-2 d-1 e f16.-3 g32-2 a16.\turn^\finger " 1" b32-2
   | d8-4 c\) \tuplet 3/2 { r16 b-2( c) r d-4( c) r c-4( b) r c-4( bes) }
-  | a8.-2-\shapeII #'(()(0 1.5)) ( a16\turn\finger "3212" \tuplet 3/2 { r16 c)-3( bes) r bes-3( a) r a-3( g) r g-3( f }
+  | a8.-2( a16\turn\finger "3212" \tuplet 3/2 { r16 c)-3( bes) r bes-3( a) r a-3( g) r g-3( f }
   %45
-  | <e c>4-1-4)-\shapeII #'((0.5 0)()()(-0.5 0)) ( <d bes>)-2-3 <d d'>8.-\shapeII #'(()(0 1.5))\(\sf <c c'>16-4
+  | <e c>4-1-4)( <d bes>)-2-3 <d d'>8.\(\sf <c c'>16-4
   | c'16-2 f8\sf e32 d cis e d c-1 bes-3 a c bes a g bes-4 g-2 f e-2 g-4 e-1
-  | <e g>4-2-4 f16-.-3\)\noBeam c-1-\shapeII #'((-0.5 2.5)(0 2)(0 2)()) \( f-5 c-3 bes a g-3 f\)
+  | <e g>4-2-4 f16-.-3\)\noBeam c-1\( f-5 c-3 bes a g-3 f\)
   | \voiceOne \fingerLift <f-3>8(^\sf \undo\fingerLift e) ~ e32\( f g f e f g e f16 g a f-2\)
-  | f8-3(^\sf e) ~ e32-\shapeII #'(()(0 0.8))\( f g f e f g e f a c bes-4 a-5 g f ees
+  | f8-3(^\sf e) ~ e32\( f g f e f g e f a c bes-4 a-5 g f ees
   %50
-  | \oneVoice d32-1\)-\shapeII #'((0 1)(3 3)(-6 4)(0 -2.5))\( ees-4 d-3 cis d-1 e f fis g-1 a bes c!-1 d e f!-1 fis-2 g-1 a bes c-1 d e f! d
-  | c32-1 d-4 c-3 b c-1 f-5 e d c b-1 bes-4 a g f e-3 d c16-.\pp\)_[-\shapeII #'((0 1)(1 2)) ^\( bes-.-3 a-. g-.]
+  | \oneVoice d32-1\)\( ees-4 d-3 cis d-1 e f fis g-1 a bes c!-1 d e f!-1 fis-2 g-1 a bes c-1 d e f! d
+  | c32-1 d-4 c-3 b c-1 f-5 e d c b-1 bes-4 a g f e-3 d c16-.\pp\)_[^\( bes-.-3 a-. g-.]
   | \clef bass \voiceOne f2-5 ~ f8\)\noBeam c16-3( f)
   | \clef treble f4( e-4) e-5(
-  | \oneVoice \tupletDown \tuplet 3/2 { <f c a>16-1-3-5) a,-2-\shapeII #'((0 0.5)()(0 -1)(0 2.5))( c f-1[ a-3 c-5]) c-4( f, bes-3) bes-4([ e,! a-3)] a-4( d, g-3) g-4([ c,f)] }
+  | \oneVoice \tupletDown \tuplet 3/2 { <f c a>16-1-3-5) a,-2( c f-1[ a-3 c-5]) c-4( f, bes-3) bes-4([ e,! a-3)] a-4( d, g-3) g-4([ c,f)] }
   %55
   | \voiceOne f4-5( e-4) e'-5
   | \tupletSpan 16 \tuplet 3/2 {
-    \hideTupletNumber \hideTupletBracket \staffDown \once\hideNotes \shpSlurC f,,32( s16
+    \hideTupletNumber \hideTupletBracket \staffDown \once\hideNotes f,,32( s16
     \undo\hideTupletNumber \tupletDown \staffUp \omitDyn f'32[\p a c])
-    \hideTupletNumber \staffDown \voiceTwo \once\hideNotes \shpSlurD f,32^( s16 \staffUp \undo\hideTupletNumber \tupletUp f'32 a c_5)
-    \shpSlurE c_4^( a bes \staffDown \hideTupletNumber \voiceOne  s16 \once\hideNotes f32)
+    \hideTupletNumber \staffDown \voiceTwo \once\hideNotes f,32^( s16 \staffUp \undo\hideTupletNumber \tupletUp f'32 a c_5)
+    c_4^( a bes \staffDown \hideTupletNumber \voiceOne  s16 \once\hideNotes f32)
     \staffUp \undo\hideTupletNumber \oneVoice \tupletUp bes32_4^([ gis a] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes e32)
     \staffUp \undo\hideTupletNumber \oneVoice \tupletUp a32_4^([ fis g] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes d32)
     \staffUp \undo\hideTupletNumber \oneVoice \tupletUp g32_4^([ e f] \hideTupletNumber \staffDown \voiceOne s16 \once\hideNotes c32) \staffUp
-    \resetShpSlur
   }
   | \oneVoice f4-4( e32-.)  % shown as 16th in source
-  c32-.-\shapeII #'(()(0 1))(-\shapeII #'((-0.3 0.5)(2 0.5)(-2 -1)())\( d-. e-. f-1-. g-. a-. bes-.) c b-3 c d c bes a g
-  | f8-2\) r c16\finger "1  "-\shapeII #'(()(0 1.5))\(\pp^\txtNatTurnC d32-.-2-\shapeII #'(()(0 0.5))( e-. f-.-1 g-. a-. bes!-.) c b-3 c d c bes a g-1
+  c32-.(\( d-. e-. f-1-. g-. a-. bes-.) c b-3 c d c bes a g
+  | f8-2\) r c16\finger "1  "\(\pp^\txtNatTurnC d32-.-2( e-. f-.-1 g-. a-. bes!-.) c b-3 c d c bes a g-1
   | g4.-3 \textUnderSlur g16.\finger "1  "^\txtSharpTurnE\< a32-3\! c16-5\> bes g-2 e\!
   %60
   | <e g>4-2-4\pp f8\) r r4
@@ -266,7 +258,7 @@ upperStaffB = \relative c' {
   | g4\arpeggio r c
   %50
   | s2.*2
-  | d,8\rest f-\shapeII #'(()(0 -1))( bes_3 a g_1 f_1)
+  | d,8\rest f( bes_3 a g_1 f_1)
   | <c'bes g>2\sfp <c bes g>4
   | s2.
   %55
@@ -335,7 +327,7 @@ lowerStaffA = \relative c' {
   | <c a>4_2 <c e,>_5 <c f,>_3
   | <c c,>4. r8 r4
   %5
-  | \voiceOne c4-2-\shapeII #'((0 2)(0 1)(0 1.5)())\( d8 c bes a-4
+  | \voiceOne c4-2\( d8 c bes a-4
   | \oneVoice \fingerDown <bes-3 d-1>4\) <bes-4 c-2> <a f'>
   | <bes-4 f'> <c f> c,16_5\( e g bes_1
   | <bes-2 f-4_~>4 <a f>8-1\) r r4
@@ -344,10 +336,10 @@ lowerStaffA = \relative c' {
   | <e-4>16\) g c g e g c g f a c a
   | g16 bes c bes g bes c bes <a-2> c a f \undo\fingerLift
   | \oneVoice c16 e-4 g-2 c \clef treble \omitDyn e-3\pp g-2 c,-5 e d f e g
-  | \voiceOne f-5-\shapeII #'((0 0.5)(0.3 1.8)(0 2)(-0.3 -3))\( c'-3 f e d8-1 c bes a-1
+  | \voiceOne f-5\( c'-3 f e d8-1 c bes a-1
   | <f bes,>4.-5-2\) r8 <e bes>8._4_( <f a,>16
   %15
-  | <f a,>4) bes,16-\shapeII #'(()(0 1))\( d g bes f-3 a g e-3
+  | <f a,>4) bes,16\( d g bes f-3 a g e-3
   | \clef bass \fingerLift <e\fingerOneTwo>4 f8\) \oneVoice r r4 \undo\fingerLift
   | \voiceOne s4 d,^2_\txtRH s
   | s2.
@@ -357,7 +349,7 @@ lowerStaffA = \relative c' {
   | s4 g_2 \oneVoice r16 <b'd>_1_3( <cis ais> <b d>)
   | \clef treble r16 <e c!>_1_3( <dis b> <e c>) r <f d>_1_3( <e cis> <f d>) r <g e>_1_3( <fis dis> <g e>)
   | \voiceOne g4 aes8-2(_\sf g e' c-2)
-  | g4 aes8-2-\shapeII #'(()(0 0.8))\(_\sf g e' c-2
+  | g4 aes8-2\(_\sf g e' c-2
   %25
   | \oneVoice <a! f>8_3_5\) r r4 \clef bass <d, a f>8 r
   | <e c g>8 r r4 <f b,g>8 r
@@ -397,7 +389,7 @@ lowerStaffA = \relative c' {
   %50
   | \oneVoice <d! bes>8_3_5\) r r4 \clef treble <bes' d g>8 r
   | <c f a>8 r r4 \clef bass <bes e,c>4
-  | \voiceOne d,8\rest a-4-\shapeII #'(()(0 1))( d-2 c-1 bes a)
+  | \voiceOne d,8\rest a-4( d-2 c-1 bes a)
   | \oneVoice <c c,>4 ~ <c c,>16 d,32\( e f g a_3 bes c b_3 c_1 d_2 c_1 bes a g
   | \oneVoice a4\) \undo\hideTupletNumber \tuplet 3/2 { r16 ees''-2( d) r d(-2 c) r c-2( bes) r bes-2( a) }
   %55
@@ -410,7 +402,7 @@ lowerStaffA = \relative c' {
   \tuplet 3/2 { gis,32_4_[ a c] }
   | <bes g! c,>4. r8 <bes g e c>4
   | <f a>8 r r4 <bes g e c>
-  | \voiceOne bes4-3-\shapeII #'((0 2)()()(0 -0.3))\( c des-1\sf
+  | \voiceOne bes4-3\( c des-1\sf
   %60
   | <des bes>4-3-2 <c a>8-4-1\) \oneVoice r r4
   | \clef bass <c, g e c>8-. r <f, c a f>-. r8*3\fermata
@@ -442,7 +434,7 @@ lowerStaffB = \relative c {
   %25
   | s2.*5
   %30
-  | \oneVoice <g,,^~ g,>4 g16-\shapeII #'((h 0 5)(2 1)()(h)) \( a32_4 b c d e_3 f g fis_3 g_1 a_2 g_1 f e d
+  | \oneVoice <g,,^~ g,>4 g16\( a32_4 b c d e_3 f g fis_3 g_1 a_2 g_1 f e d
   | \voiceTwo c2.\)\sfp
   | f2 f4
   | c4. s4.
