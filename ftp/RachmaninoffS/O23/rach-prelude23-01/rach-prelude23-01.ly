@@ -44,7 +44,7 @@
 % LilyPond template for keyboard solo piece
 %%--------------------------------------------------------------------
 
-\version "2.18.2"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -94,7 +94,7 @@
   % and spacing purposes only.  There's no need to change these.
   % These blocks will be overridden by Mutopia during the publishing process.
   footer = "Mutopia-2014/08/15-1958"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
 
@@ -107,7 +107,7 @@ oH = \once \omit Hairpin
 
 subBeam = {
   \once \set subdivideBeams = ##t
-  \once \set baseMoment = #(ly:make-moment 1 8)
+  \once \set beatBase = #1/8
 }
 
 barLinePad = {
@@ -129,13 +129,13 @@ barLinePad = {
 % for moving cresc and dim horizontally
 moveDynSpan =
 #(define-music-function
-  (parser location offset)
+  (offset)
   (number?)
   #{ \once \override DynamicTextSpanner.bound-details.left.stencil-offset = #(cons offset 0) #})
 % delicate positioning of dynamic text
 moveDyn =
 #(define-music-function
-  (parser location initial real)
+  (initial real)
   (number? number-pair?)
   (set-car! real (- (car real) initial))
   #{
@@ -187,7 +187,7 @@ tenutoAlt = \tenuto
        (set! tied? #t)))
 
 #(define (add-articulation articulation m)
-   (let ((ar (make-music 'ArticulationEvent 'articulation-type articulation)))
+   (let ((ar (make-music 'ArticulationEvent 'articulation-type (string->symbol articulation))))
      (for-some-music
       (lambda (evt)
         (let ((name    (ly:music-property evt 'name))
@@ -214,7 +214,7 @@ tenutoAlt = \tenuto
       m)))
 
 addArticulation =
-#(define-music-function (parser location articulation mus)
+#(define-music-function (articulation mus)
    (string? ly:music?)
    "Add same articulation to all notes except rests, grace and tied notes"
    (set! tied? #f)
