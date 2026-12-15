@@ -26,7 +26,7 @@
       r1 e4 h8 h gis4. gis8 |
       a1 r |
       e'4 h8 h c4. c8 h4 e8 h c4 gis |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a1 r1 e'4 c8 c h4. h8 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       h4 e8 h c4 gis a d4. d8 d4 |
@@ -36,7 +36,7 @@
       c2.\melisma h4\melismaEnd c1 |
       R\breve |
       r4 cis d h8 h e4 cis8 cis d4 h8 h |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       gis2 a r4 f f2. e8 e e2 |
       d1 r\breve |
       \set Score.measureLength = #(ly:make-moment 4 2)
@@ -45,7 +45,7 @@
       r1 e4 h c4. c8 |
       gis1 e'4 d c h |
       a g d' c c h h2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a c4 c c\breve~\melisma |
       \set Score.measureLength = #(ly:make-moment 5 1)
       c4 h2 h16[ c d e]\melismaEnd gis,\longa |

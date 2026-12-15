@@ -5,7 +5,7 @@
   \clef bass
   \relative c {
     \once \override Staff.TimeSignature #'style = #'single-digit
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f1. es |
     f g |
     g2 f d c2. a4 c2 |
@@ -14,7 +14,7 @@
     \set Score.measureLength = #(ly:make-moment 4 2)
     f,1 f'2. f4 |
     f1 f, |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f4 g a b c d e2 f1 |
     \set Score.measureLength = #(ly:make-moment 4 1)
     f,1 f'2. f4 e2 f d1 |

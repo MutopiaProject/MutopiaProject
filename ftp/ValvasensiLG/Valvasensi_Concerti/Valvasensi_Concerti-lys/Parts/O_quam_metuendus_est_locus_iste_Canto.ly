@@ -24,7 +24,7 @@
       f1 c'16[\melisma a b c] d[ c d b] c8.[ b16] c[ b c a]\melismaEnd |
       b2 d a c |
       g b f a |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       f~ f4 f16[ g a b] g1 f |
       \set Score.measureLength = #(ly:make-moment 4 2)
       c'8.[\melisma b16] a8.[ b16] g2\melismaEnd g d'8.[\melisma c16] b8.[ c16] |

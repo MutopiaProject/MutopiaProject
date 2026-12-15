@@ -8,13 +8,13 @@
     e\breve |
     e1 dis2 e |
     a,1 e2 e' |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     cis d h1 h2 e |
     e4 d c4. h8 a4 h c d e1 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     a,4 h cis2 d1 |
     a2 g4. h8 c2 h |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     d1 g, c2. h4 |
     a4 h c4. d8 e4 fis g a e4. d8 c4 h |
     \set Score.measureLength = #(ly:make-moment 4 4)
@@ -30,7 +30,7 @@
     e4 f d e a,1 |
     a'2 gis4 a d,1 |
     a2 a'2. g4 fis2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g2. f4 e1 e |
     e2 cis d e a,1 |
     \set Score.measureLength = #(ly:make-moment 4 2)
@@ -43,7 +43,7 @@
     d2 a |
     \set Score.measureLength = #(ly:make-moment 4 2)
     g1 c |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     e4 d8 c h a h c d2 e a,2. a'4 |
     fis2 g d a e'4 c2 h4 |
     \set Score.measureLength = #(ly:make-moment 16 2)

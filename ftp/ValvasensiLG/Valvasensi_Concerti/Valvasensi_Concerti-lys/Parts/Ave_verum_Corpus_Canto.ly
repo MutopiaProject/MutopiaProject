@@ -10,7 +10,7 @@
     \context Voice = "melodySop" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c\breve f,1 |
       g a r |
       \set Score.measureLength = #(ly:make-moment 4 2)

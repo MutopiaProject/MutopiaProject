@@ -50,7 +50,7 @@
       \tempo 2=150
       \set Score.measureLength = #(ly:make-moment 5 2)
       a2 a b |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c1 h2 c2. c4 c2 |
       g2 g a b1 a2 |
       \set Score.measureLength = #(ly:make-moment 5 2)

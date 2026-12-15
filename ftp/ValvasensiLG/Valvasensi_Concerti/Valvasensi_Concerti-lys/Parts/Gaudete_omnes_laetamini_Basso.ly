@@ -16,11 +16,11 @@
     f\breve f1 f, f b |
     f\breve f1 b1. f2 c'1 |
     \time 4/4
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f,1 f'1. a2 |
     \set Score.measureLength = #(ly:make-moment 4 1)
     g1. g2 f1 c |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     \tempo 4=120
     f2 e d1 c |
     g d' g, |
@@ -38,7 +38,7 @@
     b,4 c d e f2 e d1 c2. d4 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     e2 f d c |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g1 c f,2 g |
     \set Score.measureLength = #(ly:make-moment 4 4)
     f f' |
@@ -51,7 +51,7 @@
     d a f a c1 |
     \set Score.measureLength = #(ly:make-moment 4 1)
     f, f'2. f4 f\breve |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f,2. f4 f1 f'2. f4 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     f8 f, a b c2 g f |
@@ -64,7 +64,7 @@
     e2 f4 e8 d |
     \set Score.measureLength = #(ly:make-moment 4 2)
     c1 f, |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c'2. c4 c2 a g1 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     f2 c' d1 |
@@ -77,7 +77,7 @@
     \tempo 4=540
     \set Score.measureLength = #(ly:make-moment 4 1)
     f'1. f2 g1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f1. f2 f1 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     f,1. f2 g1 c1. c2 c1 |

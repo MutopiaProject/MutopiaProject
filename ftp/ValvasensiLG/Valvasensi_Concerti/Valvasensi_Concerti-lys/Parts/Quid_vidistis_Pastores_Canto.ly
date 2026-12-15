@@ -20,7 +20,7 @@
       b2 a4 g8 f g4. g8 g2 |
       \set Score.measureLength = #(ly:make-moment 4 4)
       es'4 d8 c d4. d8 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d1 r8 f, f f f2. e4 e2 |
       \set Score.measureLength = #(ly:make-moment 4 4)
       d1 |
@@ -41,7 +41,7 @@
       \tempo 4=360
       \set Score.measureLength = #(ly:make-moment 5 2)
       g1 g2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a2. a4 a2 d c c |
       c1 h2 c1 c2 |
       es es es d1 d2 |
@@ -74,7 +74,7 @@
       \once \override Staff.TimeSignature #'style = #'single-digit
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g1 g2 a2. a4 a2 |
       d c c h1 h2 |
       c1 c2 es es es |

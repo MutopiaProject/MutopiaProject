@@ -43,7 +43,7 @@
     \time 3/2
     \set Score.measureLength = #(ly:make-moment 5 2)
     f2 f g |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     a f g c2. c4 c2 |
     es es f g es f |
     \set Score.measureLength = #(ly:make-moment 5 2)

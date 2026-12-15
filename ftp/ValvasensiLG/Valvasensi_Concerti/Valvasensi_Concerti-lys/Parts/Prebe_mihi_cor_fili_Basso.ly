@@ -14,11 +14,11 @@
     d2 g, d'4 a8 a h2 |
     d2. e4 d2 d |
     cis d a d |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     cis d g,1 d' |
     \set Score.measureLength = #(ly:make-moment 4 2)
     f2. f4 f4 c8 d a2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     d1 g f |
     \set Score.measureLength = #(ly:make-moment 4 2)
     e2 d g,1 |

@@ -6,7 +6,7 @@
   \relative c {
     \set Score.measureLength = #(ly:make-moment 4 2)
     a2 cis2. d4 e2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     cis d h4 g h c d2 g, |
     \set Score.measureLength = #(ly:make-moment 4 4)
     g'4. f8 e g a h |
@@ -25,7 +25,7 @@
     g2 f g c8 e, f g |
     a2 h4 d e1 |
     a,8 a h c d2 g,8 g a h c4 h |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     a2 d a1 d2. d4 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     g4 e8 e a4 a cis,1 |
@@ -37,10 +37,10 @@
     cis d h4 a e'2 |
     \set Score.measureLength = #(ly:make-moment 4 4)
     cis4 d a2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     d4 c h a g8 d' e f g g, h c d4 c h g |
     d'1 g,4 a h2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c8 a c d e e f g a a, c d e4 d c h a f |
     \set Score.measureLength = #(ly:make-moment 4 4)
     e1 |

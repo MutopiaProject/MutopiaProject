@@ -20,11 +20,11 @@
       a,2 g r1 |
       a2 a4 g8. g16 fis2 fis |
       r r4 a a2. a8 a |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a2 a b1 a |
       \set Score.measureLength = #(ly:make-moment 4 2)
       r2 r4 a a8. a16 g8. f16 e2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d1 r r |
       \set Score.measureLength = #(ly:make-moment 4 2)
       h'4. h8 d2. c8. h16 h4 h |
