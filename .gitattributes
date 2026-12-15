@@ -1,6 +1,8 @@
 # Formatted files keep LF line endings in every checkout, as the formatters
 # write them.
+*.css text eol=lf
 *.ily text eol=lf
+*.js text eol=lf
 *.ly text eol=lf
 *.md text eol=lf
 *.nix text eol=lf
