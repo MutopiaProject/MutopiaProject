@@ -15,7 +15,7 @@
   license = "CC0-1.0"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
-  maintainerWeb "www.jonathan-scholbach.de"
+  maintainerWeb = "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 23 *Drei Kirchenmusiken* (MWV B 20)"
 
   footer = "Mutopia-2016/06/13-2121"
