@@ -158,7 +158,7 @@ voice = \relative c''
   r2 dis4. dis8 |
   \grace fis8 e4 e << b4( {s8 s\turn} >> dis16[ cis]) b8 |
   gis2 r |
-  R1^\fermataMarkup |
+  R1^\fermata |
 }
 
 text = \lyricmode
