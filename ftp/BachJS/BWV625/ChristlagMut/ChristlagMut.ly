@@ -12,18 +12,18 @@
 % mis les titres première page et la musique sur la seconde page.
 % traité collisions doigté pédale avec les barres de doubles-croches.
 
-\version "2.10.16"
+\version "2.26.0"
 \include "italiano.ly"
 
 \paper {
   print-page-number = ##f
   system-count = 3
-  between-system-padding = 4\mm
-  between-system-space = 20\mm
+  obsolete-between-system-padding = 4\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
+  obsolete-between-system-space = 20\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   indent = 2\cm
   head-separation = 0\mm
   foot-separation = 4\mm
-  page-top-space = 0\mm
+  obsolete-page-top-space = 0\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   bottom-margin = 6\mm
   top-margin = 1\mm
   foot-separation = -8\mm
@@ -50,18 +50,18 @@
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-07"
 
-  title =  \markup\center-align{" " " " " " " " " " " " " " " " "Christ lag in Todesbanden" " " "Christ gisait dans les liens de la mort" }
-  composer = \markup\center-align{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 625"}
-  subtitle = \markup\center-align{ " " " " "Choral du petit livre d'orgue" " " "à un clavier et pédale"}
+  title =  \markup\center-column{" " " " " " " " " " " " " " " " "Christ lag in Todesbanden" " " "Christ gisait dans les liens de la mort" }
+  composer = \markup\center-column{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 625"}
+  subtitle = \markup\center-column{ " " " " "Choral du petit livre d'orgue" " " "à un clavier et pédale"}
 
   footer = "Mutopia-2008/03/11-999"
-  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by Gérard Gréco and Pierre Pouillon \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by Gérard Gréco and Pierre Pouillon \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
-  \override Stem  #'french-beaming = ##t
+  \override Stem.french-beaming = ##t
   \key la \minor
-  \override Script #'script-priority = #1
+  \override Script.script-priority = #1
 }
 
 halsup = {\stemUp \tieUp}
@@ -70,14 +70,14 @@ halsdown = {  \stemDown  \tieDown }
 staffup = {   \change Staff = "dessus" \halsdown }
 staffdown = {   \change Staff = "basse" \halsup }
 
-oo = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-oom = {\once \override TextScript #'extra-offset = #'( 0 . -0.5 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-ofp = {\once \override Fingering #'extra-offset = #'( 0 . 1.2 )}
-ofpp = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-ofmm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
-ofmmm = {\once \override Fingering #'extra-offset = #'( 0 . -3 )}
+oo = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+oom = {\once \override TextScript.extra-offset = #'( 0 . -0.5 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+ofp = {\once \override Fingering.extra-offset = #'( 0 . 1.2 )}
+ofpp = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+ofmm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
+ofmmm = {\once \override Fingering.extra-offset = #'( 0 . -3 )}
 
 choral = \relative do'' {
   \global
@@ -85,7 +85,7 @@ choral = \relative do'' {
   \partial 4
   \repeat volta 2 {
     la4-2-4^\markup{\halign#0.5 "Christ lag in Todesbanden" }
-    \override TextScript #'font-name = #"Emmentaler"
+    \override TextScript.font-name = #"Emmentaler"
     |%1
     sold4-1-3 la8-1-4 si^"3--2"^"5--4" do4-1-5 re^"1--2"^"5"
     |%2
@@ -98,12 +98,12 @@ choral = \relative do'' {
   }
   \alternative {
     {
-      \once \override Fingering #'extra-offset = #'( -0.5 . -4 )
+      \once \override Fingering.extra-offset = #'( -0.5 . -4 )
       re4-4 \fermata
     }
     {
-      \set Score.measurePosition = #(ly:make-moment 2 4 )
-      \once \override Fingering #'extra-offset = #'( -0.5 . -4 )
+      \set Score.measurePosition = \musicLength 4*2
+      \once \override Fingering.extra-offset = #'( -0.5 . -4 )
       re2-4 \fermata
     }
   }
@@ -129,16 +129,16 @@ choral = \relative do'' {
 }
 
 alto = \relative do' {
-  \override Fingering #'direction = #UP
-  \override TextScript #'font-name = #"Emmentaler"
-  \override Script #'script-priority = #1
+  \override Fingering.direction = #UP
+  \override TextScript.font-name = #"Emmentaler"
+  \override Script.script-priority = #1
   \halsdown
   \partial 4
   \repeat volta 2 {
     fa4
     |%1
     mi4  mi16
-    \once \override Fingering #'extra-offset = #'(0 . 1)
+    \once \override Fingering.extra-offset = #'(0 . 1)
     fad-2 sold!8   la16 si-4 sol-1 la-2-4   fa8 mi-1 ~
     |%2
     mi16 fa-2 mi fa   re mi re mi    dod re-1 mi fa    re mi re dod-2
@@ -150,7 +150,7 @@ alto = \relative do' {
   \alternative {
     {  \staffdown fa4 \staffup }
     {
-      \set Score.measurePosition = #(ly:make-moment 2 4 )
+      \set Score.measurePosition = \musicLength 4*2
       \staffdown
       fa16 la sol sib!   la4 \fermata
     }
@@ -176,8 +176,8 @@ alto = \relative do' {
 tenor = \relative do' {
   \global
   \clef "bass"
-  \override Fingering #'direction = #DOWN
-  \override TextScript #'font-name = #"Emmentaler"
+  \override Fingering.direction = #DOWN
+  \override TextScript.font-name = #"Emmentaler"
   \partial 4
   \repeat volta 2 {
     re16-2 mi do re
@@ -193,7 +193,7 @@ tenor = \relative do' {
   \alternative {
     {re4-1-3 }
     {
-      \set Score.measurePosition = #(ly:make-moment 2 4 )
+      \set Score.measurePosition = \musicLength 4*2
       re8_"1-3"_"3-5" mi_"2"_"4--5" fa4-2-4
     }
   }
@@ -218,8 +218,8 @@ tenor = \relative do' {
   re16-3-5 la'-1 sol-2 la-1    fad-3 sol-2 mi-4 sol    fad4-3 \fermata
 }
 
-os = {\once \override Script #'extra-offset = #'( 0 . 1 )}
-osm = {\once \override Script #'extra-offset = #'( 0 . -1 )}
+os = {\once \override Script.extra-offset = #'( 0 . 1 )}
+osm = {\once \override Script.extra-offset = #'( 0 . -1 )}
 
 pedale = \relative do {
   \global
@@ -239,7 +239,7 @@ pedale = \relative do {
   \alternative {
     { re,4\ltoe}
     {
-      \set Score.measurePosition = #(ly:make-moment 2 4 )
+      \set Score.measurePosition = \musicLength 4*2
       re2\ltoe
     }
   }
@@ -256,7 +256,7 @@ pedale = \relative do {
   la8\ltoe [sib\rtoe] sol\ltoe [la\rtoe]  re,4\ltoe re'\rtoe ~
   %11
   re16 mi\rheel \osm do\ltoe re\rtoe    sib8\ltoe do\rtoe    la\ltoe [ sib\rtoe] sol\ltoe [la\rtoe]
-  \once \override Script #'padding = # 1 re,2.\ltoe \fermata
+  \once \override Script.padding = # 1 re,2.\ltoe \fermata
 }
 
 
@@ -295,24 +295,24 @@ pedale = \relative do {
       <<
         \context Staff = dessus <<
           \new Voice
-          \set Staff.midiInstrument = "oboe" \choral
+          { \set Staff.midiInstrument = "oboe" } \choral
           \new Voice
-          \set Staff.midiInstrument = "church organ" \alto
+          { \set Staff.midiInstrument = "church organ" } \alto
         >>
         \context Staff = basse {
           \new Voice
-          \set Staff.midiInstrument = "church organ" \tenor
+          { \set Staff.midiInstrument = "church organ" } \tenor
         }
       >>
     }
     \context Staff = pedal {
       \context Voice
-      \set Staff.midiInstrument = "church organ"\pedale
+      { \set Staff.midiInstrument = "church organ" }\pedale
     }
     \new Staff {
       \set Staff.midiInstrument = "church organ"
       \transpose do do, \pedale
     }
   >>
-  \midi{ tempoWholesPerMinute = #(ly:make-moment 40 4) }
+  \midi{ tempoWholesPerMinute = #40/4 }
 }
