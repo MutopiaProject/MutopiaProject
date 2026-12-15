@@ -33,7 +33,7 @@
 
 global =
 #(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
+   (let* ((global-symbol (string->symbol (format #f "global~a~a" (*current-opus*) (*current-piece*))))
           (global-music (ly:parser-lookup parser global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))

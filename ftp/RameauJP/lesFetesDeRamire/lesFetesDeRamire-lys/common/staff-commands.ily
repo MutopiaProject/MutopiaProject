@@ -50,5 +50,5 @@ newStaffWithLyrics =
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
