@@ -15,33 +15,33 @@ horn = \relative c'
   e2~ e8) \breathe ees( d c |
   g'1^\< |
   g,~)^\f^\> |
-  \setTextDim
+  \dimTextDim
   g4\mf r \clef treble c''8-- e16-- c-- g8--^\> c16-- g-- |
   f2 e8-- g16-- e-- c8-- e16-- c-- |
   ees2( aes,~\! |
   aes~^\rall aes8) r r4 |
 
   R1
-  aes8(\p c ees f ges16 aes bes8 \times 2/3 {aes16 ges aes} \times 2/3 {ges f ges} |
-  f8) r r4 c8( f \times 2/3 {bes,16 aes bes} \times 2/3 {aes g aes} |
-  g8) r \times 2/3 {f'16( e f} \times 2/3 {ees d ees} d4 g8) r |
-  \times 2/3 {r16 e'-.\< cis-.} \times 2/3 {a-. e-. cis-.}
-  \times 2/3 {r16 fis'-. d-.} \times 2/3 {a-. fis-. d-.}
-  \times 2/3 {r16 ees'-.\f\> bes-.} \times 2/3 {ges-. ees-. bes-.}
-  \times 2/3 {ees16 ges-. bes-.} \times 2/3 {bes-. bes-. bes-.\!} |
-  \times 2/3 {r16 c,-.\< e-.} \times 2/3 {g-. c-. e-.}
-  \times 2/3 {r16 c,-. f-.} \times 2/3 {a-. c-. f-.}
-  \times 2/3 {r16 a,,-.\f\> cis-.} \times 2/3 {fis-. a-. cis-.}
-  \times 2/3 {a fis-. cis-.} \times 2/3 {cis-. cis-. cis-.\!} |
-  \times 2/3 {cis-.\< cis-. cis-.} \repeat unfold 5 { \times 2/3 {cis-. cis-. cis-.} } cis4(\f |
-  \times 2/3 {d16-.) d-. ees-.} \times 2/3 {d-. ees-. d-.}
-  \times 2/3 {c16-. bes-. bes-.} \repeat unfold 3 { \times 2/3 {bes-. bes-. bes-.} }
-  \times 2/3 {bes-. bes'-. bes-.} \times 2/3 {bes-. bes-. bes-.} |
-  \override TextSpanner #'edge-text = #'("poco rall. " . "")
-  \times 2/3 {bes-.\fz bes-. bes-.} \times 2/3 {bes-.-\mdim bes-. bes-.} \times 2/3 {bes-.\startTextSpan bes-. bes-.}
+  aes8(\p c ees f ges16 aes bes8 \tuplet 3/2 {aes16 ges aes} \tuplet 3/2 {ges f ges} |
+  f8) r r4 c8( f \tuplet 3/2 {bes,16 aes bes} \tuplet 3/2 {aes g aes} |
+  g8) r \tuplet 3/2 {f'16( e f} \tuplet 3/2 {ees d ees} d4 g8) r |
+  \tuplet 3/2 {r16 e'-.\< cis-.} \tuplet 3/2 {a-. e-. cis-.}
+  \tuplet 3/2 {r16 fis'-. d-.} \tuplet 3/2 {a-. fis-. d-.}
+  \tuplet 3/2 {r16 ees'-.\f\> bes-.} \tuplet 3/2 {ges-. ees-. bes-.}
+  \tuplet 3/2 {ees16 ges-. bes-.} \tuplet 3/2 {bes-. bes-. bes-.\!} |
+  \tuplet 3/2 {r16 c,-.\< e-.} \tuplet 3/2 {g-. c-. e-.}
+  \tuplet 3/2 {r16 c,-. f-.} \tuplet 3/2 {a-. c-. f-.}
+  \tuplet 3/2 {r16 a,,-.\f\> cis-.} \tuplet 3/2 {fis-. a-. cis-.}
+  \tuplet 3/2 {a fis-. cis-.} \tuplet 3/2 {cis-. cis-. cis-.\!} |
+  \tuplet 3/2 {cis-.\< cis-. cis-.} \repeat unfold 5 { \tuplet 3/2 {cis-. cis-. cis-.} } cis4(\f |
+  \tuplet 3/2 {d16-.) d-. ees-.} \tuplet 3/2 {d-. ees-. d-.}
+  \tuplet 3/2 {c16-. bes-. bes-.} \repeat unfold 3 { \tuplet 3/2 {bes-. bes-. bes-.} }
+  \tuplet 3/2 {bes-. bes'-. bes-.} \tuplet 3/2 {bes-. bes-. bes-.} |
+  \override TextSpanner.edge-text = #'("poco rall. " . "")
+  \tuplet 3/2 {bes-.\fz bes-. bes-.} \tuplet 3/2 {bes-.-\mdim bes-. bes-.} \tuplet 3/2 {bes-.\startTextSpan bes-. bes-.}
   bes16 bes~( bes8 a) r4\stopTextSpan |
-  r2 r8 \times 2/3 {r16 f'->\f d->} \times 2/3 {bes-> f-> d->} \times 2/3 {d-> d-> d->} |
-  \times 2/3 {d-> d-> d->} d8~->( d8.. d'32) d4.( \breathe c32 b a g) |
+  r2 r8 \tuplet 3/2 {r16 f'->\f d->} \tuplet 3/2 {bes-> f-> d->} \tuplet 3/2 {d-> d-> d->} |
+  \tuplet 3/2 {d-> d-> d->} d8~->( d8.. d'32) d4.( \breathe c32 b a g) |
   f'2~ f16 \breathe e8-> ees16-> des( ees des ces |
   bes aes ges aes ges f8 \breathe fes16-\mdim ees fes ees fes ees des8 ees16 |
   c4 d g,~ g8)^\rall r |
