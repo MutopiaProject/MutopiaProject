@@ -1,4 +1,4 @@
-\version "2.8.8"
+\version "2.26.0"
 \include "deutsch.ly"
 
 sopranB = \relative c'
