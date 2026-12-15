@@ -13,8 +13,8 @@ inlineScoreNotesRests = \markup {
         \remove Clef_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = "Notes"
+        \new Voice = "upper"
         \relative c''{
           \cadenzaOn
           s4 c1 \bar "|" c2 \bar "|" c4 \bar "|" c8 \bar "|" c16 \bar "|" c32 \bar "||"
