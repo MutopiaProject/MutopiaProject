@@ -5,7 +5,8 @@
 The @uref{https://github.com/MutopiaProject/MutopiaProject/wiki, wiki}
 describes how to contribute through GitHub.  The
 @uref{https://www.mutopiaproject.org/contribute.html, contribution page}
-on the website describes how to submit music by email.
+on the website describes how to submit music by email.  To engrave a
+piece the way the website does, see @ref{Pieces}.
 
 @menu
 * Commit messages::             The format of commit messages.
@@ -55,8 +56,8 @@ to LilyPond 2.26}.
 @samp{treewide}, as in @samp{treewide: remove \pointAndClickOff}.
 
 @item Files outside @file{ftp/}
-The directory or file, as in @samp{datafiles: add collection to
-collections.dat}.
+The directory or file, as in @samp{catalog: add a collection to
+collections.scm}.
 @end table
 
 The area of a piece ends at the piece directory and never includes a
@@ -71,7 +72,7 @@ it.  For music, @samp{git log -- ftp/@var{area}} then lists the commits
 of the area.
 
 A commit whose files belong to two unrelated areas, such as a new piece
-and its entry in @file{datafiles/collections.dat}, is split into two
+and its entry in @file{catalog/collections.scm}, is split into two
 commits.
 
 @subsection Description
