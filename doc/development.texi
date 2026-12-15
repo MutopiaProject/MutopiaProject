@@ -1,0 +1,72 @@
+@c SPDX-License-Identifier: GFDL-1.3-or-later
+@node Development
+@chapter Development environment
+
+The @uref{https://nixos.org/, Nix} flake at the root of the repository
+sets up an environment for working on the archive.  You do not need it
+to contribute: any installation of LilyPond is enough.
+
+@menu
+* Shell::                       LilyPond and the other programs of the flake.
+* Formatting::                  What @command{nix fmt} does.
+* Checks::                      What @command{nix flake check} tests.
+* Manual::                      How to build this manual.
+@end menu
+
+@node Shell
+@section Shell
+
+@samp{nix develop} enters a shell with LilyPond and its tools, such as
+@command{convert-ly}.  With @uref{https://direnv.net/, direnv},
+@samp{direnv allow} loads the shell whenever you enter the repository.
+
+The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that
+the official LilyPond binaries bundle.
+
+@node Formatting
+@section Formatting
+
+@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, and
+LilyPond files.  For the LilyPond files it runs @samp{ly reformat} from
+@uref{https://github.com/frescobaldi/python-ly, python-ly}, the library
+behind Frescobaldi, which reindents a file, breaks lines at braces, and
+removes trailing whitespace without changing the music.  Then
+@command{sed} gives each LilyPond file LF line endings, no blank lines
+at the end, and a final newline.  The shell also provides the
+@command{ly} command.
+
+For the Texinfo files, which have no formatter,
+@file{flake/format-texinfo.awk} fills each paragraph to 72 columns, as
+in the manuals of GNU Emacs and glibc, removes trailing whitespace and
+the blank lines at the end, and adds a final newline.  It leaves
+@file{doc/fdl.texi}, the license as the FSF publishes it, alone.
+
+Git checks out the formatted files with LF line endings on every system,
+as @file{.gitattributes} sets.
+
+@node Checks
+@section Checks
+
+@samp{nix flake check} fails if a file is not formatted or if ShellCheck
+finds a problem in a shell script.  It also engraves a short score to
+check that LilyPond finds its fonts, tests @command{lint-commits}, and
+builds and checks this manual.  CI runs it on GNU/Linux and macOS for
+each pull request and each push to master.
+
+CI also runs @command{lint-commits} on the commits of each pull request,
+as described in @ref{Commit messages}.
+
+@node Manual
+@section Manual
+
+@samp{make --directory=doc} builds this manual into @file{doc/build/} as
+@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from
+GNU Texinfo, and @samp{info doc/build/mutopia.info} opens it.  The build
+fails on any warning of @command{makeinfo}, and @samp{make
+--directory=doc check} checks the manual the same way without writing
+output.  @samp{make --directory=doc pdf} builds @file{mutopia.pdf} there
+with @command{texi2pdf} and TeX, and @samp{make --directory=doc clean}
+removes @file{doc/build/}.  The shell provides @command{makeinfo},
+@command{info}, and TeX.  @samp{nix build .#manual} builds all three
+with the same programs, runs the check, and installs them into
+@file{result/}.
