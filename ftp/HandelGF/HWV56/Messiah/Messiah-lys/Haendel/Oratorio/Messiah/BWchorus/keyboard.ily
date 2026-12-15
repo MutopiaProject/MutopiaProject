@@ -226,10 +226,10 @@
       si,2 la,8 \downup mi' la' sol' |
       \downdown fad' la re' <dod' mi'> <re' si> re sol fad |
       mi4 fad8 sol la4 sol8 la |
-      fad4 re re'4-| re'-| |
-      re'4.-| fad8 sol re r fad |
-      sol re r re'-| re'4-| re'-| |
-      re'4.-| fad16 fad sol8 re r fad16 fad |
+      fad4 re re'4-! re'-! |
+      re'4.-! fad8 sol re r fad |
+      sol re r re'-! re'4-! re'-! |
+      re'4.-! fad16 fad sol8 re r fad16 fad |
       sol8 re16 re re8 re re'4 fad |
       si re sol fad8 fad |
       mi4 re8 re la8 la16 la la8 la |

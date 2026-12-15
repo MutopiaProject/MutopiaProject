@@ -45,7 +45,7 @@
       <la'' fad''> <sol'' mi''> <la'' fad''> <sol'' mi''> <fad'' re''> <la'' fad''> <sol'' mi''> <la'' fad''> |
       <si'' sol''> <la'' fad''> <si'' sol''> <dod''' la''> <si'' sol''> <dod''' la''> <si'' sol''> <dod''' la''>
       << { re'''8 la'' re'''4 } \\ { fad''16 mi'' fad'' sol'' fad'' sol'' fad'' sol'' } >> |
-      <re''' mi''>4-| <dod''' mi''>-| <re''' fad''>-| r |
+      <re''' mi''>4-! <dod''' mi''>-! <re''' fad''>-! r |
       r2 r8 <re'' la' fad'> <sol'' re'' si'>4 |
       r8 <mi'' do'' la'> <la'' do'' re''> <re'' la' fad'> <re'' si' sol'>4 <sol'' si' re''> |
       r <mi'' sol' do''> r <la'' do'' mi''> |

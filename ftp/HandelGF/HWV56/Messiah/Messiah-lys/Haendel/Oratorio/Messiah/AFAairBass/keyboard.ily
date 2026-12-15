@@ -9,11 +9,11 @@
         { fa''8. la''16 sol''8 | la'' re'' sib'' | }
         \\ { <la' re''>4 dod''8 | <la' re''>4 re''8 }
       >>
-      <sib'' mi'' sol''>8-| r <la'' mi''>-| |
-      <la'' re''>-| r <sol'' re''> |
-      <sol'' dod'' mi''>-| r <fa'' la' re''> |
-      <fa'' sib' re''>-| r <mib'' sib'> |
-      <mib'' la' fa'>-| r <re'' la' fa'> |
+      <sib'' mi'' sol''>8-! r <la'' mi''>-! |
+      <la'' re''>-! r <sol'' re''> |
+      <sol'' dod'' mi''>-! r <fa'' la' re''> |
+      <fa'' sib' re''>-! r <mib'' sib'> |
+      <mib'' la' fa'>-! r <re'' la' fa'> |
       <<
         { dod''8. mi''16 re''8 | mi'' la' fa'' | dod''8. mi''16 re''8 | }
         \\ { sol'8 r la' | la' r la' | <sol' mi'>4 sol'8 | }
@@ -25,8 +25,8 @@
       << { la''8[ re''] } \\ <fa'' la'>4 >> r8 |
       R4. |
       r4 <fa'' fa' re''>8 |
-      <mi'' sol' mi'>-| r <mi'' la' fa'> |
-      <re'' la' fa'>-| r <la' fa' re'> |
+      <mi'' sol' mi'>-! r <mi'' la' fa'> |
+      <re'' la' fa'>-! r <la' fa' re'> |
       <la' re'> r <sol' re'> |
       <la' dod'>4 <la'' re''>8 |
       <<
@@ -137,8 +137,8 @@
       re8. mi16 dod8 |
       re4 mi8 |
       fa4 sol8 |
-      do^| r fa |
-      sib,^| r sib |
+      do^! r fa |
+      sib,^! r sib |
       la r re |
       sol r sol, |
       fa, r fa |

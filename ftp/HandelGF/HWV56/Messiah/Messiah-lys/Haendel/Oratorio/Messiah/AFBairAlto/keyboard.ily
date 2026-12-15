@@ -71,10 +71,10 @@
       \repeat tremolo 4 <dod'' mi'' sol'> \repeat tremolo 4 <dod'' mi' sol'>
       \repeat tremolo 8 <mi'' la' sol'> |
       <la' re'' fa'>4 r \p re'''8( la'') fa''( re'') |
-      <la' dod'' mi'>4-|\f r \p sol''8( mi'') dod''( la') |
-      <fa'' re'' la'>4-|\f r \p re'''8( la'') fa''( re'') |
-      <la' dod'' mi'>4-|\f r \p sol''8( mi'') dod''( la') |
-      <fa'' re'' la'>4-|\f r \p re''8 la' fa' re' |
+      <la' dod'' mi'>4-!\f r \p sol''8( mi'') dod''( la') |
+      <fa'' re'' la'>4-!\f r \p re'''8( la'') fa''( re'') |
+      <la' dod'' mi'>4-!\f r \p sol''8( mi'') dod''( la') |
+      <fa'' re'' la'>4-!\f r \p re''8 la' fa' re' |
       <si' mi' re'>4\f r \p mi''8( si') sold'( mi') |
       <mi'' la' do''>4\f r \p <mi'' la'>8( do'') mi''( la'') |
       <la' re''> re' fa' la' <do'' la'> la' do'' mi'' |
@@ -84,7 +84,7 @@
       \repeat tremolo 4 <mi'' do'' la'> \repeat tremolo 4 <la'' do'' la'> |
       \repeat tremolo 4 <la'' re'' si'> \repeat tremolo 4 <la' re'' fa'>
       \repeat tremolo 4 <sold'' re'' sold'> \repeat tremolo 4 <sold' re' si> |
-      la''8\p mi'' do'' la' <sold' re'>4-|\f r\p |
+      la''8\p mi'' do'' la' <sold' re'>4-!\f r\p |
       la''8 mi'' do'' la' <si re'>4\f r\p |
       <si'' sold''>8 <sold'' si'> <mi'' sold'> <si' mi'> <mi' si>4\f r |
       R1*3 |
@@ -98,7 +98,7 @@
       r4 <la'' la' re''>8 |
       << { dod''8. mi''16 re''8 } \\ { <mi' sol'>4 sol'8 } >> |
       <mi'' dod''>8 la' r |
-      R4.^\fermataMarkup |
+      R4.^\fermata |
       r4 <la' fa' re'>8 |
       << { <sol' mi'>8. <la' fa'>16 <fa' re'>8 } \\ { sib4 la8 } >> |
       <mi' dod' la>4 r8 |

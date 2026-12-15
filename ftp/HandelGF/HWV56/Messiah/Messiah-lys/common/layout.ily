@@ -32,15 +32,15 @@
   ragged-last-bottom = ##f
 
   %% Note: these are not scaled; they are in staff-spaces.
-  top-title-spacing             = #'((space . 0)  (padding . 1) (minimum-distance . 0))
-  before-title-spacing          = #'((space . 10) (padding . 1) (minimum-distance . 8))
-  between-title-spacing         = #'((space . 1)  (padding . 0.5))
-  after-title-spacing           = #'((space . 6)  (padding . 1) (minimum-distance . 2))
+  top-markup-spacing             = #'((basic-distance . 0)  (padding . 1) (minimum-distance . 0))
+  score-markup-spacing          = #'((basic-distance . 10) (padding . 1) (minimum-distance . 8))
+  markup-markup-spacing         = #'((basic-distance . 1)  (padding . 0.5))
+  markup-system-spacing           = #'((basic-distance . 6)  (padding . 1) (minimum-distance . 2))
 
-  top-system-spacing            = #'((space . 1)  (padding . 1) (minimum-distance . 0))
-  between-system-spacing        = #'((space . 8)  (padding . 1) (minimum-distance . 8))
-  bottom-system-spacing         = #'((space . 1)  (padding . 1) (minimum-distance . 0) (stretchability . 5))
-  between-scores-system-spacing = #'((space . 14) (padding . 1) (minimum-distance . 8))
+  top-system-spacing            = #'((basic-distance . 1)  (padding . 1) (minimum-distance . 0))
+  system-system-spacing        = #'((basic-distance . 8)  (padding . 1) (minimum-distance . 8))
+  last-bottom-spacing         = #'((basic-distance . 1)  (padding . 1) (minimum-distance . 0) (stretchability . 5))
+  score-system-spacing = #'((basic-distance . 14) (padding . 1) (minimum-distance . 8))
 }
 
 \layout {
@@ -61,9 +61,9 @@
   \context {
     \Score
     \name Score
-    \override BarNumber #'padding = #2
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
-    %\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
+    \override BarNumber.padding = #2
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
+    %\override VerticalAlignment.max-stretch = #ly:align-interface::calc-max-stretch
     \accepts "StaffGroupNoBar"
     skipBars = ##t
   }
@@ -73,8 +73,8 @@
     \description "Like StaffGroup, but without spanbar"
     \remove "Span_bar_engraver"
     \accepts "StaffGroupNoBracket"
-    \accepts "InnerStaffGroup"
-    \accepts "InnerChoirStaff"
+    \accepts "StaffGroup"
+    \accepts "ChoirStaff"
   }
   \context {
     \StaffGroup
@@ -89,27 +89,25 @@
   \context {
     \Staff
     \name Staff
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)
+    \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4)
     %% Figured bass
     ignoreFiguredBassRest = ##f
     figuredBassAlterationDirection = #RIGHT
-    \override BassFigureAlignment #'stacking-dir = #UP
-    \override BassFigureAlignmentPositioning #'direction = #DOWN
+    \override BassFigureAlignment.stacking-dir = #UP
+    \override BassFigureAlignmentPositioning.direction = #DOWN
   }
   RemoveEmptyStaffContext = \context {
     \Staff
-    \remove "Axis_group_engraver"
-    \consists "Hara_kiri_engraver"
-    \override Beam #'auto-knee-gap = #'()
-    \override VerticalAxisGroup #'remove-empty = ##t
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)
+    \override Beam.auto-knee-gap = #'()
+    \override VerticalAxisGroup.remove-empty = ##t
+    \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4)
   }
   \context {
     \Staff
     \name SmallStaff
     \description "Staff with small notes"
     fontSize = #-2
-    \override StaffSymbol #'staff-space = #(magstep -2)
+    \override StaffSymbol.staff-space = #(magstep -2)
   }
 }
 

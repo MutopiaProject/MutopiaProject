@@ -4,11 +4,11 @@
     {
       <<
         {
-          r4 sol''8-| re''-| mi''-| si'-| |
+          r4 sol''8-! re''-! mi''-! si'-! |
           do'' sol' la'16 si' do''8 si'16 do'' re''8 |
         }
         \\ {
-          sol'-| re'-| mi'-| si-| do'-| sol-| |
+          sol'-! re'-! mi'-! si-! do'-! sol-! |
           la mi' fa' mi' re'16 mi' fa'8 |
         }
       >>
@@ -21,13 +21,13 @@
       <la'' fad''> mi'' <fad'' la''> <dod'' mi''> <re'' fad''> <la' dod''> |
       <fad' re''>4 r2 |
       R2. |
-      la'4-| fad'-| re'-| |
+      la'4-! fad'-! re'-! |
       si8 sol' ~ sol'16 la' sol' fad' mi' fad' mi' re' |
       dod'8 la' ~ la'16 si' la' sol' fad' sol' fad' mi' |
-      re''4-| si'-| sol'-| |
+      re''4-! si'-! sol'-! |
       mi'8 do'' ~ do''16 re'' do'' si' la' si' la' sol' |
       fad'8 re'' ~ re''16 mi'' re'' do'' si' do'' si' la' |
-      <si'' sol'' re''>4-| <re''' la'' re''>-| <la'' fad'' re''>-| |
+      <si'' sol'' re''>4-! <re''' la'' re''>-! <la'' fad'' re''>-! |
       <si'' sol'' re''>16 mi'' re'' do'' si' do'' si' la' sol' la' sol' fad' |
       mi'16 fad'' mi'' re'' dod'' re'' dod'' si' la' si' la' sol' |
       <re'' la'>8 la'' << { re'''4. <do''' la''>8 } \\ { r <la'' fad''> sol'' <la'' re''> } >>|
@@ -44,15 +44,15 @@
       <sol'' si'>8 re'' <mi'' sol'> <si' re'> <do'' mi'> <la' fad'> |
       <sol' si'> fad' sol' <sol' re'> <sol' mi'> <la' do'>16 fad' |
       re''8 la'' <si'' re'''> <fad'' la''> <sol'' si''> <re'' fad''> |
-      <si' sol''>4 sol''-| mi''-| |
-      do''-| la'8 fa'' ~ fa''16 sol'' fa'' mi'' |
+      <si' sol''>4 sol''-! mi''-! |
+      do''-! la'8 fa'' ~ fa''16 sol'' fa'' mi'' |
       re'' mi'' re'' do'' si' do'' si' la' sol' la' sol' fa' |
       <<
         { r8 do'' ~ do''16 re'' do'' sib' la' sib' la' sol' }
         \\ { mi'16 fa' mi' re' }
       >>|
       fa' sol' fa' mi' re' mi' re' do' sib'8 re'' |
-      << { sol''4-| mi''-| do''-| } \\ { do''8 sol' ~ sol'16 la' sol' fa' mi' fa' mi' re' } >>|
+      << { sol''4-! mi''-! do''-! } \\ { do''8 sol' ~ sol'16 la' sol' fa' mi' fa' mi' re' } >>|
       <do''' do''>8 fa'' la''16 sol'' fa'' mi'' fa'' mi'' re'' do'' |
       si' do'' si' la' sol' la'' sol'' fa'' mi'' fa'' mi'' re'' |
       << { mi''16 fad'' sol''8 sol''4 fad'' } \\ { do''8 <re'' si'> <la' do''>2 } >>|
@@ -60,7 +60,7 @@
       <sol' si'> <re' fad'> <sol' mi'> si do' re' |
       <si' sol''> re'' <sol'' mi''> <re'' si'> <mi'' do''> <fad'' re''> |
       <sol'' si' re''>4 <sol' re' si> <si sol> |
-      <sol'' mi'' sol'>-| <mi'' sol' do''>-| <do'' mi' sol'>-| |
+      <sol'' mi'' sol'>-! <mi'' sol' do''>-! <do'' mi' sol'>-! |
       la'8 fa'' ~ fa''16 sol'' fa'' mi'' re'' mi'' re'' do'' |
       si'8 sol'' ~ sol''16 la'' sol'' fa'' mi'' fa'' mi'' re'' |
       do'' si' la' si' do'' re'' do'' re'' mi'' fad'' mi'' fad'' |

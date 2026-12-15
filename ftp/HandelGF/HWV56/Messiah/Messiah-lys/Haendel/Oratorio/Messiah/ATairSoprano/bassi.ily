@@ -1,7 +1,7 @@
-%%\set Timing . timeSignatureFraction = #(cons 4 4)|
-\once \override Staff.TimeSignature #'stencil = #ly:text-interface::print
-\once \override Staff.TimeSignature #'text =
-\markup \musicglyph #"timesig.C44"
+%%\set Timing . timeSignature = #(cons 4 4)|
+\once \override Staff.TimeSignature.stencil = #ly:text-interface::print
+\once \override Staff.TimeSignature.text =
+\markup \musicglyph "timesig.C44"
 sib4*3/2 fa re sib, |
 la, fa, sib, sol |
 fa do' sib la |

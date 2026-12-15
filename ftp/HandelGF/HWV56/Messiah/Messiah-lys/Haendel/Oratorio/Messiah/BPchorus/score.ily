@@ -41,7 +41,7 @@
     indent = \largeindent
     \context {
       \Voice
-      \override Beam #'breakable = ##t
+      \override Beam.breakable = ##t
     }
   }
   \midi { }

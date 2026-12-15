@@ -3,11 +3,11 @@ re''8. mi''16 dod''8 |
 re''4 mi''8 |
 fa''8. la''16 sol''8 |
 la'' re'' sib'' |
-sib''-| r la''-| |
-la''-| r sol'' |
-sol''-| r fa'' |
-fa''-| r mib'' |
-mib''-| r re'' |
+sib''-! r la''-! |
+la''-! r sol'' |
+sol''-! r fa'' |
+fa''-! r mib'' |
+mib''-! r re'' |
 dod''8. mi''16 re''8 |
 mi'' la' fa'' |
 dod''8. mi''16 re''8 |
@@ -18,8 +18,8 @@ fa''8. la''16 sol''8 |
 la'' re'' r |
 R4. |
 r4 fa''8 |
-mi''-| r mi'' |
-re''-| r la' |
+mi''-! r mi'' |
+re''-! r la' |
 la' r sol' |
 la'4 la''8 |
 dod''8. mi''16 re''8 |
