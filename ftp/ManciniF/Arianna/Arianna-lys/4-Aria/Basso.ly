@@ -3,8 +3,6 @@
   \key c \major
   \clef tenor
   \relative c' {
-    #(override-auto-beam-setting '(end * * 3 4) 3 8)
-    #(override-auto-beam-setting '(end * * 3 4) 3 8)
     a8. h16 c8 h a4 |
     f' e8 d8. e16 f8 |
     gis,4 a e |
