@@ -286,7 +286,8 @@ opusPartSpecs =
                                (cons silence-specs opus-specs)
                                opus-specs)))
      (*opus-part-specs* full-opus-specs))
-   (let* ((name (ly:get-option 'part))
+   (let* ((name (let ((part (ly:get-option 'part)))
+                  (if (string? part) (string->symbol part) part)))
           (spec (assoc name (*opus-part-specs*))))
      (cond (spec
             (*part* name)
@@ -301,7 +302,7 @@ opusPartSpecs =
 
 global =
 #(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a~a" (*opus*) (*piece*))))
+   (let* ((global-symbol (string->symbol (format #f "global~a~a" (*opus*) (*piece*))))
           (global-music (ly:parser-lookup parser global-symbol)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
