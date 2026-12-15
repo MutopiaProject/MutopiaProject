@@ -50,7 +50,7 @@
 % LilyPond template for keyboard solo piece
 %%--------------------------------------------------------------------
 
-\version "2.18.2"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -101,7 +101,7 @@
   mutopiainstrument = "Piano"
 
   footer = "Mutopia-2014/12/14-1996"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
 
@@ -129,7 +129,7 @@ slurOnTenuto =
 ottavaUp = { \ottava #1 \set Staff.ottavation = #"8" }
 
 hshift =
-#(define-music-function (parser location offset) (number?)
+#(define-music-function (offset) (number?)
    #{ \once \override Voice.NoteColumn.force-hshift = #offset #} )
 
 % For dotted note on 2nd voice, where notehead and dots are separated
@@ -139,21 +139,7 @@ separateDottedNote = {
   \once \override Dots.extra-offset = #'(0.3 . 0)
 }
 
-% Default tenuto hides inside slur, pushing slurs outwards and prevent
-% staves to be compacted. And padding is too small, so it can stick
-% very close to beams.
-#(define my-script-alist (list-copy default-script-alist))
-#(set! my-script-alist
-       (acons "tenutoalt"
-              (acons 'avoid-slur 'outside
-                     (acons 'quantize-position #f
-                            (acons 'padding 0.4
-                                   (assoc-ref default-script-alist "tenuto"))))
-              my-script-alist))
-
-tenutoAlt = #(make-articulation "tenutoalt")
-
-#(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
+tenutoAlt = #(make-articulation 'tenuto)
 
 % idea from:
 % http://lists.gnu.org/archive/html/lilypond-user/2014-05/msg00498.html
@@ -854,7 +840,6 @@ Dynamics = {
   \layout {
     \context {
       \Score
-      scriptDefinitions = #my-script-alist
       \override MetronomeMark.font-size = -1
       \override Script.stencil =  % default accent too large
       #(lambda (grob)
