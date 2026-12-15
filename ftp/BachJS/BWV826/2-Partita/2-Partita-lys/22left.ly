@@ -1,6 +1,6 @@
 % Left-hand part, notes only, for 2nd Partita, 2nd movement.
 
-\version "2.8.4"
+\version "2.26.0"
 
 BottomVoice = \relative c {
   \partial 4 r4
@@ -36,7 +36,7 @@ BottomVoice = \relative c {
       g,4~ g16
     }
   >>
-  \bar ":|:"
+  \bar ":..:"
 
   %% End of 1st section, beginning of 2nd:
   %% (measure 17, pick-up to)
@@ -62,5 +62,5 @@ BottomVoice = \relative c {
 %%%% Left Hand measure 30
   g( b c ef)~ ef b c g af? b c ef~ ef b c ef |
   a d, ef b c ef d c b g af? ef f af g f |
-  ef g c ef g8 g, <c c,>4 \bar ":|"
+  ef g c ef g8 g, <c c,>4 \bar ":|."
 }
