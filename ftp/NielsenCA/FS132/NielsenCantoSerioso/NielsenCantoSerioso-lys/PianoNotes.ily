@@ -51,23 +51,23 @@ pianoRight = \relative c'
   >> \oneVoice
   \clef treble
   <ges bes>8( <aes des> <bes ges'> <des aes'> <ges bes>16 <aes ces> <bes des>8
-  \times 2/3 {<ces aes>16 <bes ges> <ces aes>} \times 2/3 {<bes ges> <aes des,> <bes ges>} |
+  \tuplet 3/2 {<ces aes>16 <bes ges> <ces aes>} \tuplet 3/2 {<bes ges> <aes des,> <bes ges>} |
   <aes des,>1) |
   <<
     {
-      \voiceOne bes8( des \times 2/3 {aes16 ges aes} \times 2/3 {ges f ges}
+      \voiceOne bes8( des \tuplet 3/2 {aes16 ges aes} \tuplet 3/2 {ges f ges}
     }
     \new Voice {\voiceTwo <ges des>4 <ees ces>}
   >> \oneVoice <f d bes>4
   <<
-    {ees8 des | \times 2/3 {f16 e f} \times 2/3 {ees d ees} des4}
+    {ees8 des | \tuplet 3/2 {f16 e f} \tuplet 3/2 {ees d ees} des4}
     \\
     {<ges bes,>4 | <c, a> bes}
   >> \clef bass <c g e>4 << \new Voice {\voiceOne c4} {\voiceTwo f,8 bes)} >> \oneVoice |
   <d a bes,>4-- <b g d>-- << {<ces aes>4.( <bes g>8)} \\ {ees,2} >> |
   <a f c>4-- <d bes f>-- << {<eeses c>4.( <des bes>8)} \\ {ges,2} >> |
   <aes c>8( <bes ees> \clef treble <c aes'> <ees bes'> <aes c>16 <bes des> <c ees>8
-  \times 2/3 {<des bes>16 <c aes> <des bes>} \times 2/3 {<c aes>16 <bes ees,> <c aes>} |
+  \tuplet 3/2 {<des bes>16 <c aes> <des bes>} \tuplet 3/2 {<c aes>16 <bes ees,> <c aes>} |
   <bes ees,>4~ <bes ees,>16 <ces aes> <bes ees,> <aes ces,>
   <<
     {
@@ -80,12 +80,12 @@ pianoRight = \relative c'
     }
   >> \oneVoice |
   r8 <bes, d,>( <ees g,> <f bes,>) <g ees>16-> <aes f>-> <bes g>8~ <bes g>4~ |
-  <bes g>8~ \times 2/3 {<bes g>16 <g e>-> <a fis>->}
-  \times 2/3 {<b g>-> <a fis>-> <g e>->} \times 2/3 {<g e>-> <g e>-> <g e>->}
-  \times 2/3 {<g e>-> <g e>-> <g e>->} \times 2/3 {<g e>-> <fis b,>-> <e g,>->}
-  \times 2/3 {<e g,>-> <e g,>-> <e g,>->} <e g,>8~ |
-  \times 2/3 {<e g,>16-> <ees c>-> <d g,>->} \times 2/3 {<d g,>-> <d g,>-> <d g,>->}
-  \times 2/3 {<e g,>( <des aes>) <des aes>->} \times 2/3 {<des aes>-> <des aes>-> <des aes>->}
+  <bes g>8~ \tuplet 3/2 {<bes g>16 <g e>-> <a fis>->}
+  \tuplet 3/2 {<b g>-> <a fis>-> <g e>->} \tuplet 3/2 {<g e>-> <g e>-> <g e>->}
+  \tuplet 3/2 {<g e>-> <g e>-> <g e>->} \tuplet 3/2 {<g e>-> <fis b,>-> <e g,>->}
+  \tuplet 3/2 {<e g,>-> <e g,>-> <e g,>->} <e g,>8~ |
+  \tuplet 3/2 {<e g,>16-> <ees c>-> <d g,>->} \tuplet 3/2 {<d g,>-> <d g,>-> <d g,>->}
+  \tuplet 3/2 {<e g,>( <des aes>) <des aes>->} \tuplet 3/2 {<des aes>-> <des aes>-> <des aes>->}
   \clef bass
   <ees ges, ees>2~ |
   <ees ges, ees>~ <ees ges, ees>8 r r4 |
@@ -208,17 +208,17 @@ pianoLeft = \relative c
   <des aes' des> |
   <ges des' bes'>4( << <ees' aes>4 \\ {ces8 aes} >>
   <bes d f>4 << bes4 \\ {<ees ees,>8 <e e,>} >> |
-  <f f,>4 <f bes,> \times 2/3 {c16 b c} \times 2/3 {bes a bes}
-  \times 2/3 {aes g aes} \times 2/3 {g fis g)} |
+  <f f,>4 <f bes,> \tuplet 3/2 {c16 b c} \tuplet 3/2 {bes a bes}
+  \tuplet 3/2 {aes g aes} \tuplet 3/2 {g fis g)} |
   fis4-- f-- ees2 |
   f4-- aes-- ges2 |
   aes8( <bes ees> <c aes'> <ees bes'> <aes c>16 <bes des> <c ees>8
-  \times 2/3 {<bes des>16 <aes c> <bes des>} \times 2/3 {<aes c> <g bes> <aes c>} |
+  \tuplet 3/2 {<bes des>16 <aes c> <bes des>} \tuplet 3/2 {<aes c> <g bes> <aes c>} |
   <ees bes'>4~ <ees bes'>16 <aes ces> <ees bes'> <ces aes'> <ges ges'>4 <ees ees'!>8. <des des'>16) |
-  <c c'>4 <ces ces'>~ \times 2/3 {<ces ces'>16 bes bes} \repeat unfold 3 {\times 2/3 {bes16 bes bes}} |
+  <c c'>4 <ces ces'>~ \tuplet 3/2 {<ces ces'>16 bes bes} \repeat unfold 3 {\tuplet 3/2 {bes16 bes bes}} |
   r8 <bes' f>( <ees g,> <f bes,>) <g ees>16-> <aes f>-> <bes g>8~-> <bes g>4~ |
   <bes g>8 r r <cis, cis,>~ <cis cis,>4 <c c,>~ |
-  <c c,>8 g~ \times 2/3 {g16( fes) fes->} \times 2/3 {fes-> fes-> fes->} <ges ces,>2~ |
+  <c c,>8 g~ \tuplet 3/2 {g16( fes) fes->} \tuplet 3/2 {fes-> fes-> fes->} <ges ces,>2~ |
   <ges ces,>2~ <ges ces,>8 r r4 |
   des16( ees des ees des4 c2) |
 
@@ -277,21 +277,21 @@ pianoDynamics =
   %placeholder
   s1*8\p |
   s4 s\< s s8 s\! |
-  \setTextDim
+  \dimTextDim
   s4\f s2.\> |
   s1\!\mf |
-  \setTextDim
+  \dimTextDim
   s2 s\> |
   s1 |
-  \override TextSpanner #'edge-text = #'("rall " . "")
+  \override TextSpanner.edge-text = #'("rall " . "")
   s4\!\startTextSpan s s s\stopTextSpan
 
   s1*3\mp |
   s2 s-\mdim |
   s2\p\< s4\fz\> s8 s\! |
   s2\< s4\fz\> s8 s\! |
-  \setTextCresc
-  s4 s\cresc s s\f |
+  \crescTextCresc
+  s4 s s\cresc s\f |
   s1\fz |
   s4\fz s2.-\mdim |
 
