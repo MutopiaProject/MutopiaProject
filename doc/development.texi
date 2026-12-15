@@ -31,14 +31,14 @@ the host, so a score engraves the same on every machine.
 @node Formatting
 @section Formatting
 
-@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, and
-LilyPond files.  For the LilyPond files it runs @samp{ly reformat} from
-@uref{https://pypi.org/project/python-ly/, python-ly}, the library
-behind Frescobaldi, which reindents a file, breaks lines at braces, and
-removes trailing whitespace without changing the music.  Then
-@command{sed} gives each LilyPond file LF line endings, no blank lines
-at the end, and a final newline.  The shell also provides the
-@command{ly} command.
+@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme,
+JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs
+@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/,
+python-ly}, the library behind Frescobaldi, which reindents a file,
+breaks lines at braces, and removes trailing whitespace without changing
+the music.  Then @command{sed} gives each LilyPond file LF line endings,
+no blank lines at the end, and a final newline.  The shell also provides
+the @command{ly} command.
 
 For the Texinfo files, which have no formatter,
 @file{flake/format-texinfo.awk} fills each paragraph to 72 columns, as
@@ -51,6 +51,10 @@ runs @file{flake/indent-scheme.el}, as Guix indents its code.  It
 reindents each file as Scheme mode does, with the forms of Guile added,
 and keeps the line breaks.  The Scheme files of the pieces, which
 LilyPond loads, stay as their typesetters wrote them.
+
+Biome formats the JavaScript and CSS files of the website.  The Markdown
+files go to rumdl instead, which keeps two spaces after a full stop, as
+@file{.rumdl.toml} sets.
 
 Git checks out the formatted files with LF line endings on every system,
 as @file{.gitattributes} sets.

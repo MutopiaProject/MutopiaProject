@@ -8,6 +8,18 @@
       treefmt = {
         projectRootFile = "flake.nix";
         programs = {
+          # Biome formats only the JavaScript and CSS files.  rumdl formats
+          # the Markdown, in which Biome would leave one space after a full
+          # stop.
+          biome = {
+            enable = true;
+            formatCommand = "format";
+            includes = [
+              "*.css"
+              "*.js"
+            ];
+            settings.formatter.indentStyle = "space";
+          };
           nixfmt.enable = true;
           rumdl-format.enable = true;
           shellcheck.enable = true;
