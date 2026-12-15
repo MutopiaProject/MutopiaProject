@@ -1,14 +1,14 @@
-tempoMark = #(define-music-function (parser location markp) (string?)
+tempoMark = #(define-music-function (markp) (string?)
                #{
-                 \once \override Score.RehearsalMark #'self-alignment-X = #LEFT
-                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+                 \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                  \mark \markup { \smaller \bold $markp }
                #})
 
 outlineMvtI =
 {
-  \override Score.PaperColumn #'keep-inside-line = ##t
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+  \override Score.PaperColumn.keep-inside-line = ##t
+  \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
   \set Score.skipBars = ##t
   \time 4/4
   \tempoMark "Allegro"
