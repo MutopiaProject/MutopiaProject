@@ -1,9 +1,9 @@
-\version "2.12.0"
+\version "2.26.0"
 % Max Reger Sonatas for anaccompanied violin,
 % #2, 3rd movement.
 % Carl M. Bolstad, 1/27/2009
 
-\relative {
+\relative c' {
   \time 6/8
   \key a \major
   \set Staff.midiInstrument = "soprano sax"
@@ -20,14 +20,14 @@
   <a fs'>-.\p b,-.\< ds-. e-. fs-. as-. b-. cs-. ds-. e-. fs-. fss-.\! |
 
 %%%%% measure 12 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  <e gs>8.(\ff b'16 <e, gs>8) gs,,32( a b cs ds e fs gs \times 4/6 { a b cs ds e fs) } |
+  <e gs>8.(\ff b'16 <e, gs>8) gs,,32( a b cs ds e fs gs \tuplet 6/4 { a b cs ds e fs) } |
   <e gs>8.( b'16 <e, gs>8) <gs e'>-.\> <gs b>-. <e gs>-.\! |
   <a, e' cs'>16(\p a')
 
   %% The following is to get the 'poco a poco .....' type of crescendo.
   \set crescendoText = \markup { \italic { poco a poco crescendo } }
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line
+  \override DynamicTextSpanner.style = #'dashed-line
 
   e(\< a) cs-. a-. <e fs,>( a) cs( a) cs-. a-. |
 
@@ -40,9 +40,9 @@
 
   %% Time to undo the 'poco a poco ...' type cresendo.
   \set crescendoSpanner = #'hairpin
-  \override DynamicTextSpanner #'style = #'hairpin
+  \override DynamicTextSpanner.style = #'hairpin
 
-  gs,,=32(\< a b cs ds e fs gs \times 4/6 { a b cs ds e fs)\! } <gs e>8.(\< b16 <gs e>8) |
+  gs,,=32(\< a b cs ds e fs gs \tuplet 6/4 { a b cs ds e fs)\! } <gs e>8.(\< b16 <gs e>8) |
 
 %%%%% measure 19 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   b8(\< e) \ottava #1 gs-.\! b->\sf gs(\p\< a) |
@@ -111,7 +111,7 @@
 
 %%%%% measure 59 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   gs16( e fs) gs-. a-. as-. b( cs d) ds-. e-. e,-. \!
-  <a cs>8.(\ff e'16 <a, cs>8) cs,,32(\< d e fs gs a b cs \times 4/6 { d e fs gs a b)\! } |
+  <a cs>8.(\ff e'16 <a, cs>8) cs,,32(\< d e fs gs a b cs \tuplet 6/4 { d e fs gs a b)\! } |
 
 %%%%% measure 61 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   <a cs>8.(\ff e'16 <a, cs>8) <cs a'> <cs e>-.\> <a cs>-.\! |
@@ -120,7 +120,7 @@
   %% The following is to get the 'poco a poco .....' type of crescendo.
   \set crescendoText = \markup { \italic { poco a poco crescendo } }
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line
+  \override DynamicTextSpanner.style = #'dashed-line
 
   d)\< fs-. d-. <a b,>( d) fs( d) fs-. d-. |
   <gs, cs,>( cs) e( cs) e-. cs-. <g as,>( cs) e( cs) e-. cs-. |
@@ -131,7 +131,7 @@
 
   %% Time to undo the 'poco a poco ...' type cresendo.
   \set crescendoSpanner = #'hairpin
-  \override DynamicTextSpanner #'style = #'hairpin
+  \override DynamicTextSpanner.style = #'hairpin
 
   <<
     {
