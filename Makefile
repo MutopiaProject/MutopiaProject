@@ -1,0 +1,93 @@
+# Build of the Mutopia Project: the engraved pieces and the website, into
+# $(DIST), ready to deploy as static files.  It needs LilyPond, jq,
+# dhall-to-json, zip, Haunt, Pagefind, and makeinfo on the PATH, which the
+# shell of the flake provides:
+#
+#   nix develop --command make --jobs="$(nproc)"
+#
+# The package of the flake runs this Makefile too, so "nix build" gives the
+# same website in result/.
+#
+# Each part of the repository keeps its rules in a makefile of its own,
+# which this one includes, so that make sees one dependency graph:
+#
+#   ftp/ftp.mk     engraving of the pieces into $(DIST)/ftp
+#   site/site.mk   catalog of the pieces and the data files, website, and
+#                  search index
+#
+# A recipe that takes a long list, such as the metadata files of the
+# pieces, reads it from a file that $(file ...) writes, since a recipe is
+# one argument of the shell, which Linux limits to 128 KiB.
+#
+# Run "make help" for the targets and variables.
+
+SHELL := bash
+.SHELLFLAGS := -o errexit -o nounset -o pipefail -c
+MAKEFLAGS += --no-builtin-rules --no-builtin-variables
+.DEFAULT_GOAL := all
+.DELETE_ON_ERROR:
+.SUFFIXES:
+
+# Output of the build, which is deployed as it is
+DIST ?= dist
+# Intermediate files: stamps, metadata, logs, and the catalog
+BUILD ?= build
+# Address of the site, for the feed and the links that leave the site
+SITE_URL ?= https://www.mutopiaproject.org
+# Path of the site under its host, ending with a slash, such as
+# /MutopiaProject/ for a GitHub Pages project site without a custom domain
+SITE_PATH ?= /
+# Prefix of the links to the files of the pieces: ftp/ in $(DIST) by
+# default, or the address of another host that serves them
+FTP_URL ?= $(SITE_PATH)ftp
+# Engrave only every Nth piece starting with the Kth, as K/N
+SHARD ?= 1/1
+# Directory that "make install" copies $(DIST) into, below DESTDIR
+prefix ?=
+
+# Version of the LilyPond on the PATH, which the stamps of the pieces and
+# the catalog record
+ifndef LILYPOND_VERSION
+LILYPOND_VERSION := $(shell lilypond --version 2>/dev/null | sed -nE '1s/^GNU LilyPond ([0-9][0-9.]*).*/\1/p')
+endif
+ifeq ($(LILYPOND_VERSION),)
+$(error LilyPond is not on the PATH; run make in the shell of nix develop)
+endif
+export LILYPOND_VERSION
+# Hash of the lilypond on the PATH, which the stamps of the pieces record.
+# For the wrapper of the flake, it changes with the fonts as well.
+LILYPOND_HASH := $(shell sha256sum <"$$(command -v lilypond)" | cut --delimiter=' ' --fields=1)
+export LILYPOND_HASH
+
+# Checked before anything is built
+ifneq ($(filter install,$(MAKECMDGOALS)),)
+ifeq ($(strip $(prefix)),)
+$(error make install needs prefix, the directory to install the website into)
+endif
+endif
+
+include ftp/ftp.mk
+include site/site.mk
+
+.PHONY: all
+all: site ## Engrave every piece and build the website into $(DIST)
+
+.PHONY: check
+check: check-pieces check-glyphs check-composers ## Fail if a piece did not engrave, lacks characters, or lacks the entry of its composer
+
+.PHONY: install
+install: all ## Copy $(DIST) into $(DESTDIR)$(prefix)
+	mkdir -p -- '$(DESTDIR)$(prefix)'
+	cp -r -- $(DIST)/. '$(DESTDIR)$(prefix)/'
+
+.PHONY: clean
+clean: ## Remove $(DIST), $(BUILD), and the build of the manual in doc/build
+	rm -rf -- $(DIST) $(BUILD)
+	$(MAKE) --directory=doc clean
+
+.PHONY: help
+help: ## Show the targets and variables
+	@printf 'Targets:\n'
+	@sed -nE 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand -t 18
+	@printf '\nVariables, with their values:\n'
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER SHARDS prefix LILYPOND_VERSION,printf '  %-18s%s\n' '$(v)' '$($(v))';)
