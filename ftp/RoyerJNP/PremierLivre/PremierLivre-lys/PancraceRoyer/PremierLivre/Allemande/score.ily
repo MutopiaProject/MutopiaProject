@@ -16,7 +16,7 @@
               \grace fa' mib'4 -\prall
             }
           >>
-          \oneVoice \grace re'8 do'8. sol'16 \times 2/3 { sol'8 ( mib' sol' ) } \times 2/3 { mib' ( re' sol' )}|
+          \oneVoice \grace re'8 do'8. sol'16 \tuplet 3/2 { sol'8 ( mib' sol' ) } \tuplet 3/2 { mib' ( re' sol' )}|
           \grace sol' <do' mib' lab' \barreB do''>4. r16 do'' do''8*2/3( re'' ) sib'
           \appoggiatura { do''16 [ re'' ]} \voiceOne mib''8. mib''16 |
           mib''4 ( re''16 ) r8 re''16 re''8*2/3 mi'' do'' fa''8. fa''16 |
@@ -78,11 +78,11 @@
           >>
           lab'8 r32 fa' sol' lab' |
           r8 r16 <fa'' \coule lab''>16 \voiceOne <fa'' lab''>8*2/3 <mib'' sol''> <re'' fa''> \grace <re'' fa''>8
-          \once\override Script #'Y-offset = #0 <mib'' sol''>4_\mordent \oneVoice r8 mib'64[ fa' sol' fa' mib' re' do' sib] |
+          \once\override Script.Y-offset = #0 <mib'' sol''>4_\mordent \oneVoice r8 mib'64[ fa' sol' fa' mib' re' do' sib] |
           r8 r16 <mib'' \coule sol''>16 \voiceOne <mib'' sol''>8*2/3 <re'' fa''> <do'' mib''> \grace <do'' mib''>8
-          \once\override Script #'Y-offset = #-0.5 <re'' fa''>4_\mordent \oneVoice r8 re'64[ mib' fa' mib' re' do' si la] |
+          \once\override Script.Y-offset = #-0.5 <re'' fa''>4_\mordent \oneVoice r8 re'64[ mib' fa' mib' re' do' si la] |
           r8 r16 <re'' fa''>16 \voiceOne <re'' fa''>8*2/3 <do'' mib''> <si' re''> \grace <si' re''>8
-          \once\override Script #'Y-offset = #-1 <do'' mib''>4_\mordent \oneVoice r8 r16 sol' ~|
+          \once\override Script.Y-offset = #-1 <do'' mib''>4_\mordent \oneVoice r8 r16 sol' ~|
           sol'8. sol'16 sol'8*2/3( fa' ) do'' \grace do''8 si'16 -\prall la' sol'8 ~ sol'8. sol'16 ~|
           sol'8. sol'16 ~ sol'8*2/3 fa' do'' do'' si' sol' ~ \stemUp sol' sol' ~ mib'' |
           <<

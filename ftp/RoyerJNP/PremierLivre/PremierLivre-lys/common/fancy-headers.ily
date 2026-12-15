@@ -91,10 +91,10 @@
              (set! odd-label-header-table
                    (cons (list label text display-1st)
                          odd-label-header-table))
-             (add-music parser
-                        (make-music 'Music
-                                    'page-marker #t
-                                    'page-label label)))))
+             (add-music
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label)))))
    (set! in-music-add-odd-page-header-text
          (lambda (text display-1st)
            (let ((label (gensym "header")))
@@ -111,10 +111,10 @@
              (set! even-label-header-table
                    (cons (list label text display-1st)
                          even-label-header-table))
-             (add-music parser
-                        (make-music 'Music
-                                    'page-marker #t
-                                    'page-label label)))))
+             (add-music
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label)))))
    (set! in-music-add-even-page-header-text
          (lambda (text display-1st)
            (let ((label (gensym "header")))
@@ -138,7 +138,7 @@
 }
 
 resetHeaders =
-#(define-music-function (parser location) ()
-   (add-even-page-header-text parser "" #f)
-   (add-odd-page-header-text parser "" #f)
+#(define-music-function () ()
+   (add-even-page-header-text (*parser*) "" #f)
+   (add-odd-page-header-text (*parser*) "" #f)
    (make-music 'Music 'void #t))

@@ -5,11 +5,11 @@
         \global
         {
           mib''4 re'' |
-          \grace re''8 do''4-\prall si'-| \grace si'8 do''4. \mordent re''8 |
+          \grace re''8 do''4-\prall si'-! \grace si'8 do''4. \mordent re''8 |
           \grace re'' mib''4 \mordent \appoggiatura re''8 do''4 fa''4. \suspension sol''8 |
           \appoggiatura fa'' mib''4. fa''8 \turn sol''4 fa''8 -\prall mib'' |
           mib''4 (\suspension re'' )\pralldown mib'' re'' |
-          \grace re''8 do''4 -\prall si'-| \grace si'8 do''4. re''8 |
+          \grace re''8 do''4 -\prall si'-! \grace si'8 do''4. re''8 |
           \grace re'' mib''4 \mordent \grace re''8 do''4 fa''4. \suspension sol''8 |
           \grace fa'' mib''4. -\prall re''8 \grace mib'' re''4. -\prall do''8 |
           do'' ( sol' do' sol' ) lab' ( do' la' fa' )|

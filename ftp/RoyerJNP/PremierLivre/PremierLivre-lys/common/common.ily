@@ -1,9 +1,7 @@
-\version "2.13.7"
+\version "2.26.0"
 #(use-modules (srfi srfi-39))
 #(define-public *staff-size*
-   (make-parameter (let ((module (ly:output-def-scope
-                                  (ly:parser-lookup (eval 'parser (current-module))
-                                                    '$defaultpaper))))
+   (make-parameter (let ((module (ly:output-def-scope $defaultpaper)))
                      (/ (module-ref module 'staff-height)
                         (eval 'pt module)))))
 
@@ -35,15 +33,15 @@
     \box \center-column {
       \small \line {
         \copyright
-        \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
+        \with-url "http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
         \hspace #-1 .
       }
       \small \line {
-        Sheet music from \with-url #"http://nicolas.sceaux.free.fr"
+        Sheet music from \with-url "http://nicolas.sceaux.free.fr"
         \typewriter \tiny http://nicolas.sceaux.free.fr
-        typeset using \with-url #"http://www.LilyPond.org"
+        typeset using \with-url "http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version)))
+        $(string-append "version " (lilypond-version))
         on \concat { \today . }
       }
       \small \line {
@@ -53,7 +51,7 @@
       \teeny \line {
         Licensed under the Creative Commons Attributio 3.0 License,
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/3.0"
+        \with-url "http://creativecommons.org/licenses/by/3.0"
         http://creativecommons.org/licenses/by/3.0
       }
     }
@@ -123,7 +121,7 @@ oddFooterMarkup = \markup \column {
   }
   \fill-line {
     %% put tagline on last page
-    \on-the-fly #last-page
+    \if \on-last-page
     \fill-line { \fromproperty #'header:tagline }
   }
 }
@@ -138,7 +136,7 @@ evenFooterMarkup = \markup \column {
   }
   \fill-line {
     %% put tagline on last page
-    \on-the-fly #last-page
+    \if \on-last-page
     \fill-line { \fromproperty #'header:tagline }
   }
 }

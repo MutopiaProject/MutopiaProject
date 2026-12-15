@@ -4,7 +4,7 @@
       \new Staff = "up" <<
         \global
         {
-          \override Staff.NoteCollision #'merge-differently-dotted = ##t
+          \override Staff.NoteCollision.merge-differently-dotted = ##t
           <<
             \new Voice \with { autoBeaming = ##f } {
               \voiceOne re''8. re''8 re''16 ~|
@@ -160,7 +160,7 @@
       \new Staff = "down" <<
         \global \clef "bass"
         {
-          \override Staff.NoteCollision #'merge-differently-dotted = ##t
+          \override Staff.NoteCollision.merge-differently-dotted = ##t
           sol,8. sib16 sib, sib ~|
           << { \voiceOne sib sib la sol la8 } \new Voice { \voiceTwo do4. } >>|
           \oneVoice la,8. la16 la, la ~|
