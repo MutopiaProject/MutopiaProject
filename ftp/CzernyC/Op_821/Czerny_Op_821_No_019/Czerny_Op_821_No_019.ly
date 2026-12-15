@@ -91,9 +91,8 @@ lowerStaff =  {
 
 %-------Typeset music and generate midi
 
-pdolce = #(make-dynamic-script (markup #:dynamic "p" #:text #:italic "dolce" ) )
 dynamics = {
-  <>-\pdolce s2.       | % 1
+  <>\p-"dolce" s2.       | % 1
 }
 pedal = {
 }
