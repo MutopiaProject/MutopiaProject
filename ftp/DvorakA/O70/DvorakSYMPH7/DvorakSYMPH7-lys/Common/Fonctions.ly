@@ -305,7 +305,8 @@ keepWithTag =
 #(define-music-function (parser location tag music) (symbol? ly:music?)
    (music-filter
     (lambda (m)
-      (let* ((tags (ly:music-property m 'tags))
+      ;; Tag of the music of the part combiner in LilyPond 2.26
+      (let* ((tags (delq '$partCombine (ly:music-property m 'tags)))
              (resA (memq tag tags))
              (resB (memq elseTagName tags)))
         (or (eq? tags '())
