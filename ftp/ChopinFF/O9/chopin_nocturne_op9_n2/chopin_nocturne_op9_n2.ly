@@ -196,7 +196,7 @@ upper = \relative c'' {
     \italic
     \normalsize "con forza"
   } \did af,16-2 (bf af\trill g af-2 [cf-1 ef-2 af-3 ef'-5) r32 \dif f-3] (
-  #(set-octavation 1)
+  \ottava #1
   \did g8-4 ef) <ef ef'>4-> \once \override TextScript #'extra-offset = #'( -1.0 . 0.0 ) <d d'>8_\markup{
     \italic
     \normalsize "stretto"
@@ -218,7 +218,7 @@ upper = \relative c'' {
       \italic
       \normalsize "rallent. smorz."
     } [a-1 af-4 g-3] f-2 [d-1 (ef-2 cf-1]
-    #(set-octavation 0)
+    \ottava #0
     bf8-4 [ af c, d-3)]
   } \cadenzaOff \bar "|" \normalsize		%32
   \stemNeutral  \once \override TextScript #'extra-offset = #'( 0.0 . -2.0 ) <g, ef'-4>8_\markup{\dynamic pp} (\once \override TextScript #'extra-offset = #'( -3.0 . 0.0 ) bf-2\tei g'  <g, ef'> bf g' <g, ef'> bf g' <g, ef'> bf g'	%33

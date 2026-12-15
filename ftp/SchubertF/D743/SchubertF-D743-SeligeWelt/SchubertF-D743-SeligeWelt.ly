@@ -101,8 +101,8 @@ IPIANOBAS = {
   \set Staff.midiMaximumVolume = #1
 }
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- BARRE DE LIGATURE: HAUTEUR
 BEAMPOS =
 #(define-music-function (parser location beg-end) (pair?)
