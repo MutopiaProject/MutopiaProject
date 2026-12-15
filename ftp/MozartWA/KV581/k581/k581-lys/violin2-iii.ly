@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -139,7 +138,7 @@ violinIIThirdMov =  \relative a' {
 
   \repeat volta 2 {
     r
-    | <<b\p gis'^\markup { pizz. }>> <b gis'> r
+    | <<b\p gis'^\markup { pizz. }>> <b, gis'> r
     | <a a'> <a a'> r
     | <gis' b> <gis b> <a cis>
     | <gis b> <gis b> r

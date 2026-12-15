@@ -2,7 +2,6 @@
 
 \version "2.10.10"
 
-#(ly:set-option 'old-relative)
 
 violinISecondMov =  \relative fis' {
   \key d \major

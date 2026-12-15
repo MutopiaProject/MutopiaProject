@@ -1,6 +1,5 @@
 %%% -*- LilyPond -*-
 
-#(ly:set-option 'old-relative)
 
 \version "2.10.10"
 
