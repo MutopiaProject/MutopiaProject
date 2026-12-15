@@ -630,8 +630,6 @@ dynamics = \new Dynamics {
     >>
   >>
   \layout {
-    \context Staff
-    \override TextScript #'font-shape = #'italic
   }
   \midi {
     \tempo 8=288
