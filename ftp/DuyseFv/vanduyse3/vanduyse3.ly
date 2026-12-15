@@ -28,7 +28,7 @@
 
 %#(set-default-paper-size "a4")
 #(set-global-staff-size 16)
-\version "2.12.1"
+\version "2.26.0"
 \header
 {
   mutopiatitle = "Het wasser te nacht also soete nacht"
@@ -47,7 +47,7 @@
   %  meter = "Andante"
   style = "Classical"
   footer = "Mutopia-2009/11/02-1719"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
@@ -473,7 +473,7 @@ organUp = \relative c'' {
   % 10 +
   %\partial 4
   \repeat volta 2 {
-    \once \override TextScript #'extra-offset = #'( -2.0 . 0.0 )
+    \once \override TextScript.extra-offset = #'( -2.0 . 0.0 )
     <e' g>8[(\p-"Tempo" <f a>]
     % 11
     <g bes>[ <a f> <g e> <f d>] <c e>4 <d f> |
@@ -485,7 +485,7 @@ organUp = \relative c'' {
       {c4( | d4 c8[ d] e[ c d bes] | c4 g a) }
     >>
     % 14+
-    \once \override TextScript #'extra-offset = #'( -4.0 . 0.0 )
+    \once \override TextScript.extra-offset = #'( -4.0 . 0.0 )
     a4-"tempo." |
     % 15 .. 16
     <<
@@ -515,7 +515,7 @@ organUp = \relative c'' {
     <<
       {a'4( bes bes8 a g4 g8 f} \\
       {
-        \once \override TextScript #'extra-offset = #'( -3.0 . 0.0 )
+        \once \override TextScript.extra-offset = #'( -3.0 . 0.0 )
         f4-"tempo."\p g4 g8 f d4 d8 s
       }
     >>
@@ -703,15 +703,12 @@ organDown = \relative c {
 
   \layout {
     \context {
-      \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
+      \Staff \RemoveEmptyStaves
+      \override RemoveEmptyVerticalGroup.remove-first = ##f
     }
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 90 4)
-    }
+    \tempo 4 = 90
   }
 }
 % EOF
