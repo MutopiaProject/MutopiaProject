@@ -312,7 +312,6 @@ EnglishWords = \lyricmode {
 words = \lyricmode <<
   \context Lyrics = It {
     \set associatedVoice = #"tune"
-    \override Lyrics . LyricText #'font-shape = #'roman
     \ItalianWords
   }
   \context Lyrics = En {
