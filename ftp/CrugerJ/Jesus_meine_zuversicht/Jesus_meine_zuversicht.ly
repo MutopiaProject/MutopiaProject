@@ -39,7 +39,7 @@ Bass = { { \key c \major c4 c f8 d c8. a,16 g,2 d4 c f,8 g, a, c g,4 c c e f8 d 
       { \Bass }
     >>
   >>
-  \midi { \context { \Score tempWholesPerMinute = #(ly:make-moment 60 4 ) } }
+  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 60 4 ) } }
   \layout {
     \context {
       \Score
