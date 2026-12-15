@@ -17,7 +17,11 @@
   lastupdated = "2004-12-06"
 
   footer = "Mutopia-2005/01/18-87"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 %{
@@ -45,7 +49,7 @@ including
              many people the only time they sing is at church on Sunday.
 %}
 
-\version "2.4.0"
+\version "2.26.0"
 
 global={
   \key d \major
@@ -163,15 +167,18 @@ guitar = \chordmode {
   >>
   \layout{
     indent = 0.0\pt
-    linewidth = 180.0 \mm
+    line-width = 180.0 \mm
     \context {
       \ChordNames
-      %		\override ChordName #'word-space = #1
-      \override ChordName #'style = #'american
+      %		\override ChordName.word-space = #1
+      \override ChordName.style = #'american
       chordChanges = ##t
     }
   }
+
   \midi {
     \tempo 2 = 100
   }
+
+
 }
