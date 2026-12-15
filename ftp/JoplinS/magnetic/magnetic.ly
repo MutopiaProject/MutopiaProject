@@ -1,4 +1,4 @@
-\version "2.10.10"
+\version "2.26.0"
 
 \header {
   title = "Magnetic Rag"
@@ -19,7 +19,7 @@
 
 
   footer = "Mutopia-2008/09/08-441"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \paper {
@@ -27,20 +27,16 @@
 }
 
 blanknotes = {
-  \override NoteHead
-  #'transparent  = ##t
-  \override Stem
-  #'transparent = ##t
+  \override NoteHead.transparent  = ##t
+  \override Stem.transparent = ##t
 }
 unblanknotes = {
-  \revert NoteHead
-  #'transparent
-  \revert Stem
-  #'transparent
+  \revert NoteHead.transparent
+  \revert Stem.transparent
 }
 
 top =  \relative c' {
-  \override TextScript   #'padding = #2
+  \override TextScript.padding = #2
 
   \key bes \major
   \time 4/4
@@ -66,16 +62,14 @@ top =  \relative c' {
     <<
       {<ees f>8 <ees f>4 <ees f>8 ~ f8 g8 <ees f>4 |} \\
       {
-        s8 s4 \once \override Stem
-        #'transparent = ##t
+        s8 s4 \once \override Stem.transparent = ##t
         ees8 ~ ees4 s4 |
       }
     >>					%7
     <<
       {<d f>8 <d f>4 <d f>8 ~ f8 g8 <d f>4 |} \\
       {
-        s8 s4 \once \override Stem
-        #'transparent = ##t
+        s8 s4 \once \override Stem.transparent = ##t
         d8 ~ d4 s4 |
       }
     >>						%8
@@ -172,7 +166,7 @@ top =  \relative c' {
     d4)-\mf r4 <g, c>8 <bes cis>4 <f bes d>8 ~ |			%40
     <f bes d>4 <cis' g'>8 <d f> ~ <d f> <d bes'>8 ~ <d bes'>8. c32( cis |
     d4)  r4 <g, c>8 <bes cis>4 <f bes d>8 ~ |
-    \cresc <f bes d>2. \endcresc <bes d f>4 |			% 43
+    <f bes d>2.\cresc <bes d f>4\! |			% 43
     %\break
     \stemUp <bes ees g>8-\f bes' <bes, ees g>4 <f bes d>8 f' <f, bes d>4 |
     <bes, ees g>8 bes' <bes, ees g>4 <f bes d>8 f' <f, bes d>4 | %45
@@ -190,7 +184,7 @@ top =  \relative c' {
     <f bes d>4 \stemDown <cis' g'>8 <d f> ~ <d f> <d bes'> ~ <d bes'>8. c32(cis |
     %\break
     d4)-\mf  r4 \stemUp <g, c>8 <bes cis>4 <f bes d>8 ~ |	%56
-    \cresc <f bes d>2. \endcresc \stemDown <bes d f>4 |
+    <f bes d>2.\cresc <>\! \stemDown <bes d f>4 |
     \stemUp <bes ees g>8-\f bes' <bes, ees g>4 <f bes d>8 f' <f, bes d>4 |
     <bes, ees g>8 bes' <bes, ees g>4 <f bes d>8 f' <f, bes d>4 |
     \break
@@ -302,8 +296,7 @@ top =  \relative c' {
     <<
       {<ees f>8 <ees f>4 <ees f>8 ~ f8 g8 <ees f>4 |} \\
       {
-        s8 s4 \once \override Stem
-        #'transparent = ##t
+        s8 s4 \once \override Stem.transparent = ##t
         ees8 ~ ees4 s4 |
       }
     >>					%87
@@ -311,8 +304,7 @@ top =  \relative c' {
     <<
       {<d f>8 <d f>4 <d f>8 ~ f8 g8 <d f>4 |} \\
       {
-        s8 s4 \once \override Stem
-        #'transparent = ##t
+        s8 s4 \once \override Stem.transparent = ##t
         d8 ~ d4 s4 |
       }
     >>						%88
@@ -599,9 +591,9 @@ bottom =  \relative c {
 \score {
   \context PianoStaff <<
     \context Staff = "up"
-    \applyMusic #unfold-repeats \top
+    \unfoldRepeats \top
     \context Staff = "down"
-    \applyMusic #unfold-repeats \bottom
+    \unfoldRepeats \bottom
   >>
 
   \midi {
