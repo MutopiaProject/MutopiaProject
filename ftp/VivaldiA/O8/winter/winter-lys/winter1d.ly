@@ -44,7 +44,7 @@ VioloncelloWinterOne =  {
     bes-. \(  bes\)-. g-. \(  g\)-. 	g-. \(  g\)-. g-. \(  g\)-. |
     % 30
     g-. \(  g\)-. g-. \(  g\)-. 	aes-. \(  aes\)-. f-. \(  f\)-. |
-    f-. \(  f\)-. f-. \(  f\)-. 	e-. \(  ees\)-. d-. \(  des\)-. |
+    f-. \( f\)-. f-. \( f\)-. e ees d des |
     c-. \(  c\)-. c-. \(  c\)-. 	c-. \(  c\)-. c-. \(  c\)-. |
     c-. \(  c\)-. c-. \(  c\)-. 	c32^"Venti" c c c	c c c c 	c c c c 	c c c c |
     f4 r 	f32 f f f	f f f f 	f f f f 	f f f f |

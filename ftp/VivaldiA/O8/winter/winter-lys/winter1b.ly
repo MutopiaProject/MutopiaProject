@@ -65,7 +65,7 @@ ViolinoSecondoWinterOne =  {
     % 46
     \mark "D"
     ees16_"Piano" ees ees ees	ees ees ees ees 	d d d d 	d d d d |
-    des des des des 	des des des des 	g g g g 	g g g g |
+    d d d d d d d d g g g g g g g g |
     g g g g 	g g g g 	f f f f 	f f f f |
     f f f f 	f f f f 	ees ees ees ees 	ees ees ees ees |
     % 50

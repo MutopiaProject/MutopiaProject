@@ -19,10 +19,10 @@ ViolinoPrimoWinterThree =  {
     aes ( g  f) |
     bes8 ( aes  g) |
     % 30
-    aes-| ( aes-|  aes)-| |
-    a-| ( a-|  a)-| |
-    bes-| ( bes-|  bes)-| |
-    b-| ( b-|  b)-| |
+    aes ( aes aes) |
+    a ( a a) |
+    bes ( bes bes) |
+    b-. ( b-. b)-. |
     c-| ( c-|  c)-| |
     % 35
     c-| ( c-|  c)-| |
@@ -69,7 +69,7 @@ ViolinoPrimoWinterThree =  {
     ees ees ees |
     d d d |
     % 70
-    des des des |  % maybe should be d?
+    d d d |
     c c c |
     c c c |
     b16[ g ] g,8 r |

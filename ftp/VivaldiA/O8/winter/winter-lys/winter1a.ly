@@ -61,7 +61,7 @@ ViolinoPrimoWinterOne =  {
     % 40
     bes-. \(  bes\)-. bes-. \(  bes\)-.	des!16-. \( des-. des-.  des\)-.	des-. \( des-. des-.  des\)-. |
     c8-. \(  c\)-. c-. \(  c\)-.	ees16-. \( ees-. ees-.  ees\)-. 	ees-. \( ees-. ees-.  ees\)-. |
-    d!8-. \(  d\)-. d-. \(  d\)-.	aes'16-. \( aes-. aes-.  aes\)-.	aes-. \( aes-. aes-.  aes\)-. |
+    d!8-. \( d\)-. d-. \( d\)-. aes'16-. \( aes-. aes-. aes-. aes-. aes-. aes-. aes\)-. |
     g4 r4 r2 |
     % 45
     R1*2 |

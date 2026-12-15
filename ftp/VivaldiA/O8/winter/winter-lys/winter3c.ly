@@ -78,7 +78,7 @@ AltoViolaWinterThree =  {
     b ~ |
     b |
     \mark "L"
-    bes8 r r32 b' c d |
+    b8 r r32 b' c d |
     % 90
     f,8 r r32 d ees f |
     g,8 r r32 b c d |
@@ -130,7 +130,7 @@ AltoViolaWinterThree =  {
     bes4 r8 |
     % 135
     g32 g g g	g g g g 	e e e e |
-    e?4 r8 |  % vivaldi ommitted nat on e; solo and figured bass have nat
+    e4 r8 |
     c'32 c c c	c c c c 	c c c c |
     c4 r8 |
     R4. |

@@ -7,7 +7,7 @@ VioloncelloWinterTwo =  {
 
   \mark "E"
   \relative ees {
-    ees8_"Largo - Sepre Piano" ees ees ees	bes bes bes bes |
+    ees8_"Largo - Sempre Piano" ees ees ees bes bes bes bes |
     bes bes bes bes 	ees ees ees ees |
     d d d d 	c c c c |
     bes bes bes bes 	aes aes a a |
