@@ -9,10 +9,6 @@
 \opusTitle "Messiah"
 \include "Haendel/Oratorio/Messiah/common.ily"
 
-\layout {
-  \context { \Score \override VerticalAlignment #'max-stretch = ##f }
-}
-
 \paper {
   #(define page-breaking (if (eqv? (*part*) 'vocal)
                              ly:optimal-breaking
