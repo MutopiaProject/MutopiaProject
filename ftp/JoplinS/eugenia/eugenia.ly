@@ -1,4 +1,4 @@
-\version "2.4.1"
+\version "2.26.0"
 
 #(set-global-staff-size 18)
 
@@ -13,11 +13,11 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
 
 \paper
 {
-  topmargin = 0.6\cm
-  bottommargin = 1.0\cm
-  leftmargin = 1.5\cm
-  linewidth = 18.0\cm
-  raggedlastbottom = ##t
+  top-margin = 0.6\cm
+  bottom-margin = 1.0\cm
+  left-margin = 1.5\cm
+  line-width = 18.0\cm
+  ragged-last-bottom = ##t
 }
 
 \header
@@ -33,7 +33,11 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
   lastupdated = "2004-11-15"
 
   footer = "Mutopia-2004/11/15-496"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 \score
@@ -42,9 +46,8 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
   <<
     \new Staff
     {
-      \relative
+      \relative c'
       {
-        \set Staff.minimumVerticalExtent = #'(-8 . 2)
         \global
         \intro
         r8 r16 f g a
@@ -126,7 +129,7 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
             {aes8 f16 g aes c8 aes16 ees aes bes aes~aes ees aes8 g16 f ees bes~bes c g8 bes16 c f bes,~bes c bes8}\\
             {c2 <ces aes>4. <ees aes,>8 <ees bes>8. <g, ees>16~<g ees>8 ees aes8. aes16~aes8 aes}
           >>
-          \override Staff.VoltaBracket #'minimum-space = #6.5
+          \override Staff.VoltaBracket.minimum-space = #6.5
         } \alternative {{<ees' g,>4~<ees g,>8 \noBeam bes,16 [(b)]} {<ees' g,>4 <ees g ees'>8 r}} \bar "|."
       }
     }
@@ -135,7 +138,6 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
     {
       \relative c
       {
-        \set Staff.minimumVerticalExtent = #'(-2 . 8)
         \clef bass
         \global
         \intro
@@ -202,5 +204,10 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
   >>
 
   \layout {indent = 0.0\cm}
-  \midi {\tempo 4=68}
+
+  \midi {
+    \tempo 4 = 68
+  }
+
+
 }
