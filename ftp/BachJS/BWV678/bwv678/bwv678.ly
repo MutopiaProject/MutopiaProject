@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -15,7 +15,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 678"
   footer = "Mutopia-2008/03/23-1373"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -23,14 +23,14 @@
 global = {
   \key c \major
   \time 6/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.2 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
@@ -41,12 +41,12 @@ global = {
 halsup        = { \stemUp \tieUp \slurUp \dotsUp }
 halsdown      = { \stemDown \tieDown \slurDown \dotsDown }
 halsneutral   = { \stemNeutral \tieNeutral \dotsUp }
-mmrestdown    = { \once \override MultiMeasureRest #'extra-offset = #'( 0 . -1 ) }
-mmrestdownn   = { \once \override MultiMeasureRest #'staff-position = #-2 }
-mmrestdownnn  = { \once \override MultiMeasureRest #'staff-position = #-4 }
-mmrestdownnnn = { \once \override MultiMeasureRest #'staff-position = #-6 }
-mmrestup      = { \once \override MultiMeasureRest #'staff-position = #2 }
-mmrestupp     = { \once \override MultiMeasureRest #'staff-position = #4 }
+mmrestdown    = { \once \override MultiMeasureRest.extra-offset = #'( 0 . -1 ) }
+mmrestdownn   = { \once \override MultiMeasureRest.staff-position = #-2 }
+mmrestdownnn  = { \once \override MultiMeasureRest.staff-position = #-4 }
+mmrestdownnnn = { \once \override MultiMeasureRest.staff-position = #-6 }
+mmrestup      = { \once \override MultiMeasureRest.staff-position = #2 }
+mmrestupp     = { \once \override MultiMeasureRest.staff-position = #4 }
 staffup       = { \change Staff = "right" \halsdown }
 staffdown     = { \change Staff = "left" \halsup }
 
@@ -54,7 +54,7 @@ sopran = {
   \new Voice \relative h' {
     \global
     \halsup
-    \once \override TextScript #'extra-offset = #'( -3.4 . 1 )
+    \once \override TextScript.extra-offset = #'( -3.4 . 1 )
     h4^\markup { \normalsize \bold   "Canto fermo in Canone" } a g d'2.~
     d4 g, c~ c8 a h g h d
     e2. d~
@@ -93,11 +93,11 @@ sopran = {
     f'!2. e~
     e8 a, h cis d cis d h cis! a cis e
     g!4. e8 cis a d16 cis! d8~ d16 e f g a g f e
-    d16 c! h! a h d f e d c h a g a g f g h c d \once \override Beam #'positions = #'( 3.9 . 2.55 ) e g, f e
+    d16 c! h! a h d f e d c h a g a g f g h c d \once \override Beam.positions = #'( 3.9 . 2.55 ) e g, f e
     fis8 f'\rest f4\rest a\rest f16\rest a, h c h8( a) a( gis!)
     %% Takt 35 ==================================================
     a2 d4\rest f16\rest b,16 c d c d c b b c b a
-    a4 \once \override Tie #'staff-position = #-2 f2~ f4 e2
+    a4 \once \override Tie.staff-position = #-2 f2~ f4 e2
     f4 h\rest h\rest h2.\rest
     h16\rest f e d e d e f f e f g g4 h\rest h\rest
     h16\rest g f e f a d c! b a g f e2 \tieDown a4~
@@ -118,7 +118,7 @@ sopran = {
     g4 h\rest d~ d16 d c b c8 a'\rest f4\rest
     d8 b f b d f~ f4~ f16 g, es' d c b a g
     f4 h'\rest h\rest a16\rest f g as g8( f) f( es!)
-    \once \override Tie #'staff-position = #4 es2.~ es16 es f g f g f es es f es d
+    \once \override Tie.staff-position = #4 es2.~ es16 es f g f g f es es f es d
     %% Takt 55 ==================================================
     d4~ d8( es) es( f) a16\rest f es! d es8( f) f( g)
     c16\rest f, g as g as g f f g f es es2.~
@@ -150,7 +150,7 @@ alt = {
     %% Takt 10 ==================================================
     h16 e, f g f g f e e f e d d4 a\rest a\rest
     g'8 e c e g c h2 b8 a
-    b4 e,\rest \once \override Tie #'staff-position = #-2 a~ a16 fis g a g8( f) f( e)
+    b4 e,\rest \once \override Tie.staff-position = #-2 a~ a16 fis g a g8( f) f( e)
     e2.~ e16 c d e d f a g f e d c
     h16 f' g a g8( f) f( e) e4 f8( e) e( d)
     %% Takt 15 ==================================================
@@ -175,20 +175,20 @@ alt = {
     e8 a, h cis d cis d h cis! a cis e
     f!2. e~
     e16 d cis h cis e g f e d cis h a b a g a cis! d e f e d e
-    f4. d8 h! d g c,\rest a4\rest c8\rest \tieUp \once \override Stem #'length = #8 a'~
+    f4. d8 h! d g c,\rest a4\rest c8\rest \tieUp \once \override Stem.length = #8 a'~
     a16 a gis fis! gis a h c d f, e d \tieDown e2.~
     %% Takt 35 ==================================================
     e16 f e d e8( f) f( g!) g2.~
     g16 g f e f e d c d c b a c16\rest b c d c d c b b c b a
     a16\rest a b c d e f e d c b! a g b a g a g a b b a b c
     c4 b a h16 d cis h cis e g f e d cis h
-    cis4 a\rest a\rest a16\rest b'! a g a cis e d \once \override Beam #'positions = #'( -3 . -3 ) cis d h cis
+    cis4 a\rest a\rest a16\rest b'! a g a cis e d \once \override Beam.positions = #'( -3 . -3 ) cis d h cis
     %% Takt 40 ==================================================
     d4 f,,\rest a\rest  e'8 cis a cis e g
     f8 a,\rest f4\rest a\rest d16 c! h a g a h c d e f d
     e4 e\rest e\rest e16\rest d e f g a h c d h a g
     e'2 es4 d2 des4
-    \once \override Tie #'staff-position = #0 c2.~ c16 a b c b c b a a b a g
+    \once \override Tie.staff-position = #0 c2.~ c16 a b c b c b a a b a g
     %% Takt 45 ==================================================
     g4 e c~ c16 b c d c d c b b c b a
     a4 a8\rest a d c h!4 a\rest a\rest
@@ -208,7 +208,7 @@ alt = {
     a,4 f\rest a\rest c8\rest g' e! g a c
     d8 c d4. h!8 g16 d' c h c8( d) d( es)
     %% Takt 60 ==================================================
-    d4 \tempo 4 = 80 g,8\rest \once \override Beam #'positions = #'( -2.8 . -3.3 ) c \tempo 4 = 72 c \tempo 4 = 54 g g2.
+    d4 \tempo 4 = 80 g,8\rest \once \override Beam.positions = #'( -2.8 . -3.3 ) c \tempo 4 = 72 c \tempo 4 = 54 g g2.
   }
 }
 
@@ -216,7 +216,7 @@ tenor = {
   \new Voice \relative g' {
     \global
     \halsup
-    \override MultiMeasureRest #'staff-position = #4
+    \override MultiMeasureRest.staff-position = #4
     R1. * 4
     %% Takt 5 ===================================================
     R1.
@@ -285,7 +285,7 @@ bass = {
   \new Voice \relative g {
     \global
     \halsdown
-    \override MultiMeasureRest #'staff-position = #-2
+    \override MultiMeasureRest.staff-position = #-2
     R1. * 4
     %% Takt 5 ===================================================
     R1.
@@ -403,10 +403,10 @@ pedal = {
     f4 f, fis g g' gis
     a e f! c c'8 h c4~
     c4 h e, a c,8 d e4
-    \once \override Tie #'staff-position = #-4 a,1.~
+    \once \override Tie.staff-position = #-4 a,1.~
     %% Takt 30 ==================================================
-    \once \override Tie #'staff-position = #-4 a1.~
-    \once \override Tie #'staff-position = #-4 a1.~
+    \once \override Tie.staff-position = #-4 a1.~
+    \once \override Tie.staff-position = #-4 a1.~
     a4 a' g f e d~
     d4 g f e d c~
     c4 h a gis gis' e
@@ -501,9 +501,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 88 4)
-    }
+    \tempo 4 = 88
   }
 }
