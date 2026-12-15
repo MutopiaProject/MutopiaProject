@@ -1,4 +1,4 @@
-\version "2.8.1"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "O Lamm Gottes, unschuldig"
@@ -18,29 +18,25 @@
   opus = "BWV 618"
 
   footer = "Mutopia-2006/04/07-723"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
 
-scriptup = { \once \override Script #'extra-offset = #'(0 . 1.3) }
-scriptdown = { \once \override Script #'extra-offset = #'(0 . -1) }
-restdown = { \once \override MultiMeasureRest #'extra-offset = #'( 0.0 . -3.0 ) }
+scriptup = { \once \override Script.extra-offset = #'(0 . 1.3) }
+scriptdown = { \once \override Script.extra-offset = #'(0 . -1) }
+restdown = { \once \override MultiMeasureRest.extra-offset = #'( 0.0 . -3.0 ) }
 halsup = { \stemUp \tieUp \slurUp}
 halsdown = { \stemDown \tieDown }
 halsneutral = { \stemNeutral \tieNeutral }
 staffup = { \change Staff = "right" \halsdown }
 staffdown = { \change Staff = "left" \halsup }
-noflag = { \once \override Stem #'flag-style = #'no-flag }
+noflag = { \once \override Flag.style = #'no-flag }
 
 global = {
   \key f\major
   \time 4/4
-  #(set-accidental-style 'default)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
+  \accidentalStyle default
 }
 
 #(set-default-paper-size "a4" 'landscape)
@@ -151,8 +147,8 @@ tenor = {
         c8 c,16( d) d( e) e( f) f( e32 d) e16( f) f( g) g( a)
       }
     }
-    a16( g32 f) g16( a) a( h) h( c) \once \override TextScript #'extra-offset = #'( 6.7 . 2.5 )
-    c4_\markup { \fontsize #3 \musicglyph #"custodes.mensural.u0" }  cis8.(_\prallprall h!32 cis)
+    a16( g32 f) g16( a) a( h) h( c) \once \override TextScript.extra-offset = #'( 6.7 . 2.5 )
+    c4_\markup { \fontsize #3 \musicglyph "custodes.mensural.u0" }  cis8.(_\prallprall h!32 cis)
     %% Takt 10 ==================================================
     d16( e) e( f) \scriptdown gis,8.(_\prallprall fis32 gis) a8 e'16( f!) f( g!32 a) g16( f)
     e16( f32 g) f16( e) e( d) d( c) c8 h c d
@@ -228,7 +224,7 @@ left = {
 \score {
   <<
     \new PianoStaff {
-      \set PianoStaff.instrument = \markup { \large "Manuale." }
+      \set PianoStaff.instrumentName = \markup { \large "Manuale." }
       <<
         \context Staff = right {
           \context Voice = right \right
@@ -239,7 +235,7 @@ left = {
       >>
     }
     \context Staff = pedal {
-      \set Staff.instrument = \markup { \large "Pedale." \hspace #1.8 }
+      \set Staff.instrumentName = \markup { \large "Pedale." \hspace #1.8 }
       \context Voice = pedal \pedal
     }
   >>
@@ -275,5 +271,10 @@ left = {
       }
     >>
   }
-  \midi{ \tempo 4 = 32 }
+
+  \midi {
+    \tempo 4 = 32
+  }
+
+
 }
