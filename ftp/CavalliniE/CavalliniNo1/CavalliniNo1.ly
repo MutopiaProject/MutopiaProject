@@ -1,4 +1,4 @@
-\version "2.11.45"
+\version "2.26.0"
 \header {
   mutopiacomposer = "CavalliniE"
   mutopiainstrument = "Clarinet"
@@ -10,7 +10,7 @@
   title = "Thirty Caprices: No. 1"
   composer = "Ernesto Cavallini"
   footer = "Mutopia-2008/07/13-1463"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 #(set-global-staff-size 17)
@@ -71,7 +71,7 @@ ECCapriceOne = \relative c'' {
       \time 2/4
       \key c \major
       \set Staff.midiInstrument = "clarinet"
-      \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-2 . 2)
+      \override Staff.VerticalAxisGroup.minimum-Y-extent = #'(-2 . 2)
       \ECCapriceOne
     }
 
@@ -80,15 +80,12 @@ ECCapriceOne = \relative c'' {
     }
 
     \midi {
-      \context {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 120 4)
-      }
+      \tempo 4 = 120
     }
   }
   \paper {
-    between-system-space = 1.5\cm
-    between-system-padding = #1
+    obsolete-between-system-space = 1.5\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+    obsolete-between-system-padding = #1  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
     ragged-bottom = ##f
     ragged-last-bottom = ##f
   }
