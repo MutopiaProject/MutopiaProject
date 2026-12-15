@@ -40,7 +40,7 @@ staffSopranoI = \new Staff  {
     \context Voice = "melodySopI" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       h2\melisma c4 d e d c h a2\melismaEnd d4 c |
       h2 g r c4 h a1 |
       g r r |
@@ -105,7 +105,7 @@ staffSopranoII = \new Staff  {
     \context Voice = "melodySopII" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g2\melisma a4 h c h a g fis2\melismaEnd g4 a |
       g2 e r a4 g fis1 |
       g r r |
@@ -167,7 +167,7 @@ staffViolinoI = \new Staff {
   \key c \major
   \clef treble
   \relative c'' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     R\breve.*2 |
     h2 c4 d e d c h a2 d4 c |
     h2 g r f'4 e d1 |
@@ -223,7 +223,7 @@ staffViolinoII = \new Staff {
   \key c \major
   \clef treble
   \relative c'' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     R\breve.*2 |
     g2 a4 h c h a g fis2 g4 a |
     g2 e r a4 c h2. a8 h |
@@ -279,7 +279,7 @@ staffBC = \new Staff {
   \key c \major
   \clef bass
   \relative c' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g1 c, d |
     e1. c2 d1 |
     g c, d |
