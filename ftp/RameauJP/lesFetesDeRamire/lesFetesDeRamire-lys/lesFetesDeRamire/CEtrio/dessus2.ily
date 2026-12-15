@@ -28,8 +28,8 @@ mi''4. ( fad''8 ) mi''8. ( fad''16 )|
 mi''4. ( fad''8 ) mi''8. ( fad''16 )|
 mi''4 ( re'' ) dod'' |
 \appoggiatura dod''8 re''4 re''^"Tous"_"fort" re'' |
-\times 2/3 { sol''8 re'' si' } sol''4 sol''8. ( fad''32 sol'' )|
-\times 2/3 { la''8 fad'' re'' } la''4 fad''8. ( mi''32 fad'' )|
+\tuplet 3/2 { sol''8 re'' si' } sol''4 sol''8. ( fad''32 sol'' )|
+\tuplet 3/2 { la''8 fad'' re'' } la''4 fad''8. ( mi''32 fad'' )|
 sol''4 la'' sol'' |
 fad'' sol'(_"doux" fad') |
 r sol'( fad') |
