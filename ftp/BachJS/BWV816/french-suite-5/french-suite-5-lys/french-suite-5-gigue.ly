@@ -1,4 +1,4 @@
-\version "2.11.46"
+\version "2.26.0"
 
 \header {
   title        = "French Suite V: Gigue"
@@ -19,13 +19,13 @@
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
   footer = "Mutopia-2008/06/17-99"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 
 Global =  {
-  %	\set Score.beatLength = #(ly:make-moment 1 4)
+  %	\set Score.beatLength = \musicLength 4
 
   %	#(override-auto-beam-setting '(begin * * * *) 1 16  )
   %	#(override-auto-beam-setting '(begin * * * *) 4 16  )
@@ -258,7 +258,7 @@ VoiceIII =  \relative c' {
 
 VoiceIIIExtra =  \relative c, {
   \voiceOne
-  \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   \repeat volta 2 {
     s16
     s2.*23
