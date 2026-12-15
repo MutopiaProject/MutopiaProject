@@ -28,7 +28,7 @@
 
 %#(set-default-paper-size "a4")
 #(set-global-staff-size 16)
-\version "2.12.2"
+\version "2.26.0"
 \header
 {
   mutopiatitle = "Er was een maegdetje zuiver en net"
@@ -48,7 +48,7 @@
   style = "Classical"
 
   footer = "Mutopia-2009/12/08-1728"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
@@ -196,7 +196,7 @@ sop = \relative c' {
   f1\) |
   % 71
   % original has rehearsal mark "I"
-  \set Score.markFormatter = #format-mark-alphabet
+  \set Score.rehearsalMarkFormatter = #format-mark-alphabet
   R1*4 \mark \default
   % 75
   R1 |
@@ -554,7 +554,7 @@ organUp = \relative c'' {
   <<
     {f2( | f g d es | f1 f2)} \\
     {f4 es | es\p d f es | d2 c | c\> es\! | d } \\
-    { s2 |  s4\cresc s4 s\! s }
+    { s2 |  s4 s4\cresc s\! s }
   >>
   % 19+..22
   <<
@@ -605,7 +605,7 @@ organUp = \relative c'' {
   % 51..54
   <<
     {c'2( a | c( d4 e | d1 | c2) ~ c4 r4 } \\
-    {e,1 | a4 g a f | f1 ~ | f4 d e c\cresc |}
+    {e,1 | a4 g a f | f1 ~ | f4 d e c <>\cresc |}
   >>
   % 55 .. 62-
   <<
@@ -751,7 +751,7 @@ organDown = \relative c' {
   % 81 .. 84-
   <<
     {bes1 ~ | bes ~ | bes4 a g a | c bes } \\
-    { s2.\cresc s4\! | s1 | s | s2 } \\
+    { s2. s4\cresc\! | s1 | s | s2 } \\
     {bes,2( es | g4 f es c | f1 | bes,2) }
   >>
   % 84+
@@ -760,7 +760,7 @@ organDown = \relative c' {
   << {d4 c bes a | g1 | g2 d4 es | f g a2 |} \\ {bes4( a g f | es4 f es d | c2 ~ c2 | f1)} >>
   % 89 .. 92-
   <<
-    {bes1 ~ | bes ~ | bes4 a g a | c bes } \\ {s4 s2.\cresc | s1\! | s | s2 } \\
+    {bes1 ~ | bes ~ | bes4 a g a | c bes } \\ {s4 s2. | s1\cresc\! | s | s2 } \\
     {bes,2 es | g4 f es c | f1 | bes,2 }
   >>
   % 92+ .. 95
@@ -828,15 +828,12 @@ organDown = \relative c' {
 
   \layout {
     \context {
-      \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
+      \Staff \RemoveEmptyStaves
+      \override RemoveEmptyVerticalGroup.remove-first = ##f
     }
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 160 4)
-    }
+    \tempo 4 = 160
   }
 }
 % EOF
