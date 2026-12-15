@@ -4,9 +4,9 @@ rightHand = \relative c''
 {
   \clef treble
   \key f \major
-  \override Script #'avoid-slur = #'inside
+  \override Script.avoid-slur = #'inside
   r4. \acciaccatura d8 <a' f c>4.~\shortfermata |
-  \revert Script #'avoid-slur
+  \revert Script.avoid-slur
   <a f c>2. |
   \stemUp
   r8 <c f,>-.( <c f,>-. <d f,>-. <c f,>-. <a f>-. |
@@ -87,7 +87,7 @@ rightHand = \relative c''
   <d b>2->^( <ees c>-> |
   <e cis>-> d->) | %EDIT: removed double voices on d
   r4 <b f>2.^( |
-  \once \override TextScript #'avoid-slur = #'inside
+  \once \override TextScript.avoid-slur = #'inside
   <cis a e>2) << \repeat tremolo 6 {cis16*2/3( e)} {s8 s16^\markup{\teeny \bold 12}} >> | %TODO: figure out tuplet tremolos
   \repeat tremolo 6 {<ees bes>16*2/3( g,)} \repeat tremolo 6 {<d' bes>16*2/3( g,)}
   \repeat tremolo 6 {<a' e cis>16*2/3( g,)} \repeat tremolo 6 {<a' ees>16*2/3( a,)}
@@ -175,10 +175,10 @@ rightHand = \relative c''
   e f e d e f e d |
   c b c d c bes a g |
   f4-. r r2 |
-  <bes ees, c>2-^ r4 <g d aes>-| |
-  <ees bes g>-| r r <d b f>-| |
-  <c g ees>-| r r <g ees c>-| |
-  <fis d a>-| g( c e |
+  <bes ees, c>2-^ r4 <g d aes>-! |
+  <ees bes g>-! r r <d b f>-! |
+  <c g ees>-! r r <g ees c>-! |
+  <fis d a>-! g( c e |
   <a e c>1~) | %source is missing tie on c
   <a e c>4 a,( e' g |
   <c g e>1~-^) | %source is missing tie on e
@@ -187,7 +187,7 @@ rightHand = \relative c''
   r <fis,, dis a>4-^ r |
   <g e b>-^ r <aes f c>-^ r |
   <a f c>-^ r r2 |
-  r2 <e bes g>4-^ \times 2/3 {r8 c'( g')} |
+  r2 <e bes g>4-^ \tuplet 3/2 {r8 c'( g')} |
 
   <f a,>1->( | <c c,> |
   <<
@@ -196,16 +196,16 @@ rightHand = \relative c''
     }
     \new Voice
     {
-      \voiceOne \times 2/3 {r2 <c'' a>-.( <c a>-.)} |
-      \times 2/3 {<d f,>-.( <c a>-. <a f>-.)} |
+      \voiceOne \tuplet 3/2 {r2 <c'' a>-.( <c a>-.)} |
+      \tuplet 3/2 {<d f,>-.( <c a>-. <a f>-.)} |
     }
   >> \oneVoice
-  \times 2/3 {<bes c,>2(-. <a f>-. <f c>-.)} |
-  \times 2/3 {<g a,>2(-. <f c>-. <c a>-.)} |
-  \times 2/3 {<d f,>-.( <c a>-. <c a>-.)} |
-  \times 2/3 {<d f,>-.( <c a>-. <a f>-.)} |
-  \times 2/3 {<bes c,>2(-. <a f>-. <f c>-.)} |
-  \times 2/3 {<g a,>2(-. <f c>-. c-.)} |
+  \tuplet 3/2 {<bes c,>2(-. <a f>-. <f c>-.)} |
+  \tuplet 3/2 {<g a,>2(-. <f c>-. <c a>-.)} |
+  \tuplet 3/2 {<d f,>-.( <c a>-. <c a>-.)} |
+  \tuplet 3/2 {<d f,>-.( <c a>-. <a f>-.)} |
+  \tuplet 3/2 {<bes c,>2(-. <a f>-. <f c>-.)} |
+  \tuplet 3/2 {<g a,>2(-. <f c>-. c-.)} |
 
   %D
   \change Staff=LH f,,8 c' \change Staff=RH a' ees' a, ees' a, \change Staff=LH f |
@@ -217,14 +217,14 @@ rightHand = \relative c''
   \repeat unfold 3 {e, b'  gis d' gis, d' gis, b|}
   \change Staff=RH
   \oneVoice
-  \times 2/3 {r2 <ees'' c>-.( <ees c>-.)} |
-  \times 2/3 {<f aes,>-.( <ees c>-. <c aes>-.)} |
-  \times 2/3 {<des ees,>-.( <c aes>-. <aes ees>-.)} |
-  \times 2/3 {<bes c,>-.( <aes ees>-. <ees c>-.)} |
-  \times 2/3 {<f aes,>-.( <ees c>-. <ees c>-.)} |
-  \times 2/3 {<f aes,>-.( <ees c>-. <c aes>-.)} |
-  \times 2/3 {<des ees,>-.( <c aes>-. <aes ees>-.)} |
-  \times 2/3 {<bes c,>-.( <aes ees>-. <ees c>-.)} |
+  \tuplet 3/2 {r2 <ees'' c>-.( <ees c>-.)} |
+  \tuplet 3/2 {<f aes,>-.( <ees c>-. <c aes>-.)} |
+  \tuplet 3/2 {<des ees,>-.( <c aes>-. <aes ees>-.)} |
+  \tuplet 3/2 {<bes c,>-.( <aes ees>-. <ees c>-.)} |
+  \tuplet 3/2 {<f aes,>-.( <ees c>-. <ees c>-.)} |
+  \tuplet 3/2 {<f aes,>-.( <ees c>-. <c aes>-.)} |
+  \tuplet 3/2 {<des ees,>-.( <c aes>-. <aes ees>-.)} |
+  \tuplet 3/2 {<bes c,>-.( <aes ees>-. <ees c>-.)} |
 
   %legerement retenu
   \repeat unfold 8 {\repeat tremolo 4 {fis16( d)}}
@@ -277,13 +277,13 @@ rightHand = \relative c''
   des bes8 g f4 g |
   ees des c bes |
   \clef treble
-  r4 aes''-| des-| ees-| |
-  aes-| ges8-| f-| ees4-| f-| |
-  des-| aes-| f-| bes-| |
-  aes-| ges8-| f-| ees4-| des-| |
+  r4 aes''-! des-! ees-! |
+  aes-! ges8-! f-! ees4-! f-! |
+  des-! aes-! f-! bes-! |
+  aes-! ges8-! f-! ees4-! des-! |
 
   %F
-  aes-| r4 r2 |
+  aes-! r4 r2 |
   R1*3 |
   r4 b'-. e-. fis-. | b-. r r2 |
   r4 ees,-. aes-. bes-. | ees-. r r2 |
@@ -299,9 +299,9 @@ rightHand = \relative c''
   c1~-^ |
   %NOTE: It seems odd to me to mark these as 6-lets when the same rhythm earlier in
   %the piece was two groups of triplets.
-  \override TupletNumber #'text = "6"
-  \times 2/3 {c4 bes a g a f} |
-  \times 2/3 {c4 bes a g a f} |
+  \override TupletNumber.text = "6"
+  \tuplet 3/2 {c4 bes a g a f} |
+  \tuplet 3/2 {c4 bes a g a f} |
   <<
     \new Voice
     {
@@ -310,18 +310,18 @@ rightHand = \relative c''
     }
     {
       \voiceTwo
-      \times 2/3 {f,4 g a bes c d}
+      \tuplet 3/2 {f,4 g a bes c d}
     }
   >> \oneVoice |
-  \times 2/3 {r4 g a bes c des} |
-  \revert TupletNumber #'text
+  \tuplet 3/2 {r4 g a bes c des} |
+  \revert TupletNumber.text
   <c a f>4-.-^ r r2 |
 
   %G
   r4 c-^ f-^ g-^ |
-  \override TupletNumber #'text = "6"
-  \times 2/3 {c4-^ bes a g a f} |
-  \times 2/3 {c4 bes a g a f} |
+  \override TupletNumber.text = "6"
+  \tuplet 3/2 {c4-^ bes a g a f} |
+  \tuplet 3/2 {c4 bes a g a f} |
   <<
     \new Voice
     {
@@ -330,11 +330,11 @@ rightHand = \relative c''
     }
     {
       \voiceTwo
-      \times 2/3 {f,4 g a bes c d}
+      \tuplet 3/2 {f,4 g a bes c d}
     }
   >> \oneVoice |
-  \times 2/3 {r4 g a bes c des} |
-  \revert TupletNumber #'text
+  \tuplet 3/2 {r4 g a bes c des} |
+  \revert TupletNumber.text
   <c a f>4-.-^ r r2 |
   r4 f-^ g-^ c-^ | <f d f,>1-^ |
   r4 f,-^ g-^ bes-^ | <f' bes, f>1-^ |
@@ -367,9 +367,9 @@ rightHand = \relative c''
   <c f a c>4 r c,2-^ |
   f-^ g-^ |
   c-^ c'-^ |
-  #(set-octavation 1) %NOTE: The octavation didn't look good on one note, so I added the two previous notes also.
+  \ottava #1 %NOTE: The octavation didn't look good on one note, so I added the two previous notes also.
   f-^ g-^ |
-  c-^ #(set-octavation 0) r |
+  c-^ \ottava #0 r |
   R1*3 |
   <c,,, fis,>1~-^ | <c fis,> |
   <bes e,>1~-^ | <bes e,> |
@@ -389,8 +389,8 @@ rightHand = \relative c''
   <b f d>-^ r <d aes f>4-^ r |
   <f c a>-^ r r2 |
   R1 |
-  \times 2/3 {c'4 bes a} \times 2/3 {g4 a f}
-  \times 2/3 {c4 bes a} \times 2/3 {g4 a f}
+  \tuplet 3/2 {c'4 bes a} \tuplet 3/2 {g4 a f}
+  \tuplet 3/2 {c4 bes a} \tuplet 3/2 {g4 a f}
   c4 r r2 |
   r4 <c'' f,>-^ <d bes d,>-^ <e bes e,>-^ |
   <f a, f>-^ r r2 |
@@ -500,7 +500,7 @@ leftHand = \relative c''
   <f f,>1~ <f f,> |
   <f f,>~-> <f f,> |
   r4 <g d>2( <gis cis,>4) |
-  << {\times 2/3 {a,8( e' a} \times 2/3 {a e' a)} r2} \\ {a,,1} >> |
+  << {\tuplet 3/2 {a,8( e' a} \tuplet 3/2 {a e' a)} r2} \\ {a,,1} >> |
   <a' a,>1~ |
   <a a,>4.--( <g g,>8-.) <f f,>4.--( <e e,>8-.) |
   <ees ees,>2( <d d,> |
@@ -579,10 +579,10 @@ leftHand = \relative c''
   >>
   %A kluge to fix the bass clef collision (see lilypond issue 110 at
   %code.google.com).
-  \override Score.NonMusicalPaperColumn #'allow-loose-spacing = ##f
+  \override Score.NonMusicalPaperColumn.allow-loose-spacing = ##f
   r4
   \clef bass <f, f,>-. r |
-  \revert Score.NonMusicalPaperColumn #'allow-loose-spacing
+  \revert Score.NonMusicalPaperColumn.allow-loose-spacing
   c-. r r2 |
   R1 |
   << {s1 | d'4-.-^ r c-.-^ r} \\ {c,,1~-> | c} >> |
@@ -596,9 +596,9 @@ leftHand = \relative c''
     } \\ {c,1~-> | c~ | c |}
   >>
   <f f,>4-. r r2 |
-  <f f,>2-^ r4 <bes, bes,>4-| |
-  <ees ees,>-| r r <g, g,>-| |
-  <c c,>-| r r <a a,>-| |
+  <f f,>2-^ r4 <bes, bes,>4-! |
+  <ees ees,>-! r r <g, g,>-! |
+  <c c,>-! r r <a a,>-! |
   <<
     {
       r4 g'( c e |
@@ -784,9 +784,9 @@ leftHand = \relative c''
   <c c,>-^ r r2 |
   R1 |
   \clef treble
-  \times 2/3 {c'4 bes a} \times 2/3 {g4 a f}
+  \tuplet 3/2 {c'4 bes a} \tuplet 3/2 {g4 a f}
   \clef bass
-  \times 2/3 {c4 bes a} \times 2/3 {g4 a f}
+  \tuplet 3/2 {c4 bes a} \tuplet 3/2 {g4 a f}
   c4 r r2 |
   r2 <c c,>4-^ r |
   <f, f,>-^ r r2 |
@@ -867,7 +867,7 @@ pianoDynamics =
 
   %legerement retenu
   s1*16\ppp |
-  \setTextCresc
+  \crescTextCresc
   s1*6\< | %revenez
   %au mouvt
   s2\mf s2_\pStaccLeggiero |
@@ -889,7 +889,7 @@ pianoDynamics =
   s4 s2._\scherzando |
   s1*4 |
   s4 s2._\piuf |
-  \setTextCresc
+  \crescTextCresc
   s4 s2.\< |
   s1 |
   s1*13\f |

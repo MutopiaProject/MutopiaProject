@@ -4,11 +4,11 @@ hornNotes = \relative c''
 {
   %6/8
   \transposition f
-  \override Script #'avoid-slur = #'inside
-  r4._"(sans les Pistons)" r4\f \times 2/3 {r16 g( d')} |
+  \override Script.avoid-slur = #'inside
+  r4._"(sans les Pistons)" r4\f \tuplet 3/2 {r16 g( d')} |
   c4.-^ g-^ |
   c,2.~-^\fp^\dimMolto | c~\pp | c~ |
-  c8 r r r4 \times 2/3 {r16\p g'( d')} |
+  c8 r r r4 \tuplet 3/2 {r16\p g'( d')} |
   c4.-_( g-_ |
   c,2.~-_)_\dim | c2.~\pp |
   c4~ c16 r r4
@@ -25,14 +25,14 @@ hornNotes = \relative c''
   d4) e8( d c b |
   c4.~) c8\) r
 
-  \once \override PhrasingSlur #'positions = #'(3 . 0)
+  \once \override PhrasingSlur.positions = #'(3 . 0)
   c8\(( |
   g'4) g8( f4) f8( |
   e4) e8( f d f |
   e4) e8( c d e |
   d4.~) g,8\) r
 
-  \once \override PhrasingSlur #'positions = #'(3 . 0)
+  \once \override PhrasingSlur.positions = #'(3 . 0)
   c8\(( |
   g'4) g8( f4) f8( |
   e4) e8( f d f |
@@ -49,12 +49,12 @@ hornNotes = \relative c''
   e4) e8( g a b |
   c2.~)\) | c~ |c8 r r r4. |
 
-  r4. r4 \times 2/3 {r16\mf g( d')} |
+  r4. r4 \tuplet 3/2 {r16\mf g( d')} |
   %4/4
   c2-> g-> |
-  c,4~-> \times 2/3 {c16 r g'8-_( c-_}
-  \times 2/3 {d-_ c-_ d-_}
-  \times 2/3 {d-_ e-_ c-_} |
+  c,4~-> \tuplet 3/2 {c16 r g'8-_( c-_}
+  \tuplet 3/2 {d-_ c-_ d-_}
+  \tuplet 3/2 {d-_ e-_ c-_} |
   \repeat unfold 2
   {
     e8.->(\> d16) c4~\! \breathe c16\< d-_( c-_ d-_ d-_ e-_ c-_ d-_) |
@@ -62,20 +62,20 @@ hornNotes = \relative c''
   e2.->(\pocosfz c4\> |
 
   e2)\p r8 e-_(_\moltoEspress\< e-_ e-_) |
-  \times 2/3 {g-.->(\> f-. e-.} d4~)\!
-  \times 2/3 {d8 e-_( f-_}
-  \times 2/3 {d-_ e-_ f-_} |
+  \tuplet 3/2 {g-.->(\> f-. e-.} d4~)\!
+  \tuplet 3/2 {d8 e-_( f-_}
+  \tuplet 3/2 {d-_ e-_ f-_} |
   e8.-_) b16-.( e4-_) r8 e-_(\< e-_ e-_) |
-  \times 2/3 {g-.->(\> f-. e-.} d4~)\!
-  \times 2/3 {d8 e-_( f-_}
-  \times 2/3 {d-_ e-_ f-_} |
-  \setTextCresc
+  \tuplet 3/2 {g-.->(\> f-. e-.} d4~)\!
+  \tuplet 3/2 {d8 e-_( f-_}
+  \tuplet 3/2 {d-_ e-_ f-_} |
+  \crescTextCresc
   f8.)\< c16-.( f4~--) f8. des16( f4~--) |
 
   %3/2
   f8. d16( f4~--) f8 e( g fis)
-  \times 2/3 {f[--( e-- ees]--}
-  \times 2/3 {c[-- bes-- aes]--} |
+  \tuplet 3/2 {f[--( e-- ees]--}
+  \tuplet 3/2 {c[-- bes-- aes]--} |
 
   %2/2
   g1~->)\mfp | g~ | g~ | g~ | g4 r r2 |
@@ -94,17 +94,17 @@ hornNotes = \relative c''
   c-. b8-. c-. a4-. d-. |
   c-. b-. a-. d-. |
   c-. b8-. c-. a4-. b8-. c-. |
-  \setTextCresc
+  \crescTextCresc
   d2-> r4 g,->\< |
   \repeat unfold 2
   {
     d'2-> r4 g,-> |
   }
   d'2-> r4 g, |
-  \times 2/3 {d'4-.-^\mf^"(légèrement)" c-. b-.} \times 2/3 {a-. b-. g-.} |
-  \times 2/3 {a-. b-. g-.} \times 2/3 {a-. c-. e-.} |
-  \times 2/3 {d-. b-. c-.} \times 2/3 {a-. b-. g-.} |
-  \times 2/3 {a-. f-. g-.} \times 2/3 {e-. f-. d-.} |
+  \tuplet 3/2 {d'4-.-^\mf^"(légèrement)" c-. b-.} \tuplet 3/2 {a-. b-. g-.} |
+  \tuplet 3/2 {a-. b-. g-.} \tuplet 3/2 {a-. c-. e-.} |
+  \tuplet 3/2 {d-. b-. c-.} \tuplet 3/2 {a-. b-. g-.} |
+  \tuplet 3/2 {a-. f-. g-.} \tuplet 3/2 {e-. f-. d-.} |
   g,1~-> | g~ | g~ | g~ | g4 r r2 |
   R1*3 |
 
@@ -120,7 +120,7 @@ hornNotes = \relative c''
   d4) cis8-. d-. b4-. e-. |
   d4-. cis8-. d-. b4-. e-. |
   d-. cis-. b-. e-. |
-  \times 2/3 {d4-| cis-| d-|} \times 2/3 {b-| cis-| d-|}
+  \tuplet 3/2 {d4-! cis-! d-!} \tuplet 3/2 {b-! cis-! d-!}
   fis1~-^ | fis~ |
   fis8[ r g e] c g e c |
   g1( |
@@ -131,7 +131,7 @@ hornNotes = \relative c''
   R1*8 |
 
   %D
-  r2 r4 \times 2/3 {r8_\pDolce g''( d')} |
+  r2 r4 \tuplet 3/2 {r8_\pDolce g''( d')} |
   c1( g c,~ c~ |
   c4) e(_\pocoCresc g c |
   c d c d |
@@ -143,37 +143,37 @@ hornNotes = \relative c''
   c1)\! |
   r4 d(_\pocoCresc c d |
   d ees c d |
-  \setTextDim
+  \dimTextDim
   dis1~->\> dis~ dis |
-  \setTextDim
+  \dimTextDim
   b dis~\p\> dis~ dis~^\markup{\italic perdendosi} dis~ | dis4)\! r r2 |
 
   dis1-_(\<^"(En echo)"_\markup{\smaller "(Doigtez un 1/2 ton au-dessus)"} | dis-_ | << dis-_) {s2. s4\!} >> |
   %légèrement retenu
-  \times 2/3 {fis2-_(\> e-_ dis-_} |
+  \tuplet 3/2 {fis2-_(\> e-_ dis-_} |
   cis1~)\! |
-  \times 2/3 {cis2 dis-_ e-_} |
-  \times 2/3 {cis2-_ dis-_ e-_} |
+  \tuplet 3/2 {cis2 dis-_ e-_} |
+  \tuplet 3/2 {cis2-_ dis-_ e-_} |
   dis2.~-_( dis8 ais |
   dis1~->) |
   dis4 r dis2-_(\< |
   dis-_ dis-_) |
-  \times 2/3 {fis2-_(\> e-_ dis-_} |
+  \tuplet 3/2 {fis2-_(\> e-_ dis-_} |
   cis1~)\! |
-  \times 2/3 {cis2( dis-_ e-_} |
-  \times 2/3 {cis2-_ dis-_ e-_} |
+  \tuplet 3/2 {cis2( dis-_ e-_} |
+  \tuplet 3/2 {cis2-_ dis-_ e-_} |
   e2.~ e8 b |
   e1~) |
   e2.~( e8 \breathe c\pp^"Ouvert" |
   e1~)( |
-  \setTextCresc
+  \crescTextCresc
   e2.~\< e8 \breathe cis |
   e1~) |
   e2( dis |
   fis e) |
   %revenez
-  \times 2/3 {ees2-_ d-_ des-_} |
-  \times 2/3 {c2-_ bes-_ g-_} |
+  \tuplet 3/2 {ees2-_ d-_ des-_} |
+  \tuplet 3/2 {c2-_ bes-_ g-_} |
   d1~->\mfp |
   d4 r r2 |
   R1*6 |
@@ -192,7 +192,7 @@ hornNotes = \relative c''
   d1~) \repeat unfold 5 {d1~} |
   d4 c8( bes) aes4-. bes-. |
   d-. c8( bes) aes4-. bes-. |
-  \setTextDim
+  \dimTextDim
   d1~->\> d~ d~ d~ |
   d4-.\! r d2-_(\p |
   d-_\> d-_ |
@@ -214,7 +214,7 @@ hornNotes = \relative c''
   a4-.) r r cis8( b |
   a4-.) r r c8( b |
   a4-.) r r c8(_\piuf bes |
-  \setTextCresc
+  \crescTextCresc
   aes4-.) r r c8(\< bes |
   aes4-.) r r bes8( aes |
   g4-.)\f^"Ôtez la Sourdine" r r2 |
@@ -257,7 +257,7 @@ hornNotes = \relative c''
   \afterGrace d2._\mcresc\startTrillSpan {cis16[( d])\stopTrillSpan} |
 
   %2/2
-  g4-|\f r r2 |
+  g4-!\f r r2 |
   R1*3 |
   r2^"(avec les Pistons)" f4-^_\ffmarcato e-^ |
   d2-^ e-^ |
@@ -265,22 +265,22 @@ hornNotes = \relative c''
   e-^ a-^ |
   g1~-^ g~ g |
   a2-^ b-^ |
-  c4-^ r \times 2/3 {e,4(_\sempreff g) c} |
+  c4-^ r \tuplet 3/2 {e,4(_\sempreff g) c} |
 
   %H
-  \repeat unfold 2 {\times 2/3 {c4 c c}} |
+  \repeat unfold 2 {\tuplet 3/2 {c4 c c}} |
   c1~ c~ |
-  c4 r \times 2/3 {e,4( g) c} |
-  \repeat unfold 2 {\times 2/3 {c4 c c}} |
+  c4 r \tuplet 3/2 {e,4( g) c} |
+  \repeat unfold 2 {\tuplet 3/2 {c4 c c}} |
   c1~ c~ |
-  c4 r \times 2/3 {e,4( g) c} |
-  \repeat unfold 10 {\times 2/3 {c4 c c}} |
-  \times 2/3 {c g a} \times 2/3 {b c d} |
-  \times 2/3 {e b c} \times 2/3 {d e f} |
+  c4 r \tuplet 3/2 {e,4( g) c} |
+  \repeat unfold 10 {\tuplet 3/2 {c4 c c}} |
+  \tuplet 3/2 {c g a} \tuplet 3/2 {b c d} |
+  \tuplet 3/2 {e b c} \tuplet 3/2 {d e f} |
   g1~ | g2 r |
   <<
     {
-      \times 2/3 {r4 c,,\ff e} \times 2/3 {g c e} |
+      \tuplet 3/2 {r4 c,,\ff e} \tuplet 3/2 {g c e} |
       g4 g-^ a-^ b-^ |
       c-^ r r2 |
       c,4-^ r r2 |
@@ -290,13 +290,13 @@ hornNotes = \relative c''
     {
       \remove "Time_signature_engraver"
       fontSize = #-3
-      \override StaffSymbol #'staff-space = #(magstep -3)
+      \override StaffSymbol.staff-space = #(magstep -3)
     }
     \relative c'
     {
       \set Staff.alignAboveContext = "horn"
       \clef treble
-      \times 2/3 {r4^"ossia" c\ff e} \times 2/3 {g c e} |
+      \tuplet 3/2 {r4^"ossia" c\ff e} \tuplet 3/2 {g c e} |
       g4 r g, r |
       c r r2 |
       c,4 r r2 |
