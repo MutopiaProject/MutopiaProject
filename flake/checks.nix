@@ -85,6 +85,19 @@
             includes = [ "*.texi" ];
             excludes = [ "doc/fdl.texi" ];
           };
+          # Emacs in batch mode indents the Scheme files with
+          # indent-scheme.el.  The Scheme files of the pieces, which
+          # LilyPond loads, stay as their typesetters wrote them.
+          scheme = {
+            command = lib.getExe pkgs.emacs-nox;
+            options = [
+              "--batch"
+              "--quick"
+              "--load=${./indent-scheme.el}"
+            ];
+            includes = [ "*.scm" ];
+            excludes = [ "ftp/*" ];
+          };
         };
       };
     };
