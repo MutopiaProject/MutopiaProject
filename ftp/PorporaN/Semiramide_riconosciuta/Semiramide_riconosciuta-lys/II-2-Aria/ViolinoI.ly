@@ -1,6 +1,6 @@
 \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName="Violino I"
   \set Staff.midiInstrument="violin"
@@ -57,7 +57,7 @@
     r4 d,16 fis a8 r4 d,16 gis h8 |
     r4 cis,16 eis gis8 a,16 fis gis a h cis dis eis |
     fis8 fis, fis' fis, fis'16 gis a h cis8 fis, |
-    cis,4 r r2 \override Score.RehearsalMark #'direction = #DOWN \once \override Score.RehearsalMark #'break-visibility =
+    cis,4 r r2 \override Score.RehearsalMark.direction = #DOWN \once \override Score.RehearsalMark.break-visibility =
     #begin-of-line-invisible \mark \markup { "D.C." } |
     \bar "|."
   }

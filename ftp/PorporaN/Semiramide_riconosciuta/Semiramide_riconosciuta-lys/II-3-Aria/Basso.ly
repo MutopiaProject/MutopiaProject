@@ -4,8 +4,8 @@
   \key es \major
   \clef bass
   \relative c' {
-    b4 b8. b16 b4 c8.\prall \times 2/3 {b32 c d} |
-    es4 es,8. es16 es8.\prall \times 2/3 {d32 es f} g8 as |
+    b4 b8. b16 b4 c8.\prall \tuplet 3/2 {b32 c d} |
+    es4 es,8. es16 es8.\prall \tuplet 3/2 {d32 es f} g8 as |
     b b, b' b, b' c b as |
     g f g es as g as f |
     b as b g c b c as |
@@ -13,8 +13,8 @@
     c4 r8 g as4 b |
     c8 es c g as4 b |
     es, r b' b8. b16 |
-    b4 c8. \times 2/3 {b32 c d} es4 b8. b16 |
-    b4 c8. \times 2/3 {b32 c d} es4 es,4 |
+    b4 c8. \tuplet 3/2 {b32 c d} es4 b8. b16 |
+    b4 c8. \tuplet 3/2 {b32 c d} es4 es,4 |
     R1*2 |
     r2 r16 es es es es4 |
     r16 es es es es4 r16 es es es es4 |
@@ -34,8 +34,8 @@
     d d d d c c c c |
     b c d es f4 f, |
     b8 b b b b4 b'8. b16 |
-    b4 c8. \times 2/3 {b32 c d} es4 es,8. es16 |
-    es8. \times 2/3 {d32 es f} g8 a b4 b, |
+    b4 c8. \tuplet 3/2 {b32 c d} es4 es,8. es16 |
+    es8. \tuplet 3/2 {d32 es f} g8 a b4 b, |
     R1 |
     r2 es8 es es es |
     es es es es es es es es |

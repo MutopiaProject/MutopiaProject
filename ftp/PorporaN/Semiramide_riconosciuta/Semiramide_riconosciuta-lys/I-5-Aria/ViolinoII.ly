@@ -36,7 +36,7 @@
     \appoggiatura g8 a4. c16 f, g a b8 a16 g f e |
     f8 \appoggiatura es f \appoggiatura es16 f8 \appoggiatura es16 f8 a32 g f16 f8 f f |
     \grace {f16[ g]} a8 g16 f e d c b a8 b32 c d e f8 f, |
-    f8.\prall \times 2/3 {e32 f g} g8.\prall f16 f8 a a a |
+    f8.\prall \tuplet 3/2 {e32 f g} g8.\prall f16 f8 a a a |
     g g g g f16 c' f a a8.\prall g32 a |
     b16 f es d es c b a b8 b, b''4~ |
     b a\prall b8 d, es es |
@@ -72,7 +72,7 @@
     \appoggiatura f,8 es4. c'8 \appoggiatura es,8 d4. g32 f es d |
     es8 es4 f32 es d c d16 b8. es16 b8. |
     f'16 b,8. g'16 a8. b16 f8. g8 g, |
-    b8.\prall \times 2/3 {a32 b c} c8.\prall b16 b4 r \bar "||" |
+    b8.\prall \tuplet 3/2 {a32 b c} c8.\prall b16 b4 r \bar "||" |
     r8 r32 d e fis g2 fis4 |
     g8 b, b b c c c c |
     b b b b c d e fis |

@@ -1,6 +1,6 @@
 \new Staff  {
   \time 3/8
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName="Corni da Caccia"
   \set Staff.midiInstrument="french horn"
@@ -15,7 +15,7 @@
     d16 e f8 e |
     d8 f e |
     d f e |
-    d d4 \mark \markup { \musicglyph #"scripts.segno" } |
+    d d4 \mark \markup { \musicglyph "scripts.segno" } |
     e8 r r |
     d r r |
     e r r |
@@ -82,7 +82,7 @@
     e e16 e e e |
     e8 c16 c c c |
     c8 r \bar "||" r |
-    R4.*31 \override Score.RehearsalMark #'direction = #DOWN \once \override Score.RehearsalMark #'break-visibility =
+    R4.*31 \override Score.RehearsalMark.direction = #DOWN \once \override Score.RehearsalMark.break-visibility =
     #begin-of-line-invisible \mark \markup { "Dal Segno" } |
     \bar "|."
   }

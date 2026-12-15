@@ -1,6 +1,6 @@
 \new Staff  {
   \time 3/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName="Violini"
   \set Staff.midiInstrument="violin"
@@ -18,7 +18,7 @@
     \appoggiatura d cis2\prall a'4 |
     g8.\prall f16 e8.\prall d16 cis8.\prall d16 |
     cis8. d16 d4.\prall cis16 d |
-    e4 a,2 \bar":|:" |
+    e4 a,2 \bar":..:" |
     f'16 g a8 d,4 a |
     b g'2 |
     g8.\prall f16 e8.\prall d16 c8.\prall b16 |
@@ -32,7 +32,7 @@
     d8 g32 f e16 \appoggiatura f8 e4. d8 |
     d2. |
 
-    \bar ":|"
+    \bar ":|."
   }
 
 }

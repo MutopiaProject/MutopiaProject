@@ -1,6 +1,6 @@
 \new Staff  {
   \time 3/8
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 70
   \set Staff.instrumentName="Violino I"
   \set Staff.midiInstrument="violin"
@@ -86,9 +86,9 @@
     d'8 c f |
     a, g4 |
     f16. f'32 f8.\prall e32 f |
-    \times 2/3 {g,16 g' f} \times 2/3 {e d c} \times 2/3 {b a g} |
+    \tuplet 3/2 {g,16 g' f} \tuplet 3/2 {e d c} \tuplet 3/2 {b a g} |
     a32 c f16 f8.\prall e32 f |
-    \times 2/3 {g,16 g' f} \times 2/3 {e d c} \times 2/3 {b a g} |
+    \tuplet 3/2 {g,16 g' f} \tuplet 3/2 {e d c} \tuplet 3/2 {b a g} |
     a32 g f16 c'32 b a16 f'8 |
     f,16. g32 g8. f16 |
     f8 r r \bar "||" |
@@ -114,7 +114,7 @@
     h8 gis4 |
     \grace {c16[ d]} e8 d16 c h a |
     e8 gis4 |
-    a r8 \override Score.RehearsalMark #'direction = #DOWN \once \override Score.RehearsalMark #'break-visibility =
+    a r8 \override Score.RehearsalMark.direction = #DOWN \once \override Score.RehearsalMark.break-visibility =
     #begin-of-line-invisible \mark \markup { "D.C." } |
     \bar "|."
   }

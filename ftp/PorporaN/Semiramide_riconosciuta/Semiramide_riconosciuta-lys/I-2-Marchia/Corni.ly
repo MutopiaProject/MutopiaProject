@@ -1,6 +1,6 @@
 \new Staff  {
   \time 2/2
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 120
   \set Staff.instrumentName="Corni da caccia"
   \set Staff.midiInstrument="french horn"
@@ -29,7 +29,7 @@
     <<{g2 e4. a8}\\{e4. d8 c4. f8}>> |
     <<{g2 f}\\{e d}>> |
     <<{e2.}\\{c}>>
-    \bar ":|"
+    \bar ":|."
   }
 
 }

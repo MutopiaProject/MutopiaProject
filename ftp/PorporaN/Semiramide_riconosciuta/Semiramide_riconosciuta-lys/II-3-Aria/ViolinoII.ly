@@ -4,8 +4,8 @@
   \key es \major
   \clef treble
   \relative c'' {
-    b4 b8. b16 b4 c8.\prall \times 2/3 {b32 c d} |
-    es4 es,8. es16 es8.\prall \times 2/3 {d32 es f} g8 as |
+    b4 b8. b16 b4 c8.\prall \tuplet 3/2 {b32 c d} |
+    es4 es,8. es16 es8.\prall \tuplet 3/2 {d32 es f} g8 as |
     b b, b' b, b'4~ b16 c32 d es f g as |
     b16 b b b b b b b c, b' b b b b b b |
     d, b' b b b b b b es, b' b b b b b b |
@@ -13,8 +13,8 @@
     c c es es c c g g as8 as, b' b, |
     c'16 c es es c c g g as4 b |
     es, r b'4 b8. b16 |
-    b4 c8.\prall \times 2/3 {b32 c d} es4 b8. b16 |
-    b4 c8.\prall \times 2/3 {b32 c d} es4 es, |
+    b4 c8.\prall \tuplet 3/2 {b32 c d} es4 b8. b16 |
+    b4 c8.\prall \tuplet 3/2 {b32 c d} es4 es, |
     <g b>16 <g b> <g b> <g b> <g b> <g b> <g b> <g b> <as c> <as c> <as c> <as c> <as c> <as c> <as c> <as c> |
     <g b>16 <g b> <g b> <g b> <g b> <g b> <g b> <g b> <as c> <as c> <as c> <as c> <g b> <g b> <g b> <g b> |
     <as c> <as c> <as c> <as c> <b f> <b f> <b f> <b f> g es g b es4 |
@@ -35,8 +35,8 @@
     f b a b c b a b es, b' a b c b a b |
     d,8 es32 f g a b8 b, b4 a\prall |
     <<{b8 b b b}\\{<d, b>2}>> <b d b'>4 b'8. b16 |
-    b4 c8. \times 2/3 {b32 c d} es4 es,8. es16 |
-    es8. \times 2/3 {d32 es f} g8 a b4 b, |
+    b4 c8. \tuplet 3/2 {b32 c d} es4 es,8. es16 |
+    es8. \tuplet 3/2 {d32 es f} g8 a b4 b, |
     <b' g>16 <b g> <b g> <b g> <b g> <b g> <b g> <b g> <c as> <c as> <c as> <c as> <b g> <b g> <b g> <b g> |
     <c as> <c as> <c as> <c as> <b g> <b g> <b g> <b g>  es, es' es, es' es, es' es, es' |
     es, es' es, es' es, es' es, es' es, es' es, es' es, es' es, es' |

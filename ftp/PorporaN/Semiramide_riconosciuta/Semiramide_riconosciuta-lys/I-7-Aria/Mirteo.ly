@@ -54,7 +54,7 @@
       c g'16[ f e8] f16[ e d8] c4.\prall h8 c4 |
       fis4 fis2 g4\melisma g,\melismaEnd fis'~ |
       fis e dis e e e |
-      \times 2/3 {e8[\melisma fis e]} \times 2/3 {d[ e d]} \times 2/3 {c[ d c]} \times 2/3 {h[c h]} \times 2/3 {a[ h a]\melismaEnd} \times 2/3 {g[ a g]} |
+      \tuplet 3/2 {e8[\melisma fis e]} \tuplet 3/2 {d[ e d]} \tuplet 3/2 {c[ d c]} \tuplet 3/2 {h[c h]} \tuplet 3/2 {a[ h a]\melismaEnd} \tuplet 3/2 {g[ a g]} |
       fis4 dis'2\prall e4 e e |
       e2.~ e4 d8[ c h a] |
       g4 fis2\prall e r4 |

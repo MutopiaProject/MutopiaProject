@@ -26,7 +26,7 @@
     fis4. cis32 d e16 d4. d8 |
     d2 cis4. d8 |
     d2.
-    \bar ":|"
+    \bar ":|."
   }
 
 }

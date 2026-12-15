@@ -37,9 +37,9 @@
       f[ e16 d] c[ b] |
       a[ b] g4 |
       a8 f'4\prall |
-      \times 2/3 {e16[\melisma g f]} \times 2/3 {e[ d c]} \times 2/3 {b[ a g]} |
+      \tuplet 3/2 {e16[\melisma g f]} \tuplet 3/2 {e[ d c]} \tuplet 3/2 {b[ a g]} |
       a8 f'4\prall |
-      \times 2/3 {e16[ g f]} \times 2/3 {e[ d c]} \times 2/3 {b[ a g]} |
+      \tuplet 3/2 {e16[ g f]} \tuplet 3/2 {e[ d c]} \tuplet 3/2 {b[ a g]} |
       f'[ e]\melismaEnd d[ c] b[ a] |
       b8[ g] c |
       f16[ e d c] b[ a] |
@@ -66,9 +66,9 @@
       a8[ b] d |
       c16[ d] c4\prall |
       b8 f'4\prall |
-      \times 2/3 {a,16[\melisma b a]} \times 2/3 {c[ d c]} \times 2/3 {es[ f es]} |
+      \tuplet 3/2 {a,16[\melisma b a]} \tuplet 3/2 {c[ d c]} \tuplet 3/2 {es[ f es]} |
       c8 f4\prall |
-      \times 2/3 {a,16[ b a]} \times 2/3 {c[ d c]} \times 2/3 {es[ f es]} |
+      \tuplet 3/2 {a,16[ b a]} \tuplet 3/2 {c[ d c]} \tuplet 3/2 {es[ f es]} |
       d16[ b f' d g es] |
       d16[ b f' d] g[ es] |
       b'8\melismaEnd b, es |

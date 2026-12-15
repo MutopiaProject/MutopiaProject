@@ -1,6 +1,6 @@
 \new Staff  {
   \time 12/8
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 140
   \set Staff.instrumentName="Trombe"
   \set Staff.midiInstrument="trumpet"

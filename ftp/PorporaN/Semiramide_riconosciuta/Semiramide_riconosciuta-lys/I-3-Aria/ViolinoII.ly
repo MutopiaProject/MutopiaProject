@@ -29,7 +29,7 @@
     gis8 d' cis e d4 h |
     cis8 d e a a4 gis |
     cis,16 a e' a, a' a, e' a, cis a e' a, a' a, e' a, |
-    <fis' a, d,>8. \times 2/3 {e32 fis gis} a8 a, a8. \times 2/3 {gis32 a h} h8. a16 |
+    <fis' a, d,>8. \tuplet 3/2 {e32 fis gis} a8 a, a8. \tuplet 3/2 {gis32 a h} h8. a16 |
     a8. h16 a16 g fis e d8 a'' a a |
     d16 cis32 h a8 a a c h4 c8 |
     h a16 g a8 g16 fis g a h4 c8 |
