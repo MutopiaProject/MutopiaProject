@@ -1,19 +1,19 @@
-\version "2.6.3"
+\version "2.26.0"
 \include "global.ly"
 \header {
   title = "Concerto for Bassoon and Orchestra in B-flat major"
   opus = "K.191"
   instrument = "Oboe"
 
-  composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+  composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
 }
 
 tutti = \mark \markup{ \small TUTTI }
 solo = \mark \markup{ \small SOLO }
-tri = \override Script #'padding = #1
-oboeb = \relative {
-  \set Staff.instrument =\markup {
-    \center-align {
+tri = \override Script.padding = #1
+oboeb = \relative c' {
+  \set Staff.instrumentName =\markup {
+    \center-column {
       "2 Oboi"
     }
   }
@@ -37,6 +37,6 @@ oboeb = \relative {
     { a g2 f1~f4 } \\
     { f2( e4) f4\p f,2. a4 }
   >> r4 r2^\fermata
-  << { f'8 } \\ { f\f } >> <c' a>4( <bes g>8) \grace <bes g>16 <a f>8 <a f>4( <g e>8) << { f8 } \\ { f } >> r r4 r2 R1 \bar ".|."
+  << { f'8 } \\ { f\f } >> <c' a>4( <bes g>8) \grace <bes g>16 <a f>8 <a f>4( <g e>8) << { f8 } \\ { f } >> r r4 r2 R1 \bar ".."
 
 }
