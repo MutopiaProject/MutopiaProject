@@ -51,7 +51,7 @@ to LilyPond 2.26}.
 @samp{treewide}, as in @samp{treewide: remove \pointAndClickOff}.
 
 @item Files outside @file{ftp/}
-The directory or file, as in @samp{datafiles: add collection to
+The directory or file, as in @samp{catalog: add collection to
 collections.dat}.
 @end table
 
@@ -67,7 +67,7 @@ it.  For music, @samp{git log -- ftp/@var{area}} then lists the commits
 of the area.
 
 A commit whose files belong to two unrelated areas, such as a new piece
-and its entry in @file{datafiles/collections.dat}, is split into two
+and its entry in @file{catalog/collections.dat}, is split into two
 commits.
 
 @subsection Description
