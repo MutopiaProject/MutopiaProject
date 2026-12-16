@@ -4,7 +4,7 @@
 # push engraves only the pieces whose files changed.
 on:
   push:
-    branches: [master]
+    branches: [master, pages-preview]
   workflow_dispatch:
 permissions:
   contents: read
@@ -80,7 +80,7 @@ jobs:
           path: dist
   deploy:
     needs: site
-    if: github.ref == 'refs/heads/master'
+    if: github.event_name == 'push'
     permissions:
       pages: write
       id-token: write
