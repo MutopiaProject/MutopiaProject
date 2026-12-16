@@ -143,7 +143,7 @@ celloFirstMov =  \relative a, {
     | e-.\fp e'-. c-. a-.
     | e-.\fp e'-. b-. gis-.
     | e-.\fp e'-. c-. a-.
-    | e-.\parentSF e'-.\p r e-.
+    | e-.-\parenthesize \sf e'-.\p r e-.
     | e-. e'-. r e-.
     | e-. e-. r2
 
@@ -232,7 +232,7 @@ celloFirstMov =  \relative a, {
     | d4 r r2
     | dis1\fp ~
     | dis
-    | e4\parentF r r2
+    | e4-\parenthesize \f r r2
 
 %%% 190
     | R1*2

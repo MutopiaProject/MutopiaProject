@@ -38,9 +38,6 @@ LowerDynamics = \once \override DynamicText
 #'extra-offset = #'(0 . -1.5)
 
 cresc = #'(italic "cresc.")
-decresc = #'(italic "decresc.")
-staccato = #'(italic "staccato")
-legato = #'(italic "legato")
 
 RaiseText = \once \override TextScript
 #'extra-offset = #'(0 . 3)
@@ -87,19 +84,6 @@ visibleNotes = {
   \override NoteHead   #'transparent = ##f
   \override Stem   #'transparent = ##f
 }
-
-rf = #'(dynamic "rf")
-parentP = #'(columns (large "(") (dynamic "p") (large ")"))
-parentF = #'(columns (large "(") (dynamic "f") (large ")"))
-parentPP = #'(columns (large "(") (dynamic "pp") (large ")"))
-parentFF = #'(columns (large "(") (dynamic "ff") (large ")"))
-parentMP = #'(columns (large "(") (dynamic "mp") (large ")"))
-parentMF = #'(columns (large "(") (dynamic "mf") (large ")"))
-parentFP = #'(columns (large "(") (dynamic "fp") (large ")"))
-parentSF = #'(columns (large "(") (dynamic "sf") (large ")"))
-parentSFP = #'(columns (large "(") (dynamic "sfp") (large ")"))
-parentCresc = #'(columns (upright "(") (italic "cresc.") (upright ")"))
-parentDecresc = #'(columns (upright "(") (italic "decresc.") (upright ")"))
 
 parentShift = \once \override TextScript
 #'extra-offset = #'(-1.0 . 0.0)
