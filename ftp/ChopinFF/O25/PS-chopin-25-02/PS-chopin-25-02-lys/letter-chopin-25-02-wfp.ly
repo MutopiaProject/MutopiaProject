@@ -927,7 +927,6 @@ links = \relative c{
     #(KlammerZahl .3 -.3 #t)
     g ( e' b )
     % _______________ % Takt  7 __ >
-    \override TupletNumber #'avoid-slur = #'outside
     \TriolenZahlWeg
     #(Bogen 0 -.3 #f)
     f ( f' c) as ( f' des )
