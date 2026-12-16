@@ -139,7 +139,7 @@ violinIIThirdMov =  \relative a' {
 
   \repeat volta 2 {
     r
-    | <<b gis'^\markup { pizz. }>> <b gis'> r
+    | <<b\p gis'^\markup { pizz. }>> <b gis'> r
     | <a a'> <a a'> r
     | <gis' b> <gis b> <a cis>
     | <gis b> <gis b> r
