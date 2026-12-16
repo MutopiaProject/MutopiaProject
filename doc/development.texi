@@ -76,6 +76,41 @@ LilyPond in the flake.
 piece build --changed=origin/master
 @end example
 
+An upgrade changes no music, and a correction found during one goes in a
+commit of its own (@pxref{Commit messages}).  Problems that old pieces
+often have:
+
+@itemize
+@item
+@samp{piece upgrade} cannot convert a piece that has no @code{\version}
+statement.  Add one with a guess, such as the release of LilyPond that
+was current when the piece was published, by the date in its
+@code{footer}, and run @samp{piece upgrade} again.  If the conversion
+fails, try another release.
+
+@item
+A file in relative mode written for LilyPond 1.8 or earlier stops the
+conversion with @samp{Not smart enough to convert #(ly:set-option
+'old-relative)}.  @samp{convert-ly --edit @var{file}} converts it as far
+as it can, adds that line, and keeps the original as a backup whose name
+ends in @samp{~}.  Remove the line and the backup, run @samp{piece
+upgrade} again, and compare every octave with the source, as the old
+relative mode set some octaves differently.
+
+@item
+@command{convert-ly} warns @samp{Not smart enough to convert \footnote}
+about the TeX command @code{\footnotesize} in the tagline of some old
+pieces, and leaves the tagline as it is.
+
+@item
+@command{convert-ly} edits the text of a file without parsing it, so it
+also rewrites commands in comments, and a command in a comment can stop
+the conversion.  Check the comments in the diff.
+
+@item
+Remove a file that the piece no longer uses with @samp{git rm}.
+@end itemize
+
 For each pull request, CI builds with @samp{piece build} every piece
 whose LilyPond files the pull request changes and that declares the same
 stable series as the LilyPond in the flake, and fails if LilyPond fails.
