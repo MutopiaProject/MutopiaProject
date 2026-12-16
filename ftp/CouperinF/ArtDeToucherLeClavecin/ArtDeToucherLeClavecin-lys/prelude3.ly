@@ -11,7 +11,6 @@ global = {
       \global
       \clef soprano
       \new Voice {
-        \set Score.rehearsalMarkAlignSymbol = #'time-signature
         \override Score.RehearsalMark #'X-offset = #0.0
         \mark "Mesuré"
         \oneVoice r8 d'' c'' a' bes' fis' g' d' es' c' d' a
