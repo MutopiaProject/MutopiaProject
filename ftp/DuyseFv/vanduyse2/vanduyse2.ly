@@ -28,7 +28,7 @@
 
 %#(set-default-paper-size "a4")
 #(set-global-staff-size 16)
-\version "2.12.1"
+\version "2.26.0"
 \header
 {
   mutopiatitle = "Het daghet in den Oosten"
@@ -48,7 +48,7 @@
   style = "Classical"
 
   footer = "Mutopia-2009/11/30-1726"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
@@ -77,10 +77,10 @@ sop = \relative c'' {
   c2\>\( b\)\! r4 e |
   % 7
   \time 2/2
-  \times 2/3 {d2->\( c4\) }
-  \times 2/3 {a2\( b4} |
+  \tuplet 3/2 {d2->\( c4\) }
+  \tuplet 3/2 {a2\( b4} |
   % 8
-  \times 2/3 {d4 ~ d8[ c b a](} b2\)) |
+  \tuplet 3/2 {d4 ~ d8[ c b a](} b2\)) |
   % 9
   r4 b\< c d\!
   % 10
@@ -92,10 +92,10 @@ sop = \relative c'' {
   \time 2/2
   a2\) r4 b4\p |
   % 13
-  \times 2/3 {e,2 fis4} \times 2/3 {g2 a4} |
+  \tuplet 3/2 {e,2 fis4} \tuplet 3/2 {g2 a4} |
   % 14
   \time 3/2
-  \times 2/3 {c4( ~ c8[ b a g]} a2)\fermata r2\fermata |
+  \tuplet 3/2 {c4( ~ c8[ b a g]} a2)\fermata r2\fermata |
   % 15
   \time 2/2 R1 |
   % 16
@@ -111,10 +111,10 @@ sop = \relative c'' {
   c2\>\( b\)\! r4 e |
   % 21
   \time 2/2
-  \times 2/3 {d2->\( c4\) }
-  \times 2/3 {a2\( b4} |
+  \tuplet 3/2 {d2->\( c4\) }
+  \tuplet 3/2 {a2\( b4} |
   % 22
-  \times 2/3 {d4 ~ d8[ c b a](} b2\)) |
+  \tuplet 3/2 {d4 ~ d8[ c b a](} b2\)) |
   % 23
   r4 b\< c d\!
   % 24
@@ -126,10 +126,10 @@ sop = \relative c'' {
   \time 2/2
   a2\) r4 b4\p |
   % 27
-  \times 2/3 {e,2 fis4} \times 2/3 {g2 a4} |
+  \tuplet 3/2 {e,2 fis4} \tuplet 3/2 {g2 a4} |
   % 28
   \time 3/2
-  \times 2/3 {c4( ~ c8[ b a g]} a2)\fermata r2\fermata |
+  \tuplet 3/2 {c4( ~ c8[ b a g]} a2)\fermata r2\fermata |
   % 29
   \time 2/2
   R1 |
@@ -148,10 +148,10 @@ sop = \relative c'' {
   c2\>\( b\)\! r4 e |
   % 35
   \time 2/2
-  \times 2/3 {d2->\( c4\) }
-  \times 2/3 {a2\( b4} |
+  \tuplet 3/2 {d2->\( c4\) }
+  \tuplet 3/2 {a2\( b4} |
   % 36
-  \times 2/3 {d4 ~ d8[ c b a](} b2\)) |
+  \tuplet 3/2 {d4 ~ d8[ c b a](} b2\)) |
   % 37
   r4 b\< c d\!
   % 38
@@ -163,9 +163,9 @@ sop = \relative c'' {
   \time 2/2
   a2\) r4 b4\p |
   % 41
-  \times 2/3 {e,2 fis4} \times 2/3 {g2 a4} |
+  \tuplet 3/2 {e,2 fis4} \tuplet 3/2 {g2 a4} |
   % 42
-  \times 2/3 {c4( ~ c8[ b a g]} a2)\fermata
+  \tuplet 3/2 {c4( ~ c8[ b a g]} a2)\fermata
   \bar"|."
 }
 
@@ -189,8 +189,8 @@ alt = \relative c'' {
   c2\>\( b\)\! r4 e, |
   % 7
   \time 2/2
-  \times 2/3 {e2-> e4 }
-  \times 2/3 {e2\( e4\)} |
+  \tuplet 3/2 {e2-> e4 }
+  \tuplet 3/2 {e2\( e4\)} |
   % 8
   e1 |
   % 9
@@ -204,7 +204,7 @@ alt = \relative c'' {
   \time 2/2
   c2 r4 b\p |
   % 13
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4}
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4}
   % 14
   \time 3/2
   e2 ~ e2\fermata r\fermata
@@ -223,8 +223,8 @@ alt = \relative c'' {
   c2\>\( b\)\! r4 e, |
   % 21
   \time 2/2
-  \times 2/3 {e2-> e4 }
-  \times 2/3 {e2\( e4\)} |
+  \tuplet 3/2 {e2-> e4 }
+  \tuplet 3/2 {e2\( e4\)} |
   % 22
   e1 |
   % 23
@@ -238,7 +238,7 @@ alt = \relative c'' {
   \time 2/2
   c2 r4 b\p |
   % 27
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4}
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4}
   % 28
   \time 3/2
   e2 ~ e2\fermata r\fermata
@@ -260,8 +260,8 @@ alt = \relative c'' {
   c2\>\( b\)\! r4 e, |
   % 35
   \time 2/2
-  \times 2/3 {e2-> e4 }
-  \times 2/3 {e2\( e4\)} |
+  \tuplet 3/2 {e2-> e4 }
+  \tuplet 3/2 {e2\( e4\)} |
   % 36
   e1 |
   % 37
@@ -275,7 +275,7 @@ alt = \relative c'' {
   \time 2/2
   c2 r4 b\p |
   % 41
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4}
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4}
   % 42
   e2 ~ e2\fermata
   \bar"|."
@@ -301,10 +301,10 @@ ten = \relative c' {
   c2\>\( b\)\! r4 e, |
   % 7
   \time 2/2
-  \times 2/3 {a2-> a4 }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {a2-> a4 }
+  \tuplet 3/2 {a2\( a4\)} |
   % 8
-  \times 2/3 {a2( c4} b2) |
+  \tuplet 3/2 {a2( c4} b2) |
   % 9
   r4 e,\< a b\! |
   % 10
@@ -316,9 +316,9 @@ ten = \relative c' {
   \time 2/2
   e2 r4 b'4\p |
   % 13
-  \times 2/3 {e,2 e4} \times 2/3 {e2 fis4}
+  \tuplet 3/2 {e,2 e4} \tuplet 3/2 {e2 fis4}
   % 14
-  \times 2/3 {g4( a b} c2)\fermata r\fermata
+  \tuplet 3/2 {g4( a b} c2)\fermata r\fermata
   % 15
   \time 2/2 R1 |
   % 16
@@ -334,10 +334,10 @@ ten = \relative c' {
   c2\>\( b\)\! r4 e, |
   % 21
   \time 2/2
-  \times 2/3 {a2-> a4 }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {a2-> a4 }
+  \tuplet 3/2 {a2\( a4\)} |
   % 22
-  \times 2/3 {a2( c4} b2) |
+  \tuplet 3/2 {a2( c4} b2) |
   % 23
   r4 e,\< a b\! |
   % 24
@@ -349,9 +349,9 @@ ten = \relative c' {
   \time 2/2
   e2 r4 b'4\p |
   % 27
-  \times 2/3 {e,2 e4} \times 2/3 {e2 fis4}
+  \tuplet 3/2 {e,2 e4} \tuplet 3/2 {e2 fis4}
   % 28
-  \times 2/3 {g4( a b} c2)\fermata r\fermata
+  \tuplet 3/2 {g4( a b} c2)\fermata r\fermata
   % 29
   \time 2/2
   R1 |
@@ -370,10 +370,10 @@ ten = \relative c' {
   c2\>\( b\)\! r4 e, |
   % 35
   \time 2/2
-  \times 2/3 {a2-> a4 }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {a2-> a4 }
+  \tuplet 3/2 {a2\( a4\)} |
   % 36
-  \times 2/3 {a2( c4} b2) |
+  \tuplet 3/2 {a2( c4} b2) |
   % 37
   r4 e,\< a b\! |
   % 38
@@ -385,9 +385,9 @@ ten = \relative c' {
   \time 2/2
   e2 r4 b'4\p |
   % 41
-  \times 2/3 {e,2 e4} \times 2/3 {e2 fis4}
+  \tuplet 3/2 {e,2 e4} \tuplet 3/2 {e2 fis4}
   % 42
-  \times 2/3 {g4( a b} c2)\fermata
+  \tuplet 3/2 {g4( a b} c2)\fermata
   \bar"|."
 }
 
@@ -411,10 +411,10 @@ bas = \relative c' {
   R1. |
   % 7
   \time 2/2
-  \times 2/3 {r4 r4 a4\) }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {r4 r4 a4\) }
+  \tuplet 3/2 {a2\( a4\)} |
   % 8
-  \times 2/3 {a,2\( a4\)} e'2 | |
+  \tuplet 3/2 {a,2\( a4\)} e'2 | |
   % 9
   r4 e\< a g\! |
   % 10
@@ -426,7 +426,7 @@ bas = \relative c' {
   \time 2/2
   a,2 r4 b\p |
   % 13
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4} |
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4} |
   % 14
   e2( a,2)\fermata r\fermata
   % 15
@@ -444,10 +444,10 @@ bas = \relative c' {
   R1. |
   % 21
   \time 2/2
-  \times 2/3 {r4 r4 a'4\) }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {r4 r4 a'4\) }
+  \tuplet 3/2 {a2\( a4\)} |
   % 22
-  \times 2/3 {a,2\( a4\)} e'2 | |
+  \tuplet 3/2 {a,2\( a4\)} e'2 | |
   % 23
   r4 e\< a g\! |
   % 24
@@ -459,7 +459,7 @@ bas = \relative c' {
   \time 2/2
   a,2 r4 b\p |
   % 27
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4} |
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4} |
   % 28
   e2( a,2)\fermata r\fermata
   % 29
@@ -480,10 +480,10 @@ bas = \relative c' {
   R1. |
   % 35
   \time 2/2
-  \times 2/3 {r4 r4 a'4\) }
-  \times 2/3 {a2\( a4\)} |
+  \tuplet 3/2 {r4 r4 a'4\) }
+  \tuplet 3/2 {a2\( a4\)} |
   % 36
-  \times 2/3 {a,2\( a4\)} e'2 | |
+  \tuplet 3/2 {a,2\( a4\)} e'2 | |
   % 37
   r4 e\< a g\! |
   % 38
@@ -495,7 +495,7 @@ bas = \relative c' {
   \time 2/2
   a,2 r4 b\p |
   % 41
-  \times 2/3 {e2 e4} \times 2/3 {e2 e4} |
+  \tuplet 3/2 {e2 e4} \tuplet 3/2 {e2 e4} |
   % 42
   e2( a,2)\fermata
   \bar"|."
@@ -547,7 +547,7 @@ organUp = \relative c'' {
   c2 b) r4
   % 6+..8
   <<
-    {e( | \time 2/2 \times 2/3 {d2 c4} \times 2/3 { a2 b4 } \times 2/3 {d4 ~d8[ c b a] } b2) }
+    {e( | \time 2/2 \tuplet 3/2 {d2 c4} \tuplet 3/2 { a2 b4 } \tuplet 3/2 {d4 ~d8[ c b a] } b2) }
     \\ {s4 e,1 e1 }
   >> |
   % 9
@@ -559,7 +559,7 @@ organUp = \relative c'' {
   r4 b'4\p |
   % 13..14-
   <<
-    {\times 2/3 {e,2( fis4} \times 2/3 {g2 a4} \time 3/2 \times 2/3 {c4 ~ c8[ b a g]} a2)\fermata }
+    {\tuplet 3/2 {e,2( fis4} \tuplet 3/2 {g2 a4} \time 3/2 \tuplet 3/2 {c4 ~ c8[ b a g]} a2)\fermata }
     \\ {e1 | e2 ~ e2 }
   >>
   % 14+
@@ -582,9 +582,9 @@ organUp = \relative c'' {
   c2 b) r4 e( |
   % 21
   \time 2/2
-  << {\times 2/3 {d2 c4} \times 2/3 { a2 b4 } } \\ e,1 >> |
+  << {\tuplet 3/2 {d2 c4} \tuplet 3/2 { a2 b4 } } \\ e,1 >> |
   % 22
-  << {\times 2/3 {d'4 ~d8[ c b a] } b2} \\ e,1 >> |
+  << {\tuplet 3/2 {d'4 ~d8[ c b a] } b2} \\ e,1 >> |
   % 23..26-
   r4 <<
     {b'( c d | e2 d4 e \time 3/2 c2 b c4. b8 | \time 2/2 a2) }
@@ -594,7 +594,7 @@ organUp = \relative c'' {
   r4 b'4\p |
   % 27..28-
   <<
-    {\times 2/3 {e,2( fis4} \times 2/3 {g2 a4} \time 3/2 \times 2/3 {c4 ~ c8[ b a g]} a2)\fermata }
+    {\tuplet 3/2 {e,2( fis4} \tuplet 3/2 {g2 a4} \time 3/2 \tuplet 3/2 {c4 ~ c8[ b a g]} a2)\fermata }
     \\ {e1 | e2 ~ e2 }
   >>
   % 28+
@@ -616,7 +616,7 @@ organUp = \relative c'' {
   c2 b) r4
   % 34+..36
   <<
-    {e( | \time 2/2 \times 2/3 {d2-> c4} \times 2/3 { a2 b4 } \times 2/3 {d4 ~d8[ c b a] } b2) }
+    {e( | \time 2/2 \tuplet 3/2 {d2-> c4} \tuplet 3/2 { a2 b4 } \tuplet 3/2 {d4 ~d8[ c b a] } b2) }
     \\ {s4 e,1 e1 }
   >> |
   % 37..
@@ -628,7 +628,7 @@ organUp = \relative c'' {
   r4 b'4\p |
   % 41..42
   <<
-    {\times 2/3 {e,2( fis4} \times 2/3 {g2 a4} \times 2/3 {c4 ~ c8[ b a g]} a2)\fermata }
+    {\tuplet 3/2 {e,2( fis4} \tuplet 3/2 {g2 a4} \tuplet 3/2 {c4 ~ c8[ b a g]} a2)\fermata }
     \\ {e1 | e2 ~ e2 }
   >>
   \bar"|."
@@ -656,7 +656,7 @@ organDown = \relative c {
   \time 2/2
   a1( |
   % 8
-  << {\times 2/3 {a2 c4}} \\ a,2 >> <e' b'>2) |
+  << {\tuplet 3/2 {a2 c4}} \\ a,2 >> <e' b'>2) |
   % 9
   r4 e4( a <g b> |
   % 10
@@ -669,7 +669,7 @@ organDown = \relative c {
   <e a,>2) r |
   % 13 .. 14
   <<
-    {e2 ~ \times 2/3 {e2 fis4} | \times 2/3 {g4 a b} c2 }
+    {e2 ~ \tuplet 3/2 {e2 fis4} | \tuplet 3/2 {g4 a b} c2 }
     \\ {e,1 e2 <e a,>\fermata}
   >>
   r2\fermata |
@@ -693,7 +693,7 @@ organDown = \relative c {
   \time 2/2
   a1( |
   % 22
-  << {\times 2/3 {a2 c4}} \\ a,2 >> <e' b'>2) |
+  << {\tuplet 3/2 {a2 c4}} \\ a,2 >> <e' b'>2) |
   % 23
   r4 e4( a <g b> |
   % 24
@@ -706,7 +706,7 @@ organDown = \relative c {
   <e a,>2) r |
   % 27 .. 28
   <<
-    {e2 ~ \times 2/3 {e2 fis4} | \times 2/3 {g4 a b} c2 }
+    {e2 ~ \tuplet 3/2 {e2 fis4} | \tuplet 3/2 {g4 a b} c2 }
     \\ {e,1 e2 <e a,>\fermata}
   >>
   r2\fermata |
@@ -729,7 +729,7 @@ organDown = \relative c {
   \time 2/2
   a1( |
   % 36
-  << {\times 2/3 {a2 c4}} \\ a,2 >> <e' b'>2) |
+  << {\tuplet 3/2 {a2 c4}} \\ a,2 >> <e' b'>2) |
   % 37
   r4 e4( a <g b> |
   % 38
@@ -742,7 +742,7 @@ organDown = \relative c {
   <e a,>2) r |
   % 41 .. 42
   <<
-    {e2 ~ \times 2/3 {e2 fis4} | \times 2/3 {g4 a b} c2 }
+    {e2 ~ \tuplet 3/2 {e2 fis4} | \tuplet 3/2 {g4 a b} c2 }
     \\ {e,1 e2 a,\fermata}
   >>
   \bar"|."
@@ -802,12 +802,10 @@ organDown = \relative c {
       \set PianoStaff.midiInstrument = "reed organ"
       \set PianoStaff.instrumentName = "Harmonium"
       \new Staff = "up" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \global
         \organUp
       }
       \new Staff = "down" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \global
         \organDown
       }
@@ -816,15 +814,12 @@ organDown = \relative c {
 
   \layout {
     \context {
-      \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
+      \Staff \RemoveEmptyStaves
+      \override RemoveEmptyVerticalGroup.remove-first = ##f
     }
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 66 4)
-    }
+    \tempo 4 = 66
   }
 }
 % EOF

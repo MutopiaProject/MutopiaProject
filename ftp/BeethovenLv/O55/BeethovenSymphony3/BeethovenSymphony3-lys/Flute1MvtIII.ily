@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -30,14 +30,14 @@ fluteOneMvtIII = \relative c'''
     d4 r r |
     R2.*2 |
     d2.-> |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4\semprePP r d-. |
     d-. d-. cis-. |
     d-. r d-. |
     d-. d-. g-. |
     fis-. r r |
     R2.*30 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes,4-.\< c-. d-. |
     ees\ff ees ees |
@@ -123,7 +123,7 @@ fluteOneMvtIII = \relative c'''
     c2 c4 |
     c( aes g |
     f-.) r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     f'\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
@@ -168,7 +168,7 @@ fluteOneMvtIII = \relative c'''
   d4 r r |
   R2.*2 |
   d2.-> |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4-.\semprePP r d-. |
   d-. d-. cis-. |
   d-. r d-. |
@@ -244,5 +244,5 @@ fluteOneMvtIII = \relative c'''
   g\ff r r |
   f\ff r r |
   ees\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

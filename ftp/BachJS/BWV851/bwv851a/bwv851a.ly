@@ -1,4 +1,4 @@
-\version "2.9.9"
+\version "2.26.0"
 \include "italiano.ly"
 
 \header {
@@ -22,7 +22,7 @@
   maintainerEmail = "davide.castellone@gmail.com"
   lastupdated =	 "2006-06-27"
   footer = "Mutopia-2006/07/02-538"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 staffOne = \change Staff = one
@@ -35,17 +35,10 @@ right =  {
   \key re \minor
   \clef treble
 
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 3 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 5 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 7 8 'Voice)
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
   \relative do' {
-    r8 r16 la' \times 2/3  {
-      fa16 re la' \set Voice.tupletNumberFormatFunction = #'() \override TupletBracket #'stencil = #'() fa re re'
+    r8 r16 la' \tuplet 3/2  {
+      fa16 re la' \set Voice.tupletNumberFormatFunction = #'() \override TupletBracket.stencil = #'() fa re re'
       sib sol sib sol mi sol mi dod sol' mi dod la' |
       fa re la' fa re \stemDown la'' \stemNeutral fa re fa re la re sib sol re' sib sol sol' mi do mi do sol do |
       la fa do' la fa fa' re sib re sib sol sol' mi do mi do la la' fa re fa re sib sib' |
@@ -64,12 +57,12 @@ right =  {
       fa re la fa re la' fa re si' fa re dod' fa, re re' fa, re la' fa re sib' mi, dod la' |
       mi dod sol' re la fa' re sib mi \staffTwo \stemUp do fa, mib' sib fa re' la fa re' sib mi, re' la mi dod' |
       la fad la do la do \staffOne \stemNeutral mib do mib
-    } fad8 \times 2/3 {
+    } fad8 \tuplet 3/2 {
       \staffTwo \stemUp sib,16 sol sib
       \staffOne \stemNeutral re sib re sol re sol
     } sib8 ~ |
     %15
-    \times 2/3 {
+    \tuplet 3/2 {
       sib16 sol mi' sib sol sol' sib, sol mi' sib sol dod sib sol mi'
       sib sol sol' sib, sol mi' sib sol dod |
       la fad re' la fad mib' la, fad re' la fad do' la fad re' la fad mib' la, fad re' la fad do' |
@@ -80,11 +73,11 @@ right =  {
       sol dod, sib' mi, dod sib' mi, dod la' mi dod sol' re si fa' re dod fa re si fa' re la fa' |
       dod sol mi' dod sib mi dod la mi' dod sol mi' si sold re' dod sold mi' re sold, fa'
     } sol,8 ~ |
-    \times 2/3 { sol16 mi sol dod sol dod mi dod mi } sol8 \times 2/3 {
+    \tuplet 3/2 { sol16 mi sol dod sol dod mi dod mi } sol8 \tuplet 3/2 {
       fa16 re fa la fa la
       \stemUp re[ la re]
     } fa8 ~ |
-    \times 2/3 {
+    \tuplet 3/2 {
       fa16 si, re fa re fa sold fa sold si sold fa sib sol mi la fad red sold fa re
       sol mi dod | \stemNeutral
       fad mib do fa re si mi dod sib mib do la
@@ -100,9 +93,7 @@ right =  {
 left =  {
   \clef bass
   \key re \minor
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   \relative do {
     re8 re re re re re re re |
     re re re' re sol, sol do do |
@@ -120,8 +111,8 @@ left =  {
     sol4 r8 sib la sol fa mi |
     re fa sol la sib fa sol la |
     sib, fa \stemDown sol la sib fa sol la | \stemNeutral
-    re,4. ~ \times 2/3 {re16 fad la} \tieDown re4. ~
-    \set Score.tupletNumberFormatFunction = #'() \times 2/3 {re16 sol sib} |
+    re,4. ~ \tuplet 3/2 {re16 fad la} \tieDown re4. ~
+    \set Score.tupletNumberFormatFunction = #'() \tuplet 3/2 {re16 sol sib} |
     %15
     dod8 re, dod' re, dod' re, dod' re, |
     do' re, do' re, do' re, do' re, |
@@ -129,17 +120,16 @@ left =  {
     mi re mi re mi re mi re |
     fad re fad re ~ <<
       {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Voice)
         sol la sol fa |  %20a
         mi sol fa mi re mi fa4 | %21a
-        mi8 sol fa mi fa mi fa ~ \times 2/3 { fa16[ mi re] } | %22a
+        mi8 sol fa mi fa mi fa ~ \tuplet 3/2 { fa16[ mi re] } | %22a
         dod8 mi sol sib la \staffOne \stemDown re fa la | %23a
         sold8 sol8\rest sol4\rest sol2\rest
       } \\ %24a
       {
         re,2 ~ | re sold,4. la8 |       %20b-21b
         | sib2 si4. sib8 |             %22b
-        | la4. ~ \times 2/3 { la16 dod mi } la4. ~ \times 2/3 { la16 \staffOne re fa } | %23b
+        | la4. ~ \tuplet 3/2 { la16 dod mi } la4. ~ \tuplet 3/2 { la16 \staffOne re fa } | %23b
         \staffTwo { r1 }
       } %24b
     >> \stemNeutral
@@ -153,13 +143,13 @@ left =  {
 }
 
 \paper {
-  between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
+  obsolete-between-system-padding = 2\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) obsolete-between-system-space = 2\mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space) ragged-last-bottom = ##f obsolete-after-title-space = 1\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space) obsolete-between-title-space = 0.2\mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space) indent = 0\mm print-page-number = ##t
   system-count = #13
 }
 
 \score {
-  \context PianoStaff \with { \override VerticalAlignment #'forced-distance = #10.5 } <<
-    #(set-accidental-style 'piano)
+  \context PianoStaff \with { \override VerticalAlignment.forced-distance = #10.5 } <<
+    \accidentalStyle piano
     \context Staff = "one" {
       \right
       \bar "|."
@@ -171,7 +161,12 @@ left =  {
     }
   >>
 
-  \midi { \tempo 4 = 66 }
+
+  \midi {
+    \tempo 4 = 66
+  }
+
+
 
   \layout {}
 }

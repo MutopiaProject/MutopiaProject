@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,7 +13,7 @@ oboeOneMvtII = \relative c''
   g'4 f32( ees16.) d32( c16.) |
   << {s8\< s\> s\!} {ees4( d8)} >> d16. d32 |
   d4 d16.( ees32 f16. g32) |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   aes2~\< |
   \dimTextDecresc
@@ -58,7 +58,7 @@ oboeOneMvtII = \relative c''
   %maggiore
   \key c \major
   c,4(\p e) |
-  g4~ \times 2/3 {g16( f) e-.} \times 2/3 {d-. c-. b-.} |
+  g4~ \tuplet 3/2 {g16( f) e-.} \tuplet 3/2 {d-. c-. b-.} |
   b16( a8.) r4 |
   R2*2 |
   \crescTextCresc
@@ -70,14 +70,14 @@ oboeOneMvtII = \relative c''
   g-. r r4 |
   c,2~\p |
   c4.( e8) |
-  \times 2/3 {f16-.\< a,-. c-.} \times 2/3 {f-. a-. c-.}
-  \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
-  \times 2/3 {r16-. a-. c-.} \times 2/3 {f-. a-. c-.}
-  \times 2/3 {r bes-. g-.} \times 2/3 {e-. c-. bes-.} |
+  \tuplet 3/2 {f16-.\< a,-. c-.} \tuplet 3/2 {f-. a-. c-.}
+  \tuplet 3/2 {r bes-. g-.} \tuplet 3/2 {e-. c-. bes-.} |
+  \tuplet 3/2 {r16-. a-. c-.} \tuplet 3/2 {f-. a-. c-.}
+  \tuplet 3/2 {r bes-. g-.} \tuplet 3/2 {e-. c-. bes-.} |
   a8\p r r4 |
   r8 bes'( a) a |
-  d, r \times 2/3 {c,16-. e-. g-.} \times 2/3 {c-. e-. c-.} |
-  g'8 r \times 2/3 {c,,16-. e-. g-.} \times 2/3 {c-. e-. c-.} |
+  d, r \tuplet 3/2 {c,16-. e-. g-.} \tuplet 3/2 {c-. e-. c-.} |
+  g'8 r \tuplet 3/2 {c,,16-. e-. g-.} \tuplet 3/2 {c-. e-. c-.} |
   g'8 r r4 |
   g,4.( a16 b) |
   c4(\p e |
@@ -87,7 +87,7 @@ oboeOneMvtII = \relative c''
   d8( c4 b16 g') |
   g( fis g gis a f e d) |
   c8\f
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   e4(\semprePiuF g8) |
   g4. f16.( d32) |
   c4.\ff g'8-.\sf |

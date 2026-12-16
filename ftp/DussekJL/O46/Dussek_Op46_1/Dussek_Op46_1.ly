@@ -1,6 +1,6 @@
 \header {
   filename=  "Dussek_Op46_1"
-  title =    \markup \center-align {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
+  title =    \markup \center-column {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
   opus =     "Opus 46 no. 1 (Craw 17)"
   subtitle=  "Sonate I"
   composer="J. L. Dussek (1760-1812)"
@@ -14,9 +14,9 @@
   maintainerEmail = "kris.vanbruwaene@gmail.com"
   lastupdated = "2008-12-23"
   footer = "Mutopia-2009/01/05-1605"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
-\version "2.10.33"
+\version "2.26.0"
 
 globalAllegro = {
   \time 4/4
@@ -32,7 +32,7 @@ TopVoiceAllegro = \relative g' {
   % m7
   r f,[ d' f,] d'[ f, d' f,] r e[ c' e,] c'[ e, c' e,] |
   % m8
-  d4 f16[ d c b] c8-|[ e-|] g r |
+  d4 f16[ d c b] c8-![ e-!] g r |
   % m9
   r16 f[ d' f,] d'[ f, d' f,] r e[ c' e,] c'[ e, c' e,] |
   % m10
@@ -46,19 +46,19 @@ TopVoiceAllegro = \relative g' {
   % m14
   fis8[ a] d,4 r8 d[ e fis] |
   % m15
-  << {g8[ b] b[( a-|)] a[( g-|) g( fis-|)]} \\ {g8[ g] g[ fis] fis[ e e d]} >> |
+  << {g8[ b] b[( a-!)] a[( g-!) g( fis-!)]} \\ {g8[ g] g[ fis] fis[ e e d]} >> |
   % m16
-  << {fis( g-|) g( fis-|)] fis[( e-|)] e[( d-|)]} \\ {d[ e] e[ d] d[ c] c[ b]} >> |
+  << {fis( g-!) g( fis-!)] fis[( e-!)] e[( d-!)]} \\ {d[ e] e[ d] d[ c] c[ b]} >> |
   % m17
   <d b>4 a16[ c a c] g[ b g b] fis[ a fis a] |
   % m18
-  g8[ b] << { b([ a-|)] a[( g-|) g( fis-|)] } \\ { g[ fis] fis[ e e d] } >> |
+  g8[ b] << { b([ a-!)] a[( g-!) g( fis-!)] } \\ { g[ fis] fis[ e e d] } >> |
   % m19
-  << {fis[( g-|) g( fis-|)] fis[( e-|) e( d-|)] } {d[ e e d] d[ c c b]} >> |
+  << {fis[( g-!) g( fis-!)] fis[( e-!) e( d-!)] } {d[ e e d] d[ c c b]} >> |
   % m20
   <b d>4 e16[ c' e, c'] d,[ b' d, b'] c,[ a' c, a'] |
   % m22
-  g4 <b g'>  <b g'> r \bar":|:"
+  g4 <b g'>  <b g'> r \bar":..:"
   % m23
   d4. b8 g[ g a b] |
   % m24
@@ -135,8 +135,8 @@ TopVoiceAllegro = \relative g' {
   % 62
   <e g>4 f16[ f' f, f'] e,[ e' e, e'] d,[ d' d, d'] |
   % 63
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  c,4 <e c'> <e c'> r \bar ":|"\mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  c,4 <e c'> <e c'> r \bar ":|."\mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 BottomVoiceAllegro = \relative a {
@@ -175,7 +175,7 @@ BottomVoiceAllegro = \relative a {
   % m18
   g4 r r2 | r1 |
   % m20
-  g4 c,8[ c] d[ d] d,[ d] | d[ g' d b] g4 r \bar":|:"
+  g4 c,8[ c] d[ d] d,[ d] | d[ g' d b] g4 r \bar":..:"
   % m22
   g'16[ d' b d] g,[ d' b d] g,[ d' b d] g,[ d' b d] |
   % m23
@@ -247,7 +247,7 @@ BottomVoiceAllegro = \relative a {
   % 59-61
   c8[ c f, f] g[ g g, g] | c4 r r2 | r1 |
   % 62-63
-  c4 f8[ f] g[ g g, g] | c,[ c' g e] c4 r \bar ":|"
+  c4 f8[ f] g[ g g, g] | c,[ c' g e] c4 r \bar ":|."
 }
 
 globalAndante = {
@@ -274,7 +274,7 @@ TopVoiceThema = \relative g' {
   %8
   c g e g g f e d |
   %9
-  c16. e32 c16. e32 c8 \bar ":|:" e
+  c16. e32 c16. e32 c8 \bar ":..:" e
   %10
   d16 e f g f e dis e |
   %11
@@ -297,74 +297,74 @@ TopVoiceVarOne = \relative g' {
   % 1er var.
   \partial 8*1 g|
   %2
-  c16-| c b c \times 2/3 {e[ d c]} \times 2/3 { e[ d c]} |
+  c16-! c b c \tuplet 3/2 {e[ d c]} \tuplet 3/2 { e[ d c]} |
   %3
-  g'16-| g fis g \times 2/3 {b[ a g]} \times 2/3 { b[ a g]} |
+  g'16-! g fis g \tuplet 3/2 {b[ a g]} \tuplet 3/2 { b[ a g]} |
   %4
-  \times 2/3 { r16 c[ g]} \times 2/3 { e[ g e]} \times 2/3 { r f[ d]} \times 2/3 { r e[ c] } |
+  \tuplet 3/2 { r16 c[ g]} \tuplet 3/2 { e[ g e]} \tuplet 3/2 { r f[ d]} \tuplet 3/2 { r e[ c] } |
   %5
-  \times 2/3 { r d b } \times 2/3 { r e c } <b d>8 g |
+  \tuplet 3/2 { r d b } \tuplet 3/2 { r e c } <b d>8 g |
   %6
-  c16-| c b c \times 2/3 {e[ d c]} \times 2/3 { e[ d c]} |
+  c16-! c b c \tuplet 3/2 {e[ d c]} \tuplet 3/2 { e[ d c]} |
   %7
-  g'16-| g fis g \times 2/3 {b[ a g]} \times 2/3 { b[ a g]} |
+  g'16-! g fis g \tuplet 3/2 {b[ a g]} \tuplet 3/2 { b[ a g]} |
   %8
-  \times 2/3 { r16 c[ g]} \times 2/3 { e[ g e]} \times 2/3 { r g[ e]} \times 2/3 { r f[ d] } |
+  \tuplet 3/2 { r16 c[ g]} \tuplet 3/2 { e[ g e]} \tuplet 3/2 { r g[ e]} \tuplet 3/2 { r f[ d] } |
   %9
-  \times 2/3 { r c e} \times 2/3 { r c e} c8 \bar ":|:" e |
+  \tuplet 3/2 { r c e} \tuplet 3/2 { r c e} c8 \bar ":..:" e |
   %10
-  \times 2/3 {r16 d e } \times 2/3 {f[ g f] } \times 2/3 {r e f } \times 2/3 {g[ a g] } |
+  \tuplet 3/2 {r16 d e } \tuplet 3/2 {f[ g f] } \tuplet 3/2 {r e f } \tuplet 3/2 {g[ a g] } |
   %11
-  \times 2/3 {r b, c } \times 2/3 {d[ e d] } \times 2/3 {r c d } \times 2/3 {e[ f e] } |
+  \tuplet 3/2 {r b, c } \tuplet 3/2 {d[ e d] } \tuplet 3/2 {r c d } \tuplet 3/2 {e[ f e] } |
   %12
-  \times 2/3 {r d e } \times 2/3 {f[ g f] } \times 2/3 {e[ g f] } \times 2/3 {e[ d c] } |
+  \tuplet 3/2 {r d e } \tuplet 3/2 {f[ g f] } \tuplet 3/2 {e[ g f] } \tuplet 3/2 {e[ d c] } |
   %13
-  \times 2/3 {r d b } \times 2/3 {r e c } <b d>8 g |
+  \tuplet 3/2 {r d b } \tuplet 3/2 {r e c } <b d>8 g |
   %14
-  c16 c b c \times 2/3 {e[ d c] }  \times 2/3 {e[ d c] } |
+  c16 c b c \tuplet 3/2 {e[ d c] }  \tuplet 3/2 {e[ d c] } |
   %15
-  g' g fis g \times 2/3 {b[ a g] }  \times 2/3 {b[ a g] } |
+  g' g fis g \tuplet 3/2 {b[ a g] }  \tuplet 3/2 {b[ a g] } |
   %16
-  \times 2/3 {r c g } \times 2/3 {e[ g e] } \times 2/3 {r g e } \times 2/3 {r f d }
+  \tuplet 3/2 {r c g } \tuplet 3/2 {e[ g e] } \tuplet 3/2 {r g e } \tuplet 3/2 {r f d }
   %17
-  \times 2/3 {r c e } \times 2/3 {r c e } c8 \bar ":|"
+  \tuplet 3/2 {r c e } \tuplet 3/2 {r c e } c8 \bar ":|."
 }
 
 TopVoiceVarTwo =  \relative g' {
   % 2e var.
   \partial 8*1 g|
   %2
-  \times 4/6 {r16 e g c g e} \times 4/6 {r g c e c g} |
+  \tuplet 6/4 {r16 e g c g e} \tuplet 6/4 {r g c e c g} |
   %3
-  \times 4/6 {r g b d b g} \times 4/6 {r b d g d b} |
+  \tuplet 6/4 {r g b d b g} \tuplet 6/4 {r b d g d b} |
   %4
-  \times 4/6 {r c e g e c} \times 4/6 {g' f d g e c} |
+  \tuplet 6/4 {r c e g e c} \tuplet 6/4 {g' f d g e c} |
   %5
-  \times 2/3 {b[ d g]} \times 2/3 {c,[ e g]} <b, d>8 g |
+  \tuplet 3/2 {b[ d g]} \tuplet 3/2 {c,[ e g]} <b, d>8 g |
   %6
-  \times 4/6 {r16 e g c g e} \times 4/6 {r g c e c g} |
+  \tuplet 6/4 {r16 e g c g e} \tuplet 6/4 {r g c e c g} |
   %7
-  \times 4/6 {r g b d b g} \times 4/6 {r b d g d b} |
+  \tuplet 6/4 {r g b d b g} \tuplet 6/4 {r b d g d b} |
   %8
-  \times 4/6 {r c e g e c} \times 2/3 {r f[ d]} \times 2/3 {r d b} |
+  \tuplet 6/4 {r c e g e c} \tuplet 3/2 {r f[ d]} \tuplet 3/2 {r d b} |
   %9
-  \times 2/3 {r c g} \times 2/3 {r e' g,} c8 \bar ":|:" e
+  \tuplet 3/2 {r c g} \tuplet 3/2 {r e' g,} c8 \bar ":..:" e
   %10
-  \times 2/3 {g16[ f d]} \times 2/3 {g[ f d]} \times 2/3 {g[ e c]} \times 2/3 {g'[ e c]} |
+  \tuplet 3/2 {g16[ f d]} \tuplet 3/2 {g[ f d]} \tuplet 3/2 {g[ e c]} \tuplet 3/2 {g'[ e c]} |
   %11
-  \times 2/3 {g'[ d b]} \times 2/3 {g'[ d b]} \times 2/3 {g'[ e c]} \times 2/3 {g'[ e c]} |
+  \tuplet 3/2 {g'[ d b]} \tuplet 3/2 {g'[ d b]} \tuplet 3/2 {g'[ e c]} \tuplet 3/2 {g'[ e c]} |
   %12
-  \times 2/3 {g'[ f d]} \times 2/3 {g[ f d]} \times 2/3 {g[ e c]} \times 2/3 {g'[ e c]} |
+  \tuplet 3/2 {g'[ f d]} \tuplet 3/2 {g[ f d]} \tuplet 3/2 {g[ e c]} \tuplet 3/2 {g'[ e c]} |
   %13
-  \times 2/3 {r d g} \times 2/3 {c,[ e g]} <d b>8 g, |
+  \tuplet 3/2 {r d g} \tuplet 3/2 {c,[ e g]} <d b>8 g, |
   %14
-  \times 4/6 {r16 e g c g e} \times 4/6 {r g c e c g} |
+  \tuplet 6/4 {r16 e g c g e} \tuplet 6/4 {r g c e c g} |
   %15
-  \times 4/6 {r g b d b g} \times 4/6 {r b d g d b} |
+  \tuplet 6/4 {r g b d b g} \tuplet 6/4 {r b d g d b} |
   %16
-  \times 4/6 {r c e g e c} \times 2/3 {r f d} \times 2/3 {r d b} |
+  \tuplet 6/4 {r c e g e c} \tuplet 3/2 {r f d} \tuplet 3/2 {r d b} |
   %17
-  \times 2/3 {r c g} \times 2/3 {r e' g,} c8 \bar ":|"
+  \tuplet 3/2 {r c g} \tuplet 3/2 {r e' g,} c8 \bar ":|."
 }
 
 TopVoiceVarThree = \relative g' {
@@ -377,7 +377,7 @@ TopVoiceVarThree = \relative g' {
   %4
   c g e g f d e c |
   %5
-  \times 2/3 {d[ b g]} \times 2/3 {e' c g} <b d>8 g |
+  \tuplet 3/2 {d[ b g]} \tuplet 3/2 {e' c g} <b d>8 g |
   %6
   c c r16 c\turn e c |
   %7
@@ -385,15 +385,15 @@ TopVoiceVarThree = \relative g' {
   %8
   c g e g g f e d |
   %9
-  c e c e c8 \bar":|:" e |
+  c e c e c8 \bar":..:" e |
   %10
-  d8 \times 2/3{ d16 e f} e8 \times 2/3 {g16 e c} |
+  d8 \tuplet 3/2{ d16 e f} e8 \tuplet 3/2 {g16 e c} |
   %11
-  b8 \times 2/3 {b16 c d} c8 \times 2/3 {c16 d e} |
+  b8 \tuplet 3/2 {b16 c d} c8 \tuplet 3/2 {c16 d e} |
   %12
-  d8 \times 2/3 {d16 e f} \times 2/3 {e16[ g f]} \times 2/3 {e[ d c]} |
+  d8 \tuplet 3/2 {d16 e f} \tuplet 3/2 {e16[ g f]} \tuplet 3/2 {e[ d c]} |
   %13
-  \times 2/3 {d[ b g]} \times 2/3 {e'[ c g]} <b d>8 g |
+  \tuplet 3/2 {d[ b g]} \tuplet 3/2 {e'[ c g]} <b d>8 g |
   %14
   c c r16 c\turn e c |
   %15
@@ -401,8 +401,8 @@ TopVoiceVarThree = \relative g' {
   %16
   c g e g g f e d |
   %17
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  c e c e c8 \bar":|"\mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  c e c e c8 \bar":|."\mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 
@@ -424,7 +424,7 @@ BottomVoiceThema = \relative a {
   %8
   <c e>4 r16 g16 g' f |
   %9
-  <e c>16. g32 <e c>16. g32 <e c>8 \bar ":|:" r
+  <e c>16. g32 <e c>16. g32 <e c>8 \bar ":..:" r
   %10
   b8 g' c, g' |
   %11
@@ -461,7 +461,7 @@ BottomVoiceVarOne = \relative a {
   %8
   <c e>4 g8 f' |
   %9
-  <c e> <c e> <c e> \bar ":|:" r
+  <c e> <c e> <c e> \bar ":..:" r
   %10
   b g' c, e |
   %11
@@ -477,7 +477,7 @@ BottomVoiceVarOne = \relative a {
   %16
   <c e>4 g8 f' |
   %17
-  <c e> <c e> <c e> \bar ":|"
+  <c e> <c e> <c e> \bar ":|."
 }
 
 BottomVoiceVarTwo = \relative a {
@@ -498,7 +498,7 @@ BottomVoiceVarTwo = \relative a {
   %8
   <e g> r f g |
   %9
-  <e c> <e c> <e c> \bar ":|:" r |
+  <e c> <e c> <e c> \bar ":..:" r |
   %10
   b g' c, g' | d g e g |
   %12
@@ -510,44 +510,44 @@ BottomVoiceVarTwo = \relative a {
   %16
   <e g> r f g |
   %17
-  <e c> <e c> <e c> \bar ":|"
+  <e c> <e c> <e c> \bar ":|."
 }
 
 BottomVoiceVarThree = \relative a {
   \clef treble
   \partial 8*1 r8 |
   %2
-  \times 2/3 {c16[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} |
+  \tuplet 3/2 {c16[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} |
   %3
-  \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} |
+  \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} |
   %4
-  \times 2/3 {c[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {b,[ d g]} \times 2/3 {c,[ e g]} | \clef bass
+  \tuplet 3/2 {c[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {b,[ d g]} \tuplet 3/2 {c,[ e g]} | \clef bass
   %5
   g,8 g g r | \clef treble
   %6
-  \times 2/3 {c16[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} |
+  \tuplet 3/2 {c16[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} |
   %7
-  \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} |
+  \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} |
   %8
-  \times 2/3 {c[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {d[ f g]} \times 2/3 {d[ f g]} |
+  \tuplet 3/2 {c[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {d[ f g]} \tuplet 3/2 {d[ f g]} |
   %9
-  \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} c,8  \bar ":|:" r |
+  \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} c,8  \bar ":..:" r |
   %10
-  \times 2/3 {b16[ d g]} \times 2/3 {b,[ d g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} |
+  \tuplet 3/2 {b16[ d g]} \tuplet 3/2 {b,[ d g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} |
   %11
-  \times 2/3 {d[ f g]} \times 2/3 {d[ f g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} |
+  \tuplet 3/2 {d[ f g]} \tuplet 3/2 {d[ f g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} |
   %12
-  \times 2/3 {b,[ d g]} \times 2/3 {b,[ d g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} | \clef bass
+  \tuplet 3/2 {b,[ d g]} \tuplet 3/2 {b,[ d g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} | \clef bass
   %13
   g,8 g g r | \clef treble
   %14
-  \times 2/3 {c16[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} |
+  \tuplet 3/2 {c16[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} |
   %15
-  \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} \times 2/3 {b,[ d f]} |
+  \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} \tuplet 3/2 {b,[ d f]} |
   %16
-  \times 2/3 {c[ e g]} \times 2/3 {c,[ e g]} \times 2/3 {d[ f g]} \times 2/3 {d[ f g]} |
+  \tuplet 3/2 {c[ e g]} \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {d[ f g]} \tuplet 3/2 {d[ f g]} |
   %17
-  \times 2/3 {c,[ e g]} \times 2/3 {c,[ e g]} <c, e>8  \bar ":|"
+  \tuplet 3/2 {c,[ e g]} \tuplet 3/2 {c,[ e g]} <c, e>8  \bar ":|."
 }
 
 
@@ -562,18 +562,14 @@ BottomVoiceVarThree = \relative a {
 %}
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAllegro
-      % The following makes the beaming group on every quarter note,
-      % instead of on each whole measure or eigth note or something:
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceAllegro
     }
     \new Staff = "down" {
       \globalAllegro
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \clef bass
       \BottomVoiceAllegro
     }
@@ -581,23 +577,19 @@ BottomVoiceVarThree = \relative a {
   \layout {}
   \header { piece = \markup{\bold Allegro} }
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 120 4)
-    }
+    \tempo 4 = 120
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceThema
     }
     \new Staff = "down" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \clef bass
       \BottomVoiceThema
     }
@@ -605,77 +597,63 @@ BottomVoiceVarThree = \relative a {
   \header {piece = \markup{\bold {Andante moderato Con variat.}} }
   \layout {}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 60 4)
-    }
+    \tempo 4 = 60
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceVarOne
     }
     \new Staff = "down" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \BottomVoiceVarOne
     }
   >>
   \header {piece = \markup {\bold "1re Var."}}
   \layout {}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 60 4)
-    }
+    \tempo 4 = 60
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceVarTwo
     }
     \new Staff = "down" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \BottomVoiceVarTwo
     }
   >>
   \header {piece = \markup {\bold "2e Var." }}
   \layout {}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 60 4)
-    }
+    \tempo 4 = 60
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceVarThree
     }
     \new Staff = "down" {
       \globalAndante
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \BottomVoiceVarThree
     }
   >>
   \header {piece = \markup {\bold "3e Var."}}
   \layout {}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 60 4)
-    }
+    \tempo 4 = 60
   }
 }

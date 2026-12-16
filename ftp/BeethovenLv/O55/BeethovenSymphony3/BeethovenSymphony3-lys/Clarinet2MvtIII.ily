@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -62,7 +62,7 @@ clarinetTwoMvtIII = \relative c'
     a r r |
     bes, r r |
     g' r r |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     a-.\< dis,-. e-. |
     f-. g-. a-. |
@@ -210,5 +210,5 @@ clarinetTwoMvtIII = \relative c'
   a\ff r r |
   bes\ff r r |
   a\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

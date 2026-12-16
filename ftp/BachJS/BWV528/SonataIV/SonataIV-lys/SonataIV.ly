@@ -1,4 +1,4 @@
-\version "2.8.8"
+\version "2.26.0"
 
 \header {
   title =       "Sonata IV"
@@ -17,7 +17,7 @@
   maintainer = "Felix Braun"
 
   footer = "Mutopia-2016/05/03-780"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -27,14 +27,8 @@
 
 staffSettings = {
   \set Staff.midiInstrument = "church organ"
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
-  #(override-auto-beam-setting '(end 1 24 3 8) 1 8)
-  #(override-auto-beam-setting '(end 1 24 3 8) 2 8)
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \override TupletNumber #'transparent = ##t
+  \tupletSpan 8
+  \override TupletNumber.transparent = ##t
 }
 
 %#(set-default-paper-size "a4")
@@ -44,9 +38,9 @@ staffSettings = {
     <<
       % we have a tempo change in this movement, don't print
       % metronome markings
-      \override Score.MetronomeMark #'transparent = ##t
+      \override Score.MetronomeMark.transparent = ##t
       \new GrandStaff <<
-        #(set-accidental-style 'piano)
+        \accidentalStyle piano
         \new Staff = "right" {
           \staffSettings
           \key e \minor
@@ -71,7 +65,7 @@ staffSettings = {
         }
       >>
       \new Staff = "feet" {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \staffSettings
         \key e \minor
         \clef bass
@@ -89,14 +83,19 @@ staffSettings = {
     \layout{
       indent = #0
     }
-    \midi {\tempo 8=68}
+
+    \midi {
+      \tempo 8 = 68
+    }
+
+
   }
 
   % second movement: Andante
   \score {
     <<
       \new GrandStaff <<
-        #(set-accidental-style 'piano)
+        \accidentalStyle piano
         \new Staff = "right" {
           \staffSettings
           \key h \minor
@@ -113,7 +112,7 @@ staffSettings = {
         }
       >>
       \new Staff = "feet" {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \staffSettings
         \key h \minor
         \clef bass
@@ -129,16 +128,19 @@ staffSettings = {
     \layout{
       indent = #0
     }
+
     \midi {
-      \tempo 8=78
+      \tempo 8 = 78
     }
+
+
   }
 
   % third movement: un pocc'allegro
   \score {
     <<
       \new GrandStaff <<
-        #(set-accidental-style 'piano)
+        \accidentalStyle piano
         \new Staff = "right" {
           \staffSettings
           \key e \minor
@@ -155,7 +157,7 @@ staffSettings = {
         }
       >>
       \new Staff = "feet" {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \staffSettings
         \key e \minor
         \clef bass
@@ -171,8 +173,11 @@ staffSettings = {
     \layout{
       indent = #0
     }
+
     \midi {
-      \tempo 8=118
+      \tempo 8 = 118
     }
+
+
   }
 }

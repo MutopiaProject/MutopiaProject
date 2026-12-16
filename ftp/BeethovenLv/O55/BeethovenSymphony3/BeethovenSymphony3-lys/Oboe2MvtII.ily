@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -9,7 +9,7 @@ oboeTwoMvtII = \relative c''
   R2*11 |
   << {s8\< s\> s\!} {c4( b8)} >> r8 |
   b4 r |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   d4\< r |
   \dimTextDecresc
@@ -57,7 +57,7 @@ oboeTwoMvtII = \relative c''
   b r r4 |
   R2*9 |
   c8\f
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c4(\semprePiuF e8) |
   f4. d16.( b32) |
   e,4.\ff e'8-.\sf |

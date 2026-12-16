@@ -1,5 +1,5 @@
-\version "2.4.0"
-\encoding "latin1"
+\version "2.26.0"
+
 
 \include "defs.ly"
 
@@ -15,7 +15,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.instrumentName = \markup { "Cello" }
       \set Staff.midiInstrument = #"cello"
 
       \celloPartI
@@ -32,7 +32,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.instrumentName = \markup { "Cello" }
       \set Staff.midiInstrument = #"cello"
 
       \celloPartII
@@ -49,7 +49,7 @@
   \score {
     \new Staff {
       \set Score.skipBars = ##t
-      \set Staff.instrument = \markup { "Cello" }
+      \set Staff.instrumentName = \markup { "Cello" }
       \set Staff.midiInstrument = #"cello"
 
       \celloPartIII

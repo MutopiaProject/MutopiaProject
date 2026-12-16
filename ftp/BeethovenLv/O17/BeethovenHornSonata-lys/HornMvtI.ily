@@ -69,8 +69,8 @@ hornMvtI = \relative c''
   e4( d) r8 d-. e-. fis-. |
   g4( d) r2 |
   R1 |
-  r2 \times 2/3 {r8 d( cis)} \times 2/3 {d-. d-. d-.} |
-  e4( d) \times 2/3 {r8 d( cis)} \times 2/3 {d-. e-. fis-.} |
+  r2 \tuplet 3/2 {r8 d( cis)} \tuplet 3/2 {d-. d-. d-.} |
+  e4( d) \tuplet 3/2 {r8 d( cis)} \tuplet 3/2 {d-. e-. fis-.} |
   g4( d) r2 |
   R1 |
   g,8\f d'4 d8 d2~\sf |
@@ -120,7 +120,7 @@ hornMvtI = \relative c''
   g,8 g' g, g' g, g' g, g' |
   %NOTE: On the second triplet g there was a \ff, but it seems silly to have. A
   %crescendo seem appropriate.
-  \times 2/3 {g,8 g'\< g} \times 2/3 {g g g} \times 2/3 {g g g} \times 2/3 {g a b} |
+  \tuplet 3/2 {g,8 g'\< g} \tuplet 3/2 {g g g} \tuplet 3/2 {g g g} \tuplet 3/2 {g a b} |
   c2\ff g4 e |
   c r r2 |
   R1*3 |
@@ -173,8 +173,8 @@ hornMvtI = \relative c''
   c1\pp\< | g\> | c4\! r r \clef treble g'''8.\p g16 |
   a4( g) r8 g-. a-. b-. |
   d4( c) r2 | R1 |
-  r2 \times 2/3 {r8 g( fis)} \times 2/3 {g-. g-. g-.} |
-  a4( g) \times 2/3 {r8 g( fis)} \times 2/3 {g-. a-. b-.} |
+  r2 \tuplet 3/2 {r8 g( fis)} \tuplet 3/2 {g-. g-. g-.} |
+  a4( g) \tuplet 3/2 {r8 g( fis)} \tuplet 3/2 {g-. a-. b-.} |
   d4( c) r2 |
   R1 |
   c,16\f e g c e c e c g'2\sf |

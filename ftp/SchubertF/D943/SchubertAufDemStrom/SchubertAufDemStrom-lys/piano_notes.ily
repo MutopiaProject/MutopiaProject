@@ -1,307 +1,280 @@
 right = \relative c'
 {
-  #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \key e \major
-  \times 2/3 {gis8 e' b gis' e b b' gis e e' b gis} |
-  \override TupletNumber #'transparent = ##t
-  \override TupletBracket #'transparent = ##t
-  \times 2/3 {b gis e gis e b a' fis b, fis' dis b} |
-  \repeat unfold 2 { \times 2/3 {gis e' b gis' e b} } |
-  \repeat unfold 2 { \times 2/3 {a fis' b, a' fis b,} } |
-  \repeat unfold 2 { \times 2/3 {fis dis' b fis' dis b} } |
-  \repeat unfold 2 { \times 2/3 {gis e' b gis' e b} } |
-  \repeat unfold 4 { \times 2/3 {gis dis' b gis' dis b} } |
-  \repeat unfold 2 { \times 2/3 {fisis dis' ais fisis' dis ais} } |
-  \repeat unfold 2 { \times 2/3 {fis dis' b fis' dis b} } |
+  \tuplet 3/2 {gis8 e' b gis' e b b' gis e e' b gis} |
+  \override TupletNumber.transparent = ##t
+  \override TupletBracket.transparent = ##t
+  \tuplet 3/2 {b gis e gis e b a' fis b, fis' dis b} |
+  \repeat unfold 2 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \repeat unfold 2 { \tuplet 3/2 {a fis' b, a' fis b,} } |
+  \repeat unfold 2 { \tuplet 3/2 {fis dis' b fis' dis b} } |
+  \repeat unfold 2 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \repeat unfold 4 { \tuplet 3/2 {gis dis' b gis' dis b} } |
+  \repeat unfold 2 { \tuplet 3/2 {fisis dis' ais fisis' dis ais} } |
+  \repeat unfold 2 { \tuplet 3/2 {fis dis' b fis' dis b} } |
   \repeat unfold 2
   {
-    \times 2/3 {gis b e d e d cis a' e cis e a,} |
-    \times 2/3 {gis e' b gis' e b gis e' b cis fis e} |
-    \times 2/3 {b e b gis' e b a dis a fis' dis a} |
+    \tuplet 3/2 {gis b e d e d cis a' e cis e a,} |
+    \tuplet 3/2 {gis e' b gis' e b gis e' b cis fis e} |
+    \tuplet 3/2 {b e b gis' e b a dis a fis' dis a} |
   }
-  \times 2/3 {gis e' b gis' e b e gis b gis e b} |
-  \times 2/3 {gis e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 { \times 2/3 {gis e' b gis' e b} } |
-  \times 2/3 {a e' cis a' e cis gis e' b gis' e b} |
+  \tuplet 3/2 {gis e' b gis' e b e gis b gis e b} |
+  \tuplet 3/2 {gis e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \tuplet 3/2 {a e' cis a' e cis gis e' b gis' e b} |
   <<
     {a'2( gis4) r}
     \\
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 a, b fis' b, a r gis b e gis b,}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 a, b fis' b, a r gis b e gis b,}
     }
   >> |
-  \times 2/3 {gis8 e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 { \times 2/3 {gis e' b gis' e b} } |
-  \times 2/3 {fis e' cis fis e cis fis, dis' b fis' dis b} |
+  \tuplet 3/2 {gis8 e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \tuplet 3/2 {fis e' cis fis e cis fis, dis' b fis' dis b} |
   <<
     {\voiceOne e2(}
     \new Voice
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \voiceTwo \times 2/3 {r8 fis, ais cis ais fis}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \voiceTwo \tuplet 3/2 {r8 fis, ais cis ais fis}
     }
-  >> \oneVoice \times 2/3 {dis') fis, b dis b fis'} |
+  >> \oneVoice \tuplet 3/2 {dis') fis, b dis b fis'} |
   \repeat unfold 2
   {
-    \times 2/3 {b,8 b'[ b,]} \repeat unfold 7 {\times 2/3 {r b' b,}} |
-    \times 2/3 {r g'( a b b, b' b, b' b, b' b, b')} |
+    \tuplet 3/2 {b,8 b'[ b,]} \repeat unfold 7 {\tuplet 3/2 {r b' b,}} |
+    \tuplet 3/2 {r g'( a b b, b' b, b' b, b' b, b')} |
   }
-  \repeat unfold 4 { \times 2/3 {r8 <d, g b> b} } |
-  <b g' b>8 <a fis' a> <b g' b> <c a' c> \times 2/3 {<d b' d>8 g d r <g dis'> dis} |
-  \times 2/3 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
-  \repeat unfold 4 { \times 2/3 {r <fis a b> b,} } |
-  \times 2/3 {r <e gis> b r <e gis> b r <e a> cis r <fis a> cis} |
-  \times 2/3 {r <fis a> b, r <e gis> b r <e gis> b r <dis fis> b} |
+  \repeat unfold 4 { \tuplet 3/2 {r8 <d, g b> b} } |
+  <b g' b>8 <a fis' a> <b g' b> <c a' c> \tuplet 3/2 {<d b' d>8 g d r <g dis'> dis} |
+  \tuplet 3/2 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
+  \repeat unfold 4 { \tuplet 3/2 {r <fis a b> b,} } |
+  \tuplet 3/2 {r <e gis> b r <e gis> b r <e a> cis r <fis a> cis} |
+  \tuplet 3/2 {r <fis a> b, r <e gis> b r <e gis> b r <dis fis> b} |
   r2 r4 b'4( |
   <gis gis'>2.)( <fis fis'>8 <e e'> |
   <fis fis'>2.) r4 |
-  \repeat unfold 2 { \times 2/3 {fis,8 dis' b fis' dis b} } |
-  \repeat unfold 2 { \times 2/3 {gis e' b gis' e b} } |
-  \repeat unfold 4 { \times 2/3 {gis dis' b gis' dis b} } |
-  \repeat unfold 2 { \times 2/3 {fisis dis' ais fisis' dis ais} } |
-  \repeat unfold 2 { \times 2/3 {fis dis' b fis' dis b} } |
-  \times 2/3 {e, cis' gis e' cis gis fis cis' a fis' cis a} |
-  \times 2/3 {gis e' cis gis' e cis gis fis' bis, gis' fis b,} |
-  \times 2/3 {cis \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
-  \times 2/3 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
-  \times 2/3 {r \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {r \repeat unfold 11 <fis cis' dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {<gis cis e> cis,( e gis e cis) r cis( fis a fis cis)} |
-  \times 2/3 {r b e gis e b r b dis fis dis b} |
-  \times 2/3 {r gis dis' \repeat unfold 3 {fis dis gis,}} |
-  \times 2/3 {r gis cis eis cis gis r ais dis fis dis ais} |
-  \times 2/3 {r gis cis eis cis gis r fis bis dis bis fis} |
-  \times 2/3 {r eis gis cis gis eis eis' cis gis gis' eis cis} |
+  \repeat unfold 2 { \tuplet 3/2 {fis,8 dis' b fis' dis b} } |
+  \repeat unfold 2 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \repeat unfold 4 { \tuplet 3/2 {gis dis' b gis' dis b} } |
+  \repeat unfold 2 { \tuplet 3/2 {fisis dis' ais fisis' dis ais} } |
+  \repeat unfold 2 { \tuplet 3/2 {fis dis' b fis' dis b} } |
+  \tuplet 3/2 {e, cis' gis e' cis gis fis cis' a fis' cis a} |
+  \tuplet 3/2 {gis e' cis gis' e cis gis fis' bis, gis' fis b,} |
+  \tuplet 3/2 {cis \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <fis cis' dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {<gis cis e> cis,( e gis e cis) r cis( fis a fis cis)} |
+  \tuplet 3/2 {r b e gis e b r b dis fis dis b} |
+  \tuplet 3/2 {r gis dis' \repeat unfold 3 {fis dis gis,}} |
+  \tuplet 3/2 {r gis cis eis cis gis r ais dis fis dis ais} |
+  \tuplet 3/2 {r gis cis eis cis gis r fis bis dis bis fis} |
+  \tuplet 3/2 {r eis gis cis gis eis eis' cis gis gis' eis cis} |
   \repeat unfold 2
   {
-    \times 2/3 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+    \tuplet 3/2 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
   }
-  \times 2/3 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
-  \times 2/3 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
-  \times 2/3 {r \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {r \repeat unfold 11 <fis cis' dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {<gis cis e> e( cis cis' gis e) r cis( fis a fis cis)} |
-  \times 2/3 {r b e gis e b r a dis fis dis a} |
-  \times 2/3 {r gis dis' \repeat unfold 3 {fis dis gis,}} |
-  \times 2/3 {\repeat unfold 2 {r gis cis eis cis gis}} |
-  \times 2/3 {r gis cis eis cis gis r fis bis dis bis fis} |
+  \tuplet 3/2 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <fis cis' dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {<gis cis e> e( cis cis' gis e) r cis( fis a fis cis)} |
+  \tuplet 3/2 {r b e gis e b r a dis fis dis a} |
+  \tuplet 3/2 {r gis dis' \repeat unfold 3 {fis dis gis,}} |
+  \tuplet 3/2 {\repeat unfold 2 {r gis cis eis cis gis}} |
+  \tuplet 3/2 {r gis cis eis cis gis r fis bis dis bis fis} |
   r2 r4 gis'4 |
   <cis, cis'>2.( <dis dis'>8 <e e'> |
   <dis dis'>2.) r4 |
   \clef bass
-  \times 2/3 {fis,8 bis gis dis' bis gis fis bis gis dis' bis gis} |
-  \times 2/3 {e cis' gis e' cis gis e cis' gis e' cis gis} |
-  \times 2/3 {e d' b e d b \clef treble cis a' e cis e a,} |
-  \times 2/3 {gis e' b gis' e b gis e' b cis fis e} |
-  \times 2/3 {b e b gis' e b a dis a fis' dis a} |
-  \times 2/3 {gis b e d e d cis a' e cis e a,} |
-  \times 2/3 {gis e' b gis' e b gis e' b cis fis e} |
-  \times 2/3 {b e b gis' e b a dis a fis' dis a} |
-  \times 2/3 {gis e' b gis' e b e gis b gis e b} |
-  \times 2/3 {gis e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 { \times 2/3 {gis e' b gis' e b} } |
-  \times 2/3 {a e' cis a' e cis gis e' b gis' e b} |
+  \tuplet 3/2 {fis,8 bis gis dis' bis gis fis bis gis dis' bis gis} |
+  \tuplet 3/2 {e cis' gis e' cis gis e cis' gis e' cis gis} |
+  \tuplet 3/2 {e d' b e d b \clef treble cis a' e cis e a,} |
+  \tuplet 3/2 {gis e' b gis' e b gis e' b cis fis e} |
+  \tuplet 3/2 {b e b gis' e b a dis a fis' dis a} |
+  \tuplet 3/2 {gis b e d e d cis a' e cis e a,} |
+  \tuplet 3/2 {gis e' b gis' e b gis e' b cis fis e} |
+  \tuplet 3/2 {b e b gis' e b a dis a fis' dis a} |
+  \tuplet 3/2 {gis e' b gis' e b e gis b gis e b} |
+  \tuplet 3/2 {gis e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \tuplet 3/2 {a e' cis a' e cis gis e' b gis' e b} |
   <<
     {\voiceOne a'2(}
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 a, b fis' b, a}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 a, b fis' b, a}
     }
-  >> \oneVoice \times 2/3 {gis') gis, b e b gis} |
-  \times 2/3 {gis e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 { \times 2/3 {gis e' b gis' e b} } |
-  \times 2/3 {fis e' cis fis e cis fis, dis' b fis' dis b} |
+  >> \oneVoice \tuplet 3/2 {gis') gis, b e b gis} |
+  \tuplet 3/2 {gis e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 { \tuplet 3/2 {gis e' b gis' e b} } |
+  \tuplet 3/2 {fis e' cis fis e cis fis, dis' b fis' dis b} |
   \clef bass
   <<
     {\voiceOne e2(}
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 fis, ais cis ais fis}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 fis, ais cis ais fis}
     }
-  >> \oneVoice \times 2/3 {dis') fis, b dis b fis} |
-  \times 2/3 {dis b' fis dis' b fis fis dis' b fis' dis b} |
-  \times 2/3 {ais e' cis fis e cis fis, dis' b fis' dis b} |
+  >> \oneVoice \tuplet 3/2 {dis') fis, b dis b fis} |
+  \tuplet 3/2 {dis b' fis dis' b fis fis dis' b fis' dis b} |
+  \tuplet 3/2 {ais e' cis fis e cis fis, dis' b fis' dis b} |
   <<
     {\voiceOne e2(}
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 fis, ais cis ais fis}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 fis, ais cis ais fis}
     }
-  >> \oneVoice \times 2/3 {dis') fis, b \clef treble dis b fis'} |
+  >> \oneVoice \tuplet 3/2 {dis') fis, b \clef treble dis b fis'} |
   \repeat unfold 2
   {
-    \times 2/3 {b,8 b'[ b,]} \repeat unfold 7 {\times 2/3 {r b' b,}} |
-    \times 2/3 {r g'( a b b, b' b, b' b, b' b, b')} |
+    \tuplet 3/2 {b,8 b'[ b,]} \repeat unfold 7 {\tuplet 3/2 {r b' b,}} |
+    \tuplet 3/2 {r g'( a b b, b' b, b' b, b' b, b')} |
   }
-  \repeat unfold 4 { \times 2/3 {r8 <d, g b> b} } |
-  <b g' b>8 <a fis' a> <b g' b> <c a' c> \times 2/3 {<d b' d>8 g d r <g dis'> dis} |
-  \times 2/3 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
-  \times 2/3 {\repeat unfold 2 {r <g b d> d} \repeat unfold 2 {r <g c e> e}} |
-  \times 2/3 {\repeat unfold 2 {r <g b d> d} \repeat unfold 2 {r <a' c d> d,}} |
-  \times 2/3 {r <g b d> d r <g b> d \repeat unfold 4 {r <d g> b} r <dis a'> b r <e g> b} |
-  \repeat unfold 3 {\times 2/3 {r b fis' a fis b,}} \times 2/3 {r cis fis a fis cis} |
-  \repeat unfold 2 {\times 2/3 {r gis dis' fis dis gis,}} |
-  \times 2/3 {r gis cis e cis gis r a dis fis dis a} |
-  \times 2/3 {r gis cis e cis gis r fis bis dis bis fis} |
-  \times 2/3 {<cis' gis e> \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
-  \times 2/3 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
-  \times 2/3 {r \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {r \repeat unfold 11 <fis cis' dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
-  \times 2/3 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
-  \times 2/3 {\repeat unfold 12 <gis dis' fis>} |
-  \times 2/3 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
-  \times 2/3 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <fis gis cis dis> \repeat unfold 3 <fis gis bis dis>} |
-  \times 2/3 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
-  \times 2/3 {<cis e gis cis> \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
-  \times 2/3 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
-  \times 2/3 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
-  \times 2/3 {r \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {r \repeat unfold 11 <fis cis' dis>} |
-  \times 2/3 {r \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
-  \times 2/3 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
-  \times 2/3 {\repeat unfold 12 <gis dis' fis>} |
-  \times 2/3 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
-  \times 2/3 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <fis gis cis dis> \repeat unfold 3 <fis gis bis dis>} |
-  \times 2/3 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
+  \repeat unfold 4 { \tuplet 3/2 {r8 <d, g b> b} } |
+  <b g' b>8 <a fis' a> <b g' b> <c a' c> \tuplet 3/2 {<d b' d>8 g d r <g dis'> dis} |
+  \tuplet 3/2 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
+  \tuplet 3/2 {\repeat unfold 2 {r <g b d> d} \repeat unfold 2 {r <g c e> e}} |
+  \tuplet 3/2 {\repeat unfold 2 {r <g b d> d} \repeat unfold 2 {r <a' c d> d,}} |
+  \tuplet 3/2 {r <g b d> d r <g b> d \repeat unfold 4 {r <d g> b} r <dis a'> b r <e g> b} |
+  \repeat unfold 3 {\tuplet 3/2 {r b fis' a fis b,}} \tuplet 3/2 {r cis fis a fis cis} |
+  \repeat unfold 2 {\tuplet 3/2 {r gis dis' fis dis gis,}} |
+  \tuplet 3/2 {r gis cis e cis gis r a dis fis dis a} |
+  \tuplet 3/2 {r gis cis e cis gis r fis bis dis bis fis} |
+  \tuplet 3/2 {<cis' gis e> \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <fis cis' dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
+  \tuplet 3/2 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
+  \tuplet 3/2 {\repeat unfold 12 <gis dis' fis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <fis gis cis dis> \repeat unfold 3 <fis gis bis dis>} |
+  \tuplet 3/2 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
+  \tuplet 3/2 {<cis e gis cis> \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+  \tuplet 3/2 {r \repeat unfold 2 <cis e gis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <e gis e'> \repeat unfold 3 <fis a dis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <e gis cis> r \repeat unfold 5 <dis gis bis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <fis cis' dis>} |
+  \tuplet 3/2 {r \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
+  \tuplet 3/2 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
+  \tuplet 3/2 {\repeat unfold 12 <gis dis' fis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
+  \tuplet 3/2 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <fis gis cis dis> \repeat unfold 3 <fis gis bis dis>} |
+  \tuplet 3/2 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
   <<
     {\voiceOne cis'1 | dis}
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 \repeat unfold 11 <e, gis>} |
-      \times 2/3 {r \repeat unfold 5 <dis gis> \repeat unfold 3 <dis a'> \repeat unfold 3 <dis gis>}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 \repeat unfold 11 <e, gis>} |
+      \tuplet 3/2 {r \repeat unfold 5 <dis gis> \repeat unfold 3 <dis a'> \repeat unfold 3 <dis gis>}
     }
   >> \oneVoice |
-  \times 2/3 {r \repeat unfold 5 <gis, bis> \repeat unfold 3 <gis dis'> \repeat unfold 3 <gis bis>} |
-  \times 2/3 {r \repeat unfold 5 <gis cis> \repeat unfold 3 <a cis> \repeat unfold 3 <gis cis>} |
-  \times 2/3 {r \repeat unfold 5 <d' e b'> \repeat unfold 3 <cis e b'> \repeat unfold 3 <cis e a>} |
-  \times 2/3 {r \repeat unfold 8 <b e gis> \repeat unfold 3 <cis e fis>} |
-  \times 2/3 {r \repeat unfold 5 <b e gis> r \repeat unfold 5 <b dis fis>} |
-  \times 2/3 {b' b, e d e d cis a' e cis e a,} |
-  \times 2/3 {gis e' b gis' e b gis e' b cis fis e} |
-  \times 2/3 {b e b gis' e b a dis a fis' dis a} |
-  \times 2/3 {gis e' b gis' e b b' gis e gis e b} |
-  \times 2/3 {gis e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 {\times 2/3 {gis e' b gis' e b}} |
-  \times 2/3 {a e' cis a' e cis gis e' b gis' e b} |
+  \tuplet 3/2 {r \repeat unfold 5 <gis, bis> \repeat unfold 3 <gis dis'> \repeat unfold 3 <gis bis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <gis cis> \repeat unfold 3 <a cis> \repeat unfold 3 <gis cis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <d' e b'> \repeat unfold 3 <cis e b'> \repeat unfold 3 <cis e a>} |
+  \tuplet 3/2 {r \repeat unfold 8 <b e gis> \repeat unfold 3 <cis e fis>} |
+  \tuplet 3/2 {r \repeat unfold 5 <b e gis> r \repeat unfold 5 <b dis fis>} |
+  \tuplet 3/2 {b' b, e d e d cis a' e cis e a,} |
+  \tuplet 3/2 {gis e' b gis' e b gis e' b cis fis e} |
+  \tuplet 3/2 {b e b gis' e b a dis a fis' dis a} |
+  \tuplet 3/2 {gis e' b gis' e b b' gis e gis e b} |
+  \tuplet 3/2 {gis e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 {\tuplet 3/2 {gis e' b gis' e b}} |
+  \tuplet 3/2 {a e' cis a' e cis gis e' b gis' e b} |
   <<
     {\voiceOne a'2(}
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \times 2/3 {r8 a, b fis' b, a}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \tuplet 3/2 {r8 a, b fis' b, a}
     }
-  >> \oneVoice \times 2/3 {gis') gis, b e gis b,} |
-  \times 2/3 {gis e' b gis' e b a dis b fis' dis b} |
-  \repeat unfold 4 {\times 2/3 {gis e' b gis' e b}} |
-  \times 2/3 {fis e' cis fis e cis fis, dis' b fis' dis b} |
+  >> \oneVoice \tuplet 3/2 {gis') gis, b e gis b,} |
+  \tuplet 3/2 {gis e' b gis' e b a dis b fis' dis b} |
+  \repeat unfold 4 {\tuplet 3/2 {gis e' b gis' e b}} |
+  \tuplet 3/2 {fis e' cis fis e cis fis, dis' b fis' dis b} |
   <<
     {\voiceOne e2(}
     \new Voice
     {
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      \voiceTwo \times 2/3 {r8 fis, ais cis ais fis}
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      \voiceTwo \tuplet 3/2 {r8 fis, ais cis ais fis}
     }
-  >> \oneVoice \times 2/3 {dis') fis, b dis b fis'} |
+  >> \oneVoice \tuplet 3/2 {dis') fis, b dis b fis'} |
   \repeat unfold 2
   {
-    \times 2/3 {b,8 b'[ b,]} \repeat unfold 7 {\times 2/3 {r b' b,}} |
-    \times 2/3 {r gis'( a b b, b' b, b' b, b' b, b')} |
+    \tuplet 3/2 {b,8 b'[ b,]} \repeat unfold 7 {\tuplet 3/2 {r b' b,}} |
+    \tuplet 3/2 {r gis'( a b b, b' b, b' b, b' b, b')} |
   }
-  \repeat unfold 4 {\times 2/3 {r <d, g b> b}} |
-  <b g' b>8 <a fis' a> <b gis' b> <c a' c> \times 2/3 {<d b' d>8 g d r <g dis'> dis} |
-  \times 2/3 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
-  \times 2/3 {\repeat unfold 3 {r <fis a b> b,} r <fis' a> b,} |
-  \times 2/3 {r <e gis> b r <e gis> b r <e a> cis r <fis a> cis} |
-  \times 2/3 {r <fis a> b, r <e gis> b r <e gis> b r <dis fis> b} |
-  \times 2/3 {r gis b e gis a b gis e b' gis e} |
-  \times 2/3 {e' cis e, dis' b e, cis' a e b' gis e} |
-  \times 2/3 {b'( gis b, a' fis b, a' fis b, b' gis cis)} |
-  \times 2/3 {b gis b, a' fis b, gis' e b fis' dis b} |
-  \times 2/3 {fis' dis b gis' e b} r2 |
+  \repeat unfold 4 {\tuplet 3/2 {r <d, g b> b}} |
+  <b g' b>8 <a fis' a> <b gis' b> <c a' c> \tuplet 3/2 {<d b' d>8 g d r <g dis'> dis} |
+  \tuplet 3/2 {r <g e'> e r <a e'> e r <a c d> d, r <a' c d> d,} |
+  \tuplet 3/2 {\repeat unfold 3 {r <fis a b> b,} r <fis' a> b,} |
+  \tuplet 3/2 {r <e gis> b r <e gis> b r <e a> cis r <fis a> cis} |
+  \tuplet 3/2 {r <fis a> b, r <e gis> b r <e gis> b r <dis fis> b} |
+  \tuplet 3/2 {r gis b e gis a b gis e b' gis e} |
+  \tuplet 3/2 {e' cis e, dis' b e, cis' a e b' gis e} |
+  \tuplet 3/2 {b'( gis b, a' fis b, a' fis b, b' gis cis)} |
+  \tuplet 3/2 {b gis b, a' fis b, gis' e b fis' dis b} |
+  \tuplet 3/2 {fis' dis b gis' e b} r2 |
   e'2.( fis8 gis) |
   b,2. b4 |
   b2.( cis8 dis) |
-  dis4( e) \times 2/3 {b8 gis e b' gis e} |
-  \times 2/3 {e' cis e, dis' b e, cis' a e b' gis e} |
-  \times 2/3 {b' gis b, a' fis b, a' fis b, b' b, cis'} |
-  \times 2/3 {b gis b, a' fis b, gis' e b fis' dis b} |
-  \times 2/3 {fis' dis b gis' e b cis e a cis e a,} |
-  \times 2/3 {gis b e gis b e, dis fis gis a fis dis} |
-  \times 2/3 {fis a, fis e' gis, e cis e a cis e a,} |
-  \times 2/3 {gis b e gis b e, dis fis gis a fis dis} |
-  \times 2/3 {fis a, fis e' gis, e e a cis e a cis} |
-  <b, e gis b>2 \times 2/3 {r8 e, gis b e gis} |
-  \times 2/3 {b gis b, a' fis b, gis' e b fis' dis b} |
-  \times 2/3 {e b gis b e gis b b, b' b, b' b,} |
-  \times 2/3 {b'( ais a gis e cis b cis b cis b cis)} |
-  \times 2/3 {b( cis dis e gis gis)} <a, dis a'>4-.( <a dis a'>-.) |
+  dis4( e) \tuplet 3/2 {b8 gis e b' gis e} |
+  \tuplet 3/2 {e' cis e, dis' b e, cis' a e b' gis e} |
+  \tuplet 3/2 {b' gis b, a' fis b, a' fis b, b' b, cis'} |
+  \tuplet 3/2 {b gis b, a' fis b, gis' e b fis' dis b} |
+  \tuplet 3/2 {fis' dis b gis' e b cis e a cis e a,} |
+  \tuplet 3/2 {gis b e gis b e, dis fis gis a fis dis} |
+  \tuplet 3/2 {fis a, fis e' gis, e cis e a cis e a,} |
+  \tuplet 3/2 {gis b e gis b e, dis fis gis a fis dis} |
+  \tuplet 3/2 {fis a, fis e' gis, e e a cis e a cis} |
+  <b, e gis b>2 \tuplet 3/2 {r8 e, gis b e gis} |
+  \tuplet 3/2 {b gis b, a' fis b, gis' e b fis' dis b} |
+  \tuplet 3/2 {e b gis b e gis b b, b' b, b' b,} |
+  \tuplet 3/2 {b'( ais a gis e cis b cis b cis b cis)} |
+  \tuplet 3/2 {b( cis dis e gis gis)} <a, dis a'>4-.( <a dis a'>-.) |
   <a dis a'>1~ |
   <a dis a'>4 <a dis a'>-.(  <a dis a'>-.  <a dis a'>-.) |
   <a dis a'>1( |
@@ -312,12 +285,9 @@ right = \relative c'
 
 left = \relative c
 {
-  #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-  \override TupletNumber #'transparent = ##t
-  \override TupletBracket #'transparent = ##t
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \override TupletNumber.transparent = ##t
+  \override TupletBracket.transparent = ##t
+  \tupletSpan 4
   \clef bass
   \key e \major
   <e e,>2. <gis~ e'>4 |
@@ -357,11 +327,11 @@ left = \relative c
   \repeat unfold 4 <b b,>4 |
   \repeat unfold 4
   {
-    \times 2/3 {e8 gis b e b gis}
+    \tuplet 3/2 {e8 gis b e b gis}
   } |
   \repeat unfold 2
   {
-    \times 2/3 {dis8 a' b fis' b, a}
+    \tuplet 3/2 {dis8 a' b fis' b, a}
   } |
   <b, b,>1 |
   e2~ e8( b gis e) |
@@ -373,17 +343,17 @@ left = \relative c
   <gis gis,>1 |
   \repeat unfold 2
   {
-    \times 2/3 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+    \tuplet 3/2 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
   }
-  \times 2/3 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
+  \tuplet 3/2 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
   \repeat unfold 2
   {
-    \times 2/3 {gis, \repeat unfold 5 gis'}
+    \tuplet 3/2 {gis, \repeat unfold 5 gis'}
   } |
-  \times 2/3 {<fis fis,> \repeat unfold 11 <fis a cis dis>} |
-  \times 2/3 {<gis gis,> \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {a, \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {gis, \repeat unfold 11 <gis' dis' fis>} |
+  \tuplet 3/2 {<fis fis,> \repeat unfold 11 <fis a cis dis>} |
+  \tuplet 3/2 {<gis gis,> \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {a, \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {gis, \repeat unfold 11 <gis' dis' fis>} |
   cis,4 r a r |
   b r b r |
   bis1 |
@@ -392,17 +362,17 @@ left = \relative c
   <cis cis,>2 r |
   \repeat unfold 2
   {
-    \times 2/3 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+    \tuplet 3/2 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
   }
-  \times 2/3 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
+  \tuplet 3/2 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
   \repeat unfold 2
   {
-    \times 2/3 {gis, \repeat unfold 5 gis'}
+    \tuplet 3/2 {gis, \repeat unfold 5 gis'}
   } |
-  \times 2/3 {<fis fis,> \repeat unfold 11 <fis a cis dis>} |
-  \times 2/3 {<gis gis,> \repeat unfold 11 <gis bis dis>} |
-  \times 2/3 {a, \repeat unfold 11 <a' cis dis>} |
-  \times 2/3 {gis, \repeat unfold 11 <gis' dis' fis>} |
+  \tuplet 3/2 {<fis fis,> \repeat unfold 11 <fis a cis dis>} |
+  \tuplet 3/2 {<gis gis,> \repeat unfold 11 <gis bis dis>} |
+  \tuplet 3/2 {a, \repeat unfold 11 <a' cis dis>} |
+  \tuplet 3/2 {gis, \repeat unfold 11 <gis' dis' fis>} |
   cis,4 r a r |
   b r b r |
   bis1 |
@@ -412,20 +382,17 @@ left = \relative c
   {
     <<
       {
-        #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-        #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-        #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-        \set tupletSpannerDuration = #(ly:make-moment 1 4)
-        \override TupletNumber #'transparent = ##t
-        \override TupletBracket #'transparent = ##t
-        \times 2/3 {r8 eis' gis cis gis eis}
+        \tupletSpan 4
+        \override TupletNumber.transparent = ##t
+        \override TupletBracket.transparent = ##t
+        \tuplet 3/2 {r8 eis' gis cis gis eis}
       }
       \\
       {cis2}
     >>
   }
-  \repeat unfold 2 {\times 2/3 {cis8 e gis cis gis e}} |
-  \repeat unfold 2 {\times 2/3 {bis fis' gis dis' gis, fis}} |
+  \repeat unfold 2 {\tuplet 3/2 {cis8 e gis cis gis e}} |
+  \repeat unfold 2 {\tuplet 3/2 {bis fis' gis dis' gis, fis}} |
   <gis, gis,>1 |
   <cis cis,>1 |
   gis2( a |
@@ -462,28 +429,28 @@ left = \relative c
   {
     \repeat unfold 2
     {
-      \times 2/3 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
+      \tuplet 3/2 {<cis cis,>8 \repeat unfold 8 <cis e gis> \repeat unfold 3 <cis fis a>} |
     }
-    \times 2/3 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
+    \tuplet 3/2 {<cis cis,> \repeat unfold 8 <cis e gis> \repeat unfold 3 <fis a>} |
     \repeat unfold 2
     {
-      \times 2/3 {gis, \repeat unfold 5 gis'}
+      \tuplet 3/2 {gis, \repeat unfold 5 gis'}
     } |
-    \times 2/3 {fis, \repeat unfold 11 <fis' a cis dis>} |
-    \times 2/3 {gis, \repeat unfold 11 <gis' bis dis>} |
-    \times 2/3 {a, \repeat unfold 11 <a' cis dis>} |
-    \times 2/3 {gis, \repeat unfold 11 <gis' dis' fis>} |
-    \times 2/3 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
-    \times 2/3 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
-    \times 2/3 {\repeat unfold 12 <gis dis' fis>} |
-    \times 2/3 {\repeat unfold 3 <cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
-    \times 2/3 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <gis cis dis> \repeat unfold 3 <gis bis dis>} |
-    \times 2/3 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
+    \tuplet 3/2 {fis, \repeat unfold 11 <fis' a cis dis>} |
+    \tuplet 3/2 {gis, \repeat unfold 11 <gis' bis dis>} |
+    \tuplet 3/2 {a, \repeat unfold 11 <a' cis dis>} |
+    \tuplet 3/2 {gis, \repeat unfold 11 <gis' dis' fis>} |
+    \tuplet 3/2 {\repeat unfold 3 <gis b e> \repeat unfold 3 <gis bis e> \repeat unfold 3 <gis cis e> \repeat unfold 3 <a c fis>} |
+    \tuplet 3/2 {\repeat unfold 6 <gis b e> \repeat unfold 6 <fis b dis>} |
+    \tuplet 3/2 {\repeat unfold 12 <gis dis' fis>} |
+    \tuplet 3/2 {\repeat unfold 3 <cis eis> \repeat unfold 3 <b cis gis'> \repeat unfold 3 <ais cis gis'> \repeat unfold 3 <a cis fis>} |
+    \tuplet 3/2 {\repeat unfold 3 <gis cis eis> \repeat unfold 3 <gis cis e> \repeat unfold 3 <gis cis dis> \repeat unfold 3 <gis bis dis>} |
+    \tuplet 3/2 {\repeat unfold 3 <e gis cis> \repeat unfold 3 <fis a cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <dis fis gis bis>} |
   }
-  \times 2/3 {<cis cis,> \repeat unfold 5 <cis e gis cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <cis e gis cis>} |
-  \times 2/3 {<gis gis,> \repeat unfold 5 <gis' bis> \repeat unfold 3 <a bis> \repeat unfold 3 <gis bis>} |
-  \times 2/3 {gis,, \repeat unfold 5 <gis' bis dis> \repeat unfold 3 <gis dis' fis> \repeat unfold 3 <gis bis fis'>} |
-  \times 2/3 {cis, \repeat unfold 5 <cis' e> \repeat unfold 3 <a cis e> \repeat unfold 3 <gis cis e>} |
+  \tuplet 3/2 {<cis cis,> \repeat unfold 5 <cis e gis cis> \repeat unfold 3 <e gis cis> \repeat unfold 3 <cis e gis cis>} |
+  \tuplet 3/2 {<gis gis,> \repeat unfold 5 <gis' bis> \repeat unfold 3 <a bis> \repeat unfold 3 <gis bis>} |
+  \tuplet 3/2 {gis,, \repeat unfold 5 <gis' bis dis> \repeat unfold 3 <gis dis' fis> \repeat unfold 3 <gis bis fis'>} |
+  \tuplet 3/2 {cis, \repeat unfold 5 <cis' e> \repeat unfold 3 <a cis e> \repeat unfold 3 <gis cis e>} |
   gis2 a |
   b2. <ais ais,>4( |
   <b b,>2) b4 a |
@@ -521,11 +488,11 @@ left = \relative c
       b2. b4 |
       e,2
     }
-  >> \times 2/3 {\repeat unfold 2 {e'8 gis b}} |
-  \times 2/3 {e, cis' e e, b' dis e, a cis e, gis b} |
-  \times 2/3 {b, gis' b b, fis' a b, fis' a} <gis b> <a cis> |
-  \times 2/3 {b,8 gis' b b, fis' a b, e gis b, dis fis} |
-  \times 2/3 {e, b' fis' e, b' e} <e gis>4 <e gis> |
+  >> \tuplet 3/2 {\repeat unfold 2 {e'8 gis b}} |
+  \tuplet 3/2 {e, cis' e e, b' dis e, a cis e, gis b} |
+  \tuplet 3/2 {b, gis' b b, fis' a b, fis' a} <gis b> <a cis> |
+  \tuplet 3/2 {b,8 gis' b b, fis' a b, e gis b, dis fis} |
+  \tuplet 3/2 {e, b' fis' e, b' e} <e gis>4 <e gis> |
   <e cis'> <e b'> <e a> <e gis> |
   <<
     {gis4( fis) fis gis8 a}
@@ -537,22 +504,19 @@ left = \relative c
   <b b,> r <bis bis,> r |
   <cis cis,> r <a cis e a> r |
   <b e gis b> r << {gis'( a)} \\ {<fis bis,>2} >> |
-  << {<fis a>4( <e gis>)} \\ {cis2} >> \times 2/3 {\repeat unfold 6 <a cis e a>8} |
-  \times 2/3 {<b e gis b>8 b e gis b gis} b8 r r4 |
+  << {<fis a>4( <e gis>)} \\ {cis2} >> \tuplet 3/2 {\repeat unfold 6 <a cis e a>8} |
+  \tuplet 3/2 {<b e gis b>8 b e gis b gis} b8 r r4 |
   <b, gis' b>4 <b fis' a> <b e gis> <b dis fis> |
   <e, gis e'>2 <e b'>4 <e b'> |
   << {b'4( e)} \\ {e,2} >> <e b'>4 <e b'> |
   <<
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
-      \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      \override TupletNumber #'transparent = ##t
-      \override TupletBracket #'transparent = ##t
-      b'4( gis) \times 2/3 {b8( c b c b c)} |
+      \tupletSpan 4
+      \override TupletNumber.transparent = ##t
+      \override TupletBracket.transparent = ##t
+      b'4( gis) \tuplet 3/2 {b8( c b c b c)} |
       b1~ |
-      b4 b \times 2/3 {b8( cis b cis b cis)} |
+      b4 b \tuplet 3/2 {b8( cis b cis b cis)} |
     }
     \\
     {
@@ -654,7 +618,7 @@ dynamics =
   s1\fp |
   s4 s s\> s\! |
   s\> s\! s2 |
-  s2 \setTextCresc s\< |
+  s2 \crescTextCresc s\< |
   s1 |
   s2\f s-\markup{\italic cresc.} |
   s2\ff\> s\! |
@@ -708,7 +672,7 @@ dynamics =
   s1\fp |
   s2 s4\> s\! |
   s2\> s\! |
-  s2 \setTextCresc s\< |
+  s2 \crescTextCresc s\< |
   s1*2 |
   s2\f\> s\p |
   s s\< |

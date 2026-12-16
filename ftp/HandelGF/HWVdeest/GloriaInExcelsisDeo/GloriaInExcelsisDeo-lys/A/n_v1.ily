@@ -14,7 +14,7 @@
   r8 d, c16 d c es d es d es c d c es  | % 13
   d c b a g c b c a8 f r4  | % 14
   r2 r8 f8 f'4~  | % 15
-  f8 g -| e8.[ f16] f4 r  | % 16
+  f8 g -! e8.[ f16] f4 r  | % 16
   b,8 d16 es f8 g16 a b8 b, r4  | % 17
   c,8 es16 f g8 a16 b c8 c, r4  | % 18
   r2 f'8 \p g16 f es g f es  | % 19

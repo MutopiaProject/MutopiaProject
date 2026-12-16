@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,7 +13,7 @@ fluteOneMvtI = \relative c'''
   {
     R2.*8 |
     r4 r bes~\p |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes(\< c d) |
     ees2(\p g4 |
@@ -48,7 +48,7 @@ fluteOneMvtI = \relative c'''
     f4) r r |
     R2. |
     r4
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     ees4.(\pDolce c8 |
     a4) r r |
     R2.*2 |
@@ -147,11 +147,11 @@ fluteOneMvtI = \relative c'''
   }
   R2.*14 |
   r4
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   f'4.(\pDolce d8 | b4) d4.( f,8 | e4) r r |
   R2. |
   r4
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   e'4.(\pDolce c8 | g4) c4.( e,8 | f4) r r |
   r4 g4.\sf c8-. | b-. c-. d-. e-. f4-. |
   r4 d4.( f,8) | ees4\pp r r |
@@ -257,7 +257,7 @@ fluteOneMvtI = \relative c'''
   ees2(\f g4 | ees2 bes4) |
   ees4 ees ees | ees2 e4\sf |
   f f f | f2 fis4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g2.\piuF | aes |
   aes~ | aes4 aes aes |
   g2\ff g4\sf |

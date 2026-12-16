@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -55,7 +55,7 @@ oboeTwoMvtIV = \relative c''
   }
   r8 |
   R2*4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   g'4-.(\< aes-.) |
   g4.\sf c,8~ |
@@ -125,12 +125,12 @@ oboeTwoMvtIV = \relative c''
   g e d d |
   d d cis r |
   R2*8 |
-  r4 \times 2/3 {cis8\sf cis cis} |
-  r4 \times 2/3 {e8\sf e e} |
-  r4 \times 2/3 {cis8\sf cis cis} |
-  r4 \times 2/3 {cis8 cis cis} |
-  r4 \times 2/3 {d8 d d} |
-  r4 \times 2/3 {d8 d d} |
+  r4 \tuplet 3/2 {cis8\sf cis cis} |
+  r4 \tuplet 3/2 {e8\sf e e} |
+  r4 \tuplet 3/2 {cis8\sf cis cis} |
+  r4 \tuplet 3/2 {cis8 cis cis} |
+  r4 \tuplet 3/2 {d8 d d} |
+  r4 \tuplet 3/2 {d8 d d} |
   d8 r cis r |
   d r r4 |
   d2\ff |
@@ -227,7 +227,7 @@ oboeTwoMvtIV = \relative c''
   ees2 |
   ees'4-.\f ees-. |
   ees2 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   fis4-.\semprePiuF fis-. |
   fis2 |
   d\ff |
@@ -259,7 +259,7 @@ oboeTwoMvtIV = \relative c''
   g-. ees-. g-. ees-. g ees bes'\sf g |
   bes g ees\sf bes ees bes g'\sf ees |
   g ees g\sf ees g ees g\sf ees |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees2\semprePiuF |
   ees |
   ees |

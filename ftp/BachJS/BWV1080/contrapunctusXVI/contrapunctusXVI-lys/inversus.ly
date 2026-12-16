@@ -1,4 +1,4 @@
-\version "2.8.0"
+\version "2.26.0"
 
 \include "contrapunctusXVI.ly"
 
@@ -8,5 +8,10 @@
   <<
     \keepWithTag #'inversus \music
   >>
-  \midi{\tempo 4=110}
+
+  \midi {
+    \tempo 4 = 110
+  }
+
+
 }

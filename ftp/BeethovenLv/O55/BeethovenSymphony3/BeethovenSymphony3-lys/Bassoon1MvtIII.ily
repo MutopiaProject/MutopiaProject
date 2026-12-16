@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -21,7 +21,7 @@ bassoonOneMvtIII = \relative c'
     d4 r r |
     R2.*2 |
     d2.-> |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4-.\semprePP d,-. c'-. |
     bes-. g-. ees-. |
     d-. c'-. a-. |
@@ -33,7 +33,7 @@ bassoonOneMvtIII = \relative c'
     c-. bes-. d-. |
     ees r r |
     R2.*8 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes4-.\< c-. d-. |
     ees\ff ees ees |
@@ -138,7 +138,7 @@ bassoonOneMvtIII = \relative c'
     c2 c4 |
     c( aes g |
     f-.) r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d'\pDolce |
     f(^\mSempreLegato d c |
     bes d c |
@@ -171,7 +171,7 @@ bassoonOneMvtIII = \relative c'
   d4 r r |
   R2.*2 |
   d2.-> |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4-.\semprePP d,-. c'-. |
   bes-. g-. ees-. |
   d-. c'-. a-. |
@@ -278,5 +278,5 @@ bassoonOneMvtIII = \relative c'
   ees\ff r r |
   bes\ff r r |
   ees,\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

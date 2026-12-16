@@ -1,7 +1,7 @@
 %lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
-\version "2.12.2"
+\version "2.26.0"
 
 \header {
   filename      =       "a4-chp-op-35-4-scholz-fi.ly"
@@ -25,7 +25,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   lastupdated = "2009-11-04"
 
   footer = "Mutopia-2009/11/30-1727"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -56,22 +56,19 @@ global = {
                                              ,(make-accidental-rule 'any-octave 1)
                                              ,(make-accidental-rule 'same-octave 1))
   \set Staff.extraNatural = ##f
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-  \override Score.TupletBracket #'bracket-visibility = ##f
-  \override Score.TupletNumber #'transparent = ##t
+  \override Score.TupletBracket.bracket-visibility = ##f
+  \override Score.TupletNumber.transparent = ##t
   \key b \minor \time 2/2 s1* 77 \bar "|."
 }
 
 rechts = {
-  \override Score.VerticalAxisGroup #'remove-first = ##t
-  \once\override Score.RehearsalMark #'extra-offset = #'(0 . 2)
-  \override Score.RehearsalMark #'self-alignment-X = #'-1
+  \override Score.VerticalAxisGroup.remove-first = ##t
+  \once\override Score.RehearsalMark.extra-offset = #'(0 . 2)
+  \override Score.RehearsalMark.self-alignment-X = #'-1
   \mark \markup { \bold \large { \column { Finale. Presto. } } }
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \clef bass
-  \times 2/3 {
+  \tuplet 3/2 {
     f%Note
     8%Dauer
     ^1%Finger
@@ -1902,7 +1899,7 @@ rechts = {
     % Takt 74
   }
   r2
-  \times 2/3 {
+  \tuplet 3/2 {
     c%Note
     8%Dauer
     %^0%Finger
@@ -1919,7 +1916,7 @@ rechts = {
     % Takt 75
   }
   r2
-  \times 2/3 {
+  \tuplet 3/2 {
     c%Note
     8%Dauer
     %^0%Finger
@@ -1942,7 +1939,7 @@ rechts = {
 }
 
 links = {
-  \times 2/3 {
+  \tuplet 3/2 {
     f%Note
     8%Dauer
     _4%Finger
@@ -3671,7 +3668,7 @@ links = {
     %_0%Finger
     es'%Note
     %_0%Finger
-    \change Staff = up \stemDown \once\override Beam #'positions = #'(3 . 2.5)
+    \change Staff = up \stemDown \once\override Beam.positions = #'(3 . 2.5)
     f'%Note
     %_0%Finger
     \change Staff = down \stemUp
@@ -3697,7 +3694,7 @@ links = {
     %_0%Finger
     es'%Note
     %_0%Finger
-    \change Staff = up \stemDown \once\override Beam #'positions = #'(3 . 2.5)
+    \change Staff = up \stemDown \once\override Beam.positions = #'(3 . 2.5)
     f'%Note
     %_0%Finger
     \change Staff = down \stemUp
@@ -3769,7 +3766,7 @@ links = {
     % Takt 74
   }
   r2
-  \times 2/3 {
+  \tuplet 3/2 {
     c%Note
     8%Dauer
     _4%Finger
@@ -3786,7 +3783,7 @@ links = {
     % Takt 75
   }
   r2
-  \times 2/3 {
+  \tuplet 3/2 {
     c%Note
     8%Dauer
     _4%Finger
@@ -3807,7 +3804,7 @@ links = {
   -.^>
   \sustainOn
   r
-  \once\override Staff.SustainPedal #'extra-offset = #'(3 . 0 )
+  \once\override Staff.SustainPedal.extra-offset = #'(3 . 0 )
   <f' b' des'' f''>
   2
   ^>
@@ -3822,7 +3819,7 @@ Dynamik = {
   s16 \< s8 s2. s16 \!
   s16 \> s8 s2. s16 \!
   s1*61
-  \once\override Staff.DynamicText #'extra-offset = #'(1 . 0 )
+  \once\override Staff.DynamicText.extra-offset = #'(1 . 0 )
   s4
   \ff
 }
@@ -3886,5 +3883,5 @@ zeilen = {
       \transpose c c, { \links }
     >>
   >>
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 112 2) } }
+  \midi { \tempo 2 = 112 }
 }

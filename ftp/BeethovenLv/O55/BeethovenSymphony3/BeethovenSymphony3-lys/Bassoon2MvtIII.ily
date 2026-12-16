@@ -1,4 +1,4 @@
-﻿\version "2.12.2"
+﻿\version "2.26.0"
 
 \include "defs.ily"
 
@@ -11,7 +11,7 @@ bassoonTwoMvtIII = \relative c
   \repeat volta 2
   {
     R2.*28 |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4-.\semprePP a'-. fis-. |
     bes-. g-. ees-. |
     d-. r r |
@@ -21,7 +21,7 @@ bassoonTwoMvtIII = \relative c
     aes-. g-. bes-. |
     bes r r |
     R2.*8 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes,4-.\< c-. d-. |
     ees\ff g bes |
@@ -127,7 +127,7 @@ bassoonTwoMvtIII = \relative c
     { R2.*1 |}
   }
   R2.*61
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4-.\semprePP a'-. fis-. |
   bes-. g-. ees-. |
   d-. r r |

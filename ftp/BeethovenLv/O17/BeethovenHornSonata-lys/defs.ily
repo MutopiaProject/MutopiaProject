@@ -4,10 +4,10 @@ staccato = \markup{staccato}
 calando = \markup{\italic calando}
 cantabile = \markup{\italic cantabile}
 
-tempoMark = #(define-music-function (parser location markp) (string?)
+tempoMark = #(define-music-function (markp) (string?)
                #{
-                 \once \override Score . RehearsalMark #'self-alignment-X = #left
-                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \once \override Score.RehearsalMark.self-alignment-X = #left
+                 \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                  \mark \markup { \bold $markp }
                #})
 
@@ -70,25 +70,16 @@ outlineMvtII =
   \mark \default
   s2*8 |
   s2 \bar "|."
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score.RehearsalMark #'direction = #DOWN
-  \once \override Score.RehearsalMark #'font-size = 1
-  \once \override Score.RehearsalMark #'self-alignment-X = #right
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.font-size = 1
+  \once \override Score.RehearsalMark.self-alignment-X = #right
   \mark \markup{Attaca Subito il Rondo}
 }
 
 outlineMvtIII =
 {
   \time 2/2
-  #(override-auto-beam-setting '(end 1 16 * *) 4 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 8 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 12 16)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 6 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 9 12)
-  #(override-auto-beam-setting '(end 1 24 * *) 6 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 12 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 18 24)
   \tempoMark "Rondo Allegro moderato"
   \partial 2 s2
   s1*16 |

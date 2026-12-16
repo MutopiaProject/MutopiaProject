@@ -1,4 +1,4 @@
-\version "2.6.4"
+\version "2.26.0"
 
 \header {
   mutopiatitle = "Aus tiefer Noth schrei' ich zu dir."
@@ -18,7 +18,7 @@
   opus="BWV 687"
 
   footer = "Mutopia-2006/03/06-694"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -28,9 +28,7 @@
 global = {
   \key h \minor
   \time 2/4
-  #(set-accidental-style 'default)
-  #(revert-auto-beam-setting   '(end * * 2 4) 1 4)
-  #(override-auto-beam-setting '(end 1 16 2 4) 1 4)
+  \accidentalStyle default
 }
 
 halsup = {
@@ -249,11 +247,11 @@ alt = {
       ais2
       %% Takt 70 =============================================
       ais8\rest fis'16 gis ais8 h
-      \once \override NoteColumn #'force-hshift = #1.5
+      \once \override NoteColumn.force-hshift = #1.5
       cis16 d e8~ e16 d cis d
       <<
         \new Voice {
-          \once \override NoteColumn #'force-hshift = #1.5
+          \once \override NoteColumn.force-hshift = #1.5
           \stemDown cis8 h16 ais gis8 ais
           h8 e,8\rest s4
         }
@@ -516,7 +514,7 @@ left = {
 %% for print
 \score {
   \new PianoStaff {
-    \set PianoStaff.instrument = \markup {"Manualiter." \hspace #1.0 }
+    \set PianoStaff.instrumentName = \markup {"Manualiter." \hspace #1.0 }
     <<
       \context Staff = right {
         \context Voice = right \right
@@ -545,7 +543,10 @@ left = {
       >>
     }
   }
-  \midi{
+
+  \midi {
     \tempo 4 = 50
   }
+
+
 }

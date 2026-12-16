@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -18,7 +18,7 @@ violaMvtI = \relative c'
     \tremolos #8 {
       bes2. |
       bes2. |
-      \override DynamicTextSpanner #'dash-period = #-1.0
+      \override DynamicTextSpanner.style = #'none
       \crescTextCresc
       bes2.\< |
       bes2.
@@ -477,7 +477,7 @@ violaMvtI = \relative c'
     <bes g>2 <des g,>4\sf |
     <c aes>2. |
     <c aes>2 <c a>4\sf |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     <des bes>2\piuF <g bes,>4 |
     <des bes>2 <g bes,>4 |
     <ees ces>4 <aes ces,>2 |

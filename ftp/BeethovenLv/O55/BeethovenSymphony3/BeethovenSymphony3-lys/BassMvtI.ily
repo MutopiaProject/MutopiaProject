@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -18,7 +18,7 @@ bassMvtI = \relative c
     f aes c) |
     f, r r |
     R2. |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r4 c(\< ces) |
     bes2.~\fp |
@@ -407,7 +407,7 @@ bassMvtI = \relative c
   } |
   \repeat unfold 2 {\tremolos #8 {ees | ees2} ees8\sf ees |}
   \tremolos #8 {
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     ees2.\piuF |
     \repeat unfold 3 {ees |}
     ees2\ff

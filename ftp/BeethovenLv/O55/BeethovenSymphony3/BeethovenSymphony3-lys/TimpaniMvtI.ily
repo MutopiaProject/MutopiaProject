@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -97,7 +97,7 @@ timpaniMvtI = \relative c
   bes\ff |
   ees4\stopTrillSpan r r |
   R2.*29 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   r4 r bes\< |
   bes bes bes |
@@ -106,7 +106,7 @@ timpaniMvtI = \relative c
   ees r r |
   r ees ees |
   ees r ees\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees\piuF r r |
   ees r r |
   ees r r |
@@ -177,9 +177,9 @@ timpaniMvtI = \relative c
   bes\p r r |
   ees r r |
   R2.*14 |
-  r4 r \times 2/3 {bes8\p bes bes} |
-  bes4\< r \times 2/3 {\repeat tremolo 3 bes8} |
-  \repeat unfold 7 {bes4 r \times 2/3 {\repeat tremolo 3 bes8} |}
+  r4 r \tuplet 3/2 {bes8\p bes bes} |
+  bes4\< r \tuplet 3/2 {\repeat tremolo 3 bes8} |
+  \repeat unfold 7 {bes4 r \tuplet 3/2 {\repeat tremolo 3 bes8} |}
   ees2.~\f\startTrillSpan |
   ees~ |
   ees~ |

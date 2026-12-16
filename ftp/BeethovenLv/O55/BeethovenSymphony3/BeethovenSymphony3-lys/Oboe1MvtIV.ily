@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -58,7 +58,7 @@ oboeOneMvtIV = \relative c'''
   d4.( f8) |
   aes4.( f8) |
   ees4.( g8) |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   bes4-.(\< bes-.) |
   bes4.\sf g8 |
@@ -131,19 +131,19 @@ oboeOneMvtIV = \relative c'''
   g g fis fis |
   fis fis e r |
   R2*8 |
-  r4 \times 2/3 {e8\sf e e} |
-  r4 \times 2/3 {g8\sf g g} |
-  r4 \times 2/3 {e8\sf e e} |
-  r4 \times 2/3 {e8 e e} |
-  r4 \times 2/3 {a8 a a} |
-  r4 \times 2/3 {e8 e e} |
+  r4 \tuplet 3/2 {e8\sf e e} |
+  r4 \tuplet 3/2 {g8\sf g g} |
+  r4 \tuplet 3/2 {e8\sf e e} |
+  r4 \tuplet 3/2 {e8 e e} |
+  r4 \tuplet 3/2 {a8 a a} |
+  r4 \tuplet 3/2 {e8 e e} |
   fis8 r g r |
   fis r r4 |
   fis2\ff |
   g4 gis( |
   a) a |
   a16 d,( e fis g a bes c) |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d4-.\sempreF d8.-. d16-. |
   d4-. d8.-. d16-. |
   d8.-. c16-. bes8.-. a16-. |
@@ -229,7 +229,7 @@ oboeOneMvtIV = \relative c'''
   aes4.\fermata
 
   %poco andante
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees8\pConEspressione |
   g4( ees8.. d32) |
   d4.( f8) |
@@ -299,7 +299,7 @@ oboeOneMvtIV = \relative c'''
   ees2 |
   ges4-.\f ges-. |
   ges2 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a4-.\semprePiuF a-. |
   a2 |
   g\ff |
@@ -340,7 +340,7 @@ oboeOneMvtIV = \relative c'''
   g-. ees-. g-. ees-. g ees bes'\sf g |
   bes g ees\sf bes ees bes g'\sf ees |
   g ees g\sf ees g ees g\sf ees |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g2\semprePiuF |
   g |
   g |

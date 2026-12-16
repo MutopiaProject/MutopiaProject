@@ -1,4 +1,4 @@
-\version "2.11.37"
+\version "2.26.0"
 
 \include "horn_notes.ily"
 \include "voice_notes.ily"
@@ -9,8 +9,8 @@ instrument = "Piano"
 
 \paper
 {
-  %between-system-space = #0.0
-  %between-system-padding = #0.0
+  %obsolete-between-system-space = #0.0  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  %obsolete-between-system-padding = #0.0  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
   ragged-last-bottom = ##f
   %ragged-bottom = ##f
   system-count = 66
@@ -28,29 +28,29 @@ instrument = "Piano"
       \with
       {
         fontSize = #-3
-        \override StaffSymbol #'staff-space = #(magstep -3)
+        \override StaffSymbol.staff-space = #(magstep -3)
       }
       {
         \set Staff.midiInstrument = "french horn"
         \set Staff.instrumentName = "Horn in E"
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \horn
       }
       \new Staff
       \with
       {
         fontSize = #-3
-        \override StaffSymbol #'staff-space = #(magstep -3)
+        \override StaffSymbol.staff-space = #(magstep -3)
       }
       {
         \set Staff.midiInstrument = "voice oohs"
         \set Staff.instrumentName = "Voice"
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \new Voice = "singstimme" \voice
       }
       \new Lyrics \lyricsto "singstimme"
       {
-        \override Score . LyricText #'font-size = #-0.5
+        \override Score.LyricText.font-size = #-0.5
         \text
       }
       \new PianoStaff
@@ -58,7 +58,7 @@ instrument = "Piano"
         \set PianoStaff.instrumentName = "Piano"
         \new Staff="RH"
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.extraNatural = ##f
           << \right \dynamics >>
         }
@@ -67,7 +67,7 @@ instrument = "Piano"
 
         \new Staff="LH"
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.extraNatural = ##f
           << \left \pedals \outline >>
         }
@@ -78,11 +78,7 @@ instrument = "Piano"
     \layout { }
     \midi
     {
-      \context
-      {
-        \Score
-        tempoWholesPerMinute = #(ly:make-moment 108 4)
-      }
+      \tempo 4 = 108
       \context
       {
         \Voice

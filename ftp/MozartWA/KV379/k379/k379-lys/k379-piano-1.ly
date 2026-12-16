@@ -1,6 +1,6 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 afterGraceFraction = #(cons 15 16)
 
@@ -9,8 +9,7 @@ pianoRightPartI = \relative b {
   \time 2/4
   \noTupletBracket
 
-  \override Score.RehearsalMark
-  #'break-visibility = #begin-of-line-invisible
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
 
   \repeat volta 2 {
     <b d g b>4\arpeggio <b e g b>8\arpeggio <b e g b>\arpeggio
@@ -25,13 +24,13 @@ pianoRightPartI = \relative b {
       } \\
       {
         \stemDown s2 | s4
-        \once \override NoteHead #'extra-offset = #'(-0.5 . 0.0)
-        \once \override Stem #'extra-offset = #'(-0.5 . 0.0)
+        \once \override NoteHead.extra-offset = #'(-0.5 . 0.0)
+        \once \override Stem.extra-offset = #'(-0.5 . 0.0)
         d8\noBeam d\noBeam \stemNeutral
       }
     >>
     | \grace { c32[( e] } c'16) cis,32( cis') \grace { d,32[( g] } d'16) dis,32( dis')
-    \grace { e,32[( g] } \once \override Beam #'positions = #'(-4.0 . -3.5)
+    \grace { e,32[( g] } \once \override Beam.positions = #'(-4.0 . -3.5)
     e'16[) \grace { fis,32[( a] } fis'16)
     \grace { g,32[( b] } g'16]) b,-2\noBeam
     | d!8.( b16) a8-. r

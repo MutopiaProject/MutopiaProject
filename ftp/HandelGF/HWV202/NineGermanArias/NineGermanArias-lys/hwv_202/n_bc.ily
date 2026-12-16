@@ -1,7 +1,7 @@
 \relative c {
   es4 es, r  |
   r es'4. f8  |
-  \times 2/3 { g8 f es } g4. as8  |
+  \tuplet 3/2 { g8 f es } g4. as8  |
   f4 b b,  |
   es c a'  |
   b8. es,16 f4 f,  |
@@ -15,13 +15,13 @@
   g8. as16 b2  |
   es, r4  |
   r es'4. f8  |
-  \times 2/3{ g f es } g4. as8  |
+  \tuplet 3/2{ g f es } g4. as8  |
   f4 b b,  |
   es c a'  |
   b8 es, f4 f,  |
   b d4. f8  |
   b4 b,4. c8  |
-  \times 2/3{ d c b } d4. es8  |
+  \tuplet 3/2{ d c b } d4. es8  |
   f4 f4. es16 d  |
   c4 c'4. b16 as  |
   g4 as as,  |
@@ -42,7 +42,7 @@
   b c b2  |
   es,4 g4. b8  |
   es4 es4. f8  |
-  \times 2/3{ g f es } g4. as8  |
+  \tuplet 3/2{ g f es } g4. as8  |
   b4 d, es  |
   b d f  |
   g8. es16 f4 f,  |

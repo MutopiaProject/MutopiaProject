@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -115,7 +115,7 @@ timpaniMvtIV = \relative c
   r4 bes8\pp bes |
   R2 |
   r4 bes8\pp bes |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   r4 bes8\< bes |
   r4 bes8 bes |
@@ -158,9 +158,9 @@ timpaniMvtIV = \relative c
   ees8 r r4 |
   ees8 r ees r |
   ees8 r ees r |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  ees8\semprePiuF r r8. \times 2/3 {bes32 bes bes} |
-  ees8 r r8. \times 2/3 {bes32 bes bes} |
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
+  ees8\semprePiuF r r8. \tuplet 3/2 {bes32 bes bes} |
+  ees8 r r8. \tuplet 3/2 {bes32 bes bes} |
   \repeat unfold 4 {ees16 bes} |
   \repeat tremolo 4 {ees16 bes} |
   ees4\ff r |

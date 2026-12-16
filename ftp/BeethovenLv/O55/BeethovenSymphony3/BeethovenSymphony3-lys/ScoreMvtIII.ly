@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "Flute1MvtIII.ily"
 \include "Flute2MvtIII.ily"
@@ -36,7 +36,7 @@ instrument = "Orchestra"
       <<
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Flutes"
           \set Staff.shortInstrumentName = "Fl."
           <<
@@ -46,7 +46,7 @@ instrument = "Orchestra"
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Oboes"
           \set Staff.shortInstrumentName = "Ob."
           <<
@@ -56,7 +56,7 @@ instrument = "Orchestra"
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = \markup {
             \column {
               "Clarinets"
@@ -71,7 +71,7 @@ instrument = "Orchestra"
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Bassoons"
           \set Staff.shortInstrumentName = "Bs."
           <<
@@ -84,7 +84,7 @@ instrument = "Orchestra"
       <<
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = \markup {
             \column {
               "Horns I,II"
@@ -99,7 +99,7 @@ instrument = "Orchestra"
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = \markup {
             \column {
               "Horn III"
@@ -111,7 +111,7 @@ instrument = "Orchestra"
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = \markup {
             \column {
               "Trumpets"
@@ -127,7 +127,7 @@ instrument = "Orchestra"
       >>
       \new Staff
       {
-        #(set-accidental-style 'modern)
+        \accidentalStyle modern
         \set Staff.instrumentName = "Timpani"
         \set Staff.shortInstrumentName = "Ti."
         \timpaniMvtIII
@@ -138,14 +138,14 @@ instrument = "Orchestra"
         <<
           \new Staff
           {
-            #(set-accidental-style 'modern)
+            \accidentalStyle modern
             \set Staff.instrumentName = "Violin I"
             \set Staff.shortInstrumentName = "Vl.I"
             \violinOneMvtIII
           }
           \new Staff
           {
-            #(set-accidental-style 'modern)
+            \accidentalStyle modern
             \set Staff.instrumentName = "Violin II"
             \set Staff.shortInstrumentName = "Vl.II"
             \violinTwoMvtIII
@@ -153,21 +153,21 @@ instrument = "Orchestra"
         >>
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Viola"
           \set Staff.shortInstrumentName = "Va."
           \violaMvtIII
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Cello"
           \set Staff.shortInstrumentName = "Vc."
           \celloMvtIII
         }
         \new Staff
         {
-          #(set-accidental-style 'modern)
+          \accidentalStyle modern
           \set Staff.instrumentName = "Bass"
           \set Staff.shortInstrumentName = "Cb."
           << \bassMvtIII \outlineMvtIII >>
@@ -177,7 +177,7 @@ instrument = "Orchestra"
     \header { piece = \MvtIII }
     \layout
     {
-      \context { \RemoveEmptyStaffContext }
+      \context { \Staff \RemoveEmptyStaves }
     }
   }
 

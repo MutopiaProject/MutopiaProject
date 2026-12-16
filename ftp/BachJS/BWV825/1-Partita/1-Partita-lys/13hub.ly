@@ -1,4 +1,4 @@
-\version "2.8.4"
+\version "2.26.0"
 % The third movement of the first Partita of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 9/25/2004.
 
@@ -56,7 +56,7 @@ TopVoice =  \relative b' {
   f=' a e f c f a c e, |
   f a e f c f a c es, |
   d bes' g e4. f8 |
-  <a, c f>2 \bar ":|:" s4*2/3 f'8*2/3 |
+  <a, c f>2 \bar ":..:" s4*2/3 f'8*2/3 |
   f a e f c f a c g |
 
   %************************************
@@ -112,7 +112,7 @@ TopVoice =  \relative b' {
   f bes es, f d f bes d a |
   bes d a bes f bes d f aes, |
   g es' c a4. \prall bes8 |
-  <d, f bes>2 \bar ":|"
+  <d, f bes>2 \bar ":|."
 }
 
 %************************************
@@ -243,11 +243,6 @@ BottomVoice =  \relative c' {
     \context Staff = "up" {
       \set Staff.midiInstrument = #"harpsichord"
       {
-        % The following makes the beaming group on every quarter note,
-        % instead of on each whole measure:
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-        #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-        #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
         \key bes \major
         \time 3/4
         %        <<
@@ -260,11 +255,6 @@ BottomVoice =  \relative c' {
     \context Staff = "down" {
       \set Staff.midiInstrument = #"harpsichord"
       {
-        % The following makes the beaming group on every quarter note,
-        % instead of on each whole measure:
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-        #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-        #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
         \key bes \major
         \time 3/4
         \clef bass
@@ -274,5 +264,10 @@ BottomVoice =  \relative c' {
   >>
   \layout { }
   \header { piece = "3. Corrente" }
-  \midi { \tempo 4 = 107 }
+
+  \midi {
+    \tempo 4 = 107
+  }
+
+
 }

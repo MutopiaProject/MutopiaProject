@@ -10,8 +10,8 @@ fluteC = \relative h' {
   g4 dis'( e) gis,
   a4 eis'( fis) ais,
   h4
-  \once \override TextScript #'extra-offset = #'( -2.1 . -2.3 )
-  e^\markup { \musicglyph #"custodes.mensural.u0" } d cis
+  \once \override TextScript.extra-offset = #'( -2.1 . -2.3 )
+  e^\markup { \musicglyph "custodes.mensural.u0" } d cis
   d8 cis h cis d e fis gis
   a8 h a h cis d cis d
   %% Takt 10 ==================================================
@@ -105,10 +105,6 @@ fluteC = \relative h' {
   ais1 \fermata \bar "||" \break
   %%...........................................................
   \time 12/16
-  #(override-auto-beam-setting '(end * * * *) 3 16)
-  #(override-auto-beam-setting '(end * * * *) 6 16)
-  #(override-auto-beam-setting '(end * * * *) 9 16)
-  #(override-auto-beam-setting '(end * * * *) 12 16)
 
   \repeat volta 2 {
     \partial16 fis,16
