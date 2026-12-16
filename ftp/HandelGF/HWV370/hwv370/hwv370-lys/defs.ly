@@ -80,10 +80,6 @@ LowerText = \once \override TextScript
 raiseBeam = \once \override Stem
 #'beamed-lengths = #'(4)
 
-tupletNum = \override TupletBracket #'number-visibility = ##t
-
-noTupletNum = \override TupletBracket #'number-visibility = ##f
-
 tupletBracket = \override TupletBracket #'bracket-visibility = ##t
 
 noTupletBracket = \override TupletBracket #'bracket-visibility = ##f
