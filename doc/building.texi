@@ -94,21 +94,33 @@ piece names its typesetters, separated by commas, @samp{and}, or
 @samp{&}, and the website matches each to an entry by its name or one of
 its other spellings.
 
+The website files each piece under its instruments and styles, which
+@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with
+the names that it shows, in the form that @file{catalog/schema.scm}
+describes.  The @code{mutopiainstrument} and @code{mutopiastyle} fields
+of a piece, or @code{instrument} and @code{style} where those are empty,
+name them in free text, and a piece takes each instrument or style whose
+name or other spelling appears in the field, plurals included.  A piece
+for @samp{Voice (SATB) and Organ or Piano} is filed under Voice, Organ,
+and Piano.
+
 @samp{make check} lists the pieces that did not engrave, with their logs
 in @file{build/logs/}, the pieces whose scores lack characters, the
-composers that have no entry in @file{catalog/composers.scm}, and the
-pieces that name a typesetter who has none in
-@file{catalog/typesetters.scm}.
+composers that have no entry in @file{catalog/composers.scm}, the pieces
+that name a typesetter who has none in @file{catalog/typesetters.scm},
+and the pieces whose instrument or style field matches no entry in
+@file{catalog/instruments.scm} or @file{catalog/styles.scm}.
 
 @node Website
 @section Website
 
 @samp{make site} builds the website from the metadata of the pieces and
-the composers, the typesetters, and the collections in @file{catalog/}
-with @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and
-indexes it for search with @uref{https://pagefind.app/, Pagefind}.
-@samp{make serve} serves @file{dist/} on @url{http://localhost:8000},
-and @samp{make install prefix=@var{dir}} copies it into @var{dir}.
+the composers, the typesetters, the instruments, the styles, and the
+collections in @file{catalog/} with
+@uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
+for search with @uref{https://pagefind.app/, Pagefind}.  @samp{make
+serve} serves @file{dist/} on @url{http://localhost:8000}, and
+@samp{make install prefix=@var{dir}} copies it into @var{dir}.
 @samp{make help} lists the targets and variables.
 
 The search page finds pieces, composers, instruments, styles,

@@ -10,8 +10,8 @@ readme of their own.
 
 @item catalog/
 The composers, whose names the scores print and the website shows, the
-typesetters, whom the website lists with their pieces, and the
-collections that the website lists.
+typesetters, instruments, and styles, under which the website lists
+their pieces, and the collections that the website lists.
 
 @item collections/
 A directory for each collection, with its description.
