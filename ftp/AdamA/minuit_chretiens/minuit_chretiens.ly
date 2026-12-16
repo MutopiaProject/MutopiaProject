@@ -307,7 +307,6 @@ basse = \relative do, {
       \melodie
     }
     \context Lyrics \with { associatedVoice = #"melodie" } \chant
-    \override VerticalAlignment #'forced-distance = #3
     \context PianoStaff
     <<
       \set PianoStaff.instrument = #"PIANO."
