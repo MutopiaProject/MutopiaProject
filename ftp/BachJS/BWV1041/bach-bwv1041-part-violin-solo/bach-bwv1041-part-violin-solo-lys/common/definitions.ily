@@ -12,11 +12,6 @@
 %}
 
 
-mbreak={\break}
-%mbreak={}
-mPageBreak={\pageBreak}
-%mPageBreak={}
-
 staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
