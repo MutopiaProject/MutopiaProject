@@ -365,7 +365,6 @@ bassemidi = \relative do {
 \score {
   <<
     \context PianoStaff <<
-      \override PianoStaff.VerticalAlignment #'forced-distance = #14
       \context Staff = "dessus" <<
         \global
         \clef violin
