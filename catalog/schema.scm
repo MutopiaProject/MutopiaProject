@@ -1,10 +1,11 @@
 ;;; -*- coding: utf-8 -*-
 ;;; Forms of the catalog of composers in composers.scm, which composers.ily
 ;;; loads for the scores and site/catalog.scm for the website, and of the
-;;; catalog of typesetters in typesetters.scm, which site/catalog.scm
-;;; loads, each after this file.  The typesetters come at the end of this
-;;; file.  Each composer form adds an entry to catalog-composers under its
-;;; key:
+;;; catalogs of typesetters, instruments, and styles in typesetters.scm,
+;;; instruments.scm, and styles.scm, which site/catalog.scm loads, each
+;;; after this file.  The typesetters, then the instruments and styles,
+;;; come at the end of this file.  Each composer form adds an entry to
+;;; catalog-composers under its key:
 ;;;
 ;;;   (composer BachJS "Johann Sebastian Bach" #:born 1685 #:died 1750)
 ;;;
@@ -310,3 +311,163 @@
          (if (and (null? names) (pair? words))
              (list (string-join words " "))
              names))))
+
+;;; Instruments and styles
+;;;
+;;; Each instrument form in instruments.scm and style form in styles.scm
+;;; adds an entry to the category of its kind, instrument or style, under
+;;; its key:
+;;;
+;;;   (instrument DoubleBass "Double Bass" #:spellings '("Violone"))
+;;;   (style Romantic "Romantic" #:spellings '("Romanticism"))
+;;;
+;;; The name is how the website shows the instrument or style, and the
+;;; optional #:spellings are other words for it in the headers.  The
+;;; instrument field of a piece names its instruments in free text, as in
+;;; Voice (SATB) and Organ or Piano, and the style field its styles, so
+;;; that a piece takes every instrument and style whose name or spelling
+;;; its field holds.  A name or spelling matches a run of whole words,
+;;; which are runs of letters and digits, without regard to case, and its
+;;; last word also matches with s or es after it, as Violins matches
+;;; Violin.  Where matches overlap, the one that starts first wins, and of
+;;; those the longest, so that Viola da gamba can be a viol and not a
+;;; viola.
+
+;; Entries of each kind, the last first, as a hash table from the kind
+(define catalog-categories (make-hash-table))
+
+;; Key of each name and spelling, as a hash table from the kind paired
+;; with the words of the name or spelling
+(define category-keys (make-hash-table))
+
+;; Names and spellings of each kind as category-parts tries them, which
+;; add-category! clears and category-phrases fills in again
+(define category-phrase-lists (make-hash-table))
+
+;; Words of TEXT, each as a list of the word in lower case and its start
+;; and end in TEXT
+(define (text-words text)
+  (let loop ((i 0) (start #f) (words '()))
+    (define (with-word)
+      (if start
+          (cons (list (string-downcase (substring text start i)) start i) words)
+          words))
+    (cond ((= i (string-length text)) (reverse (with-word)))
+          ((let ((char (string-ref text i)))
+             (or (char-alphabetic? char) (char-numeric? char)))
+           (loop (1+ i) (or start i) words))
+          (else (loop (1+ i) #f (with-word))))))
+
+;; Words of TEXT in lower case, without their places
+(define (phrase-words text)
+  (map car (text-words text)))
+
+;; Entry of the instrument or style KEY, a symbol, of the kind KIND, which
+;; the instrument and style forms add after they check the fields
+(define* (add-category! kind key name #:key (spellings '()))
+  (define entries (hash-ref catalog-categories kind '()))
+  (define (check ok? message . irritants)
+    (unless ok?
+      (apply error
+             (string-append (symbol->string kind) " " (symbol->string key) ": "
+                            message)
+             irritants)))
+  (check (not (assq key entries)) "defined twice")
+  (check (and (string? name) (pair? (text-words name)))
+         "the name is not a string of words:" name)
+  (check (and (list? spellings)
+              (every (lambda (spelling)
+                       (and (string? spelling) (pair? (text-words spelling))))
+                     spellings))
+         "the spellings are not a list of strings of words:" spellings)
+  (for-each (lambda (text)
+              (let* ((id (cons kind (phrase-words text)))
+                     (other (hash-ref category-keys id)))
+                (check (not (eq? other key))
+                       "the name or a spelling is given twice:" text)
+                (check (not other)
+                       (string-append "another " (symbol->string kind)
+                                      " has the name or spelling:")
+                       text other)
+                (hash-set! category-keys id key)))
+            (cons name spellings))
+  (hash-remove! category-phrase-lists kind)
+  (hash-set! catalog-categories kind
+             (acons key
+                    (filter cdr
+                            `((name . ,name)
+                              (spellings . ,(and (pair? spellings) spellings))))
+                    entries)))
+
+;; Entries of an instrument or a style, as in the examples above
+(define-syntax-rule (instrument key name arg ...)
+  (add-category! 'instrument 'key name arg ...))
+(define-syntax-rule (style key name arg ...)
+  (add-category! 'style 'key name arg ...))
+
+;; Entries of the kind KIND in the order of their file
+(define (category-entries kind)
+  (reverse (hash-ref catalog-categories kind '())))
+
+;; Field of the instrument or style KEY, a symbol, of the kind KIND, or #f
+(define (category-ref kind key field)
+  (let ((entry (assq-ref (hash-ref catalog-categories kind '()) key)))
+    (and entry (assq-ref entry field))))
+
+;; Words of each name and spelling of the kind KIND, paired with its key,
+;; the most words first
+(define (category-phrases kind)
+  (or (hash-ref category-phrase-lists kind)
+      (let ((phrases
+             (stable-sort
+              (append-map (lambda (entry)
+                            (map (lambda (text) (cons (phrase-words text) (car entry)))
+                                 (cons (assq-ref (cdr entry) 'name)
+                                       (or (assq-ref (cdr entry) 'spellings) '()))))
+                          (category-entries kind))
+              (lambda (a b) (> (length (car a)) (length (car b)))))))
+        (hash-set! category-phrase-lists kind phrases)
+        phrases)))
+
+;; Whether WORD of a field matches the word PHRASE-WORD of a name or
+;; spelling, with s or es after it when it is the LAST word
+(define (word-matches? word phrase-word last)
+  (or (string=? word phrase-word)
+      (and last
+           (or (string=? word (string-append phrase-word "s"))
+               (string=? word (string-append phrase-word "es"))))))
+
+;; TEXT of a field split into the text between its matches, as strings,
+;; and each match, as its key of the kind KIND paired with its text.  The
+;; parts join into TEXT.
+(define (category-parts kind text)
+  (let* ((words (list->vector (text-words text)))
+         (count (vector-length words))
+         (phrases (category-phrases kind)))
+    ;; Key and number of words of the longest match at the word I, or #f
+    (define (match-at i)
+      (any (lambda (phrase)
+             (let ((n (length (car phrase))))
+               (and (<= (+ i n) count)
+                    (every (lambda (phrase-word j)
+                             (word-matches? (car (vector-ref words (+ i j)))
+                                            phrase-word
+                                            (= j (1- n))))
+                           (car phrase)
+                           (iota n))
+                    (cons (cdr phrase) n))))
+           phrases))
+    (let loop ((i 0) (from 0) (parts '()))
+      (define (with-text end)
+        (if (< from end) (cons (substring text from end) parts) parts))
+      (if (= i count)
+          (reverse (with-text (string-length text)))
+          (let ((match (match-at i)))
+            (if match
+                (let ((start (cadr (vector-ref words i)))
+                      (end (caddr (vector-ref words (+ i (cdr match) -1)))))
+                  (loop (+ i (cdr match))
+                        end
+                        (cons (cons (car match) (substring text start end))
+                              (with-text start))))
+                (loop (1+ i) from parts)))))))
