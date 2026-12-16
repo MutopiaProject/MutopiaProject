@@ -36,7 +36,6 @@ conductormF = \relative c {
   s1*22
   \mark \default \barNumberCheck#EightmF
   s1*24
-  \scoreBreak
   \mark \default \barNumberCheck#NinemF
   \tag#'part \tempo "Meno"
   \tag#'score \tempo "Poco meno mosso"
