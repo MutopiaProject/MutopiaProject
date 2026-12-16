@@ -1972,38 +1972,35 @@ keile = \relative c'{
     s s s         s s s       s s s       s s s             % Takt  2
     s^\< s s      s s s       s s s       s s \! s          % Takt  3
     \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -8.5) (Y-offset . 52)) % mit Zeilen-Korrektur
+    #'((Y-offset . 52)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -8.5))                % ohne Zeilen-Korrektur
     #(Keil 2 4 #f)
     s^\> s s      s s s       s s s       s s s             % Takt  4
     s s s         s s s       s s s       s s \! s          % Takt  5
     s s s         s s s       s s s       s s s             % Takt  6
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -7))
     #(Keil 2.5 4.7 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt  7
     #(Keil 1.8 4.7 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt  8
     s s s         s s s       s s s       s s s             % Takt  9
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -6))
     s s s         s s s       s s s       s s s             % Takt 10
     #(Keil 2 3.5 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 11
     #(Keil -1 3.5 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 12
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -9.5))
     s s s         s s s       s s s       s s \! s          % Takt 13
     #(Keil 2 3.2 #f)
     s s s         s^\< s s    s s s       s s \! s          % Takt 14
     s^\> s s      s s s       s s s       s s \! s          % Takt 15
     #(Dynamik .5 2.9 #f)
     s^\p s s      s s s       s s s       s s s             % Takt 16
-    \break\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -11))
+    \break
     s s s         s s s       s s s       s s s             % Takt 17
     #(Text 0 2.8 #f)
     s^\cresc s s  s s s       s s s       s s s             % Takt 18
     #(Text 0 2 #f)
     s s s         s s^\dim s  s s s       s s s             % Takt 19
-    \break\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -6.5))
+    \break
     s s s         s s s       s s s       s s s             % Takt 20
     s s s         s s s       s s s       s s s             % Takt 21
     #(Keil 2 3 #f)
@@ -2013,12 +2010,10 @@ keile = \relative c'{
     s s^\> s      s s s       s s s       s s s             % Takt 23
     s s s         s s s       s s s       s s s \!          % Takt 24
     s s s         s s s       s s s       s s s             % Takt 25
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -7.5))
     #(Keil 2 3.9 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 26
     s^\> s s      s s s       s s s       s s \! s          % Takt 27
     s s s         s s s       s s s       s s s             % Takt 28
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -6))
     s s s         s s s       s s s       s s s             % Takt 29
     #(Keil 2 3.7 #t)
     s^\< s s      s s s       s s s       s s \! s          % Takt 30
@@ -2059,7 +2054,6 @@ keile = \relative c'{
     s^\markup { \italic do } s                            % Takt 40
     #(Keil -1.3 3.2 #f)
     s s s         s s^\< s    s s s       s s s             % Takt 41
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -7))
     #(Keil 2.7 3.3 #f)
     s s s \!     ^\> s s s    s s s       s s \! s          % Takt 42
     #(Dynamik .5 2.7 #t)
@@ -2067,7 +2061,6 @@ keile = \relative c'{
     s^\f s s      s^\< s s    s \! s s    s s s             % Takt 43
     #(Keil 2 3.9 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt 44
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -2))
     #(Dynamik 0 4.4 #t)
     #(Keil 2 4.9 #f)
     s^\p s s      s^\< s s    s s \! s    s s s             % Takt 45
@@ -2078,46 +2071,40 @@ keile = \relative c'{
     \override DynamicTextSpanner #'dash-period = #'10
     \set crescendoText = \markup { \raise #-.5 \italic "smorz." \hspace #1 }
     s s s         s s s       s s s       s^\< s s          % Takt 47
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -4))
     s s s         s s s       s s s       s s s             % Takt 48
     s s s \!      s s s       s
     #(Keil -3 3.6 #t)
     s^\< s       s s s          % Takt 49
     #(Keil 0 3.6 #f)
     s s s      s \!^\> s s    s s s       s s s \!          % Takt 50
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . 2))
     #(Text 0 4.5 #t)
     s^\markup { \italic { sempre \hspace #2.6 piano } }
     s s         s s s       s s s       s s s             % Takt 51
     s s s         s s s       s s s       s s s             % Takt 52
     #(Keil 1.7 5 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 53
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -4))
     #(Keil 2 4.3 #f)
     s^\> s s      s s s       s s s       s s s             % Takt 54
     s s s         s s s       s s s       s \! s s          % Takt 55
     s s s         s s s       s s s       s s s             % Takt 56
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -5))
     #(Keil -1.5 4.8 #f)
     s s s         s s^\< s    s s s       s s s \!          % Takt 57
     #(Keil 1.5 4.8 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt 58
     s s s         s s s       s s s       s s s             % Takt 59
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -5))
     s s s         s s s       s s s       s s s             % Takt 60
     #(Keil 2 3.4 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 61
     #(Text 1 2.8 #t)
     s^\markup { \italic poco \hspace #1 \dynamic rfz }
     s s         s s s       s s s       s s s             % Takt 62
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -7))
     #(Keil .2 3.4 #f)
     s s s         s^\> s s    s s s       s s \! s          % Takt 63
     #(Dynamik 0 3 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 64
     s s s         s s s       s s s       s s s             % Takt 65
     \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -3) (Y-offset . 97.5)) % mit Zeilen-Korrektur
+    #'((Y-offset . 97.5)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -3))                  % ohne Zeilen-Korrektur
     \setTextCresc
     \override DynamicTextSpanner #'extra-offset = #'(0 . 4.2)
