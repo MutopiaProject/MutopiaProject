@@ -11,7 +11,6 @@ pianoRightPartIV = \relative c' {
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
   \override Staff.Rest #'staff-position = #0
-  \override PianoStaff.VerticalAlignment #'forced-distance = #11
 
   % 1st Voice
   \noPageBreak
