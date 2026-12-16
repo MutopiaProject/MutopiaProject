@@ -27,7 +27,7 @@ clarinetFirstMov =  \relative g {
       \cue d'32
       \revert Stem #'stroke-style
     }
-    c16[( b]  c8[ d]  e[ \< f fis  g\!)]
+    c16[( b]  c8[ d] \<  e[ f fis  g\!)]
 
 %%% 20
     |  a[( g fis g]  fis[ g a  b)]
@@ -69,7 +69,7 @@ clarinetFirstMov =  \relative g {
     | c!4(  bes) r8  d[( g  d)]
     | f!4(  es4.)  es8[( f  g)]
     | bes4(  as4.) \<  as8[( bes  c\!)]
-    | c4(\sf  bes4.) \>  f8[( bes  as\!)]
+    | c4(\sf << bes4.) { s4 s8 \> } >>  f8[( bes  as\!)]
     | fis4(  g) r8  d[( es  f)]
     | g2 ~  g8[ es( f  g)]
     | a!2 \< ~  a8[ fis(  g\!  a)]
@@ -80,7 +80,7 @@ clarinetFirstMov =  \relative g {
     | b4 r r2
     |  g,,8[ a16 b]  c[ d e fis]  g[ a b c]  d[ e fis g]
     | <<
-      a1\f\startTrillSpan
+      a1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp g16[ a] \stemNeutral \normalsize }
     >>
     | g4 r r2
@@ -92,7 +92,7 @@ clarinetFirstMov =  \relative g {
 %%% 70
     | R1
     | r2  d8[( e fis \< g]
-    |  e[ fis g a]  fis[  g\! a  b)]
+    |  e[ fis g a]  fis[\!  g a  b)]
     |  g[( a b c]  a[ b c  d)]
     |  c[( b a  g)]  g[(\trill fis16 g]  a8[  fis)]
     | g4 r r2
@@ -180,8 +180,8 @@ clarinetFirstMov =  \relative g {
       g32[( f  e)]
       \revert Stem #'stroke-style
     }
-    f8[( \> as g]  f[ es d  c\!)]
-    |  b16[ a g \< a]  b[ c d  es\!]  f[ g \> as g]  f[ es d  c\!]
+    f8[( \> as g]  f[ es\! d  c)]
+    |  b16[ a g a\<]  b[ c d  es\!]  f[ g \> as g]  f[ es d  c\!]
     |  b[ a g \< a]  b[ c d  es\!]  f[ g \> as g]  f[ es d  c\!]
     |  b16[ g\f b d]  f[ d f d]  b[ g b d]  f[ d f d]
     |  f[ d b g]  f[ d b g] f4 r
@@ -195,7 +195,7 @@ clarinetFirstMov =  \relative g {
     | f!4(  es) r8  es[ es es]
 
 %%% 160
-    | << { es2 ~  es8[( e f  des)] } \context Voice = "x" { s2 \< s8  s4.\! } >>
+    | << { es2 ~  es8[( e f  des)] } \context Voice = "x" { s4. \< s8\! s2 } >>
     | b!4(  c) r8  c[ c c]
     | c2 ~  c8[ c'( b  bes)]
     | g4(  as) r8  as[ as as]

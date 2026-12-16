@@ -68,7 +68,7 @@ violinIISecondMov =  \relative a {
   | cis!4 a''2 ~
   | a4 g2 ~
   | g4 fis2 ~
-  | fis8 \< fis,4 e  d8\!
+  | fis8 fis,4 \< e  d8\!
   | cis2\f r4
 
 %%% 50

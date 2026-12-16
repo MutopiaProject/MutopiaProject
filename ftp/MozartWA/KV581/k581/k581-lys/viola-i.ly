@@ -122,27 +122,26 @@ violaFirstMov =  \relative cis {
     | d4 d''2 d4(
     |  b) b,2 b4 ~
     | b g'2 << { s4 | b } \\ { g4( | gis!) } >> gis,2 gis4
-    |  cis'16[( fis cis  a)]  a[( cis a  fis)]
+    |  cis'16[(\fp fis cis  a)]  a[( cis a  fis)]
     fis[( a fis  cis)]  cis[( fis cis  a)]
 
 %%% 100
     | fis1\fp
     | <fis ais>\fp ~
     | <fis ais>
-    |  d''16[( fis d  b)]  b[( d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]
+    |  d''16[(\fp fis d  b)]  b[( d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]
     | d,1\sfp
     | <b' e>\fp
     | <b e>
-    |  cis'16[( e cis  a)]  a[( cis a  e)]  e[( a e  cis)]  cis[( e cis  a)]
+    |  cis'16[(\fp e cis  a)]  a[( cis a  e)]  e[( a e  cis)]  cis[( e cis  a)]
     | cis,1\sfp
     | <fis a>\fp ~
     | <fis a>
     |  gis8[\parentF e( gis  b)]  e[( gis b  e)]
     |  c16[( e c  a)]  a[( c a  e)]  e[( a e  c)]  c[( e c  a)]
     | b1(\parentFP
-    |  c)(\parentFP
-    % The B & H edition has a (sf on) the next b
-    |  b8)  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
+    |  c)(\parentSFP
+    |  b8)\parentSF  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
     | r  e[ e e]  e[ e e e]
     | r  e[ e e]  e[ e e e]
     | e2( e,
@@ -176,7 +175,7 @@ violaFirstMov =  \relative cis {
     | b4 r r2
     | a2.(\fp  b8[  c)]
     | d4 r r2
-    | a'2.(  gis8[  a)]
+    | a'2.(\fp  gis8[  a)]
     | b4 r a,2(\fp
     |  b4) r d,2(\fp
     |  e4)  b''8[-.\f b-.] b4-.  d8[-. d-.]

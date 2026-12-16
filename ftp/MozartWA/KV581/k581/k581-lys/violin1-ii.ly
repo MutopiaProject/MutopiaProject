@@ -83,8 +83,8 @@ violinISecondMov =  \relative fis' {
   | a4 r r
   | b'2.(
   | a
-  | g
-  | g,2) r4
+  | g\<
+  | g,2)\f r4
 
 %%% 50
   | R2.
