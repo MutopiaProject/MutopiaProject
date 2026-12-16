@@ -40,7 +40,6 @@ space = {s1}
 \paper
 {
   ragged-last-bottom = ##f
-  short-indent = 5\mm
 }
 
 instrument = "Orchestra"
