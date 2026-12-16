@@ -44,6 +44,7 @@ tooling in its repository.
 @menu
 * Contributing::                Submitting music and writing commits.
 * Engraving::                   Encoding what the music means.
+* MIDI::                        Making the MIDI output usable.
 * Development::                 The Nix flake, formatting, and checks.
 * Building::                    Engraving the pieces and building the website.
 * Layout::                      What each directory of the repository holds.
@@ -52,6 +53,7 @@ tooling in its repository.
 
 @include contributing.texi
 @include engraving.texi
+@include midi.texi
 @include development.texi
 @include building.texi
 @include layout.texi
