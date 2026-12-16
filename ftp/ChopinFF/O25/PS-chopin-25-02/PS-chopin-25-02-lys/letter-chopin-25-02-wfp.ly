@@ -170,13 +170,9 @@ TriolenZahl = \override TupletNumber #'transparent = ##f
 %
 HalbeSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 2)
 ViertelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 4)
-ViertelBalken = \set Staff.beatLength = #(ly:make-moment 1 4)
 %
 oben = \change Staff = up
 unten = \change Staff = down
-%
-Extraspace = \once\override Score.SeparationItem #'padding = #.2
-HalbExtraSpace = \once\override Score.SeparationItem #'padding = #.5
 %
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -422,7 +418,7 @@ rechts = \relative c'{
   \p
   (
   % _______________ % Auftakt __ >
-  \KlammerWeg\ViertelBalken\ViertelSpanner\TriolenZahlOben
+  \KlammerWeg\ViertelSpanner\TriolenZahlOben
   \times 2/3 {
     \override Fingering #'avoid-slur = #'inside
     #(Text -9.5 -.6 #t)
@@ -644,7 +640,6 @@ rechts = \relative c'{
     \set fontSize = #-2 %                              % no-midi
     #(Bogen -.2 1.5 #t) %                              % no-midi
     \grace es ( %                                      % no-midi
-    \Extraspace %                                      % no-midi
     <<
       {
         %                                             % no-midi
@@ -655,7 +650,6 @@ rechts = \relative c'{
       } {
         %                                              % no-midi
         s16 %                                              % no-midi
-        \Extraspace %                                      % no-midi
         \set fontSize = #-2 %                              % no-midi
         \grace c8 ) %                                      % no-midi
       }
@@ -690,7 +684,7 @@ keile = \relative c'{
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . -2))
   s4
   \times 2/3 {
-    \TriolenZahlWeg\KlammerWeg\ViertelBalken\ViertelSpanner
+    \TriolenZahlWeg\KlammerWeg\ViertelSpanner
     \hideNotes
     g8
     \unHideNotes
@@ -882,7 +876,7 @@ links = \relative c{
   \once\override Voice.DynamicText #'transparent = ##t
   r4^\ppp
   % _______________ % Auftakt __ >
-  \KlammerWeg\ViertelBalken\HalbeSpanner\TriolenZahlOben
+  \KlammerWeg\HalbeSpanner\TriolenZahlOben
   \times 2/3 {
     \override Slur #'ratio = #'1
     #(BogenKurve 4 #f)
@@ -975,7 +969,7 @@ links = \relative c{
   % _______________ % Takt 18 __ >
   e) r r2
   % _______________ % Takt 19 __ >
-  \KlammerWeg\ViertelBalken\HalbeSpanner\TriolenZahlOben
+  \KlammerWeg\HalbeSpanner\TriolenZahlOben
   \times 2/3 {
     #(Bogen 0 -.4 #f)
     e,4 ( g' c,) b ( g' c, )
@@ -1063,7 +1057,7 @@ links = \relative c{
   % _______________ % Takt 49 __ >
   r1
   % _______________ % Takt 50 __ >
-  \KlammerWeg\ViertelBalken\HalbeSpanner\TriolenZahlOben
+  \KlammerWeg\HalbeSpanner\TriolenZahlOben
   \times 2/3 {
     #(Bogen 0 -.4 #f)
     e,4 ( g' c,) b ( g' c, )
@@ -1120,7 +1114,6 @@ links = \relative c{
     f, ( as' c,) b ( g' des )
   }
   % _______________ % Takt 67 __ >
-  \HalbExtraSpace
   <<
     {
       \tieNeutral
@@ -1161,10 +1154,6 @@ links = \relative c{
   >>
   \layout{
     \context { \Score \override SpacingSpanner #'spacing-increment = #1.4 }
-    \context {
-      \PianoStaff
-      \override VerticalAlignment #'forced-distance = #15.6
-    }
   }
   \midi {
     \tempo 2=112
