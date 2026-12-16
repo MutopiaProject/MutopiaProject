@@ -150,11 +150,11 @@ violinIIFirstMov =  \relative cis'' {
     |  dis'16[(\fp fis dis  a)]  a[( dis a  fis)]
     fis[( a fis  dis)]  dis[( fis dis  a)]
     | b4 r r2
-    | r8  a[(\parentF c  e)]  a[( c e  a)]
+    | r8  a[(-\parenthesize \f c  e)]  a[( c e  a)]
     |  gis16[( b gis  e)]  e[( gis e  b)]
     b[( e b  gis)]  gis[( b gis  e)]
-    | a1(\parentSF
-    |   gis8)[\parentSF gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
+    | a1(-\parenthesize \sf
+    |   gis8)[-\parenthesize \sf gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
     | r <fis a>-[ <fis a> <fis a>-] <fis a>-[ <fis a> <fis a> <fis a>-]
     | r <gis b>-[ <gis b> <gis b>-] <gis b>-[ <gis b> <gis b> <gis b>-]
     | a2( e
@@ -241,7 +241,7 @@ violinIIFirstMov =  \relative cis'' {
     | d8 r a'-. r d-. r fis-. r
     | r4 a2(\fp  fis8) r
     | dis r a r a r c, r
-    | cis!4\parentF r r16  cis[(\f d e]  fis[ gis a b]
+    | cis!4-\parenthesize \f r r16  cis[(\f d e]  fis[ gis a b]
 
 %%% 190
     |  cis8[  a) a'-. a-.]  a[(  e) cis'-. cis-.]

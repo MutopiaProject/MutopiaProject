@@ -137,11 +137,11 @@ violaFirstMov =  \relative cis {
     | cis,1\sfp
     | <fis a>\fp ~
     | <fis a>
-    |  gis8[\parentF e( gis  b)]  e[( gis b  e)]
+    |  gis8[-\parenthesize \f e( gis  b)]  e[( gis b  e)]
     |  c16[( e c  a)]  a[( c a  e)]  e[( a e  c)]  c[( e c  a)]
-    | b1(\parentFP
-    |  c)(\parentSFP
-    |  b8)\parentSF  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
+    | b1(-\parenthesize \fp
+    |  c)(-\parenthesize \sfp
+    |  b8)-\parenthesize \sf  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
     | r  e[ e e]  e[ e e e]
     | r  e[ e e]  e[ e e e]
     | e2( e,
@@ -229,7 +229,7 @@ violaFirstMov =  \relative cis {
     | d8 r fis'-. r a-. r d-. r
     | r4 dis2(\fp  c8) r
     | a-. r fis-. r dis-. r fis-. r
-    | a,4\parentF r r2
+    | a,4-\parenthesize \f r r2
 
 %%% 190
     | R1*2

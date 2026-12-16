@@ -69,7 +69,7 @@ clarinetThirdMov =  \relative g'' {
   \break
 
   \repeat volta 2 {
-    c8[(\parentP e]
+    c8[(-\parenthesize \p e]
     |  g[ e]  c'4)  g8[( e]
     |  d[ f]  a4)  f8[( d]
     |  c[ b e d g  f)]
