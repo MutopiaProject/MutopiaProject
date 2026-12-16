@@ -73,7 +73,7 @@ include site/site.mk
 all: site ## Engrave every piece and build the website into $(DIST)
 
 .PHONY: check
-check: check-pieces check-glyphs check-composers check-typesetters ## Fail if a piece did not engrave, lacks characters, or lacks the entry of its composer or a typesetter
+check: check-pieces check-glyphs check-composers check-typesetters check-instruments check-styles ## Fail if a piece did not engrave, lacks characters, or lacks the entry of its composer, a typesetter, an instrument, or a style
 
 .PHONY: install
 install: all ## Copy $(DIST) into $(DESTDIR)$(prefix)
