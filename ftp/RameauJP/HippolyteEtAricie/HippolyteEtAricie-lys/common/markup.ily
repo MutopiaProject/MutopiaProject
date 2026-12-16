@@ -81,7 +81,7 @@
                         (label-page (and (list? table) (assoc label table)))
                         (page-number (and label-page (cdr label-page)))
                         (page-markup (if page-number
-                                         (markup #:concat ((format "~a" page-number) next))
+                                         (markup #:concat ((format #f "~a" page-number) next))
                                          "?"))
                         (page-stencil (interpret-markup layout props page-markup))
                         (gap (- (interval-length x-ext)

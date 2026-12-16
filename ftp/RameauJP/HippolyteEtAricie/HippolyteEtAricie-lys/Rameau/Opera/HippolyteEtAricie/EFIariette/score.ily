@@ -3,12 +3,12 @@
     \new StaffGroupNoBracket <<
       \new Staff <<
         %\newHaraKiriStaff <<
-        \instrumentName \markup \center-align { "Deux flûtes" seules }
+        \instrumentName \markup \center-column { "Deux flûtes" seules }
         \set Staff.shortInstrumentName = "Fl"
         \global \includeNotes "flute"
       >>
       \newHaraKiriStaff <<
-        \instrumentName \markup \center-align {
+        \instrumentName \markup \center-column {
           \line { Violon I  \small { dans } }
           \line \small { deux premiers dessus }
         }
@@ -16,24 +16,24 @@
         \global \includeNotes "violon1"
       >>
       \newHaraKiriStaff <<
-        \instrumentName \markup \center-align {
+        \instrumentName \markup \center-column {
           \line { Violon II \small { dans } }
           \line \small { deux seconds dessus }
         }
         \set Staff.shortInstrumentName = "Vl 2"
         \global \includeNotes "violon2"
-        \once \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-5 . 4)
+        \once \override Staff.VerticalAxisGroup.minimum-Y-extent = #'(-5 . 4)
       >>
     >>
     \new Staff \withLyrics <<
-      \characterName \markup \center-align {
+      \characterName \markup \center-column {
         \line { \smallCaps Aricie ou }
         \line { une bergère }
       }
       \global \includeNotes "bergere"
     >> \includeLyrics "paroles"
     \newHaraKiriStaff <<
-      \instrumentName \markup \center-align {
+      \instrumentName \markup \center-column {
         \line { Violons \small { dans le } }
         \line \small { reste des dessus }
       }
@@ -47,5 +47,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

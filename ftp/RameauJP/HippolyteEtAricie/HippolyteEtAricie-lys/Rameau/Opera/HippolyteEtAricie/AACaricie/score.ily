@@ -15,7 +15,7 @@
       >>
     >>
     \new Staff \withLyrics <<
-      \characterName \markup \center-align {
+      \characterName \markup \center-column {
         \smallCaps Aricie \smaller "en chasseresse"
       }
       \global \includeNotes "aricie"
@@ -26,5 +26,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

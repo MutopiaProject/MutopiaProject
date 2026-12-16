@@ -45,10 +45,10 @@
       \keepWithTag #'() \global \includeNotes "aricie"
     >> \includeLyrics "paroles-aricie"
     \new Staff <<
-      \instrumentName \markup \center-align { Bassons Basses }
+      \instrumentName \markup \center-column { Bassons Basses }
       \keepWithTag #'basse \global \includeNotes "basse"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

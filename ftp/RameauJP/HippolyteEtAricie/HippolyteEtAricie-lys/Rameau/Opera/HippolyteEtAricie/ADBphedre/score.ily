@@ -15,10 +15,10 @@
       \global \includeNotes "phedre"
     >> \includeLyrics "paroles"
     \new Staff <<
-      \instrumentName \markup \center-align { "Violons III" Clavecin }
+      \instrumentName \markup \center-column { "Violons III" Clavecin }
       \global \includeNotes "violon3"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }

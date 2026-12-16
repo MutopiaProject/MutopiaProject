@@ -43,7 +43,7 @@
   s1.*9
   \tag #'didascalies {
     s1.*8
-    \once \override Staff.TextScript #'self-alignment-X = #RIGHT
+    \once \override Staff.TextScript.self-alignment-X = #RIGHT
     s1 s2^\markup \right-align \line \italic { Les démons disparaissent }
     \break
   }
