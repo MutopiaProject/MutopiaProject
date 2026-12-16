@@ -703,11 +703,7 @@ chorusPoetryC = \lyricmode {
 
     % Define both piano staves before putting notes in them,
     % so that notes can cross over from one stave to the other:
-    \new PianoStaff \with {
-      % Usually fix at #7 for piano staves, but need more space
-      % for the many staff crossings, and for dynamics/articulations
-      \override VerticalAlignment #'forced-distance = #9
-    } <<
+    \new PianoStaff <<
       \set PianoStaff.instrument = \markup {
         \center-align < "Piano" "Forte." >
       }
