@@ -2,24 +2,28 @@
 #
 # The catalog in $(BUILD)/catalog.scm, which Guile writes with
 # site/catalog.scm, joins the metadata of the pieces with the composers,
-# the typesetters, and the collections in catalog/, and gives each
-# composer the name that the website shows.  Haunt reads the catalog with
-# site/haunt.scm and writes the pages into $(BUILD)/site, which replaces
-# everything in $(DIST) but ftp/.  Each LilyPond source in $(DIST)/ftp
-# gets a copy with .txt appended, which web servers send as plain text, so
-# that the raw link of a piece shows the source in the browser instead of
-# downloading it.  Pagefind then indexes the pages of the pieces and of
-# the groups of pieces, such as each composer, for the search page.
+# the typesetters, the instruments, the styles, and the collections in
+# catalog/, and gives each composer the name that the website shows.
+# Haunt reads the catalog with site/haunt.scm and writes the pages into
+# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  Each
+# LilyPond source in $(DIST)/ftp gets a copy with .txt appended, which web
+# servers send as plain text, so that the raw link of a piece shows the
+# source in the browser instead of downloading it.  Pagefind then indexes
+# the pages of the pieces and of the groups of pieces, such as each
+# composer, for the search page.
 
 CATALOG := $(BUILD)/catalog.scm
 COMPOSERS := catalog/schema.scm catalog/composers.scm
 TYPESETTERS := catalog/typesetters.scm
+INSTRUMENTS := catalog/instruments.scm
+STYLES := catalog/styles.scm
 COLLECTIONS := catalog/collections.dat
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
-$(CATALOG): site/catalog.scm $(PIECE_META) $(COMPOSERS) $(TYPESETTERS) $(COLLECTIONS)
+$(CATALOG): site/catalog.scm $(PIECE_META) $(COMPOSERS) $(TYPESETTERS) $(INSTRUMENTS) \
+	    $(STYLES) $(COLLECTIONS)
 	@mkdir -p -- $(@D)
 	$(file >$@.list,$(PIECE_META))
 	guile --no-auto-compile $< '$(LILYPOND_VERSION)' $@.list >$@.tmp
@@ -38,17 +42,31 @@ check-composers: ## Fail if the composer of a piece has no entry in catalog/comp
 	@build-aux/report-failures.sh $(BUILD)/unknown-composers.txt $(words $(PIECE_COMPOSERS)) \
 	  'composer directories have no entry in catalog/composers.scm'
 
-# Each piece whose maintainer field names someone whom no typesetter
-# matches, and those names, one piece on each line.  The output is UTF-8
-# whatever the locale, which the build sandbox of Nix lacks.
+# Recipe of a check that fails if the list $(1) of the catalog is not
+# empty, with $(2) describing its pieces.  Each piece goes on a line with
+# what the catalog could not match: the names in its maintainer field or
+# its instrument or style field.  The output is UTF-8 whatever the locale,
+# which the build sandbox of Nix lacks.
+define check-catalog
+@guile --no-auto-compile -c \
+  '(begin (set-port-encoding! (current-output-port) "UTF-8") (for-each (lambda (entry) (format #t "~a: ~a~%" (car entry) (string-join (cdr entry) ", "))) (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote $(1)))))' \
+  >$(BUILD)/$(1).txt
+@build-aux/report-failures.sh $(BUILD)/$(1).txt \
+  "$$(guile --no-auto-compile -c '(display (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote count)))')" \
+  '$(2)'
+endef
+
 .PHONY: check-typesetters
 check-typesetters: $(CATALOG) ## Fail if a typesetter of a piece has no entry in catalog/typesetters.scm, listing them
-	@guile --no-auto-compile -c \
-	  '(begin (set-port-encoding! (current-output-port) "UTF-8") (for-each (lambda (entry) (format #t "~a: ~a~%" (car entry) (string-join (cdr entry) ", "))) (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote unknown-typesetters))))' \
-	  >$(BUILD)/unknown-typesetters.txt
-	@build-aux/report-failures.sh $(BUILD)/unknown-typesetters.txt \
-	  "$$(guile --no-auto-compile -c '(display (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote count)))')" \
-	  'pieces name a typesetter that has no entry in catalog/typesetters.scm'
+	$(call check-catalog,unknown-typesetters,pieces name a typesetter that has no entry in catalog/typesetters.scm)
+
+.PHONY: check-instruments
+check-instruments: $(CATALOG) ## Fail if no instrument in catalog/instruments.scm matches the instrument field of a piece, listing them
+	$(call check-catalog,unknown-instruments,pieces have an instrument field that no instrument in catalog/instruments.scm matches)
+
+.PHONY: check-styles
+check-styles: $(CATALOG) ## Fail if no style in catalog/styles.scm matches the style field of a piece, listing them
+	$(call check-catalog,unknown-styles,pieces have a style field that no style in catalog/styles.scm matches)
 
 .PHONY: summary
 summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown

@@ -1,7 +1,7 @@
 ;;; Catalog of the archive, which site/haunt.scm builds the website from:
 ;;; the metadata of every piece, as build-aux/engrave-piece.sh writes it,
-;;; joined with the composers, the typesetters, and the collections in
-;;; catalog/.
+;;; joined with the composers, the typesetters, the instruments, the
+;;; styles, and the collections in catalog/.
 ;;; site/site.mk runs it from the root of the repository as
 ;;;
 ;;;   guile --no-auto-compile site/catalog.scm VERSION LIST
@@ -20,17 +20,24 @@
 ;;;   unknown-typesetters
 ;;;                 Path of each piece whose maintainer field names someone
 ;;;                 whom no typesetter matches, followed by those names
-;;;   styles        Styles of the pieces
-;;;   instruments   Instruments of the pieces
+;;;   instruments   Key of each instrument of a piece and its name
+;;;   unknown-instruments
+;;;                 Path of each piece whose instrument field matches no
+;;;                 instrument, followed by the field
+;;;   styles        Key of each style of a piece and its name
+;;;   unknown-styles
+;;;                 Path of each piece whose style field matches no style,
+;;;                 followed by the field
 ;;;   collections   Key, title, and Mutopia IDs of each collection
 ;;;   pieces        Pieces that engraved
 ;;;
 ;;; A piece takes each field from the header field mutopiaX when it has
-;;; text and from X otherwise, and its typesetters from the names in its
+;;; text and from X otherwise, its typesetters from the names in its
 ;;; maintainer field, as catalog/schema.scm matches them to the entries of
-;;; catalog/typesetters.scm.  Names of an instrument or a style that
-;;; differ only in case or punctuation take the spelling that most pieces
-;;; use.  The lists are sorted, and the pieces by path.
+;;; catalog/typesetters.scm, and its instruments and styles from the words
+;;; of its instrument and style fields, as catalog/schema.scm matches them
+;;; to the entries of catalog/instruments.scm and catalog/styles.scm.  The
+;;; lists are sorted, and the pieces by path.
 
 (use-modules (ice-9 match)
              (ice-9 textual-ports)
@@ -44,6 +51,8 @@
 (primitive-load "catalog/schema.scm")
 (primitive-load "catalog/composers.scm")
 (primitive-load "catalog/typesetters.scm")
+(primitive-load "catalog/instruments.scm")
+(primitive-load "catalog/styles.scm")
 
 ;; Value of KEY in ALIST, or #f
 (define (ref alist key)
@@ -219,23 +228,21 @@
     (let ((i (string-contains footer "Mutopia-" start)))
       (and i (or (at (+ i 8)) (loop (1+ i)))))))
 
-;; Instruments of a piece, from the list in its header separated by commas.
-;; A comma that a closing parenthesis follows before any opening one, as
-;; in Voice (Soprano, Alto), stays in its name.
-(define (instruments-of text)
-  (define (split? i)
-    (and (char=? (string-ref text i) #\,)
-         (let ((next (string-index text (char-set #\( #\)) (1+ i))))
-           (not (and next (char=? (string-ref text next) #\)))))))
-  (let loop ((i (1- (string-length text))) (end (string-length text)) (names '()))
-    (define (with-name start)
-      (let ((name (string-trim-both (substring text start end))))
-        (if (string-null? name) names (cons name names))))
-    (cond ((< i 0) (with-name 0))
-          ((split? i) (loop (1- i) i (with-name (1+ i))))
-          (else (loop (1- i) end names)))))
+;; Field TEXT of the kind KIND, instrument or style, split as
+;; category-parts splits it, with each key as a string, or #f for no TEXT
+(define (parts-of kind text)
+  (and text
+       (map (match-lambda
+              ((key . match) (cons (symbol->string key) match))
+              (between between))
+            (category-parts kind text))))
 
-;; Piece of the metadata META, with its instruments and style as given
+;; Keys of the matches in PARTS, each once
+(define (keys-of parts)
+  (delete-duplicates (filter-map (lambda (part) (and (pair? part) (car part)))
+                                 (or parts '()))))
+
+;; Piece of the metadata META
 (define (piece-of meta)
   (let* ((header (or (ref meta 'header) '()))
          (text (lambda fields (any (cut header-text header <>) fields)))
@@ -243,7 +250,9 @@
          (footer (text 'footer))
          (published (and footer (publication footer)))
          (maintainer (text 'maintainer))
-         (typesetters (if maintainer (maintainer-typesetters maintainer) '())))
+         (typesetters (if maintainer (maintainer-typesetters maintainer) '()))
+         (instrument-parts (parts-of 'instrument (text 'instrument)))
+         (style-parts (parts-of 'style (text 'style))))
     (filter
      cdr
      `((path . ,path)
@@ -253,9 +262,14 @@
        (subtitle . ,(text 'subtitle))
        (opus . ,(text 'opus))
        (lyricist . ,(text 'lyricist 'poet))
+       ;; Instrument and style fields, each also as its parts, which join
+       ;; into the field, and as the keys of their matches
        (instrument . ,(text 'instrument))
-       (instruments . ,(instruments-of (or (text 'instrument) "")))
+       (instrument-parts . ,instrument-parts)
+       (instruments . ,(keys-of instrument-parts))
        (style . ,(text 'style))
+       (style-parts . ,style-parts)
+       (styles . ,(keys-of style-parts))
        (source . ,(text 'source))
        (license . ,(text 'license 'licence 'copyright))
        (date . ,(text 'date))
@@ -281,35 +295,6 @@
        (files . ,(ref meta 'files))
        (sizes . ,(ref meta 'sizes))))))
 
-;; Spelling of each name, given one name for each use, as a hash table:
-;; the spelling that most uses of its key take, and of those the last in
-;; order
-(define (spellings names)
-  (define (key name)
-    (string-join
-     (string-tokenize (string-map (lambda (c)
-                                    (if (char<=? #\A c #\Z) (char-downcase c) c))
-                                  name)
-                      (char-set-union (ucs-range->char-set 48 58)
-                                      (ucs-range->char-set 97 123)))
-     "-"))
-  (let ((uses (make-hash-table))
-        (table (make-hash-table)))
-    (for-each (lambda (name)
-                (hash-set! uses (key name) (cons name (hash-ref uses (key name) '()))))
-              names)
-    (hash-for-each
-     (lambda (key group)
-       (let* ((spellings (sorted-unique group))
-              (uses-of (lambda (spelling) (count (cut string=? spelling <>) group)))
-              (best (fold (lambda (spelling best)
-                            (if (>= (uses-of spelling) (uses-of best)) spelling best))
-                          (car spellings)
-                          spellings)))
-         (for-each (cut hash-set! table <> best) spellings)))
-     uses)
-    table))
-
 (define metadata
   (map (cut call-with-input-file <> read)
        (string-tokenize (call-with-input-file (caddr (command-line))
@@ -320,32 +305,35 @@
                               metadata))
         (lambda (a b) (string<? (ref a 'path) (ref b 'path)))))
 
-(define instrument-spellings
-  (spellings (append-map (cut ref <> 'instruments) engraved)))
-
-(define style-spellings
-  (spellings (filter-map (cut ref <> 'style) engraved)))
-
-;; Pieces with their spellings and collections
+;; Pieces with their collections
 (define pieces
   (map (lambda (piece)
          (let ((id (ref piece 'id)))
-           (map (match-lambda
-                  (('instruments . names)
-                   (cons 'instruments
-                         (map (cut hash-ref instrument-spellings <>) names)))
-                  (('style . style)
-                   (cons 'style (hash-ref style-spellings style)))
-                  (field field))
-                (append
-                 piece
-                 `((collections
-                    . ,(filter-map (lambda (collection)
-                                     (and id
-                                          (memv id (ref collection 'ids))
-                                          (ref collection 'key)))
-                                   collections)))))))
+           (append
+            piece
+            `((collections
+               . ,(filter-map (lambda (collection)
+                                (and id
+                                     (memv id (ref collection 'ids))
+                                     (ref collection 'key)))
+                              collections))))))
        engraved))
+
+;; Key of each instrument or style of the kind KIND of a piece, with its
+;; name, from the keys of the pieces in their field FIELD
+(define (used kind field)
+  (map (lambda (key)
+         (cons key (category-ref kind (string->symbol key) 'name)))
+       (sorted-unique (append-map (cut ref <> field) pieces))))
+
+;; Path of each piece whose field FIELD has text but no match in its
+;; parts, the field PARTS, followed by the text
+(define (unmatched field parts)
+  (filter-map (lambda (piece)
+                (and (ref piece field)
+                     (null? (keys-of (ref piece parts)))
+                     (list (ref piece 'path) (ref piece field))))
+              pieces))
 
 (write
  `((lilypond . ,(cadr (command-line)))
@@ -368,8 +356,10 @@
                      (let ((names (ref piece 'other-typesetters)))
                        (and (pair? names) (cons (ref piece 'path) names))))
                    pieces))
-   (styles . ,(sorted-unique (filter-map (cut ref <> 'style) pieces)))
-   (instruments . ,(sorted-unique (append-map (cut ref <> 'instruments) pieces)))
+   (instruments . ,(used 'instrument 'instruments))
+   (unknown-instruments . ,(unmatched 'instrument 'instrument-parts))
+   (styles . ,(used 'style 'styles))
+   (unknown-styles . ,(unmatched 'style 'style-parts))
    (collections . ,collections)
    (pieces . ,pieces)))
 (newline)

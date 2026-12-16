@@ -16,6 +16,7 @@
              (haunt html)
              (haunt site)
              (ice-9 format)
+             (ice-9 match)
              (srfi srfi-1)
              (srfi srfi-26)
              (sxml simple))
@@ -44,6 +45,8 @@
 (define pieces (ref catalog 'pieces '()))
 (define composers (ref catalog 'composers '()))
 (define typesetters (ref catalog 'typesetters '()))
+(define instruments (ref catalog 'instruments '()))
+(define styles (ref catalog 'styles '()))
 (define collections (ref catalog 'collections '()))
 
 ;;; Addresses
@@ -52,19 +55,10 @@
 (define (url . parts)
   (string-append site-path (string-join parts "/")))
 
-(define (slugify text)
-  (string-trim-both
-   (string-map (lambda (c)
-                 (if (or (char-alphabetic? c) (char-numeric? c))
-                     (char-downcase c)
-                     #\-))
-               text)
-   #\-))
-
 (define (piece-url piece) (url "piece" (ref piece 'path) ""))
 (define (composer-url key) (url "composer" key ""))
-(define (instrument-url name) (url "instrument" (slugify name) ""))
-(define (style-url name) (url "style" (slugify name) ""))
+(define (instrument-url key) (url "instrument" key ""))
+(define (style-url key) (url "style" key ""))
 (define (collection-url key) (url "collection" key ""))
 (define (typesetter-url key) (url "typesetter" key ""))
 
@@ -139,6 +133,29 @@
 
 (define (typesetter-name key)
   (ref (assoc-ref typesetters key) 'name key))
+
+(define (instrument-name key)
+  (or (assoc-ref instruments key) key))
+
+(define (style-name key)
+  (or (assoc-ref styles key) key))
+
+;; Instrument or style field from its PARTS, with the first match of each
+;; key a link to the page of the key, which Pagefind takes as a value of
+;; the filter KIND, instrument or style, by the name of the key.  A later
+;; match of the same key, as Soprano after Voice, stays text.
+(define (linked-parts kind parts name-of url-of)
+  (let loop ((parts parts) (linked '()))
+    (match parts
+      (() '())
+      ((((? string? key) . text) . rest)
+       (if (member key linked)
+           (cons text (loop rest linked))
+           (cons `(a (@ (href ,(url-of key))
+                        (data-pagefind-filter ,(string-append kind ":" (name-of key))))
+                     ,text)
+                 (loop rest (cons key linked)))))
+      ((text . rest) (cons text (loop rest linked))))))
 
 ;; Names of the typesetters of a piece: those of their entries, then the
 ;; names that the catalog lacks, as the maintainer field gives them
@@ -235,19 +252,18 @@
               (dl ,@(detail "Opus" (ref piece 'opus))
                   ,@(detail "Lyricist" (ref piece 'lyricist))
                   ,@(detail "Arranger" (ref piece 'arranger))
-                  ,@(apply term "Instrument"
-                           (append-map
-                            (lambda (name)
-                              `((a (@ (href ,(instrument-url name))
-                                      (data-pagefind-filter "instrument"))
-                                   ,name)
-                                " "))
-                            (ref piece 'instruments '())))
-                  ,@(let ((style (ref piece 'style)))
-                      (if style
-                          (term "Style" `(a (@ (href ,(style-url style))
-                                               (data-pagefind-filter "style"))
-                                            ,style))
+                  ,@(let ((parts (ref piece 'instrument-parts)))
+                      (if parts
+                          ;; The field as it is for the results of the search
+                          (apply term "Instrument"
+                                 '(@ (data-pagefind-meta "instrument"))
+                                 (linked-parts "instrument" parts
+                                               instrument-name instrument-url))
+                          '()))
+                  ,@(let ((parts (ref piece 'style-parts)))
+                      (if parts
+                          (apply term "Style"
+                                 (linked-parts "style" parts style-name style-url))
                           '()))
                   ,@(detail "Date of composition" (ref piece 'date))
                   ,@(detail "Source" (ref piece 'source))
@@ -452,10 +468,10 @@
                          composer-name composer-url)
             (index-pages "instrument" "Instruments"
                          (group-by (lambda (p) (ref p 'instruments '())))
-                         identity instrument-url)
+                         instrument-name instrument-url)
             (index-pages "style" "Styles"
-                         (group-by (lambda (p) (let ((s (ref p 'style))) (if s (list s) '()))))
-                         identity style-url)
+                         (group-by (lambda (p) (ref p 'styles '())))
+                         style-name style-url)
             (index-pages "collection" "Collections"
                          (group-by (lambda (p) (ref p 'collections '())))
                          collection-title collection-url)

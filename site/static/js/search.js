@@ -159,7 +159,7 @@ window.addEventListener("DOMContentLoaded", async () => {
     const item = document.createElement("li");
     item.append(element("a", data.meta.title, { href: data.url }));
     const about = category === "piece"
-      ? [data.filters.composer?.[0], (data.filters.instrument || []).join(", ")]
+      ? [data.filters.composer?.[0], data.meta.instrument]
           .filter(Boolean)
           .join(", ")
       : counted(Number(data.meta.pieces), "piece", "pieces");
