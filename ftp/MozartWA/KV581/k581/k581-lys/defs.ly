@@ -88,16 +88,10 @@ visibleNotes = {
   \override Stem   #'transparent = ##f
 }
 
-rf = #'(dynamic "rf")
-parentP = #'(columns (large "(") (dynamic "p") (large ")"))
-parentF = #'(columns (large "(") (dynamic "f") (large ")"))
 parentPP = #'(columns (large "(") (dynamic "pp") (large ")"))
 parentFF = #'(columns (large "(") (dynamic "ff") (large ")"))
 parentMP = #'(columns (large "(") (dynamic "mp") (large ")"))
 parentMF = #'(columns (large "(") (dynamic "mf") (large ")"))
-parentFP = #'(columns (large "(") (dynamic "fp") (large ")"))
-parentSF = #'(columns (large "(") (dynamic "sf") (large ")"))
-parentSFP = #'(columns (large "(") (dynamic "sfp") (large ")"))
 parentCresc = #'(columns (upright "(") (italic "cresc.") (upright ")"))
 parentDecresc = #'(columns (upright "(") (italic "decresc.") (upright ")"))
 

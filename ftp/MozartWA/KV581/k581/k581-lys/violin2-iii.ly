@@ -175,11 +175,11 @@ violinIIThirdMov =  \relative a' {
     |  fis) fis(  g)
     | fis2 r4
     | R2.
-    | b4(\rf  cis) r
+    | b4(\rfz  cis) r
     | R2.
 
 %%% 120
-    | cis4(\rf  d) r
+    | cis4(\rfz  d) r
     | R2.
     | fis,2.\p
     |  e8[( cis e cis e  d)]

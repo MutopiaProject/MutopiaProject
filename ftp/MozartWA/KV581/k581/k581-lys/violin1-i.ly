@@ -269,7 +269,7 @@ violinIFirstMov =  \relative e'' {
     | <a fis'>8 r d'-. r fis-. r a-. r
     | r4 c2(\fp  a8) r
     | fis-. r dis-. r c-. r a-. r
-    | r16  e[(\parentF fis gis]  a[ b cis! d!]   e)[ a,( b cis]  d[ e fis gis]
+    | r16  e[(-\parenthesize \f fis gis]  a[ b cis! d!]   e)[ a,( b cis]  d[ e fis gis]
 
 %%% 190
     |  a8[  e) cis'-. cis-.]  cis[(  a) e'-. e-.]

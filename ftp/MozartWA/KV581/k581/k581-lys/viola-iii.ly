@@ -193,7 +193,7 @@ violaThirdMov =  \relative e' {
     |  d) d(  e)
     | d2 r4
     | R2.
-    | fis4(\rf  g) r
+    | fis4(\rfz  g) r
     | R2.
     | << a2 \\ { g4( fis) } >> r
     | R2.
