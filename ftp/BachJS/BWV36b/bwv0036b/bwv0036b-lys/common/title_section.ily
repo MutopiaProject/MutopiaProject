@@ -6,7 +6,7 @@
         \override #'(font-name . "Linux Libertine O Bold")
         \line { \fromproperty #'header:mutopiatitle }
         \line { \fromproperty #'header:mutopiaopus }
-        \line { \fontsize #-1 \medium \fromproperty #'header:scoretype }
+        \line { \fontsize #-1 \normal-weight \fromproperty #'header:scoretype }
       }
       \column {
         \line { " " }

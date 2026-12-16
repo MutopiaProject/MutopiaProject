@@ -13,9 +13,9 @@
 \time 2/2 s1
 \time 4/4 s1*12
 \key sol \major
-\time 6/4 s1.*27 \bar "|:" s1.*6
+\time 6/4 s1.*27 \bar ".|:-|" s1.*6
 \firstAndSecondTime { s1. } { \time 4/4 s1 }
-\bar "|:" s1*2 s1 \firstAndSecondTime s1 s1
+\bar ".|:-|" s1*2 s1 \firstAndSecondTime s1 s1
 s1*6
 \key re \minor
 s1*4

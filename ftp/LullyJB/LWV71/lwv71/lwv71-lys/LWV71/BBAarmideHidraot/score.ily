@@ -8,7 +8,7 @@
       \newStaff << \global \dessus \includeNotes "violon2" >>
     >>
     \newStaffWithLyrics <<
-      %%\override Score.VerticalAxisGroup #'remove-first = ##t
+      %%\override Score.VerticalAxisGroup.remove-first = ##t
       {
         s1*5 s1*2 s2. s1*4 s2. s1*4 s2.*2 s1 s2.*3 s1*6 s2.
         \set Staff . voltaOnThisStaff = ##t
@@ -37,7 +37,7 @@
   >>
   \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

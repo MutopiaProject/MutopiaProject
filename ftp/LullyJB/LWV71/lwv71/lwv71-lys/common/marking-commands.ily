@@ -143,19 +143,19 @@
                        (markup  #:right-pad 1 #:instruments (char-markup)))))
 
 instrumentName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{
-     \set Staff . instrumentName = #(markup #:instrument-name $name)
+     \set Staff . instrumentName = #(markup #:instrument-name name)
    #})
 
 characterName =
-#(define-music-function (parser location name) (markup?)
+#(define-music-function (name) (markup?)
    #{
-     \set Staff . instrumentName = #(markup #:character-name $name)
+     \set Staff . instrumentName = #(markup #:character-name name)
    #})
 
 characterMark =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    #{
      s1*0 ^\markup { \null \translate #'(-4 . 2) \huge \smallCaps $name }
    #})
@@ -212,54 +212,54 @@ characterMark =
 %%%
 
 markUpBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #UP
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #UP
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 markDownBegin = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #LEFT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 markDownEnd = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #DOWN
-  \once \override Score . RehearsalMark #'self-alignment-X = #RIGHT
-  \once \override Score . RehearsalMark #'padding = #3
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
+  \once \override Score.RehearsalMark.padding = #3
 }
 
 
 segnoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #end-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #1
-  \once \override Score . RehearsalMark #'self-alignment-X = #0
-  \mark \markup \musicglyph #"scripts.segno"
+  \once \override Score.RehearsalMark.break-visibility = #end-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #1
+  \once \override Score.RehearsalMark.self-alignment-X = #0
+  \mark \markup \musicglyph "scripts.segno"
 }
 
 fineMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #-1
-  \once \override Score . RehearsalMark #'self-alignment-X = #1
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #-1
+  \once \override Score.RehearsalMark.self-alignment-X = #1
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup { \italic Fin. \translate #(cons -1 2) \null }
 }
 
 dalSegnoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #-1
-  \once \override Score . RehearsalMark #'self-alignment-X = #1
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #-1
+  \once \override Score.RehearsalMark.self-alignment-X = #1
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup { \italic "Dal Segno." \translate #(cons -1 2) \null }
 }
 
 dacapoMark = {
-  \once \override Score . RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score . RehearsalMark #'direction = #-1
-  \once \override Score . RehearsalMark #'self-alignment-X = #1
-  \once \override Score . RehearsalMark #'padding = #2
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #-1
+  \once \override Score.RehearsalMark.self-alignment-X = #1
+  \once \override Score.RehearsalMark.padding = #2
   \mark \markup { \italic "Da Capo." \translate #(cons -1 2) \null }
 }

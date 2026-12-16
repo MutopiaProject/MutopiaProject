@@ -377,6 +377,32 @@ scoreTitleMarkup = \markup \null
 #(define *book-title* (make-parameter ""))
 #(define *use-rehearsal-numbers* (make-parameter #f))
 
+#(define-markup-command (chapter-title layout props title) (markup?)
+   (interpret-markup layout props
+                     (markup #:column (#:vspace 3
+                                                #:pad-markup 3 #:fill-line (#:fontsize 5 title)))))
+
+#(define-markup-command (section-title layout props title) (markup?)
+   (interpret-markup layout props
+                     (markup #:column (#:vspace 1
+                                                #:fill-line (#:fontsize 3 title)
+                                                #:vspace 1))))
+
+#(define-markup-command (piece-title layout props title) (markup?)
+   (interpret-markup layout props
+                     (markup #:fill-line (#:override '(line-width . 80) title))))
+
+#(define-markup-command (rehearsal-number layout props number) (markup?)
+   (interpret-markup layout props
+                     (markup #:huge #:bold number)))
+
+#(define-markup-command (piece-title-with-number layout props number title)
+   (markup? markup?)
+   (interpret-markup layout props
+                     (markup #:rehearsal-number number
+                             #:hspace 1
+                             #:huge title)))
+
 useRehearsalNumbers =
 #(define-music-function (parser location use-numbers) (boolean?)
    (*use-rehearsal-numbers* use-numbers)
@@ -423,29 +449,3 @@ titledPiece =
        (add-toplevel-markup parser (markup #:piece-title (string-upper-case title))))
    (add-no-page-break parser)
    (make-music 'Music 'void #t))
-
-#(define-markup-command (chapter-title layout props title) (markup?)
-   (interpret-markup layout props
-                     (markup #:column (#:vspace 3
-                                                #:pad-markup 3 #:fill-line (#:fontsize 5 title)))))
-
-#(define-markup-command (section-title layout props title) (markup?)
-   (interpret-markup layout props
-                     (markup #:column (#:vspace 1
-                                                #:fill-line (#:fontsize 3 title)
-                                                #:vspace 1))))
-
-#(define-markup-command (piece-title layout props title) (markup?)
-   (interpret-markup layout props
-                     (markup #:fill-line (#:override '(line-width . 80) title))))
-
-#(define-markup-command (rehearsal-number layout props number) (markup?)
-   (interpret-markup layout props
-                     (markup #:huge #:bold number)))
-
-#(define-markup-command (piece-title-with-number layout props number title)
-   (markup? markup?)
-   (interpret-markup layout props
-                     (markup #:rehearsal-number number
-                             #:hspace 1
-                             #:huge title)))

@@ -18,7 +18,7 @@
   >>
   \layout {
     indent = \largeindent
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }

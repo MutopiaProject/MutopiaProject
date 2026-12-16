@@ -8,7 +8,7 @@
     \newStaffWithLyrics <<
       \set Staff . instrumentName = "S."
       \set Staff . shortInstrumentName = "S."
-      \override Score.VerticalAxisGroup #'remove-first = ##t
+      \override Score.VerticalAxisGroup.remove-first = ##t
       \global \basDessus \includeNotes "sidonie"
       %%{ s1*4 s1.*3 s1*2 s1*2 s1 s1.*2 s1*2 s2.*4 \break }
     >> \includeLyrics "paroles-sidonie"
@@ -23,7 +23,7 @@
   >>
   \layout {
     indent = \noindent
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

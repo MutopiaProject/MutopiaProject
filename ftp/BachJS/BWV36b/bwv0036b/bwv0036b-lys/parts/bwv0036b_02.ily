@@ -1,6 +1,6 @@
 pieceName = "2. RECITATIV."
-instInfo = #(format "~A, ~A"
-                    #'tenorName #'continuoName )
+instInfo = #(format #f "~A, ~A"
+                    tenorName continuoName )
 
 globalMarksBreaks = {
   s1*13 \bar "|."

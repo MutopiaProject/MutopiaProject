@@ -1,12 +1,11 @@
 %%%%%%%%%%%%% Act V %%%%%%%%%%%%%%%
-\pageBreakHack
 \markup \column {
   \act "ACTE V"
   \scene "SCENE PREMIÈRE.."
   \scenePersonnages \justify {
     MadameJourdain, Monsieur Jourdain.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Madame Jourdain."
   \texte \justify {
     Ah mon Dieu ! Miséricorde ! Qu'est-ce que c'est donc
@@ -198,7 +197,7 @@
   \scenePersonnages \justify {
     Dorante, Dorimène.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorante."
   \texte \justify {
     Oui, madame, vous verrez la plus plaisante chose
@@ -275,7 +274,7 @@
   \scenePersonnages \justify {
     Monsieur Jourdain, Dorante, Dorimène.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorante."
   \texte \justify {
     Monsieur, nous venons rendre hommage, madame
@@ -361,7 +360,7 @@
   \scenePersonnages \justify {
     Cléonte, Covielle, Monsieur Jourdain, etc.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorante."
   \texte \justify {
     Monsieur, nous venons faire la révérence à votre altesse,

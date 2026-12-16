@@ -1,5 +1,4 @@
 %%%%%%%%%%%%% Act IV %%%%%%%%%%%%%%%
-\pageBreakHack
 \markup \column {
   \act "ACTE IV"
   \scene "SCENE PREMIÈRE."
@@ -7,7 +6,7 @@
     Dorante, Dorimène, Monsieur Jourdain, Deux musiciens,
     une musicienne, laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Dorimène."
   \texte \justify {
     Comment, Dorante ? Voilà un repas tout à fait
@@ -223,7 +222,7 @@
     Madame Jourdain, Monsieur Jourdain, Dorimène, Dorante,
     Musiciens, Musicienne, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Madame Jourdain."
   \texte \justify {
     Ah, ah ! Je trouve ici bonne compagnie, et je vois bien

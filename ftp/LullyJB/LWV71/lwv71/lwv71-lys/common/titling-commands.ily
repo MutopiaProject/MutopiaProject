@@ -61,20 +61,20 @@
              (set! odd-label-header-table
                    (cons (list label text display-1st)
                          odd-label-header-table))
-             (collect-music-for-book parser
-                                     (make-music 'Music
-                                                 'page-marker #t
-                                                 'page-label label)))))
+             (collect-music-for-book
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label)))))
    (set! add-even-page-header-text
          (lambda (parser text display-1st)
            (let ((label (gensym "header")))
              (set! even-label-header-table
                    (cons (list label text display-1st)
                          even-label-header-table))
-             (collect-music-for-book parser
-                                     (make-music 'Music
-                                                 'page-marker #t
-                                                 'page-label label))))))
+             (collect-music-for-book
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label))))))
 
 #(define-markup-command (odd-header layout props) ()
    (header-markup-aux layout props #t))
@@ -87,9 +87,9 @@
 %%%
 \paper {
   tocTitleMarkup = \markup \column {
-    \vspace #2
+    \combine \null \vspace #2
     \fontsize #6 \fill-line { \line { TABLE DES MATIÈRES } }
-    \vspace #2
+    \combine \null \vspace #2
   }
   tocPieceMarkup = \markup \fill-line {
     \line-width-ratio #0.7 \fill-line {
@@ -105,24 +105,24 @@
 %%% Utilities for adding (no-)page breaks, toplevel markups
 %%%
 #(define-public (add-page-break parser)
-   (collect-music-for-book parser
-                           (make-music 'Music
-                                       'page-marker #t
-                                       'line-break-permission 'force
-                                       'page-break-permission 'force)))
+   (collect-music-for-book
+    (make-music 'Music
+                'page-marker #t
+                'line-break-permission 'force
+                'page-break-permission 'force)))
 
 #(define-public (add-no-page-break parser)
-   (collect-music-for-book parser
-                           (make-music 'Music
-                                       'page-marker #t
-                                       'page-break-permission 'forbid)))
+   (collect-music-for-book
+    (make-music 'Music
+                'page-marker #t
+                'page-break-permission 'forbid)))
 
 #(define-public (add-toplevel-markup parser text)
-   (collect-scores-for-book parser (list text)))
+   (collect-scores-for-book (list text)))
 
 #(define-public (add-toc-item parser markup-symbol text)
-   (collect-music-for-book parser
-                           (add-toc-item! markup-symbol text)))
+   (collect-music-for-book
+    (add-toc-item! markup-symbol text)))
 
 %%%
 %%% Rehearsal numbers
@@ -142,31 +142,31 @@
            (format #f "~a-~a" major-number minor-number))))
 
 #(define-public (add-rehearsal-number parser)
-   (collect-scores-for-book parser
-                            (list (markup #:huge #:bold (rehearsal-number)))))
+   (collect-scores-for-book
+    (list (markup #:huge #:bold (rehearsal-number)))))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Title page
 %%%
 \paper {
   bookTitleMarkup = \markup \when-property #'header:title \column {
-  \vspace #8
+  \combine \null \vspace #8
   \fill-line { \fontsize #10 \italic \fromproperty #'header:composer
 }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #10 \italic \fromproperty #'header:poet }
-\vspace #8
+\combine \null \vspace #8
 \fill-line { \fontsize #12 \fromproperty #'header:title }
-\vspace #8
-\fill-line { \postscript #"-20 0 moveto 40 0 rlineto stroke" }
-\vspace #8
+\combine \null \vspace #8
+\fill-line { \postscript "-20 0 moveto 40 0 rlineto stroke" }
+\combine \null \vspace #8
 \fill-line { \fontsize #5 \fromproperty #'header:opus }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #5 \fromproperty #'header:date }
-\vspace #1
+\combine \null \vspace #1
 \fill-line {
   \when-property #'header:arrangement \column {
-    \vspace #5
+    \combine \null \vspace #5
     \fill-line { \fontsize #3 \fromproperty #'header:arrangement }
   }
 }

@@ -10,13 +10,13 @@ inlineScoreTenorClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {
           \column \center-align {
             "The notes"
             \line { "written thus:" }
           }
         }
+        \new Voice = "upper"
         \relative c {
           \clef "neomensural-c4"
           \cadenzaOn
@@ -63,8 +63,8 @@ inlineScoreCounterTenorClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {"when written thus:" }
+        \new Voice = "upper"
         \relative c {
           \clef "neomensural-c3"
           \cadenzaOn
@@ -106,8 +106,8 @@ inlineScoreSopranoClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {"when written thus:" }
+        \new Voice = "upper"
         \relative c'{
           \clef "neomensural-c1"
           \cadenzaOn

@@ -1,5 +1,5 @@
-\version "2.12.0"
-\relative {
+\version "2.26.0"
+\relative c' {
   \time 2/4
   \key a \major
   %    \cbDivide
@@ -23,12 +23,12 @@
     gs(\> b) e,-. d-. cs( e) a-. c,-. |
     b( e) gs-. b, a( cs) b-. a-.\! |
     gs8-. \p r <gs'' e>8.( \downbow \ff <fss ds>16)\< |
-    <gs e>8-. <cs a>([ <b gs>)]\! \times 2/3 { <a fs>16( <gs es> <a fs>) } |
+    <gs e>8-. <cs a>([ <b gs>)]\! \tuplet 3/2 { <a fs>16( <gs es> <a fs>) } |
     <a fs>8\> <gs e>16( <fs b,>\! <e gs,>8-.) \p r |
 
 %%%%% measure 14 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     <cs'=''' a>8.( \ff <bs gs>16 <cs a>8) <d fs,>-.-> |
-    <cs e,>-. \noBeam \times 2/3 { <b d,>16( <as cs,> <b d,>) } <cs e,>8-.\> <b d,>16*2/3([ <a cs,> <gs b,>)]\! |
+    <cs e,>-. \noBeam \tuplet 3/2 { <b d,>16( <as cs,> <b d,>) } <cs e,>8-.\> <b d,>16*2/3([ <a cs,> <gs b,>)]\! |
     <a cs,>8-. \p r <gs e>8.(\< \downbow \ff <fss ds>16 |
     <gs e>8-.)\noBeam <a fs>-.\! <cs a>8.( <bs gs>16 |
     <cs a>8-.) fs16-.[ \p ds-.] bs( ds) cs-. gs-. |
@@ -183,10 +183,10 @@
   gs8-.\p r <gs''='' e>8.(\downbow \ff \< <fss ds>16) |
 
 %%%%% measure 69 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  <gs e>8-. <a cs>([\! <b gs>)] \times 2/3 { <a fs>16([ <gs es> <a fs>)] } |
+  <gs e>8-. <a cs>([\! <b gs>)] \tuplet 3/2 { <a fs>16([ <gs es> <a fs>)] } |
   <a fs>8-.\> <gs e>16( <fs b,>\! <e gs,>8-.) \p r8 |
   <a cs>8.( \ff <gs bs>16 <a cs>8)\noBeam <fs d'>-.-> |
-  <e cs'>-. \times 2/3 { <d b'>16([ <cs as'> <d b'>)] } <e cs'>8-. <d b'>16*2/3([\> <cs a'> <b gs'>)] |
+  <e cs'>-. \tuplet 3/2 { <d b'>16([ <cs as'> <d b'>)] } <e cs'>8-. <d b'>16*2/3([\> <cs a'> <b gs'>)] |
   <cs a'>8-. \p r <e gs>8.( \ff \< <fss ds>16 |
 
 %%%%% measure 74 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

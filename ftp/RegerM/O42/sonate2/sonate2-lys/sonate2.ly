@@ -3,7 +3,7 @@
 % by Max Reger, Op 42
 % 7/25/2008 CB
 
-\version "2.12.0"
+\version "2.26.0"
 
 \include "english.ly"
 
@@ -13,8 +13,8 @@
   bottom-margin = 	0.25\in
   left-margin = 	0.7\in
   line-width = 		7.25\in
-  %  between-system-space = 0.5\cm
-  %  between-system-padding = #0.5
+  %  obsolete-between-system-space = 0.5\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  %  obsolete-between-system-padding = #0.5  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
 }
 
 \header {
@@ -33,7 +33,7 @@
   maintainer = "Carl M. Bolstad"
   maintainerEmail = "ordinaryguy@zipcon.net"
   footer = "Mutopia-2009/02/15-1522"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "functions.ly"
@@ -48,10 +48,7 @@
   \include "music.1.ly"
   \layout { raggedlast = ##t }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 72 4)
-    }
+    \tempo 4 = 72
   }
 }
 
@@ -65,10 +62,7 @@
   \layout { raggedlast = ##t }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 108 8)
-    }
+    \tempo 4. = 36
   }
 
 }
@@ -84,9 +78,6 @@
 
   \layout { raggedlast = ##t }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 192 8)
-    }
+    \tempo 4. = 64
   }
 }
