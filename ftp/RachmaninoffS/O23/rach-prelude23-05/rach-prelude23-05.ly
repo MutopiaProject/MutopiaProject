@@ -91,7 +91,6 @@ dyn =
   ragged-last = ##f
   ragged-bottom = ##f
   ragged-last-bottom = ##f
-  page-count = #6
 }
 
 \header {
