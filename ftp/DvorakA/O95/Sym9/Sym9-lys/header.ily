@@ -39,7 +39,6 @@ commonConductor = {
   \tag #'part \override Score.Hairpin #'to-barline =##f
   \tag #'part \compressFullBarRests
   \override Score.Hairpin #'minimum-length = #4
-  \override Score.TextScript #'whiteout = ##t
   \override Score.CombineTextScript #'whiteout = ##t
   \override Score.RehearsalMark #'padding = #2.0
   \set Score.markFormatter = #format-mark-box-numbers
