@@ -108,7 +108,6 @@
       \keepWithTag #'part \new Staff \with { instrumentName = #"Cymbal" }
       << \cymbalmF \conductormF >>
       \header {piece = \markup\huge"Movement IV"}
-      \layout { system-count = 4 }
     }
   } %}
 }
