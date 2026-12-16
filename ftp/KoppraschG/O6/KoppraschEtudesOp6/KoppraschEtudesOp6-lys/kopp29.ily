@@ -22,33 +22,33 @@ koppTwentyNine = \relative c''
   c \clef treble e''[\p c g] e \clef bass c,[\f d e] |
   f \clef treble f''[\p c a] f f,[\f g a] |
   b f''[\p d b] g g,[\f a b] |
-  c c'[\p g e] c4 r\fermata | \bar "||:" \break
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score.RehearsalMark #'direction = #DOWN
-  \once \override Score.RehearsalMark #'font-size = 0
-  \once \override Score.RehearsalMark #'self-alignment-X = #right
+  c c'[\p g e] c4 r\fermata | \bar ".|:-||" \break
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.font-size = 0
+  \once \override Score.RehearsalMark.self-alignment-X = #right
   \mark \markup{\bold {Fine} }
 
   \repeat volta 2
   {
-    \partial 4 \times 2/3 {e8( fis gis)} |
-    \times 2/3 {a( e) a} \times 2/3 {c( b) a} \times 2/3 {b( e,) b'} \times 2/3 {d( c) b} |
-    \times 2/3 {c( e) a,-.} \times 2/3 {c( e) a,-.} \times 2/3 {b( e) e,-.} \times 2/3 {b'( e) e,-.} |
-    \times 2/3 {a( e) a} \times 2/3 {c( b) a} \times 2/3 {b( e,) b'} \times 2/3 {d( c) b} |
-    \times 2/3 {c( e) a,-.} \times 2/3 {b( e) e,-.} a4
+    \partial 4 \tuplet 3/2 {e8( fis gis)} |
+    \tuplet 3/2 {a( e) a} \tuplet 3/2 {c( b) a} \tuplet 3/2 {b( e,) b'} \tuplet 3/2 {d( c) b} |
+    \tuplet 3/2 {c( e) a,-.} \tuplet 3/2 {c( e) a,-.} \tuplet 3/2 {b( e) e,-.} \tuplet 3/2 {b'( e) e,-.} |
+    \tuplet 3/2 {a( e) a} \tuplet 3/2 {c( b) a} \tuplet 3/2 {b( e,) b'} \tuplet 3/2 {d( c) b} |
+    \tuplet 3/2 {c( e) a,-.} \tuplet 3/2 {b( e) e,-.} a4
   } \break
   \repeat volta 2
   {
-    \times 2/3 {a8(_\markup{\italic "cresc."} b) cis} |
-    \times 2/3 {d( a) d-.} \times 2/3 {e( a,) e'-.} \times 2/3 {f( a,) f'-.} \times 2/3 {e( a,) e'-.} |
-    \times 2/3 {d( a) d-.} \times 2/3 {c( a) c-.} \times 2/3 {b( e,) e'-.} \times 2/3 {b( e,) e'-.} |
-    \times 2/3 {a,( e) a-.} \times 2/3 {c( b) a-.} \times 2/3 {b( e,) b'-.} \times 2/3 {d( c) b-.} |
-    \times 2/3 {c( e) e,-.} \times 2/3 {b'( e) e,-.} a4
+    \tuplet 3/2 {a8(_\markup{\italic "cresc."} b) cis} |
+    \tuplet 3/2 {d( a) d-.} \tuplet 3/2 {e( a,) e'-.} \tuplet 3/2 {f( a,) f'-.} \tuplet 3/2 {e( a,) e'-.} |
+    \tuplet 3/2 {d( a) d-.} \tuplet 3/2 {c( a) c-.} \tuplet 3/2 {b( e,) e'-.} \tuplet 3/2 {b( e,) e'-.} |
+    \tuplet 3/2 {a,( e) a-.} \tuplet 3/2 {c( b) a-.} \tuplet 3/2 {b( e,) b'-.} \tuplet 3/2 {d( c) b-.} |
+    \tuplet 3/2 {c( e) e,-.} \tuplet 3/2 {b'( e) e,-.} a4
   }
   \partial 8*5 r2\fermata r8 \bar "|."
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score.RehearsalMark #'direction = #DOWN
-  \once \override Score.RehearsalMark #'font-size = 0
-  \once \override Score.RehearsalMark #'self-alignment-X = #right
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.direction = #DOWN
+  \once \override Score.RehearsalMark.font-size = 0
+  \once \override Score.RehearsalMark.self-alignment-X = #right
   \mark \markup{\bold {Da Capo al Fine.} }
 }

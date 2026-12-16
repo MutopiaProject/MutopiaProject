@@ -179,13 +179,13 @@ ksf = { \override Staff.KeySignature #'transparent = ##f }
 
         \tbt
         \times 2/3 {r8 <fad' la'>[\( <sol' si'>]}{\acciaccatura re'' }\times 2/3 {<la' do''>[<sold' si'><la' do''>]\)} <do'' mi''^^>16 [<do'' mi''^^>8 <si' re''>16]
-        <sol' si'>4 #(set-octavation 1)\times 2/3 {r8 <re'' re'''-.>[<mi'' mi'''-.>]} \times 2/3 {\stemUp <fad'' fad'''-.><sol'' sol'''-.><la'' la'''-.>}
+        <sol' si'>4 #(set-octavation 1) \times 2/3 {r8 <re'' re'''-.>[<mi'' mi'''-.>]} \times 2/3 {\stemUp <fad'' fad'''-.><sol'' sol'''-.><la'' la'''-.>}
 
 
 
         <si'' re''' sol''' si'''>4\mf\arpeggio <sol'' si'' re''' sol'''>\arpeggio <mi'' sol'' do''' mi'''>\arpeggio #(set-octavation 0)
         <re'' sol'' si'' re'''>4..\arpeggio <mi'' mi'''>16 <re'' re'''>4
-        #(set-octavation 1)<si'' mi''' sol''' si'''>4\arpeggio <sol'' si'' mi''' sol'''>\arpeggio <mi'' sol'' si'' mi'''>\arpeggio #(set-octavation 0)
+        #(set-octavation 1) <si'' mi''' sol''' si'''>4\arpeggio <sol'' si'' mi''' sol'''>\arpeggio <mi'' sol'' si'' mi'''>\arpeggio #(set-octavation 0)
         <red'' fad'' si'' red'''>4..\arpeggio <mi'' mi'''>16 <red'' red'''>4
 
 
@@ -194,7 +194,7 @@ ksf = { \override Staff.KeySignature #'transparent = ##f }
         \times 2/3 {<fad'' fad'''>(<la'' la'''>8)}
         \times 2/3 {<do''' do''''>4 <mib''' mib''''>8}
         \times 2/3 {<re''' re''''-> >4_"poco rall." (<sol''' sol''''>8)} #(set-octavation 0) r4 r4
-        #(set-octavation 1)\times 2/3 {<la'' la'''-> >(<re''' re''''-> >8)}#(set-octavation 0) r4 r4 \bar "||" \key sol \minor \time 4/4
+        #(set-octavation 1) \times 2/3 {<la'' la'''-> >(<re''' re''''-> >8)}#(set-octavation 0) r4 r4 \bar "||" \key sol \minor \time 4/4
 
 
         \override Score.RehearsalMark #'break-align-symbol = #'time-signature \mark \markup {\hspace #0 \raise #3.5 "Tempo Primo"}

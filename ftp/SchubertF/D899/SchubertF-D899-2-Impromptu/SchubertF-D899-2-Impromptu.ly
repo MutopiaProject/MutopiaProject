@@ -106,8 +106,8 @@ STEMCR = {
   \once \override Stem #'flag-style = #'no-flag
 }
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- MARKUP
 CODA       = \markup { \bold \large "Coda" }
 BENMARCATO = \markup { \bold \large \italic "ben marcato" }

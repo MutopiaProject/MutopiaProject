@@ -1,6 +1,6 @@
 \include "HornNotes.ily"
 
-\version "2.11.40"
+\version "2.26.0"
 
 \paper
 {
@@ -16,12 +16,12 @@ instrument = "Horn"
   \new StaffGroup
   \with
   {
-    \override SpanBar #'glyph-name = #":"
+    \override SpanBar.glyph-name = #";"
   }
   {
     \new Staff = horn
     {
-      #(set-accidental-style 'modern)
+      \accidentalStyle modern
       \set Score.skipBars = ##t
       \clef treble
       << \hornNotes \outline >>

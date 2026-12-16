@@ -157,7 +157,7 @@ upper = \relative c' {
   e4.-> b16 b e4 g |
   b4.-> e,16 e g4 b |
   \key e \major
-  #(set-octavation 1) \grace {b16([ e gis]} b16\pp)( a gis a b a gis fis e fis gis fis e b gis b) #(set-octavation 0)|
+  #(set-octavation 1) \grace {b16([ e gis]} b16\pp)( a gis a b a gis fis e fis gis fis e b gis b) #(set-octavation 0) |
   %bar100:
   e (b gis b e b gis b e, fis gis fis e b gis b) |
   e (b gis b e b gis b e, fis gis fis e b gis b) |

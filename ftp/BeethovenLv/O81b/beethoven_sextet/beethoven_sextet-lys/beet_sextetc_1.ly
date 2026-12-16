@@ -3,7 +3,7 @@ CelloI = \relative c
   \key ees \major
   \clef bass
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \repeat volta 2 {
     ees4\f r r2

@@ -131,8 +131,8 @@ PSLURHLIM =
 #(define-music-function (parser location beg-end) (number?)
    #{ \once \override PhrasingSlur #'height-limit = #$beg-end #})
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- SUPPRESSION ET RETABLISSEMENT DU "dash"
 DTSDASHNO = \override DynamicTextSpanner #'dash-period = #-1
 DTSDASHOK = \override DynamicTextSpanner #'dash-period = #2.0

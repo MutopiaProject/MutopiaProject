@@ -3,7 +3,7 @@ CelloII = \relative c
   \key aes \major
   \clef bass
   \time 2/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
 
   % Page 8

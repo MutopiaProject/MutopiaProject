@@ -1,4 +1,4 @@
-\version "2.10.0"
+\version "2.26.0"
 
 \include "violin1.ly"
 \include "violin2.ly"
@@ -26,7 +26,7 @@ mvtOne = \new StaffGroup <<
     \layout {}
   }
   \paper {
-    #(layout-set-staff-size (* 4.4 mm))
+    #(layout-set-absolute-staff-size (* 4.4 mm))
     %%system-count = 20 %% can't do this for letter
     ragged-bottom = ##f
     ragged-last-bottom = ##f
@@ -37,7 +37,7 @@ mvtOne = \new StaffGroup <<
   \score {
     \iftop \unfoldRepeats \withmidi \mvtOne
     \midi {
-      \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) }
+      \tempo 4 = 144
     }
   }
 }

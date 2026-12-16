@@ -1,5 +1,5 @@
 %Viola 2, 1st movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondViolaFirstMovement =
 {
@@ -10,11 +10,11 @@ SecondViolaFirstMovement =
     ees8\p ees4 ees ees ees8~ |
     \repeat volta 2 {
       ees ees4 ees ees ees8( |
-      d) d4 \deprecatedcresc d d d8( |
+      d) d4 d\cresc d d8( |
       c)\f c4 c8( ees) ees4 ees8~ |
       ees ees4\p ees ees ees8~ |
       ees ees4 ees ees ees8_( |
-      \deprecatedcresc ces') ces4 ces ces ces8( |
+      ces'\cresc) ces4 ces ces ces8( |
       bes)\f bes4 bes bes bes8~ |
       bes g16\( ees g ees g ees \repeat "tremolo" 4 {g ees\)} |
       fis\sf\( ees fis ees \repeat "tremolo" 6 {g ees\)} |
@@ -24,8 +24,8 @@ SecondViolaFirstMovement =
       fis\sf\( ees fis ees \repeat "tremolo" 6 {g ees\)} |
       fis\sf\( ees fis ees \repeat "tremolo" 6 {g ees\)} |
       \repeat "tremolo" 4 {a(\p ges)} \repeat "tremolo" 4 {aes!( f)} |
-      \repeat "tremolo" 4 {g!( bes)} \deprecatedcresc \repeat "tremolo" 4 {aes( ces)} |
-      \repeat "tremolo" 4 {bes( des)} \deprecatedcresc \repeat "tremolo" 4 {c!( ees)} |
+      \repeat "tremolo" 4 {g!( bes)} <>\cresc \repeat "tremolo" 4 {aes( ces)} |
+      \repeat "tremolo" 4 {bes( des)} <>\cresc \repeat "tremolo" 4 {c!( ees)} |
       \repeat "tremolo" 4 {d!(\f f)} ees( c ees c aes c aes c) |
 
       %% Bar 20
@@ -42,44 +42,44 @@ SecondViolaFirstMovement =
       c4 c16-. c-. des-. b-. c2~ |
       c4 c16-. c-. des-. b-. c2~ |
       c8 c( bes! a bes c des d! |
-      \deprecatedcresc ees f, g aes bes c d ees) |
+      ees\cresc f, g aes bes c d ees) |
       ees4(\f bes g ees |
-      \deprecateddim g,1) |
+      g,1\dim) |
       aes1(\p |
       g8) <ees g>4 <ees g> <ees g> <ees g>8~ |
       \set doubleSlurs = ##t
       <ees g> <ees g>4 <ees g> <ees g> <ees g>8( |
-      \deprecatedcresc <d g>) <d g>4 <d g> <d g> <d g>8( |
+      <d g>\cresc) <d g>4 <d g> <d g> <d g>8( |
 
       %% Bar 40
       <des g>)\f <des g>4 <des g> <des g> <des g>8( |
       <g bes>)\p <g bes>4 <g bes> <g bes> <g bes>8~ |
       <g bes> <g bes>4 <g bes> <g bes> <g bes>8( |
-      \deprecatedcresc <f bes>) <f bes>4 <f bes>8( <g bes>)\f <g bes>4 <g bes>8~ |
+      <f bes>\cresc) <f bes>4 <f bes>8( <g bes>)\f <g bes>4 <g bes>8~ |
       \set doubleSlurs = ##f
       <g bes> <g bes>4 <g bes>8 \repeat "tremolo" 4 {e'16( g)} |
       f8 r r4 r c,(\< |
       des\!\> c8)\! r r4 c\<( |
       des\!\> c8)\! r r2 |
       r c2:16\mf |
-      c4:16 des2:16\sf \deprecatedcresc ees4:16_\markup{\dynamic "sf"} |
+      c4:16 des2:16\sf ees4:16\cresc_\markup{\dynamic "sf"} |
       ees4:16 f2:16_\markup{\dynamic "sf"} g4:16_\markup{\dynamic "sf"} |
       g4:16 c4:16 bes4:16 a4:16 |
       a8\! r d'16\p-. d-. ees-. cis-. d2~ |
       d4 d16-. d-. ees-. cis-. d2~ |
-      d4 d16-. d-. ees-. cis-. \deprecateddim d2~ |
+      d4 d16-. d-. ees-. cis-. d2\dim~ |
       d4\! r r2 |
       r r4 a,\pp( |
       g2)~ g8 d-.( d-. d-.) |
-      \deprecatedcresc bes'2~ bes8( d ees e) |
+      bes'2\cresc~ bes8( d ees e) |
       f16\p\( d f d f, d f d \repeat "tremolo" 4 {f d\)} |
 
       %% Bar 60
       \repeat "tremolo" 4 {f\( d} \repeat "tremolo" 4 {f d\)} |
-      \deprecatedcresc \repeat "tremolo" 4 {g\( e} \repeat "tremolo" 4 {g e} |
+      <>\cresc \repeat "tremolo" 4 {g\( e} \repeat "tremolo" 4 {g e} |
       \repeat "tremolo" 4 {g e} \repeat "tremolo" 4 {g e\)} |
       \repeat "tremolo" 4 {a\f\( f} \repeat "tremolo" 4 {a f\)} |
-      \repeat "tremolo" 4 {a f\(} \deprecatedcresc \repeat "tremolo" 4 {a f\)} |
+      \repeat "tremolo" 4 {a f\(} <>\cresc \repeat "tremolo" 4 {a f\)} |
       \repeat "tremolo" 4 {a\ff\( c} \repeat "tremolo" 4 {a c\)} |
       ees,16(\sf f ees f) ees(\sf f ees f) ees(\sf f ees f) ees(\sf f ees f) |
       ees(\sf f ees f) ees(\sf f ees f) ees(\sf f ees f ees f ees f) |
@@ -106,7 +106,7 @@ SecondViolaFirstMovement =
       ees c a ees ees a c f |
       a c, c a bes d d a' |
       d, bes' d, a' d, bes' r4 |
-      \deprecatedcresc \repeat "tremolo" 4 {g,16\(^\markup{\bold\italic "arco"} bes} \repeat "tremolo" 4 {g bes} |
+      <>\cresc \repeat "tremolo" 4 {g,16\(^\markup{\bold\italic "arco"} bes} \repeat "tremolo" 4 {g bes} |
       g bes d bes \repeat "tremolo" 6 {g bes\)} |
       \repeat "tremolo" 4 {d\f\( bes} f'8\) r r4 |
       R1 |
@@ -120,7 +120,7 @@ SecondViolaFirstMovement =
       ees8) r r ees\f( d ees f d) |
       ees8 r r ees( d ees f d) |
       ees4( f) ees( f) |
-      \deprecatedcresc ees8( f) ees( f) ees-. f-. ees-. g-. |
+      ees8\cresc( f) ees( f) ees-. f-. ees-. g-. |
       f8\ff r bes'-. g-. f-. d-. bes-. g-. |
       f2~\accent f8 bes16 bes bes bes bes bes |
       bes8 r r4 r2 |
@@ -180,9 +180,9 @@ SecondViolaFirstMovement =
     c8 r <g' bes>4-.(\accent <g bes>-.\accent <g bes>-.)\accent |
     r <f aes>-.(\accent <f aes>-.\accent <f aes>-.)\accent |
     r g-.(\accent\f g-.\accent g-.)\accent |
-    r \deprecateddim aes-.( aes-. aes-.) |
+    r aes\dim-.( aes-. aes-.) |
     r des,\mf-.( des-. des-.) |
-    r \deprecateddim g-.( g-. g-.) |
+    r g\dim-.( g-. g-.) |
     r des\p-.( des-. des-.) |
     R1*9 |
     f'1~\sfp |
@@ -222,15 +222,15 @@ SecondViolaFirstMovement =
     ces ces4 ces ces ces8~ |
     ces ces4 ces ces ces8( |
     c!) c4 c c c8( |
-    g) g4 \deprecatedcresc g g g8~ |
+    g) g4 g\cresc g g8~ |
     g g4 g g g8( |
     aes) f4\mf f f f8~ |
-    f f4 f \deprecatedcresc f f8( |
+    f f4 f f\cresc f8( |
     ees) ees4 ees g g8( |
     a) a4 a8( f)\< f4 f8~\! |
     f r r4 r2 |
     ees16\f( d c d ees f g aes! g f ees d c d ees e) |
-    f( ees! d ees f g \deprecatedcresc aes bes aes g f ees d c d ees) |
+    f( ees! d ees f g aes\cresc bes aes g f ees d c d ees) |
     f( e f g aes g aes bes) c(\ff bes c d ees! f g a |
     bes8) c,16( bes d c ees d) f( e g f aes g f ees) |
     d_\markup{\bold\italic "sempre" \dynamic "ff"}( c ees d f ees d c) bes( a bes b c bes aes g) |
@@ -240,24 +240,24 @@ SecondViolaFirstMovement =
     f( ees d c d ees f g) f(\< ees d c bes aes! g f\! |
     ees8) ees4\p ees ees ees8~ |
     ees ees4 ees ees ees8( |
-    \deprecatedcresc d) d4 d d d8( |
+    d\cresc) d4 d d d8( |
     c) c4\f c8( ees) ees4 ees8~ |
     ees ees4\p ees ees ees8~ |
     ees ees4 ees ees ees8( |
-    \deprecatedcresc ces') ces4 ces ces ces8( |
+    ces'\cresc) ces4 ces ces ces8( |
     bes) bes4\f bes bes bes8~ |
     bes g16\( ees g ees g ees \repeat "tremolo" 4 {g ees\)} |
     fis\sf\( ees fis ees \repeat "tremolo" 6 {g ees\)} |
     fis\sf\( ees fis ees \repeat "tremolo" 6 {g ees\)} |
     \repeat "tremolo" 4 {ges\p\( ees} \repeat "tremolo" 4 {aes f\)} |
     \repeat "tremolo" 4 {g!\( ees} \repeat "tremolo" 4 {aes f\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {bes( g)} \repeat "tremolo" 4 {c( aes)} |
+    <>\cresc \repeat "tremolo" 4 {bes( g)} \repeat "tremolo" 4 {c( aes)} |
     \repeat "tremolo" 4 {f( aes)} \repeat "tremolo" 4 {f( g)} |
     \repeat "tremolo" 4 {ees\f( g)} \repeat "tremolo" 4 {ees( g)} |
     \repeat "tremolo" 4 {ees\sf\( f} \repeat "tremolo" 4 {ees f} |
     ees8\) r g4\p( aes bes |
     c bes8 a) bes4 g8( aes |
-    bes4 \deprecateddim c8 bes) bes( aes g aes) |
+    bes4 c8\dim bes) bes( aes g aes) |
     g1~\pp |
     g4 g( aes bes |
     c bes8 a) bes4 g8( aes |
@@ -273,7 +273,7 @@ SecondViolaFirstMovement =
     <g ees' c'> r <g d' b'> r <g ees' c'> r r4 |
     R1 |
     r4 r8 c,^\markup{\bold\italic "arco"}( ees a c c' |
-    \deprecatedcresc g1)~ |
+    g1\cresc)~ |
     g4 aes( ees d) |
     bes1~_\markup{\dynamic "f sf"} |
     bes |
@@ -312,13 +312,13 @@ SecondViolaFirstMovement =
     ces2 f~ |
     f4( e ees2)~ |
     ees4( d des2)~ |
-    des4( c8) \deprecatedcresc c4 c c8~ |
+    des4( c8) c4\cresc c c8~ |
     c c4 c c c8( |
-    \deprecatedcresc ees) ees4 ees8( c) c4 c8( |
+    ees\cresc) ees4 ees8( c) c4 c8( |
     ees)\f ees4 ees ees ees8~ |
     ees16\p\( bes ees bes \repeat "tremolo" 6 {ees bes\)} |
     \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {ees\( c} \repeat "tremolo" 4 {ees c\)} |
+    <>\cresc \repeat "tremolo" 4 {ees\( c} \repeat "tremolo" 4 {ees c\)} |
     \repeat "tremolo" 4 {ees\<\( c} \repeat "tremolo" 4 {ees c\)} |
     ees\f\( bes ees bes g b g b \repeat "tremolo" 4 {aes c\)} |
     \repeat "tremolo" 4 {g( bes!)} \repeat "tremolo" 4 {f( bes)} |
@@ -331,12 +331,12 @@ SecondViolaFirstMovement =
     aes2:16 aes2:16 |
     g4:16 bes,4:16 bes2:16 |
     bes2:16 bes2:16 |
-    \deprecatedcresc bes2:16^\markup{\dynamic "sf"} b2:16^\markup{\dynamic "sf"} |
+    bes2:16\cresc^\markup{\dynamic "sf"} b2:16^\markup{\dynamic "sf"} |
     c2:16^\markup{\dynamic "sf"} c2:16^\markup{\dynamic "sf"} |
     bes!2:16\ff bes2:16 |
     bes2:16 aes2:16 |
     g8 ees4\p ees ees ees8~ |
-    \deprecatedcresc ees ees4 ees ees ees8( |
+    ees\cresc ees4 ees ees ees8( |
     << {d)\f d4 d d d8( } {s2 s2\<} >>|
     c16) ees ees ees ees4:16 bes'2:16\ff |
     bes8 r r4 <f aes>8 r r4 |

@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 #(set-global-staff-size 13)
 
 \header {
@@ -25,7 +25,7 @@
   %  tagline = "VAK Vokaal Ensemble 2003"
 
   footer = "Mutopia-2012/12/23-284"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Copyright © 2012. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details \concat { see: \hspace #0.3 \with-url "http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } } }
 }
 
 \paper {
@@ -37,7 +37,7 @@ dol = \markup{ \bold\italic "dol." }
 
 global = {
   \time 4/4
-  \override Hairpin #'to-barline = ##f
+  \override Hairpin.to-barline = ##f
 }
 
 sopraan = \relative c'' {
@@ -52,7 +52,7 @@ sopraan = \relative c'' {
   %5
   r2 r4 cis8^\dol \staccato ( d)\staccato |
   e4 d8\staccato (\< cis\!)\staccato e4 (\> dis\!) |
-  r2 b8\staccato ( \deprecatedcresc  cis)\staccato \deprecatedendcresc d!4 |
+  r2 b8\staccato ( cis\cresc)\staccato d!4\! |
   cis8 b d4 ( cis) r |
   %9
   r2 b4 \< cis8  gis\! |
@@ -94,7 +94,7 @@ altoone = \relative c' {
   %5
   r2 r4 ais8^\dol\staccato ( b)\staccato |
   cis4 b8\staccato ( \<  ais\!)\staccato cis4 ( \>  bis\!) |
-  r2 r4 \deprecatedcresc gis8\staccato ( \deprecatedendcresc  a!)\staccato |
+  r2 r4 gis8\cresc\staccato ( a!\!)\staccato |
   b4 a8 gis b4 ( ais) |
   %9
   r2 d,4 \< gis8  eis\! |
@@ -134,7 +134,7 @@ altotwo = \relative c' {
   %5
   r2 e8^\dol\staccato ( fis)\staccato g4 |
   fis8\staccato (\< e\!)\staccato g4 (\> fis\!) r |
-  r2 r4 \deprecatedcresc eis8\staccato ( \deprecatedendcresc  fis)\staccato |
+  r2 r4 eis8\cresc\staccato ( fis\!)\staccato |
   gis4 fis8 eis g4 ( fis) |
   %9
   r2 d4 \< cis8  cis8\! |
@@ -342,7 +342,7 @@ bastwotext = \lyricmode {
 
 \score {
   \context ChoirStaff = "coro" <<
-    \override Score.BarNumber   #'padding = #2
+    \override Score.BarNumber.padding = #2
 
     \context Staff = "soprano" <<
       \set Staff.autoBeaming = ##f

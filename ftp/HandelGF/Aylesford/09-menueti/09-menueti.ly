@@ -1,3 +1,4 @@
+\version "2.16.1"
 #(set-global-staff-size 20)
 \header {
   title             = "Menuet I"

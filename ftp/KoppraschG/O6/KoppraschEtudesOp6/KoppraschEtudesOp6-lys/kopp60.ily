@@ -1,10 +1,6 @@
 koppSixty = \relative c
 {
   \transposition f
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
   \time 4/4
   \repeat volta 2
   {
@@ -30,7 +26,7 @@ koppSixty = \relative c
   c-. f32( a c a f16) c-. b'32( d f d b16) c,-. g'32( c e c g e) c8 r |
   f16-. a32( d f d a16) e-. a32( cis e cis a16) f-. a32( d f d a16) fis-. a32( cis d cis a16) |
   g,16-. g'32( a b a g16) g,-. b'32( c d c b16) g,-. b'32( d f d b16) g,-. b32( d f d b16) |
-  R1^\fermataMarkup |
+  R1^\fermata |
   c,16-. c'32( e g e c16) c'-. c,32( e g e c16) e'-. c,32( e g e c16) c'-. c,32( e g e c16) |
   g-. g'32( a b a g16) d'-. g,32( a b a g16) f'-. g,32( a b a g16) d'-. g,32( a b a g16) |
   c,-. c'32( d e d c16) f,-. d'32( e f e d16) g,-. c32( d e d c16) g,16-. b'32( c d c b16) |

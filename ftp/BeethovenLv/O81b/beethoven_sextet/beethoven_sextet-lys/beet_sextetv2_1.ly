@@ -3,7 +3,7 @@ secondViolinI = \relative c
   \key ees \major
   \clef treble
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \repeat volta 2 {
     <g' ees' ees'>4 \f r4 r2
@@ -92,7 +92,7 @@ secondViolinI = \relative c
   g4 r r2
   r4 bes-. r bes-.
   r4 bes-. r bes-.
-  r4 bes-. r\cresc bes-.
+  r4 bes-. r bes\cresc-.
   r4 bes-. r bes-.
   bes\! r r2
   R1*2

@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 \include "catalan.ly"
 #(set-global-staff-size 16)
 
@@ -21,7 +21,7 @@
   lastupdated = "2015-09-19"
 
   footer = "Mutopia-2016/01/20-669"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url "http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url "http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url "http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
   tagline = ##f
 }
 
@@ -38,7 +38,7 @@ soprano = \relative do'' {
   \dynamicUp
   R1*10
   % A
-  \set Score.markFormatter = #format-mark-box-alphabet
+  \set Score.rehearsalMarkFormatter = #format-mark-box-alphabet
   \mark \default \noBreak
   r4 sib8.\(\pp do16 reb4 fa,8\) r |
   r4 mi8. mi16 fa4 r |
@@ -81,7 +81,7 @@ soprano = \relative do'' {
   si si si si si4 sol\! |
   % E
   \mark \default \noBreak
-  r4 r8 do\f \deprecatedcresc do do\! do do |
+  r4 r8 do\f do\cresc do\! do do |
   reb2 reb4 reb8. reb16 |
   do4 do8. do16 fa4 fa |
   fad4.\ff fad8 fad4 fad8. fad16 |
@@ -273,7 +273,7 @@ alto = \relative do' {
   r2 r4 r8 fad\< |
   sol sol sol sol sol4 sol\! |
   % E
-  r4 r8 sol\f \deprecatedcresc sol sol\! sol sol |
+  r4 r8 sol\f sol\cresc sol\! sol sol |
   sol2 sol4 sol8. sol16 |
   do4 do8. do16 do4 do |
   do4.\ff do8 do4 do8. do16 |
@@ -453,7 +453,7 @@ tenor = \relative do' {
   r2 r4 r8 re\< |
   re re re re re4 si\! |
   % E
-  r4 r8 mib\f \deprecatedcresc mib mib\! mib mib |
+  r4 r8 mib\f mib\cresc mib\! mib mib |
   mi2 mi4 mi8. mi16 |
   fa4 fa8. fa16 fa4 fa |
   mib4.\ff mib8 mib4 mib8. mib16 |
@@ -610,7 +610,7 @@ basse = \relative do {
   r2 r4 r8 fad\< |
   fa! fa fa fa fa4 fa\! |
   % E
-  r4 r8 do'\f \deprecatedcresc do do\! do do |
+  r4 r8 do'\f do\cresc do\! do do |
   sib2 sib4 sib8. sib16 |
   <la do>4 <la do>8. <la do>16 <la do>4 <la do> |
   <lab! do>4. <lab do>8 <lab do>4 <lab do>8. <lab do>16 |
@@ -765,14 +765,14 @@ pianoDroite = \relative do' {
   \change Staff = upper fa' \change Staff = lower sol, \change Staff = upper fa'
   \change Staff = lower sol, \change Staff = upper fa' |
   lab,\< fa' lab, fa' sibb, fa' sibb, fa' sib, fa' sib, fa'\! dob fa dob fa |
-  \deprecatedcresc fa' fa,\! fa' fa, <fa' sol> sol, <fa' sol> sol,
+  fa'\cresc fa,\! fa' fa, <fa' sol> sol, <fa' sol> sol,
   <fa' sold> sold, <fa' sold> sold, <fa' la> la, <fa' la> la, |
   <fa' sib>\f sib, <fa' sib> sib, <reb solb>\> sol, <reb' solb> sol,
   <solb mib'> mib <solb mib'> mib <solb dob> dob, <solb' dob> dob,\! |
   <reb solb lab>\p lab <reb solb lab> lab <reb fa lab> lab <reb fa lab> lab
   sib sib' sib, sib' do, sib' do, sib' |
   reb,\< sib' reb, sib' re, sib' re, sib' mib, sib' mib, sib' mi, sib' mi, sib'\! |
-  \deprecatedcresc sib' sib,\! sib' sib, <sib' do> do, <sib' do> do,
+  sib'\cresc sib,\! sib' sib, <sib' do> do, <sib' do> do,
   <sib' dod> dod, <sib' dod> dod, <sib' re> re, <sib' re> re, |
   <sib' mib>\f mib, <sib' mib> mib, <solb dob>\> dob, <solb' dob> dob,
   <dob lab'> lab <dob lab'> lab <dob fab> fab, <dob' fab> fab,\! |
@@ -780,7 +780,7 @@ pianoDroite = \relative do' {
   mib mib' mib, mib' fa, mib' fa, mib' |
   solb,\< mib' solb, mib' sol, mib' sol, mib' lab, mib' lab, mib' la, mib' la, mib'\! |
   % D
-  \deprecatedcresc mib' mib,\! mib' mib, <mib' fa> fa, <mib' fa> fa,
+  mib'\cresc mib,\! mib' mib, <mib' fa> fa, <mib' fa> fa,
   <mib' solb> solb, <mib' solb> solb, <mib' sol> sol, <mib' sol> sol, |
   <dob mib lab>\f lab <dob mib lab> lab <lab dob mib> mib <lab dob mib> mib
   <mib lab dob>\> dob <mib lab dob> dob <dob mib lab> lab <dob mib lab> lab\! |

@@ -3,7 +3,7 @@ ViolaI = \relative c
   \key ees \major
   \clef alto
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \repeat volta 2 {
 
@@ -103,7 +103,7 @@ ViolaI = \relative c
   ees4 r r2
   r4 f-. r ees-.
   r d-. r c-.
-  r bes-. r\cresc c-.
+  r bes-. r c\cresc-.
   r d-. r ees-. %Staccato added to the d, as it is present in all the other strings so prob. a typo
   f\! r r2
   R1*2

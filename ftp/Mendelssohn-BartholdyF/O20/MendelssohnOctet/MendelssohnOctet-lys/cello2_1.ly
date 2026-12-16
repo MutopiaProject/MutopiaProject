@@ -1,5 +1,5 @@
 %Cello 2, 1st movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondCelloFirstMovement =
 {
@@ -25,8 +25,8 @@ SecondCelloFirstMovement =
       c,4(\sf bes8) ees,( g bes ees g) |
       c,4(\sf bes8) ees,( g bes ees g) |
       c,,2\p\accent d\accent |
-      e\accent \deprecatedcresc f\accent |
-      g\accent \deprecatedcresc a\accent |
+      e\accent f\cresc\accent |
+      g\accent a\cresc\accent |
       b2\f\accent c4\accent aes!\accent |
       bes!2:16\ff bes2:16 |
       ees,8 r r4 r2 |
@@ -40,14 +40,14 @@ SecondCelloFirstMovement =
       ees,4 r r f'( |
       e) r r f( |
       c) r r a(\sf |
-      bes2 \deprecatedcresc aes'! |
+      bes2 aes'!\cresc |
       g2. aes4) |
       bes1\f~ |
-      \deprecateddim bes |
+      bes\dim |
       aes,\p |
       ees |
       ees |
-      \deprecatedcresc d |
+      d\cresc |
       des\f |
       c\p |
       c |
@@ -57,22 +57,22 @@ SecondCelloFirstMovement =
       des4\sf( c8) c'( aes f c aes) |
       des4\sf( c8) aes'( f c aes f) |
       d!2\fp e\accent |
-      \deprecatedcresc f\accent g\accent |
+      f\cresc\accent g\accent |
       aes\accent g2:16\f |
       c,2:16 d4:16 ees4:16 |
       d8 r r4 r2 |
       R1 |
       r2 r4 fis\p( |
-      \deprecateddim g1 |
+      g1\dim |
       d4)\! r r fis(\pp |
       g2)~ g8 g-.( g-. g-.) |
-      \deprecatedcresc ges1( |
+      ges1\cresc( |
       f8)\p f4 f f f8~ |
       f f4 f f f8~ |
-      \deprecatedcresc f f f f f f f f |
+      f\cresc f f f f f f f |
       f f f f f f f f |
       f f f f\f( a b c d) |
-      c4\accent( a8) \deprecatedcresc f( a b c d) |
+      c4\accent( a8) f\cresc( a b c d) |
       c2\accent a\accent |
       <f c'>4\accent\ff <f c'>4\accent <f c'>4\accent <f c'>4\accent |
       <f c'>8 f f f f f f f |
@@ -117,7 +117,7 @@ SecondCelloFirstMovement =
       ees8) r r4 r bes'8\f r |
       ees, r r4 r bes'8 r |
       ees r d r ees r d r |
-      \deprecatedcresc ees( d) ees( d) ees8-. d,-. ees-. e-. |
+      ees\cresc( d) ees( d) ees8-. d,-. ees-. e-. |
       f16\ff f f f f f f f f8 r f r |
       f''-. d-. bes-. g-. f-. d-. bes-. g-. |
       f r r4 r2 |
@@ -174,9 +174,9 @@ SecondCelloFirstMovement =
     c8 r <c, c'>4-.^\accent( <c c'>-.^\accent <c c'>-.^\accent) |
     r  <c c'>-.^\accent( <c c'>-.^\accent <c c'>-.^\accent) |
     r e-.^\accent\f( e-.^\accent e-.^\accent) |
-    r \deprecateddim f-.( f-. f-.) |
+    r f\dim-.( f-. f-.) |
     r \stemUp des'-.\mf( c-. bes-.) |
-    r \deprecateddim des-.( c-. bes-.)\! \stemNeutral |
+    r des\dim-.( c-. bes-.)\! \stemNeutral |
     R1*10 |
     f1\sfp~ |
     f |
@@ -205,17 +205,17 @@ SecondCelloFirstMovement =
     ees! |
     d |
     c |
-    bes'8\p bes4 \deprecatedcresc bes bes bes8~ |
+    bes'8\p bes4 bes\cresc bes bes8~ |
     bes bes4 bes bes bes8~ |
     bes bes4\mf bes bes bes8~ |
 
     %% Bar 210
-    bes bes4 bes \deprecatedcresc bes bes8~ |
+    bes bes4 bes bes\cresc bes8~ |
     bes bes4 bes bes bes8~ |
     << {bes bes4 bes bes bes8~} {s2 s2\< } >> |
     bes8\! r r4 r2 |
     R1 |
-    d,16\f( c d ees f g \deprecatedcresc aes bes aes g f ees d c d ees) |
+    d,16\f( c d ees f g aes\cresc bes aes g f ees d c d ees) |
     f( e f g aes g aes bes c8) c,16(\ff d ees f g a |
     bes a c bes d c ees d) f( e g f aes! g f ees) |
     d_\markup{\bold\italic "sempre" \dynamic "ff"}( c ees d f ees d c) bes( a bes b c bes aes g) |
@@ -225,24 +225,24 @@ SecondCelloFirstMovement =
     f( ees d c d ees f g) f(\< ees d c bes aes! g f\! |
     ees1\fp) |
     ees |
-    \deprecatedcresc d |
+    d\cresc |
     c2(\f g') |
     aes1\fp |
     f |
-    \deprecatedcresc ees |
+    ees\cresc |
     d2(\f bes') |
     ees,8 r r ees( g bes ees g) |
     c,4\sf( bes8) ees,( g bes ees g) |
     c,4\sf( bes8) ees,( g bes ees g) |
     c,,2\p\accent d\accent |
     ees\accent f\accent |
-    \deprecatedcresc g\accent aes\accent |
+    g\cresc\accent aes\accent |
     bes\accent b\accent |
     c8\f c4 c c c8( |
     a)\sf a4 a a a8( |
     bes1\fp\>)~ |
     bes~ |
-    \deprecateddim bes |
+    bes\dim |
     ees,\pp~ |
     ees~ |
     ees( |
@@ -297,15 +297,15 @@ SecondCelloFirstMovement =
     d des |
     c) \stemUp ees( |
     bes' des |
-    aes2.) \stemNeutral \deprecatedcresc aes16-. aes-. bes-. g-. |
+    aes2.) \stemNeutral aes16\cresc-. aes-. bes-. g-. |
     aes2~ aes8 r aes16-. aes-. bes-. g-. |
-    \deprecatedcresc aes2~ aes8 r a16-. a-. bes-. gis-. |
+    aes2\cresc~ aes8 r a16-. a-. bes-. gis-. |
     a1\f( |
     bes8)\p bes bes bes bes2:8 |
 
     %% Bar 300
     g2:8 g2:8 |
-    \deprecatedcresc aes2:8 aes2:8 |
+    aes2:8\cresc aes2:8 |
     a2:8\< a2:8 |
     bes8\f bes g g aes!2:8 |
     bes2:8 bes2:8 |
@@ -318,12 +318,12 @@ SecondCelloFirstMovement =
     bes2:8 bes2:8 |
     bes2:8 bes2:8 |
     aes2:8 aes2:8 |
-    \deprecatedcresc g2:8^\markup{\dynamic "sf"} g2:8^\markup{\dynamic "sf"} |
+    g2:8\cresc^\markup{\dynamic "sf"} g2:8^\markup{\dynamic "sf"} |
     aes2:8^\markup{\dynamic "sf"} a2:8^\markup{\dynamic "sf"} |
     bes2:8\ff bes2:8 |
     bes2:8 bes2:8 |
     ees,4\fp ees ees ees |
-    \deprecatedcresc ees ees ees ees |
+    ees\cresc ees ees ees |
     d\f d d\< d |
     c2:16 bes'2:16\ff |
     ees,8 r r4 bes'8 r r4 |

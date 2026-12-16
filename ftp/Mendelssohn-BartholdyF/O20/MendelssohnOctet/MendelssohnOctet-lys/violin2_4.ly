@@ -1,5 +1,5 @@
 %Violin 2, 4th movement
-\version "2.19.80"
+\version "2.26.0"
 
 SecondViolinFourthMovement =
 {
@@ -117,7 +117,7 @@ SecondViolinFourthMovement =
     g bes a g ges bes aes ges |
     f1~\sf |
     f~ |
-    f4 \deprecatedcresc f( ges f |
+    f4 f\cresc( ges f |
 
     %% Bar 140
     fis g! aes! a) |
@@ -133,11 +133,11 @@ SecondViolinFourthMovement =
     f1~ |
     f4 f( ges f |
     fis g! aes! a) |
-    \deprecatedcresc bes1~ |
+    bes1\cresc~ |
     bes~ |
     bes4 bes( ces bes |
     b c! des d) |
-    \deprecatedcresc ees1~ |
+    ees1\cresc~ |
     ees |
     e\f~ |
 
@@ -370,15 +370,15 @@ SecondViolinFourthMovement =
     g2\accent) r4 g( |
     bes2)\accent r4 bes( |
     c2\accent bes\accent) |
-    ees,4 r r \deprecatedcresc ees( |
+    ees,4 r r ees\cresc( |
     g2)\accent r4 g( |
     bes2)\accent r4 bes( |
     c2\accent bes\accent) |
     ees,4 r r ees\mf( |
-    \deprecatedcresc c'2\accent bes\accent) |
+    c'2\cresc\accent bes\accent) |
     ees,4 r r ees\f |
     c'2.\accent( bes4) |
-    \deprecatedcresc c2.\accent( bes4) |
+    c2.\cresc\accent( bes4) |
     c2.\accent( bes4) |
     ees1\ff( |
     d2 c) |
