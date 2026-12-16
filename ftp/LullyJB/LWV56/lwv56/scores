@@ -1,0 +1,13 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+Lully/Opera/LWV56Psyche/main.ly LWV56Psyche -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-dessus1 -dpart=dessus1 -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-dessus2 -dpart=dessus2 -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-haute-contre -dpart=haute-contre -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-taille -dpart=taille -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-quinte -dpart=quinte -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-basse -dpart=basse -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-basse-continue -dpart=basse-continue -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-voix -dpart=voix -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-trompette -dpart=trompette -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-tambour -dpart=tambour -dinclude-settings=lwv56-header.ly
+Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-timbales -dpart=timbales -dinclude-settings=lwv56-header.ly

@@ -1,0 +1,2 @@
+# Scores that build-aux/engrave-piece.sh engraves: file, output name, options
+Lully/Fete/LWV22LesPlaisirsDeLIleEnchantee/main.ly LWV22LesPlaisirsDeLIleEnchantee -dinclude-settings=header.ly

@@ -26,7 +26,7 @@ violinIIFirstMov =  \relative f' {
     | c8\p c4 c c c8
     | bes bes4 bes bes d8
     | <g, e'>8 <g e'>4 <g e'> <g e'> <g e'>8
-    | f'4:\deprecatedcresc g8: a: bes:\f c: d: e:
+    | f'4: <>\cresc g8: a: bes:\f c: d: e:
     | f2: f:
 
     % 20
