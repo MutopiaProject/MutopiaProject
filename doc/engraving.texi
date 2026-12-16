@@ -9,6 +9,7 @@ notation that the composer chose on purpose (@pxref{Appearance}).
 @menu
 * What to encode::              The music and its instructions.
 * Semantic commands::           Commands to use in place of markup.
+* Input::                       How to write the input.
 * Appearance::                  What not to write.
 * Collisions::                  How to resolve a collision.
 * Proofreading::                What counts as a mistake.
@@ -52,6 +53,37 @@ A dynamic plus a plain text mark, such as @code{\p-"dolce"}, not a
 
 @item
 @code{\sustainOn} and @code{\sustainOff}, not a @samp{Ped.} markup.
+@end itemize
+
+@node Input
+@section Input
+
+Write the input so that a maintainer can find and check each bar:
+
+@itemize
+@item
+Write one bar per line, and end each bar with a bar check @code{|}, so
+that LilyPond warns when a bar has the wrong length.
+
+@item
+Write a rest of a whole bar as @code{R}, which LilyPond prints as a
+full-bar rest in any time signature, with a multiplier for several bars.
+After a long rest, check the bar number with @code{\barNumberCheck}
+rather than a comment, as LilyPond warns when it is wrong:
+
+@example
+violin = \relative c'' @{
+  c4 d e f |
+  R1*4 |
+  \barNumberCheck 6
+  g1 |
+@}
+@end example
+
+@item
+Use a variable for music that occurs more than once rather than a copy
+of it, and tags for versions that differ slightly, such as a score and
+its MIDI score (@pxref{Ornaments}).
 @end itemize
 
 @node Appearance
