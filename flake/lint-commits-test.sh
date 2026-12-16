@@ -41,7 +41,7 @@ commit ftp/BachJS/BWV776/bach-invention-05/bach-invention-05.ly \
   'BachJS/BWV776/bach-invention-05: fix fourth left-hand note in bar 17'
 commit ftp/BurgmullerJFF/O100/25EF-01/25EF-01.ly 'treewide: remove \pointAndClickOff'
 commit test/run.sh 'test: add a test script'
-commit datafiles/collections.dat 'datafiles: add collection to collections.dat'
+commit catalog/collections.scm 'catalog: add a collection to collections.scm'
 lint-commits base HEAD >out || fail "lint-commits rejected good commits"
 [[ $(grep --count '^ok ' out) == 4 ]] || fail "lint-commits did not pass 4 commits"
 
