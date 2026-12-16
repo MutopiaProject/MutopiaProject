@@ -13,7 +13,6 @@ global = {
       \clef "soprano"
       \global
       \new Voice {
-        \set Score.rehearsalMarkAlignSymbol = #'time-signature
         \override Score.RehearsalMark #'X-offset = #0.0
         \mark "Mesuré"
         \oneVoice

@@ -122,7 +122,6 @@ revertBeamedStemLength = {
         bes,8 bes16 a g f e d \tieUp c4 ~ c8 \tieNeutral bes,16^\prall a, |
         g,16 a g f d16.^\prall c32 d e f g a4^\mordent r16 a, bes, c |
         d,4 e,-\prall f,8 g, a,16 bes, a, bes, |
-        \set tupletNumberFormatFunction = ##f
         c4.( \times 2/3 { bes,32 a, g, f, e, d, } c,2) |
         f,1
       }
