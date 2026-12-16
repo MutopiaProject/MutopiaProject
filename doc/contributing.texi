@@ -2,16 +2,270 @@
 @node Contributing
 @chapter Contributing
 
-The @uref{https://github.com/MutopiaProject/MutopiaProject/wiki, wiki}
-describes how to contribute through GitHub.  The
-@uref{https://www.mutopiaproject.org/contribute.html, contribution page}
-on the website describes how to submit music by email.  To engrave a
-piece the way the website does, see @ref{Pieces}.
+The archive consists of contributions from volunteers: new pieces,
+corrections, and upgrades of old pieces to a newer release of LilyPond.
+You can obtain a copy of the source code with Git:
+
+@example
+git clone https://github.com/MutopiaProject/MutopiaProject.git
+@end example
+
+Email your patches to @email{contributions@@MutopiaProject.org}, as
+@samp{git format-patch} makes them, or, if you are familiar with GitHub,
+open a pull request on
+@uref{https://github.com/MutopiaProject/MutopiaProject, the repository}.
+To report a mistake in a piece or on the website, open an
+@uref{https://github.com/MutopiaProject/MutopiaProject/issues, issue} or
+send an email, and describe the mistake with its bar number.  No
+knowledge of LilyPond is needed for that.
+
+The project may refuse a contribution that it finds unsuitable.
 
 @menu
+* Sources::                     Editions that a piece may be based on.
+* New pieces::                  Adding a piece to the archive.
+* Header::                      The fields that the website reads.
 * Commit messages::             The format of commit messages.
 * Large language models::       Contributions made with their assistance.
 @end menu
+
+@node Sources
+@section Sources
+
+A piece is based on an edition that is in the public domain in as much
+of the world as possible.  For the project, that means that:
+
+@itemize
+@item
+the composer, the lyricist, the arranger, and the editor of the edition
+all died at least 70 full years ago, and
+
+@item
+the edition was published before 1923.
+@end itemize
+
+For example, @file{ftp/BachJS/BWV940/bwv-940} is based on volume 36 of
+the Bach-Gesellschaft edition, edited by Ernst Naumann and published in
+1890.  Bach died in 1750, and Naumann in 1910.  IMSLP's
+@uref{https://imslp.org/wiki/IMSLP:Copyright_Made_Simple, Copyright Made
+Simple} describes the rules of each country.  Music that you composed
+yourself needs no such source.
+
+The header of the piece names its source (@pxref{Header}).  A facsimile
+or a reprint is discouraged as the source, because it can carry rights
+of its own.  Copy nothing from an edition under copyright, such as a
+modern urtext edition.
+
+Scans of editions in the public domain are available from:
+
+@itemize
+@item
+@uref{https://imslp.org/, IMSLP}, the International Music Score Library
+Project.
+
+@item
+The
+@uref{https://musikochteaterbiblioteket.se/raritetssamlingen/boijes-samling/,
+Boije collection} of the Music and Theatre Library of Sweden, of music
+for guitar.
+
+@item
+@uref{https://www.internetculturale.it/, Internet Culturale}, of Italian
+libraries.
+
+@item
+The libraries that IMSLP lists in
+@uref{https://imslp.org/wiki/IMSLP:Obtaining_High-Resolution_Images,
+Obtaining High-Resolution Images}.
+@end itemize
+
+A piece may differ from its source:
+
+@itemize
+@item
+It corrects a mistake of the source, which old editions often have, from
+another edition in the public domain, with a comment beside the
+correction that names that edition.
+
+@item
+It writes in modern notation what the source means, for example with
+modern accidental conventions or pedal marks.
+
+@item
+It modernizes the spelling of the lyrics.
+
+@item
+It is an arrangement, or adds fingerings or tempo marks, when its header
+says so, for example with @code{arranger} or a title such as @samp{for
+guitar}.
+@end itemize
+
+@node New pieces
+@section New pieces
+
+Before you start, search the website and the open issues and pull
+requests to check that the piece is not already in the archive or in
+progress.
+
+To contribute through GitHub, fork the repository, commit the piece on a
+new branch of the fork, and open a pull request against master.
+GitHub's guide
+@uref{https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project,
+Contributing to a project} describes each step, and
+@uref{https://git-scm.com/book/en/v2, Pro Git} describes Git itself.
+Use a new branch for each pull request, because every commit pushed to
+the branch of an open pull request joins it.
+
+A piece is a directory under @file{ftp/}, at
+@file{ftp/@var{composer}/@var{opus}/@var{piece}} or
+@file{ftp/@var{composer}/@var{piece}}.  A work of several movements
+usually has a piece for each movement, as
+@file{ftp/BachJS/BWV988/bwv-988-v02} is a variation of the Goldberg
+Variations.  A piece in one file is @file{@var{piece}/@var{piece}.ly},
+as in @file{ftp/ChopinFF/O66/chopin_fantaisie-impromptu}.  A piece in
+several files keeps them in @file{@var{piece}/@var{piece}-lys/}, as in
+@file{ftp/BeethovenLv/WoO30/Drei_Equali}, and includes them by relative
+paths inside the piece directory.  @xref{Pieces}, for the files that
+LilyPond runs on.
+
+@var{composer} is the key of the composer in
+@file{catalog/composers.scm}: the surname followed by the initials, as
+in @samp{BachJS} or @samp{BeethovenLv}.  For a composer who is new to
+the archive, add an entry with the full name, in the order of the keys,
+in a commit of its own, before the commit of the piece:
+
+@example
+(composer FarrencL "Louise Farrenc" #:born 1804 #:died 1875)
+@end example
+
+@file{catalog/schema.scm} describes the other forms of an entry, such as
+uncertain dates.
+
+Each file of a new piece declares the release of LilyPond in the flake
+with @code{\version}, as in @code{\version "2.26.0"}.  The piece has a
+@code{\midi} block, so that LilyPond writes MIDI (@pxref{MIDI}), and no
+paper size, because the build engraves every piece on A4 and US letter
+paper.  @samp{make PIECES_UNDER=ftp/@var{path} check-pieces} engraves
+the piece both ways into @file{dist/}, as the website publishes it, and
+writes the messages of LilyPond to @file{build/logs/@var{path}.log}
+(@pxref{Pieces}).  Check that the log has no warnings and that the music
+is readable on both.
+
+@node Header
+@section Header
+
+The @code{\header} block of a piece gives the fields below, most of
+which LilyPond prints on the score or the website shows.  Write them in
+English.  A field @code{mutopia@var{x}}, such as @code{mutopiatitle},
+takes the place of the field @var{x} on the website but is not printed,
+so that the score and the website can differ.  Every field of the table
+but @code{subtitle} has such a counterpart.  @code{mutopiacomposer} is
+the exception: it names the composer by the key of its entry.
+
+@table @code
+@item title
+The title of the piece.  Without one, the website uses the name of the
+piece directory.
+
+@item subtitle
+A subtitle.
+
+@item mutopiacomposer
+The key of the composer in @file{catalog/composers.scm}, the directory
+of the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints
+the name of the entry, and the website shows its short name and dates.
+
+@item composer
+The composer as the score prints it, only when it differs from the name
+of the entry.
+
+@item opus
+The opus or catalogue number, as in @samp{Op. 4, No. 1} or @samp{BWV
+776}.
+
+@item poet
+@itemx lyricist
+The author of the lyrics.
+
+@item arranger
+The arranger.
+
+@item instrument
+The instruments, as in @samp{Harpsichord, Piano}.  The website files the
+piece under each instrument of @file{catalog/instruments.scm} whose name
+or other spelling the field holds, without regard to case and also with
+s or es after it, and @samp{make check} fails when the field holds none.
+Add an entry or a spelling there for an instrument that the catalog
+lacks.  LilyPond prints @code{instrument} on the score, so most pieces
+set @code{mutopiainstrument} instead.
+
+@item style
+The style of the music, such as Renaissance, Baroque, Classical,
+Romantic, Modern, Folk, Hymn, or Song.  The website files the piece
+under each style of @file{catalog/styles.scm} whose name or other
+spelling the field holds, and @samp{make check} fails when it holds
+none.
+
+@item date
+The date of composition.
+
+@item source
+The source edition with its publisher and, where known, the year, as in
+@samp{Schirmer, 1880}.
+
+@item license
+The license of the piece, as its SPDX identifier: @samp{CC0-1.0} to
+dedicate it to the public domain, @samp{CC-BY-4.0} for Creative Commons
+Attribution 4.0, or @samp{CC-BY-SA-4.0} for Creative Commons
+Attribution-ShareAlike 4.0.  The contributor chooses it, and declares by
+contributing that they have the right to release the piece under it.
+
+@item maintainer
+Your name, or @samp{Anonymous}.  The website shows it as the typesetter.
+Each name needs an entry, or a spelling of one, in
+@file{catalog/typesetters.scm}, or @samp{make check} fails.
+
+@item maintainerEmail
+Your email address, which is optional.  The website does not show it,
+but the published source contains it, so write it in a form that spam
+programs do not recognize, as in @samp{jane (at) example.org}.
+
+@item maintainerWeb
+The address of your home page, which is optional.  The website does not
+show it.  The page of a typesetter on the website links the address that
+@code{#:web} gives in their entry in @file{catalog/typesetters.scm}.
+
+@item moreInfo
+Further information about the piece.  The website shows it as text, with
+the links, paragraphs, lists, line breaks, and emphasis of the HTML in
+it when the field has a tag and parses as XML, as @code{<br/>} does and
+@code{<br>} does not, with an @code{&} that begins no entity taken as
+itself, and with no entities but those of XML and @code{&nbsp;},
+@code{&lsquo;}, @code{&rsquo;}, @code{&ldquo;}, @code{&rdquo;},
+@code{&hellip;}, and @code{&copy;}.  Otherwise it shows the field as it
+is, with its tags and entities.
+@end table
+
+For example:
+
+@example
+\header @{
+  title = "Invention 5"
+  mutopiacomposer = "BachJS"
+  opus = "BWV 776"
+  mutopiainstrument = "Harpsichord, Piano"
+  style = "Baroque"
+  source = "Bach-Gesellschaft"
+  license = "CC0-1.0"
+  maintainer = "Jane Doe"
+  maintainerEmail = "jane (at) example.org"
+@}
+@end example
+
+A new piece has no @code{footer}, @code{copyright}, or @code{tagline}.
+The @code{footer} of a published piece, as in
+@samp{Mutopia-2008/06/15-55}, gives its Mutopia ID and the date of its
+publication or of its last update, which the website shows.
 
 @node Commit messages
 @section Commit messages
