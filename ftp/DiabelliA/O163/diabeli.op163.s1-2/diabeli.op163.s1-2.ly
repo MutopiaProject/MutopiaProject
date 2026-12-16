@@ -444,7 +444,6 @@ secondoDown =  {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #7
     }
   }
 
@@ -491,7 +490,6 @@ secondoDown =  {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #7
     }
   }
   \header {
