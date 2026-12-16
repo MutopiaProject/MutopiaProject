@@ -1951,10 +1951,6 @@ commonFiveLyrics = \lyricmode {
 #(set-global-staff-size 16)
 
 \book {
-  \paper {
-    page-count = 11
-  }
-
   \markup {
     \vspace #2
     \fontsize #2.5 "I. Choral"

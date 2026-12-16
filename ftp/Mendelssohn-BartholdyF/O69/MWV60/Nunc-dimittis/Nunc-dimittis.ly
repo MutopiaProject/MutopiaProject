@@ -918,10 +918,6 @@ basLyrics = \lyricmode {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 #(set-global-staff-size 15)
-\paper{
-  page-count = 4
-  system-count = 16
-}
 \markup { \vspace #1 }
 
 \score {
