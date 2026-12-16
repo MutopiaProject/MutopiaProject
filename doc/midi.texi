@@ -1,0 +1,631 @@
+@c SPDX-License-Identifier: GFDL-1.3-or-later
+@node MIDI
+@chapter MIDI
+
+Each piece is published with one or more MIDI files beside its PDFs.
+LilyPond writes a MIDI file for each @code{\score} block that contains a
+@code{\midi} block.  This chapter describes the minimum that a piece
+needs for usable MIDI output, then ways to improve it, for LilyPond
+2.26.  The
+@uref{https://lilypond.org/doc/v2.26/Documentation/notation/creating-midi-output,
+Creating MIDI output} chapter of the LilyPond Notation Reference
+describes all of it.
+
+Listening to the MIDI file is also a quick way to proofread a piece,
+since a wrong note or a missing accidental is often easier to hear than
+to see.
+
+For usable MIDI output, a piece needs:
+
+@enumerate
+@item
+A @code{\midi} block.
+
+@item
+A tempo, even when the source prints only a word such as @samp{Andante}.
+
+@item
+Unfolded repeats, if it has any, which in practice means a second
+@code{\score} for MIDI only.
+
+@item
+A MIDI instrument for each staff, unless the piece is for piano.
+@end enumerate
+
+The following file has all four.  The first @code{\score} engraves the
+PDF and the second writes the MIDI file.
+
+@example
+\version "2.26.0"
+
+global = @{ \key d \major \time 3/4 @}
+
+violin = \relative c'' @{
+  \global
+  \tempo "Allegretto"
+  \repeat volta 2 @{ a4 b cis | d2. | @}
+@}
+
+cello = \relative c @{
+  \global
+  \clef bass
+  \repeat volta 2 @{ d2 a4 | d,2. | @}
+@}
+
+% Score
+\score @{
+  <<
+    \new Staff \violin
+    \new Staff \cello
+  >>
+  \layout @{ @}
+@}
+
+% MIDI only
+\score @{
+  \unfoldRepeats
+  <<
+    \new Staff \with @{ midiInstrument = "violin" @} \violin
+    \new Staff \with @{ midiInstrument = "cello" @} \cello
+  >>
+  \midi @{
+    \tempo 4 = 92
+  @}
+@}
+@end example
+
+Before you submit a piece, engrave it, deal with any warnings, and
+listen to the whole MIDI file.
+
+@menu
+* MIDI block::                  The @code{\midi} block and its files.
+* Tempo::                       The tempo of the MIDI file.
+* Repeats::                     Unfolding repeats.
+* Instruments::                 The instrument of each staff.
+* Dynamics::                    Dynamics and volume.
+* Dynamics context::            Dynamics between the staves.
+* Articulate script::           Articulations, ornaments, and tempo words.
+* Channels::                    Channels and stereo position.
+* Ornaments::                   Ornaments and grace notes.
+* Tempo changes::               Ritardandos and fermatas.
+* Pedals::                      Sustain, sostenuto, and soft pedals.
+* Percussion::                  Unpitched percussion.
+@end menu
+
+@node MIDI block
+@section The @code{\midi} block
+
+An empty @code{\midi @{ @}} is enough.  A @code{\score} that contains a
+@code{\midi} block and no @code{\layout} block writes only MIDI and
+prints nothing, which makes a separate MIDI score possible.  Each
+@code{\score} with a @code{\midi} block writes its own file, named
+@file{@var{piece}.midi}, @file{@var{piece}-1.midi},
+@file{@var{piece}-2.midi}, and so on, so a file with a score for each
+movement writes a MIDI file for each movement.
+
+@node Tempo
+@section Tempo
+
+Without a tempo, LilyPond plays 60 quarter notes per minute.  In the
+music, a @code{\tempo} command changes the MIDI tempo only when it has a
+metronome value, and a word alone, such as @code{\tempo "Andante"}, does
+not.
+
+When the source prints a metronome mark, enter it as written:
+
+@example
+\tempo "Allegro" 4 = 132
+@end example
+
+When the source prints only a word, keep the word in the music and put
+the metronome value in the @code{\midi} block, as the example above
+does.  A @code{\tempo} with a metronome value in the music takes
+precedence from where it occurs.  In compound time, use a dotted unit,
+as in @code{\tempo 4. = 60} in 6/8.  For a change of tempo that the
+source does not give a value for, see @ref{Tempo changes}.
+
+Files written for LilyPond 2.14 and earlier set the MIDI tempo with
+@code{tempoWholesPerMinute}:
+
+@example
+\midi @{
+  \context @{
+    \Score
+    tempoWholesPerMinute = #(ly:make-moment 76 4)
+  @}
+@}
+@end example
+
+@command{convert-ly} rewrites it as @code{\tempo 4 = 76}.  LilyPond 2.26
+ignores the old form with a warning, and the piece then plays at the
+default tempo.
+
+@node Repeats
+@section Repeats
+
+Without unfolding, the MIDI output plays the body of a @code{\repeat
+volta} once, followed by each alternative in turn.
+@code{\unfoldRepeats} writes the repeats out in full.  It changes the
+score too, so use it only in a separate MIDI score:
+
+@example
+\version "2.26.0"
+
+music = \relative c'' @{
+  \repeat volta 2 @{ c4 d e f | @}
+  \alternative @{
+    @{ g2 g | @}
+    @{ c,1 | @}
+  @}
+  \fine
+@}
+
+\score @{
+  \new Staff \music
+  \layout @{ @}
+@}
+
+\score @{
+  \unfoldRepeats
+  \new Staff \music
+  \midi @{ @}
+@}
+@end example
+
+@code{\unfoldRepeats} also unfolds @code{\repeat tremolo} and
+@code{\repeat percent}.  A tremolo written with a colon, such as
+@code{c2:16}, plays as one note, and the articulate script expands it
+(@pxref{Articulate script}).
+
+LilyPond 2.24 added @code{\repeat segno} and @code{\fine} for da capo
+and dal segno forms, which unfold too:
+
+@example
+\version "2.26.0"
+
+music = \relative c'' @{
+  \repeat segno 2 @{
+    c4 d e f |
+    \volta 2 \fine
+    \volta 1 @{ g1 | @}
+  @}
+@}
+
+\score @{
+  \new Staff \music
+  \layout @{ @}
+@}
+
+\score @{
+  \unfoldRepeats
+  \new Staff \music
+  \midi @{ @}
+@}
+@end example
+
+The score prints @emph{Fine} and @emph{D.C. al Fine}, and the MIDI file
+plays both bars, then the first bar again, and stops.  A @emph{D.C.} or
+@emph{D.S.} entered only as text does not play, so enter it with
+@code{\repeat segno}, or write the repeated music out in the MIDI score.
+
+If the music uses @code{\change Staff}, give the staves of the MIDI
+score the same names as in the score.  Otherwise LilyPond warns that it
+cannot find the staff, and the notes stay on the staff where they
+started.
+
+@node Instruments
+@section Instruments
+
+Every staff plays as an acoustic grand piano unless it sets
+@code{midiInstrument} to a name from the list of
+@uref{https://lilypond.org/doc/v2.26/Documentation/notation/midi-instruments,
+MIDI instruments}, in a @code{\with} block as in the first example of
+this chapter, or with @code{\set}:
+
+@example
+\set Staff.midiInstrument = "flute"
+@end example
+
+An unknown name gives the warning @samp{no such MIDI instrument}, and
+the staff plays as a piano.  Pitched percussion such as timpani or
+xylophone goes on an ordinary @code{Staff} with the matching instrument,
+and drums are described in @ref{Percussion}.
+
+@node Dynamics
+@section Dynamics and volume
+
+Dynamics from @code{\ppppp} to @code{\fffff}, together with @code{\mp},
+@code{\mf}, and @code{\sf}, set the velocity of the notes that follow
+them.  A hairpin changes the velocity note by note towards the dynamic
+at its end.  MIDI can change the velocity only when a note starts, so a
+hairpin over one held note has no effect.
+
+Each dynamic stands for a fraction of the full volume, from 0.25 for
+@code{\ppppp} to 0.95 for @code{\fffff}, and 1 for @code{\sf}.  LilyPond
+scales that fraction into the range between @code{midiMinimumVolume} and
+@code{midiMaximumVolume}, which default to 0 and 1.  Narrowing the range
+in the @code{Score} context compresses all dynamics, and with the values
+below, @code{\p} plays louder and @code{\f} softer than by default:
+
+@example
+\midi @{
+  \context @{
+    \Score
+    midiMinimumVolume = #0.3
+    midiMaximumVolume = #0.8
+  @}
+@}
+@end example
+
+The same properties set on a staff balance one instrument against
+another, for example to keep a piano accompaniment below a flute:
+
+@example
+\new Staff \with @{
+  midiInstrument = "acoustic grand"
+  midiMaximumVolume = #0.6
+@} \accompaniment
+@end example
+
+LilyPond also gives the flute, oboe, clarinet, bassoon, French horn,
+trumpet, timpani, violin, viola, cello, and contrabass volume ranges of
+their own.  For example, at @code{\mf} a flute plays at velocity 60 and
+a piano at 86.  Setting either property on a staff replaces the range of
+its instrument.
+
+@node Dynamics context
+@section Dynamics between the staves
+
+A piano piece often has its dynamics in a @code{Dynamics} context
+between the staves.  That context performs no dynamics in MIDI, so they
+are lost.  In the MIDI score, add the dynamics to each staff, and move
+the @code{Dynamic_performer} from the @code{Voice} context to the
+@code{Staff} context:
+
+@example
+\version "2.26.0"
+
+upper = \relative c'' @{
+  c4 d e f | << @{ g1 @} \\ @{ e2 d @} >> |
+@}
+lower = \relative c @{ \clef bass c2 g | c1 | @}
+dyn = @{ s1\p\< | s1\f | @}
+
+\score @{
+  \new PianoStaff <<
+    \new Staff = "upper" \upper
+    \new Dynamics \dyn
+    \new Staff = "lower" \lower
+  >>
+  \layout @{ @}
+@}
+
+\score @{
+  \new PianoStaff <<
+    \new Staff = "upper" << \upper \dyn >>
+    \new Staff = "lower" << \lower \dyn >>
+  >>
+  \midi @{
+    \context @{
+      \Voice
+      \remove "Dynamic_performer"
+    @}
+    \context @{
+      \Staff
+      \consists "Dynamic_performer"
+    @}
+  @}
+@}
+@end example
+
+@code{<< \upper \dyn >>} puts the dynamics in a voice of their own, and
+a dynamic affects only the notes of its own voice by default.  In the
+@code{Staff} context, it reaches every voice of the staff, including the
+voices that @code{\\} creates.  Some old pieces add
+@code{Dynamic_performer} to the @code{Dynamics} context in the
+@code{\midi} block instead, which has no effect in LilyPond 2.26.  Pedal
+marks in a @code{Dynamics} context do not reach the MIDI file either
+(@pxref{Pedals}).
+
+@node Articulate script
+@section Articulate script
+
+On its own, LilyPond shortens notes marked staccato, staccatissimo, or
+portato, and plays accents and marcato louder.  Slurs, tenuto marks,
+ornaments, and tempo words do not affect the MIDI output, and an
+appoggiatura plays like any other grace note.  The script
+@file{articulate.ly}, which comes with LilyPond, rewrites the music
+before it is performed:
+
+@itemize
+@item
+A note that has no slur and no articulation sounds for 7/8 of its value.
+Tenuto notes, and notes under a slur but the last, sound for their full
+value.
+
+@item
+Trills, mordents, pralls, and turns are played out.
+
+@item
+The words @samp{rit.}, @samp{rall.}, @samp{poco rit.}, @samp{poco
+rall.}, @samp{accel.}, @samp{a tempo}, and @samp{tempo I} change the
+tempo.
+
+@item
+Repeats and tremolos written with a colon are unfolded, so
+@code{\unfoldRepeats} is not needed as well, though it does no harm.
+@end itemize
+
+The script changes the score too, so use it only in the MIDI score:
+
+@example
+\version "2.26.0"
+\include "articulate.ly"
+
+music = \relative c'' @{
+  \key g \major
+  \repeat volta 2 @{
+    g4 a b( c) |
+    d4-. d-- b2 |
+    a2\trill g |
+  @}
+@}
+
+\score @{
+  \new Staff \music
+  \layout @{ @}
+@}
+
+\score @{
+  \articulate
+  \new Staff \music
+  \midi @{ \tempo 4 = 80 @}
+@}
+@end example
+
+In the MIDI file, the @samp{g} and @samp{a} without a slur sound for 7/8
+of their value, and the @samp{b} under the slur for its full value.  The
+staccato @samp{d} sounds for half its value, the tenuto @samp{d} for its
+full value, and the half note @samp{b} for 7/8 of it.  The trill
+alternates @samp{b} and @samp{a} in 64th notes from the upper note, and
+the repeat plays twice.  @file{ftp/SatieE/Gnossienne/no_2} uses
+@code{\articulate} in a MIDI score in this way.
+
+The script has limits:
+
+@itemize
+@item
+Shortening the notes without a slur suits most music, but legato
+keyboard or organ music sounds detached when the source prints few
+slurs.  To keep such notes at full length, add @code{#(set!
+ac:normalFactor '(1 . 1))} after the @code{\include}.
+
+@item
+It recognizes tempo words only as plain strings that match exactly.  It
+ignores a word in markup, such as @code{\markup @{ \italic "rit." @}},
+and a word such as @samp{riten.} or @samp{ritard.}.  A @samp{rit.} or
+@samp{rall.} drops the tempo to 60 percent at once, and @samp{poco rit.}
+to 90 percent, so the music does not slow down gradually.
+
+@item
+Fermatas and breath marks have no effect.
+
+@item
+A trill starts on the upper note, which it takes from the key signature.
+It ignores an accidental printed with the trill, including the auxiliary
+note of @code{\pitchedTrill}.
+@end itemize
+
+@node Channels
+@section Channels and stereo position
+
+Each staff gets a MIDI track and channel of its own.  The instrument can
+change in the middle of a staff, for example between pizzicato and arco:
+
+@example
+\version "2.26.0"
+
+\score @{
+  \new Staff \with @{ midiInstrument = "violin" @}
+  \relative c'' @{
+    c4 d e f |
+    \set Staff.midiInstrument = "pizzicato strings"
+    g4-"pizz." g g g |
+    \set Staff.midiInstrument = "violin"
+    c1-"arco" |
+  @}
+  \midi @{ @}
+@}
+@end example
+
+MIDI has 16 channels, and channel 10 is for percussion, so in a score of
+more than 15 staves some staves share a channel, and with it the
+instrument, and LilyPond warns @samp{MIDI channel wrapped around}.
+Setting @code{midiChannelMapping} in the @code{Score} context gives each
+instrument a channel instead of each staff:
+
+@example
+\midi @{
+  \context @{
+    \Score
+    midiChannelMapping = #'instrument
+  @}
+@}
+@end example
+
+Staves of the same instrument then share the settings of the channel,
+such as the stereo position.  With the default mapping,
+@code{midiPanPosition} places each staff between -1, on the left, and 1,
+on the right:
+
+@example
+\version "2.26.0"
+
+\score @{
+  <<
+    \new Staff \with @{
+      midiInstrument = "violin"
+      midiPanPosition = #-0.6
+    @} \relative c'' @{ e4 f g a | @}
+    \new Staff \with @{
+      midiInstrument = "violin"
+      midiPanPosition = #-0.2
+    @} \relative c'' @{ c4 d e f | @}
+    \new Staff \with @{
+      midiInstrument = "viola"
+      midiPanPosition = #0.2
+    @} \relative c' @{ \clef alto g4 a b c | @}
+    \new Staff \with @{
+      midiInstrument = "cello"
+      midiPanPosition = #0.6
+    @} \relative c @{ \clef bass c4 f g c, | @}
+  >>
+  \midi @{ @}
+@}
+@end example
+
+Whether a player follows the stereo position and similar settings
+depends on the player.  @file{ftp/HaydnFJ/O1/op1_1} sets
+@code{midiInstrument}, @code{midiPanPosition}, and
+@code{midiMaximumVolume} for each staff of a string quartet.
+
+@node Ornaments
+@section Ornaments and grace notes
+
+Without the articulate script, LilyPond ignores ornaments such as
+@code{\trill}, @code{\mordent}, @code{\prall}, and @code{\turn}.  It
+plays every grace note, including that of an @code{\appoggiatura}, just
+before the beat, and takes its time from the note before.
+
+When neither LilyPond nor the articulate script plays an ornament as the
+piece needs, write it out for MIDI with tags, and remove from each score
+the music tagged for the other:
+
+@example
+\version "2.26.0"
+
+melody = \relative c'' @{
+  \key f \major
+  c4 a
+  \tag #'layout @{ bes2\trill @}
+  \tag #'midi @{ \repeat unfold 8 @{ c32 bes @} @}
+  | a1 |
+@}
+
+\score @{
+  \removeWithTag #'midi
+  \new Staff \melody
+  \layout @{ @}
+@}
+
+\score @{
+  \removeWithTag #'layout
+  \new Staff \melody
+  \midi @{ @}
+@}
+@end example
+
+@file{ftp/ChopinFF/O28/Chop-28-18} writes out a trill for its MIDI score
+in the same way, and selects the music with @code{\keepWithTag}.
+
+@node Tempo changes
+@section Tempo changes and fermatas
+
+LilyPond does not play a ritardando or a fermata.  Write the changes of
+tempo as @code{\tempo} commands in a variable of @code{\skip} durations,
+and add it to the first staff of the MIDI score:
+
+@example
+\version "2.26.0"
+
+melody = \relative c'' @{
+  \tempo "Andante"
+  c4 d e f | g4 f e d | c4 d e2\fermata | c1 |
+  \fine
+@}
+
+midiTempo = @{
+  \skip 1
+  \tempo 4 = 80 \skip 4
+  \tempo 4 = 72 \skip 4
+  \tempo 4 = 66 \skip 4
+  \tempo 4 = 60 \skip 4
+  \tempo 4 = 88 \skip 2
+  \tempo 4 = 44 \skip 2
+  \tempo 4 = 88 \skip 1
+@}
+
+\score @{
+  \new Staff \melody
+  \layout @{ @}
+@}
+
+\score @{
+  \new Staff << \midiTempo \melody >>
+  \midi @{ \tempo 4 = 88 @}
+@}
+@end example
+
+Bar 2 slows down beat by beat, bar 3 returns to the first tempo, and the
+note under the fermata plays at half the tempo.  The changes apply to
+every staff.  The variable goes in a staff rather than beside the
+staves, which would give an empty MIDI track.  The tempo at the start
+goes in the @code{\midi} block, because a @code{\tempo} with a value at
+the same moment as the word in the music conflicts with it.
+
+@node Pedals
+@section Pedals
+
+@code{\sustainOn} and @code{\sustainOff} reach the MIDI file as events
+of the sustain pedal, and @code{\sostenutoOn}, @code{\sostenutoOff},
+@code{\unaCorda}, and @code{\treCorde} as events of the sostenuto and
+soft pedals.  Such an event applies to one MIDI channel, so a pedal in
+the staff of the right hand does not affect the left hand.  Pedal marks
+in a @code{Dynamics} context do not reach the MIDI file at all.  In the
+MIDI score, add the pedal variable to both staves:
+
+@example
+\version "2.26.0"
+
+upper = \relative c'' @{ c4 d e f | g1 | @}
+lower = \relative c @{ \clef bass c2 g | c1 | @}
+pedal = @{
+  s1\sustainOn | s2.\sustainOff\sustainOn s4\sustainOff |
+@}
+
+\score @{
+  \new PianoStaff <<
+    \new Staff = "upper" << \upper \pedal >>
+    \new Staff = "lower" << \lower \pedal >>
+  >>
+  \midi @{ @}
+@}
+@end example
+
+@file{ftp/ChopinFF/O28/Chop-28-16} prints its pedal marks in a
+@code{Dynamics} context, and adds the same variable to both hands in its
+MIDI score.
+
+@node Percussion
+@section Percussion
+
+Enter unpitched percussion in a @code{DrumStaff} with @code{\drummode}.
+LilyPond sends it to channel 10 and maps the names of the drums to the
+percussion keys of General MIDI:
+
+@example
+\version "2.26.0"
+
+\score @{
+  \new DrumStaff \drummode @{
+    bd4 hh sn hh | bd4 bd sn4 cymc |
+  @}
+  \layout @{ @}
+  \midi @{ @}
+@}
+@end example
+
+Leave the @code{midiInstrument} of a @code{DrumStaff} at its default.
+Another instrument moves the staff off channel 10, and the drums then
+play as pitched notes.  Timpani and other pitched percussion go on an
+ordinary @code{Staff} (@pxref{Instruments}).
