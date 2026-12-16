@@ -29,8 +29,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \include "deutsch.ly"
 
-#(set-global-staff-size 19)
-
 global =   {
   \key f \minor
   \time 6/8
