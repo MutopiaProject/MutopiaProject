@@ -1,6 +1,6 @@
 \score {
   \new StaffGroupNoBar <<
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \new Staff << \global \clef "dessus" \includeNotes "dessus" >>
       \new Staff << \global \clef "haute-contre" \includeNotes "haute-contre" >>
       \new Staff << \global \clef "taille" \includeNotes "taille" >>
@@ -27,5 +27,5 @@
     >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }
+  \midi { \tempo 4 = 144 }
 }

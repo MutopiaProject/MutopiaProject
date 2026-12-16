@@ -8,7 +8,6 @@
       accompagné de quelques uns de ses suivants,
       qui composent une musique d'instruments.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 108 }

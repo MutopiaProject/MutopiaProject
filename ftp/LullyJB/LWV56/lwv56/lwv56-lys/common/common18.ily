@@ -26,18 +26,18 @@
     }
   }
   bookTitleMarkup = \markup \when-property #'header:title \column {
-  \vspace #7
+  \combine \null \vspace #7
   \fill-line { \fontsize #9 \italic \fromproperty #'header:composer
 }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #9 \italic \fromproperty #'header:poet }
-\vspace #7
+\combine \null \vspace #7
 \fill-line { \fontsize #10 \fromproperty #'header:title }
-\vspace #7
-\fill-line { \postscript #"-20 0 moveto 40 0 rlineto stroke" }
-\vspace #7
+\combine \null \vspace #7
+\fill-line { \postscript "-20 0 moveto 40 0 rlineto stroke" }
+\combine \null \vspace #7
 \fill-line { \fontsize #4 \fromproperty #'header:date }
-\vspace #1
+\combine \null \vspace #1
 \on-the-fly #(lambda (layout props arg)
                (if (*part*)
                    (interpret-markup layout props
@@ -46,7 +46,7 @@
                    empty-stencil))
 \fill-line {
   \when-property #'header:arrangement \column {
-    \vspace #3
+    \combine \null \vspace #3
     \fill-line { \fontsize #2 \fromproperty #'header:arrangement }
   }
 }

@@ -11,7 +11,6 @@
       la bourée, dont tout le quartier étant averti leur fait un charivari en
       les troublant dans leur divertissement.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }
