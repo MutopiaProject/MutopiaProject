@@ -96,7 +96,7 @@ violinIFirstMov =  \relative e'' {
     e)[ b( cis dis]  e[ fis gis  a)]
     |  b8[(  gis) e'-. e-.]  e[(  b) gis-. e-.] \stemNeutral
     | <<
-      dis1\f\startTrillSpan
+      dis1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp cis16[ dis] \stemNeutral \normalsize }
     >>
     | e4 r b_\markup { \dynamic p \italic dolce } b
@@ -214,8 +214,8 @@ violinIFirstMov =  \relative e'' {
       \revert Stem #'stroke-style
     }
     e16( dis]  e8[ fis]  gis[ a b  cis)]
-    | d1 ~
-    | d4 r a,2(\fp
+    | d1\> ~
+    | d4\! r a,2(\fp
     |  gis4) r d2\fp ~
     | d4  gis'8[-.\f gis-.] gis4-.  b8[-. b-.]
     | b4-.  d8[-. d-.] d4 r

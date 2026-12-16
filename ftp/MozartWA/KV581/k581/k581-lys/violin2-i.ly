@@ -86,7 +86,7 @@ violinIIFirstMov =  \relative cis'' {
     | e,4 r r16  gis[( a b]  cis[ dis e  fis)]
     |  gis8[(  e) gis-. gis-.]  gis[(  e) b-. gis-.]
     | <<
-      a1\f\startTrillSpan
+      a1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp gis16[ a] \stemNeutral \normalsize }
     >>
     | gis4 r e\p e
@@ -140,22 +140,21 @@ violinIIFirstMov =  \relative cis'' {
     | b1\fp ~
     | b
     | gis'\fp
-    |  gis'16[( b gis  e)]  e[( gis e  b)]
+    |  gis'16[(\fp b gis  e)]  e[( gis e  b)]
     b[( e b  gis)]  gis[( b gis  e)]
     | e1\fp ~
     | e
     | dis\fp
 
 %%% 110
-    |  dis'16[( fis dis  a)]  a[( dis a  fis)]
+    |  dis'16[(\fp fis dis  a)]  a[( dis a  fis)]
     fis[( a fis  dis)]  dis[( fis dis  a)]
     | b4 r r2
     | r8  a[(-\parenthesize \f c  e)]  a[( c e  a)]
     |  gis16[( b gis  e)]  e[( gis e  b)]
     b[( e b  gis)]  gis[( b gis  e)]
-    | a1(-\parenthesize \sfp
-%%% In the B & H score the first gis has a (sf)
-    |   gis8)[ gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
+    | a1(-\parenthesize \sf
+    |   gis8)[-\parenthesize \sf gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
     | r <fis a>-[ <fis a> <fis a>-] <fis a>-[ <fis a> <fis a> <fis a>-]
     | r <gis b>-[ <gis b> <gis b>-] <gis b>-[ <gis b> <gis b> <gis b>-]
     | a2( e

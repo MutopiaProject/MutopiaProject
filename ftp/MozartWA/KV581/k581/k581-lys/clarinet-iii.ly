@@ -11,7 +11,7 @@ clarinetThirdMov =  \relative g'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
   \repeat volta 2 {
-    g4
+    g4\f
     | g2(  f4)
     | e(  c) d-.\p
     | e-. e(  f)

@@ -113,7 +113,7 @@ clarinetSecondMov =  \relative c'' {
   | r4 r32  d,,[( e f]  g[ a bes c]  d[ e fis g]  a[ bes c  d)]
   | r4 r32  c,,[( d e]  f[ g a b]  c[ d e f!]  g[ a b  c)]
   | r4 r32  b,,[( \< c d]  e[ f g  a\!]  b16[ c32 d]  e[ f g  a)]
-  | bes4\f ~  bes16[( \> a c bes]  a[ g f  e\!)]
+  | bes4\f ~  bes16[( \> a c bes]  a[ g f\!  e)]
 
 %%% 50
   |  g[( fis a g]  f[ e d  c)]  b[( c d  c)]
