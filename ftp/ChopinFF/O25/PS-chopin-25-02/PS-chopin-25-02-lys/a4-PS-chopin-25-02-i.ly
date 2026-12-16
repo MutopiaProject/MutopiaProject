@@ -2357,7 +2357,6 @@ links = \relative c{
     b%N
     )
     % _______________ % Takt  7 __ >
-    \override TupletNumber #'avoid-slur = #'outside
     \TriolenZahlWeg
     #(Bogen 0 -.3 #f)
     f%N
