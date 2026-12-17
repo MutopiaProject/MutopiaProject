@@ -17,7 +17,6 @@
   dedication = \markup \italic { "A M.me Marie Pleyel" }
 
   % MUTOPIA
-  mutopiatitle = "Nocturne"
   mutopiacomposer = "ChopinFF"
   mutopiapoet = ""
   mutopiaopus = "Op. 9, No. 2"

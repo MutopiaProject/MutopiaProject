@@ -14,7 +14,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Tempo di Valse"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Styrienne"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

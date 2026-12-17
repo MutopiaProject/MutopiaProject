@@ -3,7 +3,6 @@
 \header {
   title = "Greensleaves"
   composer = "Traditional"
-  mutopiatitle = "Greensleaves"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Lute, Guitar, Vihuela"
   mutopiasource = "Unknown"

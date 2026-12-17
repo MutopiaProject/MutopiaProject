@@ -315,7 +315,6 @@ bouree =  {
 
 
     % Mutopia stuff
-    mutopiatitle = "Partita in a minor"
     mutopiacomposer = "BachJS"
     mutopiaopus = "BWV 1013"
     mutopiainstrument = "Flute"

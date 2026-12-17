@@ -1,7 +1,6 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Fantasia super: Komm Heiliger Geist, Herre Gott"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 651"
   mutopiainstrument = "Organ"

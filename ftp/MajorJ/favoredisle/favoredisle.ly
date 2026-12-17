@@ -3,7 +3,6 @@
   composer = "John Major"
   enteredby="Martin Usher"
 
-  mutopiatitle = "Britain's Favored Isle"
   mutopiacomposer = "MajorJ"
   mutopiapoet = "John Major"
   mutopiainstrument = "Voice and Piano"

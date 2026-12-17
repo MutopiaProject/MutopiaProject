@@ -11,7 +11,6 @@
   poet = "Christian Friedrich Daniel Schubart (1739-1791)"
   piece = "Etwas lebhaft."
 
-  mutopiatitle = "Die Forelle"
   mutopiacomposer = "SchubertF"
   mutopiaopus = "D.550 (Op. 32)"
   mutopiainstrument = "Voice and Piano"

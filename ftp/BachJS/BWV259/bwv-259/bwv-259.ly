@@ -7,7 +7,6 @@
   subtitle = "BWV 259"
   composer = "Johann Sebastian Bach"
   maintainer = "Tomasz Tokarski"
-  mutopiatitle = "Ach, was soll ich Sünder machen"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord, Piano"
   mutopiaopus = "BWV 259"

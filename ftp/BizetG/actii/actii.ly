@@ -5,7 +5,6 @@
   composer = "Georges Bizet"
   meter = \markup {"" \raise #5 { \bold "Allegro moderato " "(" \tiny \note #"4" #0.7 "= 100" ")" }}
 
-  mutopiatitle = "Entr'acte"
   mutopiacomposer = "BizetG"
   mutopiainstrument = "Piano"
   date = "1874"

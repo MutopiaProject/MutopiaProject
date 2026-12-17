@@ -180,10 +180,8 @@ LMaedchenpreisE = \lyricmode {
   arranger = "bearbeitet von Engelbert Humperdinck (1854–1921)"
   poet = "Tanzlied, 1460 aufgezeichnet"
 
-  mutopiatitle = "Mädchenpreis des fahrenden Sängers"
   mutopiacomposer = "HumperdinckE"
   mutopiapoet = "Traditional"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (TTBB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1907"

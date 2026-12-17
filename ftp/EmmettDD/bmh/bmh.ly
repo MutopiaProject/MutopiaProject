@@ -3,7 +3,6 @@
 % Transcribed directly from the second edition for the Mutopia Project.
 \header
 {
-  mutopiatitle = "Oh! Boatman, Haste!"
   mutopiacomposer = "EmmettDD"
   mutopiapoet = "G. P. Morris (1802-1864)"
   mutopiainstrument = "Voice, Piano"

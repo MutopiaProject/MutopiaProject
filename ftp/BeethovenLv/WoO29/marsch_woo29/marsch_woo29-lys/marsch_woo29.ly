@@ -8,7 +8,6 @@
   title = "Marsch - WoO 29"
   subtitle = "for 2 Clarinets, 2 Horns and 2 Fagotti"
   composer =  "Ludwig van Beethoven"
-  mutopiatitle = "Marsch - WoO 29"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Wind Ensemble"
   mutopiaopus = "WoO 29"

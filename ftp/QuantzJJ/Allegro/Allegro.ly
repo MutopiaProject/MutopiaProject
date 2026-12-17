@@ -4,7 +4,6 @@
 \header {
   title = "Allegro"
   composer = "Johann Joachim Quantz (1697-1773)"
-  mutopiatitle = "Allegro"
   mutopiacomposer = "QuantzJJ"
   mutopiainstrument = "Flute and Basso Continuo"
   source = "Gieddes Samling I,17 mu 6310.0860"

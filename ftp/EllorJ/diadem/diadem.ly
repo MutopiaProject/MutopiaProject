@@ -5,7 +5,6 @@
   composer = "J. Ellor (1819-1899)"
   enteredBy = "Peter Chubb"
 
-  mutopiatitle = "Diadem"
   mutopiacomposer = "EllorJ"
   mutopiainstrument = "Voice (SATB)"
   style = "Hymn"

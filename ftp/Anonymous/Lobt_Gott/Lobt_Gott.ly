@@ -4,7 +4,6 @@
 
 \header {
   title = "Lobt Gott, ihr Christen, allzugleich"
-  mutopiatitle = "Lobt Gott, ihr Christen, allzugleich"
   mutopiacomposer = "Anonymous"
   mutopiainstrument = "Organ"
   date = "18th C."

@@ -13,7 +13,6 @@
   % Lilypond files (mis)use it in the same way,...
   piece = "Slow March Tempo"
 
-  mutopiatitle = "Sugar Cane"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   mutopiasource = "Reproduction of original edition (1908)"

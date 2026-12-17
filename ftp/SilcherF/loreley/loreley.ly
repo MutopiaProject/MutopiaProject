@@ -22,7 +22,6 @@
   mutopiacomposer = "SilcherF"
   mutopiapoet = "H. Heine"
   mutopiadate = "c. 1837"
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
   mutopiaopus = " "
   enteredby = "Stan Sanderson"

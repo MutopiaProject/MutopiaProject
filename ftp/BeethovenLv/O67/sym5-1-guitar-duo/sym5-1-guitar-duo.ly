@@ -25,9 +25,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "BeethovenLv"
-  mutopiatitle = "Symphony No. 5 - Movement 1"
-  mutopiadate = "1804-1808"
-  mutopiasource = "Leipzig: Breitkopf & Härtel, n.d.(1865). Plates 10668–10672"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2017/10/31-2202"

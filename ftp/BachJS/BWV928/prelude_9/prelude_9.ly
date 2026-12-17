@@ -6,9 +6,7 @@
   opus = "BWV 928"
   enteredby = "Andreas Scherer"
 
-  mutopiatitle = "Petite Prélude No. 9"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 928"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Edition Peters Nr. 200a"
   style = "Baroque"

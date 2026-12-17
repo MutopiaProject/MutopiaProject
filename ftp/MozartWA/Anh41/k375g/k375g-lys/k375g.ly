@@ -7,7 +7,6 @@
 
   mutopiatitle = "Fugue fragment Anh. 41 (375g)"
   mutopiacomposer = "MozartWA"
-  mutopiaopus = "Anh. 41 (375g)"
   mutopiainstrument = "Piano"
   date = "1777?"
   source = "Autograph"

@@ -6,7 +6,6 @@
   composer = "Johann Sebastian Bach"
   enteredby = "Andreas Scherer"
 
-  mutopiatitle = "Suite 1 for Cello Solo"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV1007"
   mutopiainstrument = "Cello"

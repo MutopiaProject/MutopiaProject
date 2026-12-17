@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Christus der uns seelig macht"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 620"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Edition Peters 8660"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Dies sind die Heilgen zehn Gebot"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 635"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Edition Peters 8660"

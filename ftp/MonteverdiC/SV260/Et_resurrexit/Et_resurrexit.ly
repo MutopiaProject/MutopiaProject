@@ -4,7 +4,6 @@
   title = "Et resurrexit"
   subtitle = "A due Soprani o Tenori con due violini"
   composer = "Claudio Monteverdi (1567-1643)"
-  mutopiatitle = "Et resurrexit"
   mutopiacomposer = "MonteverdiC"
   mutopiaopus = "SV 260"
   mutopiainstrument = "Voices (SS or TT), 2 Violins, Basso Continuo"

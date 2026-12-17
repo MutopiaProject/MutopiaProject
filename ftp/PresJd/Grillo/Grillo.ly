@@ -7,7 +7,6 @@
     }
   }
   composer = "Josquin de Pres (c1440–1521)"
-  mutopiatitle = "El Grillo"
   mutopiacomposer = "PresJd"
   mutopiainstrument = "Voice (SATB)"
   date = "1504"

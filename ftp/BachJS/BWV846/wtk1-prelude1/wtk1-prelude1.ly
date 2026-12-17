@@ -18,7 +18,6 @@
 
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium I"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 846"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Unknown"
   style = "Baroque"

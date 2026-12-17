@@ -12,7 +12,6 @@
   title = "The Washington Post"
   subtitle = "March"
   composer = "John Philip Sousa"
-  mutopiatitle = "The Washington Post"
   mutopiacomposer = "SousaJP"
   mutopiainstrument = "Piano"
   style = "March"

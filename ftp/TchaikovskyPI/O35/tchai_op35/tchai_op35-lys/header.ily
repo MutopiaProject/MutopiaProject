@@ -6,7 +6,6 @@
 
   mutopiatitle = "Violin Concerto in D Major (All three movements)"
   mutopiacomposer = "TchaikovskyPI"
-  mutopiaopus = "Op. 35"
   mutopiainstrument = "Violin, Orchestra: Flutes, Oboes, Clarinets, Bassoons, Horns, Trumpets, Timpani, Violins, Viola, 'Cello, Bass"
   date = "1878"
   source = "Eulenburg, 1920"

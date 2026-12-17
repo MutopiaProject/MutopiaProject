@@ -25,9 +25,6 @@
 
   mutopiacomposer = "BachJS"
   mutopiatitle = "Das Wohltemperierte Klavier I, Praeludium I"
-  mutopiaopus = "BWV 846"
-  mutopiadate = "1722"
-  mutopiasource = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2017/11/06-2206"

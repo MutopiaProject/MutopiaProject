@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Dies sind die heil'gen zehn Gebot'"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 679"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8661"

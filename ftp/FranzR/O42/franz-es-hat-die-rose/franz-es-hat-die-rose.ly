@@ -16,9 +16,7 @@
   opus = "Op. 42, No. 5"
 
   %mutopia-specific headers:
-  mutopiatitle = "Es hat die Rose sich beklagt"
   mutopiacomposer = "FranzR"
-  mutopiapoet = "Friedrich von Bodenstedt (1819–1892)"
   mutopiaopus = "Op 42, No 5"
   mutopiainstrument = "Voice and Piano"
   date = "19th century"

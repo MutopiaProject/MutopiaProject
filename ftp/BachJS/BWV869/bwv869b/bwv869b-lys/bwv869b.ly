@@ -10,7 +10,6 @@
 
   mutopiatitle = "Das Wohltemperierte Clavier I, Fuga XXIV"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 869"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Breitkopf & Härtel, 1866"
 

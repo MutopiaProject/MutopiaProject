@@ -13,9 +13,7 @@
   source =	"Bach-Gesellschaft"
 
   mutopiainstrument = "Harpsichord, Piano, Clavichord"
-  mutopiatitle =      "Menuet"
   mutopiacomposer =   "BachJS"
-  mutopiaopus =       "BWV Anh. 115"
   maintainerEmail =   "AGarvin@tribalddb.com"
 
   footer = "Mutopia-2015/08/21-76"

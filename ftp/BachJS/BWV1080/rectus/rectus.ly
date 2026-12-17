@@ -7,7 +7,6 @@
 \header {
   title="Contrapunctus XVI"
   composer="J.S. Bach"
-  mutopiatitle = "Contrapunctus XVI"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Recorder trio"
   date = ""

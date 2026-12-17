@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Jesus Christus, unser Heiland"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 626"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

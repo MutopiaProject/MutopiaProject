@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Hilf Gott, dass mir's gelinge"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 624"
   mutopiainstrument = "Organ"
   date = "1716"
   source = "Edition Peters 8660"

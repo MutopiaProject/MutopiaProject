@@ -1,9 +1,7 @@
 \version "2.8.0"
 
 \header {
-  mutopiatitle = "Herzlich thut mich verlangen"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 727"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

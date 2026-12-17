@@ -32,10 +32,8 @@
   composerdates = "(1869-1934)"
   opus = "Op. 7, No. 3"
 
-  mutopiatitle = "Vexilla Regis Prodeunt"
   mutopiacomposer = "NaujalisJ"
   mutopiapoet = ""
-  mutopiaopus = "Op. 7, No. 3"
   mutopiainstrument = "Voice (SATB)"
   date = "19th century"
   source = "C. Witanowski, 1901"

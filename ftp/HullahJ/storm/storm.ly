@@ -27,7 +27,6 @@
 
   % These are headers used by the Mutopia Project
   % http://www.mutopiaproject.org/
-  mutopiatitle = "The Storm"
   mutopiacomposer = "HullahJ"
   mutopiapoet = "Procter A"
   mutopiainstrument = "Voice and Piano"

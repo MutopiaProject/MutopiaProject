@@ -96,10 +96,8 @@ LKameradC = \lyricmode {
   arranger = "bearbeitet von Hermann Suter (1870–1926)"
   poet = "Ludwig Uhland (1787–1862), 1809"
 
-  mutopiatitle = "Der gute Kamerad"
   mutopiacomposer = "SuterH"
   mutopiapoet = "L. Uhland (1787–1862), 1809"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

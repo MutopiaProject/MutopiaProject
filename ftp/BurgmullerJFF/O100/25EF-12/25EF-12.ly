@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Allegro molto agitato"
   license           = "CC0-1.0"
-  mutopiatitle      = "L'Adieu"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

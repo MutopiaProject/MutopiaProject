@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Allegretto"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Bergeronnette"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

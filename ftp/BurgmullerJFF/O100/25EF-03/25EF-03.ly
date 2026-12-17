@@ -9,7 +9,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Andantino"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Pastorale"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

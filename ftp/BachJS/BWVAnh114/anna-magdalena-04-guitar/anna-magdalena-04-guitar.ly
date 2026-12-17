@@ -8,10 +8,7 @@
   enteredby = "Emre Akbas"
 
   % mutopia headers
-  mutopiatitle = "Menuet in G"
-  mutopiaopus = "BWV Anh. 114"
   mutopiacomposer = "BachJS"
-  mutopiainstrument = "Guitar"
 
   style = "Baroque"
   license = "CC0-1.0"

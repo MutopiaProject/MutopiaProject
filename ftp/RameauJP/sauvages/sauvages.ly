@@ -6,7 +6,6 @@
   title = "Les Sauvages"
   composer = "Jean-Philippe Rameau"
   subtitle = "Nouvelles suites de Pièces de Clavecin"
-  mutopiatitle = "Les Sauvages"
   mutopiacomposer = "RameauJP"
   mutopiainstrument = "Harpsichord, Piano"
   date = "1728"

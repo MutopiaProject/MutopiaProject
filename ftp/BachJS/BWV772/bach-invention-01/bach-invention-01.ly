@@ -3,9 +3,7 @@
   title             = "Invention 1"
   opus              = "BWV 772"
 
-  mutopiatitle      = "Invention 1"
   mutopiacomposer   = "BachJS"
-  mutopiaopus       = "BWV 772"
   mutopiainstrument = "Harpsichord, Piano"
   source            = "Bach-Gesellschaft"
   style             = "Baroque"

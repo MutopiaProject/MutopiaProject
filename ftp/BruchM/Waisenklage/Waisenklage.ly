@@ -125,10 +125,8 @@ LWaisenklageC = \lyricmode {
   arranger = "bearbeitet von Max Bruch (1838–1920)"
   poet = "Neueres Volkslied"
 
-  mutopiatitle = "Waisenklage"
   mutopiacomposer = "BruchM"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

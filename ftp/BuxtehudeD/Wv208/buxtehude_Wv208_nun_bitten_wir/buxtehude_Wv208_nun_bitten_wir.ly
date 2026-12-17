@@ -1,6 +1,5 @@
 \version "2.12.2"
 \header {
-  mutopiatitle = "Nun bitten wir den heiligen Geist"
   mutopiaopus = "BuxWV 208"
   mutopiacomposer = "BuxtehudeD"
   mutopiainstrument = "Organ"

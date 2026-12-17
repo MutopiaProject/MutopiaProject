@@ -152,7 +152,6 @@ StemII = {
   title = "Sonata in C major"
   composer = "D. Scarlatti (1685-1757)"
 
-  mutopiatitle = "Sonata in C major"
   mutopiacomposer = "ScarlattiD"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Bartholf Senff 1880s"

@@ -134,10 +134,8 @@ LGuterGottD = \lyricmode {
   arranger = "Bearbeitung von Gustav Schreck (1849–1918)"
   poet = "Georg Neumark (1621–1681), 1657"
 
-  mutopiatitle = "Wer nur den lieben Gott läßt walten"
   mutopiacomposer = "SchreckG"
   mutopiapoet = "G. Neumark (1621–1681)"
-  mutopiaopus = ""
   mutopiainstrument = "Voice (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

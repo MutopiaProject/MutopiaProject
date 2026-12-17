@@ -13,7 +13,6 @@
   enteredby="Felix Braun"
   maintainer="Felix.Braun@mail.McGill.ca"
 
-  mutopiatitle = "Fantasia"
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Piano Duet"
   mutopiaopus = "KV594"

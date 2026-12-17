@@ -3,7 +3,6 @@
   title = "The Water of Tyne"
   composer = "trad., arr. J.A. Fuller Maitland"
 
-  mutopiatitle = "The Water of Tyne"
   mutopiacomposer = "Traditional"
   mutopiaarranger = "J. A. Fuller-Maitland (1856-1936)"
   mutopiainstrument = "Voice and Piano"

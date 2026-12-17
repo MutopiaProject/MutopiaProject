@@ -8,7 +8,6 @@
   opus              = "Opus 34. I."
   meter             = "Moderato ma con moto."
   license           = "CC0-1.0"
-  mutopiatitle      = "Sonatine"
   mutopiacomposer   = "AndreJ"
   mutopiainstrument = "Piano"
   date              = "18th Century"

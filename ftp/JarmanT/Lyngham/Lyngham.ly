@@ -6,8 +6,6 @@
   metre = "C.M."
   meter=\metre
 
-  mutopiatitle = "Lyngham"
-
   source="Methodist Hymnbook AT7, 1904"
   mutopiacomposer="JarmanT"
   mutopiainstrument="Voice (SATB)"

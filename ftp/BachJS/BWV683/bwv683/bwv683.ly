@@ -1,9 +1,7 @@
 \version "2.19.32"
 
 \header {
-  mutopiatitle = "Vater unser im Himmelreich"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 683"
   mutopiainstrument = "Organ"
   date = "1739"
   source = "Edition Peters 8660"

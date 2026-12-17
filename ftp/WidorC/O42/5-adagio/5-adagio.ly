@@ -5,7 +5,6 @@
   subtitle = "from Symphony No. 5 in F"
   subsubtitle = "Opus 42-1"
   composer = "Charles-Marie Widor"
-  mutopiatitle = "Adagio"
   mutopiacomposer = "WidorC"
   mutopiaopus = "O 42-1"
   mutopiainstrument = "Organ"
