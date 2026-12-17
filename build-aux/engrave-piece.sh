@@ -67,13 +67,12 @@ lydir=$5
 name=${piece##*/}
 src=ftp/$piece
 
-series_of() {
-  [[ $1 =~ ^[0-9]+\.[0-9]+ ]] && printf '%s\n' "${BASH_REMATCH[0]}"
-}
+# Functions that find the LilyPond files, versions, and scores of a piece,
+# and whether it sets a composer
+# shellcheck source=build-aux/piece-files.sh
+source "$(dirname -- "${BASH_SOURCE[0]}")/piece-files.sh"
 
 series=$(series_of "${LILYPOND_VERSION:?is not set; run the script from make}")
-bom=$'\xef\xbb\xbf'
-version_re="^(${bom})?[[:space:]]*\\\\version[[:space:]]*\"([0-9]+(\\.[0-9]+)*)\""
 
 # Time of the files in the archives, and of the PDFs through
 # SOURCE_DATE_EPOCH: 1980-01-01, the earliest time that zip records
@@ -175,56 +174,10 @@ header_text=$(
 EOF
 )
 
-# LilyPond files of the piece, without hidden and backup files
-sources_under() {
-  find "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
-}
-
 # TEXT as a string for Guile's read
 scheme_string() {
   local text=${1//\\/\\\\}
   printf '"%s"' "${text//\"/\\\"}"
-}
-
-# First version that a file declares
-version_of() {
-  sed --quiet --regexp-extended "/${version_re}/{s/${version_re}.*/\\2/p;q}" "$1"
-}
-
-# Files that LilyPond runs on: each .ly file at the top of the piece or of
-# its -lys directory, or in the parts directory of either, whose name no
-# \include of the piece gives, other than a header such as
-# Mutopia-Header.ly, with X/X.ly or X/X-lys/X.ly for a piece directory X
-# first and the files at the top before those in parts, each group in the
-# same order in every locale
-entries_of() {
-  local dir=$1 base=${1##*/} included file entry
-  included=$(sources_under "$dir" |
-    xargs --no-run-if-empty --delimiter='\n' \
-      grep --only-matching --no-filename --extended-regexp '\\include[[:space:]]+"[^"]+"' |
-    sed --regexp-extended 's/.*"([^"]+)"$/\1/; s#.*/##' | LC_ALL=C sort --unique) || true
-  {
-    printf '%s\n' "$dir/$base.ly" "$dir/$base-lys/$base.ly"
-    printf '%s\n' "$dir"/*.ly "$dir"/*-lys/*.ly | LC_ALL=C sort
-    printf '%s\n' "$dir"/parts/*.ly "$dir"/*-lys/parts/*.ly | LC_ALL=C sort
-  } | awk '!seen[$0]++' | while IFS= read -r file; do
-    entry=${file##*/}
-    if [[ -f $file && ${entry,,} != *header* ]] &&
-      ! grep --quiet --line-regexp --fixed-strings -- "$entry" <<<"$included"; then
-      printf '%s\n' "$file"
-    fi
-  done
-}
-
-# Scores of the piece, as in the comment at the top, one per line with tabs
-# between the directory that LilyPond runs in, the file, the output name,
-# and the key of the seed of the PDF
-scores_of() {
-  local dir=$1 file output
-  entries_of "$dir" | while IFS= read -r file; do
-    output=${file##*/}
-    printf '%s\t%s\t%s\t%s\n' "${file%/*}" "${file##*/}" "${output%.ly}" "${file#"$dir"/}"
-  done
 }
 
 # Conversion of every LilyPond file of a directory from its version, or from
@@ -347,9 +300,7 @@ find "$work/src" -exec touch --no-dereference --date=@"$epoch" {} +
 cp --recursive -- "$work/src/$name" "$work/ly/$name"
 dir=$work/ly/$name
 
-declared=$(sources_under "$dir" |
-  xargs --no-run-if-empty --delimiter='\n' sed --quiet --regexp-extended "s/${version_re}.*/\\2/p" |
-  sort --unique --version-sort)
+declared=$(versions_of "$dir")
 lowest=${declared%%$'\n'*}
 converted=false
 status=ok
@@ -378,8 +329,7 @@ fi
 # Options that include the catalog of composers, for a piece whose files
 # set no composer
 catalog_opts=()
-if ! grep --recursive --quiet --extended-regexp --include='*.ly' --include='*.ily' \
-  --include='*.lyi' --exclude='.*' -- '^([^%]*[{[:space:]])?composer[[:space:]]*=' "$dir"; then
+if ! sets_composer "$dir"; then
   catalog_opts=(--include="$catalog" --define-default=include-settings=composers.ily)
 fi
 
