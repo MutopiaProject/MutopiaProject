@@ -36,7 +36,7 @@ endif
 BOOK_META := $(BOOKS:%=$(BOOKS_DIR)/%.scm)
 
 define book-rule
-$(BOOKS_DIR)/$(1).scm: collections/$(1)/book.ly collections/book.ily build-aux/engrave-book.sh \
+$(BOOKS_DIR)/$(1).scm: collections/$(1)/book.ly collections/book.ily build-aux/engrave-book.sh build-aux/piece-files.sh \
 		       $(patsubst %,$(META)/%.scm,$(call book-pieces,$(1)))
 	@build-aux/engrave-book.sh $(1) $(BOOKS_DIR)/$(1) $$@ $(BOOKS_DIR)/$(1).log $(LY)
 endef
