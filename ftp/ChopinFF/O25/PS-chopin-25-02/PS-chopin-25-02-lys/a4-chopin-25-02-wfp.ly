@@ -753,8 +753,6 @@ keile = \relative c'{
     #(Keil 1.8 4.7 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt  8
     s s s         s s s       s s s       s s s             % Takt  9
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -6) (Y-offset . 97.4)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -6))                  % ohne Zeilen-Korrektur
     s s s         s s s       s s s       s s s             % Takt 10
     #(Keil 2 3.5 #f)
