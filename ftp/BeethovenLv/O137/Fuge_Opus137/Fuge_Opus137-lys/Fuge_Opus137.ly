@@ -71,5 +71,4 @@
 
 \paper {
   left-margin = 1.5\cm
-  paper-width = 22\cm
 }

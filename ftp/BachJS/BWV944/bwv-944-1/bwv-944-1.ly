@@ -3,12 +3,9 @@
 \paper {
   page-top-space = #0.0
   %indent = 0.0
-  line-width = 18.0\cm
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
-
-#(set-default-paper-size "a4")
 
 #(set-global-staff-size 19)
 

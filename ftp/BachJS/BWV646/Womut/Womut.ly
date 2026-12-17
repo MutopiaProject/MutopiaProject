@@ -37,8 +37,6 @@
 
 \paper {
   between-system-space = 1.0\cm
-  top-margin = 0.0\cm
-  bottom-margin = 1.0 \cm
   raggedbottom=##f
   raggedlastbottom=##f
   tagline= ##t
@@ -48,7 +46,6 @@
 
 \version "2.10.10"
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 19)
 
 

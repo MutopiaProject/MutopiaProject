@@ -31,13 +31,10 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 18.2)
 
-#(set-default-paper-size "letter")
 \paper{
   top-margin = .6\cm
   left-margin = 1.1\cm
   line-width = 19.59\cm
-  paper-width = 8.5\in
-  paper-height = 11\in
   indent = .7\cm
   print-first-page-number = ##t
   print-page-number = ##t

@@ -31,7 +31,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 18.7)
 
-#(set-default-paper-size "a4")
 \paper{
   top-margin = .6\cm
   left-margin = 1.1\cm

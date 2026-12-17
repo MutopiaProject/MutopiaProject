@@ -1,6 +1,5 @@
 \version "2.9.9"
 \include "italiano.ly"
-#(set-default-paper-size "a4")
 
 \header {
   title =	"Praeludium IV"

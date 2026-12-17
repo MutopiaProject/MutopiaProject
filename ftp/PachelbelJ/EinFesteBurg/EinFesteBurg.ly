@@ -1,7 +1,6 @@
 \version "2.16.2"
 
 \paper {
-  #(set-paper-size "letter" 'landscape)
   ragged-last-bottom = ##f
 }
 

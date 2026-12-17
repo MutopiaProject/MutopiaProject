@@ -7,7 +7,6 @@
 %% Staff size
 #(set-global-staff-size 16)
 %% Paper size
-#(set-default-paper-size (if (ly:get-option 'letter) "letter" "a4"))
 
 \include "common/misc-commands.ily"
 \include "common/include-commands.ily"

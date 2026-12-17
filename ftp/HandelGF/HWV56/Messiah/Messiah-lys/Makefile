@@ -4,8 +4,7 @@ DELIVERY_DIR=delivery
 LILYPOND_CMD=lilypond -ddelete-intermediate-files
 
 REHEARSAL_FLAG=-d use-rehearsal-numbers
-LETTER_FLAG=-d letter
-#HARDCOVER_BOOK_FLAG=-d hardcover
+LETTER_FLAG=-dpaper-size=letter
 
 SCORES=
 

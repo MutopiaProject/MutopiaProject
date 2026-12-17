@@ -2,7 +2,6 @@
 
 %set to 19.5 - at 20, page breaking goes weird with letter
 #(set-global-staff-size 19.5)
-#(set-default-paper-size "a4")
 
 moveFingering = #(define-music-function (parser location shift) (pair?)
                    #{

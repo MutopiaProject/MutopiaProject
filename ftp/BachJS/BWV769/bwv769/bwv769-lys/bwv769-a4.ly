@@ -31,7 +31,6 @@
 }
 
 % Settings for A4 paper format
-#(set-default-paper-size "a4" 'landscape)
 tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 44 . 5.5 ) ( 46.5 . -2 ) ) }
 
 % Settings for Letter paper format

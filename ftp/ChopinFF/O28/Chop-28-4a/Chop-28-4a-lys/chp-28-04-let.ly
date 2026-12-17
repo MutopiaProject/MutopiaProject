@@ -31,7 +31,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 20)
 
-#(set-default-paper-size "letter") % letter
 \paper{
   % letter
   indent = 1\cm                    % letter
@@ -39,8 +38,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   left-margin = 1.1\cm             % letter
   page-top-space = .8\cm           % letter
   line-width = 19.49\cm            % letter
-  paper-width = 8.5\in             % letter
-  paper-height = 11\in             % letter
   before-title-space = 0\cm        % letter
   ragged-last-bottom=##f           % letter
   bottom-margin = .6\cm            % letter

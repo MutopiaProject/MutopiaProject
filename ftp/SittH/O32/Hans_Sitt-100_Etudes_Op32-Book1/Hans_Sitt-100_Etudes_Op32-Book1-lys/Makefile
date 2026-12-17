@@ -60,12 +60,12 @@ covera4:
 letter: scoreletter coverletter move 
 
 scoreletter: 
-	$(LILYPOND) -d letter -o $(TITLE) lilypond/score.ly
+	$(LILYPOND) -dpaper-size=letter -o $(TITLE) lilypond/score.ly
 	
 .phony : coverletter
 coverletter:
 	@printf '\033[1;60mBuilding score cover...\033[0m\n'
-	$(LILYPOND) -d letter lilypond/cover.ly		
+	$(LILYPOND) -dpaper-size=letter lilypond/cover.ly		
 	
 	@printf '\033[1;60mMerging score and cover...\033[0m\n'
 	$(MERGEPDF) -sPAPPERSIZE=letter -sOutputFile=$(TITLE)_.pdf cover.pdf $(TITLE).pdf

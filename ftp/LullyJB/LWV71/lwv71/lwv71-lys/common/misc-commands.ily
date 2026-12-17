@@ -126,8 +126,8 @@ custosNote =
 cosmeticPageBreak =
 #(define-music-function (parser location sym) (symbol?)
    (if (or (eqv? sym 'all)
-           (and (eqv? sym 'letter) (ly:get-option 'letter))
-           (and (eqv? sym 'a4) (not (ly:get-option 'letter))))
+           (and (eqv? sym 'letter) (equal? (ly:get-option 'paper-size) "letter"))
+           (and (eqv? sym 'a4) (not (equal? (ly:get-option 'paper-size) "letter"))))
        (make-music 'EventChord
                    'page-marker #t
                    'line-break-permission 'force

@@ -1,5 +1,4 @@
 \paper {
-  #(set-paper-size "letter")
   two-sided = ##t
   top-margin = 1.00\cm % 1.25
   bottom-margin = 1.25\cm % 1.5

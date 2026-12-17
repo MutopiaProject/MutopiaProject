@@ -37,7 +37,6 @@ global = {
   ragged-last-bottom = ##f
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 forceshift    = { \once \override NoteColumn #'force-hshift = #1 }

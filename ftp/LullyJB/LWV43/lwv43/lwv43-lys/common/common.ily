@@ -48,9 +48,6 @@
 \includeTweaks
 
 %% Paper size
-#(set-default-paper-size (if (*use-letter-paper*)
-                             "letter"
-                             "a4"))
 
 \paper {
   %%$  #(define page-breaking (if precomputed-number-of-lines-per-page

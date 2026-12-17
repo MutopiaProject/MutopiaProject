@@ -29,7 +29,6 @@ global = {
   #(set-accidental-style 'default)
 }
 
-#(set-default-paper-size "a4" 'landscape)
 \paper {
   betweensystempadding = #1
   raggedbottom = ##f

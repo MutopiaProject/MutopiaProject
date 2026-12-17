@@ -206,12 +206,12 @@ revertNoHaraKiri = \unset Staff.keepAliveInterfaces
 %%%
 ifLetter =
 #(define-music-function (parser location music) (ly:music?)
-   (if (eqv? #t (ly:get-option 'letter))
+   (if (equal? (ly:get-option 'paper-size) "letter")
        music
        (make-music 'Music 'void #t)))
 unlessLetter =
 #(define-music-function (parser location music) (ly:music?)
-   (if (not (eqv? #t (ly:get-option 'letter)))
+   (if (not (equal? (ly:get-option 'paper-size) "letter"))
        music
        (make-music 'Music 'void #t)))
 

@@ -31,7 +31,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 20)
 
-#(set-default-paper-size "a4")        % A4
 \paper{
   % A4
   indent = 1\cm                       % A4
@@ -39,8 +38,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   left-margin = 1\cm                  % A4
   page-top-space = .8\cm              % A4
   line-width = 19.3\cm                % A4
-  paper-width = 21\cm                 % A4
-  paper-height = 29.7\cm              % A4
   before-title-space = 0\cm           % A4
   ragged-last-bottom=##f              % A4
   bottom-margin = .6\cm               % A4

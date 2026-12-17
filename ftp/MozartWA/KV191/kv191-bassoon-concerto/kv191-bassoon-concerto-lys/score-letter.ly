@@ -1,8 +1,6 @@
 \version "2.7.29"
-#(set-default-paper-size "letter")
 #(set-global-staff-size 16)
 \paper {
-  #(set-paper-size "letter")
   headsep = 1 \cm
   linewidth = 16 \cm
   horizontalshift = 0.5 \cm

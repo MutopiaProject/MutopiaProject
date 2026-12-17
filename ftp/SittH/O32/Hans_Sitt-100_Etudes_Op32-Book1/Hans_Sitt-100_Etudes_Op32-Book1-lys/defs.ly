@@ -1,13 +1,6 @@
 % -*- coding: utf-8 -*-
 \version "2.24.0"
 
-#(use-modules (srfi srfi-39))
-#(define *use-letter-paper* (make-parameter (ly:get-option 'letter)))
-
-#(set-default-paper-size (if (*use-letter-paper*)
-                             "letter"
-                             "a4"))
-
 #(define (last-page-score layout props arg)
    (if (chain-assoc-get 'page:last? props #f)
        (interpret-markup layout props arg)

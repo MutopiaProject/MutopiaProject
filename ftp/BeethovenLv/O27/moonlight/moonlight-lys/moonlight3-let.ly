@@ -1,7 +1,6 @@
 \version "2.10.16"
 
 #(set-global-staff-size 20)
-#(set-default-paper-size "letter")
 
 \header
 {

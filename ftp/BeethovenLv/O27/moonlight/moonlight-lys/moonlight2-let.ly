@@ -1,7 +1,5 @@
 \version "2.10.16"
 
-#(set-default-paper-size "letter" )
-
 \header {
   piece = \markup { \bold "Allegretto" }
 

@@ -247,7 +247,6 @@ mmm = \relative do {
 
 titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
 #(set-global-staff-size 18)
-#(set-default-paper-size "a4" 'landscape)
 
 \header{
   mutopiatitle =  "Erhalt uns, Herr, bei deinem Wort"

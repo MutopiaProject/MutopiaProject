@@ -37,7 +37,6 @@ tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 
 %}
 
 % Settings for Letter paper format
-#(set-default-paper-size "letter" 'landscape)
 tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 41 . 5.5 ) ( 43.2 . -2 ) ) }
 
 #(set-global-staff-size 18)

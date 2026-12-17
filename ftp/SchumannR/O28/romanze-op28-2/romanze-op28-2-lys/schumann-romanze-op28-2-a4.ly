@@ -21,7 +21,6 @@
 }
 
 \paper {
-  top-margin = 8\mm
   top-markup-spacing.basic-distance = #6
   % add space between composer/opus markup and first staff
   markup-system-spacing #'padding = #5
@@ -29,11 +28,9 @@
   markup-markup-spacing #'padding = #1.2
   last-bottom-spacing.basic-distance = #12
   top-system-spacing.basic-distance = #12
-  bottom-margin = 6\mm
 }
 
 #(set-global-staff-size 16)
-#(set-default-paper-size "a4")
 
 \layout {
   \context {

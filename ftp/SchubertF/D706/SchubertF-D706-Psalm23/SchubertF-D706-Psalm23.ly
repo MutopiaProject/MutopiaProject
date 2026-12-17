@@ -13,7 +13,6 @@
 \include "italiano.ly"
 
 \paper {
-  #(set-paper-size "a4" 'landscape)
   %#(set-paper-size "letter" 'landscape)
   line-width = 250\mm
   oddHeaderMarkup  = \markup \fill-line {

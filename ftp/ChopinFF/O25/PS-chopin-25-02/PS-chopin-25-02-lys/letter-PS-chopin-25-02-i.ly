@@ -137,15 +137,12 @@ global = {
 
 #(set-global-staff-size 20)
 
-#(set-default-paper-size "letter")      % letter
 \paper{
   % letter
   top-margin = .6\cm                  % letter
   page-top-space = .8\cm              % letter
   left-margin = 1\cm                  % letter
   line-width = 19.79\cm               % letter
-  paper-width = 8.5\in                % letter
-  paper-height = 11\in                % letter
   before-title-space = 0\cm           % letter
   %after-title-space = 1\cm           % letter
   printfirst-page-number = ##f        % letter

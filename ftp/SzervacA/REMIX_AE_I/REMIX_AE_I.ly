@@ -86,7 +86,6 @@ q = \relative
 
 
 % #(set-global-staff-size 11)
-#(set-default-paper-size "a4")
 VoiceI = \context Voice = VoiceI {
   %	\set Staff.midiInstrument = "acoustic grand"
   \time 15/8

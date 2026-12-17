@@ -51,7 +51,6 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
 %}
 
 \paper {
-  top-margin = 4.00
   head-separation = 0\mm
   page-top-space = 0\mm
   system-count = 7
@@ -67,7 +66,6 @@ global = {
   \set Staff.midiInstrument = "church organ"
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 19)
 
 fu = \override Fingering #'direction = #UP

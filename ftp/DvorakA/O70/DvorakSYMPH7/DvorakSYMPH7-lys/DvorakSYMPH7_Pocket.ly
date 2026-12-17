@@ -43,8 +43,6 @@
 \include "Common/Version.ly"
 \include "Common/Fonctions.ly"
 
-#(set-default-paper-size "a5")
-
 \include  "Common/Paper-pocket.ly"
 \include "Common/Variables.ly"
 

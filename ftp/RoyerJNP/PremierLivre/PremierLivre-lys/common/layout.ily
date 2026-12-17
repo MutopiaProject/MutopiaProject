@@ -7,18 +7,10 @@
 
 %%% Paper size options:
 %%% letter: Letter book option
-%%% hardcover: Hardcover 210x273 book option
 %%% otherwise: A4
 
-#(set! paper-alist
-       (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
-             paper-alist))
-
-#(cond ((ly:get-option 'letter) (*paper-size* 'letter))
-       ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
+#(cond ((equal? (ly:get-option 'paper-size) "letter") (*paper-size* 'letter))
        (else (*paper-size* 'a4)))
-
-#(set-default-paper-size (symbol->string (*paper-size*)))
 
 
 \paper {

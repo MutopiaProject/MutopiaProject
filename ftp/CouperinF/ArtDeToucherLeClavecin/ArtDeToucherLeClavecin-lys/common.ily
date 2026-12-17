@@ -1,17 +1,6 @@
 \version "2.11.9"
 
 
-#(use-modules (srfi srfi-39))
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% Paper size
-%%
-%% Default is A4
-%% -d letter to use letter paper size.
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-#(define *use-letter-paper* (make-parameter (ly:get-option 'letter)))
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Markup commands
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -58,9 +47,6 @@
 %% Staff size
 #(set-global-staff-size 18)
 %% Paper size
-#(set-default-paper-size (if (*use-letter-paper*)
-                             "letter"
-                             "a4"))
 
 \paper {
   page-top-space = #(* 5 mm)

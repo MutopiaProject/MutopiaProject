@@ -1,6 +1,5 @@
 \version "2.12.0"
 
-#(set-default-paper-size "a4" )
 #(set-global-staff-size 17)
 
 \header {

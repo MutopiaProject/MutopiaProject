@@ -34,7 +34,6 @@
 
 % needs 15 to stay at 2 pages for letter
 #(set-global-staff-size 15)
-#(set-default-paper-size "letter")
 
 \layout {
   \context {

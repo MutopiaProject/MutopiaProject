@@ -136,7 +136,6 @@ global = {
 
 #(set-global-staff-size 19.8)
 
-#(set-default-paper-size "a4")          % A4
 \paper{
   % A4
   %annotate-spacing = ##t
@@ -145,8 +144,6 @@ global = {
   page-top-space = .8\cm              % A4
   left-margin = 1\cm                  % A4
   line-width = 19.3\cm                % A4
-  paper-width = 21\cm                 % A4
-  paper-height = 29.7\cm              % A4
   before-title-space = 0\cm           % A4
   %after-title-space = 1\cm           % A4
   printfirst-page-number = ##f        % A4

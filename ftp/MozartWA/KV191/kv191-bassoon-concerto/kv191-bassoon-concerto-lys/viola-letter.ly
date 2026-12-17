@@ -1,7 +1,5 @@
 \version "2.7.29"
-#(set-default-paper-size "letter")
 \paper {
-  #(set-paper-size "letter")
   betweensystempadding = #1
   raggedbottom=##f
   raggedlastbottom=##f

@@ -45,9 +45,6 @@ global = { }
   page-top-space = #1.5
   head-separation = #1.5
   foot-separation = #1.5
-  bottom-margin = #2
-  top-margin = #2
-  #( set-paper-size "a4" )
 }
 
 CornoOneNotes = \new Voice {

@@ -82,14 +82,11 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 20)
 
-#(set-default-paper-size "letter")    % letter
 \paper{
   % letter
   top-margin = .6\cm                  % letter
   left-margin = 1\cm                  % letter
   line-width = 19.59\cm               % letter
-  paper-width = 8.5\in                % letter
-  paper-height = 11\in                % letter
   after-title-space = 12\cm           % letter
   % fuer sichtbares midi:             % letter
   %between-system-padding = #30       % letter

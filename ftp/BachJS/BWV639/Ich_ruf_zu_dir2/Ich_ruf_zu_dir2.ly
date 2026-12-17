@@ -2,7 +2,6 @@
 \version "2.12.0"
 \include "italiano.ly"
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 16.1)
 
 a = \rtoe
