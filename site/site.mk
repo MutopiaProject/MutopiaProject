@@ -3,16 +3,17 @@
 # The catalog in $(BUILD)/catalog.scm, which Guile writes with
 # site/catalog.scm, joins the metadata of the pieces with the composers,
 # the typesetters, the instruments, the styles, and the collections in
-# catalog/, and gives each composer the name that the website shows.
-# Haunt reads the catalog with site/haunt.scm and writes the pages into
-# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The files
-# under collections/KEY but its book go beside the page of the collection,
-# each other LilyPond file as an SVG image that LilyPond engraves from it.
-# Each LilyPond source in $(DIST)/ftp gets a copy with .txt appended,
-# which web servers send as plain text, so that the raw link of a piece
-# shows the source in the browser instead of downloading it.  Pagefind
-# then indexes the pages of the pieces and of the groups of pieces, such
-# as each composer, for the search page.
+# catalog/ and with the metadata of the books of the collections, and
+# gives each composer the name that the website shows.  Haunt reads the
+# catalog with site/haunt.scm and writes the pages into $(BUILD)/site,
+# which replaces everything in $(DIST) but ftp/.  The files under
+# collections/KEY but its book go beside the page of the collection, each
+# other LilyPond file as an SVG image that LilyPond engraves from it, with
+# the PDFs of its book.  Each LilyPond source in $(DIST)/ftp gets a copy
+# with .txt appended, which web servers send as plain text, so that the
+# raw link of a piece shows the source in the browser instead of
+# downloading it.  Pagefind then indexes the pages of the pieces and of
+# the groups of pieces, such as each composer, for the search page.
 
 CATALOG := $(BUILD)/catalog.scm
 COMPOSERS := catalog/schema.scm catalog/composers.scm
@@ -47,17 +48,18 @@ PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
 # Values that the catalog, the pages, and the images depend on beside
-# their files: the pieces of the build and the LilyPond version, the
-# addresses of the site, and the LilyPond version and binary.  Each file
-# is rewritten only when its value changes, so that the catalog follows
-# a piece that leaves the build, the pages follow the addresses, and the
-# images follow LilyPond.  $(BUILD) is made here, since list-pieces.sh
-# writes no stamp in it for a shard without pieces.
+# their files: the pieces and the books of the build and the LilyPond
+# version, the addresses of the site, and the LilyPond version and
+# binary.  Each file is rewritten only when its value changes, so that
+# the catalog follows a piece or a book that leaves the build, the pages
+# follow the addresses, and the images follow LilyPond.  $(BUILD) is made
+# here, since list-pieces.sh writes no stamp in it for a shard without
+# pieces.
 $(shell mkdir --parents -- $(BUILD))
 CATALOG_VARS := $(BUILD)/catalog.vars
 SITE_VARS := $(BUILD)/site.vars
 LILYPOND_VARS := $(BUILD)/lilypond.vars
-catalog_vars := $(LILYPOND_VERSION) $(PIECES)
+catalog_vars := $(LILYPOND_VERSION) $(PIECES) $(BOOKS)
 site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL)
 lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
 ifneq ($(catalog_vars),$(file <$(CATALOG_VARS)))
@@ -71,11 +73,13 @@ $(file >$(LILYPOND_VARS),$(lilypond_vars))
 endif
 
 $(CATALOG): site/catalog.scm $(PIECE_META) $(CATALOG_VARS) $(COMPOSERS) $(TYPESETTERS) \
-	    $(INSTRUMENTS) $(STYLES) $(COLLECTIONS)
+	    $(INSTRUMENTS) $(STYLES) $(COLLECTIONS) $(BOOK_META)
+	@mkdir --parents -- $(@D)
 	$(file >$@.list,$(PIECE_META))
-	guile --no-auto-compile $< '$(LILYPOND_VERSION)' $@.list >$@.tmp
+	$(file >$@.books,$(BOOK_META))
+	guile --no-auto-compile $< '$(LILYPOND_VERSION)' $@.list $@.books >$@.tmp
 	mv -- $@.tmp $@
-	rm --force -- $@.list
+	rm --force -- $@.list $@.books
 
 .PHONY: catalog
 catalog: $(CATALOG) ## Join the metadata of the pieces into $(CATALOG)
@@ -168,7 +172,8 @@ MANUAL_FOOTER = </main> <footer class="meta"> \
   information</a></p></footer>
 
 # The home page stands for the whole site.  The files of each collection
-# go beside its page, where the relative links of its description lead.
+# go beside its page, where the relative links of its description lead,
+# and the PDFs of its book, if it engraved.
 $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
 		    $(MANUAL_HTML) $(COLLECTION_FILES) $(COLLECTION_IMAGES) \
 		    $(COLLECTION_DIRS)
@@ -184,6 +189,8 @@ $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
 	  --set-customization-variable PRE_BODY_CLOSE='$(MANUAL_FOOTER)' \
 	  --output=$(BUILD)/site/manual/index.html doc/mutopia.texi
 	$(foreach f,$(COLLECTION_FILES) $(COLLECTION_IMAGES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
+	$(foreach k,$(BOOKS),[[ ! -d $(BOOKS_DIR)/$(k) ]] || \
+	  { mkdir --parents -- $(BUILD)/site/collection/$(k) && cp -- $(BOOKS_DIR)/$(k)/*.pdf $(BUILD)/site/collection/$(k)/; };)
 	mkdir --parents -- $(DIST)/ftp
 	find $(DIST) -mindepth 1 -maxdepth 1 ! -name ftp -exec rm --recursive --force -- {} +
 	cp --recursive -- $(BUILD)/site/. $(DIST)/
