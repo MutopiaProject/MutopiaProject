@@ -12,9 +12,10 @@
 # Each part of the repository keeps its rules in a makefile of its own,
 # which this one includes, so that make sees one dependency graph:
 #
-#   ftp/ftp.mk     engraving of the pieces into $(DIST)/ftp
-#   site/site.mk   catalog of the pieces and of catalog/, website, and
-#                  search index
+#   ftp/ftp.mk                  engraving of the pieces into $(DIST)/ftp
+#   collections/collections.mk  books of the collections
+#   site/site.mk                catalog of the pieces and of catalog/,
+#                               website, and search index
 #
 # They take the suffix .mk of an included makefile, not the name Makefile,
 # since they use the variables of this one and paths from the root and so
@@ -88,13 +89,14 @@ endif
 endif
 
 include ftp/ftp.mk
+include collections/collections.mk
 include site/site.mk
 
 .PHONY: all
 all: site ## Engrave every piece and build the website into $(DIST)
 
 .PHONY: check
-check: check-pieces check-glyphs check-composers check-typesetters check-instruments check-styles ## Fail if a piece did not engrave, lacks characters, or lacks the entry of its composer, a typesetter, an instrument, or a style
+check: check-pieces check-glyphs check-composers check-typesetters check-instruments check-styles check-books ## Fail if a piece did not engrave, lacks characters, or lacks the entry of its composer, a typesetter, an instrument, or a style, or if a book did not engrave
 
 .PHONY: install
 install: all ## Copy $(DIST) into $(DESTDIR)$(prefix)
