@@ -85,11 +85,6 @@ upgrade} again, and compare every octave with the source, as the old
 relative mode set some octaves differently.
 
 @item
-@command{convert-ly} warns @samp{Not smart enough to convert \footnote}
-about the TeX command @code{\footnotesize} in the tagline of some old
-pieces, and leaves the tagline as it is.
-
-@item
 @command{convert-ly} edits the text of a file without parsing it, so it
 also rewrites commands in comments, and a command in a comment can stop
 the conversion.  Check the comments in the diff.

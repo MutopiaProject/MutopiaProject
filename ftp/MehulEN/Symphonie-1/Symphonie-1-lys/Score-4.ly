@@ -35,26 +35,6 @@
     subsubtitle = \markup {\fontsize #3 "IV"}
     composer =	\markup {\fontsize #2 \cCompositeur}
     copyright = \cCopyright
-    tagline = \markup {
-      \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-      \box \center-align {
-        \column {
-          \center-align {
-            \small \line {
-              "Typeset using GNU-Lilypond " \with-url "http://www.LilyPond.org" \hspace #-1.0
-              $(string-append "version " (lilypond-version)) \hspace #-1 .
-            }
-            \small \line {
-              "Sheet music from http://www.MutopiaProject.org - Free to download, distribute, modify and perform."
-            }
-            \teeny \line {
-              "Licensed under the Creative Commons Attributio 3.0 License, 
-					for details see: http://creativecommons.org/licenses/by/3.0"
-            }
-          }
-        }
-      }
-    }
   }	%%% fin header
 
   \score {
