@@ -1,6 +1,6 @@
-\version "2.10.33"
+\version "2.26.0"
 \header {
-  title = \markup \center-align { \bigger "La Traviata" " "}
+  title = \markup \center-column { \larger "La Traviata" " "}
   subtitle = "Seguito del Finale II"
   subsubtitle = \markup {\italic "«Alfredo!... Voi!...»"}
   composer = "G. Verdi"
@@ -18,7 +18,7 @@
   maintainer = "Alberto Corella"
   maintainerEmail = "ppiano@telefonica.net"
   footer = "Mutopia-2008/08/12-1514"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
@@ -26,11 +26,11 @@ upper = \relative c'' {
   \clef treble
   \key c \major
   \time 4/4
-  \once\override TextScript #'padding = #4 \once\override DynamicLineSpanner #'padding = #1.5 \repeat "tremolo" 4 {g'16\f(^\markup{\line {\bold "Allegro. ("\note #"4" #1 \bold " = 138)"}} fis)} g-3 \override Fingering #'avoid-slur = #'inside fis-2\( g-1 a b c-1 d e |
+  \once\override TextScript.padding = #4 \once\override DynamicLineSpanner.padding = #1.5 \repeat "tremolo" 4 {g'16\f(^\markup{\line {\bold "Allegro. ("\note {4} #1 \bold " = 138)"}} fis)} g-3 \override Fingering.avoid-slur = #'inside fis-2\( g-1 a b c-1 d e |
   f!8\) r \set fingeringOrientations = #'(up) \acciaccatura {<cis,-2 e-4>8} <d-3 f-5>8 r g,4 r |
   <e' c g> \acciaccatura {<dis b>8} <c e> r g,4 r | % 1.1 - 3
   d'' \acciaccatura {<cis ais>8} <d b> r g,4 r8 e' |
-  <c g e c>4 r8 \once\override DynamicLineSpanner #'padding = #1.5 c-2\pp b!-.-1[ g'-.] bes,-.-2 g'-. |
+  <c g e c>4 r8 \once\override DynamicLineSpanner.padding = #1.5 c-2\pp b!-.-1[ g'-.] bes,-.-2 g'-. |
   \acciaccatura {bes,8} aes16 g aes bes aes8-. f'-. g,-.[ e'-.] f,-. d'-. |
   c4 r8 c-. b!-.[ g'-.] bes,-. g'-. | % 1.2 - 7
   \acciaccatura {bes,8} aes16 g aes bes aes8-. f'-. g,-.[ e'-.] f,-. d'-. |
@@ -39,8 +39,8 @@ upper = \relative c'' {
   c-.-2 e-. g,-.-1[ g'-.] c,-. e-. g,-.[ g'-.] | % 1.3 - 11
   c,-. e-. g,-.[ g'-.] c,-. e-. g,-.[ g'-.] |
   c,4.-2 c8 c4. c8 |
-  c4 r8 \override Fingering #'avoid-slur = #'outside c16-1( d) e8-. e16-1( f) g8-. g16-1( a) |
-  \once\override DynamicLineSpanner #'padding = #1.5
+  c4 r8 \override Fingering.avoid-slur = #'outside c16-1( d) e8-. e16-1( f) g8-. g16-1( a) |
+  \once\override DynamicLineSpanner.padding = #1.5
   bes-3\(\< a! bes a\) bes8 c,16( d) e8-. e16( f) g8-. g16( aes) | % 1.4 - 15
   \repeat "tremolo" 4 {bes16\!\ff bes,} \repeat "tremolo" 4 {bes'16 bes,} |
   bes'8-.-5 bes16-2( c) des8-. g,16( aes) bes8-. e,!16( f) g8-. bes,16( c) |
@@ -51,7 +51,7 @@ upper = \relative c'' {
   \pageBreak
   \key aes \major
   \time 6/8
-  \grace {s8} s2.^\markup{\line {\bold "Allegro agitato. ("\note #"4" #1 \bold " = 88)"}} |
+  \grace {s8} s2.^\markup{\line {\bold "Allegro agitato. ("\note {4} #1 \bold " = 88)"}} |
   s2. |
   s2. |
   s2. | % 2.1 - 24
@@ -82,7 +82,7 @@ upper = \relative c'' {
   s2. |
   s2. |
   s2. |
-  << {\override Staff.NoteCollision #'merge-differently-dotted = ##t  c'4.-5 des-5} \\ {\stemUp \acciaccatura {aes,8} \stemDown c'8 c,^. c^. des' des,^. des^.} >> | % 3.2 - 52
+  << {\override Staff.NoteCollision.merge-differently-dotted = ##t  c'4.-5 des-5} \\ {\stemUp \acciaccatura {aes,8} \stemDown c'8 c,^. c^. des' des,^. des^.} >> | % 3.2 - 52
   << {ees'4. e} \\ {ees8 ees,^. ees^. e' e,^. e^.} >> |
   << {f'4. g} \\ {f8 f,^. f^. g' g,^. g^.} >> |
   << {f'4. ees} \\ {f8 f,^. f^. ees' ees,^. ees^.} >> |
@@ -130,7 +130,7 @@ upper = \relative c'' {
   <fis a,>16-. <g bes,>-. <fis a,>-. <g bes,>-. <fis a,>-. <g bes,>-. <fis a,>4 r8 |
   \acciaccatura {<e, g>8 } <f aes>4 r8 \acciaccatura {e'8} <f aes,>4 r8 |
   <e g,>16-. <f aes,>-. <e g,>-. <f aes,>-. <e g,>8-. <ees g,>16-. <f aes,>-. <ees g,>-. <f aes,>-. <ees g,>8-. |
-  <d fis,>16-. <ees g,>-. <d fis,>-. <ees g,>-. <d fis,>8-. \once\override TextScript #'padding = #2 <des f,>16-._\markup{\italic "dim."} <ees g,>-. <des f,>-. <ees g,>-. <des f,>8-. | % 5.2 - 100
+  <d fis,>16-. <ees g,>-. <d fis,>-. <ees g,>-. <d fis,>8-. \once\override TextScript.padding = #2 <des f,>16-._\markup{\italic "dim."} <ees g,>-. <des f,>-. <ees g,>-. <des f,>8-. | % 5.2 - 100
   <c e,>16-. <des f,>-. <c e,>-. <des f,>-. <c e,>8-. <bes g>16-. <c aes>-. <bes g>-. <c aes>-. <bes g>8-. |
   <aes f>16-. <bes g>-. <aes f>-. <bes g>-. <aes f>8-. <g e>16-. <aes f>-. <g e>-. <aes f>-. <g e>8-. |
   << {c4.-5 des} \\ {\stemUp \acciaccatura {f,8-2} \stemDown c'\< c, c des' des, des } >> |
@@ -139,7 +139,7 @@ upper = \relative c'' {
   << {f'4. ees} \\ {f8\> f, f ees' ees, ees} >> |
   << {ees'4. des} \\ {ees8 ees, ees des' des, des} >> |
   << {c'4. c8-.\( bes-. aes-.\)} \\ {c8 c, c r\!\pp c c} >> | % 5.4 - 108
-  << {c'4. c} \\ {\once\override TextScript #'padding = #1.5 c8_\markup{\italic "morendo."} c, c c' c, c} >> |
+  << {c'4. c} \\ {\once\override TextScript.padding = #1.5 c8_\markup{\italic "morendo."} c, c c' c, c} >> |
   \acciaccatura {<g' bes>8} <f aes>4 r8 \acciaccatura {<aes c>8} <g bes>4 r8 |
   <aes c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8 |
   \acciaccatura {<f aes>8} <e g>4 r8 \acciaccatura {<g bes>8} <f aes>4 r8 | %  5.5 - 112
@@ -169,7 +169,7 @@ upper = \relative c'' {
   \acciaccatura {<e, g>8}  <f aes>4 r8 \acciaccatura {e'8} <f aes,>4 r8 |
   <e g,>16-. <f aes,>-. <e g,>-. <f aes,>-. <e g,>8-. <ees g,>16-. <f aes,>-. <ees g,>-. <f aes,>-. <ees g,>8-. |
   <d fis,>16-. <ees! g,>-. <d fis,>-. <ees g,>-. <d fis,>8-. <des f,>16-. <ees g,>-. <des f,>-. <ees g,>-. <des f,>8-. | % 7.1 - 138
-  \once\override DynamicLineSpanner #'padding = #1 <c e,>16-.\p <des f,>-. <c e,>-. <des f,>-. <c e,>8-. <g bes>16-. <aes c>-. <g bes>-. <aes c>-. <g bes>8-. |
+  \once\override DynamicLineSpanner.padding = #1 <c e,>16-.\p <des f,>-. <c e,>-. <des f,>-. <c e,>8-. <g bes>16-. <aes c>-. <g bes>-. <aes c>-. <g bes>8-. |
   <f aes>16-. <g bes>-. <f aes>-. <g bes>-. <f aes>8-. <e g>16-. <f aes>-. <e g>-. <f aes>-. <e g>8-. |
   << {c'4.\( des} \\ {\stemUp \acciaccatura {f,8} \stemDown c'\< c, c des' des, des } >> |
   << {ees'4. e} \\ {ees8 ees, ees e' e, e} >> | % 7.2 - 142
@@ -178,7 +178,7 @@ upper = \relative c'' {
   << {ees'4. des} \\ {ees8 ees, ees des' des, des\!} >> |
   << {c'4.\) c8-.\( bes-. aes-.\)} \\ {c8 c, c r\pp c c} >> |
   << {c'4. c} \\ {c8 c, c c' c, c} >> | % 7.3 - 147
-  \acciaccatura {g'8} \once\override DynamicLineSpanner #'padding = #2.5 <f aes>4\ppp r8 \acciaccatura {<aes c>8} <g bes>4 r8 |
+  \acciaccatura {g'8} \once\override DynamicLineSpanner.padding = #2.5 <f aes>4\ppp r8 \acciaccatura {<aes c>8} <g bes>4 r8 |
   <aes c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8 |
   \acciaccatura {<f aes>8} <e g>4 r8 \acciaccatura {<g bes>8} <f aes>4 r8 |
   <g bes>16-. <aes c>-. <g bes>-. <aes c>-. <g bes>-. <aes c>-. <g bes>4 r8 |
@@ -194,23 +194,23 @@ upper = \relative c'' {
   <aes c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8 | % 8.1 - 161
   s2. |
   s2. |
-  \once\override DynamicLineSpanner #'padding = #2 <e' g>8\ppp <f aes> <g bes> <aes c>4->( <g bes>8) |
+  \once\override DynamicLineSpanner.padding = #2 <e' g>8\ppp <f aes> <g bes> <aes c>4->( <g bes>8) |
   <f aes>4 r8 r4 r8 | % 8.2 - 165
   s2.*5 | % 8.3 - 170
   s2.*3 |
   \bar "||"
   \key des \major
   \time 4/4
-  f16^\markup{\line {\bold "Allegro agitato assai vivo. ("\note #"2" #1 \bold " = 92)"}}\pp\( ees des ees\) f\( ees des ees\) f\( ees des ees\) f\( ees des ees\) | % 8.4 - 174
+  f16^\markup{\line {\bold "Allegro agitato assai vivo. ("\note {2} #1 \bold " = 92)"}}\pp\( ees des ees\) f\( ees des ees\) f\( ees des ees\) f\( ees des ees\) | % 8.4 - 174
   \noBreak
   f\( ees des ees\) f\( ees des ees\) f\( ees des c\) des\( ees f ges\) |
-  \once\override TextScript #'padding = #2 aes\(-3_\markup{\italic "cres."} ges f ees\)-2 f\(-1 ges aes bes\) c\(-5 bes aes g\) aes\( bes c-1 des-3\) | % 8.5 - 176
-  \once\override DynamicLineSpanner #'padding = #1.5 ees-4\(\< des c b ees des ees f-1\) ges-4\( f ees d-"º" ees-2 f-1 ges aes\) |
+  \once\override TextScript.padding = #2 aes\(-3_\markup{\italic "cres."} ges f ees\)-2 f\(-1 ges aes bes\) c\(-5 bes aes g\) aes\( bes c-1 des-3\) | % 8.5 - 176
+  \once\override DynamicLineSpanner.padding = #1.5 ees-4\(\< des c b ees des ees f-1\) ges-4\( f ees d-"º" ees-2 f-1 ges aes\) |
   bes-4\( aes ges f ges aes bes c\) des\( c bes a bes c des ees\)\! | % 8.6 - 178
-  #(set-octavation 1)
-  \once\override DynamicLineSpanner #'padding = #1.5 \repeat "tremolo" 4 {<fes des>16\ff g,16} \repeat "tremolo" 4 {<fes' des>16 g,} |
+  \ottava #1
+  \once\override DynamicLineSpanner.padding = #1.5 \repeat "tremolo" 4 {<fes des>16\ff g,16} \repeat "tremolo" 4 {<fes' des>16 g,} |
   \repeat "tremolo" 4 {<fes' des>16 g,} \repeat "tremolo" 4 {<fes' des>16 g,} |
-  <des' fes>8\noBeam #(set-octavation 0) \once\override DynamicLineSpanner #'padding = #2.5 <des des,>8-.\pp <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. | % 9.1 - 181
+  <des' fes>8\noBeam \ottava #0 \once\override DynamicLineSpanner.padding = #2.5 <des des,>8-.\pp <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. | % 9.1 - 181
   <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. |
   <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. |
   <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. <des des,>-. | % 9.2 - 184
@@ -220,9 +220,9 @@ upper = \relative c'' {
   r4 r8 aes^\markup{\italic "à piacere"} aes4. aes8 |
   aes4. aes8 aes4. aes8 |
   aes4. aes8 aes4. aes8 |
-  \once\override DynamicLineSpanner #'padding = #1 \repeat "tremolo" 4 {<c ees aes>16\ff^\markup{\italic "a tempo."} aes16} \repeat "tremolo" 4 {<c ees aes>16 aes16} | % 9.4 - 191
+  \once\override DynamicLineSpanner.padding = #1 \repeat "tremolo" 4 {<c ees aes>16\ff^\markup{\italic "a tempo."} aes16} \repeat "tremolo" 4 {<c ees aes>16 aes16} | % 9.4 - 191
   \repeat "tremolo" 4 {<c ees aes>16 aes16} \repeat "tremolo" 4 {<c ees aes>16 aes16} |
-  \override Fingering #'avoid-slur = #'inside ees'16-2\( g bes aes-3 g f ees-3 des\) c\( ees g f ees des c-1 bes-3\) | % 9.5 - 193
+  \override Fingering.avoid-slur = #'inside ees'16-2\( g bes aes-3 g f ees-3 des\) c\( ees g f ees des c-1 bes-3\) | % 9.5 - 193
   aes-2\( c-1 ees-3 des c bes-4 aes g\) aes\( bes ges aes f-1 ges ees f\) |
   des8-2 r r4 r2 | % 9.6 - 195
   r2 r4 f8. ges16 |
@@ -257,7 +257,7 @@ upper = \relative c'' {
   ees4. ees8 des4. des8 |
   des4 ces r ces8. ces16 |
   ces4\( bes ces des\) |
-  \override Fingering #'avoid-slur = #'outside
+  \override Fingering.avoid-slur = #'outside
   fes-4\( ees des ces\) | % 10.6 - 219
   ces4.( bes8) des4.( ces8) |
   bes aes r4 r ees'8. ees16 |
@@ -269,9 +269,9 @@ upper = \relative c'' {
   ges-3\( f fes ees\) | % 11.2 - 227
   ees\( des c des\) |
   fes\( ees des ces\) |
-  \override Fingering #'avoid-slur = #'inside
+  \override Fingering.avoid-slur = #'inside
   ces-1\( bes-4 aes ges\) |
-  \override Fingering #'avoid-slur = #'outside
+  \override Fingering.avoid-slur = #'outside
   aes ges8 r16 fes'-5 ees4.->( des8-3) | % 11.3 - 231
   des4-4 ces bes r8 aes |
   aes g r4 r8 g-3 fis g-1 |
@@ -289,10 +289,10 @@ upper = \relative c'' {
   b8 a r4 r a8.-1 a16 |
   b4. b8 b4. b8 |
   d c r4 r c8. c16 |
-  \once\override TextScript #'padding = #2
+  \once\override TextScript.padding = #2
   d4_\markup{\italic "cres."} r r2 | % 11.6 - 246
   e4 r r e8. e16 |
-  << {a1->-5} \\ {<dis, c a>4\f \once\override TextScript #'padding = #1.5 b\rest\p b2\rest} >> |
+  << {a1->-5} \\ {<dis, c a>4\f \once\override TextScript.padding = #1.5 b\rest\p b2\rest} >> |
   a4 r r r8 a |
   c4 r r2 |
   gis4-2(\< f8) <gis e'>16 e <gis e'>4 r8 <gis e'>16 e | % 12.1 - 251
@@ -316,20 +316,20 @@ upper = \relative c'' {
   \repeat "tremolo" 4 {d16 b16} \repeat "tremolo" 4 {d16 b16} |
   b2 r4 r8. <g b d g>16\ff |
   <g b d g>1\fermata |
-  R1^\markup{ \musicglyph #"scripts.ufermata" } | % 12.5 - 272
+  R1^\markup{ \musicglyph "scripts.ufermata" } | % 12.5 - 272
   \bar "|."
   \break
-  R1^\markup{\column {\line {\bold "               Allegro sostenuto. ("\note #"4" #1 \bold " = 92)"} " "}} |
+  R1^\markup{\column {\line {\bold "               Allegro sostenuto. ("\note {4} #1 \bold " = 92)"} " "}} |
   g4-1\( g8. g16 g4.. e'16-4\) |
   e4..->( g,16) g4 r |
   g4 g8. g16 g4.. e'16 | % 13.1 - 276
   f2->( g,4) r8 g |
   a g r4 d'8 c r4 |
   e4..( d16) d4 r |
-  \override TextSpanner #'edge-text = #'("con 8ª " . "")
-  \override TextSpanner #'dash-period = #1.0
-  \override TextSpanner #'dash-fraction = #0.3
-  \override TextSpanner #'padding = #2
+  \override TextSpanner.bound-details.left.text = "con 8ª "
+  \override TextSpanner.dash-period = #1.0
+  \override TextSpanner.dash-fraction = #0.3
+  \override TextSpanner.padding = #2
   d4\startTextSpan e8. f16 a4..-> g16 | % 13.2 - 280
   c,4.\( e16 d c4\) r |
   d4_\markup{\italic "animato."} e8. f16 e4..-> d16 |
@@ -348,8 +348,8 @@ upper = \relative c'' {
   \pageBreak
   \key ees \major
   \time 2/4
-  \override TextSpanner #'edge-text = #'("con 8ª ad libitum " . "")
-  \once\override TextScript #'padding = #-1
+  \override TextSpanner.bound-details.left.text = "con 8ª ad libitum "
+  \once\override TextScript.padding = #-1
   c4->-1_\markup{\dynamic f "Velocissimo."}\startTextSpan d8-> ees-> |
   \noBreak
   c4-> d8-> ees-> |
@@ -369,14 +369,14 @@ upper = \relative c'' {
   d4 g,8 g | % 14.2 - 308
   c4\stopTextSpan r |
   <ees c' ees>2-> |
-  #(set-octavation 1)
+  \ottava #1
   <ees bes' ees>-> |
   <bes' d! aes'>-> |
   <bes ees g>-> |
   <g b f'>-> |
   <g c ees>4-> <g d'>-> |
   <g c>-> <fis a d>-> |
-  g-> #(set-octavation 0) r | % 14.3 - 317
+  g-> \ottava #0 r | % 14.3 - 317
   c,4-1 <c-1 d-2>8 <c ees-3> |
   <c f-4>4 <c g'-4>8 <c aes'> |
   bes4-2 <bes c>8 <bes d> |
@@ -384,7 +384,7 @@ upper = \relative c'' {
   aes4-1 <aes bes>8 <aes c> |
   <aes d>4 <aes ees'>8 <aes f'> |
   g4 <g a>8 <g b> |
-  <g c>4 #(set-octavation 1) <c c'>4-> | % 14.4 - 325
+  <g c>4 \ottava #1 <c c'>4-> | % 14.4 - 325
   \repeat "volta" 2 {
     <d c' d>-> <ees c' ees>-> |
     <f c' f>-> <d c' d>-> |
@@ -406,7 +406,7 @@ upper = \relative c'' {
   <b d aes'> aes <b d aes'> aes |
   <b d aes'> aes <b d aes'> aes |
   <b d aes'> aes <b d aes'> aes |
-  <aes b d aes'>4\arpeggio #(set-octavation 0) r\fermata | % fin
+  <aes b d aes'>4\arpeggio \ottava #0 r\fermata | % fin
   \bar "|."
 }
 lower = \relative c {
@@ -443,7 +443,7 @@ lower = \relative c {
   \break
   << {\acciaccatura {<g' bes>8} <f aes>4 r8 \acciaccatura {<aes c>8} <g bes>4 r8} \\ {f,8 c' c f, c' c} >> |
   << {<aes' c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8} \\ {f,8 c' c f, c' c} >> |
-  << {<g'-2 e-1>8 \once\override Fingering #'extra-offset = #'( 0 . 2.5) <f-1 aes-3> <g bes> <aes c>4->( <g bes>8)} \\ {c,,8 c' c c, c' c} >> |
+  << {<g'-2 e-1>8 \once\override Fingering.extra-offset = #'( 0 . 2.5) <f-1 aes-3> <g bes> <aes c>4->( <g bes>8)} \\ {c,,8 c' c c, c' c} >> |
   << {<f aes>8 <f aes>16-. <g bes>-. <f aes>-. <g bes>-. <f aes>4 r8} \\ {f, c' c f, c' c} >> | % 2.2 - 28
   << {\acciaccatura {<g' bes>8} <f aes>4 r8 \acciaccatura {<aes c>8} <g bes>4 r8} \\ {f,8 c' c f, c' c} >> |
   << {<aes' c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8} \\ {f,8 c' c f, c' c} >> |
@@ -468,7 +468,7 @@ lower = \relative c {
   << {\acciaccatura {<g' bes>8} <f aes>4 r8 \acciaccatura {<aes c>8} <g bes>4 r8} \\ {f,8 c' c f, c' c} >> |
   << {<aes' c>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8} \\ {f,8 c' c f, c' c} >> |
   << {<g' e>8 <f aes> <g bes> <aes c>4->( <g bes>8)} \\ {c,,8 c' c c, c' c} >> |
-  \stemDown \once\override Fingering #'extra-offset = #'(0 . -4) f,8-5^\< \set fingeringOrientations = #'(left) <f'-2 aes-1> <f aes> f, <f' aes> <f aes> | % 3.2 - 52
+  \stemDown \once\override Fingering.extra-offset = #'(0 . -4) f,8-5^\< \set fingeringOrientations = #'(left) <f'-2 aes-1> <f aes> f, <f' aes> <f aes> | % 3.2 - 52
   ees,8 <g' bes> <g bes> ees <g bes> <g bes> |
   des <g bes> <g bes> des <g bes> <g bes>\! |
   c,^\> <aes' c> <aes c> a, <ges' c> <ges c> |
@@ -509,7 +509,7 @@ lower = \relative c {
   des, des' des g, g' g |
   c, g' g c, g' g |
   c,, c' c c, c' c | % 4.6 - 92
-  << {\override Staff.NoteCollision #'merge-differently-dotted = ##t c,8 c' c c, c' c} \\ {c,4. c} >> |
+  << {\override Staff.NoteCollision.merge-differently-dotted = ##t c,8 c' c c, c' c} \\ {c,4. c} >> |
   << {c8 c' c c, c' c} \\ {c,4. c} >> |
   << {c8 c' c c, c' c} \\ {c,4. c} >> |
   << {c8 c' c c, c' c} \\ {c,4. c} >> | % 5.1 - 96
@@ -591,7 +591,7 @@ lower = \relative c {
   << {<f' aes>4 r8 <f aes>4 r8} \\ {<f, f,>4 r8 <des' des,>4 r8} >> |
   << {<f aes>4 r8 <f aes>4 r8} \\ {<c c,>4 r8 <aes aes,>4 r8} >> | % 8.3 - 170
   << {<f' aes>4^\markup{\italic "morendo"} r8 r4 r8} \\ {<f, f,>4 r8 r4 r8} >> |
-  << {<f' aes>4 \once\override DynamicLineSpanner #'padding = #1.5 r8^\ppp r4 r8} \\ {<f, f,>4 r8 r4 r8} >> |
+  << {<f' aes>4 \once\override DynamicLineSpanner.padding = #1.5 r8^\ppp r4 r8} \\ {<f, f,>4 r8 r4 r8} >> |
   << {<f' aes>2.\fermata} \\ {<f, f,>2.\fermata} >> |
   \bar "||"
   \key des \major
@@ -617,7 +617,7 @@ lower = \relative c {
   \repeat "tremolo" 4 <aes ees c aes>8 \repeat "tremolo" 4 <aes ees c aes>8  |
   <aes ees c aes>8 r r4 r2 | % 9.5 - 193
   R1 |
-  << {des,8-3 s c-4 s des-3 s aes-5 s} \\ {\once\override TextScript #'extra-offset = #'(-2 . 1) des8_\markup{\dynamic p} \set fingeringOrientations = #'(up) <f-2 aes-1> c <f aes> des <f aes> aes, <f' aes>} >> | % 9.6 - 195
+  << {des,8-3 s c-4 s des-3 s aes-5 s} \\ {\once\override TextScript.extra-offset = #'(-2 . 1) des8_\markup{\dynamic p} \set fingeringOrientations = #'(up) <f-2 aes-1> c <f aes> des <f aes> aes, <f' aes>} >> | % 9.6 - 195
   << {des8 s c s des s aes s} \\ {des8 <f aes> c <f aes> des <f aes> aes, <f' aes>} >> |
   \repeat "volta" 2 {
     << {des8 s c s des s aes s} \\ {des8 <f aes> c <f aes> des <f aes> aes, <f' aes>} >> |
@@ -705,15 +705,15 @@ lower = \relative c {
   gis4 r8 <b b,>\noBeam <a a,> <gis! gis,> r4 |
   <b b,>2 r4 r8. <g, g,>16 |
   <g g,>1\fermata |
-  R1^\markup{ \musicglyph #"scripts.ufermata" } | % 12.5 - 272
+  R1^\markup{ \musicglyph "scripts.ufermata" } | % 12.5 - 272
   \bar "|."
-  \once\override DynamicLineSpanner #'padding = #3
+  \once\override DynamicLineSpanner.padding = #3
   c8^\p <g' c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. |
   <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. <g c e>-. |
-  \once\override Staff.SustainPedal #'extra-offset = #'(-2.5 . 2)
-  <cis, cis,>->\sustainDown <g' bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. |
-  <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. \once\override Staff.SustainPedal #'extra-offset = #'(0 . -2) <g bes cis e>-.\sustainUp | % 13.1 - 276
-  <d d,>\sustainDown <g b! d f> <g b d f> <g b d f> <g b d f> <g b d f> <g b d f> <g b d f>\sustainUp |
+  \once\override Staff.SustainPedal.extra-offset = #'(-2.5 . 2)
+  <cis, cis,>->\sustainOn <g' bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. |
+  <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. <g bes cis e>-. \once\override Staff.SustainPedal.extra-offset = #'(0 . -2) <g bes cis e>-.\sustainOff | % 13.1 - 276
+  <d d,>\sustainOn <g b! d f> <g b d f> <g b d f> <g b d f> <g b d f> <g b d f> <g b d f>\sustainOff |
   <e e,> <e g c>16 <e g c> <e g c>8 <e g c> <e e,> <g bes c>16 <g bes c> <g bes c>8 <g bes c> |
   <f f,>8 <f a d>16 <f a d> <f a d>8 <f a d> <f a d> <f a d> <f a d> <f a d> |
   <f f,>8 <f a d>16 <f a d> <f a d>8 <f a d> <g g,> <g b d f>16 <g b d f> <g b d f>8 <g b d f> | % 13.2 - 280
@@ -733,10 +733,10 @@ lower = \relative c {
   \bar "|."
   \key ees \major
   \time 2/4
-  \override TextSpanner #'edge-text = #'("con 8ª ad libitum " . "")
-  \override TextSpanner #'dash-period = #1.0
-  \override TextSpanner #'dash-fraction = #0.3
-  \override TextSpanner #'padding = #2
+  \override TextSpanner.bound-details.left.text = "con 8ª ad libitum "
+  \override TextSpanner.dash-period = #1.0
+  \override TextSpanner.dash-fraction = #0.3
+  \override TextSpanner.padding = #2
   c4->-4\startTextSpan d8-> ees-> |
   c4-> d8-> ees-> |
   c4-> d8-> ees-> |
