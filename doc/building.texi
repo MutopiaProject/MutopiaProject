@@ -140,11 +140,16 @@ check} runs them all.
 @node Website
 @section Website
 
-@samp{make site} builds the website from the metadata of the pieces and
-the composers, the typesetters, the instruments, the styles, and the
-collections in @file{catalog/} with
+@samp{make site} builds the website from the metadata of the pieces, the
+composers, the typesetters, the instruments, the styles, and the
+collections in @file{catalog/}, and the files of the collections in
+@file{collections/} with
 @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
 for search with @uref{https://pagefind.app/, Pagefind}.
+
+The page of a collection shows its description.  The files of
+@file{collections/@var{key}} go beside the page, where the relative
+links of the description lead.
 
 @samp{make serve} serves @file{dist/} with miniserve on
 @url{http://localhost:8000}, or on another port with @samp{make serve
