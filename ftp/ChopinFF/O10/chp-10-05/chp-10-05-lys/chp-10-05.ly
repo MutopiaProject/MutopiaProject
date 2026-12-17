@@ -1,25 +1,3 @@
-%%%   WICHTIGER Hinweis zum Editieren auf Deutsch:   %%%
-%%%
-% Wer dem Notentext ein anderes layout, z.B. eine andere Zeilen- und/oder
-% Seitenaufteilung oder eine andere "global-staff-size" geben und dabei nicht in
-% ein unübersehbares Chaos stürzen möchte, sollte vorher unbedingt folgende zwei
-% Dinge tun:
-%   1. alle Zeilen, die mit "% mit Zeilen-Korrektur" enden, auskommentieren,
-%   2. alle Zeilen, die mit "% ohne Zeilen-Korrektur" enden, einkommentieren,
-% da in der vorliegenden Form einige Zeilen für ein besseres Design vertikal
-% verschoben wurden.
-
-%%%   IMPORTANT tip for editing in English:   %%%
-%%%
-% For creating another layout, par example with another global-staff-size or
-% more or less bars per line, or more or less lines per page, or something like
-% that, and not wanting to get in trouble over this, it is highliy recommanded
-% to do the following two steps before:
-%   1. outcomment all lines, which end with "% mit Zeilen-Korrektur",
-%   2. incomment all lines, which end with "% ohne Zeilen-Korrektur",
-% because of in the current form some lines are shifted vertically for a better
-% design.
-
 % Anmerkung auf Deutsch:
 % In Takt 47 erster Akkord links steht bei Herrmann Scholz c' als mittlerer Ton.
 % In den meisten modernen Ausgaben steht dort des'. Allerdings gibt es
@@ -81,19 +59,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \include "deutsch.ly"
 #(set-global-staff-size 20)
-
-\paper{
-  % A4
-  top-margin = .6\cm            % A4
-  left-margin = 1\cm            % A4
-  line-width = 19.3\cm          % A4
-  after-title-space = 12\mm     % A4
-  % fuer sichtbares midi:        % A4
-  %between-system-padding = #30  % A4
-  bottom-margin = .6\cm         % A4
-  % fuer midi auskommentieren:   % A4
-  system-count = #28            % A4
-}                               % A4
 
 global = { \key ges \major \time 2/4 s2*85 \bar "|." }
 
@@ -3836,136 +3801,6 @@ MIDIdynamik =  \context Staff \relative c{
   s32 s s s \ff                                         % MIDIdynamikTakt 83
 }
 
-zeilen =  \context Staff \relative c{
-  s2\noBreak s\noBreak s                \break          %  3
-  s\noBreak s\noBreak s\noBreak s       \break          %  7
-  s\noBreak s\noBreak s\noBreak s       \pageBreak      % 11
-  s\noBreak s\noBreak s\noBreak s       \break          % 15
-  s\noBreak s\noBreak s\noBreak s       \break          % 19
-  s\noBreak s\noBreak s\noBreak s       \break          % 23
-  s\noBreak s\noBreak s\noBreak s       \break          % 27
-  s\noBreak s\noBreak s                 \break          % 30
-  s\noBreak s\noBreak s                 \break          % 33
-  s\noBreak s\noBreak s                 \pageBreak      % 36
-  s\noBreak s\noBreak s\noBreak s       \break          % 40
-  s\noBreak s\noBreak s\noBreak s       \break          % 44
-  s\noBreak s\noBreak s\noBreak s       \break          % 48
-  s\noBreak s\noBreak s\noBreak s       \break          % 52
-  s\noBreak s\noBreak s\noBreak s       \break          % 56
-  s\noBreak s\noBreak s\noBreak s       \pageBreak      % 60
-  s\noBreak s\noBreak s\noBreak s       \break          % 64
-  s\noBreak s\noBreak s\noBreak s       \break          % 68
-  s\noBreak s\noBreak s\noBreak s       \break          % 72
-  s\noBreak s\noBreak s\noBreak s       \break          % 76
-  s\noBreak s\noBreak s\noBreak s       \break          % 80
-  s\noBreak s\noBreak s\noBreak s\noBreak s\noBreak     % 85
-}
-
-zeilenA =  \context Staff \relative c{
-  \override NonMusicalPaperColumn #'line-break-permission = ##f
-  \override NonMusicalPaperColumn #'page-break-permission = ##f
-  s2\noBreak s\noBreak s                \break          %  3
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          %  7
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 11
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 15
-  \noPageBreak
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 19
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -5))
-  s\noBreak s\noBreak s\noBreak s       \break          % 23
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -2)(Y-offset . 25.5)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . -2)) % ohne Zeilen-Korrektur
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 27
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -3)(Y-offset . 57)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . -3)) % ohne Zeilen-Korrektur
-  \noPageBreak s\noBreak s\noBreak s                 \break          % 30
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((Y-offset . 85.8)) % mit Zeilen-Korrektur
-  \noPageBreak s\noBreak s\noBreak s                 \break          % 33
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((Y-offset . 116.2)) % mit Zeilen-Korrektur
-  \noPageBreak s\noBreak s\noBreak s                 \break          % 36
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -3))
-  \noPageBreak
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 40
-  s\noBreak s\noBreak s\noBreak s       \break          % 44
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 48
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 52
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 56
-  \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 60
-  \noPageBreak
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 64
-  s\noBreak s\noBreak s\noBreak s       \break          % 68
-  s\noBreak s\noBreak s\noBreak s       \break          % 72
-  s\noBreak s\noBreak s\noBreak s       \break          % 76
-  s\noBreak s\noBreak s\noBreak s       \break          % 80
-  s\noBreak s\noBreak s\noBreak s\noBreak s\noBreak     % 85
-}
-
-
-zeilenB =  \context Staff \relative c{
-  s2\noBreak s\noBreak s                \break\noPageBreak          %  3
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          %  7
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 11
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 15
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 19
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 23
-  s\noBreak s\noBreak s                 \break\noPageBreak          % 26
-  s\noBreak s\noBreak s                 \break\noPageBreak          % 29
-  s\noBreak s\noBreak s                 \pageBreak          % 32
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 36
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 40
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 44
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 48
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 52
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 56
-  s\noBreak s\noBreak s                 \break\noPageBreak          % 59
-  s\noBreak s\noBreak s                 \break\noPageBreak          % 62
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 66
-  s\noBreak s\noBreak s\noBreak s       \pageBreak          % 70
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 74
-  s\noBreak s\noBreak s\noBreak s       \break\noPageBreak          % 78
-  s\noBreak s\noBreak s                 \break\noPageBreak          % 81
-  s\noBreak s\noBreak s\noBreak s                       % 85
-}
-
-zeilenC =  \context Staff \relative c{
-  \repeat unfold 4 { s2*3 } \pageBreak
-  \repeat unfold 2 { \repeat unfold 4 { s2*3 \noPageBreak } s2*3 \pageBreak }
-  s2*3 \noPageBreak % Takt 45
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2))
-  s2*3 \noPageBreak % Takt 48
-  s2*3 \noPageBreak % Takt 51
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2))
-  s2*3 \noPageBreak % Takt 54
-  s2*3 \pageBreak   % Takt 57
-  \repeat unfold 3 { s2*3 \noPageBreak }
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 1))
-  s2*3 \noPageBreak % Takt 69
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 1))
-  s2*3 \pageBreak   % Takt 72
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2))
-  s2*3              % Takt 75
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0)(Y-offset . 30)) % mit Zeilen-Korrektur
-  %    #'((fixed-alignment-extra-space . 0)) % ohne Zeilen-Korrektur
-  s2*3              % Takt 78
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0)(Y-offset . 60)) % mit Zeilen-Korrektur
-  %    #'((fixed-alignment-extra-space . 0)) % ohne Zeilen-Korrektur
-  s2*3              % Takt 81
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2)(Y-offset . 95)) % mit Zeilen-Korrektur
-  %    #'((fixed-alignment-extra-space . 2)) % ohne Zeilen-Korrektur
-  s2*4              % Takt 85
-}
-
 \score {
   \context PianoStaff <<
     \context Staff = "up" <<
@@ -3976,7 +3811,6 @@ zeilenC =  \context Staff \relative c{
     \context Staff = "down" <<
       \global \clef bass
       \links
-      \zeilenC
       \dynamikLinks
       \pedal
     >>

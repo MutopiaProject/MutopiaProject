@@ -31,19 +31,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 20)
 
-\paper{
-  % A4
-  indent = 1\cm                       % A4
-  top-margin = 0\cm                   % A4
-  left-margin = 1\cm                  % A4
-  page-top-space = .8\cm              % A4
-  line-width = 19.3\cm                % A4
-  before-title-space = 0\cm           % A4
-  ragged-last-bottom=##f              % A4
-  bottom-margin = .6\cm               % A4
-  system-count = 6                    % A4
-}                                     % A4
-
 global = {
   \key e \minor
   \time 2/2
@@ -359,41 +346,29 @@ rechts = \context Staff \relative c'{
 
 links =  \context Staff \relative c{
   \context Voice = "links"
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2))
   r4
   <g' h e>8( <g h e> <g h e> <g h e> <g h e> <g h e> <g h e> <g h e>                              % Takt  1
   <fis a e'> <fis a e'> <fis a e'> <fis a e'> <fis a es'> <fis a es'> <fis a es'> <fis a es'>     % Takt  2
   <f a es'> <f a es'> <f a es'> <f a es'> <f a d> <f a d> <f gis d'> <f gis d'>                   % Takt  3
   <e gis d'> <e gis d'> <e gis d'> <e gis d'> <e g d'> <e g d'> <e g cis> <e g cis>               % Takt  4
-  \break\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -1))
   <e g c> <e g c> <e g c> <e g c> <e fis! c'> <e fis c'> <e fis c'> <e fis c'>                    % Takt  5
   <e fis c'> <e fis c'> <e fis c'> <e fis c'> <dis fis c'> <dis fis c'> <dis fis c'> <dis fis c'> % Takt  6
   <d fis c'> <d fis c'> <d fis c'> <d fis c'> <d fis c'> <d fis c'> <d fis c'> <d fis c'>    % Takt  7
   <d f c'> <d f c'> <d f c'> <d f c'> <d f h> <d f h> <d f h> <d f h>                        % Takt  8
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 54))
   <c e h'> <c e h'> <c e a> <c e a> <c e a> <c e a> <c e a> <c e a>                          % Takt  9
   <h e a> <h e a> <h dis a'> <h dis a'> <c e a> <c e a> <c e a> <c e a>                      % Takt 10
   <h dis a'> <h dis a'> <h dis a'> <h dis a'> <c e a> <c e a> <c e a> <c e a>                % Takt 11
   <h dis a'>4) r r2                                                                          % Takt 12
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 1) (Y-offset . 75))
   <g' h e>8( <g h e> <g h e> <g h e> <g h e> <g h e> <g h e> <g h e>                    % Takt 13
   <fis a e'> <fis a e'> <fis a e'> <fis a e'> <f a es'> <f a es'> <f a es'> <f a es'>   % Takt 14
   <f as es'> <f as es'> <f as d> <f as d> <e gis d'> <e gis d'> <e gis d'> <e gis d'>   % Takt 15
   <e g d'> <e g d'> <e g cis> <e g cis> <cis e ais> <cis e ais> <c e a> <c e a>         % Takt 16
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 6) (Y-offset . 95))
   \Axforget
   <h, h'>) <a'' c fis a>( <a c fis a> <a c fis a> <g h dis fis> <g h e> <g h e> <g h e>  % Takt 17
   \Axmodern
   <a c e> <a c e> a, <e' fis c'> <h e h'> <h e h'> <c e a> <c e a>                % Takt 18
   <h e h'> <h e h'> <h e h'> <h e h'> <c e a> <c e a> <c e a> <c e a>             % Takt 19
   <h e h'> <h e h'> <h e h'> <h e h'> <h dis h'> <h dis h'> <h dis a'> <h dis a'> % Takt 20
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 1) (Y-offset . 122.3))
   <c g'> <c g'> <c g'> <c g'> <c b'> <c b'> <c e a> <c e a>                       % Takt 21
   <h e a> <h e a> <h e gis> <h e gis> <h e g> <h e g> <h e g> <h e g>             % Takt 22
   <b c g'>2) r-\fermata                                 % Takt 23

@@ -1,25 +1,3 @@
-%%%   WICHTIGER Hinweis zum Editieren auf Deutsch:   %%%
-%%%
-% Wer dem Notentext ein anderes layout, z.B. eine andere Zeilen- und/oder
-% Seitenaufteilung oder eine andere "global-staff-size" geben und dabei nicht in
-% ein un�bersehbares Chaos st�rzen m�chte, sollte vorher UNBEDINGT folgende zwei
-% Dinge tun:
-%   1. alle Zeilen, die mit "% mit Zeilen-Korrektur" enden, auskommentieren,
-%   2. alle Zeilen, die mit "% ohne Zeilen-Korrektur" enden, einkommentieren,
-% da in der vorliegenden Form einige Zeilen f�r ein besseres Design vertikal
-% verschoben wurden.
-
-%%%   IMPORTANT tip for editing in English:   %%%
-%%%
-% For creating another layout, par example with another global-staff-size or
-% more or less bars per line, or more or less lines per page, or something like
-% that, and not wanting to get in trouble over this, it is HIGHLY recommanded
-% to do the following two steps before:
-%   1. outcomment all lines, which end with "% mit Zeilen-Korrektur",
-%   2. incomment all lines, which end with "% ohne Zeilen-Korrektur",
-% because of in the current form some lines are shifted vertically for a better
-% design.
-
 \version "2.10.12"
 %lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
@@ -50,25 +28,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \include "deutsch.ly"
 #(set-global-staff-size 20)
-
-\paper{
-  % A4
-  top-margin = .6\cm            % A4
-  left-margin = 1\cm            % A4
-  page-top-space = .8\cm        % A4
-  line-width = 19.3\cm          % A4
-  before-title-space = 0\cm     % A4
-  print-first-page-number = ##f % A4
-  print-page-number = ##t       % A4
-  % fuer sichtbares midi:        % A4
-  %between-system-padding = #30  % A4
-  between-system-padding = #4   % A4
-  ragged-bottom=##f             % A4
-  ragged-last-bottom=##f        % A4
-  bottom-margin = .6\cm         % A4
-  % fuer midi auskommentieren:   % A4
-  system-count = #34            % A4
-}                               % A4
 
 global = { \key c \major \time 4/4 s1*79 \bar "|." }
 
@@ -3736,20 +3695,16 @@ links =  \context Staff \relative c{
   <fis fis'>-\markup { \finger 4 }               % TAKT  4
   \stemDown #(Text 2 3.4 #t)
   <g g'>2-\markup { \finger 5 }
-  \break\bar ""
   \stemUp #(Text 2 1.4 #t)
   <fis fis'>4-\markup { \finger 3 } <e e'>       % TAKT  5
   <d d'>1                                          % TAKT  6
   <g g'> ~                                         % TAKT  7
-  \break
   <g g'>                                           % TAKT  8
   #(Tie -.2 -.4 #t)
   <c c'> ~                                         % TAKT  9
   <c c'>                                           % TAKT 10
-  \pageBreak
   <a a'> ~                                         % TAKT 11
   <a a'>                                           % TAKT 12
-  \break
   <g g'> ~                                         % TAKT 13
   <g g'>                                           % TAKT 14
   <c c'> ~                                         % TAKT 15
@@ -3757,7 +3712,6 @@ links =  \context Staff \relative c{
   <a a'>                                           % TAKT 17
   %\set Score.skipTypesetting = ##t
   <h h'>2
-  \break\bar ""
   <a a'>                                           % TAKT 18
   <gis gis'>1                                      % TAKT 19
   <a a'>2 <g! g'!>                                 % TAKT 20
@@ -3765,14 +3719,12 @@ links =  \context Staff \relative c{
   <f f'>1 ~                                        % TAKT 21
   <f f'>                                           % TAKT 22
   <e e'> ~                                         % TAKT 23
-  \break
   <e e'>                                           % TAKT 24
   <a a'>                                           % TAKT 25
   <d d'>                                           % TAKT 26
   <g, g'> ~                                        % TAKT 27
   <g g'>                                           % TAKT 28
   <c c'>                                           % TAKT 29
-  \break
   <ges ges'>                                       % TAKT 30
   <f f'>                                           % TAKT 31
   <ces' ces'>                                      % TAKT 32
@@ -3788,7 +3740,6 @@ links =  \context Staff \relative c{
   #(Finger -.3 -.3 #t)
   <c-2>                                            % TAKT 39
   <f, f'>                                          % TAKT 40
-  \break
   #(Finger -.2 -.3 #t)
   <h-2>                                            % TAKT 41
   <e, e'>2 <a a'>                                  % TAKT 42
@@ -3797,20 +3748,15 @@ links =  \context Staff \relative c{
   <h h'>2. \stemDown #(Finger -.2 -.3 #t) <h-5>4 ~ % TAKT 45
   \stemNeutral <h h'>2. \stemDown
   #(Finger -.2 -.3 #t) <h-2>4                    % TAKT 46
-  \break
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 2))
   #(Tie 0 -.5 #t)
   \stemNeutral <e, e'>1 ~                          % TAKT 47
   <e e'>2. <d d'>4                                 % TAKT 48
-  \break
 %%%%%%%%%%%%%%%%%%%%%%%%%  REPRISE  %%%%%%%%%%%%%%%%%%%%%%%%%%
   #(Text 3 5.2 #t)
   <c c'>1-\markup { \finger 1 - \finger 5 } ~      % TAKT 49
   <c' c'>                                          % TAKT 50
   \set fingeringOrientations = #'(right)
   <f, f'>                                          % TAKT 51
-  \break
   #(Text 2.9 1.4 #t)
   <fis fis'>-\markup { \finger 4 }               % TAKT 52
   \stemDown #(Text 2 3.4 #t)
@@ -3820,7 +3766,6 @@ links =  \context Staff \relative c{
   <d d'>1                                          % TAKT 54
   <g g'> ~                                         % TAKT 55
   <g g'>                                           % TAKT 56
-  \break
   #(Tie -.2 -.4 #t)
   <c c'> ~                                         % TAKT 57
   <c c'>                                           % TAKT 58
@@ -3841,26 +3786,14 @@ links =  \context Staff \relative c{
   <e' e'>-\markup { \finger 5 - \finger 4 }        % TAKT 66
   d-\markup { \finger 5 - \finger 2 }              % TAKT 67
   <g, g'>                                          % TAKT 68
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -2) (Y-offset . -1)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . -2))                 % ohne Zeilen-Korrektur
   c-\markup { \finger 2 - \finger 5 } ~            % TAKT 69
   <c c'>                                           % TAKT 70
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -1) (Y-offset . 25)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . -1))                 % ohne Zeilen-Korrektur
   c-\markup { \finger 3 - \finger 2 }              % TAKT 71
   <g g'>                                           % TAKT 72
   <g g'> ~                                         % TAKT 73
   <g g'>                                           % TAKT 74
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 5) (Y-offset . 82)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 5))                 % ohne Zeilen-Korrektur
   <g g'> ~                                         % TAKT 75
   <g g'>                                           % TAKT 76
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 112)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
   <c, c'> \PR ~                                    % TAKT 77
   <c c'>                                           % TAKT 78
   \ExtraSPace #(Pedal 6 2 #t)<c c'>\fermata \PH    % TAKT 79

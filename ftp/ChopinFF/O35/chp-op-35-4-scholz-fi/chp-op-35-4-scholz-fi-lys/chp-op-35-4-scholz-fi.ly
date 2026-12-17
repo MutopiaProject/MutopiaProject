@@ -31,18 +31,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \include "deutsch.ly"
 #(set-global-staff-size 18.7)
 
-\paper{
-  top-margin = .6\cm
-  left-margin = 1.1\cm
-  line-width = 19\cm
-  indent = .7\cm
-  print-first-page-number = ##t
-  print-page-number = ##t
-  ragged-bottom=##f
-  ragged-last-bottom=##f
-  bottom-margin = .6\cm
-}
-
 global = {
   \set GrandStaff.autoAccidentals = #`(Voice ,(make-accidental-rule 'same-octave 0))
   \set GrandStaff.autoAccidentals = #`(Voice ,(make-accidental-rule 'any-octave 0)
@@ -3826,33 +3814,6 @@ Dynamik = {
   \ff
 }
 
-zeilen = {
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break\pageBreak
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break\pageBreak
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break\pageBreak
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-  s1\noBreak      s1\noBreak      s1\break
-}
-
 \score {
   \new PianoStaff
   <<
@@ -3860,7 +3821,6 @@ zeilen = {
       \global
       \clef violin
       \rechts
-      \zeilen
       \Dynamik
     >>
     \context Staff = "down" <<
