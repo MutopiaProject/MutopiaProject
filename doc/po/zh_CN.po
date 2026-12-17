@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-22 15:36-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -1139,7 +1139,7 @@ msgid "What not to write."
 msgstr "不要写的内容。"
 
 #. type: section
-#: engraving.texi:16 engraving.texi:125 engraving.texi:126
+#: engraving.texi:16 engraving.texi:128 engraving.texi:129
 #, no-wrap
 msgid "Collisions"
 msgstr "碰撞"
@@ -1150,7 +1150,7 @@ msgid "How to resolve a collision."
 msgstr "如何解决碰撞。"
 
 #. type: section
-#: engraving.texi:16 engraving.texi:139 engraving.texi:140
+#: engraving.texi:16 engraving.texi:153 engraving.texi:154
 #, no-wrap
 msgid "Proofreading"
 msgstr "校对"
@@ -1319,19 +1319,28 @@ msgstr ""
 #. type: Plain text
 #: engraving.texi:124
 msgid ""
-"The exception is a notation that departs from convention on purpose, such as "
+"One exception is a notation that departs from convention on purpose, such as "
 "beams across a bar line.  It is justified only where the original "
 "publication gives clear evidence that the notation is deliberate.  The input "
 "then encodes it as the original publication shows it, with a comment that "
 "states the evidence.  The ordinary house style of an edition is not such "
 "evidence."
 msgstr ""
-"例外是有意打破惯例的记谱，例如跨小节线的符杠。只有原版明确表明这种记谱是有意"
-"为之，才能这样写；这时输入文件按原版的写法录入，并用注释写明依据。出版社惯常"
-"的排版体例不算这种依据。"
+"例外之一是有意打破惯例的记谱，例如跨小节线的符杠。只有原版明确表明这种记谱是"
+"有意为之，才能这样写；这时输入文件按原版的写法录入，并用注释写明依据。出版社"
+"惯常的排版体例不算这种依据。"
 
 #. type: Plain text
-#: engraving.texi:131
+#: engraving.texi:127
+msgid ""
+"The other exception is an override that keeps objects from touching when "
+"nothing else can (@pxref{Collisions})."
+msgstr ""
+"另一个例外是在没有其他办法时，用 override 让对象不再相互接触（参见@ref{碰"
+"撞}）。"
+
+#. type: Plain text
+#: engraving.texi:134
 msgid ""
 "If the output has a collision, fix what the mark is attached to, not the "
 "layout.  For example, attach an instruction for the whole piano to the staff "
@@ -1341,7 +1350,28 @@ msgstr ""
 "的指示应附着在它所属的谱表上，而不是附着在某个跨谱表的音符上。"
 
 #. type: Plain text
-#: engraving.texi:138
+#: engraving.texi:139
+msgid ""
+"If objects still touch when everything is attached correctly, and only an "
+"override can separate them, use one.  Limit it to the objects that touch, "
+"for example with @code{\\once}, and write a comment beside it that says why "
+"it is needed:"
+msgstr ""
+"如果所有记号都附着正确，对象仍然相互接触，而且只有 override 能把它们分开，就"
+"使用 override。把它限定在相互接触的对象上，例如使用 @code{\\once}，并在旁边写"
+"一条注释，说明为什么需要它："
+
+#. type: example
+#: engraving.texi:144
+#, no-wrap
+msgid ""
+"% Without this override, the lower voice pushes the rest up into the\n"
+"% beam.\n"
+"\\once \\override Rest.staff-position = #1\n"
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:152
 msgid ""
 "If LilyPond warns about the layout, first remove any code of the piece that "
 "only affects appearance (@pxref{Appearance}), such as @code{ragged-bottom = "
@@ -1355,7 +1385,7 @@ msgstr ""
 "要用 tweak 把它压下去。"
 
 #. type: Plain text
-#: engraving.texi:147
+#: engraving.texi:161
 msgid ""
 "When you proofread against the source, report only differences in meaning.  "
 "Stem directions, beam grouping, where a mark sits, whether a tuplet number "
@@ -1368,7 +1398,7 @@ msgstr ""
 "有意为之（参见@ref{外观}）。"
 
 #. type: Plain text
-#: engraving.texi:149
+#: engraving.texi:163
 msgid ""
 "After a cleanup that should change no music, check that the MIDI note events "
 "are identical."

@@ -115,12 +115,15 @@ Font formatting such as @code{\italic}, @code{\bold}, and
 @code{\normal-text}.
 @end itemize
 
-The exception is a notation that departs from convention on purpose,
+One exception is a notation that departs from convention on purpose,
 such as beams across a bar line.  It is justified only where the
 original publication gives clear evidence that the notation is
 deliberate.  The input then encodes it as the original publication shows
 it, with a comment that states the evidence.  The ordinary house style
 of an edition is not such evidence.
+
+The other exception is an override that keeps objects from touching when
+nothing else can (@pxref{Collisions}).
 
 @node Collisions
 @section Collisions
@@ -128,6 +131,17 @@ of an edition is not such evidence.
 If the output has a collision, fix what the mark is attached to, not the
 layout.  For example, attach an instruction for the whole piano to the
 staff it belongs to rather than to a note that crosses staves.
+
+If objects still touch when everything is attached correctly, and only
+an override can separate them, use one.  Limit it to the objects that
+touch, for example with @code{\once}, and write a comment beside it that
+says why it is needed:
+
+@example
+% Without this override, the lower voice pushes the rest up into the
+% beam.
+\once \override Rest.staff-position = #1
+@end example
 
 If LilyPond warns about the layout, first remove any code of the piece
 that only affects appearance (@pxref{Appearance}), such as

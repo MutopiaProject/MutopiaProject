@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-22 15:36-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1006,7 +1006,7 @@ msgid "What not to write."
 msgstr ""
 
 #. type: section
-#: engraving.texi:16 engraving.texi:125 engraving.texi:126
+#: engraving.texi:16 engraving.texi:128 engraving.texi:129
 #, no-wrap
 msgid "Collisions"
 msgstr ""
@@ -1017,7 +1017,7 @@ msgid "How to resolve a collision."
 msgstr ""
 
 #. type: section
-#: engraving.texi:16 engraving.texi:139 engraving.texi:140
+#: engraving.texi:16 engraving.texi:153 engraving.texi:154
 #, no-wrap
 msgid "Proofreading"
 msgstr ""
@@ -1167,7 +1167,7 @@ msgstr ""
 #. type: Plain text
 #: engraving.texi:124
 msgid ""
-"The exception is a notation that departs from convention on purpose, such as "
+"One exception is a notation that departs from convention on purpose, such as "
 "beams across a bar line.  It is justified only where the original "
 "publication gives clear evidence that the notation is deliberate.  The input "
 "then encodes it as the original publication shows it, with a comment that "
@@ -1176,7 +1176,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: engraving.texi:131
+#: engraving.texi:127
+msgid ""
+"The other exception is an override that keeps objects from touching when "
+"nothing else can (@pxref{Collisions})."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:134
 msgid ""
 "If the output has a collision, fix what the mark is attached to, not the "
 "layout.  For example, attach an instruction for the whole piano to the staff "
@@ -1184,7 +1191,25 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: engraving.texi:138
+#: engraving.texi:139
+msgid ""
+"If objects still touch when everything is attached correctly, and only an "
+"override can separate them, use one.  Limit it to the objects that touch, "
+"for example with @code{\\once}, and write a comment beside it that says why "
+"it is needed:"
+msgstr ""
+
+#. type: example
+#: engraving.texi:144
+#, no-wrap
+msgid ""
+"% Without this override, the lower voice pushes the rest up into the\n"
+"% beam.\n"
+"\\once \\override Rest.staff-position = #1\n"
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:152
 msgid ""
 "If LilyPond warns about the layout, first remove any code of the piece that "
 "only affects appearance (@pxref{Appearance}), such as @code{ragged-bottom = "
@@ -1194,7 +1219,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: engraving.texi:147
+#: engraving.texi:161
 msgid ""
 "When you proofread against the source, report only differences in meaning.  "
 "Stem directions, beam grouping, where a mark sits, whether a tuplet number "
@@ -1204,7 +1229,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: engraving.texi:149
+#: engraving.texi:163
 msgid ""
 "After a cleanup that should change no music, check that the MIDI note events "
 "are identical."
