@@ -1,11 +1,12 @@
 ;;; -*- coding: utf-8 -*-
 ;;; Forms of the catalog of composers in composers.scm, which composers.ily
 ;;; loads for the scores and site/catalog.scm for the website, and of the
-;;; catalogs of typesetters, instruments, and styles in typesetters.scm,
-;;; instruments.scm, and styles.scm, which site/catalog.scm loads, each
-;;; after this file.  The typesetters, then the instruments and styles,
-;;; come at the end of this file.  Each composer form adds an entry to
-;;; catalog-composers under its key:
+;;; catalogs of typesetters, instruments, styles, and collections in
+;;; typesetters.scm, instruments.scm, styles.scm, and collections.scm,
+;;; which site/catalog.scm loads, each after this file.  The typesetters,
+;;; the instruments and styles, and the collections come at the end of
+;;; this file.  Each composer form adds an entry to catalog-composers
+;;; under its key:
 ;;;
 ;;;   (composer BachJS "Johann Sebastian Bach" #:born 1685 #:died 1750)
 ;;;
@@ -471,3 +472,46 @@
                         (cons (cons (car match) (substring text start end))
                               (with-text start))))
                 (loop (1+ i) from parts)))))))
+
+;;; Collections
+;;;
+;;; Each collection form in collections.scm adds an entry to
+;;; catalog-collections under its key:
+;;;
+;;;   (collection bachfr "J. S. Bach's French Suites" #:ids '(100 99 1935))
+;;;
+;;; The title is how the website shows the collection, and #:ids lists the
+;;; Mutopia IDs of its pieces, each once.  A piece may belong to more than
+;;; one collection.
+
+;; Entries of the catalog of collections, the last first, as for the
+;; composers
+(define catalog-collections '())
+
+;; Entry of the collection KEY, a symbol, which the collection form adds
+;; after it checks the fields
+(define* (add-collection! key title #:key (ids '()))
+  (define (check ok? message . irritants)
+    (unless ok?
+      (apply error
+             (string-append "collection " (symbol->string key) ": " message)
+             irritants)))
+  (check (not (assq key catalog-collections)) "defined twice")
+  (check (and (string? title) (pair? (string-tokenize title)))
+         "the title is not a string of words:" title)
+  (check (and (pair? ids)
+              (list? ids)
+              (every (lambda (id) (and (exact-integer? id) (positive? id))) ids))
+         "the IDs are not a list of Mutopia IDs:" ids)
+  (check (= (length ids) (length (delete-duplicates ids)))
+         "an ID is given twice:" ids)
+  (set! catalog-collections
+        (acons key `((title . ,title) (ids . ,ids)) catalog-collections)))
+
+;; Entry of the collection KEY, as in the example above
+(define-syntax-rule (collection key title arg ...)
+  (add-collection! 'key title arg ...))
+
+;; Entries in the order of collections.scm
+(define (collection-entries)
+  (reverse catalog-collections))
