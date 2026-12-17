@@ -22,7 +22,12 @@
           };
           nixfmt.enable = true;
           rumdl-format.enable = true;
-          shellcheck.enable = true;
+          shellcheck = {
+            enable = true;
+            # Each sourced file checked with its script, at the path of the
+            # source directive from the root
+            external-sources = true;
+          };
           # shfmt reads the indentation from .editorconfig
           shfmt.enable = true;
           taplo.enable = true;
