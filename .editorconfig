@@ -34,6 +34,6 @@ indent_style = space
 indent_size = 2
 indent_style = space
 
-# Fill column of flake/format-texinfo.awk
+# Fill column of flake/format-texinfo.el
 [*.texi]
 max_line_length = 72

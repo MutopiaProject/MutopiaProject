@@ -40,11 +40,12 @@ the music.  Then @command{sed} gives each LilyPond file LF line endings,
 no blank lines at the end, and a final newline.  The shell also provides
 the @command{ly} command.
 
-For the Texinfo files, which have no formatter,
-@file{flake/format-texinfo.awk} fills each paragraph to 72 columns, as
-in the manuals of GNU Emacs and glibc, removes trailing whitespace and
-the blank lines at the end, and adds a final newline.  It leaves
-@file{doc/fdl.texi}, the license as the FSF publishes it, alone.
+For the Texinfo files, which have no formatter, Emacs in batch mode runs
+@file{flake/format-texinfo.el}.  It fills each paragraph to 72 columns
+with the fill that @kbd{M-q} runs in Texinfo mode, as in the manuals of
+GNU Emacs and glibc, removes trailing whitespace and the blank lines at
+the end, and adds a final newline.  It leaves @file{doc/fdl.texi}, the
+license as the FSF publishes it, alone.
 
 For the Scheme files of the catalog and the website, Emacs in batch mode
 runs @file{flake/indent-scheme.el}, as Guix indents its code.  It
