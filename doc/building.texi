@@ -123,9 +123,10 @@ the composers, the typesetters, the instruments, the styles, and the
 collections in @file{catalog/} with
 @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
 for search with @uref{https://pagefind.app/, Pagefind}.  @samp{make
-serve} serves @file{dist/} on @url{http://localhost:8000}, and
-@samp{make install prefix=@var{dir}} copies it into @var{dir}.
-@samp{make help} lists the targets and variables.
+serve} serves @file{dist/} on @url{http://localhost:8000}, or on another
+port with @samp{make serve SERVE_PORT=@var{port}}, and @samp{make
+install prefix=@var{dir}} copies it into @var{dir}.  @samp{make help}
+lists the targets and variables.
 
 The search page finds pieces, composers, instruments, styles,
 collections, or typesetters, with a link to each of these categories

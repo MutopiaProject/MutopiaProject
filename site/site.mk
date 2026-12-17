@@ -101,6 +101,9 @@ $(DIST)/index.html: $(CATALOG) $(SITE_SOURCES) $(MANUAL_HTML)
 .PHONY: site
 site: $(DIST)/index.html ## Build the website into $(DIST)
 
+# Port that "make serve" serves $(DIST) on
+SERVE_PORT ?= 8000
+
 .PHONY: serve
-serve: site ## Serve $(DIST) on http://localhost:8000
-	miniserve --index=index.html --port=8000 $(DIST)
+serve: site ## Serve $(DIST) on http://localhost:$(SERVE_PORT)
+	miniserve --index=index.html --port=$(SERVE_PORT) $(DIST)
