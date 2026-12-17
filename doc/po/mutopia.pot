@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 05:37-0800\n"
+"POT-Creation-Date: 2026-12-22 05:38-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2331,7 +2331,7 @@ msgid "Engraving and upgrading single pieces."
 msgstr ""
 
 #. type: section
-#: development.texi:16 development.texi:121 development.texi:122
+#: development.texi:16 development.texi:116 development.texi:117
 #, no-wrap
 msgid "Formatting"
 msgstr ""
@@ -2342,7 +2342,7 @@ msgid "What @command{nix fmt} does."
 msgstr ""
 
 #. type: section
-#: development.texi:16 development.texi:153 development.texi:154
+#: development.texi:16 development.texi:148 development.texi:149
 #, no-wrap
 msgid "Checks"
 msgstr ""
@@ -2353,7 +2353,7 @@ msgid "What @command{nix flake check} tests."
 msgstr ""
 
 #. type: section
-#: development.texi:16 development.texi:166 development.texi:167
+#: development.texi:16 development.texi:161 development.texi:162
 #, no-wrap
 msgid "Manual"
 msgstr ""
@@ -2482,26 +2482,18 @@ msgstr ""
 #. type: itemize
 #: development.texi:104
 msgid ""
-"@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
-"about the TeX command @code{\\footnotesize} in the tagline of some old "
-"pieces, and leaves the tagline as it is."
-msgstr ""
-
-#. type: itemize
-#: development.texi:109
-msgid ""
 "@command{convert-ly} edits the text of a file without parsing it, so it also "
 "rewrites commands in comments, and a command in a comment can stop the "
 "conversion.  Check the comments in the diff."
 msgstr ""
 
 #. type: itemize
-#: development.texi:112
+#: development.texi:107
 msgid "Remove a file that the piece no longer uses with @samp{git rm}."
 msgstr ""
 
 #. type: Plain text
-#: development.texi:120
+#: development.texi:115
 msgid ""
 "For each pull request, CI builds with @samp{piece build} every piece whose "
 "LilyPond files the pull request changes and that declares the same stable "
@@ -2512,7 +2504,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:132
+#: development.texi:127
 msgid ""
 "@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
 "JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
@@ -2525,7 +2517,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:139
+#: development.texi:134
 msgid ""
 "For the Texinfo files, which have no formatter, Emacs in batch mode runs "
 "@file{flake/format-texinfo.el}.  It fills each paragraph to 72 columns with "
@@ -2536,7 +2528,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:145
+#: development.texi:140
 msgid ""
 "For the Scheme files of the catalog and the website, Emacs in batch mode "
 "runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
@@ -2546,7 +2538,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:149
+#: development.texi:144
 msgid ""
 "Biome formats the JavaScript and CSS files of the website.  The Markdown "
 "files go to rumdl instead, which keeps two spaces after a full stop, as "
@@ -2554,14 +2546,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:152
+#: development.texi:147
 msgid ""
 "Git checks out the formatted files with LF line endings on every system, as "
 "@file{.gitattributes} sets."
 msgstr ""
 
 #. type: Plain text
-#: development.texi:162
+#: development.texi:157
 msgid ""
 "@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
 "finds a problem in a shell script.  It also engraves a short score to check "
@@ -2572,14 +2564,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:165
+#: development.texi:160
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
 "described in @ref{Commit messages}."
 msgstr ""
 
 #. type: Plain text
-#: development.texi:180
+#: development.texi:175
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2595,7 +2587,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:198
+#: development.texi:193
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -2616,7 +2608,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:210
+#: development.texi:205
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and "

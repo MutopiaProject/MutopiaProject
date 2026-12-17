@@ -32,7 +32,6 @@
   poet = \markup{\raise #-2.0 \override #'(font-name . "URW Chancery L"){\bigger\bigger{texte de Hans Christian Andersen}}}
   publishDate = "2007-12-29"
   mutopiaId = "1199"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \concat { \publishDate "/" \mutopiaId } } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
 }
 
 \markup{\column {" " " " " "{ \override #'(font-name . "URW Chancery L"){\bigger\justify{\bold Récitant: Il faisait effroyablement froid; il neigeait depuis le matin; il faisait déjà sombre; le soir approchait, le soir du dernier jour de l'année. Au milieu des rafales, par ce froid glacial, une pauvre petite fille marchait dans la rue: elle n'avait rien sur la tête, elle était pieds nus.}}}}}

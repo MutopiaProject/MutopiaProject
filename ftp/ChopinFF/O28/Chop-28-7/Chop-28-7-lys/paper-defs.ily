@@ -5,7 +5,7 @@
   markup-markup-spacing #'padding = #1.2
   markup-system-spacing.basic-distance = #6      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
-  last-bottom-spacing.basic-distance = #11       %-pads music from copyright block
+  last-bottom-spacing.basic-distance = #11       %-pads music from footer
   bottom-margin = 10\mm
 }
 

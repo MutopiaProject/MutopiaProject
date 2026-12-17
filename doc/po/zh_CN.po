@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 05:37-0800\n"
+"POT-Creation-Date: 2026-12-22 05:38-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -2654,7 +2654,7 @@ msgid "Engraving and upgrading single pieces."
 msgstr "排版和升级单首乐曲。"
 
 #. type: section
-#: development.texi:16 development.texi:121 development.texi:122
+#: development.texi:16 development.texi:116 development.texi:117
 #, no-wrap
 msgid "Formatting"
 msgstr "格式化"
@@ -2665,7 +2665,7 @@ msgid "What @command{nix fmt} does."
 msgstr "@command{nix fmt} 会做什么。"
 
 #. type: section
-#: development.texi:16 development.texi:153 development.texi:154
+#: development.texi:16 development.texi:148 development.texi:149
 #, no-wrap
 msgid "Checks"
 msgstr "检查"
@@ -2676,7 +2676,7 @@ msgid "What @command{nix flake check} tests."
 msgstr "@command{nix flake check} 会测试什么。"
 
 #. type: section
-#: development.texi:16 development.texi:166 development.texi:167
+#: development.texi:16 development.texi:161 development.texi:162
 #, no-wrap
 msgid "Manual"
 msgstr "构建手册"
@@ -2842,17 +2842,6 @@ msgstr ""
 #. type: itemize
 #: development.texi:104
 msgid ""
-"@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
-"about the TeX command @code{\\footnotesize} in the tagline of some old "
-"pieces, and leaves the tagline as it is."
-msgstr ""
-"对于某些旧乐曲 tagline 中的 TeX 命令 @code{\\footnotesize}，@command{convert-"
-"ly} 会警告 @samp{Not smart enough to convert \\footnote}，并保持该 tagline 不"
-"变。"
-
-#. type: itemize
-#: development.texi:109
-msgid ""
 "@command{convert-ly} edits the text of a file without parsing it, so it also "
 "rewrites commands in comments, and a command in a comment can stop the "
 "conversion.  Check the comments in the diff."
@@ -2861,12 +2850,12 @@ msgstr ""
 "而注释中的命令可能让转换中止。请检查 diff 中的注释。"
 
 #. type: itemize
-#: development.texi:112
+#: development.texi:107
 msgid "Remove a file that the piece no longer uses with @samp{git rm}."
 msgstr "用 @samp{git rm} 删除乐曲不再使用的文件。"
 
 #. type: Plain text
-#: development.texi:120
+#: development.texi:115
 msgid ""
 "For each pull request, CI builds with @samp{piece build} every piece whose "
 "LilyPond files the pull request changes and that declares the same stable "
@@ -2882,7 +2871,7 @@ msgstr ""
 "为 @samp{engraved} 的 artifact。"
 
 #. type: Plain text
-#: development.texi:132
+#: development.texi:127
 msgid ""
 "@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
 "JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
@@ -2901,7 +2890,7 @@ msgstr ""
 "尾空行，并补上结尾换行。shell 还提供 @command{ly} 命令。"
 
 #. type: Plain text
-#: development.texi:139
+#: development.texi:134
 msgid ""
 "For the Texinfo files, which have no formatter, Emacs in batch mode runs "
 "@file{flake/format-texinfo.el}.  It fills each paragraph to 72 columns with "
@@ -2916,7 +2905,7 @@ msgstr ""
 "并补上结尾换行。它不会改动 @file{doc/fdl.texi}，也就是 FSF 发布的许可证原文。"
 
 #. type: Plain text
-#: development.texi:145
+#: development.texi:140
 msgid ""
 "For the Scheme files of the catalog and the website, Emacs in batch mode "
 "runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
@@ -2930,7 +2919,7 @@ msgstr ""
 "LilyPond 加载的 Scheme 文件则保持制谱者写的原样。"
 
 #. type: Plain text
-#: development.texi:149
+#: development.texi:144
 msgid ""
 "Biome formats the JavaScript and CSS files of the website.  The Markdown "
 "files go to rumdl instead, which keeps two spaces after a full stop, as "
@@ -2940,7 +2929,7 @@ msgstr ""
 "它按照 @file{.rumdl.toml} 的设置保留句号后的两个空格。"
 
 #. type: Plain text
-#: development.texi:152
+#: development.texi:147
 msgid ""
 "Git checks out the formatted files with LF line endings on every system, as "
 "@file{.gitattributes} sets."
@@ -2949,7 +2938,7 @@ msgstr ""
 "换行符。"
 
 #. type: Plain text
-#: development.texi:162
+#: development.texi:157
 msgid ""
 "@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
 "finds a problem in a shell script.  It also engraves a short score to check "
@@ -2965,7 +2954,7 @@ msgstr ""
 "master 运行这项检查。"
 
 #. type: Plain text
-#: development.texi:165
+#: development.texi:160
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
 "described in @ref{Commit messages}."
@@ -2974,7 +2963,7 @@ msgstr ""
 "message 规范}。"
 
 #. type: Plain text
-#: development.texi:180
+#: development.texi:175
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2999,7 +2988,7 @@ msgstr ""
 "HTML 手册，运行检查，并把它们安装到 @file{result/}。"
 
 #. type: Plain text
-#: development.texi:198
+#: development.texi:193
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -3032,7 +3021,7 @@ msgstr ""
 "@var{lang}.scm} 中提供页面文本（参见@ref{构建网站}）。"
 
 #. type: Plain text
-#: development.texi:210
+#: development.texi:205
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and cross-"
@@ -3908,6 +3897,15 @@ msgstr ""
 #: layout.texi:53
 msgid "The configuration of CI."
 msgstr "CI 的配置。"
+
+#~ msgid ""
+#~ "@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
+#~ "about the TeX command @code{\\footnotesize} in the tagline of some old "
+#~ "pieces, and leaves the tagline as it is."
+#~ msgstr ""
+#~ "对于某些旧乐曲 tagline 中的 TeX 命令 @code{\\footnotesize}，"
+#~ "@command{convert-ly} 会警告 @samp{Not smart enough to convert "
+#~ "\\footnote}，并保持该 tagline 不变。"
 
 #~ msgid ""
 #~ "The fields whose names begin with @code{mutopia} serve the archive and "

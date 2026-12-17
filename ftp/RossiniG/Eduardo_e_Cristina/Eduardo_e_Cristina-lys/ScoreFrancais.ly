@@ -46,27 +46,6 @@
         \char #169  "2008-" \italic {"Le Concert - "} \cRefConcert " / " \cCompositeur " - " \cTitre
       }
     }
-    tagline = \markup {
-      \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-      \box \center-align {
-        \column {
-          \center-align {
-            \small \line { \copyright }
-            \small \line {
-              "Typeset using GNU-Lilypond " \with-url #"http://www.LilyPond.org" \hspace #-1.0
-              #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
-            }
-            \small \line {
-              "Sheet music from http://www.MutopiaProject.org - Free to download, distribute, modify and perform."
-            }
-            \teeny \line {
-              "Licensed under the Creative Commons Attributio 3.0 License, 
-					for details see: http://creativecommons.org/licenses/by/3.0"
-            }
-          }
-        }
-      }
-    }
   }	%%% fin header
 
   \score {

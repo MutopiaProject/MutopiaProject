@@ -30,35 +30,6 @@
   composer = \markup \center-column {\fontsize #3 \lower #2 \thisComposer}
   arranger = \markup {\fontsize #1 \lower #3 \thisOpus}
 
-  tagline = \markup {
-    \left-align
-    \column
-    \center-align
-    {
-      \fontsize #4 \bold \override #'(box-padding . 1.0)
-      \override #'(baseline-skip . 2.7) \override #'(thickness . 2.0) \box \column
-      {
-        \center-align {
-          \line {
-            \hspace #0.5 \fontsize #-4 "This music has been typeset and placed in the public domain by J.F. Lucarelli"
-          }
-          \line {
-            \hspace #0.5 \fontsize #-4 \with-url #"http://www.espace-midi.com/lilypond/en"
-            \line {\fontsize #0 \thisWebSite}
-          }
-          \line {\hspace #0.5 \fontsize #-4 "Unrestricted modification and redistribution is permitted and encouraged"}
-          \line {\hspace #0.5 \fontsize #-4 "Copy this music and share it!"}
-          \line {\hspace #0.5 \fontsize #-4 {"Send comments or remarks to " \thisAddress}}
-          \italic \line {
-            \hspace #0.5 \fontsize #-4
-            #(string-append "Engraved with LilyPond " (lilypond-version) " (http://www.LilyPond.org)")
-          }
-        }
-      }
-    }
-  }
-
-
   % Pour publication dans MUTOPIA
   mutopiatitle = "Symphony Nr. 7"
   mutopiacomposer = "DvorakA"
@@ -75,5 +46,4 @@
 
   publishDate = "2014-01-18"
   mutopiaId = "1901"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \abs-fontsize #10 \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 MutopiaProject \abs-fontsize #8 .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \abs-fontsize #10 \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \abs-fontsize #8 www. \abs-fontsize #11 LilyPond \abs-fontsize #8 .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \concat { \publishDate "/" \mutopiaId } } } \line { \abs-fontsize #8 \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
 }
