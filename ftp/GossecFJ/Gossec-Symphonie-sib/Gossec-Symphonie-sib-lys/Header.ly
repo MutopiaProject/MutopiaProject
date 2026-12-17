@@ -4,7 +4,7 @@
   composer =	\markup {\fontsize #2 "François-Joseph GOSSEC (1734-1829)"}
   mutopiatitle = "Symphonie n°1"
   mutopiacomposer = "GossecFJ"
-  mutopiainstrument = "Orchestra: Oboe, Horn, Violin, Alto, Bass"
+  mutopiainstrument = "Orchestra: Oboe, Horn, Violin, Viola, Bass"
   source = "Sieber - Paris (XVIIIth century)"
   style = "Classical"
   license = "CC0-1.0"
