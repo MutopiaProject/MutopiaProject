@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 sfcrescsf = #(make-dynamic-script #{
@@ -239,7 +239,7 @@ globalAllegroMolto = {
   \accidentalStyle piano
   \revert Beam.gap-count
   \set subdivideBeams = ##f
-  \set baseMoment = #(ly:make-moment 1/16)
-  \set beatStructure = #'(4 4)
+  \set beatBase = #1/16
+  \set beatStructure = 4,4
 
 }
