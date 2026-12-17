@@ -2,7 +2,7 @@
   mutopiatitle = "Clarinet concerto"
   mutopiaopus = "KV 622"
   mutopiacomposer = "MozartWA"
-  mutopiainstrument = "Orchestra: Flute, Bassoon, Horn, Violin, Alto, Cello, DoubleBass"
+  mutopiainstrument = "Orchestra: Flute, Bassoon, Horn, Violin, Viola, Cello, DoubleBass"
   source = "Breitkopf - Leipzig (1877-1910  Plate B.517)"
   style = "Classical"
   license = "CC0-1.0"
