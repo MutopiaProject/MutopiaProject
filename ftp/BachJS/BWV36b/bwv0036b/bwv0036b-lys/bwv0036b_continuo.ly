@@ -22,9 +22,6 @@ layoutStaffSize = #16.5
 
 \include "parts/bwv0036b_02.ily"
 \bookpart {
-  \paper {
-    system-count = #5
-  }
   \score {
     \header { piece = \pieceName }
     <<
@@ -87,9 +84,6 @@ layoutStaffSize = #16.5
 
 \include "parts/bwv0036b_06.ily"
 \bookpart {
-  \paper {
-    system-count = #5
-  }
   \score {
     \header { piece = \pieceName }
     <<
@@ -117,9 +111,6 @@ layoutStaffSize = #16.5
 \include "parts/bwv0036b_07.ily"
 music = << \continuoMusic \continuoMarks >>
 \bookpart {
-  \paper {
-    system-count = #17
-  }
   \singleInstScore \layoutStaffSize \pieceName
   << \continuoMusic \globalMarksBreaks >>
 }

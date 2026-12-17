@@ -2,7 +2,6 @@
 
 \paper {
   page-top-space = #0.0
-  ragged-bottom = ##t
   ragged-last-bottom = ##f
 }
 
