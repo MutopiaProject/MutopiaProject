@@ -36,7 +36,7 @@
   mutopiainstrument = "Men's choir and Harmonium"
   date = "1891-08-25" % first performance
   copyright = \markup {\italic "(I) De begeleiding voor 2 Hoornen en 2 Blaaspijpen geschreven, kan desnoods door die van het Harmonium vervangen worden." }
-  %              \roman "Creative Commons Attribution-ShareAlike 3.0"}
+  %              \roman "Creative Commons Attribution-ShareAlike 4.0"}
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "krvbr@yahoo.co.uk"
   lastupdated = "2009-10-29"
