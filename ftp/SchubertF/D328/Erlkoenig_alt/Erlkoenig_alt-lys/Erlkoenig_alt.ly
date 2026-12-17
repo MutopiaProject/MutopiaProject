@@ -77,10 +77,6 @@ pinceDDDD =     \once \override Hairpin.extra-offset = #'(4 . 0)
 pinceH =        \once \override Hairpin.extra-offset = #'(0 . 1.5)
 pinceMontante = \once \override Hairpin.rotation = #'(15 -1 0)
 
-% DEPLACER UN CRESC/DECRESC
-cresD =    { \set crescendoText = \markup { \italic " cresc." } \set crescendoSpanner = #'dashed-line }
-cresDDDD = { \set crescendoText = \markup { \italic "    cresc." } \set crescendoSpanner = #'dashed-line }
-
 % DYNAMIQUE ENTRE PARENTHESES
 ppAdLib = \markup { \fontsize #-2 \line { \bold \italic ( \dynamic pp ) } }
 
