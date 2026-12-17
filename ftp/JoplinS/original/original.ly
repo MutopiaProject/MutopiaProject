@@ -4,7 +4,6 @@
   title = "Original Rags"
   composer = "Scott Joplin"
 
-  mutopiatitle = "Original Rags"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   mutopiadate = "c. 1907"

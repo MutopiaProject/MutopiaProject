@@ -9,7 +9,6 @@
 
   mutopiatitle = "Das Wohltemperierte Clavier I, Fuga II"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 847"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Edition Peters"
   style = "Baroque"

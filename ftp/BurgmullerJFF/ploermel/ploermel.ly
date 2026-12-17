@@ -6,7 +6,6 @@
   piece = "INTRODUCCIÓN"
   %copyright = "Calcografía de B. ESLAVA, c. 1870"
   % Mutopia headers
-  mutopiatitle = "EL PERDÓN DE PLOËRMEL"
   mutopiacomposer = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   source = "Calcografía de B. ESLAVA, c. 1870"

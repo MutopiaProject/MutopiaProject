@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 19. Podolian Air."
   mutopiacomposer = "HoretzkyF"
   mutopiapoet = ""
   mutopiaopus = ""

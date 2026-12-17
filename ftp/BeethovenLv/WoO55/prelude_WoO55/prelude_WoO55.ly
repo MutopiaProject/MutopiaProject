@@ -4,7 +4,6 @@
   title = "Prelude Op. WoO 55"
   subtitle = "for the piano"
   composer = "Ludwig Van Beethoven"
-  mutopiatitle = "Prelude Op. WoO 55"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Piano"
   mutopiaopus = "WoO 55"

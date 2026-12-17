@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 4. Menuetto."
   mutopiacomposer = "MatiegkaWT"
   mutopiapoet = ""
   mutopiaopus = ""

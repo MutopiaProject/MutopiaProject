@@ -6,7 +6,6 @@
 \header {
   title = "Der Mond ist aufgegangen"
   subtitle = "M. Claudius (1746 - 1815) J. A. P Schulz 1790"
-  mutopiatitle = "Der Mond ist aufgegangen"
   mutopiacomposer = "SchulzJAP"
   mutopiapoet = "M. Claudius (1746-1815)"
   mutopiainstrument = "Organ, Voice"

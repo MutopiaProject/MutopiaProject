@@ -4,7 +4,6 @@
   subtitle          = "from the Aylesford Pieces"
   composer          = "Georg Friedrich Händel (1685-1759)"
   meter             = "Andantino"
-  mutopiatitle      = "Menuet I"
   mutopiacomposer   = "HandelGF"
   mutopiainstrument = "Harpsichord, Piano"
   date              = "18th Century"

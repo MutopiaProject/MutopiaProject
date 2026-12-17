@@ -3,7 +3,6 @@
   title = "The Silver Swan"
   enteredby = "mutopia@chubb.wattle.id.au"
 
-  mutopiatitle = "The Silver Swan"
   mutopiacomposer = "GibbonsO"
   mutopiainstrument = "Voice (SAATB)"
   date = "1612"

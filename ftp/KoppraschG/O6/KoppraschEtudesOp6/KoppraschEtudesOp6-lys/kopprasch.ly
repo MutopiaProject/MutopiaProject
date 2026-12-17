@@ -80,7 +80,6 @@
     composer = "Georg Kopprasch"
     license = "CC-BY-SA-4.0"
     maintainer = "Jay Anderson"
-    mutopiatitle = "60 Studies for Low Horn"
     mutopiacomposer = "KoppraschG"
     mutopiaopus = "Op.6"
     mutopiainstrument = "Horn"

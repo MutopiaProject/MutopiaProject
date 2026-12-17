@@ -4,9 +4,7 @@
   composer = "J. Brahms"
   opus = "Op. 118, No. 2"
 
-  mutopiatitle = "2. Intermezzo"
   mutopiacomposer = "BrahmsJ"
-  mutopiaopus = "Op. 118, No. 2"
   mutopiainstrument = "Piano"
   date = "19th C."
   source = "N. Simrock, 1892"

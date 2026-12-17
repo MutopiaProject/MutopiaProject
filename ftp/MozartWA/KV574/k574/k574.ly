@@ -18,9 +18,7 @@
   opus = "KV 574"
   meter = "Allegro."
 
-  mutopiatitle = "Gigue in G Major"
   mutopiacomposer = "MozartWA"
-  mutopiaopus = "KV 574"
   mutopiainstrument = "Piano"
   date = "1789"
   source = "Breitkopf und Härtel edition (1880s)"

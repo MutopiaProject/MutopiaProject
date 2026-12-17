@@ -3,7 +3,6 @@
 \header {
   title = "Prelude"
   composer = "Ramana Kumar"
-  mutopiatitle = "Prelude"
   mutopiacomposer = "KumarR"
   mutopiainstrument = "Piano"
   date = "2005"

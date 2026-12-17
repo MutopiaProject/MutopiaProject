@@ -3,9 +3,7 @@
   composer          = "J. S. Bach (1685-1750)"
   opus              = "BWV 780"
 
-  mutopiatitle      = "Invention 9"
   mutopiacomposer   = "BachJS"
-  mutopiaopus       = "BWV 780"
   mutopiainstrument = "Harpsichord, Piano"
   source            = "Bach-Gesellschaft"
   style             = "Baroque"

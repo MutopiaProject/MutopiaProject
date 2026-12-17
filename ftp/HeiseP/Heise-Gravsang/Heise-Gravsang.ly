@@ -18,7 +18,6 @@
 
 \header {
   title = "Gravsang af Shakespeare's Cymbeline"
-  mutopiatitle = "Gravsang af Shakespeare's Cymbeline"
   subtitle = " "
   composer = "Peter Heise (1830-1879)"
   mutopiacomposer = "HeiseP"

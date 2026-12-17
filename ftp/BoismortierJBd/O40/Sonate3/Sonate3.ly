@@ -459,8 +459,7 @@ global = {
     mutopiacomposer = "BoismortierJBd"
     composer = "Joseph Bodin de Boismortier"
     opus = "op. 40 No. 3"
-    mutopiatitle = "Six sonates pour deux Baßons, Violoncelles, ou
-  Violes"
+    mutopiatitle = "Six sonates pour deux Baßons, Violoncelles, ou Violes"
     mutopiainstrument = "2 Bassoons"
     source = "facsimile of first printing 1732"
     style = "Baroque"

@@ -8,7 +8,6 @@
   meter             = "Allegretto"
   license           = "CC0-1.0"
   %tagline           = "Public Domain"
-  mutopiatitle      = "Rondo"
   mutopiacomposer   = "WanhalJ"
   mutopiainstrument = "Piano"
   date              = "18th Century"

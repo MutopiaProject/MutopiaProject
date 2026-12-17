@@ -9,7 +9,6 @@
   title = "Menuett N°2 fûr das Pianoforte Kôch Verz N°2"
   composer = "WA Mozart (1756-1791)"
 
-  mutopiatitle = "Menuett N°2 fûr das Pianoforte Kôch Verz N°2"
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Pianoforte"
   mutopiaopus = "KV 2"

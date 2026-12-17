@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Allein Gott in der Höh' sei Ehr'"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 677"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8661"

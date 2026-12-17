@@ -8,7 +8,6 @@
   poet = "John Henry Sammis (?--1919)"
 
   meter=\metre
-  mutopiatitle = "Trust and Obey"
   mutopiacomposer = "TownerDB"
   mutopiapoet = "J. H. Sammis (?--1919)"
   mutopiainstrument = "Voice (SATB)"

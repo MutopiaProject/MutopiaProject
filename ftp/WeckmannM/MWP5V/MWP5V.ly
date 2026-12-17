@@ -4,7 +4,6 @@
   title = "Praeambulum A. 5. Vocum"
   opus = " "
   composer = "Matthias Weckmann (1621-1674)"
-  mutopiatitle = "Praeambulum A. 5. Vocum"
   mutopiacomposer = "WeckmannM"
   mutopiaopus = ""
   mutopiainstrument = "Organ"

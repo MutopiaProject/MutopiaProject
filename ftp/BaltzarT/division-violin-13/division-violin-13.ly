@@ -3,8 +3,7 @@
 \include "english.ly"
 
 \header {
-  mutopiatitle = "13. A Prelude for the Violin"
-  title = \mutopiatitle
+  title = "13. A Prelude for the Violin"
   mutopiacomposer = "BaltzarT"
   composer = "Thomas Baltzar"
   mutopiainstrument = "Violin"

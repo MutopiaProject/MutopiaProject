@@ -9,7 +9,6 @@
   % Lilypond files (mis)use it in the same way,...
   piece = "Not Fast"
 
-  mutopiatitle = "Sun Flower Slow Drag"
   mutopiacomposer = "JoplinS"
   % ... and "Scott Hayden (1882-1915)"
   mutopiainstrument = "Piano"

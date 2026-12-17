@@ -4,7 +4,6 @@
 \header {
   title = "Capricio"
   composer = "Johann Joachim Quantz (1697-1773)"
-  mutopiatitle = "Capricio"
   mutopiacomposer = "QuantzJJ"
   mutopiainstrument = "Flute"
   source = "Gieddes Samling I,17 mu 6310.0860"

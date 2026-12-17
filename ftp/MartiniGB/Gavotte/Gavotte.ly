@@ -3,7 +3,6 @@
 \include "italiano.ly"
 
 \header {
-  mutopiatitle = "Gavotte"
   mutopiacomposer = "MartiniGB"
   mutopiainstrument = "Piano, Violin"
   source = "C. F. Peters, n.d.(ca.1891)"

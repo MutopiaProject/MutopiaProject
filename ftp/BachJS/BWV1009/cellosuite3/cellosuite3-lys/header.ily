@@ -3,7 +3,6 @@
 \header {
   title = "Suite No. 3 in C Major"
   composer = "Johann Sebastian Bach"
-  mutopiatitle = "Suite No. 3 in C Major"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Cello"
   mutopiaopus = "BWV 1009"

@@ -14,7 +14,6 @@
 
   mutopiatitle       = "Perger Präludium"
   mutopiacomposer    = "BrucknerA"
-  mutopiaopus        = "WAB 129"
   mutopiainstrument  = "Organ"
   maintainer         = "Sam Bivens"
   maintainerEmail    = "sambivens (at) gmail (dot) com"

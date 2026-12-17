@@ -234,10 +234,8 @@ LUCb = \lyricmode {
   arranger = "bearbeitet von Robert Fuchs (1847–1927)"
   poet = "Nach dem Lateinischen (1638)"
 
-  mutopiatitle = "Des Kindleins Wiegenlied"
   mutopiacomposer = "FuchsR"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

@@ -18,7 +18,6 @@ tsfooter = \markup {
 }
 
 \header {
-  mutopiatitle = "Soushi-Bushi"
   mutopiacomposer = "Traditional"
   %mutopiapoet = ""
   %mutopiaopus = ""

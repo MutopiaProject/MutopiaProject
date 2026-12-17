@@ -4,7 +4,6 @@
   arranger="Johan Halvorsen"
   composer="Norwegian folk music"
   title="Nº2. Bruralaat."
-  mutopiatitle="Nº2. Bruralaat."
   mutopiacomposer="Traditional"
   %not set, no lyrics:
   %mutopiapoet=""

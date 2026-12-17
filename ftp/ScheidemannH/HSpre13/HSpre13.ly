@@ -13,7 +13,6 @@
   license = "CC0-1.0"
   mutopiatitle = "Praeambulum no. 13 in G"
   mutopiacomposer = "ScheidemannH"
-  mutopiaopus = "WV 73"
   mutopiainstrument = "Organ"
   style = "Renaissance"
   maintainer = "Tim Knigge"

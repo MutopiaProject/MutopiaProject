@@ -434,7 +434,6 @@ leftNotes = \relative c {
 
   mutopiatitle = "Nocturne No. 1 in B-flat minor"
   mutopiacomposer = "ChopinFF"
-  mutopiaopus = "Op. 9, No. 1"
   mutopiainstrument = "Piano"
 
   date = "1827"

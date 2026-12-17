@@ -3,7 +3,6 @@
 \header {
   title = "Praeludium 15 - BWV 860"
   composer = "Johann Sebastian Bach"
-  mutopiatitle = "Praeludium 15 - BWV 860"
   mutopiacomposer = "BachJS"
   mutopiapoet = "Johann Sebastian Bach"
   mutopiainstrument = "Piano"

@@ -2014,9 +2014,7 @@ lefthand = {
   composer = \markup { "Sergei Rachmaninoff" \small "(1873-1943)" }
   opus = "Op. 3, No. 2"
 
-  mutopiatitle = "Prelude in C# minor"
   mutopiacomposer = "RachmaninoffS"
-  mutopiaopus = "Op. 3, No. 2"
   mutopiainstrument = "Piano"
   date = "1892"
   source = "Bosworth & Co. 1896; Universal Edition 1910"

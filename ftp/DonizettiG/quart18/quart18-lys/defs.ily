@@ -4,7 +4,6 @@
   subtitle = "for 2 violins, viola and cello"
   composer = "Gaetano Donizetti (1797-1848)"
 
-  mutopiatitle = "String Quartet nr. 18 in E minor"
   mutopiacomposer = "DonizettiG"
   mutopiainstrument = "String Quartet: Two Violins, Viola, 'Cello"
   date = "1836 (Napoli)"

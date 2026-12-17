@@ -28,9 +28,7 @@
 
   % % These are headers used by the Mutopia Project
   % http://www.mutopiaproject.org/
-  mutopiatitle = "Les Deux Anges"
   mutopiacomposer = "BlumenthalJ"
-  mutopiapoet = ""
   mutopiainstrument = "Piano"
   date = "1829-1908"
   source = "C. M. Cady, Pub. 1878"

@@ -1,9 +1,7 @@
 \version "2.12.3"
 
 \header {
-  mutopiatitle = "Wer nur den lieben Gott lässt walten"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 642"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

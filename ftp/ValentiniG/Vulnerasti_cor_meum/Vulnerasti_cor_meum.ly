@@ -5,7 +5,6 @@
   title = "Vulnerasti cor meum"
   subtitle = "A 3. doi Tenori, e Basso"
   composer = "Giovanni Valentini (1582/83-1649)"
-  mutopiatitle = "Vulnerasti cor meum"
   mutopiacomposer = "ValentiniG"
   mutopiainstrument = "Voices (TTB), Basso Continuo"
   date = "1615"

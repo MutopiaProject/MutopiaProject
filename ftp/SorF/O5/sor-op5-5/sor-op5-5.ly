@@ -3,8 +3,6 @@
   opus =     "Op. 5 No. 5"
   composer = "Fernando Sor (1778-1839)"
 
-  mutopiatitle =      "Andante Largo"
-  mutopiaopus =       "Op. 5 No. 5"
   mutopiacomposer =   "SorF"
   mutopiainstrument = "Guitar"
   date =              "19th C."

@@ -81,10 +81,8 @@ LHeimatAbschiedC = \lyricmode {
   arranger = "Bearbeitung von Robert Fuchs (1847–1927)"
   poet = "Nach Ferdinand Raimund (1790–1836), 1828"
 
-  mutopiatitle = "Abschied von der Heimat"
   mutopiacomposer = "MuellerW"
   mutopiapoet = "F. Raimund (1790–1836)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

@@ -4,7 +4,6 @@
   subtitle = "(Time and Tide)"
   composer = "Chris Brown"
   dedication = "for Silas Brown"
-  mutopiatitle = "Ebb and Flow"
   mutopiacomposer = "BrownCJ"
   mutopiainstrument = "Flute and Piano"
   date = "2006"

@@ -18,7 +18,6 @@
 
   mutopiacomposer = "CareyH"
   mutopiapoet = "H. Carey (1687?-1743)"
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
 
   footer = "Mutopia-2017/11/24-432"

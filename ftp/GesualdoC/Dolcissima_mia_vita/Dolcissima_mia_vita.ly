@@ -3,7 +3,6 @@
 \header {
   title = "Dolcissima mia vita"
   composer = "Carlo Gesualdo (1566-1613)"
-  mutopiatitle = "Dolcissima mia vita"
   mutopiacomposer = "GesualdoC"
   mutopiainstrument = "Voice (SSATB)"
   date = "1611"

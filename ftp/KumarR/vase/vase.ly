@@ -6,7 +6,6 @@
   dedication="for Emma Walsh"
   subtitle="Embodying the wish of eternal pain for Delia Wang"
   piece = "forget played accidentals"
-  mutopiatitle = "Vase"
   mutopiacomposer = "KumarR"
   mutopiainstrument = "Piano"
   date = "2006"

@@ -4,7 +4,6 @@
 \header {
   title = "Solfeggio"
   composer = "N. Porpora (1686-1768)"
-  mutopiatitle = "Solfeggio"
   mutopiacomposer = "PorporaN"
   mutopiainstrument = "Voice (Soprano) and Basso Continuo"
   source = "Levesque, Bêche: Solfèges d'Italie avec la basse chiffrée (ca. 1800)"

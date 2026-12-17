@@ -25,7 +25,6 @@
   lastupdated = "2010-02-08"
 
   % Mutopia headers:
-  mutopiatitle = "Prélude Nr. 2"
   mutopiacomposer = "AlkanCV"
   mutopiainstrument = "Piano, Orgue"
   source = "Schlesinger, Berlin, 1887 [Nachdruck Brandus, 1847]"

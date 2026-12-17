@@ -15,7 +15,6 @@
   poet = \markup { \override #'(baseline-skip . 2) { \column { "Paul Gerhardt (1607-1676)" "tr. Catherine Winkworth (1827-1878)" } } }
   % http://www.nla.gov.au/apps/cdview?pi=nla.mus-an12776451-s2-v
 
-  mutopiatitle = "All My Heart This Night Rejoices"
   mutopiacomposer = "HorsleyCE"
   mutopiapoet = "Paul Gerhardt (1607-1676)"
   mutopiaopus = ""

@@ -4,7 +4,6 @@
 \header {
   title = "Vorrei baciarti"
   composer = "Giovanni Ceresini (1584-1659)"
-  mutopiatitle = "Vorrei baciarti"
   mutopiacomposer = "CeresiniG"
   mutopiainstrument = "Voice (TB), Basso Continuo"
   source = "Madrigali concertati a due, tre e quattro voci con il basso continuo [...] Opera Quatra, Venezia, Alessandro Vincenti, 1627"

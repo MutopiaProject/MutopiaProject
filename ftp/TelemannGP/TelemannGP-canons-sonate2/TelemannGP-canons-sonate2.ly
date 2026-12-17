@@ -6,7 +6,6 @@
   subtitle = \markup{\italic "ou 3 Canons mélodieux"}
 
   composer = "Georg Philipp Telemann (1681-1767)"
-  mutopiatitle = "Seconde sonate en duo"
   mutopiacomposer = "TelemannGP"
   mutopiainstrument = "Violin, Viola"
   source = "Johan Tufvesson"

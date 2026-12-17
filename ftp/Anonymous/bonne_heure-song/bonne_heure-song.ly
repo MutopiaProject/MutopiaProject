@@ -4,7 +4,6 @@
   composer = \markup {\column {Anonymous}{ c.1470}}
   year = "c. 1470"
   title = "Il Est de Bonne Heure Né"
-  mutopiatitle = "Il Est de Bonne Heure Né"
   mutopiacomposer = "Anonymous"
   mutopiainstrument = "Voice (SATB)"
   mutopiadate = "c. 1470"

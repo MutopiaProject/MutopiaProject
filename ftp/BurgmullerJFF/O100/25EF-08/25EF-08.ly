@@ -9,7 +9,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Moderato"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Gracieuse"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

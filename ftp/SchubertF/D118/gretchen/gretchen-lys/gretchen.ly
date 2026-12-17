@@ -9,7 +9,6 @@
   poet = "Wolfgang Goethe (1749-1832)"
   piece = "Nicht zu geschwind."
 
-  mutopiatitle = "Gretchen am Spinnrade"
   mutopiacomposer = "SchubertF"
   mutopiaopus = "D.118 (Op. 2)"
   mutopiainstrument = "Voice and Piano"

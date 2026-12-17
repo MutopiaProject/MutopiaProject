@@ -5,7 +5,6 @@
   title = "Duetto I"
   composer = "J.S. Bach"
   opus = "BWV802"
-  mutopiatitle = "Duetto I"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord"
   style = "Baroque"

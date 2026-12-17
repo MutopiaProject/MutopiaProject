@@ -29,7 +29,6 @@
   license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Prelude Op. 23, No. 8"
-  mutopiaopus = "Op. 23"
   mutopiacomposer = "RachmaninoffS"
   mutopiainstrument = "Piano"
 

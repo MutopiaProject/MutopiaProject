@@ -9,7 +9,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Allegro vivace"
   license           = "CC0-1.0"
-  mutopiatitle      = "Le Courant Limpide"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

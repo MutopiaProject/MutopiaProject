@@ -18,9 +18,7 @@
   maintainerEmail = "helge.hafting@ntebb.no"
   maintainer = "Helge Hafting"
 
-  mutopiatitle="Hjemkomst"
   mutopiacomposer="GriegE"
-  mutopiapoet="John Olaf Paulsen"
   mutopiaopus = "Op. 58, No.1"
   mutopiainstrument = "Piano, Voice"
   mutopiasource = "Norge - Fem Digte af John Paulsen, 1894"

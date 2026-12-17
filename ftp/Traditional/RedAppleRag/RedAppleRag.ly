@@ -3,7 +3,6 @@
 \header {
   title = "Red Apple Rag"
   piece = "Traditional"
-  mutopiatitle = "Red Apple Rag"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Violin, Guitar"
   source = "Transcribed by ear"
