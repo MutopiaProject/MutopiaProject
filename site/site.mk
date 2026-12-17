@@ -6,12 +6,12 @@
 # catalog/, and gives each composer the name that the website shows.
 # Haunt reads the catalog with site/haunt.scm and writes the pages into
 # $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The files
-# under collections/KEY go beside the page of the collection.  Each
-# LilyPond source in $(DIST)/ftp gets a copy with .txt appended, which web
-# servers send as plain text, so that the raw link of a piece shows the
-# source in the browser instead of downloading it.  Pagefind then indexes
-# the pages of the pieces and of the groups of pieces, such as each
-# composer, for the search page.
+# under collections/KEY but its book go beside the page of the collection.
+# Each LilyPond source in $(DIST)/ftp gets a copy with .txt appended,
+# which web servers send as plain text, so that the raw link of a piece
+# shows the source in the browser instead of downloading it.  Pagefind
+# then indexes the pages of the pieces and of the groups of pieces, such
+# as each composer, for the search page.
 
 CATALOG := $(BUILD)/catalog.scm
 COMPOSERS := catalog/schema.scm catalog/composers.scm
@@ -24,8 +24,9 @@ SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
 # is added or removed
 COLLECTION_DIRS := $(shell find collections -mindepth 1 -type d)
 # Files that the descriptions link to: every file under collections/KEY
-# but hidden files
-COLLECTION_FILES := $(shell find collections -mindepth 2 -type f ! -name '.*')
+# but its book, what LilyPond writes for it, and hidden files
+COLLECTION_FILES := $(shell find collections -mindepth 2 -type f ! -name 'book.*' \
+		      ! -name 'book-*' ! -name '.*')
 # Version of Pagefind, whose source the page of the licenses of the
 # scripts links to
 PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
