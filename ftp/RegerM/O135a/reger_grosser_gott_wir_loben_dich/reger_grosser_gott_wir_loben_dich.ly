@@ -24,7 +24,6 @@ tempoMark = #(define-music-function (parser location markp) (string?)
                   \mark \markup { \bold $markp } #})
 
 \paper {
-  system-count = #3
   pagetopspace = #0.0
   between-system-padding = #0.1
   between-system-space = #0.1

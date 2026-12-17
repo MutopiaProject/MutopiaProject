@@ -38,7 +38,6 @@ offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 
 \paper {
   between-system-space = 2.5\cm
-  system-count = 3
   tagline= ##t
 }
 

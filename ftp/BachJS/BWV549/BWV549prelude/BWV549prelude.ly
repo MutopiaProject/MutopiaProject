@@ -53,7 +53,6 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
 \paper {
   head-separation = 0\mm
   page-top-space = 0\mm
-  system-count = 7
   ragged-bottom=##f
   ragged-last-bottom=##f
   tagline= ##f

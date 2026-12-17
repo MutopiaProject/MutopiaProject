@@ -17,7 +17,6 @@
 
 \paper {
   print-page-number = ##f
-  system-count = 3
   between-system-padding = 4\mm
   between-system-space = 20\mm
   head-separation = 0\mm

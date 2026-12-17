@@ -36,7 +36,6 @@ al = {} te = {} ba = {} nu = {}
   %annotate-spacing = ##t
   head-separation = 0\mm
   page-top-space = 0\mm
-  system-count = 6
   ragged-bottom=##f
   ragged-last-bottom=##f
   tagline= ##f

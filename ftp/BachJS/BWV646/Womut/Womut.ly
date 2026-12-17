@@ -40,7 +40,6 @@
   raggedbottom=##f
   raggedlastbottom=##f
   tagline= ##t
-  system-count = 8
   print-page-number = ##f
 }
 
