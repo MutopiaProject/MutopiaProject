@@ -219,7 +219,6 @@ secondoDown =  {
 
 \paper{
   bottom-margin = 1\cm
-  foot-separation = 2\cm
 }
 
 \score{
