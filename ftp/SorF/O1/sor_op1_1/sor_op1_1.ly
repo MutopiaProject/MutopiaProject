@@ -20,7 +20,6 @@ Mark Van den Borre <mark@markvdb.be>
   mutopiaopus = "O 1.1"
   mutopiainstrument = "Guitar"
   mutopiasource = "Danish Royal Library early 19th Century edition"
-  moreInfo = "<p>The maintainer has created MP3 and OGG Vorbis audio files from the MIDI output (which is available above). These are computer generated but will probably sound better than playing the MIDI file on your own system, depending on your setup. Download them:</p><ul><li><a href=\"../ftp/SorF/O1/sor_op1_1/sor_op1_1.mp3\">sor_op1_1.mp3</a></li><li><a href=\"../ftp/SorF/O1/sor_op1_1/sor_op1_1.ogg\">sor_op1_1.ogg</a></li></ul>"
   date = "1820s"
   style = "Classical"
   license = "CC-BY-SA-4.0"
