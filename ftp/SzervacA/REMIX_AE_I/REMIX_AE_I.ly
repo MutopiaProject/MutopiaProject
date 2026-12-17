@@ -56,7 +56,7 @@
   home = " http://321.hu "
   mutopiacomposer = "SzervacA"
   mutopiainstrument = "2 solo instruments"
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "GPL-3.0-only OR CC-BY-SA-3.0"
   mutopiasource = "Original composition"
   mutopiastyle = "Modern"
   maintainer = "SZERVÁC Attila"

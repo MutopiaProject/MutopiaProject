@@ -17,7 +17,7 @@ al = {} te = {} ba = {} nu = {}
   date = "1845"
   source = "Wima éditions Outremontaises"
   style = "Romantic"
-  mutopiacopyright = "Public Domain"
+  license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2008-04"

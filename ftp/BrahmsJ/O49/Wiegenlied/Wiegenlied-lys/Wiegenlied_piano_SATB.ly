@@ -7,7 +7,7 @@
   mutopiainstrument = "Voice and Piano"
   mutopiastyle = "Romantic"
   mutopiasource = "Indiana University: http://www.dlib.indiana.edu/variations/scores/bgn9130/index1.html"
-  mutopiacopyright = "Public Domain"
+  license = "CC0-1.0"
   maintainer = "森 章吾"
   moreInfo = "The PDF file downloads include editions for piano/soprano and piano/SATB, the latter contributed by Agnès Zietek."
 
