@@ -398,10 +398,7 @@
                     1291 1292 1293 1294 1295 1296 1297 1298 1299 1300 1301
                     1302 1303 1304 1305)
             #:description
-            '((p "Steve Dunlop has put together the hymns he's contributed as "
-                 "a medley, which is available for download "
-                 (a (@ (href "hymnproject.ly")) "as a .ly file") " and "
-                 (a (@ (href "hymnproject.pdf")) "as a PDF file") ".")))
+            '((p "Steve Dunlop has contributed these hymns.")))
 
 (collection joplin "Scott Joplin's Piano Rags"
             #:ids '(23 263 275 335 345 352 441 463 465 467))
@@ -577,19 +574,9 @@
 (collection sorop1 "Sor's Divertissements pour la guitare (Opus 1)"
             #:ids '(413 452 453 454 455 456 457 458)
             #:description
-            '((p "This collection contains the pieces in F. Sor's Opus 1. The "
-                 "whole Opus has been brought together into one document, "
-                 "downloadable as follows:")
-              (ul (li (a (@ (href "boekje-a4.pdf")) "A4 PDF file"))
-                  (li (a (@ (href "boekje-let.pdf")) "Letter PDF file"))
-                  (li (a (@ (href "boekje.ly")) "LilyPond file")))))
+            '((p "This collection contains the pieces in F. Sor's Opus 1.")))
 
 (collection sorop2 "Sor's Six Divertissements pour la guitare (Opus 2)"
             #:ids '(513 514 515 243 590 591)
             #:description
-            '((p "This collection contains the pieces in F. Sor's Opus 2. The "
-                 "whole Opus has been brought together into one document, "
-                 "downloadable as follows:")
-              (ul (li (a (@ (href "sor_op2-a4.pdf")) "A4 PDF file"))
-                  (li (a (@ (href "sor_op2-let.pdf")) "Letter PDF file"))
-                  (li (a (@ (href "sor_op2.ly")) "LilyPond file")))))
+            '((p "This collection contains the pieces in F. Sor's Opus 2.")))

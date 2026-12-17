@@ -4,11 +4,13 @@
 ;;; styles, and the collections in catalog/.
 ;;; site/site.mk runs it from the root of the repository as
 ;;;
-;;;   guile --no-auto-compile site/catalog.scm VERSION LIST
+;;;   guile --no-auto-compile site/catalog.scm VERSION LIST BOOKS
 ;;;
-;;; where VERSION is the version of LilyPond and LIST a file that names the
-;;; metadata of the pieces, separated by spaces.  It writes the catalog to
-;;; standard output as an association list for read:
+;;; where VERSION is the version of LilyPond, LIST a file that names the
+;;; metadata of the pieces, and BOOKS a file that names the metadata of the
+;;; books, as build-aux/engrave-book.sh writes it, each separated by spaces.
+;;; It writes the catalog to standard output as an association list for
+;;; read:
 ;;;
 ;;;   lilypond      VERSION
 ;;;   count         Number of the pieces that engraved
@@ -28,8 +30,9 @@
 ;;;   unknown-styles
 ;;;                 Path of each piece whose style field matches no style,
 ;;;                 followed by the field
-;;;   collections   Key, title, and Mutopia IDs of each collection, and
-;;;                 its description when it has one
+;;;   collections   Key, title, and Mutopia IDs of each collection, its
+;;;                 description when it has one, and the files and sizes
+;;;                 of its book when the book engraved
 ;;;   pieces        Pieces that engraved
 ;;;
 ;;; A piece takes each field from the header field mutopiaX when it has
@@ -170,10 +173,28 @@
 
 ;;; Collections
 
+;; Metadata of each book that engraved, by the key of its collection
+(define books
+  (filter-map (lambda (file)
+                (let ((meta (call-with-input-file file read)))
+                  (and (eq? (ref meta 'status) 'ok)
+                       (cons (ref meta 'key) meta))))
+              (string-tokenize (call-with-input-file (cadddr (command-line))
+                                 get-string-all))))
+
 ;; Collections of catalog/collections.scm, each with its key as a string
+;; and its book, whose PDFs go beside the page of the collection
 (define collections
   (map (match-lambda
-         ((key . entry) (acons 'key (symbol->string key) entry)))
+         ((key . entry)
+          (let* ((key (symbol->string key))
+                 (book (assoc-ref books key)))
+            `((key . ,key)
+              ,@entry
+              ,@(if book
+                    `((book (files . ,(ref book 'files))
+                            (sizes . ,(ref book 'sizes))))
+                    '())))))
        (collection-entries)))
 
 ;;; Pieces

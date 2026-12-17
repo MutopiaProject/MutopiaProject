@@ -482,12 +482,32 @@
            collections)
       key))
 
-;; Description of the collection KEY as a list of nodes, or #f when it has
-;; none.  Its relative links lead to the files that make copies beside the
-;; page.
+;; Description of the collection KEY and the downloads of its book as a
+;; list of nodes, or #f when it has neither.  The relative links of the
+;; description lead to the files that make copies beside the page, as do
+;; the PDFs of the book.
 (define (collection-description key)
-  (any (lambda (c) (and (equal? (ref c 'key) key) (ref c 'description)))
-       collections))
+  (let* ((collection (find (lambda (c) (equal? (ref c 'key) key)) collections))
+         (book (and collection (ref collection 'book)))
+         (nodes (append
+                 (or (and collection (ref collection 'description)) '())
+                 (if book
+                     `((section
+                        (@ (data-pagefind-ignore ""))
+                        (h2 "Book")
+                        (ul ,@(filter-map
+                               (lambda (kind)
+                                 (let ((file (ref (ref book 'files) (car kind))))
+                                   (and file
+                                        `(li (a (@ (href ,(url "collection" key file)))
+                                                ,(cdr kind))
+                                             (span (@ (class "meta"))
+                                                   " " ,file ", "
+                                                   ,(size-text (ref (ref book 'sizes)
+                                                                    (car kind))))))))
+                               download-labels))))
+                     '()))))
+    (and (pair? nodes) nodes)))
 
 (define (newest n)
   (let ((dated (filter (cut ref <> 'id) pieces)))
