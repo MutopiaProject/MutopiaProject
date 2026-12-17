@@ -61,33 +61,7 @@
       }
     >> %end Staff "secondo"
   >> %end GrandStaff
-  \layout {
-    \context {
-      \name Dynamics
-      \type "Engraver_group_engraver"
-      \alias Voice
-      \consists "Output_property_engraver"
-
-      minimumVerticalExtent = #'(-1 . 1)
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-
-      \override TextScript #'font-size = #2
-      \override TextScript #'font-shape = #'italic
-      \override TextScript #'extra-offset = #'(0 . 2.5)
-      \override DynamicText #'extra-offset = #'(0 . 2.5)
-      \override DynamicTextSpanner #'extra-offset = #'(0 . 2.5)
-      \override Hairpin #'extra-offset = #'(0 . 2.5)
-
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
-    \context {
-      \PianoStaff
-      \accepts Dynamics
-    }
-  } %end layout
+  \layout { }
   \midi {
     \context {
       \type "Performer_group_performer"
