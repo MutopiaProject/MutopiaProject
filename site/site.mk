@@ -19,6 +19,9 @@ INSTRUMENTS := catalog/instruments.scm
 STYLES := catalog/styles.scm
 COLLECTIONS := catalog/collections.scm
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
+# Version of Pagefind, whose source the page of the licenses of the
+# scripts links to
+PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
@@ -86,7 +89,7 @@ $(DIST)/index.html: $(CATALOG) $(SITE_SOURCES) $(MANUAL_HTML)
 	rm -rf -- $(BUILD)/site
 	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
 	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
-	  haunt build --config=site/haunt.scm
+	  PAGEFIND_VERSION='$(PAGEFIND_VERSION)' haunt build --config=site/haunt.scm
 	mkdir -p -- $(BUILD)/site/manual
 	cp -- $(MANUAL_HTML) $(BUILD)/site/manual/index.html
 	mkdir -p -- $(DIST)/ftp

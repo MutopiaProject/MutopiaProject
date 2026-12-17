@@ -108,3 +108,10 @@ fieldset:not([hidden]) {
 fieldset label {
   display: contents;
 }
+
+/* Tables, such as the licenses of the scripts, aligned as the text */
+th,
+td {
+  text-align: start;
+  padding-inline-end: 1em;
+}

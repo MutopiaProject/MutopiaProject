@@ -1,3 +1,6 @@
+// @license magnet:?xt=urn:btih:1f739d935676111cfff4b4693e3816e664797050&dn=gpl-3.0.txt GPL-3.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
 // Search page, from the index that Pagefind writes after the site is built.
 // The search lives in the address, as in ?q=bach&type=composer, so that the
 // form of the home page can start one and a search can be bookmarked.  The
@@ -182,3 +185,5 @@ window.addEventListener("DOMContentLoaded", async () => {
     pager.append(" ", element("a", "Next", { href: pageUrl(page + 1) }));
   }
 });
+
+// @license-end

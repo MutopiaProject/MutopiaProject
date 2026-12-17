@@ -121,7 +121,10 @@
                    (p "Sheet music from the Mutopia Project, typeset with "
                       (a (@ (href "https://lilypond.org/")) "LilyPond")
                       " by volunteers.  Free to download, with the freedom "
-                      "to distribute, modify, and perform."))))))
+                      "to distribute, modify, and perform.  "
+                      ;; The licenses of the scripts for GNU LibreJS
+                      (a (@ (href ,(url "javascript/")) (data-jslicense "1"))
+                         "JavaScript license information")))))))
 
 (define (page file-name title body)
   (serialized-artifact file-name (layout title body) sxml->html))
@@ -418,7 +421,40 @@
                (a (@ (href ,(url "collection/"))) "collections") ", and "
                (a (@ (href ,(url "typesetter/"))) "typesetters")
                " list every piece."))
-           (script (@ (src ,(url "js/search.js"))) "")))))
+           (script (@ (src ,(url "js/search.js"))) "")))
+   ;; JavaScript Web Labels, which GNU LibreJS reads from the rows of the
+   ;; table with this id: the script, its license, and its source
+   (page "javascript/index.html" "JavaScript license information"
+         `((h1 "JavaScript license information")
+           (p "Each script that the pages run, with its license and its "
+              "source.")
+           (table (@ (id "jslicense-labels1"))
+                  (thead (tr (th "Script") (th "License") (th "Source")))
+                  (tbody
+                   ,@(map (match-lambda
+                            ((script license license-url source source-url)
+                             `(tr (td (a (@ (href ,(url script))) ,script))
+                                  (td (a (@ (href ,license-url)) ,license))
+                                  (td (a (@ (href ,source-url)) ,source)))))
+                          scripts)))))))
+
+;; Scripts that the pages run, each with its license and source, as text
+;; and an address.  Pagefind writes its scripts when it indexes the site,
+;; from the source of the version that PAGEFIND_VERSION gives.
+(define scripts
+  (let* ((gpl "https://www.gnu.org/licenses/gpl-3.0.html")
+         (version (let ((version (getenv "PAGEFIND_VERSION")))
+                    (if (and version (not (string-null? version)))
+                        version
+                        (error "PAGEFIND_VERSION is not set"))))
+         (pagefind "https://github.com/CloudCannon/pagefind/")
+         (tree (string-append pagefind "tree/v" version))
+         (expat (string-append pagefind "blob/v" version "/LICENSE"))
+         (release (string-append "Pagefind " version)))
+    `(("js/theme.js" "GPL-3.0-or-later" ,gpl "js/theme.js" ,(url "js/theme.js"))
+      ("js/search.js" "GPL-3.0-or-later" ,gpl "js/search.js" ,(url "js/search.js"))
+      ("pagefind/pagefind.js" "Expat" ,expat ,release ,tree)
+      ("pagefind/pagefind-worker.js" "Expat" ,expat ,release ,tree))))
 
 ;;; Feed
 
