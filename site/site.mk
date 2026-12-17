@@ -5,7 +5,8 @@
 # the typesetters, the instruments, the styles, and the collections in
 # catalog/, and gives each composer the name that the website shows.
 # Haunt reads the catalog with site/haunt.scm and writes the pages into
-# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  Each
+# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The files
+# under collections/KEY go beside the page of the collection.  Each
 # LilyPond source in $(DIST)/ftp gets a copy with .txt appended, which web
 # servers send as plain text, so that the raw link of a piece shows the
 # source in the browser instead of downloading it.  Pagefind then indexes
@@ -19,6 +20,12 @@ INSTRUMENTS := catalog/instruments.scm
 STYLES := catalog/styles.scm
 COLLECTIONS := catalog/collections.scm
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
+# Directory collections/ and the directories under it, whose times change
+# when a file or a directory in them is added or removed
+COLLECTION_DIRS := $(shell find collections -type d)
+# Files that the descriptions link to: every file under collections/KEY
+# but hidden files
+COLLECTION_FILES := $(shell find collections -mindepth 2 -type f ! -name '.*')
 # Version of Pagefind, whose source the page of the licenses of the
 # scripts links to
 PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
@@ -92,6 +99,10 @@ summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown
 	@guile --no-auto-compile -c \
 	  '(let* ((catalog (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8")) (failed (assq-ref catalog (quote failed)))) (format #t "## Pieces~%~%~a engraved, ~a failed:~%~%" (assq-ref catalog (quote count)) (length failed)) (for-each (lambda (path) (format #t "- ~a~%" path)) failed))'
 
+# Directory of the page of the collection of a file under collections/ in
+# $(BUILD)/site
+page-dir = $(BUILD)/site/collection/$(dir $(patsubst collections/%,%,$(1)))
+
 # HTML manual, which doc/Makefile builds with the Info manual, since
 # makeinfo checks the menus only for Info, and which fails on a warning of
 # makeinfo
@@ -124,8 +135,10 @@ MANUAL_FOOTER = <footer class="meta"> \
   <p><a href="$(SITE_PATH)javascript/" data-jslicense="1">JavaScript license \
   information</a></p></footer>
 
-# Home page, which stands for the whole site
-$(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(MANUAL_HTML)
+# The home page stands for the whole site.  The files of each collection
+# go beside its page, where the relative links of its description lead.
+$(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(MANUAL_HTML) \
+		    $(COLLECTION_FILES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
 	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
 	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
@@ -137,6 +150,7 @@ $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(MANUAL_HTML)
 	  --set-customization-variable AFTER_BODY_OPEN='$(MANUAL_HEADER)' \
 	  --set-customization-variable PRE_BODY_CLOSE='$(MANUAL_FOOTER)' \
 	  --output=$(BUILD)/site/manual/index.html doc/mutopia.texi
+	$(foreach f,$(COLLECTION_FILES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	mkdir --parents -- $(DIST)/ftp
 	find $(DIST) -mindepth 1 -maxdepth 1 ! -name ftp -exec rm --recursive --force -- {} +
 	cp --recursive -- $(BUILD)/site/. $(DIST)/
