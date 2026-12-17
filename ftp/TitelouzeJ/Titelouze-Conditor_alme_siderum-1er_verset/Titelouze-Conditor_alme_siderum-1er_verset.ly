@@ -96,12 +96,10 @@ stu = { \change Staff = "dessus" }
   between-system-padding = 4\mm
   between-system-space = 20\mm
   indent = 2\cm
-  head-separation = 0\mm
   %%$foot-separation = 4\mm
   page-top-space = 10\mm
   %%$bottom-margin = 6\mm
   top-margin = 5\mm
-  foot-separation = -8\mm
   tagline = ##t
   ragged-bottom = ##f
   ragged-last-bottom = ##f
