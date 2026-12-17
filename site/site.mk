@@ -5,7 +5,9 @@
 # the typesetters, the instruments, the styles, and the collections in
 # catalog/, and gives each composer the name that the website shows.
 # Haunt reads the catalog with site/haunt.scm and writes the pages into
-# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  Each
+# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The files
+# under collections/KEY go beside the page of the collection, each
+# LilyPond file as an SVG image that LilyPond engraves from it.  Each
 # LilyPond source in $(DIST)/ftp gets a copy with .txt appended, which web
 # servers send as plain text, so that the raw link of a piece shows the
 # source in the browser instead of downloading it.  Pagefind then indexes
@@ -23,28 +25,47 @@ SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
 # the directories under it, whose times change when a file or a
 # directory in them is added or removed
 SITE_DIRS := site/. $(shell find site -mindepth 1 -type d)
+# Directory collections/ and the directories under it, whose times change
+# when a file or a directory in them is added or removed
+COLLECTION_DIRS := $(shell find collections -type d)
+# Files that the descriptions link to: every file under collections/KEY
+# but LilyPond files and hidden files
+COLLECTION_FILES := $(shell find collections -mindepth 2 -type f ! -name '*.ly' \
+		      ! -name '*.ily' ! -name '.*')
+# Images that the descriptions show, which LilyPond engraves from the
+# LilyPond files under collections/KEY into $(BUILD)/collections/KEY
+COLLECTION_IMAGES := $(patsubst %.ly,$(BUILD)/%.svg,$(shell find collections -mindepth 2 \
+		       -type f -name '*.ly'))
+# LilyPond files that the images may include
+COLLECTION_INCLUDES := $(shell find collections -mindepth 2 -type f -name '*.ily')
 # Version of Pagefind, whose source the page of the licenses of the
 # scripts links to
 PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
-# Values that the catalog and the pages depend on beside their files: the
-# pieces of the build and the LilyPond version, and the addresses of the
-# site.  Each file is rewritten only when its value changes, so that the
-# catalog follows a piece that leaves the build and the pages follow the
-# addresses.  $(BUILD) is made here, since list-pieces.sh writes no stamp
-# in it for a shard without pieces.
+# Values that the catalog, the pages, and the images depend on beside
+# their files: the pieces of the build and the LilyPond version, the
+# addresses of the site, and the LilyPond version and binary.  Each file
+# is rewritten only when its value changes, so that the catalog follows
+# a piece that leaves the build, the pages follow the addresses, and the
+# images follow LilyPond.  $(BUILD) is made here, since list-pieces.sh
+# writes no stamp in it for a shard without pieces.
 $(shell mkdir --parents -- $(BUILD))
 CATALOG_VARS := $(BUILD)/catalog.vars
 SITE_VARS := $(BUILD)/site.vars
+LILYPOND_VARS := $(BUILD)/lilypond.vars
 catalog_vars := $(LILYPOND_VERSION) $(PIECES)
 site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL)
+lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
 ifneq ($(catalog_vars),$(file <$(CATALOG_VARS)))
 $(file >$(CATALOG_VARS),$(catalog_vars))
 endif
 ifneq ($(site_vars),$(file <$(SITE_VARS)))
 $(file >$(SITE_VARS),$(site_vars))
+endif
+ifneq ($(lilypond_vars),$(file <$(LILYPOND_VARS)))
+$(file >$(LILYPOND_VARS),$(lilypond_vars))
 endif
 
 $(CATALOG): site/catalog.scm $(PIECE_META) $(CATALOG_VARS) $(COMPOSERS) $(TYPESETTERS) \
@@ -96,6 +117,21 @@ summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown
 	@guile --no-auto-compile -c \
 	  '(let* ((catalog (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8")) (failed (assq-ref catalog (quote failed)))) (format #t "## Pieces~%~%~a engraved, ~a failed:~%~%" (assq-ref catalog (quote count)) (length failed)) (for-each (lambda (path) (format #t "- ~a~%" path)) failed))'
 
+# Directory of the page of the collection of a file under collections/ or
+# $(BUILD)/collections/ in $(BUILD)/site
+page-dir = $(BUILD)/site/collection/$(dir $(patsubst collections/%,%,$(patsubst $(BUILD)/%,%,$(1))))
+
+# Image of a description, the music of a LilyPond file cropped to its
+# size, which LilyPond writes as NAME.cropped.svg.  LilyPond adds PNG to
+# the formats of cropped output whatever the backend, so grep drops the
+# warning that the SVG backend ignores it.
+$(BUILD)/collections/%.svg: collections/%.ly $(COLLECTION_INCLUDES) \
+			    $(LILYPOND_VARS)
+	@mkdir --parents -- $(@D)
+	lilypond --loglevel=WARNING --svg -dcrop -dno-print-pages --output=$(basename $@) $< 2>&1 | \
+	  { grep --invert-match --fixed-strings 'ignoring unsupported formats (png)' || true; }
+	mv -- $(basename $@).cropped.svg $@
+
 # HTML manual, which doc/Makefile builds with the Info manual, since
 # makeinfo checks the menus only for Info, and which fails on a warning of
 # makeinfo
@@ -129,9 +165,11 @@ MANUAL_FOOTER = </main> <footer class="meta"> \
   <p><a href="$(SITE_PATH)javascript/" data-jslicense="1">JavaScript license \
   information</a></p></footer>
 
-# Home page, which stands for the whole site
+# The home page stands for the whole site.  The files of each collection
+# go beside its page, where the relative links of its description lead.
 $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
-		    $(MANUAL_HTML)
+		    $(MANUAL_HTML) $(COLLECTION_FILES) $(COLLECTION_IMAGES) \
+		    $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
 	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
 	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
@@ -143,6 +181,7 @@ $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
 	  --set-customization-variable AFTER_BODY_OPEN='$(MANUAL_HEADER)' \
 	  --set-customization-variable PRE_BODY_CLOSE='$(MANUAL_FOOTER)' \
 	  --output=$(BUILD)/site/manual/index.html doc/mutopia.texi
+	$(foreach f,$(COLLECTION_FILES) $(COLLECTION_IMAGES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	mkdir --parents -- $(DIST)/ftp
 	find $(DIST) -mindepth 1 -maxdepth 1 ! -name ftp -exec rm --recursive --force -- {} +
 	cp --recursive -- $(BUILD)/site/. $(DIST)/
