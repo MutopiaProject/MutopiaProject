@@ -96,9 +96,11 @@ dd {
   overflow-wrap: anywhere;
 }
 
-/* Previews, which are transparent, fit narrow screens */
+/* Previews, which are transparent, and the images of the descriptions of
+   the collections fit narrow screens and keep their proportions */
 img {
   max-width: 100%;
+  height: auto;
   background: #fff;
 }
 

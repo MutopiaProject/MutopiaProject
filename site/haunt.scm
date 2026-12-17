@@ -437,9 +437,11 @@
 
 ;; Builder of an index of the groups and of one page per group.  The search
 ;; finds a group by its heading and INTRO, in the category DIR, and shows
-;; and sorts the groups by the number of their pieces.
+;; and sorts the groups by the number of their pieces.  DESCRIBE gives the
+;; description of a group as a list of nodes, which its page shows between
+;; its heading and its pieces, or #f.
 (define* (index-pages dir heading groups label group-url
-                      #:key (intro (const '())))
+                      #:key (intro (const '())) (describe (const #f)))
   (lambda (site posts)
     (cons (page (string-append dir "/index.html") heading
                 `((h1 ,heading)
@@ -455,13 +457,17 @@
                                                  (string-length site-path))
                                       "index.html")
                        (label (car group))
-                       (let ((count (format #f "pieces:~d" (length (cdr group)))))
+                       (let ((count (format #f "pieces:~d" (length (cdr group))))
+                             (description (describe (car group))))
                          `((header (@ (data-pagefind-body "")
                                       ,(search-category dir)
                                       (data-pagefind-meta ,count)
                                       (data-pagefind-sort ,count))
                                    (h1 ,(label (car group)))
                                    ,@(intro (car group)))
+                           ,@(if description
+                                 `(,@description (h2 "Pieces"))
+                                 '())
                            (ul ,@(map piece-link (cdr group)))))))
                groups))))
 
@@ -469,6 +475,13 @@
   (or (any (lambda (c) (and (equal? (ref c 'key) key) (ref c 'title)))
            collections)
       key))
+
+;; Description of the collection KEY as a list of nodes, or #f when it has
+;; none.  Its relative links lead to the files that make copies beside the
+;; page.
+(define (collection-description key)
+  (any (lambda (c) (and (equal? (ref c 'key) key) (ref c 'description)))
+       collections))
 
 (define (newest n)
   (let ((dated (filter (cut ref <> 'id) pieces)))
@@ -626,7 +639,8 @@
                          (group-by (lambda (p) (ref p 'styles '())))
                          style-name style-url)
             (index-pages "collection" "Collections" collection-groups
-                         collection-title collection-url)
+                         collection-title collection-url
+                         #:describe collection-description)
             (index-pages "typesetter" "Typesetters"
                          (group-by (lambda (p) (ref p 'typesetters '())))
                          typesetter-name typesetter-url
