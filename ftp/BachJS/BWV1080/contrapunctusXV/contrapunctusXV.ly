@@ -17,7 +17,6 @@
 
   mutopiatitle = "Die Kunst der Fuge, Contrapunctus XV - Canon per Augmentationem in Contrario Motu"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1080"
   mutopiainstrument = "Harpsichord, Piano"
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"

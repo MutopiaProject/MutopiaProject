@@ -24,7 +24,6 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
 {
   title = "Eugenia"
   composer = "Scott Joplin (1868-1917)"
-  mutopiatitle = "Eugenia"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   style = "Song"

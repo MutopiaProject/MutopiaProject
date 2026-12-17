@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 1. March by Rossini."
   mutopiacomposer = "HoretzkyF"
   mutopiapoet = ""
   mutopiaopus = ""

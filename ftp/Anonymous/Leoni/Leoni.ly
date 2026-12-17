@@ -5,7 +5,6 @@
   subtitle = \markup \smaller "Transcribed by M. Lyon (1751--1797) and adapted by T.Olivers (1725--1799)"
   subsubtitle = "from a synagogue melody for the Yigdal"
 
-  mutopiatitle = \title
   mutopiacomposer = "Anonymous"
   mutopiaarranger = "M. Lyon (1751-1797) and T. Olivers (1725-1799)"
   mutopiainstrument = "Voice (SATB)"

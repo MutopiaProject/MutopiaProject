@@ -1,7 +1,6 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Allein Gott in der Höh' sei Ehr'"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 676"
   mutopiainstrument = "Organ"

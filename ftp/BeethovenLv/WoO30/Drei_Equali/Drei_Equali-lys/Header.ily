@@ -9,9 +9,7 @@
   license = "CC-BY-SA-4.0"
   instrument = \instrument
 
-  mutopiatitle = "Drei Equali"
   mutopiacomposer = "BeethovenLv"
-  mutopiaopus = "WoO 30"
   mutopiainstrument = "Trombone"
   date = "2 November 1812"
   source = "Breitkopf & Härtel, Beethoven Gesamtausgabe, 1862-1865."

@@ -9,7 +9,6 @@
   % Lilypond files (mis)use it in the same way,...
   piece = "Not Fast"
 
-  mutopiatitle = "A Breeze From Alabama"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   mutopiasource = "Reproduction of original edition (1902)"

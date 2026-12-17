@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 31. Auld Lang Syne."
   mutopiacomposer = "HoretzkyF"
   mutopiapoet = ""
   mutopiaopus = ""

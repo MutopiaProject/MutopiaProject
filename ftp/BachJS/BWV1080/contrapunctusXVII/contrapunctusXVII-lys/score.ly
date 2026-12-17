@@ -8,7 +8,6 @@
 
   mutopiatitle = "Die Kunst der Fuge, Contrapunctus XVII - Fuga a 2 Clav. (rectus, inversus)"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1080"
   mutopiainstrument = "Harpsichord, Piano"
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"

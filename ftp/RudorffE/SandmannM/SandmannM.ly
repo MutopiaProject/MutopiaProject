@@ -130,7 +130,6 @@ LSandmannD = \lyricmode {
   arranger = "Bearbeitung von Ernst Rudorff (1840–1916)"
   % poet = "Volkslied, aufgezeichnet (und wahrscheinlich gedichtet) von Wilhelm von Zuccalmaglio (1803–1864), 1840"
 
-  mutopiatitle = "Sandmännchen"
   mutopiacomposer = "RudorffE"
   mutopiapoet = ""
   mutopiainstrument = "Choir (TTBB)"

@@ -1,6 +1,5 @@
 \version "2.11.56"
 \header {
-  mutopiatitle = "Lobet den Herrn, alle Heiden (Psalm 117)"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Voice (SATB) and Continuo"
   mutopiastyle = "Baroque"

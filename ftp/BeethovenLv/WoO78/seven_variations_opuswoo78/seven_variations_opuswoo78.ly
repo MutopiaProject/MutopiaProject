@@ -4,7 +4,6 @@
   title = "Seven Variations - Opus WoO 78"
   subtitle = "on God Save the King"
   composer = "Ludwig Van Beethoven"
-  mutopiatitle = "Seven Variations - Opus WoO 78"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Piano"
   mutopiaopus = "WoO 78"

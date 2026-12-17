@@ -39,7 +39,6 @@ rightAlignMark = #(define-music-function (parser location text padding ) (string
 
 \header
 {
-  mutopiatitle = "Adelita"
   mutopiacomposer = "TarregaF"
   mutopiainstrument = "Guitar"
   source = "Boije Collection, Statens musikbibliotek - The Music Library of Sweden"

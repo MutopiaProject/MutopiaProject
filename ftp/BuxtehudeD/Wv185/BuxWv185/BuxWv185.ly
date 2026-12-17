@@ -252,7 +252,6 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
 \header{
   mutopiatitle =  "Erhalt uns, Herr, bei deinem Wort"
   mutopiacomposer = "BuxtehudeD"
-  mutopiaopus =  "BuxWV 185"
   mutopiainstrument = "Organ"
   date = ""
   source = "icking-music-archive.org"

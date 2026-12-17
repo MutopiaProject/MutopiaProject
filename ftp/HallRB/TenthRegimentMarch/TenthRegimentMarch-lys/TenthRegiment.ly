@@ -7,7 +7,6 @@
   title = "Tenth Regiment March"
   composer = "R. B. Hall"
   arranger = \markup { \smaller "edited by G. Fitzgerald" }
-  mutopiatitle = "Tenth Regiment March"
   mutopiacomposer = "HallRB"
   mutopiainstrument = "Concert Band: Flutes, Oboe, Bassoon, Clarinets, Bass Clarinet, Alto Sax, Tenor Sax, Baritone Sax, Trumpets, Cornets, Horns, Trombones, Euphonium, Basses, Drums, Bells, Timpani"
   source = "Carl Fischer, 1895"

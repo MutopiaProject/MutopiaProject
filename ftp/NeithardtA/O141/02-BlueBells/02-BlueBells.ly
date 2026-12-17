@@ -62,9 +62,7 @@ LBells = \lyricmode {
   poet = ""
   % texttranslator = "Johann Christoph Grünbaum (1785-1870)"
 
-  mutopiatitle = "Die blauen Glöckchen von Schottland"
   mutopiacomposer = "NeithardtA"
-  mutopiapoet = ""
   mutopiaopus = "O 141, 2"
   mutopiainstrument = "Voice, (SATB)"
   date = "1850"

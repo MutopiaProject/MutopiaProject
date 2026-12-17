@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 3. Andante"
   mutopiacomposer = "MatiegkaWT"
   mutopiapoet = ""
   mutopiaopus = ""

@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Allegro agitato"
   license           = "CC0-1.0"
-  mutopiatitle      = "Inquiétude"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

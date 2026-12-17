@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Kyrie, Gott Vater in Ewigkeit"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 669"
   mutopiainstrument = "Organ"
   date = "1739"
   source = "Edition Peters 8662"

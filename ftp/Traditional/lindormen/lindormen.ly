@@ -14,8 +14,6 @@
   enteredby = "Erik Sjölund"
 
 
-  mutopiatitle = "Lindormen"
-
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Voice and Piano"
   style = "Folk"

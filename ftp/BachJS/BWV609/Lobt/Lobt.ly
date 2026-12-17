@@ -10,7 +10,6 @@
   opus = "BWV 609"
   mutopiatitle = "Lobt Gott, ihr Christen allzugleich"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 609"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "University of Rochester - Fauré 1917"

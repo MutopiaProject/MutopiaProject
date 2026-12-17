@@ -24,9 +24,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "TarregaF"
-  mutopiatitle = "Adelita"
-  mutopiadate = "n.d."
-  mutopiasource = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2016/01/24-2102"

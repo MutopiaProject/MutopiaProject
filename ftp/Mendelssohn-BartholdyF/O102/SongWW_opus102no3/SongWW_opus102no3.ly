@@ -3,7 +3,6 @@
 \header {
   title = "Lied Ohne Worte - Opus 102 No. 3"
   composer = "Felix Mendelssohn"
-  mutopiatitle = "Lied Ohne Worte - Opus 102 No. 3"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiapoet = "Felix Mendelssohn"
   mutopiainstrument = "Piano"

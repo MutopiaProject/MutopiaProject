@@ -118,10 +118,8 @@ Lextra = \lyricmode {
   arranger = "bearbeitet von Max Bruch (1838–1920)"
   poet = "Verfasser unbekannt (1604)"
 
-  mutopiatitle = "Wiegenlied der Hirten"
   mutopiacomposer = "BruchM"
   mutopiapoet = "unknown"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

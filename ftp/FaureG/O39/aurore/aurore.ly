@@ -7,10 +7,8 @@
   composer="Gabriel Fauré"
   opus="Op. 39, №1"
 
-  mutopiatitle="Aurore"
   mutopiacomposer="FaureG"
   mutopiapoet="Armand Silvestre (1837-1901)"
-  mutopiaopus="Op. 39, №1"
   mutopiainstrument="Voice and Piano"
   date="1884"
   source="J. Hamelle, 1885 (IMSLP)"

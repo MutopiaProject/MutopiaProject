@@ -356,7 +356,6 @@ pieds = \relative mi, {
 \header{
   mutopiatitle =  "Prélude en mi mineur"
   mutopiacomposer = "BachJS"
-  mutopiaopus =  "BWV 533"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Gesellschaft Ausgabe IMSLP"

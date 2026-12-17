@@ -21,8 +21,6 @@
   mutopiacomposer = "CarcassiM"
   mutopiatitle = "Two Minor Preludes from Méthode complète pour Guitare"
   mutopiaopus = "Op. 59"
-  mutopiadate = "1836"
-  mutopiasource = "Bryn Mawr: Oliver Ditson Company, 1906."
   mutopiainstrument = "Guitar"
 
   footer = "Mutopia-2017/11/05-2204"

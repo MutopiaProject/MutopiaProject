@@ -84,7 +84,6 @@ LHeimatAbschiedC = \lyricmode {
   mutopiatitle = "Abschied von der Heimat"
   mutopiacomposer = "MuellerW"
   mutopiapoet = "F. Raimund (1790–1836)"
-  mutopiaopus = ""
   mutopiainstrument = "Voice (TTBB)"
   date = "1900s"
   source = "Leipzig : C. F. Peters, 1907"

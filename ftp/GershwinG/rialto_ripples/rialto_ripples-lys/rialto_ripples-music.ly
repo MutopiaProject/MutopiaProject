@@ -8,7 +8,6 @@
   composer          = "George Gershwin and Will Donaldson"
   arranger          = "arranged for 3 guitars by jeff covey"
 
-  mutopiatitle      = "Rialto Ripples"
   mutopiacomposer   = "GershwinG"
   mutopiainstrument = "Guitar"
   date              = "1916"

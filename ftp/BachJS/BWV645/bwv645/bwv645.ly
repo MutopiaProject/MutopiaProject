@@ -7,7 +7,6 @@
   subtitle = "BWV 645"
   composer = "J.S. Bach"
   enteredby = "Bart Golsteijn"
-  mutopiatitle = "Wachet auf, ruft uns die Stimme"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 645"
   mutopiainstrument = "Organ"

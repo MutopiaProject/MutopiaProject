@@ -1,7 +1,6 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Christe, aller Welt Trost"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 673"
   mutopiainstrument = "Organ"

@@ -1,6 +1,5 @@
 \version "2.11.45"
 \header {
-  mutopiatitle = "Thirty Caprices: No. 8"
   mutopiacomposer = "CavalliniE"
   mutopiainstrument = "Clarinet"
   source = "Carl Fisher, 1909"

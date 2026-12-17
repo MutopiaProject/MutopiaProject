@@ -5,7 +5,6 @@
   opus = "Op. 96"
 
   %mutopia-specific headers:
-  mutopiatitle = "String Quartet No.12"
   mutopiacomposer = "DvorakA"
   mutopiapoet = ""
   mutopiaopus = "O 96"

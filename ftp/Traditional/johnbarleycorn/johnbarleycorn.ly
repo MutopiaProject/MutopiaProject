@@ -5,7 +5,6 @@
   composer = "trad. (coll. G. B. Gardiner), arr. Gustav von Holst"
   % instrument = "Voice, Piano"
 
-  mutopiatitle = "John Barleycorn"
   mutopiacomposer = "Traditional"
   mutopiaarranger = "trad. arr. Gustav von Holst"
   mutopiainstrument = "Voice, Piano"

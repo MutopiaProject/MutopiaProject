@@ -10,7 +10,6 @@
   source = "Breitkopf"
   composer = "Christian Ritter (1645?-1725?)"
   license = "CC0-1.0"
-  mutopiatitle = "Sonatina d moll"
   mutopiacomposer = "RitterC"
   mutopiainstrument = "Organ"
   style = "Baroque"

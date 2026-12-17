@@ -23,7 +23,6 @@
   composer = "Daniel Johnson"
   %subsubtitle = "Kinonikón of Pascha"
 
-  mutopiatitle = "Receive The Body Of Christ"
   mutopiacomposer = "JohnsonD"
   mutopiapoet = "Traditional Greek - Public Domain translation"
   mutopiaopus = ""

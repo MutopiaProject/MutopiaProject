@@ -4,7 +4,6 @@
 \header {
   mutopiatitle = "Trio Sonata V in C major BWV 529"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 529"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters, 8656"

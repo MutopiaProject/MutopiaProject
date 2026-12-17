@@ -11,7 +11,6 @@
   mutopiatitle = "Funftes Quartett"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 158"
-  mutopiainstrument = "String Quartet"
   date = "1773"
   source = "Breitkopf & Hartel"
   style = "Classical"

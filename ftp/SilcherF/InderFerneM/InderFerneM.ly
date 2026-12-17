@@ -99,10 +99,8 @@ LFerneD = \lyricmode {
   arranger = ""
   poet = "Albert Graf Schlippenbach (1800–1886), 1833"
 
-  mutopiatitle = "In der Ferne"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "A. Schlippenbach (1800–1886)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (TTBB)"
   date = "1850s"
   source = "Leipzig : C. F. Peters, 1907"

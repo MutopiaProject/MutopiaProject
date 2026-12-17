@@ -6,9 +6,7 @@
   opus = "HWV 585"
   filename = "HandelHWV585.ly"
 
-  mutopiatitle = "Sonatina in B-flat Major"
   mutopiacomposer = "HandelGF"
-  mutopiaopus = "HWV 585"
   mutopiainstrument = "Piano"
   date = "1721-2"
   source = "Handel's Werke (1859)"

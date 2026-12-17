@@ -10,7 +10,6 @@
   opus = "op. 46, no. 4"
   mutopiacomposer = "GriegE"
   mutopiaopus = "Op. 46, No. 4"
-  mutopiainstrument = "Piano"
   date= "1874"
   source = "The University Society, 1918"
   style = "Classical"

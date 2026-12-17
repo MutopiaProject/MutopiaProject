@@ -6,7 +6,6 @@
 {
   title = "Little Toy Lost"
   composer = "Andrew Sidwell"
-  mutopiatitle = "Little Toy Lost"
   mutopiacomposer = "SidwellA"
   mutopiainstrument = "Piano"
   date = "2006/Aug/23"

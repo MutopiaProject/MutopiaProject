@@ -7,7 +7,6 @@
   composer = "Adriano Banchieri"
   mutopiatitle = "SUONATA QUARTA, FVGA CROMATICA From Primo Registro of the Organo Suonarino"
   mutopiacomposer = "BanchieriA"
-  mutopiainstrument = "Organ"
   date = "1605"
   source = "Ricciardo Amadino, Venezia, 1605"
   style = "Baroque"

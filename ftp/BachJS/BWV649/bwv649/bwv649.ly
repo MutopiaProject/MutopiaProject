@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Ach bleib bei uns, Herr Jesu Christ"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 649"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8661"

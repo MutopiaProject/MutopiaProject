@@ -2,7 +2,6 @@
 \header {
   title = "Soldier's Joy"
   piece = "Traditional"
-  mutopiatitle = "Soldier's Joy"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Violin, Guitar"
   source = "Transcribed by ear (no copyright)"

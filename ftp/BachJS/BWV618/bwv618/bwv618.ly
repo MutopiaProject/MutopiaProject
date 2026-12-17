@@ -1,9 +1,7 @@
 \version "2.8.1"
 
 \header {
-  mutopiatitle = "O Lamm Gottes, unschuldig"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 618"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

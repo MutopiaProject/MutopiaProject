@@ -5,7 +5,6 @@
   title = "Salve Regina"
   subtitle = "Petit motet"
   composer = "J.-B. Lully"
-  mutopiatitle = "Salve Regina"
   mutopiacomposer = "LullyJB"
   source = "Philidor, 1703-1706"
   style = "Baroque"

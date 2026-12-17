@@ -5,7 +5,6 @@
   subtitle = "A Ragtime Two Step"
   composer = "Scott Joplin"
 
-  mutopiatitle = "The Entertainer"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "c. 1902"

@@ -4,7 +4,6 @@
   subtitle = "(Children’s Choosing Game)"
   composer = "trad., arr. L.E. Broadwood"
 
-  mutopiatitle = "Oats and Beans"
   mutopiacomposer = "Traditional"
   mutopiaarranger = "L. E. Broadwood (1858-1929)"
   mutopiainstrument = "Voice and Piano"

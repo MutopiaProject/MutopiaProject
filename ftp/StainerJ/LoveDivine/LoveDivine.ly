@@ -5,7 +5,6 @@
   composer = "J. Stainer"
   date = "1889"
 
-  mutopiatitle = "Love Divine"
   mutopiacomposer = "StainerJ"
   mutopiainstrument = "Voice (SATB)"
   style = "Hymn"

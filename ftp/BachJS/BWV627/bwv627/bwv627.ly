@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Christ ist erstanden"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 627"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Komm, heiliger Geist, Herre Gott"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 652"
   mutopiainstrument = "Organ"
   source = "Edition Peters 8662"
   style = "Baroque"

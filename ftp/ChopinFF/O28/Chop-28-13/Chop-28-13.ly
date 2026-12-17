@@ -16,7 +16,6 @@
   license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Prélude 13"
-  mutopiaopus = "Op 28, No 13"
   mutopiacomposer = "ChopinFF"
   mutopiainstrument = "Piano"
 

@@ -33,7 +33,6 @@
   % http://www.mutopiaproject.org/
   mutopiatitle = "Thunder and Lightning"
   mutopiacomposer = "StraussJJ"
-  mutopiapoet = ""
   mutopiainstrument = "Piano"
   date = "1825-1899"
   source = "C. M. Cady, Pub. 1878"

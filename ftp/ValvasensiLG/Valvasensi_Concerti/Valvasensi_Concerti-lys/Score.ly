@@ -4,7 +4,6 @@
   title = "Brevi concerti ecclesiastici"
   composer = "Lazaro Girolamo Valvasensi (1585-1661)"
   date = "1620"
-  mutopiatitle = "Brevi concerti ecclesiastici"
   mutopiacomposer = "ValvasensiLG"
   mutopiainstrument = "Voise (S), Basso Continuo"
   source = "Brevi concerti ecclesiastici alla romana commodi per cantarsi nel clavicembalo chitarone, over organo con una voce sola accuta ó grave à compiacenza delli cantanti, Venezia, Bartolomeo Magni, 1620"

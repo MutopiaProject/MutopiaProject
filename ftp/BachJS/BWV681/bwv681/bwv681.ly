@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Wir glauben all an einen Gott"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 681"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8662"

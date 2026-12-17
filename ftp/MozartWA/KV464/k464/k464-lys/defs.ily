@@ -5,7 +5,6 @@
   subtitle = "for 2 violins, viola and cello"
   composer = "W. A. Mozart (1756-1791)"
 
-  mutopiatitle = "String Quartet KV. 464 (nr. 18)"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 464"
   mutopiainstrument = "String Quartet: Two Violins, Viola, 'Cello"

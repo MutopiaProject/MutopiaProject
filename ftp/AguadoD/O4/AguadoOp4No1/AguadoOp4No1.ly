@@ -1,7 +1,6 @@
 \version "2.18.2"
 
 \header {
-  mutopiatitle = "Six Petites Pièces, No. 1"
   mutopiacomposer = "AguadoD"
   source = "Mainz: B. Schott"
   % source = "Statens musikbibliotek - The Music Library of Sweden"

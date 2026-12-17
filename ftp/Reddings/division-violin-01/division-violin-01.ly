@@ -1,7 +1,6 @@
 
 \header {
-  mutopiatitle = "1. Select Divisions upon a Ground"
-  title = \mutopiatitle
+  title = "1. Select Divisions upon a Ground"
   mutopiacomposer = "Reddings"
   composer = "Mr. Reddings"
   mutopiainstrument = "Violin"

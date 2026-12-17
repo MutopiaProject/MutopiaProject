@@ -24,8 +24,6 @@
 
   mutopiacomposer = "TarregaF"
   mutopiatitle = "Claro de Luna (Beethoven's Moonlight Sonata)"
-  mutopiadate = "c.1885"
-  mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
   mutopiainstrument = "Guitar"
 
   footer = "Mutopia-2015/12/03-2074"

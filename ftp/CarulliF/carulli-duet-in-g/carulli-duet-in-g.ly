@@ -7,7 +7,6 @@
 
   mutopiainstrument = "Guitar Duet"
   mutopiacomposer   = "CarulliF"
-  mutopiatitle      = "Duet in G"
   date              = "19th C."
   style             = "Classical"
   license           = "CC-BY-SA-4.0"

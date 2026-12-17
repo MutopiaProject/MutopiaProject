@@ -7,7 +7,6 @@
   title = "Tambourin"
   composer = "Jean-Philippe Rameau"
   subtitle = "Pièces de Clavecin"
-  mutopiatitle = "Tambourin"
   mutopiacomposer = "RameauJP"
   mutopiainstrument = "Harpsichord, Piano"
   date = "1724"

@@ -5,7 +5,6 @@
   title = "T'amo mia vita"
   subtitle = "A duoi Canti o Tenori"
   composer = "Filippo Vitali (ca. 1599-1653)"
-  mutopiatitle = "T'amo mia vita"
   mutopiacomposer = "VitaliF"
   mutopiainstrument = "Voice (SS), Basso Continuo"
   source = "Concerto di Filippo Vitali madrigali et altri generi di canti a 1. 2. 3. 4. 5. & 6. voci, Libro primo, Venezia: Bartolomeo Magni, 1629"

@@ -13,7 +13,6 @@
 {
   title = "Miniature No.2"
   composer = "Andrew Sidwell"
-  mutopiatitle = "Miniature No.2"
   mutopiacomposer = "SidwellA"
   mutopiainstrument = "Piano"
   date = "2007/Jan/18"

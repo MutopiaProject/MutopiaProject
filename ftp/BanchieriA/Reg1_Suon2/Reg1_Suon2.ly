@@ -7,7 +7,6 @@
   composer = "Adriano Banchieri"
   mutopiatitle = "SUONATA SECONDA, FVGA TRIPLICATA From Primo Registro of the Organo Suonarino"
   mutopiacomposer = "BanchieriA"
-  mutopiainstrument = "Organ"
   date = "1605"
   source = "Ricciardo Amadino, Venezia, 1605"
   style = "Baroque"

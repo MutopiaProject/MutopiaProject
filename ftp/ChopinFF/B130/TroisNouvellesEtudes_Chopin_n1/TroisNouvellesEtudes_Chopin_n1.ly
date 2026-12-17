@@ -2,7 +2,6 @@
 
 \header {
   title = "Trois Nouvelles Etudes, No. 1 F Minor"
-  mutopiatitle = "Trois Nouvelles Etudes, No. 1 F Minor"
   subtitle = "Etudes de Perfection de la Méthode des Méthodes de Moscheles et Fétis"
   source = "IMSLP00329, pages #128-129 - Bote & Bock, 1880"
   composer = "Frédéric Chopin (1810-1849)"

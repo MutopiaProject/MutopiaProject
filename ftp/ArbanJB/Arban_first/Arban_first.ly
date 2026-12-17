@@ -7,9 +7,7 @@
   enteredby = "Michael Firbank"
   instrument = "Trumpet"
 
-  mutopiatitle = "Method for the Cornet. First Studies"
   mutopiacomposer = "ArbanJB"
-  mutopiainstrument = "Trumpet"
   source = "Fischer, 1893"
   style = "Technique"
   license = "CC0-1.0"

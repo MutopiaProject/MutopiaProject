@@ -86,10 +86,8 @@ LSoldatenbrautC = \lyricmode {
   arranger = "Arrangement by Arnold Mendelssohn (1855–1933)"
   poet = "Eduard Mörike (1804–1875), 1837"
 
-  mutopiatitle = "Die Soldatenbraut"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "E. Mörike (1804–1875)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1842"
   source = "Leipzig : C. F. Peters, 1915"

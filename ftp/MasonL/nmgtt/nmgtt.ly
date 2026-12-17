@@ -2,7 +2,6 @@
 
 \header {
   title = "Nearer My God to Thee"
-  mutopiatitle = "Nearer My God to Thee"
   composer = "Lowell Mason (1792-1872)"
   mutopiacomposer = "MasonL"
   mutopiainstrument = "Voice (SATB)"

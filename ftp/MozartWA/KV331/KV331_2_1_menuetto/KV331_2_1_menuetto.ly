@@ -3,7 +3,6 @@
 \header {
   title = "Sonate Opus KV 331 - Menuetto"
   composer = "Wolfgang Amadeus Mozart"
-  mutopiatitle = "Sonate Opus KV 331 - Menuetto"
   mutopiacomposer = "MozartWA"
   mutopiapoet = "Wolfgang Amadeus Mozart"
   mutopiainstrument = "Piano"

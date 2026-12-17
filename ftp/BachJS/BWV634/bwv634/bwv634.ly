@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Liebster Jesu, wir sind hier"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 634"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Autograph"

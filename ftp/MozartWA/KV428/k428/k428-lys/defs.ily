@@ -6,7 +6,6 @@
   composer = "W. A. Mozart (1756-1791)"
   opus = "KV. 428"
 
-  mutopiatitle = "String Quartet KV. 428 (nr. 16)"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 428"
   mutopiainstrument = "String Quartet: Two Violins, Viola, 'Cello"

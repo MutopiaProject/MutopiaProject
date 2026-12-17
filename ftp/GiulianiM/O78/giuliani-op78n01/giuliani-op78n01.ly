@@ -9,7 +9,6 @@
   date = "ca.1817"
   mutopiacomposer = "GiulianiM"
   mutopiainstrument = "Guitar"
-  mutopiatitle = "Divertissements, No. 1"
   license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"

@@ -32,9 +32,7 @@ stringNumberSpanner =
   piece = \markup { \circle 6 = D } % drop D tuning
 
   % mutopia headers
-  mutopiatitle = "Saltarello"
   mutopiacomposer = "GalileiV"
-  mutopiainstrument = "Guitar"
   mutopiasource = "Unknown"
 
   style = "Renaissance"

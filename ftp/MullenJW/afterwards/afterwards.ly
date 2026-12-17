@@ -15,9 +15,7 @@
   poet = "Mary Mark Lemon"
 
   %mutopia-specific headers:
-  mutopiatitle = "Afterwards"
   mutopiacomposer = "MullenJW"
-  mutopiapoet = "Mary Mark Lemon"
   mutopiaopus = ""
   mutopiainstrument = "Voice and Piano"
   date = "1885"

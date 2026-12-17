@@ -9,7 +9,6 @@
   composer = "Johann Jakob Froberger (1616 -- 1667)"
   % Mutopia Stuff
   date = "1656"
-  mutopiatitle = "Suite VII in E minor"
   mutopiacomposer = "FrobergerJJ"
   mutopiainstrument = "Harpsichord"
   source = "Schott"

@@ -1,6 +1,5 @@
 \header {
-  mutopiatitle = "3. Mr. Powlwheel's Division on a Ground"
-  title = \mutopiatitle
+  title = "3. Mr. Powlwheel's Division on a Ground"
   mutopiacomposer = "Powlwheel"
   composer = "Mr. Powlwheel"
   mutopiainstrument = "Violin"

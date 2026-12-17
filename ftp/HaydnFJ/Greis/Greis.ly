@@ -344,10 +344,8 @@ LGreisBass = \lyricmode {
   arranger = ""
   poet = "Johann Wilhelm Ludwig Gleim (1719–1803), 1756"
 
-  mutopiatitle = "Der Greis"
   mutopiacomposer = "HaydnFJ"
   mutopiapoet = "J. W. L. Gleim (1719–1803)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1803"
   source = "Leipzig : C. F. Peters, 1915"

@@ -20,8 +20,6 @@
 
   mutopiacomposer = "MozartWA"
   mutopiatitle = "Ah Vous Dirai-Je Maman"
-  mutopiadate = "1785"
-  mutopiasource = "Paris: Porro, n.d. Plate 79."
   mutopiainstrument = "2 Guitars"
 
   comptitle = \markup { \concat { "Mozart: " \title } }

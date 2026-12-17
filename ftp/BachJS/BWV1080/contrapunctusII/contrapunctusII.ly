@@ -18,7 +18,6 @@
 
   mutopiatitle = "Die Kunst der Fuge, Contrapunctus II"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1080"
   mutopiainstrument = "String Ensemble"
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"

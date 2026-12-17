@@ -8,7 +8,6 @@
   composer = "L. Sardain"
   opus = ""
   tagline = "Public Domain"
-  mutopiatitle = "Complainte"
   mutopiacomposer = "SardainL"
   mutopiainstrument = "Clarinet, Piano"
   date = "1999"

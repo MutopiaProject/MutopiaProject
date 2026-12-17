@@ -8,7 +8,6 @@
 
 \header {
   title = "Ein feste Burg ist unser Gott"
-  mutopiatitle = "Ein feste Burg ist unser Gott"
   composer = "Johann Pachelbel"
   mutopiacomposer = "PachelbelJ"
   source = "Breitkopf und Härtel, 1903"

@@ -1,9 +1,7 @@
 \version "2.6.4"
 
 \header {
-  mutopiatitle = "Jesu, meine Freude"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 610"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

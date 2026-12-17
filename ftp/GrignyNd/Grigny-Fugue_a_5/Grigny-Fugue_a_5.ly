@@ -15,7 +15,6 @@
   mutopiacomposer = "GrignyNd"
   mutopiainstrument = "Organ"
   style = "Baroque"
-  mutopiastyle = "Baroque"
   maintainer = "Gérard Gréco"
 
   license = "CC0-1.0"

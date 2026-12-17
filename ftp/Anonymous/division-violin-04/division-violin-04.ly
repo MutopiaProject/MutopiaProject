@@ -1,7 +1,6 @@
 
 \header {
-  mutopiatitle = "4. Old Simon the King"
-  title = \mutopiatitle
+  title = "4. Old Simon the King"
   mutopiacomposer = "Anonymous"
   composer = "Anonymous"
   mutopiainstrument = "Violin"

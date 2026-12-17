@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Jesus Christus, unser Heiland"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 665"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8661"

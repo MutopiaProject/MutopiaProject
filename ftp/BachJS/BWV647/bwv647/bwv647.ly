@@ -1,9 +1,7 @@
 ﻿\version "2.8.1"
 
 \header {
-  mutopiatitle = "Wer nur den lieben Gott lässt walten"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 647"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

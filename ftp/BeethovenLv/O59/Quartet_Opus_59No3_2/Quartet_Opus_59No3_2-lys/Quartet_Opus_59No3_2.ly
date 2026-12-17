@@ -10,7 +10,6 @@
   title = "String Quartet Opus 59 No. 3 - Part II"
   subtitle = "dedicated to Prince Rassoumovsky"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "String Quartet Opus 59 No. 3 - Part II"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "String Quartet"
   mutopiaopus = "Op. 59"

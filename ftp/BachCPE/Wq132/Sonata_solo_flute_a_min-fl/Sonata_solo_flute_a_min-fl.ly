@@ -9,7 +9,6 @@
   mutopiatitle = "Sonata in a minor for solo flute"
   mutopiacomposer = "BachCPE"
   mutopiaopus = "Wq 132"
-  mutopiainstrument = "Flute"
   date = "18th C."
   source = "Manuscript from Gieddes Samling (I,26 mu 6210.2926)"
   style = "Classical"

@@ -127,10 +127,8 @@ LAbendliedC = \lyricmode {
   arranger = ""
   poet = "Hans Christian Andersen (1805–1875)"
 
-  mutopiatitle = "Abendlied"
   mutopiacomposer = "VolkmannR"
   mutopiapoet = "H. C. Andersen (1805–1875)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1857"
   source = "Leipzig : C. F. Peters, 1915"

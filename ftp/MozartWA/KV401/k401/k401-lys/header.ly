@@ -5,7 +5,6 @@
   subtitle = "(Completed by Abbé Maximilian Stadler, 1748-1833)"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Fugue in G Minor KV 401/375e"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 401/375e"
   mutopiainstrument = "Piano"

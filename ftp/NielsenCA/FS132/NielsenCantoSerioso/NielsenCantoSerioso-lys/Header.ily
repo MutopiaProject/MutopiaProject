@@ -8,7 +8,6 @@
 
   mutopiatitle = "Canto Serioso"
   mutopiacomposer = "NielsenCA"
-  mutopiaopus = "FS 132"
   mutopiainstrument = "Horn and Piano"
   date = "1913"
   %The souce is the original edition

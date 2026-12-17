@@ -10,7 +10,6 @@
   license = "CC0-1.0"
   style = "Hymn"
   mutopiacomposer = "DoaneWH"
-  mutopiapoet = "F. Crosby (1820-1915)"
   mutopiainstrument = "Voice (SATB)"
   mutopiasource = "Unknown"
   maintainer = "Peter Chubb"

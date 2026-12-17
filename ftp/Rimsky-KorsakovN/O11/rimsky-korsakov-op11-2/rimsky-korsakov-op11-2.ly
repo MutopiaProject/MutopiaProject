@@ -10,7 +10,6 @@
   style = "Romantic"
   maintainer = "Thomas Amthor"
   maintainerEmail = "thomas.amthor@gmail.com"
-  mutopiatitle = "Novellette"
   mutopiaopus = "Op. 11, Nr. 2"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Piano"

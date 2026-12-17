@@ -10,7 +10,6 @@
 
 
 
-  mutopiatitle = "Sing Ivy"
   mutopiacomposer = "Traditional"
   mutopiaarranger = "trad. arr. Gustav von Holst"
   mutopiainstrument = "Voice and Piano"

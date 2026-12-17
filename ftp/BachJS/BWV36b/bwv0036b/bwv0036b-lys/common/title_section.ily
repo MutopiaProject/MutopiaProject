@@ -4,8 +4,8 @@
       \column {
         \fontsize #3
         \override #'(font-name . "Linux Libertine O Bold")
-        \line { \fromproperty #'header:mutopiatitle }
-        \line { \fromproperty #'header:mutopiaopus }
+        \line { "Die Freude Reget Sich" }
+        \line { "BWV 36b" }
         \line { \fontsize #-1 \medium \fromproperty #'header:scoretype }
       }
       \column {

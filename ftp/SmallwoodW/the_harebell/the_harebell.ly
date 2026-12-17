@@ -8,7 +8,6 @@
   piece = "            Allegretto"
 
   mutopiainstrument = "Piano"
-  mutopiatitle =      "The Harebell"
   mutopiacomposer =   "SmallwoodW"
   mutopiasource =     "Century Music Publishing Co. c.1916"
   mutopialicense =    "Public Domain"

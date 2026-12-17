@@ -1,6 +1,5 @@
 \version "2.18"
 \header {
-  mutopiatitle = "Doumka"
   mutopiacomposer = "TchaikovskyPI"
   mutopiainstrument = "Piano"
   date = "1886"

@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Nun freut euch, lieben Christen g'mein"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 734"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

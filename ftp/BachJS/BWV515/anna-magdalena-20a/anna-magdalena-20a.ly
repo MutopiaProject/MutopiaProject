@@ -10,9 +10,7 @@
   source =	"Bach-Gesellschaft"
 
   mutopiainstrument = "Harpsichord, Piano, Clavichord"
-  mutopiatitle =      "Aria"
   mutopiacomposer =   "BachJS"
-  mutopiaopus =       "BWV 515"
   maintainerEmail =   "AGarvin@tribalddb.com"
 
   footer = "Mutopia-2013/01/22-78"

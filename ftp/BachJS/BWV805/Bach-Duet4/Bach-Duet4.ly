@@ -5,7 +5,6 @@
   title = "Duetto IV"
   subtitle = "BWV 805"
   composer = "J.S. Bach"
-  mutopiatitle = "Duetto IV"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord"
   mutopiaopus = "BWV 805"

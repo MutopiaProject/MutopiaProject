@@ -8,7 +8,6 @@
   poet = "Victor HUGO"
   opus = "Op. 12"
 
-  mutopiatitle = "Les Djinns"
   mutopiacomposer = "FaureG"
   mutopiapoet = "V. Hugo (1802-1885)"
   mutopiaopus = "O 12"

@@ -4,7 +4,6 @@
   opus = "(Torinesi manuscript, BI uncatalogued)"
   composer = "Allessandro Rolla (1757 - 1841)"
 
-  mutopiatitle = "Sei Duetti a Due Viole"
   mutopiacomposer = "RollaA"
   mutopiainstrument = "Viola"
   source = " 'Torinesi' Manuscripts downloaded from http://imslp.org/"

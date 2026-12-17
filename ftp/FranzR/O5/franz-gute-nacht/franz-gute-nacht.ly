@@ -15,7 +15,6 @@
   license = "CC0-1.0"
 
   %mutopia-specific headers:
-  mutopiatitle = "Gute Nacht!"
   mutopiacomposer = "FranzR"
   mutopiapoet = "Joseph von Eichendorff (1788-1857)"
   mutopiaopus = "O 5"

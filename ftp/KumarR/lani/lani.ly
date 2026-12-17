@@ -4,7 +4,6 @@
   title = "Lani"
   composer = "Ramana Kumar"
   piece = \markup {with considered and plentiful rubato}%; ~1.5s/bar}
-  mutopiatitle = "Lani"
   mutopiacomposer = "KumarR"
   mutopiainstrument = "Piano"
   date = "2005"

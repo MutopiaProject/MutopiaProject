@@ -8,10 +8,8 @@
   composer="Gabriel Fauré"
   opus="Op. 39, №4"
 
-  mutopiatitle="Les roses d’Ispahan"
   mutopiacomposer="FaureG"
   mutopiapoet="Leconte de Lisle (1818–1894)"
-  mutopiaopus="Op. 39, №4"
   mutopiainstrument="Voice and Piano"
   date="1884"
   source="J. Hamelle, 1885 (IMSLP)"

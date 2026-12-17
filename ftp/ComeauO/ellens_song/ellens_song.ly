@@ -4,7 +4,6 @@
   title = "Ellen's Song"
   subtitle = "(Look In My Eyes And You Will See)"
   composer = "Otis Comeau"
-  mutopiatitle = "Ellen's Song"
   mutopiacomposer = "ComeauO"
   mutopiainstrument = "Piano"
   date = "1950s"

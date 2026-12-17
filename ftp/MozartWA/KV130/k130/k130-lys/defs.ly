@@ -3,7 +3,6 @@
   title = "Symphony nr. 18 in F major K. 130"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Symphony nr. 18 in F major K. 130"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 130"
   mutopiainstrument = "Orchestra: Flutes, Horns, Violins, Viola, Cello and Bass"

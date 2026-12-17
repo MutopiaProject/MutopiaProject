@@ -1,7 +1,6 @@
 
 \header {
-  mutopiatitle = "27. Greensleeves  to a Ground with Division"
-  title = \mutopiatitle
+  title = "27. Greensleeves  to a Ground with Division"
   subtitle = "The Second Part of the Division-Violin"
   mutopiacomposer = "Anonymous"
   composer = "Anonymous"

@@ -1,6 +1,5 @@
 \version "2.12.2"
 \header {
-  mutopiatitle = "Abendruhe"
   mutopiaopus = "KV ANH C 9.10"
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Voice (SATB)"

@@ -51,7 +51,6 @@
   license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Prélude 4: Les sons et les parfums tournent dans l'air du soir"
-  mutopiaopus = "CD 125; L.117"
   mutopiacomposer = "DebussyC"
   mutopiainstrument = "Piano"
 

@@ -21,9 +21,6 @@
   license = "CC-BY-SA-4.0"
 
   mutopiacomposer = "BurnsD"
-  mutopiatitle = "Two"
-  mutopiadate = "1990"
-  mutopiasource = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2017/11/05-2205"

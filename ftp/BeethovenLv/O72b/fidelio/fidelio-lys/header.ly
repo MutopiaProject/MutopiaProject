@@ -9,7 +9,6 @@
 
   mutopiatitle 		= "Fidelio Overture"
   mutopiacomposer 	= "BeethovenLv"
-  mutopiaopus 		= "Op. 72b"
   mutopiainstrument 	= "Orchestra: Flutes, Oboes, Clarinets, Bassoons, Horns, Trumpets, Tenor Trombone, Bass Trombone, Timpani, Violins, Viola, 'Cello, Bass"
   date 				= "1814/May/26"
   source 				= "Eulenburg, 1919"

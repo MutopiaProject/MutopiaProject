@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Christum wir sollen loben schon"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 611"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Autograph"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Erschienen ist der herrliche Tag"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 629"
   mutopiainstrument = "Organ"
   date = ""
   source = "Autograph"

@@ -14,7 +14,6 @@
   }
   mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
   mutopiacomposer = "MagnenatS"
-  mutopiapoet = "John Keats"
   mutopiainstrument = "Voice (SATB)"
   date = "2007"
   source = "own work"

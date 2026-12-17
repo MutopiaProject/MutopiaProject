@@ -8,7 +8,6 @@
   % mutopia headers.
   mutopiatitle = "Prelude to Suite in C Major"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 997"
   mutopiainstrument = "Guitar"
   style = "Baroque"
   license   = "CC0-1.0"

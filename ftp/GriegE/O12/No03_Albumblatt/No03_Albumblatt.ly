@@ -16,7 +16,6 @@
   license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Albumblatt in E minor"
-  mutopiaopus = "Op 12, No 7"
   mutopiacomposer = "GriegE"
   mutopiainstrument = "Piano"
 

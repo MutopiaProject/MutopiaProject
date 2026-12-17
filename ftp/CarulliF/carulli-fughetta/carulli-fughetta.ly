@@ -4,7 +4,6 @@
   piece             = "Allegro"
   composer          = "Ferdinando Carulli (1770-1841)"
 
-  mutopiatitle      = "Fughetta"
   mutopiacomposer   = "CarulliF"
   mutopiainstrument = "Guitar Duet"
   date              = "19th C."

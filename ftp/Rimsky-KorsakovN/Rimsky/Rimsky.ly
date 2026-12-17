@@ -190,7 +190,6 @@
   title = "Fugue sur le nom de Bach"
   subtitle =  "Extraite de Fugues op.17"
   composer = "N. RIMSKY-KORSAKOV (1844-1908)"
-  mutopiatitle = "Fugue sur le nom de Bach"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Piano"
   style = "Romantic"

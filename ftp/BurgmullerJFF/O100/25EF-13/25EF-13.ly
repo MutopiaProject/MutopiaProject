@@ -9,7 +9,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Allegro moderato"
   license           = "CC0-1.0"
-  mutopiatitle      = "Consolation"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

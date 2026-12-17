@@ -34,7 +34,6 @@
 
 
   mutopiatitle = "Clementi's Art of Playing on the Piano Forte"
-  mutopiaopus = "Op. 42"
   mutopiacomposer = "ClementiM"
   mutopiainstrument = "Piano, Pianoforte, Harpsichord, Clavichord"
   style = "Classical"

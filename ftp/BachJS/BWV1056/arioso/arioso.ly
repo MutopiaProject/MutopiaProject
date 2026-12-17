@@ -176,7 +176,6 @@ pianolefthand = \relative c {
     title = "Arioso"
     composer = \markup{ \caps {Johann Sebastian Bach}}
     arranger = "Arr. Sam Franko"
-    mutopiatitle = "Arioso"
     mutopiacomposer = "BachJS"
     mutopiainstrument = "Cello, Piano"
     source = "Schirmer, 1915"
@@ -184,7 +183,6 @@ pianolefthand = \relative c {
 
     mutopiaopus = "BWV 1056"
     style = "Baroque"
-    mutopiastyle = "Baroque"
 
     license = "CC-BY-4.0"
     footer = "Mutopia-2017/11/24-1902"

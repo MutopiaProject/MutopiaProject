@@ -8,7 +8,6 @@
   piece = "            Andante"
 
   mutopiainstrument = "Harpsichord, Piano"
-  mutopiatitle =      "In May"
   mutopiacomposer =   "BehrF"
   mutopiasource =     "Thiebes-Stierlin Music Co. c.1903"
   mutopialicense =    "Public Domain"

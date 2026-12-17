@@ -5,7 +5,6 @@
   composer = "Ramana Kumar"
   piece = \markup{\large "Vivo " \note #"2" #1 \large "=69 molto rubato"}
   dedication = "for Freya Franzen"
-  mutopiatitle = "Lace"
   mutopiacomposer = "KumarR"
   mutopiainstrument = "Piano"
   date = "2003"

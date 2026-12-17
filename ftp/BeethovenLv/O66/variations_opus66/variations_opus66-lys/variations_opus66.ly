@@ -8,7 +8,6 @@
   title = "Variations - Opus 66"
   subtitle = "for piano and violoncello"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Variations - Opus 66"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Cello and Piano"
   mutopiaopus = "Op. 66"

@@ -89,7 +89,6 @@ LRule = \lyricmode {
   poet = "James Thomson (1700-1748)"
   texttranslator = ""
 
-  mutopiatitle = "Rule Britannia"
   mutopiacomposer = "NeithardtA"
   mutopiapoet = "J. Thomson (1700-1748)"
   mutopiaopus = "O 141, 4"

@@ -10,8 +10,6 @@
   %source="http://www.oberndorf.co.at/museum/StilleNacht/images/altenoten.jpg"
   source = "http://www.mutopiaproject.org/ftp/GruberFX/altenoten.jpg"
 
-  mutopiatitle = "Stille Nacht"
-
   mutopiacomposer = "GruberFX"
   mutopiapoet = "J. Mohr (1792-1848)"
   mutopiainstrument = "Voice (SA) and Guitar"

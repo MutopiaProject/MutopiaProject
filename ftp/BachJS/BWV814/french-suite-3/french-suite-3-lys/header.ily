@@ -12,7 +12,6 @@
 
   mutopiatitle       = "French Suite no. 3 in B minor"
   mutopiacomposer    = "BachJS"
-  mutopiaopus        = "BWV 814"
   mutopiainstrument  = "Harpsichord, Piano"
   mutopiamaintainer = "Knute Snortum and Joel Mayes"
   moreInfo = "This is a collection transcribed by multiple contributors.  Refer to each section for the appropriate cc-by-sa attribution."

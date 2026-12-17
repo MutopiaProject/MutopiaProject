@@ -12,7 +12,6 @@
 
   mutopiatitle = "Die Kunst der Fuge, Contrapunctus XII - Canon alla Ottava"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1080"
   mutopiainstrument = "Harpsichord, Piano"
   date = "?-1750"
   source = "Breitkopf & Härtel, 1885"

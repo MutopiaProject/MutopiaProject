@@ -117,7 +117,6 @@ LUE = \lyricmode {
   arranger = "Bearbeitung von Friedrich Silcher (1789–1860), 1825"
   poet = "Joseph Freiherr von Eichendorff (1788–1857), 1810"
 
-  mutopiatitle = "Untreue"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "J. von Eichendorff (1788–1857)"
   mutopiainstrument = "Choir (TTTB)"

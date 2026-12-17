@@ -7,7 +7,6 @@
   license = "CC-BY-SA-4.0"
   instrument = \instrument
 
-  mutopiatitle = "B Minor Mass - Aria"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 232"
   mutopiainstrument = "Ensemble: Horn, 2 Bassoons, Bass, Continuo"

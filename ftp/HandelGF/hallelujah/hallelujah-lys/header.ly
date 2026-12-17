@@ -6,7 +6,6 @@
   composer = "Handel"
   piece = "Allegro"
   opus = "HWV 56"
-  mutopiatitle = "Hallelujah Chorus from Messiah"
   mutopiacomposer = "HandelGF"
   mutopiainstrument = "Voice (SATB), Orchestra: Strings (Violins, Viola, Cello, Bass), Oboes, Bassoons, Trumpet, Timpani"
   date = "1741/Sep/06"

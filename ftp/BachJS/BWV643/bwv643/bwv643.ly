@@ -1,9 +1,7 @@
 \version "2.6.4"
 
 \header {
-  mutopiatitle = "Alle Menschen müssen sterben"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 643"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

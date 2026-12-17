@@ -1,6 +1,5 @@
 \version "2.18.2"
 \header {
-  mutopiatitle = "Toccata"
   mutopiaopus = "BuxWV 155"
   mutopiacomposer = "BuxtehudeD"
   mutopiainstrument = "Organ"

@@ -11,7 +11,6 @@
   title = "Marche aux Flambeaux"
   subtitle = "Arranged for Harmonium and Pianoforte"
   composer = "Rev. Frederick Scotson Clark"
-  mutopiatitle = "Marche aux Flambeaux"
   mutopiacomposer = "ClarkFS"
   mutopiainstrument = "Harmonium"
   date = "1869?"

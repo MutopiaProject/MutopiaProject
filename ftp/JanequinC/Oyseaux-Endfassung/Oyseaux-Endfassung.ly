@@ -10,7 +10,6 @@
   editor = "M. Henry Expert"
   publisher = "Alphonse Leduc, Paris"
   year = "1898"
-  mutopiatitle = "Le Chant des Oyseaux"
   mutopiacomposer = "JanequinC"
   mutopiainstrument = "Voice, (SATB)"
   source = "Leduc 1898"

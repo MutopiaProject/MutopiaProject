@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Wenn wir in höchsten Nöten sein"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 641"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

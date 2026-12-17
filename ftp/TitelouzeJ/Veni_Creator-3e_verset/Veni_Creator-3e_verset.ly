@@ -35,7 +35,6 @@
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"
   style = "Baroque"
-  mutopiastyle = "Baroque"
 
   license = "CC-BY-SA-4.0"
   footer = "Mutopia-2017/11/24-549"

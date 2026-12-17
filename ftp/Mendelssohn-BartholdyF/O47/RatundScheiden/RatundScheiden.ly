@@ -178,7 +178,6 @@ LGottesRatX = \lyricmode {
   arranger = "Bearbeitung von Arnold Mendelssohn (1855–1933)"
   poet = "Ernst Freiherr von Feuchtersleben (1806–1849), vor 1826"
 
-  mutopiatitle = "Gottes Rat und Scheiden"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiapoet = "E. v. Feuchtersleben (1806–1849)"
   mutopiaopus = "Op. 47"

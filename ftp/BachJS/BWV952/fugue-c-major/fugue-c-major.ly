@@ -3,7 +3,6 @@
 \header {
   title = "Fugue in C major"
   composer = "J.S. Bach"
-  mutopiatitle = "Fugue in C major"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord, Piano, Clavichord"
   mutopiaopus = "BWV 952"

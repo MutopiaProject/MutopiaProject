@@ -5,7 +5,6 @@
   opus =        "Op. 60, No. 3"
   composer =    "Matteo Carcassi"
 
-  mutopiatitle = "Etude 3"
   mutopiacomposer = "CarcassiM"
   mutopiaopus = "O 60"
   mutopiainstrument = "Guitar"

@@ -9,7 +9,6 @@
   arranger      =       " "
   texttranslator       =       ""
 
-  mutopiatitle = "Etüde a-moll"
   mutopiacomposer = "ChopinFF"
   mutopiaopus = "Op. 10, No. 2"
   mutopiainstrument = "Piano"

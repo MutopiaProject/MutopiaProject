@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Wir glauben all an einen Gott"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 680"
   mutopiainstrument = "Organ"
   date = "1739"
   source = "Edition Peters 8662"

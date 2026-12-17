@@ -15,7 +15,6 @@
   maintainerEmail = "fuz@fuz.su"
   moreInfo = "Piano arrangement by Konstantin Chernov"
   style = "Romantic"
-  mutopiastyle = "Romantic"
 
   license = "CC-BY-4.0"
   footer = "Mutopia-2017/11/24-1892"

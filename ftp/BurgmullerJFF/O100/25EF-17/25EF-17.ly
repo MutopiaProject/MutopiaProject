@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Allegro moderato"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Babillarde"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

@@ -4,7 +4,6 @@
   subtitle = "for Flute and Orchestra"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Andante in C Major K. 315"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 315"
   mutopiainstrument = "Flute and Orchestra: Violins, Viola, Cello, Horns, Oboes and Bass"

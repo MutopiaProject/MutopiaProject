@@ -3,9 +3,7 @@
   title             = "Prelude"
   opus              = "BWV 924a"
 
-  mutopiatitle      = "Prelude"
   mutopiacomposer   = "BachJS"
-  mutopiaopus       = "BWV 924a"
   mutopiainstrument = "Harpsichord, Piano"
   source            = "Bach-Gesellschaft"
   style             = "Baroque"

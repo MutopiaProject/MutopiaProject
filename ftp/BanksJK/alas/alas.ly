@@ -7,9 +7,7 @@
   composer = "James Banks"
   poet = "Isaac Watts"
 
-  mutopiatitle = "Alas! and Did My Savior Bleed?"
   mutopiacomposer = "BanksJK"
-  mutopiapoet = "Isaac Watts"
   mutopiaopus = ""
   mutopiainstrument = "Voice (SATB)"
   source = "Original Composition"

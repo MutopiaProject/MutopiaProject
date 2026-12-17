@@ -18,7 +18,6 @@
   mutopiaopus = " "
   mutopiapoet = "S. Woodworth"
   mutopiadate = "1826"
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
 
   footer = "Mutopia-2017/11/24-436"

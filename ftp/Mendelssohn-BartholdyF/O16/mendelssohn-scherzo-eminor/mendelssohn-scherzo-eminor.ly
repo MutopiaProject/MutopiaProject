@@ -13,7 +13,6 @@
   %  lastupdated = "2009/04/29"
 
   mutopiainstrument = "Piano"
-  mutopiatitle =      "Scherzo in E minor"
   mutopiacomposer =   "Mendelssohn-BartholdyF"
   mutopiaopus =       "Op. 16, No. 2"
 

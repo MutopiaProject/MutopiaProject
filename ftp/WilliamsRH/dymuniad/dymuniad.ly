@@ -77,7 +77,6 @@ verseD = \lyricmode {
   lastupdated = "2007-09-07"
   mutopiatitle = "Dymuniad"
   mutopiacomposer = "WilliamsRH"
-  mutopiainstrument = "Quartet and Piano"
   date = "1835"
   source = "‘Y Drysorfa,’ Ionawr, 1835, o dan yr enw ‘Deisyfiad.’"
   style = "Hymn"

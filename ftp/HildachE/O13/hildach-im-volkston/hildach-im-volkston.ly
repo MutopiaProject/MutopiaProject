@@ -18,7 +18,6 @@
   poet = "Anna Hildach (1852–1935)"
 
   %mutopia-specific headers:
-  mutopiatitle = "Im Volkston"
   mutopiacomposer = "HildachE"
   mutopiapoet = "Anna Hildach (1852-1935)"
   mutopiaopus = "O 13"

@@ -10,7 +10,6 @@
   date = "1846"
   mutopiacomposer = "AguadoD"
   mutopiainstrument = "Guitar"
-  mutopiatitle = "Les Favorites"
   license = "CC-BY-SA-4.0"
   maintainer = "Glen Larsen"
   maintainerEmail = "glenl.glx at gmail.com"

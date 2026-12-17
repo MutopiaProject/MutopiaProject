@@ -10,7 +10,6 @@
   title = "Fuge - Opus 137"
   subtitle = "fur 2 Violinen, 2 Bratschen und Violoncell"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Fuge - Opus 137"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "String Quintet: Violins, Violas, 'Cello"
   mutopiaopus = "Op. 137"

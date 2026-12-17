@@ -100,7 +100,6 @@ LHome = \lyricmode {
   poet = "John Howard Payne (1791-1852)"
   texttranslator = "Johann Christoph Grünbaum (1785-1870)"
 
-  mutopiatitle = "Heimat, süßer Ort"
   mutopiacomposer = "NeithardtA"
   mutopiapoet = "J. H. Payne (1791-1852)"
   mutopiaopus = "O 141, 1"

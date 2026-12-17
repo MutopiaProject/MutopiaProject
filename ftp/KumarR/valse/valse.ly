@@ -7,7 +7,6 @@
   date = "2002"
   piece = "Allegretto"
   dedication = "pour Stephanie Walls"
-  mutopiatitle = "Valse"
   mutopiacomposer = "KumarR"
   mutopiainstrument = "Piano"
   source = "Original composition"

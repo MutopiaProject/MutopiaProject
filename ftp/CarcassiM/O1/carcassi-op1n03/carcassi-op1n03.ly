@@ -9,7 +9,6 @@
   source = "Mayence, B. Schött's Sohne. Plate 2702"
   date = "c.1827"
   mutopiacomposer = "CarcassiM"
-  mutopiaopus = "Op. 1 No. 3"
   mutopiainstrument = "Guitar"
   mutopiatitle = "Trois Sonatines, No. 3"
   license = "CC-BY-SA-4.0"

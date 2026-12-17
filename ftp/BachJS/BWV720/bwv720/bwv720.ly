@@ -1,9 +1,7 @@
 \version "2.8.0"
 
 \header {
-  mutopiatitle = "Ein' feste Burg ist unser Gott"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 720"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

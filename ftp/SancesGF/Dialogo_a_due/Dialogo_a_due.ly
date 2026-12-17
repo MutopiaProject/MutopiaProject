@@ -4,7 +4,6 @@
 \header {
   title = "Dialogo a due. Pastor e Ninfa"
   composer = "G. F. Sances (1600-1679)"
-  mutopiatitle = "Dialogo a due. Pastor e Ninfa"
   mutopiacomposer = "SancesGF"
   mutopiainstrument = "Voice (Soprano, Tenor) and Basso Continuo"
   date = "1649"

@@ -1,9 +1,7 @@
 \version "2.8.0"
 
 \header {
-  mutopiatitle = "Kommst du nun, Jesu, vom Himmel herunter"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 650"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

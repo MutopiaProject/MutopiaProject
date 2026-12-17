@@ -11,7 +11,6 @@
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
   piece = "Andante."
 
-  mutopiatitle = "Als Luise die Briefe ihres ungetreuen Liebhabers verbrannte"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 520"
   mutopiainstrument = "Voice and Piano"

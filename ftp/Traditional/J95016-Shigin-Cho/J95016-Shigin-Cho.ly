@@ -18,7 +18,6 @@ tsfooter = \markup {
 }
 
 \header {
-  mutopiatitle = "Shigin-Cho, Nanagon Zeku"
   mutopiacomposer = "Traditional"
   %mutopiapoet = ""
   %mutopiaopus = ""

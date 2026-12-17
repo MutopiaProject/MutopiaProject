@@ -9,7 +9,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Allegro non troppo"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Petite Réunion"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

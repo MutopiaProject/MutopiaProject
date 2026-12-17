@@ -7,7 +7,6 @@
   subtitle = "(Completed by Simon Sechter, 1788-1867)"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Fugue in E-flat Major KV 153/375f"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 153/375f"
   mutopiainstrument = "Piano"

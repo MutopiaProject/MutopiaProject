@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Nun komm, der Heiden Heiland"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 661"
   mutopiainstrument = "Organ"
   date = ""
   source = "Edition Peters 8662"

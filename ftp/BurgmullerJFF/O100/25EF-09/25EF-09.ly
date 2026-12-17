@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Allegro vivace"
   license           = "CC0-1.0"
-  mutopiatitle      = "La Chasse"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

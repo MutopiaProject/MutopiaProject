@@ -327,7 +327,6 @@ bouree =  {
     mutopiatitle = "Partita in a minor (Saxophone transposition)"
     mutopiacomposer = "BachJS"
     mutopiaopus = "BWV 1013"
-    mutopiainstrument = "Eb Alto Saxophone"
     mutopiadate = "1722-1723"
     style = "Baroque"
     maintainer = "Jacob Shapiro"

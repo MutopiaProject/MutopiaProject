@@ -15,7 +15,6 @@
   subtitle = "for Standard Bass Accordion"
   composer = "Traditional"
 
-  mutopiatitle = "Greensleeves"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Accordion"
 

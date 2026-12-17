@@ -7,9 +7,7 @@
 
 
 \header {
-  mutopiatitle = "Nun komm' der Heiden Heiland"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 599"
   mutopiainstrument = "Organ"
   date = ""
   %source = "fichier Mutopia de Urs Metzger"

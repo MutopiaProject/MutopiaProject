@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Wir Christenleut"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 612"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph and Edition Peters 8660"

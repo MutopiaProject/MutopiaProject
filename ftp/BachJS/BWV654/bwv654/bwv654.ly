@@ -1,9 +1,7 @@
 ﻿\version "2.8.1"
 
 \header {
-  mutopiatitle = "Schmücke dich, o liebe Seele"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 654"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

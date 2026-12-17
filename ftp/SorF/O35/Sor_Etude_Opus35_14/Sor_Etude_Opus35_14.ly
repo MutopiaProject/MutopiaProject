@@ -8,7 +8,6 @@
 
   mutopiatitle =	"No. 14: Etude"
   mutopiacomposer =	"SorF"
-  mutopiaopus =	"Opus 35, No. 14"
   mutopiainstrument =	"Guitar"
   style =		"Classical"
   source =	"Unknown"

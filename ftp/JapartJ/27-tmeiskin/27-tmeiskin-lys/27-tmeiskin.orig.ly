@@ -7,7 +7,7 @@
 
 \header {
   mutopiatitle = "Tmeiskin"
-  title = \mutopiatitle
+  title = "Tmeiskin"
   subtitle = "(original notation)"
   composer = "Jean Japart (fl. 1474-1507)"
   mutopiacomposer = "JapartJ"

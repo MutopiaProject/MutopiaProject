@@ -9,7 +9,6 @@
   title = "Piano Trio Opus 11 (3rd Movement)"
   subtitle = "for Pianoforte, Clarinet or Violin and Violoncello"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Piano Trio Opus 11 (3rd Movement)"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Clarinet, 'Cello and Piano"
   mutopiaopus = "Op. 11"

@@ -94,10 +94,8 @@ LLHBD = \lyricmode {
   arranger = "Bearbeitung von Gustav Schreck (1849–1918)"
   poet = "Martin Luther (1483–1546), 1535"
 
-  mutopiatitle = "Vom Himmel hoch, da komm ich her"
   mutopiacomposer = "SchreckG"
   mutopiapoet = "M. Luther (1483–1546)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig (Peters), 1915"

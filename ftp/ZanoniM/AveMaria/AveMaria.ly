@@ -26,7 +26,6 @@
 cell 0039 3355373019
 zanoni.michele@tiscali.it"
 
-  mutopiatitle      = "Ave Maria"
   mutopiacomposer   = "ZanoniM"
   mutopiainstrument = "Vocal"
   date              = "Anzio (Rome)  2004"

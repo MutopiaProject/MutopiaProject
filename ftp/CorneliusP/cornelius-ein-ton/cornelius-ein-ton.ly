@@ -16,7 +16,6 @@
   composer = "Peter Cornelius (1824–1874)"
 
   %mutopia-specific headers:
-  mutopiatitle = "Ein Ton"
   mutopiacomposer = "CorneliusP"
   mutopiapoet = "P. Cornelius (1824-1874)"
   mutopiaopus = ""

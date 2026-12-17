@@ -20,7 +20,6 @@
   composer = "Felix Mendelssohn Bartholdy"
   opus = "op. 121"
 
-  mutopiatitle = "Vespergesang"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiainstrument = "Voice (TBB)"
   date = "1833"

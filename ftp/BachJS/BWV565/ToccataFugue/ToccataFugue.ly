@@ -5,7 +5,6 @@
   title = "Toccata and Fugue in D Minor"
   subtitle = "BWV 565"
   composer = "J. S. Bach"
-  mutopiatitle = "Toccata and Fugue in D Minor"
   mutopiaopus = "BWV 565"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

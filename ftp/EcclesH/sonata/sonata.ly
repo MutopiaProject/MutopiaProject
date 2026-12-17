@@ -13,7 +13,6 @@
   composer = "Henri Eccles (1670-1742)"
   mutopiatitle = "Sonata in G minor"
   mutopiacomposer = "EcclesH"
-  mutopiainstrument = "Violin"
   source = "ed. J. Salmon, 1914"
   style = "Baroque"
   license = "CC0-1.0"

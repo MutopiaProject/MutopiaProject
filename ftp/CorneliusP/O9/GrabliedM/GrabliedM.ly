@@ -150,7 +150,6 @@ LGrabliedB = \lyricmode {
   arranger = "nach Franz Schuberts Lied \"Der Tod und das Mädchen\""
   poet = "Peter Cornelius (1824–1874), 1869"
 
-  mutopiatitle = "Grablied"
   mutopiacomposer = "CorneliusP"
   mutopiapoet = "CorneliusP"
   mutopiaopus = "Op. 9, No. 4"

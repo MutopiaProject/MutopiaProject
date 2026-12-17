@@ -19,7 +19,6 @@
   mutopiacomposer = "GloverCW"
   mutopiaopus = " "
   mutopiadate = "c. 1851"
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
 
   footer = "Mutopia-2017/11/24-437"

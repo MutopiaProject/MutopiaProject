@@ -4,7 +4,6 @@
   title = "Menuett Op. WoO 82"
   subtitle = "fur das Pianoforte"
   composer = "Ludwig Van Beethoven"
-  mutopiatitle = "Menuett Op. WoO 82"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Piano"
   mutopiaopus = "WoO 82"

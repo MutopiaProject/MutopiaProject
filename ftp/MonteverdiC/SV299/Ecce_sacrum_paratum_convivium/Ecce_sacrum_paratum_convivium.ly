@@ -3,7 +3,6 @@
 \header {
   title = "Ecce sacrum paratum convivium"
   composer = "Claudio Monteverdi (1567-1643)"
-  mutopiatitle = "Ecce sacrum paratum convivium"
   mutopiacomposer = "MonteverdiC"
   mutopiaopus = "SV 299"
   mutopiainstrument = "Voice (T), Basso Continuo"

@@ -16,7 +16,6 @@
 \header {
   title = "Symphony No. 7 in A Major, Opus 92"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Symphony No. 7 in A Major, Opus 92"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Orchestra"
   date = "1812"

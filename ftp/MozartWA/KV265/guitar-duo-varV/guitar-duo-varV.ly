@@ -18,9 +18,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "MozartWA"
-  mutopiatitle = "Ah Vous Dirai-Je Maman Var. V"
-  mutopiadate = "1785"
-  mutopiasource = "Paris: Porro, n.d. Plate 79."
   mutopiainstrument = "2 Guitars"
   moreInfo = "This little piece is a delight to play as a duet, but it is only one variation among many.  The <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2236'>complete set of Mozart's 12 variations</a> on <i>Ah Vous Dirai-Je Maman</i> for guitar duo is also available on Mutopia and includes detailed annotations for the players on each variation, including this one."
 

@@ -18,7 +18,6 @@
   license = "CC0-1.0"
 
   %mutopia-specific headers:
-  mutopiatitle = "Als die alte Mutter"
   mutopiacomposer = "DvorakA"
   mutopiapoet = ""
   mutopiaopus = "O 55"

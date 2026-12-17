@@ -3,7 +3,6 @@
 \header {
   title = "Toccata prima"
   composer = "Georg Muffat (1653-1704)"
-  mutopiatitle = "Toccata prima"
   mutopiacomposer = "MuffatG"
   mutopiainstrument = "Organ"
   date = "1690"

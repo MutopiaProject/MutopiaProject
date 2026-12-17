@@ -10,7 +10,6 @@
 \header {
   title = "Praeludium Nr. 6"
   subtitle = "\"Sechs kleine Präludien\""
-  mutopiatitle = "Praeludium Nr. 6"
   composer = "Johann Sebastian Bach (1685-1750)"
   mutopiacomposer = "BachJS"
   opus = "BWV 938"

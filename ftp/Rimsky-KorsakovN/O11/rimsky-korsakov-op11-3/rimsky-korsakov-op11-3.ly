@@ -10,7 +10,6 @@
   style = "Romantic"
   maintainer = "Thomas Amthor"
   maintainerEmail = "thomas.amthor@gmail.com"
-  mutopiatitle = "Scherzino"
   mutopiaopus = "Op. 11, Nr. 3"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Piano"

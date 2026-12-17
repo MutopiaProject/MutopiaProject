@@ -17,7 +17,6 @@
   title = "Symphony No. 7 in A Major, Op. 92"
   subtitle = "Allegretto"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Symphony No. 7 in A Major, Op. 92"
   mutopiacomposer = "BeethovenLv"
   mutopiapoet = "Ludwig van Beethoven"
   mutopiainstrument = "orchestra"

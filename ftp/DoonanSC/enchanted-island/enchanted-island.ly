@@ -15,7 +15,6 @@
 
   % Mutopiaproject.org headers
 
-  mutopiatitle = "Enchanted Island"
   mutopiacomposer = "DoonanSC"
   mutopiainstrument = "Piano"
   date = "1976"

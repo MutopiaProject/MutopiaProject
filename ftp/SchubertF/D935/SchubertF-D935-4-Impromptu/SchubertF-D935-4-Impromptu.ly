@@ -16,7 +16,6 @@
   title = "Impromptu in f-moll"
   composer = \markup \center-column { \larger "Franz Schubert" \small "(1797-1828)" }
   opus = "D935 (Op. 142 No 4., 1827)"
-  mutopiatitle = "Impromptu in f-moll"
   mutopiacomposer = "SchubertF"
   mutopiapoet = ""
   mutopiaopus = "D.935 (Op. 142, No. 4)"

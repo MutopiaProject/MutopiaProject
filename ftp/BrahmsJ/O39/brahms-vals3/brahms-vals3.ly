@@ -4,7 +4,6 @@
   title = "Vals no. 3"
   composer = "J. Brahms (1833-1897)"
   opus = "Op. 39"
-  mutopiatitle = "Vals no. 3"
   mutopiacomposer = "BrahmsJ"
   mutopiaopus = "O 39"
   mutopiainstrument = "Guitar"

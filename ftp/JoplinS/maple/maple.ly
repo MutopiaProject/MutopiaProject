@@ -5,7 +5,6 @@
   composer = "Scott Joplin"
   piece = "Tempo di marcia"
 
-  mutopiatitle = "Maple Leaf Rag"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "c. 1899"

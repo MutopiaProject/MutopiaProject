@@ -4,9 +4,7 @@
   opus = "BWV 773"
   composer = "Johann Sebastian Bach (1685-1750)"
 
-  mutopiatitle = "Invention 2"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 773"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Bach-Gesellschaft"
   style = "Baroque"

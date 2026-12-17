@@ -25,9 +25,7 @@
 
   % These are headers used by the Mutopia Project
   % http://www.mutopiaproject.org/
-  mutopiatitle = "Amaryllis"
   mutopiacomposer = "PeaseAH"
-  mutopiapoet = ""
   mutopiainstrument = "Piano"
   date = "1838-1882"
   source = "C. M. Cady, Pub. 1878"

@@ -140,10 +140,8 @@ NachtB = \lyricmode {
   arranger = ""
   poet = "Nach Friedrich Spee"
 
-  mutopiatitle = "In stiller Nacht"
   mutopiacomposer = "BrahmsJ"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1860"
   source = "Leipzig : C. F. Peters, 1915"
