@@ -27,8 +27,6 @@
 
   mutopiacomposer = "BeethovenLv"
   mutopiatitle = "Sonata No. 14 “Moonlight” (1st Movement: Adagio sostenuto)"
-  mutopiadate = "1802"
-  mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5754"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2016/01/21-2101"

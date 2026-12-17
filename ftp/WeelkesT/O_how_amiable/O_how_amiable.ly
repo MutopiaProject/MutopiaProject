@@ -1,7 +1,6 @@
 #(set-global-staff-size 16)
 
 \header {
-  mutopiatitle = "O How Amiable Are Thy Dwellings"
   mutopiacomposer = "WeelkesT"
   mutopiainstrument = "Voice (SATB)"
   mutopiapoet = "Psalm 84, vv. 1, 2 and 13"

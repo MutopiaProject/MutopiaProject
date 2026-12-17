@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 52. Polish Air. Krakoviak."
   mutopiacomposer = "HoretzkyF"
   mutopiapoet = ""
   mutopiaopus = ""

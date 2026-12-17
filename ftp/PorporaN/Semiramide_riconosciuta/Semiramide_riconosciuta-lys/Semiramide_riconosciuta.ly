@@ -3,7 +3,6 @@
 \header {
   title = "Semiramide riconosciuta"
   composer = "N. Porpora (1686-1768)"
-  mutopiatitle = "Semiramide riconosciuta"
   mutopiapoet = "Pietro Metastasio"
   mutopiacomposer = "PorporaN"
   mutopiainstrument = "Dramatis personae (Voice: 2 Soprano Castratos, Soprano, Alto Castrato, Contralto, Tenor) and Orchestra (2 Flutes, 2 Oboes, 2 Trumpets, 2 Horns, Strings, Basso Continuo)"

@@ -4,7 +4,6 @@
 \header {
   title = "Ciaccona"
   composer = "Benedetto Marcello (1686-1739)"
-  mutopiatitle = "Ciaccona"
   mutopiacomposer = "MarcelloB"
   mutopiaopus = "Op. 2, No. 13"
   mutopiainstrument = "Recorder and Basso Continuo"

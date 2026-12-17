@@ -1,7 +1,6 @@
 \version "2.12.3"
 
 \header {
-  mutopiatitle = "Première Arabesque"
   mutopiacomposer = "DebussyC"
   mutopiaopus = "L66 No.1"
   mutopiainstrument = "Piano"

@@ -1,9 +1,7 @@
 \version "2.8.0"
 
 \header {
-  mutopiatitle = "Vater unser im Himmelreich"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 636"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

@@ -22,7 +22,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 2. Rondo"
   mutopiacomposer = "MatiegkaWT"
   mutopiapoet = ""
   mutopiaopus = ""

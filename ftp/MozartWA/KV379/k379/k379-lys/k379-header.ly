@@ -7,7 +7,6 @@
   subtitle = "in G Major"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Sonate for Violin and Piano K 379"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 379"
   mutopiainstrument = "Violin and Piano"

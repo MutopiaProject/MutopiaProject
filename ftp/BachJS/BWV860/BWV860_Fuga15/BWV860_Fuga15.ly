@@ -3,7 +3,6 @@
 \header {
   title = "Fuga 15 - BWV 860"
   composer = "Johann Sebastian Bach"
-  mutopiatitle = "Fuga 15 - BWV 860"
   mutopiacomposer = "BachJS"
   mutopiapoet = "Johann Sebastian Bach"
   mutopiainstrument = "piano"

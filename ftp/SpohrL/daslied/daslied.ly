@@ -292,10 +292,7 @@ bass = \relative c
   meter       = \markup { \bold { Kräftig und bewegt } }
 
 
-  mutopiatitle        = "Das Lied"
   mutopiacomposer     = "SpohrL"
-  mutopiapoet         = "Heinrich Schütz"
-  mutopiaopus         = ""
   mutopiainstrument   = "Choir (TTBB)"
   date                = ""
   source              = "Zürcherische Liederbuchanstalt, 1896"

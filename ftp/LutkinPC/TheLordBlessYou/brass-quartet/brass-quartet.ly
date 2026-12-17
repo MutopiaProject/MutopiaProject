@@ -19,9 +19,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "LutkinPC"
-  mutopiatitle = "The Lord Bless You and Keep You"
-  mutopiadate = "1900"
-  mutopiasource = "Chicago: Clayton F. Summy Company" % IMSLP525535
   mutopiainstrument = "2 trumpets, trombone and tuba"
   moreInfo = "In memory of John Paul Goodman (1943-2018), a widely beloved choir director in Colorado who always used this song as a farewell and godspeed, most poignantly whenever a fellow choir member passed away. An <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2235'>arrangement for two guitars</a> is also available."
 

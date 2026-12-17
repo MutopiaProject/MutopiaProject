@@ -9,7 +9,6 @@
   arranger="arrg. Ł. Slawianowska, M.  Prywata"
   source = "Unknown"
   %tagline = "for the church ceremony -  14.08.2004"
-  mutopiatitle = "Recuerdos de la Alhambra"
   mutopiacomposer = "TarregaF"
   mutopiainstrument = "Violin and Organ"
   style = "Classical"

@@ -5,7 +5,6 @@
 
   mutopiatitle = "Concerto in B minor"
   mutopiacomposer = "RiedingO"
-  mutopiaopus = "Opus 35"
   mutopiainstrument = "Violin & Clavier"
   source = "Leipzig: Bosworth & Co., 1909. Plate B. & Co. 13331."
   style = "Classical"

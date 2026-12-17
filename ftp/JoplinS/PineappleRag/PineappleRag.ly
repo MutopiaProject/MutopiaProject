@@ -6,7 +6,6 @@
   instrument = "piano"
   composer = "Scott Joplin"
 
-  mutopiatitle = "Pineapple Rag"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "1908"

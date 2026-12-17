@@ -9,7 +9,6 @@
   opus              = "Opus 100."
   meter             = "Moderato"
   license           = "CC0-1.0"
-  mutopiatitle      = "Tendre Fleur"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

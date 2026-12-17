@@ -163,7 +163,6 @@ LAugenhaltenC = \lyricmode {
   arranger = ""
   poet = "Heinrich Heine (1797–1856), 1832 od. 33"
 
-  mutopiatitle = "Ich halte ihr die Augen zu"
   mutopiacomposer = "VolkmannR"
   mutopiapoet = "H. Heine (1797–1856)"
   mutopiaopus = "Op. 30, No. 3"

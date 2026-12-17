@@ -18,9 +18,7 @@
   license = "CC-BY-SA-4.0"
 
   mutopiacomposer = "GranadosE"
-  mutopiatitle = "Danzas Españolas No. 2, Oriental"
   mutopiaopus = "Op. 37"
-  mutopiadate = "1890"
   mutopiasource = "Barcelona: Casa Dostesio, n.d."
   mutopiainstrument = "2 Guitars"
 

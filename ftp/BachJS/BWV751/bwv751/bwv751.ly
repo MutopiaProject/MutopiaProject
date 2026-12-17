@@ -1,9 +1,7 @@
 \version "2.19.46"
 
 \header {
-  mutopiatitle = "In Dulci Jubilo"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 751"
   date = ""
   source = "Edition Peters, 6421"
   style = "Baroque"

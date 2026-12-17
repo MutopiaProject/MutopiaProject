@@ -16,7 +16,6 @@
   %tagline = ""
 
   %mutopia-specific headers:
-  mutopiatitle = "Sapphische Ode"
   mutopiacomposer = "BrahmsJ"
   mutopiapoet = "H. von Schmidt (1856-1923)"
   mutopiaopus = "O 94"

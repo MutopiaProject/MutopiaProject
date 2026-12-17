@@ -15,8 +15,7 @@
   poet = "William Wines Phelps (1792--1872)"
 
   meter=\metre
-  mutopiatitle = "The Spirit of God"
-  mutopiacomposer = \composer
+  mutopiacomposer = "Anonymous"
   mutopiapoet = "W. W. Phelps (1792--1872)"
   mutopiainstrument = "Voice (SB)"
   date = "19th century"

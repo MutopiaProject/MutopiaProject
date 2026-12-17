@@ -8,7 +8,6 @@ mBreak = {}
   title = "Search-Light Rag"
   composer = "Scott Joplin"
 
-  mutopiatitle = "Search-Light Rag"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "c. 1907"

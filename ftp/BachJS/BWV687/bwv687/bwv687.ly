@@ -1,9 +1,7 @@
 \version "2.6.4"
 
 \header {
-  mutopiatitle = "Aus tiefer Noth schrei' ich zu dir."
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 687"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram(editor), C. F. Peters, Leipzig"

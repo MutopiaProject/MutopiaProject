@@ -101,10 +101,8 @@ LAvTharauD = \lyricmode {
   arranger = "Ernst Eduard Taubert (1838–1934)"
   poet = "Simon Dach (1605–1659), 1637"
 
-  mutopiatitle = "Ännchen von Tharau"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "S. Dach (1605–1659)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1825"
   source = "Leipzig : C. F. Peters, 1915"

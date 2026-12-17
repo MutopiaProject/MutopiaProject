@@ -12,7 +12,6 @@
   date = "1802,1896,2017" % (by Beethoven, Tárrega, Olson)
   mutopiadate = "1896"
   source = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102" % via IMSLP24052
-  mutopiasource = "Madrid: Orfeo Tracio, n.d. (ca.1920). Plate 1102"
   moreInfo = "This simple arrangement combines Tárrega's “Recuerdos de la Alhambra” with the triplets of Beethoven's “Moonlight Sonata”.  It was originally developed as one of many sight reading exercises in “Chromatic Fretboard Exercises” to be playable in a single fixed position (either VII or IX), but it sounds best with the indicated fingering by Dennis Burns which allows each triplet arpeggio to ring freely."
 
   %            o_
@@ -23,7 +22,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "OlsonJJ"
-  mutopiatitle = "Recuerdos de la Luna"
   mutopiainstrument = "Guitar"
 
   footer = "Mutopia-2017/10/29-2201"

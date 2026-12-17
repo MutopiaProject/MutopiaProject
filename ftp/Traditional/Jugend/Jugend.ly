@@ -137,10 +137,8 @@ LJugendXB = \lyricmode {
   arranger = "bearbeitet von Engelbert Humperdinck (1854–1921)"
   poet = "Volkslied"
 
-  mutopiatitle = "Schön ist die Jugend"
   mutopiacomposer = "Traditional"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Allein Gott in der Höh' sei Ehr'"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 662"
   mutopiainstrument = "Organ"
   source = "Edition Peters 8661"
   style = "Baroque"

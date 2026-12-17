@@ -1,9 +1,7 @@
 ﻿\version "2.8.1"
 
 \header {
-  mutopiatitle = "Passacaglia"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 582"
   mutopiainstrument = "Organ"
   date = ""
   source = "8656, C. F. Peters, Leipzig"

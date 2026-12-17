@@ -15,7 +15,6 @@ first croatian woman compositor
 
   mutopiatitle = "Gondellied"
   mutopiacomposer = "PejacsevichD"
-  mutopiaopus = "Op. 4"
   mutopiainstrument = "Piano"
   source = "Dora Pejacsevich' manuscript"
   style = "Romantic"

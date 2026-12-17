@@ -11,7 +11,6 @@
 
   mutopiatitle = "Symphony No. 3 in Eb Major (Eroica)"
   mutopiacomposer = "BeethovenLv"
-  mutopiaopus = "Op. 55"
   mutopiainstrument = "Orchestra"
   date = "1805"
   source = "Braunschweig: Henry Litolff's Verlag, n.d.(ca.1865)"

@@ -13,7 +13,6 @@
 
   mutopiatitle = "24 Caprices for Solo Violin: 23"
   mutopiacomposer = "PaganiniN"
-  mutopiainstrument = "Violin"
   date = "1836"
   license = "CC-BY-SA-4.0"
   %	source = "IMSLP (http://imslp.org/wiki/Special:ImagefromIndex/29587)"

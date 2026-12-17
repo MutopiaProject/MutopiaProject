@@ -1,9 +1,7 @@
 ﻿\version "2.8.2"
 
 \header {
-  mutopiatitle = "Lob sey dem allmächtigen Gott"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 602"
   mutopiainstrument = "Organ"
   source = "Autograph"
   style = "Baroque"

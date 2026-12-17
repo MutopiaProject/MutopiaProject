@@ -23,7 +23,6 @@
   meter = "8.6.8.6 (common meter)"
   source = "https://hymnary.org/media/fetch/139505"
 
-  mutopiatitle = "Tallis' Ordinal"
   %mutopiaopus = "Op.0"
   mutopiacomposer = "TallisT"
   %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument

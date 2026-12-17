@@ -1,7 +1,6 @@
 \version "2.18.2"
 
 \header {
-  mutopiatitle = "Six Petites Pièces, No. 6"
   mutopiacomposer = "AguadoD"
   title = "Six Petites Pièces, No. 6"
   composer = "Dionisio Aguado"

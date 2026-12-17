@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Wir danken dir, Herr Jesu Christ"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 623"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Edition Peters 8660"

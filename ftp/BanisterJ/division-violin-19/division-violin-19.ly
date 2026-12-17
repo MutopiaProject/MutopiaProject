@@ -1,7 +1,6 @@
 
 \header {
-  mutopiatitle = "19. A Division upon a Ground"
-  title = \mutopiatitle
+  title = "19. A Division upon a Ground"
   mutopiacomposer = "BanisterJ"
   composer = "John Banister"
   mutopiainstrument = "Violin"

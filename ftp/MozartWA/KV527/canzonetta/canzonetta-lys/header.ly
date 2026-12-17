@@ -4,7 +4,6 @@
   mutopiatitle = "Canzonetta \"Deh vieni alla finestra\" from Don Giovanni"
   mutopiacomposer = "MozartWA"
   mutopiapoet = "Lorenzo da Ponte"
-  mutopiaopus = "KV 527"
   mutopiainstrument = "Ensemble: Baritone, Mandolin, Violin, Viola, 'Cello"
   instrument = \Instrument
   date = "1787/Oct"

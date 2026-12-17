@@ -7,7 +7,6 @@
 
   mutopiatitle = "Sonata for Violin and Clavier No.4"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1017"
   mutopiainstrument = "Violin & Clavier"
   source = "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX"
   style = "Baroque"

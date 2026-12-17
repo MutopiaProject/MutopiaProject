@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Ach wie nichtig, ach wie flüchtig"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 644"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Edition Peters 8660"

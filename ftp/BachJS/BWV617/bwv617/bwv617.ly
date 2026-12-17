@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Herr Gott nun schleuß den Himmel auf"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 617"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Autograph"

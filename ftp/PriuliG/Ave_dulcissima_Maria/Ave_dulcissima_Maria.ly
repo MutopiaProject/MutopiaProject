@@ -3,7 +3,6 @@
 \header {
   title = "Ave dulcissima Maria"
   composer = "Giovanni Priuli (15-16)"
-  mutopiatitle = "Ave dulcissima Maria"
   mutopiacomposer = "PriuliG"
   mutopiainstrument = "Voice (S), Basso Continuo"
   date = "1625"

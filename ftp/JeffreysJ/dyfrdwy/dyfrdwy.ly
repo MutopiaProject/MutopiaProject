@@ -70,7 +70,6 @@ verseC = \lyricmode {
   lastupdated = "2007-09-07"
   mutopiatitle = "Dyfrdwy"
   mutopiacomposer = "JeffreysJ"
-  mutopiainstrument = "Quartet and Piano"
   date = "1839"
   source = "‘Caniadau y Cyssegr,’ J. Roberts, Henllan, 1839, o dan yr enw ‘Glan Dyfrdwy.’"
   style = "Hymn"

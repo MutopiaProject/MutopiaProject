@@ -3,7 +3,6 @@
   title = "Good King Wenceslas"
   composer = "Anonymous"
   poet = "John Mason Neale (1818-1866)"
-  mutopiatitle = "Good King Wenceslas"
   mutopiacomposer = "Anonymous"
   mutopiapoet = "J.M. Neale (1818-1866)"
   mutopiainstrument = "Voice"

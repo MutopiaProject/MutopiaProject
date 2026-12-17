@@ -7,7 +7,6 @@
   opus = "BWV 910"
   mutopiatitle = "Toccata in f sharp minor"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 910"
   mutopiainstrument = "Piano/Harpsichord/Clavichord"
   source = "Bach Gesellschaft Ausgabe, 1853"
   style = "Baroque"

@@ -19,7 +19,6 @@ tsfooter = \markup {
 }
 
 \header {
-  mutopiatitle = "Umewa Saitaka"
   mutopiacomposer = "Traditional"
   %mutopiapoet = ""
   %mutopiaopus = ""

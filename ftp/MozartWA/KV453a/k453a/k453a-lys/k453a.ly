@@ -7,7 +7,6 @@
 
   mutopiatitle = "Marche funebre KV 453a"
   mutopiacomposer = "MozartWA"
-  mutopiaopus = "KV 453a"
   mutopiainstrument = "Piano"
   date = "Wien, 1784"
   source = "Reproduction of Autograph"

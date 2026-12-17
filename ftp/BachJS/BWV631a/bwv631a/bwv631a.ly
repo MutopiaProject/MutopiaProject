@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Komm Gott Schöpfer, Heiliger Geist"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 631a"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

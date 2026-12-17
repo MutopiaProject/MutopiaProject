@@ -36,10 +36,8 @@
   composerdates = "(1869-1934)"
   opus = "Op. 7, No. 2"
 
-  mutopiatitle = "Popule Meus"
   mutopiacomposer = "NaujalisJ"
   mutopiapoet = ""
-  mutopiaopus = "Op. 7, No. 2"
   mutopiainstrument = "Voice (SATB)"
   date = "19th century"
   source = "C. Witanowski, 1901"

@@ -29,7 +29,6 @@
   subtitle = "BWV 828"
   composer = "Johann Sebastian Bach"
 
-  mutopiatitle = "Partita 4"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 828"
   mutopiainstrument = "Harpsichord"
