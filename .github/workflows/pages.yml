@@ -39,6 +39,7 @@ jobs:
             build/stamps
             build/meta
             build/logs
+            build/ly
             dist/ftp
           key: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-${{ github.sha }}
           restore-keys: pieces-${{ matrix.shard }}-of-${{ strategy.job-total }}-
