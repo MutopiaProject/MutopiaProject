@@ -15,6 +15,11 @@
 #   site/site.mk   catalog of the pieces and of catalog/, website, and
 #                  search index
 #
+# They take the suffix .mk of an included makefile, not the name Makefile,
+# since they use the variables of this one and paths from the root and so
+# do not run on their own.  doc/Makefile needs nothing from the rest and
+# runs on its own.
+#
 # A recipe that takes a long list, such as the metadata files of the
 # pieces, reads it from a file that $(file ...) writes, since a recipe is
 # one argument of the shell, which Linux limits to 128 KiB.
