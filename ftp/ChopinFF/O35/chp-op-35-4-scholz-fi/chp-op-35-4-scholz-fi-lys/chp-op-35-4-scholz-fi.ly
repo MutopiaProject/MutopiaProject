@@ -4,7 +4,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 \version "2.12.2"
 
 \header {
-  filename      =       "a4-chp-op-35-4-scholz-fi.ly"
+  filename      =       "chp-op-35-4-scholz-fi.ly"
   title         =       \markup \fontsize #1 { Sonate Nr. 2 b-moll }
   subtitle      =       \markup \fontsize #1 { 4. Satz }
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }

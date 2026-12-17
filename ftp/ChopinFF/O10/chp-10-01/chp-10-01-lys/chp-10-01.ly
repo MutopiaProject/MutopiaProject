@@ -25,7 +25,7 @@
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \header {
-  filename      =       "chp-10-01-a4.ly"
+  filename      =       "chp-10-01.ly"
   title         =       \markup \fontsize #1 { Etüde C-Dur }
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
   opus          =       \markup \center-align { \fontsize #-11 " " \normalsize "Opus 10 Nr. 1" }
@@ -52,23 +52,23 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 #(set-global-staff-size 20)
 
 \paper{
-  % letter
-  top-margin = .6\cm                  % letter
-  left-margin = 1.1\cm                % letter
-  page-top-space = .8\cm              % letter
-  line-width = 19.49\cm               % letter
-  before-title-space = 0\cm           % letter
-  print-first-page-number = ##f       % letter
-  print-page-number = ##t             % letter
-  % fuer sichtbares midi:              % letter
-  %between-system-padding = #30        % letter
-  between-system-padding = #4         % letter
-  ragged-bottom=##f                   % letter
-  ragged-last-bottom=##f              % letter
-  bottom-margin = .6\cm               % letter
-  % fuer midi auskommentieren:         % letter
-  system-count = #34                  % letter
-}                                     % letter
+  % A4
+  top-margin = .6\cm            % A4
+  left-margin = 1\cm            % A4
+  page-top-space = .8\cm        % A4
+  line-width = 19.3\cm          % A4
+  before-title-space = 0\cm     % A4
+  print-first-page-number = ##f % A4
+  print-page-number = ##t       % A4
+  % fuer sichtbares midi:        % A4
+  %between-system-padding = #30  % A4
+  between-system-padding = #4   % A4
+  ragged-bottom=##f             % A4
+  ragged-last-bottom=##f        % A4
+  bottom-margin = .6\cm         % A4
+  % fuer midi auskommentieren:   % A4
+  system-count = #34            % A4
+}                               % A4
 
 global = { \key c \major \time 4/4 s1*79 \bar "|." }
 
@@ -342,10 +342,10 @@ rechts = \context Staff \relative c'{
   % =============== % TAKT  1:
   % ---- 1. Gruppe:
   \unten\stemUp
-  #(Dynamik -.5 -1.3 #t)
+  #(Dynamik -.3 -.7 #t)
   r16%N
   ^\f
-  #(Text 0 5.2 #t)
+  #(Text 0 6.3 #t)
   c,%N
   -1%F
   ^\legato
@@ -416,7 +416,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e->%N
   -5%F
   c%N
@@ -498,7 +498,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   c%N
@@ -579,7 +579,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -593,7 +593,7 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r%N
-  \once\override Beam #'positions = #'(-4.4 . -2.4)
+  \once\override Beam #'positions = #'(-5.4 . -3.4)
   c%N
   -1%F
   f!%N
@@ -664,7 +664,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   \runter
@@ -745,7 +745,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -757,6 +757,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % =============== % TAKT 11:
   % ---- 1. Gruppe:
+  \stemUp
   \stemUp
   r%N
   #(Text -.3 -1.9 #t)
@@ -842,7 +843,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -921,7 +922,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   h%N
@@ -1003,7 +1004,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -1165,7 +1166,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -1245,7 +1246,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   \stemUp
   dis%N
   -5%F
@@ -1325,7 +1326,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   h%N
@@ -1408,7 +1409,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam #'positions = #'(11.3 . 8.3)
   fis'%N
   -5%F
   c%N
@@ -1490,7 +1491,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam #'positions = #'(11.3 . 8.3)
   \stemUp
   f%N
   -5%F
@@ -1588,7 +1589,7 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemUp
   es%N
   -5%F
@@ -1716,7 +1717,7 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemUp
   es%N
   -5%F
@@ -1747,7 +1748,7 @@ rechts = \context Staff \relative c'{
   % ---- 2. Gruppe:
   \rauf
   \once\override Beam #'positions = #'(1.1 . 3)
-  #(Text .3 -1.2 #t)
+  #(Text .3 -1.7 #t)
   d%N
   -5%F
   -\cresc
@@ -1809,7 +1810,7 @@ rechts = \context Staff \relative c'{
   b%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   \stemUp
   d%N
   -5%F
@@ -1823,7 +1824,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % =============== % TAKT 35:
   % ---- 1. Gruppe:
-  #(Dynamik .5 -.1 #t)
+  #(Dynamik .5 .5 #t)
   r%N
   ^\f
   a%N
@@ -1896,6 +1897,7 @@ rechts = \context Staff \relative c'{
   _2%F2
   % ---- 2. Gruppe:
   \ACHTaus
+  #(Text 0 -.5 #t)
   cis%N
   -5%F
   _4%F2
@@ -1923,7 +1925,7 @@ rechts = \context Staff \relative c'{
   -1%F
   _2%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(8.8 . 5.8)
+  \once\override Beam #'positions = #'(9.8 . 6.8)
   \stemUp
   cis%N
   -5%F
@@ -2163,6 +2165,7 @@ rechts = \context Staff \relative c'{
   e,%N
   -1%F
   % ---- 3. Gruppe:
+  #(Text 0 -.5 #t)
   a%N
   -2%F
   -\cresc
@@ -2259,7 +2262,7 @@ rechts = \context Staff \relative c'{
   -4%F
   % =============== % TAKT 45:
   % ---- 1. Gruppe:
-  #(Dynamik 0 -.1 #t)
+  #(Dynamik 0 -1 #t)
   d%N
   -5%F
   \f
@@ -2279,7 +2282,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -2313,7 +2316,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis%N
   -5%F
   \runter
@@ -2522,7 +2525,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -2604,7 +2607,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 7.3)
+  \once\override Beam #'positions = #'(10.3 . 8.3)
   d%N
   -5%F
   c%N
@@ -2685,7 +2688,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   \runter
@@ -2768,7 +2771,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   \runter
@@ -2849,7 +2852,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   c%N
@@ -2950,7 +2953,7 @@ rechts = \context Staff \relative c'{
   c%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   es->%N
   -5%F
   c%N
@@ -3029,7 +3032,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   h%N
@@ -3108,7 +3111,7 @@ rechts = \context Staff \relative c'{
   h,%N
   -1%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
+  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis->%N
   -5%F
   h%N
@@ -3187,7 +3190,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
+  \once\override Beam #'positions = #'(10.8 . 7.8)
   e%N
   -5%F
   h%N
@@ -3268,7 +3271,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
+  \once\override Beam #'positions = #'(11.3 . 8.3)
   f%N
   -5%F
   h,%N
@@ -3384,7 +3387,6 @@ rechts = \context Staff \relative c'{
   -4%F
   % ---- 2. Gruppe:
   \rauf
-  #(Keil 0 .5 #t)
   e%N
   -5%F
   \<
@@ -3415,7 +3417,6 @@ rechts = \context Staff \relative c'{
   \!
   % =============== % TAKT 72:
   % ---- 1. Gruppe:
-  #(Keil 0 .5 #t)
   es'%N
   -5%F
   \>
@@ -3445,7 +3446,7 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(8.8 . 5.8)
+  \once\override Beam #'positions = #'(9.8 . 6.8)
   d%N
   -5%F
   \runter
@@ -3468,7 +3469,6 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  #(Keil 0 .5 #t)
   des'%N
   -5%F
   \<
@@ -3504,7 +3504,7 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \OKTplusIpunktVIII
   \ACHTan
-  #(Keil 0 -.5 #t)
+  #(Keil 0 -1 #t)
   des'%N
   -5%F
   \>
@@ -3556,6 +3556,7 @@ rechts = \context Staff \relative c'{
   f!%N
   -3%F
   % ---- 2. Gruppe:
+  #(Keil 0 -1 #t)
   c'%N
   -5%F
   \<
@@ -3599,7 +3600,7 @@ rechts = \context Staff \relative c'{
   -1%F
   \ACHTaus
   % ---- 2. Gruppe:
-  #(Text 0 -2.1 #t)
+  #(Text 0 -2.4 #t)
   h%N
   -5%F
   -\dim
@@ -3607,11 +3608,12 @@ rechts = \context Staff \relative c'{
   %-X%F
   d%N
   %-X%F
-  #(Keil 0 .5 #t)
+  #(Keil -.4 10 #t)
   g,%N
   %-X%F
   \>
   % ---- 3. Gruppe:
+  \once\override Beam #'positions = #'(14.8 . 11.8)
   \stemUp
   h%N
   -5%F
@@ -3619,11 +3621,10 @@ rechts = \context Staff \relative c'{
   %-X%F
   d%N
   %-X%F
-  %\runter
+  \runter
   g,%N
   %-X%F
   % ---- 4. Gruppe:
-  \clef bass
   #(Finger -.2 -1.7 #t)
   h%N
   -5%F
@@ -3636,9 +3637,6 @@ rechts = \context Staff \relative c'{
   \!
   % ======== % TAKT 77:
   % ---- 1. Gruppe:
-  \ExtraSpace
-  \clef violin
-  \runter
   r%N
   g%N
   -1%F
@@ -3657,7 +3655,6 @@ rechts = \context Staff \relative c'{
   g%N
   %-X%F
   % ---- 3. Gruppe:
-  #(Keil 0 .5 #t)
   c%N
   %-X%F
   \<
@@ -3680,7 +3677,6 @@ rechts = \context Staff \relative c'{
   \!
   % ======== % TAKT 78:
   % ---- 1. Gruppe:
-  #(Keil 0 .5 #t)
   c%N
   -5%F
   \>
@@ -3702,7 +3698,7 @@ rechts = \context Staff \relative c'{
   %-X%F
   \!
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(11.8 . 8.8)
+  \once\override Beam #'positions = #'(12.8 . 9.8)
   \stemUp
   c%N
   -5%F
@@ -3732,161 +3728,142 @@ links =  \context Staff \relative c{
   \override NoteColumn #'force-hshift = #0
   \tieDown
   #(Tie 0 -.3 #t)
-  <c, c'>1 ~                                       % Takt  1
-  <c c'>                                           % Takt  2
+  <c, c'>1 ~                                       % TAKT  1
+  <c c'>                                           % TAKT  2
   \set fingeringOrientations = #'(right)
-  <f, f'>                                          % Takt  3
+  <f, f'>                                          % TAKT  3
   #(Text 2.9 1.4 #t)
-  <fis fis'>-\markup { \finger 4 }               % Takt  4
+  <fis fis'>-\markup { \finger 4 }               % TAKT  4
   \stemDown #(Text 2 3.4 #t)
   <g g'>2-\markup { \finger 5 }
   \break\bar ""
   \stemUp #(Text 2 1.4 #t)
-  <fis fis'>4-\markup { \finger 3 } <e e'>       % Takt  5
-  <d d'>1                                          % Takt  6
-  <g g'> ~                                         % Takt  7
+  <fis fis'>4-\markup { \finger 3 } <e e'>       % TAKT  5
+  <d d'>1                                          % TAKT  6
+  <g g'> ~                                         % TAKT  7
   \break
-  <g g'>                                           % Takt  8
+  <g g'>                                           % TAKT  8
   #(Tie -.2 -.4 #t)
-  <c c'> ~                                         % Takt  9
-  <c c'>                                           % Takt 10
+  <c c'> ~                                         % TAKT  9
+  <c c'>                                           % TAKT 10
   \pageBreak
-  <a a'> ~                                         % Takt 11
-  <a a'>                                           % Takt 12
+  <a a'> ~                                         % TAKT 11
+  <a a'>                                           % TAKT 12
   \break
-  <g g'> ~                                         % Takt 13
-  <g g'>                                           % Takt 14
-  <c c'> ~                                         % Takt 15
-  <c c'>                                           % Takt 16
-  <a a'>                                           % Takt 17
+  <g g'> ~                                         % TAKT 13
+  <g g'>                                           % TAKT 14
+  <c c'> ~                                         % TAKT 15
+  <c c'>                                           % TAKT 16
+  <a a'>                                           % TAKT 17
   %\set Score.skipTypesetting = ##t
   <h h'>2
   \break\bar ""
-  <a a'>                                           % Takt 18
-  <gis gis'>1                                      % Takt 19
-  <a a'>2 <g! g'!>                                 % Takt 20
+  <a a'>                                           % TAKT 18
+  <gis gis'>1                                      % TAKT 19
+  <a a'>2 <g! g'!>                                 % TAKT 20
   %\set Score.skipTypesetting = ##f
-  <f f'>1 ~                                        % Takt 21
-  <f f'>                                           % Takt 22
-  <e e'> ~                                         % Takt 23
-  \pageBreak
-  <e e'>                                           % Takt 24
-  <a a'>                                           % Takt 25
-  <d d'>                                           % Takt 26
-  <g, g'> ~                                        % Takt 27
-  <g g'>                                           % Takt 28
-  <c c'>                                           % Takt 29
+  <f f'>1 ~                                        % TAKT 21
+  <f f'>                                           % TAKT 22
+  <e e'> ~                                         % TAKT 23
   \break
-  <ges ges'>                                       % Takt 30
-  <f f'>                                           % Takt 31
-  <ces' ces'>                                      % Takt 32
-  b ~                                              % Takt 33
-  \pageBreak
-  <b b'>                                           % Takt 34
+  <e e'>                                           % TAKT 24
+  <a a'>                                           % TAKT 25
+  <d d'>                                           % TAKT 26
+  <g, g'> ~                                        % TAKT 27
+  <g g'>                                           % TAKT 28
+  <c c'>                                           % TAKT 29
+  \break
+  <ges ges'>                                       % TAKT 30
+  <f f'>                                           % TAKT 31
+  <ces' ces'>                                      % TAKT 32
+  b ~                                              % TAKT 33
+  <b b'>                                           % TAKT 34
   #(Tie -.7 -.2 #t)
-  <a a'> ~                                         % Takt 35
-  <a a'>                                           % Takt 36
+  <a a'> ~                                         % TAKT 35
+  <a a'>                                           % TAKT 36
   #(Finger .2 -.3 #t)
-  <d-2>                                            % Takt 37
-  <g, g'>                                          % Takt 38
+  <d-2>                                            % TAKT 37
+  <g, g'>                                          % TAKT 38
   \set fingeringOrientations = #'(left)
   #(Finger -.3 -.3 #t)
-  <c-2>                                            % Takt 39
-  <f, f'>                                          % Takt 40
+  <c-2>                                            % TAKT 39
+  <f, f'>                                          % TAKT 40
   \break
   #(Finger -.2 -.3 #t)
-  <h-2>                                            % Takt 41
-  <e, e'>2 <a a'>                                  % Takt 42
-  <d, d'> <g g'>                                   % Takt 43
-  <c, c'> <f f'>                                   % Takt 44
-  <h h'>2. \stemDown #(Finger -.2 -.3 #t) <h-5>4 ~ % Takt 45
+  <h-2>                                            % TAKT 41
+  <e, e'>2 <a a'>                                  % TAKT 42
+  <d, d'> <g g'>                                   % TAKT 43
+  <c, c'> <f f'>                                   % TAKT 44
+  <h h'>2. \stemDown #(Finger -.2 -.3 #t) <h-5>4 ~ % TAKT 45
   \stemNeutral <h h'>2. \stemDown
-  #(Finger -.2 -.3 #t) <h-2>4                    % Takt 46
-  \pageBreak
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 4) (Y-offset . -1)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 4))                 % ohne Zeilen-Korrektur
-  #(Tie 0 -.5 #t)
-  \stemNeutral <e, e'>1 ~                          % Takt 47
-  <e e'>2. <d d'>4                                 % Takt 48
+  #(Finger -.2 -.3 #t) <h-2>4                    % TAKT 46
   \break
-  \noPageBreak
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 30)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
+  #'((fixed-alignment-extra-space . 2))
+  #(Tie 0 -.5 #t)
+  \stemNeutral <e, e'>1 ~                          % TAKT 47
+  <e e'>2. <d d'>4                                 % TAKT 48
+  \break
 %%%%%%%%%%%%%%%%%%%%%%%%%  REPRISE  %%%%%%%%%%%%%%%%%%%%%%%%%%
   #(Text 3 5.2 #t)
-  <c c'>1-\markup { \finger 1 - \finger 5 } ~      % Takt 49
-  <c' c'>                                          % Takt 50
+  <c c'>1-\markup { \finger 1 - \finger 5 } ~      % TAKT 49
+  <c' c'>                                          % TAKT 50
   \set fingeringOrientations = #'(right)
-  <f, f'>                                          % Takt 51
+  <f, f'>                                          % TAKT 51
   \break
-  \noPageBreak
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 60.5)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
   #(Text 2.9 1.4 #t)
-  <fis fis'>-\markup { \finger 4 }               % Takt 52
+  <fis fis'>-\markup { \finger 4 }               % TAKT 52
   \stemDown #(Text 2 3.4 #t)
   <g g'>2-\markup { \finger 5 }
   \stemUp #(Text 2 1.4 #t)
-  <fis fis'>4-\markup { \finger 3 } <e e'>       % Takt 53
-  <d d'>1                                          % Takt 54
-  \noPageBreak
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 89.8)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
-  <g g'> ~                                         % Takt 55
-  <g g'>                                           % Takt 56
+  <fis fis'>4-\markup { \finger 3 } <e e'>       % TAKT 53
+  <d d'>1                                          % TAKT 54
+  <g g'> ~                                         % TAKT 55
+  <g g'>                                           % TAKT 56
   \break
-  \noPageBreak
   #(Tie -.2 -.4 #t)
-  <c c'> ~                                         % Takt 57
-  <c c'>                                           % Takt 58
-  \pageBreak
+  <c c'> ~                                         % TAKT 57
+  <c c'>                                           % TAKT 58
   #(Tie -.7 -.5 #t)
-  <a a'> ~                                         % Takt 59
+  <a a'> ~                                         % TAKT 59
   <a a'>2.
   #(Text 2 1.4 #t)
-  <as as'>4-\markup { \finger 4 }                  % Takt 60
-  <g g'>1 ~                                        % Takt 61
-  <g g'>                                           % Takt 62
+  <as as'>4-\markup { \finger 4 }                  % TAKT 60
+  <g g'>1 ~                                        % TAKT 61
+  <g g'>                                           % TAKT 62
   #(Text 2.9 1.4 #t)
-  <fis fis'>-\markup { \finger 4 }                 % Takt 63
+  <fis fis'>-\markup { \finger 4 }                 % TAKT 63
   #(Text 3 1.7 #t)
-  <f! f'!>-\markup { \finger 5 - \finger 4 }       % Takt 64
+  <f! f'!>-\markup { \finger 5 - \finger 4 }       % TAKT 64
   #(Text 3 5.2 #t)
-  <e e'>-\markup { \finger 1 - \finger 5 } ~       % Takt 65
+  <e e'>-\markup { \finger 1 - \finger 5 } ~       % TAKT 65
   #(Text 3 1.7 #f)
-  <e' e'>-\markup { \finger 5 - \finger 4 }        % Takt 66
-  d-\markup { \finger 5 - \finger 2 }              % Takt 67
-  <g, g'>                                          % Takt 68
+  <e' e'>-\markup { \finger 5 - \finger 4 }        % TAKT 66
+  d-\markup { \finger 5 - \finger 2 }              % TAKT 67
+  <g, g'>                                          % TAKT 68
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . -2)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
-  c-\markup { \finger 2 - \finger 5 } ~            % Takt 69
-  <c c'>                                           % Takt 70
+  #'((fixed-alignment-extra-space . -2) (Y-offset . -1)) % mit Zeilen-Korrektur
+  %#'((fixed-alignment-extra-space . -2))                 % ohne Zeilen-Korrektur
+  c-\markup { \finger 2 - \finger 5 } ~            % TAKT 69
+  <c c'>                                           % TAKT 70
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -1) (Y-offset . 23.5)) % mit Zeilen-Korrektur
+  #'((fixed-alignment-extra-space . -1) (Y-offset . 25)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . -1))                 % ohne Zeilen-Korrektur
-  c-\markup { \finger 3 - \finger 2 }              % Takt 71
-  <g g'>                                           % Takt 72
+  c-\markup { \finger 3 - \finger 2 }              % TAKT 71
+  <g g'>                                           % TAKT 72
+  <g g'> ~                                         % TAKT 73
+  <g g'>                                           % TAKT 74
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 49.3)) % mit Zeilen-Korrektur
+  #'((fixed-alignment-extra-space . 5) (Y-offset . 82)) % mit Zeilen-Korrektur
+  %#'((fixed-alignment-extra-space . 5))                 % ohne Zeilen-Korrektur
+  <g g'> ~                                         % TAKT 75
+  <g g'>                                           % TAKT 76
+  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  #'((fixed-alignment-extra-space . 0) (Y-offset . 112)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
-  <g g'> ~                                         % Takt 73
-  <g g'>                                           % Takt 74
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 1) (Y-offset . 77.1)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 1))                 % ohne Zeilen-Korrektur
-  <g g'> ~                                         % Takt 75
-  <g g'>                                           % Takt 76
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . 0) (Y-offset . 103.5)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
-  <c, c'> \PR ~                                    % Takt 77
-  <c c'>                                           % Takt 78
-  \ExtraSPace #(Pedal 6 2 #t)<c c'>\fermata \PH    % Takt 79
+  <c, c'> \PR ~                                    % TAKT 77
+  <c c'>                                           % TAKT 78
+  \ExtraSPace #(Pedal 6 2 #t)<c c'>\fermata \PH    % TAKT 79
 }
 
 MIDIrechts = \context Staff \relative c'{
@@ -4499,7 +4476,6 @@ sPR = { s16\sustainDown }
 rPH = { d16\rest\sustainUp }
 
 pedalA = \context Staff \relative c,{
-  \context Voice = "pedal"
   \override Voice.Rest #'transparent = ##t
   \override NoteColumn #'force-hshift = #0
   \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
@@ -4555,8 +4531,8 @@ pedalA = \context Staff \relative c,{
   s \Y \halbeNote \Y #(Pedal .4 1 #t)\rPH % 50
   \sPR \Y \halbeNote \Y \rPH % 51
   \sPR \Y \viertel \Y #(Pedal .4 0 #t)\rPH#(Pedal 1.5 0 #t)\rPR \ZZ#(Pedal .4 2.5 #t)\rPH % 52 % 3/4
-  #(Pedal .9 .5)\sPR \Y \Y #(Pedal .7 0 #t)\rPH s \Y s \Y % 53
-  #(Pedal .9 .5)\sPR \Y \halbeNote \Y #(Pedal .5 2 #t)\rPH % 54
+  \sPR \Y \Y #(Pedal .7 0 #t)\rPH s \Y s \Y % 53
+  \sPR \Y \halbeNote \Y #(Pedal .5 2 #t)\rPH % 54
   \sPR \Y \halbeNote \Y #(Pedal .9 .3 #t)\rPH % 55
   \sPR \Y \viertel \Y #(Pedal .5 1 #t)\rPH#(Pedal .9 1 #t)\rPR \ZZ#(Pedal .5 1 #t)\rPH % 56 % 3/4
   #(Pedal .9 1 #t)\sPR \Y \halbeNote \viertel % 57
@@ -4564,10 +4540,10 @@ pedalA = \context Staff \relative c,{
   #(Pedal .9 -.5 #t)\sPR \Y \halbeNote \Y #(Pedal .5 -.5 #t)\rPH % 59
   #(Pedal .9 -.5 #t)\sPR \Y \Y #(Pedal .5 -.5 #t)\rPH#(Pedal 1.1 -.5 #t)\rPR\ZZ
   #(Pedal .5 -.5 #t)\rPH#(Pedal 1.1 -.5 #t)\sPR\ZZ#(Pedal .5 -.5 #t)\rPH % 60 % 1/2
-  #(Pedal .9 -.1 #t)\sPR \Y \halbeNote \Y #(Pedal .5 0 #t)\rPH % 61
-  #(Pedal .9 -.1 #t)\sPR \Y \halbeNote \Y #(Pedal .5 0 #t)\rPH % 62
-  #(Pedal .9 -.3 #t)\sPR \Y \halbeNote \Y #(Pedal .5 .2 #t)\rPH % 63
-  #(Pedal .9 -.3 #t)\sPR \Y \Y #(Pedal .5 0 #t)\rPH#(Pedal 1.1 0 #t)\rPR \Y \Y #(Pedal .5 0 #t)\rPH % 64 % 1/2
+  \sPR \Y \halbeNote \Y #(Pedal .5 0 #t)\rPH % 61
+  \sPR \Y \halbeNote \Y #(Pedal .5 0 #t)\rPH % 62
+  #(Pedal .9 -.2 #t)\sPR \Y \halbeNote \Y #(Pedal .5 .3 #t)\rPH % 63
+  #(Pedal .9 -.2 #t)\sPR \Y \Y #(Pedal .5 0 #t)\rPH#(Pedal 1.1 0 #t)\rPR \Y \Y #(Pedal .5 0 #t)\rPH % 64 % 1/2
   \sPR \Y \halbeNote \viertel % 65
   s \Y \halbeNote \Y #(Pedal .5 1.5 #t)\rPH % 66
   #(Pedal .9 1.5 #t) \sPR \Y \halbeNote \Y #(Pedal .9 2 #t)\rPH % 67
@@ -4797,7 +4773,7 @@ linkeDynamik =  \context Staff \relative c{
     >>
   >>
   \layout {
-    \context { \PianoStaff \override VerticalAlignment #'forced-distance = #8.5 }
+    \context { \PianoStaff \override VerticalAlignment #'forced-distance = #9.5 }
     \context { \Score \override SpacingSpanner #'spacing-increment = #1.6 }
   }
 }

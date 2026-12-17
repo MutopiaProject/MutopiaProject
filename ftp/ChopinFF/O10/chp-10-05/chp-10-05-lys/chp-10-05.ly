@@ -53,7 +53,7 @@
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \header {
-  filename      =       "chp-10-05-a4.ly"
+  filename      =       "chp-10-05.ly"
   title         =       \markup \fontsize #1 { Etüde Ges-Dur }
   subtitle      =       "„Schwarze Tasten“"
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
@@ -83,17 +83,17 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 #(set-global-staff-size 20)
 
 \paper{
-  % letter
-  top-margin = .6\cm                  % letter
-  left-margin = 1\cm                  % letter
-  line-width = 19.59\cm               % letter
-  after-title-space = 12\cm           % letter
-  % fuer sichtbares midi:             % letter
-  %between-system-padding = #30       % letter
-  bottom-margin = .6\cm               % letter
-  % fuer midi auskommentieren:        % letter
-  system-count = #28                  % letter
-}                                     % letter
+  % A4
+  top-margin = .6\cm            % A4
+  left-margin = 1\cm            % A4
+  line-width = 19.3\cm          % A4
+  after-title-space = 12\mm     % A4
+  % fuer sichtbares midi:        % A4
+  %between-system-padding = #30  % A4
+  bottom-margin = .6\cm         % A4
+  % fuer midi auskommentieren:   % A4
+  system-count = #28            % A4
+}                               % A4
 
 global = { \key ges \major \time 2/4 s2*85 \bar "|." }
 

@@ -3,7 +3,7 @@
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \header {
-  filename      =       "chp-28-04-a4.ly"
+  filename      =       "chp-28-04.ly"
   title         =       \markup \fontsize #1 { Prélude e-moll }
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
   opus          =       \markup \center-align { \fontsize #-11 " " \normalsize "Opus 28 Nr. 4" }
