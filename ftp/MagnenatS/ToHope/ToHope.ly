@@ -9,7 +9,7 @@
     \center-align
     {
       \line { "©" \with-url #"http://stephane.magnenat.net" "Stéphane Magnenat" "2007 - stephane" \italic at magnenat \italic dot net }
-      \small \line { "This creation is released under a " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution-Share Alike 3.0" "license."}
+      \small \line { "This creation is released under a " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution-Share Alike 4.0" "license."}
     }
   }
   license = "CC-BY-SA-4.0"
