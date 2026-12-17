@@ -90,6 +90,6 @@
       };
 
       # Server of "make serve" besides
-      shell.packages = programs ++ [ pkgs.python3 ];
+      shell.packages = programs ++ [ pkgs.miniserve ];
     };
 }
