@@ -37,7 +37,8 @@
 ;;; catalog/typesetters.scm, and its instruments and styles from the words
 ;;; of its instrument and style fields, as catalog/schema.scm matches them
 ;;; to the entries of catalog/instruments.scm and catalog/styles.scm.  The
-;;; lists are sorted, and the pieces by path.
+;;; lists are sorted, but the collections, which keep the order of
+;;; catalog/collections.scm, and the pieces by path.
 
 (use-modules (ice-9 match)
              (ice-9 textual-ports)
@@ -53,6 +54,7 @@
 (primitive-load "catalog/typesetters.scm")
 (primitive-load "catalog/instruments.scm")
 (primitive-load "catalog/styles.scm")
+(primitive-load "catalog/collections.scm")
 
 ;; Value of KEY in ALIST, or #f
 (define (ref alist key)
@@ -167,29 +169,11 @@
 
 ;;; Collections
 
-;; Collections of catalog/collections.dat, one per line as KEY:TITLE:IDS
-;; with the Mutopia IDs separated by commas.  A line in another form is
-;; left out.
-(define (collection-of line)
-  (let* ((first (string-index line #\:))
-         (last (string-rindex line #\:))
-         (ids (and first (substring line (1+ last)))))
-    (and first
-         (> first 0)
-         (> last first)
-         (string-every (char-set-adjoin ascii-digits #\, #\space) ids)
-         `((key . ,(substring line 0 first))
-           (title . ,(string-trim (substring line (1+ first) last)))
-           (ids . ,(filter-map (lambda (id)
-                                 (and (string-any ascii-digits id)
-                                      (string->number (string-trim-both id))))
-                               (string-split ids #\,)))))))
-
+;; Collections of catalog/collections.scm, each with its key as a string
 (define collections
-  (filter-map collection-of
-              (string-split (call-with-input-file "catalog/collections.dat"
-                              get-string-all)
-                            #\newline)))
+  (map (match-lambda
+         ((key . entry) (acons 'key (symbol->string key) entry)))
+       (collection-entries)))
 
 ;;; Pieces
 

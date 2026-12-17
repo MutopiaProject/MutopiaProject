@@ -17,7 +17,7 @@ COMPOSERS := catalog/schema.scm catalog/composers.scm
 TYPESETTERS := catalog/typesetters.scm
 INSTRUMENTS := catalog/instruments.scm
 STYLES := catalog/styles.scm
-COLLECTIONS := catalog/collections.dat
+COLLECTIONS := catalog/collections.scm
 SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
