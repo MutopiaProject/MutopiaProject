@@ -18,6 +18,7 @@ where make reuses the pieces of earlier builds.
 
 @menu
 * Pieces::                      Engraving the pieces.
+* Books::                       Engraving the books of the collections.
 * Website::                     Building the website.
 * Deployment::                  How CI deploys the website.
 @end menu
@@ -123,22 +124,101 @@ and the pieces whose instrument or style field matches no entry in
 at the first of these checks that fails, and @samp{make --keep-going
 check} runs them all.
 
+@node Books
+@section Books
+
+A collection with a file @file{collections/@var{key}/book.ly} has a
+book, a LilyPond book of score files of its pieces, which the page of
+the collection publishes as A4 and US letter PDFs.  The book includes
+@file{collections/book.ily}, gives the title of the PDF, which a browser
+shows, in the @code{pdftitle} field of a @code{\header} at the top
+level, opens with a @code{\bookpart} that holds its title page and any
+front matter, and names each score file with @code{\piece} and its path
+relative to @file{ftp/}, as @file{collections/sorop2/book.ly} begins:
+
+@example
+\version "2.26.0"
+\include "../book.ily"
+
+\header @{
+  pdftitle = "Six divertissements pour la guitare, Opus 2"
+@}
+
+\bookpart @{
+  \header @{
+    title = "Six divertissements pour la guitare"
+    subtitle = "Opus 2"
+    composer = "Fernando Sor"
+    tagline = ##f
+  @}
+  \markup \null
+@}
+
+\piece "SorF/O2/sor_op2_1/sor_op2_1.ly"
+\piece "SorF/O2/sor_op2_2/sor_op2_2.ly"
+@dots{}
+@end example
+
+A book names score files rather than pieces, so that it can take the
+score of a piece without its parts.  Each score file starts on a new
+page with the titles of its header, and the page numbers run on through
+the book.  The footer of each score file shows the copyright of its
+header on its first page and the tagline on its last.  Of the
+@code{\paper} settings of a score file only the staff size is kept, and
+a score that gives MIDI only is left out.  The book sets no paper size.
+
+@samp{make books} engraves each book with
+@file{build-aux/engrave-book.sh} into
+@file{build/books/@var{key}/@var{key}-a4.pdf} and
+@file{@var{key}-let.pdf}, with @option{--define-default=paper-size=a4}
+and @option{--define-default=paper-size=letter}.  LilyPond takes the
+score files from the copies in @file{build/ly/}, after any conversion,
+and includes @file{catalog/composers.ily}, as for a piece whose files
+set no @code{composer} field.  make engraves a book again when one of
+its pieces is engraved again or when the book,
+@file{collections/book.ily}, or the script changes, and leaves out a
+book whose pieces are not all in the build, as with @code{PIECES_UNDER}.
+@samp{make check} lists the books that did not engrave, with their logs
+in @file{build/books/}, and in a build of every piece, the books that
+name a score file of no piece.
+
+To engrave one book, @code{PIECES_UNDER} names the directories of its
+pieces:
+
+@example
+nix develop --command make PIECES_UNDER=ftp/SorF/O1 books
+@end example
+
+Once make has engraved its pieces, LilyPond also compiles a book by hand
+in its directory, or from @file{ftp/} with @option{--include=../../ftp}
+when its pieces need no conversion:
+
+@example
+cd collections/sorop1
+lilypond --include=../../build/ly --include=../../catalog \
+  --define-default=include-settings=composers.ily \
+  --define-default=paper-size=a4 book.ly
+@end example
+
 @node Website
 @section Website
 
 @samp{make site} builds the website from the metadata of the pieces, the
 composers, the typesetters, the instruments, the styles, and the
-collections in @file{catalog/}, and the files of the collections in
-@file{collections/} with
+collections in @file{catalog/}, the files of the collections in
+@file{collections/}, and the books with
 @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
 for search with @uref{https://pagefind.app/, Pagefind}.
 
 The page of a collection shows its description.  The files of
-@file{collections/@var{key}} go beside the page, where the relative
-links of the description lead.  In place of each LilyPond file goes an
-SVG image of the same name, which LilyPond engraves from it and crops to
-the music, for the description to show, as the notes of mozstrq show
-their bars.
+@file{collections/@var{key}} but its book, the files that LilyPond
+writes for the book, and hidden files go beside the page, where the
+relative links of the description lead.  In place of each other LilyPond
+file goes an SVG image of the same name, which LilyPond engraves from it
+and crops to the music, for the description to show, as the notes of
+mozstrq show their bars.  The PDFs of the book of the collection go
+there too, and the page links them between the description and the
+pieces (@pxref{Books}).
 
 @samp{make serve} serves @file{dist/} with miniserve on
 @url{http://localhost:8000}, or on another port with @samp{make serve
@@ -191,12 +271,13 @@ variables.
 
 On every push to master, CI splits the pieces over 16 jobs by a hash of
 their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the
-stamps, the metadata, the logs, and the engraved pieces of its share in
-a cache, so that it engraves only the pieces that changed, removes the
-outputs of deleted pieces with @samp{make prune}, and passes its output
-on with @samp{make pack}.  One more job runs @samp{make unpack} on the
-outputs of all of them, then @samp{make site}, @samp{make summary}, and
-@samp{make --keep-going check}, whose failures do not stop the
+stamps, the metadata, the logs, the engraved pieces, and the copies that
+LilyPond compiled of its share in a cache, so that it engraves only the
+pieces that changed, removes the outputs of deleted pieces with
+@samp{make prune}, and passes its output on with @samp{make pack}.  One
+more job runs @samp{make unpack} on the outputs of all of them, then
+@samp{make site}, which engraves the books as well, @samp{make summary},
+and @samp{make --keep-going check}, whose failures do not stop the
 deployment, and a last job deploys @file{dist/} to GitHub Pages.  The
 source of GitHub Pages in the settings of the repository is GitHub
 Actions.
