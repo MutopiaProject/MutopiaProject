@@ -11,5 +11,6 @@
   maintainerEmail = "seng_liang@hotmail.com"
   lastupdated = "2006-02-21"
 
-  footer = "Mutopia-2006/02/25-686"
+  publishDate = "2006-02-25"
+  mutopiaId = "686"
 }

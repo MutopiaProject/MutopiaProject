@@ -71,9 +71,9 @@ often have:
 @item
 @samp{piece upgrade} cannot convert a piece that has no @code{\version}
 statement.  Add one with a guess, such as the release of LilyPond that
-was current when the piece was published, by the date in its
-@code{footer}, and run @samp{piece upgrade} again.  If the conversion
-fails, try another release.
+was current when the piece was published, by its @code{publishDate}, and
+run @samp{piece upgrade} again.  If the conversion fails, try another
+release.
 
 @item
 A file in relative mode written for LilyPond 1.8 or earlier stops the

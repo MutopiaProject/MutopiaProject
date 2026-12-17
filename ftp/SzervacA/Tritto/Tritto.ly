@@ -81,7 +81,8 @@
   maintainer = "SZERVÁC Attila"
   maintainerWeb = "http://321.hu"
   moreInfo = "The composer has licensed this piece jointly under the GPLv3 and Creative Commons Attribution-ShareAlike 3.0 licenses, and it may be distributed under the terms of either."
-  mutopiafooter = "Mutopia-2007/09/20-1036"
+  publishDate = "2007-09-20"
+  mutopiaId = "1036"
 }
 
 q=\relative{

@@ -13,5 +13,6 @@
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   lastupdated = "2006-02-16"
 
-  footer = "Mutopia-2006/04/16-737"
+  publishDate = "2006-04-16"
+  mutopiaId = "737"
 }

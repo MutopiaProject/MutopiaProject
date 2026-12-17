@@ -94,10 +94,10 @@ catalog=$PWD/catalog
 # Header fields that the site reads, which prefers a field mutopiaX to X
 fields=(title subtitle composer opus poet lyricist instrument style source
   license licence copyright date metre meter arranger maintainer
-  maintainerEmail maintainerWeb moreInfo lastupdated footer)
+  maintainerEmail maintainerWeb moreInfo lastupdated publishDate mutopiaId)
 mutopia_fields=(title composer opus poet lyricist instrument style source
   license copyright date metre meter arranger maintainer maintainerEmail
-  maintainerWeb moreInfo footer)
+  maintainerWeb moreInfo)
 
 # LilyPond evaluates this Scheme to write the header fields named with
 # --header to NAME.header, as an association list of each field that has
