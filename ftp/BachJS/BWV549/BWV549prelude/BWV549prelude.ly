@@ -33,7 +33,7 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
   date = "1708 1717"
   source = "Free Sheetmusic Library www.bh2000.net/score"
   style = "Baroque"
-  mutopiacopyright = "Public Domain"
+  license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-12"

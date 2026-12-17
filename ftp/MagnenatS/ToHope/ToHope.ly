@@ -12,7 +12,7 @@
       \small \line { "This creation is released under a " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution-Share Alike 3.0" "license."}
     }
   }
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-4.0"
   mutopiacomposer = "MagnenatS"
   mutopiainstrument = "Voice (SATB)"
   date = "2007"

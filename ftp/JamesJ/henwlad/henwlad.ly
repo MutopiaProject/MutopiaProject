@@ -19,7 +19,6 @@
   mutopiacomposer = "JamesJ"
   mutopiainstrument = "Voice"
   style = "Song"
-  mutopiacopyright = "Public Domain"
   license = "CC0-1.0"
 
   footer = "Mutopia-2007/07/30-1017"

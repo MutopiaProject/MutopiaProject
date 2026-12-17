@@ -16,7 +16,7 @@
   date = "1802"
   source = "Berners, 1908 (edited by A. Winterberger)"
   style = "Classical"
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 2.5"
+  license = "CC-BY-SA-4.0"
 
   maintainer = "Stewart Holmes"
   maintainerEmail = "stewart@stewartholmes.com"

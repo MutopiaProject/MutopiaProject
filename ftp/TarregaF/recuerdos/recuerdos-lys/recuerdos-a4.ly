@@ -55,7 +55,7 @@ padMarkup = #(define-music-function (parser location padding) (number?)
   copyright = \markup { \teeny \center-align { "Copyright © 2009" "Licensed under the Creative Commons Attribution-ShareAlike 3.0 License" "http://creativecommons.org/licenses/by-sa/3.0." } }
   tagline = \markup { \teeny \center-align { "Typeset by Stewart Holmes" "Music from The Mutopia Project (www.mutopiaproject.org)" "Engraving by Lilypond (www.lilypond.org)" } }
   footer = "Mutopia-2009/05/09-810"
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "CC-BY-SA-4.0"
 
   printlink = "http://www.stewartholmes.com/publishing/viewpiece.php?piece_id=1"
 }

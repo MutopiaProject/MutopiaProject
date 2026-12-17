@@ -8,7 +8,7 @@
   date = "August 27, 2007"
   source = "Typeset from the manuscript by permission of the composer"
   style = "Romantic"
-  mutopiacopyright = "Creative Commons Attribution 3.0"
+  license = "CC-BY-4.0"
   maintainer = "Silas Brown"
   maintainerWeb="http://ssb22.user.srcf.net/"
   footer = "Mutopia-2007/10/06-1038"
