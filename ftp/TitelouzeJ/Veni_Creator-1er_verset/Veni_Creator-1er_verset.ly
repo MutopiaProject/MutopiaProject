@@ -30,7 +30,6 @@ global =  {
 
 staffUp = {
   \context Staff = "up"   \stemDown\tieDown
-  \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
 }
 staffDown = {
   \context Staff = "down"   \stemUp\tieUp
@@ -287,7 +286,6 @@ choral=\lyricmode{
         \context Staff = "down" <<
           \global
           \clef bass
-          \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-2 . 2)
           \set Staff.midiInstrument = "Church organ"
           \tenor
           \basso
