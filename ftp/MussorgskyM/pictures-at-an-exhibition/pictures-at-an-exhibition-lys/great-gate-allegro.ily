@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 \include "shape-tie-column.ily"
 
@@ -11,7 +11,7 @@ forceShiftBack = \override NoteColumn.force-hshift = #-9.5
 forceShiftOn = \override NoteColumn.force-hshift = #1.2
 ignoreClash = \override NoteColumn.ignore-collision = ##t
 omitDynamics = \once \omit Staff.DynamicText
-noDash = \override DynamicTextSpanner #'dash-period = #-1.0
+noDash = \override DynamicTextSpanner.dash-period = #-1.0
 
 staffUp = \change Staff = "up"
 staffDown = \change Staff = "down"
@@ -23,7 +23,7 @@ adjustOctaveTie =
 
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
-  \mark \markup { \musicglyph #"scripts.ufermata" }
+  \mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 allegroUpper = \relative c' {
