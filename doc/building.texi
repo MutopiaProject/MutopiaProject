@@ -134,6 +134,19 @@ composer, instrument, style, and typesetter, and lists the other
 categories by their number of pieces.  The address of the page holds the
 search, as in @samp{search/?q=bach&type=composer}.
 
+The scripts in @file{site/static/js/} are free software under the GNU
+General Public License, version 3 or later, as GNU recommends for
+JavaScript in
+@uref{https://www.gnu.org/software/librejs/free-your-javascript.html,
+Setting Your JavaScript Free}, with a copy of the license in
+@file{site/static/js/COPYING}.  Each opens and closes with the
+@code{@@license} comments that
+@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The
+page @file{javascript/}, which the footer of every page links to, lists
+them with the two scripts that Pagefind writes, which are under the
+Expat license, as JavaScript Web Labels, so that LibreJS runs every
+script of the website.
+
 The website includes this manual as one HTML page at @file{manual/},
 which @file{doc/Makefile} builds (@pxref{Manual}).
 
