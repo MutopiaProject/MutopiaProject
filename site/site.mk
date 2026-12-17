@@ -103,4 +103,4 @@ site: $(DIST)/index.html ## Build the website into $(DIST)
 
 .PHONY: serve
 serve: site ## Serve $(DIST) on http://localhost:8000
-	python3 -m http.server --directory $(DIST) 8000
+	miniserve --index=index.html --port=8000 $(DIST)
