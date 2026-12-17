@@ -30,7 +30,6 @@ global = {
   #(revert-auto-beam-setting '(end 1 32 6 8) 5 8)
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 \paper {

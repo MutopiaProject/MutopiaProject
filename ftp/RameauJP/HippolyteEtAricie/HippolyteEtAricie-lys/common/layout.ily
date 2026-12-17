@@ -15,11 +15,9 @@
        (cons '("relied-book" . (cons (* 209.55 mm) (* 273.1 mm)))
              paper-alist))
 
-#(cond ((ly:get-option 'letter) (*paper-size* 'letter))
+#(cond ((equal? (ly:get-option 'paper-size) "letter") (*paper-size* 'letter))
        ((ly:get-option 'relied-book) (*paper-size* 'relied-book))
        (else (*paper-size* 'a4)))
-
-#(set-default-paper-size (symbol->string (*paper-size*)))
 
 
 \paper {

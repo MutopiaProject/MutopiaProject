@@ -382,8 +382,6 @@ PianoBas = \relative do {
   mib2 r4\fermata
 }
 
-\paper{#(set-paper-size "a4")}
-
 \score {
   <<
     \new Staff = Irene

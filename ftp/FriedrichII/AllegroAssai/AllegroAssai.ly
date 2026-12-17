@@ -997,7 +997,5 @@ staffCello = \new Staff  {
   }
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 \paper {
 }

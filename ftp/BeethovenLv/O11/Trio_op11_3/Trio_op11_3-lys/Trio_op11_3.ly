@@ -66,5 +66,4 @@
   top-margin = 0\cm
   bottom-margin = 0.5\cm
   left-margin = 1.5\cm
-  paper-width = 22\cm
 }

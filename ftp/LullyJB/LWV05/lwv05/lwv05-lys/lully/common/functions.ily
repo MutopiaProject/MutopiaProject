@@ -5,10 +5,10 @@
 %% Paper size
 %%
 %% Default is A4
-%% -d letter to use letter paper size.
+%% -dpaper-size=letter to use letter paper size.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-#(define *use-letter-paper* (make-parameter (ly:get-option 'letter)))
+#(define *use-letter-paper* (make-parameter (equal? (ly:get-option 'paper-size) "letter")))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% \global auto include

@@ -23,8 +23,6 @@
 
 \include "deutsch.ly"
 
-#(set-default-paper-size "a4" 'landscape)
-
 global = {
   \key h \minor
   \time 2/4

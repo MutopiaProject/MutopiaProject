@@ -35,8 +35,6 @@ global = {
   ragged-last-bottom = ##t
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 halsup        = { \stemUp \tieUp }
 halsdown      = { \stemDown \tieDown }
 halsneutral   = { \stemNeutral \tieNeutral }

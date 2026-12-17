@@ -34,17 +34,14 @@ al = {} te = {} ba = {} nu = {}
 
 \paper {
   %annotate-spacing = ##t
-  top-margin = 2\mm
   head-separation = 0\mm
   page-top-space = 0\mm
-  system-count = 6
   ragged-bottom=##f
   ragged-last-bottom=##f
   tagline= ##f
 
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18.2)
 
 global = {

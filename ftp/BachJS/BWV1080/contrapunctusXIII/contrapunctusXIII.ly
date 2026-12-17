@@ -1,6 +1,5 @@
 \version "2.8.0"
 
-#(set-default-paper-size "a4")
 %#(set-default-paper-size "letter")
 #(set-global-staff-size 18)
 

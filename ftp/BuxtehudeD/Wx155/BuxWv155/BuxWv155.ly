@@ -19,7 +19,6 @@
   tagline = ##f
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 17)
 
 \paper {

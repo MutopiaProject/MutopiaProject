@@ -21,8 +21,6 @@
   tagline = ##f
 }
 
-#(set-default-paper-size "a4")
-
 \paper {
   print-page-number = ##f
   systems-per-page = 5

@@ -46,9 +46,6 @@
 }
 
 %% Paper size
-#(set-default-paper-size (if (*use-letter-paper*)
-                             "letter"
-                             "a4"))
 
 \paper {
   #(define page-breaking naive-page-breaks)

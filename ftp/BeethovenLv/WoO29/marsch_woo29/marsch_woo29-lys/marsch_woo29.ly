@@ -80,5 +80,4 @@
 \paper {
   after-title-space = 2\cm
   left-margin = 2.0\cm
-  paper-width = 22\cm
 }

@@ -45,7 +45,6 @@ global = {
   page-top-space     = 0.7\cm
 }
 
-#(set-default-paper-size "a4" 'landscape)
 %#(set-global-staff-size 18)
 
 sopran = {

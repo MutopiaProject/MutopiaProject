@@ -9,7 +9,6 @@
 neueZeile = { }
 neueSeite = { }
 
-#(set-default-paper-size "a4")
 #(set-global-staff-size 18)
 
 \include "flute_1.ly"

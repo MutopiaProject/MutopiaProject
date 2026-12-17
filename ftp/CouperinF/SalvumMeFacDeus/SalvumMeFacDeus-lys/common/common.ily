@@ -38,9 +38,6 @@
 }
 
 %% Paper size
-#(set-default-paper-size (if (*use-letter-paper*)
-                             "letter"
-                             "a4"))
 
 \paper {
   after-title-space = 10 \mm

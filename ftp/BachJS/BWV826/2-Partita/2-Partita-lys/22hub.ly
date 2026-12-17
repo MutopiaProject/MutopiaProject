@@ -4,10 +4,6 @@
 
 \version "2.8.4"
 
-\paper {
-  #(set-paper-size "letter")
-}
-
 % The following file is so I can write things
 % like fs for f# and bf for b-flat.
 \include "english.ly"

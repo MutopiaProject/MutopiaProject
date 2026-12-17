@@ -42,7 +42,6 @@ global = {
   ragged-last-bottom = ##f
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 halsup        = { \stemUp \tieUp \slurUp }
