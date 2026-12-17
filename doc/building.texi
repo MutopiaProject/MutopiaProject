@@ -29,10 +29,11 @@ where make reuses the pieces of earlier builds.
 @file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source,
 and a preview of each.  A piece that declares an older LilyPond version
 is converted with @command{convert-ly} in a scratch copy, and the files
-in @file{ftp/} stay as they are.  make engraves a piece again only when
-its files, LilyPond, the engraving script, or the names that
-@file{catalog/composers.scm} gives its composers change, whatever the
-modification times of the files.  It reads the files of the working
+in @file{ftp/} stay as they are.  The copy that LilyPond compiled,
+converted or not, stays in @file{build/ly/}.  make engraves a piece
+again only when its files, LilyPond, the engraving script, or the names
+that @file{catalog/composers.scm} gives its composers change, whatever
+the modification times of the files.  It reads the files of the working
 tree, so that an untracked file in the directory of a piece, such as a
 log, goes into the published archive of its sources, where @samp{nix
 build} sees only the files that Git tracks.

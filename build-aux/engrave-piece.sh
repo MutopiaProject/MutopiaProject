@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage: engrave-piece.sh PIECE OUTDIR META LOG
+# Usage: engrave-piece.sh PIECE OUTDIR META LOG LYDIR
 #
 # Engraves the piece at ftp/PIECE and writes the files that the Mutopia
 # Project publishes for it into OUTDIR, replacing what was there:
@@ -50,15 +50,17 @@
 # each paper size, and the seconds that it took, each on a line of its
 # own.  A piece whose files declare a LilyPond version of an older series
 # is converted with convert-ly in a scratch copy first, and the published
-# source keeps the version of the repository.  When LilyPond fails, META
-# records the failure and OUTDIR is left out, and the script still
-# succeeds, so that make goes on to the next piece and does not retry a
-# failed piece until its files change.
+# source keeps the version of the repository.  The copy that LilyPond
+# compiled, converted or not, goes to LYDIR, from which the books of the
+# collections take the scores of the piece.  When LilyPond fails, META
+# records the failure and OUTDIR and LYDIR are left out, and the script
+# still succeeds, so that make goes on to the next piece and does not
+# retry a failed piece until its files change.
 
 set -o errexit -o nounset -o pipefail
 
-if (($# != 4)); then
-  printf 'Usage: engrave-piece.sh PIECE OUTDIR META LOG\n' >&2
+if (($# != 5)); then
+  printf 'Usage: engrave-piece.sh PIECE OUTDIR META LOG LYDIR\n' >&2
   exit 2
 fi
 piece=${1#ftp/}
@@ -66,6 +68,7 @@ piece=${piece%/}
 outdir=$2
 meta=$3
 log=$4
+lydir=$5
 name=${piece##*/}
 src=ftp/$piece
 
@@ -229,7 +232,13 @@ convert_tree() {
       from=(--from="$lowest" --no-version)
     fi
     if [[ $(series_of "$version") != "$series" ]]; then
-      convert-ly --loglevel=WARN --edit "${from[@]}" "$file" </dev/null || status=1
+      # Without the backup that convert-ly leaves, FILE~, which would go
+      # into the compiled copy
+      if convert-ly --loglevel=WARN --edit "${from[@]}" "$file" </dev/null; then
+        rm --force -- "$file~"
+      else
+        status=1
+      fi
     fi
   done < <(sources_under "$dir")
   return "$status"
@@ -506,11 +515,13 @@ fi
 
 if [[ $status == ok ]]; then
   mkdir --parents -- "$(dirname -- "$outdir")"
-  rm --recursive --force -- "$outdir"
+  rm --recursive --force -- "$outdir" "$lydir"
   mv -- "$out" "$outdir"
+  mkdir --parents -- "$(dirname -- "$lydir")"
+  mv -- "$dir" "$lydir"
   printf 'engraved %s%s\n' "$piece" "$([[ $converted == true ]] && printf ' (converted from %s)' "$lowest")"
 else
-  rm --recursive --force -- "$outdir"
+  rm --recursive --force -- "$outdir" "$lydir"
   printf 'FAILED %s, see %s\n' "$piece" "$log" >&2
 fi
 mv -- "$meta.tmp" "$meta"
