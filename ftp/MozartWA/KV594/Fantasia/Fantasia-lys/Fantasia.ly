@@ -86,7 +86,6 @@
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #4.9
     }
   } %end layout
   \midi {
