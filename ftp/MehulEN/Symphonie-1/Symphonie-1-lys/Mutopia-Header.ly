@@ -1,7 +1,7 @@
 \header {
   mutopiatitle = "Symphonie en sol mineur"
   mutopiacomposer = "MehulEN"
-  mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, Horn, Timpani, Violin, Alto, Cello, DoubleBass"
+  mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, Horn, Timpani, Violin, Viola, Cello, DoubleBass"
   source = "Meysenberg - Paris - circa 1825"
   style = "Romantic"
   license = "CC0-1.0"
