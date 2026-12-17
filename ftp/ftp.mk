@@ -1,14 +1,16 @@
 # Engraving of the pieces, included by the Makefile at the root.
 #
 # Each piece P, a directory under ftp/, gives $(DIST)/ftp/P with the files
-# that the Mutopia Project publishes, and $(BUILD)/meta/P.scm with its
-# metadata.  The metadata is the target: it depends only on the stamp that
-# build-aux/list-pieces.sh writes from the hashes of the files of the
-# piece, so a piece is engraved again exactly when its files, LilyPond,
-# the engraving script, catalog/composers.ily, catalog/schema.scm, or
-# the names of its composers in the catalog change.  A piece that
-# LilyPond fails on is recorded as failed in its metadata and the build
-# goes on; "make check-pieces" lists the failures.
+# that the Mutopia Project publishes, $(BUILD)/meta/P.scm with its
+# metadata, and $(BUILD)/ly/P with the copy of its files that LilyPond
+# compiled, which the books of the collections include.  The metadata is
+# the target: it depends only on the stamp that build-aux/list-pieces.sh
+# writes from the hashes of the files of the piece, so a piece is engraved
+# again exactly when its files, LilyPond, the engraving script,
+# catalog/composers.ily, catalog/schema.scm, or the names of its
+# composers in the catalog change.  A piece that LilyPond fails on is
+# recorded as failed in its metadata and the build goes on;
+# "make check-pieces" lists the failures.
 
 # Only these pieces and the pieces under these directories, such as
 # ftp/BachJS, or every piece when empty
@@ -17,6 +19,7 @@ PIECES_UNDER ?=
 STAMPS := $(BUILD)/stamps
 META := $(BUILD)/meta
 LOGS := $(BUILD)/logs
+LY := $(BUILD)/ly
 
 # Stop before engraving when catalog/composers.scm, which LilyPond loads
 # for every score, does not load, since every piece would then fail and
@@ -41,7 +44,7 @@ endif
 PIECE_META := $(PIECES:%=$(META)/%.scm)
 
 $(META)/%.scm: $(STAMPS)/%.stamp
-	@build-aux/engrave-piece.sh $* $(DIST)/ftp/$* $@ $(LOGS)/$*.log
+	@build-aux/engrave-piece.sh $* $(DIST)/ftp/$* $@ $(LOGS)/$*.log $(LY)/$*
 
 .PHONY: pieces
 pieces: $(PIECE_META) ## Engrave the pieces into $(DIST)/ftp
@@ -84,8 +87,8 @@ SHARDS ?=
 
 .PHONY: pack
 pack: $(PIECE_META) ## Engrave the shard and archive its outputs in $(BUILD)/shard.tar
-	@mkdir --parents -- $(STAMPS) $(META) $(LOGS) $(DIST)/ftp
-	tar --create --file=$(SHARD_TAR) $(STAMPS) $(META) $(LOGS) $(DIST)/ftp
+	@mkdir --parents -- $(STAMPS) $(META) $(LOGS) $(LY) $(DIST)/ftp
+	tar --create --file=$(SHARD_TAR) $(STAMPS) $(META) $(LOGS) $(LY) $(DIST)/ftp
 
 .PHONY: unpack
 unpack: ## Extract the archives of the shards that $(SHARDS) matches
