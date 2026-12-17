@@ -62,7 +62,6 @@
                              "a4"))
 
 \paper {
-  page-top-space = #(* 5 mm)
   left-margin = 15\mm
   right-margin = 15\mm
   #(define line-width (- paper-width (* 30 mm)))
