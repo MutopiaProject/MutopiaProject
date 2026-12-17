@@ -49,18 +49,6 @@ rightAlignMark = #(define-music-function (parser location text padding ) (string
   title = "Adelita"
   composer = "Francisco Tárrega (1852-1909)"
 
-  tagline = \markup 	{
-    \center-align
-    \fontsize #-3.5
-    {
-      \center-align
-      {
-        \fill-line {  "" "Copyright © 2006" "" "Typeset by Stewart Holmes" "" }
-        \fill-line { "" "Music from The Mutopia Project (www.mutopiaproject.org)" "" "Licensed under the Creative Commons Attribution-ShareAlike 2.5 License" "" }
-        \fill-line { "" "Engraving by GNU Lilypond (www.lilypond.org)" "" "http://creativecommons.org/licenses/by-sa/2.5." "" }
-      }
-    }
-  }
   license = "CC-BY-SA-4.0"
   publishDate = "2006-08-21"
   mutopiaId = "808"
