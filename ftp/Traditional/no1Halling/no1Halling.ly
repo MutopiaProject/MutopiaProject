@@ -5,7 +5,6 @@
   arranger="Johan Halvorsen"
   composer="Norwegian folk music"
   title="Nº1. Halling."
-  mutopiatitle="Nº1. Halling."
   mutopiacomposer="Traditional"
   %mutopiapoet=""
   %not set, because there is no lyrics

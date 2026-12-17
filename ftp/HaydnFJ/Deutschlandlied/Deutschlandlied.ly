@@ -119,10 +119,8 @@ LDeutschlandliedC = \lyricmode {
   arranger = "Bearbeitung von Eusebius Mandyczewski (1857–1929)"
   poet = "H. Hoffmann von Fallersleben (1798–1874), 1841"
 
-  mutopiatitle = "Das Lied der Deutschen"
   mutopiacomposer = "HaydnFJ"
   mutopiapoet = "H. Hoffmann von Fallersleben (1798–1874)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1797"
   source = "Leipzig : C. F. Peters, 1915"

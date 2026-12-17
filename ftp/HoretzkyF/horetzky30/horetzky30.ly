@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 30. Sicilian Mariner's Hymn"
   mutopiacomposer = "HoretzkyF"
   mutopiapoet = ""
   mutopiaopus = ""

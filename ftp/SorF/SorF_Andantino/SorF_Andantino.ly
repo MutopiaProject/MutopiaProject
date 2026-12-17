@@ -3,7 +3,6 @@
 \header {
   title = "Andantino"
   composer = "Fernando Sor"
-  mutopiatitle = "Andantino"
   mutopiacomposer = "SorF"
   mutopiainstrument = "Guitar"
   source = "Statens musikbibliotek - The Music Library of Sweden"

@@ -12,7 +12,6 @@
   mutopiatitle = "Ouverture Coriolan"
   mutopiacomposer = "BeethovenLv"
   mutopiaopus = "O62"
-  mutopiainstrument = \instrument
   date = "1807"
 
   source = "Six Great Overtuers in Full Score, Ludwig van Beethoven Dover

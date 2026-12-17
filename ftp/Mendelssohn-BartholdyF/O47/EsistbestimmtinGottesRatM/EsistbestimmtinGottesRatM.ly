@@ -160,7 +160,6 @@ LGottesRatD = \lyricmode {
   arranger = "Bearbeitung von Robert Radecke (1830–1911)"
   poet = "Ernst Freiherr von Feuchtersleben (1806–1849), vor 1826"
 
-  mutopiatitle = "Es ist bestimmt in Gottes Rat"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiapoet = "E. v. Feuchtersleben (1806–1849)"
   mutopiaopus = "Op. 47"

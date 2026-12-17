@@ -21,7 +21,6 @@
   opus = "BWV 646"
   mutopiatitle = "Wo soll ich fliehen hin ?"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 646"
   mutopiainstrument = "Organ"
   date = "1747"
   source = "University of Rochester - Fauré 1917"

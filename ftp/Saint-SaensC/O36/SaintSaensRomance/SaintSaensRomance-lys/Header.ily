@@ -8,7 +8,6 @@
 
   mutopiatitle = "Romance"
   mutopiacomposer = "Saint-SaensC"
-  mutopiaopus = "Op.36"
   mutopiainstrument = "Horn and Piano"
   date = "n.d. 1871"
   source = "D&F 1952"

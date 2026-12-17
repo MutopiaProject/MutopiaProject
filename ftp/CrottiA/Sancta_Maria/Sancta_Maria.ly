@@ -3,7 +3,6 @@
 \header {
   title = "Sancta Maria"
   composer = "Arcangelo Crotti (15??-1606)"
-  mutopiatitle = "Sancta Maria"
   mutopiacomposer = "CrottiA"
   mutopiainstrument = "Voice (S), 2 Cornetts (Violins), Trombone, Basso Continuo"
   source = "Il Primo Libro de' Concerti Ecclesiastici à 1. à 2. à 3 à 4. & à 5. Parte con voci sole, & parte con voci, & Instrumenti di Fr. Archangelo Crotti da Ferrara Agostiniano Eremita Osseruante. Nuouamente composti & dati in luce. - In Venezia, Appresso Giacomo Vincenti 1608."

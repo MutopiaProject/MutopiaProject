@@ -6,7 +6,6 @@
   composer =    "Matteo Carcassi"
   piece =       "Allegro moderato"
 
-  mutopiatitle = "Etude 15"
   mutopiacomposer = "CarcassiM"
   mutopiaopus = "O 60"
   mutopiainstrument = "Guitar"

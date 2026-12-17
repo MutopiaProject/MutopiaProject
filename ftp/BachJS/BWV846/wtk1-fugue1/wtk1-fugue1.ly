@@ -8,7 +8,6 @@
   moreinfo = "This piece was originally entered by Shay Rojansky"
 
   % mutopia headers.
-  mutopiatitle = "Das Wohltemperierte Clavier I, Fuga I"
   mutopiacomposer = "BachJS"
   mutopiaopus = "BWV 846"
   mutopiainstrument = "Harpsichord, Piano"

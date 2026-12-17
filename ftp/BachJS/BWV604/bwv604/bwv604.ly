@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Gelobet seist Du, Jesu Christ"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 604"
   mutopiainstrument = "Organ"
   source = "Autograph"
   style = "Baroque"

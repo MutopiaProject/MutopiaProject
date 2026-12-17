@@ -18,7 +18,6 @@
 
   mutopiapoet = "C. Kingsley (1819-1875)"
   mutopiadate = "1856"
-  mutopiastyle = "Song"
   mutopiasource = "New York: S. T. Gordon"
 
   footer = "Mutopia-2017/11/24-429"

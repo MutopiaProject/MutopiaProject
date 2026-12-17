@@ -101,10 +101,8 @@ LgrimmigTodC = \lyricmode {
   arranger = "Gustav Schreck (1849–1918)"
   poet = "Dichter unbekannt (1604 aufgezeichnet)"
 
-  mutopiatitle = "Der grimmig Tod"
   mutopiacomposer = "SchreckG"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

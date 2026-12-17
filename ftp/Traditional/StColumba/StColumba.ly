@@ -8,7 +8,6 @@
   year = "circa 1868"
   style = "Hymn"
   mutopiacomposer = "Traditional"
-  mutopiatitle = \title
   source = "Book of Common Praise, 1906"
   license = "CC0-1.0"
   maintainer = "Peter Chubb"

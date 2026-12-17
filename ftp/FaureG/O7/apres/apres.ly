@@ -7,7 +7,6 @@
   title = "Après un Rêve"
   poet = "Poésie de Romain Bussine."
   composer = "Gabriel Fauré"
-  mutopiatitle = "Après un Rêve"
   mutopiacomposer = "FaureG"
   mutopiapoet = "R. Bussine (1830-1899)"
   mutopiaopus = "Op. 7"

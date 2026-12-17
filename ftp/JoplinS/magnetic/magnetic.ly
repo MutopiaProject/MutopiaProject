@@ -5,7 +5,6 @@
   composer = "Scott Joplin"
   piece = "INTRO"
 
-  mutopiatitle = "Magnetic Rag"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "c. 1914"

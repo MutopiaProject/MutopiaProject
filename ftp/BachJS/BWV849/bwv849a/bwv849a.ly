@@ -11,7 +11,6 @@
   % mutopia headers.
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium IV"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 849"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Breitkopf & Hartel, 1866"
 

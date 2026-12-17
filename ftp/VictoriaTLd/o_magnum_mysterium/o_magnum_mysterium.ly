@@ -10,7 +10,6 @@
   composer =    "Tomás Luis de Victoria (1549-1611)"
   date = "1572"
 
-  mutopiatitle = "O Magnum Mysterium"
   mutopiacomposer = "VictoriaTLd"
   mutopiapoet = ""
   mutopiainstrument = "Voice"

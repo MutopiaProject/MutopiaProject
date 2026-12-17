@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Der Tag der ist so freudenreich"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 605"
   mutopiainstrument = "Organ"
   source = " Peters 8660 & Autograph"
   style = "Baroque"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Mit Fried und Freud ich fahr dahin"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 616"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Edition Peters 8660"

@@ -1,10 +1,8 @@
 \version "2.16.1"
 
 \header {
-  mutopiatitle = "Die Zufriedenheit"
   mutopiacomposer = "MozartWA"
   mutopiapoet = "Johann Martin Miller (1750-1814)"
-  mutopiaopus = "KV 349"
   mutopiainstrument = "Voice and Piano"
   instrument = \Instrument
   date = "1781/Mar"
@@ -17,7 +15,7 @@
   title = "Die Zufriedenheit"
   subtitle = "Lied für eine Singstimme"
   subsubtitle = "Version with piano accompaniment"
-  poet = "Lyrics: "+\mutopiapoet
+  poet = "Lyrics: Johann Martin Miller (1750-1814)"
   composer = "W. A. Mozart (1756-1791)"
   opus = "KV 349"
 

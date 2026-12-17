@@ -13,7 +13,6 @@
 
   mutopiatitle = "Musicalisches Opfer, Ricercare"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 1079"
   mutopiainstrument = "Harpsichord, Piano"
   date = "1747"
   source = "Breitkopf & Härtel, 1885"

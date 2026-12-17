@@ -36,7 +36,6 @@ midifermata = {\cadenzaOn \tag #'midiOnly {s4.} \cadenzaOff}
 
   mutopiatitle 		= "Fidelio Nr. 4 Aria - Hat man nicht auch Gold beineben"
   mutopiacomposer 	= "BeethovenLv"
-  mutopiaopus 		= "Op. 72b"
   mutopiainstrument 	= "Voice (Bass) and piano"
 
   date 				= "1814/May/26"

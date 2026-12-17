@@ -22,7 +22,6 @@
   opus = "Op. 129 (1795)"
 
   % MUTOPIA HEADERS
-  mutopiatitle = "Rondo A Capriccio"
   mutopiacomposer = "BeethovenLv"
   mutopiaopus = "Op. 129"
   mutopiainstrument = "Piano"

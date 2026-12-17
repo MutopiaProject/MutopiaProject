@@ -16,7 +16,6 @@
   title = "Praeludium Nr. 4"
   subtitle = "\"Sechs kleine Präludien\""
   piece = "Bwv 936"
-  mutopiatitle = "Praeludium Nr. 4"
   composer = "Johann Sebastian Bach (165-1750)"
   mutopiacomposer = "BachJS"
   opus = "BWV 936"

@@ -1,9 +1,7 @@
 \version "2.6.4"
 
 \header {
-  mutopiatitle = "Lobt Gott, ihr Christen allzugleich"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 609"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

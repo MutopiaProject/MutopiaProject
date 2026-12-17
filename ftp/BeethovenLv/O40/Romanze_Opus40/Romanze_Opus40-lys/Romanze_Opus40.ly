@@ -13,7 +13,6 @@
 \header {
   title = "Romanze - Opus 40"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Romanze - Opus 40"
   mutopiacomposer = "BeethovenLv"
   mutopiainstrument = "Violin, Orchestra"
   mutopiaopus = "Op. 40"

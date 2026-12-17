@@ -4,7 +4,6 @@
 \header {
   mutopiatitle = "Gott durch deine Güte"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 600"
   mutopiainstrument = "Organ"
   source = "Autograph"
   style = "Baroque"

@@ -38,10 +38,8 @@
   opus = "Op. 7, No. 1"
   %tagline = ""
 
-  mutopiatitle = "Caligaverunt"
   mutopiacomposer = "NaujalisJ"
   mutopiapoet = ""
-  mutopiaopus = "Op. 7, No. 1"
   mutopiainstrument = "Voice (SATB)"
   date = "19th century"
   source = "C. Witanowski, 1901"

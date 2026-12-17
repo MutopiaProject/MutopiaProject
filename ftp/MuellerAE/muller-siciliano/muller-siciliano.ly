@@ -5,7 +5,6 @@
   title             = "Siciliano"
   composer          = "August Eberhardt Müller (1767-1817)"
   license           = "CC0-1.0"
-  mutopiatitle      = "Siciliano"
   mutopiacomposer   = "MuellerAE"
   mutopiainstrument = "Piano"
   date              = "18th Century"

@@ -24,7 +24,6 @@
 
   mutopiacomposer = "BeethovenLv"
   mutopiaopus = "WoO 59"
-  mutopiatitle = "Für Elise"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2015/11/02-2059"

@@ -10,9 +10,7 @@
   source =	"Bach-Gesellschaft"
 
   mutopiainstrument = "Harpsichord, Piano, Clavichord"
-  mutopiatitle =      "Praeludium 10"
   mutopiacomposer =   "BachJS"
-  mutopiaopus =       "BWV 928"
   maintainerEmail =   "AGarvin@tribalddb.com"
 
   footer = "Mutopia-2013/01/06-63"

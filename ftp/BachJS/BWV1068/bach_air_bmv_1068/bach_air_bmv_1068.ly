@@ -13,7 +13,6 @@
       { \italic "(1685 - 1750)"}
     }
   }
-  mutopiatitle = "Air ('on the G string')"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Flute and Guitar"
   mutopiaopus = "BWV 1068"

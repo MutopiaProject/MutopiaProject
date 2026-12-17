@@ -24,9 +24,6 @@
   license = "CC0-1.0"
 
   mutopiacomposer = "TarregaF"
-  mutopiatitle = "Lágrima"
-  mutopiadate = "1889-1909"
-  mutopiasource = "Madrid: Ildefonso Alier, n.d. Plate 5230 A"
   mutopiainstrument = "2 Guitars"
 
   footer = "Mutopia-2016/01/24-2103"

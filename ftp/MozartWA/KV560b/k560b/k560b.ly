@@ -7,7 +7,6 @@
   subtitle = "Vierstimmiger Kanon (canon for four voices)"
   composer = "W. A. Mozart (1756-1791)"
 
-  mutopiatitle = "O du eselhafter Martin (Jakob)"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 560b"
   mutopiainstrument = "Voice"

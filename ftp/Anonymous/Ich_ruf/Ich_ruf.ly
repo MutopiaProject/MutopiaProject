@@ -4,7 +4,6 @@
 
 \header {
   title = "Ich ruf zu dir, Herr Jesus Christ"
-  mutopiatitle = "Ich ruf zu dir, Herr Jesus Christ"
   mutopiacomposer = "Anonymous"
   mutopiainstrument = "Organ"
   date = "18th C."

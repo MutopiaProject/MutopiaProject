@@ -18,7 +18,6 @@
   maintainerEmail = "physinfoman@ameritech.net"
   lastupdated = "2003-12-07"
   title = "Flee As A Bird"
-  mutopiatitle = "Flee As A Bird"
   poet = "Mrs. Mary S. B. Dana"
   composer = \markup {
     \column {
@@ -33,7 +32,6 @@
   %		\\end{minipage}"
   %
   mutopiapoet = "M. S. B. Dana (1810-1883)"
-  mutopiainstrument = "Voice and Piano"
   style = "Song"
 
   footer = "Mutopia-2005/11/25-376"

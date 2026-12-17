@@ -8,7 +8,6 @@
   piece = "Nicht zu schnell."
   arranger = "opus 48, n° 7"
 
-  mutopiatitle = "Ich grolle nicht"
   mutopiacomposer = "SchumannR"
   mutopiapoet = "H. Heine (1797-1856)"
   mutopiaopus = "Op. 48, No. 7"

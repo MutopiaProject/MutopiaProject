@@ -4,7 +4,6 @@
 \version "2.10.33"
 \header
 {
-  mutopiatitle = "Magnificat"
   mutopiacomposer = "BenoitP"
   mutopiainstrument = "Three Voices and Organ"
   mutopiastyle = "Hymn"

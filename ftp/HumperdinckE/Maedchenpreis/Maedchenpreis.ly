@@ -124,10 +124,8 @@ LMaedchenpreisE = \lyricmode {
   arranger = "bearbeitet von Engelbert Humperdinck (1854–1921)"
   poet = "Volkslied"
 
-  mutopiatitle = "Mädchenpreis"
   mutopiacomposer = "HumperdinckE"
   mutopiapoet = "Traditional"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

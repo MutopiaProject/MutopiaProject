@@ -22,7 +22,6 @@
   mutopiacomposer = "AdamsS"
   mutopiapoet = "Claribel [C. A. Barnard (1830-1869)]"
   mutopiaarranger = " "
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
 
   footer = "Mutopia-2017/11/24-440"

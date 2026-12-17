@@ -10,7 +10,6 @@
   style = "Romantic"
   maintainer = "Thomas Amthor"
   maintainerEmail = "thomas.amthor@gmail.com"
-  mutopiatitle = "Etude"
   mutopiaopus = "Op. 11, Nr. 4"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Piano"

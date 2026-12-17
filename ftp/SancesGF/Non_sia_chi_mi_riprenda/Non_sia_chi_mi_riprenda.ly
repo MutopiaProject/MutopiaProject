@@ -4,7 +4,6 @@
 \header {
   title = "Cantata. Non sia chi mi riprende"
   composer = "G. F. Sances (1600-1679)"
-  mutopiatitle = "Cantata. Non sia chi mi riprende"
   mutopiacomposer = "SancesGF"
   mutopiainstrument = "Voice (Soprano) and Basso Continuo"
   date = "1636"

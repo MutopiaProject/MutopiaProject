@@ -8,7 +8,6 @@
   composer = "The Melody from Morley's Consort Lessons, 1599"
   arranger = "Arranged by J. Frederick Bridge, 1890"
 
-  mutopiatitle = "O Mistress Mine"
   mutopiacomposer = "MorleyT"
   mutopiapoet = "Shakespeare"
   %mutopiaopus = ""

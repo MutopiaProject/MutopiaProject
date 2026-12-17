@@ -11,7 +11,6 @@
   sourceurl = "https://imslp.org/wiki/Come_Again%2C_Sweet_Love_doth_Now_Invite_(Dowland%2C_John)"
   sourceurltwo = "https://vmirror.imslp.org/files/imglnks/usimg/9/96/IMSLP420510-PMLP682488-Dowland-FBS17.pdf"
 
-  mutopiatitle="Come Again"
   mutopiacomposer="DowlandJ"
   mutopiainstrument="Voice (SATB)"
   style="Renaissance"

@@ -97,10 +97,8 @@ LHeideroseC = \lyricmode {
   arranger = "Bearbeitung von Engelbert Humperdinck (1854–1921)"
   poet = "Johann Wolfgang von Goethe (1749–1832), 1771"
 
-  mutopiatitle = "Heidenröslein"
   mutopiacomposer = "WernerH"
   mutopiapoet = "J. W. von Goethe (1749–1832)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1829"
   source = "Leipzig : C. F. Peters, 1915"

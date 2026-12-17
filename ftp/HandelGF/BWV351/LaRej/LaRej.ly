@@ -17,7 +17,6 @@
   mutopiacomposer = "HandelGF"
   mutopiainstrument = "Trumpet, Organ/Piano"
   style = "Baroque"
-  mutopiastyle = "Baroque"
   maintainer = "Cyprien Lecourt"
 
   license = "CC0-1.0"

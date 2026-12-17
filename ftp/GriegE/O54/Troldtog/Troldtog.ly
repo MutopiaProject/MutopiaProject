@@ -10,7 +10,6 @@
   license = "CC0-1.0"
   mutopiatitle = "Troldtog (March of the Dwarfs)"
   mutopiacomposer = "GriegE"
-  mutopiaopus = "Op. 54, No. 3"
   mutopiainstrument = "Piano"
   source = "C.F. Peters, n.d.(ca.1891)"
   style = "Romantic"

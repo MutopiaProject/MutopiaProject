@@ -1,6 +1,5 @@
 \version "2.12.2"
 \header {
-  mutopiatitle = "Großer Gott, wir loben dich"
   mutopiaopus = "op. 135a, No. 10"
   mutopiacomposer = "RegerM"
   mutopiainstrument = "Organ"

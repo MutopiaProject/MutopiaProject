@@ -1,7 +1,6 @@
 \version "2.16.1"
 
 \header {
-  mutopiatitle = "Ases Tod"
   mutopiacomposer = "GriegE"
   mutopiapoet = "Henrik Ibsen"
   mutopiaopus = "O 46, No. 2"

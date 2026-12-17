@@ -5,7 +5,6 @@
   composer = "Franz Schubert (1797-1828)"
   instrument = \instrument
 
-  mutopiatitle = "Auf dem Strom"
   mutopiacomposer = "SchubertF"
   mutopiaopus = "D.943"
   mutopiainstrument = "Voice, Horn and Piano"

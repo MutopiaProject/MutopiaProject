@@ -7,7 +7,6 @@
 }
 
 \header {
-  mutopiatitle = "Amazing Grace"
   mutopiacomposer = "Traditional"
   %mutopiapoet = ""
   %mutopiaopus = ""

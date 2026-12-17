@@ -6,7 +6,6 @@
   poet="Armand Silvestre"
   opus="Op. 39 №2"
 
-  mutopiatitle="Fleur jetée"
   mutopiacomposer="FaureG"
   mutopiapoet="Armand Silvestre (1837-1901)"
   mutopiaopus="Op. 39, №2"
