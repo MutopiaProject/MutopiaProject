@@ -421,7 +421,6 @@ rechts = \relative c'{
   \KlammerWeg\ViertelSpanner\TriolenZahlOben
   \times 2/3 {
     \override Fingering #'avoid-slur = #'inside
-    #(Text -9.5 -.6 #t)
     c8
     -\markup { \dynamic p \italic { molto \hspace #'-.04 legato } }
     des h c es des
@@ -720,9 +719,7 @@ keile = \relative c'{
     s^\p s s      s s s       s s s       s s s             % Takt 16
     \break
     s s s         s s s       s s s       s s s             % Takt 17
-    #(Text 0 2.8 #f)
     s^\cresc s s  s s s       s s s       s s s             % Takt 18
-    #(Text 0 2 #f)
     s s s         s s^\dim s  s s s       s s s             % Takt 19
     \break
     %#'((fixed-alignment-extra-space . -8.5))                  % ohne Zeilen-Korrektur
@@ -757,7 +754,6 @@ keile = \relative c'{
     \break
     %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
     %#'(Y-offset . 60)
-    #(Text 0 2.6 #t)
     s2^\markup {
       \italic {
         poco \hspace #7.8 a
@@ -780,7 +776,6 @@ keile = \relative c'{
     \override DynamicTextSpanner #'extra-offset = #'(-1.3 . 3)
     \set crescendoText = \markup { \raise #'-.5 \italic "scen" \hspace #2 }
     s s^\< s      s s s       s s s       s \!
-    #(Text 0 3.5 #t)
     s^\markup { \italic do } s                            % Takt 40
     #(Keil -1.3 3.2 #f)
     s s s         s s^\< s    s s s       s s s             % Takt 41
@@ -807,7 +802,6 @@ keile = \relative c'{
     s^\< s       s s s          % Takt 49
     #(Keil 0 2.6 #f)
     s s s      s \!^\> s s    s s s       s s s \!          % Takt 50
-    #(Text 0 3.6 #t)
     s^\markup { \italic { sempre \hspace #2.6 piano } }
     s s         s s s       s s s       s s s             % Takt 51
     s s s         s s s       s s s       s s s             % Takt 52
