@@ -675,7 +675,6 @@ keile = \relative c'{
     s^\> s s      s s s       s s s       s \! s s          % Takt 34
     #(Dynamik .5 3.4 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 35
-    \break
     %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
     %#'(Y-offset . 60)
     #(Text 0 2.6 #t)
