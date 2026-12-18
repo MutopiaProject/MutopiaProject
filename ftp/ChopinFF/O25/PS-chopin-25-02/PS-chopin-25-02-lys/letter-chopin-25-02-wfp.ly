@@ -715,7 +715,6 @@ keile = \relative c'{
     #(Keil 2 3.2 #f)
     s s s         s^\< s s    s s s       s s \! s          % Takt 14
     s^\> s s      s s s       s s s       s s \! s          % Takt 15
-    #(Dynamik .5 2.9 #f)
     s^\p s s      s s s       s s s       s s s             % Takt 16
     \break
     s s s         s s s       s s s       s s s             % Takt 17
@@ -779,12 +778,10 @@ keile = \relative c'{
     s s s         s s^\< s    s s s       s s s             % Takt 41
     #(Keil 2.7 3.3 #f)
     s s s \!     ^\> s s s    s s s       s s \! s          % Takt 42
-    #(Dynamik .5 2.7 #t)
     #(Keil 3.3 3.9 #f)
     s^\f s s      s^\< s s    s \! s s    s s s             % Takt 43
     #(Keil 2 3.9 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt 44
-    #(Dynamik 0 3 #t)
     #(Keil 2 4.3 #f)
     s^\p s s      s^\< s s    s s \! s    s s s             % Takt 45
     #(Keil 2 4.3 #f)
@@ -824,7 +821,6 @@ keile = \relative c'{
     %#'((fixed-alignment-extra-space . -7))                  % ohne Zeilen-Korrektur
     #(Keil .2 3.4 #f)
     s s s         s^\> s s    s s s       s s \! s          % Takt 63
-    #(Dynamik 0 3 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 64
     s s s         s s s       s s s       s s s             % Takt 65
     \setTextCresc
