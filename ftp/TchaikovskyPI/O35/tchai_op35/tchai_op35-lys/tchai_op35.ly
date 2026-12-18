@@ -6,6 +6,8 @@
 #(ly:set-option 'relative-includes #t)
 #(set-global-staff-size 13)
 
+\include "header.ily"
+
 \paper {
   bookTitleMarkup = \markup {}
   scoreTitleMarkup = \markup {\fill-line { \center-column { \line {\abs-fontsize #18 {\fromproperty #'header:subtitle }} \null \null \null \null \null}}}

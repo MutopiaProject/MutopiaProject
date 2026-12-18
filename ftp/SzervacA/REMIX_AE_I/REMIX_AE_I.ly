@@ -56,13 +56,14 @@
   home = " http://321.hu "
   mutopiacomposer = "SzervacA"
   mutopiainstrument = "2 solo instruments"
-  mutopiacopyright = "Creative Commons Attribution-ShareAlike 3.0"
+  license = "GPL-3.0-only OR CC-BY-SA-3.0"
   mutopiasource = "Original composition"
   mutopiastyle = "Modern"
   maintainer = "SZERVÁC Attila"
   maintainerWeb = "http://321.hu"
   moreInfo = "The composer has licensed this piece jointly under the GPLv3 and Creative Commons Attribution-ShareAlike 3.0 licenses, and it may be distributed under the terms of either."
-  mutopiafooter = "Mutopia-2007/07/22-1002"
+  publishDate = "2007-07-22"
+  mutopiaId = "1002"
 }
 
 q = \relative

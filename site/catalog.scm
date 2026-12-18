@@ -212,30 +212,19 @@
   (let ((name (symbol->string field)))
     (or (text (string-append "mutopia" name)) (text name))))
 
-;; Date of publication and Mutopia ID of a footer such as
-;; Mutopia-2008/06/15-55, as the date in ISO 8601 and the ID, which is #f
-;; for a footer without one such as Mutopia-2009/09/03, or #f
-(define (publication footer)
-  (define (digits? start count)
-    (and (<= (+ start count) (string-length footer))
-         (string-every ascii-digits footer start (+ start count))))
-  (define (char-at? i char)
-    (and (< i (string-length footer)) (char=? (string-ref footer i) char)))
-  (define (at i)
-    (and (digits? i 4) (char-at? (+ i 4) #\/)
-         (digits? (+ i 5) 2) (char-at? (+ i 7) #\/)
-         (digits? (+ i 8) 2)
-         (cons (string-append (substring footer i (+ i 4)) "-"
-                              (substring footer (+ i 5) (+ i 7)) "-"
-                              (substring footer (+ i 8) (+ i 10)))
-               (and (char-at? (+ i 10) #\-)
-                    (digits? (+ i 11) 1)
-                    (let ((end (or (string-skip footer ascii-digits (+ i 11))
-                                   (string-length footer))))
-                      (string->number (substring footer (+ i 11) end)))))))
-  (let loop ((start 0))
-    (let ((i (string-contains footer "Mutopia-" start)))
-      (and i (or (at (+ i 8)) (loop (1+ i)))))))
+;; Date of publication of a publishDate field TEXT in ISO 8601, as in
+;; 2008-06-15, or #f
+(define (publication-date text)
+  (and text (= (string-length text) 10)
+       (string-every ascii-digits text 0 4) (char=? (string-ref text 4) #\-)
+       (string-every ascii-digits text 5 7) (char=? (string-ref text 7) #\-)
+       (string-every ascii-digits text 8 10)
+       text))
+
+;; Mutopia ID of a mutopiaId field TEXT of decimal digits, or #f
+(define (mutopia-id text)
+  (and text (not (string-null? text)) (string-every ascii-digits text)
+       (string->number text)))
 
 ;; Field TEXT of the kind KIND, instrument or style, split as
 ;; category-parts splits it, with each key as a string, or #f for no TEXT
@@ -256,8 +245,7 @@
   (let* ((header (or (ref meta 'header) '()))
          (text (lambda fields (any (cut header-text header <>) fields)))
          (path (ref meta 'path))
-         (footer (text 'footer))
-         (published (and footer (publication footer)))
+         (published (publication-date (text 'publishDate)))
          (maintainer (text 'maintainer))
          (typesetters (if maintainer (maintainer-typesetters maintainer) '()))
          (instrument-parts (parts-of 'instrument (text 'instrument)))
@@ -297,9 +285,8 @@
        (maintainer-web . ,(text 'maintainerWeb))
        (more-info . ,(text 'moreInfo))
        (last-updated . ,(text 'lastupdated))
-       (footer . ,footer)
-       (id . ,(and published (cdr published)))
-       (published . ,(and published (car published)))
+       (id . ,(mutopia-id (text 'mutopiaId)))
+       (published . ,published)
        (lilypond . ,(ref meta 'lilypond))
        (files . ,(ref meta 'files))
        (sizes . ,(ref meta 'sizes))))))

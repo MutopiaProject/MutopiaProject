@@ -131,6 +131,7 @@ hornII = \relative c'' {
   }
   \header {
     piece = "No. 2.  Menuetto"
-    footer = "Mutopia-2004/01/12-391"
+    publishDate = "2004-01-12"
+    mutopiaId = "391"
   }
 }

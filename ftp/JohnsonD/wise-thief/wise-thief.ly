@@ -18,8 +18,8 @@
   lastupdated = "2009-02-08"
   moreInfo = "According to Russian Orthodox practice, this text is sung at Matins of Good Friday (also known as the service of the Twelve Passion Gospels), and in the Russian tradition it is the emotional high point of the service. The text should be sung thrice, and since the 19th century (?) it has become customary to sing it at least once as a trio."
 
-  footer = "Mutopia-2009/02/10-1012"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  publishDate = "2009-02-10"
+  mutopiaId = "1012"
 }
 
 \paper {

@@ -33,12 +33,13 @@ is converted with @command{convert-ly} in a scratch copy, and the files
 in @file{ftp/} stay as they are.  The copy that LilyPond compiled,
 converted or not, stays in @file{build/ly/}.  make engraves a piece
 again only when its files, LilyPond, the engraving script,
-@file{catalog/composers.ily} and the @file{catalog/schema.scm} that it
-loads, or the names that @file{catalog/composers.scm} gives its
-composers change, whatever the modification times of the files.  It
-reads the files of the working tree, so that an untracked file in the
-directory of a piece, such as a log, goes into the published archive of
-its sources, where @samp{nix build} sees only the files that Git tracks.
+@file{catalog/footer.ily}, @file{catalog/composers.ily} and the
+@file{catalog/schema.scm} that it loads, or the names that
+@file{catalog/composers.scm} gives its composers change, whatever the
+modification times of the files.  It reads the files of the working
+tree, so that an untracked file in the directory of a piece, such as a
+log, goes into the published archive of its sources, where @samp{nix
+build} sees only the files that Git tracks.
 
 The scores of a piece are @file{@var{X}/@var{X}.ly} or
 @file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X}
@@ -100,13 +101,35 @@ the name from the catalog.  A piece that sets @code{composer}, as in the
 header of a @code{\bookpart}, keeps a header that it leaves without one,
 such as that of a cover page, as it is.
 
+For every piece, LilyPond also includes @file{catalog/footer.ily} before
+each score, which prints the footer of the Mutopia Project on the last
+page of the score as its @code{tagline}, unless a header of the piece
+sets a tagline of its own.  The footer comes from the @code{maintainer},
+@code{license}, @code{publishDate}, and @code{mutopiaId} fields of the
+header of the book or the bookpart, as for any tagline, and not of a
+@code{\score}: the name of the project, the date of publication and the
+Mutopia ID, as in @samp{2008-06-15/55}, the typesetter, the full name of
+the license from the SPDX License List with a link to it, and what the
+license allows.  For a license other than CC0-1.0, CC-BY-4.0, and
+CC-BY-SA-4.0, it gives the text of the @code{license} field in place of
+the full name, the link, and what the license allows.
+
 The fields whose names begin with @code{mutopia} serve the archive and
 the website, which reads them from the sources in the repository.  The
 published source of a piece leaves out each line that sets such a field
 to a string, unless a file of the piece refers to the field, as in
 @code{title = \mutopiatitle}.  Its @code{mutopiacomposer} line becomes
 @code{composer = "@var{name}"} when a score took the name from the
-catalog, so that the source compiles without the catalog.
+catalog, so that the source compiles without the catalog.  Each score
+file gets the footer that it printed as the @code{tagline} of a
+@code{\header} block after its @code{\version} statement, or at its top
+when it has none or has a @code{\book} block before it, written as
+LilyPond markup, so that the source prints the same footer.  A piece
+fails when a score file prints different footers, as books with
+different fields would, and bookparts with different fields under a page
+footer that prints the tagline of each, since its published source can
+keep only one, and when the published source has no LilyPond file at the
+path of a score file that printed a footer.
 
 Each typesetter has an entry in @file{catalog/typesetters.scm}, with the
 name that the website shows and their website, in the form that
@@ -188,9 +211,10 @@ a score that gives MIDI only is left out.  The book sets no paper size.
 @file{@var{key}-let.pdf}, with @option{--define-default=paper-size=a4}
 and @option{--define-default=paper-size=letter}.  LilyPond takes the
 score files from the copies in @file{build/ly/}, after any conversion,
-and includes @file{catalog/composers.ily}, as for a piece whose files
-set no @code{composer} field.  make engraves a book again when one of
-its pieces is engraved again or when the book,
+and includes @file{catalog/footer.ily}, as for the pieces, so that each
+piece ends with its own footer, and @file{catalog/composers.ily}, as for
+a piece whose files set no @code{composer} field.  make engraves a book
+again when one of its pieces is engraved again or when the book,
 @file{collections/book.ily}, or the script changes, and leaves out a
 book whose pieces are not all in the build, as with @code{PIECES_UNDER}.
 @samp{make check} lists the books that did not engrave, with their logs
@@ -211,7 +235,8 @@ when its pieces need no conversion:
 @example
 cd collections/sorop1
 lilypond --include=../../build/ly --include=../../catalog \
-  --define-default=include-settings=composers.ily \
+  --define-default=include-settings=../../catalog/footer.ily \
+  --define-default=include-settings=../../catalog/composers.ily \
   --define-default=paper-size=a4 book.ly
 @end example
 
