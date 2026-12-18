@@ -35,9 +35,9 @@ the host, so a score engraves the same on every machine.
 The shell provides @command{piece}, which @samp{nix run .#piece --} also
 runs.  It writes PDF and MIDI files to @file{engraved/}, or to the
 directory that @option{--output} names, of the scores that the archive
-engraves (@pxref{Pieces}), with the composers of the catalog.  A path
-names a piece, a file of one, or a directory such as a composer or an
-opus.
+engraves (@pxref{Pieces}), with the footer of the Mutopia Project and
+the composers of the catalog.  A path names a piece, a file of one, or a
+directory such as a composer or an opus.
 
 @example
 piece engrave ftp/BachJS/BWV776/bach-invention-05

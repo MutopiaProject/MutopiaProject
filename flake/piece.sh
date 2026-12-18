@@ -18,13 +18,14 @@ A PATH is a piece directory, a file of a piece, or a directory such as a
 composer or an opus, which stands for every piece under it.
 
 engrave  Engrave each piece with LilyPond into DIR, which defaults to
-         engraved/ at the root of the repository, with the composers of
-         the catalog as make gives them, but at the default paper size
-         and without converting the files.  With --changed, the pieces
-         are those whose LilyPond files, or the files that their symbolic
-         links lead to, differ from where the work tree branched from
-         BASE, counting uncommitted and untracked files, and a piece that
-         does not declare LilyPond $series is reported and skipped.
+         engraved/ at the root of the repository, with the footer of the
+         Mutopia Project and the composers of the catalog as make gives
+         them, but at the default paper size and without converting the
+         files.  With --changed, the pieces are those whose LilyPond
+         files, or the files that their symbolic links lead to, differ
+         from where the work tree branched from BASE, counting
+         uncommitted and untracked files, and a piece that does not
+         declare LilyPond $series is reported and skipped.
 build    Engrave each piece as engrave does, but with nix build in the Nix
          sandbox, as GitHub Actions does.  Nix sees only files that Git
          tracks.
@@ -137,9 +138,9 @@ build_piece() {
 }
 
 # Engraving of a piece into its directory under the output directory, with
-# the composers of the catalog for a header that gives only the key of its
-# composer, as make gives them, at the default paper size and without
-# converting the files
+# the footer of the Mutopia Project and the composers of the catalog for a
+# header that gives only the key of its composer, as make gives them, at the
+# default paper size and without converting the files
 engrave_piece() {
   local piece=$1 out=$outdir/${1#ftp/} scores dir file output options extra status=0
   scores=$(scores_of "$piece")
@@ -257,12 +258,13 @@ fi
 root=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
 outdir=$(realpath --canonicalize-missing -- "${outdir:-$root/engraved}")
 
-# Options with which LilyPond includes catalog/composers.ily before each
-# score, after the options of the score, as build-aux/engrave-piece.sh
-# gives them
+# Options with which LilyPond includes catalog/composers.ily and
+# catalog/footer.ily before each score, after the options of the score, as
+# build-aux/engrave-piece.sh gives them
 catalog=()
 if [[ -f $root/catalog/composers.ily ]]; then
-  catalog=(--include="$root/catalog" --define-default=include-settings=composers.ily)
+  catalog=(--include="$root/catalog" --define-default=include-settings="$root/catalog/footer.ily"
+    --define-default=include-settings="$root/catalog/composers.ily")
 fi
 paths=()
 for path in "$@"; do
