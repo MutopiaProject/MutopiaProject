@@ -1,8 +1,10 @@
 # shellcheck shell=bash
-# Functions that find the LilyPond files, versions, and scores of a piece,
-# which build-aux/engrave-piece.sh and the piece command of the flake
-# source, so that both engrave the same scores.  It only defines functions
-# and the pattern of a \version statement.
+# Functions that find the LilyPond files, versions, and scores of a piece
+# and engrave a score again when LilyPond compresses its pages, which
+# build-aux/engrave-piece.sh, build-aux/engrave-book.sh, and the piece
+# command of the flake source, so that they engrave the same scores in the
+# same way.  It only defines functions, the paddings of engrave_spaced, and
+# the pattern of a \version statement.
 
 bom=$'\xef\xbb\xbf'
 version_re="^(${bom})?[[:space:]]*\\\\version[[:space:]]*\"([0-9]+(\\.[0-9]+)*)\""
@@ -86,4 +88,67 @@ contained() {
   for option; do
     [[ $option == -d?* ]] || return 1
   done
+}
+
+# LilyPond chooses the page breaks of a score from an estimate of the
+# height of each system, then lays out each page with the real heights.
+# The estimate puts a slur half a staff space above its highest note head,
+# leaves out tuplet brackets and numbers, and can leave out note columns,
+# so that a page can get more systems than fit, which LilyPond then
+# compresses with the warning "compressing over-full page".  LilyPond
+# merge request 3310
+# <https://gitlab.com/lilypond/lilypond/-/merge_requests/3310> estimates
+# tuplets and note columns, but not slurs.  Until a release of LilyPond
+# estimates them better, a score whose pages it compresses is engraved
+# again with the padding of page-breaking-system-system-spacing, which
+# only the page breaks follow, raised from the padding of 1 of
+# system-system-spacing to each of page_paddings in turn, until no page is
+# compressed.  The run with the fewest compressed pages, the earliest of a
+# tie, is kept.
+page_paddings=(2 3 4 6 8)
+
+# Runs COMMAND with ARGUMENTS, which runs LilyPond on one score and passes
+# on further options to it, and runs it again while LilyPond compresses
+# pages, as the comment above describes.  It appends the messages of the
+# run that it keeps to LOG, and a line that names the padding of that run
+# after LABEL when it is not the default, and fails when a run fails.
+engrave_spaced() {
+  local log=$1 label=$2 tmp padding count fewest='' best='' status=0
+  shift 2
+  tmp=$(mktemp --directory)
+  for padding in '' "${page_paddings[@]}"; do
+    spaced_run "$tmp" "$padding" "$@" || {
+      status=$?
+      break
+    }
+    count=$(grep --count 'has been compressed' -- "$tmp/messages") || true
+    if [[ -z $fewest ]] || ((count < fewest)); then
+      fewest=$count best=$padding
+    fi
+    ((count > 0)) || break
+  done
+  # Kept run again, unless it was the last
+  if ((status == 0)) && [[ $best != "$padding" ]]; then
+    spaced_run "$tmp" "$best" "$@" || status=$?
+  fi
+  cat -- "$tmp/messages" >>"$log"
+  if ((status == 0)) && [[ -n $best ]]; then
+    printf '%s: engraved again with page-breaking-system-system-spacing.padding = %s for compressed pages\n' \
+      "$label" "$best" >>"$log"
+  fi
+  rm --recursive --force -- "$tmp"
+  return "$status"
+}
+
+# COMMAND with ARGUMENTS and, unless PADDING is empty, the option that
+# includes a file setting the padding of page-breaking-system-system-spacing
+# to PADDING, with its messages in TMP/messages
+spaced_run() {
+  local tmp=$1 padding=$2 hint=()
+  shift 2
+  if [[ -n $padding ]]; then
+    printf '\\paper { page-breaking-system-system-spacing.padding = #%s }\n' "$padding" >"$tmp/padding.ily"
+    hint=(--define-default=include-settings="$tmp/padding.ily")
+  fi
+  "$@" "${hint[@]}" 2>"$tmp/messages"
 }

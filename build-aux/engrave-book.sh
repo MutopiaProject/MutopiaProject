@@ -10,7 +10,9 @@
 # LilyPond takes the score files that the book names from LYDIR, where
 # engrave-piece.sh keeps the copy of each piece that it compiled, and
 # includes catalog/composers.ily, with the options of engrave-piece.sh, so
-# that a piece comes out in the book as in its own PDFs.
+# that a piece comes out in the book as in its own PDFs.  A book whose
+# pages LilyPond compresses is engraved again as engrave-piece.sh engraves
+# such a score.
 #
 # It then writes the metadata of the book to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
@@ -43,6 +45,22 @@ scheme_string() {
   printf '"%s"' "${text//\"/\\\"}"
 }
 
+# Function that engraves a book again when LilyPond compresses its pages,
+# as engrave-piece.sh engraves a score
+# shellcheck source=build-aux/piece-files.sh
+source "$(dirname -- "${BASH_SOURCE[0]}")/piece-files.sh"
+
+# LilyPond on the book for the paper size of the loop below, with the
+# options OPTION... too, as engrave_spaced runs it
+engrave_book() (
+  cd -- "collections/$key" &&
+    SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
+      lilypond --loglevel=WARNING --define-default=no-point-and-click \
+      --define-default=random-seed="$seed" --define-default=paper-size="$paper" "$@" \
+      --include="$lydir" --include="$catalog" --define-default=include-settings=composers.ily \
+      --output="$work/$tag/$key" book.ly </dev/null
+)
+
 work=$(mktemp --directory)
 trap 'rm --recursive --force -- "$work"' EXIT
 mkdir --parents -- "$work/out" "$work/tmp" "$(dirname -- "$meta")" "$(dirname -- "$log")"
@@ -68,12 +86,7 @@ if [[ $status == ok ]]; then
     # Directory of its own, since LilyPond writes the MIDI files of the
     # scores beside the PDF
     mkdir -- "$work/$tag"
-    if ! (cd -- "collections/$key" &&
-      SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
-        lilypond --loglevel=WARNING --define-default=no-point-and-click \
-        --define-default=random-seed="$seed" --define-default=paper-size="$paper" \
-        --include="$lydir" --include="$catalog" --define-default=include-settings=composers.ily \
-        --output="$work/$tag/$key" book.ly </dev/null) 2>>"$log"; then
+    if ! engrave_spaced "$log" "$key ($paper)" engrave_book; then
       status=failed
       break
     fi

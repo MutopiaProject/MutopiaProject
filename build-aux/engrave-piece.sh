@@ -42,6 +42,11 @@
 # the catalog.  The piece fails when the catalog lacks such a key, or when
 # no file has such a line for it.
 #
+# A score whose pages LilyPond compresses, since it underestimates the
+# height of the systems, is engraved again with a larger padding of
+# page-breaking-system-system-spacing, as engrave_spaced in piece-files.sh
+# describes.
+#
 # It then writes the metadata of the piece to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
 # with the path, name, and status of the piece, the LilyPond versions,
@@ -72,8 +77,9 @@ lydir=$5
 name=${piece##*/}
 src=ftp/$piece
 
-# Functions that find the LilyPond files, versions, and scores of a piece,
-# which the piece command of the flake shares
+# Functions that find the LilyPond files, versions, and scores of a piece
+# and engrave a score again when LilyPond compresses its pages, which the
+# piece command of the flake shares
 # shellcheck source=build-aux/piece-files.sh
 source "$(dirname -- "${BASH_SOURCE[0]}")/piece-files.sh"
 
@@ -303,6 +309,19 @@ while IFS= read -r field; do
   headers+=(--header="$field")
 done < <(printf '%s\n' "${!header_names[@]}" | LC_ALL=C sort)
 
+# LilyPond on the score file in root for the paper size of the loop below,
+# with the options OPTION... too, as engrave_spaced runs it.  LilyPond
+# includes the files of -dinclude-settings in the reverse of their order,
+# so the catalog comes after the options of the score, to be included
+# first, and a composer that a file of the score sets takes its place.
+# Own TMPDIR, so that pieces engraved in parallel share no temporary file.
+engrave_score() (
+  cd -- "$root" &&
+    SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
+      lilypond "${opts[@]}" "${extra[@]}" "$@" --include="$catalog" --define-default=include-settings=composers.ily \
+      --output="$work/$tag/$output" "$file" </dev/null
+)
+
 # First score that LilyPond writes a PDF of, or else the first score,
 # which gives the preview and the header fields.  Every score writes its
 # header fields, for the composers that it took from the catalog.
@@ -334,15 +353,7 @@ if [[ $status == ok ]]; then
       tag=${paper/letter/let}
       mkdir --parents -- "$(dirname -- "$work/$tag/$output")"
       [[ $paper != a4 ]] || mapfile -t before < <(find "$work/a4" -name '*.header' | LC_ALL=C sort)
-      # LilyPond includes the files of -dinclude-settings in the reverse of
-      # their order, so the catalog comes after the options of the score,
-      # to be included first, and a composer that a file of the score sets
-      # takes its place.  Own TMPDIR, so that pieces engraved in parallel
-      # share no temporary file.
-      if ! (cd -- "$root" &&
-        SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
-          lilypond "${opts[@]}" "${extra[@]}" --include="$catalog" --define-default=include-settings=composers.ily \
-          --output="$work/$tag/$output" "$file" </dev/null) 2>>"$log"; then
+      if ! engrave_spaced "$log" "$output ($paper)" engrave_score; then
         status=failed
         break 2
       fi

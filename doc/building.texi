@@ -67,6 +67,24 @@ The @file{-lys} directory of a piece can be a symbolic link to that of
 another piece, so that the pieces of an opus share one copy of their
 sources, and the @file{scores} file of each names its own scores.
 
+LilyPond chooses the page breaks of a score from an estimate of the
+height of each system, which puts a slur half a staff space above its
+highest note head, leaves out tuplet brackets and numbers, and can leave
+out note columns, so that a page can get more systems than fit.
+LilyPond then compresses the page, with the warning @samp{compressing
+over-full page}.  LilyPond
+@uref{https://gitlab.com/lilypond/lilypond/-/merge_requests/3310, merge
+request 3310} estimates tuplets and note columns, but not slurs.  Until
+a release of LilyPond estimates these better, a score whose pages it
+compresses is engraved again for that paper size with a file of
+@option{-dinclude-settings} that raises the padding of
+@code{page-breaking-system-system-spacing}, which only the page breaks
+follow, to 2, 3, 4, 6, and 8 in turn, until no page is compressed.  The
+run with the fewest compressed pages, the earliest of a tie, is
+published, and the log of the piece names its padding.
+@file{build-aux/piece-files.sh} gives the paddings, and @samp{piece
+engrave} engraves the scores in the same way (@pxref{Piece command}).
+
 A piece with one score publishes @file{@var{X}-a4.pdf},
 @file{@var{X}-let.pdf}, and @file{@var{X}.mid}, and a piece with several
 publishes @file{@var{X}-a4-pdfs.zip}, @file{@var{X}-let-pdfs.zip}, and
@@ -182,13 +200,14 @@ a score that gives MIDI only is left out.  The book sets no paper size.
 @file{@var{key}-let.pdf}, with @option{-dpaper-size=a4} and
 @option{-dpaper-size=letter}.  LilyPond takes the score files from the
 copies in @file{build/ly/}, after any conversion, and includes
-@file{catalog/composers.ily}, as for the pieces.  make engraves a book
-again when one of its pieces is engraved again or when the book,
-@file{collections/book.ily}, or the script changes, and leaves out a
-book whose pieces are not all in the build, as with @code{PIECES_UNDER}.
-@samp{make check} lists the books that did not engrave, with their logs
-in @file{build/books/}, and in a build of every piece, the books that
-name a score file of no piece.
+@file{catalog/composers.ily}, as for the pieces.  A book whose pages
+LilyPond compresses is engraved again as a score is (@pxref{Pieces}).
+make engraves a book again when one of its pieces is engraved again or
+when the book, @file{collections/book.ily}, or the scripts change, and
+leaves out a book whose pieces are not all in the build, as with
+@code{PIECES_UNDER}.  @samp{make check} lists the books that did not
+engrave, with their logs in @file{build/books/}, and in a build of every
+piece, the books that name a score file of no piece.
 
 To engrave one book, @code{PIECES_UNDER} names the directories of its
 pieces:

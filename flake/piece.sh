@@ -32,8 +32,9 @@ upgrade  Convert the LilyPond files of each piece to LilyPond $series with
 EOF
 }
 
-# Functions that find the LilyPond files, versions, and scores of a piece,
-# as build-aux/engrave-piece.sh finds them
+# Functions that find the LilyPond files, versions, and scores of a piece
+# and engrave a score again when LilyPond compresses its pages, as
+# build-aux/engrave-piece.sh does
 # shellcheck source=build-aux/piece-files.sh
 source "$PIECE_FILES"
 
@@ -105,6 +106,13 @@ build_piece() {
   printf 'built %s\n' "$piece"
 }
 
+# LilyPond on the score file in dir of engrave_piece, with the options
+# OPTION... too, as engrave_spaced runs it
+engrave_score() (
+  cd -- "$dir" &&
+    lilypond --loglevel=WARNING "${extra[@]}" "$@" "${catalog[@]}" --output="$out/$output" "$file" </dev/null
+)
+
 # Engraving of a piece into its directory under the output directory, with
 # the composers of the catalog for a header that gives only the key of its
 # composer, as make engraves it
@@ -123,8 +131,7 @@ engrave_piece() {
       continue
     fi
     mkdir --parents -- "$(dirname -- "$out/$output")"
-    if ! (cd -- "$dir" &&
-      lilypond --loglevel=WARNING "${extra[@]}" "${catalog[@]}" --output="$out/$output" "$file" </dev/null); then
+    if ! engrave_spaced /dev/stderr "$piece: $output" engrave_score; then
       status=1
     fi
   done <<<"$scores"
