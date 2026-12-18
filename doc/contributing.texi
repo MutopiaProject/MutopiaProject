@@ -263,7 +263,9 @@ A new piece has no @code{publishDate}, @code{mutopiaId},
 @code{copyright}, or @code{tagline}.  A published piece has
 @code{publishDate}, the date of its publication in ISO 8601, as in
 @samp{2008-06-15}, and @code{mutopiaId}, its Mutopia ID, as in
-@samp{55}, which the website shows.
+@samp{55}, which the website shows.  The build prints the footer of the
+Mutopia Project on the last page from these fields, @code{maintainer},
+and @code{license}, so a piece sets no footer of its own.
 
 @node Commit messages
 @section Commit messages
