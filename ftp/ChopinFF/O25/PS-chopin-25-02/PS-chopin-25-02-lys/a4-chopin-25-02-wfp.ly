@@ -759,7 +759,6 @@ keile = \relative c'{
     s^\> s s      s s s       s s s       s \! s s          % Takt 34
     #(Dynamik .5 3.4 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 35
-    \break
     s2^\markup {
       \italic {
         poco \hspace #8 a
