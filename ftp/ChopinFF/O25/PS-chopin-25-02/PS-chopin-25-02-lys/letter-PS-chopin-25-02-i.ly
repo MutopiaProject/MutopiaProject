@@ -2008,8 +2008,6 @@ keile = \relative c'{
     s s s         s s s       s s s       s s s             % Takt 21
     #(Keil 2 3 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 22
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -10) (Y-offset . 87.4)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -10))                  % ohne Zeilen-Korrektur
     #(Keil -1.5 3 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 23
@@ -2026,8 +2024,6 @@ keile = \relative c'{
     s^\< s s      s s s       s s s       s s \! s          % Takt 30
     #(Keil -2 3.7 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 31
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -8) (Y-offset . 31.5)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -8))                  % ohne Zeilen-Korrektur
     s s s         s s s       s s s       s s s \!          % Takt 32
     #(Keil 2 3.6 #f)
@@ -2035,8 +2031,7 @@ keile = \relative c'{
     s^\> s s      s s s       s s s       s \! s s          % Takt 34
     #(Dynamik .5 3.4 #t)
     s^\p s s      s s s       s s s       s s s             % Takt 35
-    \break\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -8) (Y-offset . 60)) % mit Zeilen-Korrektur
+    \break
     %#'((fixed-alignment-extra-space . -8))                % ohne Zeilen-Korrektur
     #(Text 0 2.8 #t)
     s2^\markup {
@@ -2049,8 +2044,6 @@ keile = \relative c'{
     #(Keil -2 3.6 #t) s^\< s    s s s             % Takt 37
     #(Keil 0 3.6 #f)
     s s s \!      s^\> s s    s s s       s s s \!          % Takt 38
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -8) (Y-offset . 89)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -8))                % ohne Zeilen-Korrektur
     \setTextCresc
     \override DynamicTextSpanner #'extra-offset = #'(1 . 3)

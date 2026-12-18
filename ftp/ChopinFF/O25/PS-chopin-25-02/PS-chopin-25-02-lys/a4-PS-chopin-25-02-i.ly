@@ -2011,8 +2011,7 @@ keile = \relative c'{
     s^\cresc s s  s s s       s s s       s s s             % Takt 18
     #(Text 0 2 #f)
     s s s         s s^\dim s  s s s       s s s             % Takt 19
-    \break\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -6.5) (Y-offset . 26)) % mit Zeilen-Korrektur
+    \break
     %#'((fixed-alignment-extra-space . -6.5))                % ohne Zeilen-Korrektur
     s s s         s s s       s s s       s s s             % Takt 20
     s s s         s s s       s s s       s s s             % Takt 21
@@ -2023,15 +2022,11 @@ keile = \relative c'{
     s s^\> s      s s s       s s s       s s s             % Takt 23
     s s s         s s s       s s s       s s s \!          % Takt 24
     s s s         s s s       s s s       s s s             % Takt 25
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -7.5) (Y-offset . 84.5)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -7.5))                  % ohne Zeilen-Korrektur
     #(Keil 2 3.9 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 26
     s^\> s s      s s s       s s s       s s \! s          % Takt 27
     s s s         s s s       s s s       s s s             % Takt 28
-    \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-    #'((fixed-alignment-extra-space . -6) (Y-offset . 112.7)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -6))                   % ohne Zeilen-Korrektur
     s s s         s s s       s s s       s s s             % Takt 29
     #(Keil 2 3.7 #t)
