@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GFDL-1.3-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Build of this manual into build/ with GNU Texinfo: Info and HTML with
 # makeinfo, and PDF with texi2pdf, which needs TeX.  makeinfo reports a
