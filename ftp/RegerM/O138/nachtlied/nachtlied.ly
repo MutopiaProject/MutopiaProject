@@ -19,10 +19,10 @@
   {
     #(set-global-staff-size 18)
     \new ChoirStaff
-    \tempo 4=60
     <<
-      \new Voice="Sopran"
+      \new Staff \new Voice="Sopran"
       {
+        \tempo 4=60
         \relative
         {
           \set Staff.instrumentName = \markup {"Sopran" \hspace #1.0 ""}
@@ -59,7 +59,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Alt"
+      \new Staff \new Voice="Alt"
       {
         \relative
         {
@@ -95,7 +95,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Tenor"
+      \new Staff \new Voice="Tenor"
       {
         \relative
         {
@@ -131,7 +131,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Bass 1"
+      \new Staff \new Voice="Bass 1"
       {
         \relative
         {
@@ -168,7 +168,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Bass 2"
+      \new Staff \new Voice="Bass 2"
       {
         \relative
         {
