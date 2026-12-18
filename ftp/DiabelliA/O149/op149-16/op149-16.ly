@@ -372,12 +372,12 @@ secondoDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoUp
-      \applyMusic #unfold-repeats \secondoUp
+      \unfoldRepeats \primoUp
+      \unfoldRepeats \secondoUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoDown
-      \applyMusic #unfold-repeats \secondoDown
+      \unfoldRepeats \primoDown
+      \unfoldRepeats \secondoDown
     >>
   >>
 
@@ -680,12 +680,12 @@ secondoTrioDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoTrioUp
-      \applyMusic #unfold-repeats \secondoTrioUp
+      \unfoldRepeats \primoTrioUp
+      \unfoldRepeats \secondoTrioUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoTrioDown
-      \applyMusic #unfold-repeats \secondoTrioDown
+      \unfoldRepeats \primoTrioDown
+      \unfoldRepeats \secondoTrioDown
     >>
   >>
 

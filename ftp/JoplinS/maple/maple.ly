@@ -279,9 +279,9 @@ bottom =  \relative c {
 \score {
   \context PianoStaff <<
     \context Staff = "up"
-    \applyMusic #unfold-repeats \top
+    \unfoldRepeats \top
     \context Staff = "down"
-    \applyMusic #unfold-repeats \bottom
+    \unfoldRepeats \bottom
   >>
 
   \midi {

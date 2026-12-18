@@ -1,15 +1,15 @@
-\version "2.13.10"
+\version "2.26.0"
 
 %Unfold all tremolo repeats for use with midi output.
 #(define (unfold-tremolos mus)
    (if (eq? (ly:music-property mus 'name) 'TremoloRepeatedMusic)
-       (unfold-repeats mus)
+       (unfold-repeats '() mus)
        mus))
-unfoldTremolos = #(define-music-function (parser location mus) (ly:music?)
+unfoldTremolos = #(define-music-function (mus) (ly:music?)
                     (music-map unfold-tremolos mus))
 
 stop =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (set! (ly:music-property music 'tweaks)
          (acons 'before-line-breaking
                 (lambda (grob)
@@ -28,14 +28,14 @@ conEspress = \markup {\italic {con espress.} }
 cadenza = \markup {\italic {Cadenza ad lib} }
 pConEspressione = #(make-dynamic-script (markup #:dynamic "p" #:normal-text #:italic "con espressione"))
 pEspress = #(make-dynamic-script (markup #:dynamic "p" #:normal-text #:italic "espress."))
-staccatoThree = \markup{\musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato" \musicglyph #"scripts.staccato"}
+staccatoThree = \markup{\musicglyph "scripts.staccato" \musicglyph "scripts.staccato" \musicglyph "scripts.staccato"}
 
 hornsInstrumentName = \markup
 \center-column {Horns \line {in E\flat}}
 hornInstrumentName = \markup
 \center-column {\line {Solo Horn} \line {in E\flat}}
 
-rMark = #(define-music-function (parser location markp) (string?)
+rMark = #(define-music-function (markp) (string?)
            #{
              \mark \markup { \box \bold $markp }
            #})
@@ -156,7 +156,7 @@ outlineMvtIII =
 
   \context
   {
-    \RemoveEmptyStaffContext
+    \Staff \RemoveEmptyStaves
   }
 }
 
