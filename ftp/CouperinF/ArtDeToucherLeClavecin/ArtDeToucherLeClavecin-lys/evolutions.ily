@@ -217,7 +217,7 @@
 }
 \markup \fill-line {
   \null
-  \center-align {
+  \center-column {
     \italic \line {
       Autre progrès de tierces coulées.
     }

@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 \header {
   title = "Symphony No. 9 in E minor"
@@ -18,37 +18,34 @@
   maintainer = "Keith OHara"
 
   footer = "Mutopia-2011/10/03-1793"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "english.ly"
 
 % Settings common to all movements
 commonConductor = {
-  #(set-accidental-style 'modern 'Score)
+  \accidentalStyle Score.modern
   \tag #'part \set Score.countPercentRepeats = ##t
-  \override Score.PercentRepeat #'transparent = ##t
-  \tag #'part \override Score.PercentRepeatCounter #'padding = #1.0
+  \override Score.PercentRepeat.transparent = ##t
+  \tag #'part \override Score.PercentRepeatCounter.padding = #1.0
   \set Score.quotedCueEventTypes = #'(note-event rest-event tie-event
                                                  beam-event tuplet-span-event trill-span-event
                                                  articulation-event tremolo-event)
-  \override Score.MetronomeMark #'break-align-symbols
+  \override Score.MetronomeMark.break-align-symbols
   = #'(time-signature key-signature)
-  \override Score.KeySignature #'break-align-anchor-alignment = #RIGHT
-  \tag #'part \override Score.RehearsalMark #'extra-spacing-width = #'(0 . 0)
-  \tag #'part \override Score.Hairpin #'to-barline =##f
-  \tag #'part \compressFullBarRests
-  \tag #'part \override Score.NonMusicalPaperColumn #'page-break-permission
-  = ##f
-  \override Score.Hairpin #'minimum-length = #4
-  \override Score.TextScript #'whiteout = ##t
-  \override Score.CombineTextScript #'whiteout = ##t
-  \override Score.RehearsalMark #'padding = #2.0
-  \set Score.markFormatter = #format-mark-box-numbers
-  \tag #'score \override Score.DynamicText #'extra-spacing-width = ##f
-  \override Score.InstrumentName #'self-alignment-X = #RIGHT
-  \override Score.InstrumentName #'padding = #1.0
-  \once\override Score.SpacingSpanner #'spacing-increment = #0.8
+  \override Score.KeySignature.break-align-anchor-alignment = #RIGHT
+  \tag #'part \override Score.RehearsalMark.extra-spacing-width = #'(0 . 0)
+  \tag #'part \override Score.Hairpin.to-barline =##f
+  \tag #'part \compressEmptyMeasures
+  \override Score.Hairpin.minimum-length = #4
+  \override Score.CombineTextScript.whiteout = ##t
+  \override Score.RehearsalMark.padding = #2.0
+  \set Score.rehearsalMarkFormatter = #format-mark-box-numbers
+  \tag #'score \override Score.DynamicText.extra-spacing-width = ##f
+  \override Score.InstrumentName.self-alignment-X = #RIGHT
+  \override Score.InstrumentName.padding = #1.0
+  \once\override Score.SpacingSpanner.spacing-increment = #0.8
 }
 
 % If we include slurs with cue notes (quotedCueEventTypes above)
@@ -90,9 +87,9 @@ inEf = <<
 
 ub = -\tag #'part \upbow
 db = -\tag #'part \downbow
-arco = -\tweak #'self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "arco"
-pizz = -\tweak #'self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "pizz."
-div = -\tweak #'self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "div."
+arco = -\tweak self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "arco"
+pizz = -\tweak self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "pizz."
+div = -\tweak self-alignment-X #1.0 -\markup\whiteout\pad-around#0.3 "div."
 
 ffz = #(make-dynamic-script "ffz")
 fpp = #(make-dynamic-script "fpp")
@@ -113,11 +110,11 @@ puf = #(make-dynamic-script (markup #:normal-text #:italic "più" #:dynamic "f")
 %  use this as \cueWhile "violin1" "strings" #UP R1
 cueWhile =
 #(define-music-function
-  (parser location instrument name dir music)
+  (instrument name dir music)
   (string? string? ly:dir? ly:music?)
   #{
-    \cueDuring $instrument #$dir {
-      \once \override TextScript #'direction = $dir
+    \cueDuring $instrument #dir {
+      \once \override TextScript.direction = $dir
       \tag #'part s1*0-\markup { \tiny $name }
       $music
     }
@@ -126,11 +123,11 @@ cueWhile =
 %  use this as \trCueWhile "violin1" "strings" #UP d, R1
 trCueWhile =
 #(define-music-function
-  (parser location instrument name dir mc music)
-  (string? string? ly:dir? ly:music? ly:music?)
+  (instrument name dir mc music)
+  (string? string? ly:dir? ly:pitch? ly:music?)
   #{
-    \transposedCueDuring $instrument #$dir $mc {
-      \once \override TextScript #'direction = $dir
+    \transposedCueDuring $instrument #dir $mc {
+      \once \override TextScript.direction = $dir
       \tag #'part s1*0-\markup { \tiny $name }
       $music
     }
@@ -139,10 +136,10 @@ trCueWhile =
 
 % used in a second ending in the Scherzo
 thinSkip = {
-  \once\override Score.SpacingSpanner #'spacing-increment = #0.1
+  \once\override Score.SpacingSpanner.spacing-increment = #0.1
   \newSpacingSection
   s2.
-  \revert Score.SpacingSpanner #'spacing-increment
+  \revert Score.SpacingSpanner.spacing-increment
   \newSpacingSection
 }
 
@@ -167,13 +164,13 @@ decrementBarNumber = {
 % dynamics markings
 scoreDynamicsOff =
 \tag #'score {
-  \override DynamicText #'stencil = #point-stencil
-  \override Hairpin #'stencil = #point-stencil
+  \override DynamicText.stencil = #point-stencil
+  \override Hairpin.stencil = #point-stencil
 }
 %scoreDynamicsOn =
 %  \tag #'score {
-%    \revert DynamicText #'stencil
-%    \revert Hairpin #'stencil
+%    \revert DynamicText.stencil
+%    \revert Hairpin.stencil
 %  }
 
 % Bar numbers of the rehearsal marks, for \barNumberCheck

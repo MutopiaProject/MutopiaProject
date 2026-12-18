@@ -106,5 +106,5 @@ global = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) } }
+  \midi { \tempo 4 = 80 }
 }

@@ -1,5 +1,4 @@
 \markup \column {
-  \vspace #10
   \chapter Préface
   \paragraphe {
     La méthode que je donne, est une espèce de restitution que je fais

@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 % #(ly:set-option 'debug-skylines)
 % Antonín Dvořák
 \paper {
@@ -6,7 +6,6 @@
   indent = 2.5\cm
   short-indent = 0.8\cm
   ragged-last-bottom = ##f
-  page-limit-inter-system-space = ##t
   system-separator-markup = \slashSeparator
   %  #(define page-breaking ly:minimal-breaking)
 }
@@ -30,21 +29,21 @@
       \new Staff \with {
         instrumentName = #"Flute I II"
         shortInstrumentName = #"Fl"
-      } \partcombine \fluteImS \fluteIImS
+      } \partCombine \fluteImS \fluteIImS
       \new Staff \with {
         instrumentName = #"Oboe I II"
         shortInstrumentName = #"Ob"
-      } \partcombine \oboeImS \oboeIImS
+      } \partCombine \oboeImS \oboeIImS
       \new Staff \with {
         instrumentName = \markup\center-column {
           "Clarinet I II" "in A"
         }
         shortInstrumentName = #"Cl(A)"
-      } \partcombine \clarinetImS \clarinetIImS
+      } \partCombine \clarinetImS \clarinetIImS
       \new Staff \with {
         instrumentName = #"Bassoon I II"
         shortInstrumentName = #"Ba"
-      } \partcombine \bassoonImS \bassoonIImS
+      } \partCombine \bassoonImS \bassoonIImS
     >>
     \new StaffGroup <<
       \new GrandStaff <<
@@ -54,7 +53,7 @@
           }
           shortInstrumentName = \markup\center-column {"H12" "(E)"}
           soloText = #"Solo I"
-        } \partcombine \hornImS \hornIImS
+        } \partCombine \hornImS \hornIImS
         \new Staff \with {
           instrumentName = \markup\center-column {
             "Horn III IV" "in E, then C"
@@ -62,14 +61,14 @@
           shortInstrumentName = \markup\center-column {"H34" "(E)"}
           soloText = #"Solo III"
           soloIIText = #"Solo IV"
-        } \partcombine \hornIIImS \hornIVmS
+        } \partCombine \hornIIImS \hornIVmS
       >>
       \new Staff \with {
         instrumentName = \markup\center-column {
           "Trumpet I II" "in E, then C"
         }
         shortInstrumentName = #"T(E)"
-      } \partcombine \trumpetImS \trumpetIImS
+      } \partCombine \trumpetImS \trumpetIImS
     >>
     \new Staff \with {
       instrumentName = \markup\center-column {
@@ -120,7 +119,7 @@
 }
 
 % MIDI output in a separate score to avoid
-% issue 645 with \partcombine and \midi
+% issue 645 with \partCombine and \midi
 \score {
   \keepWithTag #'score \killCues  <<
     \new Devnull \conductormS

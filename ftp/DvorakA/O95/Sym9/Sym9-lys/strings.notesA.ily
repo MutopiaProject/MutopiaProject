@@ -1,9 +1,9 @@
-\version "2.14.0"
+\version "2.26.0"
 
 violinImA = \relative c' {
   \key e \minor
   % make room so the initial tempo mark does not climb over the 'flute'
-  \once\override Staff.MultiMeasureRest #'minimum-length = #20
+  \once\override Staff.MultiMeasureRest.minimum-length = #20
   R1*7
   \cueWhile "flute1mA" "flute" #UP {
     R1 r2
@@ -79,7 +79,7 @@ violinImA = \relative c' {
   r8 bf( a g)
   r8 bf( a g)
   \barNumberCheck#rehearsalThree
-  \override PercentRepeatCounter #'direction = #DOWN
+  \override PercentRepeatCounter.direction = #DOWN
   <<
     { d'2-\flageolet\ppp ~d2 ~d2 ~d2 ~d2 ~d2 ~d2 ~d2 }
     \tag#'part { \repeat percent 8 s2 }
@@ -98,10 +98,10 @@ violinImA = \relative c' {
       }
       \bar "" \partPageBreak
       % rewind Timing to reprint the bar number
-      \set Timing.measurePosition = #(ly:make-moment 0 16)
+      \set Timing.measurePosition = \musicLength 16*0
       d4*3/4(\db\ppp d'4
       % put Timing back in sync with the music
-      \set Timing.measurePosition = #(ly:make-moment 8 16)
+      \set Timing.measurePosition = \musicLength 16*8
       \bar"|"
     } \tag#'score \tag#'quote {
       d,4(\db\ppp d' |
@@ -145,8 +145,8 @@ violinImA = \relative c' {
   g4.(\! g8-.) e8-.( d4.->) |
   g8.(\< b16 d8) d-. d2\> |
   d8.(\! e16 d8. c16) b8(\< d4.)\> |
-  \times2/3{c8(\! d c} \times2/3{a fs e)} d2\< |
-  \times2/3{c'8( d c} \times2/3{a fs e)} d2 |
+  \tuplet3/2{c8(\! d c} \tuplet3/2{a fs e)} d2\< |
+  \tuplet3/2{c'8( d c} \tuplet3/2{a fs e)} d2 |
   \repeat unfold 4 { a'16( b a8) }
   \repeat unfold 4 { d16( e d8) } |
   \acciaccatura d8
@@ -157,7 +157,7 @@ violinImA = \relative c' {
   \partPageBreak
   \barNumberCheck#rehearsalSix
   d8\ff r b4\fz->\db ~ | b8. g,16\ub g( b) b( g')\< |
-  g8.( b16) \times2/3{ ds8 ds ds} |
+  g8.( b16) \tuplet3/2{ ds8 ds ds} |
   ds2\ffz ~ds8 r b4\fz\db ~ |
   b8. g,16 g( b) b( g') |
   g8.( b16 ds)\> ds-. ds-. ds-. | ds2
@@ -194,7 +194,7 @@ violinImA = \relative c' {
   af8.->(\fz c16-.) c8-.( g8-.) |
   af8.->(\fz df16-.) df8-.( af8-.) |
   a8.->(\fz d16-.) d8-.( a8-.) |
-  \repeat unfold 5 \times2/3{bf8 ef bf(~}
+  \repeat unfold 5 \tuplet3/2{bf8 ef bf(~}
   bf16 ef) ef(bf) | b(e) e(b) c(f) f(c) | fs8 r8 r4
   R2*4\partPageBreak
   r4 cs,8.\pp cs16 b-. a-. r8 r4 R2
@@ -234,7 +234,7 @@ violinImA = \relative c' {
   a16(\f c) c(a) c4 R2
   a16(\p c) c(a) c4 | a16( c) c(a) c4 |
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   bf16(df)\< df(bf) df4 |
   bf16(df) df(bf) df4 |
   df16(f) f(df) f4 |
@@ -265,8 +265,8 @@ violinImA = \relative c' {
   c8( af c ef) af4.( af8-.) f-.( ef4.) |
   af8.( c16 ef8) ef-. | ef2
   ef8.( f16 ef8 df) c( ef4.) |
-  \times2/3{df8( ef df} \times2/3{bf g f)} | ef2
-  \times2/3{df'8( ef df} \times2/3{bf g f)} | ef2
+  \tuplet3/2{df8( ef df} \tuplet3/2{bf g f)} | ef2
+  \tuplet3/2{df'8( ef df} \tuplet3/2{bf g f)} | ef2
   bf'16(\< c bf8) bf16( c bf8) bf16( c bf8) bf16( c bf8) |
   ef16( f ef8) ef16( f ef8)
   \ottava#1 ef16( f ef8) ef16( f ef8) |
@@ -315,7 +315,7 @@ violinImA = \relative c' {
 
 violinIImA = \relative c' {
   \key e \minor
-  \once\override Staff.MultiMeasureRest #'minimum-length = #20
+  \once\override Staff.MultiMeasureRest.minimum-length = #20
   R1*7
   \cueWhile "flute1mA" "flute" #UP {
     R1 r2
@@ -340,7 +340,7 @@ violinIImA = \relative c' {
   \repeat unfold 3 { g8( e b' b,) }
   e4 r
   R2*3
-  r4 \times 2/3 { b8(\p\ub d g }|
+  r4 \tuplet 3/2 { b8(\p\ub d g }|
   b g d' d,) b'( g d' d,) b'( g d' d,)|
   b4.\ff ds8\< | fs b4.-> | c4.->\ffz a8 fs e4.-> |
   ds4.-> fs8\< | b ds4.-> | e4.->\ffz c8 b a4.-> |
@@ -399,10 +399,10 @@ violinIImA = \relative c' {
       }
       \bar "" \partPageBreak
       % rewind Timing to reprint the bar number
-      \set Timing.measurePosition = #(ly:make-moment 0 16)
+      \set Timing.measurePosition = \musicLength 16*0
       g8*1/2(\ppp bf8
       % put Timing back in sync with the music
-      \set Timing.measurePosition = #(ly:make-moment 4 16)
+      \set Timing.measurePosition = \musicLength 16*4
     } \tag#'score \tag#'quote {
       g8(\ppp bf
     } s4
@@ -445,8 +445,8 @@ violinIImA = \relative c' {
   a4( c) b2 | g'4.( g8-.) e8-.( d4.->) |
   g8.(\< b16 d8) d-.\! d2\>
   d8.(\! e16 d8. c16) b8(\< d4.)\> |
-  \times2/3{c8(\! d c} \times2/3{a fs e)} d2\< |
-  \times2/3{c'8( d c} \times2/3{a fs e)} d2 |
+  \tuplet3/2{c8(\! d c} \tuplet3/2{a fs e)} d2\< |
+  \tuplet3/2{c'8( d c} \tuplet3/2{a fs e)} d2 |
   \repeat unfold 4 { c'16( d c8) }
   \repeat unfold 4 { fs16( g fs8) } |
   \acciaccatura d8 <g b,>2:16\ff <g b,>:16 <g b,>:16 |
@@ -493,18 +493,18 @@ violinIImA = \relative c' {
   f8.->(\fz af16-.) af8-.( e8-.) |
   f8.->(\fz df16-.) df8-.( f8-.) |
   fs8.->(\fz d16-.) d8-.( fs8-.) |
-  \repeat unfold 5 \times2/3{gf8 ef gf(~}
+  \repeat unfold 5 \tuplet3/2{gf8 ef gf(~}
   gf16 ef) ef(gf) | g(e) e(g) af(f) f(af) |
   <a cs,>8 r r4 |
   r4 cs,8.\fz cs16\p | b-. a-. r8 r4 R2*5
   s2*0\pp \repeat unfold 4 {bf,4:16 d:16}
   s2*0\< \repeat unfold 4 {b4:16 ds:16}
   \barNumberCheck#rehearsalNine
-  \times4/6 {e16\fp g' g g g g} \times4/6 g4.:16 |
+  \tuplet6/4 {e16\fp g' g g g g} \tuplet6/4 g4.:16 |
   g2:32\pp g:32
   g8:32 e:32 b:32 g:32 |
   \repeat unfold 3 {g8( e b b')} e,4 r4 R2*3 \partPageBreak
-  r4 \times2/3 {b8(\pp\db d g)}
+  r4 \tuplet3/2 {b8(\pp\db d g)}
   s2*0\< \repeat unfold 3 {b8( g d d')}
   \acciaccatura ds8
   b,4.\ff ds8-.\< fs-. b4.->\fz c!4.\fz-> a8 fs8 ds4. |
@@ -534,7 +534,7 @@ violinIImA = \relative c' {
   c16(\p a) a(c) c16( a) a(c) |
   c16(\p ef) ef(c) ef4 | c16( ef) ef(c) ef4 |
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   df16(f)\< f(df) f4 |
   df16(bf') bf(df,) bf4 |
   f16(af) af(f) af4 |
@@ -570,19 +570,19 @@ violinIImA = \relative c' {
   f'4( df c4. ef8) | af4.( af8-.) f-.( ef4.) |
   af8.( c16 ef8) ef-. | ef2
   ef8.( f16 ef8 df) c( ef4.) |
-  \times2/3{df8( ef df} \times2/3{bf g f)} | ef2
-  \times2/3{df'8( ef df} \times2/3{bf g f)} | ef2
+  \tuplet3/2{df8( ef df} \tuplet3/2{bf g f)} | ef2
+  \tuplet3/2{df'8( ef df} \tuplet3/2{bf g f)} | ef2
   df'16(\< ef df8) df16( ef df8) df16( ef df8) df16( ef df8) |
   g16( af g8) g16( af g8) g16( af g8) g16( af g8) |
   <af c,>2:16\f <af c,>2:16 <af c,>2:16\< <af c,>2:16
   \barNumberCheck#rehearsalThirteen \key e \minor
-  \override PercentRepeatCounter #'padding = #2
+  \override PercentRepeatCounter.padding = #2
   <<
     s2\fff
     { \repeat unfold 4 <a! cs,>2:32 \repeat unfold 4 <a! c,>2:32 }
     \tag#'part { \repeat percent 4 s2 \repeat percent 4 s2 }
   >>
-  \revert PercentRepeatCounter #'padding
+  \revert PercentRepeatCounter.padding
   a,,8.\fz c16\ub ef a r8 |
   c,8.\fz ef16\ub a c r8 |
   ef,8.\fz a16\ub d ef r8 |
@@ -726,10 +726,10 @@ violamA = \relative c' {
   b,16-. e-. e-. b'-. b-. e-. e-. b-. |
   e,,16-. b'-. b-.\> e-. e-. b'-. b-. e,-. |
   e,16-. b'-. b-. e-. e,-. b'-. b-. e-. | \partPageBreak
-  \times4/6 <g, b>2.:8 \p\<
-  \times4/6 <g b>2.:8
-  \times4/6 <g b>2.:8 \fz\>
-  \times4/6 <g b>2.:8
+  \tuplet6/4 <g, b>2.:8 \p\<
+  \tuplet6/4 <g b>2.:8
+  \tuplet6/4 <g b>2.:8 \fz\>
+  \tuplet6/4 <g b>2.:8
   <g b>8(\p d8 <g b>8 d8)
   <c' e>8( d,8 <c' e>8 d,8)
   <b' d>8( d,8 <b' d>8\> d,8)
@@ -737,16 +737,16 @@ violamA = \relative c' {
     { d'( d, d' d,) } \\
     { c'( d, c' d,) }
   >>
-  \times2/3 { <ds g>4.:8 \pp}
-  \times2/3 { <e g>:8 }
-  \times2/3 { <fs g>:8\< }
-  \times2/3 { <e g>:8 } |
-  \times2/3 {g4.:8 \f}
+  \tuplet3/2 { <ds g>4.:8 \pp}
+  \tuplet3/2 { <e g>:8 }
+  \tuplet3/2 { <fs g>:8\< }
+  \tuplet3/2 { <e g>:8 } |
+  \tuplet3/2 {g4.:8 \f}
   <<
-    \times2/3 {g8 g g} \\
-    \times2/3 {fs8 fs e}
+    \tuplet3/2 {g8 g g} \\
+    \tuplet3/2 {fs8 fs e}
   >>
-  \times 4/6 <ef g>2.:8 \>
+  \tuplet 6/4 <ef g>2.:8 \>
   <g b>8(\p d8 <g b>8 d8)
   c'8(\< d,8 c' d,8)
   b'8( d,8 b' d,8)
@@ -837,7 +837,7 @@ violamA = \relative c' {
   s2*0\pp \repeat unfold 4 af2:16
   s2*0\< \repeat unfold 4 a2:16
   \barNumberCheck#rehearsalNine
-  \times4/6 {g16\fp e'' e e e e} \times4/6 e4.:16 |
+  \tuplet6/4 {g16\fp e'' e e e e} \tuplet6/4 e4.:16 |
   e2:32\pp e:32
   e8:32 b:32 g:32 e:32 | b2:32 b:32 b:32
   <g b>:32 <g b>:32\pp <g b>:32
@@ -879,7 +879,7 @@ violamA = \relative c' {
   \repeat tremolo 4 {a(\p c)}
   \repeat tremolo 4 {a( c)}
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   \repeat tremolo 4 {f,16( bf)\<}
   \repeat tremolo 4 {gf( bf)}
   \repeat tremolo 4 {f( af)}
@@ -887,17 +887,17 @@ violamA = \relative c' {
   <a! c,>2:16\ff <a c,>:16\> <a c,>:16 <a c,>:16
   <<
     {s2\p\< s2 s2\mf\> s2}
-    \repeat unfold 4 \times4/6 <af c>2.:8
+    \repeat unfold 4 \tuplet6/4 <af c>2.:8
   >>
   \key af\major
   \repeat tremolo 4 {c16(\p ef} \repeat tremolo 4 {df f)}
   \repeat tremolo 4 {c16( ef\>} \repeat tremolo 4 {df ef)}
-  \times2/3 <e, af>4.:8 \times2/3 <f af>4.:8 |
-  \times2/3 <g af>4.:8\< \times2/3 <f af>4.:8 |
-  \times2/3 af4.:8\fz
+  \tuplet3/2 <e, af>4.:8 \tuplet3/2 <f af>4.:8 |
+  \tuplet3/2 <g af>4.:8\< \tuplet3/2 <f af>4.:8 |
+  \tuplet3/2 af4.:8\fz
   s2*0\>
-  <<\times2/3{af8 af af} \\ \times2/3{g g f}>>
-  \times4/6 <ff af>2.:8
+  <<\tuplet3/2{af8 af af} \\ \tuplet3/2{g g f}>>
+  \tuplet6/4 <ff af>2.:8
   \repeat tremolo 4 {c'16(\p ef} \repeat tremolo 4 {df16 ef)}
   \repeat tremolo 4 {c16( ef} \repeat tremolo 4 {df16 ef)}
   \repeat tremolo 4 {c16( ef\>} \repeat tremolo 4 {df16 ef)}
@@ -976,8 +976,8 @@ cellomA = \relative c {
   <b gs' d'>16\f r8. r4 <b gs' d'>16 r8. r4 |
   <b fs' ds'>16 r8. r4 <a fs' ds'>16 r8. r4 |
   c8-> g''-> e->\< c-> bf-> g->
-  \once\override TupletBracket #'padding = #2
-  \cueWhile "trombone1mA" "trombones" #UP \times 2/3{ e-> cs-> as->} |
+  \once\override TupletBracket.padding = #2
+  \cueWhile "trombone1mA" "trombones" #UP \tuplet 3/2{ e-> cs-> as->} |
   b16\sf r8. b16 r8. r2
   R1 %\partPageBreak
   \barNumberCheck#allegroMolto
@@ -1025,7 +1025,7 @@ cellomA = \relative c {
   <e, b'>2:16\f <e b'>:16 <e b'>:16 <e b'>2*7/8:16\> s2*1/8\!
   e'4(\p\< ds) fs( e) g(\fz\> fs8 e) cs2
   <<
-    \repeat unfold 4 { d8 r \times 2/3{ d d d } }
+    \repeat unfold 4 { d8 r \tuplet 3/2{ d d d } }
     {s2*2\p s2*15/8\> s2*1/8\! }
   >>
   s1*0\!
@@ -1043,7 +1043,7 @@ cellomA = \relative c {
   \barNumberCheck#rehearsalSix
   g'8.\ff\< b16 ds8-. ds-. ds2\fz
   b8 r8 g4\fz~ | g8 g, g16(b) b(g') |
-  g8.\< b16 \times2/3{ds8 ds ds\!} |
+  g8.\< b16 \tuplet3/2{ds8 ds ds\!} |
   ds2\fz ~ds\> ~ds
   <<
     ds~
@@ -1116,22 +1116,22 @@ cellomA = \relative c {
   ds2\f\> ~ds\p e\f\>~e\p
   f,8\p^\pizz c' f r | f, c' f r|
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   bf,8\< f' bf r | gf, df' gf r | df af' df r | bf, f' bf r\! |
   f,2:16\ff f:16\> f:16 f:16
   f'4(\p\< e) g(f) af(\mf g8 f) d2\fz\>
   \key af\major
   ef4(\p ef') ~ ef2 ~ ef\> ~ ef
   c\mp\< ~c c\fz d\fz\>
-  \override PercentRepeatCounter #'direction = #DOWN
-  \override PercentRepeatCounter #'padding = #0.5
+  \override PercentRepeatCounter.direction = #DOWN
+  \override PercentRepeatCounter.padding = #0.5
   <<
     s2*4\p s2*4\>
     {\repeat unfold 7 { ef2 ~ } ef }
     \tag #'part { \repeat percent 8 s2 }
   >>
-  \revert PercentRepeatCounter #'direction
-  \revert PercentRepeatCounter #'padding
+  \revert PercentRepeatCounter.direction
+  \revert PercentRepeatCounter.padding
   ef,2\ppp ~ef~ef~ef
   \barNumberCheck#rehearsalTwelve
   af2~af
@@ -1186,8 +1186,8 @@ bassmA = \relative c {
   b!16\f r8. r4 b16 r8. r4
   b16 r8. r4 c16 r8. r4 |
   c8-> g''-> e->\< c-> bf-> g->
-  \once\override TupletBracket #'padding = #2
-  \trCueWhile "trombone1mA" "trombones" #UP c \times 2/3{ e-> cs-> as->}
+  \once\override TupletBracket.padding = #2
+  \trCueWhile "trombone1mA" "trombones" #UP c \tuplet 3/2{ e-> cs-> as->}
   b16\sf r8. b16 r8. r2
   R1
   \barNumberCheck#allegroMolto
@@ -1226,12 +1226,12 @@ bassmA = \relative c {
   e2:16\f e:16 e:16 e2*7/8:16\> s2*1/8\!
   e'4(\p\< ds) fs( e) g(\fz\> fs8 e) cs2
   <<
-    \repeat unfold 4 { d8 r \times 2/3{ d d d } }
+    \repeat unfold 4 { d8 r \tuplet 3/2{ d d d } }
     {s2*2\p s2*15/8\> s2*1/8\!}
   >>
   s1*0\! ds4(\pp e) fs(\< e) g(\f fs8 e) ef2\ffz\>
   <<
-    \repeat unfold 8 { d8 r \times 2/3{ d d d } }
+    \repeat unfold 8 { d8 r \tuplet 3/2{ d d d } }
     {s2\pp s2\< s2*6\>}
   >>
   d8\pp r8 r4 R2*3
@@ -1249,7 +1249,7 @@ bassmA = \relative c {
   \barNumberCheck#rehearsalSix
   g'8.\db\ff\< b16\ub ds8-. ds-. | ds2\fz
   b8 r8 g4\fz~ | g8 g, g16(b) b(g') |
-  g8.\<\db b16 \times2/3{ds8\ub ds ds\!} |
+  g8.\<\db b16 \tuplet3/2{ds8\ub ds ds\!} |
   ds2\fz ~ds\> ~ds ~ds4\p r4 | R2*7
   e4\ppp^\pizz r R2*15
   \barNumberCheck#rehearsalSeven
@@ -1295,20 +1295,20 @@ bassmA = \relative c {
   b8-. ds-. ds16( cs b8) cs16( e) e(cs) e4 |
   ds2\f\> ~ds\p e\f\>~e\p f\p ~f
   \barNumberCheck#rehearsalEleven
-  \set Staff.keySignature = #`()
+  \set Staff.keyAlterations = #`()
   bf,2\< gf df' bf2*7/8 s2*1/8\!
   f2:16\ff f:16\> f:16 f:16
   f'4(\p\< e) g(f) af(\mf g8 f) d2\fz\>
   \key af\major
   <<
     {s2*2\p s2\> s2}
-    \repeat unfold 4 { ef8 r \times2/3{ ef ef ef }  }
+    \repeat unfold 4 { ef8 r \tuplet3/2{ ef ef ef }  }
   >>
   e4(\mp\< f) g(f) af->(\fz g8 f) |
   ff2\fz\>
   <<
     {s2*4\p s2*4\>}
-    \repeat unfold 8{ ef8 r \times2/3{ ef ef ef } }
+    \repeat unfold 8{ ef8 r \tuplet3/2{ ef ef ef } }
     \tag #'part {\repeat percent 8 s2}
   >>
   ef8\ppp r r4

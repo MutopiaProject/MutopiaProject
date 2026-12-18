@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 violinImF = \relative c' {
   \key e \minor
@@ -39,28 +39,28 @@ violinImF = \relative c' {
   g16( fs e8) fs-. ds-. g16( fs e8) fs-. ds-. |
   g16( fs e8) fs-. ds-. fs-. ds-. fs,-. ds-. |
   \tag#'score \ottava#0
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \times2/3{ e8\ff fs g d b d e fs g d b d } |
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
-  \times2/3{ d8 fs e d fs e d fs a d a fs }
-  \times2/3{ e8 fs g d b d e fs g d b d }
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( a16)-. g8.( fs16)-. |
-  \times2/3{ e8 fs g fs b b, e fs g } e8 r |
+  \tupletSpan 4
+  \tuplet3/2{ e8\ff fs g d b d e fs g d b d } |
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
+  \tuplet3/2{ d8 fs e d fs e d fs a d a fs }
+  \tuplet3/2{ e8 fs g d b d e fs g d b d }
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( a16)-. g8.( fs16)-. |
+  \tuplet3/2{ e8 fs g fs b b, e fs g } e8 r |
   \repeat unfold 4 { r4 b,8->\db\ff r r2 }
-  \times2/3{ e'8\ff fs g d b d e fs g d b d } |
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
-  \times2/3{ d8 fs e d fs e d d' b a g fs }
-  \times2/3{ e8 fs g d b d e fs g d b d }
-  \times2/3{ e8(\< fs g) } e'8.(\fz c16)-. b8.( a16)-. g8.( e16)-. |
-  \times2/3{ fs8(\< b d) } fs8.(\fz e16)-. d8.( c16)-. b8.( fs16)-. |
-  \times2/3{ g8(\< bf e } g8.)\fz e16-.
-  \times2/3{ e,8(\< g bf } e8.)\fz cs16-. |
-  \times2/3{ cs,8(\< e g } bf8.)\fz g16-.
-  \times2/3{ g,8(\< bf cs } e8.)\fz cs16-. |
-  \times2/3{ g8(\mp bf cs } e8.)-> g16-.
-  \times2/3{ g,8( bf cs } e8.)->\> cs16-. |
-  \times2/3{ g8(\p bf cs } e8.)-> g16-.
-  \times2/3{ g,8(\> bf cs } e8.)-> cs16-. |
+  \tuplet3/2{ e'8\ff fs g d b d e fs g d b d } |
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
+  \tuplet3/2{ d8 fs e d fs e d d' b a g fs }
+  \tuplet3/2{ e8 fs g d b d e fs g d b d }
+  \tuplet3/2{ e8(\< fs g) } e'8.(\fz c16)-. b8.( a16)-. g8.( e16)-. |
+  \tuplet3/2{ fs8(\< b d) } fs8.(\fz e16)-. d8.( c16)-. b8.( fs16)-. |
+  \tuplet3/2{ g8(\< bf e } g8.)\fz e16-.
+  \tuplet3/2{ e,8(\< g bf } e8.)\fz cs16-. |
+  \tuplet3/2{ cs,8(\< e g } bf8.)\fz g16-.
+  \tuplet3/2{ g,8(\< bf cs } e8.)\fz cs16-. |
+  \tuplet3/2{ g8(\mp bf cs } e8.)-> g16-.
+  \tuplet3/2{ g,8( bf cs } e8.)->\> cs16-. |
+  \tuplet3/2{ g8(\p bf cs } e8.)-> g16-.
+  \tuplet3/2{ g,8(\> bf cs } e8.)-> cs16-. |
   e8.\( cs16 e8. cs16 e8.\ub cs16 e8.\pp cs16\) |
   e1~e2\ppp r2 R1\partPageBreak
   c1:32\pp d:32 d:32\< d:32\> e2.:32 d4:32 |
@@ -109,7 +109,7 @@ violinImF = \relative c' {
   e( d b' a g b d e) |
   \barNumberCheck#FivemF
   <<
-    s1*0\ppp \override PercentRepeatCounter #'direction = #DOWN
+    s1*0\ppp \override PercentRepeatCounter.direction = #DOWN
     \repeat unfold 6 g1:32
     \tag#'part \repeat percent 6 s1
   >>
@@ -131,16 +131,16 @@ violinImF = \relative c' {
   \repeat tremolo 4 { a16(\> b } \repeat tremolo 4 { a16 b) }
   \barNumberCheck#SixmF
   e,8\! r r4 r2 |
-  \times2/3{ e'8\pp fs g-\markup\italic"leggiero" d b d e fs g } d8 r R1
-  \times2/3{ e8 fs g d b d e fs g } d8 r R1
-  \times2/3{ e8 f g d c d e f g } d8 r R1
-  \times2/3{
+  \tuplet3/2{ e'8\pp fs g-\markup\italic"leggiero" d b d e fs g } d8 r R1
+  \tuplet3/2{ e8 fs g d b d e fs g } d8 r R1
+  \tuplet3/2{ e8 f g d c d e f g } d8 r R1
+  \tuplet3/2{
     e8\pp\< f g d c d e f g d c d |
     e8\f\< f g bf, c df g, a bf e, f g |
     bf,8\! c df
   } r4 r2 R1*3
-  r2 r4 \times2/3{ c''8\pp c c } f,4-. f-. r2 R1*4
-  r2 r4 \times2/3{ cs'8\pp cs cs } fs,!4-. fs-. r2 R1*3\partPageBreak
+  r2 r4 \tuplet3/2{ c''8\pp c c } f,4-. f-. r2 R1*4
+  r2 r4 \tuplet3/2{ cs'8\pp cs cs } fs,!4-. fs-. r2 R1*3\partPageBreak
   \barNumberCheck#SevenmF
   \cueWhile "flute1mF" "flute" #UP R1*3
   \cueWhile "clarinet1mF" "clarinet" #UP R1
@@ -202,8 +202,8 @@ violinImF = \relative c' {
   b4\! r4 r2
   R1*3
   \cueWhile "flute1mF" "winds" #UP R1*3
-  r2 \times2/3 {
-    \once\override TupletBracket #'staff-padding = #2.0
+  r2 \tuplet3/2 {
+    \once\override TupletBracket.staff-padding = #2.0
     r8 e,,8(\pp\ub gs b e gs) |
     gs8( b e, gs e b gs e gs b e gs) |
     c,8( a' fs ds c fs c a ds a fs c') |
@@ -225,7 +225,7 @@ violinImF = \relative c' {
   e''1:32\ff e:32 g:32 g:32 b:32\fff
   \key e\minor
   b1:32
-  \times2/3{
+  \tuplet3/2{
     e,8\ff fs g d b d e fs g d b d |
     e8 fs g d b d e fs g d b d |
     e8 fs g d b d e fs g d b d |
@@ -254,7 +254,7 @@ violinImF = \relative c' {
   e4:16\p b:16 b':16 g:16 e:16\> b:16 b':16 g:16 |
   e4:16 b:16 b':16 g:16 e:16 b:16 b':16 g:16 |
   R1*3\!
-  r2 r4 \times2/3{ b'8\ppp b b} | e,8 e r4 r2 R1*3
+  r2 r4 \tuplet3/2{ b'8\ppp b b} | e,8 e r4 r2 R1*3
   \cueWhile "horn1mF" "horn" #DOWN R1*4
   e,8:16\p g:16 b:16 e,:16 g:16\< b:16 e,:16 g:16 |
   b8:16 e:16 g,:16 b:16 e:16 g:16 b:16 e:16 |
@@ -266,8 +266,8 @@ violinImF = \relative c' {
   <e e'>1:32
   \ottava #1
   e'1:32 c'1:32 e,:32 c':32 |
-  \repeat unfold 6 \times2/3{ e,4.:8 c':8\fz }
-  \repeat unfold 8 { b4 \times2/3{ b4.:8 } } | b4 r r2 |
+  \repeat unfold 6 \tuplet3/2{ e,4.:8 c':8\fz }
+  \repeat unfold 8 { b4 \tuplet3/2{ b4.:8 } } | b4 r r2 |
   \ottava #0
   <e, e,>4 r <e e,>\db r |
   <e e,>\db r r2 <e e,>4\db r r2 <e e,>4 r r2\fermata |
@@ -303,27 +303,27 @@ violinIImF = \relative c' {
   e:16\fz c:16 c:16 b:16 e:16\fz c:16 c:16 b:16 |
   e:16\fz c:16 c:16 b:16 c:16 b:16 c:16 b:16 |
   \barNumberCheck#TwomF
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \times2/3{ e8\ff fs g d b d e fs g d b d } |
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
-  \times2/3{ d8 fs e d fs e d fs a d a fs }
-  \times2/3{ e8 fs g d b d e fs g d b d }
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( a16)-. g8.( fs16)-. |
-  \times2/3{ e8 fs g fs b b, e fs g } e8 r |
+  \tupletSpan 4
+  \tuplet3/2{ e8\ff fs g d b d e fs g d b d } |
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
+  \tuplet3/2{ d8 fs e d fs e d fs a d a fs }
+  \tuplet3/2{ e8 fs g d b d e fs g d b d }
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( a16)-. g8.( fs16)-. |
+  \tuplet3/2{ e8 fs g fs b b, e fs g } e8 r |
   % 50
   fs,8:16 ds:16 g:16 e:16 fs:16 d:16 e:16 c:16 |
   d:16 b:16 c:16 a:16 b:16 g:16 a:16 ds:16 |
   fs:16 ds:16 g:16 e:16 fs:16 d:16 e:16 c:16 |
   d:16 b:16 c:16 a:16 b:16 g:16 a:16 fs':16 |
-  <b, g'>8 r \times2/3{ d'\ff b d e fs g d b d } |
-  \times2/3{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
-  \times2/3{ d8 fs e d fs e d d' b a g fs }
-  \times2/3{ e8 fs g d b d e fs g d b d }
-  \times2/3{ e,8(\< fs g) } e'8.(\fz c16)-. b8.( a16)-. g8.( e16)-. |
-  \times2/3{ fs8(\< b d) } fs8.(\fz e16)-. d8.( c16)-. b8.( fs16)-. |
-  \times2/3{ g8(\< bf e } g8.)\fz e16-.
-  \times2/3{ e,8(\< g bf } e8.)\fz cs16-. |
-  \times2/3{ cs,8(\< e g } bf8.)\fz g16-. r4 <g bf>->\fz |
+  <b, g'>8 r \tuplet3/2{ d'\ff b d e fs g d b d } |
+  \tuplet3/2{ e8\< fs g } d'8.(\fz c16)-. b8.( g16)-. fs8.( e16)-. |
+  \tuplet3/2{ d8 fs e d fs e d d' b a g fs }
+  \tuplet3/2{ e8 fs g d b d e fs g d b d }
+  \tuplet3/2{ e,8(\< fs g) } e'8.(\fz c16)-. b8.( a16)-. g8.( e16)-. |
+  \tuplet3/2{ fs8(\< b d) } fs8.(\fz e16)-. d8.( c16)-. b8.( fs16)-. |
+  \tuplet3/2{ g8(\< bf e } g8.)\fz e16-.
+  \tuplet3/2{ e,8(\< g bf } e8.)\fz cs16-. |
+  \tuplet3/2{ cs,8(\< e g } bf8.)\fz g16-. r4 <g bf>->\fz |
   r4 <cs, e>\mf^\pizz r <cs e>\> | r4 <cs e>\p\> r <cs e> |
   R1*2\! \partPageBreak
   cs'1\ppp^\arco ~ cs
@@ -348,7 +348,7 @@ violinIImF = \relative c' {
   g( g' ef' c') c( ef, g, g,) g( g' ef' c') c( ef, g, g,) |
   g( g' d'  b') b(  d, g, g,) g( g' d'  b') b(  d, g, g,) |
   g( g' ef' c') c( ef, g, g,) g( g' ef' c') c( ef, g, g,) |
-  \times2/3{ g8( g' d') ef8( g, g,) g8( g' e') cs8( e, g,) }
+  \tuplet3/2{ g8( g' d') ef8( g, g,) g8( g' e') cs8( e, g,) }
   g16(\ff d' c' fs) fs( c d, g,) g( d' b' g') g( b, d, g,) |
   <<
     { s8\f s8-\markup\italic"marcato" s4 s2 }
@@ -361,10 +361,10 @@ violinIImF = \relative c' {
   e1\pp <g b,>1\> ~ <g b,>\ppp ~ <g b,>8 r8 r4 r2 |
   \barNumberCheck#FivemF
   <<
-    s1*0\ppp \override PercentRepeatCounter #'direction = #DOWN
+    s1*0\ppp \override PercentRepeatCounter.direction = #DOWN
     \repeat unfold 6 g'1:32
     \tag#'part \repeat percent 6 s1
-  >> \revert PercentRepeatCounter #'direction
+  >> \revert PercentRepeatCounter.direction
   g8 r r4 b,16(\pp\ub g b g fs a) r8 |
   % 129
   g16( e g e g e) r8 fs16( d fs d e c) r8 |
@@ -451,7 +451,7 @@ violinIImF = \relative c' {
   <e'' g>1:32\ff <e g>:32 <cs as'>:32 <cs as'>:32 <b b'>:32 |
   \key e\minor
   <b b'>1:32
-  \times2/3{
+  \tuplet3/2{
     e8\ff fs g d b d e fs g d b d |
     e8 fs g d b d e fs g d b d |
     e8 fs g d b d e fs g d b d |
@@ -480,7 +480,7 @@ violinIImF = \relative c' {
   b:16\p g:16 g':16 e:16 | b:16\> g:16 g':16 e:16 |
   b:16 g:16 g':16 e:16 | b:16 g:16 g':16 e:16 |
   R1*4\!
-  r2 r4 \times2/3{ b'8\ppp b b} | e,8 e r4 r2 R1*2
+  r2 r4 \tuplet3/2{ b'8\ppp b b} | e,8 e r4 r2 R1*2
   \cueWhile "horn1mF" "horn" #DOWN R1*4
   e8:16\p g:16 b:16 e,:16 g:16\< b:16 e,:16 g:16 |
   b8:16 e:16 g,:16 b:16 e:16 g:16 b:16 e:16 |
@@ -493,10 +493,10 @@ violinIImF = \relative c' {
   <b gs'>1:32 <d c'>1:32
   <<
     s1*0^\div
-    { \repeat unfold 6 { \times2/3 gs4.:8 \times2/3 c:8\fz } b4 } \\
-    { \repeat unfold 6 { \times2/3 b,4.:8 \times2/3 d:8 } gs4 }
-  >> \times2/3 <gs b>4.:8
-  \repeat unfold 7 { <gs b>4 \times2/3{ <gs b>4.:8 } } |
+    { \repeat unfold 6 { \tuplet3/2 gs4.:8 \tuplet3/2 c:8\fz } b4 } \\
+    { \repeat unfold 6 { \tuplet3/2 b,4.:8 \tuplet3/2 d:8 } gs4 }
+  >> \tuplet3/2 <gs b>4.:8
+  \repeat unfold 7 { <gs b>4 \tuplet3/2{ <gs b>4.:8 } } |
   <gs b, e,>4 r r2 | <gs b, e,>4 r <gs b, e,>\db r |
   <gs b, e,>4\db r r2 <gs b, e,>4\db r r2 | <gs b, e,>4 r r2\fermata|
   \partPageBreak
@@ -537,7 +537,7 @@ violamF = \relative c' {
   e:16\fz c:16 c:16 b:16 e:16\fz c:16 c:16 b:16 |
   e:16\fz c:16 c:16 b:16 c:16 b:16 c:16 b:16 |
   \barNumberCheck#TwomF
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   <g b>8\ff r <g b> r <g b> r <g b> r |
   <e g>4:16 <fs a>:16 <g b>:16 <a cs>:16 <fs a>:16 <fs a>:16 <fs a>8 r r4 |
   <g b>8 r <g b> r <g b> r <g b> r |
@@ -571,7 +571,7 @@ violamF = \relative c' {
   << s1*0-\div {d2:16 d2:16 } \\  {c2:16 b2:16 } >>
   <b d>2:16 <b d>:16 <c ef>:16 <c ef>:16 e4:16  ds:16 e:16 cs:16 |
   <c d>2:16 <b d>:16
-  \times 2/3 {
+  \tuplet 3/2 {
     b8(\ff g' d') d( g, b,) b( g' d') d(g, b,) |
     c( g' ef') ef(g, c,) c( g' ef') ef( g, c,) |
     b( g' d') d( g, b,) b( g' d') d( g, b,) |
@@ -607,7 +607,7 @@ violamF = \relative c' {
   \repeat tremolo 4 {fs16(\> ds} \repeat tremolo 4 {fs16 ds) }
   e1:16\fpp R1 e1:16\fpp R1 e1:16\fpp\> R1\! e1:16\fpp\> R1\!
   g8\f r r4 r2 |
-  \times2/3 { bf8\f\< c df g, a bf e, f g c, d e }
+  \tuplet3/2 { bf8\f\< c df g, a bf e, f g c, d e }
   f!4\ff g8-. a-. g-.[ r16 f-. f8-. a-.] | g-.\> f-. g-. a-. f-. a-. g-. f-. |
   f!4\p g8-. a-. g-. r16 f-. f8-. a-. | g-. f-. g-. a-. f-. a-. g-. f-. |
   a-. g-. f-.\> a-. g-. f-. a-. g-. | f-. a-. g-. f-. a-. g-. f-. a-. |
@@ -680,9 +680,9 @@ violamF = \relative c' {
   <cs e>1:32\ff <cs e>:32 <cs e>:32 <cs e>:32 <e, g>:32 |
   \key e\minor
   <e g>1:32
-  \override PercentRepeatCounter #'direction = #DOWN
+  \override PercentRepeatCounter.direction = #DOWN
   <<
-    \times2/3{
+    \tuplet3/2{
       g'8\ff fs e b d b g' fs e b d b |
       g' fs e b d b g' fs e b d b |
       g' fs e b d b g' fs e b d b |
@@ -712,7 +712,7 @@ violamF = \relative c' {
   g:16\p e:16 e':16 b:16 | g:16\> e:16 e':16 b:16 |
   g:16 e:16 e':16 b:16 | g:16 e:16 e':16 b:16 |
   R1*5\!
-  r2 r4 \times2/3{ b8\ppp b b} | e,8-. e-. r4 r2 R1*1
+  r2 r4 \tuplet3/2{ b8\ppp b b} | e,8-. e-. r4 r2 R1*1
   \cueWhile "horn1mF" "horn" #UP R1*4
   e8:16\p g:16 b:16 e,:16 g:16\< b:16 e,:16 g:16 |
   b8:16 e:16 g,:16 b:16 e:16 g:16 b:16 e:16 |
@@ -757,28 +757,28 @@ cellomF = \relative c {
   e-.\ff r8 b-. r8 e-. r8 b-. r8 | e,-. r8 fs-. r8 g-. r8 a-. r8 |
   d, r8 d'8. d16 d4 r4 |
   e8-. r8 b-. r8 e-. r8 b-. r8 | e,-. r8 fs-. r8 g-. r8 a-. r8 |
-  b r8 b r8 e r8 \times2/3{ e8 g a } |
+  b r8 b r8 e r8 \tuplet3/2{ e8 g a } |
   b8\fz r8 b, r8 r2 | b'8\fz r8 b, r8 r2 |
   b'8\fz r8 b, r8 r2 | b'8\fz r8 b, r8 r2 |
   e8\f r8 b r8 e r8 b r8 | e, r8 fs r8 g r8 a r8 |
   d r8 d8. d16 d4 r4 |
   e8 r8 b r8 e r8 b r8 | e1\fz | d\fz |
   cs8 r8 cs4--\f r4 bf--\f | r4 g--\f r4 g--\f R1*3
-  r8 g(\pp bf cs e g \times2/3{ bf cs e) } |
+  r8 g(\pp bf cs e g \tuplet3/2{ bf cs e) } |
   g1\ppp ~g~
   \barNumberCheck#ThreemF
   fs4 r4 r2 R1
-  r2 r4 \times2/3{ d,8(\db\mf\< g b} | d8.) b16(\! d8.) a16( d8 g,) r4 R1*2
-  r2 r4 \times2/3{ d8(\db\mf\< g b} | d8.) b16(\! d8.) a16( d8 g,) r4 R1*2
-  r4 \times2/3{ c,8(\mf\< f a} c8.) a16(\! c8.) g16( | c8. f,16) r4 r2 R1*2
-  r4 \times2/3{ c8(\mf\< f a} c8.) a16-.\! c8.-> g16-. | c8.-> f,16-. r4 r2 |
-  r4 \times2/3{ ds,8(\p\< fs g} a8.) fs16\! a8. fs16 |
-  r4 \times2/3{ e8\< g b} e4\! r |
-  r4 \times2/3{ fs,8(\mf\< a b} c8.) a16\! c8. a16 |
-  r4 \times2/3{ g8\f\ub b d} g4 r |
-  \times 2/3{ b,8\<\db d g } b4-> ds(\fz b8) r | c4-.\f c,-.\< r c-.\! |
-  r4 \times2/3{ d8\f\< g b } d8. b16 d8. d,16 |
-  r4 \times2/3{ d8 fs a } d8. b16 d8. d,16 |
+  r2 r4 \tuplet3/2{ d,8(\db\mf\< g b} | d8.) b16(\! d8.) a16( d8 g,) r4 R1*2
+  r2 r4 \tuplet3/2{ d8(\db\mf\< g b} | d8.) b16(\! d8.) a16( d8 g,) r4 R1*2
+  r4 \tuplet3/2{ c,8(\mf\< f a} c8.) a16(\! c8.) g16( | c8. f,16) r4 r2 R1*2
+  r4 \tuplet3/2{ c8(\mf\< f a} c8.) a16-.\! c8.-> g16-. | c8.-> f,16-. r4 r2 |
+  r4 \tuplet3/2{ ds,8(\p\< fs g} a8.) fs16\! a8. fs16 |
+  r4 \tuplet3/2{ e8\< g b} e4\! r |
+  r4 \tuplet3/2{ fs,8(\mf\< a b} c8.) a16\! c8. a16 |
+  r4 \tuplet3/2{ g8\f\ub b d} g4 r |
+  \tuplet 3/2{ b,8\<\db d g } b4-> ds(\fz b8) r | c4-.\f c,-.\< r c-.\! |
+  r4 \tuplet3/2{ d8\f\< g b } d8. b16 d8. d,16 |
+  r4 \tuplet3/2{ d8 fs a } d8. b16 d8. d,16 |
   \barNumberCheck#FourmF
   \grace s8 % synchronize Vln I
   g4\ff g, r4 g | g'8-> g g,4 r4 g |
@@ -819,13 +819,13 @@ cellomF = \relative c {
   \repeat tremolo 4 {a(\p fs} \repeat tremolo 4 {a fs)}
   \repeat tremolo 4 {a(\> fs} \repeat tremolo 4 {a fs)}
   \barNumberCheck#SixmF
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   g4\pp a8-. b-. a8. g16 g8 r8 R1 g4 a8-. b-. a8. g16 g8 r8 R1
   bf4  c8-. d-. c8. bf16 bf8 r8 R1 bf4 c8-. d-. c8. bf16 bf8 r8 R1
   bf'8\f r r4 r2
-  \times2/3{bf8\f c df g,\< a bf e, f g c, d e\! } |
-  f8 r f,2.\fp\>~ | f1\!~ f1~ f1~ f2 r4 \times2/3{ cs'8\> cs cs} |
-  f,4-. f-. r2\! | fs1\pp~ fs~ fs~ fs~ fs2 r4 \times2/3{ d'8\pp d d} |
+  \tuplet3/2{bf8\f c df g,\< a bf e, f g c, d e\! } |
+  f8 r f,2.\fp\>~ | f1\!~ f1~ f1~ f2 r4 \tuplet3/2{ cs'8\> cs cs} |
+  f,4-. f-. r2\! | fs1\pp~ fs~ fs~ fs~ fs2 r4 \tuplet3/2{ d'8\pp d d} |
   fs,4-. fs-. r2 |
   g1\pp~ g~
   \barNumberCheck#SevenmF
@@ -834,7 +834,7 @@ cellomF = \relative c {
   g1:16\ff g:16 %\partPageBreak
   g4\pp g r4 g | r4 g\< r4 g | r4 g r4 g | r4 g r4 g |
   gf1:16\ff gf:16
-  fs2\pp g4-| a-| | g4. fs8 fs2 |
+  fs2\pp g4-! a-! | g4. fs8 fs2 |
   g a4\< b | a4. g8 g2 |
   a b4 c | b4. a8 a2 |
   \barNumberCheck#EightmF
@@ -857,14 +857,14 @@ cellomF = \relative c {
   cs2.(\< b4) | fs'( ds)\! b( a) | a4.(\> gs8 b2) ~b2.\! b4 |
   d2. d4 | d( a) g4.( e8) | fs1~ fs4 a4(\< a' g) |
   fs2 d2(\!~ d4\> a4( g4. e8)\! | fs1~fs4 r r2 |\partPageBreak
-  r4 \times2/3{ bs,8(\mf\db ds e } fs8. ds16 fs8. ds16) |
-  r4 \times2/3{ cs8-|\<\ub e-| gs-| } cs-|\fz r8 r4 |
-  r4 \times2/3{ ds,8(\mf\db fs gs} a8.\< fs16 a8. fs16)\! |
-  r4 \times2/3{ e8-|\<\ub gs-| b-| } e-|\fz r8 r4 |
-  \times2/3{ gs,8-|\f b-| e-| } gs-| r8 bs,4( gs8) r |
+  r4 \tuplet3/2{ bs,8(\mf\db ds e } fs8. ds16 fs8. ds16) |
+  r4 \tuplet3/2{ cs8-!\<\ub e-! gs-! } cs-!\fz r8 r4 |
+  r4 \tuplet3/2{ ds,8(\mf\db fs gs} a8.\< fs16 a8. fs16)\! |
+  r4 \tuplet3/2{ e8-!\<\ub gs-! b-! } e-!\fz r8 r4 |
+  \tuplet3/2{ gs,8-!\f b-! e-! } gs-! r8 bs,4( gs8) r |
   a4-. a,-. fs2\> |
-  r4\! \times2/3{ b8(\mf e gs} b8.\> gs16 b8. gs16)|
-  r4\! \times2/3{ b,8(\mp\ub ds fs} b8.\> a16 b8 b,) |
+  r4\! \tuplet3/2{ b8(\mf e gs} b8.\> gs16 b8. gs16)|
+  r4\! \tuplet3/2{ b,8(\mp\ub ds fs} b8.\> a16 b8 b,) |
   \barNumberCheck#TenmF %\partPageBreak
   r8\! e,:16\p b':16 e:16 gs:16 b:16 gs:16 e:16 |
   r8 e,:16 b':16 e:16 gs:16 b:16 gs:16 e:16 |
@@ -880,19 +880,19 @@ cellomF = \relative c {
   <e, b'>1\ppp ~ <e b'> ~ <e b'> ~ <e b'> ~ <e b'>8 r r4 r2
   R1*3 %\partPageBreak
   \barNumberCheck#ElevenmF
-  \unset tupletSpannerDuration
+  \tupletSpan \default
   as4.->\ff cs8 e g4.-> | as-> g8 e cs4.-> |
-  e'4-| cs-| as-| g-| | e-| cs-| \times2/3{ bf4-> g-> e } |
+  e'4-! cs-! as-! g-! | e-! cs-! \tuplet3/2{ bf4-> g-> e } |
   b'1:16\ff \key e\minor
   b1:16
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \override PercentRepeatCounter #'direction = #DOWN
+  \tupletSpan 4
+  \override PercentRepeatCounter.direction = #DOWN
   <<
     s1\ff
-    \repeat unfold 12 \times2/3{ g'8 fs e b d b }
+    \repeat unfold 12 \tuplet3/2{ g'8 fs e b d b }
     \tag#'part \repeat percent 6 s1
   >>
-  \revert PercentRepeatCounter #'direction
+  \revert PercentRepeatCounter.direction
   b4-. d-. e-. g-. | b-. d-. e-. g-. |
   e,,1:16\fff e:16 f:16 f:16
   fs2:16-> g:16-> a:16-> b:16-> |
@@ -902,11 +902,11 @@ cellomF = \relative c {
   e1:16\ff d:16 e:16 cs:16 a:16 f:16
   <<
     { s1\fff s1 s2 s2\> s1 s1\p s1\> }
-    \repeat unfold 32  \times2/3{ e8 g b }
+    \repeat unfold 32  \tuplet3/2{ e8 g b }
     \tag#'part \repeat percent 8 s1
   >>
   e,4\! r4 r2 R1*5
-  r2 r4 \times2/3{ b'8\ppp b b } e,-. e-. r4 r2 R1*4
+  r2 r4 \tuplet3/2{ b'8\ppp b b } e,-. e-. r4 r2 R1*4
   \cueWhile "violamF" "viola" #UP R1
   r2 e'8:16\f\< g:16 b:16 e:16 |
   e2\ff fs4(-. g)-. fs4.(-. e8)-. e2 |
@@ -923,7 +923,7 @@ cellomF = \relative c {
   e4.:16 gs16\< gs b b e4.:16\! | gs1:16
   e,4.:16 gs16 gs\< b b e4.:16\! | gs1:16
   \repeat unfold 6 {e4:16 d:16->\fz}
-  \times2/3{
+  \tuplet3/2{
     e,4.:16 gs:16 b:16 cs:16 | e:16 gs:16 b:16 cs:16 |
     e:16 cs:16 b:16 gs:16 | e:16 cs:16 b:16 gs:16 |
   }
@@ -956,7 +956,7 @@ bassmF = \relative c, {
   e-.\ff r8 b-. r8 e-. r8 b-. r8 | e,-. r8 fs-. r8 g-. r8 a-. r8 |
   d r8 d8. d16 d4 r4 |
   e8-. r8 b-. r8 e-. r8 b-. r8 | e,-. r8 fs-. r8 g-. r8 a-. r8 |
-  b r8 b r8 e r8 \times2/3{ e8 g a } |
+  b r8 b r8 e r8 \tuplet3/2{ e8 g a } |
   b8\fz r8 b, r8 r2 | b'8\fz r8 b, r8 r2 |
   b'8\fz r8 b, r8 r2 | b'8\fz r8 b, r8 r2 |
   e8\f r8 b r8 e r8 b r8 | e, r8 fs r8 g r8 a r8 |
@@ -966,11 +966,11 @@ bassmF = \relative c, {
   \barNumberCheck#ThreemF
   R1*14
   \trCueWhile "cellomF" "cello 8va" #UP c R1*2
-  r4 \times2/3{ ds'8(\p\<\db fs g} a8.) fs16\!( a8.\ub fs16) |
-  r4 \times2/3{ e,8\<\ub g b} e4\! r |
-  r4 \times2/3{ fs8(\mf\< a b} c8.) a16\! c8. a16 |
-  r4 \times2/3{ g,8\f\ub b d} g4 r |
-  \times 2/3{ b,8\<\db d g } b4-> ds(\fz b8) r | c4-.\f c,-.\< r c-. |
+  r4 \tuplet3/2{ ds'8(\p\<\db fs g} a8.) fs16\!( a8.\ub fs16) |
+  r4 \tuplet3/2{ e,8\<\ub g b} e4\! r |
+  r4 \tuplet3/2{ fs8(\mf\< a b} c8.) a16\! c8. a16 |
+  r4 \tuplet3/2{ g,8\f\ub b d} g4 r |
+  \tuplet 3/2{ b,8\<\db d g } b4-> ds(\fz b8) r | c4-.\f c,-.\< r c-. |
   d2 d' d, d' |
   \barNumberCheck#FourmF
   \grace s8 % synch with grace in Violin1
@@ -992,13 +992,13 @@ bassmF = \relative c, {
   r4 e''^\pizz\pp d b g  e d b | g1_\arco~g~g~g\ub\<
   g1\fz\> g~g\p g\> g\pp g g g\< fs\f\> ~fs fs\p~fs\>
   \barNumberCheck#SixmF
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   g4\pp\ub a8-. b-. a8.\db g16 g8\ub r8 R1 g4\ub a8-. b-. a8. g16 g8 r8 R1
   bf4  c8-. d-. c8. bf16 bf8 r8 R1 bf4 c8-. d-. c8. bf16 bf8 r8 R1
   bf'8\f r r4 r2
-  r4 \times2/3{g8\f\< a bf e, f g c, d e\! } |
-  f8 r f,2.\fp\>~ | f1\!~ f1~ f1~ f2 r4 \times2/3{ cs'8\> cs cs} |
-  f,4-. f-. r2\! | fs1\pp~ fs~ fs~ fs~ fs2 r4 \times2/3{ d'8\pp d d} |
+  r4 \tuplet3/2{g8\f\< a bf e, f g c, d e\! } |
+  f8 r f,2.\fp\>~ | f1\!~ f1~ f1~ f2 r4 \tuplet3/2{ cs'8\> cs cs} |
+  f,4-. f-. r2\! | fs1\pp~ fs~ fs~ fs~ fs2 r4 \tuplet3/2{ d'8\pp d d} |
   fs,4-. fs-. r2 |
   g1\pp~ g~
   \barNumberCheck#SevenmF
@@ -1007,7 +1007,7 @@ bassmF = \relative c, {
   g1:16\ff g:16
   g4\pp g r4 g | r4 g\< r4 g | r4 g r4 g | r4 g r4 g |
   gf1:16\ff gf:16
-  fs2\pp g4-| a-| | g4. fs8 fs2 |
+  fs2\pp g4-! a-! | g4. fs8 fs2 |
   g a4\< b | a4. g8 g2 |
   a b4 c | b4. a8 a2 |
   \barNumberCheck#EightmF
@@ -1034,30 +1034,30 @@ bassmF = \relative c, {
   >>
   r4 a r a| r a r2 | r2 a4\< r | r4 a r a\! r a\> r a\! |
   r4 a-. d-. fs-. a-. d-. r2 |
-  r4 \times2/3{ bs,8(\mf^\arco ds e } fs8. ds16 fs8. ds16) |
-  r4 \times2/3{ cs8-|\<\ub e-| gs-| } cs-|\fz r8 r4 |
-  r4 \times2/3{ ds,8(\mf fs gs} a8.\< fs16 a8. fs16)\! |
-  r4 \times2/3{ e8-|\< gs-| b-| } e-|\fz r8 r4 |
-  \times2/3{ gs,8-|\f b-| e-| } gs-| r8 bs,4( gs8) r |
+  r4 \tuplet3/2{ bs,8(\mf^\arco ds e } fs8. ds16 fs8. ds16) |
+  r4 \tuplet3/2{ cs8-!\<\ub e-! gs-! } cs-!\fz r8 r4 |
+  r4 \tuplet3/2{ ds,8(\mf fs gs} a8.\< fs16 a8. fs16)\! |
+  r4 \tuplet3/2{ e8-!\< gs-! b-! } e-!\fz r8 r4 |
+  \tuplet3/2{ gs,8-!\f b-! e-! } gs-! r8 bs,4( gs8) r |
   a4-. a,-. fs2\> | b2 b' b,\p\> b'
   \barNumberCheck#TenmF
   e,,1\p~ e\<~e\!~e\>~e\p~e\<~e\>~e
   e1\pp~ e~e~e~e~e~e~e~e8 r r4 r2 R1*7
   \barNumberCheck#ElevenmF
-  \unset tupletSpannerDuration
+  \tupletSpan \default
   as4.->\ff cs8 e g4.-> | as-> g8 e cs4.-> |
-  e'4-| cs-| as-| g-| | e-| cs-| \times2/3{ bf4-> g-> e-> } |
-  \set tupletSpannerDuration = #(ly:make-moment 1 2)
-  \times4/6 {
+  e'4-! cs-! as-! g-! | e-! cs-! \tuplet3/2{ bf4-> g-> e-> } |
+  \tupletSpan 2
+  \tuplet6/4 {
     b'2.:8\fff b:8
     \key e\minor
     b2.:8 b:8
   }
   <<
-    s1\ff \override PercentRepeatCounter #'direction = #DOWN
-    \repeat unfold 12 \times4/6{b2.:8}
+    s1\ff \override PercentRepeatCounter.direction = #DOWN
+    \repeat unfold 12 \tuplet6/4{b2.:8}
     \tag#'part \repeat percent 6 s1
-  >> \revert PercentRepeatCounter #'direction
+  >> \revert PercentRepeatCounter.direction
   b4-. d-. e-. g-. | b-. d-. e-. g-. |
   e,,1->\fff e-> f-> f->
   fs2-> g-> a-> b-> |
@@ -1067,14 +1067,14 @@ bassmF = \relative c, {
   e1:16\ff d:16 e:16 cs:16 a:16 f:16
   <<
     { s1\fff s1 s2 s2\> s1 s1\p s1\> }
-    \repeat unfold 32  \times2/3{ e8( g b) }
+    \repeat unfold 32  \tuplet3/2{ e8( g b) }
     \tag#'part \repeat percent 8 s1
   >>
   <<
-    s1\pp \override PercentRepeatCounter #'direction = #DOWN
+    s1\pp \override PercentRepeatCounter.direction = #DOWN
     {e1~e~e~e\ub e~e~e\db~e~ }
     \tag#'part \repeat percent 8 s1
-  >> \revert PercentRepeatCounter #'direction
+  >> \revert PercentRepeatCounter.direction
   e,4 r4 r2 R1*3
   \trCueWhile "violamF" "viola 15ma" #DOWN c, R1*2
   e'2\ff r R1 a,1->\ff\db a2->\db a->

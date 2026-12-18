@@ -326,7 +326,6 @@
         \key a \major
         \time 6/4
         \clef treble
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         s4 fis''2^\markup { \finger "4-5"} ~
         fis''8 fis'' e''2^\markup { \finger "4-5"} ~ |
         e''8 e''^5 d''2^\markup { \finger "4-5"} ~
@@ -336,7 +335,6 @@
       }
       \new Voice {
         \voiceTwo
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         cis''8 ^\mordent ^2 g'' fis'' e'' d'' cis'' b'4 r8 d'' cis'' b' |
         s4 r8 cis'' b' a' gis'4 r8 b' a' gis' |
         fis'4 r8 a' gis' fis' e'
@@ -348,7 +346,6 @@
         \key a \major
         \time 6/4
         \clef bass
-        #(override-auto-beam-setting '(end * * 6 4) 3 4)
         a2 a4 gis2 gis4 |
         fis2 fis4 e2 e4 |
         d2 d4 \oneVoice cis8 d' cis' b a gis
@@ -439,7 +436,7 @@
         \time 6/8
         \clef tenor
         \partial 8*5
-        \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
+        \once \override Voice.TextScript.extra-offset = #'(-10 . -0.5)
         e8^1_\markup \italic { "P" \super "er" " couplet." } gis-\mordent^3 b4.^5 ~
         b8^4( a^3) gis^2 a4.-\mordent^3 ~
         a8^4( gis-\prall^3) fis^2 gis-\mordent^3 a^4 b^5
@@ -461,7 +458,7 @@
       \clef tenor
       \partial 8*5
       \voiceOne \slurDown
-      \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
+      \once \override Voice.TextScript.extra-offset = #'(-10 . -0.5)
       a'8^4(_\markup \italic { "2" \super "eme" } gis'-\prall^3) fis'4.^5 ~
       fis'8 gis'^4( fis'^3-\prall) e'4.^5 ~
       e'8 fis'^5 cis'^3 d'4.^5 ~

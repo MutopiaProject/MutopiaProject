@@ -30,6 +30,5 @@ pianoLayout = \layout {
   \context {
     \PianoStaff
     \accepts Dynamics
-    \override VerticalAlignment #'forced-distance = #12
   }
 }

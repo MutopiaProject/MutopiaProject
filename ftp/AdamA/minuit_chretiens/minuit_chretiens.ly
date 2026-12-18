@@ -65,7 +65,7 @@ pb = \change Staff = basse
                              (if id (list 'context-id id) '()))))
 #(define*-public (mus:override context layout property val #:optional once)
    "Layout property override.
- \once\override Voice.Fingering #'padding = #3
+ \\once\\override Voice.Fingering #'padding = #3
  <=>
  (mus:override 'Voice 'Fingering 'padding 3 #t)"
    (mus:make-context context (make-music 'OverrideProperty
@@ -153,7 +153,6 @@ chant = \lyricmode {
 
 
 dessus = \relative do {
-  % \override TupletBracket #'number-visibility = ##f
   \repeat unfold 2 {
     \zza \zza
   }
@@ -205,7 +204,7 @@ dessus = \relative do {
   %25
   \zzm \zzp
   %n cf. § 5.10.6 pour les hampes de notes sur deux portées.
-  \zzn << \pb \stemUp  \once \override Stem #`length = #22 fa4 \once \override Stem #`flag-style = #`no-flag sol4 \\ \pd \stemUp si4  re4  >> <<\pd si'4\rest \\ \pb s4 >>
+  \zzn << \pb \stemUp  \once \override Stem #`length = #22 fa4 sol4 \\ \pd \stemUp si4  re4  >> <<\pd si'4\rest \\ \pb s4 >>
   % XX
   << \pb \stemUp \once \override Stem #`length = #22 <mi,, sol>4 \\ \pd \stemUp do'4 >> r4 <do sol' do>4 ~ <do sol' do>8. [ <do sol' si>16]
   % XXX
@@ -302,13 +301,11 @@ basse = \relative do, {
 \score {
   <<
     \context Voice = melodie {
-      \override Score.InstrumentName #'space-alist = #'((left-edge extra-space . 3.0))
       \set Staff.instrument = #"CHANT."
       \autoBeamOff
       \melodie
     }
-    \context Lyrics \chant
-    \override VerticalAlignment #'forced-distance = #3
+    \context Lyrics \with { associatedVoice = #"melodie" } \chant
     \context PianoStaff
     <<
       \set PianoStaff.instrument = #"PIANO."

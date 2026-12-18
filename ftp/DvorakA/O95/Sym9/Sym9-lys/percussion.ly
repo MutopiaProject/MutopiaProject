@@ -1,4 +1,4 @@
-\version "2.14.0"
+\version "2.26.0"
 
 \include "header.ily"
 \include "woods.notesA.ily"
@@ -49,9 +49,9 @@
 
 \paper {
   #(layout-set-staff-size 20)
-  system-system-spacing #'basic-distance = #18
-  score-markup-spacing #'basic-distance = #20
-  page-breaking-system-system-spacing #'basic-distance = #12
+  system-system-spacing.basic-distance = #18
+  score-markup-spacing.basic-distance = #20
+  page-breaking-system-system-spacing.basic-distance = #12
 }
 #(define output-suffix "Timpani")
 #(define output-count 0)
@@ -81,7 +81,7 @@
     %%{%F
     \score {
       \keepWithTag #'part \new Staff <<
-        #(add-grace-property 'Staff 'Stem 'stroke-style "grace")
+        $(add-grace-property 'Staff 'Stem 'stroke-style "grace")
         \timpanimF \conductormF
       >>
       \header { piece = \markup\huge"Movement IV" }
@@ -108,7 +108,6 @@
       \keepWithTag #'part \new Staff \with { instrumentName = #"Cymbal" }
       << \cymbalmF \conductormF >>
       \header {piece = \markup\huge"Movement IV"}
-      \layout { system-count = 4 }
     }
   } %}
 }

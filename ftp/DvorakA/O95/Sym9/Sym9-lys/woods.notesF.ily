@@ -1,8 +1,8 @@
-\version "2.14.0"
+\version "2.26.0"
 
 fluteImF = \relative c''' {
   \key e \minor
-  R1*5 \partcombineSoloIOnce
+  R1*5 \once \partCombineSoloI
   \cueWhile "violin1mF" "violin" #UP R1*2
   r4 ds4-.\f ds-. ds-. | ds1\<\startTrillSpan
   e4\stopTrillSpan\ff r r2 | c4 r r2 | b4 r4 b r4 | b r r2 |
@@ -20,21 +20,21 @@ fluteImF = \relative c''' {
   \barNumberCheck#TwomF
   e r8 d r8 e r8 d r8 | e r8 d r8 d r8 a r8 | a r8 d r8 d r r4 |
   e8 r8 d r8 e r8 d r8 | e r8 d r8 d r8 c r8 | e r8 ds r8 e r r4 |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times2/3{
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet3/2{
     b8( c d  c g c  b c b  a g a) |
     g( fs g  fs e fs  e fs e  ds fs b) |
   }
   e8 r8 d r8 e r8 d r8 |
-  e r8 d r8 \partcombineApartOnce b r8 \partcombineApartOnce a r8 |
-  \partcombineApartOnce a r8 d r8 d r r4 |
+  e r8 d r8 \once \partCombineApart b r8 \once \partCombineApart a r8 |
+  \once \partCombineApart a r8 d r8 d r r4 |
   b8 r8 d r8 g r8 d r8 | b4 r r2 | fs'4 r r2 |
-  \times2/3{e8\f ds e} r4 \times2/3{cs8\f bs cs} r4 |
-  \times2/3{bf8\fz a bf} r4 \times2/3{e,8\fz ds e} r4 |
-  r4 \times2/3{bf8\mf a bf} r4 \times2/3{bf8\> a bf} |
-  r4 \times2/3{bf8\p\> a bf} r4 \times2/3{bf8 a bf} |
+  \tuplet3/2{e8\f ds e} r4 \tuplet3/2{cs8\f bs cs} r4 |
+  \tuplet3/2{bf8\fz a bf} r4 \tuplet3/2{e,8\fz ds e} r4 |
+  r4 \tuplet3/2{bf8\mf a bf} r4 \tuplet3/2{bf8\> a bf} |
+  r4 \tuplet3/2{bf8\p\> a bf} r4 \tuplet3/2{bf8 a bf} |
   df8( c df c df c df c) |
-  df1\pp~df8 r r4 r2 R1 R1*7 \partcombineSoloI
+  df1\pp~df8 r r4 r2 R1 R1*7 \partCombineSoloI
   <<
     \tag#'part {
       s2.
@@ -45,7 +45,7 @@ fluteImF = \relative c''' {
       r2 r4 f,(\p
     }
   >>
-  f\< e g\> f | f2)\! r2 R1*9\partcombineAutomatic
+  f\< e g\> f | f2)\! r2 R1*9\partCombineAutomatic
   g'2(\f b) | d1*7/8\startTrillSpan\< s8\stopTrillSpan
   \barNumberCheck#FourmF
   g,4.(\stopTrillSpan\ff b8 a4. g8) | a4.( c8 b4. a8) |
@@ -72,10 +72,10 @@ fluteImF = \relative c''' {
   c1->\f~c1*7/8\> s8\! b1\p~b1~
   \barNumberCheck#SixmF
   b8 r r4 r2 |
-  \times2/3{ b,4.:8\fz\> b:8 b:8 b:8 } R1\!
-  \times2/3{ b4.:8\fz\> b:8 b:8 b:8 } R1\!
-  \times2/3{ bf4.:8\fz\> bf:8 bf:8 bf:8 } R1\!
-  \times2/3{ bf4.:8\p\< bf:8 bf:8 bf:8 }
+  \tuplet3/2{ b,4.:8\fz\> b:8 b:8 b:8 } R1\!
+  \tuplet3/2{ b4.:8\fz\> b:8 b:8 b:8 } R1\!
+  \tuplet3/2{ bf4.:8\fz\> bf:8 bf:8 bf:8 } R1\!
+  \tuplet3/2{ bf4.:8\p\< bf:8 bf:8 bf:8 }
   df8\f r r4 r2 R1*3
   a'4.(\p\< c8) c2 | a4.(\> g8 f2) |
   f( g4 a)\! | g4.( f8) f2 | as1\pp~as2 r |
@@ -109,11 +109,11 @@ fluteImF = \relative c''' {
   r4 g-. r8 g-. g4-. | r4 g-. r4 g-. | r8 g-. g-. r r4 g8-. r
   R1*13\partPageBreak
   \key e\major
-  \cueWhile "violin1mF" "violin" #DOWN R1*2 \partcombineSoloI
-  r2 r4 \times2/3{ b,,8(\mp\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
-  r2 r4 \times2/3{ b8(\mf\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
-  r4 \times2/3{ a,8(\f\< d fs } a8. fs16 a8.\! e16 a8 d,) r4 r2 R1*2
-  \times2/3{ a8(\f d fs } a8. fs16 a8. e16 a8 d,) R1 \partcombineAutomatic
+  \cueWhile "violin1mF" "violin" #DOWN R1*2 \partCombineSoloI
+  r2 r4 \tuplet3/2{ b,,8(\mp\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
+  r2 r4 \tuplet3/2{ b8(\mf\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
+  r4 \tuplet3/2{ a,8(\f\< d fs } a8. fs16 a8.\! e16 a8 d,) r4 r2 R1*2
+  \tuplet3/2{ a8(\f d fs } a8. fs16 a8. e16 a8 d,) R1 \partCombineAutomatic
   a'2.(\p gs4) | gs(\< e' ds cs) cs2.(\! c4) | b(\< gs' fs e) |
   b'(\f gs fs e) | ds(\> cs b a) gs1~gs2 fs2\p |
   \barNumberCheck#TenmF
@@ -134,15 +134,15 @@ fluteImF = \relative c''' {
   df1~df2. d4 | ds4 r b r e r a r
   f-. e-. g-. g-. | f-. e-. g-. g-. | g-. fs-. e-. d-. | d-. c-. b-. b-. |
   b1->\ff | bf->\fz | b->\fz | cs->\fz | c-> | c-> |
-  e1->\fff~e~e4 r r2 R1*6 \partcombineSoloI
-  r2 r4 \times2/3{ b8\pp b b } | e,8-. e-. r4 r2 R1*9
-  \partcombineAutomatic
+  e1->\fff~e~e4 r r2 R1*6 \partCombineSoloI
+  r2 r4 \tuplet3/2{ b8\pp b b } | e,8-. e-. r4 r2 R1*9
+  \partCombineAutomatic
   \cueWhile "violin1mF" "" #DOWN R1
   \cueWhile "violin1mF" "violin" #UP R1
   e'2\f fs4-. g-. | fs4. e8 e2 | d1-> | c2-> d-> | e1\fff~e
   e1-> | gs-> | e-> | gs-> |
   \repeat unfold 6 { e4-. f-. }
-  \repeat unfold 8 { gs4 \times2/3 gs4.:8 } gs4 r r2
+  \repeat unfold 8 { gs4 \tuplet3/2 gs4.:8 } gs4 r r2
   e4-. r e-. r | e-. r r2 | e4-. r r2
   << e1\fermata {s2\> s\ppp} >>
 }
@@ -154,7 +154,7 @@ fluteIImF = \relative c''' {
   e4\stopTrillSpan\ff r r2 | c4 r r2 | b4 r4 b r4 | b r r2 |
   b4 r r2 | c4 r r2 | b4 r4 b r4 | b2\ff~b8 r r4 |
   e4 r r2 | c4 r r2 | b4 r4 b r4 | b r r2 |
-  e4 r r2 | c4 r r2 | \partcombineApartOnce b4 r4 b r4 | b2~b8 r r4 R1*7
+  e4 r r2 | c4 r r2 | \once \partCombineApart b4 r4 b r4 | b2~b8 r r4 R1*7
   r2 \tag #'score \ottava #1 r4 b4\ff |
   \barNumberCheck#OnemF
   e2-> fs4-. g-. | fs4.-> e8 e2 | e d4 b8 d | e2. e4 |
@@ -165,17 +165,17 @@ fluteIImF = \relative c''' {
   \barNumberCheck#TwomF
   b8\f r g r8 b r8 g r8 | b r8 a r8 b r8 a r8 | a r8 d r8 d r r4 |
   b8 r8 g r8 b r8 g r8 | b r8 a r8 b r8 c r8 | e r8 ds r8 e r r4 |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times2/3{
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet3/2{
     b8( c d  c g c  b c b  a g a) |
     g( fs g  fs e fs  e fs e  ds fs b) |
   }
   e8 r8 g, r8 b r8 g r8 | b r8 a r8 b r8 a r8 | a r8 a r8 a r r4 |
   g8 r8 b r8 e r8 b r8 | g4 r r2 | b4 r r2 |
-  \times2/3{bf8\f bf bf} r4 \times2/3{cs8\f bs cs} r4 |
-  \times2/3{bf8\fz a bf} r4 \times2/3{e,8\fz ds e} r4 |
-  r4 \times2/3{bf8\mf a bf} r4 \times2/3{bf8\> a bf} |
-  r4 \times2/3{bf8\p\> a bf} r4 \times2/3{bf8 a bf} |
+  \tuplet3/2{bf8\f bf bf} r4 \tuplet3/2{cs8\f bs cs} r4 |
+  \tuplet3/2{bf8\fz a bf} r4 \tuplet3/2{e,8\fz ds e} r4 |
+  r4 \tuplet3/2{bf8\mf a bf} r4 \tuplet3/2{bf8\> a bf} |
+  r4 \tuplet3/2{bf8\p\> a bf} r4 \tuplet3/2{bf8 a bf} |
   df8( c df c df c df c) |
   df1\pp~df8 r r4 r2 R1 R1*17
   \cueWhile "violin1mF" "violin" #UP R1*5
@@ -205,10 +205,10 @@ fluteIImF = \relative c''' {
   a1->\f~a1*7/8\> s8\! a1\p~a1(
   \barNumberCheck#SixmF
   g8) r r4 r2 |
-  \times2/3{ g,4.:8\fz\> g:8 g:8 g:8 } R1\!
-  \times2/3{ g4.:8\fz\> g:8 g:8 g:8 } R1\!
-  \times2/3{ g4.:8\fz\> g:8 g:8 g:8 } R1\!
-  \times2/3{ g4.:8\p\< g:8 g:8 g:8 }
+  \tuplet3/2{ g,4.:8\fz\> g:8 g:8 g:8 } R1\!
+  \tuplet3/2{ g4.:8\fz\> g:8 g:8 g:8 } R1\!
+  \tuplet3/2{ g4.:8\fz\> g:8 g:8 g:8 } R1\!
+  \tuplet3/2{ g4.:8\p\< g:8 g:8 g:8 }
   bf8\f r r4 r2 R1*3
   f'4.(\p\< a8) a2 | f4.(\> c8 c2) |
   cs( f4) f\! | cs4.( cs8)-. cs2 | as'1\pp~as2 r |
@@ -274,7 +274,7 @@ fluteIImF = \relative c''' {
   e2\f fs4-. g-. | fs4. e8 e2 | d1-> | c2-> d-> | e1\fff~e
   e1-> | c-> | e-> | c-> |
   \repeat unfold 6 { b4-. c-. }
-  \repeat unfold 8 { e4 \times2/3 e4.:8 } e4-. r r2
+  \repeat unfold 8 { e4 \tuplet3/2 e4.:8 } e4-. r r2
   e4-. r e-. r | e-. r r2 | e4-. r r2
   << b1\fermata {s2\> s\ppp} >>
 }
@@ -295,19 +295,19 @@ oboeImF = \relative c'' {
   g16( fs e8) fs8-. ds-.  g16( fs e8) fs8-. ds-.
   g16( fs e8) fs8-. ds-. fs-. ds-. fs-. ds-. |
   \barNumberCheck#TwomF
-  g\f r g r g r g r | g r a r b r \partcombineApart fs8. e16 |
-  \partcombineChords fs8 r a r fs r r4 |
-  g8 r g r g r g r | g r a r b r \partcombineApart g8. fs16 |
-  \partcombineChords g8 r fs r g r r4 | \partcombineAutomatic
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times2/3{
+  g\f r g r g r g r | g r a r b r \partCombineApart fs8. e16 |
+  \partCombineChords fs8 r a r fs r r4 |
+  g8 r g r g r g r | g r a r b r \partCombineApart g8. fs16 |
+  \partCombineChords g8 r fs r g r r4 | \partCombineAutomatic
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet3/2{
     b,8( c d  c g c  b c b  a g a) |
     g( fs g  fs e fs  e fs e  ds fs b) |
   }
   e,8 r g' r g r g r | g r a r b r fs8. e16 | fs8 r fs r fs r r4 |
   g8 r b r g r d r | g4 r r2 | fs4 r r2 |
-  \times2/3{bf8\f bf bf} r4 \times2/3{g8\f g g} r4 |
-  \times2/3{e8\fz e e} r4 \times2/3{e8\fz ds e} r4 R1*2
+  \tuplet3/2{bf8\f bf bf} r4 \tuplet3/2{g8\f g g} r4 |
+  \tuplet3/2{e8\fz e e} r4 \tuplet3/2{e8\fz ds e} r4 R1*2
   bf1\p\>~bf\pp~bf8 r r4 r2 R1 R1*14
   \trCueWhile "cellomF" "cello 8vb" #DOWN c'' R1*2
   a1(\p g2.\< b4) c1\fz b\< b c2(\f d4 c) b1 b2(\< a)
@@ -331,7 +331,7 @@ oboeImF = \relative c'' {
   c1->\f~c1*7/8\> s8\! b1\p~b1~
   \barNumberCheck#SixmF
   b8 r r4 r2 R1*6
-  \times2/3{
+  \tuplet3/2{
     bf4.:8\p\< bf:8 bf:8 bf:8
   } df8\f r r4 r2 R1*7
   fs1~fs2 r2 R1*6
@@ -356,11 +356,11 @@ oboeImF = \relative c'' {
   r4 g-. r8 g-. g4-. | r4 g-. r4 g-. | r8 g-.\noBeam g-. r r4 g8-. r |
   e,2(\p fs4 g fs4.\> e8 e2) e( d4 b8 d e1)\pp R1*9 \partPageBreak
   \key e\major
-  \cueWhile "violin1mF" "violin" #DOWN R1*2 \partcombineSoloI
-  r2 r4 \times2/3{ b'8(\mp\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
-  r2 r4 \times2/3{ b8(\mf\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
-  r4 \times2/3{ a,8(\f\< d fs } a8. fs16 a8.\! e16 a8 d,) r4 r2 R1*2
-  \times2/3{ a8(\f d fs } a8. fs16 a8. e16 a8 d,) R1 \partcombineAutomatic
+  \cueWhile "violin1mF" "violin" #DOWN R1*2 \partCombineSoloI
+  r2 r4 \tuplet3/2{ b'8(\mp\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
+  r2 r4 \tuplet3/2{ b8(\mf\< e gs } b8. gs16 b8. fs16\> b8. e,16) r4\! R1*2
+  r4 \tuplet3/2{ a,8(\f\< d fs } a8. fs16 a8.\! e16 a8 d,) r4 r2 R1*2
+  \tuplet3/2{ a8(\f d fs } a8. fs16 a8. e16 a8 d,) R1 \partCombineAutomatic
   a2.(\p gs4) | gs(\< e' ds cs) cs2.(\! c4) | b(\< gs' fs e) |
   b'(\f gs fs e) | ds(\> cs b a) gs2( b) ~ b1\p |
   \barNumberCheck#TenmF
@@ -390,7 +390,7 @@ oboeImF = \relative c'' {
   e'2\f fs4-. g-. | fs4. e8 e2 | a1-> | a2-> a-> | b1\fff~b
   b1-> | c-> | b-> | c-> |
   \repeat unfold 6 { gs4-. gs-. }
-  \repeat unfold 8 { b4 \times2/3 b4.:8 } b4 r r2
+  \repeat unfold 8 { b4 \tuplet3/2 b4.:8 } b4 r r2
   b4-. r b-. r | b-. r r2 | b4-. r r2
   << b1\fermata {s2\> s\ppp} >>
 }
@@ -415,15 +415,15 @@ oboeIImF = \relative c'' {
   d8 r fs r d r r4 |
   e8 r d r e r d r | e r d r d r c r8
   e8 r ds r e r r4 |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times2/3{
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet3/2{
     b8( c d  c g c  b c b  a g a) |
     g( fs g  fs e fs  e fs e  ds fs b) |
   }
   e,8 r d' r e r d r | e r d r d r cs4 | d8 r d r d r r4 |
   e8 r g r e r b r | b4 r r2 | b4 r r2 |
-  \times2/3{g'8\f g g} r4 \times2/3{e8\f e e} r4 |
-  \times2/3{cs8\fz cs cs} r4 \times2/3{bf8\fz bf bf} r4 R1*2
+  \tuplet3/2{g'8\f g g} r4 \tuplet3/2{e8\f e e} r4 |
+  \tuplet3/2{cs8\fz cs cs} r4 \tuplet3/2{bf8\fz bf bf} r4 R1*2
   g1\p\>~g\pp~g8 r r4 r2 R1 R1*14
   \trCueWhile "cellomF" "cello 8vb" #DOWN c'' R1*2
   fs1(\p e2.\< g4) a1\fz g\< g g2(\f gs4 a) g1 fs2(\<fs)
@@ -445,7 +445,7 @@ oboeIImF = \relative c'' {
   a1->\f~a1*7/8\> s8\! a1\p~a(
   \barNumberCheck#SixmF
   g8) r r4 r2 R1*6
-  \times2/3{
+  \tuplet3/2{
     g4.:8\p\< g:8 g:8 g:8
   } bf8\f r r4 r2 R1*7
   fs1\pp~fs2 r2 R1*6
@@ -505,7 +505,7 @@ oboeIImF = \relative c'' {
   e'2\f fs4-. g-. | fs4. e8 e2 | fs1-> | fs2-> fs-> | gs1\fff~gs
   gs1-> | fs4.-> es8 es2-> | gs1-> | fs4.-> es8 es2-> |
   \repeat unfold 6 { e4-. f-. }
-  \repeat unfold 8 { gs4 \times2/3 gs4.:8 } gs4 r r2
+  \repeat unfold 8 { gs4 \tuplet3/2 gs4.:8 } gs4 r r2
   gs4-. r gs-. r | gs-. r r2 | gs4-. r r2
   << gs1\fermata {s2\> s\ppp} >>
 }
@@ -538,20 +538,20 @@ clarinetImF = \relative c'''{
   d8 r f r d r f r |
   d r f r f r ef r |
   d r d r d r r4 |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times 2/3 {
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet 3/2 {
     d'8( ef f ef bf ef d ef d c bf c) |
     bf( a bf a g a g a g fs a d) |
-  } \partcombineApartOnce g,8 r f r g r f r |
+  } \once \partCombineApart g,8 r f r g r f r |
   d r f r f r e r |
   f r f r f r r4 |
   d8 r f r bf r f r |
   d4 r r2 |
   d4 r r2 |
-  \times 2/3 { g8\f fs g } r4 \times 2/3 { e8\f ds e } r4 |
-  \times 2/3 { df8\fz c df } r4 \times 2/3 { e8\fz e e } r4 |
-  r4 \times2/3 g,4.:8\mf r4 \times2/3 g4.:8\>
-  r4 \times2/3 g4.:8\p\> r4 \times2/3 g4.:8 R1*2\!
+  \tuplet 3/2 { g8\f fs g } r4 \tuplet 3/2 { e8\f ds e } r4 |
+  \tuplet 3/2 { df8\fz c df } r4 \tuplet 3/2 { e8\fz e e } r4 |
+  r4 \tuplet3/2 g,4.:8\mf r4 \tuplet3/2 g4.:8\>
+  r4 \tuplet3/2 g4.:8\p\> r4 \tuplet3/2 g4.:8 R1*2\!
   g'2.\< g4~g4 g4--( g4-- g4--)
   \barNumberCheck#ThreemF
   g2.(\f\< f4 c'\> a f ef) | ef(d f2\p~f2.) f4( |
@@ -606,8 +606,8 @@ clarinetImF = \relative c'''{
   r8 bf-. bf-. r r4 bf8-. r
   d,,1\p~d\> d\pp~d1*7/8\> s8\! g'2(\pp f4 d8 f g1) R1*7
   \key g \major
-  \cueWhile #"violin1mF" "violin" #DOWN R1*4 \partcombineSoloIOnce
-  R1 \partcombineSoloIOnce
+  \cueWhile #"violin1mF" "violin" #DOWN R1*4 \once \partCombineSoloI
+  R1 \once \partCombineSoloI
   r4 d2.\mf\<~d2 g2( b4\f a g2)\>~ g1 |
   a4(\p\> f d4. c8) c4(\< a'2 g4) f1~f2 d'2\f |
   c4(\> a8 f8 d4. c8) c4(\p\< a' g f) a2\! r2 R1*4
@@ -617,7 +617,7 @@ clarinetImF = \relative c'''{
   b2.( \fz \> a4) | g1\p |
   g4.( b8 a4. g8) |
   b4.( \< d8 c4. b8) |
-  b2.( \fz \> a4) | g1\p \> \partcombineUnisonoOnce R1*5\!
+  b2.( \fz \> a4) | g1\p \> \once \partCombineUnisono R1*5\!
   fs1(\fz\> g8)\! r r4 r2
   fs1*7/8\fz\> s8\!
   g4.(\pp b8 a4. g8) R1*2
@@ -639,7 +639,7 @@ clarinetImF = \relative c'''{
   g'2\f a4-. bf-. a4. g8 g2 a1-> a2-> a->
   b1\fff ~ b d,-> | ef-> | d-> | ef-> |
   \repeat unfold 6 { e4-. ef-. }
-  \repeat unfold 8 { b' \times 2/3 b4.:8 }
+  \repeat unfold 8 { b' \tuplet 3/2 b4.:8 }
   b4 r r2 b4-. r b-. r | b-. r r2 |
   b4-. r r2
   << g1\fermata {s2\> s\ppp} >>
@@ -666,16 +666,16 @@ clarinetIImF = \relative c'' {
   ef4 ef8-. d-.  ef8-. d-.  ef8-. d-.|
   bf8\p r bf r bf r bf r | bf r c r d r bf r | a r f' r a, r r4 |
   bf8 r bf r bf r bf r | bf r c r d r bf r | bf r a r bf r r4 |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  s1*0\f \repeat unfold 2 \times 2/3 {
+  \tupletSpan 4
+  s1*0\f \repeat unfold 2 \tuplet 3/2 {
     d8( ef f ef bf ef d ef d c bf c) |
     bf( a bf a g a g a g fs a d) |
   } g8 r bf, r bf r bf r bf r c r d r c r | c r c r c r r4 |
   bf8 r d r g r d r | bf4 r r2 a4 r r2 |
-  \times 2/3 { df8\f df df} r4 \times 2/3 {bf8\f bf bf} r4 |
-  \times 2/3 { g8\fz g g } r4 \times 2/3 {cs8\fz cs cs} r4 |
-  r4 \times2/3 e,4.:8\mf r4 \times2/3 e4.:8\>
-  r4 \times2/3 e4.:8\p\> r4 \times2/3 e4.:8 R1*4\!
+  \tuplet 3/2 { df8\f df df} r4 \tuplet 3/2 {bf8\f bf bf} r4 |
+  \tuplet 3/2 { g8\fz g g } r4 \tuplet 3/2 {cs8\fz cs cs} r4 |
+  r4 \tuplet3/2 e,4.:8\mf r4 \tuplet3/2 e4.:8\>
+  r4 \tuplet3/2 e4.:8\p\> r4 \tuplet3/2 e4.:8 R1*4\!
   \barNumberCheck#ThreemF
   R1*21
   \cueWhile "clarinet1mF" "clarinet I" #UP R1*3
@@ -748,7 +748,7 @@ clarinetIImF = \relative c'' {
   g'2\f a4-. bf-. a4. g8 g2 f1-> ef2-> f->
   d1\fff ~ d d-> | ef-> | d-> | ef-> |
   \repeat unfold 6 { b4-. b-. }
-  \repeat unfold 8 { d \times 2/3 d4.:8 }
+  \repeat unfold 8 { d \tuplet 3/2 d4.:8 }
   d4 r r2 d4-. r d-. r | d-. r r2 |
   d4-. r r2
   << g1\fermata {s2\> s\ppp} >>
@@ -772,19 +772,19 @@ bassoonImF = \relative c {
   c4 c8-. b-.  c4 c8-. b-.
   c4 c8-. b-. c-. b-. c-. b-. |
   \barNumberCheck#TwomF
-  b,1->\f g4( a b cs) a2( d8) r r4 | \partcombineChords
+  b,1->\f g4( a b cs) a2( d8) r r4 | \partCombineChords
   b1-> g4( a b c!) | b8-. e-. ds-. b'-. e,-. r r4 |
   fs'4( g fs e) d!( c b a8) ds |
   fs4( g fs e) d!( c b a) | b8 r b,2.-> |
-  g4( a b cs) a2( d8) r r4 \partcombineAutomatic
+  g4( a b cs) a2( d8) r r4 \partCombineAutomatic
   b1-> g'->\fz fs->\fz e8\fz r e'4\fz r cs\fz |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  r4 e,\fz \times2/3{ cs'8\fz cs cs } r4 |
+  \tupletSpan 4
+  r4 e,\fz \tuplet3/2{ cs'8\fz cs cs } r4 |
   <<
     { s4 s\mf s s\> | s s\p\> }
-    \repeat unfold 4 { r4 \times2/3{ g8 g g } }
+    \repeat unfold 4 { r4 \tuplet3/2{ g8 g g } }
   >> R1\!
-  r8 bf,(-.\p cs-. e-. g-. bf)-. \times2/3{ cs(-.\< e-. g)-. } |
+  r8 bf,(-.\p cs-. e-. g-. bf)-. \tuplet3/2{ cs(-.\< e-. g)-. } |
   g8\fz r r4 r2 R1
   R1*17
   \trCueWhile "violin1mF" "violin 15ma" #UP c, R1*3
@@ -793,7 +793,7 @@ bassoonImF = \relative c {
   b1\ff c b2. g4 d'2 d2 | b1\fz c b2. g4 d'2 d4. r8 R1*4
   g,2\f g g( g8) r r4 |
   \repeat unfold 4 {r2 e'8.(\f b16 e8) r8 }
-  b8-| cs-| d-| b-| e-| b-| g-| e-| | b'-| cs-| d-| b-| e-| b-| g-| e-|
+  b8-! cs-! d-! b-! e-! b-! g-! e-! | b'-! cs-! d-! b-! e-! b-! g-! e-!
   fs'4(\> e) d2 fs4( e) d2\!
   b8-.\mp b-. a-. a-. g-. g-. g-. a-. |
   b8-.\> b-. a-. a-. g8.-.-> g16-. g8-. a-.|
@@ -842,7 +842,7 @@ bassoonImF = \relative c {
   \barNumberCheck#NinemF
   R1*7
   \trCueWhile "violin1mF" "violin 8va" #UP c R1*6
-  \key e\major \partcombineSoloIOnce
+  \key e\major \once \partCombineSoloI
   r2 a'2\p~a2( gs4 fs fs4. e8 gs2~gs4) r r2 R1*11
   \trCueWhile "violin1mF" "violin 15ma" #UP c, R1*5
   \scoreDynamicsOff b2(\f bs) cs2(\>c) b1~b\p(
@@ -862,8 +862,8 @@ bassoonImF = \relative c {
   R1*5
   R1*3 \partPageBreak
   as,4.->\ff cs8-. e-. g4.-> as4.-> g8-. e-. cs4.-> |
-  \unset tupletSpannerDuration
-  e'4-| cs-| bf-| g-| e'-| cs-| \times2/3{bf-> g-> e->}
+  \tupletSpan \default
+  e'4-! cs-! bf-! g-! e'-! cs-! \tuplet3/2{bf-> g-> e->}
   b1->\fff~
   \key e\minor
   b1
@@ -904,24 +904,24 @@ bassoonIImF = \relative c {
   r2 r4 b''4\ff |
   \barNumberCheck#OnemF
   e2-> fs4-. g-. | fs4.-> e8 e2 | e d4 b8 d | e2. e4 |
-  e2 fs4-. g-. | \partcombineChords c,2-> g2-> |
+  e2 fs4-. g-. | \partCombineChords c,2-> g2-> |
   a2 a4-. b-. | a2 a4-. b-. |
   a4 a8-. b-. a4 a8-. b-.
   a4 a8-. b-. a-. b-. a-. b-. |
-  \barNumberCheck#TwomF \partcombineAutomatic
+  \barNumberCheck#TwomF \partCombineAutomatic
   g,1->\f e4(fs g a) fs2( d8) r r4 |
   g1-> e4(fs g a) | g8-. b-. b-. b,-. e-. r r4 |
   ds''4( e d c) b( a g fs8) b |
   ds4( e d c) b( a g fs) | g8 r g,2.-> |
   e4(fs g a) fs2( d8) r r4
   g1-> e'->\fz d->\fz cs8\fz r bf'4\fz r g\fz |
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  r4 cs,\fz \times2/3{ g'8\fz g g } r4 |
+  \tupletSpan 4
+  r4 cs,\fz \tuplet3/2{ g'8\fz g g } r4 |
   <<
     { s4 s\mf s s\> | s s\p\> }
-    \repeat unfold 4 { r4 \times2/3{ g8 g g } }
+    \repeat unfold 4 { r4 \tuplet3/2{ g8 g g } }
   >> R1\!
-  r8 g,(-.\p bf-. cs-. e-. g-.)-. \times2/3{ bf(-.\< cs-. e)-. } |
+  r8 g,(-.\p bf-. cs-. e-. g-.)-. \tuplet3/2{ bf(-.\< cs-. e)-. } |
   e8\fz r r4 r2 R1
   R1*17
   \trCueWhile "violin1mF" "violin 15ma" #UP c, R1*3
@@ -930,7 +930,7 @@ bassoonIImF = \relative c {
   g1\ff g g2. g4 c2 b2 | g1\fz g g2. g4 c2 b4. r8 R1*4
   g,2\f g g( g8) r r4 |
   \repeat unfold 4 {r2 e''8.(\f b16 e8) r8 }
-  b,8-| cs-| d-| b-| e-| b-| g-| e-| | b'-| cs-| d-| b-| e-| b-| g-| e-|
+  b,8-! cs-! d-! b-! e-! b-! g-! e-! | b'-! cs-! d-! b-! e-! b-! g-! e-!
   d''4(\> c) b2 d4( c) b2\! R1*8
   R1*22 \partPageBreak
   \cueWhile "cellomF" "cello" #DOWN R1
@@ -976,15 +976,15 @@ bassoonIImF = \relative c {
     { e1) ~ \repeat unfold 6 {e~} e }
     \tag#'part \repeat percent 8 s1
   >>
-  e4 r r2 R1*3 \partcombineApart
+  e4 r r2 R1*3 \partCombineApart
   e8-.\ff as-. cs16-. cs-. e8-. e r r4 |
   r2 r8 fs-. ds16-. ds-. c8-. |
   e,8-. as-. cs16-. cs-. e8-. e r r4 |
-  r2 r8 fs-. ds16-. ds-. c8-. | e4 \partcombineAutomatic r r2
+  r2 r8 fs-. ds16-. ds-. c8-. | e4 \partCombineAutomatic r r2
   R1*7 \partPageBreak
   as,,4.->\ff cs8-. e-. g4.-> as4.-> g8-. e-. cs4.-> |
-  \unset tupletSpannerDuration
-  e'4-| cs-| bf-| g-| e'-| cs-| \times2/3{bf-> g-> e->}
+  \tupletSpan \default
+  e'4-! cs-! bf-! g-! e'-! cs-! \tuplet3/2{bf-> g-> e->}
   b1->\fff~
   \key e\minor
   b1
@@ -1005,8 +1005,8 @@ bassoonIImF = \relative c {
   \tag#'part \clef bass
   a,,1-> | a2-> a-> | e1\fff~e
   e1-> ~ e e-> ~ e
-  \repeat unfold 6 { e4-. gs-. } \partcombineApart
-  e-. gs-. \partcombineAutomatic b,-. cs-. e-. gs-. b-. cs-. |
+  \repeat unfold 6 { e4-. gs-. } \partCombineApart
+  e-. gs-. \partCombineAutomatic b,-. cs-. e-. gs-. b-. cs-. |
   e-. cs-. b-. gs-. e-. cs-. b-. gs'-. |
   e-. r r2 | e4-. r e-. r | e-. r r2 | e4-. r r2 |
   << e1\fermata {s2\> s\ppp} >>

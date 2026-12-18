@@ -1,6 +1,5 @@
 % -*- Mode: Scheme -*-
-#(use-modules (scm layout-page-dump)
-              (ice-9 format)
+#(use-modules (ice-9 format)
               (ice-9 pretty-print))
 
 #(define (book-post-process-pages layout pages)
@@ -17,7 +16,7 @@
    (let* ((paper (ly:paper-book-paper (page-property  (car pages) 'paper-book)))
           (parser (ly:output-def-parser paper))
           (name	(format "~a-indices.ly"
-                        (ly:parser-output-name parser)))
+                        (ly:parser-output-name)))
           (out-port (open-output-file name)))
      (ly:message "Writing score page number to ~a" name)
      (let* ((prev-key-in-book #f)
@@ -79,12 +78,12 @@
 #(define score-page-numbers #f)
 
 includePageIndexFile =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (not (ly:get-option 'dump-tweaks))
        (let ((index-filename (format #f "~a-indices.ly"
-                                     (ly:parser-output-name parser))))
+                                     (ly:parser-output-name))))
          (if (access? index-filename R_OK)
-             (let ((page-index-parser (ly:parser-clone parser)))
+             (let ((page-index-parser (ly:parser-clone)))
                (ly:message "Including page index file ~a" index-filename)
                (ly:parser-parse-string page-index-parser
                                        (format #f "\\include \"~a\""
