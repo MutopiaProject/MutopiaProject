@@ -301,7 +301,6 @@ basse = \relative do, {
 \score {
   <<
     \context Voice = melodie {
-      \override Score.InstrumentName #'space-alist = #'((left-edge extra-space . 3.0))
       \set Staff.instrument = #"CHANT."
       \autoBeamOff
       \melodie
