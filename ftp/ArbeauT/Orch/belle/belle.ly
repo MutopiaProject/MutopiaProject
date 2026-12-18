@@ -1,6 +1,7 @@
 \header{
   title = "Belle qui tiens ma vie"
-  composer = "Thoinot Arbeau"
+  subtitle = "Pavane à quatre parties"
+  composer = "Thoinot Arbeau (1519-1595)"
   date = "1588"
   opus = "Orchésographie"
 
@@ -8,17 +9,33 @@
   mutopiacomposer = "ArbeauT"
   mutopiainstrument="Voice (SATB)"
   style = "Renaissance"
-  license="CC0-1.0"
+  license = "CC0-1.0"
   source = "http://memory.loc.gov/cgi-bin/ampage?collId=musdi&fileName=219/musdi219.db&recNum=61"
-  maintainer="Peter Chubb"
-  maintainerEmail="mutopia@chubb.wattle.id.au"
-  lastupdated="2009-03-28"
+  maintainer = "Peter Chubb"
+  maintainerEmail = "mutopia@chubb.wattle.id.au"
+  lastupdated = "2026-01-26"
   footer = "Mutopia-2009/08/05-1"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
+
+\include "articulate.ly"
 
 %{
 	$Log: arbeau.ly,v $
+	Revision 1.13  2026/01/25 22:40:12  peterc
+	Update to Lily 2.24
+
+	Revision 1.12  2018/07/01 06:59:26  peterc
+	Summary: Updated to Lily 2.19
+
+	Also adjusted spacing between tampbour staff and rest of system.
+
+	Revision 1.11  2018/06/30 21:06:15  peterc
+	Summary: Update to 2.21.
+
+	Revision 1.10  2013/08/20 05:05:57  peterc
+	Updated; made recorder score fit on one page.
+
 	Revision 1.9  2009-08-05 04:28:54  peterc
 	Thanks to Neil Puttock for the correct (weird) syntax for the system
 	start delimiters.
@@ -44,7 +61,7 @@
 
 %}
 
-\version "2.12.0"
+\version "2.26.0"
 
 global={
   \key f \major % not really
@@ -55,15 +72,20 @@ global={
 % Drum rhythm
 %
 tambour =  {
-  \override NoteHead   #'style = #'cross
+  \override NoteHead.style = #'cross
   \stemUp
-  \repeat unfold 32 {
+  \repeat volta 2 {
+    \repeat unfold 8 {
+      f4 f8 f8
+    }
+  }
+  \repeat unfold 16 {
     f4 f8 f8
   }
 }
 
 Superius =  \relative c'' {
-  \repeat unfold 2 {
+  \repeat volta 2 {
     g2 g4 fis |
     g a bes2 |
     bes4 d c bes |
@@ -78,7 +100,7 @@ Superius =  \relative c'' {
 }
 
 ContratenorShift = \relative c' {
-  \repeat unfold 2 {
+  \repeat volta 2 {
     s2 s4 s |
     s s s2 |
     s4 s s s |
@@ -87,22 +109,22 @@ ContratenorShift = \relative c' {
   s2 s4 s |
   s s s2 |
 
-  \override NoteColumn   #'force-hshift = #1.15
+  \override NoteColumn.force-hshift = #1.15
   s2
-  \override NoteColumn   #'force-hshift = #0.0
+  \override NoteColumn.force-hshift = #0.0
   s4 s |
   s s s2 |
   s2 s4 s|
   s s s2 |
-  \override NoteColumn   #'force-hshift = #1.15
+  \override NoteColumn.force-hshift = #1.15
   s2
-  \override NoteColumn   #'force-hshift = #0.0
+  \override NoteColumn.force-hshift = #0.0
   s4 s |
   s s s2
 }
 
 Contratenor = \relative c' {
-  \repeat unfold 2 {
+  \repeat volta 2 {
     d2 d4 d |
     d f f2 |
     f4 f e f |
@@ -120,7 +142,7 @@ Contratenor = \relative c' {
 }
 
 Tenor=\relative c' {
-  \repeat unfold 2 {
+  \repeat volta 2 {
     bes2 bes4 a |
     bes c d2 |
     d4 bes g d' |
@@ -135,7 +157,7 @@ Tenor=\relative c' {
 }
 
 Bassus = \relative c' {
-  \repeat unfold 2 {
+  \repeat volta 2 {
     g2 g4 d |
     g f bes,2 |
     bes4 bes c d |
@@ -149,14 +171,38 @@ Bassus = \relative c' {
   }
 }
 
+% Rearranged to fit recorder parts
+verseOneA=\lyricmode{
+  <<
+    \new Lyrics {
+      \set stanza = #"1. "
+      Bel -- le qui |
+      tiens ma vi -- |
+      e cap -- | ti  -- ve
+      dans tes yeux |
+    }
+    \new Lyrics = v {
+      Qui m'as l'a -- |
+      me ra -- vi -- |
+      e D'un sou -- ris gra -- ci -- eux, |
+    }
+  >>
+  \context Lyrics = v \repeat unfold 2 {
+    Viens tôt me |
+    se -- cou -- rir
+    ou me fau -- |
+    dra mou -- rir
+  }
+}
+
 verseOne=\lyricmode{
   \set stanza = #"1. "
   Bel -- le qui |
   tiens ma vi -- |
-  e cap -- tiv -- e |
+  e cap -- ti -- ve |
   dans tes yeux |
-  Qui m'as l'am -- |
-  e ra -- vi -- |
+  Qui m'as l'a -- |
+  me ra -- vi -- |
   e D'un sou -- ris gra -- ci -- eux, |
   \repeat unfold 2 {
     Viens tôt me |
@@ -172,7 +218,7 @@ verseTwo=\lyricmode{
   tu, mign -- ard -- |
   e,
   Si je suis |
-  prés de toi |
+  pres de toi |
   Quand tes yeux |
   je re -- gard -- |
   e
@@ -192,7 +238,7 @@ verseThree=\lyricmode{
   Qui me ge -- lait les os,
   \repeat unfold 2 {
     Et ont    rem -- pli mon coeur
-    D'une am -- our -- reuse ar -- deur.
+    D'une am -- ou -- reuse ar -- deur.
   }
 }
 
@@ -200,8 +246,8 @@ verseThree=\lyricmode{
 verseFour=\lyricmode{
   \set stanza = #"4. "
   Mon â -- me sou -- lait ê -- tre
-  Lib -- re de pass -- i -- on,
-  Mais l'am -- our s'est fait maî -- tre
+  Lib -- re de pass -- i -- ons,
+  Mais am -- our s'est fait maî -- tre
   De mes af -- fect -- i -- ons
   \repeat unfold 2 {
     Et a mis sous sa loi
@@ -263,7 +309,7 @@ choirscore = {
     \remove "Span_bar_engraver"
   }
   <<
-    \context RhythmicStaff = "tambour"  {
+    \unfoldRepeats \context RhythmicStaff = "tambour"  {
       \set RhythmicStaff.midiInstrument = "melodic tom"
       \set RhythmicStaff.instrumentName = "Tambour"
       \tambour
@@ -277,7 +323,7 @@ choirscore = {
       \context Staff=T {
         \global \clef treble
         \unset Staff.melismaBusyProperties
-        <<
+        \unfoldRepeats <<
           \context Voice = Superius { \voiceOne\Superius}
           \context Voice = Contratenor <<
             \context Voice = CT {\voiceTwo \Contratenor}
@@ -287,7 +333,7 @@ choirscore = {
         \bar "|."
       }
       \lyricsto Superius \words
-      \context Staff=B {
+      \unfoldRepeats \context Staff=B {
         \global \clef bass
         <<
           \context Voice = Tenor {\voiceOne\Tenor}
@@ -316,7 +362,7 @@ recorderscore=  % for recorder + drum
       \set Staff.midiInstrument = "recorder"
       \global\clef "G^8"
       \transpose c c' \Superius  \bar "|."
-    }
+    } \addlyrics \verseOneA
     \context Staff ="Tr" {
       \set Staff.instrumentName = "Treble"
       \set Staff.midiInstrument = "recorder"
@@ -330,7 +376,7 @@ recorderscore=  % for recorder + drum
     \context Staff ="B"  {
       \set Staff.instrumentName = "Bass"
       \set Staff.midiInstrument = "recorder"
-      \global\clef "F"\transpose c c \Bassus   \bar "|."
+      \global\clef "F^8"\transpose c c' \Bassus   \bar "|."
     }
   >>
 >>
@@ -344,15 +390,15 @@ recorderscore=  % for recorder + drum
   \layout {
     \context{
       \RhythmicStaff
-      \override Clef #'stencil = ##f
-      \override TimeSignature #'stencil = ##f
-      \override StaffSymbol #'stencil = ##f
+      \override Clef.stencil = ##f
+      \override TimeSignature.stencil = ##f
+      \override StaffSymbol.stencil = ##f
       \consists "Instrument_name_engraver"
-      \override BarLine #'transparent = ##t
+      \override BarLine.transparent = ##t
     }
     \context{
       \Staff
-      \override TimeSignature #'stencil = ##f
+      \override TimeSignature.stencil = ##f
     }
     \context {
       \Score
@@ -361,10 +407,13 @@ recorderscore=  % for recorder + drum
     indent = 10.0\mm
   }
 
+}
+
+\score {
+  \unfoldRepeats \articulate \recorderscore
+
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 2)
-    }
+    \tempo 2 = 60
+    \context { \Lyrics \remove "Lyric_performer" }
   }
 }
