@@ -766,13 +766,11 @@ keile = \relative c'{
     #(Keil 0 4.1 #f)
     s s s \!      s^\> s s    s s s       s s s \!          % Takt 38
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(1 . 3.8)
     \set crescendoText = \markup { \raise #'-.5 \italic "cre" \hspace #3 }
     \override DynamicTextSpanner #'dash-period = #'7
     \override DynamicTextSpanner #'dash-fraction = #'.1
     s s s         s s s       s^\< s s    s s s \!          % Takt 39
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(-1.3 . 3.8)
     \set crescendoText = \markup { \raise #'-.5 \italic "scen" \hspace #2 }
     s s^\< s      s s s       s s s       s \!
     s^\markup { \italic do } s                            % Takt 40
@@ -790,7 +788,6 @@ keile = \relative c'{
     s^\p s s      s^\< s s    s s \! s    s s s             % Takt 45
     s^\> s s      s s \! s    s s s       s s s             % Takt 46
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(0 . 4)
     \override DynamicTextSpanner #'dash-period = #'11
     \set crescendoText = \markup { \raise #-.5 \italic "smorz." \hspace #1 }
     s s s         s s s       s s s       s^\< s s          % Takt 47
@@ -828,7 +825,6 @@ keile = \relative c'{
     s^\p s s      s s s       s s s       s s s             % Takt 64
     s s s         s s s       s s s       s s s             % Takt 65
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(0 . 4.2)
     \override DynamicTextSpanner #'dash-period = #'8.3
     \set crescendoText = \markup { \raise #-.5 { \italic "dim." \hspace #.5 } }
     s s s         s s s       s s s       s^\< s s          % Takt 66
