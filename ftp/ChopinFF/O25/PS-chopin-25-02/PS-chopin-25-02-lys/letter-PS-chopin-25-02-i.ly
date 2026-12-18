@@ -2037,13 +2037,11 @@ keile = \relative c'{
     s s s \!      s^\> s s    s s s       s s s \!          % Takt 38
     %#'((fixed-alignment-extra-space . -8))                % ohne Zeilen-Korrektur
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(1 . 3)
     \set crescendoText = \markup { \raise #'-.5 \italic "cre" \hspace #3 }
     \override DynamicTextSpanner #'dash-period = #'7
     \override DynamicTextSpanner #'dash-fraction = #'.1
     s s s         s s s       s^\< s s    s s s \!          % Takt 39
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(-1.3 . 3)
     \set crescendoText = \markup { \raise #'-.5 \italic "scen" \hspace #2 }
     s s^\< s      s s s       s s s       s \!
     s^\markup { \italic do } s                            % Takt 40
@@ -2062,7 +2060,6 @@ keile = \relative c'{
     #(Keil 2 4.9 #f)
     s^\> s s      s s \! s    s s s       s s s             % Takt 46
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(0 . 4.3)
     \override DynamicTextSpanner #'dash-period = #'10
     \set crescendoText = \markup { \raise #-.5 \italic "smorz." \hspace #1 }
     s s s         s s s       s s s       s^\< s s          % Takt 47
@@ -2101,7 +2098,6 @@ keile = \relative c'{
     #'((Y-offset . 97.5)) % mit Zeilen-Korrektur
     %#'((fixed-alignment-extra-space . -3))                  % ohne Zeilen-Korrektur
     \setTextCresc
-    \override DynamicTextSpanner #'extra-offset = #'(0 . 4.2)
     \override DynamicTextSpanner #'dash-period = #'8.4
     \override DynamicTextSpanner #'dash-fraction = #'.13
     \set crescendoText = \markup { \raise #-.5 { \italic "dim." \hspace #.3 } }
