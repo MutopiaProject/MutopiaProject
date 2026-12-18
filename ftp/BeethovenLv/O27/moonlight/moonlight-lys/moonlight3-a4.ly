@@ -20,6 +20,8 @@
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
   lastupdated = "2007-02-11"
+  publishDate = "2007-02-11"
+  mutopiaId = "276"
 
   tagline = \markup 	{
     \center-align
