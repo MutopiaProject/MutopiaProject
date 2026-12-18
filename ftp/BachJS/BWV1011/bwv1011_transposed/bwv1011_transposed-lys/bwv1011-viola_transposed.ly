@@ -20,8 +20,8 @@
   maintainerEmail = "sebastien(dot)bugzilla(at)gmail(dot)com"
   lastupdated = "2017-11-28"
 
-  publishDate = "2005-01-15"
-  mutopiaId = "518"
+  publishDate = "2018-03-31"
+  mutopiaId = "2215"
 }
 
 \include "./bwv-1011-1_transposed.ly"
