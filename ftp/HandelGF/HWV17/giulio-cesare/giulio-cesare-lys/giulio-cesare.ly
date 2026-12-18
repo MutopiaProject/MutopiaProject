@@ -24,6 +24,11 @@
     \line { From the Deutsche Händelgesellschaft Edition }
     \line { Edited by Frideric Chrysander }
   }
+
+  license = "CC-BY-4.0"
+  publishDate = "2006-05-10"
+  mutopiaId = "119"
+
   copyright = \markup \line { Copyright © 2005-2006 \maintainer }
   longcopyright = \markup \center-column {
     \line { \copyright \hspace #-1 . }
