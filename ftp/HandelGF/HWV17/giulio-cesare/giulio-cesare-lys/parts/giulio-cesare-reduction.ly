@@ -5,6 +5,9 @@
   composer = "George Frideric Haendel"
   poet = "Nicola Francesco Haym"
   maintainer = "Nicolas Sceaux"
+  license = "CC-BY-4.0"
+  publishDate = "2006-05-10"
+  mutopiaId = "119"
 
   copyright = \markup {
     Copyright \maintainer 2005. \hspace #1.0 Licensed

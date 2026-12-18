@@ -5,6 +5,12 @@
   title = "Gigue"
   composer = "Johann Pachelbel"
   subtitle = \markup \center-column { "Violino 3" \vspace #3 }
+
+  license = "CC-BY-4.0"
+  maintainer = "Urs Metzger"
+
+  publishDate = "2018-02-08"
+  mutopiaId = "2212"
 }
 
 \paper{
