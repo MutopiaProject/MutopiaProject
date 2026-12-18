@@ -70,7 +70,6 @@
   \context {
     \Score
     \override BarNumber #'padding = #2
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
     scriptDefinitions =
     #(append '(("mordent" .
                  ((script-stencil . (feta . ("mordent" . "mordent")))
