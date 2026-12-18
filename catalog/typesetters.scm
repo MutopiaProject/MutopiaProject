@@ -225,6 +225,7 @@
 (typesetter RummelS "Samuel Rummel")
 (typesetter SalewskyP "Peter Salewsky")
 (typesetter SamelisS "Stelios Samelis")
+(typesetter SamuelsonP "Peter Samuelson")
 (typesetter SandbergE "Erik Sandberg")
 (typesetter SandersonS "Stan Sanderson")
 (typesetter SardainL "L. Sardain")
