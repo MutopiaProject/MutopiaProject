@@ -637,6 +637,8 @@ rechts = \relative c'{
     \stemUp %                                          % no-midi
     \override Fingering.avoid-slur = #'inside %      % no-midi
     #(Dynamik .7 -2 #t) %                              % no-midi
+    % Without this override, the pp touches the arpeggio.
+    \once\override DynamicText.self-alignment-X = #LEFT % no-midi
     c2 -\pp \arpeggio c4 c %                           % no-midi
 %%%                                            --- % no-midi
 %%%    Ende     AUSTAUSCH - BLOCK nicht-midi   --- % no-midi
