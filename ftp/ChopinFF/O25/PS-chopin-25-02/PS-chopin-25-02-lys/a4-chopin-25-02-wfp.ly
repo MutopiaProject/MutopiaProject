@@ -167,27 +167,6 @@ OKTAVA = \markup { \bold\fontsize #3.5 \italic "8" }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%  Keil verschieben  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-#(use-modules (ice-9 optargs))
-#(define*-public (mus:make-context context element #:key id (operations '()))
-   "Base function for building ContextSpeccedMusic objects."
-   (apply make-music (append (list 'ContextSpeccedMusic
-                                   'property-operations operations
-                                   'context-type context
-                                   'element element)
-                             (if id (list 'context-id id) '()))))
-#(define*-public (mus:override context layout property val #:optional once)
-   (mus:make-context context (make-music 'OverrideProperty
-                                         'once once
-                                         'grob-property property
-                                         'grob-value val
-                                         'symbol layout)))
-#(define* (Keil dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once)))
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%  Bogen verschieben  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 #(use-modules (ice-9 optargs))
@@ -701,27 +680,20 @@ keile = \relative c'{
     g8
     \unHideNotes
     s s           s s s       s s s       s s s             % Takt  1
-    #(Keil 2 4 #f)
     s s s         s s s       s s s       s s s             % Takt  2
     s^\< s s      s s s       s s s       s s \! s          % Takt  3
     \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
     #'((Y-offset . 46.5)) % mit Zeilen-Korrektur
-    #(Keil 2 4 #f)
     s^\> s s      s s s       s s s       s s s             % Takt  4
     s s s         s s s       s s s       s s \! s          % Takt  5
     s s s         s s s       s s s       s s s             % Takt  6
-    #(Keil 2.5 4.7 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt  7
-    #(Keil 1.8 4.7 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt  8
     s s s         s s s       s s s       s s s             % Takt  9
     s s s         s s s       s s s       s s s             % Takt 10
-    #(Keil 2 3.5 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 11
-    #(Keil -1 3.5 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 12
     s s s         s s s       s s s       s s \! s          % Takt 13
-    #(Keil 2 3.2 #f)
     s s s         s^\< s s    s s s       s s \! s          % Takt 14
     s^\> s s      s s s       s s s       s s \! s          % Takt 15
     s^\p s s      s s s       s s s       s s s             % Takt 16
@@ -732,23 +704,17 @@ keile = \relative c'{
     \break
     s s s         s s s       s s s       s s s             % Takt 20
     s s s         s s s       s s s       s s s             % Takt 21
-    #(Keil 2 3 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 22
-    #(Keil -1.5 3 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 23
     s s s         s s s       s s s       s s s \!          % Takt 24
     s s s         s s s       s s s       s s s             % Takt 25
-    #(Keil 2 3.9 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 26
     s^\> s s      s s s       s s s       s s \! s          % Takt 27
     s s s         s s s       s s s       s s s             % Takt 28
     s s s         s s s       s s s       s s s             % Takt 29
-    #(Keil 2 3.7 #t)
     s^\< s s      s s s       s s s       s s \! s          % Takt 30
-    #(Keil -2 3.7 #f)
     s s^\> s      s s s       s s s       s s s             % Takt 31
     s s s         s s s       s s s       s s s \!          % Takt 32
-    #(Keil 2 3.6 #f)
     s s s         s^\< s s    s s s       s s \! s          % Takt 33
     s^\> s s      s s s       s s s       s \! s s          % Takt 34
     #(Dynamik .5 3.4 #t)
@@ -761,8 +727,7 @@ keile = \relative c'{
       }
     } s s             % Takt 36
     s8 s s        s s s       s
-    #(Keil -2 4.1 #t) s^\< s    s s s             % Takt 37
-    #(Keil 0 4.1 #f)
+    s^\< s    s s s             % Takt 37
     s s s \!      s^\> s s    s s s       s s s \!          % Takt 38
     \setTextCresc
     \set crescendoText = \markup { \raise #'-.5 \italic "cre" \hspace #3 }
@@ -773,15 +738,10 @@ keile = \relative c'{
     \set crescendoText = \markup { \raise #'-.5 \italic "scen" \hspace #2 }
     s s^\< s      s s s       s s s       s \!
     s^\markup { \italic do } s                            % Takt 40
-    #(Keil -1.3 3.9 #f)
     s s s         s s^\< s    s s s       s s s             % Takt 41
-    #(Keil 2 3.95 #f)
     s s s \!     ^\> s s s    s s s       s s \! s          % Takt 42
-    #(Keil 3.3 4.3 #f)
     s^\f s s      s^\< s s    s \! s s    s s s             % Takt 43
-    #(Keil 2 4.3 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt 44
-    #(Keil 2 4.5 #f)
     s^\p s s      s^\< s s    s s \! s    s s s             % Takt 45
     s^\> s s      s s \! s    s s s       s s s             % Takt 46
     \setTextCresc
@@ -790,33 +750,25 @@ keile = \relative c'{
     s s s         s s s       s s s       s^\< s s          % Takt 47
     s s s         s s s       s s s       s s s             % Takt 48
     s s s         s\! s s     s
-    #(Keil -3 3.2 #t)
     s^\< s       s s s          % Takt 49
-    #(Keil 0 3.2 #f)
     s s s      s \!^\> s s    s s s       s s s \!          % Takt 50
     s^\markup { \italic { sempre \hspace #2.6 piano } }
     s s         s s s       s s s       s s s             % Takt 51
     s s s         s s s       s s s       s s s             % Takt 52
-    #(Keil 1.7 3.7 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 53
-    #(Keil 2 3.2 #f)
     s^\> s s      s s s       s s s       s s s             % Takt 54
     s s s         s s s       s s s       s \! s s          % Takt 55
     s s s         s s s       s s s       s s s             % Takt 56
-    #(Keil -1.5 4.4 #f)
     s s s         s s^\< s    s s s       s s s \!          % Takt 57
-    #(Keil 1.5 4.4 #f)
     s^\> s s      s s s       s s s       s s \! s          % Takt 58
     s s s         s s s       s s s       s s s             % Takt 59
     s s s         s s s       s s s       s s s             % Takt 60
-    #(Keil 2 2.8 #f)
     s^\< s s      s s s       s s s       s s \! s          % Takt 61
     #(Text 1 2.2 #t)
     s^\markup { \italic poco \hspace #1 \dynamic rfz }
     s s         s s s       s s s       s s s             % Takt 62
     \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
     #'((Y-offset . 86.6)) % mit Zeilen-Korrektur
-    #(Keil .2 3.4 #f)
     s s s         s^\> s s    s s s       s s \! s          % Takt 63
     s^\p s s      s s s       s s s       s s s             % Takt 64
     s s s         s s s       s s s       s s s             % Takt 65
