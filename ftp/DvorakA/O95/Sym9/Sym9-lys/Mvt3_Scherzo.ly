@@ -6,7 +6,6 @@
   indent = 2.5\cm
   short-indent = 0.8\cm
   ragged-last-bottom = ##f
-  page-limit-inter-system-space = ##t
   system-separator-markup = \slashSeparator
   %  #(define page-breaking ly:minimal-breaking)
 }
