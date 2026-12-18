@@ -598,7 +598,6 @@ organDown = \relative c {
   \layout {
     \context {
       \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
     }
   }
   \midi {
