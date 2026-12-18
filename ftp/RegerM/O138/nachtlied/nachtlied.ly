@@ -100,11 +100,12 @@
         \relative
         {
           \set Staff.instrumentName = \markup {"Tenor" \hspace #1.0 ""}
+          \clef "treble_8"
           \key h \minor
           \partial 2*1
           \set hairpinToBarline = ##f
           \dynamicUp
-          h'2\pp h2. h4 h (cis) d r cis\< d\! d cis d\> (cis) cis\pp r
+          h2\pp h2. h4 h (cis) d r cis\< d\! d cis d\> (cis) cis\pp r
           h2\mf\< e4 (d) h2\! a4 d c c f e d d c\> (cis8 d)
           cis2\! r4 h\p h h e h cis\< h\! d d
           d\> (cis) dis h\pp cis h\> h (a)\! a2\fermata fis'\f fis fis4 e
