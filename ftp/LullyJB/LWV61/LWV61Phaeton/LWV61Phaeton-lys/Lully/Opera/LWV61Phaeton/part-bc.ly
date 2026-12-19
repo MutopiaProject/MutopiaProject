@@ -35,16 +35,6 @@
 \opusTitle "Phaéton"
 \include "Lully/Opera/LWV61Phaeton/common.ily"
 
-\layout {
-  \context {
-    \Score
-    \override VerticalAlignment #'max-stretch =
-    #(if (eqv? (*part*) 'voix)
-         ly:align-interface::calc-max-stretch
-         #f)
-  }
-}
-
 \paper {
   #(define page-breaking (if (eqv? (*part*) 'voix)
                              ly:optimal-breaking

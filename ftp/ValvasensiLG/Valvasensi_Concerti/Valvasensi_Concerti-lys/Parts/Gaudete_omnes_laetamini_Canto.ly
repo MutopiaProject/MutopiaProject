@@ -22,11 +22,11 @@
       c c a2 b c1 c d2 d |
       c1 c a b1. a2 g1 |
       \time 4/4
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       f a1. c2 |
       \set Score.measureLength = #(ly:make-moment 4 1)
       b1. b2 a1 g |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       \tempo 4=120
       a4 b c1\melisma h2\melismaEnd c4 g g g8 a |
       b2 b4 b a2. a4 g1 |
@@ -44,7 +44,7 @@
       b1 a2 c c\melisma h\melismaEnd c1 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       r2 c d es4 es |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d1 c c4 b8 a b4 g |
       \set Score.measureLength = #(ly:make-moment 4 4)
       a f c' b8 a |
@@ -57,7 +57,7 @@
       f16[\melisma g a b] c2\melismaEnd f,16[ g a f] g1 |
       \set Score.measureLength = #(ly:make-moment 4 1)
       f1 r a2. a4 a1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r c2. c4 c1 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       r2 r8 c b a b2 a |
@@ -70,7 +70,7 @@
       c8 c c b a4 g8 f |
       \set Score.measureLength = #(ly:make-moment 4 2)
       e4\melisma f2 e4\melismaEnd f1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g2. g4 g2 a8[ b c b] b1 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       a2 g4 a16[ g a g] fis4\melisma g2\melismaEnd fis4 |
@@ -83,7 +83,7 @@
       \tempo 4=540
       \set Score.measureLength = #(ly:make-moment 4 1)
       c1. c2 b1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a1. a2 a1 |
       \set Score.measureLength = #(ly:make-moment 6 1)
       c1. c2 h1 c1. c2 c1 |

@@ -11,7 +11,7 @@
       \dynamicUp
       \autoBeamOff
       \once \override Staff.TimeSignature #'style = #'single-digit
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       f2. g4 a2 g2.\melisma a4 b2\melismaEnd |
       a2. b4 c2 b2.\melisma c4 d2\melismaEnd |
       g,2 a h c g4 f g2 |
@@ -20,7 +20,7 @@
       \set Score.measureLength = #(ly:make-moment 4 2)
       f1 r |
       r c'2. c4 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c2 c c1 a |
       \set Score.measureLength = #(ly:make-moment 4 1)
       r c2. c4 c1.\melisma h2\melismaEnd |

@@ -375,7 +375,7 @@ basse =    \relative do {
 }
 
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 pieds =    \relative do {
   \global
@@ -383,47 +383,47 @@ pieds =    \relative do {
   \nu
   re8^\a
   |%1
-  la4._\a si8^\a la_\a sol_\q
+  la4._\a si8^\a la_\a sol_\qq
   |%2basse
   fad_\a sol^\a mi_\a   la4.^\a ~
   |%3
-  la2._\q \b
+  la2._\qq \b
   |%4
-  si8_\a  dod^\a re^\q  la4_\a \b la8 \b
+  si8_\a  dod^\a re^\qq  la4_\a \b la8 \b
   |%5
-  re^\q  dod^\a si_\a lad^\a fad_\a si^\a
+  re^\qq  dod^\a si_\a lad^\a fad_\a si^\a
   |%6
-  la!_\a sold^\a fad_\a  mid_\q dod'^\a fad,_\a
+  la!_\a sold^\a fad_\a  mid_\qq dod'^\a fad,_\a
   |%7
   si4.^\a  ~ si4 \b \b la8_\a \b
   |%8
   dod4.^\a ( fad,8 ) r re' ~
   |%9
-  la4.  si8^\a la_\a sol-\q
+  la4.  si8^\a la_\a sol-\qq
   |%10
   fad_\a sol^\a mi_\a   la4.^\a ~
   |%11
   la2. \b
   |%12
-  si8_\a dod^\a re^\q  la4_\a \b la8
+  si8_\a dod^\a re^\qq  la4_\a \b la8
   |%13
-  re^\q dod^\a si_\q   dod_\a mid^\q fad^\a
+  re^\qq dod^\a si_\qq   dod_\a mid^\qq fad^\a
   |%14
-  mi!_\a red^\a dod_\a  sid_\q sold'^\a dod,_\a
+  mi!_\a red^\a dod_\a  sid_\qq sold'^\a dod,_\a
   |%15
   fad4.^\a ~ fad4 \b mi8_\a
   |%16
   sold4.^\a (dod,8_\a)  r dod
   |%17
-  re4._\q mi^\a ~
+  re4._\qq mi^\a ~
   |%18
   mi  la,4_\a \b la8_\a
   |%19
-  si4._\q ~ si8 dod^\a si_\q
+  si4._\qq ~ si8 dod^\a si_\qq
   |%20
   la_\a sold^\a fad_\a   dod'4^\a r8
   |%21
-  la4._\a si8^\a la_\a sol_\q
+  la4._\a si8^\a la_\a sol_\qq
   |%22
   fad_\a sol^\a mi_\a   la4.^\a ~
   |%23
@@ -431,13 +431,13 @@ pieds =    \relative do {
   |%24
   la4. ~ la4  \b la8_\a
   |%25
-  re8^\a mi^\q fad^\a   sol4.^\q
+  re8^\a mi^\qq fad^\a   sol4.^\qq
   |%26
-  la^\a si^\q \b
+  la^\a si^\qq \b
   |%27
   mi,8\rest mi\rest mi_\a   la4.^\a
   |%28
-  mi8\rest mi8\rest fad_\a   si4^\a la8^\q
+  mi8\rest mi8\rest fad_\a   si4^\a la8^\qq
   |%29
   sol4.^\a   fad8_\a si^\a sol_\a
   |%30
@@ -447,7 +447,7 @@ pieds =    \relative do {
   |%32
   re4.~re8 re\rest fad^\a~
   |%33
-  fad sol^\q mi_\a    fad^\a re_\a si^\a
+  fad sol^\qq mi_\a    fad^\a re_\a si^\a
   |%34
   la4._\a r
   |%35
@@ -493,18 +493,18 @@ pieds =    \relative do {
     \new PianoStaff {
       <<
         \context Staff = dessus <<
-          \new Voice  \set Staff.midiInstrument = "oboe" \soprano
-          \new Voice  \set Staff.midiInstrument = "church organ" \alto
+          \new Voice  { \set Staff.midiInstrument = "oboe" } \soprano
+          \new Voice  { \set Staff.midiInstrument = "church organ" } \alto
         >>
         \context Staff = gauche <<
-          \new Voice \set Staff.midiInstrument = "church organ" \tenor
-          \new Voice \set Staff.midiInstrument = "church organ" \basse
+          \new Voice { \set Staff.midiInstrument = "church organ" } \tenor
+          \new Voice { \set Staff.midiInstrument = "church organ" } \basse
         >>
       >>
     }
     \context Staff = pedal <<
-      \new Voice \set Staff.midiInstrument = "church organ" \pieds
-      \new Voice  \set Staff.midiInstrument = "clarinet" \transpose do' do \pieds
+      \new Voice { \set Staff.midiInstrument = "church organ" } \pieds
+      \new Voice  { \set Staff.midiInstrument = "clarinet" } \transpose do' do \pieds
     >>
   >>
   \midi {  tempoWholesPerMinute = #(ly:make-moment 50 4) }

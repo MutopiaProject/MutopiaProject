@@ -6,7 +6,7 @@
 #(set-global-staff-size 16.1)
 
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 global = {  \key fa \minor   \time 4/4 }
 
@@ -115,7 +115,7 @@ basse = \relative do, {
     %3
     do'^\a [ do ] do [ do ] do [ do ] sib^\a la_\a
     %4
-    sib^\a [ lab!^\a ] sol^\q [ fa_\a ]
+    sib^\a [ lab!^\a ] sol^\qq [ fa_\a ]
   }
   \alternative {
     {     mi!_\a [ do_\a ] }
@@ -133,7 +133,7 @@ basse = \relative do, {
   %10
   do^\a [ do^\a] sib!_\a [sib ] lab [ lab] sol [sol_\a ]
   %11
-  fa_ \q [fa_\q] mib_\a [mib_\a] re!_\a [re] mib [mib_\a]
+  fa_\qq [fa_\qq] mib_\a [mib_\a] re!_\a [re] mib [mib_\a]
   %12
   lab^\a [lab^\a] solb_\a [solb] fa [fa_\a] sib^\a [sib^\a]
   %13
@@ -187,9 +187,7 @@ titre = "Ich ruf zu Dir, Herr Jesus Christ "
 \score{
   \new StaffGroup \with { systemStartDelimiter = #'SystemStartBar  }
   <<
-    \new PianoStaff\with {
-      \override VerticalAlignment #'forced-distance = #8
-    }
+    \new PianoStaff
     <<
       \new Staff = "dessus"   \choral
       \new Staff {      \clef "bass"  \altop }

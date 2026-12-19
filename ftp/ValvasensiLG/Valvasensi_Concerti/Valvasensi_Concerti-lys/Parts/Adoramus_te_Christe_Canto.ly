@@ -12,7 +12,7 @@
       \autoBeamOff
       \set Score.measureLength = #(ly:make-moment 4 2)
       e4 e e1~ e4 h8 gis |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a2 a d4 d d2~ d4 a8 fis h2 |
       \set Score.measureLength = #(ly:make-moment 4 4)
       h r8 h c d |
@@ -31,7 +31,7 @@
       h8[\melisma g a h] c2. h16[ c d h]\melismaEnd c2 |
       r8 a h c d2. c16 h[\melisma d c] h8[ e,16 fis] gis[ a h gis]\melismaEnd |
       a1 r8 h c d e2~ |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       e f8[\melisma e] g[ f]\melismaEnd e1 d |
       \set Score.measureLength = #(ly:make-moment 4 2)
       R\breve |
@@ -43,11 +43,11 @@
       a1 d8.[\melisma e16] c8.\melismaEnd d16 h2 |
       \set Score.measureLength = #(ly:make-moment 4 4)
       e8.[\melisma f16] d8.\melismaEnd e16 cis2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d1. d2 d~ d4 h16[ a h g] |
       \set Score.measureLength = #(ly:make-moment 4 2)
       a1 g |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       e'1. e2 e1~ |
       \set Score.measureLength = #(ly:make-moment 4 4)
       e4 h h8[\melisma e,16 fis] gis[ a h gis]\melismaEnd |

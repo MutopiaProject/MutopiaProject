@@ -5,8 +5,6 @@
       \override VerticalAxisGroup #'remove-empty = ##t
       \override VerticalAxisGroup #'remove-first = ##t
       \override Beam #'auto-knee-gap = #'()
-      \consists "Hara_kiri_engraver"
-      \remove "Axis_group_engraver"
     } <<
       \global
       \new Voice = "libye" <<
@@ -37,14 +35,12 @@
         }
       >>
     >>
-    \lyricsto "libye" \new Lyrics { \includeLyrics "paroles-libye-up" }
+    \new Lyrics \lyricsto "libye" { \includeLyrics "paroles-libye-up" }
     \new Staff = "down" \with {
       autoBeaming = ##f
       \override VerticalAxisGroup #'remove-empty = ##t
       \override VerticalAxisGroup #'remove-first = ##f
       \override Beam #'auto-knee-gap = #'()
-      \consists "Hara_kiri_engraver"
-      \remove "Axis_group_engraver"
     } <<
       \global
       \new Voice = "epaphus" <<
@@ -67,8 +63,8 @@
         }
       >>
     >>
-    \lyricsto "libye" \new Lyrics = "lyricsDown" { \includeLyrics "paroles-libye-down" }
-    \lyricsto "epaphus" \context Lyrics = "lyricsDown" { \includeLyrics "paroles-epaphus" }
+    \new Lyrics = "lyricsDown" \lyricsto "libye" { \includeLyrics "paroles-libye-down" }
+    \context Lyrics = "lyricsDown" \lyricsto "epaphus" { \includeLyrics "paroles-epaphus" }
     \new Staff <<
       \global \clef "basse" \includeNotes "basse-continue"
       \includeFigures "chiffres"

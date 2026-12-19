@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -11,7 +10,7 @@ clarinetThirdMov =  \relative g'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
   \repeat volta 2 {
-    g4
+    g4\f
     | g2(  f4)
     | e(  c) d-.\p
     | e-. e(  f)
@@ -69,7 +68,7 @@ clarinetThirdMov =  \relative g'' {
   \break
 
   \repeat volta 2 {
-    c8[(\parentP e]
+    c8[(-\parenthesize \p e]
     |  g[ e]  c'4)  g8[( e]
     |  d[ f]  a4)  f8[( d]
     |  c[ b e d g  f)]

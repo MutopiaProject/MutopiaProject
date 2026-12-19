@@ -68,14 +68,14 @@
   moreInfo = "The composer has licensed this piece jointly under the GPLv3 and Creative Commons Attribution-ShareAlike 3.0 licenses, and it may be distributed under the terms of either."
 }
 
-q=\relative{
+qq=\relative c' {
   bes'8 d4 a b4. (bes8)r as4. c4 des ces r c8 (a4) d8 e4 b cis
   (d) d r2. bes8 g4 c d2 f,4 c'8 d4 e r e8 (cis4) fis8 gis4 ais, cis (dis)
   dis
 }
 
-l=\relative{
-  \q \mark "Fine" \bar "|." r4. cis'8 a4 c | d1. fis,8 b cis
+l=\relative c' {
+  \qq \mark "Fine" \bar "|." r4. cis'8 a4 c | d1. fis,8 b cis
   d4. d8 e4 a, c (d) d r e8 f8 g4. fis16 e fis4. |
   r e8 d4 a c c8 d4 a b (cis) cis r2 d8 cis b g4. bes as4-. c8 d es [des] |
   bes4 r b r cis8 [dis] r4 e4 e8 fis4 b, d (e) e r2 e8 f4 c8 es4. bes4 ces |
@@ -103,7 +103,7 @@ l=\relative{
   ges2~^\trill^\markup{\doubleflat} ges4\mark "D.C. al Fine" r2. \bar "||"
 }
 
-k=\relative{
+k=\relative c' {
   e8 e r2 es8 es r2.. es8 es r2. e8 e r4. <<{b8 e8}{e b'}>>
   r2 e,4-. e8 r4. | f8 f r4. <<f1 a1~>> a <<cis4. e,4.~>> e4~ <<e2~ b'>>
   e,8 r r1 | g\breve..~ g1. | a4 a2 r16 \times 2/3 {g4 c bes} a2.~ a2
@@ -123,8 +123,8 @@ k=\relative{
   gis r a2.. g8 f4 es8 des2. s1
 }
 
-j=\relative{
-  \transpose b' b, \q r1 | r2. cis,8 a4 c d r1.. d4 d8 e4 a, c
+j=\relative c' {
+  \transpose b' b, \qq r1 | r2. cis,8 a4 c d r1.. d4 d8 e4 a, c
   (d) d | r1. r8 c4 c8 d4 g, b (cis) cis r1.. | r cis8 ([dis] e4)
   e8 fis4 b, d (e) e r1 r4. | r1.. r4. e2 r4. r\breve | r1. e4. cis e1..
   s1*36 | c8 e4 b cis4 (c8) r bes4. d4 es des r d8 (b4) e8 fis4 cis dis
@@ -132,7 +132,7 @@ j=\relative{
   fis16. (f g8) g8. (fis16 a,8) c (d4) | e (fis) fis r2 r2. s1*17
 }
 
-h=\relative{
+h=\relative c' {
   f,,\breve~ f2. a\breve (g8) r | g\breve b\breve. |
   a\breve..~ a1. | c\breve d\breve.~ | d1. a\breve..~ | a a1.~ |
   a2 a\breve... r2. | a1... b8 fis1.. gis8 a4. g2.~ |

@@ -3,11 +3,6 @@
     \oldKey re \minor
     \newKey do \minor
     \time 2/2
-    \overrideBeamSettings #'Staff #'(2 . 2) #'end
-    #'((* . (1 1))
-       ((1 . 8) . (4 4))
-       ((1 . 16) . (4 4 4 4))
-       ((1 . 32) . (8 8 8 8)))
     \midiTempo #132
     \tempo "Fièrement"
     s1

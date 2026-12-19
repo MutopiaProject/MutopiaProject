@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -63,8 +62,8 @@ violaSecondMov =  \relative a {
   | e r e(
   | fis  e) e' ~
   | e d2 ~
-  | d8 r g,,4( \<  bes4)
-  |  e,2\!\f r4
+  | d8 r g,,4( \<  bes4\!)
+  |  e,2\f r4
 
 %%% 50
   | R2.

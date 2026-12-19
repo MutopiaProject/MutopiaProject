@@ -5,13 +5,13 @@
   \clef bass
   \relative c {
     \once \override Staff.TimeSignature #'style = #'single-digit
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g2 g d' g es d |
     g, g d' g4 f es2 d |
     g, g f b1 f2 |
     \set Score.measureLength = #(ly:make-moment 9 2)
     b c d f1 f2 b,1 b2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     b'2 g a d, d a |
     d4 c b c d2 g, g d' |
     g4 f es2 d g,1 g2 |
@@ -38,17 +38,17 @@
     c2 f2. g4 f2 |
     \set Score.measureLength = #(ly:make-moment 4 4)
     f4 d g f |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c2 c c4 b8 b a4 f c'2 c |
     f d g e fis g |
     \set Score.measureLength = #(ly:make-moment 4 2)
     cis, d g,8 g' es es es4. d8 |
     c2 c g'4 es8 es es4 c |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f1 f2 es f1 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     b,1 b'4 a g f8 es |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     d2 c d1 g,4 g' es c |
     \set Score.measureLength = #(ly:make-moment 4 2)
     c2 c es4 c f,2 |
@@ -66,7 +66,7 @@
     \once \override Staff.TimeSignature #'style = #'single-digit
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g2 g d' g4 f es2 d |
     g, g d' g4 f es2 d |
     g, g f b1 f2 |

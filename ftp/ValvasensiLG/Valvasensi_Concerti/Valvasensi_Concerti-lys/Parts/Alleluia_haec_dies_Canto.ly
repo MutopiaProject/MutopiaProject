@@ -10,7 +10,7 @@
     \context Voice = "melodySop" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g2 e f g4\melisma f e d c2\melismaEnd |
       e f g a4\melisma g f e d2\melismaEnd |
       g2 e f g4\melisma f e d c h\melismaEnd |
@@ -20,7 +20,7 @@
       \tempo 4=120
       \set Score.measureLength = #(ly:make-moment 5 2)
       c1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 r4 g' g2 e4 g f e |
       d4. d8 c2 r1 r4 g' g2 |
       \set Score.measureLength = #(ly:make-moment 4 2)
@@ -41,7 +41,7 @@
       \once \override Staff.TimeSignature #'style = #'single-digit
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g'2 e f g4\melisma f e d c2\melismaEnd |
       e f g a4\melisma g f e d2\melismaEnd |
       g e f g4\melisma f e d c h\melismaEnd |

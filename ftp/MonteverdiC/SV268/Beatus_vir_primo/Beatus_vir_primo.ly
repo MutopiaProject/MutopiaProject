@@ -115,7 +115,7 @@ staffSopranoI = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 r c |
       h1. a2 gis1 |
       a h a |
@@ -288,7 +288,7 @@ staffSopranoII = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 r e |
       d1. c2 h1 |
       c d c |
@@ -442,7 +442,7 @@ staffAlto = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       R\breve.*136 |
       \time 4/4
       \tempo 4=100
@@ -559,7 +559,7 @@ staffTenoreI = \new Staff  {
       c r8 e d d d8. d16 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c\breve r1 |
       R\breve.*11 |
       e1 e d |
@@ -747,7 +747,7 @@ staffTenoreII = \new Staff  {
       a r8 c c c c8.\melisma h16\melismaEnd |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c\breve r1 |
       R\breve.*11 |
       c1 c h |
@@ -942,7 +942,7 @@ staffBasso = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       R\breve.*27 |
       r1 a h |
       c\breve d1 |
@@ -1107,7 +1107,7 @@ staffViolinI = \new Staff  {
     R1 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     R\breve.*4 |
     r1 r c |
     h1. a2 gis1 |
@@ -1285,7 +1285,7 @@ staffViolinII = \new Staff  {
     R1 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     R\breve.*4 |
     r1 r e |
     d1. c2 h1 |
@@ -1488,7 +1488,7 @@ staffBassoContinuo = \new Staff  {
     f e f g |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c\breve c1 d\breve e1 |
     a,\breve c1 d\breve e1 |
     a,\breve c1 d\breve e1 |
@@ -1633,7 +1633,7 @@ staffBC = \new FiguredBass {
     s1*61 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve. s\breve <_+>1 |
     s\breve. s\breve. |
     s\breve. s\breve. |

@@ -185,7 +185,7 @@ tenor = \relative do
 }
 
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 pieds = \relative do {
   \clef bass
@@ -206,7 +206,7 @@ pieds = \relative do {
   %6
   r2 r4 mi4_\a |
   %7
-  mi_\a fad\rtoe sol_\a la^\q |
+  mi_\a fad\rtoe sol_\a la^\qq |
   %8
   si2^\a r2 |
   %9

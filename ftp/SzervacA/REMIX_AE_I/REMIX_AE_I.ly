@@ -65,7 +65,7 @@
   mutopiafooter = "Mutopia-2007/07/22-1002"
 }
 
-q = \relative
+qq = \relative
 {
   e8 [gis ais] gis fis4 g8 [f g] gis [fis] b a4 |
   cis2 b4 g8 bes [c] d4 cis8 [b cis dis] |
@@ -95,7 +95,7 @@ VoiceI = \context Voice = VoiceI {
   \partial 1..
   \tempo 8=240
   \repeat volta 2 {
-    \q
+    \qq
   } \alternative {
     {
       \relative {
@@ -129,7 +129,7 @@ VoiceII = \context Voice = VoiceII {
   \key c \major
   \clef treble
   s1*15/8 |
-  \q \relative {
+  \qq \relative {
     cis'2 b4 g2. as4. |
     a4 ais8 [gis a] bes [b] c4 des8 [ces bes] g4.~ |
     g b8 [bes] d e4 dis8 [gis, ais] a2~ |
@@ -170,7 +170,7 @@ VoiceII = \context Voice = VoiceII {
 
 
 }
-q = \relative {
+qq = \relative {
   a'4 |
   cis2 d4 e d a | b2 c4~ c d c | g2.~ g4 a b | c2.~ c4 bes c |
   d2.~ d4 e f | es d c bes2.~ | bes4 as bes b2.~ | b4 a b cis dis e~ |
@@ -186,22 +186,22 @@ VoiceI = \context Voice = VoiceI {
   \time 6/4
   \clef treble
   \partial 4
-  \tempo 2.=40 \q \relative {
+  \tempo 2.=40 \qq \relative {
     e'2. r | \transpose a b \qw |
     \relative {
       b'8 [c d e] d4 r2. | es8 [d c d] bes4 r2
-      \transpose a c' \q g2. r \transpose a b \qw r2. bes8 a4 c b8 |
-      r r2 bes16 a8. c8 b4 \q e1.~ | e2.~ e2 \bar "|."
+      \transpose a c' \qq g2. r \transpose a b \qw r2. bes8 a4 c b8 |
+      r r2 bes16 a8. c8 b4 \qq e1.~ | e2.~ e2 \bar "|."
     }
   }
 }
 VoiceII = \context Voice = VoiceII {
   \clef treble
   s1*1/4 | s1*2/4 \relative {
-    \transpose a g \q \qw \relative {
+    \transpose a g \qq \qw \relative {
       r2. r1 bes'8 [a g f] es1 r2 | r
-      \transpose a bes \q \qw r2. bes'8 a4 c b8 r2. |
-      r8 bes16 a8. c8 b r r2. | r2 \transpose a g \q b2. | cis2.~ cis2 \bar "|."
+      \transpose a bes \qq \qw r2. bes'8 a4 c b8 r2. |
+      r8 bes16 a8. c8 b r r2. | r2 \transpose a g \qq b2. | cis2.~ cis2 \bar "|."
     }
   }
 }
@@ -219,7 +219,7 @@ VoiceII = \context Voice = VoiceII {
   \layout {
   }
 }
-q = \relative {
+qq = \relative {
   a'4 | cis r b8 g | r4 b8 a8 r4 | d r cis | r b8 a r4 |
   a8 bes r4 c | r c8 bes8 r4 | bes8 es8 r4 c | r g8 c8 r4 | a8 d r4 a |
   r4 a8 b r4 | cis8 b r4 b8 cis | r4 dis8 cis r4 | b8 cis r4 b | r e8 dis r4 |
@@ -240,12 +240,12 @@ VoiceI = \context Voice = VoiceI {
   \time 3/4
   \clef treble
   \partial 4
-  \tempo 4=90 \q \qw \q a'2.~ a'2 \bar "|."
+  \tempo 4=90 \qq \qw \qq a'2.~ a'2 \bar "|."
 }
 VoiceII = \context Voice = VoiceII {
   \clef treble
   s1*1/4 | s1*2/4 \relative {
-    \transpose a g { \q \qw \q} g'2 \bar "|."
+    \transpose a g { \qq \qw \qq} g'2 \bar "|."
   }
 }
 \score {

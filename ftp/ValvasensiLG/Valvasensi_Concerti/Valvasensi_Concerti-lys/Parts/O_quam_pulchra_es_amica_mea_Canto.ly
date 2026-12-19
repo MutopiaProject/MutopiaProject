@@ -18,7 +18,7 @@
       b1 r4 d8 c b4 a |
       g c2 b8 d a1 |
       g4 c2 f,8 f g1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       f r r |
       \set Score.measureLength = #(ly:make-moment 4 2)
       c'4 g a2 a f'4 c |

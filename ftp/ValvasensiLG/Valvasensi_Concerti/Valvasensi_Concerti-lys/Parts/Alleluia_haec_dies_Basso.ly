@@ -4,7 +4,7 @@
   \key c \major
   \clef bass
   \relative c' {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c2 c f, c1. |
     c'2 a g f1 b2 |
     g c a g c4 h a g |
@@ -14,7 +14,7 @@
     \tempo 4=120
     \set Score.measureLength = #(ly:make-moment 5 2)
     c,1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     r4 c' c2 g4. a8 h2 c4 c, f c |
     g'4. g8 c,2 r4 c' c2 g4. a8 h2 |
     \set Score.measureLength = #(ly:make-moment 4 2)
@@ -35,7 +35,7 @@
     \once \override Staff.TimeSignature #'style = #'single-digit
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c' c f, c1. |
     c'2 a g f1 b2 |
     g c a g c4 h a g |

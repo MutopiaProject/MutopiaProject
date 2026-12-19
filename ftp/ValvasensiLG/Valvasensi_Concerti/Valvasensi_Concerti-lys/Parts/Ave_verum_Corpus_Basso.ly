@@ -4,7 +4,7 @@
   \key f \major
   \clef bass
   \relative c {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f1 a, d |
     c f,2 f' d g |
     \set Score.measureLength = #(ly:make-moment 4 2)

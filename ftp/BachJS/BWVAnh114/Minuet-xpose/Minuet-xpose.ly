@@ -1,4 +1,3 @@
-%#(ly:set-option 'old-relative)
 %
 \version "2.14.0"
 

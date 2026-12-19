@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violaFirstMov =  \relative cis {
   \key a \major
   \clef alto
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     \lowerDynamics cis2(\p e
@@ -74,7 +73,7 @@ violaFirstMov =  \relative cis {
         | \oneVoice d,)
       }
     >> g4 g g g8 ~
-    | \lowerText  g[\cresc g g g] g4 r
+    | g[\cresc g g g] g4 r
     | r8  gis![ gis gis] gis4 r
     | r8  a[ a a] a4 r
 
@@ -122,27 +121,26 @@ violaFirstMov =  \relative cis {
     | d4 d''2 d4(
     |  b) b,2 b4 ~
     | b g'2 << { s4 | b } \\ { g4( | gis!) } >> gis,2 gis4
-    |  cis'16[( fis cis  a)]  a[( cis a  fis)]
+    |  cis'16[(\fp fis cis  a)]  a[( cis a  fis)]
     fis[( a fis  cis)]  cis[( fis cis  a)]
 
 %%% 100
     | fis1\fp
     | <fis ais>\fp ~
     | <fis ais>
-    |  d''16[( fis d  b)]  b[( d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]
+    |  d''16[(\fp fis d  b)]  b[( d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]
     | d,1\sfp
     | <b' e>\fp
     | <b e>
-    |  cis'16[( e cis  a)]  a[( cis a  e)]  e[( a e  cis)]  cis[( e cis  a)]
+    |  cis'16[(\fp e cis  a)]  a[( cis a  e)]  e[( a e  cis)]  cis[( e cis  a)]
     | cis,1\sfp
     | <fis a>\fp ~
     | <fis a>
-    |  gis8[\parentF e( gis  b)]  e[( gis b  e)]
+    |  gis8[-\parenthesize \f e( gis  b)]  e[( gis b  e)]
     |  c16[( e c  a)]  a[( c a  e)]  e[( a e  c)]  c[( e c  a)]
-    | b1(\parentFP
-    |  c)(\parentFP
-    % The B & H edition has a (sf on) the next b
-    |  b8)  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
+    | b1(-\parenthesize \fp
+    |  c)(-\parenthesize \sfp
+    |  b8)-\parenthesize \sf  e8[-.\p e-. e-.]  e[-. e-. e-. e-.]
     | r  e[ e e]  e[ e e e]
     | r  e[ e e]  e[ e e e]
     | e2( e,
@@ -176,7 +174,7 @@ violaFirstMov =  \relative cis {
     | b4 r r2
     | a2.(\fp  b8[  c)]
     | d4 r r2
-    | a'2.(  gis8[  a)]
+    | a'2.(\fp  gis8[  a)]
     | b4 r a,2(\fp
     |  b4) r d,2(\fp
     |  e4)  b''8[-.\f b-.] b4-.  d8[-. d-.]
@@ -230,7 +228,7 @@ violaFirstMov =  \relative cis {
     | d8 r fis'-. r a-. r d-. r
     | r4 dis2(\fp  c8) r
     | a-. r fis-. r dis-. r fis-. r
-    | a,4\parentF r r2
+    | a,4-\parenthesize \f r r2
 
 %%% 190
     | R1*2

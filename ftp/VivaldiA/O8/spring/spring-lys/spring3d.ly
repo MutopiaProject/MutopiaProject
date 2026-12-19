@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \version "2.12.3"
 
 VioloncelloSpringThree =  {

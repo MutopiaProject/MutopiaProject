@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -35,7 +34,7 @@ violinIIFourthMov =  \relative cis'' {
   % Var. I
 
   \repeat volta 2 {
-    | cis'4-. cis-. a-. a-.
+    | cis'4-.\p cis-. a-. a-.
     |  b8.[( cis16 d8.  b16)] e,4-. e-.
     | cis-. cis-. b-. e-.
 
@@ -204,7 +203,7 @@ violinIIFourthMov =  \relative cis'' {
 %%% 120
   | f  bes,)
   | b!(  a4) r
-  | fis'4-.\p fis-. e-. e-.
+  | fis'4-. fis-. e-. e-.
   |  d8.[(\f e16 fis8.  d16)] cis4-.\p cis-.
   | fis-. fis-. e-. e-.
   |  d8.[(\f e16 fis8.  d16)] cis2\p

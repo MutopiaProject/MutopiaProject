@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \header{
   title = "Caro Mio Ben"
   subtitle = "(Come once again)"
@@ -121,7 +120,7 @@ pianoRH = \relative c' {
     { \voiceTwo <cis a>4 }
   >> |
   \context Staff <<
-    {  \voiceOne  a8[(  d)]  d,[(  g)] fis4 \shiftOn  e8.[ d16] }\\
+    {  \voiceOne  a'8[(  d)]  d,[(  g)] fis4 \shiftOn  e8.[ d16] }\\
     {  \voiceTwo d4_\markup{\italic {largamente}} b d  d8[ cis] }
   >>
   %5
@@ -135,7 +134,7 @@ pianoRH = \relative c' {
     {\voiceOne  fis8[ e]}\\
     {\voiceTwo cis4}
   >> |
-  <a d, a>2) <d, gis,> |
+  <a' d, a>2) <d, gis,> |
   <<
     {\voiceOne d4(  cis) }\\
     {\voiceTwo a2}
@@ -150,15 +149,15 @@ pianoRH = \relative c' {
     { \voiceOne  a8.[( g16] | <fis d>2) }\\
     { \voiceTwo cis4 | s2 }
   >>
-  <g e b>4(
+  <g' e b>4(
   <<
     {\voiceOne  fis8[ e] }\\
     {\voiceTwo cis4}
   >> |
-  <a d,>4)  <<
+  <a' d,>4)  <<
     {\voiceOne  d,8[ g]}\\
     {\voiceTwo b,4}
-  >> <fis d a>4 <e cis g> |
+  >> <fis' d a>4 <e cis g> |
   <d fis,>8[ a' d fis] <a d, a>4(
   <<
     { \voiceOne  g8.[ fis16] }\\
@@ -171,7 +170,7 @@ pianoRH = \relative c' {
     { \voiceOne a4(  gis)} \\
     {\voiceTwo <e b>2}
   >>
-  <b e, b>4 <b gis b,> |
+  <b' e, b>4 <b gis b,> |
   <a cis, >4.\<  r8 < a e a,>4 <  gis e d>8[ <a e cis>\!] |
   <gis e b \> >4 <a e a,>8[ <a d,>] <a e cis>4 <gis e  d > \! |
   <a e cis>2 <g! e b  >4\pp  <e a,> |
@@ -184,7 +183,7 @@ pianoRH = \relative c' {
     {\voiceTwo s2 | d,4 (  cis) }
   >>
   <<
-    {\voiceOne b4( <a fis>8.[  <g e>16] | <fis b,>2)}\\
+    {\voiceOne b'4( <a fis>8.[  <g e>16] | <fis b,>2)}\\
     {\voiceTwo b,4 \p cis | \shiftOn e4 (  d) }
   >>
   <g e b >4(\mf  <fis d a>8.[ <e cis a>16] |
@@ -202,7 +201,7 @@ pianoRH = \relative c' {
     {\voiceOne <cis fis,>8[ <b g>] }\\
     {\voiceTwo  d,4 }
   >>
-  <a d, a>4 r4 r4\fermata <g e b >\f |
+  <a' d, a>4 r4 r4\fermata <g e b >\f |
   %30
   <fis d a>2 <e cis a g> |
   <d a fis> <d' fis, d>4(
@@ -210,7 +209,7 @@ pianoRH = \relative c' {
     {\voiceOne <cis fis,>8[ <b g>] }\\
     {\voiceTwo d,4}
   >> |
-  <a d,>8[_\markup{\italic {rit.}} d d, \< <g e b>] <fis d a>4 <e cis   g > \!
+  <a' d,>8[_\markup{\italic {rit.}} d d, \< <g e b>] <fis d a>4 <e cis   g > \!
   <d fis,>2)\fermata \bar "|."
 }
 
@@ -312,7 +311,6 @@ EnglishWords = \lyricmode {
 words = \lyricmode <<
   \context Lyrics = It {
     \set associatedVoice = #"tune"
-    \override Lyrics . LyricText #'font-shape = #'roman
     \ItalianWords
   }
   \context Lyrics = En {

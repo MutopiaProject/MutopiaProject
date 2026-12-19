@@ -207,7 +207,7 @@ left = {
 }
 
 a = \rtoe
-q = \lheel
+qq = \lheel
 
 pedal = {
   \override Script #'script-priority = #1
@@ -215,25 +215,25 @@ pedal = {
   \time 4/4
   \clef "bass"
   \relative la, {
-    r4 r8 r16 la_\a mi'8.^\a red16_\a mi4_\q
+    r4 r8 r16 la_\a mi'8.^\a red16_\a mi4_\qq
     %2
-    fad4_\a sold8^\a la^\q mi8._\q re!16_\a mi8^\a mi,_\a
+    fad4_\a sold8^\a la^\qq mi8._\qq re!16_\a mi8^\a mi,_\a
     %3
     la2_\markup{\transparent{es} "_" \musicglyph #"scripts.dpedaltoe" }
-    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_"} r8 r16 la_\a la'8.^\a sol!16^\q
+    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_"} r8 r16 la_\a la'8.^\a sol!16^\qq
     %4
     fa8._\a sol16^\a mi8._\a fa16^\a re8._\a sol16^\a do,8._\a mi16^\a
     %5
-    fa,2_\a fa'8.^\q la16^\a re,8._\a sol16^\a
+    fa,2_\a fa'8.^\qq la16^\a re,8._\a sol16^\a
     %6
-    do,8._\a mi16^\a fa,8._\a la16^\a re,8._\a re'16^\q mi8^\a mi,_\a
+    do,8._\a mi16^\a fa,8._\a la16^\a re,8._\a re'16^\qq mi8^\a mi,_\a
     %7
     la4_\markup{\transparent{es} "_" \musicglyph #"scripts.dpedaltoe" }
-    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_" " " }  la'8.^\q do16^\a fa,8._\a la16^\a re,8._\a fa16^\a
+    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_" " " }  la'8.^\qq do16^\a fa,8._\a la16^\a re,8._\a fa16^\a
     %8
-    si,8._\a red16^\a mi,4_\q fad_\a sold8^\a la^\q
+    si,8._\a red16^\a mi,4_\qq fad_\a sold8^\a la^\qq
     %9
-    re,8_\a re'^\a mi8.^\q[ sol!16^\a ] dod,8._\a mi16^\a re8._\a fa16^\a
+    re,8_\a re'^\a mi8.^\qq[ sol!16^\a ] dod,8._\a mi16^\a re8._\a fa16^\a
     %10
     la,1^\fermata_\a
   }

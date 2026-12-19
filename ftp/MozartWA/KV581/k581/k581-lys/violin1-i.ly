@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 % -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIFirstMov =  \relative e'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     e2(\p cis
@@ -51,16 +50,16 @@ violinIFirstMov =  \relative e'' {
     |  b8[(  ais)] ais4(-. ais-.  ais)-.
     | b4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       b32[( a  gis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     \stemUp  a8[( c b]  a[ g fis  e)]
     | dis4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       b'32[( a  gis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a8[( c b]  a[ g fis  e)]
     | dis4 \stemNeutral r a' r
@@ -85,7 +84,7 @@ violinIFirstMov =  \relative e'' {
     | e e4 e e e8(
     |  d) d4 d d d8 ~
     | d f4 f f f8(
-    | \lowerText   e)[\cresc e e e] e4 r
+    | e)[\cresc e e e] e4 r
     | r8  e[ e e] e4 r
     | r8  fis![ fis fis] fis4 r
 
@@ -96,10 +95,10 @@ violinIFirstMov =  \relative e'' {
     e)[ b( cis dis]  e[ fis gis  a)]
     |  b8[(  gis) e'-. e-.]  e[(  b) gis-. e-.] \stemNeutral
     | <<
-      dis1\f\startTrillSpan
+      dis1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp cis16[ dis] \stemNeutral \normalsize }
     >>
-    | e4 r b_\markup { \dynamic p \italic dolce } b
+    | e4 r b\p_\markup { \italic dolce } b
     | cis4.( dis8  e[ dis cis  b)]
     |  b[( a]  gis4) r b
     | r cis r dis
@@ -113,9 +112,9 @@ violinIFirstMov =  \relative e'' {
     | fis  e)
     | fis4( gis a  fis)
     | e2 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     \raiseScript  fis8.[(\f\trill e16 fis8.  gis16)]
     | e4 <b gis'> <b e> r
@@ -138,9 +137,9 @@ violinIFirstMov =  \relative e'' {
     | c4 g''( e  c') ~
     |  c8.[(  b16)] d2  f,8.[(^\markup
     {
-      \center-align {
+      \center-column {
         \tiny \natural
-        \musicglyph #"scripts.trill"
+        \musicglyph "scripts.trill"
       }
     } e32  f)]
     | e4 g2 g4 ~
@@ -203,18 +202,18 @@ violinIFirstMov =  \relative e'' {
 %%% 140
     | e4 r r2
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       e'32[( d  cis)]
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d8[( \> f  e\!]  d[ c b  a)]
     |  gis8[ \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue fis'!32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     e16( dis]  e8[ fis]  gis[ a b  cis)]
-    | d1 ~
+    | << d1\> ~ { s2.. s8\! } >>
     | d4 r a,2(\fp
     |  gis4) r d2\fp ~
     | d4  gis'8[-.\f gis-.] gis4-.  b8[-. b-.]
@@ -269,7 +268,7 @@ violinIFirstMov =  \relative e'' {
     | <a fis'>8 r d'-. r fis-. r a-. r
     | r4 c2(\fp  a8) r
     | fis-. r dis-. r c-. r a-. r
-    | r16  e[(\parentF fis gis]  a[ b cis! d!]   e)[ a,( b cis]  d[ e fis gis]
+    | r16  e[(-\parenthesize \f fis gis]  a[ b cis! d!]   e)[ a,( b cis]  d[ e fis gis]
 
 %%% 190
     |  a8[  e) cis'-. cis-.]  cis[(  a) e'-. e-.]

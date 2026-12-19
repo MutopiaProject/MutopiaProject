@@ -10,22 +10,22 @@
       \new Voice = "dessus" \with { autoBeaming = ##f } <<
         \global \clef "vdessus" \includeNotes "voix-dessus"
       >>
-      \lyricsto "dessus" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "dessus" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "dessus" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "dessus" { \includeLyrics "paroles2" }
     >>
     \newHaraKiriStaffB <<
       \new Voice = "bas-dessus" \with { autoBeaming = ##f } <<
         \global \clef "vbas-dessus" \includeNotes "voix-bas-dessus"
       >>
-      \lyricsto "bas-dessus" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "bas-dessus" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "bas-dessus" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "bas-dessus" { \includeLyrics "paroles2" }
     >>
     \newHaraKiriStaffB <<
       \new Voice = "haute-contre" \with { autoBeaming = ##f } <<
         \global \clef "vhaute-contre" \includeNotes "voix-haute-contre"
       >>
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "haute-contre" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "haute-contre" { \includeLyrics "paroles2" }
     >>
     \new Staff <<
       { s4 s1*7 s2 s4 s4 s1*13 s2 s4 \break }

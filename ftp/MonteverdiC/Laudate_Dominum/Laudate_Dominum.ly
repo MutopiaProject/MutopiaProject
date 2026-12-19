@@ -37,11 +37,11 @@ staffCanto = \new Staff  {
     \context Voice = "melodyCan" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r2 r4 d d1 h |
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 d2 d1 c2 |
       h2. a4 g2 a a2. g4 |
       g2 g d' d1 c2 |
@@ -50,14 +50,14 @@ staffCanto = \new Staff  {
       R\breve.*2 |
       \set Score.measureLength = #(ly:make-moment 6 1)
       r1 r r2 d' h g d' d1 c2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       h g d' d1 d2 |
       d2 c h a1 a2 |
       g g d' d1 c2 |
       h g d' d1 d2 |
       \set Score.measureLength = #(ly:make-moment 12 1)
       d\breve.~ d~ d~ d~ |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d2 c h a1 a2 |
       g g r1 r |
       r r r2 d' |
@@ -66,7 +66,7 @@ staffCanto = \new Staff  {
       d1 d2 h g g |
       \set Score.measureLength = #(ly:make-moment 6 1)
       h1 d2 h g g h h g h g g |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g1 g2 g g d |
       d1 d2 d1. |
       d1 d2 d1 d2 |
@@ -77,12 +77,12 @@ staffCanto = \new Staff  {
       d1 c2 h2.\melisma a4 h c |
       \set Score.measureLength = #(ly:make-moment 6 1)
       h2. a4 h c h2. e,4 fis gis a2. g4 a h a2. g4 a h |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a2. g4 a h c d h2.\melismaEnd h4 |
       a1 a2 fis d d' |
       \set Score.measureLength = #(ly:make-moment 9 1)
       h g r1 r r\breve r1 r\breve r1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 r1 r2 d' |
       h g d' d1 c2 |
       h g h a1 a2 |
@@ -98,7 +98,7 @@ staffCanto = \new Staff  {
       h1 a2 a1.\trill |
       \set Score.measureLength = #(ly:make-moment 6 1)
       g1 r r r\breve r1 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r2 g g g fis1 |
       e2 r r1 r |
       r2 h' h h a1 |
@@ -109,7 +109,7 @@ staffCanto = \new Staff  {
       c2 h c h a2. a4 |
       \set Score.measureLength = #(ly:make-moment 6 1)
       g2 h h h a\melisma h\melismaEnd g r r1 r |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r2 h h h a\melisma h\melismaEnd |
       g\melisma a\melismaEnd h\melisma c\melismaEnd a h |
       g4\melisma g g g g g g g g g g4. fis8 |
@@ -119,7 +119,7 @@ staffCanto = \new Staff  {
       c h c h a2. a4 |
       \set Score.measureLength = #(ly:make-moment 6 1)
       g\breve.~ g~ |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g2 a h c d1 |
       e,2 fis g g g2. fis4 |
       g\breve. |
@@ -138,7 +138,7 @@ staffCanto = \new Staff  {
       h2.\trill h4 |
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a\breve a2. g4 |
       fis2 d r1 d'2. c4 |
       h2 g r1 r |
@@ -155,7 +155,7 @@ staffCanto = \new Staff  {
       g4\melismaEnd c, c4. h8 |
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       c\breve c2. h4 |
       a2 fis r1 d'2. c4 |
       \time 4/4
@@ -175,11 +175,11 @@ staffBasso = \new Staff  {
   \key c \major
   \clef bass
   \relative c {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g1 d' g, |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g g'2 fis1 fis2 |
     g1 g2 c, d1 |
     g, g'2 fis1 fis2 |
@@ -189,14 +189,14 @@ staffBasso = \new Staff  {
     g1. f2 e d |
     \set Score.measureLength = #(ly:make-moment 6 1)
     h c d e d1 g, g'2 fis1 fis2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g1 g2 d1 c2 |
     h a g d'1 d2 |
     g,1 g'2 fis1 fis2 |
     g1 g2 d'1 c2 |
     \set Score.measureLength = #(ly:make-moment 12 1)
     h c d g, a h fis g a g fis e d1 c2 h c d g, a h a g fis |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g1 g2 d'1 d2 |
     g1 f2 e1 d2 |
     c1 h2 c d1 |
@@ -205,7 +205,7 @@ staffBasso = \new Staff  {
     fis1 fis2 g g g |
     \set Score.measureLength = #(ly:make-moment 6 1)
     g g g g g g g g g g g g |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g g g g g g |
     g,1 g2 g1 g2 |
     g1 g2 g1 g2 |
@@ -216,12 +216,12 @@ staffBasso = \new Staff  {
     d1 d2 e1 e2 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     e1 e2 e1 e2 a1 a2 a1 a2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     a1 f2 d e1 |
     a, a2 d1 d2 |
     \set Score.measureLength = #(ly:make-moment 9 1)
     g1 f2 e1 d2 c1 h2 c d1 g1. f2 e  d |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c h a g d'1 |
     g, g'2 fis1 fis2 |
     g1 g,2 d'1 d2 |
@@ -237,7 +237,7 @@ staffBasso = \new Staff  {
     g h, c d1 d2 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     g,2 g' g g d1 e2 h1 c2 d1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g,2 g' g g d1 |
     e2 h1 c2 d1 |
     g,2 g' g g d1 |
@@ -248,7 +248,7 @@ staffBasso = \new Staff  {
     e2 h1 c2 d1 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     g,2 g' g g d1 e2 h1 c2 d1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g,\breve d'1 |
     e c d |
     g,2 g' g g d1 |
@@ -258,7 +258,7 @@ staffBasso = \new Staff  {
     e2 d e c d1 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     g,2 g' g g d1 e2 h1 c2 d1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g,2 g' g g d1 |
     e2 h1 c2 d1 |
     g,\breve. |
@@ -277,7 +277,7 @@ staffBasso = \new Staff  {
     e1 |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     a,\breve a1 |
     d r d |
     g,\breve r1 |
@@ -294,7 +294,7 @@ staffBasso = \new Staff  {
     c g' |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     c,\breve a1 |
     d\breve h1 |
     \time 4/4
@@ -309,35 +309,35 @@ staffBasso = \new Staff  {
 
 BC = \new FiguredBass {
   \figuremode {
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s1 <_+> s |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*5 |
     s1. s2 <_+>1 |
     s\breve. |
     \set Score.measureLength = #(ly:make-moment 6 1)
     s\breve.*2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*4
     \set Score.measureLength = #(ly:make-moment 12 1)
     s\breve.*4 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*6 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     s\breve.*2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*7 |
     s1. <_+>1 s2 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     <_+>1 <_+>2 s1 <_+>2 s\breve. |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s1. s2 <_+>1 |
     s\breve. |
     \set Score.measureLength = #(ly:make-moment 9 1)
     s\breve. s1. s2 <_+>1 s\breve. |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve <_+>1 |
     s\breve. |
     s1. <_+>1 s2 |
@@ -347,7 +347,7 @@ BC = \new FiguredBass {
     s1. <_+>1 s2 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     s\breve <_+>1 s\breve <_+>1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve <_+>1 |
     s\breve. |
     s\breve <_+>1 |
@@ -358,7 +358,7 @@ BC = \new FiguredBass {
     s\breve <_+>1 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     s\breve <_+>1 s\breve <_+>1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve <_+>1 |
     s\breve. |
     s\breve <_+>1 |
@@ -368,7 +368,7 @@ BC = \new FiguredBass {
     s\breve <_+>1 |
     \set Score.measureLength = #(ly:make-moment 6 1)
     s\breve <_+>1 s\breve <_+>1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*3 |
     \time 4/4
     \tempo 4=160
@@ -384,7 +384,7 @@ BC = \new FiguredBass {
     <_+>1 |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     <_+>\breve <_+>1 |
     <_+>1 s1 <_+>1 |
     s\breve.*3 |
@@ -399,7 +399,7 @@ BC = \new FiguredBass {
     s1 |
     \time 3/2
     \tempo 4=360
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     s\breve.*2 |
     \time 4/4
     \tempo 4=120

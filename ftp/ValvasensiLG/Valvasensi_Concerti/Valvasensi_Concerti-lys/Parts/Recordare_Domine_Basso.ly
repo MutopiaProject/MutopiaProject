@@ -16,7 +16,7 @@
     c2 c g8 a b c d4 es |
     \set Score.measureLength = #(ly:make-moment 4 4)
     f1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f,1 b4 f2 g4 a1 |
     \set Score.measureLength = #(ly:make-moment 4 4)
     d2 b4 c |
@@ -28,12 +28,12 @@
     d1 g, g'4 f es d es2 d |
     \set Score.measureLength = #(ly:make-moment 4 2)
     g,4 a b4. c8 d4 e fis2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     g fis g1 d2. e4 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     fis2 g d h |
     c4 a2 a4 d2. c4 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     d1 g, es'4 b c2 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     g4 d' g, d' h1 |
@@ -42,7 +42,7 @@
     g1 c,4 b a f |
     c' d e f c1 |
     f,2 f' d4 g c, f |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     b, b'8 a g4 f es1 d |
     d4 a b fis g1 d' |
     \set Score.measureLength = #(ly:make-moment 4 2)

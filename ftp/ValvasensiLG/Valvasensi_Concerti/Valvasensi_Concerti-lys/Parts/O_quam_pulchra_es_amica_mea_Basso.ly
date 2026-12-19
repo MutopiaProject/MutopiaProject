@@ -12,7 +12,7 @@
     b, b4. a8 g4 f |
     c' a2 g4 c2 d |
     g,4 a2 b8 a c1 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #(ly:make-moment 6 2)
     f,2 f' e f d1 |
     \set Score.measureLength = #(ly:make-moment 4 2)
     c2 f f,1 |

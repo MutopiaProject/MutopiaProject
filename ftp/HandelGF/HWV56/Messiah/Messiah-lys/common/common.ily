@@ -1,9 +1,7 @@
 \version "2.13.7"
 #(use-modules (srfi srfi-39))
 #(define-public *staff-size*
-   (make-parameter (let ((module (ly:output-def-scope
-                                  (ly:parser-lookup (eval 'parser (current-module))
-                                                    '$defaultpaper))))
+   (make-parameter (let ((module (ly:output-def-scope $defaultpaper)))
                      (/ (module-ref module 'staff-height)
                         (eval 'pt module)))))
 

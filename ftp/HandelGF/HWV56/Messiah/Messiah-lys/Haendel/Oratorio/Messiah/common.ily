@@ -11,14 +11,20 @@
 }
 \paper {
   tocTitle = "CONTENTS"
-  #(define page-breaking (cond ((eqv? #f (ly:get-option 'part)) ly:optimal-breaking)
-                               ((memq (ly:get-option 'part) '(vocal vocal-keyboard)) ly:optimal-breaking)
-                               (else ly:page-turn-breaking)))
+  #(define page-breaking
+     (let* ((part (ly:get-option 'part))
+            (part (if (string? part) (string->symbol part) part)))
+       (cond ((eqv? #f part) ly:optimal-breaking)
+             ((memq part '(vocal vocal-keyboard)) ly:optimal-breaking)
+             (else ly:page-turn-breaking))))
 }
 
-#(set-global-staff-size (cond ((eqv? #f (ly:get-option 'part)) 14)
-                              ((memq (ly:get-option 'part) '(vocal vocal-keyboard keyboard)) 16)
-                              (else 18)))
+#(set-global-staff-size
+  (let* ((part (ly:get-option 'part))
+         (part (if (string? part) (string->symbol part) part)))
+    (cond ((eqv? #f part) 14)
+          ((memq part '(vocal vocal-keyboard keyboard)) 16)
+          (else 18))))
 #(ly:set-option 'non-incipit #t)
 #(ly:set-option 'use-rehearsal-numbers #t)
 

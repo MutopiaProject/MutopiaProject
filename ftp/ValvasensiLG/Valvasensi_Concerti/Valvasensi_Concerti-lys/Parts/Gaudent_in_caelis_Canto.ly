@@ -11,13 +11,13 @@
       \dynamicUp
       \autoBeamOff
       \once \override Staff.TimeSignature #'style = #'single-digit
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d4\melisma c\melismaEnd b2 a g g r |
       d'4\melisma c\melismaEnd b2 a g g r |
       g4\melisma f\melismaEnd g2 a b4\melisma c d b c2\melismaEnd |
       \set Score.measureLength = #(ly:make-moment 9 2)
       d2 es d c1 c2 b1 b2 |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1. f'4\melisma e\melismaEnd d2 cis |
       d2 d r d4\melisma c\melismaEnd b2 a |
       g g r r1. |
@@ -44,17 +44,17 @@
       c2 a4 a8 b c4 b8 b a2 |
       \set Score.measureLength = #(ly:make-moment 4 4)
       a8 d d c b4 a8 a |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       g2 g r\breve |
       r2 d'2. h4 c1 h2 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       a1 g |
       r8 c b a g4 g g2 g |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       r1 c4. c8 es2. c4 c2 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       d1 r |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       a4. a8 c2. a4 a2 g1 |
       \set Score.measureLength = #(ly:make-moment 4 2)
       r8 c b a g4 g g8 g c g a4 g8 f |
@@ -72,7 +72,7 @@
       \once \override Staff.TimeSignature #'style = #'single-digit
       \time 3/2
       \tempo 4=360
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #(ly:make-moment 6 2)
       d'4\melisma c\melismaEnd b2 a g g r |
       d'4\melisma c\melismaEnd b2 a g g r |
       g4\melisma f\melismaEnd g2 a b4\melisma c d b c2\melismaEnd |

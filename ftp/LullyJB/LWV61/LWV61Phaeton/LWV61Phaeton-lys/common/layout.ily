@@ -8,7 +8,7 @@
 %%% Paper size options:
 %%% letter: Letter book option
 %%% hardcover: Hardcover 210x273 book option
-%%% otherwise: A4
+%%% otherwise: the paper-size option, A4 by default
 
 #(set! paper-alist
        (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
@@ -16,7 +16,8 @@
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
-       (else (*paper-size* 'a4)))
+       (else (*paper-size* (let ((size (ly:get-option 'paper-size)))
+                             (if (symbol? size) size (string->symbol size))))))
 
 #(set-default-paper-size (symbol->string (*paper-size*)))
 
@@ -24,11 +25,8 @@
 \paper {
   %% Page breaking
   #(define page-breaking ly:minimal-breaking)
-  page-limit-inter-system-space = ##t
-  page-limit-inter-system-space-factor = 1.4
 
   %% Margins, line width
-  page-top-space = #(* 5 mm)
   left-margin = 12\mm
   right-margin = 12\mm
   #(define line-width (- paper-width (* 24 mm)))
@@ -64,7 +62,6 @@
     \name Score
     \override BarNumber #'padding = #2
     \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
-    \override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
     \accepts "StaffGroupNoBar"
     skipBars = ##t
   }
@@ -98,8 +95,6 @@
   }
   RemoveEmptyStaffContext = \context {
     \Staff
-    \remove "Axis_group_engraver"
-    \consists "Hara_kiri_engraver"
     \override Beam #'auto-knee-gap = #'()
     \override VerticalAxisGroup #'remove-empty = ##t
     \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)

@@ -98,7 +98,6 @@
   \includeScore "LaSensible"
 }
 \bookpart {
-  \paper { page-count = 1 }
   \piece "La Marche des Scythes"
   \includeScore "LaMarcheDesScythes"
 }

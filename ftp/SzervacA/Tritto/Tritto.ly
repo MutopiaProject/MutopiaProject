@@ -84,14 +84,14 @@
   mutopiafooter = "Mutopia-2007/09/20-1036"
 }
 
-q=\relative{
+qq=\relative c' {
   \partial 4*1 a' | cis2 r4 gis8 b cis d~ |
   d cis e2 d2^^ | r8 d c bes c d \times 2/3 {es4 d8 g,4.~}| g8 a bes2.~ bes8 a |
   b cis dis4. ais8 b a bes c | d4. cis8 b a as bes4 c8 |
   cis4. b8 ais fis g ges as bes | c4 r4. b8
 }
 
-qw=\relative{
+qw=\relative c' {
   \times 4/6 {gis'4 cis8 [c d e]} |
   \times 4/6 {f4 es8 as, c d} e r dis16 cis8. r4 | d8 c4 g4. as8 bes4 b8 |
   cis4 r gis8 ais r4. b8 | c8 bes4 ges as a b8 | cis c4 as bes b cis8 |
@@ -107,7 +107,7 @@ qw=\relative{
   es des4. as8 bes c d\mark "Fine" \bar "||"
 }
 
-qe=\relative{
+qe=\relative c' {
   a'4. b8 | c4 bes8 g4 b4. \times 2/3 {bes8 as ges} | f1~ f8 g |
   a b cis4 c8 as4 bes8 ces des | es4 d2 a4. b8 | cis4 c2 as4 bes8 b |
   cis8 d4 e8 f4. es8 bes4 \break | b g bes4. a8 fis4 | gis8 ais b4 g4. c8 bes as |
@@ -120,14 +120,14 @@ qe=\relative{
   as8 g r b~ b\mark "D.C. al Fine" r4. \bar "||"
 }
 
-w=\relative{
+w=\relative c' {
   a4 cis << b2~ fis >> b4 d8 e << {c4~ c}{g4~ g}>> r8 d'
   <<{es4. d8} bes4.>><<c4 as>> r2 <<c4. d4.>> d8 c g <<g4. a4.>> r8
   r4 cis8 dis <<{e4~ e}{gis,4 gis}>> d'8 e8 fis e4 e8 <<{d4~ d8}{g,4~ g8}>> g4 g8
   b cis <<{d2~ d4}{fis,2 fis4}>> c'8 d <<e2 a,2>> d8
 }
 
-we=\relative{
+we=\relative c' {
   c~ c b4 bes8
   <<a2. b2.>> r4. <<{a8~ a}{b8~ b}>> r1 <<{a8~ a}{b8~ b}>> r1 <<{a8~ a}{d8~ d}>>
   r1 <<{a8~ a}{d8~ d}>> r1 <<{a8~ a}{es'8~ es}>> r8 r2 r4. <<{b8~ b}{d8~ d}>> r1
@@ -144,7 +144,7 @@ we=\relative{
   r4 r2 r4
 }
 
-wr=\relative{
+wr=\relative c' {
   r8 <<{d2~ d~ d4~ d}{es2~ es~ es4~ es}>> c8 d
   <<{d2.~ d2~ d}{es2.~ es2~ es}>> es8 f <<{f2~ f~ f4~ f}{g2~ g~ g4~ g}>> r4
   <<{f2.~ f2 f2.~ f2~ f8}{g2.~ g2 g2.~ g2~ g8}>> r2 a8 <<
@@ -192,8 +192,8 @@ qd=\drummode {
   \times 2/3 {hh8 hh4} s4*18
 }
 vI=\context Voice=vI{
-  \tempo 4=180 \time 5/4 \q \qw \transpose a b \q \qe
-  \relative{b'4 | cis1 \bar "|."}
+  \tempo 4=180 \time 5/4 \qq \qw \transpose a b \qq \qe
+  \relative c' {b'4 | cis1 \bar "|."}
 }
 vII=\context Voice=vII{
   \clef alto s1*1/4 s1*1/4 \w \we \transpose a b \w \wr
@@ -226,7 +226,7 @@ vIV={
   }
 }
 
-q=\relative{
+qq=\relative c' {
   \partial 4 a'4 | cis2.~ | cis2 d4 | e dis2 | r4. b | d2.~ |
   d2 c4 | es des2 | r ces4 | ges2. | r2 as4 | bes2.~ | bes4 g2~ | g b4 |
   a2.~ | a~ | r2 fis4 | cis'2.~ | cis2 c4 | as2. | r2 bes4 | b2.~ | b4 gis2~
@@ -245,7 +245,7 @@ q=\relative{
   r \bar "||"
 }
 
-qw=\relative{
+qw=\relative c' {
   <<{b2 b2.~ b~ b g~ g~ g}{d'2 e2. cis c~ c~ c~ c}>>
   <<{as2.~ as~ as~ as~ as}{des2.~ des~ des~ des~ des}>>
   <<
@@ -262,14 +262,14 @@ qw=\relative{
   r2 r8. <<{eis16 dis}{}>> r8. r4 r8. <<{cis16 b}{}>> r8. r2 r <<a4>>
 }
 
-qe=\relative{
+qe=\relative c' {
   a,2.~ a~ a~ a~ a~ bes~ bes~ bes~ bes c~ c~ c~ c~ c~ c d~ d~ d
   des c~ c b~ b~ b c~ c bes~ bes~ bes g a~ a~ a r bes c~ c a~ a bes c~ c
   d2 d,4 des2.~ des8 des' es2 e2.~ e~ e~ e~ e~ e~ e~ e~ e es~ es~ es~ es
   e f4 g2 a2. bes2 c4 des4. r
 }
 
-vI=\context Voice=vI{\time 3/4 \tempo 4=80 \q }
+vI=\context Voice=vI{\time 3/4 \tempo 4=80 \qq }
 vII=\context Voice=vII{\clef alto s4 | s4 \qw s4*5 }
 vIII=\context Voice=vIII{\clef bass s4 | \qe s4*17 }
 \score{
@@ -281,7 +281,7 @@ vIII=\context Voice=vIII{\clef bass s4 | \qe s4*17 }
   \header { piece = " II "}
 }
 
-q=\relative{
+qq=\relative c' {
   \partial 4 a'4 | cis r b | g r bes8 c | d4. r |
   cis8^^ b r4 c8 bes | ces^^ des es2 | d8 c4. b8 cis | ais4. bis8 gis b |
   a c4 des4. | bes2 d4 | b r8 dis cis4 | r d c | as ces8 des4. | bes4 r4. d8 |
@@ -310,7 +310,7 @@ q=\relative{
   r2 \bar "||"
 }
 
-w=\relative{
+w=\relative c' {
   a4 cis r d g, r b8 cis d4 r2 es8 d r4 c8 b bes c d4 r2 cis4
   c2 r4 bes2 r4 g4. r8 r4 a2~ a4 \times 2/3 {a bes2~} bes4 r4. c8 es d8~
   d2~ d8 r b2~ b8 r b2~ b8 r b2~ b8 r c as4. \times 2/3 {r8 es' [des~]}
@@ -322,14 +322,14 @@ w=\relative{
   c8 r  b2~ b8 r b2~ b8 r b2~ b8 r s1*2
 }
 
-we=\relative{
+we=\relative c' {
   b4 r2 | r2. | d4 c r4 | r2. | cis4 r2 | r4 a r4 | bes r2 | r c4 |
   d r2 | r2. | cis4 r2 | r dis4~ | dis r2 | d4 r2 | r4 c r | r2 c4 | b r2 |
   cis4 r2 | r b4 | cis r2 | r2. | d4 r2 | r2. | d4 r2 | r e4 | d r2 | r d4 |
   c r2 | r cis4 | gis r2 | r ais4 | b r2 | r2 c4 | des r2 | r2 c4 | b s8*31
 }
 
-wr=\relative{
+wr=\relative c' {
   bes8 d4 e8 d a4~ a8 b c as4.~ as8 bes c d r4 r8 cis8 a2 b4~ b8
   r4. r4 r2 c4 bes8 as4. g8 f es2~ es8 e8~ e r2 e8 a4. gis8 fis4 f2~ f4~ f8 r4.
   g4 f2~ f4~ f8 r4. r4 g2~ g8 a g2~ g4~ g8 r4. g8 b c d4.~ d8 d c2~ c8 s2*7
@@ -338,12 +338,12 @@ wr=\relative{
   a2~ a8 s2.
 }
 
-ws=\relative{
+ws=\relative c' {
   bes8 | b2.~ b4 c16 bes8. f'8 ges | as2.~ | as4~ as16 r4.. |
   <<g8 c,8>> s8*17 <<es8 g,8>> bes2 s8*11
 }
 
-wx=\relative{
+wx=\relative c' {
   fis,,8 d'2 | des4 ges16 as r8 bes c | \grace d16 (des2.~) |
   des4~ des16 cis8. b8 a | gis fis2~ fis8 | f2.~\fermata | s1*2
 }
@@ -371,7 +371,7 @@ qa=\drummode{
   hh8. hh16 \times 2/3 { r4 hh4 hh8 hh } | hh8 hh16 hh hh4 s4*18
 }
 
-vI=\context Voice=vI{\tempo 4=180 \time 3/4 \q }
+vI=\context Voice=vI{\tempo 4=180 \time 3/4 \qq }
 vII=\context Voice=vII{\clef alto s1*1/4 s1*1/4 \w \we \wr \ws}
 vIII=\context Voice=vIII{
   \clef bass s1*1/4 s1*3/4 \transpose a d \w s4

@@ -8,7 +8,7 @@
 %%% Paper size options:
 %%% letter: Letter book option
 %%% hardcover: Hardcover 210x273 book option
-%%% otherwise: A4
+%%% otherwise: the paper-size option, A4 by default
 
 #(set! paper-alist
        (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
@@ -16,14 +16,14 @@
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
-       (else (*paper-size* 'a4)))
+       (else (*paper-size* (let ((size (ly:get-option 'paper-size)))
+                             (if (symbol? size) size (string->symbol size))))))
 
 #(set-default-paper-size (symbol->string (*paper-size*)))
 
 
 \paper {
   %% Margins, line width
-  page-top-space = #(* 5 mm)
   left-margin = 12\mm
   right-margin = 12\mm
   #(define line-width (- paper-width (* 24 mm)))
@@ -94,8 +94,6 @@
   }
   RemoveEmptyStaffContext = \context {
     \Staff
-    \remove "Axis_group_engraver"
-    \consists "Hara_kiri_engraver"
     \override Beam #'auto-knee-gap = #'()
     \override VerticalAxisGroup #'remove-empty = ##t
     \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)

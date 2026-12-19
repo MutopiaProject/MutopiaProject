@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -78,7 +77,7 @@ violinIFourthMov =  \relative e'' {
 
   \repeat volta 2 {
     | r4 d2(\fp  cis8) r
-    | r4 d'2(  cis8) r
+    | r4 d'2(\fp  cis8) r
     | r4 d,,2(\fp  cis8) r
     | \times 2/3 {  b8[ e fis]  g[ gis a]  ais[ b c]  cis[ d dis] }
     | e4..(  cis16) a'4 r8. a16

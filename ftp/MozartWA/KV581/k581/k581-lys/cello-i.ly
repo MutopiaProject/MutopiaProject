@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -95,8 +94,8 @@ celloFirstMov =  \relative a, {
 
 %%% 70
     |  e[ e e e]  e[ e e e]
-    | e4 e, gis'2( \<
-    | a  b\!
+    | e4 e, << gis'2( { s4 s4 \< } >>
+    | << a2 { s4 s4\! } >>  b2
     | cis  dis)
     | e4(  cis) b2
     | R1
@@ -130,7 +129,7 @@ celloFirstMov =  \relative a, {
     | e!1\fp ~
     | e
     | d\fp
-    |  b''16[(\fp d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]  b[( d b  fis)]
+    |  b''16[(\sfp d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]  b[( d b  fis)]
     | d1\fp ~
     | d
     | cis\fp
@@ -143,7 +142,7 @@ celloFirstMov =  \relative a, {
     | e-.\fp e'-. c-. a-.
     | e-.\fp e'-. b-. gis-.
     | e-.\fp e'-. c-. a-.
-    | e-.\parentSF e'-.\f r e-.
+    | e-.-\parenthesize \sf e'-.\p r e-.
     | e-. e'-. r e-.
     | e-. e-. r2
 
@@ -230,9 +229,9 @@ celloFirstMov =  \relative a, {
     |  e[( d cis b]  a[ g fis  e)]
     | d2\fp d ~
     | d4 r r2
-    | dis1 ~
+    | dis1\fp ~
     | dis
-    | e4\parentF r r2
+    | e4-\parenthesize \f r r2
 
 %%% 190
     | R1*2

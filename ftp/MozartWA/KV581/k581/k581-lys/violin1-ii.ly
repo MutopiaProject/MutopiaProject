@@ -2,7 +2,6 @@
 
 \version "2.10.10"
 
-#(ly:set-option 'old-relative)
 
 violinISecondMov =  \relative fis' {
   \key d \major
@@ -11,7 +10,7 @@ violinISecondMov =  \relative fis' {
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
-  \LowerText  fis8[(_\markup { \dynamic p \italic { con sordino } }
+  fis8[(\p_\markup { \italic { con sordino } }
   d fis d fis  d)]
   | g[( d g d g  d)]
   | g[( e  g) g( fis  e)]
@@ -83,8 +82,8 @@ violinISecondMov =  \relative fis' {
   | a4 r r
   | b'2.(
   | a
-  | g
-  | g,2) r4
+  | g\<
+  | g,2)\f r4
 
 %%% 50
   | R2.

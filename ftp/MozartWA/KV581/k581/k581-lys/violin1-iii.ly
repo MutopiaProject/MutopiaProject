@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
 \version "2.10.10"
@@ -11,7 +10,7 @@ violinIThirdMov =  \relative cis'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
   \repeat volta 2 {
-    cis4-\markup { \dynamic f \italic { senza sordino } }
+    cis4\f-\markup { \italic { senza sordino } }
     | cis2(  b4)
     | a4-. r gis-.\p
     | a-. a(-.  a)-.
@@ -219,11 +218,11 @@ violinIThirdMov =  \relative cis'' {
     |  b[ d fis d cis  ais)]
     |  b[( d]  fis4) r
     | R2.
-    |  fis8[(\rf d]  cis4) r
+    |  fis8[(\rfz d]  cis4) r
     | R2.
 
 %%% 120
-    |  g'8[(\rf e]  d4) r
+    |  g'8[(\rfz e]  d4) r
     | R2.
     | a2.\p ~
     | a2(  gis4)
