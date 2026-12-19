@@ -11,7 +11,7 @@ violinISecondMov =  \relative fis' {
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
-  \LowerText  fis8[(_\markup { \dynamic p \italic { con sordino } }
+  fis8[(_\markup { \dynamic p \italic { con sordino } }
   d fis d fis  d)]
   | g[( d g d g  d)]
   | g[( e  g) g( fis  e)]
