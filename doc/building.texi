@@ -237,8 +237,10 @@ composer, instrument, style, and typesetter, and lists the other
 categories by their number of pieces.  The address of the page holds the
 search, as in @samp{search/?q=bach&type=composer}.  The results follow
 the words as they are typed, so the search page has no button, and the
-address follows the results.  The form of the home page has a button,
-which opens the search page.
+address follows the results.  As the words are typed, the browser
+suggests the names of the composers, instruments, styles, and
+collections that have pages, from a @code{datalist} in the page.  The
+form of the home page has a button, which opens the search page.
 
 Each page but this manual holds speculation rules, with which a browser
 that supports them, such as Chrome, fetches a page of the site when the
