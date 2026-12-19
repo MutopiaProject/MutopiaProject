@@ -84,7 +84,6 @@ cresDDDD = { \set crescendoText = \markup { \italic "    cresc." } \set crescend
 ppAdLib = \markup { \fontsize #-2 \line { \bold \italic ( \dynamic pp ) } }
 
 % CACHER LE NOMBRE OU LE CROCHET D'UN NOLET
-nombreNoletH  = \once \override TupletNumber #'extra-offset = #'(0 . 1.5)
 noletSansNombre  = \override TupletNumber #'transparent = ##t
 noletSansCrochet = \override TupletBracket #'transparent = ##t
 
