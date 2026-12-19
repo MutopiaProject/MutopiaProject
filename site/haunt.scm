@@ -441,6 +441,11 @@
     (sort (hash-map->list cons table)
           (lambda (a b) (string-ci<? (car a) (car b))))))
 
+;; Pieces of each composer, instrument, and style
+(define composer-groups (group-by (lambda (p) (list (ref p 'composer)))))
+(define instrument-groups (group-by (lambda (p) (ref p 'instruments '()))))
+(define style-groups (group-by (lambda (p) (ref p 'styles '()))))
+
 ;; Builder of an index of the groups and of one page per group.  The search
 ;; finds a group by its heading and INTRO, in the category DIR, and shows
 ;; and sorts the groups by the number of their pieces.  DESCRIBE gives the
@@ -514,6 +519,22 @@
     (take (sort dated (lambda (a b) (> (ref a 'id) (ref b 'id))))
           (min n (length dated)))))
 
+;; Suggestions of the search box, which the browser offers as the words
+;; are typed: the names of the composers, instruments, styles, and
+;; collections that have pages
+(define (search-suggestions)
+  `(datalist
+    (@ (id "search-suggestions"))
+    ,@(map (lambda (name) `(option (@ (value ,name))))
+           (sort (delete-duplicates
+                  (append-map (lambda (groups name-of)
+                                (map (compose name-of car) groups))
+                              (list composer-groups instrument-groups
+                                    style-groups collection-groups)
+                              (list composer-name instrument-name
+                                    style-name collection-title)))
+                 string-ci<?))))
+
 (define (home-pages site posts)
   (list
    (page "index.html" "Free sheet music"
@@ -545,7 +566,9 @@
             (form (@ (id "search-form") (action ,(url "search/"))
                      (data-pagefind ,(url "pagefind/pagefind.js")))
                   (p (label (@ (for "q")) "Search for") " "
-                     (input (@ (id "q") (name "q") (type "search"))))
+                     (input (@ (id "q") (name "q") (type "search")
+                               (list "search-suggestions")))
+                     ,(search-suggestions))
                   (input (@ (type "hidden") (name "type") (value "piece")))
                   (p (@ (id "search-categories") (hidden ""))
                      "Search in: "
@@ -662,14 +685,11 @@
       (list piece-pages
             home-pages
             feed
-            (index-pages "composer" "Composers"
-                         (group-by (lambda (p) (list (ref p 'composer))))
+            (index-pages "composer" "Composers" composer-groups
                          composer-name composer-url)
-            (index-pages "instrument" "Instruments"
-                         (group-by (lambda (p) (ref p 'instruments '())))
+            (index-pages "instrument" "Instruments" instrument-groups
                          instrument-name instrument-url)
-            (index-pages "style" "Styles"
-                         (group-by (lambda (p) (ref p 'styles '())))
+            (index-pages "style" "Styles" style-groups
                          style-name style-url)
             (index-pages "collection" "Collections" collection-groups
                          collection-title collection-url
