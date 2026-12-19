@@ -151,7 +151,7 @@ markingsIIIbis =  {
   \bar ":|:"
   \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
   \once \override Score.RehearsalMark #'self-alignment-X = #right
-  \mark \markup { \large \bold "M.D.C." }
+  \mark \markup { \large \bold "M.D.C." \italic "senza replica" }
 
   s4
   \skip2.*50
@@ -160,7 +160,7 @@ markingsIIIbis =  {
   \bar ":|"
   \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
   \once \override Score.RehearsalMark #'self-alignment-X = #right
-  \mark \markup { \large \bold "M.D.C." }
+  \mark \markup { \large \bold "M.D.C." \italic "senza replica" }
 }
 
 markingsIV =  {
