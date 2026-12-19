@@ -8,7 +8,6 @@ fener = \markup { \dynamic "f" \italic "energico" }
 
 forceShiftBack = \override NoteColumn.force-hshift = #-9.5
 forceShiftOn = \override NoteColumn.force-hshift = #1.2
-tieAdjust = \once \override Tie.Y-offset = #0.5
 ignoreClash = \override NoteColumn.ignore-collision = ##t
 omitDynamics = \once \omit Staff.DynamicText
 noDash = \override DynamicTextSpanner #'dash-period = #-1.0
@@ -300,8 +299,8 @@ allegroLower = \relative c {
   >>
   | <af af'>1
   | <g g'>1
-  | \acciaccatura { \tieAdjust <ef, ef' ~>8 } <ef ef' g bf ef g>1
-  | \acciaccatura { \tieAdjust <ef ef' ~>8 } <ef ef' f bf d f>1
+  | \acciaccatura { <ef, ef' ~>8 } <ef ef' g bf ef g>1
+  | \acciaccatura { <ef ef' ~>8 } <ef ef' f bf d f>1
 
   \barNumberCheck #24
   |
@@ -322,7 +321,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
+      \voiceThree \acciaccatura { \slurDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ | \shiftOn q1
     }
   >>
@@ -337,7 +336,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
+      \voiceThree \acciaccatura { \slurDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ | \shiftOn q1
     }
   >>
