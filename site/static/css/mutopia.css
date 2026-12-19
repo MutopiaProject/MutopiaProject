@@ -75,6 +75,36 @@ body > header nav {
   float: right;
 }
 
+/* Menu of the languages of a page beside the theme button, whose list
+   opens below it over the page */
+.languages {
+  float: right;
+  position: relative;
+  margin-right: 1em;
+}
+
+.languages summary {
+  cursor: pointer;
+}
+
+.languages ul {
+  position: absolute;
+  right: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0.25em 0;
+  list-style: none;
+  background: Canvas;
+  border: 1px solid #8888;
+}
+
+body > header .languages a {
+  display: block;
+  margin: 0;
+  padding: 0.25em 1em;
+  white-space: nowrap;
+}
+
 .meta {
   opacity: 0.7;
 }

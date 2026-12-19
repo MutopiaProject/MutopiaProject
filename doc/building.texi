@@ -226,10 +226,11 @@ collections in @file{catalog/}, the files of the collections in
 for search with @uref{https://pagefind.app/, Pagefind}.
 
 The page of a collection shows its description.  The files of
-@file{collections/@var{key}} but @file{book.ly} go beside the page,
-where the relative links of the description lead.  The PDFs of the book
-of the collection go there too, and the page links them between the
-description and the pieces (@pxref{Books}).
+@file{collections/@var{key}} but @file{book.ly} go beside the English
+page, where the relative links of the description lead from the page in
+every language.  The PDFs of the book of the collection go there too,
+and the page links them between the description and the pieces
+(@pxref{Books}).
 
 @samp{make serve} serves @file{dist/} with miniserve on
 @url{http://localhost:8000}, or on another port with @samp{make serve
@@ -248,7 +249,9 @@ categories by their number of pieces.  The address of the page holds the
 search, as in @samp{search/?q=bach&type=composer}.  The results follow
 the words as they are typed, so the search page has no button, and the
 address follows the results.  The form of the home page has a button,
-which opens the search page.
+which opens the search page.  Pagefind indexes the pages of each
+language apart, and the search page of a language finds the pages in
+that language.
 
 Each page but this manual holds speculation rules, with which a browser
 that supports them, such as Chrome, fetches a page of the site when the
@@ -269,10 +272,24 @@ them with the two scripts of Pagefind that the search page loads, which
 are under the Expat license, as JavaScript Web Labels, so that LibreJS
 runs every script of the website.
 
-The website includes this manual as one HTML page at @file{manual/}.
-After @file{doc/Makefile} builds and checks the manual (@pxref{Manual}),
-@command{makeinfo} builds the page with the stylesheet, the theme
-button, the menu, and the footer of the other pages in its
+The website has each page in every language that @file{site/haunt.scm}
+lists: in English at the top of the site, and in another language under
+its directory, such as @file{zh-cn/}.  Beside the theme button, the
+header of every page has a menu of the languages, which links to the
+page in each.  The text of the pages goes through @code{translate},
+which takes the translation from @file{site/translations/@var{lang}.scm}
+and leaves the text in English where it has none, and
+@code{translate-nodes} puts links into a translated sentence.  The data
+of the catalog, such as the titles of the pieces and the names of the
+composers, stays as it is, and so do the messages of
+@file{site/static/js/search.js}.
+
+The website includes this manual as one HTML page at @file{manual/} in
+each language.  After @file{doc/Makefile} builds and checks the manual
+and its translations (@pxref{Manual}), @file{site/haunt.scm} runs
+@command{makeinfo} on the translation of each language, or on the
+English manual for a language without one, with the stylesheet, the
+theme button, the menus, and the footer of the other pages in its
 @code{EXTRA_HEAD}, @code{AFTER_BODY_OPEN}, and @code{PRE_BODY_CLOSE}
 variables.
 
