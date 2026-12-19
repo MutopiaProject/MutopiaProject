@@ -436,7 +436,7 @@ lower = \relative c {
   \bar "||"
   \key aes \major
   \time 6/8
-  << {\set fingeringOrientations = #'(up) \acciaccatura {<g'-2 bes-4>8} \stemUp \once\override Fingering #'extra-offset = #'(0 . -3) <f-1 aes-3>4^\markup{\italic "extremamente " \dynamic pp} r8 \acciaccatura {<aes-2 c-4>8} <g-1 bes-3>4 r8} \\ {f,8-4 c'-1 c f, c' c} >> |
+  << {\set fingeringOrientations = #'(up) \acciaccatura {<g'-2 bes-4>8} \stemUp <f-1 aes-3>4^\markup{\italic "extremamente " \dynamic pp} r8 \acciaccatura {<aes-2 c-4>8} <g-1 bes-3>4 r8} \\ {f,8-4 c'-1 c f, c' c} >> |
   << {<aes'-2 c-4>16-. <bes des>-. <aes c>-. <bes des>-. <aes c>-. <bes des>-. <aes c>4 r8} \\ {f,8 c' c f, c' c} >> |
   << {\acciaccatura {<f-2 aes-4>8} <e-1 g-3>4 r8 \acciaccatura {<g bes>8} <f aes>4 r8 } \\ {c,8-5 c'-1 c c, c' c} >> |
   << {<g'-1 bes-3>16-. <aes c>-. <g bes>-. <aes c>-. <g bes>-. <aes c>-. <g bes>4 r8} \\ {c,,8 c' c c, c' c} >> | % 2.1 - 24
