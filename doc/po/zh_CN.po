@@ -1,0 +1,3825 @@
+# Simplified Chinese translation of the Mutopia Project Manual.
+# Copyright (C) 2026 Mutopia Project contributors
+# This file is distributed under the same license as the Mutopia Project Manual.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Mutopia Project Manual\n"
+"POT-Creation-Date: 2026-12-20 21:40-0800\n"
+"PO-Revision-Date: 2026-12-18 17:00-0800\n"
+"Last-Translator: none\n"
+"Language-Team: none\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. type: Plain text
+#: mutopia.texi:5
+msgid "@documentencoding UTF-8"
+msgstr ""
+
+#. type: top
+#: mutopia.texi:5 mutopia.texi:27 mutopia.texi:36
+#, no-wrap
+msgid "Mutopia Project Manual"
+msgstr "Mutopia Project 手册"
+
+#. type: copying
+#: mutopia.texi:10
+msgid ""
+"Copyright @copyright{} 2000-2019, 2024, 2026 Mutopia Project contributors."
+msgstr ""
+
+#. type: quotation
+#: mutopia.texi:18
+msgid ""
+"Permission is granted to copy, distribute and/or modify this document under "
+"the terms of the GNU Free Documentation License, Version 1.3 or any later "
+"version published by the Free Software Foundation; with no Invariant "
+"Sections, with no Front-Cover Texts, and with no Back-Cover Texts.  A copy "
+"of the license is included in the section entitled ``GNU Free Documentation "
+"License''."
+msgstr ""
+
+#. type: dircategory
+#: mutopia.texi:21
+#, no-wrap
+msgid "Music"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:24
+msgid "Mutopia: (mutopia)"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:24
+msgid "Contributing to the Mutopia Project."
+msgstr "为 Mutopia Project 做贡献。"
+
+#. type: node
+#: mutopia.texi:35
+#, no-wrap
+msgid "Top"
+msgstr ""
+
+#. type: Plain text
+#: mutopia.texi:41
+msgid ""
+"The Mutopia Project offers sheet music based on editions in the public "
+"domain.  This manual is for contributors to its archive and to the tooling "
+"in its repository."
+msgstr ""
+"Mutopia Project 提供以公有领域版本为底本制作的乐谱。本手册写给曲库的贡献者，"
+"以及仓库中各种工具的贡献者。"
+
+#. type: chapter
+#: mutopia.texi:52 contributing.texi:2 contributing.texi:3
+#, no-wrap
+msgid "Contributing"
+msgstr "参与贡献"
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Submitting music and writing commits."
+msgstr "提交乐曲与编写 commit。"
+
+#. type: chapter
+#: mutopia.texi:52 engraving.texi:2 engraving.texi:3
+#, no-wrap
+msgid "Engraving"
+msgstr "排版"
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Encoding what the music means."
+msgstr "按音乐的含义录入。"
+
+#. type: chapter
+#: mutopia.texi:52 midi.texi:2 midi.texi:3
+#, no-wrap
+msgid "MIDI"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Making the MIDI output usable."
+msgstr "让 MIDI 输出可用。"
+
+#. type: node
+#: mutopia.texi:52 development.texi:2
+#, no-wrap
+msgid "Development"
+msgstr "开发"
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "The Nix flake, formatting, and checks."
+msgstr "Nix flake、格式化和检查。"
+
+#. type: node
+#: mutopia.texi:52 building.texi:2
+#, no-wrap
+msgid "Building"
+msgstr "构建"
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Engraving the pieces and building the website."
+msgstr "排版乐曲并构建网站。"
+
+#. type: node
+#: mutopia.texi:52 layout.texi:2
+#, no-wrap
+msgid "Layout"
+msgstr "目录结构"
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "What each directory of the repository holds."
+msgstr "仓库中各个目录分别存放什么。"
+
+#. type: appendix
+#: mutopia.texi:52 mutopia.texi:61 mutopia.texi:62
+#, no-wrap
+msgid "GNU Free Documentation License"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Copying and sharing this manual."
+msgstr "复制和分享本手册。"
+
+#. type: include
+#: mutopia.texi:54
+#, no-wrap
+msgid "contributing.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:55
+#, no-wrap
+msgid "engraving.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:56
+#, no-wrap
+msgid "midi.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:57
+#, no-wrap
+msgid "development.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:58
+#, no-wrap
+msgid "building.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:59
+#, no-wrap
+msgid "layout.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:64
+#, no-wrap
+msgid "fdl.texi"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:8
+msgid ""
+"The archive consists of contributions from volunteers: new pieces, "
+"corrections, and upgrades of old pieces to a newer release of LilyPond.  You "
+"can obtain a copy of the source code with Git:"
+msgstr ""
+"曲库的内容来自志愿者的贡献：新乐曲、错误修正，以及把旧乐曲升级到较新版本的 "
+"LilyPond。你可以用 Git 克隆源代码："
+
+#. type: example
+#: contributing.texi:11
+#, no-wrap
+msgid "git clone https://github.com/MutopiaProject/MutopiaProject.git\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:21
+msgid ""
+"Email your patches to @email{contributions@@MutopiaProject.org}, as "
+"@samp{git format-patch} makes them, or, if you are familiar with GitHub, "
+"open a pull request on @uref{https://github.com/MutopiaProject/"
+"MutopiaProject, the repository}.  To report a mistake in a piece or on the "
+"website, open an @uref{https://github.com/MutopiaProject/MutopiaProject/"
+"issues, issue} or send an email, and describe the mistake with its bar "
+"number.  No knowledge of LilyPond is needed for that."
+msgstr ""
+"请用 @samp{git format-patch} 生成补丁，发送到 "
+"@email{contributions@@MutopiaProject.org}；如果你熟悉 GitHub，也可以直接向"
+"@uref{https://github.com/MutopiaProject/MutopiaProject, 仓库}提 PR。发现乐曲"
+"或网站有错误，可以提一个 @uref{https://github.com/MutopiaProject/"
+"MutopiaProject/issues, issue} 或者发邮件，描述错误并注明所在的小节号。这不需"
+"要懂 LilyPond。"
+
+#. type: Plain text
+#: contributing.texi:23
+msgid "The project may refuse a contribution that it finds unsuitable."
+msgstr "本项目可能会拒绝其认为不合适的贡献。"
+
+#. type: section
+#: contributing.texi:30 contributing.texi:32 contributing.texi:33
+#, no-wrap
+msgid "Sources"
+msgstr "底本"
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Editions that a piece may be based on."
+msgstr "可以作为底本的版本。"
+
+#. type: section
+#: contributing.texi:30 contributing.texi:103 contributing.texi:104
+#, no-wrap
+msgid "New pieces"
+msgstr "新乐曲"
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Adding a piece to the archive."
+msgstr "向曲库添加乐曲。"
+
+#. type: section
+#: contributing.texi:30 contributing.texi:154 contributing.texi:155
+#, no-wrap
+msgid "Header"
+msgstr "header 块"
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "The fields that the website reads."
+msgstr "网站读取的字段。"
+
+#. type: section
+#: contributing.texi:30 contributing.texi:270 contributing.texi:271
+#, no-wrap
+msgid "Commit messages"
+msgstr "commit message 规范"
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "The format of commit messages."
+msgstr "commit message 的格式。"
+
+#. type: section
+#: contributing.texi:30 contributing.texi:364 contributing.texi:365
+#, no-wrap
+msgid "Large language models"
+msgstr "大语言模型"
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Contributions made with their assistance."
+msgstr "在大语言模型辅助下完成的贡献。"
+
+#. type: Plain text
+#: contributing.texi:37
+msgid ""
+"A piece is based on an edition that is in the public domain in as much of "
+"the world as possible.  For the project, that means that:"
+msgstr ""
+"乐曲的底本应当在世界上尽可能多的地区属于公有领域。对本项目来说，这意味着："
+
+#. type: itemize
+#: contributing.texi:42
+msgid ""
+"the composer, the lyricist, the arranger, and the editor of the edition all "
+"died at least 70 full years ago, and"
+msgstr "作曲家、词作者、改编者和该版本的编订者都已去世满 70 年，并且"
+
+#. type: itemize
+#: contributing.texi:45
+msgid "the edition was published before 1923."
+msgstr "该版本于 1923 年之前出版。"
+
+#. type: Plain text
+#: contributing.texi:53
+msgid ""
+"For example, @file{ftp/BachJS/BWV940/bwv-940} is based on volume 36 of the "
+"Bach-Gesellschaft edition, edited by Ernst Naumann and published in 1890.  "
+"Bach died in 1750, and Naumann in 1910.  IMSLP's @uref{https://imslp.org/"
+"wiki/IMSLP:Copyright_Made_Simple, Copyright Made Simple} describes the rules "
+"of each country.  Music that you composed yourself needs no such source."
+msgstr ""
+"例如，@file{ftp/BachJS/BWV940/bwv-940} 的底本是巴赫协会版（Bach-"
+"Gesellschaft）第 36 卷，由 Ernst Naumann 编订，1890 年出版。巴赫于 1750 年去"
+"世，Naumann 于 1910 年去世。IMSLP 的 @uref{https://imslp.org/wiki/"
+"IMSLP:Copyright_Made_Simple, Copyright Made Simple} 介绍了各国的规定。你自己"
+"创作的音乐不需要底本。"
+
+#. type: Plain text
+#: contributing.texi:58
+msgid ""
+"The header of the piece names its source (@pxref{Header}).  A facsimile or a "
+"reprint is discouraged as the source, because it can carry rights of its "
+"own.  Copy nothing from an edition under copyright, such as a modern urtext "
+"edition."
+msgstr ""
+"乐曲要在 header 中写明底本（参见 @ref{header 块}）。不建议用影印本或重印本作"
+"底本，因为它们本身可能附带其他权利。不要从仍受版权保护的版本（例如现代原典"
+"版）中复制任何内容。"
+
+#. type: Plain text
+#: contributing.texi:60
+msgid "Scans of editions in the public domain are available from:"
+msgstr "可以在以下地方找到公有领域版本的扫描件："
+
+#. type: itemize
+#: contributing.texi:65
+msgid ""
+"@uref{https://imslp.org/, IMSLP}, the International Music Score Library "
+"Project."
+msgstr ""
+"@uref{https://imslp.org/, IMSLP}，即国际乐谱图书馆项目（International Music "
+"Score Library Project）。"
+
+#. type: itemize
+#: contributing.texi:71
+msgid ""
+"The @uref{https://musikochteaterbiblioteket.se/raritetssamlingen/boijes-"
+"samling/, Boije collection} of the Music and Theatre Library of Sweden, of "
+"music for guitar."
+msgstr ""
+"瑞典音乐与戏剧图书馆的 @uref{https://musikochteaterbiblioteket.se/"
+"raritetssamlingen/boijes-samling/, Boije 收藏}，收录的是吉他乐谱。"
+
+#. type: itemize
+#: contributing.texi:75
+msgid ""
+"@uref{https://www.internetculturale.it/, Internet Culturale}, of Italian "
+"libraries."
+msgstr ""
+"@uref{https://www.internetculturale.it/, Internet Culturale}，收录意大利各图"
+"书馆的馆藏。"
+
+#. type: itemize
+#: contributing.texi:80
+msgid ""
+"The libraries that IMSLP lists in @uref{https://imslp.org/wiki/"
+"IMSLP:Obtaining_High-Resolution_Images, Obtaining High-Resolution Images}."
+msgstr ""
+"IMSLP 在 @uref{https://imslp.org/wiki/IMSLP:Obtaining_High-"
+"Resolution_Images, Obtaining High-Resolution Images} 页面中列出的图书馆。"
+
+#. type: Plain text
+#: contributing.texi:83
+msgid "A piece may differ from its source:"
+msgstr "乐曲可以在以下几方面与底本不同："
+
+#. type: itemize
+#: contributing.texi:89
+msgid ""
+"It corrects a mistake of the source, which old editions often have, from "
+"another edition in the public domain, with a comment beside the correction "
+"that names that edition."
+msgstr ""
+"依据另一个公有领域版本修正底本中的错误（旧版本常有这类错误），并在改动处加注"
+"释，写明依据的是哪个版本。"
+
+#. type: itemize
+#: contributing.texi:93
+msgid ""
+"It writes in modern notation what the source means, for example with modern "
+"accidental conventions or pedal marks."
+msgstr ""
+"用现代记谱法表达底本的原意，例如按现代惯例标注变音记号，或使用现代的踏板记"
+"号。"
+
+#. type: itemize
+#: contributing.texi:96
+msgid "It modernizes the spelling of the lyrics."
+msgstr "把歌词的拼写改为现代拼法。"
+
+#. type: itemize
+#: contributing.texi:101
+msgid ""
+"It is an arrangement, or adds fingerings or tempo marks, when its header "
+"says so, for example with @code{arranger} or a title such as @samp{for "
+"guitar}."
+msgstr ""
+"乐曲是改编曲，或加了指法、速度记号，并且在 header 中注明了这一点，例如写了 "
+"@code{arranger} 字段，或用了 @samp{for guitar} 之类的标题。"
+
+#. type: Plain text
+#: contributing.texi:109
+msgid ""
+"Before you start, search the website and the open issues and pull requests "
+"to check that the piece is not already in the archive or in progress."
+msgstr ""
+"开始之前，请先在网站以及未关闭的 issue 和 PR 中搜索，确认曲库中还没有这首乐"
+"曲，也没有人正在制作。"
+
+#. type: Plain text
+#: contributing.texi:118
+msgid ""
+"To contribute through GitHub, fork the repository, commit the piece on a new "
+"branch of the fork, and open a pull request against master.  GitHub's guide "
+"@uref{https://docs.github.com/en/get-started/exploring-projects-on-github/"
+"contributing-to-a-project, Contributing to a project} describes each step, "
+"and @uref{https://git-scm.com/book/en/v2, Pro Git} describes Git itself.  "
+"Use a new branch for each pull request, because every commit pushed to the "
+"branch of an open pull request joins it."
+msgstr ""
+"要通过 GitHub 贡献，请先 fork 仓库，在 fork 中新建一个分支并提交乐曲，然后向 "
+"master 提 PR。GitHub 的指南 @uref{https://docs.github.com/en/get-started/"
+"exploring-projects-on-github/contributing-to-a-project, Contributing to a "
+"project} 介绍了每一步，@uref{https://git-scm.com/book/en/v2, Pro Git} 则介绍"
+"了 Git 本身。每个 PR 都要用一个新的分支，因为只要 PR 还没关闭，推送到它的分支"
+"上的每个 commit 都会加进这个 PR。"
+
+#. type: Plain text
+#: contributing.texi:130
+msgid ""
+"A piece is a directory under @file{ftp/}, at @file{ftp/@var{composer}/"
+"@var{opus}/@var{piece}} or @file{ftp/@var{composer}/@var{piece}}.  A work of "
+"several movements usually has a piece for each movement, as @file{ftp/BachJS/"
+"BWV988/bwv-988-v02} is a variation of the Goldberg Variations.  A piece in "
+"one file is @file{@var{piece}/@var{piece}.ly}, as in @file{ftp/ChopinFF/O66/"
+"chopin_fantaisie-impromptu}.  A piece in several files keeps them in "
+"@file{@var{piece}/@var{piece}-lys/}, as in @file{ftp/BeethovenLv/WoO30/"
+"Drei_Equali}, and includes them by relative paths inside the piece "
+"directory.  @xref{Pieces}, for the files that LilyPond runs on."
+msgstr ""
+"乐曲是 @file{ftp/} 下的一个目录，路径为 @file{ftp/@var{composer}/@var{opus}/"
+"@var{piece}} 或 @file{ftp/@var{composer}/@var{piece}}。多乐章的作品通常每个乐"
+"章算一首乐曲，例如 @file{ftp/BachJS/BWV988/bwv-988-v02} 是《哥德堡变奏曲》中"
+"的一个变奏。只有一个文件的乐曲是 @file{@var{piece}/@var{piece}.ly}，例如 "
+"@file{ftp/ChopinFF/O66/chopin_fantaisie-impromptu}。由多个文件组成的乐曲把这"
+"些文件放在 @file{@var{piece}/@var{piece}-lys/} 中，例如 @file{ftp/"
+"BeethovenLv/WoO30/Drei_Equali}，并用不超出乐曲目录的相对路径包含它们。"
+"LilyPond 实际编译哪些文件，参见@ref{排版乐曲}。"
+
+#. type: Plain text
+#: contributing.texi:136
+msgid ""
+"@var{composer} is the key of the composer in @file{catalog/composers.scm}: "
+"the surname followed by the initials, as in @samp{BachJS} or "
+"@samp{BeethovenLv}.  For a composer who is new to the archive, add an entry "
+"with the full name, in the order of the keys, in a commit of its own, before "
+"the commit of the piece:"
+msgstr ""
+"@var{composer} 是作曲家在 @file{catalog/composers.scm} 中的键，由姓氏加名字首"
+"字母组成，例如 @samp{BachJS} 或 @samp{BeethovenLv}。如果曲库里还没有这位作曲"
+"家，请在乐曲的 commit 之前，用一个单独的 commit 依照键的字母顺序插入一个写有"
+"全名的条目："
+
+#. type: example
+#: contributing.texi:139
+#, no-wrap
+msgid "(composer FarrencL \"Louise Farrenc\" #:born 1804 #:died 1875)\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:143
+msgid ""
+"@file{catalog/schema.scm} describes the other forms of an entry, such as "
+"uncertain dates."
+msgstr ""
+"@file{catalog/schema.scm} 说明了条目的其他写法，例如如何表示不确定的日期。"
+
+#. type: Plain text
+#: contributing.texi:153
+msgid ""
+"Each file of a new piece declares the release of LilyPond in the flake with "
+"@code{\\version}, as in @code{\\version \"2.26.0\"}.  The piece has a "
+"@code{\\midi} block, so that LilyPond writes MIDI (@pxref{MIDI}), and no "
+"paper size, because the build engraves every piece on A4 and US letter "
+"paper.  @samp{make PIECES_UNDER=ftp/@var{path} check-pieces} engraves the "
+"piece both ways into @file{dist/}, as the website publishes it, and writes "
+"the messages of LilyPond to @file{build/logs/@var{path}.log} "
+"(@pxref{Pieces}).  Check that the log has no warnings and that the music is "
+"readable on both."
+msgstr ""
+"新乐曲的每个文件都要用 @code{\\version} 声明 flake 中的 LilyPond 版本，例如 "
+"@code{\\version \"2.26.0\"}。乐曲要有 @code{\\midi} 块，这样 LilyPond 才会生"
+"成 MIDI（参见 @ref{MIDI}）；不要设置纸张大小，因为构建时会按 A4 和 US Letter "
+"两种纸张分别排版每首乐曲。@samp{make PIECES_UNDER=ftp/@var{path} check-"
+"pieces} 会像网站发布时一样，把乐曲按两种纸张排版到 @file{dist/}，并把 "
+"LilyPond 的输出信息写入 @file{build/logs/@var{path}.log}（参见@ref{排版乐"
+"曲}）。请确认日志中没有警告，并且两种纸张上的乐谱都清晰易读。"
+
+#. type: Plain text
+#: contributing.texi:164
+msgid ""
+"The @code{\\header} block of a piece gives the fields below, most of which "
+"LilyPond prints on the score or the website shows.  Write them in English.  "
+"A field @code{mutopia@var{x}}, such as @code{mutopiatitle}, takes the place "
+"of the field @var{x} on the website but is not printed, so that the score "
+"and the website can differ.  Every field of the table but @code{subtitle} "
+"has such a counterpart.  @code{mutopiacomposer} is the exception: it names "
+"the composer by the key of its entry."
+msgstr ""
+"乐曲的 @code{\\header} 块包含下列字段，其中大多数由 LilyPond 印在乐谱上，或由"
+"网站显示出来。这些字段请用英文填写。形如 @code{mutopia@var{x}} 的字段（例如 "
+"@code{mutopiatitle}）在网站上取代字段 @var{x}，但不会印在乐谱上，这样乐谱和网"
+"站上的内容就可以不同。下表中除 @code{subtitle} 外，每个字段都有这样的对应字"
+"段。@code{mutopiacomposer} 是个例外：它用作曲家条目的键来指定作曲家。"
+
+#. type: item
+#: contributing.texi:166
+#, no-wrap
+msgid "title"
+msgstr ""
+
+#. type: table
+#: contributing.texi:169
+msgid ""
+"The title of the piece.  Without one, the website uses the name of the piece "
+"directory."
+msgstr "乐曲的标题。不填时，网站使用乐曲目录的名字。"
+
+#. type: item
+#: contributing.texi:170
+#, no-wrap
+msgid "subtitle"
+msgstr ""
+
+#. type: table
+#: contributing.texi:172
+msgid "A subtitle."
+msgstr "副标题。"
+
+#. type: item
+#: contributing.texi:173
+#, no-wrap
+msgid "mutopiacomposer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:177
+msgid ""
+"The key of the composer in @file{catalog/composers.scm}, the directory of "
+"the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints the name "
+"of the entry, and the website shows its short name and dates."
+msgstr ""
+"作曲家在 @file{catalog/composers.scm} 中的键，也就是乐曲在 @file{ftp/} 下所属"
+"的目录，例如 @samp{BachJS}。乐谱上印的是该条目中的名字，网站上显示的是作曲家"
+"的简称和生卒年。"
+
+#. type: item
+#: contributing.texi:178
+#, no-wrap
+msgid "composer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:181
+msgid ""
+"The composer as the score prints it, only when it differs from the name of "
+"the entry."
+msgstr "乐谱上印的作曲家名字，仅在与条目中的名字不同时才填写。"
+
+#. type: item
+#: contributing.texi:182
+#, no-wrap
+msgid "opus"
+msgstr ""
+
+#. type: table
+#: contributing.texi:185
+msgid ""
+"The opus or catalogue number, as in @samp{Op. 4, No. 1} or @samp{BWV 776}."
+msgstr "作品号或作品目录编号，例如 @samp{Op. 4, No. 1} 或 @samp{BWV 776}。"
+
+#. type: item
+#: contributing.texi:186
+#, no-wrap
+msgid "poet"
+msgstr ""
+
+#. type: itemx
+#: contributing.texi:187
+#, no-wrap
+msgid "lyricist"
+msgstr ""
+
+#. type: table
+#: contributing.texi:189
+msgid "The author of the lyrics."
+msgstr "词作者。"
+
+#. type: item
+#: contributing.texi:190
+#, no-wrap
+msgid "arranger"
+msgstr ""
+
+#. type: table
+#: contributing.texi:192
+msgid "The arranger."
+msgstr "改编者。"
+
+#. type: item
+#: contributing.texi:193
+#, no-wrap
+msgid "instrument"
+msgstr ""
+
+#. type: table
+#: contributing.texi:201
+msgid ""
+"The instruments, as in @samp{Harpsichord, Piano}.  The website files the "
+"piece under each instrument of @file{catalog/instruments.scm} whose name or "
+"other spelling the field holds, without regard to case and also with s or es "
+"after it, and @samp{make check} fails when the field holds none.  Add an "
+"entry or a spelling there for an instrument that the catalog lacks.  "
+"LilyPond prints @code{instrument} on the score, so most pieces set "
+"@code{mutopiainstrument} instead."
+msgstr ""
+"乐器，例如 @samp{Harpsichord, Piano}。只要字段中出现 @file{catalog/"
+"instruments.scm} 中某种乐器的名称或其他拼写（不区分大小写，后面带 s 或 es 也"
+"可以），网站就会把乐曲归到该乐器下；如果字段中一种乐器也没有，@samp{make "
+"check} 会失败。遇到名录中没有的乐器，请在该文件中添加条目或拼写。LilyPond 会"
+"把 @code{instrument} 印在乐谱上，因此大多数乐曲设置的是 "
+"@code{mutopiainstrument}。"
+
+#. type: item
+#: contributing.texi:202
+#, no-wrap
+msgid "style"
+msgstr ""
+
+#. type: table
+#: contributing.texi:208
+msgid ""
+"The style of the music, such as Renaissance, Baroque, Classical, Romantic, "
+"Modern, Folk, Hymn, or Song.  The website files the piece under each style "
+"of @file{catalog/styles.scm} whose name or other spelling the field holds, "
+"and @samp{make check} fails when it holds none."
+msgstr ""
+"音乐的风格，例如 Renaissance、Baroque、Classical、Romantic、Modern、Folk、"
+"Hymn 或 Song。只要字段中出现 @file{catalog/styles.scm} 中某种风格的名称或其他"
+"拼写，网站就会把乐曲归到该风格下；如果字段中一种风格也没有，@samp{make "
+"check} 会失败。"
+
+#. type: item
+#: contributing.texi:209
+#, no-wrap
+msgid "date"
+msgstr ""
+
+#. type: table
+#: contributing.texi:211
+msgid "The date of composition."
+msgstr "创作时间。"
+
+#. type: item
+#: contributing.texi:212
+#, no-wrap
+msgid "source"
+msgstr ""
+
+#. type: table
+#: contributing.texi:215
+msgid ""
+"The source edition with its publisher and, where known, the year, as in "
+"@samp{Schirmer, 1880}."
+msgstr "底本及其出版商，已知年份时也写上年份，例如 @samp{Schirmer, 1880}。"
+
+#. type: item
+#: contributing.texi:216
+#, no-wrap
+msgid "license"
+msgstr ""
+
+#. type: table
+#: contributing.texi:222
+msgid ""
+"The license of the piece, as its SPDX identifier: @samp{CC0-1.0} to dedicate "
+"it to the public domain, @samp{CC-BY-4.0} for Creative Commons Attribution "
+"4.0, or @samp{CC-BY-SA-4.0} for Creative Commons Attribution-ShareAlike "
+"4.0.  The contributor chooses it, and declares by contributing that they "
+"have the right to release the piece under it."
+msgstr ""
+"乐曲的许可证，用 SPDX 标识符表示：@samp{CC0-1.0} 表示将乐曲贡献到公有领域，"
+"@samp{CC-BY-4.0} 表示知识共享署名 4.0，@samp{CC-BY-SA-4.0} 表示知识共享署名-"
+"相同方式共享 4.0。许可证由贡献者选择；提交贡献即表示贡献者声明自己有权以该许"
+"可证发布乐曲。"
+
+#. type: item
+#: contributing.texi:223
+#, no-wrap
+msgid "maintainer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:227
+msgid ""
+"Your name, or @samp{Anonymous}.  The website shows it as the typesetter.  "
+"Each name needs an entry, or a spelling of one, in @file{catalog/"
+"typesetters.scm}, or @samp{make check} fails."
+msgstr ""
+"你的名字，或者 @samp{Anonymous}。网站会把它显示为制谱者。每个名字都必须是 "
+"@file{catalog/typesetters.scm} 中某个条目的名字或其他拼写，否则 @samp{make "
+"check} 会失败。"
+
+#. type: item
+#: contributing.texi:228
+#, no-wrap
+msgid "maintainerEmail"
+msgstr ""
+
+#. type: table
+#: contributing.texi:232
+msgid ""
+"Your email address, which is optional.  The website does not show it, but "
+"the published source contains it, so write it in a form that spam programs "
+"do not recognize, as in @samp{jane (at) example.org}."
+msgstr ""
+"你的邮箱地址，选填。网站不会显示它，但发布的源文件里会有，所以请写成垃圾邮件"
+"程序识别不了的形式，例如 @samp{jane (at) example.org}。"
+
+#. type: item
+#: contributing.texi:233
+#, no-wrap
+msgid "maintainerWeb"
+msgstr ""
+
+#. type: table
+#: contributing.texi:237
+msgid ""
+"The address of your home page, which is optional.  The website does not show "
+"it.  The page of a typesetter on the website links the address that "
+"@code{#:web} gives in their entry in @file{catalog/typesetters.scm}."
+msgstr ""
+"你的主页地址，选填。网站不会显示它；网站上的制谱者页面链接到 @file{catalog/"
+"typesetters.scm} 中该制谱者条目里 @code{#:web} 给出的地址。"
+
+#. type: item
+#: contributing.texi:238
+#, no-wrap
+msgid "moreInfo"
+msgstr ""
+
+#. type: table
+#: contributing.texi:247
+msgid ""
+"Further information about the piece.  The website shows it as text, with the "
+"links, paragraphs, lists, line breaks, and emphasis of the HTML in it when "
+"the field has a tag and parses as XML, as @code{<br/>} does and @code{<br>} "
+"does not, with an @code{&} that begins no entity taken as itself, and with "
+"no entities but those of XML and @code{&nbsp;}, @code{&lsquo;}, "
+"@code{&rsquo;}, @code{&ldquo;}, @code{&rdquo;}, @code{&hellip;}, and "
+"@code{&copy;}.  Otherwise it shows the field as it is, with its tags and "
+"entities."
+msgstr ""
+"关于乐曲的更多信息，网站以文本形式显示。如果字段中含有标签，并且能按 XML 解"
+"析，网站会保留其中 HTML 的链接、段落、列表、换行和强调；否则，网站按原样显示"
+"该字段，连同其中的标签和实体。按 XML 解析时，@code{<br/>} 可以，@code{<br>} "
+"不行；不是实体开头的 @code{&} 按字面处理；除了 XML 预定义的实体，只能使用 "
+"@code{&nbsp;}、@code{&lsquo;}、@code{&rsquo;}、@code{&ldquo;}、"
+"@code{&rdquo;}、@code{&hellip;} 和 @code{&copy;}。"
+
+#. type: Plain text
+#: contributing.texi:250
+msgid "For example:"
+msgstr "例如："
+
+#. type: example
+#: contributing.texi:263
+#, no-wrap
+msgid ""
+"\\header @{\n"
+"  title = \"Invention 5\"\n"
+"  mutopiacomposer = \"BachJS\"\n"
+"  opus = \"BWV 776\"\n"
+"  mutopiainstrument = \"Harpsichord, Piano\"\n"
+"  style = \"Baroque\"\n"
+"  source = \"Bach-Gesellschaft\"\n"
+"  license = \"CC0-1.0\"\n"
+"  maintainer = \"Jane Doe\"\n"
+"  maintainerEmail = \"jane (at) example.org\"\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:269
+msgid ""
+"A new piece has no @code{footer}, @code{copyright}, or @code{tagline}.  The "
+"@code{footer} of a published piece, as in @samp{Mutopia-2008/06/15-55}, "
+"gives its Mutopia ID and the date of its publication or of its last update, "
+"which the website shows."
+msgstr ""
+"新乐曲不写 @code{footer}、@code{copyright} 和 @code{tagline}。已发布乐曲的 "
+"@code{footer}（例如 @samp{Mutopia-2008/06/15-55}）记录了它的 Mutopia 编号，以"
+"及发布日期或最后更新日期，网站会显示这些信息。"
+
+#. type: Plain text
+#: contributing.texi:275
+msgid ""
+"Write the subject line as @samp{@var{area}: @var{description}}, as in the "
+"Linux kernel and Nixpkgs.  Keep the subject to about 72 characters."
+msgstr ""
+"commit 标题写成 @samp{@var{area}: @var{description}}，与 Linux 内核和 "
+"Nixpkgs 的做法相同。标题长度控制在 72 个字符左右。"
+
+#. type: Plain text
+#: contributing.texi:286
+msgid ""
+"CI runs @command{lint-commits} on each pull request.  It fails if a subject "
+"lacks the form @samp{@var{area}: @var{description}}, ends with a period, "
+"begins with @samp{amend!}, @samp{fixup!}, or @samp{squash!}, or begins with "
+"a conventional commit type such as @samp{feat:} that is not a directory or "
+"file of the commit.  It also fails on a merge commit or a commit whose "
+"author or committer lacks a name or an email address.  Amend, fixup, and "
+"squash commits are fine while a pull request is in progress, but every check "
+"of CI must pass before it is merged.  @samp{lint-commits origin/master}, in "
+"the shell of @command{nix develop} (@pxref{Shell}), runs the same check on a "
+"local branch."
+msgstr ""
+"CI 会对每个 PR 运行 @command{lint-commits}。如果 commit 标题不符合 "
+"@samp{@var{area}: @var{description}} 格式，以句号结尾，以 @samp{amend!}、"
+"@samp{fixup!} 或 @samp{squash!} 开头，或者以 @samp{feat:} 之类的 "
+"Conventional Commits 类型开头，而这个类型又不是该 commit 改动的目录或文件，检"
+"查就会失败。merge commit，以及作者或提交者缺少姓名或邮箱地址的 commit，也会导"
+"致检查失败。PR 还在进行中时，可以有 amend、fixup 和 squash commit，但 merge "
+"之前 CI 的所有检查都必须通过。在 @command{nix develop} 的 shell 中运行 "
+"@samp{lint-commits origin/master}（参见 @ref{Shell}），可以对本地分支做同样的"
+"检查。"
+
+#. type: subsection
+#: contributing.texi:287
+#, no-wrap
+msgid "Area"
+msgstr "范围"
+
+#. type: Plain text
+#: contributing.texi:296
+msgid ""
+"The area is the deepest directory that contains the files of the main change "
+"of the commit.  Files that only support that change, such as the manual that "
+"describes it, the flake or workflow that runs it, or @file{.gitignore}, do "
+"not count: a commit that adds a command to @file{flake/} and describes it in "
+"@file{doc/} has the area @samp{flake}.  Paths under @file{ftp/} are written "
+"relative to @file{ftp/}.  All other paths are written relative to the "
+"repository root."
+msgstr ""
+"范围是包含该 commit 主要改动文件的最深一级目录。只起配合作用的文件不算，例如"
+"描述这项改动的手册、运行它的 flake 或 workflow，以及 @file{.gitignore}：一个 "
+"commit 如果在 @file{flake/} 中添加了一条命令，又在 @file{doc/} 中写了说明，它"
+"的范围就是 @samp{flake}。@file{ftp/} 下的路径相对于 @file{ftp/} 来写，其他路"
+"径都相对于仓库根目录来写。"
+
+#. type: item
+#: contributing.texi:298
+#, no-wrap
+msgid "One piece"
+msgstr "单首乐曲"
+
+#. type: table
+#: contributing.texi:301
+msgid ""
+"The piece directory, as in @samp{BachJS/BWV776/bach-invention-05: fix left-"
+"hand note in bar 17}."
+msgstr ""
+"乐曲目录，例如 @samp{BachJS/BWV776/bach-invention-05: fix left-hand note in "
+"bar 17}。"
+
+#. type: item
+#: contributing.texi:302
+#, no-wrap
+msgid "Several pieces in one opus"
+msgstr "同一作品号下的多首乐曲"
+
+#. type: table
+#: contributing.texi:305
+msgid ""
+"@samp{@var{Composer}/@var{Opus}}, as in @samp{BurgmullerJFF/O100: update to "
+"LilyPond 2.26}."
+msgstr ""
+"@samp{@var{Composer}/@var{Opus}}，例如 @samp{BurgmullerJFF/O100: update to "
+"LilyPond 2.26}。"
+
+#. type: item
+#: contributing.texi:306
+#, no-wrap
+msgid "Several pieces by one composer"
+msgstr "同一作曲家的多首乐曲"
+
+#. type: table
+#: contributing.texi:308
+msgid "@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}."
+msgstr "@samp{@var{Composer}}，例如 @samp{BrownCJ: update maintainerWeb}。"
+
+#. type: item
+#: contributing.texi:309
+#, no-wrap
+msgid "Pieces by several composers, or one change across several top-level directories"
+msgstr "多位作曲家的乐曲，或跨多个顶层目录的改动"
+
+#. type: table
+#: contributing.texi:311
+msgid "@samp{treewide}, as in @samp{treewide: remove \\pointAndClickOff}."
+msgstr "@samp{treewide}，例如 @samp{treewide: remove \\pointAndClickOff}。"
+
+#. type: item
+#: contributing.texi:312
+#, no-wrap
+msgid "Files outside @file{ftp/}"
+msgstr "@file{ftp/} 以外的文件"
+
+#. type: table
+#: contributing.texi:315
+msgid ""
+"The directory or file, as in @samp{catalog: add a collection to "
+"collections.scm}."
+msgstr "目录或文件，例如 @samp{catalog: add a collection to collections.scm}。"
+
+#. type: Plain text
+#: contributing.texi:321
+msgid ""
+"The area of a piece ends at the piece directory and never includes a @file{-"
+"lys} directory or a file name.  For example, the area for @file{ftp/ChopinFF/"
+"O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys/chopin-op23-ballade-1-"
+"defs.ly} is @samp{ChopinFF/O23/chopin-op23-ballade-1}."
+msgstr ""
+"乐曲的范围止于乐曲目录，绝不包含 @file{-lys} 目录或文件名。例如，@file{ftp/"
+"ChopinFF/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys/chopin-op23-"
+"ballade-1-defs.ly} 的范围是 @samp{ChopinFF/O23/chopin-op23-ballade-1}。"
+
+#. type: Plain text
+#: contributing.texi:327
+msgid ""
+"Directory names are copied exactly, including case, and are not abbreviated "
+"or translated.  If the subject is too long, shorten the description.  A new "
+"piece uses the directory that the commit creates for it.  For music, "
+"@samp{git log -- ftp/@var{area}} then lists the commits of the area."
+msgstr ""
+"目录名要原样照抄，包括大小写，不要缩写或翻译。如果标题太长，就缩短描述部分。"
+"新乐曲的范围是该 commit 为它新建的目录。这样，对于乐曲，@samp{git log -- ftp/"
+"@var{area}} 就能列出该范围的 commit。"
+
+#. type: Plain text
+#: contributing.texi:331
+msgid ""
+"A commit whose files belong to two unrelated areas, such as a new piece and "
+"its entry in @file{catalog/collections.scm}, is split into two commits."
+msgstr ""
+"如果一个 commit 的文件分属两个不相关的范围，例如一首新乐曲和它在 "
+"@file{catalog/collections.scm} 中的条目，就要拆成两个 commit。"
+
+#. type: subsection
+#: contributing.texi:332
+#, no-wrap
+msgid "Description"
+msgstr "描述"
+
+#. type: Plain text
+#: contributing.texi:338
+msgid ""
+"The description begins with a lowercase verb in the imperative mood and has "
+"no final period.  A commit that adds a new piece uses the description "
+"@samp{init}, as Nixpkgs does for a new package, because the area already "
+"names the piece."
+msgstr ""
+"描述以小写的祈使语气动词开头，末尾不加句号。新增乐曲的 commit 用 @samp{init} "
+"作描述，与 Nixpkgs 新增软件包时的做法相同，因为范围已经指明了是哪首乐曲。"
+
+#. type: item
+#: contributing.texi:340
+#, no-wrap
+msgid "New piece"
+msgstr "新乐曲"
+
+#. type: samp{#1}
+#: contributing.texi:342
+msgid "Hulak-ArtemovskyS/StoitYavirNadVodoiu: init"
+msgstr ""
+
+#. type: item
+#: contributing.texi:343
+#, no-wrap
+msgid "Note correction"
+msgstr "音符修正"
+
+#. type: samp{#1}
+#: contributing.texi:346
+msgid "BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9"
+msgstr ""
+
+#. type: item
+#: contributing.texi:347
+#, no-wrap
+msgid "LilyPond update"
+msgstr "LilyPond 版本升级"
+
+#. type: samp{#1}
+#: contributing.texi:349
+msgid "ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.26"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:353
+msgid ""
+"The body of a commit that changes the music states what changed and cites "
+"the source edition, with the page or bar number."
+msgstr ""
+"修改音乐内容的 commit，正文要写明改了什么，并引用底本，注明页码或小节号。"
+
+#. type: subsection
+#: contributing.texi:354
+#, no-wrap
+msgid "Pull requests"
+msgstr "PR"
+
+#. type: Plain text
+#: contributing.texi:360
+msgid ""
+"Each commit does one thing.  A pull request that adds several pieces has one "
+"@samp{init} commit per piece, and one that corrects a piece and updates it "
+"to a new release of LilyPond has a commit for each change.  Such a pull "
+"request is merged by rebasing instead of squashing."
+msgstr ""
+"每个 commit 只做一件事。新增多首乐曲的 PR，每首乐曲各有一个 @samp{init} "
+"commit；修正一首乐曲并把它升级到新版 LilyPond 的 PR，每项改动各有一个 "
+"commit。这样的 PR 用 rebase 方式 merge，而不是 squash。"
+
+#. type: Plain text
+#: contributing.texi:363
+msgid ""
+"Pull request titles use the same format as commit subjects, because a squash "
+"merge uses the title as the subject of its commit."
+msgstr ""
+"PR 标题与 commit 标题格式相同，因为 squash merge 会把 PR 标题用作 commit 标"
+"题。"
+
+#. type: Plain text
+#: contributing.texi:371
+msgid ""
+"Contributions made with the assistance of a large language model (LLM)  are "
+"accepted, and disclosure is not required.  A contributor who chooses to "
+"disclose LLM assistance adds the following trailer to the commit message:"
+msgstr ""
+"本项目接受在大语言模型（LLM）辅助下完成的贡献，也不要求披露。选择披露 LLM 辅"
+"助的贡献者，在 commit message 中加上以下 trailer："
+
+#. type: example
+#: contributing.texi:374
+#, no-wrap
+msgid "Assisted-by: LLM\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:376
+msgid "The trailer does not name a specific model or tool."
+msgstr "trailer 中不写具体的模型或工具。"
+
+#. type: Plain text
+#: engraving.texi:8
+msgid ""
+"Encode what the music means and let LilyPond decide how it looks.  Do not "
+"reproduce the appearance of the source edition, except for a notation that "
+"departs from convention on purpose (@pxref{Appearance})."
+msgstr ""
+"按音乐的含义录入，外观交给 LilyPond 决定。不要照搬底本的外观，有意打破惯例的"
+"记谱除外（参见@ref{外观}）。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:18 engraving.texi:19
+#, no-wrap
+msgid "What to encode"
+msgstr "要录入的内容"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "The music and its instructions."
+msgstr "音乐及其演奏指示。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:37 engraving.texi:38
+#, no-wrap
+msgid "Semantic commands"
+msgstr "语义命令"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "Commands to use in place of markup."
+msgstr "用来代替 markup 的命令。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:58 engraving.texi:59
+#, no-wrap
+msgid "Input"
+msgstr "输入文件"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "How to write the input."
+msgstr "如何编写输入文件。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:89 engraving.texi:90
+#, no-wrap
+msgid "Appearance"
+msgstr "外观"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "What not to write."
+msgstr "不要写的内容。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:125 engraving.texi:126
+#, no-wrap
+msgid "Collisions"
+msgstr "碰撞"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "How to resolve a collision."
+msgstr "如何解决碰撞。"
+
+#. type: section
+#: engraving.texi:16 engraving.texi:139 engraving.texi:140
+#, no-wrap
+msgid "Proofreading"
+msgstr "校对"
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "What counts as a mistake."
+msgstr "哪些情况算错误。"
+
+#. type: Plain text
+#: engraving.texi:22
+msgid "Encode:"
+msgstr "录入以下内容："
+
+#. type: itemize
+#: engraving.texi:26
+msgid "Pitches, rhythms, ties, slurs, phrasing slurs, and articulations."
+msgstr "音高、节奏、延音线、圆滑线、乐句连线和演奏法记号。"
+
+#. type: itemize
+#: engraving.texi:30
+msgid ""
+"Dynamics, hairpins, and text instructions, each at the moment it takes "
+"effect."
+msgstr "力度记号、渐强渐弱记号和文字指示，都写在各自生效的时间点上。"
+
+#. type: itemize
+#: engraving.texi:35
+msgid ""
+"Clefs, key and time signatures, @code{\\change Staff} where the source shows "
+"which hand plays, voices for real polyphony, lyrics, the tempo, and repeats."
+msgstr ""
+"谱号、调号和拍号；底本注明由哪只手弹奏的地方，用 @code{\\change Staff}；真正"
+"的复调写成多个声部；还有歌词、速度和反复。"
+
+#. type: Plain text
+#: engraving.texi:41
+msgid "Use the semantic command where LilyPond has one:"
+msgstr "LilyPond 有语义命令的地方，就用语义命令："
+
+#. type: itemize
+#: engraving.texi:46
+msgid ""
+"@code{\\cresc} or @code{\\dim}, ended by @code{\\!} or the next dynamic, not "
+"a @samp{cresc.} or @samp{dim.} markup."
+msgstr ""
+"@code{\\cresc} 或 @code{\\dim}（用 @code{\\!} 或下一个力度记号结束），而不是"
+"写成 markup 的 @samp{cresc.} 或 @samp{dim.}。"
+
+#. type: itemize
+#: engraving.texi:50
+msgid ""
+"A dynamic plus a plain text mark, such as @code{\\p-\"dolce\"}, not a "
+"@code{make-dynamic-script}."
+msgstr ""
+"力度记号加普通文本，例如 @code{\\p-\"dolce\"}，而不是 @code{make-dynamic-"
+"script}。"
+
+#. type: itemize
+#: engraving.texi:53
+msgid "@code{\\fine}, not @code{\\bar \"|.\"}."
+msgstr "@code{\\fine}，而不是 @code{\\bar \"|.\"}。"
+
+#. type: itemize
+#: engraving.texi:56
+msgid "@code{\\sustainOn} and @code{\\sustainOff}, not a @samp{Ped.} markup."
+msgstr ""
+"@code{\\sustainOn} 和 @code{\\sustainOff}，而不是写成 markup 的 @samp{Ped.}。"
+
+#. type: Plain text
+#: engraving.texi:62
+msgid "Write the input so that a maintainer can find and check each bar:"
+msgstr "编写输入文件时，要让维护者能方便地找到并检查每个小节："
+
+#. type: itemize
+#: engraving.texi:67
+msgid ""
+"Write one bar per line, and end each bar with a bar check @code{|}, so that "
+"LilyPond warns when a bar has the wrong length."
+msgstr ""
+"每行写一个小节，每个小节以小节检查符号 @code{|} 结尾，这样小节长度有误时 "
+"LilyPond 会发出警告。"
+
+#. type: itemize
+#: engraving.texi:73
+msgid ""
+"Write a rest of a whole bar as @code{R}, which LilyPond prints as a full-bar "
+"rest in any time signature, with a multiplier for several bars.  After a "
+"long rest, check the bar number with @code{\\barNumberCheck} rather than a "
+"comment, as LilyPond warns when it is wrong:"
+msgstr ""
+"整小节休止写成 @code{R}，无论什么拍号，LilyPond 都会把它排成整小节休止符；休"
+"止多个小节时再乘上小节数。长休止之后，用 @code{\\barNumberCheck} 核对小节号，"
+"而不是写注释，因为小节号不对时 LilyPond 会发出警告："
+
+#. type: example
+#: engraving.texi:81
+#, no-wrap
+msgid ""
+"violin = \\relative c'' @{\n"
+"  c4 d e f |\n"
+"  R1*4 |\n"
+"  \\barNumberCheck 6\n"
+"  g1 |\n"
+"@}\n"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:87
+msgid ""
+"Use a variable for music that occurs more than once rather than a copy of "
+"it, and tags for versions that differ slightly, such as a score and its MIDI "
+"score (@pxref{Ornaments})."
+msgstr ""
+"多次出现的音乐用变量表示，不要复制粘贴；只有细微差别的版本用标签区分，例如乐"
+"谱和对应的 MIDI 乐谱（参见@ref{装饰音}）。"
+
+#. type: Plain text
+#: engraving.texi:93
+msgid "Do not write anything that only affects appearance:"
+msgstr "凡是只影响外观的东西都不要写："
+
+#. type: itemize
+#: engraving.texi:98
+msgid ""
+"Direction marks @code{^} and @code{_}, @code{\\stemUp}, @code{\\stemDown}, "
+"@code{\\slurUp}, @code{\\tupletUp}, and the like."
+msgstr ""
+"方向标记 @code{^} 和 @code{_}，以及 @code{\\stemUp}、@code{\\stemDown}、"
+"@code{\\slurUp}、@code{\\tupletUp} 等。"
+
+#. type: itemize
+#: engraving.texi:101
+msgid "Manual beams @code{[ ]}, @code{\\noBeam}, and @code{\\autoBeamOff}."
+msgstr "手动符杠 @code{[ ]}、@code{\\noBeam} 和 @code{\\autoBeamOff}。"
+
+#. type: itemize
+#: engraving.texi:104
+msgid "Courtesy accidentals @code{!} and @code{?}."
+msgstr "提示性变音记号 @code{!} 和 @code{?}。"
+
+#. type: itemize
+#: engraving.texi:108
+msgid ""
+"@code{\\override}, @code{\\once}, @code{\\tweak}, @code{\\shape}, "
+"@code{\\omit}, @code{\\hide}, @code{\\undo}, and the merge commands."
+msgstr ""
+"@code{\\override}、@code{\\once}、@code{\\tweak}、@code{\\shape}、"
+"@code{\\omit}、@code{\\hide}、@code{\\undo} 以及各种合并命令。"
+
+#. type: itemize
+#: engraving.texi:112
+msgid ""
+"Spacing, staff distances, @code{\\break}, @code{\\pageBreak}, and paper "
+"settings."
+msgstr "间距、谱表距离、@code{\\break}、@code{\\pageBreak} 以及纸张设置。"
+
+#. type: itemize
+#: engraving.texi:116
+msgid ""
+"Font formatting such as @code{\\italic}, @code{\\bold}, and @code{\\normal-"
+"text}."
+msgstr ""
+"字体格式，例如 @code{\\italic}、@code{\\bold} 和 @code{\\normal-text}。"
+
+#. type: Plain text
+#: engraving.texi:124
+msgid ""
+"The exception is a notation that departs from convention on purpose, such as "
+"beams across a bar line.  It is justified only where the original "
+"publication gives clear evidence that the notation is deliberate.  The input "
+"then encodes it as the original publication shows it, with a comment that "
+"states the evidence.  The ordinary house style of an edition is not such "
+"evidence."
+msgstr ""
+"例外是有意打破惯例的记谱，例如跨小节线的符杠。只有原版明确表明这种记谱是有意"
+"为之，才能这样写；这时输入文件按原版的写法录入，并用注释写明依据。出版社惯常"
+"的排版体例不算这种依据。"
+
+#. type: Plain text
+#: engraving.texi:131
+msgid ""
+"If the output has a collision, fix what the mark is attached to, not the "
+"layout.  For example, attach an instruction for the whole piano to the staff "
+"it belongs to rather than to a note that crosses staves."
+msgstr ""
+"如果输出中有碰撞，要改的是记号的附着对象，而不是布局。例如，针对整个钢琴声部"
+"的指示应附着在它所属的谱表上，而不是附着在某个跨谱表的音符上。"
+
+#. type: Plain text
+#: engraving.texi:138
+msgid ""
+"If LilyPond warns about the layout, first remove any code of the piece that "
+"only affects appearance (@pxref{Appearance}), such as @code{ragged-bottom = "
+"##t}, which can make LilyPond compress pages.  Report a warning that "
+"remains, such as a cross-staff beam slope or a programming error, in the "
+"pull request instead of silencing it with a tweak."
+msgstr ""
+"如果 LilyPond 对布局发出警告，先删掉乐曲中只影响外观的代码（参见@ref{外"
+"观}），例如可能让 LilyPond 压缩页面的 @code{ragged-bottom = ##t}。如果警告仍"
+"然存在，例如关于跨谱表符杠斜率的警告或 programming error，请在 PR 中报告，不"
+"要用 tweak 把它压下去。"
+
+#. type: Plain text
+#: engraving.texi:147
+msgid ""
+"When you proofread against the source, report only differences in meaning.  "
+"Stem directions, beam grouping, where a mark sits, whether a tuplet number "
+"is printed, courtesy accidentals, spacing, and line and page breaks are not "
+"mistakes, unless the original publication gives clear evidence that they are "
+"deliberate (@pxref{Appearance})."
+msgstr ""
+"对照底本校对时，只报告含义上的差异。符干方向、符杠分组、记号位置、是否印出连"
+"音数字、提示性变音记号、间距以及换行和换页都不算错误，除非原版明确表明它们是"
+"有意为之（参见@ref{外观}）。"
+
+#. type: Plain text
+#: engraving.texi:149
+msgid ""
+"After a cleanup that should change no music, check that the MIDI note events "
+"are identical."
+msgstr ""
+"做完不应改变音乐内容的清理后，检查 MIDI 的音符事件是否与清理前完全一致。"
+
+#. type: Plain text
+#: midi.texi:13
+msgid ""
+"The archive publishes the MIDI files of a piece beside its PDFs.  LilyPond "
+"writes a MIDI file for each @code{\\score} block that contains a "
+"@code{\\midi} block.  This chapter describes the minimum that a piece needs "
+"for usable MIDI output, then ways to improve it, for LilyPond 2.26.  The "
+"@uref{https://lilypond.org/doc/v2.26/Documentation/notation/creating-midi-"
+"output, Creating MIDI output} chapter of the LilyPond Notation Reference "
+"describes all of it."
+msgstr ""
+"曲库在发布乐曲 PDF 的同时，也发布它的 MIDI 文件。LilyPond 会为每个包含 "
+"@code{\\midi} 块的 @code{\\score} 块生成一个 MIDI 文件。本章基于 LilyPond "
+"2.26，先介绍乐曲要得到可用的 MIDI 输出至少需要什么，再介绍改进的方法。"
+"《LilyPond 记谱法参考手册》（Notation Reference）中的 @uref{https://"
+"lilypond.org/doc/v2.26/Documentation/notation/creating-midi-output, Creating "
+"MIDI output} 一章有完整说明。"
+
+#. type: Plain text
+#: midi.texi:17
+msgid ""
+"Listening to the MIDI file is also a quick way to proofread a piece, since a "
+"wrong note or a missing accidental is often easier to hear than to see."
+msgstr ""
+"试听 MIDI 文件也是快速校对乐曲的好办法，因为错音或漏掉的变音记号往往听比看更"
+"容易发现。"
+
+#. type: Plain text
+#: midi.texi:19
+msgid "For usable MIDI output, a piece needs:"
+msgstr "要得到可用的 MIDI 输出，乐曲需要："
+
+#. type: enumerate
+#: midi.texi:23
+msgid "A @code{\\midi} block."
+msgstr "一个 @code{\\midi} 块。"
+
+#. type: enumerate
+#: midi.texi:26
+msgid ""
+"A tempo, even when the source prints only a word such as @samp{Andante}."
+msgstr "速度，即使底本只印了 @samp{Andante} 之类的速度术语也要有。"
+
+#. type: enumerate
+#: midi.texi:30
+msgid ""
+"Unfolded repeats, if it has any, which in practice means a second "
+"@code{\\score} for MIDI only."
+msgstr ""
+"展开的反复（如果有反复的话），实际上就是再写一个只用于 MIDI 的 "
+"@code{\\score}。"
+
+#. type: enumerate
+#: midi.texi:33
+msgid "A MIDI instrument for each staff, unless the piece is for piano."
+msgstr "每个谱表的 MIDI 乐器（钢琴曲除外）。"
+
+#. type: Plain text
+#: midi.texi:37
+msgid ""
+"The following file has all four.  The first @code{\\score} engraves the PDF "
+"and the second writes the MIDI file."
+msgstr ""
+"下面的文件同时满足这四项要求。第一个 @code{\\score} 排版生成 PDF，第二个生成 "
+"MIDI 文件。"
+
+#. type: example
+#: midi.texi:40 midi.texi:156 midi.texi:188 midi.texi:292 midi.texi:455
+#: midi.texi:491 midi.texi:534 midi.texi:568 midi.texi:617 midi.texi:646
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:42
+#, no-wrap
+msgid ""
+"global = @{ \\key d \\major \\time 3/4 @}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:48
+#, no-wrap
+msgid ""
+"violin = \\relative c'' @{\n"
+"  \\global\n"
+"  \\tempo \"Allegretto\"\n"
+"  \\repeat volta 2 @{ a4 b cis | d2. | @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:54
+#, no-wrap
+msgid ""
+"cello = \\relative c @{\n"
+"  \\global\n"
+"  \\clef bass\n"
+"  \\repeat volta 2 @{ d2 a4 | d,2. | @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:63
+#, no-wrap
+msgid ""
+"% Score\n"
+"\\score @{\n"
+"  <<\n"
+"    \\new Staff \\violin\n"
+"    \\new Staff \\cello\n"
+"  >>\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:75
+#, no-wrap
+msgid ""
+"% MIDI only\n"
+"\\score @{\n"
+"  \\unfoldRepeats\n"
+"  <<\n"
+"    \\new Staff \\with @{ midiInstrument = \"violin\" @} \\violin\n"
+"    \\new Staff \\with @{ midiInstrument = \"cello\" @} \\cello\n"
+"  >>\n"
+"  \\midi @{\n"
+"    \\tempo 4 = 92\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:79
+msgid ""
+"Before you submit a piece, engrave it, deal with any warnings, and listen to "
+"the whole MIDI file."
+msgstr "提交乐曲前，请先排版，处理所有警告，并完整试听 MIDI 文件。"
+
+#. type: node
+#: midi.texi:93 midi.texi:95
+#, no-wrap
+msgid "MIDI block"
+msgstr "MIDI 块"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The @code{\\midi} block and its files."
+msgstr "@code{\\midi} 块及其生成的文件。"
+
+#. type: section
+#: midi.texi:93 midi.texi:106 midi.texi:107
+#, no-wrap
+msgid "Tempo"
+msgstr "速度"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The tempo of the MIDI file."
+msgstr "MIDI 文件的速度。"
+
+#. type: section
+#: midi.texi:93 midi.texi:146 midi.texi:147
+#, no-wrap
+msgid "Repeats"
+msgstr "反复"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Unfolding repeats."
+msgstr "展开反复段落。"
+
+#. type: section
+#: midi.texi:93 midi.texi:219 midi.texi:220
+#, no-wrap
+msgid "Instruments"
+msgstr "乐器"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The instrument of each staff."
+msgstr "每个谱表的乐器。"
+
+#. type: node
+#: midi.texi:93 midi.texi:237
+#, no-wrap
+msgid "Dynamics"
+msgstr "力度"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Dynamics and volume."
+msgstr "力度与音量。"
+
+#. type: node
+#: midi.texi:93 midi.texi:281
+#, no-wrap
+msgid "Dynamics context"
+msgstr "Dynamics 上下文"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Dynamics between the staves."
+msgstr "谱表之间的力度记号。"
+
+#. type: section
+#: midi.texi:93 midi.texi:335 midi.texi:336
+#, no-wrap
+msgid "Articulate script"
+msgstr "articulate 脚本"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Articulations, ornaments, and tempo words."
+msgstr "演奏法记号、装饰音和速度术语。"
+
+#. type: node
+#: midi.texi:93 midi.texi:447
+#, no-wrap
+msgid "Channels"
+msgstr "通道"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Channels and stereo position."
+msgstr "通道与立体声声像。"
+
+#. type: node
+#: midi.texi:93 midi.texi:520
+#, no-wrap
+msgid "Ornaments"
+msgstr "装饰音"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Ornaments and grace notes."
+msgstr "装饰音与倚音。"
+
+#. type: node
+#: midi.texi:93 midi.texi:559
+#, no-wrap
+msgid "Tempo changes"
+msgstr "速度变化"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Ritardandos and fermatas."
+msgstr "渐慢与延长记号。"
+
+#. type: section
+#: midi.texi:93 midi.texi:604 midi.texi:605
+#, no-wrap
+msgid "Pedals"
+msgstr "踏板"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Sustain, sostenuto, and soft pedals."
+msgstr "延音踏板、持音踏板和弱音踏板。"
+
+#. type: section
+#: midi.texi:93 midi.texi:637 midi.texi:638
+#, no-wrap
+msgid "Percussion"
+msgstr "打击乐"
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Unpitched percussion."
+msgstr "无固定音高的打击乐。"
+
+#. type: section
+#: midi.texi:96
+#, no-wrap
+msgid "The @code{\\midi} block"
+msgstr "@code{\\midi} 块"
+
+#. type: Plain text
+#: midi.texi:105
+msgid ""
+"An empty @code{\\midi @{ @}} is enough.  A @code{\\score} that contains a "
+"@code{\\midi} block and no @code{\\layout} block writes only MIDI and prints "
+"nothing, which makes a separate MIDI score possible.  Each @code{\\score} "
+"with a @code{\\midi} block writes its own file, named "
+"@file{@var{piece}.midi}, @file{@var{piece}-1.midi}, "
+"@file{@var{piece}-2.midi}, and so on, so a file with a score for each "
+"movement writes a MIDI file for each movement."
+msgstr ""
+"空的 @code{\\midi @{ @}} 就够了。包含 @code{\\midi} 块但没有 @code{\\layout} "
+"块的 @code{\\score} 只生成 MIDI，不排出任何乐谱，所以可以单独写一个 MIDI 乐"
+"谱。每个带 @code{\\midi} 块的 @code{\\score} 都会生成自己的文件，依次命名为 "
+"@file{@var{piece}.midi}、@file{@var{piece}-1.midi}、"
+"@file{@var{piece}-2.midi} 等等，因此如果一个文件为每个乐章各写一个 "
+"@code{\\score}，就会为每个乐章各生成一个 MIDI 文件。"
+
+#. type: Plain text
+#: midi.texi:113
+msgid ""
+"Without a tempo, LilyPond plays 60 quarter notes per minute.  In the music, "
+"a @code{\\tempo} command changes the MIDI tempo only when it has a metronome "
+"value, and a word alone, such as @code{\\tempo \"Andante\"}, does not."
+msgstr ""
+"没有速度时，LilyPond 按每分钟 60 个四分音符播放。音乐中的 @code{\\tempo} 命令"
+"只有带节拍器数值时才会改变 MIDI 速度；像 @code{\\tempo \"Andante\"} 这样只有"
+"文字的则不会。"
+
+#. type: Plain text
+#: midi.texi:115
+msgid "When the source prints a metronome mark, enter it as written:"
+msgstr "底本印有节拍器标记时，照原样录入："
+
+#. type: example
+#: midi.texi:118
+#, no-wrap
+msgid "\\tempo \"Allegro\" 4 = 132\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:129
+msgid ""
+"When the source prints only a word, keep the word in the music and put the "
+"metronome value in the @code{\\midi} block, as the first example of this "
+"chapter does.  A MIDI score that uses the articulate script, in music with a "
+"word such as @samp{rit.}, needs it in the music instead (@pxref{Articulate "
+"script}).  A @code{\\tempo} with a metronome value in the music takes "
+"precedence from where it occurs.  In compound time, use a dotted unit, as in "
+"@code{\\tempo 4. = 60} in 6/8.  For a change of tempo that the source does "
+"not give a value for, see @ref{Tempo changes}."
+msgstr ""
+"底本只印了文字时，把文字保留在音乐中，并像本章第一个例子那样把节拍器数值写在 "
+"@code{\\midi} 块里。但如果音乐中有 @samp{rit.} 之类的文字，而 MIDI 乐谱又使用"
+"了 articulate 脚本，就要把数值写在音乐中（参见 @ref{articulate 脚本}）。音乐"
+"中带节拍器数值的 @code{\\tempo} 从它出现的位置起优先生效。复拍子要用附点音符"
+"作单位，例如 6/8 拍写 @code{\\tempo 4. = 60}。底本没有给出数值的速度变化，参"
+"见@ref{速度变化}。"
+
+#. type: Plain text
+#: midi.texi:132
+msgid ""
+"Files written for LilyPond 2.14 and earlier set the MIDI tempo with "
+"@code{tempoWholesPerMinute}:"
+msgstr ""
+"为 LilyPond 2.14 及更早版本编写的文件用 @code{tempoWholesPerMinute} 设置 "
+"MIDI 速度："
+
+#. type: example
+#: midi.texi:140
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    tempoWholesPerMinute = #(ly:make-moment 76 4)\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:145
+msgid ""
+"@command{convert-ly} rewrites it as @code{\\tempo 4 = 76}.  LilyPond 2.26 "
+"ignores the old form with a warning, and the piece then plays at the default "
+"tempo."
+msgstr ""
+"@command{convert-ly} 会把它改写为 @code{\\tempo 4 = 76}。LilyPond 2.26 会忽略"
+"这种旧写法并发出警告，乐曲于是按默认速度播放。"
+
+#. type: Plain text
+#: midi.texi:153
+msgid ""
+"Without unfolding, the MIDI output plays the body of a @code{\\repeat volta} "
+"once, followed by each alternative in turn.  @code{\\unfoldRepeats} writes "
+"the repeats out in full.  It changes the score too, so use it only in a "
+"separate MIDI score:"
+msgstr ""
+"不展开时，MIDI 输出只把 @code{\\repeat volta} 的主体演奏一遍，然后依次演奏各"
+"个不同结尾。@code{\\unfoldRepeats} 会把反复完整地展开。它也会改变排出来的乐"
+"谱，所以只能用在单独的 MIDI 乐谱中："
+
+#. type: example
+#: midi.texi:165
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\repeat volta 2 @{ c4 d e f | @}\n"
+"  \\alternative @{\n"
+"    @{ g2 g | @}\n"
+"    @{ c,1 | @}\n"
+"  @}\n"
+"  \\fine\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:170 midi.texi:201 midi.texi:383
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\music\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:176 midi.texi:207
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\unfoldRepeats\n"
+"  \\new Staff \\music\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:182
+msgid ""
+"@code{\\unfoldRepeats} also unfolds @code{\\repeat tremolo} and "
+"@code{\\repeat percent}.  A tremolo written with a colon, such as "
+"@code{c2:16}, plays as one note, and the articulate script expands it "
+"(@pxref{Articulate script})."
+msgstr ""
+"@code{\\unfoldRepeats} 也会展开 @code{\\repeat tremolo} 和 @code{\\repeat "
+"percent}。用冒号写的震音（例如 @code{c2:16}）只按一个音符播放，articulate 脚"
+"本则会把它展开（参见 @ref{articulate 脚本}）。"
+
+#. type: Plain text
+#: midi.texi:185
+msgid ""
+"LilyPond 2.24 added @code{\\repeat segno} and @code{\\fine} for da capo and "
+"dal segno forms, which unfold too:"
+msgstr ""
+"LilyPond 2.24 新增了 @code{\\repeat segno} 和 @code{\\fine}，用于 da capo 和 "
+"dal segno 结构，它们也会展开："
+
+#. type: example
+#: midi.texi:196
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\repeat segno 2 @{\n"
+"    c4 d e f |\n"
+"    \\volta 2 \\fine\n"
+"    \\volta 1 @{ g1 | @}\n"
+"  @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:213
+msgid ""
+"The score prints @emph{Fine} and @emph{D.C. al Fine}, and the MIDI file "
+"plays both bars, then the first bar again, and stops.  A @emph{D.C.} or "
+"@emph{D.S.} entered only as text does not play, so enter it with "
+"@code{\\repeat segno}, or write the repeated music out in the MIDI score."
+msgstr ""
+"乐谱上会印出 @emph{Fine} 和 @emph{D.C. al Fine}，MIDI 文件则先演奏两个小节，"
+"再演奏一遍第 1 小节，然后结束。只作为文字录入的 @emph{D.C.} 或 @emph{D.S.} "
+"在 MIDI 中不起作用，所以要用 @code{\\repeat segno} 录入，或者在 MIDI 乐谱中把"
+"反复的音乐完整写出来。"
+
+#. type: Plain text
+#: midi.texi:218
+msgid ""
+"If the music uses @code{\\change Staff}, give the staves of the MIDI score "
+"the same names as in the score.  Otherwise LilyPond warns that it cannot "
+"find the staff, and the notes stay on the staff where they started."
+msgstr ""
+"如果音乐中用了 @code{\\change Staff}，MIDI 乐谱中各谱表的名字要与排版用的乐谱"
+"中的相同。否则 LilyPond 会警告找不到谱表，音符也会留在原来的谱表上。"
+
+#. type: Plain text
+#: midi.texi:227
+msgid ""
+"Every staff plays as an acoustic grand piano unless it sets "
+"@code{midiInstrument} to a name from the list of @uref{https://lilypond.org/"
+"doc/v2.26/Documentation/notation/midi-instruments, MIDI instruments}, in a "
+"@code{\\with} block as in the first example of this chapter, or with "
+"@code{\\set}:"
+msgstr ""
+"每个谱表默认使用原声大钢琴音色，除非把 @code{midiInstrument} 设为 "
+"@uref{https://lilypond.org/doc/v2.26/Documentation/notation/midi-"
+"instruments, MIDI 乐器}列表中的名称。可以像本章第一个例子那样在 "
+"@code{\\with} 块中设置，也可以用 @code{\\set}："
+
+#. type: example
+#: midi.texi:230
+#, no-wrap
+msgid "\\set Staff.midiInstrument = \"flute\"\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:236
+msgid ""
+"An unknown name gives the warning @samp{no such MIDI instrument}, and the "
+"staff plays as a piano.  Pitched percussion such as timpani or xylophone "
+"goes on an ordinary @code{Staff} with the matching instrument, and drums are "
+"described in @ref{Percussion}."
+msgstr ""
+"名字无法识别时，LilyPond 会给出警告 @samp{no such MIDI instrument}，该谱表按"
+"钢琴音色播放。定音鼓、木琴等有固定音高的打击乐器写在普通的 @code{Staff} 上，"
+"并指定相应的乐器；鼓的写法参见@ref{打击乐}。"
+
+#. type: section
+#: midi.texi:238
+#, no-wrap
+msgid "Dynamics and volume"
+msgstr "力度与音量"
+
+#. type: Plain text
+#: midi.texi:245
+msgid ""
+"Dynamics from @code{\\ppppp} to @code{\\fffff}, together with @code{\\mp}, "
+"@code{\\mf}, and @code{\\sf}, set the velocity of the notes that follow "
+"them.  A hairpin changes the velocity note by note towards the dynamic at "
+"its end.  MIDI can change the velocity only when a note starts, so a hairpin "
+"over one held note has no effect."
+msgstr ""
+"从 @code{\\ppppp} 到 @code{\\fffff} 的力度记号，以及 @code{\\mp}、"
+"@code{\\mf} 和 @code{\\sf}，会设定其后音符的力度值（velocity）。渐强渐弱记号"
+"会逐个音符地调整力度值，逐渐接近记号结尾处的力度。MIDI 只能在音符开始时改变力"
+"度值，所以只覆盖一个长音的渐强渐弱记号不起作用。"
+
+#. type: Plain text
+#: midi.texi:254
+msgid ""
+"Each dynamic stands for a fraction of the full volume, from 0.25 for "
+"@code{\\ppppp} to 0.95 for @code{\\fffff}, and 1 for @code{\\sf}.  LilyPond "
+"scales that fraction into the range between @code{midiMinimumVolume} and "
+"@code{midiMaximumVolume}, or, where neither is set, into the range of the "
+"instrument, which is 0 to 1 for the piano and most other instruments.  "
+"Narrowing the range in the @code{Score} context compresses the dynamics of "
+"every staff, and with the values below, a piano plays @code{\\p} louder and "
+"@code{\\f} softer than by default:"
+msgstr ""
+"每个力度记号对应满音量的一个比例，从 @code{\\ppppp} 的 0.25 到 "
+"@code{\\fffff} 的 0.95，@code{\\sf} 为 1。LilyPond 会把这个比例映射到 "
+"@code{midiMinimumVolume} 与 @code{midiMaximumVolume} 之间；如果两个属性都没有"
+"设置，就映射到乐器自身的音量范围，钢琴和大多数其他乐器的范围是 0 到 1。在 "
+"@code{Score} 上下文中缩小这个范围，会压缩所有谱表的力度；使用下面的值时，钢琴"
+"的 @code{\\p} 会比默认时响，@code{\\f} 会比默认时轻："
+
+#. type: example
+#: midi.texi:263
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    midiMinimumVolume = #0.3\n"
+"    midiMaximumVolume = #0.8\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:267
+msgid ""
+"The same properties set on a staff balance one instrument against another, "
+"for example to keep a piano accompaniment below a flute:"
+msgstr ""
+"在谱表上设置同样的属性可以平衡不同乐器之间的音量，例如让钢琴伴奏音量低于长"
+"笛："
+
+#. type: example
+#: midi.texi:273
+#, no-wrap
+msgid ""
+"\\new Staff \\with @{\n"
+"  midiInstrument = \"acoustic grand\"\n"
+"  midiMaximumVolume = #0.6\n"
+"@} \\accompaniment\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:280
+msgid ""
+"LilyPond also gives the flute, oboe, clarinet, bassoon, French horn, "
+"trumpet, timpani, violin, viola, cello, and contrabass volume ranges of "
+"their own.  For example, at @code{\\mf} a flute plays at velocity 60 and a "
+"piano at 86.  Setting either property, on a staff or in the @code{Score} "
+"context, replaces the range of the instrument."
+msgstr ""
+"LilyPond 还为长笛、双簧管、单簧管、大管、圆号、小号、定音鼓、小提琴、中提琴、"
+"大提琴和低音提琴分别设定了音量范围。例如同样是 @code{\\mf}，长笛的力度值是 "
+"60，钢琴是 86。无论在谱表上还是在 @code{Score} 上下文中，只要设置了其中任意一"
+"个属性，就会取代该乐器自带的音量范围。"
+
+#. type: section
+#: midi.texi:282
+#, no-wrap
+msgid "Dynamics between the staves"
+msgstr "谱表之间的力度记号"
+
+#. type: Plain text
+#: midi.texi:289
+msgid ""
+"A piano piece often has its dynamics in a @code{Dynamics} context between "
+"the staves.  That context performs no dynamics in MIDI, so they are lost.  "
+"In the MIDI score, add the dynamics to each staff, and move the "
+"@code{Dynamic_performer} from the @code{Voice} context to the @code{Staff} "
+"context:"
+msgstr ""
+"钢琴曲常把力度记号放在两个谱表之间的 @code{Dynamics} 上下文中。这个上下文在 "
+"MIDI 中不产生任何力度，所以这些力度会丢失。在 MIDI 乐谱中，要把力度记号加到每"
+"个谱表上，并把 @code{Dynamic_performer} 从 @code{Voice} 上下文移到 "
+"@code{Staff} 上下文："
+
+#. type: example
+#: midi.texi:298
+#, no-wrap
+msgid ""
+"upper = \\relative c'' @{\n"
+"  c4 d e f | << @{ g1 @} \\\\ @{ e2 d @} >> |\n"
+"@}\n"
+"lower = \\relative c @{ \\clef bass c2 g | c1 | @}\n"
+"dyn = @{ s1\\p\\< | s1\\f | @}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:307
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" \\upper\n"
+"    \\new Dynamics \\dyn\n"
+"    \\new Staff = \"lower\" \\lower\n"
+"  >>\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:324
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" << \\upper \\dyn >>\n"
+"    \\new Staff = \"lower\" << \\lower \\dyn >>\n"
+"  >>\n"
+"  \\midi @{\n"
+"    \\context @{\n"
+"      \\Voice\n"
+"      \\remove \"Dynamic_performer\"\n"
+"    @}\n"
+"    \\context @{\n"
+"      \\Staff\n"
+"      \\consists \"Dynamic_performer\"\n"
+"    @}\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:334
+msgid ""
+"@code{<< \\upper \\dyn >>} puts the dynamics in a voice of their own, and a "
+"dynamic affects only the notes of its own voice by default.  In the "
+"@code{Staff} context, it reaches every voice of the staff, including the "
+"voices that @code{\\\\} creates.  Some old pieces add "
+"@code{Dynamic_performer} to the @code{Dynamics} context in the @code{\\midi} "
+"block instead, which has no effect in LilyPond 2.26.  Pedal marks in a "
+"@code{Dynamics} context do not reach the MIDI file either (@pxref{Pedals})."
+msgstr ""
+"@code{<< \\upper \\dyn >>} 会把力度记号放在单独的声部中，而力度记号默认只影响"
+"所在声部的音符。在 @code{Staff} 上下文中，力度会作用到该谱表的所有声部，包括 "
+"@code{\\\\} 创建的声部。有些旧乐曲的做法是在 @code{\\midi} 块中把 "
+"@code{Dynamic_performer} 加到 @code{Dynamics} 上下文，这在 LilyPond 2.26 中不"
+"起作用。@code{Dynamics} 上下文中的踏板记号也不会进入 MIDI 文件（参见@ref{踏"
+"板}）。"
+
+#. type: Plain text
+#: midi.texi:344
+msgid ""
+"On its own, LilyPond shortens notes marked staccato, staccatissimo, or "
+"portato, and plays accents and marcato louder.  Slurs, tenuto marks, "
+"ornaments, and tempo words do not affect the MIDI output, and an "
+"appoggiatura plays like any other grace note.  The script "
+"@file{articulate.ly}, which comes with LilyPond, rewrites the music before "
+"it is performed:"
+msgstr ""
+"LilyPond 本身会缩短标有断奏（staccato）、极断奏（staccatissimo）或次断奏"
+"（portato）的音符，并让重音（accent）和强重音（marcato）更响。圆滑线、保持音"
+"记号、装饰音和速度术语不影响 MIDI 输出，长倚音（appoggiatura）也和其他倚音一"
+"样演奏。LilyPond 自带的 @file{articulate.ly} 脚本会在生成 MIDI 之前改写音乐："
+
+#. type: itemize
+#: midi.texi:350
+msgid ""
+"A note that has no slur and no articulation sounds for 7/8 of its value.  "
+"Tenuto notes, and notes under a slur but the last, sound for their full "
+"value."
+msgstr ""
+"既没有圆滑线也没有演奏法记号的音符，发声时长为时值的 7/8。保持音，以及圆滑线"
+"下除最后一个以外的音符，都按完整时值发声。"
+
+#. type: itemize
+#: midi.texi:353
+msgid "Trills, mordents, pralls, and turns are played out."
+msgstr "颤音、下波音、上波音和回音会实际奏出来。"
+
+#. type: itemize
+#: midi.texi:358
+msgid ""
+"The words @samp{rit.}, @samp{rall.}, @samp{poco rit.}, @samp{poco rall.}, "
+"@samp{accel.}, @samp{a tempo}, and @samp{tempo I} change the tempo when they "
+"are written on a note, as in @code{c4^\"rit.\"}."
+msgstr ""
+"@samp{rit.}、@samp{rall.}、@samp{poco rit.}、@samp{poco rall.}、"
+"@samp{accel.}、@samp{a tempo} 和 @samp{tempo I} 这些文字写在音符上时（例如 "
+"@code{c4^\"rit.\"}），会改变速度。"
+
+#. type: itemize
+#: midi.texi:362
+msgid ""
+"Repeats and tremolos written with a colon are unfolded, so "
+"@code{\\unfoldRepeats} is not needed as well, though it does no harm."
+msgstr ""
+"反复和用冒号写的震音都会展开，所以不必再用 @code{\\unfoldRepeats}，不过加上也"
+"无妨。"
+
+#. type: Plain text
+#: midi.texi:365
+msgid "The script changes the score too, so use it only in the MIDI score:"
+msgstr "这个脚本也会改变排出来的乐谱，所以只能用在 MIDI 乐谱中："
+
+#. type: example
+#: midi.texi:369
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\\include \"articulate.ly\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:378
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\key g \\major\n"
+"  \\repeat volta 2 @{\n"
+"    g4 a b( c) |\n"
+"    d4-. d-- b2 |\n"
+"    a2\\trill g |\n"
+"  @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:389
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\articulate\n"
+"  \\new Staff \\music\n"
+"  \\midi @{ \\tempo 4 = 80 @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:398
+msgid ""
+"In the MIDI file, the @samp{g} and @samp{a} without a slur sound for 7/8 of "
+"their value, and the @samp{b} under the slur for its full value.  The "
+"staccato @samp{d} sounds for half its value, the tenuto @samp{d} for its "
+"full value, and the half note @samp{b} for 7/8 of it.  The trill alternates "
+"@samp{b} and @samp{a} in 64th notes from the upper note, and the repeat "
+"plays twice.  @file{ftp/SatieE/Gnossienne/no_2} uses @code{\\articulate} in "
+"a MIDI score in this way."
+msgstr ""
+"在 MIDI 文件中，没有圆滑线的 @samp{g} 和 @samp{a} 发声时长为时值的 7/8，圆滑"
+"线下的 @samp{b} 按完整时值发声。断奏的 @samp{d} 发声时长为时值的一半，保持音"
+"的 @samp{d} 按完整时值发声，二分音符 @samp{b} 则为其时值的 7/8。颤音从上方音"
+"开始，以六十四分音符交替演奏 @samp{b} 和 @samp{a}，反复段落演奏两遍。"
+"@file{ftp/SatieE/Gnossienne/no_2} 就是这样在 MIDI 乐谱中使用 "
+"@code{\\articulate} 的。"
+
+#. type: Plain text
+#: midi.texi:400
+msgid "The script has limits:"
+msgstr "该脚本有以下限制："
+
+#. type: itemize
+#: midi.texi:407
+msgid ""
+"Shortening the notes without a slur suits most music, but legato keyboard or "
+"organ music sounds detached when the source prints few slurs.  To keep such "
+"notes at full length, add @code{#(set! ac:normalFactor '(1 . 1))} after the "
+"@code{\\include}."
+msgstr ""
+"缩短没有圆滑线的音符适合大多数音乐，但如果底本很少标出圆滑线，连奏的键盘或管"
+"风琴音乐听起来就会断断续续。要让这类音符保持完整时值，请在 @code{\\include} "
+"之后加上 @code{#(set! ac:normalFactor '(1 . 1))}。"
+
+#. type: itemize
+#: midi.texi:415
+msgid ""
+"It recognizes tempo words only as plain strings on a note that match "
+"exactly.  It ignores a word in markup, such as @code{\\markup @{ \\italic "
+"\"rit.\" @}}, a word in @code{\\tempo}, such as @code{\\tempo \"rit.\"}, and "
+"a word such as @samp{riten.} or @samp{ritard.}.  A @samp{rit.} or "
+"@samp{rall.} drops the tempo to 60 percent at once, and @samp{poco rit.} to "
+"90 percent, so the music does not slow down gradually."
+msgstr ""
+"该脚本只识别写在音符上、完全匹配的纯文本速度术语。它会忽略 markup 中的文字"
+"（例如 @code{\\markup @{ \\italic \"rit.\" @}}）、@code{\\tempo} 中的文字（例"
+"如 @code{\\tempo \"rit.\"}），以及 @samp{riten.} 或 @samp{ritard.} 之类的写"
+"法。@samp{rit.} 或 @samp{rall.} 会立刻把速度降到 60%，@samp{poco rit.} 则降"
+"到 90%，因此音乐不会逐渐放慢。"
+
+#. type: itemize
+#: midi.texi:425
+msgid ""
+"It works out the tempo that a word such as @samp{rit.} or @samp{a tempo} "
+"gives from the last @code{\\tempo} with a metronome value in the music, or "
+"else from 60 quarter notes per minute, and not from the tempo of the "
+"@code{\\midi} block, at which the MIDI file still starts.  Where the source "
+"prints only a word, set the tempo in the music of the MIDI score with a "
+"property instead, since a @code{\\tempo} at the moment of the word would "
+"conflict with it.  The value is in whole notes per minute, here 80 quarter "
+"notes:"
+msgstr ""
+"该脚本根据音乐中最后一个带节拍器数值的 @code{\\tempo}（没有的话就按每分钟 60 "
+"个四分音符）推算 @samp{rit.}、@samp{a tempo} 这类文字对应的速度，而不是根据 "
+"@code{\\midi} 块中的速度，尽管 MIDI 文件开头用的仍是后者。底本只印了文字时，"
+"应改为在 MIDI 乐谱的音乐中用属性设置速度，因为在文字所在的同一时刻写 "
+"@code{\\tempo} 会与该文字冲突。属性值的单位是每分钟的全音符数，下例为每分钟 "
+"80 个四分音符："
+
+#. type: example
+#: midi.texi:431
+#, no-wrap
+msgid ""
+"\\new Staff <<\n"
+"  @{ \\set Score.tempoWholesPerMinute = #80/4 @}\n"
+"  \\music\n"
+">>\n"
+msgstr ""
+
+#. type: itemize
+#: midi.texi:437
+msgid ""
+"A fingering makes a note sound for its full value.  With a staccato too, the "
+"one written last counts, so @code{e-.-3} sounds for its full value and "
+"@code{e-3-.} for half of it."
+msgstr ""
+"带指法的音符会奏满时值。如果同时标了断奏，则以写在后面的那个为准："
+"@code{e-.-3} 奏满时值，@code{e-3-.} 只奏一半。"
+
+#. type: itemize
+#: midi.texi:440
+msgid "Fermatas and breath marks have no effect."
+msgstr "延长记号和换气记号不起作用。"
+
+#. type: itemize
+#: midi.texi:445
+msgid ""
+"A trill starts on the upper note, which it takes from the key signature.  It "
+"ignores an accidental printed with the trill, including the auxiliary note "
+"of @code{\\pitchedTrill}."
+msgstr ""
+"颤音从上方音开始，上方音由调号决定。该脚本会忽略颤音上标注的变音记号，包括 "
+"@code{\\pitchedTrill} 的辅助音。"
+
+#. type: section
+#: midi.texi:448
+#, no-wrap
+msgid "Channels and stereo position"
+msgstr "通道与立体声声像"
+
+#. type: Plain text
+#: midi.texi:452
+msgid ""
+"Each staff gets a MIDI track and channel of its own.  The instrument can "
+"change in the middle of a staff, for example between pizzicato and arco:"
+msgstr ""
+"每个谱表都有自己的 MIDI 音轨和通道。乐器可以在谱表中途切换，例如在拨奏"
+"（pizzicato）和拉奏（arco）之间切换："
+
+#. type: example
+#: midi.texi:467
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\with @{ midiInstrument = \"violin\" @}\n"
+"  \\relative c'' @{\n"
+"    c4 d e f |\n"
+"    \\set Staff.midiInstrument = \"pizzicato strings\"\n"
+"    g4-\"pizz.\" g g g |\n"
+"    \\set Staff.midiInstrument = \"violin\"\n"
+"    c1-\"arco\" |\n"
+"  @}\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:474
+msgid ""
+"MIDI has 16 channels, and channel 10 is for percussion, so in a score of "
+"more than 15 staves some staves share a channel, and with it the instrument, "
+"and LilyPond warns @samp{MIDI channel wrapped around}.  Setting "
+"@code{midiChannelMapping} in the @code{Score} context gives each instrument "
+"a channel instead of each staff:"
+msgstr ""
+"MIDI 有 16 个通道，其中通道 10 留给打击乐，因此在超过 15 个谱表的总谱中，有些"
+"谱表会共用通道，从而也共用乐器，LilyPond 会给出警告 @samp{MIDI channel "
+"wrapped around}。在 @code{Score} 上下文中设置 @code{midiChannelMapping}，可以"
+"改为按乐器而不是按谱表分配通道："
+
+#. type: example
+#: midi.texi:482
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    midiChannelMapping = #'instrument\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:488
+msgid ""
+"Staves of the same instrument then share the settings of the channel, such "
+"as the stereo position.  With the default mapping, @code{midiPanPosition} "
+"places each staff between -1, on the left, and 1, on the right:"
+msgstr ""
+"这样同一乐器的多个谱表会共用该通道的设置，例如立体声声像。使用默认映射时，"
+"@code{midiPanPosition} 把每个谱表放在 -1（最左）到 1（最右）之间："
+
+#. type: example
+#: midi.texi:513
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  <<\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"violin\"\n"
+"      midiPanPosition = #-0.6\n"
+"    @} \\relative c'' @{ e4 f g a | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"violin\"\n"
+"      midiPanPosition = #-0.2\n"
+"    @} \\relative c'' @{ c4 d e f | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"viola\"\n"
+"      midiPanPosition = #0.2\n"
+"    @} \\relative c' @{ \\clef alto g4 a b c | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"cello\"\n"
+"      midiPanPosition = #0.6\n"
+"    @} \\relative c @{ \\clef bass c4 f g c, | @}\n"
+"  >>\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:519
+msgid ""
+"Whether a player follows the stereo position and similar settings depends on "
+"the player.  @file{ftp/HaydnFJ/O1/op1_1} sets @code{midiInstrument}, "
+"@code{midiPanPosition}, and @code{midiMaximumVolume} for each staff of a "
+"string quartet."
+msgstr ""
+"播放器是否遵循立体声声像等设置，取决于播放器本身。@file{ftp/HaydnFJ/O1/"
+"op1_1} 为一首弦乐四重奏的每个谱表都设置了 @code{midiInstrument}、"
+"@code{midiPanPosition} 和 @code{midiMaximumVolume}。"
+
+#. type: section
+#: midi.texi:521
+#, no-wrap
+msgid "Ornaments and grace notes"
+msgstr "装饰音与倚音"
+
+#. type: Plain text
+#: midi.texi:527
+msgid ""
+"Without the articulate script, LilyPond ignores ornaments such as "
+"@code{\\trill}, @code{\\mordent}, @code{\\prall}, and @code{\\turn}.  It "
+"plays every grace note, including that of an @code{\\appoggiatura}, just "
+"before the beat, and takes its time from the note before."
+msgstr ""
+"不使用 articulate 脚本时，LilyPond 会忽略 @code{\\trill}、@code{\\mordent}、"
+"@code{\\prall} 和 @code{\\turn} 等装饰音。所有倚音（包括 "
+"@code{\\appoggiatura} 的倚音）都会紧接在拍点之前演奏，占用前一个音符的时值。"
+
+#. type: Plain text
+#: midi.texi:531
+msgid ""
+"When neither LilyPond nor the articulate script plays an ornament as the "
+"piece needs, write it out for MIDI with tags, and remove from each score the "
+"music tagged for the other:"
+msgstr ""
+"如果 LilyPond 和 articulate 脚本都不能按乐曲的需要演奏某个装饰音，就用标签为 "
+"MIDI 把它完整写出来，并从每个乐谱中删去带有另一个乐谱标签的音乐："
+
+#. type: example
+#: midi.texi:542
+#, no-wrap
+msgid ""
+"melody = \\relative c'' @{\n"
+"  \\key f \\major\n"
+"  c4 a\n"
+"  \\tag #'layout @{ bes2\\trill @}\n"
+"  \\tag #'midi @{ \\repeat unfold 8 @{ c32 bes @} @}\n"
+"  | a1 |\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:548
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\removeWithTag #'midi\n"
+"  \\new Staff \\melody\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:554
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\removeWithTag #'layout\n"
+"  \\new Staff \\melody\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:558
+msgid ""
+"@file{ftp/ChopinFF/O28/Chop-28-18} writes out a trill for its MIDI score in "
+"the same way, and selects the music with @code{\\keepWithTag}."
+msgstr ""
+"@file{ftp/ChopinFF/O28/Chop-28-18} 也用同样的方法为 MIDI 乐谱写出颤音，并用 "
+"@code{\\keepWithTag} 选取音乐。"
+
+#. type: section
+#: midi.texi:560
+#, no-wrap
+msgid "Tempo changes and fermatas"
+msgstr "速度变化与延长记号"
+
+#. type: Plain text
+#: midi.texi:565
+msgid ""
+"LilyPond does not play a ritardando or a fermata.  Write the changes of "
+"tempo as @code{\\tempo} commands in a variable of @code{\\skip} durations, "
+"and add it to the first staff of the MIDI score:"
+msgstr ""
+"LilyPond 不会演奏出渐慢或延长记号的效果。把速度变化写成 @code{\\tempo} 命令，"
+"放在一个由 @code{\\skip} 时值组成的变量里，再把这个变量加到 MIDI 乐谱的第一个"
+"谱表上："
+
+#. type: example
+#: midi.texi:574
+#, no-wrap
+msgid ""
+"melody = \\relative c'' @{\n"
+"  \\tempo \"Andante\"\n"
+"  c4 d e f | g4 f e d | c4 d e2\\fermata | c1 |\n"
+"  \\fine\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:585
+#, no-wrap
+msgid ""
+"midiTempo = @{\n"
+"  \\skip 1\n"
+"  \\tempo 4 = 80 \\skip 4\n"
+"  \\tempo 4 = 72 \\skip 4\n"
+"  \\tempo 4 = 66 \\skip 4\n"
+"  \\tempo 4 = 60 \\skip 4\n"
+"  \\tempo 4 = 88 \\skip 2\n"
+"  \\tempo 4 = 44 \\skip 2\n"
+"  \\tempo 4 = 88 \\skip 1\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:590
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\melody\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:595
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff << \\midiTempo \\melody >>\n"
+"  \\midi @{ \\tempo 4 = 88 @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:603
+msgid ""
+"Bar 2 slows down beat by beat, bar 3 returns to the first tempo, and the "
+"note under the fermata plays at half the tempo.  The changes apply to every "
+"staff.  The variable goes in a staff rather than beside the staves, which "
+"would give an empty MIDI track.  The tempo at the start goes in the "
+"@code{\\midi} block, because a @code{\\tempo} with a value at the same "
+"moment as the word in the music conflicts with it."
+msgstr ""
+"第 2 小节逐拍放慢，第 3 小节回到最初的速度，延长记号下的音符以一半的速度演"
+"奏。这些变化作用于所有谱表。这个变量要放在某个谱表里，而不是与各谱表并列，否"
+"则会多出一个空的 MIDI 音轨。开头的速度写在 @code{\\midi} 块中，因为音乐中与文"
+"字同一时刻出现带数值的 @code{\\tempo} 会与该文字冲突。"
+
+#. type: Plain text
+#: midi.texi:614
+msgid ""
+"@code{\\sustainOn} and @code{\\sustainOff} reach the MIDI file as events of "
+"the sustain pedal, and @code{\\sostenutoOn}, @code{\\sostenutoOff}, "
+"@code{\\unaCorda}, and @code{\\treCorde} as events of the sostenuto and soft "
+"pedals.  Such an event applies to one MIDI channel, so a pedal in the staff "
+"of the right hand does not affect the left hand.  Pedal marks in a "
+"@code{Dynamics} context do not reach the MIDI file at all.  In the MIDI "
+"score, add the pedal variable to both staves:"
+msgstr ""
+"@code{\\sustainOn} 和 @code{\\sustainOff} 会作为延音踏板事件写入 MIDI 文件，"
+"@code{\\sostenutoOn}、@code{\\sostenutoOff}、@code{\\unaCorda} 和 "
+"@code{\\treCorde} 则作为持音踏板和弱音踏板事件写入。这类事件只作用于一个 "
+"MIDI 通道，因此右手谱表中的踏板不会影响左手。@code{Dynamics} 上下文中的踏板记"
+"号根本不会进入 MIDI 文件。在 MIDI 乐谱中，要把踏板变量同时加到两个谱表上："
+
+#. type: example
+#: midi.texi:623
+#, no-wrap
+msgid ""
+"upper = \\relative c'' @{ c4 d e f | g1 | @}\n"
+"lower = \\relative c @{ \\clef bass c2 g | c1 | @}\n"
+"pedal = @{\n"
+"  s1\\sustainOn | s2.\\sustainOff\\sustainOn s4\\sustainOff |\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:631
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" << \\upper \\pedal >>\n"
+"    \\new Staff = \"lower\" << \\lower \\pedal >>\n"
+"  >>\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:636
+msgid ""
+"@file{ftp/ChopinFF/O28/Chop-28-16} prints its pedal marks in a "
+"@code{Dynamics} context, and adds the same variable to both hands in its "
+"MIDI score."
+msgstr ""
+"@file{ftp/ChopinFF/O28/Chop-28-16} 在 @code{Dynamics} 上下文中印出踏板记号，"
+"并在 MIDI 乐谱中把同一个变量加到左右手的谱表上。"
+
+#. type: Plain text
+#: midi.texi:643
+msgid ""
+"Enter unpitched percussion in a @code{DrumStaff} with @code{\\drummode}.  "
+"LilyPond sends it to channel 10 and maps the names of the drums to the "
+"percussion keys of General MIDI:"
+msgstr ""
+"无固定音高的打击乐用 @code{\\drummode} 写在 @code{DrumStaff} 中。LilyPond 会"
+"把它发送到通道 10，并把鼓的名称映射到 General MIDI 的打击乐键位："
+
+#. type: example
+#: midi.texi:654
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new DrumStaff \\drummode @{\n"
+"    bd4 hh sn hh | bd4 bd sn4 cymc |\n"
+"  @}\n"
+"  \\layout @{ @}\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:659
+msgid ""
+"Leave the @code{midiInstrument} of a @code{DrumStaff} at its default.  "
+"Another instrument moves the staff off channel 10, and the drums then play "
+"as pitched notes.  Timpani and other pitched percussion go on an ordinary "
+"@code{Staff} (@pxref{Instruments})."
+msgstr ""
+"@code{DrumStaff} 的 @code{midiInstrument} 请保持默认值。改成其他乐器会让该谱"
+"表离开通道 10，鼓就会被当作有音高的音符来演奏。定音鼓等有固定音高的打击乐器写"
+"在普通的 @code{Staff} 上（参见@ref{乐器}）。"
+
+#. type: chapter
+#: development.texi:3
+#, no-wrap
+msgid "Development environment"
+msgstr "开发环境"
+
+#. type: Plain text
+#: development.texi:9
+msgid ""
+"The @uref{https://nixos.org/, Nix} @uref{https://nix.dev/concepts/"
+"flakes.html, flake} at the root of the repository sets up an environment for "
+"working on the archive.  You do not need it to contribute: any installation "
+"of LilyPond is enough."
+msgstr ""
+"仓库根目录下的 @uref{https://nixos.org/, Nix} @uref{https://nix.dev/concepts/"
+"flakes.html, flake} 提供了一套用于曲库开发的环境。贡献并不需要它：用任何方式"
+"安装的 LilyPond 都可以。"
+
+#. type: section
+#: development.texi:16 development.texi:18 development.texi:19
+#, no-wrap
+msgid "Shell"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "LilyPond and the other programs of the flake."
+msgstr "flake 中的 LilyPond 及其他程序。"
+
+#. type: section
+#: development.texi:16 development.texi:32 development.texi:33
+#, no-wrap
+msgid "Piece command"
+msgstr "piece 命令"
+
+#. type: menuentry
+#: development.texi:16
+msgid "Engraving and upgrading single pieces."
+msgstr "排版和升级单首乐曲。"
+
+#. type: section
+#: development.texi:16 development.texi:121 development.texi:122
+#, no-wrap
+msgid "Formatting"
+msgstr "格式化"
+
+#. type: menuentry
+#: development.texi:16
+msgid "What @command{nix fmt} does."
+msgstr "@command{nix fmt} 会做什么。"
+
+#. type: section
+#: development.texi:16 development.texi:152 development.texi:153
+#, no-wrap
+msgid "Checks"
+msgstr "检查"
+
+#. type: menuentry
+#: development.texi:16
+msgid "What @command{nix flake check} tests."
+msgstr "@command{nix flake check} 会测试什么。"
+
+#. type: section
+#: development.texi:16 development.texi:165 development.texi:166
+#, no-wrap
+msgid "Manual"
+msgstr "构建手册"
+
+#. type: menuentry
+#: development.texi:16
+msgid "How to build this manual."
+msgstr "如何构建本手册。"
+
+#. type: Plain text
+#: development.texi:25
+msgid ""
+"@samp{nix develop} enters a shell with LilyPond, its tools such as "
+"@command{convert-ly}, and the programs that the build needs.  With "
+"@uref{https://direnv.net/, direnv}, @samp{direnv allow} loads the shell "
+"whenever you enter the repository."
+msgstr ""
+"@samp{nix develop} 会进入一个 shell，其中有 LilyPond 及其附带的 "
+"@command{convert-ly} 等工具，以及构建所需的程序。如果用 @uref{https://"
+"direnv.net/, direnv}，执行一次 @samp{direnv allow} 后，每次进入仓库都会自动加"
+"载这个 shell。"
+
+#. type: Plain text
+#: development.texi:31
+msgid ""
+"The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that the "
+"official LilyPond binaries bundle.  DejaVu draws the characters that TeX "
+"Gyre lacks, such as Cyrillic and music signs in text, and the IPA fonts draw "
+"Japanese text.  LilyPond in the shell ignores the fonts of the host, so a "
+"score engraves the same on every machine."
+msgstr ""
+"flake 从 Nixpkgs 获取 LilyPond，并加入官方 LilyPond 二进制包自带的 TeX Gyre "
+"字体。TeX Gyre 缺少的字符（例如西里尔字母和文本中的音乐符号）由 DejaVu 补上，"
+"日文则用 IPA 字体。shell 中的 LilyPond 不使用宿主机上的字体，所以同一份乐谱在"
+"任何机器上排出来都一样。"
+
+#. type: Plain text
+#: development.texi:41
+msgid ""
+"The shell provides @command{piece}, which @samp{nix run .#piece --} also "
+"runs.  It writes PDF and MIDI files to @file{engraved/}, or to the directory "
+"that @option{--output} names, of the scores that the archive engraves "
+"(@pxref{Pieces}), with the composers of the catalog as the archive gives "
+"them.  A path names a piece, a LilyPond file of one, or a directory under "
+"@file{ftp/} such as a composer or an opus."
+msgstr ""
+"shell 提供了 @command{piece} 命令，用 @samp{nix run .#piece --} 也能运行它。"
+"它为曲库要排版的乐谱文件（参见@ref{排版乐曲}）生成 PDF 和 MIDI 文件，写到 "
+"@file{engraved/} 或 @option{--output} 指定的目录中，作曲家名字与曲库一样取自"
+"名录。路径可以指向一首乐曲、乐曲中的一个 LilyPond 文件，或者 @file{ftp/} 下的"
+"一个目录（例如某位作曲家或某个作品号）。"
+
+#. type: example
+#: development.texi:46
+#, no-wrap
+msgid ""
+"piece engrave ftp/BachJS/BWV776/bach-invention-05\n"
+"piece build ftp/BachJS/BWV776/bach-invention-05\n"
+"piece upgrade ftp/BurgmullerJFF/O100\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:54
+msgid ""
+"@samp{piece engrave} runs the LilyPond of the shell directly, which is "
+"faster.  @samp{piece build} engraves each piece with @samp{nix build} in the "
+"Nix sandbox, as CI does, and so gives the most accurate result.  Nix sees "
+"only the files that Git tracks.  The same build is available without "
+"@command{piece}, with the output linked at @file{result}.  A directory name "
+"that contains a dot is quoted."
+msgstr ""
+"@samp{piece engrave} 直接运行 shell 中的 LilyPond，速度更快。@samp{piece "
+"build} 像 CI 一样在 Nix 沙箱中用 @samp{nix build} 排版每首乐曲，因此结果最准"
+"确。Nix 只能看到 Git 跟踪的文件。不用 @command{piece} 也能做同样的构建，输出"
+"会链接到 @file{result}。目录名含点号时要加引号。"
+
+#. type: example
+#: development.texi:58
+#, no-wrap
+msgid ""
+"nix build .#ftp.BachJS.BWV776.bach-invention-05\n"
+"nix build '.#ftp.BachJS.\"Nun_komm.28\"'\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:67
+msgid ""
+"@samp{piece upgrade} converts each file of each piece with @command{convert-"
+"ly} to the release of LilyPond in the flake, unless the file is at that "
+"release already, and a file without @code{\\version} from the lowest version "
+"in the piece.  It formats each converted file as @samp{nix fmt} does and "
+"then engraves the piece.  The diff and the PDFs need review before a commit, "
+"as @command{convert-ly} cannot convert every construct and a converted piece "
+"can engrave differently."
+msgstr ""
+"@samp{piece upgrade} 用 @command{convert-ly} 把每首乐曲的每个文件转换到 "
+"flake 中的 LilyPond 版本，已经是该版本的文件除外；没有 @code{\\version} 的文"
+"件从该乐曲中最低的版本开始转换。随后，它按 @samp{nix fmt} 的规则格式化转换后"
+"的文件，再排版该乐曲。提交前需要检查 diff 和 PDF，因为 @command{convert-ly} "
+"无法转换所有语法结构，而且转换后的乐曲排版结果可能不同。"
+
+#. type: Plain text
+#: development.texi:74
+msgid ""
+"With @option{--changed=@var{base}} in place of paths, @samp{piece engrave} "
+"and @samp{piece build} take the pieces whose LilyPond files, or the files "
+"that their symbolic links lead to, differ from where the work tree branched "
+"from @var{base}, counting uncommitted and untracked files, and report and "
+"skip each piece that does not declare the series of the LilyPond in the "
+"flake."
+msgstr ""
+"如果不给路径，而是用 @option{--changed=@var{base}}，@samp{piece engrave} 和 "
+"@samp{piece build} 会把工作区与它从 @var{base} 分出时的状态相比较，选取 "
+"LilyPond 文件（或其符号链接指向的文件）有改动的乐曲，未提交和未跟踪的文件也算"
+"在内；没有声明与 flake 中 LilyPond 相同的版本系列的乐曲会被报告并跳过。"
+
+#. type: example
+#: development.texi:77
+#, no-wrap
+msgid "piece build --changed=origin/master\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:82
+msgid ""
+"An upgrade changes no music, and a correction found during one goes in a "
+"commit of its own (@pxref{Commit messages}).  Problems that old pieces often "
+"have:"
+msgstr ""
+"升级不应改变音乐内容；升级时发现需要修正的地方，要单独提交一个 commit（参见 "
+"@ref{commit message 规范}）。旧乐曲常见的问题有："
+
+#. type: itemize
+#: development.texi:90
+msgid ""
+"@samp{piece upgrade} cannot convert a piece that has no @code{\\version} "
+"statement.  Add one with a guess, such as the release of LilyPond that was "
+"current when the piece was published, by the date in its @code{footer}, and "
+"run @samp{piece upgrade} again.  If the conversion fails, try another "
+"release."
+msgstr ""
+"@samp{piece upgrade} 无法转换没有 @code{\\version} 语句的乐曲。可以先猜一个版"
+"本补上，例如根据 @code{footer} 中的日期，填写乐曲发布时最新的 LilyPond 版本，"
+"然后重新运行 @samp{piece upgrade}。如果转换失败，再换一个版本试试。"
+
+#. type: itemize
+#: development.texi:99
+msgid ""
+"A file in relative mode written for LilyPond 1.8 or earlier stops the "
+"conversion with @samp{Not smart enough to convert #(ly:set-option 'old-"
+"relative)}.  @samp{convert-ly --edit @var{file}} converts it as far as it "
+"can, adds that line, and keeps the original as a backup whose name ends in "
+"@samp{~}.  Remove the line and the backup, run @samp{piece upgrade} again, "
+"and compare every octave with the source, as the old relative mode set some "
+"octaves differently."
+msgstr ""
+"为 LilyPond 1.8 或更早版本编写的相对模式文件会让转换中止，并报错 @samp{Not "
+"smart enough to convert #(ly:set-option 'old-relative)}。@samp{convert-ly --"
+"edit @var{file}} 会尽可能转换该文件，加上这一行，并把原文件保留为以 @samp{~} "
+"结尾的备份。请删掉这一行和备份，再次运行 @samp{piece upgrade}，并把每个八度都"
+"与底本核对，因为旧的相对模式对某些八度的处理不同。"
+
+#. type: itemize
+#: development.texi:104
+msgid ""
+"@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
+"about the TeX command @code{\\footnotesize} in the tagline of some old "
+"pieces, and leaves the tagline as it is."
+msgstr ""
+"对于某些旧乐曲 tagline 中的 TeX 命令 @code{\\footnotesize}，@command{convert-"
+"ly} 会警告 @samp{Not smart enough to convert \\footnote}，并保持该 tagline 不"
+"变。"
+
+#. type: itemize
+#: development.texi:109
+msgid ""
+"@command{convert-ly} edits the text of a file without parsing it, so it also "
+"rewrites commands in comments, and a command in a comment can stop the "
+"conversion.  Check the comments in the diff."
+msgstr ""
+"@command{convert-ly} 不解析文件，而是直接编辑文本，所以也会改掉注释中的命令，"
+"而注释中的命令可能让转换中止。请检查 diff 中的注释。"
+
+#. type: itemize
+#: development.texi:112
+msgid "Remove a file that the piece no longer uses with @samp{git rm}."
+msgstr "用 @samp{git rm} 删除乐曲不再使用的文件。"
+
+#. type: Plain text
+#: development.texi:120
+msgid ""
+"For each pull request, CI builds with @samp{piece build} every piece whose "
+"LilyPond files the pull request changes and that declares the same stable "
+"series as the LilyPond in the flake, and fails if LilyPond fails.  A changed "
+"piece that declares an older version is reported and skipped, so that a "
+"correction to an old piece does not require its upgrade.  CI keeps the PDFs "
+"of each run as the @samp{engraved} artifact."
+msgstr ""
+"对于每个 PR，如果某首乐曲的 LilyPond 文件在这个 PR 中有改动，并且该乐曲声明的"
+"稳定版本系列与 flake 中的 LilyPond 相同，CI 就会用 @samp{piece build} 构建"
+"它；LilyPond 出错时 CI 也会失败。有改动的乐曲如果声明的是较旧版本，CI 会报告"
+"并跳过它，这样修正旧乐曲时就不必顺带升级。CI 会把每次运行生成的 PDF 保存为名"
+"为 @samp{engraved} 的 artifact。"
+
+#. type: Plain text
+#: development.texi:132
+msgid ""
+"@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
+"JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
+"@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/, python-"
+"ly}, the library behind Frescobaldi, which reindents a file, breaks lines at "
+"braces, and removes trailing whitespace without changing the music.  Then "
+"@command{sed} gives each LilyPond file LF line endings, no blank lines at "
+"the end, and a final newline.  The shell also provides the @command{ly} "
+"command."
+msgstr ""
+"@samp{nix fmt} 会格式化 Nix、Markdown、TOML、YAML、shell、Scheme、"
+"JavaScript、CSS 和 LilyPond 文件。对于 LilyPond 文件，它运行 @uref{https://"
+"pypi.org/project/python-ly/, python-ly}（Frescobaldi 底层使用的库）中的 "
+"@samp{ly reformat}，在不改变音乐内容的前提下重新缩进文件、在花括号处换行并删"
+"除行尾空白。随后 @command{sed} 会把每个 LilyPond 文件的换行符改为 LF，去掉末"
+"尾空行，并补上结尾换行。shell 还提供 @command{ly} 命令。"
+
+#. type: Plain text
+#: development.texi:138
+msgid ""
+"For the Texinfo files, which have no formatter, @file{flake/format-"
+"texinfo.awk} fills each paragraph to 72 columns, as in the manuals of GNU "
+"Emacs and glibc, removes trailing whitespace and the blank lines at the end, "
+"and adds a final newline.  It leaves @file{doc/fdl.texi}, the license as the "
+"FSF publishes it, alone."
+msgstr ""
+"Texinfo 文件没有格式化工具，因此由 @file{flake/format-texinfo.awk} 处理：像 "
+"GNU Emacs 和 glibc 的手册那样把每个段落按 72 列折行，删除行尾空白和末尾空行，"
+"并补上结尾换行。它不会改动 @file{doc/fdl.texi}，也就是 FSF 发布的许可证原文。"
+
+#. type: Plain text
+#: development.texi:144
+msgid ""
+"For the Scheme files of the catalog and the website, Emacs in batch mode "
+"runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
+"each file as Scheme mode does, with the forms of Guile added, and keeps the "
+"line breaks.  The Scheme files of the pieces, which LilyPond loads, stay as "
+"their typesetters wrote them."
+msgstr ""
+"名录和网站的 Scheme 文件由批处理模式下的 Emacs 运行 @file{flake/indent-"
+"scheme.el} 来缩进，Guix 也是这样缩进自己的代码的。它按 Scheme 模式的规则（外"
+"加 Guile 特有的语法形式）重新缩进每个文件，并保留原有的换行。乐曲中由 "
+"LilyPond 加载的 Scheme 文件则保持制谱者写的原样。"
+
+#. type: Plain text
+#: development.texi:148
+msgid ""
+"Biome formats the JavaScript and CSS files of the website.  The Markdown "
+"files go to rumdl instead, which keeps two spaces after a full stop, as "
+"@file{.rumdl.toml} sets."
+msgstr ""
+"网站的 JavaScript 和 CSS 文件由 Biome 格式化。Markdown 文件交给 rumdl 处理，"
+"它按照 @file{.rumdl.toml} 的设置保留句号后的两个空格。"
+
+#. type: Plain text
+#: development.texi:151
+msgid ""
+"Git checks out the formatted files with LF line endings on every system, as "
+"@file{.gitattributes} sets."
+msgstr ""
+"按照 @file{.gitattributes} 的设置，Git 在所有系统上检出的格式化文件都使用 LF "
+"换行符。"
+
+#. type: Plain text
+#: development.texi:161
+msgid ""
+"@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
+"finds a problem in a shell script.  It also engraves a short score to check "
+"that LilyPond finds its fonts, tests @command{lint-commits} and "
+"@command{piece}, builds and checks this manual, and builds five pieces and "
+"the website around them.  CI runs it on GNU/Linux and macOS for each pull "
+"request and each push to master."
+msgstr ""
+"如果有文件没有格式化，或者 ShellCheck 在 shell 脚本中发现了问题，@samp{nix "
+"flake check} 就会失败。它还会排版一小段乐谱，检查 LilyPond 能否找到字体；测"
+"试 @command{lint-commits} 和 @command{piece}；构建并检查本手册；并构建五首乐"
+"曲和包含它们的网站。CI 在 GNU/Linux 和 macOS 上，对每个 PR 以及每次推送到 "
+"master 运行这项检查。"
+
+#. type: Plain text
+#: development.texi:164
+msgid ""
+"CI also runs @command{lint-commits} on the commits of each pull request, as "
+"described in @ref{Commit messages}."
+msgstr ""
+"CI 还会对每个 PR 中的 commit 运行 @command{lint-commits}，详见 @ref{commit "
+"message 规范}。"
+
+#. type: Plain text
+#: development.texi:179
+msgid ""
+"@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
+"@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
+"Texinfo, and @samp{info doc/build/mutopia.info} opens it.  The build fails "
+"on any warning of @command{makeinfo}, and @samp{make --directory=doc check} "
+"checks the manual the same way without writing output.  @samp{make --"
+"directory=doc pdf} builds @file{mutopia.pdf} there with @command{texi2pdf} "
+"and TeX, and @samp{make --directory=doc clean} removes @file{doc/build/}.  "
+"The shell provides @command{makeinfo}, @command{info}, TeX, and po4a.  "
+"@samp{nix build .#manual} builds all three and the HTML manual of each "
+"translation with the same programs, runs the check, and installs them into "
+"@file{result/}."
+msgstr ""
+"@samp{make --directory=doc} 用 GNU Texinfo 的 @command{makeinfo} 把本手册构建"
+"为 @file{doc/build/} 中的 @file{mutopia.info} 和 @file{mutopia.html}，可以用 "
+"@samp{info doc/build/mutopia.info} 打开。@command{makeinfo} 只要有任何警告，"
+"构建就会失败；@samp{make --directory=doc check} 以相同方式检查手册，但不生成"
+"输出文件。@samp{make --directory=doc pdf} 用 @command{texi2pdf} 和 TeX 在该目"
+"录中构建 @file{mutopia.pdf}，@samp{make --directory=doc clean} 则删除 "
+"@file{doc/build/}。shell 提供 @command{makeinfo}、@command{info}、TeX 和 "
+"po4a。@samp{nix build .#manual} 用同样的程序构建这三种格式以及每种译文的 "
+"HTML 手册，运行检查，并把它们安装到 @file{result/}。"
+
+#. type: Plain text
+#: development.texi:197
+msgid ""
+"The translations of this manual are in @file{doc/po/}, one PO file for each "
+"language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
+"the text in @file{doc/po/mutopia.pot}.  The build writes the Texinfo files "
+"of each translation into @file{doc/build/@var{lang}/} with @uref{https://"
+"po4a.org/, po4a} and builds its HTML manual there.  @file{doc/po4a.cfg} "
+"lists the Texinfo files for po4a, so a new file of the manual needs a line "
+"there.  Text without a translation stays in English.  So do the license and "
+"the copyright and license notices at the start of the manual, since the "
+"license requires their original text.  After a change of the English text, "
+"@samp{make --directory=doc update-po} updates the template and the PO files, "
+"where the new and changed text shows in English until a translator updates "
+"it.  @samp{msginit --input=doc/po/mutopia.pot --locale=@var{lang} --output-"
+"file=doc/po/@var{lang}.po} starts a new language of the manual.  A language "
+"of the website needs an entry in the languages of @file{site/haunt.scm} and "
+"the text of its pages in @file{site/translations/@var{lang}.scm} "
+"(@pxref{Website})."
+msgstr ""
+"本手册的译文位于 @file{doc/po/}，每种语言一个 PO 文件（例如简体中文为 "
+"@file{zh_CN.po}），内容是 @file{doc/po/mutopia.pot} 中各条文本的译文。构建时"
+"会用 @uref{https://po4a.org/, po4a} 把每种译文的 Texinfo 文件写到 @file{doc/"
+"build/@var{lang}/}，再在那里构建该译文的 HTML 手册。@file{doc/po4a.cfg} 列出"
+"了 po4a 要处理的 Texinfo 文件，因此给手册新增文件时，需要在其中添加一行。没有"
+"译文的文本保持英文。许可证以及手册开头的版权声明和许可声明也保持英文，因为许"
+"可证要求保留它们的原文。英文原文修改后，@samp{make --directory=doc update-"
+"po} 会更新模板和 PO 文件，新增和改动的文本在译者更新之前以英文显示。"
+"@samp{msginit --input=doc/po/mutopia.pot --locale=@var{lang} --output-"
+"file=doc/po/@var{lang}.po} 可以为手册新增一种语言。要给网站增加一种语言，需要"
+"在 @file{site/haunt.scm} 的语言列表中添加一项，并在 @file{site/translations/"
+"@var{lang}.scm} 中提供页面文本（参见@ref{构建网站}）。"
+
+#. type: Plain text
+#: development.texi:209
+msgid ""
+"A translation keeps code and other literal text in English and translates a "
+"node name the same way wherever it appears, since the menus and cross-"
+"references must name the node as its @code{@@node} line does.  After each "
+"node that a translation renames, the build adds an anchor with its English "
+"name, which a cross-reference in text without a translation names.  "
+"@command{makeinfo} takes its own words, such as Next and Table of Contents, "
+"in the language of a translation from @file{doc/document-strings.pm}, since "
+"GNU Texinfo has no Chinese translation of them and needs a locale other than "
+"C for its translations, which the Nix sandbox lacks.  The words of "
+"@code{@@xref} and @code{@@pxref}, such as ``see'', stay in English, so a "
+"Chinese cross-reference is @code{@@ref} after a Chinese word for ``see''."
+msgstr ""
+"翻译时，代码和其他字面文本保留英文；同一个节点名无论出现在哪里都要译成同一个"
+"名字，因为菜单和交叉引用必须与 @code{@@node} 行中的节点名一致。对于译文中改了"
+"名的每个节点，构建会在它后面加一个英文名的锚点，供未翻译文本中的交叉引用使"
+"用。在译文中，@command{makeinfo} 自己生成的文字（例如 Next 和 Table of "
+"Contents）取自 @file{doc/document-strings.pm}，因为 GNU Texinfo 没有这些文字"
+"的中文翻译，而且它的翻译需要 C 以外的 locale，而 Nix 沙箱中没有这样的 "
+"locale。@code{@@xref} 和 @code{@@pxref} 中的文字（例如“see”）仍是英文，因此中"
+"文交叉引用写成“参见”后接 @code{@@ref}。"
+
+#. type: chapter
+#: building.texi:3
+#, no-wrap
+msgid "Building the archive and the website"
+msgstr "构建曲库与网站"
+
+#. type: Plain text
+#: building.texi:10
+msgid ""
+"The @file{Makefile} at the root engraves every piece and builds the website "
+"into @file{dist/}, which is deployed as static files.  It needs LilyPond, "
+"zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext on the "
+"@env{PATH}, and miniserve for @samp{make serve}, which the shell of the "
+"flake provides (@pxref{Shell}):"
+msgstr ""
+"根目录下的 @file{Makefile} 会排版所有乐曲，并把网站以静态文件的形式构建到 "
+"@file{dist/}，用于部署。这个 Makefile 要求 @env{PATH} 中有 LilyPond、zip、"
+"Guile、Haunt、Pagefind、makeinfo，以及 po4a 和 gettext；@samp{make serve} 还"
+"需要 miniserve，这些程序都由 flake 的 shell 提供（参见 @ref{Shell}）："
+
+#. type: example
+#: building.texi:13
+#, no-wrap
+msgid "nix develop --command make --jobs=\"$(nproc)\"\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:18
+msgid ""
+"@samp{nix build} runs the same Makefile in the Nix sandbox and installs the "
+"website into @file{result/}.  It engraves every piece each time, where make "
+"reuses the pieces of earlier builds."
+msgstr ""
+"@samp{nix build} 会在 Nix 沙箱中运行同一个 Makefile，并把网站安装到 "
+"@file{result/}。它每次都会排版所有乐曲，而 make 会复用之前构建中已经排版好的"
+"乐曲。"
+
+#. type: section
+#: building.texi:24 building.texi:26 building.texi:27
+#, no-wrap
+msgid "Pieces"
+msgstr "排版乐曲"
+
+#. type: menuentry
+#: building.texi:24
+msgid "Engraving the pieces."
+msgstr "排版乐曲。"
+
+#. type: section
+#: building.texi:24 building.texi:127 building.texi:128
+#, no-wrap
+msgid "Books"
+msgstr "排版合订本"
+
+#. type: menuentry
+#: building.texi:24
+msgid "Engraving the books of the collections."
+msgstr "排版曲集的合订本。"
+
+#. type: section
+#: building.texi:24 building.texi:203 building.texi:204
+#, no-wrap
+msgid "Website"
+msgstr "构建网站"
+
+#. type: menuentry
+#: building.texi:24
+msgid "Building the website."
+msgstr "构建网站。"
+
+#. type: section
+#: building.texi:24 building.texi:287 building.texi:288
+#, no-wrap
+msgid "Deployment"
+msgstr "部署"
+
+#. type: menuentry
+#: building.texi:24
+msgid "How CI deploys the website."
+msgstr "CI 如何部署网站。"
+
+#. type: Plain text
+#: building.texi:42
+msgid ""
+"@samp{make pieces} engraves the pieces under @file{ftp/} into @file{dist/"
+"ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source, and a preview "
+"of each.  A piece that declares an older LilyPond version is converted with "
+"@command{convert-ly} in a scratch copy, and the files in @file{ftp/} stay as "
+"they are.  The copy that LilyPond compiled, converted or not, stays in "
+"@file{build/ly/}.  make engraves a piece again only when its files, "
+"LilyPond, the engraving scripts, @file{catalog/composers.ily} and the "
+"@file{catalog/schema.scm} that it loads, or the names that @file{catalog/"
+"composers.scm} gives its composers change, whatever the modification times "
+"of the files.  It reads the files of the working tree, so that an untracked "
+"file in the directory of a piece, such as a log, goes into the published "
+"archive of its sources, where @samp{nix build} sees only the files that Git "
+"tracks."
+msgstr ""
+"@samp{make pieces} 会把 @file{ftp/} 下的乐曲排版到 @file{dist/ftp/}，为每首乐"
+"曲生成 A4 和 US Letter 两种纸张的 PDF、MIDI、LilyPond 源文件和预览图。声明了"
+"较旧 LilyPond 版本的乐曲会在临时副本中用 @command{convert-ly} 转换，"
+"@file{ftp/} 中的文件保持不变。LilyPond 实际编译的那份副本，无论是否经过转换，"
+"都保留在 @file{build/ly/}。只有当乐曲的文件、LilyPond、排版脚本、"
+"@file{catalog/composers.ily} 及其加载的 @file{catalog/schema.scm}，或者该乐曲"
+"作曲家在 @file{catalog/composers.scm} 中的名字有变化时，make 才会重新排版该乐"
+"曲，与文件的修改时间无关。make 读取的是工作区中的文件，所以乐曲目录中 Git 未"
+"跟踪的文件（例如日志）也会进入该乐曲发布的源文件压缩包；而 @samp{nix build} "
+"只能看到 Git 跟踪的文件。"
+
+#. type: Plain text
+#: building.texi:55
+msgid ""
+"The scores of a piece are the files that LilyPond runs on: each @file{.ly} "
+"file at the top of the piece or of its @file{-lys} directory, or in the "
+"@file{parts} directory of either, whose name no @code{\\include} of the "
+"piece gives, other than a header such as @file{Mutopia-Header.ly}.  LilyPond "
+"runs on each in its own directory.  @file{@var{X}/@var{X}.ly} or "
+"@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X} comes "
+"first, then the files at the top, then those in @file{parts}, and the first "
+"gives the preview of the piece and its header fields.  The output of each "
+"score takes the name of its file without @file{.ly}, and two scores with the "
+"same name fail the piece.  A file meant only to be included, such as the "
+"music of one movement, takes the extension @file{.ily}, so that it never "
+"becomes a score."
+msgstr ""
+"乐曲的乐谱文件就是 LilyPond 要编译的文件：乐曲目录或其 @file{-lys} 目录顶层，"
+"以及这两处 @file{parts} 目录中的每个 @file{.ly} 文件，前提是乐曲中没有任何 "
+"@code{\\include} 引用它的文件名，并且它不是 @file{Mutopia-Header.ly} 这类 "
+"header 文件。LilyPond 在每个乐谱文件所在的目录中编译它。对于乐曲目录 "
+"@var{X}，@file{@var{X}/@var{X}.ly} 或 @file{@var{X}/@var{X}-lys/@var{X}.ly} "
+"排在最前，其次是顶层的文件，最后是 @file{parts} 中的文件；第一个乐谱文件提供"
+"乐曲的预览图和 header 字段。每个乐谱文件的输出以去掉 @file{.ly} 后的文件名命"
+"名，两个乐谱文件同名时，该乐曲排版失败。只供其他文件包含的文件，例如某个乐章"
+"的音乐，使用扩展名 @file{.ily}，这样它永远不会被当成乐谱文件。"
+
+#. type: Plain text
+#: building.texi:68
+msgid ""
+"A piece that gives one PDF of each paper size publishes @file{@var{X}-"
+"a4.pdf} and @file{@var{X}-let.pdf}, and one that gives several publishes "
+"@file{@var{X}-a4-pdfs.zip} and @file{@var{X}-let-pdfs.zip}, in which the "
+"files take the names of their scores.  The MIDI is likewise "
+"@file{@var{X}.mid} or @file{@var{X}-mids.zip}.  The source is "
+"@file{@var{X}.ly} when it is the only file of the piece, or else "
+"@file{@var{X}-lys.zip} with every file of the piece.  The preview, "
+"@file{@var{X}-preview.png}, shows the first system of the first score that "
+"gives a PDF, unless the piece has a @file{preview.png} or @file{preview.svg} "
+"of its own, which it publishes as @file{@var{X}-preview.png} or "
+"@file{@var{X}-preview.svg}.  The first score that gives a PDF also gives the "
+"metadata of the piece."
+msgstr ""
+"每种纸张只生成一个 PDF 的乐曲，发布 @file{@var{X}-a4.pdf} 和 @file{@var{X}-"
+"let.pdf}；生成多个 PDF 的，则发布 @file{@var{X}-a4-pdfs.zip} 和 "
+"@file{@var{X}-let-pdfs.zip}，压缩包中的文件以各自乐谱文件的名字命名。MIDI 也"
+"一样，是 @file{@var{X}.mid} 或 @file{@var{X}-mids.zip}。如果乐曲只有一个文"
+"件，源文件就是 @file{@var{X}.ly}，否则是包含乐曲全部文件的 @file{@var{X}-"
+"lys.zip}。预览图 @file{@var{X}-preview.png} 显示第一个生成 PDF 的乐谱文件的第"
+"一行乐谱；如果乐曲自带 @file{preview.png} 或 @file{preview.svg}，则发布它自带"
+"的这个文件，命名为 @file{@var{X}-preview.png} 或 @file{@var{X}-preview.svg}。"
+"乐曲的元数据也取自第一个生成 PDF 的乐谱文件。"
+
+#. type: Plain text
+#: building.texi:71
+msgid ""
+"@code{PIECES_UNDER} limits a build to the pieces under a directory.  To "
+"engrave one piece and fail if LilyPond fails on it:"
+msgstr ""
+"@code{PIECES_UNDER} 把构建范围限定在某个目录下的乐曲。要排版单首乐曲，并在 "
+"LilyPond 出错时让命令失败，可以运行："
+
+#. type: example
+#: building.texi:75
+#, no-wrap
+msgid ""
+"nix develop --command \\\n"
+"  make PIECES_UNDER=ftp/BachJS/BWV776/bach-invention-05 check-pieces\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:87
+msgid ""
+"Each directory directly under @file{ftp/} is the key of a composer in "
+"@file{catalog/composers.scm}, which gives the name that the scores print and "
+"the short name and the dates that the website shows, in the form that "
+"@file{catalog/schema.scm} describes.  A piece names its composer by that key "
+"in the @code{mutopiacomposer} field of its header.  For a piece whose files "
+"set no @code{composer} field, LilyPond includes @file{catalog/composers.ily} "
+"before each score, which gives each header the name from the catalog.  A "
+"piece that sets @code{composer}, as in the header of a @code{\\bookpart}, "
+"keeps a header that it leaves without one, such as that of a cover page, as "
+"it is."
+msgstr ""
+"@file{ftp/} 下的每个直接子目录都是 @file{catalog/composers.scm} 中一位作曲家"
+"的键。这个文件按 @file{catalog/schema.scm} 描述的格式，给出乐谱上印的名字，以"
+"及网站上显示的简称和生卒年。乐曲在 header 的 @code{mutopiacomposer} 字段中用"
+"这个键指定作曲家。如果乐曲的文件都没有设置 @code{composer} 字段，LilyPond 会"
+"在每个乐谱文件之前包含 @file{catalog/composers.ily}，由它给每个 header 填上名"
+"录中的名字。如果乐曲设置了 @code{composer}（例如在某个 @code{\\bookpart} 的 "
+"header 中），那么乐曲中其他没有设置该字段的 header（例如封面页的 header）保持"
+"原样。"
+
+#. type: Plain text
+#: building.texi:95
+msgid ""
+"The fields whose names begin with @code{mutopia} serve the archive and the "
+"website, which reads them from the sources in the repository.  The published "
+"source of a piece leaves out each line that sets such a field to a string, "
+"unless a file of the piece refers to the field, as in @code{title = "
+"\\mutopiatitle}.  Its @code{mutopiacomposer} line becomes @code{composer = "
+"\"@var{name}\"} when a score took the name from the catalog, so that the "
+"source compiles without the catalog."
+msgstr ""
+"名字以 @code{mutopia} 开头的字段是给曲库和网站用的，网站从仓库中的源文件读取"
+"它们。乐曲发布出去的源文件会删掉把这类字段设为字符串的每一行，除非乐曲的某个"
+"文件引用了该字段，例如 @code{title = \\mutopiatitle}。如果某个乐谱文件的作曲"
+"家名字取自名录，源文件中的 @code{mutopiacomposer} 行会改成 @code{composer = "
+"\"@var{name}\"}，这样源文件不依赖名录也能编译。"
+
+#. type: Plain text
+#: building.texi:102
+msgid ""
+"Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
+"name that the website shows and their website, in the form that "
+"@file{catalog/schema.scm} describes.  The @code{maintainer} field of a piece "
+"names its typesetters, separated by commas, @samp{and}, or @samp{&}, and the "
+"website matches each to an entry by its name or one of its other spellings."
+msgstr ""
+"每位制谱者在 @file{catalog/typesetters.scm} 中都有一个条目，按 @file{catalog/"
+"schema.scm} 描述的格式给出网站显示的名字和个人网站。乐曲的 @code{maintainer} "
+"字段列出其制谱者，用英文逗号、@samp{and} 或 @samp{&} 分隔；网站按条目的名字或"
+"其他拼写，把每个名字对应到条目。"
+
+#. type: Plain text
+#: building.texi:112
+msgid ""
+"The website files each piece under its instruments and styles, which "
+"@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
+"names that it shows, in the form that @file{catalog/schema.scm} describes.  "
+"The @code{mutopiainstrument} and @code{mutopiastyle} fields of a piece, or "
+"@code{instrument} and @code{style} where those are empty, name them in free "
+"text, and a piece takes each instrument or style whose name or other "
+"spelling appears in the field, plurals included.  A piece for @samp{Voice "
+"(SATB) and Organ or Piano} is filed under Voice, Organ, and Piano."
+msgstr ""
+"网站会把每首乐曲归入其乐器和风格之下；@file{catalog/instruments.scm} 和 "
+"@file{catalog/styles.scm} 按 @file{catalog/schema.scm} 描述的格式列出这些乐器"
+"和风格以及网站显示的名称。乐曲的 @code{mutopiainstrument} 和 "
+"@code{mutopiastyle} 字段（为空时则看 @code{instrument} 和 @code{style} 字段）"
+"用自由文本写出乐器和风格。只要字段中出现某种乐器或风格的名称或其他拼写（包括"
+"复数形式），乐曲就会归入其下。例如，为 @samp{Voice (SATB) and Organ or "
+"Piano} 而作的乐曲会归入人声、管风琴和钢琴之下。"
+
+#. type: Plain text
+#: building.texi:117
+msgid ""
+"Each collection has an entry in @file{catalog/collections.scm}, with the "
+"title that the website shows, the Mutopia IDs of its pieces, and its "
+"description, if it has one, in the form that @file{catalog/schema.scm} "
+"describes."
+msgstr ""
+"每个曲集在 @file{catalog/collections.scm} 中都有一个条目，按 @file{catalog/"
+"schema.scm} 描述的格式给出网站显示的标题、其中乐曲的 Mutopia 编号，以及简介"
+"（如果有）。"
+
+#. type: Plain text
+#: building.texi:126
+msgid ""
+"@samp{make check} lists the pieces that did not engrave, with their logs in "
+"@file{build/logs/}, the pieces whose scores lack characters, the composers "
+"that have no entry in @file{catalog/composers.scm}, the pieces that name a "
+"typesetter who has none in @file{catalog/typesetters.scm}, and the pieces "
+"whose instrument or style field matches no entry in @file{catalog/"
+"instruments.scm} or @file{catalog/styles.scm}.  make stops at the first of "
+"these checks that fails, and @samp{make --keep-going check} runs them all."
+msgstr ""
+"@samp{make check} 会列出：排版失败的乐曲（日志在 @file{build/logs/}）；乐谱中"
+"有字符缺失的乐曲；在 @file{catalog/composers.scm} 中没有条目的作曲家；所列制"
+"谱者在 @file{catalog/typesetters.scm} 中没有条目的乐曲；以及乐器或风格字段与 "
+"@file{catalog/instruments.scm} 或 @file{catalog/styles.scm} 中任何条目都匹配"
+"不上的乐曲。make 在第一个失败的检查处停下，@samp{make --keep-going check} 则"
+"会运行全部检查。"
+
+#. type: Plain text
+#: building.texi:138
+msgid ""
+"A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
+"LilyPond book of score files of its pieces, which the page of the collection "
+"publishes as A4 and US letter PDFs.  The book includes @file{collections/"
+"book.ily}, gives the title of the PDF, which a browser shows, in the "
+"@code{pdftitle} field of a @code{\\header} at the top level, opens with a "
+"@code{\\bookpart} that holds its title page and any front matter, and names "
+"each score file with @code{\\piece} and its path relative to @file{ftp/}, as "
+"@file{collections/sorop2/book.ly} begins:"
+msgstr ""
+"有 @file{collections/@var{key}/book.ly} 文件的曲集就有一本合订本，即用 "
+"LilyPond 把曲集中各乐曲的乐谱文件编成的一本乐谱，曲集页面以 A4 和 US Letter "
+"两种纸张的 PDF 发布它。合订本包含 @file{collections/book.ily}，在顶层 "
+"@code{\\header} 的 @code{pdftitle} 字段中给出浏览器显示的 PDF 标题，以一个放"
+"扉页和前言等内容的 @code{\\bookpart} 开头，并用 @code{\\piece} 加相对于 "
+"@file{ftp/} 的路径指定每个乐谱文件，就像 @file{collections/sorop2/book.ly} 的"
+"开头这样："
+
+#. type: example
+#: building.texi:142
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\\include \"../book.ily\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:146
+#, no-wrap
+msgid ""
+"\\header @{\n"
+"  pdftitle = \"Six divertissements pour la guitare, Opus 2\"\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:156
+#, no-wrap
+msgid ""
+"\\bookpart @{\n"
+"  \\header @{\n"
+"    title = \"Six divertissements pour la guitare\"\n"
+"    subtitle = \"Opus 2\"\n"
+"    composer = \"Fernando Sor\"\n"
+"    tagline = ##f\n"
+"  @}\n"
+"  \\markup \\null\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:160
+#, no-wrap
+msgid ""
+"\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
+"\\piece \"SorF/O2/sor_op2_2/sor_op2_2.ly\"\n"
+"@dots{}\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:169
+msgid ""
+"A book names score files rather than pieces, so that it can take the score "
+"of a piece without its parts.  Each score file starts on a new page with the "
+"titles of its header, and the page numbers run on through the book.  The "
+"footer of each score file shows the copyright of its header on its first "
+"page and the tagline on its last.  Of the @code{\\paper} settings of a score "
+"file only the staff size is kept, and a score that gives MIDI only is left "
+"out.  The book sets no paper size."
+msgstr ""
+"合订本列出的是乐谱文件而不是乐曲，这样就可以只收一首乐曲的总谱，不收它的分"
+"谱。每个乐谱文件从新的一页开始，印出其 header 中的标题，页码在整本合订本中连"
+"续编排。每个乐谱文件的页脚在第一页显示其 header 中的版权信息，在最后一页显示 "
+"tagline。乐谱文件的 @code{\\paper} 设置只保留谱表大小；只生成 MIDI 的乐谱文件"
+"不会收入。合订本本身不设置纸张大小。"
+
+#. type: Plain text
+#: building.texi:184
+msgid ""
+"@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
+"into @file{build/books/@var{key}/@var{key}-a4.pdf} and @file{@var{key}-"
+"let.pdf}, with @option{--define-default=paper-size=a4} and @option{--define-"
+"default=paper-size=letter}.  LilyPond takes the score files from the copies "
+"in @file{build/ly/}, after any conversion, and includes @file{catalog/"
+"composers.ily}, as for a piece whose files set no @code{composer} field.  "
+"make engraves a book again when one of its pieces is engraved again or when "
+"the book, @file{collections/book.ily}, or the script changes, and leaves out "
+"a book whose pieces are not all in the build, as with @code{PIECES_UNDER}.  "
+"@samp{make check} lists the books that did not engrave, with their logs in "
+"@file{build/books/}, and in a build of every piece, the books that name a "
+"score file of no piece."
+msgstr ""
+"@samp{make books} 用 @file{build-aux/engrave-book.sh} 把每本合订本分别以 "
+"@option{--define-default=paper-size=a4} 和 @option{--define-default=paper-"
+"size=letter} 排版为 @file{build/books/@var{key}/@var{key}-a4.pdf} 和 "
+"@file{@var{key}-let.pdf}。LilyPond 从 @file{build/ly/} 中的副本读取乐谱文件"
+"（如果经过转换，读的是转换后的版本），并像对待没有设置 @code{composer} 字段的"
+"乐曲那样包含 @file{catalog/composers.ily}。当合订本中的某首乐曲重新排版，或者"
+"合订本、@file{collections/book.ily} 或脚本有改动时，make 会重新排版这本合订"
+"本；如果合订本中的乐曲不全在本次构建范围内（例如设置了 "
+"@code{PIECES_UNDER}），就跳过它。@samp{make check} 会列出排版失败的合订本（日"
+"志在 @file{build/books/}）；在构建全部乐曲时，还会列出所引用的乐谱文件不属于"
+"任何乐曲的合订本。"
+
+#. type: Plain text
+#: building.texi:187
+msgid ""
+"To engrave one book, @code{PIECES_UNDER} names the directories of its pieces:"
+msgstr "要排版单本合订本，用 @code{PIECES_UNDER} 指定其中乐曲所在的目录："
+
+#. type: example
+#: building.texi:190
+#, no-wrap
+msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:195
+msgid ""
+"Once make has engraved its pieces, LilyPond also compiles a book by hand in "
+"its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
+"its pieces need no conversion:"
+msgstr ""
+"make 排版好乐曲之后，也可以在合订本所在目录中用 LilyPond 手动编译合订本；如果"
+"其中的乐曲不需要转换，还可以通过 @option{--include=../../ftp} 直接从 "
+"@file{ftp/} 读取："
+
+#. type: example
+#: building.texi:201
+#, no-wrap
+msgid ""
+"cd collections/sorop1\n"
+"lilypond --include=../../build/ly --include=../../catalog \\\n"
+"  --define-default=include-settings=composers.ily \\\n"
+"  --define-default=paper-size=a4 book.ly\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:212
+msgid ""
+"@samp{make site} builds the website from the metadata of the pieces, the "
+"composers, the typesetters, the instruments, the styles, and the collections "
+"in @file{catalog/}, the files of the collections in @file{collections/}, and "
+"the books with @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and "
+"indexes it for search with @uref{https://pagefind.app/, Pagefind}."
+msgstr ""
+"@samp{make site} 使用 @uref{https://dthompson.dev/projects/haunt.html, "
+"Haunt} 构建网站，依据的是乐曲的元数据，@file{catalog/} 中的作曲家、制谱者、乐"
+"器、风格和曲集，@file{collections/} 中的曲集文件，以及合订本；然后用 "
+"@uref{https://pagefind.app/, Pagefind} 建立搜索索引。"
+
+#. type: Plain text
+#: building.texi:222
+msgid ""
+"The page of a collection shows its description.  The files of "
+"@file{collections/@var{key}} but its book, the files that LilyPond writes "
+"for the book, and hidden files go beside the English page, where the "
+"relative links of the description lead from the page in every language.  In "
+"place of each other LilyPond file goes an SVG image of the same name, which "
+"LilyPond engraves from it and crops to the music, for the description to "
+"show, as the notes of mozstrq show their bars.  The PDFs of the book of the "
+"collection go there too, and the page links them between the description and "
+"the pieces (@pxref{Books})."
+msgstr ""
+"曲集页面会显示曲集简介。@file{collections/@var{key}} 中的文件，除了合订本、"
+"LilyPond 为合订本生成的文件和隐藏文件，都放在英文页面旁边；无论哪种语言的页"
+"面，简介中的相对链接都指向那里。合订本以外的每个 LilyPond 文件则换成同名的 "
+"SVG 图片，由 LilyPond 从该文件排版并裁去音乐周围的空白，供简介显示。mozstrq "
+"简介中的注解就是这样展示相关小节的。曲集合订本的 PDF 也放在那里，页面在简介和"
+"乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
+
+#. type: Plain text
+#: building.texi:233
+msgid ""
+"@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
+"localhost:8000}, or on another port with @samp{make serve "
+"SERVE_PORT=@var{port}}, and @samp{make install prefix=@var{dir}} copies it "
+"into @var{dir}.  @code{SITE_URL} is the scheme and host of the site, which "
+"the links of the feed and the links in the head of each page to its "
+"translations give, and @code{SITE_PATH} the path of the site under its host, "
+"ending with a slash, such as @samp{/MutopiaProject/} for a project site on "
+"GitHub Pages.  The ids of the feed and its entries do not depend on them, so "
+"that they stay when the site moves.  @samp{make help} lists the targets and "
+"the variables."
+msgstr ""
+"@samp{make serve} 用 miniserve 在 @url{http://localhost:8000} 上托管 "
+"@file{dist/}，也可以用 @samp{make serve SERVE_PORT=@var{port}} 换一个端口；"
+"@samp{make install prefix=@var{dir}} 会把 @file{dist/} 复制到 @var{dir}。"
+"@code{SITE_URL} 是网站的协议和主机名，feed 中的链接和各页面 head 中指向其译文"
+"的链接都会用到它；@code{SITE_PATH} 是网站在主机下的路径，以斜杠结尾，例如 "
+"GitHub Pages 上的项目站点为 @samp{/MutopiaProject/}。feed 及其条目的 id 不依"
+"赖这两个变量，因此网站迁移后这些 id 保持不变。@samp{make help} 会列出所有目标"
+"和变量。"
+
+#. type: Plain text
+#: building.texi:247
+msgid ""
+"The search page finds pieces, composers, instruments, styles, collections, "
+"or typesetters, with a link to each of these categories that gives the "
+"number of its results.  It filters the pieces by composer, instrument, "
+"style, and typesetter, and lists the other categories by their number of "
+"pieces.  The address of the page holds the search, as in @samp{search/?"
+"q=bach&type=composer}.  The results follow the words as they are typed, so "
+"the search page has no button, and the address follows the results.  As the "
+"words are typed, the browser suggests the names of the composers, "
+"instruments, styles, and collections that have pages, from a @code{datalist} "
+"in the page.  The form of the home page has a button, which opens the search "
+"page.  Pagefind indexes the pages of each language apart, and the search "
+"page of a language finds the pages in that language."
+msgstr ""
+"搜索页面可以查找乐曲、作曲家、乐器、风格、曲集或制谱者，并为每个类别提供一个"
+"显示结果数量的链接。它按作曲家、乐器、风格和制谱者筛选乐曲，并按乐曲数量列出"
+"其他类别。页面地址会保存搜索条件，例如 @samp{search/?q=bach&type=composer}。"
+"搜索结果会随着输入实时更新，因此搜索页面没有按钮，地址也会随结果更新。输入"
+"时，浏览器会根据页面中的 @code{datalist}，提示有自己页面的作曲家、乐器、风格"
+"和曲集的名字。首页的表单有一个按钮，用来打开搜索页面。Pagefind 会分别索引每种"
+"语言的页面，某种语言的搜索页面只查找该语言的页面。"
+
+#. type: Plain text
+#: building.texi:253
+msgid ""
+"Each page holds speculation rules, with which a browser that supports them, "
+"such as Chrome, fetches a page of the site when the pointer rests on a link "
+"to it, so that the page opens faster.  The rules match only the addresses "
+"that end with a slash, which the pages have and the files of the pieces do "
+"not."
+msgstr ""
+"每个页面都包含 speculation rules：鼠标指针停在指向本站某个页面的链接上时，支"
+"持这些规则的浏览器（例如 Chrome）会预先加载该页面，让它打开得更快。这些规则只"
+"匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
+
+#. type: Plain text
+#: building.texi:266
+msgid ""
+"The scripts in @file{site/static/js/} are free software under the GNU "
+"General Public License, version 3 or later, as GNU recommends for JavaScript "
+"in @uref{https://www.gnu.org/software/librejs/free-your-javascript.html, "
+"Setting Your JavaScript Free}, with a copy of the license in @file{site/"
+"static/js/COPYING}.  Each opens and closes with the @code{@@license} "
+"comments that @uref{https://www.gnu.org/software/librejs/, GNU LibreJS} "
+"reads.  The page @file{javascript/}, which the footer of every page links "
+"to, lists them with the two scripts of Pagefind that the search page loads, "
+"which are under the Expat license, as JavaScript Web Labels, so that LibreJS "
+"runs every script of the website."
+msgstr ""
+"@file{site/static/js/} 中的脚本是自由软件，按照 GNU 在 @uref{https://"
+"www.gnu.org/software/librejs/free-your-javascript.html, Setting Your "
+"JavaScript Free} 中对 JavaScript 的建议，采用 GNU 通用公共许可证第 3 版或更新"
+"版本，许可证副本见 @file{site/static/js/COPYING}。每个脚本的开头和结尾都有 "
+"@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} 读取的 "
+"@code{@@license} 注释。每个页面的页脚都链接到 @file{javascript/} 页面，该页面"
+"以 JavaScript Web Labels 的形式列出这些脚本，以及搜索页面加载的两个 Pagefind "
+"脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
+
+#. type: Plain text
+#: building.texi:278
+msgid ""
+"The website has each page in every language that @file{site/haunt.scm} "
+"lists: in English at the top of the site, and in another language under its "
+"directory, such as @file{zh-cn/}.  Beside the theme button, the header of "
+"every page has a menu of the languages, which links to the page in each.  "
+"The text of the pages goes through @code{translate}, which takes the "
+"translation from @file{site/translations/@var{lang}.scm} and leaves the text "
+"in English where it has none, and @code{translate-nodes} puts links into a "
+"translated sentence.  The data of the catalog, such as the titles of the "
+"pieces and the names of the composers, stays as it is, and so do the "
+"messages of @file{site/static/js/search.js}."
+msgstr ""
+"@file{site/haunt.scm} 中列出的每种语言，网站都有全部页面：英文页面位于网站根"
+"目录，其他语言的页面位于各自的目录下，例如 @file{zh-cn/}。每个页面的页头在主"
+"题按钮旁边都有一个语言菜单，链接到该页面的各个语言版本。页面文本会经过 "
+"@code{translate} 处理：它从 @file{site/translations/@var{lang}.scm} 读取译"
+"文，没有译文的文本保持英文。@code{translate-nodes} 则把链接插入翻译后的句子"
+"中。乐曲元数据和名录中的数据（例如乐曲标题和作曲家姓名）保持原样，@file{site/"
+"static/js/search.js} 中的提示信息也是如此。"
+
+#. type: Plain text
+#: building.texi:286
+msgid ""
+"The website includes this manual as one HTML page at @file{manual/} in each "
+"language.  After @file{doc/Makefile} builds and checks the manual and its "
+"translations (@pxref{Manual}), @file{site/haunt.scm} runs @command{makeinfo} "
+"on the translation of each language, or on the English manual for a language "
+"without one, and puts the body of its HTML, which @command{makeinfo} writes "
+"as XML, in the layout of the other pages."
+msgstr ""
+"网站会在每种语言的 @file{manual/} 下以一个 HTML 页面收录本手册。@file{doc/"
+"Makefile} 构建并检查手册及其译文之后（参见@ref{构建手册}），@file{site/"
+"haunt.scm} 会对每种语言的译文（没有译文的语言则对英文手册）运行 "
+"@command{makeinfo}，让它以 XML 语法输出 HTML，再把其正文放入其他页面的布局"
+"中。"
+
+#. type: Plain text
+#: building.texi:301
+msgid ""
+"On every push to master, CI splits the pieces over 16 jobs by a hash of "
+"their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
+"stamps, the metadata, the logs, the engraved pieces, and the copies that "
+"LilyPond compiled of its share in a cache, so that it engraves only the "
+"pieces that changed, removes the outputs of deleted pieces with @samp{make "
+"prune}, and passes its output on with @samp{make pack}.  One more job runs "
+"@samp{make unpack} on the outputs of all of them, then @samp{make site}, "
+"which engraves the books as well, @samp{make summary}, and @samp{make --keep-"
+"going check}, whose failures do not stop the deployment, and a last job "
+"deploys @file{dist/} to GitHub Pages.  The source of GitHub Pages in the "
+"settings of the repository is GitHub Actions."
+msgstr ""
+"每次推送到 master 时，CI 按乐曲路径的哈希值把乐曲分到 16 个 job 中，与 "
+"@samp{make SHARD=@var{k}/16} 的分法相同。每个 job 把自己那一份的 stamp 文件、"
+"元数据、日志、排版好的乐曲以及 LilyPond 编译用的副本存进缓存，这样只需排版有"
+"改动的乐曲；它用 @samp{make prune} 清除已删除乐曲的输出，并用 @samp{make "
+"pack} 把输出传下去。另有一个 job 对所有这些输出运行 @samp{make unpack}，然后"
+"运行 @samp{make site}（它也会排版合订本）、@samp{make summary} 和 @samp{make "
+"--keep-going check}，这项检查即使失败也不会中止部署；最后一个 job 把 "
+"@file{dist/} 部署到 GitHub Pages。仓库设置中 GitHub Pages 的来源（Source）是 "
+"GitHub Actions。"
+
+#. type: chapter
+#: layout.texi:3
+#, no-wrap
+msgid "Layout of the repository"
+msgstr "仓库的目录结构"
+
+#. type: item
+#: layout.texi:6
+#, no-wrap
+msgid "ftp/"
+msgstr ""
+
+#. type: table
+#: layout.texi:10
+msgid ""
+"The pieces, each in a directory under the key of its composer, such as "
+"@file{ftp/BachJS/BWV776/bach-invention-05}.  Some pieces keep notes in a "
+"readme of their own."
+msgstr ""
+"乐曲，每首都放在以作曲家的键命名的目录下，例如 @file{ftp/BachJS/BWV776/bach-"
+"invention-05}。有些乐曲带有自己的 readme，记录相关说明。"
+
+#. type: item
+#: layout.texi:11
+#, no-wrap
+msgid "catalog/"
+msgstr ""
+
+#. type: table
+#: layout.texi:15
+msgid ""
+"The composers, whose names the scores print and the website shows, the "
+"typesetters, instruments, and styles, under which the website lists their "
+"pieces, and the collections that the website lists."
+msgstr ""
+"作曲家（其名字印在乐谱上、显示在网站上）、制谱者、乐器和风格（网站按它们分类"
+"列出乐曲），以及网站列出的曲集。"
+
+#. type: item
+#: layout.texi:16
+#, no-wrap
+msgid "collections/"
+msgstr ""
+
+#. type: table
+#: layout.texi:20
+msgid ""
+"A directory for each collection that has a book or files that its "
+"description links to, with the LilyPond source of the book and those files, "
+"and @file{collections/book.ily}, which the books include."
+msgstr ""
+"凡是有合订本或简介中链接了文件的曲集，都有一个目录，存放合订本的 LilyPond 源"
+"文件和那些文件；此外还有所有合订本都会包含的 @file{collections/book.ily}。"
+
+#. type: item
+#: layout.texi:21
+#, no-wrap
+msgid "contrib/templates/"
+msgstr ""
+
+#. type: table
+#: layout.texi:30
+msgid ""
+"Templates for a new piece, for a keyboard solo and for an ensemble, from the "
+"time of the old publication scripts.  They declare LilyPond 2.18.2 and set a "
+"@code{footer}, a @code{copyright}, and a @code{tagline}, so a piece made "
+"from one declares the release of LilyPond in the flake instead (@pxref{New "
+"pieces}) and leaves out these fields (@pxref{Header}).  The ensemble "
+"template has a readme, @uref{https://github.com/MutopiaProject/"
+"MutopiaProject/blob/master/contrib/templates/ensemble/readme.md, "
+"@file{contrib/templates/ensemble/readme.md}}."
+msgstr ""
+"新乐曲的模板，分为键盘独奏和合奏两种，是旧发布脚本时期留下来的。它们声明 "
+"LilyPond 2.18.2，并设置了 @code{footer}、@code{copyright} 和 @code{tagline}，"
+"因此用模板创建的乐曲应改为声明 flake 中的 LilyPond 版本（参见@ref{新乐曲}），"
+"并删去这些字段（参见 @ref{header 块}）。合奏模板附有一份 readme，即 "
+"@uref{https://github.com/MutopiaProject/MutopiaProject/blob/master/contrib/"
+"templates/ensemble/readme.md, @file{contrib/templates/ensemble/readme.md}}。"
+
+#. type: item
+#: layout.texi:31
+#, no-wrap
+msgid "unfinished/"
+msgstr ""
+
+#. type: table
+#: layout.texi:33
+msgid "Archives of pieces that are not finished."
+msgstr "未完成乐曲的压缩包。"
+
+#. type: item
+#: layout.texi:34
+#, no-wrap
+msgid "cc-rdfs/"
+msgstr ""
+
+#. type: table
+#: layout.texi:36
+msgid "RDF descriptions of the Creative Commons licenses of the pieces."
+msgstr "乐曲所用知识共享（Creative Commons）许可证的 RDF 描述。"
+
+#. type: item
+#: layout.texi:37
+#, no-wrap
+msgid "Makefile"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:38
+#, no-wrap
+msgid "ftp/ftp.mk"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:39
+#, no-wrap
+msgid "collections/collections.mk"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:40
+#, no-wrap
+msgid "site/"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:41
+#, no-wrap
+msgid "build-aux/"
+msgstr ""
+
+#. type: table
+#: layout.texi:44
+msgid ""
+"The build (@pxref{Building}).  Its auxiliary scripts are in @file{build-"
+"aux/}, the name that GNU packages give that directory."
+msgstr ""
+"构建系统（参见@ref{构建}）。其辅助脚本放在 @file{build-aux/} 中，GNU 软件包也"
+"使用这个目录名。"
+
+#. type: item
+#: layout.texi:45
+#, no-wrap
+msgid "flake.nix"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:46
+#, no-wrap
+msgid "flake/"
+msgstr ""
+
+#. type: table
+#: layout.texi:48
+msgid "The Nix flake (@pxref{Development})."
+msgstr "Nix flake（参见@ref{开发}）。"
+
+#. type: item
+#: layout.texi:49
+#, no-wrap
+msgid "doc/"
+msgstr ""
+
+#. type: table
+#: layout.texi:51
+msgid "This manual (@pxref{Manual})."
+msgstr "本手册（参见@ref{构建手册}）。"
+
+#. type: item
+#: layout.texi:52
+#, no-wrap
+msgid ".github/workflows/"
+msgstr ""
+
+#. type: table
+#: layout.texi:54
+msgid "The configuration of CI."
+msgstr "CI 的配置。"

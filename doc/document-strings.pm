@@ -12,7 +12,18 @@ use utf8;
 
 # Words by language, by English text, and by the context that makeinfo
 # gives them
-my %translations = ();
+my %translations = (
+  'zh_CN' => {
+    'Table of Contents' => {'contents section heading' => '目录'},
+    'Table of contents' => {'Contents direction description' => '目录'},
+    'Contents' => {'Contents direction string' => '目录'},
+    'Next' => {'NodeNext direction string' => '下一节'},
+    'Previous' => {'NodePrev direction string' => '上一节'},
+    'Up' => {'NodeUp direction string' => '上一级'},
+    'Appendix {number} {section_title}' =>
+      {'' => '附录 {number} {section_title}'},
+  },
+);
 
 texinfo_register_formatting_function(
   'format_translate_message',
