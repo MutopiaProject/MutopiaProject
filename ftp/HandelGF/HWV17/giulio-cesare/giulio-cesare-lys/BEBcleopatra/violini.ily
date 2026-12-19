@@ -5,7 +5,7 @@ gis''16. ais''32 gis''16. ais''32 ais''8.^\trill gis''32 ais'' b''8 b' r b'' \p 
 %5
 b'' a'' b' a'' a'' gis'' b' gis'' |
 gis'' fis'' fis'' e'' dis''16 cis'' b'8 r e''_\markup { \italic "poco più" \dynamic "f" } |
-cis'''^| cis'''^| cis'''^| cis'''^| cis'''^| cis'''^| cis'''^| cis'''^| |
+cis'''^! cis'''^! cis'''^! cis'''^! cis'''^! cis'''^! cis'''^! cis'''^! |
 cis'''16 b'' a'' gis'' fis'' e'' dis'' e'' e'''8 e'' r fis''32( \f gis''  a''16) |
 gis''8.^\trill fis''16 fis''8.^\trill e''16 e''8 e' r4 |
 %10

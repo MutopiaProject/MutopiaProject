@@ -11,7 +11,6 @@
       \clef bass \includeNotes #"bassi"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     indent = \noindent
     #(define tweak-key (*current-piece*))

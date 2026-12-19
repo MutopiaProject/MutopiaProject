@@ -1,7 +1,7 @@
 %% Sinfonia
 \score {
   \new StaffGroup <<
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \instrStaff \markup \instruments {
         "Corno I. II." \smaller \italic "ex G."
       }
@@ -46,7 +46,7 @@
       >>
     >>
 
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \instrStaff \markup "Oboe I." <<
         \keepWithTag #'not-corno \global
         \clef treble
@@ -64,7 +64,7 @@
       >>
     >>
 
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \instrStaff \markup "Violino I." <<
         \keepWithTag #'not-corno \global
         \clef treble
@@ -90,7 +90,7 @@
   >>
   \header {
     scene = "SCENA ULTIMA."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line { Porto di Alessandria. }
       \line { \smallCaps Cesare, \smallCaps Cleopatra, e seguito d'Egizii con }
       \line { trombe e timpani; finita la Sinfonia entrano }
@@ -104,7 +104,6 @@
       }
     }
     piece = "SINFONIA"
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 68 }

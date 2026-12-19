@@ -2,7 +2,7 @@
 \score {
   \new OrchestraStaffGroup <<
     \new InstrumentStaffGroup <<
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup { Violino I. } <<
           \keepWithTag #'up \global
           \clef treble \includeNotes #"violino1"
@@ -30,7 +30,7 @@
   >>
   \header {
     scene = "SCENA IV."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line {
         \smallCaps {Giulio Cesare,} da una parte,
         poi \smallCaps Sesto dall' altra con \smallCaps Nireno,
@@ -40,7 +40,6 @@
         porto mortalmente ferito.
       }
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 60 }

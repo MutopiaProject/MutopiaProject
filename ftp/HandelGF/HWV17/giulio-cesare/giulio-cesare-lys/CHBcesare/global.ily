@@ -12,7 +12,6 @@
   \bar "||"
   \break
 }
-\override Staff . TimeSignature #'print-function = ##f
 \set Score.repeatCommands = #'((volta "2."))
 s2 -\tag #'cesare ^\markup \scenic "(parte con Curio)"
 \set Score.repeatCommands = #'((volta #f)) s2

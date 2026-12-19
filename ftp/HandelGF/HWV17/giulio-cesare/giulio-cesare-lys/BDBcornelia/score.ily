@@ -7,7 +7,7 @@
         \clef treble
         \includeNotes #"traversa"
       >>
-      \new InnerStaffGroup <<
+      \new StaffGroup <<
         \instrStaff \markup "Violino I.II." <<
           \keepWithTag #'() \global
           \clef treble

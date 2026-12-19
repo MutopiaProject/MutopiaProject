@@ -12,7 +12,6 @@
       \includeFigures #"figures"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     indent = \noindent
     #(define tweak-key (*current-piece*))

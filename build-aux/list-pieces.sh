@@ -6,9 +6,9 @@
 # the SHA-256 of every file of the piece, the name that
 # catalog/composers.scm gives each composer key in a mutopiacomposer field
 # of the piece, the LilyPond version, and the hashes of the lilypond on the
-# PATH, of the engraving script, and of catalog/composers.ily and the
-# catalog/schema.scm that it loads, and it is rewritten only when that
-# list changes.
+# PATH, of the engraving script and the functions that it sources, and of
+# catalog/composers.ily and the catalog/schema.scm that it loads, and it
+# is rewritten only when that list changes.
 # A piece's output depends on its stamp alone, so make rebuilds exactly the
 # pieces whose inputs changed, whatever the modification times of the
 # sources, which Git sets to the time of the checkout.
@@ -45,6 +45,7 @@ here=$(dirname -- "${BASH_SOURCE[0]}")
 common="lilypond ${LILYPOND_VERSION:?is not set; run the script from make}
 ${LILYPOND_HASH:?is not set; run the script from make}  lilypond
 $(sha256sum <"$here/engrave-piece.sh" | cut --delimiter=' ' --fields=1)  build-aux/engrave-piece.sh
+$(sha256sum <"$here/piece-files.sh" | cut --delimiter=' ' --fields=1)  build-aux/piece-files.sh
 $(sha256sum -- catalog/composers.ily catalog/schema.scm)"
 
 # Name of each composer, as lines of the key, a tab, and the name as

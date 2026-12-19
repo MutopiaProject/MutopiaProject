@@ -12,13 +12,13 @@ global = \includeNotes #"global"
         \keepWithTag #'() \global
         \clef treble
         \set Staff.printPartCombineTexts = ##f
-        \partcombine \includeNotes #"orch-violino1" \includeNotes #"tutti"
+        \partCombine \includeNotes #"orch-violino1" \includeNotes #"tutti"
       >>
       \new Staff <<
         \keepWithTag #'partDown \global
         \clef bass
         \set Staff.printPartCombineTexts = ##f
-        \partcombine \includeNotes #"bassi" \includeNotes #"orch-bassi"
+        \partCombine \includeNotes #"bassi" \includeNotes #"orch-bassi"
       >>
     >>
   >>

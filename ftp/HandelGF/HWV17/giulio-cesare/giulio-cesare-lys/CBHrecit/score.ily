@@ -13,7 +13,6 @@
       \includeFigures #"figures"
     >>
   >>
-  \header { breakbefore = #(break-before?) }
   \layout {
     indent = \smallindent
     #(define tweak-key (*current-piece*))

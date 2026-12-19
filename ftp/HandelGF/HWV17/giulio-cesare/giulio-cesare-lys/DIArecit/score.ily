@@ -15,14 +15,13 @@
   >>
   \header {
     scene = "SCENA IX."
-    scenedescr = \markup \center-align {
+    scenedescr = \markup \center-column {
       \line {
         Mentre \smallCaps Cornelia corre alla vita
         di \smallCaps Tolomeo,
       }
       \line { sopragiunge \smallCaps Sesto con spada nuda in mano. }
     }
-    breakbefore = #(break-before?)
   }
   \layout {
     indent = \noindent
