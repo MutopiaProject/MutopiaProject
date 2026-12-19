@@ -109,7 +109,6 @@ markingsII =  {
 }
 
 markingsIII =  {
-  \override Score.RehearsalMark #'extra-offset = #'(0.0 . 1.5)
   \mark \markup { \large \bold "Menuetto." }
   s4
   \skip2.*7
