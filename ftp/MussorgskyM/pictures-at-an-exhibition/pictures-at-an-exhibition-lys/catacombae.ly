@@ -42,10 +42,6 @@ forceShiftOff = \override NoteColumn.force-hshift = #0
 adjustTextY = \once \override TextScript.Y-offset = #-6
 
 slurAdjustOne = \shape #'((0.0 . 0.0) (0.0 . 0.5) (0.0 . 0.5) (-1.0 . 1.0)) Slur
-slurAdjustTwo = \shape #'(
-                           ((0.0 . 0.0) (0.0 . -0.5) (0.0 . 0.0) (0.0 . -0.5))
-                           ((0.0 . 1.0) (0.0 . 0.0) (0.0 . 0.0) (0.0 . 0.0))
-                           )Slur
 
 upper = \relative c' {
   \tempo "Largo"
@@ -77,7 +73,7 @@ upper = \relative c' {
   | <bf' g' bf>2. \fermata
   |
   <<
-    { \forceShiftOn \slurAdjustTwo d2. ( \p | cs2. ) } % bar #16
+    { \forceShiftOn d2. ( \p | cs2. ) } % bar #16
     \\
     { <e, _~ a ~ e' ^~> | q }
   >>
