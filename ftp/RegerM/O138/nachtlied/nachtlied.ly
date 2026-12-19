@@ -19,10 +19,10 @@
   {
     #(set-global-staff-size 18)
     \new ChoirStaff
-    \tempo 4=60
     <<
-      \new Voice="Sopran"
+      \new Staff \new Voice="Sopran"
       {
+        \tempo 4=60
         \relative
         {
           \set Staff.instrumentName = \markup {"Sopran" \hspace #1.0 ""}
@@ -59,7 +59,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Alt"
+      \new Staff \new Voice="Alt"
       {
         \relative
         {
@@ -95,16 +95,17 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Tenor"
+      \new Staff \new Voice="Tenor"
       {
         \relative
         {
           \set Staff.instrumentName = \markup {"Tenor" \hspace #1.0 ""}
+          \clef "treble_8"
           \key h \minor
           \partial 2*1
           \set hairpinToBarline = ##f
           \dynamicUp
-          h'2\pp h2. h4 h (cis) d r cis\< d\! d cis d\> (cis) cis\pp r
+          h2\pp h2. h4 h (cis) d r cis\< d\! d cis d\> (cis) cis\pp r
           h2\mf\< e4 (d) h2\! a4 d c c f e d d c\> (cis8 d)
           cis2\! r4 h\p h h e h cis\< h\! d d
           d\> (cis) dis h\pp cis h\> h (a)\! a2\fermata fis'\f fis fis4 e
@@ -131,7 +132,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Bass 1"
+      \new Staff \new Voice="Bass 1"
       {
         \relative
         {
@@ -168,7 +169,7 @@
         wan -- ken, laß uns mit Züch -- ten un -- ser Tun und
         Dich -- ten zu deim Preis rich -- ten.
       }
-      \new Voice="Bass 2"
+      \new Staff \new Voice="Bass 2"
       {
         \relative
         {
