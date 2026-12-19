@@ -11,10 +11,10 @@ pianoBasNoteA = \relative do {
   \clef "bass_8"
   R1
   \LLstemUp
-  \times 2/3 { sol8([ la sib] } \nombreNoletH \times 2/3 { do[ re mib]) } re4-| sib-|
+  \times 2/3 { sol8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
   sol-| r r2
   %4
-  \times 2/3 { sol8([ la sib] } \nombreNoletH \times 2/3 { do[ re mib]) } re4-| sib-|
+  \times 2/3 { sol8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
   sol-| r r2
   <do,do'>2. <dod dod'>4
   <re re'>1
