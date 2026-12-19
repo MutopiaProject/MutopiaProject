@@ -715,7 +715,6 @@ dynamics = {
   s1 |
   \once \offset X-offset #0.3 DynamicText
   s8\f
-  \dyn #'(8 . 6.8)
   s\dim s2. | s1 |
   s4. s8\p \< s4 s8\! s\> | s8 s\! s4 s\dim s |
   \time 2/4
