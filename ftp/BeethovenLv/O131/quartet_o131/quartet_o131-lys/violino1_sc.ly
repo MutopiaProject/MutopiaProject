@@ -57,9 +57,8 @@ mVIImyspacing = {
   \header { \include "header.ly" }
 
   \score {
-    \set Score.skipBars = ##t
-
     \new Staff <<
+      \set Score.skipBars = ##t
       \parameters
       \mIbarlines
       \mImyspacing
