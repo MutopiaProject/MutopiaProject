@@ -108,53 +108,31 @@ summary: $(CATALOG) ## Print the engraved and failed pieces as Markdown
 page-dir = $(BUILD)/site/collection/$(dir $(patsubst collections/%,%,$(1)))
 
 # HTML manual, which doc/Makefile builds with the Info manual, since
-# makeinfo checks the menus only for Info, and which fails on a warning of
-# makeinfo
+# makeinfo checks the menus only for Info, and with each translation in
+# doc/po/, and which fails on a warning of makeinfo.  site/haunt.scm
+# builds the pages of the manual from the same Texinfo files.
 MANUAL_HTML := doc/build/mutopia.html
 
-$(MANUAL_HTML): $(wildcard doc/*.texi) doc/Makefile
+$(MANUAL_HTML): $(wildcard doc/*.texi doc/po/*.po) doc/po4a.cfg doc/Makefile
 	$(MAKE) --directory=doc
 
-# The website publishes its own build of the HTML manual at manual/, to
-# which makeinfo adds the color-scheme, the stylesheet, the theme script,
-# the header, and the footer of the layout in site/haunt.scm, with the
-# year of the build in UTC.
-MANUAL_HEAD = <meta name="color-scheme" content="light dark"> \
-  <link rel="stylesheet" href="$(SITE_PATH)css/mutopia.css"> \
-  <script src="$(SITE_PATH)js/theme.js"></script>
-MANUAL_HEADER = <header><a class="brand" href="$(SITE_PATH)">Mutopia Project</a> \
-  <button id="theme" type="button" hidden>Theme</button> \
-  <nav aria-label="Main"><a href="$(SITE_PATH)composer/">Composers</a> \
-  <a href="$(SITE_PATH)instrument/">Instruments</a> \
-  <a href="$(SITE_PATH)style/">Styles</a> \
-  <a href="$(SITE_PATH)collection/">Collections</a> \
-  <a href="$(SITE_PATH)typesetter/">Typesetters</a> \
-  <a href="$(SITE_PATH)latest/">Latest</a> \
-  <a href="$(SITE_PATH)search/">Search</a> \
-  <a href="$(SITE_PATH)manual/">Manual</a></nav></header>
-MANUAL_FOOTER = <footer class="meta"> \
-  <p>Copyright &copy; $(shell date --utc +%Y) Mutopia Project</p> \
-  <p>All pieces may be freely performed, modified, and redistributed, in \
-  their original or a modified form, under the terms of their licenses.</p> \
-  <p><a href="$(SITE_PATH)javascript/" data-jslicense="1">JavaScript license \
-  information</a></p></footer>
+# Directories of the pages that the search finds, in English at the top of
+# the site and under the directory of each other language
+SEARCHED := piece,composer,instrument,style,collection,typesetter
 
 # The home page stands for the whole site.  The files of each collection
-# go beside its page, where the relative links of its description lead,
-# and the PDFs of its book, if it engraved.
+# go beside its English page, to which the links of its description lead
+# from the page in every language, and the PDFs of its book, if it
+# engraved.  Haunt runs in the locale C.UTF-8, since makeinfo, which it
+# runs for the manual, reads the header and the footer of the pages in
+# another language from its arguments in the encoding of the locale.
 $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(MANUAL_HTML) \
 		    $(COLLECTION_FILES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
 	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
 	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
-	  PAGEFIND_VERSION='$(PAGEFIND_VERSION)' haunt build --config=site/haunt.scm
-	mkdir --parents -- $(BUILD)/site/manual
-	makeinfo --html --no-split \
-	  --set-customization-variable HTML_ROOT_ELEMENT_ATTRIBUTES='lang="en"' \
-	  --set-customization-variable EXTRA_HEAD='$(MANUAL_HEAD)' \
-	  --set-customization-variable AFTER_BODY_OPEN='$(MANUAL_HEADER)' \
-	  --set-customization-variable PRE_BODY_CLOSE='$(MANUAL_FOOTER)' \
-	  --output=$(BUILD)/site/manual/index.html doc/mutopia.texi
+	  PAGEFIND_VERSION='$(PAGEFIND_VERSION)' LC_ALL=C.UTF-8 \
+	  haunt build --config=site/haunt.scm
 	$(foreach f,$(COLLECTION_FILES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	$(foreach k,$(BOOKS),[[ ! -d $(BOOKS_DIR)/$(k) ]] || \
 	  { mkdir --parents -- $(BUILD)/site/collection/$(k) && cp -- $(BOOKS_DIR)/$(k)/*.pdf $(BUILD)/site/collection/$(k)/; };)
@@ -162,7 +140,7 @@ $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(MANUAL_HTML) \
 	find $(DIST) -mindepth 1 -maxdepth 1 ! -name ftp -exec rm --recursive --force -- {} +
 	cp --recursive -- $(BUILD)/site/. $(DIST)/
 	find $(DIST)/ftp -name '*.ly' -exec cp -- {} {}.txt ';'
-	pagefind --site $(DIST) --glob '{piece,composer,instrument,style,collection,typesetter}/**/*.html' --quiet
+	pagefind --site $(DIST) --glob '{{$(SEARCHED)},*/{$(SEARCHED)}}/**/*.html' --quiet
 
 .PHONY: site
 site: $(DIST)/index.html ## Build the website into $(DIST)

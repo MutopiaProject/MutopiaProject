@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-18 18:04-0800\n"
+"POT-Creation-Date: 2026-12-18 18:45-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -2932,7 +2932,7 @@ msgstr ""
 "它们安装到 @file{result/} 中。"
 
 #. type: Plain text
-#: development.texi:178
+#: development.texi:181
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -2943,7 +2943,10 @@ msgid ""
 "the English text, @samp{make --directory=doc update-po} updates the template "
 "and the PO files, where the new and changed text shows in English until a "
 "translator updates it.  @samp{msginit --input=doc/po/mutopia.pot --"
-"locale=@var{lang} --output-file=doc/po/@var{lang}.po} starts a new language."
+"locale=@var{lang} --output-file=doc/po/@var{lang}.po} starts a new language "
+"of the manual.  A language of the website needs an entry in the languages of "
+"@file{site/haunt.scm} and the text of its pages in @file{site/translations/"
+"@var{lang}.scm} (@pxref{Website})."
 msgstr ""
 "本手册的译文位于 @file{doc/po/} 中，每种语言一个 PO 文件，例如简体中文的 "
 "@file{zh_CN.po}，翻译 @file{doc/po/mutopia.pot} 中的文本。构建时，"
@@ -2952,10 +2955,12 @@ msgstr ""
 "也保留英文。英文文本改动后，@samp{make --directory=doc update-po} 会更新模板"
 "和 PO 文件，其中新增和改动的文本在译者更新之前以英文显示。@samp{msginit --"
 "input=doc/po/mutopia.pot --locale=@var{lang} --output-file=doc/po/"
-"@var{lang}.po} 用于开始一种新语言。"
+"@var{lang}.po} 用于开始手册的一种新语言。网站的一种语言需要在 @file{site/"
+"haunt.scm} 的语言列表中有一项，并在 @file{site/translations/@var{lang}.scm} "
+"中提供其页面的文本（参见@ref{网站}）。"
 
 #. type: Plain text
-#: development.texi:187
+#: development.texi:190
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and cross-"
@@ -3043,7 +3048,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:279 building.texi:280
+#: building.texi:24 building.texi:296 building.texi:297
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3436,20 +3441,21 @@ msgstr ""
 "pagefind.app/, Pagefind} 为其建立搜索索引。"
 
 #. type: Plain text
-#: building.texi:233
+#: building.texi:234
 msgid ""
 "The page of a collection shows its description.  The files of "
-"@file{collections/@var{key}} but @file{book.ly} go beside the page, where "
-"the relative links of the description lead.  The PDFs of the book of the "
-"collection go there too, and the page links them between the description and "
-"the pieces (@pxref{Books})."
+"@file{collections/@var{key}} but @file{book.ly} go beside the English page, "
+"where the relative links of the description lead from the page in every "
+"language.  The PDFs of the book of the collection go there too, and the page "
+"links them between the description and the pieces (@pxref{Books})."
 msgstr ""
 "合集页面显示合集的简介。@file{collections/@var{key}} 中除 @file{book.ly} 以外"
-"的文件与该页面放在一起，简介中的相对链接即指向那里。合集乐谱册的 PDF 也放在那"
-"里，页面在简介和乐曲列表之间给出它们的链接（参见@ref{乐谱册}）。"
+"的文件与英文页面放在一起，每种语言的页面中简介的相对链接都指向那里。合集乐谱"
+"册的 PDF 也放在那里，页面在简介和乐曲列表之间给出它们的链接（参见@ref{乐谱"
+"册}）。"
 
 #. type: Plain text
-#: building.texi:242
+#: building.texi:243
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3467,7 +3473,7 @@ msgstr ""
 "MutopiaProject/}。@samp{make help} 列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:252
+#: building.texi:255
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3476,16 +3482,19 @@ msgid ""
 "pieces.  The address of the page holds the search, as in @samp{search/?"
 "q=bach&type=composer}.  The results follow the words as they are typed, so "
 "the search page has no button, and the address follows the results.  The "
-"form of the home page has a button, which opens the search page."
+"form of the home page has a button, which opens the search page.  Pagefind "
+"indexes the pages of each language apart, and the search page of a language "
+"finds the pages in that language."
 msgstr ""
 "搜索页面可以查找乐曲、作曲家、乐器、风格、合集或录谱者，并为每个类别提供一个"
 "标明其结果数量的链接。它按作曲家、乐器、风格和录谱者筛选乐曲，并按乐曲数量列"
 "出其他类别。页面地址中保存搜索条件，例如 @samp{search/?"
 "q=bach&type=composer}。搜索结果随输入的文字即时更新，因此搜索页面没有按钮，地"
-"址也随结果更新。首页的表单有一个按钮，用于打开搜索页面。"
+"址也随结果更新。首页的表单有一个按钮，用于打开搜索页面。Pagefind 为每种语言的"
+"页面分别建立索引，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:258
+#: building.texi:261
 msgid ""
 "Each page but this manual holds speculation rules, with which a browser that "
 "supports them, such as Chrome, fetches a page of the site when the pointer "
@@ -3499,7 +3508,7 @@ msgstr ""
 "的地址则不是。"
 
 #. type: Plain text
-#: building.texi:271
+#: building.texi:274
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3522,21 +3531,46 @@ msgstr ""
 "脚本（它们采用 Expat 许可证），使 LibreJS 运行网站的每个脚本。"
 
 #. type: Plain text
-#: building.texi:278
+#: building.texi:286
 msgid ""
-"The website includes this manual as one HTML page at @file{manual/}.  After "
-"@file{doc/Makefile} builds and checks the manual (@pxref{Manual}), "
-"@command{makeinfo} builds the page with the stylesheet, the theme button, "
-"the menu, and the footer of the other pages in its @code{EXTRA_HEAD}, "
-"@code{AFTER_BODY_OPEN}, and @code{PRE_BODY_CLOSE} variables."
+"The website has each page in every language that @file{site/haunt.scm} "
+"lists: in English at the top of the site, and in another language under its "
+"directory, such as @file{zh-cn/}.  Beside the theme button, the header of "
+"every page has a menu of the languages, which links to the page in each.  "
+"The text of the pages goes through @code{translate}, which takes the "
+"translation from @file{site/translations/@var{lang}.scm} and leaves the text "
+"in English where it has none, and @code{translate-nodes} puts links into a "
+"translated sentence.  The data of the catalog, such as the titles of the "
+"pieces and the names of the composers, stays as it is, and so do the "
+"messages of @file{site/static/js/search.js}."
 msgstr ""
-"网站在 @file{manual/} 处以单个 HTML 页面收录本手册。@file{doc/Makefile} 构建"
-"并检查手册之后（参见@ref{手册}），@command{makeinfo} 构建该页面，并通过其 "
-"@code{EXTRA_HEAD}、@code{AFTER_BODY_OPEN} 和 @code{PRE_BODY_CLOSE} 变量加入其"
-"他页面的样式表、主题按钮、菜单和页脚。"
+"网站的每个页面都有 @file{site/haunt.scm} 所列各种语言的版本：英文页面位于网站"
+"顶层，其他语言的页面位于该语言的目录下，例如 @file{zh-cn/}。每个页面的页眉在"
+"主题按钮旁边都有一个语言菜单，链接到该页面的各语言版本。页面的文本经由 "
+"@code{translate} 处理：它从 @file{site/translations/@var{lang}.scm} 中取得译"
+"文，没有译文的文本保留英文；@code{translate-nodes} 则把链接放入翻译后的句子"
+"中。名录中的数据，例如乐曲的标题和作曲家的名字，保持原样，@file{site/static/"
+"js/search.js} 中的消息也是如此。"
 
 #. type: Plain text
-#: building.texi:293
+#: building.texi:295
+msgid ""
+"The website includes this manual as one HTML page at @file{manual/} in each "
+"language.  After @file{doc/Makefile} builds and checks the manual and its "
+"translations (@pxref{Manual}), @file{site/haunt.scm} runs @command{makeinfo} "
+"on the translation of each language, or on the English manual for a language "
+"without one, with the stylesheet, the theme button, the menus, and the "
+"footer of the other pages in its @code{EXTRA_HEAD}, @code{AFTER_BODY_OPEN}, "
+"and @code{PRE_BODY_CLOSE} variables."
+msgstr ""
+"网站在每种语言的 @file{manual/} 处以单个 HTML 页面收录本手册。@file{doc/"
+"Makefile} 构建并检查手册及其译文之后（参见@ref{手册}），@file{site/"
+"haunt.scm} 对每种语言的译文运行 @command{makeinfo}，没有译文的语言则使用英文"
+"手册，并通过其 @code{EXTRA_HEAD}、@code{AFTER_BODY_OPEN} 和 "
+"@code{PRE_BODY_CLOSE} 变量加入其他页面的样式表、主题按钮、菜单和页脚。"
+
+#. type: Plain text
+#: building.texi:310
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

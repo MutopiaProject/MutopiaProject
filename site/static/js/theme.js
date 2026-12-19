@@ -6,7 +6,8 @@
 // other theme and remembers the choice.  A choice that the browser would
 // make anyway, then or when the color scheme of the browser changes, is
 // forgotten, so that the page follows the browser again.  The choice is
-// the color-scheme of the root element.
+// the color-scheme of the root element.  The labels of the button, in the
+// language of the page, are its data-light and data-dark attributes.
 const root = document.documentElement;
 const dark = window.matchMedia("(prefers-color-scheme: dark)");
 const browserTheme = () => (dark.matches ? "dark" : "light");
@@ -46,7 +47,7 @@ window.addEventListener("DOMContentLoaded", () => {
   const button = document.getElementById("theme");
   const label = () => {
     button.textContent =
-      currentTheme() === "dark" ? "Light theme" : "Dark theme";
+      currentTheme() === "dark" ? button.dataset.light : button.dataset.dark;
   };
   button.addEventListener("click", () => {
     choose(currentTheme() === "dark" ? "light" : "dark");
