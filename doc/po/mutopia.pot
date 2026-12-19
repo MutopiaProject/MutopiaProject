@@ -1,0 +1,3222 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Mutopia Project contributors
+# This file is distributed under the same license as the Mutopia Project Manual package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Mutopia Project Manual VERSION\n"
+"POT-Creation-Date: 2026-12-20 15:14-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Plain text
+#: mutopia.texi:5
+msgid "@documentencoding UTF-8"
+msgstr ""
+
+#. type: top
+#: mutopia.texi:5 mutopia.texi:27 mutopia.texi:36
+#, no-wrap
+msgid "Mutopia Project Manual"
+msgstr ""
+
+#. type: copying
+#: mutopia.texi:10
+msgid "Copyright @copyright{} 2000-2019, 2024, 2026 Mutopia Project contributors."
+msgstr ""
+
+#. type: quotation
+#: mutopia.texi:18
+msgid ""
+"Permission is granted to copy, distribute and/or modify this document under "
+"the terms of the GNU Free Documentation License, Version 1.3 or any later "
+"version published by the Free Software Foundation; with no Invariant "
+"Sections, with no Front-Cover Texts, and with no Back-Cover Texts.  A copy "
+"of the license is included in the section entitled ``GNU Free Documentation "
+"License''."
+msgstr ""
+
+#. type: dircategory
+#: mutopia.texi:21
+#, no-wrap
+msgid "Music"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:24
+msgid "Mutopia: (mutopia)"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:24
+msgid "Contributing to the Mutopia Project."
+msgstr ""
+
+#. type: node
+#: mutopia.texi:35
+#, no-wrap
+msgid "Top"
+msgstr ""
+
+#. type: Plain text
+#: mutopia.texi:41
+msgid ""
+"The Mutopia Project offers sheet music based on editions in the public "
+"domain.  This manual is for contributors to its archive and to the tooling "
+"in its repository."
+msgstr ""
+
+#. type: chapter
+#: mutopia.texi:52 contributing.texi:2 contributing.texi:3
+#, no-wrap
+msgid "Contributing"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Submitting music and writing commits."
+msgstr ""
+
+#. type: chapter
+#: mutopia.texi:52 engraving.texi:2 engraving.texi:3
+#, no-wrap
+msgid "Engraving"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Encoding what the music means."
+msgstr ""
+
+#. type: chapter
+#: mutopia.texi:52 midi.texi:2 midi.texi:3
+#, no-wrap
+msgid "MIDI"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Making the MIDI output usable."
+msgstr ""
+
+#. type: node
+#: mutopia.texi:52 development.texi:2
+#, no-wrap
+msgid "Development"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "The Nix flake, formatting, and checks."
+msgstr ""
+
+#. type: node
+#: mutopia.texi:52 building.texi:2
+#, no-wrap
+msgid "Building"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Engraving the pieces and building the website."
+msgstr ""
+
+#. type: node
+#: mutopia.texi:52 layout.texi:2
+#, no-wrap
+msgid "Layout"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "What each directory of the repository holds."
+msgstr ""
+
+#. type: appendix
+#: mutopia.texi:52 mutopia.texi:61 mutopia.texi:62
+#, no-wrap
+msgid "GNU Free Documentation License"
+msgstr ""
+
+#. type: menuentry
+#: mutopia.texi:52
+msgid "Copying and sharing this manual."
+msgstr ""
+
+#. type: include
+#: mutopia.texi:54
+#, no-wrap
+msgid "contributing.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:55
+#, no-wrap
+msgid "engraving.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:56
+#, no-wrap
+msgid "midi.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:57
+#, no-wrap
+msgid "development.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:58
+#, no-wrap
+msgid "building.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:59
+#, no-wrap
+msgid "layout.texi"
+msgstr ""
+
+#. type: include
+#: mutopia.texi:64
+#, no-wrap
+msgid "fdl.texi"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:8
+msgid ""
+"The archive consists of contributions from volunteers: new pieces, "
+"corrections, and upgrades of old pieces to a newer release of LilyPond.  You "
+"can obtain a copy of the source code with Git:"
+msgstr ""
+
+#. type: example
+#: contributing.texi:11
+#, no-wrap
+msgid "git clone https://github.com/MutopiaProject/MutopiaProject.git\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:21
+msgid ""
+"Email your patches to @email{contributions@@MutopiaProject.org}, as "
+"@samp{git format-patch} makes them, or, if you are familiar with GitHub, "
+"open a pull request on "
+"@uref{https://github.com/MutopiaProject/MutopiaProject, the repository}.  To "
+"report a mistake in a piece or on the website, open an "
+"@uref{https://github.com/MutopiaProject/MutopiaProject/issues, issue} or "
+"send an email, and describe the mistake with its bar number.  No knowledge "
+"of LilyPond is needed for that."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:23
+msgid "The project may refuse a contribution that it finds unsuitable."
+msgstr ""
+
+#. type: section
+#: contributing.texi:30 contributing.texi:32 contributing.texi:33
+#, no-wrap
+msgid "Sources"
+msgstr ""
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Editions that a piece may be based on."
+msgstr ""
+
+#. type: section
+#: contributing.texi:30 contributing.texi:103 contributing.texi:104
+#, no-wrap
+msgid "New pieces"
+msgstr ""
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Adding a piece to the archive."
+msgstr ""
+
+#. type: section
+#: contributing.texi:30 contributing.texi:154 contributing.texi:155
+#, no-wrap
+msgid "Header"
+msgstr ""
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "The fields that the website reads."
+msgstr ""
+
+#. type: section
+#: contributing.texi:30 contributing.texi:270 contributing.texi:271
+#, no-wrap
+msgid "Commit messages"
+msgstr ""
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "The format of commit messages."
+msgstr ""
+
+#. type: section
+#: contributing.texi:30 contributing.texi:364 contributing.texi:365
+#, no-wrap
+msgid "Large language models"
+msgstr ""
+
+#. type: menuentry
+#: contributing.texi:30
+msgid "Contributions made with their assistance."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:37
+msgid ""
+"A piece is based on an edition that is in the public domain in as much of "
+"the world as possible.  For the project, that means that:"
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:42
+msgid ""
+"the composer, the lyricist, the arranger, and the editor of the edition all "
+"died at least 70 full years ago, and"
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:45
+msgid "the edition was published before 1923."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:53
+msgid ""
+"For example, @file{ftp/BachJS/BWV940/bwv-940} is based on volume 36 of the "
+"Bach-Gesellschaft edition, edited by Ernst Naumann and published in 1890.  "
+"Bach died in 1750, and Naumann in 1910.  IMSLP's "
+"@uref{https://imslp.org/wiki/IMSLP:Copyright_Made_Simple, Copyright Made "
+"Simple} describes the rules of each country.  Music that you composed "
+"yourself needs no such source."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:58
+msgid ""
+"The header of the piece names its source (@pxref{Header}).  A facsimile or a "
+"reprint is discouraged as the source, because it can carry rights of its "
+"own.  Copy nothing from an edition under copyright, such as a modern urtext "
+"edition."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:60
+msgid "Scans of editions in the public domain are available from:"
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:65
+msgid ""
+"@uref{https://imslp.org/, IMSLP}, the International Music Score Library "
+"Project."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:71
+msgid ""
+"The "
+"@uref{https://musikochteaterbiblioteket.se/raritetssamlingen/boijes-samling/, "
+"Boije collection} of the Music and Theatre Library of Sweden, of music for "
+"guitar."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:75
+msgid ""
+"@uref{https://www.internetculturale.it/, Internet Culturale}, of Italian "
+"libraries."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:80
+msgid ""
+"The libraries that IMSLP lists in "
+"@uref{https://imslp.org/wiki/IMSLP:Obtaining_High-Resolution_Images, "
+"Obtaining High-Resolution Images}."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:83
+msgid "A piece may differ from its source:"
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:89
+msgid ""
+"It corrects a mistake of the source, which old editions often have, from "
+"another edition in the public domain, with a comment beside the correction "
+"that names that edition."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:93
+msgid ""
+"It writes in modern notation what the source means, for example with modern "
+"accidental conventions or pedal marks."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:96
+msgid "It modernizes the spelling of the lyrics."
+msgstr ""
+
+#. type: itemize
+#: contributing.texi:101
+msgid ""
+"It is an arrangement, or adds fingerings or tempo marks, when its header "
+"says so, for example with @code{arranger} or a title such as @samp{for "
+"guitar}."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:109
+msgid ""
+"Before you start, search the website and the open issues and pull requests "
+"to check that the piece is not already in the archive or in progress."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:118
+msgid ""
+"To contribute through GitHub, fork the repository, commit the piece on a new "
+"branch of the fork, and open a pull request against master.  GitHub's guide "
+"@uref{https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project, "
+"Contributing to a project} describes each step, and "
+"@uref{https://git-scm.com/book/en/v2, Pro Git} describes Git itself.  Use a "
+"new branch for each pull request, because every commit pushed to the branch "
+"of an open pull request joins it."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:130
+msgid ""
+"A piece is a directory under @file{ftp/}, at "
+"@file{ftp/@var{composer}/@var{opus}/@var{piece}} or "
+"@file{ftp/@var{composer}/@var{piece}}.  A work of several movements usually "
+"has a piece for each movement, as @file{ftp/BachJS/BWV988/bwv-988-v02} is a "
+"variation of the Goldberg Variations.  A piece in one file is "
+"@file{@var{piece}/@var{piece}.ly}, as in "
+"@file{ftp/ChopinFF/O66/chopin_fantaisie-impromptu}.  A piece in several "
+"files keeps them in @file{@var{piece}/@var{piece}-lys/}, as in "
+"@file{ftp/BeethovenLv/WoO30/Drei_Equali}, and includes them by relative "
+"paths inside the piece directory.  @xref{Pieces}, for the files that "
+"LilyPond runs on."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:136
+msgid ""
+"@var{composer} is the key of the composer in @file{catalog/composers.scm}: "
+"the surname followed by the initials, as in @samp{BachJS} or "
+"@samp{BeethovenLv}.  For a composer who is new to the archive, add an entry "
+"with the full name, in the order of the keys, in a commit of its own, before "
+"the commit of the piece:"
+msgstr ""
+
+#. type: example
+#: contributing.texi:139
+#, no-wrap
+msgid "(composer FarrencL \"Louise Farrenc\" #:born 1804 #:died 1875)\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:143
+msgid ""
+"@file{catalog/schema.scm} describes the other forms of an entry, such as "
+"uncertain dates."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:153
+msgid ""
+"Each file of a new piece declares the release of LilyPond in the flake with "
+"@code{\\version}, as in @code{\\version \"2.26.0\"}.  The piece has a "
+"@code{\\midi} block, so that LilyPond writes MIDI (@pxref{MIDI}), and no "
+"paper size, because the build engraves every piece on A4 and US letter "
+"paper.  @samp{make PIECES_UNDER=ftp/@var{path} check-pieces} engraves the "
+"piece both ways into @file{dist/}, as the website publishes it, and writes "
+"the messages of LilyPond to @file{build/logs/@var{path}.log} "
+"(@pxref{Pieces}).  Check that the log has no warnings and that the music is "
+"readable on both."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:164
+msgid ""
+"The @code{\\header} block of a piece gives the fields below, most of which "
+"LilyPond prints on the score or the website shows.  Write them in English.  "
+"A field @code{mutopia@var{x}}, such as @code{mutopiatitle}, takes the place "
+"of the field @var{x} on the website but is not printed, so that the score "
+"and the website can differ.  Every field of the table but @code{subtitle} "
+"has such a counterpart.  @code{mutopiacomposer} is the exception: it names "
+"the composer by the key of its entry."
+msgstr ""
+
+#. type: item
+#: contributing.texi:166
+#, no-wrap
+msgid "title"
+msgstr ""
+
+#. type: table
+#: contributing.texi:169
+msgid ""
+"The title of the piece.  Without one, the website uses the name of the piece "
+"directory."
+msgstr ""
+
+#. type: item
+#: contributing.texi:170
+#, no-wrap
+msgid "subtitle"
+msgstr ""
+
+#. type: table
+#: contributing.texi:172
+msgid "A subtitle."
+msgstr ""
+
+#. type: item
+#: contributing.texi:173
+#, no-wrap
+msgid "mutopiacomposer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:177
+msgid ""
+"The key of the composer in @file{catalog/composers.scm}, the directory of "
+"the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints the name "
+"of the entry, and the website shows its short name and dates."
+msgstr ""
+
+#. type: item
+#: contributing.texi:178
+#, no-wrap
+msgid "composer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:181
+msgid ""
+"The composer as the score prints it, only when it differs from the name of "
+"the entry."
+msgstr ""
+
+#. type: item
+#: contributing.texi:182
+#, no-wrap
+msgid "opus"
+msgstr ""
+
+#. type: table
+#: contributing.texi:185
+msgid "The opus or catalogue number, as in @samp{Op. 4, No. 1} or @samp{BWV 776}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:186
+#, no-wrap
+msgid "poet"
+msgstr ""
+
+#. type: itemx
+#: contributing.texi:187
+#, no-wrap
+msgid "lyricist"
+msgstr ""
+
+#. type: table
+#: contributing.texi:189
+msgid "The author of the lyrics."
+msgstr ""
+
+#. type: item
+#: contributing.texi:190
+#, no-wrap
+msgid "arranger"
+msgstr ""
+
+#. type: table
+#: contributing.texi:192
+msgid "The arranger."
+msgstr ""
+
+#. type: item
+#: contributing.texi:193
+#, no-wrap
+msgid "instrument"
+msgstr ""
+
+#. type: table
+#: contributing.texi:201
+msgid ""
+"The instruments, as in @samp{Harpsichord, Piano}.  The website files the "
+"piece under each instrument of @file{catalog/instruments.scm} whose name or "
+"other spelling the field holds, without regard to case and also with s or es "
+"after it, and @samp{make check} fails when the field holds none.  Add an "
+"entry or a spelling there for an instrument that the catalog lacks.  "
+"LilyPond prints @code{instrument} on the score, so most pieces set "
+"@code{mutopiainstrument} instead."
+msgstr ""
+
+#. type: item
+#: contributing.texi:202
+#, no-wrap
+msgid "style"
+msgstr ""
+
+#. type: table
+#: contributing.texi:208
+msgid ""
+"The style of the music, such as Renaissance, Baroque, Classical, Romantic, "
+"Modern, Folk, Hymn, or Song.  The website files the piece under each style "
+"of @file{catalog/styles.scm} whose name or other spelling the field holds, "
+"and @samp{make check} fails when it holds none."
+msgstr ""
+
+#. type: item
+#: contributing.texi:209
+#, no-wrap
+msgid "date"
+msgstr ""
+
+#. type: table
+#: contributing.texi:211
+msgid "The date of composition."
+msgstr ""
+
+#. type: item
+#: contributing.texi:212
+#, no-wrap
+msgid "source"
+msgstr ""
+
+#. type: table
+#: contributing.texi:215
+msgid ""
+"The source edition with its publisher and, where known, the year, as in "
+"@samp{Schirmer, 1880}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:216
+#, no-wrap
+msgid "license"
+msgstr ""
+
+#. type: table
+#: contributing.texi:222
+msgid ""
+"The license of the piece, as its SPDX identifier: @samp{CC0-1.0} to dedicate "
+"it to the public domain, @samp{CC-BY-4.0} for Creative Commons Attribution "
+"4.0, or @samp{CC-BY-SA-4.0} for Creative Commons Attribution-ShareAlike "
+"4.0.  The contributor chooses it, and declares by contributing that they "
+"have the right to release the piece under it."
+msgstr ""
+
+#. type: item
+#: contributing.texi:223
+#, no-wrap
+msgid "maintainer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:227
+msgid ""
+"Your name, or @samp{Anonymous}.  The website shows it as the typesetter.  "
+"Each name needs an entry, or a spelling of one, in "
+"@file{catalog/typesetters.scm}, or @samp{make check} fails."
+msgstr ""
+
+#. type: item
+#: contributing.texi:228
+#, no-wrap
+msgid "maintainerEmail"
+msgstr ""
+
+#. type: table
+#: contributing.texi:232
+msgid ""
+"Your email address, which is optional.  The website does not show it, but "
+"the published source contains it, so write it in a form that spam programs "
+"do not recognize, as in @samp{jane (at) example.org}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:233
+#, no-wrap
+msgid "maintainerWeb"
+msgstr ""
+
+#. type: table
+#: contributing.texi:237
+msgid ""
+"The address of your home page, which is optional.  The website does not show "
+"it.  The page of a typesetter on the website links the address that "
+"@code{#:web} gives in their entry in @file{catalog/typesetters.scm}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:238
+#, no-wrap
+msgid "moreInfo"
+msgstr ""
+
+#. type: table
+#: contributing.texi:247
+msgid ""
+"Further information about the piece.  The website shows it as text, with the "
+"links, paragraphs, lists, line breaks, and emphasis of the HTML in it when "
+"the field has a tag and parses as XML, as @code{<br/>} does and @code{<br>} "
+"does not, with an @code{&} that begins no entity taken as itself, and with "
+"no entities but those of XML and @code{&nbsp;}, @code{&lsquo;}, "
+"@code{&rsquo;}, @code{&ldquo;}, @code{&rdquo;}, @code{&hellip;}, and "
+"@code{&copy;}.  Otherwise it shows the field as it is, with its tags and "
+"entities."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:250
+msgid "For example:"
+msgstr ""
+
+#. type: example
+#: contributing.texi:263
+#, no-wrap
+msgid ""
+"\\header @{\n"
+"  title = \"Invention 5\"\n"
+"  mutopiacomposer = \"BachJS\"\n"
+"  opus = \"BWV 776\"\n"
+"  mutopiainstrument = \"Harpsichord, Piano\"\n"
+"  style = \"Baroque\"\n"
+"  source = \"Bach-Gesellschaft\"\n"
+"  license = \"CC0-1.0\"\n"
+"  maintainer = \"Jane Doe\"\n"
+"  maintainerEmail = \"jane (at) example.org\"\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:269
+msgid ""
+"A new piece has no @code{footer}, @code{copyright}, or @code{tagline}.  The "
+"@code{footer} of a published piece, as in @samp{Mutopia-2008/06/15-55}, "
+"gives its Mutopia ID and the date of its publication or of its last update, "
+"which the website shows."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:275
+msgid ""
+"Write the subject line as @samp{@var{area}: @var{description}}, as in the "
+"Linux kernel and Nixpkgs.  Keep the subject to about 72 characters."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:286
+msgid ""
+"CI runs @command{lint-commits} on each pull request.  It fails if a subject "
+"lacks the form @samp{@var{area}: @var{description}}, ends with a period, "
+"begins with @samp{amend!}, @samp{fixup!}, or @samp{squash!}, or begins with "
+"a conventional commit type such as @samp{feat:} that is not a directory or "
+"file of the commit.  It also fails on a merge commit or a commit whose "
+"author or committer lacks a name or an email address.  Amend, fixup, and "
+"squash commits are fine while a pull request is in progress, but every check "
+"of CI must pass before it is merged.  @samp{lint-commits origin/master}, in "
+"the shell of @command{nix develop} (@pxref{Shell}), runs the same check on a "
+"local branch."
+msgstr ""
+
+#. type: subsection
+#: contributing.texi:287
+#, no-wrap
+msgid "Area"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:296
+msgid ""
+"The area is the deepest directory that contains the files of the main change "
+"of the commit.  Files that only support that change, such as the manual that "
+"describes it, the flake or workflow that runs it, or @file{.gitignore}, do "
+"not count: a commit that adds a command to @file{flake/} and describes it in "
+"@file{doc/} has the area @samp{flake}.  Paths under @file{ftp/} are written "
+"relative to @file{ftp/}.  All other paths are written relative to the "
+"repository root."
+msgstr ""
+
+#. type: item
+#: contributing.texi:298
+#, no-wrap
+msgid "One piece"
+msgstr ""
+
+#. type: table
+#: contributing.texi:301
+msgid ""
+"The piece directory, as in @samp{BachJS/BWV776/bach-invention-05: fix "
+"left-hand note in bar 17}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:302
+#, no-wrap
+msgid "Several pieces in one opus"
+msgstr ""
+
+#. type: table
+#: contributing.texi:305
+msgid ""
+"@samp{@var{Composer}/@var{Opus}}, as in @samp{BurgmullerJFF/O100: update to "
+"LilyPond 2.26}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:306
+#, no-wrap
+msgid "Several pieces by one composer"
+msgstr ""
+
+#. type: table
+#: contributing.texi:308
+msgid "@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:309
+#, no-wrap
+msgid ""
+"Pieces by several composers, or one change across several top-level "
+"directories"
+msgstr ""
+
+#. type: table
+#: contributing.texi:311
+msgid "@samp{treewide}, as in @samp{treewide: remove \\pointAndClickOff}."
+msgstr ""
+
+#. type: item
+#: contributing.texi:312
+#, no-wrap
+msgid "Files outside @file{ftp/}"
+msgstr ""
+
+#. type: table
+#: contributing.texi:315
+msgid ""
+"The directory or file, as in @samp{catalog: add a collection to "
+"collections.scm}."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:321
+msgid ""
+"The area of a piece ends at the piece directory and never includes a "
+"@file{-lys} directory or a file name.  For example, the area for "
+"@file{ftp/ChopinFF/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys/chopin-op23-ballade-1-defs.ly} "
+"is @samp{ChopinFF/O23/chopin-op23-ballade-1}."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:327
+msgid ""
+"Directory names are copied exactly, including case, and are not abbreviated "
+"or translated.  If the subject is too long, shorten the description.  A new "
+"piece uses the directory that the commit creates for it.  For music, "
+"@samp{git log -- ftp/@var{area}} then lists the commits of the area."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:331
+msgid ""
+"A commit whose files belong to two unrelated areas, such as a new piece and "
+"its entry in @file{catalog/collections.scm}, is split into two commits."
+msgstr ""
+
+#. type: subsection
+#: contributing.texi:332
+#, no-wrap
+msgid "Description"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:338
+msgid ""
+"The description begins with a lowercase verb in the imperative mood and has "
+"no final period.  A commit that adds a new piece uses the description "
+"@samp{init}, as Nixpkgs does for a new package, because the area already "
+"names the piece."
+msgstr ""
+
+#. type: item
+#: contributing.texi:340
+#, no-wrap
+msgid "New piece"
+msgstr ""
+
+#. type: samp{#1}
+#: contributing.texi:342
+msgid "Hulak-ArtemovskyS/StoitYavirNadVodoiu: init"
+msgstr ""
+
+#. type: item
+#: contributing.texi:343
+#, no-wrap
+msgid "Note correction"
+msgstr ""
+
+#. type: samp{#1}
+#: contributing.texi:346
+msgid "BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9"
+msgstr ""
+
+#. type: item
+#: contributing.texi:347
+#, no-wrap
+msgid "LilyPond update"
+msgstr ""
+
+#. type: samp{#1}
+#: contributing.texi:349
+msgid "ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.26"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:353
+msgid ""
+"The body of a commit that changes the music states what changed and cites "
+"the source edition, with the page or bar number."
+msgstr ""
+
+#. type: subsection
+#: contributing.texi:354
+#, no-wrap
+msgid "Pull requests"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:360
+msgid ""
+"Each commit does one thing.  A pull request that adds several pieces has one "
+"@samp{init} commit per piece, and one that corrects a piece and updates it "
+"to a new release of LilyPond has a commit for each change.  Such a pull "
+"request is merged by rebasing instead of squashing."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:363
+msgid ""
+"Pull request titles use the same format as commit subjects, because a squash "
+"merge uses the title as the subject of its commit."
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:371
+msgid ""
+"Contributions made with the assistance of a large language model (LLM)  are "
+"accepted, and disclosure is not required.  A contributor who chooses to "
+"disclose LLM assistance adds the following trailer to the commit message:"
+msgstr ""
+
+#. type: example
+#: contributing.texi:374
+#, no-wrap
+msgid "Assisted-by: LLM\n"
+msgstr ""
+
+#. type: Plain text
+#: contributing.texi:376
+msgid "The trailer does not name a specific model or tool."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:8
+msgid ""
+"Encode what the music means and let LilyPond decide how it looks.  Do not "
+"reproduce the appearance of the source edition, except for a notation that "
+"departs from convention on purpose (@pxref{Appearance})."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:18 engraving.texi:19
+#, no-wrap
+msgid "What to encode"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "The music and its instructions."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:37 engraving.texi:38
+#, no-wrap
+msgid "Semantic commands"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "Commands to use in place of markup."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:58 engraving.texi:59
+#, no-wrap
+msgid "Input"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "How to write the input."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:89 engraving.texi:90
+#, no-wrap
+msgid "Appearance"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "What not to write."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:125 engraving.texi:126
+#, no-wrap
+msgid "Collisions"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "How to resolve a collision."
+msgstr ""
+
+#. type: section
+#: engraving.texi:16 engraving.texi:139 engraving.texi:140
+#, no-wrap
+msgid "Proofreading"
+msgstr ""
+
+#. type: menuentry
+#: engraving.texi:16
+msgid "What counts as a mistake."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:22
+msgid "Encode:"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:26
+msgid "Pitches, rhythms, ties, slurs, phrasing slurs, and articulations."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:30
+msgid ""
+"Dynamics, hairpins, and text instructions, each at the moment it takes "
+"effect."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:35
+msgid ""
+"Clefs, key and time signatures, @code{\\change Staff} where the source shows "
+"which hand plays, voices for real polyphony, lyrics, the tempo, and repeats."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:41
+msgid "Use the semantic command where LilyPond has one:"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:46
+msgid ""
+"@code{\\cresc} or @code{\\dim}, ended by @code{\\!} or the next dynamic, not "
+"a @samp{cresc.} or @samp{dim.} markup."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:50
+msgid ""
+"A dynamic plus a plain text mark, such as @code{\\p-\"dolce\"}, not a "
+"@code{make-dynamic-script}."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:53
+msgid "@code{\\fine}, not @code{\\bar \"|.\"}."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:56
+msgid "@code{\\sustainOn} and @code{\\sustainOff}, not a @samp{Ped.} markup."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:62
+msgid "Write the input so that a maintainer can find and check each bar:"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:67
+msgid ""
+"Write one bar per line, and end each bar with a bar check @code{|}, so that "
+"LilyPond warns when a bar has the wrong length."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:73
+msgid ""
+"Write a rest of a whole bar as @code{R}, which LilyPond prints as a full-bar "
+"rest in any time signature, with a multiplier for several bars.  After a "
+"long rest, check the bar number with @code{\\barNumberCheck} rather than a "
+"comment, as LilyPond warns when it is wrong:"
+msgstr ""
+
+#. type: example
+#: engraving.texi:81
+#, no-wrap
+msgid ""
+"violin = \\relative c'' @{\n"
+"  c4 d e f |\n"
+"  R1*4 |\n"
+"  \\barNumberCheck 6\n"
+"  g1 |\n"
+"@}\n"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:87
+msgid ""
+"Use a variable for music that occurs more than once rather than a copy of "
+"it, and tags for versions that differ slightly, such as a score and its MIDI "
+"score (@pxref{Ornaments})."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:93
+msgid "Do not write anything that only affects appearance:"
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:98
+msgid ""
+"Direction marks @code{^} and @code{_}, @code{\\stemUp}, @code{\\stemDown}, "
+"@code{\\slurUp}, @code{\\tupletUp}, and the like."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:101
+msgid "Manual beams @code{[ ]}, @code{\\noBeam}, and @code{\\autoBeamOff}."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:104
+msgid "Courtesy accidentals @code{!} and @code{?}."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:108
+msgid ""
+"@code{\\override}, @code{\\once}, @code{\\tweak}, @code{\\shape}, "
+"@code{\\omit}, @code{\\hide}, @code{\\undo}, and the merge commands."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:112
+msgid ""
+"Spacing, staff distances, @code{\\break}, @code{\\pageBreak}, and paper "
+"settings."
+msgstr ""
+
+#. type: itemize
+#: engraving.texi:116
+msgid ""
+"Font formatting such as @code{\\italic}, @code{\\bold}, and "
+"@code{\\normal-text}."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:124
+msgid ""
+"The exception is a notation that departs from convention on purpose, such as "
+"beams across a bar line.  It is justified only where the original "
+"publication gives clear evidence that the notation is deliberate.  The input "
+"then encodes it as the original publication shows it, with a comment that "
+"states the evidence.  The ordinary house style of an edition is not such "
+"evidence."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:131
+msgid ""
+"If the output has a collision, fix what the mark is attached to, not the "
+"layout.  For example, attach an instruction for the whole piano to the staff "
+"it belongs to rather than to a note that crosses staves."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:138
+msgid ""
+"If LilyPond warns about the layout, first remove any code of the piece that "
+"only affects appearance (@pxref{Appearance}), such as @code{ragged-bottom = "
+"##t}, which can make LilyPond compress pages.  Report a warning that "
+"remains, such as a cross-staff beam slope or a programming error, in the "
+"pull request instead of silencing it with a tweak."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:147
+msgid ""
+"When you proofread against the source, report only differences in meaning.  "
+"Stem directions, beam grouping, where a mark sits, whether a tuplet number "
+"is printed, courtesy accidentals, spacing, and line and page breaks are not "
+"mistakes, unless the original publication gives clear evidence that they are "
+"deliberate (@pxref{Appearance})."
+msgstr ""
+
+#. type: Plain text
+#: engraving.texi:149
+msgid ""
+"After a cleanup that should change no music, check that the MIDI note events "
+"are identical."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:13
+msgid ""
+"The archive publishes the MIDI files of a piece beside its PDFs.  LilyPond "
+"writes a MIDI file for each @code{\\score} block that contains a "
+"@code{\\midi} block.  This chapter describes the minimum that a piece needs "
+"for usable MIDI output, then ways to improve it, for LilyPond 2.26.  The "
+"@uref{https://lilypond.org/doc/v2.26/Documentation/notation/creating-midi-output, "
+"Creating MIDI output} chapter of the LilyPond Notation Reference describes "
+"all of it."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:17
+msgid ""
+"Listening to the MIDI file is also a quick way to proofread a piece, since a "
+"wrong note or a missing accidental is often easier to hear than to see."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:19
+msgid "For usable MIDI output, a piece needs:"
+msgstr ""
+
+#. type: enumerate
+#: midi.texi:23
+msgid "A @code{\\midi} block."
+msgstr ""
+
+#. type: enumerate
+#: midi.texi:26
+msgid "A tempo, even when the source prints only a word such as @samp{Andante}."
+msgstr ""
+
+#. type: enumerate
+#: midi.texi:30
+msgid ""
+"Unfolded repeats, if it has any, which in practice means a second "
+"@code{\\score} for MIDI only."
+msgstr ""
+
+#. type: enumerate
+#: midi.texi:33
+msgid "A MIDI instrument for each staff, unless the piece is for piano."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:37
+msgid ""
+"The following file has all four.  The first @code{\\score} engraves the PDF "
+"and the second writes the MIDI file."
+msgstr ""
+
+#. type: example
+#: midi.texi:40 midi.texi:156 midi.texi:188 midi.texi:292 midi.texi:455
+#: midi.texi:491 midi.texi:534 midi.texi:568 midi.texi:617 midi.texi:646
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:42
+#, no-wrap
+msgid ""
+"global = @{ \\key d \\major \\time 3/4 @}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:48
+#, no-wrap
+msgid ""
+"violin = \\relative c'' @{\n"
+"  \\global\n"
+"  \\tempo \"Allegretto\"\n"
+"  \\repeat volta 2 @{ a4 b cis | d2. | @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:54
+#, no-wrap
+msgid ""
+"cello = \\relative c @{\n"
+"  \\global\n"
+"  \\clef bass\n"
+"  \\repeat volta 2 @{ d2 a4 | d,2. | @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:63
+#, no-wrap
+msgid ""
+"% Score\n"
+"\\score @{\n"
+"  <<\n"
+"    \\new Staff \\violin\n"
+"    \\new Staff \\cello\n"
+"  >>\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:75
+#, no-wrap
+msgid ""
+"% MIDI only\n"
+"\\score @{\n"
+"  \\unfoldRepeats\n"
+"  <<\n"
+"    \\new Staff \\with @{ midiInstrument = \"violin\" @} \\violin\n"
+"    \\new Staff \\with @{ midiInstrument = \"cello\" @} \\cello\n"
+"  >>\n"
+"  \\midi @{\n"
+"    \\tempo 4 = 92\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:79
+msgid ""
+"Before you submit a piece, engrave it, deal with any warnings, and listen to "
+"the whole MIDI file."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:95
+#, no-wrap
+msgid "MIDI block"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The @code{\\midi} block and its files."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:106 midi.texi:107
+#, no-wrap
+msgid "Tempo"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The tempo of the MIDI file."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:146 midi.texi:147
+#, no-wrap
+msgid "Repeats"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Unfolding repeats."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:219 midi.texi:220
+#, no-wrap
+msgid "Instruments"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "The instrument of each staff."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:237
+#, no-wrap
+msgid "Dynamics"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Dynamics and volume."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:281
+#, no-wrap
+msgid "Dynamics context"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Dynamics between the staves."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:335 midi.texi:336
+#, no-wrap
+msgid "Articulate script"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Articulations, ornaments, and tempo words."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:447
+#, no-wrap
+msgid "Channels"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Channels and stereo position."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:520
+#, no-wrap
+msgid "Ornaments"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Ornaments and grace notes."
+msgstr ""
+
+#. type: node
+#: midi.texi:93 midi.texi:559
+#, no-wrap
+msgid "Tempo changes"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Ritardandos and fermatas."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:604 midi.texi:605
+#, no-wrap
+msgid "Pedals"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Sustain, sostenuto, and soft pedals."
+msgstr ""
+
+#. type: section
+#: midi.texi:93 midi.texi:637 midi.texi:638
+#, no-wrap
+msgid "Percussion"
+msgstr ""
+
+#. type: menuentry
+#: midi.texi:93
+msgid "Unpitched percussion."
+msgstr ""
+
+#. type: section
+#: midi.texi:96
+#, no-wrap
+msgid "The @code{\\midi} block"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:105
+msgid ""
+"An empty @code{\\midi @{ @}} is enough.  A @code{\\score} that contains a "
+"@code{\\midi} block and no @code{\\layout} block writes only MIDI and prints "
+"nothing, which makes a separate MIDI score possible.  Each @code{\\score} "
+"with a @code{\\midi} block writes its own file, named "
+"@file{@var{piece}.midi}, @file{@var{piece}-1.midi}, "
+"@file{@var{piece}-2.midi}, and so on, so a file with a score for each "
+"movement writes a MIDI file for each movement."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:113
+msgid ""
+"Without a tempo, LilyPond plays 60 quarter notes per minute.  In the music, "
+"a @code{\\tempo} command changes the MIDI tempo only when it has a metronome "
+"value, and a word alone, such as @code{\\tempo \"Andante\"}, does not."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:115
+msgid "When the source prints a metronome mark, enter it as written:"
+msgstr ""
+
+#. type: example
+#: midi.texi:118
+#, no-wrap
+msgid "\\tempo \"Allegro\" 4 = 132\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:129
+msgid ""
+"When the source prints only a word, keep the word in the music and put the "
+"metronome value in the @code{\\midi} block, as the first example of this "
+"chapter does.  A MIDI score that uses the articulate script, in music with a "
+"word such as @samp{rit.}, needs it in the music instead (@pxref{Articulate "
+"script}).  A @code{\\tempo} with a metronome value in the music takes "
+"precedence from where it occurs.  In compound time, use a dotted unit, as in "
+"@code{\\tempo 4. = 60} in 6/8.  For a change of tempo that the source does "
+"not give a value for, see @ref{Tempo changes}."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:132
+msgid ""
+"Files written for LilyPond 2.14 and earlier set the MIDI tempo with "
+"@code{tempoWholesPerMinute}:"
+msgstr ""
+
+#. type: example
+#: midi.texi:140
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    tempoWholesPerMinute = #(ly:make-moment 76 4)\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:145
+msgid ""
+"@command{convert-ly} rewrites it as @code{\\tempo 4 = 76}.  LilyPond 2.26 "
+"ignores the old form with a warning, and the piece then plays at the default "
+"tempo."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:153
+msgid ""
+"Without unfolding, the MIDI output plays the body of a @code{\\repeat volta} "
+"once, followed by each alternative in turn.  @code{\\unfoldRepeats} writes "
+"the repeats out in full.  It changes the score too, so use it only in a "
+"separate MIDI score:"
+msgstr ""
+
+#. type: example
+#: midi.texi:165
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\repeat volta 2 @{ c4 d e f | @}\n"
+"  \\alternative @{\n"
+"    @{ g2 g | @}\n"
+"    @{ c,1 | @}\n"
+"  @}\n"
+"  \\fine\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:170 midi.texi:201 midi.texi:383
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\music\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:176 midi.texi:207
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\unfoldRepeats\n"
+"  \\new Staff \\music\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:182
+msgid ""
+"@code{\\unfoldRepeats} also unfolds @code{\\repeat tremolo} and "
+"@code{\\repeat percent}.  A tremolo written with a colon, such as "
+"@code{c2:16}, plays as one note, and the articulate script expands it "
+"(@pxref{Articulate script})."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:185
+msgid ""
+"LilyPond 2.24 added @code{\\repeat segno} and @code{\\fine} for da capo and "
+"dal segno forms, which unfold too:"
+msgstr ""
+
+#. type: example
+#: midi.texi:196
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\repeat segno 2 @{\n"
+"    c4 d e f |\n"
+"    \\volta 2 \\fine\n"
+"    \\volta 1 @{ g1 | @}\n"
+"  @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:213
+msgid ""
+"The score prints @emph{Fine} and @emph{D.C. al Fine}, and the MIDI file "
+"plays both bars, then the first bar again, and stops.  A @emph{D.C.} or "
+"@emph{D.S.} entered only as text does not play, so enter it with "
+"@code{\\repeat segno}, or write the repeated music out in the MIDI score."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:218
+msgid ""
+"If the music uses @code{\\change Staff}, give the staves of the MIDI score "
+"the same names as in the score.  Otherwise LilyPond warns that it cannot "
+"find the staff, and the notes stay on the staff where they started."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:227
+msgid ""
+"Every staff plays as an acoustic grand piano unless it sets "
+"@code{midiInstrument} to a name from the list of "
+"@uref{https://lilypond.org/doc/v2.26/Documentation/notation/midi-instruments, "
+"MIDI instruments}, in a @code{\\with} block as in the first example of this "
+"chapter, or with @code{\\set}:"
+msgstr ""
+
+#. type: example
+#: midi.texi:230
+#, no-wrap
+msgid "\\set Staff.midiInstrument = \"flute\"\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:236
+msgid ""
+"An unknown name gives the warning @samp{no such MIDI instrument}, and the "
+"staff plays as a piano.  Pitched percussion such as timpani or xylophone "
+"goes on an ordinary @code{Staff} with the matching instrument, and drums are "
+"described in @ref{Percussion}."
+msgstr ""
+
+#. type: section
+#: midi.texi:238
+#, no-wrap
+msgid "Dynamics and volume"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:245
+msgid ""
+"Dynamics from @code{\\ppppp} to @code{\\fffff}, together with @code{\\mp}, "
+"@code{\\mf}, and @code{\\sf}, set the velocity of the notes that follow "
+"them.  A hairpin changes the velocity note by note towards the dynamic at "
+"its end.  MIDI can change the velocity only when a note starts, so a hairpin "
+"over one held note has no effect."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:254
+msgid ""
+"Each dynamic stands for a fraction of the full volume, from 0.25 for "
+"@code{\\ppppp} to 0.95 for @code{\\fffff}, and 1 for @code{\\sf}.  LilyPond "
+"scales that fraction into the range between @code{midiMinimumVolume} and "
+"@code{midiMaximumVolume}, or, where neither is set, into the range of the "
+"instrument, which is 0 to 1 for the piano and most other instruments.  "
+"Narrowing the range in the @code{Score} context compresses the dynamics of "
+"every staff, and with the values below, a piano plays @code{\\p} louder and "
+"@code{\\f} softer than by default:"
+msgstr ""
+
+#. type: example
+#: midi.texi:263
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    midiMinimumVolume = #0.3\n"
+"    midiMaximumVolume = #0.8\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:267
+msgid ""
+"The same properties set on a staff balance one instrument against another, "
+"for example to keep a piano accompaniment below a flute:"
+msgstr ""
+
+#. type: example
+#: midi.texi:273
+#, no-wrap
+msgid ""
+"\\new Staff \\with @{\n"
+"  midiInstrument = \"acoustic grand\"\n"
+"  midiMaximumVolume = #0.6\n"
+"@} \\accompaniment\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:280
+msgid ""
+"LilyPond also gives the flute, oboe, clarinet, bassoon, French horn, "
+"trumpet, timpani, violin, viola, cello, and contrabass volume ranges of "
+"their own.  For example, at @code{\\mf} a flute plays at velocity 60 and a "
+"piano at 86.  Setting either property, on a staff or in the @code{Score} "
+"context, replaces the range of the instrument."
+msgstr ""
+
+#. type: section
+#: midi.texi:282
+#, no-wrap
+msgid "Dynamics between the staves"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:289
+msgid ""
+"A piano piece often has its dynamics in a @code{Dynamics} context between "
+"the staves.  That context performs no dynamics in MIDI, so they are lost.  "
+"In the MIDI score, add the dynamics to each staff, and move the "
+"@code{Dynamic_performer} from the @code{Voice} context to the @code{Staff} "
+"context:"
+msgstr ""
+
+#. type: example
+#: midi.texi:298
+#, no-wrap
+msgid ""
+"upper = \\relative c'' @{\n"
+"  c4 d e f | << @{ g1 @} \\\\ @{ e2 d @} >> |\n"
+"@}\n"
+"lower = \\relative c @{ \\clef bass c2 g | c1 | @}\n"
+"dyn = @{ s1\\p\\< | s1\\f | @}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:307
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" \\upper\n"
+"    \\new Dynamics \\dyn\n"
+"    \\new Staff = \"lower\" \\lower\n"
+"  >>\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:324
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" << \\upper \\dyn >>\n"
+"    \\new Staff = \"lower\" << \\lower \\dyn >>\n"
+"  >>\n"
+"  \\midi @{\n"
+"    \\context @{\n"
+"      \\Voice\n"
+"      \\remove \"Dynamic_performer\"\n"
+"    @}\n"
+"    \\context @{\n"
+"      \\Staff\n"
+"      \\consists \"Dynamic_performer\"\n"
+"    @}\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:334
+msgid ""
+"@code{<< \\upper \\dyn >>} puts the dynamics in a voice of their own, and a "
+"dynamic affects only the notes of its own voice by default.  In the "
+"@code{Staff} context, it reaches every voice of the staff, including the "
+"voices that @code{\\\\} creates.  Some old pieces add "
+"@code{Dynamic_performer} to the @code{Dynamics} context in the @code{\\midi} "
+"block instead, which has no effect in LilyPond 2.26.  Pedal marks in a "
+"@code{Dynamics} context do not reach the MIDI file either (@pxref{Pedals})."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:344
+msgid ""
+"On its own, LilyPond shortens notes marked staccato, staccatissimo, or "
+"portato, and plays accents and marcato louder.  Slurs, tenuto marks, "
+"ornaments, and tempo words do not affect the MIDI output, and an "
+"appoggiatura plays like any other grace note.  The script "
+"@file{articulate.ly}, which comes with LilyPond, rewrites the music before "
+"it is performed:"
+msgstr ""
+
+#. type: itemize
+#: midi.texi:350
+msgid ""
+"A note that has no slur and no articulation sounds for 7/8 of its value.  "
+"Tenuto notes, and notes under a slur but the last, sound for their full "
+"value."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:353
+msgid "Trills, mordents, pralls, and turns are played out."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:358
+msgid ""
+"The words @samp{rit.}, @samp{rall.}, @samp{poco rit.}, @samp{poco rall.}, "
+"@samp{accel.}, @samp{a tempo}, and @samp{tempo I} change the tempo when they "
+"are written on a note, as in @code{c4^\"rit.\"}."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:362
+msgid ""
+"Repeats and tremolos written with a colon are unfolded, so "
+"@code{\\unfoldRepeats} is not needed as well, though it does no harm."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:365
+msgid "The script changes the score too, so use it only in the MIDI score:"
+msgstr ""
+
+#. type: example
+#: midi.texi:369
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\\include \"articulate.ly\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:378
+#, no-wrap
+msgid ""
+"music = \\relative c'' @{\n"
+"  \\key g \\major\n"
+"  \\repeat volta 2 @{\n"
+"    g4 a b( c) |\n"
+"    d4-. d-- b2 |\n"
+"    a2\\trill g |\n"
+"  @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:389
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\articulate\n"
+"  \\new Staff \\music\n"
+"  \\midi @{ \\tempo 4 = 80 @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:398
+msgid ""
+"In the MIDI file, the @samp{g} and @samp{a} without a slur sound for 7/8 of "
+"their value, and the @samp{b} under the slur for its full value.  The "
+"staccato @samp{d} sounds for half its value, the tenuto @samp{d} for its "
+"full value, and the half note @samp{b} for 7/8 of it.  The trill alternates "
+"@samp{b} and @samp{a} in 64th notes from the upper note, and the repeat "
+"plays twice.  @file{ftp/SatieE/Gnossienne/no_2} uses @code{\\articulate} in "
+"a MIDI score in this way."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:400
+msgid "The script has limits:"
+msgstr ""
+
+#. type: itemize
+#: midi.texi:407
+msgid ""
+"Shortening the notes without a slur suits most music, but legato keyboard or "
+"organ music sounds detached when the source prints few slurs.  To keep such "
+"notes at full length, add @code{#(set! ac:normalFactor '(1 . 1))} after the "
+"@code{\\include}."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:415
+msgid ""
+"It recognizes tempo words only as plain strings on a note that match "
+"exactly.  It ignores a word in markup, such as @code{\\markup @{ \\italic "
+"\"rit.\" @}}, a word in @code{\\tempo}, such as @code{\\tempo \"rit.\"}, and "
+"a word such as @samp{riten.} or @samp{ritard.}.  A @samp{rit.} or "
+"@samp{rall.} drops the tempo to 60 percent at once, and @samp{poco rit.} to "
+"90 percent, so the music does not slow down gradually."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:425
+msgid ""
+"It works out the tempo that a word such as @samp{rit.} or @samp{a tempo} "
+"gives from the last @code{\\tempo} with a metronome value in the music, or "
+"else from 60 quarter notes per minute, and not from the tempo of the "
+"@code{\\midi} block, at which the MIDI file still starts.  Where the source "
+"prints only a word, set the tempo in the music of the MIDI score with a "
+"property instead, since a @code{\\tempo} at the moment of the word would "
+"conflict with it.  The value is in whole notes per minute, here 80 quarter "
+"notes:"
+msgstr ""
+
+#. type: example
+#: midi.texi:431
+#, no-wrap
+msgid ""
+"\\new Staff <<\n"
+"  @{ \\set Score.tempoWholesPerMinute = #80/4 @}\n"
+"  \\music\n"
+">>\n"
+msgstr ""
+
+#. type: itemize
+#: midi.texi:437
+msgid ""
+"A fingering makes a note sound for its full value.  With a staccato too, the "
+"one written last counts, so @code{e-.-3} sounds for its full value and "
+"@code{e-3-.} for half of it."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:440
+msgid "Fermatas and breath marks have no effect."
+msgstr ""
+
+#. type: itemize
+#: midi.texi:445
+msgid ""
+"A trill starts on the upper note, which it takes from the key signature.  It "
+"ignores an accidental printed with the trill, including the auxiliary note "
+"of @code{\\pitchedTrill}."
+msgstr ""
+
+#. type: section
+#: midi.texi:448
+#, no-wrap
+msgid "Channels and stereo position"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:452
+msgid ""
+"Each staff gets a MIDI track and channel of its own.  The instrument can "
+"change in the middle of a staff, for example between pizzicato and arco:"
+msgstr ""
+
+#. type: example
+#: midi.texi:467
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\with @{ midiInstrument = \"violin\" @}\n"
+"  \\relative c'' @{\n"
+"    c4 d e f |\n"
+"    \\set Staff.midiInstrument = \"pizzicato strings\"\n"
+"    g4-\"pizz.\" g g g |\n"
+"    \\set Staff.midiInstrument = \"violin\"\n"
+"    c1-\"arco\" |\n"
+"  @}\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:474
+msgid ""
+"MIDI has 16 channels, and channel 10 is for percussion, so in a score of "
+"more than 15 staves some staves share a channel, and with it the instrument, "
+"and LilyPond warns @samp{MIDI channel wrapped around}.  Setting "
+"@code{midiChannelMapping} in the @code{Score} context gives each instrument "
+"a channel instead of each staff:"
+msgstr ""
+
+#. type: example
+#: midi.texi:482
+#, no-wrap
+msgid ""
+"\\midi @{\n"
+"  \\context @{\n"
+"    \\Score\n"
+"    midiChannelMapping = #'instrument\n"
+"  @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:488
+msgid ""
+"Staves of the same instrument then share the settings of the channel, such "
+"as the stereo position.  With the default mapping, @code{midiPanPosition} "
+"places each staff between -1, on the left, and 1, on the right:"
+msgstr ""
+
+#. type: example
+#: midi.texi:513
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  <<\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"violin\"\n"
+"      midiPanPosition = #-0.6\n"
+"    @} \\relative c'' @{ e4 f g a | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"violin\"\n"
+"      midiPanPosition = #-0.2\n"
+"    @} \\relative c'' @{ c4 d e f | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"viola\"\n"
+"      midiPanPosition = #0.2\n"
+"    @} \\relative c' @{ \\clef alto g4 a b c | @}\n"
+"    \\new Staff \\with @{\n"
+"      midiInstrument = \"cello\"\n"
+"      midiPanPosition = #0.6\n"
+"    @} \\relative c @{ \\clef bass c4 f g c, | @}\n"
+"  >>\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:519
+msgid ""
+"Whether a player follows the stereo position and similar settings depends on "
+"the player.  @file{ftp/HaydnFJ/O1/op1_1} sets @code{midiInstrument}, "
+"@code{midiPanPosition}, and @code{midiMaximumVolume} for each staff of a "
+"string quartet."
+msgstr ""
+
+#. type: section
+#: midi.texi:521
+#, no-wrap
+msgid "Ornaments and grace notes"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:527
+msgid ""
+"Without the articulate script, LilyPond ignores ornaments such as "
+"@code{\\trill}, @code{\\mordent}, @code{\\prall}, and @code{\\turn}.  It "
+"plays every grace note, including that of an @code{\\appoggiatura}, just "
+"before the beat, and takes its time from the note before."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:531
+msgid ""
+"When neither LilyPond nor the articulate script plays an ornament as the "
+"piece needs, write it out for MIDI with tags, and remove from each score the "
+"music tagged for the other:"
+msgstr ""
+
+#. type: example
+#: midi.texi:542
+#, no-wrap
+msgid ""
+"melody = \\relative c'' @{\n"
+"  \\key f \\major\n"
+"  c4 a\n"
+"  \\tag #'layout @{ bes2\\trill @}\n"
+"  \\tag #'midi @{ \\repeat unfold 8 @{ c32 bes @} @}\n"
+"  | a1 |\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:548
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\removeWithTag #'midi\n"
+"  \\new Staff \\melody\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:554
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\removeWithTag #'layout\n"
+"  \\new Staff \\melody\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:558
+msgid ""
+"@file{ftp/ChopinFF/O28/Chop-28-18} writes out a trill for its MIDI score in "
+"the same way, and selects the music with @code{\\keepWithTag}."
+msgstr ""
+
+#. type: section
+#: midi.texi:560
+#, no-wrap
+msgid "Tempo changes and fermatas"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:565
+msgid ""
+"LilyPond does not play a ritardando or a fermata.  Write the changes of "
+"tempo as @code{\\tempo} commands in a variable of @code{\\skip} durations, "
+"and add it to the first staff of the MIDI score:"
+msgstr ""
+
+#. type: example
+#: midi.texi:574
+#, no-wrap
+msgid ""
+"melody = \\relative c'' @{\n"
+"  \\tempo \"Andante\"\n"
+"  c4 d e f | g4 f e d | c4 d e2\\fermata | c1 |\n"
+"  \\fine\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:585
+#, no-wrap
+msgid ""
+"midiTempo = @{\n"
+"  \\skip 1\n"
+"  \\tempo 4 = 80 \\skip 4\n"
+"  \\tempo 4 = 72 \\skip 4\n"
+"  \\tempo 4 = 66 \\skip 4\n"
+"  \\tempo 4 = 60 \\skip 4\n"
+"  \\tempo 4 = 88 \\skip 2\n"
+"  \\tempo 4 = 44 \\skip 2\n"
+"  \\tempo 4 = 88 \\skip 1\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:590
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff \\melody\n"
+"  \\layout @{ @}\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:595
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new Staff << \\midiTempo \\melody >>\n"
+"  \\midi @{ \\tempo 4 = 88 @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:603
+msgid ""
+"Bar 2 slows down beat by beat, bar 3 returns to the first tempo, and the "
+"note under the fermata plays at half the tempo.  The changes apply to every "
+"staff.  The variable goes in a staff rather than beside the staves, which "
+"would give an empty MIDI track.  The tempo at the start goes in the "
+"@code{\\midi} block, because a @code{\\tempo} with a value at the same "
+"moment as the word in the music conflicts with it."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:614
+msgid ""
+"@code{\\sustainOn} and @code{\\sustainOff} reach the MIDI file as events of "
+"the sustain pedal, and @code{\\sostenutoOn}, @code{\\sostenutoOff}, "
+"@code{\\unaCorda}, and @code{\\treCorde} as events of the sostenuto and soft "
+"pedals.  Such an event applies to one MIDI channel, so a pedal in the staff "
+"of the right hand does not affect the left hand.  Pedal marks in a "
+"@code{Dynamics} context do not reach the MIDI file at all.  In the MIDI "
+"score, add the pedal variable to both staves:"
+msgstr ""
+
+#. type: example
+#: midi.texi:623
+#, no-wrap
+msgid ""
+"upper = \\relative c'' @{ c4 d e f | g1 | @}\n"
+"lower = \\relative c @{ \\clef bass c2 g | c1 | @}\n"
+"pedal = @{\n"
+"  s1\\sustainOn | s2.\\sustainOff\\sustainOn s4\\sustainOff |\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: midi.texi:631
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new PianoStaff <<\n"
+"    \\new Staff = \"upper\" << \\upper \\pedal >>\n"
+"    \\new Staff = \"lower\" << \\lower \\pedal >>\n"
+"  >>\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:636
+msgid ""
+"@file{ftp/ChopinFF/O28/Chop-28-16} prints its pedal marks in a "
+"@code{Dynamics} context, and adds the same variable to both hands in its "
+"MIDI score."
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:643
+msgid ""
+"Enter unpitched percussion in a @code{DrumStaff} with @code{\\drummode}.  "
+"LilyPond sends it to channel 10 and maps the names of the drums to the "
+"percussion keys of General MIDI:"
+msgstr ""
+
+#. type: example
+#: midi.texi:654
+#, no-wrap
+msgid ""
+"\\score @{\n"
+"  \\new DrumStaff \\drummode @{\n"
+"    bd4 hh sn hh | bd4 bd sn4 cymc |\n"
+"  @}\n"
+"  \\layout @{ @}\n"
+"  \\midi @{ @}\n"
+"@}\n"
+msgstr ""
+
+#. type: Plain text
+#: midi.texi:659
+msgid ""
+"Leave the @code{midiInstrument} of a @code{DrumStaff} at its default.  "
+"Another instrument moves the staff off channel 10, and the drums then play "
+"as pitched notes.  Timpani and other pitched percussion go on an ordinary "
+"@code{Staff} (@pxref{Instruments})."
+msgstr ""
+
+#. type: chapter
+#: development.texi:3
+#, no-wrap
+msgid "Development environment"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:9
+msgid ""
+"The @uref{https://nixos.org/, Nix} "
+"@uref{https://nix.dev/concepts/flakes.html, flake} at the root of the "
+"repository sets up an environment for working on the archive.  You do not "
+"need it to contribute: any installation of LilyPond is enough."
+msgstr ""
+
+#. type: section
+#: development.texi:16 development.texi:18 development.texi:19
+#, no-wrap
+msgid "Shell"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "LilyPond and the other programs of the flake."
+msgstr ""
+
+#. type: section
+#: development.texi:16 development.texi:32 development.texi:33
+#, no-wrap
+msgid "Piece command"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "Engraving and upgrading single pieces."
+msgstr ""
+
+#. type: section
+#: development.texi:16 development.texi:121 development.texi:122
+#, no-wrap
+msgid "Formatting"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "What @command{nix fmt} does."
+msgstr ""
+
+#. type: section
+#: development.texi:16 development.texi:152 development.texi:153
+#, no-wrap
+msgid "Checks"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "What @command{nix flake check} tests."
+msgstr ""
+
+#. type: section
+#: development.texi:16 development.texi:165 development.texi:166
+#, no-wrap
+msgid "Manual"
+msgstr ""
+
+#. type: menuentry
+#: development.texi:16
+msgid "How to build this manual."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:25
+msgid ""
+"@samp{nix develop} enters a shell with LilyPond, its tools such as "
+"@command{convert-ly}, and the programs that the build needs.  With "
+"@uref{https://direnv.net/, direnv}, @samp{direnv allow} loads the shell "
+"whenever you enter the repository."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:31
+msgid ""
+"The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that the "
+"official LilyPond binaries bundle.  DejaVu draws the characters that TeX "
+"Gyre lacks, such as Cyrillic and music signs in text, and the IPA fonts draw "
+"Japanese text.  LilyPond in the shell ignores the fonts of the host, so a "
+"score engraves the same on every machine."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:41
+msgid ""
+"The shell provides @command{piece}, which @samp{nix run .#piece --} also "
+"runs.  It writes PDF and MIDI files to @file{engraved/}, or to the directory "
+"that @option{--output} names, of the scores that the archive engraves "
+"(@pxref{Pieces}), with the composers of the catalog as the archive gives "
+"them.  A path names a piece, a LilyPond file of one, or a directory under "
+"@file{ftp/} such as a composer or an opus."
+msgstr ""
+
+#. type: example
+#: development.texi:46
+#, no-wrap
+msgid ""
+"piece engrave ftp/BachJS/BWV776/bach-invention-05\n"
+"piece build ftp/BachJS/BWV776/bach-invention-05\n"
+"piece upgrade ftp/BurgmullerJFF/O100\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:54
+msgid ""
+"@samp{piece engrave} runs the LilyPond of the shell directly, which is "
+"faster.  @samp{piece build} engraves each piece with @samp{nix build} in the "
+"Nix sandbox, as CI does, and so gives the most accurate result.  Nix sees "
+"only the files that Git tracks.  The same build is available without "
+"@command{piece}, with the output linked at @file{result}.  A directory name "
+"that contains a dot is quoted."
+msgstr ""
+
+#. type: example
+#: development.texi:58
+#, no-wrap
+msgid ""
+"nix build .#ftp.BachJS.BWV776.bach-invention-05\n"
+"nix build '.#ftp.BachJS.\"Nun_komm.28\"'\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:67
+msgid ""
+"@samp{piece upgrade} converts each file of each piece with "
+"@command{convert-ly} to the release of LilyPond in the flake, unless the "
+"file is at that release already, and a file without @code{\\version} from "
+"the lowest version in the piece.  It formats each converted file as "
+"@samp{nix fmt} does and then engraves the piece.  The diff and the PDFs need "
+"review before a commit, as @command{convert-ly} cannot convert every "
+"construct and a converted piece can engrave differently."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:74
+msgid ""
+"With @option{--changed=@var{base}} in place of paths, @samp{piece engrave} "
+"and @samp{piece build} take the pieces whose LilyPond files, or the files "
+"that their symbolic links lead to, differ from where the work tree branched "
+"from @var{base}, counting uncommitted and untracked files, and report and "
+"skip each piece that does not declare the series of the LilyPond in the "
+"flake."
+msgstr ""
+
+#. type: example
+#: development.texi:77
+#, no-wrap
+msgid "piece build --changed=origin/master\n"
+msgstr ""
+
+#. type: Plain text
+#: development.texi:82
+msgid ""
+"An upgrade changes no music, and a correction found during one goes in a "
+"commit of its own (@pxref{Commit messages}).  Problems that old pieces often "
+"have:"
+msgstr ""
+
+#. type: itemize
+#: development.texi:90
+msgid ""
+"@samp{piece upgrade} cannot convert a piece that has no @code{\\version} "
+"statement.  Add one with a guess, such as the release of LilyPond that was "
+"current when the piece was published, by the date in its @code{footer}, and "
+"run @samp{piece upgrade} again.  If the conversion fails, try another "
+"release."
+msgstr ""
+
+#. type: itemize
+#: development.texi:99
+msgid ""
+"A file in relative mode written for LilyPond 1.8 or earlier stops the "
+"conversion with @samp{Not smart enough to convert #(ly:set-option "
+"'old-relative)}.  @samp{convert-ly --edit @var{file}} converts it as far as "
+"it can, adds that line, and keeps the original as a backup whose name ends "
+"in @samp{~}.  Remove the line and the backup, run @samp{piece upgrade} "
+"again, and compare every octave with the source, as the old relative mode "
+"set some octaves differently."
+msgstr ""
+
+#. type: itemize
+#: development.texi:104
+msgid ""
+"@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
+"about the TeX command @code{\\footnotesize} in the tagline of some old "
+"pieces, and leaves the tagline as it is."
+msgstr ""
+
+#. type: itemize
+#: development.texi:109
+msgid ""
+"@command{convert-ly} edits the text of a file without parsing it, so it also "
+"rewrites commands in comments, and a command in a comment can stop the "
+"conversion.  Check the comments in the diff."
+msgstr ""
+
+#. type: itemize
+#: development.texi:112
+msgid "Remove a file that the piece no longer uses with @samp{git rm}."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:120
+msgid ""
+"For each pull request, CI builds with @samp{piece build} every piece whose "
+"LilyPond files the pull request changes and that declares the same stable "
+"series as the LilyPond in the flake, and fails if LilyPond fails.  A changed "
+"piece that declares an older version is reported and skipped, so that a "
+"correction to an old piece does not require its upgrade.  CI keeps the PDFs "
+"of each run as the @samp{engraved} artifact."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:132
+msgid ""
+"@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
+"JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
+"@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/, "
+"python-ly}, the library behind Frescobaldi, which reindents a file, breaks "
+"lines at braces, and removes trailing whitespace without changing the "
+"music.  Then @command{sed} gives each LilyPond file LF line endings, no "
+"blank lines at the end, and a final newline.  The shell also provides the "
+"@command{ly} command."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:138
+msgid ""
+"For the Texinfo files, which have no formatter, "
+"@file{flake/format-texinfo.awk} fills each paragraph to 72 columns, as in "
+"the manuals of GNU Emacs and glibc, removes trailing whitespace and the "
+"blank lines at the end, and adds a final newline.  It leaves "
+"@file{doc/fdl.texi}, the license as the FSF publishes it, alone."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:144
+msgid ""
+"For the Scheme files of the catalog and the website, Emacs in batch mode "
+"runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
+"each file as Scheme mode does, with the forms of Guile added, and keeps the "
+"line breaks.  The Scheme files of the pieces, which LilyPond loads, stay as "
+"their typesetters wrote them."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:148
+msgid ""
+"Biome formats the JavaScript and CSS files of the website.  The Markdown "
+"files go to rumdl instead, which keeps two spaces after a full stop, as "
+"@file{.rumdl.toml} sets."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:151
+msgid ""
+"Git checks out the formatted files with LF line endings on every system, as "
+"@file{.gitattributes} sets."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:161
+msgid ""
+"@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
+"finds a problem in a shell script.  It also engraves a short score to check "
+"that LilyPond finds its fonts, tests @command{lint-commits} and "
+"@command{piece}, builds and checks this manual, and builds five pieces and "
+"the website around them.  CI runs it on GNU/Linux and macOS for each pull "
+"request and each push to master."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:164
+msgid ""
+"CI also runs @command{lint-commits} on the commits of each pull request, as "
+"described in @ref{Commit messages}."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:179
+msgid ""
+"@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
+"@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
+"Texinfo, and @samp{info doc/build/mutopia.info} opens it.  The build fails "
+"on any warning of @command{makeinfo}, and @samp{make --directory=doc check} "
+"checks the manual the same way without writing output.  @samp{make "
+"--directory=doc pdf} builds @file{mutopia.pdf} there with @command{texi2pdf} "
+"and TeX, and @samp{make --directory=doc clean} removes @file{doc/build/}.  "
+"The shell provides @command{makeinfo}, @command{info}, TeX, and po4a.  "
+"@samp{nix build .#manual} builds all three and the HTML manual of each "
+"translation with the same programs, runs the check, and installs them into "
+"@file{result/}."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:194
+msgid ""
+"The translations of this manual are in @file{doc/po/}, one PO file for each "
+"language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
+"the text in @file{doc/po/mutopia.pot}.  The build writes the Texinfo files "
+"of each translation into @file{doc/build/@var{lang}/} with "
+"@uref{https://po4a.org/, po4a} and builds its HTML manual there.  "
+"@file{doc/po4a.cfg} lists the Texinfo files for po4a, so a new file of the "
+"manual needs a line there.  Text without a translation stays in English.  So "
+"do the license and the copyright and license notices at the start of the "
+"manual, since the license requires their original text.  After a change of "
+"the English text, @samp{make --directory=doc update-po} updates the template "
+"and the PO files, where the new and changed text shows in English until a "
+"translator updates it.  @samp{msginit --input=doc/po/mutopia.pot "
+"--locale=@var{lang} --output-file=doc/po/@var{lang}.po} starts a new "
+"language."
+msgstr ""
+
+#. type: Plain text
+#: development.texi:206
+msgid ""
+"A translation keeps code and other literal text in English and translates a "
+"node name the same way wherever it appears, since the menus and "
+"cross-references must name the node as its @code{@@node} line does.  After "
+"each node that a translation renames, the build adds an anchor with its "
+"English name, which a cross-reference in text without a translation names.  "
+"@command{makeinfo} takes its own words, such as Next and Table of Contents, "
+"in the language of a translation from @file{doc/document-strings.pm}, since "
+"GNU Texinfo has no Chinese translation of them and needs a locale other than "
+"C for its translations, which the Nix sandbox lacks.  The words of "
+"@code{@@xref} and @code{@@pxref}, such as ``see'', stay in English, so a "
+"Chinese cross-reference is @code{@@ref} after a Chinese word for ``see''."
+msgstr ""
+
+#. type: chapter
+#: building.texi:3
+#, no-wrap
+msgid "Building the archive and the website"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:10
+msgid ""
+"The @file{Makefile} at the root engraves every piece and builds the website "
+"into @file{dist/}, which is deployed as static files.  It needs LilyPond, "
+"zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext on the "
+"@env{PATH}, and miniserve for @samp{make serve}, which the shell of the "
+"flake provides (@pxref{Shell}):"
+msgstr ""
+
+#. type: example
+#: building.texi:13
+#, no-wrap
+msgid "nix develop --command make --jobs=\"$(nproc)\"\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:18
+msgid ""
+"@samp{nix build} runs the same Makefile in the Nix sandbox and installs the "
+"website into @file{result/}.  It engraves every piece each time, where make "
+"reuses the pieces of earlier builds."
+msgstr ""
+
+#. type: section
+#: building.texi:24 building.texi:26 building.texi:27
+#, no-wrap
+msgid "Pieces"
+msgstr ""
+
+#. type: menuentry
+#: building.texi:24
+msgid "Engraving the pieces."
+msgstr ""
+
+#. type: section
+#: building.texi:24 building.texi:127 building.texi:128
+#, no-wrap
+msgid "Books"
+msgstr ""
+
+#. type: menuentry
+#: building.texi:24
+msgid "Engraving the books of the collections."
+msgstr ""
+
+#. type: section
+#: building.texi:24 building.texi:203 building.texi:204
+#, no-wrap
+msgid "Website"
+msgstr ""
+
+#. type: menuentry
+#: building.texi:24
+msgid "Building the website."
+msgstr ""
+
+#. type: section
+#: building.texi:24 building.texi:271 building.texi:272
+#, no-wrap
+msgid "Deployment"
+msgstr ""
+
+#. type: menuentry
+#: building.texi:24
+msgid "How CI deploys the website."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:42
+msgid ""
+"@samp{make pieces} engraves the pieces under @file{ftp/} into "
+"@file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source, and "
+"a preview of each.  A piece that declares an older LilyPond version is "
+"converted with @command{convert-ly} in a scratch copy, and the files in "
+"@file{ftp/} stay as they are.  The copy that LilyPond compiled, converted or "
+"not, stays in @file{build/ly/}.  make engraves a piece again only when its "
+"files, LilyPond, the engraving scripts, @file{catalog/composers.ily} and the "
+"@file{catalog/schema.scm} that it loads, or the names that "
+"@file{catalog/composers.scm} gives its composers change, whatever the "
+"modification times of the files.  It reads the files of the working tree, so "
+"that an untracked file in the directory of a piece, such as a log, goes into "
+"the published archive of its sources, where @samp{nix build} sees only the "
+"files that Git tracks."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:55
+msgid ""
+"The scores of a piece are the files that LilyPond runs on: each @file{.ly} "
+"file at the top of the piece or of its @file{-lys} directory, or in the "
+"@file{parts} directory of either, whose name no @code{\\include} of the "
+"piece gives, other than a header such as @file{Mutopia-Header.ly}.  LilyPond "
+"runs on each in its own directory.  @file{@var{X}/@var{X}.ly} or "
+"@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X} comes "
+"first, then the files at the top, then those in @file{parts}, and the first "
+"gives the preview of the piece and its header fields.  The output of each "
+"score takes the name of its file without @file{.ly}, and two scores with the "
+"same name fail the piece.  A file meant only to be included, such as the "
+"music of one movement, takes the extension @file{.ily}, so that it never "
+"becomes a score."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:68
+msgid ""
+"A piece that gives one PDF of each paper size publishes "
+"@file{@var{X}-a4.pdf} and @file{@var{X}-let.pdf}, and one that gives several "
+"publishes @file{@var{X}-a4-pdfs.zip} and @file{@var{X}-let-pdfs.zip}, in "
+"which the files take the names of their scores.  The MIDI is likewise "
+"@file{@var{X}.mid} or @file{@var{X}-mids.zip}.  The source is "
+"@file{@var{X}.ly} when it is the only file of the piece, or else "
+"@file{@var{X}-lys.zip} with every file of the piece.  The preview, "
+"@file{@var{X}-preview.png}, shows the first system of the first score that "
+"gives a PDF, unless the piece has a @file{preview.png} or @file{preview.svg} "
+"of its own, which it publishes as @file{@var{X}-preview.png} or "
+"@file{@var{X}-preview.svg}.  The first score that gives a PDF also gives the "
+"metadata of the piece."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:71
+msgid ""
+"@code{PIECES_UNDER} limits a build to the pieces under a directory.  To "
+"engrave one piece and fail if LilyPond fails on it:"
+msgstr ""
+
+#. type: example
+#: building.texi:75
+#, no-wrap
+msgid ""
+"nix develop --command \\\n"
+"  make PIECES_UNDER=ftp/BachJS/BWV776/bach-invention-05 check-pieces\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:87
+msgid ""
+"Each directory directly under @file{ftp/} is the key of a composer in "
+"@file{catalog/composers.scm}, which gives the name that the scores print and "
+"the short name and the dates that the website shows, in the form that "
+"@file{catalog/schema.scm} describes.  A piece names its composer by that key "
+"in the @code{mutopiacomposer} field of its header.  For a piece whose files "
+"set no @code{composer} field, LilyPond includes @file{catalog/composers.ily} "
+"before each score, which gives each header the name from the catalog.  A "
+"piece that sets @code{composer}, as in the header of a @code{\\bookpart}, "
+"keeps a header that it leaves without one, such as that of a cover page, as "
+"it is."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:95
+msgid ""
+"The fields whose names begin with @code{mutopia} serve the archive and the "
+"website, which reads them from the sources in the repository.  The published "
+"source of a piece leaves out each line that sets such a field to a string, "
+"unless a file of the piece refers to the field, as in @code{title = "
+"\\mutopiatitle}.  Its @code{mutopiacomposer} line becomes @code{composer = "
+"\"@var{name}\"} when a score took the name from the catalog, so that the "
+"source compiles without the catalog."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:102
+msgid ""
+"Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
+"name that the website shows and their website, in the form that "
+"@file{catalog/schema.scm} describes.  The @code{maintainer} field of a piece "
+"names its typesetters, separated by commas, @samp{and}, or @samp{&}, and the "
+"website matches each to an entry by its name or one of its other spellings."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:112
+msgid ""
+"The website files each piece under its instruments and styles, which "
+"@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
+"names that it shows, in the form that @file{catalog/schema.scm} describes.  "
+"The @code{mutopiainstrument} and @code{mutopiastyle} fields of a piece, or "
+"@code{instrument} and @code{style} where those are empty, name them in free "
+"text, and a piece takes each instrument or style whose name or other "
+"spelling appears in the field, plurals included.  A piece for @samp{Voice "
+"(SATB) and Organ or Piano} is filed under Voice, Organ, and Piano."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:117
+msgid ""
+"Each collection has an entry in @file{catalog/collections.scm}, with the "
+"title that the website shows, the Mutopia IDs of its pieces, and its "
+"description, if it has one, in the form that @file{catalog/schema.scm} "
+"describes."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:126
+msgid ""
+"@samp{make check} lists the pieces that did not engrave, with their logs in "
+"@file{build/logs/}, the pieces whose scores lack characters, the composers "
+"that have no entry in @file{catalog/composers.scm}, the pieces that name a "
+"typesetter who has none in @file{catalog/typesetters.scm}, and the pieces "
+"whose instrument or style field matches no entry in "
+"@file{catalog/instruments.scm} or @file{catalog/styles.scm}.  make stops at "
+"the first of these checks that fails, and @samp{make --keep-going check} "
+"runs them all."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:138
+msgid ""
+"A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
+"LilyPond book of score files of its pieces, which the page of the collection "
+"publishes as A4 and US letter PDFs.  The book includes "
+"@file{collections/book.ily}, gives the title of the PDF, which a browser "
+"shows, in the @code{pdftitle} field of a @code{\\header} at the top level, "
+"opens with a @code{\\bookpart} that holds its title page and any front "
+"matter, and names each score file with @code{\\piece} and its path relative "
+"to @file{ftp/}, as @file{collections/sorop2/book.ly} begins:"
+msgstr ""
+
+#. type: example
+#: building.texi:142
+#, no-wrap
+msgid ""
+"\\version \"2.26.0\"\n"
+"\\include \"../book.ily\"\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:146
+#, no-wrap
+msgid ""
+"\\header @{\n"
+"  pdftitle = \"Six divertissements pour la guitare, Opus 2\"\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:156
+#, no-wrap
+msgid ""
+"\\bookpart @{\n"
+"  \\header @{\n"
+"    title = \"Six divertissements pour la guitare\"\n"
+"    subtitle = \"Opus 2\"\n"
+"    composer = \"Fernando Sor\"\n"
+"    tagline = ##f\n"
+"  @}\n"
+"  \\markup \\null\n"
+"@}\n"
+"\n"
+msgstr ""
+
+#. type: example
+#: building.texi:160
+#, no-wrap
+msgid ""
+"\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
+"\\piece \"SorF/O2/sor_op2_2/sor_op2_2.ly\"\n"
+"@dots{}\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:169
+msgid ""
+"A book names score files rather than pieces, so that it can take the score "
+"of a piece without its parts.  Each score file starts on a new page with the "
+"titles of its header, and the page numbers run on through the book.  The "
+"footer of each score file shows the copyright of its header on its first "
+"page and the tagline on its last.  Of the @code{\\paper} settings of a score "
+"file only the staff size is kept, and a score that gives MIDI only is left "
+"out.  The book sets no paper size."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:184
+msgid ""
+"@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
+"into @file{build/books/@var{key}/@var{key}-a4.pdf} and "
+"@file{@var{key}-let.pdf}, with @option{--define-default=paper-size=a4} and "
+"@option{--define-default=paper-size=letter}.  LilyPond takes the score files "
+"from the copies in @file{build/ly/}, after any conversion, and includes "
+"@file{catalog/composers.ily}, as for a piece whose files set no "
+"@code{composer} field.  make engraves a book again when one of its pieces is "
+"engraved again or when the book, @file{collections/book.ily}, or the script "
+"changes, and leaves out a book whose pieces are not all in the build, as "
+"with @code{PIECES_UNDER}.  @samp{make check} lists the books that did not "
+"engrave, with their logs in @file{build/books/}, and in a build of every "
+"piece, the books that name a score file of no piece."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:187
+msgid ""
+"To engrave one book, @code{PIECES_UNDER} names the directories of its "
+"pieces:"
+msgstr ""
+
+#. type: example
+#: building.texi:190
+#, no-wrap
+msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:195
+msgid ""
+"Once make has engraved its pieces, LilyPond also compiles a book by hand in "
+"its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
+"its pieces need no conversion:"
+msgstr ""
+
+#. type: example
+#: building.texi:201
+#, no-wrap
+msgid ""
+"cd collections/sorop1\n"
+"lilypond --include=../../build/ly --include=../../catalog \\\n"
+"  --define-default=include-settings=composers.ily \\\n"
+"  --define-default=paper-size=a4 book.ly\n"
+msgstr ""
+
+#. type: Plain text
+#: building.texi:212
+msgid ""
+"@samp{make site} builds the website from the metadata of the pieces, the "
+"composers, the typesetters, the instruments, the styles, and the collections "
+"in @file{catalog/}, the files of the collections in @file{collections/}, and "
+"the books with @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and "
+"indexes it for search with @uref{https://pagefind.app/, Pagefind}."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:222
+msgid ""
+"The page of a collection shows its description.  The files of "
+"@file{collections/@var{key}} but its book, the files that LilyPond writes "
+"for the book, and hidden files go beside the page, where the relative links "
+"of the description lead.  In place of each other LilyPond file goes an SVG "
+"image of the same name, which LilyPond engraves from it and crops to the "
+"music, for the description to show, as the notes of mozstrq show their "
+"bars.  The PDFs of the book of the collection go there too, and the page "
+"links them between the description and the pieces (@pxref{Books})."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:232
+msgid ""
+"@samp{make serve} serves @file{dist/} with miniserve on "
+"@url{http://localhost:8000}, or on another port with @samp{make serve "
+"SERVE_PORT=@var{port}}, and @samp{make install prefix=@var{dir}} copies it "
+"into @var{dir}.  @code{SITE_URL} is the scheme and host of the site, which "
+"the links of the feed give, and @code{SITE_PATH} the path of the site under "
+"its host, ending with a slash, such as @samp{/MutopiaProject/} for a project "
+"site on GitHub Pages.  The ids of the feed and its entries do not depend on "
+"them, so that they stay when the site moves.  @samp{make help} lists the "
+"targets and the variables."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:244
+msgid ""
+"The search page finds pieces, composers, instruments, styles, collections, "
+"or typesetters, with a link to each of these categories that gives the "
+"number of its results.  It filters the pieces by composer, instrument, "
+"style, and typesetter, and lists the other categories by their number of "
+"pieces.  The address of the page holds the search, as in "
+"@samp{search/?q=bach&type=composer}.  The results follow the words as they "
+"are typed, so the search page has no button, and the address follows the "
+"results.  As the words are typed, the browser suggests the names of the "
+"composers, instruments, styles, and collections that have pages, from a "
+"@code{datalist} in the page.  The form of the home page has a button, which "
+"opens the search page."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:250
+msgid ""
+"Each page but this manual holds speculation rules, with which a browser that "
+"supports them, such as Chrome, fetches a page of the site when the pointer "
+"rests on a link to it, so that the page opens faster.  The rules match only "
+"the addresses that end with a slash, which the pages have and the files of "
+"the pieces do not."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:263
+msgid ""
+"The scripts in @file{site/static/js/} are free software under the GNU "
+"General Public License, version 3 or later, as GNU recommends for JavaScript "
+"in @uref{https://www.gnu.org/software/librejs/free-your-javascript.html, "
+"Setting Your JavaScript Free}, with a copy of the license in "
+"@file{site/static/js/COPYING}.  Each opens and closes with the "
+"@code{@@license} comments that @uref{https://www.gnu.org/software/librejs/, "
+"GNU LibreJS} reads.  The page @file{javascript/}, which the footer of every "
+"page links to, lists them with the two scripts of Pagefind that the search "
+"page loads, which are under the Expat license, as JavaScript Web Labels, so "
+"that LibreJS runs every script of the website."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:270
+msgid ""
+"The website includes this manual as one HTML page at @file{manual/}.  After "
+"@file{doc/Makefile} builds and checks the manual (@pxref{Manual}), "
+"@command{makeinfo} builds the page with the stylesheet, the theme button, "
+"the menu, and the footer of the other pages in its @code{EXTRA_HEAD}, "
+"@code{AFTER_BODY_OPEN}, and @code{PRE_BODY_CLOSE} variables."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:285
+msgid ""
+"On every push to master, CI splits the pieces over 16 jobs by a hash of "
+"their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
+"stamps, the metadata, the logs, the engraved pieces, and the copies that "
+"LilyPond compiled of its share in a cache, so that it engraves only the "
+"pieces that changed, removes the outputs of deleted pieces with @samp{make "
+"prune}, and passes its output on with @samp{make pack}.  One more job runs "
+"@samp{make unpack} on the outputs of all of them, then @samp{make site}, "
+"which engraves the books as well, @samp{make summary}, and @samp{make "
+"--keep-going check}, whose failures do not stop the deployment, and a last "
+"job deploys @file{dist/} to GitHub Pages.  The source of GitHub Pages in the "
+"settings of the repository is GitHub Actions."
+msgstr ""
+
+#. type: chapter
+#: layout.texi:3
+#, no-wrap
+msgid "Layout of the repository"
+msgstr ""
+
+#. type: item
+#: layout.texi:6
+#, no-wrap
+msgid "ftp/"
+msgstr ""
+
+#. type: table
+#: layout.texi:10
+msgid ""
+"The pieces, each in a directory under the key of its composer, such as "
+"@file{ftp/BachJS/BWV776/bach-invention-05}.  Some pieces keep notes in a "
+"readme of their own."
+msgstr ""
+
+#. type: item
+#: layout.texi:11
+#, no-wrap
+msgid "catalog/"
+msgstr ""
+
+#. type: table
+#: layout.texi:15
+msgid ""
+"The composers, whose names the scores print and the website shows, the "
+"typesetters, instruments, and styles, under which the website lists their "
+"pieces, and the collections that the website lists."
+msgstr ""
+
+#. type: item
+#: layout.texi:16
+#, no-wrap
+msgid "collections/"
+msgstr ""
+
+#. type: table
+#: layout.texi:20
+msgid ""
+"A directory for each collection that has a book or files that its "
+"description links to, with the LilyPond source of the book and those files, "
+"and @file{collections/book.ily}, which the books include."
+msgstr ""
+
+#. type: item
+#: layout.texi:21
+#, no-wrap
+msgid "contrib/templates/"
+msgstr ""
+
+#. type: table
+#: layout.texi:30
+msgid ""
+"Templates for a new piece, for a keyboard solo and for an ensemble, from the "
+"time of the old publication scripts.  They declare LilyPond 2.18.2 and set a "
+"@code{footer}, a @code{copyright}, and a @code{tagline}, so a piece made "
+"from one declares the release of LilyPond in the flake instead (@pxref{New "
+"pieces}) and leaves out these fields (@pxref{Header}).  The ensemble "
+"template has a readme, "
+"@uref{https://github.com/MutopiaProject/MutopiaProject/blob/master/contrib/templates/ensemble/readme.md, "
+"@file{contrib/templates/ensemble/readme.md}}."
+msgstr ""
+
+#. type: item
+#: layout.texi:31
+#, no-wrap
+msgid "unfinished/"
+msgstr ""
+
+#. type: table
+#: layout.texi:33
+msgid "Archives of pieces that are not finished."
+msgstr ""
+
+#. type: item
+#: layout.texi:34
+#, no-wrap
+msgid "cc-rdfs/"
+msgstr ""
+
+#. type: table
+#: layout.texi:36
+msgid "RDF descriptions of the Creative Commons licenses of the pieces."
+msgstr ""
+
+#. type: item
+#: layout.texi:37
+#, no-wrap
+msgid "Makefile"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:38
+#, no-wrap
+msgid "ftp/ftp.mk"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:39
+#, no-wrap
+msgid "collections/collections.mk"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:40
+#, no-wrap
+msgid "site/"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:41
+#, no-wrap
+msgid "build-aux/"
+msgstr ""
+
+#. type: table
+#: layout.texi:44
+msgid ""
+"The build (@pxref{Building}).  Its auxiliary scripts are in "
+"@file{build-aux/}, the name that GNU packages give that directory."
+msgstr ""
+
+#. type: item
+#: layout.texi:45
+#, no-wrap
+msgid "flake.nix"
+msgstr ""
+
+#. type: itemx
+#: layout.texi:46
+#, no-wrap
+msgid "flake/"
+msgstr ""
+
+#. type: table
+#: layout.texi:48
+msgid "The Nix flake (@pxref{Development})."
+msgstr ""
+
+#. type: item
+#: layout.texi:49
+#, no-wrap
+msgid "doc/"
+msgstr ""
+
+#. type: table
+#: layout.texi:51
+msgid "This manual (@pxref{Manual})."
+msgstr ""
+
+#. type: item
+#: layout.texi:52
+#, no-wrap
+msgid ".github/workflows/"
+msgstr ""
+
+#. type: table
+#: layout.texi:54
+msgid "The configuration of CI."
+msgstr ""

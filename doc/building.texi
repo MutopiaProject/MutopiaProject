@@ -4,9 +4,9 @@
 
 The @file{Makefile} at the root engraves every piece and builds the
 website into @file{dist/}, which is deployed as static files.  It needs
-LilyPond, zip, Guile, Haunt, Pagefind, and makeinfo on the @env{PATH},
-and miniserve for @samp{make serve}, which the shell of the flake
-provides (@pxref{Shell}):
+LilyPond, zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext
+on the @env{PATH}, and miniserve for @samp{make serve}, which the shell
+of the flake provides (@pxref{Shell}):
 
 @example
 nix develop --command make --jobs="$(nproc)"

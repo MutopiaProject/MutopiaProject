@@ -13,8 +13,11 @@
         pkgs.haunt
         # Search index of the website
         pkgs.pagefind
-        # makeinfo, which builds the manual on the website
+        # makeinfo, which builds the manual on the website, and po4a with
+        # gettext, which writes its translations
         pkgs.texinfo
+        pkgs.po4a
+        pkgs.gettext
       ];
 
       # Engraved archive and website, built by the Makefile at the root
@@ -42,7 +45,9 @@
                 ../build-aux
                 ../catalog
                 ../collections
-                ../doc
+                # Manual without what its build writes into doc/build/,
+                # which a source outside a git checkout has
+                (lib.fileset.difference ../doc (lib.fileset.maybeMissing ../doc/build))
                 ../site
                 ../ftp/ftp.mk
               ]
