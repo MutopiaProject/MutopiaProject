@@ -70,9 +70,58 @@ body > header nav {
   display: inline-block;
 }
 
+/* Each link of the menu and each category of the search on one line,
+   since Chinese text can otherwise break between any two characters
+   inside a link */
+body > header nav a,
+#search-categories a {
+  white-space: nowrap;
+}
+
 /* Theme button at the right of the line of the name of the site */
 #theme {
   float: right;
+}
+
+/* Menu of the languages of a page beside the theme button, whose list
+   opens below it in the header, which grows to hold it, rather than over
+   the menu of the site */
+.languages {
+  float: right;
+  margin-right: 1em;
+}
+
+body > header {
+  display: flow-root;
+}
+
+/* List of the languages kept in the layout while the menu is closed, so
+   that the menu has the same width open and closed and stays in place
+   when it opens */
+.languages:not([open])::details-content {
+  content-visibility: visible;
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.languages summary {
+  cursor: pointer;
+}
+
+.languages ul {
+  margin: 0;
+  padding: 0.25em 0;
+  list-style: none;
+  border: 1px solid #8888;
+}
+
+body > header .languages a {
+  display: block;
+  margin: 0;
+  padding: 0.25em 1em;
+  white-space: nowrap;
 }
 
 .meta {

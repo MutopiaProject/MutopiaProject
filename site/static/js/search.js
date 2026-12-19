@@ -8,11 +8,13 @@
 // results in place of the current entry of the history.  A filter adds an
 // entry, and a filter, Enter, or the Back button keeps the entry that it
 // shows, so that the words typed next go into a new entry and Back returns
-// to the kept one.  The links under the box switch between the categories
-// of pages, each with the number of its results, and the filters narrow
-// down the pieces.  A search for pieces needs no words when a filter is
-// chosen.  The pieces come in the order of Pagefind, the best match first,
-// and the other categories by their number of pieces, the most first.
+// to the kept one.  The links of the language menu lead to the same
+// search in each language, without the filters, whose values are names in
+// the language of the page.  The links under the box switch between the
+// categories of pages, each with the number of its results, and the filters
+// narrow down the pieces.  A search for pieces needs no words when a filter
+// is chosen.  The pieces come in the order of Pagefind, the best match
+// first, and the other categories by their number of pieces, the most first.
 
 const perPage = 20;
 
@@ -43,6 +45,7 @@ window.addEventListener("DOMContentLoaded", async () => {
   const box = document.getElementById("search-filters");
   const list = document.getElementById("search-results");
   const pager = document.getElementById("search-pages");
+  const languages = [...document.querySelectorAll(".languages a")];
   const links = [...document.querySelectorAll("#search-categories a")];
   const labels = Object.fromEntries(
     links.map((link) => [link.dataset.category, link.textContent]),
@@ -58,8 +61,22 @@ window.addEventListener("DOMContentLoaded", async () => {
   const words = () =>
     (new URLSearchParams(window.location.search).get("q") || "").trim();
 
+  // Links of the language menu to the search in the address, without its
+  // filters
+  const keepSearch = () => {
+    const same = new URLSearchParams(
+      [...new URLSearchParams(window.location.search)].filter(
+        ([name]) => name === "q" || name === "type",
+      ),
+    );
+    for (const link of languages) {
+      link.search = same.toString();
+    }
+  };
+
   form.elements.q.value = words();
   form.elements.type.value = category;
+  keepSearch();
   if (!form.elements.q.value) {
     form.elements.q.focus();
   }
@@ -85,6 +102,7 @@ window.addEventListener("DOMContentLoaded", async () => {
   const show = async () => {
     const run = ++latest;
     const params = new URLSearchParams(window.location.search);
+    keepSearch();
     const query = words();
     const chosen = Object.fromEntries(
       selects.map((select) => [
