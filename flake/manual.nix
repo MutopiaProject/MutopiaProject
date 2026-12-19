@@ -6,19 +6,39 @@
       # TeX for texi2pdf, which runs pdfTeX on texinfo.tex
       tex = pkgs.texliveBasic.withPackages (ps: [ ps.texinfo ]);
 
-      # Manual in doc/, which its Makefile builds as Info, HTML, and PDF
+      # po4a, which writes the translations of the manual and runs msgfmt
+      # and msgmerge of gettext
+      translation = [
+        pkgs.po4a
+        pkgs.gettext
+      ];
+
+      # Manual in doc/, which its Makefile builds as Info, HTML, and PDF,
+      # and as HTML in each translation in doc/po/
       manual = pkgs.stdenvNoCC.mkDerivation {
         name = "mutopia-manual";
 
         src = lib.fileset.toSource {
           root = ../doc;
-          fileset = lib.fileset.fileFilter (file: file.hasExt "texi" || file.name == "Makefile") ../doc;
+          fileset = lib.fileset.fileFilter (
+            file:
+            lib.any file.hasExt [
+              "texi"
+              "po"
+              "pot"
+            ]
+            || lib.elem file.name [
+              "Makefile"
+              "po4a.cfg"
+            ]
+          ) ../doc;
         };
 
         nativeBuildInputs = [
           pkgs.texinfo
           tex
-        ];
+        ]
+        ++ translation;
 
         __structuredAttrs = true;
         strictDeps = true;
@@ -34,6 +54,9 @@
           install -D --mode=644 build/mutopia.info "$out/share/info/mutopia.info"
           install -D --mode=644 --target-directory="$out/share/doc/mutopia" \
             build/mutopia.html build/mutopia.pdf
+          for html in build/*/mutopia.html; do
+            install -D --mode=644 "$html" "$out/share/doc/mutopia/''${html#build/}"
+          done
           runHook postInstall
         '';
       };
@@ -42,10 +65,11 @@
       packages.manual = manual;
       checks.manual = manual;
 
-      # makeinfo, the info reader that texinfo leaves out, and TeX
+      # makeinfo, the info reader that texinfo leaves out, TeX, and po4a
       shell.packages = [
         pkgs.texinfoInteractive
         tex
-      ];
+      ]
+      ++ translation;
     };
 }

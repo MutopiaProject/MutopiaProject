@@ -160,6 +160,28 @@ fails on any warning of @command{makeinfo}, and @samp{make
 output.  @samp{make --directory=doc pdf} builds @file{mutopia.pdf} there
 with @command{texi2pdf} and TeX, and @samp{make --directory=doc clean}
 removes @file{doc/build/}.  The shell provides @command{makeinfo},
-@command{info}, and TeX.  @samp{nix build .#manual} builds all three
-with the same programs, runs the check, and installs them into
+@command{info}, TeX, and po4a.  @samp{nix build .#manual} builds all
+three with the same programs, runs the check, and installs them into
 @file{result/}.
+
+The translations of this manual are in @file{doc/po/}, one PO file for
+each language, such as @file{zh_CN.po} for Simplified Chinese, which
+translates the text in @file{doc/po/mutopia.pot}.  The build writes the
+Texinfo files of each translation into @file{doc/build/@var{lang}/} with
+@uref{https://po4a.org/, po4a} and builds its HTML manual there.  Text
+without a translation stays in English, and so does the license.  After
+a change of the English text, @samp{make --directory=doc update-po}
+updates the template and the PO files, where the new and changed text
+shows in English until a translator updates it.  @samp{msginit
+--input=doc/po/mutopia.pot --locale=@var{lang}
+--output-file=doc/po/@var{lang}.po} starts a new language.
+
+A translation keeps code and other literal text in English and
+translates a node name the same way wherever it appears, since the menus
+and cross-references must name the node as its @code{@@node} line does.
+@command{makeinfo} writes its own words, such as ``see'' for
+@code{@@pxref}, in English, since the build sets no document language:
+GNU Texinfo has no Chinese translation of them, and it needs a locale
+other than C for any translation, which the Nix sandbox lacks.  A
+Chinese cross-reference is therefore @code{@@ref} after a Chinese word
+for ``see''.

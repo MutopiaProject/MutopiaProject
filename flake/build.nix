@@ -13,8 +13,11 @@
         pkgs.haunt
         # Search index of the website
         pkgs.pagefind
-        # makeinfo, which builds the manual on the website
+        # makeinfo, which builds the manual on the website, and po4a with
+        # gettext, which writes its translations
         pkgs.texinfo
+        pkgs.po4a
+        pkgs.gettext
       ];
 
       # Engraved archive and website, built by the Makefile at the root
