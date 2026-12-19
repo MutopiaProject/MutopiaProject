@@ -83,16 +83,16 @@
             ];
             priority = 2;
           };
-          # Texinfo has no formatter, so gawk fills the paragraphs and fixes
-          # the whitespace with format-texinfo.awk.  The license in
-          # doc/fdl.texi stays as the FSF publishes it.
+          # Texinfo has no formatter, so Emacs in batch mode fills the
+          # paragraphs as Texinfo mode does and fixes the whitespace with
+          # format-texinfo.el.  The license in doc/fdl.texi stays as the
+          # FSF publishes it.
           texinfo = {
-            command = lib.getExe pkgs.gawk;
+            command = lib.getExe pkgs.emacs-nox;
             options = [
-              "--characters-as-bytes"
-              "--include=inplace"
-              "--file=${./format-texinfo.awk}"
-              "--"
+              "--batch"
+              "--quick"
+              "--load=${./format-texinfo.el}"
             ];
             includes = [ "*.texi" ];
             excludes = [ "doc/fdl.texi" ];
