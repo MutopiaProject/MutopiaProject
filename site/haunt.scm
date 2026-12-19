@@ -443,9 +443,11 @@
 
 ;; Builder of an index of the groups and of one page per group.  The search
 ;; finds a group by its heading and INTRO, in the category DIR, and shows
-;; and sorts the groups by the number of their pieces.
+;; and sorts the groups by the number of their pieces.  DESCRIBE gives the
+;; description of a group as a list of nodes, which its page shows between
+;; its heading and its pieces, or #f.
 (define* (index-pages dir heading groups label group-url
-                      #:key (intro (const '())))
+                      #:key (intro (const '())) (describe (const #f)))
   (lambda (site posts)
     (cons (page (string-append dir "/index.html") heading
                 `((h1 ,heading)
@@ -461,13 +463,17 @@
                                                  (string-length site-path))
                                       "index.html")
                        (label (car group))
-                       (let ((count (format #f "pieces:~d" (length (cdr group)))))
+                       (let ((count (format #f "pieces:~d" (length (cdr group))))
+                             (description (describe (car group))))
                          `((header (@ (data-pagefind-body "")
                                       ,(search-category dir)
                                       (data-pagefind-meta ,count)
                                       (data-pagefind-sort ,count))
                                    (h1 ,(label (car group)))
                                    ,@(intro (car group)))
+                           ,@(if description
+                                 `(,@description (h2 "Pieces"))
+                                 '())
                            (ul ,@(map piece-link (cdr group)))))))
                groups))))
 
@@ -475,6 +481,33 @@
   (or (any (lambda (c) (and (equal? (ref c 'key) key) (ref c 'title)))
            collections)
       key))
+
+;; Description of the collection KEY and the downloads of its book as a
+;; list of nodes, or #f when it has neither.  The relative links of the
+;; description lead to the files that make copies beside the page, as do
+;; the PDFs of the book.
+(define (collection-description key)
+  (let* ((collection (find (lambda (c) (equal? (ref c 'key) key)) collections))
+         (book (and collection (ref collection 'book)))
+         (nodes (append
+                 (or (and collection (ref collection 'description)) '())
+                 (if book
+                     `((section
+                        (@ (data-pagefind-ignore ""))
+                        (h2 "Book")
+                        (ul ,@(filter-map
+                               (lambda (kind)
+                                 (let ((file (ref (ref book 'files) (car kind))))
+                                   (and file
+                                        `(li (a (@ (href ,(url "collection" key file)))
+                                                ,(cdr kind))
+                                             (span (@ (class "meta"))
+                                                   " " ,file ", "
+                                                   ,(size-text (ref (ref book 'sizes)
+                                                                    (car kind))))))))
+                               download-labels))))
+                     '()))))
+    (and (pair? nodes) nodes)))
 
 (define (newest n)
   (let ((dated (filter (cut ref <> 'id) pieces)))
@@ -632,7 +665,8 @@
                          (group-by (lambda (p) (ref p 'styles '())))
                          style-name style-url)
             (index-pages "collection" "Collections" collection-groups
-                         collection-title collection-url)
+                         collection-title collection-url
+                         #:describe collection-description)
             (index-pages "typesetter" "Typesetters"
                          (group-by (lambda (p) (ref p 'typesetters '())))
                          typesetter-name typesetter-url
