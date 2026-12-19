@@ -144,7 +144,6 @@ lower = \relative c' {
   #'merge-differently-headed = ##t
   \set fingeringOrientations = #'(left)
   \partial 16*5 r16 r4 |
-  \once \override DynamicText #'extra-offset = #'(-2.5 . 2.0)
   d2_\f a |
   d8[ fs a d] d,4 fs |
   g s2 <g a,>4 |
@@ -169,7 +168,6 @@ lower = \relative c' {
   <a a,> a,8.
 
   r16 r4 |
-  \once \override DynamicText #'extra-offset = #'(-2.5 . 2.0)
   d2_\f a |
   d8[ fs a d] d,4 fs |
   g s2 <g a,>4 |
