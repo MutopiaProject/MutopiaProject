@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 sfcrescsf = #(make-dynamic-script #{
@@ -10,7 +10,6 @@ cres = \markup { \large { \italic "cresc." } }
 
 forceShiftOn = \override NoteColumn.force-hshift = #1.2
 forceShiftOff = \override NoteColumn.force-hshift = #0
-adjustSf = \once \override DynamicText.X-offset = #-1.8
 adjustSfTwo = \once \override DynamicText.X-offset = #0.7
 adjustSlur = \shape #'((0 . 0) (0 . 0) (0 . 0.5) (0 . 0.5)) Slur
 
@@ -37,7 +36,7 @@ upperAllegroBrio = \relative c' {
   | << { g8 af g df' } \\ { \forceShiftOn g,4 \sf g \sf } >>
   | << { g8 af g f' } \\ { \forceShiftOn g,4 g } >>
   | << { g8 af g df' } \\ { \forceShiftOn g,4 g } >>
-  | \adjustSf g4 \sfcrescsf g
+  | g4 \sfcrescsf g
 
   \barNumberCheck #16
   | g4 \sf g \sf

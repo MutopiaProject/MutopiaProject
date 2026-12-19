@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 simile = \markup { \large \italic "simile" }

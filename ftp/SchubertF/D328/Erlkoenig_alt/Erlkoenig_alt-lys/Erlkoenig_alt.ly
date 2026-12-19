@@ -9,7 +9,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\version "2.11.65"
+\version "2.26.0"
 \include "italiano.ly"
 
 #(set-global-staff-size 18.1875)
@@ -19,8 +19,7 @@
   %paper-height = 279\mm
   %paper-width = 210\mm
   line-width = 180\mm
-  between-system-padding = #0.1
-  between-system-spacing = #0.1
+  obsolete-between-system-padding = #0.1  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
   ragged-last-bottom = ##f
   ragged-bottom = ##f
   % system-count = #30
@@ -44,7 +43,7 @@
   maintainer = "Franz Volhard, Ph. Raynaud"
   moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
   footer = "Mutopia-2009/01/11-1621"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -69,54 +68,49 @@ LLslurDown = {}
 
 
 % DEPLACER UNE DYNAMIQUE VERS LA GAUCHE, LA DROITE, LE HAUT, LE BAS
-dynamG =        \once \override DynamicText #'extra-offset = #'(-1 . 0)
-dynamD =        \once \override DynamicText #'extra-offset = #'(1.5 . 0)
-dynamDB =       \once \override DynamicText #'extra-offset = #'(1 . -1)
-pinceD =        \once \override Hairpin #'extra-offset = #'(1 . 0)
-pinceDD =       \once \override Hairpin #'extra-offset = #'(2 . 0)
-pinceDDDD =     \once \override Hairpin #'extra-offset = #'(4 . 0)
-pinceH =        \once \override Hairpin #'extra-offset = #'(0 . 1.5)
-pinceMontante = \once \override Hairpin #'rotation = #'(15 -1 0)
-
-% DEPLACER UN CRESC/DECRESC
-cresD =    { \set crescendoText = \markup { \italic " cresc." } \set crescendoSpanner = #'dashed-line }
-cresDDDD = { \set crescendoText = \markup { \italic "    cresc." } \set crescendoSpanner = #'dashed-line }
+dynamG =        \once \override DynamicText.extra-offset = #'(-1 . 0)
+dynamD =        \once \override DynamicText.extra-offset = #'(1.5 . 0)
+dynamDB =       \once \override DynamicText.extra-offset = #'(1 . -1)
+pinceD =        \once \override Hairpin.extra-offset = #'(1 . 0)
+pinceDD =       \once \override Hairpin.extra-offset = #'(2 . 0)
+pinceDDDD =     \once \override Hairpin.extra-offset = #'(4 . 0)
+pinceH =        \once \override Hairpin.extra-offset = #'(0 . 1.5)
+pinceMontante = \once \override Hairpin.rotation = #'(15 -1 0)
 
 % DYNAMIQUE ENTRE PARENTHESES
 ppAdLib = \markup { \fontsize #-2 \line { \bold \italic ( \dynamic pp ) } }
 
 % CACHER LE NOMBRE OU LE CROCHET D'UN NOLET
-nombreNoletH  = \once \override TupletNumber #'extra-offset = #'(0 . 1.5)
-noletSansNombre  = \override TupletNumber #'transparent = ##t
-noletSansCrochet = \override TupletBracket #'transparent = ##t
+noletSansNombre  = \override TupletNumber.transparent = ##t
+noletSansCrochet = \override TupletBracket.transparent = ##t
 
 % NOLET SUR DEUX PORTEES
 noletTraversantO = {
   % \LLstemUp
-  \once \override Stem #'length = #17
-  \once \override Stem #'cross-staff = ##t
-  \once \override Stem #'flag-style = #'no-flag
+  \once \override Stem.length = #17
+  \once \override Stem.cross-staff = ##t
+  \once \override Flag.style = #'no-flag
 }
 noletTraversant = {
   % \LLstemUp
-  \override Stem #'length = #17
-  \override Stem #'cross-staff = ##t
-  \override Stem #'flag-style = #'no-flag
+  \override Stem.length = #17
+  \override Stem.cross-staff = ##t
+  \override Flag.style = #'no-flag
 }
 noletTraversantL = {
   % \LLstemUp
-  \override Stem #'length = #22
-  \override Stem #'cross-staff = ##t
-  \override Stem #'flag-style = #'no-flag
+  \override Stem.length = #22
+  \override Stem.cross-staff = ##t
+  \override Flag.style = #'no-flag
 }
 noletNormal = {
-  \revert   Stem #'length
-  \override Stem #'cross-staff = ##f
+  \revert   Stem.length
+  \override Stem.cross-staff = ##f
 }
 
 % SUPPRESSION DU PointAndClick
 PDFSimple =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-music 'SequentialMusic 'void #t))
 \PDFSimple
 
@@ -126,18 +120,18 @@ PDFSimple =
 % Le volume de la mélodie a été étendu en totalité (de 0 à 1)
 
 % VARIATIONS DU TEMPO
-tempoAccA =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=154 }
-tempoAccB =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=156 }
-tempoAccC =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=158 }
-tempoAccD =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=160 }
-tempoAccE =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=161 }
-tempoAccF =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=162 }
-tempoAccG =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=163 }
-tempoAccH =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=164 }
-tempoAccI =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=165 }
-tempoAccJ =    { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=166 }
-tempoRecit =   { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=45 }
-tempoAndante = { \once \override Score.MetronomeMark #'transparent = ##t \tempo 4=70 }
+tempoAccA =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=154 }
+tempoAccB =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=156 }
+tempoAccC =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=158 }
+tempoAccD =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=160 }
+tempoAccE =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=161 }
+tempoAccF =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=162 }
+tempoAccG =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=163 }
+tempoAccH =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=164 }
+tempoAccI =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=165 }
+tempoAccJ =    { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=166 }
+tempoRecit =   { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=45 }
+tempoAndante = { \once \override Score.MetronomeMark.transparent = ##t \tempo 4=70 }
 
 % INSTRUMENTS POUR LA MELODIE
 NARRATEUR =    \set Staff.midiInstrument = "trombone"
@@ -216,7 +210,7 @@ pianoHautNotePart = {
   \set autoBeaming = ##f
   s1*0^\markup {
     { \bold \large { \hspace #-3.0 \italic "Schnell. " } }
-    { (\smaller \general-align #Y #DOWN \note #"4" #1 = 152) }
+    { (\smaller \general-align #Y #DOWN \note {4} #1 = 152) }
   }
   \pianoHautNote
 }
@@ -266,7 +260,7 @@ pianoBasNoteMidi = {
 \score {
   \transpose sol mi {
     <<
-      \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \pageBreak \skip 1*3>>
+      \new Voice = "mel" \with { \consists Ambitus_engraver }  << \meloNotePart \skip 1*3>>
       \new Lyrics \lyricsto "mel" \poeme
       \new PianoStaff <<
         \new Staff = "up" << \pianoHautNotePart >>
@@ -286,32 +280,13 @@ pianoBasNoteMidi = {
     >>
   }
   \layout {
-    % 	\context { \RemoveEmptyStaffContext }
+    % 	\context { \Staff \RemoveEmptyStaves }
     \context {
       \Score
-      \override VerticalAxisGroup #'remove-first = ##t
-      \override SpacingSpanner #'spacing-increment = #1.0
+      \override VerticalAxisGroup.remove-first = ##t
+      \override SpacingSpanner.spacing-increment = #1.0
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \cresc works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-
-      \override TextScript #'font-size = #2
-      \override TextScript #'font-shape = #'italic
-
-      \consists "Skip_event_swallow_translator"
-
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -333,10 +308,7 @@ pianoBasNoteMidi = {
     >>
   >>
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 152 4)
-    }
+    \tempo 4 = 152
     \context {
       \PianoStaff
       \accepts Dynamics

@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 \header {
@@ -18,7 +18,7 @@
   maintainerWeb      = "http://www.musicwithknute.com/"
 
   footer = "Mutopia-2016/12/31-475"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url "http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
   tagline = ##f
 }
 
@@ -53,18 +53,13 @@ aTempo = \markup { \italic "a tempo" }
 staffUp = \change Staff = "up"
 staffDown = \change Staff = "down"
 
-beamSubdivideEight = \set baseMoment = #(ly:make-moment 1/8)
-beamSubdivideQuarter = \set baseMoment = #(ly:make-moment 1/4)
-
 tupletNumberOn = \override TupletNumber.stencil = #ly:tuplet-number::print
 tupletNumberOff = \override TupletNumber.stencil = ##f
 
 highVoice = \relative c' {
   \tempo "Andante. Grave-energico."
   \partial 64 bf64 ( \f
-  \beamSubdivideEight
   | f'8 ) r16. e64 f e4 \sf ~ e8 r \tuplet 3/2 { a,16-- [ bf-- c-- } df16.-- bf32 ] (
-  \beamSubdivideQuarter
   | f'8 ) r16. \tuplet 3/2 { e64 ( f e ) } df4 \sf ~ df8 r a16-- [ bf-- c-- df-- ]
   | ef8.-- [ \< f16 ( gf8-. ) a-. ] \! bf4 ( af8 \> gf
   | \tuplet 3/2 { a8 gf f } f8.. ) \! a32 ( f8 ) r a,16-- [ bf-- c-- df-- ]
@@ -116,7 +111,6 @@ highVoice = \relative c' {
   \acciaccatura { df8 } \tuplet 3/2 { df16-> _\dimin [ df df } \appoggiatura { df32 eff } df8 ]
   \acciaccatura { df8 } \tuplet 3/2 { df16-> [ df df } \appoggiatura { df32 eff } df8 ]
   \tupletNumberOn
-  \beamSubdivideEight
   | c8-- ( \mf \< ef32 ff af bff ) af8-- ( \! ff32 ef df c )
   df16.-- \sf \> df32 \tuplet 3/2 { df16 df df \! }
   df16.-- df32 \tuplet 3/2 { df16 df df }
@@ -210,9 +204,7 @@ lowerMiddle = \relative c'' {
 lowVoice = \relative c {
   \oneVoice
   \partial 64 bf64 (
-  \beamSubdivideEight
   | f'8 ) r16. e64 f e4 ~ e8 r \tuplet 3/2 { a,16-- [ bf-- c-- } df16.-- bf32 ] (
-  \beamSubdivideQuarter
   | f'8 ) r16. \tuplet 3/2 { e64 ( f e ) } df4 ~ df8 r a16-- [ bf-- c-- df-- ]
   | ef8.-- [ f16 ( gf8-. ) a-. ] bf4 ( af8 gf
   | \tuplet 3/2 { a8 gf f } f8.. ) a32 ( f8 ) r a,16-- [ bf-- c-- df-- ]
@@ -270,7 +262,6 @@ global = {
       \new Staff = "up" {
         \global
         \override TupletBracket.stencil = ##f
-        \set subdivideBeams = ##t
         \highVoice
       }
       \new Staff = "down" {
@@ -284,7 +275,6 @@ global = {
           \new Voice {
             \voiceFour
             \override TupletBracket.stencil = ##f
-            \set subdivideBeams = ##t
             \lowVoice
           }
         >>

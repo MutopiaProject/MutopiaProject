@@ -13,7 +13,6 @@ pianoRightPartII = \relative c' {
   \override Staff.Rest #'staff-position = #0
 
   % 1st Voice
-  \pageBreak
 
   \voiceOne
   <<

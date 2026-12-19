@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 
 \header {
   snippet-title = "shape-tie-column"
@@ -14,9 +14,9 @@
 
 %%%%%%%% function for offsetting control-points of a TieColumn %%%%%%%%%%%%%%%%%
 shapeTieColumn =
-#(define-music-function (parser location all-offsets) (list?)
+#(define-music-function (all-offsets) (list?)
    #{
-     \once \override TieColumn #'after-line-breaking =
+     \once \override TieColumn.after-line-breaking =
      #(lambda (grob)
         (let ((ties (ly:grob-array->list (ly:grob-object grob 'ties))))
           (for-each

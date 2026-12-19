@@ -91,7 +91,6 @@ dyn =
   ragged-last = ##f
   ragged-bottom = ##f
   ragged-last-bottom = ##f
-  page-count = #6
 }
 
 \header {
@@ -466,7 +465,6 @@ LHone = \relative c, {
 
   % page 4
   \once \offset X-offset -5 TextScript
-  \once \override TextScript.extra-offset = #'(0 . -1.25)
   g4---\markup \italic "m.d." \merge fis8-- \md g-- a4.-- a16( c |
   <d, b' d>2--) r8 d'-- es-- f-- |
   g4 \mg \merge g, ~ g8 \merge a-- \merge b-- \merge c-- \md |
@@ -605,7 +603,6 @@ LHtwo = \relative c {
     \shape #'((0 . 1) (0 . 2) (-2 . 0) (0 . 0)) Slur
     cis,,,( a' g' a g' a) |
     d,,,( a' d g a d)
-    \shape #'((0 . 0) (0 . 0) (-5 . -2) (0 . 0)) Slur
     fis,( a d fis e fis
     e d e d a d) a( g e) b'( g e) |
 
@@ -716,7 +713,6 @@ dynamics = {
   s1 |
   \once \offset X-offset #0.3 DynamicText
   s8\f
-  \dyn #'(8 . 6.8)
   s\dim s2. | s1 |
   s4. s8\p \< s4 s8\! s\> | s8 s\! s4 s\dim s |
   \time 2/4
@@ -745,7 +741,7 @@ dynamics = {
 
   % page 3 | m. 35 - 44
   \tempo "Un poco meno mosso."
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 56 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 56 4)
   \dyn -3 s1\pp | s |
   s1 | s |
   s8 \dyn -1 s\cresc s2. |
@@ -758,11 +754,10 @@ dynamics = {
   \dyn -2 s2\mf s8 s\> s s\! |
   \dyn -2 s4\p  s\< s\! s |
   s16 s8\> s32 s\! s4 s2-\markup "dim. e rit." |
-  \once \offset X-offset -4 DynamicText
   \dyn #'(4.5 . -5)
   s1\ppp | s2 s |
   \tempo \markup \italic "poco a poco accelerando e cresc. al Tempo I"
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4)
   \set Score.tempoHideNote = ##t
   s \tempo 4 = 64 s2
   \tempo 4 = 68 s \tempo 4 = 72  s
@@ -774,7 +769,7 @@ dynamics = {
   \tempo 4 = 100 s \tempo 4 = 104 s
   \unset Score.tempoHideNote
   \tempo "Tempo I."
-  \set Score.tempoWholesPerMinute = #(ly:make-moment 108 4 0 0)
+  \set Score.tempoWholesPerMinute = #(ly:make-moment 108 4)
   s1\f | s2 s\cresc |\break
   s1*2 | \dyn -1.5 s1\ff |
   s1 | s\f | s | \break | s1*3 |\break

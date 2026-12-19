@@ -11,68 +11,68 @@ pianoBasNoteA = \relative do {
   \clef "bass_8"
   R1
   \LLstemUp
-  \times 2/3 { sol8([ la sib] } \nombreNoletH \times 2/3 { do[ re mib]) } re4-| sib-|
-  sol-| r r2
+  \tuplet 3/2 { sol8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
+  sol-! r r2
   %4
-  \times 2/3 { sol8([ la sib] } \nombreNoletH \times 2/3 { do[ re mib]) } re4-| sib-|
-  sol-| r r2
+  \tuplet 3/2 { sol8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
+  sol-! r r2
   <do,do'>2. <dod dod'>4
   <re re'>1
   sol4 r r2
   %9
   \noletSansNombre
-  \times 2/3 { sol8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \tuplet 3/2 { sol8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   sol r r2
-  \times 2/3 { sol8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \tuplet 3/2 { sol8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   sol r r2
   \set doubleSlurs = ##t <do,do'>1(
   %14
   <dod dod'>) \set doubleSlurs = ##f
-  \times 2/3 { re8([ fad sol] } \times 2/3 { la[ si dod]) } re2 ~
+  \tuplet 3/2 { re8([ fad sol] } \tuplet 3/2 { la[ si dod]) } re2 ~
   re1
-  \times 2/3 { re,8([ fad sol] } \times 2/3 { la[ si dod]) } re2 ~
+  \tuplet 3/2 { re,8([ fad sol] } \tuplet 3/2 { la[ si dod]) } re2 ~
   re1
   %19
-  \times 2/3 { re,8([ fad sol] } \times 2/3 { la[ si dod]) } re2 ~
+  \tuplet 3/2 { re,8([ fad sol] } \tuplet 3/2 { la[ si dod]) } re2 ~
   re1
   <sol,, sol'>1(
   do2.) mib4
   fa r fa, r
   %24
-  \stemNeutral \times 2/3 { sib'8 ([do re] } \LLtupletUp \times 2/3 { mib[ fa solb]) } fa4-| sib,-|
+  \stemNeutral \tuplet 3/2 { sib'8 ([do re] } \LLtupletUp \tuplet 3/2 { mib[ fa solb]) } fa4-! sib,-!
   sib,1
   % \LLtupletDown
-  \times 2/3 { sib'8 ([do re] } \LLtupletUp \times 2/3 { mib[ fa solb]) } fa4-| sib,-|
+  \tuplet 3/2 { sib'8 ([do re] } \LLtupletUp \tuplet 3/2 { mib[ fa solb]) } fa4-! sib,-!
   sib,1
   %28
   % \LLtupletDown
-  \times 2/3 { sib'8 ([do re] } \LLtupletUp \times 2/3 { mib[ fa solb]) } fa4-| sib,-|
+  \tuplet 3/2 { sib'8 ([do re] } \LLtupletUp \tuplet 3/2 { mib[ fa solb]) } fa4-! sib,-!
   \clef "bass_8"
   fad1(
-  sol4-|) r mib-| r
-  do-| r re-| r
+  sol4-!) r mib-! r
+  do-! r re-! r
   sol, r r2
   %33
   % \LLstemUp
-  \times 2/3 { sol'8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \tuplet 3/2 { sol'8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   sol r r2
-  \times 2/3 { sol8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \tuplet 3/2 { sol8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   sol r r2
   R1
   %38
   R1
   r2 sol->
-  \times 2/3 { do,8([ mib fa] } \times 2/3 { sol[ la si]) } do2
-  \times 2/3 { do,8([ mib fa] } \times 2/3 { sol[ la si]) } do2 ~
+  \tuplet 3/2 { do,8([ mib fa] } \tuplet 3/2 { sol[ la si]) } do2
+  \tuplet 3/2 { do,8([ mib fa] } \tuplet 3/2 { sol[ la si]) } do2 ~
   %42
   do1
-  \times 2/3 { do,8([ mib fa] } \times 2/3 { sol[ la si]) } do2 ~
+  \tuplet 3/2 { do,8([ mib fa] } \tuplet 3/2 { sol[ la si]) } do2 ~
   do1
-  \times 2/3 { do,8([ mib fa] } \times 2/3 { sol[ la si]) } do2
+  \tuplet 3/2 { do,8([ mib fa] } \tuplet 3/2 { sol[ la si]) } do2
   %46
-  \times 2/3 { fa,8([ la sib!] } \times 2/3 { do[ re mi]) } \LLstemDown fa2 ~
+  \tuplet 3/2 { fa,8([ la sib!] } \tuplet 3/2 { do[ re mi]) } \LLstemDown fa2 ~
   fa1
-  \LLstemUp \times 2/3 { fa,8([ la sib] } \times 2/3 { do[ re mi]) } \LLstemDown fa2 ~
+  \LLstemUp \tuplet 3/2 { fa,8([ la sib] } \tuplet 3/2 { do[ re mi]) } \LLstemDown fa2 ~
   fa1
 }
 
@@ -87,7 +87,7 @@ pianoBasNoteB = {
     % \set autoBeaming = ##f
     %%50 %%%%%%%%%%%%%%%%%%%%%
     % \noletTraversantL
-    %% \times 2/3 { <fa la>8 fa fa } \times 2/3 { fa8 fa fa } \times 2/3 { fa8 fa fa } \times 2/3 { fa8 fa fa }
+    %% \tuplet 3/2 { <fa la>8 fa fa } \tuplet 3/2 { fa8 fa fa } \tuplet 3/2 { fa8 fa fa } \tuplet 3/2 { fa8 fa fa }
     % s1
     %%51
     % s1
@@ -102,55 +102,55 @@ pianoBasNoteB = {
     % \noletTraversantL
     % s1
     %%56
-    %% \times 2/3 { sol8 sol sol } \times 2/3 { sol8 sol sol }  \noletNormal \times 2/3 { sol8 sol \noletTraversantL sol } \times 2/3 { sol8 sol sol }
+    %% \tuplet 3/2 { sol8 sol sol } \tuplet 3/2 { sol8 sol sol }  \noletNormal \tuplet 3/2 { sol8 sol \noletTraversantL sol } \tuplet 3/2 { sol8 sol sol }
     % s1
     %%57
-    %% \times 2/3 { <fa sib>8 <fa sib> <fa sib> } \times 2/3 { <fa sib>8 <fa sib> <fa sib> } \times 2/3 { <fa la>8 <fa sib> <fa sib> } \times 2/3 { <fa la>8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { <fa sib>8 <fa sib> <fa sib> } \tuplet 3/2 { <fa sib>8 <fa sib> <fa sib> } \tuplet 3/2 { <fa la>8 <fa sib> <fa sib> } \tuplet 3/2 { <fa la>8 <fa sib> <fa sib> }
     % s1
     %%58
-    %% \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
     % s1
     %%59
-    %% \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> }
+    %% \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> }
     % s1
     %%60
     % \noletTraversant
     % s1
-    %% \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
     %%61
     % s1
-    %% \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> }
+    %% \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> }
     %%62
     % s1
-    %% \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
     %%63
     % s1
-    %% \times 2/3 { s8 la la } \times 2/3 { s8 la la } \times 2/3 { s8 la la } \times 2/3 { s8 la la }
+    %% \tuplet 3/2 { s8 la la } \tuplet 3/2 { s8 la la } \tuplet 3/2 { s8 la la } \tuplet 3/2 { s8 la la }
     %%64
     % s1
-    %% \times 2/3 { s8 <sol sib> <sol sib> } \times 2/3 { s8 <sol sib> <sol sib> } \times 2/3 { s8 <sol sib> <sol sib> } \times 2/3 { s8 <sol sib> <sol sib> }
+    %% \tuplet 3/2 { s8 <sol sib> <sol sib> } \tuplet 3/2 { s8 <sol sib> <sol sib> } \tuplet 3/2 { s8 <sol sib> <sol sib> } \tuplet 3/2 { s8 <sol sib> <sol sib> }
     %%65
     % s1
-    %% \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> }
+    %% \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> }
     %%66
     % s1
-    %% \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> }
+    %% \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> }
     %%67
     % s1
-    %% \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
     %%68
     % s1
-    %% \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> } \times 2/3 { s8 <fa la> <fa la> }
+    %% \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> } \tuplet 3/2 { s8 <fa la> <fa la> }
     %%69
     % s1
-    %% \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
     %%70
     % s1
-    %% \times 2/3 { s8 <sol si> <sol si> } \times 2/3 { s8 <sol si> <sol si> } \times 2/3 { s8 sol sol } \times 2/3 { s8 sol sol }
+    %% \tuplet 3/2 { s8 <sol si> <sol si> } \tuplet 3/2 { s8 <sol si> <sol si> } \tuplet 3/2 { s8 sol sol } \tuplet 3/2 { s8 sol sol }
     %%71
     % s1
-    %% \times 2/3 { s8 <fa sib!> <fa sib> } \times 2/3 { s8 <fa sib> <fa sib> }
-    %% \times 2/3 { s8 <mib fa la> <mib fa la> } \times 2/3 { s8 <mib fa la> <mib fa la> }
+    %% \tuplet 3/2 { s8 <fa sib!> <fa sib> } \tuplet 3/2 { s8 <fa sib> <fa sib> }
+    %% \tuplet 3/2 { s8 <mib fa la> <mib fa la> } \tuplet 3/2 { s8 <mib fa la> <mib fa la> }
     % \noletNormal
     %  }
     % }
@@ -165,7 +165,7 @@ pianoBasNoteB = {
         \stemNeutral
         \slurNeutral
         \clef "bass_8"
-        \times 2/3 { fa8([ la sib] } \times 2/3 { do8[ re mi]) } fa2 ~
+        \tuplet 3/2 { fa8([ la sib] } \tuplet 3/2 { do8[ re mi]) } fa2 ~
         fa1
         r1
         r1
@@ -225,13 +225,13 @@ pianoBasNoteC = \relative do {
   la2\( lad
   %79
   si!1\) ~
-  si4 mi,!-| fad-| fad-|
+  si4 mi,!-! fad-! fad-!
   \bar "||"
   \clef "bass_8"
   \key do \major
   si,1
   mi,1 ~
-  mi4 mi-| do-| do-|
+  mi4 mi-! do-! do-!
   %84
   re-. r re-. r
   sol2 re4 si
@@ -258,7 +258,7 @@ pianoBasNoteC = \relative do {
   la4 sold la lad\)
   si2\( sid
   dod1\)~
-  dod4 fad,-| sold-| sold-|
+  dod4 fad,-! sold-! sold-!
   dod,2 r2
   %107
   R1
@@ -268,9 +268,9 @@ pianoBasNoteC = \relative do {
   <la la'>2 <la la'>
   %112
   <re, re'>4 r4 r2
-  \LLtupletUp \times 2/3 { re'8([ mi fa] } \times 2/3 { sol[ la sib]) } la4-| fa-|
+  \LLtupletUp \tuplet 3/2 { re'8([ mi fa] } \tuplet 3/2 { sol[ la sib]) } la4-! fa-!
   re4 r4 r2
-  \times 2/3 { re8([ mi fa] } \times 2/3 { sol[ la sib]) } la4-| fa-|
+  \tuplet 3/2 { re8([ mi fa] } \tuplet 3/2 { sol[ la sib]) } la4-! fa-!
   re4 r4 r2
   %117
   <mib, mib'>1
@@ -294,35 +294,35 @@ pianoBasNoteC = \relative do {
   \clef "bass_8"
   \stemNeutral
   %131
-  \times 2/3 { \repeat tremolo 12 {<sol,, sol'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<sol,, sol'>8} }
   %132
-  \LLstemUp \times 2/3 { sol'8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \LLstemUp \tuplet 3/2 { sol'8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   %133
-  \times 2/3 { \repeat tremolo 12 {<sol, sol'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<sol, sol'>8} }
   %134
-  \LLstemUp \times 2/3 { sol'8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \LLstemUp \tuplet 3/2 { sol'8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   %135
-  \times 2/3 { \repeat tremolo 12 {<sol, sol'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<sol, sol'>8} }
   %136
-  \LLstemUp \times 2/3 { sol'8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \LLstemUp \tuplet 3/2 { sol'8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   %137
-  \times 2/3 { \repeat tremolo 12 {<sol, sol'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<sol, sol'>8} }
   %138
-  \LLstemUp \times 2/3 { sol'8([ la sib] } \times 2/3 { do[ re mib]) } re4-| sib-|
+  \LLstemUp \tuplet 3/2 { sol'8([ la sib] } \tuplet 3/2 { do[ re mib]) } re4-! sib-!
   %139
-  \times 2/3 { \repeat tremolo 12 {<sol, sol'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<sol, sol'>8} }
   %140
-  \times 2/3 { do8([ re mib] } \times 2/3 { fa[ sol lab]) } sol4-| mib-|
+  \tuplet 3/2 { do8([ re mib] } \tuplet 3/2 { fa[ sol lab]) } sol4-! mib-!
   %141-142
   <do do'>2 <reb reb'>4-. <re re'>4-.
   <mib mib'>4-. <mi mi'>4-. <fa fa'>4-. <sol sol'>4-.
   %143
   \LLstemDown
-  \times 2/3 { \repeat tremolo 12 {<lab lab'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<lab lab'>8} }
   %144
-  \times 2/3 { \repeat tremolo 12 {<lab lab'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<lab lab'>8} }
   %145
-  \times 2/3 { \repeat tremolo 12 {<lab lab'>8} }
+  \tuplet 3/2 { \repeat tremolo 12 {<lab lab'>8} }
   %146-148
   <do mib lab>2 r2
   \LLstemUp r8 <dod, dod'>4\fermata r8 r4 <re re'>8 r8

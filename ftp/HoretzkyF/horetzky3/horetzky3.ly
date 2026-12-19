@@ -153,8 +153,6 @@ upper = \relative c''{
   d r
 }
 
-}
-
 lower = \relative c' {
   \override Staff.NoteCollision
   #'merge-differently-headed = ##t
