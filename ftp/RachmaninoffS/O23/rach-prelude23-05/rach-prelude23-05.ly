@@ -604,7 +604,6 @@ LHtwo = \relative c {
     \shape #'((0 . 1) (0 . 2) (-2 . 0) (0 . 0)) Slur
     cis,,,( a' g' a g' a) |
     d,,,( a' d g a d)
-    \shape #'((0 . 0) (0 . 0) (-5 . -2) (0 . 0)) Slur
     fis,( a d fis e fis
     e d e d a d) a( g e) b'( g e) |
 
