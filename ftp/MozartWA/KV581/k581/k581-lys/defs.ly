@@ -48,9 +48,6 @@ raiseText = \once \override TextScript
 lowerText = \once \override TextScript
 #'extra-offset = #'(0 . -1)
 
-LowerText = \once \override TextScript
-#'extra-offset = #'(0 . -2)
-
 raiseBeam = \once \override Stem #'details #'beamed-lengths = #'(4)
 
 tupletNum = \override TupletNumber #'transparent = ##f

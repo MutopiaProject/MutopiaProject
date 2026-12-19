@@ -10,8 +10,6 @@ violinIISecondMov =  \relative a {
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
-  \once \override TextScript
-  #'extra-offset = #'(0 . -3.5)
   d8[(_\markup { \dynamic p \italic { con sordino } }
   a d a d  a)]
   |  d[( b d b d  b)]
