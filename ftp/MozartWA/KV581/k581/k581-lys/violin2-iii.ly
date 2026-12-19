@@ -11,7 +11,7 @@ violinIIThirdMov =  \relative a' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
   \repeat volta 2 {
-    \lowerText a4-\markup { \dynamic f \italic { senza sordino } }
+    \lowerText a4\f-\markup { \italic { senza sordino } }
     | a2(  gis4)
     | a r \lowerDynamics d,(\p
     |  cis) a(  fis')
