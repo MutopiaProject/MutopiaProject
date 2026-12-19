@@ -1,9 +1,7 @@
 ﻿\version "2.8.0"
 
 \header {
-  mutopiatitle = "Meine Seele erhebt den Herren"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 648"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

@@ -5,9 +5,7 @@
   opus = "Op.24"
   instrument = \instrument
 
-  mutopiatitle = "Rêverie"
   mutopiacomposer = "GlazunovA"
-  mutopiaopus = "Op.24"
   mutopiainstrument = "Horn and Piano"
   date = ""
   source = "Leipzig: M.P. Belaieff, n.d. (1890). Plate 261."

@@ -10,7 +10,6 @@
   % mutopia headers.
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium X"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 855"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Breitkopf & Hartel, 1866"
   date = "18th C."
@@ -21,20 +20,6 @@
   maintainerEmail = "davide.castellone@gmail.com"
   mantainerweb = "www.liceonovello.it/Members/kastel"
   lastupdated =	 "2005-03-29"
-  mutopiapublicdomain = \markup {
-    \column {
-      {
-        This music is part of the Mutopia project,
-        \typewriter "http://www.mutopiaproject.org/"
-      } {
-        It has been typeset and placed in the public domain by
-        \maintainer.
-      } {
-        Unrestricted modification and redistribution is permitted
-        and encouraged -- copy this music and share it.
-      }
-    }
-  }
   footer = "Mutopia-2006/07/02-545"
   tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }

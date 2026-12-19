@@ -8,8 +8,10 @@ The pieces, each in a directory under the key of its composer, such as
 @file{ftp/BachJS/BWV776/bach-invention-05}.  Some pieces keep notes in a
 readme of their own.
 
-@item datafiles/
-The collections that the website lists.
+@item catalog/
+The composers, whose names the scores print and the website shows, the
+typesetters, instruments, and styles, under which the website lists
+their pieces, and the collections that the website lists.
 
 @item collections/
 A directory for each collection, with its description.
@@ -25,6 +27,13 @@ Archives of pieces that are not finished.
 
 @item cc-rdfs/
 RDF descriptions of the Creative Commons licenses of the pieces.
+
+@item Makefile
+@itemx ftp/ftp.mk
+@itemx site/
+@itemx build-aux/
+The build (@pxref{Building}).  Its auxiliary scripts are in
+@file{build-aux/}, the name that GNU packages give that directory.
 
 @item flake.nix
 @itemx flake/

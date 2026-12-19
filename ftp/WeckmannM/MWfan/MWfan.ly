@@ -10,7 +10,6 @@
   source = "Breitkopf"
   composer = "Matthias Weckmann (1621-1674)"
   license = "CC0-1.0"
-  mutopiatitle = "Fantasia d moll"
   mutopiacomposer = "WeckmannM"
   mutopiainstrument = "Organ"
   style = "Baroque"

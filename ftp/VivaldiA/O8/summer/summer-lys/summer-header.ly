@@ -5,7 +5,6 @@
   composer = "Antonio Vivaldi (1678-1741)"
   %opus = "Op. 8, No. 2"
 
-  mutopiatitle = "Estate  /  Summer"
   mutopiacomposer = "VivaldiA"
   mutopiaopus = "Op. 8, No. 2"
   mutopiainstrument = "Violin, Strings"

@@ -222,10 +222,8 @@ LAveVerumDB = \lyricmode {
   arranger = "Bearbeitung Carl Reinecke (1824–1910)"
   poet = "Deutsch von Karl Lütge"
 
-  mutopiatitle = "Ave, verum corpus"
   mutopiacomposer = "MozartWA"
   mutopiapoet = ""
-  mutopiaopus = ""
   mutopiainstrument = "Choir (TTBB)"
   date = "1791"
   source = "Leipzig : C. F. Peters, 1907"

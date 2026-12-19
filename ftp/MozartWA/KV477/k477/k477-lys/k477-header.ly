@@ -3,7 +3,6 @@
   subtitle = "(Maurerische Trauermusick)"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"
 
-  mutopiatitle = "Masonic Funeral Music KV 477"
   mutopiacomposer = "MozartWA"
   mutopiaopus = "KV 477"
   mutopiainstrument = "Orchestra"

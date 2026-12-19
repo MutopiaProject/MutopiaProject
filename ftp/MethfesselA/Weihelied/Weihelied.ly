@@ -97,10 +97,8 @@ LDeutschesWeiheliedE = \lyricmode {
   arranger = "Bearbeitung von Friedrich Ernst Koch (1862–1927)"
   poet = "Matthias Claudius (1740–1815), 1772"
 
-  mutopiatitle = "Deutsches Weihelied"
   mutopiacomposer = "MethfesselA"
   mutopiapoet = "M. Claudius (1740–1815)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1811"
   source = "Leipzig : C. F. Peters, 1915"

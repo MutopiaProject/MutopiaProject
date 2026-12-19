@@ -9,7 +9,6 @@
   maintainer = "Laurent Ducos"
 
   % information exigées par mutopia
-  mutopiatitle = "Ich dank dir, lieber Herre"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord, Piano"
   mutopiaopus = "BWV 347"

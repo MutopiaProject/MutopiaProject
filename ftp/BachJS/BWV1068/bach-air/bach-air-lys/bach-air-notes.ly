@@ -6,9 +6,7 @@
   composer          = "J. S. Bach (1685-1750)"
   opus              = "BWV 1068, Mvmt. 2"
 
-  mutopiatitle      = "Air"
   mutopiacomposer   = "BachJS"
-  mutopiaopus       = "BWV 1068, Mvmt. 2"
   mutopiainstrument = "Orchestra"
   source            = "Bach-Gesellschaft"
   style             = "Baroque"

@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Vom Himmel hoch, da komm' ich her"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 606"
   mutopiainstrument = "Organ"
   date = ""
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"

@@ -8,7 +8,6 @@
 
   mutopiatitle =	"Prelude in D Minor"
   mutopiacomposer =	"BachJS"
-  mutopiaopus =	"BWV 999"
   mutopiainstrument =	"Lute, Guitar"
   style =		"Baroque"
   license =	"CC0-1.0"

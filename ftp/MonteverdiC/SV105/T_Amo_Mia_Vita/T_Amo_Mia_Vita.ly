@@ -3,7 +3,6 @@
 \header {
   title = "T'amo mia vita"
   composer = "Claudio Monteverdi (1567-1643)"
-  mutopiatitle = "T'amo mia vita"
   mutopiacomposer = "MonteverdiC"
   mutopiaopus = "SV 105"
   mutopiainstrument = "Voices (SSATB), Basso Continuo"

@@ -12,7 +12,6 @@
   enteredby = "Stan Sanderson"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
-  mutopiastyle = "Song"
   mutopiasource = "Not known"
 
   footer = "Mutopia-2017/11/24-426"

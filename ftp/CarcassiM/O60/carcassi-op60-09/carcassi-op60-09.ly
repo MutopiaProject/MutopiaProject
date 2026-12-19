@@ -9,7 +9,6 @@
   composer =    "Matteo Carcassi (1792-1853)"
   piece =       "Allegretto grazioso"
 
-  mutopiatitle = "Etude 9"
   mutopiacomposer = "CarcassiM"
   mutopiaopus = "O 60"
   mutopiainstrument = "Guitar"

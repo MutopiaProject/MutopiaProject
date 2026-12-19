@@ -6,7 +6,6 @@
   composer =    "Franz Schubert (1797-1828)"
   enteredby =   "Felix Braun"
 
-  mutopiatitle = "Ungarische Melodie"
   mutopiacomposer = "SchubertF"
   mutopiaopus = "D.817"
   mutopiainstrument = "Piano"

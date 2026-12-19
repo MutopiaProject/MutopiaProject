@@ -25,7 +25,6 @@
 
 
   % MUTOPIA HEADERS
-  mutopiatitle = "Solace"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "1909"

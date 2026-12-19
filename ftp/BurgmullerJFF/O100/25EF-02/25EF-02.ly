@@ -12,7 +12,6 @@
   piece             = "25 Etudes faciles"
   meter             = "Allegro scherzando"
   license           = "CC0-1.0"
-  mutopiatitle      = "l'Arabesque"
   mutopiacomposer   = "BurgmullerJFF"
   mutopiainstrument = "Piano"
   date              = "19th Century"

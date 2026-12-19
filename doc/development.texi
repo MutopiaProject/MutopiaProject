@@ -2,9 +2,10 @@
 @node Development
 @chapter Development environment
 
-The @uref{https://nixos.org/, Nix} flake at the root of the repository
-sets up an environment for working on the archive.  You do not need it
-to contribute: any installation of LilyPond is enough.
+The @uref{https://nixos.org/, Nix}
+@uref{https://nix.dev/concepts/flakes.html, flake} at the root of the
+repository sets up an environment for working on the archive.  You do
+not need it to contribute: any installation of LilyPond is enough.
 
 @menu
 * Shell::                       LilyPond and the other programs of the flake.
@@ -16,30 +17,44 @@ to contribute: any installation of LilyPond is enough.
 @node Shell
 @section Shell
 
-@samp{nix develop} enters a shell with LilyPond and its tools, such as
-@command{convert-ly}.  With @uref{https://direnv.net/, direnv},
-@samp{direnv allow} loads the shell whenever you enter the repository.
+@samp{nix develop} enters a shell with LilyPond, its tools such as
+@command{convert-ly}, and the programs that the build needs.  With
+@uref{https://direnv.net/, direnv}, @samp{direnv allow} loads the shell
+whenever you enter the repository.
 
 The flake takes LilyPond from Nixpkgs and adds the TeX Gyre fonts that
-the official LilyPond binaries bundle.
+the official LilyPond binaries bundle.  DejaVu draws the characters that
+TeX Gyre lacks, such as Cyrillic and music signs in text, and the IPA
+fonts draw Japanese text.  LilyPond in the shell ignores the fonts of
+the host, so a score engraves the same on every machine.
 
 @node Formatting
 @section Formatting
 
-@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, and
-LilyPond files.  For the LilyPond files it runs @samp{ly reformat} from
-@uref{https://github.com/frescobaldi/python-ly, python-ly}, the library
-behind Frescobaldi, which reindents a file, breaks lines at braces, and
-removes trailing whitespace without changing the music.  Then
-@command{sed} gives each LilyPond file LF line endings, no blank lines
-at the end, and a final newline.  The shell also provides the
-@command{ly} command.
+@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme,
+JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs
+@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/,
+python-ly}, the library behind Frescobaldi, which reindents a file,
+breaks lines at braces, and removes trailing whitespace without changing
+the music.  Then @command{sed} gives each LilyPond file LF line endings,
+no blank lines at the end, and a final newline.  The shell also provides
+the @command{ly} command.
 
 For the Texinfo files, which have no formatter,
 @file{flake/format-texinfo.awk} fills each paragraph to 72 columns, as
 in the manuals of GNU Emacs and glibc, removes trailing whitespace and
 the blank lines at the end, and adds a final newline.  It leaves
 @file{doc/fdl.texi}, the license as the FSF publishes it, alone.
+
+For the Scheme files of the catalog and the website, Emacs in batch mode
+runs @file{flake/indent-scheme.el}, as Guix indents its code.  It
+reindents each file as Scheme mode does, with the forms of Guile added,
+and keeps the line breaks.  The Scheme files of the pieces, which
+LilyPond loads, stay as their typesetters wrote them.
+
+Biome formats the JavaScript and CSS files of the website.  The Markdown
+files go to rumdl instead, which keeps two spaces after a full stop, as
+@file{.rumdl.toml} sets.
 
 Git checks out the formatted files with LF line endings on every system,
 as @file{.gitattributes} sets.
@@ -49,9 +64,10 @@ as @file{.gitattributes} sets.
 
 @samp{nix flake check} fails if a file is not formatted or if ShellCheck
 finds a problem in a shell script.  It also engraves a short score to
-check that LilyPond finds its fonts, tests @command{lint-commits}, and
-builds and checks this manual.  CI runs it on GNU/Linux and macOS for
-each pull request and each push to master.
+check that LilyPond finds its fonts, tests @command{lint-commits},
+builds and checks this manual, and builds five pieces and the website
+around them.  CI runs it on GNU/Linux and macOS for each pull request
+and each push to master.
 
 CI also runs @command{lint-commits} on the commits of each pull request,
 as described in @ref{Commit messages}.

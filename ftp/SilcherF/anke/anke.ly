@@ -1,5 +1,4 @@
 \header {
-  mutopiatitle = "Anke van Tharaw"
   mutopiacomposer = "SilcherF"
   mutopiapoet = "J. S. Dach (1605-1659)"
   mutopiainstrument = "Voice (SATB)"

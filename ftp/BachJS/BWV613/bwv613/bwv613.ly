@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Helfft mir Gottes Güte preisen"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 613"
   mutopiainstrument = "Organ"
   date = "1740"
   source = "Autograph"

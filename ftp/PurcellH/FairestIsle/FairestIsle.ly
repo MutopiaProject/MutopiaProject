@@ -2,7 +2,6 @@
   mutopiatitle = "Fairest Isle"
   mutopiacomposer = "PurcellH"
   mutopiaarranger = "S. W."
-  mutopiapoet = "John Dryden (1631-1700)"
   mutopiainstrument = "Voice (SATB)"
   date = "1827"
   source = "S.W. (ed.) handwritten"

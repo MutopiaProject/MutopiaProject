@@ -11,7 +11,6 @@
   % mutopia headers.
   mutopiatitle = "Das Wohltemperierte Clavier I, Fuga X"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 855"
   mutopiainstrument = "Harpsichord, Piano"
   source = "Breitkopf & Hartel, 1866"
   date = "18th C."

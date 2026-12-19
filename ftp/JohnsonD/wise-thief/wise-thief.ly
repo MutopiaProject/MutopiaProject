@@ -5,7 +5,6 @@
   subtitle = "(Trio)"
   composer = "Daniel Johnson"
 
-  mutopiatitle = "The Wise Thief"
   mutopiacomposer = "JohnsonD"
   mutopiapoet = "Traditional Slavonic - Public Domain translation"
   mutopiaopus = ""

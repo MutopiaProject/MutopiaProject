@@ -4,7 +4,6 @@
   title = "Für Elise"
   subtitle = "Clavierstuck in A Minor - WoO 59"
   composer = "Ludwig van Beethoven"
-  mutopiatitle = "Für Elise"
   mutopiacomposer = "BeethovenLv"
   mutopiaopus = "WoO 59"
   mutopiainstrument = "Piano"

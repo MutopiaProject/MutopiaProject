@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GFDL-1.3-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Build of this manual into build/ with GNU Texinfo: Info and HTML with
 # makeinfo, and PDF with texi2pdf, which needs TeX.  makeinfo reports a
@@ -32,9 +32,14 @@ clean:
 # Output of a failed build is removed
 .DELETE_ON_ERROR:
 
+# Options of makeinfo for each format.  The HTML page declares its
+# language, which makeinfo leaves out.
+info_options :=
+html_options := --set-customization-variable HTML_ROOT_ELEMENT_ATTRIBUTES='lang="en"'
+
 build/mutopia.info build/mutopia.html: build/mutopia.%: $(TEXI)
 	mkdir -p -- build
-	$(call run-makeinfo,--$* --no-split --output=$@)
+	$(call run-makeinfo,--$* --no-split $($*_options) --output=$@)
 
 # Auxiliary files of TeX go to build/mutopia.t2d/
 build/mutopia.pdf: $(TEXI)

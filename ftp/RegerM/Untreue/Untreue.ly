@@ -115,10 +115,8 @@ LUE = \lyricmode {
   arranger = "Bearbeitung von Max Reger (1873–1916), 1913"
   poet = "Joseph Freiherr von Eichendorff (1788–1857), 1810"
 
-  mutopiatitle = "Untreue"
   mutopiacomposer = "RegerM"
   mutopiapoet = "J. von Eichendorff (1788–1857)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1913"
   source = "Leipzig : C. F. Peters, 1915"

@@ -23,7 +23,6 @@
   }
   meter = ""
   % MUTOPIA
-  mutopiatitle = "Nº. 5. Siciliano."
   mutopiacomposer = "MatiegkaWT"
   mutopiapoet = ""
   mutopiaopus = ""

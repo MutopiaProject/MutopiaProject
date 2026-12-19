@@ -4,7 +4,6 @@
   title = "Litania"
   subtitle = "A 3"
   composer = "Alessandro Grandi (1577-1630)"
-  mutopiatitle = "Litania"
   mutopiacomposer = "GrandiA"
   mutopiainstrument = "Voices (SSA), Basso Continuo"
   date = "1626"

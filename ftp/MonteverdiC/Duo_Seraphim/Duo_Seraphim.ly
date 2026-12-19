@@ -4,7 +4,6 @@
   title = "Duo Seraphim"
   subtitle = "Tribus vocibus"
   composer = "Claudio Monteverdi (1567-1643)"
-  mutopiatitle = "Duo Seraphim"
   mutopiacomposer = "MonteverdiC"
   mutopiainstrument = "Voices (TTT), Basso Continuo"
   date = "1610"

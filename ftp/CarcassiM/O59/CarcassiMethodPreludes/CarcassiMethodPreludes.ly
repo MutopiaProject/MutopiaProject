@@ -21,8 +21,6 @@
   mutopiacomposer = "CarcassiM"
   mutopiatitle = "Preludes in Progressive Keys from Méthode complète pour Guitare"
   mutopiaopus = "Op. 59"
-  mutopiadate = "1836"
-  mutopiasource = "Bryn Mawr: Oliver Ditson Company, 1906."
   mutopiainstrument = "Guitar"
 
   footer = "Mutopia-2017/12/30-2209"

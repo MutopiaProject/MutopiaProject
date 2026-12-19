@@ -1,10 +1,8 @@
 \version "2.16.1"
 
 \header {
-  mutopiatitle = "Komm, liebe Zither, komm"
   mutopiacomposer = "MozartWA"
   mutopiapoet = "Anonymous"
-  mutopiaopus = "KV 351"
   mutopiainstrument = "Voice and Mandolin"
   instrument = \Instrument
   date = "1781/Mar"

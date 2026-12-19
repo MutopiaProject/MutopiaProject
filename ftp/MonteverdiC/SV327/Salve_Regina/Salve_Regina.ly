@@ -3,7 +3,6 @@
 \header {
   title = "Salve Regina"
   composer = "Claudio Monteverdi (1567-1643)"
-  mutopiatitle = "Salve Regina"
   mutopiacomposer = "MonteverdiC"
   mutopiaopus = "SV 327"
   mutopiainstrument = "Voice (T), Basso Continuo"

@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Es ist das Heil uns kommen her"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 638"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

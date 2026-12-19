@@ -145,10 +145,8 @@ LAbendliedXT = \lyricmode {
   arranger = "Bearbeitung von Engelbert Humperdinck (1854–1921)"
   poet = "Gottfried Kinkel (1815–1882), 1840"
 
-  mutopiatitle = "Ein geistlich Abendlied"
   mutopiacomposer = "HumperdinckE"
   mutopiapoet = "G. Kinkel (1815–1882)"
-  mutopiaopus = ""
   mutopiainstrument = "Choir (SATB)"
   date = "1910s"
   source = "Leipzig : C. F. Peters, 1915"

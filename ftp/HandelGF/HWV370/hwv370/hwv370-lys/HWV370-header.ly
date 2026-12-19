@@ -6,7 +6,6 @@
   subtitle = "in F major"
   composer = "Georg Friedrich Händel (1685-1759)"
 
-  mutopiatitle = "Sonata for Violin and Piano HWV 370"
   mutopiacomposer = "HandelGF"
   mutopiaopus = "HWV 370"
   mutopiainstrument = "Violin and Piano"

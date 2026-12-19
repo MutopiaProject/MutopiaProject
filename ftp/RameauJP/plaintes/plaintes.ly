@@ -7,7 +7,6 @@
   title = "Les Tendres Plaintes"
   composer = "Jean-Philippe Rameau"
   subtitle = "Pièces de Clavecin"
-  mutopiatitle = "Les Tendres Plaintes"
   mutopiacomposer = "RameauJP"
   mutopiainstrument = "Harpsichord, Piano"
   date = "1724"

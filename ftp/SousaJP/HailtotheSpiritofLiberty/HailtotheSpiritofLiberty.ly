@@ -5,7 +5,6 @@
   subtitle="MARCH."
   composer="JOHN PHILIP SOUSA."
 
-  mutopiatitle = "Hail to the Spirit of Liberty"
   mutopiacomposer = "SousaJP"
   mutopiainstrument = "Piano"
   date = "1900/Mar"

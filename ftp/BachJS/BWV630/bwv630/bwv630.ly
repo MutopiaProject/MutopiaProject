@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "Heut triumphieret Gottes Sohn"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 630"
   mutopiainstrument = "Organ"
   date = "1714"
   source = "Autograph"

@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Herr Jesu Christ, dich zu uns wend'"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 655"
   mutopiainstrument = "Organ"
   source = "Edition Peters 8660"
   style = "Baroque"

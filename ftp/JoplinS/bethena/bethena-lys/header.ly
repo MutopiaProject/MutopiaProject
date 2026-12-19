@@ -26,7 +26,6 @@
   %%    tagline = "Tagline"
 
   % MUTOPIA HEADERS
-  mutopiatitle = "Bethena"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "1905"

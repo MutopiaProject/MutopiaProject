@@ -1,9 +1,7 @@
 \version "2.10.33"
 
 \header {
-  mutopiatitle = "In dir ist Freude"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 615"
   mutopiainstrument = "Organ"
   date = "1715"
   source = "Edition Peters 8660"

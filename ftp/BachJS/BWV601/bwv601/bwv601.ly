@@ -3,7 +3,6 @@
 \header {
   mutopiatitle = "Herr Christ der ein'ge Gottes Sohn"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 601"
   mutopiainstrument = "Organ"
   source = "Autograph"
   style = "Baroque"

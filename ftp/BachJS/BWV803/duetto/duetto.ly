@@ -8,7 +8,6 @@
 
   mutopiatitle = "Duetto II (from the Clavierübung Part III)"
   mutopiacomposer = "BachJS"
-  mutopiaopus = "BWV 803"
   mutopiainstrument = "Harpsichord, Organ, Piano"
   date = "?"
   source = "Edition Peters"

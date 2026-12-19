@@ -6,7 +6,6 @@
   composer = "Scott Joplin"
   piece = "Not fast."
 
-  mutopiatitle = "The Easy Winners"
   mutopiacomposer = "JoplinS"
   mutopiainstrument = "Piano"
   date = "c. 1901"

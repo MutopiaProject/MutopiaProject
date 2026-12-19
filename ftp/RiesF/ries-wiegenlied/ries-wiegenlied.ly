@@ -14,7 +14,6 @@
   composer = "Ferdinand Ries (1784–1838)"
 
   %mutopia-specific headers:
-  mutopiatitle = "Wiegenlied"
   mutopiacomposer = "RiesF"
   mutopiapoet = ""
   mutopiaopus = ""

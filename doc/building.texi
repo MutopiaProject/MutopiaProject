@@ -1,0 +1,206 @@
+@c SPDX-License-Identifier: GFDL-1.3-or-later
+@node Building
+@chapter Building the archive and the website
+
+The @file{Makefile} at the root engraves every piece and builds the
+website into @file{dist/}, which is deployed as static files.  It needs
+LilyPond, zip, Guile, Haunt, Pagefind, and makeinfo on the @env{PATH},
+and miniserve for @samp{make serve}, which the shell of the flake
+provides (@pxref{Shell}):
+
+@example
+nix develop --command make --jobs="$(nproc)"
+@end example
+
+@samp{nix build} runs the same Makefile in the Nix sandbox and installs
+the website into @file{result/}.  It engraves every piece each time,
+where make reuses the pieces of earlier builds.
+
+@menu
+* Pieces::                      Engraving the pieces.
+* Website::                     Building the website.
+* Deployment::                  How CI deploys the website.
+@end menu
+
+@node Pieces
+@section Pieces
+
+@samp{make pieces} engraves the pieces under @file{ftp/} into
+@file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source,
+and a preview of each.  A piece that declares an older LilyPond version
+is converted with @command{convert-ly} in a scratch copy, and the files
+in @file{ftp/} stay as they are.  make engraves a piece again only when
+its files, LilyPond, the engraving script, @file{catalog/composers.ily}
+and the @file{catalog/schema.scm} that it loads, or the names that
+@file{catalog/composers.scm} gives its composers change, whatever the
+modification times of the files.  It reads the files of the working
+tree, so that an untracked file in the directory of a piece, such as a
+log, goes into the published archive of its sources, where @samp{nix
+build} sees only the files that Git tracks.
+
+The scores of a piece are @file{@var{X}/@var{X}.ly} or
+@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X}
+unless another file of the piece includes it, or else each @file{.ly}
+file at the top of the piece or of its @file{-lys} directory that no
+file of the piece includes, other than a header such as
+@file{Mutopia-Header.ly}.  LilyPond runs on each in its directory.
+
+A piece that this rule does not fit lists its scores in a file named
+@file{scores} in the piece directory, one per line: a LilyPond file
+relative to the @file{-lys} directory of the piece, which LilyPond runs
+in, then optionally the name of the output, by default the file without
+@file{.ly}, and options of the form @option{-d@var{name}=@var{value}}.
+Empty lines and lines that begin with @samp{#} are left out.  A piece
+whose score and parts are in the directory @file{2} of its @file{-lys}
+directory, for example, lists them so:
+
+@example
+2/score.ly score
+2/violin1.ly violin1
+2/violin2.ly violin2
+2/viola.ly viola
+2/violoncello.ly violoncello
+@end example
+
+The @file{-lys} directory of a piece can be a symbolic link to that of
+another piece, so that the pieces of an opus share one copy of their
+sources, and the @file{scores} file of each names its own scores.
+
+A piece that gives one PDF of each paper size publishes
+@file{@var{X}-a4.pdf} and @file{@var{X}-let.pdf}, and one that gives
+several publishes @file{@var{X}-a4-pdfs.zip} and
+@file{@var{X}-let-pdfs.zip}, in which the files take the names of their
+scores.  The MIDI is likewise @file{@var{X}.mid} or
+@file{@var{X}-mids.zip}.  The source is @file{@var{X}.ly}, or
+@file{@var{X}-lys.zip} with every file of the piece when it has more
+than one.  The preview, @file{@var{X}-preview.png}, shows the first
+system of the first score that gives a PDF, unless the piece has a
+@file{preview.png} or @file{preview.svg} of its own, which it publishes
+as @file{@var{X}-preview.png} or @file{@var{X}-preview.svg}.  The first
+score that gives a PDF also gives the metadata of the piece.
+
+@code{PIECES_UNDER} limits a build to the pieces under a directory.  To
+engrave one piece and fail if LilyPond fails on it:
+
+@example
+nix develop --command \
+  make PIECES_UNDER=ftp/BachJS/BWV776/bach-invention-05 check-pieces
+@end example
+
+Each directory directly under @file{ftp/} is the key of a composer in
+@file{catalog/composers.scm}, which gives the name that the scores print
+and the short name and the dates that the website shows, in the form
+that @file{catalog/schema.scm} describes.  A piece names its composer by
+that key in the @code{mutopiacomposer} field of its header.  For a piece
+whose files set no @code{composer} field, LilyPond includes
+@file{catalog/composers.ily} before each score, which gives each header
+the name from the catalog.  A piece that sets @code{composer}, as in the
+header of a @code{\bookpart}, keeps a header that it leaves without one,
+such as that of a cover page, as it is.
+
+The fields whose names begin with @code{mutopia} serve the archive and
+the website, which reads them from the sources in the repository.  The
+published source of a piece leaves out each line that sets such a field
+to a string, unless a file of the piece refers to the field, as in
+@code{title = \mutopiatitle}.  Its @code{mutopiacomposer} line becomes
+@code{composer = "@var{name}"} when a score took the name from the
+catalog, so that the source compiles without the catalog.
+
+Each typesetter has an entry in @file{catalog/typesetters.scm}, with the
+name that the website shows and their website, in the form that
+@file{catalog/schema.scm} describes.  The @code{maintainer} field of a
+piece names its typesetters, separated by commas, @samp{and}, or
+@samp{&}, and the website matches each to an entry by its name or one of
+its other spellings.
+
+The website files each piece under its instruments and styles, which
+@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with
+the names that it shows, in the form that @file{catalog/schema.scm}
+describes.  The @code{mutopiainstrument} and @code{mutopiastyle} fields
+of a piece, or @code{instrument} and @code{style} where those are empty,
+name them in free text, and a piece takes each instrument or style whose
+name or other spelling appears in the field, plurals included.  A piece
+for @samp{Voice (SATB) and Organ or Piano} is filed under Voice, Organ,
+and Piano.
+
+Each collection has an entry in @file{catalog/collections.scm}, with the
+title that the website shows and the Mutopia IDs of its pieces, in the
+form that @file{catalog/schema.scm} describes.
+
+@samp{make check} lists the pieces that did not engrave, with their logs
+in @file{build/logs/}, the pieces whose scores lack characters, the
+composers that have no entry in @file{catalog/composers.scm}, the pieces
+that name a typesetter who has none in @file{catalog/typesetters.scm},
+and the pieces whose instrument or style field matches no entry in
+@file{catalog/instruments.scm} or @file{catalog/styles.scm}.  make stops
+at the first of these checks that fails, and @samp{make --keep-going
+check} runs them all.
+
+@node Website
+@section Website
+
+@samp{make site} builds the website from the metadata of the pieces and
+the composers, the typesetters, the instruments, the styles, and the
+collections in @file{catalog/} with
+@uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
+for search with @uref{https://pagefind.app/, Pagefind}.
+
+@samp{make serve} serves @file{dist/} with miniserve on
+@url{http://localhost:8000}, or on another port with @samp{make serve
+SERVE_PORT=@var{port}}, and @samp{make install prefix=@var{dir}} copies
+it into @var{dir}.  @code{SITE_URL} is the scheme and host of the site,
+which the feed gives, and @code{SITE_PATH} the path of the site under
+its host, ending with a slash, such as @samp{/MutopiaProject/} for a
+project site on GitHub Pages.  @samp{make help} lists the targets and
+the variables.
+
+The search page finds pieces, composers, instruments, styles,
+collections, or typesetters, with a link to each of these categories
+that gives the number of its results.  It filters the pieces by
+composer, instrument, style, and typesetter, and lists the other
+categories by their number of pieces.  The address of the page holds the
+search, as in @samp{search/?q=bach&type=composer}.  The results follow
+the words as they are typed, so the search page has no button, and the
+address follows the results.  The form of the home page has a button,
+which opens the search page.
+
+Each page but this manual holds speculation rules, with which a browser
+that supports them, such as Chrome, fetches a page of the site when the
+pointer rests on a link to it, so that the page opens faster.  The rules
+match only the addresses that end with a slash, which the pages have and
+the files of the pieces do not.
+
+The scripts in @file{site/static/js/} are free software under the GNU
+General Public License, version 3 or later, as GNU recommends for
+JavaScript in
+@uref{https://www.gnu.org/software/librejs/free-your-javascript.html,
+Setting Your JavaScript Free}, with a copy of the license in
+@file{site/static/js/COPYING}.  Each opens and closes with the
+@code{@@license} comments that
+@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The
+page @file{javascript/}, which the footer of every page links to, lists
+them with the two scripts of Pagefind that the search page loads, which
+are under the Expat license, as JavaScript Web Labels, so that LibreJS
+runs every script of the website.
+
+The website includes this manual as one HTML page at @file{manual/}.
+After @file{doc/Makefile} builds and checks the manual (@pxref{Manual}),
+@command{makeinfo} builds the page with the stylesheet, the theme
+button, the menu, and the footer of the other pages in its
+@code{EXTRA_HEAD}, @code{AFTER_BODY_OPEN}, and @code{PRE_BODY_CLOSE}
+variables.
+
+@node Deployment
+@section Deployment
+
+On every push to master, CI splits the pieces over 16 jobs by a hash of
+their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the
+stamps, the metadata, the logs, and the engraved pieces of its share in
+a cache, so that it engraves only the pieces that changed, removes the
+outputs of deleted pieces with @samp{make prune}, and passes its output
+on with @samp{make pack}.  One more job runs @samp{make unpack} on the
+outputs of all of them, then @samp{make site}, @samp{make summary}, and
+@samp{make --keep-going check}, whose failures do not stop the
+deployment, and a last job deploys @file{dist/} to GitHub Pages.  The
+source of GitHub Pages in the settings of the repository is GitHub
+Actions.

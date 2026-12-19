@@ -1,7 +1,7 @@
 root = true
 
 # Files as the formatters write them
-[{*.ily,*.ly,*.md,*.nix,*.sh,*.texi,*.toml,*.yml,.envrc,flake.lock}]
+[{*.css,*.ily,*.js,*.ly,*.md,*.nix,*.scm,*.sh,*.texi,*.toml,*.yml,.envrc,flake.lock}]
 charset = utf-8
 end_of_line = lf
 insert_final_newline = true
@@ -12,8 +12,25 @@ trim_trailing_whitespace = true
 indent_size = 2
 indent_style = space
 
+# Indentation of flake/indent-scheme.el
+[*.scm]
+indent_style = space
+
+# Scheme files of the pieces, which the formatters leave as they are
+[ftp/**.scm]
+charset = unset
+end_of_line = unset
+indent_style = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+
 # Indentation of shfmt
 [{*.sh,.envrc}]
+indent_size = 2
+indent_style = space
+
+# Indentation of Biome
+[{*.css,*.js}]
 indent_size = 2
 indent_style = space
 

@@ -1,7 +1,7 @@
 \header {
   mutopiatitle = "Eduardo e Cristina, ouverture"
   mutopiacomposer = "RossiniG"
-  mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, Horn, Trumpet, Trombon, Timpani, Drum, Violin, Alto, Cello, DoubleBass"
+  mutopiainstrument = "Orchestra: Flute, Oboe, Clarinet, Bassoon, Horn, Trumpet, Trombon, Timpani, Drum, Violin, Viola, Cello, DoubleBass"
   source = "Dufaut et Dubois - Paris - circa 1825"
   style = "Romantic"
   license = "CC0-1.0"

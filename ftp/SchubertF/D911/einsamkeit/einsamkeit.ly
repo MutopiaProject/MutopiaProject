@@ -10,7 +10,6 @@
   composer = "Franz SCHUBERT"
   poet = "Wilhelm MÜLLER"
   opus = "Opus 89 n°12b"
-  mutopiatitle = "Einsamkeit"
   mutopiacomposer = "SchubertF"
   mutopiapoet = "W. Müller (1794-1827)"
   mutopiaopus = "D.911-12 (Op. 89)"

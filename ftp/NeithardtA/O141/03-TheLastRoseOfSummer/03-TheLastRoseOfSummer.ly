@@ -64,7 +64,6 @@ LRose = \lyricmode {
   poet = "Thomas Moore (1779–1852)"
   texttranslator = ""
 
-  mutopiatitle = "Des Sommers letzte Rose"
   mutopiacomposer = "NeithardtA"
   mutopiapoet = ""
   mutopiaopus = "O 141, 3"

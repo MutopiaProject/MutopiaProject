@@ -10,7 +10,6 @@
   style = "Romantic"
   maintainer = "Thomas Amthor"
   maintainerEmail = "thomas.amthor@gmail.com"
-  mutopiatitle = "Impromptu"
   mutopiaopus = "Op. 11, Nr. 1"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Piano"
