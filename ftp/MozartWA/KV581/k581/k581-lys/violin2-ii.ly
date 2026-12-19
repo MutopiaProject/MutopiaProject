@@ -10,7 +10,7 @@ violinIISecondMov =  \relative a {
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
 
-  d8[(_\markup { \dynamic p \italic { con sordino } }
+  d8[(\p_\markup { \italic { con sordino } }
   a d a d  a)]
   |  d[( b d b d  b)]
   |  e[( b  e) e( d  cis)]

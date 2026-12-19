@@ -99,7 +99,7 @@ violinIFirstMov =  \relative e'' {
       dis1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp cis16[ dis] \stemNeutral \normalsize }
     >>
-    | e4 r b_\markup { \dynamic p \italic dolce } b
+    | e4 r b\p_\markup { \italic dolce } b
     | cis4.( dis8  e[ dis cis  b)]
     |  b[( a]  gis4) r b
     | r cis r dis

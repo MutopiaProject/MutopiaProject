@@ -11,7 +11,7 @@ violinIThirdMov =  \relative cis'' {
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
   \repeat volta 2 {
-    cis4-\markup { \dynamic f \italic { senza sordino } }
+    cis4\f-\markup { \italic { senza sordino } }
     | cis2(  b4)
     | a4-. r gis-.\p
     | a-. a(-.  a)-.
