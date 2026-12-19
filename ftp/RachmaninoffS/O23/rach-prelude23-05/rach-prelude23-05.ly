@@ -465,7 +465,6 @@ LHone = \relative c, {
 
   % page 4
   \once \offset X-offset -5 TextScript
-  \once \override TextScript.extra-offset = #'(0 . -1.25)
   g4---\markup \italic "m.d." \merge fis8-- \md g-- a4.-- a16( c |
   <d, b' d>2--) r8 d'-- es-- f-- |
   g4 \mg \merge g, ~ g8 \merge a-- \merge b-- \merge c-- \md |
