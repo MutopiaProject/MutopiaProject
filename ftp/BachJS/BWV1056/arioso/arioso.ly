@@ -197,9 +197,9 @@ pianolefthand = \relative c {
         \new Staff = "Violoncello" \with {
           fontSize = #-3
           \override StaffSymbol.staff-space = #(magstep -3)
+          instrumentName = Violoncello
+          midiInstrument = #"cello"
         }
-        \set Staff.instrumentName = Violoncello
-        \set Staff.midiInstrument = #"cello"
         {
           \celloSolo
         }

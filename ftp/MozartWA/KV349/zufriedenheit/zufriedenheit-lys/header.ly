@@ -17,7 +17,7 @@
   title = "Die Zufriedenheit"
   subtitle = "Lied für eine Singstimme"
   subsubtitle = "Version with mandolin accompaniment"
-  poet = "Lyrics: "+\mutopiapoet
+  poet = #(string-append "Lyrics: " mutopiapoet)
   composer = "W. A. Mozart (1756-1791)"
   opus = "KV 349"
 

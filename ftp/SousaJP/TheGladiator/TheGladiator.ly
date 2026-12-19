@@ -17,7 +17,7 @@
   lastupdated = "2005-10-30"
 
   footer = "Mutopia-2005/11/19-623"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 }  \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 
 }
 
@@ -138,7 +138,7 @@ upper = \relative c' {
     \break
 
     <d d,>1~ | <d d,>4 d,8-.[ d-.] d4-. d8-.[ d-.] | d4 d8[ d] d4 d8[ d] |
-    \repeat tremolo 4 {d,16[( d')]} \repeat tremolo 4 {d,16[( d')]} | <d d,>4 <d d,>-> <ef ef,>-> <e e,>->
+    \repeat tremolo 4 {d,16( d')} \repeat tremolo 4 {d,16( d')} | <d d,>4 <d d,>-> <ef ef,>-> <e e,>->
 
     \break
 
@@ -282,7 +282,7 @@ lower = \relative c {
     \break
 
     r4 <g g,>8[ <fs fs,>] <g g,>4 <bf bf,> | <d, d,> r r2 | r1 |
-    \repeat tremolo 4 {d,16[( d')]} \repeat tremolo 4 {d,16[( d')]} | <d d,>4 r r2
+    \repeat tremolo 4 {d,16( d')} \repeat tremolo 4 {d,16( d')} | <d d,>4 r r2
 
     \break
 
@@ -391,7 +391,6 @@ pedal = {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #5.5
     }
   }
 }

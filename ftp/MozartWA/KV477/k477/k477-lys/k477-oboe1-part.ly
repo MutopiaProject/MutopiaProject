@@ -2,7 +2,7 @@ oboeI = \relative es''
 {
   \key c \minor
   \time 2/2
-  \override Staff.Hairpin #'minimum-length = #5
+  \override Staff.Hairpin.minimum-length = #5
 
   << { es1(-\p } { s2-\< s2-\> } >>
   | d4)-\! r r2

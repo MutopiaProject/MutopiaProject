@@ -1,4 +1,4 @@
-\version "2.4.2"
+\version "2.26.0"
 \header {
   title = "Soldier's Joy"
   piece = "Traditional"
@@ -15,7 +15,11 @@
   meter = 120
 
   footer = "Mutopia-2004/12/19-510"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 melody = \relative c'
@@ -109,7 +113,12 @@ harmonies = \chordmode {
     \context Staff = one \melody
   >>
 
-  \midi { \tempo 4=120 }
+
+  \midi {
+    \tempo 4 = 120
+  }
+
+
 
   \layout{ }
 }

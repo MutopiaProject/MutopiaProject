@@ -13,7 +13,7 @@ Enjoy this music!
 Mark Van den Borre <mark@markvdb.be>
 %}
 
-\version "2.4.2"
+\version "2.26.0"
 \header {
   mutopiatitle = "Six divertissements pour la guitarre, n°2 Waltz"
   mutopiacomposer = "SorF"
@@ -38,23 +38,28 @@ Mark Van den Borre <mark@markvdb.be>
   enteredby	= "Mark Van den Borre"
   license = "CC-BY-SA-4.0"
   footer = "Mutopia-2004/12/27-514"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\thefooter\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset by " + \maintainer + ". Copyright \\copyright "+ \maintainer + " 2004.} \\makebox[188mm][c]{\\footnotesize This work is licensed under the Creative Commons Attribution-ShareAlike License. To view a copy of that license visit} \\makebox[188mm][c]{\\texttt{http://creativecommons.org/licenses/by-sa/2.0/} \\footnotesize or write to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA.}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset by " \fromproperty #'header:maintainer ". Copyright © " \fromproperty #'header:maintainer " 2004." }
+    "This work is licensed under the Creative Commons Attribution-ShareAlike License."
+    \line { "To view a copy of that license visit" "http://creativecommons.org/licenses/by-sa/2.0/" }
+    "or write to Creative Commons, 559 Nathan Abbott Way, Stanford, California 94305, USA."
+  }
 }
 
-% MACRO for hiding tuplet brackets and numbers
+% MACRO for hiding tuplet brackets
 tupletNumbersOff = {
-  \override TupletBracket #'bracket-visibility = ##f
-  \override TupletBracket #'number-visibility = ##f
+  \override TupletBracket.bracket-visibility = ##f
 }
 
 upperVoice = \relative c''{
-  \tupletNumbersOff								%tweak to switch tuplet brackets and numbers off
+  \tupletNumbersOff								%tweak to switch tuplet brackets off
   \repeat volta 2 {
-    \times 2/3 {d16[( e d])} {b8 c}|						%1
+    \tuplet 3/2 {d16[( e d])} {b8 c}|						%1
     e4 d8|									%2
     fis \appoggiatura g32 fis16 e fis8|						%3
     g( b) d,| 									%4
-    \times 2/3 {d16[( e d])} b8 c|						%5
+    \tuplet 3/2 {d16[( e d])} b8 c|						%5
     cis( d) g|									%6
     <d b> <c a> <b g>|								%7
     <a fis>4 r8|									%8
@@ -93,11 +98,11 @@ upperVoice = \relative c''{
     g4 r8|									%32
   }										%end 4th repeat
 
-  \times 2/3 {d16[( e d])} {b8 c}|						%33 33 to 48 == 1 to 16
+  \tuplet 3/2 {d16[( e d])} {b8 c}|						%33 33 to 48 == 1 to 16
   e4 d8|									%34
   fis \appoggiatura g32 fis16 e fis8|						%35
   g( b) d,| 									%36
-  \times 2/3 {d16[ e d]} b8 c|							%37
+  \tuplet 3/2 {d16[ e d]} b8 c|							%37
   cis( d) g|									%38
   <d b> <c a> <b g>|								%39
   <a fis>4 r8|									%40
@@ -193,8 +198,13 @@ lowerVoice = \relative c''{
       \lowerVoice
     }
   >>
-  \midi { \tempo 4=84}
+
+  \midi {
+    \tempo 4 = 84
+  }
+
+
   \layout {
-    %linewidth = 455.244096\pt
+    %line-width = 455.244096\pt
   }
 }

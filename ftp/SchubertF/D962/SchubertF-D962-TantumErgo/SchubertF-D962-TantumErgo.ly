@@ -2319,7 +2319,7 @@ noteContra = {
       \new Staff << \noteTromboniB \dynPartTromboniB >>
     >>
     \new ChoirStaff
-    \relative <<
+    \relative do' <<
       \new Voice = "soprano" << \noteSoprano \dynPartCoro >>
       \new Lyrics \lyricsto "soprano" \poemeA
 

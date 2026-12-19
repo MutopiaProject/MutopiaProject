@@ -17,10 +17,14 @@
   lastupdated = "2005-01-09"
 
   footer = "Mutopia-2005/01/18-524"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 
 }
-\version "2.4.0"
+\version "2.26.0"
 
 %{
 Words include `Crown him with many crowns'
@@ -142,7 +146,7 @@ accomp=\chordmode {
   f:m7 bes es
 
   es2 |
-  as es bes:sus bes4 bes4:7 |
+  as es bes:5 bes4 bes4:7 |
   es1*2
 }
 
@@ -160,12 +164,15 @@ accomp=\chordmode {
   >>
   \layout {
     %indent = 0.0 \mm
-    %linewidth= 140.0\mm
+    %line-width= 140.0\mm
     \context {
       \Staff \remove "Time_signature_engraver"
     }
   }
+
   \midi {
     \tempo 2 = 100
   }
+
+
 }
