@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-20 15:14-0800\n"
+"POT-Creation-Date: 2026-12-20 21:38-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2588,7 +2588,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:194
+#: development.texi:197
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -2603,11 +2603,13 @@ msgid ""
 "and the PO files, where the new and changed text shows in English until a "
 "translator updates it.  @samp{msginit --input=doc/po/mutopia.pot "
 "--locale=@var{lang} --output-file=doc/po/@var{lang}.po} starts a new "
-"language."
+"language of the manual.  A language of the website needs an entry in the "
+"languages of @file{site/haunt.scm} and the text of its pages in "
+"@file{site/translations/@var{lang}.scm} (@pxref{Website})."
 msgstr ""
 
 #. type: Plain text
-#: development.texi:206
+#: development.texi:209
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and "
@@ -2686,7 +2688,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:271 building.texi:272
+#: building.texi:24 building.texi:287 building.texi:288
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -2967,30 +2969,32 @@ msgstr ""
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
-"for the book, and hidden files go beside the page, where the relative links "
-"of the description lead.  In place of each other LilyPond file goes an SVG "
-"image of the same name, which LilyPond engraves from it and crops to the "
-"music, for the description to show, as the notes of mozstrq show their "
-"bars.  The PDFs of the book of the collection go there too, and the page "
-"links them between the description and the pieces (@pxref{Books})."
+"for the book, and hidden files go beside the English page, where the "
+"relative links of the description lead from the page in every language.  In "
+"place of each other LilyPond file goes an SVG image of the same name, which "
+"LilyPond engraves from it and crops to the music, for the description to "
+"show, as the notes of mozstrq show their bars.  The PDFs of the book of the "
+"collection go there too, and the page links them between the description and "
+"the pieces (@pxref{Books})."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:232
+#: building.texi:233
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on "
 "@url{http://localhost:8000}, or on another port with @samp{make serve "
 "SERVE_PORT=@var{port}}, and @samp{make install prefix=@var{dir}} copies it "
 "into @var{dir}.  @code{SITE_URL} is the scheme and host of the site, which "
-"the links of the feed give, and @code{SITE_PATH} the path of the site under "
-"its host, ending with a slash, such as @samp{/MutopiaProject/} for a project "
-"site on GitHub Pages.  The ids of the feed and its entries do not depend on "
-"them, so that they stay when the site moves.  @samp{make help} lists the "
-"targets and the variables."
+"the links of the feed and the links in the head of each page to its "
+"translations give, and @code{SITE_PATH} the path of the site under its host, "
+"ending with a slash, such as @samp{/MutopiaProject/} for a project site on "
+"GitHub Pages.  The ids of the feed and its entries do not depend on them, so "
+"that they stay when the site moves.  @samp{make help} lists the targets and "
+"the variables."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:244
+#: building.texi:247
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3002,21 +3006,22 @@ msgid ""
 "results.  As the words are typed, the browser suggests the names of the "
 "composers, instruments, styles, and collections that have pages, from a "
 "@code{datalist} in the page.  The form of the home page has a button, which "
-"opens the search page."
+"opens the search page.  Pagefind indexes the pages of each language apart, "
+"and the search page of a language finds the pages in that language."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:250
+#: building.texi:253
 msgid ""
-"Each page but this manual holds speculation rules, with which a browser that "
-"supports them, such as Chrome, fetches a page of the site when the pointer "
-"rests on a link to it, so that the page opens faster.  The rules match only "
-"the addresses that end with a slash, which the pages have and the files of "
-"the pieces do not."
+"Each page holds speculation rules, with which a browser that supports them, "
+"such as Chrome, fetches a page of the site when the pointer rests on a link "
+"to it, so that the page opens faster.  The rules match only the addresses "
+"that end with a slash, which the pages have and the files of the pieces do "
+"not."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:263
+#: building.texi:266
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3031,17 +3036,33 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:270
+#: building.texi:278
 msgid ""
-"The website includes this manual as one HTML page at @file{manual/}.  After "
-"@file{doc/Makefile} builds and checks the manual (@pxref{Manual}), "
-"@command{makeinfo} builds the page with the stylesheet, the theme button, "
-"the menu, and the footer of the other pages in its @code{EXTRA_HEAD}, "
-"@code{AFTER_BODY_OPEN}, and @code{PRE_BODY_CLOSE} variables."
+"The website has each page in every language that @file{site/haunt.scm} "
+"lists: in English at the top of the site, and in another language under its "
+"directory, such as @file{zh-cn/}.  Beside the theme button, the header of "
+"every page has a menu of the languages, which links to the page in each.  "
+"The text of the pages goes through @code{translate}, which takes the "
+"translation from @file{site/translations/@var{lang}.scm} and leaves the text "
+"in English where it has none, and @code{translate-nodes} puts links into a "
+"translated sentence.  The data of the catalog, such as the titles of the "
+"pieces and the names of the composers, stays as it is, and so do the "
+"messages of @file{site/static/js/search.js}."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:285
+#: building.texi:286
+msgid ""
+"The website includes this manual as one HTML page at @file{manual/} in each "
+"language.  After @file{doc/Makefile} builds and checks the manual and its "
+"translations (@pxref{Manual}), @file{site/haunt.scm} runs @command{makeinfo} "
+"on the translation of each language, or on the English manual for a language "
+"without one, and puts the body of its HTML, which @command{makeinfo} writes "
+"as XML, in the layout of the other pages."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:301
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

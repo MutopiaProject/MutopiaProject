@@ -191,7 +191,10 @@ After a change of the English text, @samp{make --directory=doc
 update-po} updates the template and the PO files, where the new and
 changed text shows in English until a translator updates it.
 @samp{msginit --input=doc/po/mutopia.pot --locale=@var{lang}
---output-file=doc/po/@var{lang}.po} starts a new language.
+--output-file=doc/po/@var{lang}.po} starts a new language of the manual.
+A language of the website needs an entry in the languages of
+@file{site/haunt.scm} and the text of its pages in
+@file{site/translations/@var{lang}.scm} (@pxref{Website}).
 
 A translation keeps code and other literal text in English and
 translates a node name the same way wherever it appears, since the menus

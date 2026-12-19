@@ -39,7 +39,9 @@ MAKEFLAGS += --no-builtin-rules --no-builtin-variables
 DIST ?= dist
 # Intermediate files: stamps, metadata, logs, and the catalog
 BUILD ?= build
-# Scheme and host of the site, without SITE_PATH, for the feed
+# Scheme and host of the site, without SITE_PATH, for full addresses: the
+# links of the feed and the links in the head of each page to its
+# translations
 SITE_URL ?= https://www.mutopiaproject.org
 # Path of the site under its host, ending with a slash, such as
 # /MutopiaProject/ for a GitHub Pages project site without a custom domain
