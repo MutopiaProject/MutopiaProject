@@ -7,13 +7,11 @@
   instrument = "Timpani in E/H"
 }
 
-basedir = "../"
-mvmt = "mvmt1"
-\include #(string-append basedir mvmt "/timpani.ily")
-\include #(string-append basedir mvmt "/global.ily")
+\include "../mvmt1/timpani.ily"
+\include "../mvmt1/global.ily"
 
 \bookpart {
-  \include #(string-append basedir mvmt "/header.ily")
+  \include "../mvmt1/header.ily"
   \score {
     \context Staff = "timpani"
     <<
@@ -23,12 +21,11 @@ mvmt = "mvmt1"
   }
 }
 
-mvmt = "mvmt3"
-\include #(string-append basedir mvmt "/timpani.ily")
-\include #(string-append basedir mvmt "/global.ily")
+\include "../mvmt3/timpani.ily"
+\include "../mvmt3/global.ily"
 
 \bookpart {
-  \include #(string-append basedir mvmt "/header.ily")
+  \include "../mvmt3/header.ily"
   \score {
     \context Staff = "timpani"
     <<
