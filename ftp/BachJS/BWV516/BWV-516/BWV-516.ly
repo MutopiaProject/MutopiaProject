@@ -15,7 +15,8 @@
   maintainer	    = "Steven McDougall"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
-  footer 	    = "Mutopia-2009/01/12-1622"
+  publishDate       = "2009-01-12"
+  mutopiaId         = "1622"
 
   tagline = \markup
   {
@@ -45,7 +46,7 @@
             \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org
           }
           %	  by \maintainer \hspace #-1.0 .
-          \hspace #0.5 Reference: \footer
+          \hspace #0.5 Reference: \concat { \publishDate "/" \mutopiaId }
         }
       }
       \line

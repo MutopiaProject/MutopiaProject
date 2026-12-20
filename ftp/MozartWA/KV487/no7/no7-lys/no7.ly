@@ -73,6 +73,7 @@ hornII =  \relative c' {
   }
   \header {
     piece = "No. 7. Adagio"
-    footer = "Mutopia-2004/01/12-396"
+    publishDate = "2004-01-12"
+    mutopiaId = "396"
   }
 }

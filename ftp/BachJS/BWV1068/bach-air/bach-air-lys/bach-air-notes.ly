@@ -16,7 +16,8 @@
   maintainerWeb     = "http://pobox.com/~jeff.covey/"
   lastupdated       = "2006-08-16"
 
-  footer = "Mutopia-2008/10/28-242"
+  publishDate = "2008-10-28"
+  mutopiaId = "242"
   tagline = ""
 }
 

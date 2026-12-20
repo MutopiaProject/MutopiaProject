@@ -62,7 +62,8 @@ rightAlignMark = #(define-music-function (parser location text padding ) (string
     }
   }
   license = "CC-BY-SA-4.0"
-  footer = "Mutopia-2006/08/21-808"
+  publishDate = "2006-08-21"
+  mutopiaId = "808"
 }
 
 top = \relative c

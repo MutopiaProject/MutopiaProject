@@ -64,7 +64,8 @@
   mutopiastyle = "Modern"
   maintainer = "SZERVÁC Attila"
   maintainerWeb = "http://321.hu"
-  mutopiafooter = "Mutopia-2007/11/14-1160"
+  publishDate = "2007-11-14"
+  mutopiaId = "1160"
   moreInfo = "The composer has licensed this piece jointly under the GPLv3 and Creative Commons Attribution-ShareAlike 3.0 licenses, and it may be distributed under the terms of either."
 }
 
