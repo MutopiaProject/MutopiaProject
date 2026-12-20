@@ -678,26 +678,3 @@ dynamics = {
     }
   }
 }
-\score {
-  \context PianoStaff <<
-    \context Staff=upper  \melodie \dynamics
-    \middle \dynamics
-
-    \context Staff=lower <<
-      \basse \dynamics
-    >>
-
-  >>
-  \midi {
-    \tempo 4=76
-    \context {
-      \type "Performer_group_performer"
-      \name Dynamics
-    }
-
-    \context {
-      \PianoStaff
-      \accepts Dynamics
-    }
-  }
-}
