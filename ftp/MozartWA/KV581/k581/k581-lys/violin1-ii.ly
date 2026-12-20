@@ -40,7 +40,7 @@ violinISecondMov =  \relative fis' {
   | a,8 e''4(  d16[ cis]  b[ a g  b)]
   | b[( a g  fis)] fis4 r
   | a8[( d cis g fis  b)]
-  | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
+  | a[ e16.(\turn fis32] a8 g4  fis8) ~
   | fis32[( b a g]  fis[ a g  e)]
   <<
     { d4(  fis8[ e16.  d32)] }
@@ -116,7 +116,7 @@ violinISecondMov =  \relative fis' {
   | a,8 e''4(  d16[  cis)]  b[( a g  b)]
   | b[( a g  fis)] fis4 r
   | a8[( d cis g fis  b)]
-  | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
+  | a[ e16.(\turn fis32] a8 g4  fis8) ~
   | fis32[( b a g]  fis[ a g  e)]
   << { d4(  fis8[ e16.  d32)] } \\ { s8 \lowerScript s8\turn s4 } >>
   | \times 2/3 {
