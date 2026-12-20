@@ -280,6 +280,19 @@
                                    ,(language-ref lang 'name)))))
                        (map car languages)))))
 
+;; Link of the main menu to the section DIR, with the text LABEL, on the
+;; page FILE-NAME.  aria-current marks the link as the page itself on the
+;; first page of the section, and as the section of the page on any other
+;; page in it.
+(define (menu-link file-name dir label)
+  `(a (@ (href ,(page-url dir ""))
+         ,@(cond ((equal? file-name (string-append dir "/index.html"))
+                  '((aria-current "page")))
+                 ((string-prefix? (string-append dir "/") file-name)
+                  '((aria-current "true")))
+                 (else '())))
+      ,(translate label)))
+
 ;; Header of the page FILE-NAME
 (define (header file-name)
   `(header
@@ -296,14 +309,14 @@
     ,(language-menu file-name)
     " "
     (nav (@ (aria-label ,(translate "Main")))
-         (a (@ (href ,(page-url "composer/"))) ,(translate "Composers")) " "
-         (a (@ (href ,(page-url "instrument/"))) ,(translate "Instruments")) " "
-         (a (@ (href ,(page-url "style/"))) ,(translate "Styles")) " "
-         (a (@ (href ,(page-url "collection/"))) ,(translate "Collections")) " "
-         (a (@ (href ,(page-url "typesetter/"))) ,(translate "Typesetters")) " "
-         (a (@ (href ,(page-url "latest/"))) ,(translate "Latest")) " "
-         (a (@ (href ,(page-url "search/"))) ,(translate "Search")) " "
-         (a (@ (href ,(page-url "manual/"))) ,(translate "Manual")))))
+         ,(menu-link file-name "composer" "Composers") " "
+         ,(menu-link file-name "instrument" "Instruments") " "
+         ,(menu-link file-name "style" "Styles") " "
+         ,(menu-link file-name "collection" "Collections") " "
+         ,(menu-link file-name "typesetter" "Typesetters") " "
+         ,(menu-link file-name "latest" "Latest") " "
+         ,(menu-link file-name "search" "Search") " "
+         ,(menu-link file-name "manual" "Manual"))))
 
 (define (footer)
   `(footer (@ (class "meta"))
