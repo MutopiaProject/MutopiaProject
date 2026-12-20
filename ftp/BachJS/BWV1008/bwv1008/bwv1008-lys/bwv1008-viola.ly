@@ -5,13 +5,13 @@
   subsubtitle = "Transposed for viola"
 }
 
-\include "bwv-1008-1/bwv-1008-1.ly"
-\include "bwv-1008-2/bwv-1008-2.ly"
-\include "bwv-1008-3/bwv-1008-3.ly"
-\include "bwv-1008-4/bwv-1008-4.ly"
-\include "bwv-1008-5-1/bwv-1008-5-1.ly"
-\include "bwv-1008-5-2/bwv-1008-5-2.ly"
-\include "bwv-1008-6/bwv-1008-6.ly"
+\include "parts/bwv-1008-1.ily"
+\include "parts/bwv-1008-2.ily"
+\include "parts/bwv-1008-3.ily"
+\include "parts/bwv-1008-4.ily"
+\include "parts/bwv-1008-5-1.ily"
+\include "parts/bwv-1008-5-2.ily"
+\include "parts/bwv-1008-6.ily"
 
 \paper {
   ragged-last-bottom = ##f
