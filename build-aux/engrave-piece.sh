@@ -68,7 +68,8 @@ name=${piece##*/}
 src=ftp/$piece
 
 # Functions that find the LilyPond files, versions, and scores of a piece,
-# and whether it sets a composer
+# and whether it sets a composer, which the piece command of the flake
+# shares
 # shellcheck source=build-aux/piece-files.sh
 source "$(dirname -- "${BASH_SOURCE[0]}")/piece-files.sh"
 
