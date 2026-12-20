@@ -38,33 +38,18 @@ tree, so that an untracked file in the directory of a piece, such as a
 log, goes into the published archive of its sources, where @samp{nix
 build} sees only the files that Git tracks.
 
-The scores of a piece are @file{@var{X}/@var{X}.ly} or
-@file{@var{X}/@var{X}-lys/@var{X}.ly} for a piece directory @var{X}
-unless another file of the piece includes it, or else each @file{.ly}
-file at the top of the piece or of its @file{-lys} directory that no
-file of the piece includes, other than a header such as
-@file{Mutopia-Header.ly}.  LilyPond runs on each in its directory.
-
-A piece that this rule does not fit lists its scores in a file named
-@file{scores} in the piece directory, one per line: a LilyPond file
-relative to the @file{-lys} directory of the piece, which LilyPond runs
-in, then optionally the name of the output, by default the file without
-@file{.ly}, and options of the form @option{-d@var{name}=@var{value}}.
-Empty lines and lines that begin with @samp{#} are left out.  A piece
-whose score and parts are in the directory @file{2} of its @file{-lys}
-directory, for example, lists them so:
-
-@example
-2/score.ly score
-2/violin1.ly violin1
-2/violin2.ly violin2
-2/viola.ly viola
-2/violoncello.ly violoncello
-@end example
-
-The @file{-lys} directory of a piece can be a symbolic link to that of
-another piece, so that the pieces of an opus share one copy of their
-sources, and the @file{scores} file of each names its own scores.
+The scores of a piece are the files that LilyPond runs on: each
+@file{.ly} file at the top of the piece or of its @file{-lys} directory,
+or in the @file{parts} directory of either, whose name no
+@code{\include} of the piece gives, other than a header such as
+@file{Mutopia-Header.ly}.  LilyPond runs on each in its own directory.
+@file{@var{X}/@var{X}.ly} or @file{@var{X}/@var{X}-lys/@var{X}.ly} for a
+piece directory @var{X} comes first, then the files at the top, then
+those in @file{parts}, and the first gives the preview of the piece and
+its header fields.  The output of each score takes the name of its file
+without @file{.ly}, and two scores with the same name fail the piece.  A
+file meant only to be included, such as the music of one movement, takes
+the extension @file{.ily}, so that it never becomes a score.
 
 A piece that gives one PDF of each paper size publishes
 @file{@var{X}-a4.pdf} and @file{@var{X}-let.pdf}, and one that gives

@@ -16,21 +16,13 @@
 # NAME is the last component of PIECE.  PostScript is no longer published.
 #
 # The scores of the piece are the files that LilyPond runs on, each named
-# by its file name without .ly: X/X.ly or X/X-lys/X.ly for a piece
-# directory X unless another file of the piece includes it, or else each
-# .ly file at the top of the piece or of its -lys directory that no file
-# of the piece includes, other than a header such as Mutopia-Header.ly.
-# LilyPond runs on each in its own directory.  A piece that this rule does
-# not fit lists its scores in a file named scores in the piece directory,
-# one per line: a LilyPond file relative to the -lys directory of the
-# piece, which LilyPond runs in, then optionally the name of the output,
-# by default the file without .ly, and options of the form -dNAME=VALUE,
-# as in
-#
-#   Lully/Opera/LWV56Psyche/part.ly LWV56Psyche-voix -dpart=voix
-#
-# Empty lines and lines that begin with # are left out.  An output name
-# with a directory, such as 1/score, keeps it in the archives.
+# by its file name without .ly: each .ly file at the top of the piece or
+# of its -lys directory, or in the parts directory of either, whose name
+# no \include of the piece gives, other than a header such as
+# Mutopia-Header.ly.  LilyPond runs on each in its own directory.  X/X.ly
+# or X/X-lys/X.ly for a piece directory X comes first, then the files at
+# the top, then those in parts, so that the main score gives the preview
+# and the header fields.  Two scores with the same name fail the piece.
 #
 # For a piece whose files set no composer, LilyPond includes
 # catalog/composers.ily before each score, which gives each header the
@@ -196,65 +188,39 @@ version_of() {
   sed --quiet --regexp-extended "/${version_re}/{s/${version_re}.*/\\2/p;q}" "$1"
 }
 
-# Files that LilyPond runs on: X/X.ly or X/X-lys/X.ly for a piece
-# directory X unless another file of the piece includes it, or else each
-# .ly file at the top of the piece or of its -lys directory that no file
-# of the piece includes, other than a header such as Mutopia-Header.ly, in
-# the same order in every locale
+# Files that LilyPond runs on: each .ly file at the top of the piece or of
+# its -lys directory, or in the parts directory of either, whose name no
+# \include of the piece gives, other than a header such as
+# Mutopia-Header.ly, with X/X.ly or X/X-lys/X.ly for a piece directory X
+# first and the files at the top before those in parts, each group in the
+# same order in every locale
 entries_of() {
   local dir=$1 base=${1##*/} included file entry
   included=$(sources_under "$dir" |
     xargs --no-run-if-empty --delimiter='\n' \
       grep --only-matching --no-filename --extended-regexp '\\include[[:space:]]+"[^"]+"' |
     sed --regexp-extended 's/.*"([^"]+)"$/\1/; s#.*/##' | LC_ALL=C sort --unique) || true
-  for file in "$dir/$base.ly" "$dir/$base-lys/$base.ly"; do
-    if [[ -f $file ]] && ! grep --quiet --line-regexp --fixed-strings -- "$base.ly" <<<"$included"; then
-      printf '%s\n' "$file"
-      return 0
-    fi
-  done
-  while IFS= read -r file; do
+  {
+    printf '%s\n' "$dir/$base.ly" "$dir/$base-lys/$base.ly"
+    printf '%s\n' "$dir"/*.ly "$dir"/*-lys/*.ly | LC_ALL=C sort
+    printf '%s\n' "$dir"/parts/*.ly "$dir"/*-lys/parts/*.ly | LC_ALL=C sort
+  } | awk '!seen[$0]++' | while IFS= read -r file; do
     entry=${file##*/}
     if [[ -f $file && ${entry,,} != *header* ]] &&
       ! grep --quiet --line-regexp --fixed-strings -- "$entry" <<<"$included"; then
       printf '%s\n' "$file"
     fi
-  done < <(printf '%s\n' "$dir"/*.ly "$dir"/*-lys/*.ly | LC_ALL=C sort)
+  done
 }
 
 # Scores of the piece, as in the comment at the top, one per line with tabs
 # between the directory that LilyPond runs in, the file, the output name,
-# the key of the seed of the PDF, and the options
+# and the key of the seed of the PDF
 scores_of() {
-  local dir=$1 lys=$1/${1##*/}-lys file output options
-  if [[ -f $dir/scores ]]; then
-    # Last line too, even without a newline
-    while read -r file output options || [[ -n $file ]]; do
-      [[ -n $file && $file != '#'* ]] || continue
-      # Options right after the file, without an output name
-      if [[ $output == -* ]]; then
-        options="$output${options:+ $options}"
-        output=
-      fi
-      output=${output:-${file%.ly}}
-      printf '%s\t%s\t%s\t%s\t%s\n' "$lys" "$file" "$output" "${lys#"$dir"/}/$file $output" "$options"
-    done <"$dir/scores"
-  else
-    entries_of "$dir" | while IFS= read -r file; do
-      output=${file##*/}
-      printf '%s\t%s\t%s\t%s\t\n' "${file%/*}" "${file##*/}" "${output%.ly}" "${file#"$dir"/}"
-    done
-  fi
-}
-
-# Whether a listed score has an output name that stays in the output
-# directory, neither absolute nor going up, and only -d options
-contained() {
-  local output=$1 option
-  shift
-  [[ $output != /* && /$output/ != */../* ]] || return 1
-  for option; do
-    [[ $option == -d?* ]] || return 1
+  local dir=$1 file output
+  entries_of "$dir" | while IFS= read -r file; do
+    output=${file##*/}
+    printf '%s\t%s\t%s\t%s\n' "${file%/*}" "${file##*/}" "${output%.ly}" "${file#"$dir"/}"
   done
 }
 
@@ -391,8 +357,12 @@ elif [[ $(series_of "$lowest") != "$series" || $(series_of "${declared##*$'\n'}"
 fi
 
 mapfile -t scores < <(scores_of "$dir")
+duplicates=$(printf '%s\n' "${scores[@]}" | cut --fields=3 | LC_ALL=C sort | uniq --repeated)
 if ((${#scores[@]} == 0)); then
   printf 'no file to engrave\n' >>"$log"
+  status=failed
+elif [[ -n $duplicates ]]; then
+  printf 'scores with the same name: %s\n' "${duplicates//$'\n'/ }" >>"$log"
   status=failed
 fi
 
@@ -429,13 +399,7 @@ first=
 earliest=
 if [[ $status == ok ]]; then
   for score in "${scores[@]}"; do
-    IFS=$'\t' read -r root file output key options <<<"$score"
-    read -ra extra <<<"$options"
-    if ! contained "$output" "${extra[@]}"; then
-      printf 'scores: %s %s %s: the output name must be relative without .., and the options -d options\n' "$file" "$output" "$options" >>"$log"
-      status=failed
-      break
-    fi
+    IFS=$'\t' read -r root file output key <<<"$score"
     for paper in a4 letter; do
       # Seed of the name of the temporary file of LilyPond, from which and
       # SOURCE_DATE_EPOCH Ghostscript derives the ID of the PDF: the same on
@@ -448,13 +412,13 @@ if [[ $status == ok ]]; then
         [[ -n $first ]] || opts+=(--define-default=preview)
       fi
       tag=${paper/letter/let}
-      mkdir --parents -- "$(dirname -- "$work/$tag/$output")"
+      mkdir --parents -- "$work/$tag"
       [[ $paper != a4 ]] || mapfile -t before < <(find "$work/a4" -name '*.header' | LC_ALL=C sort)
       # Own TMPDIR, so that pieces engraved in parallel share no temporary
       # file
       if ! (cd -- "$root" &&
         SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
-          lilypond "${opts[@]}" "${extra[@]}" "${catalog_opts[@]}" \
+          lilypond "${opts[@]}" "${catalog_opts[@]}" \
           --output="$work/$tag/$output" "$file" </dev/null) 2>>"$log"; then
         status=failed
         break 2
