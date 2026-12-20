@@ -271,10 +271,12 @@ header of every page has a menu of the languages, which links to the
 page in each.  The text of the pages goes through @code{translate},
 which takes the translation from @file{site/translations/@var{lang}.scm}
 and leaves the text in English where it has none, and
-@code{translate-nodes} puts links into a translated sentence.  The data
+@code{translate-nodes} puts links into a translated sentence.  The names
+of the instruments and the styles go through @code{translate} too, and
+so does each message of @file{site/static/js/search.js}, which the
+script takes from a data attribute of the search page.  The other data
 of the catalog, such as the titles of the pieces and the names of the
-composers, stays as it is, and so do the messages of
-@file{site/static/js/search.js}.
+composers, stays as it is.
 
 The website includes this manual as one HTML page at @file{manual/} in
 each language.  After @file{doc/Makefile} builds and checks the manual

@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-20 21:40-0800\n"
+"POT-Creation-Date: 2026-12-20 21:41-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -3112,7 +3112,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:287 building.texi:288
+#: building.texi:24 building.texi:289 building.texi:290
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3583,7 +3583,7 @@ msgstr ""
 "脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:278
+#: building.texi:280
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3592,20 +3592,23 @@ msgid ""
 "The text of the pages goes through @code{translate}, which takes the "
 "translation from @file{site/translations/@var{lang}.scm} and leaves the text "
 "in English where it has none, and @code{translate-nodes} puts links into a "
-"translated sentence.  The data of the catalog, such as the titles of the "
-"pieces and the names of the composers, stays as it is, and so do the "
-"messages of @file{site/static/js/search.js}."
+"translated sentence.  The names of the instruments and the styles go through "
+"@code{translate} too, and so does each message of @file{site/static/js/"
+"search.js}, which the script takes from a data attribute of the search "
+"page.  The other data of the catalog, such as the titles of the pieces and "
+"the names of the composers, stays as it is."
 msgstr ""
 "@file{site/haunt.scm} 中列出的每种语言，网站都有全部页面：英文页面位于网站根"
 "目录，其他语言的页面位于各自的目录下，例如 @file{zh-cn/}。每个页面的页头在主"
 "题按钮旁边都有一个语言菜单，链接到该页面的各个语言版本。页面文本会经过 "
 "@code{translate} 处理：它从 @file{site/translations/@var{lang}.scm} 读取译"
 "文，没有译文的文本保持英文。@code{translate-nodes} 则把链接插入翻译后的句子"
-"中。乐曲元数据和名录中的数据（例如乐曲标题和作曲家姓名）保持原样，@file{site/"
-"static/js/search.js} 中的提示信息也是如此。"
+"中。乐器和风格的名称同样经过 @code{translate} 处理，@file{site/static/js/"
+"search.js} 中的每条提示信息也是如此，脚本从搜索页面的 data 属性中读取它们。乐"
+"曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:286
+#: building.texi:288
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3621,7 +3624,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:301
+#: building.texi:303
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
