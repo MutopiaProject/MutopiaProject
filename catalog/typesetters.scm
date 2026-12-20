@@ -265,6 +265,7 @@
 (typesetter TokarskiT "Tomasz Tokarski" #:web "http://tomasztokarski.com")
 (typesetter TomasiM "Maurizio Tomasi"
             #:web "http://www.geocities.com/zio_tom78/")
+(typesetter Treble "Treble" #:web "https://treble-app.com")
 (typesetter TreutweinG "G. Treutwein")
 (typesetter TryonR "Robinson Tryon")
 (typesetter UberR "Ross Uber")
