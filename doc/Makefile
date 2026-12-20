@@ -3,7 +3,8 @@
 # Build of this manual into build/ with GNU Texinfo: Info and HTML with
 # makeinfo, and PDF with texi2pdf, which needs TeX.  makeinfo reports a
 # broken reference or menu as a warning and still succeeds, so a build or
-# check that warns fails here.
+# check that warns fails here.  Each output depends on this Makefile as
+# well, so that a change to its recipe rebuilds it.
 
 TEXI := $(wildcard *.texi)
 
@@ -37,11 +38,11 @@ clean:
 info_options :=
 html_options := --set-customization-variable HTML_ROOT_ELEMENT_ATTRIBUTES='lang="en"'
 
-build/mutopia.info build/mutopia.html: build/mutopia.%: $(TEXI)
+build/mutopia.info build/mutopia.html: build/mutopia.%: $(TEXI) Makefile
 	mkdir -p -- build
 	$(call run-makeinfo,--$* --no-split $($*_options) --output=$@)
 
 # Auxiliary files of TeX go to build/mutopia.t2d/
-build/mutopia.pdf: $(TEXI)
+build/mutopia.pdf: $(TEXI) Makefile
 	mkdir -p -- build
 	cd build && texi2pdf --batch --quiet --build=tidy ../mutopia.texi
