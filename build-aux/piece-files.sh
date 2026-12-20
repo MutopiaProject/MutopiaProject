@@ -1,8 +1,9 @@
 # shellcheck shell=bash
 # Functions that find the LilyPond files, versions, and scores of a piece,
-# and whether it sets a composer, which build-aux/engrave-piece.sh
-# sources.  It only defines functions and the pattern of a \version
-# statement.
+# and whether it sets a composer, which build-aux/engrave-piece.sh and the
+# piece command of the flake source, so that both engrave the same scores
+# in the same way.  It only defines functions and the pattern of a
+# \version statement.
 
 bom=$'\xef\xbb\xbf'
 version_re="^(${bom})?[[:space:]]*\\\\version[[:space:]]*\"([0-9]+(\\.[0-9]+)*)\""
@@ -15,7 +16,7 @@ series_of() {
 # LilyPond files under a path, without hidden and backup files, in the
 # same order in every locale
 sources_under() {
-  find "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
+  find -L "$1" -type f \( -name '*.ly' -o -name '*.ily' -o -name '*.lyi' \) ! -name '.*' | LC_ALL=C sort
 }
 
 # First version that a file declares
@@ -71,6 +72,6 @@ scores_of() {
 # commented out, as in the \header of a \bookpart.  Such a piece is
 # engraved without the catalog of composers.
 sets_composer() {
-  grep --recursive --quiet --extended-regexp --include='*.ly' --include='*.ily' \
+  grep --dereference-recursive --quiet --extended-regexp --include='*.ly' --include='*.ily' \
     --include='*.lyi' --exclude='.*' -- '^([^%]*[{[:space:]])?composer[[:space:]]*=' "$1"
 }
