@@ -449,18 +449,6 @@ their licenses."))
     (midi . "MIDI")
     (source . "LilyPond source")))
 
-;; Link to the copy of the source of PIECE, if a single LilyPond file, that
-;; site/site.mk writes with .txt appended for browsers to show as text, in
-;; parentheses after a space, which a translation may write otherwise
-(define (raw-source piece)
-  (let ((source (ref (ref piece 'files '()) 'source)))
-    (if (and source (string-suffix? ".ly" source))
-        (translate-nodes
-         " (~a)"
-         `(a (@ (href ,(string-append (file-url piece 'source) ".txt")))
-             ,(translate "raw")))
-        '())))
-
 (define license-names
   '(("CC0-1.0" . "Public domain (CC0 1.0)")
     ("CC-BY-4.0" . "Creative Commons Attribution 4.0")
@@ -598,8 +586,7 @@ their licenses."))
                                     ,(translate (cdr kind)))
                                  (span (@ (class "meta"))
                                        " " ,(ref (ref piece 'files) (car kind))
-                                       ", " ,(size-text (ref sizes (car kind))))
-                                 ,@(if (eq? (car kind) 'source) (raw-source piece) '()))))
+                                       ", " ,(size-text (ref sizes (car kind)))))))
                      download-labels)))
              (section
               (h2 (@ (data-pagefind-ignore "")) ,(translate "Details"))
