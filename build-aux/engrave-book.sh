@@ -9,7 +9,8 @@
 #
 # LilyPond takes the score files that the book names from LYDIR, where
 # engrave-piece.sh keeps the copy of each piece that it compiled, and
-# includes catalog/composers.ily, with the options of engrave-piece.sh for
+# includes catalog/footer.ily, as engrave-piece.sh does for every piece,
+# and catalog/composers.ily, with the options that engrave-piece.sh gives
 # a piece whose files set no composer, so that such a piece comes out in
 # the book as in its own PDFs.
 #
@@ -73,7 +74,9 @@ if [[ $status == ok ]]; then
       SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
         lilypond --loglevel=WARNING --define-default=no-point-and-click \
         --define-default=random-seed="$seed" --define-default=paper-size="$paper" \
-        --include="$lydir" --include="$catalog" --define-default=include-settings=composers.ily \
+        --include="$lydir" --include="$catalog" \
+        --define-default=include-settings="$catalog/footer.ily" \
+        --define-default=include-settings="$catalog/composers.ily" \
         --output="$work/$tag/$key" book.ly </dev/null) 2>>"$log"; then
       status=failed
       break

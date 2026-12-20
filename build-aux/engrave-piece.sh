@@ -37,6 +37,25 @@
 # that the source compiles without the catalog.  The piece fails when the
 # catalog lacks such a key, or when no file has such a line for it.
 #
+# For every piece, LilyPond also includes catalog/footer.ily before each
+# score, which gives a header that sets no tagline of its own the footer
+# of the Mutopia Project, made from its fields.  Each score file of the
+# published source gets the footer that it printed as the tagline of a
+# \header block after its first \version statement outside comments, or at
+# its top when it has none, when its line holds more than the statement
+# and comments that end there, or when a \book block, an \include, or an
+# open brace or << comes before it, written as LilyPond source, so that it
+# prints the same footer.  At the top, the block follows the line
+# comments that start the file, with any blank lines among them, such as
+# one that sets the mode of Emacs.  The piece fails when a score file prints
+# different footers, when a book prints another footer or none after
+# LilyPond read another score file that printed one, whose block in the
+# published source can take the place of that of the book, or when the
+# published source has no file at the path of a score file that printed
+# one.  LilyPond does not list the files that a cloned parser reads, as
+# the include functions of some pieces do, so the second check misses a
+# score file read that way.
+#
 # It then writes the metadata of the piece to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
 # with the path, name, and status of the piece, the LilyPond versions,
@@ -81,8 +100,8 @@ epoch=315532800
 # Time zone of the times that zip records, the same on every machine
 export TZ=UTC
 
-# Catalog of the composers, as LilyPond finds it from the directory of a
-# score
+# Full path of catalog/, from which LilyPond includes composers.ily and
+# footer.ily in the directory of a score
 catalog=$PWD/catalog
 
 # Header fields that the site reads, which prefers a field mutopiaX to X
@@ -107,7 +126,14 @@ mutopia_fields=(title composer opus poet lyricist instrument style source
 # one comes before the headers of the book, as for the title of a score.
 # The keys that catalog/composers.ily looked up go to
 # NAME.catalog-composers, one per line with a tab and the name, which is
-# empty for a key that the catalog lacks.
+# empty for a key that the catalog lacks, and the LilyPond source of the
+# last footer that catalog/footer.ily printed for the book goes to
+# NAME.footer, after which it is forgotten, so that the next book writes
+# only its own.  An empty NAME.footers-differ is written when the
+# bookparts of the book, or of one before it, printed different footers.
+# The files that LilyPond read before it wrote the book go to
+# NAME.sources, one per line, by the paths that ly:source-files gives,
+# which leave out those that a cloned parser read.
 header_text=$(
   cat <<'EOF'
 (use-modules (srfi srfi-1))
@@ -171,7 +197,22 @@ header_text=$(
                        (for-each
                         (lambda (entry)
                           (format port "~a\t~a\n" (car entry) (or (cdr entry) "")))
-                        used)))))))
+                        used)))))
+   (let ((footer (ly:parser-lookup 'mutopia-footer-used)))
+     (if (string? footer)
+         (write-file "footer"
+                     (lambda (port)
+                       (display footer port)
+                       (newline port))))
+     (ly:parser-define! 'mutopia-footer-used #f))
+   (if (eq? #t (ly:parser-lookup 'mutopia-footers-differ))
+       (write-file "footers-differ" (lambda (port) #t)))
+   (write-file "sources"
+               (lambda (port)
+                 (for-each (lambda (file)
+                             (display file port)
+                             (newline port))
+                           (ly:source-files))))))
 EOF
 )
 
@@ -226,6 +267,45 @@ publish() {
   fi
 }
 
+# Prints each score file that the file FOOTERS names with footers that
+# differ.  FOOTERS has lines of the path of a score file, a tab, and a file
+# with a footer that the score file printed.
+differing_footers() {
+  local path footer
+  local -A seen=()
+  while IFS=$'\t' read -r path footer; do
+    if [[ -z ${seen[$path]:-} ]]; then
+      seen[$path]=$footer
+    elif ! cmp --silent -- "${seen[$path]}" "$footer"; then
+      printf '%s\n' "$path"
+    fi
+  done <"$1" | LC_ALL=C sort --unique
+}
+
+# Prints each score file with a book that LilyPond wrote after it read
+# another score file that printed a footer, when the book printed another
+# footer or none, a tab, and the other score file, whose \header block
+# with its footer in the published source can take the place of that of
+# the book.  The file FOOTERS has lines of the path of a score file, a
+# tab, and a file with a footer that the score file printed.  The file
+# READS has lines of the path of a score file, a tab, and the path of a
+# file that LilyPond read before it wrote a book of the score file, both
+# relative to the piece, then a tab and the file with the footer of the
+# book when it printed one.
+read_footers() {
+  local path footer source
+  local -A footer_of=()
+  while IFS=$'\t' read -r path footer; do
+    [[ -n ${footer_of[$path]:-} ]] || footer_of[$path]=$footer
+  done <"$1"
+  while IFS=$'\t' read -r path source footer; do
+    if [[ $source != "$path" && -n ${footer_of[$source]:-} ]] &&
+      { [[ -z $footer ]] || ! cmp --silent -- "$footer" "${footer_of[$source]}"; }; then
+      printf '%s\t%s\n' "$path" "$source"
+    fi
+  done <"$2" | LC_ALL=C sort --unique
+}
+
 # Header fields of the published source in the LilyPond files under DIR.
 # Each line that sets a field mutopiaX to a string goes, unless a file of
 # the piece refers to the field, as \mutopiatitle or header:mutopiatitle,
@@ -233,18 +313,141 @@ publish() {
 # opening brace.  A line mutopiacomposer = "KEY" whose key has a name in
 # the file NAMES, of lines of a key, a tab, and a name quoted for a
 # LilyPond string, becomes composer = "NAME", with its indentation and
-# line ending.  Prints the key of each such line.
+# line ending.  Each file that the file FOOTERS names, in lines of its
+# path under DIR, a tab, and a file with the LilyPond source of the footer
+# that catalog/footer.ily printed for it as a score, gets a \header block
+# that sets that footer as its tagline, so that it prints the same footer
+# without catalog/footer.ily.  The block goes after the first \version
+# statement of the file outside comments, or at the top of the file when
+# the file has no such statement, when the line of the statement holds
+# more than the statement and comments that end there, or when a \book
+# block, which copies the header in effect where it starts, an \include,
+# or an open brace or << comes before it, so that the block is at the top
+# level before any \book block.  At the top, the block follows the line
+# comments that start the file, with any blank lines among them, such as
+# one that sets the mode of Emacs, which works only on the first line.
+# The block has the line ending of the line that it follows, or else of
+# the first line, and a blank line separates it from the lines next to it.
+# Prints the key of each mutopiacomposer line whose key has a name, and
+# tagline, a tab, and the path under DIR of each file that gets a footer.
 publish_headers() {
-  local dir=$1 names=$2 file kept
+  local dir=$1 names=$2 footers=$3 file kept path footer at top
+  local -A footer_of=()
+  while IFS=$'\t' read -r path footer; do
+    [[ -n ${footer_of[$path]:-} ]] || footer_of[$path]=$footer
+  done <"$footers"
   kept=$(grep --recursive --no-filename --only-matching --extended-regexp \
     '(\\|header:)mutopia[[:alpha:]]+' -- "$dir" | sed --regexp-extended 's/^(\\|header:)//' |
     LC_ALL=C sort --unique | tr '\n' ' ') || true
   while IFS= read -r file; do
+    path=${file#"$dir"/}
+    footer=${footer_of[$path]:-}
+    # Line that the header follows: that of the first \version statement
+    # outside comments, unless that line holds more than the statement and
+    # comments that end there, or a \book block, an \include, or an open
+    # brace or << comes before it, and else the last of the line comments
+    # that start the file, if any
+    at=
+    [[ -z $footer ]] || at=$(BOM=$bom VERSION=$version_re awk '
+      {
+        line = $0
+        if (FNR == 1 && index(line, ENVIRON["BOM"]) == 1)
+          line = substr(line, length(ENVIRON["BOM"]) + 1)
+        # Last of the line comments that start the file
+        if (!started) {
+          if (line ~ /^[[:space:]]*%([^{]|$)/)
+            lead = FNR
+          else if (line !~ /^[[:space:]]*$/)
+            started = 1
+        }
+        # Line without its comments, and its code outside strings
+        rest = code = ""
+        quoted = 0
+        for (i = 1; i <= length(line); i++) {
+          c = substr(line, i, 1)
+          if (block) {
+            if (c == "%" && substr(line, i + 1, 1) == "}") {
+              block = 0
+              i++
+            }
+            continue
+          }
+          if (quoted) {
+            rest = rest c
+            if (c == "\\") {
+              rest = rest substr(line, i + 1, 1)
+              i++
+            } else if (c == "\"")
+              quoted = 0
+            continue
+          }
+          if (c == "%") {
+            if (substr(line, i + 1, 1) != "{")
+              break
+            block = 1
+            i++
+            continue
+          }
+          rest = rest c
+          if (c == "\"")
+            quoted = 1
+          else
+            code = code c
+        }
+        if (rest ~ ENVIRON["VERSION"]) {
+          if (!depth && !block && rest ~ (ENVIRON["VERSION"] "[[:space:]]*$"))
+            at = FNR
+          exit
+        }
+        if (code ~ /\\(book|include)([^[:alpha:]]|$)/)
+          exit
+        # Depth of braces and of << >>, without the \< and \> of hairpins
+        gsub(/\\[<>]/, "", code)
+        depth += gsub(/\{|<</, "", code) - gsub(/\}|>>/, "", code)
+      }
+      END {
+        if (at || lead)
+          print (at ? at : lead)
+      }
+    ' "$file")
+    top=
+    [[ -z $footer || -n $at ]] || top=1
     # Created here for an empty file, to which awk writes nothing
     : >"$file.tmp"
-    OUT=$file.tmp KEPT=" $kept" awk '
-      BEGIN { FS = "\t" }
+    OUT=$file.tmp KEPT=" $kept" FOOTER=$footer TOP=$top AT=$at BOM=$bom FILE=$path awk '
+      BEGIN {
+        FS = "\t"
+        if (ENVIRON["FOOTER"] != "")
+          while ((getline line < ENVIRON["FOOTER"]) > 0)
+            footer[++lines] = line
+      }
       FILENAME == ARGV[1] { name[$1] = $2; next }
+      lines && !written && (ENVIRON["TOP"] != "" || FNR == ENVIRON["AT"] + 0) {
+        eol = /\r$/ ? "\r" : ""
+        bom = ""
+        if (ENVIRON["TOP"] == "") {
+          emit($0)
+          emit(eol)
+        } else if (index($0, ENVIRON["BOM"]) == 1) {
+          # Header after the byte order mark that starts the file
+          bom = ENVIRON["BOM"]
+          $0 = substr($0, length(bom) + 1)
+        }
+        emit(bom "\\header {" eol)
+        for (i = 1; i <= lines; i++)
+          emit(sprintf("  %s%s%s", (i == 1 ? "tagline = " : ""), footer[i], eol))
+        emit("}" eol)
+        print "tagline\t" ENVIRON["FILE"]
+        written = 1
+        gap = 1
+        if (ENVIRON["TOP"] == "")
+          next
+      }
+      gap {
+        gap = 0
+        if ($0 !~ /^[[:space:]]*\r?$/)
+          emit(eol)
+      }
       function emit(line, blank) {
         blank = line ~ /^[[:space:]]*\r?$/
         if (blank && dropped && (lastblank || last ~ /\{[[:space:]]*\r?$/))
@@ -331,7 +534,7 @@ fi
 # set no composer
 catalog_opts=()
 if ! sets_composer "$dir"; then
-  catalog_opts=(--include="$catalog" --define-default=include-settings=composers.ily)
+  catalog_opts=(--include="$catalog" --define-default=include-settings="$catalog/composers.ily")
 fi
 
 # Header fields under each name that the pieces give them, which differ
@@ -354,9 +557,18 @@ done < <(printf '%s\n' "${!header_names[@]}" | LC_ALL=C sort)
 # name or one that the score sets with \bookOutputName or
 # \bookOutputSuffix, told by the header files that the run writes.  Of
 # the books of one score, the first is the one whose name has no suffix,
-# as NAME before NAME-1 and NAME-Violin.
+# as NAME before NAME-1 and NAME-Violin.  Each footer that
+# catalog/footer.ily printed for a book of a score goes to $work/footers,
+# after the path of the score file under the piece, the path of a score
+# file that printed different footers goes to $work/differing, and the
+# path relative to the piece of each file that LilyPond read before it
+# wrote a book goes to $work/reads, after the path of the score file and
+# before the file with the footer of the book, if it printed one.
 first=
 earliest=
+: >"$work/footers"
+: >"$work/differing"
+: >"$work/reads"
 if [[ $status == ok ]]; then
   for score in "${scores[@]}"; do
     IFS=$'\t' read -r root file output key <<<"$score"
@@ -374,19 +586,44 @@ if [[ $status == ok ]]; then
       tag=${paper/letter/let}
       mkdir --parents -- "$work/$tag"
       [[ $paper != a4 ]] || mapfile -t before < <(find "$work/a4" -name '*.header' | LC_ALL=C sort)
-      # Own TMPDIR, so that pieces engraved in parallel share no temporary
-      # file
+      # LilyPond includes the files of -dinclude-settings before the score,
+      # so that a tagline that a file of the score sets takes the place of
+      # the one of catalog/footer.ily.  The catalog files go by their full
+      # paths, so that no file of the piece with the same name takes their
+      # place.  LilyPond gets a TMPDIR of its own, so that pieces engraved in
+      # parallel share no temporary file.
       if ! (cd -- "$root" &&
         SOURCE_DATE_EPOCH=$epoch TMPDIR=$work/tmp \
-          lilypond "${opts[@]}" "${catalog_opts[@]}" \
+          lilypond "${opts[@]}" \
+          --define-default=include-settings="$catalog/footer.ily" "${catalog_opts[@]}" \
           --output="$work/$tag/$output" "$file" </dev/null) 2>>"$log"; then
         status=failed
         break 2
       fi
     done
+    # Path of the score file under the piece, as find prints it
+    path=$(realpath --canonicalize-missing --no-symlinks --relative-to="$dir" -- "$root/$file")
     while IFS= read -r base; do
       earliest=${earliest:-$base}
       [[ -n $first || ! -f $base.pdf ]] || first=$base
+      printed=
+      [[ ! -f $base.footer ]] || printed=$base.footer
+      [[ -z $printed ]] || printf '%s\t%s\n' "$path" "$printed" >>"$work/footers"
+      [[ ! -f $base.footers-differ ]] || printf '%s\n' "$path" >>"$work/differing"
+      # Files that the book read, by their paths relative to the piece, from
+      # the directory of the score unless absolute.  LilyPond gives a file
+      # that it found in the directory of the score by its physical path, so
+      # realpath resolves symbolic links in both paths, such as in a TMPDIR
+      # that goes through one.
+      mapfile -t sources <"$base.sources"
+      for i in "${!sources[@]}"; do
+        [[ ${sources[i]} == /* ]] || sources[i]=$root/${sources[i]}
+      done
+      ((${#sources[@]} == 0)) ||
+        realpath --canonicalize-missing --relative-to="$dir" -- "${sources[@]}" |
+        while IFS= read -r source; do
+          printf '%s\t%s\t%s\n' "$path" "$source" "$printed"
+        done >>"$work/reads"
     done < <(find "$work/a4" -name '*.header' | LC_ALL=C sort |
       LC_ALL=C comm -13 <(printf '%s\n' "${before[@]}") - |
       sed 's/\.header$//' | LC_ALL=C sort)
@@ -409,10 +646,35 @@ if [[ $status == ok ]]; then
   fi
 fi
 if [[ $status == ok ]]; then
-  publish_headers "$work/src/$name" "$names" | LC_ALL=C sort --unique >"$work/written"
+  mapfile -t differing < <({
+    differing_footers "$work/footers"
+    cat -- "$work/differing"
+  } | LC_ALL=C sort --unique)
+  if ((${#differing[@]} > 0)); then
+    printf '%s: the scores of this file print different footers, of which its published source can keep one\n' "${differing[@]}" >>"$log"
+    status=failed
+  fi
+fi
+if [[ $status == ok ]]; then
+  mapfile -t overridden < <(read_footers "$work/footers" "$work/reads")
+  if ((${#overridden[@]} > 0)); then
+    printf '%s\n' "${overridden[@]}" | while IFS=$'\t' read -r path source; do
+      printf '%s: reads the score file %s, whose footer its published source can print where a book of it prints another footer or none\n' "$path" "$source"
+    done >>"$log"
+    status=failed
+  fi
+fi
+if [[ $status == ok ]]; then
+  publish_headers "$work/src/$name" "$names" "$work/footers" | LC_ALL=C sort --unique >"$work/written"
   mapfile -t unwritten < <(cut --fields=1 -- "$names" | LC_ALL=C comm -23 - "$work/written")
   if ((${#unwritten[@]} > 0)); then
     printf 'mutopiacomposer = "%s": no line of this form to write the composer from the catalog in place of\n' "${unwritten[@]}" >>"$log"
+    status=failed
+  fi
+  mapfile -t unfooted < <(cut --fields=1 -- "$work/footers" | LC_ALL=C sort --unique |
+    LC_ALL=C comm -23 - <(sed --quiet 's/^tagline\t//p' -- "$work/written"))
+  if ((${#unfooted[@]} > 0)); then
+    printf '%s: no LilyPond file of the published source has this path, to write its footer into\n' "${unfooted[@]}" >>"$log"
     status=failed
   fi
 fi
