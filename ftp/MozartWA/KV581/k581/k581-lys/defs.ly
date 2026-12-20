@@ -150,7 +150,6 @@ markingsIIIbis =  {
 }
 
 markingsIV =  {
-  \override Score.RehearsalMark #'extra-offset = #'(1.0 . 1.5)
   \mark \markup { \large \bold "Allegretto con Variationi." }
   \skip1*16
   \break
