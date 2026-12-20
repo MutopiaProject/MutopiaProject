@@ -208,14 +208,16 @@
 (define (typesetter-url key) (page-url "typesetter" key ""))
 
 ;; Kinds of pages that the search page finds, each by the directory of its
-;; pages, which the filter category of Pagefind names
+;; pages, which the filter category of Pagefind names, with its label and
+;; the noun after a number of its pages, for one page and for more, the
+;; second of which also names the kind in the other messages of the page
 (define categories
-  '(("piece" . "Pieces")
-    ("composer" . "Composers")
-    ("instrument" . "Instruments")
-    ("style" . "Styles")
-    ("collection" . "Collections")
-    ("typesetter" . "Typesetters")))
+  '(("piece" "Pieces" "piece" "pieces")
+    ("composer" "Composers" "composer" "composers")
+    ("instrument" "Instruments" "instrument" "instruments")
+    ("style" "Styles" "style" "styles")
+    ("collection" "Collections" "collection" "collections")
+    ("typesetter" "Typesetters" "typesetter" "typesetters")))
 
 ;; Filters of the pieces on the search page, which the piece pages set
 (define piece-filters
@@ -377,16 +379,23 @@ their licenses."))
 (define (typesetter-name key)
   (ref (assoc-ref typesetters key) 'name key))
 
+;; Names of an instrument and a style in the language of the page, which
+;; site/translations/LANG.scm translates in the context instrument or style
 (define (instrument-name key)
-  (or (assoc-ref instruments key) key))
+  (translate (or (assoc-ref instruments key) key) "instrument"))
 
 (define (style-name key)
-  (or (assoc-ref styles key) key))
+  (translate (or (assoc-ref styles key) key) "style"))
 
 ;; Instrument or style field from its PARTS, with the first match of each
 ;; key a link to the page of the key, which Pagefind takes as a value of
-;; the filter KIND, instrument or style, by the name of the key.  A later
-;; match of the same key, as Soprano after Voice, stays text.
+;; the filter KIND, instrument or style, by the name of the key.  Where the
+;; name differs from the text, as in a translation, the link has the name
+;; as its title, which Pagefind indexes, so that a search for the name
+;; finds the piece.  On a page in another language, the title gives the
+;; English name as well where it differs from the text too, as String
+;; Ensemble for String Quartet.  A later match of the same key, as Soprano
+;; after Voice, stays text.
 (define (linked-parts kind parts name-of url-of)
   (let loop ((parts parts) (linked '()))
     (match parts
@@ -394,10 +403,20 @@ their licenses."))
       ((((? string? key) . text) . rest)
        (if (member key linked)
            (cons (english-text text) (loop rest linked))
-           (cons `(a (@ (href ,(url-of key))
-                        (data-pagefind-filter ,(string-append kind ":" (name-of key))))
-                     ,(english-text text))
-                 (loop rest (cons key linked)))))
+           (let* ((name (name-of key))
+                  (english (parameterize ((language "en")) (name-of key)))
+                  (title (if (or (string=? english name)
+                                 (string-ci=? english text))
+                             name
+                             (string-append
+                              name (format #f (translate " (~a)") english)))))
+             (cons `(a (@ (href ,(url-of key))
+                          (data-pagefind-filter ,(string-append kind ":" name))
+                          ,@(if (string-ci=? title text)
+                                '()
+                                `((title ,title) (data-pagefind-index-attrs "title"))))
+                       ,(english-text text))
+                   (loop rest (cons key linked))))))
       ((text . rest) (cons (english-text text) (loop rest linked))))))
 
 ;; Names of the typesetters of a piece: those of their entries, then the
@@ -418,13 +437,15 @@ their licenses."))
     (source . "LilyPond source")))
 
 ;; Link to the copy of the source of PIECE, if a single LilyPond file, that
-;; site/site.mk writes with .txt appended for browsers to show as text
+;; site/site.mk writes with .txt appended for browsers to show as text, in
+;; parentheses after a space, which a translation may write otherwise
 (define (raw-source piece)
   (let ((source (ref (ref piece 'files '()) 'source)))
     (if (and source (string-suffix? ".ly" source))
-        `(" (" (a (@ (href ,(string-append (file-url piece 'source) ".txt")))
-                  ,(translate "raw"))
-          ")")
+        (translate-nodes
+         " (~a)"
+         `(a (@ (href ,(string-append (file-url piece 'source) ".txt")))
+             ,(translate "raw")))
         '())))
 
 (define license-names
@@ -574,9 +595,12 @@ their licenses."))
                   ,@(detail (translate "Arranger") (ref piece 'arranger))
                   ,@(let ((parts (ref piece 'instrument-parts)))
                       (if parts
-                          ;; Field as it is, for the results of the search
+                          ;; Field as it is, without the titles of its
+                          ;; links, for the results of the search
                           (apply term (translate "Instrument")
-                                 '(@ (data-pagefind-meta "instrument"))
+                                 `(@ (data-pagefind-meta
+                                      ,(string-append "instrument:"
+                                                      (ref piece 'instrument))))
                                  (linked-parts "instrument" parts
                                                instrument-name instrument-url))
                           '()))
@@ -663,9 +687,11 @@ their licenses."))
 
 ;; Builder of an index of the groups and of one page per group.  The search
 ;; finds a group by its heading and INTRO, in the category DIR, and shows
-;; and sorts the groups by the number of their pieces.  DESCRIBE gives the
-;; description of a group as a list of nodes, which its page shows between
-;; its heading and its pieces, or #f.
+;; and sorts the groups by the number of their pieces.  A heading that a
+;; translation changes has the English name as its title, which Pagefind
+;; indexes, so that a search for the English name finds the group in every
+;; language.  DESCRIBE gives the description of a group as a list of nodes,
+;; which its page shows between its heading and its pieces, or #f.
 (define* (index-pages dir heading groups label group-url
                       #:key (intro (const '())) (describe (const #f)))
   (lambda (site posts)
@@ -684,12 +710,18 @@ their licenses."))
                                       "index.html")
                        (label (car group))
                        (let ((count (format #f "pieces:~d" (length (cdr group))))
-                             (description (describe (car group))))
+                             (description (describe (car group)))
+                             (english (parameterize ((language "en"))
+                                        (label (car group)))))
                          `((header (@ (data-pagefind-body "")
                                       ,(search-category dir)
                                       (data-pagefind-meta ,count)
                                       (data-pagefind-sort ,count))
-                                   (h1 ,(label (car group)))
+                                   (h1 ,@(if (string=? english (label (car group)))
+                                             '()
+                                             `((@ (title ,english)
+                                                  (data-pagefind-index-attrs "title"))))
+                                       ,(label (car group)))
                                    ,@(intro (car group)))
                            ,@(if description
                                  `(,@description (h2 ,(translate "Pieces")))
@@ -798,12 +830,15 @@ modify.")
    ;; a link to each category with the number of its results, and the
    ;; filters of the pieces.  It has no button, since the results follow
    ;; the words as they are typed, and Enter still submits a form with a
-   ;; single text field.
+   ;; single text field.  The script takes its messages in the language of
+   ;; the page from the data attributes of the elements that show them,
+   ;; with each {name} for a value that it puts there.
    (page "search/index.html" (translate "Search")
          `((h1 ,(translate "Search"))
            (search
             (form (@ (id "search-form") (action ,(page-url "search/"))
-                     (data-pagefind ,(url "pagefind/pagefind.js")))
+                     (data-pagefind ,(url "pagefind/pagefind.js"))
+                     (data-count ,(translate "{label} ({count})")))
                   (p (label (@ (for "q")) ,(translate "Search for")) " "
                      (input (@ (id "q") (name "q") (type "search")
                                (list "search-suggestions")))
@@ -811,13 +846,18 @@ modify.")
                   (input (@ (type "hidden") (name "type") (value "piece")))
                   (p (@ (id "search-categories") (hidden ""))
                      ,(translate "Search in: ")
-                     ,@(append-map (lambda (category)
-                                     `((a (@ (href ,(page-url "search/"))
-                                             (data-category ,(car category)))
-                                          ,(cdr category))
-                                       " "))
+                     ,@(append-map (match-lambda
+                                     ((key label one other)
+                                      `((a (@ (href ,(page-url "search/"))
+                                              (data-category ,key)
+                                              (data-one ,(translate one "counted"))
+                                              (data-other ,(translate other "counted"))
+                                              (data-plural ,(translate other)))
+                                           ,(translate label))
+                                        " ")))
                                    categories))
-                  (fieldset (@ (id "search-filters") (hidden ""))
+                  (fieldset (@ (id "search-filters") (hidden "")
+                               (data-clear ,(translate "Clear filters")))
                             (legend ,(translate "Filters"))
                             ,@(map (lambda (filter)
                                      `(label ,(translate (cdr filter)) " "
@@ -825,9 +865,23 @@ modify.")
                                                      (option (@ (value ""))
                                                              ,(translate "Any")))))
                                    piece-filters))))
-           (p (output (@ (id "search-status")) ""))
+           (p (output
+               (@ (id "search-status")
+                  (data-missing ,(translate "The search index is missing."))
+                  (data-prompt-piece ,(translate "Type words from the title, \
+composer, instrument, style, or typesetter of a piece, or choose a filter."))
+                  (data-prompt ,(translate "Type a name to search the {category}."))
+                  (data-none ,(translate "No {category} found."))
+                  (data-found ,(translate "{count} {noun} found."))
+                  (data-found-range ,(translate "{count} {noun} found, showing \
+{first} to {last}.")))
+               ""))
            (ol (@ (id "search-results")) "")
-           (nav (@ (id "search-pages") (aria-label ,(translate "Pages"))) "")
+           (nav (@ (id "search-pages") (aria-label ,(translate "Pages"))
+                   (data-previous ,(translate "Previous"))
+                   (data-next ,(translate "Next"))
+                   (data-page ,(translate "Page {page} of {pages}")))
+                "")
            (noscript
             (p ,@(translate-nodes
                   "The search needs JavaScript.  The pages of the ~a, ~a, ~a, \

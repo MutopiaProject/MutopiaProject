@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-20 21:38-0800\n"
+"POT-Creation-Date: 2026-12-20 21:41-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2688,7 +2688,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:287 building.texi:288
+#: building.texi:24 building.texi:289 building.texi:290
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -3036,7 +3036,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:278
+#: building.texi:280
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3045,13 +3045,15 @@ msgid ""
 "The text of the pages goes through @code{translate}, which takes the "
 "translation from @file{site/translations/@var{lang}.scm} and leaves the text "
 "in English where it has none, and @code{translate-nodes} puts links into a "
-"translated sentence.  The data of the catalog, such as the titles of the "
-"pieces and the names of the composers, stays as it is, and so do the "
-"messages of @file{site/static/js/search.js}."
+"translated sentence.  The names of the instruments and the styles go through "
+"@code{translate} too, and so does each message of "
+"@file{site/static/js/search.js}, which the script takes from a data "
+"attribute of the search page.  The other data of the catalog, such as the "
+"titles of the pieces and the names of the composers, stays as it is."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:286
+#: building.texi:288
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3062,7 +3064,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:301
+#: building.texi:303
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

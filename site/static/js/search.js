@@ -35,9 +35,14 @@ const element = (tag, text, attributes = {}) => {
   return node;
 };
 
-// COUNT and the singular or plural noun
-const counted = (count, singular, plural) =>
-  `${count} ${count === 1 ? singular : plural}`;
+// Message NAME from the data attributes of NODE, in the language of the
+// page, with each {key} replaced by the value of key in VALUES
+const message = (node, name, values = {}) =>
+  node.dataset[name].replace(/\{(\w+)\}/g, (_, key) => values[key]);
+
+// Noun of the category of LINK after the number COUNT
+const noun = (count, link) =>
+  count === 1 ? link.dataset.one : link.dataset.other;
 
 window.addEventListener("DOMContentLoaded", async () => {
   const form = document.getElementById("search-form");
@@ -54,7 +59,8 @@ window.addEventListener("DOMContentLoaded", async () => {
   const category = Object.hasOwn(labels, type)
     ? type
     : links[0].dataset.category;
-  const plural = labels[category].toLowerCase();
+  const linkOf = (key) => links.find((link) => link.dataset.category === key);
+  const plural = linkOf(category).dataset.plural;
   const selects = [...document.querySelectorAll("#search-filters select")];
 
   // Words of the search in the address
@@ -89,7 +95,7 @@ window.addEventListener("DOMContentLoaded", async () => {
     pagefind = await import(form.dataset.pagefind);
     everything = await pagefind.filters();
   } catch {
-    status.textContent = "The search index is missing.";
+    status.textContent = message(status, "missing");
     return;
   }
 
@@ -172,7 +178,7 @@ window.addEventListener("DOMContentLoaded", async () => {
     for (const link of links) {
       const key = link.dataset.category;
       const count = key === category && searching ? total : totals[key] || 0;
-      link.textContent = `${labels[key]} (${count})`;
+      link.textContent = message(form, "count", { label: labels[key], count });
       if (key === category) {
         link.ariaCurrent = "page";
         link.href = window.location.href;
@@ -194,14 +200,19 @@ window.addEventListener("DOMContentLoaded", async () => {
           .forEach(([value, count]) => {
             const selected = value === chosen[select.name];
             select.add(
-              new Option(`${value} (${count})`, value, selected, selected),
+              new Option(
+                message(form, "count", { label: value, count }),
+                value,
+                selected,
+                selected,
+              ),
             );
           });
       });
       box.querySelector("a")?.remove();
       if (filtered) {
         box.append(
-          element("a", "Clear filters", {
+          element("a", box.dataset.clear, {
             href: searchUrl(form, { q: query, type: category }),
           }),
         );
@@ -214,9 +225,8 @@ window.addEventListener("DOMContentLoaded", async () => {
     if (!searching) {
       status.textContent =
         category === "piece"
-          ? "Type words from the title, composer, instrument, style, or " +
-            "typesetter of a piece, or choose a filter."
-          : `Type a name to search the ${plural}.`;
+          ? message(status, "promptPiece")
+          : message(status, "prompt", { category: plural });
       return;
     }
 
@@ -224,21 +234,24 @@ window.addEventListener("DOMContentLoaded", async () => {
     // it, each on a line as in the lists of pieces
     status.textContent =
       total === 0
-        ? `No ${plural} found.`
-        : `${counted(total, category, plural)} found` +
-          (pages > 1
-            ? `, showing ${first + 1} to ${first + shown.length}.`
-            : ".");
+        ? message(status, "none", { category: plural })
+        : message(status, pages > 1 ? "foundRange" : "found", {
+            count: total,
+            noun: noun(total, linkOf(category)),
+            first: first + 1,
+            last: first + shown.length,
+          });
     list.start = first + 1;
     for (const data of shown) {
       const item = document.createElement("li");
       item.append(element("a", data.meta.title, { href: data.url }));
+      const pieces = Number(data.meta.pieces);
       const about =
         category === "piece"
           ? [data.filters.composer?.[0], data.meta.instrument]
               .filter(Boolean)
               .join(", ")
-          : counted(Number(data.meta.pieces), "piece", "pieces");
+          : `${pieces} ${noun(pieces, linkOf("piece"))}`;
       if (about) {
         item.append(element("span", ` ${about}`, { className: "meta" }));
       }
@@ -253,13 +266,19 @@ window.addEventListener("DOMContentLoaded", async () => {
         page: number > 1 && number,
       });
     if (page > 1) {
-      pager.append(element("a", "Previous", { href: pageUrl(page - 1) }), " ");
+      pager.append(
+        element("a", pager.dataset.previous, { href: pageUrl(page - 1) }),
+        " ",
+      );
     }
     if (pages > 1) {
-      pager.append(`Page ${page} of ${pages}`);
+      pager.append(message(pager, "page", { page, pages }));
     }
     if (page < pages) {
-      pager.append(" ", element("a", "Next", { href: pageUrl(page + 1) }));
+      pager.append(
+        " ",
+        element("a", pager.dataset.next, { href: pageUrl(page + 1) }),
+      );
     }
   };
 
