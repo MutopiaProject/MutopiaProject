@@ -83,6 +83,7 @@
 (typesetter EricksonJD "JD Erickson")
 (typesetter EshamBD "Benjamin D. Esham")
 (typesetter FagerheimJ "Jarle Fagerheim")
+(typesetter FanningP "Padraic Fanning")
 (typesetter FaureC "Calixte Faure")
 (typesetter FayA "Aron Fay" #:web "http://www.uigrad.com/mutopia")
 (typesetter FernandesE "Erasmo Fernandes" #:web "http://erasmo.info")
