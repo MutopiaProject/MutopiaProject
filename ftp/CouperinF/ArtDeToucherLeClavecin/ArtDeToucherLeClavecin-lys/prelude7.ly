@@ -67,7 +67,7 @@ revertBeamedStemLength = {
         %% 13
         \voiceOne g'16 g'16( fis'16) a'16 ~ \oneVoice a'16 a'16 b'16 -\mordent c''16 ~
         \voiceTwo \slurUp c''16 c''16( d''16) f'16 ~ \oneVoice f'16 f'16 g'16 f'16 ~|
-        \voiceOne \slurDown f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~
+        \voiceOne f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~
         bes'16 e'16 fis'16 c''16 ~ c'' ees' g' c'' ~ |
         %% 15
         c'' d' a' c'' ~ c'' bes' c'' a' bes' fis' g'8 ~ g' g'16 fis' |
