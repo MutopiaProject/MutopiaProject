@@ -73,7 +73,7 @@
   | \appoggiatura cis8 b4. ~ b16 cis!\( dis \scriptUnderSlur e\open \undo\scriptUnderSlur fis g a8\)\( b16\upbow( a g fis)\)
   | g8\(( b) fis-.\) g( dis) e-4 b( e g)
   %55
-  | a,\open( cis e\open)_\scrFingerOnePar g-3(_\scrII cis) e-. \fingerLeft <g,-3>-.^\scrII\( a16( g f! e\))
+  | a,\open( cis e\open)_\scrFingerOnePar g-3(_\scrII cis) e-. <g,-3>-.^\scrII\( a16( g f! e\))
   | \undo\fingerUnderSlur f8\(( a) e-.-2\) f( cis-1) d-1 a\open( d-1 f)
   | g,-1( b d) f( b) d-. f,-.-3\( g16( f e d\))
   | e8( g d) e( g) b b4( c8)
