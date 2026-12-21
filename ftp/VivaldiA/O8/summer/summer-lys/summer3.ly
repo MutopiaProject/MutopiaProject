@@ -61,7 +61,7 @@ ViolinoPrincipaleSummerThree =  {
     f e e d 	d c c bes 	bes a a gis |  % 50
   } <<
     \context Voice = SoloUp {
-      \stemUp \relative g' {
+      \voiceOne \relative g' {
         a8^"Sopra il Tenove e Basso" gis a gis a f |
         g ees f d ees cis |
         d cis d cis d cis |
@@ -69,7 +69,7 @@ ViolinoPrincipaleSummerThree =  {
       }
     }
     \context Voice = SoloDown {
-      \stemDown \tieDown \relative g' {
+      \voiceTwo \relative g' {
         d2. ~ | d ~ | d ~ | d
       }
     }
@@ -96,12 +96,12 @@ ViolinoPrincipaleSummerThree =  {
     g' c, c c 	c c c c 	c8 r |
   } <<
     \context Voice = SoloUp {
-      \stemUp \relative g'' {
+      \voiceOne \relative g'' {
         g2. | g | g | f | g |
       }
     }
     \context Voice = SoloDown {
-      \stemDown \relative g'' {
+      \voiceTwo \relative g'' {
         ees16_"Solo" ( c) ees ( c)	ees ( c) ees ( c)	ees ( c) ees ( c) |
         d ( b) d ( b)	d ( b) d ( b) 	d ( b) d ( b) |  % 75
         ees16 ( c) ees ( c)	ees ( c) ees ( c)	ees ( c) ees ( c) |
