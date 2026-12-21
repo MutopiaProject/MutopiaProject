@@ -1,6 +1,6 @@
 % rialto_ripples-guitar1.ly
 \include "rialto_ripples-music.ly"
-\version "2.10.10"
+\version "2.26.0"
 
 \score {
   <<
@@ -11,10 +11,7 @@
   \layout  { interscoreline = 1.\mm }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 160 4)
-    }
+    \tempo 4 = 160
   }
 
 
