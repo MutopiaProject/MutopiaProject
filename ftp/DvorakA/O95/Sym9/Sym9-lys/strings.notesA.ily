@@ -1109,7 +1109,6 @@ cellomA = \relative c {
   <<
     s2\ppp
     {\repeat unfold 7 { <ds, gs,>2 ~ } <ds gs,>}
-    \tag#'part { \repeat percent 8 s2 }
   >> %\partPageBreak
   gs,8-. b-. b16( as gs8) as16(cs) cs(\< as) cs4 |
   b8-. ds-. ds16( cs b8) cs16( e) e(cs) e4 |

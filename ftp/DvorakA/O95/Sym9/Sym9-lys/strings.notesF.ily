@@ -903,7 +903,6 @@ cellomF = \relative c {
   <<
     { s1\fff s1 s2 s2\> s1 s1\p s1\> }
     \repeat unfold 32  \times2/3{ e8 g b }
-    \tag#'part \repeat percent 8 s1
   >>
   e,4\! r4 r2 R1*5
   r2 r4 \times2/3{ b'8\ppp b b } e,-. e-. r4 r2 R1*4
@@ -1068,7 +1067,6 @@ bassmF = \relative c, {
   <<
     { s1\fff s1 s2 s2\> s1 s1\p s1\> }
     \repeat unfold 32  \times2/3{ e8( g b) }
-    \tag#'part \repeat percent 8 s1
   >>
   <<
     s1\pp \override PercentRepeatCounter #'direction = #DOWN
