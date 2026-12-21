@@ -4,8 +4,8 @@
 # Prints the pieces under ftp/, one path relative to ftp/ per line, and
 # writes a stamp file STAMPDIR/PIECE.stamp for each piece.  A stamp lists
 # the SHA-256 of every file of the piece, the name that
-# catalog/composers.scm gives each composer key in a mutopiacomposer field
-# of the piece, the LilyPond version, and the hashes of the lilypond on the
+# catalog/composers.scm gives each composer key that keys() below reads
+# in the piece, the LilyPond version, and the hashes of the lilypond on the
 # PATH, of the engraving script and the functions that it sources, and of
 # catalog/composers.ily and the catalog/schema.scm that it loads, and it
 # is rewritten only when that list changes.
@@ -55,12 +55,20 @@ names() {
     's/^\(composer ([^ ]+) ("([^"\\]|\\.)*").*/\1\t\2/p' catalog/composers.scm
 }
 
-# Composer key of each mutopiacomposer field under ftp/, as lines of the
+# Keys of mutopiacomposer that the grep reads under ftp/, as lines of the
 # file, a tab, and the key, sorted by file, following symbolic links as
-# find does below
+# find does below.  The grep takes each key from text of the form
+# mutopiacomposer = "KEY" or mutopiacomposer = #"KEY", with or without
+# white space around the =, and parses neither strings nor comments.  So
+# it misses some fields that engrave-piece.sh reads, for example one with
+# a block comment between the name, the =, and the value, or one after
+# %{ mutopiacomposer = " %} or title = "mutopiacomposer = " on its line,
+# where it reads the text between the quote after that = and the opening
+# quote of the key as a key.  A piece that fails on the key of such a
+# field alone is not engraved again when the catalog gains the key.
 keys() {
   { grep --dereference-recursive --only-matching --with-filename \
-    --extended-regexp 'mutopiacomposer[[:space:]]*=[[:space:]]*"[^"]*"' \
+    --extended-regexp 'mutopiacomposer[[:space:]]*=[[:space:]]*#?"[^"]*"' \
     --include='*.ly' --include='*.ily' --include='*.lyi' -- ftp || true; } |
     sed --regexp-extended 's/^([^:]*):.*"([^"]*)"$/\1\t\2/' |
     LC_ALL=C sort --stable --field-separator=$'\t' --key=1,1
