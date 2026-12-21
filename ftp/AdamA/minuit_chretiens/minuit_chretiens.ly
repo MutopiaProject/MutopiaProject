@@ -257,7 +257,7 @@ basse = \relative do, {
   %15
   << {\stemDown \slurDown do'4 (sol4 do4) r4} \\ {do,2 ~ do4 s4} >>
   %16
-  \appoggiatura{ \once \override TextScript #'extra-offset = #'(0.0 . +4.0) la16^\markup{\dynamic f}  [ mi'16]} <la, la'>1
+  \appoggiatura{ la16^\f  [ mi'16]} <la, la'>1
   %17
   \appoggiatura{mi16 [ si'16]} <mi, mi'>1
   %18
