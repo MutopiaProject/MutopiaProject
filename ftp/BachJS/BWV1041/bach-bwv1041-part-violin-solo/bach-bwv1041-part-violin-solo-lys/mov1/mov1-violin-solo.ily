@@ -135,7 +135,7 @@
 
   % 90
   a16-4-. e( dis e) b'-. e,( dis e)\! |
-  \adjBeamA cis'16-.\f a,(\p gis a) cis-. a( gis a ) |
+  cis'16-.\f a,(\p gis a) cis-. a( gis a ) |
   d16-.-4\< a( gis a) e'-.^[ a,( gis a)]\! |
   e'16-.\f d,\p ( cis d) fis-. d( cis d) |
   g16-.-4 d( cis d) a'-. d,( cis d) |

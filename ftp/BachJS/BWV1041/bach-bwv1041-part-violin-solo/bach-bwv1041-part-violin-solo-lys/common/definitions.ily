@@ -74,7 +74,6 @@ scriptPriorityA = \temporary \override Staff.TextScript.outside-staff-priority =
 
 beamLessSlant = \once \override Beam.damping = #4
 
-adjBeamA = \once \override Beam.positions = #'(-3.1 . -3.3)
 
 condenseRests = \set Score.skipBars = ##t
 
