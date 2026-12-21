@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 % Celebra il Vilanel con balli e Canti
 % Del felice raccolto il bel piacere
 % E del liquor di Bacco accesi tanti
@@ -17,7 +17,7 @@
 % Languida di fuggir, mà oppressa muore.
 
 SonnetAutumnOne = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "A" : measure 1
   s1^ \markup{"Celebra il Vilanel con balli e Canti  Del felice raccolto il bel piacere"}
   s1*30
@@ -30,7 +30,7 @@ SonnetAutumnOne = \new Voice {
 }
 
 SonnetAutumnTwo = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "D"
   %s2.^ \markup{ \column {"Fà ch'ogn'uno tralasci e balli canti"  "L'aria che temperata dà piacere,"  "E la Staggion ch'invita tanti e tanti"}}
   s2.^ \markup{\smaller "Fà ch'ogn'uno tralasci e balli canti  L'aria che temperata dà piacere,  E la Staggion ch'invita tanti e tanti"}
@@ -38,7 +38,7 @@ SonnetAutumnTwo = \new Voice {
 }
 
 SonnetAutumnThree = \new Voice {
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   % mark "E"
   s4.^ \markup{"I cacciator alla nov'alba à caccia  Con corni, Schioppi, e canni escono fuore"}
   s4.*74
