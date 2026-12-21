@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-23 23:11-0800\n"
+"POT-Creation-Date: 2026-12-24 04:51-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2351,7 +2351,7 @@ msgid "What @command{nix flake check} tests."
 msgstr ""
 
 #. type: section
-#: development.texi:16 development.texi:166 development.texi:167
+#: development.texi:16 development.texi:168 development.texi:169
 #, no-wrap
 msgid "Manual"
 msgstr ""
@@ -2571,14 +2571,16 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:165
+#: development.texi:167
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
-"described in @ref{Commit messages}."
+"described in @ref{Commit messages}, and builds the pieces and the website as "
+"@ref{Deployment} describes, which fails the pull request if @samp{make "
+"check} fails."
 msgstr ""
 
 #. type: Plain text
-#: development.texi:180
+#: development.texi:182
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2594,7 +2596,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:198
+#: development.texi:200
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -2615,7 +2617,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:210
+#: development.texi:212
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and "
@@ -3077,19 +3079,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:312
+#: building.texi:315
 msgid ""
-"On every push to master, CI splits the pieces over 16 jobs by a hash of "
-"their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
-"stamps, the metadata, the logs, the engraved pieces, and the copies that "
-"LilyPond compiled of its share in a cache, so that it engraves only the "
-"pieces that changed, removes the outputs of deleted pieces with @samp{make "
-"prune}, and passes its output on with @samp{make pack}.  One more job runs "
-"@samp{make unpack} on the outputs of all of them, then @samp{make site}, "
-"which engraves the books as well, @samp{make summary}, and @samp{make "
-"--keep-going check}, whose failures do not stop the deployment, and a last "
-"job deploys @file{dist/} to GitHub Pages.  The source of GitHub Pages in the "
-"settings of the repository is GitHub Actions."
+"On every pull request and every push to master, CI splits the pieces over 16 "
+"jobs by a hash of their paths, as @samp{make SHARD=@var{k}/16} does.  Each "
+"job keeps the stamps, the metadata, the logs, the engraved pieces, and the "
+"copies that LilyPond compiled of its share in a cache, so that it engraves "
+"only the pieces that changed, removes the outputs of deleted pieces with "
+"@samp{make prune}, and passes its output on with @samp{make pack}.  Only a "
+"run on master saves the cache, and a pull request starts from that of "
+"master.  One more job runs @samp{make unpack} on the outputs of all of them, "
+"then @samp{make site}, which engraves the books as well, @samp{make "
+"summary}, and @samp{make --keep-going check}, and the run fails if a check "
+"fails.  On master, another job then deploys @file{dist/} as the website.  "
+"The job @code{result} passes only when the 16 jobs of the pieces and the job "
+"of the site passed, and does not wait for the deployment.  The source of "
+"GitHub Pages in the settings of the repository is GitHub Actions."
 msgstr ""
 
 #. type: chapter

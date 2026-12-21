@@ -161,7 +161,9 @@ and the website around them.  CI runs it on GNU/Linux and macOS for each
 pull request and each push to master.
 
 CI also runs @command{lint-commits} on the commits of each pull request,
-as described in @ref{Commit messages}.
+as described in @ref{Commit messages}, and builds the pieces and the
+website as @ref{Deployment} describes, which fails the pull request if
+@samp{make check} fails.
 
 @node Manual
 @section Manual
