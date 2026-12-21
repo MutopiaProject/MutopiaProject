@@ -186,7 +186,7 @@
   c8-. a'-. b,-. gis'-. |
   a4-- r16 \fingerNoStaffPad a,,-2\p( gis a) |
   c16-4 a( gis a) cis16-4 a( gis a) \undo\fingerNoStaffPad |
-  \scrNoPad d16_\open^\scrFingerFourPar \fingerNoPad a(-2 gis a) e'16-2 a,( gis a) |
+  d16_\open-\parenthesize-4 \fingerNoPad a(-2 gis a) e'16-2 a,( gis a) |
   f'16-3 d-2( cis d) fis d( cis d) |
 
   % 130
