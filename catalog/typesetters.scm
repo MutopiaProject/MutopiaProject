@@ -267,6 +267,7 @@
             #:web "http://www.geocities.com/zio_tom78/")
 (typesetter TreutweinG "G. Treutwein")
 (typesetter TryonR "Robinson Tryon")
+(typesetter TyznikM "Michael Tyznik" #:web "https://tyznik.com")
 (typesetter UberR "Ross Uber")
 (typesetter UsherM "Martin Usher")
 (typesetter vanBommelL "Louie van Bommel")
