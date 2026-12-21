@@ -55,12 +55,12 @@ names() {
     's/^\(composer ([^ ]+) ("([^"\\]|\\.)*").*/\1\t\2/p' catalog/composers.scm
 }
 
-# Composer key of each mutopiacomposer field under ftp/, as lines of the
-# file, a tab, and the key, sorted by file, following symbolic links as
-# find does below
+# Composer key of each mutopiacomposer field under ftp/, written "KEY" or
+# #"KEY", as lines of the file, a tab, and the key, sorted by file,
+# following symbolic links as find does below
 keys() {
   { grep --dereference-recursive --only-matching --with-filename \
-    --extended-regexp 'mutopiacomposer[[:space:]]*=[[:space:]]*"[^"]*"' \
+    --extended-regexp 'mutopiacomposer[[:space:]]*=[[:space:]]*#?"[^"]*"' \
     --include='*.ly' --include='*.ily' --include='*.lyi' -- ftp || true; } |
     sed --regexp-extended 's/^([^:]*):.*"([^"]*)"$/\1\t\2/' |
     LC_ALL=C sort --stable --field-separator=$'\t' --key=1,1

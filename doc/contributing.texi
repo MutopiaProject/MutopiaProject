@@ -174,6 +174,8 @@ A subtitle.
 The key of the composer in @file{catalog/composers.scm}, the directory
 of the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints
 the name of the entry, and the website shows its short name and dates.
+@samp{make check} fails when the catalog has no such key, even if the
+piece sets @code{composer}.
 
 @item composer
 The composer as the score prints it, only when it differs from the name

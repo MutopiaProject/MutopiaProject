@@ -34,8 +34,10 @@
 # website use these fields, unless a file of the piece refers to the
 # field, as in title = \mutopiatitle.  Each line mutopiacomposer = "KEY"
 # whose name a score took from the catalog becomes composer = "NAME", so
-# that the source compiles without the catalog.  The piece fails when the
-# catalog lacks such a key, or when no file has such a line for it.
+# that the source compiles without the catalog.  The piece fails when a
+# file of the piece sets mutopiacomposer to a key that the catalog lacks,
+# even if the piece sets composer, or when no file has a line of this
+# form for a key whose name a score took.
 #
 # It then writes the metadata of the piece to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
@@ -324,6 +326,72 @@ if ((${#scores[@]} == 0)); then
   status=failed
 elif [[ -n $duplicates ]]; then
   printf 'scores with the same name: %s\n' "${duplicates//$'\n'/ }" >>"$log"
+  status=failed
+fi
+
+# Lines of the log for the keys that the files of the piece set
+# mutopiacomposer to and that catalog/composers.scm lacks.  Every such key
+# must be in the catalog, even in a piece that sets composer and so takes
+# no name from it.  The keys of the catalog are read first, so that a
+# failure of Guile stops the script.  The awk program, which keeps to
+# POSIX awk, drops line comments and %{ %} block comments, and reads each
+# mutopiacomposer = "KEY" or mutopiacomposer = #"KEY" that follows the
+# start of a line, a space, or an opening brace.  It does not parse
+# strings or Scheme: a % in a string, as in subtitle = "100%", hides the
+# rest of its line, a %{ in a string starts a block comment, and an
+# assignment after a ; comment of Scheme inside #(...) counts.  It does
+# not read a value on the line after the =.  Every assignment counts, even
+# one that a later one on the same line overrides, which LilyPond ignores.
+# A known #"KEY" passes here, but a piece that sets no composer then fails
+# on the rule at the top, since only a line mutopiacomposer = "KEY"
+# becomes composer = "NAME" in the published source.
+keys=$(guile --no-auto-compile -l "$catalog/schema.scm" -l "$catalog/composers.scm" -c \
+  '(for-each (lambda (entry) (display (car entry)) (newline)) (composer-entries))')
+# The program is awk's, which xargs runs, so $0 is not the shell's
+# shellcheck disable=SC2016
+unknown=$(sources_under "$dir" | KEYS=$keys xargs --no-run-if-empty --delimiter='\n' awk '
+  BEGIN {
+    n = split(ENVIRON["KEYS"], list, "\n")
+    for (i = 1; i <= n; i++)
+      known[list[i]] = 1
+  }
+  FNR == 1 { block = 0 }
+  {
+    # Text of the line outside comments, with a space for each comment
+    rest = $0
+    text = ""
+    while (rest != "") {
+      if (block) {
+        end = index(rest, "%}")
+        if (end == 0)
+          break
+        rest = substr(rest, end + 2)
+        block = 0
+      } else {
+        start = index(rest, "%")
+        if (start == 0) {
+          text = text rest
+          break
+        }
+        text = text substr(rest, 1, start - 1) " "
+        if (substr(rest, start + 1, 1) != "{")
+          break
+        rest = substr(rest, start + 2)
+        block = 1
+      }
+    }
+    while (match(text, /(^|[{[:space:]])mutopiacomposer[[:space:]]*=[[:space:]]*#?"[^"]*"/)) {
+      key = substr(text, RSTART, RLENGTH)
+      text = substr(text, RSTART + RLENGTH)
+      sub(/^[^"]*"/, "", key)
+      sub(/"$/, "", key)
+      if (!(key in known))
+        printf "mutopiacomposer = \"%s\": catalog/composers.scm has no such key\n", key
+    }
+  }
+' | LC_ALL=C sort --unique)
+if [[ -n $unknown ]]; then
+  printf '%s\n' "$unknown" >>"$log"
   status=failed
 fi
 
