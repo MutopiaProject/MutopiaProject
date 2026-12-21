@@ -30,7 +30,6 @@ scrRitPar = \markup \italic "(rit.)"
 scrSolo = \markup \bold "Solo"
 scrUber = \markup \small "(über drei Saiten)"
 scrFingerOnePar = \markup { \concat { \tiny { "(" }  \finger 1 \tiny { ")" } } }
-scrFingerFourPar = \markup  \combine  \finger " 4" \tiny "( )"
 scrFingerOpParTwo = \markup { \concat { \tiny { "(" }  \finger 2 } }
 scrFingerOneClPar = \markup { \concat {  \finger 1 \tiny { ")" }  } }
 scrFingerOpParThree = \markup { \concat { \tiny { "(" }  \finger 3 } }
@@ -42,7 +41,6 @@ scrI = \markup \smaller "I"
 scrII = \markup \smaller "II"
 scrIIPar = \markup \center-align \smaller " (II)"
 scrIVPar = \markup \left-align \small "(IV)"
-scrNoPad = \once \override TextScript.padding = #'()
 scrTrillPar = \markup { \concat { "(" \musicglyph #"scripts.trill" ")" } }
 scrOpen = \markup \small "o"
 scrUpBow = \markup \left-align \musicglyph #"scripts.upbow"
