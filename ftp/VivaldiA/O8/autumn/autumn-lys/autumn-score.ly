@@ -23,9 +23,6 @@
 
 % part=x
 %% score-only settings
-\paper {
-  ragged-bottom = ##t
-}
 % end
 
 \score {
