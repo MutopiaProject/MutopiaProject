@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-11-03"
 
   title = "Mit Fried und Freud ich fahr dahin"
   composer = "Johann Sebastian Bach"

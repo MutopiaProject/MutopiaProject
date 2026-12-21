@@ -10,7 +10,6 @@
   style =   "Romantic"
   date = "1819"
   source =  "http://imslp.org/wiki/Image:Mendelssohn_-_Op.16_-_3_Caprices.pdf"
-  %  lastupdated = "2009/04/29"
 
   mutopiainstrument = "Piano"
   mutopiacomposer =   "Mendelssohn-BartholdyF"

@@ -16,7 +16,6 @@
   license = "CC0-1.0"
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
-  lastupdated = "2008-10-24"
   publishDate = "2008-10-28"
   mutopiaId = "240"
 }

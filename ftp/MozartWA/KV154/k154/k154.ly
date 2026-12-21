@@ -17,7 +17,6 @@
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://ziotom78.jimdo.com/"
-  lastupdated = "2014-08-01"
 
   publishDate = "2014-08-05"
   mutopiaId = "425"

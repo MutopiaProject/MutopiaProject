@@ -14,7 +14,6 @@
   license           = "CC-BY-SA-4.0"
   maintainer        = "Fabrice De Volder"
   maintainerEmail   = "fabrice.devolder@fr.sfr.com"
-  lastupdated       = "2006-02-21"
   filename          = "sor_op60_04.ly"
 
   source            = "http://fernandosor.free.fr/op60/sorf-op60-n04.gif"

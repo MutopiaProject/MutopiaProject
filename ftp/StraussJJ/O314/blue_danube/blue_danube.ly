@@ -39,7 +39,6 @@
   maintainer = "Nikos Kouremenos"
   maintainerEmail = "kourem@gmail.com"
   maintainerWeb = "http://members.hellug.gr/nkour/"
-  lastupdated = "2014-03-22"
 
   publishDate = "2014-03-24"
   mutopiaId = "519"

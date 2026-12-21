@@ -14,7 +14,6 @@
   mutopiasource = "Unknown"
   maintainer = "Peter Chubb"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
-  lastupdated = "2009-08-05"
 
   publishDate = "2009-08-05"
   mutopiaId = "195"

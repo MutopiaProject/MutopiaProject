@@ -11,7 +11,6 @@
   maintainerEmail = "music@nerstrand.net"
   style = "Hymn"
   source = "www.cyberhymnal.org"
-  lastupdated = "2008-01-12"
   publishDate = "2008-01-13"
   mutopiaId = "1232"
 }

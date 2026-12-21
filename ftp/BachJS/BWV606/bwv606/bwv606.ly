@@ -10,7 +10,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006-03-16"
 
   title = "Vom Himmel hoch da komm' ich her"
   composer = "Johann Sebastian Bach"

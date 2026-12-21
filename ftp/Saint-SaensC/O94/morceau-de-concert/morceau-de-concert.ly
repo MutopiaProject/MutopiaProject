@@ -21,7 +21,6 @@
   maintainerEmail = "hanwen@cs.uu.nl"
   maintainerWeb = "http://www.cs.uu.nl/~hanwen/"
 
-  lastupdated = "2006-01-02"
   publishDate = "2006-01-02"
   mutopiaId = "27"
 }

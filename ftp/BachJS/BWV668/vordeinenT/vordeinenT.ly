@@ -11,7 +11,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 668"
-  lastupdated = "2006-03-28"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Vor deinen Thron tret' ich"

@@ -7,7 +7,6 @@
   license = "CC0-1.0"
   maintainer = "Dieter Leber"
   maintainerEmail = "dieter.leber@gmx.de"
-  lastupdated = "2009-03-08"
   source = "Edition Peters, 4592"
 
   title = "Lobet den Herrn, alle Heiden (Psalm 117)"

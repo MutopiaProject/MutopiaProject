@@ -23,7 +23,6 @@
   maintainer = "David Surtees"
   maintainerEmail = "mutopia@davidsurtees.com"
   maintainerWeb = "http://www.davidsurtees.com"
-  lastupdated = "2006-12-27"
   publishDate = "2006-12-29"
   mutopiaId = "898"
 }

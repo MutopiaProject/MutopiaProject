@@ -17,7 +17,6 @@
   maintainer = "Maurizio Tomasi"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
-  lastupdated = "2005-07-12"
 
   publishDate = "2005-07-25"
   mutopiaId = "571"

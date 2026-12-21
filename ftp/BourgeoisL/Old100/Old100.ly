@@ -17,7 +17,6 @@
   license = "CC0-1.0"
   maintainer = "Peter Chubb"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
-  lastupdated = "2015-01-11"  %update to 2.18.2 (Javier Ruiz-Alma)
 
 
 

@@ -24,7 +24,6 @@
   license = "CC0-1.0"
   maintainer = "David Bolton"
   maintainerWeb = "http://davidbolton.info/"
-  lastupdated = "2005-08-16"
 
   piece = " "
   publishDate = "2005-08-18"

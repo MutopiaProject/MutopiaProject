@@ -18,7 +18,6 @@
   maintainer = "Davide Castellone"
   maintainerEmail = "davide.castellone@gmail.com"
   mantainerweb = "www.liceonovello.it/Members/kastel"
-  lastupdated =	 "2006-06-27"
   publishDate = "2006-07-02"
   mutopiaId = "550"
 }

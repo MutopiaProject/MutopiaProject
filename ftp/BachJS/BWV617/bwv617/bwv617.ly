@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-11-04"
 
   title = "Herr Gott nun schleuß den Himmel auf"
   composer = "Johann Sebastian Bach"

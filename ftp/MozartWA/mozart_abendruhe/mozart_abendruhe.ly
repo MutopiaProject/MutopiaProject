@@ -7,7 +7,6 @@
   license = "CC0-1.0"
   maintainer = "Dieter Leber"
   maintainerEmail = "dieter.leber@gmx.de"
-  lastupdated = "2009-06-16"
   source = "http://www.cpdl.org/wiki/index.php/Abendruhe_(Wolfgang_Amadeus_Mozart)"
   title = "Abendruhe"
   composer = "Wolfgang Amadeus Mozart (1756-1791)"

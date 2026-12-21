@@ -1,5 +1,3 @@
-%lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
-
 \version "2.12.2"
 
 \header {
@@ -21,7 +19,6 @@
   maintainer = "Roland Goretzki"
   maintainerEmail = "roland@roland-goretzki.de"
   maintainerWeb = "http://www.roland-goretzki.de/"
-  lastupdated = "2009-11-04"
 
   publishDate = "2009-11-30"
   mutopiaId = "1727"

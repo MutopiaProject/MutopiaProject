@@ -10,7 +10,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-11-07"
 
   title = "Hilf Gott, das mir's gelinge"
   subtitle = "a 2 Clav. e Pedale"

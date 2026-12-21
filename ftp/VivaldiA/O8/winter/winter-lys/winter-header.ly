@@ -16,7 +16,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Anonymous" % John Williams (don't say it...)
   maintainerEmail = "smailliw@gmail.com"
-  lastupdated = "2010-01-31"
 
   publishDate = "2010-02-08"
   mutopiaId = "351"

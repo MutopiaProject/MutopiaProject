@@ -19,7 +19,6 @@
   license = "CC0-1.0"
   maintainer = "Nigel Holmes"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
-  lastupdated = "2006-06-27"
 
   publishDate = "2006-06-29"
   mutopiaId = "789"

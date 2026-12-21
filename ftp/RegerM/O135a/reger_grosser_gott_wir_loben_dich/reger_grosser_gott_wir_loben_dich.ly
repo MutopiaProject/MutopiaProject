@@ -7,7 +7,6 @@
   license = "CC0-1.0"
   maintainer = "Dieter Leber"
   maintainerEmail = "dieter.leber@gmx.de"
-  lastupdated = "2009-06-16"
   source = "Edition Peters Nr. 3980"
   title = "Großer Gott, wir loben dich"
   composer = "Max Reger (1873 - 1916)"

@@ -15,9 +15,6 @@
   composer = "Jean Titelouze (1563-1633)"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  %lastupdated = "2004-09-04 Sainte Rosalie "
-  %lastupdated = "2005-05-16 lundi de Pentecôte "
-  lastupdated =  "2011-09-13" % Saint Jean Chrysostome
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
 

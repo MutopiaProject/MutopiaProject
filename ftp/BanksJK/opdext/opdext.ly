@@ -8,7 +8,6 @@
   license = "CC0-1.0"
   maintainer = "James Banks"
   maintainerEmail = "foreclosers (at) gmail.com"
-  lastupdated = "2006-08"
   publishDate = "2006-08-30"
   mutopiaId = "811"
 }

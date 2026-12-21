@@ -21,7 +21,6 @@
   maintainerEmail = "jeff.covey at pobox dot com & patrick at dbp-consulting dot com"
   maintainerWeb = "http://jeffcovey.net/"
   % brought up to 2.11.49 and minor edits by patrick@dbp-consulting.com
-  lastupdated = "2008-06-30"
 
   publishDate = "2008-07-13"
   mutopiaId = "244"

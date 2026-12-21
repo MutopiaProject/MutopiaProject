@@ -14,7 +14,6 @@
   maintainer = "Ramana Kumar"
   maintainerEmail = "ramana.kumar@gmail.com"
   maintainerWeb = "http://xrchz.net"
-  lastupdated = "2007-08-10"
   moreInfo = "The MIDI file for this piece was recorded by the composer, and not automatically generated."
   publishDate = "2007-08-10"
   mutopiaId = "656"

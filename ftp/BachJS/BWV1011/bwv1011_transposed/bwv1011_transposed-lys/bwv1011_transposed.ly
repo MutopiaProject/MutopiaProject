@@ -16,7 +16,6 @@
   style = "Baroque"
   maintainer = "Sébastien Manen"
   maintainerEmail = "sebastien(dot)bugzilla(at)gmail(dot)com"
-  lastupdated = "2017-11-28"
   moreinfo = "An edition for viola is also available in the zipped sources. See also <a href=\"http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2219\">Piece 2219</a>"
   license = "CC0-1.0"
   publishDate = "2018-03-31"

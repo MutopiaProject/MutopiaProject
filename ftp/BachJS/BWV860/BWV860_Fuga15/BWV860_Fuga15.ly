@@ -12,7 +12,6 @@
   license = "CC0-1.0"
   maintainer = "Stelios Samelis"
   maintainerEmail = "chopin@zak.forthnet.gr"
-  lastupdated = "2005-08-20"
 
   publishDate = "2005-10-03"
   mutopiaId = "605"

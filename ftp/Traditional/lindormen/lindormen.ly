@@ -24,7 +24,6 @@
 
 
 
-  lastupdated = "2006-11-26"
   publishDate = "2006-12-01"
   mutopiaId = "883"
 }

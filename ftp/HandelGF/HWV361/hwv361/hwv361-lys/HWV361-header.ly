@@ -14,7 +14,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Felix Hammer"
   maintainerEmail = "f.hammer@web.de"
-  lastupdated = "2005-12-15"
 
   publishDate = "2006-01-20"
   mutopiaId = "652"

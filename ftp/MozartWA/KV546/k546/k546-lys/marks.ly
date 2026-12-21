@@ -15,7 +15,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Carlo Stemberger"
   maintainerEmail = "carlo.stemberger@studenti.unimi.it"
-  lastupdated = "2006-10-20"
   publishDate = "2007-02-01"
   mutopiaId = "852"
 }

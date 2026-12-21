@@ -21,7 +21,6 @@
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2005-08-11"
   title = "Siciliana"
   composer = "Fernando Sor"
 

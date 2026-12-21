@@ -16,8 +16,6 @@
   license = "CC-BY-SA-4.0"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2007-05-17"
-  %%lastlastupdated = "2005-07-20"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Conditor alme siderum (3e verset)"

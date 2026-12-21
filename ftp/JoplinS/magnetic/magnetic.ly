@@ -15,7 +15,6 @@
   filename = "magnetic.ly"
   maintainer = "Kurt Holtrop"
   maintainerEmail = "kurt.holtrop@juno.com"
-  lastupdated = "2004-03-28"
 
 
   publishDate = "2008-09-08"

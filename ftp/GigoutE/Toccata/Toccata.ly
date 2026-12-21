@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   source = "http://imslp.org"
   opus = ""
-  lastupdated = "2010-03-13"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Dix Pièces pour orgue : Toccata"

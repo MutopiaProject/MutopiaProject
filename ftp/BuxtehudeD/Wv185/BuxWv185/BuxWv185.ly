@@ -259,7 +259,6 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
   license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
-  lastupdated = "2010-03"
 
   title = \markup\column\center-align {
     " " " " "Erhalt uns, Herr, bei deinem Wort"

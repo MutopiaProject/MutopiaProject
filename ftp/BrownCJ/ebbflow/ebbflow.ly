@@ -12,7 +12,6 @@
   license = "CC-BY-4.0"
   maintainer = "Silas Brown"
   maintainerWeb="http://ssb22.user.srcf.net/"
-  lastupdated = "2006-08-28"
   publishDate = "2006-08-30"
   mutopiaId = "812"
 }

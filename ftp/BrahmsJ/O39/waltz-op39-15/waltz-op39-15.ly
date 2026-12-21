@@ -13,7 +13,6 @@
   maintainer = "Brian D. Rude"
   maintainerEmail = "brianrude@hotmail.com"
   maintainerWeb = "http://brianrude.com"
-  lastupdated = "2006-07-08"
   publishDate = "2006-07-30"
   mutopiaId = "794"
 }

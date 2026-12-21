@@ -74,7 +74,6 @@ verseD = \lyricmode {
   poet = "Edmund Prys (1543-1623)"
   composer = "Robert H. Williams (1805-1876)"
   instrument = "Quartet and Piano"
-  lastupdated = "2007-09-07"
   mutopiatitle = "Dymuniad"
   mutopiacomposer = "WilliamsRH"
   date = "1835"

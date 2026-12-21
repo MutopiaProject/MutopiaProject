@@ -15,7 +15,6 @@
   composer = " "
   poet = " "
   dedication = " "
-  lastupdated = "2007-02-13"
   oddheader = " "
   license = "CC-BY-SA-4.0"
   maintainer = "Erasmo Fernandes"

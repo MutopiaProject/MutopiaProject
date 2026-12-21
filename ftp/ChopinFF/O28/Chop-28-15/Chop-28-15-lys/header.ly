@@ -27,7 +27,6 @@
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
   license = "CC0-1.0"
-  lastupdated = "2015-01-15"  %Update to LilyPond v2.18.2 (Javier Ruiz-Alma)
 
   publishDate = "2015-01-16"
   mutopiaId = "471"

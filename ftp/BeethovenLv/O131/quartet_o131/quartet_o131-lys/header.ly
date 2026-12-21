@@ -13,7 +13,6 @@ license			= "CC-BY-SA-4.0"
 maintainer			= "Will Oram"
 maintainerEmail	= "spamguy@foxchange.com"
 maintainerWeb		= "http://spamguy.blog-city.com"
-lastupdated		= "2005-07-10"
 
 publishDate = "2005-08-19"
 mutopiaId = "594"

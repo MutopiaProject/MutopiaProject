@@ -14,7 +14,6 @@
   license = "CC0-1.0"
   maintainer = "James Banks"
   maintainerEmail = "foreclosers (at) gmail.com"
-  lastupdated = "2006-06-25"
   title = "Prelude"
   composer = "James Banks"
   publishDate = "2006-07-23"

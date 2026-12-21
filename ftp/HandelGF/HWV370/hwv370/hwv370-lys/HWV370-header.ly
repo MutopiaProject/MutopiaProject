@@ -14,7 +14,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Felix Hammer"
   maintainerEmail = "f.hammer@web.de"
-  lastupdated = "2005-12-15"
 
   publishDate = "2006-01-20"
   mutopiaId = "654"
@@ -37,7 +36,6 @@
   %  copyright = "Creative Commons Attribution-ShareAlike 2.5"
   %  maintainer = "Felix Hammer"
   %  maintainerEmail = "f.hammer@web.de"
-  %  lastupdated = "2005/Dec/15"
   %
   % tagline =  \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \fontsize #-2 \line { Sheet music from \with-url #"http://www.lehrsaiten.de" \line { \fontsize #-3 www. \hspace #-1.0 lehrsaiten \hspace #-1.0 \fontsize #-3 .de \hspace #0.5 } • \hspace #0.5  Typeset using \with-url #"http://www.LilyPond.org" \line { \fontsize #-3 www. \hspace #-1.0 LilyPond \hspace #-1.0 \fontsize #-3 .org } by \maintainer \hspace #-1.0 . } \line { \fontsize #-2 \line { \italic Free to download, with the \italic freedom to distribute, modify and perform. } } \line { \fontsize #-4 \line { Licensed under the Creative Commons Attribution-ShareAlike 2.5 License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/2.5" http://creativecommons.org/licenses/by-sa/2.5  } } } }
 

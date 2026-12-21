@@ -187,7 +187,6 @@ LGottesRatX = \lyricmode {
   style = "Romantic"
   license = "CC-BY-4.0"
   maintainer = "Klaus Rettinghaus"
-  lastupdated = "2017-07-07"
 
   publishDate = "2014-03-23"
   mutopiaId = "1707"

@@ -18,7 +18,6 @@
   maintainer = "Carl M. Bolstad"
   maintainerEmail = "ordinaryguy AT  zipcon. DOT net"
   maintainerWeb = " "
-  lastupdated = "2006-08-06"
   opus = "BWV 826"
   publishDate = "2006-08-21"
   mutopiaId = "602"

@@ -11,7 +11,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition OrgelWerke Bd 4. 1893"
   opus = "BWV 721"
-  lastupdated = "2006-02-26"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Erbarm dich mein, o Herre Gott"

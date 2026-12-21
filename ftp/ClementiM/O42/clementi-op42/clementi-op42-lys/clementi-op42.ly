@@ -40,7 +40,6 @@
   maintainer = "Javier Ruiz-Alma"
   maintainerEmail = "javier (at) ruiz-alma.com"
   license = "CC-BY-SA-4.0"
-  lastupdated = "2014-02-17"
 
   publishDate = "2014-02-18"
   mutopiaId = "1938"

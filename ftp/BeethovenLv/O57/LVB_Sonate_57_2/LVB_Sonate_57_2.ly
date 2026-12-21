@@ -30,7 +30,6 @@
   license = "CC0-1.0"
   maintainer = "Andreas Scherer"
   maintainerEmail = "andreas_mutopia@freenet.de"
-  lastupdated = "2014-01-11"
 
   publishDate = "2014-03-28"
   mutopiaId = "288"

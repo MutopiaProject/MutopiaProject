@@ -8,7 +8,6 @@
   style        = "Romantic"
   license      = "CC-BY-SA-4.0"
   enteredby    = "Sam Bivens"
-  lastupdated  = "2015-04-23"
   date         = "20 August 1884"
   source       = "Composer Manuscript, Austrian National Library, Mus.Hs.44609/1"
 

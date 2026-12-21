@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 640"
-  lastupdated = "2006-06-01"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "In dich hab' ich gehoffet, Herr"

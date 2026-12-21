@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Kit Wolf"
   maintainerEmail = "flowtik situated in the domain of yahoo.com"
-  lastupdated = "2009-10"
 
   publishDate = "2009-11-01"
   mutopiaId = "1722"

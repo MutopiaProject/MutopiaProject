@@ -15,7 +15,6 @@
   license = "CC-BY-SA-4.0"
   source = "Archives des Maîtres de l'Orgue, vol. 7 - A. Durand et fils - 1905 - Alexandre Guilmant"
   opus = ""
-  lastupdated = "2006-03-09"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Offertoire"

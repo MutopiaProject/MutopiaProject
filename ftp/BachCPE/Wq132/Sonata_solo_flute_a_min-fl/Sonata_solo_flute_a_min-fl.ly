@@ -14,7 +14,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Giorgio Bonafede"
   maintainerEmail = "hoodooman@tin.it"
-  lastupdated = "2006-02-14"
 
   publishDate = "2006-02-19"
   mutopiaId = "674"

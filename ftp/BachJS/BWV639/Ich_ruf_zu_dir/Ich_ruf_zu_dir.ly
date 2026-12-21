@@ -12,7 +12,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 639"
-  lastupdated = "2006-05-02"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Ich ruf' zu dir, Herr Jesu Christ"

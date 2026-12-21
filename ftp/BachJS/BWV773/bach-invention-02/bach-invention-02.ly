@@ -11,7 +11,6 @@
   license = "CC0-1.0"
   maintainer = "Allen Garvin"
   maintainerEmail = "AGarvin@tribalddb.com"
-  lastupdated = "2005-12-25"
 
   publishDate = "2008-06-15"
   mutopiaId = "58"

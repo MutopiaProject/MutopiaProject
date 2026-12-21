@@ -14,7 +14,6 @@
   maintainer = "Imre Polik"
   maintainerEmail = "imre@polik.net"
   maintainerWeb = "http://imre.polik.net"
-  lastupdated = "2011-12-14"
 
   publishDate = "2011-12-19"
   mutopiaId = "1814"

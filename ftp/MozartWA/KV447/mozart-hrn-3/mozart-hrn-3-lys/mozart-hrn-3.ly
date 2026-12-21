@@ -34,7 +34,6 @@
   maintainer = "hanwen@cs.uu.nl"
   maintainerEmail = "hanwen@cs.uu.nl"
   maintainerWeb = "http://www.cs.uu.nl/~hanwen/"
-  lastupdated = "2014-01-18"
   source = "Edition Breitkopf 2563 (Ed. Henri Kling)"
 
   publishDate = "2014-03-28"

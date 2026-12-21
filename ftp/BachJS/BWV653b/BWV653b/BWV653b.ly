@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   source = "J.S. Bach, 5e cahier de chorals variés, n° 30, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils."
   opus = "BWV 653b"
-  lastupdated = "2006-05-14"
   enteredby = "Gérard Gréco"
   maintainer = \enteredby
   mutopiatitle = "An Wasserflüssen Babylon"

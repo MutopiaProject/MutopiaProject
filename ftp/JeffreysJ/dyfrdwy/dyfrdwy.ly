@@ -67,7 +67,6 @@ verseC = \lyricmode {
   poet = "Edmund Prys (1543-1623)"
   composer = "John Jeffreys (1718-1798)"
   instrument = "Quartet and Piano"
-  lastupdated = "2007-09-07"
   mutopiatitle = "Dyfrdwy"
   mutopiacomposer = "JeffreysJ"
   date = "1839"

@@ -13,7 +13,6 @@
   license = "CC0-1.0"
   maintainer = "Benjamin Bloomfield"
   maintainerEmail = "bhb123@gmail.com"
-  lastupdated = "2005-10-10"
 
   publishDate = "2005-10-17"
   mutopiaId = "608"

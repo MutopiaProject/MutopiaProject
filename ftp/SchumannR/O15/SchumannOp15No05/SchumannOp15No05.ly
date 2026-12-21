@@ -16,7 +16,6 @@
   maintainer = "Ying-Chun Liu"
   maintainerEmail = "PaulLiu.bbs@bbs.cis.nctu.edu.tw"
   maintainerWeb = "http://www.cis.nctu.edu.tw/~is86007/"
-  lastupdated = "2006-02-01"
 
   publishDate = "2006-02-01"
   mutopiaId = "372"

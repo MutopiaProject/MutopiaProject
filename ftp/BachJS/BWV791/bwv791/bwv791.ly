@@ -12,7 +12,6 @@
   license = "CC0-1.0"
   maintainer = "Olivier Vermersch"
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
-  lastupdated = "2002-03-07"
 
   publishDate = "2008-06-15"
   mutopiaId = "204"

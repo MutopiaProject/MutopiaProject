@@ -12,7 +12,6 @@
   style = "Baroque"
   license = "CC0-1.0"
   maintainerEmail = "orrigo.gp@rosenet.it"
-  lastupdated = "2015-08-30"
 
   publishDate = "2015-09-01"
   mutopiaId = "35"

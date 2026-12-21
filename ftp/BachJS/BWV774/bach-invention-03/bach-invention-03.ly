@@ -10,7 +10,6 @@
   composer =	"Johann Sebastian Bach (1685-1750)"
   style =	"Baroque"
   source =	"Bach-Gesellschaft"
-  lastupdated =	"2003-05-17"
 
   mutopiainstrument = "Harpsichord, Piano"
   mutopiacomposer =   "BachJS"

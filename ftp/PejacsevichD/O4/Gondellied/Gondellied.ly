@@ -21,7 +21,6 @@ first croatian woman compositor
   license = "CC0-1.0"
   maintainer = "Stjepan Brbot"
   maintainerEmail = "stjepan.brbot@zg.t-com.hr"
-  lastupdated = "2007-10-15"
 
   publishDate = "2007-10-13"
   mutopiaId = "1057"

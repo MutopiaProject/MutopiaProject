@@ -13,7 +13,6 @@
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Lincoln Smith"
-  lastupdated = "2005-09-27"
 
   publishDate = "2005-09-28"
   mutopiaId = "603"

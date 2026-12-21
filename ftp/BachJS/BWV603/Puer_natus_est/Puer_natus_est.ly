@@ -12,7 +12,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 603"
-  lastupdated = "2006-04-05"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Puer natus in Bethlehem"

@@ -9,7 +9,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006-04-08"
 
   title = "Wer nur den lieben Gott lässt walten"
   composer = "Johann Sebastian Bach"

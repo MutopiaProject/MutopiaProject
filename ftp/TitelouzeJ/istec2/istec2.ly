@@ -20,7 +20,6 @@
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   license = "CC-BY-SA-4.0"
-  lastupdated = "2015-06-21"
 
   publishDate = "2015-08-21"
   mutopiaId = "2045"

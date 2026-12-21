@@ -20,7 +20,6 @@
   style = "Romantic"
   enteredby = "Samuel Rummel"
   maintainer = "Samuel Rummel"
-  lastupdated = "2015-03-07"
 
   publishDate = "2015-03-25"
   mutopiaId = "1999"

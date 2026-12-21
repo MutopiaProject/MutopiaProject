@@ -13,7 +13,6 @@ style =			"Classical"
 maintainer =		"Alexander Klein"
 maintainerEmail =	"AlexK@athenstean.com"
 maintainerWeb =		"www.athenstean.com"
-lastupdated =		"2005-08-10"
 
 license = "CC-BY-SA-4.0"
 publishDate = "2018-06-08"

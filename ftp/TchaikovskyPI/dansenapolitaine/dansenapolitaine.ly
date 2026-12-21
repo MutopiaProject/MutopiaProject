@@ -10,7 +10,6 @@
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Laurence Sardain"
-  lastupdated = "2006-12-21"
   title = "Le Lac des Cygnes"
   subtitle = "Danse Napolitaine"
   composer = "Piotr Ilitch Tchaïkovski"

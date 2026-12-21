@@ -12,7 +12,6 @@
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2004-05-02"
   filename = "sor_op1_5_3.ly"
   dedication = "Composés et dédiés à Mrs Davenport"
   title = "Six divertissements pour la guitare"

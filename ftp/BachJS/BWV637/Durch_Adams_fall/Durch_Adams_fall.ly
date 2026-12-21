@@ -12,7 +12,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 637"
-  lastupdated = "2006-06-04"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Durch Adams Fall ist ganz verderbt"

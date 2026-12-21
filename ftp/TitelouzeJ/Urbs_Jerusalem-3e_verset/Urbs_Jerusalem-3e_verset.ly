@@ -14,8 +14,6 @@
   license = "CC-BY-SA-4.0"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  % lastupdated = "2005-11-27, 1er dimanche de l'Avent"
-  lastupdated = "2006-10-10" % Sainte Thérèse de Lisieux
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
 

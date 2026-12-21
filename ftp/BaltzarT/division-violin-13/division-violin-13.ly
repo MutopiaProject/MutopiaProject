@@ -14,7 +14,6 @@
   maintainer = "Allen Garvin"
   maintainerEmail = "allen.garvin@dal.tribalddb.com"
   maintainerWeb = "http://agarvin.nitfol.com"
-  lastupdated = "2008-07-20"
   filename = "division-violin-13.ly"
 
   publishDate = "2009-02-22"

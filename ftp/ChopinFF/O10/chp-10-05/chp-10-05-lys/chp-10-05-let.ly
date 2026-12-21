@@ -49,7 +49,6 @@
 % it could perhaps be impossible to decide, which is the "correct" note ...
 
 \version "2.10.15"
-%lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 
 \header {
   filename      =       "chp-10-05-a4.ly"
@@ -70,7 +69,6 @@
   maintainer             =       "Roland Goretzki"
   maintainerEmail        =       "roland@roland-goretzki.de"
   maintainerWeb          =       "http://www.roland-goretzki.de/"
-  lastupdated            =       "2007-02-10"
 
   % alt: % footer = "Mutopia-2006/MONAT/TAG-REFNR"
 

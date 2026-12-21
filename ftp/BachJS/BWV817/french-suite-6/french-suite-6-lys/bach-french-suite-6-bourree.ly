@@ -8,7 +8,6 @@
   style        = "Baroque"
   license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
-  lastupdated  = "2014-04-15"
   date         = "1722"
   source       = "Bach-Gesellschaft, 1863"
 

@@ -20,7 +20,6 @@ al = {} te = {} ba = {} nu = {}
   license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
-  lastupdated = "2008-04"
 
   title =  \markup\fontsize #3 \center-align{ " " " " " " " " " " " " "Final de la sixième sonate" }
   composer = \markup\fontsize #3 \bold \center-align{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}

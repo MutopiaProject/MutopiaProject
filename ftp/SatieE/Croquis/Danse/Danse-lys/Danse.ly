@@ -10,7 +10,6 @@
   style        = "Avant-garde"
   license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
-  lastupdated  = "2015-06-02"
   date         = "1913"
   source       = "Paris: Demets, 1913. Plate E. 1789 D."
 

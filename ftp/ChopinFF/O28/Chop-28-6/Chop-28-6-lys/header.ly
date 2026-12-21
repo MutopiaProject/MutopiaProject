@@ -25,7 +25,6 @@
   maintainer = "Magnus Lewis-Smith"
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
-  lastupdated = "2015-01-05"
   license = "CC0-1.0"
 
   publishDate = "2015-01-17"

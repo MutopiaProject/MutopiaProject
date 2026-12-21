@@ -98,7 +98,6 @@ LRule = \lyricmode {
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Klaus Rettinghaus"
-  lastupdated = "2005-08-17"
 
   publishDate = "2005-08-18"
   mutopiaId = "574"

@@ -16,7 +16,6 @@
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Till Rettig"
-  lastupdated = "2008-04-03"
 
   publishDate = "2008-04-21"
   mutopiaId = "1398"

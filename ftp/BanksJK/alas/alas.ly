@@ -15,7 +15,6 @@
   style = "Hymn"
   maintainer = "James Banks"
   maintainerEmail = "foreclosers (at) gmail.com"
-  lastupdated = "2006-09"
   publishDate = "2006-09-07"
   mutopiaId = "813"
 }

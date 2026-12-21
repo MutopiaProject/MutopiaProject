@@ -10,7 +10,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-01-20"
 
   title = "Jesus Christus, unser Heiland, der von uns den Zorn Gottes wand"
   subtitle = "(sub Communione)"

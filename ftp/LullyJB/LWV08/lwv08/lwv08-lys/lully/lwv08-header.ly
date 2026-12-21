@@ -11,7 +11,6 @@
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
-  lastupdated = "2006-02-16"
 
   publishDate = "2006-04-16"
   mutopiaId = "738"

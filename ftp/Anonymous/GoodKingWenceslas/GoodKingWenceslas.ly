@@ -12,7 +12,6 @@
   license = "CC0-1.0"
   maintainer = "James Kilfiger"
   maintainerEmail = "james.kilfiger@gmail.com"
-  lastupdated = "2007-01-08"
   publishDate = "2007-01-10"
   mutopiaId = "905"
 }

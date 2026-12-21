@@ -9,7 +9,6 @@
   style        = "Avant-garde"
   license      = "CC-BY-SA-4.0"
   enteredby    = "Knute Snortum"
-  lastupdated  = "2015-07-18"
   date         = "1890"
   source       = "EDITIONS SALABERT, 22, Rue Chauchat. Paris, 1913"
 

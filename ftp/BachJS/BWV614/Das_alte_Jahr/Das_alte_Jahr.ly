@@ -24,7 +24,6 @@
   mutopiainstrument = "Organ"
   style="Baroque"
   maintainerEmail = ""
-  lastupdated = "2006-10-04" % Saint François d'Assise
   opus="BWV 614"
   publishDate = "2006-10-12"
   mutopiaId = "849"

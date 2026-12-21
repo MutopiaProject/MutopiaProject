@@ -24,7 +24,6 @@
   license = "CC0-1.0"
   enteredby = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
-  lastupdated = "2005-03-01"
 
   % % These are headers used by the Mutopia Project
   % http://www.mutopiaproject.org/
@@ -35,7 +34,6 @@
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
   maintainerWeb = ""
-  lastupdated = "2005-10-17"
 
   publishDate = "2005-10-24"
   mutopiaId = "611"

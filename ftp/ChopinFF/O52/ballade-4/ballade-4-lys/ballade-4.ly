@@ -33,7 +33,6 @@
   license = "CC0-1.0"
   maintainer = "Bruce J Keeler"
   maintainerEmail = "bruce@gridpoint.com"
-  lastupdated = "2016-10-17"
 
   publishDate = "2016-10-28"
   mutopiaId = "422"

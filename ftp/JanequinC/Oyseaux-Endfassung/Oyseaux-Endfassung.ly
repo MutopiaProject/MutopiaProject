@@ -15,7 +15,6 @@
   source = "Leduc 1898"
   license = "CC0-1.0"
   maintainer = "Till Rettig"
-  lastupdated = "2006-11-16"
   mutopiainstrument = "Choir"
   style = "Renaissance"
   publishDate = "2006-12-01"

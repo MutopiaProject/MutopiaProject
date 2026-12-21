@@ -7,7 +7,6 @@
   style        = "Baroque"
   license      = "CC0-1.0"
   enteredby    = "Joel Mayes"
-  lastupdated  = "2001-07-08"
   date         = "1722"
 
   mutopiatitle       = "French Suite no. 5 in G major"

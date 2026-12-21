@@ -11,7 +11,6 @@
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Stelios Samelis"
-  lastupdated = "2005-08-15"
   version = "2.6.0"
 
   piece = " "

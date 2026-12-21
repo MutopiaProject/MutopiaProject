@@ -9,7 +9,6 @@
   license = "CC0-1.0"
   maintainer = "Liang Seng"
   maintainerEmail = "seng_liang@hotmail.com"
-  lastupdated = "2006-02-21"
 
   publishDate = "2006-02-25"
   mutopiaId = "686"

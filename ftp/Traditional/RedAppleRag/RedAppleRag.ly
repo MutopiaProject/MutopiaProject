@@ -11,7 +11,6 @@
   maintainer = "Taj Morton"
   maintainerEmail = "taj@wildgardenseed.com"
   maintainerWeb = "http://www.wildgardenseed.com/"
-  lastupdated = "2012-11-15"
 
   publishDate = "2012-12-23"
   mutopiaId = "529"

@@ -94,14 +94,11 @@
 %    <http://pi.lib.uchicago.edu/1001/dig/chopin/>,
 %    and G. Henle.
 
-%lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
-
 \version "2.8.1"
 
 \header {
   filename      =       "letter-chopin-25-02-wfp.ly"
   title         =       \markup \fontsize #1 { "Etüde f-moll" }
-  %subsubtitle   =       \lastupdated
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
   opus          =       \markup \center-align { \fontsize #-11 " " \normalsize "Opus 25 Nr. 2" }
   enteredby     =       "Roland Goretzki"
@@ -117,7 +114,6 @@
   maintainer = "Roland Goretzki"
   maintainerEmail = "roland@roland-goretzki.de"
   maintainerWeb = "http://www.roland-goretzki.de/"
-  lastupdated = "2006-05-09"
 
   publishDate = "2006-05-10"
   mutopiaId = "757"

@@ -363,7 +363,6 @@ pieds = \relative mi, {
   license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
-  lastupdated = "2013-05"
 
   publishDate = "2013-06-16"
   mutopiaId = "1843"

@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Daniel Widyanto"
   maintainerEmail = "kunilkuda@gmail.com"
-  lastupdated = "2005-01-21"
 
   publishDate = "2005-01-21"
   mutopiaId = "521"

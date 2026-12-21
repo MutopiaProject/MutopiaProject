@@ -16,8 +16,6 @@
   composer = "Jean Titelouze (1563-1633)"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2011-09-17"
-  % lastupdated = "2005-04-16"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
 

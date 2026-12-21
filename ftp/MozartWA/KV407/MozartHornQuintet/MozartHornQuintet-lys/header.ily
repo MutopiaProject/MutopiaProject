@@ -14,7 +14,6 @@
   style = "Classical"
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
-  lastupdated = "2008-02-18"
   publishDate = "2008-10-29"
   mutopiaId = "1369"
 }

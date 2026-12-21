@@ -19,7 +19,6 @@
   license = "CC0-1.0"
   maintainer = "J. Hahn"
   maintainerEmail = "jenn_mutopia@peace.tbcnet.com"
-  lastupdated = "2006-10-11"
   publishDate = "2006-10-16"
   mutopiaId = "851"
 }

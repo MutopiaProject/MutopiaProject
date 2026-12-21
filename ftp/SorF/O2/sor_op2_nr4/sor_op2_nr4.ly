@@ -10,7 +10,6 @@
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2005-08-13"
   license = "CC-BY-SA-4.0"
 
   publishDate = "2005-08-14"

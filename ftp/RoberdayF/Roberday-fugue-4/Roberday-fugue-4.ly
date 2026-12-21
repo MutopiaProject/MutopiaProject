@@ -14,7 +14,6 @@
   license = "CC-BY-SA-4.0"
   source = "Archives des maîtres de l'orgue, vol.3, 1901, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2006-02-17"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Fugue 4me"

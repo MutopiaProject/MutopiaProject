@@ -11,7 +11,6 @@
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Stelios Samelis"
-  lastupdated = "2005-10-23"
   version = "2.6.0"
 
   publishDate = "2005-10-29"

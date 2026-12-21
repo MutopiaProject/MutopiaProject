@@ -10,7 +10,6 @@
   license = "CC0-1.0"
   maintainer = "Allen Garvin"
   maintainerEmail = "agarvin@tribalddb.com"
-  lastupdated = "2009-12-08"
   filename = "division-violin-two-27.ly"
   publishDate = "2009-12-15"
   mutopiaId = "1730"

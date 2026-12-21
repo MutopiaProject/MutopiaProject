@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-11-05"
 
   title = "Christus der uns seelig macht"
   subtitle = "in Canone al' Ottava"

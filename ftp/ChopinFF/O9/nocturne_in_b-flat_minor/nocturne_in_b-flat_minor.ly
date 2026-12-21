@@ -443,7 +443,6 @@ leftNotes = \relative c {
 
   maintainer = "Benjamin D. Esham"
   maintainerEmail = "bdesham@gmail.com"
-  lastupdated = "2005-08-07"
 
   publishDate = "2005-08-08"
   mutopiaId = "582"
