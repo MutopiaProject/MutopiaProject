@@ -9,7 +9,7 @@
   composer = "W. A. Mozart (1756-1791) "
   opus = "K. 299"
   instrument = "Contrabasso"
-  mutopiacomposer= "Mozart W.A."
+  mutopiacomposer= "MozartWA"
   mutopiaopus = "K.299"
   mutopiainstrument = "Contrabasso"
   source = "Breitkopf & Härtel (from complete works edition 1877-1883)"
