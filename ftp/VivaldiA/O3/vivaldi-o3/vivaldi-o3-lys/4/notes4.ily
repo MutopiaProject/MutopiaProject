@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 3/8 \key e \minor s4.*131 \bar "|."}
-incmidi = "midi4.ily"
+incmidi = "4/midi4.ily"
 
 tuttiAI = \relative c''' {
   g8 g16 fis g a |

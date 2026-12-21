@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Largo" \time 4/4 \key a \major s1*12 \bar "||"}
-incmidi = "midi2.ily"
+incmidi = "5/midi2.ily"
 
 violinI = \relative c'' {
   r4 r8 cis16_"Solo e Cantabile" d e( fis e a) e( fis e a) |
