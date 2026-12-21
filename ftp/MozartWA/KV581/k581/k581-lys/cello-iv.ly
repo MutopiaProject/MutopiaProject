@@ -91,7 +91,7 @@ celloFourthMov =  \relative a {
 
 %%% 50
     |  gis)
-    |  a8[-. a-.] r a(   gis)[-. gis-.] r a(
+    |  a8[-. a-.] r a(   gis)[ gis-.] r a(
     |   e)[ e-.] e4r2
     | a1(
     |  gis)

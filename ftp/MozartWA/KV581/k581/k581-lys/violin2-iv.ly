@@ -190,7 +190,7 @@ violinIIFourthMov =  \relative cis'' {
   | a4.(\trill  gis16[  a)] e4 r
 
 %%% 110
-  | e-.\f e-. cis-. cis-.
+  | e\f e-. cis-. cis-.
   |  d8.[( e16 fis8.  d16)] b4-. b-.
   | cis-. cis-. d-. d-.
   | b4.(\trill  a16[  b)] cis4 r
@@ -205,7 +205,7 @@ violinIIFourthMov =  \relative cis'' {
   | f  bes,)
   | b!(  a4) r
   | fis'4-. fis-. e-. e-.
-  |  d8.[(\f e16 fis8.  d16)] cis4-.\p cis-.
+  |  d8.[(\f e16 fis8.  d16)] cis4\p cis
   | fis-. fis-. e-. e-.
   |  d8.[(\f e16 fis8.  d16)] cis2\p
   | cis'2(  b4) r

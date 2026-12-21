@@ -69,7 +69,7 @@ clarinetSecondMov =  \relative c'' {
       {
         \center-align {
           \musicglyph #"scripts.turn"
-          \teeny \semisharp
+          \teeny \sharp
         }
       }
     }
@@ -82,7 +82,7 @@ clarinetSecondMov =  \relative c'' {
       {
         \center-align {
           \musicglyph #"scripts.turn"
-          \teeny \semisharp
+          \teeny \natural
         }
       }
     }
@@ -108,8 +108,8 @@ clarinetSecondMov =  \relative c'' {
   g16 ]
   |  a8[( c b a g  f)]
   |  e16[( f fis g]  e[ f fis  g)]  a[( bes b  c)]
-  |  a[( bes b  c)] << d,2 \context Voice = "x" { s4. \tiny \stemUp  c16[(  d)] } >>
-  | c4 r32  c,[( d e]  f[ g a b]  c[ d e f]  g[ a b  c)]
+  |  a[( bes b  c)] << d,2\startTrillSpan \context Voice = "x" { s4. \tiny \stemUp  c16[(  d)] } >>
+  | c4\stopTrillSpan r32  c,[( d e]  f[ g a b]  c[ d e f]  g[ a b  c)]
   | r4 r32  d,,[( e f]  g[ a bes c]  d[ e fis g]  a[ bes c  d)]
   | r4 r32  c,,[( d e]  f[ g a b]  c[ d e f!]  g[ a b  c)]
   | r4 r32  b,,[( \< c d]  e[ f g  a\!]  b16[ c32 d]  e[ f g  a)]
