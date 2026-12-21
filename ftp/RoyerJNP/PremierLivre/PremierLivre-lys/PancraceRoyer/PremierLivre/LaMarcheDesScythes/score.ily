@@ -261,7 +261,7 @@
           <re, fad, la, do! re> <re, fad, la, do! re> |
           <re, sol, si, re> <re, sol, si, re> |
           <re, sol, sib,! re> <re, sol, sib,! re> |
-          << \new Voice { \voiceTwo re,2 } \new Voice { \voiceOne re } \new Voice { \voiceOne \afterGrace s64 {sol,16[ la,]} } >>
+          << \new Voice { \voiceTwo re,2 } \new Voice { \voiceOne \afterGrace re { sol,16[ la,] } } >>
           re'32 do' si la sol fad sol la sol fad mi re do si, do re |
           sol,,4 sol8 fa sol fa sol\mordent sol, |
           %%
