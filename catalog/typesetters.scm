@@ -172,6 +172,7 @@
 (typesetter MayesJ "Joel Mayes")
 (typesetter McDougallS "Steven McDougall"
             #:web "http://world.std.com/~swmcd/steven/")
+(typesetter McGuireA "Alex McGuire")
 (typesetter McNamaraD "David McNamara")
 (typesetter MegginsonD "David Megginson")
 (typesetter MehrbachJ "Jesse Mehrbach")
