@@ -74,7 +74,7 @@ global = {
         \voiceOne a,2-\prall \oneVoice r16 a gis fis \voiceOne gis4-\mordent |
         \oneVoice a4-\mordent \voiceOne r8 e8 fis4 s4 |
         e2 ( \oneVoice fis4 )-\mordent \voiceOne gis4 |
-        s2 d4\rest fis |
+        s2 r4 fis |
         e2*1/2 cis4 a2 ~ |
         a4 gis8 d8\rest b,4 ~ b,8 a,16-\prall gis,-4 |
         r8 cis' fis4-\markup \finger "3-1" r8 b8 e4 ~ |
