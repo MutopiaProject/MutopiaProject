@@ -120,7 +120,7 @@ soprano =  \relative do' {
   |%15
   mi red-3 fad-1-5   dod-3 sid-2 dod-1-3
   |%16
-  mi-5 red8.-4 dod16-3   dod4 ~ \offm <la dod mi>8-1-3-5 ~
+  mi-5 red8.-4 dod16-3   dod4 ~ <la dod mi>8-1-3-5 ~
   |%17 soprano
   <la dod mi> <si re>-2-4 \e <la dod>^"1"^"3-4"   <sold si>4-2-3 <la dod>8-2-4
   %\break
