@@ -111,7 +111,7 @@ catalog=$PWD/catalog
 # Header fields that the site reads, which prefers a field mutopiaX to X
 fields=(title subtitle composer opus poet lyricist instrument style source
   license licence copyright date metre meter arranger maintainer
-  maintainerEmail maintainerWeb moreInfo lastupdated publishDate mutopiaId)
+  maintainerEmail maintainerWeb moreInfo publishDate mutopiaId)
 mutopia_fields=(title composer opus poet lyricist instrument style source
   license copyright date metre meter arranger maintainer maintainerEmail
   maintainerWeb moreInfo)
