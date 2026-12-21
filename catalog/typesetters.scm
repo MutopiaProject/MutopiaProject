@@ -126,6 +126,7 @@
 (typesetter IntartagliaB "Benjamin Intartaglia")
 (typesetter JandaF "Felix Janda")
 (typesetter JohnsonD "Daniel Johnson")
+(typesetter JonesA "Alexander Jones")
 (typesetter JoretG "Gwenaël Joret")
 (typesetter JunesH "Heikki Junes")
 (typesetter Karel "Karel")
