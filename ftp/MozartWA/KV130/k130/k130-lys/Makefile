@@ -96,9 +96,9 @@ k130-basso.pdf: k130-basso.ly $(BASSO_FILES)
 
 ############################################################
 
-score: k130-score.pdf
+score: k130.pdf
 
-k130-score.pdf: k130-score.ly $(FLUTES_FILES) $(HORN1_FILES) $(HORN2_FILES) $(HORN3_FILES) $(HORN4_FILES) $(VIOLIN1_FILES) $(VIOLIN2_FILES) $(VIOLA_FILES) $(BASSO_FILES)
+k130.pdf: k130.ly $(FLUTES_FILES) $(HORN1_FILES) $(HORN2_FILES) $(HORN3_FILES) $(HORN4_FILES) $(VIOLIN1_FILES) $(VIOLIN2_FILES) $(VIOLA_FILES) $(BASSO_FILES)
 
 
 clean:
