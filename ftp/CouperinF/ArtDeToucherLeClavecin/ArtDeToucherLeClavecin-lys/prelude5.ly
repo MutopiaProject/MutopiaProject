@@ -95,7 +95,7 @@ global = {
         cis'2 ~ cis'4. b8 ~ |
         b4 a2 a4 |
         gis4 a16 s8. e2 |
-        a,2*1/2-\mordent g,8\rest e, a,2-\mordent |
+        a,2*1/2-\mordent r8 e, a,2-\mordent |
       }
       \new Voice {
         \voiceTwo
