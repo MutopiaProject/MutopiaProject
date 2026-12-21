@@ -88,9 +88,9 @@ violinIThirdMov =  \relative cis'' {
 %%% 40
     |  e[(  c')]  g,[-.\f d''(\p b  f)]
     |  e[(  c') d,(  b') c,(  a')]
-    |  b,[(  g') a,(  f') g,(  e')] \stemUp
+    |  b,[(  g') a,(  f') g,(  e')]
     |  f,[(  d') e,-.\f g'(\p e  cis)]
-    |  f,[(  d') e,-.\f g'(\p e  cis)] \stemNeutral
+    |  f,[(  d') e,-.\f g'(\p e  cis)]
     |  d[(  e) e(  f) f(  fis)]
     |  fis[(  g) g(  gis) gis(  a)]
     | c,!2(  e8[  d)]
