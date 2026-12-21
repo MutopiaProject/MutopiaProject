@@ -123,7 +123,7 @@
   | a8-3( g f) e-4( d c) b( c d)
   | c( b c) a( b c) e,( a_4\open c)
   | b( a b) gis(\> a-4) b e,\upbow( b' d)\!
-  | <<{ c8 s4. }\\{ a8^(\p e c a^[ c e)] }>> a\open( b c)
+  | <<{ c8 s4. }\\{ a8(\p e c a^[ c e)] }>> a\open( b c)
   %95
   | \appoggiatura d8 c4\trill( b8) dis4.\( ~ dis4 e8\)
   | b8^\( gis e b e gis\) b( c-1 d!)
