@@ -27,9 +27,9 @@
       # pieces limits the build and its source to these directories under
       # ftp/, such as BachJS/BWV772, so that a change elsewhere does not
       # rebuild it.  An empty list builds every piece.  A piece whose
-      # symbolic links lead into another directory, as the -lys
-      # directories of HaydnFJ/O76/op76-n2 to op76-n6 lead into op76-n1,
-      # needs that directory in the list as well.
+      # symbolic links lead into another directory, as the defs.ily of
+      # HaydnFJ/O76/op76-n2 to op76-n6 leads into op76-n1, needs that
+      # directory in the list as well.
       website = lib.makeOverridable (
         {
           pieces ? [ ],
