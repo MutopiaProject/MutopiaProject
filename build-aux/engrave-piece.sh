@@ -10,8 +10,10 @@
 #   NAME.ly                     source, when it is the only file of the
 #                               piece, or else NAME-lys.zip with every
 #                               file of the piece
-#   NAME-preview.png            first system of the first printed score, or
-#   NAME-preview.svg            the preview.png or preview.svg of the piece
+#   NAME-preview.png            first system of music of the first printed
+#   NAME-preview.svg            score with what comes before it on its
+#                               page, or the preview.png or preview.svg of
+#                               the piece
 #
 # NAME is the last component of PIECE.  PostScript is no longer published.
 #
@@ -172,6 +174,39 @@ header_text=$(
                         (lambda (entry)
                           (format port "~a\t~a\n" (car entry) (or (cdr entry) "")))
                         used)))))))
+EOF
+)
+
+# LilyPond evaluates this Scheme in the run that makes the preview.  It
+# replaces generate-preview-stencil, which LilyPond looks up each time
+# that it makes the preview of a book.  LilyPond's own takes each title
+# of the book, such as a top-level markup or the title of a bookpart or
+# a score, and the first system after each, so that the preview of a book
+# with a title page, a table of contents, and many titled sections runs
+# through the whole work.  This one takes the systems of the first page
+# that holds a system of music, up to and including that system, so that
+# it keeps the titles and markups above the music on that page and
+# leaves out the pages before it and every later score.  A book without
+# music keeps LilyPond's preview.
+preview_text=$(
+  cat <<'EOF'
+(use-modules (srfi srfi-1) (lily paper-system))
+(let* ((lily (resolve-module '(lily)))
+       (generate (module-ref lily 'generate-preview-stencil)))
+  (module-set!
+   lily 'generate-preview-stencil
+   (lambda (book)
+     ;; System of a score, not a title or a top-level markup
+     (define (music? system)
+       (not (paper-system-title? system)))
+     (let ((page (find (lambda (systems) (any music? systems))
+                       (map (lambda (page) (ly:prob-property page 'lines))
+                            (ly:paper-book-pages book)))))
+       (if page
+           (stack-stencils Y DOWN 0.0
+                           (map paper-system-stencil
+                                (list-head page (1+ (list-index music? page)))))
+           (generate book))))))
 EOF
 )
 
@@ -369,7 +404,7 @@ if [[ $status == ok ]]; then
         --define-default=random-seed="$seed" --define-default=paper-size="$paper")
       if [[ $paper == a4 ]]; then
         opts+=("${headers[@]}")
-        [[ -n $first ]] || opts+=(--define-default=preview)
+        [[ -n $first ]] || opts+=(--define-default=preview --evaluate="$preview_text")
       fi
       tag=${paper/letter/let}
       mkdir --parents -- "$work/$tag"

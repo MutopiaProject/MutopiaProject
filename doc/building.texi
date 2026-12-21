@@ -61,10 +61,13 @@ scores.  The MIDI is likewise @file{@var{X}.mid} or
 @file{@var{X}-mids.zip}.  The source is @file{@var{X}.ly} when it is the
 only file of the piece, or else @file{@var{X}-lys.zip} with every file
 of the piece.  The preview, @file{@var{X}-preview.png}, shows the first
-system of the first score that gives a PDF, unless the piece has a
-@file{preview.png} or @file{preview.svg} of its own, which it publishes
-as @file{@var{X}-preview.png} or @file{@var{X}-preview.svg}.  The first
-score that gives a PDF also gives the metadata of the piece.
+system of music of the first score that gives a PDF, with the titles and
+markups above it on its page, and leaves out the pages before it, such
+as a title page or a table of contents, and every later movement.  A
+piece that has a @file{preview.png} or @file{preview.svg} of its own
+publishes it as @file{@var{X}-preview.png} or @file{@var{X}-preview.svg}
+instead.  The first score that gives a PDF also gives the metadata of
+the piece.
 
 @code{PIECES_UNDER} limits a build to the pieces under a directory.  To
 engrave one piece and fail if LilyPond fails on it:
