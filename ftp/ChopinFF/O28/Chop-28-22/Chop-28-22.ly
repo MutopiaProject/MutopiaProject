@@ -367,8 +367,6 @@ dynamics = {
      (padding . 1)
      (stretchability . 60)) % defaults: 12, 8, 1, 60
 
-  #(set-paper-size "letter") % for testing only
-
   % Variables not affected by scaling of paper size
   top-margin = 12\mm % default 5
   bottom-margin = 12\mm % default 6

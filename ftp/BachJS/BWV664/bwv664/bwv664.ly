@@ -36,7 +36,6 @@ global = {
   ragged-last-bottom = ##f
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 shiftscriptright  = { \once \override Script #'extra-offset = #'( 0.5 . 0 ) }

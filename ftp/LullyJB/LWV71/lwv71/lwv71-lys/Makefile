@@ -1,6 +1,6 @@
 
 OUTPUT_DIR=out
-LETTER_FLAG=-d letter
+LETTER_FLAG=-dpaper-size=letter
 NEW_CLEF_FLAG=-d modern-clefs
 
 ### Templates

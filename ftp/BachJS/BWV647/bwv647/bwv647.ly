@@ -26,7 +26,6 @@ global = {
   #(set-accidental-style 'default)
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 halsneutral = { \stemNeutral \tieNeutral }

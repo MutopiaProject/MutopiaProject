@@ -20,7 +20,6 @@
 
 \include "deutsch.ly"
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 #(define set-script-property (lambda (script property value)
                                (append! (cdr (assoc script default-script-alist))

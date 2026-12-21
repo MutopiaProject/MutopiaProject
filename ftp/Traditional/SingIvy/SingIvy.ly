@@ -31,8 +31,6 @@
 
 \paper {
 
-  #(set-default-paper-size "letter")
-
   raggedbottom = ##t
 
 }

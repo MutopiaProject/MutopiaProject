@@ -1,7 +1,5 @@
 \version "2.6.0"
 
-#(set-default-paper-size "a4" 'landscape)
-
 \header {
   title = "Ich ruf zu dir, Herr Jesus Christ"
   mutopiacomposer = "Anonymous"

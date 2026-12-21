@@ -21,7 +21,6 @@ global = {
   \override Staff.NoteCollision #'merge-differently-dotted = ##t
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 \paper {

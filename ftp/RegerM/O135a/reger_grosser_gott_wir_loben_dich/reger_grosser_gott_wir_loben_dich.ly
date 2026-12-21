@@ -23,10 +23,7 @@ tempoMark = #(define-music-function (parser location markp) (string?)
                   \mark \markup { \bold $markp } #})
 
 \paper {
-  system-count = #3
   pagetopspace = #0.0
-  top-margin= #5.2
-  bottom-margin= #5.5
   between-system-padding = #0.1
   between-system-space = #0.1
   after-title-space = #0.1
@@ -38,7 +35,6 @@ tempoMark = #(define-music-function (parser location markp) (string?)
   indent = 0.0\cm
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 17)
 
 global = {

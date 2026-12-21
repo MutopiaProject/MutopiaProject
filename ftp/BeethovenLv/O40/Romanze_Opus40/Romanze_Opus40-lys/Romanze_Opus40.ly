@@ -88,5 +88,4 @@
   after-title-space = 2\cm
   bottom-margin = 1\cm
   left-margin = 1.5\cm
-  paper-width = 22\cm
 }

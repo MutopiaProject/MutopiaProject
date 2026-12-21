@@ -27,8 +27,6 @@ global = {
   \override Score.MetronomeMark #'transparent = ##t
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 halsup        = { \stemUp \tieUp \slurUp }
 halsdown      = { \stemDown \tieDown \slurDown }
 shifttieupp   = { \once \override Tie #'extra-offset = #'( 0 . 0.9 ) }

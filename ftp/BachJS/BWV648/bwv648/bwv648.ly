@@ -27,8 +27,6 @@ global = {
   #(set-accidental-style 'default)
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 mmrestdown = { \once \override MultiMeasureRest #'staff-position = #-2 }
 mmrestdownn = { \once \override MultiMeasureRest #'staff-position = #-4 }
 mmrestup = { \once \override MultiMeasureRest #'staff-position = #4 }

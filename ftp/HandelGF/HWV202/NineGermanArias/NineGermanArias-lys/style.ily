@@ -3,7 +3,6 @@
 
 \paper{
   %size
-  #(set-default-paper-size "a4" )
 
   %margin
   top-margin = 10 \mm

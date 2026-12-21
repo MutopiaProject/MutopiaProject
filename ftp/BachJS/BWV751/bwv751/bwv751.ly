@@ -23,7 +23,6 @@
 #(set-global-staff-size 20)
 
 \paper {
-  top-margin = 8\mm                              %-minimum: 8 mm
   top-markup-spacing.basic-distance = #6         %-dist. from bottom of top margin to the first markup/title
   markup-system-spacing.basic-distance = #5      %-dist. from header/title to first system
   top-system-spacing.basic-distance = #12        %-dist. from top margin to system in pages with no titles
@@ -99,7 +98,6 @@ pedal = \relative c {
 }
 
 
-#(set-default-paper-size "letter" 'landscape)
 #(set-global-staff-size 19)
 
 \score {

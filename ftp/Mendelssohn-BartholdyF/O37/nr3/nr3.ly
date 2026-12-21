@@ -64,7 +64,6 @@ global = {
   #(override-auto-beam-setting '(end 1 16 * *) 4 4)
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 \paper {

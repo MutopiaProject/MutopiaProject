@@ -32,8 +32,6 @@ global = {
   ragged-last-bottom = ##f
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 halsup        = { \stemUp \tieUp \slurUp }
 halsdown      = { \stemDown \tieDown \slurDown }
 

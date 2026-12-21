@@ -18,8 +18,6 @@
 }
 
 \paper {
-  top-margin= #5.2
-  bottom-margin= #9.5
   between-system-padding = #0.2
   between-system-space = #0.3
   after-title-space = #0.1
@@ -30,7 +28,6 @@
   indent = 0.0\cm
 }
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
 

@@ -21,8 +21,6 @@
 
 \include "deutsch.ly"
 
-#(set-default-paper-size "a4" 'landscape)
-
 global = {
   \key g \major
   \time 3/4

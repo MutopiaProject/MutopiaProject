@@ -27,8 +27,6 @@ global = {
   #(set-accidental-style 'default)
 }
 
-#(set-default-paper-size "a4" 'landscape)
-
 halsup = {
   \stemUp
   \tieUp

@@ -36,9 +36,6 @@ offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 
 \paper {
   between-system-space = 2.5\cm
-  system-count = 3
-  top-margin = 0.5\cm
-  bottom-margin =0.5 \cm
   tagline= ##t
 }
 
@@ -48,7 +45,6 @@ global = {
   \key la \minor
   \time 4/4
 }
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18.7)
 halsup = {
   \stemUp

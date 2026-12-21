@@ -17,15 +17,11 @@
 
 \paper {
   print-page-number = ##f
-  system-count = 3
   between-system-padding = 4\mm
   between-system-space = 20\mm
-  indent = 2\cm
   head-separation = 0\mm
   foot-separation = 4\mm
   page-top-space = 0\mm
-  bottom-margin = 6\mm
-  top-margin = 1\mm
   foot-separation = -8\mm
   tagline = ##t
   ragged-bottom = ##f
@@ -33,7 +29,6 @@
 }
 
 
-#(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 17.8)
 
 
