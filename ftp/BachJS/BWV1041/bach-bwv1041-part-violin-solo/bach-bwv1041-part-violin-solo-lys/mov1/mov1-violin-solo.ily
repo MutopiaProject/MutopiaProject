@@ -77,7 +77,7 @@
   d32\( ( e f8) d16-.\) b32-1( c d8) b16-.\downbow |
   c16\upbow g-1 a\< b c g d' g, |
   e'16 b-1 c d e\! c fis c |
-  \posScriptA g'16\f g,-1 b d g4\( ~ |
+  g'16\f g,-1 b d g4\( ~ |
   g16 c,_1-.\) e g c4\( ~ |
   c16 c,-.\) f a c4\( ~ |
 

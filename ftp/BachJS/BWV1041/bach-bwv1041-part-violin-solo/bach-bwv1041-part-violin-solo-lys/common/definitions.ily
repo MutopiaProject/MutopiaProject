@@ -49,7 +49,6 @@ scrUpBow = \markup \left-align \musicglyph #"scripts.upbow"
 scrDownBow = \markup \left-align \musicglyph #"scripts.downbow"
 scrStaccato = \markup \center-align { \concat { \hspace #1.4 \musicglyph #"scripts.staccato" } }
 
-posScriptA = \once \override DynamicText.extra-offset = #'(-1.7 . 1.1)
 posScriptB = \once \override Fingering.extra-offset = #'(3 . -3.5)
 posScriptC = \once \override Script.extra-offset = #'(0.7 . 1.3)
 posScriptD = \once \override TupletNumber.extra-offset= #'(0 . -1.4)
