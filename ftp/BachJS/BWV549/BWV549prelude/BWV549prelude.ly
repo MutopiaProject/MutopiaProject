@@ -17,7 +17,6 @@ of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
 off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
 offf = {\once \override Fingering #'extra-offset = #'( 0 . 3 )}
 ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 offfm = {\once \override Fingering #'extra-offset = #'( 0 . -2.5 )}
 offffm = {\once \override Fingering #'extra-offset = #'( 0 . -4 )}
 ofp = \override Fingering #'extra-offset = #'( 0 . 1.5 )
@@ -106,7 +105,7 @@ soprano =  \relative do'' {
   |%16
   re,2-1-2 ~re16 re-2 mib-3 re-2   do-1 sib-2 la-1 \e sol_"1"
   |%17 soprano
-  \e re'2^"4--1"^"5--2"  sol4-1-5 ~ \e sol16^"2-1"^"5" \off sol-5 \of fa!-4 \of mib-3
+  \e re'2^"4--1"^"5--2"  sol4-1-5 ~ \e sol16^"2-1"^"5" sol-5 \of fa!-4 \of mib-3
   |%18
   \off re-2 \off mib-3 do-1-2 \off re-5  sib-2-4 \off do-5 la!-1-3 \off do-5   sib2-2-4~
 
@@ -207,9 +206,9 @@ tenor = \relative do, {
   |%17 tenor
   \e fad^"2--1" \ottm \e re^"5"^"2--1" ~
   |%18
-  re8 [mib-2]   re-1 [do-2]  \ofm re2-1
+  re8 [mib-2]   re-1 [do-2]  re2-1
   |%19 tenor
-  \offm do-4-1 ~ \ofm do-5
+  do-4-1 ~ do-5
   |%20
   s2.  \hd mib8.-3 mib16-3
   |%21
