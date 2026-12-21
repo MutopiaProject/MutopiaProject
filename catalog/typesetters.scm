@@ -293,4 +293,5 @@
 (typesetter WolfK "Kit Wolf")
 (typesetter ZanoniM "Zanoni Michele" #:web "http://www.zanonimichele.net")
 (typesetter ZedelerR "Rune Zedeler")
+(typesetter ZhouY "Yiyu Zhou")
 (typesetter ZolotykhR "Rem Zolotykh")
