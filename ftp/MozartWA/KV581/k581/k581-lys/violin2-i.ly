@@ -240,7 +240,7 @@ violinIIFirstMov =  \relative cis'' {
     | d4 d,2\fp d4 ~
     | d8 r a'-. r d-. r fis-. r
     | r4 a2(\fp  fis8) r
-    | dis r a r a r c, r
+    | dis-. r a-. r a-. r c,-. r
     | cis!4-\parenthesize \f r r16  cis[(\f d e]  fis[ gis a b]
 
 %%% 190
