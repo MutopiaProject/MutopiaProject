@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 3/4 \key d \major s2.*104 \bar "|."}
-incmidi = "midi3.ily"
+incmidi = "1/midi3.ily"
 
 violinI = \relative c''' {
   \tupletSpan 4
