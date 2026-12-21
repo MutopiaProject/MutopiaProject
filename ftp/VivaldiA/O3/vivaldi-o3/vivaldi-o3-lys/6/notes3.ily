@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Presto" \time 2/4 \key a \minor s2*145 \bar "|."}
-incmidi = "midi3.ily"
+incmidi = "6/midi3.ily"
 
 tuttiI = \relative c'' {
   r8 e a b |
