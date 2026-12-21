@@ -1930,7 +1930,6 @@ keile = \relative c'{
     s^\> s s      s s s       s s s       s s \! s          % Takt 15
     #(Dynamik .5 2.9 #f)
     s^\p s s      s s s       s s s       s s s             % Takt 16
-    \break
     s s s         s s s       s s s       s s s             % Takt 17
     s^\cresc s s  s s s       s s s       s s s             % Takt 18
     s s s         s s^\dim s  s s s       s s s             % Takt 19
