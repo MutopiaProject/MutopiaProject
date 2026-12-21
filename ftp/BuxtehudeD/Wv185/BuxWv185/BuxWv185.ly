@@ -138,15 +138,14 @@ bbb = \relative do' {
   \global
   \stemDown \tieDown
   \fd
-  \override Fingering #'extra-offset = #'( 0.3 . 1.5 )
   |%1 bbb
   si'2\rest si4\rest sib,-2-4
   |%2 bbb
   re-1-2 \e \ot sib_"4--3"_"2--1" ~sib8 la-4 sol4-2-5
   |%3 bbb
-  la-1-4  \revert Fingering #'extra-offset sib8-2 la-3  \override Fingering #'extra-offset = #'( 0.3 . 1.5 ) sol4-2-4 mib-1-5
+  la-1-4  sib8-2 la-3  sol4-2-4 mib-1-5
   |%4 bbb
-  re-1-5 \revert Fingering #'extra-offset sol2-3 fad4-5
+  re-1-5 sol2-3 fad4-5
   |%5 bbb
   \once \override Fingering #'extra-offset = #'( 0.3 . 1.5 )
   sol2_"4--5"_"2--3" ~sol8 la16-2-4 sib-1-"3-4"  do8.-2-3 sib16-4
@@ -161,29 +160,29 @@ bbb = \relative do' {
   |%10 bbb
   \of sib4-2-5 do-1-4 re-1-3 mib8.-2 re16-3
   |%11 bbb
-  do4.-4 sib8-5~sib sib-4 \of la4-5
+  do4.-4 sib8-5~sib sib-4 la4-5
   |%12 bbb
   \of sib2-4 r4 re
   |%13 bbb
   mib8 mib re mib fa4. mib8
   |%14 bbb
-  re4 fa \of mib-3-5 fa-"1-2"-"4-5"
+  re4 fa mib-3-5 fa-"1-2"-"4-5"
   |%15 bbb
   sol2-4 \e fa_"5-         -4"
   |%16 bbb
-  \of do2.-1-5 sib4-5~
+  do2.-1-5 sib4-5~
   |%17 bbb
-  \of sib2.-1-5 \of la4-5
+  sib2.-1-5 la4-5
   |%18 bbb
-  \of sib-1-4 re sib8 do sib la
+  sib-1-4 re sib8 do sib la
   |%19 bbb
   sol la sib sol la4. do8-3
   |%20 bbb
-  \of sib2-2-4 \fo <la-5>8 <sib-2> la sol
+  sib2-2-4 \fo <la-5>8 <sib-2> la sol
   |%21 bbb
-  \ufo \of fa4-5 sib2-3 \of la4-1-4~
+  \ufo fa4-5 sib2-3 la4-1-4~
   |%22 bbb
-  la \of sol2-3-5 \fo <fa-5>4  ~
+  la sol2-3-5 \fo <fa-5>4  ~
   |%23 bbb
   fa8 sol16-4 la-3  sib4-2  la2-4
   |%24 bbb
