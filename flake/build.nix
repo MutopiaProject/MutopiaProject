@@ -64,9 +64,7 @@
             "prefix=${placeholder "out"}"
           ]
           ++ lib.optional (pieces != [ ]) "PIECES_UNDER=${lib.concatStringsSep " " pieces}";
-          # "make check" fails on a failed piece, which only a build of
-          # chosen pieces can promise not to have
-          doCheck = pieces != [ ];
+          doCheck = true;
           checkTarget = "check";
           # Static files, with nothing to patch or strip
           dontFixup = true;
