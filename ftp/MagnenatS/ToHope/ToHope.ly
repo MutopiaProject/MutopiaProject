@@ -4,14 +4,6 @@
   title = "To hope"
   poet = "John Keats"
   composer = "Stéphane Magnenat"
-  copyright = \markup
-  {
-    \center-align
-    {
-      \line { "©" \with-url #"http://stephane.magnenat.net" "Stéphane Magnenat" "2007 - stephane" \italic at magnenat \italic dot net }
-      \small \line { "This creation is released under a " \with-url #"http://creativecommons.org/licenses/by-sa/3.0/" "Creative Commons Attribution-Share Alike 3.0" "license."}
-    }
-  }
   license = "CC-BY-SA-4.0"
   mutopiacomposer = "MagnenatS"
   mutopiainstrument = "Voice (SATB)"

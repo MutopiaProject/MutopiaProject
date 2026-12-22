@@ -5,12 +5,6 @@
 cCompositeur = "Etienne MEHUL"
 cDatesCompositeur = "(1763-1817)"
 cTitre = "Symphonie en sol mineur"
-cRefConcert = "1063"
-cCopyright = \markup {
-  \concat {
-    \char #169  "2009-" \italic {"Le Concert - "} \cRefConcert " / " \cCompositeur " - " \cTitre
-  }
-}
 
 %%%% Mouvements
 %% I	----------------------------------------------------------------------------------

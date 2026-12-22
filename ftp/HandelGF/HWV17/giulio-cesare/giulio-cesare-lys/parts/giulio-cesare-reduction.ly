@@ -8,11 +8,6 @@
   license = "CC-BY-4.0"
   publishDate = "2006-05-10"
   mutopiaId = "119"
-
-  copyright = \markup {
-    Copyright \maintainer 2005. \hspace #1.0 Licensed
-    under the Creative Commons Attribution 2.5 License
-  }
 }
 %%$\cesareBaryton
 %%$\tolomeoBaryton

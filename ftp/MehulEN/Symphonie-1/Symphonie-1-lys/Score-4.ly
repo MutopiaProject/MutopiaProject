@@ -10,19 +10,6 @@
   bottom-margin = 5\mm
   obsolete-before-title-space = 5\mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
   head-separation = 5\mm
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line {
-        %% Copyright header field only on first page.
-        %%  \if \on-first-page \fromproperty #'header:copyright
-        \fromproperty #'header:copyright
-      }
-      \fill-line {
-        %% Tagline header field only on last page.
-        \if \on-last-page \fromproperty #'header:tagline
-      }
-    }
-  }
   systemSeparatorMarkup = \slashSeparator
   ragged-last-bottom = ##f
   ragged-bottom = ##f
@@ -34,7 +21,6 @@
     title = \markup {\fontsize #3 \cTitre}
     subsubtitle = \markup {\fontsize #3 "IV"}
     composer =	\markup {\fontsize #2 \cCompositeur}
-    copyright = \cCopyright
   }	%%% fin header
 
   \score {

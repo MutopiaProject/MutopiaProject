@@ -11,12 +11,9 @@
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "https://github.com/horndude77/open-scores"
   source = "Leipzig: Breitkopf & Härtel, 1853. Plate B.W. III."
-  #(define sourceUrl "http://imslp.org/wiki/Italienisches_Konzert,_BWV_971_(Bach,_Johann_Sebastian)")
+  moreInfo = "The source edition is at http://imslp.org/wiki/Italienisches_Konzert,_BWV_971_(Bach,_Johann_Sebastian)"
   #(define lilypondUrl "http://www.lilypond.org/")
-  copyrightYears = "2011-2012"
-  #(define licenseUrl "http://creativecommons.org/licenses/by-sa/3.0")
   license = "CC-BY-SA-4.0"
-  copyright = \markup { \rounded-box \pad-markup #0.5 \center-column { \line { \with-url #licenseUrl \license } \line {Source Edition: \with-url #sourceUrl \source} } }
 
   % Extra Mutopia Information
   mutopiacomposer = "BachJS"

@@ -10,10 +10,6 @@
   mutopiaId = "119"
 
   instrument = "Violino III"
-  copyright = \markup {
-    Copyright \maintainer 2005. \hspace #1.0 Licensed
-    under the Creative Commons Attribution 2.5 License
-  }
 }
 
 %%%

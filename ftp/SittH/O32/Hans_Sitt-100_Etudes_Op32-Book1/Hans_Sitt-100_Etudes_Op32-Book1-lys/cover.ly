@@ -16,8 +16,11 @@
   poet = " "
   dedication = " "
   lastupdated = "2007-02-13"
-  tagline =  \markup \center-column \fontsize #-3 {\line { Published under the \with-url "http://creativecommons.org/licenses/by-sa/2.5" Creative Commons Attribution-ShareAlike license} \line { "Last update:" \lastupdated }    }
   oddheader = " "
+  license = "CC-BY-SA-4.0"
+  maintainer = "Erasmo Fernandes"
+  publishDate = "2018-12-11"
+  mutopiaId = "929"
 
 
 }

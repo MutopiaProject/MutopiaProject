@@ -78,11 +78,6 @@ global = {
   mutopiacomposer = "MontePd"
   source = "http://www.bibliotecamusica.it/cmbm/scripts/gaspari/scheda.asp?id=7630"
   poet= "Angelo Di Costanzo"
-  copyright = \markup \column {
-    \center-align {"Copyright © 2014 Aaron Dalton."}
-    \center-align {"Licensed under the Creative Commons Attribution 4.0 International License."}
-    \center-align {"http://perlkonig.com/about/masters-thesis"}
-  }
 
   mutopiainstrument = "Voice"
   publishDate = "2014-01-26"

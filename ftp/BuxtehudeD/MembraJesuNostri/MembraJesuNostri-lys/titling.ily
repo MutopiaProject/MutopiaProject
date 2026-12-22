@@ -11,19 +11,10 @@
     title=##f
     subtitle=##f
     composer =##f
-    tagline = ##f
   } %header
 
   \paper{
-    oddFooterMarkup = \markup {
-      \on-the-fly #first-page
-      \fill-line {
-        \fontsize #2 \override #'(baseline-skip . 3) {
-          \column { "©2009 Martin Straeten"  "martin.straeten@gmx.de" \vspace #4 }
-          { "Creative Commons Attribution-ShareAlike 3.0" }
-        }
-      }
-    }
+    oddFooterMarkup = \markup \null
   } %paper
 
   %titling
