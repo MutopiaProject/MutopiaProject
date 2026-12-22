@@ -2653,7 +2653,7 @@ msgid "What @command{nix fmt} does."
 msgstr "@command{nix fmt} 会做什么。"
 
 #. type: section
-#: development.texi:16 development.texi:152 development.texi:153
+#: development.texi:16 development.texi:153 development.texi:154
 #, no-wrap
 msgid "Checks"
 msgstr "检查"
@@ -2664,7 +2664,7 @@ msgid "What @command{nix flake check} tests."
 msgstr "@command{nix flake check} 会测试什么。"
 
 #. type: section
-#: development.texi:16 development.texi:165 development.texi:166
+#: development.texi:16 development.texi:166 development.texi:167
 #, no-wrap
 msgid "Manual"
 msgstr "构建手册"
@@ -2889,20 +2889,22 @@ msgstr ""
 "尾空行，并补上结尾换行。shell 还提供 @command{ly} 命令。"
 
 #. type: Plain text
-#: development.texi:138
+#: development.texi:139
 msgid ""
-"For the Texinfo files, which have no formatter, @file{flake/format-"
-"texinfo.awk} fills each paragraph to 72 columns, as in the manuals of GNU "
-"Emacs and glibc, removes trailing whitespace and the blank lines at the end, "
-"and adds a final newline.  It leaves @file{doc/fdl.texi}, the license as the "
-"FSF publishes it, alone."
+"For the Texinfo files, which have no formatter, Emacs in batch mode runs "
+"@file{flake/format-texinfo.el}.  It fills each paragraph to 72 columns with "
+"the fill that @kbd{M-q} runs in Texinfo mode, as in the manuals of GNU Emacs "
+"and glibc, removes trailing whitespace and the blank lines at the end, and "
+"adds a final newline.  It leaves @file{doc/fdl.texi}, the license as the FSF "
+"publishes it, alone."
 msgstr ""
-"Texinfo 文件没有格式化工具，因此由 @file{flake/format-texinfo.awk} 处理：像 "
+"Texinfo 文件没有格式化工具，因此由批处理模式下的 Emacs 运行 @file{flake/"
+"format-texinfo.el} 来处理。它用 Texinfo 模式下 @kbd{M-q} 执行的填充方式，像 "
 "GNU Emacs 和 glibc 的手册那样把每个段落按 72 列折行，删除行尾空白和末尾空行，"
 "并补上结尾换行。它不会改动 @file{doc/fdl.texi}，也就是 FSF 发布的许可证原文。"
 
 #. type: Plain text
-#: development.texi:144
+#: development.texi:145
 msgid ""
 "For the Scheme files of the catalog and the website, Emacs in batch mode "
 "runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
@@ -2916,7 +2918,7 @@ msgstr ""
 "LilyPond 加载的 Scheme 文件则保持制谱者写的原样。"
 
 #. type: Plain text
-#: development.texi:148
+#: development.texi:149
 msgid ""
 "Biome formats the JavaScript and CSS files of the website.  The Markdown "
 "files go to rumdl instead, which keeps two spaces after a full stop, as "
@@ -2926,7 +2928,7 @@ msgstr ""
 "它按照 @file{.rumdl.toml} 的设置保留句号后的两个空格。"
 
 #. type: Plain text
-#: development.texi:151
+#: development.texi:152
 msgid ""
 "Git checks out the formatted files with LF line endings on every system, as "
 "@file{.gitattributes} sets."
@@ -2935,7 +2937,7 @@ msgstr ""
 "换行符。"
 
 #. type: Plain text
-#: development.texi:161
+#: development.texi:162
 msgid ""
 "@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
 "finds a problem in a shell script.  It also engraves a short score to check "
@@ -2951,7 +2953,7 @@ msgstr ""
 "master 运行这项检查。"
 
 #. type: Plain text
-#: development.texi:164
+#: development.texi:165
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
 "described in @ref{Commit messages}."
@@ -2960,7 +2962,7 @@ msgstr ""
 "message 规范}。"
 
 #. type: Plain text
-#: development.texi:179
+#: development.texi:180
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2985,7 +2987,7 @@ msgstr ""
 "HTML 手册，运行检查，并把它们安装到 @file{result/}。"
 
 #. type: Plain text
-#: development.texi:197
+#: development.texi:198
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -3018,7 +3020,7 @@ msgstr ""
 "@var{lang}.scm} 中提供页面文本（参见@ref{构建网站}）。"
 
 #. type: Plain text
-#: development.texi:209
+#: development.texi:210
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and cross-"
