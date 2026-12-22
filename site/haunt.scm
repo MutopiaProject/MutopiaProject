@@ -82,13 +82,17 @@
   (ref (assoc-ref languages lang) key))
 
 ;; Placeholders of TEXT, each {name} and, if FORMAT? is true, each format
-;; directive such as ~a, sorted
+;; directive such as ~a, sorted.  The regexp matches a copy of TEXT with a
+;; space for each character outside ASCII, since in a locale without UTF-8
+;; such characters break Guile regexps.
 (define (placeholders text format?)
-  (sort (map match:substring
+  (sort (map (lambda (m) (substring text (match:start m) (match:end m)))
              (list-matches (if format?
                                "~.|\\{[A-Za-z0-9_]+\\}"
                                "\\{[A-Za-z0-9_]+\\}")
-                           text))
+                           (string-map (lambda (char)
+                                         (if (char<? char #\x80) char #\space))
+                                       text)))
         string<?))
 
 ;; Entries of the translation file FILE, which stops the build unless the
