@@ -177,7 +177,7 @@ global = {
         s4. \voiceOne s8 a4 |
         s2. |
         %% 12
-        fis4 fis8 s4. |
+        \voiceTwo fis4 fis8 s4. |
         s2. |
         s4.
         %%
