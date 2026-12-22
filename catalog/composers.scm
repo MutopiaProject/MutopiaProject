@@ -53,6 +53,7 @@
 (composer BruchM "M. Bruch" #:born 1838 #:died 1920)
 (composer BrucknerA "A. Bruckner" #:born 1824 #:died 1896)
 (composer BurgmullerJFF "J. F. F. Burgmüller" #:born 1806 #:died 1874)
+(composer BurleighHT "Harry Thacker Burleigh" #:born 1866 #:died 1949)
 (composer BurnsD "D. Burns" #:born 1959 #:living #t)
 (composer BuxtehudeD "D. Buxtehude" #:born (circa 1637) #:died 1707)
 (composer CarcassiM "M. Carcassi" #:born 1792 #:died 1853)
