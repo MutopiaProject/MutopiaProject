@@ -334,6 +334,7 @@
 (composer WeelkesT "T. Weelkes" #:born 1576 #:died 1623)
 (composer WernerH "H. Werner" #:born 1800 #:died 1833)
 (composer WidorC "C. Widor" #:born 1845 #:died 1937)
+(composer WilbyeJ "John Wilbye" #:born 1574 #:died 1638)
 (composer WilliamsR "R. Williams" #:born 1782 #:died 1818)
 (composer WilliamsRH "R. H. Williams" #:born 1805 #:died 1876)
 (composer WillisRS "R. S. Willis" #:born 1819 #:died 1900)
