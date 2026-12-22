@@ -7,6 +7,7 @@
 ;;;
 ;;;   CATALOG           catalog of the pieces, as site/catalog.scm writes it
 ;;;   MODUS_CSS         colors of the Modus themes, which site/modus.el writes
+;;;   WASM              scripts that site/site.mk compiles from site/wasm
 ;;;   OUT               directory to write the site into
 ;;;   SITE_URL          scheme and host of the site, for full addresses
 ;;;   SITE_PATH         path of the site under its host, ending with a slash
@@ -305,7 +306,7 @@
     " "
     ;; Before the menu, so that it floats on the line of the name of the
     ;; site wherever the menu goes, as does the menu of the languages
-    ;; beside it.  site/static/js/theme.js labels it from its data
+    ;; beside it.  site/wasm/src/theme.rs labels it from its data
     ;; attributes.
     (button (@ (id "theme") (type "button") (hidden "")
                (data-light ,(translate "Light theme"))
@@ -348,7 +349,9 @@ their licenses."))
                 ;; Colors that the stylesheet uses
                 (link (@ (rel "stylesheet") (href ,(url "css/modus.css"))))
                 (link (@ (rel "stylesheet") (href ,(url "css/mutopia.css"))))
-                (script (@ (src ,(url "js/theme.js"))) "")
+                ;; Loader of the scripts, which gives the page the theme
+                ;; that the visitor chose before the first paint
+                (script (@ (src ,(url "js/site.js"))) "")
                 ,@(alternates file-name)
                 (script (@ (type "speculationrules")) ,speculation-rules)
                 (link (@ (rel "alternate") (type "application/atom+xml")
@@ -932,10 +935,13 @@ its source."))
                           scripts)))))))
 
 ;; Scripts that the pages run, each with its license and source, as text
-;; and an address.  Pagefind writes its scripts when it indexes the site,
+;; and an address.  The WebAssembly module and its JavaScript glue, which
+;; site/site.mk compiles from site/wasm, have the archive of the crate as
+;; their source.  Pagefind writes its scripts when it indexes the site,
 ;; from the source of the version that PAGEFIND_VERSION gives.
 (define scripts
   (let* ((gpl "https://www.gnu.org/licenses/gpl-3.0.html")
+         (crate "js/mutopia-source.tar.gz")
          (version (let ((version (getenv "PAGEFIND_VERSION")))
                     (if (and version (not (string-null? version)))
                         version
@@ -944,7 +950,9 @@ its source."))
          (tree (string-append pagefind "tree/v" version))
          (expat (string-append pagefind "blob/v" version "/LICENSE"))
          (release (string-append "Pagefind " version)))
-    `(("js/theme.js" "GPL-3.0-or-later" ,gpl "js/theme.js" ,(url "js/theme.js"))
+    `(("js/site.js" "GPL-3.0-or-later" ,gpl "js/site.js" ,(url "js/site.js"))
+      ("js/mutopia.js" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
+      ("js/mutopia_bg.wasm" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
       ("js/search.js" "GPL-3.0-or-later" ,gpl "js/search.js" ,(url "js/search.js"))
       ("pagefind/pagefind.js" "Expat" ,expat ,release ,tree)
       ("pagefind/pagefind-worker.js" "Expat" ,expat ,release ,tree))))
@@ -1079,5 +1087,13 @@ its source."))
              (lambda (site posts)
                (list (verbatim-artifact (env "MODUS_CSS" "build/modus.css")
                                         "css/modus.css")))
+             ;; WebAssembly module of the scripts, its JavaScript glue,
+             ;; and the archive of its source
+             (lambda (site posts)
+               (map (lambda (file)
+                      (verbatim-artifact (string-append (env "WASM" "build/wasm")
+                                                        "/" file)
+                                         (string-append "js/" file)))
+                    '("mutopia.js" "mutopia_bg.wasm" "mutopia-source.tar.gz")))
              (static-directory "site/static/css" "css")
              (static-directory "site/static/js" "js"))))

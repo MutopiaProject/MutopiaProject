@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Scripts of the website, which site/site.mk compiles to WebAssembly
+[package]
+name = "mutopia"
+edition = "2024"
+description = "Scripts of the website of the Mutopia Project"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+js-sys = "0.3"
+# Version of wasm-bindgen-cli in flake/build.nix, which reads the output
+# of its own version only
+wasm-bindgen = "=0.2.130"
+
+[dependencies.web-sys]
+version = "0.3"
+features = [
+  "CssStyleDeclaration",
+  "Document",
+  "Element",
+  "Event",
+  "EventTarget",
+  "HtmlButtonElement",
+  "HtmlElement",
+  "MediaQueryList",
+  "Storage",
+  "Window",
+  "console",
+]
+
+# Smallest module, which every page loads
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "z"
+panic = "abort"
