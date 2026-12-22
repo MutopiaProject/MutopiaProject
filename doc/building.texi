@@ -228,8 +228,15 @@ which the links of the feed and the links in the head of each page to
 its translations give, and @code{SITE_PATH} the path of the site under
 its host, ending with a slash, such as @samp{/MutopiaProject/} for a
 project site on GitHub Pages.  The ids of the feed and its entries do
-not depend on them, so that they stay when the site moves.  @samp{make
-help} lists the targets and the variables.
+not depend on them, so that they stay when the site moves.  The page of
+a piece in one file also links ``raw'' to its source in the repository,
+at @code{SOURCE_URL} followed by the path of the file.
+@code{SOURCE_URL} is the web address of the remote @samp{origin}, then
+@samp{/raw/} and the commit of the checkout, under which GitHub, GitLab,
+and Forgejo serve each file as plain text, so that the link follows the
+repository to another forge.  It is empty, and the pages have no raw
+link, outside a Git checkout, as in the sandbox of @samp{nix build}.
+@samp{make help} lists the targets and the variables.
 
 The search page finds pieces, composers, instruments, styles,
 collections, or typesetters, with a link to each of these categories

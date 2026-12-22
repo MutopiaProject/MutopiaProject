@@ -2689,7 +2689,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:289 building.texi:290
+#: building.texi:24 building.texi:296 building.texi:297
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -2980,7 +2980,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:233
+#: building.texi:240
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on "
 "@url{http://localhost:8000}, or on another port with @samp{make serve "
@@ -2990,12 +2990,18 @@ msgid ""
 "translations give, and @code{SITE_PATH} the path of the site under its host, "
 "ending with a slash, such as @samp{/MutopiaProject/} for a project site on "
 "GitHub Pages.  The ids of the feed and its entries do not depend on them, so "
-"that they stay when the site moves.  @samp{make help} lists the targets and "
-"the variables."
+"that they stay when the site moves.  The page of a piece in one file also "
+"links ``raw'' to its source in the repository, at @code{SOURCE_URL} followed "
+"by the path of the file.  @code{SOURCE_URL} is the web address of the remote "
+"@samp{origin}, then @samp{/raw/} and the commit of the checkout, under which "
+"GitHub, GitLab, and Forgejo serve each file as plain text, so that the link "
+"follows the repository to another forge.  It is empty, and the pages have no "
+"raw link, outside a Git checkout, as in the sandbox of @samp{nix build}.  "
+"@samp{make help} lists the targets and the variables."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:247
+#: building.texi:254
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3012,7 +3018,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:253
+#: building.texi:260
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3022,7 +3028,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:266
+#: building.texi:273
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3037,7 +3043,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:280
+#: building.texi:287
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3054,7 +3060,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:288
+#: building.texi:295
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3065,7 +3071,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:303
+#: building.texi:310
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

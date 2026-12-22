@@ -57,7 +57,7 @@ CATALOG_VARS := $(BUILD)/catalog.vars
 SITE_VARS := $(BUILD)/site.vars
 LILYPOND_VARS := $(BUILD)/lilypond.vars
 catalog_vars := $(LILYPOND_VERSION) $(PIECES) $(BOOKS)
-site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL)
+site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL) $(SOURCE_URL)
 lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
 ifneq ($(catalog_vars),$(file <$(CATALOG_VARS)))
 $(file >$(CATALOG_VARS),$(catalog_vars))
@@ -166,7 +166,7 @@ $(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
 		    $(COLLECTION_FILES) $(COLLECTION_IMAGES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
 	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
-	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
+	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' SOURCE_URL='$(SOURCE_URL)' \
 	  PAGEFIND_VERSION='$(PAGEFIND_VERSION)' haunt build --config=site/haunt.scm
 	$(foreach f,$(COLLECTION_FILES) $(COLLECTION_IMAGES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	$(foreach k,$(BOOKS),[[ ! -d $(BOOKS_DIR)/$(k) ]] || \

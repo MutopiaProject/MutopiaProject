@@ -36,6 +36,9 @@
 (define site-url (env "SITE_URL" "https://www.mutopiaproject.org"))
 (define site-path (env "SITE_PATH" "/"))
 (define ftp-url (env "FTP_URL" (string-append site-path "ftp")))
+;; Prefix of the links to the files of the repository on its forge, or
+;; empty for no such links
+(define source-url (env "SOURCE_URL" ""))
 
 ;; Catalog of the pieces, an association list
 (define catalog
@@ -449,6 +452,22 @@ their licenses."))
     (midi . "MIDI")
     (source . "LilyPond source")))
 
+;; Link to the source of PIECE, if a single LilyPond file, in the
+;; repository on its forge, which serves it as plain text, in parentheses
+;; after a space, which a translation may write otherwise.  The file there
+;; keeps the fields mutopiaX and mutopiacomposer that the published
+;; source leaves out.
+(define (raw-source piece)
+  (let ((source (ref (ref piece 'files '()) 'source)))
+    (if (and source (string-suffix? ".ly" source)
+             (not (string-null? source-url)))
+        (translate-nodes
+         " (~a)"
+         `(a (@ (href ,(string-append source-url "/ftp/" (ref piece 'path)
+                                      "/" source)))
+             ,(translate "raw")))
+        '())))
+
 (define license-names
   '(("CC0-1.0" . "Public domain (CC0 1.0)")
     ("CC-BY-4.0" . "Creative Commons Attribution 4.0")
@@ -586,7 +605,8 @@ their licenses."))
                                     ,(translate (cdr kind)))
                                  (span (@ (class "meta"))
                                        " " ,(ref (ref piece 'files) (car kind))
-                                       ", " ,(size-text (ref sizes (car kind)))))))
+                                       ", " ,(size-text (ref sizes (car kind))))
+                                 ,@(if (eq? (car kind) 'source) (raw-source piece) '()))))
                      download-labels)))
              (section
               (h2 (@ (data-pagefind-ignore "")) ,(translate "Details"))

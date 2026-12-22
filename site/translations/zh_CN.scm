@@ -47,6 +47,7 @@ to download, print, copy, perform, and modify."
  ("PDF, A4" . "PDF（A4）")
  ("PDF, US letter" . "PDF（US Letter）")
  ("LilyPond source" . "LilyPond 源文件")
+ ("raw" . "纯文本")
  (" (~a)" . "（~a）")
  ("Details" . "详细信息")
  ("Opus" . "作品号")

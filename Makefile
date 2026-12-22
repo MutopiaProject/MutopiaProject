@@ -49,6 +49,13 @@ SITE_PATH ?= /
 # Prefix of the links to the files of the pieces: ftp/ in $(DIST) by
 # default, or the address of another host that serves them
 FTP_URL ?= $(SITE_PATH)ftp
+# Prefix of the links to the files of the repository on its forge, such
+# as https://github.com/MutopiaProject/MutopiaProject/raw/COMMIT, which
+# build-aux/source-url.sh derives from the remote origin and the commit
+# of the checkout, or empty for no such links
+ifeq ($(origin SOURCE_URL),undefined)
+SOURCE_URL := $(shell build-aux/source-url.sh)
+endif
 # Engrave only the pieces whose paths hash to the Kth of N shares, as K/N
 SHARD ?= 1/1
 # Directory that "make install" copies $(DIST) into, below DESTDIR
@@ -115,4 +122,4 @@ help: ## Show the targets and variables
 	@printf 'Targets:\n'
 	@sed --quiet --regexp-extended 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand --tabs=21
 	@printf '\nVariables, with their values:\n'
-	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SHARD PIECES_UNDER SHARDS SERVE_PORT prefix LILYPOND_VERSION,printf '  %-19s%s\n' '$(v)' '$($(v))';)
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SOURCE_URL SHARD PIECES_UNDER SHARDS SERVE_PORT prefix LILYPOND_VERSION,printf '  %-19s%s\n' '$(v)' '$($(v))';)
