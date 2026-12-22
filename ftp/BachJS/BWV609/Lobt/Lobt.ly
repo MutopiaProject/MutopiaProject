@@ -171,7 +171,11 @@ pieds = \relative do' {
   fad8\rtoe mi\ltoe re\lheel do\ltoe si\rtoe la\lheel sol\ltoe fa!\lheel
   %2
   mi\ltoe mi'\rheel fad!\rtoe re\ltoe sol4.\rtoe fad8\ltoe |
-  sol8\rtoe mi\ltoe fad\rtoe re\ltoe sol\rtoe mi\ltoe la\rtoe la,_\markup{ \musicglyph "scripts.dpedaltoe"  "_"  }
+  sol8\rtoe mi\ltoe fad\rtoe re\ltoe sol\rtoe mi\ltoe la\rtoe
+  % Without this, the toe mark above la, runs across the bar line at the
+  % end of the system.
+  \once \textLengthOn
+  la,_\markup{ \musicglyph "scripts.dpedaltoe"  "_"  }
   ^\markup{" " "_"   \musicglyph "scripts.dpedaltoe"}  |
   %4
   re,4.\ltoe mi8\lheel fad\rtoe re\ltoe sol\rtoe la\rheel |
