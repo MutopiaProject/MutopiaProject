@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-20 21:41-0800\n"
+"POT-Creation-Date: 2026-12-22 02:56-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -269,7 +269,7 @@ msgid "The format of commit messages."
 msgstr ""
 
 #. type: section
-#: contributing.texi:30 contributing.texi:364 contributing.texi:365
+#: contributing.texi:30 contributing.texi:365 contributing.texi:366
 #, no-wrap
 msgid "Large language models"
 msgstr ""
@@ -428,8 +428,7 @@ msgid ""
 "@var{composer} is the key of the composer in @file{catalog/composers.scm}: "
 "the surname followed by the initials, as in @samp{BachJS} or "
 "@samp{BeethovenLv}.  For a composer who is new to the archive, add an entry "
-"with the full name, in the order of the keys, in a commit of its own, before "
-"the commit of the piece:"
+"with the full name, in the order of the keys, in the commit of the piece:"
 msgstr ""
 
 #. type: example
@@ -755,56 +754,57 @@ msgid "Area"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:296
+#: contributing.texi:297
 msgid ""
 "The area is the deepest directory that contains the files of the main change "
 "of the commit.  Files that only support that change, such as the manual that "
-"describes it, the flake or workflow that runs it, or @file{.gitignore}, do "
-"not count: a commit that adds a command to @file{flake/} and describes it in "
+"describes it, the flake or workflow that runs it, the entry of a new "
+"composer in @file{catalog/composers.scm}, or @file{.gitignore}, do not "
+"count: a commit that adds a command to @file{flake/} and describes it in "
 "@file{doc/} has the area @samp{flake}.  Paths under @file{ftp/} are written "
 "relative to @file{ftp/}.  All other paths are written relative to the "
 "repository root."
 msgstr ""
 
 #. type: item
-#: contributing.texi:298
+#: contributing.texi:299
 #, no-wrap
 msgid "One piece"
 msgstr ""
 
 #. type: table
-#: contributing.texi:301
+#: contributing.texi:302
 msgid ""
 "The piece directory, as in @samp{BachJS/BWV776/bach-invention-05: fix "
 "left-hand note in bar 17}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:302
+#: contributing.texi:303
 #, no-wrap
 msgid "Several pieces in one opus"
 msgstr ""
 
 #. type: table
-#: contributing.texi:305
+#: contributing.texi:306
 msgid ""
 "@samp{@var{Composer}/@var{Opus}}, as in @samp{BurgmullerJFF/O100: update to "
 "LilyPond 2.26}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:306
+#: contributing.texi:307
 #, no-wrap
 msgid "Several pieces by one composer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:308
+#: contributing.texi:309
 msgid "@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:309
+#: contributing.texi:310
 #, no-wrap
 msgid ""
 "Pieces by several composers, or one change across several top-level "
@@ -812,25 +812,25 @@ msgid ""
 msgstr ""
 
 #. type: table
-#: contributing.texi:311
+#: contributing.texi:312
 msgid "@samp{treewide}, as in @samp{treewide: remove \\pointAndClickOff}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:312
+#: contributing.texi:313
 #, no-wrap
 msgid "Files outside @file{ftp/}"
 msgstr ""
 
 #. type: table
-#: contributing.texi:315
+#: contributing.texi:316
 msgid ""
 "The directory or file, as in @samp{catalog: add a collection to "
 "collections.scm}."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:321
+#: contributing.texi:322
 msgid ""
 "The area of a piece ends at the piece directory and never includes a "
 "@file{-lys} directory or a file name.  For example, the area for "
@@ -839,7 +839,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:327
+#: contributing.texi:328
 msgid ""
 "Directory names are copied exactly, including case, and are not abbreviated "
 "or translated.  If the subject is too long, shorten the description.  A new "
@@ -848,20 +848,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:331
+#: contributing.texi:332
 msgid ""
 "A commit whose files belong to two unrelated areas, such as a new piece and "
 "its entry in @file{catalog/collections.scm}, is split into two commits."
 msgstr ""
 
 #. type: subsection
-#: contributing.texi:332
+#: contributing.texi:333
 #, no-wrap
 msgid "Description"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:338
+#: contributing.texi:339
 msgid ""
 "The description begins with a lowercase verb in the imperative mood and has "
 "no final period.  A commit that adds a new piece uses the description "
@@ -870,53 +870,53 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:340
+#: contributing.texi:341
 #, no-wrap
 msgid "New piece"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:342
+#: contributing.texi:343
 msgid "Hulak-ArtemovskyS/StoitYavirNadVodoiu: init"
 msgstr ""
 
 #. type: item
-#: contributing.texi:343
+#: contributing.texi:344
 #, no-wrap
 msgid "Note correction"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:346
+#: contributing.texi:347
 msgid "BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9"
 msgstr ""
 
 #. type: item
-#: contributing.texi:347
+#: contributing.texi:348
 #, no-wrap
 msgid "LilyPond update"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:349
+#: contributing.texi:350
 msgid "ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.26"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:353
+#: contributing.texi:354
 msgid ""
 "The body of a commit that changes the music states what changed and cites "
 "the source edition, with the page or bar number."
 msgstr ""
 
 #. type: subsection
-#: contributing.texi:354
+#: contributing.texi:355
 #, no-wrap
 msgid "Pull requests"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:360
+#: contributing.texi:361
 msgid ""
 "Each commit does one thing.  A pull request that adds several pieces has one "
 "@samp{init} commit per piece, and one that corrects a piece and updates it "
@@ -925,14 +925,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:363
+#: contributing.texi:364
 msgid ""
 "Pull request titles use the same format as commit subjects, because a squash "
 "merge uses the title as the subject of its commit."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:371
+#: contributing.texi:372
 msgid ""
 "Contributions made with the assistance of a large language model (LLM)  are "
 "accepted, and disclosure is not required.  A contributor who chooses to "
@@ -940,13 +940,13 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: contributing.texi:374
+#: contributing.texi:375
 #, no-wrap
 msgid "Assisted-by: LLM\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:376
+#: contributing.texi:377
 msgid "The trailer does not name a specific model or tool."
 msgstr ""
 

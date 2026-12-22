@@ -132,7 +132,7 @@ LilyPond runs on.
 @file{catalog/composers.scm}: the surname followed by the initials, as
 in @samp{BachJS} or @samp{BeethovenLv}.  For a composer who is new to
 the archive, add an entry with the full name, in the order of the keys,
-in a commit of its own, before the commit of the piece:
+in the commit of the piece:
 
 @example
 (composer FarrencL "Louise Farrenc" #:born 1804 #:died 1875)
@@ -288,11 +288,12 @@ progress, but every check of CI must pass before it is merged.
 
 The area is the deepest directory that contains the files of the main
 change of the commit.  Files that only support that change, such as the
-manual that describes it, the flake or workflow that runs it, or
-@file{.gitignore}, do not count: a commit that adds a command to
-@file{flake/} and describes it in @file{doc/} has the area @samp{flake}.
-Paths under @file{ftp/} are written relative to @file{ftp/}.  All other
-paths are written relative to the repository root.
+manual that describes it, the flake or workflow that runs it, the entry
+of a new composer in @file{catalog/composers.scm}, or @file{.gitignore},
+do not count: a commit that adds a command to @file{flake/} and
+describes it in @file{doc/} has the area @samp{flake}.  Paths under
+@file{ftp/} are written relative to @file{ftp/}.  All other paths are
+written relative to the repository root.
 
 @table @asis
 @item One piece
