@@ -183,9 +183,6 @@ tenor = \relative do
   mi-3 sol16-1 la-2 si8-1 si,-5 mi4-2 r4 |
 }
 
-a = \rtoe
-q = \lheel
-
 pieds = \relative do {
   \clef bass
   \key mi \minor
@@ -203,15 +200,15 @@ pieds = \relative do {
   % le markup transparent sert à écarter la seconde ligne du bas de page
   r1 _\markup \transparent { {prem} \lower#6   {sec}} |
   %6
-  r2 r4 mi4_\a |
+  r2 r4 mi4\ltoe |
   %7
-  mi_\a fad\rtoe sol_\a la^\q |
+  mi\ltoe fad\rtoe sol\ltoe la\rheel |
   %8
-  si2^\a r2 |
+  si2\rtoe r2 |
   %9
   r2 r4 si4\rtoe |
   %10
-  si\rtoe la^\lheel sol\rtoe sol8
+  si\rtoe la\rheel sol\rtoe sol8
 
   ^\markup {"  "  \musicglyph #"scripts.upedalheel"}
   %ça sert à écarter les doigtés pédale de la liaison
@@ -226,28 +223,28 @@ pieds = \relative do {
   %14
   r2 r4 fad4\rtoe |
   %15
-  sol^\lheel la\rtoe si^\lheel si\rtoe |
-  la2^\lheel si4\rtoe r4|
+  sol\rheel la\rtoe si\rheel si\rtoe |
+  la2\rheel si4\rtoe r4|
   %17
   r2 r4 si\rtoe |
-  sol^\lheel la\rtoe si^\lheel si8^\lheel do^\rtoe |
+  sol\rheel la\rtoe si\rheel si8\rheel do\rtoe |
   %19
-  la2^\lheel sol4\rtoe r4 |
+  la2\rheel sol4\rtoe r4 |
   r1 |
   %21
   r1 |
   r1 |
   %23
   r1 |
-  r2 r4 si^\lheel |
+  r2 r4 si\rheel |
   %25
-  re\rtoe si^\lheel si\rtoe si\rtoe |
+  re\rtoe si\rheel si\rtoe si\rtoe |
   %26
-  la2^\lheel la4\rtoe r4 |
+  la2\rheel la4\rtoe r4 |
   r2 r4 la\rtoe |
   %28
-  si^\lheel la\rtoe sol^\lheel la8\rtoe sol^\lheel |
-  fad2\rtoe mi4^\lheel r4 |
+  si\rheel la\rtoe sol\rheel la8\rtoe sol\rheel |
+  fad2\rtoe mi4\rheel r4 |
   %30
   r1|
   r1|
