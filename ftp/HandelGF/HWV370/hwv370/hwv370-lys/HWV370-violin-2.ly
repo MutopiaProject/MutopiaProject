@@ -10,7 +10,7 @@ violinPartII = \relative c' {
 
   \once \override TextScript #'padding = #3
 
-  | \partial 8 c'8^\markup { \hspace #-13 \large \bold "Allegro" }
+  \partial 8 c'8^\markup { \hspace #-13 \large \bold "Allegro" }
   | f16 g a g f8 c g'16 a bes a g8 c,
   | a' g16 f e8 f g16 f e d c8 c
   | f16 e f g a8 c, d e f f,
