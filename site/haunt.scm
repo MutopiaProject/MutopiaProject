@@ -299,7 +299,9 @@
 ;; Header of the page FILE-NAME
 (define (header file-name)
   `(header
-    (a (@ (class "brand") (href ,(page-url ""))) "Mutopia Project") " "
+    ;; Name of the site, which is English on a page in any language
+    (a (@ (class "brand") (href ,(page-url "")) (lang "en")) "Mutopia Project")
+    " "
     ;; Before the menu, so that it floats on the line of the name of the
     ;; site wherever the menu goes, as does the menu of the languages
     ;; beside it.  site/static/js/theme.js labels it from its data
