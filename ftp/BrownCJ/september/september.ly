@@ -126,7 +126,7 @@ pianoC={
     subtitle="Vocalise for flute and piano"
     composer="Chris Brown"
     dedication="for Silas"
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 4.0." }
     mutopiacomposer="BrownCJ"
     mutopiainstrument="Flute and Piano"
     date="September 2011"
@@ -176,7 +176,7 @@ pianoC={
     composer="Chris Brown"
     dedication="for Silas"
     tagline = ""
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 4.0." }
   }
   \paper{
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t
