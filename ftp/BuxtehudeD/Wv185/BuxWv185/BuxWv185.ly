@@ -13,9 +13,6 @@ offf = {\once \override Fingering #'extra-offset = #'( -1.5 . 3 )}
 ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
 offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 
-a = \rtoe
-q = \lheel
-
 global = {
   \key sol \minor   %\override Score.Fingering #'color = #white
   \override Score.Fingering #'font-size = #-3
@@ -195,49 +192,49 @@ mmm = \relative do {
   |%1 mmm
   r2 r4 sol
   |%2 mmm
-  sol'2 mib_\a
+  sol'2 mib\ltoe
   |%3 mmm
-  re_\q mib4^\a do_\q
+  re\lheel mib4\rtoe do\lheel
   |%4 mmm
-  sib4._\a do8_\q re2^\a
+  sib4.\ltoe do8\lheel re2\rtoe
   |%5 mmm
-  r2 mib_\a
+  r2 mib\ltoe
   |%6 mmm
-  fa4 fa^\q sol4.^\a fa8^\q
+  fa4 fa\rheel sol4.\rtoe fa8\rheel
   |%7 mmm
-  mib_\a re_\q do_\a sib^\a la4_\a sib^\a
+  mib\ltoe re\lheel do\ltoe sib\rtoe la4\ltoe sib\rtoe
   |%8 mmm
-  mib,_\a fa_\q sol2_\a
+  mib,\ltoe fa\lheel sol2\ltoe
   |%9 mmm
-  la2._\a la4
+  la2.\ltoe la4
   |%10 mmm
   sib la sol2
   |%11 mmm
-  la4 sib^\a mib,_\a fa_\q
+  la4 sib\rtoe mib,\ltoe fa\lheel
   |%12 mmm
-  sib2^\a r2
+  sib2\rtoe r2
   |%13 mmm
-  r2 r4 sol'_\a
+  r2 r4 sol'\ltoe
   |%14 mmm
-  sib8^\a sib la^\q sib  do4^\q sib^\a
+  sib8\rtoe sib la\rheel sib  do4\rheel sib\rtoe
   |%15 mmm
-  sol_\a la^\q sib2^\a~
+  sol\ltoe la\rheel sib2\rtoe~
   |%16 mmm
-  sib4 la^\q sib^\a re,_\a
+  sib4 la\rheel sib\rtoe re,\ltoe
   |%17 mmm
-  mib^\a mi^\q fa^\a fa,_\a
+  mib\rtoe mi\rheel fa\rtoe fa,\ltoe
   |%18 mmm
-  sib2^\a r
+  sib2\rtoe r
   |%19 mmm
   R1
   |%20 mmm
-  r4 sol'^\a fa8^\q sol^\a fa^\q mib_\a
+  r4 sol'\rtoe fa8\rheel sol\rtoe fa\rheel mib\ltoe
   |%21 mmm
-  re4_\q sol^\a mib_\a fa^\a
+  re4\lheel sol\rtoe mib\ltoe fa\rtoe
   |%22 mmm
-  re_\a mib^\a do_\a re^\a
+  re\ltoe mib\rtoe do\ltoe re\rtoe
   |%23 mmm
-  sib4._\a do8_\q re2^\a
+  sib4.\ltoe do8\lheel re2\rtoe
   |%24 mmm
   sol,1 \fermata
   \set Score.midiInstrument = "church organ"
