@@ -64,7 +64,6 @@ FIXME: Since version 2.24 lilypond prints the following programming error:
   topmargin = 1 \mm
   bottommargin= 4 \mm
   % foot-separation = 4 \mm
-  last-bottom-spacing = 4\mm
 
   oddHeaderMarkup = \markup {
     \line {
@@ -83,18 +82,6 @@ FIXME: Since version 2.24 lilypond prints the following programming error:
     }
   }
 
-
-  oddFooterMarkup = \markup {
-    \line {
-      \hspace #55 \if \on-first-page \tiny \fromproperty #'header:copyright
-
-    }
-    \hspace #-10 \unless \on-first-page \on-the-fly #not-last-page \tiny \with-url "http://mutopiaproject.org"  "http://mutopiaproject.org"
-    \hspace #8  \if \on-last-page \fontsize #-5 \fromproperty #'header:tagline
-
-  }
-
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 

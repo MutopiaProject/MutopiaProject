@@ -24,9 +24,6 @@
   ragged-last-bottom = ##f
 }
 
-% Defining a variable to hold the formatted date:
-newdate = #(strftime "%Y-%m-%d" (localtime (current-time)))
-
 % ----------------
 % Right hand
 % ----------------
@@ -2023,7 +2020,6 @@ lefthand = {
   maintainer = "Petro Kostandy"
   maintainerEmail = "pmkost-at-gmail-dot-com"
 
-  lastupdated = \newdate
   license = "CC-BY-SA-4.0"
 
   publishDate = "2015-07-09"
