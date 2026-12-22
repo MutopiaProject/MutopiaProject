@@ -212,6 +212,8 @@
 (composer MehulEN "E. N. Méhul" #:born 1763 #:died 1817)
 (composer Mendelssohn-BartholdyF "F. Mendelssohn-Bartholdy" #:born 1809
           #:died 1847)
+(composer MenudeMenilF "Félicien Menu de Ménil" #:family "Menu de Ménil"
+          #:born 1860 #:died 1930)
 (composer MercadanteS "S. Mercadante" #:born 1795 #:died 1870)
 (composer MertzJK "J. K. Mertz" #:born 1806 #:died 1856)
 (composer MessiterAH "A. H. Messiter" #:born 1834 #:died 1916)
