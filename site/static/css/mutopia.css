@@ -4,13 +4,6 @@
    Links have the blue of the Modus themes, and the gray of the rules
    suits either scheme. */
 
-:root {
-  font:
-    14px / 1.4 Helvetica,
-    Arial,
-    sans-serif;
-}
-
 /* One column in the middle of the window */
 body {
   max-width: 70em;
@@ -22,12 +15,9 @@ a {
   color: light-dark(#3548cf, #79a8ff);
 }
 
-/* Headings and the name of the site in a book face, as on an engraved
-   title page */
+/* Headings in the normal weight, as on an engraved title page */
 h1,
-h2,
-.brand {
-  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+h2 {
   font-weight: normal;
 }
 
