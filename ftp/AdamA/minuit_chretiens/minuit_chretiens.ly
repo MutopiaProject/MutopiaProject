@@ -206,7 +206,7 @@ dessus = \relative do {
   %n cf. § 5.10.6 pour les hampes de notes sur deux portées.
   \zzn << \pb \stemUp  fa4 sol4 \\ \pd \stemUp si4  re4  >> <<\pd si'4\rest \\ \pb s4 >>
   % XX
-  << \pb \stemUp \once \override Stem #`length = #22 <mi,, sol>4 \\ \pd \stemUp do'4 >> r4 <do sol' do>4 ~ <do sol' do>8. [ <do sol' si>16]
+  << \pb \stemUp \once \override Stem #'length = #22 <mi,, sol>4 \\ \pd \stemUp do'4 >> r4 <do sol' do>4 ~ <do sol' do>8. [ <do sol' si>16]
   % XXX
   <do fa si>2 <re fa la>4 <re fa la>8. [ <re fa la>16 ]
   %
