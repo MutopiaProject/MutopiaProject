@@ -4,6 +4,11 @@
    Links have the blue of the Modus themes, and the gray of the rules
    suits either scheme. */
 
+/* Text with no word alone on the last line of a paragraph */
+:root {
+  text-wrap: pretty;
+}
+
 /* One column in the middle of the window */
 body {
   max-width: 70em;
@@ -15,10 +20,12 @@ a {
   color: light-dark(#3548cf, #79a8ff);
 }
 
-/* Headings in the normal weight, as on an engraved title page */
+/* Headings in the normal weight, as on an engraved title page, with the
+   lines of a wrapped heading of even length */
 h1,
 h2 {
   font-weight: normal;
+  text-wrap: balance;
 }
 
 .brand {
