@@ -814,7 +814,6 @@ dynamics = {
   %%115
   s4.*5
   %%120
-  \once \override TextScript #'extra-offset = #'(0 . 2.1)
   s4.-\can
   s4\< s16. s32\!
   s4.*7
