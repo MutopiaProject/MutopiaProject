@@ -11,9 +11,6 @@
 }
 \paper {
   tocTitle = "CONTENTS"
-  #(define page-breaking (cond ((eqv? #f (ly:get-option 'part)) ly:optimal-breaking)
-                               ((memq (ly:get-option 'part) '(vocal vocal-keyboard)) ly:optimal-breaking)
-                               (else ly:page-turn-breaking)))
 }
 
 #(set-global-staff-size (cond ((eqv? #f (ly:get-option 'part)) 14)
