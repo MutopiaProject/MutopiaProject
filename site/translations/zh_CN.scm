@@ -133,6 +133,7 @@ list every piece."
  (("Guitar" "instrument") . "吉他")
  (("Lute" "instrument") . "鲁特琴")
  (("Mandolin" "instrument") . "曼陀林")
+ (("Ukulele" "instrument") . "尤克里里")
  (("Harp" "instrument") . "竖琴")
  (("Koto" "instrument") . "日本筝")
  (("Shamisen" "instrument") . "三味线")
