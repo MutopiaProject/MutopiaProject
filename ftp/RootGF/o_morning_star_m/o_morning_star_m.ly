@@ -197,21 +197,40 @@ lyrAmen = \lyricmode {
     }
   }
 
-  oddFooterMarkup = \markup
-  \fill-line {
-    \on-the-fly #not-first-page \fromproperty #'header:instrument
-    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+  oddFooterMarkup = \markup \column {
+    \fill-line {
+      \on-the-fly #not-first-page \fromproperty #'header:instrument
+      \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+    }
+    \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
   }
 
-  evenFooterMarkup = \markup
-  \fill-line {
-    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
-    \on-the-fly #not-first-page \fromproperty #'header:instrument
-    ""
+  evenFooterMarkup = \markup \column {
+    \fill-line {
+      \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+      \on-the-fly #not-first-page \fromproperty #'header:instrument
+      ""
+    }
+    \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
   }
 
 }
 
+
+\header {
+  mutopiacomposer = "RootGF"
+  date = "1881"
+  source = "Cincinatti: Church, John:1884"
+  style = "Hymn"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Brian M. Ames"
+  maintainerEmail = "bmames@apk.net"
+  maintainerWeb = "http://junior.apk.net/~bmames"
+  moreInfo = "The source for this is available at the Library of Congress American Memories collection at the following URL:<br /><a href='http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0'>http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0</a>"
+
+  publishDate = "2007-09-07"
+  mutopiaId = "1031"
+}
 
 \score {
   \context ChoirStaff <<
@@ -253,17 +272,5 @@ lyrAmen = \lyricmode {
     composer = "Geo. F. Root (1820-1895)"
     instrument = "Quartet and Piano"
     lastupdated = "2006-06-17"
-    mutopiacomposer = "RootGF"
-    date = "1881"
-    source = "Cincinatti: Church, John:1884"
-    style = "Hymn"
-    license = "CC-BY-SA-4.0"
-    maintainer = "Brian M. Ames"
-    maintainerEmail = "bmames@apk.net"
-    maintainerWeb = "http://junior.apk.net/~bmames"
-    moreInfo = "The source for this is available at the Library of Congress American Memories collection at the following URL:<br /><a href='http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0'>http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0</a>"
-
-    publishDate = "2007-09-07"
-    mutopiaId = "1031"
   }
 }

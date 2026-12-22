@@ -597,24 +597,27 @@ partF={
   \bar "|."
 }
 
+\header{
+  mutopiacomposer="BrownCJ"
+  mutopiainstrument="2 violins, viola, cello, double bass, and B-flat bell"
+  date="July 2013"
+  source="Typeset from the manuscript by permission of the composer"
+  style="Modern"
+  license="CC-BY-4.0"
+  maintainer="Silas Brown"
+  maintainerWeb="http://ssb22.user.srcf.net/"
+  moreInfo="Quote from Alleluia/Noye’s Fludde granted by permission of Boosey & Hawkes Music Publishers Ltd."
+
+  publishDate = "2013-08-18"
+  mutopiaId = "1863"
+}
+
 \bookpart{
   \header{
     title = "Bridge of Bows"
     composer="Chris Brown"
-    mutopiacomposer="BrownCJ"
     subtitle="for String Orchestra and Bell"
-    mutopiainstrument="2 violins, viola, cello, double bass, and B-flat bell"
-    date="July 2013"
-    source="Typeset from the manuscript by permission of the composer"
-    style="Modern"
-    license="CC-BY-4.0"
-    maintainer="Silas Brown"
-    maintainerWeb="http://ssb22.user.srcf.net/"
     dedication="In celebration of Benjamin Britten's centenary year"
-    moreInfo="Quote from Alleluia/Noye’s Fludde granted by permission of Boosey & Hawkes Music Publishers Ltd."
-
-    publishDate = "2013-08-18"
-    mutopiaId = "1863"
   }
   \score {
     \keepWithTag #'score <<
@@ -702,7 +705,6 @@ partF={
     subtitle="for String Orchestra and Bell"
     composer="Chris Brown"
     dedication="In celebration of Benjamin Britten's centenary year"
-    tagline=""
   }
   \score {
     <<

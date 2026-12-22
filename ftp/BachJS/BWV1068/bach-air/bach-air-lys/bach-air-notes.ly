@@ -18,7 +18,6 @@
 
   publishDate = "2008-10-28"
   mutopiaId = "242"
-  tagline = ""
 }
 
 global =  {

@@ -17,7 +17,6 @@
   lastupdated = "2008-01-13"
   publishDate = "2008-01-13"
   mutopiaId = "1267"
-  tagline = ""
 }
 
 
