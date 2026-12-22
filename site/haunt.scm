@@ -75,6 +75,7 @@
 ;; manual in doc/po/LANG.po.
 (define languages
   '(("en" (tag . "en") (directory . "") (name . "English"))
+    ("eo" (tag . "eo") (directory . "eo/") (name . "Esperanto"))
     ("zh_CN" (tag . "zh-CN") (directory . "zh-cn/") (name . "简体中文"))))
 
 ;; Property KEY of the language LANG
