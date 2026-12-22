@@ -322,14 +322,14 @@
          ,(menu-link file-name "manual" "Manual"))))
 
 (define (footer)
-  `(footer (@ (class "meta"))
-           (p ,(translate "Copyright") " \u00a9 " ,build-year " Mutopia Project")
-           (p ,(translate "All pieces may be freely performed, modified, and \
+  `(footer
+    (p ,(translate "Copyright") " \u00a9 " ,build-year " Mutopia Project")
+    (p ,(translate "All pieces may be freely performed, modified, and \
 redistributed, in their original or a modified form, under the terms of \
 their licenses."))
-           ;; Licenses of the scripts for GNU LibreJS
-           (p (a (@ (href ,(page-url "javascript/")) (data-jslicense "1"))
-                 ,(translate "JavaScript license information")))))
+    ;; Licenses of the scripts for GNU LibreJS
+    (p (a (@ (href ,(page-url "javascript/")) (data-jslicense "1"))
+          ,(translate "JavaScript license information")))))
 
 ;; Page FILE-NAME in the language of the page, with the elements HEAD at
 ;; the end of its head
@@ -486,10 +486,9 @@ their licenses."))
   `(li (a (@ (href ,(piece-url piece)))
           ,(ref piece 'title)
           ,@(let ((opus (ref piece 'opus))) (if opus `(", " ,opus) '())))
-       (span (@ (class "meta"))
-             " " ,(composer-name (ref piece 'composer))
-             ,@(let ((instrument (ref piece 'instrument)))
-                 (if instrument `(", " ,(english-text instrument)) '())))))
+       " " ,(composer-name (ref piece 'composer))
+       ,@(let ((instrument (ref piece 'instrument)))
+           (if instrument `(", " ,(english-text instrument)) '()))))
 
 ;; ITEMS with a comma between each two
 (define (comma-separated items)
@@ -603,9 +602,8 @@ their licenses."))
                        (and (ref files (car kind))
                             `(li (a (@ (href ,(file-url piece (car kind))))
                                     ,(translate (cdr kind)))
-                                 (span (@ (class "meta"))
-                                       " " ,(ref (ref piece 'files) (car kind))
-                                       ", " ,(size-text (ref sizes (car kind))))
+                                 " " ,(ref (ref piece 'files) (car kind))
+                                 ", " ,(size-text (ref sizes (car kind)))
                                  ,@(if (eq? (car kind) 'source) (raw-source piece) '()))))
                      download-labels)))
              (section
@@ -721,8 +719,7 @@ their licenses."))
                       ,@(map (lambda (group)
                                `(li (a (@ (href ,(group-url (car group))))
                                        ,(label (car group)))
-                                    (span (@ (class "meta"))
-                                          " " ,(length (cdr group)))))
+                                    " " ,(length (cdr group))))
                              groups))))
           (map (lambda (group)
                  (page (string-append (substring (group-url (car group))
@@ -796,10 +793,9 @@ their licenses."))
                                    (and file
                                         `(li (a (@ (href ,(url "collection" key file)))
                                                 ,(translate (cdr kind)))
-                                             (span (@ (class "meta"))
-                                                   " " ,file ", "
-                                                   ,(size-text (ref (ref book 'sizes)
-                                                                    (car kind))))))))
+                                             " " ,file ", "
+                                             ,(size-text (ref (ref book 'sizes)
+                                                              (car kind)))))))
                                download-labels))))
                      '()))))
     (and (pair? nodes) nodes)))

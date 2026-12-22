@@ -127,10 +127,6 @@ body > header nav a,
   }
 }
 
-.meta {
-  opacity: 0.7;
-}
-
 /* Details of a piece, each term beside its description, which breaks a
    long address rather than widen the page.  The tables of the manual,
    which are outside an article, can give a description several terms. */

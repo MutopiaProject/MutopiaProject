@@ -253,7 +253,7 @@ window.addEventListener("DOMContentLoaded", async () => {
               .join(", ")
           : `${pieces} ${noun(pieces, linkOf("piece"))}`;
       if (about) {
-        item.append(element("span", ` ${about}`, { className: "meta" }));
+        item.append(` ${about}`);
       }
       list.append(item);
     }
