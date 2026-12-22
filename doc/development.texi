@@ -155,11 +155,11 @@ as @file{.gitattributes} sets.
 
 @samp{nix flake check} fails if a file is not formatted, if ShellCheck
 finds a problem in a shell script, or if Clippy warns about the scripts
-of the website.  It also engraves a short score to check that LilyPond
-finds its fonts, tests @command{lint-commits} and @command{piece},
-builds and checks this manual, and builds five pieces and the website
-around them.  CI runs it on GNU/Linux and macOS for each pull request
-and each push to master.
+of the website or one of their tests fails.  It also engraves a short
+score to check that LilyPond finds its fonts, tests
+@command{lint-commits} and @command{piece}, builds and checks this
+manual, and builds five pieces and the website around them.  CI runs it
+on GNU/Linux and macOS for each pull request and each push to master.
 
 CI also runs @command{lint-commits} on the commits of each pull request,
 as described in @ref{Commit messages}.

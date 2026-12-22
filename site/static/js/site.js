@@ -5,7 +5,9 @@
 // site/wasm and compiled to WebAssembly.  The module loads after the first
 // paint, so this script first gives the root element the theme that the
 // visitor chose, which site/wasm/src/theme.rs stores, so that the page
-// has that theme from the first paint.
+// has that theme from the first paint.  It starts the module with a
+// function that imports a JavaScript module, such as Pagefind on the
+// search page, which WebAssembly cannot import itself.
 try {
   const theme = localStorage.getItem("theme");
   if (theme) {
@@ -17,7 +19,7 @@ try {
 
 import("./mutopia.js").then(async (mutopia) => {
   await mutopia.default();
-  mutopia.start();
+  mutopia.start((address) => import(address));
 });
 
 // @license-end

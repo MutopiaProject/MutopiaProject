@@ -274,11 +274,10 @@ Setting Your JavaScript Free}, with a copy of the license in
 @file{site/static/js/COPYING}.  @file{site/static/js/site.js} gives the
 page the theme that the visitor chose before the first paint, since the
 WebAssembly module loads after it, then loads the module and starts it.
-Each script in @file{site/static/js/} opens and closes with the
-@code{@@license} comments that
+It opens and closes with the @code{@@license} comments that
 @uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The
 page @file{javascript/}, which the footer of every page links to, lists
-them, the module and its glue, with an archive of the crate as their
+it, the module and its glue, with an archive of the crate as their
 source, and the two scripts of Pagefind that the search page loads,
 which are under the Expat license, as JavaScript Web Labels, so that
 LibreJS runs every script of the website.
@@ -292,9 +291,9 @@ which takes the translation from @file{site/translations/@var{lang}.scm}
 and leaves the text in English where it has none, and
 @code{translate-nodes} puts links into a translated sentence.  The names
 of the instruments and the styles go through @code{translate} too, and
-so does each message of @file{site/static/js/search.js}, which the
-script takes from a data attribute of the search page.  The other data
-of the catalog, such as the titles of the pieces and the names of the
+so does each message of @file{site/wasm/src/search.rs}, which the module
+takes from a data attribute of the search page.  The other data of the
+catalog, such as the titles of the pieces and the names of the
 composers, stays as it is.
 
 The website includes this manual as one HTML page at @file{manual/} in

@@ -850,13 +850,13 @@ modify.")
    (page "latest/index.html" (translate "Latest additions")
          `((h1 ,(translate "Latest additions"))
            (ul ,@(map piece-link (newest 50)))))
-   ;; Search form, which js/search.js fills in from the index of Pagefind:
-   ;; a link to each category with the number of its results, and the
-   ;; filters of the pieces.  It has no button, since the results follow
-   ;; the words as they are typed, and Enter still submits a form with a
-   ;; single text field.  The script takes its messages in the language of
-   ;; the page from the data attributes of the elements that show them,
-   ;; with each {name} for a value that it puts there.
+   ;; Search form, which site/wasm/src/search.rs fills in from the index of
+   ;; Pagefind: a link to each category with the number of its results,
+   ;; and the filters of the pieces.  It has no button, since the results
+   ;; follow the words as they are typed, and Enter still submits a form
+   ;; with a single text field.  The script takes its messages in the
+   ;; language of the page from the data attributes of the elements that
+   ;; show them, with each {name} for a value that it puts there.
    (page "search/index.html" (translate "Search")
          `((h1 ,(translate "Search"))
            (search
@@ -914,8 +914,7 @@ composer, instrument, style, or typesetter of a piece, or choose a filter."))
                   `(a (@ (href ,(page-url "instrument/"))) ,(translate "instruments"))
                   `(a (@ (href ,(page-url "style/"))) ,(translate "styles"))
                   `(a (@ (href ,(page-url "collection/"))) ,(translate "collections"))
-                  `(a (@ (href ,(page-url "typesetter/"))) ,(translate "typesetters")))))
-           (script (@ (src ,(url "js/search.js"))) "")))
+                  `(a (@ (href ,(page-url "typesetter/"))) ,(translate "typesetters")))))))
    ;; JavaScript Web Labels, which GNU LibreJS reads from the rows of the
    ;; table with this id: the script, its license, and its source
    (page "javascript/index.html" (translate "JavaScript license information")
@@ -953,7 +952,6 @@ its source."))
     `(("js/site.js" "GPL-3.0-or-later" ,gpl "js/site.js" ,(url "js/site.js"))
       ("js/mutopia.js" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
       ("js/mutopia_bg.wasm" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
-      ("js/search.js" "GPL-3.0-or-later" ,gpl "js/search.js" ,(url "js/search.js"))
       ("pagefind/pagefind.js" "Expat" ,expat ,release ,tree)
       ("pagefind/pagefind-worker.js" "Expat" ,expat ,release ,tree))))
 

@@ -117,9 +117,10 @@
         ];
       };
 
-      # Clippy on the scripts of the website, which fails on a warning
-      checks.clippy = pkgs.stdenvNoCC.mkDerivation {
-        name = "mutopia-clippy";
+      # Clippy on the scripts of the website, which fails on a warning, and
+      # their tests, which run on the build platform
+      checks.scripts = pkgs.stdenv.mkDerivation {
+        name = "mutopia-scripts";
         src = lib.fileset.toSource {
           root = ../site/wasm;
           fileset = ../site/wasm;
@@ -133,6 +134,8 @@
         inherit cargoDeps;
         buildPhase = ''
           cargo clippy --locked --target=wasm32-unknown-unknown -- --deny warnings
+          cargo clippy --locked --tests -- --deny warnings
+          cargo test --locked
         '';
         installPhase = ''
           touch $out

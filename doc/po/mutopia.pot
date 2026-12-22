@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 07:22-0800\n"
+"POT-Creation-Date: 2026-12-22 07:23-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2562,10 +2562,11 @@ msgstr ""
 msgid ""
 "@samp{nix flake check} fails if a file is not formatted, if ShellCheck finds "
 "a problem in a shell script, or if Clippy warns about the scripts of the "
-"website.  It also engraves a short score to check that LilyPond finds its "
-"fonts, tests @command{lint-commits} and @command{piece}, builds and checks "
-"this manual, and builds five pieces and the website around them.  CI runs it "
-"on GNU/Linux and macOS for each pull request and each push to master."
+"website or one of their tests fails.  It also engraves a short score to "
+"check that LilyPond finds its fonts, tests @command{lint-commits} and "
+"@command{piece}, builds and checks this manual, and builds five pieces and "
+"the website around them.  CI runs it on GNU/Linux and macOS for each pull "
+"request and each push to master."
 msgstr ""
 
 #. type: Plain text
@@ -2692,7 +2693,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:25 building.texi:308 building.texi:309
+#: building.texi:25 building.texi:307 building.texi:308
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -3039,7 +3040,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:285
+#: building.texi:284
 msgid ""
 "The scripts of the website are free software under the GNU General Public "
 "License, version 3 or later, as GNU recommends for JavaScript in "
@@ -3047,18 +3048,18 @@ msgid ""
 "Setting Your JavaScript Free}, with a copy of the license in "
 "@file{site/static/js/COPYING}.  @file{site/static/js/site.js} gives the page "
 "the theme that the visitor chose before the first paint, since the "
-"WebAssembly module loads after it, then loads the module and starts it.  "
-"Each script in @file{site/static/js/} opens and closes with the "
-"@code{@@license} comments that @uref{https://www.gnu.org/software/librejs/, "
-"GNU LibreJS} reads.  The page @file{javascript/}, which the footer of every "
-"page links to, lists them, the module and its glue, with an archive of the "
-"crate as their source, and the two scripts of Pagefind that the search page "
-"loads, which are under the Expat license, as JavaScript Web Labels, so that "
-"LibreJS runs every script of the website."
+"WebAssembly module loads after it, then loads the module and starts it.  It "
+"opens and closes with the @code{@@license} comments that "
+"@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The page "
+"@file{javascript/}, which the footer of every page links to, lists it, the "
+"module and its glue, with an archive of the crate as their source, and the "
+"two scripts of Pagefind that the search page loads, which are under the "
+"Expat license, as JavaScript Web Labels, so that LibreJS runs every script "
+"of the website."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:299
+#: building.texi:298
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3069,13 +3070,13 @@ msgid ""
 "in English where it has none, and @code{translate-nodes} puts links into a "
 "translated sentence.  The names of the instruments and the styles go through "
 "@code{translate} too, and so does each message of "
-"@file{site/static/js/search.js}, which the script takes from a data "
-"attribute of the search page.  The other data of the catalog, such as the "
-"titles of the pieces and the names of the composers, stays as it is."
+"@file{site/wasm/src/search.rs}, which the module takes from a data attribute "
+"of the search page.  The other data of the catalog, such as the titles of "
+"the pieces and the names of the composers, stays as it is."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:307
+#: building.texi:306
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3086,7 +3087,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:322
+#: building.texi:321
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

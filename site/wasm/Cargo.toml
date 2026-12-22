@@ -12,10 +12,16 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
+futures-util = { version = "0.3", default-features = false, features = [
+  "alloc",
+] }
 js-sys = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde-wasm-bindgen = "0.6"
 # Version of wasm-bindgen-cli in flake/build.nix, which reads the output
 # of its own version only
 wasm-bindgen = "=0.2.130"
+wasm-bindgen-futures = "0.4"
 
 [dependencies.web-sys]
 version = "0.3"
@@ -25,10 +31,21 @@ features = [
   "Element",
   "Event",
   "EventTarget",
+  "FormData",
+  "History",
+  "HtmlAnchorElement",
   "HtmlButtonElement",
   "HtmlElement",
+  "HtmlFormElement",
+  "HtmlInputElement",
+  "HtmlOListElement",
+  "HtmlOptionElement",
+  "HtmlSelectElement",
+  "Location",
   "MediaQueryList",
+  "NodeList",
   "Storage",
+  "UrlSearchParams",
   "Window",
   "console",
 ]
