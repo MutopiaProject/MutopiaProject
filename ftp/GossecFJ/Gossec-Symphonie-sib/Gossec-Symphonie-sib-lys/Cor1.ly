@@ -1,5 +1,7 @@
 \version "2.16.0"
 
+\include "Header.ly"
+
 \paper{
   #(define page-breaking ly:page-turn-breaking)
   top-margin = 3.0
@@ -8,7 +10,7 @@
   obsolete-page-top-space = 5.0  top-system-spacing #'basic-distance = #(/ obsolete-page-top-space staff-space)
   obsolete-between-title-space = 5.0  markup-markup-spacing #'basic-distance = #(/ obsolete-between-title-space staff-space)
   obsolete-between-system-padding = 5.0  system-system-spacing #'padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing #'padding = #(/ obsolete-between-system-padding staff-space)
-  oddFooterMarkup = \markup {\tiny {"Gossec - Symphonie n°1 en si bémol "}}
+  oddFooterMarkup = \markup \column {\tiny {"Gossec - Symphonie n°1 en si bémol "} \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline } }
   #(set-global-staff-size 24)
   first-page-number = 2
   ragged-last-bottom = ##f

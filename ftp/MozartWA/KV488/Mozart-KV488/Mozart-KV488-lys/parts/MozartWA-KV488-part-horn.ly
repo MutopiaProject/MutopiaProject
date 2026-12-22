@@ -31,11 +31,3 @@ theseNotes = \horn
 thisTempo = \thisTempoMovII
 thisIdentifier = \thisIdentifierMovII
 \bookpart { \include "../common/parts-staff-single-instr-in-a.ily" }
-
-% III. Presto
-\include "../03_presto/global.ily"
-\include "../03_presto/horn.ily"
-theseNotes = \horn
-thisTempo = \thisTempoMovIII
-thisIdentifier = \thisIdentifierMovIII
-\bookpart { \include "../common/parts-staff-single-instr-in-a.ily" }

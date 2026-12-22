@@ -16,7 +16,7 @@
   property-defaults.fonts.sans = "Trebuchet"
   property-defaults.fonts.typewriter = "Courier"
   %footer
-  oddFooterMarkup = \markup {
+  oddFooterMarkup = \markup \column {
     \fill-line {
       \tiny {
         {"published using lilypond"}
@@ -24,6 +24,7 @@
         \epsfile #X #10 #"by-sa.eps"
       }
     }
+    \fill-line { \if \on-last-page \fromproperty #'header:tagline }
   }
 }%paper
 

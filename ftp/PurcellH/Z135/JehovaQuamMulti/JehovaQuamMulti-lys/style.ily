@@ -22,7 +22,7 @@
                            "Courier"
                            (/ mystaffsize 20)))
   %footer
-  oddFooterMarkup = \markup {
+  oddFooterMarkup = \markup \column {
     \fill-line {
       \tiny {
         {"published using lilypond"}
@@ -30,6 +30,7 @@
         \epsfile #X #10 #"by-sa.eps"
       }
     }
+    \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
   }
 }%paper
 

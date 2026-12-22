@@ -112,8 +112,8 @@
     \override #'( baseline-skip . 0.5 )
     \column {
       \fill-line {
-        %% Copyright header field only on first page.
-        \on-the-fly #part-first-page \fromproperty #'header:copyright % \firstCopyRight
+        %% Tagline header field only on last page.
+        \on-the-fly #last-page \fromproperty #'header:tagline
       }
       %% Added footer for all pages except first
       \fill-line { \on-the-fly #not-part-first-page { \thisBigTitle } }
@@ -125,8 +125,8 @@
     \override #'( baseline-skip . 0.5 )
     \column {
       \fill-line {
-        %% Copyright header field only on first page.
-        \on-the-fly #part-first-page \fromproperty #'header:copyright % \firstCopyRight
+        %% Tagline header field only on last page.
+        \on-the-fly #last-page \fromproperty #'header:tagline
       }
       %% Added footer for all pages except first
       \fill-line { \on-the-fly #not-part-first-page { \thisBigTitle } }
