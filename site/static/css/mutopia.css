@@ -16,6 +16,14 @@ body {
   padding: 0.5em 1em;
 }
 
+/* Crossfade from page to page of the site, unless the reader asks the
+   browser for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
 a {
   color: light-dark(#3548cf, #79a8ff);
 }
