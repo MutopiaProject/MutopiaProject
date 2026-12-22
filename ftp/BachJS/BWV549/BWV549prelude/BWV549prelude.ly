@@ -276,8 +276,6 @@ basse =    \relative do {
 }
 
 os = {\once \override Script #'extra-offset = #'( 0 . 1 )}
-a = \rtoe
-q = \lheel
 
 pieds =    \relative do {
   \global
@@ -285,11 +283,11 @@ pieds =    \relative do {
   \nu
   \set Staff.instrumentName = "Pédale   "
   do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" }%^\markup\right-align\huge {"Prélude    "}
-  r16 sol16_\a do^\a si_\a do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do_\a mib^\a re_\a
+  r16 sol16\ltoe do\rtoe si\ltoe do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do\ltoe mib\rtoe re\ltoe
   |%2
-  mib4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16  mib_\a sol^\a fa_\a  sol4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" }  r16 sol_\a do^\a si_\a
+  mib4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16  mib\ltoe sol\rtoe fa\ltoe  sol4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" }  r16 sol\ltoe do\rtoe si\ltoe
   |%3
-  do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do^\a sol_\a sib!^\a  lab_\a do^\a fa,_\a lab^\a  re,_\a sib'^\a lab_\a sib^\a
+  do4_\markup{ " " \musicglyph #"scripts.dpedaltoe" }^\mordent^\markup { \natural }^\markup{ \musicglyph #"scripts.dpedaltoe" " " \musicglyph #"scripts.dpedaltoe" } r16 do\rtoe sol\ltoe sib!\rtoe  lab\ltoe do\rtoe fa,\ltoe lab\rtoe  re,\ltoe sib'\rtoe lab\ltoe sib\rtoe
   |%4
   sol sib mib, sol   do, lab' sol lab   fa lab re, fa   si, sol' fa sol
   |%5
@@ -299,15 +297,15 @@ pieds =    \relative do {
   |%7
   do mib lab, fa'   re fa si, sol'   mib sol do, la'   re, si' mib, do'
   |%8
-  fa,_\a lab^\a re,_\a fa^\a   mib_\a sol^\a do,_\a mib^\a  \stemDown  fa,_\a [lab'^\a sol32^\q lab^\a
+  fa,\ltoe lab\rtoe re,\ltoe fa\rtoe   mib\ltoe sol\rtoe do,\ltoe mib\rtoe  \stemDown  fa,\ltoe [lab'\rtoe sol32\rheel lab\rtoe
   \once \override TextScript #'Y-offset = #-5
   fa16_\markup{ \musicglyph #"scripts.dpedaltoe"  \raise #4 {  \hspace #0.5 \huge\sharp } \translate #(cons -1 1.5)  \musicglyph #"scripts.dpedaltoe" }
   ]
   \stemNeutral
   sol8^\mordent^\markup {  \musicglyph #"scripts.dpedaltoe"  " "   \musicglyph #"scripts.dpedaltoe" }
-  sol,_\a
+  sol,\ltoe
   |%9
-  do1^\a~
+  do1\rtoe~
   |%10
   do1~
   |%11
@@ -317,33 +315,33 @@ pieds =    \relative do {
   |%13
   re1
   |%14
-  re,2~re16 re'^\q mib!^\a re^\q   do_\a sib^\a la^\q sol_\q
+  re,2~re16 re'\rheel mib!\rtoe re\rheel   do\ltoe sib\rtoe la\rheel sol\lheel
   |%15
-  fad1_\a
+  fad1\ltoe
   |%16
-  sol_\q ~
+  sol\lheel ~
   |%17
   sol~
   |%18
-  sol^\a
+  sol\rtoe
   |%19
-  mi2_\a fa_\q ~
+  mi2\ltoe fa\lheel ~
   |%20
-  fa mib!_\a ~
+  fa mib!\ltoe ~
   |%21
   mib1
   |%22
-  lab?2^\a   sol_\a ~
+  lab?2\rtoe   sol\ltoe ~
   |%23
   sol1~
   |%24
-  sol2^\a  mi_\a
+  sol2\rtoe  mi\ltoe
   |%25
   fa1~
   |%26
   fa1~
   |%27
-  fa2^\a   do2~
+  fa2\rtoe   do2~
   |%28
   do1
   %29
