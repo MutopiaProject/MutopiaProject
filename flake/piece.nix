@@ -27,12 +27,13 @@
       };
 
       # Files of the catalog that give the composers of the headers that
-      # name only the key of one
+      # name only the key of one, and the footer of the pieces
       catalog = lib.fileset.toSource {
         root = ../catalog;
         fileset = lib.fileset.unions [
           ../catalog/composers.ily
           ../catalog/composers.scm
+          ../catalog/footer.ily
           ../catalog/schema.scm
         ];
       };

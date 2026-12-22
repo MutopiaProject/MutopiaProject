@@ -10,26 +10,6 @@
   bottom-margin = 5\mm
   obsolete-before-title-space = 5\mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
   head-separation = 5\mm
-  oddFooterMarkup = \markup \column {
-    \fill-line {
-      \tiny {
-        %% imprime le copyright et le titre sur toutes les pages, sauf la dernière
-        \on-the-fly #(lambda (layout props arg)
-                       (if (not (chain-assoc-get 'page:last?  props #f))
-                           (interpret-markup layout props arg)
-                           empty-stencil))
-        \fromproperty #'header:copyright
-      }
-    }
-    \fill-line {
-      %% imprime tagline sur la dernière page
-      \on-the-fly #(lambda (layout props arg)
-                     (if (chain-assoc-get 'page:last?  props #f)
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fill-line { \fromproperty #'header:copyright }
-    }
-  }
   ragged-last-bottom = ##f
   ragged-bottom = ##f
   first-page-number = 37
@@ -40,7 +20,6 @@
     title = \markup {\fontsize #3 \cTitre}
     subsubtitle = \markup {\fontsize #3 "II"}
     composer =	\markup {\fontsize #2 \cCompositeur}
-    copyright = \cCopyright
   }	%%% fin header
 
   \score {

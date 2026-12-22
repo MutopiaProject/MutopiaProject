@@ -14,7 +14,6 @@
   style = "Romantic"
   date = "n.d."
   source = "Valencia: Antich y Tena, n.d. Plate A.y.T. 361"
-  mytagline = ##f
 
   %            o_
   %       (\___\/_____/)
@@ -26,9 +25,8 @@
   mutopiacomposer = "TarregaF"
   mutopiainstrument = "2 Guitars"
 
-  footer = "Mutopia-2016/01/24-2102"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
-  tagline = ##f
+  publishDate = "2016-01-24"
+  mutopiaId = "2102"
 }
 
 \paper{
@@ -41,13 +39,6 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
-      \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
-    }
-  }
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 

@@ -11,7 +11,6 @@
   source = "Unpublished manuscript dated 10/25/1990 with permission of Dennis Burns"
   moreInfo = "A recording of Dennis Burns playing this song is on track 11 of the album “A Rose on the Lake”, © 2005 Bolder Sounds."
   style = "Romantic"
-  mytagline = ##f
 
   %            o_
   %       (\___\/_____/)
@@ -23,9 +22,8 @@
   mutopiacomposer = "BurnsD"
   mutopiainstrument = "2 Guitars"
 
-  footer = "Mutopia-2017/11/05-2205"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " ©" 2017 ""by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License" " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
-  tagline = ##f
+  publishDate = "2017-11-05"
+  mutopiaId = "2205"
 }
 
 \paper{
@@ -38,13 +36,6 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
-      \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
-    }
-  }
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 

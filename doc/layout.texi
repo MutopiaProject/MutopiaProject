@@ -11,7 +11,8 @@ readme of their own.
 @item catalog/
 The composers, whose names the scores print and the website shows, the
 typesetters, instruments, and styles, under which the website lists
-their pieces, and the collections that the website lists.
+their pieces, the collections that the website lists, and the footer
+that every score prints.
 
 @item collections/
 A directory for each collection that has a book or files that its
@@ -20,11 +21,9 @@ files, and @file{collections/book.ily}, which the books include.
 
 @item contrib/templates/
 Templates for a new piece, for a keyboard solo and for an ensemble, from
-the time of the old publication scripts.  They declare LilyPond 2.18.2
-and set a @code{footer}, a @code{copyright}, and a @code{tagline}, so a
-piece made from one declares the release of LilyPond in the flake
-instead (@pxref{New pieces}) and leaves out these fields
-(@pxref{Header}).  The ensemble template has a readme,
+the time of the old publication scripts.  They declare LilyPond 2.18.2,
+so a piece made from one declares the release of LilyPond in the flake
+instead (@pxref{New pieces}).  The ensemble template has a readme,
 @uref{https://github.com/MutopiaProject/MutopiaProject/blob/master/contrib/templates/ensemble/readme.md,
 @file{contrib/templates/ensemble/readme.md}}.
 

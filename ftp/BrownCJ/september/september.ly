@@ -126,7 +126,7 @@ pianoC={
     subtitle="Vocalise for flute and piano"
     composer="Chris Brown"
     dedication="for Silas"
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 4.0." }
     mutopiacomposer="BrownCJ"
     mutopiainstrument="Flute and Piano"
     date="September 2011"
@@ -135,9 +135,9 @@ pianoC={
     maintainer="Silas Brown"
     maintainerWeb="http://ssb22.user.srcf.net/"
 
-    mutopiacopyright="Creative Commons Attribution 3.0"
-    footer = "Mutopia-2011/10/01-1792"
-    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2011. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by/3.0" http://creativecommons.org/licenses/by/3.0 } } } }
+    license="CC-BY-4.0"
+    publishDate = "2011-10-01"
+    mutopiaId = "1792"
   }
   \paper {
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t
@@ -176,7 +176,7 @@ pianoC={
     composer="Chris Brown"
     dedication="for Silas"
     tagline = ""
-    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 3.0." }
+    copyright = \markup { #(ly:export (ly:wide-char->utf-8 #xA9)) "Chris Brown, Sept 2011.  Licensed under Creative Commons Attribution 4.0." }
   }
   \paper{
     page-limit-inter-system-space=##t ragged-bottom=##t ragged-last-bottom=##t

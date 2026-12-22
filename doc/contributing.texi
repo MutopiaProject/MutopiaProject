@@ -159,8 +159,9 @@ which LilyPond prints on the score or the website shows.  Write them in
 English.  A field @code{mutopia@var{x}}, such as @code{mutopiatitle},
 takes the place of the field @var{x} on the website but is not printed,
 so that the score and the website can differ.  Every field of the table
-but @code{subtitle} has such a counterpart.  @code{mutopiacomposer} is
-the exception: it names the composer by the key of its entry.
+but @code{subtitle} has such a counterpart.  @code{mutopiacomposer} and
+@code{mutopiaId} are the exceptions: the first names the composer by the
+key of its entry, and the second holds the Mutopia ID of the piece.
 
 @table @code
 @item title
@@ -262,10 +263,14 @@ For example:
 @}
 @end example
 
-A new piece has no @code{footer}, @code{copyright}, or @code{tagline}.
-The @code{footer} of a published piece, as in
-@samp{Mutopia-2008/06/15-55}, gives its Mutopia ID and the date of its
-publication or of its last update, which the website shows.
+A new piece has no @code{publishDate}, @code{mutopiaId},
+@code{copyright}, or @code{tagline}.  A published piece has
+@code{publishDate}, the date of its publication or of its last update in
+ISO 8601, as in @samp{2008-06-15}, and @code{mutopiaId}, its Mutopia ID,
+as in @samp{55}, which the website shows.  The build prints the footer
+of the Mutopia Project on the last page from these fields,
+@code{maintainer}, and @code{license}, so a piece sets no footer of its
+own.
 
 @node Commit messages
 @section Commit messages

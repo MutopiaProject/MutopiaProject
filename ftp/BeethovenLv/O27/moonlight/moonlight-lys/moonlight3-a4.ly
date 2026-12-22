@@ -16,23 +16,13 @@
   license = "CC-BY-SA-4.0"
 
   filename = "moonlight3.ly"
-  maintainer = "Stewart Holmes"
+  maintainer = "Chris Sawer and Stewart Holmes"
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
   lastupdated = "2007-02-11"
+  publishDate = "2007-02-11"
+  mutopiaId = "276"
 
-  tagline = \markup 	{
-    \center-align
-    \fontsize #-3.5
-    {
-      \center-align
-      {
-        \fill-line {  "" "Creative Commons Attribution-ShareAlike 2.5 License" "" "Typeset by Chris Sawer and Stewart Holmes" "" }
-        \fill-line { "" "Music from The Mutopia Project (www.mutopiaproject.org)" "" "Engraving by GNU LilyPond (www.lilypond.org)" "" }
-
-      }
-    }
-  }
   copyright = ""
 }
 

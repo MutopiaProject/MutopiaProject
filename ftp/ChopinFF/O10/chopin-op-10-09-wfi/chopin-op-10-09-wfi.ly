@@ -1,6 +1,5 @@
 \version "2.16.1"
 %lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
-footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \header {
   filename      =       "chopin-10-09-wfi-a4.ly"
@@ -23,8 +22,8 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   maintainerWeb          =       "http://www.roland-goretzki.de/"
   moreInfo               =       "Proofread by Hildegard Böhme"
 
-  footer = "Mutopia-2013/03/23-484"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \concat { \teeny www. \normalsize MutopiaProject \teeny .org } \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \concat { \teeny www. \normalsize LilyPond \teeny .org }} by \concat { \maintainer . } \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details \concat { see: \hspace #0.3 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } } }
+  publishDate = "2013-03-23"
+  mutopiaId = "484"
 }
 
 \include "deutsch.ly"

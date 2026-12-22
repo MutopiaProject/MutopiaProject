@@ -14,7 +14,7 @@
   style = "Baroque"
   date = "1722"
   source = "D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)" % IMSLP #330042
-  moreInfo = "Three guitar duo transciptions, for Fidelity, Felicity and Facility, respectively.  The first is the most accurate, though more difficult.  The third has easy fingerings for beginners, while the second is the happy medium."
+  moreInfo = "Three guitar duo transciptions, for Fidelity, Felicity and Facility, respectively.  The first is the most accurate, though more difficult.  The third has easy fingerings for beginners, while the second is the happy medium.  Fingerings and mnemonics by Jeffrey Olson."
 
   %            o_
   %       (\___\/_____/)
@@ -27,10 +27,8 @@
   mutopiatitle = "Das Wohltemperierte Klavier I, Praeludium I"
   mutopiainstrument = "2 Guitars"
 
-  footer = "Mutopia-2017/11/06-2206"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
-  tagline = ##f
-  mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by " \maintainer ", " \footer } } } }
+  publishDate = "2017-11-06"
+  mutopiaId = "2206"
 }
 
 \paper{
@@ -43,13 +41,6 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line { \on-the-fly #first-page \column { \combine \null \vspace #1 \fromproperty #'header:copyright } }
-      \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
-    }
-  }
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 % guitar neck position indicators
@@ -605,15 +596,10 @@ lorVoice = {
 \bookpart {
   \header{
     subtitle = \markup { "Précis of Transcription No. 1 of 3 for Fidelity" }
-    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
     indent = 0.0
-    oddFooterMarkup = \markup {
-      \fill-line { \fromproperty #'header:mytagline }
-    }
-    evenFooterMarkup = \oddFooterMarkup
   }
   \score {
     \context StaffGroup <<
@@ -807,15 +793,10 @@ lorVoice = {
 \bookpart {
   \header{
     subtitle = \markup { "Précis of Transcription No. 2 of 3 for Felicity" }
-    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
     indent = 0.0
-    oddFooterMarkup = \markup {
-      \fill-line { \fromproperty #'header:mytagline }
-    }
-    evenFooterMarkup = \oddFooterMarkup
   }
   \score {
     \context StaffGroup <<
@@ -1007,15 +988,10 @@ loVoice = {
 \bookpart {
   \header{
     subtitle = \markup { "Précis of Transcription No. 3 of 3 for Facility" }
-    %mytagline = \markup{ \column { \vspace #1 \smaller \italic { \concat { "Fingerings and mnemonics by J. J. Olson, " Book.footer } } } }
   }
   \paper {
     page-count = 1
     indent = 0.0
-    oddFooterMarkup = \markup {
-      \fill-line { \fromproperty #'header:mytagline }
-    }
-    evenFooterMarkup = \oddFooterMarkup
   }
   \score {
     \context StaffGroup <<

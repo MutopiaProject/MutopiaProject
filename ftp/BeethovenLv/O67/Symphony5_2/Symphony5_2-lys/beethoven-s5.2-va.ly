@@ -11,13 +11,16 @@
 
 \header {
   instrument = "Viola"
+  license = "CC0-1.0"
+  maintainer = "Stelios Samelis (adapted to v2.16 by Johannes Heinecke)"
+  publishDate = "2017-12-08"
+  mutopiaId = "1437"
 }
 
 
 
 \paper {
   print-page-number = ##t
-  tagline = "" % \markup { \tiny "jhe 2017" }
 }
 
 

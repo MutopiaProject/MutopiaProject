@@ -3,7 +3,10 @@
   title = "Alles was ihr tut"
   subtitle = "BuxWV 4"
   composer = "D.Buxtehude"
-  tagline = ##f
+  license = "CC-BY-SA-4.0"
+  maintainer = "Martin Straeten"
+  publishDate = "2009-10-14"
+  mutopiaId = "1713"
 }
 mystaffsize = #20
 \include "style.ily"

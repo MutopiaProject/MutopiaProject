@@ -20,7 +20,6 @@
     \unless \on-first-page \fromproperty #'header:instrumentHeader
     " "
   }
-  oddFooterMarkup = \markup \fill-line \teeny { \fromproperty #'header:copyright }
   ragged-last-bottom = ##f
   %	first-page-number = 2
 }	%% fin paper
@@ -28,7 +27,6 @@
   \header {
     title = \cTitre
     composer =	\cCompositeur
-    copyright = \cCopyright
     poet = \markup \box { \pad-around #1 {"Alto"}}	%% placé en haut à gauche
     instrumentHeader = \markup {"Alto"}
   }	%% fin header

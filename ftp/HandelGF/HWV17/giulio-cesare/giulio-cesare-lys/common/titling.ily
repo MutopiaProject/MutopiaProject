@@ -88,38 +88,3 @@ operaEvenHeaderMarkup = \markup \fill-line {
   \fromproperty #'page:page-number-string
   " "
 }
-
-operaOddFooterMarkup = \markup {
-  \column {
-    \fill-line {
-
-      % put copyright only on pagenr. 1
-      \on-the-fly #(lambda (layout props arg)
-                     (if (= 1 (chain-assoc-get 'page:page-number props   -1))
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fromproperty #'header:longcopyright
-    }
-    \fill-line {
-      % put tagline only on last page
-      \on-the-fly #(lambda (layout props arg)
-                     (if (chain-assoc-get 'page:last?  props #f)
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fromproperty #'header:tagline
-    }
-  }
-}
-
-operaEvenFooterMarkup = \markup {
-  \column {
-    \fill-line {
-      % put tagline only on last page
-      \on-the-fly #(lambda (layout props arg)
-                     (if (chain-assoc-get 'page:last?  props #f)
-                         (interpret-markup layout props arg)
-                         empty-stencil))
-      \fromproperty #'header:tagline
-    }
-  }
-}

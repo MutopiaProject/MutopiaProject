@@ -12,11 +12,11 @@
 %% A book names score files, not pieces, so that it can take the score of
 %% a piece without its parts.  make compiles it with --include=build/ly,
 %% where build-aux/engrave-piece.sh keeps the copy of each piece that
-%% LilyPond compiled after convert-ly, and includes catalog/composers.ily,
-%% as for a piece whose files set no composer.  A book of pieces that need
-%% no conversion compiles with --include=ftp in place of
-%% --include=build/ly.  The book sets no paper size, which make gives with
-%% --define-default=paper-size.
+%% LilyPond compiled after convert-ly, and includes catalog/footer.ily, as
+%% for a piece, and catalog/composers.ily, as for a piece whose files set
+%% no composer.  A book of pieces that need no conversion compiles with
+%% --include=ftp in place of --include=build/ly.  The book sets no paper
+%% size, which make gives with --define-default=paper-size.
 %%
 %% Each score file gives a bookpart, or one for each of its own bookparts
 %% and \book blocks, which starts on a new page with the titles of its

@@ -148,6 +148,10 @@
           \referenceFooter  %--- defined earlier this file
         }
       }
+      %% Tagline, the footer of the Mutopia Project, on the last page
+      \fill-line {
+        \on-the-fly #last-page \fromproperty #'header:tagline
+      }
     }
   }
 
@@ -161,6 +165,10 @@
       %% Added footer for all pages except first
       \fill-line {
         \on-the-fly #not-part-first-page { \referenceFooter }
+      }
+      %% Tagline, the footer of the Mutopia Project, on the last page
+      \fill-line {
+        \on-the-fly #last-page \fromproperty #'header:tagline
       }
     }
   }

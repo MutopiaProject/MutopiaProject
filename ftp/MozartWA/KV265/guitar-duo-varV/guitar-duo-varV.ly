@@ -8,7 +8,6 @@
   date = "1785"
   source = "Paris: Porro, n.d. Plate 79." % see IMSLP104399
   style = "Romantic"
-  mytagline = ##f
 
   %            o_
   %       (\___\/_____/)
@@ -21,9 +20,8 @@
   mutopiainstrument = "2 Guitars"
   moreInfo = "This little piece is a delight to play as a duet, but it is only one variation among many.  The <a href='http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2236'>complete set of Mozart's 12 variations</a> on <i>Ah Vous Dirai-Je Maman</i> for guitar duo is also available on Mutopia and includes detailed annotations for the players on each variation, including this one."
 
-  footer = "Mutopia-2018/12/07-2238"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \footer}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
-  tagline = ##f
+  publishDate = "2018-12-07"
+  mutopiaId = "2238"
 }
 
 \paper{
@@ -36,13 +34,6 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##f
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #1 \fromproperty #'header:copyright } }
-      \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
-    }
-  }
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 

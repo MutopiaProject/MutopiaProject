@@ -7,9 +7,9 @@
 # the target: it depends only on the stamp that build-aux/list-pieces.sh
 # writes from the hashes of the files of the piece, so a piece is engraved
 # again exactly when its files, LilyPond, the engraving scripts,
-# catalog/composers.ily, catalog/schema.scm, or the names of its
-# composers in the catalog change.  A piece that LilyPond fails on is
-# recorded as failed in its metadata and the build goes on;
+# catalog/composers.ily, catalog/schema.scm, catalog/footer.ily, or the
+# names of its composers in the catalog change.  A piece that LilyPond
+# fails on is recorded as failed in its metadata and the build goes on;
 # "make check-pieces" lists the failures.
 
 # Only these pieces and the pieces under these directories, such as

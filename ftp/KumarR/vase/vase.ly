@@ -15,8 +15,8 @@
   maintainer = "Ramana Kumar"
   maintainerEmail = "ramana.kumar@gmail.com"
   lastupdated = "2008-01-13"
-  footer = "Mutopia-2008/01/13-1267"
-  tagline = ""
+  publishDate = "2008-01-13"
+  mutopiaId = "1267"
 }
 
 

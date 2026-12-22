@@ -1,5 +1,7 @@
 \version "2.16.0"
 
+\include "Header.ly"
+
 #(set-global-staff-size 14)
 
 \paper{
@@ -11,7 +13,7 @@
   head-separation = 5\mm
   obsolete-between-system-padding = 5\mm  system-system-spacing #'padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing #'padding = #(/ obsolete-between-system-padding staff-space)
   obsolete-between-system-space = 5\mm  system-system-spacing #'basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing #'basic-distance = #(/ obsolete-between-system-space staff-space)
-  oddFooterMarkup = \markup { \tiny {"Gossec: Symphonie n°1 en si bémol"}}
+  oddFooterMarkup = \markup \column { \tiny {"Gossec: Symphonie n°1 en si bémol"} \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline } }
 }
 \book{
   \header {

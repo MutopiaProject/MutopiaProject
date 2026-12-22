@@ -88,35 +88,4 @@
     \line { \copyright \hspace #-1 . }
     \line { Licensed under the Creative Commons Attribution 2.5 License }
   }
-
-
-  tagline = \markup {
-    \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \box \center-align {
-      \small \line {
-        \copyright
-        \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux.free.fr>"
-        \hspace #-1 .
-        Typeset using \with-url #"http://www.LilyPond.org"
-        \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1 .
-      }
-      \small \line {
-        Sheet music from \with-url #"http://www.MutopiaProject.org"
-        \line {
-          \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0
-          \teeny .org \hspace #0.5
-        }
-        • \hspace #0.5 \italic Free to download, with the \italic freedom
-        to distribute, modify and perform.
-      }
-
-      \teeny \line {
-        Licensed under the Creative Commons Attributio 2.5 License,
-        for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/2.5"
-        http://creativecommons.org/licenses/by/2.5
-      }
-    }
-  }
 }

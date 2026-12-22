@@ -35,9 +35,10 @@ the host, so a score engraves the same on every machine.
 The shell provides @command{piece}, which @samp{nix run .#piece --} also
 runs.  It writes PDF and MIDI files to @file{engraved/}, or to the
 directory that @option{--output} names, of the scores that the archive
-engraves (@pxref{Pieces}), with the composers of the catalog as the
-archive gives them.  A path names a piece, a LilyPond file of one, or a
-directory under @file{ftp/} such as a composer or an opus.
+engraves (@pxref{Pieces}), with the footer of the Mutopia Project and
+the composers of the catalog as the archive gives them.  A path names a
+piece, a LilyPond file of one, or a directory under @file{ftp/} such as
+a composer or an opus.
 
 @example
 piece engrave ftp/BachJS/BWV776/bach-invention-05
@@ -84,9 +85,8 @@ often have:
 @item
 @samp{piece upgrade} cannot convert a piece that has no @code{\version}
 statement.  Add one with a guess, such as the release of LilyPond that
-was current when the piece was published, by the date in its
-@code{footer}, and run @samp{piece upgrade} again.  If the conversion
-fails, try another release.
+was current at the date of its @code{publishDate}, and run @samp{piece
+upgrade} again.  If the conversion fails, try another release.
 
 @item
 A file in relative mode written for LilyPond 1.8 or earlier stops the
@@ -96,11 +96,6 @@ as it can, adds that line, and keeps the original as a backup whose name
 ends in @samp{~}.  Remove the line and the backup, run @samp{piece
 upgrade} again, and compare every octave with the source, as the old
 relative mode set some octaves differently.
-
-@item
-@command{convert-ly} warns @samp{Not smart enough to convert \footnote}
-about the TeX command @code{\footnotesize} in the tagline of some old
-pieces, and leaves the tagline as it is.
 
 @item
 @command{convert-ly} edits the text of a file without parsing it, so it

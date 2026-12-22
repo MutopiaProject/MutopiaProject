@@ -9,7 +9,10 @@ mystaffsize = #18
   subtitle = ##f
   composer = "D.Buxtehude"
   instrument = ##f
-  tagline = ##f
+  license = "CC-BY-SA-4.0"
+  maintainer = "Martin Straeten"
+  publishDate = "2010-01-08"
+  mutopiaId = "1729"
 }
 
 %additional paper settings

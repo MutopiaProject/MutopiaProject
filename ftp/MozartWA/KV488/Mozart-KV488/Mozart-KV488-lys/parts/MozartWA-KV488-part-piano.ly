@@ -28,10 +28,3 @@ thisIdentifier = \thisIdentifierMovI
 thisTempo = \thisTempoMovII
 thisIdentifier = \thisIdentifierMovII
 \bookpart { \include "../common/parts-staff-piano.ily" }
-
-% III. Presto
-\include "../03_presto/global.ily"
-\include "../03_presto/piano.ily"
-thisTempo = \thisTempoMovIII
-thisIdentifier = \thisIdentifierMovIII
-\bookpart { \include "../common/parts-staff-piano.ily" }

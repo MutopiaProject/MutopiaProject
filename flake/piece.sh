@@ -19,14 +19,14 @@ under ftp/ such as a composer or an opus, which stands for every piece
 under it.
 
 engrave  Engrave each piece with LilyPond into DIR, which defaults to
-         engraved/ at the root of the repository, with the composers of
-         the catalog as make gives them, but at the default paper size
-         and without converting the files.  With --changed, the pieces
-         are those whose LilyPond files, or the files that their
-         symbolic links lead to, differ from where the work tree
-         branched from BASE, counting uncommitted and untracked files,
-         and a piece that does not declare LilyPond $series is reported
-         and skipped.
+         engraved/ at the root of the repository, with the footer of the
+         Mutopia Project and the composers of the catalog as make gives
+         them, but at the default paper size and without converting the
+         files.  With --changed, the pieces are those whose LilyPond
+         files, or the files that their symbolic links lead to, differ
+         from where the work tree branched from BASE, counting
+         uncommitted and untracked files, and a piece that does not
+         declare LilyPond $series is reported and skipped.
 build    Engrave each piece as engrave does, but with nix build in the Nix
          sandbox, as GitHub Actions does.  Nix sees only files that Git
          tracks.
@@ -146,14 +146,19 @@ build_piece() {
 
 # Engraving of a piece into its directory under the output directory, at
 # the default paper size and without converting the files.  As make does,
-# LilyPond includes catalog/composers.ily before each score of a piece
-# whose files set no composer, so that a header that gives only the key
-# of its composer prints the name.
+# LilyPond includes catalog/footer.ily before each score, so that it prints
+# the footer of the Mutopia Project, and catalog/composers.ily before each
+# score of a piece whose files set no composer, so that a header that gives
+# only the key of its composer prints the name, each when the checkout has
+# it and by its full path.
 engrave_piece() {
   local piece=$1 out=$outdir/${1#ftp/} scores duplicates dir file output status=0
   local -a catalog=()
+  if [[ -f $root/catalog/footer.ily ]]; then
+    catalog+=(--define-default=include-settings="$root/catalog/footer.ily")
+  fi
   if [[ -f $root/catalog/composers.ily ]] && ! sets_composer "$piece"; then
-    catalog=(--include="$root/catalog" --define-default=include-settings=composers.ily)
+    catalog+=(--include="$root/catalog" --define-default=include-settings="$root/catalog/composers.ily")
   fi
   scores=$(scores_of "$piece")
   if [[ -z $scores ]]; then

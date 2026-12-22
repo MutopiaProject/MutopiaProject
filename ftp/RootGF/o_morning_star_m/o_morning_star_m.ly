@@ -197,21 +197,40 @@ lyrAmen = \lyricmode {
     }
   }
 
-  oddFooterMarkup = \markup
-  \fill-line {
-    \on-the-fly #not-first-page \fromproperty #'header:instrument
-    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+  oddFooterMarkup = \markup \column {
+    \fill-line {
+      \on-the-fly #not-first-page \fromproperty #'header:instrument
+      \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+    }
+    \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
   }
 
-  evenFooterMarkup = \markup
-  \fill-line {
-    \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
-    \on-the-fly #not-first-page \fromproperty #'header:instrument
-    ""
+  evenFooterMarkup = \markup \column {
+    \fill-line {
+      \on-the-fly #print-page-number-check-first \fromproperty #'page:page-number-string
+      \on-the-fly #not-first-page \fromproperty #'header:instrument
+      ""
+    }
+    \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
   }
 
 }
 
+
+\header {
+  mutopiacomposer = "RootGF"
+  date = "1881"
+  source = "Cincinatti: Church, John:1884"
+  style = "Hymn"
+  license = "CC-BY-SA-4.0"
+  maintainer = "Brian M. Ames"
+  maintainerEmail = "bmames@apk.net"
+  maintainerWeb = "http://junior.apk.net/~bmames"
+  moreInfo = "The source for this is available at the Library of Congress American Memories collection at the following URL:<br /><a href='http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0'>http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0</a>"
+
+  publishDate = "2007-09-07"
+  mutopiaId = "1031"
+}
 
 \score {
   \context ChoirStaff <<
@@ -253,17 +272,5 @@ lyrAmen = \lyricmode {
     composer = "Geo. F. Root (1820-1895)"
     instrument = "Quartet and Piano"
     lastupdated = "2006-06-17"
-    mutopiacomposer = "RootGF"
-    date = "1881"
-    source = "Cincinatti: Church, John:1884"
-    style = "Hymn"
-    license = "CC-BY-SA-4.0"
-    maintainer = "Brian M. Ames"
-    maintainerEmail = "bmames@apk.net"
-    maintainerWeb = "http://junior.apk.net/~bmames"
-    moreInfo = "The source for this is available at the Library of Congress American Memories collection at the following URL:<br /><a href='http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0'>http://memory.loc.gov/cgi-bin/ampage?collId=mussm&amp;fileName=sm/sm1884/15400/15435/mussm15435.db&amp;recNum=0&amp;itemLink=D?mussm:1:./temp/~ammem_CeV5::&amp;linkText=0</a>"
-
-    footer = "Mutopia-2007/09/07-1031"
-    tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
   }
 }

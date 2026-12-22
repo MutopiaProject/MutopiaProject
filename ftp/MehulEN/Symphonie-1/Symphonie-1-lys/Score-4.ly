@@ -10,19 +10,6 @@
   bottom-margin = 5\mm
   obsolete-before-title-space = 5\mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
   head-separation = 5\mm
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line {
-        %% Copyright header field only on first page.
-        %%  \if \on-first-page \fromproperty #'header:copyright
-        \fromproperty #'header:copyright
-      }
-      \fill-line {
-        %% Tagline header field only on last page.
-        \if \on-last-page \fromproperty #'header:tagline
-      }
-    }
-  }
   systemSeparatorMarkup = \slashSeparator
   ragged-last-bottom = ##f
   ragged-bottom = ##f
@@ -34,27 +21,6 @@
     title = \markup {\fontsize #3 \cTitre}
     subsubtitle = \markup {\fontsize #3 "IV"}
     composer =	\markup {\fontsize #2 \cCompositeur}
-    copyright = \cCopyright
-    tagline = \markup {
-      \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-      \box \center-align {
-        \column {
-          \center-align {
-            \small \line {
-              "Typeset using GNU-Lilypond " \with-url "http://www.LilyPond.org" \hspace #-1.0
-              $(string-append "version " (lilypond-version)) \hspace #-1 .
-            }
-            \small \line {
-              "Sheet music from http://www.MutopiaProject.org - Free to download, distribute, modify and perform."
-            }
-            \teeny \line {
-              "Licensed under the Creative Commons Attributio 3.0 License, 
-					for details see: http://creativecommons.org/licenses/by/3.0"
-            }
-          }
-        }
-      }
-    }
   }	%%% fin header
 
   \score {

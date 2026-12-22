@@ -8,15 +8,15 @@
       # configuration of the host and the user, so that a score engraves the
       # same in the shell, in the sandbox, and on any machine.  DejaVu draws
       # what TeX Gyre lacks, such as Cyrillic, music signs in text, and the
-      # bars of the Mutopia footer, and it is the font that many pieces
-      # name.  The IPA fonts draw the Japanese text that neither has, in
-      # Mincho for serif and Gothic for sans-serif.  The rules of Fontconfig
-      # give a font that a piece names but the configuration lacks, such as
-      # Georgia or Sazanami Mincho, a generic family, so that DejaVu or IPA
-      # draws what the replacement lacks.  50-user.conf and
-      # 51-local.conf, which read the configuration of the user and the
-      # host, are left out.  Fontconfig caches the fonts under
-      # XDG_CACHE_HOME or HOME.
+      # bars of the logo footer of the Mutopia Project that some pieces keep,
+      # and it is the font that many pieces name.  The IPA fonts draw the
+      # Japanese text that neither has, in Mincho for serif and Gothic for
+      # sans-serif.  The rules of Fontconfig give a font that a piece names
+      # but the configuration lacks, such as Georgia or Sazanami Mincho, a
+      # generic family, so that DejaVu or IPA draws what the replacement
+      # lacks.  50-user.conf and 51-local.conf, which read the configuration
+      # of the user and the host, are left out.  Fontconfig caches the fonts
+      # under XDG_CACHE_HOME or HOME.
       fontsConf = pkgs.runCommandLocal "lilypond-fonts.conf" { } ''
         {
           printf '%s\n' '<?xml version="1.0"?>' \
@@ -71,7 +71,7 @@
       # LilyPond of the shell runs on each system and finds its fonts
       # without help from the host: TeX Gyre for the title and the Latin
       # lyrics, DejaVu for the Cyrillic lyrics, the music sign, and the bar
-      # of the footer, and IPA for the Japanese lyrics
+      # of the tagline, and IPA for the Japanese lyrics
       checks.lilypond =
         pkgs.runCommandLocal "lilypond-engrave"
           {
