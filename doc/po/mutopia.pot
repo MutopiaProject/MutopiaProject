@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-22 04:13-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2639,7 +2639,7 @@ msgstr ""
 msgid ""
 "The @file{Makefile} at the root engraves every piece and builds the website "
 "into @file{dist/}, which is deployed as static files.  It needs LilyPond, "
-"zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext on the "
+"zip, Guile, Haunt, Emacs, Pagefind, makeinfo, and po4a with gettext on the "
 "@env{PATH}, and miniserve for @samp{make serve}, which the shell of the "
 "flake provides (@pxref{Shell}):"
 msgstr ""
@@ -2692,7 +2692,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:296 building.texi:297
+#: building.texi:24 building.texi:299 building.texi:300
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -2959,17 +2959,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:212
+#: building.texi:215
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
 "in @file{catalog/}, the files of the collections in @file{collections/}, and "
 "the books with @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and "
-"indexes it for search with @uref{https://pagefind.app/, Pagefind}."
+"indexes it for search with @uref{https://pagefind.app/, Pagefind}.  The "
+"colors of the website are those of the Modus themes of Emacs, modus-operandi "
+"in the light color scheme and modus-vivendi in the dark one, which "
+"@file{site/modus.el} writes as CSS."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:222
+#: building.texi:225
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -2983,7 +2986,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:240
+#: building.texi:243
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on "
 "@url{http://localhost:8000}, or on another port with @samp{make serve "
@@ -3004,7 +3007,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:254
+#: building.texi:257
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3021,7 +3024,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:260
+#: building.texi:263
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3031,7 +3034,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:273
+#: building.texi:276
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3046,7 +3049,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:287
+#: building.texi:290
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3063,7 +3066,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:295
+#: building.texi:298
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3074,7 +3077,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:310
+#: building.texi:313
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

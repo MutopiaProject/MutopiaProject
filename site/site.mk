@@ -4,13 +4,16 @@
 # site/catalog.scm, joins the metadata of the pieces with the composers,
 # the typesetters, the instruments, the styles, and the collections in
 # catalog/ and with the metadata of the books of the collections, and
-# gives each composer the name that the website shows.  Haunt reads the
-# catalog with site/haunt.scm and writes the pages into $(BUILD)/site,
-# which replaces everything in $(DIST) but ftp/.  The files under
-# collections/KEY but its book go beside the page of the collection, each
-# other LilyPond file as an SVG image that LilyPond engraves from it, with
-# the PDFs of its book.  Pagefind then indexes the pages of the pieces and
-# of the groups of pieces, such as each composer, for the search page.
+# gives each composer the name that the website shows.  Emacs writes the
+# colors of the Modus themes that the stylesheet uses into
+# $(BUILD)/modus.css with site/modus.el.  Haunt reads the catalog with
+# site/haunt.scm and writes the pages, with the stylesheets, into
+# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The
+# files under collections/KEY but its book go beside the page of the
+# collection, each other LilyPond file as an SVG image that LilyPond
+# engraves from it, with the PDFs of its book.  Pagefind then indexes the
+# pages of the pieces and of the groups of pieces, such as each
+# composer, for the search page.
 
 CATALOG := $(BUILD)/catalog.scm
 COMPOSERS := catalog/schema.scm catalog/composers.scm
@@ -44,21 +47,24 @@ PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
-# Values that the catalog, the pages, and the images depend on beside
-# their files: the pieces and the books of the build and the LilyPond
-# version, the addresses of the site, and the LilyPond version and
-# binary.  Each file is rewritten only when its value changes, so that
-# the catalog follows a piece or a book that leaves the build, the pages
-# follow the addresses, and the images follow LilyPond.  $(BUILD) is made
-# here, since list-pieces.sh writes no stamp in it for a shard without
-# pieces.
+# Values that the catalog, the pages, the images, and the colors depend
+# on beside their files: the pieces and the books of the build and the
+# LilyPond version, the addresses of the site, the LilyPond version and
+# binary, and the Emacs version.  Each file is rewritten only when its
+# value changes, so that the catalog follows a piece or a book that
+# leaves the build, the pages follow the addresses, the images follow
+# LilyPond, and the colors follow the Modus themes of Emacs.  $(BUILD)
+# is made here, since list-pieces.sh writes no stamp in it for a shard
+# without pieces.
 $(shell mkdir --parents -- $(BUILD))
 CATALOG_VARS := $(BUILD)/catalog.vars
 SITE_VARS := $(BUILD)/site.vars
 LILYPOND_VARS := $(BUILD)/lilypond.vars
+EMACS_VARS := $(BUILD)/emacs.vars
 catalog_vars := $(LILYPOND_VERSION) $(PIECES) $(BOOKS)
 site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL) $(SOURCE_URL)
 lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
+emacs_vars := $(shell emacs --version 2>/dev/null | sed --quiet 1p)
 ifneq ($(catalog_vars),$(file <$(CATALOG_VARS)))
 $(file >$(CATALOG_VARS),$(catalog_vars))
 endif
@@ -67,6 +73,9 @@ $(file >$(SITE_VARS),$(site_vars))
 endif
 ifneq ($(lilypond_vars),$(file <$(LILYPOND_VARS)))
 $(file >$(LILYPOND_VARS),$(lilypond_vars))
+endif
+ifneq ($(emacs_vars),$(file <$(EMACS_VARS)))
+$(file >$(EMACS_VARS),$(emacs_vars))
 endif
 
 $(CATALOG): site/catalog.scm $(PIECE_META) $(CATALOG_VARS) $(COMPOSERS) $(TYPESETTERS) \
@@ -135,6 +144,15 @@ $(BUILD)/collections/%.svg: collections/%.ly $(COLLECTION_INCLUDES) \
 	  { grep --invert-match --fixed-strings 'ignoring unsupported formats (png)' || true; }
 	mv -- $(basename $@).cropped.svg $@
 
+# Colors of the Modus themes that the stylesheet uses, as custom
+# properties, which Emacs writes with site/modus.el from the themes that
+# it bundles
+MODUS_CSS := $(BUILD)/modus.css
+
+$(MODUS_CSS): site/modus.el $(EMACS_VARS)
+	emacs --batch --quick --load=$< >$@.tmp
+	mv -- $@.tmp $@
+
 # HTML manual in English and in each translation in doc/po/, which
 # doc/Makefile builds, and which fails on a warning of makeinfo, with the
 # Info manual, since makeinfo checks the menus only for Info.
@@ -161,13 +179,14 @@ SEARCHED := piece,composer,instrument,style,collection,typesetter
 # from the page in every language, and the PDFs of its book, if it
 # engraved.  doc/po/ changes when a translation of the manual comes or
 # goes.
-$(DIST)/index.html: $(CATALOG) $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) \
-		    $(MANUAL_HTML) doc/po/. \
+$(DIST)/index.html: $(CATALOG) $(MODUS_CSS) $(SITE_VARS) $(SITE_SOURCES) \
+		    $(SITE_DIRS) $(MANUAL_HTML) doc/po/. \
 		    $(COLLECTION_FILES) $(COLLECTION_IMAGES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
-	CATALOG=$(CATALOG) OUT=$(BUILD)/site SITE_URL='$(SITE_URL)' \
-	  SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' SOURCE_URL='$(SOURCE_URL)' \
-	  PAGEFIND_VERSION='$(PAGEFIND_VERSION)' haunt build --config=site/haunt.scm
+	CATALOG=$(CATALOG) MODUS_CSS=$(MODUS_CSS) OUT=$(BUILD)/site \
+	  SITE_URL='$(SITE_URL)' SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
+	  SOURCE_URL='$(SOURCE_URL)' PAGEFIND_VERSION='$(PAGEFIND_VERSION)' \
+	  haunt build --config=site/haunt.scm
 	$(foreach f,$(COLLECTION_FILES) $(COLLECTION_IMAGES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	$(foreach k,$(BOOKS),[[ ! -d $(BOOKS_DIR)/$(k) ]] || \
 	  { mkdir --parents -- $(BUILD)/site/collection/$(k) && cp -- $(BOOKS_DIR)/$(k)/*.pdf $(BUILD)/site/collection/$(k)/; };)

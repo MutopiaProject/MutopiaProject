@@ -1,11 +1,15 @@
 /* Style of the Mutopia Project website.  The page follows the color scheme
    of the browser, light or dark, as its color-scheme meta element allows,
    unless the theme button sets the color-scheme of the root element.
-   Links have the blue of the Modus themes, and the gray of the rules
-   suits either scheme. */
+   The colors are those of the Modus themes, modus-operandi in the light
+   scheme and modus-vivendi in the dark one, which css/modus.css, from
+   site/modus.el, gives as custom properties named after them. */
 
-/* Text with no word alone on the last line of a paragraph */
+/* Page in the colors of the Modus themes, and text with no word alone
+   on the last line of a paragraph */
 :root {
+  color: var(--fg-main);
+  background: var(--bg-main);
   text-wrap: pretty;
 }
 
@@ -24,8 +28,15 @@ body {
   }
 }
 
+/* Visited links in a color of their own, which does not outweigh the
+   color of the text that the links of the header and the current
+   category of the search take */
 a {
-  color: light-dark(#3548cf, #79a8ff);
+  color: var(--fg-link);
+
+  &:where(:visited) {
+    color: var(--fg-link-visited);
+  }
 }
 
 /* Headings in the normal weight, as on an engraved title page, with the
@@ -41,13 +52,13 @@ h2 {
 }
 
 h2 {
-  border-bottom: 1px solid #8888;
+  border-bottom: 1px solid var(--border);
 }
 
 /* Footer centered, as the tagline of an engraved score, with the lines of
    a wrapped paragraph of even length */
 footer {
-  border-top: 1px solid #8888;
+  border-top: 1px solid var(--border);
   text-align: center;
   text-wrap: balance;
 }
@@ -55,7 +66,7 @@ footer {
 /* Header, which holds the floats at the right of its first line */
 body > header {
   display: flow-root;
-  border-bottom: 1px solid #8888;
+  border-bottom: 1px solid var(--border);
 
   /* Links in the color of the text, each on one line, since Chinese text
      can otherwise break between any two characters inside a link */
@@ -103,8 +114,8 @@ body > header {
     margin: 0;
     padding: 0.25em 1em;
     list-style: none;
-    border: 1px solid #8888;
-    background: Canvas;
+    border: 1px solid var(--border);
+    background: var(--bg-main);
   }
 
   /* Links of the list without the margin of the other links of the
