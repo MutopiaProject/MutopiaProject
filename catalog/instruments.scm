@@ -45,6 +45,7 @@
                           "Baritone Sax"))
 (instrument Horn "Horn" #:spellings '("French Horn" "Corno"))
 (instrument Trumpet "Trumpet")
+(instrument Bugle "Bugle")
 (instrument Trombone "Trombone"
             #:spellings '("Alto Trombone" "Tenor Trombone"))
 (instrument Tuba "Tuba")
