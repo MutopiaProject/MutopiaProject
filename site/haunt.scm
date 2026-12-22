@@ -36,6 +36,9 @@
 (define site-url (env "SITE_URL" "https://www.mutopiaproject.org"))
 (define site-path (env "SITE_PATH" "/"))
 (define ftp-url (env "FTP_URL" (string-append site-path "ftp")))
+;; Prefix of the links to the files of the repository on its forge, or
+;; empty for no such links
+(define source-url (env "SOURCE_URL" ""))
 
 ;; Catalog of the pieces, an association list
 (define catalog
@@ -449,15 +452,19 @@ their licenses."))
     (midi . "MIDI")
     (source . "LilyPond source")))
 
-;; Link to the copy of the source of PIECE, if a single LilyPond file, that
-;; site/site.mk writes with .txt appended for browsers to show as text, in
-;; parentheses after a space, which a translation may write otherwise
+;; Link to the source of PIECE, if a single LilyPond file, in the
+;; repository on its forge, which serves it as plain text, in parentheses
+;; after a space, which a translation may write otherwise.  The file there
+;; keeps the fields mutopiaX and mutopiacomposer that the published
+;; source leaves out.
 (define (raw-source piece)
   (let ((source (ref (ref piece 'files '()) 'source)))
-    (if (and source (string-suffix? ".ly" source))
+    (if (and source (string-suffix? ".ly" source)
+             (not (string-null? source-url)))
         (translate-nodes
          " (~a)"
-         `(a (@ (href ,(string-append (file-url piece 'source) ".txt")))
+         `(a (@ (href ,(string-append source-url "/ftp/" (ref piece 'path)
+                                      "/" source)))
              ,(translate "raw")))
         '())))
 

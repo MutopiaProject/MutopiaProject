@@ -3114,7 +3114,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:289 building.texi:290
+#: building.texi:24 building.texi:296 building.texi:297
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3502,7 +3502,7 @@ msgstr ""
 "乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
 
 #. type: Plain text
-#: building.texi:233
+#: building.texi:240
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3512,8 +3512,14 @@ msgid ""
 "translations give, and @code{SITE_PATH} the path of the site under its host, "
 "ending with a slash, such as @samp{/MutopiaProject/} for a project site on "
 "GitHub Pages.  The ids of the feed and its entries do not depend on them, so "
-"that they stay when the site moves.  @samp{make help} lists the targets and "
-"the variables."
+"that they stay when the site moves.  The page of a piece in one file also "
+"links ``raw'' to its source in the repository, at @code{SOURCE_URL} followed "
+"by the path of the file.  @code{SOURCE_URL} is the web address of the remote "
+"@samp{origin}, then @samp{/raw/} and the commit of the checkout, under which "
+"GitHub, GitLab, and Forgejo serve each file as plain text, so that the link "
+"follows the repository to another forge.  It is empty, and the pages have no "
+"raw link, outside a Git checkout, as in the sandbox of @samp{nix build}.  "
+"@samp{make help} lists the targets and the variables."
 msgstr ""
 "@samp{make serve} 用 miniserve 在 @url{http://localhost:8000} 上托管 "
 "@file{dist/}，也可以用 @samp{make serve SERVE_PORT=@var{port}} 换一个端口；"
@@ -3521,11 +3527,16 @@ msgstr ""
 "@code{SITE_URL} 是网站的协议和主机名，feed 中的链接和各页面 head 中指向其译文"
 "的链接都会用到它；@code{SITE_PATH} 是网站在主机下的路径，以斜杠结尾，例如 "
 "GitHub Pages 上的项目站点为 @samp{/MutopiaProject/}。feed 及其条目的 id 不依"
-"赖这两个变量，因此网站迁移后这些 id 保持不变。@samp{make help} 会列出所有目标"
-"和变量。"
+"赖这两个变量，因此网站迁移后这些 id 保持不变。只有一个文件的乐曲，其页面还有"
+"一个“纯文本”链接，指向仓库中的源文件，地址为 @code{SOURCE_URL} 加上该文件的路"
+"径。@code{SOURCE_URL} 由远程仓库 @samp{origin} 的网址、@samp{/raw/} 和当前检"
+"出的提交组成，GitHub、GitLab 和 Forgejo 都在这个地址下以纯文本提供各个文件，"
+"因此仓库迁移到其他代码托管平台后，链接也会随之指向新的地址。在 Git 检出之外，"
+"例如在 @samp{nix build} 的沙盒中，它为空，页面也就没有纯文本链接。@samp{make "
+"help} 会列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:247
+#: building.texi:254
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3549,7 +3560,7 @@ msgstr ""
 "语言的页面，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:253
+#: building.texi:260
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3562,7 +3573,7 @@ msgstr ""
 "匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
 
 #. type: Plain text
-#: building.texi:266
+#: building.texi:273
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3585,7 +3596,7 @@ msgstr ""
 "脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:280
+#: building.texi:287
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3610,7 +3621,7 @@ msgstr ""
 "曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:288
+#: building.texi:295
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3626,7 +3637,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:303
+#: building.texi:310
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
