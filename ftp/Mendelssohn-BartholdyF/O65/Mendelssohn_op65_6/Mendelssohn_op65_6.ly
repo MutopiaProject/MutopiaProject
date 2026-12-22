@@ -374,86 +374,83 @@ basse =    \relative do {
   fad2.-2 \fermata
 }
 
-a = \rtoe
-q = \lheel
-
 pieds =    \relative do {
   \global
   \clef "bass"
   \nu
-  re8^\a
+  re8\rtoe
   |%1
-  la4._\a si8^\a la_\a sol_\q
+  la4.\ltoe si8\rtoe la\ltoe sol\lheel
   |%2basse
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%3
-  la2._\q \b
+  la2.\lheel \b
   |%4
-  si8_\a  dod^\a re^\q  la4_\a \b la8 \b
+  si8\ltoe  dod\rtoe re\rheel  la4\ltoe \b la8 \b
   |%5
-  re^\q  dod^\a si_\a lad^\a fad_\a si^\a
+  re\rheel  dod\rtoe si\ltoe lad\rtoe fad\ltoe si\rtoe
   |%6
-  la!_\a sold^\a fad_\a  mid_\q dod'^\a fad,_\a
+  la!\ltoe sold\rtoe fad\ltoe  mid\lheel dod'\rtoe fad,\ltoe
   |%7
-  si4.^\a  ~ si4 \b \b la8_\a \b
+  si4.\rtoe  ~ si4 \b \b la8\ltoe \b
   |%8
-  dod4.^\a ( fad,8 ) r re' ~
+  dod4.\rtoe ( fad,8 ) r re' ~
   |%9
-  la4.  si8^\a la_\a sol-\q
+  la4.  si8\rtoe la\ltoe sol\lheel
   |%10
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%11
   la2. \b
   |%12
-  si8_\a dod^\a re^\q  la4_\a \b la8
+  si8\ltoe dod\rtoe re\rheel  la4\ltoe \b la8
   |%13
-  re^\q dod^\a si_\q   dod_\a mid^\q fad^\a
+  re\rheel dod\rtoe si\lheel   dod\ltoe mid\rheel fad\rtoe
   |%14
-  mi!_\a red^\a dod_\a  sid_\q sold'^\a dod,_\a
+  mi!\ltoe red\rtoe dod\ltoe  sid\lheel sold'\rtoe dod,\ltoe
   |%15
-  fad4.^\a ~ fad4 \b mi8_\a
+  fad4.\rtoe ~ fad4 \b mi8\ltoe
   |%16
-  sold4.^\a (dod,8_\a)  r dod
+  sold4.\rtoe (dod,8\ltoe)  r dod
   |%17
-  re4._\q mi^\a ~
+  re4.\lheel mi\rtoe ~
   |%18
-  mi  la,4_\a \b la8_\a
+  mi  la,4\ltoe \b la8\ltoe
   |%19
-  si4._\q ~ si8 dod^\a si_\q
+  si4.\lheel ~ si8 dod\rtoe si\lheel
   |%20
-  la_\a sold^\a fad_\a   dod'4^\a r8
+  la\ltoe sold\rtoe fad\ltoe   dod'4\rtoe r8
   |%21
-  la4._\a si8^\a la_\a sol_\q
+  la4.\ltoe si8\rtoe la\ltoe sol\lheel
   |%22
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%23
   la2. ~
   |%24
-  la4. ~ la4  \b la8_\a
+  la4. ~ la4  \b la8\ltoe
   |%25
-  re8^\a mi^\q fad^\a   sol4.^\q
+  re8\rtoe mi\rheel fad\rtoe   sol4.\rheel
   |%26
-  la^\a si^\q \b
+  la\rtoe si\rheel \b
   |%27
-  mi,8\rest mi\rest mi_\a   la4.^\a
+  mi,8\rest mi\rest mi\ltoe   la4.\rtoe
   |%28
-  mi8\rest mi8\rest fad_\a   si4^\a la8^\q
+  mi8\rest mi8\rest fad\ltoe   si4\rtoe la8\rheel
   |%29
-  sol4.^\a   fad8_\a si^\a sol_\a
+  sol4.\rtoe   fad8\ltoe si\rtoe sol\ltoe
   |%30
-  la4.^\a \b re,_\a ~
+  la4.\rtoe \b re,\ltoe ~
   |%31
   re2.~
   |%32
-  re4.~re8 re\rest fad^\a~
+  re4.~re8 re\rest fad\rtoe~
   |%33
-  fad sol^\q mi_\a    fad^\a re_\a si^\a
+  fad sol\rheel mi\ltoe    fad\rtoe re\ltoe si\rtoe
   |%34
-  la4._\a r
+  la4.\ltoe r
   |%35
-  r la^\a
+  r la\rtoe
   |%36
-  re,2._\a \fermata
+  re,2.\ltoe \fermata
   \bar "|."
 }
 
