@@ -16,7 +16,7 @@
   style = "Classical"
   date = "1802" % Beethoven d.1827, Tarrega d.1909, Alier d.1938
   source = "Madrid: Ildefonso Alier, n.d. Plate 5754" % via IMSLP293004
-  mytagline = \markup{ \column { \vspace #2 \smaller \italic { "Based on F. Tárrega's solo arrangement, \"Claro de Luna\", Mutopia-2015/12/03-2074" } } }
+  moreInfo = "Based on F. Tárrega's solo arrangement, \"Claro de Luna\", Mutopia-2015/12/03-2074."
 
   %            o_
   %       (\___\/_____/)
@@ -31,8 +31,6 @@
 
   publishDate = "2016-01-21"
   mutopiaId = "2101"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " " \char ##x2014 " " \concat { \publishDate "/" \mutopiaId }}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "public domain " "by the typesetter " \char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
-  tagline = ##f
 }
 
 \paper{
@@ -45,13 +43,6 @@
   ragged-last-bottom = ##f
   print-first-page-number = ##t
   evenHeaderMarkup = \oddHeaderMarkup % so all page numbers to right
-  oddFooterMarkup = \markup {
-    \column {
-      \fill-line { \on-the-fly #first-page \column { \vspace #2 \fromproperty #'header:copyright } }
-      \fill-line { \on-the-fly #last-page \fromproperty #'header:mytagline }
-    }
-  }
-  evenFooterMarkup = \oddFooterMarkup
 }
 
 

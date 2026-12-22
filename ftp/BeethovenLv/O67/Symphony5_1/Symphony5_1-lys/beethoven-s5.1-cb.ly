@@ -13,11 +13,14 @@
 
 \header {
   instrument = "Basso"
+  license = "CC0-1.0"
+  maintainer = "Stelios Samelis (adapted to 2.16.2 by Johannes Heinecke)"
+  publishDate = "2017-11-05"
+  mutopiaId = "941"
 }
 
 \paper {
   print-page-number = ##t
-  tagline = "" % \markup { \tiny "jhe 2017" }
 }
 
 

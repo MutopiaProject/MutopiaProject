@@ -31,6 +31,7 @@
   date = "1807/08"
   source = "Breitkopf and Härtel (1862-1865)"
   style = "Classical"
+  moreInfo = "Adapted by Johannes Heinecke, 2017."
   maintainer = "Stelios Samelis (adapted to 2.16.2 by Johannes Heinecke)"
   lastupdated = "2017-03-11"
   version = "2.16.2"
@@ -39,8 +40,6 @@
   license = "CC0-1.0"
   publishDate = "2017-11-05"
   mutopiaId = "941"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white "ǀ" \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {"ǀ" "ǀ"}}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " "by " \maintainer " — " \concat { \publishDate "/" \mutopiaId }}\concat {\concat {\abs-fontsize #8 { "Placed in the " \with-url #"http://creativecommons.org/licenses/publicdomain" "Public Domain" " by the typesetter " " — free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white "ǀ" }}}
-  tagline = ##f
 }
 
 

@@ -10,7 +10,6 @@
   %opus = "Op. 67"
   separator = "—"
   lifetime = "(1770-1827)"
-  tagline = "jhe:2017"
 }
 
 

@@ -2,20 +2,6 @@
 
 % JHE aus titling-init.ly erstellt
 
-tagline = \markup {
-  \with-url
-  %% todo: lilypond.org/music-engraving
-  #"http://lilypond.org/web/"
-  \line {
-    "2017" % Music engraving by LilyPond"
-    " "
-    %% #(ly:export (lilypond-version))
-
-    %% % 2014 = em dash.
-    %% #(ly:export (ly:wide-char->utf-8 #x2014))
-    %%"www.lilypond.org"
-  }
-}
 % im original titling-init.ly definiert
 %%#(define (print-all-headers layout props arg)
 %%   (if (eq? (ly:output-def-lookup layout 'printallheaders) #t)
@@ -131,10 +117,10 @@ tagline = \markup {
         %% Tagline header field only on last page.
         %%" "
         \on-the-fly #not-first-page \line { \smaller { \italic { \fromproperty #'header:title \fromproperty #'header:separator \fromproperty #'header:subtitle } } }
-        \on-the-fly #last-page \fromproperty #'header:tagline
         %%\on-the-fly #not-first-page \line { \smaller { \fromproperty #'header:composer "—" \italic { \fromproperty #'header:title } } }
         \on-the-fly #not-first-page \line { \smaller { \fromproperty #'header:composer  } }
       }
+      \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
     }
   }
 
@@ -149,9 +135,9 @@ tagline = \markup {
         %% Tagline header field only on last page.
         %%\on-the-fly #not-first-page \line { \smaller { \fromproperty #'header:composer "—" \italic{ \fromproperty #'header:title } } }
         \on-the-fly #not-first-page \line { \smaller { \fromproperty #'header:composer } }
-        \on-the-fly #last-page \fromproperty #'header:tagline
         \on-the-fly #not-first-page \line { \smaller { \italic {\fromproperty #'header:title \fromproperty #'header:separator \fromproperty #'header:subtitle } } }
       }
+      \fill-line { \on-the-fly #last-page \fromproperty #'header:tagline }
     }
   }
 
