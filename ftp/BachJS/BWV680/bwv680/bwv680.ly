@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-03-28"
 
   title = "Wir glauben all an einen Gott"
   subtitle = "In Organo pleno"

@@ -8,7 +8,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-02-23"
 
   title = "Komm, heiliger Geist, Herre Gott"
   subtitle = \markup { \center-align { \normalsize "(Alio modo)" \large "a 2 Clav. e Pedale" } }

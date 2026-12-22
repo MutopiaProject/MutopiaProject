@@ -15,7 +15,6 @@
   license = "CC0-1.0"
   maintainer = "Ludovic Sardain"
   maintainerEmail = "ludovicsardain@hotmail.com"
-  lastupdated = "2004-10-25"
 
   publishDate = "2015-01-17"
   mutopiaId = "487"

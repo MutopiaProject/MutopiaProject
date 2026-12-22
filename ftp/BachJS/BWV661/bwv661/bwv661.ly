@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-12-27"
 
   title = "Nun komm, der Heiden Heiland"
   subtitle = "In Organo pleno"

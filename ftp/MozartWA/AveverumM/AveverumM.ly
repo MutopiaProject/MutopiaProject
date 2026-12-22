@@ -230,7 +230,6 @@ LAveVerumDB = \lyricmode {
   style = "Classical"
   license = "CC-BY-4.0"
   maintainer = "Klaus Rettinghaus"
-  lastupdated = "2014-03-01"
 
   publishDate = "2014-03-23"
   mutopiaId = "1708"

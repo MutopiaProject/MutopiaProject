@@ -1,5 +1,4 @@
 \version "2.16.1"
-%lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 
 \header {
   filename      =       "op-10-12-wfi.ly"

@@ -10,7 +10,6 @@
   maintainer="Peter Chubb"
   maintainerEmail="mutopia@chubb.wattle.id.au"
   style="Renaissance"
-  lastupdated="2009-08-05"
   license = "CC0-1.0"
   source = "Unknown"
 

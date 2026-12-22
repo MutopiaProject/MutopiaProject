@@ -28,7 +28,6 @@
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   maintainerEmail = ""
-  lastupdated = "2005-11-29"
 
   mutopiacomposer = "AdamA"
   mutopiainstrument = "Voice and Piano"

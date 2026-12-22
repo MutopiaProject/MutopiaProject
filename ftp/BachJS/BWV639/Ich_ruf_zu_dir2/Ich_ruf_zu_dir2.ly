@@ -148,7 +148,6 @@ titre = "Ich ruf zu Dir, Herr Jesus Christ "
   title = \markup {\center-column { """""""""""""" \small "Petit livre d'orgue" \medium "Ich ruf ' zu dir, Herr Jesu Christ." \small\medium "Je crie vers Toi, Seigneur Jésus." \medium\small "Unto Thee I cry, Lord Jesus." " "} }
   subtitle = "à deux claviers et pédale"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
-  lastupdated = "2006-05-02"
   enteredby = "Gérard Gréco,revu Pierre Pouillon"
   maintainer = "Pierre Pouillon"
   mutopiatitle = "Ich ruf' zu dir, Herr Jesu Christ"

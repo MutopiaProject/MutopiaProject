@@ -1,5 +1,4 @@
 \version "2.10.14"
-%lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 
 \header {
   filename      =       "chp-28-04-a4.ly"
@@ -21,7 +20,6 @@
   maintainer             =       "Roland Goretzki"
   maintainerEmail        =       "roland@roland-goretzki.de"
   maintainerWeb          =       "http://www.roland-goretzki.de/"
-  lastupdated            =       "2007-01-31"
 
   publishDate = "2007-02-01"
   mutopiaId = "921"

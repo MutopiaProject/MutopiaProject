@@ -14,7 +14,6 @@
   maintainer = "John Mamoun"
   maintainerEmail = ""
   maintainerWeb = ""
-  lastupdated = "2017-01-13"
 
   publishDate = "2017-01-22"
   mutopiaId = "2164"

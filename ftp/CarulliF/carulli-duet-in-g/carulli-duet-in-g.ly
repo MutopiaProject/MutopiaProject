@@ -12,7 +12,6 @@
   license           = "CC-BY-SA-4.0"
   source            = "Manuscript"
   maintainer        = "jeff covey <jeff.covey@pobox.com>"
-  lastupdated       = "2006-09-14"
   publishDate = "2018-12-04"
   mutopiaId = "17"
 }

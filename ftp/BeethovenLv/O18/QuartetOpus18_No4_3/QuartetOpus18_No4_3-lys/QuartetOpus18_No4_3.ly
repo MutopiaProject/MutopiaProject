@@ -18,7 +18,6 @@
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Stelios Samelis"
-  lastupdated = "2006-07-30"
   publishDate = "2006-07-30"
   mutopiaId = "792"
 }

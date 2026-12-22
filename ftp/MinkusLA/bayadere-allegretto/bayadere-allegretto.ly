@@ -10,7 +10,6 @@
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Laurence Sardain"
-  lastupdated = "2006-12-21"
   title = "La Bayadère"
   subtitle = "Acte II - Allegretto delicato"
   composer = "Ludwig Aloisius Minkus"

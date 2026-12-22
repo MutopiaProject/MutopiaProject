@@ -12,7 +12,6 @@
   style = "Baroque"
   license = "CC0-1.0"
   maintainerEmail = "foreclosers (at) gmail.com"
-  lastupdated = "2006-02"
 
   publishDate = "2006-02-24"
   mutopiaId = "668"

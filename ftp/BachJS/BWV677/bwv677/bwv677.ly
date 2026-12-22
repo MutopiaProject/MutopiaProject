@@ -10,7 +10,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-03-18"
 
   title = "Fughetta super: Allein Gott in der Höh' sei Ehr'"
   subtitle = "Manualiter"

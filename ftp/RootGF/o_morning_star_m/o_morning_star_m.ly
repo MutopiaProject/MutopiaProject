@@ -271,6 +271,5 @@ lyrAmen = \lyricmode {
     poet = "Rev. 22:16, 17, 20; Mal 4:2"
     composer = "Geo. F. Root (1820-1895)"
     instrument = "Quartet and Piano"
-    lastupdated = "2006-06-17"
   }
 }

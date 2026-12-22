@@ -17,7 +17,6 @@
   style = "Classical"
   maintainer = "Steve Taylor"
   maintainerEmail = "steve.taylor.nz@gmail.com"
-  lastupdated = "2011-06-26"
 
   publishDate = "2011-09-17"
   mutopiaId = "1782"

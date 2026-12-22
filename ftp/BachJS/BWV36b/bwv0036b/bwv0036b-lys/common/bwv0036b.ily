@@ -4,7 +4,6 @@
 
 \header {
   date = "1735"
-  lastupdated = "2016-11-03"
   style = "Baroque"
   source = "Breitkopf & Härtel, Leipzig, 1887; Tanubach"
 

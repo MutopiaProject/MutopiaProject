@@ -24,7 +24,6 @@
   license = "CC0-1.0"
   maintainer = "Daniel Johnson"
   maintainerEmail = "il.basso.buffo at gmail dot com"
-  lastupdated = "2007-01-01"
   publishDate = "2007-01-02"
   mutopiaId = "903"
 }

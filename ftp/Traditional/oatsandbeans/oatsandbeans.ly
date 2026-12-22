@@ -13,7 +13,6 @@
   license = "CC0-1.0"
   maintainer = "Nigel Holmes"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
-  lastupdated = "2006-12-17"
 
 
   publishDate = "2006-12-21"

@@ -22,7 +22,6 @@
   maintainer = "Mike Blackstock"
   maintainerEmail = "mike@blackstock.ca"
   maintainerWeb = "http://www.blackstock.ca"
-  lastupdated = "2008-06-25"
   publishDate = "2008-09-01"
   mutopiaId = "1536"
 } %end header

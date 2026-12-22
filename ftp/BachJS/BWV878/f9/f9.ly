@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   source = "Le clavecin bien tempéré, volume 2, Révision et annotations par Vincent d'Indy, Édition nationale de musique classique, Éditions Salabert, Paris, 1920."
   opus = ""
-  lastupdated = "2007-04-24"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Das Wohltemperierte Clavier II, Fuga IX"

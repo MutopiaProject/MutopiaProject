@@ -21,7 +21,6 @@ mbreak = { \break }
   license = "CC0-1.0"
   maintainer = "David Whipple"
   maintainerEmail = "cubbieco@gmail.com"
-  lastupdated = "2006-06-18"
 
   publishDate = "2006-06-17"
   mutopiaId = "781"

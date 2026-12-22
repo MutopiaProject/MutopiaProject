@@ -17,7 +17,6 @@
   style = "Renaissance"
   maintainer = "Tim Knigge"
   maintainerEmail = "tim@asset-control.com"
-  lastupdated = "2005-01-02"
 
   publishDate = "2005-01-02"
   mutopiaId = "112"

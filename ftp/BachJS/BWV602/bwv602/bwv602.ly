@@ -8,7 +8,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006-05-23"
 
   title = "Lob sey dem allmächtigen Gott"
   composer = "Johann Sebastian Bach"

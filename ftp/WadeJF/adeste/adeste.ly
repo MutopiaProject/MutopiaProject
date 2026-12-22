@@ -14,7 +14,6 @@
   license = "CC0-1.0"
   maintainer = "Matt Corks"
   maintainerEmail = "mvcorks@alumni.uwaterloo.ca"
-  lastupdated = "2014-08-03"
   title = "Adeste Fidelis"
   poet = \markup { \concat { "Latin 18" \tiny \italic \raise #0.6 "th" } "Century" }
   composer = "John F. Wade (c.1711-1786)"

@@ -11,7 +11,6 @@
   style = "Baroque"
   license = "CC0-1.0"
   maintainer = "Kilian A. Foth"
-  lastupdated = "2005-05-10"
   moreInfo = "Falsely ascribed to J. S. Bach"
 
   publishDate = "2005-08-07"

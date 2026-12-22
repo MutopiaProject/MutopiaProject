@@ -18,7 +18,6 @@
   style = "Romantic"
   maintainer = "Daniel Johnson"
   maintainerEmail = "il.basso.buffo at gmail dot com"
-  lastupdated = "2006-12-06"
   license = "CC0-1.0"
   publishDate = "2018-01-17"
   mutopiaId = "588"

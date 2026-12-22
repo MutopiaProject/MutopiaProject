@@ -11,7 +11,6 @@
   style = "Renaissance"
   license = "CC0-1.0"
   maintainer = "Till Rettig"
-  lastupdated = "2006-11-15"
   publishDate = "2006-12-01"
   mutopiaId = "856"
 }

@@ -20,7 +20,6 @@
   license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre@ssji.net"
-  lastupdated = "2007-03-08"
   publishDate = "2008-02-19"
   mutopiaId = "936"
 }

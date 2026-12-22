@@ -15,7 +15,6 @@
   license = "CC0-1.0"
   maintainer = "Peter Chubb"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
-  lastupdated =	 "2016-10-19"  %-- Javier Ruiz-Alma
 
   publishDate = "2016-11-01"
   mutopiaId = "525"

@@ -32,7 +32,6 @@
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
   maintainerWeb = ""
-  lastupdated = "2005-02-25"
 
   publishDate = "2005-10-09"
   mutopiaId = "606"

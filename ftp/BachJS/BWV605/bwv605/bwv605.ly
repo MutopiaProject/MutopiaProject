@@ -9,7 +9,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006-05-26"
 
   title = \markup {
     \center-align {

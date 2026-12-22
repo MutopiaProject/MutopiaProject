@@ -20,7 +20,6 @@
   style = "Romantic"
   maintainer = "Philippe Hézaine"
   maintainerEmail = "philippe.hezaine@free.fr"
-  lastupdated = "2006-02-07"
 
   publishDate = "2006-02-10"
   mutopiaId = "665"

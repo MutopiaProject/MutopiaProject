@@ -12,7 +12,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2005-12-24"
 
   publishDate = "2005-12-28"
   mutopiaId = "645"

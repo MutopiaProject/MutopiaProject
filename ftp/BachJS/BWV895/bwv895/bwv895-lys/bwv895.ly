@@ -14,7 +14,6 @@
   license = "CC0-1.0"
   maintainer = "Andreas Scherer"
   maintainerEmail = "andreas_mutopia@freenet.de"
-  lastupdated = "2016-10-22"    % - Javier Ruiz-Alma
 
   publishDate = "2016-11-01"
   mutopiaId = "492"

@@ -12,7 +12,6 @@
   mutopiainstrument = "Piano"
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "kris.vanbruwaene@gmail.com"
-  lastupdated = "2008-12-27"
   publishDate = "2009-01-05"
   mutopiaId = "1608"
 }

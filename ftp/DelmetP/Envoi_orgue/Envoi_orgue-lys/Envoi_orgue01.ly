@@ -14,7 +14,6 @@
   license = "CC0-1.0"
   maintainer = "Benjamin Intartaglia"
   maintainerEmail = "benjamin.intartaglia@wanadoo.fr"
-  lastupdated = "2007-03-26"
   version = "2.10.19"
 
   publishDate = "2007-03-29"

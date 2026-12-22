@@ -17,7 +17,6 @@
   license = "CC0-1.0"
   maintainer = "Ross Keenum"
   maintainerEmail = "rosskeenum@gmail.com"
-  lastupdated = "2008-10-20"
 
   publishDate = "2008-10-28"
   mutopiaId = "461"

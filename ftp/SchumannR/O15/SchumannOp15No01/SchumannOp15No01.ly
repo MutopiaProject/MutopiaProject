@@ -16,7 +16,6 @@
   maintainer = "Ying-Chun Liu"
   maintainerEmail = "grandpaul@gmail.com"
   maintainerWeb = "http://www.cis.nctu.edu.tw/~is86007/"
-  lastupdated = "2006-01-01"
 
   publishDate = "2006-01-01"
   mutopiaId = "354"

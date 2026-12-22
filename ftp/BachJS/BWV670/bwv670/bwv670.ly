@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-02-01"
 
   title = "Christe, aller Welt Trost"
   subtitle = "a 2 Clav. e Pedale"

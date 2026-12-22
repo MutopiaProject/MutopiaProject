@@ -287,7 +287,6 @@
                                           typesetters)))
        (maintainer-web . ,(text 'maintainerWeb))
        (more-info . ,(text 'moreInfo))
-       (last-updated . ,(text 'lastupdated))
        (id . ,(mutopia-id (text 'mutopiaId)))
        (footer-date . ,(publication-date (text 'publishDate)))
        (lilypond . ,(ref meta 'lilypond))

@@ -17,7 +17,6 @@
   maintainer = "Laurent Claessens"
   maintainerEmail = "moky.math@gmail.com"
   maintainerWeb = "student.ulb.ac.be/~lclaesse/"
-  lastupdated = "2007-04-26"
   publishDate = "2007-04-29"
   mutopiaId = "966"
 }

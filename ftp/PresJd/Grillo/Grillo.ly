@@ -16,7 +16,6 @@
   license = "CC0-1.0"
   maintainer = "Peter Chubb"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
-  lastupdated = "2009-09-07"
 
   publishDate = "2009-09-07"
   mutopiaId = "339"

@@ -15,7 +15,6 @@
   maintainer = "Ramana Kumar"
   maintainerEmail = "ramana.kumar@gmail.com"
   maintainerWeb = "http://webbed.org"
-  lastupdated = "2006-01-28"
 
   publishDate = "2006-01-28"
   mutopiaId = "658"

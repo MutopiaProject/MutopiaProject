@@ -14,7 +14,6 @@
   style = "Romantic"
   maintainer = "Sébastien Manen"
   maintainerEmail = "sebastien dot bugzilla at gmail dot com"
-  lastupdated = "2017-11-15"
   license = "CC0-1.0"
   publishDate = "2018-01-18"
   mutopiaId = "2211"

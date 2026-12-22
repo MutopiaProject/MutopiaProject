@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Bart Golsteijn"
   maintainerEmail = "bartgolsteijn@hotmail.com"
-  lastupdated = "2006-10-13"
   publishDate = "2008-09-08"
   mutopiaId = "1201"
 }

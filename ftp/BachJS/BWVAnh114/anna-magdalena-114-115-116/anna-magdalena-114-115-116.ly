@@ -316,7 +316,6 @@ CentSeizeB = \relative c' {
     maintainer = "Moulun Stephane"
     maintainerEmail = ""
     maintainerWeb = ""
-    lastupdated = "2009-01-01"
 
     publishDate = "2009-01-07"
     mutopiaId = "1619"
@@ -421,7 +420,6 @@ CentSeizeB = \relative c' {
     maintainer = "Moulun Stephane"
     maintainerEmail = ""
     maintainerWeb = ""
-    lastupdated = "2009-01-01"
 
     publishDate = "2009-01-07"
     mutopiaId = "1619"

@@ -86,7 +86,6 @@
     mutopiastyle = "Classical"
     maintainerEmail = "horndude77@gmail.com"
     maintainerWeb = "http://open-scores.sourceforge.net/"
-    lastupdated = "2007-12-04"
     source = "B&H c 5407, d 5407. 1832/1833"
     publishDate = "2007-12-08"
     mutopiaId = "1186"

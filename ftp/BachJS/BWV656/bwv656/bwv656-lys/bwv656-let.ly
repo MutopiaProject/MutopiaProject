@@ -10,7 +10,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2007-12-23"
 
   title = "O Lamm Gottes unschuldig"
   subtitle = "3 Versus"

@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-01-30"
 
   title = "Kyrie, Gott Vater in Ewigkeit"
   subtitle = "a 2 Clav. e Pedale"

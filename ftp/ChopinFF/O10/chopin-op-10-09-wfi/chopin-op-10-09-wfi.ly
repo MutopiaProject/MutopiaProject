@@ -1,10 +1,8 @@
 \version "2.16.1"
-%lastupdated = #(strftime "Fassung vom %d. %B %Y, %H:%M Uhr" (localtime (current-time)))
 
 \header {
   filename      =       "chopin-10-09-wfi-a4.ly"
   title         =       \markup \fontsize #1 { "Etüde f-moll" }
-  %subsubtitle   =       \lastupdated
   composer      =       \markup \large { "Frédéric Chopin (1810 - 1849)" }
   opus          =       "Opus 10 Nr. 9"
   enteredby     =       "Roland Goretzki"

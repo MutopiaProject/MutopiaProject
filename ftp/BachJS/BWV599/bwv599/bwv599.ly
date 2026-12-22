@@ -16,7 +16,6 @@
   license = "CC0-1.0"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
-  lastupdated = "2007-07"
 
   title = "Nun komm' der Heiden Heiland"
   composer = "Johann Sebastian Bach"

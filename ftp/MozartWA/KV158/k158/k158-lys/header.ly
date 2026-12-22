@@ -17,7 +17,6 @@
   maintainer = "Geoffrey Lehr"
   maintainerEmail = "jademystery@hotmail.com"
   maintainerWeb = "http://www.emeraldimp.com/home/"
-  lastupdated = "2007-03-15"
 
 
   publishDate = "2007-03-26"

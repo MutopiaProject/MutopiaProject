@@ -11,7 +11,6 @@
   editor = "L. Broadwood & J. Maitland"
   maintainer="Nigel Holmes"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
-  lastupdated = "2006-12-16"
   style = "Folk"
   license = "CC0-1.0"
 

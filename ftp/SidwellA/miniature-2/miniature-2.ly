@@ -21,7 +21,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Andrew Sidwell"
   maintainerWeb = "http://entai.co.uk/"
-  lastupdated = "2007-01-18"
   publishDate = "2007-01-21"
   mutopiaId = "910"
 }

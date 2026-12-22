@@ -12,7 +12,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Alex Schreiber"
   maintainerEmail = "alexschreiber AT gmx DOT de"
-  lastupdated = "2016-10-05"
   moreInfo = "Nocturne No.5 in B-flat major"
 
   publishDate = "2016-10-06"

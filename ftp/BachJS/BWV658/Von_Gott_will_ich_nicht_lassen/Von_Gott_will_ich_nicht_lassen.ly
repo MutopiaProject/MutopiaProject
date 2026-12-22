@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   opus = "BWV 658"
-  lastupdated = "2006-04-09"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Von Gott will ich nicht lassen"

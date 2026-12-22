@@ -5,7 +5,6 @@
 %\header {
 % maintainer = "Jean-Marc Legrand"
 % maintainerEmail = "cjmlegrand@libertysurf.fr"
-% lastupdated = "02/12/2004"
 %}
 
 

@@ -8,7 +8,6 @@
   license = "CC0-1.0"
   source = "University of Rochester - Fauré 1917"
   opus = "BWV 622"
-  lastupdated = "2007-07-01"
   enteredby = "Pierre Pouillon"
   maintainer = "Pierre Pouillon"
   maintainerEmail = "pierre@ssji.net"

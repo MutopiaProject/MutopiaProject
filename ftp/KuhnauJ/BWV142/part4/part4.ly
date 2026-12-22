@@ -9,7 +9,6 @@
   license = "CC-BY-4.0"
   maintainer = "Robert de Vries"
   maintainerEmail = "rhdv@xs4all.nl"
-  lastupdated = "2002-10-10"
 
   title = "Uns ist ein Kind geboren"
   composer = "attr. J. Kuhnau"

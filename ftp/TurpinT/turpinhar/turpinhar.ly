@@ -18,7 +18,6 @@
   license = "CC0-1.0"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
-  lastupdated = "2015-01-11"  %update to v2.18.2 (Javier Ruiz-Alma)
 
   publishDate = "2015-01-17"
   mutopiaId = "443"

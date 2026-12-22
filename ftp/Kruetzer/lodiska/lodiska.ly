@@ -14,7 +14,6 @@
   style = "Popular / Dance"
   maintainer = "Martin Usher"
   maintainerEmail = "martinusher@earthlink.net"
-  lastupdated = "2006-02-18"
 
   texidoc = "This is the second of a set of six dances publised in the mid 1800s.
 

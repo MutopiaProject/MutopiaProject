@@ -29,7 +29,6 @@
   style = "Romantic"
   maintainer = "Daniel Johnson"
   maintainerEmail = "il.basso.buffo at gmail dot com"
-  lastupdated = "2006-12-06"
   publishDate = "2006-12-18"
   mutopiaId = "587"
 }

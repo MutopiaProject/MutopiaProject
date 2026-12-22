@@ -9,7 +9,6 @@
   maintainer = "Allen Garvin"
   maintainerEmail = "agarvin@tribalddb.com"
   maintainerWeb = "http://agarvin.nitfol.com/music"
-  lastupdated = "2008-07-20"
   filename = "division-violin-05.ly"
   publishDate = "2009-02-22"
   mutopiaId = "1633"

@@ -7,7 +7,6 @@
   license = "CC0-1.0"
   maintainer = "Dieter Leber"
   maintainerEmail = "dieter.leber@gmx.de"
-  lastupdated = "2009-06-16"
   source = "http://www.free-scores.com/download-sheet-music.php?pdf=1659"
   title = "Nun bitten wir den heiligen Geist"
   subtitle = "BuxWV 209"

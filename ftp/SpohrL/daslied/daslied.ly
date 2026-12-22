@@ -299,7 +299,6 @@ bass = \relative c
   style               = "Romantic"
   license             = "CC-BY-4.0"
   maintainer          = "Peter Salewsky"
-  lastupdated         = "2012-01-14"
 
   publishDate = "2012-02-05"
   mutopiaId = "1828"

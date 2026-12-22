@@ -133,7 +133,6 @@ LWaisenklageC = \lyricmode {
   style = "Romantic"
   license = "CC-BY-4.0"
   maintainer = "Klaus Rettinghaus"
-  lastupdated = "2017-07-07"
 
   publishDate = "2014-03-21"
   mutopiaId = "985"

@@ -21,7 +21,6 @@
   maintainer = "Benjamin Bloomfield"
   maintainerEmail = "bhb123@gmail.com"
   license = "CC0-1.0"
-  lastupdated = "2008-09-12"
 
   publishDate = "2008-09-19"
   mutopiaId = "1543"

@@ -20,7 +20,6 @@
   maintainer = "Arnaud Gossart"
   maintainerEmail = "arnaud.gossart@tiscali.fr"
   maintainerWeb = "http://arnaud.gossart.chez-alice.fr/"
-  lastupdated = "2006-04-13"
 
   publishDate = "2006-04-13"
   mutopiaId = "736"

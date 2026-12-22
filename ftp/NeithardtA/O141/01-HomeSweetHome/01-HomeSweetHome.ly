@@ -109,7 +109,6 @@ LHome = \lyricmode {
   style = "Romantic"
   license = "CC0-1.0"
   maintainer = "Klaus Rettinghaus"
-  lastupdated = "2005-08-03"
 
   publishDate = "2005-08-06"
   mutopiaId = "577"

@@ -14,7 +14,6 @@
   enteredby = "David Chan"
   maintainer = "David Chan"
   maintainerEmail = "david@MutopiaProject.org"
-  lastupdated = "2007-08-28"
 
   mutopiacomposer = "JamesJ"
   mutopiainstrument = "Voice"

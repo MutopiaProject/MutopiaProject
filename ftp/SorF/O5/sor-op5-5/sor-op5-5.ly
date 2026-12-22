@@ -12,7 +12,6 @@
   maintainer =        "Jeff Covey"
   maintainerEmail =   "jeff.covey@pobox.com"
   maintainerWeb =     "http://pobox.com/~jeff.covey/"
-  lastupdated =       "2005-12-30"
 
   publishDate = "2006-01-01"
   mutopiaId = "646"

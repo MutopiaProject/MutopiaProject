@@ -20,7 +20,6 @@
   filename = "gymnopedie_2.ly"
   maintainer = "Evin Robertson"
   maintainerEmail = "nitfol@my-deja.com"
-  lastupdated = "2000-11-01"
 
   publishDate = "2012-12-23"
   mutopiaId = "38"

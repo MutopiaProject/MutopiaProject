@@ -12,7 +12,6 @@
   maintainer = "Alberto Simões"
   maintainerEmail = "ambs@cpan.org"
   maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"
-  lastupdated = "2008-05-18"
 
   publishDate = "2008-10-09"
   mutopiaId = "1570"

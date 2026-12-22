@@ -35,7 +35,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "krvbr@yahoo.co.uk"
-  lastupdated = "2009-10-14"
   title =   "6 Oude Nederlandsche Liederen"
   subtitle = "I. Here Halewijn sanc een liedekijn"
   poet = "14de eeuw"

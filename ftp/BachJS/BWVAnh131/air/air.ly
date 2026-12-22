@@ -36,7 +36,6 @@ lower = \relative c' {
   license = "CC-BY-SA-4.0"
   maintainer = "Anonymous"
   maintainerWeb = "http://www.geocities.com/webhost49"
-  lastupdated = "2006-05-16"
   publishDate = "2006-05-17"
   mutopiaId = "767"
 }

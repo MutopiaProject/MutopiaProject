@@ -11,7 +11,6 @@
   maintainer = "Mark Van den Borre"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
-  lastupdated = "2002-07-31"
 
   filename	= "giuliani_op127_1_flute.ly"
   title 	= "Serenade"

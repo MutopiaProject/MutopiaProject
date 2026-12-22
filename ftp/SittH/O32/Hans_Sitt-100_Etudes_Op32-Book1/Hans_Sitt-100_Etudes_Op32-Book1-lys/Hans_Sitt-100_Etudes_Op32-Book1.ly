@@ -45,7 +45,6 @@ FIXME: Since version 2.24 lilypond prints the following programming error:
   maintainer = "Erasmo Fernandes"
   maintainerEmail = "erasmo@violinista.org"
   maintainerWeb = "http://erasmo.info"
-  lastupdated = "2007-02-13"
   % -*- -*- -*- -*- -*- -*- -*- -*- -*- -*- -*- -*-
 
   title = "Hans Sitt"

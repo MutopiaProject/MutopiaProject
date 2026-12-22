@@ -25,7 +25,6 @@
   maintainer = "Ralf Axel Gehlert"
 
   maintainerEmail = "raggraebe-mutopia@Yahoo.Com"
-  lastupdated = "2008-01-12"
 
   moreInfo="This piece is a simple version of the well known song for the standard bass accordion. It is an adaption of mutopias piano version."
   publishDate = "2008-01-20"

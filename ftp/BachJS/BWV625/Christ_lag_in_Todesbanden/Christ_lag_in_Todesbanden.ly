@@ -19,7 +19,6 @@
   mutopiainstrument = "Organ"
   style="Baroque"
   maintainerEmail = ""
-  lastupdated = "2006-04-01"
   opus="BWV 625"
   publishDate = "2006-04-03"
   mutopiaId = "718"

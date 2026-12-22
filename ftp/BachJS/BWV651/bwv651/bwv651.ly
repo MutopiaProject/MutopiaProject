@@ -10,7 +10,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2005-11-20"
 
   title = "Fantasia super: Komm Heiliger Geist, Herre Gott"
   subtitle = "\"Fantasia sup Kom Heiliger Geist. canto fermo in Pedal. Di J S Bach\""

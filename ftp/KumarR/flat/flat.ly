@@ -12,7 +12,6 @@
   maintainer        = "Ramana Kumar"
   maintainerEmail   = "ramana.kumar@gmail.com"
   maintainerWeb     = "http://xrchz.net"
-  lastupdated       = "2008-01-13"
   publishDate = "2008-01-13"
   mutopiaId = "1004"
 }

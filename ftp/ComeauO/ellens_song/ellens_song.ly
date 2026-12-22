@@ -13,7 +13,6 @@
   maintainer = "John Comeau"
   maintainerEmail = "jcomeau@unternet.net"
   maintainerWeb = "http://www.jcomeau.com/"
-  lastupdated = "2006-12-03"
   publishDate = "2006-12-04"
   mutopiaId = "853"
 }

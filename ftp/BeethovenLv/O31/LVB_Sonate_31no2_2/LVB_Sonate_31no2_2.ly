@@ -12,7 +12,6 @@
   style = "Classical"
   license = "CC0-1.0"
   maintainer = "Stelios Samelis"
-  lastupdated = "2016-11-05"   % - Alex Schreiber
 
   publishDate = "2016-11-08"
   mutopiaId = "1510"

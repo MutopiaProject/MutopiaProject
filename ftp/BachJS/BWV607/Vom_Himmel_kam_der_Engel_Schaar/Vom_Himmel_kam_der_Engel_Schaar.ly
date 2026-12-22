@@ -22,7 +22,6 @@
   mutopiainstrument = "Organ"
   style="Baroque"
   maintainerEmail = ""
-  lastupdated = "2006-10-13"
   opus="BWV 607"
   publishDate = "2006-10-16"
   mutopiaId = "850"

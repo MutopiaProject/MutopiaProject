@@ -31,7 +31,6 @@ tsDown = { \once\override TextScript #'extra-offset = #'(2 . -2) }
   license = "CC0-1.0"
   maintainer = "Daniel Johnson"
   maintainerEmail = "il.basso.buffo at gmail dot com"
-  lastupdated = "2008-02-20"
   publishDate = "2008-02-21"
   mutopiaId = "1324"
 }

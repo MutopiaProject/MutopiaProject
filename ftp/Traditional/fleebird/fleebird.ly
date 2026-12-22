@@ -16,7 +16,6 @@
   license = "CC0-1.0"
   maintainer = "Stan Sanderson"
   maintainerEmail = "physinfoman@ameritech.net"
-  lastupdated = "2003-12-07"
   title = "Flee As A Bird"
   poet = "Mrs. Mary S. B. Dana"
   composer = \markup {

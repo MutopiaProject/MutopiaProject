@@ -15,7 +15,6 @@
   style = "Hymn"
   maintainer = "Ian Matthews"
   maintainerEmail = "ilmatthe(at)telstra.com"
-  lastupdated = "2008-01"
   publishDate = "2008-01-04"
   mutopiaId = "1203"
 }

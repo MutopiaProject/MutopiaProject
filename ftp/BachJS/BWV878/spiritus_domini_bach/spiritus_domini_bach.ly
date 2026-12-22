@@ -12,7 +12,6 @@
   style = "Baroque"
   source = "J.S. Bach Le Clavecin Bien Tempéré, par Adolphe F. Wouters, Schott Frères Bruxelles SF 5862"
   %   (Adolphe F. Wouters 1849-05-28 - 1924-04-16)
-  lastupdated = "2013-08-27"
   moreInfo = "Arrangement for choir SATB of Bach's fugue nr. 9 in E from WTC II"
 
   publishDate = "2013-09-01"

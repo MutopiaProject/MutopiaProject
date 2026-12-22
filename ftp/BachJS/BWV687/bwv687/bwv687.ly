@@ -9,7 +9,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = ""
 
   title = "Aus tiefer Noth schrei' ich zu dir."
   composer = "Johann Sebastian Bach"

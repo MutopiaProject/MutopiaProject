@@ -12,7 +12,6 @@
   license = "CC-BY-SA-4.0"
   source = "Archives des maîtres de l'orgue, vol.1, 1897, Alexandre Guilmant"
   opus = ""
-  lastupdated = "2008-03-05"
   enteredby = "Gérard Gréco"
   maintainer = "Gérard Gréco"
   mutopiatitle = "Annue Christe (2e verset)"

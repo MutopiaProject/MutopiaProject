@@ -22,7 +22,6 @@
   maintainerEmail = "origamist@gmail.com"
   %maintainerWeb = ""
   moreInfo = "Edited by J. Frederick Bridge"
-  lastupdated = "2017-03-19"
 
   publishDate = "2017-04-30"
   mutopiaId = "2179"

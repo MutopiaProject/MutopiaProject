@@ -18,7 +18,6 @@
   mutopiainstrument = "Choir (SATB)"
   license = "CC-BY-SA-4.0"
   date = "unknown"
-  lastupdated = "2015-02-23"
 
   publishDate = "2017-11-24"
   mutopiaId = "2006"

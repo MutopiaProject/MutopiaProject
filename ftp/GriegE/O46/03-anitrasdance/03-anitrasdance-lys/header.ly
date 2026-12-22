@@ -20,7 +20,6 @@
   maintainer = "Deborah Lowrey"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
-  lastupdated = "2014-01-15" %By Francisco Vila, paconet.org@gmail.com
 
   publishDate = "2014-02-25"
   mutopiaId = "281"

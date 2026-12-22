@@ -11,7 +11,6 @@
   title = "Première Arabesque"
   subtitle = "des Deux Arabesques"
   composer = "Claude Debussy"
-  lastupdated = "2011-10-19"
   publishDate = "2011-10-25"
   mutopiaId = "1777"
 }

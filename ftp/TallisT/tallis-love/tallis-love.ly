@@ -17,7 +17,6 @@
   maintainerEmail = "physinfoman@ameritech.net"
   mutopiacomposer = "TallisT"
   mutopiainstrument = "Voice (SATB) and Piano"
-  lastupdated = "2014-08-03"
 
   publishDate = "2014-08-05"
   mutopiaId = "412"

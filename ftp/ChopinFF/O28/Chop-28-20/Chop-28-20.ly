@@ -12,7 +12,6 @@
   composer =	"Frederic Chopin (1810-1849)"
   style =	"Classical"
   source =	"Edition Peters"
-  lastupdated =	"2004-09-20"
 
   mutopiainstrument = "Piano"
   mutopiatitle =      "Prelude: Op. 28, No. 20"

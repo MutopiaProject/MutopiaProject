@@ -39,7 +39,6 @@
   %              \roman "Creative Commons Attribution-ShareAlike 4.0"}
   maintainer = "Kris Van Bruwaene"
   maintainerEmail = "krvbr@yahoo.co.uk"
-  lastupdated = "2009-10-29"
   title =   "6 Oude Nederlandsche Liederen"
   subtitle = "VI. Willen wy 't haesken jagen door de hei?"
   poet = "18de eeuw"

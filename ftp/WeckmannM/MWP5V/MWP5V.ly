@@ -13,7 +13,6 @@
   license = "CC0-1.0"
   maintainer = "Tim Knigge"
   maintainerEmail = "tim@asset-control.com"
-  lastupdated = "2003-03-14"
 
   publishDate = "2014-02-24"
   mutopiaId = "304"

@@ -21,7 +21,6 @@
   maintainer = "Stewart Holmes"
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
-  lastupdated = "2007-02-11"
 
   copyright = \markup { \teeny \center-align { "Copyright © 2007" "Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License" "http://creativecommons.org/licenses/by-sa/4.0." } }
   publishDate = "2007-02-11"

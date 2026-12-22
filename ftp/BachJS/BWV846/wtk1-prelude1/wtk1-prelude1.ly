@@ -24,7 +24,6 @@
 
   maintainer = "Tobias Erbsland"
   maintainerEmail = "te@profzone.ch"
-  lastupdated = "2005-11-16"
   license = "CC0-1.0"
 
   publishDate = "2011-09-12"

@@ -11,7 +11,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Ramana Kumar"
   maintainerEmail = "ramana.kumar@gmail.com"
-  lastupdated = "2007-04-05"
   publishDate = "2007-04-08"
   mutopiaId = "952"
 }

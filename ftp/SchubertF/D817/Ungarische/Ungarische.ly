@@ -15,7 +15,6 @@
   license = "CC0-1.0"
   maintainer = "Felix Braun"
   maintainerEmail = "Felix.Braun@mail.McGill.ca"
-  lastupdated = "2006-05-02"
   publishDate = "2006-05-08"
   mutopiaId = "758"
 }

@@ -9,7 +9,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2008-02-17"
 
   title = "Kyrie, Gott heiliger Geist"
   subtitle = "Manualiter"

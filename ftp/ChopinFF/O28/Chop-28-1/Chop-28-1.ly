@@ -22,7 +22,6 @@
 
   maintainer = "Donald Axel"
   maintainerEmail = "dax2@tele2adsl.dk"
-  lastupdated =  "2014-02-22"
 
   publishDate = "2014-02-24"
   mutopiaId = "411"

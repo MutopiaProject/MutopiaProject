@@ -9,7 +9,6 @@
   license = "CC0-1.0"
   maintainer = "Urs Metzger"
   maintainerEmail = "urs@ursmetzger.de"
-  lastupdated = "2006-03-31"
 
   title = "Ein' feste Burg ist unser Gott"
   subtitle = "a 2 Clav. e Pedale"

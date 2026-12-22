@@ -13,7 +13,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Alex O'S"
   maintainerEmail = "erichstroheim@gmail.com"
-  lastupdated = "2006-01-05"
 
   publishDate = "2006-01-05"
   mutopiaId = "649"

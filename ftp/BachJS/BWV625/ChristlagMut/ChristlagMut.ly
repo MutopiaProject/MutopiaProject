@@ -48,7 +48,6 @@
   license = "CC-BY-SA-4.0"
   maintainer = "Gérard Gréco and Pierre Pouillon"
   maintainerEmail = "pierre(at)ssji.net"
-  lastupdated = "2007-07"
 
   title =  \markup\center-align{" " " " " " " " " " " " " " " " "Christ lag in Todesbanden" " " "Christ gisait dans les liens de la mort" }
   composer = \markup\center-align{  " " " " " "  " " " "" " "Jean-Sebastien Bach" "BWV 625"}

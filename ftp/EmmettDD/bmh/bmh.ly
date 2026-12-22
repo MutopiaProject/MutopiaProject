@@ -12,7 +12,6 @@
   license = "CC0-1.0"
   maintainer = "Rob J Platt"
   maintainerEmail = "rob.j.platt@gmail.com"
-  lastupdated = "2005-01-07"
 
   title = "Oh! Boatman, Haste!"
   subtitle = "A Popular Western Refrain"

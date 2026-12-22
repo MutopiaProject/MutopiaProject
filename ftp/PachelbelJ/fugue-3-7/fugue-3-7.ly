@@ -15,7 +15,6 @@
   % updated by Francisco Vila <paconet.org@gmail.com>, 2014
   % Music: public domain; Fingering copyright 2004 Steven J. Dunlop and licensed via GFDL and CC-ASAL
   maintainerWeb = "http://www.nerstrand.net/"
-  lastupdated = "2014-02-19"
 
   publishDate = "2014-02-25"
   mutopiaId = "420"

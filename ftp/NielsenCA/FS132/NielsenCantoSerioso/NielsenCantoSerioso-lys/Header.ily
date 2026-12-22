@@ -17,7 +17,6 @@
   maintainer = "Jay Anderson"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"
-  lastupdated = "2007-10-13"
   publishDate = "2007-10-13"
   mutopiaId = "1056"
 }
