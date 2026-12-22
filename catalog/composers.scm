@@ -282,6 +282,7 @@
 (composer SchreckG "G. Schreck" #:born 1849 #:died 1918)
 (composer SchubertF "F. Schubert" #:born 1797 #:died 1828)
 (composer SchulzJAP "J. A. P. Schulz" #:born 1747 #:died 1800)
+(composer SchumannC "Clara Schumann" #:born 1819 #:died 1896)
 (composer SchumannR "R. Schumann" #:born 1810 #:died 1856)
 (composer ScottCHF "C. H. F. Scott" #:born 1841 #:died 1897)
 (composer ScriabinA "A. Scriabin" #:born 1872 #:died 1915)
