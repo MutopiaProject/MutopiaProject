@@ -360,7 +360,10 @@ updates it to a new release of LilyPond has a commit for each change.
 Such a pull request is merged by rebasing instead of squashing.
 
 Pull request titles use the same format as commit subjects, because a
-squash merge uses the title as the subject of its commit.
+squash merge uses the title as the subject of its commit.  The title of
+a pull request that adds several pieces lists their areas in braces,
+separated by commas, as in
+@samp{@{WilbyeJ/draw-on-sweet-night,BurleighHT/balm-in-gilead@}: init}.
 
 @node Large language models
 @section Large language models

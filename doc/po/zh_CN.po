@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 02:56-0800\n"
+"POT-Creation-Date: 2026-12-22 02:58-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -278,7 +278,7 @@ msgid "The format of commit messages."
 msgstr "commit message 的格式。"
 
 #. type: section
-#: contributing.texi:30 contributing.texi:365 contributing.texi:366
+#: contributing.texi:30 contributing.texi:368 contributing.texi:369
 #, no-wrap
 msgid "Large language models"
 msgstr "大语言模型"
@@ -1051,16 +1051,20 @@ msgstr ""
 "commit。这样的 PR 用 rebase 方式 merge，而不是 squash。"
 
 #. type: Plain text
-#: contributing.texi:364
+#: contributing.texi:367
 msgid ""
 "Pull request titles use the same format as commit subjects, because a squash "
-"merge uses the title as the subject of its commit."
+"merge uses the title as the subject of its commit.  The title of a pull "
+"request that adds several pieces lists their areas in braces, separated by "
+"commas, as in @samp{@{WilbyeJ/draw-on-sweet-night,BurleighHT/balm-in-"
+"gilead@}: init}."
 msgstr ""
 "PR 标题与 commit 标题格式相同，因为 squash merge 会把 PR 标题用作 commit 标"
-"题。"
+"题。新增多首乐曲的 PR，标题把各乐曲的范围用逗号隔开，放在花括号里，例如 "
+"@samp{@{WilbyeJ/draw-on-sweet-night,BurleighHT/balm-in-gilead@}: init}。"
 
 #. type: Plain text
-#: contributing.texi:372
+#: contributing.texi:375
 msgid ""
 "Contributions made with the assistance of a large language model (LLM)  are "
 "accepted, and disclosure is not required.  A contributor who chooses to "
@@ -1070,13 +1074,13 @@ msgstr ""
 "助的贡献者，在 commit message 中加上以下 trailer："
 
 #. type: example
-#: contributing.texi:375
+#: contributing.texi:378
 #, no-wrap
 msgid "Assisted-by: LLM\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:377
+#: contributing.texi:380
 msgid "The trailer does not name a specific model or tool."
 msgstr "trailer 中不写具体的模型或工具。"
 

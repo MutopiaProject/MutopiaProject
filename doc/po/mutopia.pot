@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 02:56-0800\n"
+"POT-Creation-Date: 2026-12-22 02:58-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -269,7 +269,7 @@ msgid "The format of commit messages."
 msgstr ""
 
 #. type: section
-#: contributing.texi:30 contributing.texi:365 contributing.texi:366
+#: contributing.texi:30 contributing.texi:368 contributing.texi:369
 #, no-wrap
 msgid "Large language models"
 msgstr ""
@@ -925,14 +925,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:364
+#: contributing.texi:367
 msgid ""
 "Pull request titles use the same format as commit subjects, because a squash "
-"merge uses the title as the subject of its commit."
+"merge uses the title as the subject of its commit.  The title of a pull "
+"request that adds several pieces lists their areas in braces, separated by "
+"commas, as in "
+"@samp{@{WilbyeJ/draw-on-sweet-night,BurleighHT/balm-in-gilead@}: init}."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:372
+#: contributing.texi:375
 msgid ""
 "Contributions made with the assistance of a large language model (LLM)  are "
 "accepted, and disclosure is not required.  A contributor who chooses to "
@@ -940,13 +943,13 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: contributing.texi:375
+#: contributing.texi:378
 #, no-wrap
 msgid "Assisted-by: LLM\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:377
+#: contributing.texi:380
 msgid "The trailer does not name a specific model or tool."
 msgstr ""
 
