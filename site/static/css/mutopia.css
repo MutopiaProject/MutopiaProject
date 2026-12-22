@@ -91,33 +91,26 @@ body > header {
 }
 
 /* Menu of the languages of a page beside the theme button, whose list
-   opens below it in the header, which grows to hold it, rather than over
-   the menu of the site */
+   opens below it, over the page */
 .languages {
   float: right;
   margin-right: 1em;
-
-  /* List kept in the layout while the menu is closed, so that the menu
-     has the same width open and closed and stays in place when it opens */
-  &:not([open])::details-content {
-    content-visibility: visible;
-    display: block;
-    height: 0;
-    overflow: hidden;
-    visibility: hidden;
-  }
+  position: relative;
 
   & ul {
-    margin: 0;
-    padding: 0.25em 0;
-    list-style: none;
-    border: 1px solid #8888;
-  }
-
-  & a {
-    display: block;
+    position: absolute;
+    inset-inline-end: 0;
     margin: 0;
     padding: 0.25em 1em;
+    list-style: none;
+    border: 1px solid #8888;
+    background: Canvas;
+  }
+
+  /* Links of the list without the margin of the other links of the
+     header */
+  & a {
+    margin: 0;
   }
 }
 
