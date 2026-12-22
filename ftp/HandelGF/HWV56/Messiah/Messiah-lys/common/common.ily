@@ -62,23 +62,19 @@
 
 \paper {
   bookTitleMarkup = \markup \when-property #'header:title \abs-fontsize #12 \column {
-  \null \null \null \null \null \null
   \fill-line { \fontsize #6 \italic \fromproperty #'header:composer
 }
 \when-property #'header:poet \column { \null \null \null }
 \fill-line { \fontsize #6 \italic \fromproperty #'header:poet }
-\null \null \null \null \null \null
 \fill-line {
   \fontsize #12
   \apply-fromproperty #make-smallCaps-markup #'header:title
 }
-\null \null \null \null \null \null
 \fill-line {
   \postscript #(format #f "~a 0 moveto ~a 0 rlineto stroke"
                        (/ -400 (*staff-size*))
                        (/ 800 (*staff-size*)))
 }
-\null \null \null \null \null \null
 \fill-line { \fontsize #4 \fromproperty #'header:date }
 \null
 \on-the-fly #(lambda (layout props arg)
@@ -87,7 +83,7 @@
                                      (markup #:column (#:null #:null #:null
                                                               #:fill-line (#:fontsize 4 (*part-name*)))))
                    empty-stencil))
-\null \null \null \null \null \null
+\null
 \fill-line { \fontsize #2 \fromproperty #'header:editions }
 \fill-line { \fontsize #2 \fromproperty #'header:arrangement }
 }
