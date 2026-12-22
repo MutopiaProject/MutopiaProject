@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 05:38-0800\n"
+"POT-Creation-Date: 2026-12-22 10:40-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2665,7 +2665,7 @@ msgid "Engraving the pieces."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:159 building.texi:160
+#: building.texi:24 building.texi:164 building.texi:165
 #, no-wrap
 msgid "Books"
 msgstr ""
@@ -2676,7 +2676,7 @@ msgid "Engraving the books of the collections."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:237 building.texi:238
+#: building.texi:24 building.texi:242 building.texi:243
 #, no-wrap
 msgid "Website"
 msgstr ""
@@ -2687,7 +2687,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:330 building.texi:331
+#: building.texi:24 building.texi:335 building.texi:336
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -2797,7 +2797,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:127
+#: building.texi:132
 msgid ""
 "The fields whose names begin with @code{mutopia} serve the archive and the "
 "website, which reads them from the sources in the repository.  The published "
@@ -2813,20 +2813,24 @@ msgid ""
 "@code{<<} comes before it, written as LilyPond markup, so that the source "
 "prints the same footer.  At the top, the block follows the line comments "
 "that start the file, with any blank lines among them, such as one that sets "
-"the mode of Emacs.  A piece fails when a score file prints different "
-"footers, as books with different fields would, and bookparts with different "
-"fields under a page footer that prints the tagline of each, since its "
-"published source can keep only one, when a book prints another footer or "
-"none after LilyPond read another score file that printed one, since the "
-"block of that file can take the place of that of the book in the published "
-"source, and when the published source has no LilyPond file at the path of a "
-"score file that printed a footer.  LilyPond does not list the files that a "
-"cloned parser reads, as the include functions of some pieces do, so the "
-"check of what a book read misses a score file read that way."
+"the mode of Emacs.  When the bookparts of a book print footers that differ "
+"only in the typesetter, the date, and the Mutopia ID, as under a page footer "
+"that prints the tagline of each bookpart, the block holds a form of the "
+"footer that reads these fields of each bookpart with @code{\\fromproperty}, "
+"which prints the same footers, and the published source keeps the lines that "
+"set @code{mutopiaId}.  A piece fails when a score file prints different "
+"footers otherwise, as books with different fields would, since its published "
+"source can keep only one, when a book prints another footer or none after "
+"LilyPond read another score file that printed one, since the block of that "
+"file can take the place of that of the book in the published source, and "
+"when the published source has no LilyPond file at the path of a score file "
+"that printed a footer.  LilyPond does not list the files that a cloned "
+"parser reads, as the include functions of some pieces do, so the check of "
+"what a book read misses a score file read that way."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:134
+#: building.texi:139
 msgid ""
 "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
 "name that the website shows and their website, in the form that "
@@ -2836,7 +2840,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:144
+#: building.texi:149
 msgid ""
 "The website files each piece under its instruments and styles, which "
 "@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
@@ -2849,7 +2853,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:149
+#: building.texi:154
 msgid ""
 "Each collection has an entry in @file{catalog/collections.scm}, with the "
 "title that the website shows, the Mutopia IDs of its pieces, and its "
@@ -2858,7 +2862,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:158
+#: building.texi:163
 msgid ""
 "@samp{make check} lists the pieces that did not engrave, with their logs in "
 "@file{build/logs/}, the pieces whose scores lack characters, the composers "
@@ -2871,7 +2875,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:170
+#: building.texi:175
 msgid ""
 "A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
 "LilyPond book of score files of its pieces, which the page of the collection "
@@ -2884,7 +2888,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:174
+#: building.texi:179
 #, no-wrap
 msgid ""
 "\\version \"2.26.0\"\n"
@@ -2893,7 +2897,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:178
+#: building.texi:183
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -2903,7 +2907,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:188
+#: building.texi:193
 #, no-wrap
 msgid ""
 "\\bookpart @{\n"
@@ -2919,7 +2923,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:192
+#: building.texi:197
 #, no-wrap
 msgid ""
 "\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
@@ -2928,7 +2932,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:201
+#: building.texi:206
 msgid ""
 "A book names score files rather than pieces, so that it can take the score "
 "of a piece without its parts.  Each score file starts on a new page with the "
@@ -2940,7 +2944,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:217
+#: building.texi:222
 msgid ""
 "@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
 "into @file{build/books/@var{key}/@var{key}-a4.pdf} and "
@@ -2958,20 +2962,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:220
+#: building.texi:225
 msgid ""
 "To engrave one book, @code{PIECES_UNDER} names the directories of its "
 "pieces:"
 msgstr ""
 
 #. type: example
-#: building.texi:223
+#: building.texi:228
 #, no-wrap
 msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:228
+#: building.texi:233
 msgid ""
 "Once make has engraved its pieces, LilyPond also compiles a book by hand in "
 "its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
@@ -2979,7 +2983,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:235
+#: building.texi:240
 #, no-wrap
 msgid ""
 "cd collections/sorop1\n"
@@ -2990,7 +2994,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:246
+#: building.texi:251
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
@@ -3000,7 +3004,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:256
+#: building.texi:261
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3014,7 +3018,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:274
+#: building.texi:279
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on "
 "@url{http://localhost:8000}, or on another port with @samp{make serve "
@@ -3035,7 +3039,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:288
+#: building.texi:293
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3052,7 +3056,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:294
+#: building.texi:299
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3062,7 +3066,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:307
+#: building.texi:312
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3077,7 +3081,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:321
+#: building.texi:326
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3094,7 +3098,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:329
+#: building.texi:334
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3105,7 +3109,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:344
+#: building.texi:349
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

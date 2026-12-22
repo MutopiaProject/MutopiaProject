@@ -47,14 +47,18 @@
 # open brace or << comes before it, written as LilyPond source, so that it
 # prints the same footer.  At the top, the block follows the line
 # comments that start the file, with any blank lines among them, such as
-# one that sets the mode of Emacs.  The piece fails when a score file prints
-# different footers, when a book prints another footer or none after
-# LilyPond read another score file that printed one, whose block in the
-# published source can take the place of that of the book, or when the
-# published source has no file at the path of a score file that printed
-# one.  LilyPond does not list the files that a cloned parser reads, as
-# the include functions of some pieces do, so the second check misses a
-# score file read that way.
+# one that sets the mode of Emacs.  When the bookparts of a book print
+# footers that differ only in the typesetter, the date, and the Mutopia ID,
+# as under a page footer that prints the tagline of each bookpart, the
+# block holds the form of the footer that reads these fields of each
+# bookpart with \fromproperty.  The piece fails when a score file prints
+# different footers otherwise, when a book prints another footer or none
+# after LilyPond read another score file that printed one, whose block in
+# the published source can take the place of that of the book, or when
+# the published source has no file at the path of a score file that
+# printed one.  LilyPond does not list the files that a cloned parser
+# reads, as the include functions of some pieces do, so the second check
+# misses a score file read that way.
 #
 # It then writes the metadata of the piece to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
@@ -128,9 +132,11 @@ mutopia_fields=(title composer opus poet lyricist instrument style source
 # NAME.catalog-composers, one per line with a tab and the name, which is
 # empty for a key that the catalog lacks, and the LilyPond source of the
 # last footer that catalog/footer.ily printed for the book goes to
-# NAME.footer, after which it is forgotten, so that the next book writes
-# only its own.  An empty NAME.footers-differ is written when the
-# bookparts of the book, or of one before it, printed different footers.
+# NAME.footer, or the form of it that reads the fields when the bookparts
+# of the book printed footers that differ only in these fields, after
+# which the footers are forgotten, so that the next book writes only its
+# own.  An empty NAME.footers-differ is written when the bookparts of the
+# book printed footers that differ otherwise.
 # The files that LilyPond read before it wrote the book go to
 # NAME.sources, one per line, by the paths that ly:source-files gives,
 # which leave out those that a cloned parser read.
@@ -198,15 +204,21 @@ header_text=$(
                         (lambda (entry)
                           (format port "~a\t~a\n" (car entry) (or (cdr entry) "")))
                         used)))))
-   (let ((footer (ly:parser-lookup 'mutopia-footer-used)))
+   (let* ((differ (eq? #t (ly:parser-lookup 'mutopia-footers-differ)))
+          (fields (and differ
+                       (not (eq? #t (ly:parser-lookup 'mutopia-footer-fields-differ)))
+                       (ly:parser-lookup 'mutopia-footer-fields-used)))
+          (footer (or fields (ly:parser-lookup 'mutopia-footer-used))))
      (if (string? footer)
          (write-file "footer"
                      (lambda (port)
                        (display footer port)
                        (newline port))))
-     (ly:parser-define! 'mutopia-footer-used #f))
-   (if (eq? #t (ly:parser-lookup 'mutopia-footers-differ))
-       (write-file "footers-differ" (lambda (port) #t)))
+     (if (and differ (not fields))
+         (write-file "footers-differ" (lambda (port) #t)))
+     (for-each (lambda (name) (ly:parser-define! name #f))
+               '(mutopia-footer-used mutopia-footer-fields-used
+                 mutopia-footers-differ mutopia-footer-fields-differ)))
    (write-file "sources"
                (lambda (port)
                  (for-each (lambda (file)
@@ -308,28 +320,29 @@ read_footers() {
 
 # Header fields of the published source in the LilyPond files under DIR.
 # Each line that sets a field mutopiaX to a string goes, unless a file of
-# the piece refers to the field, as \mutopiatitle or header:mutopiatitle,
-# and so does a blank line that this leaves after another or after an
-# opening brace.  A line mutopiacomposer = "KEY" whose key has a name in
-# the file NAMES, of lines of a key, a tab, and a name quoted for a
-# LilyPond string, becomes composer = "NAME", with its indentation and
-# line ending.  Each file that the file FOOTERS names, in lines of its
-# path under DIR, a tab, and a file with the LilyPond source of the footer
-# that catalog/footer.ily printed for it as a score, gets a \header block
-# that sets that footer as its tagline, so that it prints the same footer
-# without catalog/footer.ily.  The block goes after the first \version
-# statement of the file outside comments, or at the top of the file when
-# the file has no such statement, when the line of the statement holds
-# more than the statement and comments that end there, or when a \book
-# block, which copies the header in effect where it starts, an \include,
-# or an open brace or << comes before it, so that the block is at the top
-# level before any \book block.  At the top, the block follows the line
-# comments that start the file, with any blank lines among them, such as
-# one that sets the mode of Emacs, which works only on the first line.
-# The block has the line ending of the line that it follows, or else of
-# the first line, and a blank line separates it from the lines next to it.
-# Prints the key of each mutopiacomposer line whose key has a name, and
-# tagline, a tab, and the path under DIR of each file that gets a footer.
+# the piece or a footer that it gets refers to the field, as \mutopiatitle
+# or header:mutopiaId, and so does a blank line that this leaves after
+# another or after an opening brace.  A line mutopiacomposer = "KEY" whose
+# key has a name in the file NAMES, of lines of a key, a tab, and a name
+# quoted for a LilyPond string, becomes composer = "NAME", with its
+# indentation and line ending.  Each file that the file FOOTERS names, in
+# lines of its path under DIR, a tab, and a file with the LilyPond source
+# of the footer that catalog/footer.ily printed for it as a score, gets a
+# \header block that sets that footer as its tagline, so that it prints
+# the same footer without catalog/footer.ily.  The block goes after the
+# first \version statement of the file outside comments, or at the top of
+# the file when the file has no such statement, when the line of the
+# statement holds more than the statement and comments that end there, or
+# when a \book block, which copies the header in effect where it starts,
+# an \include, or an open brace or << comes before it, so that the block
+# is at the top level before any \book block.  At the top, the block
+# follows the line comments that start the file, with any blank lines
+# among them, such as one that sets the mode of Emacs, which works only on
+# the first line.  The block has the line ending of the line that it
+# follows, or else of the first line, and a blank line separates it from
+# the lines next to it.  Prints the key of each mutopiacomposer line whose
+# key has a name, and tagline, a tab, and the path under DIR of each file
+# that gets a footer.
 publish_headers() {
   local dir=$1 names=$2 footers=$3 file kept path footer at top
   local -A footer_of=()
@@ -337,7 +350,7 @@ publish_headers() {
     [[ -n ${footer_of[$path]:-} ]] || footer_of[$path]=$footer
   done <"$footers"
   kept=$(grep --recursive --no-filename --only-matching --extended-regexp \
-    '(\\|header:)mutopia[[:alpha:]]+' -- "$dir" | sed --regexp-extended 's/^(\\|header:)//' |
+    '(\\|header:)mutopia[[:alpha:]]+' -- "$dir" "${footer_of[@]}" | sed --regexp-extended 's/^(\\|header:)//' |
     LC_ALL=C sort --unique | tr '\n' ' ') || true
   while IFS= read -r file; do
     path=${file#"$dir"/}

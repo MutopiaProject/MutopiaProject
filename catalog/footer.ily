@@ -6,7 +6,11 @@
 %% every piece with -dinclude-settings, and writes the tagline into the
 %% published source as LilyPond source, which then prints the same footer
 %% without this file.  The footer is made from that source, so that the
-%% two cannot differ.
+%% two cannot differ.  When the bookparts of a book print footers that
+%% differ only in the typesetter, the date, and the Mutopia ID, the
+%% published source gets a form of the footer that reads these fields of
+%% each bookpart with \fromproperty in place of their text, which prints
+%% the same footers.
 %%
 %% The footer has two lines: the name of the project, the date and the
 %% Mutopia ID, and the typesetter, then the full name of the license and
@@ -58,26 +62,46 @@
 
 %% LilyPond source of the footer of the header that PROPS hold: a line
 %% that opens the markup, a line indented by two spaces for each line of
-%% the footer, and a line with the closing brace
-#(define (mutopia-footer-source props)
+%% the footer, and a line with the closing brace.  With FIELDS, the source
+%% reads the maintainer, publishDate, and mutopiaId fields with
+%% \fromproperty in place of their text, split as the text would be
+%% printed, so that it prints the same footer; it is #f when one of these
+%% fields holds something other than a string.
+#(define (mutopia-footer-source props fields)
    (let* ((field (lambda (name) (mutopia-footer-field props name)))
           (str mutopia-footer-string)
+          (property (lambda (name)
+                      (string-append "\\fromproperty #'header:"
+                                     (symbol->string name))))
+          (string-or-unset? (lambda (name)
+                              (let ((value (chain-assoc-get
+                                            (symbol-append 'header: name)
+                                            props #f)))
+                                (or (not value) (string? value)))))
           (maintainer (field 'maintainer))
           (date (field 'publishDate))
           (id (field 'mutopiaId))
           (license (assoc (field 'license) mutopia-footer-licenses))
           (reference (cond ((string-null? date) "")
-                           ((string-null? id) date)
-                           (else (string-append date "/" id))))
+                           ((not fields)
+                            (str (if (string-null? id)
+                                     date
+                                     (string-append date "/" id))))
+                           ((string-null? id) (property 'publishDate))
+                           (else (string-append
+                                  "\\concat { " (property 'publishDate)
+                                  " \"/\" " (property 'mutopiaId) " }"))))
           (bullet " \\char ##x2022 ")
           (typeset (string-append
                     "\"Typeset using\" \\with-url \"https://lilypond.org\" \"LilyPond\""
-                    (if (string-null? maintainer)
-                        ""
-                        (string-append " " (str (string-append "by " maintainer))))))
+                    (cond ((string-null? maintainer) "")
+                          ((not fields)
+                           (string-append " " (str (string-append "by " maintainer))))
+                          (else (string-append
+                                 " \\concat { \"by \" " (property 'maintainer) " }")))))
           (first (string-append
                   "\\with-url \"https://www.mutopiaproject.org\" \"Mutopia Project\""
-                  (if (string-null? reference) "" (string-append bullet (str reference)))
+                  (if (string-null? reference) "" (string-append bullet reference))
                   bullet typeset))
           (second (cond (license
                          (string-append
@@ -85,28 +109,42 @@
                           bullet (str "free to distribute, modify, and perform")))
                         ((string-null? (field 'license)) #f)
                         (else (str (field 'license))))))
-     (string-append
-      "\\markup \\override #'(baseline-skip . 2.4) \\center-column {\n"
-      "  \\small \\line { " first " }\n"
-      (if second (string-append "  \\teeny \\line { " second " }\n") "")
-      "}")))
+     (and (or (not fields)
+              (and (string-or-unset? 'maintainer)
+                   (string-or-unset? 'publishDate)
+                   (string-or-unset? 'mutopiaId)))
+          (string-append
+           "\\markup \\override #'(baseline-skip . 2.4) \\center-column {\n"
+           "  \\small \\line { " first " }\n"
+           (if second (string-append "  \\teeny \\line { " second " }\n") "")
+           "}"))))
 
-%% Source of the last footer that the scores printed, or #f, and whether
-%% they printed different footers, as books with different fields do, and
-%% bookparts with different fields under a page footer that prints the
-%% tagline of each.  engrave-piece.sh reads them after LilyPond has laid
-%% out the pages of each book, and then sets the first back to #f, so
-%% that the second tells only of bookparts, and the script compares the
-%% footers of the books itself.
+%% Source of the last footer that the scores printed, or #f, its form
+%% that reads the fields, or #f, whether they printed different footers,
+%% as bookparts with different fields do under a page footer that prints
+%% the tagline of each, and whether the forms that read the fields differ
+%% as well, or one of them is #f.  engrave-piece.sh reads them after
+%% LilyPond has laid out the pages of each book, and then sets them back
+%% to #f, so that they tell only of the bookparts of one book, and the
+%% script compares the footers of the books itself.
 #(define mutopia-footer-used #f)
+#(define mutopia-footer-fields-used #f)
 #(define mutopia-footers-differ #f)
+#(define mutopia-footer-fields-differ #f)
 
 #(define-markup-command (mutopia-footer layout props) ()
-   (let ((source (mutopia-footer-source props)))
-     (if (and mutopia-footer-used
-              (not (string=? source mutopia-footer-used)))
-         (set! mutopia-footers-differ #t))
+   (let ((source (mutopia-footer-source props #f))
+         (fields (mutopia-footer-source props #t)))
+     (if mutopia-footer-used
+         (begin
+          (if (not (string=? source mutopia-footer-used))
+              (set! mutopia-footers-differ #t))
+          (if (not (and fields
+                        mutopia-footer-fields-used
+                        (string=? fields mutopia-footer-fields-used)))
+              (set! mutopia-footer-fields-differ #t))))
      (set! mutopia-footer-used source)
+     (set! mutopia-footer-fields-used fields)
      (interpret-markup layout props
                        (ly:parse-string-expression (ly:parser-clone) source))))
 

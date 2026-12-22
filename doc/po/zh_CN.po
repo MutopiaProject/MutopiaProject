@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 05:38-0800\n"
+"POT-Creation-Date: 2026-12-22 10:40-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -3093,7 +3093,7 @@ msgid "Engraving the pieces."
 msgstr "排版乐曲。"
 
 #. type: section
-#: building.texi:24 building.texi:159 building.texi:160
+#: building.texi:24 building.texi:164 building.texi:165
 #, no-wrap
 msgid "Books"
 msgstr "排版合订本"
@@ -3104,7 +3104,7 @@ msgid "Engraving the books of the collections."
 msgstr "排版曲集的合订本。"
 
 #. type: section
-#: building.texi:24 building.texi:237 building.texi:238
+#: building.texi:24 building.texi:242 building.texi:243
 #, no-wrap
 msgid "Website"
 msgstr "构建网站"
@@ -3115,7 +3115,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:330 building.texi:331
+#: building.texi:24 building.texi:335 building.texi:336
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3272,7 +3272,7 @@ msgstr ""
 "@code{license} 字段的文字代替许可证全称、链接和允许的用途。"
 
 #. type: Plain text
-#: building.texi:127
+#: building.texi:132
 msgid ""
 "The fields whose names begin with @code{mutopia} serve the archive and the "
 "website, which reads them from the sources in the repository.  The published "
@@ -3288,16 +3288,20 @@ msgid ""
 "@code{<<} comes before it, written as LilyPond markup, so that the source "
 "prints the same footer.  At the top, the block follows the line comments "
 "that start the file, with any blank lines among them, such as one that sets "
-"the mode of Emacs.  A piece fails when a score file prints different "
-"footers, as books with different fields would, and bookparts with different "
-"fields under a page footer that prints the tagline of each, since its "
-"published source can keep only one, when a book prints another footer or "
-"none after LilyPond read another score file that printed one, since the "
-"block of that file can take the place of that of the book in the published "
-"source, and when the published source has no LilyPond file at the path of a "
-"score file that printed a footer.  LilyPond does not list the files that a "
-"cloned parser reads, as the include functions of some pieces do, so the "
-"check of what a book read misses a score file read that way."
+"the mode of Emacs.  When the bookparts of a book print footers that differ "
+"only in the typesetter, the date, and the Mutopia ID, as under a page footer "
+"that prints the tagline of each bookpart, the block holds a form of the "
+"footer that reads these fields of each bookpart with @code{\\fromproperty}, "
+"which prints the same footers, and the published source keeps the lines that "
+"set @code{mutopiaId}.  A piece fails when a score file prints different "
+"footers otherwise, as books with different fields would, since its published "
+"source can keep only one, when a book prints another footer or none after "
+"LilyPond read another score file that printed one, since the block of that "
+"file can take the place of that of the book in the published source, and "
+"when the published source has no LilyPond file at the path of a score file "
+"that printed a footer.  LilyPond does not list the files that a cloned "
+"parser reads, as the include functions of some pieces do, so the check of "
+"what a book read misses a score file read that way."
 msgstr ""
 "名字以 @code{mutopia} 开头的字段是给曲库和网站用的，网站从仓库中的源文件读取"
 "它们。乐曲发布出去的源文件会删掉把这类字段设为字符串的每一行，除非乐曲的某个"
@@ -3309,17 +3313,20 @@ msgstr ""
 "了语句和在行尾结束的注释外还有别的内容，或者它之前出现了 @code{\\book} 块、"
 "@code{\\include}、左花括号或 @code{<<}，就放在文件开头。这样，发布的源文件会"
 "印出同样的页脚。放在文件开头时，该块位于开头的行注释（包括其间的空行）之后，"
-"例如设置 Emacs 模式的那行注释。以下情况下乐曲会排版失败：某个乐谱文件印出了不"
-"同的页脚（例如字段不同的多个 book，或在为每个 bookpart 印出 tagline 的页脚设"
-"置下字段不同的多个 bookpart），因为发布的源文件只能保留一个；LilyPond 读过另"
-"一个印出页脚的乐谱文件之后，某个 book 印出了另一个页脚或没有页脚，因为在发布"
-"的源文件中，那个文件的块可能取代该 book 的块；发布的源文件中，在某个印出页脚"
-"的乐谱文件的路径上没有 LilyPond 文件。LilyPond 不会列出克隆的解析器读取的文件"
-"（有些乐曲的 include 函数就是这样读取文件的），因此检查 book 读过哪些文件时，"
-"会漏掉以这种方式读取的乐谱文件。"
+"例如设置 Emacs 模式的那行注释。如果一个 book 的各个 bookpart 印出的页脚只在排"
+"版者、日期和 Mutopia ID 上不同（例如在为每个 bookpart 印出 tagline 的页脚设置"
+"下），该块中的页脚会用 @code{\\fromproperty} 读取每个 bookpart 的这些字段，而"
+"不写入它们的文本，这样印出的页脚相同，发布的源文件也会保留设置 "
+"@code{mutopiaId} 的行。以下情况下乐曲会排版失败：某个乐谱文件以其他方式印出了"
+"不同的页脚（例如字段不同的多个 book），因为发布的源文件只能保留一个；"
+"LilyPond 读过另一个印出页脚的乐谱文件之后，某个 book 印出了另一个页脚或没有页"
+"脚，因为在发布的源文件中，那个文件的块可能取代该 book 的块；发布的源文件中，"
+"在某个印出页脚的乐谱文件的路径上没有 LilyPond 文件。LilyPond 不会列出克隆的解"
+"析器读取的文件（有些乐曲的 include 函数就是这样读取文件的），因此检查 book 读"
+"过哪些文件时，会漏掉以这种方式读取的乐谱文件。"
 
 #. type: Plain text
-#: building.texi:134
+#: building.texi:139
 msgid ""
 "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
 "name that the website shows and their website, in the form that "
@@ -3333,7 +3340,7 @@ msgstr ""
 "其他拼写，把每个名字对应到条目。"
 
 #. type: Plain text
-#: building.texi:144
+#: building.texi:149
 msgid ""
 "The website files each piece under its instruments and styles, which "
 "@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
@@ -3353,7 +3360,7 @@ msgstr ""
 "Piano} 而作的乐曲会归入人声、管风琴和钢琴之下。"
 
 #. type: Plain text
-#: building.texi:149
+#: building.texi:154
 msgid ""
 "Each collection has an entry in @file{catalog/collections.scm}, with the "
 "title that the website shows, the Mutopia IDs of its pieces, and its "
@@ -3365,7 +3372,7 @@ msgstr ""
 "（如果有）。"
 
 #. type: Plain text
-#: building.texi:158
+#: building.texi:163
 msgid ""
 "@samp{make check} lists the pieces that did not engrave, with their logs in "
 "@file{build/logs/}, the pieces whose scores lack characters, the composers "
@@ -3383,7 +3390,7 @@ msgstr ""
 "会运行全部检查。"
 
 #. type: Plain text
-#: building.texi:170
+#: building.texi:175
 msgid ""
 "A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
 "LilyPond book of score files of its pieces, which the page of the collection "
@@ -3403,7 +3410,7 @@ msgstr ""
 "开头这样："
 
 #. type: example
-#: building.texi:174
+#: building.texi:179
 #, no-wrap
 msgid ""
 "\\version \"2.26.0\"\n"
@@ -3412,7 +3419,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:178
+#: building.texi:183
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -3422,7 +3429,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:188
+#: building.texi:193
 #, no-wrap
 msgid ""
 "\\bookpart @{\n"
@@ -3438,7 +3445,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:192
+#: building.texi:197
 #, no-wrap
 msgid ""
 "\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
@@ -3447,7 +3454,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:201
+#: building.texi:206
 msgid ""
 "A book names score files rather than pieces, so that it can take the score "
 "of a piece without its parts.  Each score file starts on a new page with the "
@@ -3464,7 +3471,7 @@ msgstr ""
 "不会收入。合订本本身不设置纸张大小。"
 
 #. type: Plain text
-#: building.texi:217
+#: building.texi:222
 msgid ""
 "@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
 "into @file{build/books/@var{key}/@var{key}-a4.pdf} and @file{@var{key}-"
@@ -3494,19 +3501,19 @@ msgstr ""
 "任何乐曲的合订本。"
 
 #. type: Plain text
-#: building.texi:220
+#: building.texi:225
 msgid ""
 "To engrave one book, @code{PIECES_UNDER} names the directories of its pieces:"
 msgstr "要排版单本合订本，用 @code{PIECES_UNDER} 指定其中乐曲所在的目录："
 
 #. type: example
-#: building.texi:223
+#: building.texi:228
 #, no-wrap
 msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:228
+#: building.texi:233
 msgid ""
 "Once make has engraved its pieces, LilyPond also compiles a book by hand in "
 "its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
@@ -3517,7 +3524,7 @@ msgstr ""
 "@file{ftp/} 读取："
 
 #. type: example
-#: building.texi:235
+#: building.texi:240
 #, no-wrap
 msgid ""
 "cd collections/sorop1\n"
@@ -3528,7 +3535,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:246
+#: building.texi:251
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
@@ -3542,7 +3549,7 @@ msgstr ""
 "@uref{https://pagefind.app/, Pagefind} 建立搜索索引。"
 
 #. type: Plain text
-#: building.texi:256
+#: building.texi:261
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3562,7 +3569,7 @@ msgstr ""
 "乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
 
 #. type: Plain text
-#: building.texi:274
+#: building.texi:279
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3596,7 +3603,7 @@ msgstr ""
 "help} 会列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:288
+#: building.texi:293
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3620,7 +3627,7 @@ msgstr ""
 "语言的页面，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:294
+#: building.texi:299
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3633,7 +3640,7 @@ msgstr ""
 "匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
 
 #. type: Plain text
-#: building.texi:307
+#: building.texi:312
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3656,7 +3663,7 @@ msgstr ""
 "脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:321
+#: building.texi:326
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3681,7 +3688,7 @@ msgstr ""
 "曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:329
+#: building.texi:334
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3697,7 +3704,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:344
+#: building.texi:349
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

@@ -114,16 +114,21 @@ an @code{\include}, or an open brace or @code{<<} comes before it,
 written as LilyPond markup, so that the source prints the same footer.
 At the top, the block follows the line comments that start the file,
 with any blank lines among them, such as one that sets the mode of
-Emacs.  A piece fails when a score file prints different footers, as
-books with different fields would, and bookparts with different fields
-under a page footer that prints the tagline of each, since its published
-source can keep only one, when a book prints another footer or none
-after LilyPond read another score file that printed one, since the block
-of that file can take the place of that of the book in the published
-source, and when the published source has no LilyPond file at the path
-of a score file that printed a footer.  LilyPond does not list the files
-that a cloned parser reads, as the include functions of some pieces do,
-so the check of what a book read misses a score file read that way.
+Emacs.  When the bookparts of a book print footers that differ only in
+the typesetter, the date, and the Mutopia ID, as under a page footer
+that prints the tagline of each bookpart, the block holds a form of the
+footer that reads these fields of each bookpart with
+@code{\fromproperty}, which prints the same footers, and the published
+source keeps the lines that set @code{mutopiaId}.  A piece fails when a
+score file prints different footers otherwise, as books with different
+fields would, since its published source can keep only one, when a book
+prints another footer or none after LilyPond read another score file
+that printed one, since the block of that file can take the place of
+that of the book in the published source, and when the published source
+has no LilyPond file at the path of a score file that printed a footer.
+LilyPond does not list the files that a cloned parser reads, as the
+include functions of some pieces do, so the check of what a book read
+misses a score file read that way.
 
 Each typesetter has an entry in @file{catalog/typesetters.scm}, with the
 name that the website shows and their website, in the form that
