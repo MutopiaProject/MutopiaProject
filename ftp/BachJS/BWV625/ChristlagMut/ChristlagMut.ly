@@ -79,9 +79,6 @@ ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
 ofmm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 ofmmm = {\once \override Fingering #'extra-offset = #'( 0 . -3 )}
 
-a = \rtoe
-q = \lheel
-
 choral = \relative do'' {
   \global
   \halsup
@@ -229,37 +226,37 @@ pedale = \relative do {
   \clef "bass"
   \partial 4
   \repeat volta 2 {
-    r8 re_\a
+    r8 re\ltoe
     %1
-    mi16^\q fa^\a re_\a mi^\a   do_\a  \os re^\a si_\a do^\a   la8_\a la'4^\q sold8^\a
+    mi16\rheel fa\rtoe re\ltoe mi\rtoe   do\ltoe  \os re\rtoe si\ltoe do\rtoe   la8\ltoe la'4\rheel sold8\rtoe
     |%2
-    la8^\q [do,_\a]   re_\q [mi^\a]   la,4_\a r8 la_\a
+    la8\rheel [do,\ltoe]   re\lheel [mi\rtoe]   la,4\ltoe r8 la\ltoe
     |%3
-    re16^\q mi^\a do_\a re^\a   sib8_\a do^\a   fa,_\a la_\q sib16_\a \os do^\a la_\a sib^\a
+    re16\rheel mi\rtoe do\ltoe re\rtoe   sib8\ltoe do\rtoe   fa,\ltoe la\lheel sib16\ltoe \os do\rtoe la\ltoe sib\rtoe
     |%4
-    sol8_\q mi8_\a la4^\a
+    sol8\lheel mi8\ltoe la4\rtoe
   }
   \alternative {
-    { re,4_\a}
+    { re,4\ltoe}
     {
       \set Score.measurePosition = #(ly:make-moment 2 4 )
-      re2_\a
+      re2\ltoe
     }
   }
-  re'4_\a  ~ re16 mi^\a \osm do!_\a re^\a   sib!_\a \os do^\a la_\a sib^\a  sol4_\a
+  re'4\ltoe  ~ re16 mi\rtoe \osm do!\ltoe re\rtoe   sib!\ltoe \os do\rtoe la\ltoe sib\rtoe  sol4\ltoe
   %6
-  re'16^\q mi^\a \osm do_\a re^\a   sib8_\a do^\a  fa,4_\a r
+  re'16\rheel mi\rtoe \osm do\ltoe re\rtoe   sib8\ltoe do\rtoe  fa,4\ltoe r
   |%7
-  r8 re'_\a   la'16^\q sib^\a sol_\a la^\a   fa8_\q [fad_\a]   sol^\q [sold^\a]
+  r8 re'\ltoe   la'16\rheel sib\rtoe sol\ltoe la\rtoe   fa8\lheel [fad\ltoe]   sol\rheel [sold\rtoe]
   |%8
-  la^\q do,16_\a re^\q mi8^\a mi,_\a   la4^\a   r8 re_\a
+  la\rheel do,16\ltoe re\rheel mi8\rtoe mi,\ltoe   la4\rtoe   r8 re\ltoe
   |%9
-  la'16^\q sib^\a sol_\a la^\a   fa4_\a ~  fa8^\a fa,_\a  do'16^\q \os re^\a sib_\a do^\a
+  la'16\rheel sib\rtoe sol\ltoe la\rtoe   fa4\ltoe ~  fa8\rtoe fa,\ltoe  do'16\rheel \os re\rtoe sib\ltoe do\rtoe
   |%10
-  la8_\a [sib^\a] sol_\a [la^\a]  re,4_\a re'^\a ~
+  la8\ltoe [sib\rtoe] sol\ltoe [la\rtoe]  re,4\ltoe re'\rtoe ~
   %11
-  re16 mi^\q \osm do_\a re^\a    sib8_\a do^\a    la_\a [ sib^\a] sol_\a [la^\a]
-  \once \override Script #'padding = # 1 re,2._\a \fermata
+  re16 mi\rheel \osm do\ltoe re\rtoe    sib8\ltoe do\rtoe    la\ltoe [ sib\rtoe] sol\ltoe [la\rtoe]
+  \once \override Script #'padding = # 1 re,2.\ltoe \fermata
 }
 
 
