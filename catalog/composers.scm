@@ -2,11 +2,12 @@
 ;;; Composers of the archive, one composer form each, as schema.scm
 ;;; defines it, in the order of their keys.  The key of a composer is
 ;;; their directory under ftp/ and the mutopiacomposer field in the header
-;;; of each of their pieces.  The entries come from composers.dat of
-;;; MutopiaProject/MutopiaWeb at c1f36a03, with the names of Claribel,
+;;; of each of their pieces.  The first entries came from composers.dat
+;;; of MutopiaProject/MutopiaWeb at c1f36a03, with the names of Claribel,
 ;;; GiulianoG, HanonCL, KeyperFJ, LassusOd, StetsenkoK, and VitaliF
-;;; changed.  Most names are still short, as J. S. Bach, until the full
-;;; name of each composer replaces them.
+;;; changed; later ones come with the first piece of their composer.
+;;; Most names are still short, as J. S. Bach, until the full name of
+;;; each composer replaces them.
 
 (composer AbtF "F. Abt" #:born 1819 #:died 1885)
 (composer AdamA "A. Adam" #:born 1803 #:died 1856)
@@ -171,6 +172,7 @@
 (composer JolyD "D. Joly" #:died 1879)
 (composer JoplinS "S. Joplin" #:born 1868 #:died 1917)
 (composer JudeWH "W. H. Jude" #:born 1851 #:died 1922)
+(composer KernJ "Jerome Kern" #:born 1885 #:died 1945)
 (composer KeyperFJ "Franz Joseph Keyper" #:born 1756 #:died 1815)
 (composer KiallmarkGF "G. F. Kiallmark" #:born 1804 #:died 1887)
 (composer KnappPP "P. P. Knapp" #:born 1839 #:died 1908)
