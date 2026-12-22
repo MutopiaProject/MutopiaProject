@@ -162,32 +162,29 @@ basse = \relative do'
 }
 
 
-a = \rtoe
-q = \lheel
-
 pieds = \relative do' {
   \clef bass
   \key sol \major
   \time 4/4
   \partial 4
-  sol4^\q
-  fad8^\a mi_\a re_\q do_\a si^\a la_\q sol_\a fa!_\q
+  sol4\rheel
+  fad8\rtoe mi\ltoe re\lheel do\ltoe si\rtoe la\lheel sol\ltoe fa!\lheel
   %2
-  mi_\a mi'^\q fad!^\a re_\a sol4.^\a fad8_\a |
-  sol8^\a mi_\a fad^\a re_\a sol^\a mi_\a la^\a la,_\markup{ \musicglyph #"scripts.dpedaltoe"  "_"  }
+  mi\ltoe mi'\rheel fad!\rtoe re\ltoe sol4.\rtoe fad8\ltoe |
+  sol8\rtoe mi\ltoe fad\rtoe re\ltoe sol\rtoe mi\ltoe la\rtoe la,_\markup{ \musicglyph #"scripts.dpedaltoe"  "_"  }
   ^\markup{" " "_"   \musicglyph #"scripts.dpedaltoe"}  |
   %4
-  re,4._\a mi8_\q fad^\a re_\a sol^\a la^\q |
-  si^\a do_\a re_\q mi^\q fad^\a re_\a sol^\a la^\q |
+  re,4.\ltoe mi8\lheel fad\rtoe re\ltoe sol\rtoe la\rheel |
+  si\rtoe do\ltoe re\lheel mi\rheel fad\rtoe re\ltoe sol\rtoe la\rheel |
   %6
-  si^\a la_\a si^\a do^\q re4^\a r8 re,,_\a |
-  mi_\q
-  fad_\a sol_\q si^\a do^\q la_\a re^\a si_\a |
+  si\rtoe la\ltoe si\rtoe do\rheel re4\rtoe r8 re,,\ltoe |
+  mi\lheel
+  fad\ltoe sol\lheel si\rtoe do\rheel la\ltoe re\rtoe si\ltoe |
   %8
-  mi^\q fad^\a sol^\a la^\q si^\a do^\q re^\a re,_\a |
-  mi_\q fad^\a sol^\q si,_\a do^\a la_\a re4^\a |
+  mi\rheel fad\rtoe sol\rtoe la\rheel si\rtoe do\rheel re\rtoe re,\ltoe |
+  mi\lheel fad\rtoe sol\rheel si,\ltoe do\rtoe la\ltoe re4\rtoe |
   %10
-  sol,2._\a \fermata
+  sol,2.\ltoe \fermata
   \bar "|."
 }
 
