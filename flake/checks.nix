@@ -22,6 +22,7 @@
           };
           nixfmt.enable = true;
           rumdl-format.enable = true;
+          rustfmt.enable = true;
           shellcheck = {
             enable = true;
             # Each sourced file checked with its script, at the path of the

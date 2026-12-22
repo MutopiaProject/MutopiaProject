@@ -6,9 +6,12 @@
 # catalog/ and with the metadata of the books of the collections, and
 # gives each composer the name that the website shows.  Emacs writes the
 # colors of the Modus themes that the stylesheet uses into
-# $(BUILD)/modus.css with site/modus.el.  Haunt reads the catalog with
-# site/haunt.scm and writes the pages, with the stylesheets, into
-# $(BUILD)/site, which replaces everything in $(DIST) but ftp/.  The
+# $(BUILD)/modus.css with site/modus.el.  Cargo compiles the scripts of
+# the website, the crate in site/wasm, to WebAssembly, and wasm-bindgen
+# writes the module with its JavaScript glue into $(BUILD)/wasm.  Haunt
+# reads the catalog with site/haunt.scm and writes the pages, with the
+# stylesheets and the scripts, into $(BUILD)/site, which replaces
+# everything in $(DIST) but ftp/.  The
 # files under collections/KEY but its book go beside the page of the
 # collection, each other LilyPond file as an SVG image that LilyPond
 # engraves from it, with the PDFs of its book.  Pagefind then indexes the
@@ -21,11 +24,13 @@ TYPESETTERS := catalog/typesetters.scm
 INSTRUMENTS := catalog/instruments.scm
 STYLES := catalog/styles.scm
 COLLECTIONS := catalog/collections.scm
-SITE_SOURCES := $(shell find site -type f ! -name '*.mk')
+# Files of the website, without what Cargo writes into site/wasm/target
+# when it runs in site/wasm
+SITE_SOURCES := $(shell find site -path site/wasm/target -prune -o -type f ! -name '*.mk' -print)
 # Directory site/, as site/. to tell it from the phony target site, and
 # the directories under it, whose times change when a file or a
 # directory in them is added or removed
-SITE_DIRS := site/. $(shell find site -mindepth 1 -type d)
+SITE_DIRS := site/. $(shell find site -mindepth 1 -path site/wasm/target -prune -o -type d -print)
 # Directory collections/ and the directories under it, whose times change
 # when a file or a directory in them is added or removed
 COLLECTION_DIRS := $(shell find collections -type d)
@@ -47,13 +52,15 @@ PAGEFIND_VERSION = $(lastword $(shell pagefind --version))
 # Keys of the composers of the pieces, which are their first directories
 PIECE_COMPOSERS := $(sort $(foreach p,$(PIECES),$(firstword $(subst /, ,$(p)))))
 
-# Values that the catalog, the pages, the images, and the colors depend
-# on beside their files: the pieces and the books of the build and the
-# LilyPond version, the addresses of the site, the LilyPond version and
-# binary, and the Emacs version.  Each file is rewritten only when its
-# value changes, so that the catalog follows a piece or a book that
+# Values that the catalog, the pages, the images, the colors, and the
+# scripts depend on beside their files: the pieces and the books of the
+# build and the LilyPond version, the addresses of the site, the
+# LilyPond version and binary, the Emacs version, and the versions of
+# Rust, wasm-bindgen, and wasm-opt.  Each file is rewritten only when
+# its value changes, so that the catalog follows a piece or a book that
 # leaves the build, the pages follow the addresses, the images follow
-# LilyPond, and the colors follow the Modus themes of Emacs.  $(BUILD)
+# LilyPond, the colors follow the Modus themes of Emacs, and the scripts
+# follow the compilers.  $(BUILD)
 # is made here, since list-pieces.sh writes no stamp in it for a shard
 # without pieces.
 $(shell mkdir --parents -- $(BUILD))
@@ -61,10 +68,13 @@ CATALOG_VARS := $(BUILD)/catalog.vars
 SITE_VARS := $(BUILD)/site.vars
 LILYPOND_VARS := $(BUILD)/lilypond.vars
 EMACS_VARS := $(BUILD)/emacs.vars
+RUST_VARS := $(BUILD)/rust.vars
 catalog_vars := $(LILYPOND_VERSION) $(PIECES) $(BOOKS)
 site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL) $(SOURCE_URL)
 lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
 emacs_vars := $(shell emacs --version 2>/dev/null | sed --quiet 1p)
+rust_vars := $(shell rustc --version 2>/dev/null) $(shell wasm-bindgen --version 2>/dev/null) \
+  $(shell wasm-opt --version 2>/dev/null)
 ifneq ($(catalog_vars),$(file <$(CATALOG_VARS)))
 $(file >$(CATALOG_VARS),$(catalog_vars))
 endif
@@ -76,6 +86,9 @@ $(file >$(LILYPOND_VARS),$(lilypond_vars))
 endif
 ifneq ($(emacs_vars),$(file <$(EMACS_VARS)))
 $(file >$(EMACS_VARS),$(emacs_vars))
+endif
+ifneq ($(rust_vars),$(file <$(RUST_VARS)))
+$(file >$(RUST_VARS),$(rust_vars))
 endif
 
 $(CATALOG): site/catalog.scm $(PIECE_META) $(CATALOG_VARS) $(COMPOSERS) $(TYPESETTERS) \
@@ -153,6 +166,36 @@ $(MODUS_CSS): site/modus.el $(EMACS_VARS)
 	emacs --batch --quick --load=$< >$@.tmp
 	mv -- $@.tmp $@
 
+# Scripts of the website: the WebAssembly module that Cargo compiles from
+# the crate in site/wasm, and the JavaScript glue that wasm-bindgen
+# writes to load it.  Cargo builds again what the crate needs.  wasm-opt
+# from Binaryen then makes the module smaller and strips it, which Cargo
+# does not, since wasm-bindgen reads the features of the module from a
+# section that stripping removes.
+WASM := $(BUILD)/wasm
+WASM_FILES := $(WASM)/mutopia.js $(WASM)/mutopia_bg.wasm
+CRATE := $(sort site/wasm/Cargo.toml site/wasm/Cargo.lock $(shell find site/wasm/src -type f))
+
+$(WASM_FILES) &: $(CRATE) $(RUST_VARS)
+	cargo build --manifest-path=site/wasm/Cargo.toml --locked --release \
+	  --target=wasm32-unknown-unknown --target-dir=$(BUILD)/cargo
+	wasm-bindgen --target=web --no-typescript --out-dir=$(WASM) \
+	  $(BUILD)/cargo/wasm32-unknown-unknown/release/mutopia.wasm
+	wasm-opt -Oz --strip-debug --strip-producers --output=$(WASM)/mutopia_bg.wasm \
+	  $(WASM)/mutopia_bg.wasm
+
+# Source of the WebAssembly module, which the page of the licenses of
+# the scripts links to: the crate with the license of the scripts, in an
+# archive that is the same for the same files
+WASM_SOURCE := $(WASM)/mutopia-source.tar.gz
+
+$(WASM_SOURCE): $(CRATE) site/static/js/COPYING
+	@mkdir --parents -- $(@D)
+	tar --create --owner=0 --group=0 --numeric-owner --mode=u=rw,go=r --mtime=@0 \
+	  --transform='s,^site/wasm/,mutopia/,;s,^site/static/js/,mutopia/,' -- $^ | \
+	  gzip --no-name --best >$@.tmp
+	mv -- $@.tmp $@
+
 # HTML manual in English and in each translation in doc/po/, which
 # doc/Makefile builds, and which fails on a warning of makeinfo, with the
 # Info manual, since makeinfo checks the menus only for Info.
@@ -179,11 +222,11 @@ SEARCHED := piece,composer,instrument,style,collection,typesetter
 # from the page in every language, and the PDFs of its book, if it
 # engraved.  doc/po/ changes when a translation of the manual comes or
 # goes.
-$(DIST)/index.html: $(CATALOG) $(MODUS_CSS) $(SITE_VARS) $(SITE_SOURCES) \
-		    $(SITE_DIRS) $(MANUAL_HTML) doc/po/. \
+$(DIST)/index.html: $(CATALOG) $(MODUS_CSS) $(WASM_FILES) $(WASM_SOURCE) \
+		    $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) $(MANUAL_HTML) doc/po/. \
 		    $(COLLECTION_FILES) $(COLLECTION_IMAGES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
-	CATALOG=$(CATALOG) MODUS_CSS=$(MODUS_CSS) OUT=$(BUILD)/site \
+	CATALOG=$(CATALOG) MODUS_CSS=$(MODUS_CSS) WASM=$(WASM) OUT=$(BUILD)/site \
 	  SITE_URL='$(SITE_URL)' SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
 	  SOURCE_URL='$(SOURCE_URL)' PAGEFIND_VERSION='$(PAGEFIND_VERSION)' \
 	  haunt build --config=site/haunt.scm

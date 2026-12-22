@@ -3,6 +3,10 @@
   perSystem =
     { config, pkgs, ... }:
     let
+      # Crates of site/wasm, which cargoSetupHook gives Cargo in the
+      # sandbox, where it cannot download them
+      cargoDeps = pkgs.rustPlatform.importCargoLock { lockFile = ../site/wasm/Cargo.lock; };
+
       # Programs that the Makefile at the root runs
       programs = [
         config.packages.lilypond
@@ -14,6 +18,16 @@
         # Emacs, whose Modus themes give the colors of the website to
         # site/modus.el
         pkgs.emacs-nox
+        # Rust, which compiles the scripts of the website in site/wasm to
+        # WebAssembly and links them with lld, wasm-bindgen, which writes
+        # their JavaScript glue, and wasm-opt from Binaryen, which makes
+        # the module smaller.  wasm-bindgen-cli has the version of the
+        # wasm-bindgen crate in site/wasm/Cargo.lock.
+        pkgs.cargo
+        pkgs.rustc
+        pkgs.lld
+        pkgs.wasm-bindgen-cli_0_2_130
+        pkgs.binaryen
         # Search index of the website
         pkgs.pagefind
         # makeinfo, which builds the manual on the website, and po4a with
@@ -58,7 +72,9 @@
             );
           };
 
-          nativeBuildInputs = programs;
+          nativeBuildInputs = programs ++ [ pkgs.rustPlatform.cargoSetupHook ];
+          inherit cargoDeps;
+          cargoRoot = "site/wasm";
 
           __structuredAttrs = true;
           strictDeps = true;
@@ -101,7 +117,35 @@
         ];
       };
 
-      # Server of "make serve" besides
-      shell.packages = programs ++ [ pkgs.miniserve ];
+      # Clippy on the scripts of the website, which fails on a warning, and
+      # their tests, which run on the build platform
+      checks.scripts = pkgs.stdenv.mkDerivation {
+        name = "mutopia-scripts";
+        src = lib.fileset.toSource {
+          root = ../site/wasm;
+          fileset = ../site/wasm;
+        };
+        nativeBuildInputs = [
+          pkgs.cargo
+          pkgs.clippy
+          pkgs.rustc
+          pkgs.rustPlatform.cargoSetupHook
+        ];
+        inherit cargoDeps;
+        buildPhase = ''
+          cargo clippy --locked --target=wasm32-unknown-unknown -- --deny warnings
+          cargo clippy --locked --tests -- --deny warnings
+          cargo test --locked
+        '';
+        installPhase = ''
+          touch $out
+        '';
+      };
+
+      # Server of "make serve" and Clippy besides
+      shell.packages = programs ++ [
+        pkgs.miniserve
+        pkgs.clippy
+      ];
     };
 }

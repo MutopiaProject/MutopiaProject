@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 04:13-0800\n"
+"POT-Creation-Date: 2026-12-22 07:23-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -2668,7 +2668,7 @@ msgid "What @command{nix flake check} tests."
 msgstr "@command{nix flake check} 会测试什么。"
 
 #. type: section
-#: development.texi:16 development.texi:166 development.texi:167
+#: development.texi:16 development.texi:167 development.texi:168
 #, no-wrap
 msgid "Manual"
 msgstr "构建手册"
@@ -2876,7 +2876,7 @@ msgstr ""
 #. type: Plain text
 #: development.texi:132
 msgid ""
-"@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
+"@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, Rust, "
 "JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
 "@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/, python-"
 "ly}, the library behind Frescobaldi, which reindents a file, breaks lines at "
@@ -2885,7 +2885,7 @@ msgid ""
 "the end, and a final newline.  The shell also provides the @command{ly} "
 "command."
 msgstr ""
-"@samp{nix fmt} 会格式化 Nix、Markdown、TOML、YAML、shell、Scheme、"
+"@samp{nix fmt} 会格式化 Nix、Markdown、TOML、YAML、shell、Scheme、Rust、"
 "JavaScript、CSS 和 LilyPond 文件。对于 LilyPond 文件，它运行 @uref{https://"
 "pypi.org/project/python-ly/, python-ly}（Frescobaldi 底层使用的库）中的 "
 "@samp{ly reformat}，在不改变音乐内容的前提下重新缩进文件、在花括号处换行并删"
@@ -2941,23 +2941,24 @@ msgstr ""
 "换行符。"
 
 #. type: Plain text
-#: development.texi:162
+#: development.texi:163
 msgid ""
-"@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
-"finds a problem in a shell script.  It also engraves a short score to check "
-"that LilyPond finds its fonts, tests @command{lint-commits} and "
+"@samp{nix flake check} fails if a file is not formatted, if ShellCheck finds "
+"a problem in a shell script, or if Clippy warns about the scripts of the "
+"website or one of their tests fails.  It also engraves a short score to "
+"check that LilyPond finds its fonts, tests @command{lint-commits} and "
 "@command{piece}, builds and checks this manual, and builds five pieces and "
 "the website around them.  CI runs it on GNU/Linux and macOS for each pull "
 "request and each push to master."
 msgstr ""
-"如果有文件没有格式化，或者 ShellCheck 在 shell 脚本中发现了问题，@samp{nix "
-"flake check} 就会失败。它还会排版一小段乐谱，检查 LilyPond 能否找到字体；测"
-"试 @command{lint-commits} 和 @command{piece}；构建并检查本手册；并构建五首乐"
-"曲和包含它们的网站。CI 在 GNU/Linux 和 macOS 上，对每个 PR 以及每次推送到 "
-"master 运行这项检查。"
+"如果有文件没有格式化、ShellCheck 在 shell 脚本中发现了问题、Clippy 对网站的脚"
+"本发出警告，或者这些脚本的某项测试失败，@samp{nix flake check} 就会失败。它还"
+"会排版一小段乐谱，检查 LilyPond 能否找到字体；测试 @command{lint-commits} 和 "
+"@command{piece}；构建并检查本手册；并构建五首乐曲和包含它们的网站。CI 在 GNU/"
+"Linux 和 macOS 上，对每个 PR 以及每次推送到 master 运行这项检查。"
 
 #. type: Plain text
-#: development.texi:165
+#: development.texi:166
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
 "described in @ref{Commit messages}."
@@ -2966,7 +2967,7 @@ msgstr ""
 "message 规范}。"
 
 #. type: Plain text
-#: development.texi:180
+#: development.texi:181
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2991,7 +2992,7 @@ msgstr ""
 "HTML 手册，运行检查，并把它们安装到 @file{result/}。"
 
 #. type: Plain text
-#: development.texi:198
+#: development.texi:199
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -3024,7 +3025,7 @@ msgstr ""
 "@var{lang}.scm} 中提供页面文本（参见@ref{构建网站}）。"
 
 #. type: Plain text
-#: development.texi:210
+#: development.texi:211
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and cross-"
@@ -3054,28 +3055,28 @@ msgid "Building the archive and the website"
 msgstr "构建曲库与网站"
 
 #. type: Plain text
-#: building.texi:10
+#: building.texi:11
 msgid ""
 "The @file{Makefile} at the root engraves every piece and builds the website "
 "into @file{dist/}, which is deployed as static files.  It needs LilyPond, "
-"zip, Guile, Haunt, Emacs, Pagefind, makeinfo, and po4a with gettext on the "
-"@env{PATH}, and miniserve for @samp{make serve}, which the shell of the "
-"flake provides (@pxref{Shell}):"
+"zip, Guile, Haunt, Emacs, Rust with lld, wasm-bindgen, Binaryen, Pagefind, "
+"makeinfo, and po4a with gettext on the @env{PATH}, and miniserve for "
+"@samp{make serve}, which the shell of the flake provides (@pxref{Shell}):"
 msgstr ""
 "根目录下的 @file{Makefile} 会排版所有乐曲，并把网站以静态文件的形式构建到 "
 "@file{dist/}，用于部署。这个 Makefile 要求 @env{PATH} 中有 LilyPond、zip、"
-"Guile、Haunt、Emacs、Pagefind、makeinfo，以及 po4a 和 gettext；@samp{make "
-"serve} 还需要 miniserve，这些程序都由 flake 的 shell 提供（参见 "
-"@ref{Shell}）："
+"Guile、Haunt、Emacs、Rust 和 lld、wasm-bindgen、Binaryen、Pagefind、"
+"makeinfo，以及 po4a 和 gettext；@samp{make serve} 还需要 miniserve，这些程序"
+"都由 flake 的 shell 提供（参见 @ref{Shell}）："
 
 #. type: example
-#: building.texi:13
+#: building.texi:14
 #, no-wrap
 msgid "nix develop --command make --jobs=\"$(nproc)\"\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:18
+#: building.texi:19
 msgid ""
 "@samp{nix build} runs the same Makefile in the Nix sandbox and installs the "
 "website into @file{result/}.  It engraves every piece each time, where make "
@@ -3086,51 +3087,51 @@ msgstr ""
 "乐曲。"
 
 #. type: section
-#: building.texi:24 building.texi:26 building.texi:27
+#: building.texi:25 building.texi:27 building.texi:28
 #, no-wrap
 msgid "Pieces"
 msgstr "排版乐曲"
 
 #. type: menuentry
-#: building.texi:24
+#: building.texi:25
 msgid "Engraving the pieces."
 msgstr "排版乐曲。"
 
 #. type: section
-#: building.texi:24 building.texi:127 building.texi:128
+#: building.texi:25 building.texi:128 building.texi:129
 #, no-wrap
 msgid "Books"
 msgstr "排版合订本"
 
 #. type: menuentry
-#: building.texi:24
+#: building.texi:25
 msgid "Engraving the books of the collections."
 msgstr "排版曲集的合订本。"
 
 #. type: section
-#: building.texi:24 building.texi:203 building.texi:204
+#: building.texi:25 building.texi:204 building.texi:205
 #, no-wrap
 msgid "Website"
 msgstr "构建网站"
 
 #. type: menuentry
-#: building.texi:24
+#: building.texi:25
 msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:299 building.texi:300
+#: building.texi:25 building.texi:307 building.texi:308
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
 
 #. type: menuentry
-#: building.texi:24
+#: building.texi:25
 msgid "How CI deploys the website."
 msgstr "CI 如何部署网站。"
 
 #. type: Plain text
-#: building.texi:42
+#: building.texi:43
 msgid ""
 "@samp{make pieces} engraves the pieces under @file{ftp/} into @file{dist/"
 "ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source, and a preview "
@@ -3158,7 +3159,7 @@ msgstr ""
 "只能看到 Git 跟踪的文件。"
 
 #. type: Plain text
-#: building.texi:55
+#: building.texi:56
 msgid ""
 "The scores of a piece are the files that LilyPond runs on: each @file{.ly} "
 "file at the top of the piece or of its @file{-lys} directory, or in the "
@@ -3184,7 +3185,7 @@ msgstr ""
 "的音乐，使用扩展名 @file{.ily}，这样它永远不会被当成乐谱文件。"
 
 #. type: Plain text
-#: building.texi:68
+#: building.texi:69
 msgid ""
 "A piece that gives one PDF of each paper size publishes @file{@var{X}-"
 "a4.pdf} and @file{@var{X}-let.pdf}, and one that gives several publishes "
@@ -3210,7 +3211,7 @@ msgstr ""
 "乐曲的元数据也取自第一个生成 PDF 的乐谱文件。"
 
 #. type: Plain text
-#: building.texi:71
+#: building.texi:72
 msgid ""
 "@code{PIECES_UNDER} limits a build to the pieces under a directory.  To "
 "engrave one piece and fail if LilyPond fails on it:"
@@ -3219,7 +3220,7 @@ msgstr ""
 "LilyPond 出错时让命令失败，可以运行："
 
 #. type: example
-#: building.texi:75
+#: building.texi:76
 #, no-wrap
 msgid ""
 "nix develop --command \\\n"
@@ -3227,7 +3228,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:87
+#: building.texi:88
 msgid ""
 "Each directory directly under @file{ftp/} is the key of a composer in "
 "@file{catalog/composers.scm}, which gives the name that the scores print and "
@@ -3250,7 +3251,7 @@ msgstr ""
 "原样。"
 
 #. type: Plain text
-#: building.texi:95
+#: building.texi:96
 msgid ""
 "The fields whose names begin with @code{mutopia} serve the archive and the "
 "website, which reads them from the sources in the repository.  The published "
@@ -3267,7 +3268,7 @@ msgstr ""
 "\"@var{name}\"}，这样源文件不依赖名录也能编译。"
 
 #. type: Plain text
-#: building.texi:102
+#: building.texi:103
 msgid ""
 "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
 "name that the website shows and their website, in the form that "
@@ -3281,7 +3282,7 @@ msgstr ""
 "其他拼写，把每个名字对应到条目。"
 
 #. type: Plain text
-#: building.texi:112
+#: building.texi:113
 msgid ""
 "The website files each piece under its instruments and styles, which "
 "@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
@@ -3301,7 +3302,7 @@ msgstr ""
 "Piano} 而作的乐曲会归入人声、管风琴和钢琴之下。"
 
 #. type: Plain text
-#: building.texi:117
+#: building.texi:118
 msgid ""
 "Each collection has an entry in @file{catalog/collections.scm}, with the "
 "title that the website shows, the Mutopia IDs of its pieces, and its "
@@ -3313,7 +3314,7 @@ msgstr ""
 "（如果有）。"
 
 #. type: Plain text
-#: building.texi:126
+#: building.texi:127
 msgid ""
 "@samp{make check} lists the pieces that did not engrave, with their logs in "
 "@file{build/logs/}, the pieces whose scores lack characters, the composers "
@@ -3331,7 +3332,7 @@ msgstr ""
 "会运行全部检查。"
 
 #. type: Plain text
-#: building.texi:138
+#: building.texi:139
 msgid ""
 "A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
 "LilyPond book of score files of its pieces, which the page of the collection "
@@ -3351,7 +3352,7 @@ msgstr ""
 "开头这样："
 
 #. type: example
-#: building.texi:142
+#: building.texi:143
 #, no-wrap
 msgid ""
 "\\version \"2.26.0\"\n"
@@ -3360,7 +3361,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:146
+#: building.texi:147
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -3370,7 +3371,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:156
+#: building.texi:157
 #, no-wrap
 msgid ""
 "\\bookpart @{\n"
@@ -3386,7 +3387,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:160
+#: building.texi:161
 #, no-wrap
 msgid ""
 "\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
@@ -3395,7 +3396,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:169
+#: building.texi:170
 msgid ""
 "A book names score files rather than pieces, so that it can take the score "
 "of a piece without its parts.  Each score file starts on a new page with the "
@@ -3412,7 +3413,7 @@ msgstr ""
 "不会收入。合订本本身不设置纸张大小。"
 
 #. type: Plain text
-#: building.texi:184
+#: building.texi:185
 msgid ""
 "@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
 "into @file{build/books/@var{key}/@var{key}-a4.pdf} and @file{@var{key}-"
@@ -3440,19 +3441,19 @@ msgstr ""
 "任何乐曲的合订本。"
 
 #. type: Plain text
-#: building.texi:187
+#: building.texi:188
 msgid ""
 "To engrave one book, @code{PIECES_UNDER} names the directories of its pieces:"
 msgstr "要排版单本合订本，用 @code{PIECES_UNDER} 指定其中乐曲所在的目录："
 
 #. type: example
-#: building.texi:190
+#: building.texi:191
 #, no-wrap
 msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:195
+#: building.texi:196
 msgid ""
 "Once make has engraved its pieces, LilyPond also compiles a book by hand in "
 "its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
@@ -3463,7 +3464,7 @@ msgstr ""
 "@file{ftp/} 读取："
 
 #. type: example
-#: building.texi:201
+#: building.texi:202
 #, no-wrap
 msgid ""
 "cd collections/sorop1\n"
@@ -3473,7 +3474,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:215
+#: building.texi:221
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
@@ -3482,17 +3483,26 @@ msgid ""
 "indexes it for search with @uref{https://pagefind.app/, Pagefind}.  The "
 "colors of the website are those of the Modus themes of Emacs, modus-operandi "
 "in the light color scheme and modus-vivendi in the dark one, which "
-"@file{site/modus.el} writes as CSS."
+"@file{site/modus.el} writes as CSS.  The scripts of the website are written "
+"in Rust, in the crate in @file{site/wasm}, which Cargo compiles to "
+"WebAssembly, and @uref{https://wasm-bindgen.github.io/wasm-bindgen/, wasm-"
+"bindgen} writes the JavaScript glue that loads the module.  wasm-opt from "
+"@uref{https://github.com/WebAssembly/binaryen, Binaryen} then makes the "
+"module smaller."
 msgstr ""
 "@samp{make site} 使用 @uref{https://dthompson.dev/projects/haunt.html, "
 "Haunt} 构建网站，依据的是乐曲的元数据，@file{catalog/} 中的作曲家、制谱者、乐"
 "器、风格和曲集，@file{collections/} 中的曲集文件，以及合订本；然后用 "
 "@uref{https://pagefind.app/, Pagefind} 建立搜索索引。网站的配色来自 Emacs 的 "
 "Modus 主题：浅色模式用 modus-operandi，深色模式用 modus-vivendi，CSS 由 "
-"@file{site/modus.el} 生成。"
+"@file{site/modus.el} 生成。网站的脚本用 Rust 编写，即 @file{site/wasm} 中的 "
+"crate：Cargo 把它编译成 WebAssembly，@uref{https://wasm-bindgen.github.io/"
+"wasm-bindgen/, wasm-bindgen} 再生成加载该模块的 JavaScript 胶水代码，之后 "
+"@uref{https://github.com/WebAssembly/binaryen, Binaryen} 中的 wasm-opt 会把模"
+"块进一步缩小。"
 
 #. type: Plain text
-#: building.texi:225
+#: building.texi:231
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3512,7 +3522,7 @@ msgstr ""
 "乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
 
 #. type: Plain text
-#: building.texi:243
+#: building.texi:249
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3546,7 +3556,7 @@ msgstr ""
 "help} 会列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:257
+#: building.texi:263
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3570,7 +3580,7 @@ msgstr ""
 "语言的页面，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:263
+#: building.texi:269
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3583,30 +3593,35 @@ msgstr ""
 "匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
 
 #. type: Plain text
-#: building.texi:276
+#: building.texi:284
 msgid ""
-"The scripts in @file{site/static/js/} are free software under the GNU "
-"General Public License, version 3 or later, as GNU recommends for JavaScript "
-"in @uref{https://www.gnu.org/software/librejs/free-your-javascript.html, "
+"The scripts of the website are free software under the GNU General Public "
+"License, version 3 or later, as GNU recommends for JavaScript in "
+"@uref{https://www.gnu.org/software/librejs/free-your-javascript.html, "
 "Setting Your JavaScript Free}, with a copy of the license in @file{site/"
-"static/js/COPYING}.  Each opens and closes with the @code{@@license} "
-"comments that @uref{https://www.gnu.org/software/librejs/, GNU LibreJS} "
-"reads.  The page @file{javascript/}, which the footer of every page links "
-"to, lists them with the two scripts of Pagefind that the search page loads, "
-"which are under the Expat license, as JavaScript Web Labels, so that LibreJS "
-"runs every script of the website."
+"static/js/COPYING}.  @file{site/static/js/site.js} gives the page the theme "
+"that the visitor chose before the first paint, since the WebAssembly module "
+"loads after it, then loads the module and starts it.  It opens and closes "
+"with the @code{@@license} comments that @uref{https://www.gnu.org/software/"
+"librejs/, GNU LibreJS} reads.  The page @file{javascript/}, which the footer "
+"of every page links to, lists it, the module and its glue, with an archive "
+"of the crate as their source, and the two scripts of Pagefind that the "
+"search page loads, which are under the Expat license, as JavaScript Web "
+"Labels, so that LibreJS runs every script of the website."
 msgstr ""
-"@file{site/static/js/} 中的脚本是自由软件，按照 GNU 在 @uref{https://"
-"www.gnu.org/software/librejs/free-your-javascript.html, Setting Your "
-"JavaScript Free} 中对 JavaScript 的建议，采用 GNU 通用公共许可证第 3 版或更新"
-"版本，许可证副本见 @file{site/static/js/COPYING}。每个脚本的开头和结尾都有 "
-"@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} 读取的 "
-"@code{@@license} 注释。每个页面的页脚都链接到 @file{javascript/} 页面，该页面"
-"以 JavaScript Web Labels 的形式列出这些脚本，以及搜索页面加载的两个 Pagefind "
-"脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
+"网站的脚本是自由软件，按照 GNU 在 @uref{https://www.gnu.org/software/librejs/"
+"free-your-javascript.html, Setting Your JavaScript Free} 中对 JavaScript 的建"
+"议，采用 GNU 通用公共许可证第 3 版或更新版本，许可证副本见 @file{site/static/"
+"js/COPYING}。WebAssembly 模块在首次绘制之后才加载，所以 @file{site/static/js/"
+"site.js} 先在首次绘制之前为页面应用访客选择的主题，再加载并启动该模块。它的开"
+"头和结尾都有 @uref{https://www.gnu.org/software/librejs/, GNU LibreJS} 读取"
+"的 @code{@@license} 注释。每个页面的页脚都链接到 @file{javascript/} 页面，该"
+"页面以 JavaScript Web Labels 的形式列出这个脚本、该模块及其胶水代码（以 "
+"crate 的归档文件作为源代码），以及搜索页面加载的两个 Pagefind 脚本（采用 "
+"Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:290
+#: building.texi:298
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3616,8 +3631,8 @@ msgid ""
 "translation from @file{site/translations/@var{lang}.scm} and leaves the text "
 "in English where it has none, and @code{translate-nodes} puts links into a "
 "translated sentence.  The names of the instruments and the styles go through "
-"@code{translate} too, and so does each message of @file{site/static/js/"
-"search.js}, which the script takes from a data attribute of the search "
+"@code{translate} too, and so does each message of @file{site/wasm/src/"
+"search.rs}, which the module takes from a data attribute of the search "
 "page.  The other data of the catalog, such as the titles of the pieces and "
 "the names of the composers, stays as it is."
 msgstr ""
@@ -3626,12 +3641,12 @@ msgstr ""
 "题按钮旁边都有一个语言菜单，链接到该页面的各个语言版本。页面文本会经过 "
 "@code{translate} 处理：它从 @file{site/translations/@var{lang}.scm} 读取译"
 "文，没有译文的文本保持英文。@code{translate-nodes} 则把链接插入翻译后的句子"
-"中。乐器和风格的名称同样经过 @code{translate} 处理，@file{site/static/js/"
-"search.js} 中的每条提示信息也是如此，脚本从搜索页面的 data 属性中读取它们。乐"
+"中。乐器和风格的名称同样经过 @code{translate} 处理，@file{site/wasm/src/"
+"search.rs} 中的每条提示信息也是如此，模块从搜索页面的 data 属性中读取它们。乐"
 "曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:298
+#: building.texi:306
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3647,7 +3662,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:313
+#: building.texi:321
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

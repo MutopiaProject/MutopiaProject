@@ -122,8 +122,8 @@ keeps the PDFs of each run as the @samp{engraved} artifact.
 @section Formatting
 
 @samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme,
-JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs
-@samp{ly reformat} from @uref{https://pypi.org/project/python-ly/,
+Rust, JavaScript, CSS, and LilyPond files.  For the LilyPond files it
+runs @samp{ly reformat} from @uref{https://pypi.org/project/python-ly/,
 python-ly}, the library behind Frescobaldi, which reindents a file,
 breaks lines at braces, and removes trailing whitespace without changing
 the music.  Then @command{sed} gives each LilyPond file LF line endings,
@@ -153,12 +153,13 @@ as @file{.gitattributes} sets.
 @node Checks
 @section Checks
 
-@samp{nix flake check} fails if a file is not formatted or if ShellCheck
-finds a problem in a shell script.  It also engraves a short score to
-check that LilyPond finds its fonts, tests @command{lint-commits} and
-@command{piece}, builds and checks this manual, and builds five pieces
-and the website around them.  CI runs it on GNU/Linux and macOS for each
-pull request and each push to master.
+@samp{nix flake check} fails if a file is not formatted, if ShellCheck
+finds a problem in a shell script, or if Clippy warns about the scripts
+of the website or one of their tests fails.  It also engraves a short
+score to check that LilyPond finds its fonts, tests
+@command{lint-commits} and @command{piece}, builds and checks this
+manual, and builds five pieces and the website around them.  CI runs it
+on GNU/Linux and macOS for each pull request and each push to master.
 
 CI also runs @command{lint-commits} on the commits of each pull request,
 as described in @ref{Commit messages}.

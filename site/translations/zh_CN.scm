@@ -4,7 +4,7 @@
 ;;; translation.  Text without a pair stays in English.  Each ~a stands for
 ;;; what the English text puts there, in the same order, and each {name}
 ;;; in a message of the search page for the value that
-;;; site/static/js/search.js puts there.  A pair whose English text is a
+;;; site/wasm/src/search.rs puts there.  A pair whose English text is a
 ;;; list of the text and a context, as in ("Source" "code"), translates
 ;;; the text in that context only: instrument and style for the names of
 ;;; the catalog, counted for the noun after a number of results, and code

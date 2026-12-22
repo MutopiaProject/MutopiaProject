@@ -3,3 +3,4 @@
 /build
 /dist
 /engraved
+/site/wasm/target
