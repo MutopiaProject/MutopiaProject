@@ -261,6 +261,26 @@ form of the home page has a button, which opens the search page.
 Pagefind indexes the pages of each language apart, and the search page
 of a language finds the pages in that language.
 
+The page of a piece with a single MIDI file has a player of it, and a
+piece whose MIDI files come in a zip has none.  When the visitor first
+presses its play button, @file{site/wasm/src/player.rs} loads the MIDI
+file, the SoundFont that @code{SOUNDFONT} names, which the site serves
+under @file{audio/}, and a second WebAssembly module, which Cargo
+compiles from the crate in @file{site/wasm/synth} and wasm-opt makes
+faster.  @file{site/static/js/player.js} runs that module in the audio
+thread of the browser, where @uref{https://github.com/sinshu/rustysynth,
+rustysynth} synthesizes the music as it plays, so that the visitor can
+move to another time in the file with one slider and change the tempo
+with another as it plays.  A browser runs audio worklets only on a page
+from HTTPS or from the local host, and shows no player on another page.
+The shell and the build of the flake set @code{SOUNDFONT} to
+@uref{https://www.schristiancollins.com/generaluser.php, GeneralUser
+GS}, whose license allows its distribution.  A build without
+@code{SOUNDFONT} has no players, nor does a build whose @code{FTP_URL},
+the prefix of the links to the files of the pieces, names a host, since
+the browser could load the MIDI files from another host only if that
+host allowed it.
+
 Each page holds speculation rules, with which a browser that supports
 them, such as Chrome, fetches a page of the site when the pointer rests
 on a link to it, so that the page opens faster.  The rules match only
@@ -274,13 +294,14 @@ Setting Your JavaScript Free}, with a copy of the license in
 @file{site/static/js/COPYING}.  @file{site/static/js/site.js} gives the
 page the theme that the visitor chose before the first paint, since the
 WebAssembly module loads after it, then loads the module and starts it.
-It opens and closes with the @code{@@license} comments that
+It and the processor of the player, @file{site/static/js/player.js},
+open and close with the @code{@@license} comments that
 @uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The
 page @file{javascript/}, which the footer of every page links to, lists
-it, the module and its glue, with an archive of the crate as their
-source, and the two scripts of Pagefind that the search page loads,
-which are under the Expat license, as JavaScript Web Labels, so that
-LibreJS runs every script of the website.
+them, the module, its glue, and the module of the synthesizer, with an
+archive of the crates as their source, and the two scripts of Pagefind
+that the search page loads, which are under the Expat license, as
+JavaScript Web Labels, so that LibreJS runs every script of the website.
 
 The website has each page in every language that @file{site/haunt.scm}
 lists: in English at the top of the site, and in another language under

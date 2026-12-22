@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Synthesizer of the player of the MIDI files, which site/site.mk compiles
+# to a WebAssembly module without JavaScript glue
+[package]
+name = "mutopia-synth"
+edition = "2024"
+description = "Synthesizer of the MIDI files of the website of the Mutopia Project"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# Parser of the MIDI files, without the threads of its default features
+midly = { version = "0.5", default-features = false, features = ["alloc"] }
+rustysynth = "1.3"

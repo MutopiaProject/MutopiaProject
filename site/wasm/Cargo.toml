@@ -11,6 +11,11 @@ publish = false
 [lib]
 crate-type = ["cdylib"]
 
+# Synthesizer of the player of the MIDI files, a module of its own, which
+# loads only when a visitor plays a file
+[workspace]
+members = ["synth"]
+
 [dependencies]
 futures-util = { version = "0.3", default-features = false, features = [
   "alloc",
@@ -26,12 +31,21 @@ wasm-bindgen-futures = "0.4"
 [dependencies.web-sys]
 version = "0.3"
 features = [
+  "AudioContext",
+  "AudioContextOptions",
+  "AudioDestinationNode",
+  "AudioNode",
+  "AudioWorklet",
+  "AudioWorkletNode",
+  "AudioWorkletNodeOptions",
+  "BaseAudioContext",
   "CssStyleDeclaration",
   "Document",
   "Element",
   "Event",
   "EventTarget",
   "FormData",
+  "Headers",
   "History",
   "HtmlAnchorElement",
   "HtmlButtonElement",
@@ -40,13 +54,22 @@ features = [
   "HtmlInputElement",
   "HtmlOListElement",
   "HtmlOptionElement",
+  "HtmlOutputElement",
+  "HtmlProgressElement",
   "HtmlSelectElement",
+  "HtmlTimeElement",
   "Location",
   "MediaQueryList",
+  "MessageEvent",
+  "MessagePort",
   "NodeList",
+  "ReadableStream",
+  "ReadableStreamDefaultReader",
+  "Response",
   "Storage",
   "UrlSearchParams",
   "Window",
+  "Worklet",
   "console",
 ]
 
@@ -56,3 +79,10 @@ codegen-units = 1
 lto = true
 opt-level = "z"
 panic = "abort"
+
+# Fastest synthesizer, which plays in real time
+[profile.release.package.mutopia-synth]
+opt-level = 3
+
+[profile.release.package.rustysynth]
+opt-level = 3
