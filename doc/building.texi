@@ -4,9 +4,9 @@
 
 The @file{Makefile} at the root engraves every piece and builds the
 website into @file{dist/}, which is deployed as static files.  It needs
-LilyPond, zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext
-on the @env{PATH}, and miniserve for @samp{make serve}, which the shell
-of the flake provides (@pxref{Shell}):
+LilyPond, zip, Guile, Haunt, Emacs, Pagefind, makeinfo, and po4a with
+gettext on the @env{PATH}, and miniserve for @samp{make serve}, which
+the shell of the flake provides (@pxref{Shell}):
 
 @example
 nix develop --command make --jobs="$(nproc)"
@@ -208,7 +208,10 @@ composers, the typesetters, the instruments, the styles, and the
 collections in @file{catalog/}, the files of the collections in
 @file{collections/}, and the books with
 @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and indexes it
-for search with @uref{https://pagefind.app/, Pagefind}.
+for search with @uref{https://pagefind.app/, Pagefind}.  The colors of
+the website are those of the Modus themes of Emacs, modus-operandi in
+the light color scheme and modus-vivendi in the dark one, which
+@file{site/modus.el} writes as CSS.
 
 The page of a collection shows its description.  The files of
 @file{collections/@var{key}} but its book, the files that LilyPond

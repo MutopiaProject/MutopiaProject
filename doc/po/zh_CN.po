@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-22 04:13-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -3058,14 +3058,15 @@ msgstr "构建曲库与网站"
 msgid ""
 "The @file{Makefile} at the root engraves every piece and builds the website "
 "into @file{dist/}, which is deployed as static files.  It needs LilyPond, "
-"zip, Guile, Haunt, Pagefind, makeinfo, and po4a with gettext on the "
+"zip, Guile, Haunt, Emacs, Pagefind, makeinfo, and po4a with gettext on the "
 "@env{PATH}, and miniserve for @samp{make serve}, which the shell of the "
 "flake provides (@pxref{Shell}):"
 msgstr ""
 "根目录下的 @file{Makefile} 会排版所有乐曲，并把网站以静态文件的形式构建到 "
 "@file{dist/}，用于部署。这个 Makefile 要求 @env{PATH} 中有 LilyPond、zip、"
-"Guile、Haunt、Pagefind、makeinfo，以及 po4a 和 gettext；@samp{make serve} 还"
-"需要 miniserve，这些程序都由 flake 的 shell 提供（参见 @ref{Shell}）："
+"Guile、Haunt、Emacs、Pagefind、makeinfo，以及 po4a 和 gettext；@samp{make "
+"serve} 还需要 miniserve，这些程序都由 flake 的 shell 提供（参见 "
+"@ref{Shell}）："
 
 #. type: example
 #: building.texi:13
@@ -3118,7 +3119,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:296 building.texi:297
+#: building.texi:24 building.texi:299 building.texi:300
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3472,21 +3473,26 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:212
+#: building.texi:215
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
 "in @file{catalog/}, the files of the collections in @file{collections/}, and "
 "the books with @uref{https://dthompson.dev/projects/haunt.html, Haunt}, and "
-"indexes it for search with @uref{https://pagefind.app/, Pagefind}."
+"indexes it for search with @uref{https://pagefind.app/, Pagefind}.  The "
+"colors of the website are those of the Modus themes of Emacs, modus-operandi "
+"in the light color scheme and modus-vivendi in the dark one, which "
+"@file{site/modus.el} writes as CSS."
 msgstr ""
 "@samp{make site} 使用 @uref{https://dthompson.dev/projects/haunt.html, "
 "Haunt} 构建网站，依据的是乐曲的元数据，@file{catalog/} 中的作曲家、制谱者、乐"
 "器、风格和曲集，@file{collections/} 中的曲集文件，以及合订本；然后用 "
-"@uref{https://pagefind.app/, Pagefind} 建立搜索索引。"
+"@uref{https://pagefind.app/, Pagefind} 建立搜索索引。网站的配色来自 Emacs 的 "
+"Modus 主题：浅色模式用 modus-operandi，深色模式用 modus-vivendi，CSS 由 "
+"@file{site/modus.el} 生成。"
 
 #. type: Plain text
-#: building.texi:222
+#: building.texi:225
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3506,7 +3512,7 @@ msgstr ""
 "乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
 
 #. type: Plain text
-#: building.texi:240
+#: building.texi:243
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3540,7 +3546,7 @@ msgstr ""
 "help} 会列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:254
+#: building.texi:257
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3564,7 +3570,7 @@ msgstr ""
 "语言的页面，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:260
+#: building.texi:263
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3577,7 +3583,7 @@ msgstr ""
 "匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
 
 #. type: Plain text
-#: building.texi:273
+#: building.texi:276
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3600,7 +3606,7 @@ msgstr ""
 "脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:287
+#: building.texi:290
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3625,7 +3631,7 @@ msgstr ""
 "曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:295
+#: building.texi:298
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3641,7 +3647,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:310
+#: building.texi:313
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

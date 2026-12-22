@@ -1,7 +1,8 @@
 # Build of the Mutopia Project: the engraved pieces and the website, into
 # $(DIST), ready to deploy as static files.  It needs LilyPond, zip,
-# Guile, Haunt, Pagefind, makeinfo, and po4a with gettext on the PATH,
-# and miniserve for "make serve", which the shell of the flake provides:
+# Guile, Haunt, Emacs, Pagefind, makeinfo, and po4a with gettext on the
+# PATH, and miniserve for "make serve", which the shell of the flake
+# provides:
 #
 #   nix develop --command make --jobs="$(nproc)"
 #

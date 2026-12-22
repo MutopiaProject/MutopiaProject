@@ -11,6 +11,9 @@
         # too.  The setup hook of guile sets GUILE_LOAD_PATH.
         pkgs.guile
         pkgs.haunt
+        # Emacs, whose Modus themes give the colors of the website to
+        # site/modus.el
+        pkgs.emacs-nox
         # Search index of the website
         pkgs.pagefind
         # makeinfo, which builds the manual on the website, and po4a with

@@ -6,6 +6,7 @@
 ;;; with these environment variables:
 ;;;
 ;;;   CATALOG           catalog of the pieces, as site/catalog.scm writes it
+;;;   MODUS_CSS         colors of the Modus themes, which site/modus.el writes
 ;;;   OUT               directory to write the site into
 ;;;   SITE_URL          scheme and host of the site, for full addresses
 ;;;   SITE_PATH         path of the site under its host, ending with a slash
@@ -344,6 +345,8 @@ their licenses."))
                 ;; Light or dark from the first paint, before the stylesheet
                 (meta (@ (name "color-scheme") (content "light dark")))
                 (title ,title " | Mutopia Project")
+                ;; Colors that the stylesheet uses
+                (link (@ (rel "stylesheet") (href ,(url "css/modus.css"))))
                 (link (@ (rel "stylesheet") (href ,(url "css/mutopia.css"))))
                 (script (@ (src ,(url "js/theme.js"))) "")
                 ,@(alternates file-name)
@@ -1073,5 +1076,8 @@ its source."))
                                        `((p (a (@ (href ,web)) ,web)))
                                        '()))))))
        (list feed
+             (lambda (site posts)
+               (list (verbatim-artifact (env "MODUS_CSS" "build/modus.css")
+                                        "css/modus.css")))
              (static-directory "site/static/css" "css")
              (static-directory "site/static/js" "js"))))
