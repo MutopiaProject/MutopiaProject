@@ -399,7 +399,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   e->%N
   -5%F
   c%N
@@ -576,7 +575,6 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r%N
-  \once\override Beam #'positions = #'(-5.4 . -3.4)
   c%N
   -1%F
   f!%N
@@ -1001,7 +999,6 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r%N
-  \once\override Beam #'positions = #'(-1.2 . .8) %% Balken unten am Taktanfang mit Vorzeichen
   e%N
   -1%F
   c'%N
@@ -1572,7 +1569,6 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemUp
   es%N
   -5%F
@@ -2099,7 +2095,6 @@ rechts = \context Staff \relative c'{
   d%N
   -3%F
   % ---- 2. Gruppe:
-  \once\override Beam #'positions = #'(-.7 . .8)
   a'%N
   -5%F
   f%N
@@ -3013,7 +3008,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   d%N
   -5%F
   h%N
@@ -3594,7 +3588,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   \>
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(14.8 . 11.8)
   \stemUp
   h%N
   -5%F
