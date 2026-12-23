@@ -136,10 +136,6 @@ violaTwoMvtI = \relative c
 
 violaTwoMvtII = \relative c'
 {
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8)
-  #(override-auto-beam-setting '(end 1 32 * *) 2 8)
-  #(override-auto-beam-setting '(end 1 24 * *) 1 8)
-  #(override-auto-beam-setting '(end 1 24 * *) 2 8)
   \clef alto
   \key bes \major
   r8 bes(\p d) |
