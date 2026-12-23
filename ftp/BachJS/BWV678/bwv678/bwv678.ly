@@ -90,7 +90,7 @@ sopran = {
     e16 e d c d f! h! a gis fis e d c d c h a e' d c h a h gis!
     a16 e d e f! e d e fis gis a h c8 h d c h a
     %% Takt 30 ==================================================
-    f'!2.~ e~
+    f'!2. e~
     e8 a, h cis d cis d h cis! a cis e
     g!4. e8 cis a d16 cis! d8~ d16 e f g a g f e
     d16 c! h! a h d f e d c h a g a g f g h c d \once \override Beam #'positions = #'( 3.9 . 2.55 ) e g, f e
@@ -193,7 +193,7 @@ alt = {
     g4 e c~ c16 b c d c d c b b c b a
     a4 a8\rest a d c h!4 a\rest a\rest
     a16\rest b' a g a c f e d c h a gis2~ gis8 gis
-    a4~ e\rest e\rest e16\rest dis e fis e8( d) d( cis)
+    a4 e\rest e\rest e16\rest dis e fis e8( d) d( cis)
     c16\rest cis d e d8( c) c( h!) h2.
     %% Takt 50 ==================================================
     b4 a2 as8 g g16 b! a g a8 b
