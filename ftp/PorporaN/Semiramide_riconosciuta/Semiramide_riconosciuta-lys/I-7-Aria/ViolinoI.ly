@@ -51,7 +51,7 @@
     h,8. cis32 d cis8 h cis16 a' gis a gis a gis a |
     h,8. cis32 d cis8 h cis16 e a8 h,8. cis32 d |
     cis16 e a8 h,8. cis32 d cis16 a' a, h h8.\prall a16 |
-    a4 r \cadenzaOn \cadenzaOff
+    \partial 2 a4 r
     \time 6/4
     \key a \minor
     \tempo 4 = 100

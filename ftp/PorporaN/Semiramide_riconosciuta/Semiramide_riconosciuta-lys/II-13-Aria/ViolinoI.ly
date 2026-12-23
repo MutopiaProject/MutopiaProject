@@ -90,7 +90,7 @@
     r fis g8 g, r8 r32 g, as h |
     c8 d es f g g, r8 r32 g as h |
     c8 d es f g g, r4 |
-    r2 \cadenzaOn \cadenzaOff |
+    \partial 2 r2 |
     \time 3/8
     \tempo 4=60
     es''16.\prall d32 es8 fis |
