@@ -604,4 +604,4 @@ pedal = {
       tempoWholesPerMinute = #(ly:make-moment 72 4)
     }
   }
-}y
+}
