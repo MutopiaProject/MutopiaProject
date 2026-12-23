@@ -113,14 +113,14 @@ pianoRightPartIII = \relative b' {
   }
 
   \repeat volta 2 {
-    | \times 2/3 { d16[-.-2 f-.-3 a]-.-1 \noTupletNum d[-.-2 e-. f]-. e[-\prall dis e] e,[ fis gis] }
+    | \times 2/3 { d16[-.-2 f-.-3 a]-.-1 d[-.-2 e-. f]-. e[-\prall dis e] e,[ fis gis] }
     | a4 r
     | \times 2/3 { c,16[-.-2 es-.-3 g]-.-1 c[-. d-. es]-. d[-\prall cis d] d,[ e fis] }
     | g4 r
     | r4 \times 2/3 { e16[(->-1 fis g)] g[-.-2 g-.-1 g]-.-2 }
     | \afterGrace { g8(-\trill } { fis16[ g]) } r8 \times 2/3 { b16[(-4 a g)] g[-.-1 g-.-2 g]-.-1 }
     | \times 2/3 { e'[( b c] e[) d-. c]-. b[-. c-. b]-. \acciaccatura b8-3 a16[(-. g-. fis])-.-2 }
-    | <a, c d fis>4_(^5 <b d g>8_)_2 r \tupletNum
+    | <a, c d fis>4_(^5 <b d g>8_)_2 r
   }
 
   \break
@@ -377,7 +377,7 @@ pianoLeftPartIII = \relative g {
 
   \repeat volta 2 {
     | \times 2/3 {
-      <d d'>16[-. f'-.-4 a]-. \noTupletNum
+      <d d'>16[-. f'-.-4 a]-.
       d[-. e-.-2 f]-. e[-\prall dis e]-1 e,[ fis-3 gis]
     }
     | <a, a'>4 r
@@ -385,7 +385,7 @@ pianoLeftPartIII = \relative g {
     | <g, g'>4 r
     | << { r8 e'[( g c,]) | r d[( g b,]) } \\ { c2_4 | b } >>
     | r8 c[-4 d d]-2
-    | g[ d] g, r \tupletNum
+    | g[ d] g, r
   }
 
   % Var. III
@@ -419,7 +419,7 @@ pianoLeftPartIII = \relative g {
   \repeat volta 2 {
     | \times 2/3 {
       g'16[-5-. bes-4-. d]-. g[-. bes-2-. g-2]-.
-      \noTupletNum fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-.
+      fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-.
     }
     | \times 2/3 { es,[-. g-. bes]-. es[-. g-. es]-4-. d,[-. f-. bes]-. d[-. f-. d]-1-. }
     | \times 2/3 { c,[-. es-. a]-. c[-. es-. c]-. es,[-4-. a-. c]-. es[-2-. g-1-. es]-. }
@@ -444,7 +444,7 @@ pianoLeftPartIII = \relative g {
       g[-. d-2-. \change Staff=lower bes]-. g[-1-. d-2-. bes]-.
     } \stemNeutral
     | \times 2/3 { c[(-3 es a]) c,,[(-5 es a] d,[-5 g bes] d,[ fis a]) }
-    | \times 2/3 { g,[-5-. bes-4-. d]-. g[-. bes-4-. d]-. } g8-. r \tupletNum
+    | \times 2/3 { g,[-5-. bes-4-. d]-. g[-. bes-4-. d]-. } g8-. r
   }
 
   % Var. V

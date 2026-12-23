@@ -30,17 +30,12 @@ sreset = {\stemNeutral \slurNeutral \tieNeutral \phrasingSlurNeutral}
 % don't display the numbers (or brackets) on tuplets
 tupletNumbersOff = {
   \override TupletBracket #'bracket-visibility = ##f
-  \override TupletBracket #'number-visibility = ##f
 }
 
 % reset \tupletNumbersOff
 tupletNumbersOn = {
   \revert TupletBracket #'bracket-visibility
-  \revert TupletBracket #'number-visibility
 }
-
-% display the tuplet number for this next tuplet only
-tupletNumbersOnce = { \once \override TupletBracket #'number-visibility = ##t }
 
 % options for breaking up tuplets
 quarterTuplets = { \set tupletSpannerDuration = #(ly:make-moment 1 4) }
