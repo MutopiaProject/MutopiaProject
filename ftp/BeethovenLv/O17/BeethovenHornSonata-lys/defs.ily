@@ -69,7 +69,7 @@ outlineMvtII =
 
   \mark \default
   s2*8 |
-  s2 \bar "|."
+  s4 \cadenzaOn s8*9 \cadenzaOff s4 \bar "|."
   \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
   \once \override Score.RehearsalMark #'direction = #DOWN
   \once \override Score.RehearsalMark #'font-size = 1
