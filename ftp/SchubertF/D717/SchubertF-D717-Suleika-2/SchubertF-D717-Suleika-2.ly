@@ -117,7 +117,6 @@ TUPBNO = \override TupletBracket #'transparent = ##t
 %----- SUBDIVISION DES BARRES DE LIAISON
 SUBDBEAM = {
   \set subdivideBeams = ##t
-  \set beatLength = #(ly:make-moment 1 4)
 }
 SUBDBEAMNO = \set subdivideBeams = ##f
 %----- OCTAVES: DEBUT ET FIN
