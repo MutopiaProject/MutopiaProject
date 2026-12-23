@@ -204,7 +204,7 @@ pedal = {
     }
     \alternative {
       {
-        e e, e'~ e e, e'~ e e, e'~ gis, gis' e
+        e e, e'~ e e, e'~ e e, e' gis, gis' e
         a8 a, a'~ a a, a'~ a a, a'~ a a, a'
       }
       {
@@ -214,12 +214,12 @@ pedal = {
     e e, e'~ e e, e' a a, a'~ a a, g'!
     %% Takt 10 ==================================================
     fis a fis d' d, fis g g, g'~ g g, g'~
-    g g, g'~ e g e a a, a' d, fis d
+    g g, g' e g e a a, a' d, fis d
     g g, g'~ g g, g'~ g g, g'~  \stemUp g g, a'
     \stemNeutral gis h e, a a, a' e gis! e a a, a'
     dis, fis dis e e, e' a a, a'~ a a, a'~
     %% Takt 15 ==================================================
-    a a, a'~ a a, a'~ a a, a'~ a a, a'~
+    a a, a'~ a a, a'~ a a, a'~ a a, a'
     h, d h a' a, a' gis h e, a a, a'
     dis, fis dis e e, e' a a, a'~ a a, a'~
     a a, a'~ a a, a' ais ais, ais' fis ais fis
