@@ -36,9 +36,6 @@
 
 \currentOpus #"LWV43"
 
-\pageBreakHack
-\pageBreakHack
-
 \markup \fill-line {
   \null
   \center-align {
@@ -77,7 +74,6 @@
   \null
 }
 
-\pageBreakHack
 \pageBreakNext
 \includeScore "AAouverture"
 \include "LWV43/acte1.ily"

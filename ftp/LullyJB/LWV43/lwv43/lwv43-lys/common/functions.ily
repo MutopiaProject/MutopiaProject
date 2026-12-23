@@ -423,53 +423,6 @@ pageBreakNextLetter =
      (*page-break-next* #f)
      break))
 
-%% hack to add page breaks between scores or markups
-
-#(define (page-break-hack parser)
-   (ly:parser-parse-string (ly:clone-parser parser) "
-\\score {
-  { 
-    \\noPageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 \\bar \"\"
-    \\pageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 }
-  \\layout {
-    \\context {
-      \\Staff
-      \\remove Time_signature_engraver
-      \\remove Key_engraver
-      \\remove Clef_engraver
-      \\remove Staff_symbol_engraver
-    }
-  }
-}
-"))
-
-pageBreakHack =
-#(define-music-function (parser location) ()
-   (page-break-hack parser)
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakHackAFour =
-#(define-music-function (parser location) ()
-   (if (not (*use-letter-paper*))
-       (page-break-hack parser))
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakHackLetter =
-#(define-music-function (parser location) ()
-   (if (*use-letter-paper*)
-       (page-break-hack parser))
-   (make-music 'SequentialMusic 'void #t))
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Custos note heads
 custosNote =

@@ -1,4 +1,3 @@
-\pageBreakHack
 \markup \column {
   \act "Ballet des Nations"
 }

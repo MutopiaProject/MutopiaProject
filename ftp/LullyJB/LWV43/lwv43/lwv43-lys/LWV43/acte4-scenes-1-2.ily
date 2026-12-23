@@ -1,5 +1,4 @@
 %%%%%%%%%%%%% Act IV %%%%%%%%%%%%%%%
-\pageBreakHack
 \markup \column {
   \act "ACTE IV"
   \scene "SCENE PREMIÈRE."
