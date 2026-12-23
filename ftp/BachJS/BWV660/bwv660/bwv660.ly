@@ -47,10 +47,6 @@ shifttieup      = { \once \override Tie #'extra-offset = #'( 0 . 0.9 ) }
 right = {
   \new Voice \relative g' {
     \global
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     \clef "treble"
     R1*4
     %% Takt  5 ==================================================
