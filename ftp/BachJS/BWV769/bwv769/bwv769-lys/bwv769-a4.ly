@@ -41,14 +41,6 @@ tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 
 %}
 
 #(set-global-staff-size 18)
-#(define set-script-property (lambda (script property value)
-                               (append! (cdr (assoc script default-script-alist))
-                                        (list (cons property value)))))
-#(set-script-property "mordent"    'avoid-slur 'outside)
-#(set-script-property "prall"      'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-
 halsdown = { \stemDown \tieDown \slurDown }
 halsneutral = { \stemNeutral \tieNeutral \slurNeutral }
 halsup = { \stemUp \tieUp \slurUp}mmrestdown = { \once \override MultiMeasureRest #'staff-position = #-2 }
