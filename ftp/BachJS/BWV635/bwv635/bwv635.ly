@@ -26,10 +26,6 @@ global = {
   \time 2/2
   #(set-accidental-style 'default)
   \override Score.MetronomeMark #'transparent = ##t
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 4 4)
 }
 
 \paper {
