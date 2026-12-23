@@ -49,7 +49,6 @@ inlineScoreTenorClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
@@ -92,7 +91,6 @@ inlineScoreCounterTenorClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
@@ -134,7 +132,6 @@ inlineScoreSopranoClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
