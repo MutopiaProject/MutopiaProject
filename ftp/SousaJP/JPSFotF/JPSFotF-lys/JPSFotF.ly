@@ -786,7 +786,6 @@ altoSaxophoneInEb = \relative c'' {
 
   \key f \major
 
-  #(override-auto-beam-setting '(end 1 8 2 4) 2 4)
   r8 a\p( f a) | r8 f( c f) | r8 a( f a) | r8 f( c f) |
   r8 e( c e) | r8 c( bes c) | r8 a'( f a) | r8 f( c f) |
   r8 d( c d) | r8 d( c g') | r8 a( f a) | r8 f( c f) |
@@ -839,7 +838,6 @@ tenorSaxophoneInBb = \relative c'' {
 
   \key bes \major
 
-  #(override-auto-beam-setting '(end 1 8 2 4) 2 4)
   r8 f\p( d f) | r8 d( bes d) | r8 g( d g) | r8 d( bes d) |
   r8 c( a c) | r8 ees( c ees) | r8 f( d f) | r8 d( bes d) |
   r8 ees( d f) | r8 ees( c f) | r8 f( d f) | r8 d( bes d) |
