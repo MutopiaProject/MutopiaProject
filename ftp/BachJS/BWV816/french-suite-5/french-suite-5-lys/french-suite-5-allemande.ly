@@ -63,7 +63,6 @@ VoiceI =  \relative c'' {
     \once \override NoteHead   #'extra-offset = #'(0.5 . 0)
     \once \override Stem   #'extra-offset = #'(0.5 . 0)
     \once \override Dots   #'extra-offset = #'(0.5 . 0)
-    \once \override Stem   #'stem-end-position = #10
     <d a>8. s16 s2.
     s1*3
     s2. r16 g fis a
