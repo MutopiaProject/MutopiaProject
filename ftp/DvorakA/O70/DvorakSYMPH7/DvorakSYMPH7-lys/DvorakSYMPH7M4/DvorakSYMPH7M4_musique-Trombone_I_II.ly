@@ -36,7 +36,7 @@ SgMdTromboneI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violini"} R1}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violini"} R1}
   \oneMMRNumberOn
 
   \once \override Score.RehearsalMark #'X-offset = #3
@@ -162,7 +162,7 @@ SgMdTromboneI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violino I"} R1 * 2}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violino I"} R1 * 2}
   \oneMMRNumberOn
 
   \mark \default
@@ -199,7 +199,7 @@ SgMdTromboneI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violini"} R1 * 4}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violini"} R1 * 4}
   \oneMMRNumberOn
 
   \bar "||"
@@ -230,7 +230,7 @@ SgMdTromboneI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violini"} R1 * 4}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violini"} R1 * 4}
   \oneMMRNumberOn
 
   c4 \f r cis r
@@ -353,7 +353,7 @@ SgMdTromboneII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violini"} R1}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violini"} R1}
   \oneMMRNumberOn
 
   \once \override Score.RehearsalMark #'X-offset = #3
@@ -423,7 +423,7 @@ SgMdTromboneII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdOboeI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Fl & Ob"} R1 * 5}
+  {s4 * 0 ^\markup { \fontsize #-3 "Fl & Ob"} R1 * 5}
   \oneMMRNumberOn
 
   a4 \f r a r
@@ -481,7 +481,7 @@ SgMdTromboneII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Violini"} R1 * 2}
+  {s4 * 0 ^\markup { \fontsize #-3 "Violini"} R1 * 2}
   \oneMMRNumberOn
 
   \mark \default
@@ -523,7 +523,7 @@ SgMdTromboneII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Vl I"} R1 * 4}
+  {s4 * 0 ^\markup { \fontsize #-3 "Vl I"} R1 * 4}
   \oneMMRNumberOn
 
   \bar "||"
@@ -548,7 +548,7 @@ SgMdTromboneII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMdViolinoI" #UP "treble"
-  {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Vl I"} R1 * 4}
+  {s4 * 0 ^\markup { \fontsize #-3 "Vl I"} R1 * 4}
   \oneMMRNumberOn
 
   a4 \f r g r
