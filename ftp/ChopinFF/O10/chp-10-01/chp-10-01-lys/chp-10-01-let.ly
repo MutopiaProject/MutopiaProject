@@ -314,7 +314,7 @@ OKTplusIpunktVIII = { \once\override Staff.OttavaBracket #'extra-offset = #'(0 .
 
 rechts = \context Staff \relative c'{
   \context Voice = "rechts"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
+  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
   \override GrandStaff.InstrumentName #'font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 1 \hspace #-1 . } }
   \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
@@ -3720,7 +3720,7 @@ rechts = \context Staff \relative c'{
 
 links =  \context Staff \relative c{
   \context Voice = "links"
-  \override NoteColumn #'force-hshift = #0
+  { \override NoteColumn #'force-hshift = #0 }
   \tieDown
   #(Tie 0 -.3 #t)
   <c, c'>1 ~                                       % Takt  1
@@ -3882,7 +3882,7 @@ links =  \context Staff \relative c{
 
 MIDIrechts = \context Staff \relative c'{
   \context Voice = "MIDIrechts"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
+  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
   \override GrandStaff.InstrumentName #'font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 1 \hspace #-1 . } }
   \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
@@ -4358,7 +4358,7 @@ MIDIrechts = \context Staff \relative c'{
 
 MIDIlinks =  \context Staff \relative c{
   \context Voice = "MIDIlinks"
-  \override NoteColumn #'force-hshift = #0
+  { \override NoteColumn #'force-hshift = #0 }
   \tieDown
   #(Tie 0 -.3 #t)
   <<
@@ -4491,7 +4491,7 @@ rPH = { d16\rest\sustainUp }
 
 pedalA = \context Staff \relative c,{
   \context Voice = "pedal"
-  \override Voice.Rest #'transparent = ##t
+  { \override Voice.Rest #'transparent = ##t }
   \override NoteColumn #'force-hshift = #0
   \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
   #(Pedal .9 1 #t) \sPR \Y \halbeNote \viertel %  1
@@ -4595,7 +4595,7 @@ MIDIpedal = \context Staff \relative c,{
 
 rechteDynamik =  \context Staff \relative c{
   \context Voice = "rechteDynamik"
-  \set Staff.midiMinimumVolume = #-.5
+  { \set Staff.midiMinimumVolume = #-.5 }
   \set Staff.midiMaximumVolume = #1
   #(Keil 0 6 #f)
   #(Dynamik 0 6 #f)
@@ -4682,7 +4682,7 @@ rechteDynamik =  \context Staff \relative c{
 
 linkeDynamik =  \context Staff \relative c{
   \context Voice = "linkeDynamik"
-  \set Staff.midiMinimumVolume = #-.5
+  { \set Staff.midiMinimumVolume = #-.5 }
   \set Staff.midiMaximumVolume = #1
   #(Keil 0 -8 #f)
   #(Dynamik 0 -8 #f)

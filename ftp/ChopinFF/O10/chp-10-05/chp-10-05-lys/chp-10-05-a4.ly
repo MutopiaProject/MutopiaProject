@@ -370,7 +370,7 @@ fingerOben = \set fingeringOrientations = #'(up)
 
 rechtsHAUPT = \context Staff \relative c'{
   \context Voice = "rechtsHAUPT"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
+  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
   \override GrandStaff.InstrumentName #'font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 5 \hspace #-1 . } }
   \once\override Score.RehearsalMark #'extra-offset = #'(0 . 8.4)
@@ -3110,7 +3110,7 @@ StaccatoKorrektur = \once\override Script #'X-offset = #.65
 %
 linksHAUPT =  \context Staff \relative c{
   \context Voice = "linksHAUPT"
-  \override Script #'avoid-slur = #'inside
+  { \override Script #'avoid-slur = #'inside }
   \override TextScript #'avoid-slur = #'inside
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%% ----------------------------------------------- ---------
