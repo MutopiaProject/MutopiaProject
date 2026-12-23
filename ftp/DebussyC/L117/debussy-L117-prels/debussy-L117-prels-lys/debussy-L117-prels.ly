@@ -60,7 +60,6 @@
       \hspace #1
       \hspace #1
       \hspace #1
-      \fill-line { \epsfile #X #42 #"./debussy-L117-prels-lys/scroll-top.eps" }
       \hspace #1
       \hspace #1
       \fill-line { \abs-fontsize #41 \bold "Préludes" }
@@ -71,7 +70,6 @@
       \fill-line { \abs-fontsize #22 "Livre 1" }
       \hspace #1
       \hspace #1
-      \fill-line { \epsfile #X #42 #"./debussy-L117-prels-lys/scroll-btm.eps" }
       \hspace #1
       \hspace #1
       \hspace #1
