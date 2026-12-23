@@ -22,14 +22,6 @@ cbNormal = {
   \revert Beam #'length-fraction
 }
 
-beamEight = {
-  \set Score.beatLength = #(ly:make-moment 1 8)
-}
-
-beamFour = {
-  \set Score.beatLength = #(ly:make-moment 1 4)
-}
-
 cbDivide = {
   \set subdivideBeams = ##t
 }
