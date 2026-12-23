@@ -234,18 +234,13 @@ bass = \relative sol {
   \oneVoice r8 mid8 fad sold dod,2_\fermata
 }
 
-#(define letter #f)
-
 \paper {
   between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
 }
 
 \score
 {
-  \new PianoStaff \with {
-    \override VerticalAlignment #'forced-distance =
-    #(cond (letter 11.5) (else 10.5))
-  }
+  \new PianoStaff
   <<
     %#(set-accidental-style 'piano)
     \context Staff = "one" {
