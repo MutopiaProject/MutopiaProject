@@ -1,6 +1,5 @@
 global = { \key c \major \time 3/2 \dynamicUp \autoBeamOff }
 
-dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
 dtHalfDown = { \once\override DynamicText #'extra-offset = #'(0 . -0.5) }
 hpHalfDown = { \once\override Hairpin     #'extra-offset = #'(0 . -0.5) }
 
@@ -24,12 +23,12 @@ sopNotes = {
   %1
   r4 g'4\p c''2\> b' | a'4\! r4 r2 r2 | r4 a'4\mf e''2\> d'' | c''4\! r4 r2 r2 |
   %5
-  r4 c''4\f g''2 f''4( e'') | d''4 r4 \dtDown f''2->\f e''4 d'' | c''4. c''8 c''4 c''\< e'' d''\! | c''2\> b'4\!\p a' c'' b' |
+  r4 c''4\f g''2 f''4( e'') | d''4 r4 f''2->\f e''4 d'' | c''4. c''8 c''4 c''\< e'' d''\! | c''2\> b'4\!\p a' c'' b' |
 
   %9
   a'4 r4 r2 r2 | r2 a'2\p f''4 e'' | e''4.\> d''8 d''4\! r4 r2 | r2 e''4\mf e'' g'' f'' |
   %13
-  f''4.\> e''8 e''4\! \dtDown <c'' e''>4\f\< <c'' f''> <e'' g''>\! | <f'' a''>2\> a'4\! a'\mf\< b' cis''\! |
+  f''4.\> e''8 e''4\! <c'' e''>4\f\< <c'' f''> <e'' g''>\! | <f'' a''>2\> a'4\! a'\mf\< b' cis''\! |
   %15
   d''4 a' f''2\f e''4( d'') | d''4.\> c''8 c''2\! r4 <c'' e''>4\mf |
   %17
@@ -54,24 +53,24 @@ altNotes = {
   %1
   r4 e'4\p a'2\> g' | f'4\! r4 r2 r2 | r4 f'4\mf c''2\> b' | a'4\! r4 r2 r2 |
   %5
-  r4 \dtDown a'4\f e''2 d''4( c'') | a'4 r4 \dtDown d''2->\f c''4 b' | a'4. a'8 a'4 a'\< a' a'\! | a'2\> e'4\!\p e' a' e' |
+  r4 a'4\f e''2 d''4( c'') | a'4 r4 d''2->\f c''4 b' | a'4. a'8 a'4 a'\< a' a'\! | a'2\> e'4\!\p e' a' e' |
 
   %9
   e'4 r4 r2 r2 | r2 f'2\p d''4 c'' | c''4.\> b'8 b'4\! r4 r2 | r2 c''4\mf c'' e'' d'' |
   %13
-  d''4.\> c''8 c''4\! \dtHalfDown\hpHalfDown c''4\f\< c'' c''\! | c''2\> f'4\! \dtDown a'4\mf\< a' a'\! |
+  d''4.\> c''8 c''4\! \dtHalfDown\hpHalfDown c''4\f\< c'' c''\! | c''2\> f'4\! a'4\mf\< a' a'\! |
   %15
-  f'4 f' \dtDown a'2\f g'4( f') | f'4.\> e'8 e'2\! r4 \dtHalfDown <e' g'>4\mf |
+  f'4 f' a'2\f g'4( f') | f'4.\> e'8 e'2\! r4 \dtHalfDown <e' g'>4\mf |
   %17
-  <c' e'>4\< <d' f'>8 <e' g'>\! \hpHalfDown <f' a'>4.\> <f' a'>8 <f' a'>4\! \dtDown <f' a'>\mf |
+  <c' e'>4\< <d' f'>8 <e' g'>\! \hpHalfDown <f' a'>4.\> <f' a'>8 <f' a'>4\! <f' a'>\mf |
   %18
   <d' f'>4 <e' g'>8 <f' a'> <f' a'>4 <f' a'>8\< <e' g'> <d' f'>4\! <e' g'>8 <f' a'> |
   %19
   r4 \dtHalfDown \hpHalfDown <f' a'>8\mf\> <e' g'> <e' g'>4\! r4 \dtHalfDown g'4\f g' |
   %20
-  \hpHalfDown c''4.\> b'8 a'4\! r4 \dtDown a'4\f a' | c''4 b'4 b'4.\> a'8 a'4\! r4 | \dtDown a'4.\f g'8 g'4 g'8\< g'\! b'4. a'8 |
+  \hpHalfDown c''4.\> b'8 a'4\! r4 a'4\f a' | c''4 b'4 b'4.\> a'8 a'4\! r4 | a'4.\f g'8 g'4 g'8\< g'\! b'4. a'8 |
   %23
-  a'4 r4 \dtDown g'4\f f'8 e' f'4\> f'\! | \dtDown a'2->\f g'4 f' f'4.(\> e'8)\! | e'4 r4 r2 r4 f'4\mf |
+  a'4 r4 g'4\f f'8 e' f'4\> f'\! | a'2->\f g'4 f' f'4.(\> e'8)\! | e'4 r4 r2 r4 f'4\mf |
   %26
   d''4 c'' c''\> b'\! r2 | b'2\f\< c''4 d''\! d''4.( c''8) | c''2 c'\p\< d'4 f'\! | g'2\>( g2)\! g2\p ~ | g2 r2 r2 |
 }
@@ -79,22 +78,22 @@ altNotes = {
 tenNotes = {
   \global \clef "G_8"
   %1
-  R1. | r4 f4\p c'2\> b | a4\! r4 r2 r2 | r4 \dtDown a4\mf e'2\> d'\! |
+  R1. | r4 f4\p c'2\> b | a4\! r4 r2 r2 | r4 a4\mf e'2\> d'\! |
   %5
-  c'4 \dtDown a\f a2 b4( c') | d'4 r4 \dtDown a2->\f c'4 f' | e'4. e'8 e'4 e'\< g' f'\! | e'2\> d'4\!\p c' e' d' |
+  c'4 a\f a2 b4( c') | d'4 r4 a2->\f c'4 f' | e'4. e'8 e'4 e'\< g' f'\! | e'2\> d'4\!\p c' e' d' |
 
   %9
-  c'4 r4 <c e>2\p <a c'>4 <g b> | <g b>4.\> <f a>8 <f a>4\! r4 r2 | r2 \dtDown <g b>4\mf <g b> <e' g'> <d' f'> | <d' f'>4.\> <c' e'>8 <c' e'>4\! r4 r2 |
+  c'4 r4 <c e>2\p <a c'>4 <g b> | <g b>4.\> <f a>8 <f a>4\! r4 r2 | r2 <g b>4\mf <g b> <e' g'> <d' f'> | <d' f'>4.\> <c' e'>8 <c' e'>4\! r4 r2 |
   %13
-  r2 r4 c'4\f\< c' <c' e'>\! | <c' f'>2\> c'4\! \dtDown a4\mf\< a a\! | a4 a \dtHalfDown g2\f a4( b) | b4.\> g8 g2\! r2 |
+  r2 r4 c'4\f\< c' <c' e'>\! | <c' f'>2\> c'4\! a4\mf\< a a\! | a4 a \dtHalfDown g2\f a4( b) | b4.\> g8 g2\! r2 |
   %17
   R1. | R1. | r2 r2 e'4\f e' |
   %20
-  c'4.\> d'8 e'4\! r4 e'\f e' | c'4 d' d'4.\> e'8 e'4\! r4 | \dtDown a4.\f c'8 d'4 b8\< b\! b4. d'8 |
+  c'4.\> d'8 e'4\! r4 e'\f e' | c'4 d' d'4.\> e'8 e'4\! r4 | a4.\f c'8 d'4 b8\< b\! b4. d'8 |
   %23
-  e'4 r4 \dtDown a4\f a8 a a4\> a\! | g2->\f a4 b b4.\> g8\! | g4 <c e>4\p <a c'> <g b> <g b>\> <f a>\! |
+  e'4 r4 a4\f a8 a a4\> a\! | g2->\f a4 b b4.\> g8\! | g4 <c e>4\p <a c'> <g b> <g b>\> <f a>\! |
   %26
-  r2 r4 \dtDown <g b>4\mf <e' g'> <d' f'> | <d' f'>4\> <d' f'>\! <c' e'>\< <b d'>\! <b d'>4.( <c' e'>8) | <c' e'>2 a2\p\< b4 c'\! | c'2(\> b)\! c'2\p ~ | c'2 r2 r2 |
+  r2 r4 <g b>4\mf <e' g'> <d' f'> | <d' f'>4\> <d' f'>\! <c' e'>\< <b d'>\! <b d'>4.( <c' e'>8) | <c' e'>2 a2\p\< b4 c'\! | c'2(\> b)\! c'2\p ~ | c'2 r2 r2 |
 }
 
 basNotes = {
@@ -102,24 +101,24 @@ basNotes = {
   %1
   R1. | r4 d4\p a2\> g | f4\! r4 r2 r2 | r4 f4\mf c'2\> b\! |
   %5
-  a4 \dtDown a\f d2 d4( e) | f4 r4 d2->\f e4 g | a4. a8 a4 a\< <d a> <d a>\! | <e a>2\> e4\!\p e <e fis> <e gis> |
+  a4 a\f d2 d4( e) | f4 r4 d2->\f e4 g | a4. a8 a4 a\< <d a> <d a>\! | <e a>2\> e4\!\p e <e fis> <e gis> |
 
   %9
   <a, a>4 r4
   <<
-    { \dynamicUp \dtDown c2\p a4 g | g4._\> f8 f4\! r4 r2 | r2 \dtDown g4\mf g e'4 d' | d'4._\> c'8 c'4\! r4 r2 }
+    { \dynamicUp c2\p a4 g | g4._\> f8 f4\! r4 r2 | r2 g4\mf g e'4 d' | d'4._\> c'8 c'4\! r4 r2 }
     \\
     { r2 r2 | R1. | R1. | R1. }
   >>
   %13
-  r2 r4 \dtDown c'\f\< a g\! | f2\> f4\! \dtHalfDown\hpHalfDown a\mf\< f e\! | d4 d g,2\f g, | c4.\> c8 c2\! r2 |
+  r2 r4 c'\f\< a g\! | f2\> f4\! \dtHalfDown\hpHalfDown a\mf\< f e\! | d4 d g,2\f g, | c4.\> c8 c2\! r2 |
   %17
-  R1. | R1. | r2 r2 \dtDown c'4\f c' |
+  R1. | R1. | r2 r2 c'4\f c' |
 
   %20
-  a4.\> b8 c'4\! r4 \dtDown c'\f c' | a4 b b4.\> c'8 c'4\! r4 | d4.\f e8 g4 g8\< g\! e4. f8 |
+  a4.\> b8 c'4\! r4 c'\f c' | a4 b b4.\> c'8 c'4\! r4 | d4.\f e8 g4 g8\< g\! e4. f8 |
   %23
-  a4 r4 d\f d8 a, d4\> d\! | g,2->\f g,4 g, << { <c, c>2 } { s4.\> s8\! } >> | <c, c>4 \dtDown <c, c>\p <c, c>1 ~ |
+  a4 r4 d\f d8 a, d4\> d\! | g,2->\f g,4 g, << { <c, c>2 } { s4.\> s8\! } >> | <c, c>4 <c, c>\p <c, c>1 ~ |
   %26
   <c, c>4 <c, c> <c, c>1 ~ | <c, c>4\< <c, c> <c, c> <c, c>\! << { <c, c>2 } { s4.\> s8\! } >> | <c, c>2 a,2\p\< g,4 f,\! | e,2(\> g,)\! <c, c>2\p ~ | <c, c>2 r2 r2 |
 }
