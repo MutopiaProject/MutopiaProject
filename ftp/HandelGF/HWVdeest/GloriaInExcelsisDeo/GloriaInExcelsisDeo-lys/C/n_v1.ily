@@ -28,7 +28,7 @@
   h16 a h a gis a fis gis a h gis a h c a h |
   c8 a r a e'2~ |
   e4 r r2 |
-  r8 e_tutti c a r a' f d |
+  r8 e_"tutti" c a r a' f d |
   d4 c8 h c4 h8. a16 |
   a4 r r |
   R2. |
