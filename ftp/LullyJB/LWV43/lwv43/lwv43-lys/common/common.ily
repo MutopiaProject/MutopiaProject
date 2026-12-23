@@ -7,7 +7,6 @@
 \include "common/loop-guile.ily"
 \include "common/figured-bass.ily"
 \include "common/functions.ily"
-\include "common/page-layout.ily"
 
 \layout {
   noindent = 0\mm
@@ -53,11 +52,6 @@
                              "a4"))
 
 \paper {
-  %%$  #(define page-breaking (if precomputed-number-of-lines-per-page
-  %%$                             precomputed-page-breaks
-  %%$                             naive-page-breaks))
-  #(define page-breaking naive-page-breaks)
-
   after-title-space = 0.1 \mm
   before-title-space = 0.1 \mm
   between-title-space = 0.1 \mm
@@ -73,8 +67,6 @@
   left-margin = 15\mm
   right-margin = 15\mm
   #(define line-width (- paper-width (* 30 mm)))
-
-  #(define write-page-layout (ly:get-option 'write-tweaks))
 
   #(define-public book-title (marked-up-title 'balletBookTitleMarkup))
   #(define-public score-title (marked-up-title 'balletScoreTitleMarkup))
