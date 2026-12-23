@@ -1,6 +1,5 @@
 \version "2.11.27"
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
-hpDown = { \once\override Hairpin     #'extra-offset = #'(0 . -1) }
 dtHalfDown = { \once\override DynamicText #'extra-offset = #'(0 . -0.5) }
 hpHalfDown = { \once\override Hairpin     #'extra-offset = #'(0 . -0.5) }
 
@@ -43,9 +42,9 @@ sopNotes = {
 altNotes = {
   \global \clef treble
   %1
-  r2 r4 fis'8\mf fis' | fis'4 fis' fis' e'8 fis' | e'4 e'\p e' e' | e'4 \dtDown \hpDown e'8\mf\< e' e'4 << { a' } { s8 s8\! } >> |
+  r2 r4 fis'8\mf fis' | fis'4 fis' fis' e'8 fis' | e'4 e'\p e' e' | e'4 \dtDown e'8\mf\< e' e'4 << { a' } { s8 s8\! } >> |
   %5
-  \dtDown a'4\f fis'8 fis' a'4 a'8 a' | a'4 \dtDown \hpDown a'8\mf\< a' \dtDown a'4.\!\f a'8 | a'8 r8 fis'4\f fis'4. gis'8 |
+  \dtDown a'4\f fis'8 fis' a'4 a'8 a' | a'4 \dtDown a'8\mf\< a' \dtDown a'4.\!\f a'8 | a'8 r8 fis'4\f fis'4. gis'8 |
   %8
   a'8 r8 g'8\mf fis' g'4. g'8 | fis'8\< fis' e' gis'\! a'4\> fis'8\! r8 | r4 d'8\mf fis' fis'4 fis' |
 
@@ -61,7 +60,7 @@ altNotes = {
   %24
   a'4-> a'8 gis' e' r8 e'\f e' | a'4. a'8 a' a' a' a' | a'2 a'4 r4 |
   %27
-  \dtDown \hpDown a'8\f\< a' a' a' a'4\! g'8 a' | b'4 g' a' g' | a'8 r8 a'8\f a' g' g' g' g' |
+  \dtDown a'8\f\< a' a' a' a'4\! g'8 a' | b'4 g' a' g' | a'8 r8 a'8\f a' g' g' g' g' |
 
   %30
   g'4\> g'8\! r8 r4 g'8\p g' | fis'8 fis' fis' fis' fis'4\> fis'8\! r8 | r4 d'8\p\< cis' d'4\! d' | cis'2.\> d'8\!\p\< d' |
@@ -76,7 +75,7 @@ tenNotes = {
   %1
   r2 r4 d'8\mf <b d'> | <fis cis'>4 <d b>8([ <fis cis'>]) << \context Voice = tenVoice { \voiceOne d'4 \oneVoice } \\ { \voiceTwo b8([ d']) } >> e'8 d' |
   %3
-  <a cis'>4 <a cis'>\p b a | b4 \dtDown \hpDown a8\mf\< gis a4 d'8([ e'])\! |
+  <a cis'>4 <a cis'>\p b a | b4 \dtDown a8\mf\< gis a4 d'8([ e'])\! |
   %5
   \dtHalfDown fis'8([\f e']) d' d' e'4 d'8 d' | e'4 \dtHalfDown \hpHalfDown e'8\mf\< <cis' e'> \dtHalfDown <d' fis'>4.\!\f <d' fis'>8 | <cis' e'>8 r8 <b d'>8\f([ <a cis'>]) <b d'>4. <b d'>8 |
   %8
@@ -108,7 +107,7 @@ tenNotes = {
 basNotes = {
   \global \clef bass
   %1
-  R1 | R1 | r4 a4\p e cis | e8([ d]) \dtDown \hpDown cis8\mf\< b, a,8([ g]) fis([ e])\! |
+  R1 | R1 | r4 a4\p e cis | e8([ d]) \dtDown cis8\mf\< b, a,8([ g]) fis([ e])\! |
   %5
   \dtDown d8([\f a]) b d' a4 fis8 fis | a8([ g]) fis8\mf\< e d4.\!\f d8 | a8 r8 \dtDown b8([\f fis]) b4. e8 |
   %8
@@ -126,12 +125,12 @@ basNotes = {
   %24
   fis4-> e8 e a r8 \dtHalfDown g\f g | fis4. fis8 a a fis fis | a4( fis) a r4 |
   %27
-  \dtDown \hpDown a8\f\< g fis e d([\! c]) b, a, | g,8([ b,]) e([ g]) d'4 b | d'8 r8 d\f d e e e g |
+  \dtDown a8\f\< g fis e d([\! c]) b, a, | g,8([ b,]) e([ g]) d'4 b | d'8 r8 d\f d e e e g |
 
   %30
   e4\> e8\! r8 r4 e8\p e | b,8 b, fis d fis4\> fis8\! r8 | r4 b,8\p\< fis, b,4\! e | a,2.\> b,8\!\p\< d |
   %34
-  cis4\! cis\> fis,8\! r8 \once\override TextScript #'extra-offset = #'(-1.75 . 1) \dtHalfDown \hpHalfDown <fis, cis>8\mf\<_\markup{\dynamic "p"} <fis, cis>\! << \context Voice = basVoice { \voiceOne \hpDown e4(\> d8[ cis]) d2\! \oneVoice } \\ { \autoBeamOff \override Stem #'length = #3.25 fis,2 fis, } >> |
+  cis4\! cis\> fis,8\! r8 \once\override TextScript #'extra-offset = #'(-1.75 . 1) \dtHalfDown \hpHalfDown <fis, cis>8\mf\<_\markup{\dynamic "p"} <fis, cis>\! << \context Voice = basVoice { \voiceOne e4(\> d8[ cis]) d2\! \oneVoice } \\ { \autoBeamOff \override Stem #'length = #3.25 fis,2 fis, } >> |
   %36
   <fis, b,>4\p <fis, cis>8 <fis, d> <fis, cis> r8 <fis, cis>8\p\< <fis, cis> | << \context Voice = basVoice { \voiceOne e4\!( d8) \oneVoice } \\ { \once\override Stem #'length = #3.25 fis,4. } >> <fis, cis>8 << { <fis, d>2 } { s4\> s4\! } >> |
   %38
