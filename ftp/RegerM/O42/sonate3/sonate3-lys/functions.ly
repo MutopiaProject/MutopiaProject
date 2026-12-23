@@ -23,18 +23,6 @@ cbNormal = {
   \revert Beam #'length-fraction
 }
 
-beamSixteen = {
-  \set Score.beatLength = #(ly:make-moment 1 16)
-}
-
-beamEight = {
-  \set Score.beatLength = #(ly:make-moment 1 8)
-}
-
-beamFour = {
-  \set Score.beatLength = #(ly:make-moment 1 4)
-}
-
 cbDivide = {
   \set subdivideBeams = ##t
 }
