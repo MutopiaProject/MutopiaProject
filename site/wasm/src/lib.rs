@@ -3,10 +3,11 @@
 //! Scripts of the website of the Mutopia Project, compiled to WebAssembly.
 //! site/static/js/site.js loads the module and calls [`start`], which runs
 //! the theme button of the header once the browser has parsed the page,
-//! and the search on the search page.
+//! the players of the MIDI files, and the search on the search page.
 
 mod dom;
 mod pagefind;
+mod player;
 mod search;
 mod theme;
 
@@ -20,6 +21,7 @@ use wasm_bindgen::prelude::*;
 pub fn start(import: Function) -> Result<(), JsValue> {
     dom::when_parsed(move |document| {
         dom::report(theme::start(&document));
+        dom::report(player::start(&document));
         if document.get_element_by_id("search-form").is_some() {
             wasm_bindgen_futures::spawn_local(async move {
                 dom::report(search::start(document, import).await);

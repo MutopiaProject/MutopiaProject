@@ -89,6 +89,13 @@ body > header {
   white-space: nowrap;
 }
 
+/* Each part of the player of a MIDI file on one line: the slider of the
+   position with the position and the length, and the slider of the tempo
+   with the tempo */
+[data-midi] > span > span {
+  white-space: nowrap;
+}
+
 /* Current section of the menu and current category of the search */
 [aria-current] {
   color: inherit;

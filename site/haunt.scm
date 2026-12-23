@@ -13,6 +13,8 @@
 ;;;   SITE_PATH         path of the site under its host, ending with a slash
 ;;;   FTP_URL           prefix of the links to the files of the pieces
 ;;;   PAGEFIND_VERSION  version of Pagefind, for the source of its scripts
+;;;   SOUNDFONT         SoundFont of the players of the MIDI files, or
+;;;                     empty for no players
 
 (use-modules (haunt artifact)
              (haunt builder assets)
@@ -41,6 +43,17 @@
 ;; Prefix of the links to the files of the repository on its forge, or
 ;; empty for no such links
 (define source-url (env "SOURCE_URL" ""))
+;; SoundFont that the players synthesize the MIDI files with, or #f for a
+;; build without one
+(define soundfont
+  (let ((file (env "SOUNDFONT" "")))
+    (and (not (string-null? file)) file)))
+;; Whether the pages of the pieces have players and the site serves the
+;; SoundFont under audio/, which needs a SoundFont and the files of the
+;; pieces on the site, since the browser could load the MIDI files from
+;; another host only if that host allowed it
+(define players?
+  (and soundfont (not (string-contains ftp-url "//"))))
 
 ;; Catalog of the pieces, an association list
 (define catalog
@@ -476,6 +489,44 @@ their licenses."))
              ,(translate "raw")))
         '())))
 
+;; Player of the MIDI file of PIECE, after a space, for a single file in a
+;; build with players: a play button, a progress bar of the load of the
+;; SoundFont, and, once the file loads, a slider of the position with the
+;; position and the length, and a slider of the tempo in percent.
+;; site/wasm/src/player.rs shows it.
+(define (player piece)
+  (if (and players? (string-suffix? ".mid" (ref (ref piece 'files) 'midi)))
+      `(" " (span (@ (hidden "")
+                     (data-midi ,(file-url piece 'midi))
+                     (data-sounds ,(url "audio" (basename soundfont)))
+                     (data-synth ,(url "js/mutopia_synth.wasm"))
+                     (data-processor ,(url "js/player.js")))
+                  (button (@ (type "button")
+                             (data-play ,(translate "Play"))
+                             (data-pause ,(translate "Pause")))
+                          ,(translate "Play"))
+                  " " (progress (@ (hidden "")
+                                   (aria-label ,(translate "Loading the sounds"))))
+                  (span (@ (hidden ""))
+                        " " (span (input (@ (type "range") (name "position")
+                                            (aria-label ,(translate "Position"))
+                                            (aria-valuetext "0:00")
+                                            (min "0") (max "0") (step "any")
+                                            (value "0")))
+                                  " " (time (@ (datetime "PT0S")) "0:00")
+                                  " / " (time (@ (datetime "PT0S")) "0:00"))
+                        " " (span (label ,(translate "Tempo")
+                                         ;; Firefox would otherwise restore
+                                         ;; the tempo on a reload, under the
+                                         ;; output of 100%
+                                         " " (input (@ (type "range") (name "tempo")
+                                                       (autocomplete "off")
+                                                       (aria-valuetext "100%")
+                                                       (min "25") (max "200")
+                                                       (step "5") (value "100"))))
+                                  " " (output "100%")))))
+      '()))
+
 (define license-names
   '(("CC0-1.0" . "Public domain (CC0 1.0)")
     ("CC-BY-4.0" . "Creative Commons Attribution 4.0")
@@ -612,7 +663,8 @@ their licenses."))
                                     ,(translate (cdr kind)))
                                  " " ,(ref (ref piece 'files) (car kind))
                                  ", " ,(size-text (ref sizes (car kind)))
-                                 ,@(if (eq? (car kind) 'source) (raw-source piece) '()))))
+                                 ,@(if (eq? (car kind) 'source) (raw-source piece) '())
+                                 ,@(if (eq? (car kind) 'midi) (player piece) '()))))
                      download-labels)))
              (section
               (h2 (@ (data-pagefind-ignore "")) ,(translate "Details"))
@@ -952,6 +1004,8 @@ its source."))
     `(("js/site.js" "GPL-3.0-or-later" ,gpl "js/site.js" ,(url "js/site.js"))
       ("js/mutopia.js" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
       ("js/mutopia_bg.wasm" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
+      ("js/mutopia_synth.wasm" "GPL-3.0-or-later" ,gpl ,crate ,(url crate))
+      ("js/player.js" "GPL-3.0-or-later" ,gpl "js/player.js" ,(url "js/player.js"))
       ("pagefind/pagefind.js" "Expat" ,expat ,release ,tree)
       ("pagefind/pagefind-worker.js" "Expat" ,expat ,release ,tree))))
 
@@ -1086,12 +1140,20 @@ its source."))
                (list (verbatim-artifact (env "MODUS_CSS" "build/modus.css")
                                         "css/modus.css")))
              ;; WebAssembly module of the scripts, its JavaScript glue,
-             ;; and the archive of its source
+             ;; the module of the synthesizer of the MIDI files, and the
+             ;; archive of their source
              (lambda (site posts)
                (map (lambda (file)
                       (verbatim-artifact (string-append (env "WASM" "build/wasm")
                                                         "/" file)
                                          (string-append "js/" file)))
-                    '("mutopia.js" "mutopia_bg.wasm" "mutopia-source.tar.gz")))
+                    '("mutopia.js" "mutopia_bg.wasm" "mutopia_synth.wasm"
+                      "mutopia-source.tar.gz")))
+             ;; SoundFont of the players
+             (lambda (site posts)
+               (if players?
+                   (list (verbatim-artifact soundfont
+                                            (string-append "audio/" (basename soundfont))))
+                   '()))
              (static-directory "site/static/css" "css")
              (static-directory "site/static/js" "js"))))

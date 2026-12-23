@@ -47,6 +47,14 @@ pub fn by_id<T: JsCast>(document: &Document, id: &str) -> Result<T, JsValue> {
         .ok_or_else(|| format!("no element #{id} of the expected type").into())
 }
 
+/// First element under `parent` that `selector` matches, as the type `T`
+pub fn find<T: JsCast>(parent: &Element, selector: &str) -> Result<T, JsValue> {
+    parent
+        .query_selector(selector)?
+        .and_then(|element| element.dyn_into().ok())
+        .ok_or_else(|| format!("no element {selector} of the expected type").into())
+}
+
 /// Value of the data attribute `name` of `element`, or the empty string
 pub fn data(element: &Element, name: &str) -> String {
     element

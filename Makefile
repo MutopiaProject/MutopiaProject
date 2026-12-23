@@ -57,6 +57,10 @@ FTP_URL ?= $(SITE_PATH)ftp
 ifeq ($(origin SOURCE_URL),undefined)
 SOURCE_URL := $(shell build-aux/source-url.sh)
 endif
+# SoundFont with which the players of the piece pages synthesize the MIDI
+# files, served under audio/, or empty for no players.  The shell of the
+# flake sets it to GeneralUser GS.
+SOUNDFONT ?=
 # Engrave only the pieces whose paths hash to the Kth of N shares, as K/N
 SHARD ?= 1/1
 # Directory that "make install" copies $(DIST) into, below DESTDIR
@@ -123,4 +127,4 @@ help: ## Show the targets and variables
 	@printf 'Targets:\n'
 	@sed --quiet --regexp-extended 's/^([a-z-]+):.*## (.*)/  \1\t\2/p' $(MAKEFILE_LIST) | expand --tabs=21
 	@printf '\nVariables, with their values:\n'
-	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SOURCE_URL SHARD PIECES_UNDER SHARDS SERVE_PORT prefix LILYPOND_VERSION,printf '  %-19s%s\n' '$(v)' '$($(v))';)
+	@$(foreach v,DIST BUILD SITE_URL SITE_PATH FTP_URL SOURCE_URL SOUNDFONT SHARD PIECES_UNDER SHARDS SERVE_PORT prefix LILYPOND_VERSION,printf '  %-19s%s\n' '$(v)' '$($(v))';)

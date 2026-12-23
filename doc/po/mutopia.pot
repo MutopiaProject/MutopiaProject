@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 07:23-0800\n"
+"POT-Creation-Date: 2026-12-22 17:08-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2693,7 +2693,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:25 building.texi:307 building.texi:308
+#: building.texi:25 building.texi:328 building.texi:329
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -3030,7 +3030,30 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:269
+#: building.texi:283
+msgid ""
+"The page of a piece with a single MIDI file has a player of it, and a piece "
+"whose MIDI files come in a zip has none.  When the visitor first presses its "
+"play button, @file{site/wasm/src/player.rs} loads the MIDI file, the "
+"SoundFont that @code{SOUNDFONT} names, which the site serves under "
+"@file{audio/}, and a second WebAssembly module, which Cargo compiles from "
+"the crate in @file{site/wasm/synth} and wasm-opt makes faster.  "
+"@file{site/static/js/player.js} runs that module in the audio thread of the "
+"browser, where @uref{https://github.com/sinshu/rustysynth, rustysynth} "
+"synthesizes the music as it plays, so that the visitor can move to another "
+"time in the file with one slider and change the tempo with another as it "
+"plays.  A browser runs audio worklets only on a page from HTTPS or from the "
+"local host, and shows no player on another page.  The shell and the build of "
+"the flake set @code{SOUNDFONT} to "
+"@uref{https://www.schristiancollins.com/generaluser.php, GeneralUser GS}, "
+"whose license allows its distribution.  A build without @code{SOUNDFONT} has "
+"no players, nor does a build whose @code{FTP_URL}, the prefix of the links "
+"to the files of the pieces, names a host, since the browser could load the "
+"MIDI files from another host only if that host allowed it."
+msgstr ""
+
+#. type: Plain text
+#: building.texi:289
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3040,7 +3063,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:284
+#: building.texi:305
 msgid ""
 "The scripts of the website are free software under the GNU General Public "
 "License, version 3 or later, as GNU recommends for JavaScript in "
@@ -3049,17 +3072,18 @@ msgid ""
 "@file{site/static/js/COPYING}.  @file{site/static/js/site.js} gives the page "
 "the theme that the visitor chose before the first paint, since the "
 "WebAssembly module loads after it, then loads the module and starts it.  It "
-"opens and closes with the @code{@@license} comments that "
+"and the processor of the player, @file{site/static/js/player.js}, open and "
+"close with the @code{@@license} comments that "
 "@uref{https://www.gnu.org/software/librejs/, GNU LibreJS} reads.  The page "
-"@file{javascript/}, which the footer of every page links to, lists it, the "
-"module and its glue, with an archive of the crate as their source, and the "
-"two scripts of Pagefind that the search page loads, which are under the "
-"Expat license, as JavaScript Web Labels, so that LibreJS runs every script "
-"of the website."
+"@file{javascript/}, which the footer of every page links to, lists them, the "
+"module, its glue, and the module of the synthesizer, with an archive of the "
+"crates as their source, and the two scripts of Pagefind that the search page "
+"loads, which are under the Expat license, as JavaScript Web Labels, so that "
+"LibreJS runs every script of the website."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:298
+#: building.texi:319
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3076,7 +3100,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:306
+#: building.texi:327
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3087,7 +3111,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:321
+#: building.texi:342
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "

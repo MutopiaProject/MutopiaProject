@@ -70,7 +70,7 @@ LILYPOND_VARS := $(BUILD)/lilypond.vars
 EMACS_VARS := $(BUILD)/emacs.vars
 RUST_VARS := $(BUILD)/rust.vars
 catalog_vars := $(LILYPOND_VERSION) $(PIECES) $(BOOKS)
-site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL) $(SOURCE_URL)
+site_vars := $(SITE_URL) $(SITE_PATH) $(FTP_URL) $(SOURCE_URL) $(SOUNDFONT)
 lilypond_vars := $(LILYPOND_VERSION) $(LILYPOND_HASH)
 emacs_vars := $(shell emacs --version 2>/dev/null | sed --quiet 1p)
 rust_vars := $(shell rustc --version 2>/dev/null) $(shell wasm-bindgen --version 2>/dev/null) \
@@ -167,25 +167,31 @@ $(MODUS_CSS): site/modus.el $(EMACS_VARS)
 	mv -- $@.tmp $@
 
 # Scripts of the website: the WebAssembly module that Cargo compiles from
-# the crate in site/wasm, and the JavaScript glue that wasm-bindgen
-# writes to load it.  Cargo builds again what the crate needs.  wasm-opt
-# from Binaryen then makes the module smaller and strips it, which Cargo
-# does not, since wasm-bindgen reads the features of the module from a
-# section that stripping removes.
+# the crate in site/wasm, the JavaScript glue that wasm-bindgen writes to
+# load it, and the module of the synthesizer of the MIDI files that Cargo
+# compiles from the crate in site/wasm/synth, which site/static/js/player.js
+# loads without glue.  Cargo builds again what the crates need.  wasm-opt
+# from Binaryen then makes the module of the scripts smaller and the
+# synthesizer faster, and strips them, which Cargo does not, since
+# wasm-bindgen reads the features of the module from a section that
+# stripping removes.
 WASM := $(BUILD)/wasm
-WASM_FILES := $(WASM)/mutopia.js $(WASM)/mutopia_bg.wasm
-CRATE := $(sort site/wasm/Cargo.toml site/wasm/Cargo.lock $(shell find site/wasm/src -type f))
+WASM_FILES := $(WASM)/mutopia.js $(WASM)/mutopia_bg.wasm $(WASM)/mutopia_synth.wasm
+CRATE := $(sort site/wasm/Cargo.toml site/wasm/Cargo.lock \
+	   $(shell find site/wasm/src site/wasm/synth -type f))
 
 $(WASM_FILES) &: $(CRATE) $(RUST_VARS)
-	cargo build --manifest-path=site/wasm/Cargo.toml --locked --release \
+	cargo build --manifest-path=site/wasm/Cargo.toml --locked --release --workspace \
 	  --target=wasm32-unknown-unknown --target-dir=$(BUILD)/cargo
 	wasm-bindgen --target=web --no-typescript --out-dir=$(WASM) \
 	  $(BUILD)/cargo/wasm32-unknown-unknown/release/mutopia.wasm
 	wasm-opt -Oz --strip-debug --strip-producers --output=$(WASM)/mutopia_bg.wasm \
 	  $(WASM)/mutopia_bg.wasm
+	wasm-opt -O3 --strip-debug --strip-producers --output=$(WASM)/mutopia_synth.wasm \
+	  $(BUILD)/cargo/wasm32-unknown-unknown/release/mutopia_synth.wasm
 
-# Source of the WebAssembly module, which the page of the licenses of
-# the scripts links to: the crate with the license of the scripts, in an
+# Source of the WebAssembly modules, which the page of the licenses of
+# the scripts links to: the crates with the license of the scripts, in an
 # archive that is the same for the same files
 WASM_SOURCE := $(WASM)/mutopia-source.tar.gz
 
@@ -221,21 +227,23 @@ SEARCHED := piece,composer,instrument,style,collection,typesetter
 # go beside its English page, to which the links of its description lead
 # from the page in every language, and the PDFs of its book, if it
 # engraved.  doc/po/ changes when a translation of the manual comes or
-# goes.
+# goes.  The files in $(DIST) take the usual modes, since a read-only file
+# such as the SoundFont from the Nix store would stop a second make
+# install.
 $(DIST)/index.html: $(CATALOG) $(MODUS_CSS) $(WASM_FILES) $(WASM_SOURCE) \
-		    $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) $(MANUAL_HTML) doc/po/. \
+		    $(SITE_VARS) $(SITE_SOURCES) $(SITE_DIRS) $(MANUAL_HTML) doc/po/. $(SOUNDFONT) \
 		    $(COLLECTION_FILES) $(COLLECTION_IMAGES) $(COLLECTION_DIRS)
 	rm --recursive --force -- $(BUILD)/site
 	CATALOG=$(CATALOG) MODUS_CSS=$(MODUS_CSS) WASM=$(WASM) OUT=$(BUILD)/site \
 	  SITE_URL='$(SITE_URL)' SITE_PATH='$(SITE_PATH)' FTP_URL='$(FTP_URL)' \
-	  SOURCE_URL='$(SOURCE_URL)' PAGEFIND_VERSION='$(PAGEFIND_VERSION)' \
+	  SOURCE_URL='$(SOURCE_URL)' PAGEFIND_VERSION='$(PAGEFIND_VERSION)' SOUNDFONT='$(SOUNDFONT)' \
 	  haunt build --config=site/haunt.scm
 	$(foreach f,$(COLLECTION_FILES) $(COLLECTION_IMAGES),mkdir --parents -- $(call page-dir,$(f)) && cp -- $(f) $(call page-dir,$(f));)
 	$(foreach k,$(BOOKS),[[ ! -d $(BOOKS_DIR)/$(k) ]] || \
 	  { mkdir --parents -- $(BUILD)/site/collection/$(k) && cp -- $(BOOKS_DIR)/$(k)/*.pdf $(BUILD)/site/collection/$(k)/; };)
 	mkdir --parents -- $(DIST)/ftp
 	find $(DIST) -mindepth 1 -maxdepth 1 ! -name ftp -exec rm --recursive --force -- {} +
-	cp --recursive -- $(BUILD)/site/. $(DIST)/
+	cp --recursive --no-preserve=mode -- $(BUILD)/site/. $(DIST)/
 	pagefind --site $(DIST) --glob '{{$(SEARCHED)},*/{$(SEARCHED)}}/**/*.html' --quiet
 
 .PHONY: site

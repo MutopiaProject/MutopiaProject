@@ -7,6 +7,10 @@
       # sandbox, where it cannot download them
       cargoDeps = pkgs.rustPlatform.importCargoLock { lockFile = ../site/wasm/Cargo.lock; };
 
+      # SoundFont with which the players of the website synthesize the MIDI
+      # files
+      soundfont = "${pkgs.soundfont-generaluser-gs}/share/soundfonts/GeneralUser-GS.sf2";
+
       # Programs that the Makefile at the root runs
       programs = [
         config.packages.lilypond
@@ -20,8 +24,8 @@
         pkgs.emacs-nox
         # Rust, which compiles the scripts of the website in site/wasm to
         # WebAssembly and links them with lld, wasm-bindgen, which writes
-        # their JavaScript glue, and wasm-opt from Binaryen, which makes
-        # the module smaller.  wasm-bindgen-cli has the version of the
+        # their JavaScript glue, and wasm-opt from Binaryen, which
+        # optimizes the modules.  wasm-bindgen-cli has the version of the
         # wasm-bindgen crate in site/wasm/Cargo.lock.
         pkgs.cargo
         pkgs.rustc
@@ -75,6 +79,7 @@
           nativeBuildInputs = programs ++ [ pkgs.rustPlatform.cargoSetupHook ];
           inherit cargoDeps;
           cargoRoot = "site/wasm";
+          env.SOUNDFONT = soundfont;
 
           __structuredAttrs = true;
           strictDeps = true;
@@ -117,8 +122,9 @@
         ];
       };
 
-      # Clippy on the scripts of the website, which fails on a warning, and
-      # their tests, which run on the build platform
+      # Clippy on the scripts of the website and the synthesizer of their
+      # player, which fails on a warning, and their tests, which run on the
+      # build platform
       checks.scripts = pkgs.stdenv.mkDerivation {
         name = "mutopia-scripts";
         src = lib.fileset.toSource {
@@ -133,9 +139,9 @@
         ];
         inherit cargoDeps;
         buildPhase = ''
-          cargo clippy --locked --target=wasm32-unknown-unknown -- --deny warnings
-          cargo clippy --locked --tests -- --deny warnings
-          cargo test --locked
+          cargo clippy --locked --workspace --target=wasm32-unknown-unknown -- --deny warnings
+          cargo clippy --locked --workspace --tests -- --deny warnings
+          cargo test --locked --workspace
         '';
         installPhase = ''
           touch $out
@@ -147,5 +153,6 @@
         pkgs.miniserve
         pkgs.clippy
       ];
+      shell.env.SOUNDFONT = soundfont;
     };
 }
