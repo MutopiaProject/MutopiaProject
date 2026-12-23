@@ -9,10 +9,6 @@ global = {
   \time 2/2 \key d \minor
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \override TupletBracket #'transparent = ##t
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
-  #(override-auto-beam-setting '(end * * * *) 4 4)
   %\set Staff.midiInstrument = "harpsichord"
 }
 
