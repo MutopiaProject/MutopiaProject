@@ -66,7 +66,7 @@ upper = \relative c' {
   | <g cs fs>2. _\ffsf \fermata
   |
   <<
-    { \forceShiftOn \slurAdjustOne d'2. _( | b2. ) }
+    { \slurAdjustOne d'2. _( | b2. ) }
     \\
     { \forceShiftOff <fs _~ fs' ^~>2. _\dimin | q _\pdim }
 
