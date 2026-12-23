@@ -60,7 +60,7 @@ oboea = \relative {
   %bar 127
   r8 << { \tri bes8 bes bes bes\trill( aes) aes\trill( g) } \\ { g g g g_\trill( f) f_\trill( ees) } >> R1
   r8 << { \tri f8 f f f\trill( ees) ees\trill( d) } \\ { \tri d d d d_\trill( c) c_\trill( bes) } >> R1
-  r8 << { \tri ees8 ees ees ees\trill( d) d\trill( c) } \\ { \tri c c c c_\trill( bes) bes_\trill( a) } >>  \once \override TextScript #' extra-offset = #'(-1 . 1) f'1^\markup{ a2 }~f~f4 r4 r2
+  r8 << { \tri ees8 ees ees ees\trill( d) d\trill( c) } \\ { \tri c c c c_\trill( bes) bes_\trill( a) } >>  \once \override TextScript #'extra-offset = #'(-1 . 1) f'1^\markup{ a2 }~f~f4 r4 r2
   R1 R1 <f f,>4\f <f f,>8. <f f,>16 <f f,>4 <f f,> <f f,>1\p~<f f,>~<f f,>2 r2
   %bar 140
   R1*7  <f d>1\p~<f d> R1 R1 \tutti
@@ -69,7 +69,7 @@ oboea = \relative {
   << { \once \override Voice.MultiMeasureRest #'staff-position = #7 R1 f2^\p( ees) } \\ { f\p( ees) d( c) } >> <d bes>4 <bes' d,>2\f <bes d,>4
   %bar 160
   <bes d,>2 r2\fermata \tutti
-  <f d>1 <f ees>1 << { f4. g8^\trill } \\ { d8 f4 g8 } >> \once \override TextScript #' extra-offset = #'(0 . 1) f4.^\markup{ a2} bes8 \set doubleSlurs =##f
+  <f d>1 <f ees>1 << { f4. g8^\trill } \\ { d8 f4 g8 } >> \once \override TextScript #'extra-offset = #'(0 . 1) f4.^\markup{ a2} bes8 \set doubleSlurs =##f
   a\fp( bes a g f g f ees) d\fp( g f ees d ees d c) bes4 r4 r2
   <f' d>2\f \grace <f d>16 <ees c>4 \grace <d bes>16 <c a>4 << { bes } \\ { bes } >> r4 <bes' bes,> <bes bes,>
   <bes bes,> r4 <bes bes,> <bes bes,> <bes bes,> <bes d,> << { bes, } \\ { bes } >> r4
