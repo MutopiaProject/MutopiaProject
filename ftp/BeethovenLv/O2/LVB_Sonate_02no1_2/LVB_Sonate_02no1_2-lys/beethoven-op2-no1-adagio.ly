@@ -195,7 +195,7 @@ upperStaffA =   \relative c' {
   | \oneVoice f4-4( e32-.)  % shown as 16th in source
   c32-.(\( d-. e-. f-1-. g-. a-. bes-.) c b-3 c d c bes a g
   | f8-2\) r c16\finger "1  "\(\pp^\txtNatTurnC d32-.-2( e-. f-.-1 g-. a-. bes!-.) c b-3 c d c bes a g-1
-  | g4.-3 \textUnderSlur g16.\finger "1  "^\txtSharpTurnE\< a32-3\! c16-5\> bes g-2 e\!
+  | g4.-3 g16.\finger "1  "^\txtSharpTurnE\< a32-3\! c16-5\> bes g-2 e\!
   %60
   | <e g>4-2-4\pp f8\) r r4
   | <g e c bes g>8-. r <f c a>-. r8*3\fermata
