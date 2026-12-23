@@ -48,7 +48,7 @@ LessonXXIUpper = \relative c''{
     d4-1 d'8-5 cis b a g fis-2|
     <<
       {s2. s8^\turn s8|}\\
-      {\grace s8_\f e2^\markup{\finger 1} e4.^\markup{\finger 3}-\tweak #'stencil ##f \turn e8^\markup{\finger 1}|}
+      {e2_\f^\markup{\finger 1} e4.^\markup{\finger 3}-\tweak #'stencil ##f \turn e8^\markup{\finger 1}|}
     >>
     fis8-2 a-3 d-5 a-3 b-5 fis-2 g-4 e-2|d2-1 \grace fis16-3 e8-2 d-1 e-2 fis-3|
     %LINE 3

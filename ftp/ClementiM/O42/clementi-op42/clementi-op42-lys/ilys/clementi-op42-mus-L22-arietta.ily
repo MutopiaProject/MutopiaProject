@@ -38,7 +38,7 @@ LessonXXIIUpper = \relative c''{
         \revert NoteHead #'font-size
         \cadenzaOff
       }\\{
-        \grace s16\fz d2^\markup{\finger 3}^\fermata
+        d2\fz^\markup{\finger 3}^\fermata
       }
     >>
     \pageBreak
