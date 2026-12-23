@@ -10,30 +10,6 @@ namedStaff = #(define-music-function (parser location name music) (string? ly:mu
   }
                 #})
 
-%% Are we in a toplevel file?
-%#(define istop (lambda (parser location) (let* (
-#(define (istop parser location) (let* (
-                                         (filename (car (ly:input-file-line-char-column location)))
-                                         (output (ly:parser-output-name parser))
-                                         (outlen (string-length output)))
-                                   (or
-                                    (string=? filename output)
-                                    (and
-                                     (> (string-length filename) outlen)
-                                     (char=? #\. (string-ref filename outlen))
-                                     (string=? output (substring filename 0 outlen))
-                                     )
-                                    )
-                                   ))
-
-%% Returns the music expression only if this is the toplevel file
-iftop = #(define-music-function (parser location music) (ly:music?)
-           (if (istop parser location) music (make-music 'SequentialMusic 'void #t)))
-
-%% Returns the music expression only if this is not the toplevel file
-ifntop = #(define-music-function (parser location music) (ly:music?)
-            (if (istop parser location) (make-music 'SequentialMusic 'void #t) music))
-
 %% Tags the music expression with #'midi
 ifmidi = #(define-music-function (parser location music) (ly:music?)
             #{ \tag #'midi $music #})
