@@ -330,7 +330,7 @@ violinOneMvtIV = \relative c'
   c-. d-. ees-. f-. |
   g\ff r ees,4~\sf |
   ees bes~ |
-  bes' bes~ |
+  bes bes'~ |
   bes bes~ |
   bes bes~ |
   bes ees~ |

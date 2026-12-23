@@ -86,7 +86,7 @@ hornThreeMvtII = \relative c''
   e r r4 |
   r f'4~\sf |
   f d~ |
-  e8 e e4~ |
+  d8 e e4~ |
   e8 e, g e |
   R2*4 |
   r8 g-. g-. g-. |
