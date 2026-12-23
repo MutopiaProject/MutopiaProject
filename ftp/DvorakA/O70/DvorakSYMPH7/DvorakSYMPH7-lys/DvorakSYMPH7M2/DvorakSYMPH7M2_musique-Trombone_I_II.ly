@@ -37,7 +37,7 @@ SgMbTromboneI = \relative c' {
   r4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMbCornoII" #UP {s4 * 0 -\tweak #'extra-offset #'(-1 . -1.3 )^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
+  \cueDuring #"scoreSgMbCornoII" #UP {s4 * 0 ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4}
   \oneMMRNumberOn
 
   <<{a2. ~}{\rightDynamic s4 \fp \> s4 s8 s16 s16 \!}>>
@@ -135,7 +135,7 @@ SgMbTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMbCornoII" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+    s4 * 0
     ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
   }
   \oneMMRNumberOn
