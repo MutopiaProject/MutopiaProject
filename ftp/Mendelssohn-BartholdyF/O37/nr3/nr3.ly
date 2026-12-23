@@ -37,17 +37,7 @@ hideBrackets = { \override TupletBracket #'bracket-visibility = ##f }
 showTripletNumber = { \override TupletNumber #'transparent = ##f }
 hideTripletNumber = { \override TupletNumber #'transparent = ##t }
 triolen      = {
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
-  #(override-auto-beam-setting '(end * * * *) 4 4)
   \hideTripletNumber
-}
-duolen       = {
-  #(revert-auto-beam-setting '(end * * * *) 1 4)
-  #(revert-auto-beam-setting '(end * * * *) 2 4)
-  #(revert-auto-beam-setting '(end * * * *) 3 4)
-  #(revert-auto-beam-setting '(end * * * *) 4 4)
 }
 
 global = {
@@ -58,10 +48,6 @@ global = {
   \hideBrackets
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \override BreathingSign #'text = #(make-musicglyph-markup "scripts.caesura")
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 4 4)
 }
 
 #(set-default-paper-size "a4" 'landscape)
@@ -169,7 +155,7 @@ rechtsa = {
       \triolen \stemUp e8 c h a h c e, c' h a h c
       \neutral f8 c h a h c d c h f' d h
       %% Takt 70 ==================================================
-    } \duolen e4 r r2
+    } e4 r r2
     <e cis b g>4 r <d a> f\rest
     \times 2/3 {
       \triolen <a d,>8 f! e d e f a, f' e d e f
@@ -185,7 +171,7 @@ rechtsa = {
       e'8 c h a h c e d c h c d
       e8 c h a h c d, c' h a h c
       d,8 gis a h a gis f' d h d h gis
-    } \duolen a4 c h gis
+    } a4 c h gis
     \halsup a4 c f2~
     %% Takt 85 ==================================================
     f4 e h c8 d
@@ -194,7 +180,7 @@ rechtsa = {
     s4 \times 2/3 {
       \triolen e8 f e d e f c! e f
       h,8 e f d e f c e f a, e' f
-    } \duolen
+    }
     %% Takt 90 ==================================================
     \neutral h,8 f' e d c h a gis
     \halsup a4( c h gis)
@@ -217,7 +203,7 @@ rechtsa = {
       %% Takt 105 =================================================
       \hideTripletNumber a8 f e d e f a g f e f g
       a8 g fis
-    } \duolen c'16 a g fis es' c b! a c a g fis
+    } c'16 a g fis es' c b! a c a g fis
     \stemUp a16 fis es d \stemDown es \staffdown \stemUp c a g fis g a b c \staffup \stemDown d e fis!
     \neutral g8 r d'16 c h a g a h c d e fis g
     g,8 r d16 c b! a g a b c d e fis g
@@ -325,7 +311,7 @@ rechtsb = {
       \hideTripletNumber c8 a g f g a c b a g a b
       c8 a g f g a c, a' g f g a
       fis8 a b c b a \neutral es' c a fis' d c
-    } \duolen b2 r
+    } b2 r
     %% Takt 65 ==================================================
     s1*15
     %% Takt 80 ==================================================
@@ -340,7 +326,7 @@ rechtsb = {
       \triolen c8 h a cis b a d h a e' b a
       f'8 b, a a' h, a g' c,! a e' cis a
       f'8( e d
-    } \duolen e4 d c
+    } e4 d c
     h4 d c a)
     %% Takt 90 ==================================================
     s1
@@ -359,7 +345,7 @@ rechtsb = {
       \triolen \showTripletNumber e8 c h \tupletDown a h c \neutral e, c' h a h c
       \hideTripletNumber e8 c h a h c e d c h c d
       e8 d cis
-    } \duolen g'16 e d cis b'! g f e g e d cis
+    } g'16 e d cis b'! g f e g e d cis
     e16 cis b! a b g e d cis d e f g a h cis!
     \stemUp d8 s s4 s2
     %% Takt 105 =================================================
@@ -606,13 +592,13 @@ linksb = {
       \hideTripletNumber d8 b a g a b d c b a b c
       d8 h a g a h d, h' a g a h
       gis8 h c d c h f' d h \staffup \halsdown gis' e d
-    } \duolen c2 \staffdown \neutral r
+    } c2 \staffdown \neutral r
     <f c a>4 r <f d h> r
     %% Takt 70 ==================================================
     \times 2/3 {
       \triolen <g b,!>8 e d cis d e g, e' d cis d e
       b8 cis d e d cis fis d a \staffup \halsdown a' fis d
-    } \duolen \staffdown \neutral a4 r r2
+    } \staffdown \neutral a4 r r2
     <e' d h>4 r <e cis a> r
     \clef "treble" d2 c!
     %% Takt 75 ==================================================
@@ -630,7 +616,7 @@ linksb = {
       a8 c h a h c d, c' h a gis a
       %% Takt 85 ==================================================
       d8 e d c h a gis h a gis fis e
-    } \duolen
+    }
     a4( b! h cis
     d4 f e cis)
     d4( c! h a
@@ -897,10 +883,6 @@ fugaglobal = {
   \hideBrackets
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \override BreathingSign #'text = #(make-musicglyph-markup "scripts.caesura")
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 4 4)
 }
 
 fugasopran = {
