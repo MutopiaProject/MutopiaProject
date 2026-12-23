@@ -740,7 +740,7 @@ violinTwoMvtI = \relative c''
     <f bes,> |
   }
   <g bes,>4\p r r |
-  << ees,~ {s4\< s\> s\!} >> |
+  << ees,2.~ {s4\< s\> s\!} >> |
   ees4( bes') bes-.( |
   bes-. bes-. bes-.) |
   \crescTextCresc

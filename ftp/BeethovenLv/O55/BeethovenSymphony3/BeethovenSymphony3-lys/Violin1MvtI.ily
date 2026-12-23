@@ -745,7 +745,7 @@ violinOneMvtI = \relative c'''
     d
   } |
   ees4\p r r |
-  << ees,~ {s4\< s\> s\!} >> |
+  << ees,2.~ {s4\< s\> s\!} >> |
   ees4( bes') bes-.( |
   bes-. bes-. bes-.) |
   \crescTextCresc
