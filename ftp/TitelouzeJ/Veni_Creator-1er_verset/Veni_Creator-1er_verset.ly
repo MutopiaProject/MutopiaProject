@@ -120,7 +120,7 @@ alto =  \context Voice = "two"   \relative do' {
   re8[ do] si[ do] re4 si |
   mi4 fa mi la |
   si4 do2 si4 |
-  si4\rest do2 sib4 |
+  r4 do2 sib4 |
   la4 sib la si |
   %%10:
   do4. si8 la[ sol] la4 |
