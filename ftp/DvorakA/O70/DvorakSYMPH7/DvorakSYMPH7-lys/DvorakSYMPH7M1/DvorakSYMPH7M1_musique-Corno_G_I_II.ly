@@ -69,7 +69,7 @@ SgMaCornoI = \relative c'' {
   \mark \default    % Mark B - mesure 42
 
   \partcombineApart
-  r16 f -\tweak #'extra-offset #'(-1.5 . -3) \p -\tweak #'extra-offset #'(0 . -2) \Solo ( ees d c bes ) bes4 ( c8 )
+  r16 f -\tweak #'extra-offset #'(-1.5 . -3) \p \Solo ( ees d c bes ) bes4 ( c8 )
   bes4 ( a8 c f4 )
   r16 f ( ees d c bes ) bes4 ( c8 )
   bes4 ( a8 c f4 ) ~
