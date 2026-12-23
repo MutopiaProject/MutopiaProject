@@ -366,7 +366,6 @@ bass = \relative do {
 \paper {
   between-system-padding = 2\mm between-system-space = 2\mm ragged-last-bottom = ##f after-title-space = 1\mm between-title-space = 0.2\mm indent = 0\mm print-page-number = ##t
   %#(if (equal? paper-width (* 8.5 in)) (define system-count 13))
-  #(if (equal? paper-width (* 210 mm)) (define system-count 19))
 }
 
 \score {
