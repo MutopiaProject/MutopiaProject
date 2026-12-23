@@ -230,8 +230,8 @@ voicea = \relative c {
   \once \override Score.RehearsalMark #'self-alignment-X = #left
   \mark \markup {\small \bold "Adagio" }
   \cadenzaOn
-  e'8 r16 f32([ e] d e f g \once \override Voice.TextScript #'extra-offset =
-  #'(0.7 . -1) f16^\markup{\musicglyph #"scripts.prall"}) e32[ d] e([ f g f]
+  e'8 r16 f32([ e] d e f g
+  f16^\markup{\musicglyph #"scripts.prall"}) e32[ d] e([ f g f]
   e[ f d e]) \cadenzaOff c16\prall bf32([ a] bf[ c bf f] d[ c bf f])
   \break
   r8 \times 2/3 {cs'16^( e a} a,8-.)
