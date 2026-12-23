@@ -127,7 +127,7 @@ SgMdCornoI = \relative c' {
   \tag #'partScore {
     \oneMMRNumberOff
     \cueDuring #"scoreSgMdCornoIII" #UP {
-      s4 * 0  -\tweak #'extra-offset #'(0 . -2)
+      s4 * 0
       ^\markup { \fontsize #-3 "Corni III IV"}
       \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
       {
@@ -198,7 +198,7 @@ SgMdCornoI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdFlautoI" #UP {
-    s4 * 0  -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Flauto I"} R1 * 4
   }
   \oneMMRNumberOn
@@ -210,7 +210,7 @@ SgMdCornoI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdCornoIII" #UP {
-    s4 * 0  -\tweak #'extra-offset #'(0 . -1)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno III"} R1 * 2
   }
   \oneMMRNumberOn
@@ -289,7 +289,7 @@ SgMdCornoI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdClarinettoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Fl. & Clar."} R1
   }
   \oneMMRNumberOn
@@ -307,7 +307,7 @@ SgMdCornoI = \relative c' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdCornoIII" #UP {
-    s4 * 0  -\tweak #'extra-offset #'(0 . -1)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno III"} R1 * 5
   }
   \oneMMRNumberOn
@@ -461,7 +461,7 @@ SgMdCornoII = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdCornoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -1)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno I"} R1 * 2
   }
   \oneMMRNumberOn
@@ -511,7 +511,7 @@ SgMdCornoII = \relative c'' {
   R1 * 4
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Corno I"} R1 * 2}
+  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 ^\markup { \fontsize #-3 "Corno I"} R1 * 2}
   \oneMMRNumberOn
 
   r4 e-. \ff c-. e-.
@@ -551,7 +551,7 @@ SgMdCornoII = \relative c'' {
   \tag #'partScore {
     \oneMMRNumberOff
     \cueDuring #"scoreSgMdCornoIII" #UP {
-      s4 * 0  -\tweak #'extra-offset #'(0 . -2)^\markup { \fontsize #-3 "Corni III IV"}
+      s4 * 0 ^\markup { \fontsize #-3 "Corni III IV"}
       \poly {\override MultiMeasureRest #'staff-position = #-6 R1 * 3}
       {
         \override NoteHead #'font-size = #-4
@@ -616,7 +616,7 @@ SgMdCornoII = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdFlautoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Flauto I"} R1 * 4
   }
   \oneMMRNumberOn
@@ -628,10 +628,10 @@ SgMdCornoII = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMdCornoIII" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno III"} R1 * 2
   }
-  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Corno I"} R1 * 4}
+  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 ^\markup { \fontsize #-3 "Corno I"} R1 * 4}
   \oneMMRNumberOn
 
   R1 * 4
@@ -697,7 +697,7 @@ SgMdCornoII = \relative c'' {
   \mark \default
 
   \oneMMRNumberOff
-  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 -\tweak #'extra-offset #'(0 . -2) ^\markup { \fontsize #-3 "Corno I"} R1 * 8}
+  \cueDuring #"scoreSgMdCornoI" #UP {s4 * 0 ^\markup { \fontsize #-3 "Corno I"} R1 * 8}
   \oneMMRNumberOn
 
   <<{R1}{s4 s s s8 s -\tweak #'extra-offset #'(2 . 0) \ff}>>
