@@ -284,8 +284,7 @@ RHtwo = \relative c {
 }
 
 RH = \relative c'' {
-  % invisible bar to cope with left hand grace note, see start of left hand portion
-  \partial 16 \afterGrace s16 { s4*2/3 } \bar ""
+  \grace { s4*2/3 }
 
   R1 |
   r4 fis2(-- -\tweak X-offset -4 ^\mf e4^\> |
@@ -429,10 +428,9 @@ LHone = \relative c' {
   \temporary \omit DynamicText
   <>\pp
 
-  % staff or voice starting with grace note has been b0rked for ages
-  \partial 16 \relative c, {
-    \afterGrace s16 { \scaleDurations 2/3 { fis8[( cis'8] } }
-  } \bar ""
+  \relative c, {
+    \grace { \scaleDurations 2/3 { fis8[( cis'8] } }
+  }
 
   \oH a16\< fis' b, fis'\mp)
   \temporary \omit Hairpin
@@ -495,7 +493,6 @@ LHone = \relative c' {
 }
 
 LHtwo = \relative c {
-  \partial 16 s16 |
   fis8 gis a4 a a |
   ais ais ais ais |
   b b b b |
@@ -737,7 +734,7 @@ LH = {
 
 Dynamics = {
   \tempo \markup \huge "Largo." 4 = 58
-  \partial 16 s16 |
+  \grace { s4*2/3 }
   % bar 1-10
   \set Score.tempoHideNote = ##t
   \override Score.MetronomeMark.font-size = 1
@@ -816,9 +813,9 @@ Dynamics = {
   \context PianoStaff \with {
     \accidentalStyle PianoStaff.piano
   } <<
-    \new Staff << \ct \key fis \minor \time 4/4 \RH >>
+    \new Staff { \ct \key fis \minor \time 4/4 \RH }
     \new Dynamics << \Dynamics >>
-    \new Staff << \cb   \key fis \minor \time 4/4 \LH >>
+    \new Staff { \cb   \key fis \minor \time 4/4 \LH }
   >>
   \layout {
     \context {
