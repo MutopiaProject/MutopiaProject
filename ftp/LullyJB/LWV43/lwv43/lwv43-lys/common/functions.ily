@@ -351,10 +351,6 @@ newStaffWithLyrics =
                                                          (make-ver-markup m))
                                                        markups))))
 
-#(define-markup-command (verInv layout props arg1 arg2) (markup? markup?)
-   (interpret-markup layout props
-                     (markup #:ver #:line (#:invisible arg1 arg2))))
-
 #(define-markup-command (personnage layout props markp) (markup?)
    (interpret-markup layout props
                      (markup #:fill-line (#:null
