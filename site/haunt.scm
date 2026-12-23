@@ -19,7 +19,6 @@
              (ice-9 format)
              (ice-9 match)
              (ice-9 popen)
-             (ice-9 regex)
              (ice-9 textual-ports)
              (srfi srfi-1)
              (srfi srfi-26)
@@ -66,6 +65,24 @@
               pieces)
     table))
 
+;;; Text
+
+;; The site scans text with the procedures of strings and char sets.
+;; Guile hands a string to the regular expressions of the C library in the
+;; encoding of the locale, so in a locale without UTF-8, as in the checks
+;; of the flake on macOS, they fail on text outside ASCII.
+
+;; ASCII letters and digits, since char-set:letter and char-set:digit hold
+;; those of every script
+(define ascii-letters (char-set-intersection char-set:letter char-set:ascii))
+(define ascii-digits (char-set-intersection char-set:digit char-set:ascii))
+
+;; Index of the character END in TEXT that ends a nonempty run of the
+;; characters of SET from START on, or #f if no such run starts there
+(define (run-end text set start end)
+  (let ((index (string-index text end start)))
+    (and index (> index start) (string-every set text start index) index)))
+
 ;;; Languages
 
 ;; Languages of the site, English first.  Each has its tag in HTML, the
@@ -81,15 +98,25 @@
 (define (language-ref lang key)
   (ref (assoc-ref languages lang) key))
 
-;; Placeholders of TEXT, each {name} and, if FORMAT? is true, each format
-;; directive such as ~a, sorted
+;; Placeholders of TEXT, each {name} of ASCII letters, digits, and
+;; underscores and, if FORMAT? is true, each format directive such as ~a,
+;; sorted
 (define (placeholders text format?)
-  (sort (map match:substring
-             (list-matches (if format?
-                               "~.|\\{[A-Za-z0-9_]+\\}"
-                               "\\{[A-Za-z0-9_]+\\}")
-                           text))
-        string<?))
+  (define name (char-set-adjoin (char-set-union ascii-letters ascii-digits)
+                                #\_))
+  ;; Index after the placeholder at FROM, or #f if none starts there
+  (define (end from)
+    (cond ((char=? (string-ref text from) #\~)
+           (and (< (+ from 1) (string-length text)) (+ from 2)))
+          ((run-end text name (+ from 1) #\}) => 1+)
+          (else #f)))
+  (let loop ((start 0) (found '()))
+    (match (string-index text (if format? (char-set #\{ #\~) (char-set #\{))
+                         start)
+      (#f (sort found string<?))
+      (from (match (end from)
+              (#f (loop (+ from 1) found))
+              (to (loop to (cons (substring text from to) found))))))))
 
 ;; Entries of the translation file FILE, which stops the build unless the
 ;; file holds a single list, since a stray parenthesis would otherwise end
@@ -517,13 +544,33 @@ their licenses."))
 ;; another address from http://, https://, or mailto:, or #f for a link
 ;; relative to the old website
 (define (link-address href)
-  (let* ((match (string-match "piece-info\\.cgi\\?id=([0-9]+)$" href))
-         (piece (and match (hashv-ref pieces-by-id
-                                      (string->number (match:substring match 1))))))
+  (let* ((rest (string-trim-right href ascii-digits))
+         (piece (and (string-suffix? "piece-info.cgi?id=" rest)
+                     (< (string-length rest) (string-length href))
+                     (hashv-ref pieces-by-id
+                                (string->number
+                                 (substring href (string-length rest)))))))
     (cond (piece (piece-url piece))
           ((any (cut string-prefix? <> href) '("http://" "https://" "mailto:"))
            href)
           (else #f))))
+
+;; TEXT with each & that starts no reference to an entity or a character,
+;; as one in an address, escaped
+(define (escape-ampersands text)
+  (define (reference? start)
+    (cond ((string-prefix? "#x" text 0 2 start)
+           (run-end text char-set:hex-digit (+ start 2) #\;))
+          ((string-prefix? "#" text 0 1 start)
+           (run-end text ascii-digits (+ start 1) #\;))
+          (else (run-end text ascii-letters start #\;))))
+  (string-concatenate
+   (let loop ((start 0))
+     (match (string-index text #\& start)
+       (#f (list (substring text start)))
+       (at (cons* (substring text start at)
+                  (if (reference? (+ at 1)) "&" "&amp;")
+                  (loop (+ at 1))))))))
 
 ;; Text of a field that holds HTML, such as many moreInfo fields, as SXML
 ;; nodes.  The elements a, b, blockquote, br, em, i, li, ol, p, strong, and
@@ -561,12 +608,7 @@ their licenses."))
           (match (xml->sxml
                   (string-append
                    "<div>"
-                   (regexp-substitute/global
-                    #f "&([A-Za-z]+;|#[0-9]+;|#x[0-9A-Fa-f]+;)?" text
-                    'pre (lambda (m) (if (match:substring m 1)
-                                         (match:substring m 0)
-                                         "&amp;"))
-                    'post)
+                   (escape-ampersands text)
                    "</div>")
                   #:entities entities)
             (('*TOP* . nodes) (append-map clean nodes))))
@@ -757,9 +799,16 @@ their licenses."))
 ;; NODES with each relative address of a link or an image resolved against
 ;; the directory BASE
 (define (resolve-addresses base nodes)
+  ;; Whether ADDRESS starts with a scheme, as https: does
+  (define (scheme? address)
+    (and (not (string-null? address))
+         (char-set-contains? ascii-letters (string-ref address 0))
+         (run-end address
+                  (char-set-union ascii-letters ascii-digits (char-set #\+ #\. #\-))
+                  0 #\:)))
   (define (resolve address)
     (if (or (string-prefix? "/" address) (string-prefix? "#" address)
-            (string-match "^[A-Za-z][A-Za-z0-9+.-]*:" address))
+            (scheme? address))
         address
         (string-append base address)))
   (define (walk node)
