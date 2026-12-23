@@ -141,10 +141,6 @@ left = {
 pedal = {
   \global
   \clef "bass"
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
-  #(override-auto-beam-setting '(end * * * *) 4 4)
   \relative d {
     \partial 4 d8 e
     \repeat volta 2 {
