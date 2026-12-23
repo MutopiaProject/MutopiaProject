@@ -80,15 +80,6 @@ outlineMvtII =
 outlineMvtIII =
 {
   \time 2/2
-  #(override-auto-beam-setting '(end 1 16 * *) 4 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 8 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 12 16)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 6 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 9 12)
-  #(override-auto-beam-setting '(end 1 24 * *) 6 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 12 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 18 24)
   \tempoMark "Rondo Allegro moderato"
   \partial 2 s2
   s1*16 |
