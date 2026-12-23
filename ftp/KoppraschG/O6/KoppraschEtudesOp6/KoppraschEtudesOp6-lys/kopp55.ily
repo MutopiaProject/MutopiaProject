@@ -1,8 +1,6 @@
 koppFiftyFive = \relative c'
 {
   \transposition f
-  #(override-auto-beam-setting '(end 1 24 * *) 1 8)
-  #(override-auto-beam-setting '(end 1 24 * *) 3 8)
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \time 2/4
   c4\p e8 g |

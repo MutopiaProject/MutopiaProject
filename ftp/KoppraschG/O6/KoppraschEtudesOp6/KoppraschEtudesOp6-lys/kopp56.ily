@@ -1,8 +1,6 @@
 koppFiftySix = \relative c'
 {
   \transposition f
-  #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 4)
   \override TupletNumber #'transparent = ##t
   \override TupletBracket #'transparent = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
