@@ -30,7 +30,7 @@ fluteOboeMarkup = \markup {
       \vlIvlIIvla \violinIMusic \violinIIMusic \violaMusic
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
       \tenorMusic \tenorLyrics \bassMusic \bassLyrics
-      \continuoStaff << \continuoMusic \marksBottom >> { }
+      \continuoStaff \continuoMusic { }
     >>
     \layout {
       indent = 1.7\cm
@@ -67,7 +67,7 @@ fluteOboeMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \oboeStaff << \oboeMusic \globalMarksBreaks >>
       \tenorStaff \tenorMusic \tenorLyrics
-      \continuoStaff << \continuoMusic \marksTopBottom \continuoMarks >> { }
+      \continuoStaff << \continuoMusic \continuoMarks >> { }
     >>
     \layout {
       indent = 1.7\cm

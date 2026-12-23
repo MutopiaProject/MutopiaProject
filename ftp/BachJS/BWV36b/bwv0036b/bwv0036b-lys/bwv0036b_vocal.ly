@@ -38,7 +38,7 @@ keybMarkup = \markup {
       \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \keybStaff \keybMarkup
       \markup { } << \trebKeybA \globalMarksBreaks \\ \trebKeybB >>
-      { } \markup { } << \bassKeybA \marksBottom \\ \bassKeybB >>
+      { } \markup { } << \bassKeybA \\ \bassKeybB >>
     >>
     \layout {
       incipit-width = 1.0\cm
@@ -77,7 +77,7 @@ keybMarkup = \markup {
       \tenorStaff << \tenorMusic \globalMarksBreaks >> \tenorLyrics
       \keybStaff \markup { }
       \oboeMarkup \oboeMusic \keybDynamics
-      \continuoMarkup << \continuoMusic \marksTopBottom >>
+      \continuoMarkup \continuoMusic
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
@@ -166,7 +166,7 @@ keybMarkup = \markup {
       \keybStaff \keybMarkup
       \markup { } << \violinMusic \trebleMarks >>
       \keybDynamics
-      \markup { } << \continuoMusic \globalMarksBreaks \bassMarks >>
+      \markup { } << \continuoMusic \bassMarks >>
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }

@@ -22,10 +22,6 @@ globalMarksBreaks = {
   s2.*24 \bar "|." \mark \markup {\musicglyph #"scripts.ufermata"}
 }
 
-marksBottom = {
-  s2.*103 \mark \markup {\musicglyph #"scripts.dfermata"}
-}
-
 fluteMusic = \relative a' {
   \clef "treble" \global
   \tempo 4=64
