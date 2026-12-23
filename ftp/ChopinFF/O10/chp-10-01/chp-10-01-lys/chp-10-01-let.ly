@@ -399,7 +399,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e->%N
   -5%F
   c%N
@@ -481,7 +480,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   c%N
@@ -562,7 +560,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   \runter
@@ -576,7 +573,6 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r%N
-  \once\override Beam #'positions = #'(-4.4 . -2.4)
   c%N
   -1%F
   f!%N
@@ -585,7 +581,6 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(.9 . 3.4)
   d%N
   -5%F
   c%N
@@ -647,7 +642,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   dis->%N
   -5%F
   \runter
@@ -728,7 +722,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -825,7 +818,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -904,7 +896,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   h%N
@@ -986,7 +977,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -1000,7 +990,6 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r%N
-  \once\override Beam #'positions = #'(-1.2 . .8) %% Balken unten am Taktanfang mit Vorzeichen
   e%N
   -1%F
   c'%N
@@ -1148,7 +1137,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -1228,7 +1216,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   \stemUp
   dis%N
   -5%F
@@ -1308,7 +1295,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   h%N
@@ -1330,7 +1316,6 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(2.3 . 3.8)
   g'!%N
   -5%F
   e%N
@@ -1378,7 +1363,6 @@ rechts = \context Staff \relative c'{
   e%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(2.3 . -.7)
   g%N
   -5%F
   c,%N
@@ -1391,7 +1375,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   fis'%N
   -5%F
   c%N
@@ -1473,7 +1456,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   \stemUp
   f%N
   -5%F
@@ -1571,7 +1553,6 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   \stemUp
   es%N
   -5%F
@@ -1699,7 +1680,6 @@ rechts = \context Staff \relative c'{
   -1%F
   _3%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   \stemUp
   es%N
   -5%F
@@ -1729,7 +1709,6 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(1.1 . 3)
   #(Text .3 -1.2 #t)
   d%N
   -5%F
@@ -1792,7 +1771,6 @@ rechts = \context Staff \relative c'{
   b%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   \stemUp
   d%N
   -5%F
@@ -1906,7 +1884,6 @@ rechts = \context Staff \relative c'{
   -1%F
   _2%F2
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(8.8 . 5.8)
   \stemUp
   cis%N
   -5%F
@@ -2097,7 +2074,6 @@ rechts = \context Staff \relative c'{
   d%N
   -3%F
   % ---- 2. Gruppe:
-  \once\override Beam #'positions = #'(-.7 . .8)
   a'%N
   -5%F
   f%N
@@ -2262,7 +2238,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   \runter
@@ -2296,7 +2271,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   dis%N
   -5%F
   \runter
@@ -2421,7 +2395,6 @@ rechts = \context Staff \relative c'{
   _3%F2
   _\KlammerR
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(12.3 . 9.3)
   f'!%N
   -5%F
   h,%N
@@ -2504,7 +2477,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -2586,7 +2558,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 7.3)
   d%N
   -5%F
   c%N
@@ -2667,7 +2638,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   \runter
@@ -2689,7 +2659,6 @@ rechts = \context Staff \relative c'{
   -3%F
   % ---- 2. Gruppe:
   \rauf
-  \once\override Beam #'positions = #'(1.2 . 3.1)
   d%N
   -5%F
   c%N
@@ -2750,7 +2719,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   dis->%N
   -5%F
   \runter
@@ -2831,7 +2799,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   c%N
@@ -2931,7 +2898,6 @@ rechts = \context Staff \relative c'{
   c%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   es->%N
   -5%F
   c%N
@@ -3010,7 +2976,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   d%N
   -5%F
   h%N
@@ -3089,7 +3054,6 @@ rechts = \context Staff \relative c'{
   h,%N
   -1%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.3 . 6.3)
   dis->%N
   -5%F
   h%N
@@ -3168,7 +3132,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   e%N
   -5%F
   h%N
@@ -3249,7 +3212,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   % ---- 4. Gruppe:
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   f%N
   -5%F
   h,%N
@@ -3340,7 +3302,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   \!
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   #(Keil -.6 5.5 #t)
   f!%N
   -5%F
@@ -3426,7 +3387,6 @@ rechts = \context Staff \relative c'{
   h,%N
   %-X%F
   % ---- 4. Gruppe:
-  \once\override Beam #'positions = #'(8.8 . 5.8)
   d%N
   -5%F
   \runter
@@ -3682,7 +3642,6 @@ rechts = \context Staff \relative c'{
   %-X%F
   \!
   % ---- 3. Gruppe:
-  \once\override Beam #'positions = #'(11.8 . 8.8)
   \stemUp
   c%N
   -5%F
@@ -3897,7 +3856,6 @@ MIDIrechts = \context Staff \relative c'{
   e-> c g c,
   \ACHTaus e-> c g c,
   \stemDown e-> c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemNeutral e-> c \runter g c,
   % ============================================= % MIDIrechts Takt  3:
   \stemUp r c a' c
@@ -3908,7 +3866,6 @@ MIDIrechts = \context Staff \relative c'{
   e c a c,
   \ACHTaus e c a c,
   \stemDown e c a c,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   \stemNeutral d c \runter a c,
   % ============================================= % MIDIrechts Takt  5:
   \stemUp r h g' h
@@ -3920,13 +3877,10 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus d a fis c
   \stemDown d a fis c
   \stemNeutral
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   d \runter a fis c
   % ============================================= % MIDIrechts Takt  7:
   \stemUp r
-  \once\override Beam #'positions = #'(-5.4 . -3.4)
   c f!  as
-  \once\override Beam #'positions = #'(.9 . 3.4)
   \rauf d c f as
   d c f as
   \ACHTan d c f as
@@ -3934,7 +3888,6 @@ MIDIrechts = \context Staff \relative c'{
   d g, f h,
   \ACHTaus d g, f h,
   d g, f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis-> \runter g, f h,
   % ============================================= % MIDIrechts Takt  9:
   \stemUp r c g' c
@@ -3946,7 +3899,6 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus e c g c,
   \stemDown e c g c,
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   e c \runter g c,
   % ============================================= % MIDIrechts Takt 11:
   \stemUp r c f c'
@@ -3958,7 +3910,6 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus e c fis, c
   \stemDown e c fis, c
   \stemNeutral
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   e c \runter fis, c
   % ============================================= % MIDIrechts Takt 13:
   \stemUp r c g' c
@@ -3969,7 +3920,6 @@ MIDIrechts = \context Staff \relative c'{
   d h g h,
   \ACHTaus d h g h,
   d h g h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   d h \runter g h,
   % ============================================= % MIDIrechts Takt 15:
   \stemUp r d g d'
@@ -3980,11 +3930,9 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 17:
   \stemUp r
-  \once\override Beam #'positions = #'(-1.2 . .8)
   e c' \rauf e
   f e c' e
   f e c' e
@@ -4031,21 +3979,17 @@ MIDIrechts = \context Staff \relative c'{
   e h gis h,
   \ACHTaus e h gis h,
   e h gis h,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   e h \runter gis h,
   % ============================================= % MIDIrechts Takt 25:
   \stemUp r e a cis
-  \once\override Beam #'positions = #'(2.3 . 3.8)
   \rauf g'!  e a cis
   g'!  e a cis
   g'!  cis, a e
   % ============================================= % MIDIrechts Takt 26:
   g' c,!  a e
   g c, a e
-  \once\override Beam #'positions = #'(2.3 . -.7)
   g c, \runter a e
   \rauf
-  \once\override Beam #'positions = #'(11.3 . 8.3)
   fis' c \runter a d,
   % ============================================= % MIDIrechts Takt 27:
   \stemUp r d g c
@@ -4057,7 +4001,6 @@ MIDIrechts = \context Staff \relative c'{
   \ACHTaus f h, g d
   \stemDown f h, g d
   \stemNeutral
-  \once\override Beam #'positions = #'(11.3 . 8.3)
   \stemUp f \runter h, g d
   % ============================================= % MIDIrechts Takt 29:
   r c g' b
@@ -4068,7 +4011,6 @@ MIDIrechts = \context Staff \relative c'{
   es b es, c
   \ACHTaus es!  b es, c
   es b es, c
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemUp es b \runter es, c
   % ============================================= % MIDIrechts Takt 31:
   r c es a
@@ -4079,11 +4021,9 @@ MIDIrechts = \context Staff \relative c'{
   es' as, es ces
   \ACHTaus es!  as, es ces
   es as, es ces
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemUp es \runter as, es ces!
   % ============================================= % MIDIrechts Takt 33:
   r b f' as
-  \once\override Beam #'positions = #'(1.1 . 3)
   \rauf d -\cresc b f' as
   d b f' as
   \ACHTan d b f' as
@@ -4091,7 +4031,6 @@ MIDIrechts = \context Staff \relative c'{
   d gis, e!  b
   \ACHTaus d gis, e b
   d gis, e b
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   \stemUp d \runter gis, e b!
   % ============================================= % MIDIrechts Takt 35:
   r a e' a
@@ -4102,7 +4041,6 @@ MIDIrechts = \context Staff \relative c'{
   cis a e a,
   \ACHTaus cis -\dimin a e a,
   cis a e a,
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   \stemUp cis \runter a e a,
   % ============================================= % MIDIrechts Takt 37:
   r a d fis
@@ -4127,7 +4065,6 @@ MIDIrechts = \context Staff \relative c'{
   %         \set Score.skipTypesetting = ##f %%%% BIS HIER
   % ============================================= % MIDIrechts Takt 41:
   \stemUp r f h d
-  \once\override Beam #'positions = #'(-.7 . .8)
   a' f h \rauf d
   \stemNeutral a' f h d
   a' f h d
@@ -4149,13 +4086,11 @@ MIDIrechts = \context Staff \relative c'{
   % ============================================= % MIDIrechts Takt 45:
   d a f h,
   d a f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   d \runter a f h,
   \stemUp r4
   % ============================================= % MIDIrechts Takt 46:
   \rauf dis'''16 a fis h,
   dis a fis h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis \runter a fis h,
   \stemUp r4
   % ============================================= % MIDIrechts Takt 47:
@@ -4181,7 +4116,6 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 51:
   \stemUp r c a' c
@@ -4192,7 +4126,6 @@ MIDIrechts = \context Staff \relative c'{
   e c a c,
   \ACHTaus e c a c,
   \stemDown e c a c,
-  \once\override Beam #'positions = #'(10.3 . 8.3)
   \stemNeutral d c \runter a c,
   % ============================================= % MIDIrechts Takt 53:
   \stemUp r h g' h
@@ -4208,7 +4141,6 @@ MIDIrechts = \context Staff \relative c'{
   %\stemNeutral d \runter a fis c
   % ============================================= % MIDIrechts Takt 55:
   \stemUp r c f!  as
-  \once\override Beam #'positions = #'(1.2 . 3.1)
   d c f as
   %\rauf d c f as
   d c f as
@@ -4217,7 +4149,6 @@ MIDIrechts = \context Staff \relative c'{
   d g, f h,
   \ACHTaus d g, f h,
   d g, f h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis-> \runter g, f h,
   % ============================================= % MIDIrechts Takt 57:
   \stemUp r c g' c
@@ -4228,7 +4159,6 @@ MIDIrechts = \context Staff \relative c'{
   e c g c,
   \ACHTaus e c g c,
   \stemDown e c g c,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   \stemNeutral e c \runter g c,
   % ============================================= % MIDIrechts Takt 59:
   \stemUp r c f c'
@@ -4239,7 +4169,6 @@ MIDIrechts = \context Staff \relative c'{
   e c fis, c
   \ACHTaus e c fis, c
   es c fis, c
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   es-> c \runter fis, c
   % ============================================= % MIDIrechts Takt 61:
   \stemUp r c g' c
@@ -4250,7 +4179,6 @@ MIDIrechts = \context Staff \relative c'{
   d h g h,
   \ACHTaus d h g h,
   d h g h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   d h \runter g h,
   % ============================================= % MIDIrechts Takt 63:
   \stemUp r c a' c
@@ -4261,7 +4189,6 @@ MIDIrechts = \context Staff \relative c'{
   es c a c,
   \ACHTaus es c a c,
   dis-> h a h,
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   dis-> h \runter a h,
   % ============================================= % MIDIrechts Takt 65:
   \stemUp r h gis' h
@@ -4272,7 +4199,6 @@ MIDIrechts = \context Staff \relative c'{
   e h gis h,
   \ACHTaus e h gis h,
   e h gis h,
-  \once\override Beam #'positions = #'(10.8 . 7.8)
   e h \runter gis h,
   % ============================================= % MIDIrechts Takt 67:
   \stemUp r d a' c
@@ -4283,7 +4209,6 @@ MIDIrechts = \context Staff \relative c'{
   f h, g d
   \ACHTaus f h, g d
   \stemDown f h, g d
-  \once\override Beam #'positions = #'(11.3 . 8.3)
   \stemNeutral f h, \runter g d
   % ============================================= % MIDIrechts Takt 69:
   \stemUp r c g' c
@@ -4294,7 +4219,6 @@ MIDIrechts = \context Staff \relative c'{
   fis' c a es
   \stemUp fis c a es
   \stemNeutral f' h, gis d
-  \once\override Beam #'positions = #'(10.3 . 7.3)
   f! h, \runter gis d
   % ============================================= % MIDIrechts Takt 71:
   \stemUp r c g'!  c
@@ -4305,7 +4229,6 @@ MIDIrechts = \context Staff \relative c'{
   es' a, fis c
   es a, fis c
   d' as f h,
-  \once\override Beam #'positions = #'(9.8 . 6.8)
   d \runter as f h,
   % ============================================= % MIDIrechts Takt 73:
   \stemUp r b e!  g
@@ -4338,7 +4261,6 @@ MIDIrechts = \context Staff \relative c'{
   % ============================================= % MIDIrechts Takt 78:
   c g e g,
   \ACHTaus c g e g,
-  \once\override Beam #'positions = #'(12.8 . 9.8)
   \stemUp c g e \runter g,
   c g e g, \rauf
   % ============================================= % MIDIrechts Takt 79:
