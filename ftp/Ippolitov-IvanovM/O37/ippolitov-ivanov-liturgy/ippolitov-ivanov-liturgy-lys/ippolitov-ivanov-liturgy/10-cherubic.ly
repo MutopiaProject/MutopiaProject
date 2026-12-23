@@ -118,7 +118,7 @@ tenNotes = {
   %45
   e'2\f e'4 e'8 e'8 | e'4 e'8 e'8 fis'4 fis'4 |
   %47
-  << \context Voice = tenVoice { \voiceOne \once\override DynamicText #'extra-offset = #'(-0.75 . -3) g'4(\f e'4) \oneVoice } \\ { e'2 } >> <b dis'>4 <cis' e'>8 <dis' fis'>8 |
+  << \context Voice = tenVoice { \voiceOne g'4(\f e'4) \oneVoice } \\ { e'2 } >> <b dis'>4 <cis' e'>8 <dis' fis'>8 |
   %48
   << \context Voice = tenVoice { \voiceOne g'2 \oneVoice } \\ { e'4( d'!) } >> <cis' g'>4 <b g'> |
   %49
@@ -126,7 +126,7 @@ tenNotes = {
   %50
   << \context Voice = tenVoice { d'2 a2 } \\ { \dynamicUp s2.\< s4\! } >> | a4\< cis'4 d'4 b4\! |
   %52
-  a2\f b4 cis'4 | d'4\<( e'4) fis'4 g'4\! | \once\override DynamicText #'extra-offset = #'(-2 . -2.5) a'2\ff( g'2) | fis'2\> r2\! |
+  a2\f b4 cis'4 | d'4\<( e'4) fis'4 g'4\! | a'2\ff( g'2) | fis'2\> r2\! |
   %56
   d'2\mf d'4 d'4 | d'2. d'4\< | c'2.\! d'4 | d'8 r8 d'4\p\< b4 b4\! |
   %60
@@ -157,15 +157,15 @@ basNotes = {
   %36
   <d, d>2 <d, c>2 | <g, b,>2 r2 | r2 <g, d>2\p | << { <g, d>1 } { s2\> s2\! } >> | R1*3 |
   %43
-  \once\override DynamicText #'extra-offset = #'(-0.5 . -2) d'2\f c'2 | b4 a gis( e) | a2\f gis4 e8 e8 | a4 g!8 g8 fis4 b4 |
+  d'2\f c'2 | b4 a gis( e) | a2\f gis4 e8 e8 | a4 g!8 g8 fis4 b4 |
   %47
-  \once\override DynamicText #'extra-offset = #'(-1 . -2.5) \set doubleSlurs = ##t <e e'>2\f <b, b>4 <cis cis'>8 <dis dis'>8 |
+  \set doubleSlurs = ##t <e e'>2\f <b, b>4 <cis cis'>8 <dis dis'>8 |
   %48
   <e e'>4( <d! d'!>4) <cis cis'>4 <b, b>4 | <ais, ais>4( <fis, fis>4) <b, b>4 <g, g>4 \set doubleSlurs = ##f |
   %50
   << \context Voice = basVoice { <a, a>2 a,2 | a,2 a,2 } \\ { \dynamicUp s2.\< s4\! | s2.\< s4\! } >> |
   %52
-  a2\f a2 | a,2\< a,4 a,4\! | \once\override DynamicText #'extra-offset = #'(-2 . -1.25) a2(\ff a,2) | d2\> r2\! | \once\override DynamicText #'extra-offset = #'(0 . -0.25) b2\mf g4 a4 | b2. a8([\< b8]) |
+  a2\f a2 | a,2\< a,4 a,4\! | a2(\ff a,2) | d2\> r2\! | \once\override DynamicText #'extra-offset = #'(0 . -0.25) b2\mf g4 a4 | b2. a8([\< b8]) |
   %58
   c'2.\! d'4 | b8 r8 b4\p\< <a b>4 <a b>4\! | gis2 a4( g4) | fis2\> fis4\! r4 | r2 e4\p\< e4 | a2 g!2\! |
 
