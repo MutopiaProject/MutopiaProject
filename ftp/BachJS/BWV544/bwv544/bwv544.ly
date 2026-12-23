@@ -52,23 +52,23 @@ sopran = {
     \halsup
     h8~ h32 a g fis g16 e \slurUp \appoggiatura d8 cis8. g'16 fis8
     e8 d h~ h ais r
-    \once \override Beam #'positions = #'( 3.5 . 4.5 ) ais( h32) a g fis g16 e' g, fis32 e fis16 cis' e, cis'
+    ais( h32) a g fis g16 e' g, fis32 e fis16 cis' e, cis'
     e,16 d32 cis d16 h'8 ais16~ ais32 cis h ais h16 d8 cis16~
     %% Takt  5 ==================================================
     \halsneutral cis32 e d cis d16 fis8 e16~ e32 g fis e fis16 h8 ais16
-    h32 a! gis fis gis16 h eis, fis~ \once \override Beam #'positions = #'( -2.6 . -3.9 ) fis32 fis eis! dis eis16 gis! ais, h~
-    \once \override Beam #'positions = #'( 3.8 . 3.5 ) h32 h ais gis ais16 cis eis, \tieDown fis~ \stemDown fis4 r8
-    \down a,8\rest a16\rest \once \override Beam #'positions = #'( -1 . 2 ) fis32 gis! ais h cis \up \halsup d e g! fis e cis'4~
-    \once \override Beam #'positions = #'( 5.4 . 4.5 ) cis32 e d cis fis16 h, \once \override NoteColumn #'force-hshift = #-1 ais e' e8 d d\rest
+    h32 a! gis fis gis16 h eis, fis~ fis32 fis eis! dis eis16 gis! ais, h~
+    h32 h ais gis ais16 cis eis, \tieDown fis~ \stemDown fis4 r8
+    \down a,8\rest a16\rest fis32 gis! ais h cis \up \halsup d e g! fis e cis'4~
+    cis32 e d cis fis16 h, \once \override NoteColumn #'force-hshift = #-1 ais e' e8 d d\rest
     %% Takt 10 ==================================================
     r8 r16 h,32 cis dis e fis g a! c h a \once \override Tie #'staff-position = #7 dis4~
     dis32 fis e dis e16 h' \once \override NoteColumn #'force-hshift = #-1 dis, a' a8 g4~
     g8. e16 a g fis4.~
     fis8. d16 g fis \once \override Tie #'staff-position = #7 e4.~
-    \once \override Beam #'positions = #'( 4.6 . 4.45 ) e8. e!8 d16~ \once \override Beam #'positions = #'( 4.55 . 4.45 ) d8. d!8 cis16~
+    e8. e!8 d16~ d8. d!8 cis16~
     %% Takt 15 ==================================================
-    \once \override Beam #'positions = #'( 4.4 . 4.35 ) cis8. cis8 h16~ h8~ h32 h ais! gis! ais8
-    \once \override Beam #'positions = #'( 4.2 . 6.1 ) ais8 h32 cis h ais! h cis d e64 fis
+    cis8. cis8 h16~ h8~ h32 h ais! gis! ais8
+    ais8 h32 cis h ais! h cis d e64 fis
     g!16. fis32 e16 d cis h
     h8 d\rest d\rest d4\rest d8\rest
     d16\rest fis,32 gis a!16 h cis d eis, h'8 cis32 d cis h a gis!
@@ -78,31 +78,31 @@ sopran = {
     fis'8^. e^. d^. e^. cis^. d\rest
     \halsneutral r16 d32 e fis16 g a h cis, g'8 a32 h a g fis e
     fis8 f\rest a\rest s4.
-    \down a,,32\rest \once \override Beam #'positions = #'( -0.1 . 3.8 ) a gis a h cis \change Staff = "right" d e fis g! a h
-    \stemDown \once \override Beam #'positions = #'( -5 . -3.6 ) c a g! a h cis dis e fis g a fis
+    \down a,,32\rest a gis a h cis \change Staff = "right" d e fis g! a h
+    \stemDown c a g! a h cis dis e fis g a fis
     %% Takt 25 ==================================================
     g8 f\rest a\rest s4.
-    \down c,,32\rest \once \override Beam #'positions = #'( 1 . 4.5 ) h ais h cis \change Staff = "right" d e fis gis a! h cis
-    \halsneutral \once \override Beam #'positions = #'( -4.6 . -2.7 ) d h a h cis dis eis fis gis a h gis
+    \down c,,32\rest h ais h cis \change Staff = "right" d e fis gis a! h cis
+    \halsneutral d h a h cis dis eis fis gis a h gis
     a32 gis fis eis fis e d! cis d16. h32 \appoggiatura a8 gis8. d'16 cis8
     h8 a fis~ fis eis r
     eis8( fis32) e d cis d16 h' d, cis32 h cis16 gis' h, gis'
     %% Takt 30 ==================================================
     h,16 a32 gis a16 fis'8 \tieUp eis16~ eis32 gis fis eis fis16 a8 gis16~
     gis32 h a gis a16 cis8 h16~ h32 d cis h cis16 fis8 eis16
-    fis32 e! dis cis dis16 fis his, cis~ \once \override Beam #'positions = #'( 4.8 . 4 ) cis32 cis his! ais his16 dis! eis, fis~
-    \once \override Beam #'positions = #'( 3 . 2 ) fis32 fis eis dis eis16 gis his, cis~ \stemDown cis4 r8
+    fis32 e! dis cis dis16 fis his, cis~ cis32 cis his! ais his16 dis! eis, fis~
+    fis32 fis eis dis eis16 gis his, cis~ \stemDown cis4 r8
     \down r16 cis,32 dis eis fis gis a h cis d! h \change Staff = "right" gis' d cis h eis d cis h gis' d cis h
     %% Takt 35 ==================================================
-    \change Staff = "left" \once \override Beam #'positions = #'( 1 . 3 ) a32 gis fis gis a h \change Staff = "right" cis d e fis g! e cis' g fis e ais g fis e cis' g fis e
-    \once \override Beam #'positions = #'( 3 . 4.5 ) d32 cis h cis d e fis g a! h c! a fis' c h a dis c h a fis' c h a
-    \once \override Beam #'positions = #'( 3.5 . 6 ) gis32 fis e fis gis a h cis! d! e f d h' f e d gis f e d h' f e d
+    \change Staff = "left" a32 gis fis gis a h \change Staff = "right" cis d e fis g! e cis' g fis e ais g fis e cis' g fis e
+    d32 cis h cis d e fis g a! h c! a fis' c h a dis c h a fis' c h a
+    gis32 fis e fis gis a h cis! d! e f d h' f e d gis f e d h' f e d
     cis32 h a gis \once \override Tie #'staff-position = #5.5 a4~ a32 cis h a \once \override Tie #'staff-position = #6.1 h4~
     h32 d! cis h \once \override Tie #'staff-position = #7 cis4~ cis32 e! d cis d4~
     %% Takt 40 ==================================================
     d32~ d cis his \once \override Tie #'staff-position = #0.2 \tieDown cis4~ \halsdown cis32 cis his! ais his8 h~
     h32 h ais gis ais8 a~ a32 a gis! fis gis4~
-    \once \override Beam #'positions = #'( -5.5 . -6 ) gis8[ fis32] f,\rest a16\rest c8\rest fis4 eis!8
+    gis8[ fis32] f,\rest a16\rest c8\rest fis4 eis!8
     fis8  r a'^. gis^. cis,^. eis^.
     \halsup fis8^. his,^. cis^. dis f\rest f\rest
     %% Takt 45 ==================================================
@@ -120,15 +120,15 @@ sopran = {
     %% Takt 55 ==================================================
     e,32 fis gis a h d cis h cis e d cis \halsup a'16 \diffdot a,8 h cis16
     \once \override Stem #'length = #9 d16 f'\rest d8\rest d\rest f,16\rest d~ d32 e d c c d c h
-    h32 c h a a h a gis a8~ \once \override Beam #'positions = #'( 6.5 . 4 ) a16 fis'32 g! fis e dis cis h a g fis
-    g8~ g32 h cis dis e dis e fis \once \override Beam #'positions = #'( 6 . 6 ) \once \override Tie #'staff-position = #9 g4.~
+    h32 c h a a h a gis a8~ a16 fis'32 g! fis e dis cis h a g fis
+    g8~ g32 h cis dis e dis e fis \once \override Tie #'staff-position = #9 g4.~
     \once \override Tie #'staff-position = #9.5 \once \override Dots #'extra-offset = #'( 0.5 . 0 ) g4.~ g32 e dis e fis g a h c8~
     %% Takt 60 ==================================================
     c32 c ais h r h gis a r a fis g r e fis g r g fis e e16[ fis~]
-    fis32 a g fis e dis e8 dis16~ \once \override Beam #'positions = #'( 5.6 . 5.6 ) dis32 fis e dis e16 h'8 d,16~
-    \once \override Beam #'positions = #'( 5.5 . 4.4 ) d32 f e d e d c h d c h a \once \override Beam #'positions = #'( 6.2 . 5 ) a' g fis e dis16 e8 fis16
+    fis32 a g fis e dis e8 dis16~ dis32 fis e dis e16 h'8 d,16~
+    d32 f e d e d c h d c h a a' g fis e dis16 e8 fis16
     g32 d! cis! h cis16 e ais, h~ h32 h ais! gis ais16 cis dis, e~
-    \once \override Beam #'positions = #'( 15 . 13 ) e32 e dis cis dis16 fis \change Staff = "left" ais, h~ h4 s8
+    e32 e dis cis dis16 fis \change Staff = "left" ais, h~ h4 s8
     %% Takt 65 ==================================================
     \up \halsneutral r32 e' fis g c, g' fis e h fis' e dis e d c! h a gis a e' gis, fis gis d'
     c32 h a g! f e f c' e, dis e c' dis, e fis g a8~ a32 a g fis
@@ -149,9 +149,9 @@ sopran = {
     \once \override Tie #'staff-position = #8 d'4.~ d32 fis e d \once \override Tie #'staff-position = #8.6 e4~
     %% Takt 80 ==================================================
     e32 g! fis e \once \override Tie #'staff-position = #9.7 fis4~ fis32 a! g fis \once \override Tie #'staff-position = #10.5 g4~
-    \once \override Beam #'positions = #'( 5.6 . 5.5 ) g8. g8 fis16~ \once \override Beam #'positions = #'( 5.2 . 5.05 ) fis8. fis8 e16~
-    \once \override Beam #'positions = #'( 4.65 . 4.6 ) e8. e!8 d16~ \once \override Beam #'positions = #'( 4.6 . 4.5 ) d8. d8 cis16~
-    \once \override Beam #'positions = #'( 4.4 . 4.35 ) cis8. cis8 h16~ h8~ h32 h ais! gis! ais8
+    g8. g8 fis16~ fis8. fis8 e16~
+    e8. e!8 d16~ d8. d8 cis16~
+    cis8. cis8 h16~ h8~ h32 h ais! gis! ais8
     ais8 h32 cis h ais! h cis d e64 fis g16. fis32 e16 d cis h
     %% Takt 85 ==================================================
     h8 d\rest d\rest d4\rest d8\rest
@@ -193,14 +193,14 @@ sopranzwei = {
     %% Takt 40 ==================================================
     <<
       {
-        a''8\rest c16\rest h,!8 a16~ \once \override Beam #'positions = #'( 6.5 . 6.3 ) a8. a!8 gis!16~
-        \once \override Beam #'positions = #'( 5.7 . 5.5 ) gis8. gis!8 fis16~ fis8~[ fis32 fis eis! dis! eis8]
+        a''8\rest c16\rest h,!8 a16~ a8. a!8 gis!16~
+        gis8. gis!8 fis16~ fis8~[ fis32 fis eis! dis! eis8]
         eis8[ fis32 fis, eis! fis gis a h cis] d16.[ cis32 h16 a gis! fis]
       } \\
       {
-        \shiftOn \halsdown c''8\rest d16\rest \once \override Beam #'positions = #'( 0 . -0.2 ) gis,8 fis16~ \halsup fis8. fis8 eis16~
+        \shiftOn \halsdown c''8\rest d16\rest gis,8 fis16~ \halsup fis8. fis8 eis16~
         eis8. eis8 dis16 \tieDown \once \override Tie #'staff-position = #1.2 cis4~ cis32 d! cis h!~
-        \halsdown \once \override Beam #'positions = #'( -3 . -3.5 ) h8[ a32] s32 s16 s8 s4.
+        \halsdown h8[ a32] s32 s16 s8 s4.
       }
     >>
     fis8 s4 s4.
@@ -286,7 +286,7 @@ alt = {
     s2.
     %% Takt 55 ==================================================
     s4. h'16\rest a8. g!8
-    \halsup \once \override Beam #'positions = #'( 2.6 . 2.6 ) fis16 a a g g fis \halsdown fis8 d fis~
+    \halsup fis16 a a g g fis \halsdown fis8 d fis~
     fis16 dis dis e e h h4.~
     h16 \down h h a a g \up g'32\rest e' d! c h4
     a16 c c h h c c8 h\rest h32\rest e dis! e
@@ -301,9 +301,9 @@ alt = {
     s2.
     s2.
     \halsdown e4.~ e8 e dis
-    e16 e' e d! d cis! \halsup \shiftOn \once \override Beam #'positions = #'( 3 . 3.5 ) cis8 cis g\rest
+    e16 e' e d! d cis! \halsup \shiftOn cis8 cis g\rest
     %% Takt 70 ==================================================
-    \halsdown g16\rest d' d cis cis h \halsup \once \override Beam #'positions = #'( 2.8 . 3.2 ) h8 h g\rest
+    \halsdown g16\rest d' d cis cis h \halsup h8 h g\rest
     s2.
     s2.
     \halsdown g16\rest fis32 gis ais16 h cis d eis, h'8 cis32 d cis h ais! gis!
@@ -316,7 +316,7 @@ alt = {
     \up \halsup \shiftOn e'32\rest cis' h ais h4 gis8 g32\rest d' cis h \once \override Tie #'staff-position = #2 cis8~
     %% Takt 80 ==================================================
     cis8 g32\rest e' d cis \once \override Tie #'staff-position = #2 d8~ d h32\rest fis' e d \once \override Tie #'staff-position = #3.4 e8~
-    e8. e8 d16~ \once \override Beam #'positions = #'( 3.6 . 3.5 ) d8. d8 \once \override Tie #'staff-position = #1 cis16~
+    e8. e8 d16~ d8. d8 \once \override Tie #'staff-position = #1 cis16~
     cis8. cis8 h16~ h8. h8 \once \override Tie #'staff-position = #1 ais16~
     ais8. ais8 gis16 \tieDown fis4~ fis32 g! fis e!~
     \halsdown e8 d e\rest h' h ais!
@@ -353,12 +353,12 @@ tenor = {
     h8 e, d e cis c\rest
     d' g, fis g e e\rest
     \down a,8 fis d g e cis
-    r32 \once \override Beam #'positions = #'( -1.1 . 2 ) d cis d e fis g a h cis \change Staff = "right" d e
-    \once \override Beam #'positions = #'( 2.8 . 4.6 ) fis d cis d e fis gis a h cis d h
+    r32 d cis d e fis g a h cis \change Staff = "right" d e
+    fis d cis d e fis gis a h cis d h
     cis8 a'\rest c\rest s4.
     %% Takt 25 ==================================================
-    \down r32 \once \override Beam #'positions = #'( -1.1 . 2.4 ) e,,, dis e fis g a h cis \change Staff = "right" d! e fis
-    \once \override Beam #'positions = #'( 2.8 . 5.0 ) g e d e fis gis! ais h cis d e cis
+    \down r32 e,,, dis e fis g a h cis \change Staff = "right" d! e fis
+    g e d e fis gis! ais h cis d e cis
     d8 h'\rest e\rest s4.
     s2.
     s2.
@@ -380,7 +380,7 @@ tenor = {
     h16\rest a32 h cis16 d e fis \halsneutral gis, d'8 e32 fis e d cis h
     a32 h cis8 d32 e d cis h a gis a h8 cis32 d cis h a gis
     %% Takt 50 ==================================================
-    fis8 a cis \once \override Beam #'positions = #'( 5.5 . 3 ) fis32 \clef "treble" cis' d e! fis4~
+    fis8 a cis fis32 \clef "treble" cis' d e! fis4~
     fis32 fis g! a h4~ h32 h, cis d e4~
     e32 e fis g a4~ a32 h a g fis a g a d, fis e fis
     h,32 d e fis \halsup g8[ h] cis4 d8\rest
@@ -427,7 +427,7 @@ bass = {
     \global
     r8 h \up h'~ h ais r
     h8~ h32 a! g fis g16 e \stemDown \appoggiatura d8 cis8. g'16 fis8
-    \once \override Beam #'positions = #'( 3 . -0.2 ) e8( d) \down \stemDown h~ h ais fis
+    e8( d) \down \stemDown h~ h ais fis
     h4 cis8 d8 r \clef "treble" \halsdown e
     %% Takt  5 ==================================================
     fis e\rest ais h g\rest cis
@@ -502,11 +502,11 @@ bass = {
     s2.
     s2.
     s4. c'8\rest c fis,
-    \once \override Beam #'positions = #'( -13 . -11.5 ) g!8~ g32 g a h cis! d \up e fis
-    \once \override Beam #'positions = #'( 0 . -3 ) g a g fis e d cis \change Staff = "left" h a g fis e
+    g!8~ g32 g a h cis! d \up e fis
+    g a g fis e d cis \change Staff = "left" h a g fis e
     %% Takt 70 ==================================================
-    \once \override Beam #'positions = #'( -15 . -12 ) d8~ d32 fis g a h cis \up d e
-    \once \override Beam #'positions = #'( 0 . -3.5 ) fis g fis e d cis \change Staff = "left" h a g fis e d
+    d8~ d32 fis g a h cis \up d e
+    fis g fis e d cis \change Staff = "left" h a g fis e d
     cis8 r16 r32 d' cis[ h ais gis] fis8 r32 d'[ cis h] ais!8
     r32 h[ cis d e] s s s \up c32\rest fis[ gis! ais! h] s s s g32\rest h[ cis d e] s s s
     \down s2.
@@ -603,7 +603,7 @@ pedal = {
     %% Takt 45 ==================================================
     R2. * 5
     %% Takt 50 ==================================================
-    r4 r8 r8 r32 \once \override Beam #'positions = #'( -3.8 . -4.7 ) fis' e fis d e cis d
+    r4 r8 r8 r32 fis' e fis d e cis d
     h8~ h32 h' a h g a fis g e8~ e32 e d e cis d h cis
     a8~ a32 a' g a fis g e fis d8~ d32 fis e fis h, d cis d
     g,4.~ g8. g'32 fis g16 e
@@ -743,7 +743,7 @@ sopranFuga = {
     %% Takt 60 ==================================================
     d4 f16\rest d cis d h4~ h16 h eis, d'
     cis2~ cis16 cis h cis a h gis! a
-    \once \override Beam #'positions = #'( 2.6 . 3 ) fis16 gis a h cis8 f\rest f2\rest
+    fis16 gis a h cis8 f\rest f2\rest
     \once \override MultiMeasureRest #'staff-position = #4 R1
     R1
     %% Takt 65 ==================================================
@@ -992,7 +992,7 @@ tenorFuga = {
     h8 cis d e fis16 e d cis h a! g8
     fis8 r r4 r2
     e'8 r r16 e16 dis e h8 r r16 h a h
-    g8 r r16 g fis g \once \override Beam #'positions = #'( 4.7 . 2.9 ) e \clef "treble" e' fis g! fis e fis e
+    g8 r r16 g fis g e \clef "treble" e' fis g! fis e fis e
     %% Takt 85 ==================================================
     d16 cis d cis d8 e fis \clef "bass" ais, h4~
     h4 ais h2~
