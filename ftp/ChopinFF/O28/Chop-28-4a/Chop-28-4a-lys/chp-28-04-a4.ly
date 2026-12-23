@@ -293,7 +293,7 @@ FingerKursiv = {
 
 rechts = \context Staff \relative c'{
   \context Voice = "rechts"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
+  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
   \override GrandStaff.InstrumentName #'font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 4 \hspace #-1 . } }
   \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
@@ -428,7 +428,7 @@ dynamik = \context Staff \relative c{
 
 MIDIrechts = \context Staff \relative c'{
   \context Voice = "rechts"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
+  { \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6) }
   \override GrandStaff.InstrumentName #'font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 4 \hspace #-1 . } }
   \once\override Score.RehearsalMark #'extra-offset = #'(0 . 3)
