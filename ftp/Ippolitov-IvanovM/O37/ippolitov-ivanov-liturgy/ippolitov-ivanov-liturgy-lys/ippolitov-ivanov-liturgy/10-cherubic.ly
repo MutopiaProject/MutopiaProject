@@ -1,5 +1,4 @@
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
-hpDown = { \once\override Hairpin #'extra-offset = #'(0 . -1) }
 
 tightLayout = {
   \overrideProperty
@@ -89,13 +88,13 @@ altNotes = {
   \once\override DynamicText #'extra-offset = #'(0 . -0.5) d''2\ff( a'2) | a'2. b'4 | a'1 | a'2\> r2\! | g'2\mf g'4 g'4 | g'2. g'4\< |
   g'2.\! g'4 | g'8 r8 g'4\p\< f'4 f'4\! | e'2 e'2 | dis'2\> dis'4\! r4 | r2 <e' gis'>4\p\< <e' gis'>4 | <e' a'>2 <g'! b'>2\! |
 
-  \dtDown \hpDown <g' b'>4\f\< <g' b'>4 g'2\! | b'2 b'4\ff b'4 | b'4 b'4 g'4 g'4 | g'4 g'4 e'4 e'4 | cis'2\> cis'4\! r4 |
+  \dtDown <g' b'>4\f\< <g' b'>4 g'2\! | b'2 b'4\ff b'4 | b'4 b'4 g'4 g'4 | g'4 g'4 e'4 e'4 | cis'2\> cis'4\! r4 |
   dis'4\mf b4 b2\> | c'4\! r4 c'4\p c'4 | b2 b2\> ~ | b2\! r2 | R1*2 |
 }
 tenNotes = {
   \time 4/4
   %1
-  \dtDown \hpDown g'2\p\< fis'2 | e'4 e'4\! d'2\> | d'4\! r4 d'2\p | c'2 b2\p |
+  \dtDown g'2\p\< fis'2 | e'4 e'4\! d'2\> | d'4\! r4 d'2\p | c'2 b2\p |
   %5
   a2 b4\p\< e'4 | d'2\! << { c'2 } { s4\> s4\! } >> | b2 e'2\p\> | d'4\! r4 c'2\p\> |
   %9
@@ -143,7 +142,7 @@ basNotes = {
   %1
   R1 | R1 | r2 \dtDown b2\p | a2 g2\p |
   %5
-  fis2 \dtDown \hpDown e4\p\< c4 | d2\! << { d2 } { s4\> s4\! } >> | g,2 <c g>2\p\> | <b, g>4\! r4 \dtDown \hpDown <a, e>2\p\> |
+  fis2 \dtDown e4\p\< c4 | d2\! << { d2 } { s4\> s4\! } >> | g,2 <c g>2\p\> | <b, g>4\! r4 \dtDown <a, e>2\p\> |
   %9
   <g, e>4\! r4 <c e>4\p <a, e>4 | <d, d>2\> <d, c>2 | <g, b,>2\! r2 | b,8\p\< b, b, b,\! e4\> e4\! |
   %13
@@ -171,7 +170,7 @@ basNotes = {
   %58
   c'2.\! d'4 | b8 r8 b4\p\< <a b>4 <a b>4\! | gis2 a4( g4) | fis2\> fis4\! r4 | r2 e4\p\< e4 | a2 g!2\! |
 
-  \dtDown \hpDown g4\f\< g4 c'2\! | b2 \once\override DynamicText #'extra-offset = #'(0 . -0.5) b4\ff b4 | <e e'>4 b4 e4 g4 | c'4 g a e | fis2\> fis4\! r4 |
+  \dtDown g4\f\< g4 c'2\! | b2 \once\override DynamicText #'extra-offset = #'(0 . -0.5) b4\ff b4 | <e e'>4 b4 e4 g4 | c'4 g a e | fis2\> fis4\! r4 |
   b,4\mf b,4 e2\> | a,4\! r4 d4\p d4 | <g, d>2 <g, d>2\> ~ | <g, d>2\! <g, d>4\pp <g, d>4 | <g, d>2 <g, d>2\> ~ | <g, d>2\! r2 |
 }
 
