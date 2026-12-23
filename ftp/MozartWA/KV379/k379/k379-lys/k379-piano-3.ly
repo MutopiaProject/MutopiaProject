@@ -146,7 +146,7 @@ pianoRightPartIII = \relative b' {
     | r e'(-1 g e c' g e' c) r g'(-5 e g c, e g, c)
     | r d,(-1 g d b' g d' b) r g'(-5 d g b, d g, b)
     | r e,(-1 c'-4 a) r e( e' c) r d,( d' b) r d,( c' a)
-    | r \set Staff = lower g,(-1 b g \set Staff = upper d' b g' d b' g d' b g'8)
+    | r \change Staff = lower g,(-1 b g \change Staff = upper d' b g' d b' g d' b g'8)
   }
 
   \key g \minor
