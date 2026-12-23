@@ -236,7 +236,7 @@ tenor = \relative do' {
   mi\breve mi2\rest mi2 ~
   mi2 re2 do1 si2 la2
   mi'2 re2 do2 si2 la2. si8 la8
-  \once \override Script #'extra-offset = #'(0 . 1.3) sold\breve.^\fermata
+  sold\breve.^\fermata
 }
 
 basse = \relative do {
