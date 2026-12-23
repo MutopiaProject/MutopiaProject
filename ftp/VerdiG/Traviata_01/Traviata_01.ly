@@ -224,8 +224,6 @@ lower = \relative c {
   cis4-2 r r2 |
   r8 fis,16-4\( gis-3\) a8-.-2 b-.-1 cis-.-4 d-.-3 e-.-2 eis-.-1 |
   fis4-2 r <e! b e,!> r\fermata | % 1.1 - 4
-  #(override-auto-beam-setting '(end * * * *) 2 8)
-  #(override-auto-beam-setting '(end * * * *) 6 8)
   a8-5 <cis e> a <cis e> a <cis e> a <cis e> |
   a <cis e> a <cis e> a <cis e> a <cis e> |
   a <cis e> a <cis e> a <cis e> a <cis e> |
@@ -253,8 +251,6 @@ lower = \relative c {
   fis <a cis fis> d <fis b> b, <d fis b> e <gis b> |
   \stemNeutral
   <a cis>4 <a, a,>-> r2\fermata |
-  #(revert-auto-beam-setting '(end * * * *) 2 8)
-  #(revert-auto-beam-setting '(end * * * *) 6 8)
   \once\override DynamicLineSpanner #'staff-padding = #3.0
   e'8^\pp <gis b> <gis b> <gis b> e \once\override TextScript #'padding = #3.0 <gis b>^\markup{"(Dell'invito trascorsa e gia l'ora...)"} <gis b> <gis b> |
   e <gis b> <gis b> <gis b> e <gis b> <gis b> <gis b> | % 2.3 - 31
@@ -275,8 +271,6 @@ lower = \relative c {
   <b d! b'>2 <e gis b> |
   <cis a'>2 <dis a' c> |
   <e a cis!>4 <e a cis>-> <d fis a b> <e gis b>-> |
-  #(override-auto-beam-setting '(end * * * *) 2 8)
-  #(override-auto-beam-setting '(end * * * *) 6 8)
   \stemDown
   a,8 <cis e a> a <cis e a> a <cis e a> a <cis e a> | % 3.2 - 49
   a <cis e a> a <cis e a> a <cis e a> a <cis e a> |
@@ -288,8 +282,6 @@ lower = \relative c {
   fis <a cis fis> d <fis b> b, <d fis b> e <gis b> |
   <a e cis a>4 r r2 |
   R1 |
-  #(revert-auto-beam-setting '(end * * * *) 2 8)
-  #(revert-auto-beam-setting '(end * * * *) 6 8)
   \stemNeutral
   d,8 <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> | % 3.5 - 59
   d <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> <fis a d> |
@@ -321,8 +313,6 @@ lower = \relative c {
   <b fis d b>4-> r <b gis e>-> r |
   <cis a e cis>-> r <c a dis,>-> r |
   << {s4 cis8. d16 b4 <b d>} \\ {<cis! a e>4 <a fis> b e,8 e} >> |
-  #(override-auto-beam-setting '(end * * * *) 2 8)
-  #(override-auto-beam-setting '(end * * * *) 6 8)
   a <cis e> a <cis e> a <cis e> a <cis e> | % 5.1 - 89
   a <cis e> a <cis e> a <cis e> a <cis e> |
   e, <gis b e> e <gis b e> e <gis b e> e <gis b e>  |
@@ -345,8 +335,6 @@ lower = \relative c {
   <a e cis a>8 r r4 r2 |
   \bar "||"
   \key c \major
-  #(revert-auto-beam-setting '(end * * * *) 2 8)
-  #(revert-auto-beam-setting '(end * * * *) 6 8)
   << {f4 s2.} \\ {f8 <a c> <a c> <a c> <a c> <a c> <a c> <a c> } >> | % 6.1 - 109
   << {f4 s2.} \\ {f8 <a c> <a c> <a c> <a c> <a c> <a c> <a c> } >> |
   << {d,2( \once\override Fingering #'extra-offset = #'(0 . -2.5 ) des-5} \\ {d8 <f g b!> <f g b> <f g b> des <f g b> <f g b> <f g b>} >> |
@@ -381,8 +369,6 @@ lower = \relative c {
   << {g8 <b d f!> <b d f> <b d f> f! <g b d> <g b d> <g b d>} \\ {g2 f} >> |
   << {e8 <g c e> <g c e> <g c e> a <c e> <c e> <c e>} \\ {e,2 a)} >> |
   << {d,8 <c' d fis> <c d fis> <c d fis> g <d' f> <d f> <d f>} \\ {d,4 s g s} >> |
-  #(override-auto-beam-setting '(end * * * *) 2 8)
-  #(override-auto-beam-setting '(end * * * *) 6 8)
   <c e>8 c' c, c' c, c' c, c' | % 7.6 - 143
   c,8-5 \set fingeringOrientations = #'(left up) <e-3 bes'-1> c <e bes'> c <e bes'> c <e bes'> |
   c <f a> c <f a> c <f a> c <f a> |
