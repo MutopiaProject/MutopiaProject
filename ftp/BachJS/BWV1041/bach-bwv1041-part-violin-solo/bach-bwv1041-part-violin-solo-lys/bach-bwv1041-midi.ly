@@ -13,7 +13,7 @@
 %}
 
 #(ly:set-option 'relative-includes #t)
-\include "common/version.ily"
+\version "2.18.2"
 \include "common/variables.ily"
 \include "common/definitions.ily"
 
