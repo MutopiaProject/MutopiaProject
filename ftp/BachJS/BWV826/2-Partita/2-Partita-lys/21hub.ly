@@ -199,9 +199,6 @@ BottomVoice = \relative {
     \context Staff = "up" {
       \set Staff.midiInstrument = #"harpsichord"
       {
-        % The following makes the beaming group on every quarter note,
-        % instead of on each whole measure or eigth note or something:
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \key ef \major
         \time 4/4
         \context Staff
@@ -215,8 +212,6 @@ BottomVoice = \relative {
     }
     \context Staff = "down" {
       \set Staff.midiInstrument = #"harpsichord"
-      % The following makes the beaming group on every quarter note,
-      % instead of on each whole measure:
       % #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \key ef \major
       \time 4/4
