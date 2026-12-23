@@ -28,8 +28,6 @@ instrument = "Piano"
       \new PianoStaff
       <<
         \set PianoStaff.connectArpeggios = ##t
-        #(override-auto-beam-setting '(end 1 12 * *) 3 12 'Score)
-        #(override-auto-beam-setting '(end 1 12 * *) 6 12 'Score)
         \new Staff="RH"
         {
           #(set-accidental-style 'modern)
