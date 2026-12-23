@@ -292,7 +292,7 @@ SgMaTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    s4 * 0
     ^\markup { \fontsize #-3 "Tromba"} R1 * 6/8 * 2
   }
   \oneMMRNumberOn
@@ -303,7 +303,7 @@ SgMaTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Violini"} R1 * 6/8
   }
   \oneMMRNumberOn
@@ -339,7 +339,7 @@ SgMaTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMaViolinoI" #DOWN "treble" {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -1.5)
+    s4 * 0
     ^\markup { \fontsize #-3 "Vl I"} R1 * 6/8 * 2
   }
   \oneMMRNumberOn
@@ -390,7 +390,7 @@ SgMaTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMaTrombaI" #UP "treble" {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Trombe"} R1 * 6/8 * 6
   }
   \oneMMRNumberOn
@@ -425,7 +425,7 @@ SgMaTromboneII = \relative c {
 
   \oneMMRNumberOff
   \cueDuringWithClef #"scoreSgMaViolinoII" #UP "treble" {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Violini"} R1 * 6/8 * 6
   }
   \oneMMRNumberOn
