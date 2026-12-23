@@ -69,7 +69,7 @@ sopran = {
     d4\fermata h'8~ h32 d c! h64 e
     \appoggiatura d16 c8~ c32 e dis e \once \override Script #'extra-offset = #'( 0.4 . 0 ) h8.\prallprall a32 h
     a8~ a32 c h a64 d d16 g,8 h32 a
-    \appoggiatura a16 h16.~\mordent c32d e fis g h,16( a) a\prall g32 a
+    \appoggiatura a16 h16.\mordent c32d e fis g h,16( a) a\prall g32 a
     g2\mordent \bar "|."
   }
 }
