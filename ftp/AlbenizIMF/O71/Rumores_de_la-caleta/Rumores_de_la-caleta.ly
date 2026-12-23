@@ -778,7 +778,6 @@ dynamics = {
   s8-\mtempo s4
   %%80
   s4 s16 s-\rit
-  \once \override Hairpin #'extra-offset = #'(0 . 1)
   s8.\> s16\! s8
   \override TextScript #'extra-offset = #'(0 . 1.5)
   s4 s16 s-\rit
@@ -803,7 +802,6 @@ dynamics = {
   s16*2/3\< s s\! s8 s16*2/3\> s s\!
   s4.*3
   %%105
-  \once \override Hairpin #'extra-offset = #'(0 . 1.5)
   s8\<^\dim s\! s16*2/3\> s s\!
   s8\< s\! s16*2/3\> s s\!
   s8\< s\! s16*2/3\> s s\!
