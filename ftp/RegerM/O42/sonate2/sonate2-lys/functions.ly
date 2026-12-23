@@ -41,14 +41,6 @@ cbNoDivide = {
 % Make a unique dynamic mark, the ffz:
 ffz = #(make-dynamic-script "ffz")
 
-% Add markup above the note and move it from the default placement:
-cbMarkUp =
-#(define-music-function (parser location music text vert horiz) (ly:music? string? number? number?)
-   #{
-     \once \override TextScript #'extra-offset = #($vert . $horiz)
-     $music \markup { $text }
-   #})
-
 % the first 7 measures of Max Reger violin sonata 2.3:
 cbRefrain = {
   <<
