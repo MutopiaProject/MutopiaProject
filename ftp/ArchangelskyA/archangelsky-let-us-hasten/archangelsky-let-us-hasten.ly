@@ -34,7 +34,6 @@ wideStaves   = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-s
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1.25) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(0 . -1.75) }
 hpDownExtra = { \once\override Hairpin     #'extra-offset = #'(-0.5 . -1.75) }
-hpHalfDown = { \once\override Hairpin     #'extra-offset = #'(0 . -0.67) }
 dtHalfDown = { \once\override DynamicText #'extra-offset = #'(0 . -0.5) }
 
 sopNotes = {
@@ -104,7 +103,7 @@ tenNotes = {
   %36
   ees'8([ f']) g'([ f']) ees'4( d') | c'2 r2 | r4 bes4\p bes des' | c'2. ces'4 | bes2. des'4 | c'!2( ces') |
   %42
-  << { bes2( c') } { s2.\< s4\! } >> | c'2 bes4 d' | << { d'2 } { s4.\> s8\! } >> d'4 d' | \hpHalfDown f'4(\> ees' d')\! c' | bes2\p a | bes1^\fermata |
+  << { bes2( c') } { s2.\< s4\! } >> | c'2 bes4 d' | << { d'2 } { s4.\> s8\! } >> d'4 d' | f'4(\> ees' d')\! c' | bes2\p a | bes1^\fermata |
 }
 
 basNotes = {
@@ -125,7 +124,7 @@ basNotes = {
   %36
   c8([ d]) ees([ f]) g4( g,) | c2( d) | ees2\p ees4 ees | ees2. ees4 | ees2. ees4 | ees1 |
   %42
-  \hpHalfDown ees4(\< d c bes,)\! | a,!2 g,4 g | \hpHalfDown fis4.(\> g8)\! d4 g | \hpHalfDown c4(\> a, bes,)\! c | d2\p d | g,1^\fermata |
+  ees4(\< d c bes,)\! | a,!2 g,4 g | fis4.(\> g8)\! d4 g | c4(\> a, bes,)\! c | d2\p d | g,1^\fermata |
 }
 
 sopText = \lyricmode {
