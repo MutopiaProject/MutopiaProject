@@ -29,7 +29,7 @@ pianoRightMvtII = \relative c'
   \repeat unfold 2 {<c g e>8 <d b aes f>16. <d b aes f>32} |
   <c~ g e>8 c32( b d c e d f e g fis a g) |
   <bes~ e,>4\fermata
-  \grace {bes32[( a g fis g a bes c d c bes a g f e d c cis d a] c2)}
+  \grace {bes32[ a( g fis g a bes c d c bes a g f e d c cis d a]) c2}
   <bes e,>4\fermata |
 }
 
