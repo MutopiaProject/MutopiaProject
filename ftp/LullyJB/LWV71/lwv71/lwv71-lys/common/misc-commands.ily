@@ -61,30 +61,12 @@ firstAndSecondTime =
 %%%
 smallNotes =
 #(define-music-function (parser location music) (ly:music?)
-   (let ((first-chord-already-found #f)
-         (last-chord #f)
-         (start-beam (make-music 'BeamEvent
-                                 'span-direction -1))
-         (end-beam (make-music 'BeamEvent
-                               'span-direction 1))
-         (note-count 0))
-     ;; Add [ beaming directive to the first chord
+   (let ((note-count 0))
      (music-map (lambda (event)
-                  (cond ((eqv? (ly:music-property event 'name) 'EventChord)
-                         (cond ((not first-chord-already-found)
-                                ;; the first ChordEvent: add start beam
-                                (set! first-chord-already-found #t)
-                                (set! (ly:music-property event 'elements)
-                                      (cons start-beam
-                                            (ly:music-property event 'elements))))
-                               (else (set! last-chord event))))
-                        ((eqv? (ly:music-property event 'name) 'NoteEvent)
-                         (set! note-count (1+ note-count))))
+                  (if (eqv? (ly:music-property event 'name) 'NoteEvent)
+                      (set! note-count (1+ note-count)))
                   event)
                 music)
-     ;; Add ] beaming directive to the last chord
-     (set! (ly:music-property last-chord 'elements)
-           (cons end-beam (ly:music-property last-chord 'elements)))
      ;; If there are 3 notes, add a *2/3 duration factor
      (if (= note-count 3)
          (music-map (lambda (event)
