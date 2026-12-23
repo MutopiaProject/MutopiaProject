@@ -436,10 +436,6 @@ globalfour = {
 sopranfour = {
   \new Voice \relative c' {
     \globalfour
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     r8 c e a~ a g4 fis16 e
     fis32 g a h c4 h16\prall a h g \appoggiatura f e4 d16 c
     d8 r r16 d e fis g d g8~ g16 a32 g f16 e
