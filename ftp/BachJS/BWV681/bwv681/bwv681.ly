@@ -117,7 +117,7 @@ bass = {
     %% Takt  5 ==================================================
     h8. ais16 h8~ h32 a g! fis g4 gis\prall
     a4 r8 r16 a d8. cis!16 d8~ d32 c h a
-    h8~ h32 c h a h8~ h32 a g fis g8~ g32 a g fis~ g8~ g32 fis e dis
+    h8~ h32 c h a h8~ h32 a g fis g8~ g32 a g fis g8~ g32 fis e dis
     e8~ e32 fis e dis e8~ e32 d c h c8~ c32 d c h c8~ c32 fis, g a
     h8~ h32 c h a h8~ h32 e, fis gis \stemUp a16. h64 \set stemRightBeamCount = #2 cis \set stemLeftBeamCount = #2 d32 e fis gis \stemNeutral a4~
     %% Takt 10 ==================================================
