@@ -26,10 +26,6 @@ global = {
   #(set-accidental-style 'default)
   \override Score.MetronomeMark #'transparent = ##t
   \override Staff.Slur #'height-limit = #2
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
 }
 
 \paper {
