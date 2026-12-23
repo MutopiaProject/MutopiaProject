@@ -210,7 +210,7 @@ sopranzwei = {
     %% Takt 50 ==================================================
     \halsup s4. a'4.~
     a8. fis16 h a g!4.~
-    g8.~ e16 a g fis4.~
+    g8. e16 a g fis4.~
     fis4 e32 g fis \tieDown e~ \stemDown e4 h8\rest
     s2.
     %% Takt 55 ==================================================
