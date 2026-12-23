@@ -1048,8 +1048,6 @@ sustain =
       ragged-last = ##f
       ragged-bottom = ##f
       ragged-last-bottom = ##f
-      between-system-padding = #0.1
-      between-system-space = #0.1
     }
   }
 }
