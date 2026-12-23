@@ -364,7 +364,7 @@ RHtwo = \relative c' {
   \clef treble \once \slurUp \stemUp
   g,,16( a |
   \once\override Script.staff-padding = ##f
-  <d, d'>1^>)
+  <d, d'>1->)
   s1
 
   % page 6
