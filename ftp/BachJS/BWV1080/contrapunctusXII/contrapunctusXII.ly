@@ -28,18 +28,11 @@
 
 % Some macros %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-autoBeam = {
-  #(override-auto-beam-setting '(end * * * *) 3 16)
-  #(override-auto-beam-setting '(end * * * *) 6 16)
-}
-
 higher = \override Script #'padding = #1
 
 % Right hand %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 right = \relative c''{
-
-  \autoBeam
 
   a8. d,16 cis d e d e						%1
   f e f g f g a g a
@@ -158,8 +151,6 @@ right = \relative c''{
 % Left hand %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 left = \relative c'{
-
-  \autoBeam
 
   R1*9/16*4									%1 to 4
 
