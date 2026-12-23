@@ -280,11 +280,11 @@ pianoBasNoteC = \relative do {
   %121
   <sold sold'>1
   <la la'>2 <la la'>
-  <re, re'>2 r4 \set doubleSlurs = ##t <re're'>_>(
+  <re, re'>2 r4 <re're'>_>(
   <mib mib'>2) <do do'>
   <la la'>2 r4 <re re'>_>(
   %126
-  <mib mib'>2) \set doubleSlurs = ##f <do do'>
+  <mib mib'>2) <do do'>
   <la la'>2 r2
   <si'! re>2 <do re>
   <sib re>2 <do, do'>
