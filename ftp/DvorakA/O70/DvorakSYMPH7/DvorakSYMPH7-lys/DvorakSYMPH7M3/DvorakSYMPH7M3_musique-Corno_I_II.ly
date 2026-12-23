@@ -116,7 +116,7 @@ SgMcCornoI = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMcClarinettoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Clar. I"} R1 * 6/4
   }
   \oneMMRNumberOn
@@ -385,7 +385,7 @@ SgMcCornoII = \relative c'{
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMcCornoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 3
   }
   \oneMMRNumberOn
@@ -478,7 +478,7 @@ SgMcCornoII = \relative c'{
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMcCornoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno I"} R1 * 6/4 * 2
   }
   \oneMMRNumberOn
