@@ -570,11 +570,9 @@ organDown = \relative c {
       \set PianoStaff.midiInstrument = "church organ"
       \set PianoStaff.instrumentName = "Organ"
       \new Staff = "up" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \organUp
       }
       \new Staff = "down" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \organDown
       }
     >>
