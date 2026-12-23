@@ -121,7 +121,7 @@ LessonXXXIVLowerC = \relative c'{
   }
   \repeat volta 2{
     \set Score.measurePosition = #(ly:make-moment 3 8)
-    \change Staff = "upper" \stemDown f''_~
+    \change Staff = "upper" \stemDown f''8_~
     f <f ees> <f d> \change Staff = "lower" bes,,32[ bes' bes, bes']
     bes,8 bes32[ bes' bes, bes'] \autoBeamOff bes,8 bes' \autoBeamOn
     \change Staff = "upper" <bes' g>_\p

@@ -121,6 +121,6 @@ LessonXXXVLowerB=\relative c'{
     %LINE 10
     d-1[ c-2 bes-3 c-2]
     \set Score.measurePosition = #(ly:make-moment 1 4)
-    d-1 c d[ d,] g'[ g,]
+    d8-1 c d[ d,] g'[ g,]
   }
 }

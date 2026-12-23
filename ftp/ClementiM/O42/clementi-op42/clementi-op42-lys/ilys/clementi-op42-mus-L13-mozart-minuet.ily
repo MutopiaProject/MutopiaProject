@@ -19,7 +19,7 @@ LessonXIIIUpperA=\relative c''{
     <g bes>8-2-4( <f a>-1-3) <f a>-.-2-4 <f a>-.-2-4 <d bes'>-.-2-5 <bes g'>-.-1-5|
     <bes g'>-2-5( <a f'>-1-4) <a f'>-.-1-4 <a f'>-.-1-4 <bes g'>-.-2-5 <g e'>-.-1-4|
     \set Score.measurePosition = #(ly:make-moment 1 4)
-    <bes g'>-2-5( <a f'>-1-4) <a f'>4-1-4
+    <bes g'>8-2-5( <a f'>-1-4) <a f'>4-1-4
   }
   \repeat volta 2{
     \set Score.measurePosition = #(ly:make-moment 2 4)
@@ -32,7 +32,7 @@ LessonXIIIUpperA=\relative c''{
     c-1( f-2 a-4) a-. a( bes-3)|f-2( a-4 c-5) c-. c( bes-4)|
     a-3( f-2) <d bes'>-.-1-5 <bes g'>-.-2-5 <a f'>-.-1-5 <g e'>-.-1-4|
     \set Score.measurePosition = #(ly:make-moment 1 4)
-    <bes g'>-2-5( <a f'>-1-4) <a f'>4-1-4|
+    <bes g'>8-2-5( <a f'>-1-4) <a f'>4-1-4|
   }
 
 }

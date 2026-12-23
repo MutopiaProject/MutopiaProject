@@ -28,7 +28,7 @@ LessonXXXIVUpperD= \relative c''{
       des'-5[ bes-4 e,-1]  c'-5[ a-4 f-2]  bes-5[ g-3 d-1]  g-5[ e-4 bes-2]
     }
     \set Score.measurePosition = #(ly:make-moment 1 8)
-    \times 2/3 {g'-5[ e-4 bes-2] g'[ e bes]} <f' a,>8
+    \times 2/3 {g'16-5[ e-4 bes-2] g'[ e bes]} <f' a,>8
   }
   \repeat volta 2{
     \times 2/3{
@@ -48,7 +48,7 @@ LessonXXXIVUpperD= \relative c''{
       \change Staff = "upper" ees'-5[ \change Staff = "lower" c-3 g-1]  c-5[ a-4 ees-2]
 
       \set Score.measurePosition = #(ly:make-moment 1 8)
-      c'[ a ees]  c'[ a ees]
+      c'16[ a ees]  c'[ a ees]
     }
     <bes' d,>8
   }
