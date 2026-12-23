@@ -31,13 +31,6 @@
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18)
 
-#(define set-script-property (lambda (script property value)
-                               (append! (cdr (assoc script default-script-alist))
-                                        (list (cons property value)))))
-#(set-script-property "mordent" 'avoid-slur 'outside)
-#(set-script-property "prall" 'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-
 halsup      = { \stemUp \tieUp \slurUp \dotsUp }
 halsdown    = { \stemDown \tieDown \slurDown \dotsDown }
 halsneutral = { \stemNeutral \tieNeutral \slurNeutral \dotsUp }
