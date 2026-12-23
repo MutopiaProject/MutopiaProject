@@ -605,7 +605,6 @@ Pedal = \context Staff \relative c{
     \context Staff = "down" << \global \clef bass \links >>
   >>
   \layout {
-    \context { \PianoStaff \override VerticalAlignment #'forced-distance = #9.5 }
     \context { \Score \override SpacingSpanner #'spacing-increment = #1.6 }
     %\context { \Score \override SpacingSpanner #'spacing-increment = #5.5 }
   }

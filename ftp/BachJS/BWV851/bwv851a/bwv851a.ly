@@ -147,7 +147,7 @@ left =  {
 }
 
 \score {
-  \context PianoStaff \with { \override VerticalAlignment #'forced-distance = #10.5 } <<
+  \context PianoStaff <<
     #(set-accidental-style 'piano)
     \context Staff = "one" {
       \right

@@ -362,7 +362,6 @@ dynamics = {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #6.4
     }
   }
 }

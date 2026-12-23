@@ -318,7 +318,7 @@ bottom =  \relative c {
   \score {
 
 
-    \new PianoStaff \with { \override VerticalAlignment #'forced-distance = #14 } <<
+    \new PianoStaff <<
       \context Staff = "up" <<
         \set Staff.midiInstrument = #"acoustic grand"
         \context Voice = "main" { \override Fingering #'avoid-slur = #'none \top }
