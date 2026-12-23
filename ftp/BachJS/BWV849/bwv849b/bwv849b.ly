@@ -730,7 +730,7 @@ bass = \relative do \context Staff = "two" \new Voice {
 }
 
 \score {
-  \context PianoStaff \with { \override VerticalAlignment #'forced-distance = #10.5 }
+  \context PianoStaff
   <<
     %#(set-accidental-style 'piano)
 
