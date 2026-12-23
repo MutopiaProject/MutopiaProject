@@ -199,8 +199,6 @@ pianoLeftPartII = \relative g {
   \time 3/4
   \noTupletBracket
 
-  #(revert-auto-beam-setting '(end * * 2 4) 2 8 'Staff)
-
   \repeat volta 2 {
     % 50
     | g8_4( bes d bes d bes

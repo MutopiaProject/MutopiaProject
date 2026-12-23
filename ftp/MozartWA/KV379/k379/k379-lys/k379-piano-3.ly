@@ -15,10 +15,6 @@ pianoRightPartIII = \relative b' {
   \override Score.RehearsalMark
   #'break-visibility = #begin-of-line-invisible
 
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 32 * *) 1 4 'Staff)
-
   \repeat volta 2 {
     b8-.-3 \afterGrace { b(-\trill_2 } { a16[ b] } d4)
     | g,8-. \afterGrace { g(_2-\trill } { fis16[ g] } b4)
@@ -291,10 +287,6 @@ pianoLeftPartIII = \relative g {
   \time 2/4
   \noTupletBracket
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
-
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 32 * *) 1 4 'Staff)
 
   \repeat volta 2 {
     g8-3 d' fis, d'
