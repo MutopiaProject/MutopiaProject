@@ -36,11 +36,6 @@
   copyright = ""
 }
 
-nudge = #(define-music-function (parser location shift) (number?)
-           #{
-             \once \override Score.SeparationItem #'padding = #$shift
-           #})
-
 moveTie = #(define-music-function (parser location shift) (pair?)
              #{
                \once \override Tie #'extra-offset = $shift
@@ -372,19 +367,18 @@ topmain =  \relative c'
   gis cis, e gis <cis gis e cis>8-.-\sf <cis gis e cis>-. \clef bass |
 
   \override Beam #'positions = #'(-5 . -4)
-  \stemDown r cis,,,32 \nudge #0.1 e fisis ais \nudge #0.3 \stemUp <cis ais fisis e cis>4 ~ <cis ais fisis e cis>8
+  \stemDown r cis,,,32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ <cis ais fisis e cis>8
   \revert Beam #'positions
 
   \override Beam #'positions = #'(-8 . -7)
-  \stemDown \clef treble cis32 \nudge #0.1 e fisis ais \nudge #0.3 \stemUp <cis ais fisis e cis>4 ~ |
+  \stemDown \clef treble cis32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ |
   \revert Beam #'positions
 
   <cis ais fisis e cis>8
 
   \override Beam #'positions = #'(-4 . -3)
-  \stemDown cis32 \nudge #0.2 e fisis ais \stemUp
+  \stemDown cis32 e fisis ais \stemUp
   \revert Beam #'positions
-  \nudge #0.5
 
   <cis ais fisis e cis>2.^\fermata-\sf \clef bass |				%165
 
@@ -398,7 +392,7 @@ topmain =  \relative c'
   \stemUp <a! fis dis bis a>4 ~ <a fis dis bis a>8
 
   \override Beam #'positions = #'(-9 . -8	)
-  \stemDown \clef treble a32 bis dis fis \nudge #0.25 \stemUp <a fis dis bis a>4 ~ |
+  \stemDown \clef treble a32 bis dis fis \stemUp <a fis dis bis a>4 ~ |
   \revert Beam #'positions
 
   %end of page
@@ -787,13 +781,13 @@ bottom =  \relative c {
   fisis,4 ~ fisis8 \stemDown
 
   \override Beam #'positions = #'(-11 . -10)
-  fisis32 ais \nudge #0.3 cis \nudge #0.1 e
+  fisis32 ais cis e
   \revert Beam #'positions
 
   \stemUp <fisis e cis ais fisis>4 ~ <fisis e cis ais fisis>8 \stemDown
 
   \override Beam #'positions = #'(-8 . -7)
-  fisis32 ais cis \nudge #0.1 e \nudge #0.3 |
+  fisis32 ais cis e |
   \revert Beam #'positions
 
   \stemUp <fisis e cis ais fisis>4 \stemNeutral <e' cis ais fisis>2.^\fermata |	%165
