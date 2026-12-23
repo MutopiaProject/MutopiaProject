@@ -3,7 +3,6 @@
 horn = \relative c'
 {
   \set subdivideBeams = ##t
-  \set Score.beatLength = #(ly:make-moment 1 8)
   \transposition f
   R1*2 |
   g2.(^\p a4 |
