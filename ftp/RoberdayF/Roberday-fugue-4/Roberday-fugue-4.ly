@@ -27,9 +27,6 @@
 }
 
 soprano = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   \time 4/2
   % 1 :
   \override MultiMeasureRest #'staff-position = #0 R\breve
@@ -116,9 +113,6 @@ soprano = \relative do' {
 }
 
 alto = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %  1 :
   s1 s1
   s1 s1
@@ -202,9 +196,6 @@ alto = \relative do' {
 }
 
 tenor = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %  1 :
   \stemUp \tieUp do1 sol2 la~
   la si do mi,
@@ -288,9 +279,6 @@ tenor = \relative do' {
 }
 
 basse = \relative do {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %  1 :
   \override MultiMeasureRest #'staff-position = #-4 R\breve
   R\breve
@@ -374,9 +362,6 @@ basse = \relative do {
 }
 
 sopranoCaprice = \relative do'' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %\tempo 4 = 225
   \time 4/2
   %  1 :
@@ -441,9 +426,6 @@ sopranoCaprice = \relative do'' {
   \override Script #'padding = # 0.8 mi1^\fermata
 }
 altoCaprice = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %  1 :
   re2 mi2 re1
   mi1 r1
@@ -507,9 +489,6 @@ altoCaprice = \relative do' {
 }
 
 tenorCaprice = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   %  1 :
   si2 do1 si2
   do1 r2 mi4\rest do4
@@ -573,9 +552,6 @@ tenorCaprice = \relative do' {
 }
 
 basseCaprice = \relative do {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   \time 4/2
   %  1 :
   fa2 mi2 sol1
