@@ -39,7 +39,7 @@ SgMbTimpani =
 
         \oneMMRNumberOff
         \cueDuring #"scoreSgMbCornoII" #UP {
-          s4 * 0 -\tweak #'extra-offset #'(-1 . -1.5 )
+          s4 * 0
           ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
         }
         \oneMMRNumberOn
@@ -169,7 +169,7 @@ SgMbTimpani =
 
   <<
     {\once \override MultiMeasureRest #'minimum-length = #17 R1 * 20}
-    {s1 * 0 -\tweak #'extra-offset #'(0 . -1.5 ) ^\markup {"[E muta in C]"}}
+    {s1 * 0 ^\markup {"[E muta in C]"}}
   >>
 
   \tag #'partScore {
