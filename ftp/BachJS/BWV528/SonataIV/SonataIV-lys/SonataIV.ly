@@ -27,12 +27,6 @@
 
 staffSettings = {
   \set Staff.midiInstrument = "church organ"
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
-  #(override-auto-beam-setting '(end 1 24 3 8) 1 8)
-  #(override-auto-beam-setting '(end 1 24 3 8) 2 8)
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \override TupletNumber #'transparent = ##t
 }
