@@ -521,7 +521,6 @@
     }
     \\
     {
-      \once \override Voice.TrillSpanner #'extra-offset = #'(1.5 . -3.5) %move trillspanner
       s8. \startTrillSpan s16 \stopTrillSpan s4
     }
   >>
