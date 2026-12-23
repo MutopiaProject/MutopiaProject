@@ -27,8 +27,6 @@ global = {
   \key h \minor
   \time 2/4
   #(set-accidental-style 'default)
-  #(revert-auto-beam-setting   '(end * * 2 4) 1 4)
-  #(override-auto-beam-setting '(end 1 16 2 4) 1 4)
 }
 
 halsup = {
