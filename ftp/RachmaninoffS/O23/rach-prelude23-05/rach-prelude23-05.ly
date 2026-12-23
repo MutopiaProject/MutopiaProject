@@ -454,7 +454,6 @@ LHone = \relative c, {
              ((-1 . 0) (-0.4 . -0.4) (0.3 . -0.4) (0.7 . 0))
              ) Tie
   c ~ |
-  \once \override Staff.Accidental.extra-offset = #'(0.8 . 0)
   <fis, c' d>2--) s | s2. r8 a16( c |
   <b d>2--) s | s1 \mg |
   s2. \merge a8-- \merge b-- | \md \voiceFour \shape #'((0.2 . 0.3)(0 . -0.4)(0 . -0.4)(0 . 0)) Tie <c fis,>2--  ~ c8 \mg \merge d-- \merge e-- \merge fis-- | \mg
