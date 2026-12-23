@@ -403,7 +403,6 @@ text = \lyricmode {
       \consists Horizontal_bracket_engraver
       \override HorizontalBracket #'direction = #UP
       \override HorizontalBracket #'outside-staff-priority = #1000
-      \override HorizontalBracket #'extra-offset = #'(0 . -1)
       \override RehearsalMark #'outside-staff-priority = #-1000
       \override RehearsalMark #'break-visibility = #begin-of-line-invisible
       \override RehearsalMark #'font-size = #1
