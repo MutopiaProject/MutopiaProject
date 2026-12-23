@@ -56,9 +56,6 @@ global = {
                                              ,(make-accidental-rule 'any-octave 1)
                                              ,(make-accidental-rule 'same-octave 1))
   \set Staff.extraNatural = ##f
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
   \override Score.TupletBracket #'bracket-visibility = ##f
   \override Score.TupletNumber #'transparent = ##t
   \key b \minor \time 2/2 s1* 77 \bar "|."
