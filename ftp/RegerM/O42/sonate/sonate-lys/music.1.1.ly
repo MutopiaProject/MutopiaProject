@@ -45,7 +45,7 @@
 
     cs( e g) c!-. bf!( a g) e-. f( a d) cs-. d( e f) a-.\! |
     % measure 8***********************************************************************************
-    a8-. <bf bf, d,, g,>4->\sf\arpeggio g='''16(\ff-- ef--) \beamEight \times 2/3 { d([ f ef) }
+    a8-. <bf bf, d,, g,>4->\sf\arpeggio g='''16(\ff-- ef--) \times 2/3 { d([ f ef) }
     bf16*2/3( c a)] bf([\> f g) d( ef g]) |
 
     % ********************************************************************************************
@@ -54,7 +54,6 @@
 
     % measure 9***********************************************************************************
 
-    \beamFour
     \times 2/2 { bf16-- cs,\!\<( } d f) a,-- c( bf) a( g) c( bf) f( e) c'( bf) d,\!(
     % measure 10**********************************************************************************
     cs)\ff bf!( a
@@ -282,14 +281,12 @@
 
   % measure 31 *********************************************************************************
   <f=''' a, d,,='>8-- e16(\< \p d)
-  \beamEight
   \times 2/3 { cs='''16([ d a }
   bf16*2/3 a g)]
   f([ e f
   d a bf)]
   a([ e f
   d bf a=)] \! |
-  \beamFour
   % measure 32 *********************************************************************************
   gs=8.->\ff( <f'=' d' b'>16) a,=8.( <f'=' d' a'>16) c='8.( <a'=' fs' d'>16)
   bf,!8.( <g'! d' d'>16) |
@@ -299,8 +296,7 @@
   % ********************************************************************************************
 
   % measure 33 *********************************************************************************
-  \beamEight
-  a,=16([ b32 cs\< d e f! gs)] a([ bf! b cs! d e f gs)] a([ bf b cs d e f gs] \! \beamFour
+  a,=16([ b32 cs\< d e f! gs)] a([ bf! b cs! d e f gs)] a([ bf b cs d e f gs] \!
   a16)-.\ffz  a,=''(\<^\markup { \italic rit. } cs e\!) |
   % measure 34 *********************************************************************************
   a='''16--
@@ -349,7 +345,7 @@
   % ********************************************************************************************
 
   % measure 39.5 ******************************************************************************
-  \beamEight \times 2/3 { bf!16([ \ff fs g) } d16*2/3( ef bf)] \beamFour
+  \times 2/3 { bf!16([ \ff fs g) } d16*2/3( ef bf)]
   \afterGrace a4-- { \cbNoDivide b32[(\< cs d e f g a b cs d e f g a b cs)] \! \cbDivide } |
   % measure 40 *********************************************************************************
   <d,,=' a' f' d'>4.->_\markup { \hspace #0 \raise #-3 \italic {con tutta forza}}
@@ -420,7 +416,7 @@
   \stemDown <a='' cs, e, a,>16( <g='' bf,>) <f a,>--( <e cs>--)
   \stemNeutral <f d>( \> e) d--( c--) \!
   \once \override DynamicText #'extra-offset = #'(0 . -1)
-  \beamEight \times 2/3 { b([ \p d, \< b' } d16*2/3 f a)] gs([ a f e f d)] |
+  \times 2/3 { b([ \p d, \< b' } d16*2/3 f a)] gs([ a f e f d)] |
   % measure 46 *********************************************************************************
   cs=''([ a e' g a c!)] bf([ e, a g a e)] f([ e g a b cs)] d([ a e' f g a)] \! |
   % measure 47 *********************************************************************************
@@ -433,7 +429,7 @@
   cs='16*2/3([_\markup { \italic sempre \dynamic ff } e bf a
   \textSpannerUp
   \override TextSpanner #'edge-text = #'("rit. " . "")
-  c \startTextSpan bf)] \beamFour a16( bf c bf) a16( \< cs e gs a) \! gs( \> a g) \! \stopTextSpan |
+  c \startTextSpan bf)] a16( bf c bf) a16( \< cs e gs a) \! gs( \> a g) \! \stopTextSpan |
   % measure 50 *********************************************************************************
   \bar "||" \key d \major
   fs8.(^\markup { \italic { a tempo } } \p \< a16) <d='' fs,>8.( <e a,>16) \!
@@ -502,21 +498,19 @@
   \slurNeutral
   % measure 59 *********************************************************************************
   <e=''' g,>16( <d f,>) <a f>-. <f d>-. <d f,>-. <a f>( <f d>) d-.
-  \stemDown \beamEight a32([ f' d' a' bf a g f)] \stemNeutral e([ d cs! bf a g f! e)] \beamFour |
+  \stemDown a32([ f' d' a' bf a g f)] \stemNeutral e([ d cs! bf a g f! e)] |
   \bar "||" \key d \minor
   % measure 60 *********************************************************************************
   d8->(_\markup { \italic { con tutta forza } } <d''=''' f, a,>16) f,,='32( e)
   d8->( <d''=''' f, a,>16) d,,='32( c)
   bf8->( <d''=''' d, f,>16) bf,,=32( a)
-  \beamEight \times 2/3 { g16([ a c) } \times 2/3 { bf( d f)] } \beamFour |
+  \times 2/3 { g16([ a c) } \times 2/3 { bf( d f)] } |
   % measure 61 *********************************************************************************
   <e=' gs,>8.( <b' b'>16) <e,=' a,>8.( <c' c'>16) <g!=' bf,!>8.( <cs='' cs'>16)
   <f,=' bf,>8.( <d'='' d'>16) |
   % measure 62 *********************************************************************************
-  \beamEight
   g,,=8->[~ g32 \< a( bf d] \times 2/3 { ef[ fs g } \times 2/3 { a bf! d \! } ef16) gs,,=(]
   a32[ \< b cs d e f g gs)] \times 8/11 { a32[( b cs d e f g gs a b cs]) \! } |
-  \beamFour
   % measure 63 *********************************************************************************
   <d,,=' a' f' d'>4.-> \fff
   <a'' fs>8->
