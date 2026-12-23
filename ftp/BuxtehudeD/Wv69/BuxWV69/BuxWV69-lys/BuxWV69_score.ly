@@ -36,7 +36,6 @@ mystaffsize = #16
 \layout{
   \context {
     \Score
-    \override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
     \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
   }
   \context {
