@@ -97,10 +97,6 @@ topC = \relative fis' {
   fis'1 \fermata \bar "||" \break
   %%...........................................................
   \time 12/16
-  #(override-auto-beam-setting '(end * * * *) 3 16)
-  #(override-auto-beam-setting '(end * * * *) 6 16)
-  #(override-auto-beam-setting '(end * * * *) 9 16)
-  #(override-auto-beam-setting '(end * * * *) 12 16)
 
   \repeat volta 2 {
     \partial 16 r16
@@ -316,10 +312,6 @@ bottomC = \relative h {
   fis \fermata \bar "||" \break
   %%...........................................................
   \time 12/16
-  #(override-auto-beam-setting '(end * * * *) 3 16)
-  #(override-auto-beam-setting '(end * * * *) 6 16)
-  #(override-auto-beam-setting '(end * * * *) 9 16)
-  #(override-auto-beam-setting '(end * * * *) 12 16)
 
   \repeat volta 2 {
     \partial16 r16

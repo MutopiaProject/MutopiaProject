@@ -1,6 +1,5 @@
 topA = \relative e' {
   \globalA
-  \tripletBeams
   \tupletUp
   \set Staff.midiInstrument = "harpsichord"
   \clef treble
@@ -214,7 +213,6 @@ topA = \relative e' {
 bottomA = \relative h {
   \set Staff.midiInstrument = "harpsichord"
   \globalA
-  \tripletBeams
   \tupletUp
   \clef bass
 
