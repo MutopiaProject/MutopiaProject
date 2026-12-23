@@ -73,7 +73,6 @@ dimTxt = \markup { \halign #-0.8 dim. }
 
 upper = \relative c' {
   \override Staff.NoteCollision #'merge-differently-headed = ##t %Set to ##f if you prefer the melodic line & accompaniment to be split
-  #(override-auto-beam-setting '(end * * * *) 6 8 'Score)
 
   \clef treble \key fis \minor \time 6/4 \partial 4
   \repeat volta 1 {
@@ -276,7 +275,6 @@ upper = \relative c' {
 }
 
 lower = \relative c {
-  #(override-auto-beam-setting '(end * * * *) 6 8 'Score)
   \clef bass \key fis \minor \time 6/4 \partial 4
   r4 |
 
