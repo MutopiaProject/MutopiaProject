@@ -636,8 +636,6 @@ dynamicc = {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAxisGroup
-      #'keep-fixed-while-stretching = ##t
       %\override VerticalAlignment #'forced-distance = #6
     }
     \context {
