@@ -762,7 +762,6 @@ dynamics = {
   s4.*5
   s8\< s\! s16*2/3\> s s\!
   s4.*3
-  \once \override TextScript #'extra-offset = #'(0 . 2.1)
   s8-\dim s4
   s16*2/3\< s s\! s8 s16*2/3\> s s\!
   s16*2/3\< s s\! s8 s16*2/3\> s s\!
@@ -846,7 +845,6 @@ dynamics = {
   s4.*3
   s8\< s16*2/3\! s s\> s s s\!
   s4.*3
-  \once \override TextScript #'extra-offset = #'(0 . 2.1)
   s8-\dim s4
   \setHairpinDim
   s16*2/3\< s s\! s8 s16*2/3\> s s\!
