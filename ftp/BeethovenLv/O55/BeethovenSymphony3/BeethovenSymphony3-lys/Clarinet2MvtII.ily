@@ -126,7 +126,7 @@ clarinetTwoMvtII = \relative c'
   g8 g(\> f e) |
   f8\p f16. f32 f8 r |
   R2*4 |
-  c'4\p bes8 a~ |
+  c'4\p( bes8 a) |
   \dimHairpin
   gis4\< d\sf\> |
   cis8\p r r4 |

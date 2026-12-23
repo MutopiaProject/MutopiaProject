@@ -18,7 +18,7 @@ bassoonTwoMvtI = \relative c
     g-. ges2\sf |
     ges2\sf ges4\sf |
     f4 r r |
-    r r bes4~\sf( |
+    r r bes4\sf( |
     aes) aes2\sf |
     aes\sf aes4~\sf |
     aes g2\sf |

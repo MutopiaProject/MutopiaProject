@@ -32,7 +32,7 @@ violinTwoMvtII = \relative c'
   r4 f8(\p ees) |
   \dimHairpin
   ees8 ees( c\sf\> ees) |
-  b8~\p r r4 |
+  b8\p r r4 |
   \crescHairpin
   g'4(\p f8 ees) |
   d4.(\< f8 |
@@ -256,10 +256,10 @@ violinTwoMvtII = \relative c'
   <aes ges'>) \repeat unfold 3 <aes ges'>8 ees'16~ |
   ees( des) r des( c) des r des~ |
   des( d) r d'~\sf d( d,) r d~ |
-  d( c) r c~ b( c) r c~ |
+  d( c) r c( b c) r c~ |
   c( c') r c~\sf\< c( c,) r c~ |
   c( c) r c~\> c( c) r c~ |
-  c(\pp b) r b~ c( b) r b |
+  c(\pp b) r b( c b) r b |
   c4\pp r |
   c4( bes8 aes8) |
   g8(\< c4 e8) |

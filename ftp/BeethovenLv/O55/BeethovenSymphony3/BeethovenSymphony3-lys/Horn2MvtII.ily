@@ -146,7 +146,7 @@ hornTwoMvtII = \relative c''
   << {s4\< s\>} {b2(} >> |
   c8)\! r r4 |
   \dimTextDecresc
-  b2~ | b~ | b~\> |
+  b2~ | b~ | b\> |
   R2*4 |
   g'2(\pp | c,4) r |
   g'2( | c,4) r |
