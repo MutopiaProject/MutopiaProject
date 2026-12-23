@@ -105,10 +105,6 @@ fluteC = \relative h' {
   ais1 \fermata \bar "||" \break
   %%...........................................................
   \time 12/16
-  #(override-auto-beam-setting '(end * * * *) 3 16)
-  #(override-auto-beam-setting '(end * * * *) 6 16)
-  #(override-auto-beam-setting '(end * * * *) 9 16)
-  #(override-auto-beam-setting '(end * * * *) 12 16)
 
   \repeat volta 2 {
     \partial16 fis,16
