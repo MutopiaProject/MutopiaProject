@@ -35,7 +35,6 @@ mystaffsize = #15
 \layout{
   \context {
     \Score
-    \override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
   }
   \context {
     \Staff
