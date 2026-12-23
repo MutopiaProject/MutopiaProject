@@ -34,9 +34,6 @@ soprano =  {
   \override Score.MetronomeMark #'stencil = #'()
   \relative do'' {
     \voiceOne
-    #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-    #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-    #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
     mi2 ~ mi8[ fad32 mi red mi] mi8.^\prall red32 mi |
     fad1 ~ |
     fad16 mi red( mi) fad( mi) sol( fad) la4 ~ la32[ do si la sol16 la32 fad] |
