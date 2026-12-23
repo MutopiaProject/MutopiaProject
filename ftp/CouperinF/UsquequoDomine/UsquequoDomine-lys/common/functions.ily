@@ -74,7 +74,7 @@ global =
 
 scoreInit =
 #(define-music-function (parser location) ()
-   #{ \scoreTweak #$(*current-piece*) #})
+   (make-music 'SequentialMusic))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Clefs
