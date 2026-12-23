@@ -4,8 +4,6 @@ violinPartII = \relative f' {
   \override Hairpin #'minimum-length = #5
   \noTupletBracket
 
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
-
   R4.*8
   | f4(-\f es8 ~
 
