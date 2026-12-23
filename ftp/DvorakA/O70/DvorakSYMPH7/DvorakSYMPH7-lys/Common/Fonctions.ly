@@ -166,18 +166,8 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
           (group-by-2 (string->list lower-case-accented-string) (list)))
          (upper-case-accented-chars
           (group-by-2 (string->list upper-case-accented-string) (list))))
-     (set! string-upper-case
-           (lambda (str)
-             (define (replace-chars str froms tos)
-               (if (null? froms)
-                   str
-                   (replace-chars (regexp-substitute/global #f (car froms) str
-                                                            'pre (car tos) 'post)
-                                  (cdr froms)
-                                  (cdr tos))))
-             (string-upcase (replace-chars str
-                                           lower-case-accented-chars
-                                           upper-case-accented-chars))))
+     ;; Guile 2 and later upcase accented letters themselves
+     (set! string-upper-case string-upcase)
      (set! accented-char-upper-case?
            (lambda (char1 char2)
              (member (string char1 char2) upper-case-accented-chars string=?)))
