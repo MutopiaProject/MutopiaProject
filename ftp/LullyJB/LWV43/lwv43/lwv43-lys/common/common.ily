@@ -38,10 +38,6 @@
     \Staff
     \consists "Mark_engraver"
   }
-  \context {
-    \Lyrics
-    minimumVerticalExtent = #'(-0 . 0)
-  }
 }
 
 \includeTweaks
