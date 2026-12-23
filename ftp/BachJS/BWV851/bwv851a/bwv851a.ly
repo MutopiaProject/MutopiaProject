@@ -34,13 +34,6 @@ right =  {
   \key re \minor
   \clef treble
 
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 3 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 5 8 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Voice)
-  #(override-auto-beam-setting '(end * * * *) 7 8 'Voice)
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \relative do' {
     r8 r16 la' \times 2/3  {
@@ -99,8 +92,6 @@ right =  {
 left =  {
   \clef bass
   \key re \minor
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
   \override Staff.NoteCollision #'merge-differently-dotted = ##t
   \relative do {
     re8 re re re re re re re |
@@ -128,7 +119,6 @@ left =  {
     mi re mi re mi re mi re |
     fad re fad re ~ <<
       {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Voice)
         sol la sol fa |  %20a
         mi sol fa mi re mi fa4 | %21a
         mi8 sol fa mi fa mi fa ~ \times 2/3 { fa16[ mi re] } | %22a
