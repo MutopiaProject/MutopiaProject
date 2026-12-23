@@ -130,7 +130,7 @@ bassoonOneMvtII = \relative c'
   r16 f'-. f-. g-. f-. ees-. d-. c-. |
   b8 r r16 d-. c-. b-. |
   c8 cis~ cis g-. |
-  d'8 r d4~\sf |
+  d'8 r d4\sf |
   ees2 |
   d |
   c~ |

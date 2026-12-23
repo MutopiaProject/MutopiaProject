@@ -72,9 +72,9 @@ clarinetTwoMvtIV = \relative c''
   \override DynamicTextSpanner #'dash-period = #-1.0
   \crescTextCresc
   a4-.(\< bes-.) |
-  f8( a4\sf c8~) |
+  f8( a4\sf c8)( |
   \dimTextDecresc
-  bes4(\> a8 aes) |
+  bes4)(\> a8 aes) |
   a(\p b c) r |
   r8 a-.\f a-. a-. |
   \repeat unfold 2 {r8 bes-. bes-. bes-. |}
