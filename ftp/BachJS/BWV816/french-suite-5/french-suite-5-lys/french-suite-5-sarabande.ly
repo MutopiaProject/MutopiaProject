@@ -28,23 +28,15 @@ Global = {
   \time 3/4
 }
 
-noCut = {
-  \override Grace.Stem   #'stroke-style = #'()
-}
-
 VoiceI =  \relative c'' {
   \repeat volta 2 {
     b4.\mordent  c8[ a8.\prall g16]
     d'4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut d
-      \revert Stem #'stroke-style
+      d
     }
     e2\mordent
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut g,8
-      \revert Stem #'stroke-style
+      g,8
     }
     fis4.  c'8[ b\mordent a]
     a2.
@@ -58,9 +50,7 @@ VoiceI =  \relative c'' {
     cis4.\prall b8 a4
     g16\prall fis g8 e'4. d16 cis
     g'8 fis16 e a8. fis16 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     d4~
     d8. b16 cis4.\trill d8
@@ -73,32 +63,24 @@ VoiceI =  \relative c'' {
     c4. b8 a4
     c'4. b16 a b8. e,16
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     dis4.\prall e16 fis b,8. a'16
     g8. fis16 dis4.\trill e8
     e2.
     b4.\mordent  c8[ a8.\prall g16]
     f'4\mordent \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut f
-      \revert Stem #'stroke-style
+      f
     }
     e2
     d8. c32 b a'8. g16 f e d c
     e4 d16\prall c d8 c4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut b8
-      \revert Stem #'stroke-style
+      b8
     }
     a4.  b8[ g8.\prall fis16]
     d'4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut d
-      \revert Stem #'stroke-style
+      d
     }
     e2\mordent
     d,16 e fis g a b c a \times 2/3 { b[ a g]} \times 2/3 { a[ g fis]}
