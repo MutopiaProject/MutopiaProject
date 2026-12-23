@@ -143,21 +143,7 @@ moveDyn =
     \once \override DynamicText.extra-offset = #real
   #})
 
-% Default tenuto hides inside slur, pushing slurs outwards and prevent
-% staves to be compacted. And padding is too small, so it can stick
-% very close to beams.
-#(define my-script-alist (list-copy default-script-alist))
-#(set! my-script-alist
-       (acons "tenutoalt"
-              (acons 'avoid-slur 'outside
-                     (acons 'quantize-position #f
-                            (acons 'padding 0.4
-                                   (assoc-ref default-script-alist "tenuto"))))
-              my-script-alist))
-
-#(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
-
-tenutoAlt = #(make-articulation "tenutoalt")
+tenutoAlt = \tenuto
 
 
 %-------- The following funcs are for slur shape tuning
@@ -837,7 +823,6 @@ Dynamics = {
   \layout {
     \context {
       \Score
-      scriptDefinitions = #my-script-alist
       \omit TupletBracket
       \override TupletBracket.avoid-slur = #'ignore
       \override DynamicTextSpanner.font-size = 0
