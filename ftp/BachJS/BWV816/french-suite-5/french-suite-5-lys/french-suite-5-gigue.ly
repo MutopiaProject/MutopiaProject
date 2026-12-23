@@ -26,10 +26,6 @@
 
 Global =  {
   %	\set Score.beatLength = #(ly:make-moment 1 4)
-  #(override-auto-beam-setting '(end * * * *) 3 16 'Score )
-  #(override-auto-beam-setting '(end * * * *) 6 16 'Score )
-  #(override-auto-beam-setting '(end * * * *) 9 16 'Score )
-  #(override-auto-beam-setting '(end * * * *) 12 16 'Score )
 
   %	#(override-auto-beam-setting '(begin * * * *) 1 16  )
   %	#(override-auto-beam-setting '(begin * * * *) 4 16  )
