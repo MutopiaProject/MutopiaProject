@@ -1,5 +1,4 @@
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
-hpDown = { \once\override Hairpin #'extra-offset = #'(0 . -1) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(-0.25 . -2) }
 hpDownExtra = { \once\override Hairpin #'extra-offset = #'(-0.25 . -2) }
 lyrDown = {
@@ -146,7 +145,7 @@ sopNotes = {
   % 64
   a'4\> a'8\! r8 a'4\p a' | g'4 g'8 g' g'4 g'8 g' | fis'4. fis'8 fis'8 r8 fis'8 fis' | e'4. e'8 e'4 e' |
   % 68
-  d'4\> d'8\! r8 \dtDown \hpDown fis'4\p\< a'4\! | d''4.\mf fis'8\> fis'\! r8 g'4 | a'4 a'8 b' fis'4. fis'8 | d'8 r8 r4 d'4\p d'8 d' |
+  d'4\> d'8\! r8 \dtDown fis'4\p\< a'4\! | d''4.\mf fis'8\> fis'\! r8 g'4 | a'4 a'8 b' fis'4. fis'8 | d'8 r8 r4 d'4\p d'8 d' |
   % 72
   e'4. e'8 e'4 e' | d'2 fis'2\p\< | a'4 a'8 a' b'4 b'8 b'\! | cis''4\> cis''8\! r8 cis''4\mf cis''8\< cis'' |
   % 76
@@ -158,7 +157,7 @@ altNotes = {
   %4
   dis'8 r8 dis'4.^>\p dis'8 cis'8 dis'8 | e'8 r8 e'4.\< e'8 dis'8 e'8 | fis'4 e'8 fis'8 g'4.\! g'8 | g'2\> r8\! g'8\p g'8 g'8 |
   %8
-  g'4 g'8 g'8 g'4. g'8 | g'8 r8 g'8\p g'8 g'4 g'8 g'8 | d'4 \hpDown fis'8\< fis'8 fis'4. fis'8 | fis'8 fis'8 a'8 a'8 \dtDown a'4.\!\f a'8 |
+  g'4 g'8 g'8 g'4. g'8 | g'8 r8 g'8\p g'8 g'4 g'8 g'8 | d'4 fis'8\< fis'8 fis'4. fis'8 | fis'8 fis'8 a'8 a'8 \dtDown a'4.\!\f a'8 |
   %12
   a'8 r8 r4 \dtDown a'8\f a'8 a'8 a'8 | gis'4. gis'8 a'4. a'8 | a'8 r8 r4 \dtDown gis'4\f gis'8 gis'8 | ais'2^> fis'4\mf fis'8 fis'8 |
   %16
@@ -199,7 +198,7 @@ tenNotes = {
   %4
   b8 r8 b4.^>\p b8 b8 b8 | b8 r8 b4.\< b8 b8 b8 | d'4 d'8 d'8 d'4.\! d'8 | d'2\> r8\! d'8\p d'8 d'8 |
   %8
-  cis'4 cis'8 cis'8 d'4. d'8 | d'8 r8 d'8\p d'8 cis'4 cis'8 cis'8 | b4 \hpDown ais8\< ais8 b4. b8 | b8 <b d'>8 <cis' e'>8 <cis' e'>8 \dtDown <d' fis'>4.\!\f <d' fis'>8 |
+  cis'4 cis'8 cis'8 d'4. d'8 | d'8 r8 d'8\p d'8 cis'4 cis'8 cis'8 | b4 ais8\< ais8 b4. b8 | b8 <b d'>8 <cis' e'>8 <cis' e'>8 \dtDown <d' fis'>4.\!\f <d' fis'>8 |
   %12
   <d' fis'>8 r8 r4 <d' fis'>8\f <d' fis'>8 <d' fis'>8 <d' fis'>8 | <d' fis'>4. <d' fis'>8 <d' fis'>4. <d' fis'>8 | <d' fis'>8 r8 r4 \dtDown <d' fis'>4\f <d' fis'>8 <d' fis'>8 | <cis' fis'>2-> <ais cis'>4\mf <ais cis'>8 <ais cis'>8 |
   %16
@@ -251,7 +250,7 @@ tenNotes = {
   %64
   a4\> a8\! r8 \dtDown a4\p a | b4 b8 b a4 a8 a | a4. a8 a r8 a8 a | g4. g8 g4 g |
   %68
-  fis4\> fis8\! r8 \dtDown \hpDown a4\p\< a\! | fis4.\mf fis8\> fis\! r8 d4 | d4 d8 d fis4. fis8 | fis8 r8 r4 fis4\p fis8 fis |
+  fis4\> fis8\! r8 \dtDown a4\p\< a\! | fis4.\mf fis8\> fis\! r8 d4 | d4 d8 d fis4. fis8 | fis8 r8 r4 fis4\p fis8 fis |
   %72
   e4. e8 g4 g | fis2 d'2\p\< | cis'4 cis'8 cis' d'4 d'8 d'\! | e'4\> e'8\! r8 e'4\mf e'8\< e' |
   %76
@@ -292,9 +291,9 @@ basNotes = {
   %64
   fis4\> fis8\! r8 fis4\p fis | e4 e8 e e4 e8 e | d4. d8 d r8 d8 d | d4. d8 cis4 cis |
   %68
-  d4\> d8\! r8 \dtDown \hpDown d4\p\< cis\! | \dtDown b,4.\mf a,8\> a,\! r8 g,4 | fis,4 fis,8 g, a,4. a,8 | b,8 r8 r4 b,4\p b,8 b, |
+  d4\> d8\! r8 \dtDown d4\p\< cis\! | \dtDown b,4.\mf a,8\> a,\! r8 g,4 | fis,4 fis,8 g, a,4. a,8 | b,8 r8 r4 b,4\p b,8 b, |
   %72
-  g,4. b,8 a,4 a, | d2 \dtDown \hpDown d'2\p\< | cis'4 cis'8 cis' b4 b8 b\! | a4\> a8\! r8 a4\mf a8\< a |
+  g,4. b,8 a,4 a, | d2 \dtDown d'2\p\< | cis'4 cis'8 cis' b4 b8 b\! | a4\> a8\! r8 a4\mf a8\< a |
   %76
   g g g g\! g4\> g8\! r8 | r2 \dtDown <e a>2\f | << \context Voice = basVoice { <d a>1 } \\ { \dynamicUp s2\> s2\! } >> |
 }
