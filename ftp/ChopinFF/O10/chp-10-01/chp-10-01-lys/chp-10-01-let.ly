@@ -1645,11 +1645,9 @@ rechts = \context Staff \relative c'{
   _5%F2
   % =============== % TAKT 32:
   % ---- 1. Gruppe:
-  #(Text .6 1.8 #t)
   es'%N
   -5%F
   -\markup \center-align { { \finger 4 } }%F2
-  #(Text .6 1 #t)
   as,%N
   -3%F
   -\markup \center-align { { \finger 2 } }%F2
@@ -1662,11 +1660,9 @@ rechts = \context Staff \relative c'{
   _3%F2
   % ---- 2. Gruppe:
   \ACHTaus
-  #(Text .6 1.9 #t)
   es!%N
   -5%F
   -\markup \center-align { { \finger 5 } }%F2
-  #(Text .6 1 #t)
   as,%N
   -3%F
   -\markup \center-align { { \finger 2 } }%F2
