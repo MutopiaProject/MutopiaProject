@@ -177,7 +177,6 @@ inlineScoreExerciseBass = \markup {
 
 partOneScale = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {Shewing the position, and name of the notes.}
     \paragraph { \inlineScoreScale }
     \paragraph {" "}

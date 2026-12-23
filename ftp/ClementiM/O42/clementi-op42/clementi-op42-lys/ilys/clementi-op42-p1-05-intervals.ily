@@ -119,7 +119,6 @@ inlineScoreHarmonyExample = \markup {
 
 partOneIntervals = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {
       An \caps interval \normal-text is the distance, or difference between two sounds in point
       of \caps gavity \normal-text or \caps acuteness.
@@ -133,7 +132,6 @@ partOneIntervals = \markuplist {
       The \caps regular \normal-text progression of the  \caps other notes in the \caps natural, which is
       also called \caps diatonic scale, is by an \caps interval of two semitones or a whole note.
     }
-    \paragraph{""}
     \paragraph{
       Example of the \caps Natural or \caps Diatonic scale.
     }
@@ -144,12 +142,9 @@ partOneIntervals = \markuplist {
       \caps interval between C and E, or between D and F, etc: is called a
       \caps third; and so on.
     }
-    \paragraph {""}
     \paragraph {Example of \larger \caps Intervals}
-    \paragraph {""}
     \inlineScoreIntervals
     \paragraph {The \caps interval of an 8 \super th is commonly called an \caps octave.}
-    \paragraph {""}
     \paragraph {
       N.B. The nature, and name of the \caps intervals remain the same, whether the single
       notes be played \caps successively, or whether two, or more, be struck \caps together: the

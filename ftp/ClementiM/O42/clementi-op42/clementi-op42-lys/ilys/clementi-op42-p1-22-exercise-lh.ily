@@ -107,13 +107,10 @@ partOneFingeringLeftHand = \markuplist {
     \paragraph{ \scoreFingeringExerciseThirtyOne }
     \paragraph{ \scoreFingeringExerciseThirtyTwo }
     \paragraph{ \scoreFingeringExerciseThirtyThree }
-    \paragraph{  }
     \paragraph{
       The majority of the preceding passages for the right hand can be used
       for the same exercise with the left hand, by the ingenuity and industry
       of the pupil, which is very advantageous.
     }
-    \paragraph{  }
-    \paragraph{  }
   }
 }

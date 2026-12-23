@@ -874,7 +874,6 @@ scoreFingeringExerciseTwentyNine = \markup {
 
 partOneFingeringRightHand = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph{  }
     \paragraph{ \scoreFingeringExerciseOne " " \scoreFingeringExerciseTwo }
     \paragraph{ \scoreFingeringExerciseThree }
     \paragraph{ \scoreFingeringExerciseFour }
@@ -903,6 +902,5 @@ partOneFingeringRightHand = \markuplist {
     \paragraph{ \scoreFingeringExerciseTwentySeven }
     \paragraph{ \scoreFingeringExerciseTwentyEight }
     \paragraph{ \scoreFingeringExerciseTwentyNine }
-    \paragraph{  }
   }
 }

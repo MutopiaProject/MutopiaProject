@@ -102,10 +102,8 @@ inlineScoreExtensionsExThree = \markup {
 
 partOneExtensionsContractions = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph{  }
     \paragraph{ \inlineScoreExtensionsExOne }
     \paragraph{ \inlineScoreExtensionsExTwo }
-    \paragraph{  }
     \paragraph{
       \larger "N.B." The \larger{ \up-tied-lyric \finger 5 \finger 1 }means
       that after striking \larger C  with the \concat{ 5 \super th } finger, the thumb is shifted on the
@@ -114,7 +112,6 @@ partOneExtensionsContractions = \markuplist {
     \paragraph{
       In a similar manner the left hand "thus:   " \inlineScoreExtensionsExThree
     }
-    \paragraph{ }
     \paragraph{
       Which mode of fingering should be much practised in various ways, the \caps "legato-style" requiring
       it very frequently.
@@ -123,6 +120,5 @@ partOneExtensionsContractions = \markuplist {
       The shakes should be practised with every finger, not excluding the thumb; and upon the
       short as well as long keys.
     }
-    \paragraph{ }
   }
 }

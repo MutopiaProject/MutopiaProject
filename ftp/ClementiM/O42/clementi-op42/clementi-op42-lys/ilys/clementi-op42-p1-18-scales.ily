@@ -921,56 +921,32 @@ partOneMajorMinorScales = \markuplist {
     \paragraph{ \inlineScaleGmaj }
     \paragraph{" "}
     \paragraph{ \inlineScaleEmin }
-    \paragraph{   }
     \paragraph{ \inlineScaleDmaj }
-    \paragraph{   }
     \paragraph{ \inlineScaleBmin }
-    \paragraph{   }
     \paragraph{ \inlineScaleAmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleFisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleEmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleCisMin  }
-    \paragraph{  }
     \paragraph{ \inlineScaleBmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleGisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleFismaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleDisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleDesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleBesMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleAesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleFmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleEesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleCmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleBesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleGmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleFmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleDmin }
-    \paragraph{  }
     \paragraph{
       N.B. All the preceding Scales should be extended, in practising, 2 or 3 octaves more, as
       likewise
     }
-    \paragraph{  }
     \paragraph{ \inlineScaleRHChromatic }
-    \paragraph{  }
     \paragraph{ \inlineScaleLHChromatic }
-    \paragraph{  }
     \paragraph{
       N.B. The semitones are to be fingered in the same way, ascending and descending.
     }

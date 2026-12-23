@@ -45,22 +45,18 @@ inlineScoreLedgerLines = \markup {
 
 partOnePreliminaries = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {
       All musical sounds are expressed by certain characters, called notes, which are named
       from the first seven letters of the alphabet: A, B, C, D, E, F, G.
     }
-    \paragraph {""}
     \paragraph {
       The Stave \inlineScoreBlankStaff contains five lines, and four spaces: the lowest
       line is called the first.
     }
-    \paragraph {""}
     \paragraph{
       The notes are placed on the lines, or spaces above, or under the stave and the
       additional, called \caps Ledger \normal-text lines \inlineScoreLedgerLines are for the higher and lower
       notes.
     }
-    \paragraph {""}
   }
 }
