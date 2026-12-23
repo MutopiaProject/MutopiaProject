@@ -1,6 +1,5 @@
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(-0.25 . -2) }
-hpDownExtra = { \once\override Hairpin #'extra-offset = #'(-0.25 . -2) }
 lyrDown = {
   \override LyricText #'extra-offset = #'(0 . -1)
   \override LyricHyphen #'extra-offset = #'(0 . -1)
@@ -261,7 +260,7 @@ basNotes = {
   %4
   b,8 r8 b,4.^>\p b,8 g,8 b,8 | e8 r8 e4.\< e8 b,8 e8 | d4 b,8 d8 g4.\! g8 | g2\> r8\! g8\p g8 g8 |
   %8
-  e4 e8 e8 g4. g8 | g8 r8 g8\p g8 e4 e8 e8 | g4 \hpDownExtra fis8\< fis8 b4. b8 | b8 b8 a8 a8 \dtDownExtra d'4.\!\f d'8 |
+  e4 e8 e8 g4. g8 | g8 r8 g8\p g8 e4 e8 e8 | g4 fis8\< fis8 b4. b8 | b8 b8 a8 a8 \dtDownExtra d'4.\!\f d'8 |
   %12
   d'8 r8 r4 \dtDownExtra d'8\f d'8 d'8 d'8 | b4. b8 d'4. d'8 | d'8 r8 r4 \dtDown b4\f b8 b8 | fis2^> r2 |
   %16
