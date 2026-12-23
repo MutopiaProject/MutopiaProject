@@ -408,7 +408,7 @@ topmain =  \relative c'
   <gis e cis>4-. <gis' gis,>2-\p <e e,>8.-( <cis cis,>16-) |
   <cis cis,>4-( <bis bis,>-) ~ <bis bis,>8 <bis bis,>-( <gis' gis,>8. <bis, bis,>16-) |	%173
   <dis dis,>4-( <cis cis,>-4-) ~ <cis cis,>8 <cis cis,>-( <gis' gis,>8. <cis, cis,>16-) |
-  <e e,>4-( <dis dis,>-4-) ~ <dis dis,>8 \moveFingering #'(-1 .-3) <dis dis,>-4-( \moveFingering #'(-1 .-3) <gis gis,>8.-5 \moveFingering #'(-1 .-3) <dis dis,>16-4-) |
+  <e e,>4-( <dis dis,>-4-) ~ <dis dis,>8 <dis dis,>-4-( <gis gis,>8.-5 <dis dis,>16-4-) |
   <fis fis,>8-5-(_\markup {\italic "cresc."} <e e,>-) <cis' cis,>-. <e, e,>-.
   <fis fis,>-( <eis eis,>-) <cis' cis,>-. <eis, eis,>-. |
 
