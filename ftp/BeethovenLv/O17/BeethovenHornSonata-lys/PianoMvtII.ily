@@ -29,7 +29,7 @@ pianoRightMvtII = \relative c'
   \repeat unfold 2 {<c g e>8 <d b aes f>16. <d b aes f>32} |
   <c~ g e>8 c32( b d c e d f e g fis a g) |
   <bes~ e,>4\fermata
-  \grace {bes32[( a g fis g a bes c d c bes a g f e d c cis d a] c2)}
+  bes32[( a g fis g a bes c d c bes a g f e d c cis d a] c2)
   <bes e,>4\fermata |
 }
 
@@ -64,7 +64,7 @@ pianoLeftMvtII = \relative c,
   <c e>8 r r <d b aes f>16. <d b aes f>32 |
   \repeat unfold 2 {<c g e>8 <d b aes f>16. <d b aes f>32} |
   <c g e>4 \clef treble <g c e>8( <c e g>) |
-  <c g' bes>4\fermata \clef bass <g c,>4\fermata |
+  <c g' bes>4\fermata s8*9 \clef bass <g c,>4\fermata |
 }
 
 pianoDynamicsMvtII =
