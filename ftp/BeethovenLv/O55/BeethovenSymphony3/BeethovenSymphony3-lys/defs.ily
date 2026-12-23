@@ -230,12 +230,6 @@ outlineMvtII =
 <<
   \rehearsalMarksMvtII
   {
-    #(override-auto-beam-setting '(end 1 24 2 4) 1 8)
-    #(override-auto-beam-setting '(end 1 24 2 4) 2 8)
-    #(override-auto-beam-setting '(end 1 24 2 4) 3 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 1 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 2 8)
-    #(override-auto-beam-setting '(end 1 48 2 4) 3 8)
     \override Score.SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
     \override Score.PaperColumn #'keep-inside-line = ##t
     \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
