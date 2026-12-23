@@ -4,8 +4,6 @@ violinIStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #violinIMarkup
       midiInstrument = #"violin"
     } {
@@ -20,8 +18,6 @@ violinSoloStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #violinSoloMarkup
       midiInstrument = #"violin"
     } {
@@ -36,8 +32,6 @@ violinIIStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #violinIIMarkup
       midiInstrument = #"violin"
     } {
@@ -52,8 +46,6 @@ violaStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #violaMarkup
       midiInstrument = #"viola"
     } {

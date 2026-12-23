@@ -112,8 +112,6 @@ singleStaff =
   (markup? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #instNameMarkup
     } {
       \new Voice { #notes }

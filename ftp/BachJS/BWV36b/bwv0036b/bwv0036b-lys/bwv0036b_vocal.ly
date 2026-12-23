@@ -44,11 +44,6 @@ keybMarkup = \markup {
       incipit-width = 1.0\cm
       indent = 2.2\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -86,11 +81,6 @@ keybMarkup = \markup {
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -181,11 +171,6 @@ keybMarkup = \markup {
     \layout {
       \context { \Staff \RemoveEmptyStaves }
       \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
-      \context {
         \Voice
         \override Script.padding = #0.5
       }
@@ -223,11 +208,6 @@ keybMarkup = \markup {
       incipit-width = 1.0\cm
       indent = 2.2\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }

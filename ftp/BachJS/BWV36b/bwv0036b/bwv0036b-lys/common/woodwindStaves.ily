@@ -4,8 +4,6 @@ fluteStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #fluteMarkup
       midiInstrument = #"flute"
     } {
@@ -20,8 +18,6 @@ oboeStaff =
   (ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #oboeMarkup
       midiInstrument = #"oboe"
     } {

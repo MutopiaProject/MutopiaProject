@@ -4,9 +4,6 @@ continuoStaff =
   (ly:music? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
-      \override RehearsalMark.direction = #DOWN
       instrumentName = #continuoMarkup
       midiInstrument = #"cello"
     } {
