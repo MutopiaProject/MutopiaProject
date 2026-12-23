@@ -78,8 +78,8 @@ soprano = \relative do'' {
   dod2. ~ dod4. mi8 red4 |
   %35
   mi2. ~ mi4. sid8 dod4 ~ |
-  << { \voiceOne \tieHigh fadd2. ~ fadd2 sold4 } \\ \\ { \voiceThree dod,8 red mi red dod s2 sid4 } >> |
-  dod2. ~ dod4. red8 << { \voiceOne sid4 } \\ \\ { \voiceThree red,8 fad ~ } >> |
+  << \new Voice { \voiceOne \tieHigh fadd2. ~ fadd2 sold4 } { \voiceThree dod,8 red mi red dod s2 sid4 } >> |
+  \voiceOne dod2. ~ dod4. red8 << { \voiceOne sid4 } \\ \\ { \voiceThree red,8 fad ~ } >> |
   << { \tieHigh dod'2 ~ dod8 sid dod2. } \\ \\ { \voiceThree fad,8 sold la fad ~ fad4 sold2. } >>
 }
 alto = \relative do' {
