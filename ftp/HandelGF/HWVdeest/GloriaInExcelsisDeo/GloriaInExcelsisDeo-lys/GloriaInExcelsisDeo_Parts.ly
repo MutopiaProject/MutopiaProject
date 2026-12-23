@@ -10,7 +10,6 @@ mystaffsize = #20
 \include "common.ily"
 \paper{
   ragged-last-bottom = ##t
-  #(define page-breaking ly:page-turn-breaking)
 }
 \layout{
   indent = 0\cm
