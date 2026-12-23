@@ -37,7 +37,6 @@
     %	bass figures settings
     %	\override BassFigure #'font-size = #+1
     \override BassFigure #'font-name = #'"Georgia"
-    alignBassFigureAccidentals = ##t
     figuredBassAlterationDirection = #RIGHT
     figuredBassPlusDirection = #RIGHT
     ignoreFiguredBassRest = ##f
