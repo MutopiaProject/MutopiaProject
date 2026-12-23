@@ -1,6 +1,6 @@
 %Typeset by Javier Ruiz-Alma
 \relative c'' {
-  | \partial 8 \scriptStaffPad
+  \partial 8 \scriptStaffPad
   e8\open\f
   | a( g f) e-4( d c) b( c d)
   \setFingerSpannerTwo
