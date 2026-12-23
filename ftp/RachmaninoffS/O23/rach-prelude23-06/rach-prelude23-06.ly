@@ -139,21 +139,7 @@ separateDottedNote = {
   \once \override Dots.extra-offset = #'(0.3 . 0)
 }
 
-% Default tenuto hides inside slur, pushing slurs outwards and prevent
-% staves to be compacted. And padding is too small, so it can stick
-% very close to beams.
-#(define my-script-alist (list-copy default-script-alist))
-#(set! my-script-alist
-       (acons "tenutoalt"
-              (acons 'avoid-slur 'outside
-                     (acons 'quantize-position #f
-                            (acons 'padding 0.4
-                                   (assoc-ref default-script-alist "tenuto"))))
-              my-script-alist))
-
-tenutoAlt = #(make-articulation "tenutoalt")
-
-#(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
+tenutoAlt = \tenuto
 
 % idea from:
 % http://lists.gnu.org/archive/html/lilypond-user/2014-05/msg00498.html
@@ -854,7 +840,6 @@ Dynamics = {
   \layout {
     \context {
       \Score
-      scriptDefinitions = #my-script-alist
       \override MetronomeMark.font-size = -1
       \override Script.stencil =  % default accent too large
       #(lambda (grob)
