@@ -529,7 +529,6 @@ rechts = \relative c'{
     des-.( c-. b-. as-. g-.)
     % _______________ % Takt 57 __ >
     #(Finger -.6 -2.1 #t)
-    #(Text -1 -.6 #t)
     #(BogenKurve 4 #t)
     b
     ^\markup { \italic { a tempo } }
