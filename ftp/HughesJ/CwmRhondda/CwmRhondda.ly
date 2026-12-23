@@ -149,7 +149,6 @@ accomp=\chordmode{
 
 \score {
   \context ChoirStaff <<
-    #(override-auto-beam-setting '(end * * * *) 1 4 'ChoirStaff)
 
     \context ChordNames {
       \set ChordNames.midiInstrument = "acoustic guitar (nylon)"
