@@ -1,8 +1,5 @@
 right = \relative c'
 {
-  #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 4)
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \key e \major
   \times 2/3 {gis8 e' b gis' e b b' gis e e' b gis} |
@@ -30,9 +27,6 @@ right = \relative c'
     {a'2( gis4) r}
     \\
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -46,9 +40,6 @@ right = \relative c'
     {\voiceOne e2(}
     \new Voice
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -126,9 +117,6 @@ right = \relative c'
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -144,9 +132,6 @@ right = \relative c'
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -160,9 +145,6 @@ right = \relative c'
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -217,9 +199,6 @@ right = \relative c'
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -244,9 +223,6 @@ right = \relative c'
     \new Voice
     {
       \voiceTwo
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
@@ -261,9 +237,6 @@ right = \relative c'
     \new Voice
     {
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
       \voiceTwo \times 2/3 {r8 fis, ais cis ais fis}
@@ -312,9 +285,6 @@ right = \relative c'
 
 left = \relative c
 {
-  #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 4)
   \override TupletNumber #'transparent = ##t
   \override TupletBracket #'transparent = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
@@ -412,9 +382,6 @@ left = \relative c
   {
     <<
       {
-        #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-        #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-        #(override-auto-beam-setting '(end 1 12 * *) 3 4)
         \set tupletSpannerDuration = #(ly:make-moment 1 4)
         \override TupletNumber #'transparent = ##t
         \override TupletBracket #'transparent = ##t
@@ -544,9 +511,6 @@ left = \relative c
   << {b'4( e)} \\ {e,2} >> <e b'>4 <e b'> |
   <<
     {
-      #(override-auto-beam-setting '(end 1 12 * *) 1 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 2 4)
-      #(override-auto-beam-setting '(end 1 12 * *) 3 4)
       \set tupletSpannerDuration = #(ly:make-moment 1 4)
       \override TupletNumber #'transparent = ##t
       \override TupletBracket #'transparent = ##t
