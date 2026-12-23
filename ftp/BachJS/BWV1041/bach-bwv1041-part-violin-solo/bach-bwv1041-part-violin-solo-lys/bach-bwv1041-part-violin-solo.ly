@@ -15,7 +15,7 @@
 %#(set-default-paper-size "letter")
 #(ly:set-option 'relative-includes #t)
 
-\include "common/version.ily"
+\version "2.18.2"
 \include "common/variables.ily"
 %\include "mutopia-header.ily"  %-----included in this file
 \include "common/definitions.ily"
