@@ -5,7 +5,6 @@ pianoRightPartII = \relative f'' {
   \noTupletBracket
 
   \set tupletSpannerDuration = #(ly:make-moment 1 16)
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
 
   << { f4( es8 ~ | es d c) } { d4 a8 | c bes g } >>
   | << { g16.( c32) } { s16 s16^\turnSharp } >> bes8( a)
@@ -191,8 +190,6 @@ pianoLeftPartII = \relative c' {
   \time 3/8
   %\override Hairpin #'minimum-length = #5
   \noTupletBracket
-
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
 
   <<
     { s4. | s4. | c8 d es! } \\

@@ -5,8 +5,6 @@ celloPartII = \relative bes, {
   \override Hairpin #'minimum-length = #5
   \noTupletBracket
 
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
-
   R4.*8
   | bes8(-\f d fis,
 
