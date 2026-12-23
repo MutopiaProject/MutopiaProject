@@ -24,10 +24,6 @@ global = {
   #(set-accidental-style 'default)
   \set subdivideBeams = ##f
   \override Score.MetronomeMark #'transparent = ##t
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 4)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 2)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 5 8)
 }
 
 #(set-default-paper-size "a4" 'landscape)
@@ -664,10 +660,6 @@ globalFuga = {
   #(set-accidental-style 'default)
   \set subdivideBeams = ##f
   \override Score.MetronomeMark #'transparent = ##t
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 4)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 1 2)
-  #(revert-auto-beam-setting '(end 1 32 6 8) 5 8)
   \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-3 . 3)
 }
 
