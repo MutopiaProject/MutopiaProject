@@ -609,14 +609,11 @@ CouvertureD = \markup {
           \lower #5
           \blocLilypond
         }
-        \lower #20
         \fill-line {\Conductor_Catalog}
-        \lower #7
         \fill-line {
           \lower #15
           \blocPermission
         }
-        \lower #15
         \blocIdentification
         \null
       }
