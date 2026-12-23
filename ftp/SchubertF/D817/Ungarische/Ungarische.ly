@@ -321,8 +321,6 @@ dynamics = {
   \new PianoStaff <<
     #(set-accidental-style 'piano)
     \new Staff = "right" {
-      #(revert-auto-beam-setting '(end 1 32 2 4) 1 8)
-      #(revert-auto-beam-setting '(end 1 32 2 4) 3 8)
       <<
         \global \clef violin
         \melody
