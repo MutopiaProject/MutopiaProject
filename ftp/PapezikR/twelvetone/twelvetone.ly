@@ -26,9 +26,6 @@
 
 music = \relative c' {
   \time 6/4
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 2 'Staff)
   \override TextScript #'padding = #3
   \repeat volta 2 {
     c!8^\markup {Swingy} b' h g a f gis dis d e fis cis
