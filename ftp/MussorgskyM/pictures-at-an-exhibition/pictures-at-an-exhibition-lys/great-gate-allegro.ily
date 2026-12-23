@@ -252,13 +252,13 @@ allegroLower = \relative c {
   | \acciaccatura { d8 } <d f bf d>2 bf'
   |
   <<
-    { \acciaccatura { \slurDown ef,8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
+    { \acciaccatura { ef,8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
     \\
     { s2 bf' }
   >>
   | <bf, f' bf>2 <g ef' g>
   <<
-    { \acciaccatura { \slurDown ef'8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
+    { \acciaccatura { ef'8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
     \\
     { s2 bf' }
   >>
