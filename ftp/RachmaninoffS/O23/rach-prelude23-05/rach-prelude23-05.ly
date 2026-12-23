@@ -755,7 +755,6 @@ dynamics = {
   \dyn -2 s2\mf s8 s\> s s\! |
   \dyn -2 s4\p  s\< s\! s |
   s16 s8\> s32 s\! s4 s2-\markup "dim. e rit." |
-  \dyn #'(4.5 . -5)
   s1\ppp | s2 s |
   \tempo \markup \italic "poco a poco accelerando e cresc. al Tempo I"
   \set Score.tempoWholesPerMinute = #(ly:make-moment 60 4)
