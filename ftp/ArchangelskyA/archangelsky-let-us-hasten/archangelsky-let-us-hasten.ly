@@ -32,7 +32,6 @@ narrowStaves = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-s
 medStaves    = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -12.5 -18.5 -25 -31 -37.5 -43.5))) }
 wideStaves   = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -14   -20   -28 -34 -42   -48  ))) }
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1.25) }
-tsDown = { \once\override TextScript  #'extra-offset = #'(0 . -0.75) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(0 . -1.75) }
 hpDownExtra = { \once\override Hairpin     #'extra-offset = #'(-0.5 . -1.75) }
 hpHalfDown = { \once\override Hairpin     #'extra-offset = #'(0 . -0.67) }
@@ -53,10 +52,10 @@ sopNotes = {
   a'4 \dtDown a'\p a' c'' | bes'4( a' g') fis' | g'2 r4 d''4\f | g''1^> | f''2 ees'' | d''4 c'' bes' a'8([\< bes'])\! |
   %18
   \break \medStaves
-  d''4(\> c'')\! bes' a' | g'2 fis'4 fis' | g'2. r8 fis'\p | \tsDown g'8^\markup{\hspace #-3 \small\italic "усиливая и ускоряя"} fis' g' a' bes'4 g'8 b' | c''8 b' c'' d'' ees''4 c''8 c'' |
+  d''4(\> c'')\! bes' a' | g'2 fis'4 fis' | g'2. r8 fis'\p | g'8^\markup{\hspace #-3 \small\italic "усиливая и ускоряя"} fis' g' a' bes'4 g'8 b' | c''8 b' c'' d'' ees''4 c''8 c'' |
   %23
   \break \medStaves
-  \tsDown d''2(\f\>^\markup{ \hspace #-3 \small\italic "задерж." } c'')\! | b'2 g'4\p g' | g'1 | g'2 g'4\pp g' | g'1 | g'2.^\fermata \bar "||" g'4\p | c''2 c''4 c'' |
+  d''2(\f\>^\markup{ \hspace #-3 \small\italic "задерж." } c'')\! | b'2 g'4\p g' | g'1 | g'2 g'4\pp g' | g'1 | g'2.^\fermata \bar "||" g'4\p | c''2 c''4 c'' |
   %30
   \break \narrowStaves
   c''2\< d''\! | ees''2\> c''4\! r4 | R1*2 | r2 r4 b'4 | c''2 c''4 b' |
