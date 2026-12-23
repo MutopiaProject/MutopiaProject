@@ -4788,7 +4788,6 @@ linkeDynamik =  \context Staff \relative c{
     >>
   >>
   \layout {
-    \context { \PianoStaff \override VerticalAlignment #'forced-distance = #8.5 }
     \context { \Score \override SpacingSpanner #'spacing-increment = #1.6 }
   }
 }

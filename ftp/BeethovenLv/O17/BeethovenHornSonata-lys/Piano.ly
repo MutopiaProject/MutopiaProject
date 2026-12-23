@@ -86,7 +86,6 @@ instrument = "Piano"
       {
         \PianoStaff
         \accepts Dynamics
-        \override VerticalAlignment #'forced-distance = #7
       }
     }
   }
@@ -158,7 +157,6 @@ instrument = "Piano"
       {
         \PianoStaff
         \accepts Dynamics
-        \override VerticalAlignment #'forced-distance = #7
       }
     }
   }
@@ -232,7 +230,6 @@ instrument = "Piano"
       {
         \PianoStaff
         \accepts Dynamics
-        \override VerticalAlignment #'forced-distance = #7
       }
     }
   }
