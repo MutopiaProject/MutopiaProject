@@ -18,8 +18,6 @@ bassoonc = \relative {
   \key bes \major
   \clef bass
   \time 3/4 \set Staff.midiInstrument = "bassoon"
-  #(override-auto-beam-setting '(end * * 3 4) 1 4 'Score)
-  #(override-auto-beam-setting '(end * * 3 4) 2 4 'Score)
   \globalc
   R2.*20 \bar ":|"  \solo \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \times 2/3 { bes8 f d bes d f bes d f \override TupletNumber #'transparent = ##t  ees c bes a c g f c' ees, d bes' a g ees' d c d bes a bes c bes a g } f4
