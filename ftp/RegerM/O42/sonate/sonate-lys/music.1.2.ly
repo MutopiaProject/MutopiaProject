@@ -104,7 +104,7 @@
     }
     \\
     {
-      d,='16 r e r	\once \override TrillSpanner #'extra-offset = #'(0 . -12)
+      d,='16 r e r
       \afterGrace gs8(\>_\startTrillSpan { fs16[\stopTrillSpan gs])\! } |
     }
   >>
