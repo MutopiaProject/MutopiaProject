@@ -295,10 +295,6 @@ finale =  \relative c'' {
     \override TextScript #'padding = #1.0
     \override DynamicLineSpanner #'padding = #1.0
 
-    #(override-auto-beam-setting '(end * * * *) 1 4)
-    #(override-auto-beam-setting '(end * * * *) 1 2)
-    #(override-auto-beam-setting '(end * * * *) 3 4)
-
     \themeAndVarations
     \bar "||"
     \adagio
