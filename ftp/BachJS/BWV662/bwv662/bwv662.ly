@@ -114,7 +114,7 @@ sopran = {
     %% Takt 30 ==================================================
     r2 a4~ \stemUp a8. cis32 h \stemNeutral
     h8~ h32 a64 gis a32 h cis d cis h a cis h d64 cis d32 fis e d cis e d cis h a gis a h d cis h
-    a4~ a32 gis fis e d cis d h64 h' a32 gis fis gis gis8~^\markup { \musicglyph #"scripts.prall" \hspace #-0.4 \musicglyph #"scripts.prall" } gis8.~fis32 gis
+    a4~ a32 gis fis e d cis d h64 h' a32 gis fis gis gis8~^\markup { \musicglyph #"scripts.prall" \hspace #-0.4 \musicglyph #"scripts.prall" } gis8. fis32 gis
     \tieUp a1~
     a1~
     %% Takt 35 ==================================================
