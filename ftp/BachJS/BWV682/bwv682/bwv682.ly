@@ -47,14 +47,6 @@ global = {
   \time 3/4
   #(set-accidental-style 'default)
   \override Score.MetronomeMark #'transparent = ##t
-  #(revert-auto-beam-setting '(end 1 32 3 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 3 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 3 4) 5 8)
-  #(override-auto-beam-setting '(end 1 24 3 4) 1 8)
-  #(override-auto-beam-setting '(end 1 24 3 4) 2 8)
-  #(override-auto-beam-setting '(end 1 24 3 4) 3 8)
-  #(override-auto-beam-setting '(end 1 24 3 4) 4 8)
-  #(override-auto-beam-setting '(end 1 24 3 4) 5 8)
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \override TupletBracket #'bracket-visibility = ##f
   \tupletUp
