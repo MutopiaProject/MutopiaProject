@@ -850,8 +850,6 @@ Dynamics = {
       % extent estimators, DON'T BE NAUGHTY
       \override DynamicText.Y-extent =
       #(ly:make-unpure-pure-container ly:grob::stencil-height '(-0 . 0))
-      \override Stem.Y-extent = % DIE!!! DIE!!! DIE!!!
-      #(ly:make-unpure-pure-container ly:stem::height '(-0 . 0))
       \override Slur.Y-extent =
       #(ly:make-unpure-pure-container ly:slur::height '(-0 . 0))
       \override PhrasingSlur.Y-extent =
