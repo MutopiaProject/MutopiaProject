@@ -27,7 +27,6 @@ halsdown = { \stemDown \tieDown \slurDown }
 halsneutral = { \stemNeutral \tieNeutral \slurNeutral }
 halsup = { \stemUp \tieUp \slurUp}
 hideBrackets = { \override TupletBracket #'bracket-visibility = ##f }
-hideTripletNumber = { \set tupletNumberFormatFunction = #'() }
 mmrestdown = { \once \override MultiMeasureRest #'staff-position = #-2 }
 mmrestdownn = { \once \override MultiMeasureRest #'staff-position = #-4 }
 mmrestup = { \once \override MultiMeasureRest #'staff-position = #4 }
@@ -42,7 +41,6 @@ scriptdownn = { \once \override Script #'extra-offset = #'(0 . -2.3) }
 scriptdownnn = { \once \override Script #'extra-offset = #'(0 . -3.3) }
 scriptup = { \once \override Script #'extra-offset = #'(0 . 1.3) }
 showBrackets = { \override TupletBracket #'bracket-visibility = ##t }
-showTripletNumber = { \set tupletNumberFormatFunction = #denominator-tuplet-formatter }
 staffdown = { \change Staff = "left" \halsup }
 staffup = { \change Staff = "right" \halsdown }
 std = { \change Staff = "left" }
@@ -224,9 +222,9 @@ sopran = {
     %% Takt 135 =====================================================
     a8\rest g4.~ <d g>8 <d f!>
     a'8\rest g4.~ \times 2/3 {
-      \showTripletNumber \tupletUp g16 f! es es d c % V 17
+      \tupletUp g16 f! es es d c % V 17
       c16 h a a h c h c d d es f es f g g as! b!
-      \hideTripletNumber as16 g f f es d d es f f g as
+      as16 g f f es d d es f f g as
     } h,4\prall
     \times 2/3 { c'16 b! as as g f f es d d es f f g a a h c }
     %% Takt 140 =====================================================
@@ -881,11 +879,11 @@ tenor = {
     d,,4\rest es'16\rest h' c fis, s4
     d,4\rest es'16\rest h' c fis, s4                           % V 17
     \times 2/3 {
-      \showTripletNumber \tupletDown
+      \tupletDown
       es16 d c c \staffdown h a
       \once \override TupletBracket #'staff-padding = #-3 g a h
       \once \override TupletBracket #'staff-padding = #-3 h c d \staffup c d es es f g
-      \hideTripletNumber f16 g as as g f f es d d es f f g as
+      f16 g as as g f f es d d es f f g as
     } g16. f32
     es8[ \times 2/3 {
       c'16 b! as] as g f f es d d es f f g as!
