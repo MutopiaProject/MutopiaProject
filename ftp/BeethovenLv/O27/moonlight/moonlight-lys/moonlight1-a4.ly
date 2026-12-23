@@ -154,9 +154,6 @@ topmain =  \relative c'
 
 topsecondary =  \relative c'
 {
-  #(override-auto-beam-setting '(end * * * *)  1 4)
-  #(override-auto-beam-setting '(end * * * *)  2 4)
-  #(override-auto-beam-setting '(end * * * *)  3 4)
 
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
