@@ -71,7 +71,7 @@ violinPartIII = \relative b' {
 
   \repeat volta 2 {
     | \times 2/3 {
-      b16[( c d)] d[(-. d-. d])-. \noTupletNum
+      b16[( c d)] d[(-. d-. d])-.
       d[-. d-. d]-. d e fis
     }
     | \times 2/3 {
@@ -107,7 +107,7 @@ violinPartIII = \relative b' {
       g16[(-\p dis e] g[) fis(-. e]-. d[-. e-. d])-.
       \acciaccatura d16 c[-. b(-. a])-.
     }
-    | a4( g8) r \tupletNum
+    | a4( g8) r
   }
 
   \break

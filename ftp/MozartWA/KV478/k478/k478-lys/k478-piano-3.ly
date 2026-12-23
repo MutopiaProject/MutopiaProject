@@ -76,10 +76,10 @@ pianoRightPartIII = \relative b' {
   | a'4.( fis8) d4 r
   | a'2 \appoggiatura g16 fis4 \appoggiatura e16 dis4
   | e16( fis e dis e8) fis g16( a g fis g8) a
-  | \times 2/3 { b[( cis d] cis[ b a] \noTupletNum g[ a g] fis[ e d] }
+  | \times 2/3 { b[( cis d] cis[ b a] g[ a g] fis[ e d] }
   | \repeat unfold 2 { \times 2/3 { cis[ e a] e[ cis a] d[ fis a] fis[ d a] } }
   | \times 2/3 { cis[ e cis] a[ e cis] \change Staff = lower r8 e,[ cis] a[ e cis] }
-  | a4) r r2 \change Staff = upper \tupletNum
+  | a4) r r2 \change Staff = upper
   | R1*4
   | fis''''4 fis( e) e(
   | d) d( a2)
@@ -107,12 +107,12 @@ pianoRightPartIII = \relative b' {
   | R1*9
 
   % 101
-  | \times 2/3 { r8 d''[ cis] b[ a gis] \noTupletNum a[ b a] g[ fis eis] }
+  | \times 2/3 { r8 d''[ cis] b[ a gis] a[ b a] g[ fis eis] }
   | \times 2/3 { fis[ d' cis] b[ a gis] a[ b a] g[ fis eis] }
   | \times 2/3 { fis[ e! d] g[ fis e] a[ g fis] b[ a g] }
   | \times 2/3 { c![ b a] g[ fis e] d[ e d] c![ b ais] }
   | \times 2/3 { b[ d c] b[ a! g] fis[ e d] c[ b a] } \clef bass
-  | \times 2/3 { b[ d c] b[ a g] fis[ e d] c[ b a] } \tupletNum
+  | \times 2/3 { b[ d c] b[ a g] fis[ e d] c[ b a] }
   | b4 r r2 \clef violin
   | r8 b'8[ d f] b[ d f b]
   | r16 d,, e fis! g a b cis d e fis! g a b cis d
@@ -189,7 +189,7 @@ pianoRightPartIII = \relative b' {
   | c) fis, a e
   | dis2 r
   | R1*3
-  | \times 2/3 { b''8[ g e] b[ e \noTupletNum g] b[ g e] b[ e g] }
+  | \times 2/3 { b''8[ g e] b[ e g] b[ g e] b[ e g] }
 
   % 180
   | \times 2/3 { b[ g e] b[ e g] b[ gis d] b[ d gis] }
@@ -206,7 +206,7 @@ pianoRightPartIII = \relative b' {
   % 190
   | \times 2/3 { r a[ dis] fis[ a a,] r g[ b] e[ g g,] }
   | \times 2/3 { r f[ a] c[ f f,] r e[ g] cis[ e e,] }
-  | \times 2/3 { dis'[ e fis!] e[ dis cis] b[ c b] a[ g fis] } \tupletNum
+  | \times 2/3 { dis'[ e fis!] e[ dis cis] b[ c b] a[ g fis] }
   | e4 r r2
   | r2 r8 b'( b' g
   | fis e) b'( g fis e) c'( a
@@ -224,7 +224,7 @@ pianoRightPartIII = \relative b' {
   | c!( a c) r
   | r2 r8 f,,( f' d
   | c b) f'( d c b) a'( f)
-  | \times 2/3 { r g,([ c] e[ c g]) \noTupletNum r e'[( g] c[ g e]) }
+  | \times 2/3 { r g,([ c] e[ c g]) r e'[( g] c[ g e]) }
   | \times 2/3 { r d([ g] c[ g d]) r d[( g] b[ g d]) }
 
   % 210
@@ -312,12 +312,11 @@ pianoRightPartIII = \relative b' {
   | R1*9
 
   % 280
-  | \times 2/3 { r8 d'[ c] b[ a g] \noTupletNum fis[ c' b] a[ g fis] }
+  | \times 2/3 { r8 d'[ c] b[ a g] fis[ c' b] a[ g fis] }
   | \times 2/3 { g[ d' c] b[ a g] fis[ c' b] a[ g fis] }
   | \times 2/3 { g[ b d] c[ b a] g[ a g] f[ e dis] }
   | \times 2/3 { e[ g f] e[ d! c] b[ a g] f[ e d] }
   | \times 2/3 { e[ g f] e[ d c] \change Staff=lower \stemUp b[ a g] f[ e d] }
-  \tupletNum
   | e4 \change Staff=upper \stemNeutral r r2
   | r8 e' g bes e g bes e
   | r16 d,, e fis g a b! c d e fis g a b! c d
@@ -403,7 +402,7 @@ pianoRightPartIII = \relative b' {
 
   % 350
   | r c!( c') a-. fis-. c-. a-. fis-.
-  | g4 \times 2/3 { g,8[( fis g] \noTupletNum a[ g a] b[ a b] }
+  | g4 \times 2/3 { g,8[( fis g] a[ g a] b[ a b] }
   | \times 2/3 { c[ b c] d[ c d] e[ d e] fis[ e fis] }
   | \times 2/3 { g[ fis g] a[ g a] b[ a b] c[ b c] }
   | d4) <d g b> r <d fis a>
