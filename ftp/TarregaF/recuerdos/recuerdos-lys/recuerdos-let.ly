@@ -81,7 +81,7 @@ top = \relative c
   f, \moveFingering #'(0 . 4.9) <c''-1> c c c, c' c c a c c c c, c' c c g \moveFingering #'(0 . 4.9) <b-1> b b c, b' b b |
   f, \moveFingering #'(0 . 4.4) <a'-3> a a c, a' a a f a a a c, a' a a d,, \moveFingering #'(0 . 4.9) <b''-3> b b f b b b | % bar 10
 
-  e,,, \moveFingering #'(0 . 4.3) <a''-2> a a b, a'  \times 2/3 { \slurDown \slurDashed a ( \set Score.beatLength = #(ly:make-moment 1 16) \moveFingering #'(0 . 5.9) <b-4> a) } e32 \set Score.beatLength = #(ly:make-moment 1 4) \moveFingering #'(0 . 4.0) <gis-2> gis gis b, gis' gis gis e gis gis gis b, gis' gis gis |
+  e,,, \moveFingering #'(0 . 4.3) <a''-2> a a b, a'  \times 2/3 { \slurDown \slurDashed a ( \moveFingering #'(0 . 5.9) <b-4> a) } e32 \moveFingering #'(0 . 4.0) <gis-2> gis gis b, gis' gis gis e gis gis gis b, gis' gis gis |
   e,, gis'' gis gis d gis gis gis e gis gis gis d gis gis gis e gis gis gis d gis gis gis |
 
   %end of page 1
@@ -89,11 +89,11 @@ top = \relative c
   \override Beam #'positions = #'(7.5 . 7.5) % tweak - collision with flat symbol
   a,, \moveFingering #'(0 . 4.4) <bes''-3> bes bes cis, bes' bes bes e, bes' bes bes cis, bes' bes bes \revert Beam #'positions e, \moveFingering #'(0 . 4.3) <a-1> a a cis, a' a a |
   cis,, \moveFingering #'(0 . 4.1) <g''-2> g g a, g' g g e g g g a, g' g g f \moveFingering #'(0 . 4.0) <a-1> a a a, a' a a |
-  d,, \moveFingering #'(0 . 3.9) <g'-1> g g e g \times 2/3 { g ( \set Score.beatLength = #(ly:make-moment 1 16) \moveFingering #'(0 . 5.5) <a-4> g) } d32 \set Score.beatLength = #(ly:make-moment 1 4) \moveFingering #'(0 . 3.3) <f-1> f f a, f' f f d f f f a, f' f f | % bar 15
+  d,, \moveFingering #'(0 . 3.9) <g'-1> g g e g \times 2/3 { g ( \moveFingering #'(0 . 5.5) <a-4> g) } d32 \moveFingering #'(0 . 3.3) <f-1> f f a, f' f f d f f f a, f' f f | % bar 15
   d, f' f f a, f' f f d f f f a, f' f f d f f f a, f' f f |
   d, \moveFingering #'(0 . 3) <e'-4> e e a, e' e e b e e e a, e' e e b \moveFingering #'(0 . 2.2) <d-2> d d a d d d |
   f,, \moveFingering #'(0 . 2.0) <c''-1> c c dis, c' c c a c c c dis, c' c c a \moveFingering #'(0 . 2.1) <d-4> d d dis, d' d d |
-  e,, \moveFingering #'(0 . 1.9) <c''-1> c c e, c' \times 2/3 { c ( \set Score.beatLength = #(ly:make-moment 1 16) \moveFingering #'(0 . 5.5) <d-4> c) } gis32 \set Score.beatLength = #(ly:make-moment 1 4) \moveStringNumber #'(0 . -2) \moveFingering #'(0 . 1.15) <b-0\2> b b e, b' b b gis b b b e, b' b b |
+  e,, \moveFingering #'(0 . 1.9) <c''-1> c c e, c' \times 2/3 { c ( \moveFingering #'(0 . 5.5) <d-4> c) } gis32 \moveStringNumber #'(0 . -2) \moveFingering #'(0 . 1.15) <b-0\2> b b e, b' b b gis b b b e, b' b b |
   e,, b'' b b e, b' b b gis b b b e, b' b b gis b b b e, b' b b | % bar 20
 
   \bar ":|"
@@ -110,7 +110,7 @@ top = \relative c
 
     %end of page 2
 
-    a,, fis'' fis fis d fis \times 2/3 { fis ( \set Score.beatLength = #(ly:make-moment 1 16) \moveFingering #'(0 . 5.8) <gis-4> fis) } cis32 \set Score.beatLength = #(ly:make-moment 1 4) e e e e, e' e e cis e e e e, e' e e |
+    a,, fis'' fis fis d fis \times 2/3 { fis ( \moveFingering #'(0 . 5.8) <gis-4> fis) } cis32 e e e e, e' e e cis e e e e, e' e e |
     a,, e'' e e e, e' e e cis e e e e, e' e e cis e e e e, e' e e |
     fis,, \moveFingering #'(0 . 4.1) <a''-4> a a fis, a' a a a, a' a a cis, a' a a a, a' a a fis, a' a a |
     gis,, \moveFingering #'(0 . 4.0) <gis''-1> gis gis gis, gis' gis gis bis, gis' gis gis dis gis gis gis bis, dis dis dis gis, dis' dis dis | % bar 30
@@ -119,7 +119,7 @@ top = \relative c
     cis, e' e e gis, e' e e cis e e e gis, e' e e cis e e e gis, e' e e |
     b, \moveFingering #'(0 . 2.7) <d'-4> d d f, d' d d f, d' d d d, d' d d e, d' d d f, d' d d |
     e,, \moveFingering #'(0 . 2.2) <cis''-2> cis cis e, cis' cis cis e, cis' cis cis e, cis' cis cis e,, \moveFingering #'(0 . 1.7) <b''-0> b b d, b' b b |
-    a, b' b b e, b' \times 2/3 { b ( \set Score.beatLength = #(ly:make-moment 1 16) \moveFingering #'(0 . 6.0) <cis-2> b) } e,32 \set Score.beatLength = #(ly:make-moment 1 4) \moveFingering #'(0 . 0.9) <a-1> a a e a a a fis a a a gis a a a | % bar 35
+    a, b' b b e, b' \times 2/3 { b ( \moveFingering #'(0 . 6.0) <cis-2> b) } e,32 \moveFingering #'(0 . 0.9) <a-1> a a e a a a fis a a a gis a a a | % bar 35
   }
   \alternative
   {
@@ -456,10 +456,6 @@ thescore = \score
       \clef "G_8"
       \time 3/4
       \key c \major
-
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-      #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-      #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
 
       \override Staff.NoteCollision  #'merge-differently-headed = ##t
       \override Staff.NoteCollision  #'merge-differently-dotted = ##t
