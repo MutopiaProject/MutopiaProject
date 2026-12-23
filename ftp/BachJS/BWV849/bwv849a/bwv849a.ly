@@ -234,7 +234,6 @@ bass = \relative do {
 \score {
   \context PianoStaff <<
     #(set-accidental-style 'piano)
-    #(override-auto-beam-setting '(end * * * *) 3 4 'PianoStaff )
     \set PianoStaff.connectArpeggios = ##t
     \override PianoStaff.Arpeggio #'staff-position = #4.0
     \context Staff = "one" {
