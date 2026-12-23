@@ -117,16 +117,16 @@ left =  {
     do' re, do' re, do' re, do' re, |
     sib' re, sib' re, sol re sol re |
     mi re mi re mi re mi re |
-    fad re fad re ~ <<
+    <<
       {
-        sol la sol fa |  %20a
+        s2 sol8 la sol fa |  %20a
         mi sol fa mi re mi fa4 | %21a
         mi8 sol fa mi fa mi fa ~ \times 2/3 { fa16[ mi re] } | %22a
         dod8 mi sol sib la \staffOne \stemDown re fa la | %23a
         sold8 sol8\rest sol4\rest sol2\rest
       } \\ %24a
       {
-        re,2 ~ | re sold,4. la8 |       %20b-21b
+        fad,8 re fad re ~ re2 ~ | re sold,4. la8 |       %20b-21b
         | sib2 si4. sib8 |             %22b
         | la4. ~ \times 2/3 { la16 dod mi } la4. ~ \times 2/3 { la16 \staffOne re fa } | %23b
         \staffTwo { r1 }
