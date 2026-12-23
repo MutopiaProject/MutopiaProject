@@ -44,10 +44,6 @@ halsdown      = { \stemDown \tieDown \slurDown \dotsDown }
 sopran = {
   \new Voice \relative g' {
     \global
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     R1
     R1
     R1
@@ -376,10 +372,6 @@ tenormidi = {
 sopranmidi = {
   \new Voice \relative g' {
     \global
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     R1
     R1
     R1
