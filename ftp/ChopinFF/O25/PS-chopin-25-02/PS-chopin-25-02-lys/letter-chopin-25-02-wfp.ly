@@ -677,7 +677,6 @@ keile = \relative c'{
     s^\p s s      s s s       s s s       s s s             % Takt 35
     %\overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
     %#'(Y-offset . 60)
-    #(Text 0 2.6 #t)
     s2^\markup {
       \italic {
         poco \hspace #7.8 a
