@@ -41,26 +41,19 @@ StaffDown = {
   \stemUp
 }
 
-NoCut = {
-  \override Grace.Stem   #'stroke-style = #'()
-}
 VoiceI =  \relative c'' {
   \voiceOne
   \repeat volta 2 {
     d8 b4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut a8
-      \revert Stem #'stroke-style
+      a8
     }
     g2.~ g4. a8 b4
     a2.~ a4. b8 c4
     d4. g8 e4 c4.\prall b8 c16 a b8
     b4.\prall a8 g4 g4.\arpeggio b8 d4
     g4.\mordent a8 b4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut d,8
-      \revert Stem #'stroke-style
+      d,8
     }
     c4. e8 a4
     dis,16 e fis g a c b a g a fis8 g2.~
@@ -70,16 +63,12 @@ VoiceI =  \relative c'' {
   \repeat volta 2 {
     a'8 fis4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     d2.~ d4. e8 fis4
     g2.~ g4. a8 b4
     c16 b a gis a8. e16 f4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut c8
-      \revert Stem #'stroke-style
+      c8
     }
     b4. f'8 e4
     c4.\prall b8 a4 a4~ a16 c b a e'4
@@ -164,9 +153,7 @@ VoiceII =  \relative c' {
   \repeat volta 2 {
     s4.
     \StaffDown \stemDown r4 r8 d8 b4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut a8
-      \revert Stem #'stroke-style
+      a8
     }
     g4. fis8 g16 b \StaffUp d g
     fis2.~ fis4. g8 a4~
@@ -174,9 +161,7 @@ VoiceII =  \relative c' {
     g2. b,4.\arpeggio s
     s2. e2 s4
     s2. r4 r8 e'8 cis4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut b8
-      \revert Stem #'stroke-style
+      b8
     }
     a2. g4 fis e
     fis2.~ fis4.
@@ -203,9 +188,7 @@ VoiceIII =  \relative c {
     s1.
     r4 r8
     a fis4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \NoCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     d4. d'8 c4
     b e c a16 c b a d4 d,4
