@@ -425,7 +425,6 @@ SgMaCornoIV = \relative c, {
   \oneMMRNumberOn
 
   R1 * 6/8 * 4
-  \override DynamicLineSpanner #'#'staff-padding = #2.6
   r4 r8 des''4. \f
   <<{c2.}{s4 \< s s8 s8 \!}>>
   c4. \> ~ c8 \! r r
