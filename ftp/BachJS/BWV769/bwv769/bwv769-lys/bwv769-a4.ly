@@ -116,7 +116,6 @@ pedalone = {
   \new Voice \relative c' {
     \globalone
     \override TupletBracket #'bracket-visibility = ##f
-    \set tupletNumberFormatFunction = #'()
     \override Staff.TimeSignature #'stencil = #ly:text-interface::print
     \override Staff.TimeSignature #'text = \markup { \musicglyph #"timesig.C44" }
     \time 12/8
