@@ -8,7 +8,6 @@ global={\key d \minor}
   \paper{
     %spacing issues
     ragged-last-bottom = ##f
-    system-count = #15
     indent = .75\cm
   }
   \score {
