@@ -33,15 +33,6 @@
 \layout{
   \context {
     \Score
-    autoBeamSettings = #(append `(
-                                   ((end 1 8 4 4) . ,(ly:make-moment 2 4))
-                                   ((end 1 8 4 4) . ,(ly:make-moment 4 4))
-                                   ((end 1 8 3 4) . ,(ly:make-moment 3 4))
-                                   ((end 1 16 4 4) . ,(ly:make-moment 1 4))
-                                   ((end 1 16 * *) . ,(ly:make-moment 2 4))
-                                   ((end 1 16 * *) . ,(ly:make-moment 3 4))
-                                   ((end 1 16 * *) . ,(ly:make-moment 4 4)))
-                                default-auto-beam-settings)
     %	bass figures settings
     %	\override BassFigure #'font-size = #+1
     \override BassFigure #'font-name = #'"Georgia"
