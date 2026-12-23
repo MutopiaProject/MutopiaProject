@@ -9,7 +9,3 @@ hideBrackets = {
 showTripletNumber = {
   \set tupletNumberFormatFunction = #denominator-tuplet-formatter
 }
-
-hideTripletNumber = {
-  \set tupletNumberFormatFunction = #'()
-}
