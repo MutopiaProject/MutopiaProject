@@ -31,7 +31,7 @@ dynaShift = #(define-music-function (parser location x y) (number? number?)
 
 dynShiftY = #(define-music-function (parser location padding) (number?)
                #{
-                 \once \override DynamicLineSpanner #'padding = #$padding)
+                 \once \override DynamicLineSpanner #'padding = #$padding
                #})
 
 textShift = #(define-music-function (parser location x y) (number? number?)
