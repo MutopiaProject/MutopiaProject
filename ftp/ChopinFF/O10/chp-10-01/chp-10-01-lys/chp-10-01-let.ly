@@ -328,7 +328,6 @@ rechts = \context Staff \relative c'{
   #(Dynamik -.5 -1.3 #t)
   r16%N
   ^\f
-  #(Text 0 5.2 #t)
   c,%N
   -1%F
   ^\legato
