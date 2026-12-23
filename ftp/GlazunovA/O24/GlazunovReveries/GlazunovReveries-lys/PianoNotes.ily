@@ -4,9 +4,6 @@
 
 pianoRight = \relative c'
 {
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
   \key des \major
   <f des aes f>2\arpeggio <f des aes f>4\arpeggio |
   <f des aes f>2\arpeggio <f des aes>4\arpeggio |

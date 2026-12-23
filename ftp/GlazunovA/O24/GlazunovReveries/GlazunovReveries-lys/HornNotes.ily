@@ -2,9 +2,6 @@
 
 horn = \relative c''
 {
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
   \key c \major
   \transposition f
   \time 3/4
