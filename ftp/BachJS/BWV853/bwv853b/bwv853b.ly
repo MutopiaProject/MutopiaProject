@@ -370,7 +370,7 @@ bass = \relative do {
 
 \score {
   {
-    \new PianoStaff \with { \override VerticalAlignment #'forced-distance = #11 }
+    \new PianoStaff
     <<
       \context Staff = "one" {
         #(set-accidental-style 'modern)
