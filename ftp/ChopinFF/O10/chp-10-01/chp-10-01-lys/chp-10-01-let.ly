@@ -124,14 +124,6 @@ gruenfinger = \override Fingering #'color = #green
 %
 oktava = \markup { \finger\bold\fontsize #1.8 \italic "8" }
 %
-Extraspace = \once\override Score.SeparationItem #'padding = #.2
-ExtraSpace = \once\override Score.SeparationItem #'padding = #.4
-HalbExtraSpace = \once\override Score.SeparationItem #'padding = #.5
-ExtraSPace = \once\override Score.SeparationItem #'padding = #.6
-ExtraSPAce = \once\override Score.SeparationItem #'padding = #.8
-ExtraSPACe = \once\override Score.SeparationItem #'padding = #1
-ExtraSPACE = \once\override Score.SeparationItem #'padding = #1.5
-%
 KopfMerge = \override Staff.NoteCollision #'merge-differently-headed = ##t
 einzelKopfMerge = \once\override Staff.NoteCollision #'merge-differently-headed = ##t
 PunktMerge = \override Staff.NoteCollision #'merge-differently-dotted = ##t
@@ -2321,7 +2313,6 @@ rechts = \context Staff \relative c'{
   % ---- 1. Gruppe:
   \stemUp
   r16%N
-  \ExtraSpace
   #(Finger .4 0 #t)
   #(Text .4 1.7 #t)
   h%N
@@ -2856,7 +2847,6 @@ rechts = \context Staff \relative c'{
   #(Text 2.8 1.2 #t)
   r%N
   _\KlammerL
-  \ExtraSpace
   #(Text .4 1.1 #t)
   c%N
   -1%F
@@ -3627,7 +3617,6 @@ rechts = \context Staff \relative c'{
   \!
   % ======== % TAKT 77:
   % ---- 1. Gruppe:
-  \ExtraSpace
   \clef violin
   \runter
   r%N
@@ -3877,7 +3866,7 @@ links =  \context Staff \relative c{
   %#'((fixed-alignment-extra-space . 0))                 % ohne Zeilen-Korrektur
   <c, c'> \PR ~                                    % Takt 77
   <c c'>                                           % Takt 78
-  \ExtraSPace #(Pedal 6 2 #t)<c c'>\fermata \PH    % Takt 79
+  #(Pedal 6 2 #t)<c c'>\fermata \PH    % Takt 79
 }
 
 MIDIrechts = \context Staff \relative c'{

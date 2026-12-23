@@ -104,15 +104,6 @@ gruenfinger = \override Fingering #'color = #green
 %
 oktava = \markup { \finger\bold\fontsize #1.8 \italic "8" }
 %
-Extraspace = \once\override Score.SeparationItem #'padding = #.2
-ExtraSpace = \once\override Score.SeparationItem #'padding = #.4
-HalbExtraSpace = \once\override Score.SeparationItem #'padding = #.5
-ExtraSPace = \once\override Score.SeparationItem #'padding = #.6
-ExtraSPAce = \once\override Score.SeparationItem #'padding = #.8
-ExtraSPACe = \once\override Score.SeparationItem #'padding = #1
-ExtraSPACE = \once\override Score.SeparationItem #'padding = #1.5
-ExtrASPACE = \once\override Score.SeparationItem #'padding = #1.8
-%
 KopfMerge = \override Staff.NoteCollision #'merge-differently-headed = ##t
 einzelKopfMerge = \once\override Staff.NoteCollision #'merge-differently-headed = ##t
 PunktMerge = \override Staff.NoteCollision #'merge-differently-dotted = ##t
@@ -305,7 +296,7 @@ rechts = \context Staff \relative c'{
   #(Ratio 1 #t)
   #(BogenKurve 3.4 #t)
   \once\override Beam #'positions = #'(2.5 . 3)
-  h8.( \ExtrASPACE h'16 % Auftakt
+  h8.( h'16 % Auftakt
   h2. c4                % Takt  1
   h2. c4                % Takt  2
   h2. c4                % Takt  3
@@ -388,7 +379,7 @@ links =  \context Staff \relative c{
   <c g'> <c g'> <c g'> <c g'> <c b'> <c b'> <c e a> <c e a>                       % Takt 21
   <h e a> <h e a> <h e gis> <h e gis> <h e g> <h e g> <h e g> <h e g>             % Takt 22
   <b c g'>2) r-\fermata                                 % Takt 23
-  \slurDown\stemDown\ExtraSPACE <h,! h'>( <h fis' h>    % Takt 24
+  \slurDown\stemDown <h,! h'>( <h fis' h>    % Takt 24
   <e, e'>2._\fermata)                                   % Takt 25
 }
 

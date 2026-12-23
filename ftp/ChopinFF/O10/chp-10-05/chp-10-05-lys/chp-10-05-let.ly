@@ -152,19 +152,6 @@ gruenfinger = \override Fingering #'color = #green
 %
 oktava = \markup { \finger\bold\fontsize #1.8 \italic "8" }
 %
-Extraspace = \once\override Score.SeparationItem #'padding = #.2
-ExtraSpace = \once\override Score.SeparationItem #'padding = #.4
-HalbExtraSpace = \once\override Score.SeparationItem #'padding = #.5
-ExtraSPace = \once\override Score.SeparationItem #'padding = #.6
-ExtraSPAce = \once\override Score.SeparationItem #'padding = #.8
-ExtraSPACe = \once\override Score.SeparationItem #'padding = #1
-ExtraSPACE = \once\override Score.SeparationItem #'padding = #1.5
-ExtrASPACE = \once\override Score.SeparationItem #'padding = #1.8
-ExtRASPACE = \once\override Score.SeparationItem #'padding = #2.1
-ExTRASPACE = \once\override Score.SeparationItem #'padding = #2.4
-EXTRASPACE = \once\override Score.SeparationItem #'padding = #2.7
-eXTRASPACE = \once\override Score.SeparationItem #'padding = #3
-%
 KopfMerge = \override Staff.NoteCollision #'merge-differently-headed = ##t
 einzelKopfMerge = \once\override Staff.NoteCollision #'merge-differently-headed = ##t
 PunktMerge = \override Staff.NoteCollision #'merge-differently-dotted = ##t
@@ -3085,7 +3072,6 @@ rechtsHAUPT = \context Staff \relative c'{
     >
     -.
     \ACHTaus
-    \ExtraSPACE
     r%P
     \TriolenZahlWeg
     \KlammerWeg
@@ -3370,7 +3356,6 @@ linksHAUPT =  \context Staff \relative c{
     ges,_4-.
     \ACHTaus
     r%P
-    \eXTRASPACE
     \clef bass
     \TriolenZahlWeg
     \KlammerWeg
