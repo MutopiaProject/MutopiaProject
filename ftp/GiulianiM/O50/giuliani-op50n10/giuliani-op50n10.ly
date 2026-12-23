@@ -20,7 +20,6 @@
 saprano = \relative d'' {
   \stemUp
   \slurDown
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4)
   \partial 8*2 fis8 g
   a8( fis) e d
   d8( cis) e fis
