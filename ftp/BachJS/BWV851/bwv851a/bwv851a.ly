@@ -37,7 +37,7 @@ right =  {
   \set tupletSpannerDuration = #(ly:make-moment 1 8)
   \relative do' {
     r8 r16 la' \times 2/3  {
-      fa16 re la' \set Voice.tupletNumberFormatFunction = #'() \override TupletBracket #'stencil = #'() fa re re'
+      fa16 re la' \override TupletBracket #'stencil = #'() fa re re'
       sib sol sib sol mi sol mi dod sol' mi dod la' |
       fa re la' fa re \stemDown la'' \stemNeutral fa re fa re la re sib sol re' sib sol sol' mi do mi do sol do |
       la fa do' la fa fa' re sib re sib sol sol' mi do mi do la la' fa re fa re sib sib' |
@@ -111,7 +111,7 @@ left =  {
     re fa sol la sib fa sol la |
     sib, fa \stemDown sol la sib fa sol la | \stemNeutral
     re,4. ~ \times 2/3 {re16 fad la} \tieDown re4. ~
-    \set Score.tupletNumberFormatFunction = #'() \times 2/3 {re16 sol sib} |
+    \times 2/3 {re16 sol sib} |
     %15
     dod8 re, dod' re, dod' re, dod' re, |
     do' re, do' re, do' re, do' re, |

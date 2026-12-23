@@ -70,7 +70,7 @@ topA = \relative e' {
     }
   >>
   fis''32 e d16 \appoggiatura d8 e8~ e16 d32 e fis e d cis d cis h16 a8~ a16 h32 cis d16 e
-  fis32  e d16 \appoggiatura d16 e8~ e16 d32 e fis e d cis d8 d, \times 2/3 { \hideTripletNumber \hideBrackets r16 d e fis g a }
+  fis32  e d16 \appoggiatura d16 e8~ e16 d32 e fis e d cis d8 d, \times 2/3 { \hideBrackets r16 d e fis g a }
   h16 d, dis a' \times 2/3 { g16 e fis gis a h } cis16 e, eis h' \times 2/3 { a16 fis gis ais h cis }
   %% Takt 30 =============================================
   d16 eis, fis cis' \times 2/3 { h16 d cis h a gis fis eis dis eis fis gis } cis,16 eis gis h
@@ -130,7 +130,7 @@ topA = \relative e' {
   >>
   d'8 d4 c32 d e16 d8 d4 c32( d e16)
   d8 e d c h\prall a16 h \times 2/3 {
-    \showTripletNumber g16 h a \hideTripletNumber g fis e
+    \showTripletNumber g16 h a g fis e
     %% Takt 65 ---------------------------------------------
     <<
       \new Voice { fis16[ a g]       }
@@ -144,7 +144,7 @@ topA = \relative e' {
   g16 e' a, dis e h fis' a, g e' a, dis e h fis' a,
   %% Takt 70 =============================================
   g16 e' a, fis' g, e' fis, dis' e h' a h \times 2/3 { \showTripletNumber g16 e fis g a h }
-  c,8 c'~ \times 2/3 { \hideTripletNumber c16 a h c d e } fis,8 fis'~ \times 2/3 { fis16 d, e fis g a }
+  c,8 c'~ \times 2/3 { c16 a h c d e } fis,8 fis'~ \times 2/3 { fis16 d, e fis g a }
   h,8 h'~ \times 2/3 { h16 g a h c d } e,8 e'~ \times 2/3 {
     e16 c, d e fis g
     a,16 fis' g a h c c h cis dis e fis fis dis, e fis g a a g a h cis dis
@@ -187,7 +187,7 @@ topA = \relative e' {
   h32 ais gis16 fis8~ fis16 gis32 ais h16 cis d32 cis h16 cis8~ cis16 h32 cis d cis h ais
   h8 h, r h' h ais r cis~
   \times 2/3 {
-    \showTripletNumber cis16 h cis d e fis \hideTripletNumber g a h a g fis e cis d e fis g a h cis h a g
+    \showTripletNumber cis16 h cis d e fis g a h a g fis e cis d e fis g a h cis h a g
     fis16 a g fis e d cis h ais h cis d e g fis e d cis h ais gis ais h cis
   }
   %% Takt 105 --------------------------------------------
@@ -195,7 +195,7 @@ topA = \relative e' {
   \times 2/3 { fis16 g a h cis d } e8 e,~ \times 2/3 { e16 cis d e fis g } a,8 a'~
   \times 2/3 { a16 fis g a h cis } d8[ d,~] \times 2/3 {d16 h cis d e fis } g,8 g'~
   \times 2/3 { g16 e fis g a h cis, ais' h cis d e } ais,8 r r4
-  \times 2/3 { \showTripletNumber r16 h a g fis e \hideTripletNumber d fis e d cis h } g'8 g g g
+  \times 2/3 { \showTripletNumber r16 h a g fis e d fis e d cis h } g'8 g g g
   %% Takt 110 ============================================
   \times 2/3 { g16 fis e fis e d c h a gis a c } fis8 fis fis fis
   fis32 e dis16 \appoggiatura dis8 e4 e'8~ e16 cis ais h h cis32( d cis16) e,
