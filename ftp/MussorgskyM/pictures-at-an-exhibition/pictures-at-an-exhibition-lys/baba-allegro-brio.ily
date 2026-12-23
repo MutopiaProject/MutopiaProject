@@ -50,7 +50,7 @@ upperAllegroBrio = \relative c' {
 
   \barNumberCheck #24
   | << { a8-^ [ \sf d bf-^ \sf ef ] } \\ { a,8 r bf r } >>
-  | \acciaccatura { \slurUp f'''8 } <e c e,>8 \ff r
+  | \acciaccatura { f'''8 } <e c e,>8 \ff r
   \acciaccatura { \slurUp ef8 } <df af f> r
   | \acciaccatura { \slurUp d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
@@ -61,7 +61,7 @@ upperAllegroBrio = \relative c' {
   \clef bass
   | \acciaccatura { f8 } <e c e,>8 r
   \acciaccatura { \slurUp ef8 } <df af f> r
-  | \acciaccatura { \slurUp d8 } <c fs, d>8 r
+  | \acciaccatura { d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
   \clef treble
   | << { g8-^ [ \sf c af-^ \sf df ] } \\ { g,8 r af r } >>
@@ -70,11 +70,11 @@ upperAllegroBrio = \relative c' {
   | << { a8-^ [ \sf d bf-^ \sf ef ] } \\ { a,8 r bf r } >>
   | <c e g c>8 r <g' c e g>4
   | <g c e g>4 q
-  | \acciaccatura { \slurUp <af af'>8 } <g g'>8 r <c, e g c>4
+  | \acciaccatura { <af af'>8 } <g g'>8 r <c, e g c>4
   | <d f af d>4 ~ q8 r
   | <c e g c>8 r <g' c e g>4
   | <g c e g>4 q
-  | \acciaccatura { \slurUp <a a'>8 } <g g'>8 r <c, e g c>4
+  | \acciaccatura { <a a'>8 } <g g'>8 r <c, e g c>4
 
   \barNumberCheck #40
   | <d fs a d>4 ~ q8 r
