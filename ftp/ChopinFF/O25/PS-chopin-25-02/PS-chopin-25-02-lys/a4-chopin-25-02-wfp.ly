@@ -794,7 +794,6 @@ keile = \relative c'{
     \override DynamicTextSpanner #'dash-period = #'11
     \set crescendoText = \markup { \raise #-.5 \italic "smorz." \hspace #1 }
     s s s         s s s       s s s       s^\< s s          % Takt 47
-    \override DynamicTextSpanner #'extra-offset = #'(0 . -3.3)
     s s s         s s s       s s s       s s s             % Takt 48
     s s s         s\! s s     s
     #(Keil -3 3.2 #t)
