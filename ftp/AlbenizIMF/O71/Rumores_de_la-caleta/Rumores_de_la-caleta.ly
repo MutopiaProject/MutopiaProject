@@ -784,7 +784,6 @@ dynamics = {
   s4-\atempo s8
   s4.
   %%85
-  \once \override DynamicText #'extra-offset = #'(2 . 2.5)
   s4\mf s8
   s4 s32 s16.-\rit
   s4-\atempo s8
