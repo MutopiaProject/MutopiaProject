@@ -29,10 +29,6 @@ global = {
   \key g \major
   \time 4/4
   #(set-accidental-style 'default)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-  #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
 }
 
 #(set-default-paper-size "a4" 'landscape)
