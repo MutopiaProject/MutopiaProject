@@ -108,7 +108,6 @@ menoUpper = \relative c'' {
 }
 
 menoLower = \relative c, {
-  \tupletUp
   | \tuplet 3/2 { <g bf ef g>2 <ef'' g> <g,, g'> }
   | \tuplet 3/2 { <ef'' g>2 <g,, bf ef g> <ef'' g> }
   \tupletOff
