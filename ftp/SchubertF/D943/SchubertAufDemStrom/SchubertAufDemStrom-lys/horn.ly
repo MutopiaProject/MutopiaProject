@@ -5,7 +5,6 @@
 
 \paper
 {
-  #(define page-breaking ly:page-turn-breaking)
   ragged-last-bottom = ##f
 }
 
