@@ -3,18 +3,6 @@
 hornMvtIII = \relative c''
 {
   \transposition f
-  %TODO: For some reason if these aren't also here the horn part in the piano
-  %part doesn't get these settings. I'd prefer to only keep these settings in
-  %one place.
-  #(override-auto-beam-setting '(end 1 16 * *) 4 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 8 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 12 16)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 6 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 9 12)
-  #(override-auto-beam-setting '(end 1 24 * *) 6 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 12 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 18 24)
   r2
   R1*3 |
   r2 g4-.\p g-. |
