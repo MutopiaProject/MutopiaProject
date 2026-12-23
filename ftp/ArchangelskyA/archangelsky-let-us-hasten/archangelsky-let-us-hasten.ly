@@ -32,7 +32,6 @@ narrowStaves = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-s
 medStaves    = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -12.5 -18.5 -25 -31 -37.5 -43.5))) }
 wideStaves   = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -14   -20   -28 -34 -42   -48  ))) }
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1.25) }
-hpDown = { \once\override Hairpin     #'extra-offset = #'(0 . -1.25) }
 tsDown = { \once\override TextScript  #'extra-offset = #'(0 . -0.75) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(0 . -1.75) }
 hpDownExtra = { \once\override Hairpin     #'extra-offset = #'(-0.5 . -1.75) }
@@ -100,7 +99,7 @@ tenNotes = {
   %18
   f'4(\> ees')\! d' c' | bes2 a4 a | bes2. r8 \dtDown a8\p | bes8 a bes c' d'4 bes8 d' | c'8 d' ees' f' g'4 ees'8 ees' |
   %23
-  \dtDownExtra \hpDown g'4(\f\> f' ees'2)\! | d'2 ees'4\p d' | c'1 | b2 g4\pp f | ees1 | d2.^\fermata r4 | R1 |
+  \dtDownExtra g'4(\f\> f' ees'2)\! | d'2 ees'4\p d' | c'1 | b2 g4\pp f | ees1 | d2.^\fermata r4 | R1 |
   %30
   R1 | r2 r4 \dtHalfDown c'4\p | <b d'>2 <b d'>4 <b d'>\< | <b d'>2\! <c' ees'> | <d' f'>2 <b d'>4 d' | ees'2 c'4 d' |
   %36
@@ -121,7 +120,7 @@ basNotes = {
   %18
   c4(\> a,)\! bes, c | d2 d4 d | g,2. r8 d8\p | g8 d bes, a, g,4 g,8 f | ees8 d c c c4 c8 c' |
   %23
-  \dtDownExtra \hpDown b2(\f\> c')\! | g2 g4\p g | g1 | g2 g,4\pp g, | g,1 | g,2.^\fermata r4 | R1 |
+  \dtDownExtra b2(\f\> c')\! | g2 g4\p g | g1 | g2 g,4\pp g, | g,1 | g,2.^\fermata r4 | R1 |
   %30
   R1 | r2 r4 \dtDown c4\p | g2 g4 g\< | g2\! g | g2 g4 g | c'4( g) e d |
   %36
