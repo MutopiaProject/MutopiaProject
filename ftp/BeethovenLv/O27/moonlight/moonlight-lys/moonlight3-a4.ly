@@ -371,7 +371,7 @@ topmain =  \relative c'
   \revert Beam #'positions
 
   \override Beam #'positions = #'(-8 . -7)
-  \stemDown \override Clef #'miminum-X-extent = #'(1 . 1) \clef treble cis32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ |
+  \stemDown \clef treble cis32 e fisis ais \stemUp <cis ais fisis e cis>4 ~ |
   \revert Beam #'positions
 
   <cis ais fisis e cis>8
