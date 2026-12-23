@@ -104,7 +104,7 @@ sopNotes = {
       \voiceOne \autoBeamOff \dynamicUp
       \once\override DynamicText #'extra-offset = #'(-3 . -2.5)
       b'4\mf | cis''!8 dis'' e'' fis''16 fis'' g''2 ~ |
-      g''2 ~ g''8 r8 \once\override DynamicText #'extra-offset = #'(0.1 . -1.25) \once\override Hairpin #'extra-offset = #'(0 . -1) g'8\mf\< g'8\! | \break
+      g''2 ~ g''8 r8 \once\override DynamicText #'extra-offset = #'(0.1 . -1.25) g'8\mf\< g'8\! | \break
       \divisiLayoutI
       a'8([ b']) c'' d'' e''2 ~ |
       %36
@@ -122,7 +122,7 @@ sopNotes = {
       fis''8 fis'' e''8 e''16 e''16 d''8 r8 r4 | r2 r4 e''8 e'' |
       %36
       \override Hairpin #'height = #0.4
-      d''4 c''8 c'' b' b' \once\override Hairpin #'extra-offset = #'(-0.2 . -1) e''8\< e''\! | \once\override Hairpin #'extra-offset = #'(0.2 . -1)  e''4(\> d'') b'8\! \once\override Hairpin #'extra-offset = #'(-0.2 . -1) e''\< e'' e''\! |
+      d''4 c''8 c'' b' b' e''8\< e''\! | \once\override Hairpin #'extra-offset = #'(0.2 . -1)  e''4(\> d'') b'8\! e''\< e'' e''\! |
       \revert Hairpin #'height
       e''4( d'' b'8) b' r4 | R1 |
       %40
@@ -216,7 +216,7 @@ tenNotes = {
       \voiceOne \autoBeamOff \dynamicUp
       \once\override DynamicText #'extra-offset = #'(-3 . -2.5)
       b4\mf | cis'!8 dis' e' fis'16 fis' g'2 ~ |
-      g'2 ~ g'8 r8 \once\override DynamicText #'extra-offset = #'(0.1 . -1.25) \once\override Hairpin #'extra-offset = #'(0 . -1) g8\mf\< g8\! |
+      g'2 ~ g'8 r8 \once\override DynamicText #'extra-offset = #'(0.1 . -1.25) g8\mf\< g8\! |
       a8([ b]) c' d' e'2 ~ |
       %36
       e'2 ~ e'8 e' e' e' | f'2 e'8 e' e' e' | f'2( e'8) e' \once\override DynamicText #'extra-offset = #'(3 . -7.25) e'\f e' | d'2 c'8 b a b |
@@ -229,7 +229,7 @@ tenNotes = {
       r4 | r2 r4 g'4 | fis'8 fis' e'8 e'16 e'16 d'8 r8 r4 | r2 r4 e'8 e' |
       %36
       \override Hairpin #'height = #0.4
-      d'4 c'8 c' b b \once\override Hairpin #'extra-offset = #'(-0.2 . -1) e'8\< e'\! | \once\override Hairpin #'extra-offset = #'(0.2 . -1.25) e'4(\> d') b8\! \once\override Hairpin #'extra-offset = #'(-0.2 . -1) e'\< e' e'\! | e'4( d' b8) b r4 | R1 |
+      d'4 c'8 c' b b e'8\< e'\! | e'4(\> d') b8\! e'\< e' e'\! | e'4( d' b8) b r4 | R1 |
       \revert Hairpin #'height
       %40
       r4 a8 a g f g r8 | r4 g8 g fis e fis r8 | r4 e8 e fis2 ~ | fis2
