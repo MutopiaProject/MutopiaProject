@@ -181,25 +181,9 @@ AxpianoVorsicht = #(set-accidental-style 'piano-cautionary)
 VollRatio = \once\override Slur #'ratio = #'1
 %
 %Triole = #(override-auto-beam-setting '(end * * 2 3) 1 8)
-DreiZweiBalken = \set Staff.beatLength = #(ly:make-moment 1 32)
-SechzehntelBalken = \set Staff.beatLength = #(ly:make-moment 1 16)
 %AchtelBalken = \set Staff.beatLength = #(ly:make-moment 1 8)
-AchtelBalken = {
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 8 'Staff)
-}
-ViertelBalken = {
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-}
 %
 %ViertelBalken = \set Staff.beatLength = #(ly:make-moment 1 4)
-ViertelPunktBalken = \set Staff.beatLength = #(ly:make-moment 3 8)
-HalbeBalken = \set Staff.beatLength = #(ly:make-moment 1 2)
-HalbePunktBalken = \set Staff.beatLength = #(ly:make-moment 3 4)
-GanzeBalken = \set Staff.beatLength = #(ly:make-moment 1 1)
 %
 TriolenZahlOben = \override TupletBracket #'direction = #1
 TriolenZahlUnten = \override TupletBracket #'direction = #-1
@@ -409,7 +393,6 @@ rechtsHAUPT = \context Staff \relative c'{
   \override Staff.OttavaBracket #'extra-offset = #'(-.4 . 1)
   \override Staff.OttavaBracket #'edge-height = #'(0 . 3.5)
   \AchtelSpanner
-  \AchtelBalken
   \override Fingering  #'staff-padding = #'()
   \times 2/3 {
     % =============== % TAKT  1:
@@ -3133,7 +3116,6 @@ linksHAUPT =  \context Staff \relative c{
 %%%%%%%%%%%%% ----------------------------------------------- ---------
   \Axpiano
   \override Fingering  #'staff-padding = #'()
-  \HalbeBalken
   \fingerLinks
   <ges' b-4 des ges>8-. <ges ces-3 es ges>-. <ges b-4 des ges>-. r        % Takt  1
   % ----------------------------------------------------------------------- ==== =>
@@ -3215,7 +3197,7 @@ linksHAUPT =  \context Staff \relative c{
   \fingerRechts <fes-5 fes'>-.) \fingerLinks
   <b'-3 ges' -1>4-> \fingerUnten <e,, e'>8(                             % Takt 28
   % ----------------------------------------------------------------------- ==== =>
-  \autoBeamOn \ViertelBalken \fingerLinks \fingerInnen <f-4 f'>-.)
+  \autoBeamOn \fingerLinks \fingerInnen <f-4 f'>-.)
   <b' des f>-. \fingerAussen <e,, e'>8_5( \fingerInnen <f f'>_4         % Takt 29
   % ----------------------------------------------------------------------- ==== =>
   #(Finger 0 -1 #t) <ges-3 ges'>-.) #(Finger .2 0 #t) \fingerUnten <b'-3 des fes>-.
@@ -3368,7 +3350,7 @@ linksHAUPT =  \context Staff \relative c{
   % ----------------------------------------------------------------------- ==== =>
   <ges, ges'>-.) des'-. <ges, ges'>-. des'-.                              % Takt 78
   % ----------------------------------------------------------------------- ==== =>
-  <ges, ges'>8-. r r \AchtelSpanner \AchtelBalken
+  <ges, ges'>8-. r r \AchtelSpanner
   \times 2/3 {
     \KlammerWeg \TriolenZahlWeg
     ges'16( des' b')                                                      % Takt 79
