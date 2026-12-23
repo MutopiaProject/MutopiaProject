@@ -13,12 +13,6 @@ sarabanda = \relative c'' {
 
   <<
     {
-      #(revert-auto-beam-setting '(end 1 32 3 4) 1 8)
-      #(revert-auto-beam-setting '(end 1 32 3 4) 3 8)
-      #(revert-auto-beam-setting '(end 1 32 3 4) 5 8)
-
-      #(override-auto-beam-setting '(end * * * *) 1 4)
-      #(override-auto-beam-setting '(end * * * *) 2 4)
 
       <d f>4 bes4. bes8
       <bes e>4 a4. a8
@@ -97,13 +91,6 @@ sarabanda = \relative c'' {
 
     }
   >>
-
-  #(revert-auto-beam-setting '(end 1 32 3 4) 1 8)
-  #(revert-auto-beam-setting '(end 1 32 3 4) 3 8)
-  #(revert-auto-beam-setting '(end 1 32 3 4) 5 8)
-
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
 
   bes,16 d'( c a) bes( fis g) bes d( f e) cis
   d16 b,( d f gis b d) e( f) cis( d) gis,(
