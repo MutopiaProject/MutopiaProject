@@ -10,7 +10,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\version "2.11.57"
+\version "2.26.0"
 \include "italiano.ly"
 
 \paper {
@@ -42,7 +42,7 @@
   maintainer = "Ph. Raynaud"
   moreInfo = ""
   footer = "Mutopia-2008/09/28-1545"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -101,11 +101,11 @@ IPRIMOBAS = {
 }
 %----- SCRIPT / MARKUP
 TSCREXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override TextScript.extra-offset = #beg-end #})
 TSCREXOB =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \override TextScript.extra-offset = #beg-end #})
 %----- MARKUP
 ENTETEA = \markup {
   \fill-line {
@@ -142,21 +142,21 @@ SECONDO  = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 
 FINE   = \markup { \bold \large "Fine" }
 TRIO   = \markup { \hspace #-5 \bold \large "Trio" }
 DACAPO = \markup { \bold \large "Marcia D.C." }
-SFORZATO = \markup { \musicglyph #"scripts.sforzato" }
-CLEFBASS = \markup { \musicglyph #"clefs.F_change" }
+SFORZATO = \markup { \musicglyph "scripts.sforzato" }
+CLEFBASS = \markup { \musicglyph "clefs.F_change" }
 %----- OCTAVES: DEBUT ET FIN
 OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
 OCTAVEEND = \ottava #0
 %----- CRESCENDOS
 CRESCM    = \markup { \bold \italic "cresc." }
-CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \set crescendoSpanner = #'dashed-line }
+CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \once \set crescendoSpanner = #'text }
 %----- DEPLACER UNE DYNAMIQUE OU MODIFIER SON LIBELLE
 DYNEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override DynamicText #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override DynamicText.extra-offset = #beg-end #})
 PINEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override Hairpin #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override Hairpin.extra-offset = #beg-end #})
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -303,7 +303,7 @@ secHautC = \relative do {
   <sol dod>8-.([ <fad dod'>-. <sol dod>-. <la dod>-.])
   %--- 86
   <fad re'>8[ <re fad re'>( <mi sol dod> <fad la do>)]
-  \bar ":|:"
+  \bar ":..:"
 }
 
 %%%%%%%%%%%%%%%%%%%% PARTIE D
@@ -703,7 +703,7 @@ dynPartSecD = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE DYNAMIQUES PARTITION SECONDO
 dynPartSec = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \TSCREXOB #'(1 . 1)
   \dynPartSecAA \dynPartSecAB \dynPartSecAC
   \dynPartSecBA \dynPartSecBB \dynPartSecBC
@@ -848,7 +848,7 @@ priHautC = \relative do''' {
   \acciaccatura fad8 mi8-.([ red-. mi-. fad-.])
   %--- 86
   re!4 r
-  \bar ":|:"
+  \bar ":..:"
 }
 
 
@@ -1255,7 +1255,7 @@ dynPartPriD = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE DYNAMIQUES PARTITION PRIMO
 dynPartPri = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \TSCREXOB #'(1 . 1)
   \dynPartPriAA \dynPartPriAB \dynPartPriAC
   \dynPartPriBA \dynPartPriBB \dynPartPriBC
@@ -1431,23 +1431,9 @@ dynMidi = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1471,23 +1457,9 @@ dynMidi = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1544,7 +1516,7 @@ SILENCE = { \KEYTIME s2 s2 }
       \Score
       % ECHELLE DU VOLUME DE SORTIE MIDI
       dynamicAbsoluteVolumeFunction = #my-dynamic-absolute-volume
-      tempoWholesPerMinute = #(ly:make-moment 120 4)
+      tempoWholesPerMinute = #120/4
     }
   }
 }
