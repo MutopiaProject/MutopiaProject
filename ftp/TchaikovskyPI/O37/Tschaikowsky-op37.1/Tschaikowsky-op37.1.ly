@@ -39,25 +39,6 @@ stemExtend = \once \override Stem #'length = #21
 noFlag = \once \override Stem #'flag-style = #'no-flag
 connekt = \once \override Stem #'cross-staff  = ##t
 
-beaminga = {
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-}
-
-beamingb = {
-  #(revert-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(revert-auto-beam-setting '(end * * * *) 2 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-}
-
-beamingc = {
-  #(revert-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(revert-auto-beam-setting '(end * * * *) 3 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 4 'Staff)
-}
-
 %Oberstimme: Oben
 %Teil A
 upperaa = \relative c''{
@@ -429,9 +410,6 @@ lowerc = \relative c {
   \key g \major
   <c g' c>2. \mBreak
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \set subdivideBeams = ##t
-  \set Voice.beatLength = #(ly:make-moment 1 8)
-  %Der hat mich viel Zeit gekostet!Macht den Takt zu einem 6/8-Takt!War als Score, jetzt nur auf Voice beschränkt
   \override Voice.TupletBracket #'bracket-visibility = ##f
   \override Voice.TupletNumber #'transparent = ##f
   \times 2/3 {\stemUp r16 e,[\( b' g' \u b e] a[ g e\) \m \clef violin ais\( b e] \u fis g b } e8\) \m
@@ -471,8 +449,6 @@ lowerc = \relative c {
   \times 2/3 {r16 b,[\( fis'] \stemDown dis'\) r r } r4 r4
   R2.
   R2.^\fermataMarkup \bar "||" \mBreak
-  %Den Dreivierteltakt wieder herstellen
-  \set Voice.beatLength = #(ly:make-moment 1 4)
   %ab hier dann lowerab, Reprise
 }
 
@@ -510,8 +486,6 @@ lowerd = \relative c{
   \override Voice.TupletBracket #'bracket-visibility = ##f
   \override Score.TupletNumber #'transparent = ##f
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \set Voice.beatLength = #(ly:make-moment 1 8)
-  \set subdivideBeams = ##t
   \stemUp \times 2/3 { a,,16\( e' a \u cis e a\) \m dis,[\( e a \u bis cis e]\)} \m r4
   \stemDown <f, c>2.->
   \override Score.TupletNumber #'transparent = ##t
@@ -621,12 +595,12 @@ dynamicc = {
     \set PianoStaff.connectArpeggios = ##t
     \new Staff = "upper"  <<
       \new Voice =
-      "oben" { \voiceOne << {\beaminga \upperaa \uppera \upperb \beamingb \upperc \beamingc \upperab \uppera  \upperd}  >> }
+      "oben" { \voiceOne << {\upperaa \uppera \upperb \upperc \upperab \uppera  \upperd}  >> }
       \new Voice =
-      "unten" { \voiceTwo << {\beaminga \middleaa \middlea \middleb \middlec \middleab \middlea \middled} >> }
+      "unten" { \voiceTwo << {\middleaa \middlea \middleb \middlec \middleab \middlea \middled} >> }
       \new Voice = "Dynamics" { \voiceFour { \dynamica \dynamicb \dynamica \dynamicc } }
     >>
-    \new Staff = "lower" {\beaminga \loweraa \lowera \lowerb << \lowerc \bassstimme >> \lowerab \lowera  \lowerd}
+    \new Staff = "lower" {\loweraa \lowera \lowerb << \lowerc \bassstimme >> \lowerab \lowera  \lowerd}
   >>
   \midi {
     \context {
