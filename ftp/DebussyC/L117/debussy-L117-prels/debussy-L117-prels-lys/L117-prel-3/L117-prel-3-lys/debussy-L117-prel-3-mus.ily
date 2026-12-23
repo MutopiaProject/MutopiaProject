@@ -22,7 +22,6 @@ XpiuPP = \markup{ \concat { \italic "più" } \dynamic pp }
 upperOne = \relative c' {
   \tupletSpan 4
   \tuplet 6/4 {
-    \shapeII #'((s -1 0) (s 0 3)) PhrasingSlur
     \override TextScript.outside-staff-priority = ##f
     \staffDown bes16 \staffUp ces\( bes' ces bes ces,^\legendOne \repeat unfold 3 { \staffDown bes16 \staffUp ces bes' ces bes ces, } |
     \omit TupletNumber \omit TupletBracket
@@ -53,14 +52,12 @@ upperOne = \relative c' {
 
   \break
   \tuplet 6/4 {
-    \shapeII #'((s -1 0) (s 0 3)) PhrasingSlur
     \staffDown \once\stemUp bes,16 \staffUp ces'\( ^\markup{"a tempo"} bes' ces bes ces, \staffDown \once\stemUp bes \staffUp ces bes' ces bes ces,
     \clef treble
     \repeat unfold 2 { \staffDown \once\stemUp bes' \staffUp ces bes' ces bes ces, } |
     \repeat unfold 3 { \staffDown \once\stemUp bes \staffUp ces' bes' ces bes ces, }
     \staffDown \once\stemUp bes, \staffUp ces' bes' ces bes ces,\) |
 
-    \shapeII #'((s -1 2) (s 0 5)) PhrasingSlur
     \staffDown \once\stemUp beses,16 \staffUp ces\( beses' ces beses ces, \repeat unfold 3 { s ces beses' ces beses ces, } |
     \repeat unfold 3 { \unrest ces beses' ces beses ces, } \unrest ces beses' ces beses ces,\) |
 
@@ -236,7 +233,6 @@ upperOne = \relative c' {
       \override TextSpanner.bound-details.right.text=\markup{\concat { " " \raise #0.7 \musicglyph #"scripts.caesura.straight" } }
       \stemDown <bes ges ees des>8-.(\startTextSpan <ges ees c bes>-. \clef bass <ees des bes ges>-. <c bes ges ees>-.)\stopTextSpan
       \clef treble \tuplet 6/4 {
-        \shapeII #'((s 0 2) (s 0 2)) PhrasingSlur
         \omit TupletBracket
         \staffDown\stemUp bes16 \staffUp\stemDown ces\(^\markup{"a tempo"} bes' ces bes ces,
       }
@@ -250,7 +246,6 @@ upperOne = \relative c' {
         \staffDown\stemUp bes16 ces \staffUp\stemDown bes' ces bes ces,
         \staffDown\stemUp bes16 ces \staffUp\stemDown bes' ces bes ces,\)
       }
-      \shapeII #'((s -1 2) (s 0 5)) PhrasingSlur
     } \\
     {
       s1 | \tuplet 3/2 {
@@ -288,7 +283,6 @@ upperOne = \relative c' {
     } \\
     {
       % extra voice just for slurs
-      \shapeII #'((s 0 1.5) (s 1 1.5)) PhrasingSlur
       \hideNotes \repeat unfold 3 { b'2\( s16*7 b16\) | } \unHideNotes |
     }
   >> |

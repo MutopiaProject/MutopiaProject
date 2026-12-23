@@ -113,7 +113,6 @@
 }
 
 % --- Prelude 3
-\include "./L117-prel-3/L117-prel-3-lys/shapeII.ily"
 \include "./L117-prel-3/L117-prel-3-lys/debussy-L117-prel-3-mus.ily"
 \bookpart {
   \tocItem \markup { "Prélude 3: Le vent dans la plaine" }
