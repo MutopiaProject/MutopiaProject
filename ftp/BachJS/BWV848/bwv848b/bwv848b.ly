@@ -248,9 +248,6 @@ bass = \relative sol {
   }
   <<
     %#(set-accidental-style 'piano)
-    #(override-auto-beam-setting '(end * * * *) 1 4 'PianoStaff)
-    #(override-auto-beam-setting '(end * * * *) 1 2 'PianoStaff)
-    #(override-auto-beam-setting '(end * * * *) 3 4 'PianoStaff)
     \context Staff = "one" {
       \set Staff.extraNatural = ##t
       \time 4/4
