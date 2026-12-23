@@ -1,9 +1,9 @@
 \version "2.10.0"
 
-\include "violin1.ly"
-\include "violin2.ly"
-\include "viola.ly"
-\include "cello.ly"
+\include "violin1.ily"
+\include "violin2.ily"
+\include "viola.ily"
+\include "cello.ily"
 
 mvtOne = \new StaffGroup <<
   \new GrandStaff <<
@@ -22,7 +22,7 @@ mvtOne = \new StaffGroup <<
     \include "headers.ly"
   }
   \score {
-    \iftop \nomidi \mvtOne
+    \nomidi \mvtOne
     \layout {}
   }
   \paper {
@@ -35,7 +35,7 @@ mvtOne = \new StaffGroup <<
 
 \book {
   \score {
-    \iftop \unfoldRepeats \withmidi \mvtOne
+    \unfoldRepeats \withmidi \mvtOne
     \midi {
       \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) }
     }
