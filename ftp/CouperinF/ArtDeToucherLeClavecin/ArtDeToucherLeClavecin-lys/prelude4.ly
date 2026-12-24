@@ -63,7 +63,7 @@ revertBeamedStemLength = {
         s1
         s4 \voiceThree c'8\rest
         \override Voice.Stem #'details #'lengths = #'(3.0)
-        \tieDown c'8 ~ \revert Voice.Stem #'details #'lengths
+        c'8 ~ \revert Voice.Stem #'details #'lengths
         \forceBeamedStemLength #1.5 \tieUp c'4 ~ c'8 b ~ |
         b4 ~ \forceBeamedStemLength #1.0
         b8 a ~ a4 ~ a8 g ~ |
