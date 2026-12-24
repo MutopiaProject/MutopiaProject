@@ -5,7 +5,7 @@ pMarkings = {
   \override Score.TimeSignature.stencil = ##f
   \time 1/16 s16 \time 3/4 s2.*34 \bar "||"
 }
-incmidi = "midi3.ily"
+incmidi = "2/midi3.ily"
 
 violinI = \relative c''' {
   \repeat volta 2 {
@@ -409,7 +409,7 @@ bass = <<
       <5 4>4 <5 _+> s |
       s2. |
       <_+>4 s s |
-      R2.*2 |
+      s2.*2 |
       <6->4 <7 5->4. s8 |
       s2.*6 |
     }

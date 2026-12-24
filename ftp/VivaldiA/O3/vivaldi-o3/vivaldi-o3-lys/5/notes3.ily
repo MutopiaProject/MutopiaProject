@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 3/4 \key a \major s2.*118 \bar "|."}
-incmidi = "midi3.ily"
+incmidi = "5/midi3.ily"
 
 motifA = \relative c'' {
   a8 cis e a, cis |

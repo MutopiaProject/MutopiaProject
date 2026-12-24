@@ -62,7 +62,7 @@ violinIThirdMov =  \relative c'' {
     | gis'2.\p
     | a
     | b
-    | c8( b) c(\deprecatedcresc b) c( b)
+    | c8( b) <>\cresc c( b) c( b)
     | c4\f e, d\trill
     | c2
   }

@@ -72,8 +72,8 @@ changed_files() {
 }
 
 # Paths through the symbolic links under ftp/ of the files on standard
-# input that a link leads to, as the -lys directories of HaydnFJ/O76/op76-n2
-# to op76-n6 lead to that of op76-n1
+# input that a link leads to, as the defs.ily of HaydnFJ/O76/op76-n2 to
+# op76-n6 leads to that of op76-n1
 linked_files() {
   local files link target file
   files=$(cat)

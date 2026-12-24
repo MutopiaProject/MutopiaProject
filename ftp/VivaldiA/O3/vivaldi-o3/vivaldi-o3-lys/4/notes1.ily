@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Andante" \time 3/4 \key e \minor s2.*53 \bar "||"}
-incmidi = "midi1.ily"
+incmidi = "4/midi1.ily"
 
 tuttiAI = \relative c''' {
   b4 e,8. g16 fis8. e16 |

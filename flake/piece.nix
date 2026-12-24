@@ -67,9 +67,10 @@
 
       # Directories under ftp/ as nested attributes, whose leaves are the
       # pieces: the directories that hold LilyPond files or a -lys
-      # directory, as piece finds them.  A -lys directory that is a
-      # symbolic link, as in HaydnFJ/O76, points into a sibling piece, so
-      # the copy of such a piece holds its parent directory.
+      # directory, as piece finds them.  A symbolic link at the top of a
+      # piece, as the defs.ily of HaydnFJ/O76/op76-n2 to op76-n6, points
+      # into a sibling piece, so the copy of such a piece holds its parent
+      # directory.
       tree =
         path: dir:
         let

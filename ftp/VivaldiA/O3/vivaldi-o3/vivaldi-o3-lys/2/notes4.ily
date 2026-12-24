@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 12/8 \key d \minor s1.*71 \bar "|."}
-incmidi = "midi4.ily"
+incmidi = "2/midi4.ily"
 
 tuttiI = \relative c''' {
   g8( f) es d4 c8 bes a g r r bes' |

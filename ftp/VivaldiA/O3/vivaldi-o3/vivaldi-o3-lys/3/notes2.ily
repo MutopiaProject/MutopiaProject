@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Largo" \time 3/4 \key g \major s2.*32 \bar "||"}
-incmidi = "midi2.ily"
+incmidi = "3/midi2.ily"
 
 violinI = \relative c'' {
   e4-! e-! e-! |

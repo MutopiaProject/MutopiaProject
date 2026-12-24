@@ -74,7 +74,7 @@ if [[ -n $broken ]]; then
 fi
 
 # Hash of every file under ftp/ but hidden files, sorted by path.  find
-# follows symbolic links, as the -lys directories of HaydnFJ/O76/op76-n2 to
+# follows symbolic links, as the defs.ily of HaydnFJ/O76/op76-n2 to
 # op76-n6, which link to that of op76-n1, so that each piece lists the
 # files it shares.
 find -L ftp -type f ! -name '.*' -print0 |
