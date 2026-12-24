@@ -78,7 +78,7 @@ pb = \change Staff = basse
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-zza = \times 2/3 {\stemUp  \pb  mi8 ([ \pd do' \pb sol \pd mi' do\pb  sol ]) }
+zza = \times 2/3 {\voiceOne  \pb  mi8 ([ \pd do' \pb sol \pd mi' do\pb  sol ]) }
 zzb = \times 2/3 {\stemUp \pb fa8 ([ \pd do' \pb la \pd fa' do \pb la ]) }
 zzc = \times 2/3 {\stemUp \pb fa8 ([ \pd si \pb sol \pd re' si \pb sol ]) }
 zzd = \times 2/3 {\stemUp \pb mi8 ([ lad8 sol8 \pd mi'8 \pb lad,8 sol8 ]) }
