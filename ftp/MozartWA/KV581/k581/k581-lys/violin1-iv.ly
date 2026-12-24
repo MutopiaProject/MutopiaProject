@@ -153,7 +153,7 @@ violinIFourthMov =  \relative e'' {
 
   \repeat volta 2 {
     | e'4..(\p  fis32[  gis)] a4 r8. a16
-    | \raiseScript  gis8.[(\trill a32  b)] d,4.  fis16[( e]  d[ cis d  b)]
+    | gis8.[(\trill a32  b)] d,4.  fis16[( e]  d[ cis d  b)]
     | a4.(  ais8)  cis16[( b d cis]  e[ d fis  e)]
     |  d8[(  cis)] b4 r2
     | r8  e,[ e e] r  e[ e e]
