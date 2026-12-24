@@ -256,7 +256,7 @@ bottom = \relative c
   \set fingeringOrientations = #'(left)
 
   s8 \moveFingering #'(0 . 0.1) <e-1> \moveStringNumber #'(0 . -2) \moveFingering #'(0.2 . 0) <c'-3\3> e, \moveFingering #'(0.1 . 0.2) <b'-3> \moveFingering #'(0 . 0.1) <e,-1> |
-  s8 <e-2> <a-3> e \moveFingering #'(0.12 . 0) \moveStringNumber #'(0 . -2) \moveFingering #'(0.5 . 1.2) <b'-3\3> \moveFingering #'(0 . 0.1) <e,-1> |
+  s8 <e-2> <a-3> e \moveFingering #'(0.12 . 0) \moveFingering #'(0.5 . 1.2) <b'-3\3> \moveFingering #'(0 . 0.1) <e,-1> |
   %\set fingeringOrientations = #'(left)
   s8 \moveFingering #'(0 . 0.1) <e-1> <c'-3> e, c' e, |
   s8 e c' e, \moveFingering #'(0.5 . 1.2) <d'-3> \moveFingering #'(0 . 0.1) <g,-1> |
