@@ -263,9 +263,7 @@ pianoChorusUpAB = {
   r16 c ees aes c aes ees c
   bes16\p ees g ees bes ees g ees
   aes,16 d f d g, bes ees bes
-  \dynamicUp
   \change Staff = down ees,16^>\pp aes \change Staff = up
-  \dynamicNeutral
   ces ees
   \change Staff = down ees,^> aes \change Staff = up
   ces ees
