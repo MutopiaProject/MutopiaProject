@@ -183,7 +183,6 @@ primoDown =  {
     c4-5-. e-3-.
     c-. e-.
     c r
-    \set fingeringOrientations = #'(left)
     <c-1 e-3 g-5> r
     <c e g>2\fermata
     \bar "|."
@@ -262,7 +261,6 @@ secondoUp =  {
     r g-1([ <c-3 e-5> g)]
     r a-1([ <c-3 e-5> a)]
 
-    \set fingeringOrientations = #'(left)
     r <a-1 c-2 d-4> r <a c d>
     r <g-1 c-3 e-5> r <g c e>
     r <g-1 b-2 f'-5> r <g b f'>
@@ -334,7 +332,6 @@ secondoDown =  {
     c8 r c' r
     c, r c' r
     c,4 r
-    \set fingeringOrientations = #'(left)
     <c-1 g'-2 c> r
     <c g' c>2\fermata
     \bar "|."
