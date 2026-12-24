@@ -216,7 +216,7 @@ left =  {
   sol si la sol fad mi red fad
   <<
     { \stemUp r16 \bredy | r16 \bmi r16 \bfad | mi8 r8 r4 }
-    \\ { \stemUp si,2 | si, si, | do8 r8 r4 }
+    \\ { si,2 | si, si, | do8 r8 r4 }
   >>
   la,16 si, do re mi fad sol la ~ |
   <<
