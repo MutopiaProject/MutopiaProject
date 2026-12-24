@@ -41,7 +41,7 @@ violinIFirstMov =  \relative f'' {
     | f2\p es
     | d4 r r f'8( d)
     | \grace { c8 } bes4 a8 bes g4 c
-    | \LowerText a4:16\deprecatedcresc bes8: c: d: e: f: g:
+    | \LowerText \deprecatedcresc a4:16 bes8: c: d: e: f: g:
     | a2: a:
 
     % 20
