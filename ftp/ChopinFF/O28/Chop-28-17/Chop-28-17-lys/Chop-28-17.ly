@@ -40,7 +40,6 @@ shapeSlurG = \shape #'((-0.5 . 4.5) (0 . 5) (0 . 6) (0 . 2)) \etc
 shapeSlurH = \shape #'((0 . 0.5) (0 . 2) (0 . 3) (0 . 0.5)) \etc
 shapeSlurI = \shape #'((0 . 0.5) (0 . 2) (2 . 4.5) (0.5 . 1.5)) \etc
 shapeSlurJ = \shape #'((-0.5 . 5) (0 . 6) (0 . 3) (0 . 0)) \etc
-shapeSlurK = \shape #'((-0.5 . 4) (0 . 5) (0 . 3) (0 . 0)) \etc
 shapeSlurL = \shape #'((0 . 0) (0 . 2) (1 . 3.5) (0 . 0)) \etc
 shapeSlurM = \shape #'((0 . 0) (0 . 1.5) (2 . 5) (0 . 1)) \etc
 
@@ -315,7 +314,7 @@ rightHandLower = \relative {
   | <bf g'>8 q q q q q )
 
   \barNumberCheck 73
-  | s8 \stemUp \hideNotes g' -\shapeSlurK ^( \unHideNotes \stemDown s s4.
+  | s8 \stemUp \hideNotes g' ^( \unHideNotes \stemDown s s4.
   | <df gf>8 q q <c gf'> q q )
   | s8 \hideNotes df' -\shapeSlurL ^( \unHideNotes s s4.
   | <ef, bf'>8 q q <f df'> q q )
