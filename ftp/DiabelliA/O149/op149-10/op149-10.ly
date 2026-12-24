@@ -116,7 +116,6 @@ primoDown =  {
       b2-3^^ d^^
       c4-2 c8( b a4) d4
       d2(-1 b-3)
-      \set fingeringOrientations = #'(left)
       <c-2 d-1>4 <c d> <b-3 d-1> <b d>
       <c d> <c d> <b d> <b d>
       <a-4 d>2 <g-5 d>
@@ -182,7 +181,6 @@ secondoUp =  {
     \accidentalStyle "modern"
     \repeat volta 2 {
       g2-1^^ b-2^^
-      \set fingeringOrientations = #'(left)
       d-3^^ <g, d'-3 f-5>
       <g c e-4>4 <g c e> <a c d-3 fis-5> <a c d fis>
       <b d-2 g-5> <b d g> <b d g> <b d g>
@@ -253,7 +251,6 @@ secondoDown =  {
 
       fis4-3 r4 g-2 r
       d-5 fis-3 a2-1
-      \set fingeringOrientations = #'(left)
       <d,-3 a'-1>8 r <a-5 a'-1> r <d a'>8 r <a a'> r
       <d-3 a'-1>8 r <a-5 a'-1> r <d a'>8 r <a a'> r
       d8(-5 d'-1 cis-2 d-1 a-2 d-1 fis,-4 a-2)
