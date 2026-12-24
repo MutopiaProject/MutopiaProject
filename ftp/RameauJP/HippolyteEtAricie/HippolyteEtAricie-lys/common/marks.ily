@@ -15,7 +15,6 @@
    #{ <<
      {
        \set Staff.forceClef = ##t \clef #$clefs
-       \once \override Staff . Clef #'full-size-change = ##t
      }
      s1*0 ^\markup \character $name
    >> #})
