@@ -51,9 +51,7 @@
 
 \layout {
   \context { \Score \override VerticalAlignment #'max-stretch = ##f }
-  \context { \Staff \consists "Page_turn_engraver" }
 }
-\paper { #(define page-breaking ly:page-turn-breaking) }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {
   \paper { #(define page-breaking ly:minimal-breaking) }
