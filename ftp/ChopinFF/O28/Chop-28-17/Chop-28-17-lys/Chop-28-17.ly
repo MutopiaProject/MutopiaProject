@@ -155,7 +155,7 @@ rightHandUpper = \relative {
   | a4. fs ) ~
   | fs2. \(
   | g4. ~ g8 af e
-  | g8 [ \slurDown \grace { \teeny f16 ( g } \normalsize \slurUp
+  | g8 [ \grace { \teeny f16 ( g } \normalsize \slurUp
   f8 ) e ] f g d
 
   \barNumberCheck 57
