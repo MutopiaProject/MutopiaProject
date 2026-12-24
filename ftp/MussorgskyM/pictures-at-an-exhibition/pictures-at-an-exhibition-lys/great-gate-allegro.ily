@@ -85,7 +85,7 @@ allegroUpper = \relative c' {
       | <f bf d f>2 <bf, bf'>
     }
     \\
-    { \shiftOff \acciaccatura { \stemUp ef,8 } ef1 ~ | ef1 }
+    { \shiftOff \acciaccatura { ef,8 } ef1 ~ | ef1 }
   >>
   |
   <<
@@ -97,7 +97,7 @@ allegroUpper = \relative c' {
       >>
     }
     \\
-    { \shiftOff \acciaccatura { \stemUp ef,,8 } ef1 ~ | ef1 }
+    { \shiftOff \acciaccatura { ef,,8 } ef1 ~ | ef1 }
   >>
   <<
     {
@@ -108,7 +108,7 @@ allegroUpper = \relative c' {
       >>
     }
     \\
-    { \shiftOff \acciaccatura { \stemUp ef,,8 } ef1 ~ | ef1 }
+    { \shiftOff \acciaccatura { ef,,8 } ef1 ~ | ef1 }
   >>
   \break
   | <cf' ef>1 ( \p ^\senza
@@ -296,7 +296,7 @@ allegroLower = \relative c {
   <<
     { s2 ef }
     \\
-    { \acciaccatura { \stemUp af,,8 } \stemDown <c' c'>4 q <bf bf'> ( <af af'> ) }
+    { \acciaccatura { af,,8 } <c' c'>4 q <bf bf'> ( <af af'> ) }
   >>
   |
   <<
@@ -314,7 +314,7 @@ allegroLower = \relative c {
   <<
     { \ignoreClash <ef' g bf ef>2 <c ef g c> | <d f bf d>2 <bf bf'>  }
     \\
-    { \shiftOff \acciaccatura { \stemUp ef,8 } ef1 ~ | ef1 }
+    { \shiftOff \acciaccatura { ef,8 } ef1 ~ | ef1 }
   >>
   |
   <<
