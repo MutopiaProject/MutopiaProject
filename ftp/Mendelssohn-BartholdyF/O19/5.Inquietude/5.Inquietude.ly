@@ -26,9 +26,6 @@
 manualBeam = #(define-music-function (parser location beg end)(number? number?)
                 #{ \once \override Beam #'positions = #(cons $beg $end) #})
 
-dynaShift = #(define-music-function (parser location x y) (number? number?)
-               #{ \once \override DynamicText #'extra-offset = #(cons $x $y) #})
-
 dynShiftY = #(define-music-function (parser location padding) (number?)
                #{
                  \once \override DynamicLineSpanner #'padding = #$padding
@@ -463,7 +460,7 @@ dynamics = {
   s s2\sf s2. |
 
   %16-20
-  s1. | \dynaShift #1 #2.5 s2.\mf s^\crescTxt |
+  s1. | s2.\mf s^\crescTxt |
   s s^\markup { cantabile } | s1. |
   s4 s8*5\< s8\! s2 |
 
@@ -495,7 +492,7 @@ dynamics = {
   %46-50
   s2. s^\markup { \halign #-0.9 sempre cresc. } | s1. |
   s2.\f s^\crescTxt | s1. |
-  \dynaShift #0.5 #2.5 s\ff |
+  s\ff |
 
   %51-55
   s\sf | s8\ff s\> s2 s4. s\p |
@@ -523,8 +520,8 @@ dynamics = {
   s2 s4^\markup { dim. } s2. |
 
   %76-80
-  s1. | \dynaShift #0.3 #2 s\p |
-  s | \dynaShift #0.3 #2 s\p |
+  s1. | s\p |
+  s | s\p |
   s1. |
 
   %81-86
