@@ -225,7 +225,7 @@ tenor = \relative do, {
   |%26
   fa16 fa-1 mi-2 do-4   fa4-1~  fa16 fa-1 mi?-2 do-4   fa4-1~
   |%27 tenor
-  fa4   r16 mi-2 fa-1 si,-5  \hu r \offfm mi!-2 \offfm fa8-1~  fa4~
+  fa4   r16 mi-2 fa-1 si,-5  \hu r \offfm mi!-2 fa8-1~  fa4~
   |%28
   fa8. mi16   r8 s  s4  s4
   %29
