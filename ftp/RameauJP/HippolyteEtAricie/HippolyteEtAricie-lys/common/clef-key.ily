@@ -46,7 +46,6 @@ staffStart = {
   \once \override Staff.InstrumentName #'self-alignment-X = #RIGHT
   \once \override Staff.InstrumentName #'self-alignment-Y = #UP
   \once \override Staff.InstrumentName #'Y-offset = #4
-  \once \override Staff.InstrumentName #'padding = #0
   \once \override Staff.InstrumentName #'stencil =
   #(lambda (grob)
      (let ((clef (ly:grob-property grob 'clef))
