@@ -46,11 +46,9 @@ SonnetAutumnThree = \new Voice {
   s4.^ \markup{"Fugge la belua, e Seguono la traccia;"}
   s4.*5
   % mark "G" : measure 82
-  \break
   s4.^ \markup{"Già Sbigottita, e lassa al gran rumore  De'Schioppi e canni, ferita minaccia"}
   s4.*46
   % mark "H" : measure 129
   s4.^ \markup{\hspace #1 "Languida di fuggir, mà oppressa muore."}
-  \noBreak
   s4.*27
 }
