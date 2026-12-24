@@ -221,7 +221,7 @@ left =  {
   la,16 si, do re mi fad sol la ~ |
   <<
     { \stemUp \tieUp la8. la16 \stemDown sol8 fad8 } \\
-    { \stemDown si,2 mi,2 }
+    { \stemDown si,2 <mi, mi>2 }
   >>
 }
 
