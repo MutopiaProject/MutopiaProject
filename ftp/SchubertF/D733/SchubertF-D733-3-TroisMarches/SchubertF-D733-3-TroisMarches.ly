@@ -10,7 +10,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\version "2.11.57"
+\version "2.26.0"
 \include "italiano.ly"
 
 
@@ -43,7 +43,7 @@
   maintainer = "Ph. Raynaud"
   moreInfo = ""
   footer = "Mutopia-2008/09/28-1547"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -133,35 +133,33 @@ ENTETEC = \markup {
 }
 
 PRIMO    = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Primo" " " " " } } } }
-PRIMOB   = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Primo                     " " " " " } } } }
 SECONDO  = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Secondo" " " " " } } } }
-SECONDOB = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Secondo                      " " " " " } } } }
 FINE   = \markup { \bold \large "Fine" }
 TRIO   = \markup { \hspace #-5 \bold \large "Trio" }
 DACAPO = \markup { \bold \large "Marcia D.C." }
-SFORZATO = \markup { \musicglyph #"scripts.sforzato" }
-CLEFBASS   = \markup { \musicglyph #"clefs.F_change" }
-CLEFTREBLE = \markup { \musicglyph #"clefs.G_change" }
+SFORZATO = \markup { \musicglyph "scripts.sforzato" }
+CLEFBASS   = \markup { \musicglyph "clefs.F_change" }
+CLEFTREBLE = \markup { \musicglyph "clefs.G_change" }
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- CRESCENDOS
-CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \set crescendoSpanner = #'dashed-line }
+CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \once \set crescendoSpanner = #'text }
 CRESCB    = \markup { \bold \italic "cresc." }
 %----- DEPLACER UNE DYNAMIQUE OU MODIFIER SON LIBELLE
 DYNEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override DynamicText #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override DynamicText.extra-offset = #beg-end #})
 PINEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override Hairpin #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override Hairpin.extra-offset = #beg-end #})
 %----- SCRIPT / MARKUP
 TSCREXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override TextScript.extra-offset = #beg-end #})
 TSCREXOB =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \override TextScript.extra-offset = #beg-end #})
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -182,7 +180,7 @@ secHautA = \relative do' {
 %%%%%%%%%%%%%%%%%%%% PARTIE B
 secHautBA = \relative do' {
   %--- 3 suite
-  \bar "|:" r16 \break
+  \bar ".|:-|" r16 \break
   r8 <sol sib mib>16[ <sol sib mib>] <sol sib mib>4 r8 <sol sib mib>16[ <sol sib mib>] <sol sib mib>4
   r8 <sib re fa lab>16[ <sib re fa lab>] <sib re fa lab>8[ <sib re fa lab>] <sib re fa lab>2
   %--- 6
@@ -192,7 +190,7 @@ secHautBA = \relative do' {
   r8 \clef treble <sib re fa lab>16[ <sib re fa lab>] <sib re fa lab>8[ <sib re fa lab>] <sib re fa lab>2
   r8 <sib mib sol>16[ <sib mib sol>] <sib mib sol>4 r8 <sib reb mi>16[ <sib reb mi>] <sib reb mi>4 \clef bass \pageBreak
   %--- 11
-  <fa sib re! fa>8.^\SECONDOB [ <fa la do>16 <fa sib re>8. <fa do' mib!>16] <fa sib re>8 fa'16[ fa] fa8[ fa]
+  <fa sib re! fa>8.[ <fa la do>16 <fa sib re>8. <fa do' mib!>16] <fa sib re>8 fa'16[ fa] fa8[ fa]
   r8 <fa, do' mib fa>-. <fa do' mib fa>4_> r8 <fa sib re>-. <fa sib re fa>4_>
   << { <mib' fa>4 } \\ { fa,8([ do']) } >> <la mib' fa>8-.[ <fa mib' fa>-.] <fa sib re fa> fa'16[ fa] fa8[ fa] \break
   r8 <fa, do' mib fa> <fa do' mib fa>4_> r8 <fa sib re> <fa sib re fa>4_>
@@ -216,7 +214,7 @@ secHautBC = \relative do' {
 %%%%%%%%%%%%%%%%%%%% PARTIE C
 secHautCA = \relative do {
   %--- 16 suite
-  \bar "|:" \partial 8 <sib sib'>8
+  \bar ".|:-|" \partial 8 <sib sib'>8
   <dob dob'>8.[ <dob dob'>16] <dob dob'>2 ~ <dob dob'>8[ <sib sib'>-.] \break   \set Score.currentBarNumber = #18
   <dob dob'>8.[ <dob dob'>16] <dob dob'>2. \set Score.currentBarNumber = #19
   <solb' dob mib>8.[ <solb dob mib>16 <solb dob mib>8 <solb dob mib>] r8 <solb dob mib>[ <solb dob mib> <solb dob mib>]
@@ -225,7 +223,7 @@ secHautCA = \relative do {
   <solb dob mib>8.[ <solb dob mib>16 <solb dob mib>8 <solb dob mib>] r8 <solb dob mib>[ <solb dob mib> <solb dob mib>]
   r8 <solb reb' fab>8[ <solb reb' fab> <solb reb' fab>] r8 <solb dob mib>8[ <solb dob mib> mib]
   mib8.[ mib16-. mib8-. fa!-.] solb-.[ fa-. solb-. lab-.] \pageBreak
-  sib8^\SECONDOB [ sib16 sib] sib8[ sib] solb8.[ sib16 solb8. mib16]
+  sib8[ sib16 sib] sib8[ sib] solb8.[ sib16 solb8. mib16]
   sib8 sib'16[ sib] sib8[ sib] solb8.[ sib16 solb8. mib16]
   %--- 26
   sib8[ <sib sib'>16 <sib sib'>] <sib sib'>8[ <sib sib'>] <sib sib'>4.. r16
@@ -258,7 +256,7 @@ secHautCC = \relative do'' {
   << { <lab sib>4 <lab sib>8[ <lab sib>] } \\ { sib,8[( fa') re-. sib-.] } >> <mib sol sib>8 mib16-.[ mib-.] mib8-.[ reb-.] \clef bass
   \set Score.repeatCommands = #'((volta #f))
   dob8[ dob16 dob] dob8[ dob] dob8[ dob16 dob] dob8[ dob]  \pageBreak
-  sib8^\SECONDOB [ sib16 sib] sib8[ sib] lab8[ lab16 lab] lab8[ lab]
+  sib8[ sib16 sib] sib8[ sib] lab8[ lab16 lab] lab8[ lab]
   %--- 41
   sol!8.[ sol16 lab8. lab16] sib8.[ sib16 sib8. sib16]
   sol8 <mib mib'>16[ <mib mib'>] <mib mib'>8[ <mib mib'>] <mib mib'>[ <mib mib'> <mib mib'> <reb reb'>] \break
@@ -281,11 +279,11 @@ secHautD = \relative do' {
 %%%%%%%%%%%%%%%%%%%% PARTIE E
 secHautEA = \relative do' {
   %--- 49
-  \bar "|:"  <reb mib>8[ <reb mib> <reb mib> <reb mib>] <reb mib>8[ <reb mib> <reb mib> <reb mib>]
+  \bar ".|:-|"  <reb mib>8[ <reb mib> <reb mib> <reb mib>] <reb mib>8[ <reb mib> <reb mib> <reb mib>]
   do8[ <do mib> <do mib> <do mib>] <do mib>8[ <do mib> <do mib> <do mib>]
   %--- 51
   <reb mib>8[ <reb mib> <reb mib> <reb mib>] <reb mib>8[ <reb mib> <sib mib> <sib mib>]  \pageBreak
-  <do mib>8^\SECONDOB [ <do mib> <reb fa> <reb fa>] <do mib>[ <do mib> <do mib> <do mib>]
+  <do mib>8[ <do mib> <reb fa> <reb fa>] <do mib>[ <do mib> <do mib> <do mib>]
   <reb mib>8[ <reb mib> <reb mib> <reb mib>] <reb mib>8[ <reb mib> <reb mib> <reb mib>]
   <do mib>8[ <do mib> <do mib> <do mib>] <do mib>8[ <do mib> <do mib> <do mib>] \break
   <sib re lab'>8[ <sib re lab'> <sib re lab'> <sib re lab'>] <sib re lab'>8[ <sib re lab'> <sib re lab'> <sib re lab'>]
@@ -315,7 +313,7 @@ secHautFA = \relative do' {
   %--- 61
   <lab do mib>8([ <fa lab reb> <lab do mib> <reb fa>]) <lab do mib>[ do <sib reb> <do mib>]
   <lab reb fa>8[ <lab reb> <lab reb> <lab reb>] <lab reb>[ <lab reb> <lab reb fa> <lab reb fa>]  \pageBreak
-  <lab reb>8^\SECONDOB [ <lab reb> <lab reb> <lab reb>] <lab reb>[ <lab reb> <lab reb fa> <lab reb fa>]
+  <lab reb>8[ <lab reb> <lab reb> <lab reb>] <lab reb>[ <lab reb> <lab reb fa> <lab reb fa>]
   <lab do fa>8  [ <lab do fa> <lab do fa> <lab do fa>] <sib do mi>[ <sib do mi> <sib do mi> <sib do mi>]
   <lab do fa>8[ <lab do fa> <sib do sol'> <sib do mi>] <lab do fa>[ <lab do fa> <lab do fa> <lab do fa>]
   %--- 66
@@ -754,7 +752,7 @@ dynPartSecFC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE PARTITION SECONDO HAUT
 dynPartSec = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \TSCREXOB #'(1 . 1)
   \dynPartSecA
   \dynPartSecBA \dynPartSecBB \dynPartSecBC
@@ -784,7 +782,7 @@ priHautA = \relative do'' {
 %%%%%%%%%%%%%%%%%%%% PARTIE B
 priHautBA = \relative do'' {
   %--- 3 suite
-  \bar "|:" sol32^([ lab] \break
+  \bar ".|:-|" sol32^([ lab] \break
   sib8.)[ sib16 sib8. mib16] sib8.[ sib16 sib8. sol'16]
   lab8.[ sib16 lab8. sol16] fa4..( mib32[ fa]
   %--- 6
@@ -794,7 +792,7 @@ priHautBA = \relative do'' {
   <fa lab>8.[ <sol sib>16 <fa lab>8. <mib sol>16] <re fa>4..( <do mib>32[ <re fa>]
   <mib sol>8. )[ <mib sol>16 <mib sol>8. mib16] <reb mi sib'>8.[ <reb mi sib'>16 <reb mi sib'>8. <reb mi>16] \OCTAVEEND \pageBreak
   %--- 11
-  <re! fa>8.^\PRIMOB [ <do mib!>16 <sib re>8. <fa la do>16] <re fa sib>4. fa8
+  <re! fa>8.[ <do mib!>16 <sib re>8. <fa la do>16] <re fa sib>4. fa8
   fa4 fa8-.[ fa-.] fa4. fa8
   \acciaccatura la8 sol8[( fa) sol-. la-.] sib8.([ la32 sol]) fa8[ fa] \break
   fa4 fa8-.[ fa-.] fa4. fa8-.
@@ -818,7 +816,7 @@ priHautBC = \relative do''' {
 %%%%%%%%%%%%%%%%%%%% PARTIE C
 priHautCA = \relative do'' {
   %--- 16 suite
-  \bar "|:" \partial 8 r8
+  \bar ".|:-|" \partial 8 r8
   r4 r8 <dob mib> <dob mib solb>8.[ <dob mib solb>16] <dob mib solb>4 \break   \set Score.currentBarNumber = #18
   r4 r8 <mib solb> <mib solb dob>8.[ <mib solb dob>16 <mib solb dob>8 <mib solb>]
   <solb mib'>8.[ <solb mib'>16 <solb mib'>8-.( <mib solb reb'>-.] <mib solb dob>8-.[ <mib solb sib>-. <mib solb lab>-. <mib solb>-.])
@@ -827,7 +825,7 @@ priHautCA = \relative do'' {
   <mib solb mib'>8.[ <mib solb mib'>16 <mib solb mib'>8-.( <mib solb reb'>-.] <mib solb dob>8-.[ <mib solb sib>-. <mib solb lab>-. <mib solb>-.])
   \acciaccatura sib'8 <fab lab>8-.[ <fab solb>-. <fab lab>-. <fab sib>-.] <mib dob'>4. mib8
   <mib mib'>8.[ <mib mib'>16-. <mib mib'>8-. <fa! mib'>-.] <solb mib'>-.[ <fa mib'>-. <solb mib'>-. <lab mib'>-.] \pageBreak
-  <sib re!>4^\PRIMOB r8 sib <sib mib solb>8.[ <sib mib solb>16 <sib mib solb>8. <sib mib solb>16]
+  <sib re!>4 r8 sib <sib mib solb>8.[ <sib mib solb>16 <sib mib solb>8. <sib mib solb>16]
   <sib re fa>4 r8 sib <sib mib solb>8.[ <sib mib solb>16 <sib mib solb>8. <sib mib solb>16]
   %--- 26
   <sib re fa>8[ <sib sib'>16 <sib sib'>] <sib sib'>8[ <sib sib'>] <sib sib'>4.. sol,!32([ lab])
@@ -859,7 +857,7 @@ priHautCC = \relative do''' {
   \acciaccatura re8 do8[( sib) do-. re-.] mib8 mib,16-.[ mib-.] mib8-.[ <mib fa>-.]
   \set Score.repeatCommands = #'((volta #f))
   <mib solb>8[ <mib solb>16 <mib solb>] <mib solb>8[ <mib solb>] <reb fa lab>8[ <reb fa lab>16 <reb fa lab>] <reb fa lab>8[ <reb fa lab>] \pageBreak
-  <reb solb sib>8^\PRIMOB [ <reb solb sib>16 <reb solb sib>] <reb solb sib>8[ <reb solb sib>]
+  <reb solb sib>8[ <reb solb sib>16 <reb solb sib>] <reb solb sib>8[ <reb solb sib>]
   <re fa sib re!>8[ <re fa sib re>16 <re fa sib re>] <re fa sib re>8[ <re fa sib re>]
   %--- 41
   <mib sib' mib>8.[ <sib' mib>16 <lab re>8. <mib lab do>16] <mib sol sib>8.[ <mib sol>16 <re fa>8. <re fa sib>16]
@@ -893,11 +891,11 @@ priHautDM = \relative do''' {
 %%%%%%%%%%%%%%%%%%%% PARTIE E PARTITION (trille)
 priHautEAP = \relative do''' {
   %--- 49
-  \bar "|:"  reb8-.)[ do-.] sib4. lab8-.[ sol-. fa-.]
+  \bar ".|:-|"  reb8-.)[ do-.] sib4. lab8-.[ sol-. fa-.]
   mib8-.[ do'-.] lab4. do,8([ reb mib])
   %--- 51
   fa8([ mib16]) r fa8([ mib16]) r fa8([ mib16]) r sib'8([ sol16]) r  \pageBreak
-  lab4^\PRIMOB sib16([ lab sol fa] mib8) r8 \OCTAVEBEG do''8.\trill ([ sib32 do])
+  lab4 sib16([ lab sol fa] mib8) r8 \OCTAVEBEG do''8.\trill ([ sib32 do])
   <reb, reb'>8-.[ <do do'>-.] <sib sib'>4._> <lab lab'>8-.[ <sol sol'>-. <fa fa'>-.]
   <mib mib'>8-.[ <do' do'>-.] <lab lab'>4. \OCTAVEEND sol8([ lab sib]) \break
   <re, do'>8([ <fa sib>16]) r <re do'>8([ <fa sib>16]) r <re do'>8([ <fa sib>16]) r <lab fa'>8([ <sib re>16]) r
@@ -905,7 +903,7 @@ priHautEAP = \relative do''' {
 %%%%%%%%%%%%%%%%%%%% PARTIE E MIDI (trille)
 priHautEAM = \relative do''' {
   %--- 49
-  \bar "|:"  reb8-.)[ do-.] sib4. lab8-.[ sol-. fa-.]
+  \bar ".|:-|"  reb8-.)[ do-.] sib4. lab8-.[ sol-. fa-.]
   mib8-.[ do'-.] lab4. do,8([ reb mib])
   %--- 51
   fa8([ mib16]) r fa8([ mib16]) r fa8([ mib16]) r sib'8([ sol16]) r
@@ -953,7 +951,7 @@ priHautFAP = \relative do'' {
   %--- 61
   mib8([ reb mib fa]) mib4 lab8.\trill ([ sol32 lab])
   <reb fa>8.([<lab mib'>16]) <fa reb'>4. <fa reb'>8([ <lab mib'> <reb fa>])  \pageBreak
-  <fa, lab>8.^\PRIMOB ([ <solb sib>16]) <fa lab>4. <fa lab>8([ <lab reb> <reb fa>])
+  <fa, lab>8.([ <solb sib>16]) <fa lab>4. <fa lab>8([ <lab reb> <reb fa>])
   \OCTAVEBEG <fa lab>8 ([ <sol! sib> <lab do> <fa lab>]) <do sol'>([ <fa lab> <sol sib> <do, sol'>])
   <lab fa'>4 mi'16([ fa sol lab]) fa8 \OCTAVEEND r8 do8.\trill ([ sib32 do]
   %--- 66
@@ -1432,7 +1430,7 @@ dynPartPriFC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE PARTITION PRIMO HAUT
 dynPartPri = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \TSCREXOB #'(1 . 1)
   \dynPartPriA
   \dynPartPriBA \dynPartPriBB \dynPartPriBC
@@ -1590,7 +1588,7 @@ dynMidiSecFC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE PARTITION SECONDO HAUT
 dynMidiSec = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \dynMidiSecA
   \dynMidiSecBA \dynMidiSecBB \dynMidiSecBA \dynMidiSecBC
   \dynMidiSecCA \dynMidiSecCB \dynMidiSecCA \dynMidiSecCC
@@ -1753,7 +1751,7 @@ dynMidiPriFC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE MIDI SECONDO HAUT
 dynMidiPri = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \dynMidiPriA
   \dynMidiPriBA \dynMidiPriBB \dynMidiPriBA \dynMidiPriBC
   \dynMidiPriCA \dynMidiPriCB \dynMidiPriCA \dynMidiPriCC
@@ -1787,23 +1785,9 @@ dynMidiPri = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1828,23 +1812,9 @@ dynMidiPri = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1901,7 +1871,7 @@ SILENCE = { \KEYTIME s1 }
       \Score
       % ECHELLE DU VOLUME DE SORTIE MIDI
       dynamicAbsoluteVolumeFunction = #my-dynamic-absolute-volume
-      tempoWholesPerMinute = #(ly:make-moment 108 4)
+      tempoWholesPerMinute = #108/4
     }
   }
 }

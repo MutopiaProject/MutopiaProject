@@ -3,7 +3,7 @@ firstHornI = \relative f
   \key c \major
   \clef treble
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
 
   %Page 1
@@ -94,7 +94,7 @@ firstHornI = \relative f
   e4 r4 r8 g-. g (e)
   f4 r8 g e4 r8 g
   d4 r8 g8 c,4 r8 g'
-  b, g' (fis g) r\cresc g (fis g)
+  b, g' (fis g) r g\cresc (fis g)
   r g (fis g) r g (fis g)
   r g (fis g a g f e)
   d\p (e d e f e d c)

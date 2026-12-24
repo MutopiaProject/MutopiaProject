@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ly"
 
@@ -28,8 +28,8 @@
   %#(define page-breaking ly:minimal-breaking)
   %#(define page-breaking ly:page-turn-breaking)
   ragged-last-bottom = ##f
-  between-system-space = 0.5\cm
-  between-system-padding = #0
+  obsolete-between-system-space = 0.5\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  obsolete-between-system-padding = #0  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
   page-limit-inter-system-space = ##t
   page-limit-inter-system-space-factor = 1.5
 }
@@ -93,7 +93,7 @@ instrument = "Score"
     \context
     {
       \Score
-      tempoWholesPerMinute = #(ly:make-moment 140 4)
+      tempoWholesPerMinute = #140/4
       \remove "Dynamic_performer"
     }
   }
@@ -156,7 +156,7 @@ instrument = "Score"
     \context
     {
       \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 4)
+      tempoWholesPerMinute = #80/4
       \remove "Dynamic_performer"
     }
   }
@@ -219,7 +219,7 @@ instrument = "Score"
     \context
     {
       \Score
-      tempoWholesPerMinute = #(ly:make-moment 120 4)
+      tempoWholesPerMinute = #120/4
       \remove "Dynamic_performer"
     }
   }

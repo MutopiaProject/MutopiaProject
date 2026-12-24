@@ -3,9 +3,9 @@ secondHornI = \relative f
   \key c \major
   \clef treble
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   %Page 1
   \repeat volta 2 {
@@ -108,7 +108,7 @@ secondHornI = \relative f
   g,8 c' e c e c g, c'
   g,8 d'' f d g,, c' e c
   g,8 b' d b g, a' c a
-  g,8 g' b g g,\cresc a' c a
+  g,8 g' b g g, a'\cresc c a
   g,8 b' d b g, c' e c
   g,4\! r r2
   r8 c'\p (b c d c b a)
@@ -149,7 +149,7 @@ secondHornI = \relative f
   a,
   d
   g,
-  c4 c,2 \cresc c4 ~
+  c4 c,2 c4\cresc ~
   c c'2  c8.\f c16
   c16 c e c g g c g e e g e c c e c
 
@@ -182,7 +182,7 @@ secondHornI = \relative f
   c (g) g (e) e4-. e-.
   g2\sfz\> (a4) r
   r c\p r g
-  \times 2/3 {c,8\f g' fis g e c g g' b d b g c, g' fis g e c g g' b d b g}
+  \tuplet 3/2 {c,8\f g' fis g e c g g' b d b g c, g' fis g e c g g' b d b g}
   c4 r e,\ff e
   e r4 r2 \fermata \bar "|."
 

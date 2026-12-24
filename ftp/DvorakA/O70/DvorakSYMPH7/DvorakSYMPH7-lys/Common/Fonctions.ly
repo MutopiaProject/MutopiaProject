@@ -142,28 +142,6 @@ parenthesizedHairpin = \hairpinBetweenText \markup "(" \markup ")"
 % idem entre crochets
 bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
 
-% Augmenter la longueur des \laisserVibrer
-
-
-#(define factor 2)
-
-#(define (enlarged-extent-laissez-vibrer::print grob)
-   (let* ((stil (laissez-vibrer::print grob))
-          (stil-ext (ly:stencil-extent stil X))
-          (stil-length (interval-length stil-ext))
-          (new-stil-length (* stil-length factor))
-          (scale-factor (/ new-stil-length stil-length))
-          (new-stil (ly:stencil-scale stil scale-factor 1))
-          (new-stil-ext (ly:stencil-extent new-stil X))
-          (x-corr (- (car stil-ext) (car new-stil-ext))))
-     (ly:stencil-translate-axis
-      new-stil
-      x-corr
-      X)))
-
-#(assoc-set! (assoc-ref all-grob-descriptions 'LaissezVibrerTie)
-             'stencil enlarged-extent-laissez-vibrer::print)
-
 
 %%% Guile does not deal with accented letters
 
@@ -188,18 +166,8 @@ bracketedHairpin = \hairpinBetweenText \markup "[" \markup "]"
           (group-by-2 (string->list lower-case-accented-string) (list)))
          (upper-case-accented-chars
           (group-by-2 (string->list upper-case-accented-string) (list))))
-     (set! string-upper-case
-           (lambda (str)
-             (define (replace-chars str froms tos)
-               (if (null? froms)
-                   str
-                   (replace-chars (regexp-substitute/global #f (car froms) str
-                                                            'pre (car tos) 'post)
-                                  (cdr froms)
-                                  (cdr tos))))
-             (string-upcase (replace-chars str
-                                           lower-case-accented-chars
-                                           upper-case-accented-chars))))
+     ;; Guile 2 and later upcase accented letters themselves
+     (set! string-upper-case string-upcase)
      (set! accented-char-upper-case?
            (lambda (char1 char2)
              (member (string char1 char2) upper-case-accented-chars string=?)))
@@ -327,7 +295,8 @@ keepWithTag =
 #(define-music-function (parser location tag music) (symbol? ly:music?)
    (music-filter
     (lambda (m)
-      (let* ((tags (ly:music-property m 'tags))
+      ;; Tag of the music of the part combiner in LilyPond 2.26
+      (let* ((tags (delq '$partCombine (ly:music-property m 'tags)))
              (resA (memq tag tags))
              (resB (memq elseTagName tags)))
         (or (eq? tags '())

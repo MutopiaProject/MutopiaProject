@@ -3,7 +3,7 @@ secondHornII = \relative f
   \key c \major
   \clef treble
   \time 2/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   a'4-.\p (bes-.)
   a4. a8

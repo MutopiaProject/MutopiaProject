@@ -10,7 +10,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\version "2.11.57"
+\version "2.26.0"
 \include "italiano.ly"
 #(set-global-staff-size 19)
 
@@ -44,7 +44,7 @@
   maintainer = "Ph. Raynaud"
   moreInfo = ""
   footer = "Mutopia-2008/09/28-1546"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -132,30 +132,28 @@ ENTETEC = \markup {
 }
 
 PRIMO    = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Primo" " " " " } } } }
-PRIMOB   = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Primo                     " " " " " } } } }
 SECONDO  = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Secondo" " " " " } } } }
-SECONDOB = \markup { \fill-line { \column { \center-column { \bold \fontsize #2 "Secondo                      " " " " " } } } }
 FINE   = \markup { \bold \large "Fine" }
 TRIO   = \markup { \hspace #-5 \bold \large "Trio" }
 DACAPO = \markup { \bold \large "Marcia D.C." }
-SFORZATO = \markup { \musicglyph #"scripts.sforzato" }
-CLEFBASS = \markup { \musicglyph #"clefs.F_change" }
+SFORZATO = \markup { \musicglyph "scripts.sforzato" }
+CLEFBASS = \markup { \musicglyph "clefs.F_change" }
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- CRESCENDOS
-CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \set crescendoSpanner = #'dashed-line }
+CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \once \set crescendoSpanner = #'text }
 %----- DEPLACER UNE DYNAMIQUE
 DYNEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override DynamicText #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override DynamicText.extra-offset = #beg-end #})
 %----- SCRIPT / MARKUP
 TSCREXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override TextScript.extra-offset = #beg-end #})
 TSCREXOB =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \override TextScript #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \override TextScript.extra-offset = #beg-end #})
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -176,14 +174,14 @@ secHautA = \relative do' {
   <mi' sol>8([ la, <mi' sol> la,]) <re fad>([ la <re fad> la]) \break
   <dod sol'>8([ la <dod sol'> la]) <re fad>([ la <re fad> la])
   <mi' sol>8([ la, <mi' sol> la,]) re-.[ la-. fad-. re-.]
-  \bar ":|:"
+  \bar ":..:"
 }
 
 %%%%%%%%%%%%%%%%%%%% PARTIE B
 secHautBA = \relative do' {
   %--- 9
   <sol do!>8[ <sol do>16 <sol do>] <sol do>8[ <sol do>] <sol si>4 <sol do> \pageBreak
-  <fa si re>4^\SECONDOB <mi la do>8-.[ <mi sold si>-.] <do mi la>4 r
+  <fa si re>4 <mi la do>8-.[ <mi sold si>-.] <do mi la>4 r
   <la' do mi>8 [ <la do mi>16 <la do mi>] <la do mi>8[ <sol! si mi>] <fad re'>4 <la do>
   <sol si>8-.[ sol-. la-. <sol la dod>-.] <fad la re>4 r \clef treble \break
   %--- 13
@@ -208,9 +206,9 @@ secHautBC = \relative do'' {
   \set Score.repeatCommands = #'((volta #f))
   si4 <lad si>8-.[ <la si>-.] <sol si>8-.[ <fad si>-. <mi si'>-. <re re'>-.] \pageBreak
   %--- 19
-  <do do'>8-.^\SECONDOB [ <si si'>-.] <la la'>-. \tupletUp \times 2/3 { sol'16[ fad mi] } re4-. <re la' do>-.
+  <do do'>8-.[ <si si'>-.] <la la'>-. \tupletUp \tuplet 3/2 { sol'16[ fad mi] } re4-. <re la' do>-.
   <sol si>16 ([ fad mi re]) sol8-.[ la-.] si4 <lad si>8-.[ <la si>-.]
-  <sol si>8-.[ <fad si>-. <mi si'>-. re-.] do-.[ si-.] la-. \times 2/3 { sol'16[ fad mi] } \break
+  <sol si>8-.[ <fad si>-. <mi si'>-. re-.] do-.[ si-.] la-. \tuplet 3/2 { sol'16[ fad mi] } \break
   re4-. <re la' do>-. <sol si>-. r
   \bar "||"
 }
@@ -247,7 +245,7 @@ secHautCC = \relative do' {
 %%%%%%%%%%%%%%%%%%%% PARTIE D
 secHautDA = \relative do {
   %--- 28
-  mi8^\SECONDOB ([ fa16 mi]) mi8-.[ mi-.] la-.[ mi-. do-. mi-.]
+  mi8([ fa16 mi]) mi8-.[ mi-.] la-.[ mi-. do-. mi-.]
   la8 \clef treble re16([ mi]) mi8-. <si mi sold>16([ <do mi la>]) <do mi la>8-. \clef bass mi,32([ re do si] la8-.)[ re-.]
   re8 ([ mi16 re]) re8-.[ re-.] sol-.[ re-. si-. re-.] \break
   %--- 31
@@ -348,9 +346,9 @@ secBasBC = \relative do {
   re8 [ re16 re] re8[ re] sol,16([ fad mi re]) sol8-.[ la-.]
   si4 <lad si>8-.[ <la si>-.] <sol si>-.[ <fad si>-. <mi si'>-. re-.]
   %--- 19
-  do8-.[ si-.] la-. \tupletDown \times 2/3 { sol'16[ fad mi] } re4-. re-.
+  do8-.[ si-.] la-. \tupletDown \tuplet 3/2 { sol'16[ fad mi] } re4-. re-.
   sol16([ fad mi re]) sol8-.[ la-.] si4 <lad si>8-.[ <la si>-.]
-  <sol si>8-.[ <fad si>-. <mi si'>-. re-.] do-.[ si-.] la-. \times 2/3 { sol'16[ fad mi] }
+  <sol si>8-.[ <fad si>-. <mi si'>-. re-.] do-.[ si-.] la-. \tuplet 3/2 { sol'16[ fad mi] }
   re4-. re-. sol-._\FINE r
 }
 
@@ -510,7 +508,7 @@ dynPartSecDC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE DYNAMIQUES PARTITION SECONDO
 dynPartSec = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \dynPartSecA
   \dynPartSecBA \dynPartSecBB \dynPartSecBC
   \dynPartSecCA \dynPartSecCB \dynPartSecCC
@@ -538,7 +536,7 @@ priHautAP = \relative do''' {
   re16([ dod si la]) si8-.[ dod-.] dod4( re8) r \break
   <mi la>8[ <mi la>16 <mi la>] <mi la>8[ <mi la>] << { la2 } \\ { mi8([ sol16 fad] re8.[ mi16]) } >>
   << { la4 } \\ { re,16([ dod si la]) } >> <si si'>8-.[ <dod! dod'>-.] <re re'>2
-  \bar ":|:"
+  \bar ":..:"
 }
 
 %%%%%%%%%%%%%%%%%%%% MIDI (\trill et \prall)
@@ -554,7 +552,7 @@ priHautAM = \relative do''' {
   re16([ dod si la]) si8-.[ dod-.] dod4( re8) r
   <mi la>8[ <mi la>16 <mi la>] <mi la>8[ <mi la>] << { la2 } \\ { mi8([ sol16 fad] re8.[ mi16]) } >>
   << { la4 } \\ { re,16([ dod si la]) } >> <si si'>8-.[ <dod! dod'>-.] <re re'>2
-  \bar ":|:"
+  \bar ":..:"
 }
 
 
@@ -563,7 +561,7 @@ priHautAM = \relative do''' {
 priHautBAP = \relative do''' {
   %--- 9
   <sol do! mi>8[ <sol do mi>16 <sol do mi>] <sol do mi>8[ <sol do mi>] <sol re' sol>4 <sol do mi> \pageBreak
-  <si re>8-\prall^\PRIMOB [ do16( si)] <la do>8-.[ <re, mi sold si>-.] <do mi la>8.-.[ sold'16] la([ si do re])
+  <si re>8-\prall[ do16( si)] <la do>8-.[ <re, mi sold si>-.] <do mi la>8.-.[ sold'16] la([ si do re])
   <la do mi>8 [ <la do mi>16 <la do mi>] <la do mi>8[ <si mi>] <do re la'>4 <do fad>
   <si sol'>8-\prall ([ la'16 si]) <la, re fad>8-.[ <sol la dod mi>-.] <fad la re>4 r \break
   %--- 13
@@ -602,7 +600,7 @@ priHautBC = \relative do''' {
   \OCTAVEBEG
   << { mi'16 ([ red dod si]) } \\ { fad4 } >> <fad dod'>8-.[ <fad si red>-.] <sol si mi>-.[ <si red fad>-. <si mi sol>-. <si mi sold>-.] \pageBreak
   %--- 19
-  <do! mi la>8-.^\PRIMOB [ <mi sold si>-. <mi la do>-. <dod sol' lad dod>-.] <re sol si re>4-. <la! do re fad>-.
+  <do! mi la>8-.[ <mi sold si>-. <mi la do>-. <dod sol' lad dod>-.] <re sol si re>4-. <la! do re fad>-.
   <si re sol>4 r << { mi16([ red dod si]) } \\ { fad4 } >> <fad dod'>8-.[ <fad si red>-.]
   <sol si mi>8-.[ <si red fad>-. <si mi sol>-. <si mi sold>-.] <do! mi la>8-.[ <mi sold si>-. <mi la do>-. <dod sol' lad dod>-.] \break
   <re sol si re>4-. <la! do! re fad>-. <sol si re sol>-. \OCTAVEEND r
@@ -636,7 +634,7 @@ priHautCC = \relative do''' {
 %%%%%%%%%%%%%%%%%%%% PARTIE D
 priHautDA = \relative do'' {
   %--- 28
-  r4^\PRIMOB r8 <mi sold si>-. <mi la do>-.[ <mi sold si>-. <mi la>-. <mi sold si>-.]
+  r4 r8 <mi sold si>-. <mi la do>-.[ <mi sold si>-. <mi la>-. <mi sold si>-.]
   %--- 29
   <mi la do>8 <<
     { \voiceOne <si' fa'>16([ <do mi>]) <do mi>8 si'16([ la]) la8 } \\
@@ -941,7 +939,7 @@ dynPartPriDC = {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE PARTITION PRIMO
 dynPartPri = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \TSCREXOB #'(1 . 1)
   \dynPartPriA
   \dynPartPriBA \dynPartPriBB \dynPartPriBC
@@ -1066,23 +1064,9 @@ dynMidi = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1107,23 +1091,9 @@ dynMidi = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics
@@ -1181,7 +1151,7 @@ SILENCE = { \KEYTIME s1 }
       \Score
       % ECHELLE DU VOLUME DE SORTIE MIDI
       dynamicAbsoluteVolumeFunction = #my-dynamic-absolute-volume
-      tempoWholesPerMinute = #(ly:make-moment 80 4)
+      tempoWholesPerMinute = #80/4
     }
   }
 }

@@ -3,7 +3,7 @@ ViolaIII = \relative c
   \key ees \major
   \clef alto
   \time 6/8
-  #(set-accidental-style 'default)
+  \accidentalStyle default
   \set Score.skipBars = ##t
   \partial 8
 

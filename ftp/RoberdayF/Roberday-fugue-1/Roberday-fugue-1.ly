@@ -1,6 +1,6 @@
 % -*- mode: LilyPond ; coding: utf-8 -*-
 
-\version "2.6.4.3"
+\version "2.6.4"
 \include "italiano.ly"
 
 %% Version 0
@@ -33,9 +33,6 @@ global = {
 }
 
 soprano = \relative do''' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   % 1:
   s\breve
   s\breve
@@ -112,9 +109,6 @@ soprano = \relative do''' {
 
 alto = \relative do'' {
   %1:
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
 
   \once \override MultiMeasureRest #'staff-position = #0 R\breve
   \once \override MultiMeasureRest #'staff-position = #0 R\breve
@@ -190,9 +184,6 @@ alto = \relative do'' {
 }
 
 tenor = \relative do'' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   % 1 :
   sol1 fad2 la2
   re,2 sol4 fa4 mi4 re4 mib2
@@ -266,9 +257,6 @@ tenor = \relative do'' {
 }
 
 basse = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   R\breve
   R\breve
   R\breve
@@ -450,9 +438,6 @@ altoCaprice = \relative do'' {
 }
 
 tenorCaprice = \relative do' {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   \time 4/4
   % 1 :
   re4 re8 [ re8 ] si4 re4
@@ -514,9 +499,6 @@ tenorCaprice = \relative do' {
 }
 
 basseCaprice = \relative do {
-  \override Tie #'staffline-clearance = #0.5
-  \override Tie #'x-gap = #0.1
-  \override Tie #'y-offset = #0.9
   % 1 :
   \override MultiMeasureRest #'staff-position = #-2 R1
   R1

@@ -178,7 +178,7 @@ upper = \relative c'' {
   <f f'>4. <b, b'>	%118
   <g' g'>2.~	%119
   <g g'>4 <g g'>8 (<fs fs'>4 <g g'>8)	   %120=====P4
-  #(set-octavation 1)
+  \ottava #1
   <a a'> [r <a a'>] (<gs gs'>4 <a a'>8)	%121
   <a a'> [r <a a'>] (<gs gs'>4 <a a'>8)	%122
   <a a'>4. <f' f'>	%123
@@ -187,7 +187,7 @@ upper = \relative c'' {
   <a fs' a> [r <a fs' a>] <b f' b> [r <b f' g>]	%126
 
   <c e c'>8
-  #(set-octavation 0)
+  \ottava #0
   r r r4 r8	%127
   r4 <g g'>8 \(<fs fs'>4 <g g'>8	%128
   <g, g'>4\ff \) r8 r4 r8 %129
@@ -206,7 +206,7 @@ upper = \relative c'' {
   <f f'>4. <b, b'>	%142
   <g' g'>2.~	%143
   <g g'>4 <g g'>8 <fs fs'>4 <g g'>8	%144
-  #(set-octavation 1)
+  \ottava #1
   <a a'> [r <a a'>] (<gs gs'>4 <a a'>8)	 %145
   <a a'> [r <a a'>] (<gs gs'>4 <a a'>8)	 %146
   <a a'>4. <f' f'>	%147
@@ -215,7 +215,7 @@ upper = \relative c'' {
   <a fs' a> [r <a fs' a>] <b f' b> [r <b f' g>]		%150
 
   <c e c'>4
-  #(set-octavation 0)
+  \ottava #0
   r8 r4 <f, g b>8-^	%151
   <e g c>4-^ r8 <e g c>4-^ r8 \bar "|."	%152
 }

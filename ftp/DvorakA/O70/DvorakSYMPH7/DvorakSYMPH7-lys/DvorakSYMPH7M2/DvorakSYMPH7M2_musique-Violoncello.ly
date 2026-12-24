@@ -163,13 +163,7 @@ SgMbVioloncello =
   c8 r \cresc c4 b8 ( g ) f ( f' )
   e \f \< ( c ) bes! ( bes' ) ~ \times 2/3 {bes8 ( g e ) \!}
   \clef bass
-  \set subdivideBeams = ##t
-  \set baseMoment = #(ly:make-moment 1 8)
-  \set Timing.beatStructure = #'(2 2 2 2)
   c16 \dim ( des \times 2/3 {bes16 g f}
-  \unset subdivideBeams
-  \unset baseMoment
-  \unset Timing.beatStructure
   e8 ) \pp r r4 r2
   r4 <des, aes' des>4-- \pp ^\markup {\italic "[ten."} ( q-- )^\markup {\italic "ten.]"} r
   r <f bes>-- ^\markup {\italic "[sim.]"} (q--) r

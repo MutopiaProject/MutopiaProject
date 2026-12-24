@@ -60,7 +60,8 @@
       \keepWithTag #'midi
       \include "Mus/Ti.ily"
     }
-    \new DrumStaff {
+    \new Staff {
+      \set Staff.midiInstrument = "drums"
       \partcombine
       \keepWithTag #'midi \include "Mus/Tamb.ily"
       \keepWithTag #'midi \include "Mus/GC.ily"

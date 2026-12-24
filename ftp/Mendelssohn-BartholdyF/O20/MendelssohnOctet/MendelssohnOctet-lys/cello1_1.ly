@@ -1,5 +1,5 @@
 %Cello 1, 1st movement
-\version "2.19.80"
+\version "2.26.0"
 
 FirstCelloFirstMovement =
 {
@@ -14,7 +14,7 @@ FirstCelloFirstMovement =
       \repeat "tremolo" 4 {ees16\f\( c} \stemDown \repeat "tremolo" 4 {ees bes\)} \stemNeutral |
       \repeat "tremolo" 4 {ees\fp\( c} \repeat "tremolo" 4 {ees c\)} |
       \repeat "tremolo" 4 {ees\( c} \repeat "tremolo" 4 {ees c\)} |
-      \deprecatedcresc \repeat "tremolo" 4 {ees\( ces} \repeat "tremolo" 4 {ees ces\)} |
+      <>\cresc \repeat "tremolo" 4 {ees\( ces} \repeat "tremolo" 4 {ees ces\)} |
       \repeat "tremolo" 4 {f\f\( bes,} \repeat "tremolo" 4 {f' d\)} |
       ees8 r r ees,( g bes ees g) |
       c,4\sf( bes8) ees,( g bes ees g) |
@@ -24,8 +24,8 @@ FirstCelloFirstMovement =
       c,4\sf( bes8) ees,( g bes ees g) |
       c,4\sf( bes8) ees,( g bes ees g) |
       c,2\p\accent d\accent |
-      e\accent \deprecatedcresc f\accent |
-      g\accent \deprecatedcresc a\accent |
+      e\accent f\cresc\accent |
+      g\accent a\cresc\accent |
       b\accent\f c4\accent ees,\accent |
       bes!2:16\ff bes2:16 |
       ees,8 r ees'16\p-. ees-. ees-. f-. g-. g-. ees-. g-. bes-. bes-. g-. bes-. |
@@ -40,40 +40,40 @@ FirstCelloFirstMovement =
       c4 c16-. c-. des-. b-. c2~ |
       c4 c16-. c-. des-. b-. c2~ |
       c8 c( bes! a bes c des d |
-      \deprecatedcresc ees1)~ |
+      ees1\cresc)~ |
       ees1\f~ |
-      \deprecateddim ees~ |
+      ees\dim~ |
       ees~\p |
       ees4 r r2 |
       \repeat "tremolo" 4 {ees,16\( bes} \repeat "tremolo" 4 {ees bes\)} |
-      \deprecatedcresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
+      <>\cresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
       \repeat "tremolo" 4 {ees\f\( bes} \repeat "tremolo" 4 {ees bes\)} |
       \repeat "tremolo" 4 {e\p\( c} \repeat "tremolo" 4 {e c\)} |
       \repeat "tremolo" 4 {e\( c} \repeat "tremolo" 4 {e c\)} |
-      \deprecatedcresc \repeat "tremolo" 4 {f\( des} \repeat "tremolo" 4 {g\f e\)} |
+      <>\cresc \repeat "tremolo" 4 {f\( des} \repeat "tremolo" 4 {g\f e\)} |
       \repeat "tremolo" 4 {g\( bes} \repeat "tremolo" 4 {g bes} |
       aes4.\) c8( aes f c aes) |
       des4\sf( c8) c'( aes f c aes) |
       des4\sf( c8) c'( aes f c aes) |
       d,2\fp e\accent |
-      \deprecatedcresc f\accent g\accent |
+      f\cresc\accent g\accent |
 
       %% Bar 50
       aes\accent g2:16\f |
       c2:16 d4:16 ees4:16 |
       d8 r d'16-.\p d-. ees-. cis-. d2~ |
       d4 d16-. d-. ees-. cis-. d2~ |
-      d4 d16-. d-. ees-. cis-. \deprecateddim d2~ |
+      d4 d16-. d-. ees-. cis-. d2\dim~ |
       d4 d16-. d-. ees-. cis-. d4 d16-. d-. ees-. cis-. |
       d4 d16-.\pp d-. ees-. cis-. d2~ |
       d8 d-.( ees-. cis-.) d2~ |
       d8\< d\!( ees\>_\markup{\large\bold\italic {"cresc."}} cis\! d)\< d(\! ees\> cis\! |
       d1)~\p |
       d4 d2 d4( |
-      \deprecatedcresc des1)~ |
+      des1\cresc)~ |
       des4 des2 des4( |
       c4.) f,,8(\f a b c d) |
-      c4(\accent a8) \deprecatedcresc f( a b c d) |
+      c4(\accent a8) f\cresc( a b c d) |
       c2\accent a\accent |
       <f c'>4\ff\accent <f c'>\accent <f c'>\accent <f c'>\accent |
       <f c'>8 f16 f f4:16 f4:16 f8 f |
@@ -101,7 +101,7 @@ FirstCelloFirstMovement =
       r4 ges,4\accent( f8) r f' r |
       r4 fis,4\accent( g8) r d^\markup{\bold\italic "pizz."} r |
       g r d r g r r4 |
-      \deprecatedcresc ees1^\markup{\bold\italic "arco"}( |
+      ees1\cresc^\markup{\bold\italic "arco"}( |
       e) |
       f_\markup{\dynamic "f sf"}~\! |
       f~ |
@@ -119,7 +119,7 @@ FirstCelloFirstMovement =
       \set doubleSlurs = ##f
       bes''1~\f |
       bes2 bes\accent |
-      \deprecatedcresc bes4\accent bes\accent bes8-. bes-. bes-. bes-. |
+      bes4\cresc\accent bes\accent bes8-. bes-. bes-. bes-. |
       f,16\ff f f f f f f f f8 r f r |
       f''8-. d-. bes-. g-. f-. d-. bes-. g-. |
       f r r4 r2 |
@@ -176,9 +176,9 @@ FirstCelloFirstMovement =
     c8 r <c c'>4-.^\accent( <c c'>-.^\accent <c c'>4-.)^\accent |
     r  <c c'>4-.^\accent( <c c'>-.^\accent <c c'>4-.)^\accent |
     r bes'-.\f^\accent( bes-.^\accent bes-.^\accent) |
-    r \deprecateddim f'-.( f-. f-.) |
+    r f'\dim-.( f-. f-.) |
     r des-.(\mf c-. bes-.) |
-    r \deprecateddim des-.( des-. des-.) |
+    r des\dim-.( des-. des-.) |
     r des-.(\p c-. bes-.) |
 
     %% Bar 160
@@ -188,7 +188,7 @@ FirstCelloFirstMovement =
     r c-.( c-. c-.) |
     r b-.( b-. b-.) |
     r bes!-.( bes-. bes-.) |
-    r \deprecateddim aes-.( r des-.) |
+    r aes\dim-.( r des-.) |
     r2 c\pp( |
     r c) |
     R1*9 |
@@ -220,17 +220,17 @@ FirstCelloFirstMovement =
     bes~ |
     bes8 r r4 r2 |
     R1*6 |
-    bes8\p bes4 \deprecatedcresc bes bes bes8~ |
+    bes8\p bes4 bes\cresc bes bes8~ |
     bes bes4 bes bes bes8~ |
     bes bes4\mf bes bes bes8~ |
 
     %% Bar 210
-    bes bes4 bes \deprecatedcresc bes bes8~ |
+    bes bes4 bes bes\cresc bes8~ |
     bes bes4 bes bes bes8~ |
     << {bes bes4 bes bes bes8 } {s2 s2\< } >>|
     bes16\f( a bes c d ees f g f ees d c bes a bes b) |
     c( b c d ees f g aes! g f ees d c b c cis) |
-    d( c! d ees f g \deprecatedcresc aes bes aes g f ees d c d ees |
+    d( c! d ees f g aes\cresc bes aes g f ees d c d ees |
     f8) f,16( g aes g aes bes) c\ff( bes c d ees f g a |
     bes a c bes d c ees d) f( e g f aes! g f ees) |
     d(_\markup{\bold\italic "sempre" \dynamic "ff"} c ees d f ees d c) bes( a bes b c bes aes g) |
@@ -240,24 +240,24 @@ FirstCelloFirstMovement =
     f( ees d c d ees f g) f\<( ees d c bes aes! g f\! |
     ees8) ees'16\p\( bes ees bes ees bes \repeat "tremolo" 4 {ees bes\)} |
     \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
+    <>\cresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
     \repeat "tremolo" 4 {ees\f\( c} \stemDown \repeat "tremolo" 4 {ees bes\)} \stemNeutral |
     \repeat "tremolo" 4 {ees\fp\( c} \repeat "tremolo" 4 {ees c\)} |
     \repeat "tremolo" 4 {ees\( c} \repeat "tremolo" 4 {ees c\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {ees\( ces} \repeat "tremolo" 4 {ees ces\)} |
+    <>\cresc \repeat "tremolo" 4 {ees\( ces} \repeat "tremolo" 4 {ees ces\)} |
     \repeat "tremolo" 4 {f\f\( bes,} \repeat "tremolo" 4 {f' d\)} |
     ees8 r r ees,( g bes ees g) |
     c,4\sf( bes8) ees,( g bes ees g) |
     c,4\sf( bes8) ees,( g bes ees g) |
     c,2\p\accent d\accent |
     ees\accent f\accent |
-    \deprecatedcresc g\accent aes\accent |
+    g\cresc\accent aes\accent |
     bes\accent b\accent |
     c1\f |
     ees\sf~ |
     ees~\p |
     ees~ |
-    \deprecateddim ees2( d) |
+    ees2\dim( d) |
     ees1\pp~ |
     ees~ |
     ees~ |
@@ -322,7 +322,7 @@ FirstCelloFirstMovement =
 
     %% Bar 300
     \repeat "tremolo" 4 {ees g} \repeat "tremolo" 4 {ees g\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {ees\( f} \repeat "tremolo" 4 {ees f\)} |
+    <>\cresc \repeat "tremolo" 4 {ees\( f} \repeat "tremolo" 4 {ees f\)} |
     \repeat "tremolo" 4 {ees\(\< fis} \repeat "tremolo" 4 {ees fis\)} |
     g(\f ees g ees) g,8 g aes2:8 |
     bes2:8 bes2:8 |
@@ -335,12 +335,12 @@ FirstCelloFirstMovement =
     bes2:8 bes2:8 |
     bes2:8 bes2:8 |
     aes2:8 aes2:8 |
-    \deprecatedcresc g2:8^\markup{\dynamic "sf"} g2:8^\markup{\dynamic "sf"} |
+    g2:8\cresc^\markup{\dynamic "sf"} g2:8^\markup{\dynamic "sf"} |
     aes2:8^\markup{\dynamic "sf"} a2:8^\markup{\dynamic "sf"} |
     bes2:8\ff bes2:8 |
     bes2:8 bes2:8 |
     \repeat "tremolo" 4 {ees16\(\fp bes} \repeat "tremolo" 4 {ees bes\)} |
-    \deprecatedcresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
+    <>\cresc \repeat "tremolo" 4 {ees\( bes} \repeat "tremolo" 4 {ees bes\)} |
     \repeat "tremolo" 4 {ees\f\( bes} \repeat "tremolo" 4 {ees\< bes} |
     ees\) c c c c4:16 bes2:16\ff |
     ees8 r r4 bes8 r r4 |

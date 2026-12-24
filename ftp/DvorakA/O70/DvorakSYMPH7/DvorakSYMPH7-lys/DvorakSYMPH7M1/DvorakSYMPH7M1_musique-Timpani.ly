@@ -109,7 +109,7 @@ SgMaTimpani =
 
   \tag #'partScore {
     d4.-> \fz \trill d8 [r16 a-. a8-.]
-    d4.-> \fz \trill d8  -\tweak #'extra-offset #'(0 . -1.5 ) ^\markup {"[muta in B & F]"}r r
+    d4.-> \fz \trill d8 ^\markup {"[muta in B & F]"}r r
   }
   \elseTag #'partScore {
     <<{d4.-> \fz \startTrillSpan d8 [r16 a-. a8-.]}{s4 s16 s \stopTrillSpan}>>
@@ -148,7 +148,7 @@ SgMaTimpani =
   \tag #'partScore {
     \oneMMRNumberOff
     \cueDuringWithClef #"scoreSgMaFlautoI" #UP "treble" {
-      s4 * 0 -\tweak #'extra-offset #'(0 . -1.5 )
+      s4 * 0
       ^\markup { \fontsize #-4 "Flauto I"} R1 * 6/8 * 2
     }
     \oneMMRNumberOn

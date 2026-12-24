@@ -363,7 +363,7 @@ SgMaCornoI = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMaFlautoI" #UP {
-    s4 * 0 -\tweak #'X-offset #2 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0 -\tweak #'X-offset #2
     ^\markup { \fontsize #-3 "Flauto I"} R1 * 6/8 * 2
   }
   \oneMMRNumberOn
@@ -623,7 +623,7 @@ SgMaCornoII = \relative c' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMaCornoI" #UP {
-    s4 * 0 -\tweak #'extra-offset #'(0 . -2)
+    s4 * 0
     ^\markup { \fontsize #-3 "Corno I"} R1 * 6/8
   }
   \oneMMRNumberOn

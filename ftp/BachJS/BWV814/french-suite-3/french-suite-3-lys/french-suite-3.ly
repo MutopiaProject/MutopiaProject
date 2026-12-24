@@ -50,10 +50,10 @@
 }
 
 
-\include "./parts/bach-french-suite-3-allemande.ly"
-\include "./parts/bach-french-suite-3-courante.ly"
-\include "./parts/bach-french-suite-3-sarabande.ly"
-\include "./parts/bach-french-suite-3-menuet.ly"
-\include "./parts/bach-french-suite-3-trio.ly"
-\include "./parts/bach-french-suite-3-gavotte.ly"
-\include "./parts/bach-french-suite-3-gigue.ly"
+\include "./parts/bach-french-suite-3-allemande.ily"
+\include "./parts/bach-french-suite-3-courante.ily"
+\include "./parts/bach-french-suite-3-sarabande.ily"
+\include "./parts/bach-french-suite-3-menuet.ily"
+\include "./parts/bach-french-suite-3-trio.ily"
+\include "./parts/bach-french-suite-3-gavotte.ily"
+\include "./parts/bach-french-suite-3-gigue.ily"

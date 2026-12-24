@@ -117,12 +117,11 @@ TUPBNO = \override TupletBracket #'transparent = ##t
 %----- SUBDIVISION DES BARRES DE LIAISON
 SUBDBEAM = {
   \set subdivideBeams = ##t
-  \set beatLength = #(ly:make-moment 1 4)
 }
 SUBDBEAMNO = \set subdivideBeams = ##f
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- CRESCENDOS
 CRESC      = \markup { \bold \italic "cresc." }
 DECRESC    = \markup { \bold \italic "decresc." }

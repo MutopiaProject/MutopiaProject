@@ -207,73 +207,31 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
     \score {
       \keepWithTag #'pocketScore
       <<
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0.4)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
           \staffSgMaFlautoIAII
           \staffSgMaOboeIAII
           \staffSgMaClarinettoIAII
           \staffSgMaFagottoIAII
         >>
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMaCornoIAII
             \staffSgMaCornoIIIAIV
           >>
           \staffSgMaTrombaIAII
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMaTromboneIAII
             \staffSgMaTromboneIII
           >>
         >>
-        \new Staff  \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        } \staffSgMaTimpani
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new Staff  \staffSgMaTimpani
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMaViolinoI
             \staffSgMaViolinoII
@@ -328,74 +286,32 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
     \score {
       \keepWithTag #'pocketScore
       <<
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
           \staffSgMbFlautoIAII
           \staffSgMbOboeIAII
           \staffSgMbClarinettoIAII
           \staffSgMbFagottoIAII
         >>
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMbCornoIAII
             \staffSgMbCornoIIIAIV
           >>
           \staffSgMbTrombaIAII
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMbTromboneIAII
             \staffSgMbTromboneIII
           >>
         >>
-        \new Staff  \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new Staff
         \staffSgMbTimpani
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMbViolinoI
             \staffSgMbViolinoII
@@ -450,22 +366,10 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
     \score {
       \keepWithTag #'pocketScore
       <<
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
           % Flûtes : dédoublée pendant 3 mesures pour remplacement par le piccolo
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMcFlautoIAII
             \staffSgMcPiccolo
@@ -474,50 +378,20 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
           \staffSgMcClarinettoIAII
           \staffSgMcFagottoIAII
         >>
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMcCornoIAII
             \staffSgMcCornoIIIAIV
           >>
           \staffSgMcTrombaIAII
         >>
-        \new Staff  \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new Staff
         \staffSgMcTimpani
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMcViolinoI
             \staffSgMcViolinoII
@@ -581,21 +455,9 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
     \score {
       \keepWithTag #'pocketScore
       <<
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMdFlautoIAII
             \staffSgMdFlautoIIB
@@ -604,61 +466,25 @@ Footer = \markup {\raise #3 \abs-fontsize #8 \hspace #70 {\thisCatalogIdentifica
           \staffSgMdClarinettoIAII
           \staffSgMdFagottoIAII
         >>
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMdCornoIAII
             \staffSgMdCornoIIIAIV
           >>
           \staffSgMdTrombaIAII
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMdTromboneIAII
             \staffSgMdTromboneIII
           >>
         >>
-        \new Staff  \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new Staff
         \staffSgMdTimpani
-        \new StaffGroup \with {
-          \override VerticalAxisGroup #'staff-staff-spacing =
-          #'(('basic-distance  . 0.4)
-             (minimum-distance . 0)
-             (padding . 0)
-             (stretchability . 10))
-        }
+        \new StaffGroup
         <<
-          \new GrandStaff \with {
-            \override VerticalAxisGroup #'staff-staff-spacing =
-            #'(('basic-distance  . 0.4)
-               (minimum-distance . 0)
-               (padding . 0)
-               (stretchability . 10))
-          }
+          \new GrandStaff
           <<
             \staffSgMdViolinoI
             \staffSgMdViolinoII

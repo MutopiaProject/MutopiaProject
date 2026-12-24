@@ -71,11 +71,6 @@
     \center-align {\fontsize #3 \bold \Part}
   }
 
-  #(define (not-last-page layout props arg)
-     (if (not (book-last-page? layout props))
-         (interpret-markup layout props arg)
-         empty-stencil))
-
   print-page-number = ##t
 
   evenHeaderMarkup = \markup {
@@ -123,11 +118,10 @@
         \on-the-fly #first-page \firstCopyRight
       }
       %% Ajout footer sur toutes les pages SAUF la toute première
-      %% et la toute dernière page
       \center-column {
-        \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page
         { \thisBigTitle }
-        \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page
         { \reference }
       }
       %% Fin footer ajouté
@@ -145,11 +139,10 @@
         \on-the-fly #first-page \firstCopyRight
       }
       %% Ajout footer sur toutes les pages SAUF la toute première
-      %% et la toute dernière page
       \center-column {
-        \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page
         { \thisBigTitle }
-        \on-the-fly #not-first-page \on-the-fly #not-last-page
+        \on-the-fly #not-first-page
         { \reference }
       }
       %% Fin footer ajouté

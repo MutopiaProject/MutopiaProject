@@ -27,9 +27,9 @@ koppFiftyThree = \relative c'
   g8 bes ees des c16 f aes f |
   ees8.( d32 ees) d4 r |
   ees(\p g b,) |
-  c8.[( \grace {d32[ c b c]} d16] ees16( b c g) aes( e) \times 2/3 {f16[( aes c])} |
+  c8.[( \grace {d32[ c b c]} d16] ees16( b c g) aes( e) \tuplet 3/2 {f16[( aes c])} |
   bes16[\< r32 bes ees16 g] bes8.\f\> g16 ees bes g ees\! |
-  \times 2/3 {d16[( f aes])} ces16(-> bes) c(-> bes) d32 bes d f aes8 d, |
+  \tuplet 3/2 {d16[( f aes])} ces16(-> bes) c(-> bes) d32 bes d f aes8 d, |
   ees4 ees, r\fermata | \bar "||"
   aes,4 c8 aes c ees |
   aes4.( \grace {bes32[ aes g aes]} bes8) c4\fermata |
@@ -41,6 +41,6 @@ koppFiftyThree = \relative c'
   des( c b c) c4 r |
   aes16\f bes32 c des ees f g aes16-. ees-. c-. aes-. ges-. ees-. c-. ges-. |
   f8[ r16 aes16] des f aes des f( c des bes) |
-  aes8[\p \times 2/3 {ees16-. f-. g]-.} \times 2/3 {aes[-. bes-. c]-.} \times 2/3 {des[-. ees-. e]-.} f8( g,) |
+  aes8[\p \tuplet 3/2 {ees16-. f-. g]-.} \tuplet 3/2 {aes[-. bes-. c]-.} \tuplet 3/2 {des[-. ees-. e]-.} f8( g,) |
   aes4 aes, r | \bar "|."
 }

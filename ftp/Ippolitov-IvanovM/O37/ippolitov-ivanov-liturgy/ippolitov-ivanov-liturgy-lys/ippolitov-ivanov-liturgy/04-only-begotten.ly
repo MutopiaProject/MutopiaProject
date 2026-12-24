@@ -65,7 +65,7 @@ basNotes = {
   %22
   a,4 a,8 a,8 a,8 r8 a4\f | g4. g8 g8 r8 g8\< fis8 | e2\! g4 r4 |
   %25
-  \once\override DynamicText #'extra-offset = #'(0 . -0.85) c'4\f c'8 c'8 b4. b8 | e2\> g8\! r8 r4 |
+  c'4\f c'8 c'8 b4. b8 | e2\> g8\! r8 r4 |
   %27
   r4 a8\f a8 g4 fis4 | e4\< d4\! c2 | e8 r8 e8 e8 f4. f8 |
   %30

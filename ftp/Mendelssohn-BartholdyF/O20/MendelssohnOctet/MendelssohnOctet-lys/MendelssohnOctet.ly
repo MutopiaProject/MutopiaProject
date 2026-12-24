@@ -3,7 +3,7 @@
 % The edition from which this was typed has orchestral accompaniment.
 % I don't know if there's a piano arrangement which is out of copyright.
 
-\version "2.19.80"
+\version "2.26.0"
 
 %#(set-default-paper-size "a4")
 #(set-global-staff-size 15)

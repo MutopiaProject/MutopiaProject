@@ -3,11 +3,6 @@
 #(set-global-staff-size 18)
 
 \paper {
-  % We need a font with the Cyrillic "yat" character (U+0463).
-  % I wish we had a better free font than DejaVu for this.
-  % Adobe's Times Ten Cyrillic is ideal, but not free.
-  % Or you could use the version of Times New Roman that ships with Windows Vista.
-  #(define fonts (make-pango-font-tree "DejaVu Serif Condensed" "DejaVu Sans Condensed" "DejaVu Sans Mono" 0.9))
   ragged-last-bottom = ##f
   between-system-padding = 0
   indent = 1\in
@@ -37,11 +32,8 @@ narrowStaves = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-s
 medStaves    = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -12.5 -18.5 -25 -31 -37.5 -43.5))) }
 wideStaves   = { \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((alignment-offsets . (0 -6 -14   -20   -28 -34 -42   -48  ))) }
 dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1.25) }
-hpDown = { \once\override Hairpin     #'extra-offset = #'(0 . -1.25) }
-tsDown = { \once\override TextScript  #'extra-offset = #'(0 . -0.75) }
 dtDownExtra = { \once\override DynamicText #'extra-offset = #'(0 . -1.75) }
 hpDownExtra = { \once\override Hairpin     #'extra-offset = #'(-0.5 . -1.75) }
-hpHalfDown = { \once\override Hairpin     #'extra-offset = #'(0 . -0.67) }
 dtHalfDown = { \once\override DynamicText #'extra-offset = #'(0 . -0.5) }
 
 sopNotes = {
@@ -59,10 +51,10 @@ sopNotes = {
   a'4 \dtDown a'\p a' c'' | bes'4( a' g') fis' | g'2 r4 d''4\f | g''1^> | f''2 ees'' | d''4 c'' bes' a'8([\< bes'])\! |
   %18
   \break \medStaves
-  d''4(\> c'')\! bes' a' | g'2 fis'4 fis' | g'2. r8 fis'\p | \tsDown g'8^\markup{\hspace #-3 \small\italic "усиливая и ускоряя"} fis' g' a' bes'4 g'8 b' | c''8 b' c'' d'' ees''4 c''8 c'' |
+  d''4(\> c'')\! bes' a' | g'2 fis'4 fis' | g'2. r8 fis'\p | g'8^\markup{\hspace #-3 \small\italic "усиливая и ускоряя"} fis' g' a' bes'4 g'8 b' | c''8 b' c'' d'' ees''4 c''8 c'' |
   %23
   \break \medStaves
-  \tsDown d''2(\f\>^\markup{ \hspace #-3 \small\italic "задерж." } c'')\! | b'2 g'4\p g' | g'1 | g'2 g'4\pp g' | g'1 | g'2.^\fermata \bar "||" g'4\p | c''2 c''4 c'' |
+  d''2(\f\>^\markup{ \hspace #-3 \small\italic "задерж." } c'')\! | b'2 g'4\p g' | g'1 | g'2 g'4\pp g' | g'1 | g'2.^\fermata \bar "||" g'4\p | c''2 c''4 c'' |
   %30
   \break \narrowStaves
   c''2\< d''\! | ees''2\> c''4\! r4 | R1*2 | r2 r4 b'4 | c''2 c''4 b' |
@@ -105,13 +97,13 @@ tenNotes = {
   %18
   f'4(\> ees')\! d' c' | bes2 a4 a | bes2. r8 \dtDown a8\p | bes8 a bes c' d'4 bes8 d' | c'8 d' ees' f' g'4 ees'8 ees' |
   %23
-  \dtDownExtra \hpDown g'4(\f\> f' ees'2)\! | d'2 ees'4\p d' | c'1 | b2 g4\pp f | ees1 | d2.^\fermata r4 | R1 |
+  \dtDownExtra g'4(\f\> f' ees'2)\! | d'2 ees'4\p d' | c'1 | b2 g4\pp f | ees1 | d2.^\fermata r4 | R1 |
   %30
   R1 | r2 r4 \dtHalfDown c'4\p | <b d'>2 <b d'>4 <b d'>\< | <b d'>2\! <c' ees'> | <d' f'>2 <b d'>4 d' | ees'2 c'4 d' |
   %36
   ees'8([ f']) g'([ f']) ees'4( d') | c'2 r2 | r4 bes4\p bes des' | c'2. ces'4 | bes2. des'4 | c'!2( ces') |
   %42
-  << { bes2( c') } { s2.\< s4\! } >> | c'2 bes4 d' | << { d'2 } { s4.\> s8\! } >> d'4 d' | \hpHalfDown f'4(\> ees' d')\! c' | bes2\p a | bes1^\fermata |
+  << { bes2( c') } { s2.\< s4\! } >> | c'2 bes4 d' | << { d'2 } { s4.\> s8\! } >> d'4 d' | f'4(\> ees' d')\! c' | bes2\p a | bes1^\fermata |
 }
 
 basNotes = {
@@ -126,13 +118,13 @@ basNotes = {
   %18
   c4(\> a,)\! bes, c | d2 d4 d | g,2. r8 d8\p | g8 d bes, a, g,4 g,8 f | ees8 d c c c4 c8 c' |
   %23
-  \dtDownExtra \hpDown b2(\f\> c')\! | g2 g4\p g | g1 | g2 g,4\pp g, | g,1 | g,2.^\fermata r4 | R1 |
+  \dtDownExtra b2(\f\> c')\! | g2 g4\p g | g1 | g2 g,4\pp g, | g,1 | g,2.^\fermata r4 | R1 |
   %30
   R1 | r2 r4 \dtDown c4\p | g2 g4 g\< | g2\! g | g2 g4 g | c'4( g) e d |
   %36
   c8([ d]) ees([ f]) g4( g,) | c2( d) | ees2\p ees4 ees | ees2. ees4 | ees2. ees4 | ees1 |
   %42
-  \hpHalfDown ees4(\< d c bes,)\! | a,!2 g,4 g | \hpHalfDown fis4.(\> g8)\! d4 g | \hpHalfDown c4(\> a, bes,)\! c | d2\p d | g,1^\fermata |
+  ees4(\< d c bes,)\! | a,!2 g,4 g | fis4.(\> g8)\! d4 g | c4(\> a, bes,)\! c | d2\p d | g,1^\fermata |
 }
 
 sopText = \lyricmode {

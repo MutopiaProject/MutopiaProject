@@ -81,7 +81,7 @@ dyn = {
   s2\< s8 s8\! | s4\> s4\! s4\mf | s4 s4\> s4\! | s8 s8\f s2 | s4\> s4\! s8\p\< s8\! |
 
   s2 s4\mf\< | s2\! s4\f | s2. | s2\> s4\! | \pageBreak \once\override Staff.RehearsalMark #'extra-offset = #'(-3.25 . 0) \mark\markup{ \musicglyph #"scripts.ufermata" } s1*0^\markup{"" \translate #'(-3 . 0) \bold "Умѣренно."} s1\f | s1 |
-  s1 | s2\> s2\! | \once\override Staff.RehearsalMark #'extra-offset = #'(-5.5 . 0) \mark\markup{ \musicglyph #"scripts.ufermata" } s2^\markup{"" \translate #'(-3 . 0) \bold "Медленно."} s4\f | s2 s4\mf | s4\> s4\! s4\mf |
+  s1 | s2\> s2\! | \mark\markup{ \musicglyph #"scripts.ufermata" } s2^\markup{"" \translate #'(-3 . 0) \bold "Медленно."} s4\f | s2 s4\mf | s4\> s4\! s4\mf |
   s4\> s8\! \once\override Hairpin #'extra-offset = #'(0.5 . -0.5)  s4\< s8\! | s1\f | s2\> s4\!\mf | s4\> s4\! s4\mf |
 
   s4\> s8\! \once\override Hairpin #'extra-offset = #'(0.5 . -0.5)  s4\< s8\! | s1\f | s2\> s4\!\p | s4\> s4\! s4\p | s4\> s8\! \once\override Hairpin #'extra-offset = #'(0.5 . -0.5)  s4\< s8\! |

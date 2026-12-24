@@ -308,7 +308,7 @@ MFBracketedEspressivo = #(make-dynamic-script DMMFBracketedEspressivo)
 
 % Expressions diverses : ne sont PAS des nuances, et non influencées par les instructiuons de cadrage
 
-PocoCrescL = \markup {\italic {"p  o  c  o     c  r  e  s  c  ."}}
+PocoCrescL = \markup {\italic {"poco cresc."}}
 CrescL = \markup {\italic {"c  r  e  s  c  ."}}
 
 % Les expressions suivantes peuvent être utilisées sans préfixe _ ou ^

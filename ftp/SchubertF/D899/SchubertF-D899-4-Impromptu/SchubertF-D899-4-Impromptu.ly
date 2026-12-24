@@ -9,7 +9,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\version "2.11.57"
+\version "2.26.0"
 \include "italiano.ly"
 
 \paper {
@@ -44,7 +44,7 @@
   maintainer = "Ph. Raynaud"
   moreInfo = ""
   footer = "Mutopia-2008/09/28-1552"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -108,46 +108,46 @@ MOVEMENT = \markup { \bold \large  { \hspace #-5 "Allegretto." } }
 TRIO   = \markup { \hspace #-5 \bold \large "Trio" }
 
 %----- NOLET: CACHER OU AFFICHER LE NOMBRE OU LE CROCHET
-TUPNNO = \override TupletNumber #'transparent = ##t
-TUPBNO = \override TupletBracket #'transparent = ##t
+TUPNNO = \override TupletNumber.transparent = ##t
+TUPBNO = \override TupletBracket.transparent = ##t
 TUPNO  = { \TUPNNO \TUPBNO }
-TUPNOK = \override TupletNumber #'transparent = ##f
-TUPBOK = \override TupletBracket #'transparent = ##f
+TUPNOK = \override TupletNumber.transparent = ##f
+TUPBOK = \override TupletBracket.transparent = ##f
 TUPOK  = { \TUPNOK \TUPBOK }
 %----- LIAISON: ECHAPPEMENT
-SLURIN  = \override Script #'avoid-slur = #'inside
-SLURINR = \revert Script #'avoid-slur
+SLURIN  = \override Script.avoid-slur = #'inside
+SLURINR = \revert Script.avoid-slur
 %----- CACHER UNE NOTE ET UNE LIAISON DE PROLONGATION
 NOTEHIDE = {
-  \once \override NoteHead #'transparent = ##t
-  \once \override Stem #'transparent = ##t
+  \once \override NoteHead.transparent = ##t
+  \once \override Stem.transparent = ##t
 }
-TIEHIDE =  \once \override Tie #'transparent = ##t
+TIEHIDE =  \once \override Tie.transparent = ##t
 %----- LIAISON DE PHRASÉ: HAUTEUR
 PSLURPOS =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override PhrasingSlur #'positions = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override PhrasingSlur.positions = #beg-end #})
 PSLURHLIM =
-#(define-music-function (parser location beg-end) (number?)
-   #{ \once \override PhrasingSlur #'height-limit = #$beg-end #})
+#(define-music-function (beg-end) (number?)
+   #{ \once \override PhrasingSlur.height-limit = #beg-end #})
 %----- OCTAVES: DEBUT ET FIN
-OCTAVEBEG = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-OCTAVEEND = #(set-octavation 0)
+OCTAVEBEG = { \ottava #1 \set Staff.ottavation = #"8" }
+OCTAVEEND = \ottava #0
 %----- SUPPRESSION ET RETABLISSEMENT DU "dash"
-DTSDASHNO = \override DynamicTextSpanner #'dash-period = #-1
-DTSDASHOK = \override DynamicTextSpanner #'dash-period = #2.0
+DTSDASHNO = \override DynamicTextSpanner.style = #'none
+DTSDASHOK = { \override DynamicTextSpanner.style = #'dashed-line \override DynamicTextSpanner.dash-period = #2.0 }
 %----- CRESCENDOS
 DECRESCM  = \markup { \bold \italic "decresc." }
-CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \set crescendoSpanner = #'dashed-line }
-DECRESC   = { \set decrescendoText = \markup { \bold \italic "decresc." } \set decrescendoSpanner = #'dashed-line }
-DIMIN     = { \set decrescendoText = \markup { \bold \italic "dimin." } \set decrescendoSpanner = #'dashed-line }
-CREScendo = { \set crescendoText   = \markup { \bold \italic "cres  " }   \set crescendoSpanner = #'dashed-line }
-cresCENdo = { \set crescendoText   = \markup { \bold \italic "cen  " }    \set crescendoSpanner = #'dashed-line }
-crescenDO = { \set crescendoText   = \markup { \bold \italic "do  " }     \set crescendoSpanner = #'dashed-line }
+CRESC     = { \set crescendoText   = \markup { \bold \italic "cresc." }   \once \set crescendoSpanner = #'text }
+DECRESC   = { \set decrescendoText = \markup { \bold \italic "decresc." } \once \set decrescendoSpanner = #'text }
+DIMIN     = { \set decrescendoText = \markup { \bold \italic "dimin." } \once \set decrescendoSpanner = #'text }
+CREScendo = { \set crescendoText   = \markup { \bold \italic "cres  " }   \once \set crescendoSpanner = #'text }
+cresCENdo = { \set crescendoText   = \markup { \bold \italic "cen  " }    \once \set crescendoSpanner = #'text }
+crescenDO = { \set crescendoText   = \markup { \bold \italic "do  " }     \once \set crescendoSpanner = #'text }
 %----- DEPLACER UNE DYNAMIQUE
 DYNEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override DynamicText #'extra-offset = #$beg-end #})
+#(define-music-function (beg-end) (pair?)
+   #{ \once \override DynamicText.extra-offset = #beg-end #})
 %----- DYNAMIQUE SPECIALE
 FFZ = #(make-dynamic-script "ffz")
 
@@ -163,7 +163,7 @@ hautIA = \relative do''' {
   %--- 1-4
   \repeat unfold 2 {
     dob16[ mib dob lab] lab[ dob lab mib] mib[ lab mib dob]
-    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^| r
+    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^! r
   }
   %--- 5
   <lab dob>4-.( <sol sib fab'>-. <sol sib fab'>-.
@@ -171,7 +171,7 @@ hautIA = \relative do''' {
   %--- 7-10
   \repeat unfold 2 {
     dob'16[ mib dob lab] lab[ dob lab mib] mib[ lab mib dob]
-    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^| r
+    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^! r
   }
   %--- 11
   <lab dob>4-.( <solb sib fab'>-. <solb sib fab'>-.
@@ -179,7 +179,7 @@ hautIA = \relative do''' {
   %--- 13-16
   \repeat unfold 2 {
     mib''16[ solb mib dob] dob[ mib dob solb] solb[ dob solb mib]
-    mib16[ solb mib dob] dob[ mib dob solb] <sib reb>8^| r
+    mib16[ solb mib dob] dob[ mib dob solb] <sib reb>8^! r
   }
   %--- 17
   <dob mib>4-.( <sib reb lab'>-. <sib reb lab'>-.
@@ -187,7 +187,7 @@ hautIA = \relative do''' {
   %--- 19-22
   \repeat unfold 2 {
     re'16[ fad re si] si[ re si fad] fad[ si fad re]
-    re16[ fad re si] si[ re si fad] <lad dod>8^| r
+    re16[ fad re si] si[ re si fad] <lad dod>8^! r
   }
   %--- 23
   <fad si re>4^.( <dod' mi si'>-. <dod mi si'>-.
@@ -202,24 +202,24 @@ hautIA = \relative do''' {
   <mib sol sib>4-. <mib sol sib>-. <mib sol sib>-.)
   %--- 31
   do''!16[ mib do lab] lab[ do lab mib] mib[ lab mib do]
-  do16[ mib do lab] lab[ do lab mib] <sol sib>8^| r
+  do16[ mib do lab] lab[ do lab mib] <sol sib>8^! r
   do'16[ mib do lab] lab[ do lab mib] mib[ lab mib do]
-  do16[ mib do lab] lab[ do lab mib] <sol sib>8^| r
+  do16[ mib do lab] lab[ do lab mib] <sol sib>8^! r
   %--- 35-38
   \repeat unfold 2 {
     mib''16[ lab mib do] do[ mib do lab] lab[ do lab mib]
-    mib16[ lab mib do] do[ mib do lab] <sol sib>8^| r
+    mib16[ lab mib do] do[ mib do lab] <sol sib>8^! r
   }
   %--- 39
-  do16[ mib do lab] lab[ do lab mib] lab8^| r
-  reb16[ fa reb lab] lab[ reb lab fa] lab8^| r
-  mib'16[ sol mib sib] sib[ mib sib sol] sib8^| r
-  mib16[ lab mib do] do[ mib do lab] do8^| r
+  do16[ mib do lab] lab[ do lab mib] lab8^! r
+  reb16[ fa reb lab] lab[ reb lab fa] lab8^! r
+  mib'16[ sol mib sib] sib[ mib sib sol] sib8^! r
+  mib16[ lab mib do] do[ mib do lab] do8^! r
   %--- 43
-  do'16[ mib do lab] lab[ do lab mib] lab8^| r
-  reb16[ fa reb lab] lab[ reb lab fa] lab8^| r
-  mib'16[ sol mib sib] sib[ mib sib sol] sib8^| r
-  mib16[ lab mib do] do[ mib do lab] do8^| r
+  do'16[ mib do lab] lab[ do lab mib] lab8^! r
+  reb16[ fa reb lab] lab[ reb lab fa] lab8^! r
+  mib'16[ sol mib sib] sib[ mib sib sol] sib8^! r
+  mib16[ lab mib do] do[ mib do lab] do8^! r
   %--- 47
   do,16[ mib do lab] lab[ do lab mib] lab8 r
   reb16[ fa reb lab] lab[ reb lab fa] lab8 r
@@ -254,12 +254,12 @@ hautIA = \relative do''' {
   sib16[ reb sib sol] reb'^>[ mib reb sib] sib[ reb sib sol]     \voiceOne
   %--- 72-75
   \TUPNO \PSLURHLIM #5 \PSLURPOS #'(1 . 0) mib'4\( lab sol
-  fa reb' \times 2/3 { \TIEHIDE sib4 ~ \NOTEHIDE sib8\) }
+  fa reb' \tuplet 3/2 { \TIEHIDE sib4 ~ \NOTEHIDE sib8\) }
   sib4( lab) lab
   lab( sol) sol
   %--- 76-79
   \PSLURHLIM #5 \PSLURPOS #'(1 . 0) mib4\( lab sol
-  fa fa' \times 2/3 { \TIEHIDE reb4 ~ \NOTEHIDE reb8\) }
+  fa fa' \tuplet 3/2 { \TIEHIDE reb4 ~ \NOTEHIDE reb8\) }
   reb4( do) do
   do( sib) sib
   %--- 80-95
@@ -293,7 +293,7 @@ hautIA = \relative do''' {
 %%%%%%%%%%%%%%%%%%%% PARTIE B
 hautIBA = \relative do'' {
   \voiceOne
-  \KEYB \bar "|:"
+  \KEYB \bar ".|:-|"
   %--- 107
   sold2.^\TRIO
   sold4( la sold)
@@ -337,7 +337,7 @@ hautIBC = \relative do'' {
 %%%%%%%%%%%%%%%%%%%% PARTIE C
 hautIC = \relative do'' {
   \voiceOne
-  \bar "|:"
+  \bar ".|:-|"
   %--- 125
   sold4( la2) ~
   la4( sold fad)
@@ -382,7 +382,7 @@ hautIC = \relative do'' {
   la4^> sold2
   la4^> sold2
   dod,2. ~
-  dod4^\DECRESCM sold-.( sold-.) \bar ":|"
+  dod4^\DECRESCM sold-.( sold-.) \bar ":|."
 }
 
 
@@ -415,7 +415,7 @@ hautIE = \relative do''' {
   %--- 173-176
   \repeat unfold 2 {
     dob16[ mib dob lab] lab[ dob lab mib] mib[ lab mib dob]
-    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^| r
+    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^! r
   }
   %--- 177
   <lab dob>4-.( <sol sib fab'>-. <sol sib fab'>-.
@@ -423,7 +423,7 @@ hautIE = \relative do''' {
   %--- 179-182
   \repeat unfold 2 {
     dob'16[ mib dob lab] lab[ dob lab mib] mib[ lab mib dob]
-    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^| r
+    dob16[ mib dob lab] lab[ dob lab mib] <sol sib>8^! r
   }
   %--- 183
   <lab dob>4-.( <solb sib fab'>-. <solb sib fab'>-.
@@ -431,7 +431,7 @@ hautIE = \relative do''' {
   %--- 185-188
   \repeat unfold 2 {
     mib''16[ solb mib dob] dob[ mib dob solb] solb[ dob solb mib]
-    mib16[ solb mib dob] dob[ mib dob solb] <sib reb>8^| r
+    mib16[ solb mib dob] dob[ mib dob solb] <sib reb>8^! r
   }
   %--- 189
   <dob mib>4-.( <sib reb lab'>-. <sib reb lab'>-.
@@ -439,7 +439,7 @@ hautIE = \relative do''' {
   %--- 191-194
   \repeat unfold 2 {
     re'16[ fad re si] si[ re si fad] fad[ si fad re]
-    re16[ fad re si] si[ re si fad] <lad dod>8^| r
+    re16[ fad re si] si[ re si fad] <lad dod>8^! r
   }
   %--- 195
   <fad si re>4^.( <dod' mi si'>-. <dod mi si'>-.
@@ -454,24 +454,24 @@ hautIE = \relative do''' {
   <mib sol sib>4-. <mib sol sib>-. <mib sol sib>-.)
   %--- 203
   do''!16[ mib do lab] lab[ do lab mib] mib[ lab mib do]
-  do16[ mib do lab] lab[ do lab mib] <sol sib>8^| r
+  do16[ mib do lab] lab[ do lab mib] <sol sib>8^! r
   do'16[ mib do lab] lab[ do lab mib] mib[ lab mib do]
-  do16[ mib do lab] lab[ do lab mib] <sol sib>8^| r
+  do16[ mib do lab] lab[ do lab mib] <sol sib>8^! r
   %--- 207-210
   \repeat unfold 2 {
     mib''16[ lab mib do] do[ mib do lab] lab[ do lab mib]
-    mib16[ lab mib do] do[ mib do lab] <sol sib>8^| r
+    mib16[ lab mib do] do[ mib do lab] <sol sib>8^! r
   }
   %--- 211
-  do16[ mib do lab] lab[ do lab mib] lab8^| r
-  reb16[ fa reb lab] lab[ reb lab fa] lab8^| r
-  mib'16[ sol mib sib] sib[ mib sib sol] sib8^| r
-  mib16[ lab mib do] do[ mib do lab] do8^| r
+  do16[ mib do lab] lab[ do lab mib] lab8^! r
+  reb16[ fa reb lab] lab[ reb lab fa] lab8^! r
+  mib'16[ sol mib sib] sib[ mib sib sol] sib8^! r
+  mib16[ lab mib do] do[ mib do lab] do8^! r
   %--- 215
-  do'16[ mib do lab] lab[ do lab mib] lab8^| r
-  reb16[ fa reb lab] lab[ reb lab fa] lab8^| r
-  mib'16[ sol mib sib] sib[ mib sib sol] sib8^| r
-  mib16[ lab mib do] do[ mib do lab] do8^| r
+  do'16[ mib do lab] lab[ do lab mib] lab8^! r
+  reb16[ fa reb lab] lab[ reb lab fa] lab8^! r
+  mib'16[ sol mib sib] sib[ mib sib sol] sib8^! r
+  mib16[ lab mib do] do[ mib do lab] do8^! r
   %--- 219
   do,16[ mib do lab] lab[ do lab mib] lab8 r
   reb16[ fa reb lab] lab[ reb lab fa] lab8 r
@@ -506,12 +506,12 @@ hautIE = \relative do''' {
   sib16[ reb sib sol] reb'^>[ mib reb sib] sib[ reb sib sol]     \voiceOne
   %--- 244-247
   \TUPNO \PSLURHLIM #5 \PSLURPOS #'(1 . 0) mib'4\( lab sol
-  fa reb' \times 2/3 { \TIEHIDE sib4 ~ \NOTEHIDE sib8\) }
+  fa reb' \tuplet 3/2 { \TIEHIDE sib4 ~ \NOTEHIDE sib8\) }
   sib4( lab) lab
   lab( sol) sol
   %--- 248-251
   \PSLURHLIM #5 \PSLURPOS #'(1 . 0) mib4\( lab sol
-  fa fa' \times 2/3 { \TIEHIDE reb4 ~ \NOTEHIDE reb8\) }
+  fa fa' \tuplet 3/2 { \TIEHIDE reb4 ~ \NOTEHIDE reb8\) }
   reb4( do) do
   do( sib) sib
   %--- 252-267
@@ -572,15 +572,15 @@ hautIIAA = \relative do' {
   %--- 1-71
   s2.*71
   %--- 72-75
-  \TUPNOK \times 2/3 { mib8^[ do lab] }    \times 2/3 { lab'[ mib do] }    \times 2/3 { sol'[ mib do] }
-  \times 2/3 { fa[ reb lab] }     \times 2/3 { reb'[ fa, reb] }   \times 2/3 { sib'[ fa reb] }  \TUPNO
-  \times 2/3 { sib'[ mib, reb] }  \times 2/3 { lab'[ mib do] }    \times 2/3 { lab'[ mib do] }
-  \times 2/3 { lab'[ mib do] }    \times 2/3 { sol'[ mib sib] }   \times 2/3 { sol'[ mib sib] }
+  \TUPNOK \tuplet 3/2 { mib8^[ do lab] }    \tuplet 3/2 { lab'[ mib do] }    \tuplet 3/2 { sol'[ mib do] }
+  \tuplet 3/2 { fa[ reb lab] }     \tuplet 3/2 { reb'[ fa, reb] }   \tuplet 3/2 { sib'[ fa reb] }  \TUPNO
+  \tuplet 3/2 { sib'[ mib, reb] }  \tuplet 3/2 { lab'[ mib do] }    \tuplet 3/2 { lab'[ mib do] }
+  \tuplet 3/2 { lab'[ mib do] }    \tuplet 3/2 { sol'[ mib sib] }   \tuplet 3/2 { sol'[ mib sib] }
   %--- 76-79
-  \times 2/3 { mib8^[ do lab] }    \times 2/3 { lab'[ mib do] }    \times 2/3 { sol'[ mib do] }
-  \times 2/3 { fa[ reb lab] }     \times 2/3 { fa''[ lab, fa] }   \times 2/3 { reb'[ fa, reb] }
-  \times 2/3 { reb'[ lab mib] }   \times 2/3 { do'[ lab mib] }    \times 2/3 { do'[ lab mib] }
-  \times 2/3 { do'[ mib, reb] }   \times 2/3 { sib'[ mib, reb] }  \times 2/3 { sib'[ mib, reb] }
+  \tuplet 3/2 { mib8^[ do lab] }    \tuplet 3/2 { lab'[ mib do] }    \tuplet 3/2 { sol'[ mib do] }
+  \tuplet 3/2 { fa[ reb lab] }     \tuplet 3/2 { fa''[ lab, fa] }   \tuplet 3/2 { reb'[ fa, reb] }
+  \tuplet 3/2 { reb'[ lab mib] }   \tuplet 3/2 { do'[ lab mib] }    \tuplet 3/2 { do'[ lab mib] }
+  \tuplet 3/2 { do'[ mib, reb] }   \tuplet 3/2 { sib'[ mib, reb] }  \tuplet 3/2 { sib'[ mib, reb] }
   %--- 80-102
   s2.*23
 }
@@ -895,7 +895,7 @@ basIA = \context Staff \relative do \new Voice {
 %%%%%%%%%%%%%%%%%%%% PARTIE B
 basIBA = \relative do, {
   \voiceOne
-  \KEYB \bar "|:" \oneVoice
+  \KEYB \bar ".|:-|" \oneVoice
   %--- 107
   dod8[ <sold' dod mi> <sold dod mi> <sold dod mi> <sold dod mi> <sold dod mi>]
   <sold dod mi>8[ <sold dod mi> <sold dod mi> <sold dod mi> <sold dod mi> <sold dod mi>]
@@ -939,7 +939,7 @@ basIBC = \relative do {
 %%%%%%%%%%%%%%%%%%%% PARTIE C
 basIC = \relative do, {
   \voiceOne
-  \bar "|:"  \oneVoice
+  \bar ".|:-|"  \oneVoice
   %--- 125
   sold8[ <sold' red' fad> <sold red' fad> <sold red' fad> <sold red' fad> <sold red' fad>]
   <sold red' fad>8[ <sold red' fad> <sold red' fad> <sold red' fad> <sold red' fad> <sold red' fad>]
@@ -1597,7 +1597,7 @@ dynPartE =  {
 
 %%%%%%%%%%%%%%%%%%%% SYNTHESE DES DYNAMIQUES POUR LA PARTITION
 dynPart = {
-  \override DynamicTextSpanner #'dash-period = #-1
+  \override DynamicTextSpanner.style = #'none
   \dynPartA \dynPartBA \dynPartBB \dynPartBC \dynPartC \dynPartD \dynPartE
 }
 
@@ -1968,23 +1968,9 @@ dynMidiBasII = {
   \layout {
     \context {
       \Score
-      \override SpacingSpanner #'spacing-increment = #1
+      \override SpacingSpanner.spacing-increment = #1
     }
-    \context {
-      \type "Engraver_group"
-      \name Dynamics
-      \alias Voice % So that \CRESC works, for example.
-      \consists "Output_property_engraver"
-
-      \override VerticalAxisGroup #'minimum-Y-extent = #'(-0.5 . 0.5)
-      \override DynamicLineSpanner #'Y-offset = #0
-
-      \consists "Script_engraver"
-      \consists "Dynamic_engraver"
-      \consists "Text_engraver"
-      \consists "Skip_event_swallow_translator"
-      \consists "Axis_group_engraver"
-    }
+    % [Convert-ly] The Dynamics context is now included by default.
     \context {
       \PianoStaff
       \accepts Dynamics

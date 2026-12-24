@@ -38,7 +38,7 @@ SgMbCornoI = \relative c'' {
 
   \oneMMRNumberOff
   \cueDuring #"scoreSgMbCornoII" #DOWN {
-    s4 * 0 -\tweak #'extra-offset #'(0.5 . -1.5 )
+    s4 * 0
     ^\markup { \fontsize #-3 "Corni II&IV"} r4 r2 r4
   }
   \oneMMRNumberOn

@@ -34,7 +34,7 @@ koppForty = \relative c'
   b( g) g-. g-. g-. g-. |
   f( g) g-. d( g) g-. |
   b,( g') g-. g,( g') g-. |
-  R2.^\fermataMarkup
+  R2.^\fermata
   c,8->(\p g') g-. g-. g-. g-. |
   c8->( g) g-. g-. g-. g-. |
   e'8->( g,) g-. g-. g-. g-. |

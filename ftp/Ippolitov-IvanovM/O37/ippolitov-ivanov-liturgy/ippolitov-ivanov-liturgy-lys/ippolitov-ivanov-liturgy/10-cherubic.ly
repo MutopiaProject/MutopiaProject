@@ -1,5 +1,3 @@
-dtDown = { \once\override DynamicText #'extra-offset = #'(0 . -1) }
-hpDown = { \once\override Hairpin #'extra-offset = #'(0 . -1) }
 
 tightLayout = {
   \overrideProperty
@@ -78,24 +76,24 @@ altNotes = {
   %21
   e'2 << { e'2 } { s4\> s4\! } >> | e'4\p e'4 e'4 e'4 | e'2 e'4\p\< e'4 | e'2\! e'4(\> dis'4)\! |
   %25
-  b2\p r2 | g'2\p\< fis'4 fis'4 | <e' g'>2 <e' g'>4 <e' g'>4\! | \dtDown <d' a'>2.\f <d' fis'>4\> | <d' fis'>2\! g'4\f g'4 |
+  b2\p r2 | g'2\p\< fis'4 fis'4 | <e' g'>2 <e' g'>4 <e' g'>4\! | <d' a'>2.\f <d' fis'>4\> | <d' fis'>2\! g'4\f g'4 |
   %30
   g'4(\> fis'4)\! e'4\f e'4 | e'4( dis'4) e'4 g'4 | g'2 fis'2 | d'2 r2 | R1*2 |
   %36
   R1*7 |
-  b'2\f a'2 | g'4 b'4 b'2 | \dtDown a'2\f e'4 fis'8 gis'8 | a'4 c''8 c''8 b'4 b'4 |
+  b'2\f a'2 | g'4 b'4 b'2 | a'2\f e'4 fis'8 gis'8 | a'4 c''8 c''8 b'4 b'4 |
 
   b'2\f b'4 b'8 b'8 | b'2 ais'4 b'4 | cis''2 b'4 b'4 | << \context Voice = altVoice { fis'2 a'2 } \\ { \dynamicUp s2.\< s4\! } >> | fis'4\< a' d'' b'\! |
   \once\override DynamicText #'extra-offset = #'(0 . -0.5) d''2\ff( a'2) | a'2. b'4 | a'1 | a'2\> r2\! | g'2\mf g'4 g'4 | g'2. g'4\< |
   g'2.\! g'4 | g'8 r8 g'4\p\< f'4 f'4\! | e'2 e'2 | dis'2\> dis'4\! r4 | r2 <e' gis'>4\p\< <e' gis'>4 | <e' a'>2 <g'! b'>2\! |
 
-  \dtDown \hpDown <g' b'>4\f\< <g' b'>4 g'2\! | b'2 b'4\ff b'4 | b'4 b'4 g'4 g'4 | g'4 g'4 e'4 e'4 | cis'2\> cis'4\! r4 |
+  <g' b'>4\f\< <g' b'>4 g'2\! | b'2 b'4\ff b'4 | b'4 b'4 g'4 g'4 | g'4 g'4 e'4 e'4 | cis'2\> cis'4\! r4 |
   dis'4\mf b4 b2\> | c'4\! r4 c'4\p c'4 | b2 b2\> ~ | b2\! r2 | R1*2 |
 }
 tenNotes = {
   \time 4/4
   %1
-  \dtDown \hpDown g'2\p\< fis'2 | e'4 e'4\! d'2\> | d'4\! r4 d'2\p | c'2 b2\p |
+  g'2\p\< fis'2 | e'4 e'4\! d'2\> | d'4\! r4 d'2\p | c'2 b2\p |
   %5
   a2 b4\p\< e'4 | d'2\! << { c'2 } { s4\> s4\! } >> | b2 e'2\p\> | d'4\! r4 c'2\p\> |
   %9
@@ -113,14 +111,14 @@ tenNotes = {
   %33
   b2 e'4\mf e'4 | d'2 c'4\p c'4 | b2 g4\p <g c'>4 | <g b>2 <fis a>2 |
   %37
-  <d g>2 r2 | r2 \dtDown <g b>2\p | << { <g b>1 } { s2\> s2\! } >> |
+  <d g>2 r2 | r2 <g b>2\p | << { <g b>1 } { s2\> s2\! } >> |
 
   %40
-  R1*3 | \dtDown g'2\f d'4 e'8 fis'8 | g'4( f'4) e'4 gis'4 |
+  R1*3 | g'2\f d'4 e'8 fis'8 | g'4( f'4) e'4 gis'4 |
   %45
   e'2\f e'4 e'8 e'8 | e'4 e'8 e'8 fis'4 fis'4 |
   %47
-  << \context Voice = tenVoice { \voiceOne \once\override DynamicText #'extra-offset = #'(-0.75 . -3) g'4(\f e'4) \oneVoice } \\ { e'2 } >> <b dis'>4 <cis' e'>8 <dis' fis'>8 |
+  << \context Voice = tenVoice { \voiceOne g'4(\f e'4) \oneVoice } \\ { e'2 } >> <b dis'>4 <cis' e'>8 <dis' fis'>8 |
   %48
   << \context Voice = tenVoice { \voiceOne g'2 \oneVoice } \\ { e'4( d'!) } >> <cis' g'>4 <b g'> |
   %49
@@ -128,7 +126,7 @@ tenNotes = {
   %50
   << \context Voice = tenVoice { d'2 a2 } \\ { \dynamicUp s2.\< s4\! } >> | a4\< cis'4 d'4 b4\! |
   %52
-  \dtDown a2\f b4 cis'4 | d'4\<( e'4) fis'4 g'4\! | \once\override DynamicText #'extra-offset = #'(-2 . -2.5) a'2\ff( g'2) | fis'2\> r2\! |
+  a2\f b4 cis'4 | d'4\<( e'4) fis'4 g'4\! | a'2\ff( g'2) | fis'2\> r2\! |
   %56
   d'2\mf d'4 d'4 | d'2. d'4\< | c'2.\! d'4 | d'8 r8 d'4\p\< b4 b4\! |
   %60
@@ -141,9 +139,9 @@ tenNotes = {
 basNotes = {
   \time 4/4
   %1
-  R1 | R1 | r2 \dtDown b2\p | a2 g2\p |
+  R1 | R1 | r2 b2\p | a2 g2\p |
   %5
-  fis2 \dtDown \hpDown e4\p\< c4 | d2\! << { d2 } { s4\> s4\! } >> | g,2 <c g>2\p\> | <b, g>4\! r4 \dtDown \hpDown <a, e>2\p\> |
+  fis2 e4\p\< c4 | d2\! << { d2 } { s4\> s4\! } >> | g,2 <c g>2\p\> | <b, g>4\! r4 <a, e>2\p\> |
   %9
   <g, e>4\! r4 <c e>4\p <a, e>4 | <d, d>2\> <d, c>2 | <g, b,>2\! r2 | b,8\p\< b, b, b,\! e4\> e4\! |
   %13
@@ -151,27 +149,27 @@ basNotes = {
   %17
   a4\f a4 g2 | g2 a2 | R1 | d4\f d c2 | b,2 << { a,2 } { s4\> s4\! } >> | R1 |
   %23
-  r2 c4\p\< c | b,2\! << { <b,, b,>2 } { s4\> s4\! } >> | \dtDown <e, e>2\p r2 | R1*3 |
+  r2 c4\p\< c | b,2\! << { <b,, b,>2 } { s4\> s4\! } >> | <e, e>2\p r2 | R1*3 |
   %29
-  r2 \dtDown b4\f b4 | << { a2 } { s4\> s4\! } >> g4\f g4 | fis2 e4 c4 | d2 <d, d>2 |
+  r2 b4\f b4 | << { a2 } { s4\> s4\! } >> g4\f g4 | fis2 e4 c4 | d2 <d, d>2 |
   %33
-  g,2 <c g>4\mf <c g>4 | <b, g>2 \dtDown <a, e>4\p <a, e>4 | <g, e>2 <c e>4\p <a, e>4 |
+  g,2 <c g>4\mf <c g>4 | <b, g>2 <a, e>4\p <a, e>4 | <g, e>2 <c e>4\p <a, e>4 |
   %36
-  <d, d>2 <d, c>2 | <g, b,>2 r2 | r2 \dtDown <g, d>2\p | << { <g, d>1 } { s2\> s2\! } >> | R1*3 |
+  <d, d>2 <d, c>2 | <g, b,>2 r2 | r2 <g, d>2\p | << { <g, d>1 } { s2\> s2\! } >> | R1*3 |
   %43
-  \once\override DynamicText #'extra-offset = #'(-0.5 . -2) d'2\f c'2 | b4 a gis( e) | \dtDown a2\f gis4 e8 e8 | a4 g!8 g8 fis4 b4 |
+  d'2\f c'2 | b4 a gis( e) | a2\f gis4 e8 e8 | a4 g!8 g8 fis4 b4 |
   %47
-  \once\override DynamicText #'extra-offset = #'(-1 . -2.5) \set doubleSlurs = ##t <e e'>2\f <b, b>4 <cis cis'>8 <dis dis'>8 |
+  \set doubleSlurs = ##t <e e'>2\f <b, b>4 <cis cis'>8 <dis dis'>8 |
   %48
   <e e'>4( <d! d'!>4) <cis cis'>4 <b, b>4 | <ais, ais>4( <fis, fis>4) <b, b>4 <g, g>4 \set doubleSlurs = ##f |
   %50
   << \context Voice = basVoice { <a, a>2 a,2 | a,2 a,2 } \\ { \dynamicUp s2.\< s4\! | s2.\< s4\! } >> |
   %52
-  \dtDown a2\f a2 | a,2\< a,4 a,4\! | \once\override DynamicText #'extra-offset = #'(-2 . -1.25) a2(\ff a,2) | d2\> r2\! | \once\override DynamicText #'extra-offset = #'(0 . -0.25) b2\mf g4 a4 | b2. a8([\< b8]) |
+  a2\f a2 | a,2\< a,4 a,4\! | a2(\ff a,2) | d2\> r2\! | \once\override DynamicText #'extra-offset = #'(0 . -0.25) b2\mf g4 a4 | b2. a8([\< b8]) |
   %58
   c'2.\! d'4 | b8 r8 b4\p\< <a b>4 <a b>4\! | gis2 a4( g4) | fis2\> fis4\! r4 | r2 e4\p\< e4 | a2 g!2\! |
 
-  \dtDown \hpDown g4\f\< g4 c'2\! | b2 \once\override DynamicText #'extra-offset = #'(0 . -0.5) b4\ff b4 | <e e'>4 b4 e4 g4 | c'4 g a e | fis2\> fis4\! r4 |
+  g4\f\< g4 c'2\! | b2 \once\override DynamicText #'extra-offset = #'(0 . -0.5) b4\ff b4 | <e e'>4 b4 e4 g4 | c'4 g a e | fis2\> fis4\! r4 |
   b,4\mf b,4 e2\> | a,4\! r4 d4\p d4 | <g, d>2 <g, d>2\> ~ | <g, d>2\! <g, d>4\pp <g, d>4 | <g, d>2 <g, d>2\> ~ | <g, d>2\! r2 |
 }
 

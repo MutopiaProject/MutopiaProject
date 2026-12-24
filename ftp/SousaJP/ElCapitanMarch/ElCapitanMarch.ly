@@ -561,7 +561,6 @@ pedal = {
     \context Dynamics=pedal \pedal
   >>
   \layout {
-    betweensystemspace = 1\mm
     \context {
       \type "Engraver_group_engraver"
       \name Dynamics
@@ -589,7 +588,6 @@ pedal = {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #5.25
     }
   }
 }

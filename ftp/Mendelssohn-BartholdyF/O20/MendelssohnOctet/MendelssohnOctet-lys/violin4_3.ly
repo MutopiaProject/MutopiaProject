@@ -1,5 +1,5 @@
 %Violin 4, 3rd movement
-\version "2.19.80"
+\version "2.26.0"
 
 FourthViolinThirdMovement =
 {
@@ -215,7 +215,7 @@ FourthViolinThirdMovement =
     d r g r bes r ees,, r |
     d r bes' r cis r d r |
     g r bes r d r a,, r |
-    bes r \deprecateddim bes r d r d r |
+    bes r bes\dim r d r d r |
     d r d r d r d r |
     d\! r r8 r4 |
     \bar "|."
