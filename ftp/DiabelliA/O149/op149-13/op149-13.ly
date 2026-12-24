@@ -187,19 +187,14 @@ secondoUp =  {
     }
     e'8([-5 c-3 bes-2 c)]
     a([-1 c-3 f c)]
-    \set fingeringOrientations = #'(left)
     <g-1 bes-2 c-3 e-5> r <g bes c e> r
     <a-1 c-3 f-5> r <a c f> r
-    \set fingeringOrientations = #'(top)
     e'([-5 c-3 bes c)]
     a([-1 c-3 f c)]
-    \set fingeringOrientations = #'(left)
     <g-1 bes-2 c-3 e-5> r <g bes c e> r
-    \set fingeringOrientations = #'(top)
     f'([-5 c-2 a-1 c)]
     f([ c a c)]
     f4 r
-    \set fingeringOrientations = #'(left)
     <f, a c-4> r
     <f a c>2 \fermata \bar "|."
   }
