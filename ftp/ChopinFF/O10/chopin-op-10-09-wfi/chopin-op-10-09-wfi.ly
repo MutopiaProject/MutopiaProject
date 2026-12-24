@@ -479,10 +479,7 @@ dynamics = \new Dynamics {
 %%%%======== ------------------------------------------------ ---------
   s4.
   \crescTextCresc
-  \once\set crescendoText = \markup {
-    sempre \hspace #9.5 stretto
-    \hspace #9.5 e \hspace #9.5 "più"
-  }
+  \once\set crescendoText = \markup { sempre stretto e "più" }
   s16\< s16*5                                                       | % Takt 23
 %%%%======== ------------------------------------------------ ---------
   s2.                       | % Takt 24
