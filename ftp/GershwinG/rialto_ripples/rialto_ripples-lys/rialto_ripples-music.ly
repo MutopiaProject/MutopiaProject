@@ -1,6 +1,5 @@
-#(ly:set-option 'old-relative)
 % rialto_ripples-music.ly
-\version "2.10.10"
+\version "2.26.0"
 
 \header {
   title             = "Rialto Ripples"
@@ -19,7 +18,7 @@
   maintainerWeb     = "http://pobox.com/~jeff.covey/"
   lastupdated       = "2007-07-11"
   footer = "Mutopia-2008/01/04-1200"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
@@ -41,19 +40,19 @@ global = {
 % {{{ guitar one music
 
 guitaronemelody =  \relative c''' {
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4.
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4.
   r1
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     eis,,8(
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   fis4) fis2 f4
   e2 <gis d e,>
   % 5
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> c8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> c8
   a8 r r4 r2
   % 9
   a,4 b c cis
@@ -61,23 +60,23 @@ guitaronemelody =  \relative c''' {
   a   b c cis
   <d a'> <<
     d \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >>
@@ -91,9 +90,9 @@ guitaronemelody =  \relative c''' {
   b4 b,,8 ais b c b a
   gis4 e e2
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     c'16[ ( d dis]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   e8)-. f-. e-. d!-. c4-. b-.
   % 21
@@ -132,14 +131,14 @@ guitaronemelody =  \relative c''' {
   <g g,> <g d bes> r8 cis d f
   % 49
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     b8(
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   a4)-> g \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     b8(
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   a4)-> g
   <a f>-> <a f> <a fis>-> <a fis>
@@ -151,9 +150,9 @@ guitaronemelody =  \relative c''' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 57
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> f8
   d2 ~ d8 r r4
   % 61
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -183,9 +182,9 @@ guitaronemelody =  \relative c''' {
   s1 s4 s s r8 a''
   d a d a d c4 f8 ~ f2 c4-> b
   % 93
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> c8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> c8
   a8 r r4 r2
   % 97
   a,4 b c cis
@@ -193,23 +192,23 @@ guitaronemelody =  \relative c''' {
   a   b c cis
   <d a'> <<
     d \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >>
@@ -223,11 +222,11 @@ guitaronemelody =  \relative c''' {
   e d4 c8 <c c,>4-> <d d,>->
   <dis dis,> <dis dis,> <e e,> <d e,>
   <c a> r
-  \override NoteHead   #'style = #'diamond
+  \override NoteHead.style = #'diamond
   a'' r
 }
 guitaronebass =  \relative c {
-  \stemDown
+  \voiceTwo
   s1 s s s s s s s
   % 9
   d1 d d d4 d d d
@@ -240,8 +239,8 @@ guitaronebass =  \relative c {
   % 29
   \skip 1*60
   % 89
-  \stemNeutral
-  <g g'>4 <c e> c <c e> <g g'> <c e> c \stemDown <c e>
+  \oneVoice
+  <g g'>4 <c e> c <c e> <g g'> <c e> c \voiceTwo <c e>
   s1 s
   % 93
   s s s s
@@ -253,9 +252,9 @@ guitaronebass =  \relative c {
 
 guitartwomelody =  \relative c'' {
   <a c e>2 <gis d' e>
-  \stemUp
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4.
-  \stemNeutral
+  \voiceOne
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4.
+  \oneVoice
   r1 r2 <gis, d e,>
   % 5
   <c a e>2 ~ <c a e>8 <e b e,>4.->
@@ -263,9 +262,9 @@ guitartwomelody =  \relative c'' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 9
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> f8
   d2 ~ d8 r r4
   % 13
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -276,15 +275,15 @@ guitartwomelody =  \relative c'' {
   <fis fis,>4 b8 ais b c b a
   gis4 e e2
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     c'16[ ( d dis]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   e8)-. f-. e-. d!-. c4-. b-.
   % 21
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> c8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> c8
   a8 r r4 r2
   % 25
   a,4 b c cis
@@ -292,23 +291,23 @@ guitartwomelody =  \relative c'' {
   a   b c cis
   <d a'> <<
     d \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >>
@@ -321,7 +320,7 @@ guitartwomelody =  \relative c'' {
   f e4 d8 ~ d cis, d dis
   e d4 c8 <c c,>4 <d d,>
   <dis dis,> <dis dis,> <e e,> <d e,>
-  <c e, a,> \stemDown a-> \stemNeutral bes-> b->
+  <c e, a,> a-> bes-> b->
   % 37
   a'8 c,4 gis'8 ~ gis b, gis'4
   g?8 bes,4 f'8 ~ f a, f'4
@@ -341,14 +340,14 @@ guitartwomelody =  \relative c'' {
   % 49
   <d' f>-> <d f> <d f>-> <d f>
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e'8(
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   d4)-> c \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e8(
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   d4)-> c
   r8 cis, d f a g e c
@@ -379,14 +378,14 @@ guitartwomelody =  \relative c'' {
   % 77
   r2 r8 f,4 e8 d2 ~ d8 cis d f
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     b8
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   a4-> g \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     b8
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   a4-> g
   <a, f c>-> <a f c> <a fis c>-> <a fis c>->
@@ -406,9 +405,9 @@ guitartwomelody =  \relative c'' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 97
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> f8
   d2 ~ d8 r r4
   % 101
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -421,7 +420,7 @@ guitartwomelody =  \relative c'' {
   a2\glissando a'4 r
 }
 guitartwobass =  \relative c' {
-  \stemDown
+  \voiceTwo
   s1 e2 r
   \skip 1*22
   % 25
@@ -468,9 +467,9 @@ guitarthreemelody =  \relative c' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 25
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> g8
+  \tuplet 3/2 {  f8[ g f] }  d8[ dis] e a4-> f8
   d2 ~ d8 r r4
   % 29
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -501,9 +500,9 @@ guitarthreemelody =  \relative c' {
   r8 cis' d f a g e c
   f2 c4 b
   % 53
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> d8
-  \times 2/3 {  c8[ d c] }  a8[ ais] b e4-> c8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> d8
+  \tuplet 3/2 {  c8[ d c] }  a8[ ais] b e4-> c8
   a8 r r4 r2
   % 57
   a,4 b c cis
@@ -511,23 +510,23 @@ guitarthreemelody =  \relative c' {
   a   b c cis
   <d a'> <<
     d \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >> <<
-    d4 \grace {
-      \override Stem   #'stroke-style = #"grace"
+    d,4 \grace {
+      \override Flag.stroke-style = #"grace"
       gis8(
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     a4)
   >>
@@ -545,9 +544,9 @@ guitarthreemelody =  \relative c' {
   bes4 c d2
   f,4 f <f bes>2
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     a16[ d]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   a4 a2-> f4
   g2 c4-> r
@@ -559,14 +558,14 @@ guitarthreemelody =  \relative c' {
   <d, d,> <f a,> a, r
   <f'' d>-> <f d> <f d>-> <f d>
   \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e'8
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   d4-> c \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e8
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   d4-> c
   % 81
@@ -599,7 +598,7 @@ guitarthreemelody =  \relative c' {
   <a c e>4 r <a,  a' c e a>\arpeggio r
 }
 guitarthreebass =  \relative c' {
-  \stemDown
+  \voiceTwo
   s1 s1 s1 <e a d>2 r
   % 5
   a,1 a a s

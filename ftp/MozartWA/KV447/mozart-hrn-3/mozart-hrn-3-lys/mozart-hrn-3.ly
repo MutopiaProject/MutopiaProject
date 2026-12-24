@@ -31,7 +31,7 @@
   mutopiaopus = "KV 447"
   mutopiainstrument = "Horn in F"
   style = "Classical"
-  maintainer = "hanwen@cs.uu.nl"
+  maintainer = "Han-Wen Nienhuys"
   maintainerEmail = "hanwen@cs.uu.nl"
   maintainerWeb = "http://www.cs.uu.nl/~hanwen/"
   lastupdated = "2014-01-18"
