@@ -131,7 +131,7 @@ ViolinoPrincipaleAutumnThree =  {
   % 60
   <<
     \context Voice = SoloUp {
-      \stemUp
+      \voiceOne
       <f'' d'''>4.:32
       <e'' d'''>:
       <e'' c'''>:
@@ -144,7 +144,7 @@ ViolinoPrincipaleAutumnThree =  {
       <d'' b''>:
       <g' e'' c'''> |
     } \context Voice = SoloDown {
-      \stemDown
+      \voiceTwo
       <g g'>4.:32 ~
       <g g'>: ~
       <g g'>: ~
