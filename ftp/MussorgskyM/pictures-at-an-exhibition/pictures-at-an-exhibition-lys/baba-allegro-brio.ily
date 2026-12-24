@@ -60,7 +60,7 @@ upperAllegroBrio = \relative c' {
   | \acciaccatura { \slurUp d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
   \clef bass
-  | \acciaccatura { \slurUp f8 } <e c e,>8 r
+  | \acciaccatura { f8 } <e c e,>8 r
   \acciaccatura { \slurUp ef8 } <df af f> r
   | \acciaccatura { \slurUp d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
