@@ -108,6 +108,25 @@
   }
 }
 
+%% Custom staff groups in MIDI output
+\midi {
+  \context {
+    \Score
+    \accepts "StaffGroupNoBar"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBar
+    \accepts "StaffGroupNoBracket"
+    \accepts "InnerStaffGroup"
+    \accepts "InnerChoirStaff"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBracket
+  }
+}
+
 pageBreakCond =
 #(define-music-function (location parser paper-sizes) (list?)
    (if (memq (*paper-size*) paper-sizes)
