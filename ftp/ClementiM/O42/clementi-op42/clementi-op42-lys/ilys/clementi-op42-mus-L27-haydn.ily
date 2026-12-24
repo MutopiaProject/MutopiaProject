@@ -10,7 +10,7 @@ LessonXXVIIUpper = \relative c''{
   \key g \major
   \set Staff.connectArpeggios = ##t
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <<
       {
         <g d b>4.-1-2-4^(\arpeggio <a d,>8-2-5|b4^\markup{\finger "4-3"}^\markup{\finger 5} a-2-4^)
@@ -67,7 +67,7 @@ LessonXXVIILower = \relative c'{
   \key g \major
   \set Staff.connectArpeggios = ##t
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     \setFingeringLeft <g-1 d-2 b-4 g-5>4. r8|
     <<
       {d2\rest \setFingeringLeft <a'-1>4 b-3-2|<c-1> s d,2\rest|}

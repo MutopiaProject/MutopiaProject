@@ -10,7 +10,7 @@ LessonXXXVUpperB= \relative c''{
   \tempo 4=105 \hideTempo
   \repeat volta 2 {
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r16 d-4 c-3 d-4
     bes8-2 c16 d  g,-1 d'-2 e fis  g fis-2 g a  g-3 bes-5 a g|
     fis4-2 r r16 d-4 c d bes-2 c d bes|
@@ -76,7 +76,7 @@ LessonXXXVLowerB=\relative c'{
   \time 4/4
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r4
     <g g,> r g,8-5[ a-4 bes-3 c-1]|
     d16-5 d'-1 c-2 d-1 bes-3 c d bes g4-5 r|

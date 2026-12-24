@@ -10,7 +10,7 @@ LessonXXXIIIUpper=\relative c''{
   \tempo 2 = 67 \hideTempo
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     d4-2 g-5
     \grace g8-5 f4-4 ees8-3 d-2 c4-1 d8-4 bes-2|
     a4^3_\prallmordent-\tweak #'stencil ##f \prallmordent g8-2 f-1 bes-3 f-1 bes-3 d-5|c-4 f,-1 a-2 c-4 bes-3 f bes d|
@@ -59,7 +59,7 @@ LessonXXXIIILower=\relative c{
   \time 2/2
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     bes4-5 ees-2
     d4-3 bes-5 ees-2 g-1|
     f4-2 ees-3 d-1 bes-3|

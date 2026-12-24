@@ -11,7 +11,7 @@ LessonXIIIUpperA=\relative c''{
   \clef treble
   %LINE 1
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 2 4) c8-1 c|
+    \partial 4 c8-1 c|
     c-1( f-2 a-4) a-.-4 a-4( g-3)| g-3( f-2) f-.-2 c-.-1 c-. c-.|
     c-1( g'-3 bes-5) bes-.-5 bes-5( a-4)| a-4( g-3) g-.-3 c,-.-1 c-. c-.|
     c-1( a'-4 c-5) <a c>-.-3-5 <a c>-3-5( <g bes>-2-4)|
@@ -42,7 +42,7 @@ LessonXIIILowerA= \relative c'{
   \clef bass
   %LINE 1
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4) r4|
+    \partial 4 r4|
     <<{a4-5-3 c8-1 c-1 c-1 bes-2|bes-5-2 a-3 a4-3 s4|}\\{f2.|f2 d4\rest|}>>
     \clef treble
     <<{e'4-5-3 g8-1 g-1 g-1 f-2|f-2 e-3 e4-3 s4|}\\{c2.|c2 b'4\rest|}>>

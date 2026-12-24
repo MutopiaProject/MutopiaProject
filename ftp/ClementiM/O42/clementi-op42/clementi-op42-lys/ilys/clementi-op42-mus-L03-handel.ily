@@ -9,7 +9,7 @@ LessonIIIUpper = \relative c''{
   \time 4/4
   \tempo 4 = 80 \hideTempo
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 1 2)
+    \partial 2
     e4-3-\tweak #'stencil ##f \mf f8-4 e-3|
     d4-2 g-5 c,-1 d8-2 e-3|
     d2-2 f4-4 g8-5 f-4|
@@ -32,7 +32,7 @@ LessonIIILower = \relative c'{
   \clef bass
   \time 4/4
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 1 2) c2-2
+    \partial 2 c2-2
     b-3 c-2
     g-5 d'4-1 b-3
     c-2 a-4 g-5 g-5

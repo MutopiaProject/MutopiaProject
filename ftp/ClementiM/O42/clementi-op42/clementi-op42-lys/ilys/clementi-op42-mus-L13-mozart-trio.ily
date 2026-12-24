@@ -10,7 +10,7 @@ LessonXIIIUpperB= \relative c'' {
   \tempo 4=100 \hideTempo
   \repeat volta 2 {
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 4
     c'8.-5 c16-5|
     b8-4(\fz c-5) a-3(\fz bes-4) g-2(\fz a-4)|
     f4-2( c8-1 f-2)	\preTrill f8.\trill^2 e32-1 f-2|
@@ -43,7 +43,7 @@ LessonXIIILowerB= \relative c {
   \clef bass
   \repeat volta 2 {
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 2 4) r4-\hidePiano |
+    \partial 4 r4-\hidePiano |
     <<{r4 <c f>-2-1 <c f>|r  <c f> <c f>}\\{f,2.-5|f|}>>
     %LINE 2
     <<

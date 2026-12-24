@@ -10,7 +10,7 @@ LessonXXXIVUpperC= \relative c''{
   \tempo 4=66 \hideTempo
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     e32 f g f
     <<
       {d8 bes32[ c d bes] c8 a32[ bes c a]}
@@ -108,7 +108,7 @@ LessonXXXIVLowerC = \relative c'{
   \time 2/4
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8
     r8 \change Staff = "upper" \stemDown <f d>[ <g ees>] \change Staff = "lower" f,|
     <d' bes> <bes bes,> r <bes~ ees,>|<bes d,> <bes ees,> d, bes32[ c d e]|

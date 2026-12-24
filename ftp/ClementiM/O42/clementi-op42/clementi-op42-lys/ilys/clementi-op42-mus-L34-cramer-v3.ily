@@ -11,7 +11,7 @@ LessonXXXIVUpperD= \relative c''{
   \repeat volta 2{
     %LINE 1
     \autoBeamOn
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \set tupletSpannerDuration = #(ly:make-moment 2 16)
     \override TupletNumber #'stencil = ##f
     \stemUp \times 2/3 {f16-5(\f d-4 f,-1}
@@ -80,7 +80,7 @@ LessonXXXIVLowerD= \relative c{
   \time 2/4
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8
     r8 d[ ees f]
     d bes r <f'a,>(

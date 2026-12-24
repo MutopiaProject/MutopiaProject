@@ -10,7 +10,7 @@ LessonIModeratoUpper = \relative c'''{
   \tempo "Moderato" 4 = 100
   \hideTempo
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     g8-4\p f-3|
     e4-2 e-2 e-2 e-2 |
     g8-4 f-3 f4-3 r4 f8-3 e-2 |
@@ -39,7 +39,7 @@ LessonIModeratoLower =  \relative c'{
   \time 4/4
   \key c \major
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 3 4) r4-\hidePiano
+    \partial 4 r4-\hidePiano
     c2-1 c-1   g-4 g-4   b-2 b-2
     c-1 c   e,-5-\hideForte e   f-4 f  g-3 g
     \set Score.measurePosition = #(ly:make-moment 1 4)

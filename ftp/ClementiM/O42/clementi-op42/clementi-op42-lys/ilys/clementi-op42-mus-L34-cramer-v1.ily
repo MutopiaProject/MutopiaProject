@@ -10,7 +10,7 @@ LessonXXXIVUpperB=\relative c'{
   \tempo 4=72 \hideTempo
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \stemUp f16-\tweak #'stencil ##f\mf f' \stemNeutral
     d-4 f,-1 bes-2 f-1 c'-3 g-1 a-2 f-1|bes-2 f'-5 d-4  bes-2 f-1 d-2 ees-3 f-4|
     d-1 f-2 bes-4 g-2 f-1[ a-2] bes-3[ d-5]|\stemDown d-4( f,-1 bes-2 d-4 c-3 a d a) \stemNeutral|
@@ -41,7 +41,7 @@ LessonXXXIVLowerB=\relative c'{
   \clef bass
   \time 2/4
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8-\tweak #'stencil ##f \mf
     r8 <bes d> <ees ees,> <c f,>|
     <bes d>4 r8 <f^~ a,>|\stemUp <f bes,>8 d16 ees <d bes>8 bes \stemNeutral|

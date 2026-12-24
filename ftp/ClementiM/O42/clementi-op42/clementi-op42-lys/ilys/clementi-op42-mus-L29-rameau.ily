@@ -8,7 +8,7 @@ LessonXXIXUpper= \relative c'{
   \time 2/2
   \clef treble
   \tempo "Vivace" 2=125 \hideTempo
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   %LINE 1
   e8-1 fis g fis
   e4-1 b'-5 b a|g\prall fis e8-1 fis-2 g-3 a-4|b4-1 e-3 dis-2 e-1|
@@ -53,7 +53,7 @@ LessonXXIXLower = \relative c{
   \key e \minor
   \clef bass
   %LINE 1
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   r2
   <e b e,>2 dis|<e b e,> r|
   <e b e,> fis4-2 e-1|<dis b e,>2-1 r|

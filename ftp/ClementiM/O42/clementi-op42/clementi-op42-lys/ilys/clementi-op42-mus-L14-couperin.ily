@@ -12,7 +12,7 @@ LessonXIVUpper= \relative c'{
   \repeat volta 2 {
     \mergeDifferentlyHeadedOn
     \mergeDifferentlyDottedOn
-    \set Score.measurePosition = #(ly:make-moment 2 8)
+    \partial 8*10
     f8-1 f-1 a-2 bes-3 c-4\mordent( d-5 c-4) c-4 g-1 a-2|
     bes\mordent-3 c-4 bes-3 bes-4( a-3\prall g-2) a-3 bes-4 a-3 \preTrill g4\prallprall^\trillFour f8-2|
     <e g c>4-1-3-5 c'8-1 c-1 e-2 f-3 g\mordent^4 a-5 g-4 g-4 d-1 e-2 |f\mordent-3 g-4 f-3 f-4 e\prall^3 d-2
@@ -80,7 +80,7 @@ LessonXIVLower = \relative c'{
     %LINE 1
     \mergeDifferentlyHeadedOn
     \mergeDifferentlyDottedOn
-    \set Score.measurePosition = #(ly:make-moment 2 8)
+    \partial 8*10
     r8 <<
       {r4 a8-1 r4 g8-1 r4 g8-1 |r4 f8-2 e4.-3 }\\
       {

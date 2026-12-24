@@ -11,7 +11,7 @@ LessonXXXVIIIUpperA= \relative c''{
   \clef treble
   %LINE 1
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 3 4) a4-1
+    \partial 4 a4-1
     d8-2 e fis g fis4-4 e|
     d2-2 a-1|
     <d fis>8-1-2 <e g>-1-3 <fis a>-2-4 <g b>-3-5 <fis a>4-2-4 <e g>-1-3|
@@ -94,7 +94,7 @@ LessonXXXVIIILowerA=\relative c{
   \time 2/2
   \clef bass
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 4) d4-4
+    \partial 4 d4-4
     fis-2 d a'-1 a,|
     b2-4 cis-3|
     d4-2 a-5 d-2 e-1|

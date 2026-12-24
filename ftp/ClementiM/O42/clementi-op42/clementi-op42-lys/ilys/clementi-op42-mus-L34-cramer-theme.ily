@@ -10,7 +10,7 @@ LessonXXXIVUpperA=\relative c''{
   \clef treble
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     f8-5_\p
     <<
       {
@@ -57,7 +57,7 @@ LessonXXXIVLowerA=\relative c'{
   \time 2/4
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8
     r \change Staff = "upper" \stemDown <f d>_2_4[-\tweak #'stencil ##f \p <g ees>_1_3] \change Staff = "lower" \setFingeringRight <f,-5>|
     \stemNeutral <d' bes>-4-1 r r <f, a,>|<f bes,>4 d8 bes|f' f,4 fis8|g g'( f[ ees])|

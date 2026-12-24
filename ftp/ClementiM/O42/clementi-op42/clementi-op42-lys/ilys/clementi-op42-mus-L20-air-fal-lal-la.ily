@@ -9,7 +9,7 @@ LessonXXUpper= \relative c''{
   \clef treble
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     g8-1|d'-.-5[ d-.-5 b-.-3 b-.-3]|
     g-.-1 g-. g32 a b16 r8|
     c-.-4[ c( b) g-.]|
@@ -48,7 +48,7 @@ LessonXXLower= \relative c'{
   \clef bass
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8|
     g16-4 d'-1 b-2 d  g, d' b d|
     g,-4 d' b d  g,-4 d' b d|

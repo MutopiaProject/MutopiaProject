@@ -9,7 +9,7 @@ LessonXXXIXUpperVoltaA= \relative c'''{
   \clef treble
   \tempo "Presto" 4=145 \hideTempo
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 2 4) a8-5\( fis-4
+    \partial 4 a8-5\( fis-4
     d-2 a-1 fis'-4 d-2 a'-5 fis-4\)
     cis-2\( a-1 e'-4 cis-2 g'-5 e-4\)|
     cis-2 a-1 g-2 a-3 cis-5 a-3|
@@ -86,7 +86,7 @@ LessonXXXIXLowerVoltaA=\relative c'{
   \time 3/4
   \clef bass
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4) r4
+    \partial 4 r4
     <<
       {
         <a >2<a>4
