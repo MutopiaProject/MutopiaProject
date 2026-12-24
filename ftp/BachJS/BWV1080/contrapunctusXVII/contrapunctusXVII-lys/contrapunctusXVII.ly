@@ -7,7 +7,6 @@
 global = {
 
   \time 2/2 \key d \minor
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
   \override TupletBracket #'transparent = ##t
   %\set Staff.midiInstrument = "harpsichord"
 }
