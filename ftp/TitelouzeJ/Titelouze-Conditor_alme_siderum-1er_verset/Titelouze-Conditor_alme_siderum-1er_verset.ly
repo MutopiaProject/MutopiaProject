@@ -96,12 +96,10 @@ stu = { \change Staff = "dessus" }
   between-system-padding = 4\mm
   between-system-space = 20\mm
   indent = 2\cm
-  head-separation = 0\mm
   %%$foot-separation = 4\mm
   page-top-space = 10\mm
   %%$bottom-margin = 6\mm
   top-margin = 5\mm
-  foot-separation = -8\mm
   tagline = ##t
   ragged-bottom = ##f
   ragged-last-bottom = ##f
@@ -238,7 +236,7 @@ tenor = \relative do' {
   mi\breve mi2\rest mi2 ~
   mi2 re2 do1 si2 la2
   mi'2 re2 do2 si2 la2. si8 la8
-  \once \override Script #'extra-offset = #'(0 . 1.3) sold\breve.^\fermata
+  sold\breve.^\fermata
 }
 
 basse = \relative do {
@@ -266,7 +264,7 @@ basse = \relative do {
   sol\breve sol1
   fa1 mi re
   %% 20 :
-  #(BogenKurve -1.2 #f) mi\breve. ~
+  mi\breve. ~
   mi\breve. ~
   mi\breve. ~
   mi\breve. ~
@@ -365,7 +363,6 @@ bassemidi = \relative do {
 \score {
   <<
     \context PianoStaff <<
-      \override PianoStaff.VerticalAlignment #'forced-distance = #14
       \context Staff = "dessus" <<
         \global
         \clef violin

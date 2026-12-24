@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 leggiero = \markup { \large \italic "leggiero" }
@@ -7,7 +7,7 @@ ms = \markup { \large \italic "m.s." }
 ten = \markup { \large \italic "ten." }
 nonLegato = \markup { \large \italic "non legato" }
 marc = \markup { \large \italic "marcato" }
-markupFermata = \markup { \musicglyph #"scripts.dfermata" }
+markupFermata = \markup { \musicglyph "scripts.dfermata" }
 
 adjustMs = {
   \once \override TextScript.X-offset = #-3.5
@@ -30,8 +30,8 @@ globalAndante = {
   \omit TupletNumber
   \override TupletBracket.bracket-visibility = ##f
   \set subdivideBeams = ##t
-  \set baseMoment = #(ly:make-moment 1/8)
-  \set beatStructure = #'(3 3 3 3)
+  \set beatBase = #1/8
+  \set beatStructure = 3,3,3,3
 }
 
 upperAndante = \relative c'' {
@@ -180,7 +180,7 @@ upperAndante = \relative c'' {
   | \tag #'layout { <e' e'>4 \sf ~ q8 r8 r4 r8. <e, e'>16 \< }
   \tag #'midi   { <e' e'>4 -> \f ~ q8 \mf r8 r4 r8. <e, e'>16 \p \< }
   | <e' e'>4 \sf ~ q8 r8 r2
-  | R1 \fermataMarkup
+  | R1 \fermata
   \break
   \bar "||"
 }

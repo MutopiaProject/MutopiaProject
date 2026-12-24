@@ -10,10 +10,8 @@ pianoRightPartII = \relative c' {
   \noTupletBracket
 
   \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \override Staff.Rest #'staff-position = #0
 
   % 1st Voice
-  \pageBreak
 
   \voiceOne
   <<

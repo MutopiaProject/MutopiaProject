@@ -30,7 +30,6 @@ global =  {
 
 staffUp = {
   \context Staff = "up"   \stemDown\tieDown
-  \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-1 . 1)
 }
 staffDown = {
   \context Staff = "down"   \stemUp\tieUp
@@ -121,7 +120,7 @@ alto =  \context Voice = "two"   \relative do' {
   re8[ do] si[ do] re4 si |
   mi4 fa mi la |
   si4 do2 si4 |
-  si4\rest do2 sib4 |
+  r4 do2 sib4 |
   la4 sib la si |
   %%10:
   do4. si8 la[ sol] la4 |
@@ -270,7 +269,7 @@ choral=\lyricmode{
   Ve- --  -ni Cre- -- \skip 1  -a- -- -tor \skip 1 Spi- -- \skip 1 \skip 1 -ri- -- -tus:
   Men- -- \skip 1 -tes tu- -- -o- -- -rum \skip 1 vi- -- \skip 1 -si- -- -ta,
   Im- -- -ple- \skip 1 su- -- \skip 1 -per- -- \skip 1 -na gra- -- \skip 1 -ti- -- -a,
-  Qu\ae \skip 1 tu cre- -- \skip 1 -a- --  -sti \skip 1 \skip 1 pe- -- -cto- -- -ra.
+  Quæ \skip 1 tu cre- -- \skip 1 -a- --  -sti \skip 1 \skip 1 pe- -- -cto- -- -ra.
 }
 
 \score {
@@ -287,7 +286,6 @@ choral=\lyricmode{
         \context Staff = "down" <<
           \global
           \clef bass
-          \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-2 . 2)
           \set Staff.midiInstrument = "Church organ"
           \tenor
           \basso

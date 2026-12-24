@@ -15,8 +15,6 @@ pianoRightPartIV = \relative c' {
   \override PianoStaff.NoteCollision #'merge-differently-dotted = ##t
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
-  \pageBreak
-
   % 1st Voice
   \voiceOne
   <<
@@ -37,7 +35,7 @@ pianoRightPartIV = \relative c' {
       | g2~ g4 c,
       | <e g>8 r <d g> r <e g> r \times 2/3 { g f e }
       | <d g> r <e g> r <f g> r g4
-      | <c, g'>8 r <f b> r <g c> r c4 \pageBreak
+      | <c, g'>8 r <f b> r <g c> r c4
       | <c, a' c>8. <f g>16 <e g>8. <f a>16 <f b>4 <f g>
       | <g c>8 r <e g> r g8. a16 <c, a'>4
       | <a' d>8 r <f a> r a8. b16 b4
@@ -50,7 +48,7 @@ pianoRightPartIV = \relative c' {
       | <c, e c'> r <c g' bes> r <c f a> r \times 2/3 { c' bes a }
       | f4 e~ e a
       | e d~ d g
-      | d g2 a4 \pageBreak
+      | d g2 a4
       | <f a>8. <d a'>16 <d bes'>8. <cis g'>16 <d f>4 \times 2/3 { a'8 bes g }
       | d'2~ d8 r g,8. fis16
       | b4~ \times 2/3 { b8 c d } e r c8. b16
@@ -63,7 +61,7 @@ pianoRightPartIV = \relative c' {
       | a8. c16 bes2 c8. e16
       | <f, c' f>4 c' d2~
       | d4 d c bes~
-      | bes bes c2~ \pageBreak
+      | bes bes c2~
       | c4 c bes a~
       % Takt 40
       | a f a8. c16~ c4~

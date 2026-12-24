@@ -1,8 +1,7 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 \include "shape-tie-column.ily"
-\include "multi-mark-engraver.ily"
 
 pocoCresc = \markup { \whiteout { \italic "poco a poco più cresc." } }
 senza = \markup \large \italic "senza espressione"
@@ -10,10 +9,9 @@ fener = \markup { \dynamic "f" \italic "energico" }
 
 forceShiftBack = \override NoteColumn.force-hshift = #-9.5
 forceShiftOn = \override NoteColumn.force-hshift = #1.2
-tieAdjust = \once \override Tie.Y-offset = #0.5
 ignoreClash = \override NoteColumn.ignore-collision = ##t
 omitDynamics = \once \omit Staff.DynamicText
-noDash = \override DynamicTextSpanner #'dash-period = #-1.0
+noDash = \override DynamicTextSpanner.dash-period = #-1.0
 
 staffUp = \change Staff = "up"
 staffDown = \change Staff = "down"
@@ -23,19 +21,9 @@ adjustOctaveTie =
                     ( () )
                     ( ((-0.5 . -0.5) (0 . -1) (0 . -1.5) (.7 . -1.7)) ) )
 
-markDown =
-#(define-music-function (parser location text) (markup?)
-   (make-music 'MarkEvent
-               'direction DOWN
-               'label text))
-
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
-  \mark \markup { \musicglyph #"scripts.ufermata" }
-}
-
-lastFermataDown = {
-  \markDown \markup { \musicglyph #"scripts.dfermata" }
+  \mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 allegroUpper = \relative c' {
@@ -270,13 +258,13 @@ allegroLower = \relative c {
   | \acciaccatura { d8 } <d f bf d>2 bf'
   |
   <<
-    { \acciaccatura { \slurDown ef,8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
+    { \acciaccatura { ef,8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
     \\
     { s2 bf' }
   >>
   | <bf, f' bf>2 <g ef' g>
   <<
-    { \acciaccatura { \slurDown ef'8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
+    { \acciaccatura { ef'8 } <ef bf' ef>2 ( <d d'>4 <c c'> ) }
     \\
     { s2 bf' }
   >>
@@ -317,8 +305,8 @@ allegroLower = \relative c {
   >>
   | <af af'>1
   | <g g'>1
-  | \acciaccatura { \tieAdjust <ef, ef' ~>8 } <ef ef' g bf ef g>1
-  | \acciaccatura { \tieAdjust <ef ef' ~>8 } <ef ef' f bf d f>1
+  | \acciaccatura { <ef, ef' ~>8 } <ef ef' g bf ef g>1
+  | \acciaccatura { <ef ef' ~>8 } <ef ef' f bf d f>1
 
   \barNumberCheck #24
   |
@@ -339,7 +327,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
+      \voiceThree \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
     }
   >>
@@ -354,7 +342,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
+      \voiceThree \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
     }
   >>
@@ -483,7 +471,6 @@ allegroLower = \relative c {
   \clef bass
   | f16 ef d c bf af g f ef d c bf af g f ef
   | d16 c bf af g f ef d c r r8 r4
-  \lastFermataDown
 }
 
 allegroGlobal = {

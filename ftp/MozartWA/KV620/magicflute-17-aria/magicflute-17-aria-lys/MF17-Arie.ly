@@ -49,7 +49,7 @@ oboe = \relative c'' {
   d8 r r r4 r8 |
   r2. |
   a'4\f( ees8) d r r |
-  r2.*7 |
+  R2.*7 |
   r4 r8 bes16\p( c d ees f g) |
   % 2
   aes4\mf( b,8)\p r4 r8 |

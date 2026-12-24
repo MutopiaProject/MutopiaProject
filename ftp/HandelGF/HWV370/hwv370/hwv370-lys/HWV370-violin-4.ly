@@ -10,9 +10,9 @@ violinPartIV = \relative c' {
   \once \override TextScript #'padding = #4
   \set tupletSpannerDuration = #(ly:make-moment 1 4)
 
-  | \partial 8 c'8^\markup { \hspace #-13 \large \bold "Allegro" }
+  \partial 8 c'8^\markup { \hspace #-13 \large \bold "Allegro" }
   | \times 2/3 { f e f f e f g f g } c,8. c16
-  | \noTupletNum \times 2/3 { g'8 f g g f g a g a } c,8. c16
+  | \times 2/3 { g'8 f g g f g a g a } c,8. c16
   | \times 2/3 { a'8 g a  a g a } bes8. c,16 \times 2/3 { bes'8 a g }
   | \times 2/3 { a bes a g a f e f g } c,8. c16
   | \times 2/3 { f8 e f } c8. c16 \times 2/3 { f8 e f } f,8. f16

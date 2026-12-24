@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 sfcrescsf = #(make-dynamic-script #{
@@ -10,7 +10,6 @@ cres = \markup { \large { \italic "cresc." } }
 
 forceShiftOn = \override NoteColumn.force-hshift = #1.2
 forceShiftOff = \override NoteColumn.force-hshift = #0
-adjustSf = \once \override DynamicText.X-offset = #-1.8
 adjustSfTwo = \once \override DynamicText.X-offset = #0.7
 adjustSlur = \shape #'((0 . 0) (0 . 0) (0 . 0.5) (0 . 0.5)) Slur
 
@@ -37,7 +36,7 @@ upperAllegroBrio = \relative c' {
   | << { g8 af g df' } \\ { \forceShiftOn g,4 \sf g \sf } >>
   | << { g8 af g f' } \\ { \forceShiftOn g,4 g } >>
   | << { g8 af g df' } \\ { \forceShiftOn g,4 g } >>
-  | \adjustSf g4 \sfcrescsf g
+  | g4 \sfcrescsf g
 
   \barNumberCheck #16
   | g4 \sf g \sf
@@ -51,7 +50,7 @@ upperAllegroBrio = \relative c' {
 
   \barNumberCheck #24
   | << { a8-^ [ \sf d bf-^ \sf ef ] } \\ { a,8 r bf r } >>
-  | \acciaccatura { \slurUp f'''8 } <e c e,>8 \ff r
+  | \acciaccatura { f'''8 } <e c e,>8 \ff r
   \acciaccatura { \slurUp ef8 } <df af f> r
   | \acciaccatura { \slurUp d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
@@ -60,9 +59,9 @@ upperAllegroBrio = \relative c' {
   | \acciaccatura { \slurUp d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
   \clef bass
-  | \acciaccatura { \slurUp f8 } <e c e,>8 r
+  | \acciaccatura { f8 } <e c e,>8 r
   \acciaccatura { \slurUp ef8 } <df af f> r
-  | \acciaccatura { \slurUp d8 } <c fs, d>8 r
+  | \acciaccatura { d8 } <c fs, d>8 r
   \acciaccatura { \slurUp c8 } <bf g bf,> r
   \clef treble
   | << { g8-^ [ \sf c af-^ \sf df ] } \\ { g,8 r af r } >>
@@ -71,11 +70,11 @@ upperAllegroBrio = \relative c' {
   | << { a8-^ [ \sf d bf-^ \sf ef ] } \\ { a,8 r bf r } >>
   | <c e g c>8 r <g' c e g>4
   | <g c e g>4 q
-  | \acciaccatura { \slurUp <af af'>8 } <g g'>8 r <c, e g c>4
+  | \acciaccatura { <af af'>8 } <g g'>8 r <c, e g c>4
   | <d f af d>4 ~ q8 r
   | <c e g c>8 r <g' c e g>4
   | <g c e g>4 q
-  | \acciaccatura { \slurUp <a a'>8 } <g g'>8 r <c, e g c>4
+  | \acciaccatura { <a a'>8 } <g g'>8 r <c, e g c>4
 
   \barNumberCheck #40
   | <d fs a d>4 ~ q8 r

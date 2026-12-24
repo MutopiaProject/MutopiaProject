@@ -1,5 +1,5 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 simile = \markup { \large \italic "simile" }
@@ -108,7 +108,6 @@ menoUpper = \relative c'' {
 }
 
 menoLower = \relative c, {
-  \tupletUp
   | \tuplet 3/2 { <g bf ef g>2 <ef'' g> <g,, g'> }
   | \tuplet 3/2 { <ef'' g>2 <g,, bf ef g> <ef'' g> }
   \tupletOff
