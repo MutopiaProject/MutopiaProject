@@ -507,7 +507,7 @@ dynamics = {
   %61-65
   s1. | s2. s4 s2^\markup { \halign #-0.9 dolce } |
   s1. | s2. s8*5\< s8\! |
-  s16 \once \override Hairpin #'extra-offset = #'(-1.5 . 2) s\> s8 s2\! s2. |
+  s16 s\> s8 s2\! s2. |
 
   %66-70
   s1. | s^\markup { cresc. } |
@@ -516,7 +516,7 @@ dynamics = {
 
   %71-75
   s1.\sf | s2.\f s8*5\< s8\! |
-  s2.\sf \once \override Hairpin #'extra-offset = #'(1.6 . 2) s8*4\> s8\! s | s1. |
+  s2.\sf s8*4\> s8\! s | s1. |
   s2 s4^\markup { dim. } s2. |
 
   %76-80
