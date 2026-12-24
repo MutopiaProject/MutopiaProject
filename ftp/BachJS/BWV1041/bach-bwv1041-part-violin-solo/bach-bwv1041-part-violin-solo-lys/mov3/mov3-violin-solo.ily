@@ -50,7 +50,7 @@
   | e8\open\(( a-3) d,-.\) e-4( b) c! a\open\(( c-1 e)
   | d8-.\upbow\) f16( e d c) b8-.-1 d16( c b a\open) gis8-.-2 b16\( a gis-3 fis
   \mbreak
-  | e4.~ e16\) fis\(( gis \scriptUnderSlur a\open b c d8) \undo\scriptUnderSlur e16\upbow( d c b)\)
+  | e4.~ e16\) fis\(( gis a\open b c d8) e16\upbow( d c b)\)
   | c8\(( e) b-.\) c( gis) a-.-4 e( a-4 c)
   | d,8\open( fis-3 a\open) c( fis) a-. c,-.\upbow\( d16( c b a\))
   \mbreak
