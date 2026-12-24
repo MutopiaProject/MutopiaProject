@@ -49,9 +49,6 @@
 \opusPartSpecs #`((basse-continue "Basse continue" ()
                                   (#:notes "basse" #:clef "bass" #:score-template "score-basse-continue")))
 
-\layout {
-  \context { \Score \override VerticalAlignment #'max-stretch = ##f }
-}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {
   \paper { #(define page-breaking ly:minimal-breaking) }

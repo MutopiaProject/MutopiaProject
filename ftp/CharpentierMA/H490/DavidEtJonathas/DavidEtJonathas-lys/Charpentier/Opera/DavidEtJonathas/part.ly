@@ -54,9 +54,6 @@
                   (basse "Basse" () (#:notes "basse" #:clef "bass"))
                   (voix "Parties vocales" () (#:score "score-voix")))
 
-\layout {
-  \context { \Score \override VerticalAlignment #'max-stretch = ##f }
-}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bookpart {
   \paper { #(define page-breaking ly:minimal-breaking) }
