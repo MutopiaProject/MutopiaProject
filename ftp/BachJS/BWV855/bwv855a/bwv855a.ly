@@ -222,7 +222,7 @@ left =  {
     }
     \\ {
       \stemUp si,2 | si, si, | do8 r8 r4 s2 |
-      \stemDown si,2 mi,2
+      \stemDown si,2 <mi, mi>2
     }
   >>
 }
