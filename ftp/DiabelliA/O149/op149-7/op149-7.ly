@@ -88,7 +88,6 @@ primoMarciaDown =  {
   \clef treble
   \relative c'' {
     \set tupletSpannerDuration = #(ly:make-moment 1 4)
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       <e-3 g-1>2 <e g>
       <f-2 g-1>4 <f g> <e-3 g-1> <e g>
@@ -132,7 +131,6 @@ secondoMarciaUp =  {
   \time 4/4
   \clef bass
   \relative c' {
-    \set fingeringOrientations = #'(left)
     \accidentalStyle "modern"
     \set tupletSpannerDuration = #(ly:make-moment 1 4)
     \repeat volta 2 {
@@ -323,7 +321,6 @@ secondoTrioUp =  {
   \key ees \major
   \clef treble
   \relative c' {
-    \set fingeringOrientations = #'(left)
     \accidentalStyle "modern"
     \repeat volta 2 {
       <c-1 ees-3>8-. g'-. g-. g-. c,-1-. g'-. g-. g-.
