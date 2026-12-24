@@ -421,7 +421,7 @@ guitartwomelody =  \relative c'' {
   a2\glissando a'4 r
 }
 guitartwobass =  \relative c' {
-  \stemDown
+  \voiceTwo
   s1 e2 r
   \skip 1*22
   % 25
