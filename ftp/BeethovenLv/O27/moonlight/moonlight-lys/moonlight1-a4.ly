@@ -224,7 +224,6 @@ topsecondary =  \relative c'
     gis bis, dis	a' bis, dis	fis bis, dis |
     \stemUp
     r bis-4 dis-5
-    \stemDown
     gis,-2 bis-4 dis-5	a-1 bis dis	fis,-2 bis dis  | %29
     \stemNeutral
     \down
