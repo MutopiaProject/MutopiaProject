@@ -79,7 +79,7 @@ upper = \relative c' {
   <<
     { \forceShiftOn \slurAdjustTwo d2. ( \p | cs2. ) } % bar #16
     \\
-    { <e, _~ a ~ e' ^~> | q }
+    { <e, ~ a ~ e' ~> | q }
   >>
   |
   <<
