@@ -43,7 +43,7 @@ staffHarpsichord = \new PianoStaff {
         cs16 d e fs g8~ g16 e fs d cs d a d fs d cs d a d fs d c! d\break|
         b16 c d e f8~ f16 e ds e a e c' a gs a ds a fs'!8 b, a\noBreak|g16 b cs ds e fs g b a g fs e ds cs ds e fs g a fs e ds cs b|\break
         e g fs e a fs g b a g a fs g b a g fs e ds e fs b, a'8~\noBreak|a8 g r8 b,16 g fs e c'8 b r8 r8 a16 g fs e e'8|\break
-        ds8 r8 r8 e16 d cs b g' e fs d cs b e cs e d cs b cs as\noBreak|b4.~ b16 as b d cs e d8 b cs\prall d gs b|\break
+        ds8 r8 r8 e16 d cs b g' e fs d cs b e cs e d cs b cs as|b4.~ b16 as b d cs e d8 b cs\prall d gs b|\break
         d,4.~ d16 gs, a c b d c8 a b\prall c fs a\noBreak| c,4.~ c16 a b g fs g e b' c a g a fs c' d b a b|\break
         g d' e c b c a e' f d c d b8 g'4~ g16 c, f e d c \noBreak| b16 c b a g f e g f e d c b c d e f g a d c b a g |\break
         %page3
