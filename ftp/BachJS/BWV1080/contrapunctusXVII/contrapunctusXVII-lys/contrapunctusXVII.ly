@@ -333,7 +333,7 @@ TwoLeftRectus = \new Voice{
     c4 a a, r												%10
     r \times 2/3{b'8 c a} b4 r
     \times 2/3{r8 a, c e c e} a8[ gis16 fis e d c b]
-    a8[ c e a] <<{a,[ g' f e]}\new Voice{\stemDown a,4}>>
+    a8[ c e a] <<{a,[ g' f e]}\new Voice{\voiceTwo a,4}>>
     <<{\stemUp f'4 a}\new Voice{\stemDown d,2}>> \stemNeutral r8 c[ bes a]
     g[ bes d g] <<{g,[ f' e d]}\new Voice{\stemDown g,4}>>	%15
     <<{\stemUp e' g}\new Voice{\stemDown c,2}>> \stemNeutral r8 bes[ a g]
