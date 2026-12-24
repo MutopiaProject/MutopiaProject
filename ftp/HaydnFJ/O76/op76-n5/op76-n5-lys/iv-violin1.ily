@@ -78,10 +78,10 @@ violinIFourthMov =  \relative cis''' {
   | e8) d16( e fis8) d16( e
   | fis8) e16( fis gis8) fis16( gis
   | a8) fis16( gis a8) fis16( gis
-  | a8) gis16( a b8) \slurDown a16( b
+  | a8) gis16( a b8) a16( b
 
   % 70
-  | c2)\fz \slurNeutral
+  | c2)\fz
   | a
   | f'\fz
   | d4 r8 bes8\p

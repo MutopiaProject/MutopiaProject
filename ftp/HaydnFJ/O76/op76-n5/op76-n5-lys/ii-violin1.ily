@@ -57,8 +57,8 @@ violinISecondMov =  \relative cis' {
   | e'4(\f cis8. a16) b4( gis8. e16)
   | dis4(-\> e a gis)-\!
   | fis4.\( \acciaccatura a8 gis fis\)-. r b,,4\p
-  | \slurDown e( g b g8. e16)
-  | dis4( fis b fis8. d16) \slurNeutral
+  | e( g b g8. e16)
+  | dis4( fis b fis8. d16)
   | cis4( e a e8. c16)
   | b4(-\< g' fis e)-\!
   | d4.\(\f \acciaccatura fis8 e\) d4(-. d)-.
