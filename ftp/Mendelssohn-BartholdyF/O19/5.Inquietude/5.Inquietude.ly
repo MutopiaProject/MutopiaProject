@@ -34,9 +34,6 @@ dynShiftY = #(define-music-function (parser location padding) (number?)
                  \once \override DynamicLineSpanner #'padding = #$padding
                #})
 
-textShift = #(define-music-function (parser location x y) (number? number?)
-               #{ \once \override TextScript #'extra-offset = #(cons $x $y) #})
-
 tieShift = #(define-music-function (parser location position) (number?)
               #{ \once \override Tie #'staff-position = #$position #})
 
@@ -76,7 +73,7 @@ upper = \relative c' {
 
   \clef treble \key fis \minor \time 6/4 \partial 4
   \repeat volta 1 {
-    << { \textShift #-4 #1 cis4^\markup { \bold "Piano agitato" } } \\ { cis8 a } >>
+    << { cis4^\markup { \bold "Piano agitato" } } \\ { cis8 a } >>
 
     %Bars 1-5
     <<
@@ -196,7 +193,7 @@ upper = \relative c' {
   \revert Script #'extra-offset
 
   %46-50
-  \once \override TextScript #'font-size = #1 \textShift #-2.8 #0
+  \once \override TextScript #'font-size = #1
   gis^\markup { \bold "Agitato" } fis\) r fis,( b e! d4->) r8 \stemDown a( gis cis |
   \stemNeutral gis' fis) r fis,( b e! d4->) r8 a( gis cis |
   \stemUp b4) r8 b,( e ais b4) \stemNeutral r8 b,\( \override Script #'extra-offset = #'(0.2 . 1.8) e-> ais |
@@ -507,7 +504,7 @@ dynamics = {
 
   %56-60
   s | s |
-  \textShift #-0.7 #-2.5 s2.^\markup { \dynamic "p " cantabile } s2. | s1. |
+  s2.^\markup { \dynamic "p " cantabile } s2. | s1. |
   s |
 
   %61-65
@@ -516,7 +513,7 @@ dynamics = {
   s16 \once \override Hairpin #'extra-offset = #'(-1.5 . 2) s\> s8 s2\! s2. |
 
   %66-70
-  s1. | \textShift #-0.3 #-1.6 s^\markup { cresc. } |
+  s1. | s^\markup { cresc. } |
   s1.*2 |
   s2. s8*5\< s8\! |
 
