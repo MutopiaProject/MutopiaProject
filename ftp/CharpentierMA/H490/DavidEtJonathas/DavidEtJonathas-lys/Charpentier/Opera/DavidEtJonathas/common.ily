@@ -1,41 +1,41 @@
 saulMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Saül"))
 
 saulMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vbasse" (markup #:character-text "Saül" text)))
 
 pythonisseMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "La Pythonisse"))
 
 ombreMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "L'ombre de Samuel"))
 
 achisMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Achis"))
 
 achisMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vbasse" (markup #:character-text "Achis" text)))
 
 jonathasMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vdessus" "Jonathas"))
 
 jonathasMarkText =
-#(define-music-function (parser location text) (markup?)
+#(define-music-function (text) (markup?)
    (make-character-mark "vdessus" (markup #:character-text "Jonathas" text)))
 
 davidMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "David"))
 
 joadabMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vtaille" "Joadab"))
 
 #(define-markup-list-command (hshift-lines layout props amount args)
