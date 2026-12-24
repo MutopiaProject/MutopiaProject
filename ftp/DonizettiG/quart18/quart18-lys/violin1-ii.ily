@@ -215,7 +215,7 @@ violinISecondMov =  \relative e' {
   b16.[(\trill  a32)]  g16.[(\trill  fis32)]
   |  e16[( g'32  fis)]  e16.[(\trill  d32)]
   c16.[(\trill  b32)]  a16.[(\trill  g32)]
-  | \stemDown  fis32[( a c d]  es[ c a  fis)]  g[( b! d g]  b[ f d  b)] \stemNeutral
+  | fis32[( a c d]  es[ c a  fis)]  g[( b! d g]  b[ f d  b)]
 
   % 110
   % [R] There is a mistake here!
