@@ -3806,7 +3806,6 @@ links =  \context Staff \relative c{
   <f! f'!>-\markup { \finger 5 - \finger 4 }       % TAKT 64
   #(Text 3 5.2 #t)
   <e e'>-\markup { \finger 1 - \finger 5 } ~       % TAKT 65
-  #(Text 3 1.7 #f)
   <e' e'>-\markup { \finger 5 - \finger 4 }        % TAKT 66
   d-\markup { \finger 5 - \finger 2 }              % TAKT 67
   <g, g'>                                          % TAKT 68

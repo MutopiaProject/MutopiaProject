@@ -3257,7 +3257,6 @@ rechts = \context Staff \relative c'{
   -4%F
   % ---- 2. Gruppe:
   \rauf
-  #(Text 0 -1.3 #t)
   e%N
   -5%F
   -\cresc
@@ -3822,7 +3821,6 @@ links =  \context Staff \relative c{
   <f! f'!>-\markup { \finger 5 - \finger 4 }       % Takt 64
   #(Text 3 5.2 #t)
   <e e'>-\markup { \finger 1 - \finger 5 } ~       % Takt 65
-  #(Text 3 1.7 #f)
   <e' e'>-\markup { \finger 5 - \finger 4 }        % Takt 66
   d-\markup { \finger 5 - \finger 2 }              % Takt 67
   <g, g'>                                          % Takt 68
