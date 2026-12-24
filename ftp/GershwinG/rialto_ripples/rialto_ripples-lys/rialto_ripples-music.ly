@@ -321,7 +321,7 @@ guitartwomelody =  \relative c'' {
   f e4 d8 ~ d cis, d dis
   e d4 c8 <c c,>4 <d d,>
   <dis dis,> <dis dis,> <e e,> <d e,>
-  <c e, a,> \stemDown a-> \stemNeutral bes-> b->
+  <c e, a,> a-> bes-> b->
   % 37
   a'8 c,4 gis'8 ~ gis b, gis'4
   g?8 bes,4 f'8 ~ f a, f'4
