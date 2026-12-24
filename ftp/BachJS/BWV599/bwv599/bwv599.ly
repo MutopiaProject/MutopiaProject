@@ -51,12 +51,10 @@ global = {
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 18.7)
 halsup = {
-  \stemUp
-  \tieUp
+  \voiceOne
 }
 halsdown = {
-  \stemDown
-  \tieDown
+  \voiceTwo
 }
 staffup = {
   \change Staff = "right" \halsdown
