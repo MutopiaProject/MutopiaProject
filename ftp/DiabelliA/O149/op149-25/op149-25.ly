@@ -52,7 +52,6 @@ primoUp =  {
     \override Score.OttavaBracket   #'padding = #2
     \ottava #1
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       c16(-3 d b c) a8-. r c16(-3 d b c) a8-. r
       d16(-4 e c d) b8-. r d16(-4 e c d) b8-. r
@@ -84,7 +83,6 @@ primoDown =  {
   \key c \major
   \relative c'' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(down)
     \repeat volta 2 {
       c8[-3 b-. a]-. r c[-. b a]-. r
       d[-2 c-. b]-. r d[-. c-. b]-. r
@@ -124,7 +122,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       e8[-3-. d-2-. c]-1-. r e[-. d-. c]-. r
       b[-4-. a-3-. gis]-.-2 r b[-. a-. gis]-. r
@@ -156,7 +153,6 @@ secondoDown =  {
   \key c \major
   \relative c {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       a4-3 r8 e'8-. a,4 r8 e'-.
       e,4 r8 e'-. e,4 r8 e'-.
