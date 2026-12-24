@@ -778,10 +778,10 @@ dynamics = {
   s1\f | s2 s\cresc |\break
   s1*2 | \dyn -1.5 s1\ff |
   s1 | s\f | s | \break | s1*3 |\break
-  s1\f | \noBreak
+  s1\f |
   \once \override DynamicText.Y-offset = -4
   \dyn #'(0.3 . 0)
-  s8\ff \dyn -1 s\p \< s2. | \noBreak s1\! |
+  s8\ff \dyn -1 s\p \< s2. | s1\! |
 
   % page 6 | m. 72 - 86
   s2\ff s8 s\< s s\! | s2 s8 s\< s s\!|  s1 | s |
