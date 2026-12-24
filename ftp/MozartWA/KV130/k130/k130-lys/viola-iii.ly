@@ -56,7 +56,7 @@ violaThirdMov =  \relative c' {
     | r b\p b
     | r a' a
     | r as as
-    | a! a\crescTextCresc a
+    | a! <>\cresc a a
     | g\f g f
     | <c, g' e'>2
   }
