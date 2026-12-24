@@ -114,7 +114,7 @@ global = {
         f,2 e,
         f,1
         g, ~
-        \stemUp \slurDown g,2 g,^\mordent \voiceTwo
+        \voiceOne \slurDown g,2 g,^\mordent \voiceTwo
         c,1_\markup { \finger "4-5"}
       }
     >>
