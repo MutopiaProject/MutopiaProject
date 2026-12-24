@@ -38,7 +38,6 @@ primoUp =  {
     \override Score.OttavaBracket   #'padding = #2
     #(set-octavation 1)
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
     <c-1 e-3 g-5>2 <c e g>4 <c e g>4
     <d-2 f-4 g-5>4.(\arpeggio f8 d4) r
     <d f g>2 <d f g>4 <d f g>
@@ -94,7 +93,6 @@ primoDown =  {
   \key c \major
   \relative c'' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     <c-5 e-3 g-1>2 <c e g>4 <c e g>4
     <d-4 f-2 g-1>4.(\arpeggio f8 d4) r
@@ -164,7 +162,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     % First line
 
@@ -230,7 +227,6 @@ secondoDown =  {
   \key c \major
   \relative c, {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     % First line
 
