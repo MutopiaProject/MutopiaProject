@@ -1,13 +1,13 @@
 \score {
   \new StaffGroupNoBar <<
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \new Staff << \global \clef "dessus" \includeNotes "dessus" >>
       \new Staff << \global \clef "haute-contre" \includeNotes "haute-contre" >>
       \new Staff << \global \clef "taille" \includeNotes "taille" >>
       \new Staff << \global \clef "quinte" \includeNotes "quinte" >>
       \new Staff << \global \clef "basse" \includeNotes "basse" >>
     >>
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \new Staff \withLyrics <<
         \global \clef "vdessus" \includeNotes "voix-dessus"
       >> \includeLyrics "paroles1"
@@ -27,5 +27,5 @@
     >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 160 4) } }
+  \midi { \tempo 4 = 160 }
 }

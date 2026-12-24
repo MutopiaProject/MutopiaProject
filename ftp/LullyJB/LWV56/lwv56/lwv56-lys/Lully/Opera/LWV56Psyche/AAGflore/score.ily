@@ -6,8 +6,8 @@
         \characterName \markup Flore
         \global \clef "vbas-dessus" \includeNotes "flore"
       >>
-      \lyricsto "flore" \new Lyrics \includeLyrics "paroles1"
-      \lyricsto "flore" \new Lyrics \includeLyrics "paroles2"
+      \new Lyrics \lyricsto "flore" { \includeLyrics "paroles1" }
+      \new Lyrics \lyricsto "flore" { \includeLyrics "paroles2" }
     >>
     \new Staff <<
       \global \clef "basse" \includeNotes "basse"
@@ -15,5 +15,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }
+  \midi { \tempo 4 = 144 }
 }

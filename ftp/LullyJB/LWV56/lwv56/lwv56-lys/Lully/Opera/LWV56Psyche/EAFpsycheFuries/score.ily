@@ -29,5 +29,5 @@
     >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 102 4) } }
+  \midi { \tempo 4 = 102 }
 }

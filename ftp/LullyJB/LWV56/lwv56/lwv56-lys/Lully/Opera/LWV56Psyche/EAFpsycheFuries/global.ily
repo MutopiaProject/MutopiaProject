@@ -1,6 +1,6 @@
 \oldKey re \minor
 \newKey sib \major
-\override Score.MetronomeMark #'transparent = ##t
+\override Score.MetronomeMark.transparent = ##t
 \tempo 4 = 102
 \time 4/4 s1*2
 \time 3/4 s2.

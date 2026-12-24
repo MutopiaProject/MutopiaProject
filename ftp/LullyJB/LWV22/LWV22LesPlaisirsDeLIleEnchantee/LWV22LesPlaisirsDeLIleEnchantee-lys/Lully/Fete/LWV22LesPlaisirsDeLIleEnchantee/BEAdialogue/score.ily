@@ -5,8 +5,8 @@
       \remove "Clef_engraver"
       \remove "Key_signature_engraver"
       \remove "Bar_engraver"
-      \override StaffSymbol #'stencil = ##f
-      \override StaffSymbol #'line-count = #1
+      \override StaffSymbol.stencil = ##f
+      \override StaffSymbol.line-count = #1
     }
     {
       \characterName \markup { \smallCaps Moron \hspace #8 }
@@ -22,5 +22,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

@@ -49,23 +49,23 @@
                                                                                             (make-justified-lines-markup-list (cons indentation args)))))))
 
 tocJournee =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (increase-rehearsal-major-number)
-   (add-page-break parser)
-   (add-toc-item parser 'tocActMarkup title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocActMarkup title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
    (*act-title* title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a." (string-upper-case (*act-title*)))
     #f)
    (make-music 'Music 'void #t))
 
 tocSpectacle =
-#(define-music-function (parser location title) (string?)
-   (add-toc-item parser 'tocSceneMarkup title)
+#(define-music-function (title) (string?)
+   (add-toc-item (*parser*) 'tocSceneMarkup title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a, ~a."
             (string-upper-case (*act-title*))
             (string-upper-case title))
@@ -73,13 +73,13 @@ tocSpectacle =
    (make-music 'Music 'void #t))
 
 tocPartie =
-#(define-music-function (parser location title) (string?)
-   (add-toc-item parser 'tocBoldPieceMarkup title)
+#(define-music-function (title) (string?)
+   (add-toc-item (*parser*) 'tocBoldPieceMarkup title)
    (make-music 'Music 'void #t))
 
 tocPiece =
-#(define-music-function (parser location title) (string?)
-   (add-toc-item parser 'tocPieceMarkup title)
+#(define-music-function (title) (string?)
+   (add-toc-item (*parser*) 'tocPieceMarkup title)
    (make-music 'Music 'void #t))
 
 %%%
@@ -113,9 +113,9 @@ tocPiece =
    (interpret-markup layout props (make-with-color-markup white arg)))
 
 satyreMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Satyre"))
 
 moronMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Moron"))

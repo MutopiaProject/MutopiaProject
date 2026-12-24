@@ -8,7 +8,7 @@
 %%% Paper size options:
 %%% letter: Letter book option
 %%% hardcover: Hardcover 210x273 book option
-%%% otherwise: A4
+%%% otherwise: the paper-size option, A4 by default
 
 #(set! paper-alist
        (cons '("hardcover" . (cons (* 209.55 mm) (* 273.1 mm)))
@@ -16,7 +16,8 @@
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'hardcover) (*paper-size* 'hardcover))
-       (else (*paper-size* 'a4)))
+       (else (*paper-size* (let ((size (ly:get-option 'paper-size)))
+                             (if (symbol? size) size (string->symbol size))))))
 
 #(set-default-paper-size (symbol->string (*paper-size*)))
 
@@ -24,11 +25,8 @@
 \paper {
   %% Page breaking
   #(define page-breaking ly:minimal-breaking)
-  page-limit-inter-system-space = ##t
-  page-limit-inter-system-space-factor = 1.4
 
   %% Margins, line width
-  page-top-space = #(* 5 mm)
   left-margin = 12\mm
   right-margin = 12\mm
   #(define line-width (- paper-width (* 24 mm)))
@@ -36,11 +34,11 @@
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 
-  between-system-space = 10 \mm
-  after-title-space = 5 \mm
-  before-title-space = 10 \mm
-  between-title-space = 2 \mm
-  between-system-padding = 4 \mm
+  obsolete-between-system-space = 10 \mm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
+  obsolete-after-title-space = 5 \mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)
+  obsolete-before-title-space = 10 \mm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
+  obsolete-between-title-space = 2 \mm  markup-markup-spacing.basic-distance = #(/ obsolete-between-title-space staff-space)
+  obsolete-between-system-padding = 4 \mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
 
 }
 
@@ -61,9 +59,8 @@
   \context {
     \Score
     \name Score
-    \override BarNumber #'padding = #2
-    \override InstrumentName #'space-alist = #'((left-edge extra-space . 2.0))
-    \override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
+    \override BarNumber.padding = #2
+    \override InstrumentName.space-alist = #'((left-edge extra-space . 2.0))
     \accepts "StaffGroupNoBar"
     skipBars = ##t
   }
@@ -73,8 +70,8 @@
     \description "Like StaffGroup, but without spanbar"
     \remove "Span_bar_engraver"
     \accepts "StaffGroupNoBracket"
-    \accepts "InnerStaffGroup"
-    \accepts "InnerChoirStaff"
+    \accepts "StaffGroup"
+    \accepts "ChoirStaff"
   }
   \context {
     \StaffGroup
@@ -89,26 +86,43 @@
   \context {
     \Staff
     \name Staff
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)
+    \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4)
     %% Figured bass
     figuredBassAlterationDirection = #RIGHT
-    \override BassFigureAlignment #'stacking-dir = #UP
-    \override BassFigureAlignmentPositioning #'direction = #DOWN
+    \override BassFigureAlignment.stacking-dir = #UP
+    \override BassFigureAlignmentPositioning.direction = #DOWN
   }
   RemoveEmptyStaffContext = \context {
     \Staff
-    \remove "Axis_group_engraver"
-    \consists "Hara_kiri_engraver"
-    \override Beam #'auto-knee-gap = #'()
-    \override VerticalAxisGroup #'remove-empty = ##t
-    \override VerticalAxisGroup #'minimum-Y-extent = #'(-4 . 4)
+    \override Beam.auto-knee-gap = #'()
+    \override VerticalAxisGroup.remove-empty = ##t
+    \override VerticalAxisGroup.minimum-Y-extent = #'(-4 . 4)
   }
   \context {
     \Staff
     \name SmallStaff
     \description "Staff with small notes"
     fontSize = #-2
-    \override StaffSymbol #'staff-space = #(magstep -2)
+    \override StaffSymbol.staff-space = #(magstep -2)
+  }
+}
+
+%% Custom staff groups in MIDI output
+\midi {
+  \context {
+    \Score
+    \accepts "StaffGroupNoBar"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBar
+    \accepts "StaffGroupNoBracket"
+    \accepts "StaffGroup"
+    \accepts "ChoirStaff"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBracket
   }
 }
 
