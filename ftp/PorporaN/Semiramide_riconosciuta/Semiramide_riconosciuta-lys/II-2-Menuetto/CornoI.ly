@@ -12,13 +12,13 @@
     g4 r r |
     f r r |
     e g d |
-    e2 r4 \bar ":|:"
+    e2 r4 \bar ":..:"
     R2.*3 |
     d4 r r |
     d r e |
     fis g2~ |
     g4 fis2 |
-    g r4 \bar ":|:"
+    g r4 \bar ":..:"
     c,8 g c4 e |
     d8 g, d'4 f |
     e8 f g4 a |

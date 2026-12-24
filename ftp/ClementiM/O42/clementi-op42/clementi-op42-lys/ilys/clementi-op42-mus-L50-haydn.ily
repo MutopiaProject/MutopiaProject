@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON L. Minuet by Haydn in C sharp minor.
@@ -9,16 +9,16 @@ global = { \key cis \minor \time 3/4 }
 tempoLegend = \markup { \right-align "Moderato" }
 fine = \markup { \left-align "Fine." }
 ten = \markup { \left-align \small "ten" }
-turnSharp = \markup { \override #'(baseline-skip . 1.5 ) \column { \center-align { \teeny \musicglyph #"accidentals.sharp" \musicglyph #"scripts.turn" }  } }
+turnSharp = \markup { \override #'(baseline-skip . 1.5 ) \column { \center-align { \teeny \musicglyph "accidentals.sharp" \musicglyph "scripts.turn" }  } }
 highThree = \markup { \override #'(baseline-skip . 1.3 ) \column { \left-align { \finger " 3" " " }  } }
-pushTextScriptLeft = \once \override Voice.TextScript #'extra-offset = #'(-1.9 . 0.0 )
-pushDynamicTextLeft = \once \override Voice.DynamicText #'extra-offset = #'(-0.4 . 0.0 )
-elongateStem = \once \override Stem #'length-fraction = #(magstep 0)
+pushTextScriptLeft = \once \override Voice.TextScript.extra-offset = #'(-1.9 . 0.0 )
+pushDynamicTextLeft = \once \override Voice.DynamicText.extra-offset = #'(-0.4 . 0.0 )
+elongateStem = \once \override Stem.length-fraction = #(magstep 0)
 liftFF = \markup { \left-align \column { \dynamic "ff" " " } }
-hideP = \tweak #'stencil ##f\p
-hideFF = \tweak #'stencil ##f\ff
+hideP = \tweak stencil ##f\p
+hideFF = \tweak stencil ##f\ff
 insertDaCapo = \markup { \left-align \large \bold "D.C. " }
-centerDC = \once \override Voice.TextScript #'extra-offset = #'(0.0 . -2.2 )
+centerDC = \once \override Voice.TextScript.extra-offset = #'(0.0 . -2.2 )
 
 nb = \noBreak
 

@@ -1,12 +1,12 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLIII: Prelude in C minor
 
 global = {\key c \minor  \time 2/2}
 
-pushFingerUp = \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.7 )
-pushFingerLeft = \once \override Voice.Fingering #'extra-offset = #'(-0.2 . -1.4 )
+pushFingerUp = \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.7 )
+pushFingerLeft = \once \override Voice.Fingering.extra-offset = #'(-0.2 . -1.4 )
 
 LessonXLIIIUpperPrelvoiceOne= \relative c''{
   \clef treble

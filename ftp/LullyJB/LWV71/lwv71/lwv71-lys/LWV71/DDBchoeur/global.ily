@@ -3,7 +3,7 @@
 \partial 2
 <<
   {
-    s2 s1*2 s2 \bar ":|"
+    s2 s1*2 s2 \bar ":|."
     s2 s1*16 s2 \bar "|."
   }
   %{

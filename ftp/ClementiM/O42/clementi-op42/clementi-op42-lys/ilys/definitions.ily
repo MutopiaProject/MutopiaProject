@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 
 %-----------------------------------------------------------------
 %Custom functions to add an upper tie between two text characters
@@ -19,13 +19,7 @@
                       (make-line-markup joined))))
 
 centermarkup = {
-  \once \override TextScript #'self-alignment-X = #CENTER
-  \once \override TextScript #'X-offset =#(ly:make-simple-closure
-                                           `(,+
-                                              ,(ly:make-simple-closure (list
-                                                                        ly:self-alignment-interface::centered-on-x-parent))
-                                              ,(ly:make-simple-closure (list
-                                                                        ly:self-alignment-interface::x-aligned-on-self))))
+  \once \override TextScript.self-alignment-X = #CENTER
 }
 
 trillFour= \markup { \up-tied-lyric \finger 4 \finger 5 }
@@ -64,81 +58,81 @@ locoFingering = \markup { \finger \concat { "3" \hspace #0.1 "2"\hspace #0.1 "3"
 
 sampleInvertedSwitch = \markup{ \left-align \override #'( baseline-skip . 1.5 ) \column { { \finger " 5" } \finger \concat { "3" \hspace #0.4 "2 "} \raise #-1 \rotate #-180 \char ##x2040 } }
 
-preTrill =  \once \override Staff.Script #'outside-staff-priority = #0
+preTrill =  \once \override Staff.Script.outside-staff-priority = #0
 
 
 %-----------------------------------------------------------------
 
-hideTimeSignature = \once \override Staff.TimeSignature #'stencil = ##f
+hideTimeSignature = \once \override Staff.TimeSignature.stencil = ##f
 forceClef = \set Staff.forceClef = ##t
-sameSizeClef = \override Staff.Clef #'full-size-change = ##t
-beamUp = \override Beam #'neutral-direction = #1
-beamDown = \override Beam #'neutral-direction = #-1
-beamFlat = \once \override Beam #'damping = #+inf.0
+sameSizeClef = \override Staff.Clef.full-size-change = ##t
+beamUp = \override Beam.neutral-direction = #1
+beamDown = \override Beam.neutral-direction = #-1
+beamFlat = \once \override Beam.damping = #+inf.0
 hideTempo = \set Score.tempoHideNote = ##t
-autoLineBreakOff= \override NonMusicalPaperColumn #'line-break-permission = ##f
-autoLineBreakOn= \override NonMusicalPaperColumn #'line-break-permission = ##t
+autoLineBreakOff= \override NonMusicalPaperColumn.line-break-permission = ##f
+autoLineBreakOn= \override NonMusicalPaperColumn.line-break-permission = ##t
 
-hideTuplet = \override TupletNumber #'stencil = ##f
-showTuplet = \override TupletNumber #'stencil = ##t
-hideTupletBracket = \override TupletBracket #'bracket-visibility = ##f
-showTupletBracket = \override TupletBracket #'bracket-visibility = ##t
+hideTuplet = \override TupletNumber.stencil = ##f
+showTuplet = \override TupletNumber.stencil = ##t
+hideTupletBracket = \override TupletBracket.bracket-visibility = ##f
+showTupletBracket = \override TupletBracket.bracket-visibility = ##t
 
-ignoreClashNote = \override NoteColumn #'ignore-collision = ##t
-ignoreClashNoteOnce = \once \override NoteColumn #'ignore-collision = ##t
-forceStemLeft = \once \override NoteColumn #'force-hshift = #-0.5
-forceStemRight = \once \override NoteColumn #'force-hshift = #0.5
-forceStemRightRight = \once \override NoteColumn #'force-hshift = #1.0
-forceStemLeftLeft = \once \override NoteColumn #'force-hshift = #-1.0
-lessScriptPriority = \once \override Script #'script-priority = #-100
-lessTextScriptPriority = \once \override TextScript #'script-priority = #-100
-lessFingerPriority = \once \override Fingering #'script-priority = #-100
-scriptRightOne = \once \override Script #'extra-offset = #'(0.3 . 0.0 )
-restRightOne = \once \override Voice.Rest #'extra-offset = #'(5.0 . 0.0 )
+ignoreClashNote = \override NoteColumn.ignore-collision = ##t
+ignoreClashNoteOnce = \once \override NoteColumn.ignore-collision = ##t
+forceStemLeft = \once \override NoteColumn.force-hshift = #-0.5
+forceStemRight = \once \override NoteColumn.force-hshift = #0.5
+forceStemRightRight = \once \override NoteColumn.force-hshift = #1.0
+forceStemLeftLeft = \once \override NoteColumn.force-hshift = #-1.0
+lessScriptPriority = \once \override Script.script-priority = #-100
+lessTextScriptPriority = \once \override TextScript.script-priority = #-100
+lessFingerPriority = \once \override Fingering.script-priority = #-100
+scriptRightOne = \once \override Script.extra-offset = #'(0.3 . 0.0 )
+restRightOne = \once \override Voice.Rest.extra-offset = #'(5.0 . 0.0 )
 hideKeyCancellation = \set Staff.printKeyCancellation = ##f
 setFingeringLeft = \set fingeringOrientations = #'(left)
 setFingeringRight = \set fingeringOrientations = #'(right)
 setFingeringDown = \set fingeringOrientations = #'(down)
 setFingeringUp = \set fingeringOrientations = #'(up)
-pushFingerLeft = \once \override Voice.Fingering #'extra-offset = #'(-0.2 . -1.4 )
-allowFingeringInStaff = \once \override Fingering #'staff-padding = #'()
-forceFingeringToStem = \override Fingering #'add-stem-support = ##t  % used in the context of polyphonic
-onceForceFingeringToStem = \once \override Fingering #'add-stem-support = ##t
-pushFingeringDown = \override Voice.Fingering #'extra-offset = #'(0.0 . -1.0 )
-pushFingeringUp =   \override Voice.Fingering #'extra-offset = #'(0.0 . 1.2 )
-revertFingeringOffset = \revert Voice.Fingering #'extra-offset
-revertFingeringPadding = \revert Fingering #'staff-padding
-hideAccidental = \once \override Voice.Accidental #'stencil = ##f
+pushFingerLeft = \once \override Voice.Fingering.extra-offset = #'(-0.2 . -1.4 )
+allowFingeringInStaff = \once \override Fingering.staff-padding = #'()
+forceFingeringToStem = \override Fingering.add-stem-support = ##t  % used in the context of polyphonic
+onceForceFingeringToStem = \once \override Fingering.add-stem-support = ##t
+pushFingeringDown = \override Voice.Fingering.extra-offset = #'(0.0 . -1.0 )
+pushFingeringUp =   \override Voice.Fingering.extra-offset = #'(0.0 . 1.2 )
+revertFingeringOffset = \revert Voice.Fingering.extra-offset
+revertFingeringPadding = \revert Fingering.staff-padding
+hideAccidental = \once \override Voice.Accidental.stencil = ##f
 connectArpeggios = \set Staff.connectArpeggios = ##t
 
-noteheadGreen = \override NoteHead #'color = #green
-noteheadBlue = \override NoteHead #'color = #blue
-noteheadRed = \override NoteHead #'color = #red
-noteheadMagenta = \override NoteHead #'color = #magenta
+noteheadGreen = \override NoteHead.color = #green
+noteheadBlue = \override NoteHead.color = #blue
+noteheadRed = \override NoteHead.color = #red
+noteheadMagenta = \override NoteHead.color = #magenta
 
-hidePiano = \tweak #'stencil ##f\p  %usage: must add as <note>-\hidePiano
-hideForte = \tweak #'stencil ##f\f  %usage: must add as <note>-\hidePiano
+hidePiano = \tweak stencil ##f\p  %usage: must add as <note>-\hidePiano
+hideForte = \tweak stencil ##f\f  %usage: must add as <note>-\hidePiano
 
 staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
-disallowCrossStaffBarLines = \override Staff.BarLine #'allow-span-bar = ##f
+disallowCrossStaffBarLines = \override Staff.BarLine.allow-span-bar = ##f
 
 setProportionalScore = {
-  \override Score.SpacingSpanner #'strict-note-spacing = ##t
-  \set Score.proportionalNotationDuration = #(ly:make-moment 1 16)
+  \override Score.SpacingSpanner.strict-note-spacing = ##t
+  \set Score.proportionalNotationDuration = #1/16
 }
 setProportionalScoreCortchet = {
-  \override Score.SpacingSpanner #'strict-note-spacing = ##t
-  \set Score.proportionalNotationDuration = #(ly:make-moment 1 18)
+  \override Score.SpacingSpanner.strict-note-spacing = ##t
+  \set Score.proportionalNotationDuration = #1/18
 }
 
 %{
 	Function to shorten slurs
 %}
-shapeSlur = #(define-music-function (parser location offsets) (list?)
+shapeSlur = #(define-music-function (offsets) (list?)
                #{
-                 \override Slur #'control-points = #(alter-slur-curve offsets)
+                 \override Slur.control-points = #(alter-slur-curve offsets)
                #})
 
 #(define ((alter-slur-curve offsets) grob)
@@ -167,9 +161,9 @@ shapeSlur = #(define-music-function (parser location offsets) (list?)
 	    c4( d)( e)( f)
 	    \shapeSlur #'(0.2 0 0 0 0 0 0 -0.2)
 	    c( d)( e)( f)
-	    \revert Slur #'control-points
+	    \revert Slur.control-points
 	    c( d)( e)( f)
 	}
 %}
 
-%To hide dynamics or other grobs, use "-\tweak #'stencil ##f"
+%To hide dynamics or other grobs, use "-\tweak stencil ##f"

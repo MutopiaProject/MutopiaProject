@@ -1,5 +1,5 @@
-\version "2.12.0"
-\relative {
+\version "2.26.0"
+\relative c' {
   \time 2/4
   \key b \minor
   \set Staff.midiInstrument = "trumpet"
@@ -22,14 +22,14 @@
       s2
       %% The following 11 lines are simply to put a turn and a sharp
       %% between the b and the a-sharp:
-      \once \override TextScript #'avoid-slur = #'outside
-      \once \override TextScript #'outside-staff-priority = ##f
+      \once \override TextScript.avoid-slur = #'outside
+      \once \override TextScript.outside-staff-priority = ##f
       b8(^\markup \tiny \override #'(baseline-skip . 1)
       {
         \halign #-4
         \center-column
         {
-          \musicglyph #"scripts.turn"
+          \musicglyph "scripts.turn"
           \sharp
         }
       }
@@ -70,7 +70,7 @@
   \tempo 8 = 80
   <b fs' d' as'>16(^\markup { \bold { Allegro con brio } } \ff\< b''32 fs'-.) e32( d cs b)\!
   fs( d fs gs) as16( b32 cs) |
-  b8--[\trill a16(\> r32 g-.)] fs8-.\p \times 4/6 { d'32\sf\>([ cs b a g fs)] } |
+  b8--[\trill a16(\> r32 g-.)] fs8-.\p \tuplet 6/4 { d'32\sf\>([ cs b a g fs)] } |
 
 %%%%% measure 12 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   <g e>32-.\p\< b( as b) <fs d>32-. b( as b) <e, cs>32-. b'( as b) <fs d>32-. b( as b)\! |
@@ -92,7 +92,7 @@
 
 %%%%% measure 21 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   <b d>16-.[ <g b>-.] <g b>-.[ <fs a>32( <e cs'>)]\> <fs a>16-.\noBeam
-  d32(\p\< e \times 8/9 { fs64 g a b c d e fs gs)\! } |
+  d32(\p\< e \tuplet 9/8 { fs64 g a b c d e fs gs)\! } |
   <a c,>32(\f b) c-. b-. <a c,>( fs) g-. a-. <g b,>( a) b-. a-.
   <g b,>( e) fs-. g-. |
 
@@ -116,7 +116,7 @@
   <g cs a,>16( <fs d'>) <fs a>(\> <d fs>) <cs e>8-. \! r16 cs-.\p^\markup { \italic { poco rit. } } |
   <d fs,>(\> <e g,>) <cs e,>( <b d,>) <as cs,>8-. \! r8 |
   <as' d, fs, b,>16([\ff\<^\markup { \italic { a tempo } } b32)] fs'-. b16-> \! a!32( g)
-  \times 4/6 { fs([ e d cs b a)] } \times 4/7 { g([ fs e d cs b as)] } |
+  \tuplet 6/4 { fs([ e d cs b a)] } \tuplet 7/4 { g([ fs e d cs b as)] } |
 
 %%%%% measure 31 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   b16-.\noBeam b,32( cs d fs as b) cs(\> d e d) \! <b d,>16-.\p r32 b-. |
@@ -124,7 +124,7 @@
 %%%%%%%% The following is to make the 'written-out' crescendo:
   \set crescendoText = \markup { \italic { poco a poco crescendo } }  %% sets words for the cresc.
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line		    %% stretches it out with dashes.
+  \override DynamicTextSpanner.style = #'dashed-line		    %% stretches it out with dashes.
 
   <cs as>32(\< fs) <b, gs>( fs') <cs as>( fs) <d b>( gs)
   <cs, a>( a') <d, b>( a') <e cs>( as) <fs d>( b) |
@@ -156,19 +156,19 @@
   <d, cs' fs>8 fs'16( es <fs b,>8) |
   <e b cs,>-.\> e16( ds <e as,>8) \! |
   \slurNeutral
-  <d b>8-.\noBeam \times 4/5 { b,32([ \< d e fs gs] } \times 4/6 { as[ b cs d e fs)]\! } |
+  <d b>8-.\noBeam \tuplet 5/4 { b,32([ \< d e fs gs] } \tuplet 6/4 { as[ b cs d e fs)]\! } |
   <g b, d, g,>8->\ff <b, d,>-.( <b g'>-.) |
   <bf' bf, ef, g,>-. g16( a bf8-.) |
-  \once \override Hairpin #'to-barline = ##f	% this is to make the < end AFTER the barline.
+  \once \override Hairpin.to-barline = ##f	% this is to make the < end AFTER the barline.
   <g b, d, g,>-.\pp\< d-.( <g b,>-.) |
   <bf bf, ef, g,>-. \! g16( a bf\> g) |
 
 %%%%% measure 47 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  <cs, e, a,>8-.\noBeam \! \times 4/5 { a32([\< b cs d e] } \times 4/5 { fs g a b \! cs) } |
+  <cs, e, a,>8-.\noBeam \! \tuplet 5/4 { a32([\< b cs d e] } \tuplet 5/4 { fs g a b \! cs) } |
   <d fs, a, d,>8-.\ff <a fs>-.( <d fs,>-.) |
   <cs es, gs, d>-. <g es>-.( <cs es,>-.) |
   <c e, g, d>-.\> a16( b <c e,>8-.) \! |
-  <a fs a, d,>8-.\p\noBeam \times 4/6 { d,,32([\< e fs g a b] } \times 4/6 { c d e fs g a) \! } |
+  <a fs a, d,>8-.\p\noBeam \tuplet 6/4 { d,,32([\< e fs g a b] } \tuplet 6/4 { c d e fs g a) \! } |
 
 %%%%% measure 52 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   \stemDown
@@ -184,7 +184,7 @@
 %%%%%%%% The following is to make the 'written-out' crescendo:
   \set crescendoText = \markup { \italic { crescendo } }  %% sets words for the cresc.
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line	%% stretches it out with dashes.
+  \override DynamicTextSpanner.style = #'dashed-line	%% stretches it out with dashes.
 
 %%%%% measure 59 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   <g b, e,>(\< fs) <g b,>-. |
@@ -200,7 +200,7 @@
 %%%%%%%% The following is to make the 'written-out' crescendo:
   \set crescendoText = \markup { \italic { poco a poco crescendo } }  %% sets words for the cresc.
   \set crescendoSpanner = #'text
-  \override DynamicTextSpanner #'style = #'dashed-line		    %% stretches it out with dashes.
+  \override DynamicTextSpanner.style = #'dashed-line		    %% stretches it out with dashes.
   ds\< fs)
 
   \slurNeutral
@@ -251,23 +251,23 @@
 
       <c a'>16([ <b g'>)] cs8*7/8(\noBeam \startTrillSpan
       \tiny							% makes the note small, as a grace note.
-      \once \override Stem #'stroke-style = "grace"		% puts slash through the stem.
+      \once \override Flag.stroke-style = "grace"		% puts slash through the stem.
       b8*1/8)\stopTrillSpan
       \normalsize
     }
     \\
     {
       e,8\noBeam
-      \once \override TrillSpanner #'direction = #-1		% puts trill below the note
+      \once \override TrillSpanner.direction = #-1		% puts trill below the note
       as8*7/8(\noBeam_\startTrillSpan
-      \once \override NoteColumn #'ignore-collision = ##t	% puts this note on top of voice1 grace note
-      \once \override NoteHead #'transparent = ##t		% make note head invisible
-      \once \override Stem #'transparent = ##t		% makes step invisible
+      \once \override NoteColumn.ignore-collision = ##t	% puts this note on top of voice1 grace note
+      \once \override NoteHead.transparent = ##t		% make note head invisible
+      \once \override Stem.transparent = ##t		% makes step invisible
       b8*1/8)\stopTrillSpan
 
     }
   >>
 
-  b8--\noBeam \times 8/14 { b,64( cs d e fs gs as b cs d e fs gs as) } |
+  b8--\noBeam \tuplet 14/8 { b,64( cs d e fs gs as b cs d e fs gs as) } |
   b8--\fermata \bar "|."
 }

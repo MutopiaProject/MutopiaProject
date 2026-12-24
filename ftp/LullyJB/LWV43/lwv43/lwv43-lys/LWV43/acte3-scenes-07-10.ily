@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Madame Jourdain, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Nicole."
   \texte \justify {
     Ma foi ! Madame, la curiosité m'a coûté quelque
@@ -57,7 +57,7 @@
   \scenePersonnages \justify {
     Cléonte, Covielle, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Nicole."
   \texte \justify {
     Ah ! Vous voilà tout à propos. Je suis une ambassadrice
@@ -125,7 +125,7 @@
   \scenePersonnages \justify {
     Cléonte, Covielle.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Cléonte."
   \texte \justify {
     Quoi ? Traiter un amant de la sorte, et un amant le
@@ -469,7 +469,7 @@
   \scenePersonnages \justify {
     Cléonte, Lucile, Covielle, Nicole.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Nicole."
   \texte \justify {
     Pour moi, j'en ai été toute scandalisée.

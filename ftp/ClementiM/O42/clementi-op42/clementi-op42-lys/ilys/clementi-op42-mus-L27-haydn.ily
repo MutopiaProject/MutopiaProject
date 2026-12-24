@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXVII. God Save the Emperor. Composed by Dr. Haydn.
@@ -10,15 +10,15 @@ LessonXXVIIUpper = \relative c''{
   \key g \major
   \set Staff.connectArpeggios = ##t
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <<
       {
         <g d b>4.-1-2-4^(\arpeggio <a d,>8-2-5|b4^\markup{\finger "4-3"}^\markup{\finger 5} a-2-4^)
-        \once \override Slur #'control-points = #'( ( 1.9925 . 3.387) ( 6.7746 . 5.047) ( 11.291 . 5.047) ( 15.01 . 2.258) )
+        \once \override Slur.control-points = #'( ( 1.9925 . 3.387) ( 6.7746 . 5.047) ( 11.291 . 5.047) ( 15.01 . 2.258) )
         <a c>-1-3-5^( <b g>-2-4|
         a8-1-3 fis-2 g4-3^) e'-3-5^( d^\markup{\finger "2-3"}^\markup{\finger "4-5"}|
         <c fis,>^\markup{\finger 2}^\markup{\finger "4-5"} <b g>-2-4^)
-        \once \override Slur #'control-points = #'( ( 1.2619 . 3.254) ( 2.6567 . 4.117) ( 5.5126 . 4.117) ( 6.7082 . 2.59) )
+        \once \override Slur.control-points = #'( ( 1.2619 . 3.254) ( 2.6567 . 4.117) ( 5.5126 . 4.117) ( 6.7082 . 2.59) )
         a-1-3^( b8-4 g-2^)|
       }
       \\
@@ -26,11 +26,11 @@ LessonXXVIIUpper = \relative c''{
       \\
       {s2|s1|s|s2 s8.. s16\turn s8..|}
     >>
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <d'a fis d>2-1-2-3-5\arpeggio
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     a4-4_( b-5_)|
     a8-4_( fis-2 d4-1_) <c' fis,>-2-5 <b g>-1-4|
     a8-3_( fis-2 d4-1_) <d' b>-3-5( <c a>-2-4)|
@@ -49,12 +49,12 @@ LessonXXVIIUpper = \relative c''{
         \ignoreClashNoteOnce
         <fis d>4\arpeggio^\markup{\finger 1}^\markup{\finger 2}^\markup{\finger "3-1"} s4 \stemNeutral|
         s4 \stemUp c'8^\markup{\finger 1}^\markup{\finger "4-5"} a-4 g4-1-3 \grace b8-5 a8-2-4 g-3|
-        \set Score.measurePosition = #(ly:make-moment 2 4)
+        \partial 2
         <g d b>2-1-2-4|
       }\\{
         fis4 g \stemUp a4.\arpeggio \stemDown b16^\markup{\finger 2} c^\markup{\finger 3}|
         d8-4 e-5 e,4 d fis
-        \set Score.measurePosition = #(ly:make-moment 2 4)
+        \partial 2
         s2
       }
     >>
@@ -67,7 +67,7 @@ LessonXXVIILower = \relative c'{
   \key g \major
   \set Staff.connectArpeggios = ##t
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     \setFingeringLeft <g-1 d-2 b-4 g-5>4. r8|
     <<
       {d2\rest \setFingeringLeft <a'-1>4 b-3-2|<c-1> s d,2\rest|}
@@ -75,11 +75,11 @@ LessonXXVIILower = \relative c'{
       {s2 \setFingeringLeft <fis-4>4_( g|<d-5> <g b>^\markup{\finger 3}^\markup{\finger 2}_) s2|}
     >>
     <a d,>4-5-2_( <b g>^\markup{\finger "3-2"}^\markup{\finger 1} c,-5 cis-2_)
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <d d,>2
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <<
       {fis4-5-3 g-2|fis2-5-3 a4-5-1 g-5-2|}
       \\
@@ -105,7 +105,7 @@ LessonXXVIILower = \relative c'{
         b4 c d2-5
       }
     >>
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <g g,>2
   }
 }

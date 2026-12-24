@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXIX. Tambourin by Rameau.
@@ -8,7 +8,7 @@ LessonXXIXUpper= \relative c'{
   \time 2/2
   \clef treble
   \tempo "Vivace" 2=125 \hideTempo
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   %LINE 1
   e8-1 fis g fis
   e4-1 b'-5 b a|g\prall fis e8-1 fis-2 g-3 a-4|b4-1 e-3 dis-2 e-1|
@@ -45,7 +45,7 @@ LessonXXIXUpper= \relative c'{
   b4-1 e dis e|fis2\turn e,8-1 fis g fis|
   e-1 fis-2 g-1 a-2 \stemUp b-3 c-4 a-2 b-4|\stemNeutral g-1 a-4 fis-2 g-3 e-1 fis g a|
   b4-1 e-3 dis8 e fis dis|
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   e2 \bar "|."
 }
 LessonXXIXLower = \relative c{
@@ -53,7 +53,7 @@ LessonXXIXLower = \relative c{
   \key e \minor
   \clef bass
   %LINE 1
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   r2
   <e b e,>2 dis|<e b e,> r|
   <e b e,> fis4-2 e-1|<dis b e,>2-1 r|
@@ -87,6 +87,6 @@ LessonXXIXLower = \relative c{
   <e b e,>1~|<e b e,>1|<e b e,>2 fis4 e|
   <dis b e,>2 r|<e b e,> dis|<e b e,>r|
   <<{e fis}\\{<b, e,>1}>>
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   <g' b, e,>2 \bar "|."
 }

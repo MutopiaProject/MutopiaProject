@@ -57,9 +57,9 @@
     g e' e e e e f f f f f f |
     g g g g g g a a a a a a |
     c, c c c c c <h d> <h d> <h d> <h d> <h d> <h d> |
-    g' g g g fis fis \times 2/3 {e fis e} \times 2/3 {d e d} \times 2/3 {c d c} |
+    g' g g g fis fis \tuplet 3/2 {e fis e} \tuplet 3/2 {d e d} \tuplet 3/2 {c d c} |
     h4 h' a gis dis e |
-    c h fis' \times 2/3 {h8 c h} \times 2/3 {a h a} \times 2/3 {g a g} |
+    c h fis' \tuplet 3/2 {h8 c h} \tuplet 3/2 {a h a} \tuplet 3/2 {g a g} |
     cis,8 cis cis cis cis cis h4 r r |
     R1. |
     \bar "|."

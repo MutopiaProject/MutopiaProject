@@ -1,5 +1,5 @@
-\version "2.12.2"
-\relative {
+\version "2.26.0"
+\relative c' {
   \time 6/8
   \key b \minor
   \set Staff.midiInstrument = "soprano sax"
@@ -53,7 +53,7 @@
         %% set words for the cresc.
         \set crescendoText = \markup { \normal-text \small { \italic sempre \dynamic f \italic { e poco a poco crescendo } } }
         \set crescendoSpanner = #'text
-        \override DynamicTextSpanner #'style = #'dashed-line  %% stretches it out with dashes.
+        \override DynamicTextSpanner.style = #'dashed-line  %% stretches it out with dashes.
         d-.\< cs-. b-. |
         a-. e'-. d-. cs-. b-. as-. |
         b-. d-. b-. cs-. d-. e-.\! |
@@ -64,7 +64,7 @@
         % Change the words for the text decrescendo:
         \set decrescendoText = \markup { \small { \italic { poco a poco diminuendo } } }
         \set decrescendoSpanner = #'text
-        \override DynamicTextSpanner #'style = #'dashed-line  %% stretches it out with dashes.
+        \override DynamicTextSpanner.style = #'dashed-line  %% stretches it out with dashes.
         d-.\> e-. cs-. cs-. |
         d-. b-. b-. cs-. a-. a-.
         b-. g-. g-. a-. fs-. fs-.
@@ -151,7 +151,7 @@
         %% set words for the cresc.
         \set crescendoText = \markup { \normal-text \small { \italic sempre \dynamic f \italic { e poco a poco crescendo } } }
         \set crescendoSpanner = #'text
-        \override DynamicTextSpanner #'style = #'dashed-line  %% stretches it out with dashes.
+        \override DynamicTextSpanner.style = #'dashed-line  %% stretches it out with dashes.
 
         d-.\< cs-. b-.
         a-. e'-. d-. cs-. b-. as-. |
@@ -162,7 +162,7 @@
         %% set words for the decresc.
         \set decrescendoText = \markup { \normal-text \small { \italic { poco a poco diminuendo } }  }
         \set decrescendoSpanner = #'text
-        \override DynamicTextSpanner #'style = #'dashed-line  %% stretches it out with dashes.
+        \override DynamicTextSpanner.style = #'dashed-line  %% stretches it out with dashes.
 
         e-.\> cs-. cs-. |
 

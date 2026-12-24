@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreSemitones = \markup {
   " " \general-align #Y #CENTER
@@ -34,7 +34,7 @@ inlineScoreDiatonicScale = \markup {
         \clef bass
         \cadenzaOn
         \stemDown
-        \override TextScript #'extra-offset = #'(2 . 4)
+        \override TextScript.extra-offset = #'(2 . 4)
         \stemDown
         c4(_\markup{whole}_\markup{tone}
         d)(_\markup{whole}_\markup{tone}
@@ -68,7 +68,7 @@ inlineScoreIntervals = \markup {
         \clef bass
         \cadenzaOn
         \stemDown
-        \override TextScript #'extra-offset = #'(2 . 4)
+        \override TextScript.extra-offset = #'(2 . 4)
         \stemDown
         c4(_\markup{" 2" \super d} d) \bar "|"
         c(_\markup{" 3" \super d} e)  \bar "|"
@@ -91,7 +91,7 @@ inlineScoreHarmonyExample = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c'{
@@ -115,11 +115,10 @@ inlineScoreHarmonyExample = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneIntervals = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {
       An \caps interval \normal-text is the distance, or difference between two sounds in point
       of \caps gavity \normal-text or \caps acuteness.
@@ -133,7 +132,6 @@ partOneIntervals = \markuplist {
       The \caps regular \normal-text progression of the  \caps other notes in the \caps natural, which is
       also called \caps diatonic scale, is by an \caps interval of two semitones or a whole note.
     }
-    \paragraph{""}
     \paragraph{
       Example of the \caps Natural or \caps Diatonic scale.
     }
@@ -144,12 +142,9 @@ partOneIntervals = \markuplist {
       \caps interval between C and E, or between D and F, etc: is called a
       \caps third; and so on.
     }
-    \paragraph {""}
     \paragraph {Example of \larger \caps Intervals}
-    \paragraph {""}
     \inlineScoreIntervals
     \paragraph {The \caps interval of an 8 \super th is commonly called an \caps octave.}
-    \paragraph {""}
     \paragraph {
       N.B. The nature, and name of the \caps intervals remain the same, whether the single
       notes be played \caps successively, or whether two, or more, be struck \caps together: the

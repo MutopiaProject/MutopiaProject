@@ -14,5 +14,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 128 4) } }
+  \midi { \tempo 4 = 128 }
 }

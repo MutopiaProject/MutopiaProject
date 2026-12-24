@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLVII.  Allegretto by Couperin.
@@ -32,7 +32,7 @@ LessonXLVIIUpper = \relative c''{
     >>
   }
   \repeat volta 2 {
-    \set Timing.measurePosition = #(ly:make-moment 5/8)
+    \partial 8
     \stemDown c'8-5			 %8
     c8-4 bes aes  c bes aes		 %9
     \preTrill bes4.\trill^\switchFourThree
@@ -47,8 +47,8 @@ LessonXLVIIUpper = \relative c''{
       \override #'(baseline-skip . 0.8 )
       \center-column {
         {\up-tied-lyric \finger 3 \finger 2}
-        \musicglyph #"scripts.turn"
-        \musicglyph #"scripts.trill"
+        \musicglyph "scripts.turn"
+        \musicglyph "scripts.trill"
       }
     }				 %14
     aes8-3 bes c bes c aes 		 %15
@@ -60,8 +60,8 @@ LessonXLVIIUpper = \relative c''{
     g^\markup{
       \override #'(baseline-skip . 0.8 )
       \center-column {
-        \musicglyph #"scripts.turn"
-        \musicglyph #"scripts.trill"
+        \musicglyph "scripts.turn"
+        \musicglyph "scripts.trill"
       }
     }				 %20
     aes8 bes c g4\trill f8		 %21
@@ -105,7 +105,7 @@ LessonXLVIILower= \relative c {
 
 
   \repeat volta 2 {
-    \set Timing.measurePosition = #(ly:make-moment 5/8)
+    \partial 8
     g'8				 %8
     <<
       {

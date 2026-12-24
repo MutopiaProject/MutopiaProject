@@ -10,7 +10,7 @@
       \partial 8 r8 |
       R1*6 |
       r4 r8 e16. f32 g8 c, c c |
-      d16[ h] c8 \times 2/3 {g16[\melisma a h]} \times 2/3 {c16[ d e]\melismaEnd} d[ h] c8 e8. f16 |
+      d16[ h] c8 \tuplet 3/2 {g16[\melisma a h]} \tuplet 3/2 {c16[ d e]\melismaEnd} d[ h] c8 e8. f16 |
       \grace{e16[ f]} g8 f16[ e] d8 c h16.[ c32] d16.[ e32] f8 e |
       e d g c, h8.[ a16] g4 |
       r2 d'8.[\prall\melisma cis32 d] e8\melismaEnd cis |

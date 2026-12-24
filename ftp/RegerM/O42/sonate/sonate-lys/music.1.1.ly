@@ -1,4 +1,4 @@
-\relative {
+\relative c' {
   \time 4/4
   \key d \minor
   \cbDivide
@@ -7,7 +7,7 @@
     % This sets up the whole first section to be repeated.
     <d a' f' d'>4.->^\markup { \hspace #0 \raise #2 \bold {Allegro energico}}\ff\arpeggio
     a''8-> <g,, g' d' bf'>4.->\arpeggio \startTrillSpan
-    % this isn't working:  	\once \override Voice.Script #'Y-offset = #1
+    % this isn't working:  	\once \override Voice.Script.Y-offset = #1
     % It was supposed to move the accent mark so it could be above the note.
     a''16(\stopTrillSpan g) |
     % measure 2 **********************************************************************************
@@ -45,7 +45,7 @@
 
     cs( e g) c!-. bf!( a g) e-. f( a d) cs-. d( e f) a-.\! |
     % measure 8***********************************************************************************
-    a8-. <bf bf, d,, g,>4->\sf\arpeggio g='''16(\ff-- ef--) \beamEight \times 2/3 { d([ f ef) }
+    a8-. <bf bf, d,, g,>4->\sf\arpeggio g='''16(\ff-- ef--) \tuplet 3/2 { d([ f ef) }
     bf16*2/3( c a)] bf([\> f g) d( ef g]) |
 
     % ********************************************************************************************
@@ -54,12 +54,11 @@
 
     % measure 9***********************************************************************************
 
-    \beamFour
-    \times 2/2 { bf16-- cs,\!\<( } d f) a,-- c( bf) a( g) c( bf) f( e) c'( bf) d,\!(
+    \tuplet 2/2 { bf16-- cs,\!\<( } d f) a,-- c( bf) a( g) c( bf) f( e) c'( bf) d,\!(
     % measure 10**********************************************************************************
     cs)\ff bf!( a
     \textSpannerUp
-    \override TextSpanner #'edge-text = #(cons (markup #:italic "rit." ) "")
+    \override TextSpanner.bound-details.left.text = "rit."
     bf\startTextSpan a) bf( c bf a) bf(\> c bf a8.) gs16--\!\stopTextSpan
 
     % ********************************************************************************************
@@ -105,10 +104,9 @@
       \\
       {
         r8. a,,='16-. a( g)
-        \textSpannerDown
-        \override TextSpanner #'edge-text = #(cons (markup #:italic "poco a poco crescendo " ) "" )
-        \once \override TextSpanner #'staff-padding = #6
-        f-.\startTextSpan g-. |
+        \set crescendoText = "poco a poco crescendo"
+        \set crescendoSpanner = #'text
+        f-.\< g-. |
         e8 d16-.
         e-. f8 g16-.
         f-.  fs8 e!16-.
@@ -116,7 +114,7 @@
         c8 b16-. cs-.
         d8  cs16-. d-. bf8 a16-. bf-. c8 b16-.
         c-.  |
-        <c ef>8 r fs''='''8^(\stopTextSpan g16) <bf=''' bf, d,, g,>16^>\sf\arpeggio
+        <c ef>8 r fs''='''8^(\! g16) <bf=''' bf, d,, g,>16^>\sf\arpeggio
       }
     >>
     c,='''16(\f e!) <g bf,>-. <bf d,>-.
@@ -128,15 +126,12 @@
     % ********************************************************************************************
 
     % measure 18 *********************************************************************************
-    \textSpannerDown
-    \override TextSpanner #'edge-text = #(cons (markup #:italic "crescendo " ) "" )
-    \once \override TextSpanner #'staff-padding = #4
-    bf,=''16(\startTextSpan d) <f a,>-. <a c,>-. <a c,>( <g bf,>) <g bf,>-. <e g,>-.
+    bf,=''16(\cresc d) <f a,>-. <a c,>-. <a c,>( <g bf,>) <g bf,>-. <e g,>-.
     <g bf,>( <f a,>) <f a,>-. <d f,>-. <f a,>( <e g,>) <e g,>-. <cs e,>-.
     % measure 19 *********************************************************************************
     <cs e,>( <d f,>) <e,='' cs>( <f d>) <cs a>( <d bf>)
     <a cs,>( <bf d,>) <fs a,>(^\markup { \italic rit. } <g bf,>)
-    <a c,>-- <g bf,>--\stopTextSpan <bf d,>(\ff\> <a c,>) <a c,>-- <g bf,>--\!
+    <a c,>-- <g bf,>--\! <bf d,>(\ff\> <a c,>) <a c,>-- <g bf,>--\!
 
     % ********************************************************************************************
     % line 9 (bottom) ****************************************************************************
@@ -225,7 +220,7 @@
           a,=4 \p bf\> a\!
         }
       >>
-      a'='16(\< \times 6/9 { b32 cs d e f g a b cs)\! } |
+      a'='16(\< \tuplet 9/6 { b32 cs d e f g a b cs)\! } |
     }  % end of 1st ending
     {
       % start of 2nd ending. Only include the part we want the '2-bracket' over.
@@ -250,9 +245,9 @@
   <<
     {
       f''=''4.-> g8->
-      \override TrillSpanner #'extra-offset = #'(0 . 1)
+      \override TrillSpanner.extra-offset = #'(0 . 1)
       ef4.->\startTrillSpan d16(\stopTrillSpan c) |
-      \revert TrillSpanner #'extra-offset
+      \revert TrillSpanner.extra-offset
     }
     \\
     {
@@ -282,14 +277,12 @@
 
   % measure 31 *********************************************************************************
   <f=''' a, d,,='>8-- e16(\< \p d)
-  \beamEight
-  \times 2/3 { cs='''16([ d a }
+  \tuplet 3/2 { cs='''16([ d a }
   bf16*2/3 a g)]
   f([ e f
   d a bf)]
   a([ e f
   d bf a=)] \! |
-  \beamFour
   % measure 32 *********************************************************************************
   gs=8.->\ff( <f'=' d' b'>16) a,=8.( <f'=' d' a'>16) c='8.( <a'=' fs' d'>16)
   bf,!8.( <g'! d' d'>16) |
@@ -299,12 +292,11 @@
   % ********************************************************************************************
 
   % measure 33 *********************************************************************************
-  \beamEight
-  a,=16([ b32 cs\< d e f! gs)] a([ bf! b cs! d e f gs)] a([ bf b cs d e f gs] \! \beamFour
+  a,=16([ b32 cs\< d e f! gs)] a([ bf! b cs! d e f gs)] a([ bf b cs d e f gs] \!
   a16)-.\ffz  a,=''(\<^\markup { \italic rit. } cs e\!) |
   % measure 34 *********************************************************************************
   a='''16--
-  \once \override TextScript #'extra-offset = #'(0 . 1)
+  \once \override TextScript.extra-offset = #'(0 . 1)
   fs([^\markup { \italic {a tempo } } g) <e g,>]( <f! a,>)\> <cs e,>( <d f,>)
   <a cs,>( <bf d,>) <a c,>( <g bf,>) <f a,>( <e g,>) <d f,>( <a f>-- <f d>--)\! |
 
@@ -349,11 +341,11 @@
   % ********************************************************************************************
 
   % measure 39.5 ******************************************************************************
-  \beamEight \times 2/3 { bf!16([ \ff fs g) } d16*2/3( ef bf)] \beamFour
+  \tuplet 3/2 { bf!16([ \ff fs g) } d16*2/3( ef bf)]
   \afterGrace a4-- { \cbNoDivide b32[(\< cs d e f g a b cs d e f g a b cs)] \! \cbDivide } |
   % measure 40 *********************************************************************************
   <d,,=' a' f' d'>4.->_\markup { \hspace #0 \raise #-3 \italic {con tutta forza}}
-  a''8-> \once \override TrillSpanner #'extra-offset = #'(0 . 1)
+  a''8-> \once \override TrillSpanner.extra-offset = #'(0 . 1)
   \stemDown <g,, g' d' bf'>4.^>\startTrillSpan \stemNeutral
   a''16(\stopTrillSpan g) |
   % measure 41 *********************************************************************************
@@ -382,7 +374,7 @@
   <<
     {
       g'='16( e) f-.( a-.) <d='' f,>( <f a,>) <e g,>--( <d f,>--)
-      \once \override TrillSpanner #'extra-offset = #'(1 . 1)
+      \once \override TrillSpanner.extra-offset = #'(1 . 1)
       \afterGrace <d f,>4( \startTrillSpan { cs=''16[ \stopTrillSpan d]) } <cs e,>8--
     }
     \\
@@ -397,12 +389,12 @@
   <<
     {
       \stemDown
-      \once \override TrillSpanner #'extra-offset = #'(0 . 1)
+      \once \override TrillSpanner.extra-offset = #'(0 . 1)
       <bf='' g d, g,>4.->^\startTrillSpan <a f>16(\stopTrillSpan <g e>) \stemNeutral |
     }
     \\
     {
-      \once \override Voice.TrillSpanner #'extra-offset = #'(2 . -3.5) %move trillspanner
+      \once \override Voice.TrillSpanner.extra-offset = #'(2 . -3.5) %move trillspanner
       s8 \startTrillSpan s \stopTrillSpan s4
     }
   >>
@@ -419,21 +411,21 @@
   % measure 45 *********************************************************************************
   \stemDown <a='' cs, e, a,>16( <g='' bf,>) <f a,>--( <e cs>--)
   \stemNeutral <f d>( \> e) d--( c--) \!
-  \once \override DynamicText #'extra-offset = #'(0 . -1)
-  \beamEight \times 2/3 { b([ \p d, \< b' } d16*2/3 f a)] gs([ a f e f d)] |
+  \once \override DynamicText.extra-offset = #'(0 . -1)
+  \tuplet 3/2 { b([ \p d, \< b' } d16*2/3 f a)] gs([ a f e f d)] |
   % measure 46 *********************************************************************************
   cs=''([ a e' g a c!)] bf([ e, a g a e)] f([ e g a b cs)] d([ a e' f g a)] \! |
   % measure 47 *********************************************************************************
-  a='''8->\noBeam <bf bf, d,, g,>4-> \ff \times 2/3 { g16( f ef) }
+  a='''8->\noBeam <bf bf, d,, g,>4-> \ff \tuplet 3/2 { g16( f ef) }
   d32[( f ef_\markup { \italic { non dimin. } } d bf ef d c]) bf[( c bf a g f ef g]) |
   % measure 48 *********************************************************************************
-  \times 2/2 { bf16--[ cs,( } \times 2/3 { d16 e f)] } a,16*2/3([ c a bf a gs)]
+  \tuplet 2/2 { bf16--[ cs,( } \tuplet 3/2 { d16 e f)] } a,16*2/3([ c a bf a gs)]
   g16*2/3([ c a bf g f)] e([ c' a bf e, d)]
   % measure 49 *********************************************************************************
   cs='16*2/3([_\markup { \italic sempre \dynamic ff } e bf a
   \textSpannerUp
-  \override TextSpanner #'edge-text = #'("rit. " . "")
-  c \startTextSpan bf)] \beamFour a16( bf c bf) a16( \< cs e gs a) \! gs( \> a g) \! \stopTextSpan |
+  \override TextSpanner.bound-details.left.text = "rit."
+  c \startTextSpan bf)] a16( bf c bf) a16( \< cs e gs a) \! gs( \> a g) \! \stopTextSpan |
   % measure 50 *********************************************************************************
   \bar "||" \key d \major
   fs8.(^\markup { \italic { a tempo } } \p \< a16) <d='' fs,>8.( <e a,>16) \!
@@ -468,23 +460,23 @@
     }
     \\
     {
-      \once \override DynamicText #'extra-offset = #'(1 . -3)
+      \once \override DynamicText.extra-offset = #'(1 . -3)
       s16 \pp a,='-. a( g) fs!-. g-. a( g) fs-. g-. |
       % measure 54 (lower voice) *******************************************************************
-      \textSpannerDown
-      \override TextSpanner #'edge-text = #'("poco a poco crescendo" . "")
-      e8\startTextSpan d16 e fs8 e16 fs g8 fs16 g a8 gs16 a |
+      \set crescendoText = "poco a poco crescendo"
+      \set crescendoSpanner = #'text
+      e8\< d16 e fs8 e16 fs g8 fs16 g a8 gs16 a |
       % measure 55 (lower voice) *******************************************************************
       b8 as16 b
-      \override NoteHead #'transparent = ##t
-      \override Stem #'transparent = ##t
-      \override Beam #'transparent = ##t
+      \override NoteHead.transparent = ##t
+      \override Stem.transparent = ##t
+      \override Beam.transparent = ##t
       fs4*3 |
       % measure 56 (lower voice) *******************************************************************
-      e4*3 e16*3 e16\stopTextSpan
-      \override NoteHead #'transparent = ##f
-      \override Stem #'transparent = ##f
-      \override Beam #'transparent = ##f
+      e4*3 e16*3 e16\!
+      \override NoteHead.transparent = ##f
+      \override Stem.transparent = ##f
+      \override Beam.transparent = ##f
     }
   >>
   % measure 57 *********************************************************************************
@@ -502,32 +494,29 @@
   \slurNeutral
   % measure 59 *********************************************************************************
   <e=''' g,>16( <d f,>) <a f>-. <f d>-. <d f,>-. <a f>( <f d>) d-.
-  \stemDown \beamEight a32([ f' d' a' bf a g f)] \stemNeutral e([ d cs! bf a g f! e)] \beamFour |
+  \stemDown a32([ f' d' a' bf a g f)] \stemNeutral e([ d cs! bf a g f! e)] |
   \bar "||" \key d \minor
   % measure 60 *********************************************************************************
   d8->(_\markup { \italic { con tutta forza } } <d''=''' f, a,>16) f,,='32( e)
   d8->( <d''=''' f, a,>16) d,,='32( c)
   bf8->( <d''=''' d, f,>16) bf,,=32( a)
-  \beamEight \times 2/3 { g16([ a c) } \times 2/3 { bf( d f)] } \beamFour |
+  \tuplet 3/2 { g16([ a c) } \tuplet 3/2 { bf( d f)] } |
   % measure 61 *********************************************************************************
   <e=' gs,>8.( <b' b'>16) <e,=' a,>8.( <c' c'>16) <g!=' bf,!>8.( <cs='' cs'>16)
   <f,=' bf,>8.( <d'='' d'>16) |
   % measure 62 *********************************************************************************
-  \beamEight
-  g,,=8->[~ g32 \< a( bf d] \times 2/3 { ef[ fs g } \times 2/3 { a bf! d \! } ef16) gs,,=(]
-  a32[ \< b cs d e f g gs)] \times 8/11 { a32[( b cs d e f g gs a b cs]) \! } |
-  \beamFour
+  g,,=8->[~ g32 \< a( bf d] \tuplet 3/2 { ef[ fs g } \tuplet 3/2 { a bf! d \! } ef16) gs,,=(]
+  a32[ \< b cs d e f g gs)] \tuplet 11/8 { a32[( b cs d e f g gs a b cs]) \! } |
   % measure 63 *********************************************************************************
   <d,,=' a' f' d'>4.-> \fff
   <a'' fs>8->
   <<
     {
-      \once \override Voice.TrillSpanner #'extra-offset = #'(0 . 1.2) %move trillspanner
+      \once \override Voice.TrillSpanner.extra-offset = #'(0 . 1.2) %move trillspanner
       \stemDown <bf='' g d, g,>4.^>^\startTrillSpan <a f>16(\stopTrillSpan <g e>) \stemNeutral |
     }
     \\
     {
-      \once \override Voice.TrillSpanner #'extra-offset = #'(1.5 . -3.5) %move trillspanner
       s8. \startTrillSpan s16 \stopTrillSpan s4
     }
   >>
@@ -541,7 +530,7 @@
       % adjust the slur; look up bezier curves on WikiPedia for details
       % Last # pair is the height of the curve; #s are (horiz . vert)
       % First 2 #s are the starting and ending points.
-      %\once \override Voice.Slur #'control-points = #'((0 . 0) (4 . 4) (0 . 8))
+      %\once \override Voice.Slur.control-points = #'((0 . 0) (4 . 4) (0 . 8))
       % OK, can't get that to work; we'll just have to accept the default slur!
       \afterGrace e4( \startTrillSpan { d16[ \stopTrillSpan e]) } \slurNeutral |
     }

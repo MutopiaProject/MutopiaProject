@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXIV.  Andantino, ma Moderato e con espressione, by Dussek.
@@ -41,7 +41,7 @@ LessonXXIVUpper = \relative c'' {
     <<
       {c4.-5^( b8-4^) |\grace b16-4 a8.-3[ gis16-2 a8.-3 ais16-4] |}\\
       {
-        \setFingeringLeft <e-2 c-1>4-\tweak #'stencil ##f \mf _\< \setFingeringRight <gis-3 d-1>_\! |
+        \setFingeringLeft <e-2 c-1>4-\tweak stencil ##f \mf _\< \setFingeringRight <gis-3 d-1>_\! |
         <e_1>2 |
       }
     >>
@@ -61,7 +61,7 @@ LessonXXIVUpper = \relative c'' {
     <<
       {g4.-1-5 fis8-4 |\grace fis16-5_\p e8.-4 d16-3 e8.-4 fis16-5 |}\\
       {
-        b,8-\tweak #'stencil ##f \mf _\> cis^\markup{\finger 2}_\! d4^\markup{\finger 3} |
+        b,8-\tweak stencil ##f \mf _\> cis^\markup{\finger 2}_\! d4^\markup{\finger 3} |
         <b_2> <a_1> |
       }
     >>

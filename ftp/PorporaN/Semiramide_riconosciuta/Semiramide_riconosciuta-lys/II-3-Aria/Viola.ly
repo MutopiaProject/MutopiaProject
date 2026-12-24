@@ -4,8 +4,8 @@
   \key es \major
   \clef alto
   \relative c'' {
-    b4 b8. b16 b4 c8.\prall \times 2/3 {b32 c d} |
-    es4 es,8. es16 es8.\prall \times 2/3 {d32 es f} g8 as |
+    b4 b8. b16 b4 c8.\prall \tuplet 3/2 {b32 c d} |
+    es4 es,8. es16 es8.\prall \tuplet 3/2 {d32 es f} g8 as |
     b b, b' b, f' f f f |
     es es es es es es f f |
     f f g g g es es es |
@@ -13,8 +13,8 @@
     c es c g as4 b |
     c8 es c g as4 b |
     es, r b'4 b8. b16 |
-    b4 c8.\prall \times 2/3 {b32 c d} es4 b8. b16 |
-    b4 c8.\prall \times 2/3 {b32 c d} es4 es,4 |
+    b4 c8.\prall \tuplet 3/2 {b32 c d} es4 b8. b16 |
+    b4 c8.\prall \tuplet 3/2 {b32 c d} es4 es,4 |
     g8 g g g as as as as |
     g g g g as as g g |
     f f b b es,16 b' b b b4 |
@@ -35,8 +35,8 @@
     b f f f c' es, es es |
     f es d g f4 es\prall |
     d8 f f f f4 b,8. b16 |
-    b4 c8. \times 2/3 {b32 c d} es4 es8. es16 |
-    es8. \times 2/3 {d32 es f} g8 a b4 b, |
+    b4 c8. \tuplet 3/2 {b32 c d} es4 es8. es16 |
+    es8. \tuplet 3/2 {d32 es f} g8 a b4 b, |
     g8 g g g as as g g |
     as as g g es' es es es |
     es es es es es es es es |

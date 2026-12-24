@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 
 inlineScoreStaccatissimo = \markup {
   " " \general-align #Y #CENTER
@@ -86,7 +86,7 @@ inlineScoreArpeggioSign = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'stencil = ##f %	\remove Staff_symbol_engraver         %  <----- THIS LINE IS CAUSING "VERTICAL ALIGNMENT" ERROR
+      \override StaffSymbol.stencil = ##f %	\remove Staff_symbol_engraver         %  <----- THIS LINE IS CAUSING "VERTICAL ALIGNMENT" ERROR
       \remove Clef_engraver
     }
     {
@@ -133,9 +133,9 @@ inlineScoreBaroqueArpeggioSlash = \markup {
         \cadenzaOn
         <<
           {
-            \override NoteHead #'stencil = #(ly:make-stencil(list 'draw-line 0.15 -0.5 -0.4 2 0.4) '(-0.1 . 0.1) '(0.1 . 1))
-            \override Stem #'stencil = ##f
-            \override Flag #'stencil = ##f
+            \override NoteHead.stencil = #(ly:make-stencil(list 'draw-line 0.15 -0.5 -0.4 2 0.4) '(-0.1 . 0.1) '(0.1 . 1))
+            \override Stem.stencil = ##f
+            \override Flag.stencil = ##f
             b4 s d s
           }\\{
             <g, c e> s <g c e g> s
@@ -186,8 +186,8 @@ inlineScoreCrescendo = \markup {
       \remove Staff_symbol_engraver
       \remove Clef_engraver
       %fontSize = #-5
-      \override DynamicLineSpanner #'staff-padding = #0
-      %       \override StaffSymbol #'staff-space = #(magstep -10)
+      \override DynamicLineSpanner.staff-padding = #0
+      %       \override StaffSymbol.staff-space = #(magstep -10)
     }
     {
       \relative c''{
@@ -214,8 +214,8 @@ inlineScoreDecrescendo = \markup {
       \remove Staff_symbol_engraver
       \remove Clef_engraver
       %fontSize = #-5
-      \override DynamicLineSpanner #'staff-padding = #0
-      %       \override StaffSymbol #'staff-space = #(magstep -10)
+      \override DynamicLineSpanner.staff-padding = #0
+      %       \override StaffSymbol.staff-space = #(magstep -10)
     }
     {
       \relative c''{
@@ -242,8 +242,8 @@ inlineScoreCrescDecrescendo = \markup {
       \remove Staff_symbol_engraver
       \remove Clef_engraver
       %fontSize = #-5
-      \override DynamicLineSpanner #'staff-padding = #0
-      %       \override StaffSymbol #'staff-space = #(magstep -10)
+      \override DynamicLineSpanner.staff-padding = #0
+      %       \override StaffSymbol.staff-space = #(magstep -10)
     }
     {
       \relative c''{
@@ -273,20 +273,20 @@ inlineScoreExampleArpeggioOne = \markup {
       <g c e>1_\markup{\italic "Arp:"} \bar "|"
       <<
         {
-          \override NoteHead #'rotation = #'(-30 0 0)
-          \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-          \override NoteHead #'X-offset =  #-0.1
-          \override NoteColumn #'force-hshift = #-0.95
+          \override NoteHead.rotation = #'(-30 0 0)
+          \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+          \override NoteHead.X-offset =  #-0.1
+          \override NoteColumn.force-hshift = #-0.95
           d'2 f
         }\\{
-          \override NoteHead #'rotation = #'(-30 0 0)
-          \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-          \override NoteHead #'X-offset =  #-1.36
+          \override NoteHead.rotation = #'(-30 0 0)
+          \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+          \override NoteHead.X-offset =  #-1.36
           <b, g><d g,>
         }
       >> \bar "|" \noBreak
       <g, c e>1 \bar "||" \stopStaff \noBreak
-      \override TextScript #'extra-offset = #'(1 . 4.55)
+      \override TextScript.extra-offset = #'(1 . 4.55)
       \hideNotes c2-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2 \unHideNotes
       \startStaff
       \sameSizeClef \forceClef
@@ -294,7 +294,7 @@ inlineScoreExampleArpeggioOne = \markup {
       g[ b d b] g[ d' f d]\bar "|" \noBreak
       \repeat percent 2{ g,[ c e c]} \bar "||" \noBreak
       \stopStaff
-      \override TextScript #'extra-offset = #'(1 . 4.55)
+      \override TextScript.extra-offset = #'(1 . 4.55)
       \hideNotes f2_\markup{\whiteout \pad-markup #0.2 \small "  or"}_\markup{\whiteout \pad-markup #0.2 \small "thus"} f2 \unHideNotes \noBreak
       \startStaff
       \sameSizeClef \forceClef
@@ -321,7 +321,7 @@ inlineScoreExampleArpeggioOneCont = \markup {
       \repeat percent 2 {c8[e g,e']} \bar "|" \noBreak
       b[ d g,d'] d[f g,f'] \bar "|" \noBreak
       \repeat percent 2 {c[e g,e']} \bar "||" \stopStaff \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.55)
+      \override TextScript.extra-offset = #'(1 . 5.55)
       \hideNotes c64-\markup{\whiteout \pad-markup #0.4 \small " or"} b16 \unHideNotes
       \startStaff
       \sameSizeClef \forceClef
@@ -329,7 +329,7 @@ inlineScoreExampleArpeggioOneCont = \markup {
       d'[g,b g] f'[g,d'g,]\bar "|" \noBreak
       \repeat percent 2{e'[g, c g]} \bar "||" \noBreak
       \stopStaff
-      \override TextScript #'extra-offset = #'(1 . 5.95)
+      \override TextScript.extra-offset = #'(1 . 5.95)
       \hideNotes f2_\markup{\whiteout \pad-markup #0.2 \small "  or"}_\markup{\whiteout \pad-markup #0.2 \small "thus"} f2 \unHideNotes \noBreak
       \startStaff
       \sameSizeClef \forceClef
@@ -353,85 +353,85 @@ inlineScoreAppoggiaturaOne = \markup {
       \cadenzaOn
       %------------------------- LINE 1
       \grace d2 c1
-      \override TextScript #'extra-offset = #'(1 . 4.8)
+      \override TextScript.extra-offset = #'(1 . 4.8)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "or"} b2 \unHideNotes
       \grace d4 c1 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 6.5)
+      \override TextScript.extra-offset = #'(1 . 6.5)
       \hideNotes b8-\markup{\whiteout \pad-markup #0.3 \small "to be play-"}_\markup{\whiteout \pad-markup #0.3 \small "-ed thus"} b1 b1 \unHideNotes
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
-      \revert TextScript #'extra-offset
-      d2_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}\( c\)
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
+      \revert TextScript.extra-offset
+      d2_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}\( c\)
       \bar "||" \noBreak
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       \hideNotes b64 \unHideNotes
       \sameSizeClef \forceClef
       \grace b2 c1
-      \override TextScript #'extra-offset = #'(1 . 5.0)
+      \override TextScript.extra-offset = #'(1 . 5.0)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "or"} b2 \unHideNotes
       \grace b4 c1 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b8-\markup{\whiteout \pad-markup #0.4 "played thus"} b1 b2 \unHideNotes
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
-      \revert TextScript #'extra-offset
-      b2_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}\( c\)
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
+      \revert TextScript.extra-offset
+      b2_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}\( c\)
       \bar "||" \break
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       %------------------------- LINE 2
       \grace e4
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
       d2
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
-      \override TextScript #'extra-offset = #'(1 . 5.0)
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
+      \override TextScript.extra-offset = #'(1 . 5.0)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 " or"} b2 \unHideNotes
       \grace e8
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
       d2
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "thus"} b2 \unHideNotes
-      \revert TextScript #'extra-offset
-      e4(_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"} d) \bar "||" \noBreak
+      \revert TextScript.extra-offset
+      e4(_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"} d) \bar "||" \noBreak
       \hideNotes b64 \unHideNotes
       \sameSizeClef \forceClef
       \grace e8 d4 \grace c8 b4 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "thus"} b4 \unHideNotes
-      \revert TextScript #'extra-offset
-      e8[(_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"} d])
-      c_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}[( b])
+      \revert TextScript.extra-offset
+      e8[(_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"} d])
+      c_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}[( b])
       \bar "||" \noBreak
       \hideNotes b64 \unHideNotes
       \sameSizeClef \forceClef
       \grace e8 d4 \grace c16 b8[ \grace a16 \stemDown g8] \bar "|" \noBreak
       \stemNeutral
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "thus"} b2 \unHideNotes
-      \revert TextScript #'extra-offset
-      \stemDown e8_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}([ d)]
-      c16_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}([ b) a_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"}( g)]
+      \revert TextScript.extra-offset
+      \stemDown e8_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}([ d)]
+      c16_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}([ b) a_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"}( g)]
       \bar "||" \break
       %------------------------- LINE 3
       \grace a'16 g[ f \grace f e d] \grace d c[ b \grace b a g] \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "thus"} b2 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       a'32[(_\markup{with spirit} g) f16]\staccatissimo f32[( e) d16]\staccatissimo
       d32([ c) b16]\staccatissimo b32[( a) g16]\staccatissimo
       \bar "||" \noBreak
@@ -440,40 +440,40 @@ inlineScoreAppoggiaturaOne = \markup {
       \sameSizeClef \forceClef
       \hideNotes b64 \unHideNotes
       \grace e4
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
       d2.
       \bar "|" \noBreak
-      \once \override Score.RehearsalMark #'self-alignment-X = #LEFT
-      \once \override Score.RehearsalMark #'direction = #DOWN
-      %\once \override Score.RehearsalMark #'outside-staff-priority = #5000
-      \override RehearsalMark #'outside-staff-priority = ##f
-      \override TextScript #'outside-staff-priority = ##f
+      \once \override Score.RehearsalMark.self-alignment-X = #LEFT
+      \once \override Score.RehearsalMark.direction = #DOWN
+      %\once \override Score.RehearsalMark.outside-staff-priority = #5000
+      \override RehearsalMark.outside-staff-priority = ##f
+      \override TextScript.outside-staff-priority = ##f
       \mark \markup{\column{\left-align \small "as taste best directs in the passage."}}
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 4.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 4.2)
       \hideNotes b2-\markup{\whiteout \pad-markup #0.4 "thus"} b2 b2 \unHideNotes
-      \revert TextScript #'extra-offset
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
-      e2(_\markup{\halign #-2 \pad-markup #0.1 \musicglyph #"scripts.sforzato"}
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert TextScript.extra-offset
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
+      e2(_\markup{\halign #-2 \pad-markup #0.1 \musicglyph "scripts.sforzato"}
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       d4)
-      \override TextScript #'extra-offset = #'(1 . 4.2)
+      \override TextScript.extra-offset = #'(1 . 4.2)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 "or thus"} b2 b2 \unHideNotes
-      \revert TextScript #'extra-offset
-      e4(_\markup{\halign #-2.4 \pad-markup #0.1 \musicglyph #"scripts.sforzato"}
-      \override NoteHead #'rotation = #'(-35 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
+      \revert TextScript.extra-offset
+      e4(_\markup{\halign #-2.4 \pad-markup #0.1 \musicglyph "scripts.sforzato"}
+      \override NoteHead.rotation = #'(-35 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
       d2)
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       \bar "||"
 
     }
@@ -494,15 +494,15 @@ inlineScoreAppoggiaturaTwo = \markup {
       \cadenzaOn
       \grace e8 d4 \grace c8 b4 \grace a8 g4
       \bar "|"
-      \override TextScript #'extra-offset = #'(1 . 6)
+      \override TextScript.extra-offset = #'(1 . 6)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 "played thus"} b2 b2 b2 \unHideNotes
-      \revert TextScript #'extra-offset
-      \once \override Slur #'control-points = #'( ( 1.1955 . 2.49) ( 2.4906 . 2.988) ( 3.3873 . 2.889) ( 4.6824 . 2.092) )
-      e8([_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"} d16)]\staccatissimo r
-      \once \override Slur #'control-points = #'( ( 1.3947 . 1.594) ( 2.5902 . 1.892) ( 3.8854 . 1.793) ( 4.782 . 0.996) )
-      c8[(_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"} b16)]\staccatissimo r
-      \override Slur #'control-points = #'( ( 1.6936 . -1.3947) ( 2.6899 . -1.8929) ( 3.7858 . -1.9925) ( 4.5828 . -1.8929) )
-      a8([_\markup{\halign #-2.4 \musicglyph #"scripts.sforzato"} g16])\staccatissimo r
+      \revert TextScript.extra-offset
+      \once \override Slur.control-points = #'( ( 1.1955 . 2.49) ( 2.4906 . 2.988) ( 3.3873 . 2.889) ( 4.6824 . 2.092) )
+      e8([_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"} d16)]\staccatissimo r
+      \once \override Slur.control-points = #'( ( 1.3947 . 1.594) ( 2.5902 . 1.892) ( 3.8854 . 1.793) ( 4.782 . 0.996) )
+      c8[(_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"} b16)]\staccatissimo r
+      \override Slur.control-points = #'( ( 1.6936 . -1.3947) ( 2.6899 . -1.8929) ( 3.7858 . -1.9925) ( 4.5828 . -1.8929) )
+      a8([_\markup{\halign #-2.4 \musicglyph "scripts.sforzato"} g16])\staccatissimo r
       \bar "||"
     }
     \layout {
@@ -522,9 +522,9 @@ inlineScoreAppoggiaturaThree = \markup {
       \cadenzaOn
       \grace g16 b4 \grace a16 c4 \grace b16 d4 \grace g,16 g'4
       \bar "|"
-      \override TextScript #'extra-offset = #'(1 . 4.3)
+      \override TextScript.extra-offset = #'(1 . 4.3)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 "played thus"} b2 b2 b2 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       \stemDown
       g,32([ b8..)]
       a32[( c8..)]
@@ -550,20 +550,20 @@ inlineScoreAppoggiaturaFour = \markup {
       c4
       \hideNotes b64 \unHideNotes \bar "|" \noBreak
       \grace c16
-      \revert TextScript #'extra-offset
-      \override NoteHead #'rotation = #'(-40 0 0)
-      \override NoteHead #'text = #( markup #:musicglyph "noteheads.s1" )
-      \override NoteHead #'X-offset =  #-1.36
-      e2(_\markup{\halign #-2 \pad-markup #0.1 \musicglyph #"scripts.sforzato"}
-      \revert  NoteHead #'rotation
-      \revert  NoteHead #'text
-      \revert  NoteHead #'X-offset
+      \revert TextScript.extra-offset
+      \override NoteHead.rotation = #'(-40 0 0)
+      \override NoteHead.text = #( markup #:musicglyph "noteheads.s1" )
+      \override NoteHead.X-offset =  #-1.36
+      e2(_\markup{\halign #-2 \pad-markup #0.1 \musicglyph "scripts.sforzato"}
+      \revert  NoteHead.rotation
+      \revert  NoteHead.text
+      \revert  NoteHead.X-offset
       d4)
       \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 6.9)
+      \override TextScript.extra-offset = #'(1 . 6.9)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "played"}_\markup{\whiteout \pad-markup #0.4 \small "thus  "}
       b2 b2 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       \stemDown
       c4 \bar "|" \noBreak
       \hideNotes b64 \unHideNotes
@@ -575,34 +575,34 @@ inlineScoreAppoggiaturaFour = \markup {
       \cadenzaOff
       \time 4/4
       \grace b16 c4 \grace fis,16 g4 \grace cis16 d4 \grace fis,!16 g4 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 5.8)
+      \override TextScript.extra-offset = #'(1 . 5.8)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 "th:"} b8 \unHideNotes
       b32[ c8..] fis,!32[ g8..] cis!32[ d8..] fis,!32[ g8..]
       \cadenzaOn
       \bar "||"
       %--------------------------LINE 2
-      \override TextScript #'extra-offset = #'(1 . 4.4)
+      \override TextScript.extra-offset = #'(1 . 4.4)
       \grace {c16[ d]} e4 \grace {g,32[ c e]} g4 \bar "|" \noBreak
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 "thus"} b2 \unHideNotes
       c,32[ d e8.]
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 0.3486 . 2.092) ( 1.6936 . 3.188) ( 2.9389 . 3.586) ( 4.4832 . 3.287) )
-      \override TupletNumber #'extra-offset = #'( 0.4 . 7 )
-      \times 2/3 {g,32[ c e} g8.] \bar "||" \noBreak
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 0.3486 . 2.092) ( 1.6936 . 3.188) ( 2.9389 . 3.586) ( 4.4832 . 3.287) )
+      \override TupletNumber.extra-offset = #'( 0.4 . 7 )
+      \tuplet 3/2 {g,32[ c e} g8.] \bar "||" \noBreak
       \hideNotes b64 \unHideNotes
       \sameSizeClef \forceClef
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.6)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.6)
       \hideNotes
       b32-\markup{\whiteout \pad-markup #0.1 \small "but   "}_\markup{\whiteout \pad-markup #0.1 \small "some-"}_\markup{\whiteout \pad-markup #0.1 \small "times"}
       b4 b4 \unHideNotes
       \grace {c,16[d]} e4(d8) r8 \bar "|" \noBreak
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 7.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 7.2)
       \hideNotes
       b32-\markup{\whiteout \pad-markup #0.3 \small "expressively"}_\markup{\whiteout \pad-markup #0.3 \small "thus      "}
       b1 b2 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       c8.[( d32 e]) d8\staccatissimo r \bar "||"
     }
     \layout {
@@ -625,8 +625,8 @@ inlineScoreAppoggiaturaFive = \markup {
       >>
       \hideNotes
       \stemDown
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . -3.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . -3.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
       <<{ e8[(d])}\\{ c8([ b])}>>
@@ -636,7 +636,7 @@ inlineScoreAppoggiaturaFive = \markup {
       <<{ \grace e8 d4}\\{ b4 }>>
       \hideNotes
       \stemDown
-      \override TextScript #'extra-offset = #'(1 . -3.2)
+      \override TextScript.extra-offset = #'(1 . -3.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
       <<{ e8([d]) }\\{b4 }>>
@@ -646,7 +646,7 @@ inlineScoreAppoggiaturaFive = \markup {
       <<{ \grace {cis16[ e]} d4}\\{ b4 }>>
       \hideNotes
       \stemDown
-      \override TextScript #'extra-offset = #'(1 . -3.2)
+      \override TextScript.extra-offset = #'(1 . -3.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
       <<{ cis!32[ e d8.] }\\{b4 }>>
@@ -661,7 +661,7 @@ inlineScoreAppoggiaturaFive = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneStyleGracesOne = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
@@ -715,10 +715,10 @@ partOneStyleGracesOne = \markuplist {
       \italic \bold Fortissimo, or  \bold F \bold \super mo or \dynamic ff, \caps "very loud."
     }
     \paragraph{
-      \italic \bold Forte, or \italic \bold For: or \musicglyph #"f", \caps "loud."
+      \italic \bold Forte, or \italic \bold For: or \musicglyph "f", \caps "loud."
     }
     \paragraph{
-      \italic \bold "Mezzo " \musicglyph #"f", or \italic \bold "Mez:" \musicglyph #"f", \caps "rather loud."
+      \italic \bold "Mezzo " \musicglyph "f", or \italic \bold "Mez:" \musicglyph "f", \caps "rather loud."
     }
   }
 }

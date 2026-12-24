@@ -14,4 +14,4 @@ mi'' ( re'' ) dod'' |
 sol'' la''16 ( sol'' ) fad'' ( mi'' )|
 fad''8 \appoggiatura mi'' re'' fad'' |
 fad'' ( mi''16 fad'' )\appoggiatura mi''8 re'' |
-dod''4 \once \override TextScript #'self-alignment-X = #CENTER fad''8-"Tous"
+dod''4 \once \override TextScript.self-alignment-X = #CENTER fad''8-"Tous"

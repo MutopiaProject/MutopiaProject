@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXII. Arietta.
@@ -11,7 +11,7 @@ LessonXXIIUpper = \relative c''{
   \hideTempo
   \repeat volta 2{
     %LINE 1
-    g8-1-\tweak #'stencil ##f \mf b-3 d-5 b-3|
+    g8-1-\tweak stencil ##f \mf b-3 d-5 b-3|
     c-4 a-2 a4\turn-2|
     b8-3 b16-3 a-2 g8-1 b-3|
     b4-3( a8-2) r8|
@@ -32,13 +32,13 @@ LessonXXIIUpper = \relative c''{
     d-4 c-3 b-2 a-1 c-4 b-3 a-2 g-1|
     <<
       {
-        \override NoteHead #'font-size = #-3
+        \override NoteHead.font-size = #-3
         \cadenzaOn
         s8 e'32-4[ d-3 cis-2]_\markup{\italic "ad libitum"} d16-1[ fis-3 a-5 fis-3] d8-1[ cis-2 c-1 a-2] \bar"|"
-        \revert NoteHead #'font-size
+        \revert NoteHead.font-size
         \cadenzaOff
       }\\{
-        \grace s16\fz d2^\markup{\finger 3}^\fermata
+        d2\fz^\markup{\finger 3}^\fermata
       }
     >>
     \pageBreak

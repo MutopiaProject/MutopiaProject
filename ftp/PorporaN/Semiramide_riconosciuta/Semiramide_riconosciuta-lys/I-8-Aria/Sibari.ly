@@ -79,8 +79,8 @@
       a4 gis h |
       h\melisma ais\melismaEnd cis16[ d e8] |
       d4 \appoggiatura cis h2 |
-      cis4\melisma a8.[ h16] \times 2/3 {cis8[ h a]} |
-      h4 gis8.[ a16] \times 2/3 {h8[ a gis]} |
+      cis4\melisma a8.[ h16] \tuplet 3/2 {cis8[ h a]} |
+      h4 gis8.[ a16] \tuplet 3/2 {h8[ a gis]} |
       a[ cis]\melismaEnd h[ a] gis[ fis] |
       gis4 \appoggiatura fis eis2 |
       a16[ h cis8]\melisma h[ a]\melismaEnd gis[ fis] |

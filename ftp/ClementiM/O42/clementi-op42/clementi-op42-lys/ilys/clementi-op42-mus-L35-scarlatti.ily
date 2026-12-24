@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXXV. Allegro by Scarlatti.
@@ -10,7 +10,7 @@ LessonXXXVUpperB= \relative c''{
   \tempo 4=105 \hideTempo
   \repeat volta 2 {
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r16 d-4 c-3 d-4
     bes8-2 c16 d  g,-1 d'-2 e fis  g fis-2 g a  g-3 bes-5 a g|
     fis4-2 r r16 d-4 c d bes-2 c d bes|
@@ -36,12 +36,12 @@ LessonXXXVUpperB= \relative c''{
     a16-3 bes-4 a d,  bes'-4 c-5 bes d,  \preTrill cis'8\trill^\trillFour b16-2 cis-3  a8-1 b16 cis|
     d-4 e d a  e'-4 f e  a,  f'-4 g f a,  g'-4 a g a,|
     a'8-4 bes16 a g f e-1 d-2  \preTrill cis8\trill^\trillFour b16-2 a-1  d8-5[ g,-2]|
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2.
     f16-1 a-3 d-5 f,-2  e-1 d'-5 e,-1 cis'-4  d,4-1
   }
   \repeat volta 2{
     %LINE 5
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r16 a'-4 g a
     f8-2 g16 a d,-1 a' b cis  d-5 cis-2 d-3 e   d f e d|
     cis4 r r16 a-4 g a f g a f|d d'c d a c bes a bes4 r|
@@ -66,7 +66,7 @@ LessonXXXVUpperB= \relative c''{
     d'8-4 ees16-5 d-4 c-1 bes-3 a-2 g-1
     %LINE 11
     \preTrill fis'8\trill^\trillFour e16-2 d-1  g8-5[ c,-1]|
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2.
     bes16-2 d-3 g-5 bes,-2 a-1 g'-5 fis-4 a,-1  g4-2
   }
 }
@@ -76,7 +76,7 @@ LessonXXXVLowerB=\relative c'{
   \time 4/4
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r4
     <g g,> r g,8-5[ a-4 bes-3 c-1]|
     d16-5 d'-1 c-2 d-1 bes-3 c d bes g4-5 r|
@@ -97,12 +97,12 @@ LessonXXXVLowerB=\relative c'{
     %LINE 5
     d8-1-. r e-. r|f-. r g-. r a-. r r4|f8 r cis r d r e r|
     f4 r8 g a[ g f g]
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2.
     <<{a2 d,8[ d,]}\\{r4 a' s}>>
   }
   \repeat volta 2{
     %LINE 6
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r4
     <d d,> r d8-4 e-3 f-2 g-1|a,16-5 a' g a  f-3 g a f  d4 r|
     d-2 f-1 g,16 g'f g  e f g e | c4 r c-5 e-3|
@@ -120,7 +120,7 @@ LessonXXXVLowerB=\relative c'{
     bes4-2 r8 c-2
     %LINE 10
     d-1[ c-2 bes-3 c-2]
-    \set Score.measurePosition = #(ly:make-moment 1 4)
-    d-1 c d[ d,] g'[ g,]
+    \partial 2.
+    d8-1 c d[ d,] g'[ g,]
   }
 }

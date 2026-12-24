@@ -11,5 +11,10 @@
     \newStaff << \global \basse \includeNotes "basse" >>
   >>
   \layout { #(define tweak-key (*current-piece*)) }
-  \midi { \tempo 4 = 160 }
+
+  \midi {
+    \tempo 4 = 160
+  }
+
+
 }

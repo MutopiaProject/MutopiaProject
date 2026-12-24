@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L41-corelli.ily"
 
 % LESSON XLI. Giga, by Corelli.
@@ -12,7 +12,7 @@
       \new Staff  = "upper"  \with {
         \consists "Bar_number_engraver"
       }{
-        \set Staff.timeSignatureFraction = #'(12 . 8)
+        \set Staff.timeSignature = #'(12 . 8)
         \scaleDurations #'(2 . 3) {
           \LessonXLIUpperB
         }

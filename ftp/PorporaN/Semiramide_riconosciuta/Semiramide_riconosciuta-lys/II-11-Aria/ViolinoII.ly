@@ -32,7 +32,7 @@
     g8 d d d g d d d |
     g4.\prall f16 es d8 c16 b \appoggiatura d8 c b16 a |
     g'4. f16 es d8 c16 b \appoggiatura d8 c b16 a |
-    b16 g d' b g'8 g, g8. \times 2/3 {fis32 g a} a8.\prall g16 |
+    b16 g d' b g'8 g, g8. \tuplet 3/2 {fis32 g a} a8.\prall g16 |
     g,8 g' e c r f e f |
     b, d' h g c c, e c |
     d d' h g c g h g |

@@ -1,8 +1,8 @@
 % Max Reger unaccompanied violin piece,
 % Sonata II, 2nd movement.
 
-\version "2.12.0"
-\relative {
+\version "2.26.0"
+\relative c' {
 
   % measure 1 **********************************************************************************
   \time 3/8
@@ -12,7 +12,7 @@
   <a'=' fs>8.(\< \p ^\markup { \italic espress. } <gs cs,>16 <fs a,>8) \! |
   <es gs,>4( <fs a,>8) |
   <gs b,>8.( <a cs,>16
-  \override Hairpin #'to-barline = ##f
+  \override Hairpin.to-barline = ##f
   <d, b>8)\> |
   <fs a,>4(\! cs'8) |
   <fs cs d,>8.--\< b,16_~ <b gs'>8 |
@@ -62,7 +62,7 @@
   <e gs>) <cs a'>( <ds fs>) |
 
 %%%%% measure 25 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  <bs gs'>([ <cs es>]) \pp \times 4/6 {<b, fs' d'>32( \ff fs'' b fs d b) } |
+  <bs gs'>([ <cs es>]) \pp \tuplet 6/4 {<b, fs' d'>32( \ff fs'' b fs d b) } |
   es,32( \< gs) cs-. d-. cs( es) fs-. gs-. a( gs)\! a-. b-. |
   cs( fs cs b) a( fs cs a) gs( fs) cs( a) |
 
@@ -81,8 +81,8 @@
   % The next 5 or 6 lines are needed to create the turn with a sharp
   % under it, and between the notes instead of above them:
   % First, the setup:
-  \once \override TextScript #'avoid-slur = #'inside
-  \once \override TextScript #'outside-staff-priority = ##f
+  \once \override TextScript.avoid-slur = #'inside
+  \once \override TextScript.outside-staff-priority = ##f
   % Now here are the notes that this applies to, with the sharp symbol
   % and the turn symbol both contained within a markup column:
   <gs= e' b' b'>8(^\markup \tiny \override #'(baseline-skip . 1)
@@ -90,7 +90,7 @@
     \halign #-2.3   % to place the stuff horizontally
     \center-column
     {
-      \musicglyph #"scripts.turn"
+      \musicglyph "scripts.turn"
       \sharp
     }
   }

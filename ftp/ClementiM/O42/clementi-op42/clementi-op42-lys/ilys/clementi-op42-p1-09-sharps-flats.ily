@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreChromaticScale = \markup {
   " " \general-align #Y #CENTER
@@ -142,7 +142,7 @@ inlineScoreFirstExampleSharp = \markup {
       \clef treble
       \cadenzaOn
       g16[ f e fis] g[ b a fis] \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 4.55)
+      \override TextScript.extra-offset = #'(1 . 4.55)
       \hideNotes b,1.-\markup{\whiteout \pad-markup #0.4 "is played as if written thus"} f'1. b,1\unHideNotes
       \sameSizeClef \forceClef
       g'16[ f e fis] g[ b a fis!] \bar "||"
@@ -164,7 +164,7 @@ inlineScoreSecondExampleFlat = \markup {
       \cadenzaOn
       \stemDown
       b16[ c d bes] a[ bes a bes] \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 4.55)
+      \override TextScript.extra-offset = #'(1 . 4.55)
       \hideNotes b2 b1.-\markup{\whiteout \pad-markup #0.4 "as if written thus"} b2  b1.\unHideNotes
       \sameSizeClef \forceClef
       b16[ c d bes] a[ bes! a bes!] \bar "||"
@@ -187,7 +187,7 @@ inlineScoreThirdExampleNatural = \markup {
       \cadenzaOn
       \stemDown
       f16[ c a bes] c[ b c b] c[ d c b] c4 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 4.55)
+      \override TextScript.extra-offset = #'(1 . 4.55)
       \hideNotes b1.-\markup{\whiteout \pad-markup #0.4 \smaller "as if written thus"} b2  b1.\unHideNotes
       \sameSizeClef \forceClef
       \key f \major
@@ -211,7 +211,7 @@ inlineScoreFourthExampleSharpOverBar = \markup {
       \stemDown
       g16[ fis e d] e[ fis g fis] \bar "|" \noBreak
       fis[ g a g] g4 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(1 . 4.4)
+      \override TextScript.extra-offset = #'(1 . 4.4)
       \hideNotes b1.-\markup{\whiteout \pad-markup #0.4  "as if written thus"} b2  b1.\unHideNotes
       \sameSizeClef \forceClef
       g16[ fis! e d] e[ fis! g fis!] \bar "|" \noBreak
@@ -235,10 +235,9 @@ inlineScoreOrderOfSharps = \markup {
       \relative c''{
         \set Staff.instrumentName = \markup{\column{\concat{"The order of " \caps "sharps  "} \line{"  at the clef."}}}
         \clef treble
-        \override Stem #'transparent = ##t
-        \override Flag #'transparent = ##t
-        \override Beam #'transparent = ##t
-        \override NoteHead #'transparent = ##t
+        \override Stem.transparent = ##t
+        \override Beam.transparent = ##t
+        \override NoteHead.transparent = ##t
         fis8 cis gis' dis ais eis' bis
       }
       \layout {
@@ -265,10 +264,9 @@ inlineScoreOrderOfFlats = \markup {
       \relative c''{
         \set Staff.instrumentName = \markup{\column{\concat{"The order of " \caps "flats  "} \line{"  at the clef."}}}
         \clef treble
-        \override Stem #'transparent = ##t
-        \override Flag #'transparent = ##t
-        \override Beam #'transparent = ##t
-        \override NoteHead #'transparent = ##t
+        \override Stem.transparent = ##t
+        \override Beam.transparent = ##t
+        \override NoteHead.transparent = ##t
         bes8 ees aes, des ges, ces fes,
       }
       \layout {
@@ -286,7 +284,7 @@ inlineScoreOrderOfFlats = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneSharpsFlatsOne = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {

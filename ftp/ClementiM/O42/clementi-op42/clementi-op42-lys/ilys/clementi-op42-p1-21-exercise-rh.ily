@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 
 %\include "definitions.ily"
 
@@ -74,18 +74,15 @@ scoreFingeringExerciseFour = \markup {
       \cadenzaOn
       \stemDown
       r16 bes16-3[ a-2 bes-3] c-4[ c-3 bes-2 c-3] d-4[ d-3 c-2 d-3] ees-4[ ees-3 d-2 ees-3] \stemNeutral
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       f16-4
       \bar "|." \noBreak
       r16 f16-3[ a-5 f-3] c-1[ c-3 f-5 c-3] \stemDown a-1[ a-3 c-5 a-3] \stemNeutral
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       f16-1
       \bar "|."  \noBreak
       r16 f'16-3[ bes-5 f-3] d-1[ d-3 f-5 d-3] bes!-1[ bes-3 d-5 bes-3]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       f16-1
       \bar "|."
     }
@@ -104,8 +101,7 @@ scoreFingeringExerciseFive = \markup {
       \clef treble
       \cadenzaOn
       r16 ees16-2[ d-1 ees-2] g-4[ g-2 f-1 g-2] \stemDown bes!-4[ bes-2 a-1 bes-2] ees!-4[ ees-2 d-1 ees-2] \stemNeutral
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       g16-4
       \bar "|." \noBreak
       s32
@@ -114,8 +110,8 @@ scoreFingeringExerciseFive = \markup {
       \bar "|." \noBreak
       s32
       \set Staff.printKeyCancellation = ##f
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
       c,16-1-2[ e-3-4  d-1-2 f-3-4] e-1-2[ g-3-4 f-1-2 a-3-4]
       \stemDown g[ bes a c] b-1-2[ d-3-4 c8-2-3] \stemNeutral
@@ -139,8 +135,8 @@ scoreFingeringExerciseSix = \markup {
       bes16-2[ d-4 c-1 ees-3] d-1[ f-3 ees-2 g-4] f-1[ aes-3 g-1 bes-3] \stemUp a-1[ c-3 bes8-2] \stemNeutral
       \bar "|." \noBreak
       s32
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key g \major
       e,16-1[ g-3 fis-2 a-4] g-1[ b-3 a-1 c-3]
       \bar "|." \noBreak
@@ -150,8 +146,8 @@ scoreFingeringExerciseSix = \markup {
       \bar "|." \noBreak
       s32
       \forceClef \sameSizeClef
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
       c8-1-2[ d-2-3 e-3-4] d-1-2[ e-2-3 f-3-4] e-1-2[ f-2-3 g-3-4] f-1-2[ g-2-3 a-3-4]
       \bar "|."
@@ -177,8 +173,8 @@ scoreFingeringExerciseSeven = \markup {
       \bar "|." \noBreak
       s32
       \forceClef \sameSizeClef
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
       d,16-4[ c-3 b-2 c-1] f-4[ e-3 dis-2 e-1] a-4[ g-3 fis-2 g-1] d'-4[ c-3 b-2 c-1]
       \bar "|" \noBreak
@@ -230,20 +226,18 @@ scoreFingeringExerciseNine = \markup {
       \bar "|." \noBreak
       c,16-3[ bes-2 a-1 bes-2] g'8-5
       \bar "|." \noBreak
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       d16-3[ cis-2  b-1 cis-2] a'8-5
       \bar "|."   \noBreak
       e16-4[ d-3 cis!-2 d-1] a'8
       \bar "|." \noBreak
       bes,16-2-2[ c-1-1 d-2-3 ees-3-4] f-4-5[ ees-3-4 d-2-3 c-1-1]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       bes4-2-2
       \bar "|." \noBreak
       ees16-2-2[ f-1-1 g-2-3 aes-3-4] bes-4-5[ aes-3-4 g-2-3 f-1-1]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       ees4-2-2
       \bar "|."
     }
@@ -286,14 +280,13 @@ scoreFingeringExerciseEleven = \markup {
       gis16-2[ b-3 e-5 d-4] c!-3[ b-2 a-1 g-3]
       \bar "|" \noBreak
       fis16-2[ a-3 d-5 c] b[ a g f-2]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
-      \once \override TextScript #'extra-offset = #'(2.1 . 3.8 )
+      \once \override Stem.transparent = ##t
+      \once \override TextScript.extra-offset = #'(2.1 . 3.8 )
       e4*2-1-\markup{"&"}
       \bar "|." \noBreak
       \time 12/8
       e8-1[ g-2 c-5] f,-1[ a-2 d-5] g,-1[ b e] a,[ c
-      \once \override TextScript #'extra-offset = #'(1.1 . 4.6 )
+      \once \override TextScript.extra-offset = #'(1.1 . 4.6 )
       f]-\markup{"&"}
       \bar "|." \noBreak
     }
@@ -313,11 +306,11 @@ scoreFingeringExerciseTwelve = \markup {
       \time 18/8
       \key ees \major
       g8-1[ bes-3 ees-5] aes,-2[ c-3 f-5] bes,-2[ d-3 g-5] c,-1[ ees-3 aes-5] d,-1[ f-3 bes-5] ees,-2[ g-3
-      \once \override TextScript #'extra-offset = #'(0.8 . 3.0 )
+      \once \override TextScript.extra-offset = #'(0.8 . 3.0 )
       c-5]-\markup{"&"}
       \bar "|." \noBreak
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
       \time 3/4
       e,,16-1[ g-3 c-5 e,-1] f-2[ a-3 d-5 f,-1] g-2[ b-3 e-5 g,-1]
@@ -325,9 +318,8 @@ scoreFingeringExerciseTwelve = \markup {
       \noBreak
       \time 4/4
       c'16-5[ g-2 e-1 c'-5] b-4[ f-2 d-1 b'-5] a-4[ e-2 c-1 a'-5]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
-      \once \override TextScript #'extra-offset = #'(0.4 . 3.4 )
+      \once \override Stem.transparent = ##t
+      \once \override TextScript.extra-offset = #'(0.4 . 3.4 )
       g4-4-\markup{"&"}
       \bar "|."
     }
@@ -415,8 +407,8 @@ scoreFingeringExerciseSixteen = \markup {
       \time 8/16
       g,16-1[ bes!-2 c-3 e-5] f,[ a c-3  f-5]
       \bar "|." \noBreak
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
       \time 4/4
       f,16-1[ f'-4 a-5 g-4] f-3[ e-2 d-1 c-2] b!-1[ d-2 f-3 b-5] c,[ e g-3 c-5]
@@ -516,8 +508,8 @@ scoreFingeringExerciseTwenty = \markup {
       \bar "|." \noBreak
       \time 2/4
       \phrasingSlurDown
-      \override TextScript #'avoid-slur = #'inside
-      \override TextScript #'outside-staff-priority = ##f
+      \override TextScript.avoid-slur = #'inside
+      \override TextScript.outside-staff-priority = ##f
       c'16-1[\( ees-2 fis-3 a-4]_\markup {\smaller bis}  c-5[ a-4 fis-3 ees!-2]\)
       \bar "|" \noBreak
       \phrasingSlurDown
@@ -545,19 +537,19 @@ scoreFingeringExerciseTwentyOne = \markup {
       \clef treble
       \time 2/4
       \phrasingSlurDown
-      \override TextScript #'avoid-slur = #'inside
-      \override TextScript #'outside-staff-priority = ##f
+      \override TextScript.avoid-slur = #'inside
+      \override TextScript.outside-staff-priority = ##f
       aes16-1[\( b!-2 d-3 f!-4]_\markup {\smaller bis} aes-5[ f d b!]\)
       \bar "|" \noBreak
       \phrasingSlurDown
       g16-1[\( bes-2 des-3 e!-4]_\markup {\smaller bis} g-5[ e des bes]\)
       \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(2.1 . 3.8 )
+      \override TextScript.extra-offset = #'(2.1 . 3.8 )
       \cadenzaOn
       \hideNotes
       c8-\markup{"&"} c8
       \stopStaff
-      \override TextScript #'extra-offset = #'(1.6 . 7.0 )
+      \override TextScript.extra-offset = #'(1.6 . 7.0 )
       c-\markup{
         \column{
           \line{"downward 9 or 10 bars longer, keeping down the thumb"}
@@ -594,7 +586,7 @@ scoreFingeringExerciseTwentyTwo = \markup {
       \bar "|." \noBreak
       \stopStaff
       \hideNotes
-      \once \override TextScript #'extra-offset = #'(1.1 . 7.7 )
+      \once \override TextScript.extra-offset = #'(1.1 . 7.7 )
       c'4-\markup{
         \column{
           \smaller
@@ -634,16 +626,14 @@ scoreFingeringExerciseTwentyThree = \markup {
       <g b>-2-4[ <f a>-1-3 <e g>-3-5 <d f>-2-4]
       \noBreak
       \time 1/4
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       <c e>4-1-3
       \bar "|." \noBreak
       \time 3/4
       \stemDown
       <c' e>16-1-2[ <f a>-3-5 <e g>-2-4 <d f>-1-3]
       <c e>-1-2[ <f a>-3-5 <e g>-2-4 <d f>-1-3]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       <c e>4-1-2
       \bar "|." \noBreak
       \key f \major
@@ -682,14 +672,14 @@ scoreFingeringExerciseTwentyFour = \markup {
       <cis e>-3-5[ <b d>-2-4 <a cis>-1-3 <b d>-2-4]
       <a cis>4-1-3
       \bar "|." \noBreak
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key c \major
-      <c, e>8-|-1-3[^Staccato <d f>-|-1-3 <e g>-|-1-3 <f a>-|-1-3]
-      <g b>-|-1-3[ <a c>-| <b d>-| <c e>-|]
+      <c, e>8-!-1-3[^Staccato <d f>-!-1-3 <e g>-!-1-3 <f a>-!-1-3]
+      <g b>-!-1-3[ <a c>-! <b d>-! <c e>-!]
       \noBreak
-      <c, e>8-|-2-4[^"thus:"^"or" <d f>-|-2-4 <e g>-|-2-4 <f a>-|-2-4]
-      <g b>-|-2-4[ <a c>-| <b d>-| <c e>-|] |
+      <c, e>8-!-2-4[^"thus:"^"or" <d f>-!-2-4 <e g>-!-2-4 <f a>-!-2-4]
+      <g b>-!-2-4[ <a c>-! <b d>-! <c e>-!] |
       \bar "|."
     }
     \layout {
@@ -714,24 +704,23 @@ scoreFingeringExerciseTwentyFive = \markup {
       \time 5/4
       <b' g'>8-1-5[\( <c e>-2-4 <a f'>-1-5 <b d>-2-4]
       <g e'>-1-5[ <a c>-2-4 <f d'>-1-5 <g b>-2-4]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       <e c'>4-1-5\)
       \bar "|." \noBreak
       \grace s32
       \forceClef \sameSizeClef
       \key bes \major
       \time 4/4
-      \override TupletNumber #'stencil = ##f
-      \times 2/3 {<bes' d>8-2-4[ <a c>-1-3 <bes d>-2-4]}
-      \times 2/3 {<c ees>-1-3 <d f>-2-4 <ees g>-3-5}
-      \times 2/3 {<d f>-2-4 <ees g>-3-5 <d f>-2-4}
-      \times 2/3 {<c ees>-1-3 <bes d>-3-5 <a c>-2-4}
+      \override TupletNumber.stencil = ##f
+      \tuplet 3/2 {<bes' d>8-2-4[ <a c>-1-3 <bes d>-2-4]}
+      \tuplet 3/2 {<c ees>-1-3 <d f>-2-4 <ees g>-3-5}
+      \tuplet 3/2 {<d f>-2-4 <ees g>-3-5 <d f>-2-4}
+      \tuplet 3/2 {<c ees>-1-3 <bes d>-3-5 <a c>-2-4}
       \noBreak
-      \times 2/3 {<g bes>-1-3 <a c>-2-4 <bes d>-3-5}
-      \times 2/3 {<c ees>-1-3 <d f>-2-4 <ees g>-3-5}
-      \times 2/3 {<bes d>-2-4 <c ees>-3-5 <bes d>-2-4}
-      \times 2/3 {<a c>-1-3 <bes d>-2-4 <a c>-1-3}
+      \tuplet 3/2 {<g bes>-1-3 <a c>-2-4 <bes d>-3-5}
+      \tuplet 3/2 {<c ees>-1-3 <d f>-2-4 <ees g>-3-5}
+      \tuplet 3/2 {<bes d>-2-4 <c ees>-3-5 <bes d>-2-4}
+      \tuplet 3/2 {<a c>-1-3 <bes d>-2-4 <a c>-1-3}
       \bar "|."
     }
     \layout {
@@ -756,8 +745,8 @@ scoreFingeringExerciseTwentySix = \markup {
       \bar "|." \noBreak
       \grace s32
       \forceClef \sameSizeClef
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key a \major
       \time 6/4
       <a, e'>16-1-3[ <cis a'>-2-5 <b gis'>-1-4 <cis a'>-2-5 <b gis'>-1-4 <cis a'>-2-5]
@@ -789,14 +778,13 @@ scoreFingeringExerciseTwentySeven = \markup {
       <a cis>-1-3[ <b d>-2-4 <cis e>-3-5 <d fis>-1-2]
       <e gis>-1-3[ <fis a>-2-4 <gis b>-3-5 <fis a>-2-4]
       <e gis>-1-3[ <d fis>-1-2 <cis e>-3-5  <d b>-1-2]
-      \once \override Stem #'transparent = ##t
-      \once \override Flag #'transparent = ##t
+      \once \override Stem.transparent = ##t
       <cis a>4-1-3 |
       \bar "|." \noBreak
       \grace s32
       \forceClef \sameSizeClef
-      \set Staff.lastKeySignature = #'()
-      \set Staff.keySignature = #'()
+      \set Staff.lastKeyAlterations = #'()
+      \set Staff.keyAlterations = #'()
       \key d \major
       \time 5/4
       <d' fis>16-1-4[ <cis e>-2-3 <d fis>-1-4 <cis e>-2-3]
@@ -870,11 +858,10 @@ scoreFingeringExerciseTwentyNine = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneFingeringRightHand = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph{  }
     \paragraph{ \scoreFingeringExerciseOne " " \scoreFingeringExerciseTwo }
     \paragraph{ \scoreFingeringExerciseThree }
     \paragraph{ \scoreFingeringExerciseFour }
@@ -903,6 +890,5 @@ partOneFingeringRightHand = \markuplist {
     \paragraph{ \scoreFingeringExerciseTwentySeven }
     \paragraph{ \scoreFingeringExerciseTwentyEight }
     \paragraph{ \scoreFingeringExerciseTwentyNine }
-    \paragraph{  }
   }
 }

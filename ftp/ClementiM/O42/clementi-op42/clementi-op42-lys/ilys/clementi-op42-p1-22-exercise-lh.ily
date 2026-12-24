@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 %\include "definitions.ily"
 
@@ -41,9 +41,9 @@ scoreFingeringExerciseThirtyOne = \markup {
       \stemNeutral
       \bar "|." \noBreak
       \time 3/4
-      c,,16-5[ c'-1 ees-4 g-2] c-1[ g-2 ees-4 c-1] \once \override Stem #'transparent = ##t \once \override Flag #'transparent = ##t c,4-5
+      c,,16-5[ c'-1 ees-4 g-2] c-1[ g-2 ees-4 c-1] \once \override Stem.transparent = ##t c,4-5
       \bar "|." \noBreak
-      e'!16-5-4 f-4-3 g-3-2 a-1-1 bes-2-2 a-1-1 g-3-2 f-4-3 \once \override Stem #'transparent = ##t \once \override Flag #'transparent = ##t e4-5-4
+      e'!16-5-4 f-4-3 g-3-2 a-1-1 bes-2-2 a-1-1 g-3-2 f-4-3 \once \override Stem.transparent = ##t e4-5-4
       \bar "|."
     }
     \layout {
@@ -99,7 +99,7 @@ scoreFingeringExerciseThirtyThree = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneFingeringLeftHand = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
@@ -107,13 +107,10 @@ partOneFingeringLeftHand = \markuplist {
     \paragraph{ \scoreFingeringExerciseThirtyOne }
     \paragraph{ \scoreFingeringExerciseThirtyTwo }
     \paragraph{ \scoreFingeringExerciseThirtyThree }
-    \paragraph{  }
     \paragraph{
       The majority of the preceding passages for the right hand can be used
       for the same exercise with the left hand, by the ingenuity and industry
       of the pupil, which is very advantageous.
     }
-    \paragraph{  }
-    \paragraph{  }
   }
 }

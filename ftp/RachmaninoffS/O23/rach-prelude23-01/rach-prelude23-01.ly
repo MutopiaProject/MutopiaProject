@@ -44,7 +44,7 @@
 % LilyPond template for keyboard solo piece
 %%--------------------------------------------------------------------
 
-\version "2.18.2"
+\version "2.26.0"
 
 %---------------------------------------------------------------------
 %--Paper-size setting must be commented out or deleted upon submission.
@@ -94,7 +94,7 @@
   % and spacing purposes only.  There's no need to change these.
   % These blocks will be overridden by Mutopia during the publishing process.
   footer = "Mutopia-2014/08/15-1958"
-  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url #"http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
+  copyright =  \markup { \override #'(baseline-skip . 0 ) \right-column { \sans \bold \with-url "http://www.MutopiaProject.org" { \abs-fontsize #9  "Mutopia " \concat { \abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project " } } } \override #'(baseline-skip . 0 ) \center-column { \abs-fontsize #11.9 \with-color #grey \bold { \char ##x01C0 \char ##x01C0 } } \override #'(baseline-skip . 0 ) \column { \abs-fontsize #8 \sans \concat { " Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " " 2014 " by " \maintainer " " \char ##x2014 " " \footer } \concat { \concat { \abs-fontsize #8 \sans{ " " \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License " \char ##x2014 " free to distribute, modify, and perform" } } \abs-fontsize #13 \with-color #white \char ##x01C0 } } }
   tagline = ##f
 }
 
@@ -107,7 +107,7 @@ oH = \once \omit Hairpin
 
 subBeam = {
   \once \set subdivideBeams = ##t
-  \once \set baseMoment = #(ly:make-moment 1 8)
+  \once \set beatBase = #1/8
 }
 
 barLinePad = {
@@ -129,13 +129,13 @@ barLinePad = {
 % for moving cresc and dim horizontally
 moveDynSpan =
 #(define-music-function
-  (parser location offset)
+  (offset)
   (number?)
   #{ \once \override DynamicTextSpanner.bound-details.left.stencil-offset = #(cons offset 0) #})
 % delicate positioning of dynamic text
 moveDyn =
 #(define-music-function
-  (parser location initial real)
+  (initial real)
   (number? number-pair?)
   (set-car! real (- (car real) initial))
   #{
@@ -143,21 +143,7 @@ moveDyn =
     \once \override DynamicText.extra-offset = #real
   #})
 
-% Default tenuto hides inside slur, pushing slurs outwards and prevent
-% staves to be compacted. And padding is too small, so it can stick
-% very close to beams.
-#(define my-script-alist (list-copy default-script-alist))
-#(set! my-script-alist
-       (acons "tenutoalt"
-              (acons 'avoid-slur 'outside
-                     (acons 'quantize-position #f
-                            (acons 'padding 0.4
-                                   (assoc-ref default-script-alist "tenuto"))))
-              my-script-alist))
-
-#(assoc-set! (assoc-ref my-script-alist "tenuto") 'padding 0.4)
-
-tenutoAlt = #(make-articulation "tenutoalt")
+tenutoAlt = \tenuto
 
 
 %-------- The following funcs are for slur shape tuning
@@ -201,7 +187,7 @@ tenutoAlt = #(make-articulation "tenutoalt")
        (set! tied? #t)))
 
 #(define (add-articulation articulation m)
-   (let ((ar (make-music 'ArticulationEvent 'articulation-type articulation)))
+   (let ((ar (make-music 'ArticulationEvent 'articulation-type (string->symbol articulation))))
      (for-some-music
       (lambda (evt)
         (let ((name    (ly:music-property evt 'name))
@@ -228,7 +214,7 @@ tenutoAlt = #(make-articulation "tenutoalt")
       m)))
 
 addArticulation =
-#(define-music-function (parser location articulation mus)
+#(define-music-function (articulation mus)
    (string? ly:music?)
    "Add same articulation to all notes except rests, grace and tied notes"
    (set! tied? #f)
@@ -298,8 +284,7 @@ RHtwo = \relative c {
 }
 
 RH = \relative c'' {
-  % invisible bar to cope with left hand grace note, see start of left hand portion
-  \partial 16 \afterGrace s16 { s4*2/3 } \bar ""
+  \grace { s4*2/3 }
 
   R1 |
   r4 fis2(-- -\tweak X-offset -4 ^\mf e4^\> |
@@ -443,10 +428,9 @@ LHone = \relative c' {
   \temporary \omit DynamicText
   <>\pp
 
-  % staff or voice starting with grace note has been b0rked for ages
-  \partial 16 \relative c, {
-    \afterGrace s16 { \scaleDurations 2/3 { fis8[( cis'8] } }
-  } \bar ""
+  \relative c, {
+    \grace { \scaleDurations 2/3 { fis8[( cis'8] } }
+  }
 
   \oH a16\< fis' b, fis'\mp)
   \temporary \omit Hairpin
@@ -509,7 +493,6 @@ LHone = \relative c' {
 }
 
 LHtwo = \relative c {
-  \partial 16 s16 |
   fis8 gis a4 a a |
   ais ais ais ais |
   b b b b |
@@ -751,7 +734,7 @@ LH = {
 
 Dynamics = {
   \tempo \markup \huge "Largo." 4 = 58
-  \partial 16 s16 |
+  \grace { s4*2/3 }
   % bar 1-10
   \set Score.tempoHideNote = ##t
   \override Score.MetronomeMark.font-size = 1
@@ -830,14 +813,13 @@ Dynamics = {
   \context PianoStaff \with {
     \accidentalStyle PianoStaff.piano
   } <<
-    \new Staff << \ct \key fis \minor \time 4/4 \RH >>
+    \new Staff { \ct \key fis \minor \time 4/4 \RH }
     \new Dynamics << \Dynamics >>
-    \new Staff << \cb   \key fis \minor \time 4/4 \LH >>
+    \new Staff { \cb   \key fis \minor \time 4/4 \LH }
   >>
   \layout {
     \context {
       \Score
-      scriptDefinitions = #my-script-alist
       \omit TupletBracket
       \override TupletBracket.avoid-slur = #'ignore
       \override DynamicTextSpanner.font-size = 0

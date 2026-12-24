@@ -1,6 +1,6 @@
 \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 80
   \set Staff.instrumentName="Violino I"
   \set Staff.midiInstrument="violin"
@@ -14,7 +14,7 @@
     <fis a, d,>8 a a8.\prall g32 fis <e cis a>8 g g8. fis32 e |
     <fis a, d,>8 a a8.\prall g32 fis <e cis a>8 g g8. fis32 e |
     fis16 d a' d, d' d, a' d, fis d a' d, d' d, a' d, |
-    h'8.\prall \times 2/3{a32 h cis} d8 d, d8.\prall \times 2/3 {cis32 d e} e8.\prall d16 |
+    h'8.\prall \tuplet 3/2{a32 h cis} d8 d, d8.\prall \tuplet 3/2 {cis32 d e} e8.\prall d16 |
     d4 r8 fis16 g a8 a a a |
     d16 cis32 h a8 a a h a4 d8 |
     a8 g16 fis g fis fis g fis d a' d, d'8 h |
@@ -32,7 +32,7 @@
     h,8 fis' e, a' h4 gis |
     a8 cis a fis cis4 h |
     cis16 a e' a, a' a, e' a, cis a e' a, a' a, e' a, |
-    <fis' a, d,>8. \times 2/3 {e32 fis gis} a8 a, a8. \times 2/3 {gis32 a h} h8. a16 |
+    <fis' a, d,>8. \tuplet 3/2 {e32 fis gis} a8 a, a8. \tuplet 3/2 {gis32 a h} h8. a16 |
     a8. h16 a16 g fis e d8 a'' a a |
     d16 cis32 h a8 a a c h4 c8 |
     h a16 g a8 g16 fis g a h4 c8 |
@@ -49,8 +49,8 @@
     g4 a <fis a, d,>8 a a8.\prall g32 fis |
     <e a cis>8 g g8. fis32 e <fis a, d,>8 a a8. g32 fis |
     <e a cis>8 g g8. fis32 e fis16 d a' d, d' d, a' d, |
-    fis d a' d, d' d, a' d, h'8.\prall \times 2/3 {a32 h cis} d8 d, |
-    d8.\prall \times 2/3 {cis32 d e} e8.\prall d16 d4 \bar "||" r8 d16 e |
+    fis d a' d, d' d, a' d, h'8.\prall \tuplet 3/2 {a32 h cis} d8 d, |
+    d8.\prall \tuplet 3/2 {cis32 d e} e8.\prall d16 d4 \bar "||" r8 d16 e |
     fis8 fis fis fis h16 a32 g fis8 fis fis |
     g fis h h h h ais ais |
     h fis h, h h h ais cis |
@@ -61,7 +61,7 @@
     a a a a eis eis eis eis |
     fis a cis cis h h gis gis |
     fis fis, fis d cis4 r |
-    r2 r4 r8\fermata fis'16 g \override Score.RehearsalMark #'direction = #DOWN \once \override Score.RehearsalMark #'break-visibility =
+    r2 r4 r8\fermata fis'16 g \override Score.RehearsalMark.direction = #DOWN \once \override Score.RehearsalMark.break-visibility =
     #begin-of-line-invisible \mark \markup { "D.C." }|
     \bar "|."
   }

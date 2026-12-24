@@ -13,5 +13,5 @@
     indent = \largeindent
     \context { \Staff \remove "Time_signature_engraver" }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }
+  \midi { \tempo 4 = 144 }
 }

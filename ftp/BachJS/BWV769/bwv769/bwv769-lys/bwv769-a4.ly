@@ -1,4 +1,4 @@
-﻿\version "2.8.1"
+﻿\version "2.26.0"
 \include "deutsch.ly"
 \header {
   mutopiatitle = "Vom Himmel hoch, da komm ich her"
@@ -14,7 +14,7 @@
   lastupdated = "2006-05-10"
 
   title = \markup {
-    \center-align {
+    \center-column {
       \fontsize #0 "Einige canonische Veränderungen"
       \fontsize #-2 "über das Weihnachtslied:"
       \fontsize #-1 "Vom Himmel hoch da komm' ich her"
@@ -27,39 +27,31 @@
     }
   }
   footer = "Mutopia-2006/05/20-768"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 % Settings for A4 paper format
 #(set-default-paper-size "a4" 'landscape)
-tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 44 . 5.5 ) ( 46.5 . -2 ) ) }
+tiecontrolpoints = { \once\override Tie.control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 44 . 5.5 ) ( 46.5 . -2 ) ) }
 
 % Settings for Letter paper format
 %{
 #(set-default-paper-size "letter" 'landscape)
-tiecontrolpoints = { \once\override Tie #'control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 41 . 5.5 ) ( 43.2 . -2 ) ) }
+tiecontrolpoints = { \once\override Tie.control-points = #'( ( 1 . -2 ) ( 5 . 3 ) ( 41 . 5.5 ) ( 43.2 . -2 ) ) }
 %}
 
 #(set-global-staff-size 18)
-#(define set-script-property (lambda (script property value)
-                               (append! (cdr (assoc script default-script-alist))
-                                        (list (cons property value)))))
-#(set-script-property "mordent"    'avoid-slur 'outside)
-#(set-script-property "prall"      'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-#(set-script-property "prallprall" 'avoid-slur 'outside)
-
 halsdown = { \stemDown \tieDown \slurDown }
 halsneutral = { \stemNeutral \tieNeutral \slurNeutral }
-halsup = { \stemUp \tieUp \slurUp}mmrestdown = { \once \override MultiMeasureRest #'staff-position = #-2 }
-mmrestup = { \once \override MultiMeasureRest #'staff-position = #4 }
+halsup = { \stemUp \tieUp \slurUp}mmrestdown = { \once \override MultiMeasureRest.staff-position = #-2 }
+mmrestup = { \once \override MultiMeasureRest.staff-position = #4 }
 staffdown = { \change Staff = "left" \halsup }
 staffup = { \change Staff = "right" \halsdown }
-textscriptdow = { \once \override TextScript #'extra-offset = #'(0 . -0.5) }
+textscriptdow = { \once \override TextScript.extra-offset = #'(0 . -0.5) }
 
 globalone = {
   \key c \major
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 rightone = {
@@ -123,13 +115,12 @@ leftone = {
 pedalone = {
   \new Voice \relative c' {
     \globalone
-    \override TupletBracket #'bracket-visibility = ##f
-    \set tupletNumberFormatFunction = #'()
-    \override Staff.TimeSignature #'stencil = #ly:text-interface::print
-    \override Staff.TimeSignature #'text = \markup { \musicglyph #"timesig.C44" }
+    \override TupletBracket.bracket-visibility = ##f
+    \override Staff.TimeSignature.stencil = #ly:text-interface::print
+    \override Staff.TimeSignature.text = \markup { \musicglyph "timesig.C44" }
     \time 12/8
     \clef bass
-    \times 3/2 {
+    \tuplet 2/3 {
       R1
       r2 c
       h4 a h g
@@ -148,7 +139,7 @@ pedalone = {
       r2 c
       %% Takt 15 ==================================================
       h4 a g a8. g16
-      f8. e16 d4 \override Tie #'staff-position = #'-2.2 c2~
+      f8. e16 d4 \override Tie.staff-position = #'-2.2 c2~
       c1~
       c1_\fermata
     }
@@ -158,7 +149,7 @@ pedalone = {
 globaltwo = {
   \key c \major
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 righttwo = {
@@ -258,7 +249,7 @@ pedaltwo = {
     %% Takt 20 ==================================================
     g2 a
     f4 e d2
-    \override Tie #'staff-position = #'-2.2 c1~
+    \override Tie.staff-position = #'-2.2 c1~
     c1_\fermata \bar "|."
   }
 }
@@ -266,7 +257,7 @@ pedaltwo = {
 globalthree = {
   \key c \major
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 sopranthree = {
@@ -324,7 +315,7 @@ altthree = {
     %% Takt 10 ==================================================
     d16 f8 e16 \appoggiatura e f8._\mordent g16 \tieDown \appoggiatura f e8 e\rest g16\rest c h a
     % avoid slurs clashing into each other in bar 13
-    \overrideProperty #"PianoStaff.NonMusicalPaperColumn" #'line-break-system-details #'((fixed-alignment-extra-space . 3)) \break
+    \overrideProperty PianoStaff.NonMusicalPaperColumn.line-break-system-details #'((fixed-alignment-extra-space . 3)) \break
     g16 f a g f32[( e d16) e32( d c16]) h16 d g8~ g16[ f e32 f d16]
     c8. d32 e d16 c d8~ d16 g, c h c e8 d16
     d16 f8 e16 \appoggiatura f e d \appoggiatura e d c c h \appoggiatura c h a \slurDown gis( a) a( h)
@@ -438,16 +429,12 @@ pedalthree = {
 globalfour = {
   \key c \major
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 sopranfour = {
   \new Voice \relative c' {
     \globalfour
-    #(revert-auto-beam-setting '(end 1 32 4 4) 1 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 3 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 5 8)
-    #(revert-auto-beam-setting '(end 1 32 4 4) 7 8)
     r8 c e a~ a g4 fis16 e
     fis32 g a h c4 h16\prall a h g \appoggiatura f e4 d16 c
     d8 r r16 d e fis g d g8~ g16 a32 g f16 e
@@ -536,7 +523,7 @@ altfour = {
     %% Takt 25 ==================================================
     a8 h c h c16\rest g8 f16 g4
     f8 c d e f c'\rest c\rest c,
-    d8 h' a4 \once \override Tie #'staff-position = #'4 g2~
+    d8 h' a4 \once \override Tie.staff-position = #'4 g2~
     g16 c, d8 e4~ e8 a~ a16 g f e
     d8 g e16( g h c) h8 d, g a\rest
     %% Takt 30 ==================================================
@@ -671,7 +658,7 @@ pedalfour = {
 globalfive = {
   \key c \major
   \time 4/4
-  #(set-accidental-style 'default)
+  \accidentalStyle default
 }
 
 sopranfive = {
@@ -731,12 +718,12 @@ sopranfive = {
         f16\rest d c h c a h c d8 e f4
         e4 a\rest a16\rest d, e f e a g f
         e4. f8 g c h! a
-        \override Stem #'details #'beamed-lengths = #'( 4.3 ) g8 a16 g f e d8 \shiftOff c2\fermata
+        \override Stem.details.beamed-lengths = #'( 4.3 ) g8 a16 g f e d8 \shiftOff c2\fermata
       }
       \new Voice \relative g' {
         \halsdown
         g2\rest g16\rest a h c h d c h
-        \revert Stem #'details c8 c h a h g a h
+        \revert Stem.details c8 c h a h g a h
         \stemUp \shiftOn c4. d8 e a g f
         e8 f16 e d c h!8 \stemDown \shiftOff c2
       }
@@ -835,8 +822,8 @@ altfive = {
     e4 e\rest e\rest e4
     %% Takt 55 ==================================================
     \staffup a4  a g8 a h!4
-    c8.b16 a8. as16 \once \override NoteHead #'extra-offset = #'(0.7 . 0)
-    \once \override Stem #'extra-offset = #'(0.7 . 0) g2
+    c8.b16 a8. as16 \once \override NoteHead.extra-offset = #'(0.7 . 0)
+    \once \override Stem.extra-offset = #'(0.7 . 0) g2
   }
 }
 
@@ -1001,14 +988,14 @@ pedalfive = {
   <<
     \new PianoStaff
     {
-      \set PianoStaff.instrument = \markup { \large "Manual." }
+      \set PianoStaff.instrumentName = \markup { \large "Manual." }
       <<
         \new Staff { \rightone }
         \new Staff { \leftone }
       >>
     }
     \new Staff {
-      \set Staff.instrument = \markup { \large "Pedal." \hspace #1.8 }
+      \set Staff.instrumentName = \markup { \large "Pedal." \hspace #1.8 }
       \pedalone
     }
   >>
@@ -1035,7 +1022,12 @@ pedalfive = {
 
     \new Staff { \set Staff.midiInstrument = "bassoon"                   \pedalone }
   >>
-  \midi { \tempo 8 = 148 }
+
+  \midi {
+    \tempo 8 = 148
+  }
+
+
 }
 
 % Variation 2 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1072,7 +1064,12 @@ pedalfive = {
 
     \new Staff { \set Staff.midiInstrument = "bassoon"                   \pedaltwo }
   >>
-  \midi { \tempo 4 = 68 }
+
+  \midi {
+    \tempo 4 = 68
+  }
+
+
 }
 
 % Variation 3 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1113,7 +1110,12 @@ pedalfive = {
     \new Staff { \set Staff.midiInstrument = "pan flute"                  \pedalthree }
     \new Staff { \set Staff.midiInstrument = "flute"     \transpose c c,  \pedalthree }
   >>
-  \midi { \tempo 4 = 44 }
+
+  \midi {
+    \tempo 4 = 44
+  }
+
+
 }
 
 % Variation 4 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1154,7 +1156,12 @@ pedalfive = {
     \new Staff { \set Staff.midiInstrument = "bassoon"                    \pedalfour }
     \new Staff { \set Staff.midiInstrument = "flute"     \transpose c c'  \pedalfour }
   >>
-  \midi { \tempo 4 = 50 }
+
+  \midi {
+    \tempo 4 = 50
+  }
+
+
 }
 
 % Variation 5 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1216,5 +1223,10 @@ pedalfive = {
     \new Staff { \set Staff.midiInstrument = "recorder"  \transpose c c,  \pedalfive }
     \new Staff { \set Staff.midiInstrument = "recorder"  \transpose c c'  \pedalfive }
   >>
-  \midi { \tempo 4 = 72 }
+
+  \midi {
+    \tempo 4 = 72
+  }
+
+
 }

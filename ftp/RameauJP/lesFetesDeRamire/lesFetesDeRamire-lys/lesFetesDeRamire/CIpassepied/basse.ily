@@ -14,4 +14,4 @@ sol'4 la'8 |
 sol sol, sol |
 re re, re' |
 re' ( dod' ) re' |
-la4 \once \override TextScript #'self-alignment-X = #CENTER re'8-"Tous"
+la4 \once \override TextScript.self-alignment-X = #CENTER re'8-"Tous"

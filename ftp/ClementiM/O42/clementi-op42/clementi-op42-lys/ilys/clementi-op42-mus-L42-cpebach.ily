@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 LessonXLIIUpperA =  \relative c'' {
@@ -27,11 +27,11 @@ LessonXLIIUpperA =  \relative c'' {
 
   \stemUp as[-2 as as as] \stemNeutral \staffUp
   <d' f c'>4^\markup{\tiny ten} \grace es8
-  \override TextScript #'extra-offset = #'(0.9 . -2.2 )
-  \once \override Script #'script-priority = #-100
+  \override TextScript.extra-offset = #'(0.9 . -2.2 )
+  \once \override Script.script-priority = #-100
   d4\trill\turn
-  \revert TextScript #'extra-offset
-  \once \override Script #'script-priority = #-100
+  \revert TextScript.extra-offset
+  \once \override Script.script-priority = #-100
   es16 bes c as g8-1 f\trill\turn
   es4 r8 \stemUp bes'\p
 
@@ -52,7 +52,7 @@ LessonXLIIUpperA =  \relative c'' {
 
   <es es'> \stemUp <es, g>[ <es g> <es as>]
   <es as>[ a a bes]
-  <es, c'>4^\markup{\tiny \halign #CENTER ten} \stemNeutral d^\markup{\musicglyph #"scripts.trill"}^\markup{\musicglyph #"scripts.turn"}
+  <es, c'>4^\markup{\tiny \halign #CENTER ten} \stemNeutral d^\markup{\musicglyph "scripts.trill"}^\markup{\musicglyph "scripts.turn"}
   es r8 g\p
 
   \stemUp r8 b^([ d c)]
@@ -91,18 +91,18 @@ LessonXLIIUpperA =  \relative c'' {
   ees[ ees ees ees]
 
   \stemNeutral <a c g'>4^\markup{\tiny \halign #CENTER ten} \grace bes8
-  \once \override Script #'script-priority = #-100
+  \once \override Script.script-priority = #-100
   a4^\trill\turn
-  bes16 f g es d8 \once \override Script #'script-priority = #-100 c^\trill\turn
+  bes16 f g es d8 \once \override Script.script-priority = #-100 c^\trill\turn
   bes4 r
   \stemUp bes'2\ff^~
 
   bes
   as4^( ges)
   \grace {
-    \override Flag #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     f16[ as]
-    \revert Flag #'stroke-style
+    \revert Flag.stroke-style
   }
   ges4^( f)
   d'2^~
@@ -133,10 +133,10 @@ LessonXLIIUpperA =  \relative c'' {
   ges8[ ges ges ges]
 
   \staffUp \stemNeutral <c' es bes'>4^\markup{\tiny \halign #CENTER ten}
-  \grace des8 \once \override Script #'script-priority = #-100 c4^\trill\turn
-  des16 as bes ges f8^1 \once \override Script #'script-priority = #-100 es^\trill\turn
-  <bes' d! f bes>4^\markup{\tiny \halign #CENTER ten} \once \override Script #'script-priority = #-100 d4^\trill\turn
-  \stemUp es16 bes ces as g8 \once \override Script #'script-priority = #-100 f^\trill\turn
+  \grace des8 \once \override Script.script-priority = #-100 c4^\trill\turn
+  des16 as bes ges f8^1 \once \override Script.script-priority = #-100 es^\trill\turn
+  <bes' d! f bes>4^\markup{\tiny \halign #CENTER ten} \once \override Script.script-priority = #-100 d4^\trill\turn
+  \stemUp es16 bes ces as g8 \once \override Script.script-priority = #-100 f^\trill\turn
 
   \stemNeutral <c' e g! c>4\arpeggio r4\fermata
   r8 c,[_( e f])
@@ -166,12 +166,12 @@ LessonXLIIUpperA =  \relative c'' {
 
   r8\p c,[ e f!] ~
   f[ dis e f,!]\ff
-  \stemUp  \once \override Beam #'positions = #'(1.3 . -0.5)
+  \stemUp  \once \override Beam.positions = #'(1.3 . -0.5)
   f[ f f \stemDown <d' d'>]\p
-  \once \override Beam #'positions = #'(-1.3 . 0.8)
+  \once \override Beam.positions = #'(-1.3 . 0.8)
   <d d'>[ <d d'> <d d'> \stemUp fis,]\ff
 
-  \once \override Beam #'positions = #'(1.3 . -0.5)
+  \once \override Beam.positions = #'(1.3 . -0.5)
   fis[ fis fis \stemDown <d' d'>]\p \stemNeutral
   <d d'>4-. <d d'>-.
   <d d'>-. <d d'>-.
@@ -243,8 +243,8 @@ LessonXLIIUpperA =  \relative c'' {
 
   \stemNeutral es([ des c bes)]
   as4(
-  \once \override  DynamicText #'extra-offset = #'(1.8 . -2.9 )
-  \once \override Beam #'damping = #+inf.0
+  \once \override  DynamicText.extra-offset = #'(1.8 . -2.9 )
+  \once \override Beam.damping = #+inf.0
   g8)_\f \staffDown ees,
   s2
   \stemUp as2^~
@@ -252,7 +252,7 @@ LessonXLIIUpperA =  \relative c'' {
   as8[ as as \staffUp \stemDown as']
   \stemNeutral as2 ~
   as4. f8\p
-  es4_( \stemUp \once \override Beam #'damping = #+10 des8) \staffDown f,^\f \stemNeutral
+  es4_( \stemUp \once \override Beam.damping = #+10 des8) \staffDown f,^\f \stemNeutral
 
   f^(^[ des' c bes)]
   \stemUp bes2^~
@@ -306,17 +306,17 @@ LessonXLIIUpperA =  \relative c'' {
   bes[( es d g)]
 
   f([ es d f)]
-  \once \override Beam #'positions = #'(1 . -1.3)
-  \times 4/6 { es[( d c \staffDown bes g f])}
-  \once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) ) bes2^(
+  \once \override Beam.positions = #'(1 . -1.3)
+  \tuplet 6/4 { es[( d c \staffDown bes g f])}
+  \once \override Slur.control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) ) bes2^(
   \lessScriptPriority as4.)^\trill\turn as8
 
-  \once \override Beam #'positions = #'(11.8 . 10.8)
+  \once \override Beam.positions = #'(11.8 . 10.8)
   as([ \staffUp f' es d]
   bes'[ as g f])
-  \once \override Beam #'positions = #'(1 . -1.3)
-  \stemUp \times 4/6 { es[ d c \staffDown bes as g]}
-  \once \override Slur #'control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) )
+  \once \override Beam.positions = #'(1 . -1.3)
+  \stemUp \tuplet 6/4 { es[ d c \staffDown bes as g]}
+  \once \override Slur.control-points = #'( ( 2.2227 . 3.016) ( 4.3661 . 3.969) ( 7.3033 . 3.889) ( 9.2085 . 3.016) )
   f2^(
 
   \lessScriptPriority es4)^\trill\turn \staffUp c'8\rest bes
@@ -325,7 +325,7 @@ LessonXLIIUpperA =  \relative c'' {
   c^([ c' bes as)]
 
   as[ fis g des!]
-  \stemUp  \once \override Beam #'positions = #'(-0.1 . -2.1)
+  \stemUp  \once \override Beam.positions = #'(-0.1 . -2.1)
   des^([ \stemDown des' c bes)]
   \stemNeutral bes([ g bes as)]
   g([ f b c)]
@@ -338,7 +338,7 @@ LessonXLIIUpperA =  \relative c'' {
   bes8-2 r r bes
   bes32-2 d c bes c-1 d es f-1 g as g f ees-3 d c bes
   c-1 d es d c-1 bes-4 as g \stemUp f-1 g as g f-1 es-3 d c
-  bes-2 c-1 d es f-1 g as g  \once \override Beam #'positions = #'(2.6 . 0) f-1 ees-3 d c \staffDown bes-4 as g f
+  bes-2 c-1 d es f-1 g as g  \once \override Beam.positions = #'(2.6 . 0) f-1 ees-3 d c \staffDown bes-4 as g f
 
   es8^.\noBeam \stemUp <g bes>^\p^([ <g bes> \stemDown \staffUp g'])
   \stemUp f4_( es8)[ \stemDown <g' bes>-2-4]
@@ -397,7 +397,7 @@ LessonXLIIUpperB =  \relative c'' {
   r8 ees!_\mf es4 _~
 
   ees8 ees es4_~
-  \override Beam #'auto-knee-gap = #3
+  \override Beam.auto-knee-gap = #3
   es8 s4.
   s2
   d2
@@ -448,7 +448,7 @@ LessonXLIIUpperB =  \relative c'' {
 
   des4^( c)
   r8 \allowFingeringInStaff ges'-4[ \allowFingeringInStaff c,-1 \allowFingeringInStaff ees-3]
-  ees4_( \allowFingeringInStaff des8-2)-\tweak #'stencil ##f \ff s
+  ees4_( \allowFingeringInStaff des8-2)-\tweak stencil ##f \ff s
   s2
 
   s
@@ -676,8 +676,8 @@ LessonXLIILowerA =  \relative c {
   <bes bes'> r r4
   r8 a''8-1^([ bes-2)] <bes,, bes'>^\ff
   <bes bes'> r r4
-  r8 d''[( es]) \override Stem #'length-fraction = #(magstep -3.5) \once \override TextScript #'extra-offset = #'(-2.8 . 2.1 ) <as,,, as'>\ff
-  \revert Stem #'length-fraction
+  r8 d''[( es]) \override Stem.length-fraction = #(magstep -3.5) \once \override TextScript.extra-offset = #'(-2.8 . 2.1 ) <as,,, as'>\ff
+  \revert Stem.length-fraction
 
   <as as'>[ <as as'> <as as'> <as as'>]
   \stemDown <as'' d f>4_\markup{\tiny ten} \stemUp <bes f'>
@@ -769,14 +769,14 @@ LessonXLIILowerA =  \relative c {
 
   ges ges
   r4 ges
-  \stemNeutral <f as> \stemDown \once \override Beam #'positions = #'(-0.5 . 0.2) <f as>8\ff \stemUp <ges,, ges'>
-  \override Beam #'positions = #'(0 . 0) <ges ges'>[ <ges ges'> <ges ges'> <ges ges'>] \revert Beam #'positions
+  \stemNeutral <f as> \stemDown \once \override Beam.positions = #'(-0.5 . 0.2) <f as>8\ff \stemUp <ges,, ges'>
+  \override Beam.positions = #'(0 . 0) <ges ges'>[ <ges ges'> <ges ges'> <ges ges'>] \revert Beam.positions
 
   \stemDown <ges'' c es>4^\markup{\tiny \halign #CENTER ten} \stemUp <as es'>
-  \stemNeutral  \once \override Beam #'positions = #'(-1.8 . 1.0)
+  \stemNeutral  \once \override Beam.positions = #'(-1.8 . 1.0)
   f8[ ges as \stemUp as,]
   \stemDown <as' d! f>4_\markup{\tiny \halign #CENTER ten} \stemUp <bes f'>
-  \stemDown \once \override Beam #'positions = #'(-1.6 . 1.4)
+  \stemDown \once \override Beam.positions = #'(-1.6 . 1.4)
   ges8[ as bes \stemUp bes,] \stemNeutral
 
   <bes' e g>4\arpeggio r8\fermata c,\p
@@ -818,14 +818,14 @@ LessonXLIILowerA =  \relative c {
   f, as b! d f as b! d
   f4 r8\fermata \staffDown \stemUp g,,,^\p
   \key ees \major
-  \once \override Beam #'positions = #'(11.3 . 10.3)
+  \once \override Beam.positions = #'(11.3 . 10.3)
   g^([ \staffUp es' d c)]
   \staffDown c4^( b8) f
 
-  \once \override Beam #'positions = #'(11.8 . 10.8)
+  \once \override Beam.positions = #'(11.8 . 10.8)
   f^([ \staffUp f' es d)]
   d4^( c8) \staffDown g
-  \once \override Beam #'positions = #'(12.3 . 11.3)
+  \once \override Beam.positions = #'(12.3 . 11.3)
   g^([ \staffUp g' f es^)]
   \staffDown \stemNeutral <f, as>2
 
@@ -911,7 +911,7 @@ LessonXLIILowerA =  \relative c {
     c4 des8 bes
   }
   \autoBeamOn \stemNeutral
-  \override Fingering #'staff-padding = #'()
+  \override Fingering.staff-padding = #'()
   bes_2( ces_1) ces_2( c_1)
   c_3( des_2) des_2( d_1)
 
@@ -920,16 +920,16 @@ LessonXLIILowerA =  \relative c {
   c-1 \stemUp <bes!^4^2>
 
   <c^3^1> c
-  \revert Fingering #'staff-padding
+  \revert Fingering.staff-padding
   c g
 
   \stemNeutral as2
-  r8 \once \override Beam #'positions = #'(1 . 0.6) \stemUp bes,[ \stemDown bes'] r
+  r8 \once \override Beam.positions = #'(1 . 0.6) \stemUp bes,[ \stemDown bes'] r
   r <as, as'> <as as'>4 ~
   <as as'>8 <as as'> <as as'>4 ~
 
   <as as'>8 <as as'> <as as'>4 ~
-  <as as'> \staffUp \stemDown \once \override Slur #'control-points = #'( ( 0.961 . 1.217) ( 3.1393 . 1.729) ( 7.3038 . 1.473) ( 8.9055 . 0.512) ) ces''!(
+  <as as'> \staffUp \stemDown \once \override Slur.control-points = #'( ( 0.961 . 1.217) ( 3.1393 . 1.729) ( 7.3038 . 1.473) ( 8.9055 . 0.512) ) ces''!(
   bes as)
   g2
 
@@ -943,13 +943,13 @@ LessonXLIILowerA =  \relative c {
   bes4. <bes,, bes'>8^\ff
   <bes bes'> r r4
 
-  r8 \stemDown  \once \override Beam #'positions = #'(-0.3 . 1.3) a''([_\p bes) \stemUp <bes,, bes'>]^\ff
+  r8 \stemDown  \once \override Beam.positions = #'(-0.3 . 1.3) a''([_\p bes) \stemUp <bes,, bes'>]^\ff
   <bes bes'> r r4
-  r8 \stemDown d''^([\p ees)] \stemUp \once \override Stem #'no-stem-extend = ##t \once \override Stem #'length-fraction = #(magstep -3) <as,,, as'>
+  r8 \stemDown d''^([\p ees)] \stemUp \once \override Stem.no-stem-extend = ##t \once \override Stem.length-fraction = #(magstep -3) <as,,, as'>
   <as as'>[ <as as'> <as as'> <as as'>]
 
   \stemDown <as'' d f>4^\markup{\tiny \halign #CENTER ten} \stemUp <bes f'>
-  \stemDown  \once \override Beam #'positions = #'(-1.0 . 1.2)
+  \stemDown  \once \override Beam.positions = #'(-1.0 . 1.2)
   g8[ as bes \stemUp bes,]
   ees[ bes ees,] r
   r2
@@ -1163,7 +1163,7 @@ LessonXLIILowerB =  \relative c' {
 
   s
   s
-  <as, as'>8-\tweak #'stencil ##f \ff[ <as as'> <as as'>] as'
+  <as, as'>8-\tweak stencil ##f \ff[ <as as'> <as as'>] as'
   as4 g
 
   ges2
@@ -1178,7 +1178,7 @@ LessonXLIILowerB =  \relative c' {
 
   s
   s
-  \once \override Beam #'positions = #'(0 . -1.8)
+  \once \override Beam.positions = #'(0 . -1.8)
   \stemUp es'8_([ d) c b]
   <c aes'> c,_[ c aes']
 
@@ -1222,7 +1222,7 @@ LessonXLIILowerB =  \relative c' {
   des2_~
   des4. b8\rest
 
-  \revert Rest #'extra-offset s2
+  \revert Rest.extra-offset s2
   f8\rest d'!4._~
   d2_~
   d8 d4.
@@ -1230,8 +1230,8 @@ LessonXLIILowerB =  \relative c' {
   es2_~
   es
   \stemNeutral
-  \once \override Stem #'no-stem-extend = ##t
-  \once \override Stem #'length-fraction = #(magstep -3) es,
+  \once \override Stem.no-stem-extend = ##t
+  \once \override Stem.length-fraction = #(magstep -3) es,
   r8 es es'4
 
   es,2

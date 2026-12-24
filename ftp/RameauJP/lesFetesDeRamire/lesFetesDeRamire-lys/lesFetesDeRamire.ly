@@ -15,7 +15,7 @@
       \italic { LES FESTES DE RAMIRE } Mise en Musique Par Monsieur Rameau,
       1746.
     }
-    \with-url #"http://www.bibliotheques.versailles.fr/simclient/Integration/DOSSIERSDOCS_VERSAILLES/DossiersDoc/voirDossManuscrit.asp?INSTANCE=DOSSIERSDOCS_VERSAILLES&DOSS=BKDD_BMVMsmus_000021_MSMUS131" \typewriter "http://www.bibliotheques.versailles.fr"
+    \with-url "http://www.bibliotheques.versailles.fr/simclient/Integration/DOSSIERSDOCS_VERSAILLES/DossiersDoc/voirDossManuscrit.asp?INSTANCE=DOSSIERSDOCS_VERSAILLES&DOSS=BKDD_BMVMsmus_000021_MSMUS131" \typewriter "http://www.bibliotheques.versailles.fr"
   }
 }
 
@@ -26,7 +26,6 @@
 %{
 #(define-public (include-score parser name)
   (collect-music-for-book
-   parser
    (make-music 'Music
     'page-marker #t
     'page-label (string->symbol name)))
@@ -42,7 +41,7 @@
 
 %%% Table of contents
 \pageBreak
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 
 %% Ouverture
 \act "Les Fêtes de Ramire" \markup \wordwrap-center {
@@ -184,6 +183,6 @@
       }
     }
   }
-  \vspace #2
+  \combine \null \vspace #2
   \fill-line { FIN }
 }

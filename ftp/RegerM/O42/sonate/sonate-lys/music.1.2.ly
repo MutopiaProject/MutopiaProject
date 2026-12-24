@@ -1,4 +1,4 @@
-\relative {
+\relative c' {
 
   % measure 1 **********************************************************************************
   \time 2/4
@@ -6,17 +6,17 @@
   \set Staff.midiInstrument = "violin"
   \set subdivideBeams = ##t
   \textSpannerUp
-  \override TextSpanner #'edge-text = #'("sul G " . "")
-  \override TextSpanner #'style = #'dotted-line
-  \override TextSpanner #'dash-period = #1		% the length from one dot to the other.
-  \once \override TextSpanner #'staff-padding = #3	% this raises it farther from the staff.
+  \override TextSpanner.bound-details.left.text = "sul G"
+  \override TextSpanner.style = #'dotted-line
+  \override TextSpanner.dash-period = #1		% the length from one dot to the other.
+  \once \override TextSpanner.staff-padding = #3	% this raises it farther from the staff.
   a=8.(\p\<\startTextSpan^\markup { \hspace #-5 \raise #3.8 \bold { "Adagio con gran espressione." } }
-  e'16) c8(\! \times 2/3 { b16 c e) }
+  e'16) c8(\! \tuplet 3/2 { b16 c e) }
 
   % measure 2 **********************************************************************************
   f8( \> c16. a32) \! e'8-- r16 a-- \< |
   gs8( \afterGrace a\!\startTrillSpan { gs16[\stopTrillSpan a]) } b8.( e,16) |
-  g!8( \afterGrace f\>\startTrillSpan { e16[\stopTrillSpan f]) } e8--\!\( \times 2/3 { d16[(\< f bf,])\)\! } |
+  g!8( \afterGrace f\>\startTrillSpan { e16[\stopTrillSpan f]) } e8--\!\( \tuplet 3/2 { d16[(\< f bf,])\)\! } |
 
   % measure 5 **********************************************************************************
 
@@ -25,8 +25,8 @@
   ds16\>( e32 fs) e8--\! b'16(_\markup { \italic più \dynamic p } e,) a(\< g)\! |
   g(\> fs) e( ds) e8--\!\stopTextSpan <e b' e>16.[\downbow \ff <e d'! e>32--] |
 
-  \revert TextSpanner #'edge-text
-  \revert TextSpanner #'style
+  \revert TextSpanner.bound-details.left.text
+  \revert TextSpanner.style
 
   % measure 9 **********************************************************************************
   <a,= e' c' e>32.([ gs''=''64) a64( e c a)] <d, a' f'>16--[ r32 e'=''64( f)] <e c e, a,>16->
@@ -82,7 +82,6 @@
   % measure 16 **********************************************************************************
   <a=' a,>4-- \p
 
-  \beamEight
   <<
     { a16.(^\markup { \italic espress. } bf32) g16.( <a fs>32) | }
     \\
@@ -105,7 +104,7 @@
     }
     \\
     {
-      d,='16 r e r	\once \override TrillSpanner #'extra-offset = #'(0 . -12)
+      d,='16 r e r
       \afterGrace gs8(\>_\startTrillSpan { fs16[\stopTrillSpan gs])\! } |
     }
   >>
@@ -114,17 +113,17 @@
   <cs a>16.( \p <b e,>32 <a cs,>16) r16 <d, a' f' d'>([ \f f''='''32)] a,,,=64([ \< cs] d gs a cs d f a cs) \! |
 
   % measure 20 **********************************************************************************
-  <d f, a, d,>16~([ \ff <f f,>32)] a,,,=64([ \< cs] \times 8/9 { d gs a cs d f a d f)\! } <a c, d,, g,>16-- \ff
+  <d f, a, d,>16~([ \ff <f f,>32)] a,,,=64([ \< cs] \tuplet 9/8 { d gs a cs d f a d f)\! } <a c, d,, g,>16-- \ff
   <bf d,>32( <a c,>) <a c,>( <g bf,>) <f a,>( <e g,>) |
 
   % measure 21 **********************************************************************************
-  \times 2/3 { <d=''' f, a,>32( <e g,> <d f,> } <cs e,>32 <d f,>) <f a,>16([ <e g,>)] <e g, d,>([\> <d f,>)]\! e,(\p d) |
+  \tuplet 3/2 { <d=''' f, a,>32( <e g,> <d f,> } <cs e,>32 <d f,>) <f a,>16([ <e g,>)] <e g, d,>([\> <d f,>)]\! e,(\p d) |
 
   % measure 22 **********************************************************************************
   <<
     { ef=''4-- ef16( d c bf32 a) | } \\ {
       r16 c(\< a g) fs4*1/4 s16\!
-      \once \override Hairpin #'extra-offset = #'(0 . -3)
+      \once \override Hairpin.extra-offset = #'(0 . -3)
       s\> s32 s\! |
     }
   >> |
@@ -151,8 +150,8 @@
     {
       a'='8
       \textSpannerUp
-      \override TextSpanner #'edge-text = #'("rit." . "")
-      \once \override TextSpanner #'staff-padding = #3.2
+      \override TextSpanner.bound-details.left.text = "rit."
+      \once \override TextSpanner.staff-padding = #3.2
       a32([ \startTextSpan fs g a)] a8 a32([ fs g32. a64)]\stopTextSpan |
     }
     \\
@@ -182,7 +181,7 @@
 
   % measure 31 **********************************************************************************
   <<
-    { g'=''8-- \afterGrace f( \startTrillSpan { e16[\stopTrillSpan f]) } e8-- \times 2/3 { d16[( f bf,)] } | }
+    { g'=''8-- \afterGrace f( \startTrillSpan { e16[\stopTrillSpan f]) } e8-- \tuplet 3/2 { d16[( f bf,)] } | }
     \\
     { cs=''8-- d-- \> cs \! r8*2/3 \< d,16*2/3 \! | }
   >>
@@ -253,7 +252,7 @@
 
   % measure 41 **********************************************************************************
   <<
-    { bf''=''16-> r bf,16( a32 g) \beamEight f16(\( gs) a( b)\) \beamFour  | }
+    { bf''=''16-> r bf,16( a32 g) f16(\( gs) a( b)\)  | }
     \\
     { <a=' f>16[-> <g e>32( <f d>)] <e cs>16 r d4*3/4\> s16\!  | }
   >>
@@ -273,7 +272,7 @@
     {
       a'!=''16[-- g!32( fs)] g16.-- f64( e) f32( e) d(-- c!)--
       \set crescendoText = \markup { \italic { crescendo } }
-      \set crescendoSpanner = #'dashed-line
+      \set crescendoSpanner = #'text
       bf(\< a) g-- f--  |
       ef32([ d) cs-. d-.] bf([ a) gs-- a--]\!
     }
@@ -288,7 +287,7 @@
   e='16[\ff r32 f--] a,16-- \afterGrace gs(\>\startTrillSpan { fss[  gs)]\!\stopTrillSpan }
 
   % measure 45 **********************************************************************************
-  a8.(\p\< e'16) c8( \times 2/3 { b16 c e)\! } |
+  a8.(\p\< e'16) c8( \tuplet 3/2 { b16 c e)\! } |
 
   % measure 46 **********************************************************************************
   f8( c16.\> d32) e8--\! r16  % Not quite the end of the measure, but dual voices start here ...
@@ -299,7 +298,7 @@
     \\
     {
       \stemUp
-      \set hairpinToBarline = ##f
+      \override Hairpin.to-barline = ##f
       d32(\< c) | \stemDown b8\! bf a\< c16 a\!  |
     }
   >>
@@ -312,7 +311,7 @@
   >>
 
   % measure 49 **********************************************************************************
-  d='8--\p c16( b) a8-- \times 2/3 { b16( c d) } |
+  d='8--\p c16( b) a8-- \tuplet 3/2 { b16( c d) } |
 
   % measure 50 **********************************************************************************
   a8--\> c16( b) a4--\!\pp\fermata \bar "|."

@@ -52,13 +52,13 @@
       c2\fermata g'8.[ a32 b] |
       a4 g4.\melisma a16[ b]\melismaEnd |
       a4 g4.\melisma a16[ b]\melismaEnd |
-      \times 2/3 {a8[\melisma g a]} \times 2/3 {b[ a b]} \times 2/3 {c[ b c]} |
+      \tuplet 3/2 {a8[\melisma g a]} \tuplet 3/2 {b[ a b]} \tuplet 3/2 {c[ b c]} |
       d4 e,\melismaEnd f |
       b16[ a g8] \appoggiatura a4 g2 |
       f4 g4.\prall\melisma a16[ b]\melismaEnd |
       a4 g4.\melisma a16[ b]\melismaEnd |
       a4 g4.\melisma a16[ b]\melismaEnd |
-      \times 2/3 {a8[ g a]\melisma} \times 2/3 {b[ a b]} \times 2/3 {c[ b c]} |
+      \tuplet 3/2 {a8[ g a]\melisma} \tuplet 3/2 {b[ a b]} \tuplet 3/2 {c[ b c]} |
       d4 e,\melismaEnd f |
       b16[ a g8] \appoggiatura a4 g2\prall |
       f4 r r |

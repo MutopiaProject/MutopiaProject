@@ -26,7 +26,7 @@
     fis4. a8 fis4. h8 |
     a2 g4. fis8 |
     fis2.
-    \bar ":|"
+    \bar ":|."
   }
 
 }

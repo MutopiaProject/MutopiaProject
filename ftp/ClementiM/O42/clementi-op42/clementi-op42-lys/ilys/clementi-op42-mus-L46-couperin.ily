@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLVI.  March by Couperin.
@@ -16,15 +16,15 @@ LessonXLVIUpper = \relative c''{
     c4\prallprall^\switchFourThree \grace {bes8-2} aes4-1 c8-2 des-3 ees-4 f-5 |	%2
     bes,4-2 ees2-4 d4\prallprall\turn^\switchFourThree    	| %3
     ees-4\arpeggio \staffDown \stemUp bes-2
-    \once \override Beam #'damping = #5
-    \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.5 )
+    \once \override Beam.damping = #5
+    \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.5 )
     c8-1 \staffUp d-3 ees-4 f-5  				| %4
     \lessScriptPriority
     d4\trill\turn^\switchFourThree ees-4 ees4.\prallprall^\switchFiveFour d!8-3	| %5
     g2-4\arpeggio
   }
   bes,4-2( \scriptRightOne c8)\prallmordent^\switchOneTwoOne des-2	| %6
-  %\mark \markup { \musicglyph #"scripts.segno" }
+  %\mark \markup { \musicglyph "scripts.segno" }
 
   \repeat volta 2 {
     ees2-3 c4-1( \scriptRightOne des8)\prallmordent^\switchTwoOneTwo ees8-3	| %7
@@ -41,19 +41,19 @@ LessonXLVIUpper = \relative c''{
     des!4-4( c8)\prall-3 bes-2 aes4-1 bes\turn-2	| %15
     c4-3 aes-1 ees'-3(
     \lessTextScriptPriority
-    \once \override Fingering #'extra-offset = #'(0.7 . -0.7 )
+    \once \override Fingering.extra-offset = #'(0.7 . -0.7 )
     f)^\markup{
-      \tiny {\musicglyph #"accidentals.flat" }
-      \hspace #0.2 \musicglyph #"scripts.turn"
+      \tiny {\musicglyph "accidentals.flat" }
+      \hspace #0.2 \musicglyph "scripts.turn"
     }-4 	| %16
     ges4(-5 f8)\prall-4 ees-3 des4(-2 ees)\turn-3	| %17
     f4(-4 ees8)\prall-3 des-2 c4(-1 des)\turn-2 	| %18
     ees4-3 f-4 \grace { f8-2 }
     \scriptRightOne
-    \once \override TextScript #'extra-offset = #'(-1.0 . 0.0 )
+    \once \override TextScript.extra-offset = #'(-1.0 . 0.0 )
     g!4.\prallmordent^\locoFingering aes8-4	| %19
     g2\prallprall\turn-3 aes4( \scriptRightOne g8)\prall f	| %20
-    \once \override Script #'extra-offset = #'(2.5 . -3.3 )
+    \once \override Script.extra-offset = #'(2.5 . -3.3 )
     ees2\turn f4( ees8)\prall des			| %21
     \grace { des8 } c4\prallprall \grace { bes8 } aes4 c8(
     des \scriptRightOne ees\prallmordent f)	| %22
@@ -76,7 +76,7 @@ LessonXLVIUpper = \relative c''{
     {
       <c, ees aes>2\arpeggio bes'4( \staffUp
       c8\prallmordent des)				| %33
-      %\mark \markup { \musicglyph #"scripts.segno" }
+      %\mark \markup { \musicglyph "scripts.segno" }
     }
     {
       \staffDown <c, ees aes>2\arpeggio		  %34
@@ -108,7 +108,7 @@ LessonXLVILowerOne= \relative c {
     bes'4. aes8 g2			| %12
     f4 ees bes' bes,		| %13
     \crossStaff {
-      \once \override NoteColumn #'force-hshift = #-0.5
+      \once \override NoteColumn.force-hshift = #-0.5
       <g'' bes>2\arpeggio
     } \stemDown
     ees4(-1 des!8)-2 c-3 \stemUp	| %14
@@ -214,7 +214,7 @@ LessonXLVILowerThree= \relative c {
     ees2 s2			| %28
     \repeat unfold 3 {s1}	| %29-31
     s2 \stemUp \forceStemLeftLeft
-    \once \override Stem #'length-fraction = #(magstep -2)
+    \once \override Stem.length-fraction = #(magstep -2)
     ees'			| %32
   }
   \alternative{{s1|}{s2}}  %33-34

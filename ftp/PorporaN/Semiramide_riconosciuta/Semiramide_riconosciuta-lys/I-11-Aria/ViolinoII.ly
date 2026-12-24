@@ -41,7 +41,7 @@
     a16 d, es d a'8. g32 a b16 d, es d h'8. a32 h |
     c16 d c b b8.\prall a32 b a16 c b a g8.\prall fis32 g |
     fis16 g a g a c b a b g c a d8 g, |
-    g\prall \times 2/3 {fis16 g a} a8.\prall g16 g4 \bar "||" r |
+    g\prall \tuplet 3/2 {fis16 g a} a8.\prall g16 g4 \bar "||" r |
     d8 f f b b a b8.\prall a32 b |
     c8 c, c a' b16 g f16.\prall e32 f16 c d e |
     d8 f g g a,16 f b f c' f, d' f, |
@@ -57,7 +57,7 @@
     g16 d es d g8. fis32 g a16 d, es d a'8. g32 a |
     b16 g c a d b a g fis g a g a c b a |
     b g a c d b a g fis g8.\prall a16 c b, a |
-    b g d' b g'8 g, g8. \times 2/3 {fis32 g a} a8. g16 |
+    b g d' b g'8 g, g8. \tuplet 3/2 {fis32 g a} a8. g16 |
     g8 d g,4
     \bar "|."
   }

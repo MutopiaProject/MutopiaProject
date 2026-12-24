@@ -22,8 +22,8 @@
     cis32 d e16 d8 c |
     h c8.\prall d32 e |
     f8 \appoggiatura e d4 |
-    \times 2/3 {e16 d c} \times 2/3 {g' f e} \times 2/3 {a g f} |
-    \times 2/3 {e d c} \times 2/3 {g' f e} \times 2/3 {a g f} |
+    \tuplet 3/2 {e16 d c} \tuplet 3/2 {g' f e} \tuplet 3/2 {a g f} |
+    \tuplet 3/2 {e d c} \tuplet 3/2 {g' f e} \tuplet 3/2 {a g f} |
     c'16. c,32 d8.\prall c16 |
     c8 r g' |
     e c g |
@@ -55,8 +55,8 @@
     a16.\prall g32 a16 h c32 h a16 |
     h32 c d16 g,4\prall |
     fis32 g a16 d,4 |
-    \times 2/3 {h16 a g} \times 2/3 {d' c h} \times 2/3 {e d c} |
-    \times 2/3 {h a g} \times 2/3 {d' c h} \times 2/3 {e d c} |
+    \tuplet 3/2 {h16 a g} \tuplet 3/2 {d' c h} \tuplet 3/2 {e d c} |
+    \tuplet 3/2 {h a g} \tuplet 3/2 {d' c h} \tuplet 3/2 {e d c} |
     g'16. g,32 a8. g16 |
     g8 d h |
     g r g'' |
@@ -85,7 +85,7 @@
     c,8 c c |
     c c c |
     <e c' e> h''4\prall |
-    c8 \times 2/3 {r16 c, d} \times 2/3 {e f g} |
+    c8 \tuplet 3/2 {r16 c, d} \tuplet 3/2 {e f g} |
     a8 a g |
     fis16 g32 a g8 f |
     e16 f32 g f8 e |
@@ -100,8 +100,8 @@
     dis16 e32 fis e8 d |
     h c8. d32 e |
     f8 d4\prall |
-    \times 2/3 {e16 d c} \times 2/3 {g' f e} \times 2/3 {a g f} |
-    \times 2/3 {e d c} \times 2/3 {g' f e} \times 2/3 {a g f} |
+    \tuplet 3/2 {e16 d c} \tuplet 3/2 {g' f e} \tuplet 3/2 {a g f} |
+    \tuplet 3/2 {e d c} \tuplet 3/2 {g' f e} \tuplet 3/2 {a g f} |
     c'16. c,32 \appoggiatura e16 d8. c16 |
     c8 r \bar "||" e |
     c a e |
@@ -111,7 +111,7 @@
     h16.\prall a32 h16 c d32 c h16 |
     c32 h a16 e8 r16 a, |
     h16.\prall a32 h16 c d32 c h16 |
-    a8 \times 2/3 {r16 c d} \times 2/3 {e fis gis} |
+    a8 \tuplet 3/2 {r16 c d} \tuplet 3/2 {e fis gis} |
     a8 f e |
     dis16 e32 fis e8 d |
     cis16 d32 e d8 c |

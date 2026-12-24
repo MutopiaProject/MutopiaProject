@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreTenorClefExp = \markup {
   " " \general-align #Y #CENTER
@@ -10,13 +10,13 @@ inlineScoreTenorClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {
           \column \center-align {
             "The notes"
             \line { "written thus:" }
           }
         }
+        \new Voice = "upper"
         \relative c {
           \clef "neomensural-c4"
           \cadenzaOn
@@ -24,7 +24,7 @@ inlineScoreTenorClefExp = \markup {
         }
       }
       \new Lyrics \lyricsto "upper"
-      \lyricmode { c d e f g a b c d e f g e f d b g a b c }
+      { c d e f g a b c d e f g e f d b g a b c }
       \new Staff
       \with {
         \remove Time_signature_engraver
@@ -49,7 +49,6 @@ inlineScoreTenorClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
@@ -63,8 +62,8 @@ inlineScoreCounterTenorClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {"when written thus:" }
+        \new Voice = "upper"
         \relative c {
           \clef "neomensural-c3"
           \cadenzaOn
@@ -72,7 +71,7 @@ inlineScoreCounterTenorClefExp = \markup {
         }
       }
       \new Lyrics \lyricsto "upper"
-      \lyricmode {c d e f g a b c d e f g e c f d b d b g c }
+      {c d e f g a b c d e f g e c f d b d b g c }
       \new Staff
       \with {
         \remove Time_signature_engraver
@@ -92,7 +91,6 @@ inlineScoreCounterTenorClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
@@ -106,8 +104,8 @@ inlineScoreSopranoClefExp = \markup {
         \remove Time_signature_engraver
       }
       {
-        \new Voice = "upper"
         \set Staff.instrumentName = \markup {"when written thus:" }
+        \new Voice = "upper"
         \relative c'{
           \clef "neomensural-c1"
           \cadenzaOn
@@ -115,7 +113,7 @@ inlineScoreSopranoClefExp = \markup {
         }
       }
       \new Lyrics \lyricsto "upper"
-      \lyricmode {c d e f g a b c d e f g a f d b g f d b c }
+      {c d e f g a b c d e f g a f d b g f d b c }
       \new Staff
       \with {
         \remove Time_signature_engraver
@@ -134,7 +132,6 @@ inlineScoreSopranoClefExp = \markup {
         \accepts "Lyrics"
       }
       indent = 0.7\in
-      ragged-right = ##f
     }
   } " "
 }
@@ -145,7 +142,7 @@ inlineScoreFclef = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c{
@@ -167,7 +164,7 @@ inlineScoreTenorClefSnip = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c'{
@@ -189,7 +186,7 @@ inlineScoreCounterTenorClefSnip = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c'{
@@ -211,7 +208,7 @@ inlineScoreSopranoClefSnip = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c'{
@@ -233,7 +230,7 @@ inlineScoreTrebleClefSnip = \markup {
   {
     \new Staff \with {
       \remove Time_signature_engraver
-      \override StaffSymbol #'staff-space = #1.2
+      \override StaffSymbol.staff-space = #1.2
     }
     {
       \relative c''{
@@ -252,7 +249,7 @@ inlineScoreTrebleClefSnip = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneClefsExplained = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {

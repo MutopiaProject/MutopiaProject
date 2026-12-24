@@ -10,7 +10,7 @@
     f4 c g'8. a32 b |
     a16 f c8 g'4.\prall a16 b |
     a f c8 g'4.\prall a16 b |
-    \times 2/3 {a8 g a} \times 2/3 {b a b} \times 2/3 {c b c} |
+    \tuplet 3/2 {a8 g a} \tuplet 3/2 {b a b} \tuplet 3/2 {c b c} |
     d4 e, f |
     b16 a g8 \appoggiatura f4 g2 |
     f4 r a16 b c8 |
@@ -60,13 +60,13 @@
     <e c>4 r\fermata g8. a32 b |
     a16 f c8 g'4. a16 b |
     a f c8 g'4. a16 b |
-    \times 2/3 {a8 g a} \times 2/3 {b a b} \times 2/3 {c b c} |
+    \tuplet 3/2 {a8 g a} \tuplet 3/2 {b a b} \tuplet 3/2 {c b c} |
     d4 e, f |
     b16 a g8 \appoggiatura a4 g2 |
     f8 c g'4.\prall a16 b |
     a f c8 g'4.\prall a16 b |
     a f c8 g'4.\prall a16 b |
-    \times 2/3 {a8 g a} \times 2/3 {b a b} \times 2/3 {c b c} |
+    \tuplet 3/2 {a8 g a} \tuplet 3/2 {b a b} \tuplet 3/2 {c b c} |
     d4 e, f |
     b16 a g8 c,,4 r8 a''32 b c16 |
     c4 f, g16 a b8 |
@@ -74,7 +74,7 @@
     f4 c g'8. a32 b |
     a16 f c8 g'4.\prall a16 b |
     a16 f c8 g'4. a16 b |
-    \times 2/3 {a8 g a} \times 2/3 {b a b} \times 2/3 {c b c} |
+    \tuplet 3/2 {a8 g a} \tuplet 3/2 {b a b} \tuplet 3/2 {c b c} |
     d4 e, f |
     b16 a g8 g2\prall |
     f4 r r \bar "||" |

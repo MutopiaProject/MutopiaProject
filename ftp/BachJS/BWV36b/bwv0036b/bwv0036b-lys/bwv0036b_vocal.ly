@@ -1,7 +1,7 @@
 #(ly:set-option 'relative-includes #t)
 
 layoutStaffSize = #13.5
-#(set-global-staff-size #'layoutStaffSize)
+#(set-global-staff-size layoutStaffSize)
 \include "common/bwv0036b.ily"
 
 \include "common/woodwindStaves.ily"
@@ -38,17 +38,12 @@ keybMarkup = \markup {
       \tenorMusic \tenorLyrics \bassMusic \bassLyrics
       \keybStaff \keybMarkup
       \markup { } << \trebKeybA \globalMarksBreaks \\ \trebKeybB >>
-      { } \markup { } << \bassKeybA \marksBottom \\ \bassKeybB >>
+      { } \markup { } << \bassKeybA \\ \bassKeybB >>
     >>
     \layout {
       incipit-width = 1.0\cm
       indent = 2.2\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -82,15 +77,10 @@ keybMarkup = \markup {
       \tenorStaff << \tenorMusic \globalMarksBreaks >> \tenorLyrics
       \keybStaff \markup { }
       \oboeMarkup \oboeMusic \keybDynamics
-      \continuoMarkup << \continuoMusic \marksTopBottom >>
+      \continuoMarkup \continuoMusic
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -176,15 +166,10 @@ keybMarkup = \markup {
       \keybStaff \keybMarkup
       \markup { } << \violinMusic \trebleMarks >>
       \keybDynamics
-      \markup { } << \continuoMusic \globalMarksBreaks \bassMarks >>
+      \markup { } << \continuoMusic \bassMarks >>
     >>
     \layout {
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
       \context {
         \Voice
         \override Script.padding = #0.5
@@ -223,11 +208,6 @@ keybMarkup = \markup {
       incipit-width = 1.0\cm
       indent = 2.2\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }

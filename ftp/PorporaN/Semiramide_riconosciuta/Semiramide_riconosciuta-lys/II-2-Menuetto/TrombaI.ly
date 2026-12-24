@@ -1,6 +1,6 @@
 \new Staff  {
   \time 3/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 120
   \set Staff.instrumentName="Trombe"
   \set Staff.midiInstrument="trumpet"
@@ -14,13 +14,13 @@
     d4 r r |
     e r r |
     fis a e |
-    fis2 r4 \bar ":|:"
+    fis2 r4 \bar ":..:"
     R2.*3 |
     e4 r r |
     e r fis |
     gis a2~ |
     a4 gis2 |
-    a r4 \bar ":|:"
+    a r4 \bar ":..:"
     d,8 a d4 fis |
     e8 a, e'4 g |
     fis8 g a4 h |

@@ -1,6 +1,6 @@
 \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 80
   \set Staff.instrumentName="Violino I"
   \set Staff.midiInstrument="violin"
@@ -8,7 +8,7 @@
   \clef treble
   \relative c'' {
     R1*21 |
-    \cadenzaOn R2 \cadenzaOff \bar "|" |
+    \partial 2 R2 \bar "|" |
     R1*21 |
     r2 r8 r32 d a f d8 r32 a' f d |
     b4 r a16 a a a a a a a |

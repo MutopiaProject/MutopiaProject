@@ -57,9 +57,9 @@
     e8 e e e e e f f f f f f |
     g g g g g g a a a a a a |
     as as as as as as g g g g g g |
-    h h h h h h \times 2/3 {c d c} \times 2/3 {h c h} \times 2/3 {a h a} |
-    \times 2/3 {g a g} \times 2/3 {fis g fis} \times 2/3 {e fis e} dis4 h e |
-    a h a \times 2/3 {g8 a g} \times 2/3 {fis g fis} \times 2/3 {e fis e} |
+    h h h h h h \tuplet 3/2 {c d c} \tuplet 3/2 {h c h} \tuplet 3/2 {a h a} |
+    \tuplet 3/2 {g a g} \tuplet 3/2 {fis g fis} \tuplet 3/2 {e fis e} dis4 h e |
+    a h a \tuplet 3/2 {g8 a g} \tuplet 3/2 {fis g fis} \tuplet 3/2 {e fis e} |
     a, a a a a a h2.~ |
     h e,2 r4 |
 

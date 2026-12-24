@@ -8,14 +8,14 @@
     >> \includeLyrics "paroles2"
     \newStaff <<
       \scoreInit \global \includeNotes "basse"
-      \override Score . VerticalAxisGroup #'remove-first = ##t
+      \override Score.VerticalAxisGroup.remove-first = ##t
       \includeFigures "chiffres"
     >>
   >>
   \layout {
     indent = \noindent
     #(define tweak-key (*current-piece*))
-    \context { \RemoveEmptyStaffContext }
+    \context { \Staff \RemoveEmptyStaves }
   }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 160 4) } }
+  \midi { \tempo 4 = 160 }
 }

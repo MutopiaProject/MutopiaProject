@@ -14,7 +14,7 @@
     fis4. fis8 gis4. a8 |
     gis4. fis16 e a4. d,32 cis h16 |
     cis2 h4. a8 |
-    a2. \bar ":|:"
+    a2. \bar ":..:"
     r8 e' |
     e4. e8 fis4.\prall e16 fis |
     \appoggiatura fis4 g2. r8 g32 fis e16 |
@@ -26,7 +26,7 @@
     a4. a,32 h cis16 d4. g32 fis e16 |
     fis2 e4.\prall d8 |
     d2.
-    \bar ":|"
+    \bar ":|."
   }
 
 }

@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreBassClef = \markup {
   " " \general-align #Y #CENTER
@@ -78,21 +78,18 @@ inlineScoreTrebleClef = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneClefs = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {
       In order to determine the \caps Pitch \normal-text of musical notes, certain signs,
       called \caps Clefs \normal-text or \caps Cliffs \normal-text have been invented, which are
       set at the beginning of the staves.
     }
-    \paragraph {""}
     \paragraph {
       There are five in general use.
     }
-    \paragraph {""}
     \paragraph{
       The Bass clef, on the 4{\super th} \normal-text line \inlineScoreBassClef
       The Tenor clef on the 4\super th \normal-text line \inlineScoreTenorClef

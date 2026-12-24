@@ -11,7 +11,7 @@
     d fis, d |
     a' cis, a |
     d fis a |
-    d,8 h' a g fis e \bar ":|:"
+    d,8 h' a g fis e \bar ":..:"
     d4 d, d'' |
     cis cis, cis' |
     h fis gis |
@@ -19,7 +19,7 @@
     a' cis, d |
     e cis fis |
     d e e, |
-    a8 h' a g fis e \bar ":|:"
+    a8 h' a g fis e \bar ":..:"
     d4 fis d |
     a' cis, a |
     d fis gis |

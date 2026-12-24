@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Lucile, Monsieur Jourdain, Dorante, Dorimène, etc.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Venez, ma fille, approchez-vous, et venez donner
@@ -90,7 +90,7 @@
   \scenePersonnages \justify {
     Madame Jourdain, Monsieur Jourdain, Cléonte, etc.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Madame Jourdain."
   \texte \justify {
     Comment donc ? Qu'est-ce que c'est que ceci ? On
@@ -486,7 +486,7 @@
     Monsieur, je vous remercie. Si l'on en peut voir un
     plus fou, je l'irai dire à Rome.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \didascalie \justify {
     la comédie finit par un petit ballet qui avait été préparé.
   }

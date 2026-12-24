@@ -4,8 +4,6 @@ sopranoStaff =
   (ly:music? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #sopranoMarkup
       midiInstrument = #"voice oohs"
     } <<
@@ -22,8 +20,6 @@ altoStaff =
   (ly:music? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #altoMarkup
       midiInstrument = #"voice oohs"
     } <<
@@ -40,8 +36,6 @@ tenorStaff =
   (ly:music? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #tenorMarkup
       midiInstrument = #"voice oohs"
     } <<
@@ -58,8 +52,6 @@ bassStaff =
   (ly:music? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #bassMarkup
       midiInstrument = #"voice oohs"
     } <<

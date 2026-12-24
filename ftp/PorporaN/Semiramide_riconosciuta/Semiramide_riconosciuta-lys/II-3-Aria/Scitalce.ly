@@ -9,8 +9,8 @@
       \autoBeamOff
       R1*8 |
       r2 b4 b8. b16 |
-      b4 c8.\prall[ \times 2/3 {b32 c d]} es4 b8. b16 |
-      b4 c8.\prall[ \times 2/3 {b32 c d]} es4 es, |
+      b4 c8.\prall[ \tuplet 3/2 {b32 c d]} es4 b8. b16 |
+      b4 c8.\prall[ \tuplet 3/2 {b32 c d]} es4 es, |
       r b' c es |
       b es c8 es b es |
       \appoggiatura b4 as2 g4 r8 b |
@@ -30,8 +30,8 @@
       b r r2 |
       R1*2 |
       r2 b4 b8. b16 |
-      b4 c8.[ \times 2/3 {b32 c d]} es4 es,8. es16 |
-      es8.[\melisma \times 2/3 {d32 es f]} g8\melismaEnd a b4 b, |
+      b4 c8.[ \tuplet 3/2 {b32 c d]} es4 es,8. es16 |
+      es8.[\melisma \tuplet 3/2 {d32 es f]} g8\melismaEnd a b4 b, |
       r b' c8 es b es |
       f4 b, es2 |
       c8 es b es c4\prall b8 es |

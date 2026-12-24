@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 
 %--------Definitions for Debussy Prelude 1
 staffUp = \change Staff = "upper"
@@ -15,9 +15,9 @@ piuP = \markup { \left-align \concat { \italic \bold "più " \dynamic p } }
 breatheFermata = {
   \once \override BreathingSign.text = \markup {
     \combine
-    \musicglyph #"scripts.rcomma"
+    \musicglyph "scripts.rcomma"
     \raise #1
-    \musicglyph #"scripts.ufermata"
+    \musicglyph "scripts.ufermata"
   }
   \breathe
 }
@@ -54,7 +54,7 @@ spacerOne = { \hideNotes \shiftOff a,,8 \unHideNotes }
 timeSigParenth = \once \override Staff.TimeSignature.stencil = #(lambda (grob) (parenthesize-stencil
                                                                                 (ly:time-signature::print grob) 0.1 0.4 0.4 0.1 ))
 timeSigShowBeg = {
-  \once \override Staff.TimeSignature #'break-visibility = #begin-of-line-visible
+  \once \override Staff.TimeSignature.break-visibility = #begin-of-line-visible
   \set Staff.explicitKeySignatureVisibility = #begin-of-line-visible
 }
 
@@ -93,9 +93,9 @@ alignBeamCin = \override Beam.positions = #'(2.2 . 2.6)
 alignBeamSix = \once \override Beam.positions = #'(5.7 . 8)
 alignBeamRev = \revert Beam.positions
 
-moveNoteOne = \once \override NoteColumn #'force-hshift = #-1.9
-moveNoteTwo = \once \override NoteColumn #'force-hshift = #1
-moveNoteTre = \once \override NoteColumn #'force-hshift = #-0.7
+moveNoteOne = \once \override NoteColumn.force-hshift = #-1.9
+moveNoteTwo = \once \override NoteColumn.force-hshift = #1
+moveNoteTre = \once \override NoteColumn.force-hshift = #-0.7
 
 moveScriptOne = \once \override TextScript.extra-offset = #'( -2.5 . -2.8 )
 
@@ -168,7 +168,7 @@ legendOne = \markup \smaller \italic "doux et soutenu"
 legendTwo = \markup { \center-align \italic \smaller "doux mais en dehors" }
 
 ignoreClashOnce = \once \override NoteColumn.ignore-collision = ##t
-setRestDirDown = \override Rest #'direction = #down
+setRestDirDown = \override Rest.direction = #down
 
 global = {
   \key bes \major

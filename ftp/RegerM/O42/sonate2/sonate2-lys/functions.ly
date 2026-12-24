@@ -1,33 +1,25 @@
 % homemade functions for the Max Reger
 % violin sonatas:
 
-\version "2.12.0"
+\version "2.26.0"
 % Function Definitions:
 
 % To make a 'homemade' grace note:
 cbSmaller = {
   \set fontSize = #-3
-  \override Stem #'length-fraction = #0.7
-  \override Stem #'stroke-style = #"grace"
-  \override Beam #'thickness = #0.25
-  \override Beam #'length-fraction = #0.6
+  \override Stem.length-fraction = #0.7
+  \override Flag.stroke-style = #"grace"
+  \override Beam.beam-thickness = #0.25
+  \override Beam.length-fraction = #0.6
 }
 
 % To return to normal notes:
 cbNormal = {
   \set fontSize = #1
-  \revert Stem #'length-fraction
-  \revert Stem #'stroke-style
-  \revert Beam #'thickness
-  \revert Beam #'length-fraction
-}
-
-beamEight = {
-  \set Score.beatLength = #(ly:make-moment 1 8)
-}
-
-beamFour = {
-  \set Score.beatLength = #(ly:make-moment 1 4)
+  \revert Stem.length-fraction
+  \revert Flag.stroke-style
+  \revert Beam.beam-thickness
+  \revert Beam.length-fraction
 }
 
 cbDivide = {
@@ -40,14 +32,6 @@ cbNoDivide = {
 
 % Make a unique dynamic mark, the ffz:
 ffz = #(make-dynamic-script "ffz")
-
-% Add markup above the note and move it from the default placement:
-cbMarkUp =
-#(define-music-function (parser location music text vert horiz) (ly:music? string? number? number?)
-   #{
-     \once \override TextScript #'extra-offset = #($vert . $horiz)
-     $music \markup { $text }
-   #})
 
 % the first 7 measures of Max Reger violin sonata 2.3:
 cbRefrain = {
@@ -90,7 +74,7 @@ cbRefrain = {
 
 %% more repeated notes, starting 2nd 8th of measure 41:
 cbFortyOne = {
-  \times 2/3 { a,,=16(\<[ fs' cs' } \times 2/3 { fs cs' fs)] }
+  \tuplet 3/2 { a,,=16(\<[ fs' cs' } \tuplet 3/2 { fs cs' fs)] }
   <g b, d,, g,>4->\ff <g b,>16( <b, d,>) |
   <b d,>4-> <b d,>16(\> <g b,>) <g as,>8-> <fs b, d,>( <b d,>)\!
 

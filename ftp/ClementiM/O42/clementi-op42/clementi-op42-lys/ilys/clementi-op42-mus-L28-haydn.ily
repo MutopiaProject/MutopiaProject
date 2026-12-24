@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XXVIII. Rondo in the Gipsy stile, by Dr. Haydn.
@@ -9,7 +9,7 @@ LessonXXVIIIUpper = \relative c''{
   \tempo "Presto" 4=133 \hideTempo
   \time 2/4
   %LINE 1
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 8
   b16-3 c-4|
   d-5 b-3 c-4 a-2  b-3 g-1 a-4 fis-2|
   g8-3( b-5) d,-1\staccatissimo c'16-3[ d-4]|
@@ -269,7 +269,7 @@ LessonXXVIIILower = \relative c'{
   \time 2/4
   \clef bass
   %LINE 1
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 8
   r8|
   <<
     {

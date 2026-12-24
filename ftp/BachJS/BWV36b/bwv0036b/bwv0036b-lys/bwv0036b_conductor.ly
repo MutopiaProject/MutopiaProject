@@ -30,17 +30,12 @@ fluteOboeMarkup = \markup {
       \vlIvlIIvla \violinIMusic \violinIIMusic \violaMusic
       \satbchoir \sopranoMusic \sopranoLyrics \altoMusic \altoLyrics
       \tenorMusic \tenorLyrics \bassMusic \bassLyrics
-      \continuoStaff << \continuoMusic \marksBottom >> { }
+      \continuoStaff \continuoMusic { }
     >>
     \layout {
       indent = 1.7\cm
       incipit-width = 0.7\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -72,16 +67,11 @@ fluteOboeMarkup = \markup {
       \set Score.tempoHideNote = ##t
       \oboeStaff << \oboeMusic \globalMarksBreaks >>
       \tenorStaff \tenorMusic \tenorLyrics
-      \continuoStaff << \continuoMusic \marksTopBottom \continuoMarks >> { }
+      \continuoStaff << \continuoMusic \continuoMarks >> { }
     >>
     \layout {
       indent = 1.7\cm
       incipit-width = 0.7\cm
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }
@@ -213,11 +203,6 @@ fluteviolinMarkup = \markup {
     \layout {
       \context { \Staff \RemoveEmptyStaves }
       \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
-      \context {
         \Voice
         \override Script.padding = #0.5
       }
@@ -253,11 +238,6 @@ fluteoboeviolinIMarkup = \markup {
       indent = 1.7\cm
       incipit-width = 0.7\cm
       \context { \Staff \RemoveEmptyStaves }
-      \context {
-        \Score
-        \remove "Mark_engraver"
-        \remove "Staff_collecting_engraver"
-      }
     }
   }
 }

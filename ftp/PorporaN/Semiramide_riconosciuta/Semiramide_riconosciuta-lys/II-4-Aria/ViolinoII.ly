@@ -82,9 +82,9 @@
     f8 es16 d c b |
     f8 a4 |
     b,8 d'32 es f16 d32 es f16 |
-    \times 2/3 {a,16 b a} \times 2/3 {c d c} \times 2/3 {es f es} |
+    \tuplet 3/2 {a,16 b a} \tuplet 3/2 {c d c} \tuplet 3/2 {es f es} |
     d b' b8. a32 b |
-    \times 2/3 {a16 c b} \times 2/3 {a g f} \times 2/3 {es d c} |
+    \tuplet 3/2 {a16 c b} \tuplet 3/2 {a g f} \tuplet 3/2 {es d c} |
     b'16. a32 g16. f32 es16. d32 |
     es8 c f |
     b, \bar "||" r r |
@@ -95,7 +95,7 @@
     c8 a r16 a |
     b8 g g' |
     fis fis,4 |
-    \times 2/3 {g16 a g} \times 2/3 {b c b} \times 2/3 {d es d} |
+    \tuplet 3/2 {g16 a g} \tuplet 3/2 {b c b} \tuplet 3/2 {d es d} |
     b8 es g |
     cis, d r |
     a d f |

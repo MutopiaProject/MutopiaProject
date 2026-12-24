@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 
 \language "english"
 \include "articulate.ly"
@@ -10,13 +10,13 @@ staffDown = \change Staff = "lower"
 
 subGroupEighth = {
   \set subdivideBeams = ##t
-  \set baseMoment = #(ly:make-moment 1/8)
-  \set beatStructure = #'(2 2)
+  \set beatBase = #1/8
+  \set beatStructure = 2,2
 }
 subGroupThirtySecond = {
   \set subdivideBeams = ##t
-  \set baseMoment = #(ly:make-moment 1/32)
-  \set beatStructure = #'(8 8)
+  \set beatBase = #1/32
+  \set beatStructure = 8,8
 }
 subGroupOff = {
   \set subdivideBeams = ##f
@@ -81,18 +81,18 @@ hairpinAdjustOne = \once \override Hairpin.X-offset = #1
                   (list (last elts))))))
 
 stringSpanner =
-#(define-music-function (parser location left music)(string? ly:music?)
+#(define-music-function (left music)(string? ly:music?)
    #{
      \override TextSpanner.bound-details.left.text = $left
      \override TextSpanner.bound-details.right.text =
-     \markup { \musicglyph #"scripts.caesura.straight" }
+     \markup { \musicglyph "scripts.caesura.straight" }
      $(text-spanner-start-stop music)
    #})
 %-- End Spanners
 
 caesura = {
   \mark
-  \markup { \musicglyph #"scripts.caesura.straight" }
+  \markup { \musicglyph "scripts.caesura.straight" }
 }
 
 markAlignLeft = \once \override Score.RehearsalMark.self-alignment-X = #LEFT
@@ -166,8 +166,8 @@ breathFermata = \override BreathingSign.text = \markup {
   \override #'(baseline-skip . 1.8)
   \dir-column {
     \translate #'(0.155 . 0)
-    \center-align \musicglyph #"scripts.rcomma"
-    \center-align \musicglyph #"scripts.ufermata"
+    \center-align \musicglyph "scripts.rcomma"
+    \center-align \musicglyph "scripts.ufermata"
   }
 }
 

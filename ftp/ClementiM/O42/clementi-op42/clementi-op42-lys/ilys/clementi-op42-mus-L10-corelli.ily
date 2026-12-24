@@ -1,13 +1,13 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON X. Sarabanda by Corelli.
 
 %--------------definitions -----------------
-pushFOne = \override Fingering #'extra-offset = #'(-0.1 . 0.8 )
-revFing = \revert Fingering #'extra-offset
-lowerTrillOne = \once \override Script #'extra-offset = #'(-0.7 . -1.4 )
-lowerTextOne = \once \override TextScript #'extra-offset = #'(-0.7 . -1.4 )
+pushFOne = \override Fingering.extra-offset = #'(-0.1 . 0.8 )
+revFing = \revert Fingering.extra-offset
+lowerTrillOne = \once \override Script.extra-offset = #'(-0.7 . -1.4 )
+lowerTextOne = \once \override TextScript.extra-offset = #'(-0.7 . -1.4 )
 
 LessonXUpper = \relative c''{
   \time 3/4

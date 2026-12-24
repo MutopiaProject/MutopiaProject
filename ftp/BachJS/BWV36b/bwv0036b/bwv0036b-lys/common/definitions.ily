@@ -1,14 +1,14 @@
 schleifer =
 #(define-music-function (parser location note offset) (ly:music? number?)
-   #{ \once \override Voice.Accidental #'stencil =
+   #{ \once \override Voice.Accidental.stencil =
       #ly:text-interface::print
-      \once \override Staff.AccidentalPlacement #'right-padding = #1.4
-      \once \override Voice.Accidental #'text =
+      \once \override Staff.AccidentalPlacement.right-padding = #1.4
+      \once \override Voice.Accidental.text =
       \markup {
         \halign #-1
         \translate #(cons 0 offset)
-        \musicglyph #"scripts.prall"
-        \postscript #"-0.75 -1.2 moveto
+        \musicglyph "scripts.prall"
+        \postscript "-0.75 -1.2 moveto
                       0 0 0.25 0.35 0.4 0.7 0.55 1.1 rcurveto
                       0 0 0.1 0.35 0.5 0.8 1 0.3 rcurveto
                       0.2 setlinewidth stroke"
@@ -23,7 +23,7 @@ incipitNote =
     \incipit {
       \once \override Staff.Clef.font-size = #-2
       #clefkey
-      \once \override Staff.TimeSignature #'stencil = ##f
+      \once \override Staff.TimeSignature.stencil = ##f
       \override NoteHead.style = #'default
       \once \override Stem.thickness = #2.0
       \once \override Stem.X-offset = #-1
@@ -112,8 +112,6 @@ singleStaff =
   (markup? ly:music?)
   #{
     \new Staff \with {
-      \consists Mark_engraver
-      \consists "Staff_collecting_engraver"
       instrumentName = #instNameMarkup
     } {
       \new Voice { #notes }

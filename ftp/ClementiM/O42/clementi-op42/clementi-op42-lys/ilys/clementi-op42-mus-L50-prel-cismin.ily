@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON L. Prelude in C sharp minor.
@@ -10,15 +10,15 @@ tempoLegend = \markup { \right-align "Moderato" }
 dolce = \markup { \center-align "dolce" }
 rallentando = \markup { \small "rallentando" }
 liftFF = \markup { \left-align \column { \dynamic "ff" " " } }
-hideP = \tweak #'stencil ##f\p
-hideMF = \tweak #'stencil ##f\mf
-hideFF = \tweak #'stencil ##f\ff
-hideHPC = \tweak #'stencil ##f\<
-hideHPD = \tweak #'stencil ##f\>
+hideP = \tweak stencil ##f\p
+hideMF = \tweak stencil ##f\mf
+hideFF = \tweak stencil ##f\ff
+hideHPC = \tweak stencil ##f\<
+hideHPD = \tweak stencil ##f\>
 switchSpecialOne = \markup { \override #'( baseline-skip . 1.5 ) \column { \switchFourFive \concat { \finger 2 \hspace #0.4 \finger 3 } } }
 switchSpecialTwo = \markup { \override #'( baseline-skip . 1.5 ) \column { \switchTwoThree \concat { \finger 4 \hspace #0.4 \finger 5 } } }
-alignBeamOne = \once \override Beam #'positions = #'( -0.2 . -1.4 )
-alignBeamTwo = \once \override Beam #'positions = #'( -0.4 . -2.3 )
+alignBeamOne = \once \override Beam.positions = #'( -0.2 . -1.4 )
+alignBeamTwo = \once \override Beam.positions = #'( -0.4 . -2.3 )
 nb = \noBreak
 
 %---------------------------TYPESET

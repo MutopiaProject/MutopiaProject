@@ -1,6 +1,6 @@
 pieceName = "1. CHOR."
-instInfo = #(format "~A, ~A, ~A, ~A, ~A"
-                    #'fluteName #'oboeName #'stringsName #'chorusName #'continuoName )
+instInfo = #(format #f "~A, ~A, ~A, ~A, ~A"
+                    fluteName oboeName stringsName chorusName continuoName )
 
 global = {
   \key d \major \time 3/4
@@ -14,16 +14,12 @@ global = {
 }
 
 globalMarksBreaks = {
-  \set Score.markFormatter = #format-mark-box-alphabet
+  \set Score.rehearsalMarkFormatter = #format-mark-box-alphabet
   s2.*20 \mark \default
   s2.*21 \mark \default
   s2.*21 \mark \default
   s2.*17 \mark \default
-  s2.*24 \bar "|." \mark \markup {\musicglyph #"scripts.ufermata"}
-}
-
-marksBottom = {
-  s2.*103 \mark \markup {\musicglyph #"scripts.dfermata"}
+  s2.*24 \bar "|." \once \set Staff.caesuraType = #'() \caesura \fermata
 }
 
 fluteMusic = \relative a' {

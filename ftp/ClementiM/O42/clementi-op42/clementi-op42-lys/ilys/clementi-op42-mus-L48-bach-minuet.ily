@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLVIII. Minuet (E Maj) by Bach (BWV 817).
@@ -10,11 +10,11 @@ global = { \key e \major \time 3/4 }
 setTempo = { \tempo 4=120 \hideTempo }
 staffDown = \change Staff = "lower"
 paddedPiano = \markup { \column { " " \dynamic "p" } }
-hideP = \tweak #'stencil ##f\p
-angleBeamOne = \once \override Beam #'positions = #'( -0.9 . -0.9 )
-angleBeamTwo = \once \override Beam #'positions = #'( -2.1 . -1.6 )
-angleBeamThree = \once \override Beam #'positions = #'( -0.1 . -0.1 )
-angleBeamFour = \once \override Beam #'positions = #'( 2.2 . 1.7 )
+hideP = \tweak stencil ##f\p
+angleBeamOne = \once \override Beam.positions = #'( -0.9 . -0.9 )
+angleBeamTwo = \once \override Beam.positions = #'( -2.1 . -1.6 )
+angleBeamThree = \once \override Beam.positions = #'( -0.1 . -0.1 )
+angleBeamFour = \once \override Beam.positions = #'( 2.2 . 1.7 )
 nb = \noBreak
 
 %--------------------------- TYPESET

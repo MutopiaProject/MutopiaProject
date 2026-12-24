@@ -45,11 +45,11 @@
       \appoggiatura d cis d32[ e fis16] \appoggiatura fis8 e4. d8 |
       \appoggiatura d cis d32[ e fis16] \appoggiatura fis8 e4. d8 |
       \appoggiatura d cis d32[ e fis16] \appoggiatura fis8 e4. d8 |
-      \times 2/3 {cis16[ e d]} \times 2/3 {cis[ h a]} h8 a4\melisma gis8\melismaEnd |
+      \tuplet 3/2 {cis16[ e d]} \tuplet 3/2 {cis[ h a]} h8 a4\melisma gis8\melismaEnd |
       d2\prall d'4~ |
       d8.[ e32 fis] e8 d cis h |
       a'8.[\melisma gis32 fis] e8\melismaEnd d cis h |
-      \times 2/3 {cis16[ e d]} \times 2/3 {cis[ h a]} e4 h'\prall |
+      \tuplet 3/2 {cis16[ e d]} \tuplet 3/2 {cis[ h a]} e4 h'\prall |
       a r r |
       R2.*6 |
       r4 r8 cis cis16 fis, fis8 r cis' |

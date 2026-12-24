@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L48-bach-minuet.ily"
 
 % LESSON XLVIII. Minuet (E Maj) by Bach (BWV 817).

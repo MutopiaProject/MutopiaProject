@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Covielle déguisé, Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Covielle."
   \texte \justify {
     Monsieur, je ne sais pas si j'ai l'honneur d'être connu
@@ -431,7 +431,7 @@
     Cléonte en Turc, avec trois pages portant sa veste,
     Monsieur Jourdain, Covielle déguisé.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Cléonte."
   \texte \justify {
     Ambousahim oqui boraf, iordina salamalequi.
@@ -517,7 +517,7 @@
   \scenePersonnages \justify {
     Dorante, Covielle.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Covielle."
   \texte \justify {
     Ha, ha, ha. Ma foi ! Cela est tout à fait drôle. Quelle

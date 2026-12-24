@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScoreAscDescCmajScale = \markup {
   \general-align #Y #CENTER
@@ -10,7 +10,7 @@ inlineScoreAscDescCmajScale = \markup {
         \relative c'{
           \clef treble
           \cadenzaOn
-          \override TextScript #'extra-offset = #'(0.0 . -2.0 )
+          \override TextScript.extra-offset = #'(0.0 . -2.0 )
           \stemUp
           c4^\markup{\column{{"Key-"} \line{"note"}}} d e( f) g a b( c) c( b) a g f( e) d c^\markup{\column{{"Key-"} \line{"note"}}}
           \bar "||"
@@ -59,7 +59,7 @@ inlineScoreAscDescAminScale = \markup {
         \relative c''{
           \clef treble
           \cadenzaOn
-          \override TextScript #'extra-offset = #'(0.0 . -2.0 )
+          \override TextScript.extra-offset = #'(0.0 . -2.0 )
           \stemDown
           a4^\markup{\column{{"Key-"} \line{"note"}}} b( c) d e fis gis( a) a g f( e) d c( b) a^\markup{\column{{"Key-"} \line{"note"}}}
           \bar "||"
@@ -108,27 +108,27 @@ inlineScoreMajScaleInterval = \markup {
       \set Staff.instrumentName = \markup { "Ex: " }
       \clef treble
       \cadenzaOn
-      \override TextScript #'baseline-skip = #2
-      \override TextScript #'extra-offset = #'(2.5 . 4.9 )
-      \override Slur #'control-points = #'( ( 2.3246 . 2.324) ( 6.531 . 3.542) ( 15.94 . 3.652) ( 20.257 . 2.324) )
+      \override TextScript.baseline-skip = #2
+      \override TextScript.extra-offset = #'(2.5 . 4.9 )
+      \override Slur.control-points = #'( ( 2.3246 . 2.324) ( 6.531 . 3.542) ( 15.94 . 3.652) ( 20.257 . 2.324) )
       c4^(-\markup{\whiteout \pad-markup #0.2 \column{\line{whole}\line{tone} }}
-      \override TextScript #'extra-offset = #'(2.5 . 4.4 )
+      \override TextScript.extra-offset = #'(2.5 . 4.4 )
       d-\markup{\whiteout \pad-markup #0.2 \column{\line{whole}\line{tone} }}
-      \override TextScript #'extra-offset = #'(0.6 . -1.4 )
+      \override TextScript.extra-offset = #'(0.6 . -1.4 )
       e^)^\markup{\concat{3 \super d}}
       \bar "|"
-      \once \override TextScript #'extra-offset = #'(0.0 . 3.4 )
+      \once \override TextScript.extra-offset = #'(0.0 . 3.4 )
       \hideNotes d64-\markup{\whiteout \pad-markup #0.2 "or"}
       \unHideNotes
-      \override TextScript #'extra-offset = #'(2.2 . 4.8 )
+      \override TextScript.extra-offset = #'(2.2 . 4.8 )
       c4^(-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(2.2 . 5.7 )
+      \override TextScript.extra-offset = #'(2.2 . 5.7 )
       cis-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(2.2 . 4.3 )
+      \override TextScript.extra-offset = #'(2.2 . 4.3 )
       d^)^(-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(2.2 . 5.2 )
+      \override TextScript.extra-offset = #'(2.2 . 5.2 )
       dis-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(0.6 . -1.4 )
+      \override TextScript.extra-offset = #'(0.6 . -1.4 )
       e^)^\markup{\concat{3 \super d}}
       \bar "||"
     }
@@ -148,26 +148,26 @@ inlineScoreMinScaleInterval = \markup {
       \clef treble
       \cadenzaOn
       \stemDown
-      \override TextScript #'baseline-skip = #2
-      \override TextScript #'extra-offset = #'(3.5 . 4.9 )
-      \once \override Slur #'control-points = #'( ( 1.7711 . 1.771) ( 7.4166 . 3.985) ( 15.608 . 4.095) ( 22.139 . 2.324) )
+      \override TextScript.baseline-skip = #2
+      \override TextScript.extra-offset = #'(3.5 . 4.9 )
+      \once \override Slur.control-points = #'( ( 1.7711 . 1.771) ( 7.4166 . 3.985) ( 15.608 . 4.095) ( 22.139 . 2.324) )
       a4^(-\markup{\whiteout \pad-markup #0.2 \column{\line{whole}\line{tone} }}
-      \override TextScript #'extra-offset = #'(3.5 . 4.6 )
+      \override TextScript.extra-offset = #'(3.5 . 4.6 )
       b-\markup{\whiteout \pad-markup #0.2 \column{\line{semi}\line{tone} }}
-      \override TextScript #'extra-offset = #'(0.1 . -0.2 )
+      \override TextScript.extra-offset = #'(0.1 . -0.2 )
       c^)^\markup{\concat{3 \super d}}
       \bar "|"
-      \once \override TextScript #'extra-offset = #'(0.0 . 4.3 )
+      \once \override TextScript.extra-offset = #'(0.0 . 4.3 )
       \hideNotes d64-\markup{\whiteout \pad-markup #0.2 "or"}
       \unHideNotes
-      \override TextScript #'extra-offset = #'(3.1 . 5.0 )
-      \once \override Slur #'control-points = #'( ( 1.7711 . 1.549) ( 8.0808 . 3.763) ( 25.238 . 4.206) ( 33.541 . 2.324) )
+      \override TextScript.extra-offset = #'(3.1 . 5.0 )
+      \once \override Slur.control-points = #'( ( 1.7711 . 1.549) ( 8.0808 . 3.763) ( 25.238 . 4.206) ( 33.541 . 2.324) )
       a4^(-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(3.1 . 5.0 )
+      \override TextScript.extra-offset = #'(3.1 . 5.0 )
       ais-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(3.1 . 4.6 )
+      \override TextScript.extra-offset = #'(3.1 . 4.6 )
       b-\markup{\whiteout \pad-markup #0.2 \column{\line{semi-}\line{tone} }}
-      \override TextScript #'extra-offset = #'(0.1 . -0.3 )
+      \override TextScript.extra-offset = #'(0.1 . -0.3 )
       c^)^\markup{\concat{3 \super d}}
       \bar "||"
     }
@@ -237,7 +237,7 @@ inlineScoreExampleBeginningFMaj = \markup {
           c4
           f8. c16 a4 bes
           \stopStaff \hideNotes
-          \override TextScript #'extra-offset = #'(2.5 . 4.5 )
+          \override TextScript.extra-offset = #'(2.5 . 4.5 )
           f-\markup{
             \column{
               \line{ the \concat{3 \super d} of \larger F, which is \larger A in the}
@@ -323,7 +323,7 @@ inlineScoreExampleBeginningAmin = \markup {
           a16 c e a
           e f d e
           \stopStaff \hideNotes
-          \override TextScript #'extra-offset = #'(0.3 . 3.6 )
+          \override TextScript.extra-offset = #'(0.3 . 3.6 )
           f-\markup{
             \column{
               \line{ here the \concat{3 \super d} of \larger A}
@@ -352,7 +352,7 @@ inlineScoreExampleBeginningAmin = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneMajorMinorKeys = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {

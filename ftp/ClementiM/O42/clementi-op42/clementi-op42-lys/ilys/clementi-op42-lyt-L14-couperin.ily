@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "clementi-op42-mus-L14-couperin.ily"
 
 % LESSON XIV.  Le Révelmatin by Couperin.
@@ -26,10 +26,10 @@
         \new Staff {
           % hides staff and notes so that only the grid lines are visible
           %\hideNotes
-          %\override Staff.BarLine #'transparent = ##t
-          %\override Staff.StaffSymbol #'line-count = #0
-          \override Staff.TimeSignature #'transparent = ##t
-          \override Staff.Clef #'transparent = ##t
+          %\override Staff.BarLine.transparent = ##t
+          %\override Staff.StaffSymbol.line-count = #0
+          \override Staff.TimeSignature.transparent = ##t
+          \override Staff.Clef.transparent = ##t
           \set fontSize = #-3  % make note heads smaller
           \time 12/8
           f8 f[ a b] c32-4( b-3 c16-4 d c) c8 g a \bar "|"

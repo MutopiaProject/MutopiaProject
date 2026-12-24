@@ -22,7 +22,7 @@
     >>\includeLyrics "paroles-ramire"
     \new StaffGroup <<
       \newStaff <<
-        \override Score . VerticalAxisGroup #'remove-first = ##t
+        \override Score.VerticalAxisGroup.remove-first = ##t
         { s2 s2.*41 \break }
         \global \includeNotes "violons"
       >>
@@ -34,6 +34,6 @@
       >>
     >>
   >>
-  \layout { \context { \RemoveEmptyStaffContext } }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \layout { \context { \Staff \RemoveEmptyStaves } }
+  \midi { \tempo 4 = 108 }
 }

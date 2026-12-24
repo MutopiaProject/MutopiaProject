@@ -11,7 +11,7 @@
     d8 a d4 fis |
     e8 a, e'4 g |
     fis8 g a d, e cis |
-    d4 r r \bar ":|:"
+    d4 r r \bar ":..:"
     fis8. e16 fis4 a |
     e8. d16 e4 a |
     d,8. cis16 d8 fis e d |
@@ -19,7 +19,7 @@
     cis d e a, fis' d |
     gis4 a a, |
     d8. h16 \appoggiatura cis8 h4. a8 |
-    a2 r4 \bar ":|:"
+    a2 r4 \bar ":..:"
     d8 a d4 fis |
     e8 a, e'4 g |
     fis8 g a d, h' d, |

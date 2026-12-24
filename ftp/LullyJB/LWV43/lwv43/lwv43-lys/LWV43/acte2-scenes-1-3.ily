@@ -1,12 +1,11 @@
 %%%%%%%%%%%%% Act II %%%%%%%%%%%%%%%
-\pageBreakHack
 \markup \column {
   \act "ACTE II"
   \scene "SCENE PREMIÈRE."
   \scenePersonnages \justify {
     Monsieur Jourdain, Maître de musique, Maître à danser, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Voilà qui n' est point sot, et ces gens-là se trémoussent
@@ -211,7 +210,7 @@
     Maître à danser, Monsieur Jourdain,
     deux laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Maître d'armes"
   \didascalie "après lui avoir mis le fleuret à la main."
   \texte \justify {
@@ -454,7 +453,7 @@
     Maître à dancer, Maître d'armes,
     Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Holà, monsieur le philosophe, vous arrivez tout à

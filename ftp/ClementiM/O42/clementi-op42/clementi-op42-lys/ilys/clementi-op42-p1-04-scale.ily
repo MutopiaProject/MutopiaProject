@@ -1,9 +1,9 @@
-\version "2.16.1"
+\version "2.26.0"
 
-liftNoteOne = \override Voice.TextScript #'extra-offset = #'(0.0 . 2.2 )
-liftNoteTwo = \once \override Voice.TextScript #'extra-offset = #'(0.0 . 2.8 )
-sinkNoteOne = \override Voice.TextScript #'extra-offset = #'(0.0 . -2.3 )
-sinkNoteTwo = \once \override Voice.TextScript #'extra-offset = #'(0.0 . -2.8 )
+liftNoteOne = \override Voice.TextScript.extra-offset = #'(0.0 . 2.2 )
+liftNoteTwo = \once \override Voice.TextScript.extra-offset = #'(0.0 . 2.8 )
+sinkNoteOne = \override Voice.TextScript.extra-offset = #'(0.0 . -2.3 )
+sinkNoteTwo = \once \override Voice.TextScript.extra-offset = #'(0.0 . -2.8 )
 
 inlineScoreScale = \markup {
   " " \general-align #Y #CENTER
@@ -16,8 +16,8 @@ inlineScoreScale = \markup {
       {
         \new Voice = "notes" {
           \relative c'{
-            \override TextScript #'self-alignment-Y = #CENTER
-            \override TextScript #'staff-padding = #3
+            \override TextScript.self-alignment-Y = #CENTER
+            \override TextScript.staff-padding = #3
             \hideTimeSignature
             \clef treble
             \cadenzaOn
@@ -42,8 +42,8 @@ inlineScoreScale = \markup {
       {
         \new Voice = "morenotes" {
           \relative c,, {
-            \override TextScript #'self-alignment-Y = #CENTER
-            \override TextScript #'staff-padding = #3
+            \override TextScript.self-alignment-Y = #CENTER
+            \override TextScript.staff-padding = #3
             \hideTimeSignature
             \clef bass
             f g a b_\( c\) d e_\(
@@ -173,11 +173,10 @@ inlineScoreExerciseBass = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneScale = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
-    \paragraph {""}
     \paragraph {Shewing the position, and name of the notes.}
     \paragraph { \inlineScoreScale }
     \paragraph {" "}

@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XLIV. Prelude in F # Minor.
@@ -20,7 +20,7 @@ LessonXLVUpperPrelA= \relative c''{
   b8\rest <gis-5>4.	| %8
   b8\rest <fis-5>4.	| %9
   b8\rest <eis,-5>4.	| %10
-  \once \override Voice.Fingering #'extra-offset = #'(-0.1 . 3.8 )
+  \once \override Voice.Fingering.extra-offset = #'(-0.1 . 3.8 )
   \allowFingeringInStaff <gis,-1>2-\markup{\small \center-align " ten"} | %11
   b'2\rest\fermata	| %12
   \bar "|."
@@ -34,10 +34,10 @@ LessonXLVUpperPrelB= \relative c''{
   s8 b'[ d,! cis]		| %4
   s8 ais'[ dis, e!]	| %5
   s8 b'[ cis, d!]		| %6
-  s8 a'[ \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 2.0 ) <bis,^1> \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.5 ) <cis^2>] | %7
-  s8 gis'[ \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.5 ) <ais,^2> \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.0 ) <b!^1>]  | %8
+  s8 a'[ \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 2.0 ) <bis,^1> \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.5 ) <cis^2>] | %7
+  s8 gis'[ \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.5 ) <ais,^2> \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.0 ) <b!^1>]  | %8
   s8 fis'[ b, bis]		| %9
-  s8 eis[ \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 1.0 ) <bis^2> \allowFingeringInStaff \once \override Voice.Fingering #'extra-offset = #'(0.0 . 0.5 ) <cis^3>]	| %10
+  s8 eis[ \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 1.0 ) <bis^2> \allowFingeringInStaff \once \override Voice.Fingering.extra-offset = #'(0.0 . 0.5 ) <cis^3>]	| %10
   \staffDown \stemUp \forceFingeringToStem d,8\rest <eis^1>[( <bis^3> <cis^1>])	| %11
   <cis,^5>2\fermata		| %12
 }

@@ -32,8 +32,8 @@
       cis32[ d e16] d8[ c]~ |
       c\melismaEnd fis4 |
       g8 fis16[ e] d[c] |
-      \times 2/3 {h[\melisma a g]} \times 2/3 {d'[ c h]} \times 2/3 {e[ d c]} |
-      \times 2/3 {h[ a g]} \times 2/3 {d'[ c h]} \times 2/3 {e[ d c]} |
+      \tuplet 3/2 {h[\melisma a g]} \tuplet 3/2 {d'[ c h]} \tuplet 3/2 {e[ d c]} |
+      \tuplet 3/2 {h[ a g]} \tuplet 3/2 {d'[ c h]} \tuplet 3/2 {e[ d c]} |
       g'16. g,32 a4\prall\melismaEnd |
       g8 r r |
       R4.*6 |
@@ -54,15 +54,15 @@
       h8 c4\prall |
       g8 r f'~ |
       f e d |
-      e\melisma \times 2/3 {r16 g[ f]} \times 2/3 {e[ d c]} |
-      \times 2/3 {d [ e f ]} \times 2/3 {g [ f e ]} \times 2/3 {d [ c h ]} |
-      \times 2/3 {c [ e d ]} \times 2/3 {c [ e d ]} \times 2/3 {c [ h a ]} |
-      \times 2/3 {h [ c d ]} \times 2/3 {e [ d c ]} \times 2/3 {h [ a g ]} |
-      \times 2/3 {a [ c h ]} \times 2/3 {a [ c h ]} \times 2/3 {a [ g f ]} |
-      \times 2/3 {g [ a h ]} \times 2/3 {c [ e d ]} \times 2/3 {c [ d e ]} |
+      e\melisma \tuplet 3/2 {r16 g[ f]} \tuplet 3/2 {e[ d c]} |
+      \tuplet 3/2 {d [ e f ]} \tuplet 3/2 {g [ f e ]} \tuplet 3/2 {d [ c h ]} |
+      \tuplet 3/2 {c [ e d ]} \tuplet 3/2 {c [ e d ]} \tuplet 3/2 {c [ h a ]} |
+      \tuplet 3/2 {h [ c d ]} \tuplet 3/2 {e [ d c ]} \tuplet 3/2 {h [ a g ]} |
+      \tuplet 3/2 {a [ c h ]} \tuplet 3/2 {a [ c h ]} \tuplet 3/2 {a [ g f ]} |
+      \tuplet 3/2 {g [ a h ]} \tuplet 3/2 {c [ e d ]} \tuplet 3/2 {c [ d e ]} |
       f8 \appoggiatura e d4 |
-      \times 2/3 {e16 [ d c ]} \times 2/3 {g' [ f e ]} \times 2/3 {a [ g f ]} |
-      \times 2/3 {e [ d c ]} \times 2/3 {g' [ f e ]} \times 2/3 {a [ g f ]} |
+      \tuplet 3/2 {e16 [ d c ]} \tuplet 3/2 {g' [ f e ]} \tuplet 3/2 {a [ g f ]} |
+      \tuplet 3/2 {e [ d c ]} \tuplet 3/2 {g' [ f e ]} \tuplet 3/2 {a [ g f ]} |
       c'16.[ c,32] d4\prall\melismaEnd |
       c8 r r |
       a' a g |

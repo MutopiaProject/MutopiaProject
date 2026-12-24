@@ -1,4 +1,4 @@
-\version "2.16.0"
+\version "2.26.0"
 
 inlineScaleCmaj = \markup {
   \general-align #Y #CENTER
@@ -24,7 +24,7 @@ inlineScaleCmaj = \markup {
         \relative c'{
           \clef bass
           \time 4/4
-          \override TextScript #'extra-offset = #'(-3.6 . 0.0 )
+          \override TextScript.extra-offset = #'(-3.6 . 0.0 )
           c,,16-5^\markup{\bold "Left Hand"}
           d-4 e-3 f-2  g-1 a-3 b-2 c-1
           d-4 e-3 f-2 g-1     a-3 b-2 c-1 b-2 \noBreak
@@ -396,7 +396,7 @@ inlineScaleGisMin = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"G" \smaller \sharp} minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c''{
           \clef treble
           \time 3/4
@@ -502,7 +502,7 @@ inlineScaleDesMaj = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"D" \smaller \flat} major}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 3/4
@@ -538,7 +538,7 @@ inlineScaleBesMin = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"B" \smaller \flat} minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 4/4
@@ -574,7 +574,7 @@ inlineScaleAesMaj = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"A" \smaller \flat} major}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 4/4
@@ -608,10 +608,10 @@ inlineScaleFmin = \markup {
   \score {
     \new ChoirStaff
     <<
-      \override ChoirStaff.SystemStartBracket #'transparent = ##t
+      \override ChoirStaff.SystemStartBracket.transparent = ##t
       \set ChoirStaff.instrumentName = \markup{F minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 3/4
@@ -648,7 +648,7 @@ inlineScaleEesMaj = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"E" \smaller \flat} major}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 4/4
@@ -682,10 +682,10 @@ inlineScaleCmin = \markup {
   \score {
     \new ChoirStaff
     <<
-      \override ChoirStaff.SystemStartBracket #'transparent = ##t
+      \override ChoirStaff.SystemStartBracket.transparent = ##t
       \set ChoirStaff.instrumentName = \markup{C minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 3/4
@@ -723,7 +723,7 @@ inlineScaleBesMaj = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{\larger \concat{"B" \smaller \flat} major}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 4/4
@@ -757,10 +757,10 @@ inlineScaleGmin = \markup {
   \score {
     \new ChoirStaff
     <<
-      \override ChoirStaff.SystemStartBracket #'transparent = ##t
+      \override ChoirStaff.SystemStartBracket.transparent = ##t
       \set ChoirStaff.instrumentName = \markup{G minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c''{
           \clef treble
           \time 3/4
@@ -797,7 +797,7 @@ inlineScaleFmaj = \markup {
     <<
       \set PianoStaff.instrumentName = \markup{F major}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 4/4
@@ -831,10 +831,10 @@ inlineScaleDmin = \markup {
   \score {
     \new ChoirStaff
     <<
-      \override ChoirStaff.SystemStartBracket #'transparent = ##t
+      \override ChoirStaff.SystemStartBracket.transparent = ##t
       \set ChoirStaff.instrumentName = \markup{D minor}
       \new Staff{
-        \accidentalStyle #'Staff "forget"
+        \accidentalStyle Staff.forget
         \relative c'{
           \clef treble
           \time 3/4
@@ -874,7 +874,7 @@ inlineScaleRHChromatic = \markup {
       \cadenzaOn
       g16^1_1[ gis!^2_2 a^3_1 ais!^4_2]    b^1[ c^2 cis!^3 d^1]   dis!^2[ e^1 f^2 fis!^3]
       g^1[ gis!^2 a^3 ais!^4]              b-1[ c-2 cis!-3 d-1]   dis!-2[ e-3 f-4 e-3]
-      \override TextScript #'extra-offset = #'(1.6 . 4.9 )
+      \override TextScript.extra-offset = #'(1.6 . 4.9 )
       dis!-2[ d!-1 cis!-3 c!-2]-\markup{etc.} s8
       \bar "|."
     }
@@ -895,7 +895,7 @@ inlineScaleLHChromatic = \markup {
       f16^5_3[ fis^4_2 g^3_1 gis^2]   a^1[ ais!^3 b-2 c-1]
       cis^2_1[ d^1_3 dis^3 e-2]   f-1[ fis^4_2 g^3_1 gis^2]
       a-1[ ais-3 b-2 c-1]        cis-2[ d-1 cis!-2 c!-1]
-      \override TextScript #'extra-offset = #'(1.6 . 4.9 )
+      \override TextScript.extra-offset = #'(1.6 . 4.9 )
       b-2[ bes-3 a-1 aes-2]      g^3_2[ ges^4_1 f-1 e-2]-\markup{etc.} s8
       \bar "|."
     }
@@ -908,7 +908,7 @@ inlineScaleLHChromatic = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneMajorMinorScales = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
@@ -921,56 +921,32 @@ partOneMajorMinorScales = \markuplist {
     \paragraph{ \inlineScaleGmaj }
     \paragraph{" "}
     \paragraph{ \inlineScaleEmin }
-    \paragraph{   }
     \paragraph{ \inlineScaleDmaj }
-    \paragraph{   }
     \paragraph{ \inlineScaleBmin }
-    \paragraph{   }
     \paragraph{ \inlineScaleAmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleFisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleEmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleCisMin  }
-    \paragraph{  }
     \paragraph{ \inlineScaleBmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleGisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleFismaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleDisMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleDesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleBesMin }
-    \paragraph{  }
     \paragraph{ \inlineScaleAesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleFmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleEesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleCmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleBesMaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleGmin }
-    \paragraph{  }
     \paragraph{ \inlineScaleFmaj }
-    \paragraph{  }
     \paragraph{ \inlineScaleDmin }
-    \paragraph{  }
     \paragraph{
       N.B. All the preceding Scales should be extended, in practising, 2 or 3 octaves more, as
       likewise
     }
-    \paragraph{  }
     \paragraph{ \inlineScaleRHChromatic }
-    \paragraph{  }
     \paragraph{ \inlineScaleLHChromatic }
-    \paragraph{  }
     \paragraph{
       N.B. The semitones are to be fingered in the same way, ascending and descending.
     }

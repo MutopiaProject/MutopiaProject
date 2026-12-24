@@ -1,7 +1,7 @@
 \new Staff  {
   \time 4/4
   \tempo 4 = 100
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \set Staff.instrumentName="Corni da Caccia"
   \set Staff.midiInstrument="french horn"
   \transposition d
@@ -44,7 +44,7 @@
     a4 h\prall c a |
     g f e8 e16 e e8 c16 c |
     c4 r r2 |
-    R1*21 \override Score.RehearsalMark #'direction = #DOWN \once \override Score.RehearsalMark #'break-visibility =
+    R1*21 \override Score.RehearsalMark.direction = #DOWN \once \override Score.RehearsalMark.break-visibility =
     #begin-of-line-invisible \mark \markup { "D.C." } |
     \bar "|."
   }

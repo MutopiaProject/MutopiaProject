@@ -72,7 +72,7 @@ sol,2 r8 sol,-"fort" sol, sol, |
 do,1 |
 re, |
 sol, |
-R1-\fermataMarkup |
+R1-\fermata |
 R1*16 |
 sol4 sol fa fa |
 mib mib mib mib |

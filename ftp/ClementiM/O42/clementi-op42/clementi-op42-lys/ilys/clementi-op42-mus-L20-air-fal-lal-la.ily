@@ -1,4 +1,4 @@
-\version "2.16.1"
+\version "2.26.0"
 \include "definitions.ily"
 
 % LESSON XIX. Fal, lal, la.  Air in The Cherokee.
@@ -9,7 +9,7 @@ LessonXXUpper= \relative c''{
   \clef treble
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     g8-1|d'-.-5[ d-.-5 b-.-3 b-.-3]|
     g-.-1 g-. g32 a b16 r8|
     c-.-4[ c( b) g-.]|
@@ -18,11 +18,11 @@ LessonXXUpper= \relative c''{
     %LINE 2
     g-. g-. g32 a b16 r8|
     \grace d16-5 c8-.-4 c-4( \stemDown b8.-3[ g16-1)] \stemNeutral|
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     \grace b16-3 a16.-2[ g32-1 a16.-2 b32-3] g8-1|
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     d'8|
     <<
       {
@@ -38,8 +38,8 @@ LessonXXUpper= \relative c''{
     <<{d'8.-1-5[ b16-3 d8-5] b8\rest\fermata|}\\{g4 s4|}>>
     d'8-.-5[ d( b) b(]|g-.)[ g-.]  g32[ a b16] r8|
     \grace d16 c8[ c] b8.[ g16]|
+    \partial 4.
     \grace b16 a16.[ g32 a16. b32] g8|
-    \set Score.measurePosition = #(ly:make-moment 1 8)
   }
 }
 LessonXXLower= \relative c'{
@@ -48,7 +48,7 @@ LessonXXLower= \relative c'{
   \clef bass
   \repeat volta 2{
     %LINE 1
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8|
     g16-4 d'-1 b-2 d  g, d' b d|
     g,-4 d' b d  g,-4 d' b d|
@@ -58,20 +58,20 @@ LessonXXLower= \relative c'{
     %LINE 2
     g, d' b d  g, d' b d|
     fis, d' d, d' g,[ d' b d]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     d,8-5[ <fis c'>-4-1] <g b>-3-2
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     r8|
     d4 d,|
     d' d,|
     d'4.^\switchOneFive c'8-1|
     b8.-2[ g16-4 b8-2] r\fermata|
-    \tweak #'font-size #-4 g16 d' b d  g, d' b d|
+    \tweak font-size #-4 g16 d' b d  g, d' b d|
     g, d' b d  g, d' b d|
     fis, d' d, d' g, d' b d|
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     d,8[ <fis c'>] <g b>
   }
 }

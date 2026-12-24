@@ -4,7 +4,7 @@
   \scenePersonnages \justify {
     Maître de philosophie, Monsieur Jourdain.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Maître de philosophie"
   \didascalie \justify { En raccommodant son collet. }
   \texte \justify {
@@ -642,7 +642,7 @@
     Maître tailleur, Garçon tailleur portant l'habit de M. Jourdain,
     Monsieur Jourdain, Laquais.
   }
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Monsieur Jourdain."
   \texte \justify {
     Ah vous voilà ! Je m'allais mettre en colère contre

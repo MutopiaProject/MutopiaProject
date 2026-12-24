@@ -1,13 +1,13 @@
 pieceName = "3. ARIE."
-instInfo = #(format "~A, ~A, ~A"
-                    #'tenorName #'oboeName #'continuoName )
+instInfo = #(format #f "~A, ~A, ~A"
+                    tenorName oboeName continuoName )
 
 global = {
   \key d \major \time 3/8
 }
 
 marksTop = {
-  \set Score.markFormatter = #format-mark-box-alphabet
+  \set Score.rehearsalMarkFormatter = #format-mark-box-alphabet
   \partial 8 s8
   s4.*15 \mark \default
   s4.*52 \mark \default
@@ -19,12 +19,12 @@ marksTop = {
 
 marksTopBottom = {
   \partial 8 s8
-  \mark\markup\small {\musicglyph #"scripts.segno"}
+  \mark\markup\small {\musicglyph "scripts.segno"}
   s4.*128
   \override Score.RehearsalMark.self-alignment-X = #RIGHT
   \mark\markup{
     \fontsize #-2 { \italic "Dal Segno." }
-    \raise #0.7 { \small { \musicglyph #"scripts.segno" } }
+    \raise #0.7 { \small { \musicglyph "scripts.segno" } }
   }
 }
 
@@ -148,7 +148,7 @@ oboeMusicTwo = \relative cis'' {
   b16 a16 g16 b16 e,16 d16 | % 123
   cis4 r8 | % 124
   R4.*4 | % 128
-  r8 r8 d'8 % \mark\markup\small {\musicglyph #"scripts.segno"}
+  r8 r8 d'8 % \mark\markup\small {\musicglyph "scripts.segno"}
 }
 
 oboeMusicEnd = \relative cis'' {

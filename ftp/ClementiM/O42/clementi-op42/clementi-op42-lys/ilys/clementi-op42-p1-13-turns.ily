@@ -1,14 +1,14 @@
-\version "2.16.1"
+\version "2.26.0"
 
 %-----------Extra Definitions --------------------
-moveTupletNumOne = \once \override Voice.TupletNumber #'extra-offset = #'( 0.7 . 6.9 )
-moveTupletNumTwo = \once \override Voice.TupletNumber #'extra-offset = #'( 0.9 . 7.3 )
-moveTupletNumThree  = \once \override Voice.TupletNumber #'extra-offset = #'( 0.7 . 6.6 )
-moveTupletNumFour  = \once \override Voice.TupletNumber #'extra-offset = #'( -0.2 . -6.5 )
-moveTupletNumFive = \once \override Voice.TupletNumber #'extra-offset = #'(0.0 . -0.2 )
-moveTupletNumSix  = \once \override Voice.TupletNumber #'extra-offset = #'( 0.7 . 6.1 )
-lessScriptPadding = \once \override Voice.Script #'padding = #0.1
-revertTupNumOffset = \revert TupletNumber #'extra-offset
+moveTupletNumOne = \once \override Voice.TupletNumber.extra-offset = #'( 0.7 . 6.9 )
+moveTupletNumTwo = \once \override Voice.TupletNumber.extra-offset = #'( 0.9 . 7.3 )
+moveTupletNumThree  = \once \override Voice.TupletNumber.extra-offset = #'( 0.7 . 6.6 )
+moveTupletNumFour  = \once \override Voice.TupletNumber.extra-offset = #'( -0.2 . -6.5 )
+moveTupletNumFive = \once \override Voice.TupletNumber.extra-offset = #'(0.0 . -0.2 )
+moveTupletNumSix  = \once \override Voice.TupletNumber.extra-offset = #'( 0.7 . 6.1 )
+lessScriptPadding = \once \override Voice.Script.padding = #0.1
+revertTupNumOffset = \revert TupletNumber.extra-offset
 %-------------------------------------------------
 
 inlineScoreTurnsOne = \markup {
@@ -22,17 +22,17 @@ inlineScoreTurnsOne = \markup {
       \cadenzaOn
       c\turn \bar "|"
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "played thus"} b2
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 0.5977 . 2.49) ( 2.8891 . 3.486) ( 5.9776 . 2.889) ( 6.9738 . 1.693) )
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 0.5977 . 2.49) ( 2.8891 . 3.486) ( 5.9776 . 2.889) ( 6.9738 . 1.693) )
       \moveTupletNumOne
-      \times 2/3 {d32[ c b} c8.]
+      \tuplet 3/2 {d32[ c b} c8.]
       \bar "||"
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 7.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 7.2)
       \hideNotes
       b32-\markup{\whiteout \pad-markup #0.3 \small "It is sometimes writ- "}_\markup{\whiteout \pad-markup #0.3 \small "_ten in small notes "}
       b1 b2 \unHideNotes
@@ -53,65 +53,64 @@ inlineScoreTurnsTwo = \markup {
     \relative c''{
       \clef treble
       \cadenzaOn
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(0.2 . -2.2 )
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(0.2 . -2.2 )
       s8 d4^\markup \override #'(baseline-skip . 1) {
         \halign #-.5 \teeny
         \center-column {
-          \musicglyph #"scripts.turn"
+          \musicglyph "scripts.turn"
           \tiny \sharp
         }
       }
       \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b64-\markup{\whiteout \pad-markup #0.1 \small " thus "} b8
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 1.6604 . 2.905) ( 3.4869 . 3.819) ( 5.9776 . 3.071) ( 6.8078 . 1.66) )
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 1.6604 . 2.905) ( 3.4869 . 3.819) ( 5.9776 . 3.071) ( 6.8078 . 1.66) )
       \moveTupletNumTwo
-      \times 2/3 {e32[ d cis} d8.]
+      \tuplet 3/2 {e32[ d cis} d8.]
       \bar "||" \noBreak
       \hideNotes b64
       \sameSizeClef \forceClef
       b64 \unHideNotes
       d8[ e\turn f] \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 3.5)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 3.5)
       b64-\markup{\whiteout \pad-markup #0.1 \small " thus "} b8
       \unHideNotes
       d,8[ f32 e d e f8] \bar "||" \noBreak
       \hideNotes b64
       \sameSizeClef \forceClef
       b64 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       d,4^\markup \override #'(baseline-skip . 1) {
         \halign #-.5 \teeny
         \center-column {
           \tiny \flat
-          \musicglyph #"scripts.turn"
+          \musicglyph "scripts.turn"
           \tiny \sharp
         }
       }
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 7.3)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 7.3)
       b128-\markup{\whiteout \pad-markup #0.3 \small " thus "} b8
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 1.6604 . 2.905) ( 3.4869 . 3.819) ( 5.9776 . 3.071) ( 6.8078 . 1.66) )
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 1.6604 . 2.905) ( 3.4869 . 3.819) ( 5.9776 . 3.071) ( 6.8078 . 1.66) )
       \moveTupletNumTwo
-      \times 2/3 {ees32[ d cis!} d8.]
+      \tuplet 3/2 {ees32[ d cis!} d8.]
       \bar "||"
     }
     \layout {
 
       \context {
         \Score
-        \override SpacingSpanner
-        #'base-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.base-shortest-duration = \musicLength 8
       }
 
 
@@ -129,43 +128,43 @@ inlineScoreTurnsThree = \markup {
       \set Staff.instrumentName = \markup{\column{{\small "The plain"} \line{\small "note and turn"}}}
       \clef treble
       \cadenzaOn
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       \hideNotes c64 \unHideNotes
-      c4^\markup{\musicglyph #"scripts.tenuto" \tiny " " \musicglyph #"scripts.turn"}
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(-1.1 . 6.2)
+      c4^\markup{\musicglyph "scripts.tenuto" \tiny " " \musicglyph "scripts.turn"}
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(-1.1 . 6.2)
       \hideNotes b64-\markup{\whiteout \pad-markup #0.4 \small "or"} \unHideNotes
       \grace c8 c4\turn
       \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b4
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 0.7245 . 2.626) ( 2.1736 . 3.441) ( 4.0756 . 3.26) ( 4.8002 . 1.72) )
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 0.7245 . 2.626) ( 2.1736 . 3.441) ( 4.0756 . 3.26) ( 4.8002 . 1.72) )
       c16[
-      \times 2/3 { \moveTupletNumOne d32 c b } c8]
+      \tuplet 3/2 { \moveTupletNumOne d32 c b } c8]
       \bar "||"  \noBreak
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 7.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 7.2)
       \hideNotes
       b32-\markup{\whiteout \pad-markup #0.3 \small "The dotted "}_\markup{\whiteout \pad-markup #0.3 \small "note turned"}
       b1 b2
       \sameSizeClef \forceClef
       b64 \unHideNotes
-      \override TextScript #'extra-offset = #'(2.8 . 0.0 )
-      c4.^\markup{ \musicglyph #"scripts.turn"} d8 e4
+      \override TextScript.extra-offset = #'(2.8 . 0.0 )
+      c4.^\markup{ \musicglyph "scripts.turn"} d8 e4
       \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b4
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 0.7245 . 2.626) ( 2.1736 . 3.441) ( 4.0756 . 3.26) ( 4.8002 . 1.72) )
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 0.7245 . 2.626) ( 2.1736 . 3.441) ( 4.0756 . 3.26) ( 4.8002 . 1.72) )
       c8.[
-      \times 2/3 { \moveTupletNumOne d32 c b] } c8[ d] e4
+      \tuplet 3/2 { \moveTupletNumOne d32 c b] } c8[ d] e4
       \bar "||"
     }
     \layout {
@@ -184,42 +183,42 @@ inlineScoreTurnsFour = \markup {
       \clef treble
       \cadenzaOn
       \hideNotes b64 \unHideNotes
-      c4^\markup{ \tiny " " \rotate #90 \musicglyph #"scripts.turn"}
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(-1.4 . 6.3 )
+      c4^\markup{ \tiny " " \rotate #90 \musicglyph "scripts.turn"}
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(-1.4 . 6.3 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.4 \small "or"} \unHideNotes
-      \revert TextScript #'extra-offset
-      c4^\markup{" " \musicglyph #"scripts.reverseturn"} \bar "|" \noBreak
+      \revert TextScript.extra-offset
+      c4^\markup{" " \musicglyph "scripts.reverseturn"} \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 0.797 . 1.394) ( 1.9925 . 2.988) ( 3.985 . 3.188) ( 5.2802 . 2.59) )
-      \times 2/3 { \moveTupletNumThree b32[ c d } c8.]
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 0.797 . 1.394) ( 1.9925 . 2.988) ( 3.985 . 3.188) ( 5.2802 . 2.59) )
+      \tuplet 3/2 { \moveTupletNumThree b32[ c d } c8.]
       \bar "||" \noBreak
       \hideNotes b64
       \sameSizeClef \forceClef
       b64 \unHideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(0.4 . 0.0 )
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(0.4 . 0.0 )
       \lessScriptPadding
-      g4^\markup{ \left-align \teeny \sharp }^\markup { \left-align \tiny \rotate #90 \musicglyph #"scripts.turn" }
-      \override TextScript #'extra-offset = #'(-2.0 . 6.3 )
+      g4^\markup{ \left-align \teeny \sharp }^\markup { \left-align \tiny \rotate #90 \musicglyph "scripts.turn" }
+      \override TextScript.extra-offset = #'(-2.0 . 6.3 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.4 \small "or"} \unHideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(-0.4 . 0.0 )
-      g4^\markup{ \teeny \sharp \rotate #90 \musicglyph #"scripts.turn" }
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(-0.4 . 0.0 )
+      g4^\markup{ \teeny \sharp \rotate #90 \musicglyph "scripts.turn" }
       \bar "|" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points = #'( ( 1.2951 . -3.188) ( 3.188 . -3.5865) ( 4.4832 . -3.2876) ( 5.3798 . -2.391) )
-      \times 2/3 { \moveTupletNumFour fis32[ g a } g8.]
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points = #'( ( 1.2951 . -3.188) ( 3.188 . -3.5865) ( 4.4832 . -3.2876) ( 5.3798 . -2.391) )
+      \tuplet 3/2 { \moveTupletNumFour fis32[ g a } g8.]
       \bar "||"
     }
     \layout {
@@ -240,27 +239,27 @@ inlineScoreTurnsFive = \markup {
       \hideNotes d32 \unHideNotes
       d4\turn
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points =  #'( ( 1.3283 . 3.542) ( 3.4315 . 4.095) ( 5.092 . 3.874) ( 6.4203 . 2.656) )
-      \times 2/3 { \moveTupletNumTwo e32[ d cis } d8.]
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points =  #'( ( 1.3283 . 3.542) ( 3.4315 . 4.095) ( 5.092 . 3.874) ( 6.4203 . 2.656) )
+      \tuplet 3/2 { \moveTupletNumTwo e32[ d cis } d8.]
       \bar "||"
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       \hideNotes
       b2 b2^\markup{"Ex: 2" \super "d"} b2
       \sameSizeClef \forceClef
       b64 \unHideNotes
-      d4^\markup{\tiny " " \rotate #90 \musicglyph #"scripts.turn"}
+      d4^\markup{\tiny " " \rotate #90 \musicglyph "scripts.turn"}
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 6.2)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 6.2)
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
-      \override TupletBracket #'control-points =  #'( ( 0.7748 . 2.435) ( 1.7711 . 3.431) ( 4.0957 . 4.095) ( 5.5348 . 3.32) )
-      \times 2/3 { \moveTupletNumThree cis32[ d e } d8.]
+      \override TupletBracket.control-points =  #'( ( 0.7748 . 2.435) ( 1.7711 . 3.431) ( 4.0957 . 4.095) ( 5.5348 . 3.32) )
+      \tuplet 3/2 { \moveTupletNumThree cis32[ d e } d8.]
       \bar "||"
 
 
@@ -282,20 +281,20 @@ inlineScoreTurnsSix = \markup {
       \cadenzaOn
       <<
         {
-          \revert TextScript #'extra-offset
-          d4^\markup{\tiny \sharp}^\markup{ \small \musicglyph #"scripts.turn"}
+          \revert TextScript.extra-offset
+          d4^\markup{\tiny \sharp}^\markup{ \small \musicglyph "scripts.turn"}
         }\\{b4}
       >>
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(0.1 . -5.4 )
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(0.1 . -5.4 )
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} b2
       \unHideNotes
       <<
         {
-          \override TupletBracket #'stencil = #ly:slur::print
-          \override TupletBracket #'control-points =  #'( ( 1.8818 . 6.309) ( 3.0995 . 6.863) ( 4.8706 . 6.863) ( 6.199 . 6.088) )
-          \times 2/3 { \moveTupletNumFive e32[ d cis } d8.]
+          \override TupletBracket.stencil = #ly:slur::print
+          \override TupletBracket.control-points =  #'( ( 1.8818 . 6.309) ( 3.0995 . 6.863) ( 4.8706 . 6.863) ( 6.199 . 6.088) )
+          \tuplet 3/2 { \moveTupletNumFive e32[ d cis } d8.]
         }\\{  b4  }
       >>
       \bar "||" \noBreak
@@ -305,20 +304,20 @@ inlineScoreTurnsSix = \markup {
       b64 \unHideNotes
       <<
         {
-          \revert TextScript #'extra-offset
-          \override TextScript #'extra-offset = #'(0.5 . -2.9 )
-          b4^\markup{\rotate #90 \musicglyph #"scripts.turn"}
+          \revert TextScript.extra-offset
+          \override TextScript.extra-offset = #'(0.5 . -2.9 )
+          b4^\markup{\rotate #90 \musicglyph "scripts.turn"}
         }\\{g4}
       >>
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(0.1 . -5.4 )
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(0.1 . -5.4 )
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} c8
       \unHideNotes
       <<
         {
-          \override TupletBracket #'control-points = #'( ( 1.8113 . 4.89) ( 2.717 . 5.705) ( 4.4379 . 5.977) ( 5.7059 . 5.253) )
-          \times 2/3 { \moveTupletNumFive a32[ b c} b8.]
+          \override TupletBracket.control-points = #'( ( 1.8113 . 4.89) ( 2.717 . 5.705) ( 4.4379 . 5.977) ( 5.7059 . 5.253) )
+          \tuplet 3/2 { \moveTupletNumFive a32[ b c} b8.]
         }\\{g4}
       >>
       \bar "||" \noBreak
@@ -328,21 +327,21 @@ inlineScoreTurnsSix = \markup {
       b64 \unHideNotes
       <<
         {
-          \override TextScript #'extra-offset = #'(3.1 . -2.9 )
-          b4.^\markup{\musicglyph #"scripts.turn"} c8 d4
+          \override TextScript.extra-offset = #'(3.1 . -2.9 )
+          b4.^\markup{\musicglyph "scripts.turn"} c8 d4
         }\\{
           g,4. a8 b4
         }
       >>
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(0.1 . -5.4 )
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(0.1 . -5.4 )
       b32-\markup{\whiteout \pad-markup #0.4 \small "thus"} c8
       \unHideNotes
       <<
         {
-          \override TupletBracket #'control-points =  #'( ( 1.6302 . 5.615) ( 2.6265 . 6.068) ( 4.4379 . 5.887) ( 5.0719 . 4.981) )
-          b8.[ \times 2/3 { \moveTupletNumFive c32 b a] } b8[ c] d4
+          \override TupletBracket.control-points =  #'( ( 1.6302 . 5.615) ( 2.6265 . 6.068) ( 4.4379 . 5.887) ( 5.0719 . 4.981) )
+          b8.[ \tuplet 3/2 { \moveTupletNumFive c32 b a] } b8[ c] d4
         }\\{
           g,4. a8 b4
         }
@@ -364,18 +363,18 @@ inlineScoreTurnsSeven = \markup {
       \set Staff.instrumentName = \markup { "Shake."}
       \clef treble
       \cadenzaOn
-      d4^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}
-      \override TextScript #'extra-offset = #'(1 . 6.9)
+      d4^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}
+      \override TextScript.extra-offset = #'(1 . 6.9)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "played"}_\markup{\whiteout \pad-markup #0.4 \small "thus  "}
       b2 b2 \unHideNotes
       e32[ d e d e d e d]
       \hideNotes
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       b32-\markup{\whiteout \pad-markup #0.4 \small "or"}
       b4 \unHideNotes
       e32[ d e d e d8.]
       \bar "||"
-      \override TextScript #'extra-offset = #'(1 . 6.9)
+      \override TextScript.extra-offset = #'(1 . 6.9)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "Some Authors"}_\markup{\whiteout \pad-markup #0.4 \small "mark it thus"}
       b2 b2 \unHideNotes
       d4\prallprall
@@ -396,8 +395,8 @@ inlineScoreTurnsEight = \markup {
       \set Staff.instrumentName = \markup{\column{{"Short shake"} \line{"beginning by the"} \line{"note itself."}}}
       \clef treble
       \cadenzaOn
-      d8[^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}} c]
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      d8[^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}} c]
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "played thus"}
       b2 b2 \unHideNotes
       d32[ e d16 c8]
@@ -406,9 +405,9 @@ inlineScoreTurnsEight = \markup {
       b64
       \sameSizeClef \forceClef
       b64 \unHideNotes
-      \revert TextScript #'extra-offset
-      f'4 e^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \revert TextScript.extra-offset
+      f'4 e^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "thus"}
       b2 \unHideNotes
       f'4( e32[ f e8.])
@@ -430,26 +429,26 @@ inlineScoreTurnsNine = \markup {
       \clef treble
       \cadenzaOn
       \stemDown
-      \override TextScript #'extra-offset = #'(0.3 . -0.8 )
-      c16[^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}
+      \override TextScript.extra-offset = #'(0.3 . -0.8 )
+      c16[^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}
       b
-      \override TextScript #'extra-offset = #'(0.3 . -1.6 )
-      a^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}
+      \override TextScript.extra-offset = #'(0.3 . -1.6 )
+      a^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}
       g]
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "or"}
       b8 \unHideNotes
       c16[\prall b
-      \override TextScript #'extra-offset =  #'(0.6 . -1.3 )
-      a^\markup{\musicglyph #"scripts.prall"} g]
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset =  #'(0.6 . -1.3 )
+      a^\markup{\musicglyph "scripts.prall"} g]
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "thus"}
       b8 \unHideNotes
       c64[ d c32 b16] a64[ b a32 g16]
       \bar "||" \noBreak
       \hideNotes
-      \revert TextScript #'extra-offset
-      \override TextScript #'extra-offset = #'(1 . 9.5)
+      \revert TextScript.extra-offset
+      \override TextScript.extra-offset = #'(1 . 9.5)
       b64-\markup{\whiteout \pad-markup #0.1 \column{{\small "Sometimes ex-"} \line{\small "-pressed in small"} \line{\small "notes."}}}
       b1 b1 b1
       \sameSizeClef \forceClef
@@ -474,22 +473,22 @@ inlineScoreTurnsTen = \markup {
       \cadenzaOn
       \stemDown
       d4\trill
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "or"}
       b16 \unHideNotes
-      \revert TextScript #'extra-offset
-      d4^\markup{\musicglyph #"scripts.turn"}^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \revert TextScript.extra-offset
+      d4^\markup{\musicglyph "scripts.turn"}^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "or"}
       b16 \unHideNotes
-      \revert TextScript #'extra-offset
-      d4^\markup{\concat{\rotate #40 \musicglyph #"scripts.rvarcomma" \rotate #40 \musicglyph #"scripts.rvarcomma"}}^\markup{\musicglyph #"scripts.turn"}
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \revert TextScript.extra-offset
+      d4^\markup{\concat{\rotate #40 \musicglyph "scripts.rvarcomma" \rotate #40 \musicglyph "scripts.rvarcomma"}}^\markup{\musicglyph "scripts.turn"}
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "or"}
       b16 \unHideNotes
-      \override TextScript #'extra-offset = #'(0.5 . 0.0 )
-      d4^\markup{\musicglyph #"scripts.prallprall"}^\markup{\musicglyph #"scripts.turn"}
-      \override TextScript #'extra-offset = #'(1 . 6.9)
+      \override TextScript.extra-offset = #'(0.5 . 0.0 )
+      d4^\markup{\musicglyph "scripts.prallprall"}^\markup{\musicglyph "scripts.turn"}
+      \override TextScript.extra-offset = #'(1 . 6.9)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.2 \small "played"}_\markup{\whiteout \pad-markup #0.2 \small "thus  "}
       b2. \unHideNotes
       e32[ d e d e d c d]
@@ -517,10 +516,10 @@ inlineScoreTurnsEleven = \markup {
       \stemDown
       d4(\startTrillSpan \bar "|"
       d4)
-      \override TextScript #'extra-offset = #'(-0.7 . 5.5)
+      \override TextScript.extra-offset = #'(-0.7 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "thus"}\stopTrillSpan
       b8 \unHideNotes
-      \revert TextScript #'extra-offset
+      \revert TextScript.extra-offset
       e32[ d e d e d e d]
       \bar "|"
       e32[ d e d e d cis d]
@@ -531,14 +530,14 @@ inlineScoreTurnsEleven = \markup {
       \unHideNotes
       \grace {c16[ d]} d4\trill
       \bar "|"
-      \override TextScript #'extra-offset = #'(1 . 5.5)
+      \override TextScript.extra-offset = #'(1 . 5.5)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "thus"}
       b8 \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points =  #'( ( 0.9962 . 2.739) ( 2.4906 . 4.234) ( 6.2266 . 4.607) ( 8.4682 . 3.237) )
-      \times 2/6 { \moveTupletNumOne c32[ d e d e d] }
-      \override TupletBracket #'control-points =  #'( ( 1.3698 . 3.736) ( 3.985 . 4.856) ( 6.6002 . 4.483) ( 8.3437 . 3.113) )
-      \times 2/6 { \moveTupletNumOne e[d e d c d] }
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points =  #'( ( 0.9962 . 2.739) ( 2.4906 . 4.234) ( 6.2266 . 4.607) ( 8.4682 . 3.237) )
+      \tuplet 6/2 { \moveTupletNumOne c32[ d e d e d] }
+      \override TupletBracket.control-points =  #'( ( 1.3698 . 3.736) ( 3.985 . 4.856) ( 6.6002 . 4.483) ( 8.3437 . 3.113) )
+      \tuplet 6/2 { \moveTupletNumOne e[d e d c d] }
       \bar "||"
     }
     \layout {
@@ -555,26 +554,26 @@ inlineScoreTurnsTwelve = \markup {
     \relative c''{
       \clef treble
       \cadenzaOn
-      \override TextScript #'extra-offset = #'(1.6 . -1.1 )
-      e4( d)^\markup{\small \musicglyph #"scripts.trill"} c \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(0.0 . 3.2 )
+      \override TextScript.extra-offset = #'(1.6 . -1.1 )
+      e4( d)^\markup{\small \musicglyph "scripts.trill"} c \bar "|" \noBreak
+      \override TextScript.extra-offset = #'(0.0 . 3.2 )
       \hideNotes b64_\markup{\small thus} \unHideNotes
       e4( e32)[ d e d e d c d] c4 \bar "|" \noBreak
-      \override TextScript #'extra-offset = #'(-2.0 . 3.2 )
+      \override TextScript.extra-offset = #'(-2.0 . 3.2 )
       \hideNotes b64_\markup{\whiteout \pad-markup #0.1 \small "or thus"} \unHideNotes
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points =  #'( ( 0.5977 . 2.689) ( 1.3947 . 3.188) ( 2.7895 . 3.188) ( 3.8854 . 2.391) )
-      \once \override Slur #'control-points = #'( ( 0.7748 . 2.656) ( 4.4278 . 4.759) ( 17.268 . 4.87) ( 20.589 . 2.103) )
-      e4( d32[ e d e d e] \times 2/3 { \moveTupletNumSix d[ c d] } c4) \bar "||" \noBreak
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points =  #'( ( 0.5977 . 2.689) ( 1.3947 . 3.188) ( 2.7895 . 3.188) ( 3.8854 . 2.391) )
+      \once \override Slur.control-points = #'( ( 0.7748 . 2.656) ( 4.4278 . 4.759) ( 17.268 . 4.87) ( 20.589 . 2.103) )
+      e4( d32[ e d e d e] \tuplet 3/2 { \moveTupletNumSix d[ c d] } c4) \bar "||" \noBreak
       \hideNotes b64 \sameSizeClef \forceClef
       \unHideNotes
-      \once \override Slur #'control-points = #'( ( 0.797 . 4.184) ( 2.1917 . 5.678) ( 4.6824 . 5.778) ( 6.1768 . 4.881) )
-      \override TextScript #'extra-offset = #'(0.7 . -3.1 )
-      e4( f^\markup{\small \musicglyph #"scripts.trill"}
-      \override TextScript #'extra-offset = #'(0.6 . 3.4 )
+      \once \override Slur.control-points = #'( ( 0.797 . 4.184) ( 2.1917 . 5.678) ( 4.6824 . 5.778) ( 6.1768 . 4.881) )
+      \override TextScript.extra-offset = #'(0.7 . -3.1 )
+      e4( f^\markup{\small \musicglyph "scripts.trill"}
+      \override TextScript.extra-offset = #'(0.6 . 3.4 )
       g)-\markup{\whiteout \pad-markup #0.1 \small "thus"} \hideNotes d8 \unHideNotes
-      \override TupletBracket #'control-points = #'( ( 0.6973 . 3.586) ( 1.4944 . 4.184) ( 3.2876 . 4.184) ( 3.7858 . 3.387) )
-      e4( f32[ g f g f g \times 2/3 { \moveTupletNumSix f e f] } g4)
+      \override TupletBracket.control-points = #'( ( 0.6973 . 3.586) ( 1.4944 . 4.184) ( 3.2876 . 4.184) ( 3.7858 . 3.387) )
+      e4( f32[ g f g f g \tuplet 3/2 { \moveTupletNumSix f e f] } g4)
       \bar "||"
     }
     \layout {
@@ -592,18 +591,18 @@ inlineScoreTurnsThirdteen = \markup {
       \set Staff.instrumentName = \markup { "The "\caps "beat"}
       \clef treble
       \cadenzaOn
-      \once \override TextScript #'extra-offset = #'(0.4 . -0.9 )
-      c4^\markup{\rotate #-25 \musicglyph #"scripts.rvarcomma" \rotate #-25 \musicglyph #"scripts.rvarcomma"}
-      \override TextScript #'extra-offset =  #'(-2.3 . 6.0 )
+      \once \override TextScript.extra-offset = #'(0.4 . -0.9 )
+      c4^\markup{\rotate #-25 \musicglyph "scripts.rvarcomma" \rotate #-25 \musicglyph "scripts.rvarcomma"}
+      \override TextScript.extra-offset =  #'(-2.3 . 6.0 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.1 \small "or"} \unHideNotes
       c4\prallmordent \bar "|"
-      \override TextScript #'extra-offset =  #'(0.0 . 6.4 )
+      \override TextScript.extra-offset =  #'(0.0 . 6.4 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.1 \small "thus"} b16 \unHideNotes
-      \override TextScript #'extra-offset = #'(2.2 . 4.0 )
+      \override TextScript.extra-offset = #'(2.2 . 4.0 )
       b32[ c b c b c8.]-\markup{\whiteout \pad-markup #0.1 \small "or"}
-      \override TupletBracket #'stencil = #ly:slur::print
-      \override TupletBracket #'control-points =  #'( ( 0.8855 . 2.324) ( 2.1032 . 3.431) ( 4.3171 . 3.542) ( 5.6455 . 2.546) )
-      \times 2/3 { \moveTupletNumTwo b32[c b } c8.]-\markup{\whiteout \pad-markup #0.1 \small "or"}
+      \override TupletBracket.stencil = #ly:slur::print
+      \override TupletBracket.control-points =  #'( ( 0.8855 . 2.324) ( 2.1032 . 3.431) ( 4.3171 . 3.542) ( 5.6455 . 2.546) )
+      \tuplet 3/2 { \moveTupletNumTwo b32[c b } c8.]-\markup{\whiteout \pad-markup #0.1 \small "or"}
       c32[b c b c8]-\markup{\whiteout \pad-markup #0.1 \small "or"}
       c32[b c8.]-\markup{\whiteout \pad-markup #0.1 \small "or"}
       b32[ c8..]
@@ -626,7 +625,7 @@ inlineScoreTurnsFourteen = \markup {
       \cadenzaOn
       \hideNotes b32 \unHideNotes
       b4( c)\prallmordent \bar "|"
-      \override TextScript #'extra-offset = #'(1 . 6.9)
+      \override TextScript.extra-offset = #'(1 . 6.9)
       \hideNotes b32-\markup{\whiteout \pad-markup #0.4 \small "played"}_\markup{\whiteout \pad-markup #0.4 \small "thus  "}
       b2 \unHideNotes
       b4( c32[b c8.)]
@@ -636,7 +635,7 @@ inlineScoreTurnsFourteen = \markup {
       \unHideNotes
       f4( g)\prallmordent
       \bar "|"
-      \override TextScript #'extra-offset =  #'(0.0 . 6.4 )
+      \override TextScript.extra-offset =  #'(0.0 . 6.4 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.1 \small "thus"} b16 \unHideNotes
       f4( g32[ f g8.])
       \bar "||"
@@ -658,7 +657,7 @@ inlineScoreTurnsFifteen = \markup {
       \cadenzaOn
       \hideNotes b32 \unHideNotes
       a4\prallmordent b8[ e,] \bar "|" \noBreak
-      \override TextScript #'extra-offset =  #'(0.0 . 6.4 )
+      \override TextScript.extra-offset =  #'(0.0 . 6.4 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.1 \small "thus"} b16 \unHideNotes
       a'32[ gis a gis a8] b[ e,]
       \bar "||" \noBreak
@@ -668,7 +667,7 @@ inlineScoreTurnsFifteen = \markup {
       \stemDown
       a4 d\prallmordent
       \bar "|" \noBreak
-      \override TextScript #'extra-offset =  #'(0.0 . 6.4 )
+      \override TextScript.extra-offset =  #'(0.0 . 6.4 )
       \hideNotes b64-\markup{\whiteout \pad-markup #0.1 \small "thus"} b16 \unHideNotes
       a4 d32[ cis d cis d8]
       \bar "||"
@@ -682,7 +681,7 @@ inlineScoreTurnsFifteen = \markup {
 
 #(define-markup-list-command (paragraph layout props args) (markup-list?)
    (interpret-markup-list layout props
-                          (make-justified-lines-markup-list (cons (make-hspace-markup 2) args))))
+                          (make-justified-lines-markup-list args)))
 
 partOneTurnsShakesBeats = \markuplist {
   \override-lines #'(baseline-skip . 2.5) {
@@ -702,7 +701,7 @@ partOneTurnsShakesBeats = \markuplist {
     \paragraph{ The shake \caps legato with the preceding note, explained:}
     \paragraph{ \inlineScoreTurnsTwelve }
     \paragraph{
-      N.B. The \caps general mark for the shake is this "  " \musicglyph #"scripts.trill" " and" composers trust
+      N.B. The \caps general mark for the shake is this "  " \musicglyph "scripts.trill" " and" composers trust
       \caps chiefly to the taste and judgement of the performer, whether it shall be long, short,
       transient, or turned.
     }
