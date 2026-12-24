@@ -4,7 +4,6 @@
     \global \clef "vtaille"
     {
       \includeNotes "joadab"
-      \once \override TextScript #'extra-offset = #'(4 . 5)
       s4 -\markup \column {
         \line { Ritournelle comme }
         \line { ci-devant page \page-refII #'CBAjoadab . }
