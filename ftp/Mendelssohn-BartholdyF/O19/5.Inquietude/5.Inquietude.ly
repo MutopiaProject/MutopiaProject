@@ -183,19 +183,16 @@ upper = \relative c' {
   <cis fis>4 r8 fis,( cis' eis fis4) r8 fis( cis' eis |
   fis4) r8 dis( bis a! \stemDown fis dis bis a fis dis) |
   \stemNeutral cis4 r8 cis8( gis' b! ais4) r8 cis\( fis ais |
-  \override Script #'extra-offset = #'(0.2 . -1.3)
   cis_\espressivo b\) r b,,( fis' a! gis4) r8 b( e gis |
   b_\espressivo a) r8 a,,( e' gis fisis4) r8 ais( dis fisis |
   a!_\espressivo gis) r8 gis,,( dis' fis eis4) r8 gis\( cis eis |
-  \revert Script #'extra-offset
 
   %46-50
   \once \override TextScript #'font-size = #1
   gis^\markup { \bold "Agitato" } fis\) r fis,( b e! d4->) r8 \stemDown a( gis cis |
   \stemNeutral gis' fis) r fis,( b e! d4->) r8 a( gis cis |
-  \stemUp b4) r8 b,( e ais b4) \stemNeutral r8 b,\( \override Script #'extra-offset = #'(0.2 . 1.8) e-> ais |
+  \stemUp b4) r8 b,( e ais b4) \stemNeutral r8 b,\( e-> ais |
   b\) b,( e_> ais b) b,( e_> ais b) b,( e_> ais) |
-  \revert Script #'extra-offset
 
   %51-55
   <<
