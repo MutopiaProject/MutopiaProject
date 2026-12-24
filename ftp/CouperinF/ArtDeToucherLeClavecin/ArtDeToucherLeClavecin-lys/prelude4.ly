@@ -19,8 +19,6 @@ revertBeamedStemLength = {
   \revert Voice.Stem #'details #'beamed-extreme-minimum-free-lengths
 }
 
-shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
-
 \score {
   \context PianoStaff <<
     \context Staff = dessus <<
@@ -66,10 +64,10 @@ shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
         s4 \voiceThree c'8\rest
         \override Voice.Stem #'details #'lengths = #'(3.0)
         \tieDown c'8 ~ \revert Voice.Stem #'details #'lengths
-        \forceBeamedStemLength #1.5 \tieUp c'4 ~ \shiftOnce c'8 b ~ |
-        \shiftOnce b4 ~ \forceBeamedStemLength #1.0
-        \shiftOnce b8 a ~ \shiftOnce a4 ~ \shiftOnce a8 g ~ |
-        \shiftOnce g4.
+        \forceBeamedStemLength #1.5 \tieUp c'4 ~ c'8 b ~ |
+        b4 ~ \forceBeamedStemLength #1.0
+        b8 a ~ a4 ~ a8 g ~ |
+        g4.
         \override Voice.Stem #'details #'lengths = #'(2.5)
         \tieDown g8 ~ \revert Voice.Stem #'details #'lengths
         \voiceTwo \revertBeamedStemLength g a ~ a g ~ |
@@ -84,7 +82,7 @@ shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
         s1 |
         d'4 c' ~ c'16 r16 r8 c'4 |
         bes16 r16 r8 r16 bes c' d' a r r8 \voiceOne c'4 ~ |
-        c'2 ~ \shiftOnce c'8\noBeam g16 bes ~ bes4 |
+        c'2 ~ c'8\noBeam g16 bes ~ bes4 |
         s4 a8 c' ~ c'2
       }
       \new Voice {
