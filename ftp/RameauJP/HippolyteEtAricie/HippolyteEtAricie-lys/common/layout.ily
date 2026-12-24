@@ -9,7 +9,7 @@
 %%% Paper size options:
 %%% letter: Letter book option
 %%% relied-book: Relied 210x273 book option
-%%% otherwise: A4
+%%% otherwise: the paper-size option, A4 by default
 
 #(set! paper-alist
        (cons '("relied-book" . (cons (* 209.55 mm) (* 273.1 mm)))
@@ -17,7 +17,8 @@
 
 #(cond ((ly:get-option 'letter) (*paper-size* 'letter))
        ((ly:get-option 'relied-book) (*paper-size* 'relied-book))
-       (else (*paper-size* 'a4)))
+       (else (*paper-size* (let ((size (ly:get-option 'paper-size)))
+                             (if (symbol? size) size (string->symbol size))))))
 
 #(set-default-paper-size (symbol->string (*paper-size*)))
 
