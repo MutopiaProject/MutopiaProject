@@ -25,7 +25,7 @@
   \mark \default
   | R1*2
   | f'4-3\p ~ \tuplet 3/2 { f16[ d^\scrII\( \fingerUnderSlur cis-1] d-2 f-1 bes\) } bes8\( e,^\scrTrillPar_2 ~ \tuplet 3/2 { e16\)[ \undo\fingerUnderSlur c-2\( b!] c \scriptUnderSlur e\open_1 a\)  }
-  | \tuplet 3/2 { \fingerNoPad a16_4_\scrII-3^\scrI\([ gis\startTextSpan fis] gis b-2 d\) d( c) b-- a\([ gis!-4 fis!\)] } e4~ \tuplet 3/2 { e16[ gis---1 b---2]  d( c b) }
+  | \tuplet 3/2 { a16_4_\scrII-3^\scrI\([ gis\startTextSpan fis] gis b-2 d\) d( c) b-- a\([ gis!-4 fis!\)] } e4~ \tuplet 3/2 { e16[ gis---1 b---2]  d( c b) }
   %25
   | \tuplet 3/2 { c16-2\([ e d] c\) b-- a-- g!\( fis g\) } g8 ~ \tuplet 3/2 { g16[ \stopTextSpan a,--\open b---1] cis( \fingerUnderSlur d-1 e) f( a) d-- } f,8 ~
   | \tuplet 3/2 { f16[ gis---1^\scrI_2_\scrII a---2] b( a b) d,(_2 c d) } b'16._\scrI[ d,32] \tuplet 3/2 { \undo\fingerUnderSlur d16-3( c b) } c8 ~ \tuplet 3/2 { c16[ e--\open fis---1] gis!( a-1 b) }
