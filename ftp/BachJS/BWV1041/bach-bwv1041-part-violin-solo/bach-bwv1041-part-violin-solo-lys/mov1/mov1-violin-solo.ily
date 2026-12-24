@@ -166,8 +166,8 @@
   bes16 c,-2\p( b! c) e-.-4 c( b c) |
   f16-.\cresc c( b c) g'-. c,( b c-1)\! |
   a'2-2\f ~ |
-  a16 d,-1\p\(_( e fis g a bes c |
-  d16) c_( bes a g fis e d\)) |
+  a16 d,-1\p\(( e fis g a bes c |
+  d16) c( bes a g fis e d\)) |
   g2-3_\espressivo ~ |
   g16 \slurDown e-1\( ( f g \hairpinAddPad a\< b cis d |
   e16) d(\> cis b a g\! f e) \) \slurNeutral |
