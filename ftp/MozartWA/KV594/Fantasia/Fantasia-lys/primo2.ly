@@ -64,7 +64,7 @@ primoRightii = \relative c'' {
     f2)( e) | es4.\trill( d16 es d) es d es f es f d |
     << {c'2( h) } \context Voice="two" {\voiceThree c1} >> |
     \oneVoice b4.\trill( a16 b as4) r |
-    <<{\context Voice="one" {\voiceOne ges2 s}}{\voiceTwo\tieUp as~as~}>> |
+    <<{\context Voice="one" {\voiceOne ges2 s}}{\voiceTwo as~as~}>> |
     \oneVoice\tieNeutral as8 as\staccato b2.~ |
     b8 b\staccato c2.~ | c16 f, g f a! f g f b f g f h f g f |
     c'4 r16 a, b! c d e f g a\trill g a b | c4 r16 a, b c d e f g a b h c |d2( c4 h|
