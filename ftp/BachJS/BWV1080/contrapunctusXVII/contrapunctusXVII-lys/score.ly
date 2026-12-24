@@ -28,7 +28,6 @@
 %#(set-default-paper-size "letter")
 
 \paper{
-  after-title-space=3\cm
   ragged-bottom=##t
 }
 
