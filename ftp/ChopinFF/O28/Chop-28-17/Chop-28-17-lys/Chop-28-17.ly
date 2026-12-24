@@ -33,12 +33,9 @@ forceHShift = {
   \once \override NoteHead.extra-spacing-width = #'(-1.0 . 0.0)
 }
 
-shapeSlurA = \shape #'((0.5 . 1.5) (0 . 1.5) (0 . 1.5) (0 . 0)) \etc
 shapeSlurB = \shape #'((1 . 4.5) (0 . 3) (0 . 3) (0 . 0)) \etc
 shapeSlurD = \shape #'((0 . -2) (0 . 0) (0 . 0) (0 . 0)) \etc
 shapeSlurG = \shape #'((-0.5 . 4.5) (0 . 5) (0 . 6) (0 . 2)) \etc
-shapeSlurH = \shape #'((0 . 0.5) (0 . 2) (0 . 3) (0 . 0.5)) \etc
-shapeSlurI = \shape #'((0 . 0.5) (0 . 2) (2 . 4.5) (0.5 . 1.5)) \etc
 shapeSlurJ = \shape #'((-0.5 . 5) (0 . 6) (0 . 3) (0 . 0)) \etc
 shapeSlurL = \shape #'((0 . 0) (0 . 2) (1 . 3.5) (0 . 0)) \etc
 shapeSlurM = \shape #'((0 . 0) (0 . 1.5) (2 . 5) (0 . 1)) \etc
@@ -245,7 +242,7 @@ rightHandLower = \relative {
   | r8 c c c c c
 
   \barNumberCheck 19
-  | r8 -\shapeSlurA ( \stemUp <gs d'> q <gs d' gs> <gs d' fs> <gs d' e>
+  | r8 ( \stemUp <gs d'> q <gs d' gs> <gs d' fs> <gs d' e>
   | r8 <cs a'> q q q q )
   | r8 -\shapeSlurB ^( \stemDown <cs gs'> <bs gs'> s4.
   | r8 <e cs'> q q q <e c'> )
@@ -306,9 +303,9 @@ rightHandLower = \relative {
   \barNumberCheck 65
   | s8 \stemUp \hideNotes g -\shapeSlurG ^( \unHideNotes \stemDown s s4.
   | c,8 c c c c c )
-  | s8 \hideNotes df' -\shapeSlurH ( \unHideNotes s s4.
+  | s8 \hideNotes df' ( \unHideNotes s s4.
   | <ef, bf'>8 q q <f df'> q q )
-  | s8 \hideNotes bf -\shapeSlurI ( \unHideNotes s s4.
+  | s8 \hideNotes bf ( \unHideNotes s s4.
   | <ef, af>8 q q <df af'> q q )
   | s8 \stemUp \hideNotes df -\shapeSlurJ ^( \unHideNotes \stemDown s s4.
   | <bf g'>8 q q q q q )
