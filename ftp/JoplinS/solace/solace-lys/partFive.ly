@@ -133,7 +133,6 @@ partFiveLHnotes =  \relative g, {
       {
         s8.
         \ohs\ohh
-        \tieDown
         ef16~
         \once\override NoteColumn.force-hshift = #-0.6
         ef f8.
