@@ -85,7 +85,7 @@ upper = \relative c' {
   <<
     { \forceShiftBack \adjustTextY cs'2. _\pocoCresc | \forceShiftOn d2 ( a'4 ) }
     \\
-    { <a ^~ f ^~ a, _~ >2. | q }
+    { <a ~ f ~ a, ~ >2. | q }
   >>
   \clef treble
   |
