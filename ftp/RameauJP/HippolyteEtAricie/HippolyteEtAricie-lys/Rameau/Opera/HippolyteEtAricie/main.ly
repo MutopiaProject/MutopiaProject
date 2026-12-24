@@ -311,7 +311,7 @@
 \pieceToc \markup { Hippolyte, Aricie }
 \includeScore "DBAhippolyteAricie"
 \pieceToc \markup { Hippolyte, Aricie : \italic { Nous allons nous jurer une immortelle foi } }
-\includeScore "DBBhippolytearicie"
+\includeScore "DBBhippolyteAricie"
 \pieceTocTitle "Annonce"
 \includeScore "DBCannonce"
 \pieceToc \markup { Hippolyte }
