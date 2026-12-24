@@ -25,7 +25,6 @@
   bottom-margin = 10
   min-systems-per-page = #4
   max-systems-per-page = #5
-  system-system-spacing #'padding = #8
 }
 
 top =  \relative c' {
