@@ -20,7 +20,7 @@
   license = "CC0-1.0"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
-  maintainerWeb "www.jonathan-scholbach.de"
+  maintainerWeb = "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 69 (MWV 60)"
 
   footer = "Mutopia-2016/10/28-2139"
@@ -918,10 +918,6 @@ basLyrics = \lyricmode {
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 #(set-global-staff-size 15)
-\paper{
-  page-count = 4
-  system-count = 16
-}
 \markup { \vspace #1 }
 
 \score {

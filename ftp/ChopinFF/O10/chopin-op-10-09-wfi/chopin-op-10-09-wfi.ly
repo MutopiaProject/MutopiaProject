@@ -29,8 +29,6 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
 \include "deutsch.ly"
 
-#(set-global-staff-size 19)
-
 global =   {
   \key f \minor
   \time 6/8
@@ -481,10 +479,7 @@ dynamics = \new Dynamics {
 %%%%======== ------------------------------------------------ ---------
   s4.
   \crescTextCresc
-  \once\set crescendoText = \markup {
-    sempre \hspace #9.5 stretto
-    \hspace #9.5 e \hspace #9.5 "più"
-  }
+  \once\set crescendoText = \markup { sempre stretto e "più" }
   s16\< s16*5                                                       | % Takt 23
 %%%%======== ------------------------------------------------ ---------
   s2.                       | % Takt 24
@@ -630,8 +625,6 @@ dynamics = \new Dynamics {
     >>
   >>
   \layout {
-    \context Staff
-    \override TextScript #'font-shape = #'italic
   }
   \midi {
     \tempo 8=288

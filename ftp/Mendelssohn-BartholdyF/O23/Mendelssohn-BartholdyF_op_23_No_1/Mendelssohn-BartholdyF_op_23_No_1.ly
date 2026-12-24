@@ -15,7 +15,7 @@
   license = "CC0-1.0"
   maintainer = "Jonathan Scholbach"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
-  maintainerWeb "www.jonathan-scholbach.de"
+  maintainerWeb = "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 23 *Drei Kirchenmusiken* (MWV B 20)"
 
   footer = "Mutopia-2016/06/13-2121"
@@ -1951,10 +1951,6 @@ commonFiveLyrics = \lyricmode {
 #(set-global-staff-size 16)
 
 \book {
-  \paper {
-    page-count = 11
-  }
-
   \markup {
     \vspace #2
     \fontsize #2.5 "I. Choral"

@@ -83,9 +83,6 @@ MUREST     = \markup { \musicglyph #"rests.3" }
 TSCREXO  =
 #(define-music-function (parser location beg-end) (pair?)
    #{ \once \override TextScript #'extra-offset = #$beg-end #})
-RESTEXO =
-#(define-music-function (parser location beg-end) (pair?)
-   #{ \once \override Rest #'extra-offset = #$beg-end #})
 % CACHER UNE NOTE, CACHER UNE BARRE DE LIAISON
 NOTEHIDE = {
   \once \override NoteHead #'transparent = ##t
@@ -1034,7 +1031,7 @@ pianoHII = \context Staff \relative do'' \new Voice {
   %19-22: 2 OU 3 VOIX
   lab'4 sibb lab sibb
   %20
-  \TUPNO \times 2/3 { s8 fa[ mib] } \times 2/3 { s8 fa[ mib] } \repeat "percent" 2 { \times 2/3 { \RESTEXO #'(1 . 0) do8\rest reb[ do] } }
+  \TUPNO \times 2/3 { s8 fa[ mib] } \times 2/3 { s8 fa[ mib] } \repeat "percent" 2 { \times 2/3 { do8\rest reb[ do] } }
   sol4 sol sol8[ lab] sol[lab]
   mib4 mib8[ re] mib[ re] mib4
   %23-45: 1 VOIX
@@ -1710,7 +1707,7 @@ dynPartPianoCom = {
   %81-86
   s2 s2 \cr
   s2.  \times 2/3 { s4 s8 \! }
-  \DYNEXO #'(1 . 0) \PINEXO #'(1 . 0) s2 \f \decr  \times 2/3 { s4 s8 \! }  s4
+  \PINEXO #'(1 . 0) s2 \f \decr  \times 2/3 { s4 s8 \! }  s4
   \DYNEXO #'(1.5 . 0) s2 \pp  s4 \cr  \times 2/3 { s4 s8 \! }
   \times 2/3 { s4 \decr s8 \! } s2.
   s1
@@ -2167,7 +2164,7 @@ dynMidiPiano = {
 \score {
   <<
     \new ChoirStaff
-    \relative <<
+    \relative do' <<
       \new Voice = "sopranohaut" << \notePartSopranoH \dynPartSoprano >>
       \new Lyrics \lyricsto "sopranohaut" \poemeSopranoH
       \new Voice = "sopranobas" << \notePartSopranoB >>

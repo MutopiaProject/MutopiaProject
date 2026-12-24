@@ -138,7 +138,7 @@ upper = \relative c' {
     \break
 
     <d d,>1~ | <d d,>4 d,8-.[ d-.] d4-. d8-.[ d-.] | d4 d8[ d] d4 d8[ d] |
-    \repeat tremolo 4 {d,16[( d')]} \repeat tremolo 4 {d,16[( d')]} | <d d,>4 <d d,>-> <ef ef,>-> <e e,>->
+    \repeat tremolo 4 {d,16( d')} \repeat tremolo 4 {d,16( d')} | <d d,>4 <d d,>-> <ef ef,>-> <e e,>->
 
     \break
 
@@ -282,7 +282,7 @@ lower = \relative c {
     \break
 
     r4 <g g,>8[ <fs fs,>] <g g,>4 <bf bf,> | <d, d,> r r2 | r1 |
-    \repeat tremolo 4 {d,16[( d')]} \repeat tremolo 4 {d,16[( d')]} | <d d,>4 r r2
+    \repeat tremolo 4 {d,16( d')} \repeat tremolo 4 {d,16( d')} | <d d,>4 r r2
 
     \break
 
@@ -391,7 +391,6 @@ pedal = {
     \context {
       \PianoStaff
       \accepts Dynamics
-      \override VerticalAlignment #'forced-distance = #5.5
     }
   }
 }

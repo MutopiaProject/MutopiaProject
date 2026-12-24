@@ -2,7 +2,7 @@
 % convert-ly -> Lilypond 2.4.2 by Chris Sawer <chris@mutopiaproject.org>
 % Last changed on 2/Jan/2005
 
-\version "2.4.0"
+\version "2.26.0"
 
 \header {
   filename = "MWfan1.ly"
@@ -18,7 +18,11 @@
   lastupdated = "2005-01-02"
 
   footer = "Mutopia-2005/01/02-131"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 #(set-global-staff-size 20)
@@ -147,11 +151,11 @@ upOne = \context Voice = "one"  \relative c'' {
   r4 a r |
   a  g8.[ a16] bes4~ |
   bes2. |
-  \times 2/3 {  g'8[ f d] } \times 2/3 {  f[ es c] } \times 2/3 {  es[ d bes] }  \times 2/3 {  d[ c a] } |
-  \times 2/3 {  es'[ d bes] } \times 2/3 {  d[ c a] } \times 2/3 {  c[ bes g] }  \times 2/3 {  bes[ a fis] } |
-  \times 2/3 {  g'[ f d] } \times 2/3 {  f[ es c] } \times 2/3 {  es[ d bes] }  \times 2/3 {  d[ c a] } |
-  \times 2/3 {  c[ bes g] } \times 2/3 {  bes[ a fis] } \times 2/3 {  bes[ a fis] }  \times 2/3 {  a[ g e] } |
-  \times 2/3 {  a[ g e] } \times 2/3 {  g[ fis d] } \times 2/3 {  g[ fis d] }  \times 2/3 {  fis[ e cis] } |
+  \tuplet 3/2 {  g'8[ f d] } \tuplet 3/2 {  f[ es c] } \tuplet 3/2 {  es[ d bes] }  \tuplet 3/2 {  d[ c a] } |
+  \tuplet 3/2 {  es'[ d bes] } \tuplet 3/2 {  d[ c a] } \tuplet 3/2 {  c[ bes g] }  \tuplet 3/2 {  bes[ a fis] } |
+  \tuplet 3/2 {  g'[ f d] } \tuplet 3/2 {  f[ es c] } \tuplet 3/2 {  es[ d bes] }  \tuplet 3/2 {  d[ c a] } |
+  \tuplet 3/2 {  c[ bes g] } \tuplet 3/2 {  bes[ a fis] } \tuplet 3/2 {  bes[ a fis] }  \tuplet 3/2 {  a[ g e] } |
+  \tuplet 3/2 {  a[ g e] } \tuplet 3/2 {  g[ fis d] } \tuplet 3/2 {  g[ fis d] }  \tuplet 3/2 {  fis[ e cis] } |
   r8  fis16[ e]  cis[ e d cis]  fis[ e d g]  fis[ e fis g] |
   a2~ a4 g~ |
   g4. g8 fis4. e8 |
@@ -382,10 +386,10 @@ downOne = \context Voice = "three"  \relative c' {
   c  bes8.[ c16] d4~ |
   d2. |
   r1 |
-  \times 2/3 {  g8[ f d] } \times 2/3 {  f[ es c] } \times 2/3 {  es[ d bes] }  \times 2/3 {  d[ c a] } |
-  \times 2/3 {  bes[ a f] } \times 2/3 {  a[ g es] } \times 2/3 {  g[ f d] }  \times 2/3 {  f[ es c] } |
-  \times 2/3 {  es'[ d bes] }  \times 2/3 {  d[ c a] } \times 2/3 {  d[ c a] }  \times 2/3 {  c[ bes g] } |
-  \times 2/3 {  c[ bes g] } \times 2/3 {  bes[ a fis] } \times 2/3 {  bes[ a fis] }  \times 2/3 {  a[ g e] } |
+  \tuplet 3/2 {  g8[ f d] } \tuplet 3/2 {  f[ es c] } \tuplet 3/2 {  es[ d bes] }  \tuplet 3/2 {  d[ c a] } |
+  \tuplet 3/2 {  bes[ a f] } \tuplet 3/2 {  a[ g es] } \tuplet 3/2 {  g[ f d] }  \tuplet 3/2 {  f[ es c] } |
+  \tuplet 3/2 {  es'[ d bes] }  \tuplet 3/2 {  d[ c a] } \tuplet 3/2 {  d[ c a] }  \tuplet 3/2 {  c[ bes g] } |
+  \tuplet 3/2 {  c[ bes g] } \tuplet 3/2 {  bes[ a fis] } \tuplet 3/2 {  bes[ a fis] }  \tuplet 3/2 {  a[ g e] } |
   r8  a16[ g]  e[ g fis e]  a[ g fis bes]  a[ g a bes] |
   c4~  c16[ c bes a] bes2~ |
   bes4. bes8 a4. g8 |
@@ -647,14 +651,16 @@ bass = \context Voice = "five"  \relative c {
     >>
     \context Staff = "pedal" <<
       \global
-      \set Staff.minimumVerticalExtent = #'(-2 . 2)
       \bass
     >>
   >>
+
   \midi {
-    \tempo 4=90
+    \tempo 4 = 90
   }
+
+
   \layout {
-    linewidth = 19.0\cm
+    line-width = 19.0\cm
   }
 }

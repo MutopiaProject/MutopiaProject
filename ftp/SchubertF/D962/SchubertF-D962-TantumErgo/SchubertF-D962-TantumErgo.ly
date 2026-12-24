@@ -624,7 +624,7 @@ dynPartOboe = {
   %--- 12-15
   s1 \mf
   s1*2
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   %--- 16-19
   \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
@@ -798,7 +798,7 @@ dynPartClarinetti = {
   s1
   %--- 14-18
   s1
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
   s4 \decr s8 \! s8 s2
@@ -815,7 +815,7 @@ dynPartClarinetti = {
   s8 \DYNEXO #'(1 . 0) s8 \ff s8 \decr s8 \! s2
   s1*2
   %--- 30-33
-  \DYNEXO #'(-4.5 . 2.5) s1 \pp
+  s1 \pp
   s1*3
 }
 
@@ -984,7 +984,7 @@ dynPartFagotti = {
   %--- 12-15
   s1 \mf
   s1*2
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   %--- 16-20
   \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
@@ -1159,13 +1159,13 @@ dynPartCorni = {
   s1 \mf
   s1*2
   %--- 15-24
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
   s4 \decr s8 \! s8 s2
   s1*6
   %--- 25-33
-  \DYNEXO #'(-2.5 . 3) s2 \f s4. \cr s8 \!
+  s2 \f s4. \cr s8 \!
   s8 \decr s8 \! s4 s8 s4 \cr s8 \!
   s4 \decr s8 s8 \! s2
   s1
@@ -1533,9 +1533,9 @@ dynPartTromboniAT = {
   s2 \DYNEXO #'(-2.5 . 1.5) s2 \fz
   s1 \mf
   s1*2
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   %--- 16-22
-  \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
+  s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
   s4 \decr s8 \! s8 s8 s4. \p
   s1 \pp
@@ -1548,7 +1548,7 @@ dynPartTromboniAT = {
   s8 \DYNEXO #'(1 . 0) s8 \ff s8 \decr s8 \! s2
   s1*2
   %--- 30-33
-  \DYNEXO #'(-4.5 . 2) s1 \pp
+  s1 \pp
   s1*3
 }
 
@@ -1674,7 +1674,7 @@ dynPartTromboniB = {
   s2 \DYNEXO #'(-2.5 . 0) s2 \fz
   s1 \mf
   s1*2
-  s4. \DYNEXO #'(2.5 . 0) s8 \fz s8 \decr s8 \! s4
+  s4. s8 \fz s8 \decr s8 \! s4
   %--- 16-22
   \DYNEXO #'(-2.5 . 0) s4. \f \cr s8 \! s4. \decr s8 \!
   s2 s8 s4 \cr s8 \!
@@ -1832,7 +1832,7 @@ dynPartCoro = {
   s8 \DYNEXO #'(1 . 0) s8 \ff s2.
   s1*2
   %--- 30-33
-  \DYNEXO #'(-5 . -2) s1*4 \pp
+  s1*4 \pp
 }
 
 %%%%%%%%%% MIDI
@@ -2319,7 +2319,7 @@ noteContra = {
       \new Staff << \noteTromboniB \dynPartTromboniB >>
     >>
     \new ChoirStaff
-    \relative <<
+    \relative do' <<
       \new Voice = "soprano" << \noteSoprano \dynPartCoro >>
       \new Lyrics \lyricsto "soprano" \poemeA
 

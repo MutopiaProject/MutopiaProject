@@ -24,19 +24,19 @@
 \score {
   <<
     \include "Incenerite_spoglie/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Incenerite_spoglie/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Incenerite_spoglie/VerseC.ly" } }
 
     \include "Incenerite_spoglie/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "Incenerite_spoglie/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "Incenerite_spoglie/VerseQ.ly" } }
 
     \include "Incenerite_spoglie/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Incenerite_spoglie/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Incenerite_spoglie/VerseA.ly" } }
 
     \include "Incenerite_spoglie/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "Incenerite_spoglie/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "Incenerite_spoglie/VerseT.ly" } }
 
     \include "Incenerite_spoglie/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "Incenerite_spoglie/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "Incenerite_spoglie/VerseB.ly" } }
 
     \include "Incenerite_spoglie/BC.ly"
     \include "Incenerite_spoglie/BC_fig.ly"
@@ -56,19 +56,19 @@
 \score {
   <<
     \include "Ditelo_O_fiumi/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Ditelo_O_fiumi/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Ditelo_O_fiumi/VerseC.ly" } }
 
     \include "Ditelo_O_fiumi/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "Ditelo_O_fiumi/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "Ditelo_O_fiumi/VerseQ.ly" } }
 
     \include "Ditelo_O_fiumi/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Ditelo_O_fiumi/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Ditelo_O_fiumi/VerseA.ly" } }
 
     \include "Ditelo_O_fiumi/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "Ditelo_O_fiumi/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "Ditelo_O_fiumi/VerseT.ly" } }
 
     \include "Ditelo_O_fiumi/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "Ditelo_O_fiumi/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "Ditelo_O_fiumi/VerseB.ly" } }
 
     \include "Ditelo_O_fiumi/BC.ly"
   >>
@@ -87,19 +87,19 @@
 \score {
   <<
     \include "Dara_la_notte/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Dara_la_notte/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Dara_la_notte/VerseC.ly" } }
 
     \include "Dara_la_notte/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "Dara_la_notte/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "Dara_la_notte/VerseQ.ly" } }
 
     \include "Dara_la_notte/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Dara_la_notte/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Dara_la_notte/VerseA.ly" } }
 
     \include "Dara_la_notte/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "Dara_la_notte/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "Dara_la_notte/VerseT.ly" } }
 
     \include "Dara_la_notte/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "Dara_la_notte/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "Dara_la_notte/VerseB.ly" } }
 
     \include "Dara_la_notte/BC.ly"
   >>
@@ -118,19 +118,19 @@
 \score {
   <<
     \include "Ma_te_raccoglie/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Ma_te_raccoglie/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Ma_te_raccoglie/VerseC.ly" } }
 
     \include "Ma_te_raccoglie/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "Ma_te_raccoglie/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "Ma_te_raccoglie/VerseQ.ly" } }
 
     \include "Ma_te_raccoglie/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Ma_te_raccoglie/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Ma_te_raccoglie/VerseA.ly" } }
 
     \include "Ma_te_raccoglie/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "Ma_te_raccoglie/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "Ma_te_raccoglie/VerseT.ly" } }
 
     \include "Ma_te_raccoglie/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "Ma_te_raccoglie/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "Ma_te_raccoglie/VerseB.ly" } }
 
     \include "Ma_te_raccoglie/BC.ly"
     \include "Ma_te_raccoglie/BC_fig.ly"
@@ -150,19 +150,19 @@
 \score {
   <<
     \include "O_chiome_dOr/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "O_chiome_dOr/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "O_chiome_dOr/VerseC.ly" } }
 
     \include "O_chiome_dOr/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "O_chiome_dOr/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "O_chiome_dOr/VerseQ.ly" } }
 
     \include "O_chiome_dOr/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "O_chiome_dOr/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "O_chiome_dOr/VerseA.ly" } }
 
     \include "O_chiome_dOr/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "O_chiome_dOr/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "O_chiome_dOr/VerseT.ly" } }
 
     \include "O_chiome_dOr/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "O_chiome_dOr/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "O_chiome_dOr/VerseB.ly" } }
 
     \include "O_chiome_dOr/BC.ly"
   >>
@@ -181,19 +181,19 @@
 \score {
   <<
     \include "Dunque_amate_reliquie/Canto.ly"
-    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" \include "Dunque_amate_reliquie/VerseC.ly" }
+    \context Lyrics = "lmelodySop" \lyricmode  { \lyricsto "melodySop" { \include "Dunque_amate_reliquie/VerseC.ly" } }
 
     \include "Dunque_amate_reliquie/Quinto.ly"
-    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" \include "Dunque_amate_reliquie/VerseQ.ly" }
+    \context Lyrics = "lmelodyQui" \lyricmode  { \lyricsto "melodyQui" { \include "Dunque_amate_reliquie/VerseQ.ly" } }
 
     \include "Dunque_amate_reliquie/Alto.ly"
-    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" \include "Dunque_amate_reliquie/VerseA.ly" }
+    \context Lyrics = "lmelodyAlt" \lyricmode  { \lyricsto "melodyAlt" { \include "Dunque_amate_reliquie/VerseA.ly" } }
 
     \include "Dunque_amate_reliquie/Tenore.ly"
-    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" \include "Dunque_amate_reliquie/VerseT.ly" }
+    \context Lyrics = "lmelodyTen" \lyricmode  { \lyricsto "melodyTen" { \include "Dunque_amate_reliquie/VerseT.ly" } }
 
     \include "Dunque_amate_reliquie/Basso.ly"
-    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" \include "Dunque_amate_reliquie/VerseB.ly" }
+    \context Lyrics = "lmelodyBas" \lyricmode  { \lyricsto "melodyBas" { \include "Dunque_amate_reliquie/VerseB.ly" } }
 
     \include "Dunque_amate_reliquie/BC.ly"
     \include "Dunque_amate_reliquie/BC_fig.ly"

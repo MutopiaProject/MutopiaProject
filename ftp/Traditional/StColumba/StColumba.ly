@@ -15,10 +15,14 @@
   lastupdated = "2005-01-08"
 
   footer = "Mutopia-2005/01/18-526"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
-\version "2.4.0"
+\version "2.26.0"
 
 %{
   Usual words include `The King of Love my Shepherd is',
@@ -52,7 +56,7 @@ sop=\relative c'{
 
   es8( f)|
   g2 as4 |
-  bes2 \times 2/3 {as8( bes  c)} |
+  bes2 \tuplet 3/2 {as8( bes  c)} |
   bes2. | bes2
 
   bes4 |
@@ -161,7 +165,10 @@ bass=\relative c{
   \layout {
     indent = 0.0\mm
   }
+
   \midi {
-    \tempo 4=100
+    \tempo 4 = 100
   }
+
+
 }

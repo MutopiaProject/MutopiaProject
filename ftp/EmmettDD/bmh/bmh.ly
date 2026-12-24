@@ -1,4 +1,4 @@
-\version "2.4.2"
+\version "2.26.0"
 % Oh! Boatman, Haste!
 % Transcribed directly from the second edition for the Mutopia Project.
 \header
@@ -25,7 +25,11 @@
 
 
   footer = "Mutopia-2005/01/07-516"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \center-column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \concat { "It has been typeset and placed in the public domain by " \fromproperty #'header:maintainer "." }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 % Other information:
@@ -69,14 +73,14 @@
          (cdr entry))))
 
 % Used for cross staff stems in the piano part:
-stemExtend = \once \override Stem #'length = #15
-noFlag = \once \override Stem #'flag-style = #'no-flag
+stemExtend = \once \override Stem.length = #15
+noFlag = \once \override Flag.style = #'no-flag
 % Used to tweak the positions of dynamics to properly centre them
 % (the usual way of centring dynamics didn't work very well):
-smallNudgeDynamic = \once \override DynamicText #'extra-offset = #'(0 . -0.5)
-bigNudgeDynamic = \once \override DynamicText #'extra-offset = #'(0 . -0.8)
-nudgeCresc = \once \override DynamicLineSpanner #'padding = #0.2
-nudgeAfterCresc = \once \override DynamicText #'extra-offset = #'(0 . 0.4)
+smallNudgeDynamic = \once \override DynamicText.extra-offset = #'(0 . -0.5)
+bigNudgeDynamic = \once \override DynamicText.extra-offset = #'(0 . -0.8)
+nudgeCresc = \once \override DynamicLineSpanner.padding = #0.2
+nudgeAfterCresc = \once \override DynamicText.extra-offset = #'(0 . 0.4)
 
 soloVerseA = \relative c'' {
   r4 r8 bes8\p
@@ -263,9 +267,7 @@ pianoChorusUpAB = {
   r16 c ees aes c aes ees c
   bes16\p ees g ees bes ees g ees
   aes,16 d f d g, bes ees bes
-  \dynamicUp
   \change Staff = down ees,16^>\pp aes \change Staff = up
-  \dynamicNeutral
   ces ees
   \change Staff = down ees,^> aes \change Staff = up
   ces ees
@@ -287,7 +289,7 @@ pianoPartUp = \relative c'' {
   >>
   \bigNudgeDynamic ees4^>\pp es8. es16
   ges8^> f es4
-  \setTextCresc \nudgeCresc
+  \crescTextCresc \nudgeCresc
   <ees g ees'>4\< <g ees'>8. <g ees'>16
   <g f'>8 <g ees'> <ees g bes>4
   ees16 g c bes a bes g ees
@@ -325,11 +327,11 @@ pianoPartUp = \relative c'' {
   r16 \change Staff = down g \change Staff = up <bes ees>
   \change Staff = down g \change Staff = up
   r16 aes <bes d> aes g bes ees g
-  \once \override DynamicText #'extra-offset = #'(-1 . 0.3)
-  <c ees>16-|\pp ees,-| <aes ees'>-| ees-|
-  <g ees'>-| ees-| <bes' ees>-| ees,-|
-  <c' ees>16-| ees,-| <aes ees'>-| ees-|
-  <g ees'>-| ees-| <bes' ees>-| ees,-|
+  \once \override DynamicText.extra-offset = #'(-1 . 0.3)
+  <c ees>16-!\pp ees,-! <aes ees'>-! ees-!
+  <g ees'>-! ees-! <bes' ees>-! ees,-!
+  <c' ees>16-! ees,-! <aes ees'>-! ees-!
+  <g ees'>-! ees-! <bes' ees>-! ees,-!
   r16 <c' ees>-. <ees aes>-. <aes c>-. r16 <bes, ees>-. <ees g>-. <g bes>-.
   r16 <aes, d>-. <aes d f>-. <aes d bes'>-. <g ees'>8\fermata r8
   ees16 \change Staff = down g, bes \change Staff = up
@@ -397,7 +399,7 @@ pianoChorusDownAB = {
   <aes, ees aes>4 <aes, ees aes>4
   bes,8\p r8 bes,8 r8
   bes,4 <ees, ees>8 r8
-  \once \override DynamicText #'transparent = ##f
+  \once \override DynamicText.transparent = ##f
   <aes,, aes,>4\pp <aes,, aes,>4
   ees,4 ees,4
   <<
@@ -471,15 +473,15 @@ pianoPartDown = {
   aes,8 r8 <ees, ees>8 r8
   a,4 bes,
   bes,4 <ees, ees>8 r8
-  <aes, aes>8-|\pp <aes c'>-| <ees bes>-| <ees g>-|
-  <aes, aes>8-| <aes c'>-| <ees bes> <ees g>
+  <aes, aes>8-!\pp <aes c'>-! <ees bes>-! <ees g>-!
+  <aes, aes>8-! <aes c'>-! <ees bes> <ees g>
   <aes, aes>8 <aes c'> <g, g> <g bes>
   <f, f>8 <f bes> <ees bes>\fermata r8
   <ees, ees>2
   <ees, ees>2
   <ees, ees>8 g, aes, bes,
   ees,2
-  \once \override DynamicText #'transparent = ##f
+  \once \override DynamicText.transparent = ##f
   <ees,-> ees>4_\mf <ees,-> ees> ~
   <ees, ees>4 <aes, ees>8 r8
   bes,8 r8 bes,8 r8
@@ -603,8 +605,8 @@ chorusPoetryC = \lyricmode {
       \context Voice = "solo" \with {
         \consists Ambitus_engraver
       } {
-        \set Staff.instrument = \markup { \center-align < "Solo" > }
-        \set Staff.instr = "solo"
+        \set Staff.instrumentName = \markup { \center-column { "Solo" } }
+        \set Staff.shortInstrumentName = "solo"
         \clef treble
         \key ees \major
         \autoBeamOff \dynamicUp
@@ -622,15 +624,15 @@ chorusPoetryC = \lyricmode {
       \context Lyrics = soloLyrics { s1 }
     >>
 
-    \lyricsto "solo" \context Lyrics = soloLyrics \soloPoetry
+    \context Lyrics = soloLyrics \lyricsto "solo" \soloPoetry
 
     \context ChoirStaff = "chorus"  <<
 
       \context Voice = FirstTenor \with {
         \consists Ambitus_engraver
       } {
-        \set Staff.instrument = \markup { \center-align < "1st Tenor" > }
-        \set Staff.instr = "T. I"
+        \set Staff.instrumentName = \markup { \center-column { "1st Tenor" } }
+        \set Staff.shortInstrumentName = "T. I"
         \clef treble
         \key ees \major
         \autoBeamOff \dynamicUp
@@ -647,11 +649,13 @@ chorusPoetryC = \lyricmode {
       \context Voice = SecondTenor \with {
         \consists Ambitus_engraver
       } {
-        \set Staff.instrument = \markup {
-          \center-align < \caps { "Chorus" }
-          "2nd Tenor" \caps { "Ad Libitum." } >
+        \set Staff.instrumentName = \markup {
+          \center-column {
+            \caps { "Chorus" }
+            "2nd Tenor" \caps { "Ad Libitum." }
+          }
         }
-        \set Staff.instr = "T. II"
+        \set Staff.shortInstrumentName = "T. II"
         \clef treble
         \key ees \major
         \autoBeamOff \dynamicUp
@@ -668,8 +672,8 @@ chorusPoetryC = \lyricmode {
       \context Voice = Bass \with {
         \consists Ambitus_engraver
       } {
-        \set Staff.instrument = \markup { \center-align < "Bass" > }
-        \set Staff.instr = "B."
+        \set Staff.instrumentName = \markup { \center-column { "Bass" } }
+        \set Staff.shortInstrumentName = "B."
         \clef bass
         \key ees \major
         \autoBeamOff \dynamicUp
@@ -685,17 +689,17 @@ chorusPoetryC = \lyricmode {
 
     >>
 
-    \lyricsto "FirstTenor" \context Lyrics = FirstTenorLyrics \lyricmode {
+    \context Lyrics = FirstTenorLyrics \lyricsto "FirstTenor" {
       \chorusPoetryAB
       \chorusPoetryAB
       \chorusPoetryC
     }
-    \lyricsto "SecondTenor" \context Lyrics = SecondTenorLyrics \lyricmode {
+    \context Lyrics = SecondTenorLyrics \lyricsto "SecondTenor" {
       \chorusPoetryAB
       \chorusPoetryAB
       \chorusPoetryC
     }
-    \lyricsto "Bass" \context Lyrics = BassLyrics \lyricmode {
+    \context Lyrics = BassLyrics \lyricsto "Bass" {
       \chorusPoetryAB
       \chorusPoetryAB
       \chorusPoetryC
@@ -703,15 +707,11 @@ chorusPoetryC = \lyricmode {
 
     % Define both piano staves before putting notes in them,
     % so that notes can cross over from one stave to the other:
-    \new PianoStaff \with {
-      % Usually fix at #7 for piano staves, but need more space
-      % for the many staff crossings, and for dynamics/articulations
-      \override VerticalAlignment #'forced-distance = #9
-    } <<
-      \set PianoStaff.instrument = \markup {
-        \center-align < "Piano" "Forte." >
+    \new PianoStaff <<
+      \set PianoStaff.instrumentName = \markup {
+        \center-column { "Piano" "Forte." }
       }
-      \set PianoStaff.instr = "pf."
+      \set PianoStaff.shortInstrumentName = "pf."
       \context Staff = "up" {
         \skip 2 * 36
       }
@@ -731,7 +731,7 @@ chorusPoetryC = \lyricmode {
     % And now fill the lower staff of the piano part
     \context Staff = "down" \context Voice = "downvoice"
     {
-      \override DynamicText #'transparent = ##t
+      \override DynamicText.transparent = ##t
       \clef bass
       \key ees \major
       \pianoPartDown
@@ -740,8 +740,8 @@ chorusPoetryC = \lyricmode {
 
   \layout {
     \context {
-      \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
+      \Staff \RemoveEmptyStaves
+      \override VerticalAxisGroup.remove-first = ##f
     }
   }
   \midi {
