@@ -19,7 +19,6 @@
   %paper-height = 279\mm
   %paper-width = 210\mm
   line-width = 180\mm
-  between-system-padding = #0.1
   ragged-last-bottom = ##f
   ragged-bottom = ##f
   % system-count = #30
