@@ -14,7 +14,7 @@ conductormF = \relative c {
   <<
     s1*33
     \tag#'score {
-      s1*32 \scoreBreak \grace s8 % match ViolinI
+      s1*32 \grace s8 % match ViolinI
       s1*1
     }
   >>
@@ -24,7 +24,6 @@ conductormF = \relative c {
   s1*24
   \mark \default \barNumberCheck#ThreemF
   s1*24
-  \scoreBreak
   \mark \default \barNumberCheck#FourmF
   \grace s8 % match ViolinI
   s1*30
@@ -52,7 +51,6 @@ conductormF = \relative c {
   \tag#'score \tempo \markup\medium\italic"poco stringendo"
   \once\override Staff.MultiMeasureRest #'minimum-length = #12
   s1*3
-  \scoreBreak
   \mark \default \barNumberCheck#ElevenmF
   \tempo "Tempo I"
   s1*5
