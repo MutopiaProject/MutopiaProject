@@ -4,7 +4,6 @@
 fu = \override Fingering #'direction = #UP
 fd = \override Fingering #'direction = #DOWN
 
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
 ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
 otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
 of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
@@ -138,7 +137,7 @@ bbb = \relative do' {
   |%1 bbb
   si'2\rest si4\rest sib,-2-4
   |%2 bbb
-  re-1-2 \e \ot sib_"4--3"_"2--1" ~sib8 la-4 sol4-2-5
+  re-1-2 \e sib_"4--3"_"2--1" ~sib8 la-4 sol4-2-5
   |%3 bbb
   la-1-4  sib8-2 la-3  sol4-2-4 mib-1-5
   |%4 bbb
