@@ -457,7 +457,7 @@
       \time 6/8
       \clef tenor
       \partial 8*5
-      \voiceOne \slurDown
+      \voiceOne
       \once \override Voice.TextScript #'extra-offset = #'(-10 . -0.5)
       a'8^4(_\markup \italic { "2" \super "eme" } gis'-\prall^3) fis'4.^5 ~
       fis'8 gis'^4( fis'^3-\prall) e'4.^5 ~
