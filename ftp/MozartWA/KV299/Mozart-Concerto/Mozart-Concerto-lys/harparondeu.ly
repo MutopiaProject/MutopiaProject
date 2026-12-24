@@ -3,7 +3,7 @@
 %#(set-default-paper-size "letter")
 \header {
   license = "CC0-1.0"
-  maintainer = "César Penagos"
+  mutopiamaintainer = "PenagosC"
   publishDate = "2007-10-23"
   mutopiaId = "1026"
 }

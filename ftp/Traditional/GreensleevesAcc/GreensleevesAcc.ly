@@ -22,7 +22,7 @@
   style = "Renaissance"
   license = "CC0-1.0"
 
-  maintainer = "Ralf Axel Gehlert"
+  mutopiamaintainer = "GehlertRA"
 
   maintainerEmail = "raggraebe-mutopia@Yahoo.Com"
   lastupdated = "2008-01-12"

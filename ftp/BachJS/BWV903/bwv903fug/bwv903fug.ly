@@ -19,7 +19,7 @@
   style = "Baroque"
   source = "BachGesellschaftAusgabe 1890"
   license = "CC0-1.0"
-  maintainer = "Greg Louis"
+  mutopiamaintainer = "LouisG"
   maintainerEmail = "greg.at.bgl.discardthispart.nu"
   publishDate = "2008-12-10"
   mutopiaId = "1604"

@@ -25,7 +25,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Edition 1853 Band 3"
   license = "CC-BY-SA-4.0"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2013-01-22"

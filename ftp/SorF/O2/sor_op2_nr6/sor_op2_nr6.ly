@@ -18,7 +18,7 @@
   source = "Simrock Berlin 19th century edition"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2005-08-11"

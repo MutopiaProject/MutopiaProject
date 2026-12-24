@@ -9,7 +9,7 @@
   style = "Romantic"
   source = "Durand, 1910"
 
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx (at) gmail.com"
   license = "CC-BY-SA-4.0"
 

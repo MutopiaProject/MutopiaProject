@@ -15,7 +15,7 @@
 
   style= "Baroque"
   license = "CC0-1.0"
-  maintainer = "Itay Perl"
+  mutopiamaintainer = "PerlI"
   publishDate = "2008-07-30"
   mutopiaId = "1496"
 }

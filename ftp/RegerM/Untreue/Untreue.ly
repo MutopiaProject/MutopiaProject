@@ -122,7 +122,7 @@ LUE = \lyricmode {
   source = "Leipzig : C. F. Peters, 1915"
   style = "Romantic"
   license = "CC-BY-4.0"
-  maintainer = "Klaus Rettinghaus"
+  mutopiamaintainer = "RettinghausK"
   lastupdated = "2017-07-07"
 
   publishDate = "2014-03-21"

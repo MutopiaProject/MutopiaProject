@@ -10,7 +10,7 @@
   style = "Renaissance"
   license="CC0-1.0"
   source = "http://memory.loc.gov/cgi-bin/ampage?collId=musdi&fileName=219/musdi219.db&recNum=61"
-  maintainer="Peter Chubb"
+  mutopiamaintainer="ChubbP"
   maintainerEmail="mutopia@chubb.wattle.id.au"
   lastupdated="2009-03-28"
   publishDate = "2009-08-05"

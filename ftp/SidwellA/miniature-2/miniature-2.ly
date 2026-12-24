@@ -19,7 +19,7 @@
   source = "Original work"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Andrew Sidwell"
+  mutopiamaintainer = "SidwellA"
   maintainerWeb = "http://entai.co.uk/"
   lastupdated = "2007-01-18"
   publishDate = "2007-01-21"

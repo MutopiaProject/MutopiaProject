@@ -13,7 +13,7 @@
   source = "Bach-Gesellschaft, Leipzig"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Bart Golsteijn"
+  mutopiamaintainer = "GolsteijnB"
   maintainerEmail = "bartgolsteijn@hotmail.com"
   lastupdated = "2006-06-28"
   publishDate = "2006-06-29"

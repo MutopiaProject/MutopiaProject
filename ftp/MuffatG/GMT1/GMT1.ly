@@ -9,7 +9,7 @@
   source = "Apparatus musico-organisticus"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Tim Knigge"
+  mutopiamaintainer = "KniggeT"
   maintainerEmail = "tim@asset-control.com"
 
   publishDate = "2013-01-06"

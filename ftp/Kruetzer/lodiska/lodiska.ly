@@ -12,7 +12,7 @@
   date = "c1860"
   source = "Original Sheet Music"
   style = "Popular / Dance"
-  maintainer = "Martin Usher"
+  mutopiamaintainer = "UsherM"
   maintainerEmail = "martinusher@earthlink.net"
   lastupdated = "2006-02-18"
 

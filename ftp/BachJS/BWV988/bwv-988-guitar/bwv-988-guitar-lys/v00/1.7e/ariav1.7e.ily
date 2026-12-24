@@ -10,7 +10,7 @@ global = {
 }
 
 \bookpart {
-  \header { maintainer = "Steve Shorter and J.D. Erickson" }
+  \header { mutopiamaintainer = "ShorterS, EricksonJD" }
   \include "../../mutopia-header.ily"
   \header {
     title = \markup \column { \null \fontsize #5 \override #'(font-name . "FreeSerif") "Aria" }

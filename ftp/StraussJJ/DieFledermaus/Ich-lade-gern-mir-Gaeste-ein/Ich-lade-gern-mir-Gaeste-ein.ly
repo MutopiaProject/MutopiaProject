@@ -9,7 +9,7 @@
   source = "Friedrich Schreiber, 1875"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Adriane C. Fox"
+  mutopiamaintainer = "FoxAC"
   maintainerEmail = "AdriCFox(@)usca.edu"
 
   mutopiatitle = "Ich lade gern mir Gäste ein (Aria from Die Fledermaus)"

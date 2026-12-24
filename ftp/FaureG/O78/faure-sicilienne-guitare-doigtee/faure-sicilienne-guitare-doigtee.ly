@@ -40,7 +40,7 @@ barre =
   source = "Transcribed by Ludovic Alexandre Morin"
   style = "Romantic"
   moreInfo = "Originally typeset by Olivier Flatrs"
-  maintainer = "Federico Bruni"
+  mutopiamaintainer = "BruniF"
   lastupdated = "2005-11-20"
 
   publishDate = "2014-02-23"

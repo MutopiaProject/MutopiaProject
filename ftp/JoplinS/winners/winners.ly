@@ -14,7 +14,7 @@
   license = "CC0-1.0"
 
   filename = "winners.ly"
-  maintainer = "Tom Harke"
+  mutopiamaintainer = "HarkeT"
   maintainerEmail = "tom.harke@acm.org"
   maintainerWeb = "http://www.cse.ogi.edu/~harke"
 

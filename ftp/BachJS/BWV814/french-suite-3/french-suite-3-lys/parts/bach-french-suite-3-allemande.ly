@@ -76,7 +76,7 @@ VoiceII =  \relative c {
 
 \bookpart {
   \header {
-    maintainer         = "Joel Mayes"
+    mutopiamaintainer  = "MayesJ"
     maintainerEmail    = "joel_mayes@dingoblue.net.au"
   }
   \include "../header.ily"

@@ -7,7 +7,7 @@
   source = "Breitkopf und Härtel, 1880s"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Liang Seng"
+  mutopiamaintainer = "SengL"
   maintainerEmail = "seng_liang@hotmail.com"
   lastupdated = "2006-02-21"
 

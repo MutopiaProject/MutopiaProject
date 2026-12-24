@@ -11,7 +11,7 @@
   source = "Maison J. Maho and J. Hamelle, Paris, 1880"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Bart Golsteijn"
+  mutopiamaintainer = "GolsteijnB"
   maintainerEmail = "bartgolsteijn@hotmail.com"
   lastupdated = "2006-10-13"
   publishDate = "2008-09-08"

@@ -12,7 +12,7 @@
   mutopiaopus = "BWV 870"
   style = "Baroque"
   source = "Bach-Gesellschaft, Leipzig: Breitkopf und Härtel, 1866"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
   license = "CC0-1.0"
   publishDate = "2018-06-01"

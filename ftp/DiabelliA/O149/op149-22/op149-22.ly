@@ -14,7 +14,7 @@
   source = "Unknown"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Alberto Simões"
+  mutopiamaintainer = "SimoesA"
   maintainerEmail = "ambs@cpan.org"
   maintainerWeb = "http://alfarrabio.di.uminho.pt/~albie"
 

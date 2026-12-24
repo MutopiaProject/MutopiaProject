@@ -14,7 +14,7 @@
   date = "1791"
   style = "Classical"
   meter = "Larghetto."
-  maintainer = "Deborah Lowrey"
+  mutopiamaintainer = "LowreyD"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
 

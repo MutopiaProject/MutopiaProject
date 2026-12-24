@@ -12,7 +12,7 @@
   source = "Unknown"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Joshua Koo"
+  mutopiamaintainer = "KooJ"
   maintainerEmail = "joshuakoo@myrealbox.com"
 
   publishDate = "2015-01-17"

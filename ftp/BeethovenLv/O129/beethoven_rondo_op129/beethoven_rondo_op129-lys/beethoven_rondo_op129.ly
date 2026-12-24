@@ -29,7 +29,7 @@
   source = "Augener's Edition"
   style = "Classical"
   enteredby = "Magnus Lewis-Smith"
-  maintainer = "Magnus Lewis-Smith"
+  mutopiamaintainer = "LewisSmithM"
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
   lastupdated = "2015-01-03"

@@ -10,7 +10,7 @@
   source = "Musiche de alcuni eccellentissimi Musici composte per la Maddalena, Sacra Rappresentazione di Gio. Battista Andreini Fiorentino. - Stampa del Gardano. Venetia 1617. Appresso Bartholomeo Magni."
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"
   moreInfo = "The score contains works by C. Monteverdi, M. Effrem, A. Guivizzani and S. Rossi"

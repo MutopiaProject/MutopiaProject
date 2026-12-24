@@ -21,7 +21,7 @@
   source = "Composer"
   style = "Jazz"
   license = "CC-BY-SA-4.0"
-  maintainer = "Stephen C. Doonan"
+  mutopiamaintainer = "DoonanSC"
   maintainerEmail = "xscd@xscd.com"
   maintainerWeb = "http://www.xscd.com/pub/music/"
   lastupdated = "2005-08-05"

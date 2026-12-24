@@ -39,7 +39,7 @@
   source = "Liepzig: C. F. Peters Plate 7619"
   % "http://hz.imslp.info/files/imglnks/usimg/7/71/IMSLP35013-PMLP40341-Haydn-SchoepfungVSpeters.pdf page 82ff"
   % publish date estimated at 1880
-  maintainer = "Alexander Brock"
+  mutopiamaintainer = "BrockA"
   maintainerEmail = "alexander@lunar-orbit.de"
 
   license = "CC-BY-SA-4.0"

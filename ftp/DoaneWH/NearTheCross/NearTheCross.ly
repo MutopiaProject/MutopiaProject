@@ -30,7 +30,7 @@ global =
   source = "CyberHymnal"
   style = "Hymn"
   license = "CC0-1.0"
-  maintainer = "Jefferson dos Santos Felix"
+  mutopiamaintainer = "dosSantosFelixJ"
   maintainerEmail = "jsfelix@gmail.com"
 
   publishDate = "2016-11-01"

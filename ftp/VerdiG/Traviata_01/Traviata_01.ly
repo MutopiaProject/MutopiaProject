@@ -15,7 +15,7 @@
   source = "Calcografía de la 'Nueva Biblioteca Musical Económica', 1857-1869"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Alberto Corella"
+  mutopiamaintainer = "CorellaA"
   maintainerEmail = "ppiano@telefonica.net"
   publishDate = "2008-01-13"
   mutopiaId = "1214"

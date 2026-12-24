@@ -14,7 +14,7 @@
   source = "Bach-Album, Ernst H. Wolfram (editor), 6787, C. F. Peters, Leipzig"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-07"
 

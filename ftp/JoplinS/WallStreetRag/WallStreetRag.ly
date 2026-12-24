@@ -18,7 +18,7 @@
   date = "1909"
   source = "Seminary Music Co. 112 W. 38th N.Y."
   style = "Jazz"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
   license = "CC0-1.0"
   lastupdated = "2008-09-12"

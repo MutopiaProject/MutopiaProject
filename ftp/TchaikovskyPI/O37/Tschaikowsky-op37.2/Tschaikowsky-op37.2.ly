@@ -15,7 +15,7 @@
   year = "1897"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Till Rettig"
+  mutopiamaintainer = "RettigT"
   lastupdated = "2008-04-03"
 
   publishDate = "2008-04-21"

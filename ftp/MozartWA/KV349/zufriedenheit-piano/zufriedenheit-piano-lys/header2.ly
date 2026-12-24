@@ -9,7 +9,7 @@
   source = "Neue Mozartausgabe"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Erik Sandberg"
+  mutopiamaintainer = "SandbergE"
   maintainerEmail = "ersa9195@student.uu.se"
 
   title = "Die Zufriedenheit"

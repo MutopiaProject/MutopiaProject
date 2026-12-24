@@ -10,7 +10,7 @@
   source = "memory"
   style = "Folk"
   license = "CC-BY-SA-4.0"
-  maintainer = "John Comeau"
+  mutopiamaintainer = "ComeauJ"
   maintainerEmail = "jcomeau@unternet.net"
   maintainerWeb = "http://www.jcomeau.com/"
   lastupdated = "2006-12-03"

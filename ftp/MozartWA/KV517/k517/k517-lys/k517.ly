@@ -20,7 +20,7 @@
   source = "Breitkopf & Härtel (serie 7 n. 26)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
   lastupdated = "2005-10-26"

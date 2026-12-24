@@ -10,7 +10,7 @@
   % fingering by Keith OHara
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
   title = "Prelude, Op. 11 No. 1"
   composer = "Alexander Scriabin (1872-1915)"
   publishDate = "2010-12-21"

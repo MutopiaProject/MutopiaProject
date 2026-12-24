@@ -13,7 +13,7 @@
   source = "Bach-Gesellschaft"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Jesse Mehrbach"
+  mutopiamaintainer = "MehrbachJ"
   maintainerEmail = "jam@uchicago.edu"
 
   publishDate = "2013-01-08"

@@ -32,7 +32,7 @@
   mutopiainstrument = "Voice and Piano"
   date = "1812-1884"
   source = "C. M. Cady, Pub. 1878"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   maintainerWeb = ""
   lastupdated = "2005-02-23"

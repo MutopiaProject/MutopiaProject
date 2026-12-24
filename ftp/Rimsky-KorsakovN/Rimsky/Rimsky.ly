@@ -194,7 +194,7 @@
   mutopiainstrument = "Piano"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Lespinasse Roman"
+  mutopiamaintainer = "LespinasseR"
   maintainerEmail = "lespinasseroman@gmail.com"
   source = "Transcription"
 

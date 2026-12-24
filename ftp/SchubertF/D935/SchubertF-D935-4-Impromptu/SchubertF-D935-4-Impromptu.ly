@@ -24,7 +24,7 @@
   source = "Breitkopf & Härtel, 1888"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Simon Otten"
+  mutopiamaintainer = "OttenS"
   maintainerEmail = "simonotten at gmail dot com"
   publishDate = "2009-07-16"
   mutopiaId = "1689"

@@ -1,6 +1,6 @@
 \header {
   %  enteredby =  "Andrew C. Norman"
-  maintainer =    "Andrew C. Norman"
+  mutopiamaintainer =    "NormanAC"
   maintainerEmail = "an308@cam.ac.uk"
   license =  "CC0-1.0"
   %  filename =   "mendelssohn-scherzo-eminor.ly"

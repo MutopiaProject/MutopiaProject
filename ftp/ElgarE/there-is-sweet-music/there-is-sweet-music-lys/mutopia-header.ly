@@ -14,7 +14,7 @@
   source = "Novello and Company, 1908"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Mojca Božič"
+  mutopiamaintainer = "BozicM"
   maintainerEmail = "mojca.bozic (at) guest.arnes.si"
 
   publishDate = "2013-12-01"

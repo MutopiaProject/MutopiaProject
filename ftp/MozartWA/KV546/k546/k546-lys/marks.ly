@@ -13,7 +13,7 @@
   source = "Peters, 1???"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Carlo Stemberger"
+  mutopiamaintainer = "StembergerC"
   maintainerEmail = "carlo.stemberger@studenti.unimi.it"
   lastupdated = "2006-10-20"
   publishDate = "2007-02-01"

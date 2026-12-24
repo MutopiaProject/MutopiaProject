@@ -13,7 +13,7 @@
   date = "1877"
   source = "Quartette, Op. 92, Berlin: N. Simrock, 1884 (plate 8477)"
   style = "Romantic"
-  maintainer = "Yiyu Zhou"
+  mutopiamaintainer = "ZhouY"
 
   license = "CC0-1.0"
 }

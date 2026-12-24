@@ -2,7 +2,7 @@
 
 \header {
   enteredby = 	"Magnus Lewis-Smith"
-  maintainer = 	"Magnus Lewis-Smith"
+  mutopiamaintainer = 	"LewisSmithM"
   maintainerEmail = 	"mlewissmith (at) users.sourceforge.net"
   license = 	"CC0-1.0"
   filename = 	"chopin.prelude.op28.no20.ly"

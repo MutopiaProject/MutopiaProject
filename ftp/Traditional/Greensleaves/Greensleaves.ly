@@ -8,7 +8,7 @@
   mutopiasource = "Unknown"
   style = "Renaissance"
   license = "CC0-1.0"
-  maintainer = "Aaron Fontaine"
+  mutopiamaintainer = "FontaineA"
   maintainerEmail = "afontain@d.umn.edu"
 
   publishDate = "2013-03-23"

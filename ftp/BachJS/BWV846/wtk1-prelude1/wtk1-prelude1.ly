@@ -22,7 +22,7 @@
   source = "Unknown"
   style = "Baroque"
 
-  maintainer = "Tobias Erbsland"
+  mutopiamaintainer = "ErbslandT"
   maintainerEmail = "te@profzone.ch"
   lastupdated = "2005-11-16"
   license = "CC0-1.0"

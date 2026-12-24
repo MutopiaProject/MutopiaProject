@@ -8,7 +8,7 @@
   source = "Il Primo Libro de' Concerti Ecclesiastici à 1. à 2. à 3 à 4. & à 5. Parte con voci sole, & parte con voci, & Instrumenti di Fr. Archangelo Crotti da Ferrara Agostiniano Eremita Osseruante. Nuouamente composti & dati in luce. - In Venezia, Appresso Giacomo Vincenti 1608."
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns/"
 

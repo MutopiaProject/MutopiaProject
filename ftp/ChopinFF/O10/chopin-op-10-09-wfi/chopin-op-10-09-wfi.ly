@@ -17,7 +17,7 @@
   source                 =       "Peters, Herrmann Scholtz, 1900b"
   style                  =       "Romantic"
   license                =       "CC0-1.0"
-  maintainer             =       "Roland Goretzki"
+  mutopiamaintainer      =       "GoretzkiR"
   maintainerEmail        =       "roland@roland-goretzki.de"
   maintainerWeb          =       "http://www.roland-goretzki.de/"
   moreInfo               =       "Proofread by Hildegard Böhme"

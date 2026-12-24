@@ -13,7 +13,7 @@
   source = "Breitkopf & Härtel, 1877"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Jonathan Scholbach"
+  mutopiamaintainer = "ScholbachJ"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
   maintainerWeb "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 23 *Drei Kirchenmusiken* (MWV B 20)"

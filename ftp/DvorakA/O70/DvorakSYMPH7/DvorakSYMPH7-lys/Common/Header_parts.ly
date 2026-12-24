@@ -39,7 +39,7 @@
   source = "Všeschna práva vyhrnazena - Plate H 1535"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "J.F. Lucarelli"
+  mutopiamaintainer = "LucarelliJF"
   maintainerEmail = "j-f.lucarelli@espace-midi.com"
   maintainerWeb = "http://www.espace-midi.com/lilypond/en"
   moreInfo = "Compiled with LilyPond 2.16.2 - Unzip using the original directory structure"

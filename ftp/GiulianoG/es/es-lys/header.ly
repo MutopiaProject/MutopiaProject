@@ -12,7 +12,7 @@
   source = "Facsimile from The Music Library of Sweden"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Erik Sandberg"
+  mutopiamaintainer = "SandbergE"
   maintainerEmail = "ersa9195@student.uu.se"
 
   publishDate = "2014-03-24"

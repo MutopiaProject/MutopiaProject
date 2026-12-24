@@ -10,7 +10,7 @@
   mutopiainstrument = "Organ"
   style = "Baroque"
   source = "Bach-Gesellschaft Ausgabe, 1867"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   license = "CC0-1.0"
 
   publishDate = "2011-09-11"

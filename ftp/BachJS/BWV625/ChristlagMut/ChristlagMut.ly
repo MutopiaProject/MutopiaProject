@@ -46,7 +46,7 @@
   source = "fichier Mutopia de Gérard Gréco"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Gérard Gréco and Pierre Pouillon"
+  mutopiamaintainer = "GrecoG, PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-07"
 

@@ -176,7 +176,7 @@
 
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Jan Nieuwenhuizen"
+  mutopiamaintainer = "NieuwenhuizenJ"
   maintainerEmail = "janneke@gnu.org"
 
   mutopiasource = "Beethoven's Werke, Ouverturen fuer Orchester:  No. 18-21, 26-27, Breitkopf and Haertel, Leipzig, n.d. [1862-1865]"

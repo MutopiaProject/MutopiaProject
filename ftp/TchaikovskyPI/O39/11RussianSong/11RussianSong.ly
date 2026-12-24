@@ -9,7 +9,7 @@
   style = "Romantic"
   source = "G. Schirmer, New York, 1904, ed. Adolf Ruthardt, Plate 17224 (IMSLP07996)"
 
-  maintainer = "Yiyu Zhou"
+  mutopiamaintainer = "ZhouY"
   license = "CC0-1.0"
 
   mutopiacomposer = "TchaikovskyPI"

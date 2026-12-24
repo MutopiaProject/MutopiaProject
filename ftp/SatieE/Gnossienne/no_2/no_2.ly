@@ -37,7 +37,7 @@ restHB = { \override Staff.Rest.staff-position = #-14 }
   mutopiacomposer    = "SatieE"
   mutopiainstrument  = "Piano"
   mutopiastyle       = "Modern"
-  maintainer         = "Frédéric Duperray"
+  mutopiamaintainer  = "DuperrayF"
   maintainerEmail    = "duperray (dot) fred (at) gmail (dot) com"
 
 

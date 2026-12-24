@@ -15,7 +15,7 @@
   mutopiaopus        = "BWV 816"
   mutopiainstrument  = "Harpsichord, Piano"
   mutopiasource      = "Unknown"
-  maintainer         = "Joel Mayes"
+  mutopiamaintainer  = "MayesJ"
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
   publishDate = "2008-06-17"

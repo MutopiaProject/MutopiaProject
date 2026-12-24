@@ -9,7 +9,7 @@
   date = "1893"
   source = "English County Songs"
   editor = "L. Broadwood & J. Maitland"
-  maintainer="Nigel Holmes"
+  mutopiamaintainer="HolmesN"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
   lastupdated = "2006-12-16"
   style = "Folk"

@@ -9,7 +9,7 @@
   source = "Ballard, 1686"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns/"
 

@@ -43,7 +43,7 @@ rightAlignMark = #(define-music-function (parser location text padding ) (string
   mutopiainstrument = "Guitar"
   source = "Boije Collection, Statens musikbibliotek - The Music Library of Sweden"
   style = "Romantic"
-  maintainer = "Stewart Holmes"
+  mutopiamaintainer = "HolmesS"
   lastupdated = "2006-08-26"
 
   title = "Adelita"

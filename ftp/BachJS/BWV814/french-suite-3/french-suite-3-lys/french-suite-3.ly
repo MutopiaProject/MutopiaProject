@@ -15,7 +15,7 @@
 
 \bookpart {
 
-  \header { maintainer = "Knute Snortum and Joel Mayes" }
+  \header { mutopiamaintainer = "SnortumK, MayesJ" }
   \include "./header.ily"
   \header {
     title = ##f

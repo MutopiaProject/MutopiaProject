@@ -10,7 +10,7 @@
   source = "Transcribed"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "P. Bozzo"
+  mutopiamaintainer = "BozzoP"
   maintainerEmail = "bozzo@mclink.it"
 
   publishDate = "2014-02-23"

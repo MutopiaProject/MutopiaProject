@@ -13,7 +13,7 @@
   source = "Unknown"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Felix Braun"
+  mutopiamaintainer = "BraunF"
   maintainerEmail = "fbraun@atdot.org"
 
   publishDate = "2013-01-08"

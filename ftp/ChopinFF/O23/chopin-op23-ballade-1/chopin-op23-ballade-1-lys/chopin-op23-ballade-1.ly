@@ -40,7 +40,7 @@
   style = "Romantic"
   source = "Klindworth; Bote & Bock,n.d.[1880]"
 
-  maintainer = "Javier Ruiz-Alma"
+  mutopiamaintainer = "RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma.com"
   license = "CC-BY-SA-4.0"
 

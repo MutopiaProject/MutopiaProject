@@ -2,7 +2,7 @@
 
 %-----------------------Title Page
 \bookpart {
-  \header { maintainer = "Steve Shorter et al." }
+  \header { mutopiamaintainer = "ShorterS, EricksonJD, DezelskiH, EshamBD" }
   \include "../mutopia-header.ily"
 
   \markup {

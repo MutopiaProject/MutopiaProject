@@ -8,7 +8,7 @@
   date = "1711"
   license = "CC0-1.0"
   source = "Estienne Roger & Michel Charles Le Cene, n.d. (1725-1743) (IMSLP #52254)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "VivaldiA"
   mutopiainstrument = "Violin, Viola, Cello, Viol, Cembalo"

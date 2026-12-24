@@ -14,7 +14,7 @@
   source 				= "Eulenburg, 1919"
   style 				= "Romantic"
   license				= "CC0-1.0"
-  maintainer 			= "Will Oram"
+  mutopiamaintainer 			= "OramW"
   maintainerEmail 	= "spamguy@foxchange.com"
 
   publishDate = "2014-03-24"

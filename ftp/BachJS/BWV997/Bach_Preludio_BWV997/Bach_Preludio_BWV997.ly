@@ -11,7 +11,7 @@
   mutopiainstrument = "Guitar"
   style = "Baroque"
   license   = "CC0-1.0"
-  maintainer = "Ian C. Williamson"
+  mutopiamaintainer = "WilliamsonIC"
   maintainerEmail = "iwilliamson@home.com"
   source = "Transcribed by ear"
 

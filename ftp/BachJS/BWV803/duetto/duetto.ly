@@ -13,7 +13,7 @@
   source = "Edition Peters"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Vit Reichel"
+  mutopiamaintainer = "ReichelV"
   maintainerEmail = "vit.reichel@volny.cz"
   maintainerWeb = "http://www.volny.cz/respiro"
 

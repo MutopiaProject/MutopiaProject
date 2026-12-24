@@ -10,7 +10,7 @@
   source = "Sonatina Album, G. Schirmer, Inc.  Copyright 1893"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Brian D. Rude"
+  mutopiamaintainer = "RudeBD"
   maintainerEmail = "brianrude@hotmail.com"
   maintainerWeb = "brianrude.com"
 

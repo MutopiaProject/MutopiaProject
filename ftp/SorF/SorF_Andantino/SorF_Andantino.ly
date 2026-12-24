@@ -9,7 +9,7 @@
   % http://imslp.org/images/d/d7/PMLP95300-Sor_-_Andantino.pdf -- http://imslp.org/wiki/File:PMLP95300-Sor_-_Andantino.pdf
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl at glx.com"
 
   publishDate = "2015-09-07"

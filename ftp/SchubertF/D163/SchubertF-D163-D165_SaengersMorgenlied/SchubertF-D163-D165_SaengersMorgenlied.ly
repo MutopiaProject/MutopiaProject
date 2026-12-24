@@ -43,7 +43,7 @@
   source = "D163: Handschrift von Franz Schubert; D165: Breitkopf & Härtel (IMSLP)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = "A source is freely available: for D163 at http://www.schubert-online.at/ and for D165 at http://imslp.org/wiki/Accueil"
   publishDate = "2007-10-13"
   mutopiaId = "1051"

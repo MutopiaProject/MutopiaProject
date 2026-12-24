@@ -18,7 +18,7 @@
   source = "facsimile of first printing 1732"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "G. Treutwein"
+  mutopiamaintainer = "TreutweinG"
   maintainerEmail = "almirena<at>gmx.net"
   moreInfo = "Facsimile available from Early Music Company, which agreed with publication"
 

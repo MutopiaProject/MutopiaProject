@@ -16,7 +16,7 @@
   style = "Song"
   license = "CC0-1.0"
   enteredby = "Stan Sanderson"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
 
   mutopiacomposer = "AdamsS"

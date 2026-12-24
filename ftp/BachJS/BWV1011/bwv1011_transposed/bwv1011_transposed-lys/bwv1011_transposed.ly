@@ -14,7 +14,7 @@
   mutopiainstrument = "Cello"
   source = "Werner Icking"
   style = "Baroque"
-  maintainer = "Sébastien Manen"
+  mutopiamaintainer = "ManenS"
   maintainerEmail = "sebastien(dot)bugzilla(at)gmail(dot)com"
   lastupdated = "2017-11-28"
   moreinfo = "An edition for viola is also available in the zipped sources. See also <a href=\"http://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1532\">Piece 1532</a>"

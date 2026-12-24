@@ -8,7 +8,7 @@
   source = "Transcribed by ear"
   style = "Folk"
   license = "CC0-1.0"
-  maintainer = "Taj Morton"
+  mutopiamaintainer = "MortonT"
   maintainerEmail = "taj@wildgardenseed.com"
   maintainerWeb = "http://www.wildgardenseed.com/"
   lastupdated = "2012-11-15"

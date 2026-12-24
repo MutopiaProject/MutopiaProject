@@ -15,7 +15,7 @@
   meter = "8.8.8.8. D."
   license = "CC0-1.0"
   style = "Hymn"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
 
   publishDate = "2015-11-01"

@@ -14,7 +14,7 @@
   source = "Bach Gesellschaft Ausgabe 1851-1899 Band 14 (1866)"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Gwenaël Joret"
+  mutopiamaintainer = "JoretG"
   maintainerEmail = "gjoret@gmail.com"
   publishDate = "2007-05-11"
   mutopiaId = "974"

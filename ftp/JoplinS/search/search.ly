@@ -16,7 +16,7 @@ mBreak = {}
   source = "Reproduction of original edition (1907)"
 
   filename = "search.ly"
-  maintainer = "Chris Sawer"
+  mutopiamaintainer = "SawerC"
   maintainerEmail = "chris@mutopiaproject.org"
 
   publishDate = "2014-02-25"

@@ -17,7 +17,7 @@
   source = "Manuscript"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
 
   publishDate = "2016-04-22"

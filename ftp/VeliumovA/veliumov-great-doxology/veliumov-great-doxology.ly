@@ -65,7 +65,7 @@ hpHalfDown = { \once\override Hairpin #'extra-offset = #'(0 . -0.5) }
   date = "19th century"
   source = "Unknown (pre-revolutionary Russian)"
   style = "Romantic"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail.com"
   lastupdated = "2009-01-09"
   publishDate = "2009-01-12"

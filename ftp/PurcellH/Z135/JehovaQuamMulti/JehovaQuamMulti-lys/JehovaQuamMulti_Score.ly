@@ -18,7 +18,7 @@ mystaffsize = #15
   source = "Autograph British Library Add. MS 30930"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Martin Straeten"
+  mutopiamaintainer = "StraetenM"
   maintainerEmail = "martin.straeten@gmx.de"
 
   publishDate = "2010-04-04"

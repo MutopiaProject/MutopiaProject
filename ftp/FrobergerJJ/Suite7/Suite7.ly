@@ -14,7 +14,7 @@
   source = "Schott"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Alexandre Benéteau"
+  mutopiamaintainer = "BeneteauA"
   maintainerEmail = "alexandre-beneteau@fr.st"
   maintainerWeb = "http://www.alexandre-beneteau.fr.st/"
 

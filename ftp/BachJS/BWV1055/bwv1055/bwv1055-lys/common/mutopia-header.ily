@@ -20,7 +20,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Ausgabe; Breitkopf and Härtel, 1869"
 
-  maintainer = "Javier Ruiz-Alma"
+  mutopiamaintainer = "RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma (dot) com"
   license = "CC-BY-SA-4.0"
 

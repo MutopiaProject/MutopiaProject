@@ -22,7 +22,7 @@
   source = "Vienna, Österreichische Nationalbibliothek, Musiksammlung, Mus. Hs. 18.744"
   style = "Renaissance"
   license = "CC-BY-SA-4.0"
-  maintainer = "Francis Hemingway"
+  mutopiamaintainer = "HemingwayF"
   maintainerEmail = "francis@francishemingway.com"
   lastupdated = "2008-12-08"
   %	moreinfo = "

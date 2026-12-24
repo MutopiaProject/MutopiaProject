@@ -16,7 +16,7 @@
   license = "CC-BY-SA-4.0"
 
   filename = "moonlight3.ly"
-  maintainer = "Chris Sawer and Stewart Holmes"
+  mutopiamaintainer = "SawerC, HolmesS"
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
   lastupdated = "2007-02-11"

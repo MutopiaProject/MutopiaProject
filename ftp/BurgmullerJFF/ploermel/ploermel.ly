@@ -11,7 +11,7 @@
   source = "Calcografía de B. ESLAVA, c. 1870"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Alberto Corella"
+  mutopiamaintainer = "CorellaA"
   maintainerEmail = "ppiano@telefonica.net"
   publishDate = "2007-05-01"
   mutopiaId = "972"

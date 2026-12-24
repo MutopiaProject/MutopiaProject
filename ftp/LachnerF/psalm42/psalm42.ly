@@ -20,7 +20,7 @@
   license = "CC-BY-SA-4.0"
   poet = \markup{\left-column {"Psalm 42:1-5 (1-6)" }}
   mutopiaPoet = "Psalm 42"
-  maintainer = "calixte"
+  mutopiamaintainer = "Calixte"
   maintainerWeb = "http://clxt.fr"
   moreInfo = "Transliteration could be done better, i don’t know Hebrew…"
   publishDate = "2018-05-16"

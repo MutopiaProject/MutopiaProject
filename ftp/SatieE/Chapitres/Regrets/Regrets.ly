@@ -16,7 +16,7 @@
   mutopiacomposer    = "SatieE"
   mutopiainstrument  = "Piano"
   mutopiastyle       = "Modern"
-  maintainer         = "Knute Snortum"
+  mutopiamaintainer  = "SnortumK"
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 

@@ -6,7 +6,7 @@
   source = "Edition Peters, 6421"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Hans Fugal"
+  mutopiamaintainer = "FugalH"
   maintainerEmail = "hans@fugal.net"
   mutopiainstrument = "Organ"
 

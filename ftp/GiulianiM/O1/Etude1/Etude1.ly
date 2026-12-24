@@ -7,7 +7,7 @@
   composer = \markup { "Mauro Giuliani" \small "(1780-1840)" }
   meter = "Maestoso"
   opus = "Opus 1"
-  maintainer = "Laurent Ducos"
+  mutopiamaintainer = "DucosL"
   maintainerEmail = "laurent-ducos@cerell.fr"
   arranger = ""
   instrument = "Guitare"

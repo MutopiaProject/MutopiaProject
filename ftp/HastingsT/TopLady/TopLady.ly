@@ -8,7 +8,7 @@
 
   mutopiacomposer="HastingsT"
 
-  maintainer = "Peter  Chubb"
+  mutopiamaintainer = "ChubbP"
   license= "CC0-1.0"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2004-11-30"

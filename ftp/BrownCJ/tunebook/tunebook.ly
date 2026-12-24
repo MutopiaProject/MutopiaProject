@@ -20,7 +20,7 @@ setup={
   source="Typeset from the manuscript by permission of the composer's estate"
   style="Modern"
   license="CC-BY-4.0"
-  maintainer="Silas Brown"
+  mutopiamaintainer="BrownS"
   maintainerWeb="http://ssb22.user.srcf.net/"
 
   publishDate = "2017-06-30"

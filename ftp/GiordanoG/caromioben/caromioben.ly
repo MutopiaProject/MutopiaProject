@@ -18,7 +18,7 @@
   source="Boosey and Hawkes 1903, as corrected from other editions"
   style="Classical"
   license="CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2009-08-05"
 

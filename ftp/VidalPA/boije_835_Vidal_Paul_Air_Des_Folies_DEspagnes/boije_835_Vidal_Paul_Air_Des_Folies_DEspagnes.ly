@@ -8,7 +8,7 @@
   source = "Boije collection #835"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Tommi Siivola"
+  mutopiamaintainer = "SiivolaT"
   maintainerEmail = "tommi.siivola@gmail.com"
   moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
 

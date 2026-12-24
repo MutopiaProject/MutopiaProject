@@ -18,7 +18,7 @@
   style = "Baroque"
   source = "Italian Digital Library www.internetculturale.it"
 
-  maintainer = "Knute Snortum"
+  mutopiamaintainer = "SnortumK"
   maintainerEmail = "knute (at) snortum (dot) net"
   license = "CC-BY-SA-4.0"
 

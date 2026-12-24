@@ -14,7 +14,7 @@
   composer = "Nicola Vaccai (1790-1848)"
 
   style = "Romantic"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "VaccaiN"
   mutopiainstrument = "Voice (Baritone), Piano"
   mutopiatitle = "Lesson I, The Diatonic Scale"

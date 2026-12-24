@@ -5,7 +5,7 @@
   mutopiainstrument = "Voice (SATB)"
   mutopiastyle = "Classical"
   license = "CC0-1.0"
-  maintainer = "Dieter Leber"
+  mutopiamaintainer = "LeberD"
   maintainerEmail = "dieter.leber@gmx.de"
   lastupdated = "2009-06-16"
   source = "http://www.cpdl.org/wiki/index.php/Abendruhe_(Wolfgang_Amadeus_Mozart)"

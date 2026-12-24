@@ -25,7 +25,7 @@
   source = "Breitkopf and Hartel (1862-1865)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
 
   publishDate = "2016-12-29"
   mutopiaId = "899"

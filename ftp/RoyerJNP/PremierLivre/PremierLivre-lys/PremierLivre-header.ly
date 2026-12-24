@@ -6,7 +6,7 @@
   source = "Labassé, Paris, 1746"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Nicolas Sceaux"
+  mutopiamaintainer = "SceauxN"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
 

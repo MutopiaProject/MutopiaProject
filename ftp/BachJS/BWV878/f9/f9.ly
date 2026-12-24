@@ -15,7 +15,7 @@
   opus = ""
   lastupdated = "2007-04-24"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Das Wohltemperierte Clavier II, Fuga IX"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Harpsichord, Piano"

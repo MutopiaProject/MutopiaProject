@@ -12,7 +12,7 @@
   title = "Vocalise № 1"
   composer = "Franz Abt (1819-1885)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "AbtF"
   mutopiainstrument = "Voice, Piano"
   license = "CC0-1.0"

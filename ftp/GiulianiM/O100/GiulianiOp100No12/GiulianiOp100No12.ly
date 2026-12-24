@@ -11,7 +11,7 @@
   mutopiainstrument = "Guitar"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl at glx.com"
   publishDate = "2011-12-12"
   mutopiaId = "1808"

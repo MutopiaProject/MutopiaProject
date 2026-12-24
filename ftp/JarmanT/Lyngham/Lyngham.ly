@@ -10,7 +10,7 @@
   mutopiacomposer="JarmanT"
   mutopiainstrument="Voice (SATB)"
   license="CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   style="Hymn"
   lastmodified = "2005/Jan/23"

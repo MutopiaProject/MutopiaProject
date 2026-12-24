@@ -16,7 +16,7 @@
   source = "free-scores.com"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Martin Willett"
+  mutopiamaintainer = "WillettM"
   maintainerEmail = "mwillett1@cox.net"
   maintainerWeb = "http://harvestsongmedia.com/"
   lastupdated = "2015-08-29"

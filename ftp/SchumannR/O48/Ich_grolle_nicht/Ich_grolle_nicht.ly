@@ -17,7 +17,7 @@
   source = "Breitkopf & Härtel, 1882"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Alexandre Benéteau"
+  mutopiamaintainer = "BeneteauA"
   maintainerEmail = "alexandre-beneteau@fr.st"
   maintainerWeb = "http://www.alexandre-beneteau.fr.st/"
 

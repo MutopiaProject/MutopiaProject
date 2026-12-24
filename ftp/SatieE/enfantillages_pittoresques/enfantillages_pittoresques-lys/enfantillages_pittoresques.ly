@@ -33,7 +33,7 @@
   mutopiacomposer    = "SatieE"
   mutopiainstrument  = "Piano"
   mutopiastyle       = "Modern"
-  maintainer         = "Frédéric Duperray"
+  mutopiamaintainer  = "DuperrayF"
   maintainerEmail    = "duperray (dot) fred (at) gmail (dot) com"
 
   publishDate = "2016-09-14"

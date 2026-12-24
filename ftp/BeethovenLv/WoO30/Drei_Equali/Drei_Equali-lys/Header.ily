@@ -15,7 +15,7 @@
   source = "Breitkopf & Härtel, Beethoven Gesamtausgabe, 1862-1865."
   % via IMSLP
   style = "Classical"
-  maintainer = "Steve Taylor"
+  mutopiamaintainer = "TaylorS"
   maintainerEmail = "steve.taylor.nz@gmail.com"
   lastupdated = "2011-06-26"
 

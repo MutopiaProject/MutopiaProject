@@ -12,7 +12,7 @@
   source = "Peters Edition - Editor: Hans Sitt (1850-1922)"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Felix Hammer"
+  mutopiamaintainer = "HammerF"
   maintainerEmail = "f.hammer@web.de"
   lastupdated = "2005-12-15"
 

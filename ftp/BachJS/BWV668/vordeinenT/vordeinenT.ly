@@ -13,7 +13,7 @@
   opus = "BWV 668"
   lastupdated = "2006-03-28"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Vor deinen Thron tret' ich"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

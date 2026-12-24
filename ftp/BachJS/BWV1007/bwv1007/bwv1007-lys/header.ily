@@ -11,7 +11,7 @@
   mutopiainstrument = "Cello"
   source = "Schirmer, 1916"
   style = "Baroque"
-  maintainer = "Andreas Scherer"
+  mutopiamaintainer = "SchererA"
   maintainerEmail = "andreas_mutopia@freenet.de"
   lastupdated = "2017-11-05"
   license = "CC0-1.0"

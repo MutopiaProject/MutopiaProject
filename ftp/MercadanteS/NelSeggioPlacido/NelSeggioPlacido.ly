@@ -7,7 +7,7 @@
   source = "Undocumented collection of italian opera duets, Paris, (middle 19th century bounding)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Laurent Dutriaux"
+  mutopiamaintainer = "DutriauxL"
   maintainerEmail = "laurent.dutriaux@wanadoo.fr"
   lastupdated = "2007-01-25"
 

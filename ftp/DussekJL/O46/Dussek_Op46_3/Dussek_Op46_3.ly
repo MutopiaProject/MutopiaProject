@@ -10,7 +10,7 @@
   mutopiatitle = "Six sonates faciles pour le Piano Forte (III)"
   mutopiacomposer = "DussekJL"
   mutopiainstrument = "Piano"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "kris.vanbruwaene@gmail.com"
   lastupdated = "2008-12-27"
   publishDate = "2009-01-05"

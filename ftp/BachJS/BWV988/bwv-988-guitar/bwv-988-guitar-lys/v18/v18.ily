@@ -12,7 +12,7 @@ global = {
 }
 
 \bookpart {
-  \header { maintainer = "Steve Shorter and Benjamin Esham" }
+  \header { mutopiamaintainer = "ShorterS, EshamBD" }
   \include "../mutopia-header.ily"
   \paper {
     print-first-page-number = ##t

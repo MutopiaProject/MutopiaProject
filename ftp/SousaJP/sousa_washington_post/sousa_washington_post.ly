@@ -17,7 +17,7 @@
   style = "March"
   license = "CC-BY-SA-4.0"
   source = "D. Davis & Co. Sydney, 189-?"
-  maintainer = "Renato Biolcati Rinaldi"
+  mutopiamaintainer = "BiolcatiRinaldiR"
   maintainerEmail = "rebiolca@gmail.com"
   maintainerWeb = "http://www.nightpassage.org"
   moreInfo = "Made from scans available at National Library of Australia http://www.musicaustralia.org"

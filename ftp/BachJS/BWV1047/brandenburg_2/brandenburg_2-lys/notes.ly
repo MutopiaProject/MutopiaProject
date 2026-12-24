@@ -23,7 +23,7 @@ tasto = \markup{\italic \line{Tasto solo}}
   source = "Rust, 1871. Bach Gesellschaft Volume 19"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Andy Vaught"
+  mutopiamaintainer = "VaughtA"
   maintainerEmail = "andy.vaught@gmail.com"
 
   publishDate = "2009-06-13"

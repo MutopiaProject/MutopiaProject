@@ -8,7 +8,7 @@
   source = "IMSLP"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Michael Fischer v. Mollard"
+  mutopiamaintainer = "FischervMollardM"
   maintainerEmail = "konfusator@gmail.com"
   title = " Canon per 3 Violini e Basso"
   composer = "Johann Pachelbel (1653-1706)"

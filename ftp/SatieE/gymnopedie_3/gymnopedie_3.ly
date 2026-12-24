@@ -19,7 +19,7 @@
   license = "CC0-1.0"
 
   filename = "gymnopedie_3.ly"
-  maintainer = "Evin Robertson"
+  mutopiamaintainer = "RobertsonE"
   maintainerEmail = "nitfol@my-deja.com"
   lastupdated = "2000-10-25"
 

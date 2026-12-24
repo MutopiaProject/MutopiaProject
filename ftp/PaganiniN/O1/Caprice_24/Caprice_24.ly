@@ -16,7 +16,7 @@
   source = "Milan: Gio. Ricordi"
   date = "1836"
   enteredby = "Samuel Rummel"
-  maintainer = "Samuel Rummel"
+  mutopiamaintainer = "RummelS"
 
   publishDate = "2015-03-25"
   mutopiaId = "2000"

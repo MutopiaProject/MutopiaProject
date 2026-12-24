@@ -14,7 +14,7 @@
   license =	"CC0-1.0"
   filename =	"Sor_Etude_Opus35_14.ly"
   enteredby =	"Jakob Bagterp"
-  maintainer =	"Jakob Bagterp"
+  mutopiamaintainer =	"BagterpJ"
   maintainerEmail =	"jakob_bagterp@hotmail.com"
 
   publishDate = "2013-01-08"

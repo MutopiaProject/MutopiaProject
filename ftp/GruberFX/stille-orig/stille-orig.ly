@@ -18,7 +18,7 @@
 
   style = "Hymn"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "peter_chubb@hotmail.com"
 
   publishDate = "2013-01-06"

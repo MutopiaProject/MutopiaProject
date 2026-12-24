@@ -13,7 +13,7 @@
   source = "Breitkopf & Härtel (from complete works edition 1877-1883)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "César Penagos"
+  mutopiamaintainer = "PenagosC"
   maintainerEmail = "penagos.cesar@gmail.com"
   publishDate = "2007-10-23"
   mutopiaId = "1026"

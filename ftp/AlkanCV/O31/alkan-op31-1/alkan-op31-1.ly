@@ -31,7 +31,7 @@
   source = "Schlesinger, Berlin, 1887 [Nachdruck Brandus, 1847]"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Karsten Hens"
+  mutopiamaintainer = "HensK"
   maintainerEmail = "karsten.hens@gmail.com"
   maintainerWeb = "http://www.karsten-hens.de"
   moreInfo = "Fingering by Karsten Hens; Comments: Bar 6: \"g#\" ist dubious. Olli Mustonen plays \"g\""

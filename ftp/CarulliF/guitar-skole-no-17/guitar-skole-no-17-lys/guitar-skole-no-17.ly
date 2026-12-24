@@ -14,7 +14,7 @@
   license = "CC-BY-4.0"
   source = "Guitar-Skole af A. Eggers, The Royal Library (Det Kongelige Bibliotek), Copenhagen, Denmark"
   style = "Classical"
-  maintainer = "Louie van Bommel"
+  mutopiamaintainer = "vanBommelL"
   composer="Ferdinando Carulli"
   mutopiacomposer="CarulliF"
   title="Guitar-Skole no. 17 :  Tempo di Valse "

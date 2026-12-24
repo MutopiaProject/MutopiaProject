@@ -15,7 +15,7 @@
   date = "1805"
   source = "Braunschweig: Henry Litolff's Verlag, n.d.(ca.1865)"
   style = "Classical"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   lastupdated = "2009-05-08"
 

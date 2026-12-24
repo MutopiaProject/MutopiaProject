@@ -22,7 +22,7 @@
   source = "manuscript"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Ludovic Sardain"
+  mutopiamaintainer = "SardainLu"
   maintainerEmail = "ludovicsardain@hotmail.com"
 
   title = \markup{\override #'(font-name . "URW Chancery L"){\bigger\bigger\bigger\bigger\bigger{La petite fille aux allumettes}}}

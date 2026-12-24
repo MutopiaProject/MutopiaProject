@@ -14,7 +14,7 @@
   source = "Edition Peters"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "dwb"
+  mutopiamaintainer = "Dwb"
   maintainerEmail = "dwbrand@worldonline.nl"
 
   publishDate = "2013-03-22"

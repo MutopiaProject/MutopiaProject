@@ -298,7 +298,7 @@ bass = \relative c
   source              = "Zürcherische Liederbuchanstalt, 1896"
   style               = "Romantic"
   license             = "CC-BY-4.0"
-  maintainer          = "Peter Salewsky"
+  mutopiamaintainer   = "SalewskyP"
   lastupdated         = "2012-01-14"
 
   publishDate = "2012-02-05"

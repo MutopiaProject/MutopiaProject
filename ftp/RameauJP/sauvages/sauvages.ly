@@ -12,7 +12,7 @@
   source = "Durand, 1895"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Ludovic Sardain"
+  mutopiamaintainer = "SardainLu"
   maintainerEmail = "ludovicsardain@hotmail.com"
 
 

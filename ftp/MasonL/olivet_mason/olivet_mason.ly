@@ -6,7 +6,7 @@
   mutopiainstrument = "Voice (SATB)"
   license = "CC0-1.0"
   date = "1830"
-  maintainer = "Steve Dunlop"
+  mutopiamaintainer = "DunlopS"
   maintainerWeb = "http://www.nerstrand.net"
   maintainerEmail = "music@nerstrand.net"
   style = "Hymn"

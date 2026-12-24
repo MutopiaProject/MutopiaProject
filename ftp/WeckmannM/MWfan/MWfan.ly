@@ -13,7 +13,7 @@
   mutopiacomposer = "WeckmannM"
   mutopiainstrument = "Organ"
   style = "Baroque"
-  maintainer = "Tim Knigge"
+  mutopiamaintainer = "KniggeT"
   maintainerEmail = "tim@asset-control.com"
   lastupdated = "2005-01-02"
 

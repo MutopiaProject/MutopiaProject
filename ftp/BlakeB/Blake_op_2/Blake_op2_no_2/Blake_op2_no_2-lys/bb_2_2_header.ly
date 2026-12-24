@@ -10,7 +10,7 @@
   date = "1781"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Huw Richards"
+  mutopiamaintainer = "RichardsH"
   maintainerEmail = "ahr (at) eng.cam.ac.uk"
 
   publishDate = "2013-08-18"

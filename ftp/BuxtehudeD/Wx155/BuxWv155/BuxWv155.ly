@@ -5,7 +5,7 @@
   mutopiainstrument = "Organ"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Masson"
+  mutopiamaintainer = "MassonP"
   maintainerEmail = "ret98 (at) laposte.net"
   lastupdated = "2015-11-12"
   source = "Leipzig: Breitkopf & Härtel (1888, rev. 1903-04)"

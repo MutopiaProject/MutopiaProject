@@ -9,7 +9,7 @@
   source = "Bach-Gesellschaft"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Allen Garvin"
+  mutopiamaintainer = "GarvinA"
   maintainerEmail = "AGarvin@tribalddb.com"
   lastupdated = "2005-12-25"
 

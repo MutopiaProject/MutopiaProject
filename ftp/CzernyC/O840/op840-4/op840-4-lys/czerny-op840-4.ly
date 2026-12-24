@@ -26,7 +26,7 @@ meter = { \tempo 4 = 168 }
   moreInfo	      =       "Exercices Progressifs dans tous les tons majeurs et mineurs; Melodic studies"
   license             =       "CC0-1.0"
   enteredby           =       "Manuela" %Manuela Gößnitzer
-  maintainer          =       "Manuela"
+  mutopiamaintainer   =       "Manuela"
   maintainerEmail     =       "pressephotografin--gmail.com"
   maintainerWeb       =       "https://github.com/CarlCzerny/Op-840"
   mutopiainstrument   =       "Piano"

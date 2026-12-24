@@ -13,7 +13,7 @@
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Violin, Viola, Basso Continuo, String Ensemble"
 
-  maintainer = "Júda Ronén"
+  mutopiamaintainer = "RonenJ"
   maintainerWeb = "http://me.digitalwords.net/"
   license = "CC0-1.0"
   lastupdated = "2016-05-08"

@@ -35,7 +35,7 @@
   arranger = "Natalia MacFarren (1826-1916)"
   poet = "Lorenzo da Ponte (1749-1838)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "Lorenzo da Ponte"

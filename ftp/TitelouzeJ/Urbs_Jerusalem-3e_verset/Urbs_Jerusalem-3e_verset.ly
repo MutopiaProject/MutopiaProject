@@ -17,7 +17,7 @@
   % lastupdated = "2005-11-27, 1er dimanche de l'Avent"
   lastupdated = "2006-10-10" % Sainte Thérèse de Lisieux
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   mutopiatitle = "Urbs Jerusalem (3e verset)"
   mutopiacomposer = "TitelouzeJ"

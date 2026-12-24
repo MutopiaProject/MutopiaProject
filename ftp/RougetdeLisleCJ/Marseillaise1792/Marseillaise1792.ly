@@ -15,7 +15,7 @@
   date = "1792"
   source = "Bignon 1792"
   style = "March"
-  maintainer = "Coyau"
+  mutopiamaintainer = "Coyau"
   moreInfo = "Scan: http://catalogue.bnf.fr/ark:/12148/cb397916744"
 
   publishDate = "2013-12-08"

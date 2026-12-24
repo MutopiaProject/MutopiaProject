@@ -10,7 +10,7 @@
   source = "Il quarto libro delle cantate et arie a voce sola, Venetia, Vincetini, 1636"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
   publishDate = "2008-06-15"

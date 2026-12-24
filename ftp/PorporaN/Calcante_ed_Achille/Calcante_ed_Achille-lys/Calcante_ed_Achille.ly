@@ -9,7 +9,7 @@
   source = "Conservatorio S. Pietro a Majella, DM90133200439"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoerns@tp3.rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
   publishDate = "2007-12-02"

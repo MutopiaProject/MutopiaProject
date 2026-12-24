@@ -14,7 +14,7 @@
   opus = ""
   lastupdated = "2009-07-04"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Urbs Jerusalem (2e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

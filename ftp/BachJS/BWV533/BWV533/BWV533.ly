@@ -361,7 +361,7 @@ pieds = \relative mi, {
   source = "Bach-Gesellschaft Ausgabe IMSLP"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2013-05"
 

@@ -15,7 +15,7 @@
   date              = "Early 19th Century"
   source            = "B. Schott's Söhnen, 19th Century"
   style             = "Classical"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@zonnet.com"
 
   publishDate = "2013-02-21"

@@ -17,7 +17,7 @@
   composer = "Кирило Стеценко (1882—1922)"
   poet = "Спиридон Черкасенко (1876—1940)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "StetsenkoK"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "Spyrydon Cherkasenko"

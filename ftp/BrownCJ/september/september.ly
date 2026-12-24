@@ -132,7 +132,7 @@ pianoC={
     date="September 2011"
     style="Romantic"
     source="Typeset from the manuscript by permission of the composer"
-    maintainer="Silas Brown"
+    mutopiamaintainer="BrownS"
     maintainerWeb="http://ssb22.user.srcf.net/"
 
     license="CC-BY-4.0"

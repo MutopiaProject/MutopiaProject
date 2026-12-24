@@ -16,7 +16,7 @@
 
   filename = "Benda_SonateG3.ly"
   enteredby =  "Rune Zedeler"
-  maintainer = "Rune Zedeler"
+  mutopiamaintainer = "ZedelerR"
   maintainerEmail = "rz@daimi.au.dk"
 
   publishDate = "2013-01-06"

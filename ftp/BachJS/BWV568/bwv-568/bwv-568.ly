@@ -25,7 +25,7 @@
   style = "Baroque"
   %        source = "IMSLP"
   source = "Leipzig: Breitkopf und Härtel B.W. XXXVIII"
-  maintainer = "Alexander Brock"
+  mutopiamaintainer = "BrockA"
   maintainerEmail = "alexander@lunar-orbit.de"
 
   license = "CC-BY-SA-4.0"

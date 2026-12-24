@@ -1,6 +1,6 @@
 \header{
   filename =	 "sntglobal.ly"
-  maintainer =	 "Felix Braun"
+  mutopiamaintainer =	 "BraunF"
   license =	 "CC0-1.0"
 }
 

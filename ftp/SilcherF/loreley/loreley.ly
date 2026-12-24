@@ -25,7 +25,7 @@
   mutopiasource = "Not known"
   mutopiaopus = " "
   enteredby = "Stan Sanderson"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
 
   publishDate = "2017-11-24"

@@ -14,7 +14,7 @@
   mutopiainstrument = "Voice (SATB)"
   mutopiameter = "88 . 88"
   mutopiasource = "Unknown"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
 
   publishDate = "2016-11-01"

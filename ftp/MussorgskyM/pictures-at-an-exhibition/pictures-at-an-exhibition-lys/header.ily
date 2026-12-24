@@ -7,7 +7,7 @@
   mutopiatitle       = "Pictures at an Exhibition"
   mutopiacomposer    = "MussorgskyM"
   mutopiainstrument  = "Piano"
-  maintainer         = "Knute Snortum"
+  mutopiamaintainer  = "SnortumK"
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 

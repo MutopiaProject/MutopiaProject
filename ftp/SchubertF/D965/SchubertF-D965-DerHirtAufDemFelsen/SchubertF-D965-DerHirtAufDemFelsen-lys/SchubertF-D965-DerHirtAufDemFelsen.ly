@@ -51,7 +51,7 @@
   source = "C.F. Peters (IMSLP)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = ""
   publishDate = "2008-11-08"
   mutopiaId = "1554"

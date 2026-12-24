@@ -8,7 +8,7 @@
   style = "Classical"
   source = "Wolfgang Amadeus Mozart's Werke; Breitkopf and Härtel, 1879"
 
-  maintainer = "Willow Chargin"
+  mutopiamaintainer = "CharginW"
   maintainerEmail = "wchargin@gmail.com"
   license = "CC0-1.0"
 

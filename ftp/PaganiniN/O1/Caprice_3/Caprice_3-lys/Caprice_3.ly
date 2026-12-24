@@ -27,7 +27,7 @@ renderingOn = { }
   source = "http://imslp.org/wiki/Caprices_for_Solo_Violin%2C_Op._1_%28Paganini%2C_Niccol%C3%B2%29"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Andrew Buck"
+  mutopiamaintainer = "BuckA"
   maintainerEmail = "andrew.buck@ndsu.edu"
 
   publishDate = "2015-05-03"

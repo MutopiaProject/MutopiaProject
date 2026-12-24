@@ -129,7 +129,7 @@ sarabanda = \relative c'' {
   style = "Baroque"
   source = "Bach-Gesellschaft Edition 1879 Band 27.1"
   license = "CC-BY-SA-4.0"
-  maintainer = "Benjamin D. Esham"
+  mutopiamaintainer = "EshamBD"
   maintainerEmail = "bdesham@gmail.com"
 
   publishDate = "2008-10-29"

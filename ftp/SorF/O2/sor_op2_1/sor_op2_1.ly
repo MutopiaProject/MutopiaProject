@@ -22,7 +22,7 @@ Mark Van den Borre <mark@markvdb.be>
   date = "1813"
   source = "Golden Music Press/GFA/Frederic Noad facsimile of Meissonier edition"
   style = "Classical"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2004-12-26"

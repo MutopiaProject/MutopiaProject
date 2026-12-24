@@ -8,7 +8,7 @@
   composer = "Gabriel Fauré"
   license = "CC-BY-SA-4.0"
   source = "Paris: J. Hamelle, 1901. Plate J. 4727 H."
-  maintainer = "Gabriel Hondet"
+  mutopiamaintainer = "HondetG"
   style = "Romantic"
   date = "1887"
   mutopiacomposer = "FaureG"

@@ -31,7 +31,7 @@
   source = "Jos. Aibl Verlag G.m.b.H Leipzig, 1900"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Carl M. Bolstad"
+  mutopiamaintainer = "BolstadCM"
   maintainerEmail = "carl dot bolstad at gmail dot com"
 
   publishDate = "2009-11-30"

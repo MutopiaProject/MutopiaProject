@@ -11,7 +11,7 @@
   opus = ""
   lastupdated = "2005-12-12"
   enteredby = "Geoffrey Lehr"
-  maintainer = "Geoffrey Lehr"
+  mutopiamaintainer = "LehrG"
   maintainerEmail = "jademystery@hotmail.com"
 
   mutopiatitle = "Holly and the Ivy, The"

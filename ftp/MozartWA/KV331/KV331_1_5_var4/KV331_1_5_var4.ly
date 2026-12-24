@@ -10,7 +10,7 @@
   source = "Breitkopf & Hartel, Leipzig"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2005-10-23"
   version = "2.6.0"
 

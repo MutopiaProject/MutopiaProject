@@ -12,7 +12,7 @@
   date              = "19th C."
   style             = "Classical"
   license           = "CC-BY-SA-4.0"
-  maintainer        = "Fabrice De Volder"
+  mutopiamaintainer = "DeVolderF"
   maintainerEmail   = "fabrice.devolder@fr.sfr.com"
   filename          = "sor_op60_03.ly"
 

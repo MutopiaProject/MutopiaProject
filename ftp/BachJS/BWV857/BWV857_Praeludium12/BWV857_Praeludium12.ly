@@ -10,7 +10,7 @@
   date = "1722"
   source = "Bach-Gesellschaft Ausgabe, Band 14, Breitkopf und Härtel, 1866, Plate B.W.XIV, pp.44-45"
   style = "Baroque"
-  maintainer = "Sven Reichard"
+  mutopiamaintainer = "ReichardS"
   maintainerEmail = "sven,reichard#freenet,de"
   version = "2.18.2"
   license = "CC-BY-SA-4.0"

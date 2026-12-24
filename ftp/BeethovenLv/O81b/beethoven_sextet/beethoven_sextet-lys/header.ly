@@ -11,7 +11,7 @@
   source = "Ludwig van Beethovens Werke, Serie 5. Kammermusik für fünf und mehrere Instrumente, No.33  Leipzig: Breitkopf & Härtel, 1862-1890. Plate B.33"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Kit Wolf"
+  mutopiamaintainer = "WolfK"
   maintainerEmail = "flowtik situated in the domain of yahoo.com"
   lastupdated = "2009-10"
 

@@ -15,7 +15,7 @@
   style = "Classical"
   meter = "Andante."
   license = "CC0-1.0"
-  maintainer = "Deborah Lowrey"
+  mutopiamaintainer = "LowreyD"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
 

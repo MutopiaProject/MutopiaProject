@@ -14,7 +14,7 @@
   opus = "BWV 639"
   lastupdated = "2006-05-02"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Ich ruf' zu dir, Herr Jesu Christ"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

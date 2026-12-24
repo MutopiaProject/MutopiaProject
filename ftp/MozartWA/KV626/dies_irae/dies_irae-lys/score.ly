@@ -24,7 +24,7 @@
   source = "Breitkopf & Haertel, 1877"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Martin Norbäck"
+  mutopiamaintainer = "NorbackM"
   % updated by Francisco Vila <paconet.org@gmail.com>, 2014
   maintainerEmail = "d95mback@dtek.chalmers.se"
   maintainerWeb = "http://norpan.org/cvs/K626/"

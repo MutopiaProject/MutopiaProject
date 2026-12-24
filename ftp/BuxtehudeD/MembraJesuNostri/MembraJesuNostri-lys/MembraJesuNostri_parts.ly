@@ -9,7 +9,7 @@ mystaffsize = #18
   composer = "D.Buxtehude"
   instrument = ##f
   license = "CC-BY-SA-4.0"
-  maintainer = "Martin Straeten"
+  mutopiamaintainer = "StraetenM"
   publishDate = "2010-01-08"
   mutopiaId = "1729"
 }

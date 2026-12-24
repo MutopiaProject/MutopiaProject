@@ -14,7 +14,7 @@
   mutopiasource = "Petruccio Tertio de Frottole (1504)"
   style = "Renaissance"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2009-09-07"
 

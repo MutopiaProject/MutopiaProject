@@ -15,7 +15,7 @@
   mutopiacomposer = "DandrieuJ"
   style = "Baroque"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   license = "CC0-1.0"
   publishDate = "2017-11-24"

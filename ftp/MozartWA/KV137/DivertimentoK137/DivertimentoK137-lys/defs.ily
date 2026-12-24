@@ -14,7 +14,7 @@
   source = "Breitkopf und Härtel, Leipzig"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Frederic Henry"
+  mutopiamaintainer = "HenryF"
   maintainerEmail = "fredericmhenry+mutopia&#64;gmail&#46;com"
 
   publishDate = "2016-09-18"

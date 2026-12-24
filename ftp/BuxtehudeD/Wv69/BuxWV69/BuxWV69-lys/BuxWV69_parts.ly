@@ -16,7 +16,7 @@ mystaffsize = #20
   source = "manuscript, Duben collection"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Martin Straeten"
+  mutopiamaintainer = "StraetenM"
   maintainerEmail = "martin.straeten@gmx.de"
 }
 %options

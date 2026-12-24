@@ -14,7 +14,7 @@
   source            = "Manuscript"
   style             = "Jazz"
   license           = "CC-BY-SA-4.0"
-  maintainer        = "jeff covey"
+  mutopiamaintainer = "CoveyJ"
   maintainerEmail   = "jeff.covey@pobox.com"
   maintainerWeb     = "http://pobox.com/~jeff.covey/"
   lastupdated       = "2007-07-11"

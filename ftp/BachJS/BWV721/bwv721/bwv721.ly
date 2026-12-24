@@ -13,7 +13,7 @@
   opus = "BWV 721"
   lastupdated = "2006-02-26"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Erbarm dich mein, o Herre Gott"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

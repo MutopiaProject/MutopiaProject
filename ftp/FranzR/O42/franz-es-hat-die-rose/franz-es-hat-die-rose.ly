@@ -23,7 +23,7 @@
   source = "Oliver Ditson Company, 1902"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail dot com"
   lastupdated = "2008-03-05"
 

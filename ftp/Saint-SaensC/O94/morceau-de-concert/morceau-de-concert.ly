@@ -17,7 +17,7 @@
   license = "CC0-1.0"
 
   enteredby = "hwn"
-  maintainer = "Han-Wen Nienhuys"
+  mutopiamaintainer = "NienhuysHW"
   maintainerEmail = "hanwen@cs.uu.nl"
   maintainerWeb = "http://www.cs.uu.nl/~hanwen/"
 

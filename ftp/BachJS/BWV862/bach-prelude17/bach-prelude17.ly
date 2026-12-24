@@ -10,7 +10,7 @@
   source = "Bach-Gesellschaft edition, 1866"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Andrew Hawryluk"
+  mutopiamaintainer = "HawrylukA"
   maintainerWeb = "http://www.musicbyandrew.ca/"
 
   publishDate = "2007-10-06"

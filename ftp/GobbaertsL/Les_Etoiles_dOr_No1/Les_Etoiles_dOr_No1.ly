@@ -15,7 +15,7 @@
   source = "G. Morosini & Co., 1882. The Crown Edition."
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Masamichi Hosoda"
+  mutopiamaintainer = "HosodaM"
   maintainerEmail = "trueroad@trueroad.jp"
   maintainerWeb = "http://www.trueroad.jp/"
 

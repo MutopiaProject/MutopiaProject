@@ -11,7 +11,7 @@
   source = "J. W. Pepper 1896"
   style = "March"
   license = "CC0-1.0"
-  maintainer = "George Macon"
+  mutopiamaintainer = "MaconG"
   publishDate = "2008-05-13"
   mutopiaId = "1410"
 }

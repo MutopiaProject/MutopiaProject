@@ -6,7 +6,7 @@
   source = "http://ingeb.org/"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
   title="Anke van Tharaw"
   composer="Friedrich Silcher (1827)"

@@ -18,7 +18,7 @@
   source = "IMSLP"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre@ssji.net"
   lastupdated = "2007-03-08"
   publishDate = "2008-02-19"

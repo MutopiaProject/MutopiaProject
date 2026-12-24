@@ -11,7 +11,7 @@
   source = "Winterthur & Leipzig: J. Rieter-Biedermann c.1866"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "John Mamoun"
+  mutopiamaintainer = "MamounJ"
   maintainerEmail = ""
   maintainerWeb = ""
   lastupdated = "2017-01-13"

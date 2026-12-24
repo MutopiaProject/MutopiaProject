@@ -25,7 +25,7 @@
   source = "G. Schirmer, New York, 1881"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Renato Biolcati Rinaldi"
+  mutopiamaintainer = "BiolcatiRinaldiR"
   maintainerEmail = "rebiolca@gmail.com"
   maintainerWeb = "http://www.nightpassage.org"
   moreInfo = "Made from scans available at Library Of Congress http://memory.loc.gov"

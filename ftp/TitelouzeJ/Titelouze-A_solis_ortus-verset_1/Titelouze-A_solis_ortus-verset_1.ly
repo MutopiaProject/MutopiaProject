@@ -15,7 +15,7 @@
   opus = ""
   lastupdated = "2007-02-24" % samedi après les cendres.
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "A solis ortus (1er verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

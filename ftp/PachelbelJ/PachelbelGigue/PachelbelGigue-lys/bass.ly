@@ -7,7 +7,7 @@
   subtitle = \markup \center-column { "Basso" \vspace #3 }
 
   license = "CC-BY-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
 
   publishDate = "2018-02-08"
   mutopiaId = "2212"

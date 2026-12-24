@@ -17,7 +17,7 @@
   source = "Trautwein & Comp, Berlin"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
 
   publishDate = "2018-02-08"
   mutopiaId = "2213"

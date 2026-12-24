@@ -11,7 +11,7 @@
   style = "Romantic"
   source = "Paris: Richault, n.d.(ca.1876). Plate 15672 R."
 
-  maintainer = "tanukiyarou"
+  mutopiamaintainer = "Tanukiyarou"
   maintainerEmail = "tanukiyarou2@gmail.com"
   license = "CC-BY-SA-4.0"
 

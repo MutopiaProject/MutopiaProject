@@ -10,7 +10,7 @@
   source = "Baerenreiter"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Tim Knigge"
+  mutopiamaintainer = "KniggeT"
   maintainerEmail = "tim@asset-control.com"
 
   publishDate = "2014-02-25"

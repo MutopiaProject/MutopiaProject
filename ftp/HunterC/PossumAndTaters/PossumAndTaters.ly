@@ -35,7 +35,7 @@
   sourceurl = "http://library.duke.edu/digitalcollections/hasm_b0924/"
 
   filename = "PossumAndTaters.ly"
-  maintainer = "Maxime Sinclair"
+  mutopiamaintainer = "SinclairM"
   maintainerEmail = "maxime.sinclair at gmail.com"
 
   publishDate = "2015-08-13"

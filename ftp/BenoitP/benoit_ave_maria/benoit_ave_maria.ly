@@ -14,7 +14,7 @@
   style = "Romantic"
   source = "Manuscript"
   license = "CC-BY-4.0"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
 
   mutopiainstrument = "Voice (SATB)"

@@ -15,7 +15,7 @@
   % -- no editor identified on either plate"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
 
   publishDate = "2011-10-03"
   mutopiaId = "1793"

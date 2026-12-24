@@ -9,7 +9,7 @@
   license = "CC-BY-SA-4.0"
   source = "Edition Peters"
   style = "Romantic"
-  maintainer = "Matthias Berndt"
+  mutopiamaintainer = "BerndtM"
   maintainerEmail = "matthias_berndt@gmx.de" %{ PGP Fingerprint: 7644 305A 3BA8 EE48 0C82 C066 098E 9780 2F0D 7818 %}
   instrument = "für fünfstimmigen Chor a cappella"
   publishDate = "2007-03-25"

@@ -8,7 +8,7 @@
   mutopiastyle = "Hymn"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Robert de Vries"
+  mutopiamaintainer = "deVriesR"
   maintainerEmail = "rhdv@xs4all.nl"
 
   title = "O How Amiable Are Thy Dwellings"

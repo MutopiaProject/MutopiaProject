@@ -11,7 +11,7 @@
   source = "English County Songs"
   style = "Folk"
   license = "CC0-1.0"
-  maintainer = "Nigel Holmes"
+  mutopiamaintainer = "HolmesN"
   maintainerEmail = "nigel.holmes@thesaurus.badw.de"
   lastupdated = "2006-12-17"
 

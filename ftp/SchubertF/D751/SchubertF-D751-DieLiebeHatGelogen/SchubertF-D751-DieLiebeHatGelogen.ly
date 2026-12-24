@@ -50,7 +50,7 @@
   source = "Breitkopf & Härtel (1884-1897)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = ""
   publishDate = "2008-10-30"
   mutopiaId = "1587"

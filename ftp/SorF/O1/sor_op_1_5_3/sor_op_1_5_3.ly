@@ -9,7 +9,7 @@
   source = "Golden Music Press/GFA/Frederic Noad facsimile edition"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2004-05-02"

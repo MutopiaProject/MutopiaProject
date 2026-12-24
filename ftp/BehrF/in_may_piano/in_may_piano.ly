@@ -1,6 +1,6 @@
 \header {
   enteredby = 	"John Mamoun"
-  maintainer = 	"John Mamoun"
+  mutopiamaintainer = 	"MamounJ"
   maintainerEmail = "mamounjo@gmail.com"
   title = 	"In May"
   composer =	"Franz Behr (1837-1898)"

@@ -35,7 +35,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft"
   license = "CC-BY-SA-4.0"
-  maintainer = "JD Erickson"
+  mutopiamaintainer = "EricksonJD"
   maintainerEmail = "erickson.jd@gmail.com"
 
   publishDate = "2013-01-22"

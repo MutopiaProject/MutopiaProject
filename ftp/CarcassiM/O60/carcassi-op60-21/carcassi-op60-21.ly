@@ -13,7 +13,7 @@
   % From Boije 94
   date = "1853"
   enteredby = "Glen Larsen"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2013-12-14"

@@ -10,7 +10,7 @@
   source = "Sheet Music from Rev. Charles Lewis Hutchins, Carols Old and Carols New (Boston: Parish Choir, 1916), Carol #415"
   style = "Song"
   license = "CC0-1.0"
-  maintainer = "James Kilfiger"
+  mutopiamaintainer = "KilfigerJ"
   maintainerEmail = "james.kilfiger@gmail.com"
   lastupdated = "2007-01-08"
   publishDate = "2007-01-10"

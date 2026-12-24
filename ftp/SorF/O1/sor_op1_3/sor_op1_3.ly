@@ -23,7 +23,7 @@ Mark Van den Borre <mark@markvdb.be>
   source = "Danish Royal Library early 19th Century edition"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2016-10-24"   %------Javier Ruiz-Alma

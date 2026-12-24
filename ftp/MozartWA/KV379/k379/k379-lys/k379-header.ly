@@ -14,7 +14,7 @@
   source = "Schirmer, 1906, ed. H. Schradieck"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
   lastupdated = "2005-07-12"

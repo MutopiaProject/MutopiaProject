@@ -22,7 +22,7 @@
     source = "Sieber - Paris (XVIIIth century)"
     style = "classical"
     license = "CC0-1.0"
-    maintainer = "M. Leménager"
+    mutopiamaintainer = "LemenagerM"
     instrument =	"Alto"
   }
 

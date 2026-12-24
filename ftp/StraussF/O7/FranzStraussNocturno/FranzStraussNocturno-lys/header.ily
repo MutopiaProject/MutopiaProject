@@ -14,7 +14,7 @@
   date = ""
   source = "UE 1368, 1904"
   style = "Romantic"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.blogspot.com/"
   lastupdated = "2008-05-21"

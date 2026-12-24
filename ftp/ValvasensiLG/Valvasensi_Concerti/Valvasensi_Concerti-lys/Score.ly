@@ -9,7 +9,7 @@
   source = "Brevi concerti ecclesiastici alla romana commodi per cantarsi nel clavicembalo chitarone, over organo con una voce sola accuta ó grave à compiacenza delli cantanti, Venezia, Bartolomeo Magni, 1620"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
 

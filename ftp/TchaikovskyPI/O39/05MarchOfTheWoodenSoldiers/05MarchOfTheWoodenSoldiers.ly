@@ -8,7 +8,7 @@
   source = "Schirmer, 1904"
   license = "CC0-1.0"
   style = "March"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
 
   publishDate = "2015-01-17"
   mutopiaId = "1806"

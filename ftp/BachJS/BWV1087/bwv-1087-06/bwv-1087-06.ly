@@ -25,7 +25,7 @@
   source = "Photocopy of Autograph"
   arranger = "Hajo Dezelski"
   license = "CC-BY-SA-4.0"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2008-06-01"

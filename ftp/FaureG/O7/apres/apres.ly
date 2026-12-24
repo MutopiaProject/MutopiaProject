@@ -14,7 +14,7 @@
   date = "1877"
   source = "Choudens, 1880"
   style = "Romantic"
-  maintainer = "Tak-Shing Chan"
+  mutopiamaintainer = "ChanTS"
   % Updated by Francisco Vila <paconet.org@gmail.com>
   maintainerEmail = "chan12@alumni.usc.edu"
   license = "CC0-1.0"

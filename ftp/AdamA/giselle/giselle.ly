@@ -9,7 +9,7 @@
   source = "New arrangement"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Laurence Sardain"
+  mutopiamaintainer = "SardainLa"
   lastupdated = "2006-12-21"
   title = "Giselle"
   subtitle = "Pas de deux (1er acte)"

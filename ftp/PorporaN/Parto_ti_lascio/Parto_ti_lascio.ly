@@ -10,7 +10,7 @@
   source = "Biblioteca Statale del Monumento Nazionale di Montecassino - IT-FR0084 - 1-A-16"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"
 

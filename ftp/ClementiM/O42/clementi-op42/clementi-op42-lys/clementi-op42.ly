@@ -37,7 +37,7 @@
   mutopiacomposer = "ClementiM"
   mutopiainstrument = "Piano, Pianoforte, Harpsichord, Clavichord"
   style = "Classical"
-  maintainer = "Javier Ruiz-Alma"
+  mutopiamaintainer = "RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma.com"
   license = "CC-BY-SA-4.0"
   lastupdated = "2014-02-17"

@@ -4,7 +4,7 @@
   title = "Стоїть явір над водою"
   composer = "Семен Гулак-Артемовський (1813—1873)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "Hulak-ArtemovskyS"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiatitle = "Stoit yavir nad vodoiu [The maple stands above the water]"

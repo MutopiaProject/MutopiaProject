@@ -15,7 +15,7 @@
 
   style= "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Sven Reichard"
+  mutopiamaintainer = "ReichardS"
 }
 #(set-global-staff-size 17)
 global = {\time 4/4 \key d \major}

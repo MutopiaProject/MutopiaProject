@@ -20,7 +20,7 @@
   source = "Edition Peters"
   style = "Romantic"
 
-  maintainer = "Donald Axel"
+  mutopiamaintainer = "AxelD"
   maintainerEmail = "dax2@tele2adsl.dk"
   lastupdated =  "2014-02-22"
 

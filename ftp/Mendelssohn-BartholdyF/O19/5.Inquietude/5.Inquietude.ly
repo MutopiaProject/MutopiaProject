@@ -15,7 +15,7 @@
   source = "Novello, Ewer & Co., ca 1880"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Neil Puttock"
+  mutopiamaintainer = "PuttockN"
   maintainerEmail = "n.puttock@gmail.com"
   publishDate = "2007-06-19"
   mutopiaId = "989"

@@ -13,7 +13,7 @@
   source = "Edition Peters"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
 
   publishDate = "2014-03-02"

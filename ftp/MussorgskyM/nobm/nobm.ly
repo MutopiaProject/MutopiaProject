@@ -11,7 +11,7 @@
   mutopiacomposer = "MussorgskyM"
   mutopiainstrument = "Piano"
   source = "IMSLP #19990"
-  maintainer = "Robert Clausecker"
+  mutopiamaintainer = "ClauseckerR"
   maintainerEmail = "fuz@fuz.su"
   moreInfo = "Piano arrangement by Konstantin Chernov"
   style = "Romantic"

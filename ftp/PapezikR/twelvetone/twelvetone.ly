@@ -13,7 +13,7 @@
   source = "Original Composition"
   style = "Modern"
   license = "CC-BY-SA-4.0"
-  maintainer = "Karel"
+  mutopiamaintainer = "Karel"
   moreInfo = "Theme of this piece is free for recomposing your own variations."
   publishDate = "2007-08-07"
   mutopiaId = "1018"

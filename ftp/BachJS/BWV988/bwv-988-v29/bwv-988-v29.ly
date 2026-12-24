@@ -30,7 +30,7 @@
   source = "Bach-Gesellschaft Edition 1853 Band 3"
   license = "CC-BY-SA-4.0"
   comment = "Notenverteilung wurde fuer die 2-Systeme optimiert"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2014-08-05"

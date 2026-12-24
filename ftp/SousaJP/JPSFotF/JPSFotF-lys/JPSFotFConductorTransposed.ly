@@ -13,7 +13,7 @@
   source = "John Church, 1908"
   style = "March"
   license = "CC0-1.0"
-  maintainer = "Garrett Fitzgerald"
+  mutopiamaintainer = "FitzgeraldG"
   maintainerEmail = "gfitzger@nyx.net"
   maintainerWeb = "http://blog.donnael.com/"
   publishDate = "2009-05-31"

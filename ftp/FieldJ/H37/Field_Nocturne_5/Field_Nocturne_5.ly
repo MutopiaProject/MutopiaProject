@@ -10,7 +10,7 @@
   source = "Neue Musik-Zeitung, 1889"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Alex Schreiber"
+  mutopiamaintainer = "SchreiberA"
   maintainerEmail = "alexschreiber AT gmx DOT de"
   lastupdated = "2016-10-05"
   moreInfo = "Nocturne No.5 in B-flat major"

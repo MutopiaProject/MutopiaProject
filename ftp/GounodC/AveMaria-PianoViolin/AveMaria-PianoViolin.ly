@@ -8,7 +8,7 @@
   style = "Romantic"
   source = "Heugel, 1856"
 
-  maintainer = "Yann Leprince"
+  mutopiamaintainer = "LeprinceY"
   maintainerEmail = "yann (dot) leprince (at) ylep (dot) fr"
   license = "CC0-1.0"
 

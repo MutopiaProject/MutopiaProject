@@ -18,7 +18,7 @@
   license = "CC0-1.0"
 
   filename = "pathetique-3.ly"
-  maintainer = "Chris Sawer"
+  mutopiamaintainer = "SawerC"
   maintainerEmail = "chris@mutopiaproject.org"
 
   publishDate = "2013-01-08"

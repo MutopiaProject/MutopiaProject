@@ -8,7 +8,7 @@
   source = "Tecla facsimile of 1827 Ricordi edition"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2002-07-31"

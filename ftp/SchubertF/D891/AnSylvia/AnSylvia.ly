@@ -19,7 +19,7 @@
   style = "Classical"
   source = "Unknown"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
 
   publishDate = "2008-10-19"
   mutopiaId = "28"

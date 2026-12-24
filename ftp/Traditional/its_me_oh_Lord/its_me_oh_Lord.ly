@@ -6,7 +6,7 @@
   subsubtitle =""
   source = "New arrangement"
   enteredby = "Simone Brun"
-  maintainer = "Simone Brun"
+  mutopiamaintainer = "BrunS"
   maintainerEmail = "brunsim@gmail.com"
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Voice (SATB)"

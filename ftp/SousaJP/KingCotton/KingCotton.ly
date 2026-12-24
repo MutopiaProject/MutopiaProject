@@ -11,7 +11,7 @@
   date = "1895/July/28"
   source = "The John Church Company"
   style = "March"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
   license = "CC0-1.0"
   lastupdated = "2005-11-20"

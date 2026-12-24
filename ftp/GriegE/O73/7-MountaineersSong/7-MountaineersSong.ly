@@ -14,7 +14,7 @@
   source = "C.F. Peters, 1907"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ted Stanion"
+  mutopiamaintainer = "StanionT"
 
   publishDate = "2009-02-11"
   mutopiaId = "1628"

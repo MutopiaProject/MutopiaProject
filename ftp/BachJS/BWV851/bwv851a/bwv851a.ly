@@ -16,7 +16,7 @@
 
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Davide Castellone"
+  mutopiamaintainer = "CastelloneD"
   mantainerweb = "www.liceonovello.it/Members/kastel"
   maintainerEmail = "davide.castellone@gmail.com"
   lastupdated =	 "2006-06-27"

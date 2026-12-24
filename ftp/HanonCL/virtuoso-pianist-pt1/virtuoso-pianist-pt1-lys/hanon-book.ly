@@ -11,7 +11,7 @@
   mutopiainstrument = "Piano"
   source = "Schirmer, 1900"
   license = "CC-BY-SA-4.0"
-  maintainer = "Steve Taylor and Javier Ruiz-Alma"
+  mutopiamaintainer = "TaylorS, RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma.com"
 
   publishDate = "2015-07-23"

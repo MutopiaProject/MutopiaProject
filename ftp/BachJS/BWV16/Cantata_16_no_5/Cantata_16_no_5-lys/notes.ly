@@ -31,7 +31,7 @@ global = { }
   source = "Hauptmann, 1852. Bach Gesellschaft Volume 2."
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Ben Stewart"
+  mutopiamaintainer = "StewartB"
   maintainerEmail = "benjamin.james.stewart@gmail.com"
 
   publishDate = "2009-09-05"

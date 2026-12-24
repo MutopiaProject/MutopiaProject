@@ -5,7 +5,7 @@
   mutopiainstrument = "Organ"
   mutopiastyle = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Dieter Leber"
+  mutopiamaintainer = "LeberD"
   maintainerEmail = "dieter.leber@gmx.de"
   lastupdated = "2009-06-16"
   source = "http://www.free-scores.com/download-sheet-music.php?pdf=1659"

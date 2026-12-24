@@ -16,7 +16,7 @@
   opus = ""
   lastupdated = "2005-12-11" % 3e dimanche de l'Avent
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   mutopiatitle = "Fugue 5e"
   mutopiacomposer = "RoberdayF"

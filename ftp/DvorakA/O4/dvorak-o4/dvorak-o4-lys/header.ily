@@ -8,7 +8,7 @@
   date = "1887"
   license = "CC0-1.0"
   source = "Berlin: N. Simrock, n.d. Plate 8765 (IMSLP #83137)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "DvorakA"
   mutopiainstrument = "Violin, Piano"

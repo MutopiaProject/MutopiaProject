@@ -13,7 +13,7 @@
   source = "manuscript"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Ludovic Sardain"
+  mutopiamaintainer = "SardainLu"
   maintainerEmail = "ludovicsardain@hotmail.com"
   lastupdated = "2005-02-25"
 

@@ -7,7 +7,7 @@
   source = "Durand et Fils (1904)"
   style = "Modern"
   license = "CC0-1.0"
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
   title = "Première Arabesque"
   subtitle = "des Deux Arabesques"
   composer = "Claude Debussy"

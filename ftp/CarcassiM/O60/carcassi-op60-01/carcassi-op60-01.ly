@@ -19,7 +19,7 @@
   date =               "19th C."
   style =              "Classical"
   license =            "CC0-1.0"
-  maintainer =         "Jeff Covey"
+  mutopiamaintainer =         "CoveyJ"
   maintainerEmail =    "jeff.covey@pobox.com"
 
   publishDate = "2015-08-18"

@@ -12,7 +12,7 @@
   license = "CC0-1.0"
   source = "Reproduction of original edition (1899)"
 
-  maintainer = "Chris Sawer"
+  mutopiamaintainer = "SawerC"
   maintainerEmail = "chris@mutopiaproject.org"
   maintainerWeb = "http://cjsawer.whitewillow.co.uk/"
 

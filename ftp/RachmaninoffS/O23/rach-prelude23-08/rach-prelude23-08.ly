@@ -24,7 +24,7 @@
   style = "Romantic"
   source = "Gutheil, 1904"
 
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
   license = "CC-BY-SA-4.0"
 

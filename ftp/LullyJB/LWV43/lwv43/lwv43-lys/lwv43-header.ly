@@ -8,7 +8,7 @@
   source = "Collection Philidor Laisnée, ca 1690"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Nicolas Sceaux"
+  mutopiamaintainer = "SceauxN"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   lastupdated = "2006-04-30"

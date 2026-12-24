@@ -11,7 +11,7 @@
   mutopiainstrument = "Guitar"
   mutopiatitle = "Etudes, No. 10"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "From section IV of this book which contains 12 studies."
 

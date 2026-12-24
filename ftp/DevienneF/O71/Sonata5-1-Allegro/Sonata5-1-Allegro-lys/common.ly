@@ -16,7 +16,7 @@
   mutopiainstrument = "Oboe and Bassoon"
   style = "Classical"
 
-  maintainer = "Jeremy Visser"
+  mutopiamaintainer = "VisserJ"
   maintainerEmail = "jeremy@visser.name"
 
   publishDate = "2018-06-17"

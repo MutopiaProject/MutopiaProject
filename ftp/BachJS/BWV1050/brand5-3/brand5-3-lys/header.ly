@@ -71,7 +71,7 @@
   style = "Baroque"
   copyright = ##f
   license = "CC0-1.0"
-  maintainer = "Joshua Koo"
+  mutopiamaintainer = "KooJ"
   maintainerEmail = "zz85@users.sourceforge.net"
   lastupdated = "2015-09-27"
 

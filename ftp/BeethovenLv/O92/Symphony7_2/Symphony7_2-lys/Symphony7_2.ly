@@ -24,7 +24,7 @@
   source = "Dover Publications - Litolff Verlag"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2005-08-17"
   version = "2.6.0"
 

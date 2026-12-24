@@ -7,7 +7,7 @@
   style = "Romantic"
   instrument = ""
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   title = "Alice, Where Art Thou."
   subsubtitle = "Transcribed for the pianoforte by Joseph Ascher."

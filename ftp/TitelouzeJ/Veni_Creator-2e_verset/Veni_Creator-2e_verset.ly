@@ -19,7 +19,7 @@
   lastupdated = "2011-09-17"
   % lastupdated = "2005-04-16"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   mutopiatitle = "Veni Creator (2e verset)"
   mutopiacomposer = "TitelouzeJ"

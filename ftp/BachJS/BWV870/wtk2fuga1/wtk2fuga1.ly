@@ -13,7 +13,7 @@
   style = "Baroque"
   source = "Unknown"
   license = "CC0-1.0"
-  maintainer = "Jarle Fagerheim"
+  mutopiamaintainer = "FagerheimJ"
   maintainerEmail = "jarle_fagerheim@yahoo.co.uk"
 
   publishDate = "2013-01-08"

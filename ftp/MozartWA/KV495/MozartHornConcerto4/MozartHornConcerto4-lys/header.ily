@@ -14,7 +14,7 @@
   source = "Score: Leipzig: Ernst Eulenburg, n.d. Edition 797. Plate E.E.6019. Piano: Leipzig: Breitkopf und Härtel, n.d.(ca.1882), plate 15127, E.B. 2564."
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.blogspot.com/"
   lastupdated = "2010-01-09"

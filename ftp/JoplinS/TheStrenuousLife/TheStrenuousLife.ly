@@ -12,7 +12,7 @@
   date = "1902"
   source = "John Stark & Son"
   style = "Jazz"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
   license = "CC0-1.0"
   lastupdated = "2008-09-09"

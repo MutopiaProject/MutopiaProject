@@ -12,7 +12,7 @@
   style = "Hymn"
   mutopiacomposer = "HattonJ"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintaineremail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2004-12-06"
 

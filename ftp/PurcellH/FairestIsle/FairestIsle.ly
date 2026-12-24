@@ -7,7 +7,7 @@
   source = "S.W. (ed.) handwritten"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Sebastian Brosig"
+  mutopiamaintainer = "BrosigS"
   maintainerEmail = "Sebastian.Brosig@gmx.net"
 
   title="Fairest Isle (King Arthur)"

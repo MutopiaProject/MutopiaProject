@@ -24,7 +24,7 @@
   date = "1698"
   source = "fac simile"
 
-  maintainer = "Jean-Marc Legrand"
+  mutopiamaintainer = "LegrandJM"
   publishDate = "2005-08-07"
   mutopiaId = "581"
 }

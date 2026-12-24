@@ -10,7 +10,7 @@
   source = "N. Simrock, 1892"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Aron Fay"
+  mutopiamaintainer = "FayA"
   maintainerEmail = "mutopia.5.uigrad@spamgourmet.com"
   maintainerWeb = "http://www.uigrad.com/mutopia"
 

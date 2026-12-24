@@ -12,7 +12,7 @@
   source = "Unknown"
 
   filename = "original.ly"
-  maintainer = "Tom Harke"
+  mutopiamaintainer = "HarkeT"
   maintainerEmail = "tom.harke@acm.org"
   maintainerWeb = "http://www.cse.ogi.edu/~harke"
 

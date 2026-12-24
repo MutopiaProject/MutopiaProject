@@ -15,7 +15,7 @@
   source = "Mutopia Project"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Ross Keenum"
+  mutopiamaintainer = "KeenumR"
   maintainerEmail = "rosskeenum@gmail.com"
   lastupdated = "2008-10-20"
 

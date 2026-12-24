@@ -22,7 +22,7 @@
   mutopiainstrument = "Recorder duet"
   source = "Der getreue Music-Meister (1728)"
   style = "Baroque"
-  maintainer = "Juanma Perez"
+  mutopiamaintainer = "PerezJ"
   maintainerEmail = "jperezcastrillo@gmail.com"
   maintainerWeb = "http://www.raiztradicional.blogspot.com"
   license = "CC0-1.0"

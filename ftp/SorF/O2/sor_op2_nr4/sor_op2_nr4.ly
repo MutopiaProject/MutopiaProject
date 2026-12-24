@@ -7,7 +7,7 @@
   mutopiainstrument = "Guitar"
   source = "Simrock, Berlin"
   style = "Classical"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2005-08-13"

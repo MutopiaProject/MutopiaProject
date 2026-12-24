@@ -18,7 +18,7 @@
   mutopiainstrument = "Voice and Piano"
   style = "Folk"
   license = "CC-BY-SA-4.0"
-  maintainer = "Erik Sjölund"
+  mutopiamaintainer = "SjolundE"
   maintainerEmail = "erik.sjolund@gmail.com"
 
 

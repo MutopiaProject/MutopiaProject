@@ -13,7 +13,7 @@
   mutopiasource = "Unknown"
   style = "Renaissance"
   license = "CC0-1.0"
-  maintainer = "Dr. G. Roesler"
+  mutopiamaintainer = "RoeslerG"
   maintainerEmail = "groesle@gwdg.de"
 
   publishDate = "2013-03-23"

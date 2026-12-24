@@ -11,7 +11,7 @@
   mutopiaopus = "O 36"
   mutopiainstrument = "Voice (SATB)"
   mutopiastyle = "Romantic"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
 
   publishDate = "2013-02-21"

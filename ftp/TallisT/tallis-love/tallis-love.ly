@@ -13,7 +13,7 @@
   source = "not known"
   license = "CC0-1.0"
   enteredby = "Stan Sanderson"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   mutopiacomposer = "TallisT"
   mutopiainstrument = "Voice (SATB) and Piano"

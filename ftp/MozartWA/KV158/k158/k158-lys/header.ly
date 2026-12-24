@@ -14,7 +14,7 @@
   date = "1773"
   source = "Breitkopf & Hartel"
   style = "Classical"
-  maintainer = "Geoffrey Lehr"
+  mutopiamaintainer = "LehrG"
   maintainerEmail = "jademystery@hotmail.com"
   maintainerWeb = "http://www.emeraldimp.com/home/"
   lastupdated = "2007-03-15"

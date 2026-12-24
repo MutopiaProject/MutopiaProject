@@ -14,7 +14,7 @@
   opus = ""
   lastupdated = "2008-04-04"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Conditor alme siderum (1er verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

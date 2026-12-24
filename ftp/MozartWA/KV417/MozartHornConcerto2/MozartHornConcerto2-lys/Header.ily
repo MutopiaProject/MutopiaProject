@@ -12,7 +12,7 @@
   source = "Breitkopf & Härtel, 1877-1883"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"
   lastupdated = "2006-12-27"

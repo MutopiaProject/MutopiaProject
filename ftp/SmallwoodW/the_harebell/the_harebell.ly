@@ -1,6 +1,6 @@
 \header {
   enteredby = 	"John Mamoun"
-  maintainer = 	"John Mamoun"
+  mutopiamaintainer = 	"MamounJ"
   maintainerEmail = "mamounjo@gmail.com"
   title = 	"The Harebell"
   composer =	"William Smallwood (1831-1897)"

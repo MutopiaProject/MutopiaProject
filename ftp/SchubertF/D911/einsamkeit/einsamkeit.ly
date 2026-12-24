@@ -18,7 +18,7 @@
   source = "Breitkopf & Härtel, 1895"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "L. Sardain"
+  mutopiamaintainer = "SardainL"
   % with some lyric corrections by Roland Goretzki
 
   publishDate = "2013-02-21"

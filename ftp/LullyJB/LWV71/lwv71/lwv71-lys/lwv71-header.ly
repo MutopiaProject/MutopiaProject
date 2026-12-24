@@ -8,7 +8,7 @@
   source="Ballard, Paris, 1686"
   style="Baroque"
   license="CC-BY-4.0"
-  maintainer="Nicolas Sceaux"
+  mutopiamaintainer="SceauxN"
   maintainerEmail="nicolas.sceaux@free.fr"
   maintainerWeb="http://nicolas.sceaux.free.fr"
   publishDate = "2007-10-04"

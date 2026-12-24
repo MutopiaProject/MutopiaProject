@@ -26,7 +26,7 @@
   source = "Leipzig: Breitkopf & Härtel, 1874-82. Plate M.B. 101."
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
 
   mutopiaopus = "Op. 121"

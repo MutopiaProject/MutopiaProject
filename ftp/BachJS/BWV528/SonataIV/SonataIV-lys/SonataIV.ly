@@ -14,7 +14,7 @@
   source = "Neue Bach-Ausgabe BA 5057"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Felix Braun"
+  mutopiamaintainer = "BraunF"
 
   publishDate = "2016-05-03"
   mutopiaId = "780"

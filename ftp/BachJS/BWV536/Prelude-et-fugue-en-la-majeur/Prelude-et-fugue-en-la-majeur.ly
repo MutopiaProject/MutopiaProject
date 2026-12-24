@@ -17,7 +17,7 @@
   opus = "BWV 536"
   lastupdated = "2007-04-07" % Dimanche de Pâques
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Prélude et fugue en la majeur"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

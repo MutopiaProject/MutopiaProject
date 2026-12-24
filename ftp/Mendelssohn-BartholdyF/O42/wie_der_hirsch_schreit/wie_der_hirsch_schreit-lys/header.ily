@@ -7,7 +7,7 @@
   opus = "Op. 42."
   license = "CC0-1.0"
   source = "Leipzig: Breitkopf & Härtel, 1874-1877. Plate M.B. 89. (IMSLP #51802)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiainstrument = "Orchestra"

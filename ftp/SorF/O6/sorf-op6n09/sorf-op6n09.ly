@@ -11,7 +11,7 @@
   mutopiainstrument = "Guitar"
   mutopiatitle = "12 Etudes, No. 9"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2016-08-04"

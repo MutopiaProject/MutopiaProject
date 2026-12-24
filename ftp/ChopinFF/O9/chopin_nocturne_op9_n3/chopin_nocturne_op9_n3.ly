@@ -43,7 +43,7 @@
   style = "Romantic"
   source = "G. Schirmer,1915"
 
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx (at) gmail.com"
   license = "CC-BY-SA-4.0"
 

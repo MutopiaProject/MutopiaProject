@@ -12,7 +12,7 @@
   license = "CC0-1.0"
   source = "Unknown"
 
-  maintainer = "Carter Brey"
+  mutopiamaintainer = "BreyC"
   maintainerEmail = "cbrey@attglobal.net"
   maintainerWeb = "http://www.nyplive.org/music/orchestra/index.cfm?page=profile&personNum=7"
 

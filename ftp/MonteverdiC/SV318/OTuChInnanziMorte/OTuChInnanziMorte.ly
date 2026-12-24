@@ -10,7 +10,7 @@
   poet = "Alessandro Striggio the Younger (1573—1630)"
 
   date = "1607"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "MonteverdiC"
   mutopiainstrument = "Voice (Bass), Reed Organ"
   mutopiapoet = "Alessandro Striggio the Younger"

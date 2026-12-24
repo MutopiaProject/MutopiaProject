@@ -12,7 +12,7 @@
   source = "Cantus Diversi, 1751"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Matt Corks"
+  mutopiamaintainer = "CorksM"
   maintainerEmail = "mvcorks@alumni.uwaterloo.ca"
   lastupdated = "2014-08-03"
   title = "Adeste Fidelis"

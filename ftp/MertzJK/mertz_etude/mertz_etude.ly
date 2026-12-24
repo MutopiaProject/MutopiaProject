@@ -13,7 +13,7 @@
 
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Emre Akbas"
+  mutopiamaintainer = "AkbasE"
   maintainerEmail = "emreakbas@yahoo.com"
 
   publishDate = "2014-02-23"

@@ -15,7 +15,7 @@
   % source = ""
   style = "Hymn"
   license = "CC-BY-SA-4.0"
-  maintainer = "Breizh Partitions"
+  mutopiamaintainer = "BreizhPartitions"
   maintainerEmail = "contact (at) breizh-partitions (dot) fr"
   maintainerWeb = "http://www.breizh-partitions.fr/"
   moreInfo = "Typeset by Breizh Partitions, 2012."

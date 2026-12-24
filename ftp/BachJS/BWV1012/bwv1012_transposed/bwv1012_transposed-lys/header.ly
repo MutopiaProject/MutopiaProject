@@ -9,7 +9,7 @@
   arrangement = "Hajo Dezelski"
   style = "Baroque"
   source = "Bach-Gesellschaft Edition 1879 Band 27"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerWeb = "http://www.roxele.de/"
   maintainerEmail = "dl1sdz (at) gmail.com"
 

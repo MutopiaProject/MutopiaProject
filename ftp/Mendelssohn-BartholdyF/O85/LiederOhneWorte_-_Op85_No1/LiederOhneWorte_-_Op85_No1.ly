@@ -14,7 +14,7 @@
   source = "Breitkopf & Härtel, 1874-1877"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ryan Prince"
+  mutopiamaintainer = "PrinceR"
   maintainerEmail = "rprincerp@gmail.com"
   moreInfo = "This file was created from a public domain scan of the work. The source is located in the Petrucci Music Library, http://imslp.org/."
 

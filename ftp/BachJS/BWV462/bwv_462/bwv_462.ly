@@ -40,7 +40,7 @@
   style = "Baroque"
   source = "Franz Wullner edition, 1893 (on IMSLP)"
 
-  maintainer = "David McNamara"
+  mutopiamaintainer = "McNamaraD"
   maintainerEmail = "mapadofu@github"
   license = "CC0-1.0"
 

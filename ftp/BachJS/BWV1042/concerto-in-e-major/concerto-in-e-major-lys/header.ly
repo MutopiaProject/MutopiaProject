@@ -16,7 +16,7 @@ source =            "Bach Gesellschaft zu Leipzig, 1874"
 style =             "Baroque"
 license =         "CC0-1.0"
 
-maintainer =       "David Chan"
+mutopiamaintainer =       "ChanD"
 maintainerEmail =  "davidchan@sheetmusic.org.uk"
 maintainerWeb =    "http://www.sheetmusic.org.uk/"
 moreInfo =         "When this music was last updated, the maintainer could not locate an out-of-copyright piano accompaniment. If anyone would be willing to submit such an arrangement to Mutopia, the world will be very grateful."

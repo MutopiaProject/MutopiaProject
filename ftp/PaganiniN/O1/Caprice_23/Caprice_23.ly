@@ -19,7 +19,7 @@
   source = "Milan: Gio. Ricordi"
   style = "Romantic"
   enteredby = "Samuel Rummel"
-  maintainer = "Samuel Rummel"
+  mutopiamaintainer = "RummelS"
   lastupdated = "2015-03-07"
 
   publishDate = "2015-03-25"

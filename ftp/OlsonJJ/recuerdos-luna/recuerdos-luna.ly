@@ -16,7 +16,7 @@
   %            o_
   %       (\___\/_____/)
   %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
-  maintainer = "Jeffrey Olson & Dennis Burns"
+  mutopiamaintainer = "OlsonJ, BurnsD"
   maintainerEmail = "gmail's jjocanoe & boldersounds.com's dennis"
   license = "CC0-1.0"
 

@@ -14,7 +14,7 @@
   opus = ""
   lastupdated = "2008-03-05"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Annue Christe (2e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

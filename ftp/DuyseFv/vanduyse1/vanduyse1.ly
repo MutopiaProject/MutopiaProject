@@ -33,7 +33,7 @@
   mutopiainstrument = "SATB and Harmonium"
   date = "1891-08-25"
   license = "CC-BY-SA-4.0"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
   lastupdated = "2009-10-14"
   title =   "6 Oude Nederlandsche Liederen"

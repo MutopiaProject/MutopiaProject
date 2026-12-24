@@ -10,7 +10,7 @@
   source = "See the collection's information page"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Han-Wen Nienhuys"
+  mutopiamaintainer = "NienhuysHW"
   maintainerEmail = "hanwen@xs4all.nl"
 
   opus = "K.V. 487"

@@ -24,7 +24,7 @@
   source = "Edition Peters"
   style = "Romantic"
 
-  maintainer = "Donald Axel"
+  mutopiamaintainer = "AxelD"
   maintainerEmail = "dax2@tele2adsl.dk"
 
   publishDate = "2013-03-23"

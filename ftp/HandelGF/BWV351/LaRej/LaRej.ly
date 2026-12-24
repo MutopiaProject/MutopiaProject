@@ -17,7 +17,7 @@
   mutopiacomposer = "HandelGF"
   mutopiainstrument = "Trumpet, Organ/Piano"
   style = "Baroque"
-  maintainer = "Cyprien Lecourt"
+  mutopiamaintainer = "LecourtC"
 
   license = "CC0-1.0"
   publishDate = "2017-11-24"

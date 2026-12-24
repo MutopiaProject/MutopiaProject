@@ -10,7 +10,7 @@
   source = "Schirmer, 1895"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Alex O'S"
+  mutopiamaintainer = "OSA"
   maintainerEmail = "erichstroheim@gmail.com"
   lastupdated = "2005-11-22"
 

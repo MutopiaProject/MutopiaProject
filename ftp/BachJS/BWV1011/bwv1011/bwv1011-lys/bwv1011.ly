@@ -14,7 +14,7 @@
   mutopiainstrument = "Cello"
   source = "Werner Icking"
   style = "Baroque"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
   maintainerWeb = "http://www.roxele.de/"
   lastupdated = "2017-11-28"

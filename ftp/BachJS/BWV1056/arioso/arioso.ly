@@ -179,7 +179,7 @@ pianolefthand = \relative c {
     mutopiacomposer = "BachJS"
     mutopiainstrument = "Cello, Piano"
     source = "Schirmer, 1915"
-    maintainer = "Hermógenes Hebert Pereira Oliveira"
+    mutopiamaintainer = "PereiraOliveiraHH"
 
     mutopiaopus = "BWV 1056"
     style = "Baroque"

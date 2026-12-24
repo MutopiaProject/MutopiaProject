@@ -31,7 +31,7 @@
   source = "Joseffy Edition"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Bruce J Keeler"
+  mutopiamaintainer = "KeelerBJ"
   maintainerEmail = "bruce@gridpoint.com"
   lastupdated = "2016-10-17"
 

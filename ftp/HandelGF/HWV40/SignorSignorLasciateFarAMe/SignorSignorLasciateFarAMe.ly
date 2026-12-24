@@ -26,7 +26,7 @@
   composer = "George Frideric Handel (1685-1759)"
   arranger = "Ernst Victor Wolff (1889-1960)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "HandelGF"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiatitle = "Signor, Signor, lasciate far a me (Serse)"

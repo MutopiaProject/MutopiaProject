@@ -36,7 +36,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft, 1853"
   license = "CC-BY-SA-4.0"
-  maintainer = "JD Erickson"
+  mutopiamaintainer = "EricksonJD"
   maintainerEmail = "erickson.jd@gmail.com"
   moreInfo = "From the “Little Clavier Book for Wilhelm Friedemann Bach”."
   publishDate = "2007-05-20"

@@ -14,7 +14,7 @@
   source = "Transcribed"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Shamim Mohamed"
+  mutopiamaintainer = "MohamedS"
   maintainerEmail = "shamim-mu@languid.org"
   maintainerWeb = "http://www.drones.com"
   moreInfo = "Transcribed by the maintainer for the Trumpet, although it can probably be played on practically any instrument. Originally composed for harpsichord/voice."

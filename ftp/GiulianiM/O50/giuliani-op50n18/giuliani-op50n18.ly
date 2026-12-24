@@ -11,7 +11,7 @@
   source            = "Statens musikbibliotek - The Music Library of Sweden"
   style             = "Classical"
   license           = "CC-BY-4.0"
-  maintainer        = "Stephen Rhen"
+  mutopiamaintainer = "RhenS"
   maintainerEmail   = "srhen@verizon.net"
   publishDate = "2008-03-05"
   mutopiaId = "1346"
@@ -22,7 +22,7 @@
   opus            = "Opus 50"
   piece           = "No. 18"
   meter           = "Allegretto"
-  maintainer      = "Stephen Rhen"
+  mutopiamaintainer = "RhenS"
   maintainerEmail = "srhen@verizon.net"
 }
 

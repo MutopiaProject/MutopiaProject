@@ -43,7 +43,7 @@ midifermata = {\cadenzaOn \tag #'midiOnly {s4.} \cadenzaOff}
   style = "Classical"
   source = "New York: G. Schirmer Inc."
   % IMSLP408843-PMLP03048-beethovenfidelioschirmeroperavocalscore.pdf
-  maintainer = "Alexander Brock"
+  mutopiamaintainer = "BrockA"
   maintainerEmail = "alexander@lunar-orbit.de"
 
   license = "CC-BY-SA-4.0"

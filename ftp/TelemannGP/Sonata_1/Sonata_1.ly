@@ -14,7 +14,7 @@
   source = "Nouvelle Édition gravée par Joseph-Louis Renou. À Paris"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Laurent Claessens"
+  mutopiamaintainer = "ClaessensL"
   maintainerEmail = "moky.math@gmail.com"
   maintainerWeb = "http://student.ulb.ac.be/~lclaesse/"
   lastupdated = "2006-12-16"

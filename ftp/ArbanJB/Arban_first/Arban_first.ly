@@ -11,7 +11,7 @@
   source = "Fischer, 1893"
   style = "Technique"
   license = "CC0-1.0"
-  maintainer = "Michael Firbank"
+  mutopiamaintainer = "FirbankM"
   maintainerEmail = "mjfirbank @ gmail (dot) com"
 
   publishDate = "2013-06-16"

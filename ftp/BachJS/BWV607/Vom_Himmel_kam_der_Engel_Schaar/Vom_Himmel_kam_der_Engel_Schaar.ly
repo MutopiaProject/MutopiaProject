@@ -16,7 +16,7 @@
   license = "CC-BY-SA-4.0"
   source = "J.S. Bach, 2e cahier de chorals variés, n° 9, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils. et Bach-Gesellschaft Edition, band 25, 1878"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Vom Himmel kam der Engel Schaar"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"
