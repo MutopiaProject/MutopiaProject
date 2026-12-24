@@ -281,7 +281,7 @@ rightHandLower = \relative {
   | r8 <gs e'> q q <gs b e> q
   | s2.
   | r8 <cs, as'> q q q q
-  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' ^(
+  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' (
   \unHideNotes \stemDown s s4.
   | r8 <as fs'>8 q <as cs fs> q q )
 
