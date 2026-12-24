@@ -31,7 +31,7 @@ Define the following commands:
 
 Example:
 
-  \version "2.11.36"
+  \version "2.26.0"
 
   \header {
     title = "Le Titre"
@@ -53,7 +53,7 @@ Example:
 
   %% Table of contents
   \pageBreak
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
 
   %% 1st Chapter
   \chapter "Acte Premier"
@@ -111,18 +111,8 @@ Example:
           (group-by-2 (string->list lower-case-accented-string) (list)))
          (upper-case-accented-chars
           (group-by-2 (string->list upper-case-accented-string) (list))))
-     (set! string-upper-case
-           (lambda (str)
-             (define (replace-chars str froms tos)
-               (if (null? froms)
-                   str
-                   (replace-chars (regexp-substitute/global #f (car froms) str
-                                                            'pre (car tos) 'post)
-                                  (cdr froms)
-                                  (cdr tos))))
-             (string-upcase (replace-chars str
-                                           lower-case-accented-chars
-                                           upper-case-accented-chars))))
+     ;; Guile 2 and later upcase accented letters themselves
+     (set! string-upper-case string-upcase)
      (set! accented-char-upper-case?
            (lambda (char1 char2)
              (member (string char1 char2) upper-case-accented-chars string=?)))
@@ -183,21 +173,21 @@ Example:
 %%%
 \paper {
   bookTitleMarkup = \markup \when-property #'header:title \column {
-  \vspace #6
+  \combine \null \vspace #6
   \fill-line { \fontsize #8 \italic \fromproperty #'header:composer
 }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #8 \italic \fromproperty #'header:poet }
-\vspace #6
+\combine \null \vspace #6
 \fill-line { \fontsize #10 \fromproperty #'header:title }
-\vspace #6
-\fill-line { \postscript #"-20 0 moveto 40 0 rlineto stroke" }
-\vspace #6
+\combine \null \vspace #6
+\fill-line { \postscript "-20 0 moveto 40 0 rlineto stroke" }
+\combine \null \vspace #6
 \fill-line { \fontsize #5 \fromproperty #'header:date }
-\vspace #1
+\combine \null \vspace #1
 \fill-line {
   \when-property #'header:arrangement \column {
-    \vspace #5
+    \combine \null \vspace #5
     \fill-line { \fontsize #3 \fromproperty #'header:arrangement }
   }
 }
@@ -217,9 +207,9 @@ scoreTitleMarkup = \markup \null
                                         default))))
 \paper {
   tocTitleMarkup = \markup \column {
-    \vspace #2
+    \combine \null \vspace #2
     \fontsize #6 \fill-line { \paper-prop #'tocTitle "TABLE OF CONTENTS" }
-    \vspace #2
+    \combine \null \vspace #2
   }
   tocPieceMarkup = \markup \fill-line {
     \line-width-ratio #0.7 \fill-line {
@@ -231,9 +221,9 @@ scoreTitleMarkup = \markup \null
     \fill-line { \fromproperty #'toc:text }
   }
   tocChapterMarkup = \markup \large \italic \column {
-    \vspace #1
+    \combine \null \vspace #1
     \fontsize #2 \fill-line { \fromproperty #'toc:text }
-    \vspace #1
+    \combine \null \vspace #1
   }
 }
 
@@ -300,20 +290,20 @@ scoreTitleMarkup = \markup \null
              (set! odd-label-header-table
                    (cons (list label text display-1st)
                          odd-label-header-table))
-             (collect-music-for-book parser
-                                     (make-music 'Music
-                                                 'page-marker #t
-                                                 'page-label label)))))
+             (collect-music-for-book
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label)))))
    (set! add-even-page-header-text
          (lambda (parser text display-1st)
            (let ((label (gensym "header")))
              (set! even-label-header-table
                    (cons (list label text display-1st)
                          even-label-header-table))
-             (collect-music-for-book parser
-                                     (make-music 'Music
-                                                 'page-marker #t
-                                                 'page-label label))))))
+             (collect-music-for-book
+              (make-music 'Music
+                          'page-marker #t
+                          'page-label label))))))
 
 #(define-markup-command (odd-header layout props) ()
    (header-markup-aux layout props #t))
@@ -330,24 +320,24 @@ scoreTitleMarkup = \markup \null
 %%% Utilities for adding (no-)page breaks, toplevel markups
 %%%
 #(define (add-page-break parser)
-   (collect-music-for-book parser
-                           (make-music 'Music
-                                       'page-marker #t
-                                       'line-break-permission 'force
-                                       'page-break-permission 'force)))
+   (collect-music-for-book
+    (make-music 'Music
+                'page-marker #t
+                'line-break-permission 'force
+                'page-break-permission 'force)))
 
 #(define (add-no-page-break parser)
-   (collect-music-for-book parser
-                           (make-music 'Music
-                                       'page-marker #t
-                                       'page-break-permission 'forbid)))
+   (collect-music-for-book
+    (make-music 'Music
+                'page-marker #t
+                'page-break-permission 'forbid)))
 
 #(define (add-toplevel-markup parser text)
-   (collect-scores-for-book parser (list text)))
+   (collect-scores-for-book (list text)))
 
 #(define (add-toc-item parser markup-symbol text)
-   (collect-music-for-book parser
-                           (add-toc-item! markup-symbol text)))
+   (collect-music-for-book
+    (add-toc-item! markup-symbol text)))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Rehearsal numbers
@@ -366,8 +356,8 @@ scoreTitleMarkup = \markup \null
            (format #f "~a-~a" major-number minor-number))))
 
 #(define-public (add-rehearsal-number parser)
-   (collect-scores-for-book parser
-                            (list (markup #:huge #:bold (rehearsal-number)))))
+   (collect-scores-for-book
+    (list (markup #:huge #:bold (rehearsal-number)))))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Commands
@@ -378,50 +368,13 @@ scoreTitleMarkup = \markup \null
 #(define *use-rehearsal-numbers* (make-parameter #f))
 
 useRehearsalNumbers =
-#(define-music-function (parser location use-numbers) (boolean?)
+#(define-music-function (use-numbers) (boolean?)
    (*use-rehearsal-numbers* use-numbers)
    (make-music 'Music 'void #t))
 
 bookTitle =
-#(define-music-function (parser location title) (string?)
+#(define-music-function (title) (string?)
    (*book-title* title)
-   (make-music 'Music 'void #t))
-
-chapter =
-#(define-music-function (parser location title) (string?)
-   (increase-rehearsal-major-number)
-   (add-page-break parser)
-   (add-toc-item parser 'tocChapterMarkup title)
-   (add-even-page-header-text parser (string-upper-case (*book-title*)) #f)
-   (add-odd-page-header-text parser (string-upper-case title) #f)
-   (add-toplevel-markup parser (markup #:chapter-title (string-upper-case title)))
-   (add-no-page-break parser)
-   (make-music 'Music 'void #t))
-
-section =
-#(define-music-function (parser location title) (string?)
-   (add-toc-item parser 'tocSectionMarkup title)
-   (add-toplevel-markup parser (markup #:section-title (string-upper-case title)))
-   (add-no-page-break parser)
-   (make-music 'Music 'void #t))
-
-piece =
-#(define-music-function (parser location title) (markup?)
-   (add-toc-item parser 'tocPieceMarkup title)
-   (add-no-page-break parser)
-   (if (*use-rehearsal-numbers*)
-       (add-toplevel-markup parser (markup #:rehearsal-number (rehearsal-number))))
-   (add-no-page-break parser)
-   (make-music 'Music 'void #t))
-
-titledPiece =
-#(define-music-function (parser location title) (markup?)
-   (add-toc-item parser 'tocPieceMarkup title)
-   (if (*use-rehearsal-numbers*)
-       (add-toplevel-markup parser
-                            (markup #:piece-title-with-number (rehearsal-number) (string-upper-case title)))
-       (add-toplevel-markup parser (markup #:piece-title (string-upper-case title))))
-   (add-no-page-break parser)
    (make-music 'Music 'void #t))
 
 #(define-markup-command (chapter-title layout props title) (markup?)
@@ -449,3 +402,40 @@ titledPiece =
                      (markup #:rehearsal-number number
                              #:hspace 1
                              #:huge title)))
+
+chapter =
+#(define-music-function (title) (string?)
+   (increase-rehearsal-major-number)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocChapterMarkup title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*book-title*)) #f)
+   (add-odd-page-header-text (*parser*) (string-upper-case title) #f)
+   (add-toplevel-markup (*parser*) (markup #:chapter-title (string-upper-case title)))
+   (add-no-page-break (*parser*))
+   (make-music 'Music 'void #t))
+
+section =
+#(define-music-function (title) (string?)
+   (add-toc-item (*parser*) 'tocSectionMarkup title)
+   (add-toplevel-markup (*parser*) (markup #:section-title (string-upper-case title)))
+   (add-no-page-break (*parser*))
+   (make-music 'Music 'void #t))
+
+piece =
+#(define-music-function (title) (markup?)
+   (add-toc-item (*parser*) 'tocPieceMarkup title)
+   (add-no-page-break (*parser*))
+   (if (*use-rehearsal-numbers*)
+       (add-toplevel-markup (*parser*) (markup #:rehearsal-number (rehearsal-number))))
+   (add-no-page-break (*parser*))
+   (make-music 'Music 'void #t))
+
+titledPiece =
+#(define-music-function (title) (markup?)
+   (add-toc-item (*parser*) 'tocPieceMarkup title)
+   (if (*use-rehearsal-numbers*)
+       (add-toplevel-markup (*parser*)
+                            (markup #:piece-title-with-number (rehearsal-number) (string-upper-case title)))
+       (add-toplevel-markup (*parser*) (markup #:piece-title (string-upper-case title))))
+   (add-no-page-break (*parser*))
+   (make-music 'Music 'void #t))

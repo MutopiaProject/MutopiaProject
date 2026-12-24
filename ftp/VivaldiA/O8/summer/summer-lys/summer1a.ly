@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrimoSummerOne =  {
   \key g \minor
   \clef violin
@@ -60,16 +60,14 @@ ViolinoPrimoSummerOne =  {
   \mark "C"
   R4.*12
   \relative g'' {
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
-    \times 2/3 {
+    \tupletSpan 8
+    \tuplet 3/2 {
       bes16_"Piano"[( c d]) 	bes[( c d]) 	bes[( c d]) |
     }
     bes4 r8 |
     R4.*5 |
     \mark "D"
-    #(override-auto-beam-setting '(end 1 24 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 24 3 8) 2 8)
-    \times 2/3 {
+    \tuplet 3/2 {
       bes16_"Piano" ( c  d)	bes ( c  d)	bes ( c  d) |
       a ( bes  c)	a ( bes  c) 	a ( bes  c) |
       bes16 ( c  d)	bes ( c  d)	bes ( c  d) |  % 80
@@ -83,8 +81,6 @@ ViolinoPrimoSummerOne =  {
     g16._"Pianissimo" a32 g16. a32 g16. a32 |
     f16._"Piano" g32 f16. g32 f16. g32 |
     f16._"Pianissimo" g32 f16. g32 f16. g32 |
-    #(override-auto-beam-setting '(end 1 32 3 8) 1 8)
-    #(override-auto-beam-setting '(end 1 32 3 8) 2 8)
     f32_"Forte"^"Venti" d' c bes	a d c bes	a g f e |  % 90
     f a g f 	e a g f 	e! d cis b |
     a g f d 	f g a f 	a b cis a |

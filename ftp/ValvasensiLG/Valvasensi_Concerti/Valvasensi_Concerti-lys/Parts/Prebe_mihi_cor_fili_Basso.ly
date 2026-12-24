@@ -4,7 +4,7 @@
   \key a \minor
   \clef bass
   \relative c {
-    \set Score.measureLength = #(ly:make-moment 4 2)
+    \set Score.measureLength = #4/2
     a2. h8 c d2 a |
     e'2. e8 f g1 |
     c,4 e d2 e a, |
@@ -14,13 +14,13 @@
     d2 g, d'4 a8 a h2 |
     d2. e4 d2 d |
     cis d a d |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     cis d g,1 d' |
-    \set Score.measureLength = #(ly:make-moment 4 2)
+    \set Score.measureLength = #4/2
     f2. f4 f4 c8 d a2 |
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     d1 g f |
-    \set Score.measureLength = #(ly:make-moment 4 2)
+    \set Score.measureLength = #4/2
     e2 d g,1 |
     h4 c8 d e2 e2. h4 |
     d2 a c2. d4 |
@@ -43,11 +43,11 @@
     d2 d a2. d4 |
     d2. d4 c2. c4 |
     b2 a a b4 g |
-    \set Score.measureLength = #(ly:make-moment 4 4)
+    \set Score.measureLength = #4/4
     d'1 |
     h4 a d2 |
     e1 |
-    \set Score.measureLength = #(ly:make-moment 5 1)
+    \set Score.measureLength = 5
     e a,\longa |
     \bar "|."
   }

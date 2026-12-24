@@ -1,17 +1,16 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 clarinetThirdMov =  \relative g'' {
   \key c \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
-    g4
+    g4\f
     | g2(  f4)
     | e(  c) d-.\p
     | e-. e(  f)
@@ -69,7 +68,7 @@ clarinetThirdMov =  \relative g'' {
   \break
 
   \repeat volta 2 {
-    c8[(\parentP e]
+    c8[(-\parenthesize \p e]
     |  g[ e]  c'4)  g8[( e]
     |  d[ f]  a4)  f8[( d]
     |  c[ b e d g  f)]
@@ -79,7 +78,7 @@ clarinetThirdMov =  \relative g'' {
 
 %%% 80
     | R2.
-    | r4 r \times 2/3 {  d,,8[( a f] }
+    | r4 r \tuplet 3/2 {  d,,8[( a f] }
     |   a8)[ d-. f-. a-. d-. f-.]
     |  a[( g f e f  d)]
     | c2(  e8[  d)]
@@ -115,7 +114,7 @@ clarinetThirdMov =  \relative g'' {
     |  g[ e]  c'4)  g8[( e]
     |  d![ f]  a4) r
     | R2.
-    | r4 r \times 2/3 {  d,,8[( a f] }
+    | r4 r \tuplet 3/2 {  d,,8[( a f] }
     |   a8)[ d-.f-. a-. d-. f-.]
     | a4 r  e,,8[ g]
     |  c[ e g c]  e[ g]

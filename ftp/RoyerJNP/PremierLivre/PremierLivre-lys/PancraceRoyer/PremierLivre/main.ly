@@ -24,7 +24,7 @@
 
   %% Table of contents
   \markup \vspace #6
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
   \markup \vspace #10
 }
 
@@ -98,7 +98,6 @@
   \includeScore "LaSensible"
 }
 \bookpart {
-  \paper { page-count = 1 }
   \piece "La Marche des Scythes"
   \includeScore "LaMarcheDesScythes"
 }

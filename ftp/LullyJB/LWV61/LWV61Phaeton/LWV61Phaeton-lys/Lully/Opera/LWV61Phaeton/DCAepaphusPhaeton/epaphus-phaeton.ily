@@ -45,7 +45,7 @@ fad' ( mi'2 )|
 re'4 \epaphusMark r8 re'16 re' fad8 fad si si16 si |
 sold4 r8 si16 si mi'8 mi'16 sold |
 la8 la fad re mi mi |
-la,2 \once \override Score.MetronomeMark #'X-offset = #8 \phaetonMark \tempo "Gai" la4 |\noBreak
+la,2 \once \override Score.MetronomeMark.X-offset = #8 \phaetonMark \tempo "Gai" la4 |\noBreak
 la si dod' |
 re' re' re' |
 si si mi' |

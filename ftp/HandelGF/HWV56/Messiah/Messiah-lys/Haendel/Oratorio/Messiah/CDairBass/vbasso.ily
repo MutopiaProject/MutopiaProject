@@ -158,5 +158,5 @@ la4 si8 [ la sold fad ]|
 dod'4. \melismaEnd dod8 dod4 |
 R2. |
 fad4 si2 |
-\times 2/3 { la8[\melisma sold fad] } dod4.\melismaEnd dod8 |
+\tuplet 3/2 { la8[\melisma sold fad] } dod4.\melismaEnd dod8 |
 fad2 re4 |

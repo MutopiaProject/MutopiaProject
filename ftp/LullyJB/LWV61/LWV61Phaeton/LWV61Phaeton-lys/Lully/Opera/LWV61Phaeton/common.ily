@@ -11,41 +11,41 @@
 
 
 theoneMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Théone"))
 
 libyeMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Libye"))
 
 phaetonMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "Phaéton"))
 
 clymeneMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbas-dessus" "Clymène"))
 
 proteeMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse-taille" "Protée"))
 
 tritonMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "Triton"))
 
 epaphusMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse-taille" "Épaphus"))
 
 meropsMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Merops"))
 
 soleilMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vhaute-contre" "Le Soleil"))
 
 jupiterMark =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (make-character-mark "vbasse" "Jupiter"))

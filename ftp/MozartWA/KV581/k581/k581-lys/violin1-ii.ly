@@ -1,17 +1,16 @@
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
-#(ly:set-option 'old-relative)
 
 violinISecondMov =  \relative fis' {
   \key d \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 
-  \LowerText  fis8[(_\markup { \dynamic p \italic { con sordino } }
+  fis8[(\p_\markup { \italic { con sordino } }
   d fis d fis  d)]
   | g[( d g d g  d)]
   | g[( e  g) g( fis  e)]
@@ -40,7 +39,7 @@ violinISecondMov =  \relative fis' {
   | a,8 e''4(  d16[ cis]  b[ a g  b)]
   | b[( a g  fis)] fis4 r
   | a8[( d cis g fis  b)]
-  | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
+  | a[ << e16.( { s16 s32\turn } >> fis32] a8 g4  fis8) ~
   | fis32[( b a g]  fis[ a g  e)]
   <<
     { d4(  fis8[ e16.  d32)] }
@@ -61,15 +60,15 @@ violinISecondMov =  \relative fis' {
   | r4 r32  cis,,[( dis eis]  fis[ gis a b]
   cis[ dis eis fis]  eis[ fis eis  fis)]
   | b,4 ~  b8.[ \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     cis32[ b ais b]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   cis16]
   d8.[ \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e32[ d cis d]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   e16]
   | fis8[( a gis fis e  d)]
@@ -83,8 +82,8 @@ violinISecondMov =  \relative fis' {
   | a4 r r
   | b'2.(
   | a
-  | g
-  | g,2) r4
+  | g\<
+  | g,2)\f r4
 
 %%% 50
   | R2.
@@ -116,30 +115,30 @@ violinISecondMov =  \relative fis' {
   | a,8 e''4(  d16[  cis)]  b[( a g  b)]
   | b[( a g  fis)] fis4 r
   | a8[( d cis g fis  b)]
-  | a[ \raiseScript e16.(\turn fis32] a8 g4  fis8) ~
+  | a[ << e16.( { s16 s32\turn } >> fis32] a8 g4  fis8) ~
   | fis32[( b a g]  fis[ a g  e)]
   << { d4(  fis8[ e16.  d32)] } \\ { s8 \lowerScript s8\turn s4 } >>
-  | \times 2/3 {
+  | \tuplet 3/2 {
     d16[ a'( g]  fis[ e  d)] r  g[( fis]  e[ d  cis)]
     r  fis[( e]  d[ cis  b)]
   } \noTupletNum
-  | \times 2/3 {
+  | \tuplet 3/2 {
     r16  e[( d]  cis[ b  a)]  g[( fis e]  d[ cis  b)]
     a[( cis e]  g[ fis  d')]
   }
-  | \times 2/3 {
+  | \tuplet 3/2 {
     r16  e,[( g]  b[ g  e)] r  d[( fis]  a[ fis  d)]
     r  cis[( e]  g[ e  cis)]
   }
-  | \times 2/3 {
+  | \tuplet 3/2 {
     d16[( fis a]  d[ cis  d)]  d,[( fis a]
     d[ cis  d)]  d,[( fis a]  c[ b  c)]
   }
-  | \times 2/3 {
+  | \tuplet 3/2 {
     d,16[( fis a]  b[ a  b)]  d,[( fis g]  bes[ a  bes)]
     d,[( fis g]  a[ g  a)]
   }
-  | \times 2/3 {
+  | \tuplet 3/2 {
     b,!16[( d f]  gis[ f  d)]  bes[( cis! e]  g[ e  cis)]
     a[( cis d]  fis[ d  fis)]
   } \tupletNum

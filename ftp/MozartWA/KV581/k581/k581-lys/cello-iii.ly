@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 celloThirdMov =  \relative a, {
   \key a \major
   \clef bass
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 
   \repeat volta 2 {
     a4\f
@@ -174,11 +173,11 @@ celloThirdMov =  \relative a, {
     | cis r r
     | d r r
     | R2.*3
-    | d'4(\rf  e) r
+    | d'4(\rfz  e) r
     | R2.
 
 %%% 120
-    | e4(\rf  fis) r
+    | e4(\rfz  fis) r
     | R2.
     | d,2.\p
     | e4 e e

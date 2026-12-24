@@ -11,14 +11,14 @@
 }
 \paper {
   tocTitle = "CONTENTS"
-  #(define page-breaking (cond ((eqv? #f (ly:get-option 'part)) ly:optimal-breaking)
-                               ((memq (ly:get-option 'part) '(vocal vocal-keyboard)) ly:optimal-breaking)
-                               (else ly:page-turn-breaking)))
 }
 
-#(set-global-staff-size (cond ((eqv? #f (ly:get-option 'part)) 14)
-                              ((memq (ly:get-option 'part) '(vocal vocal-keyboard keyboard)) 16)
-                              (else 18)))
+#(set-global-staff-size
+  (let* ((part (ly:get-option 'part))
+         (part (if (string? part) (string->symbol part) part)))
+    (cond ((eqv? #f part) 14)
+          ((memq part '(vocal vocal-keyboard keyboard)) 16)
+          (else 18))))
 #(ly:set-option 'non-incipit #t)
 #(ly:set-option 'use-rehearsal-numbers #t)
 
@@ -44,34 +44,34 @@
                    )
 
 part=
-#(define-music-function (parser location act-title) (string?)
+#(define-music-function (act-title) (string?)
    (increase-rehearsal-major-number)
-   (add-page-break parser)
-   (add-toc-item parser 'tocActMarkup act-title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
+   (add-page-break (*parser*))
+   (add-toc-item (*parser*) 'tocActMarkup act-title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
    (*act-title* act-title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a" (string-upper-case (*act-title*)))
     #f)
-   (add-toplevel-markup parser
+   (add-toplevel-markup (*parser*)
                         (markup #:act (string-upper-case act-title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 partNoBreak=
-#(define-music-function (parser location act-title) (string?)
+#(define-music-function (act-title) (string?)
    (increase-rehearsal-major-number)
-   (add-toc-item parser 'tocActMarkup act-title)
-   (add-even-page-header-text parser (string-upper-case (*opus-title*)) #f)
+   (add-toc-item (*parser*) 'tocActMarkup act-title)
+   (add-even-page-header-text (*parser*) (string-upper-case (*opus-title*)) #f)
    (*act-title* act-title)
    (add-odd-page-header-text
-    parser
+    (*parser*)
     (format #f "~a" (string-upper-case (*act-title*)))
     #f)
-   (add-toplevel-markup parser
+   (add-toplevel-markup (*parser*)
                         (markup #:act (string-upper-case act-title)))
-   (add-no-page-break parser)
+   (add-no-page-break (*parser*))
    (make-music 'Music 'void #t))
 
 fineMark = { \dacapoOverrides \mark \markup \right-align \italic Fine. }

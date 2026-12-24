@@ -1,29 +1,26 @@
 % -*- mode: LilyPond-mode ; coding: utf-8 -*-
-\version "2.12.3"
+\version "2.26.0"
 \include "italiano.ly"
-fu = \override Fingering #'direction = #UP
-fd = \override Fingering #'direction = #DOWN
+fu = \override Fingering.direction = #UP
+fd = \override Fingering.direction = #DOWN
 
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-offf = {\once \override Fingering #'extra-offset = #'( -1.5 . 3 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
-
-a = \rtoe
-q = \lheel
+ot = {\once \override TextScript.extra-offset = #'( 0 . 1 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+offf = {\once \override Fingering.extra-offset = #'( -1.5 . 3 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
 
 global = {
-  \key sol \minor   %\override Score.Fingering #'color = #white
-  \override Score.Fingering #'font-size = #-3
+  \key sol \minor   %\override Score.Fingering.color = #white
+  \override Score.Fingering.font-size = #-3
 }
 e = {
-  % \once \override TextScript #'color = #white
-  \once \override TextScript #'font-size = #1
-  \override TextScript #'font-name = #"Emmentaler"
+  % \once \override TextScript.color = #white
+  \once \override TextScript.font-size = #1
+  \override TextScript.font-name = #"Emmentaler"
 }
 choral = \relative do'' {
   \global \fd
@@ -97,8 +94,8 @@ ttt = \relative do' {
   |%7 ttt
   r mib \offm fa-2 fa
   |%8 ttt
-  \once \override TextScript #'extra-offset = #'( 4 . 0 ) sol4.^\markup\teeny MD
-  \once \override TextScript #'extra-offset = #'( 0 . 0.5 )
+  \once \override TextScript.extra-offset = #'( 4 . 0 ) sol4.^\markup\teeny MD
+  \once \override TextScript.extra-offset = #'( 0 . 0.5 )
   \e  lab8^"1" re,4 sol4~
   |%9 ttt
   sol fa8-2 \prall mi-3 fa2-2_"-4"~
@@ -121,7 +118,7 @@ ttt = \relative do' {
   |%18 ttt
   re4 si'\rest si2\rest
   |%19 ttt
-  si4\rest sol fa8 sol fa^\markup\teeny MD  \once \override Fingering #'direction = #UP mib-2
+  si4\rest sol fa8 sol fa^\markup\teeny MD  \once \override Fingering.direction = #UP mib-2
   |%20 ttt
   re do-3 re-1 mi-2 \fo <fa-1>4 \ufo si\rest
   |%21 ttt
@@ -138,17 +135,16 @@ bbb = \relative do' {
   \global
   \stemDown \tieDown
   \fd
-  \override Fingering #'extra-offset = #'( 0.3 . 1.5 )
   |%1 bbb
   si'2\rest si4\rest sib,-2-4
   |%2 bbb
   re-1-2 \e \ot sib_"4--3"_"2--1" ~sib8 la-4 sol4-2-5
   |%3 bbb
-  la-1-4  \revert Fingering #'extra-offset sib8-2 la-3  \override Fingering #'extra-offset = #'( 0.3 . 1.5 ) sol4-2-4 mib-1-5
+  la-1-4  sib8-2 la-3  sol4-2-4 mib-1-5
   |%4 bbb
-  re-1-5 \revert Fingering #'extra-offset sol2-3 fad4-5
+  re-1-5 sol2-3 fad4-5
   |%5 bbb
-  \once \override Fingering #'extra-offset = #'( 0.3 . 1.5 )
+  \once \override Fingering.extra-offset = #'( 0.3 . 1.5 )
   sol2_"4--5"_"2--3" ~sol8 la16-2-4 sib-1-"3-4"  do8.-2-3 sib16-4
   |%6 bbb
   la8-5 sib4-1-4 la8-5 sib4-4 sib
@@ -161,29 +157,29 @@ bbb = \relative do' {
   |%10 bbb
   \of sib4-2-5 do-1-4 re-1-3 mib8.-2 re16-3
   |%11 bbb
-  do4.-4 sib8-5~sib sib-4 \of la4-5
+  do4.-4 sib8-5~sib sib-4 la4-5
   |%12 bbb
   \of sib2-4 r4 re
   |%13 bbb
   mib8 mib re mib fa4. mib8
   |%14 bbb
-  re4 fa \of mib-3-5 fa-"1-2"-"4-5"
+  re4 fa mib-3-5 fa-"1-2"-"4-5"
   |%15 bbb
   sol2-4 \e fa_"5-         -4"
   |%16 bbb
-  \of do2.-1-5 sib4-5~
+  do2.-1-5 sib4-5~
   |%17 bbb
-  \of sib2.-1-5 \of la4-5
+  sib2.-1-5 la4-5
   |%18 bbb
-  \of sib-1-4 re sib8 do sib la
+  sib-1-4 re sib8 do sib la
   |%19 bbb
   sol la sib sol la4. do8-3
   |%20 bbb
-  \of sib2-2-4 \fo <la-5>8 <sib-2> la sol
+  sib2-2-4 \fo <la-5>8 <sib-2> la sol
   |%21 bbb
-  \ufo \of fa4-5 sib2-3 \of la4-1-4~
+  \ufo fa4-5 sib2-3 la4-1-4~
   |%22 bbb
-  la \of sol2-3-5 \fo <fa-5>4  ~
+  la sol2-3-5 \fo <fa-5>4  ~
   |%23 bbb
   fa8 sol16-4 la-3  sib4-2  la2-4
   |%24 bbb
@@ -196,49 +192,49 @@ mmm = \relative do {
   |%1 mmm
   r2 r4 sol
   |%2 mmm
-  sol'2 mib_\a
+  sol'2 mib\ltoe
   |%3 mmm
-  re_\q mib4^\a do_\q
+  re\lheel mib4\rtoe do\lheel
   |%4 mmm
-  sib4._\a do8_\q re2^\a
+  sib4.\ltoe do8\lheel re2\rtoe
   |%5 mmm
-  r2 mib_\a
+  r2 mib\ltoe
   |%6 mmm
-  fa4 fa^\q sol4.^\a fa8^\q
+  fa4 fa\rheel sol4.\rtoe fa8\rheel
   |%7 mmm
-  mib_\a re_\q do_\a sib^\a la4_\a sib^\a
+  mib\ltoe re\lheel do\ltoe sib\rtoe la4\ltoe sib\rtoe
   |%8 mmm
-  mib,_\a fa_\q sol2_\a
+  mib,\ltoe fa\lheel sol2\ltoe
   |%9 mmm
-  la2._\a la4
+  la2.\ltoe la4
   |%10 mmm
   sib la sol2
   |%11 mmm
-  la4 sib^\a mib,_\a fa_\q
+  la4 sib\rtoe mib,\ltoe fa\lheel
   |%12 mmm
-  sib2^\a r2
+  sib2\rtoe r2
   |%13 mmm
-  r2 r4 sol'_\a
+  r2 r4 sol'\ltoe
   |%14 mmm
-  sib8^\a sib la^\q sib  do4^\q sib^\a
+  sib8\rtoe sib la\rheel sib  do4\rheel sib\rtoe
   |%15 mmm
-  sol_\a la^\q sib2^\a~
+  sol\ltoe la\rheel sib2\rtoe~
   |%16 mmm
-  sib4 la^\q sib^\a re,_\a
+  sib4 la\rheel sib\rtoe re,\ltoe
   |%17 mmm
-  mib^\a mi^\q fa^\a fa,_\a
+  mib\rtoe mi\rheel fa\rtoe fa,\ltoe
   |%18 mmm
-  sib2^\a r
+  sib2\rtoe r
   |%19 mmm
   R1
   |%20 mmm
-  r4 sol'^\a fa8^\q sol^\a fa^\q mib_\a
+  r4 sol'\rtoe fa8\rheel sol\rtoe fa\rheel mib\ltoe
   |%21 mmm
-  re4_\q sol^\a mib_\a fa^\a
+  re4\lheel sol\rtoe mib\ltoe fa\rtoe
   |%22 mmm
-  re_\a mib^\a do_\a re^\a
+  re\ltoe mib\rtoe do\ltoe re\rtoe
   |%23 mmm
-  sib4._\a do8_\q re2^\a
+  sib4.\ltoe do8\lheel re2\rtoe
   |%24 mmm
   sol,1 \fermata
   \set Score.midiInstrument = "church organ"
@@ -270,19 +266,19 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
   opus = "BuxWV 185"
 
   footer = "Mutopia-2010/04/04-1745"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \paper {
   % system-count = #4
-  between-system-space = 40
+  obsolete-between-system-space = 40  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   %page-count = #2
   %tagline = ##f
   print-page-number = ##t
   print-first-page-number = ##f
   %oddHeaderMarkup = \markup \fill-line { " " }
   %evenHeaderMarkup = \markup \fill-line { " " }
-  %oddFooterMarkup = \markup {  \on-the-fly #print-page-number-check-first  \bold \fontsize #-1 {  \titre " page " } \bold \on-the-fly #print-page-number-check-first    \fromproperty #'page:page-number-string \bold \on-the-fly #print-page-number-check-first "sur 2" }
+  %oddFooterMarkup = \markup {  \if \should-print-page-number  \bold \fontsize #-1 {  \titre " page " } \bold \if \should-print-page-number    \fromproperty #'page:page-number-string \bold \if \should-print-page-number "sur 2" }
   ragged-bottom = ##f
   ragged-last-bottom = ##t
   %top-margin = 0.0\cm

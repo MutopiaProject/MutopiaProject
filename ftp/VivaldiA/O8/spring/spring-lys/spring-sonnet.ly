@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 % Giunt'é la Primavera e festosetti
 % La Salutan gl'Augei con lieto canto,
 % E i fonti allo Spirar de'Zeffiretti
@@ -21,7 +21,7 @@
 
 SonnetSpringOne = \new Voice {
   % mark "A"
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   \partial 8 s8
   s1^ \markup{"Giunt'é la Primavera"}	% Spring has come
   s1*11
@@ -47,14 +47,14 @@ SonnetSpringOne = \new Voice {
 
 SonnetSpringTwo = \new Voice {
   % mark "F"
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   s2.^ \markup{\hspace #-15 \smaller "E quindi Sul fiorito ameno prato  Al caro mormorio di fronde e piante  Dorme'l Caprar col fido can' à lato."}
   s2.*38
 }
 
 SonnetSpringThree = \new Voice {
   % mark "G"
-  \override TextScript #'outside-staff-priority = #9999
+  \override TextScript.outside-staff-priority = #9999
   s1.^ \markup{\hspace #-15 \smaller "Di pastoral Zampogna al Suon festante  Danzan Ninfe e Pastor nel tetto amato  Di primavera all'apparir brillante."}
   s1.*88
 }

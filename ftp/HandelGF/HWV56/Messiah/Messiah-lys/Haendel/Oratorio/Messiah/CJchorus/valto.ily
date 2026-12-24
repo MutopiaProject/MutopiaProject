@@ -6,7 +6,7 @@ si4. \melismaEnd si8 dod' [\melisma la ] la'4 |
 sol'2 \melismaEnd fad'4 fad'8 [\melisma mi' ]|
 re' [ mi' fad' sol' ] mi' [ re' dod' re' ]|
 mi'4 \melismaEnd dod' r2 |
-r4 fad'-|\melisma mi'-|\melismaEnd la' |
+r4 fad'-!\melisma mi'-!\melismaEnd la' |
 r la' \melisma si' \melismaEnd la' |
 la' ( sold' ) la'2 |
 R1*10 |
@@ -63,7 +63,7 @@ la'8 [ sol' fad' mi' ] re'4 \melismaEnd re' |
 r sol'2 la'4 |
 sol' \melisma si'2 \melismaEnd si'4 |
 la'2 la' |
-R1^\fermataMarkup |
+R1^\fermata |
 la'2 la' |
 la'1 |
 la'\breve*1/2 |

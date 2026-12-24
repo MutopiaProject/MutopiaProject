@@ -1,6 +1,6 @@
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 #(set-global-staff-size 13.8)
 
@@ -14,7 +14,7 @@
 
 \score {
   <<
-    \override Score.BarNumber #'padding = #3
+    \override Score.BarNumber.padding = #3
 
     \context StaffGroup = "ensemble" <<
 
@@ -78,10 +78,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 120 4)
-    }
+    \tempo 4 = 120
   }
 
   \layout {
@@ -98,7 +95,7 @@
 
 \score {
   <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
 
     \context StaffGroup = "ensemble" <<
 
@@ -162,10 +159,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 55 4)
-    }
+    \tempo 4 = 55
   }
 
   \layout {
@@ -182,7 +176,7 @@
 
 \score {
   <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
 
     \context StaffGroup = "ensemble" <<
 
@@ -252,10 +246,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 140 4)
-    }
+    \tempo 4 = 140
   }
 
   \layout {
@@ -274,7 +265,7 @@
 
 \score {
   <<
-    \override Score.BarNumber   #'padding = #3
+    \override Score.BarNumber.padding = #3
 
     \context StaffGroup = "ensemble" <<
 
@@ -338,10 +329,7 @@
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 140 4)
-    }
+    \tempo 4 = 140
   }
 
   \layout {

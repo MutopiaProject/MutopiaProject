@@ -2,7 +2,7 @@
 % mai 2007. parti de fichier Urs Metzger existant dans Mutopia. Passé en italiano et version 2 10 16.Ajouté doigté . Notes reparties selon doigté, main droite première portée, gauche seconde portée.
 %juillet 2007 ajouté un dièse au sol de pédale mesure 2
 
-\version "2.10.16"
+\version "2.26.0"
 \include "italiano.ly"
 
 
@@ -23,19 +23,19 @@
   opus="BWV 599"
 
   footer = "Mutopia-2007/07/02-713"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-ottm = {\once \override TextScript #'extra-offset = #'( 0 . -2 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
+ot = {\once \override TextScript.extra-offset = #'( 0 . 1 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+ottm = {\once \override TextScript.extra-offset = #'( 0 . -2 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
 
 \paper {
-  between-system-space = 2.5\cm
+  obsolete-between-system-space = 2.5\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   system-count = 3
   top-margin = 0.5\cm
   bottom-margin =0.5 \cm
@@ -43,8 +43,8 @@ offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
 }
 
 global = {
-  \override TextScript #'font-name = #"Emmentaler"
-  \override Script #'script-priority = #1
+  \override TextScript.font-name = #"Emmentaler"
+  \override Script.script-priority = #1
   \key la \minor
   \time 4/4
 }
@@ -65,7 +65,7 @@ staffdown = {
   \change Staff = "left" \halsup
 }
 rshiftI = {
-  \once \override NoteColumn #'force-hshift = #1
+  \once \override NoteColumn.force-hshift = #1
 }
 
 sopran = {
@@ -89,7 +89,7 @@ sopran = {
     %8
     r16 la-4 si fad-3 \ot sol4^"4--3" do-5 si8-1-4 la-3
     %9
-    \of si2-4 \once \override Tie #'staff-position = #'4.5 \of la-5 \fermata~
+    \of si2-4 \once \override Tie.staff-position = #'4.5 \of la-5 \fermata~
     %10
     la1-3-5 \bar "|."
   }
@@ -98,14 +98,14 @@ sopran = {
 alt = {
   \new Voice \relative re' {
     \global
-    \override Fingering #'direction = #UP
+    \override Fingering.direction = #UP
     \halsdown
     %1
     re16\rest re-1 mi8-2~ mi red-1~ red4 do16\rest red-2-3 mi8-1 ~
     %2
-    mi16 sold-3 la-3 \of red,-1 mi4~ mi16 mi-1 fa!8~ fa16 re-1 mi-2 \override Fingering #'direction = #DOWN \staffdown si-2
+    mi16 sold-3 la-3 \of red,-1 mi4~ mi16 mi-1 fa!8~ fa16 re-1 mi-2 \override Fingering.direction = #DOWN \staffdown si-2
     %3
-    do4-1 \staffup \override Fingering #'direction = #UP mi16\rest re!-1 mi si do8. re16 mi4
+    do4-1 \staffup \override Fingering.direction = #UP mi16\rest re!-1 mi si do8. re16 mi4
     %4
     la16 re,-1 sol8-2 ~   sol8 fa-1 ~   fa16 la-2-4 \staffdown re,8 \staffup sol16\rest sol-1 do-4 sib~
     %5
@@ -118,7 +118,7 @@ alt = {
     %8
     la,4\rest do16\rest red-2 mi8-1 ~   mi16 sold-3 la-3 red,-1   mi8 la~
     %9
-    \halsup \shiftOn la16 sold la8-3 ~    la16 fad-1 \tieDown sol8~ sol16 \override Fingering #'extra-offset = #'( 0 . 0.5 ) {fa!-2 \tieUp sol8-3 ~ sol16 mi-1-4} \tieDown fa8~
+    \halsup \shiftOn la16 sold la8-3 ~    la16 fad-1 \tieDown sol8~ sol16 \override Fingering.extra-offset = #'( 0 . 0.5 ) {fa!-2 \tieUp sol8-3 ~ sol16 mi-1-4} \tieDown fa8~
     %10
     \rshiftI fa16 mi-2 \tieUp fa8-1-3 ~ fa16 sol fa8~ fa16 re-2 mi8-3 ~ mi4 \fermata
   }
@@ -129,7 +129,7 @@ tenor = {
     \global
     \halsup
     \shiftOn
-    \override Fingering #'direction = #DOWN
+    \override Fingering.direction = #DOWN
     si8\rest si16\rest si-2 do4-1 ~ do s
     s1
     s1
@@ -153,7 +153,7 @@ bass = {
   \new Voice \relative sold {
     \global
     \halsdown
-    \override Fingering #'direction = #DOWN
+    \override Fingering.direction = #DOWN
     si,4\rest re16\rest sold-4 la8-3 ~ la4 si8.-2 si16
     |%2
     \tieUp la4-3 r16 si-2 do fad,-5 sold8 la~ la [ sold]
@@ -175,13 +175,13 @@ bass = {
     \rshiftI la16 sol-2-5 la-1 mi fa dod-5 re-1 sold, <<
 
       \new Voice \relative fa  {
-        \override Fingering #'direction = #DOWN
-        \override Script #'script-priority = #1
-        \stemUp s4 la16\rest sold-1 \override Script #'extra-offset = #'(0 . 2) la8-1^\fermata
+        \override Fingering.direction = #DOWN
+        \override Script.script-priority = #1
+        \stemUp s4 la16\rest sold-1 \override Script.extra-offset = #'(0 . 2) la8-1^\fermata
       }
       \new Voice \relative la, {
-        \override Fingering #'direction = #DOWN
-        \override Script #'script-priority = #1
+        \override Fingering.direction = #DOWN
+        \override Script.script-priority = #1
         \stemDown la2-5^\fermata
       }
     >>
@@ -204,36 +204,33 @@ left = {
   >>
 }
 
-a = \rtoe
-q = \lheel
-
 pedal = {
-  \override Script #'script-priority = #1
+  \override Script.script-priority = #1
   \key la \minor
   \time 4/4
   \clef "bass"
   \relative la, {
-    r4 r8 r16 la_\a mi'8.^\a red16_\a mi4_\q
+    r4 r8 r16 la\ltoe mi'8.\rtoe red16\ltoe mi4\lheel
     %2
-    fad4_\a sold8^\a la^\q mi8._\q re!16_\a mi8^\a mi,_\a
+    fad4\ltoe sold8\rtoe la\rheel mi8.\lheel re!16\ltoe mi8\rtoe mi,\ltoe
     %3
-    la2_\markup{\transparent{es} "_" \musicglyph #"scripts.dpedaltoe" }
-    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_"} r8 r16 la_\a la'8.^\a sol!16^\q
+    la2_\markup{\transparent{es} "_" \musicglyph "scripts.dpedaltoe" }
+    ^\markup{ \musicglyph "scripts.dpedaltoe" "_"} r8 r16 la\ltoe la'8.\rtoe sol!16\rheel
     %4
-    fa8._\a sol16^\a mi8._\a fa16^\a re8._\a sol16^\a do,8._\a mi16^\a
+    fa8.\ltoe sol16\rtoe mi8.\ltoe fa16\rtoe re8.\ltoe sol16\rtoe do,8.\ltoe mi16\rtoe
     %5
-    fa,2_\a fa'8.^\q la16^\a re,8._\a sol16^\a
+    fa,2\ltoe fa'8.\rheel la16\rtoe re,8.\ltoe sol16\rtoe
     %6
-    do,8._\a mi16^\a fa,8._\a la16^\a re,8._\a re'16^\q mi8^\a mi,_\a
+    do,8.\ltoe mi16\rtoe fa,8.\ltoe la16\rtoe re,8.\ltoe re'16\rheel mi8\rtoe mi,\ltoe
     %7
-    la4_\markup{\transparent{es} "_" \musicglyph #"scripts.dpedaltoe" }
-    ^\markup{ \musicglyph #"scripts.dpedaltoe" "_" " " }  la'8.^\q do16^\a fa,8._\a la16^\a re,8._\a fa16^\a
+    la4_\markup{\transparent{es} "_" \musicglyph "scripts.dpedaltoe" }
+    ^\markup{ \musicglyph "scripts.dpedaltoe" "_" " " }  la'8.\rheel do16\rtoe fa,8.\ltoe la16\rtoe re,8.\ltoe fa16\rtoe
     %8
-    si,8._\a red16^\a mi,4_\q fad_\a sold8^\a la^\q
+    si,8.\ltoe red16\rtoe mi,4\lheel fad\ltoe sold8\rtoe la\rheel
     %9
-    re,8_\a re'^\a mi8.^\q[ sol!16^\a ] dod,8._\a mi16^\a re8._\a fa16^\a
+    re,8\ltoe re'\rtoe mi8.\rheel[ sol!16\rtoe ] dod,8.\ltoe mi16\rtoe re8.\ltoe fa16\rtoe
     %10
-    la,1^\fermata_\a
+    la,1^\fermata\ltoe
   }
 }
 
@@ -278,5 +275,5 @@ pedal = {
       \transpose do do, \pedal
     }
   >>
-  \midi{ tempoWholesPerMinute = #(ly:make-moment 40 4) }
+  \midi{ tempoWholesPerMinute = #40/4 }
 }

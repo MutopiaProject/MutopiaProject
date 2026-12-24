@@ -1,15 +1,14 @@
 %%% -*- LilyPond -*-
 
-#(ly:set-option 'old-relative)
 
-\version "2.10.10"
+\version "2.26.0"
 
 clarinetSecondMov =  \relative c'' {
   \key f \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   c4.(\p  f8[ a  f)]
   |  e[(  d)] d2
@@ -32,9 +31,9 @@ clarinetSecondMov =  \relative c'' {
   | f as,, \>  g8[  f\!]
   | e4 bes'''4.(  a8)
   |  fis16[( g bes  d)] f,4( \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     \cue a32
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   g8.[  f16)]
 
@@ -46,9 +45,9 @@ clarinetSecondMov =  \relative c'' {
       e16.[(  f32) g16.(  a32)]
     }
     {
-      s4. s16 \once \override TextScript #'script-priority = #-100
+      s4. s16 \once \override TextScript.script-priority = #-100
       s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16
-      \once \override TextScript #'script-priority = #-100
+      \once \override TextScript.script-priority = #-100
       s16^\turn^\markup { \tiny ( \sharp ) }
     }
   >>
@@ -67,9 +66,9 @@ clarinetSecondMov =  \relative c'' {
     \context Voice = "x"         {
       s8 s8^\markup
       {
-        \center-align {
-          \musicglyph #"scripts.turn"
-          \teeny \semisharp
+        \center-column {
+          \musicglyph "scripts.turn"
+          \teeny \sharp
         }
       }
     }
@@ -80,9 +79,9 @@ clarinetSecondMov =  \relative c'' {
     \context Voice = "x"         {
       s8 s8^\markup
       {
-        \center-align {
-          \musicglyph #"scripts.turn"
-          \teeny \semisharp
+        \center-column {
+          \musicglyph "scripts.turn"
+          \teeny \natural
         }
       }
     }
@@ -96,24 +95,24 @@ clarinetSecondMov =  \relative c'' {
 
 %%% 41
   | d4 ~  d8.[ \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e32[ d cis d]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   e16]  f8.[ \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     g32[ f e f]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   g16 ]
   |  a8[( c b a g  f)]
   |  e16[( f fis g]  e[ f fis  g)]  a[( bes b  c)]
-  |  a[( bes b  c)] << d,2 \context Voice = "x" { s4. \tiny \stemUp  c16[(  d)] } >>
-  | c4 r32  c,[( d e]  f[ g a b]  c[ d e f]  g[ a b  c)]
+  |  a[( bes b  c)] << d,2\startTrillSpan \context Voice = "x" { s4. \tiny \stemUp  c16[(  d)] } >>
+  | c4\stopTrillSpan r32  c,[( d e]  f[ g a b]  c[ d e f]  g[ a b  c)]
   | r4 r32  d,,[( e f]  g[ a bes c]  d[ e fis g]  a[ bes c  d)]
   | r4 r32  c,,[( d e]  f[ g a b]  c[ d e f!]  g[ a b  c)]
   | r4 r32  b,,[( \< c d]  e[ f g  a\!]  b16[ c32 d]  e[ f g  a)]
-  | bes4\f ~  bes16[( \> a c bes]  a[ g f  e\!)]
+  | bes4\f ~  bes16[( \> a c bes]  a[ g f\!  e)]
 
 %%% 50
   |  g[( fis a g]  f[ e d  c)]  b[( c d  c)]
@@ -138,9 +137,9 @@ clarinetSecondMov =  \relative c'' {
   | f as,, \>  g8[  f\!]
   | e4 bes'''4.(  a8)
   |  fis16[( g a  bes)] f4( \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     \cue a32
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   g8.[  f16)]
 
@@ -152,9 +151,9 @@ clarinetSecondMov =  \relative c'' {
       e16.[(  f32) g16.(  a32)]
     }
     {
-      s4. s16 \once \override TextScript #'script-priority = #-100
+      s4. s16 \once \override TextScript.script-priority = #-100
       s16^\turn^\markup { \tiny ( \natural ) } s16 s16\turn s16
-      \once \override TextScript #'script-priority = #-100
+      \once \override TextScript.script-priority = #-100
       s16^\turn^\markup { \tiny ( \sharp ) }
     }
   >>

@@ -1,6 +1,6 @@
 \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName="Canto"
   \set Staff.midiInstrument="oboe"
@@ -10,7 +10,7 @@
     \context Voice = "melodySop" {
       \dynamicUp
       \autoBeamOff
-      \set Score.measureLength = #(ly:make-moment 4 2)
+      \set Score.measureLength = #4/2
       d2~ d4 g,16[ a b c] a1 |
       a4 f~\melisma f8[ g16 a] b[ c d e] f2~ f4\melismaEnd b,8 b |
       d1 d |
@@ -27,9 +27,9 @@
       a[ g a f] b[ a8. b16 g8.] a16[ b c a]\melismaEnd b1 |
       c2~ c8 g g g a4. a8 a2 |
       f'~ f8 es es es d4. d8 d g,[ a b] |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       c1. b2 a2. a4 g~ g16 g[ a b] c2 |
-      \set Score.measureLength = #(ly:make-moment 4 2)
+      \set Score.measureLength = #4/2
       a4~ a16 a[ b c] d2 b4~ b16 b[ c d] es2~ |
       es4 es16[ d f es] d4. d8 c1 |
       R\breve |
@@ -43,23 +43,23 @@
       a8 g a b c4 b8 a g4 f8 f g4 f |
       r1 a4 a8 b c4 c |
       b8 a b c d4 c8 b a4 g8 a b4 a |
-      \set Score.measureLength = #(ly:make-moment 5 2)
+      \set Score.measureLength = #5/2
       r1
-      \once \override Staff.TimeSignature #'style = #'single-digit
+      \once \override Staff.TimeSignature.style = #'single-number
       \time 3/2
       \tempo 2=150
-      \set Score.measureLength = #(ly:make-moment 5 2)
+      \set Score.measureLength = #5/2
       a2 a b |
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       c1 h2 c2. c4 c2 |
       g2 g a b1 a2 |
-      \set Score.measureLength = #(ly:make-moment 5 2)
+      \set Score.measureLength = #5/2
       b2. b4 b2
       \time 4/4
       \tempo 4=100
-      \set Score.measureLength = #(ly:make-moment 5 2)
+      \set Score.measureLength = #5/2
       r2 d~ |
-      \set Score.measureLength = #(ly:make-moment 7 1)
+      \set Score.measureLength = 7
       d c1 b8[ a] c[ b] a1 g\longa |
     }
 

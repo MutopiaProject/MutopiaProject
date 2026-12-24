@@ -127,9 +127,9 @@
           \repeat unfold 3 <mib sol sib mib'> |
           \repeat unfold 3 <re sol sib> |
           <dod mi sol sib> r2 |
-          re16 mi32 fad sol la sib do' re'8-| la-| fad-| re-| |
+          re16 mi32 fad sol la sib do' re'8-! la-! fad-! re-! |
           si,2. \pralldown |
-          do16 re32 mi fad sol la si do'8-| sol-| mi-| do-| |
+          do16 re32 mi fad sol la si do'8-! sol-! mi-! do-! |
           <la, la,,>4 r2 |
           sib,4 <sol, sol,,>2 |
           <la,, la,>4 fad,2\pralldown |
@@ -163,7 +163,7 @@
           \repeat unfold 6 { <sol, do mib> sol }|
           \repeat unfold 6 { <sol, si, re> sol }|
           <fad fad,>2 r4 |
-          sol,16 la,32 si, do re mib fa sol8-| re-| si,-| sol,-||
+          sol,16 la,32 si, do re mib fa sol8-! re-! si,-! sol,-!|
           mi, mi do, do mi, mi |
           fa, fa lab, lab fa, fa |
           mi, mi do, do mi, mi |

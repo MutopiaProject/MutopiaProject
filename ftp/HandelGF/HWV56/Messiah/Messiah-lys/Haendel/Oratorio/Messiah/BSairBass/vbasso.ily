@@ -1,4 +1,4 @@
-\set tupletSpannerDuration = #(ly:make-moment 1 4)
+\tupletSpan 4
 R1*14 |
 do2 mi4 sol |
 do'2 do'4 mi' |
@@ -8,7 +8,7 @@ re sol la la8 do' |
 si4 sol si dod' |
 re'2 r4 re |
 sol4. si8 la4. do'8 |
-\times 2/3 {
+\tuplet 3/2 {
   si[\melisma do' si] la[ si sol] la[ si la] sol[ la fad] |
   sol[ la sol] fad[ sol mi] fad[ sol fad] mi[ fad re] |
   sol[ la sol] la[ si la] si[ do' si] la[ si sol]
@@ -18,7 +18,7 @@ re' dod'8 [ si ] la [ sol ] fad [ mi ]|
 re4 re r2 |
 r r4 re |
 sol si re'8 fa4 fa8 |
-\times 2/3 {
+\tuplet 3/2 {
   mi [\melisma fa mi ] re [ mi do ] fad [ sol fad ] mi [ fad re ]|
   sol [ la sol ] fad [ sol mi ] la [ si la ] sol [ la fad ]|
 }
@@ -39,7 +39,7 @@ si8 sol4. r4 re' |
 re'4. do'8 si [ la ] sol [ fa ]|
 mi2. r8 sol |
 do'4. sol8 mi4 do |
-\times 2/3 {
+\tuplet 3/2 {
   fa8 [\melisma sol fa ] mi [ fa re ] sol [ la sol ] fa [ sol mi ]|
   la [ sib la ] sol [ la fa ] do' [ re' do' ] sol [ la sib ]|
   la [ sib la ] sol [ la fa ] re' [ mi' re' ] la [ si do' ]|
@@ -66,7 +66,7 @@ la la8 si do'4 la |
 mi' r r mi8 mi |
 la4 si8 do' re'4 si8 la |
 sold4 mi r mi |
-\times 2/3 {
+\tuplet 3/2 {
   la8 [\melisma si la ] sol [ la mi ] fa [ sol fa ] mi [ fa re ]|
   sol [ la sol ] fa [ sol re ] mi [ fa mi ] re [ mi do ]|
   fad [ sol fad ] mi [ fad re ] sold [ la sold ] fad [ sold mi ]|
@@ -76,10 +76,10 @@ do' \melisma si8 [ la ]\melismaEnd sold4. sold8 |
 la4 la r8 la la si |
 do'2. si8 la |
 sol4 \melisma fad8 [ mi ]\melismaEnd si4 si, |
-mi4. \melisma fad8 \times 2/3 { sol [ la sol ] fad [ sol mi ]}|
-la8. [ sol16 fad8. sol16 ] \times 2/3 { la8 [ si la ] sol [ la fad ]}|
-si8. [ la16 sol8. la16 ] \times 2/3 { si8 [ do' si ] la [ si sol] |}
-\times 2/3 { do' [ re' do' ] si [ do' la ] sol [ la sol ] fad [ sol mi ]| }
+mi4. \melisma fad8 \tuplet 3/2 { sol [ la sol ] fad [ sol mi ]}|
+la8. [ sol16 fad8. sol16 ] \tuplet 3/2 { la8 [ si la ] sol [ la fad ]}|
+si8. [ la16 sol8. la16 ] \tuplet 3/2 { si8 [ do' si ] la [ si sol] |}
+\tuplet 3/2 { do' [ re' do' ] si [ do' la ] sol [ la sol ] fad [ sol mi ]| }
 si4 \melismaEnd si, r8 si dod' red' |
 mi'2 r8 mi fad sold |
 la1 ~\melisma |

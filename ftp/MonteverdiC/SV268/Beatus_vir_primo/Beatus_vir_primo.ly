@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \header {
   title = "Beatus vir primo"
@@ -16,7 +16,7 @@
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"
   footer = "Mutopia-2010/01/31-1737"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2010. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2010. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -60,7 +60,7 @@ verseB= \lyricmode {
 
 staffSopranoI = \new Staff  {
   \time 4/4
-  \override Score.MetronomeMark #'stencil = ##f
+  \override Score.MetronomeMark.stencil = ##f
   \tempo 4 = 100
   \set Staff.instrumentName="Soprano I"
   \set Staff.midiInstrument="oboe"
@@ -115,7 +115,7 @@ staffSopranoI = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       r1 r c |
       h1. a2 gis1 |
       a h a |
@@ -228,7 +228,7 @@ staffSopranoI = \new Staff  {
       c2. h4 |
       a2. g4 |
       f1\melismaEnd |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       e\longa |
     }
 
@@ -288,7 +288,7 @@ staffSopranoII = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       r1 r e |
       d1. c2 h1 |
       c d c |
@@ -394,7 +394,7 @@ staffSopranoII = \new Staff  {
       e4 d c2~ |
       c4 h a2~ |
       a g4 f\melismaEnd |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       g\longa |
     }
 
@@ -442,7 +442,7 @@ staffAlto = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       R\breve.*136 |
       \time 4/4
       \tempo 4=100
@@ -498,7 +498,7 @@ staffAlto = \new Staff  {
       e |
       f |
       c |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       c\longa |
     }
 
@@ -559,7 +559,7 @@ staffTenoreI = \new Staff  {
       c r8 e d d d8. d16 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       c\breve r1 |
       R\breve.*11 |
       e1 e d |
@@ -690,7 +690,7 @@ staffTenoreI = \new Staff  {
       a2. h4 |
       c2. h4 |
       a1\melismaEnd |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       g\longa |
     }
 
@@ -747,7 +747,7 @@ staffTenoreII = \new Staff  {
       a r8 c c c c8.\melisma h16\melismaEnd |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       c\breve r1 |
       R\breve.*11 |
       c1 c h |
@@ -880,7 +880,7 @@ staffTenoreII = \new Staff  {
       c4 h a2~ |
       a4 g f2~ |
       f c4 d\melismaEnd |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       e\longa |
     }
 
@@ -942,7 +942,7 @@ staffBasso = \new Staff  {
       R1 |
       \time 3/2
       \tempo 2=320
-      \set Score.measureLength = #(ly:make-moment 3 1)
+      \set Score.measureLength = #6/2
       R\breve.*27 |
       r1 a h |
       c\breve d1 |
@@ -1054,7 +1054,7 @@ staffBasso = \new Staff  {
       a2. g4 |
       f1~ |
       f\melismaEnd |
-      \set Score.measureLength = #(ly:make-moment 4 1)
+      \set Score.measureLength = 4
       c'\longa |
     }
 
@@ -1107,7 +1107,7 @@ staffViolinI = \new Staff  {
     R1 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     R\breve.*4 |
     r1 r c |
     h1. a2 gis1 |
@@ -1233,7 +1233,7 @@ staffViolinI = \new Staff  {
     e2 e |
     f1 |
     c |
-    \set Score.measureLength = #(ly:make-moment 4 1)
+    \set Score.measureLength = 4
     c\longa |
     \bar "|."
   }
@@ -1285,7 +1285,7 @@ staffViolinII = \new Staff  {
     R1 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     R\breve.*4 |
     r1 r e |
     d1. c2 h1 |
@@ -1412,7 +1412,7 @@ staffViolinII = \new Staff  {
     a2 e |
     a2. g4 |
     f1 |
-    \set Score.measureLength = #(ly:make-moment 4 1)
+    \set Score.measureLength = 4
     e\longa |
     \bar "|."
   }
@@ -1488,7 +1488,7 @@ staffBassoContinuo = \new Staff  {
     f e f g |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     c\breve c1 d\breve e1 |
     a,\breve c1 d\breve e1 |
     a,\breve c1 d\breve e1 |
@@ -1621,7 +1621,7 @@ staffBassoContinuo = \new Staff  {
     a2. g4 |
     f1~ |
     f1 |
-    \set Score.measureLength = #(ly:make-moment 4 1)
+    \set Score.measureLength = 4
     c'\longa |
     \bar "|."
   }
@@ -1633,7 +1633,7 @@ staffBC = \new FiguredBass {
     s1*61 |
     \time 3/2
     \tempo 2=320
-    \set Score.measureLength = #(ly:make-moment 3 1)
+    \set Score.measureLength = #6/2
     s\breve. s\breve <_+>1 |
     s\breve. s\breve. |
     s\breve. s\breve. |
@@ -1760,7 +1760,7 @@ staffBC = \new FiguredBass {
     s1 |
     s1 |
     s1 |
-    \set Score.measureLength = #(ly:make-moment 4 1)
+    \set Score.measureLength = 4
     s\longa |
   }
 }

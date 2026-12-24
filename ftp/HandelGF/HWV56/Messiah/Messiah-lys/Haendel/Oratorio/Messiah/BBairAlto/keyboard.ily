@@ -7,7 +7,7 @@
       <sol'' mib''>( <fa'' re''>) r <sol' re'>\f << { lab' sol'16 fa' } \\ { mib'8[ sib] } >> <sol' sib>8 <mib' do'> |
       <re' fa> <mib' sol> r <mib'' do''>\p <reb'' sib'> <do'' lab'> r <reb'' sib'> |
       <do'' lab'> <sib' sol'> r <fa' re' sib>\f <sol' mib' sib> <lab' fa'>16 <sib' sol'> <lab' fa' do'>8 <sol' mib' sib> |
-      <fa' re'>4 r8 sib''8\p solb''([ re'' mib'')] <sib' re' fa'>-|\f |
+      <fa' re'>4 r8 sib''8\p solb''([ re'' mib'')] <sib' re' fa'>-!\f |
       << { dob''2 sib'4. lab'8 } \\ { <mib' solb'>4 ~ <mib' fa'>8 fa'16 mib' <re' fa'>4 mib' } >> |
       <sol' mib' sib>4 <fa' re' lab>8. <mib' sol>16 <mib' sol>4 r |
       r2 r4 r8 <sib'' sol''>\p |
@@ -23,7 +23,7 @@
       <la' fa' do'>4 << { <sib' fa' sib> ~ sib' <la' mib'> } \\ { s4 <mib' do'>2 } >> |
       <sib' re' fa'>4 r r2 |
       r4 r8 <fa'' re''>\p <mib'' do''> <re'' sib'> r <mib'' do''> |
-      <re'' sib'> <do'' la' fa'> do' <fa'' la'>8\f << { reb''( la' sib') fa'-| } \\ { fa'4. <la do'>8 } >> |
+      <re'' sib'> <do'' la' fa'> do' <fa'' la'>8\f << { reb''( la' sib') fa'-! } \\ { fa'4. <la do'>8 } >> |
       << solb'2 \\ { sib4. do'16 sib } >> <fa' la>8 <la' do'> <sib' fa' sib> <mib' sib sol> |
       <re' sib>4 <do' la>8. sib16 <sib fa>4 r |
       r2 r4 r8 <fa'' lab' do''> |

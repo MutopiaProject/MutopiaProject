@@ -1,5 +1,5 @@
 \piecePartSpecs #(let ((marks #{
-  \override Score.NonMusicalPaperColumn #'keep-inside-line = ##t
+  \override Score.NonMusicalPaperColumn.keep-inside-line = ##t
   \markUpBegin \mark \markup \small \smallCaps Ritournelle
   s4 s2.*30 s2
   \markUpBegin \mark \markup \small \smallCaps Chœur

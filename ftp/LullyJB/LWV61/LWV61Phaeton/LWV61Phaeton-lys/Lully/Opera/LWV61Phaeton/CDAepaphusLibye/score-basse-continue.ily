@@ -50,8 +50,8 @@
         }
       >>
     >>
-    \lyricsto "libye" \new Lyrics = "lyricsDown" { \includeLyrics "paroles-libye-reduction" }
-    \lyricsto "epaphus" \context Lyrics = "lyricsDown" { \includeLyrics "paroles-epaphus" }
+    \new Lyrics = "lyricsDown" \lyricsto "libye" { \includeLyrics "paroles-libye-reduction" }
+    \context Lyrics = "lyricsDown" \lyricsto "epaphus" { \includeLyrics "paroles-epaphus" }
     \new Staff <<
       \global \clef "basse" \includeNotes "basse-continue"
       \includeFigures "chiffres"

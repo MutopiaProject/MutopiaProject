@@ -5,7 +5,7 @@
 % créés midialto et miditenor, le traitement midi n'acceptant pas les changements de portées
 \include "italiano.ly"
 \header {
-  title = \markup\center-align { \fontsize #-1 \normal-text "Orgelbüchlein" "Lobt Gott, ihr Christen allzugleich" \fontsize #-2 \normal-text \italic " Un clavier, pédalier, jeux d'anches"}
+  title = \markup\center-column { \fontsize #-1 \normal-text "Orgelbüchlein" "Lobt Gott, ihr Christen allzugleich" \fontsize #-2 \normal-text \italic " Un clavier, pédalier, jeux d'anches"}
   composer = "Bach"
   opus = "BWV 609"
   mutopiatitle = "Lobt Gott, ihr Christen allzugleich"
@@ -19,12 +19,12 @@
   maintainerEmail = "pierre@ssji.net"
   lastupdated = "2007-04-05"
   footer = "Mutopia-2007/05/13-953"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 
 \paper {
-  between-system-space = 1.0\cm
+  obsolete-between-system-space = 1.0\cm  system-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)  score-system-spacing.basic-distance = #(/ obsolete-between-system-space staff-space)
   top-margin = 0.0\cm
   bottom-margin = 1.0 \cm
   raggedbottom=##f
@@ -33,14 +33,14 @@
   print-page-number = ##f
 }
 
-\version "2.10.16"
+\version "2.26.0"
 
 #(set-default-paper-size "a4" 'landscape)
 #(set-global-staff-size 19)
 
 global = {
   %pour doigtés de changement de doigt type "4--5" :
-  \override TextScript #'font-name = #"Emmentaler"
+  \override TextScript.font-name = #"Emmentaler"
   \key sol \major
   \time 4/4
   \partial 4
@@ -51,7 +51,7 @@ soprano = \relative do''
   \clef treble
   \global
   %met doigté à l'extérieur point d'orgue :
-  \override Script #'script-priority = #1
+  \override Script.script-priority = #1
   sol4-1
   re'-2-5 re-4-5 re-2-5 re-2-4 |
   %2
@@ -61,7 +61,7 @@ soprano = \relative do''
   %4
   re2-"4--5" \fermata  ~re4  re-1-5 |
   %5
-  re-1-5 re-2-5 \once \override Fingering #'extra-offset = #'( 0 . 2 ) re-5 si16 do si-1-3  \once \override Fingering #'extra-offset = #'( 0 . 2 ) do-4 |
+  re-1-5 re-2-5 \once \override Fingering.extra-offset = #'( 0 . 2 ) re-5 si16 do si-1-3  \once \override Fingering.extra-offset = #'( 0 . 2 ) do-4 |
   %6
   re4-1-5 ~re16 re-3-5 do si-1-3 la4 \fermata re-5 |
   %7
@@ -78,19 +78,19 @@ alto = \relative do''
 {
   \clef treble
   \global
-  \override Fingering #'direction = #UP
-  sol16 \once \override Fingering #'extra-offset = #'( 0 . 2 )
+  \override Fingering.direction = #UP
+  sol16 \once \override Fingering.extra-offset = #'( 0 . 2 )
   si-3 la sol
   %1
   la8 si do16 fad,-1 sol-2 la-1 sol8 la-1 si16 do si la-1 |
   %2
-  sol8 sol8-1 la16 \once \override Fingering #'extra-offset = #'( 0.0 . 1.5 )  sol-1 fad \once \override Fingering #'extra-offset = #'( 0 . 1 ) mi-1 \change Staff = down \stemUp re \change Staff = up \stemDown fad-2 mi-1 \change Staff = down \stemUp  re dod \change Staff = up \stemDown mi-2 re-1 \change Staff = down \stemUp \once \override Fingering #'direction = #DOWN dod-1 |
+  sol8 sol8-1 la16 \once \override Fingering.extra-offset = #'( 0.0 . 1.5 )  sol-1 fad \once \override Fingering.extra-offset = #'( 0 . 1 ) mi-1 \change Staff = down \stemUp re \change Staff = up \stemDown fad-2 mi-1 \change Staff = down \stemUp  re dod \change Staff = up \stemDown mi-2 re-1 \change Staff = down \stemUp \once \override Fingering.direction = #DOWN dod-1 |
   %3
   si8 \change Staff = up \stemDown mi \change Staff = down \stemUp re16 mi \change Staff = up \stemDown fad8-1 \change Staff = down \stemUp mi16 fad \change Staff = up \stemDown sol8-1 ~sol16 si-2 la-1 \change Staff = down \stemUp sol |
   %4
-  fad16 \override Fingering #'extra-offset = #'( 0 . 1 )
+  fad16 \override Fingering.extra-offset = #'( 0 . 1 )
   \change Staff = up \stemDown sol-1 fad-2 mi-1 \change Staff = down \stemUp re \change Staff = up \stemDown mi-1
-  \override Fingering #'extra-offset = #'( 0 . 0 )
+  \override Fingering.extra-offset = #'( 0 . 0 )
   fad sol la do-4 si la sol8 fad-2 |
   %5
   sol16 si-3 la sol   fad sol-2 mi fad   \change Staff = down \stemUp re \change Staff = up \stemDown fad-2 sol-1 la-2 si8 fad |
@@ -100,13 +100,13 @@ alto = \relative do''
   %7
   mi16 \change Staff = up \stemDown sol-1 fad mi \change Staff = down \stemUp re \change Staff = up \stemDown mi-1 \change Staff = down \stemUp do re \change Staff = up \stemDown mi8 dod-1 re red-2
   %8
-  \override Fingering #'extra-offset = #'( 0 . 1 )
+  \override Fingering.extra-offset = #'( 0 . 1 )
   mi16 sol-3 fad mi   \change Staff = down \stemUp re \change Staff = up \stemDown si'-3
-  \override Fingering #'extra-offset = #'( 0 . 0 )
+  \override Fingering.extra-offset = #'( 0 . 0 )
   la sol \change Staff = down \stemUp fad \change Staff = up \stemDown re' do si la
   do-4 si-3 la-2
   %9
-  sol8 la-2 ~la16 la-1-5 sol-3 fa-2 mi fa re mi \change Staff = down \stemUp \once \override Fingering #'direction = #DOWN do-1 \change Staff = up \stemDown mi re do |
+  sol8 la-2 ~la16 la-1-5 sol-3 fa-2 mi fa re mi \change Staff = down \stemUp \once \override Fingering.direction = #DOWN do-1 \change Staff = up \stemDown mi re do |
   %10
 
 }
@@ -117,15 +117,15 @@ tenor = \relative do'
 {
   \clef bass
   \global
-  \override Fingering #'direction = #DOWN
+  \override Fingering.direction = #DOWN
   \stemDown \tieDown
   si16-3 re do si
   %1
   la-4 si-2 sol la fad la-3 si-2 do-1 re-2 mi do re si-4 sol la si |
   %2
-  do-2 re si do   \once \override Fingering #'extra-offset = #'( 0 . -1 ) la4-4 ~la16-1 la-2 sol  fad-1-4 mi8-2-5  \once \override Fingering #'extra-offset = #'( 0 . -1.8 ) la-3
+  do-2 re si do   \once \override Fingering.extra-offset = #'( 0 . -1 ) la4-4 ~la16-1 la-2 sol  fad-1-4 mi8-2-5  \once \override Fingering.extra-offset = #'( 0 . -1.8 ) la-3
   %3
-  ~ la16-2 \once \override Fingering #'extra-offset = #'( 0 . -1 ) sol8-4 sol16-5 la8.-2-4 la16-5 si8.-2-4 si16-4 dod8.-3 dod16-1-5 |
+  ~ la16-2 \once \override Fingering.extra-offset = #'( 0 . -1 ) sol8-4 sol16-5 la8.-2-4 la16-5 si8.-2-4 si16-4 dod8.-3 dod16-1-5 |
   %4
   re-2-4 si-1 la sol fad-1-4 sol-2 fad mi re-5 fad-3 sol-2 la-1 si-3 do la si |
   %5
@@ -133,7 +133,7 @@ tenor = \relative do'
   %6
   si-5 re-4 mi fad sol8-1 r8 r16-2 mi-1-3 re-2-5 do-1-3 si-2-4 do la-5 si-4 |
   %7
-  sol8-1-5 la-4 si-1-3 sol-2-5   ~  \once \override Fingering #'extra-offset = #'( -3 . 0 )  sol16-1 si-1 la sol fad sol mi-5 fad |
+  sol8-1-5 la-4 si-1-3 sol-2-5   ~  \once \override Fingering.extra-offset = #'( -3 . 0 )  sol16-1 si-1 la sol fad sol mi-5 fad |
   %8
   sol-5 [mi'-1 re do] si-2-4
   \clef treble
@@ -146,14 +146,14 @@ tenor = \relative do'
   %10
   \stemUp
   si16 \change Staff = up \stemDown
-  \override Fingering #'direction = #UP
+  \override Fingering.direction = #UP
   do-1 si-2 la-1 \change Staff = down \stemUp sol \change Staff = up \stemDown si-2 la-1 do-2 si4-1_\fermata
 }
 
 basse = \relative do'
 {
   \clef bass
-  \override Script #'script-priority = #1
+  \override Script.script-priority = #1
   \global
   \partial 4
   s4 s1 s1 s1 s1 s1 s1 s1 s1 s1 |
@@ -162,32 +162,33 @@ basse = \relative do'
 }
 
 
-a = \rtoe
-q = \lheel
-
 pieds = \relative do' {
   \clef bass
   \key sol \major
   \time 4/4
   \partial 4
-  sol4^\q
-  fad8^\a mi_\a re_\q do_\a si^\a la_\q sol_\a fa!_\q
+  sol4\rheel
+  fad8\rtoe mi\ltoe re\lheel do\ltoe si\rtoe la\lheel sol\ltoe fa!\lheel
   %2
-  mi_\a mi'^\q fad!^\a re_\a sol4.^\a fad8_\a |
-  sol8^\a mi_\a fad^\a re_\a sol^\a mi_\a la^\a la,_\markup{ \musicglyph #"scripts.dpedaltoe"  "_"  }
-  ^\markup{" " "_"   \musicglyph #"scripts.dpedaltoe"}  |
+  mi\ltoe mi'\rheel fad!\rtoe re\ltoe sol4.\rtoe fad8\ltoe |
+  sol8\rtoe mi\ltoe fad\rtoe re\ltoe sol\rtoe mi\ltoe la\rtoe
+  % Without this, the toe mark above la, runs across the bar line at the
+  % end of the system.
+  \once \textLengthOn
+  la,_\markup{ \musicglyph "scripts.dpedaltoe"  "_"  }
+  ^\markup{" " "_"   \musicglyph "scripts.dpedaltoe"}  |
   %4
-  re,4._\a mi8_\q fad^\a re_\a sol^\a la^\q |
-  si^\a do_\a re_\q mi^\q fad^\a re_\a sol^\a la^\q |
+  re,4.\ltoe mi8\lheel fad\rtoe re\ltoe sol\rtoe la\rheel |
+  si\rtoe do\ltoe re\lheel mi\rheel fad\rtoe re\ltoe sol\rtoe la\rheel |
   %6
-  si^\a la_\a si^\a do^\q re4^\a r8 re,,_\a |
-  mi_\q
-  fad_\a sol_\q si^\a do^\q la_\a re^\a si_\a |
+  si\rtoe la\ltoe si\rtoe do\rheel re4\rtoe r8 re,,\ltoe |
+  mi\lheel
+  fad\ltoe sol\lheel si\rtoe do\rheel la\ltoe re\rtoe si\ltoe |
   %8
-  mi^\q fad^\a sol^\a la^\q si^\a do^\q re^\a re,_\a |
-  mi_\q fad^\a sol^\q si,_\a do^\a la_\a re4^\a |
+  mi\rheel fad\rtoe sol\rtoe la\rheel si\rtoe do\rheel re\rtoe re,\ltoe |
+  mi\lheel fad\rtoe sol\rheel si,\ltoe do\rtoe la\ltoe re4\rtoe |
   %10
-  sol,2._\a \fermata
+  sol,2.\ltoe \fermata
   \bar "|."
 }
 
@@ -325,9 +326,6 @@ miditenor = \relative do'
   >>
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 70 8)
-    }
+    \tempo 8 = 70
   }
 }

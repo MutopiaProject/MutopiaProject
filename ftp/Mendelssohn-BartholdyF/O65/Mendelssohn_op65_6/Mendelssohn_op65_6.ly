@@ -1,5 +1,5 @@
 % -*- coding: utf-8 -*-
-\version "2.10.16"
+\version "2.26.0"
 \include "italiano.ly"
 %les ligatures de phrasé ont été remplacées par des souffles, ça allège la partition
 %titres sur une première page et musique sur deux pages par book
@@ -7,7 +7,7 @@
 
 al = {} te = {} ba = {} nu = {}
 %ligne suivante activée colore les voix et affiche les numéros de mesures
-%al =   { \override NoteHead #'color = #red \override Stem #'color = #red \override Fingering #'color = #red  \override TextScript #'color = #red }  te =   { \override NoteHead #'color = #green  \override Fingering #'color = #green  \override TextScript #'color = #green }   ba =  {\override NoteHead #'color = #blue  \override Fingering #'color = #blue  \override TextScript #'color = #blue }  nu = { \override Score.BarNumber  #'break-visibility = #end-of-line-invisible  \override Score.BarNumber #'X-offset = #2  \override Score.BarNumber #'font-shape = #'italic \override Score.BarNumber #'Y-offset = #-13    \override Score.BarNumber #'color = #magenta    }
+%al =   { \override NoteHead.color = #red \override Stem.color = #red \override Fingering.color = #red  \override TextScript.color = #red }  te =   { \override NoteHead.color = #green  \override Fingering.color = #green  \override TextScript.color = #green }   ba =  {\override NoteHead.color = #blue  \override Fingering.color = #blue  \override TextScript.color = #blue }  nu = { \override Score.BarNumber.break-visibility = #end-of-line-invisible  \override Score.BarNumber.X-offset = #2  \override Score.BarNumber.font-shape = #'italic \override Score.BarNumber.Y-offset = #-13    \override Score.BarNumber.color = #magenta    }
 
 \header{
   mutopiatitle = "Final de la sixième sonate"
@@ -22,12 +22,12 @@ al = {} te = {} ba = {} nu = {}
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2008-04"
 
-  title =  \markup\fontsize #3 \center-align{ " " " " " " " " " " " " "Final de la sixième sonate" }
-  composer = \markup\fontsize #3 \bold \center-align{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}
-  subtitle = \markup\fontsize #3 \center-align{ " " " "  " " "pour orgue à un clavier et pédale"}
+  title =  \markup\fontsize #3 \center-column{ " " " " " " " " " " " " "Final de la sixième sonate" }
+  composer = \markup\fontsize #3 \bold \center-column{  " " " " " "  " " " "" " "FélixMendelssohn" "Opus 65 n°6"}
+  subtitle = \markup\fontsize #3 \center-column{ " " " "  " " "pour orgue à un clavier et pédale"}
 
   footer = "Mutopia-2008/04/21-1383"
-  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  copyright = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
   breakbefore = ##t
 }
 
@@ -36,7 +36,7 @@ al = {} te = {} ba = {} nu = {}
   %annotate-spacing = ##t
   top-margin = 2\mm
   head-separation = 0\mm
-  page-top-space = 0\mm
+  obsolete-page-top-space = 0\mm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   system-count = 6
   ragged-bottom=##f
   ragged-last-bottom=##f
@@ -50,25 +50,25 @@ al = {} te = {} ba = {} nu = {}
 global = {
   \key re \major
   \time 6/8
-  \override Staff.NoteCollision #'merge-differently-headed = ##t
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
-  \override Script #'avoid-slur = #'inside
-  \override Fingering #'font-size = #'-4
+  \override Staff.NoteCollision.merge-differently-headed = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
+  \override Script.avoid-slur = #'inside
+  \override Fingering.font-size = #'-4
 }
 
-ot = {\once \override TextScript #'extra-offset = #'( 0 . 1 )}
-ott = {\once \override TextScript #'extra-offset = #'( 0 . 2 )}
-otm = {\once \override TextScript #'extra-offset = #'( 0 . -1 )}
-of = {\once \override Fingering #'extra-offset = #'( 0 . 1 )}
-off = {\once \override Fingering #'extra-offset = #'( 0 . 2 )}
-ofm = {\once \override Fingering #'extra-offset = #'( 0 . -1 )}
-offm = {\once \override Fingering #'extra-offset = #'( 0 . -2 )}
+ot = {\once \override TextScript.extra-offset = #'( 0 . 1 )}
+ott = {\once \override TextScript.extra-offset = #'( 0 . 2 )}
+otm = {\once \override TextScript.extra-offset = #'( 0 . -1 )}
+of = {\once \override Fingering.extra-offset = #'( 0 . 1 )}
+off = {\once \override Fingering.extra-offset = #'( 0 . 2 )}
+ofm = {\once \override Fingering.extra-offset = #'( 0 . -1 )}
+offm = {\once \override Fingering.extra-offset = #'( 0 . -2 )}
 
-e = { \once \override TextScript #'font-name = #"Emmentaler"}
+e = { \once \override TextScript.font-name = #"Emmentaler"}
 
 
-fu = \override Fingering #'direction = #UP
-fd = \override Fingering #'direction = #DOWN
+fu = \override Fingering.direction = #UP
+fd = \override Fingering.direction = #DOWN
 
 hu = {
   \stemUp
@@ -120,7 +120,7 @@ soprano =  \relative do' {
   |%15
   mi red-3 fad-1-5   dod-3 sid-2 dod-1-3
   |%16
-  mi-5 red8.-4 dod16-3   dod4 ~ \offm <la dod mi>8-1-3-5 ~
+  mi-5 red8.-4 dod16-3   dod4 ~ <la dod mi>8-1-3-5 ~
   |%17 soprano
   <la dod mi> <si re>-2-4 \e <la dod>^"1"^"3-4"   <sold si>4-2-3 <la dod>8-2-4
   %\break
@@ -253,7 +253,7 @@ tenor = \relative do' {
   \hu
   \fd
   \otm
-  la8  ^\markup { \musicglyph #"p" \italic { \null\null\null\null "(legato e dolce)" } } ~
+  la8  ^\markup { \musicglyph "p" \italic { \null\null\null\null "(legato e dolce)" } } ~
   |%1
   la4. s8 \of dod-1 si
   |%2tenor
@@ -374,86 +374,83 @@ basse =    \relative do {
   fad2.-2 \fermata
 }
 
-a = \rtoe
-q = \lheel
-
 pieds =    \relative do {
   \global
   \clef "bass"
   \nu
-  re8^\a
+  re8\rtoe
   |%1
-  la4._\a si8^\a la_\a sol_\q
+  la4.\ltoe si8\rtoe la\ltoe sol\lheel
   |%2basse
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%3
-  la2._\q \b
+  la2.\lheel \b
   |%4
-  si8_\a  dod^\a re^\q  la4_\a \b la8 \b
+  si8\ltoe  dod\rtoe re\rheel  la4\ltoe \b la8 \b
   |%5
-  re^\q  dod^\a si_\a lad^\a fad_\a si^\a
+  re\rheel  dod\rtoe si\ltoe lad\rtoe fad\ltoe si\rtoe
   |%6
-  la!_\a sold^\a fad_\a  mid_\q dod'^\a fad,_\a
+  la!\ltoe sold\rtoe fad\ltoe  mid\lheel dod'\rtoe fad,\ltoe
   |%7
-  si4.^\a  ~ si4 \b \b la8_\a \b
+  si4.\rtoe  ~ si4 \b \b la8\ltoe \b
   |%8
-  dod4.^\a ( fad,8 ) r re' ~
+  dod4.\rtoe ( fad,8 ) r re' ~
   |%9
-  la4.  si8^\a la_\a sol-\q
+  la4.  si8\rtoe la\ltoe sol\lheel
   |%10
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%11
   la2. \b
   |%12
-  si8_\a dod^\a re^\q  la4_\a \b la8
+  si8\ltoe dod\rtoe re\rheel  la4\ltoe \b la8
   |%13
-  re^\q dod^\a si_\q   dod_\a mid^\q fad^\a
+  re\rheel dod\rtoe si\lheel   dod\ltoe mid\rheel fad\rtoe
   |%14
-  mi!_\a red^\a dod_\a  sid_\q sold'^\a dod,_\a
+  mi!\ltoe red\rtoe dod\ltoe  sid\lheel sold'\rtoe dod,\ltoe
   |%15
-  fad4.^\a ~ fad4 \b mi8_\a
+  fad4.\rtoe ~ fad4 \b mi8\ltoe
   |%16
-  sold4.^\a (dod,8_\a)  r dod
+  sold4.\rtoe (dod,8\ltoe)  r dod
   |%17
-  re4._\q mi^\a ~
+  re4.\lheel mi\rtoe ~
   |%18
-  mi  la,4_\a \b la8_\a
+  mi  la,4\ltoe \b la8\ltoe
   |%19
-  si4._\q ~ si8 dod^\a si_\q
+  si4.\lheel ~ si8 dod\rtoe si\lheel
   |%20
-  la_\a sold^\a fad_\a   dod'4^\a r8
+  la\ltoe sold\rtoe fad\ltoe   dod'4\rtoe r8
   |%21
-  la4._\a si8^\a la_\a sol_\q
+  la4.\ltoe si8\rtoe la\ltoe sol\lheel
   |%22
-  fad_\a sol^\a mi_\a   la4.^\a ~
+  fad\ltoe sol\rtoe mi\ltoe   la4.\rtoe ~
   |%23
   la2. ~
   |%24
-  la4. ~ la4  \b la8_\a
+  la4. ~ la4  \b la8\ltoe
   |%25
-  re8^\a mi^\q fad^\a   sol4.^\q
+  re8\rtoe mi\rheel fad\rtoe   sol4.\rheel
   |%26
-  la^\a si^\q \b
+  la\rtoe si\rheel \b
   |%27
-  mi,8\rest mi\rest mi_\a   la4.^\a
+  mi,8\rest mi\rest mi\ltoe   la4.\rtoe
   |%28
-  mi8\rest mi8\rest fad_\a   si4^\a la8^\q
+  mi8\rest mi8\rest fad\ltoe   si4\rtoe la8\rheel
   |%29
-  sol4.^\a   fad8_\a si^\a sol_\a
+  sol4.\rtoe   fad8\ltoe si\rtoe sol\ltoe
   |%30
-  la4.^\a \b re,_\a ~
+  la4.\rtoe \b re,\ltoe ~
   |%31
   re2.~
   |%32
-  re4.~re8 re\rest fad^\a~
+  re4.~re8 re\rest fad\rtoe~
   |%33
-  fad sol^\q mi_\a    fad^\a re_\a si^\a
+  fad sol\rheel mi\ltoe    fad\rtoe re\ltoe si\rtoe
   |%34
-  la4._\a r
+  la4.\ltoe r
   |%35
-  r la^\a
+  r la\rtoe
   |%36
-  re,2._\a \fermata
+  re,2.\ltoe \fermata
   \bar "|."
 }
 
@@ -493,19 +490,19 @@ pieds =    \relative do {
     \new PianoStaff {
       <<
         \context Staff = dessus <<
-          \new Voice  \set Staff.midiInstrument = "oboe" \soprano
-          \new Voice  \set Staff.midiInstrument = "church organ" \alto
+          \new Voice  { \set Staff.midiInstrument = "oboe" } \soprano
+          \new Voice  { \set Staff.midiInstrument = "church organ" } \alto
         >>
         \context Staff = gauche <<
-          \new Voice \set Staff.midiInstrument = "church organ" \tenor
-          \new Voice \set Staff.midiInstrument = "church organ" \basse
+          \new Voice { \set Staff.midiInstrument = "church organ" } \tenor
+          \new Voice { \set Staff.midiInstrument = "church organ" } \basse
         >>
       >>
     }
     \context Staff = pedal <<
-      \new Voice \set Staff.midiInstrument = "church organ" \pieds
-      \new Voice  \set Staff.midiInstrument = "clarinet" \transpose do' do \pieds
+      \new Voice { \set Staff.midiInstrument = "church organ" } \pieds
+      \new Voice  { \set Staff.midiInstrument = "clarinet" } \transpose do' do \pieds
     >>
   >>
-  \midi {  tempoWholesPerMinute = #(ly:make-moment 50 4) }
+  \midi {  tempoWholesPerMinute = #50/4 }
 }

@@ -1,4 +1,4 @@
-\version "2.10.10"
+\version "2.26.0"
 
 \header {
   title = "Quintet KV. 581"
@@ -18,100 +18,67 @@
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
   lastupdated = "2008-06-09"
   footer = "Mutopia-2008/06/09-337"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 %%% Some useful macros
 
-cue = \once \override Stem   #'stroke-style = #'()
+cue = \once \override Flag.stroke-style = #'()
 
-raiseDynamics = \once \override DynamicText
-#'extra-offset = #'(0 . 1.0)
+raiseDynamics = \once \override DynamicText.extra-offset = #'(0 . 1.0)
 
-RaiseDynamics = \once \override DynamicText
-#'extra-offset = #'(0 . 1.5)
+RaiseDynamics = \once \override DynamicText.extra-offset = #'(0 . 1.5)
 
-lowerDynamics = \once \override DynamicText
-#'extra-offset = #'(0 . -1.0)
+lowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.0)
 
-LowerDynamics = \once \override DynamicText
-#'extra-offset = #'(0 . -1.5)
+LowerDynamics = \once \override DynamicText.extra-offset = #'(0 . -1.5)
 
-cresc = #'(italic "cresc.")
-decresc = #'(italic "decresc.")
-staccato = #'(italic "staccato")
-legato = #'(italic "legato")
+RaiseText = \once \override TextScript.extra-offset = #'(0 . 3)
 
-RaiseText = \once \override TextScript
-#'extra-offset = #'(0 . 3)
+raiseText = \once \override TextScript.extra-offset = #'(0 . 1)
 
-raiseText = \once \override TextScript
-#'extra-offset = #'(0 . 1)
+lowerText = \once \override TextScript.extra-offset = #'(0 . -1)
 
-lowerText = \once \override TextScript
-#'extra-offset = #'(0 . -1)
+raiseBeam = \once \override Stem.details.beamed-lengths = #'(4)
 
-LowerText = \once \override TextScript
-#'extra-offset = #'(0 . -2)
+tupletNum = \override TupletNumber.transparent = ##f
 
-raiseBeam = \once \override Stem #'details #'beamed-lengths = #'(4)
+noTupletNum = \override TupletNumber.transparent = ##t
 
-tupletNum = \override TupletNumber #'transparent = ##f
+tupletBracket = \override Staff.TupletBracket.bracket-visibility = ##t
 
-noTupletNum = \override TupletNumber #'transparent = ##t
+noTupletBracket = \override Staff.TupletBracket.bracket-visibility = ##f
 
-tupletBracket = \override Staff.TupletBracket #'bracket-visibility = ##t
+smartTupletBracket = \override Staff.TupletBracket.bracket-visibility = #'if-no-beam
 
-noTupletBracket = \override Staff.TupletBracket #'bracket-visibility = ##f
+lowerScript = \once \override Script.extra-offset = #'(0.0 . -1.0)
 
-smartTupletBracket = \override Staff.TupletBracket #'bracket-visibility = #'if-no-beam
+raiseScript = \once \override Script.extra-offset = #'(0.0 . 1.0)
 
-lowerScript = \once \override Script
-#'extra-offset = #'(0.0 . -1.0)
+RaiseScript = \once \override Script.extra-offset = #'(0.0 . 1.5)
 
-raiseScript = \once \override Script
-#'extra-offset = #'(0.0 . 1.0)
-
-RaiseScript = \once \override Script
-#'extra-offset = #'(0.0 . 1.5)
-
-stemOff = \override Stem   #'transparent = ##t
-stemOn = \override Stem   #'transparent = ##f
+stemOff = \override Stem.transparent = ##t
+stemOn = \override Stem.transparent = ##f
 
 blankNotes = {
-  \override NoteHead   #'transparent = ##t
-  \override Stem   #'transparent = ##t
+  \override NoteHead.transparent = ##t
+  \override Stem.transparent = ##t
 }
 
 visibleNotes = {
-  \override NoteHead   #'transparent = ##f
-  \override Stem   #'transparent = ##f
+  \override NoteHead.transparent = ##f
+  \override Stem.transparent = ##f
 }
 
-rf = #'(dynamic "rf")
-parentP = #'(columns (large "(") (dynamic "p") (large ")"))
-parentF = #'(columns (large "(") (dynamic "f") (large ")"))
-parentPP = #'(columns (large "(") (dynamic "pp") (large ")"))
-parentFF = #'(columns (large "(") (dynamic "ff") (large ")"))
-parentMP = #'(columns (large "(") (dynamic "mp") (large ")"))
-parentMF = #'(columns (large "(") (dynamic "mf") (large ")"))
-parentFP = #'(columns (large "(") (dynamic "fp") (large ")"))
-parentSF = #'(columns (large "(") (dynamic "sf") (large ")"))
-parentSFP = #'(columns (large "(") (dynamic "sfp") (large ")"))
-parentCresc = #'(columns (upright "(") (italic "cresc.") (upright ")"))
-parentDecresc = #'(columns (upright "(") (italic "decresc.") (upright ")"))
+parentShift = \once \override TextScript.extra-offset = #'(-1.0 . 0.0)
 
-parentShift = \once \override TextScript
-#'extra-offset = #'(-1.0 . 0.0)
-
-ParentShift = \once \override TextScript
-#'extra-offset = #'(-1.5 . 0.0)
+ParentShift = \once \override TextScript.extra-offset = #'(-1.5 . 0.0)
 
 %%% General markings and annotations for each movement
 
 
 markingsI =  {
-  \override Score.RehearsalMark #'extra-offset = #'(0.0 . 1.5)
+  \override Score.RehearsalMark.extra-offset = #'(0.0 . 1.5)
   \mark \markup { \large \bold "Allegro." }
   \skip1*79
   \break
@@ -121,14 +88,13 @@ markingsI =  {
 }
 
 markingsII =  {
-  \override Score.RehearsalMark #'extra-offset = #'(0.0 . 1.0)
+  \override Score.RehearsalMark.extra-offset = #'(0.0 . 1.0)
   \mark \markup { \large \bold "Larghetto." }
   \skip2.*85
   \bar "|."
 }
 
 markingsIII =  {
-  \override Score.RehearsalMark #'extra-offset = #'(0.0 . 1.5)
   \mark \markup { \large \bold "Menuetto." }
   s4
   \skip2.*7
@@ -154,23 +120,22 @@ markingsIIIbis =  {
   \skip2.*72
 
   s2
-  \bar ":|:"
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score.RehearsalMark #'self-alignment-X = #right
-  \mark \markup { \large \bold "M.D.C." }
+  \bar ":..:"
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.self-alignment-X = #right
+  \mark \markup { \large \bold "M.D.C." \italic "senza replica" }
 
   s4
   \skip2.*50
 
   s2
-  \bar ":|"
-  \once \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  \once \override Score.RehearsalMark #'self-alignment-X = #right
-  \mark \markup { \large \bold "M.D.C." }
+  \bar ":|."
+  \once \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  \once \override Score.RehearsalMark.self-alignment-X = #right
+  \mark \markup { \large \bold "M.D.C." \italic "senza replica" }
 }
 
 markingsIV =  {
-  \override Score.RehearsalMark #'extra-offset = #'(1.0 . 1.5)
   \mark \markup { \large \bold "Allegretto con Variationi." }
   \skip1*16
   \break

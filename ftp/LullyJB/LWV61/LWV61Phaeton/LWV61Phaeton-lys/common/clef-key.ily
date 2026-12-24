@@ -45,17 +45,15 @@
 #(set-object-property! 'key  'backend-doc "Incipit key music")
 
 staffStart =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    (if (or (eqv? #t (ly:get-option 'non-incipit))
            (eqv? #t (ly:get-option 'ancient-style)))
        (make-music 'Music)
        #{
          \set Staff.vocalName = ""
-         \once \override Staff.InstrumentName #'self-alignment-X = #RIGHT
-         \once \override Staff.InstrumentName #'self-alignment-Y = #UP
-         \once \override Staff.InstrumentName #'Y-offset = #4
-         \once \override Staff.InstrumentName #'padding = #0
-         \once \override Staff.InstrumentName #'stencil =
+         \once \override Staff.InstrumentName.self-alignment-X = #RIGHT
+         \once \override Staff.InstrumentName.padding = #0
+         \once \override Staff.InstrumentName.stencil =
          #(lambda (grob)
             (let ((clef (ly:grob-property grob 'clef))
                   (key (ly:grob-property grob 'key)))
@@ -77,7 +75,7 @@ staffStart =
                                                  (make-music
                                                   'SkipMusic
                                                   'duration
-                                                  (ly:make-duration 3 0 1 1)))))
+                                                  (ly:make-duration 3 0 1/1)))))
                          (score (ly:make-score music))
                          (mm (ly:output-def-lookup layout 'mm))
                          (indent (ly:output-def-lookup layout 'indent))
@@ -89,13 +87,7 @@ staffStart =
                     (ly:output-def-set-variable! layout 'ragged-right #f)
                     (ly:score-add-output-def! score layout)
                     (set! (ly:grob-property grob 'long-text) (markup #:score score)))))
-            ;; hack. Why are Staff.InstrumentName overrides permanent,
-            ;; even with \once, and non re-overridable?
-            (let ((short-text (ly:grob-property grob 'text)))
-              (if (markup? short-text)
-                  (set! (ly:grob-property grob 'text)
-                        (markup #:null #:raise -4.5 #:concat (short-text #:hspace 0.5)))))
-            (ly:system-start-text::print grob))
+            (system-start-text::print grob))
        #}))
 
 #(define french-clefs '((dessus french . treble)
@@ -150,11 +142,11 @@ staffStart =
                              (make-clef-set modern-clef)))))))
 
 clef =
-#(define-music-function (parser location clef-name) (string?)
+#(define-music-function (clef-name) (string?)
    (make-ancient-or-modern-clef clef-name))
 
 forcedClef =
-#(define-music-function (parser location clef-name) (string?)
+#(define-music-function (clef-name) (string?)
    (make-music 'SequentialMusic
                'elements (list (make-music 'ContextSpeccedMusic
                                            'context-type 'Staff
@@ -164,15 +156,15 @@ forcedClef =
                                (make-ancient-or-modern-clef clef-name))))
 
 #(define (make-key-set note key-alist)
-   (let ((pitch (ly:music-property (car (ly:music-property
-                                         note 'elements))
-                                   'pitch)))
+   (let* ((elements (ly:music-property note 'elements))
+          (pitch (ly:music-property (if (pair? elements) (car elements) note)
+                                    'pitch)))
      (make-music 'KeyChangeEvent
                  'pitch-alist (ly:transpose-key-alist key-alist pitch)
                  'tonic pitch)))
 
 oldKey =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (let ((key-set (make-key-set note key-alist)))
      (if (eqv? #t (ly:get-option 'ancient-style))
          key-set
@@ -186,13 +178,13 @@ oldKey =
                                           'symbol 'InstrumentName)))))
 
 newKey =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (if (eqv? #t (ly:get-option 'ancient-style))
        (make-music 'Music)
        (make-key-set note key-alist)))
 
 keys =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (let ((key-set (make-key-set note key-alist)))
      (if (eqv? #t (ly:get-option 'ancient-style))
          key-set

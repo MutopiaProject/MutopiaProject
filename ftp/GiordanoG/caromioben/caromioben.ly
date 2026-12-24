@@ -1,4 +1,3 @@
-#(ly:set-option 'old-relative)
 \header{
   title = "Caro Mio Ben"
   subtitle = "(Come once again)"
@@ -23,9 +22,9 @@
   lastupdated = "2009-08-05"
 
   footer = "Mutopia-2009/08/05-22"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
-\version "2.12.0"
+\version "2.26.0"
 % attempt to fit onto two pages.
 #(set-global-staff-size 18)
 
@@ -37,7 +36,7 @@
 global = {
   \time 4/4
   \key d \major
-  \override Staff.TimeSignature   #'style = #'C
+  \override Staff.TimeSignature.style = #'C
 }
 
 tune = \relative c''{
@@ -50,9 +49,9 @@ tune = \relative c''{
   a2 b4  a8. g16 |
   fis2 g4 fis8 e |
   a2 d,4 ( \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     e16[  d16)]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
 
   cis8 d |
@@ -78,24 +77,24 @@ tune = \relative c''{
   %25
   a8[(  d)]  d,[ (  g)] fis4(  e8.) d16 |
   d2 \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     g16[ \p ( a16]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
 
   b4) a8. g16 |
   fis4 r4 \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     g16[ ( \<   a16]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   b4)
   a8.\! g16 |
   fis4 r4 d'4 cis8 b |
   a2( \grace {
-    \override Stem   #'stroke-style = #"grace"
+    \override Flag.stroke-style = #"grace"
     b16[ a gis a]
-    \revert Stem #'stroke-style
+    \revert Flag.stroke-style
   }
   d4)\fermata r4 |
   %30
@@ -121,7 +120,7 @@ pianoRH = \relative c' {
     { \voiceTwo <cis a>4 }
   >> |
   \context Staff <<
-    {  \voiceOne  a8[(  d)]  d,[(  g)] fis4 \shiftOn  e8.[ d16] }\\
+    {  \voiceOne  a'8[(  d)]  d,[(  g)] fis4 \shiftOn  e8.[ d16] }\\
     {  \voiceTwo d4_\markup{\italic {largamente}} b d  d8[ cis] }
   >>
   %5
@@ -135,7 +134,7 @@ pianoRH = \relative c' {
     {\voiceOne  fis8[ e]}\\
     {\voiceTwo cis4}
   >> |
-  <a d, a>2) <d, gis,> |
+  <a' d, a>2) <d, gis,> |
   <<
     {\voiceOne d4(  cis) }\\
     {\voiceTwo a2}
@@ -150,15 +149,15 @@ pianoRH = \relative c' {
     { \voiceOne  a8.[( g16] | <fis d>2) }\\
     { \voiceTwo cis4 | s2 }
   >>
-  <g e b>4(
+  <g' e b>4(
   <<
     {\voiceOne  fis8[ e] }\\
     {\voiceTwo cis4}
   >> |
-  <a d,>4)  <<
+  <a' d,>4)  <<
     {\voiceOne  d,8[ g]}\\
     {\voiceTwo b,4}
-  >> <fis d a>4 <e cis g> |
+  >> <fis' d a>4 <e cis g> |
   <d fis,>8[ a' d fis] <a d, a>4(
   <<
     { \voiceOne  g8.[ fis16] }\\
@@ -171,7 +170,7 @@ pianoRH = \relative c' {
     { \voiceOne a4(  gis)} \\
     {\voiceTwo <e b>2}
   >>
-  <b e, b>4 <b gis b,> |
+  <b' e, b>4 <b gis b,> |
   <a cis, >4.\<  r8 < a e a,>4 <  gis e d>8[ <a e cis>\!] |
   <gis e b \> >4 <a e a,>8[ <a d,>] <a e cis>4 <gis e  d > \! |
   <a e cis>2 <g! e b  >4\pp  <e a,> |
@@ -184,7 +183,7 @@ pianoRH = \relative c' {
     {\voiceTwo s2 | d,4 (  cis) }
   >>
   <<
-    {\voiceOne b4( <a fis>8.[  <g e>16] | <fis b,>2)}\\
+    {\voiceOne b'4( <a fis>8.[  <g e>16] | <fis b,>2)}\\
     {\voiceTwo b,4 \p cis | \shiftOn e4 (  d) }
   >>
   <g e b >4(\mf  <fis d a>8.[ <e cis a>16] |
@@ -202,7 +201,7 @@ pianoRH = \relative c' {
     {\voiceOne <cis fis,>8[ <b g>] }\\
     {\voiceTwo  d,4 }
   >>
-  <a d, a>4 r4 r4\fermata <g e b >\f |
+  <a' d, a>4 r4 r4\fermata <g e b >\f |
   %30
   <fis d a>2 <e cis a g> |
   <d a fis> <d' fis, d>4(
@@ -210,7 +209,7 @@ pianoRH = \relative c' {
     {\voiceOne <cis fis,>8[ <b g>] }\\
     {\voiceTwo d,4}
   >> |
-  <a d,>8[_\markup{\italic {rit.}} d d, \< <g e b>] <fis d a>4 <e cis   g > \!
+  <a' d,>8[_\markup{\italic {rit.}} d d, \< <g e b>] <fis d a>4 <e cis   g > \!
   <d fis,>2)\fermata \bar "|."
 }
 
@@ -312,12 +311,11 @@ EnglishWords = \lyricmode {
 words = \lyricmode <<
   \context Lyrics = It {
     \set associatedVoice = #"tune"
-    \override Lyrics . LyricText #'font-shape = #'roman
     \ItalianWords
   }
   \context Lyrics = En {
     \set associatedVoice = #"tune"
-    \override Lyrics . LyricText #'font-shape = #'italic
+    \override Lyrics.LyricText.font-shape = #'italic
     \EnglishWords
   }
 >>
@@ -339,9 +337,6 @@ voice = \context Staff = "voice" <<
   }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 4)
-    }
+    \tempo 4 = 80
   }
 }

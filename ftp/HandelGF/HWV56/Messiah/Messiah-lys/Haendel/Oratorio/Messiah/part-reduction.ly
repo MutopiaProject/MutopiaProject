@@ -9,10 +9,6 @@
 \opusTitle "Messiah"
 \include "Haendel/Oratorio/Messiah/common.ily"
 
-\layout {
-  \context { \Score \override VerticalAlignment #'max-stretch = ##f }
-}
-
 \paper {
   #(define page-breaking (if (eqv? (*part*) 'vocal)
                              ly:optimal-breaking
@@ -36,7 +32,7 @@
   }
   \markup\null\pageBreak
   %% Table of contents
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%
@@ -54,7 +50,7 @@
   \includeScore "ACairTenor"
 }
 \bookpart {
-  \paper { between-system-padding = 0\mm }
+  \paper { obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) }
   \pieceToc \markup { Chorus: \italic { And the glory of the Lord } }
   \includeScore "ADchorus"
   \pieceToc \markup { Recitative: \italic { Thus saith the Lord of Hosts } (bass) }
@@ -67,7 +63,7 @@
   \includeScore "AFBairAlto"
 }
 \bookpart {
-  \paper { between-system-padding = 0\mm }
+  \paper { obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) }
   \pieceToc \markup { Chorus: \italic { And He shall purify the sons of Levi } }
   \includeScore "AGchorus"
 }
@@ -78,7 +74,7 @@
   \includeScore "AIairAlto"
 }
 \bookpart {
-  \paper { between-system-padding = 0\mm }
+  \paper { obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) }
   \pieceToc \markup { Chorus: \italic { O thou that tellest good tidings } }
   \includeScore "AJchorus"
 }
@@ -89,7 +85,7 @@
   \includeScore "ALairBass"
 }
 \bookpart {
-  \paper { between-system-padding = 0\mm }
+  \paper { obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) }
   \pieceToc \markup { Chorus: \italic { For unto us a child is born } }
   \includeScore "AMchorus"
 }
@@ -108,7 +104,7 @@
   \includeScore "ARrecitSoprano"
 }
 \bookpart {
-  \paper { between-system-padding = 0\mm }
+  \paper { obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space) }
   \pieceToc \markup { Chorus: \italic { Glory to God in the highest } }
   \includeScore "ASchorus"
 }
@@ -126,7 +122,7 @@
 }
 \bookpart {
   \paper {
-    between-system-padding = 0\mm
+    obsolete-between-system-padding = 0\mm  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)
     #(define page-breaking ly:minimal-breaking)
   }
   \pieceToc \markup { Chorus: \italic { His yoke is easy, His burthen } }

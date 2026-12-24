@@ -207,7 +207,7 @@
           fad'' sol'' la'' la' si' dod'' |
         }
       >>
-      <fad'' la'> <re'' fad'> <sol'' re'' sol'>4-| <sol'' si' sol'>-| |
+      <fad'' la'> <re'' fad'> <sol'' re'' sol'>4-! <sol'' si' sol'>-! |
       <sol'' dod'' mi''>4. <la'' mi''>8 <fad'' re''> <mi'' dod''> |
       <fad'' re''> <sol'' si' mi''> <mi'' dod'' la'>4. <re'' la'>8 |
       <re'' fad' la'>2 \fermata r4 |

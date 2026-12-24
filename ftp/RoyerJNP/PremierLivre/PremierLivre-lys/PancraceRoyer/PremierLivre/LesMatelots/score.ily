@@ -31,7 +31,7 @@
               la'[ sold']
             }
           >> mi'4 r sold'8. la'16 |
-          \appoggiatura la'8 si'2 \mordent re'4 fa''-| |
+          \appoggiatura la'8 si'2 \mordent re'4 fa''-! |
           fa''8 ( mi'' do'' mi'' ) mi'' ( re'' si' re'' )|
           re'' ( do'' si' la' ) do'' ( si' la' sold' )|
           sold'2 (\suspension la'8 )\mordent r r4 |

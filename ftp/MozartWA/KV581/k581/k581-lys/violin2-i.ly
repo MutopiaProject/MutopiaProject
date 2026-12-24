@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIIFirstMov =  \relative cis'' {
   \key a \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     cis2(\p a
@@ -64,7 +63,7 @@ violinIIFirstMov =  \relative cis'' {
     | <b e>
     | <cis fis>
     | << { b ~ b } \\ { fis'(  e) } >>
-    | <fis' a>
+    | <fis a>
     | << { a4( gis2  fis4) } \\ b,1 >>
     | e8 b4\pp b b b8 ~
     | b b4 b b b8(
@@ -76,7 +75,7 @@ violinIIFirstMov =  \relative cis'' {
     |  c) c4 c c c8 ~
     | c c4 c c c8(
     |  b) <b d>4 <b d> <b d> <b d>8(
-    | \lowerText   c)[\cresc c c c] c4 r
+    | c)[\cresc c c c] c4 r
     | r8  c[ c c] c4 r
     | r8  dis[ dis dis] dis4 r
 
@@ -86,7 +85,7 @@ violinIIFirstMov =  \relative cis'' {
     | e,4 r r16  gis[( a b]  cis[ dis e  fis)]
     |  gis8[(  e) gis-. gis-.]  gis[(  e) b-. gis-.]
     | <<
-      a1\f\startTrillSpan
+      a1\startTrillSpan
       { s2. s8\stopTrillSpan \tiny \stemUp gis16[ a] \stemNeutral \normalsize }
     >>
     | gis4 r e\p e
@@ -140,22 +139,21 @@ violinIIFirstMov =  \relative cis'' {
     | b1\fp ~
     | b
     | gis'\fp
-    |  gis'16[( b gis  e)]  e[( gis e  b)]
+    |  gis'16[(\fp b gis  e)]  e[( gis e  b)]
     b[( e b  gis)]  gis[( b gis  e)]
     | e1\fp ~
     | e
     | dis\fp
 
 %%% 110
-    |  dis'16[( fis dis  a)]  a[( dis a  fis)]
+    |  dis'16[(\fp fis dis  a)]  a[( dis a  fis)]
     fis[( a fis  dis)]  dis[( fis dis  a)]
     | b4 r r2
-    | r8  a[(\parentF c  e)]  a[( c e  a)]
+    | r8  a[(-\parenthesize \f c  e)]  a[( c e  a)]
     |  gis16[( b gis  e)]  e[( gis e  b)]
     b[( e b  gis)]  gis[( b gis  e)]
-    | a1(\parentSFP
-%%% In the B & H score the first gis has a (sf)
-    |   gis8)[ gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
+    | a1(-\parenthesize \sf
+    |   gis8)[-\parenthesize \sf gis-.\p gis-. gis-.]  gis[-. gis-. gis-. gis-.]
     | r <fis a>-[ <fis a> <fis a>-] <fis a>-[ <fis a> <fis a> <fis a>-]
     | r <gis b>-[ <gis b> <gis b>-] <gis b>-[ <gis b> <gis b> <gis b>-]
     | a2( e
@@ -241,8 +239,8 @@ violinIIFirstMov =  \relative cis'' {
     | d4 d,2\fp d4 ~
     | d8 r a'-. r d-. r fis-. r
     | r4 a2(\fp  fis8) r
-    | dis r a r a r c, r
-    | cis!4\parentF r r16  cis[(\f d e]  fis[ gis a b]
+    | dis-. r a-. r a-. r c,-. r
+    | cis!4-\parenthesize \f r r16  cis[(\f d e]  fis[ gis a b]
 
 %%% 190
     |  cis8[  a) a'-. a-.]  a[(  e) cis'-. cis-.]

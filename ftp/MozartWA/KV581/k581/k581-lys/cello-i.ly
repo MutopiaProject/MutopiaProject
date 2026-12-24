@@ -1,14 +1,13 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 celloFirstMov =  \relative a, {
   \key a \major
   \clef bass
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     a2(\p cis
@@ -35,9 +34,9 @@ celloFirstMov =  \relative a, {
 %%% 20
     | R1*6
     | r8 \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue fis32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     e16[(\p dis]  e8[ fis]  gis[ a ais  b)]
     |  cis[( b ais b]  ais[ b cis  dis)]
@@ -54,7 +53,7 @@ celloFirstMov =  \relative a, {
     | c1(\fp
     |  b4) r r2
     | c1(\fp
-    |  b4) r \< b  r\!
+    |  b4) r \< b\!  r
 
 %%% 40
     | b\f r b' r
@@ -76,7 +75,7 @@ celloFirstMov =  \relative a, {
     | a, e' a r
     | d,,! a' d r
     | g, d' g r
-    | r8  c,[_\markup { \raise #-0.5 { \italic cresc. } }^\markup { arco }
+    | r8  c,[\cresc^\markup { arco }
     c c] c4 r
     | r8  c[ c c] c4 r
     | r8  c[ c c] c4 r
@@ -95,8 +94,8 @@ celloFirstMov =  \relative a, {
 
 %%% 70
     |  e[ e e e]  e[ e e e]
-    | e4 e, gis'2( \<
-    | a  b\!
+    | e4 e, << gis'2( { s4 s4 \< } >>
+    | << a2 { s4 s4\! } >>  b2
     | cis  dis)
     | e4(  cis) b2
     | R1
@@ -130,7 +129,7 @@ celloFirstMov =  \relative a, {
     | e!1\fp ~
     | e
     | d\fp
-    |  b''16[(\fp d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]  b[( d b  fis)]
+    |  b''16[(\sfp d b  fis)]  fis[( b fis  d)]  d[( fis d  b)]  b[( d b  fis)]
     | d1\fp ~
     | d
     | cis\fp
@@ -143,7 +142,7 @@ celloFirstMov =  \relative a, {
     | e-.\fp e'-. c-. a-.
     | e-.\fp e'-. b-. gis-.
     | e-.\fp e'-. c-. a-.
-    | e-.\parentSF e'-.\f r e-.
+    | e-.-\parenthesize \sf e'-.\p r e-.
     | e-. e'-. r e-.
     | e-. e-. r2
 
@@ -162,9 +161,9 @@ celloFirstMov =  \relative a, {
 %%% 131
     | r2 r8  a,8[-.\f b-. cis-.]
     |  d[-. \grace {
-      \override Stem   #'stroke-style = #"grace"
+      \override Flag.stroke-style = #"grace"
       \cue e32
-      \revert Stem #'stroke-style
+      \revert Flag.stroke-style
     }
     d16( cis]  d8[ e]  fis[ g gis  a)]
     |  b[( a gis a]  gis[ a b  cis)]
@@ -230,9 +229,9 @@ celloFirstMov =  \relative a, {
     |  e[( d cis b]  a[ g fis  e)]
     | d2\fp d ~
     | d4 r r2
-    | dis1 ~
+    | dis1\fp ~
     | dis
-    | e4\parentF r r2
+    | e4-\parenthesize \f r r2
 
 %%% 190
     | R1*2

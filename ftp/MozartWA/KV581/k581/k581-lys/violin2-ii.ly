@@ -1,18 +1,15 @@
-#(ly:set-option 'old-relative)
 %%% -*- LilyPond -*-
 
-\version "2.10.10"
+\version "2.26.0"
 
 violinIISecondMov =  \relative a {
   \key d \major
   \clef violin
 
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 
-  \once \override TextScript
-  #'extra-offset = #'(0 . -3.5)
-  d8[(_\markup { \dynamic p \italic { con sordino } }
+  d8[(\p_\markup { \italic { con sordino } }
   a d a d  a)]
   |  d[( b d b d  b)]
   |  e[( b  e) e( d  cis)]
@@ -68,7 +65,7 @@ violinIISecondMov =  \relative a {
   | cis!4 a''2 ~
   | a4 g2 ~
   | g4 fis2 ~
-  | fis8 \< fis,4 e  d8\!
+  | fis8 fis,4 \< e  d8\!
   | cis2\f r4
 
 %%% 50

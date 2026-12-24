@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 \include "spring1.ly"
 \include "spring1a.ly"
 \include "spring1b.ly"
@@ -25,7 +25,7 @@
     \set Score.skipBars = ##t
     % part=solo
     % helps sonnet lines
-    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
     \new Staff = "solo"
     \with { \consists Mark_engraver }
     <<
@@ -51,7 +51,7 @@
   <<
     \set Score.skipBars = ##t
     % part=solo
-    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
     \new Staff = "solo"
     \with { \consists Mark_engraver }
     <<
@@ -80,7 +80,7 @@
   <<
     \set Score.skipBars = ##t
     % part=solo
-    \override Score.PaperColumn #'keep-inside-line = ##t
+    \override Score.PaperColumn.keep-inside-line = ##t
     \new Staff = "solo"
     \with { \consists Mark_engraver }
     <<

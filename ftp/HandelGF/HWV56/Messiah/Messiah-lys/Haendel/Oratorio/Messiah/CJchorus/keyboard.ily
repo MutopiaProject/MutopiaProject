@@ -2,7 +2,7 @@
   \new Staff = "up" <<
     \global
     {
-      \override Staff.NoteCollision #'merge-differently-dotted = ##t
+      \override Staff.NoteCollision.merge-differently-dotted = ##t
       R1*5 |
       \updown la4. si8 dod' re' mi' si |
       dod'[ la] \upup fad'2 mi'4 |
@@ -184,7 +184,7 @@
         }
       >>
       <dod''' mi'' la''>2 <dod''' mi'' la''> |
-      R1\fermataMarkup |
+      R1\fermata |
       <re''' la'' re''>2 <re''' fad'' la''> |
       <re''' mi'' la''>2 <dod''' mi'' la''> |
       <re''' fad'' la''>\breve*1/2 |
@@ -193,7 +193,7 @@
   \new Staff = "down" <<
     \global \clef "bass"
     {
-      \override Staff.NoteCollision #'merge-differently-dotted = ##t
+      \override Staff.NoteCollision.merge-differently-dotted = ##t
       re4. mi8 fad sol la mi |
       fad re si2 la4 |
       re sol2 fad4 |
@@ -322,7 +322,7 @@
       si,4 si2 fad4 |
       sol re si mi |
       sol1 |
-      R1^\fermataMarkup |
+      R1^\fermata |
       fad2 re |
       la la, |
       <re, re>\breve*1/2 |
