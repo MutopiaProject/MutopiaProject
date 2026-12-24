@@ -124,5 +124,5 @@ global = {
     titre = "Premier prélude"
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 100 4) } }
+  \midi { \tempo 4 = 100 }
 }

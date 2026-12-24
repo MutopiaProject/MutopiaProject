@@ -12,11 +12,6 @@
 %}
 
 
-mbreak={\break}
-%mbreak={}
-mPageBreak={\pageBreak}
-%mPageBreak={}
-
 staffUp = \change Staff = "upper"
 staffDown = \change Staff = "lower"
 
@@ -35,7 +30,6 @@ scrRitPar = \markup \italic "(rit.)"
 scrSolo = \markup \bold "Solo"
 scrUber = \markup \small "(über drei Saiten)"
 scrFingerOnePar = \markup { \concat { \tiny { "(" }  \finger 1 \tiny { ")" } } }
-scrFingerFourPar = \markup  \combine  \finger " 4" \tiny "( )"
 scrFingerOpParTwo = \markup { \concat { \tiny { "(" }  \finger 2 } }
 scrFingerOneClPar = \markup { \concat {  \finger 1 \tiny { ")" }  } }
 scrFingerOpParThree = \markup { \concat { \tiny { "(" }  \finger 3 } }
@@ -47,14 +41,12 @@ scrI = \markup \smaller "I"
 scrII = \markup \smaller "II"
 scrIIPar = \markup \center-align \smaller " (II)"
 scrIVPar = \markup \left-align \small "(IV)"
-scrNoPad = \once \override TextScript.padding = #'()
 scrTrillPar = \markup { \concat { "(" \musicglyph #"scripts.trill" ")" } }
 scrOpen = \markup \small "o"
 scrUpBow = \markup \left-align \musicglyph #"scripts.upbow"
 scrDownBow = \markup \left-align \musicglyph #"scripts.downbow"
 scrStaccato = \markup \center-align { \concat { \hspace #1.4 \musicglyph #"scripts.staccato" } }
 
-posScriptA = \once \override DynamicText.extra-offset = #'(-1.7 . 1.1)
 posScriptB = \once \override Fingering.extra-offset = #'(3 . -3.5)
 posScriptC = \once \override Script.extra-offset = #'(0.7 . 1.3)
 posScriptD = \once \override TupletNumber.extra-offset= #'(0 . -1.4)
@@ -80,7 +72,6 @@ scriptPriorityA = \temporary \override Staff.TextScript.outside-staff-priority =
 
 beamLessSlant = \once \override Beam.damping = #4
 
-adjBeamA = \once \override Beam.positions = #'(-3.1 . -3.3)
 
 condenseRests = \set Score.skipBars = ##t
 

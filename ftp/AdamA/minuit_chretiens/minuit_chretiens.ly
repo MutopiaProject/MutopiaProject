@@ -65,7 +65,7 @@ pb = \change Staff = basse
                              (if id (list 'context-id id) '()))))
 #(define*-public (mus:override context layout property val #:optional once)
    "Layout property override.
- \once\override Voice.Fingering #'padding = #3
+ \\once\\override Voice.Fingering #'padding = #3
  <=>
  (mus:override 'Voice 'Fingering 'padding 3 #t)"
    (mus:make-context context (make-music 'OverrideProperty
@@ -78,7 +78,7 @@ pb = \change Staff = basse
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-zza = \times 2/3 {\stemUp  \pb  mi8 ([ \pd do' \pb sol \pd mi' do\pb  sol ]) }
+zza = \times 2/3 {\voiceOne  \pb  mi8 ([ \pd do' \pb sol \pd mi' do\pb  sol ]) }
 zzb = \times 2/3 {\stemUp \pb fa8 ([ \pd do' \pb la \pd fa' do \pb la ]) }
 zzc = \times 2/3 {\stemUp \pb fa8 ([ \pd si \pb sol \pd re' si \pb sol ]) }
 zzd = \times 2/3 {\stemUp \pb mi8 ([ lad8 sol8 \pd mi'8 \pb lad,8 sol8 ]) }
@@ -90,7 +90,7 @@ zzi = << { \pb \override Stem #'transparent = ##t fa2 } \\ \times 2/3 {\stemUp \
 zzj = << { \pb \override Stem #'transparent = ##t mi2 } \\  \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd si'8 \pb sol8 \pd mi'8 si8 \pb sol8 ]) } >>
 zzk = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8  \pb la8 \pd re8 do8 \pb la8 ]) } >>zzl = << { \pb \override Stem #'transparent = ##t fa2 } \\ \times 2/3 {\stemUp \pb  \once \override NoteHead #'transparent = ##t fa8 ([ \pd si \pb sol \pd re' si \pb sol ]) } >>
 zzm = << { \pb \override Stem #'transparent = ##t sol2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t sol8 ([ \pd mi'8 do8 sol'8 mi8 do8 ]) } >>
-zzn = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8 \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
+zzn = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8 \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
 zzo = << { \pb \override Stem #'transparent = ##t re2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t re8 ([ \pd si'8 \pb sol8 \pd re'8 si8 \pb sol8 ]) } >>
 zzp = << { \pb \override Stem #'transparent = ##t fa,2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t fa8 ([ \pd re'8  \pb la8 \pd fa'8 re8 \pb la8 ]) } >>
 zzq = << { \pb \override Stem #'transparent = ##t re2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t re8 ([ \pd si'8  \pb sol8 \pd re'8 si8 \pb sol8 ]) } >>
@@ -153,7 +153,6 @@ chant = \lyricmode {
 
 
 dessus = \relative do {
-  % \override TupletBracket #'number-visibility = ##f
   \repeat unfold 2 {
     \zza \zza
   }
@@ -198,16 +197,16 @@ dessus = \relative do {
   %22
   \zzn \zzl
   %23
-  << { \pb \override Stem #'transparent = ##t \once \override TextScript #'extra-offset = #'(0.0 . +10.5) mi2^\markup{\italic {cresc.}} } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8 \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
+  << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8^\markup{\italic {cresc.}} \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
   \zzn
   %24
   \zzq \zzq
   %25
   \zzm \zzp
   %n cf. § 5.10.6 pour les hampes de notes sur deux portées.
-  \zzn << \pb \stemUp  \once \override Stem #`length = #22 fa4 \once \override Stem #`flag-style = #`no-flag sol4 \\ \pd \stemUp si4  re4  >> <<\pd si'4\rest \\ \pb s4 >>
+  \zzn << \pb \stemUp  fa4 sol4 \\ \pd \stemUp si4  re4  >> <<\pd si'4\rest \\ \pb s4 >>
   % XX
-  << \pb \stemUp \once \override Stem #`length = #22 <mi,, sol>4 \\ \pd \stemUp do'4 >> r4 <do sol' do>4 ~ <do sol' do>8. [ <do sol' si>16]
+  << \pb \stemUp \once \override Stem #'length = #22 <mi,, sol>4 \\ \pd \stemUp do'4 >> r4 <do sol' do>4 ~ <do sol' do>8. [ <do sol' si>16]
   % XXX
   <do fa si>2 <re fa la>4 <re fa la>8. [ <re fa la>16 ]
   %
@@ -258,7 +257,7 @@ basse = \relative do, {
   %15
   << {\stemDown \slurDown do'4 (sol4 do4) r4} \\ {do,2 ~ do4 s4} >>
   %16
-  \appoggiatura{ \once \override TextScript #'extra-offset = #'(0.0 . +4.0) la16^\markup{\dynamic f}  [ mi'16]} <la, la'>1
+  \appoggiatura{ la16^\f  [ mi'16]} <la, la'>1
   %17
   \appoggiatura{mi16 [ si'16]} <mi, mi'>1
   %18
@@ -302,13 +301,11 @@ basse = \relative do, {
 \score {
   <<
     \context Voice = melodie {
-      \override Score.InstrumentName #'space-alist = #'((left-edge extra-space . 3.0))
       \set Staff.instrument = #"CHANT."
       \autoBeamOff
       \melodie
     }
-    \context Lyrics \chant
-    \override VerticalAlignment #'forced-distance = #3
+    \context Lyrics \with { associatedVoice = #"melodie" } \chant
     \context PianoStaff
     <<
       \set PianoStaff.instrument = #"PIANO."

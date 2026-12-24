@@ -1,5 +1,4 @@
 global = {
-  #(override-auto-beam-setting '(end * * 6 4) 3 4 'Score)
   \time 6/4
   \key d \minor
   s1.*18
@@ -12,8 +11,7 @@ global = {
       \global
       \clef soprano
       \new Voice {
-        \set Score.rehearsalMarkAlignSymbol = #'time-signature
-        \override Score.RehearsalMark #'X-offset = #0.0
+        \override Score.RehearsalMark.X-offset = #0.0
         \mark "Mesuré"
         \oneVoice r8 d'' c'' a' bes' fis' g' d' es' c' d' a
         bes g bes c' d' e' \voiceOne f'4 g'4. a'8
@@ -107,5 +105,5 @@ global = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

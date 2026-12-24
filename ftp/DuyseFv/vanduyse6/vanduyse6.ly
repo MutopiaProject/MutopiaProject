@@ -420,54 +420,54 @@ bas = \relative c {
 
 toptekst = \lyricmode {
   Wil -- len wy, wil -- len wy
-  't_haes -- ken ja -- gen door de heî?"
-Ja, wy wil -- len door de hei -- de 
-'t_haes -- ken ja -- gen al -- le bei -- de,
-'t_haes -- ken wil -- len wy ja -- gen gaen 
-'t_haes -- ken wil -- len wy ja -- gen gaen."
+  't_haes -- ken ja -- gen door de "heî?\""
+  Ja, wy wil -- len door de hei -- de
+  't_haes -- ken ja -- gen al -- le bei -- de,
+  't_haes -- ken wil -- len wy ja -- gen gaen
+  't_haes -- ken wil -- len wy ja -- gen "gaen.\""
   Deur, haes -- ken, doo -- de -- lik haes -- ken,
   deur, haes -- ken, door de heî,
   Deur, haes -- ken, doo -- de -- lik haes -- ken,
   deur, haes -- ken, door de heî.
   Wil -- len wy, __ wil -- len wy __
-  't_haes -- ken ja -- gen door de heî?"
+  't_haes -- ken ja -- gen door de "heî?\""
 
-'t_Haes -- ken bly, 't_haes -- ken bly
-kwam ge -- loo -- pen door de heî;
-on -- der 't_groen ge -- boomt ge -- ze -- ten,
-wa -- ren zy ge -- heel ver -- ge -- ten
-wat ze moes -- ten ja -- gen gaen,
-wat ze moes -- ten ja -- gen gaen.
-Haes -- ken vry, haes -- ken bly!
-Haes -- ken bly, haes -- ken vry,
-wil maar spe -- len door de heî;
-'t_ja -- ger -- ken dat is ge -- van -- gen 
-deur heur schoo -- ne roo -- de wan -- gen,
-'t_meis -- ken wil -- de hem ja -- gen gaen,
-'t_meis -- ken wil -- de hem ja -- gen gaen,
-Deur, haes -- ken, doo -- de -- lik haes -- ken,
-deur, haes -- ken, door de heî, 
-Deur, haes -- ken, doo -- de -- lik haes -- ken,
-deur, haes -- ken, door de heî. 
-% Original print has here "blij / vrij", not "bly / vry" as before:
-Haes -- ken blij, haes -- ken vrij,
-wil maar spe -- len door de heî. __
+  't_Haes -- ken bly, 't_haes -- ken bly
+  kwam ge -- loo -- pen door de heî;
+  on -- der 't_groen ge -- boomt ge -- ze -- ten,
+  wa -- ren zy ge -- heel ver -- ge -- ten
+  wat ze moes -- ten ja -- gen gaen,
+  wat ze moes -- ten ja -- gen gaen.
+  Haes -- ken vry, haes -- ken bly!
+  Haes -- ken bly, haes -- ken vry,
+  wil maar spe -- len door de heî;
+  't_ja -- ger -- ken dat is ge -- van -- gen
+  deur heur schoo -- ne roo -- de wan -- gen,
+  't_meis -- ken wil -- de hem ja -- gen gaen,
+  't_meis -- ken wil -- de hem ja -- gen gaen,
+  Deur, haes -- ken, doo -- de -- lik haes -- ken,
+  deur, haes -- ken, door de heî,
+  Deur, haes -- ken, doo -- de -- lik haes -- ken,
+  deur, haes -- ken, door de heî.
+  % Original print has here "blij / vrij", not "bly / vry" as before:
+  Haes -- ken blij, haes -- ken vrij,
+  wil maar spe -- len door de heî. __
 }
 
 ondertekst = \lyricmode {
-% Original starts as "Wy len" (sic)
-Wil -- len wy
-'t_haes -- ken ja -- gen door de heî?"
+  % Original starts as "Wy len" (sic)
+  Wil -- len wy
+  't_haes -- ken ja -- gen door de "heî?\""
   Ja, wy wil -- len door de hei -- de
   't_haes -- ken ja -- gen al -- le bei -- de,
   't_haes -- ken wil -- len wy ja -- gen gaen
-  't_haes -- ken wil -- len wy ja -- gen gaen."
-Deur, haes -- ken, doo -- de -- lik haes -- ken,
-deur, haes -- ken, door de heî, 
-Deur, haes -- ken, doo -- de -- lik haes -- ken,
-deur, haes -- ken, door de heî.
-Wil -- len wy, wil -- len wy 
-'t_haes -- ken ja -- gen door de heî?"
+  't_haes -- ken wil -- len wy ja -- gen "gaen.\""
+  Deur, haes -- ken, doo -- de -- lik haes -- ken,
+  deur, haes -- ken, door de heî,
+  Deur, haes -- ken, doo -- de -- lik haes -- ken,
+  deur, haes -- ken, door de heî.
+  Wil -- len wy, wil -- len wy
+  't_haes -- ken ja -- gen door de "heî?\""
 
   't_Haes -- ken bly, 't_haes -- ken bly
   kwam ge -- loo -- pen door de heî;
@@ -870,12 +870,10 @@ organDown = \relative c {
       \set PianoStaff.midiInstrument = "reed organ"
       \set PianoStaff.instrumentName = "Harmonium (I)"
       \new Staff = "up" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \global
         \organUp
       }
       \new Staff = "down" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \global
         \organDown
       }
@@ -885,7 +883,6 @@ organDown = \relative c {
   \layout {
     \context {
       \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
     }
   }
   \midi {

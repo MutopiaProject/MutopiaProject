@@ -1,11 +1,10 @@
-\version "2.14.0"
+\version "2.26.0"
 % Antonín Dvořák
 \paper {
   #(layout-set-staff-size 15)
   indent = 2.5\cm
   short-indent = 0.8\cm
   ragged-last-bottom = ##f
-  page-limit-inter-system-space = ##t
   system-separator-markup = \slashSeparator
 }
 \include "header.ily"
@@ -28,23 +27,23 @@
       \new Staff \with {
         instrumentName = #"Flute I II"
         shortInstrumentName = #"Fl"
-      } \partcombine \fluteImL \fluteIImL
+      } \partCombine \fluteImL \fluteIImL
       \new Staff \with {
         instrumentName = \markup\center-column{
           "Oboe I II" "English Horn"
         }
         shortInstrumentName = #"Ob"
-      } \partcombine \oboeImL \oboeIImL
+      } \partCombine \oboeImL \oboeIImL
       \new Staff \with {
         instrumentName = \markup\center-column {
           "Clarinet I II" \concat {"in A, then B"\flat}
         }
         shortInstrumentName = #"Cl(A)"
-      } \partcombine \clarinetImL \clarinetIImL
+      } \partCombine \clarinetImL \clarinetIImL
       \new Staff \with {
         instrumentName = #"Bassoon I II"
         shortInstrumentName = #"Ba"
-      } \partcombine \bassoonImL \bassoonIImL
+      } \partCombine \bassoonImL \bassoonIImL
     >>
     \new StaffGroup <<
       \new GrandStaff <<
@@ -54,7 +53,7 @@
           }
           shortInstrumentName = \markup\center-column {"H12" "(E)"}
           soloText = #"Solo I"
-        } \partcombine \hornImL \hornIImL
+        } \partCombine \hornImL \hornIImL
         \new Staff \with {
           instrumentName = \markup\center-column {
             "Horn III IV" "in C, then E"
@@ -62,14 +61,14 @@
           shortInstrumentName = \markup\center-column {"H34" "(C)"}
           soloText = #"Solo III"
           soloIIText = #"Solo IV"
-        } \partcombine \hornIIImL \hornIVmL
+        } \partCombine \hornIIImL \hornIVmL
       >>
       \new Staff \with {
         instrumentName = \markup\center-column {
           "Trumpet I II" "in E"
         }
         shortInstrumentName = #"T(E)"
-      }        \partcombine \trumpetImL \trumpetIImL
+      }        \partCombine \trumpetImL \trumpetIImL
       \new GrandStaff <<
         \new Staff \with {
           instrumentName = \markup\center-column {
@@ -78,7 +77,7 @@
           shortInstrumentName = #"Tbn"
           soloText = #"Solo Alto"
           soloIIText = #"Solo Tenor"
-        } \partcombine \tromboneImL \tromboneIImL
+        } \partCombine \tromboneImL \tromboneIImL
         \new Staff \with {
           instrumentName = \markup\center-column{
             "Bass Trombone" "Tuba"
@@ -86,7 +85,7 @@
           soloText = \markup\whiteout\pad-around#0.3 "B.Tmb."
           soloIIText = #"Tuba"
           shortInstrumentName = #"BT"
-        } \partcombine \bassTrombonemL \tubamL
+        } \partCombine \bassTrombonemL \tubamL
       >>
     >>
     \new Staff \with {
@@ -126,7 +125,7 @@
 }
 
 % MIDI output in a separate score to avoid
-% issue 645 with \partcombine and \midi
+% issue 645 with \partCombine and \midi
 \score {
   \keepWithTag #'score \killCues  <<
     \new Devnull \conductormL

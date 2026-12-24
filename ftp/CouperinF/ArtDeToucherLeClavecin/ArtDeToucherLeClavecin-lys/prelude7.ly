@@ -2,7 +2,7 @@
 global = {
   \time 4/4
   \key bes \major
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   s1*2 %\break
   s1*2 %\break
   s1*2 %\break
@@ -18,17 +18,17 @@ global = {
 }
 
 forceBeamedStemLength =
-#(define-music-function (parser location length) (number?)
+#(define-music-function (length) (number?)
    #{
-     \override Voice.Stem #'details #'beamed-lengths = #(list $length)
-     \override Voice.Stem #'details #'beamed-minimum-free-lengths = #(list $length)
-     \override Voice.Stem #'details #'beamed-extreme-minimum-free-lengths = #(list $length)
+     \override Voice.Stem.details.beamed-lengths = #(list length)
+     \override Voice.Stem.details.beamed-minimum-free-lengths = #(list length)
+     \override Voice.Stem.details.beamed-extreme-minimum-free-lengths = #(list length)
    #})
 
 revertBeamedStemLength = {
-  \revert Voice.Stem #'details #'beamed-lengths
-  \revert Voice.Stem #'details #'beamed-minimum-free-lengths
-  \revert Voice.Stem #'details #'beamed-extreme-minimum-free-lengths
+  \revert Voice.Stem.details.beamed-lengths
+  \revert Voice.Stem.details.beamed-minimum-free-lengths
+  \revert Voice.Stem.details.beamed-extreme-minimum-free-lengths
 }
 
 \score {
@@ -37,13 +37,13 @@ revertBeamedStemLength = {
       \clef "alto"
       \global
       \new Voice {
-        \override Score.RehearsalMark #'X-offset = #0.0
+        \override Score.RehearsalMark.X-offset = #0.0
         \mark "Mesuré, lent"
         \oneVoice
         r4 r16 a16 bes16 c'16 \appoggiatura c'8 d'8 -\mordent es'16 d'16 \appoggiatura d'8 es'8. -\mordent f'16 |
-        \appoggiatura d'8 c'8. -\prall c'16 f'16.[ es'32 d'32 c'32 bes32 a32] \appoggiatura a8 bes8.[ -\mordent \compressMusic #'(2 . 3) { bes32 c'32 d'32] } \appoggiatura d'8 c'8. -\prall d'16 |
+        \appoggiatura d'8 c'8. -\prall c'16 f'16.[ es'32 d'32 c'32 bes32 a32] \appoggiatura a8 bes8.[ -\mordent \scaleDurations #'(2 . 3) { bes32 c'32 d'32] } \appoggiatura d'8 c'8. -\prall d'16 |
         %% 3
-        a8 -\prall \appoggiatura g8 f8 r16 r32 g32[ a32 bes32 c'32 d'32] \appoggiatura d'8 es'8.[ -\mordent \compressMusic #'(2 . 3) { es'32 f'32 g'32] } \appoggiatura g'8 f'8. -\prall g'16 |
+        a8 -\prall \appoggiatura g8 f8 r16 r32 g32[ a32 bes32 c'32 d'32] \appoggiatura d'8 es'8.[ -\mordent \scaleDurations #'(2 . 3) { es'32 f'32 g'32] } \appoggiatura g'8 f'8. -\prall g'16 |
         d'8 -\prall \appoggiatura c'8 bes8 bes'16.[ a'32 g'32 f'32 e'32 d'32] e'8 -\prall \appoggiatura d'8 c'8 c''16.[ -\mordent bes'32 a'32 g'32 f'32 e'32] |
         %% 5
         \appoggiatura e'8 f'8 -\mordent \appoggiatura e'8 d'8
@@ -67,7 +67,7 @@ revertBeamedStemLength = {
         %% 13
         \voiceOne g'16 g'16( fis'16) a'16 ~ \oneVoice a'16 a'16 b'16 -\mordent c''16 ~
         \voiceTwo \slurUp c''16 c''16( d''16) f'16 ~ \oneVoice f'16 f'16 g'16 f'16 ~|
-        \voiceOne \slurDown f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~
+        \voiceOne f'16 f'16( e'16 ) g'16 ~ g'16 g'16 a'16 -\mordent bes'16 ~
         bes'16 e'16 fis'16 c''16 ~ c'' ees' g' c'' ~ |
         %% 15
         c'' d' a' c'' ~ c'' bes' c'' a' bes' fis' g'8 ~ g' g'16 fis' |
@@ -245,5 +245,5 @@ revertBeamedStemLength = {
     breakbefore = ##t
   }
   \layout { indent = 1.0\cm }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 52 4) } }
+  \midi { \tempo 4 = 52 }
 }

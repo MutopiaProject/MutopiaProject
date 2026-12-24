@@ -3,9 +3,6 @@
 \version "2.19.60"
 \language "english"
 
-% Function: shapeSlur.  Used to control slurs that cross line breaks
-\include "ShapeSlur.ily"
-
 \header {
   title = "Prélude"
   composer = "Frederic Chopin (1810-1849)"
@@ -38,15 +35,11 @@ forceHShift = {
 
 shapeSlurA = \shape #'((0.5 . 1.5) (0 . 1.5) (0 . 1.5) (0 . 0)) \etc
 shapeSlurB = \shape #'((1 . 4.5) (0 . 3) (0 . 3) (0 . 0)) \etc
-shapeSlurC = \shapeSlur #'((0 3.5 0 4 0 3 0 2) (0 2 0 2 0 1 0 0))
 shapeSlurD = \shape #'((0 . -2) (0 . 0) (0 . 0) (0 . 0)) \etc
-shapeSlurE = \shape #'((0 . 3) (0 . 3) (0 . 3) (0 . 0)) \etc
-shapeSlurF = \shape #'((0 . 0.5) (0 . 1) (0 . 1) (0 . 1)) \etc
 shapeSlurG = \shape #'((-0.5 . 4.5) (0 . 5) (0 . 6) (0 . 2)) \etc
 shapeSlurH = \shape #'((0 . 0.5) (0 . 2) (0 . 3) (0 . 0.5)) \etc
 shapeSlurI = \shape #'((0 . 0.5) (0 . 2) (2 . 4.5) (0.5 . 1.5)) \etc
 shapeSlurJ = \shape #'((-0.5 . 5) (0 . 6) (0 . 3) (0 . 0)) \etc
-shapeSlurK = \shape #'((-0.5 . 4) (0 . 5) (0 . 3) (0 . 0)) \etc
 shapeSlurL = \shape #'((0 . 0) (0 . 2) (1 . 3.5) (0 . 0)) \etc
 shapeSlurM = \shape #'((0 . 0) (0 . 1.5) (2 . 5) (0 . 1)) \etc
 
@@ -162,7 +155,7 @@ rightHandUpper = \relative {
   | a4. fs ) ~
   | fs2. \(
   | g4. ~ g8 af e
-  | g8 [ \slurDown \grace { \teeny f16 -\shapeSlurF ( g } \normalsize \slurUp
+  | g8 [ \slurDown \grace { \teeny f16 ( g } \normalsize \slurUp
   f8 ) e ] f g d
 
   \barNumberCheck 57
@@ -265,7 +258,7 @@ rightHandLower = \relative {
   | r8 <e b'> q q q q
   | r8 <e c'> <ds c'> <fs c'> <e c'> q
   | r8 <e b'> q q q q
-  | r8 \shapeSlurC <e c'> ^( <ds c'> <fs c'> <e c'> q
+  | r8 <e c'> ( <ds c'> <fs c'> <e c'> q
   | r8 <e b'> q q q q
   | <e b'>8 q q <ds b'> q q
   | <ef cf'>8 q q q q q
@@ -288,7 +281,7 @@ rightHandLower = \relative {
   | r8 <gs e'> q q <gs b e> q
   | s2.
   | r8 <cs, as'> q q q q
-  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' -\shapeSlurE ^(
+  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' ^(
   \unHideNotes \stemDown s s4.
   | r8 <as fs'>8 q <as cs fs> q q )
 
@@ -321,7 +314,7 @@ rightHandLower = \relative {
   | <bf g'>8 q q q q q )
 
   \barNumberCheck 73
-  | s8 \stemUp \hideNotes g' -\shapeSlurK ^( \unHideNotes \stemDown s s4.
+  | s8 \stemUp \hideNotes g' ^( \unHideNotes \stemDown s s4.
   | <df gf>8 q q <c gf'> q q )
   | s8 \hideNotes df' -\shapeSlurL ^( \unHideNotes s s4.
   | <ef, bf'>8 q q <f df'> q q )
