@@ -48,7 +48,6 @@
 \addQuote "violamF" \keepWithTag#'quote \violamF
 
 \paper {
-  system-system-spacing #'basic-distance = #18
   score-markup-spacing #'basic-distance = #20
 }
 #(define output-suffix "Violin1")

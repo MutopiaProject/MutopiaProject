@@ -49,7 +49,6 @@
 
 \paper {
   #(layout-set-staff-size 20)
-  system-system-spacing #'basic-distance = #18
   score-markup-spacing #'basic-distance = #20
 }
 #(define output-suffix "Timpani")
