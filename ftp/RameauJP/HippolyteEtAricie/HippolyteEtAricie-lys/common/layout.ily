@@ -142,6 +142,25 @@
   }
 }
 
+%% Custom staff groups in MIDI output
+\midi {
+  \context {
+    \Score
+    \accepts "StaffGroupNoBar"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBar
+    \accepts "StaffGroupNoBracket"
+    \accepts "InnerStaffGroup"
+    \accepts "InnerChoirStaff"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBracket
+  }
+}
+
 \header {
   maintainer = "Nicolas Sceaux"
   maintainerEmail = "nicolas.sceaux@free.fr"
