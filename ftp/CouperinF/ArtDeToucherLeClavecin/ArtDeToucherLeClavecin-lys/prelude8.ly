@@ -133,7 +133,7 @@ global = {
         \oneVoice d16 d'16 cis'16 d'16 d16 d'16 e16 cis'16 b16 cis'16 gis16 b16 |
         %% 12
         \set tieWaitForNote = ##t
-        \voiceOne \tieDown ais8~ cis'4*1/2 ais8 \oneVoice b8 ( a8 ) g8 |
+        \voiceOne ais8~ cis'4*1/2 ais8 \oneVoice b8 ( a8 ) g8 |
         fis8 \clef alto d'8 b8 e8 e'8 cis'8 |
         fis8 fis'8 d'8
         %%
