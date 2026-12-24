@@ -3,7 +3,7 @@
 hornMvtIII = \relative c''
 {
   \transposition ees
-  g8\p^\solo |
+  g8\p-\solo |
   c-. c-. c-. c-. c-. c-. |
   b( d g) g( f d) |
   c-. c-. c-. c( b c) |
@@ -19,7 +19,7 @@ hornMvtIII = \relative c''
   c2. |
   \repeat tremolo 3 d8 \repeat tremolo 3 d8 |
   e4 e8 d c d |
-  \repeat tremolo 3 c8 c8 r g\mf^\solo |
+  \repeat tremolo 3 c8 c8 r g\mf-\solo |
 
   %R
   c4.-> e-> |
@@ -97,7 +97,7 @@ hornMvtIII = \relative c''
   \repeat tremolo 3 c8 c r r |
 
   %U
-  e4.\pEspress^\solo e |
+  e4.\pEspress-\solo e |
   e~ e8( c) a-. |
   f'4 f8 f4 f8 |
   f4( e8) e4 r8 |
@@ -148,7 +148,7 @@ hornMvtIII = \relative c''
   c2. |
   d8 d d \repeat tremolo 3 d8 |
   e4 e8 d c d |
-  c c c c r g\mf^\solo |
+  c c c c r g\mf-\solo |
 
   %W
   c4.-> e-> |
@@ -208,7 +208,7 @@ hornMvtIII = \relative c''
   R2.*3 |
   r4. r4 d8\f |
   \repeat unfold 3 {e2. | d |}
-  r4. r4 c8-.\p^\solo |
+  r4. r4 c8-.\p-\solo |
 
   %Z
   c8-. c-. c-. \repeat tremolo 3 c8^\staccatoThree |
