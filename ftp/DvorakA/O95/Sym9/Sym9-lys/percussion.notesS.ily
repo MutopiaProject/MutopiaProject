@@ -14,7 +14,7 @@ conductormS = \relative c {
     \mark \default
     \barNumberCheck#OnemS
     s2.*11
-  }\scoreBreak
+  }
   s2.*8
   \bar "||"
   \tag#'score \tempo "Poco Sostenuto"
@@ -22,7 +22,6 @@ conductormS = \relative c {
   \once\override Staff.MultiMeasureRest #'minimum-length = #14
   \set Score.tempoWholesPerMinute = #(ly:make-moment 200 4)
   s2.*31
-  \scoreBreak
   \mark \default \tempo "a tempo"
   %\once\override Staff.MultiMeasureRest #'minimum-length = #12
   \set Score.tempoWholesPerMinute = #(ly:make-moment 240 4)
@@ -38,7 +37,6 @@ conductormS = \relative c {
   \mark \default
   \barNumberCheck#FourmS
   s2.*22
-  \scoreBreak
   % Some instruments have alternate endings.
   % Include an alternate ending in every music stream,
   %  so that cue notes appear at consistent times,
@@ -87,9 +85,7 @@ conductormS = \relative c {
   \once\override Score.RehearsalMark #'break-visibility
   = #begin-of-line-invisible
   \mark \markup{"D.C. al " \raise #1.0 \musicglyph #"scripts.coda"}
-  % break before coda
   \decrementBarNumber \thinSkip \bar""
-  \break
   \once\override Score.RehearsalMark #'break-align-symbols = #'(left-edge clef)
   \mark \markup{\musicglyph #"scripts.coda" "Coda"}
   s2.*22
