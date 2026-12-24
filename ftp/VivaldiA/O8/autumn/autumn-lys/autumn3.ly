@@ -268,7 +268,7 @@ ViolinoPrincipaleAutumnThree =  {
     ges( a!  bes) |
     c( des  e!) |
     % 140
-    f8[] ~ f32[ a f c]	a[ c a f] |
+    f8 ~ f32[ a f c]	a[ c a f] |
     c16 f g4\trill |
     f8 a'16_"Tutti" a a bes |
     c8 a a |
