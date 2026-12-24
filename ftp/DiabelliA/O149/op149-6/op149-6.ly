@@ -240,12 +240,12 @@ secondoAllegroDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoAllegroUp
-      \applyMusic #unfold-repeats \secondoAllegroUp
+      \unfoldRepeats \primoAllegroUp
+      \unfoldRepeats \secondoAllegroUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoAllegroDown
-      \applyMusic #unfold-repeats \secondoAllegroDown
+      \unfoldRepeats \primoAllegroDown
+      \unfoldRepeats \secondoAllegroDown
     >>
   >>
 
@@ -259,7 +259,7 @@ secondoAllegroDown =  {
 
 primoTrioDynamics =  {
   s2.\p s2. s2. s2. s2.\f s2. s2. s2.
-  s2.\p s2. s2. \deprecatedcresc s2. s2 \deprecatedendcresc s4 s2\f s2 s2_\markup{Da Capo al fine}
+  s2.\p s2. s2. <>\cresc s2. s2 <>\! s4 s2\f s2 s2_\markup{Da Capo al fine}
 }
 
 primoTrioUp =  {
@@ -316,7 +316,7 @@ primoTrioDown =  {
 
 secondoTrioDynamics =  {
   s2.\p s2. s2. s2. s2.\f s2. s2. s2.
-  s2.\p s2. s2. \deprecatedcresc s2. s2 \deprecatedendcresc s4 s2.\f  s2._\markup{Da Capo al fine}
+  s2.\p s2. s2. <>\cresc s2. s2 <>\! s4 s2.\f  s2._\markup{Da Capo al fine}
 }
 
 secondoTrioUp =  {
@@ -402,12 +402,12 @@ secondoTrioDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoTrioUp
-      \applyMusic #unfold-repeats \secondoTrioUp
+      \unfoldRepeats \primoTrioUp
+      \unfoldRepeats \secondoTrioUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoTrioDown
-      \applyMusic #unfold-repeats \secondoTrioDown
+      \unfoldRepeats \primoTrioDown
+      \unfoldRepeats \secondoTrioDown
     >>
   >>
 

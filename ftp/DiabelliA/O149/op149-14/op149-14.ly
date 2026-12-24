@@ -32,7 +32,6 @@
     \Score
     % add space between staves in piano staff
     \override StaffGrouper #'staff-staff-spacing #'padding = #5
-    \override StaffGrouper #'staff-staff-spacing #'basic-distance = #16
     % stretch measures slightly
     \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
   }
@@ -207,12 +206,12 @@ secondoAllegrettoDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoAllegrettoUp
-      \applyMusic #unfold-repeats \secondoAllegrettoUp
+      \unfoldRepeats \primoAllegrettoUp
+      \unfoldRepeats \secondoAllegrettoUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoAllegrettoDown
-      \applyMusic #unfold-repeats \secondoAllegrettoDown
+      \unfoldRepeats \primoAllegrettoDown
+      \unfoldRepeats \secondoAllegrettoDown
     >>
   >>
 
@@ -395,12 +394,12 @@ secondoTrioDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoTrioUp
-      \applyMusic #unfold-repeats \secondoTrioUp
+      \unfoldRepeats \primoTrioUp
+      \unfoldRepeats \secondoTrioUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoTrioDown
-      \applyMusic #unfold-repeats \secondoTrioDown
+      \unfoldRepeats \primoTrioDown
+      \unfoldRepeats \secondoTrioDown
     >>
   >>
 

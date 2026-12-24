@@ -100,7 +100,7 @@ basb =  \relative c {
 
 \score {
 
-  \applyMusic #unfold-repeats <<
+  \unfoldRepeats <<
     \context Staff = "up"   {
       \set Staff.midiInstrument = "harpsichord"
       \time 4/4 \key e \minor \mela <<\melb \melbb>>

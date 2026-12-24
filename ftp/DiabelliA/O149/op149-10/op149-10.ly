@@ -32,7 +32,6 @@
     \Score
     % add space between staves in piano staff
     \override StaffGrouper #'staff-staff-spacing #'padding = #8
-    \override StaffGrouper #'staff-staff-spacing #'basic-distance = #16
     \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 8)
   }
 }
@@ -326,12 +325,12 @@ secondoDown =  {
 \score{
   \context PianoStaff  <<
     \context Staff = "up"   <<
-      \applyMusic #unfold-repeats \primoUp
-      \applyMusic #unfold-repeats \secondoUp
+      \unfoldRepeats \primoUp
+      \unfoldRepeats \secondoUp
     >>
     \context Staff = "down" <<
-      \applyMusic #unfold-repeats \primoDown
-      \applyMusic #unfold-repeats \secondoDown
+      \unfoldRepeats \primoDown
+      \unfoldRepeats \secondoDown
     >>
   >>
 
