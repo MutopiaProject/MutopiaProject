@@ -314,7 +314,7 @@ rightHandLower = \relative {
   | <bf g'>8 q q q q q )
 
   \barNumberCheck 73
-  | s8 \stemUp \hideNotes g' ^( \unHideNotes \stemDown s s4.
+  | s8 \stemUp \hideNotes g' ( \unHideNotes \stemDown s s4.
   | <df gf>8 q q <c gf'> q q )
   | s8 \hideNotes df' -\shapeSlurL ^( \unHideNotes s s4.
   | <ef, bf'>8 q q <f df'> q q )
