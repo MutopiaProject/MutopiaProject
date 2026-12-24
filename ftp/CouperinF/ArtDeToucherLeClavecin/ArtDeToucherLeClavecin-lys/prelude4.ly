@@ -63,7 +63,7 @@ shiftOnce = { \once \override NoteColumn #'horizontal-shift = #1 }
         s1
         r8 c'4 s8 s2
         s1
-        s4 \stemUp c'8\rest
+        s4 c'8\rest
         \override Voice.Stem #'details #'lengths = #'(3.0)
         \tieDown c'8 ~ \revert Voice.Stem #'details #'lengths
         \forceBeamedStemLength #1.5 \tieUp c'4 ~ \shiftOnce c'8 b ~ |
