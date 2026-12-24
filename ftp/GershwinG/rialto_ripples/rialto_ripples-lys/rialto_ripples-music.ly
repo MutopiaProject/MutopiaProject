@@ -227,7 +227,7 @@ guitaronemelody =  \relative c''' {
   a'' r
 }
 guitaronebass =  \relative c {
-  \stemDown
+  \voiceTwo
   s1 s s s s s s s
   % 9
   d1 d d d4 d d d
@@ -240,8 +240,8 @@ guitaronebass =  \relative c {
   % 29
   \skip 1*60
   % 89
-  \stemNeutral
-  <g g'>4 <c e> c <c e> <g g'> <c e> c \stemDown <c e>
+  \oneVoice
+  <g g'>4 <c e> c <c e> <g g'> <c e> c \voiceTwo <c e>
   s1 s
   % 93
   s s s s
@@ -253,9 +253,9 @@ guitaronebass =  \relative c {
 
 guitartwomelody =  \relative c'' {
   <a c e>2 <gis d' e>
-  \stemUp
+  \voiceOne
   \times 2/3 {  c8[ d c] }  a8[ ais] b e4.
-  \stemNeutral
+  \oneVoice
   r1 r2 <gis, d e,>
   % 5
   <c a e>2 ~ <c a e>8 <e b e,>4.->
@@ -599,7 +599,7 @@ guitarthreemelody =  \relative c' {
   <a c e>4 r <a,  a' c e a>\arpeggio r
 }
 guitarthreebass =  \relative c' {
-  \stemDown
+  \voiceTwo
   s1 s1 s1 <e a d>2 r
   % 5
   a,1 a a s
