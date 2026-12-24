@@ -21,8 +21,7 @@
 ;;;                 website of their entry
 ;;;   unknown-typesetters
 ;;;                 Path of each piece whose mutopiamaintainer field gives a
-;;;                 key, or whose maintainer field names someone, whom no
-;;;                 typesetter matches, followed by those keys or names
+;;;                 key that no typesetter has, followed by those keys
 ;;;   instruments   Key of each instrument of a piece and its name
 ;;;   unknown-instruments
 ;;;                 Path of each piece whose instrument field matches no
@@ -38,12 +37,12 @@
 ;;;
 ;;; A piece takes each field from the header field mutopiaX when it has
 ;;; text and from X otherwise, its typesetters from the keys in its
-;;; mutopiamaintainer field, or else from the names in its maintainer
-;;; field, as catalog/schema.scm matches them to the entries of
-;;; catalog/typesetters.scm, and its instruments and styles from the words
-;;; of its instrument and style fields, as catalog/schema.scm matches them
-;;; to the entries of catalog/instruments.scm and catalog/styles.scm.  The
-;;; lists are sorted, but the collections, which keep the order of
+;;; mutopiamaintainer field that catalog/typesetters.scm has entries
+;;; for and its unknown-typesetters from the others, and its
+;;; instruments and styles from the words of its instrument and style
+;;; fields, as catalog/schema.scm matches them to the entries of
+;;; catalog/instruments.scm and catalog/styles.scm.  The lists are
+;;; sorted, but the collections, which keep the order of
 ;;; catalog/collections.scm, and the pieces by path.
 
 (use-modules (ice-9 match)
@@ -251,24 +250,18 @@
   (delete-duplicates (filter-map (lambda (part) (and (pair? part) (car part)))
                                  (or parts '()))))
 
+;; Whether catalog/typesetters.scm has an entry for the key KEY, a string
+(define (known-typesetter? key)
+  (and (typesetter-ref (string->symbol key) 'name) #t))
+
 ;; Piece of the metadata META
 (define (piece-of meta)
   (let* ((header (or (ref meta 'header) '()))
          (text (lambda fields (any (cut header-text header <>) fields)))
          (path (ref meta 'path))
-         (maintainer (text 'maintainer))
-         ;; Typesetters, each a key or a name paired with the key of its
-         ;; entry or #f: the keys in the mutopiamaintainer field, or else
-         ;; the names in the maintainer field
-         (typesetters
-          (cond ((exact-header-text header 'mutopiamaintainer)
-                 => (lambda (keys)
-                      (map (lambda (key)
-                             (cons key (and (typesetter-ref (string->symbol key) 'name)
-                                            (string->symbol key))))
-                           (maintainer-keys keys))))
-                (maintainer (maintainer-typesetters maintainer))
-                (else '())))
+         ;; Keys of the typesetters in the mutopiamaintainer field
+         (keys (let ((text (exact-header-text header 'mutopiamaintainer)))
+                 (if text (delete-duplicates (maintainer-keys text)) '())))
          (instrument-parts (parts-of 'instrument (text 'instrument)))
          (style-parts (parts-of 'style (text 'style))))
     (filter
@@ -293,17 +286,9 @@
        (date . ,(text 'date))
        (metre . ,(text 'metre 'meter))
        (arranger . ,(text 'arranger))
-       (maintainer . ,maintainer)
-       ;; Keys of the typesetters, and the keys or names that the catalog
-       ;; lacks
-       (typesetters . ,(delete-duplicates
-                        (filter-map (match-lambda
-                                      ((_ . key) (and key (symbol->string key))))
-                                    typesetters)))
-       (other-typesetters . ,(delete-duplicates
-                              (filter-map (match-lambda
-                                            ((name . key) (and (not key) name)))
-                                          typesetters)))
+       ;; Keys of the typesetters, and the keys that the catalog lacks
+       (typesetters . ,(filter known-typesetter? keys))
+       (unknown-typesetters . ,(remove known-typesetter? keys))
        (maintainer-web . ,(text 'maintainerWeb))
        (more-info . ,(text 'moreInfo))
        (last-updated . ,(text 'lastupdated))
@@ -371,8 +356,8 @@
             (sorted-unique (append-map (cut ref <> 'typesetters) pieces))))
    (unknown-typesetters
     . ,(filter-map (lambda (piece)
-                     (let ((names (ref piece 'other-typesetters)))
-                       (and (pair? names) (cons (ref piece 'path) names))))
+                     (let ((keys (ref piece 'unknown-typesetters)))
+                       (and (pair? keys) (cons (ref piece 'path) keys))))
                    pieces))
    (instruments . ,(used 'instrument 'instruments))
    (unknown-instruments . ,(unmatched 'instrument 'instrument-parts))

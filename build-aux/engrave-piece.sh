@@ -40,11 +40,10 @@
 # For every piece, LilyPond also includes catalog/typesetters.ily before
 # each score, which gives the maintainer field of each header the names of
 # the typesetters whose keys its mutopiamaintainer field holds, from
-# catalog/typesetters.scm, unless a maintainer field that the piece sets
-# takes their place.  The piece fails when a file of the piece sets
-# mutopiamaintainer to anything but a string that closes on the same line
-# before any %, or to a key that the catalog lacks, with no % before the
-# field on its line.  In the published source, each
+# catalog/typesetters.scm.  The piece fails when a file of the piece sets
+# maintainer, or sets mutopiamaintainer to anything but a string that
+# closes on the same line before any % or to a key that the catalog lacks,
+# with no % before the field on its line.  In the published source, each
 # mutopiamaintainer = "KEYS" with no % before it on its line, on a line of
 # its own or not, becomes maintainer = "NAMES", with the names that the
 # scores print, so that the source compiles without the catalog.
@@ -123,8 +122,8 @@ catalog=$PWD/catalog
 
 # Header fields that the site reads, which prefers a field mutopiaX to X
 fields=(title subtitle composer opus poet lyricist instrument style source
-  license licence copyright date metre meter arranger maintainer
-  maintainerEmail maintainerWeb moreInfo lastupdated publishDate mutopiaId)
+  license licence copyright date metre meter arranger maintainerEmail
+  maintainerWeb moreInfo lastupdated publishDate mutopiaId)
 mutopia_fields=(title composer opus poet lyricist instrument style source
   license copyright date metre meter arranger maintainer maintainerEmail
   maintainerWeb moreInfo)
@@ -637,18 +636,18 @@ elif [[ -n $duplicates ]]; then
   status=failed
 fi
 
-# A piece that names its typesetters by their keys does so in a string that
+# A piece names its typesetters by their keys in a string that
 # mutopiamaintainer = gives and closes before any % on its line, which the
 # published source turns into maintainer, so it fails when a line of its
-# files has mutopiamaintainer = without such a string, or mutopiamaintainer
-# at its end, before any %.  Each such line goes to the log by the path of
-# its file under the piece and its number, as in the source before
-# convert-ly.
+# files has maintainer =, mutopiamaintainer = without such a string, or
+# mutopiamaintainer at its end, before any %.  Each such line goes to the
+# log by the path of its file under the piece and its number, as in the
+# source before convert-ly.
 if [[ $status == ok ]]; then
   mapfile -t named < <(cd -- "$work/src/$name" &&
     LC_ALL=C grep --dereference-recursive --text --line-number --extended-regexp \
       --include='*.ly' --include='*.ily' --include='*.lyi' --exclude='.*' -- \
-      '^([^%]*[{[:space:]])?(mutopiamaintainer[[:space:]]*(=[[:space:]]*("[^"%]*)?)?(%|$)|mutopiamaintainer[[:space:]]*=[[:space:]]*[^"[:space:]])' . |
+      '^([^%]*[{[:space:]])?(maintainer[[:space:]]*=|mutopiamaintainer[[:space:]]*(=[[:space:]]*("[^"%]*)?)?(%|$)|mutopiamaintainer[[:space:]]*=[[:space:]]*[^"[:space:]])' . |
     LC_ALL=C sed 's|^\./||' | cut --delimiter=: --fields=1,2 |
     LC_ALL=C sort --field-separator=: --key=1,1 --key=2,2n)
   if ((${#named[@]} > 0)); then

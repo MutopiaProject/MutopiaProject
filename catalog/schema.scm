@@ -249,15 +249,8 @@
 ;;;
 ;;;   mutopiamaintainer = "ZedelerR, SawerC"
 ;;;
-;;; A piece without that field may still name them in its maintainer
-;;; field, separated by commas, and, or &, each by the name of their entry
-;;; or one of its other spellings, in which case and runs of spaces do not
-;;; matter.  Notes in that field are left out: text in parentheses or
-;;; angle brackets, such as an email address, and a closing et al.  The
-;;; other fields are optional:
+;;; The other field is optional:
 ;;;
-;;;   #:spellings   Other names that headers give the typesetter, as in
-;;;                 '("Bjorn Sothmann")
 ;;;   #:web         Address of the website of the typesetter, from http://
 ;;;                 or https://
 
@@ -265,18 +258,9 @@
 ;; composers
 (define catalog-typesetters '())
 
-;; Key of each name and spelling of a typesetter, as a hash table from the
-;; name as typesetter-name-key gives it
-(define typesetter-keys (make-hash-table))
-
-;; NAME as the catalog compares it, without case and with each run of
-;; spaces made one
-(define (typesetter-name-key name)
-  (string-join (string-tokenize (string-downcase name)) " "))
-
 ;; Entry of the typesetter KEY, a symbol, which the typesetter form adds
 ;; after it checks the fields
-(define* (add-typesetter! key name #:key (spellings '()) web)
+(define* (add-typesetter! key name #:key web)
   (define (check ok? message . irritants)
     (unless ok?
       (apply error
@@ -285,33 +269,14 @@
   (check (not (assq key catalog-typesetters)) "defined twice")
   (check (and (string? name) (pair? (string-tokenize name)))
          "the name is not a string of words:" name)
-  (check (and (list? spellings)
-              (every (lambda (spelling)
-                       (and (string? spelling) (pair? (string-tokenize spelling))))
-                     spellings))
-         "the spellings are not a list of strings of words:" spellings)
   (check (or (not web)
              (and (string? web)
                   (or (string-prefix? "http://" web)
                       (string-prefix? "https://" web))))
          "web is not an address from http:// or https://:" web)
-  (for-each (lambda (text)
-              (let ((other (hash-ref typesetter-keys (typesetter-name-key text))))
-                (check (equal? (map typesetter-name-key (maintainer-names text))
-                               (list (typesetter-name-key text)))
-                       "a maintainer field splits the name or spelling:" text)
-                (check (not (eq? other key))
-                       "the name or a spelling is given twice:" text)
-                (check (not other) "another typesetter has the name or spelling:"
-                       text other)
-                (hash-set! typesetter-keys (typesetter-name-key text) key)))
-            (cons name spellings))
   (set! catalog-typesetters
         (acons key
-               (filter cdr
-                       `((name . ,name)
-                         (spellings . ,(and (pair? spellings) spellings))
-                         (web . ,web)))
+               (filter cdr `((name . ,name) (web . ,web)))
                catalog-typesetters)))
 
 ;; Entry of the typesetter KEY, as in the example above
@@ -353,54 +318,6 @@
            ((2) (string-append (car names) " and " (cadr names)))
            (else (string-append (string-join (drop-right names 1) ", ")
                                 ", and " (last names)))))))
-
-;; TEXT without its notes: the text in parentheses or angle brackets and a
-;; closing et al.
-(define (without-notes text)
-  (let loop ((chars (string->list text)) (depth 0) (kept '()))
-    (cond ((null? chars)
-           (let ((words (string-tokenize (list->string (reverse kept)))))
-             (string-join (if (and (>= (length words) 2)
-                                   (member (string-downcase
-                                            (string-join (take-right words 2) " "))
-                                           '("et al." "et al")))
-                              (drop-right words 2)
-                              words)
-                          " ")))
-          ((memv (car chars) '(#\( #\<)) (loop (cdr chars) (1+ depth) kept))
-          ((and (memv (car chars) '(#\) #\>)) (positive? depth))
-           (loop (cdr chars) (1- depth) kept))
-          ((positive? depth) (loop (cdr chars) depth kept))
-          (else (loop (cdr chars) depth (cons (car chars) kept))))))
-
-;; Names in the maintainer field TEXT, which separates them with commas,
-;; and, or &, without its notes
-(define (maintainer-names text)
-  (append-map
-   (lambda (part)
-     (let loop ((words (string-tokenize part)) (name '()) (names '()))
-       (define (with-name)
-         (if (null? name)
-             names
-             (cons (string-join (reverse name) " ") names)))
-       (cond ((null? words) (reverse (with-name)))
-             ((string-ci=? (car words) "and") (loop (cdr words) '() (with-name)))
-             (else (loop (cdr words) (cons (car words) name) names)))))
-   (append-map (lambda (part) (string-split part #\&))
-               (string-split (without-notes text) #\,))))
-
-;; Names of the typesetters in the maintainer field TEXT, each paired with
-;; the key of its entry or with #f for a name that the catalog lacks.  A
-;; field that holds only notes, such as an email address in angle
-;; brackets, is one name that the catalog lacks.
-(define (maintainer-typesetters text)
-  (let ((names (maintainer-names text))
-        (words (string-tokenize text)))
-    (map (lambda (name)
-           (cons name (hash-ref typesetter-keys (typesetter-name-key name))))
-         (if (and (null? names) (pair? words))
-             (list (string-join words " "))
-             names))))
 
 ;;; Instruments and styles
 ;;;

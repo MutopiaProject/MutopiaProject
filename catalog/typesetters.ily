@@ -8,10 +8,10 @@
 %% A maintainer field that a header sets takes its place there and in the
 %% headers that fall back to that one.  build-aux/engrave-piece.sh
 %% includes this file before each score with --include and
-%% -dinclude-settings, fails a piece whose files give a key that the
-%% catalog lacks, and writes the names into the published source, which
-%% then compiles without the catalog.  The catalog is loaded into a module
-%% of its own, as in composers.ily.
+%% -dinclude-settings, fails a piece whose files set maintainer or give a
+%% key that the catalog lacks, and writes the names into the published
+%% source, which then compiles without the catalog.  The catalog is
+%% loaded into a module of its own, as in composers.ily.
 
 #(define catalog-score-typesetters
    (let ((schema (ly:find-file "schema.scm"))

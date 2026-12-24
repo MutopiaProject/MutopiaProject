@@ -229,7 +229,7 @@ the names of their entries in its footer, and the website shows them as
 the typesetters.  Add an entry for yourself if the catalog has none,
 with a key of your family name and the initials of your given names, or
 use @samp{Anonymous}.  The piece fails to engrave when the catalog lacks
-a key.
+a key or when it sets @code{maintainer} itself.
 
 @item maintainerEmail
 Your email address, which is optional.  The website does not show it,

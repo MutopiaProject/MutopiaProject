@@ -139,17 +139,13 @@ the form that @file{catalog/schema.scm} describes.  A piece names its
 typesetters by their keys in the @code{mutopiamaintainer} field of its
 header, separated by commas, as in @code{mutopiamaintainer = "ZedelerR,
 SawerC"}, and it fails when a file sets this field to anything but a
-string on the same line or gives a key there that the catalog lacks.
-These checks read each line up to its first @samp{%}, so they read the
-lines of a block comment as well.  For every piece, LilyPond includes
-@file{catalog/typesetters.ily} before each score, which gives the
-@code{maintainer} field of each header the names from the catalog, as in
-@samp{Rune Zedeler and Chris Sawer}, unless a @code{maintainer} field
-that the piece sets takes their place.  A piece without
-@code{mutopiamaintainer} may still name its typesetters in its
-@code{maintainer} field, separated by commas, @samp{and}, or @samp{&},
-and the website matches each to an entry by its name or one of its other
-spellings.
+string on the same line or gives a key there that the catalog lacks, or
+when a file sets @code{maintainer} itself.  These checks read each line
+up to its first @samp{%}, so they read the lines of a block comment as
+well.  For every piece, LilyPond includes @file{catalog/typesetters.ily}
+before each score, which gives the @code{maintainer} field of each
+header the names from the catalog, as in @samp{Rune Zedeler and Chris
+Sawer}.
 
 The website files each piece under its instruments and styles, which
 @file{catalog/instruments.scm} and @file{catalog/styles.scm} list with
