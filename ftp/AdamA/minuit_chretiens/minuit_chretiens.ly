@@ -90,7 +90,7 @@ zzi = << { \pb \override Stem #'transparent = ##t fa2 } \\ \times 2/3 {\stemUp \
 zzj = << { \pb \override Stem #'transparent = ##t mi2 } \\  \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd si'8 \pb sol8 \pd mi'8 si8 \pb sol8 ]) } >>
 zzk = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8  \pb la8 \pd re8 do8 \pb la8 ]) } >>zzl = << { \pb \override Stem #'transparent = ##t fa2 } \\ \times 2/3 {\stemUp \pb  \once \override NoteHead #'transparent = ##t fa8 ([ \pd si \pb sol \pd re' si \pb sol ]) } >>
 zzm = << { \pb \override Stem #'transparent = ##t sol2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t sol8 ([ \pd mi'8 do8 sol'8 mi8 do8 ]) } >>
-zzn = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8 \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
+zzn = << { \pb \override Stem #'transparent = ##t mi2 } \\ \times 2/3 {\pb \once \override NoteHead #'transparent = ##t mi8 ([ \pd do'8 \pb sol8 \pd mi'8 do8 \pb sol8 ]) } >>
 zzo = << { \pb \override Stem #'transparent = ##t re2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t re8 ([ \pd si'8 \pb sol8 \pd re'8 si8 \pb sol8 ]) } >>
 zzp = << { \pb \override Stem #'transparent = ##t fa,2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t fa8 ([ \pd re'8  \pb la8 \pd fa'8 re8 \pb la8 ]) } >>
 zzq = << { \pb \override Stem #'transparent = ##t re2 } \\ \times 2/3 {\stemUp \pb \once \override NoteHead #'transparent = ##t re8 ([ \pd si'8  \pb sol8 \pd re'8 si8 \pb sol8 ]) } >>
