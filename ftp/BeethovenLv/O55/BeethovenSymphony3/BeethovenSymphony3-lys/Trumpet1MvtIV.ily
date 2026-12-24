@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -151,7 +151,7 @@ trumpetOneMvtIV = \relative c''
   c8 r r4 |
   r8 c,16\sf g c g e'\sf c |
   e c g'\sf e g e c'\sf g |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2\semprePiuF |
   c2 |
   \repeat unfold 2 {\repeat tremolo 4 c8 |}

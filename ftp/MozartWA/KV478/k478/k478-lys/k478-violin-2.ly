@@ -1,10 +1,8 @@
 violinPartII = \relative f' {
   \key bes \major
   \time 3/8
-  \override Hairpin #'minimum-length = #5
+  \override Hairpin.minimum-length = #5
   \noTupletBracket
-
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
 
   R4.*8
   | f4(-\f es8 ~
@@ -138,7 +136,7 @@ violinPartII = \relative f' {
   | g16.(-\p es32) d8( c)
 
   % 130
-  \override Slur #'height-limit = #4.0
+  \override Slur.height-limit = #4.0
   | d32 bes'( d c bes a g f es d c bes)
   | r c'( es d c bes a g f es d c)
   | r d'( f es d c bes a g f es d)
@@ -148,7 +146,7 @@ violinPartII = \relative f' {
   | es(-\f d c bes! a bes c a bes c d bes)
   | g(-\p es' g es d f d bes c f c a)
   | r bes'( f' es d c bes a g f es d)
-  \revert Slur #'height-limit
+  \revert Slur.height-limit
   | c8 r r
 
   % 140

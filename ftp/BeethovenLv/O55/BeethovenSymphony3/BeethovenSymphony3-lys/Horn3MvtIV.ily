@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -55,7 +55,7 @@ hornThreeMvtIV = \relative c''
   }
   r8
   R2*4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   g4\< g |
   g4.\sf g8-. |
@@ -214,7 +214,7 @@ hornThreeMvtIV = \relative c''
   e-. c-. r8 r g16-.\sf e-. |
   g e c'\sf g c g e'\sf c |
   \repeat unfold 2 {e c e\sf c} |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2\semprePiuF |
   c |
   \repeat tremolo 4 c8 |

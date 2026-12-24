@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,16 +13,16 @@ violinTwoMvtII = \relative c'
   b,4 r |
   aes4.(\sf\> g8)\! |
   g( aes) g g |
-  g8 aes16. aes32 g8 r16 \times 2/3 {c32 c c} |
-  \repeat unfold 2 {c8 r r8. \times 2/3 {c32 c c}} |
-  c8 r16 \times 2/3 {c32 c c} c8 r16 \times 2/3 {c32 c c} |
-  ees8\< r16 \times 2/3 {fis32 fis fis} g8\> r16 \times 2/3 {b,32\! b b} |
-  b8 r r8. \times 2/3 {d32 d d} |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  g8 aes16. aes32 g8 r16 \tuplet 3/2 {c32 c c} |
+  \repeat unfold 2 {c8 r r8. \tuplet 3/2 {c32 c c}} |
+  c8 r16 \tuplet 3/2 {c32 c c} c8 r16 \tuplet 3/2 {c32 c c} |
+  ees8\< r16 \tuplet 3/2 {fis32 fis fis} g8\> r16 \tuplet 3/2 {b,32\! b b} |
+  b8 r r8. \tuplet 3/2 {d32 d d} |
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
-  d8 r r8. \times 2/3 {f32\< f f} |
+  d8 r r8. \tuplet 3/2 {f32\< f f} |
   \dimTextDecresc
-  f8 r16 \times 2/3 {f32\> f f} ees8 r16 \times 2/3 {f32 f f} |
+  f8 r16 \tuplet 3/2 {f32\> f f} ees8 r16 \tuplet 3/2 {f32 f f} |
   ees8\p r r4 |
   bes4(\p aes8 g) |
   aes8 r r4 |
@@ -32,7 +32,7 @@ violinTwoMvtII = \relative c'
   r4 f8(\p ees) |
   \dimHairpin
   ees8 ees( c\sf\> ees) |
-  b8~\p r r4 |
+  b8\p r r4 |
   \crescHairpin
   g'4(\p f8 ees) |
   d4.(\< f8 |
@@ -46,37 +46,37 @@ violinTwoMvtII = \relative c'
   <f aes,>4\< ees32( d16.) c32( b16.) |
   c8-.\f <c aes'>-. r c~\p\< |
   c g4\sf\> g8 |
-  g8\p r r8. \times 2/3 {f'32 f f} |
-  ees8 r r8. \times 2/3 {bes32 bes bes} |
-  d8 r r8. \times 2/3 {d32 d d} |
-  ees8\< r16 \times 2/3 {ees32 ees ees} d8 r16 \times 2/3 {c32 c c} |
-  des8 r16 \times 2/3 {c32 c c} c8\f r16 \times 2/3 {c32 c c} |
-  c8\p r16 \times 2/3 {g'32 g g} f8 r16 \times 2/3 {ees32 ees ees} |
-  ees8 r16 \times 2/3 {c32 c c} c8-> r16 \times 2/3 {c32 c c} |
-  b8 r r8. \times 2/3 {g'32 g g} |
-  g8 r r8. \times 2/3 {g32 g g} |
+  g8\p r r8. \tuplet 3/2 {f'32 f f} |
+  ees8 r r8. \tuplet 3/2 {bes32 bes bes} |
+  d8 r r8. \tuplet 3/2 {d32 d d} |
+  ees8\< r16 \tuplet 3/2 {ees32 ees ees} d8 r16 \tuplet 3/2 {c32 c c} |
+  des8 r16 \tuplet 3/2 {c32 c c} c8\f r16 \tuplet 3/2 {c32 c c} |
+  c8\p r16 \tuplet 3/2 {g'32 g g} f8 r16 \tuplet 3/2 {ees32 ees ees} |
+  ees8 r16 \tuplet 3/2 {c32 c c} c8-> r16 \tuplet 3/2 {c32 c c} |
+  b8 r r8. \tuplet 3/2 {g'32 g g} |
+  g8 r r8. \tuplet 3/2 {g32 g g} |
   \crescHairpin
-  g8\< r r8. \times 2/3 {g32 g g} |
-  g8\> r16 \times 2/3 {g32 g g} g8 r16 \times 2/3 {g32 g g} |
+  g8\< r r8. \tuplet 3/2 {g32 g g} |
+  g8\> r16 \tuplet 3/2 {g32 g g} g8 r16 \tuplet 3/2 {g32 g g} |
   g8\! r r4 |
   R2*2 |
-  r4 r8. \times 2/3 {g32\sf g g} |
-  c,8\p r r8. \times 2/3 {f32 f f} |
-  f8 r r8. \times 2/3 {f32 f f} |
+  r4 r8. \tuplet 3/2 {g32\sf g g} |
+  c,8\p r r8. \tuplet 3/2 {f32 f f} |
+  f8 r r8. \tuplet 3/2 {f32 f f} |
   \crescTextCresc
-  f8\< r16 \times 2/3 {f32 f f} d8 r16 \times 2/3 {d32 d d} |
-  c8-.\f c-. r8. \times 2/3 {c32\p c c} |
+  f8\< r16 \tuplet 3/2 {f32 f f} d8 r16 \tuplet 3/2 {d32 d d} |
+  c8-.\f c-. r8. \tuplet 3/2 {c32\p c c} |
   \crescHairpin
-  c8\< r16 \times 2/3 {c32 c c} b8\> r16 \times 2/3 {f'32 f f} |
+  c8\< r16 \tuplet 3/2 {c32 c c} b8\> r16 \tuplet 3/2 {f'32 f f} |
   ees8\p ees( d f) |
   ees( d c d) |
   f8( g) g8.(\sf f32 ees) |
   ees8( d16) r d8-. r |
   R2 |
-  r4 r8. \times 2/3 {ees32\p ees ees} |
-  ees8 r16 \times 2/3 {ees32 ees ees} f8 r16 \times 2/3 {f32 f f} |
+  r4 r8. \tuplet 3/2 {ees32\p ees ees} |
+  ees8 r16 \tuplet 3/2 {ees32 ees ees} f8 r16 \tuplet 3/2 {f32 f f} |
   ees8 fis4(\sf g8) |
-  ees8 r16 \times 2/3 {ees32 ees ees} f8 r16 \times 2/3 {f32 f f} |
+  ees8 r16 \tuplet 3/2 {ees32 ees ees} f8 r16 \tuplet 3/2 {f32 f f} |
   ees8 aes(\sf g ees\sf |
   c8) aes'16.\f f32 d8-. g-. |
   c,-.\p r c-. r |
@@ -84,16 +84,16 @@ violinTwoMvtII = \relative c'
 
   %maggiore
   \key c \major
-  << {s2\p} {\repeat unfold 8 {\times 2/3 {g16( c) e-.}} |} >>
-  \repeat unfold 8 {\times 2/3 {a,16( c) d-.}} |
+  << {s2\p} {\repeat unfold 8 {\tuplet 3/2 {g16( c) e-.}} |} >>
+  \repeat unfold 8 {\tuplet 3/2 {a,16( c) d-.}} |
   \crescTextCresc
-  << {s2 | s8 s4.\<} {\repeat unfold 8 {\times 2/3 {b16( d) f-.}} |} >>
-  \times 2/3 {a,16( c) e-.} \times 2/3 {a,( c) e-.}
-  \times 2/3 {b( d) d-.} \times 2/3 {c( d) d-.} |
+  << {s2 | s8 s4.\<} {\repeat unfold 8 {\tuplet 3/2 {b16( d) f-.}} |} >>
+  \tuplet 3/2 {a,16( c) e-.} \tuplet 3/2 {a,( c) e-.}
+  \tuplet 3/2 {b( d) d-.} \tuplet 3/2 {c( d) d-.} |
   <<
     {s2\ff}
     \repeat unfold 2
-    {\times 4/6 {b32 b' b b b b} \times 4/6 {\repeat tremolo 6 b32} b8-. r |}
+    {\tuplet 6/4 {b32 b' b b b b} \tuplet 6/4 {\repeat tremolo 6 b32} b8-. r |}
   >>
   <b d, g,>8-. d-.\sf <b d, g,>-. d-.\sf |
   \dimHairpin
@@ -103,39 +103,39 @@ violinTwoMvtII = \relative c'
   \crescTextCresc
   f8(\< a bes e,) |
   f( a bes e,) |
-  \times 2/3 {f16\p a a} \times 2/3 {r16 e e}
-  \times 2/3 {r16 f f} \times 2/3 {r16 g g} |
-  \times 2/3 {r16 a a} \times 2/3 {r16 g g}
-  \times 2/3 {r16 a a} \times 2/3 {r16 a d,} |
-  \times 2/3 {d16-. b-. d-.} \times 2/3 {g-. a-. b-.}
-  c8-. \times 2/3 {
+  \tuplet 3/2 {f16\p a a} \tuplet 3/2 {r16 e e}
+  \tuplet 3/2 {r16 f f} \tuplet 3/2 {r16 g g} |
+  \tuplet 3/2 {r16 a a} \tuplet 3/2 {r16 g g}
+  \tuplet 3/2 {r16 a a} \tuplet 3/2 {r16 a d,} |
+  \tuplet 3/2 {d16-. b-. d-.} \tuplet 3/2 {g-. a-. b-.}
+  c8-. \tuplet 3/2 {
     r16 r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     c,\sempreP
   } |
-  \times 2/3 {g16 b d} \times 2/3 {g16 a b}
-  \times 2/3 {c16 g e} \times 2/3 {g16 e c} |
-  \times 2/3 {b16 \repeat unfold 5 <g' g,>} \repeat unfold 3 {\times 4/6 {\repeat tremolo 6 <g g,>16}} |
-  \times 2/3 {<g g,>(\p g) c-.} \repeat unfold 7 {\times 2/3 {e,16( g) c-.}} |
-  << {s1*0\<} \repeat unfold 4 {\times 2/3 {c16( a) f-.}} >> |
-  \repeat unfold 4 {\times 2/3 {f'16( c) a-.}} |
-  \repeat unfold 2 {\times 2/3 {e'16( c) g-.}}
-  \repeat unfold 2 {\times 2/3 {d'16( b) g-.}} |
-  \repeat unfold 2 {\times 2/3 {c16( g) e-.}}
-  \repeat unfold 2 {\times 2/3 {c'16( a) f-.}} |
+  \tuplet 3/2 {g16 b d} \tuplet 3/2 {g16 a b}
+  \tuplet 3/2 {c16 g e} \tuplet 3/2 {g16 e c} |
+  \tuplet 3/2 {b16 \repeat unfold 5 <g' g,>} \repeat unfold 3 {\tuplet 6/4 {\repeat tremolo 6 <g g,>16}} |
+  \tuplet 3/2 {<g g,>(\p g) c-.} \repeat unfold 7 {\tuplet 3/2 {e,16( g) c-.}} |
+  << {s1*0\<} \repeat unfold 4 {\tuplet 3/2 {c16( a) f-.}} >> |
+  \repeat unfold 4 {\tuplet 3/2 {f'16( c) a-.}} |
+  \repeat unfold 2 {\tuplet 3/2 {e'16( c) g-.}}
+  \repeat unfold 2 {\tuplet 3/2 {d'16( b) g-.}} |
+  \repeat unfold 2 {\tuplet 3/2 {c16( g) e-.}}
+  \repeat unfold 2 {\tuplet 3/2 {c'16( a) f-.}} |
   <<
     {
       s8\f
-      \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+      \once \override Staff.DynamicText.self-alignment-X = #LEFT
       s\semprePiuF
     }
-    {\times 4/6 {e16 \repeat unfold 5 <c' g'>} \times 4/6 {\repeat tremolo 6 <c g'>} |}
+    {\tuplet 6/4 {e16 \repeat unfold 5 <c' g'>} \tuplet 6/4 {\repeat tremolo 6 <c g'>} |}
   >> |
-  \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <b g'>16}} |
+  \repeat unfold 2 {\tuplet 6/4 {\repeat tremolo 6 <b g'>16}} |
   s1*0\ff
   \repeat unfold 2
   {
-    \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 <c g'>32}} <c g'>8-. g-.\sf |
+    \repeat unfold 2 {\tuplet 6/4 {\repeat tremolo 6 <c g'>32}} <c g'>8-. g-.\sf |
   }
   \repeat unfold 2 {<e c' g'>8-. g-.\sf} |
   c2\fp( |
@@ -190,7 +190,7 @@ violinTwoMvtII = \relative c'
   g8( a16 bes c8\sf aes16 g) |
   fis8( g16 a bes8\sf g16 f) |
   e8( fis16 g a8\sf fis16 ees) |
-  \times 2/3 {d16 a' a} \times 2/3 {a g g} \times 4/6 {\repeat tremolo 6 g16} |
+  \tuplet 3/2 {d16 a' a} \tuplet 3/2 {a g g} \tuplet 6/4 {\repeat tremolo 6 g16} |
   <bes, g'>8-. r e,4~\sf |
   e8 e-. e-. e-. |
   \dimTextDecresc
@@ -201,20 +201,20 @@ violinTwoMvtII = \relative c'
   <b d> r |
   R2*2 |
   <ees c>2\ff |
-  \repeat unfold 8 {\times 4/6 {\repeat tremolo 6 <ees c>16}} |
-  <ees c>8 r \times 2/3 {a,16-. c-. ees-.} \times 2/3 {fis-. a-. c-.} |
-  \times 2/3 {ees16 <c ees,> <c ees,>} \times 2/3 {<c ees,> <c ees,> <c ees,>} \times 4/6 {\repeat tremolo 6 <c ees,>} |
-  <d, b'>8 r \times 2/3 {aes16-. b-. d-.} \times 2/3 {f-. aes-. b-.} |
-  \times 2/3 {d16 <d, b> <d b>} \times 2/3 {<d b> <d b> <d b>} \times 4/6 {\repeat tremolo 6 <d b>} |
+  \repeat unfold 8 {\tuplet 6/4 {\repeat tremolo 6 <ees c>16}} |
+  <ees c>8 r \tuplet 3/2 {a,16-. c-. ees-.} \tuplet 3/2 {fis-. a-. c-.} |
+  \tuplet 3/2 {ees16 <c ees,> <c ees,>} \tuplet 3/2 {<c ees,> <c ees,> <c ees,>} \tuplet 6/4 {\repeat tremolo 6 <c ees,>} |
+  <d, b'>8 r \tuplet 3/2 {aes16-. b-. d-.} \tuplet 3/2 {f-. aes-. b-.} |
+  \tuplet 3/2 {d16 <d, b> <d b>} \tuplet 3/2 {<d b> <d b> <d b>} \tuplet 6/4 {\repeat tremolo 6 <d b>} |
   \dimTextDecresc
-  \times 2/3 {<d b>16 <f g,> <f g,>} \times 2/3 {<f g,>\> <f g,> <f g,>}
-  << {s4 | s\p} {\repeat unfold 9 {\times 4/6 {\repeat tremolo 6 <f g,>16}}} >> |
-  \repeat unfold 6 {\times 4/6 {\repeat tremolo 6 <ees g,>}} |
-  \times 4/6 {\repeat tremolo 6 <ees g,>} \times 4/6 {\repeat tremolo 6 <d g,>} |
-  \times 4/6 {\repeat tremolo 6 <d b>} \times 4/6 {\repeat tremolo 6 <d b>} |
-  \times 2/3 {<d b>16 <b aes'> <b aes'>} \times 2/3 {<b aes'>\< <b aes'> <b aes'>} \times 4/6 {\repeat tremolo 6 <b aes'>} |
-  \times 2/3 {<bes aes'>\> <bes aes'> <bes aes'>} \times 2/3 {r d d} \times 2/3 {r ees ees} \times 2/3 {r f f} |
-  \times 2/3 {r ees\p ees} \times 2/3 {r ees ees} ees8 r |
+  \tuplet 3/2 {<d b>16 <f g,> <f g,>} \tuplet 3/2 {<f g,>\> <f g,> <f g,>}
+  << {s4 | s\p} {\repeat unfold 9 {\tuplet 6/4 {\repeat tremolo 6 <f g,>16}}} >> |
+  \repeat unfold 6 {\tuplet 6/4 {\repeat tremolo 6 <ees g,>}} |
+  \tuplet 6/4 {\repeat tremolo 6 <ees g,>} \tuplet 6/4 {\repeat tremolo 6 <d g,>} |
+  \tuplet 6/4 {\repeat tremolo 6 <d b>} \tuplet 6/4 {\repeat tremolo 6 <d b>} |
+  \tuplet 3/2 {<d b>16 <b aes'> <b aes'>} \tuplet 3/2 {<b aes'>\< <b aes'> <b aes'>} \tuplet 6/4 {\repeat tremolo 6 <b aes'>} |
+  \tuplet 3/2 {<bes aes'>\> <bes aes'> <bes aes'>} \tuplet 3/2 {r d d} \tuplet 3/2 {r ees ees} \tuplet 3/2 {r f f} |
+  \tuplet 3/2 {r ees\p ees} \tuplet 3/2 {r ees ees} ees8 r |
   bes4( aes8 g) |
   \crescTextCresc
   aes2\< |
@@ -226,8 +226,8 @@ violinTwoMvtII = \relative c'
   b8\p r r4 |
   R2 |
   \crescHairpin
-  << {s1*0\<} {\times 4/6 {\repeat tremolo 6 g'16}} >> \times 2/3 {r g g} \times 2/3 {r g g} |
-  << {s1*0\>} {\times 4/6 {\repeat tremolo 6 g16}} >> \times 2/3 {r g g} \times 2/3 {r fis fis} |
+  << {s1*0\<} {\tuplet 6/4 {\repeat tremolo 6 g'16}} >> \tuplet 3/2 {r g g} \tuplet 3/2 {r g g} |
+  << {s1*0\>} {\tuplet 6/4 {\repeat tremolo 6 g16}} >> \tuplet 3/2 {r g g} \tuplet 3/2 {r fis fis} |
   g32\! g, g g r aes aes aes r g g g r c c c |
   r b b b r ees ees ees r d d d r c c c |
   \crescTextCresc
@@ -256,10 +256,10 @@ violinTwoMvtII = \relative c'
   <aes ges'>) \repeat unfold 3 <aes ges'>8 ees'16~ |
   ees( des) r des( c) des r des~ |
   des( d) r d'~\sf d( d,) r d~ |
-  d( c) r c~ b( c) r c~ |
+  d( c) r c( b c) r c~ |
   c( c') r c~\sf\< c( c,) r c~ |
   c( c) r c~\> c( c) r c~ |
-  c(\pp b) r b~ c( b) r b |
+  c(\pp b) r b( c b) r b |
   c4\pp r |
   c4( bes8 aes8) |
   g8(\< c4 e8) |

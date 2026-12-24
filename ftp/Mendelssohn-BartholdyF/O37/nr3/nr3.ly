@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 \include "deutsch.ly"
 
 \header {
@@ -11,57 +11,43 @@
   maintainer = "Urs Metzger"
   license = "CC0-1.0"
   footer = "Mutopia-2007/10/05-1044"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
-diffdot      = { \override Staff.NoteCollision #'merge-differently-dotted = ##t }
-forceshift   = { \once \override NoteColumn #'force-hshift = #1 }
-forceshiftt  = { \once \override NoteColumn #'force-hshift = #2 }
+diffdot      = { \override Staff.NoteCollision.merge-differently-dotted = ##t }
+forceshift   = { \once \override NoteColumn.force-hshift = #1 }
+forceshiftt  = { \once \override NoteColumn.force-hshift = #2 }
 halsdown     = { \stemDown \tieDown \slurDown }
 halsneutral  = { \stemNeutral \tieNeutral \slurNeutral }
 halsup       = { \stemUp \tieUp \slurUp}
-mmrestdown   = { \once \override MultiMeasureRest #'staff-position = #-2 }
-mmrestdownn  = { \once \override MultiMeasureRest #'staff-position = #-4 }
-mmrestup     = { \once \override MultiMeasureRest #'staff-position = #4 }
-mmrestupp    = { \once \override MultiMeasureRest #'staff-position = #6 }neutral      = { \stemNeutral \tieNeutral \slurNeutral \dotsNeutral }
-nodiffdot    = { \override Staff.NoteCollision #'merge-differently-dotted = ##f }
-shifttiedown = { \once \override Tie #'extra-offset = #'( 0 . -0.5 ) }
-shifttieup   = { \once \override Tie #'extra-offset = #'( 0 . 0.5 ) }
-shifttieupp   = { \once \override Tie #'extra-offset = #'( 0 . 1 ) }
+mmrestdown   = { \once \override MultiMeasureRest.staff-position = #-2 }
+mmrestdownn  = { \once \override MultiMeasureRest.staff-position = #-4 }
+mmrestup     = { \once \override MultiMeasureRest.staff-position = #4 }
+mmrestupp    = { \once \override MultiMeasureRest.staff-position = #6 }neutral      = { \stemNeutral \tieNeutral \slurNeutral \dotsNeutral }
+nodiffdot    = { \override Staff.NoteCollision.merge-differently-dotted = ##f }
+shifttiedown = { \once \override Tie.extra-offset = #'( 0 . -0.5 ) }
+shifttieup   = { \once \override Tie.extra-offset = #'( 0 . 0.5 ) }
+shifttieupp   = { \once \override Tie.extra-offset = #'( 0 . 1 ) }
 staffdown    = { \change Staff = "left"  }
 staffup      = { \change Staff = "right" }
-textup       = { \once \override TextScript #'extra-offset = #'(0 . 1 ) }
-dyntextup    = { \once \override DynamicText #'extra-offset = #'(0 . 1 ) }
-showBrackets = { \override TupletBracket #'bracket-visibility = ##t }
-hideBrackets = { \override TupletBracket #'bracket-visibility = ##f }
-showTripletNumber = { \override TupletNumber #'transparent = ##f }
-hideTripletNumber = { \override TupletNumber #'transparent = ##t }
+textup       = { \once \override TextScript.extra-offset = #'(0 . 1 ) }
+dyntextup    = { \once \override DynamicText.extra-offset = #'(0 . 1 ) }
+showBrackets = { \override TupletBracket.bracket-visibility = ##t }
+hideBrackets = { \override TupletBracket.bracket-visibility = ##f }
+showTripletNumber = { \override TupletNumber.transparent = ##f }
+hideTripletNumber = { \override TupletNumber.transparent = ##t }
 triolen      = {
-  #(override-auto-beam-setting '(end * * * *) 1 4)
-  #(override-auto-beam-setting '(end * * * *) 2 4)
-  #(override-auto-beam-setting '(end * * * *) 3 4)
-  #(override-auto-beam-setting '(end * * * *) 4 4)
   \hideTripletNumber
-}
-duolen       = {
-  #(revert-auto-beam-setting '(end * * * *) 1 4)
-  #(revert-auto-beam-setting '(end * * * *) 2 4)
-  #(revert-auto-beam-setting '(end * * * *) 3 4)
-  #(revert-auto-beam-setting '(end * * * *) 4 4)
 }
 
 global = {
   \key d \minor
   \time 2/2
-  #(set-accidental-style 'default)
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \accidentalStyle default
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   \hideBrackets
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \override BreathingSign #'text = #(make-musicglyph-markup "scripts.caesura")
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 4 4)
+  \tupletSpan 4
+  \override BreathingSign.text = #(make-musicglyph-markup "scripts.caesura.curved")
 }
 
 #(set-default-paper-size "a4" 'landscape)
@@ -71,20 +57,20 @@ global = {
   %annotate-spacing = ##t
   top-margin = 0.8 \cm
   bottom-margin = 0.8 \cm
-  page-top-space = 0 \cm
-  before-title-space = 0 \cm
-  after-title-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
+  obsolete-before-title-space = 0 \cm  score-markup-spacing.basic-distance = #(/ obsolete-before-title-space staff-space)
+  obsolete-after-title-space = 0 \cm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)
   head-separation = 0 \cm
   foot-separation = 0.8 \cm
   ragged-bottom = ##f
   ragged-last-bottom = ##f
-  printallheaders=##t
+  print-all-headers=##t
 }
 
 rechtsa = {
   \new Voice \relative d' {
     \global
-    \once \override TextScript #'extra-offset = #'( -4 . 2 )
+    \once \override TextScript.extra-offset = #'( -4 . 2 )
     d2^\markup { \large \bold "Allegro" } <e cis>
     <f~ d>2 f8 cis \textup d^\markup { \italic "ad libitum" } e
     f8 a b gis a d f cis
@@ -165,13 +151,13 @@ rechtsa = {
     \stemDown <d b g>4 r <d c a> r
     <d h g>2 r
     <e d h>2 r
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen \stemUp e8 c h a h c e, c' h a h c
       \neutral f8 c h a h c d c h f' d h
       %% Takt 70 ==================================================
-    } \duolen e4 r r2
+    } e4 r r2
     <e cis b g>4 r <d a> f\rest
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen <a d,>8 f! e d e f a, f' e d e f
       g8 d cis h cis d g e cis e cis a
       f'8 d c! b! d f e g a b a g
@@ -185,16 +171,16 @@ rechtsa = {
       e'8 c h a h c e d c h c d
       e8 c h a h c d, c' h a h c
       d,8 gis a h a gis f' d h d h gis
-    } \duolen a4 c h gis
+    } a4 c h gis
     \halsup a4 c f2~
     %% Takt 85 ==================================================
     f4 e h c8 d
     c4( cis d e
     f4 a g e)
-    s4 \times 2/3 {
+    s4 \tuplet 3/2 {
       \triolen e8 f e d e f c! e f
       h,8 e f d e f c e f a, e' f
-    } \duolen
+    }
     %% Takt 90 ==================================================
     \neutral h,8 f' e d c h a gis
     \halsup a4( c h gis)
@@ -212,12 +198,12 @@ rechtsa = {
     s1
     s1
     s1
-    \halsdown \times 2/3 {
+    \halsdown \tuplet 3/2 {
       \triolen \showTripletNumber \tupletDown a,8 f e d e f \neutral a, f' e d e f
       %% Takt 105 =================================================
       \hideTripletNumber a8 f e d e f a g f e f g
       a8 g fis
-    } \duolen c'16 a g fis es' c b! a c a g fis
+    } c'16 a g fis es' c b! a c a g fis
     \stemUp a16 fis es d \stemDown es \staffdown \stemUp c a g fis g a b c \staffup \stemDown d e fis!
     \neutral g8 r d'16 c h a g a h c d e fis g
     g,8 r d16 c b! a g a b c d e fis g
@@ -320,12 +306,12 @@ rechtsb = {
     s2 s4 r8 g
     a2 c~
     %% Takt 60 ==================================================
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen \showTripletNumber c8 a g \stemUp f g a c, a' g f g a
       \hideTripletNumber c8 a g f g a c b a g a b
       c8 a g f g a c, a' g f g a
       fis8 a b c b a \neutral es' c a fis' d c
-    } \duolen b2 r
+    } b2 r
     %% Takt 65 ==================================================
     s1*15
     %% Takt 80 ==================================================
@@ -336,11 +322,11 @@ rechtsb = {
     \halsdown a1
     %% Takt 85 ==================================================
     gis4 a s2
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen c8 h a cis b a d h a e' b a
       f'8 b, a a' h, a g' c,! a e' cis a
       f'8( e d
-    } \duolen e4 d c
+    } e4 d c
     h4 d c a)
     %% Takt 90 ==================================================
     s1
@@ -355,11 +341,11 @@ rechtsb = {
     s2 s4 r8 h
     c2 e~
     %% Takt 100 =================================================
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen \showTripletNumber e8 c h \tupletDown a h c \neutral e, c' h a h c
       \hideTripletNumber e8 c h a h c e d c h c d
       e8 d cis
-    } \duolen g'16 e d cis b'! g f e g e d cis
+    } g'16 e d cis b'! g f e g e d cis
     e16 cis b! a b g e d cis d e f g a h cis!
     \stemUp d8 s s4 s2
     %% Takt 105 =================================================
@@ -600,19 +586,19 @@ linksb = {
     <c a f>4 r <c b g> r
     <c a f>2 r
     <d c a fis>2 r
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen \showTripletNumber \tupletUp d8 b a g a b d, b' a g a b
       %% Takt 65 ==================================================
       \hideTripletNumber d8 b a g a b d c b a b c
       d8 h a g a h d, h' a g a h
       gis8 h c d c h f' d h \staffup \halsdown gis' e d
-    } \duolen c2 \staffdown \neutral r
+    } c2 \staffdown \neutral r
     <f c a>4 r <f d h> r
     %% Takt 70 ==================================================
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen <g b,!>8 e d cis d e g, e' d cis d e
       b8 cis d e d cis fis d a \staffup \halsdown a' fis d
-    } \duolen \staffdown \neutral a4 r r2
+    } \staffdown \neutral a4 r r2
     <e' d h>4 r <e cis a> r
     \clef "treble" d2 c!
     %% Takt 75 ==================================================
@@ -625,12 +611,12 @@ linksb = {
     c4 r r2
     R1
     r2 r4 \clef "bass" e~
-    \times 2/3 {
+    \tuplet 3/2 {
       \triolen e8 c h a h c gis h c d c h
       a8 c h a h c d, c' h a gis a
       %% Takt 85 ==================================================
       d8 e d c h a gis h a gis fis e
-    } \duolen
+    }
     a4( b! h cis
     d4 f e cis)
     d4( c! h a
@@ -892,15 +878,11 @@ pedal = {
 fugaglobal = {
   \key d \minor
   \time 2/2
-  #(set-accidental-style 'default)
-  \override Staff.NoteCollision #'merge-differently-dotted = ##t
+  \accidentalStyle default
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
   \hideBrackets
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
-  \override BreathingSign #'text = #(make-musicglyph-markup "scripts.caesura")
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 2 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 3 4)
-  #(override-auto-beam-setting '(end 1 16 * *) 4 4)
+  \tupletSpan 4
+  \override BreathingSign.text = #(make-musicglyph-markup "scripts.caesura.curved")
 }
 
 fugasopran = {
@@ -1026,7 +1008,7 @@ fugasopran = {
 fugaalt = {
   \new Voice \relative d' {
     \fugaglobal \halsdown \dotsDown
-    \once \override TextScript #'extra-offset = #'( -4 . 0 ) d2_\markup { "Volles Werk" } e
+    \once \override TextScript.extra-offset = #'( -4 . 0 ) d2_\markup { "Volles Werk" } e
     a,2 e'4\rest b'
     a4 g f e8 f
     d4 g2 f4
@@ -1397,7 +1379,7 @@ fugapedal = {
   >>
   \header {
     title = \markup {
-      \center-align {
+      \center-column {
         "Drei Praeludien und Fugen"
         \small "(Thomas Attwood in London gewidmet)"
         " "
@@ -1440,10 +1422,7 @@ fugapedal = {
   }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 82 2)
-    }
+    \tempo 2 = 82
   }
 }
 
@@ -1472,7 +1451,7 @@ fugapedal = {
 
   \header {
     title = \markup {
-      \center-align {
+      \center-column {
         " "
         \huge "Fuge III"
       }
@@ -1520,9 +1499,6 @@ fugapedal = {
   }
 
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 80 2)
-    }
+    \tempo 2 = 80
   }
 }

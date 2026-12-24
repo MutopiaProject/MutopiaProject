@@ -3,18 +3,6 @@
 hornMvtIII = \relative c''
 {
   \transposition f
-  %TODO: For some reason if these aren't also here the horn part in the piano
-  %part doesn't get these settings. I'd prefer to only keep these settings in
-  %one place.
-  #(override-auto-beam-setting '(end 1 16 * *) 4 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 8 16)
-  #(override-auto-beam-setting '(end 1 16 * *) 12 16)
-  #(override-auto-beam-setting '(end 1 12 * *) 3 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 6 12)
-  #(override-auto-beam-setting '(end 1 12 * *) 9 12)
-  #(override-auto-beam-setting '(end 1 24 * *) 6 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 12 24)
-  #(override-auto-beam-setting '(end 1 24 * *) 18 24)
   r2
   R1*3 |
   r2 g4-.\p g-. |
@@ -128,15 +116,15 @@ hornMvtIII = \relative c''
   <<
     \repeat unfold 3
     {
-      c4 r \times 2/3 {c,8 c' c} \times 2/3{c c c} |
+      c4 r \tuplet 3/2 {c,8 c' c} \tuplet 3/2{c c c} |
     }
     {s1*2 | s2 s\mcresc |}
   >>
-  \repeat unfold 2 { \times 2/3 {c,8 c' c} \times 2/3{c c c} } |
-  \repeat unfold 4 { \times 2/3 {g,8 g' g} \times 2/3{g g g} } |
+  \repeat unfold 2 { \tuplet 3/2 {c,8 c' c} \tuplet 3/2{c c c} } |
+  \repeat unfold 4 { \tuplet 3/2 {g,8 g' g} \tuplet 3/2{g g g} } |
   g,4\f r r2 |
-  \times 2/3 {g8\ff g'\< g} \times 2/3{g g g} %NOTE: I like a crescendo here.
-  \times 2/3 {g a b} \times 2/3{c d e} |
+  \tuplet 3/2 {g8\ff g'\< g} \tuplet 3/2{g g g} %NOTE: I like a crescendo here.
+  \tuplet 3/2 {g a b} \tuplet 3/2{c d e} |
   f1~\sf\> |
   f2\fermata g,4\pp g |
   c2 c, |
@@ -149,7 +137,7 @@ hornMvtIII = \relative c''
   R1 |
   \repeat unfold 2
   {
-    c8 g'16( e) \times 2/3 {c8-. g-. e-.}
+    c8 g'16( e) \tuplet 3/2 {c8-. g-. e-.}
     c8 g''16 e c g e c |
     g4 r r2 |
   }
@@ -168,16 +156,16 @@ hornMvtIII = \relative c''
   c,4 r r2 |
   R1*2 |
   \textSpannerDown
-  \override TextSpanner #'edge-text = #'("rallentando " . "")
+  \override TextSpanner.edge-text = #'("rallentando " . "")
   r2 g4\startTextSpan g |
   c2 c, |
   b f'' |
   f8( e) e( d) d( c) c( b)\stopTextSpan |
-  c4\f r \times 2/3 {g8 g' g} \times 2/3 {g g g} |
-  g4 r \times 2/3 {g,8 g' g} \times 2/3 {g g g} |
+  c4\f r \tuplet 3/2 {g8 g' g} \tuplet 3/2 {g g g} |
+  g4 r \tuplet 3/2 {g,8 g' g} \tuplet 3/2 {g g g} |
   g4 r r2 |
-  \times 2/3 {c,8\ff g' e} \times 2/3 {c e c}
-  \times 2/3 {g c g} \times 2/3 {e g e} |
+  \tuplet 3/2 {c,8\ff g' e} \tuplet 3/2 {c e c}
+  \tuplet 3/2 {g c g} \tuplet 3/2 {e g e} |
   c4 r
   \clef bass
   \set Staff.middleCPosition = #-1

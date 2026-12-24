@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -26,7 +26,7 @@ bassMvtIII = \relative c
 
   \repeat volta 2
   {
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     bes-.\semprePP ces-. bes-. |
     ces-. ces-. c-. |
     c-. des-. c-. |
@@ -45,7 +45,7 @@ bassMvtIII = \relative c
     R2.*2 |
     d,2.-> |
     g4( bes) g-. |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     fis-.\semprePP d-. c'-. |
     bes-. g-. ees-. |
     d-. a'-. fis-. |
@@ -66,7 +66,7 @@ bassMvtIII = \relative c
     c g a |
     bes f g |
     ees c f |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     bes,-.\< c-. d-. |
     \crescHairpin
@@ -244,7 +244,7 @@ bassMvtIII = \relative c
   R2.*2 |
   d,2.-> |
   g4( bes) g-. |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   fis-.\semprePP d-. c'-. |
   bes-. g-. ees-. |
   d-. a'-. fis-. |
@@ -338,5 +338,5 @@ bassMvtIII = \relative c
   ees\ff r r |
   bes\ff r r |
   ees\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

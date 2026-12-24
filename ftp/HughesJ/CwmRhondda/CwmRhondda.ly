@@ -16,7 +16,11 @@
   lastupdated = "2005-01-06"
 
   footer = "Mutopia-2005/01/18-523"
-  tagline = "\\raisebox{10mm}{\\parbox{188mm}{\\quad\\small\\noindent " + \footer + " \\hspace{\\stretch{1}} This music is part of the Mutopia project: \\hspace{\\stretch{1}} \\texttt{http://www.MutopiaProject.org/}\\\\ \\makebox[188mm][c]{It has been typeset and placed in the public domain by " + \maintainer + ".} \\makebox[188mm][c]{Unrestricted modification and redistribution is permitted and encouraged---copy this music and share it!}}}"
+  tagline = \markup \column {
+    \line { \fromproperty #'header:footer "This music is part of the Mutopia project:" "http://www.MutopiaProject.org/" }
+    \line { "It has been typeset and placed in the public domain by" \concat { \fromproperty #'header:maintainer "." } }
+    \concat { "Unrestricted modification and redistribution is permitted and encouraged" \char ##x2014 "copy this music and share it!" }
+  }
 }
 
 %{
@@ -24,7 +28,7 @@ The original was in A; I dropped it a tone for easier congregational singing.
 Also I've halved time values from the original.
 %}
 
-\version "2.4.0"
+\version "2.26.0"
 
 global= {
   \time 4/4
@@ -149,7 +153,6 @@ accomp=\chordmode{
 
 \score {
   \context ChoirStaff <<
-    #(override-auto-beam-setting '(end * * * *) 1 4 'ChoirStaff)
 
     \context ChordNames {
       \set ChordNames.midiInstrument = "acoustic guitar (nylon)"

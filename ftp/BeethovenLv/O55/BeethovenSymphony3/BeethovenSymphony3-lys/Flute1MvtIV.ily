@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -70,7 +70,7 @@ fluteOneMvtIV = \relative c'''
 
   r8 |
   bes'2~\p | bes~ | bes~ | bes |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   bes8(\< ees) bes( f') |
   bes,(\sf ees) r4 |
@@ -152,15 +152,15 @@ fluteOneMvtIV = \relative c'''
   d cis d cis d cis d cis |
   b a g fis e d cis b |
   a8 r
-  \once \override Script #'script-priority = #-100
+  \once \override Script.script-priority = #-100
   e'4^\trill^\markup{\teeny\sharp} |
   d8 r8 r4 |
-  r4 \times 2/3 {e'8\sf e e} |
-  r4 \times 2/3 {g8\sf g g} |
-  r4 \times 2/3 {e8\sf e e} |
-  r4 \times 2/3 {e8 e e} |
-  r4 \times 2/3 {fis8 fis fis} |
-  r4 \times 2/3 {d8 d d} |
+  r4 \tuplet 3/2 {e'8\sf e e} |
+  r4 \tuplet 3/2 {g8\sf g g} |
+  r4 \tuplet 3/2 {e8\sf e e} |
+  r4 \tuplet 3/2 {e8 e e} |
+  r4 \tuplet 3/2 {fis8 fis fis} |
+  r4 \tuplet 3/2 {d8 d d} |
   d8 r cis r |
   d r r4 |
   fis2\ff |
@@ -287,16 +287,16 @@ fluteOneMvtIV = \relative c'''
   R2 |
   \crescTextCresc
   r4 d~\< |
-  \times 4/6 {d16-. ees-. f-. ees-. d-. c-. }
-  \times 4/6 {bes-. c-. bes-. aes-. g-. f-. } |
+  \tuplet 6/4 {d16-. ees-. f-. ees-. d-. c-. }
+  \tuplet 6/4 {bes-. c-. bes-. aes-. g-. f-. } |
   ees8 r r4 |
   R2 |
   r4 d'(\< |
-  \times 4/6 {des16( ees) f-. ees-. des-. c-. }
-  \times 4/6 {bes-. aes-. g-. f-. ees-. des-. } |
+  \tuplet 6/4 {des16( ees) f-. ees-. des-. c-. }
+  \tuplet 6/4 {bes-. aes-. g-. f-. ees-. des-. } |
   c8\p r r4 |
   R2*11 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   fis'4-.\semprePiuF fis-. |
   fis2 |
   g2\ff |
@@ -340,7 +340,7 @@ fluteOneMvtIV = \relative c'''
   g-. ees-. g-. ees-. g ees bes'\sf g |
   bes g ees'\sf bes ees bes g'\sf ees |
   \repeat unfold 2 {g ees g\sf ees} |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g2\semprePiuF |
   g |
   g |

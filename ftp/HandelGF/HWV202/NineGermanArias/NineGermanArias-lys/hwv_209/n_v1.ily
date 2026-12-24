@@ -1,5 +1,5 @@
 \relative c' {
-  f'8( d a) cis -| d4 r8 e  |
+  f'8( d a) cis -! d4 r8 e  |
   f8( d a) cis d4 r8 e  |
   f8 d b'4 r8 e, a4  |
   r8 b, g'4~g8 e cis a  |
@@ -17,7 +17,7 @@
   f,8[( d')] b[( g')] b,[( e)] a,[( f')]  |
   g,4. e8 c4 c'~  |
   c8 f, b4~b4 a4  |
-  r2 a'8( f c) e -|  |
+  r2 a'8( f c) e -!  |
   f4 r8 g a( f) d( b'~)  |
   b8 g e c d4. g,8  |
   e'8( c) f( g,) a( f c) e  |
@@ -36,8 +36,8 @@
   r8 a e'4~e8 cis b'4~  |
   b8 a g4~g8 e8 cis a  |
   d,4 r r2  |
-  f'8( d a) cis -| d4 r8 e  |
-  f8( d a) cis -| d4 r8 e  |
+  f'8( d a) cis -! d4 r8 e  |
+  f8( d a) cis -! d4 r8 e  |
   f d b'4 r8 e, a4  |
   r8 b, g'4~g8 e cis a  |
   b4. g'8 a,( g') a,( f')  |

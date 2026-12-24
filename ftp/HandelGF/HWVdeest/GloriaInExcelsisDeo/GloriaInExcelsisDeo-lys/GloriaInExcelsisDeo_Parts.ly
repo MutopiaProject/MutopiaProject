@@ -1,4 +1,4 @@
-\version "2.13.3"
+\version "2.26.0"
 \header {
   title = "Gloria in Excelsis Deo"
   subtitle = "HWV deest"
@@ -10,7 +10,6 @@ mystaffsize = #20
 \include "common.ily"
 \paper{
   ragged-last-bottom = ##t
-  #(define page-breaking ly:page-turn-breaking)
 }
 \layout{
   indent = 0\cm
@@ -135,7 +134,7 @@ globalf={
       \new Voice {\globalb \clef bass \include "./A/n_bc.ily"}
     >>
     \header { piece = \markup \fontsize #1 \bold "1. Gloria in Excelsis Deo" }
-    %	\layout {\context {\Score \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)}}
+    %	\layout {\context {\Score \override SpacingSpanner.common-shortest-duration = \musicLength 4}}
   }
 
   \score {

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -40,7 +40,7 @@ fluteTwoMvtII = \relative c'''
   bes2(\p |
   a8) r r4 |
   R2*13 |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   r8 c4(\semprePiuF e8) |
   b4. b16.( f32) |
   e4.\ff g8-.\sf |
@@ -84,13 +84,13 @@ fluteTwoMvtII = \relative c'''
   d8 r r4 |
   R2*11 |
   b'2~\ff |
-  b4 \times 2/3 {d,16-. f-. aes-.} \times 2/3 {b,16-. d-. f-.} |
+  b4 \tuplet 3/2 {d,16-. f-. aes-.} \tuplet 3/2 {b,16-. d-. f-.} |
   aes8 r r4 |
   R2*7 |
   r8 fis4(\sf g8) |
   R2*8 |
   r4 c,4~\p |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
   c8\< c( fis8\sf\> ees16 c |
   b8)\p r r4 |

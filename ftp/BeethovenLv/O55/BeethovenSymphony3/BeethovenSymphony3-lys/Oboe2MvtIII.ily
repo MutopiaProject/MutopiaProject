@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -11,7 +11,7 @@ oboeTwoMvtIII = \relative c''
   {
     R2.*26 |
     r4 r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     d4-.\semprePP |
     d-. d-. g,-. |
     d'-. r c-. |
@@ -68,7 +68,7 @@ oboeTwoMvtIII = \relative c''
     aes r r |
     d-. r r |
     R2.*2 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r4 bes\< bes |
     bes\ff bes bes |
@@ -127,7 +127,7 @@ oboeTwoMvtIII = \relative c''
   }
   R2.*59 |
   r4 r
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   d-.\semprePP |
   d-. d-. g,-. |
   d'-. r c-. |
@@ -208,5 +208,5 @@ oboeTwoMvtIII = \relative c''
   g\ff r r |
   d\ff r r |
   g,\ff r r |
-  R2.^\fermataMarkup |
+  R2.^\fermata |
 }

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -17,7 +17,7 @@ violinTwoMvtI = \relative c''
     \tremolos #8 {
       g2. |
       g2. |
-      \override DynamicTextSpanner #'dash-period = #-1.0
+      \override DynamicTextSpanner.style = #'none
       \crescTextCresc
       g2.\< |
       \crescHairpin
@@ -502,7 +502,7 @@ violinTwoMvtI = \relative c''
     ees,2 e4\sf |
     f aes c |
     f,2 fis4 |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     g\piuF bes des |
     aes c ees |
     aes, d f |
@@ -740,7 +740,7 @@ violinTwoMvtI = \relative c''
     <f bes,> |
   }
   <g bes,>4\p r r |
-  << ees,~ {s4\< s\> s\!} >> |
+  << ees,2.~ {s4\< s\> s\!} >> |
   ees4( bes') bes-.( |
   bes-. bes-. bes-.) |
   \crescTextCresc

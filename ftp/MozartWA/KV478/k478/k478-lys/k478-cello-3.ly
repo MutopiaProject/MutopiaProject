@@ -2,10 +2,10 @@ celloPartIII = \relative g {
   \key g \major
   \time 2/2
   \clef bass
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \partial 4
 
   r4

@@ -1,10 +1,10 @@
 pianoRightPartI = \relative g' {
   \key g \minor
   \time 4/4
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     g2 d4. d8
@@ -108,7 +108,7 @@ pianoRightPartI = \relative g' {
     % 90
     | f8.( d16) bes4 r2
     | r r8 f'( f') f
-    | f4. \times 2/3 { bes,16( c d } es4 d
+    | f4. \tuplet 3/2 { bes,16( c d } es4 d
     | c bes a4.) a8
     | bes4.( c16 d es8) es, d( d')
     | c( c,) bes( bes') a,( a') a a
@@ -252,7 +252,7 @@ pianoRightPartI = \relative g' {
     | r r8 d,( d') d
     | d8.( bes16) g4 r2
     | r r8 d'( d') d
-    | d4. \times 2/3 { g,16( a bes } c4 bes
+    | d4. \tuplet 3/2 { g,16( a bes } c4 bes
     | a g fis2)
     | g4.( a16 bes c8 c,) bes( bes')
     | a( a,) g( g') fis,( fis') fis fis
@@ -307,10 +307,10 @@ pianoLeftPartI = \relative g, {
   \key g \minor
   \clef bass
   \time 4/4
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     << { g2 d4. d8 es( d) d4 } { g'2 d4. d8 es d d4 } >> r2
@@ -632,7 +632,7 @@ pianoDynamicsI = {
   | s1
   | s1-\crescText
   | s1
-  | \once \override DynamicText #'extra-offset = #'(0 . -0.2) s1-\f
+  | \once \override DynamicText.extra-offset = #'(0 . -0.2) s1-\f
   | \skip 1*16
 
   % 141

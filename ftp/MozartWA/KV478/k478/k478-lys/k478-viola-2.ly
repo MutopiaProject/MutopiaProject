@@ -2,10 +2,8 @@ violaPartII = \relative d' {
   \key bes \major
   \time 3/8
   \clef alto
-  \override Hairpin #'minimum-length = #5
+  \override Hairpin.minimum-length = #5
   \noTupletBracket
-
-  #(override-auto-beam-setting '(end 1 32 * *) 1 8 'Staff)
 
   R4.*8
   | d4(-\f c8 ~

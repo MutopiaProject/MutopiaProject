@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,19 +12,19 @@ bassMvtII = \relative c,
   \appoggiatura {g32[ a b]} c8-. r16 c32( d ees8-.) r16 ees32( f |
   g4.) r16 f32( g |
   aes4) r8 f32( ees d c) |
-  b4\sf r8. \times 2/3 {g32( a b)} |
-  c8-. r16 \times 2/3 {f,32 f f} g8-. r16 \times 2/3 {g32 g g} |
-  c8 f16. f32 c8 r16 \times 2/3 {c32 c c} |
-  \repeat unfold 2 {c8 r r8. \times 2/3 {c32 c c}} |
-  c8 r16 \times 2/3 {c32 c c} ees8 r16 \times 2/3 {ees32 ees ees} |
-  g8\< r16 \times 2/3 {g32 g g} g8\> r16 \times 2/3 {g32\! g g} |
-  f8 r r8. \times 2/3 {b,32 b b} |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  b4\sf r8. \tuplet 3/2 {g32( a b)} |
+  c8-. r16 \tuplet 3/2 {f,32 f f} g8-. r16 \tuplet 3/2 {g32 g g} |
+  c8 f16. f32 c8 r16 \tuplet 3/2 {c32 c c} |
+  \repeat unfold 2 {c8 r r8. \tuplet 3/2 {c32 c c}} |
+  c8 r16 \tuplet 3/2 {c32 c c} ees8 r16 \tuplet 3/2 {ees32 ees ees} |
+  g8\< r16 \tuplet 3/2 {g32 g g} g8\> r16 \tuplet 3/2 {g32\! g g} |
+  f8 r r8. \tuplet 3/2 {b,32 b b} |
+  \override DynamicTextSpanner.style = #'none
   \crescTextCresc
-  b8 r r8. \times 2/3 {b32\< b b} |
+  b8 r r8. \tuplet 3/2 {b32\< b b} |
   \crescHairpin
   \dimTextDecresc
-  bes8 r16 \times 2/3 {bes32\> bes bes} bes8 r16 \times 2/3 {bes32 bes bes} |
+  bes8 r16 \tuplet 3/2 {bes32\> bes bes} bes8 r16 \tuplet 3/2 {bes32 bes bes} |
   \dimHairpin
   ees8\p r r4 |
   g4(\p f8 ees) |
@@ -45,37 +45,37 @@ bassMvtII = \relative c,
   f,4\p r8. f'32( ees
   des4) r8. des32( c |
   \crescTextCresc
-  b8)\< r16 \times 2/3 {b32 b b} f'8 r16 \times 2/3 {f32 f f} |
+  b8)\< r16 \tuplet 3/2 {b32 b b} f'8 r16 \tuplet 3/2 {f32 f f} |
   ees8-.\f f-. r aes,~\p\< |
   aes g4\sf\> g8 |
   c8-.\p aes'16.-. aes32-. d,8-. bes'16.-. bes32-. |
-  ees,8 r r8. \times 2/3 {ees32 ees ees} |
-  bes8 r r8. \times 2/3 {bes32 bes bes} |
-  c8\< r16 \times 2/3 {c32 c c} bes8 r16 \times 2/3 {aes32 aes aes} |
+  ees,8 r r8. \tuplet 3/2 {ees32 ees ees} |
+  bes8 r r8. \tuplet 3/2 {bes32 bes bes} |
+  c8\< r16 \tuplet 3/2 {c32 c c} bes8 r16 \tuplet 3/2 {aes32 aes aes} |
   \crescHairpin
-  g8 r16 \times 2/3 {e'32 e e} e8\f r16 \times 2/3 {e32 e e} |
-  e8\p r16 \times 2/3 {e32 e e} f8 r16 \times 2/3 {g32 g g} |
-  aes8 r16 \times 2/3 {aes,32 aes aes} aes8-> r16 \times 2/3 {aes32 aes aes} |
-  g8 r r8. \times 2/3 {g32 g g} |
-  g8 r r8. \times 2/3 {g32 g g} |
-  g8\< r r8. \times 2/3 {g32 g g} |
-  g8\> r16 \times 2/3 {g32 g g} g8 r16 \times 2/3 {g32 g g} |
+  g8 r16 \tuplet 3/2 {e'32 e e} e8\f r16 \tuplet 3/2 {e32 e e} |
+  e8\p r16 \tuplet 3/2 {e32 e e} f8 r16 \tuplet 3/2 {g32 g g} |
+  aes8 r16 \tuplet 3/2 {aes,32 aes aes} aes8-> r16 \tuplet 3/2 {aes32 aes aes} |
+  g8 r r8. \tuplet 3/2 {g32 g g} |
+  g8 r r8. \tuplet 3/2 {g32 g g} |
+  g8\< r r8. \tuplet 3/2 {g32 g g} |
+  g8\> r16 \tuplet 3/2 {g32 g g} g8 r16 \tuplet 3/2 {g32 g g} |
   g8\! r r4 |
   R2*2 |
-  r4 r8. \times 2/3 {c32\sf c c} |
-  f8\p r r8. \times 2/3 {f32 f f} |
-  des8 r8 r8. \times 2/3 {des32 des des} |
+  r4 r8. \tuplet 3/2 {c32\sf c c} |
+  f8\p r r8. \tuplet 3/2 {f32 f f} |
+  des8 r8 r8. \tuplet 3/2 {des32 des des} |
   \crescTextCresc
-  b8\< r16 \times 2/3 {b32 b b} f'8 r16 \times 2/3 {f32 f f} |
+  b8\< r16 \tuplet 3/2 {b32 b b} f'8 r16 \tuplet 3/2 {f32 f f} |
   \crescHairpin
-  ees8-.\f f-. r8. \times 2/3 {aes32\p aes aes} |
-  aes8\< r16 \times 2/3 {g32 g g} g8\> r16 \times 2/3 {g,32 g g} |
+  ees8-.\f f-. r8. \tuplet 3/2 {aes32\p aes aes} |
+  aes8\< r16 \tuplet 3/2 {g32 g g} g8\> r16 \tuplet 3/2 {g,32 g g} |
   c8\p r r4 |
   R2*4 |
-  r4 r8. \times 2/3 {fis32\p fis fis} |
-  g8 r16 \times 2/3 {g32 g g} g,8 r16 \times 2/3 {g32 g g} |
+  r4 r8. \tuplet 3/2 {fis32\p fis fis} |
+  g8 r16 \tuplet 3/2 {g32 g g} g,8 r16 \tuplet 3/2 {g32 g g} |
   c8 r r4 |
-  g'8 r16 \times 2/3 {g32 g g} g,8 r16 \times 2/3 {g32 g g} |
+  g'8 r16 \tuplet 3/2 {g32 g g} g,8 r16 \tuplet 3/2 {g32 g g} |
   c8 aes'(\sf g ees\sf |
   c8) aes16.\sf f'32 d8-. g-. |
   c,-.\p r c-. r |
@@ -92,8 +92,8 @@ bassMvtII = \relative c,
   gis8-. d'-.\< b-. gis-. |
   \crescHairpin
   a-. c,-. d-. d-. |
-  \times 4/6 {g,32\ff g g g g g} \times 4/6 {\repeat tremolo 6 g32} g8-. r |
-  \times 4/6 {\repeat tremolo 6 g32} \times 4/6 {\repeat tremolo 6 g32} g8-. r |
+  \tuplet 6/4 {g,32\ff g g g g g} \tuplet 6/4 {\repeat tremolo 6 g32} g8-. r |
+  \tuplet 6/4 {\repeat tremolo 6 g32} \tuplet 6/4 {\repeat tremolo 6 g32} g8-. r |
   g8-. r g-. r |
   g8-. r r4 |
   c8\p r r4 |
@@ -106,11 +106,11 @@ bassMvtII = \relative c,
   f-. e-. f-. fis-. |
   g-. f-. e-. c-. |
   g'-. f-. e-. c-. |
-  g r r \times 2/3 {g''16-. fis-. g-.} |
-  \times 2/3 {f-. e-. f-.}
-  \times 2/3 {d-. cis-. d-.}
-  \times 2/3 {b-. ais-. b-.}
-  \times 2/3 {f-. e-. f-.} |
+  g r r \tuplet 3/2 {g''16-. fis-. g-.} |
+  \tuplet 3/2 {f-. e-. f-.}
+  \tuplet 3/2 {d-. cis-. d-.}
+  \tuplet 3/2 {b-. ais-. b-.}
+  \tuplet 3/2 {f-. e-. f-.} |
   e8\p r r4 |
   c8 r r4 |
   \crescTextCresc
@@ -119,14 +119,14 @@ bassMvtII = \relative c,
   f8 r r4 |
   g'8 r f r |
   e r f r |
-  \times 2/3 {g,16\f g' g}
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
-  \times 2/3 {g\semprePiuF g g} \times 4/6 {\repeat tremolo 6 g16} |
-  \repeat unfold 2 {\times 4/6 {\repeat tremolo 6 g,16}} |
+  \tuplet 3/2 {g,16\f g' g}
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
+  \tuplet 3/2 {g\semprePiuF g g} \tuplet 6/4 {\repeat tremolo 6 g16} |
+  \repeat unfold 2 {\tuplet 6/4 {\repeat tremolo 6 g,16}} |
   <<
     \repeat unfold 2
     {
-      \times 4/6 {c32 c' c c c c} \times 4/6 {\repeat tremolo 6 c32} c8-. r |
+      \tuplet 6/4 {c32 c' c c c c} \tuplet 6/4 {\repeat tremolo 6 c32} c8-. r |
     }
     {s8\ff}
   >> |
@@ -141,14 +141,14 @@ bassMvtII = \relative c,
   %Minore
   \key c \minor
   \appoggiatura {g32[\p a b]} c8-. r r4 |
-  \appoggiatura {g32[ a b]} c8-. r r8. \times 2/3 {g32( a b} |
+  \appoggiatura {g32[ a b]} c8-. r r8. \tuplet 3/2 {g32( a b} |
   c8[) r16 c32( d] ees8[) r16 ees32( f] |
   g4.) r16 f32( g |
   aes4) r8 f32( ees d c |
   b8) r r8. bes'32( c |
   des8-.) r r bes32( aes g f |
-  e8)\sf\> r8 r8. \times 2/3 {c32( d ees} |
-  f8)\p r16 \times 2/3 {bes,32 bes bes} c8 r16 \times 2/3 {c32 c c} |
+  e8)\sf\> r8 r8. \tuplet 3/2 {c32( d ees} |
+  f8)\p r16 \tuplet 3/2 {bes,32 bes bes} c8 r16 \tuplet 3/2 {c32 c c} |
   f,8\f r r4 |
   R2*11 |
   c'4(\f d8 ees) |
@@ -186,15 +186,15 @@ bassMvtII = \relative c,
   aes\sf |
   \repeat unfold 4
   {
-    \times 2/3 {aes16-. g-. aes-.} \times 2/3 {c-. b-. c-.}
+    \tuplet 3/2 {aes16-. g-. aes-.} \tuplet 3/2 {c-. b-. c-.}
   } |
   \repeat unfold 4
   {
-    \times 2/3 {g16-. fis-. g-.} \times 2/3 {c-. b-. c-.}
+    \tuplet 3/2 {g16-. fis-. g-.} \tuplet 3/2 {c-. b-. c-.}
   } |
-  \times 2/3 {fis,16-. a-. c-.} \times 2/3 {ees-. fis-. a-.} c8-. r |
+  \tuplet 3/2 {fis,16-. a-. c-.} \tuplet 3/2 {ees-. fis-. a-.} c8-. r |
   R2 |
-  \times 2/3 {f,,16-. aes-. b-.} \times 2/3 {d-. f-. aes-.} b8-. r |
+  \tuplet 3/2 {f,,16-. aes-. b-.} \tuplet 3/2 {d-. f-. aes-.} b8-. r |
   R2 |
   g,8 r r4 |
   R2 |
@@ -214,7 +214,7 @@ bassMvtII = \relative c,
   bes\> bes' bes, bes' |
   \dimHairpin
   ees,\p aes
-  \times 2/3 {ees16 c' bes} \times 2/3 {aes g f} | %In the B&H part the c does not go up an octave
+  \tuplet 3/2 {ees16 c' bes} \tuplet 3/2 {aes g f} | %In the B&H part the c does not go up an octave
   ees2 |
   \crescTextCresc
   bes2\< |
@@ -278,6 +278,6 @@ bassMvtII = \relative c,
   R2 |
   g8 r r4 |
   R2 |
-  r8. \times 2/3 {g32(\f^\arco a b} c8) r16 \times 2/3 {g32(\> a b} |
+  r8. \tuplet 3/2 {g32(\f^\arco a b} c8) r16 \tuplet 3/2 {g32(\> a b} |
   c4.)\fermata\p
 }

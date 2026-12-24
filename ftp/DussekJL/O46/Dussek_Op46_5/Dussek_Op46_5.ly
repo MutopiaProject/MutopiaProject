@@ -1,6 +1,6 @@
 \header {
   filename=  "Dussek_Op46_5"
-  title =    \markup \center-align {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
+  title =    \markup \center-column {"Six sonates faciles pour le Piano Forte" "avec accompagnement de Violon Ad Libitum" " "}
   opus =     "Opus 46 no. 5 (Craw 21)"
   subtitle=  "Sonate V"
   composer="J. L. Dussek (1760-1812)"
@@ -14,9 +14,9 @@
   maintainerEmail = "kris.vanbruwaene@gmail.com"
   lastupdated = "2008-12-23"
   footer = "Mutopia-2009/01/05-1610"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
-\version "2.10.33"
+\version "2.26.0"
 
 globalAllegro = {
   \time 3/4
@@ -98,7 +98,7 @@ TopVoiceAllegro = \relative g' {
   %36
   << {\stemDown cis, cis cis} \\ {\stemUp a'4 a a} >> |
   %37
-  <a cis,>2 \bar ":|:" e4 |
+  <a cis,>2 \bar ":..:" e4 |
   %38
   <cis a>8[ e, <cis' a> e, <b' d> e,] |
   %39
@@ -210,8 +210,8 @@ TopVoiceAllegro = \relative g' {
   %92
   <fis d'> <fis d'> <fis d'> |
   %93
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  <fis d'>2 \bar ":|"\mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  <fis d'>2 \bar ":|."\mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 BottomVoiceAllegro = \relative g {
@@ -276,7 +276,7 @@ BottomVoiceAllegro = \relative g {
   %36
   a,[ a' e a cis, e] |
   %37
-  a,4 a' \bar ":|:" r |
+  a,4 a' \bar ":..:" r |
   %38
   a2. | a2. | a2. | a4 a, r | \clef treble
   %42
@@ -366,7 +366,7 @@ BottomVoiceAllegro = \relative g {
   %92
   d[ d' a d fis, a] |
   %93
-  d,4 d' \bar ":|"
+  d,4 d' \bar ":|."
 }
 
 globalRondo = {
@@ -415,7 +415,7 @@ TopVoiceRondo = \relative g' {
   %19
   <e b>8 r <cis g> r |
   %20
-  <d fis,>4 \bar ":|:" a8 a |
+  <d fis,>4 \bar ":..:" a8 a |
   %21
   fis'4 \grace a16 gis8 fis16 gis |
   %22
@@ -505,8 +505,8 @@ TopVoiceRondo = \relative g' {
   %
   <e b>8 r <cis g> r |
   %
-  \override Score.RehearsalMark #'break-visibility = #begin-of-line-invisible
-  <d fis,>4 \bar":|"\mark \markup { \musicglyph #"scripts.ufermata" }
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
+  <d fis,>4 \bar":|."\mark \markup { \musicglyph "scripts.ufermata" }
 }
 
 BottomVoiceRondo = \relative a {
@@ -545,7 +545,7 @@ BottomVoiceRondo = \relative a {
   %17
   <a e' g>2 | r8 <fis' d> <fis d> <fis d> |
   %19
-  g r a r | d,4 \bar":|:" r4 |
+  g r a r | d,4 \bar":..:" r4 |
   %21
   d'8 a d a |
   %22
@@ -635,24 +635,20 @@ BottomVoiceRondo = \relative a {
   %64
   g r a r |
   %65
-  d,4 \bar":|"
+  d,4 \bar":|."
 }
 
 #(set-global-staff-size 19)
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalAllegro
-      % The following makes the beaming group on every quarter note,
-      % instead of on each whole measure or eigth note or something:
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceAllegro
     }
     \new Staff = "down" {
       \globalAllegro
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \clef bass
       \BottomVoiceAllegro
     }
@@ -660,25 +656,19 @@ BottomVoiceRondo = \relative a {
   \layout {}
   \header {piece = \markup{ \bold {Allegro Moderato}} }
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 110 4)
-    }
+    \tempo 4 = 110
   }
 }
 \score {
   \new PianoStaff <<
-    %    #(set-accidental-style 'default)
+    %    \accidentalStyle default
     %   \set PianoStaff.instrumentName = "Piano"
     \new Staff = "up" {
       \globalRondo
-      % The following makes the beaming group on every quarter note,
-      % instead of on each whole measure or eigth note or something:
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \TopVoiceRondo
     }
     \new Staff = "down" {
       \globalRondo
-      #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
       \clef bass
       \BottomVoiceRondo
     }
@@ -686,8 +676,6 @@ BottomVoiceRondo = \relative a {
   \layout {}
   \header {piece = \markup{ \bold {Rondo Allegro}}}
   \midi {
-    \context {
-      \Score tempoWholesPerMinute = #(ly:make-moment 105 4)
-    }
+    \tempo 4 = 105
   }
 }

@@ -2,15 +2,15 @@
   \autoBeamOff
   R2.*14  |
   r4 es4. f8  |
-  \times 2/3 {g[( f)] es} g4. as8  |
-  \times 2/3 {b[ as] g} b4. c8  |
+  \tuplet 3/2 {g[( f)] es} g4. as8  |
+  \tuplet 3/2 {b[ as] g} b4. c8  |
   as8. g16 as4. b8  |
-  \times 2/3 {g[ f] es} es'4. f8  |
+  \tuplet 3/2 {g[ f] es} es'4. f8  |
   d8 c16[ b] a4. b8  |
   b2 r4  |
   R2.  |
   r4 f4. g8  |
-  \times 2/3 {as[ g] f} as4. b8  |
+  \tuplet 3/2 {as[ g] f} as4. b8  |
   c g g4. as8  |
   b c8 as4. g8  |
   g4 f g8. f16  |
@@ -31,10 +31,10 @@
   es2 r4  |
   R2.*13  |
   r4  \fermata c'4. d8  |
-  \times 2/3 {es[ d] c} g4. d'8  |
-  \times 2/3 {es[( d)] c } c4. es8  |
-  \times 2/3 {d[ c] b} f4. c'8  |
-  \times 2/3 {d[ c] b} d4. d8  |
+  \tuplet 3/2 {es[ d] c} g4. d'8  |
+  \tuplet 3/2 {es[( d)] c } c4. es8  |
+  \tuplet 3/2 {d[ c] b} f4. c'8  |
+  \tuplet 3/2 {d[ c] b} d4. d8  |
   c d b4. a8  |
   a4 d d  |
   d2.~ \melisma |

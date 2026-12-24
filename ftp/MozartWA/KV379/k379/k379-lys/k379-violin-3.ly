@@ -1,16 +1,15 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 violinPartIII = \relative b' {
   \key g \major
   \time 2/4
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-  \override Score.RehearsalMark
-  #'break-visibility = #begin-of-line-invisible
+  \tupletSpan 8
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
 
   \repeat volta 2 {
     b4(-\p a
@@ -70,44 +69,44 @@ violinPartIII = \relative b' {
   % Var. II
 
   \repeat volta 2 {
-    | \times 2/3 {
-      b16[( c d)] d[(-. d-. d])-. \noTupletNum
+    | \tuplet 3/2 {
+      b16[( c d)] d[(-. d-. d])-.
       d[-. d-. d]-. d e fis
     }
-    | \times 2/3 {
+    | \tuplet 3/2 {
       \raiseScript g(-\prall fis g b[) a-. g]-.
       \raiseScript fis[(-\prall eis fis] a[) g-. fis]-.
     }
-    | \times 2/3 { fis([ dis e!] d![ b c] b[ gis a] e'[) cis(-. g!])-. }
-    | \times 2/3 {
+    | \tuplet 3/2 { fis([ dis e!] d![ b c] b[ gis a] e'[) cis(-. g!])-. }
+    | \tuplet 3/2 {
       fis[( g a] g[)-\prall fis-. e]-.
       d[ d'(-\> cis] c[ b a])-\!
     }
-    \once \override DynamicText #'transparent = ##t % For MIDI output
-    | \times 2/3 { b[(-\p c d)] d[(-. d-. d])-. d[-. d-. d]-. d e fis }
-    | \times 2/3 { g[( a b)] b[(-. b-. b])-. b[( gis a)] a[( fis g)] }
-    | \times 2/3 { g[( eis fis)] fis[( dis e]) e[( cis d]) d[( b cis)] }
+    \once \override DynamicText.transparent = ##t % For MIDI output
+    | \tuplet 3/2 { b[(-\p c d)] d[(-. d-. d])-. d[-. d-. d]-. d e fis }
+    | \tuplet 3/2 { g[( a b)] b[(-. b-. b])-. b[( gis a)] a[( fis g)] }
+    | \tuplet 3/2 { g[( eis fis)] fis[( dis e]) e[( cis d]) d[( b cis)] }
     | e4( d8) r
   }
 
   \repeat volta 2 {
     | R2
-    | \times 2/3 {
+    | \tuplet 3/2 {
       r16 gis[(-\p a] dis,[ fis e]
       b[ d c!] gis[ b a])
     }
     | R2
-    | \times 2/3 { r16 fis'[(-\p g!] cis,[ e d] a[ c b] fis[ a g]) }
-    | \times 2/3 { e'[(-\< fis g]) g[-. g-. g]-. }
+    | \tuplet 3/2 { r16 fis'[(-\p g!] cis,[ e d] a[ c b] fis[ a g]) }
+    | \tuplet 3/2 { e'[(-\< fis g]) g[-. g-. g]-. }
     g8*1/2(-\!-\trill \veryTiny \stemUp fis16*1/2[ g16*1/2]) \normalsize \stemNeutral r8
-    \once \override DynamicText #'transparent = ##t % For MIDI output
-    | \times 2/3 { b16[(-\<-\p a g]) g[-. g-. g]-. }
+    \once \override DynamicText.transparent = ##t % For MIDI output
+    | \tuplet 3/2 { b16[(-\<-\p a g]) g[-. g-. g]-. }
     g8*1/2(-\!-\trill \veryTiny \stemUp fis16*1/2[ g16*1/2]) \normalsize \stemNeutral r8
-    | \times 2/3 {
+    | \tuplet 3/2 {
       g16[(-\p dis e] g[) fis(-. e]-. d[-. e-. d])-.
       \acciaccatura d16 c[-. b(-. a])-.
     }
-    | a4( g8) r \tupletNum
+    | a4( g8) r
   }
 
   \break
@@ -147,7 +146,7 @@ violinPartIII = \relative b' {
     | r4 r8 d(-\f ~
     | d c4 bes8)
     | a8.( bes16) c8( cis)
-    | d( bes \times 2/3 { a16)[ es(-. d]-. c![-. bes-. a])-. }
+    | d( bes \tuplet 3/2 { a16)[ es(-. d]-. c![-. bes-. a])-. }
     | g4 r8 d''8-\( ~
     | d[( cis16.) e32]-.-\) e8[(-\( d16.) c32]-.-\)
     | bes8 f4 g16.(-\> e32)
@@ -156,13 +155,13 @@ violinPartIII = \relative b' {
 
   \repeat volta 2 {
     | R2
-    \once \override DynamicText #'transparent = ##t % For MIDI output
+    \once \override DynamicText.transparent = ##t % For MIDI output
     | es8(-\f d c bes
     | a) fis'4( es'8)
-    | d( c) bes[( \times 2/3 { b16) c-. d]-. }
+    | d( c) bes[( \tuplet 3/2 { b16) c-. d]-. }
     | es[( c)] c8-. r16 g( c[ es])
     | d[( bes]) bes8-. r16 g( bes[ d])
-    | \times 2/3 { es[(-\(-\> c a]) ~ a[( es c)]-\) } bes8( d16 c)-\!
+    | \tuplet 3/2 { es[(-\(-\> c a]) ~ a[( es c)]-\) } bes8( d16 c)-\!
     | bes4-\p r
   }
 
@@ -245,6 +244,6 @@ violinPartIII = \relative b' {
   | g8 r b-\p r
   | g r r4
 
-  \mark \markup { \musicglyph #"scripts.ufermata" }
-  \bar ":|"
+  \mark \markup { \musicglyph "scripts.ufermata" }
+  \bar ":|."
 }

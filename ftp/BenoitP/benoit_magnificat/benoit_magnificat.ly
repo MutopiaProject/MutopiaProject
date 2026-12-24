@@ -1,7 +1,7 @@
 % Magnicifat Peter Benoit
 %#(set-default-paper-size "a4")
 #(set-global-staff-size 15)
-\version "2.10.33"
+\version "2.26.0"
 \header
 {
   mutopiacomposer = "BenoitP"
@@ -17,7 +17,7 @@
   source = "Schott Frères Bruxelles S.F.1272 (undated) and hand copied choral parts dated 1953."
   meter = "Lento"
   footer = "Mutopia-2009/03/05-1639"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2009. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 global = {
@@ -413,7 +413,7 @@ organUp = \relative c' {
 
 organDown = \relative c {
   \clef F
-  \once \override TextScript #'extra-offset = #'( -2.0 . 1.0 )
+  \once \override TextScript.extra-offset = #'( -2.0 . 1.0 )
   <c c,>2^\markup{ \small \italic {Grand Jeu.} } <f f,>2  % 1
   <c c,>1
   <c c,>2 <f f,>2
@@ -459,7 +459,7 @@ organDown = \relative c {
   <a a,>2 <gis gis,>4 <fis fis,>
   << {fis4 e2 dis4} \\ {b1} >>
   <e b e,>2 r \bar"||"	    % 45
-  \once \override TextScript #'extra-offset = #'( -1.0 . 1.0 )
+  \once \override TextScript.extra-offset = #'( -1.0 . 1.0 )
   <e e,>^\markup{ \small \italic {Grand Jeu.}} <gis gis,>
   <a a,>4 <e e,> r <b b'>
   <e e,>2-> <gis gis,>->
@@ -570,11 +570,9 @@ organDown = \relative c {
       \set PianoStaff.midiInstrument = "church organ"
       \set PianoStaff.instrumentName = "Organ"
       \new Staff = "up" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \organUp
       }
       \new Staff = "down" {
-        #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
         \organDown
       }
     >>
@@ -582,15 +580,12 @@ organDown = \relative c {
 
   \layout {
     \context {
-      \RemoveEmptyStaffContext
-      \override RemoveEmptyVerticalGroup #'remove-first = ##f
+      \Staff \RemoveEmptyStaves
+      \override RemoveEmptyVerticalGroup.remove-first = ##f
     }
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 78 4)
-    }
+    \tempo 4 = 78
   }
 }
 % EOF

@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -11,7 +11,7 @@ hornTwoMvtI = \relative c'
   \repeat volta 2
   {
     R2.*8 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     c'2.(\p\< |
     d4 c g) |
@@ -261,7 +261,7 @@ hornTwoMvtI = \relative c'
   e2.~\f | e~ | e4 e e | e2 r4 |
   r4 c c |
   c2 c4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   c2.\piuF |
   c |
   c~ |

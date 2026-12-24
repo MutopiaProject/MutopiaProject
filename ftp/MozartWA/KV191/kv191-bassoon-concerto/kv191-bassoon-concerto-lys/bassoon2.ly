@@ -1,17 +1,17 @@
-\version "2.7.29"
+\version "2.26.0"
 \include "global.ly"
 \header {
   title = "Concerto for Bassoon and Orchestra in B-flat major"
   opus ="K. 191"
   instrument = "Solo Bassoon"
-  composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+  composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
 }
 tutti = \mark \markup{ \small TUTTI }
 solo = \mark \markup{ \small SOLO }
-pad = \once \override Score.Script #'padding = #1.5
-bassoonb =  \relative {
-  \set Staff.instrument = \markup {
-    \center-align {
+pad = \once \override Score.Script.padding = #1.5
+bassoonb =  \relative c' {
+  \set Staff.instrumentName = \markup {
+    \center-column {
       "Fagotto" "Principale"
     }
   }
@@ -29,6 +29,6 @@ bassoonb =  \relative {
   d,,4 d''8.( bes16) gis8.( a32 b) a8 r bes,,4 bes''8.( g16) e8.( f32 g) f8 r
   c bes'4( a8) \pad a(\trill g) r4 g32( a g f e16) e-. e-. e( f g) a32( bes a g f16) f-. f-. a( g f) c'1 bes,4 d' c a,
   c \pad bes'8.(\trill a32 bes) a16 f'8 c a f16 c4 \pad bes'8.(\trill a32 bes) a16( c, c') c-. c( bes a g) f-. f-. f-. f-. f( e d c) c8 e16( f) r8 c'16( bes) r8 gis16( a) r8 f16( e) c'4 a,
-  bes d' c \pad g8.(\trill f32 g) \times 2/3 { f16( a c) } c4( cis8) d-.[ d( e f]) c4~c16 d32( c bes a g f) << g2 { s16\startTrillSpan s4. s32 s\stopTrillSpan } >> f4 r r2 R1 R1
-  f2_\markup { \italic cadenza } g4.^\fermata f8 f4 r r2 R1 R1  \bar ".|."
+  bes d' c \pad g8.(\trill f32 g) \tuplet 3/2 { f16( a c) } c4( cis8) d-.[ d( e f]) c4~c16 d32( c bes a g f) << g2 { s16\startTrillSpan s4. s32 s\stopTrillSpan } >> f4 r r2 R1 R1
+  f2_\markup { \italic cadenza } g4.^\fermata f8 f4 r r2 R1 R1  \bar ".."
 }

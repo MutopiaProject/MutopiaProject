@@ -2,10 +2,10 @@ violaPartI = \relative g {
   \key g \minor
   \time 4/4
   \clef alto
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
 
   \repeat volta 2 {
     g2-\f d4. d8

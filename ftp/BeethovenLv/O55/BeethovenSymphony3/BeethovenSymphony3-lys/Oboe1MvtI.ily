@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -12,7 +12,7 @@ oboeOneMvtI = \relative c'''
   \repeat volta 2
   {
     R2.*8 |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     g2.(\p\< |
     aes4 g f |
@@ -41,7 +41,7 @@ oboeOneMvtI = \relative c'''
     aes2. |
     bes4 r r |
     r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     g4.(\pDolce f8 |
     e4) r r |
     R2.*2 |
@@ -148,11 +148,11 @@ oboeOneMvtI = \relative c'''
   f4 r r |
   R2.*7 |
   r4
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a4.(\pDolce g8 | fis4) r r |
   R2.*2 |
   r4
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a4.(\pDolce g8 | fis4) r r |
   R2.*2 |
   r4 g,2~\sf |
@@ -270,7 +270,7 @@ oboeOneMvtI = \relative c'''
   ees2 e4\sf |
   f f f |
   f2 fis4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   g2.\piuF |
   aes |
   aes~ | aes4 aes aes |

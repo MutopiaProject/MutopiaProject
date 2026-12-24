@@ -36,9 +36,9 @@ global={\key b \major }
     >>
   >>
   \header { piece = \markup \fontsize #1 \bold "1. Gloria in Excelsis Deo" }
-  \layout {\context {\Score \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4) }}
+  \layout {\context {\Score \override SpacingSpanner.common-shortest-duration = \musicLength 4 }}
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) }
+    \tempo 4 = 80
     \context { \Voice \remove "Dynamic_performer"}
   }
 }

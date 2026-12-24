@@ -11,10 +11,10 @@ legato = \markup {\italic legato}
 collaParte = \markup {\italic {colla parte}}
 menof = #(make-dynamic-script (markup #:normal-text #:italic "meno" #:dynamic "f"))
 
-tempoMark = #(define-music-function (parser location markp) (string?)
+tempoMark = #(define-music-function (markp) (string?)
                #{
-                 \once \override Score . RehearsalMark #'self-alignment-X = #left
-                 \once \override Score.RehearsalMark #'extra-spacing-width = #'(+inf.0 . -inf.0)
+                 \once \override Score.RehearsalMark.self-alignment-X = #left
+                 \once \override Score.RehearsalMark.extra-spacing-width = #'(+inf.0 . -inf.0)
                  \mark \markup { \bold $markp }
                #})
 

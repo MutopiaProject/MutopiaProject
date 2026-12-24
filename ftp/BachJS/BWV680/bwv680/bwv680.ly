@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -16,7 +16,7 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 680"
   footer = "Mutopia-2008/04/16-1376"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2008. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
@@ -24,16 +24,14 @@
 global = {
   \key a \minor
   \time 2/4
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4)
-  #(override-auto-beam-setting '(end 1 16 2 4) 1 4)
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
 }
 
 \paper {
   head-separation = 0.6 \cm
   foot-separation = 0.2 \cm
-  page-top-space = 0 \cm
+  obsolete-page-top-space = 0 \cm  top-system-spacing.basic-distance = #(/ obsolete-page-top-space staff-space)
   ragged-bottom = ##f
   ragged-last-bottom = ##f
 }
@@ -64,15 +62,15 @@ sopran = {
     \global
     \halsup
     \partial 8 d8\rest
-    \override MultiMeasureRest #'staff-position = #4 R2
+    \override MultiMeasureRest.staff-position = #4 R2
     R2
-    \once \override MultiMeasureRest #'staff-position = #6 R2
+    \once \override MultiMeasureRest.staff-position = #6 R2
     R2
     %% Takt  5 ==================================================
     R2*5
     %% Takt 10 ==================================================
     R2
-    \once \override MultiMeasureRest #'extra-offset = #'( -0.5 . 0 ) R2
+    \once \override MultiMeasureRest.extra-offset = #'( -0.5 . 0 ) R2
     R2
     f4\rest f8\rest e~
     e8 a4 gis8
@@ -161,7 +159,7 @@ sopran = {
     g16 f g e f8. e16
     f8 e d'4\rest
     %% Takt 85 ==================================================
-    \once \override MultiMeasureRest #'staff-position = #6 R2
+    \once \override MultiMeasureRest.staff-position = #6 R2
     a'4\rest a8\rest e~
     e8 a4 gis8
     a8 g!16 f e f g e
@@ -170,11 +168,11 @@ sopran = {
     cis16 d e f g a b g
     a4~ a16 f b a
     b16 a g f e8 a
-    d,16 e f d \once \override Tie #'staff-position = #4 e4~
+    d,16 e f d \once \override Tie.staff-position = #4 e4~
     e16 d e f d4~
     %% Takt 95 ==================================================
-    \once \override Beam #'positions = #'( 3 . 0.6 ) d8 \stemDown g \stemUp \shiftOn cis,4
-    d4 \once \override Rest #'extra-offset = #'( -0.6 . 0 ) c\rest
+    \once \override Beam.positions = #'( 3 . 0.6 ) d8 \stemDown g \stemUp \shiftOn cis,4
+    d4 \once \override Rest.extra-offset = #'( -0.6 . 0 ) c\rest
     e16 d e g f g e f
     d2~
     d4. cis8
@@ -188,7 +186,7 @@ alt = {
     \global
     \halsdown
     \partial 8 e8\rest
-    \once \override MultiMeasureRest #'staff-position = #-2 R2
+    \once \override MultiMeasureRest.staff-position = #-2 R2
     g4\rest g8\rest a8~
     a8 d4 cis8
     d8 c!16 b a b c a
@@ -223,7 +221,7 @@ alt = {
     c16 a b8~ b16 g a8~
     a16 f e f g f e d
     %% Takt 30 ==================================================
-    c8 f4 a8~
+    c8 f4 a8
     d8 b4 a16 g
     f4 e16\rest f g f
     e!16 d! e c f4~
@@ -601,9 +599,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 72 4)
-    }
+    \tempo 4 = 72
   }
-}y
+}

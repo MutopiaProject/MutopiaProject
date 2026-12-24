@@ -8,7 +8,6 @@ global={\key b \major}
   \paper{
     %spacing issues
     ragged-last-bottom = ##f
-    system-count = #15
     indent = .75\cm
   }
   \score {
@@ -39,9 +38,9 @@ global={\key b \major}
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
-    \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 80 4) } }
+    \midi { \tempo 4 = 80 }
   }
 }

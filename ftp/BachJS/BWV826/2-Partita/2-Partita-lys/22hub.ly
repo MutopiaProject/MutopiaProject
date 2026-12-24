@@ -2,7 +2,7 @@
 % The movement 2 of Partita 2 of J. S. Bach, set for Mutopia
 % by Carl Bolstad on 7/29/2006.
 
-\version "2.8.4"
+\version "2.26.0"
 
 \paper {
   #(set-paper-size "letter")
@@ -19,12 +19,6 @@ global =
 {
   \key ef \major
   \time 2/2
-  % The following makes the beaming group on every quarter note,
-  % instead of on each whole measure or eigth note or something:
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 1 'Staff)
 }
 
 
@@ -71,5 +65,10 @@ global =
   >>
   \layout { }
   \header { piece = "2. Allemande" }
-  \midi { \tempo 4=80 }
+
+  \midi {
+    \tempo 4 = 80
+  }
+
+
 }

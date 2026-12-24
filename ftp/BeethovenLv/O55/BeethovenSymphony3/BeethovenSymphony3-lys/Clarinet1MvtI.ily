@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,7 +13,7 @@ clarinetOneMvtI = \relative c''
   {
     R2.*8 |
     r4 r c~\p |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     c(\< d e) |
     f2(\p a4 |
@@ -49,7 +49,7 @@ clarinetOneMvtI = \relative c''
     fis2.( |
     g4) r r |
     r
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     g4.(\pDolce f8 |
     d4) r r |
     R2.*2 |
@@ -256,7 +256,7 @@ clarinetOneMvtI = \relative c''
   a4\sf c c | c2 c4 |
   c c c | c2 c4\sf |
   d d d | d2 d4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   ees2.\piuF | d2. |
   des2.~ | des4 c c |
   c2\ff f4\sf |

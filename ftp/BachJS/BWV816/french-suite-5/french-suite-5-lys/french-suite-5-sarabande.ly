@@ -1,4 +1,4 @@
-\version "2.11.46"
+\version "2.26.0"
 
 \header {
   title        = "French Suite V: Sarabande"
@@ -19,7 +19,7 @@
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
   footer = "Mutopia-2008/06/17-99"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 Global = {
@@ -28,23 +28,15 @@ Global = {
   \time 3/4
 }
 
-noCut = {
-  \override Grace.Stem   #'stroke-style = #'()
-}
-
 VoiceI =  \relative c'' {
   \repeat volta 2 {
     b4.\mordent  c8[ a8.\prall g16]
     d'4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut d
-      \revert Stem #'stroke-style
+      d
     }
     e2\mordent
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut g,8
-      \revert Stem #'stroke-style
+      g,8
     }
     fis4.  c'8[ b\mordent a]
     a2.
@@ -58,9 +50,7 @@ VoiceI =  \relative c'' {
     cis4.\prall b8 a4
     g16\prall fis g8 e'4. d16 cis
     g'8 fis16 e a8. fis16 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     d4~
     d8. b16 cis4.\trill d8
@@ -73,35 +63,27 @@ VoiceI =  \relative c'' {
     c4. b8 a4
     c'4. b16 a b8. e,16
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut e8
-      \revert Stem #'stroke-style
+      e8
     }
     dis4.\prall e16 fis b,8. a'16
     g8. fis16 dis4.\trill e8
     e2.
     b4.\mordent  c8[ a8.\prall g16]
     f'4\mordent \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut f
-      \revert Stem #'stroke-style
+      f
     }
     e2
     d8. c32 b a'8. g16 f e d c
     e4 d16\prall c d8 c4
     \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut b8
-      \revert Stem #'stroke-style
+      b8
     }
     a4.  b8[ g8.\prall fis16]
     d'4 \grace {
-      \override Stem   #'stroke-style = #"grace"
-      \noCut d
-      \revert Stem #'stroke-style
+      d
     }
     e2\mordent
-    d,16 e fis g a b c a \times 2/3 { b[ a g]} \times 2/3 { a[ g fis]}
+    d,16 e fis g a b c a \tuplet 3/2 { b[ a g]} \tuplet 3/2 { a[ g fis]}
     g4 fis8.\prall e16 d4
     d'4.\mordent e8 c8.\prall b16
     e4 fis4.\upprall e16 fis
@@ -109,7 +91,7 @@ VoiceI =  \relative c'' {
     fis4.\prall e8 d4
     c16\prall b c8 fis,4. g16 a
     d,8 e16 fis g a b c d g fis e
-    \times 2/3 { d[ c b]} \times 2/3 { e[ d c]} b4 a8.\prall g16
+    \tuplet 3/2 { d[ c b]} \tuplet 3/2 { e[ d c]} b4 a8.\prall g16
     g2.
   }
 }
@@ -225,7 +207,7 @@ VoiceIII =  \relative c {
   >>
   \layout { }
 
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 84 4) } }
+  \midi { \tempo 4 = 84 }
 
 
 }

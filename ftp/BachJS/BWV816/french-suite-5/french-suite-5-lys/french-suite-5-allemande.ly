@@ -1,4 +1,4 @@
-\version "2.11.46"
+\version "2.26.0"
 
 \header {
   title        = "French Suite V: Allemande"
@@ -19,15 +19,15 @@
   maintainerEmail    = "joel_mayes@dingoblue.net.au"
 
   footer = "Mutopia-2008/06/17-99"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 Global = {
 
   \key g \major
-  \time 4/4 \override Staff.TimeSignature   #'style = #'C
+  \time 4/4 \override Staff.TimeSignature.style = #'C
   \partial 16
-  \override Staff.NoteCollision   #'merge-differently-dotted = ##t
+  \override Staff.NoteCollision.merge-differently-dotted = ##t
 }
 
 StaffUp = {
@@ -60,10 +60,9 @@ VoiceI =  \relative c'' {
   }
   \repeat volta 2 {
     s16
-    \once \override NoteHead   #'extra-offset = #'(0.5 . 0)
-    \once \override Stem   #'extra-offset = #'(0.5 . 0)
-    \once \override Dots   #'extra-offset = #'(0.5 . 0)
-    \once \override Stem   #'stem-end-position = #10
+    \once \override NoteHead.extra-offset = #'(0.5 . 0)
+    \once \override Stem.extra-offset = #'(0.5 . 0)
+    \once \override Dots.extra-offset = #'(0.5 . 0)
     <d a>8. s16 s2.
     s1*3
     s2. r16 g fis a
@@ -91,9 +90,9 @@ VoiceIIa =  \relative c' {
   }
   \repeat volta 2 {
     fis'16
-    \override Beam   #'staff-position = #-5
-    \override Dots   #'extra-offset = #'(0.5 . 0)
-    fis8. \oneVoice g16 g8.\prall fis32 g a4~ \revert Beam #'staff-position a16 c, d a
+    \override Beam.staff-position = #-5
+    \override Dots.extra-offset = #'(0.5 . 0)
+    fis8. \oneVoice g16 g8.\prall fis32 g a4~ \revert Beam.staff-position a16 c, d a
     b dis e g fis c b a' g dis e g c,8.\mordent c16
     c a b e a,8.\mordent a16 a fis g c f,8.\mordent f16
     f dis e a g e fis b a fis g c b g a d?
@@ -118,12 +117,12 @@ VoiceIIb =  \relative c'' {
     s16
     s1*5
     s4
-    \override Rest   #'extra-offset =#'(0.25 . -0.0)
+    \override Rest.extra-offset =#'(0.25 . -0.0)
     b16 \rest a8. s16 b8.~ \shiftOn b4 \shiftOff
     s2 s8.
-    \once\override Stem   #'transparent  = ##t
-    \once\override NoteHead   #'transparent  = ##t
-    \once\override Beam   #'transparent  = ##t
+    \once\override Stem.transparent = ##t
+    \once\override NoteHead.transparent  = ##t
+    \once\override Beam.transparent  = ##t
     a16_~
     \shiftOn
     a4

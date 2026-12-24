@@ -48,7 +48,7 @@
 % Because it sounds not really wrong, but somewhat interesting,
 % it could perhaps be impossible to decide, which is the "correct" note ...
 
-\version "2.10.15"
+\version "2.26.0"
 %lastupdated = #(strftime "%Y/%B/%d" (localtime (current-time)))
 footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
 
@@ -76,7 +76,7 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   % alt: % footer = "Mutopia-2006/MONAT/TAG-REFNR"
 
   footer = "Mutopia-2007/02/11-926"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Reference: \footer } } \line { \teeny \line { This sheet music has been placed in the public domain by the typesetter, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/publicdomain" http://creativecommons.org/licenses/publicdomain } } } }
 }
 
 \include "deutsch.ly"
@@ -90,9 +90,9 @@ footer = #(strftime "Mutopia-%Y/%B/%d-xxx" (localtime (current-time)))
   line-width = 19.3\cm          % A4
   paper-width = 21\cm           % A4
   paper-height = 29.7\cm        % A4
-  after-title-space = 12\mm     % A4
+  obsolete-after-title-space = 12\mm  markup-system-spacing.basic-distance = #(/ obsolete-after-title-space staff-space)     % A4
   % fuer sichtbares midi:        % A4
-  %between-system-padding = #30  % A4
+  %obsolete-between-system-padding = #30  system-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  score-system-spacing.padding = #(/ obsolete-between-system-padding staff-space)  % A4
   bottom-margin = .6\cm         % A4
   % fuer midi auskommentieren:   % A4
   system-count = #28            % A4
@@ -108,16 +108,16 @@ unten = \change Staff = down
 rauf = { \stemNeutral\oben }
 runter = { \unten\stemUp }
 %
-strichAn = \override Stem #'stroke-style = #"grace"
-strichAus = \revert Stem #'stroke-style
+strichAn = \override Flag.stroke-style = #"grace"
+strichAus = \revert Flag.stroke-style
 %
-PH = \sustainUp
-PR = \sustainDown
+PH = \sustainOff
+PR = \sustainOn
 %
 OKTAVA = \markup { \bold\fontsize #3.5 \italic "8" }
 %
-ACHTan = { #(set-octavation 1) \set Staff.ottavation = #"8" }
-ACHTaus = #(set-octavation 0)
+ACHTan = { \ottava #1 \set Staff.ottavation = #"8" }
+ACHTaus = \ottava #0
 %
 FF = \markup { \dynamic ff }
 FORTE = \markup { \dynamic f }
@@ -146,110 +146,81 @@ md = \markup { \italic m.d. }
 ms = \markup { \italic m.s. }
 mg = \markup { \italic m.g. }
 %
-rot = \once\override TextScript #'color = #red
-rotfinger = \override Fingering #'color = #red
-gruenfinger = \override Fingering #'color = #green
+rot = \once\override TextScript.color = #red
+rotfinger = \override Fingering.color = #red
+gruenfinger = \override Fingering.color = #green
 %
 oktava = \markup { \finger\bold\fontsize #1.8 \italic "8" }
 %
-Extraspace = \once\override Score.SeparationItem #'padding = #.2
-ExtraSpace = \once\override Score.SeparationItem #'padding = #.4
-HalbExtraSpace = \once\override Score.SeparationItem #'padding = #.5
-ExtraSPace = \once\override Score.SeparationItem #'padding = #.6
-ExtraSPAce = \once\override Score.SeparationItem #'padding = #.8
-ExtraSPACe = \once\override Score.SeparationItem #'padding = #1
-ExtraSPACE = \once\override Score.SeparationItem #'padding = #1.5
-ExtrASPACE = \once\override Score.SeparationItem #'padding = #1.8
-ExtRASPACE = \once\override Score.SeparationItem #'padding = #2.1
-ExTRASPACE = \once\override Score.SeparationItem #'padding = #2.4
-EXTRASPACE = \once\override Score.SeparationItem #'padding = #2.7
-eXTRASPACE = \once\override Score.SeparationItem #'padding = #3
+KopfMerge = \override Staff.NoteCollision.merge-differently-headed = ##t
+einzelKopfMerge = \once\override Staff.NoteCollision.merge-differently-headed = ##t
+PunktMerge = \override Staff.NoteCollision.merge-differently-dotted = ##t
+einzelPunktMerge = \once\override Staff.NoteCollision.merge-differently-dotted = ##t
 %
-KopfMerge = \override Staff.NoteCollision #'merge-differently-headed = ##t
-einzelKopfMerge = \once\override Staff.NoteCollision #'merge-differently-headed = ##t
-PunktMerge = \override Staff.NoteCollision #'merge-differently-dotted = ##t
-einzelPunktMerge = \once\override Staff.NoteCollision #'merge-differently-dotted = ##t
+Axdefault = \accidentalStyle default
+Axforget = \accidentalStyle forget
+Axpiano = \accidentalStyle piano
+Axmodern = \accidentalStyle modern
+Axmodernvoice = \accidentalStyle modern-voice
+Axvoice = \accidentalStyle voice
+AxpianoVorsicht = \accidentalStyle piano-cautionary
 %
-Axdefault = #(set-accidental-style 'default)
-Axforget = #(set-accidental-style 'forget)
-Axpiano = #(set-accidental-style 'piano)
-Axmodern = #(set-accidental-style 'modern)
-Axmodernvoice = #(set-accidental-style 'modern-voice)
-Axvoice = #(set-accidental-style 'voice)
-AxpianoVorsicht = #(set-accidental-style 'piano-cautionary)
-%
-VollRatio = \once\override Slur #'ratio = #'1
+VollRatio = \once\override Slur.ratio = #'1
 %
 %Triole = #(override-auto-beam-setting '(end * * 2 3) 1 8)
-DreiZweiBalken = \set Staff.beatLength = #(ly:make-moment 1 32)
-SechzehntelBalken = \set Staff.beatLength = #(ly:make-moment 1 16)
-%AchtelBalken = \set Staff.beatLength = #(ly:make-moment 1 8)
-AchtelBalken = {
-  #(override-auto-beam-setting '(end * * * *) 1 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 2 8 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 8 'Staff)
-}
-ViertelBalken = {
-  #(override-auto-beam-setting '(end * * * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 1 2 'Staff)
-  #(override-auto-beam-setting '(end * * * *) 3 4 'Staff)
-}
+%AchtelBalken = \set Staff.beatLength = \musicLength 8
 %
-%ViertelBalken = \set Staff.beatLength = #(ly:make-moment 1 4)
-ViertelPunktBalken = \set Staff.beatLength = #(ly:make-moment 3 8)
-HalbeBalken = \set Staff.beatLength = #(ly:make-moment 1 2)
-HalbePunktBalken = \set Staff.beatLength = #(ly:make-moment 3 4)
-GanzeBalken = \set Staff.beatLength = #(ly:make-moment 1 1)
+%ViertelBalken = \set Staff.beatLength = \musicLength 4
 %
-TriolenZahlOben = \override TupletBracket #'direction = #1
-TriolenZahlUnten = \override TupletBracket #'direction = #-1
-KlammerOben = \override TupletBracket #'direction = #1
-KlammerUnten = \override TupletBracket #'direction = #-1
-KlammerWeg = \override TupletBracket #'bracket-visibility = ##f
-KlammerAn = \override TupletBracket #'bracket-visibility = ##t
-TriolenZahlWeg = \override TupletNumber #'transparent = ##t
-TriolenZahl = \override TupletNumber #'transparent = ##f
+TriolenZahlOben = \override TupletBracket.direction = #1
+TriolenZahlUnten = \override TupletBracket.direction = #-1
+KlammerOben = \override TupletBracket.direction = #1
+KlammerUnten = \override TupletBracket.direction = #-1
+KlammerWeg = \override TupletBracket.bracket-visibility = ##f
+KlammerAn = \override TupletBracket.bracket-visibility = ##t
+TriolenZahlWeg = \override TupletNumber.transparent = ##t
+TriolenZahl = \override TupletNumber.transparent = ##f
 %
 KlammerUndZahlWeg = {
-  \override TupletNumber #'transparent = ##t \override
-  TupletBracket #'bracket-visibility = ##f
+  \override TupletNumber.transparent = ##t \override
+  TupletBracket.bracket-visibility = ##f
 }
 %
 KlammerUndZahlAn = {
-  \override TupletNumber #'transparent = ##f \override
-  TupletBracket #'bracket-visibility = ##t
+  \override TupletNumber.transparent = ##f \override
+  TupletBracket.bracket-visibility = ##t
 }
 %
-HalbeSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 2)
-ViertelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 4)
-AchtelSpanner = \set tupletSpannerDuration = #(ly:make-moment 1 8)
+HalbeSpanner = \tupletSpan 2
+ViertelSpanner = \tupletSpan 4
+AchtelSpanner = \tupletSpan 8
 %
-SehrBreitKeil = \override Hairpin #'height = #'.95
-BreitKeil = \override Hairpin #'height = #'.8
-SchmalKeil = \override Hairpin #'height = #'.5
-NormalKeil = \revert Hairpin #'height
-onceSehrBreitKeil = \once\override Hairpin #'height = #'.95
-onceBreitKeil = \once\override Hairpin #'height = #'.8
-onceSchmalKeil = \once\override Hairpin #'height = #'.5
+SehrBreitKeil = \override Hairpin.height = #'.95
+BreitKeil = \override Hairpin.height = #'.8
+SchmalKeil = \override Hairpin.height = #'.5
+NormalKeil = \revert Hairpin.height
+onceSehrBreitKeil = \once\override Hairpin.height = #'.95
+onceBreitKeil = \once\override Hairpin.height = #'.8
+onceSchmalKeil = \once\override Hairpin.height = #'.5
 %
-NormalePause = \revert Staff.Rest #'extra-offset
-NormalerText = \revert TextScript #'extra-offset
-NormaleDynamik = \revert DynamicText #'extra-offset
-NormalerBogen = \revert Slur #'extra-offset
+NormalePause = \revert Staff.Rest.extra-offset
+NormalerText = \revert TextScript.extra-offset
+NormaleDynamik = \revert DynamicText.extra-offset
+NormalerBogen = \revert Slur.extra-offset
 %
-KlammerR = \markup { \fontsize #'-2 \musicglyph #"accidentals.rightparen" }
-KlammerL = \markup { \fontsize #'-2 \musicglyph #"accidentals.leftparen" }
+KlammerR = \markup { \fontsize #'-2 \musicglyph "accidentals.rightparen" }
+KlammerL = \markup { \fontsize #'-2 \musicglyph "accidentals.leftparen" }
 KlammerPaar = \markup {
   \fontsize #'-2 {
-    \musicglyph #"accidentals.leftparen" \hspace #1 \musicglyph #"accidentals.rightparen"
+    \musicglyph "accidentals.leftparen" \hspace #1 \musicglyph "accidentals.rightparen"
   }
 }
 %
 FingerKursiv = {
-  \once\override Fingering #'font-encoding = #'text
-  \once\override Fingering #'font-series = #'bold
-  \once\override Fingering #'font-size = #-1
-  \once\override Fingering #'font-shape = #'italic
+  \once\override Fingering.font-encoding = #'text
+  \once\override Fingering.font-series = #'bold
+  \once\override Fingering.font-size = #-1
+  \once\override Fingering.font-shape = #'italic
 }
 %
 %
@@ -272,112 +243,112 @@ FingerKursiv = {
                                          'symbol layout)))
 %
 % Artikel: --------------------------------------------------------------- %
-#(define* (Artikel dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once)))
+$(define* (Artikel dx dy #:optional once)
+   (mus:override 'Bottom 'Script 'extra-offset (cons dx dy) once))
 %
 % Balken: --------------------------------------------------------------- %
-#(define* (Balken dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Beam 'positions (cons dx dy) once)))
+$(define* (Balken dx dy #:optional once)
+   (mus:override 'Bottom 'Beam 'positions (cons dx dy) once))
 %
 % BogenKurve: --------------------------------------------------------------- %
-#(define* (BogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'height-limit dy once)))
+$(define* (BogenKurve dy #:optional once)
+   (mus:override 'Bottom 'Slur 'height-limit dy once))
 %
 % Bogen: --------------------------------------------------------------- %
-#(define* (Bogen dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once)))
+$(define* (Bogen dx dy #:optional once)
+   (mus:override 'Bottom 'Slur 'extra-offset (cons dx dy) once))
 %
 % Dynamik: --------------------------------------------------------------- %
-#(define* (Dynamik dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once)))
+$(define* (Dynamik dx dy #:optional once)
+   (mus:override 'Bottom 'DynamicText 'extra-offset (cons dx dy) once))
 %
 % DynamikText: --------------------------------------------------------------- %
-#(define* (DynamikText dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'DynamicTextSpanner 'extra-offset (cons dx dy) once)))
+$(define* (DynamikText dx dy #:optional once)
+   (mus:override 'Bottom 'DynamicTextSpanner 'extra-offset (cons dx dy) once))
 %
 % DynamikLinie: ---------------------------------------------------------- %
-#(define* (DynamikLinie dy)
-   (ly:export (mus:override 'Bottom 'DynamicLineSpanner 'padding dy)))
+$(define* (DynamikLinie dy)
+   (mus:override 'Bottom 'DynamicLineSpanner 'padding dy))
 %
 % Finger: --------------------------------------------------------------- %
-#(define* (Finger dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once)))
+$(define* (Finger dx dy #:optional once)
+   (mus:override 'Bottom 'Fingering 'extra-offset (cons dx dy) once))
 %
 % GanztaktPause: --------------------------------------------------------------- %
-#(define* (GanztaktPause dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once)))
+$(define* (GanztaktPause dx dy #:optional once)
+   (mus:override 'Bottom 'MultiMeasureRest 'extra-offset (cons dx dy) once))
 %
 % Hals: --------------------------------------------------------------- %
-#(define* (Hals dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Stem 'length dy once)))
+$(define* (Hals dy #:optional once)
+   (mus:override 'Bottom 'Stem 'length dy once))
 %
 % HalteBogenKurve: --------------------------------------------------------------- %
-#(define* (HalteBogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Tie 'height-limit dy once)))
+$(define* (HalteBogenKurve dy #:optional once)
+   (mus:override 'Bottom 'Tie 'height-limit dy once))
 %
 % Tie: --------------------------------------------------------------- %
-#(define* (Tie dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once)))
+$(define* (Tie dx dy #:optional once)
+   (mus:override 'Bottom 'Tie 'extra-offset (cons dx dy) once))
 %
 % Keil: --------------------------------------------------------------- %
-#(define* (Keil dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once)))
+$(define* (Keil dx dy #:optional once)
+   (mus:override 'Bottom 'Hairpin 'extra-offset (cons dx dy) once))
 %
 % KeilWinkel: --------------------------------------------------------------- %
-#(define* (KeilWinkel dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Hairpin 'height dy once)))
+$(define* (KeilWinkel dy #:optional once)
+   (mus:override 'Bottom 'Hairpin 'height dy once))
 %
 % Oktave: --------------------------------------------------------------- %
-#(define* (Oktave dy #:optional once)
-   (ly:export (mus:override 'Bottom 'OttavaBracket 'padding dy once)))
+$(define* (Oktave dy #:optional once)
+   (mus:override 'Bottom 'OttavaBracket 'padding dy once))
 %
 % Pause: --------------------------------------------------------------- %
-#(define* (Pause dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once)))
+$(define* (Pause dx dy #:optional once)
+   (mus:override 'Bottom 'Rest 'extra-offset (cons dx dy) once))
 %
 % pause: --------------------------------------------------------------- %
-#(define* (pause dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Rest 'Y-offset dy once)))
+$(define* (pause dy #:optional once)
+   (mus:override 'Bottom 'Rest 'Y-offset dy once))
 %
 % Pedal: --------------------------------------------------------------- %
-#(define* (Pedal dx dy #:optional once)
-   (ly:export (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once)))
+$(define* (Pedal dx dy #:optional once)
+   (mus:override 'Staff 'SustainPedal 'extra-offset (cons dx dy) once))
 %
 % Clef: --------------------------------------------------------------- %
-#(define* (Clef dx dy #:optional once)
-   (ly:export (mus:override 'Staff 'Clef 'extra-offset (cons dx dy) once)))
+$(define* (Clef dx dy #:optional once)
+   (mus:override 'Staff 'Clef 'extra-offset (cons dx dy) once))
 %
 % PhrasierungsBogenKurve: --------------------------------------------------------------- %
-#(define* (PhrasierungsBogenKurve dy #:optional once)
-   (ly:export (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once)))
+$(define* (PhrasierungsBogenKurve dy #:optional once)
+   (mus:override 'Bottom 'PhrasingSlur 'height-limit dy once))
 %
 % PhBogen: --------------------------------------------------------------- %
-#(define* (PhBogen dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once)))
+$(define* (PhBogen dx dy #:optional once)
+   (mus:override 'Bottom 'PhrasingSlur 'extra-offset (cons dx dy) once))
 %
 % Ratio: --------------------------------------------------------------- %
-#(define* (Ratio dy #:optional once)
-   (ly:export (mus:override 'Bottom 'Slur 'ratio dy once)))
+$(define* (Ratio dy #:optional once)
+   (mus:override 'Bottom 'Slur 'ratio dy once))
 %
 % Text: --------------------------------------------------------------- %
-#(define* (Text dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once)))
+$(define* (Text dx dy #:optional once)
+   (mus:override 'Bottom 'TextScript 'extra-offset (cons dx dy) once))
 %
 % Triole: --------------------------------------------------------------- %
-#(define* (Triole dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once)))
+$(define* (Triole dx dy #:optional once)
+   (mus:override 'Bottom 'TupletNumber 'extra-offset (cons dx dy) once))
 %
 % Klammer: --------------------------------------------------------------- %
-#(define* (Klammer dx dy #:optional once)
-   (ly:export (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once)))
+$(define* (Klammer dx dy #:optional once)
+   (mus:override 'Bottom 'TupletBracket 'extra-offset (cons dx dy) once))
 %
 %%%%%%%%%%%%%%%%%%%%%%   Ende des Definitionsteils   %%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-fingerInnen = \override Fingering #'avoid-slur = #'inside
-fingerAussen = \override Fingering #'avoid-slur = #'outside
-artikelInnen = \override Script #'avoid-slur = #'inside
-artikelAussen = \override Script #'avoid-slur = #'outside
+fingerInnen = \override Fingering.avoid-slur = #'inside
+fingerAussen = \override Fingering.avoid-slur = #'outside
+artikelInnen = \override Script.avoid-slur = #'inside
+artikelAussen = \override Script.avoid-slur = #'outside
 
 fingerLinks = \set fingeringOrientations = #'(left)
 fingerRechts = \set fingeringOrientations = #'(right)
@@ -386,42 +357,41 @@ fingerOben = \set fingeringOrientations = #'(up)
 
 rechtsHAUPT = \context Staff \relative c'{
   \context Voice = "rechtsHAUPT"
-  \override GrandStaff.InstrumentName #'extra-offset = #'(-1.7 . -.6)
-  \override GrandStaff.InstrumentName #'font-size = #'3
+  { \override GrandStaff.InstrumentName.extra-offset = #'(-1.7 . -.6) }
+  \override GrandStaff.InstrumentName.font-size = #'3
   \set GrandStaff.instrumentName = \markup { \number { 5 \hspace #-1 . } }
-  \once\override Score.RehearsalMark #'extra-offset = #'(0 . 8.4)
-  \override Score.RehearsalMark #'self-alignment-X = #'-1
+  \once\override Score.RehearsalMark.extra-offset = #'(0 . 8.4)
+  \override Score.RehearsalMark.self-alignment-X = #'-1
   \mark \markup {
     Vivace. {
       ( \fontsize #'-3 {
-        \general-align #Y #DOWN \note #"4" #.8
+        \general-align #Y #DOWN \note {4} #.8
       } \fontsize #'-2 { = 116 } )
     }
   }
-  \override Score.TextScript #'font-size = #0
-  \override Score.DynamicTextSpanner #'font-size = #0
-  \override Score.TextScript #'font-shape = #'italic
-  \override Accidental #'avoid-slur = #'around
+  \override Score.TextScript.font-size = #0
+  \override Score.DynamicTextSpanner.font-size = #0
+  \override Score.TextScript.font-shape = #'italic
+  \override Accidental.avoid-slur = #'around
   \artikelInnen
-  \override TextScript #'avoid-slur = #'inside
+  \override TextScript.avoid-slur = #'inside
   \fingerInnen
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-  \override Staff.OttavaBracket #'extra-offset = #'(-.4 . 1)
-  \override Staff.OttavaBracket #'edge-height = #'(0 . 3.5)
+  \override Staff.OttavaBracket.extra-offset = #'(-.4 . 1)
+  \override Staff.OttavaBracket.edge-height = #'(0 . 3.5)
   \AchtelSpanner
-  \AchtelBalken
-  \override Fingering  #'staff-padding = #'()
-  \times 2/3 {
+  \override Fingering.staff-padding = #'()
+  \tuplet 3/2 {
     % =============== % TAKT  1:
     % ---- 1. Gruppe:
     \ACHTan
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-1.5 . 4.6)
-    \once\override Staff.OttavaBracket #'shorten-pair = #'(0 . -2)
-    \once\override Staff.OttavaBracket #'edge-height = #'(0 . 4.5)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-1.5 . 4.6)
+    \once\override Staff.OttavaBracket.shorten-pair = #'(0 . -2)
+    \once\override Staff.OttavaBracket.edge-height = #'(0 . 4.5)
     #(Ratio 1 #t)
     #(PhrasierungsBogenKurve 4 #t)
     \slurDown
-    \once\override TextScript #'avoid-slur = #'outside
+    \once\override TextScript.avoid-slur = #'outside
     #(Text 0 2.4 #t)
     ges'''16%N
     -3%F
@@ -975,7 +945,7 @@ rechtsHAUPT = \context Staff \relative c'{
   ->
   ]
   ~
-  \times 2/3 {
+  \tuplet 3/2 {
     % =============== % TAKT 19:
     % ---- 1. Gruppe:
     as16%N
@@ -1084,7 +1054,7 @@ rechtsHAUPT = \context Staff \relative c'{
     -3%F
     % ---- 4. Gruppe:
   }
-  \once \override TextScript #'script-priority = #-100
+  \once \override TextScript.script-priority = #-100
   #(Finger 0 -2 #t)
   #(Artikel 0 1.5 #t)
   as8%N
@@ -1092,7 +1062,7 @@ rechtsHAUPT = \context Staff \relative c'{
   ->
   ]
   ~
-  \times 2/3 {
+  \tuplet 3/2 {
     % =============== % TAKT 23:
     % ---- 1. Gruppe:
     \slurUp
@@ -1111,7 +1081,7 @@ rechtsHAUPT = \context Staff \relative c'{
     as%N
     -2%F
     % ---- 3. Gruppe:
-    \once\override Fingering #'avoid-slur = #'outside
+    \once\override Fingering.avoid-slur = #'outside
     ges'%N
     -5%F
     )
@@ -1164,7 +1134,7 @@ rechtsHAUPT = \context Staff \relative c'{
     -3%F
     % =============== % TAKT 25:
     % ---- 1. Gruppe:
-    \once\override Fingering #'avoid-slur = #'outside
+    \once\override Fingering.avoid-slur = #'outside
     b,%N
     -1%F
     )
@@ -1181,7 +1151,7 @@ rechtsHAUPT = \context Staff \relative c'{
     b%N
     -2%F
     % ---- 3. Gruppe:
-    \once\override Fingering #'avoid-slur = #'outside
+    \once\override Fingering.avoid-slur = #'outside
     ges'%N
     -5%F
     )
@@ -1215,7 +1185,7 @@ rechtsHAUPT = \context Staff \relative c'{
     b%N
     -2%F
     % ---- 3. Gruppe:
-    \once\override Fingering #'avoid-slur = #'outside
+    \once\override Fingering.avoid-slur = #'outside
     ges'%N
     %-X%F
     )
@@ -1316,7 +1286,7 @@ rechtsHAUPT = \context Staff \relative c'{
     -2%F
     % ---- 2. Gruppe:
     \ACHTan
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . 1.5)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . 1.5)
     des%N
     -4%F
     des%N
@@ -1357,7 +1327,7 @@ rechtsHAUPT = \context Staff \relative c'{
     %-X%F
     % ---- 2. Gruppe:
     \ACHTan
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . 1.5)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . 1.5)
     \fingerInnen
     des%N
     -4%F
@@ -1399,7 +1369,7 @@ rechtsHAUPT = \context Staff \relative c'{
     -2%F
     % ---- 2. Gruppe:
     \ACHTan
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . 1.5)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . 1.5)
     des%N
     -4%F
     des%N
@@ -1451,7 +1421,7 @@ rechtsHAUPT = \context Staff \relative c'{
     )
     [
     \slurUp
-    \once\override Slur #'rotation = #'(-10 -.8 -.5)
+    \once\override Slur.rotation = #'(-10 -.8 -.5)
     #(Ratio .5 #t)
     #(BogenKurve 6 #t)
     des'%N
@@ -1970,7 +1940,7 @@ rechtsHAUPT = \context Staff \relative c'{
     % =============== % TAKT 49:
     % ---- 1. Gruppe:
     \ACHTan
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . 3)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . 3)
     ges16%N
     -3%F
     b%N
@@ -2319,7 +2289,7 @@ rechtsHAUPT = \context Staff \relative c'{
     as%N
     %-X%F
     % ---- 2. Gruppe:
-    \once\override Staff.OttavaBracket #'extra-offset = #'(0 . 1.7)
+    \once\override Staff.OttavaBracket.extra-offset = #'(0 . 1.7)
     \ACHTan
     des%N
     -4%F
@@ -2404,7 +2374,7 @@ rechtsHAUPT = \context Staff \relative c'{
     -4%F
     % =============== % TAKT 63:
     % ---- 2. Gruppe:
-    \once\override Slur #'rotation = #'(.8 0 0)
+    \once\override Slur.rotation = #'(.8 0 0)
     #(BogenKurve 4 #t)
     des,%N
     -2%F
@@ -2511,7 +2481,7 @@ rechtsHAUPT = \context Staff \relative c'{
   <<
     {
       as4-4 b8. as16
-      \once\override TextScript #'avoid-slur = #'outside
+      \once\override TextScript.avoid-slur = #'outside
       ges8^\atempo )
     }
     \context Voice="1" {
@@ -2529,8 +2499,8 @@ rechtsHAUPT = \context Staff \relative c'{
   % ---- 2. Gruppe:
   r
   % ---- 3. Gruppe:
-  \times 2/3 {
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . 0)
+  \tuplet 3/2 {
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . 0)
     \ACHTan
     as''16
     -2
@@ -2576,7 +2546,7 @@ rechtsHAUPT = \context Staff \relative c'{
   ~
   % =============== % TAKT 69:
   % ---- 1. Gruppe:
-  \times 2/3 {
+  \tuplet 3/2 {
     des16%N
     %-X%F
     ges%N
@@ -2606,7 +2576,7 @@ rechtsHAUPT = \context Staff \relative c'{
     %-X%F
     % =============== % TAKT 70:
     % ---- 1. Gruppe:
-    \once\override Staff.OttavaBracket #'extra-offset = #'(-.4 . .5)
+    \once\override Staff.OttavaBracket.extra-offset = #'(-.4 . .5)
     \ACHTan
     ges%N
     %-X%F
@@ -2690,7 +2660,7 @@ rechtsHAUPT = \context Staff \relative c'{
   ~
   % =============== % TAKT 73:
   % ---- 1. Gruppe:
-  \times 2/3 {
+  \tuplet 3/2 {
     des16%N
     %-X%F
     ges%N
@@ -2873,7 +2843,7 @@ rechtsHAUPT = \context Staff \relative c'{
   %-X%F
   -.
   % ---- 2. Gruppe:
-  \times 2/3 {
+  \tuplet 3/2 {
     \set fingeringOrientations = #'(up up)
     \fingerAussen
     \artikelAussen
@@ -2983,7 +2953,7 @@ rechtsHAUPT = \context Staff \relative c'{
     % ---- 1. Gruppe:
     \stemNeutral
     \clef violin
-    \once\override Staff.OttavaBracket #'extra-offset = #'(0 . .2)
+    \once\override Staff.OttavaBracket.extra-offset = #'(0 . .2)
     \ACHTan
     <
     es'%N
@@ -3102,7 +3072,6 @@ rechtsHAUPT = \context Staff \relative c'{
     >
     -.
     \ACHTaus
-    \ExtraSPACE
     r%P
     \TriolenZahlWeg
     \KlammerWeg
@@ -3123,17 +3092,16 @@ rechtsHAUPT = \context Staff \relative c'{
   % =============== % TAKT 84:
 }
 
-StaccatoKorrektur = \once\override Script #'X-offset = #.65
+StaccatoKorrektur = \once\override Script.X-offset = #.65
 %
 linksHAUPT =  \context Staff \relative c{
   \context Voice = "linksHAUPT"
-  \override Script #'avoid-slur = #'inside
-  \override TextScript #'avoid-slur = #'inside
+  { \override Script.avoid-slur = #'inside }
+  \override TextScript.avoid-slur = #'inside
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%% ----------------------------------------------- ---------
   \Axpiano
-  \override Fingering  #'staff-padding = #'()
-  \HalbeBalken
+  \override Fingering.staff-padding = #'()
   \fingerLinks
   <ges' b-4 des ges>8-. <ges ces-3 es ges>-. <ges b-4 des ges>-. r        % Takt  1
   % ----------------------------------------------------------------------- ==== =>
@@ -3215,7 +3183,7 @@ linksHAUPT =  \context Staff \relative c{
   \fingerRechts <fes-5 fes'>-.) \fingerLinks
   <b'-3 ges' -1>4-> \fingerUnten <e,, e'>8(                             % Takt 28
   % ----------------------------------------------------------------------- ==== =>
-  \autoBeamOn \ViertelBalken \fingerLinks \fingerInnen <f-4 f'>-.)
+  \autoBeamOn \fingerLinks \fingerInnen <f-4 f'>-.)
   <b' des f>-. \fingerAussen <e,, e'>8_5( \fingerInnen <f f'>_4         % Takt 29
   % ----------------------------------------------------------------------- ==== =>
   #(Finger 0 -1 #t) <ges-3 ges'>-.) #(Finger .2 0 #t) \fingerUnten <b'-3 des fes>-.
@@ -3259,7 +3227,7 @@ linksHAUPT =  \context Staff \relative c{
   \fingerAussen <as ces f>8_3-.) \clef bass des,-. \clef violin
   <<
     {
-      \once\override Slur #'rotation = #'(-1 0 0)
+      \once\override Slur.rotation = #'(-1 0 0)
       #(Bogen -.5 .3 #t)
       #(Ratio 3 #t)
       #(BogenKurve 4 #t)
@@ -3368,8 +3336,8 @@ linksHAUPT =  \context Staff \relative c{
   % ----------------------------------------------------------------------- ==== =>
   <ges, ges'>-.) des'-. <ges, ges'>-. des'-.                              % Takt 78
   % ----------------------------------------------------------------------- ==== =>
-  <ges, ges'>8-. r r \AchtelSpanner \AchtelBalken
-  \times 2/3 {
+  <ges, ges'>8-. r r \AchtelSpanner
+  \tuplet 3/2 {
     \KlammerWeg \TriolenZahlWeg
     ges'16( des' b')                                                      % Takt 79
     % ----------------------------------------------------------------------- ==== =>
@@ -3388,7 +3356,6 @@ linksHAUPT =  \context Staff \relative c{
     ges,_4-.
     \ACHTaus
     r%P
-    \eXTRASPACE
     \clef bass
     \TriolenZahlWeg
     \KlammerWeg
@@ -3416,14 +3383,14 @@ rechtsSCHLUSS = \context Staff {
   % =============== % TAKT 84:
   <ges ges'>8-.
   r
-  \once\override Staff.OttavaBracket #'extra-offset = #'(.2 . 0)
+  \once\override Staff.OttavaBracket.extra-offset = #'(.2 . 0)
   \ACHTan
   <b'' des ges b>4
   \arpeggio
   \ACHTaus
   % =============== % TAKT 85:
   \clef bass
-  \once \override Script #'script-priority = #-100
+  \once \override Script.script-priority = #-100
   ges,,2-3 \fermata
 }
 %
@@ -3445,13 +3412,13 @@ MIDIrechtsSCHLUSS = \context Staff {
   % =============== % TAKT 84:
   <ges ges'>8-.
   r
-  \once\override Staff.OttavaBracket #'extra-offset = #'(.2 . 0)
+  \once\override Staff.OttavaBracket.extra-offset = #'(.2 . 0)
   \ACHTan
   \appoggiatura { b''[ des ges] } b4
   \ACHTaus
   % =============== % TAKT 85:
   \clef bass
-  \once \override Script #'script-priority = #-100
+  \once \override Script.script-priority = #-100
   ges,,,2-3 \fermata
 }
 %
@@ -3497,13 +3464,13 @@ MIDIlinks =  \context Staff \relative c{
 }
 
 % das folgende nP steht fuer nullPedal:
-nP = \once\override Staff.SustainPedal #'extra-offset = #'(0 . 0)
+nP = \once\override Staff.SustainPedal.extra-offset = #'(0 . 0)
 %
 pedal =  \context Staff \relative c{
-  \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
-  \override Voice.Rest #'transparent = ##t
+  \override Staff.SustainPedal.extra-offset = #'(.9 . 0)
+  \override Voice.Rest.transparent = ##t
   s4.
-  \times 2/3 {
+  \tuplet 3/2 {
     s16 r s                                     % pedalTakt  1
     s8. \PR s16 s s \PH s4.                     % pedalTakt  2
     s8. \PR s16 s \PH s s8. \PR s8 s16 \PH      % pedalTakt  3
@@ -3528,12 +3495,12 @@ pedal =  \context Staff \relative c{
     s2.                                         % pedalTakt 22
     s2. \PR                                     % pedalTakt 23
     s8. s s s16 s #(Pedal .9 0 #t) s \PH        % pedalTakt 24
-    \override Staff.SustainPedal #'extra-offset = #'(.9 . -1)
+    \override Staff.SustainPedal.extra-offset = #'(.9 . -1)
     s8. \PR s16 s #(Pedal .9 0 #t) s \PH s4.    % pedalTakt 25
     s8. \PR s16 s #(Pedal .9 0 #t) s \PH s4.    % pedalTakt 26
     s4. \PR s8. s16 s #(Pedal .9 -2 #t) s \PH   % pedalTakt 27
     s4. \PR s8. s16 s #(Pedal .9 0 #t) s \PH    % pedalTakt 28
-    \override Staff.SustainPedal #'extra-offset = #'(.9 . 0)
+    \override Staff.SustainPedal.extra-offset = #'(.9 . 0)
     s8. \PR s16 s s \PH s4.                     % pedalTakt 29
     s8. \PR s16 s s \PH s4.                     % pedalTakt 30
     s8. \PR s16 s \nP s \PH s8. \PR s8 s16 \PH  % pedalTakt 31
@@ -3593,10 +3560,10 @@ cre = \set crescendoText = \markup { \italic \raise #-.5 "cre" \hspace #1 }
 scen = \set crescendoText = \markup { \italic \raise #-.5 "scen" \hspace #1 }
 do = \set crescendoText = \markup { \italic \raise #-.5 "do" \hspace #1 }
 %
-dashLineAus = \once\override DynamicTextSpanner #'dash-period = #-1.0
+dashLineAus = \once\override DynamicTextSpanner.style = #'none
 %
-meinSetTextCresc = { \setTextCresc \set crescendoText = \markup { \italic \raise #-.5 "cresc." \hspace #1 } }
-pocoCrescMitDash = { \setTextCresc \set crescendoText = \markup { \italic \raise #-.5 "poco cresc." \hspace #1 } }
+meinSetTextCresc = { \crescTextCresc \set crescendoText = \markup { \italic \raise #-.5 "cresc." \hspace #1 } }
+pocoCrescMitDash = { \crescTextCresc \set crescendoText = \markup { \italic \raise #-.5 "poco cresc." \hspace #1 } }
 %
 % fuer die Takte 55 und 56 sowie 62 und 63:
 teilCresc = #(DynamikText 1.5 0 #t)
@@ -3605,7 +3572,7 @@ dynamik =  \context Staff \relative c{
   \set Staff.midiMinimumVolume = #-.5
   \set Staff.midiMaximumVolume = #1
   #(DynamikLinie 1.5)
-  \override DynamicTextSpanner #'dash-period = #7
+  \override DynamicTextSpanner.dash-period = #7
   s2 \f                                                 % dynamikTakt  1
   #(Dynamik .5 0 #t) s \p                               % dynamikTakt  2
   \meinSetTextCresc s4 s16 \< s8.                       % dynamikTakt  3
@@ -3620,7 +3587,7 @@ dynamik =  \context Staff \relative c{
   s2                                                    % dynamikTakt 12
   #(Dynamik 0 .3 #t) s2 \f                              % dynamikTakt 13
   #(DynamikLinie 3) #(Dynamik .5 0 #t) s \p             % dynamikTakt 14
-  s4 \setTextCresc \dashLineAus s16 \< s8.              % dynamikTakt 15
+  s4 \crescTextCresc \dashLineAus s16 \< s8.              % dynamikTakt 15
   s4. s16 s \!                                          % dynamikTakt 16
   s4 \p #(Keil .4 -1.1 #t) #(KeilWinkel .5 #t)
   s32^\> s s s \! s8                                  % dynamikTakt 17
@@ -3632,7 +3599,7 @@ dynamik =  \context Staff \relative c{
   #(Keil 1.1 .9 #t) #(KeilWinkel .5 #t)
   s32^\> s s s \! s4.                                 % dynamikTakt 22
   s2*2                                                  % dynamikTakt 23, 24
-  s4 #(DynamikLinie 2.5) \setTextCresc \dashLineAus
+  s4 #(DynamikLinie 2.5) \crescTextCresc \dashLineAus
   \set crescendoText =
   \markup {
     \italic {
@@ -3640,27 +3607,27 @@ dynamik =  \context Staff \relative c{
       \raise #-.5 "poco" \hspace #1.3 \raise #-.5 "cresc." \hspace #1
     }
   }
-  %%    \override Staff.TextScript #'word-space = #3.3
+  %%    \override Staff.TextScript.word-space = #3.3
   %%    \set crescendoText = \markup { \italic { poco a poco cresc. \hspace #1 } }
-  \once\override Score.DynamicTextSpanner #'extra-offset = #'(.5 . 0)
+  \once\override Score.DynamicTextSpanner.extra-offset = #'(.5 . 0)
   s8 \< s                                             % dynamikTakt 25
   s2*3                                                  % dynamikTakt 26, 27, 28
-  #(DynamikLinie 1.5) s4 \! \setTextCresc \cre s \<     % dynamikTakt 29
+  #(DynamikLinie 1.5) s4 \! \crescTextCresc \cre s \<     % dynamikTakt 29
   s4. s16 s \!                                          % dynamikTakt 30
-  \setTextCresc #(DynamikLinie 2) \scen s2 \<           % dynamikTakt 31
-  s8 s32 s \! \setTextCresc \dashLineAus \do s \< s s16 s s s \!   % dynamikTakt 32
+  \crescTextCresc #(DynamikLinie 2) \scen s2 \<           % dynamikTakt 31
+  s8 s32 s \! \crescTextCresc \dashLineAus \do s \< s s16 s s s \!   % dynamikTakt 32
   #(DynamikLinie 2.6) #(Text -1 2.3 #t) #(Dynamik .5 1 #t)
   s ^\markup { \italic { sempre legatissimo } } \f s
   s \< s s4                                           % dynamikTakt 33
   s s8. s16 \!                                          % dynamikTakt 34
   s32 s s \> s s4.                                      % dynamikTakt 35
-  s32 s s s \!  \setTextCresc \dashLineAus
+  s32 s s s \!  \crescTextCresc \dashLineAus
   \set crescendoText = \markup { \italic "dimin." \hspace #1 }
   s8 \< s s32 s s s \!                                % dynamikTakt 36
   #(DynamikLinie 3.5) s16 #(Keil -.7 0 #t) s \< s4.     % dynamikTakt 37
   s4. s16 s \!                                          % dynamikTakt 38
   s64 s \> s16. s4.                                     % dynamikTakt 39
-  s32 s s s \! \setTextCresc \dashLineAus
+  s32 s s s \! \crescTextCresc \dashLineAus
   \set crescendoText = \markup { \italic "dim." \hspace #1 }
   s4 \< s8 \!                                         % dynamikTakt 40
   s2 \p                                                 % dynamikTakt 41
@@ -3675,15 +3642,15 @@ dynamik =  \context Staff \relative c{
   s2 \f                                                 % dynamikTakt 53
   #(Dynamik 1 0 #t) s \p                                % dynamikTakt 54
   #(DynamikLinie 2)
-  \setTextCresc \cre s4 \teilCresc s8 \< s16. s32 \!    % dynamikTakt 55
-  \setTextCresc \scen \teilCresc s4 \< s16. s32 \! s32
-  \teilCresc \setTextCresc \dashLineAus \do s \< s s  % dynamikTakt 56
+  \crescTextCresc \cre s4 \teilCresc s8 \< s16. s32 \!    % dynamikTakt 55
+  \crescTextCresc \scen \teilCresc s4 \< s16. s32 \! s32
+  \teilCresc \crescTextCresc \dashLineAus \do s \< s s  % dynamikTakt 56
   s4 s \!                                               % dynamikTakt 57
   s2*4                                                  % dynamikTakt 58, 59, 60, 61
-  \setTextCresc \cre #(DynamikLinie 3) s4
+  \crescTextCresc \cre #(DynamikLinie 3) s4
   \teilCresc s8 \< s16. s32 \!                        % dynamikTakt 62
-  \setTextCresc \scen \teilCresc s4 \< s16. s32 \! s32
-  \setTextCresc \dashLineAus \do \teilCresc s \< s s  % dynamikTakt 63
+  \crescTextCresc \scen \teilCresc s4 \< s16. s32 \! s32
+  \crescTextCresc \dashLineAus \do \teilCresc s \< s s  % dynamikTakt 63
   s8 s \! s32 s s s -\pocoRallent s8                    % dynamikTakt 64
   s16 s64 s \pp s s s32 s #(Dynamik -.3 .4 #t) s -\delicato s
   s8 s64 s s #(Dynamik 0 -.2 #t) s -\smorz s16        % dynamikTakt 65
@@ -3691,7 +3658,7 @@ dynamik =  \context Staff \relative c{
   s4 \p s32 #(Dynamik .3 .4 #t) s -\legato s s s8       % dynamikTakt 67
   s2                                                    % dynamikTakt 68
   #(DynamikLinie 2.5) \pocoCrescMitDash s4
-  \once\override DynamicTextSpanner #'dash-period = #4.4
+  \once\override DynamicTextSpanner.dash-period = #4.4
   s \<                                                % dynamikTakt 69
   s2                                                    % dynamikTakt 70
   s2 \p                                                 % dynamikTakt 71
@@ -3700,15 +3667,15 @@ dynamik =  \context Staff \relative c{
   s2                                                    % dynamikTakt 74
   s2 \f                                                 % dynamikTakt 75
   s2*5                                                  % dynamikTakt 76, 77, 78, 79, 80
-  \setTextCresc \cre #(DynamikLinie 3) s4 s8 \< s16. s32 \!     % dynamikTakt 81
-  \setTextCresc \scen s4 \< s16. s32 \!
-  \setTextCresc \do s32 \dashLineAus s \< s s         % dynamikTakt 82
+  \crescTextCresc \cre #(DynamikLinie 3) s4 s8 \< s16. s32 \!     % dynamikTakt 81
+  \crescTextCresc \scen s4 \< s16. s32 \!
+  \crescTextCresc \do s32 \dashLineAus s \< s s         % dynamikTakt 82
   s32 s s \! #(Dynamik -2 .5 #t) s \ff                  % dynamikTakt 83
 }
 
 dynamikLinks =  \context Staff \relative c{
   s2*44
-  \override DynamicLineSpanner #'staff-padding = #1.6
+  \override DynamicLineSpanner.staff-padding = #1.6
   #(KeilWinkel .5 #f)
   s8 s ^\< s s \!               % dynamikLinksTakt 45
   s4 ^\> s8 s \!                % dynamikLinksTakt 46
@@ -3716,10 +3683,10 @@ dynamikLinks =  \context Staff \relative c{
   s32 s ^\> s8. s8 \! s         % dynamikLinksTakt 48
   s2*6
   s8 s64 s
-  #(Keil .4 0 #t) \once\override Hairpin #'rotation = #'(-10 -1 0)
+  #(Keil .4 0 #t) \once\override Hairpin.rotation = #'(-10 -1 0)
   s^\> s s s s \! s s8 s      % dynamikLinksTakt 55
   s8 s64 s
-  #(Keil .4 0 #t) \once\override Hairpin #'rotation = #'(-10 -1 0)
+  #(Keil .4 0 #t) \once\override Hairpin.rotation = #'(-10 -1 0)
   s^\> s s s s \! s s8 s      % dynamikLinksTakt 56
 }
 
@@ -3727,7 +3694,7 @@ MIDIdynamik =  \context Staff \relative c{
   \set Staff.midiMinimumVolume = #-.5
   \set Staff.midiMaximumVolume = #1
   #(DynamikLinie 1.5)
-  \override DynamicTextSpanner #'dash-period = #5.8
+  \override DynamicTextSpanner.dash-period = #5.8
   s2 \f                                                 % MIDIdynamikTakt  1
   #(Dynamik .5 0 #t) s \p                               % MIDIdynamikTakt  2
   \meinSetTextCresc s4 s16 \< s8.                       % MIDIdynamikTakt  3
@@ -3763,7 +3730,7 @@ MIDIdynamik =  \context Staff \relative c{
   s2                                                    % MIDIdynamikTakt 12
   s2 \f                                                 % MIDIdynamikTakt 13
   #(DynamikLinie 3) #(Dynamik .5 0 #t) s \p             % MIDIdynamikTakt 14
-  s4 \setTextCresc \dashLineAus s16 \< s8.              % MIDIdynamikTakt 15
+  s4 \crescTextCresc \dashLineAus s16 \< s8.              % MIDIdynamikTakt 15
   s4. s16 s \!                                          % MIDIdynamikTakt 16
   s4 \p #(Keil .4 -1.1 #t) #(KeilWinkel .5 #t)
   s32^\> s s s s8 \pp                                 % MIDIdynamikTakt 17
@@ -3865,30 +3832,30 @@ zeilen =  \context Staff \relative c{
 }
 
 zeilenA =  \context Staff \relative c{
-  \override NonMusicalPaperColumn #'line-break-permission = ##f
-  \override NonMusicalPaperColumn #'page-break-permission = ##f
+  \override NonMusicalPaperColumn.line-break-permission = ##f
+  \override NonMusicalPaperColumn.page-break-permission = ##f
   s2\noBreak s\noBreak s                \break          %  3
   \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          %  7
   \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 11
   \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 15
   \noPageBreak
   s\noBreak s\noBreak s\noBreak s       \pageBreak          % 19
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -5))
   s\noBreak s\noBreak s\noBreak s       \break          % 23
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -2)(Y-offset . 25.5)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . -2)) % ohne Zeilen-Korrektur
   \noPageBreak s\noBreak s\noBreak s\noBreak s       \break          % 27
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -3)(Y-offset . 57)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . -3)) % ohne Zeilen-Korrektur
   \noPageBreak s\noBreak s\noBreak s                 \break          % 30
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((Y-offset . 85.8)) % mit Zeilen-Korrektur
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details #'((Y-offset . 85.8)) % mit Zeilen-Korrektur
   \noPageBreak s\noBreak s\noBreak s                 \break          % 33
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details #'((Y-offset . 116.2)) % mit Zeilen-Korrektur
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details #'((Y-offset . 116.2)) % mit Zeilen-Korrektur
   \noPageBreak s\noBreak s\noBreak s                 \break          % 36
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . -3))
   \noPageBreak
   s\noBreak s\noBreak s\noBreak s       \pageBreak          % 40
@@ -3937,33 +3904,33 @@ zeilenC =  \context Staff \relative c{
   \repeat unfold 4 { s2*3 } \pageBreak
   \repeat unfold 2 { \repeat unfold 4 { s2*3 \noPageBreak } s2*3 \pageBreak }
   s2*3 \noPageBreak % Takt 45
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 2))
   s2*3 \noPageBreak % Takt 48
   s2*3 \noPageBreak % Takt 51
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 2))
   s2*3 \noPageBreak % Takt 54
   s2*3 \pageBreak   % Takt 57
   \repeat unfold 3 { s2*3 \noPageBreak }
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 1))
   s2*3 \noPageBreak % Takt 69
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 1))
   s2*3 \pageBreak   % Takt 72
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 2))
   s2*3              % Takt 75
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 0)(Y-offset . 30)) % mit Zeilen-Korrektur
   %    #'((fixed-alignment-extra-space . 0)) % ohne Zeilen-Korrektur
   s2*3              % Takt 78
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 0)(Y-offset . 60)) % mit Zeilen-Korrektur
   %    #'((fixed-alignment-extra-space . 0)) % ohne Zeilen-Korrektur
   s2*3              % Takt 81
-  \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
+  \overrideProperty Score.NonMusicalPaperColumn.line-break-system-details
   #'((fixed-alignment-extra-space . 2)(Y-offset . 95)) % mit Zeilen-Korrektur
   %    #'((fixed-alignment-extra-space . 2)) % ohne Zeilen-Korrektur
   s2*4              % Takt 85
@@ -3985,8 +3952,8 @@ zeilenC =  \context Staff \relative c{
     >>
   >>
   \layout {
-    %\context { \PianoStaff \override VerticalAlignment #'forced-distance = #12.5 }
-    %\context { \Score \override SpacingSpanner #'spacing-increment = #2.6 }
+    %\context { \PianoStaff \override VerticalAlignment.forced-distance = #12.5 }
+    %\context { \Score \override SpacingSpanner.spacing-increment = #2.6 }
   }
 }
 
@@ -4006,6 +3973,6 @@ zeilenC =  \context Staff \relative c{
     >>
   >>
   \midi {
-    \context { \Score tempoWholesPerMinute = #(ly:make-moment 116 4) }
+    \tempo 4 = 116
   }
 }

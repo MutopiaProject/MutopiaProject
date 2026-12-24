@@ -1,4 +1,4 @@
-\version "2.13.3"
+\version "2.26.0"
 %British Library RM 20f 13
 \header {
   title = "Deutsche Arien"
@@ -16,7 +16,7 @@ mystaffsize = #18
 \layout{
   \context {
     \Score
-    %	\override VerticalAlignment #'max-stretch = #ly:align-interface::calc-max-stretch
+    %	\override VerticalAlignment.max-stretch = #ly:align-interface::calc-max-stretch
   }
 }
 global={
@@ -41,7 +41,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -71,7 +71,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -101,7 +101,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -131,7 +131,7 @@ global={
     \layout {
       \context {
         \Score
-        %	\override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        %	\override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -161,7 +161,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -191,7 +191,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -221,7 +221,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -251,7 +251,7 @@ global={
     \layout {
       \context {
         \Score
-        %	\override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        %	\override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -281,7 +281,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -313,7 +313,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -343,7 +343,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -373,7 +373,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -403,7 +403,7 @@ global={
     \layout {
       \context {
         \Score
-        %	\override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 4)
+        %	\override SpacingSpanner.common-shortest-duration = \musicLength 4
       }
     }
   }
@@ -433,7 +433,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -463,7 +463,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -493,7 +493,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -523,7 +523,7 @@ global={
     \layout {
       \context {
         \Score
-        %	\override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        %	\override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }
@@ -553,7 +553,7 @@ global={
     \layout {
       \context {
         \Score
-        \override SpacingSpanner  #'common-shortest-duration = #(ly:make-moment 1 8)
+        \override SpacingSpanner.common-shortest-duration = \musicLength 8
       }
     }
   }

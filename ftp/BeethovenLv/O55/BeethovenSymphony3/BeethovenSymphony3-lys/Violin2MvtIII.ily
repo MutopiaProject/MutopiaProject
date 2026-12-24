@@ -1,10 +1,10 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
 violinTwoMvtIII = \relative c'
 {
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \key ees \major
   g4-._\mSemprePianissimoStaccato
   \repeat unfold 6 {g-. aes-.} |
@@ -34,7 +34,7 @@ violinTwoMvtIII = \relative c'
 
   \repeat volta 2
   {
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     ees-.\semprePP aes-. ees-. |
     aes-. aes-. aes-. |
     aes-. f-. aes-. |
@@ -61,7 +61,7 @@ violinTwoMvtIII = \relative c'
     d2.-> |
     c4( d) c-. |
     bes( d) bes-. |
-    \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+    \once \override Staff.DynamicText.self-alignment-X = #LEFT
     a4-.\semprePP a-. fis-. |
     g-. bes-. cis,-. |
     d-. fis-. a-. |
@@ -298,7 +298,7 @@ violinTwoMvtIII = \relative c'
   d2.-> |
   c4( d) c-. |
   bes( d) bes-. |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   a-.\semprePP a-. fis-. |
   g-. bes-. cis,-. |
   d-. fis-. a-. |
@@ -428,5 +428,5 @@ violinTwoMvtIII = \relative c'
   g4\ff r r |
   <f bes, d,>\ff r r |
   <ees ees, g,>\ff r r |
-  R2.^\fermataMarkup
+  R2.^\fermata
 }

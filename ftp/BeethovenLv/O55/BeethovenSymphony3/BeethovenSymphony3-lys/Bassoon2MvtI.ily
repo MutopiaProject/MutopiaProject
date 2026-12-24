@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -18,14 +18,14 @@ bassoonTwoMvtI = \relative c
     g-. ges2\sf |
     ges2\sf ges4\sf |
     f4 r r |
-    r r bes4~\sf( |
+    r r bes4\sf( |
     aes) aes2\sf |
     aes\sf aes4~\sf |
     aes g2\sf |
     g\sf g4~\sf |
     g aes-. aes~\sf |
     aes g-. g(\sf |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     aes) bes,8-.\< c-. d-. ees-. |
     f-. g-. aes-. bes-. c-. d-. |
@@ -230,7 +230,7 @@ bassoonTwoMvtI = \relative c
   g2 g4\sf |
   aes aes aes |
   aes2 a4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   bes2.\piuF |
   c |
   ces~ | ces4 bes bes |

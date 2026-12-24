@@ -1,17 +1,17 @@
-\version "2.7.29"
+\version "2.26.0"
 \include "global.ly"
 \header {
   title = "Concerto for Bassoon and Orchestra in B-flat major"
   opus = "K. 191"
   instrument = "Cello and Bass"
-  composer = \markup \center-align { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
+  composer = \markup \center-column { "Wolfgang Amadeus Mozart" \small "(1756-1791)" }
 }
 tutti = \mark \markup{ \small TUTTI }
 solo = \mark \markup{ \small SOLO }
 \layout { indent = 2 \cm }
-bassb =  \relative {
-  \set Staff.instrument = \markup {
-    \center-align {
+bassb =  \relative c' {
+  \set Staff.instrumentName = \markup {
+    \center-column {
       "Violoncello e"
       \line { "Contrabasso"  }
     }
@@ -32,6 +32,6 @@ bassb =  \relative {
   e' r e f c4 r c'8 r c, r f, r f' r c' r c, r f, r f' r bes r bes r f r f r
   c r c r f r f, r c' r c r f r bes, r c r bes r a r bes r c r bes r a r a r
   bes r b r c r bes r a r a' r bes r r4 c8 r c r c, r c r f4\f bes, a d
-  c r r2^\fermata f4\f c' f, c f cis'(\p d e,) f8 r f, r f r r4 \bar ".|."
+  c r r2^\fermata f4\f c' f, c f cis'(\p d e,) f8 r f, r f r r4 \bar ".."
 
 }

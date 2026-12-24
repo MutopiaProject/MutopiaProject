@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,7 +13,7 @@ fluteTwoMvtI = \relative c'''
   {
     R2.*16 |
     r4 r ees, |
-    \override DynamicTextSpanner #'dash-period = #-1.0
+    \override DynamicTextSpanner.style = #'none
     \crescTextCresc
     r4\< ees ees |
     d2.~\fp |
@@ -188,7 +188,7 @@ fluteTwoMvtI = \relative c'''
   g4(\f ees g | ees2 bes4) |
   ees4 ees' ees | ees2 bes4\sf |
   aes aes aes | aes2 a4\sf |
-  \once \override Staff.DynamicText #'self-alignment-X = #LEFT
+  \once \override Staff.DynamicText.self-alignment-X = #LEFT
   bes2.\piuF | c |
   d~ | d4 d d |
   ees2\ff ees4\sf |

@@ -1,13 +1,11 @@
 pianoRightPartIII = \relative b' {
   \key g \major
   \time 2/2
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \partial 4
-
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
 
   b8-. c-.
   | cis( d e d) d4 d
@@ -78,10 +76,10 @@ pianoRightPartIII = \relative b' {
   | a'4.( fis8) d4 r
   | a'2 \appoggiatura g16 fis4 \appoggiatura e16 dis4
   | e16( fis e dis e8) fis g16( a g fis g8) a
-  | \times 2/3 { b[( cis d] cis[ b a] \noTupletNum g[ a g] fis[ e d] }
-  | \repeat unfold 2 { \times 2/3 { cis[ e a] e[ cis a] d[ fis a] fis[ d a] } }
-  | \times 2/3 { cis[ e cis] a[ e cis] \change Staff = lower r8 e,[ cis] a[ e cis] }
-  | a4) r r2 \change Staff = upper \tupletNum
+  | \tuplet 3/2 { b[( cis d] cis[ b a] g[ a g] fis[ e d] }
+  | \repeat unfold 2 { \tuplet 3/2 { cis[ e a] e[ cis a] d[ fis a] fis[ d a] } }
+  | \tuplet 3/2 { cis[ e cis] a[ e cis] \change Staff = lower r8 e,[ cis] a[ e cis] }
+  | a4) r r2 \change Staff = upper
   | R1*4
   | fis''''4 fis( e) e(
   | d) d( a2)
@@ -109,12 +107,12 @@ pianoRightPartIII = \relative b' {
   | R1*9
 
   % 101
-  | \times 2/3 { r8 d''[ cis] b[ a gis] \noTupletNum a[ b a] g[ fis eis] }
-  | \times 2/3 { fis[ d' cis] b[ a gis] a[ b a] g[ fis eis] }
-  | \times 2/3 { fis[ e! d] g[ fis e] a[ g fis] b[ a g] }
-  | \times 2/3 { c![ b a] g[ fis e] d[ e d] c![ b ais] }
-  | \times 2/3 { b[ d c] b[ a! g] fis[ e d] c[ b a] } \clef bass
-  | \times 2/3 { b[ d c] b[ a g] fis[ e d] c[ b a] } \tupletNum
+  | \tuplet 3/2 { r8 d''[ cis] b[ a gis] a[ b a] g[ fis eis] }
+  | \tuplet 3/2 { fis[ d' cis] b[ a gis] a[ b a] g[ fis eis] }
+  | \tuplet 3/2 { fis[ e! d] g[ fis e] a[ g fis] b[ a g] }
+  | \tuplet 3/2 { c![ b a] g[ fis e] d[ e d] c![ b ais] }
+  | \tuplet 3/2 { b[ d c] b[ a! g] fis[ e d] c[ b a] } \clef bass
+  | \tuplet 3/2 { b[ d c] b[ a g] fis[ e d] c[ b a] }
   | b4 r r2 \clef violin
   | r8 b'8[ d f] b[ d f b]
   | r16 d,, e fis! g a b cis d e fis! g a b cis d
@@ -191,24 +189,24 @@ pianoRightPartIII = \relative b' {
   | c) fis, a e
   | dis2 r
   | R1*3
-  | \times 2/3 { b''8[ g e] b[ e \noTupletNum g] b[ g e] b[ e g] }
+  | \tuplet 3/2 { b''8[ g e] b[ e g] b[ g e] b[ e g] }
 
   % 180
-  | \times 2/3 { b[ g e] b[ e g] b[ gis d] b[ d gis] }
-  | \times 2/3 { c[ a e] c[ e a] c[ a e] c[ e a] }
-  | \times 2/3 { c[ a e] c[ e a] cis[ g! e] cis[ e g] }
-  | \times 2/3 { d'[ a fis] d[ fis a] d[ a fis] d[ fis a] }
-  | \times 2/3 { d[ a fis] d[ fis a] a[ fis c!] a[ c fis] }
-  | \times 2/3 { b[ g d] b[ d g] b[ g d] b[ d g] }
-  | \times 2/3 { b[ g d] b[ d g] b[ f d] b[ d f] }
-  | \times 2/3 { r c[ e] g[ c c,] r c[ e] fis![ c' c,] }
-  | \times 2/3 { r c[ dis] fis[ c' c,] r b[ d] f[ b b,] }
-  | \times 2/3 { r b[ cis] e[ b' b,] r a[ c] dis[ a' a,] }
+  | \tuplet 3/2 { b[ g e] b[ e g] b[ gis d] b[ d gis] }
+  | \tuplet 3/2 { c[ a e] c[ e a] c[ a e] c[ e a] }
+  | \tuplet 3/2 { c[ a e] c[ e a] cis[ g! e] cis[ e g] }
+  | \tuplet 3/2 { d'[ a fis] d[ fis a] d[ a fis] d[ fis a] }
+  | \tuplet 3/2 { d[ a fis] d[ fis a] a[ fis c!] a[ c fis] }
+  | \tuplet 3/2 { b[ g d] b[ d g] b[ g d] b[ d g] }
+  | \tuplet 3/2 { b[ g d] b[ d g] b[ f d] b[ d f] }
+  | \tuplet 3/2 { r c[ e] g[ c c,] r c[ e] fis![ c' c,] }
+  | \tuplet 3/2 { r c[ dis] fis[ c' c,] r b[ d] f[ b b,] }
+  | \tuplet 3/2 { r b[ cis] e[ b' b,] r a[ c] dis[ a' a,] }
 
   % 190
-  | \times 2/3 { r a[ dis] fis[ a a,] r g[ b] e[ g g,] }
-  | \times 2/3 { r f[ a] c[ f f,] r e[ g] cis[ e e,] }
-  | \times 2/3 { dis'[ e fis!] e[ dis cis] b[ c b] a[ g fis] } \tupletNum
+  | \tuplet 3/2 { r a[ dis] fis[ a a,] r g[ b] e[ g g,] }
+  | \tuplet 3/2 { r f[ a] c[ f f,] r e[ g] cis[ e e,] }
+  | \tuplet 3/2 { dis'[ e fis!] e[ dis cis] b[ c b] a[ g fis] }
   | e4 r r2
   | r2 r8 b'( b' g
   | fis e) b'( g fis e) c'( a
@@ -226,21 +224,21 @@ pianoRightPartIII = \relative b' {
   | c!( a c) r
   | r2 r8 f,,( f' d
   | c b) f'( d c b) a'( f)
-  | \times 2/3 { r g,([ c] e[ c g]) \noTupletNum r e'[( g] c[ g e]) }
-  | \times 2/3 { r d([ g] c[ g d]) r d[( g] b[ g d]) }
+  | \tuplet 3/2 { r g,([ c] e[ c g]) r e'[( g] c[ g e]) }
+  | \tuplet 3/2 { r d([ g] c[ g d]) r d[( g] b[ g d]) }
 
   % 210
-  | \times 2/3 { r d([ g] a[ g d]) r f[( a] d[ a f]) }
-  | \times 2/3 { r e([ a] d[ a e]) r e[( a] c[ a e]) }
-  | \times 2/3 { r e([ a] b[ a e]) r g[( b] e[ b g]) }
-  | \times 2/3 { r f([ c'] e[ c f,]) r f[( g] d'[ g, f]) }
-  | \times 2/3 { r e([ g] d'[ g, e]) r e[( a] c[ a e]) }
-  | \times 2/3 { r d([ a'] c[ a d,]) r d[( g] b[ g d]) }
-  | \times 2/3 { r c([ e] a[ e c]) r b[( e] g[ e b]) }
-  | \times 2/3 { fis'![ a g] fis[ e d] cis[ b a] g[ fis e] }
-  | \times 2/3 { fis[ a g] fis[ e d] } \change Staff=lower \stemUp
-  \times 2/3 { cis[ b a] g[ fis e] }
-  | \times 2/3 { fis[ e d] g[ fis e] a[ g fis] b[ a g] }
+  | \tuplet 3/2 { r d([ g] a[ g d]) r f[( a] d[ a f]) }
+  | \tuplet 3/2 { r e([ a] d[ a e]) r e[( a] c[ a e]) }
+  | \tuplet 3/2 { r e([ a] b[ a e]) r g[( b] e[ b g]) }
+  | \tuplet 3/2 { r f([ c'] e[ c f,]) r f[( g] d'[ g, f]) }
+  | \tuplet 3/2 { r e([ g] d'[ g, e]) r e[( a] c[ a e]) }
+  | \tuplet 3/2 { r d([ a'] c[ a d,]) r d[( g] b[ g d]) }
+  | \tuplet 3/2 { r c([ e] a[ e c]) r b[( e] g[ e b]) }
+  | \tuplet 3/2 { fis'![ a g] fis[ e d] cis[ b a] g[ fis e] }
+  | \tuplet 3/2 { fis[ a g] fis[ e d] } \change Staff=lower \stemUp
+  \tuplet 3/2 { cis[ b a] g[ fis e] }
+  | \tuplet 3/2 { fis[ e d] g[ fis e] a[ g fis] b[ a g] }
   \change Staff=upper \stemNeutral
 
   % 220
@@ -314,12 +312,11 @@ pianoRightPartIII = \relative b' {
   | R1*9
 
   % 280
-  | \times 2/3 { r8 d'[ c] b[ a g] \noTupletNum fis[ c' b] a[ g fis] }
-  | \times 2/3 { g[ d' c] b[ a g] fis[ c' b] a[ g fis] }
-  | \times 2/3 { g[ b d] c[ b a] g[ a g] f[ e dis] }
-  | \times 2/3 { e[ g f] e[ d! c] b[ a g] f[ e d] }
-  | \times 2/3 { e[ g f] e[ d c] \change Staff=lower \stemUp b[ a g] f[ e d] }
-  \tupletNum
+  | \tuplet 3/2 { r8 d'[ c] b[ a g] fis[ c' b] a[ g fis] }
+  | \tuplet 3/2 { g[ d' c] b[ a g] fis[ c' b] a[ g fis] }
+  | \tuplet 3/2 { g[ b d] c[ b a] g[ a g] f[ e dis] }
+  | \tuplet 3/2 { e[ g f] e[ d! c] b[ a g] f[ e d] }
+  | \tuplet 3/2 { e[ g f] e[ d c] \change Staff=lower \stemUp b[ a g] f[ e d] }
   | e4 \change Staff=upper \stemNeutral r r2
   | r8 e' g bes e g bes e
   | r16 d,, e fis g a b! c d e fis g a b! c d
@@ -405,9 +402,9 @@ pianoRightPartIII = \relative b' {
 
   % 350
   | r c!( c') a-. fis-. c-. a-. fis-.
-  | g4 \times 2/3 { g,8[( fis g] \noTupletNum a[ g a] b[ a b] }
-  | \times 2/3 { c[ b c] d[ c d] e[ d e] fis[ e fis] }
-  | \times 2/3 { g[ fis g] a[ g a] b[ a b] c[ b c] }
+  | g4 \tuplet 3/2 { g,8[( fis g] a[ g a] b[ a b] }
+  | \tuplet 3/2 { c[ b c] d[ c d] e[ d e] fis[ e fis] }
+  | \tuplet 3/2 { g[ fis g] a[ g a] b[ a b] c[ b c] }
   | d4) <d g b> r <d fis a>
   | <b d g> r r <d fis a>
   | <d g b> r r <d fis a>
@@ -427,10 +424,10 @@ pianoRightPartIII = \relative b' {
 pianoLeftPartIII = \relative g' {
   \key g \major
   \time 2/2
-  %\override Hairpin #'minimum-length = #5
+  %\override Hairpin.minimum-length = #5
   \noTupletBracket
 
-  \set tupletSpannerDuration = #(ly:make-moment 1 4)
+  \tupletSpan 4
   \partial 4
 
   r4 \clef violin
@@ -779,7 +776,7 @@ pianoDynamicsIII = {
   | s8 s8-\p s2.
   | \skip 1*17
   | s2. s4-\mf
-  | s2. \once \override DynamicText #'extra-offset = #'(0 . -0.1) s4-\ff
+  | s2. \once \override DynamicText.extra-offset = #'(0 . -0.1) s4-\ff
   | \skip 1*2
   | s8 s8-\f s2.
   | \skip 1*5

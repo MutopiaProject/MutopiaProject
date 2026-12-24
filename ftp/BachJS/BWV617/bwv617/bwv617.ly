@@ -1,4 +1,4 @@
-\version "2.10.33"
+\version "2.26.0"
 
 \header {
   mutopiacomposer = "BachJS"
@@ -15,16 +15,16 @@
   composer = "Johann Sebastian Bach"
   opus="BWV 617"
   footer = "Mutopia-2007/11/05-1100"
-  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-align { \small \line { Sheet music from \with-url #"http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url #"http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url #"http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
+  tagline = \markup { \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7) \box \center-column { \small \line { Sheet music from \with-url "http://www.MutopiaProject.org" \line { \teeny www. \hspace #-1.0 MutopiaProject \hspace #-1.0 \teeny .org \hspace #0.5 } • \hspace #0.5 \italic Free to download, with the \italic freedom to distribute, modify and perform. } \line { \small \line { Typeset using \with-url "http://www.LilyPond.org" \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org } by \maintainer \hspace #-1.0 . \hspace #0.5 Copyright © 2007. \hspace #0.5 Reference: \footer } } \line { \teeny \line { Licensed under the Creative Commons Attribution-ShareAlike 3.0 (Unported) License, for details see: \hspace #-0.5 \with-url "http://creativecommons.org/licenses/by-sa/3.0" http://creativecommons.org/licenses/by-sa/3.0 } } } }
 }
 
 \include "deutsch.ly"
 
 global = {
   \key a \minor
-  #(set-accidental-style 'default)
-  \override Score.MetronomeMark #'transparent = ##t
-  \override Score.BarNumber #'break-visibility = #all-invisible
+  \accidentalStyle default
+  \override Score.MetronomeMark.transparent = ##t
+  \override Score.BarNumber.break-visibility = #all-invisible
 }
 
 \paper {
@@ -40,16 +40,16 @@ global = {
 halsup        = { \stemUp \tieUp \slurUp }
 halsdown      = { \stemDown \tieDown \slurDown }
 halsneutral   = { \stemNeutral \tieNeutral }
-shifttiedown  = { \once \override Tie #'extra-offset = #'( 0 . -0.5 ) }
-shifttieup    = { \once \override Tie #'extra-offset = #'( 0 . 0.5 ) }
-stemslong     = { \override Stem #'details #'beamed-lengths = #'( 5 ) }
-stemsnormal   = { \revert Stem #'details #'beamed-lengths }
+shifttiedown  = { \once \override Tie.extra-offset = #'( 0 . -0.5 ) }
+shifttieup    = { \once \override Tie.extra-offset = #'( 0 . 0.5 ) }
+stemslong     = { \override Stem.details.beamed-lengths = #'( 5 ) }
+stemsnormal   = { \revert Stem.details.beamed-lengths }
 
 sopran = {
   \new Voice \relative c'' {
     \global
     \halsup
-    \compressMusic #'( 3 . 2 ) {
+    \scaleDurations #'( 3 . 2 ) {
       h2\rest c
       \repeat volta 2 {
         h4 c d e
@@ -77,17 +77,17 @@ sopran = {
       %% Takt 15 ==================================================
       d2\rest e
       d4 d d c
-      h2 c4 \times 4/3 d8 \times 2/3 e
+      h2 c4 \tuplet 3/4 d8 \tuplet 3/2 e
       f4 e e e
       dis2\trill
       <<
         \new Voice {
           \stemUp \tieUp \shifttieup e2~
-          \shifttieup \times 10/9 e4. \times 2/3 dis8 e2\fermata
+          \shifttieup \tuplet 9/10 e4. \tuplet 3/2 dis8 e2\fermata
         }
         \new Voice {
-          \stemDown \times 4/3 h8\rest \times 2/3 h~ \times 4/3 h \times 2/3 a
-          \stemUp \shiftOn \times 10/9 gis4. \times 2/3 fis8 e2
+          \stemDown \tuplet 3/4 h8\rest \tuplet 3/2 h~ \tuplet 3/4 h \tuplet 3/2 a
+          \stemUp \shiftOn \tuplet 9/10 gis4. \tuplet 3/2 fis8 e2
         }
       >>
     }
@@ -98,7 +98,7 @@ alt = {
   \new Voice \relative e' {
     \global
     \halsdown
-    \compressMusic #'( 3 . 2 ) {
+    \scaleDurations #'( 3 . 2 ) {
       e2\rest e
       \repeat volta 2 {
         e4 e g g
@@ -124,13 +124,13 @@ alt = {
       e4 e e e
       fis4 e e e\rest
       %% Takt 15 ==================================================
-      g2\rest \times 4/3 h8 \times 2/3 b \times 4/3 a \times 2/3 g
+      g2\rest \tuplet 3/4 h8 \tuplet 3/2 b \tuplet 3/4 a \tuplet 3/2 g
       f4 f e e
       fis4 e e e\rest
       e4\rest e8 fis g4 fis
       fis2 \shifttiedown e~
       %% Takt 20 ==================================================
-      \dotsDown \times 10/9 e4. \times 2/3 a8 gis!2
+      \dotsDown \tuplet 9/10 e4. \tuplet 3/2 a8 gis!2
     }
   }
 }
@@ -138,11 +138,7 @@ alt = {
 tenor = {
   \new Voice \relative h' {
     \global
-    %#(set-time-signature 24 16 '(6 6 6 6))
-    #(override-auto-beam-setting '(end * * * *) 6 16)
-    #(override-auto-beam-setting '(end * * * *) 12 16)
-    #(override-auto-beam-setting '(end * * * *) 18 16)
-    #(override-auto-beam-setting '(end * * * *) 24 16)
+    %\time 6,6,6,6 24/16
     r16 h a gis a e c f e d e c \clef "bass" a d c h c a e h' a gis a dis,
     \repeat volta 2 {
       gis a h c d e a, h c d e f \clef "treble" h, c d e f g c, d e f g a
@@ -181,7 +177,7 @@ tenor = {
 right = {
   \clef treble
   \time 6/4
-  \set Staff.timeSignatureFraction = #'(4 . 4)
+  \set Staff.timeSignature = #'(4 . 4)
   <<
     \alt
     \sopran
@@ -189,7 +185,7 @@ right = {
 }
 
 left = {
-  \set Staff.timeSignatureFraction = #'(24 . 16)
+  \set Staff.timeSignature = #'(24 . 16)
   \clef treble \tenor
 }
 
@@ -197,11 +193,7 @@ pedal = {
   \global
   \clef "bass"
   \relative a {
-    #(set-time-signature 12 8 '(3 3 3 3))
-    #(override-auto-beam-setting '(end * * * *) 6 16)
-    #(override-auto-beam-setting '(end * * * *) 12 16)
-    #(override-auto-beam-setting '(end * * * *) 18 16)
-    #(override-auto-beam-setting '(end * * * *) 24 16)
+    \time 3,3,3,3 12/8
     a8 a, a'~ a a, a'~ a a, a'~ a a, a'
     \repeat volta 2 {
       e gis e a a, a' g h g c c, c'
@@ -212,7 +204,7 @@ pedal = {
     }
     \alternative {
       {
-        e e, e'~ e e, e'~ e e, e'~ gis, gis' e
+        e e, e'~ e e, e'~ e e, e' gis, gis' e
         a8 a, a'~ a a, a'~ a a, a'~ a a, a'
       }
       {
@@ -222,18 +214,18 @@ pedal = {
     e e, e'~ e e, e' a a, a'~ a a, g'!
     %% Takt 10 ==================================================
     fis a fis d' d, fis g g, g'~ g g, g'~
-    g g, g'~ e g e a a, a' d, fis d
+    g g, g' e g e a a, a' d, fis d
     g g, g'~ g g, g'~ g g, g'~  \stemUp g g, a'
     \stemNeutral gis h e, a a, a' e gis! e a a, a'
     dis, fis dis e e, e' a a, a'~ a a, a'~
     %% Takt 15 ==================================================
-    a a, a'~ a a, a'~ a a, a'~ a a, a'~
+    a a, a'~ a a, a'~ a a, a'~ a a, a'
     h, d h a' a, a' gis h e, a a, a'
     dis, fis dis e e, e' a a, a'~ a a, a'~
     a a, a'~ a a, a' ais ais, ais' fis ais fis
     h8 h, h' a! c fis, gis e gis c, e a,
     %% Takt 20 ==================================================
-    \times 6/4 e'2 \times 6/4 e,_\fermata
+    \tuplet 4/6 e'2 \tuplet 4/6 e,_\fermata
   }
 }
 
@@ -281,9 +273,6 @@ pedal = {
     >>
   }
   \midi {
-    \context {
-      \Score
-      tempoWholesPerMinute = #(ly:make-moment 56 4)
-    }
+    \tempo 4 = 56
   }
 }

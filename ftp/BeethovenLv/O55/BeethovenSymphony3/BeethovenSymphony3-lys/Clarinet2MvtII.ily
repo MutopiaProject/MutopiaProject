@@ -1,4 +1,4 @@
-\version "2.12.2"
+\version "2.26.0"
 
 \include "defs.ily"
 
@@ -13,7 +13,7 @@ clarinetTwoMvtII = \relative c'
   a(\< f\> e)\! r |
   e4 r |
   g8 r r4 |
-  \override DynamicTextSpanner #'dash-period = #-1.0
+  \override DynamicTextSpanner.style = #'none
   \dimTextDecresc
   r8 g(\> f e) |
   f8\p f16. f32 f8 r |
@@ -126,7 +126,7 @@ clarinetTwoMvtII = \relative c'
   g8 g(\> f e) |
   f8\p f16. f32 f8 r |
   R2*4 |
-  c'4\p bes8 a~ |
+  c'4\p( bes8 a) |
   \dimHairpin
   gis4\< d\sf\> |
   cis8\p r r4 |

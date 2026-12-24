@@ -1,23 +1,18 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
-stemExtend = \once \override Stem #'length = #22
-noFlag = \once \override Stem #'flag-style = #'no-flag
+stemExtend = \once \override Stem.length = #22
+noFlag = \once \override Flag.style = #'no-flag
 afterGraceFraction = #(cons 1 2)
 
 pianoRightPartIII = \relative b' {
   \key g \major
   \time 2/4
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
 
-  \override Score.RehearsalMark
-  #'break-visibility = #begin-of-line-invisible
-
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 32 * *) 1 4 'Staff)
+  \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
 
   \repeat volta 2 {
     b8-.-3 \afterGrace { b(-\trill_2 } { a16[ b] } d4)
@@ -117,14 +112,14 @@ pianoRightPartIII = \relative b' {
   }
 
   \repeat volta 2 {
-    | \times 2/3 { d16[-.-2 f-.-3 a]-.-1 \noTupletNum d[-.-2 e-. f]-. e[-\prall dis e] e,[ fis gis] }
+    | \tuplet 3/2 { d16[-.-2 f-.-3 a]-.-1 d[-.-2 e-. f]-. e[-\prall dis e] e,[ fis gis] }
     | a4 r
-    | \times 2/3 { c,16[-.-2 es-.-3 g]-.-1 c[-. d-. es]-. d[-\prall cis d] d,[ e fis] }
+    | \tuplet 3/2 { c,16[-.-2 es-.-3 g]-.-1 c[-. d-. es]-. d[-\prall cis d] d,[ e fis] }
     | g4 r
-    | r4 \times 2/3 { e16[(->-1 fis g)] g[-.-2 g-.-1 g]-.-2 }
-    | \afterGrace { g8(-\trill } { fis16[ g]) } r8 \times 2/3 { b16[(-4 a g)] g[-.-1 g-.-2 g]-.-1 }
-    | \times 2/3 { e'[( b c] e[) d-. c]-. b[-. c-. b]-. \acciaccatura b8-3 a16[(-. g-. fis])-.-2 }
-    | <a, c d fis>4_(^5 <b d g>8_)_2 r \tupletNum
+    | r4 \tuplet 3/2 { e16[(->-1 fis g)] g[-.-2 g-.-1 g]-.-2 }
+    | \afterGrace { g8(-\trill } { fis16[ g]) } r8 \tuplet 3/2 { b16[(-4 a g)] g[-.-1 g-.-2 g]-.-1 }
+    | \tuplet 3/2 { e'[( b c] e[) d-. c]-. b[-. c-. b]-. \acciaccatura b8-3 a16[(-. g-. fis])-.-2 }
+    | <a, c d fis>4_(^5 <b d g>8_)_2 r
   }
 
   \break
@@ -150,7 +145,7 @@ pianoRightPartIII = \relative b' {
     | r e'(-1 g e c' g e' c) r g'(-5 e g c, e g, c)
     | r d,(-1 g d b' g d' b) r g'(-5 d g b, d g, b)
     | r e,(-1 c'-4 a) r e( e' c) r d,( d' b) r d,( c' a)
-    | r \set Staff = lower g,(-1 b g \set Staff = upper d' b g' d b' g d' b g'8)
+    | r \change Staff = lower g,(-1 b g \change Staff = upper d' b g' d b' g d' b g'8)
   }
 
   \key g \minor
@@ -214,7 +209,7 @@ pianoRightPartIII = \relative b' {
     | c,,8.[^5 r32 \lbcOne c128(^1 d es fis] g!16)[ r32 \lbcTwo d128(^1 e fis g]
     a16)[ r32 \lbcTwo e128(^1 fis g a]
     | b64[) \stemUp \change Staff=lower g,,^1-. a-. b-. c^1-. d-. e-. fis]-.
-    \times 16/15 { g128[(^1 a b \change Staff=upper c^1 d e fis g^1 a b c^1 d es e^1 f])^2 }
+    \tuplet 15/16 { g128[(^1 a b \change Staff=upper c^1 d e fis g^1 a b c^1 d es e^1 f])^2 }
     \stemNeutral \oneVoice fis8(^3 g16)^4 r32 g^5
     | dis16[(^2 e8 \grace { fis32[ e dis e] } e'16] ~ e32) d!-. c-. b-. a-. g^3-. fis-. e-.
     | cis16[(^2 d!8 \grace { e32[ d cis d] } d'16] ~ d32[) ais64(^2 c!] b32[) fis64(^2 a!] g32[)
@@ -279,7 +274,7 @@ pianoRightPartIII = \relative b' {
   | b8) r d r
   | b r r4
 
-  \mark \markup { \musicglyph #"scripts.ufermata" }
+  \mark \markup { \musicglyph "scripts.ufermata" }
   \bar "|."
 }
 
@@ -290,11 +285,7 @@ pianoLeftPartIII = \relative g {
   \clef bass
   \time 2/4
   \noTupletBracket
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
-
-  #(revert-auto-beam-setting '(end * * 2 4) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 16 * *) 1 4 'Staff)
-  #(override-auto-beam-setting '(end 1 32 * *) 1 4 'Staff)
+  \tupletSpan 8
 
   \repeat volta 2 {
     g8-3 d' fis, d'
@@ -384,16 +375,16 @@ pianoLeftPartIII = \relative g {
   }
 
   \repeat volta 2 {
-    | \times 2/3 {
-      <d d'>16[-. f'-.-4 a]-. \noTupletNum
+    | \tuplet 3/2 {
+      <d d'>16[-. f'-.-4 a]-.
       d[-. e-.-2 f]-. e[-\prall dis e]-1 e,[ fis-3 gis]
     }
     | <a, a'>4 r
-    | \times 2/3 { <c, c'>16[-. es'-.-4 g]-. c[-. d-.-2 es]-. d[-\prall cis d]-1 d,[ e-3 fis] }
+    | \tuplet 3/2 { <c, c'>16[-. es'-.-4 g]-. c[-. d-.-2 es]-. d[-\prall cis d]-1 d,[ e-3 fis] }
     | <g, g'>4 r
     | << { r8 e'[( g c,]) | r d[( g b,]) } \\ { c2_4 | b } >>
     | r8 c[-4 d d]-2
-    | g[ d] g, r \tupletNum
+    | g[ d] g, r
   }
 
   % Var. III
@@ -425,34 +416,34 @@ pianoLeftPartIII = \relative g {
   \key g \minor
 
   \repeat volta 2 {
-    | \times 2/3 {
+    | \tuplet 3/2 {
       g'16[-5-. bes-4-. d]-. g[-. bes-2-. g-2]-.
-      \noTupletNum fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-.
+      fis,[-5-. a-4-. d]-. fis[-. a-2-. fis]-1-.
     }
-    | \times 2/3 { es,[-. g-. bes]-. es[-. g-. es]-4-. d,[-. f-. bes]-. d[-. f-. d]-1-. }
-    | \times 2/3 { c,[-. es-. a]-. c[-. es-. c]-. es,[-4-. a-. c]-. es[-2-. g-1-. es]-. }
-    | \times 2/3 { d,[-5-. g-3-. bes]-. d[-. g-3-. bes]-. d[-. c-. bes]-. a[-1-. g-. fis]-. }
-    | \times 2/3 { g,[-. bes-. d]-. g[-. bes-. g]-. f,![-. a-. d]-. f![-. a-. f]-. }
-    | \times 2/3 { e,[-. g-. cis]-. e[-. g-. e]-. d,[-. f-. a]-. d[-. f-. d]-. }
-    | \times 2/3 { g,[(-5 bes g'] gis,[-5 b gis'] a,[ d a'] a,[ cis a')] }
-    | \times 2/3 { d,,[-5-. f-4-. a]-. d[-. f-4-. a]-. } d8-. r
+    | \tuplet 3/2 { es,[-. g-. bes]-. es[-. g-. es]-4-. d,[-. f-. bes]-. d[-. f-. d]-1-. }
+    | \tuplet 3/2 { c,[-. es-. a]-. c[-. es-. c]-. es,[-4-. a-. c]-. es[-2-. g-1-. es]-. }
+    | \tuplet 3/2 { d,[-5-. g-3-. bes]-. d[-. g-3-. bes]-. d[-. c-. bes]-. a[-1-. g-. fis]-. }
+    | \tuplet 3/2 { g,[-. bes-. d]-. g[-. bes-. g]-. f,![-. a-. d]-. f![-. a-. f]-. }
+    | \tuplet 3/2 { e,[-. g-. cis]-. e[-. g-. e]-. d,[-. f-. a]-. d[-. f-. d]-. }
+    | \tuplet 3/2 { g,[(-5 bes g'] gis,[-5 b gis'] a,[ d a'] a,[ cis a')] }
+    | \tuplet 3/2 { d,,[-5-. f-4-. a]-. d[-. f-4-. a]-. } d8-. r
   }
 
   \repeat volta 2 {
-    | \times 2/3 { d,16[-5-. fis-. a]-2-. d[-. cis-4-. d]-. es[-. f!-. es]-. d[-. es-. d]-1-. }
-    | \times 2/3 { c![-. d-. c]-. bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. a-1-. g]-. }
-    | \times 2/3 { fis[-. a-2-. c]-. es[-2-. f!-. es]-. d[-. es-. d]-1-. c[-. d-. c]-. }
-    | \times 2/3 { bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. as-3-.( g]-1-. f![-. es-. d]-.) }
-    | \stemDown \times 2/3 {
+    | \tuplet 3/2 { d,16[-5-. fis-. a]-2-. d[-. cis-4-. d]-. es[-. f!-. es]-. d[-. es-. d]-1-. }
+    | \tuplet 3/2 { c![-. d-. c]-. bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. a-1-. g]-. }
+    | \tuplet 3/2 { fis[-. a-2-. c]-. es[-2-. f!-. es]-. d[-. es-. d]-1-. c[-. d-. c]-. }
+    | \tuplet 3/2 { bes[-. c-1-. bes]-. a[-. bes-. a]-. g[-. as-3-.( g]-1-. f![-. es-. d]-.) }
+    | \stemDown \tuplet 3/2 {
       c[-5-. es-4-. g]-. c[-. \change Staff=upper es-3-. fis]-.
       g[-. es-2-. \change Staff=lower c]-. g[-1-. es-2-. c]-.
     }
-    | \times 2/3 {
+    | \tuplet 3/2 {
       bes[-. d-4-. g]-. bes[-. \change Staff=upper d-4-. fis]-.
       g[-. d-2-. \change Staff=lower bes]-. g[-1-. d-2-. bes]-.
     } \stemNeutral
-    | \times 2/3 { c[(-3 es a]) c,,[(-5 es a] d,[-5 g bes] d,[ fis a]) }
-    | \times 2/3 { g,[-5-. bes-4-. d]-. g[-. bes-4-. d]-. } g8-. r \tupletNum
+    | \tuplet 3/2 { c[(-3 es a]) c,,[(-5 es a] d,[-5 g bes] d,[ fis a]) }
+    | \tuplet 3/2 { g,[-5-. bes-4-. d]-. g[-. bes-4-. d]-. } g8-. r
   }
 
   % Var. V

@@ -1,11 +1,11 @@
 % -*- mode: LilyPond; coding: utf-8; -*-
 
-\version "2.6.0"
+\version "2.26.0"
 
 markingsIII = {
   \time 2/4
 
-  \override Voice.TextScript #'extra-offset = #'(-6.0 . 2.25)
+  \override Voice.TextScript.extra-offset = #'(-6.0 . 2.25)
   s2*16
 
   s2^\markup { \large { \bold "Var. I." } }
