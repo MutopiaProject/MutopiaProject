@@ -137,7 +137,6 @@ markingsIII =  {
   \skip 2.*15
 
   s2
-  \once \override TextScript.extra-offset = #'(-8 . 4)
   s4^ \markup{\large "Trio."}
 }
 
