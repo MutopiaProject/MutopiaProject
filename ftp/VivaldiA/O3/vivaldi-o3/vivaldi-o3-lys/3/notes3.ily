@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 3/8 \key g \major s4.*152 \bar "|."}
-incmidi = "midi3.ily"
+incmidi = "3/midi3.ily"
 
 tuttiAI = \relative c''' {
   \repeat volta 2 {

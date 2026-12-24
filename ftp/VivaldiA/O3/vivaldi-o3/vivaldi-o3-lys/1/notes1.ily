@@ -1,7 +1,7 @@
 \version "2.18.0"
 
 pMarkings = {\tempo "Allegro" \time 4/4 \key d \major s1*85 \bar "||"}
-incmidi = "midi1.ily"
+incmidi = "1/midi1.ily"
 
 violinI = \relative c''' {
   a4_"Solo" r8 a8 d d d d |
