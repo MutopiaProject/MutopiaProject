@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-22 15:35-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -3747,57 +3747,46 @@ msgstr ""
 #. type: item
 #: layout.texi:31
 #, no-wrap
-msgid "unfinished/"
-msgstr ""
-
-#. type: table
-#: layout.texi:33
-msgid "Archives of pieces that are not finished."
-msgstr "未完成乐曲的压缩包。"
-
-#. type: item
-#: layout.texi:34
-#, no-wrap
 msgid "cc-rdfs/"
 msgstr ""
 
 #. type: table
-#: layout.texi:36
+#: layout.texi:33
 msgid "RDF descriptions of the Creative Commons licenses of the pieces."
 msgstr "乐曲所用知识共享（Creative Commons）许可证的 RDF 描述。"
 
 #. type: item
-#: layout.texi:37
+#: layout.texi:34
 #, no-wrap
 msgid "Makefile"
 msgstr ""
 
 #. type: itemx
-#: layout.texi:38
+#: layout.texi:35
 #, no-wrap
 msgid "ftp/ftp.mk"
 msgstr ""
 
 #. type: itemx
-#: layout.texi:39
+#: layout.texi:36
 #, no-wrap
 msgid "collections/collections.mk"
 msgstr ""
 
 #. type: itemx
-#: layout.texi:40
+#: layout.texi:37
 #, no-wrap
 msgid "site/"
 msgstr ""
 
 #. type: itemx
-#: layout.texi:41
+#: layout.texi:38
 #, no-wrap
 msgid "build-aux/"
 msgstr ""
 
 #. type: table
-#: layout.texi:44
+#: layout.texi:41
 msgid ""
 "The build (@pxref{Building}).  Its auxiliary scripts are in @file{build-"
 "aux/}, the name that GNU packages give that directory."
@@ -3806,40 +3795,43 @@ msgstr ""
 "使用这个目录名。"
 
 #. type: item
-#: layout.texi:45
+#: layout.texi:42
 #, no-wrap
 msgid "flake.nix"
 msgstr ""
 
 #. type: itemx
-#: layout.texi:46
+#: layout.texi:43
 #, no-wrap
 msgid "flake/"
 msgstr ""
 
 #. type: table
-#: layout.texi:48
+#: layout.texi:45
 msgid "The Nix flake (@pxref{Development})."
 msgstr "Nix flake（参见@ref{开发}）。"
 
 #. type: item
-#: layout.texi:49
+#: layout.texi:46
 #, no-wrap
 msgid "doc/"
 msgstr ""
 
 #. type: table
-#: layout.texi:51
+#: layout.texi:48
 msgid "This manual (@pxref{Manual})."
 msgstr "本手册（参见@ref{构建手册}）。"
 
 #. type: item
-#: layout.texi:52
+#: layout.texi:49
 #, no-wrap
 msgid ".github/workflows/"
 msgstr ""
 
 #. type: table
-#: layout.texi:54
+#: layout.texi:51
 msgid "The configuration of CI."
 msgstr "CI 的配置。"
+
+#~ msgid "Archives of pieces that are not finished."
+#~ msgstr "未完成乐曲的压缩包。"
