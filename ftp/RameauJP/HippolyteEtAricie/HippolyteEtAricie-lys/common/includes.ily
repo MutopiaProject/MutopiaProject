@@ -107,13 +107,12 @@
 
 #(define-public (include-score parser name)
    (collect-music-for-book
-    parser
     (make-music 'Music
                 'page-marker #t
                 'page-label (string->symbol name)))
    (parameterize ((*current-piece* name))
      (ly:parser-parse-string
-      (ly:parser-clone parser)
+      (ly:parser-clone)
       (format #f "\\include \"~a\""
               (include-pathname "score")))))
 
@@ -122,40 +121,40 @@
 %%%
 
 global =
-#(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a~a" (*current-opus*) (*current-piece*))))
-          (global-music (ly:parser-lookup parser global-symbol))
-          (start-overrides (ly:parser-lookup parser 'staffStart)))
+#(define-music-function () ()
+   (let* ((global-symbol (string->symbol (format #f "global~a~a" (*current-opus*) (*current-piece*))))
+          (global-music (ly:parser-lookup global-symbol))
+          (start-overrides (ly:parser-lookup 'staffStart)))
      (if (not (ly:music? global-music))
          (let* ((global-file (include-pathname "global")))
            (if (not (ly:music? start-overrides))
                (set! start-overrides (make-music 'Music)))
            (set! global-music #{ \notemode { $start-overrides \include $global-file } #})
-           (ly:parser-define! parser global-symbol global-music)))
+           (ly:parser-define! global-symbol global-music)))
      (ly:music-deep-copy global-music)))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \figuremode { \include $include-file } #}))
 
 setComposer =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (*current-composer* name)
    (make-music 'Music 'void #t))
 
 setCategory =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)$" name)))
      (if match
          (begin ;; composer/category
@@ -166,7 +165,7 @@ setCategory =
    (make-music 'Music 'void #t))
 
 setOpus =
-#(define-music-function (parser location name) (string?)
+#(define-music-function (name) (string?)
    (let ((match (string-match "^(.*)/(.*)/(.*)$" name)))
      (if match
          (begin ;; composet/category/opus
@@ -183,6 +182,6 @@ setOpus =
    (make-music 'Music 'void #t))
 
 includeScore =
-#(define-music-function (parser location name) (string?)
-   (include-score parser name)
+#(define-music-function (name) (string?)
+   (include-score (*parser*) name)
    (make-music 'Music 'void #t))

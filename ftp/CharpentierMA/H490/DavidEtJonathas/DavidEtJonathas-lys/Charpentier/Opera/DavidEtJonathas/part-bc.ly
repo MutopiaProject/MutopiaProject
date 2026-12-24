@@ -17,7 +17,7 @@
         Louis le Grand le XXV. fevrier 1688.
       }
       Recueilli par Philidor Laisné en 1690.
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF39618321"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF39618321"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
     \hspace #1
@@ -29,7 +29,7 @@
         le XXVIII. février
       }
       Collège de Louis-le-Grand (Paris).
-      \with-url #"http://gallica.bnf.fr/notice?N=FRBNF33336938"
+      \with-url "http://gallica.bnf.fr/notice?N=FRBNF33336938"
       \tiny \typewriter "http://gallica.bnf.fr"
     }
   }
@@ -50,7 +50,6 @@
                                   (#:notes "basse" #:clef "bass" #:score-template "score-basse-continue")))
 
 \layout {
-  \context { \Score \override VerticalAlignment #'max-stretch = ##f }
   \context { \Staff \consists "Page_turn_engraver" }
 }
 \paper { #(define page-breaking ly:page-turn-breaking) }
@@ -66,7 +65,7 @@
   \pageBreak
 
   %% Table of contents
-  \markuplines \table-of-contents
+  \markuplist \table-of-contents
 }
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%% Prologue

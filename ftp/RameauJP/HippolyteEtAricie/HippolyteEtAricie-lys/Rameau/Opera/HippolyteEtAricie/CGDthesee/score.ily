@@ -27,10 +27,10 @@
       \global \includeNotes "thesee"
     >> \includeLyrics "paroles"
     \new Staff <<
-      \instrumentName \markup \center-align { Clavecin "Basses de violon" }
+      \instrumentName \markup \center-column { Clavecin "Basses de violon" }
       \global \includeNotes "basse"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }

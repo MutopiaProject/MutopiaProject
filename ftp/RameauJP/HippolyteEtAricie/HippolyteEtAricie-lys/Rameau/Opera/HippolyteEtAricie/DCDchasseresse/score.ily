@@ -9,12 +9,12 @@
       \global \includeNotes "chasseresse"
     >> \includeLyrics "paroles"
     \new Staff <<
-      \instrumentName \markup \center-align {
+      \instrumentName \markup \center-column {
         "Un basson" "Basse continue"
       }
       \global \includeNotes "basse"
     >>
   >>
   \layout { indent=\largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 144 4) } }
+  \midi { \tempo 4 = 144 }
 }

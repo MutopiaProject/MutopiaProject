@@ -11,7 +11,7 @@
       Jean-Philippe Rameau, \italic { Hippolyte et Aricie, }
       tragédie en cinq actes, livret de Simon-Joseph Pellegrin.
     }
-    \with-url #"http://www.bibliotheques.versailles.fr"
+    \with-url "http://www.bibliotheques.versailles.fr"
     \tiny \typewriter "http://www.bibliotheques.versailles.fr"
   }
 }
@@ -31,7 +31,7 @@
 \pageBreak
 
 %%% Table of contents
-\markuplines \table-of-contents
+\markuplist \table-of-contents
 \pageBreak
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -311,7 +311,7 @@
 \pieceToc \markup { Hippolyte, Aricie }
 \includeScore "DBAhippolyteAricie"
 \pieceToc \markup { Hippolyte, Aricie : \italic { Nous allons nous jurer une immortelle foi } }
-\includeScore "DBBhippolytearicie"
+\includeScore "DBBhippolyteAricie"
 \pieceTocTitle "Annonce"
 \includeScore "DBCannonce"
 \pieceToc \markup { Hippolyte }

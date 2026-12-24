@@ -7,7 +7,7 @@
   s1.*43
   \tag #'didascalies {
     s1
-    \once \override Staff.TextScript #'self-alignment-X = #RIGHT
+    \once \override Staff.TextScript.self-alignment-X = #RIGHT
     s2^\markup \right-align \line \italic { Samuel disparaît }
   }
 >> \bar "|."
