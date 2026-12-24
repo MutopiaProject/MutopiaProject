@@ -427,8 +427,8 @@ breaking =
       \context Staff = "up"
       <<
         \set Staff.midiInstrument = #"acoustic grand"
-        \context Voice = VA { \voiceOne \override Fingering #'avoid-slur = #'none \topmain }
-        \context Voice = VB { \voiceTwo \override Fingering #'avoid-slur = #'none \topsecondary }
+        \context Voice = VA { \voiceOne \topmain }
+        \context Voice = VB { \voiceTwo \topsecondary }
       >>
       \context Staff = "down"
       <<

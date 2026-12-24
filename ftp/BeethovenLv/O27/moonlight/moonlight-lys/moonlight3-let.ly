@@ -69,11 +69,6 @@ revertTuplet =
   \revert TupletBracket #'bracket-visibility
 }
 
-noAvoid =
-{
-  \once \override Fingering #'avoid-slur = #'none
-}
-
 pedalShift = #(define-music-function (parser location shift) (pair?)
                 #{
                   \once \override Staff.SustainPedal #'extra-offset = $shift
@@ -296,7 +291,7 @@ topmain =  \relative c'
 
   %end of page 7
 
-  r4-\p gis'2-5-( \noAvoid e8._4 cis16-) |						%117
+  r4-\p gis'2-5-( e8._4 cis16-) |						%117
   \grace { bis16-[-( cis dis-)-] } cis4-( bis-) ~ bis8 bis-( gis'8. bis,16-) |
   dis4-3-( cis-) ~ cis8 cis-( gis'8. cis,16-) |
   e4-3-( dis-) ~ dis8 \moveFingering #'(-1.3 . -5.3) dis-2-( \moveFingering #'(-1.3 . -4.1) gis8.-4 \moveFingering #'(-1.3 . -5.8) dis16-2-) |
@@ -411,8 +406,6 @@ topmain =  \relative c'
   <e e,>4-( <dis dis,>-4-) ~ <dis dis,>8 <dis dis,>-4-( <gis gis,>8.-5 <dis dis,>16-4-) |
   <fis fis,>8-5-(_\markup {\italic "cresc."} <e e,>-) <cis' cis,>-. <e, e,>-.
   <fis fis,>-( <eis eis,>-) <cis' cis,>-. <eis, eis,>-. |
-
-  \override Fingering #'avoid-slur = #'none
 
   <gis gis,>-( \moveFingering #'(0 . 0.6) <fis fis,>-4-) <cis' cis,>-. <fis, fis,>-.
   <a a,>-( \moveFingering #'(0 . 0.6) <gis gis,>-4-) <cis cis,>-. <gis gis,>-. |				%177
@@ -842,8 +835,6 @@ bottom =  \relative c {
 
   \slurDown
   <cis gis cis,> e-5-(-[ gis cis-] e gis,-5 cis e \clef treble gis cis,-5 e gis cis e,-5 gis cis-) |	%197
-
-  \override Fingering #'avoid-slur = #'none
 
   \moveFingering #'(0 . 3) e_1-( cis gis e \moveFingering #'(0 . 2) cis'_1 gis e cis \clef bass gis'-1 e cis gis e'-1 cis gis e-) |
   \slurDown cis'-1-( gis e cis \moveFingering #'(0 . 3) gis'_1 e cis gis \stemDown \moveFingering #'(-1.3 . -2) e'-1 cis gis e \moveFingering #'(-1.4 . -3) cis'-1 gis e gis-) \slurNeutral |

@@ -319,11 +319,11 @@ bottom =  \relative c {
     \new PianoStaff <<
       \context Staff = "up" <<
         \set Staff.midiInstrument = #"acoustic grand"
-        \context Voice = "main" { \override Fingering #'avoid-slur = #'none \top }
+        \context Voice = "main" { \top }
       >>
       \context Staff = "down" <<
         \set Staff.midiInstrument = #"acoustic grand"
-        \override Fingering #'avoid-slur = #'none \bottom
+        \bottom
       >>
     >>
 
