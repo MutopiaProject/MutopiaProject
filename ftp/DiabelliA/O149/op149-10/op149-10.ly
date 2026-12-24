@@ -180,8 +180,8 @@ secondoUp =  {
   \relative c' {
     \accidentalStyle "modern"
     \repeat volta 2 {
-      g2-1^^ b-2^^
-      d-3^^ <g, d'-3 f-5>
+      g2-1-^ b-2-^
+      d-3-^ <g, d'-3 f-5>
       <g c e-4>4 <g c e> <a c d-3 fis-5> <a c d fis>
       <b d-2 g-5> <b d g> <b d g> <b d g>
       c8(-1 d-2 fis-4 d) b(-1 d-2 g-5 d)
