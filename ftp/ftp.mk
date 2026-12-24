@@ -7,10 +7,11 @@
 # the target: it depends only on the stamp that build-aux/list-pieces.sh
 # writes from the hashes of the files of the piece, so a piece is engraved
 # again exactly when its files, LilyPond, the engraving scripts,
-# catalog/composers.ily, catalog/schema.scm, catalog/footer.ily, or the
-# names of its composers in the catalog change.  A piece that LilyPond
-# fails on is recorded as failed in its metadata and the build goes on;
-# "make check-pieces" lists the failures.
+# catalog/composers.ily, catalog/typesetters.ily, catalog/schema.scm,
+# catalog/footer.ily, or the names of its composers or typesetters in the
+# catalog change.  A piece that LilyPond fails on is recorded as failed in
+# its metadata and the build goes on; "make check-pieces" lists the
+# failures.
 
 # Only these pieces and the pieces under these directories, such as
 # ftp/BachJS, or every piece when empty or ftp
@@ -21,12 +22,14 @@ META := $(BUILD)/meta
 LOGS := $(BUILD)/logs
 LY := $(BUILD)/ly
 
-# Stop before engraving when catalog/composers.scm, which LilyPond loads
-# for every score, does not load, since every piece would then fail and
-# keep its failure until its own stamp changed
-$(shell guile --no-auto-compile -l catalog/schema.scm -l catalog/composers.scm -c '' >&2)
+# Stop before engraving when catalog/composers.scm or
+# catalog/typesetters.scm, which LilyPond loads for every score, does not
+# load, since every piece would then fail and keep its failure until its
+# own stamp changed
+$(shell guile --no-auto-compile -l catalog/schema.scm -l catalog/composers.scm \
+	-l catalog/typesetters.scm -c '' >&2)
 ifneq ($(.SHELLSTATUS),0)
-$(error catalog/composers.scm does not load)
+$(error catalog/composers.scm or catalog/typesetters.scm does not load)
 endif
 
 # Every piece of the shard, refreshing the stamps on each run of make,

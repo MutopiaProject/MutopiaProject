@@ -37,6 +37,18 @@
 # that the source compiles without the catalog.  The piece fails when the
 # catalog lacks such a key, or when no file has such a line for it.
 #
+# For every piece, LilyPond also includes catalog/typesetters.ily before
+# each score, which gives the maintainer field of each header the names of
+# the typesetters whose keys its mutopiamaintainer field holds, from
+# catalog/typesetters.scm, unless a maintainer field that the piece sets
+# takes their place.  The piece fails when a file of the piece sets
+# mutopiamaintainer to anything but a string that closes on the same line
+# before any %, or to a key that the catalog lacks, with no % before the
+# field on its line.  In the published source, each
+# mutopiamaintainer = "KEYS" with no % before it on its line, on a line of
+# its own or not, becomes maintainer = "NAMES", with the names that the
+# scores print, so that the source compiles without the catalog.
+#
 # For every piece, LilyPond also includes catalog/footer.ily before each
 # score, which gives a header that sets no tagline of its own the footer
 # of the Mutopia Project, made from its fields.  Each score file of the
@@ -104,8 +116,9 @@ epoch=315532800
 # Time zone of the times that zip records, the same on every machine
 export TZ=UTC
 
-# Full path of catalog/, from which LilyPond includes composers.ily and
-# footer.ily in the directory of a score
+# Full path of catalog/, from which LilyPond includes composers.ily,
+# typesetters.ily, and footer.ily in the directory of a score, and from
+# which Guile loads the catalog of typesetters to check their keys
 catalog=$PWD/catalog
 
 # Header fields that the site reads, which prefers a field mutopiaX to X
@@ -228,6 +241,44 @@ header_text=$(
 EOF
 )
 
+# Guile, run in catalog/, loads schema.scm and typesetters.scm there,
+# reads the text of mutopiamaintainer fields from standard input, one on
+# each line, and prints each field whose keys the catalog has, a tab, and
+# the names of its typesetters as the scores print them, quoted for a
+# LilyPond string.  For each key that the catalog lacks, it prints a
+# message to standard error, and it then fails.  The ports are UTF-8
+# whatever the locale, which the build sandbox of Nix lacks.
+typesetter_names=$(
+  cat <<'EOF'
+(use-modules (ice-9 rdelim))
+(primitive-load "schema.scm")
+(primitive-load "typesetters.scm")
+(for-each (lambda (port) (set-port-encoding! port "UTF-8"))
+          (list (current-input-port) (current-output-port) (current-error-port)))
+(define (lilypond-string text)
+  (string-append
+   "\""
+   (string-concatenate
+    (map (lambda (char)
+           (if (memv char '(#\\ #\")) (string #\\ char) (string char)))
+         (string->list text)))
+   "\""))
+(let loop ((line (read-line)) (ok #t))
+  (cond ((eof-object? line) (exit ok))
+        ((score-typesetters line)
+         => (lambda (names)
+              (format #t "~a\t~a~%" line (lilypond-string names))
+              (loop (read-line) ok)))
+        (else
+         (for-each (lambda (key)
+                     (format (current-error-port)
+                             "mutopiamaintainer = ~s: catalog/typesetters.scm has no key ~s~%"
+                             line key))
+                   (unknown-maintainer-keys line))
+         (loop (read-line) #f))))
+EOF
+)
+
 # TEXT as a string for Guile's read
 scheme_string() {
   local text=${1//\\/\\\\}
@@ -325,26 +376,33 @@ read_footers() {
 # another or after an opening brace.  A line mutopiacomposer = "KEY" whose
 # key has a name in the file NAMES, of lines of a key, a tab, and a name
 # quoted for a LilyPond string, becomes composer = "NAME", with its
-# indentation and line ending.  Each file that the file FOOTERS names, in
-# lines of its path under DIR, a tab, and a file with the LilyPond source
-# of the footer that catalog/footer.ily printed for it as a score, gets a
-# \header block that sets that footer as its tagline, so that it prints
-# the same footer without catalog/footer.ily.  The block goes after the
-# first \version statement of the file outside comments, or at the top of
-# the file when the file has no such statement, when the line of the
-# statement holds more than the statement and comments that end there, or
-# when a \book block, which copies the header in effect where it starts,
-# an \include, or an open brace or << comes before it, so that the block
-# is at the top level before any \book block.  At the top, the block
-# follows the line comments that start the file, with any blank lines
-# among them, such as one that sets the mode of Emacs, which works only on
-# the first line.  The block has the line ending of the line that it
-# follows, or else of the first line, and a blank line separates it from
-# the lines next to it.  Prints the key of each mutopiacomposer line whose
-# key has a name, and tagline, a tab, and the path under DIR of each file
-# that gets a footer.
+# indentation and line ending.  Each mutopiamaintainer = "KEYS" outside a
+# comment, on a line of its own or not, whose keys have names in the file
+# TYPESETTERS, of lines of the keys as the field gives them, a tab, and the
+# names quoted for a LilyPond string, becomes maintainer = "NAMES" in its
+# place, or after it when a file refers to mutopiamaintainer.  As the check
+# of the keys before LilyPond runs, it takes a field for one outside a
+# comment when no % comes before it on its line.  Each file that the file
+# FOOTERS names, in lines of its path under DIR, a tab, and a file with the
+# LilyPond source of the footer that catalog/footer.ily printed for it as
+# a score, gets a \header block that sets that footer as its tagline, so
+# that it prints the same footer without catalog/footer.ily.  The block
+# goes after the first \version statement of the file outside comments,
+# or at the top of the file when the file has no such statement, when the
+# line of the statement holds more than the statement and comments that
+# end there, or when a \book block, which copies the header in effect
+# where it starts, an \include, or an open brace or << comes before it,
+# so that the block is at the top level before any \book block.  At the
+# top, the block follows the line comments that start the file, with any
+# blank lines among them, such as one that sets the mode of Emacs, which
+# works only on the first line.  The block has the line ending of the line
+# that it follows, or else of the first line, and a blank line separates
+# it from the lines next to it.  Prints the key of each mutopiacomposer
+# line whose key has a name, maintainer, a tab, and the keys of each
+# mutopiamaintainer field that it wrote the names in place of, and
+# tagline, a tab, and the path under DIR of each file that gets a footer.
 publish_headers() {
-  local dir=$1 names=$2 footers=$3 file kept path footer at top
+  local dir=$1 names=$2 typesetters=$3 footers=$4 file kept path footer at top
   local -A footer_of=()
   while IFS=$'\t' read -r path footer; do
     [[ -n ${footer_of[$path]:-} ]] || footer_of[$path]=$footer
@@ -435,6 +493,13 @@ publish_headers() {
             footer[++lines] = line
       }
       FILENAME == ARGV[1] { name[$1] = $2; next }
+      # Keys and names of each line, split at its last tab, since the keys
+      # can hold one and the names cannot
+      FILENAME == ARGV[2] {
+        match($0, /\t[^\t]*$/)
+        typesetters[substr($0, 1, RSTART - 1)] = substr($0, RSTART + 1)
+        next
+      }
       lines && !written && (ENVIRON["TOP"] != "" || FNR == ENVIRON["AT"] + 0) {
         eol = /\r$/ ? "\r" : ""
         bom = ""
@@ -460,6 +525,35 @@ publish_headers() {
         gap = 0
         if ($0 !~ /^[[:space:]]*\r?$/)
           emit(eol)
+      }
+      # Each mutopiamaintainer = "KEYS" before the first % of the line,
+      # after the start of the line, an opening brace, or a space
+      /mutopiamaintainer/ {
+        code = $0
+        comment = ""
+        if ((percent = index(code, "%")) > 0) {
+          comment = substr(code, percent)
+          code = substr(code, 1, percent - 1)
+        }
+        rest = " " code
+        code = ""
+        while (match(rest, /[{[:space:]]mutopiamaintainer[[:space:]]*=[[:space:]]*"[^"]*"/)) {
+          found = substr(rest, RSTART + 1, RLENGTH - 1)
+          code = code substr(rest, 1, RSTART)
+          rest = substr(rest, RSTART + RLENGTH)
+          keys = found
+          sub(/"$/, "", keys)
+          sub(/.*"/, "", keys)
+          if (keys in typesetters) {
+            assignment = "maintainer = " typesetters[keys]
+            if (index(ENVIRON["KEPT"], " mutopiamaintainer ") > 0)
+              assignment = found " " assignment
+            found = assignment
+            print "maintainer\t" keys
+          }
+          code = code found
+        }
+        $0 = substr(code rest, 2) comment
       }
       function emit(line, blank) {
         blank = line ~ /^[[:space:]]*\r?$/
@@ -493,7 +587,7 @@ publish_headers() {
         next
       }
       { emit($0) }
-    ' "$names" "$file"
+    ' "$names" "$typesetters" "$file"
     if cmp --silent -- "$file" "$file.tmp"; then
       rm --force -- "$file.tmp"
     else
@@ -543,11 +637,54 @@ elif [[ -n $duplicates ]]; then
   status=failed
 fi
 
-# Options that include the catalog of composers, for a piece whose files
-# set no composer
-catalog_opts=()
+# A piece that names its typesetters by their keys does so in a string that
+# mutopiamaintainer = gives and closes before any % on its line, which the
+# published source turns into maintainer, so it fails when a line of its
+# files has mutopiamaintainer = without such a string, or mutopiamaintainer
+# at its end, before any %.  Each such line goes to the log by the path of
+# its file under the piece and its number, as in the source before
+# convert-ly.
+if [[ $status == ok ]]; then
+  mapfile -t named < <(cd -- "$work/src/$name" &&
+    LC_ALL=C grep --dereference-recursive --text --line-number --extended-regexp \
+      --include='*.ly' --include='*.ily' --include='*.lyi' --exclude='.*' -- \
+      '^([^%]*[{[:space:]])?(mutopiamaintainer[[:space:]]*(=[[:space:]]*("[^"%]*)?)?(%|$)|mutopiamaintainer[[:space:]]*=[[:space:]]*[^"[:space:]])' . |
+    LC_ALL=C sed 's|^\./||' | cut --delimiter=: --fields=1,2 |
+    LC_ALL=C sort --field-separator=: --key=1,1 --key=2,2n)
+  if ((${#named[@]} > 0)); then
+    printf '%s: give the typesetters as mutopiamaintainer = "KEYS", with their keys in catalog/typesetters.scm separated by commas, in place of this\n' "${named[@]}" >>"$log"
+    status=failed
+  fi
+fi
+
+# Names of the typesetters of each mutopiamaintainer field that a file of
+# the piece sets with no % before it on its line, as lines of the keys as
+# the field gives them, a tab, and the names quoted for a LilyPond string,
+# which hold no tab.  The piece fails when the catalog lacks one of the
+# keys.  Guile runs under LC_ALL=C, so that a locale that the C library
+# lacks puts no warning into the log, and loads the catalog by the names
+# of its files in catalog/, since it then takes paths for ASCII and could
+# not open a file whose full path has other characters.
+typesetters=$work/typesetters
+: >"$typesetters"
+if [[ $status == ok ]] &&
+  ! { LC_ALL=C grep --dereference-recursive --text --no-filename --only-matching --extended-regexp \
+    --include='*.ly' --include='*.ily' --include='*.lyi' --exclude='.*' -- \
+    '^[^%]*mutopiamaintainer[^%]*' "$dir" |
+    LC_ALL=C grep --text --only-matching --extended-regexp -- \
+      '(^|[{[:space:]])mutopiamaintainer[[:space:]]*=[[:space:]]*"[^"]*"' || true; } |
+  LC_ALL=C sed --regexp-extended 's/.*"([^"]*)"$/\1/' | LC_ALL=C sort --unique |
+  { cd -- "$catalog" &&
+    LC_ALL=C guile --no-auto-compile -c "$typesetter_names"; } \
+    >"$typesetters" 2>>"$log"; then
+  status=failed
+fi
+
+# Options that include the catalog of typesetters for every piece, and that
+# of composers for a piece whose files set no composer
+catalog_opts=(--include="$catalog" --define-default=include-settings="$catalog/typesetters.ily")
 if ! sets_composer "$dir"; then
-  catalog_opts=(--include="$catalog" --define-default=include-settings="$catalog/composers.ily")
+  catalog_opts+=(--define-default=include-settings="$catalog/composers.ily")
 fi
 
 # Header fields under each name that the pieces give them, which differ
@@ -678,10 +815,16 @@ if [[ $status == ok ]]; then
   fi
 fi
 if [[ $status == ok ]]; then
-  publish_headers "$work/src/$name" "$names" "$work/footers" | LC_ALL=C sort --unique >"$work/written"
+  publish_headers "$work/src/$name" "$names" "$typesetters" "$work/footers" | LC_ALL=C sort --unique >"$work/written"
   mapfile -t unwritten < <(cut --fields=1 -- "$names" | LC_ALL=C comm -23 - "$work/written")
   if ((${#unwritten[@]} > 0)); then
     printf 'mutopiacomposer = "%s": no line of this form to write the composer from the catalog in place of\n' "${unwritten[@]}" >>"$log"
+    status=failed
+  fi
+  mapfile -t untyped < <(LC_ALL=C sed 's/\t[^\t]*$//' -- "$typesetters" |
+    LC_ALL=C comm -23 - <(sed --quiet 's/^maintainer\t//p' -- "$work/written"))
+  if ((${#untyped[@]} > 0)); then
+    printf 'mutopiamaintainer = "%s": no field of this form to write the names of the typesetters in place of\n' "${untyped[@]}" >>"$log"
     status=failed
   fi
   mapfile -t unfooted < <(cut --fields=1 -- "$work/footers" | LC_ALL=C sort --unique |

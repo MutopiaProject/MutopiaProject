@@ -91,9 +91,10 @@ check-composers: ## Fail if the composer of a piece has no entry in catalog/comp
 
 # Recipe of a check that fails if the list $(1) of the catalog is not
 # empty, with $(2) describing its pieces.  Each piece goes on a line with
-# what the catalog could not match: the names in its maintainer field or
-# its instrument or style field.  The output is UTF-8 whatever the locale,
-# which the build sandbox of Nix lacks.
+# what the catalog could not match: the keys in its mutopiamaintainer
+# field, the names in its maintainer field, or its instrument or style
+# field.  The output is UTF-8 whatever the locale, which the build sandbox
+# of Nix lacks.
 define check-catalog
 @guile --no-auto-compile -c \
   '(begin (set-port-encoding! (current-output-port) "UTF-8") (for-each (lambda (entry) (format #t "~a: ~a~%" (car entry) (string-join (cdr entry) ", "))) (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote $(1)))))' \

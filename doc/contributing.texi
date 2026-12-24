@@ -159,9 +159,10 @@ which LilyPond prints on the score or the website shows.  Write them in
 English.  A field @code{mutopia@var{x}}, such as @code{mutopiatitle},
 takes the place of the field @var{x} on the website but is not printed,
 so that the score and the website can differ.  Every field of the table
-but @code{subtitle} has such a counterpart.  @code{mutopiacomposer} and
-@code{mutopiaId} are the exceptions: the first names the composer by the
-key of its entry, and the second holds the Mutopia ID of the piece.
+but @code{subtitle} has such a counterpart.  @code{mutopiacomposer},
+@code{mutopiamaintainer}, and @code{mutopiaId} are the exceptions: the
+first two name the composer and the typesetters by the keys of their
+entries, and the third holds the Mutopia ID of the piece.
 
 @table @code
 @item title
@@ -221,10 +222,14 @@ Attribution 4.0, or @samp{CC-BY-SA-4.0} for Creative Commons
 Attribution-ShareAlike 4.0.  The contributor chooses it, and declares by
 contributing that they have the right to release the piece under it.
 
-@item maintainer
-Your name, or @samp{Anonymous}.  The website shows it as the typesetter.
-Each name needs an entry, or a spelling of one, in
-@file{catalog/typesetters.scm}, or @samp{make check} fails.
+@item mutopiamaintainer
+The keys of the typesetters in @file{catalog/typesetters.scm}, separated
+by commas, as in @samp{DoeJ} or @samp{DoeJ, SawerC}.  The score prints
+the names of their entries in its footer, and the website shows them as
+the typesetters.  Add an entry for yourself if the catalog has none,
+with a key of your family name and the initials of your given names, or
+use @samp{Anonymous}.  The piece fails to engrave when the catalog lacks
+a key.
 
 @item maintainerEmail
 Your email address, which is optional.  The website does not show it,
@@ -258,7 +263,7 @@ For example:
   style = "Baroque"
   source = "Bach-Gesellschaft"
   license = "CC0-1.0"
-  maintainer = "Jane Doe"
+  mutopiamaintainer = "DoeJ"
   maintainerEmail = "jane (at) example.org"
 @}
 @end example
@@ -269,8 +274,8 @@ A new piece has no @code{publishDate}, @code{mutopiaId},
 ISO 8601, as in @samp{2008-06-15}, and @code{mutopiaId}, its Mutopia ID,
 as in @samp{55}, which the website shows.  The build prints the footer
 of the Mutopia Project on the last page from these fields,
-@code{maintainer}, and @code{license}, so a piece sets no footer of its
-own.
+@code{mutopiamaintainer}, and @code{license}, so a piece sets no footer
+of its own.
 
 @node Commit messages
 @section Commit messages

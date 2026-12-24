@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 10:40-0800\n"
+"POT-Creation-Date: 2026-12-24 23:13-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -267,7 +267,7 @@ msgid "The fields that the website reads."
 msgstr "网站读取的字段。"
 
 #. type: section
-#: contributing.texi:30 contributing.texi:275 contributing.texi:276
+#: contributing.texi:30 contributing.texi:280 contributing.texi:281
 #, no-wrap
 msgid "Commit messages"
 msgstr "commit message 规范"
@@ -278,7 +278,7 @@ msgid "The format of commit messages."
 msgstr "commit message 的格式。"
 
 #. type: section
-#: contributing.texi:30 contributing.texi:373 contributing.texi:374
+#: contributing.texi:30 contributing.texi:378 contributing.texi:379
 #, no-wrap
 msgid "Large language models"
 msgstr "大语言模型"
@@ -513,56 +513,57 @@ msgstr ""
 "曲}）。请确认日志中没有警告，并且两种纸张上的乐谱都清晰易读。"
 
 #. type: Plain text
-#: contributing.texi:165
+#: contributing.texi:166
 msgid ""
 "The @code{\\header} block of a piece gives the fields below, most of which "
 "LilyPond prints on the score or the website shows.  Write them in English.  "
 "A field @code{mutopia@var{x}}, such as @code{mutopiatitle}, takes the place "
 "of the field @var{x} on the website but is not printed, so that the score "
 "and the website can differ.  Every field of the table but @code{subtitle} "
-"has such a counterpart.  @code{mutopiacomposer} and @code{mutopiaId} are the "
-"exceptions: the first names the composer by the key of its entry, and the "
-"second holds the Mutopia ID of the piece."
+"has such a counterpart.  @code{mutopiacomposer}, @code{mutopiamaintainer}, "
+"and @code{mutopiaId} are the exceptions: the first two name the composer and "
+"the typesetters by the keys of their entries, and the third holds the "
+"Mutopia ID of the piece."
 msgstr ""
 "乐曲的 @code{\\header} 块包含下列字段，其中大多数由 LilyPond 印在乐谱上，或由"
 "网站显示出来。这些字段请用英文填写。形如 @code{mutopia@var{x}} 的字段（例如 "
 "@code{mutopiatitle}）在网站上取代字段 @var{x}，但不会印在乐谱上，这样乐谱和网"
 "站上的内容就可以不同。下表中除 @code{subtitle} 外，每个字段都有这样的对应字"
-"段。@code{mutopiacomposer} 和 @code{mutopiaId} 是例外：前者用作曲家条目的键来"
-"指定作曲家，后者记录乐曲的 Mutopia 编号。"
+"段。@code{mutopiacomposer}、@code{mutopiamaintainer} 和 @code{mutopiaId} 是例"
+"外：前两个分别用条目的键来指定作曲家和制谱者，第三个记录乐曲的 Mutopia 编号。"
 
 #. type: item
-#: contributing.texi:167
+#: contributing.texi:168
 #, no-wrap
 msgid "title"
 msgstr ""
 
 #. type: table
-#: contributing.texi:170
+#: contributing.texi:171
 msgid ""
 "The title of the piece.  Without one, the website uses the name of the piece "
 "directory."
 msgstr "乐曲的标题。不填时，网站使用乐曲目录的名字。"
 
 #. type: item
-#: contributing.texi:171
+#: contributing.texi:172
 #, no-wrap
 msgid "subtitle"
 msgstr ""
 
 #. type: table
-#: contributing.texi:173
+#: contributing.texi:174
 msgid "A subtitle."
 msgstr "副标题。"
 
 #. type: item
-#: contributing.texi:174
+#: contributing.texi:175
 #, no-wrap
 msgid "mutopiacomposer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:178
+#: contributing.texi:179
 msgid ""
 "The key of the composer in @file{catalog/composers.scm}, the directory of "
 "the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints the name "
@@ -573,66 +574,66 @@ msgstr ""
 "的简称和生卒年。"
 
 #. type: item
-#: contributing.texi:179
+#: contributing.texi:180
 #, no-wrap
 msgid "composer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:182
+#: contributing.texi:183
 msgid ""
 "The composer as the score prints it, only when it differs from the name of "
 "the entry."
 msgstr "乐谱上印的作曲家名字，仅在与条目中的名字不同时才填写。"
 
 #. type: item
-#: contributing.texi:183
+#: contributing.texi:184
 #, no-wrap
 msgid "opus"
 msgstr ""
 
 #. type: table
-#: contributing.texi:186
+#: contributing.texi:187
 msgid ""
 "The opus or catalogue number, as in @samp{Op. 4, No. 1} or @samp{BWV 776}."
 msgstr "作品号或作品目录编号，例如 @samp{Op. 4, No. 1} 或 @samp{BWV 776}。"
 
 #. type: item
-#: contributing.texi:187
+#: contributing.texi:188
 #, no-wrap
 msgid "poet"
 msgstr ""
 
 #. type: itemx
-#: contributing.texi:188
+#: contributing.texi:189
 #, no-wrap
 msgid "lyricist"
 msgstr ""
 
 #. type: table
-#: contributing.texi:190
+#: contributing.texi:191
 msgid "The author of the lyrics."
 msgstr "词作者。"
 
 #. type: item
-#: contributing.texi:191
+#: contributing.texi:192
 #, no-wrap
 msgid "arranger"
 msgstr ""
 
 #. type: table
-#: contributing.texi:193
+#: contributing.texi:194
 msgid "The arranger."
 msgstr "改编者。"
 
 #. type: item
-#: contributing.texi:194
+#: contributing.texi:195
 #, no-wrap
 msgid "instrument"
 msgstr ""
 
 #. type: table
-#: contributing.texi:202
+#: contributing.texi:203
 msgid ""
 "The instruments, as in @samp{Harpsichord, Piano}.  The website files the "
 "piece under each instrument of @file{catalog/instruments.scm} whose name or "
@@ -650,13 +651,13 @@ msgstr ""
 "@code{mutopiainstrument}。"
 
 #. type: item
-#: contributing.texi:203
+#: contributing.texi:204
 #, no-wrap
 msgid "style"
 msgstr ""
 
 #. type: table
-#: contributing.texi:209
+#: contributing.texi:210
 msgid ""
 "The style of the music, such as Renaissance, Baroque, Classical, Romantic, "
 "Modern, Folk, Hymn, or Song.  The website files the piece under each style "
@@ -669,37 +670,37 @@ msgstr ""
 "check} 会失败。"
 
 #. type: item
-#: contributing.texi:210
+#: contributing.texi:211
 #, no-wrap
 msgid "date"
 msgstr ""
 
 #. type: table
-#: contributing.texi:212
+#: contributing.texi:213
 msgid "The date of composition."
 msgstr "创作时间。"
 
 #. type: item
-#: contributing.texi:213
+#: contributing.texi:214
 #, no-wrap
 msgid "source"
 msgstr ""
 
 #. type: table
-#: contributing.texi:216
+#: contributing.texi:217
 msgid ""
 "The source edition with its publisher and, where known, the year, as in "
 "@samp{Schirmer, 1880}."
 msgstr "底本及其出版商，已知年份时也写上年份，例如 @samp{Schirmer, 1880}。"
 
 #. type: item
-#: contributing.texi:217
+#: contributing.texi:218
 #, no-wrap
 msgid "license"
 msgstr ""
 
 #. type: table
-#: contributing.texi:223
+#: contributing.texi:224
 msgid ""
 "The license of the piece, as its SPDX identifier: @samp{CC0-1.0} to dedicate "
 "it to the public domain, @samp{CC-BY-4.0} for Creative Commons Attribution "
@@ -713,30 +714,35 @@ msgstr ""
 "可证发布乐曲。"
 
 #. type: item
-#: contributing.texi:224
+#: contributing.texi:225
 #, no-wrap
-msgid "maintainer"
+msgid "mutopiamaintainer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:228
+#: contributing.texi:233
 msgid ""
-"Your name, or @samp{Anonymous}.  The website shows it as the typesetter.  "
-"Each name needs an entry, or a spelling of one, in @file{catalog/"
-"typesetters.scm}, or @samp{make check} fails."
+"The keys of the typesetters in @file{catalog/typesetters.scm}, separated by "
+"commas, as in @samp{DoeJ} or @samp{DoeJ, SawerC}.  The score prints the "
+"names of their entries in its footer, and the website shows them as the "
+"typesetters.  Add an entry for yourself if the catalog has none, with a key "
+"of your family name and the initials of your given names, or use "
+"@samp{Anonymous}.  The piece fails to engrave when the catalog lacks a key."
 msgstr ""
-"你的名字，或者 @samp{Anonymous}。网站会把它显示为制谱者。每个名字都必须是 "
-"@file{catalog/typesetters.scm} 中某个条目的名字或其他拼写，否则 @samp{make "
-"check} 会失败。"
+"制谱者在 @file{catalog/typesetters.scm} 中的键，用英文逗号分隔，例如 "
+"@samp{DoeJ} 或 @samp{DoeJ, SawerC}。乐谱在页脚中印出这些条目中的名字，网站把"
+"它们显示为制谱者。如果名录中还没有你的条目，请为自己添加一个，键由你的姓氏和"
+"名字的首字母组成；也可以使用 @samp{Anonymous}。如果名录中没有某个键，乐曲会排"
+"版失败。"
 
 #. type: item
-#: contributing.texi:229
+#: contributing.texi:234
 #, no-wrap
 msgid "maintainerEmail"
 msgstr ""
 
 #. type: table
-#: contributing.texi:233
+#: contributing.texi:238
 msgid ""
 "Your email address, which is optional.  The website does not show it, but "
 "the published source contains it, so write it in a form that spam programs "
@@ -746,13 +752,13 @@ msgstr ""
 "程序识别不了的形式，例如 @samp{jane (at) example.org}。"
 
 #. type: item
-#: contributing.texi:234
+#: contributing.texi:239
 #, no-wrap
 msgid "maintainerWeb"
 msgstr ""
 
 #. type: table
-#: contributing.texi:238
+#: contributing.texi:243
 msgid ""
 "The address of your home page, which is optional.  The website does not show "
 "it.  The page of a typesetter on the website links the address that "
@@ -762,13 +768,13 @@ msgstr ""
 "typesetters.scm} 中该制谱者条目里 @code{#:web} 给出的地址。"
 
 #. type: item
-#: contributing.texi:239
+#: contributing.texi:244
 #, no-wrap
 msgid "moreInfo"
 msgstr ""
 
 #. type: table
-#: contributing.texi:248
+#: contributing.texi:253
 msgid ""
 "Further information about the piece.  The website shows it as text, with the "
 "links, paragraphs, lists, line breaks, and emphasis of the HTML in it when "
@@ -787,12 +793,12 @@ msgstr ""
 "@code{&rdquo;}、@code{&hellip;} 和 @code{&copy;}。"
 
 #. type: Plain text
-#: contributing.texi:251
+#: contributing.texi:256
 msgid "For example:"
 msgstr "例如："
 
 #. type: example
-#: contributing.texi:264
+#: contributing.texi:269
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -803,31 +809,31 @@ msgid ""
 "  style = \"Baroque\"\n"
 "  source = \"Bach-Gesellschaft\"\n"
 "  license = \"CC0-1.0\"\n"
-"  maintainer = \"Jane Doe\"\n"
+"  mutopiamaintainer = \"DoeJ\"\n"
 "  maintainerEmail = \"jane (at) example.org\"\n"
 "@}\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:274
+#: contributing.texi:279
 msgid ""
 "A new piece has no @code{publishDate}, @code{mutopiaId}, @code{copyright}, "
 "or @code{tagline}.  A published piece has @code{publishDate}, the date of "
 "its publication or of its last update in ISO 8601, as in @samp{2008-06-15}, "
 "and @code{mutopiaId}, its Mutopia ID, as in @samp{55}, which the website "
 "shows.  The build prints the footer of the Mutopia Project on the last page "
-"from these fields, @code{maintainer}, and @code{license}, so a piece sets no "
-"footer of its own."
+"from these fields, @code{mutopiamaintainer}, and @code{license}, so a piece "
+"sets no footer of its own."
 msgstr ""
 "新乐曲不写 @code{publishDate}、@code{mutopiaId}、@code{copyright} 和 "
 "@code{tagline}。已发布乐曲有 @code{publishDate} 和 @code{mutopiaId}：前者是它"
 "的发布日期或最后更新日期，采用 ISO 8601 格式，例如 @samp{2008-06-15}；后者是"
 "它的 Mutopia 编号，例如 @samp{55}。网站会显示这些信息。构建时会根据这两个字段"
-"以及 @code{maintainer} 和 @code{license}，在最后一页印出 Mutopia Project 的页"
-"脚，因此乐曲不自行设置页脚。"
+"以及 @code{mutopiamaintainer} 和 @code{license}，在最后一页印出 Mutopia "
+"Project 的页脚，因此乐曲不自行设置页脚。"
 
 #. type: Plain text
-#: contributing.texi:280
+#: contributing.texi:285
 msgid ""
 "Write the subject line as @samp{@var{area}: @var{description}}, as in the "
 "Linux kernel and Nixpkgs.  Keep the subject to about 72 characters."
@@ -836,7 +842,7 @@ msgstr ""
 "Nixpkgs 的做法相同。标题长度控制在 72 个字符左右。"
 
 #. type: Plain text
-#: contributing.texi:291
+#: contributing.texi:296
 msgid ""
 "CI runs @command{lint-commits} on each pull request.  It fails if a subject "
 "lacks the form @samp{@var{area}: @var{description}}, ends with a period, "
@@ -860,13 +866,13 @@ msgstr ""
 "检查。"
 
 #. type: subsection
-#: contributing.texi:292
+#: contributing.texi:297
 #, no-wrap
 msgid "Area"
 msgstr "范围"
 
 #. type: Plain text
-#: contributing.texi:302
+#: contributing.texi:307
 msgid ""
 "The area is the deepest directory that contains the files of the main change "
 "of the commit.  Files that only support that change, such as the manual that "
@@ -885,13 +891,13 @@ msgstr ""
 "库根目录来写。"
 
 #. type: item
-#: contributing.texi:304
+#: contributing.texi:309
 #, no-wrap
 msgid "One piece"
 msgstr "单首乐曲"
 
 #. type: table
-#: contributing.texi:307
+#: contributing.texi:312
 msgid ""
 "The piece directory, as in @samp{BachJS/BWV776/bach-invention-05: fix left-"
 "hand note in bar 17}."
@@ -900,13 +906,13 @@ msgstr ""
 "bar 17}。"
 
 #. type: item
-#: contributing.texi:308
+#: contributing.texi:313
 #, no-wrap
 msgid "Several pieces in one opus"
 msgstr "同一作品号下的多首乐曲"
 
 #. type: table
-#: contributing.texi:311
+#: contributing.texi:316
 msgid ""
 "@samp{@var{Composer}/@var{Opus}}, as in @samp{BurgmullerJFF/O100: update to "
 "LilyPond 2.26}."
@@ -915,42 +921,42 @@ msgstr ""
 "LilyPond 2.26}。"
 
 #. type: item
-#: contributing.texi:312
+#: contributing.texi:317
 #, no-wrap
 msgid "Several pieces by one composer"
 msgstr "同一作曲家的多首乐曲"
 
 #. type: table
-#: contributing.texi:314
+#: contributing.texi:319
 msgid "@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}."
 msgstr "@samp{@var{Composer}}，例如 @samp{BrownCJ: update maintainerWeb}。"
 
 #. type: item
-#: contributing.texi:315
+#: contributing.texi:320
 #, no-wrap
 msgid "Pieces by several composers, or one change across several top-level directories"
 msgstr "多位作曲家的乐曲，或跨多个顶层目录的改动"
 
 #. type: table
-#: contributing.texi:317
+#: contributing.texi:322
 msgid "@samp{treewide}, as in @samp{treewide: remove \\pointAndClickOff}."
 msgstr "@samp{treewide}，例如 @samp{treewide: remove \\pointAndClickOff}。"
 
 #. type: item
-#: contributing.texi:318
+#: contributing.texi:323
 #, no-wrap
 msgid "Files outside @file{ftp/}"
 msgstr "@file{ftp/} 以外的文件"
 
 #. type: table
-#: contributing.texi:321
+#: contributing.texi:326
 msgid ""
 "The directory or file, as in @samp{catalog: add a collection to "
 "collections.scm}."
 msgstr "目录或文件，例如 @samp{catalog: add a collection to collections.scm}。"
 
 #. type: Plain text
-#: contributing.texi:327
+#: contributing.texi:332
 msgid ""
 "The area of a piece ends at the piece directory and never includes a @file{-"
 "lys} directory or a file name.  For example, the area for @file{ftp/ChopinFF/"
@@ -962,7 +968,7 @@ msgstr ""
 "ballade-1-defs.ly} 的范围是 @samp{ChopinFF/O23/chopin-op23-ballade-1}。"
 
 #. type: Plain text
-#: contributing.texi:333
+#: contributing.texi:338
 msgid ""
 "Directory names are copied exactly, including case, and are not abbreviated "
 "or translated.  If the subject is too long, shorten the description.  A new "
@@ -974,7 +980,7 @@ msgstr ""
 "@var{area}} 就能列出该范围的 commit。"
 
 #. type: Plain text
-#: contributing.texi:337
+#: contributing.texi:342
 msgid ""
 "A commit whose files belong to two unrelated areas, such as a new piece and "
 "its entry in @file{catalog/collections.scm}, is split into two commits."
@@ -983,13 +989,13 @@ msgstr ""
 "@file{catalog/collections.scm} 中的条目，就要拆成两个 commit。"
 
 #. type: subsection
-#: contributing.texi:338
+#: contributing.texi:343
 #, no-wrap
 msgid "Description"
 msgstr "描述"
 
 #. type: Plain text
-#: contributing.texi:344
+#: contributing.texi:349
 msgid ""
 "The description begins with a lowercase verb in the imperative mood and has "
 "no final period.  A commit that adds a new piece uses the description "
@@ -1000,40 +1006,40 @@ msgstr ""
 "作描述，与 Nixpkgs 新增软件包时的做法相同，因为范围已经指明了是哪首乐曲。"
 
 #. type: item
-#: contributing.texi:346
+#: contributing.texi:351
 #, no-wrap
 msgid "New piece"
 msgstr "新乐曲"
 
 #. type: samp{#1}
-#: contributing.texi:348
+#: contributing.texi:353
 msgid "Hulak-ArtemovskyS/StoitYavirNadVodoiu: init"
 msgstr ""
 
 #. type: item
-#: contributing.texi:349
+#: contributing.texi:354
 #, no-wrap
 msgid "Note correction"
 msgstr "音符修正"
 
 #. type: samp{#1}
-#: contributing.texi:352
+#: contributing.texi:357
 msgid "BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9"
 msgstr ""
 
 #. type: item
-#: contributing.texi:353
+#: contributing.texi:358
 #, no-wrap
 msgid "LilyPond update"
 msgstr "LilyPond 版本升级"
 
 #. type: samp{#1}
-#: contributing.texi:355
+#: contributing.texi:360
 msgid "ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.26"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:359
+#: contributing.texi:364
 msgid ""
 "The body of a commit that changes the music states what changed and cites "
 "the source edition, with the page or bar number."
@@ -1041,13 +1047,13 @@ msgstr ""
 "修改音乐内容的 commit，正文要写明改了什么，并引用底本，注明页码或小节号。"
 
 #. type: subsection
-#: contributing.texi:360
+#: contributing.texi:365
 #, no-wrap
 msgid "Pull requests"
 msgstr "PR"
 
 #. type: Plain text
-#: contributing.texi:366
+#: contributing.texi:371
 msgid ""
 "Each commit does one thing.  A pull request that adds several pieces has one "
 "@samp{init} commit per piece, and one that corrects a piece and updates it "
@@ -1059,7 +1065,7 @@ msgstr ""
 "commit。这样的 PR 用 rebase 方式 merge，而不是 squash。"
 
 #. type: Plain text
-#: contributing.texi:372
+#: contributing.texi:377
 msgid ""
 "Pull request titles use the same format as commit subjects, because a squash "
 "merge uses the title as the subject of its commit.  The title of a pull "
@@ -1072,7 +1078,7 @@ msgstr ""
 "@samp{@{WilbyeJ/draw-on-sweet-night,BurleighHT/balm-in-gilead@}: init}。"
 
 #. type: Plain text
-#: contributing.texi:380
+#: contributing.texi:385
 msgid ""
 "Contributions made with the assistance of a large language model (LLM)  are "
 "accepted, and disclosure is not required.  A contributor who chooses to "
@@ -1082,13 +1088,13 @@ msgstr ""
 "助的贡献者，在 commit message 中加上以下 trailer："
 
 #. type: example
-#: contributing.texi:383
+#: contributing.texi:388
 #, no-wrap
 msgid "Assisted-by: LLM\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:385
+#: contributing.texi:390
 msgid "The trailer does not name a specific model or tool."
 msgstr "trailer 中不写具体的模型或工具。"
 
@@ -2720,15 +2726,16 @@ msgid ""
 "runs.  It writes PDF and MIDI files to @file{engraved/}, or to the directory "
 "that @option{--output} names, of the scores that the archive engraves "
 "(@pxref{Pieces}), with the footer of the Mutopia Project and the composers "
-"of the catalog as the archive gives them.  A path names a piece, a LilyPond "
-"file of one, or a directory under @file{ftp/} such as a composer or an opus."
+"and typesetters of the catalog as the archive gives them.  A path names a "
+"piece, a LilyPond file of one, or a directory under @file{ftp/} such as a "
+"composer or an opus."
 msgstr ""
 "shell 提供了 @command{piece} 命令，用 @samp{nix run .#piece --} 也能运行它。"
 "它为曲库要排版的乐谱文件（参见@ref{排版乐曲}）生成 PDF 和 MIDI 文件，写到 "
 "@file{engraved/} 或 @option{--output} 指定的目录中；与曲库一样，乐谱印有 "
-"Mutopia Project 的页脚，作曲家名字取自名录。路径可以指向一首乐曲、乐曲中的一"
-"个 LilyPond 文件，或者 @file{ftp/} 下的一个目录（例如某位作曲家或某个作品"
-"号）。"
+"Mutopia Project 的页脚，作曲家和制谱者的名字取自名录。路径可以指向一首乐曲、"
+"乐曲中的一个 LilyPond 文件，或者 @file{ftp/} 下的一个目录（例如某位作曲家或某"
+"个作品号）。"
 
 #. type: example
 #: development.texi:47
@@ -3093,7 +3100,7 @@ msgid "Engraving the pieces."
 msgstr "排版乐曲。"
 
 #. type: section
-#: building.texi:24 building.texi:164 building.texi:165
+#: building.texi:24 building.texi:178 building.texi:179
 #, no-wrap
 msgid "Books"
 msgstr "排版合订本"
@@ -3104,7 +3111,7 @@ msgid "Engraving the books of the collections."
 msgstr "排版曲集的合订本。"
 
 #. type: section
-#: building.texi:24 building.texi:242 building.texi:243
+#: building.texi:24 building.texi:258 building.texi:259
 #, no-wrap
 msgid "Website"
 msgstr "构建网站"
@@ -3115,7 +3122,7 @@ msgid "Building the website."
 msgstr "构建网站。"
 
 #. type: section
-#: building.texi:24 building.texi:335 building.texi:336
+#: building.texi:24 building.texi:351 building.texi:352
 #, no-wrap
 msgid "Deployment"
 msgstr "部署"
@@ -3126,7 +3133,7 @@ msgid "How CI deploys the website."
 msgstr "CI 如何部署网站。"
 
 #. type: Plain text
-#: building.texi:43
+#: building.texi:44
 msgid ""
 "@samp{make pieces} engraves the pieces under @file{ftp/} into @file{dist/"
 "ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source, and a preview "
@@ -3135,26 +3142,28 @@ msgid ""
 "they are.  The copy that LilyPond compiled, converted or not, stays in "
 "@file{build/ly/}.  make engraves a piece again only when its files, "
 "LilyPond, the engraving scripts, @file{catalog/footer.ily}, @file{catalog/"
-"composers.ily} and the @file{catalog/schema.scm} that it loads, or the names "
-"that @file{catalog/composers.scm} gives its composers change, whatever the "
-"modification times of the files.  It reads the files of the working tree, so "
-"that an untracked file in the directory of a piece, such as a log, goes into "
-"the published archive of its sources, where @samp{nix build} sees only the "
-"files that Git tracks."
+"composers.ily}, @file{catalog/typesetters.ily} and the @file{catalog/"
+"schema.scm} that they load, or the names that @file{catalog/composers.scm} "
+"and @file{catalog/typesetters.scm} give its composers and typesetters "
+"change, whatever the modification times of the files.  It reads the files of "
+"the working tree, so that an untracked file in the directory of a piece, "
+"such as a log, goes into the published archive of its sources, where "
+"@samp{nix build} sees only the files that Git tracks."
 msgstr ""
 "@samp{make pieces} 会把 @file{ftp/} 下的乐曲排版到 @file{dist/ftp/}，为每首乐"
 "曲生成 A4 和 US Letter 两种纸张的 PDF、MIDI、LilyPond 源文件和预览图。声明了"
 "较旧 LilyPond 版本的乐曲会在临时副本中用 @command{convert-ly} 转换，"
 "@file{ftp/} 中的文件保持不变。LilyPond 实际编译的那份副本，无论是否经过转换，"
 "都保留在 @file{build/ly/}。只有当乐曲的文件、LilyPond、排版脚本、"
-"@file{catalog/footer.ily}、@file{catalog/composers.ily} 及其加载的 "
-"@file{catalog/schema.scm}，或者该乐曲作曲家在 @file{catalog/composers.scm} 中"
-"的名字有变化时，make 才会重新排版该乐曲，与文件的修改时间无关。make 读取的是"
-"工作区中的文件，所以乐曲目录中 Git 未跟踪的文件（例如日志）也会进入该乐曲发布"
-"的源文件压缩包；而 @samp{nix build} 只能看到 Git 跟踪的文件。"
+"@file{catalog/footer.ily}、@file{catalog/composers.ily}、@file{catalog/"
+"typesetters.ily} 及它们加载的 @file{catalog/schema.scm}，或者该乐曲的作曲家和"
+"制谱者在 @file{catalog/composers.scm} 和 @file{catalog/typesetters.scm} 中的"
+"名字有变化时，make 才会重新排版该乐曲，与文件的修改时间无关。make 读取的是工"
+"作区中的文件，所以乐曲目录中 Git 未跟踪的文件（例如日志）也会进入该乐曲发布的"
+"源文件压缩包；而 @samp{nix build} 只能看到 Git 跟踪的文件。"
 
 #. type: Plain text
-#: building.texi:56
+#: building.texi:57
 msgid ""
 "The scores of a piece are the files that LilyPond runs on: each @file{.ly} "
 "file at the top of the piece or of its @file{-lys} directory, or in the "
@@ -3180,7 +3189,7 @@ msgstr ""
 "的音乐，使用扩展名 @file{.ily}，这样它永远不会被当成乐谱文件。"
 
 #. type: Plain text
-#: building.texi:69
+#: building.texi:70
 msgid ""
 "A piece that gives one PDF of each paper size publishes @file{@var{X}-"
 "a4.pdf} and @file{@var{X}-let.pdf}, and one that gives several publishes "
@@ -3206,7 +3215,7 @@ msgstr ""
 "乐曲的元数据也取自第一个生成 PDF 的乐谱文件。"
 
 #. type: Plain text
-#: building.texi:72
+#: building.texi:73
 msgid ""
 "@code{PIECES_UNDER} limits a build to the pieces under a directory.  To "
 "engrave one piece and fail if LilyPond fails on it:"
@@ -3215,7 +3224,7 @@ msgstr ""
 "LilyPond 出错时让命令失败，可以运行："
 
 #. type: example
-#: building.texi:76
+#: building.texi:77
 #, no-wrap
 msgid ""
 "nix develop --command \\\n"
@@ -3223,7 +3232,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:88
+#: building.texi:89
 msgid ""
 "Each directory directly under @file{ftp/} is the key of a composer in "
 "@file{catalog/composers.scm}, which gives the name that the scores print and "
@@ -3246,7 +3255,7 @@ msgstr ""
 "原样。"
 
 #. type: Plain text
-#: building.texi:101
+#: building.texi:102
 msgid ""
 "For every piece, LilyPond also includes @file{catalog/footer.ily} before "
 "each score, which prints the footer of the Mutopia Project on the last page "
@@ -3272,16 +3281,18 @@ msgstr ""
 "@code{license} 字段的文字代替许可证全称、链接和允许的用途。"
 
 #. type: Plain text
-#: building.texi:132
+#: building.texi:135
 msgid ""
 "The fields whose names begin with @code{mutopia} serve the archive and the "
 "website, which reads them from the sources in the repository.  The published "
 "source of a piece leaves out each line that sets such a field to a string, "
 "unless a file of the piece refers to the field, as in @code{title = "
 "\\mutopiatitle}.  Its @code{mutopiacomposer} line becomes @code{composer = "
-"\"@var{name}\"} when a score took the name from the catalog, so that the "
-"source compiles without the catalog.  Each score file gets the footer that "
-"it printed as the @code{tagline} of a @code{\\header} block after its first "
+"\"@var{name}\"} when a score took the name from the catalog, and each "
+"@code{mutopiamaintainer = \"@var{keys}\"} with no @samp{%} before it on its "
+"line becomes @code{maintainer = \"@var{names}\"}, so that the source "
+"compiles without the catalog.  Each score file gets the footer that it "
+"printed as the @code{tagline} of a @code{\\header} block after its first "
 "@code{\\version} statement outside comments, or at its top when it has none, "
 "when its line holds more than the statement and comments that end there, or "
 "when a @code{\\book} block, an @code{\\include}, or an open brace or "
@@ -3307,40 +3318,61 @@ msgstr ""
 "它们。乐曲发布出去的源文件会删掉把这类字段设为字符串的每一行，除非乐曲的某个"
 "文件引用了该字段，例如 @code{title = \\mutopiatitle}。如果某个乐谱文件的作曲"
 "家名字取自名录，源文件中的 @code{mutopiacomposer} 行会改成 @code{composer = "
-"\"@var{name}\"}，这样源文件不依赖名录也能编译。每个乐谱文件会把它印出的页脚写"
-"成 LilyPond markup，作为一个 @code{\\header} 块的 @code{tagline}，放在注释之"
-"外第一条 @code{\\version} 语句之后；如果没有这样的语句，或者该语句所在的行除"
-"了语句和在行尾结束的注释外还有别的内容，或者它之前出现了 @code{\\book} 块、"
-"@code{\\include}、左花括号或 @code{<<}，就放在文件开头。这样，发布的源文件会"
-"印出同样的页脚。放在文件开头时，该块位于开头的行注释（包括其间的空行）之后，"
-"例如设置 Emacs 模式的那行注释。如果一个 book 的各个 bookpart 印出的页脚只在排"
-"版者、日期和 Mutopia ID 上不同（例如在为每个 bookpart 印出 tagline 的页脚设置"
-"下），该块中的页脚会用 @code{\\fromproperty} 读取每个 bookpart 的这些字段，而"
-"不写入它们的文本，这样印出的页脚相同，发布的源文件也会保留设置 "
-"@code{mutopiaId} 的行。以下情况下乐曲会排版失败：某个乐谱文件以其他方式印出了"
-"不同的页脚（例如字段不同的多个 book），因为发布的源文件只能保留一个；"
-"LilyPond 读过另一个印出页脚的乐谱文件之后，某个 book 印出了另一个页脚或没有页"
-"脚，因为在发布的源文件中，那个文件的块可能取代该 book 的块；发布的源文件中，"
-"在某个印出页脚的乐谱文件的路径上没有 LilyPond 文件。LilyPond 不会列出克隆的解"
-"析器读取的文件（有些乐曲的 include 函数就是这样读取文件的），因此检查 book 读"
-"过哪些文件时，会漏掉以这种方式读取的乐谱文件。"
+"\"@var{name}\"}；所在行中前面没有 @samp{%} 的每个 @code{mutopiamaintainer = "
+"\"@var{keys}\"} 会改成 @code{maintainer = \"@var{names}\"}。这样源文件不依赖"
+"名录也能编译。每个乐谱文件会把它印出的页脚写成 LilyPond markup，作为一个 "
+"@code{\\header} 块的 @code{tagline}，放在注释之外第一条 @code{\\version} 语句"
+"之后；如果没有这样的语句，或者该语句所在的行除了语句和在行尾结束的注释外还有"
+"别的内容，或者它之前出现了 @code{\\book} 块、@code{\\include}、左花括号或 "
+"@code{<<}，就放在文件开头。这样，发布的源文件会印出同样的页脚。放在文件开头"
+"时，该块位于开头的行注释（包括其间的空行）之后，例如设置 Emacs 模式的那行注"
+"释。如果一个 book 的各个 bookpart 印出的页脚只在排版者、日期和 Mutopia ID 上"
+"不同（例如在为每个 bookpart 印出 tagline 的页脚设置下），该块中的页脚会用 "
+"@code{\\fromproperty} 读取每个 bookpart 的这些字段，而不写入它们的文本，这样"
+"印出的页脚相同，发布的源文件也会保留设置 @code{mutopiaId} 的行。以下情况下乐"
+"曲会排版失败：某个乐谱文件以其他方式印出了不同的页脚（例如字段不同的多个 "
+"book），因为发布的源文件只能保留一个；LilyPond 读过另一个印出页脚的乐谱文件之"
+"后，某个 book 印出了另一个页脚或没有页脚，因为在发布的源文件中，那个文件的块"
+"可能取代该 book 的块；发布的源文件中，在某个印出页脚的乐谱文件的路径上没有 "
+"LilyPond 文件。LilyPond 不会列出克隆的解析器读取的文件（有些乐曲的 include 函"
+"数就是这样读取文件的），因此检查 book 读过哪些文件时，会漏掉以这种方式读取的"
+"乐谱文件。"
 
 #. type: Plain text
-#: building.texi:139
+#: building.texi:153
 msgid ""
 "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
-"name that the website shows and their website, in the form that "
-"@file{catalog/schema.scm} describes.  The @code{maintainer} field of a piece "
-"names its typesetters, separated by commas, @samp{and}, or @samp{&}, and the "
-"website matches each to an entry by its name or one of its other spellings."
+"name that the scores print and the website shows and their website, in the "
+"form that @file{catalog/schema.scm} describes.  A piece names its "
+"typesetters by their keys in the @code{mutopiamaintainer} field of its "
+"header, separated by commas, as in @code{mutopiamaintainer = \"ZedelerR, "
+"SawerC\"}, and it fails when a file sets this field to anything but a string "
+"on the same line or gives a key there that the catalog lacks.  These checks "
+"read each line up to its first @samp{%}, so they read the lines of a block "
+"comment as well.  For every piece, LilyPond includes @file{catalog/"
+"typesetters.ily} before each score, which gives the @code{maintainer} field "
+"of each header the names from the catalog, as in @samp{Rune Zedeler and "
+"Chris Sawer}, unless a @code{maintainer} field that the piece sets takes "
+"their place.  A piece without @code{mutopiamaintainer} may still name its "
+"typesetters in its @code{maintainer} field, separated by commas, @samp{and}, "
+"or @samp{&}, and the website matches each to an entry by its name or one of "
+"its other spellings."
 msgstr ""
 "每位制谱者在 @file{catalog/typesetters.scm} 中都有一个条目，按 @file{catalog/"
-"schema.scm} 描述的格式给出网站显示的名字和个人网站。乐曲的 @code{maintainer} "
-"字段列出其制谱者，用英文逗号、@samp{and} 或 @samp{&} 分隔；网站按条目的名字或"
-"其他拼写，把每个名字对应到条目。"
+"schema.scm} 描述的格式给出乐谱上印的、网站上显示的名字和个人网站。乐曲在 "
+"header 的 @code{mutopiamaintainer} 字段中用键指定其制谱者，各键之间用英文逗号"
+"分隔，例如 @code{mutopiamaintainer = \"ZedelerR, SawerC\"}；如果某个文件把这"
+"个字段设为同一行上的字符串以外的值，或在这里给出名录中没有的键，乐曲会排版失"
+"败。这些检查读取每行第一个 @samp{%} 之前的部分，因此也会读取块注释中的行。对"
+"每首乐曲，LilyPond 都会在每个乐谱文件之前包含 @file{catalog/"
+"typesetters.ily}，由它给每个 header 的 @code{maintainer} 字段填上名录中的名"
+"字，例如 @samp{Rune Zedeler and Chris Sawer}，除非乐曲自己设置的 "
+"@code{maintainer} 字段取代了这些名字。没有 @code{mutopiamaintainer} 的乐曲仍"
+"可以在 @code{maintainer} 字段中列出其制谱者，用英文逗号、@samp{and} 或 "
+"@samp{&} 分隔；网站按条目的名字或其他拼写，把每个名字对应到条目。"
 
 #. type: Plain text
-#: building.texi:149
+#: building.texi:163
 msgid ""
 "The website files each piece under its instruments and styles, which "
 "@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
@@ -3360,7 +3392,7 @@ msgstr ""
 "Piano} 而作的乐曲会归入人声、管风琴和钢琴之下。"
 
 #. type: Plain text
-#: building.texi:154
+#: building.texi:168
 msgid ""
 "Each collection has an entry in @file{catalog/collections.scm}, with the "
 "title that the website shows, the Mutopia IDs of its pieces, and its "
@@ -3372,7 +3404,7 @@ msgstr ""
 "（如果有）。"
 
 #. type: Plain text
-#: building.texi:163
+#: building.texi:177
 msgid ""
 "@samp{make check} lists the pieces that did not engrave, with their logs in "
 "@file{build/logs/}, the pieces whose scores lack characters, the composers "
@@ -3390,7 +3422,7 @@ msgstr ""
 "会运行全部检查。"
 
 #. type: Plain text
-#: building.texi:175
+#: building.texi:189
 msgid ""
 "A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
 "LilyPond book of score files of its pieces, which the page of the collection "
@@ -3410,7 +3442,7 @@ msgstr ""
 "开头这样："
 
 #. type: example
-#: building.texi:179
+#: building.texi:193
 #, no-wrap
 msgid ""
 "\\version \"2.26.0\"\n"
@@ -3419,7 +3451,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:183
+#: building.texi:197
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -3429,7 +3461,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:193
+#: building.texi:207
 #, no-wrap
 msgid ""
 "\\bookpart @{\n"
@@ -3445,7 +3477,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:197
+#: building.texi:211
 #, no-wrap
 msgid ""
 "\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
@@ -3454,7 +3486,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:206
+#: building.texi:220
 msgid ""
 "A book names score files rather than pieces, so that it can take the score "
 "of a piece without its parts.  Each score file starts on a new page with the "
@@ -3471,49 +3503,50 @@ msgstr ""
 "不会收入。合订本本身不设置纸张大小。"
 
 #. type: Plain text
-#: building.texi:222
+#: building.texi:237
 msgid ""
 "@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
 "into @file{build/books/@var{key}/@var{key}-a4.pdf} and @file{@var{key}-"
 "let.pdf}, with @option{--define-default=paper-size=a4} and @option{--define-"
 "default=paper-size=letter}.  LilyPond takes the score files from the copies "
 "in @file{build/ly/}, after any conversion, and includes @file{catalog/"
-"footer.ily}, as for the pieces, so that each piece ends with its own footer, "
-"and @file{catalog/composers.ily}, as for a piece whose files set no "
-"@code{composer} field.  make engraves a book again when one of its pieces is "
-"engraved again or when the book, @file{collections/book.ily}, or the script "
-"changes, and leaves out a book whose pieces are not all in the build, as "
-"with @code{PIECES_UNDER}.  @samp{make check} lists the books that did not "
-"engrave, with their logs in @file{build/books/}, and in a build of every "
-"piece, the books that name a score file of no piece."
+"footer.ily} and @file{catalog/typesetters.ily}, as for the pieces, so that "
+"each piece ends with its own footer, and @file{catalog/composers.ily}, as "
+"for a piece whose files set no @code{composer} field.  make engraves a book "
+"again when one of its pieces is engraved again or when the book, "
+"@file{collections/book.ily}, or the script changes, and leaves out a book "
+"whose pieces are not all in the build, as with @code{PIECES_UNDER}.  "
+"@samp{make check} lists the books that did not engrave, with their logs in "
+"@file{build/books/}, and in a build of every piece, the books that name a "
+"score file of no piece."
 msgstr ""
 "@samp{make books} 用 @file{build-aux/engrave-book.sh} 把每本合订本分别以 "
 "@option{--define-default=paper-size=a4} 和 @option{--define-default=paper-"
 "size=letter} 排版为 @file{build/books/@var{key}/@var{key}-a4.pdf} 和 "
 "@file{@var{key}-let.pdf}。LilyPond 从 @file{build/ly/} 中的副本读取乐谱文件"
 "（如果经过转换，读的是转换后的版本），像对待乐曲那样包含 @file{catalog/"
-"footer.ily}，使每首乐曲都以自己的页脚结束，并像对待没有设置 @code{composer} "
-"字段的乐曲那样包含 @file{catalog/composers.ily}。当合订本中的某首乐曲重新排"
-"版，或者合订本、@file{collections/book.ily} 或脚本有改动时，make 会重新排版这"
-"本合订本；如果合订本中的乐曲不全在本次构建范围内（例如设置了 "
-"@code{PIECES_UNDER}），就跳过它。@samp{make check} 会列出排版失败的合订本（日"
-"志在 @file{build/books/}）；在构建全部乐曲时，还会列出所引用的乐谱文件不属于"
-"任何乐曲的合订本。"
+"footer.ily} 和 @file{catalog/typesetters.ily}，使每首乐曲都以自己的页脚结束，"
+"并像对待没有设置 @code{composer} 字段的乐曲那样包含 @file{catalog/"
+"composers.ily}。当合订本中的某首乐曲重新排版，或者合订本、@file{collections/"
+"book.ily} 或脚本有改动时，make 会重新排版这本合订本；如果合订本中的乐曲不全在"
+"本次构建范围内（例如设置了 @code{PIECES_UNDER}），就跳过它。@samp{make "
+"check} 会列出排版失败的合订本（日志在 @file{build/books/}）；在构建全部乐曲"
+"时，还会列出所引用的乐谱文件不属于任何乐曲的合订本。"
 
 #. type: Plain text
-#: building.texi:225
+#: building.texi:240
 msgid ""
 "To engrave one book, @code{PIECES_UNDER} names the directories of its pieces:"
 msgstr "要排版单本合订本，用 @code{PIECES_UNDER} 指定其中乐曲所在的目录："
 
 #. type: example
-#: building.texi:228
+#: building.texi:243
 #, no-wrap
 msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:233
+#: building.texi:248
 msgid ""
 "Once make has engraved its pieces, LilyPond also compiles a book by hand in "
 "its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
@@ -3524,18 +3557,19 @@ msgstr ""
 "@file{ftp/} 读取："
 
 #. type: example
-#: building.texi:240
+#: building.texi:256
 #, no-wrap
 msgid ""
 "cd collections/sorop1\n"
 "lilypond --include=../../build/ly --include=../../catalog \\\n"
 "  --define-default=include-settings=../../catalog/footer.ily \\\n"
+"  --define-default=include-settings=../../catalog/typesetters.ily \\\n"
 "  --define-default=include-settings=../../catalog/composers.ily \\\n"
 "  --define-default=paper-size=a4 book.ly\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:251
+#: building.texi:267
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
@@ -3549,7 +3583,7 @@ msgstr ""
 "@uref{https://pagefind.app/, Pagefind} 建立搜索索引。"
 
 #. type: Plain text
-#: building.texi:261
+#: building.texi:277
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3569,7 +3603,7 @@ msgstr ""
 "乐曲列表之间给出它们的链接（参见@ref{排版合订本}）。"
 
 #. type: Plain text
-#: building.texi:279
+#: building.texi:295
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on @url{http://"
 "localhost:8000}, or on another port with @samp{make serve "
@@ -3603,7 +3637,7 @@ msgstr ""
 "help} 会列出所有目标和变量。"
 
 #. type: Plain text
-#: building.texi:293
+#: building.texi:309
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3627,7 +3661,7 @@ msgstr ""
 "语言的页面，某种语言的搜索页面只查找该语言的页面。"
 
 #. type: Plain text
-#: building.texi:299
+#: building.texi:315
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3640,7 +3674,7 @@ msgstr ""
 "匹配以斜杠结尾的地址：页面的地址以斜杠结尾，乐曲文件的地址则不然。"
 
 #. type: Plain text
-#: building.texi:312
+#: building.texi:328
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3663,7 +3697,7 @@ msgstr ""
 "脚本（采用 Expat 许可证），这样 LibreJS 就会允许运行网站上的每个脚本。"
 
 #. type: Plain text
-#: building.texi:326
+#: building.texi:342
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3688,7 +3722,7 @@ msgstr ""
 "曲元数据和名录中的其他数据（例如乐曲标题和作曲家姓名）保持原样。"
 
 #. type: Plain text
-#: building.texi:334
+#: building.texi:350
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3704,7 +3738,7 @@ msgstr ""
 "中。"
 
 #. type: Plain text
-#: building.texi:349
+#: building.texi:365
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
@@ -3759,13 +3793,13 @@ msgstr ""
 #. type: table
 #: layout.texi:16
 msgid ""
-"The composers, whose names the scores print and the website shows, the "
-"typesetters, instruments, and styles, under which the website lists their "
-"pieces, the collections that the website lists, and the footer that every "
-"score prints."
+"The composers, typesetters, instruments, and styles, under which the website "
+"lists their pieces, with the names that the scores print for the composers "
+"and typesetters, the collections that the website lists, and the footer that "
+"every score prints."
 msgstr ""
-"作曲家（其名字印在乐谱上、显示在网站上）、制谱者、乐器和风格（网站按它们分类"
-"列出乐曲）、网站列出的曲集，以及每份乐谱都会印出的页脚。"
+"作曲家、制谱者、乐器和风格（网站按它们分类列出乐曲，乐谱上印出作曲家和制谱者"
+"的名字）、网站列出的曲集，以及每份乐谱都会印出的页脚。"
 
 #. type: item
 #: layout.texi:17
@@ -3904,6 +3938,28 @@ msgstr ""
 #: layout.texi:53
 msgid "The configuration of CI."
 msgstr "CI 的配置。"
+
+#~ msgid ""
+#~ "Your name, or @samp{Anonymous}.  The website shows it as the typesetter.  "
+#~ "Each name needs an entry, or a spelling of one, in @file{catalog/"
+#~ "typesetters.scm}, or @samp{make check} fails."
+#~ msgstr ""
+#~ "你的名字，或者 @samp{Anonymous}。网站会把它显示为制谱者。每个名字都必须是 "
+#~ "@file{catalog/typesetters.scm} 中某个条目的名字或其他拼写，否则 "
+#~ "@samp{make check} 会失败。"
+
+#~ msgid ""
+#~ "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
+#~ "name that the website shows and their website, in the form that "
+#~ "@file{catalog/schema.scm} describes.  The @code{maintainer} field of a "
+#~ "piece names its typesetters, separated by commas, @samp{and}, or "
+#~ "@samp{&}, and the website matches each to an entry by its name or one of "
+#~ "its other spellings."
+#~ msgstr ""
+#~ "每位制谱者在 @file{catalog/typesetters.scm} 中都有一个条目，按 "
+#~ "@file{catalog/schema.scm} 描述的格式给出网站显示的名字和个人网站。乐曲的 "
+#~ "@code{maintainer} 字段列出其制谱者，用英文逗号、@samp{and} 或 @samp{&} 分"
+#~ "隔；网站按条目的名字或其他拼写，把每个名字对应到条目。"
 
 #~ msgid ""
 #~ "@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "

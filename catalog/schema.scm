@@ -1,12 +1,12 @@
 ;;; -*- coding: utf-8 -*-
-;;; Forms of the catalog of composers in composers.scm, which composers.ily
-;;; loads for the scores and site/catalog.scm for the website, and of the
-;;; catalogs of typesetters, instruments, styles, and collections in
-;;; typesetters.scm, instruments.scm, styles.scm, and collections.scm,
-;;; which site/catalog.scm loads, each after this file.  The typesetters,
-;;; the instruments and styles, and the collections come at the end of
-;;; this file.  Each composer form adds an entry to catalog-composers
-;;; under its key:
+;;; Forms of the catalogs of composers and typesetters in composers.scm and
+;;; typesetters.scm, which composers.ily and typesetters.ily load for the
+;;; scores and site/catalog.scm for the website, and of the catalogs of
+;;; instruments, styles, and collections in instruments.scm, styles.scm,
+;;; and collections.scm, which site/catalog.scm loads, each after this
+;;; file.  The typesetters, the instruments and styles, and the
+;;; collections come at the end of this file.  Each composer form adds an
+;;; entry to catalog-composers under its key:
 ;;;
 ;;;   (composer BachJS "Johann Sebastian Bach" #:born 1685 #:died 1750)
 ;;;
@@ -243,12 +243,18 @@
 ;;;
 ;;;   (typesetter LarsenG "Glen Larsen")
 ;;;
-;;; The name is how the website shows the typesetter.  The maintainer field
-;;; of a piece names its typesetters, separated by commas, and, or &, each
-;;; by the name of their entry or one of its other spellings, in which case
-;;; and runs of spaces do not matter.  Notes in the field are left out: text
-;;; in parentheses or angle brackets, such as an email address, and a
-;;; closing et al.  The other fields are optional:
+;;; The name is what the scores print and how the website shows the
+;;; typesetter.  The mutopiamaintainer field of a piece names its
+;;; typesetters by their keys, separated by commas, as in
+;;;
+;;;   mutopiamaintainer = "ZedelerR, SawerC"
+;;;
+;;; A piece without that field may still name them in its maintainer
+;;; field, separated by commas, and, or &, each by the name of their entry
+;;; or one of its other spellings, in which case and runs of spaces do not
+;;; matter.  Notes in that field are left out: text in parentheses or
+;;; angle brackets, such as an email address, and a closing et al.  The
+;;; other fields are optional:
 ;;;
 ;;;   #:spellings   Other names that headers give the typesetter, as in
 ;;;                 '("Bjorn Sothmann")
@@ -320,6 +326,33 @@
 (define (typesetter-ref key field)
   (let ((entry (assq-ref catalog-typesetters key)))
     (and entry (assq-ref entry field))))
+
+;; Keys in the mutopiamaintainer field TEXT, which separates them with
+;; commas, as strings without the spaces around them
+(define (maintainer-keys text)
+  (map (lambda (key) (string-trim-both key char-set:whitespace))
+       (string-split text #\,)))
+
+;; Keys in the mutopiamaintainer field TEXT that the catalog lacks, as
+;; strings, among them an empty key, as of a field that ends with a comma
+(define (unknown-maintainer-keys text)
+  (remove (lambda (key) (typesetter-ref (string->symbol key) 'name))
+          (maintainer-keys text)))
+
+;; Name that a score prints for the typesetters whose keys the
+;; mutopiamaintainer field TEXT gives, as in Rune Zedeler and Chris Sawer
+;; or Bas Wassink, Glen Larsen, and Urs Metzger, or #f when the catalog
+;; lacks one of the keys.  Every score takes it from here, as for the
+;; composers.
+(define (score-typesetters text)
+  (and (null? (unknown-maintainer-keys text))
+       (let ((names (map (lambda (key) (typesetter-ref (string->symbol key) 'name))
+                         (maintainer-keys text))))
+         (case (length names)
+           ((1) (car names))
+           ((2) (string-append (car names) " and " (cadr names)))
+           (else (string-append (string-join (drop-right names 1) ", ")
+                                ", and " (last names)))))))
 
 ;; TEXT without its notes: the text in parentheses or angle brackets and a
 ;; closing et al.

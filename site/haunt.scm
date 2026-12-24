@@ -436,7 +436,8 @@ their licenses."))
       ((text . rest) (cons (english-text text) (loop rest linked))))))
 
 ;; Names of the typesetters of a piece: those of their entries, then the
-;; names that the catalog lacks, as the maintainer field gives them
+;; keys or names that the catalog lacks, as the mutopiamaintainer or the
+;; maintainer field gives them
 (define (typesetter-names piece)
   (append (map typesetter-name (ref piece 'typesetters '()))
           (ref piece 'other-typesetters '())))

@@ -1,7 +1,8 @@
 ;;; -*- coding: utf-8 -*-
 ;;; Typesetters of the archive, one typesetter form each, as schema.scm
-;;; defines it, in the order of their keys.  The maintainer field of each
-;;; piece names its typesetters, which maintainer-typesetters matches to
+;;; defines it, in the order of their keys.  The mutopiamaintainer field of
+;;; a piece names its typesetters by these keys, and the maintainer field of
+;;; a piece without it names them, which maintainer-typesetters matches to
 ;;; these entries by their names and spellings.
 
 (typesetter AkbasE "Emre Akbas")

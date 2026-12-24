@@ -20,8 +20,9 @@
 ;;;   typesetters   Key of each typesetter of a piece, with the name and the
 ;;;                 website of their entry
 ;;;   unknown-typesetters
-;;;                 Path of each piece whose maintainer field names someone
-;;;                 whom no typesetter matches, followed by those names
+;;;                 Path of each piece whose mutopiamaintainer field gives a
+;;;                 key, or whose maintainer field names someone, whom no
+;;;                 typesetter matches, followed by those keys or names
 ;;;   instruments   Key of each instrument of a piece and its name
 ;;;   unknown-instruments
 ;;;                 Path of each piece whose instrument field matches no
@@ -36,8 +37,9 @@
 ;;;   pieces        Pieces that engraved
 ;;;
 ;;; A piece takes each field from the header field mutopiaX when it has
-;;; text and from X otherwise, its typesetters from the names in its
-;;; maintainer field, as catalog/schema.scm matches them to the entries of
+;;; text and from X otherwise, its typesetters from the keys in its
+;;; mutopiamaintainer field, or else from the names in its maintainer
+;;; field, as catalog/schema.scm matches them to the entries of
 ;;; catalog/typesetters.scm, and its instruments and styles from the words
 ;;; of its instrument and style fields, as catalog/schema.scm matches them
 ;;; to the entries of catalog/instruments.scm and catalog/styles.scm.  The
@@ -215,6 +217,11 @@
          (value (or (text (string-append "mutopia" name)) (text name))))
     (and value (string-skip value char-set:whitespace) value)))
 
+;; Text of the header field FIELD as header-text gives it, but only from the
+;; field of that name in that case, as LilyPond reads it
+(define (exact-header-text header field)
+  (header-text (filter (lambda (entry) (eq? (car entry) field)) header) field))
+
 ;; Date of a publishDate field TEXT in ISO 8601, as in 2008-06-15, or #f.
 ;; The date is that of the last update of the piece, or of its publication
 ;; if it has had none.
@@ -250,7 +257,18 @@
          (text (lambda fields (any (cut header-text header <>) fields)))
          (path (ref meta 'path))
          (maintainer (text 'maintainer))
-         (typesetters (if maintainer (maintainer-typesetters maintainer) '()))
+         ;; Typesetters, each a key or a name paired with the key of its
+         ;; entry or #f: the keys in the mutopiamaintainer field, or else
+         ;; the names in the maintainer field
+         (typesetters
+          (cond ((exact-header-text header 'mutopiamaintainer)
+                 => (lambda (keys)
+                      (map (lambda (key)
+                             (cons key (and (typesetter-ref (string->symbol key) 'name)
+                                            (string->symbol key))))
+                           (maintainer-keys keys))))
+                (maintainer (maintainer-typesetters maintainer))
+                (else '())))
          (instrument-parts (parts-of 'instrument (text 'instrument)))
          (style-parts (parts-of 'style (text 'style))))
     (filter
@@ -276,7 +294,8 @@
        (metre . ,(text 'metre 'meter))
        (arranger . ,(text 'arranger))
        (maintainer . ,maintainer)
-       ;; Keys of the typesetters, and the names that the catalog lacks
+       ;; Keys of the typesetters, and the keys or names that the catalog
+       ;; lacks
        (typesetters . ,(delete-duplicates
                         (filter-map (match-lambda
                                       ((_ . key) (and key (symbol->string key))))

@@ -5,10 +5,12 @@
 # writes a stamp file STAMPDIR/PIECE.stamp for each piece.  A stamp lists
 # the SHA-256 of every file of the piece, the name that
 # catalog/composers.scm gives each composer key in a mutopiacomposer field
-# of the piece, the LilyPond version, and the hashes of the lilypond on the
-# PATH, of the engraving script and the functions that it sources, and of
-# catalog/composers.ily, the catalog/schema.scm that it loads, and
-# catalog/footer.ily, and it is rewritten only when that list changes.
+# of the piece and that catalog/typesetters.scm gives each typesetter key
+# in a mutopiamaintainer field, the LilyPond version, and the hashes of the
+# lilypond on the PATH, of the engraving script and the functions that it
+# sources, and of catalog/composers.ily, catalog/typesetters.ily, the
+# catalog/schema.scm that they load, and catalog/footer.ily, and it is
+# rewritten only when that list changes.
 # A piece's output depends on its stamp alone, so make rebuilds exactly the
 # pieces whose inputs changed, whatever the modification times of the
 # sources, which Git sets to the time of the checkout.
@@ -41,28 +43,46 @@ fi
 here=$(dirname -- "${BASH_SOURCE[0]}")
 
 # Inputs of every piece: LilyPond, the engraving recipe, and the files that
-# give each score its composer from the catalog and its footer
+# give each score its composer and typesetters from the catalog and its
+# footer
 common="lilypond ${LILYPOND_VERSION:?is not set; run the script from make}
 ${LILYPOND_HASH:?is not set; run the script from make}  lilypond
 $(sha256sum <"$here/engrave-piece.sh" | cut --delimiter=' ' --fields=1)  build-aux/engrave-piece.sh
 $(sha256sum <"$here/piece-files.sh" | cut --delimiter=' ' --fields=1)  build-aux/piece-files.sh
-$(sha256sum -- catalog/composers.ily catalog/schema.scm catalog/footer.ily)"
+$(sha256sum -- catalog/composers.ily catalog/typesetters.ily catalog/schema.scm catalog/footer.ily)"
 
-# Name of each composer, as lines of the key, a tab, and the name as
-# catalog/composers.scm writes it, which is on the line of the key
+# Name of each composer and typesetter, as lines of composer or
+# typesetter, a space, the key, a tab, and the name as
+# catalog/composers.scm or catalog/typesetters.scm writes it, which is on
+# the line of the key
 names() {
   sed --quiet --regexp-extended \
-    's/^\(composer ([^ ]+) ("([^"\\]|\\.)*").*/\1\t\2/p' catalog/composers.scm
+    's/^\((composer|typesetter) ([^ ]+) ("([^"\\]|\\.)*").*/\1 \2\t\3/p' \
+    catalog/composers.scm catalog/typesetters.scm
 }
 
-# Composer key of each mutopiacomposer field under ftp/, as lines of the
-# file, a tab, and the key, sorted by file, following symbolic links as
-# find does below
+# Key of the composer of each mutopiacomposer field and of each typesetter
+# of each mutopiamaintainer field under ftp/, which separates them with
+# commas, as lines of the file, a tab, composer or typesetter, a space, and
+# the key, sorted by file, following symbolic links as find does below
 keys() {
-  { grep --dereference-recursive --only-matching --with-filename \
-    --extended-regexp 'mutopiacomposer[[:space:]]*=[[:space:]]*"[^"]*"' \
+  { grep --dereference-recursive --text --only-matching --with-filename \
+    --extended-regexp 'mutopia(composer|maintainer)[[:space:]]*=[[:space:]]*"[^"]*"' \
     --include='*.ly' --include='*.ily' --include='*.lyi' -- ftp || true; } |
-    sed --regexp-extended 's/^([^:]*):.*"([^"]*)"$/\1\t\2/' |
+    awk '
+      match($0, /:mutopia(composer|maintainer)/) {
+        file = substr($0, 1, RSTART - 1)
+        kind = substr($0, RSTART + 8, RLENGTH - 8) == "composer" ? "composer" : "typesetter"
+        value = $0
+        sub(/"$/, "", value)
+        sub(/.*"/, "", value)
+        n = split(value, keys, ",")
+        for (i = 1; i <= n; i++) {
+          gsub(/^[[:space:]]+|[[:space:]]+$/, "", keys[i])
+          printf "%s\t%s %s\n", file, kind, keys[i]
+        }
+      }
+    ' |
     LC_ALL=C sort --stable --field-separator=$'\t' --key=1,1
 }
 
@@ -108,11 +128,11 @@ find -L ftp -type f ! -name '.*' -print0 |
       while ((getline line < path) > 0)
         old = old line "\n"
       close(path)
-      if (old != body[piece] composers[piece] common "\n") {
+      if (old != body[piece] entries[piece] common "\n") {
         dir = path
         sub(/\/[^\/]*$/, "", dir)
         system("mkdir --parents \047" dir "\047")
-        printf "%s%s%s\n", body[piece], composers[piece], common > path
+        printf "%s%s%s\n", body[piece], entries[piece], common > path
         close(path)
       }
     }
@@ -123,20 +143,20 @@ find -L ftp -type f ! -name '.*' -print0 |
       for (i = 0; i < 256; i++)
         ord[sprintf("%c", i)] = i
     }
-    # Name of each key
+    # Name of each composer and typesetter key
     FILENAME == ARGV[1] {
       split($0, f, "\t")
       name[f[1]] = f[2]
       next
     }
-    # Keys of each piece with their names, each once in the order of the
-    # files
+    # Composer and typesetter keys of each piece with their names, each
+    # once in the order of the files
     FILENAME == ARGV[2] {
       split($0, f, "\t")
       p = piece_of(f[1])
       if (!((p, f[2]) in seen)) {
         seen[p, f[2]] = 1
-        composers[p] = composers[p] "composer " f[2] " " name[f[2]] "\n"
+        entries[p] = entries[p] f[2] " " name[f[2]] "\n"
       }
       next
     }
