@@ -260,7 +260,6 @@ upperMiddle = \relative c' {
   | <es gs>4. ~ q4 s8
   | s2.
   | s2.
-  \forceShiftOn
   | gs4. gs
   | gs4. gs
   | gs2.
@@ -271,7 +270,6 @@ upperMiddle = \relative c' {
   | s2.
   | <fss as>2.
   | <ds fss>2.
-  \forceShiftOff
   | <b ds>4. ~ q4 s8
   | s2. * 3
 
