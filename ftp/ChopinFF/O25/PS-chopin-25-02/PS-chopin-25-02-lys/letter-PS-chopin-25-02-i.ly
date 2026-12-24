@@ -1844,7 +1844,6 @@ rechts = \relative c'{
 %%%   BEGINN    AUSTAUSCH - BLOCK nicht-midi   --- % no-midi
 %%%                                            --- % no-midi
     \override Slur #'direction = #1 %                  % no-midi
-    \override Fingering #'avoid-slur = #'outside %     % no-midi
     \set fontSize = #-2 %                              % no-midi
     #(Bogen -.2 1.5 #t) %                              % no-midi
     \grace %                                           % no-midi
