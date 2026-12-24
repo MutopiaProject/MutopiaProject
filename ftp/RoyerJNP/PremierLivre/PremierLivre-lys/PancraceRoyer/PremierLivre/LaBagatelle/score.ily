@@ -21,7 +21,7 @@
           <sold' si'>4( <la' do''>8) r <sol' si'>4 |
           <<
             {
-              \slurDown \appoggiatura si'8 \voiceOne <mi'' do''>4 re'' sol'' |
+              \appoggiatura si'8 \voiceOne <mi'' do''>4 re'' sol'' |
               \slurDown \appoggiatura fad''8 mi''4 fad'' \mordent sol''8 la''32 sol'' fad'' sol''
             } \\
             {
