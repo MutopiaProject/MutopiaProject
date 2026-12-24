@@ -252,7 +252,6 @@ tenor = \relative do' {
   \te
   \hu
   \fd
-  \otm
   la8  ^\markup { \musicglyph #"p" \italic { \null\null\null\null "(legato e dolce)" } } ~
   |%1
   la4. s8 \of dod-1 si
