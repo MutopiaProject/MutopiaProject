@@ -23,9 +23,6 @@
 
 
 \paper {
-  %% Page breaking
-  #(define page-breaking ly:minimal-breaking)
-
   %% Margins, line width
   left-margin = 12\mm
   right-margin = 12\mm
