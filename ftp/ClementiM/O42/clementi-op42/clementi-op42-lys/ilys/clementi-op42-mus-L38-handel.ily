@@ -35,9 +35,9 @@ LessonXXXVIIIUpperA= \relative c''{
       }
     >>
     %LINE 3
-    \set Score.measurePosition = #(ly:make-moment 1 4) <a e cis>2.\arpeggio-2-3-5
+    \partial 2. <a e cis>2.\arpeggio-2-3-5
   }
-  \set Score.measurePosition = #(ly:make-moment 3 4) a4-1
+  \partial 4 a4-1
   <<
     {
       e'-2-4 e8.-2-4 d16-1-3 e4-2-4 fis-3-5|
@@ -85,7 +85,7 @@ LessonXXXVIIIUpperA= \relative c''{
     {e-1-2-3 e8 e e4-1-2-3 e8-3 g-5|fis4-4 s2.|}
     \\{<d b>2 <cis a>4 a|a e'8^\markup{\finger 3} d^\markup{\finger 2} e4.^\trill d8|}
   >>
-  \set Score.measurePosition = #(ly:make-moment 1 4) <d a fis>2. \bar "|."
+  \partial 2. <d a fis>2. \bar "|."
 
 }
 
@@ -108,9 +108,9 @@ LessonXXXVIIILowerA=\relative c{
     fis8-3 e-4 fis gis fis4-3 d-1|
     b-4 a-5 e'-1 e,
     %LINE 3
-    \set Score.measurePosition = #(ly:make-moment 1 4) a2.
+    \partial 2. a2.
   }
-  \set Score.measurePosition = #(ly:make-moment 3 4) a4
+  \partial 4 a4
   a'2 g4 fis|
   e2 a-1|
   d,4-5 d'-1 cis-2 b-3|
@@ -132,5 +132,5 @@ LessonXXXVIIILowerA=\relative c{
   <b b,><b b,>8<b b,><b b,>4 fis-2|
   g-1 e-3 a-1 cis-2|
   <<{s4 fis, s2}\\{d'4^\markup{\finger 1} d, a'<a e cis a>}>>
-  \set Score.measurePosition = #(ly:make-moment 1 4) <a fis d>2. \bar "|."
+  \partial 2. <a fis d>2. \bar "|."
 }

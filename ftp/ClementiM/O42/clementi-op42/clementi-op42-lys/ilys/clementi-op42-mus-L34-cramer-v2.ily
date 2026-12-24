@@ -36,10 +36,10 @@ LessonXXXIVUpperC= \relative c''{
       }\\{s8 e\rest d s4}
     >>
     <bes' d,>8 bes,32[( c e g])|
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     <g bes,>4^( <f a,>8^)
     \repeat volta 2{
-      \set Score.measurePosition = #(ly:make-moment 3 8)
+      \partial 8
       \stemUp c'32 a c a
       %LINE 3
       <d bes>8 ees32[ c ees c] \autoBeamOff<f d>8 \stemNeutral <bes g>^(\fz|
@@ -95,7 +95,7 @@ LessonXXXIVUpperC= \relative c''{
       <f d>
       \once \override Slur #'control-points = #'( ( 0.4981 . -3.5865) ( 3.4869 . -4.782) ( 9.5641 . -4.3835) ( 11.955 . -2.9888) )
       <d bes'>([ <g ees>-|)] a,32\p[ c ees a]|
-      \set Score.measurePosition = #(ly:make-moment 1 8)
+      \partial 4.
       \once \override Slur #'control-points = #'( ( 1.8818 . 2.324) ( 6.3097 . 4.206) ( 13.726 . 4.317) ( 17.711 . 2.435) )
       <a ees c>4^( <bes d, bes>8^)
     }
@@ -116,11 +116,11 @@ LessonXXXIVLowerC = \relative c'{
     f8 e32[ f e f] \autoBeamOff \stemUp f,8 \stemNeutral <a'fis>|
     \autoBeamOn <bes g>4 <bes f>8<a ees>|
     <bes d,>8 r r g,32[ a bes g]|c8 d32[ e f d] bes8[ c]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
-    r e32[ f e f] f,8
+    \partial 4.
+    r8 e32[ f e f] f,8
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \change Staff = "upper" \stemDown f''8_~
     f <f ees> <f d> \change Staff = "lower" bes,,32[ bes' bes, bes']
     bes,8 bes32[ bes' bes, bes'] \autoBeamOff bes,8 bes' \autoBeamOn
@@ -133,7 +133,7 @@ LessonXXXIVLowerC = \relative c'{
     \once \override Slur #'control-points = #'( ( 0.8966 . 3.486) ( 3.8854 . 4.881) ( 8.5679 . 5.08) ( 11.357 . 3.686) )
     <bes g>[( <a c>)]-| \autoBeamOn \stemUp a,32( bes c a)
     bes8 bes,32[ d f bes] ees,8 f
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     r8 a32[ bes a bes] bes,8
   }
 }

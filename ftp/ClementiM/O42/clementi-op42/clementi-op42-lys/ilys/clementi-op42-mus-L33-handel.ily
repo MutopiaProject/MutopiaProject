@@ -21,11 +21,11 @@ LessonXXXIIIUpper=\relative c''{
     \once \override Slur #'control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
     f_( \grace{c'16-3[ d-4]} ees4-5_) d8-4 c-3|
     \grace ees8-5 d4-4 c8-3 bes-2 \preTrill a4.\trill^\trillFour bes8-4|
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <bes f d>2-1-2-4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     f'4-1 bes-4
     a\prallmordent-3 g8-2 f-1 g4-3 a8-4 f-2|
     <<
@@ -49,7 +49,7 @@ LessonXXXIIIUpper=\relative c''{
     a4_\prallmordent g8
     \once \override Slur #'control-points = #'( ( 2.3757 . -0.4598) ( 3.5252 . -0.4598) ( 4.3682 . -0.0) ( 5.2112 . 0.536) )
     f_( \grace{c'16[ d]} ees4_) d8 c|\grace ees8 d4 c8 bes a4.\trill bes8|
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <bes f d>2
   }
 }
@@ -69,11 +69,11 @@ LessonXXXIIILower=\relative c{
     %LINE 2
     f4-2 d-5 g-2 a-1|
     bes4-2 ees,4-5 f4-1 f,4-5
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <<{<f'd>2-3-2-1}\\{bes,}>>
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     a'4-1 g-2
     f-3 a-1 bes-2 g-4|
     c2-1 f,8-3 c-5 f-3 a-1|
@@ -110,7 +110,7 @@ LessonXXXIIILower=\relative c{
     f-3 bes-2 ees,-4 c-5|
     f-3 d-5 g-2 a-1|
     bes-2 ees,-5 f-1 f,-5
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 2
     <<{<f'd>2-3-2-1}\\{bes,}>>
 
   }

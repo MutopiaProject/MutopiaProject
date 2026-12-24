@@ -25,11 +25,11 @@ LessonXIVUpper= \relative c'{
     %LINE 3
     g' g, g' g, g' g,  g' g, g' g, g' g,  g' g, g' g, g' g,  g' g, g' g, g' g,|
     g' g, g' g, g' g,  g'8-5 f-3 e-1 a-3 b-4 c-5 \preTrill d,4\prallprall^\trillThree c8-1|
-    \set Score.measurePosition = #(ly:make-moment 10 8)
+    \partial 4
     <c g e>4-1-2-4|
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 8)
+    \partial 8*10
     c8-1 c-1 d-2 e-3 f\prallprall-4 g-5 f-4 f-3 g-4 a-5|
     d,-1 bes-2 d-3 d\prallprall-3 cis-2 d-3 e-4 f-5 e-4 e-3 f-4 g-5|
     \preTrill cis,4\trill^\markup{\finger 2} a'8-5 a-5 a, a'
@@ -68,7 +68,7 @@ LessonXIVUpper= \relative c'{
     c16 c, c' c, c' c,   c' c, c' c, c' c,   c' c, c' c, c' c,   c' c, c' c, c' c,|
     c' c, c' c, c' c,   c' c, c' c, c' c,   c' c, c' c, c' c,   c' c, c' c, c' c,|
     c' c, c' c, c' c,   c'8-5 bes\prall-3 a-2 g-1 a-4 f-2 g4\prallprall^\trillFour f8-2|
-    \set Score.measurePosition = #(ly:make-moment 10 8)
+    \partial 4
     <<{<f c>4-1-2-4}\\{a,4}>>
   }
 }
@@ -97,11 +97,11 @@ LessonXIVLower = \relative c'{
     %LINE 3
     c8-3 e-1 c-3 b-4 d g,  c e c  b d g,|
     c-1 e-2 c-1 e,4-3 c8-5 f4-2 d8-4 <<{g4-1 g,8}\\{g'4.}>>
-    \set Score.measurePosition = #(ly:make-moment 10 8)
+    \partial 4
     <c c,>4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 8)
+    \partial 8*10
     r8 c'4-1  bes8-2 <<{s4 c8-1~ c4 c8}\\{a4.-3~ <a f>4.-5}>>|
     <<{s4 bes,8-5 s4 s4 s8 bes'8-2~ bes4 bes8-2|}\\{bes4.^\trillTwo bes4-1 a8-2 g4.-3~ <g e>-5|}>>
     a4-1 a8-1 e4-3 g8-1
@@ -129,7 +129,7 @@ LessonXIVLower = \relative c'{
     f8-3 a-1 f-3 e-4 g-2 c,-5 f-3 a-1 f e g c,|
     f8-3 a-1 f-3 e-4 g-2 c,-5 f-3 a-1 f e g c,|
     f-1 a-2 f-1 a,4-3 f8-5 bes4-2 g8-4 <<{c4-1 c,8}\\{c'4.}>>
-    \set Score.measurePosition = #(ly:make-moment 10 8)
+    \partial 4
     <f f,>4
   }
 }

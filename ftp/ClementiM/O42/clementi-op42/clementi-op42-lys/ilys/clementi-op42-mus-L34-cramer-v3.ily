@@ -27,7 +27,7 @@ LessonXXXIVUpperD= \relative c''{
       f'-5[_\markup{\italic "dimin."} bes,-2 f-1] a-3[ f-1 ees-2]  bes'-5[ f-2 d-1] d'-5[ bes-4 d,-1]
       des'-5[ bes-4 e,-1]  c'-5[ a-4 f-2]  bes-5[ g-3 d-1]  g-5[ e-4 bes-2]
     }
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     \times 2/3 {g'16-5[ e-4 bes-2] g'[ e bes]} <f' a,>8
   }
   \repeat volta 2{
@@ -46,13 +46,12 @@ LessonXXXIVUpperD= \relative c''{
       \change Staff = "upper" ees'-5[ \change Staff = "lower" c-3 a-1]
       \change Staff = "upper" d-4[ \change Staff = "lower" bes-2 g-1]
       \change Staff = "upper" ees'-5[ \change Staff = "lower" c-3 g-1]  c-5[ a-4 ees-2]
-
-      \set Score.measurePosition = #(ly:make-moment 1 8)
-      c'16[ a ees]  c'[ a ees]
     }
+    \partial 4.
+    \times 2/3 {c'16[ a ees]  c'[ a ees]}
     <bes' d,>8
   }
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 8
   \change Staff = "upper"
   f''8-\tweak #'stencil ##f \f
   <<
@@ -70,7 +69,7 @@ LessonXXXIVUpperD= \relative c''{
     {<g'bes,>8 bes,\rest <a f ees c> bes\rest}
     \\{g8 s4.}
   >>
-  \set Score.measurePosition = #(ly:make-moment 1 8)
+  \partial 4.
   <bes f d bes>4 r8
   \bar "|."
 }
@@ -90,11 +89,11 @@ LessonXXXIVLowerD= \relative c{
     <g g,>4 f8 ees
     d c bes4
     g8[ a] bes[ c]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
-    f[ f, f']
+    \partial 4.
+    f8[ f, f']
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     <c'f,>8
     <d bes>[ <c f,> <bes d,>] \clef treble
     <<
@@ -110,14 +109,14 @@ LessonXXXIVLowerD= \relative c{
     \clef bass ees,[( d c]) fis,
     g4 \stemDown c8 c,
     fis g ees[ f]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
-    bes[ bes,] bes'
+    \partial 4.
+    bes8[ bes,] bes'
   }
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 8
   r8
   r \change Staff = "upper" <f'' d>_([ <g ees>)] \change Staff = "lower" fis,
   <d' bes g>4 r4
   <des bes g e>8_\ff r \stemNeutral <f,c f,> r
-  \set Score.measurePosition = #(ly:make-moment 1 8)
+  \partial 4.
   <bes, bes,>4 r8
 }

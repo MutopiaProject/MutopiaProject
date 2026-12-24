@@ -32,7 +32,7 @@ LessonXLVIIUpper = \relative c''{
     >>
   }
   \repeat volta 2 {
-    \set Timing.measurePosition = #(ly:make-moment 5/8)
+    \partial 8
     \stemDown c'8-5			 %8
     c8-4 bes aes  c bes aes		 %9
     \preTrill bes4.\trill^\switchFourThree
@@ -105,7 +105,7 @@ LessonXLVIILower= \relative c {
 
 
   \repeat volta 2 {
-    \set Timing.measurePosition = #(ly:make-moment 5/8)
+    \partial 8
     g'8				 %8
     <<
       {

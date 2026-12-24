@@ -19,11 +19,11 @@ LessonXXXIVUpperB=\relative c'{
     %LINE 2
     \stemUp <f bes,> f,_1 g_2 a_3 bes_4 f_1 bes_5 d,_1)
     e_\markup{\italic \smaller "dimin."}^2 bes'-5 f-3 a-5 d,-2[ bes'-5 bes,-1 e-3](|
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     <g e bes>4-1-3-5)^( <f a,>8^)-1-4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     c'16 a \noBreak
     d bes ees c f d bes bes'|\stemDown bes, bes' bes, bes' bes, bes' f d|
     \stemUp bes' g aes f g ees f d|
@@ -32,7 +32,7 @@ LessonXXXIVUpperB=\relative c'{
     bes'-5 bes,-1 c-2 d-3 ees-4 bes-1 ees-5 bes-2|
     c-3_\p ees-5 bes-2 d-4 \change Staff = "lower" \autoBeamOff g,[ \change Staff = "upper" \stemDown ees' \change Staff = "lower" \stemUp ees, a]|
     \autoBeamOn
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     <c ees,>4^( <bes d,>8^)
   }
 }
@@ -47,11 +47,11 @@ LessonXXXIVLowerB=\relative c'{
     <bes d>4 r8 <f^~ a,>|\stemUp <f bes,>8 d16 ees <d bes>8 bes \stemNeutral|
     f' f, r fis'^\markup{\italic "rf"}|g g,g'f16 ees|
     d4 r8 bes|c[ d bes c]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     r16 f[ e f] f,8
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \change Staff = "upper"
     \stemDown f''8_~
     f[ ees d] \change Staff = "lower" <ees f,>
@@ -60,7 +60,7 @@ LessonXXXIVLowerB=\relative c'{
     <aes ees~>4 <g ees>8 d\rest|
     \change Staff = "lower" ees,[ d ees] <fis fis,>|
     <g g,>4. \stemDown g,8(|a[ bes) ees,-| f-|]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     g16\rest bes[ a bes] \stemNeutral
     \once \override NoteColumn #'ignore-collision = ##t
     bes,8

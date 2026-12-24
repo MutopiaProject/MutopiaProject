@@ -45,7 +45,7 @@ LessonXXIXUpper= \relative c'{
   b4-1 e dis e|fis2\turn e,8-1 fis g fis|
   e-1 fis-2 g-1 a-2 \stemUp b-3 c-4 a-2 b-4|\stemNeutral g-1 a-4 fis-2 g-3 e-1 fis g a|
   b4-1 e-3 dis8 e fis dis|
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   e2 \bar "|."
 }
 LessonXXIXLower = \relative c{
@@ -87,6 +87,6 @@ LessonXXIXLower = \relative c{
   <e b e,>1~|<e b e,>1|<e b e,>2 fis4 e|
   <dis b e,>2 r|<e b e,> dis|<e b e,>r|
   <<{e fis}\\{<b, e,>1}>>
-  \set Score.measurePosition = #(ly:make-moment 2 4)
+  \partial 2
   <g' b, e,>2 \bar "|."
 }

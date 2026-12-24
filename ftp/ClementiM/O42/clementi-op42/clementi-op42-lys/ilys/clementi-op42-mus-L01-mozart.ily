@@ -19,10 +19,10 @@ LessonIModeratoUpper = \relative c'''{
     g4-4 g-4 g-4 g-4 |
     f4.-3 g8-4 a4-5 f-4|
     e8-3 e-3 e4-3 d8-2 d-2 d4-2 |
-    \set Score.measurePosition = #(ly:make-moment 1 4) c-1 e-3 c-1|
+    \partial 2. c4-1 e-3 c-1|
   }
   \repeat volta 2 {
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     f8-3\p e-2 |
     d4-1 d d d |
     f-3 e-2 r e-2 |
@@ -31,7 +31,7 @@ LessonIModeratoUpper = \relative c'''{
     g4-4 g g g |
     f4.-3 g8-4 a4-5 f-4|
     e8-3 e-3 e4-3 d8-2 d-2 d4-2 |
-    \set Score.measurePosition = #(ly:make-moment 1 4) c-1 e-3 c-1 |
+    \partial 2. c4-1 e-3 c-1 |
   }
 }
 LessonIModeratoLower =  \relative c'{
@@ -42,15 +42,15 @@ LessonIModeratoLower =  \relative c'{
     \partial 4 r4-\hidePiano
     c2-1 c-1   g-4 g-4   b-2 b-2
     c-1 c   e,-5-\hideForte e   f-4 f  g-3 g
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2.
     c2-1 c4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 4)
+    \partial 4
     r4-\hidePiano   <g b>2-4-2 <g b>
     <g c>-4-1 <g c>    <g b>2-4-2 <g b>   c-1 c-1
     e,-5-\hideForte e     f-4 f    g-3 g
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2.
     c2-1 c4
   }
 }

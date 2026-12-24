@@ -33,11 +33,11 @@ LessonXXXIVUpperA=\relative c''{
     <d bes>8.-2-3-\tweak #'stencil ##f \p f32-5 ees-4 <d bes>8-2-3( <ees c>-1-4)|
     %LINE 2
     <<{\stemUp<d f>8-3-5 f,-1 bes4-5~|<bes e,>8_\markup{\italic "dimin."}[<a f><bes g d><g e bes>]|}\\{s4 r8 d|s2|}>>
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     <g e bes>4( <f a,>8)
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \stemUp <c' a>8^(-\tweak #'stencil ##f \p
     <d bes>[ <ees c><f d>^)<bes bes,>~\<]|
     <bes bes,>\![ <bes bes,> <bes bes,>] <f d>|
@@ -63,11 +63,11 @@ LessonXXXIVLowerA=\relative c'{
     \stemNeutral <d' bes>-4-1 r r <f, a,>|<f bes,>4 d8 bes|f' f,4 fis8|g g'( f[ ees])|
     %LINE 2
     d4. bes8|c[ d bes c]
-    \set Score.measurePosition = #(ly:make-moment 1 8)
+    \partial 4.
     f8 f,4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 8
     \change Staff = "upper" \stemDown
     f''8_~
     f[ ees! d] \change Staff = "lower" <bes g>-3-2(|

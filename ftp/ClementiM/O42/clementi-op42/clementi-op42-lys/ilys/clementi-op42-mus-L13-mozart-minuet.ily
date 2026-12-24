@@ -18,11 +18,11 @@ LessonXIIIUpperA=\relative c''{
     %LINE 2
     <g bes>8-2-4( <f a>-1-3) <f a>-.-2-4 <f a>-.-2-4 <d bes'>-.-2-5 <bes g'>-.-1-5|
     <bes g'>-2-5( <a f'>-1-4) <a f'>-.-1-4 <a f'>-.-1-4 <bes g'>-.-2-5 <g e'>-.-1-4|
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2
     <bes g'>8-2-5( <a f'>-1-4) <a f'>4-1-4
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 4
     <a' c>8-3-5 <g bes>-1-4|
     <g bes>-1-4( <fis a>-2-3) <fis a>-. <fis a>-. <fis a>-2-4( <g bes>-3-5)|
     <f a>-2-4( <e g>-1-3) <e g>-. <e g>-. <e g>-2-4( <f a>-3-5)|
@@ -31,7 +31,7 @@ LessonXIIIUpperA=\relative c''{
     %LINE 3
     c-1( f-2 a-4) a-. a( bes-3)|f-2( a-4 c-5) c-. c( bes-4)|
     a-3( f-2) <d bes'>-.-1-5 <bes g'>-.-2-5 <a f'>-.-1-5 <g e'>-.-1-4|
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2
     <bes g'>8-2-5( <a f'>-1-4) <a f'>4-1-4|
   }
 
@@ -49,17 +49,17 @@ LessonXIIILowerA= \relative c'{
     <<{a4-2-1 s2|}\\{f4 b4\rest \clef bass c,4-3|}>>
     %LINE 2
     cis4-2 d-1 bes-3|c-1 r4 c,-5
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2
     f4-1 f,-5
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 4
     r4|
     d'8-.-5 r d'-.-1 r g,-.-2 r|c,-.-5 r c'-.-1 r f,-.-5 r|
     bes2-2 a8-3 g-4| c4-1 c,-5 r|
     %LINE 3
     <<{a'4-5-3 c-1 bes-2|a-3-1 g-4-2 e-5-3|f-4-1 s2}\\{f2.|f4 e c|d bes-5 c-4}>>
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2
     f4-1 f,4-5
   }
 }

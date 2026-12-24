@@ -18,11 +18,11 @@ LessonXXXIXUpperVoltaA= \relative c'''{
     cis a e'cis g'e|
     %LINE 2
     cis[ a g a cis a]
-    \set Score.measurePosition = #(ly:make-moment 1 4)
+    \partial 2
     <d^5 fis,^2>2
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 2 4)
+    \partial 4
     d8-5 cis-4
     d-5[ b-3 gis-2 e-1]  d'-5 cis-4|
     d[ b gis e]  d' cis|
@@ -35,16 +35,16 @@ LessonXXXIXUpperVoltaA= \relative c'''{
   %LINE 3
   \alternative{
     {
-      \set Score.measurePosition = #(ly:make-moment 1 4)
+      \partial 2
       <d fis,>2
     }
     {
-      \set Score.measurePosition = #(ly:make-moment 3 8)
+      \partial 4.
       <d fis,>4._\markup{\hspace #-1 "Fine"}
     }
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 4.
     a8-. b-. cis-.
     d4-. r8 cis-. d-. e-.
     fis4-. r8 fis-. g-. a-.
@@ -53,11 +53,11 @@ LessonXXXIXUpperVoltaA= \relative c'''{
     cis,4-2 r8 cis-2 d e
     a,4-1 r8 a b cis
     d-1[ fis-3 a-5 fis g-4 e]
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 4.
     d4-1 r8
   }
   %LINE 4
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 4.
   d8-1 fis-2 a-4
   gis4-3 r8 gis-2 b-4 d
   gis,4-2 r8 b-3 d-5 b-3
@@ -96,7 +96,7 @@ LessonXXXIXLowerVoltaA=\relative c'{
         a2 a4
         a2 a4
         <a e>2 <a e>4
-        \set Score.measurePosition = #(ly:make-moment 1 4)
+        \partial 2
         <a fis>2
       }
       \\{
@@ -107,7 +107,7 @@ LessonXXXIXLowerVoltaA=\relative c'{
         <fis d>2<fis d>4
         <g d>2 <g d>4
         \once \override NoteColumn #'force-hshift = #1.6 <g d>2 \once \override NoteColumn #'force-hshift = #1.6 <g d>4
-        \set Score.measurePosition = #(ly:make-moment 1 4)
+        \partial 2
         d2
       }
     >>
@@ -115,14 +115,14 @@ LessonXXXIXLowerVoltaA=\relative c'{
   \repeat volta 2{
     <<
       {
-        \set Score.measurePosition = #(ly:make-moment 2 4)
+        \partial 4
         d4\rest s2.*3
         s4 d4\rest d4\rest
         <a' fis>2<a fis>4
         a2 a4
         <a e>2<a e>4
       }\\{
-        \set Score.measurePosition = #(ly:make-moment 2 4)
+        \partial 4
         s4
         <d b e,>2<d b e,>4
         <d b e,>2<d b e,>4
@@ -137,16 +137,16 @@ LessonXXXIXLowerVoltaA=\relative c'{
   %LINE 3
   \alternative{
     {
-      \set Score.measurePosition = #(ly:make-moment 1 4)
+      \partial 2
       <<{<a fis>2}\\{d,2}>>
     }
     {
-      \set Score.measurePosition = #(ly:make-moment 3 8)
+      \partial 4.
       <<{<a' fis>4.}\\{d,4.}>>
     }
   }
   \repeat volta 2{
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 4.
     r4 r8
     d a'fis a d,a'
     d, a'fis a d,a'
@@ -155,11 +155,11 @@ LessonXXXIXLowerVoltaA=\relative c'{
     a,g'e g a,g'
     a,g'e g a,g'
     d[ a'fis a a,g']
-    \set Score.measurePosition = #(ly:make-moment 3 8)
+    \partial 4.
     <<{fis4}\\{d}>>r8
   }
   %LINE 4
-  \set Score.measurePosition = #(ly:make-moment 3 8)
+  \partial 4.
   r4 r8
   e d'b d e,d'
   e,d'b d e,d'
