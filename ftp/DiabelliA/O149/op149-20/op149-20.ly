@@ -118,7 +118,6 @@ secondoUp =  {
   \key f \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       r8 <a d-2 f-4>4 <a d f>8
       r8 <a d f>4 <a d f>8
