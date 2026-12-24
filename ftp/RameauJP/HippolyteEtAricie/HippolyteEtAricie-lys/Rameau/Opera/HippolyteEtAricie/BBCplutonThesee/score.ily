@@ -6,5 +6,5 @@
     \new Staff << \global \includeNotes "basse" >>
   >>
   \layout { indent = \noindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 108 4) } }
+  \midi { \tempo 4 = 108 }
 }

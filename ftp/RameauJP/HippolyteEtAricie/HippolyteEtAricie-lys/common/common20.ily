@@ -15,21 +15,21 @@
 %%%
 \paper {
   bookTitleMarkup = \markup \when-property #'header:title \column {
-  \vspace #6
+  \combine \null \vspace #6
   \fill-line { \fontsize #8 \italic \fromproperty #'header:composer
 }
-\vspace #1
+\combine \null \vspace #1
 \fill-line { \fontsize #8 \italic \fromproperty #'header:poet }
-\vspace #6
+\combine \null \vspace #6
 \fill-line { \fontsize #10 \fromproperty #'header:title }
-\vspace #6
-\fill-line { \postscript #"-20 0 moveto 40 0 rlineto stroke" }
-\vspace #6
+\combine \null \vspace #6
+\fill-line { \postscript "-20 0 moveto 40 0 rlineto stroke" }
+\combine \null \vspace #6
 \fill-line { \fontsize #4 \fromproperty #'header:date }
-\vspace #1
+\combine \null \vspace #1
 \fill-line {
   \when-property #'header:arrangement \column {
-    \vspace #4
+    \combine \null \vspace #4
     \fill-line { \fontsize #2 \fromproperty #'header:arrangement }
   }
 }

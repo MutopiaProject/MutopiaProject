@@ -43,8 +43,8 @@
 
 staffStart = {
   \set Staff.vocalName = ""
-  \once \override Staff.InstrumentName #'self-alignment-X = #RIGHT
-  \once \override Staff.InstrumentName #'stencil =
+  \once \override Staff.InstrumentName.self-alignment-X = #RIGHT
+  \once \override Staff.InstrumentName.stencil =
   #(lambda (grob)
      (let ((clef (ly:grob-property grob 'clef))
            (key (ly:grob-property grob 'key)))
@@ -66,7 +66,7 @@ staffStart = {
                                           (make-music
                                            'SkipMusic
                                            'duration
-                                           (ly:make-duration 3 0 1 1)))))
+                                           (ly:make-duration 3 0 1/1)))))
                   (score (ly:make-score music))
                   (mm (ly:output-def-lookup layout 'mm))
                   (indent (ly:output-def-lookup layout 'indent))
@@ -78,7 +78,7 @@ staffStart = {
              (ly:output-def-set-variable! layout 'ragged-right #f)
              (ly:score-add-output-def! score layout)
              (set! (ly:grob-property grob 'long-text) (markup #:score score)))))
-     (ly:system-start-text::print grob))
+     (system-start-text::print grob))
 }
 
 #(define french-clefs '((dessus french . treble)
@@ -95,7 +95,7 @@ staffStart = {
                         (vbasse bass . bass)))
 
 clef =
-#(define-music-function (parser location clef-name) (string?)
+#(define-music-function (clef-name) (string?)
    (let* ((match (string-match "^(.*)/(.*)$" clef-name))
           (clefs (assoc (string->symbol clef-name) french-clefs))
           (ancient-clef (cond (match (match:substring match 1))
@@ -123,15 +123,15 @@ clef =
                           (make-clef-set modern-clef))))))
 
 #(define (make-key-set note key-alist)
-   (let ((pitch (ly:music-property (car (ly:music-property
-                                         note 'elements))
-                                   'pitch)))
+   (let* ((elements (ly:music-property note 'elements))
+          (pitch (ly:music-property (if (pair? elements) (car elements) note)
+                                    'pitch)))
      (make-music 'KeyChangeEvent
                  'pitch-alist (ly:transpose-key-alist key-alist pitch)
                  'tonic pitch)))
 
 oldKey =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (let ((key-set (make-key-set note key-alist)))
      (if (eqv? #t (ly:get-option 'ancient-style))
          key-set
@@ -145,13 +145,13 @@ oldKey =
                                           'symbol 'InstrumentName)))))
 
 newKey =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (if (eqv? #t (ly:get-option 'ancient-style))
        (make-music 'Music)
        (make-key-set note key-alist)))
 
 keys =
-#(define-music-function (parser location note key-alist) (ly:music? list?)
+#(define-music-function (note key-alist) (ly:music? list?)
    (let ((key-set (make-key-set note key-alist)))
      (if (eqv? #t (ly:get-option 'ancient-style))
          key-set

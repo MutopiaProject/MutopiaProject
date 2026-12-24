@@ -2,12 +2,12 @@
   \new StaffGroupNoBar <<
     \new StaffGroupNoBracket <<
       \new Staff <<
-        \instrumentName \markup \center-align { Hautbois Violons }
+        \instrumentName \markup \center-column { Hautbois Violons }
         { s2.*17 \noBreak s2.*18 \noBreak }
         \global \includeNotes "dessus"
       >>
       \new Staff <<
-        \instrumentName \markup \center-align { Haute-contres Tailles }
+        \instrumentName \markup \center-column { Haute-contres Tailles }
         \global \includeNotes "haute-contre-taille"
       >>
     >>
@@ -31,5 +31,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 160 4) } }
+  \midi { \tempo 4 = 160 }
 }

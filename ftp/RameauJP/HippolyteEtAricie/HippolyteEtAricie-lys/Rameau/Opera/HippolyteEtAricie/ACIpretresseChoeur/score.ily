@@ -6,7 +6,7 @@
         \global \includeNotes "dessus"
       >>
       \new Staff <<
-        \instrumentName \markup \center-align { Haute-contres Tailles }
+        \instrumentName \markup \center-column { Haute-contres Tailles }
         \global \includeNotes "haute-contre"
       >>
       \new Staff <<
@@ -39,5 +39,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 132 4) } }
+  \midi { \tempo 4 = 132 }
 }

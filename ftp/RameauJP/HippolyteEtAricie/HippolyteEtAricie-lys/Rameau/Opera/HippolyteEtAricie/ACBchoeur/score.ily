@@ -2,11 +2,11 @@
   <<
     \new StaffGroup <<
       \new Staff <<
-        \instrumentName \markup \center-align { "Violons I" "Flûtes I" }
+        \instrumentName \markup \center-column { "Violons I" "Flûtes I" }
         \global \includeNotes "dessus1"
       >>
       \new Staff <<
-        \instrumentName \markup \center-align { "Violons II" "Flûtes II" }
+        \instrumentName \markup \center-column { "Violons II" "Flûtes II" }
         \global \includeNotes "dessus2"
       >>
       \new Staff <<
@@ -23,7 +23,7 @@
         \global \includeNotes "voix-dessus1"
       >> \includeLyrics "paroles1"
       \new Staff \withLyrics <<
-        \instrumentName \markup \center-align { "Chœur de" Prêtresses }
+        \instrumentName \markup \center-column { "Chœur de" Prêtresses }
         \global \includeNotes "voix-dessus2"
       >> \includeLyrics "paroles2"
       \new Staff \withLyrics <<
@@ -32,5 +32,5 @@
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 132 4) } }
+  \midi { \tempo 4 = 132 }
 }
