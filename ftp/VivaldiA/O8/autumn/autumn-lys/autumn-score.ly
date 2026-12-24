@@ -23,7 +23,6 @@
 
 % part=x
 %% score-only settings
-#(set-global-staff-size 18)  % or bigger paper for score?
 \paper {
   ragged-bottom = ##t
 }
