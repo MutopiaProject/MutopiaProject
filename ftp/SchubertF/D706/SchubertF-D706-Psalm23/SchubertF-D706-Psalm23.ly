@@ -1707,7 +1707,7 @@ dynPartPianoCom = {
   %81-86
   s2 s2 \cr
   s2.  \times 2/3 { s4 s8 \! }
-  \DYNEXO #'(1 . 0) \PINEXO #'(1 . 0) s2 \f \decr  \times 2/3 { s4 s8 \! }  s4
+  \PINEXO #'(1 . 0) s2 \f \decr  \times 2/3 { s4 s8 \! }  s4
   \DYNEXO #'(1.5 . 0) s2 \pp  s4 \cr  \times 2/3 { s4 s8 \! }
   \times 2/3 { s4 \decr s8 \! } s2.
   s1
