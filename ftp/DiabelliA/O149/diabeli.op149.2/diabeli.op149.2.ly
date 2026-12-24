@@ -166,7 +166,6 @@ secondoUp =  {
     }
     \alternative{
       {
-        \set fingeringOrientations = #'(left)
         <g-1 c-3 e-5>1
       }
       { <g c e>1 }
@@ -180,7 +179,6 @@ secondoDown =  {
   \time 4/4
   \clef bass
   \relative c, {
-    \set fingeringOrientations = #'(down)
     \repeat volta 2 {
       c2-4( f-1
       e-2 d4 c)
