@@ -36,7 +36,6 @@ primoUp =  {
     \override Score.OttavaBracket   #'padding = #2
     #(set-octavation 1)
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     \repeat "volta" 2 {
       % line 1
@@ -106,7 +105,6 @@ primoDown =  {
   \key g \major
   \relative c'' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     \repeat "volta" 2 {
       % linha 1
@@ -186,7 +184,6 @@ secondoUp =  {
   \key g \major
   \relative c' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     \repeat "volta" 2 {
       % line 1
@@ -260,7 +257,6 @@ secondoDown =  {
   \key g \major
   \relative c {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     \repeat "volta" 2 {
       % line 1
