@@ -1,11 +1,3 @@
-%% vertical space skip
-#(define-markup-command (vspace layout props amount) (number?)
-   "This produces a invisible object taking vertical space."
-   (let ((amount (* amount 3.0)))
-     (if (> amount 0)
-         (ly:make-stencil "" (cons -1 1) (cons 0 amount))
-         (ly:make-stencil "" (cons -1 1) (cons amount amount)))))
-%%
 \header {
   title=""
   composer = ""
