@@ -249,13 +249,13 @@ basse = \relative do, {
   %11
   mi2 r2
   %12
-  << {\stemDown \slurDown si'4 (sol4 si4 sol4)} \\ si,1 >>
+  << {si'4 (sol4 si4 sol4)} \\ si,1 >>
   %13
-  << {\stemDown \slurDown do'4 (sol4 do4 sol4)} \\ do,1 >>
+  << {do'4 (sol4 do4 sol4)} \\ do,1 >>
   %14
-  << {\stemDown \slurDown si'4 (sol4 si4 sol4)} \\ si,1 >>
+  << {si'4 (sol4 si4 sol4)} \\ si,1 >>
   %15
-  << {\stemDown \slurDown do'4 (sol4 do4) r4} \\ {do,2 ~ do4 s4} >>
+  << {do'4 (sol4 do4) r4} \\ {do,2 ~ do4 s4} >>
   %16
   \appoggiatura{ \once \override TextScript #'extra-offset = #'(0.0 . +4.0) la16^\markup{\dynamic f}  [ mi'16]} <la, la'>1
   %17
