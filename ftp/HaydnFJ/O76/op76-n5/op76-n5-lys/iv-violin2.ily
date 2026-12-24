@@ -61,7 +61,7 @@ violinIIFourthMov =  \relative e'' {
   | e8) d16( e fis8) d16( e
   | fis8) e16( fis gis8) fis16( gis
   | a8) fis16( gis a8) fis16( gis
-  | a8) gis16( a b8) \slurDown a16( b \slurNeutral
+  | a8) gis16( a b8) a16( b
 
   % 70
   | c2)\fz
