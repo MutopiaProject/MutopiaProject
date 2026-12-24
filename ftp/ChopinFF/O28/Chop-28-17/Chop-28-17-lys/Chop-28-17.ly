@@ -36,7 +36,6 @@ forceHShift = {
 shapeSlurA = \shape #'((0.5 . 1.5) (0 . 1.5) (0 . 1.5) (0 . 0)) \etc
 shapeSlurB = \shape #'((1 . 4.5) (0 . 3) (0 . 3) (0 . 0)) \etc
 shapeSlurD = \shape #'((0 . -2) (0 . 0) (0 . 0) (0 . 0)) \etc
-shapeSlurE = \shape #'((0 . 3) (0 . 3) (0 . 3) (0 . 0)) \etc
 shapeSlurF = \shape #'((0 . 0.5) (0 . 1) (0 . 1) (0 . 1)) \etc
 shapeSlurG = \shape #'((-0.5 . 4.5) (0 . 5) (0 . 6) (0 . 2)) \etc
 shapeSlurH = \shape #'((0 . 0.5) (0 . 2) (0 . 3) (0 . 0.5)) \etc
@@ -284,7 +283,7 @@ rightHandLower = \relative {
   | r8 <gs e'> q q <gs b e> q
   | s2.
   | r8 <cs, as'> q q q q
-  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' -\shapeSlurE ^(
+  | s8 \hideNotes \stemUp \tweak Stem.length 1 cs' ^(
   \unHideNotes \stemDown s s4.
   | r8 <as fs'>8 q <as cs fs> q q )
 
