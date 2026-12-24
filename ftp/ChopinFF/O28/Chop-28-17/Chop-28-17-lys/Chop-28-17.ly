@@ -245,7 +245,7 @@ rightHandLower = \relative {
   | r8 c c c c c
 
   \barNumberCheck 19
-  | r8 -\shapeSlurA ^( \stemUp <gs d'> q <gs d' gs> <gs d' fs> <gs d' e>
+  | r8 -\shapeSlurA ( \stemUp <gs d'> q <gs d' gs> <gs d' fs> <gs d' e>
   | r8 <cs a'> q q q q )
   | r8 -\shapeSlurB ^( \stemDown <cs gs'> <bs gs'> s4.
   | r8 <e cs'> q q q <e c'> )
@@ -306,9 +306,9 @@ rightHandLower = \relative {
   \barNumberCheck 65
   | s8 \stemUp \hideNotes g -\shapeSlurG ^( \unHideNotes \stemDown s s4.
   | c,8 c c c c c )
-  | s8 \hideNotes df' -\shapeSlurH ^( \unHideNotes s s4.
+  | s8 \hideNotes df' -\shapeSlurH ( \unHideNotes s s4.
   | <ef, bf'>8 q q <f df'> q q )
-  | s8 \hideNotes bf -\shapeSlurI ^( \unHideNotes s s4.
+  | s8 \hideNotes bf -\shapeSlurI ( \unHideNotes s s4.
   | <ef, af>8 q q <df af'> q q )
   | s8 \stemUp \hideNotes df -\shapeSlurJ ^( \unHideNotes \stemDown s s4.
   | <bf g'>8 q q q q q )
