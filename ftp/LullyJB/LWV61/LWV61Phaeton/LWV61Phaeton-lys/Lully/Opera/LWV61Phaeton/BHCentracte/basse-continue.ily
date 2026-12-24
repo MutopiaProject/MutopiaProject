@@ -39,4 +39,4 @@ do2 do4 |
 sol mi^"Violons" la |
 fa re sol |
 do sol,2 |
-<< { \fractionTime \time 2/2 s4 \bar "" } { do2~ do8 re do si, la,1 \laissezVibrer } >>
+<< { \fractionTime \time 2/2 s4 } { do2~ do8 re do si, la,1 \laissezVibrer } >>
