@@ -106,7 +106,6 @@ staffHarpsichord = \new PianoStaff {
   }
 
   \layout  {
-    page-count=4
     \context {  }
   }
 }
