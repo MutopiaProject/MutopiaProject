@@ -33,7 +33,7 @@ SonnetAutumnTwo = \new Voice {
   \override TextScript #'outside-staff-priority = #9999
   % mark "D"
   %s2.^ \markup{ \column {"Fà ch'ogn'uno tralasci e balli canti"  "L'aria che temperata dà piacere,"  "E la Staggion ch'invita tanti e tanti"}}
-  s2.^ \markup{\hspace #-10 \smaller "Fà ch'ogn'uno tralasci e balli canti  L'aria che temperata dà piacere,  E la Staggion ch'invita tanti e tanti"}
+  s2.^ \markup{\smaller "Fà ch'ogn'uno tralasci e balli canti  L'aria che temperata dà piacere,  E la Staggion ch'invita tanti e tanti"}
   s2.*44
 }
 
