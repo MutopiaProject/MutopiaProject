@@ -143,7 +143,6 @@ secondoUp =  {
   \key a \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       a16(-1 cis-3 e-5 cis) a( cis e cis) a( cis e cis) a( cis e cis)
       ais(-2 cis-3 e-5 cis) b(-1 d-4 e-5 d) b( d e d) gis,(-2 d'-4 e-4 d)
