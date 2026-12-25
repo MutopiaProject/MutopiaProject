@@ -49,7 +49,6 @@ primoUp =  {
     \override Score.OttavaBracket   #'padding = #2
     \ottava #1
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       a8[(-1 cis-3 e-5 d]-4	    cis4 b)
       a8[( cis-3 e-5 d]	    cis4 b)
@@ -113,7 +112,6 @@ secondoUp =  {
   \key a \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       <a-1 cis-3>8[( e' <gis,-1 b-2> e'])
       <a,-1 cis-3>8[( e' <gis,-1 d'-4> e'])
