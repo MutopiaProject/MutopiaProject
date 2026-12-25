@@ -143,7 +143,7 @@
           la,4 la,, r |
           <la,, la,> <la, dod mi la> ~ <sol la dod' mi'> |
           \set Staff.tieWaitForNote = ##t
-          << { \tieDown fa8 la ~ re' ~ fa' <fa la re'>4 } \\ fa2 >>|
+          << { fa8 la ~ re' ~ fa' <fa la re'>4 } \\ fa2 >>|
           <<
             {
               re'4. do'8 ~ do'4 |
