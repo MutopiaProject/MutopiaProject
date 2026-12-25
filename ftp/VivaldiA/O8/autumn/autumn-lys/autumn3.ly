@@ -1,5 +1,4 @@
-#(ly:set-option 'old-relative)
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrincipaleAutumnThree =  {
   \clef violin
   \key f \major
@@ -122,16 +121,16 @@ ViolinoPrincipaleAutumnThree =  {
       }
     }
   >>
-  \set tupletSpannerDuration = #(ly:make-moment 1 8)
+  \tupletSpan 8
   \relative f'' {
-    \times 4/6 {
+    \tuplet 6/4 {
       b!32[( f g, g, g' f')]	b!32[( f g, g, g' f')]	b!32[( f g, g, g' f')] |
     }
   }
   % 60
   <<
     \context Voice = SoloUp {
-      \stemUp
+      \voiceOne
       <f'' d'''>4.:32
       <e'' d'''>:
       <e'' c'''>:
@@ -144,7 +143,7 @@ ViolinoPrincipaleAutumnThree =  {
       <d'' b''>:
       <g' e'' c'''> |
     } \context Voice = SoloDown {
-      \stemDown
+      \voiceTwo
       <g g'>4.:32 ~
       <g g'>: ~
       <g g'>: ~
@@ -156,7 +155,7 @@ ViolinoPrincipaleAutumnThree =  {
       <g g'>: ~
       <g g'>:
       % I cannot get this stem to go down!!!
-%%%\override Stem   #'direction = #-1
+%%%\override Stem.direction = #-1
       g16. g''32_"Tutti" c''8 c'' |
     }
   >>
@@ -172,7 +171,7 @@ ViolinoPrincipaleAutumnThree =  {
   }
   \mark "F"
   \relative c' {
-    \times 2/3 {
+    \tuplet 3/2 {
       c16_"Solo"^"La Tiera che fugge" [( g  c])	e[( c  e]) 	g[( e  g]) |
       e[( c  e)] 	c[( g  c)] 	e[( c  e)] |
       g[( e  g)]	c[( a  c)]	e[( c  e)] |	% 'a' could be a typo; g would fit better
@@ -185,27 +184,27 @@ ViolinoPrincipaleAutumnThree =  {
     c8 r r |
     R4.*3  |
     % 86
-    \times 2/3 {
+    \tuplet 3/2 {
       c16[ b32( a g f] 	e16[ d c]) 	e[( g b]) |
       a[ f c]  	a[ f c]
     } 	f16 r |
-    \times 2/3 {
+    \tuplet 3/2 {
       d''16[ c32( bes a g]	fis16[ e d]) 	fis![( a c]) |
       b[ g d] 	b[ g d]
     } 	g16 r |
     % 90
-    \times 2/3 {
-      e''16[ d32( c b a]	gis16[ fis e]) 	gis![( b! d]) |
+    \tuplet 3/2 {
+      e''16[ d32( c b a]	gis16[ fis e]) 	gis![( b d]) |
       c[ a e] 	c[ a e]
     } 	a16 r |
-    \times 2/3 {
+    \tuplet 3/2 {
       d'16[ f d] 	b[ d b] 	g[ b! g] |
       d[ g d] 	b[ d b] 	g[ b! g] |
       d[ b d]		g[ d g]
     } 	b!16 r |
     % 95
-    \times 2/3 { g16[ d g]	b[ g b] } 	d16 r |
-    \times 2/3 { b16[ g b] 	d[ b! d] }	g16 r |
+    \tuplet 3/2 { g16[ d g]	b[ g b] } 	d16 r |
+    \tuplet 3/2 { b16[ g b] 	d[ b! d] }	g16 r |
     c,16._"Tutti" g'32 c,8 c |
     c16. g'32 c,8 c |
     c16. g'32 f8 e |
@@ -214,7 +213,7 @@ ViolinoPrincipaleAutumnThree =  {
     c16. g'32 c,8 c |
     c16. g'32 c,8 c |
     c16. e32 f8 d |
-    \times 2/3 {
+    \tuplet 3/2 {
       c16[_"Solo" g c]	g[ e g] 	c[ g c] |
       % 105
       e[ c e]	g[ e g]	bes[ g bes] |
@@ -268,7 +267,7 @@ ViolinoPrincipaleAutumnThree =  {
     ges( a!  bes) |
     c( des  e!) |
     % 140
-    f8[] ~ f32[ a f c]	a[ c a f] |
+    f8 ~ f32[ a f c]	a[ c a f] |
     c16 f g4\trill |
     f8 a'16_"Tutti" a a bes |
     c8 a a |

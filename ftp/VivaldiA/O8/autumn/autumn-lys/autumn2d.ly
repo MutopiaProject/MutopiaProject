@@ -1,4 +1,4 @@
-\version "2.12.3"
+\version "2.26.0"
 
 VioloncelloAutumnTwo =  {
   \clef bass
@@ -14,17 +14,17 @@ VioloncelloAutumnTwo =  {
     cis2. ~ |
     cis2. ~ |
     cis2. (
-    c!2. ) |
+    c2. ) |
     d2. (
     dis2. ) ~ |
     dis |
     ais ~ |
     ais (
-    a! ) |
+    a ) |
     g |
     gis ~ |
     gis (
-    g! )|
+    g )|
     f |
     e ~ |
     e |

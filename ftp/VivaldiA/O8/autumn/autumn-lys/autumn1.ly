@@ -1,5 +1,4 @@
-#(ly:set-option 'old-relative)
-\version "2.12.3"
+\version "2.26.0"
 ViolinoPrincipaleAutumnOne =  {
   \clef violin
   \key f \major
@@ -63,7 +62,7 @@ ViolinoPrincipaleAutumnOne =  {
     <<
       \context Voice = "soloup" {
         \stemUp
-        f8_ \markup{"Piano"} c c c	d4 c8 c |
+        f'8_ \markup{"Piano"} c c c	d4 c8 c |
         f c c c 	d4 c8 c |
         d4 c8 c 		s2 |
         c4 bes a4 s |
@@ -75,7 +74,7 @@ ViolinoPrincipaleAutumnOne =  {
         a4 g f8_"Tutti"	a' a bes |
       }
     >>
-    a'8 a a bes 	a a a bes |
+    a8 a a bes 	a a a bes |
     a g16 a bes8 g	a4 r |
     % 30
     a,8_"Piano" a a bes	a a a bes |
@@ -92,8 +91,8 @@ ViolinoPrincipaleAutumnOne =  {
     r2
 %%%#(XXXOLD_override_auto_beam_setting '(begin 1 24 * *)  1 8)
 %%%#(XXXOLD_override_auto_beam_setting '(end 1 24 * *)  1 8)
-    \set tupletSpannerDuration = #(ly:make-moment 1 8)
-    \times 2/3 {
+    \tupletSpan 8
+    \tuplet 3/2 {
       c'16[ d c]  f[ g f]  g[ a g]  a[ bes a] |
       % 40
       bes[ c bes]  c[ d c]  d[ e d]  e[ f e]
@@ -103,11 +102,11 @@ ViolinoPrincipaleAutumnOne =  {
     f''8[ e32 ( d c b ]  a[ g f e d c b  a) ]	gis4 r |
     r8 gis'' ( a  b)	f2 ~ |
     % 45
-    f2	\times 2/3 { d16[ f d]  b[ d b]  gis[ b! gis]  e[ gis! e] } |
+    f2	\tuplet 3/2 { d16[ f d]  b[ d b]  gis[ b! gis]  e[ gis! e] } |
     cis4 r	r8 cis'' ( d  e) |
     g,1 |
-    \times 2/3 { g16[ bes g]  e[ g e]  cis[ e cis]  g[ cis! g] }	fis4 r |
-    \times 2/3 {
+    \tuplet 3/2 { g16[ bes g]  e[ g e]  cis[ e cis]  g[ cis! g] }	fis4 r |
+    \tuplet 3/2 {
       c''16[ ees d] c[ d ees]  a,[ c bes] a[ bes c]	fis,[ a g] fis![ g a]  c,[ ees d] c[ d ees!] |
       % 50
       a,[ c bes] a[ bes c]  fis,[ a g] fis![ g a]
