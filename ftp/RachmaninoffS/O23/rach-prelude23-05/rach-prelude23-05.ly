@@ -727,7 +727,7 @@ dynamics = {
   \dyn -1.5 s4\f s2. | s1 | s |
   s | s | s4\f s2. |
   \once \offset X-offset -4 DynamicText
-  \dyn -0.8 s8\ff \dyn -0.8 s\p\< s4*3 | s2\! s4. s8|
+  \dyn -0.8 s8\ff s\p\< s4*3 | s2\! s4. s8|
 
   \once \offset X-offset -3 DynamicText
   \dyn -1.2 s1\whiteff | s1*5 | s4.
