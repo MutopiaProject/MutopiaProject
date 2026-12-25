@@ -243,7 +243,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     \repeat volta 2 {
       \partial 4*1 r4
