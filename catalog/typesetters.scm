@@ -294,6 +294,7 @@
 (typesetter WillettM "Martin Willett" #:web "http://harvestsongmedia.com/")
 (typesetter WilliamsonIC "Ian C. Williamson")
 (typesetter WolfK "Kit Wolf")
+(typesetter ZakharenkovA "Alexey Zakharenkov")
 (typesetter ZanoniM "Zanoni Michele" #:web "http://www.zanonimichele.net")
 (typesetter ZedelerR "Rune Zedeler")
 (typesetter ZhouY "Yiyu Zhou")
