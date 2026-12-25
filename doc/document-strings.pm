@@ -23,6 +23,16 @@ my %translations = (
     'Appendix {number} {section_title}' =>
       {'' => '附录 {number} {section_title}'},
   },
+  'eo' => {
+    'Table of Contents' => {'contents section heading' => 'Enhavtabelo'},
+    'Table of contents' => {'Contents direction description' => 'Enhavtabelo'},
+    'Contents' => {'Contents direction string' => 'Enhavo'},
+    'Next' => {'NodeNext direction string' => 'Sekva'},
+    'Previous' => {'NodePrev direction string' => 'Antaŭa'},
+    'Up' => {'NodeUp direction string' => 'Supra'},
+    'Appendix {number} {section_title}' =>
+      {'' => 'Aldono {number} {section_title}'},
+  },
 );
 
 texinfo_register_formatting_function(
