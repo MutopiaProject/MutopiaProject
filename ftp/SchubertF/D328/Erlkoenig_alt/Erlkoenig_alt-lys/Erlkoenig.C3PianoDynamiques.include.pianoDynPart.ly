@@ -57,12 +57,12 @@ pianoDynPart = {
   s1
   %78-80
   \dimTextDecresc s2\decr s2\!
-  \pinceDD s2.\cr \times 2/3 { s8 s8\! s8 }
+  s2.\cr \times 2/3 { s8 s8\! s8 }
   s4\decr \times 2/3 { s4 s8\! } s2
   %81-84
   s1*4
   %85
-  \pinceDD s2.\cr \times 2/3 { s8 s8\! s8 }
+  s2.\cr \times 2/3 { s8 s8\! s8 }
   s2.\decr \dynamD s4\!\ppp
   %87-95
   s1*9
