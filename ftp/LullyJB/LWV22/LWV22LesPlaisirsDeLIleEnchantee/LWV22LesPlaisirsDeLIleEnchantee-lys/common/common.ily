@@ -1,9 +1,7 @@
-\version "2.11.52"
+\version "2.26.0"
 #(use-modules (srfi srfi-39))
 #(define-public *staff-size*
-   (make-parameter (let ((module (ly:output-def-scope
-                                  (ly:parser-lookup (eval 'parser (current-module))
-                                                    '$defaultpaper))))
+   (make-parameter (let ((module (ly:output-def-scope $defaultpaper)))
                      (/ (module-ref module 'staff-height)
                         (eval 'pt module)))))
 
@@ -25,29 +23,29 @@
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   copyright = \markup \copyright
-  longcopyright = \markup \center-align {
+  longcopyright = \markup \center-column {
     \line { \copyright }
     \line { Licensed under the Creative Commons Attribution 3.0 License }
   }
 
   tagline = \markup {
     \override #'(box-padding . 1.0) \override #'(baseline-skip . 2.7)
-    \box \center-align {
+    \box \center-column {
       \small \line {
         \copyright
-        \with-url #"http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
+        \with-url "http://nicolas.sceaux.free.fr" \teeny "<nicolas.sceaux@free.fr>"
         \hspace #-1 .
         %}
         %\small \line {
-        Typeset using \with-url #"http://www.LilyPond.org"
+        Typeset using \with-url "http://www.LilyPond.org"
         \line { \teeny www. \hspace #-1.0 LilyPond \hspace #-1.0 \teeny .org }
-        #(ly:export (string-append "version " (lilypond-version))) \hspace #-1
+        $(string-append "version " (lilypond-version)) \hspace #-1
         on \concat { \today . }
       }
       \small \line {
-        Sheet music from \with-url #"http://www.MutopiaProject.org"
+        Sheet music from \with-url "http://www.MutopiaProject.org"
         \concat { \teeny www. MutopiaProject \teeny .org }
-        and \with-url #"http://nicolas.sceaux.free.fr"
+        and \with-url "http://nicolas.sceaux.free.fr"
         \typewriter \tiny nicolas.sceaux.free.fr
       }
       \small \line {
@@ -59,7 +57,7 @@
         %}
         %\teeny \line {
         for details see: \hspace #-0.5
-        \with-url #"http://creativecommons.org/licenses/by/3.0"
+        \with-url "http://creativecommons.org/licenses/by/3.0"
         http://creativecommons.org/licenses/by/3.0
       }
     }
@@ -104,7 +102,7 @@ oddFooterMarkup = \markup \column {
     %% put copyright only on pagenr. 1
     \on-the-fly #(lambda (layout props arg)
                    (if (and (= 1 (chain-assoc-get 'page:page-number props -1))
-                            (not (chain-assoc-get 'page:last?  props #f)))
+                            (not (on-last-page layout props)))
                        (interpret-markup layout props (make-abs-fontsize-markup 12 arg))
                        empty-stencil))
     \fromproperty #'header:longcopyright
@@ -112,7 +110,7 @@ oddFooterMarkup = \markup \column {
   \fill-line {
     %% put tagline on last page
     \on-the-fly #(lambda (layout props arg)
-                   (if (chain-assoc-get 'page:last?  props #f)
+                   (if (on-last-page layout props)
                        (interpret-markup layout props arg)
                        empty-stencil))
     \fill-line { \fromproperty #'header:tagline }
@@ -130,7 +128,7 @@ evenFooterMarkup = \markup \abs-fontsize #12 \column {
   \fill-line {
     %% put tagline on last page
     \on-the-fly #(lambda (layout props arg)
-                   (if (chain-assoc-get 'page:last?  props #f)
+                   (if (on-last-page layout props)
                        (interpret-markup layout props arg)
                        empty-stencil))
     \fill-line { \fromproperty #'header:tagline }

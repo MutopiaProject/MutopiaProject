@@ -1,8 +1,8 @@
 \pageBreak
 \markup \column {
-  \vspace #10
+  \combine \null \vspace #10
   \fill-line { \scene \line { NOMS DES ACTEURS DE LE COMÉDIE } }
-  \vspace #3
+  \combine \null \vspace #3
   \fill-line {
     \override #'(baseline-skip . 4) \large \column {
       \line { LA PRINCESSE D'ÉLIDE : \italic { Mademoiselle de Molière } }
@@ -25,7 +25,7 @@
 \pageBreak
 \tocPartie "Acte Premier"
 \tocPiece "Scène Première"
-\markuplines {
+\markuplist {
   \act "ACTE PREMIER"
   \vspace #1
   \title \line { ARGUMENT }
@@ -245,7 +245,7 @@
 }
 
 \tocPiece "Scène II"
-\markuplines {
+\markuplist {
   \scene "SCÈNE II"
   \paragraph \italic {
     Moron, représenté par le sieur de Molière, arrive, et ayant le
@@ -450,7 +450,7 @@
   }
 }
 \tocPiece "Scène III"
-\markuplines {
+\markuplist {
   \scene "SCÈNE III"
   \paragraph \italic {
     La Princesse d'Élide parut ensuite, avec les princes de Messène et
