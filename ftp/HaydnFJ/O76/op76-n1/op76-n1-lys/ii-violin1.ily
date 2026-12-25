@@ -9,7 +9,7 @@ violinISecondMov =  \relative e' {
   | c8.-( cis16 d8 e-)
   | f-(-[ a g f-)-]
   | f-(-[ e d8. dis16-)-]
-  | e4-( d!-)
+  | e4-( d-)
   | c!4-( d8 e-)
   | f8-( \tuplet 3/2 { a16 f d-) } c8-( \tuplet 3/2 { b16 d g-) }
   | f4-( e8-) r
@@ -30,7 +30,7 @@ violinISecondMov =  \relative e' {
   % 20
   | f8 r16 d'-. a-( bes f g-)
   | a8 r r4
-  | r32 a-( gis a-) e-( f! cis d-) gis,-( a cis d-) e-( f gis a-)
+  | r32 a-( gis a-) e-( f cis d-) gis,-( a cis d-) e-( f gis a-)
   | c,!8-[-( b32-) fis g b-] d f! g b d-( b g f-)
   | f16-( e-) r32 e'-( dis e-) b-( c gis a-) b-( c d e-)
   | g,!-( fis-) r e'-. r d-. r c-. r b-. r a-. r g-. r fis-.
@@ -95,7 +95,7 @@ violinISecondMov =  \relative e' {
   | c8.-( cis16 d8 e-)
   | f-(-[ a g f-)-]
   | f-[-( e d8. dis16-)-]
-  | e4-( d!-)
+  | e4-( d-)
   | c-( d8-[ e-]-)
   | f-( \tuplet 3/2 { a16 f d-) } c8-( \tuplet 3/2 { b16 d f-) }
   | e8 r r r32 g-(-[_\markup { \italic { più } \dynamic f } e c-)-]

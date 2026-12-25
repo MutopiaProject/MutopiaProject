@@ -8,7 +8,7 @@ celloSecondMov =  \relative f {
   | d( <c c'> b' b-.)
   | c( e g4)
   | c,,( gis')
-  | a( g!)
+  | a( g)
   | f( g)
   | c, ~ c16 c' e g
   | c4( gis)
@@ -52,9 +52,9 @@ celloSecondMov =  \relative f {
   % 40
   | g,8 r16 g-. dis( e b cis)
   | d!4 r8 e,
-  | a r16 a'-. e( f! c! d)
+  | a r16 a'-. e( f c! d)
   | e4 r
-  | a, d32( fis a gis a c! b a)
+  | a, d32( fis a gis a c b a)
   | g!2\< ~
   | << { g } { s4. s8 } >>
   | g,4\!\f r
@@ -93,7 +93,7 @@ celloSecondMov =  \relative f {
   | d( <c c'> b' b-.)
   | c( e g4)
   | c,,4( gis')
-  | a( g!)
+  | a( g)
   | f( g)
 
   % 80

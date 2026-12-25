@@ -41,7 +41,7 @@ violinIThirdMov =  \relative d' {
     | b-. b-. r
     | d2-( e4-)
     | c2-( c'4-)
-    | fis,2-( a!4-)
+    | fis,2-( a4-)
 
     % 30
     | g4-. r g,-.

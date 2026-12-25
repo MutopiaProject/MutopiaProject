@@ -50,7 +50,7 @@ violinIFirstMov =  \relative d' {
     | d8-\ff-( cis d e-) f-( e f d-)
     | cis-( e-) cis-. a-. a,4-. b'-.-\markup { \italic poco \dynamic { f } }
     | g-( e a-) g8-. e-.
-    | d4-( fis! e-) cis8-. a-.
+    | d4-( fis e-) cis8-. a-.
     | e'4-( g fis-) d8-. a-.
     | fis'4-( a8 fis g4 b-)
     | b8-( a e' d cis b a g-)
@@ -247,7 +247,7 @@ violinIFirstMov =  \relative d' {
     | d4-. e8-( d-) d4-. f8-( e-)
     | e4-. f8-( e-) e4-. gis8-(-\f a-)
     | a4-. b8-( c-) c4-. fis,!8-( % Cautionary accidental added
-    g!-)
+    g-)
     | g4-. a8-( b-) b4-. d8-(-\p b-)
     | a4-. a8-( c-) e4-. e8-( d-)
     | d2-( g4-)-. d8-( b-)

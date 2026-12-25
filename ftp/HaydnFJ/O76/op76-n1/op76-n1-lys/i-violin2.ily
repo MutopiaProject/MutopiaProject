@@ -228,7 +228,7 @@ violinIIFirstMov =  \relative d' {
     | bes4 bes4-.( bes-. bes-.)
     | a1\p ~
     | a4 a-.( a-. a-.)
-    | g2( e!)
+    | g2( e)
     | d( c)
     | b8( d b d) b( d b\p d)
     | c( d c d) c( d c d)

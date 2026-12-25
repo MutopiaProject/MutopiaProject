@@ -83,7 +83,7 @@ violaFourthMov =  \relative g {
     | ces1\p ~
     | ces2 d,!-.
     | es es'\fz
-    | e4(\p g! e g)
+    | e4(\p g e g)
     | f2 f,
     | bes'4\f( \grace d8 c4) bes4( \grace d8 c4)
     | bes4-. r r2
@@ -138,7 +138,7 @@ violaFourthMov =  \relative g {
   | a4 r r \tuplet 3/2 { e8( fis e) }
   | a4-. e-. cis-. gis''-.
   | a-. \tuplet 3/2 { gis8( a b) } c!4-. b-.
-  | g-.\fz \tuplet 3/2 { gis8( a b) } e,4-. \tuplet 3/2 { e8( f! e) }
+  | g-.\fz \tuplet 3/2 { gis8( a b) } e,4-. \tuplet 3/2 { e8( f e) }
 
   % 110
   | \repeat unfold 4 { a4-.\fz \tuplet 3/2 { e8( f e) } }
@@ -215,7 +215,7 @@ violaFourthMov =  \relative g {
   | c c\fz
 
   % 170
-  | cis4(\p e! cis e)
+  | cis4(\p e cis e)
   | d2 d,
   | g'4(\f a) g( a)
   | g-. r r2

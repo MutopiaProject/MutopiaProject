@@ -105,7 +105,7 @@ celloFourthMov =  \relative e, {
   | r e-. e-. r
   | r f-. f-. r
   | r f-. f-. r
-  | r \tuplet 3/2 { es,8( d! es) } g4 r
+  | r \tuplet 3/2 { es,8( d es) } g4 r
 
   % 90
   | R1
@@ -128,7 +128,7 @@ celloFourthMov =  \relative e, {
   | e,2.\< \tuplet 3/2 { e8\!(\f fis e) }
   | a4-. e-. cis-. r
   | R1
-  | r2 r4 \tuplet 3/2 { e'8( f! e) }
+  | r2 r4 \tuplet 3/2 { e'8( f e) }
   | a4-.\fz e-. c!-.\fz \tuplet 3/2 { e8( f e) }
 
   % 110
@@ -137,7 +137,7 @@ celloFourthMov =  \relative e, {
   | g!4-.\fz \tuplet 3/2 { e8( f e) } g4-.\fz \tuplet 3/2 { e8( f e) }
   | g4-.\fz \tuplet 3/2 { e8( f e) } g4-.\fz \tuplet 3/2 { e8( f e) }
   | a,1\ff ~
-  | a2. \tuplet 3/2 { a'8( bes! a) }
+  | a2. \tuplet 3/2 { a'8( bes a) }
   | d4-.\fz \tuplet 3/2 { a8( bes a) } d4-.\fz \tuplet 3/2 { a8( bes a) }
   | d4-.\fz \tuplet 3/2 { a8( bes a) } d4-.\fz \tuplet 3/2 { a,8( bes a) }
   | c!4-.\fz \tuplet 3/2 { a8( bes a) } c4-.\fz \tuplet 3/2 { a8( bes a) }

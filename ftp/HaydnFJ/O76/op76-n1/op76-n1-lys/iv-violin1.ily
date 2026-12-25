@@ -139,13 +139,13 @@ violinIFourthMov =  \relative g' {
   % 100
   | as1\pp ~
   | as
-  | a!4( e cis a!)
+  | a!4( e cis a)
   | a'( e cis a)
   | a'( fis d b)
   | gis'(-\< e d b)-\!
   | cis4r r2
   | r4 \tuplet 3/2 { e'8(\f fis e) } a4-. e-.
-  | cis-. \tuplet 3/2 { e8( f! e) } a4-. e-.
+  | cis-. \tuplet 3/2 { e8( f e) } a4-. e-.
   | c!-.\fz \tuplet 3/2 { e8( f e) } a4-.\fz \tuplet 3/2 { e,8( f e) }
 
   % 110

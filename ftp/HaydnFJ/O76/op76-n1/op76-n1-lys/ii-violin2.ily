@@ -68,7 +68,7 @@ violinIISecondMov =  \relative c' {
   | d8[( e d d-.)]
   | d( c! b4)
   | d4( cis)
-  | d8( c!4 es8)
+  | d8( c4 es8)
   | e!4( d)
   | c16-. es-. es-. es-. es-. es-. es-. es-.
   | d d d g g g g g
