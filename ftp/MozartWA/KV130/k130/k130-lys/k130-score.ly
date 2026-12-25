@@ -2,8 +2,6 @@
 
 \version "2.18.2"
 
-#(set-global-staff-size 16)
-
 \include "defs.ly"
 
 \include "flute1-i.ly"
