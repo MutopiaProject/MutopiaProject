@@ -44,7 +44,7 @@ timpaniNotes =  \relative c {
   a4. d8 d4 a4 |
   % 41
   d2 r |
-  R1*10 | \break
+  R1*10 |
   r4 r8 a8 d a r8 a |
   % 53
   d a r8 a16 a d8 a r8 a16 a |
