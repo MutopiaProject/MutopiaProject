@@ -295,7 +295,7 @@ RHtwo = \relative c' {
   <es,='' c' es>8->) s4 <es es'>16( <f f'> <g b d g>8->) s4 d'16( f |
   <a, d a'>8->) s2.
   \clef treble
-  g,,16^( a |
+  g,,16( a |
   <d, d'>1->)
   s1
   \voiceTwo
@@ -558,7 +558,7 @@ LHtwo = \relative c {
   <g,= c es>8->) s4 es'16( f <g d b>8->) s4 d16( g |
   <a,= e' a>8->) s2.
   \voiceTwo
-  g,,16^( a |
+  g,,16( a |
 
   <d d,>1->) | s |
 
