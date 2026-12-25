@@ -26,13 +26,6 @@
   % add space between composer and the first staff
   markup-system-spacing #'padding = #4
 }
-\layout {
-  \context {
-    \Score
-    % add space between staves in piano staff
-    \override StaffGrouper #'staff-staff-spacing #'padding = #5
-  }
-}
 
 primoDynamics =  {
   \override DynamicTextSpanner #'style = #'none
