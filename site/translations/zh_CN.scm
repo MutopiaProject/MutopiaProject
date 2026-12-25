@@ -151,6 +151,7 @@ list every piece."
  (("Saxophone" "instrument") . "萨克斯管")
  (("Horn" "instrument") . "圆号")
  (("Trumpet" "instrument") . "小号")
+ (("Bugle" "instrument") . "军号")
  (("Trombone" "instrument") . "长号")
  (("Tuba" "instrument") . "大号")
  (("Bagpipe" "instrument") . "风笛")
