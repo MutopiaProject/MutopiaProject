@@ -3784,7 +3784,6 @@ links =  \context Staff \relative c{
   <c' c'>                                          % Takt 50
   \set fingeringOrientations = #'(right)
   <f, f'>                                          % Takt 51
-  \break
   \noPageBreak
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
   #'((fixed-alignment-extra-space . 0) (Y-offset . 60.5)) % mit Zeilen-Korrektur
