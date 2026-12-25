@@ -66,7 +66,7 @@ partFiveRHnotes =  \relative b'' {
     { f4. d'16\fermata f | }
 
     % 88
-    { f,4 <f a c f>8-^ r^\markup{\bold\italic "Fine"}}
+    { f,4 <f a c f>8-^ r-\markup{\bold\italic "Fine"}}
   }
 }
 
