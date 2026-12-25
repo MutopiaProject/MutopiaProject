@@ -40,15 +40,6 @@
   top-margin = #16
 }
 
-\layout {
-  \context {
-    \Score
-    % add space between staves in piano staff
-    \override StaffGrouper #'staff-staff-spacing #'padding = #5
-    \override StaffGrouper #'staff-staff-spacing #'basic-distance = #20
-  }
-}
-
 primoDynamics =  {
   s1\p s4\< s2 s4\!
   s1\p s1
