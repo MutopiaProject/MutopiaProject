@@ -44,7 +44,7 @@ mela =  \relative c'' {
 melb =  \relative c'' {
   \repeat "volta" 2 {
     \voiceOne a4~a16 \oneVoice fis g e fis d' a h c?8 h16 a | h g h d << {f8. f16} \\ {r16 a, g r }>> e' g, a g e' g, \voiceOne a g | \oneVoice fis? c' h a h8 a16 g \voiceOne g4 \oneVoice r16 h c h |
-    a e' e a, a fis' fis a, g4 r16 a a fis | dis4 r16 h' h dis, e4. <dis? fis>8 | <<{g16 fis g a <g e>8 <fis dis>} \\ {e8[ e]}>>
+    a e' e a, a fis' fis a, g4 r16 a a fis | dis4 r16 h' h dis, e4. <dis? fis>8 | <<{g16 fis g a <g e>8 <fis dis>} \\ {e8 e}>>
   }
   \alternative { {\voiceOne e4. r16 h'} {e,4. \bar"|."}}
 }
