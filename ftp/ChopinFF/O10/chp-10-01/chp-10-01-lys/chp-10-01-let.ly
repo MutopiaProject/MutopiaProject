@@ -3770,7 +3770,6 @@ links =  \context Staff \relative c{
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
   #'((fixed-alignment-extra-space . 4) (Y-offset . -1)) % mit Zeilen-Korrektur
   %#'((fixed-alignment-extra-space . 4))                 % ohne Zeilen-Korrektur
-  #(Tie 0 -.5 #t)
   \stemNeutral <e, e'>1 ~                          % Takt 47
   <e e'>2. <d d'>4                                 % Takt 48
   \break
