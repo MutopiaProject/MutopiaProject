@@ -63,7 +63,6 @@
   annotate-spacing = #(*write-tweaks*)
   \include "common/titling.ily"
 
-  page-top-space = #(* 5 mm)
   left-margin = 15\mm
   right-margin = 15\mm
   #(define line-width (- paper-width (* 30 mm)))
