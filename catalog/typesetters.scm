@@ -98,6 +98,7 @@
 (typesetter GauthierPL "Pierre-Luc Gauthier" #:web "http://gauthier.pl/")
 (typesetter GehlertRA "Ralf Axel Gehlert")
 (typesetter GillisH "H. Gillis")
+(typesetter GiovineE "Eugenio Giovine")
 (typesetter GolsteijnB "Bart Golsteijn")
 (typesetter GoretzkiR "Roland Goretzki" #:web "http://www.roland-goretzki.de/")
 (typesetter GossartA "Arnaud Gossart"
