@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual\n"
-"POT-Creation-Date: 2026-12-22 02:58-0800\n"
+"POT-Creation-Date: 2026-12-25 09:16-0800\n"
 "PO-Revision-Date: 2026-12-18 17:00-0800\n"
 "Last-Translator: none\n"
 "Language-Team: none\n"
@@ -2635,7 +2635,7 @@ msgid "LilyPond and the other programs of the flake."
 msgstr "flake 中的 LilyPond 及其他程序。"
 
 #. type: section
-#: development.texi:16 development.texi:32 development.texi:33
+#: development.texi:16 development.texi:38 development.texi:39
 #, no-wrap
 msgid "Piece command"
 msgstr "piece 命令"
@@ -2646,7 +2646,7 @@ msgid "Engraving and upgrading single pieces."
 msgstr "排版和升级单首乐曲。"
 
 #. type: section
-#: development.texi:16 development.texi:121 development.texi:122
+#: development.texi:16 development.texi:127 development.texi:128
 #, no-wrap
 msgid "Formatting"
 msgstr "格式化"
@@ -2657,7 +2657,7 @@ msgid "What @command{nix fmt} does."
 msgstr "@command{nix fmt} 会做什么。"
 
 #. type: section
-#: development.texi:16 development.texi:153 development.texi:154
+#: development.texi:16 development.texi:159 development.texi:160
 #, no-wrap
 msgid "Checks"
 msgstr "检查"
@@ -2668,7 +2668,7 @@ msgid "What @command{nix flake check} tests."
 msgstr "@command{nix flake check} 会测试什么。"
 
 #. type: section
-#: development.texi:16 development.texi:166 development.texi:167
+#: development.texi:16 development.texi:172 development.texi:173
 #, no-wrap
 msgid "Manual"
 msgstr "构建手册"
@@ -2706,7 +2706,21 @@ msgstr ""
 "任何机器上排出来都一样。"
 
 #. type: Plain text
-#: development.texi:41
+#: development.texi:37
+msgid ""
+"The shell sets @env{LC_ALL} to @samp{C.UTF-8}, whatever locale the host "
+"sets.  In the C locale, which programs take when the host sets no locale or "
+"one that it lacks, LilyPond cannot open the catalog from a checkout whose "
+"path has characters outside ASCII.  LilyPond also writes its messages in "
+"English, which the build looks for in the logs."
+msgstr ""
+"shell 会把 @env{LC_ALL} 设为 @samp{C.UTF-8}，不论宿主机设置的是什么 locale。"
+"如果宿主机没有设置 locale，或者设置了它所没有的 locale，程序就会处于 C "
+"locale 下；这时如果检出的路径中含有 ASCII 以外的字符，LilyPond 就无法打开名"
+"录。LilyPond 还会用英文输出消息，构建正是在日志中查找这些英文消息。"
+
+#. type: Plain text
+#: development.texi:47
 msgid ""
 "The shell provides @command{piece}, which @samp{nix run .#piece --} also "
 "runs.  It writes PDF and MIDI files to @file{engraved/}, or to the directory "
@@ -2722,7 +2736,7 @@ msgstr ""
 "一个目录（例如某位作曲家或某个作品号）。"
 
 #. type: example
-#: development.texi:46
+#: development.texi:52
 #, no-wrap
 msgid ""
 "piece engrave ftp/BachJS/BWV776/bach-invention-05\n"
@@ -2731,7 +2745,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:54
+#: development.texi:60
 msgid ""
 "@samp{piece engrave} runs the LilyPond of the shell directly, which is "
 "faster.  @samp{piece build} engraves each piece with @samp{nix build} in the "
@@ -2746,7 +2760,7 @@ msgstr ""
 "会链接到 @file{result}。目录名含点号时要加引号。"
 
 #. type: example
-#: development.texi:58
+#: development.texi:64
 #, no-wrap
 msgid ""
 "nix build .#ftp.BachJS.BWV776.bach-invention-05\n"
@@ -2754,7 +2768,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: development.texi:67
+#: development.texi:73
 msgid ""
 "@samp{piece upgrade} converts each file of each piece with @command{convert-"
 "ly} to the release of LilyPond in the flake, unless the file is at that "
@@ -2771,7 +2785,7 @@ msgstr ""
 "无法转换所有语法结构，而且转换后的乐曲排版结果可能不同。"
 
 #. type: Plain text
-#: development.texi:74
+#: development.texi:80
 msgid ""
 "With @option{--changed=@var{base}} in place of paths, @samp{piece engrave} "
 "and @samp{piece build} take the pieces whose LilyPond files, or the files "
@@ -2786,13 +2800,13 @@ msgstr ""
 "在内；没有声明与 flake 中 LilyPond 相同的版本系列的乐曲会被报告并跳过。"
 
 #. type: example
-#: development.texi:77
+#: development.texi:83
 #, no-wrap
 msgid "piece build --changed=origin/master\n"
 msgstr ""
 
 #. type: Plain text
-#: development.texi:82
+#: development.texi:88
 msgid ""
 "An upgrade changes no music, and a correction found during one goes in a "
 "commit of its own (@pxref{Commit messages}).  Problems that old pieces often "
@@ -2802,7 +2816,7 @@ msgstr ""
 "@ref{commit message 规范}）。旧乐曲常见的问题有："
 
 #. type: itemize
-#: development.texi:90
+#: development.texi:96
 msgid ""
 "@samp{piece upgrade} cannot convert a piece that has no @code{\\version} "
 "statement.  Add one with a guess, such as the release of LilyPond that was "
@@ -2815,7 +2829,7 @@ msgstr ""
 "然后重新运行 @samp{piece upgrade}。如果转换失败，再换一个版本试试。"
 
 #. type: itemize
-#: development.texi:99
+#: development.texi:105
 msgid ""
 "A file in relative mode written for LilyPond 1.8 or earlier stops the "
 "conversion with @samp{Not smart enough to convert #(ly:set-option 'old-"
@@ -2832,7 +2846,7 @@ msgstr ""
 "与底本核对，因为旧的相对模式对某些八度的处理不同。"
 
 #. type: itemize
-#: development.texi:104
+#: development.texi:110
 msgid ""
 "@command{convert-ly} warns @samp{Not smart enough to convert \\footnote} "
 "about the TeX command @code{\\footnotesize} in the tagline of some old "
@@ -2843,7 +2857,7 @@ msgstr ""
 "变。"
 
 #. type: itemize
-#: development.texi:109
+#: development.texi:115
 msgid ""
 "@command{convert-ly} edits the text of a file without parsing it, so it also "
 "rewrites commands in comments, and a command in a comment can stop the "
@@ -2853,12 +2867,12 @@ msgstr ""
 "而注释中的命令可能让转换中止。请检查 diff 中的注释。"
 
 #. type: itemize
-#: development.texi:112
+#: development.texi:118
 msgid "Remove a file that the piece no longer uses with @samp{git rm}."
 msgstr "用 @samp{git rm} 删除乐曲不再使用的文件。"
 
 #. type: Plain text
-#: development.texi:120
+#: development.texi:126
 msgid ""
 "For each pull request, CI builds with @samp{piece build} every piece whose "
 "LilyPond files the pull request changes and that declares the same stable "
@@ -2874,7 +2888,7 @@ msgstr ""
 "为 @samp{engraved} 的 artifact。"
 
 #. type: Plain text
-#: development.texi:132
+#: development.texi:138
 msgid ""
 "@samp{nix fmt} formats the Nix, Markdown, TOML, YAML, shell, Scheme, "
 "JavaScript, CSS, and LilyPond files.  For the LilyPond files it runs "
@@ -2893,7 +2907,7 @@ msgstr ""
 "尾空行，并补上结尾换行。shell 还提供 @command{ly} 命令。"
 
 #. type: Plain text
-#: development.texi:139
+#: development.texi:145
 msgid ""
 "For the Texinfo files, which have no formatter, Emacs in batch mode runs "
 "@file{flake/format-texinfo.el}.  It fills each paragraph to 72 columns with "
@@ -2908,7 +2922,7 @@ msgstr ""
 "并补上结尾换行。它不会改动 @file{doc/fdl.texi}，也就是 FSF 发布的许可证原文。"
 
 #. type: Plain text
-#: development.texi:145
+#: development.texi:151
 msgid ""
 "For the Scheme files of the catalog and the website, Emacs in batch mode "
 "runs @file{flake/indent-scheme.el}, as Guix indents its code.  It reindents "
@@ -2922,7 +2936,7 @@ msgstr ""
 "LilyPond 加载的 Scheme 文件则保持制谱者写的原样。"
 
 #. type: Plain text
-#: development.texi:149
+#: development.texi:155
 msgid ""
 "Biome formats the JavaScript and CSS files of the website.  The Markdown "
 "files go to rumdl instead, which keeps two spaces after a full stop, as "
@@ -2932,7 +2946,7 @@ msgstr ""
 "它按照 @file{.rumdl.toml} 的设置保留句号后的两个空格。"
 
 #. type: Plain text
-#: development.texi:152
+#: development.texi:158
 msgid ""
 "Git checks out the formatted files with LF line endings on every system, as "
 "@file{.gitattributes} sets."
@@ -2941,7 +2955,7 @@ msgstr ""
 "换行符。"
 
 #. type: Plain text
-#: development.texi:162
+#: development.texi:168
 msgid ""
 "@samp{nix flake check} fails if a file is not formatted or if ShellCheck "
 "finds a problem in a shell script.  It also engraves a short score to check "
@@ -2957,7 +2971,7 @@ msgstr ""
 "master 运行这项检查。"
 
 #. type: Plain text
-#: development.texi:165
+#: development.texi:171
 msgid ""
 "CI also runs @command{lint-commits} on the commits of each pull request, as "
 "described in @ref{Commit messages}."
@@ -2966,7 +2980,7 @@ msgstr ""
 "message 规范}。"
 
 #. type: Plain text
-#: development.texi:180
+#: development.texi:186
 msgid ""
 "@samp{make --directory=doc} builds this manual into @file{doc/build/} as "
 "@file{mutopia.info} and @file{mutopia.html} with @command{makeinfo} from GNU "
@@ -2991,7 +3005,7 @@ msgstr ""
 "HTML 手册，运行检查，并把它们安装到 @file{result/}。"
 
 #. type: Plain text
-#: development.texi:198
+#: development.texi:204
 msgid ""
 "The translations of this manual are in @file{doc/po/}, one PO file for each "
 "language, such as @file{zh_CN.po} for Simplified Chinese, which translates "
@@ -3024,7 +3038,7 @@ msgstr ""
 "@var{lang}.scm} 中提供页面文本（参见@ref{构建网站}）。"
 
 #. type: Plain text
-#: development.texi:210
+#: development.texi:216
 msgid ""
 "A translation keeps code and other literal text in English and translates a "
 "node name the same way wherever it appears, since the menus and cross-"

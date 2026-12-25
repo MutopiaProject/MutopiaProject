@@ -29,6 +29,12 @@ TeX Gyre lacks, such as Cyrillic and music signs in text, and the IPA
 fonts draw Japanese text.  LilyPond in the shell ignores the fonts of
 the host, so a score engraves the same on every machine.
 
+The shell sets @env{LC_ALL} to @samp{C.UTF-8}, whatever locale the host
+sets.  In the C locale, which programs take when the host sets no locale
+or one that it lacks, LilyPond cannot open the catalog from a checkout
+whose path has characters outside ASCII.  LilyPond also writes its
+messages in English, which the build looks for in the logs.
+
 @node Piece command
 @section Piece command
 
