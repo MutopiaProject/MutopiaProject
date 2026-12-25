@@ -109,7 +109,7 @@ bassoonOneMvtII = \relative c'
   r8 f4\< c8\> |
   f2\f |
   des\sf |
-  e4. \afterGrace e8^\trill_( { d32[ e32]) } |
+  e4. \afterGrace e8^\trill( { d32[ e32]) } |
   f8 r r4 |
   R2*2 |
   c4\f( d8 e) |
