@@ -207,7 +207,6 @@ secondoUp =  {
   \key d \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       <d fis a>16[-5-. <d fis a>]-.  <d fis a>8-. <d eis gis>-4-.
       <d fis a>-.-5 <d g b>-.-5 <d fis a>-.-5
@@ -533,7 +532,6 @@ secondoTrioUp =  {
   \key g \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       \set Timing.measureLength = #(ly:make-moment 1 8)
       r8
