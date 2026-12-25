@@ -19,7 +19,6 @@ withLyrics =
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name <<
-         \set Voice . autoBeaming = ##f
          $music
        >>
        \lyricsto $name \new Lyrics $lyrics
