@@ -31,21 +31,7 @@
      (padding . 1)
      (stretchability . 30))
 
-  system-system-spacing =
-  #'((basic-distance . 22)
-     (minimum-distance . 16)
-     (padding . 1)
-     (stretchability . 60))
-
   top-margin = #8
-}
-\layout {
-  \context {
-    \Score
-    % add space between staves in piano staff
-    %    \override StaffGrouper #'staff-staff-spacing #'padding = #4
-    \override StaffGrouper #'staff-staff-spacing #'basic-distance = #18
-  }
 }
 
 primoDynamics =  {
