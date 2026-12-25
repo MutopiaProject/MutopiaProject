@@ -240,7 +240,7 @@ violaFirstMov =  \relative bes {
   % 200
   | es8.[ e16 f8. a,16]
   | bes4 r8. bes'16\p
-  | g4( as!)
+  | g4( as)
   | bes r8. c16
   | f,4( \grace as8 g4)
   | f r8. bes16

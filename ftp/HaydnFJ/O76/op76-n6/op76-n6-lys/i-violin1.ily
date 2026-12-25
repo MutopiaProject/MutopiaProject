@@ -38,7 +38,7 @@ violinIFirstMov =  \relative bes' {
     | as,8-. r r8. c16-.
     | f,8-. r r8. ces'16-.
     | d,8-. r r8. ces'16(
-    | es,8)-.[ r16 bes'(] c,!8)-.[ r16 as'](
+    | es,8)-.[ r16 bes'(] c,8)-.[ r16 as'](
     | bes,8)[ r16 g']( as,8)[ r16 f']
     | g,8.( bes16) es8. es16
     | f8.( g16) as8.( c16)
@@ -279,7 +279,7 @@ violinIFirstMov =  \relative bes' {
   | r16 bes[( bes,8)] r16 as'[( as,8)]
   | r16 g'[( g,8)] r16 f'[( f,8)]
   | r16 es'[( es,8)] r8. es'16
-  | << { f8.( g16) } { s8 s8\turn } >> as8.( c!16)
+  | << { f8.( g16) } { s8 s8\turn } >> as8.( c16)
   | bes8.( es16) g8[ r16 es,]
   | << { f8.( g16) } { s8 s8\turn } >> as8.( c16)
   | bes8.( g16) es8[ r16 es]

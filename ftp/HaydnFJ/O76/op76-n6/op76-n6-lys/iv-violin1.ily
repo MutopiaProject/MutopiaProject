@@ -213,7 +213,7 @@ violinIFourthMov =  \relative bes' {
     | g-. bes-. r bes-.-> as-. g-.
     | << f2.(\p { s4. s4.-\markup { \italic "cresc." } } >>
     | ges2.
-    | g!2)\fz as8(-> f)
+    | g2)\fz as8(-> f)
 
     % 160
     | es4\p r8 bes'-. as-. g-.

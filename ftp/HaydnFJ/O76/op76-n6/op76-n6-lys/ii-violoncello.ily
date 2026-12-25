@@ -51,7 +51,7 @@ celloSecondMov =  \relative b {
 
   % 40
   | R2.*3
-  | r8 cis[( dis e fis a!)]
+  | r8 cis[( dis e fis a)]
   | fisis2 gis8( fis)
   | e2.
   | e,2\fermata r4

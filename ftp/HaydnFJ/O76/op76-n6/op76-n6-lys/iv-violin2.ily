@@ -48,7 +48,7 @@ violinIIFourthMov =  \relative g' {
     | d8) e16 f e( f g f bes a g f)
     | es!2.(\fz
     | d4)-\markup { \italic "cresc." } d( c8) f-.
-    | f16(\f e f e) f( as! g f es d c d)
+    | f16(\f e f e) f( as g f es d c d)
 
     % 40
     | es( d es d) es( c d es d f es d)
