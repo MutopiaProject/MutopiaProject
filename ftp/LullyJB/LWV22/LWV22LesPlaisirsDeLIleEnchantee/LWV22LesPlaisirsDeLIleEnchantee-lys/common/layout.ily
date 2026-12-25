@@ -24,11 +24,8 @@
 \paper {
   %% Page breaking
   #(define page-breaking ly:minimal-breaking)
-  page-limit-inter-system-space = ##t
-  page-limit-inter-system-space-factor = 1.4
 
   %% Margins, line width
-  page-top-space = #(* 5 mm)
   left-margin = 12\mm
   right-margin = 12\mm
   #(define line-width (- paper-width (* 24 mm)))
