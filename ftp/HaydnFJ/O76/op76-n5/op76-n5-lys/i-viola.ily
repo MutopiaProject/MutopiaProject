@@ -71,8 +71,8 @@ violaFirstMov =  \relative d' {
   | f8 r a' g4.
   | f e
   | d16-! f32( g) a-. g-. f-. e-. d-. c-. bes-. a-. gis4.
-  | a8 r cis[( d)] r f[(
-  | e)] r e[( f)] r d(
+  | a8 r cis[( d)] r f(
+  | e) r e[( f)] r d(
   | a') a,-. a-. a-. r r
 
   \bar "||"

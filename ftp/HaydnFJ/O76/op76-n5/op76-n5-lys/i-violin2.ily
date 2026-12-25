@@ -81,8 +81,8 @@ violinIIFirstMov =  \relative a {
   | c8 r r r16 g'32( a) bes-. a-. g-. f-. e-. d-. c-. bes-.
   | a8 r r r16 e'32( f) g-. f-. e-. d-. cis-. bes!-. a-. g-.
   | f16-! f32( g) a g f e d c bes a gis8 d' d
-  | cis r e[( f)] r a[(
-  | g)] r cis[( d)] r f(
+  | cis r e[( f)] r a(
+  | g) r cis[( d)] r f(
   | e) a,-. a-. a-. r r
 
   \bar "||"
