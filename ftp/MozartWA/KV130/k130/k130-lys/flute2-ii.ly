@@ -24,7 +24,7 @@ fluteIISecondMov =  \relative bes'' {
     | bes'8 c d
     | f,( e) c'-.
     | bes( a) r
-    | f[ ~ f16( g32 a] bes[ a bes g)]
+    | f ~ f16( g32 a bes[ a bes g)]
     | a8 c a \tuplet 3/2 { g16[( bes d)] } f,8[ e] f4 r8
 
     % 21
