@@ -53,7 +53,7 @@ melbb =  \relative c' {
   \override VoiceFollower   #'style = #'dashed-line
   \repeat "volta" 2 {
     \voiceTwo r16 e cis e \showStaffSwitch \sd \voiceOne a,4 ~ \hideStaffSwitch a8 fis r16 g d'8 ~ |d4 c8 d c4. \su \voiceTwo e8 | \sd \voiceOne  a,8[ g]~ g[ fis] \su \voiceTwo r16 d' h8 s4 |
-    s2 r16 e e h c?4 | h2~h16 h a g a8 c | \voiceFour h4 ~ \voiceTwo h8. a16 ~
+    s2 r16 e e h c?4 | h2~h16 h a g a8 c | h4 ~ h8. a16 ~
   }
   \alternative { {a16 fis gis8~gis8. s16} {a16\repeatTie fis gis8~gis8} }
 }
