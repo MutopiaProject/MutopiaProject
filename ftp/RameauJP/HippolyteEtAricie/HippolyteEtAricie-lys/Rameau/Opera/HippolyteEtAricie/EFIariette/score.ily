@@ -41,7 +41,7 @@
     >>
     \newHaraKiriStaffB <<
       \set Staff.shortInstrumentName = "BC"
-      { s4 s2.*55 \break }
+      { s4 s2.*55 }
       \global \includeNotes "basse"
     >>
   >>
