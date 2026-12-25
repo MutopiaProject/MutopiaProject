@@ -123,7 +123,7 @@ ttt = \relative do' {
   |%21 ttt
   si\rest si8\rest re,-2 sol4-1 fa~
   |%22 ttt
-  fa sib,8 do16-1 re-2 mib4-1-4 \fo <re-1> ~
+  fa sib,8 do16-1 re-2 mib4-1-4 <re-1> ~
   |%23 ttt
   re2~re8 mib-2 re-1 do-2
   |%24 ttt
@@ -174,11 +174,11 @@ bbb = \relative do' {
   |%19 bbb
   sol la sib sol la4. do8-3
   |%20 bbb
-  sib2-2-4 \fo <la-5>8 <sib-2> la sol
+  sib2-2-4 <la-5>8 <sib-2> la sol
   |%21 bbb
   \ufo fa4-5 sib2-3 la4-1-4~
   |%22 bbb
-  la sol2-3-5 \fo <fa-5>4  ~
+  la sol2-3-5 <fa-5>4  ~
   |%23 bbb
   fa8 sol16-4 la-3  sib4-2  la2-4
   |%24 bbb
