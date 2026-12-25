@@ -253,7 +253,6 @@ basse =    \relative do {
   |%19
   mi2   do4   r16 mib-3 re-4 do-5
   |%20 basse
-  \set fingeringOrientations = #'(up right)
   < si-5  re-4 sol-2 si-1>8  <si re sol si >   <si re sol si> <si re sol si>   < do-5 mib-4 sol-2 do-1~ >8 do'16 [do16-1]  r4
   |%21
   s1
