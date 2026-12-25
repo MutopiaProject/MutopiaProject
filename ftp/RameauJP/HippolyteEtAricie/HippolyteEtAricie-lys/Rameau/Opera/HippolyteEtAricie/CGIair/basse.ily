@@ -22,7 +22,7 @@ re2 re,4 r |
 R1*3 |
 
 
-r2 r4 sib8^"Bassons"_"doux" do' |
+r2 r4 sib8-"Bassons"_"doux" do' |
 re'2 re |
 sol4 mib'^"Tous"_"fort" re'8 do' sib la |
 sol4 do re re, |
