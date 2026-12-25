@@ -1,7 +1,6 @@
 %...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....
 \version "2.18.2"
 \language "english"
-\include "shape-tie-column.ily"
 
 pocoCresc = \markup { \whiteout { \italic "poco a poco più cresc." } }
 senza = \markup \large \italic "senza espressione"
@@ -16,11 +15,6 @@ noDash = \override DynamicTextSpanner #'dash-period = #-1.0
 
 staffUp = \change Staff = "up"
 staffDown = \change Staff = "down"
-
-adjustOctaveTie =
-\shapeTieColumn #'(
-                    ( () )
-                    ( ((-0.5 . -0.5) (0 . -1) (0 . -1.5) (.7 . -1.7)) ) )
 
 lastFermatUp = {
   \override Score.RehearsalMark.break-visibility = #begin-of-line-invisible
@@ -329,7 +323,7 @@ allegroLower = \relative c {
     }
     \new Voice {
       \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
-      \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
+      \shiftOff <ef ef'>1 ~ | \shiftOn q1
     }
   >>
   <<
@@ -344,7 +338,7 @@ allegroLower = \relative c {
     }
     \new Voice {
       \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
-      \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
+      \shiftOff <ef ef'>1 ~ | \shiftOn q1
     }
   >>
   \break
