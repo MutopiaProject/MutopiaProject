@@ -28,8 +28,6 @@
 \layout {
   \context {
     \Score
-    % add space between staves in piano staff
-    \override StaffGrouper #'staff-staff-spacing #'padding = #5
     % stretch measures slightly
     \override SpacingSpanner #'base-shortest-duration = #(ly:make-moment 1 16)
   }
