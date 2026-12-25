@@ -237,7 +237,7 @@ basse =    \relative do {
   \clef "bass"
   s1*11
   |%12 basse
-  \fu \of sol'4-4 s2.
+  \of sol'4-4 s2.
   |%13
   s1
   |%14
