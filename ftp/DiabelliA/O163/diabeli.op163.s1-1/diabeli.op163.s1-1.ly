@@ -164,7 +164,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     #(set-accidental-style 'modern)
-    \set fingeringOrientations = #'(left)
 
     % First line
 
