@@ -1,8 +1,8 @@
-\version "2.9.2"
+\version "2.26.0"
 
 
 \header {
-  title = \markup \center-align { \null "Ballet de l'amour malade" \null}
+  title = \markup \center-column { \null "Ballet de l'amour malade" \null}
   composer = "Jean Baptiste Lully"
   poet = "Francesco Buti"
   opus = "LWV 8"
@@ -16,7 +16,7 @@
       \italic { Ballet royal de l'Amour malade } dansé par sa Maiesté le 17
       janvier 1657. [Partition musicale manuscrite] ; recueilly et
       copiée par Philidor laisnée en 1690.
-      \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745514.htm"
+      \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745514.htm"
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745514.htm"
     }
     \hspace #1
@@ -24,7 +24,7 @@
       \italic { Amour malade } [Texte imprimé], ballet du Roy. Dansé
       par Sa Majesté, le 17. jour de janvier 1657. Publication : A
       Paris, par Robert Ballard. M.DC.LVII.
-      \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085074.htm"
+      \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085074.htm"
       \tiny \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085074.htm"
     }
   }
@@ -32,9 +32,6 @@
 \include "common/common.ily"
 
 \currentOpus #"LWV08"
-
-\pageBreakHack
-\pageBreakHack
 
 \markup \column {
   \null
@@ -52,9 +49,7 @@
   \fill-line { \null \caps "La Raison." \null \caps "Le Dépis." \null }
 }
 
-\pageBreakNext
 \includeScore #"AAouverture"
-\pageBreakNextAFour
 \includeScore #"ABritournelle"
 
 \markup \column {
@@ -457,16 +452,13 @@
 %%\pageBreakNext
 \includeScore #"AFouverture"
 %%%%%%%%%%% Première entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"AGentree"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"AHair"
 \includeScore #"AIritournelle"
 
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Le Dépit."
   \verTexte {
     "Sans beaucoup de difficulté"
@@ -479,13 +471,12 @@
 
 \includeScore #"AJair"
 %%%%%%%%%%% Deuxième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"AKentree"
 \includeScore #"ALair"
 \includeScore #"AMritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Le Temps."
   \verCourt "Hélas ! ce n'est pas de ce jour"
   \verCourt "Que l'astrologie en amour"
@@ -497,18 +488,13 @@
 }
 
 %%%%%%%%%%% Troisième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"ANentree"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"AOair"
 \includeScore #"APair"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"AQritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "La Raison."
   \verCourt "Combien de malheureux amants"
   \ver "Qui cherchent des trésors d'amour et de constance,"
@@ -517,7 +503,6 @@
 }
 
 %%%%%%%%%%% Quatrième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"ARentree"
 %\pageBreakNextAFour
 %\pageBreakNextLetter
@@ -535,14 +520,11 @@
 \includeScore #"AXair"
 
 %%%%%%%%%%% Cinquième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"AYentree"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"AZritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Les docteurs"
   \verCourt "Faisons raisonner jusqu'aux cieux"
   \verCourt "Les louanges de la sagesse,"
@@ -553,19 +535,14 @@
 }
 
 \includeScore #"BAair"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BBair"
 
 %%%%%%%%%%% Sixième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"BCentree"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BDritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Le Temps"
   \verCourt "L'amour est une douce chasse"
   \verCourt "Où l'on s'exerce jour et nuit ;"
@@ -575,12 +552,11 @@
 }
 
 %%%%%%%%%%% Septième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"BEentree"
 \includeScore #"BFritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Le Dépit"
   \ver "Dieux ! que je plains un malheureux amant"
   \ver "Qui se prétend faire aimer constamment"
@@ -591,18 +567,15 @@
   \verCourt "Se trouverait plus aisément."
 }
 
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BGair"
 \includeScore #"BHritournelle"
 
 %%%%%%%%%%% Huitième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"BIentree"
 \includeScore #"BJritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "La Raison"
   \verCourt "Ces Indiens que nous voyons"
   \ver "Après que le soleil a noirci leurs visages"
@@ -615,15 +588,12 @@
 }
 
 %%%%%%%%%%% Neuvième entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"BKentree"
 \includeScore #"BLair"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BMritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Le Temps"
   \verCourt "Parmi ces galands d'importance"
   \verCourt "Qui sont jaloux jusqu'à l'excès,"
@@ -631,21 +601,16 @@
   \ver "Prévoir et prévenir les dangeureux succès,"
   \verCourt "Combien est-il de Jeans Doucets ?"
 }
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BNair"
 
 %%%%%%%%%%% Dernière entrée %%%%%%%%%%%%%
-\pageBreakNext
 \includeScore #"BOentree"
 \includeScore #"BPgavotte"
 \includeScore #"BQsarabande"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BRritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Les paysans"
   \ver "Qui nous prendrait pour gens d'entendement"
   \verCourt "Se tromperait bien lourdement ;"
@@ -658,14 +623,12 @@
 
 \includeScore #"BSgavotte"
 \includeScore #"BTair"
-\pageBreakNextAFour
-\pageBreakNextLetter
 \includeScore #"BUgaillarde"
 \includeScore #"BVsarabande"
 \includeScore #"BWritournelle"
 
 \markup \column {
-  \vspace #1
+  \combine \null \vspace #1
   \personnage "Amour"
   \verCourt "Oh ! Que ce divertissement"
   \ver "M'a donné dans mes maux une trève agréable !"
