@@ -2,7 +2,7 @@
   \new StaffGroup <<
     \new Staff <<
       \instrumentName \markup Dessus
-      { s2 s1*3 s2 \break }
+      { s2 s1*3 s2 }
       \global \includeNotes "dessus"
     >>
     \new Staff <<
