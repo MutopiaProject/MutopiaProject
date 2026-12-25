@@ -13,7 +13,7 @@
         s1*3
         s1*4
         s1*3
-        s2.\noBreak s1\noBreak s1\noBreak s1
+        s2. s1\noBreak s1\noBreak s1
 
         s1 s2.*2
         s2. s2.\noBreak s1
