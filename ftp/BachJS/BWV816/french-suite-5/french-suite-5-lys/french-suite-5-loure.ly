@@ -171,7 +171,6 @@ VoiceII =  \relative c' {
     r4 r8 a fis4~ fis4. g8 a4
     \tieDown
     d,4. g8~ g4~ g4 s2
-    \tieNeutral
     r4 r a~ a2 gis4
     a2 s1
     s1.
