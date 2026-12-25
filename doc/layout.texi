@@ -31,9 +31,6 @@ instead (@pxref{New pieces}) and leaves out these fields
 @item unfinished/
 Archives of pieces that are not finished.
 
-@item cc-rdfs/
-RDF descriptions of the Creative Commons licenses of the pieces.
-
 @item Makefile
 @itemx ftp/ftp.mk
 @itemx collections/collections.mk
