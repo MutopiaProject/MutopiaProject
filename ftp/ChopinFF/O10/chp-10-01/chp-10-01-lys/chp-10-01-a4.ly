@@ -3809,8 +3809,7 @@ links =  \context Staff \relative c{
   d-\markup { \finger 5 - \finger 2 }              % TAKT 67
   <g, g'>                                          % TAKT 68
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
-  #'((fixed-alignment-extra-space . -2) (Y-offset . -1)) % mit Zeilen-Korrektur
-  %#'((fixed-alignment-extra-space . -2))                 % ohne Zeilen-Korrektur
+  #'((fixed-alignment-extra-space . -2))                 % ohne Zeilen-Korrektur
   c-\markup { \finger 2 - \finger 5 } ~            % TAKT 69
   <c c'>                                           % TAKT 70
   \overrideProperty #"Score.NonMusicalPaperColumn" #'line-break-system-details
