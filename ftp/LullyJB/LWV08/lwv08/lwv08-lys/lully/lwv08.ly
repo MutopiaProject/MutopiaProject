@@ -38,9 +38,7 @@
 
 \markup \column {
   \null
-  \vspace #10
   \fill-line { \null \fontsize #4 ARGUMENT. \null }
-  \vspace #2
   \justify {
     Deux grands médecins, le Temps et le Dépit, après une petite consultation
     qu'ils font sur la maladie dont Amour est affligé, en présence de la Raison
@@ -49,11 +47,9 @@
     desquelles l'un de ces consultants chante quelques vers ; et le ballet
     achevé Amour confesse aussitôt le soulagement qu'il en a reçu.
   }
-  \vspace #3
   \fill-line { \null \fontsize #3 \italic Acteurs. \null }
   \fill-line { \null \caps Amour. \null \caps "Le Temps." \null }
   \fill-line { \null \caps "La Raison." \null \caps "Le Dépis." \null }
-  \vspace #36
 }
 
 \pageBreakNext
