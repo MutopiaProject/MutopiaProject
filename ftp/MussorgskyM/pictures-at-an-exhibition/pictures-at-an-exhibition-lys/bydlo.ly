@@ -24,7 +24,7 @@
 
 simile = \markup { \italic "simile" }
 dimin = \markup { \italic "dim." }
-dimEditor = \markup { \whiteout \italic "[dim.]" }
+dimEditor = \markup { \whiteout "[dim.]" }
 cres = \markup { \italic "cresc." }
 rit = \markup { \italic "ritard." }
 perd = \markup { \whiteout \italic "perdendosi" }
