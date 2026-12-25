@@ -1,6 +1,6 @@
 \score {
   \new StaffGroup <<
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \new Staff <<
         \instrumentName \markup Dessus
         \global \clef "dessus" \includeNotes "dessus"
@@ -22,7 +22,7 @@
         \global \clef "basse" \includeNotes "basse"
       >>
     >>
-    \new InnerStaffGroup <<
+    \new StaffGroup <<
       \new Staff <<
         \instrumentName \markup Trompette
         \global \clef "dessus" \includeNotes "trompette"
@@ -33,10 +33,10 @@
       >>
     >>
     \new Staff <<
-      \instrumentName \markup \center-align { Basse continue }
+      \instrumentName \markup \center-column { Basse continue }
       \global \clef "basse" \includeNotes "basse"
     >>
   >>
   \layout { indent = \largeindent }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 160 4) } }
+  \midi { \tempo 4 = 160 }
 }

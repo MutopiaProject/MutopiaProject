@@ -1,6 +1,6 @@
 \score {
   \new Staff \withLyrics <<
-    \characterName \markup \center-align {
+    \characterName \markup \center-column {
       \smallCaps Première
       \smallCaps Nymphe
     }

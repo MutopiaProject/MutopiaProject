@@ -11,8 +11,8 @@ re''2 ( mib''8 do''8 la'8. do''16 sib'8. la'16 sol'4 )|
 r8 mib''16 re''16 ( do''4 ) do''8 re''8 do''8 re''8 ( si'4. ) si'8 |
 do''1 sol'4. mib'8 |
 sib'2 sib'4*2 r16 sib'16 do''16 re''16 mib''8 re''8 |
-do''2 do''2 lab'4. lab'8 | \override TupletNumber #'transparent = ##t \override TupletBracket #'transparent = ##t
-lab'4. ( sib'16 lab'16 ) sol'8 fa'8 \times 2/3 { lab'16 sol'16 lab'16 sib'16 do''16 sib'16 } do''8 lab'8 lab'4 (|
+do''2 do''2 lab'4. lab'8 | \override TupletNumber.transparent = ##t \override TupletBracket.transparent = ##t
+lab'4. ( sib'16 lab'16 ) sol'8 fa'8 \tuplet 3/2 { lab'16 sol'16 lab'16 sib'16 do''16 sib'16 } do''8 lab'8 lab'4 (|
 sol'2) sol'2 mib''4. mib''8 |
 mib''2 ( re''4 ) re''4 re''4. re''8 |
 re''4 mib''8 fa''16 mib''16 re''4 ( do''4 ) sib'8 la'8 sib'8 sol'16 sol'16 (|

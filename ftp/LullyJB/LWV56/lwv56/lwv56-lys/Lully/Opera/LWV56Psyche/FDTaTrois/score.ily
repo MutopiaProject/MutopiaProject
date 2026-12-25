@@ -1,6 +1,6 @@
 \score {
   \new StaffGroupNoBar <<
-    \new InnerChoirStaff <<
+    \new ChoirStaff <<
       \new Staff \withLyrics <<
         \global \clef "vhaute-contre" \includeNotes "voix-haute-contre"
       >> \includeLyrics "paroles1"
@@ -14,5 +14,5 @@
     \new Staff << \global \clef "basse" \includeNotes "basse" >>
   >>
   \layout { }
-  \midi { \context { \Score tempoWholesPerMinute = #(ly:make-moment 120 4) } }
+  \midi { \tempo 4 = 120 }
 }

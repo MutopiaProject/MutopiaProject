@@ -1,7 +1,7 @@
 \score {
   \new StaffGroupNoBar <<
     \newTinyStaff \withLyrics <<
-      \characterName \markup \center-align {
+      \characterName \markup \center-column {
         \smallCaps Première
         \smallCaps Nymphe
       }
