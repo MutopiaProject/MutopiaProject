@@ -11,7 +11,7 @@
     do''8 si'8 si'4. la'8 |
     la'2
   }
-  \new Voice \with { autoBeaming = ##f } {
+  \new Voice {
     \voiceTwo do''4 |
     la'4. si'8 do''4 |
     re''4 si'4. si'8 |
@@ -45,7 +45,7 @@ do''2 <<
     do''8 si'8 si'4. la'8 |
     la'2
   }
-  \new Voice \with { autoBeaming = ##f } {
+  \new Voice {
     \voiceTwo do''4 |
     la'4. si'8 do''4 |
     re''4 si'4. si'8 |

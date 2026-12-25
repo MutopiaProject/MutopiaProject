@@ -2,7 +2,6 @@
   \new StaffGroupNoBar <<
     <<
       \context Voice = "silene" <<
-        \set Voice . autoBeaming = ##f
         \characterName \markup Silene
         \global \clef "vtaille" \includeNotes "silene"
       >>

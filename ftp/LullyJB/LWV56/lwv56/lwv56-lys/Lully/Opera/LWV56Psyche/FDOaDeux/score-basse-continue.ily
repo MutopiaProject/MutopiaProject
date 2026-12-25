@@ -4,7 +4,7 @@
       \context Voice = "dessus" \with { autoBeaming = ##f } <<
         \global \clef "vdessus" \includeNotes "voix-dessus-bis"
       >>
-      \new Voice \with { autoBeaming = ##f } <<
+      \new Voice <<
         \global \includeNotes "voix-bas-dessus-bis"
       >>
       \lyricsto "dessus" \new Lyrics \includeLyrics "paroles1"

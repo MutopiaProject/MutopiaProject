@@ -39,7 +39,7 @@ R2. R1*5 R1*2 R1*3 R2. R1 R2.*3 R1*3 R2. R1*2 R2. R1 R2.*2 R1
     la'4 sib'4 la'4. sol'8 |
     sol'4 \oneVoice r4 r2 |
   }
-  \new Voice \with { autoBeaming = ##f } {
+  \new Voice {
     \voiceTwo sib'2. sib'4 |
     sol'2 do''4. sib'8 |
     la'2 la'4 si'4 |
@@ -98,7 +98,7 @@ r2 r4 <<
     sib'2 ( la'4. ) sol'8 |
     sol'1 |
   }
-  \new Voice \with { autoBeaming = ##f } {
+  \new Voice {
     \voiceTwo sib'4 |
     do''2. do''4 |
     do''2. la'4 |

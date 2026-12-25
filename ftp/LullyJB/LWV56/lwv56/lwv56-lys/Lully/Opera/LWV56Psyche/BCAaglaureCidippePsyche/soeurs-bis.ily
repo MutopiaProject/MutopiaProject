@@ -53,7 +53,7 @@
     mib''8 mib''8 do''8 do''8 la'8. la'16 la'8 sib'8 |
     sol'2 \oneVoice r2 |
   }
-  \new Voice \with { autoBeaming = ##f } {
+  \new Voice {
     \voiceTwo sol'8 sol'16 sol'16 do''8. do''16 do''16 sib'16 la'16 sol'16 |
     fad'4 s8 sib'8 sol'4 s8 do''8 |
     do''8 do''8 la'8 la'8 fad'8. fad'16 fad'8 sol'8 |
