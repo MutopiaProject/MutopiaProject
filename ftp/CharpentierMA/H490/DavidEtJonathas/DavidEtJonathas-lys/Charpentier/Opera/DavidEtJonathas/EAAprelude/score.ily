@@ -15,7 +15,7 @@
         \global \clef "dessus"
         {
           s1*26 s1*4 s1*4 \break
-          \includeNotes "dessus-d2" \break
+          \includeNotes "dessus-d2"
         }
       >>
     >>
