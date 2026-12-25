@@ -1,7 +1,7 @@
-\version "2.9.2"
+\version "2.26.0"
 
 \header {
-  title = \markup \center-align {
+  title = \markup \center-column {
     "Le ballet de la revente"
     "des habits du ballet"
     "et comédie"
@@ -23,7 +23,7 @@
       "[Partition musicale manuscrite]" : fragment ;
       recueilly par Phillidor laisnée en 1690.
     }
-    \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745378.htm"
+    \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745378.htm"
     \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745378.htm"
     \null
     \wordwrap {
@@ -39,7 +39,7 @@
       par Mr fouquet lan 1661 ; le tout coppié et recueilly et
       mis en ordre par Philidor l'ainé,... a Versailles lan 1681.
     }
-    \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745519.htm"
+    \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745519.htm"
     \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF37745519.htm"
     \null
     \wordwrap {
@@ -47,7 +47,7 @@
       \italic { Le ballet de la revente des habits du ballet et comédie }
       "[Texte imprimé]" : dansé devant le Roy.
     }
-    \with-url #"http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085077.htm"
+    \with-url "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085077.htm"
     \typewriter "http://gallica.bnf.fr/Catalogue/noticesInd/FRBNF30085077.htm"
   }
 }
@@ -55,11 +55,8 @@
 
 \currentOpus #"LWV05"
 
-\pageBreakHack
-\pageBreakNext
 \includeScore "Aouverture"
 %% Premiere partie
-\pageBreakNext
 \includeScore "Bair"
 \includeScore "Cair"
 \includeScore "Dcouplet"
@@ -69,7 +66,6 @@
 \includeScore "Hamants"
 \includeScore "Isobres"
 %% Deuxième partie
-\pageBreakNext
 \includeScore "Jpaysans"
 \includeScore "Kadroits"
 \includeScore "Lsoldats"

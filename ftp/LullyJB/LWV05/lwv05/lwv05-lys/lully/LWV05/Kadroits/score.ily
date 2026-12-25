@@ -13,7 +13,6 @@
       à sa danse, par une adresse incroyable qu'il veut imiter, et dont il
       est moqué de tous ceux qui le voient donser.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

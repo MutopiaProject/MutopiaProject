@@ -13,7 +13,6 @@
       chancellant souvent sans tomber ni sortir hors cadence, tant ils ont
       parmi le vin l'oreille faite au son des violon.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

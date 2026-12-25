@@ -16,7 +16,6 @@
       de la flûte, lorsque les païens font les docteurs, quoi qu'ils ne
       sachent pas lire dans leurs livres.
     }
-    breakbefore = #(break-before?)
   }
   \layout { #(define tweak-key (*current-piece*)) }
   \midi { \tempo 4 = 160 }

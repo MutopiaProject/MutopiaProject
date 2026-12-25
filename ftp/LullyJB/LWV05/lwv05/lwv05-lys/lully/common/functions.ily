@@ -5,24 +5,27 @@
 %% Paper size
 %%
 %% Default is A4
-%% -d letter to use letter paper size.
+%% -d letter or -d paper-size=letter to use letter paper size.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-#(define *use-letter-paper* (make-parameter (ly:get-option 'letter)))
+#(define *use-letter-paper*
+   (make-parameter (or (ly:get-option 'letter)
+                       (equal? (format #f "~a" (ly:get-option 'paper-size))
+                               "letter"))))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% \global auto include
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 global =
-#(define-music-function (parser location) ()
-   (let* ((global-symbol (string->symbol (format "global~a" (*current-piece*))))
-          (global-music (ly:parser-lookup parser global-symbol)))
+#(define-music-function () ()
+   (let* ((global-symbol (string->symbol (format #f "global~a" (*current-piece*))))
+          (global-music (ly:parser-lookup global-symbol)))
      (if (ly:music? global-music)
          global-music
          (let* ((global-file (include-pathname "global"))
                 (global-music #{ \context Voice = "" \notemode { \include $global-file } #}))
-           (ly:parser-define! parser global-symbol global-music)
+           (ly:parser-define! global-symbol global-music)
            global-music))))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -31,81 +34,13 @@ global =
 %% -d write-tweaks to write the tweaks file
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-#(define *write-tweaks* (make-parameter (ly:get-option 'write-tweaks)))
-
 scoreInit =
-#(define-music-function (parser location) ()
-   (let ((tweak-music (ly:parser-lookup parser (string->symbol (*current-piece*)))))
+#(define-music-function () ()
+   (let ((tweak-music (ly:parser-lookup (string->symbol (*current-piece*)))))
      (if (ly:music? tweak-music)
          (begin ;(format #t "Using tweak \\~a~%" (*current-piece*))
            tweak-music)
          (make-music 'SequentialMusic))))
-
-#(define page-tweaks (list))
-
-spacingTweaks =
-#(define-music-function (parser location props) (list?)
-   (define (get-prop prop)
-     (cdr (assoc prop props)))
-   (let ((page-number (get-prop 'page-number))
-         (space-left (get-prop 'page-space-left))
-         (index (get-prop 'this-system-index))
-         (system-count (get-prop 'system-count))
-         (system-heights (get-prop 'system-heights))
-         (system-paddings (get-prop 'system-paddings))
-         (music-systems (get-prop 'music-systems)))
-     (let* ((music-system-count (length (remove not music-systems)))
-            (total-music-height (loop for music? in music-systems
-                                      for height in system-heights
-                                      if music? sum height))
-            (sorted-data (sort (loop for i from 0
-                                     for h in system-heights
-                                     for m? in music-systems
-                                     collect (list i h m?))
-                               (lambda (e1 e2) (< (cadr e1) (cadr e2)))))
-            (sorted-stretches (loop for rest-height = total-music-height
-                                    then (if music?
-                                             (- rest-height height)
-                                             rest-height)
-                                    for left = space-left then (- left real-stretch)
-                                    for i-h-m in sorted-data
-                                    for i = (car i-h-m)
-                                    for height = (cadr i-h-m)
-                                    for music? = (caddr i-h-m)
-                                    for stretch = (if (and music? (> rest-height 0))
-                                                      (/ (* height left)
-                                                         rest-height)
-                                                      0.0)
-                                    for real-stretch = (if music?
-                                                           (min stretch (* height
-                                                                           (/ height 100.0)))
-                                                           0.0)
-                                    collect (list i real-stretch)))
-            (stretches-theo (map cadr (sort sorted-stretches
-                                            (lambda (e1 e2)
-                                              (< (car e1) (car e2))))))
-            (stretches (if (< (apply + stretches-theo)
-                              (- space-left 5.0))
-                           stretches-theo
-                           (map (lambda (s) (max 0.0 (- s 1.0)))
-                                stretches-theo))))
-       #{
-         \overrideProperty #"Score.NonMusicalPaperColumn"
-         #'line-break-system-details
-         #$(list (cons 'alignment-extra-space (list-ref stretches index))
-         (cons 'next-padding (list-ref system-paddings index)))
-       #})))
-
-includeTweaks =
-#(define-music-function (parser location) ()
-   (if (not (*write-tweaks*))
-       (let ((tweak-filename (format #f "~a-page-layout.ly" (ly:parser-output-name parser))))
-         (if (access? tweak-filename R_OK)
-             (begin
-              (format #t "Including tweak file ~a~%" tweak-filename)
-              (ly:parser-parse-string parser
-                                      (format #f "\\include \"~a\"" tweak-filename))))))
-   (make-music 'SequentialMusic 'void #t))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Clefs
@@ -115,66 +50,66 @@ includeTweaks =
 
 #(define *use-modern-clefs* (make-parameter (ly:get-option 'modern-clefs)))
 
-ancientClef = #(define-music-function (parser location) ()
+ancientClef = #(define-music-function () ()
                  (*use-modern-clefs* #f)
                  (make-music 'SequentialMusic 'void #t))
 
-modernClef = #(define-music-function (parser location) ()
+modernClef = #(define-music-function () ()
                 (*use-modern-clefs* #t)
                 (make-music 'SequentialMusic 'void #t))
 
-withClefTag = #(define-music-function (parser location music) (ly:music?)
-                 #{ \removeWithTag #$(*remove-clef-tag*) $music #})
+withClefTag = #(define-music-function (music) (ly:music?)
+                 #{ \removeWithTag #(*remove-clef-tag*) $music #})
 
 %%% Voices
 
 basDessus =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (*use-modern-clefs*)
        #{ \clef treble $music #}
        #{ \clef soprano $music #}))
 
 petiteHauteContre =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (*use-modern-clefs*)
        #{ \clef treble $music #}
        #{ \clef mezzosoprano $music #}))
 
 voixHauteContre =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (*use-modern-clefs*)
        #{ \clef "G_8" $music #}
        #{ \clef alto $music #}))
 
 voixTaille =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    (if (*use-modern-clefs*)
        #{ \clef "G_8" $music #}
        #{ \clef tenor $music #}))
 
 %%% Instruments
 
-dessus = #(define-music-function (parser location music) (ly:music?)
+dessus = #(define-music-function (music) (ly:music?)
             (if (*use-modern-clefs*)
                 #{ \clef treble $music #}
                 #{ \clef french $music #}))
 
-hauteContre = #(define-music-function (parser location music) (ly:music?)
+hauteContre = #(define-music-function (music) (ly:music?)
                  (if (*use-modern-clefs*)
                      #{ \clef treble $music #}
                      #{ \clef soprano $music #}))
 
-taille = #(define-music-function (parser location music) (ly:music?)
+taille = #(define-music-function (music) (ly:music?)
             (if (*use-modern-clefs*)
                 #{ \clef "G_8" $music #}
                 #{ \clef mezzosoprano $music #}))
 
-quinte = #(define-music-function (parser location music) (ly:music?)
+quinte = #(define-music-function (music) (ly:music?)
             (if (*use-modern-clefs*)
                 #{ \clef "G_8" $music #}
                 #{ \clef alto $music #}))
 
-basse = #(define-music-function (parser location music) (ly:music?)
+basse = #(define-music-function (music) (ly:music?)
            (if (*use-modern-clefs*)
                #{ \clef bass $music #}
                #{ \clef bass $music #}))
@@ -184,7 +119,7 @@ basse = #(define-music-function (parser location music) (ly:music?)
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 dessusHauteContreTailleBasse =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    #{ \new StaffGroup <<
      \newStaff << \scoreInit \global \dessus \includeNotes #"dessus" >>
      \newStaff << \global \hauteContre \includeNotes #"haute-contre" >>
@@ -193,7 +128,7 @@ dessusHauteContreTailleBasse =
    >> #})
 
 dessusHauteContreTailleQuinteBasse =
-#(define-music-function (parser location) ()
+#(define-music-function () ()
    #{ \new StaffGroup <<
      \newStaff << \scoreInit \global \dessus \includeNotes #"dessus" >>
      \newStaff << \global \hauteContre \includeNotes #"haute-contre" >>
@@ -206,10 +141,10 @@ dessusHauteContreTailleQuinteBasse =
 %% Repeats
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-firstAndSecondTime = #(define-music-function (parser location first second) (ly:music? ly:music?)
+firstAndSecondTime = #(define-music-function (first second) (ly:music? ly:music?)
                         #{ \set Score.repeatCommands = #'((volta "1."))
                            $first
-                           \bar ":|"
+                           \bar ":|."
                            \set Score.repeatCommands = #'((volta #f) (volta "2."))
                            $second
                            \set Score.repeatCommands = #'((volta #f))
@@ -232,40 +167,40 @@ firstAndSecondTime = #(define-music-function (parser location first second) (ly:
                   name ".ily"))
 
 includeNotes =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \context Voice = "" \notemode { \include $include-file } #}))
 
 includeLyrics =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \lyricmode { \include $include-file } #}))
 
 includeFigures =
-#(define-music-function (parser location pathname) (string?)
+#(define-music-function (pathname) (string?)
    (let ((include-file (include-pathname pathname)))
      #{ \context Voice = "" \markupfigures \figuremode { \include $include-file } #}))
 
-currentOpus = #(define-music-function (parser location name) (string?)
+currentOpus = #(define-music-function (name) (string?)
                  (*current-opus* name)
                  (make-music 'SequentialMusic 'void #t))
 
 #(define *include-score?* (make-parameter #t))
 
-includeScore = #(define-music-function (parser location name) (string?)
+includeScore = #(define-music-function (name) (string?)
                   (if (*include-score?*)
                       (parameterize ((*current-piece* name))
-                        (ly:parser-parse-string (ly:clone-parser parser)
+                        (ly:parser-parse-string (ly:parser-clone)
                                                 (string-append "\\include \""
                                                                (include-pathname "score")
                                                                "\""))))
                   (make-music 'SequentialMusic 'void #t))
 
-IncludeScores = #(define-music-function (parser location) ()
+IncludeScores = #(define-music-function () ()
                    (*include-score?* #t)
                    (make-music 'SequentialMusic 'void #t))
 
-dontIncludeScores = #(define-music-function (parser location) ()
+dontIncludeScores = #(define-music-function () ()
                        (*include-score?* #f)
                        (make-music 'SequentialMusic 'void #t))
 
@@ -286,18 +221,18 @@ dontIncludeScores = #(define-music-function (parser location) ()
                                                   (string->list (number->string var-idx)))))))))
 
 newStaff =
-#(define-music-function (parser location music) (ly:music?)
+#(define-music-function (music) (ly:music?)
    #{ \new Staff << $music >> #})
 
 newStaffWithLyrics =
-#(define-music-function (parser location music lyrics) (ly:music? ly:music?)
+#(define-music-function (music lyrics) (ly:music? ly:music?)
    (let ((name (symbol->string (gen-unique-context))))
      #{  <<
        \context Voice = $name <<
          \set Voice . autoBeaming = ##f
          $music
        >>
-       \lyricsto $name \new Lyrics $lyrics
+       \new Lyrics \lyricsto $name { $lyrics }
      >> #}))
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -345,6 +280,9 @@ newStaffWithLyrics =
                                                          (make-ver-markup m))
                                                        markups))))
 
+#(define-markup-command (invisible layout props arg) (markup?)
+   (interpret-markup layout props (make-with-color-markup white arg)))
+
 #(define-markup-command (verInv layout props arg1 arg2) (markup? markup?)
    (interpret-markup layout props
                      (markup #:ver #:line (#:invisible arg1 arg2))))
@@ -354,9 +292,6 @@ newStaffWithLyrics =
                      (markup #:fill-line (#:null
                                           #:fontsize 2 #:italic markp
                                           #:null))))
-
-#(define-markup-command (invisible layout props arg) (markup?)
-   (interpret-markup layout props (make-with-color-markup white arg)))
 
 #(define-markup-command (texte layout props arg) (markup?)
    (interpret-markup layout props arg))
@@ -389,91 +324,16 @@ newStaffWithLyrics =
                                                 #:fill-line (#:italic #:fontsize 3 arg)
                                                 #:vspace 1))))
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% Page breaks
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-#(define *page-break-next* (make-parameter #f))
-
-pageBreakNext =
-#(define-music-function (parser location) ()
-   (*page-break-next* #t)
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakNextAFour =
-#(define-music-function (parser location) ()
-   (if (not (*use-letter-paper*))
-       (*page-break-next* #t))
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakNextLetter =
-#(define-music-function (parser location) ()
-   (if (*use-letter-paper*)
-       (*page-break-next* #t))
-   (make-music 'SequentialMusic 'void #t))
-
-#(define (break-before?)
-   (let ((break (*page-break-next*)))
-     (*page-break-next* #f)
-     break))
-
-%% hack to add page breaks between scores or markups
-
-#(define (page-break-hack parser)
-   (ly:parser-parse-string (ly:clone-parser parser) "
-\\score {
-  { 
-    \\noPageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 \\bar \"\"
-    \\pageBreak
-    \\overrideProperty #\"Score.NonMusicalPaperColumn\"
-    #'line-break-system-details
-    #'((Y-extent . (0 . 0)) (refpoint-Y-extent . (0 . 0))
-       (next-padding . 0) (next-space . 0.1))
-    s4 }
-  \\layout {
-    \\context {
-      \\Staff
-      \\remove Time_signature_engraver
-      \\remove Key_engraver
-      \\remove Clef_engraver
-      \\remove Staff_symbol_engraver
-    }
-  }
-}
-"))
-
-pageBreakHack =
-#(define-music-function (parser location) ()
-   (page-break-hack parser)
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakHackAFour =
-#(define-music-function (parser location) ()
-   (if (not (*use-letter-paper*))
-       (page-break-hack parser))
-   (make-music 'SequentialMusic 'void #t))
-
-pageBreakHackLetter =
-#(define-music-function (parser location) ()
-   (if (*use-letter-paper*)
-       (page-break-hack parser))
-   (make-music 'SequentialMusic 'void #t))
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Custos note heads
 custosNote =
-#(define-music-function (parser location note) (ly:music?)
+#(define-music-function (note) (ly:music?)
    (make-music 'SequentialMusic
                'elements (list #{
-                 \once \override Voice.NoteHead #'print-function =
+                 \once \override Voice.NoteHead.print-function =
                  #ly:text-interface::print
-                 \once \override Voice.NoteHead #'text =
+                 \once \override Voice.NoteHead.text =
                  #(markup #:null #:raise 0.0
                           #:musicglyph "custodes.mensural.u0")
-                 \once \override Voice.Stem #'print-function = ##f #}
+                 \once \override Voice.Stem.print-function = ##f #}
                                note)))
