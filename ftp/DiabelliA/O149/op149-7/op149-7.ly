@@ -185,9 +185,9 @@ secondoMarciaDown =  {
     }
     \repeat volta 2 {
       g4-1 r g, r
-      c-3 r c-3^^ e-2^^
+      c-3 r c-3-^ e-2-^
       g r g, r
-      c-3 r c-3^^ e-2^^
+      c-3 r c-3-^ e-2-^
       g r <g, g'> <g g'>8. <g g'>16
       <g g'>4 r <g g'> <g g'>8. <g g'>16
       <g g'>8 r <b b'> r <c c'> r <e e'> r
