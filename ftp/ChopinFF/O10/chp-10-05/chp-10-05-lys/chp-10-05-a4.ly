@@ -390,7 +390,6 @@ rechtsHAUPT = \context Staff \relative c'{
     \once\override Staff.OttavaBracket #'edge-height = #'(0 . 4.5)
     #(Ratio 1 #t)
     #(PhrasierungsBogenKurve 4 #t)
-    \slurDown
     \once\override TextScript #'avoid-slur = #'outside
     #(Text 0 2.4 #t)
     ges'''16%N
