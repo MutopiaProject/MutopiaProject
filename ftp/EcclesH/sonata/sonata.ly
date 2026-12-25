@@ -16,7 +16,7 @@
   source = "ed. J. Salmon, 1914"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Benjamin Crowell"
+  mutopiamaintainer = "CrowellB"
   maintainerWeb = "http://www.lightandmatter.com/music/strings/"
   moreInfo = "This score was prepared by Benjamin Crowell in 2005 from J. Salmon's 1914 arrangement for violin and piano."
 

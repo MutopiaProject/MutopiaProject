@@ -14,7 +14,7 @@
   moreInfo = "http://imslp.org/wiki/Dichterliebe,_Op.48_(Schumann,_Robert)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Pavel Roskin"
+  mutopiamaintainer = "RoskinP"
   maintainerEmail = "proski(at)gnu.org"
   lastupdated = "2012-01-16"
 

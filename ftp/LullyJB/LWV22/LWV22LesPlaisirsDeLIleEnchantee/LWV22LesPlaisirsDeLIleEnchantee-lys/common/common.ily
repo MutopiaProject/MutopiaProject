@@ -21,7 +21,7 @@
 %%% Title page
 %%%
 \header {
-  maintainer = "Nicolas Sceaux"
+  mutopiamaintainer = "SceauxN"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   copyright = \markup \copyright

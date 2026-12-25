@@ -32,7 +32,7 @@ zanoni.michele@tiscali.it"
   source            = "New composition"
   style             = "Classical"
   license           = "CC-BY-SA-4.0"
-  maintainer        = "Zanoni Michele"
+  mutopiamaintainer = "ZanoniM"
   maintainerEmail   = "zanoni.michele@tiscali.it"
   maintainerWeb     = "http://www.zanonimichele.net"
 

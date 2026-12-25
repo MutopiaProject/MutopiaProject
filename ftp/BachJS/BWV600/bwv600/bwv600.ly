@@ -7,7 +7,7 @@
   mutopiainstrument = "Organ"
   source = "Autograph"
   style = "Baroque"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
   lastupdated = "2006-05-21"
   title = \markup {

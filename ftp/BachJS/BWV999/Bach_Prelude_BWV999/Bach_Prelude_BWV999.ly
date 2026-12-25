@@ -14,7 +14,7 @@
   source =	"Unknown"
   filename =	"Bach_Prelude_BWV999.ly"
   enteredby =	"Jakob Bagterp"
-  maintainer =	"Jakob Bagterp"
+  mutopiamaintainer =	"BagterpJ"
   maintainerEmail =	"jakob_bagterp@hotmail.com"
 
   publishDate = "2013-01-22"

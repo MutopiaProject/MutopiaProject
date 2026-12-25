@@ -14,7 +14,7 @@
   opus = "BWV 603"
   lastupdated = "2006-04-05"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Puer natus in Bethlehem"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

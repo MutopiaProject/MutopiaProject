@@ -11,7 +11,7 @@
   source = "Autograph, 1718?"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoerns@tp3.rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
   publishDate = "2007-03-24"

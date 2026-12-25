@@ -12,7 +12,7 @@
   license = "CC0-1.0"
   source = "IMSLP"
 
-  maintainer = "Rune Zedeler and Chris Sawer"
+  mutopiamaintainer = "ZedelerR, SawerC"
   maintainerEmail = "chris@mutopiaproject.org"
 
   publishDate = "2015-08-13"

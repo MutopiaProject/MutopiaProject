@@ -35,7 +35,7 @@
   mutopiainstrument = "Male choir TTBB"
   source = "The Royal Library of Denmark"
   style = "Classical"
-  maintainer = "Niels CCM Moes"
+  mutopiamaintainer = "MoesNCCM"
   maintainerEmail = "ccm.moes@xs4all.nl"
   license = "CC-BY-4.0"
 

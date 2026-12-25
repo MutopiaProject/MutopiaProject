@@ -8,7 +8,7 @@
   style = "Baroque"
   source = "Breitkopf & Härtel, Leipzig, 1887; Tanubach"
 
-  maintainer = "Tim Schellenberg"
+  mutopiamaintainer = "SchellenbergT"
   maintainerEmail = "trschell (at) gmail (dot) com"
   license = "CC-BY-SA-4.0"
 

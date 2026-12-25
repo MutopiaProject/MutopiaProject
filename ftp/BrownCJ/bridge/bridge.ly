@@ -604,7 +604,7 @@ partF={
   source="Typeset from the manuscript by permission of the composer"
   style="Modern"
   license="CC-BY-4.0"
-  maintainer="Silas Brown"
+  mutopiamaintainer="BrownS"
   maintainerWeb="http://ssb22.user.srcf.net/"
   moreInfo="Quote from Alleluia/Noye’s Fludde granted by permission of Boosey & Hawkes Music Publishers Ltd."
 

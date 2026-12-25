@@ -13,7 +13,7 @@
   source = "Methodist Hymn Book 1904, No. 380"
   license = "CC0-1.0"
   style = "Hymn"
-  maintainer = "Ian Matthews"
+  mutopiamaintainer = "MatthewsI"
   maintainerEmail = "ilmatthe(at)telstra.com"
   lastupdated = "2008-01"
   publishDate = "2008-01-04"

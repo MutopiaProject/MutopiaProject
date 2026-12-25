@@ -47,7 +47,7 @@
   source = "C.F. Peters (Band I)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = "A source is freely available at http://www.dlib.indiana.edu/variations/scores/"
   publishDate = "2007-10-13"
   mutopiaId = "1052"

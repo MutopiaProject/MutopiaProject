@@ -12,7 +12,7 @@
   style = "Romantic"
   license = "CC0-1.0"
   moreInfo = "Original typesetting by Tak-Shing Chan, chan12@alumni.usc.edu"
-  maintainer = "Federico Bruni"
+  mutopiamaintainer = "BruniF"
   maintainerEmail = "fede AT inventati DOT org"
 
   publishDate = "2014-02-24"

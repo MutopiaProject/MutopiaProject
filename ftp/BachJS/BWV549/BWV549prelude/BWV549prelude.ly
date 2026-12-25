@@ -34,7 +34,7 @@ e = { \once \override TextScript #'font-name = #"Emmentaler"}
   source = "Free Sheetmusic Library www.bh2000.net/score"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2007-12"
 

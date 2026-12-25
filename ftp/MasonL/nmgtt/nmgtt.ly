@@ -9,7 +9,7 @@
   source = "Cleveland: S. Brainard's Sons, 1883. Plate 15707-5"
   style = "Hymn"
   enteredby = "Ross Uber"
-  maintainer = "Ross Uber"
+  mutopiamaintainer = "UberR"
   maintainerEmail = "ross@uber.name"
   license = "CC0-1.0"
   publishDate = "2007-09-11"

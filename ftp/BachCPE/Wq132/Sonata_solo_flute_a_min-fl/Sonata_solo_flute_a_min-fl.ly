@@ -12,7 +12,7 @@
   source = "Manuscript from Gieddes Samling (I,26 mu 6210.2926)"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Giorgio Bonafede"
+  mutopiamaintainer = "BonafedeG"
   maintainerEmail = "hoodooman@tin.it"
   lastupdated = "2006-02-14"
 

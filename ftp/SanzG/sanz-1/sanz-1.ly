@@ -3,7 +3,7 @@
 
 \header {
   instrument = "Classical Guitar"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   title = "Preludio"
   composer = "Gaspar Sanz"

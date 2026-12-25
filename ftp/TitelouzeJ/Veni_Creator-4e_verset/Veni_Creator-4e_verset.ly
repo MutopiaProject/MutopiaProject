@@ -19,7 +19,7 @@
   %lastupdated = "2005-05-16 lundi de Pentecôte "
   lastupdated =  "2011-09-13" % Saint Jean Chrysostome
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   mutopiatitle = "Veni Creator (4e verset)"
   mutopiacomposer = "TitelouzeJ"

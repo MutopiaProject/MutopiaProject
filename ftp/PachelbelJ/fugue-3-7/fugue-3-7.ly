@@ -11,7 +11,7 @@
   style = "Baroque"
   enteredby = "Steve Dunlop"
   license = "CC-BY-SA-4.0"
-  maintainer = "Steve Dunlop"
+  mutopiamaintainer = "DunlopS"
   % updated by Francisco Vila <paconet.org@gmail.com>, 2014
   % Music: public domain; Fingering copyright 2004 Steven J. Dunlop and licensed via GFDL and CC-ASAL
   maintainerWeb = "http://www.nerstrand.net/"

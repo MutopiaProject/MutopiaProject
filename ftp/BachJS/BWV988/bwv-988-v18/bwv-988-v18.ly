@@ -188,7 +188,7 @@ bass = \relative c' {
   style = "Baroque"
   source = "Bach-Gesellschaft Edition 1853 Band 3"
   license = "CC-BY-SA-4.0"
-  maintainer = "Benjamin D. Esham"
+  mutopiamaintainer = "EshamBD"
   maintainerEmail = "bdesham@gmail.com"
 
   publishDate = "2014-03-25"

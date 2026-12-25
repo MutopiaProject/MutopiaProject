@@ -12,7 +12,7 @@
   poet = "Ieuan ap Iago (1809-1878)"
   source = "Llyfrgell Genedlaethol Cymru"
   enteredby = "David Chan"
-  maintainer = "David Chan"
+  mutopiamaintainer = "ChanD"
   maintainerEmail = "david@MutopiaProject.org"
   lastupdated = "2007-08-28"
 

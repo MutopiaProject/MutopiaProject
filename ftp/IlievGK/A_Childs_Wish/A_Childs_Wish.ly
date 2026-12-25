@@ -38,7 +38,7 @@
     source = "Grigor Iliev"
     style = "Classical"
     license = "CC-BY-4.0"
-    maintainer = "Grigor Iliev"
+    mutopiamaintainer = "IlievG"
     maintainerEmail = "gr.iliev@gmail.com"
     maintainerWeb = "http://www.grigoriliev.com"
     moreInfo = "The composer has published <a href=\"https://www.youtube.com/watch?v=MTFYzbKCfgk\">a recording of the piece</a> on YouTube."

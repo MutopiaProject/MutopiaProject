@@ -26,7 +26,7 @@
   source = "Bach-Gesellschaft Edition 1879 Band 27.1"
   license = "CC-BY-SA-4.0"
   comment = "Takt 49 Notenwert korrigiert"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2008-05-18"

@@ -15,7 +15,7 @@
   source = "Hamelle, 1891"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ludovic Sardain"
+  mutopiamaintainer = "SardainLu"
   maintainerEmail = "ludovicsardain@hotmail.com"
   lastupdated = "2015-09-19"
 

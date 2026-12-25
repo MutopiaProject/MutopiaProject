@@ -8,7 +8,7 @@
   mutopiastyle = "Romantic"
   mutopiasource = "Indiana University: http://www.dlib.indiana.edu/variations/scores/bgn9130/index1.html"
   license = "CC0-1.0"
-  maintainer = "森 章吾"
+  mutopiamaintainer = "MoriS"
   moreInfo = "The PDF file downloads include editions for piano/soprano and piano/SATB, the latter contributed by Agnès Zietek."
 
   publishDate = "2007-11-04"

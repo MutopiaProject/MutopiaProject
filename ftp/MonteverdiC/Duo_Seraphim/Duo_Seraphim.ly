@@ -10,7 +10,7 @@
   source = "Sanctissimae Virgini Missa senis vocibus ac Vesperae pluribus decantandae, cum nonnullis sacris concentibus, ad Sacella sive Principum Cubicula accommodata. Opera a Claudio Monteverde nuper effecta ac Beatiss. Paulo V. Pont. Max. consecrata. - Venetiis, apud Ricciardum Amadinum. 1610. - in 4°. Cantus, Tenor, Altus, Bassus, Quintus, Sextus, Septimus, et Bassus Generalis"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.thp.uni-due.de/~bjoerns"
   publishDate = "2010-02-01"

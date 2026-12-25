@@ -42,7 +42,7 @@
   style = "Classical"
   source = "J. Church & Co. version, 1882"
 
-  maintainer = "David McNamara"
+  mutopiamaintainer = "McNamaraD"
   maintainerEmail = "mapadofu@github"
   license = "CC0-1.0"
 

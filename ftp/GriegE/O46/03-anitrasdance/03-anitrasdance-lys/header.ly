@@ -17,7 +17,7 @@
   source = "Kunkel Brothers 1891, 1893, Best National Music Co. 188?"
   style = "Romantic"
   filename = "anitrasdance.ly"
-  maintainer = "Deborah Lowrey"
+  mutopiamaintainer = "LowreyD"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
   lastupdated = "2014-01-15" %By Francisco Vila, paconet.org@gmail.com

@@ -16,7 +16,7 @@
   style = "Romantic"
   license = "CC-BY-SA-4.0"
   maintainerEmail = "helge.hafting@ntebb.no"
-  maintainer = "Helge Hafting"
+  mutopiamaintainer = "HaftingH"
 
   mutopiacomposer="GriegE"
   mutopiaopus = "Op. 58, No.1"

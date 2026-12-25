@@ -18,7 +18,7 @@
   opus = "BWV 621"
   lastupdated = "2006-04-09"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Da Jesus an dem Kreuze stund"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

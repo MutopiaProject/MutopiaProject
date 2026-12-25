@@ -12,7 +12,7 @@
   date = "1738"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Moulun Stephane"
+  mutopiamaintainer = "MoulunS"
   maintainerEmail = ""
   maintainerWeb = ""
   lastupdated = "2009-01-24"

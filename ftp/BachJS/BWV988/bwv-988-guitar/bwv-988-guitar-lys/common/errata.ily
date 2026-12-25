@@ -3,7 +3,7 @@
 \bookpart {
 
   \header { title = "Errata" }
-  \header { maintainer = "Steve Shorter" }
+  \header { mutopiamaintainer = "ShorterS" }
   \include "../mutopia-header.ily"
 
   \paper { print-page-number = ##t }

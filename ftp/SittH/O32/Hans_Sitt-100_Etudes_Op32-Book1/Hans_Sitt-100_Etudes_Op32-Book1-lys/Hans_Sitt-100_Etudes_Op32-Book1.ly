@@ -42,7 +42,7 @@ FIXME: Since version 2.24 lilypond prints the following programming error:
   date = "19th C"
   source = "Schirmer, 1907"
   style = "Romantic"
-  maintainer = "Erasmo Fernandes"
+  mutopiamaintainer = "FernandesE"
   maintainerEmail = "erasmo@violinista.org"
   maintainerWeb = "http://erasmo.info"
   lastupdated = "2007-02-13"

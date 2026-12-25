@@ -8,7 +8,7 @@
   style = "Baroque"
   license = "CC0-1.0"
   source = "Schlesinger, n.d. (ca. 1852). Plate S.3943 (IMSLP #115498)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "LottiA"
   mutopiainstrument = "3 Soprani, 2 Alti, 2 Tenori, 3 Bassi"

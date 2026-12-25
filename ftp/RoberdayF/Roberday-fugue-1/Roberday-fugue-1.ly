@@ -16,7 +16,7 @@
   opus = ""
   lastupdated = "2006-01-30"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   mutopiatitle = "Fugue 1re"
   mutopiacomposer = "RoberdayF"

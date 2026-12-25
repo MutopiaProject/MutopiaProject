@@ -17,7 +17,7 @@
   source = "Augener & Co., London 1885"
   style = "March"
   license = "CC0-1.0"
-  maintainer = "J. Hahn"
+  mutopiamaintainer = "HahnJ"
   maintainerEmail = "jenn_mutopia@peace.tbcnet.com"
   lastupdated = "2006-10-11"
   publishDate = "2006-10-16"

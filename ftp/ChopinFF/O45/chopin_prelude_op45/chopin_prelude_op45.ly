@@ -8,7 +8,7 @@
   source = "Edition by Herrmann Scholtz (1845-1918)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
   title = "Prelude, Opus 45"
   composer = "Frederic Chopin (1810-1849)"
   publishDate = "2012-02-12"

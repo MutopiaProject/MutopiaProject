@@ -12,7 +12,7 @@
 \header {
   instrument = "Violino II"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis (adapted to v2.16 by Johannes Heinecke)"
+  mutopiamaintainer = "SamelisS"
   publishDate = "2017-12-08"
   mutopiaId = "1437"
 }

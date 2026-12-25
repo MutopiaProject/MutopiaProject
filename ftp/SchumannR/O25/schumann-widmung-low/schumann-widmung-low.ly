@@ -17,7 +17,7 @@
   date = "1840"
   source = "The University Society, 1909"
   style = "Romantic"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail dot com"
   lastupdated = "2006-12-06"
   license = "CC0-1.0"

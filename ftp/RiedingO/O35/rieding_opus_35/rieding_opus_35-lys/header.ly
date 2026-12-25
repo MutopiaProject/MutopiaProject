@@ -9,7 +9,7 @@
   source = "Leipzig: Bosworth & Co., 1909. Plate B. & Co. 13331."
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Michael Fischer v. Mollard"
+  mutopiamaintainer = "FischervMollardM"
   maintainerEmail = "konfusator@gmail.com"
   moreInfo = "This file was created from a public domain scan of the work. The source is located in the Petrucci Music Library, http://imslp.info/files/imglnks/usimg/9/93/IMSLP52908-Concierto_en_Si_menor-Rieding.pdf ."
 

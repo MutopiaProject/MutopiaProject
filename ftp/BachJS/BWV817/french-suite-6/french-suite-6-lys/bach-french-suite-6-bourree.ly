@@ -16,7 +16,7 @@
   mutopiacomposer    = "BachJS"
   mutopiaopus        = "BWV 817"
   mutopiainstrument  = "Harpsichord, Piano"
-  maintainer         = "Knute Snortum"
+  mutopiamaintainer  = "SnortumK"
   maintainerEmail    = "knute (at) snortum (dot) net"
   maintainerWeb      = "http://www.musicwithknute.com/"
 

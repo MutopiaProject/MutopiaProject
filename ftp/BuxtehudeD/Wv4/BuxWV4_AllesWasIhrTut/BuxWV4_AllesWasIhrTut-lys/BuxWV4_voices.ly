@@ -5,7 +5,7 @@
   composer = "D.Buxtehude"
   instrument = "CATB"
   license = "CC-BY-SA-4.0"
-  maintainer = "Martin Straeten"
+  mutopiamaintainer = "StraetenM"
   publishDate = "2009-10-14"
   mutopiaId = "1713"
 }

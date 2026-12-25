@@ -4,7 +4,7 @@
   date = "1725"
   style = "Baroque"
   source = "Paris: H. Lemoine, 1911. Plate 20743 HL."
-  maintainer = "Mike Blackstock"
+  mutopiamaintainer = "BlackstockM"
   maintainerEmail = "mike (at) omet (dot) ca"
   license = "CC-BY-SA-4.0"
   mutopiatitle =  "Trio Sonata No. 12"

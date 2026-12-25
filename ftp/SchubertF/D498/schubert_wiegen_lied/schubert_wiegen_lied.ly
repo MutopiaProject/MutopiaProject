@@ -10,7 +10,7 @@
   source = "Indiana Edu. Web"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Shogo Mori"
+  mutopiamaintainer = "MoriS"
   publishDate = "2007-10-03"
   mutopiaId = "1040"
 }

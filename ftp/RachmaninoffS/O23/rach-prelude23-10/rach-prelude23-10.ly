@@ -21,7 +21,7 @@
   style = "Romantic"
   source = "Bosworth & Co. 1896; Universal Edition 1910"
 
-  maintainer = "Joshua Nichols"
+  mutopiamaintainer = "NicholsJ"
   maintainerEmail = "josh.d.nichols (at) gmail.com"
   license = "CC-BY-SA-4.0"
 

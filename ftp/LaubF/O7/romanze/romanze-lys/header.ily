@@ -9,7 +9,7 @@
   date = "1861"
   license = "CC0-1.0"
   source = "Praha: Edice Koc ho, No. 2, 1908 (IMSLP #18744)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "LaubF"
   mutopiainstrument = "Violin, Piano"

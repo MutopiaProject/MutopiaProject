@@ -1,6 +1,6 @@
 \header {
   enteredby = 	"John Mamoun"
-  maintainer = 	"John Mamoun"
+  mutopiamaintainer = 	"MamounJ"
   maintainerEmail = "mamounjo@gmail.com"
   title = 	"Romanian Folk Dance No.2"
   subtitle = "Peasant Costume"

@@ -10,7 +10,7 @@
   style = "Hymn"
   source = "Unknown"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
 
   publishDate = "2013-03-03"

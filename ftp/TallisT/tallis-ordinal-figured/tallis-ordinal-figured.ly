@@ -28,7 +28,7 @@
   %--A list of instruments can be found at http://www.mutopiaproject.org/browse.html#byInstrument
   %--Multiple instruments are separated by a comma
   mutopiainstrument = "Organ"
-  maintainer = "Thomas Hugel"
+  mutopiamaintainer = "HugelT"
   maintainerEmail = "thomas.hugel -a|t- yandex.com"
   maintainerWeb = "https://thomas-hugel.gitlab.io/"
   license = "CC-BY-SA-4.0"

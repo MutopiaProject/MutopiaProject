@@ -17,7 +17,7 @@
   source = "Hamelle, 1879"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ludovic Sardain"
+  mutopiamaintainer = "SardainLu"
   maintainerEmail = "ludovicsardain@hotmail.com"
   lastupdated = "2006-01-03"
 

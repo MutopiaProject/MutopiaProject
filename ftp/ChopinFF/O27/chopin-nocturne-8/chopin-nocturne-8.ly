@@ -29,12 +29,12 @@
   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
   %}
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
   % original typeset by P Scott Horne, 20 Oct 2004
   % maintainerEmail = "shorne@hornetranslations.com"
   % maintainerWeb = "www.hornetranslations.com"
 
-  maintainer = "Scott Horne and Keith OHara"
+  mutopiamaintainer = "HorneS, OHaraK"
   publishDate = "2012-02-12"
   mutopiaId = "486"
 }

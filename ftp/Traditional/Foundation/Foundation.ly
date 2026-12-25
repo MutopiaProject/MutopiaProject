@@ -8,7 +8,7 @@
   poet = "R. Keen (c. 1787)"
 
   license = "CC-BY-SA-4.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   mutopiacomposer = "Traditional"
   mutopiainstrument="Voice (SATB)"

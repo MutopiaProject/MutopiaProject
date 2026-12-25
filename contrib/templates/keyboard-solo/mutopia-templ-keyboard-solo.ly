@@ -41,7 +41,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft, 1853"
 
-  maintainer = "Eric Contributor"
+  mutopiamaintainer = "ContributorE"
   maintainerEmail = "eric (at) domain.com"
   license = "CC-BY-SA-4.0"
 

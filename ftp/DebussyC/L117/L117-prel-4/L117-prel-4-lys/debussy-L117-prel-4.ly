@@ -46,7 +46,7 @@
   style = "Romantic"
   source = "Durand, 1910"
 
-  maintainer = "Knute Snortum"
+  mutopiamaintainer = "SnortumK"
   maintainerEmail = "knute (at) snortum (dot) net"
   license = "CC-BY-SA-4.0"
 

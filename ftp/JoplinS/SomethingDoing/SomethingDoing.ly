@@ -12,7 +12,7 @@
   date = "1903"
   source = "Val. A. Reis Music Co."
   style = "Jazz"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
   license = "CC0-1.0"
   lastupdated = "2008-09-12"

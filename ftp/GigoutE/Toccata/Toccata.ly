@@ -15,7 +15,7 @@
   opus = ""
   lastupdated = "2010-03-13"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Dix Pièces pour orgue : Toccata"
   mutopiacomposer = "GigoutE"
   mutopiainstrument = "Organ"

@@ -5,7 +5,7 @@
   mutopiastyle = "Baroque"
   mutopiaopus = "BWV 230"
   license = "CC0-1.0"
-  maintainer = "Dieter Leber"
+  mutopiamaintainer = "LeberD"
   maintainerEmail = "dieter.leber@gmx.de"
   lastupdated = "2009-03-08"
   source = "Edition Peters, 4592"

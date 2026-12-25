@@ -16,7 +16,7 @@
   source = "Breitkopf & Härtel, 1881"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Jeremy Visser"
+  mutopiamaintainer = "VisserJ"
   maintainerWeb = "http://jeremy.visser.name/"
 
   publishDate = "2011-10-25"

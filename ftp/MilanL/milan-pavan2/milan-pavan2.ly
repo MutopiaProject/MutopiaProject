@@ -20,8 +20,7 @@ note.
   style =              "Renaissance"
   source =             "Not known"
   license =          "CC0-1.0"
-  maintainer =         "jeff covey <jeff.covey@pobox.com>"
-  mutopiamaintainer =      "Jeff Covey"
+  mutopiamaintainer =      "CoveyJ"
   mutopiamaintainerEmail = "jeff.covey@pobox.com"
 
   publishDate = "2013-01-06"

@@ -5,7 +5,7 @@
   source = "Meysenberg - Paris - circa 1825"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "M. Leménager"
+  mutopiamaintainer = "LemenagerM"
   maintainerEmail = "philhar1825 <at> orange.fr"
 
   publishDate = "2009-03-24"

@@ -33,13 +33,14 @@ is converted with @command{convert-ly} in a scratch copy, and the files
 in @file{ftp/} stay as they are.  The copy that LilyPond compiled,
 converted or not, stays in @file{build/ly/}.  make engraves a piece
 again only when its files, LilyPond, the engraving scripts,
-@file{catalog/footer.ily}, @file{catalog/composers.ily} and the
-@file{catalog/schema.scm} that it loads, or the names that
-@file{catalog/composers.scm} gives its composers change, whatever the
-modification times of the files.  It reads the files of the working
-tree, so that an untracked file in the directory of a piece, such as a
-log, goes into the published archive of its sources, where @samp{nix
-build} sees only the files that Git tracks.
+@file{catalog/footer.ily}, @file{catalog/composers.ily},
+@file{catalog/typesetters.ily} and the @file{catalog/schema.scm} that
+they load, or the names that @file{catalog/composers.scm} and
+@file{catalog/typesetters.scm} give its composers and typesetters
+change, whatever the modification times of the files.  It reads the
+files of the working tree, so that an untracked file in the directory of
+a piece, such as a log, goes into the published archive of its sources,
+where @samp{nix build} sees only the files that Git tracks.
 
 The scores of a piece are the files that LilyPond runs on: each
 @file{.ly} file at the top of the piece or of its @file{-lys} directory,
@@ -105,8 +106,10 @@ published source of a piece leaves out each line that sets such a field
 to a string, unless a file of the piece refers to the field, as in
 @code{title = \mutopiatitle}.  Its @code{mutopiacomposer} line becomes
 @code{composer = "@var{name}"} when a score took the name from the
-catalog, so that the source compiles without the catalog.  Each score
-file gets the footer that it printed as the @code{tagline} of a
+catalog, and each @code{mutopiamaintainer = "@var{keys}"} with no
+@samp{%} before it on its line becomes @code{maintainer =
+"@var{names}"}, so that the source compiles without the catalog.  Each
+score file gets the footer that it printed as the @code{tagline} of a
 @code{\header} block after its first @code{\version} statement outside
 comments, or at its top when it has none, when its line holds more than
 the statement and comments that end there, or when a @code{\book} block,
@@ -131,11 +134,18 @@ include functions of some pieces do, so the check of what a book read
 misses a score file read that way.
 
 Each typesetter has an entry in @file{catalog/typesetters.scm}, with the
-name that the website shows and their website, in the form that
-@file{catalog/schema.scm} describes.  The @code{maintainer} field of a
-piece names its typesetters, separated by commas, @samp{and}, or
-@samp{&}, and the website matches each to an entry by its name or one of
-its other spellings.
+name that the scores print and the website shows and their website, in
+the form that @file{catalog/schema.scm} describes.  A piece names its
+typesetters by their keys in the @code{mutopiamaintainer} field of its
+header, separated by commas, as in @code{mutopiamaintainer = "ZedelerR,
+SawerC"}, and it fails when a file sets this field to anything but a
+string on the same line or gives a key there that the catalog lacks, or
+when a file sets @code{maintainer} itself.  These checks read each line
+up to its first @samp{%}, so they read the lines of a block comment as
+well.  For every piece, LilyPond includes @file{catalog/typesetters.ily}
+before each score, which gives the @code{maintainer} field of each
+header the names from the catalog, as in @samp{Rune Zedeler and Chris
+Sawer}.
 
 The website files each piece under its instruments and styles, which
 @file{catalog/instruments.scm} and @file{catalog/styles.scm} list with
@@ -210,9 +220,10 @@ a score that gives MIDI only is left out.  The book sets no paper size.
 @file{@var{key}-let.pdf}, with @option{--define-default=paper-size=a4}
 and @option{--define-default=paper-size=letter}.  LilyPond takes the
 score files from the copies in @file{build/ly/}, after any conversion,
-and includes @file{catalog/footer.ily}, as for the pieces, so that each
-piece ends with its own footer, and @file{catalog/composers.ily}, as for
-a piece whose files set no @code{composer} field.  make engraves a book
+and includes @file{catalog/footer.ily} and
+@file{catalog/typesetters.ily}, as for the pieces, so that each piece
+ends with its own footer, and @file{catalog/composers.ily}, as for a
+piece whose files set no @code{composer} field.  make engraves a book
 again when one of its pieces is engraved again or when the book,
 @file{collections/book.ily}, or the script changes, and leaves out a
 book whose pieces are not all in the build, as with @code{PIECES_UNDER}.
@@ -235,6 +246,7 @@ when its pieces need no conversion:
 cd collections/sorop1
 lilypond --include=../../build/ly --include=../../catalog \
   --define-default=include-settings=../../catalog/footer.ily \
+  --define-default=include-settings=../../catalog/typesetters.ily \
   --define-default=include-settings=../../catalog/composers.ily \
   --define-default=paper-size=a4 book.ly
 @end example

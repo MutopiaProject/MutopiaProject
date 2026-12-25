@@ -13,7 +13,7 @@
   mutopiainstrument = "Violin and Organ"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Miroslaw Prywata"
+  mutopiamaintainer = "PrywataM"
   maintainerEmail = "Miroslaw.Prywata (at) fuw.edu.pl"
   maintainerWeb = "http://www.fuw.edu.pl/~mpry"
 

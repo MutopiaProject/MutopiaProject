@@ -18,7 +18,7 @@
   lastupdated = "2007-02-13"
   oddheader = " "
   license = "CC-BY-SA-4.0"
-  maintainer = "Erasmo Fernandes"
+  mutopiamaintainer = "FernandesE"
   publishDate = "2018-12-11"
   mutopiaId = "929"
 

@@ -8,7 +8,7 @@
   mutopiainstrument = "Brass Ensemble"
   source = "Frommann, Leipzig 1670"
   style = "Baroque"
-  maintainer = "U. Weigelt"
+  mutopiamaintainer = "WeigeltU"
   moreInfo = "edited by U. Weigelt"
   % arranger = \markup { \tiny "edited by U.Weigelt"}
 

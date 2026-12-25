@@ -13,7 +13,7 @@
   mutopiatitle = "16 Studies for the Guitar: 4"
   mutopiainstrument = "Guitar"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2015-04-15"

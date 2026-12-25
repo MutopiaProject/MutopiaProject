@@ -14,7 +14,7 @@
   sourceurltwo      = "http://world.std.com/~swmcd/steven/music/bach/Bach-AnnaMagdalena1725.pdf"
   style	            = "Baroque"
   license	    = "CC0-1.0"
-  maintainer	    = "Steven McDougall"
+  mutopiamaintainer	    = "McDougallS"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
   publishDate = "2008-05-18"

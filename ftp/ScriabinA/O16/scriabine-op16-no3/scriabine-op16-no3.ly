@@ -24,7 +24,7 @@
   date = "composer's dates"
   source = "M.P.Belaïeff, Leipzig. 1897"
   style = "Romantic"
-  maintainer = "Philippe Hézaine"
+  mutopiamaintainer = "HezaineP"
   maintainerEmail = "philippe.hezaine@free.fr"
   lastupdated = "2006-05-02"
 

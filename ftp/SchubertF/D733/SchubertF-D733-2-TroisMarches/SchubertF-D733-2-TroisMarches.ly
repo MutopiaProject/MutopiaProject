@@ -41,7 +41,7 @@
   source = "Breitkopf & Härtel"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = ""
   publishDate = "2008-09-28"
   mutopiaId = "1546"

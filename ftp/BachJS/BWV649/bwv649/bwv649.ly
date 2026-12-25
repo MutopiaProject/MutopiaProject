@@ -7,7 +7,7 @@
   source = "Edition Peters 8661"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
   lastupdated = "2007-12-05"
 

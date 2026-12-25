@@ -15,7 +15,7 @@
   date              = "18th Century"
   source            = "C. F. Peters, 1880s"
   style             = "Classical"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@zonnet.com"
 
   publishDate = "2013-07-07"

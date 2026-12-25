@@ -2020,7 +2020,7 @@ lefthand = {
   source = "Bosworth & Co. 1896; Universal Edition 1910"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Petro Kostandy"
+  mutopiamaintainer = "KostandyP"
   maintainerEmail = "pmkost-at-gmail-dot-com"
 
   lastupdated = \newdate

@@ -14,7 +14,7 @@
   mutopiasource = "Unknown"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Andreas Scherer"
+  mutopiamaintainer = "SchererA"
   maintainerEmail = "andreas_mutopia@freenet.de"
   moreInfo = "This piece was originally entered by Shay Rojansky."
 

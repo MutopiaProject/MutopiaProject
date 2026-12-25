@@ -9,7 +9,7 @@
   style="Modern"
   source="Typeset from the manuscript by permission of the composer"
   license="CC-BY-4.0"
-  maintainer="Silas Brown"
+  mutopiamaintainer="BrownS"
   maintainerWeb="http://ssb22.user.srcf.net/"
   dedication = "for Sue"
   publishDate = "2008-06-09"

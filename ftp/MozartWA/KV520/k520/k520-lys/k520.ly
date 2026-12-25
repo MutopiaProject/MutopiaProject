@@ -17,7 +17,7 @@
   date = "26th May 1787"
   source = "Breitkopf & Härtel (serie 7 n. 29)"
   style = "Classical"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
 

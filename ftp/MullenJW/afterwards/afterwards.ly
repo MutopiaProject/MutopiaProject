@@ -22,7 +22,7 @@
   source = "The University Society, 1909"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail dot com"
   lastupdated = "2007-01-01"
   publishDate = "2007-01-02"

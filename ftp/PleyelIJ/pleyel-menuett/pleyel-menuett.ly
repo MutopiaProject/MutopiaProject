@@ -12,7 +12,7 @@
   date              = "18th Century"
   source            = "Unknown, late 19th Century"
   style             = "Classical"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@zonnet.com"
 
   publishDate = "2013-01-06"

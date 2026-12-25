@@ -17,7 +17,7 @@
   style = "Classical"
   license = "CC0-1.0"
 
-  maintainer = "Peter Samuelson and Chris Sawer"
+  mutopiamaintainer = "SamuelsonP, SawerC"
   maintainerEmail = "chris@mutopiaproject.org"
   maintainerWeb = "http://www.whitewillow.co.uk/"
 

@@ -27,7 +27,7 @@
   style = "Baroque"
   source = "Breitkopf and Härtel"
   % - Violin Solo source IMSLP# 56551
-  maintainer = "Federico Bruni and Javier Ruiz-Alma"
+  mutopiamaintainer = "BruniF, RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma (dot) com"
   license = "CC-BY-SA-4.0"
 

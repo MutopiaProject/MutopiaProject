@@ -8,7 +8,7 @@
   source="Collection Philidor Laisnée, ca 1690-1702"
   style="Baroque"
   license="CC-BY-4.0"
-  maintainer="Nicolas Sceaux"
+  mutopiamaintainer="SceauxN"
   maintainerEmail="nicolas.sceaux@free.fr"
   maintainerWeb="http://nicolas.sceaux.free.fr"
   publishDate = "2008-08-14"

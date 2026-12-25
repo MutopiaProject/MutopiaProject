@@ -9,7 +9,7 @@
   source = "Valencia: Antich y Tena"
   % From Boije 827
   date = "1892"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
   enteredby =   "Glen Larsen, Franck Decrock"
 

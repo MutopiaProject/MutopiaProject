@@ -10,7 +10,7 @@
   source = "Augener, ed. C. Czerny (1791-1857)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   maintainerEmail = "chopin@zak.forthnet.gr"
   lastupdated = "2005-08-20"
 

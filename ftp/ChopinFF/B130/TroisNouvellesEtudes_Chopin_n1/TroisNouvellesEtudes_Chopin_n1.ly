@@ -10,7 +10,7 @@
   mutopiainstrument = "Piano"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Romain Behar"
+  mutopiamaintainer = "BeharR"
   maintainerEmail = "at gmail dot com (add first and last name at beginning)"
 
   publishDate = "2013-12-14"

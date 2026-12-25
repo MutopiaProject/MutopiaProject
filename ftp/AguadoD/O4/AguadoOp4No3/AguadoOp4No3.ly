@@ -13,7 +13,7 @@
   opus = "Op. 4, No. 3"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2015-11-11"

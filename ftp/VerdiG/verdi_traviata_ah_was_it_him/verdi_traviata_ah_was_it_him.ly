@@ -12,7 +12,7 @@
   source = "Hinds, Noble & Eldredge 1912"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Lincoln Smith"
+  mutopiamaintainer = "SmithL"
   lastupdated = "2005-09-27"
 
   publishDate = "2005-09-28"

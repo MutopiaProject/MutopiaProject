@@ -10,7 +10,7 @@
   opus = "BWV 622"
   lastupdated = "2007-07-01"
   enteredby = "Pierre Pouillon"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre@ssji.net"
   mutopiatitle = "O Mensch, bewein dein' Sünde gross"
   mutopiacomposer = "BachJS"

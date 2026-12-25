@@ -20,7 +20,7 @@
   date = "1887"
   source = "Union Musical Española"
   style = "Romantic"
-  maintainer = "David Surtees"
+  mutopiamaintainer = "SurteesD"
   maintainerEmail = "mutopia@davidsurtees.com"
   maintainerWeb = "http://www.davidsurtees.com"
   lastupdated = "2006-12-27"

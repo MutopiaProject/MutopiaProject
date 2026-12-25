@@ -18,7 +18,7 @@
   mutopiainstrument = "Piano"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Robert Clausecker"
+  mutopiamaintainer = "ClauseckerR"
   maintainterEmail = "fuz@fuz.su"
   maintainerWeb = "http://fuz.su/~fuz"
   publishDate = "2014-07-13"

@@ -24,7 +24,7 @@
   mutopiainstrument = "Organ"
   style	= "Romantic"
   source = "Paris: Durand & Cie., Plate D. & F. 9516"
-  maintainer = "Alexander Brock"
+  mutopiamaintainer = "BrockA"
   maintainerEmail = "alexander@lunar-orbit.de"
   arranger = "transcription for organ by Théodore Dubois"
   license = "CC-BY-SA-4.0"

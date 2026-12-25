@@ -9,7 +9,7 @@
   source = "Levesque, Bêche: Solfèges d'Italie avec la basse chiffrée (ca. 1800)"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoerns@tp3.rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
   publishDate = "2008-01-04"

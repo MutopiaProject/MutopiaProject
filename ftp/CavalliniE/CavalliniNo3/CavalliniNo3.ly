@@ -5,7 +5,7 @@
   source = "Carl Fisher, 1909"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Garrett Fitzgerald"
+  mutopiamaintainer = "FitzgeraldG"
   maintainerWeb = "http://blog.donnael.com/"
   title = "Thirty Caprices: No. 3"
   composer = "Ernesto Cavallini"

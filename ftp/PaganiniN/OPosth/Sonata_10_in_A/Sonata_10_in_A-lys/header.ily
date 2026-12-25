@@ -7,7 +7,7 @@
   style = "Romantic"
   license = "CC0-1.0"
   source = "B. Schott's Söhne, n. d. (ca. 1850). Plate 17530 (IMSLP #92136)"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   maintainerEmail = "felix.janda (at) posteo.de"
   mutopiacomposer = "PaganiniN"
   mutopiainstrument = "Violin, Cello"

@@ -7,7 +7,7 @@
   source = "Manuscrit de 1746, bibliothèque de Versailles"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Nicolas Sceaux"
+  mutopiamaintainer = "SceauxN"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   publishDate = "2007-09-11"

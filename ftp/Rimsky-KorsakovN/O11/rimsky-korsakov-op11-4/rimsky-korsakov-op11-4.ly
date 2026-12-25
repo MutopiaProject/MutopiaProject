@@ -8,7 +8,7 @@
   license = "CC-BY-SA-4.0"
   source = "M. P. Belaïeff, Leipzig, 1890"
   style = "Romantic"
-  maintainer = "Thomas Amthor"
+  mutopiamaintainer = "AmthorT"
   maintainerEmail = "thomas.amthor@gmail.com"
   mutopiaopus = "Op. 11, Nr. 4"
   mutopiacomposer = "Rimsky-KorsakovN"

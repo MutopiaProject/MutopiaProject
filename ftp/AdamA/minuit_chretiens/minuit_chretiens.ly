@@ -26,7 +26,7 @@
   source = "Ed. Léon Grus"
   copyright = "Domaine public - Public Domain"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   maintainerEmail = ""
   lastupdated = "2005-11-29"
 

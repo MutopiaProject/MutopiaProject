@@ -12,7 +12,7 @@
 
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Emre Akbas"
+  mutopiamaintainer = "AkbasE"
   maintainerEmail = "emreakbas@yahoo.com"
   source = "Mutopia"
 

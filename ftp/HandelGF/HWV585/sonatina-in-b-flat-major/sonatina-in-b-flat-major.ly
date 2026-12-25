@@ -12,7 +12,7 @@
   source = "Handel's Werke (1859)"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "David Maddock"
+  mutopiamaintainer = "MaddockD"
   maintainerEmail = "d.maddock1@home.com"
   maintainerWeb = "http://members.home.net/d.maddock1"
   moreInfo = "Source: Republication of Volume II, \"Klavierstucke von Georg Friedrich Handel\" (1859) from Georg Friedrich Handel's Werke, originally published by Deutsche Handelgesellschaft in Leipzig."

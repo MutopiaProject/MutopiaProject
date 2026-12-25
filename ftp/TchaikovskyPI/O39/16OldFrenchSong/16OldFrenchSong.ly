@@ -29,7 +29,7 @@
   date = "1878"
   style = "Classical"
 
-  maintainer = "David McNamara"
+  mutopiamaintainer = "McNamaraD"
   maintainerEmail = ""
   license = "CC0-1.0"
 

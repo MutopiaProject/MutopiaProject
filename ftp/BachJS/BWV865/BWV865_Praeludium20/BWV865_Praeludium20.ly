@@ -11,7 +11,7 @@
   source = "Bach Gesselschaft Edition (1866)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2015-08-22"
 
   publishDate = "2015-09-01"

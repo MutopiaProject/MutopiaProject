@@ -16,7 +16,7 @@
   source = "Transcribed"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Shamim Mohamed"
+  mutopiamaintainer = "MohamedS"
   maintainerEmail = "shamim-mu@languid.org"
 
   publishDate = "2007-07-08"

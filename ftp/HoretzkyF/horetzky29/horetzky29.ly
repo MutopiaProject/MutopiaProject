@@ -31,7 +31,7 @@
   source = "Boije collection #268"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
   publishDate = "2007-11-17"
   mutopiaId = "1119"

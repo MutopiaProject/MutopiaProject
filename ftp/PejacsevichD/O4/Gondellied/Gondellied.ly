@@ -19,7 +19,7 @@ first croatian woman compositor
   source = "Dora Pejacsevich' manuscript"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Stjepan Brbot"
+  mutopiamaintainer = "BrbotS"
   maintainerEmail = "stjepan.brbot@zg.t-com.hr"
   lastupdated = "2007-10-15"
 

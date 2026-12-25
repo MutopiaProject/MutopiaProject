@@ -9,7 +9,7 @@
   source="Breitkopf & Härtel"
   license="CC-BY-SA-4.0"
   style = "Romantique" % Early Romantic
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "kris.vanbruwaene@gmail.com"
   mutopiacomposer="Mendelssohn-BartholdyF"
   mutopiainstrument = "Voice (SATB)"

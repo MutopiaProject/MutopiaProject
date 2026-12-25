@@ -11,7 +11,7 @@
   source = "Imprint: a Vienne chez Artaria et Comp. No. 2264"
   % Boije 234
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx@gmail.com"
 
   publishDate = "2013-07-07"

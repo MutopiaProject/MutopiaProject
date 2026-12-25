@@ -32,7 +32,7 @@
   source = "Breitkopf and Härtel (1862-1865)"
   style = "Classical"
   moreInfo = "Adapted by Johannes Heinecke, 2017."
-  maintainer = "Stelios Samelis (adapted to 2.16.2 by Johannes Heinecke)"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2017-03-11"
   version = "2.16.2"
   instrument = ""

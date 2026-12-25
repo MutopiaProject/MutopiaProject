@@ -8,7 +8,7 @@
   source = "Bach-Gesellschaft Ausgabe, Band 39, Breitkopf und Härtel, 1892 and Antonio Armendariz 2007"
   license = "CC-BY-SA-4.0"
   style = "Baroque"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   mutopiacomposer = "BachJS"
 
   publishDate = "2016-05-18"

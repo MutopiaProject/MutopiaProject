@@ -11,7 +11,7 @@
   license = "CC0-1.0"
   source = "Unknown"
   maintainerEmail = "peter_chubb@hotmail.com"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
 
   publishDate = "2013-01-06"
   mutopiaId = "188"

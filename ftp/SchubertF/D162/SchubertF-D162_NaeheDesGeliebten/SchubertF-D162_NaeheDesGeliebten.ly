@@ -43,7 +43,7 @@
   source = "Erste Fassung: Handschrift von Franz Schubert; Zweite Fassung: Breitkopf & Härtel (IMSLP)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = "A source is freely available at http://www.schubert-online.at/ and http://imslp.org/wiki/Accueil"
   publishDate = "2007-10-13"
   mutopiaId = "1050"

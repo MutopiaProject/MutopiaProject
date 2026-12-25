@@ -14,7 +14,7 @@
   source = "Seminary Music Co., 1908."
   moreInfo = "scan: http://imslp.org/wiki/Special:ReverseLookup/5473"
 
-  maintainer = "Coyau"
+  mutopiamaintainer = "Coyau"
   publishDate = "2014-01-12"
   mutopiaId = "1899"
 }

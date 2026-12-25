@@ -12,7 +12,7 @@
   source            = "Edition Schott 1930"
   style             = "Baroque"
   license           = "CC0-1.0"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@hotmail.com"
 
   publishDate = "2013-02-21"

@@ -11,7 +11,7 @@
   source = "Leipzig: M.P. Belaieff, n.d. (1890). Plate 261."
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.blogspot.com/"
   lastupdated = "2008-10-24"

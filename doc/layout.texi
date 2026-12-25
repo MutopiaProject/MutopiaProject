@@ -9,10 +9,10 @@ The pieces, each in a directory under the key of its composer, such as
 readme of their own.
 
 @item catalog/
-The composers, whose names the scores print and the website shows, the
-typesetters, instruments, and styles, under which the website lists
-their pieces, the collections that the website lists, and the footer
-that every score prints.
+The composers, typesetters, instruments, and styles, under which the
+website lists their pieces, with the names that the scores print for the
+composers and typesetters, the collections that the website lists, and
+the footer that every score prints.
 
 @item collections/
 A directory for each collection that has a book or files that its

@@ -14,7 +14,7 @@
   %	style = "strophic with chorus"
   instrument = "Voice and Piano"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   lastupdated = "2003-12-07"
   title = "Flee As A Bird"

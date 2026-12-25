@@ -62,7 +62,7 @@
   license = "GPL-3.0-only OR CC-BY-SA-3.0"
   mutopiasource = "Original composition"
   mutopiastyle = "Modern"
-  maintainer = "SZERVÁC Attila"
+  mutopiamaintainer = "SzervacA"
   maintainerWeb = "http://321.hu"
   publishDate = "2007-11-14"
   mutopiaId = "1160"

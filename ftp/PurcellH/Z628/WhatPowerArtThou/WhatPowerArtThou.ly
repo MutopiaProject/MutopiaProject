@@ -33,7 +33,7 @@
   arranger = "Sir George Alexander Macfarren (1813-1887)"
   poet = "John Dryden (1631-1700)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "PurcellH"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiapoet = "John Dryden"

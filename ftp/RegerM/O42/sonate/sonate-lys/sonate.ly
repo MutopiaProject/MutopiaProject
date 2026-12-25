@@ -29,7 +29,7 @@
   source = "Jos. Aibl Verlag G.m.b.H Leipzig, 1900"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Carl M. Bolstad"
+  mutopiamaintainer = "BolstadCM"
   maintainerEmail = "ordinaryguy@zipcon.net"
   publishDate = "2008-04-16"
   mutopiaId = "1025"

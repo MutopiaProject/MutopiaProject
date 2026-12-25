@@ -9,7 +9,7 @@
   date = "18th Century"
   source = "Bach Gesellschaft"
   style = "Baroque"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2017-11-20"
   version = "2.18.2"
   moreinfo = "A transposition to viola is available in the source zip file."

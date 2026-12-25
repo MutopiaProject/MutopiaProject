@@ -15,7 +15,7 @@
   source = "University of Rochester - Fauré 1917"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre@ssji.net"
   lastupdated = "2007-04-05"
   publishDate = "2007-05-13"

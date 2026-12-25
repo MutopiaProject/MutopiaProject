@@ -91,9 +91,9 @@ check-composers: ## Fail if the composer of a piece has no entry in catalog/comp
 
 # Recipe of a check that fails if the list $(1) of the catalog is not
 # empty, with $(2) describing its pieces.  Each piece goes on a line with
-# what the catalog could not match: the names in its maintainer field or
-# its instrument or style field.  The output is UTF-8 whatever the locale,
-# which the build sandbox of Nix lacks.
+# what the catalog could not match: the keys in its mutopiamaintainer
+# field or its instrument or style field.  The output is UTF-8 whatever
+# the locale, which the build sandbox of Nix lacks.
 define check-catalog
 @guile --no-auto-compile -c \
   '(begin (set-port-encoding! (current-output-port) "UTF-8") (for-each (lambda (entry) (format #t "~a: ~a~%" (car entry) (string-join (cdr entry) ", "))) (assq-ref (call-with-input-file "$(CATALOG)" read #:encoding "UTF-8") (quote $(1)))))' \
@@ -104,8 +104,8 @@ define check-catalog
 endef
 
 .PHONY: check-typesetters
-check-typesetters: $(CATALOG) ## Fail if a typesetter of a piece has no entry in catalog/typesetters.scm, listing them
-	$(call check-catalog,unknown-typesetters,pieces name a typesetter that has no entry in catalog/typesetters.scm)
+check-typesetters: $(CATALOG) ## Fail if the mutopiamaintainer field of a piece gives a key that has no entry in catalog/typesetters.scm, listing them
+	$(call check-catalog,unknown-typesetters,pieces give a typesetter key that has no entry in catalog/typesetters.scm)
 
 .PHONY: check-instruments
 check-instruments: $(CATALOG) ## Fail if no instrument in catalog/instruments.scm matches the instrument field of a piece, listing them

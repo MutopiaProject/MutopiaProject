@@ -69,7 +69,7 @@
   license = "CC-BY-SA-4.0"
   source = "IMSLP - Muzyka and Gutheil editions"
 
-  maintainer = "Abel Cheung"
+  mutopiamaintainer = "CheungA"
   maintainerEmail = "abelcheung at gmail dot com"
   mutopiatitle = "Prelude Op. 23, No. 4"
   mutopiaopus = "Op. 23"

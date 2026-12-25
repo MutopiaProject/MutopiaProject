@@ -15,7 +15,7 @@
   date = "1829-1830"
   source = "Felix Mendelssohn Bartholdy's Werke, Serie 11, Band 4, ed. Julius Rietz, Leipzig: Breitkopf & Härtel, 1874-82 (Plate M.B. 75)"
   style = "Romantic"
-  maintainer = "Nora Widdecke"
+  mutopiamaintainer = "WiddeckeN"
   maintainerEmail = "mail@nora.pink"
   moreInfo = "This file was created from a public domain scan of the work.  The source is located in the Petrucci Music Library, http://imslp.org/."
 

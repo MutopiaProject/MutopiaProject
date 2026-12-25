@@ -17,7 +17,7 @@
   opus = ""
   lastupdated = "2006-03-09"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Offertoire"
   mutopiacomposer = "DandrieuJ"
   mutopiainstrument = "Organ"

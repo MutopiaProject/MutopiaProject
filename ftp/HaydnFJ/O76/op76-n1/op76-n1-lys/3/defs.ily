@@ -12,7 +12,7 @@
   source = "Kalmus"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
 
   publishDate = "2015-10-16"

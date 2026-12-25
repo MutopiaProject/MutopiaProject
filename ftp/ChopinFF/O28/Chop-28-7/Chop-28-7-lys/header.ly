@@ -29,7 +29,7 @@
   source = "Edition Peters"
   style = "Romantic"
   enteredby = "Magnus Lewis-Smith"
-  maintainer = "Magnus Lewis-Smith"
+  mutopiamaintainer = "LewisSmithM"
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
 

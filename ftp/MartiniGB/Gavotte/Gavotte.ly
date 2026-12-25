@@ -8,7 +8,7 @@
   source = "C. F. Peters, n.d.(ca.1891)"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Fabien Mirloup"
+  mutopiamaintainer = "MirloupF"
   maintainerEmail = "mirloup.fabien@gmail.com"
 
   title = "Gavotte"

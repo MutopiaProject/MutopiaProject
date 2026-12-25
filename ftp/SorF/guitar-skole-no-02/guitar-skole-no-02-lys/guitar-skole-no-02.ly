@@ -34,7 +34,7 @@
   mutopiainstrument = "Guitar"
   source = "Guitar Skole af A.Eggers med 24 Smaastykker af Carulli,Sor,Mertz, Carcassi og Costa samt 10 Sange med Guitaraccompagnement - The Royal Library (Det Kongelige Bibliotek) (Copenhagen Denmark)"
   style = "Classical"
-  maintainer = "Louie van Bommel"
+  mutopiamaintainer = "vanBommelL"
   publishDate = "2009-04-11"
   mutopiaId = "1645"
 }

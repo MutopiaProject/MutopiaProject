@@ -10,7 +10,7 @@
   source = "Typeset from the manuscript with full permission of the composer"
   style = "Romantic"
   license = "CC-BY-4.0"
-  maintainer = "Silas Brown"
+  mutopiamaintainer = "BrownS"
   maintainerWeb="http://ssb22.user.srcf.net/"
   lastupdated = "2006-08-28"
   publishDate = "2006-08-30"

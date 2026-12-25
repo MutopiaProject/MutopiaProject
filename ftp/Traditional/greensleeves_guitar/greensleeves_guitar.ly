@@ -8,7 +8,7 @@
   instrument = "vocals, guitar"
   style = "Renaissance"
   license = "CC-BY-SA-4.0"
-  maintainer = "David Kastrup"
+  mutopiamaintainer = "KastrupD"
   maintainerEmail = "dak@gnu.org"
 
   mutopiainstrument = "Voice, Guitar"

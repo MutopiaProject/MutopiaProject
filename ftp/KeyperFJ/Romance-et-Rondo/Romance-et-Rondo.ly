@@ -19,7 +19,7 @@
   %% see http://imslp.org/wiki/Romance_and_Rond%C3%B2_for_Doublebass_and_Orchestra_%28Keyper,_Franz_Joseph%29
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Valentin Villenave"
+  mutopiamaintainer = "VillenaveV"
   maintainerEmail = "valentin@villenave.net"
   maintainerWeb = "http://valentin.villenave.net"
   moreInfo = "In addition to the original full score, an original piano transcription is provided."

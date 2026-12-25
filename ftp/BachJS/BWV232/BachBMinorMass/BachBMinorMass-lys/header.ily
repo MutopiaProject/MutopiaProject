@@ -13,7 +13,7 @@
   date = "1749"
   source = "BGA Band 6 pp.118-125, 1900"
   style = "Baroque"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.blogspot.com/"
   lastupdated = "2008-05-21"

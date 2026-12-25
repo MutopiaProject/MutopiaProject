@@ -12,7 +12,7 @@
   source = "Breitkopf und Härtel (1878-1887)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://www.geocities.com/zio_tom78/"
   lastupdated = "2008-03-10"

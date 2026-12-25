@@ -15,7 +15,7 @@
   poet = "Tommaso d'Aquino"
   composer = "F.J.Haydn (1732 - 1809)"
   enteredby = "Giorgio Vicario"
-  maintainer = "Gorgio Vicario"
+  mutopiamaintainer = "VicarioG"
   maintainerEmail = "katobleto@yahoo.com"
   lastupdated = "2008-02-04"
   license = "CC0-1.0"

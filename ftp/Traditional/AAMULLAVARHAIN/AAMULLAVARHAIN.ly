@@ -10,7 +10,7 @@
   mutopiacomposer = "Traditional"
   mutopiainstrument = "Voice and Piano"
   style = "Folk"
-  maintainer = "Tanja Kivi"
+  mutopiamaintainer = "KiviT"
   source = "Transcription"
   publishDate = "2007-08-07"
   mutopiaId = "1020"

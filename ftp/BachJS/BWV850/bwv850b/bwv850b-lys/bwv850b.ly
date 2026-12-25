@@ -14,7 +14,7 @@
   source = "Breitkopf & Härtel, 1866, Plate XIV, p.20-21"
 
   style= "Baroque"
-  maintainer = "Sven Reichard"
+  mutopiamaintainer = "ReichardS"
   license = "CC-BY-SA-4.0"
   publishDate = "2018-10-08"
   mutopiaId = "2233"

@@ -12,7 +12,7 @@
 
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Yannick KIRSCHHOFFER"
+  mutopiamaintainer = "KirschhofferY"
   maintainerEmail = "alcibiade@alcibiade.org"
   source = "Mutopia"
 

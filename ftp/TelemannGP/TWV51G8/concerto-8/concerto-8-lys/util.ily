@@ -11,7 +11,7 @@
   source            = "Manuscript, scanned by the Library of the Technical University of Darmstadt"
   style             = "Baroque"
   license           = "CC-BY-SA-4.0"
-  maintainer        = "Elias Hernandis"
+  mutopiamaintainer = "HernandisE"
   maintainerEmail   = "eliashernandis@gmail.com"
   maintainerWeb     = "https://hernandis.me"
   moreInfo          = "Manuscript downloaded from <a href='http://tudigit.ulb.tu-darmstadt.de/show/Mus-Ms-1033-92'>the Library of the Technical University of Darmstadt</a>"

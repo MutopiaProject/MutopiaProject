@@ -27,7 +27,7 @@
   source = "C. F. Peters 18??" % IMSLP272122-PMLP20137-Zauberfloete_(Partitur_Peters).pdf
   date = "1791"
   style = "Classical"
-  maintainer = "Alexander Brock"
+  mutopiamaintainer = "BrockA"
   maintainerEmail = "alexander@lunar-orbit.de"
   mutopiainstrument = "Voice (Bass) and piano"
 

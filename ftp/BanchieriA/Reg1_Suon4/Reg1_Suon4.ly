@@ -3,7 +3,7 @@
   title = "SUONATA QUARTA, FVGA CROMATICA"
   subtitle = "From Primo Registro of the Organo Suonarino"
   instrument = "Organ"
-  maintainer = "Giampaolo Orrigo"
+  mutopiamaintainer = "OrrigoG"
   composer = "Adriano Banchieri"
   mutopiatitle = "SUONATA QUARTA, FVGA CROMATICA From Primo Registro of the Organo Suonarino"
   mutopiacomposer = "BanchieriA"

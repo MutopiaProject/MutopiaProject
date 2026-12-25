@@ -7,7 +7,7 @@
   license = "CC0-1.0"
   source = "Herrmann Scholtz (1845-1918)"
   style = "Classical"
-  maintainer = "Guy D. Lederfein"
+  mutopiamaintainer = "LederfeinGD"
   maintainerEmail = "glederfein@gmail.com"
   mutopiacomposer = "ChopinFF"
   mutopiainstrument = "Piano"

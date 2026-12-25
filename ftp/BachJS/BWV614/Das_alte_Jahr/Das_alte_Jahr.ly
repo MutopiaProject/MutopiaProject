@@ -18,7 +18,7 @@
   license = "CC-BY-SA-4.0"
   source = ".S. Bach, 2e cahier de chorals variés, n° 16, Révision par Gabriel Fauré, Paris, 1920, A. Durand et fils. et Bach-Gesellschaft Edition, band 25, 1878"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Das alte Jahr vergangen ist"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

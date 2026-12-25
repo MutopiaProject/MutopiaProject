@@ -2,7 +2,7 @@
 
 \header {
   enteredby = 	"Allen Garvin"
-  maintainer = 	"Allen Garvin"
+  mutopiamaintainer = 	"GarvinA"
   maintainerEmail = 	"AGarvin (at) tribalddb.com"
   license = 	"CC0-1.0"
   filename = 	"bach-english-suite-2-prelude.ly"

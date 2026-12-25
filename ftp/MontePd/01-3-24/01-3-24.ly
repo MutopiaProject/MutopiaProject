@@ -73,7 +73,7 @@ global = {
   date = "1582"
   style = "Renaissance"
   license = "CC-BY-4.0"
-  maintainer = "Aaron Dalton"
+  mutopiamaintainer = "DaltonA"
   maintainerWeb = "http://perlkonig.com/about/masters-thesis"
   mutopiacomposer = "MontePd"
   source = "http://www.bibliotecamusica.it/cmbm/scripts/gaspari/scheda.asp?id=7630"

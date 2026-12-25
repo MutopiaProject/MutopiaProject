@@ -11,7 +11,7 @@
   source = "Sol Bloom, New York & Chicago"
   style = "Jazz"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   mutopiatitle = "The St. Louis Rag"
   mutopiacomposer = "TurpinT"

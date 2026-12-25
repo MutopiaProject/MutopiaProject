@@ -15,7 +15,7 @@
   source = "Not known"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Jeff Covey"
+  mutopiamaintainer = "CoveyJ"
   maintainerEmail = "jeff.covey@pobox.com"
   maintainerWeb = "http://pobox.com/~jeff.covey/"
   lastupdated = "2012-02-16"

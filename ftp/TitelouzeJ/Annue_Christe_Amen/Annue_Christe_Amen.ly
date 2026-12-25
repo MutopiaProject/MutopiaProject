@@ -14,7 +14,7 @@
   opus = ""
   lastupdated = "2008-03-08"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Annue Christe (AMEN)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

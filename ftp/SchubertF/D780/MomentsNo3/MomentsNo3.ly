@@ -13,7 +13,7 @@
   sourceurl = "http://imslp.org/wiki/Musical_Moments_%28Schubert%2C_Franz%29"
   style = "Romantic"
   composer = \markup \center-align { \bold "Franz Schubert" \small "1797 - 1828" \medium "Op. 94, No. 3" }
-  maintainer = "Claude Chaudron"
+  mutopiamaintainer = "ChaudronC"
   maintainerEmail = "claude.chaudron@yahoo.fr"
   lastupdated = "2007-08-01"
   license = "CC0-1.0"

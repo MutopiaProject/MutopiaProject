@@ -36,7 +36,7 @@
   source = "Christian Mondrup, from the Werner Icking Music Archive"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Nikos Kouremenos"
+  mutopiamaintainer = "KouremenosN"
   maintainerEmail = "kourem@gmail.com"
   maintainerWeb = "http://members.hellug.gr/nkour/"
   lastupdated = "2014-03-22"

@@ -1,6 +1,6 @@
 \header {
   enteredby = 	"Allen Garvin"
-  maintainer = 	"Allen Garvin"
+  mutopiamaintainer = 	"GarvinA"
   license = 	"CC0-1.0"
   filename = 	"bach-praeludium-10.ly"
   title = 	"Praeludium 10"

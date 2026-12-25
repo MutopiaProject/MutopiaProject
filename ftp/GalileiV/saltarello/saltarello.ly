@@ -37,7 +37,7 @@ stringNumberSpanner =
 
   style = "Renaissance"
   license = "CC0-1.0"
-  maintainer = "Federico Bruni"
+  mutopiamaintainer = "BruniF"
   moreInfo = "Originally typeset by Emre Akbas (emreakbas@yahoo.com)"
 
   publishDate = "2014-02-23"

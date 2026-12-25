@@ -29,7 +29,7 @@
   date = "1810"
   source = "Breitkopf and Hartel"
   style = "Classical"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   maintainerEmail = "1zante@otenet.gr"
   license = "CC0-1.0"
 

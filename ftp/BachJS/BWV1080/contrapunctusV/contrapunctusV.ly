@@ -17,7 +17,7 @@
   source = "Breitkopf & Härtel, 1885"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Arnaud Gossart"
+  mutopiamaintainer = "GossartA"
   maintainerEmail = "arnaud.gossart@tiscali.fr"
   maintainerWeb = "http://arnaud.gossart.chez-alice.fr/"
   lastupdated = "2006-04-07"

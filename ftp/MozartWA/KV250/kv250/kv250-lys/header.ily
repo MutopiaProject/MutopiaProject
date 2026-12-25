@@ -9,7 +9,7 @@
   license = "CC0-1.0"
   source = "Leipzig: Breitkopf & Härtel, n.d. Plate Orch.B. 4390. (IMSLP #54423)"
   date = "21.7.1776"
-  maintainer = "Felix Janda"
+  mutopiamaintainer = "JandaF"
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Flute, Oboe, Bassoon, Horn, Trumpet, Violin, Viola, Cello"
 

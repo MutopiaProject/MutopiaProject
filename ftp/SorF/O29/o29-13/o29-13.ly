@@ -20,7 +20,7 @@
   mutopiainstrument = "Guitar"
   source = "Library"
   style = "Classical"
-  maintainer = "Steve Shorter"
+  mutopiamaintainer = "ShorterS"
   maintainerEmail = "steve@linuxsuite.org"
   maintainerWeb = "http://www.linuxsuite.org/"
 

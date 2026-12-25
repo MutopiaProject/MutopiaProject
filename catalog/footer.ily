@@ -66,18 +66,28 @@
 %% reads the maintainer, publishDate, and mutopiaId fields with
 %% \fromproperty in place of their text, split as the text would be
 %% printed, so that it prints the same footer; it is #f when one of these
-%% fields holds something other than a string.
+%% fields holds something other than a string or, for maintainer, the
+%% names that catalog/typesetters.ily gives.
 #(define (mutopia-footer-source props fields)
    (let* ((field (lambda (name) (mutopia-footer-field props name)))
           (str mutopia-footer-string)
           (property (lambda (name)
                       (string-append "\\fromproperty #'header:"
                                      (symbol->string name))))
+          ;; Whether the field NAME holds a string, no value, or the names
+          ;; of the typesetters that catalog/typesetters.ily gives, which
+          ;; print as a string and become one in the published source
           (string-or-unset? (lambda (name)
                               (let ((value (chain-assoc-get
                                             (symbol-append 'header: name)
                                             props #f)))
-                                (or (not value) (string? value)))))
+                                (or (not value)
+                                    (string? value)
+                                    (and (pair? value)
+                                         (null? (cdr value))
+                                         (procedure? (car value))
+                                         (eq? (procedure-name (car value))
+                                              'catalog-typesetters-markup))))))
           (maintainer (field 'maintainer))
           (date (field 'publishDate))
           (id (field 'mutopiaId))

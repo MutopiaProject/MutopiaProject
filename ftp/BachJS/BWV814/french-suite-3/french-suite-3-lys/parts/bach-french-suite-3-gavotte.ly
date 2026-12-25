@@ -199,7 +199,7 @@ lower = {
 
 \bookpart {
   \header {
-    maintainer         = "Knute Snortum"
+    mutopiamaintainer  = "SnortumK"
     maintainerEmail    = "knute (at) snortum (dot) net"
     maintainerWeb      = "http://www.musicwithknute.com/"
   }

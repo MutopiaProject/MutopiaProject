@@ -14,7 +14,7 @@
   opus = ""
   lastupdated = "2008-03-08"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Ut queant laxis (3e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

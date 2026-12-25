@@ -10,7 +10,7 @@
   style = "Baroque"
   source = "Unknown"
   license = "CC0-1.0"
-  maintainer = "Olivier Vermersch"
+  mutopiamaintainer = "VermerschO"
   maintainerEmail = "olivier.vermersch (at) wanadoo.fr"
 
   publishDate = "2011-06-14"

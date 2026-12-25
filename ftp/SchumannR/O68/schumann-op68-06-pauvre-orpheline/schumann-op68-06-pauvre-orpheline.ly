@@ -24,7 +24,7 @@
   date = "1848"
   source = "Peters"
   style = "Romantic"
-  maintainer = "Philippe Hézaine"
+  mutopiamaintainer = "HezaineP"
   maintainerEmail = "philippe.hezaine@free.fr"
   lastupdated = "2006-06-20"
 

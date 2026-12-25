@@ -10,7 +10,7 @@
   source = "8657, C. F. Peters, Leipzig"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
   lastupdated = "2007-05-18"
 

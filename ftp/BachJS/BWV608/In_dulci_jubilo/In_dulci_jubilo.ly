@@ -14,7 +14,7 @@
   opus = "BWV 608"
   lastupdated = "2006-04-09" % Fête des Rameaux
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "In dulci jubilo"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

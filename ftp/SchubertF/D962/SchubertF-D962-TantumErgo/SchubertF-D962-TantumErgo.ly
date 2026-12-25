@@ -45,7 +45,7 @@
   source = "Handschrift von Franz Schubert"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Ph. Raynaud"
+  mutopiamaintainer = "RaynaudP"
   moreInfo = "A source is freely available at http://www.schubert-online.at/"
   publishDate = "2008-09-28"
   mutopiaId = "1553"

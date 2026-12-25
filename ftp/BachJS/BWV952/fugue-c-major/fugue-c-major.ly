@@ -10,7 +10,7 @@
 
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Jacob Lee"
+  mutopiamaintainer = "LeeJ"
   maintainerEmail = "alphac@flashmail.com"
 
   publishDate = "2013-03-03"

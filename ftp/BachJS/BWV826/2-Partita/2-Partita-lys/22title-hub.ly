@@ -15,7 +15,7 @@
   source = "Bach-Gesellschaft"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Carl M. Bolstad"
+  mutopiamaintainer = "BolstadCM"
   maintainerEmail = "ordinaryguy AT  zipcon. DOT net"
   maintainerWeb = " "
   lastupdated = "2006-08-06"

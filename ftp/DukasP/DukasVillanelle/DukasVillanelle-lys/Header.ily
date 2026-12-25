@@ -13,7 +13,7 @@
   source = "D&F 1906"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"
   lastupdated = "2008-02-26"

@@ -12,7 +12,7 @@
   source = "Score: Breitkopf & Härtel, 1877-1883, Piano: B&H Nr.2561"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"
   lastupdated = "2007-12-04"

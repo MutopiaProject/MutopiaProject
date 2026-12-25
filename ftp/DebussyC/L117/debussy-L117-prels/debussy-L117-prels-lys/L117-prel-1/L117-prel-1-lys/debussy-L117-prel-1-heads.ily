@@ -24,7 +24,7 @@
   style = "Romantic"
   source = "Durand, 1910"
 
-  maintainer = "Javier Ruiz-Alma"
+  mutopiamaintainer = "RuizAlmaJ"
   maintainerEmail = "javier (at) ruiz-alma.com"
   license = "CC-BY-SA-4.0"
 

@@ -45,7 +45,7 @@ padMarkup = #(define-music-function (parser location padding) (number?)
   mutopiainstrument = "Guitar"
   source = "Orfeo Tracio Edition"
   style = "Romantic"
-  maintainer = "Stewart Holmes"
+  mutopiamaintainer = "HolmesS"
   lastupdated = "2006-08-21"
 
   dedication = "Hommage à l'éminent artiste Alfred Cottin"

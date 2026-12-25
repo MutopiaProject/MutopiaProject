@@ -8,7 +8,7 @@
   license="CC0-1.0"
   source = "Kalmus Edition K06298"
   style = "Romantique" % Early Romantic
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
   mutopiacomposer = "Mendelssohn-BartholdyF"
   mutopiaopus = "O 36"

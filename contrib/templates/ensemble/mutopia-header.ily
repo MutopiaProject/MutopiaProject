@@ -17,7 +17,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Ausgabe; Breitkopf and Härtel, 1869"
 
-  maintainer = "John Doe et al."
+  mutopiamaintainer = "DoeJ"
   maintainerEmail = "john (at) domain (dot) com"
   license = "CC0-1.0"
 

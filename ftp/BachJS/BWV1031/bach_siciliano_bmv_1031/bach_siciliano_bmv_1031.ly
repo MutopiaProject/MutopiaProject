@@ -19,7 +19,7 @@
   source = "New adaptation from Bach-Gesellschaft"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Mike Blackstock"
+  mutopiamaintainer = "BlackstockM"
   maintainerEmail = "mike@blackstock.ca"
   maintainerWeb = "http://www.blackstock.ca"
   lastupdated = "2008-06-25"

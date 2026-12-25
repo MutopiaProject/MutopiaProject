@@ -13,7 +13,7 @@
   source = "arranged for string quartet from miniature score (Eulenburg, 1926)"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Ian Bailey-Mortimer"
+  mutopiamaintainer = "BaileyMortimerI"
   maintainerEmail = "mortian@softhome.net"
 
   publishDate = "2013-02-17"

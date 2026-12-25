@@ -28,7 +28,7 @@ rpt = { bes16 c cis d~d f, fis g~g bes c d~d }
   mutopiainstrument = "Piano"
   style = "Song"
   license = "CC0-1.0"
-  maintainer = "Jefferson dos Santos Felix"
+  mutopiamaintainer = "dosSantosFelixJ"
   maintainerEmail = "jsfelix (at) gmail.com"
   lastupdated = "2004-11-15"
 

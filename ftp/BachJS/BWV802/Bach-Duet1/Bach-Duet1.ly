@@ -10,7 +10,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Edition / Ernst Naumann 1890"
   license = "CC-BY-SA-4.0"
-  maintainer = "H. Gillis"
+  mutopiamaintainer = "GillisH"
   maintainerEmail = "canoeguy2005 - yahoo.ca"
 
   publishDate = "2008-11-15"

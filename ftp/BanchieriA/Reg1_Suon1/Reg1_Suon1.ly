@@ -3,7 +3,7 @@
   title = "SUONATA PRIMA, FVGA PLAGALE"
   subtitle = "From Primo Registro of the Organo Suonarino"
   instrument = "Organ"
-  maintainer = "Giampaolo Orrigo"
+  mutopiamaintainer = "OrrigoG"
   composer = "Adriano Banchieri"
   mutopiatitle = "SUONATA PRIMA, FVGA PLAGALE From Primo Registro of the Organo Suonarino"
   mutopiacomposer = "BanchieriA"

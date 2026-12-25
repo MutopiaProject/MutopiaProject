@@ -18,7 +18,7 @@
   license = "CC0-1.0"
   mutopiacomposer = "AscherJ"
   enteredby = "Stan Sanderson"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
 
   publishDate = "2017-11-24"

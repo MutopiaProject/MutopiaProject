@@ -7,7 +7,7 @@
   style = "Classical"
   license = "CC-BY-SA-4.0"
   enteredby = "Glen Larsen"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
   % http://en.wikipedia.org/wiki/Joseph_K%C3%BCffner
   source = "München. Internationaler Guitarristen-Verband. 1905"

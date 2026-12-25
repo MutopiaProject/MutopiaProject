@@ -7,7 +7,7 @@
   source = "Facsimile from 1685 edition of Playford's Division Violin, Bodleian Library"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Allen Garvin"
+  mutopiamaintainer = "GarvinA"
   maintainerEmail = "allen.garvin@dal.tribalddb.com"
   maintainerWeb = "http://agarvin.nitfol.com"
   lastupdated = "2001-05-31"

@@ -11,7 +11,7 @@
   style = "Classical"
   source = "Breitkopf & Härtel, 1883"
 
-  maintainer = "Mike Blackstock"
+  mutopiamaintainer = "BlackstockM"
   maintainerEmail = "mike (at) omet (dot) ca"
   license = "CC0-1.0"
 

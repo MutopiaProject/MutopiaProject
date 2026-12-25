@@ -13,7 +13,7 @@
   style = "Classical"
   license = "CC0-1.0"
   source = "J. L. Peters 1875, C. F. Peters 18??, Lee & Walker 1870, North & Co. 1879"
-  maintainer = "Deborah Lowrey"
+  mutopiamaintainer = "LowreyD"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
 

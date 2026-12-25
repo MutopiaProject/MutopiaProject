@@ -12,7 +12,7 @@
   mutopiainstrument = "Ensemble: Horn, Violin, 2 Violas, Cello"
   source = "Serie 13 (Quintette für Streichinstrumented) Wolfgang Amadeus Mozart's Werke. B&H, 1883"
   style = "Classical"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   lastupdated = "2008-02-18"
   publishDate = "2008-10-29"

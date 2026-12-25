@@ -28,7 +28,7 @@
   source = "Schott Einzelausgabe"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Andreas Scherer"
+  mutopiamaintainer = "SchererA"
   maintainerEmail = "andreas_mutopia@freenet.de"
   lastupdated = "2014-01-11"
 

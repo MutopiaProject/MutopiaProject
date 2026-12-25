@@ -11,7 +11,7 @@
   mutopiainstrument = "Cello"
   source = "Schirmer, 1916"
   style = "Baroque"
-  maintainer = "Andreas Scherer"
+  mutopiamaintainer = "SchererA"
   maintainerEmail = "andreas_mutopia@freenet.de"
   lastupdated = "2017-11-22"
   moreinfo = "The source used is actually an edition transposed and adapted for viola. Both viola (alto clef) and cello (bass clef) transpositions are included here."

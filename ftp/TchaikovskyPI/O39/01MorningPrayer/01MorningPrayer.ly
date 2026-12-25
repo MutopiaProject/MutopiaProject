@@ -10,7 +10,7 @@
   date = "1878"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Rem Zolotykh"
+  mutopiamaintainer = "ZolotykhR"
   maintainerEmail = "remchi@gmail.com"
   source = "Schirmer, 1904"
   moreInfo = "with finger notation"

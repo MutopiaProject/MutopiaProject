@@ -14,7 +14,7 @@
   opus = "BWV 637"
   lastupdated = "2006-06-04"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Durch Adams Fall ist ganz verderbt"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

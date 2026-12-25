@@ -6,7 +6,7 @@
   opus = "BWV 971"
   instrument = \instrument
   composer = "Johann Sebastian Bach (1685-1750)"
-  maintainer = "Boris Dušek and Jay Anderson"
+  mutopiamaintainer = "DusekB, AndersonJ"
   lastupdated = "2012-01-17"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "https://github.com/horndude77/open-scores"

@@ -10,7 +10,7 @@
   source            = "Statens musikbibliotek - The Music Library of Sweden"
   style             = "Classical"
   license           = "CC-BY-4.0"
-  maintainer        = "Stephen Rhen"
+  mutopiamaintainer = "RhenS"
   maintainerEmail   = "srhen@verizon.net"
   publishDate = "2008-03-05"
   mutopiaId = "1331"

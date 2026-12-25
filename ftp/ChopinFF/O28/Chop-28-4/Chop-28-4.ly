@@ -22,7 +22,7 @@
   source = "Peters, 1879"
   style = "Classical"
   enteredby = "Magnus Lewis-Smith"
-  maintainer = "Magnus Lewis-Smith"
+  mutopiamaintainer = "LewisSmithM"
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
   lastupdated = "2016-10-18" %-------Javier Ruiz-Alma

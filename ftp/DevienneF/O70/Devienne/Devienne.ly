@@ -13,7 +13,7 @@
   % Source: http://imslp.org/wiki/3_Oboe_Sonatas,_Op.70_(Devienne,_Fran%C3%A7ois)
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Jeremy Visser"
+  mutopiamaintainer = "VisserJ"
   maintainerWeb = "https://jeremy.visser.name/"
 
   publishDate = "2014-11-20"

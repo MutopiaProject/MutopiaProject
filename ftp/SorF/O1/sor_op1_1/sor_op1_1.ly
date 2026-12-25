@@ -23,7 +23,7 @@ Mark Van den Borre <mark@markvdb.be>
   date = "1820s"
   style = "Classical"
   license = "CC-BY-SA-4.0"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   title 	= "Six divertissements pour la guitare"

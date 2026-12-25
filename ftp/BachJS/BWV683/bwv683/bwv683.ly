@@ -7,7 +7,7 @@
   source = "Edition Peters 8660"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
 
   title = "Vater unser im Himmelreich"

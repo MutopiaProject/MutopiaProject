@@ -22,7 +22,7 @@
   source = "Breitkopf and Hartel (1862-1865)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2007-01-21"
   version = "2.10.3"
   publishDate = "2007-01-23"

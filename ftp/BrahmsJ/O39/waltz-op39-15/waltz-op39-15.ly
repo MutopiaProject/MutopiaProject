@@ -10,7 +10,7 @@
   source = "Ed. R. Joseffy"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Brian D. Rude"
+  mutopiamaintainer = "RudeBD"
   maintainerEmail = "brianrude@hotmail.com"
   maintainerWeb = "http://brianrude.com"
   lastupdated = "2006-07-08"

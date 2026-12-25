@@ -8,7 +8,7 @@
   mutopiainstrument = "Organ"
   source = "C. F. Peters, ca. 1880"
   style = "Romantic"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   license = "CC0-1.0"
   publishDate = "2007-10-03"
   mutopiaId = "1042"

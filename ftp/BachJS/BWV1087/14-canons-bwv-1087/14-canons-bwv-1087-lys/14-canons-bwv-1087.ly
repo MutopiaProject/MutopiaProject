@@ -48,7 +48,7 @@ global= {
     style = "Baroque"
     source = "Photocopy of Autograph"
     license = "CC0-1.0"
-    maintainer = "Moulun Stéphane"
+    mutopiamaintainer = "MoulunS"
     maintainerEmail = ""
 
     publishDate = "2009-01-07"
@@ -240,7 +240,7 @@ global= {
     style = "Baroque"
     source = "Photocopy of Autograph"
     license = "CC0-1.0"
-    maintainer = "Moulun Stéphane"
+    mutopiamaintainer = "MoulunS"
     maintainerEmail = ""
 
     publishDate = "2009-01-07"

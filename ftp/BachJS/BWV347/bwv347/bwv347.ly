@@ -6,7 +6,7 @@
   subtitle = "BWV 347"
   composer = "Johann Sebastian Bach"
   poet = "Vierstimmige Choräle"
-  maintainer = "Laurent Ducos"
+  mutopiamaintainer = "DucosL"
 
   % information exigées par mutopia
   mutopiacomposer = "BachJS"
@@ -16,7 +16,7 @@
   source = "Editions de J.P Kimberger - C.P.E Bach"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Laurent Ducos"
+  mutopiamaintainer = "DucosL"
   maintainerEmail = "laurentdany@free.fr"
 
   publishDate = "2016-04-25"

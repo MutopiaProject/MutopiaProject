@@ -12,7 +12,7 @@
   mutopiainstrument= "Piano"
   mutopiacomposer= "GottschalkLM"
   style="Romantic"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   maintainerEmail = "music@edso.fr"
   maintainerWeb = "http://www.gottschalk.fr"
   source = "Kunkel Brothers, 1870"

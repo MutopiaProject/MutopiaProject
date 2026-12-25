@@ -15,7 +15,7 @@
   opus = ""
   lastupdated = "2007-02-11" % Fête de Notre Dame de Lourdes
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Sanctorum meritis (2e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

@@ -18,7 +18,7 @@
   style = "Classical"
   license = "CC-BY-SA-4.0"
 
-  maintainer = "Stewart Holmes"
+  mutopiamaintainer = "HolmesS"
   maintainerEmail = "stewart@stewartholmes.com"
   maintainerWeb = "www.stewartholmes.com"
   lastupdated = "2007-02-11"

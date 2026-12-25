@@ -21,7 +21,7 @@
   source = "Jim Paterson www.mfiles.co.uk (with permission)"
   moreInfo = "Based on the work of Jim Paterson, used with permission."
   license = "CC-BY-4.0"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
 
   publishDate = "2009-09-07"
   mutopiaId = "1700"

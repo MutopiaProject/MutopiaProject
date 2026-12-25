@@ -9,7 +9,7 @@
   source = "Manuscripts downloaded from http://imslp.org/"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Huw Richards"
+  mutopiamaintainer = "RichardsH"
   maintainerEmail = "huw.richards (at) eng.cam.ac.uk"
   publishDate = "2013-12-01"
   mutopiaId = "1881"

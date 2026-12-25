@@ -11,7 +11,7 @@
   source = "Breitkopf & Hartel (1862-1865)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2016-11-05"   % - Alex Schreiber
 
   publishDate = "2016-11-08"

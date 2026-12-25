@@ -8,7 +8,7 @@
   opus =            "Muse of poetry, erotic poetry in particular (Erato)"
   composer = 	  "J. K. F. Fischer"
   style =	          "Baroque"
-  maintainer = 	  "Rune Zedeler"
+  mutopiamaintainer = 	  "ZedelerR"
   maintainerEmail = "rz@daimi.au.dk"
   license = 	  "CC0-1.0"
   mutopiatitle =    "Erato Allemande"

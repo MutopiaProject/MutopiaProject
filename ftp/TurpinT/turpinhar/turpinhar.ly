@@ -16,7 +16,7 @@
   source = "Jos. Stern & Co."
   style = "Jazz"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   lastupdated = "2015-01-11"  %update to v2.18.2 (Javier Ruiz-Alma)
 

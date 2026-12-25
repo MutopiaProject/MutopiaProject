@@ -12,7 +12,7 @@
   source = "B&H Critical Complete Edition"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Jay Anderson"
+  mutopiamaintainer = "AndersonJ"
   maintainerEmail = "horndude77@gmail.com"
   maintainerWeb = "http://open-scores.sourceforge.net/"
   lastupdated = "2007-01-22"

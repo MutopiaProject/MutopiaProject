@@ -18,7 +18,7 @@ allegreto = \markup { \bold \large Allegreto }
   license = "CC0-1.0"
   style = "Classical"
   moreInfo = "Listed as Public Domain in IMSLP due to publishing done by a state entity. Ref: <a href=\"http://imslp.org/wiki/Editio_Musica_Budapest\">http://imslp.org/wiki/Editio_Musica_Budapest</a>"
-  maintainer = "Andrés Necochea"
+  mutopiamaintainer = "NecocheaA"
   maintainerEmail = "yayopoint@gmail.com"
 
   publishDate = "2015-07-09"

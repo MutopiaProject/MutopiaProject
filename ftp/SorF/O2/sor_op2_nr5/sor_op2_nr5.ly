@@ -11,7 +11,7 @@
   date = "18xx"
   source = "Simrock Berlin 19th century edition"
   style = "Romantic"
-  maintainer = "Mark Van den Borre"
+  mutopiamaintainer = "VandenBorreM"
   maintainerEmail = "mark@markvdb.be"
   maintainerWeb = "http://markvdb.be"
   lastupdated = "2005-08-12"

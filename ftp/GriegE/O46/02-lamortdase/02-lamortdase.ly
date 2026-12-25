@@ -16,7 +16,7 @@
   license = "CC0-1.0"
   source = "Kunkel Brothers 1891 - Kunkel's Musical Review, May 1893"
   filename = "lamortdase.ly"
-  maintainer = "Deborah Lowrey"
+  mutopiamaintainer = "LowreyD"
   maintainerEmail = "drlowrey@karmaresources.com"
   maintainerWeb = "http://www.karmaresources.com/"
   % footer = "Public Domain"

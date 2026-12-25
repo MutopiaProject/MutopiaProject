@@ -3,7 +3,7 @@
   date = "1734"
   style = "Baroque"
   source = "Paris: Chez l' Auteur, La Ve. Boivin, Le Clerc, 1734"
-  maintainer = "Mike Blackstock"
+  mutopiamaintainer = "BlackstockM"
   maintainerEmail = "mike (at) omet (dot) ca"
   license = "CC-BY-SA-4.0"
   mutopiatitle =  "Premier Balet de Village"

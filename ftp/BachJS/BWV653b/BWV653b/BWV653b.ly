@@ -15,7 +15,7 @@
   opus = "BWV 653b"
   lastupdated = "2006-05-14"
   enteredby = "Gérard Gréco"
-  maintainer = \enteredby
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "An Wasserflüssen Babylon"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

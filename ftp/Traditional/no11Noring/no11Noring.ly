@@ -15,7 +15,7 @@
   source="Carl Warmuths Musikforlag"
   style="Folk"
   license="CC-BY-SA-4.0"
-  maintainer="Helge Hafting"
+  mutopiamaintainer="HaftingH"
   maintainerEmail="helge dot hafting at ntebb dot no"
   moreInfo="Scanned public domain original from International Music Score Library Project IMSLP63468-PMLP129433-Halvorsen-Nordic-Songs-and-Dances-complete-vln-pno.pdfTitle of the original songbook: 'Norske Viser og Dandse (Norwegishe Volksweisen und Tänze)'."
   %No lyrics, so no poet. Instead, display violin tuning in this position on the page

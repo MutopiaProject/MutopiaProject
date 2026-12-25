@@ -12,7 +12,7 @@
   source = "Carl Fischer, 1895"
   style = "March"
   license = "CC0-1.0"
-  maintainer = "Garrett Fitzgerald"
+  mutopiamaintainer = "FitzgeraldG"
 
   publishDate = "2016-12-31"
   mutopiaId = "2157"

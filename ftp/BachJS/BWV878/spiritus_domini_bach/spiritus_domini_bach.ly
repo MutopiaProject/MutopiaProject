@@ -7,7 +7,7 @@
   mutopiainstrument = "Voice (SATB)"
   mutopiaopus = "BWV 878"
   license = "CC-BY-SA-4.0"
-  maintainer = "Kris Van Bruwaene"
+  mutopiamaintainer = "VanBruwaeneK"
   maintainerEmail = "krvbr@yahoo.co.uk"
   style = "Baroque"
   source = "J.S. Bach Le Clavecin Bien Tempéré, par Adolphe F. Wouters, Schott Frères Bruxelles SF 5862"

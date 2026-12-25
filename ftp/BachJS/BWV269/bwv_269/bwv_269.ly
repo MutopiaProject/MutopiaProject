@@ -7,7 +7,7 @@
   composer = "Johann Sebastian Bach"
   poet = "Vierstimmige Choräle"
 
-  maintainer = "Laurent Ducos"
+  mutopiamaintainer = "DucosL"
 
   % information exigées par mutopia
   mutopiatitle = "Aus meines Herzens Grunde (Chorale 1)"
@@ -18,7 +18,7 @@
   source = "Editions de J.P Kimberger - C.P.E Bach"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Laurent Ducos"
+  mutopiamaintainer = "DucosL"
   maintainerEmail = "laurentdany@free.fr"
 
   publishDate = "2013-03-22"

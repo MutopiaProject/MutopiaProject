@@ -6,7 +6,7 @@
   mutopiainstrument = "Voice (SATB)"
   style = "Classical"
   license = "CC-BY-4.0"
-  maintainer = "Robert de Vries"
+  mutopiamaintainer = "deVriesR"
   maintainerEmail = "rhdv@xs4all.nl"
   lastupdated = "2002-10-10"
 

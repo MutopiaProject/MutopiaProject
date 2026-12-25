@@ -15,7 +15,7 @@
 
   style= "Baroque"
   license = "CC0-1.0"
-  maintainer = "Itay Perl"
+  mutopiamaintainer = "PerlI"
   maintainerEmail = "itay.perl[at ]gmail.com"
 
   publishDate = "2015-09-01"

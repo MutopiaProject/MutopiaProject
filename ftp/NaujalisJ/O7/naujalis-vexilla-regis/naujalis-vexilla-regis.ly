@@ -39,7 +39,7 @@
   source = "C. Witanowski, 1901"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail dot com"
   lastupdated = "2007-04-29"
   publishDate = "2007-04-30"

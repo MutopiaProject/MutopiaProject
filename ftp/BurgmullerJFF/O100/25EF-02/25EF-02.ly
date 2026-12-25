@@ -17,7 +17,7 @@
   date              = "19th Century"
   source            = "Collection Litolff, 19th Century"
   style             = "Romantic"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@zonnet.com"
 
   publishDate = "2013-01-12"

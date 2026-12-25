@@ -11,7 +11,7 @@
   source = "Bach Gesellschaft Edition (1866)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2011-09-21"
 
   publishDate = "2011-10-12"

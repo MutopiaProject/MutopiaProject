@@ -20,7 +20,7 @@
   source = "Breitkopf and Hartel"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   lastupdated = "2007-03-28"
   version = "2.10.3"
   publishDate = "2007-12-29"

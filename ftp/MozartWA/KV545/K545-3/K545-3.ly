@@ -12,7 +12,7 @@
   style = "Classical"
   license = "CC-BY-SA-4.0"
   source = "IMSLP"
-  maintainer = "Alejandro Sierra"
+  mutopiamaintainer = "SierraA"
   maintainerEmail = "algsierra@gmail.com"
   publishDate = "2007-08-22"
   mutopiaId = "1027"

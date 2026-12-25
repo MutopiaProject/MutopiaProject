@@ -10,7 +10,7 @@
   source = "A.M. Schlesinger, 1847"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   opus = "Op. 31, No. 8"
   publishDate = "2018-09-24"
   mutopiaId = "2232"

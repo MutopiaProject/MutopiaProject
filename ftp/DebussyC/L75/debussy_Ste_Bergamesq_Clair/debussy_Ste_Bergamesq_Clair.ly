@@ -11,7 +11,7 @@
   % Plate E. 1404 F.  IMSLP #02907
   style = "Modern"
   license = "CC0-1.0"
-  maintainer = "Keith OHara"
+  mutopiamaintainer = "OHaraK"
   title = "Suite Bergamasque – Clair de Lune"
   composer = "Claude Debussy"
   publishDate = "2010-12-21"

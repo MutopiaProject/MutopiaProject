@@ -19,7 +19,7 @@
   style = "Jazz"
   license = "CC0-1.0"
 
-  maintainer = "Daniel Škarda"
+  mutopiamaintainer = "SkardaD"
   maintainerEmail = "0rfelyus@ucw.cz"
 
   % This file is maintained using GNU Arch (http://www.gnuarch.org):

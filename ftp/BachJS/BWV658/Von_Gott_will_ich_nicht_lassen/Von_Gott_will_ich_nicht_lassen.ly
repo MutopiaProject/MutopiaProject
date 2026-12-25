@@ -15,7 +15,7 @@
   opus = "BWV 658"
   lastupdated = "2006-04-09"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Von Gott will ich nicht lassen"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

@@ -21,7 +21,7 @@
   %            o_
   %       (\___\/_____/)
   %  ~ ~ ~ ~ ~ / ~ ~ ~ ~ ~ ~ ~
-  maintainer = "Jeffrey Olson"
+  mutopiamaintainer = "OlsonJ"
   maintainerEmail = "gmail's jjocanoe"
   license = "CC0-1.0"
 

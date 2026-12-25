@@ -23,7 +23,7 @@
   source = "Melbourne: C. E. Horsley, c. 1862"
   license = "CC0-1.0"
   style = "Hymn"
-  maintainer = "Daniel Johnson"
+  mutopiamaintainer = "JohnsonD"
   maintainerEmail = "il.basso.buffo at gmail dot com"
   lastupdated = "2008-03-06"
   publishDate = "2008-03-10"

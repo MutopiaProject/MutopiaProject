@@ -3,7 +3,7 @@
   title = "Opus Sinister"
   composer = "James Banks"
 
-  maintainer = "James Banks"
+  mutopiamaintainer = "BanksJ"
   mutopiatitle = "Opus Sinister in G minor"
   mutopiacomposer = "BanksJK"
   mutopiainstrument = "Percussion, Bells/Glockenspiel"

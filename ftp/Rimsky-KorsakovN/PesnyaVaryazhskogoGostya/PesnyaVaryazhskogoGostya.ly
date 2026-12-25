@@ -19,7 +19,7 @@
   subtitle = "Из оперы „Садко“"
   composer = "Николай Римский-Корсаков (1844—1908)"
 
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   mutopiacomposer = "Rimsky-KorsakovN"
   mutopiainstrument = "Voice (Bass), Piano"
   mutopiatitle = "Pesnya varyazhskogo gostya [Song of the Varangian Guest] (Sadko)"

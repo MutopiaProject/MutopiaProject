@@ -9,7 +9,7 @@
   source = "Philidor, 1703-1706"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "A. Roche"
+  mutopiamaintainer = "RocheA"
 
   mutopiaopus = "LWV 77"
   mutopiainstrument = "Voice and Bass"

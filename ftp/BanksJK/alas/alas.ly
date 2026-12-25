@@ -13,7 +13,7 @@
   source = "Original Composition"
   license = "CC0-1.0"
   style = "Hymn"
-  maintainer = "James Banks"
+  mutopiamaintainer = "BanksJ"
   maintainerEmail = "foreclosers (at) gmail.com"
   lastupdated = "2006-09"
   publishDate = "2006-09-07"

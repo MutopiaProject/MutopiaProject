@@ -12,7 +12,7 @@
   sourceurl         = "http://imslp.org/wiki/Notebook_for_Anna_Magdalena_Bach_(Bach,_Johann_Sebastian)"
   style	            = "Baroque"
   license	    = "CC0-1.0"
-  maintainer	    = "Steven McDougall"
+  mutopiamaintainer	    = "McDougallS"
   maintainerEmail   = "swmcd@world.std.com"
   maintainerWeb     = "http://world.std.com/~swmcd/steven/"
   publishDate = "2007-07-24"

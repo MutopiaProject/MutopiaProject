@@ -14,7 +14,7 @@
   style = "Baroque"
   license = "CC0-1.0"
   filename = "bmv997-05double.ly"
-  maintainer = "David Megginson"
+  mutopiamaintainer = "MegginsonD"
   maintainerEmail = "david@megginson.com"
   source = "Unknown"
 

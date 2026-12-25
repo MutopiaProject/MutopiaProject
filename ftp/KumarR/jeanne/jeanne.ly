@@ -12,7 +12,7 @@
   source = "Original composition"
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Ramana Kumar"
+  mutopiamaintainer = "KumarR"
   maintainerEmail = "ramana.kumar@gmail.com"
   maintainerWeb = "http://webbed.org"
   lastupdated = "2006-02-04"

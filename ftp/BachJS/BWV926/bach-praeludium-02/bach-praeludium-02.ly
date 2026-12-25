@@ -13,7 +13,7 @@
   source =		"Bach-Gesellschaft"
   style =		"Baroque"
   license = 		"CC0-1.0"
-  maintainer = 		"Allen Garvin"
+  mutopiamaintainer = 		"GarvinA"
 
   publishDate = "2009-02-22"
   mutopiaId = "69"

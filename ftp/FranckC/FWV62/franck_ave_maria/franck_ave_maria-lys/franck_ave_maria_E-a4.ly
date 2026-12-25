@@ -15,7 +15,7 @@
   source = "Bornemann 1901"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Nicolas Vasseur"
+  mutopiamaintainer = "VasseurN"
   maintainerEmail = "partitions.libres@free.fr"
   maintainerWeb = "http://partitions.libres.free.fr"
 

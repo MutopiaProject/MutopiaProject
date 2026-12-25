@@ -31,7 +31,7 @@
   comment = "Kollidierende Notenspalten ignorieren."
   %COMMENT: Turn added to Bar18 treble 1st note, as shown on (1741), yet not shown on Bach-Gesellschaft
   license = "CC-BY-SA-4.0"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2013-03-22"

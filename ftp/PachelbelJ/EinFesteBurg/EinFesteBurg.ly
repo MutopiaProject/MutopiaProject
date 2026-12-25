@@ -14,7 +14,7 @@
   mutopiainstrument = "Organ"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Kevin DallaSanta"
+  mutopiamaintainer = "DallaSantaK"
 
   publishDate = "2014-01-07"
   mutopiaId = "1898"

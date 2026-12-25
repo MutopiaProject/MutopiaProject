@@ -93,7 +93,7 @@
   % Both are cross-referenced to minimize errors
   source = "IMSLP - Muzyka and Gutheil editions"
 
-  maintainer = "Abel Cheung"
+  mutopiamaintainer = "CheungA"
   maintainerEmail = "abelcheung at gmail dot com"
   mutopiatitle = "Prelude Op. 23, No. 6"
   mutopiaopus = "Op. 23"

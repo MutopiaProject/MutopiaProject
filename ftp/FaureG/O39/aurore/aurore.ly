@@ -14,7 +14,7 @@
   source="J. Hamelle, 1885 (IMSLP)"
   style="Romantic"
   license="CC0-1.0"
-  maintainer="Calixte Faure"
+  mutopiamaintainer="FaureC"
   maintainerEmail="calixte.faure (at) gmail.com"
 
   publishDate = "2012-02-12"

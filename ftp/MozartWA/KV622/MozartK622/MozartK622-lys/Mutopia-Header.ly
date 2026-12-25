@@ -6,7 +6,7 @@
   source = "Breitkopf - Leipzig (1877-1910  Plate B.517)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "M. Leménager"
+  mutopiamaintainer = "LemenagerM"
   maintainerEmail = "philhar1825 <at> orange.fr
 		moreInfo = "Orchestral parts only."
 

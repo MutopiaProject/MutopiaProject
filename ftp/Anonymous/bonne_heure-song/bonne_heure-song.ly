@@ -7,7 +7,7 @@
   mutopiacomposer = "Anonymous"
   mutopiainstrument = "Voice (SATB)"
   mutopiadate = "c. 1470"
-  maintainer="Peter Chubb"
+  mutopiamaintainer="ChubbP"
   maintainerEmail="mutopia@chubb.wattle.id.au"
   style="Renaissance"
   lastupdated="2009-08-05"

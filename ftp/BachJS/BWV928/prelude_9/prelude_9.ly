@@ -11,7 +11,7 @@
   source = "Edition Peters Nr. 200a"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Andreas Scherer"
+  mutopiamaintainer = "SchererA"
   maintainerEmail = "andreas_mutopia@freenet.de"
 
   publishDate = "2013-03-22"

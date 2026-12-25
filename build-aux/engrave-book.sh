@@ -9,10 +9,10 @@
 #
 # LilyPond takes the score files that the book names from LYDIR, where
 # engrave-piece.sh keeps the copy of each piece that it compiled, and
-# includes catalog/footer.ily, as engrave-piece.sh does for every piece,
-# and catalog/composers.ily, with the options that engrave-piece.sh gives
-# a piece whose files set no composer, so that such a piece comes out in
-# the book as in its own PDFs.
+# includes catalog/footer.ily and catalog/typesetters.ily, as
+# engrave-piece.sh does for every piece, and catalog/composers.ily, with
+# the options that engrave-piece.sh gives a piece whose files set no
+# composer, so that such a piece comes out in the book as in its own PDFs.
 #
 # It then writes the metadata of the book to META and the messages of
 # LilyPond to LOG.  The metadata is an association list for Guile's read,
@@ -76,6 +76,7 @@ if [[ $status == ok ]]; then
         --define-default=random-seed="$seed" --define-default=paper-size="$paper" \
         --include="$lydir" --include="$catalog" \
         --define-default=include-settings="$catalog/footer.ily" \
+        --define-default=include-settings="$catalog/typesetters.ily" \
         --define-default=include-settings="$catalog/composers.ily" \
         --output="$work/$tag/$key" book.ly </dev/null) 2>>"$log"; then
       status=failed

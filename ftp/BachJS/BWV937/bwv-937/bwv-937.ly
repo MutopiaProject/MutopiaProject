@@ -24,7 +24,7 @@
   style = "Baroque"
   source = "Bach-Gesellschaft Edition Band 36 / Ernst Naumann 1890"
   license = "CC-BY-SA-4.0"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerWeb = "http://www.roxele.de/"
   maintainerEmail = "dl1sdz (at) gmail.com"
   publishDate = "2008-11-05"

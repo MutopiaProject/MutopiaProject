@@ -11,7 +11,7 @@
   source = "http://www.mutopiaproject.org/ftp/GruberFX/altenoten.jpg"
   style = "Hymn"
   license = "CC-BY-SA-4.0"
-  maintainer = "Daniel Widyanto"
+  mutopiamaintainer = "WidyantoD"
   maintainerEmail = "kunilkuda@gmail.com"
   lastupdated = "2005-01-21"
 

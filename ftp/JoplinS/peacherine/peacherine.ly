@@ -17,7 +17,7 @@
   license = "CC0-1.0"
 
   filename = "peacherine.ly"
-  maintainer = "Antonio Palamà"
+  mutopiamaintainer = "PalamaA"
   maintainerEmail = "palama@inwind.it"
   maintainerWeb = ""
 

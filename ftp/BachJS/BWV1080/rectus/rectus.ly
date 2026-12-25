@@ -14,7 +14,7 @@
   mutopiaopus = "BWV 1080"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Laurent Claessens"
+  mutopiamaintainer = "ClaessensL"
   maintainerEmail = "moky.math@gmail.com"
   maintainerWeb = "student.ulb.ac.be/~lclaesse/"
   lastupdated = "2007-04-26"

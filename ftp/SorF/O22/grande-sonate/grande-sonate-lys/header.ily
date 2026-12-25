@@ -9,7 +9,7 @@
   mutopiainstrument = "Guitar"
   mutopiatitle = "Grande Sonate, Op. 22"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2017-01-11"

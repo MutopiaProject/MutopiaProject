@@ -17,7 +17,7 @@
   source = "Breitkopf & Härtel, 1885"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre-Luc Gauthier"
+  mutopiamaintainer = "GauthierPL"
   maintainerEmail = "parts@gauthier.pl"
   maintainerWeb = "http://gauthier.pl/"
 

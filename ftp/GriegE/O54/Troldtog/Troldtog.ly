@@ -14,7 +14,7 @@
   source = "C.F. Peters, n.d.(ca.1891)"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Anonymous"
+  mutopiamaintainer = "Anonymous"
   maintainerEmail = "beybladepiano@gmail.com"
   moreInfo = "Changed a few 'molto cresc.' and one 'dim.' for easier reading."
 

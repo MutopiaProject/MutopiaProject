@@ -36,7 +36,7 @@
   mutopiainstrument = "Piano"
   date = "1825-1899"
   source = "C. M. Cady, Pub. 1878"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
   maintainerWeb = ""
   lastupdated = "2005-10-09"

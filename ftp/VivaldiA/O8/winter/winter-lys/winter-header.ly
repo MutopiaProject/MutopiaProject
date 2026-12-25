@@ -14,7 +14,7 @@
   sourceurl = "https://imslp.org/wiki/Violin_Concerto_in_F_minor%2C_RV_297_(Vivaldi%2C_Antonio)"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Anonymous" % John Williams (don't say it...)
+  mutopiamaintainer = "Anonymous" % John Williams (don't say it...)
   maintainerEmail = "smailliw@gmail.com"
   lastupdated = "2010-01-31"
 

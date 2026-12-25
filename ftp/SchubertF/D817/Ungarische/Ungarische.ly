@@ -13,7 +13,7 @@
   source = "Neue Schubert Ausgabe BA 5521"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Felix Braun"
+  mutopiamaintainer = "BraunF"
   maintainerEmail = "Felix.Braun@mail.McGill.ca"
   lastupdated = "2006-05-02"
   publishDate = "2006-05-08"

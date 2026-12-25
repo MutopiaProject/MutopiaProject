@@ -12,7 +12,7 @@
   source = "ENOCH & Cie 1897"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Benjamin Intartaglia"
+  mutopiamaintainer = "IntartagliaB"
   maintainerEmail = "benjamin.intartaglia@wanadoo.fr"
   lastupdated = "2007-03-26"
   version = "2.10.19"

@@ -5,7 +5,7 @@
   date = "1886"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Vassily Checkin"
+  mutopiamaintainer = "CheckinV"
   maintainerEmail = "ly@auriga.com"
 
   title="Doumka"

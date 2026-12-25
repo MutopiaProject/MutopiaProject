@@ -9,7 +9,7 @@
   source = "Kalmus K03047"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Ricky Marshall"
+  mutopiamaintainer = "MarshallR"
   maintainerEmail = "rickythesk8r@verizon.net"
   moreInfo = "Melody from Erfurt Enchiridia, 1524"
   publishDate = "2007-05-15"

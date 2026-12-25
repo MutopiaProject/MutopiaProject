@@ -435,11 +435,9 @@ their licenses."))
                    (loop rest (cons key linked))))))
       ((text . rest) (cons (english-text text) (loop rest linked))))))
 
-;; Names of the typesetters of a piece: those of their entries, then the
-;; names that the catalog lacks, as the maintainer field gives them
+;; Names of the typesetters of a piece, as their entries give them
 (define (typesetter-names piece)
-  (append (map typesetter-name (ref piece 'typesetters '()))
-          (ref piece 'other-typesetters '())))
+  (map typesetter-name (ref piece 'typesetters '())))
 
 (define (size-text bytes)
   (if (< bytes 1000000)
@@ -633,13 +631,11 @@ their licenses."))
                   ,@(english-detail (translate "Source") (ref piece 'source))
                   ,@(detail (translate "License")
                             (license-text (ref piece 'license "")))
-                  ,@(let ((names (append
-                                  (map (lambda (key)
-                                         `(a (@ (href ,(typesetter-url key))
-                                                (data-pagefind-filter "typesetter"))
-                                             ,(typesetter-name key)))
-                                       (ref piece 'typesetters '()))
-                                  (ref piece 'other-typesetters '()))))
+                  ,@(let ((names (map (lambda (key)
+                                        `(a (@ (href ,(typesetter-url key))
+                                               (data-pagefind-filter "typesetter"))
+                                            ,(typesetter-name key)))
+                                      (ref piece 'typesetters '()))))
                       (if (null? names)
                           '()
                           (apply term (translate "Typeset by")

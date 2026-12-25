@@ -10,7 +10,7 @@
   mutopiacomposer = "AguadoD"
   mutopiainstrument = "Guitar"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
   moreInfo = "Score found at http://imslp.org/wiki/Allegro_in_G_major_(Aguado,_Dionisio) on 2016-07-16 and verified by Devin Ulibarri (devin at devinulibarri.com)"
 

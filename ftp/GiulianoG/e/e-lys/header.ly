@@ -11,7 +11,7 @@
   date = "18th C."
   source = "Facsimile from The Music Library of Sweden"
   style = "Baroque"
-  maintainer = "Erik Sandberg"
+  mutopiamaintainer = "SandbergE"
   maintainerEmail = "ersa9195@student.uu.se"
 
   license = "CC0-1.0"

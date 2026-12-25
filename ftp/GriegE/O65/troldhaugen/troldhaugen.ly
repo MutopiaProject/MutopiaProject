@@ -19,7 +19,7 @@ mbreak = { \break }
   source = "Schirmer, 1903"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "David Whipple"
+  mutopiamaintainer = "WhippleD"
   maintainerEmail = "cubbieco@gmail.com"
   lastupdated = "2006-06-18"
 

@@ -14,7 +14,7 @@
   source            = "J. Maho, 1870s"
   style             = "Classical"
   license           = "CC0-1.0"
-  maintainer        = "Bas Wassink"
+  mutopiamaintainer = "WassinkB"
   maintainerEmail   = "basvanlola@zonnet.com"
 
   publishDate = "2015-04-03"

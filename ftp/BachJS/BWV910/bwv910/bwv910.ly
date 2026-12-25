@@ -11,7 +11,7 @@
   source = "Bach Gesellschaft Ausgabe, 1853"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Imre Polik"
+  mutopiamaintainer = "PolikI"
   maintainerEmail = "imre@polik.net"
   maintainerWeb = "http://imre.polik.net"
   lastupdated = "2011-12-14"

@@ -10,7 +10,7 @@
   piece = \markup {\large  \bold "[ I. Allegro] "}
 
   license = "CC0-1.0"
-  maintainer = "César Penagos"
+  mutopiamaintainer = "PenagosC"
   publishDate = "2008-06-01"
   mutopiaId = "1026"
 }

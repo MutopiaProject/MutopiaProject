@@ -12,7 +12,7 @@
   date = "1896"
   source = "Cincinnati: The John Church Company, 1897"
   style = "March"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
 
   license = "CC0-1.0"

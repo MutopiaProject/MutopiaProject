@@ -12,7 +12,7 @@
   source = "N. Simrock"
   % From Boije 481-2, enscribed "Bonn Chez N. Simrock"
   date = "1828"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2015-03-25"

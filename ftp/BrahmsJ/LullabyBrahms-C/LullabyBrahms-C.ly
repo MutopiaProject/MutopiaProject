@@ -9,7 +9,7 @@
   arranger = "Arreglo por Diego F. Guillen"
   meter = "Slow Waltz"
   license = "CC0-1.0"
-  maintainer = "Diego Guillen"
+  mutopiamaintainer = "GuillenD"
   maintainerEmail = "adsldieg (at) tpg.com.au"
   style = "Romantic"
   source = "Arranged by typesetter"

@@ -17,7 +17,7 @@
   source = "Archives des Maîtres de l'Orgue, vol. 1 - A. Durand et fils - 1897 - Alexandre Guilmant"
   opus = ""
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   publishDate = "2013-03-23"
   mutopiaId = "599"

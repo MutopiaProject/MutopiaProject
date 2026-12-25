@@ -22,7 +22,7 @@
   % Manuscript copy, n.d.(ca.1733-40).
   % D B Mus. ms. Bach P 202 (Berlin, Staatsbibliothek)
 
-  maintainer = "Heikki Junes"
+  mutopiamaintainer = "JunesH"
   license = "CC-BY-SA-4.0"
 
   mutopiatitle = "Das Wohltemperierte Clavier I, Praeludium 24"

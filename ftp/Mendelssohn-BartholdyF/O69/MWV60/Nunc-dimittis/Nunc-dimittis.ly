@@ -18,7 +18,7 @@
   source = "C.F. Peters No. 1770b, n.d. Plate 6065. "
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Jonathan Scholbach"
+  mutopiamaintainer = "ScholbachJ"
   maintainerEmail = "j[dot]scholbach[at]posteo[dot]de"
   maintainerWeb "www.jonathan-scholbach.de"
   moreInfo = "This is No. 1 of Mendelssohn's op. 69 (MWV 60)"

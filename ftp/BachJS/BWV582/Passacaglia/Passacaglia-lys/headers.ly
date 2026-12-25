@@ -6,7 +6,7 @@ date = "1706?-1713?"
 source = "MutopiaProject.org, ID# Mutopia-2006/04/21-741 set by Urs Metzger"
 license = "CC-BY-4.0"
 style = "Baroque"
-maintainer = "Carl M. Bolstad"
+mutopiamaintainer = "BolstadCM"
 maintainerEmail = "carl.bolstad@gmail.com"
 moreInfo = "This piece was originally written for organ. The date that it was composed is not known, but available sources indicate that it's likely between about 1706 and 1713."
 

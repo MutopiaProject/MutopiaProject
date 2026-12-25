@@ -6,7 +6,7 @@
 global = { \clef "G_8" }
 
 \bookpart {
-  \header { maintainer = "Steve Shorter" }
+  \header { mutopiamaintainer = "ShorterS" }
   \include "../mutopia-header.ily"
   \paper { indent = 0 }
   \header {

@@ -3,7 +3,7 @@
   title = "SUONATA SESTA, FVGA TRIPLICATA"
   subtitle = "From Primo Registro of the Organo Suonarino"
   instrument = "Organ"
-  maintainer = "Giampaolo Orrigo"
+  mutopiamaintainer = "OrrigoG"
   composer = "Adriano Banchieri"
   mutopiatitle = "SUONATA SESTA, FVGA TRIPLICATA From Primo Registro of the Organo Suonarino"
   mutopiacomposer = "BanchieriA"

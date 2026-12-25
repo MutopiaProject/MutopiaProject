@@ -12,7 +12,7 @@
   source = "Original work"
   style = "Jazz"
   license = "CC-BY-SA-4.0"
-  maintainer = "Andrew Sidwell"
+  mutopiamaintainer = "SidwellA"
   maintainerEmail = "andy@entai.co.uk"
   lastupdated = "2006-08-23"
   publishDate = "2006-10-06"

@@ -15,7 +15,7 @@
   date = "1878"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Will Oram"
+  mutopiamaintainer = "OramW"
   maintainerEmail = "spamguy@foxchange.com"
   maintainerWeb = "http://www.foxchange.com/~spamguy/"
 

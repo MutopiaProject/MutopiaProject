@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Mutopia Project Manual VERSION\n"
-"POT-Creation-Date: 2026-12-22 10:40-0800\n"
+"POT-Creation-Date: 2026-12-24 13:09-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -258,7 +258,7 @@ msgid "The fields that the website reads."
 msgstr ""
 
 #. type: section
-#: contributing.texi:30 contributing.texi:275 contributing.texi:276
+#: contributing.texi:30 contributing.texi:280 contributing.texi:281
 #, no-wrap
 msgid "Commit messages"
 msgstr ""
@@ -269,7 +269,7 @@ msgid "The format of commit messages."
 msgstr ""
 
 #. type: section
-#: contributing.texi:30 contributing.texi:373 contributing.texi:374
+#: contributing.texi:30 contributing.texi:378 contributing.texi:379
 #, no-wrap
 msgid "Large language models"
 msgstr ""
@@ -459,50 +459,51 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:165
+#: contributing.texi:166
 msgid ""
 "The @code{\\header} block of a piece gives the fields below, most of which "
 "LilyPond prints on the score or the website shows.  Write them in English.  "
 "A field @code{mutopia@var{x}}, such as @code{mutopiatitle}, takes the place "
 "of the field @var{x} on the website but is not printed, so that the score "
 "and the website can differ.  Every field of the table but @code{subtitle} "
-"has such a counterpart.  @code{mutopiacomposer} and @code{mutopiaId} are the "
-"exceptions: the first names the composer by the key of its entry, and the "
-"second holds the Mutopia ID of the piece."
+"has such a counterpart.  @code{mutopiacomposer}, @code{mutopiamaintainer}, "
+"and @code{mutopiaId} are the exceptions: the first two name the composer and "
+"the typesetters by the keys of their entries, and the third holds the "
+"Mutopia ID of the piece."
 msgstr ""
 
 #. type: item
-#: contributing.texi:167
+#: contributing.texi:168
 #, no-wrap
 msgid "title"
 msgstr ""
 
 #. type: table
-#: contributing.texi:170
+#: contributing.texi:171
 msgid ""
 "The title of the piece.  Without one, the website uses the name of the piece "
 "directory."
 msgstr ""
 
 #. type: item
-#: contributing.texi:171
+#: contributing.texi:172
 #, no-wrap
 msgid "subtitle"
 msgstr ""
 
 #. type: table
-#: contributing.texi:173
+#: contributing.texi:174
 msgid "A subtitle."
 msgstr ""
 
 #. type: item
-#: contributing.texi:174
+#: contributing.texi:175
 #, no-wrap
 msgid "mutopiacomposer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:178
+#: contributing.texi:179
 msgid ""
 "The key of the composer in @file{catalog/composers.scm}, the directory of "
 "the piece under @file{ftp/}, as in @samp{BachJS}.  The score prints the name "
@@ -510,65 +511,65 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:179
+#: contributing.texi:180
 #, no-wrap
 msgid "composer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:182
+#: contributing.texi:183
 msgid ""
 "The composer as the score prints it, only when it differs from the name of "
 "the entry."
 msgstr ""
 
 #. type: item
-#: contributing.texi:183
+#: contributing.texi:184
 #, no-wrap
 msgid "opus"
 msgstr ""
 
 #. type: table
-#: contributing.texi:186
+#: contributing.texi:187
 msgid "The opus or catalogue number, as in @samp{Op. 4, No. 1} or @samp{BWV 776}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:187
+#: contributing.texi:188
 #, no-wrap
 msgid "poet"
 msgstr ""
 
 #. type: itemx
-#: contributing.texi:188
+#: contributing.texi:189
 #, no-wrap
 msgid "lyricist"
 msgstr ""
 
 #. type: table
-#: contributing.texi:190
+#: contributing.texi:191
 msgid "The author of the lyrics."
 msgstr ""
 
 #. type: item
-#: contributing.texi:191
+#: contributing.texi:192
 #, no-wrap
 msgid "arranger"
 msgstr ""
 
 #. type: table
-#: contributing.texi:193
+#: contributing.texi:194
 msgid "The arranger."
 msgstr ""
 
 #. type: item
-#: contributing.texi:194
+#: contributing.texi:195
 #, no-wrap
 msgid "instrument"
 msgstr ""
 
 #. type: table
-#: contributing.texi:202
+#: contributing.texi:203
 msgid ""
 "The instruments, as in @samp{Harpsichord, Piano}.  The website files the "
 "piece under each instrument of @file{catalog/instruments.scm} whose name or "
@@ -580,13 +581,13 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:203
+#: contributing.texi:204
 #, no-wrap
 msgid "style"
 msgstr ""
 
 #. type: table
-#: contributing.texi:209
+#: contributing.texi:210
 msgid ""
 "The style of the music, such as Renaissance, Baroque, Classical, Romantic, "
 "Modern, Folk, Hymn, or Song.  The website files the piece under each style "
@@ -595,37 +596,37 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:210
+#: contributing.texi:211
 #, no-wrap
 msgid "date"
 msgstr ""
 
 #. type: table
-#: contributing.texi:212
+#: contributing.texi:213
 msgid "The date of composition."
 msgstr ""
 
 #. type: item
-#: contributing.texi:213
+#: contributing.texi:214
 #, no-wrap
 msgid "source"
 msgstr ""
 
 #. type: table
-#: contributing.texi:216
+#: contributing.texi:217
 msgid ""
 "The source edition with its publisher and, where known, the year, as in "
 "@samp{Schirmer, 1880}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:217
+#: contributing.texi:218
 #, no-wrap
 msgid "license"
 msgstr ""
 
 #. type: table
-#: contributing.texi:223
+#: contributing.texi:224
 msgid ""
 "The license of the piece, as its SPDX identifier: @samp{CC0-1.0} to dedicate "
 "it to the public domain, @samp{CC-BY-4.0} for Creative Commons Attribution "
@@ -635,27 +636,31 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:224
+#: contributing.texi:225
 #, no-wrap
-msgid "maintainer"
+msgid "mutopiamaintainer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:228
+#: contributing.texi:233
 msgid ""
-"Your name, or @samp{Anonymous}.  The website shows it as the typesetter.  "
-"Each name needs an entry, or a spelling of one, in "
-"@file{catalog/typesetters.scm}, or @samp{make check} fails."
+"The keys of the typesetters in @file{catalog/typesetters.scm}, separated by "
+"commas, as in @samp{DoeJ} or @samp{DoeJ, SawerC}.  The score prints the "
+"names of their entries in its footer, and the website shows them as the "
+"typesetters.  Add an entry for yourself if the catalog has none, with a key "
+"of your family name and the initials of your given names, or use "
+"@samp{Anonymous}.  The piece fails to engrave when the catalog lacks a key "
+"or when it sets @code{maintainer} itself."
 msgstr ""
 
 #. type: item
-#: contributing.texi:229
+#: contributing.texi:234
 #, no-wrap
 msgid "maintainerEmail"
 msgstr ""
 
 #. type: table
-#: contributing.texi:233
+#: contributing.texi:238
 msgid ""
 "Your email address, which is optional.  The website does not show it, but "
 "the published source contains it, so write it in a form that spam programs "
@@ -663,13 +668,13 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:234
+#: contributing.texi:239
 #, no-wrap
 msgid "maintainerWeb"
 msgstr ""
 
 #. type: table
-#: contributing.texi:238
+#: contributing.texi:243
 msgid ""
 "The address of your home page, which is optional.  The website does not show "
 "it.  The page of a typesetter on the website links the address that "
@@ -677,13 +682,13 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:239
+#: contributing.texi:244
 #, no-wrap
 msgid "moreInfo"
 msgstr ""
 
 #. type: table
-#: contributing.texi:248
+#: contributing.texi:253
 msgid ""
 "Further information about the piece.  The website shows it as text, with the "
 "links, paragraphs, lists, line breaks, and emphasis of the HTML in it when "
@@ -696,12 +701,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:251
+#: contributing.texi:256
 msgid "For example:"
 msgstr ""
 
 #. type: example
-#: contributing.texi:264
+#: contributing.texi:269
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -712,32 +717,32 @@ msgid ""
 "  style = \"Baroque\"\n"
 "  source = \"Bach-Gesellschaft\"\n"
 "  license = \"CC0-1.0\"\n"
-"  maintainer = \"Jane Doe\"\n"
+"  mutopiamaintainer = \"DoeJ\"\n"
 "  maintainerEmail = \"jane (at) example.org\"\n"
 "@}\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:274
+#: contributing.texi:279
 msgid ""
 "A new piece has no @code{publishDate}, @code{mutopiaId}, @code{copyright}, "
 "or @code{tagline}.  A published piece has @code{publishDate}, the date of "
 "its publication or of its last update in ISO 8601, as in @samp{2008-06-15}, "
 "and @code{mutopiaId}, its Mutopia ID, as in @samp{55}, which the website "
 "shows.  The build prints the footer of the Mutopia Project on the last page "
-"from these fields, @code{maintainer}, and @code{license}, so a piece sets no "
-"footer of its own."
+"from these fields, @code{mutopiamaintainer}, and @code{license}, so a piece "
+"sets no footer of its own."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:280
+#: contributing.texi:285
 msgid ""
 "Write the subject line as @samp{@var{area}: @var{description}}, as in the "
 "Linux kernel and Nixpkgs.  Keep the subject to about 72 characters."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:291
+#: contributing.texi:296
 msgid ""
 "CI runs @command{lint-commits} on each pull request.  It fails if a subject "
 "lacks the form @samp{@var{area}: @var{description}}, ends with a period, "
@@ -752,13 +757,13 @@ msgid ""
 msgstr ""
 
 #. type: subsection
-#: contributing.texi:292
+#: contributing.texi:297
 #, no-wrap
 msgid "Area"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:302
+#: contributing.texi:307
 msgid ""
 "The area is the deepest directory that contains the files of the main change "
 "of the commit.  Files that only support that change, such as the manual that "
@@ -771,44 +776,44 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:304
+#: contributing.texi:309
 #, no-wrap
 msgid "One piece"
 msgstr ""
 
 #. type: table
-#: contributing.texi:307
+#: contributing.texi:312
 msgid ""
 "The piece directory, as in @samp{BachJS/BWV776/bach-invention-05: fix "
 "left-hand note in bar 17}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:308
+#: contributing.texi:313
 #, no-wrap
 msgid "Several pieces in one opus"
 msgstr ""
 
 #. type: table
-#: contributing.texi:311
+#: contributing.texi:316
 msgid ""
 "@samp{@var{Composer}/@var{Opus}}, as in @samp{BurgmullerJFF/O100: update to "
 "LilyPond 2.26}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:312
+#: contributing.texi:317
 #, no-wrap
 msgid "Several pieces by one composer"
 msgstr ""
 
 #. type: table
-#: contributing.texi:314
+#: contributing.texi:319
 msgid "@samp{@var{Composer}}, as in @samp{BrownCJ: update maintainerWeb}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:315
+#: contributing.texi:320
 #, no-wrap
 msgid ""
 "Pieces by several composers, or one change across several top-level "
@@ -816,25 +821,25 @@ msgid ""
 msgstr ""
 
 #. type: table
-#: contributing.texi:317
+#: contributing.texi:322
 msgid "@samp{treewide}, as in @samp{treewide: remove \\pointAndClickOff}."
 msgstr ""
 
 #. type: item
-#: contributing.texi:318
+#: contributing.texi:323
 #, no-wrap
 msgid "Files outside @file{ftp/}"
 msgstr ""
 
 #. type: table
-#: contributing.texi:321
+#: contributing.texi:326
 msgid ""
 "The directory or file, as in @samp{catalog: add a collection to "
 "collections.scm}."
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:327
+#: contributing.texi:332
 msgid ""
 "The area of a piece ends at the piece directory and never includes a "
 "@file{-lys} directory or a file name.  For example, the area for "
@@ -843,7 +848,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:333
+#: contributing.texi:338
 msgid ""
 "Directory names are copied exactly, including case, and are not abbreviated "
 "or translated.  If the subject is too long, shorten the description.  A new "
@@ -852,20 +857,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:337
+#: contributing.texi:342
 msgid ""
 "A commit whose files belong to two unrelated areas, such as a new piece and "
 "its entry in @file{catalog/collections.scm}, is split into two commits."
 msgstr ""
 
 #. type: subsection
-#: contributing.texi:338
+#: contributing.texi:343
 #, no-wrap
 msgid "Description"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:344
+#: contributing.texi:349
 msgid ""
 "The description begins with a lowercase verb in the imperative mood and has "
 "no final period.  A commit that adds a new piece uses the description "
@@ -874,53 +879,53 @@ msgid ""
 msgstr ""
 
 #. type: item
-#: contributing.texi:346
+#: contributing.texi:351
 #, no-wrap
 msgid "New piece"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:348
+#: contributing.texi:353
 msgid "Hulak-ArtemovskyS/StoitYavirNadVodoiu: init"
 msgstr ""
 
 #. type: item
-#: contributing.texi:349
+#: contributing.texi:354
 #, no-wrap
 msgid "Note correction"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:352
+#: contributing.texi:357
 msgid "BurgmullerJFF/O100/25EF-01: move octave mark before duration in bar 9"
 msgstr ""
 
 #. type: item
-#: contributing.texi:353
+#: contributing.texi:358
 #, no-wrap
 msgid "LilyPond update"
 msgstr ""
 
 #. type: samp{#1}
-#: contributing.texi:355
+#: contributing.texi:360
 msgid "ChopinFF/O23/chopin-op23-ballade-1: update to LilyPond 2.26"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:359
+#: contributing.texi:364
 msgid ""
 "The body of a commit that changes the music states what changed and cites "
 "the source edition, with the page or bar number."
 msgstr ""
 
 #. type: subsection
-#: contributing.texi:360
+#: contributing.texi:365
 #, no-wrap
 msgid "Pull requests"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:366
+#: contributing.texi:371
 msgid ""
 "Each commit does one thing.  A pull request that adds several pieces has one "
 "@samp{init} commit per piece, and one that corrects a piece and updates it "
@@ -929,7 +934,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:372
+#: contributing.texi:377
 msgid ""
 "Pull request titles use the same format as commit subjects, because a squash "
 "merge uses the title as the subject of its commit.  The title of a pull "
@@ -939,7 +944,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:380
+#: contributing.texi:385
 msgid ""
 "Contributions made with the assistance of a large language model (LLM)  are "
 "accepted, and disclosure is not required.  A contributor who chooses to "
@@ -947,13 +952,13 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: contributing.texi:383
+#: contributing.texi:388
 #, no-wrap
 msgid "Assisted-by: LLM\n"
 msgstr ""
 
 #. type: Plain text
-#: contributing.texi:385
+#: contributing.texi:390
 msgid "The trailer does not name a specific model or tool."
 msgstr ""
 
@@ -2389,8 +2394,9 @@ msgid ""
 "runs.  It writes PDF and MIDI files to @file{engraved/}, or to the directory "
 "that @option{--output} names, of the scores that the archive engraves "
 "(@pxref{Pieces}), with the footer of the Mutopia Project and the composers "
-"of the catalog as the archive gives them.  A path names a piece, a LilyPond "
-"file of one, or a directory under @file{ftp/} such as a composer or an opus."
+"and typesetters of the catalog as the archive gives them.  A path names a "
+"piece, a LilyPond file of one, or a directory under @file{ftp/} such as a "
+"composer or an opus."
 msgstr ""
 
 #. type: example
@@ -2665,7 +2671,7 @@ msgid "Engraving the pieces."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:164 building.texi:165
+#: building.texi:24 building.texi:174 building.texi:175
 #, no-wrap
 msgid "Books"
 msgstr ""
@@ -2676,7 +2682,7 @@ msgid "Engraving the books of the collections."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:242 building.texi:243
+#: building.texi:24 building.texi:254 building.texi:255
 #, no-wrap
 msgid "Website"
 msgstr ""
@@ -2687,7 +2693,7 @@ msgid "Building the website."
 msgstr ""
 
 #. type: section
-#: building.texi:24 building.texi:335 building.texi:336
+#: building.texi:24 building.texi:347 building.texi:348
 #, no-wrap
 msgid "Deployment"
 msgstr ""
@@ -2698,7 +2704,7 @@ msgid "How CI deploys the website."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:43
+#: building.texi:44
 msgid ""
 "@samp{make pieces} engraves the pieces under @file{ftp/} into "
 "@file{dist/ftp/}, with A4 and US letter PDFs, MIDI, the LilyPond source, and "
@@ -2707,16 +2713,17 @@ msgid ""
 "@file{ftp/} stay as they are.  The copy that LilyPond compiled, converted or "
 "not, stays in @file{build/ly/}.  make engraves a piece again only when its "
 "files, LilyPond, the engraving scripts, @file{catalog/footer.ily}, "
-"@file{catalog/composers.ily} and the @file{catalog/schema.scm} that it "
-"loads, or the names that @file{catalog/composers.scm} gives its composers "
-"change, whatever the modification times of the files.  It reads the files of "
-"the working tree, so that an untracked file in the directory of a piece, "
-"such as a log, goes into the published archive of its sources, where "
-"@samp{nix build} sees only the files that Git tracks."
+"@file{catalog/composers.ily}, @file{catalog/typesetters.ily} and the "
+"@file{catalog/schema.scm} that they load, or the names that "
+"@file{catalog/composers.scm} and @file{catalog/typesetters.scm} give its "
+"composers and typesetters change, whatever the modification times of the "
+"files.  It reads the files of the working tree, so that an untracked file in "
+"the directory of a piece, such as a log, goes into the published archive of "
+"its sources, where @samp{nix build} sees only the files that Git tracks."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:56
+#: building.texi:57
 msgid ""
 "The scores of a piece are the files that LilyPond runs on: each @file{.ly} "
 "file at the top of the piece or of its @file{-lys} directory, or in the "
@@ -2733,7 +2740,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:69
+#: building.texi:70
 msgid ""
 "A piece that gives one PDF of each paper size publishes "
 "@file{@var{X}-a4.pdf} and @file{@var{X}-let.pdf}, and one that gives several "
@@ -2750,14 +2757,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:72
+#: building.texi:73
 msgid ""
 "@code{PIECES_UNDER} limits a build to the pieces under a directory.  To "
 "engrave one piece and fail if LilyPond fails on it:"
 msgstr ""
 
 #. type: example
-#: building.texi:76
+#: building.texi:77
 #, no-wrap
 msgid ""
 "nix develop --command \\\n"
@@ -2765,7 +2772,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:88
+#: building.texi:89
 msgid ""
 "Each directory directly under @file{ftp/} is the key of a composer in "
 "@file{catalog/composers.scm}, which gives the name that the scores print and "
@@ -2780,7 +2787,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:101
+#: building.texi:102
 msgid ""
 "For every piece, LilyPond also includes @file{catalog/footer.ily} before "
 "each score, which prints the footer of the Mutopia Project on the last page "
@@ -2797,16 +2804,18 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:132
+#: building.texi:135
 msgid ""
 "The fields whose names begin with @code{mutopia} serve the archive and the "
 "website, which reads them from the sources in the repository.  The published "
 "source of a piece leaves out each line that sets such a field to a string, "
 "unless a file of the piece refers to the field, as in @code{title = "
 "\\mutopiatitle}.  Its @code{mutopiacomposer} line becomes @code{composer = "
-"\"@var{name}\"} when a score took the name from the catalog, so that the "
-"source compiles without the catalog.  Each score file gets the footer that "
-"it printed as the @code{tagline} of a @code{\\header} block after its first "
+"\"@var{name}\"} when a score took the name from the catalog, and each "
+"@code{mutopiamaintainer = \"@var{keys}\"} with no @samp{%} before it on its "
+"line becomes @code{maintainer = \"@var{names}\"}, so that the source "
+"compiles without the catalog.  Each score file gets the footer that it "
+"printed as the @code{tagline} of a @code{\\header} block after its first "
 "@code{\\version} statement outside comments, or at its top when it has none, "
 "when its line holds more than the statement and comments that end there, or "
 "when a @code{\\book} block, an @code{\\include}, or an open brace or "
@@ -2830,17 +2839,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:139
+#: building.texi:149
 msgid ""
 "Each typesetter has an entry in @file{catalog/typesetters.scm}, with the "
-"name that the website shows and their website, in the form that "
-"@file{catalog/schema.scm} describes.  The @code{maintainer} field of a piece "
-"names its typesetters, separated by commas, @samp{and}, or @samp{&}, and the "
-"website matches each to an entry by its name or one of its other spellings."
+"name that the scores print and the website shows and their website, in the "
+"form that @file{catalog/schema.scm} describes.  A piece names its "
+"typesetters by their keys in the @code{mutopiamaintainer} field of its "
+"header, separated by commas, as in @code{mutopiamaintainer = \"ZedelerR, "
+"SawerC\"}, and it fails when a file sets this field to anything but a string "
+"on the same line or gives a key there that the catalog lacks, or when a file "
+"sets @code{maintainer} itself.  These checks read each line up to its first "
+"@samp{%}, so they read the lines of a block comment as well.  For every "
+"piece, LilyPond includes @file{catalog/typesetters.ily} before each score, "
+"which gives the @code{maintainer} field of each header the names from the "
+"catalog, as in @samp{Rune Zedeler and Chris Sawer}."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:149
+#: building.texi:159
 msgid ""
 "The website files each piece under its instruments and styles, which "
 "@file{catalog/instruments.scm} and @file{catalog/styles.scm} list with the "
@@ -2853,7 +2869,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:154
+#: building.texi:164
 msgid ""
 "Each collection has an entry in @file{catalog/collections.scm}, with the "
 "title that the website shows, the Mutopia IDs of its pieces, and its "
@@ -2862,7 +2878,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:163
+#: building.texi:173
 msgid ""
 "@samp{make check} lists the pieces that did not engrave, with their logs in "
 "@file{build/logs/}, the pieces whose scores lack characters, the composers "
@@ -2875,7 +2891,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:175
+#: building.texi:185
 msgid ""
 "A collection with a file @file{collections/@var{key}/book.ly} has a book, a "
 "LilyPond book of score files of its pieces, which the page of the collection "
@@ -2888,7 +2904,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:179
+#: building.texi:189
 #, no-wrap
 msgid ""
 "\\version \"2.26.0\"\n"
@@ -2897,7 +2913,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:183
+#: building.texi:193
 #, no-wrap
 msgid ""
 "\\header @{\n"
@@ -2907,7 +2923,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:193
+#: building.texi:203
 #, no-wrap
 msgid ""
 "\\bookpart @{\n"
@@ -2923,7 +2939,7 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:197
+#: building.texi:207
 #, no-wrap
 msgid ""
 "\\piece \"SorF/O2/sor_op2_1/sor_op2_1.ly\"\n"
@@ -2932,7 +2948,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:206
+#: building.texi:216
 msgid ""
 "A book names score files rather than pieces, so that it can take the score "
 "of a piece without its parts.  Each score file starts on a new page with the "
@@ -2944,38 +2960,39 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:222
+#: building.texi:233
 msgid ""
 "@samp{make books} engraves each book with @file{build-aux/engrave-book.sh} "
 "into @file{build/books/@var{key}/@var{key}-a4.pdf} and "
 "@file{@var{key}-let.pdf}, with @option{--define-default=paper-size=a4} and "
 "@option{--define-default=paper-size=letter}.  LilyPond takes the score files "
 "from the copies in @file{build/ly/}, after any conversion, and includes "
-"@file{catalog/footer.ily}, as for the pieces, so that each piece ends with "
-"its own footer, and @file{catalog/composers.ily}, as for a piece whose files "
-"set no @code{composer} field.  make engraves a book again when one of its "
-"pieces is engraved again or when the book, @file{collections/book.ily}, or "
-"the script changes, and leaves out a book whose pieces are not all in the "
-"build, as with @code{PIECES_UNDER}.  @samp{make check} lists the books that "
-"did not engrave, with their logs in @file{build/books/}, and in a build of "
-"every piece, the books that name a score file of no piece."
+"@file{catalog/footer.ily} and @file{catalog/typesetters.ily}, as for the "
+"pieces, so that each piece ends with its own footer, and "
+"@file{catalog/composers.ily}, as for a piece whose files set no "
+"@code{composer} field.  make engraves a book again when one of its pieces is "
+"engraved again or when the book, @file{collections/book.ily}, or the script "
+"changes, and leaves out a book whose pieces are not all in the build, as "
+"with @code{PIECES_UNDER}.  @samp{make check} lists the books that did not "
+"engrave, with their logs in @file{build/books/}, and in a build of every "
+"piece, the books that name a score file of no piece."
 msgstr ""
 
 #. type: Plain text
-#: building.texi:225
+#: building.texi:236
 msgid ""
 "To engrave one book, @code{PIECES_UNDER} names the directories of its "
 "pieces:"
 msgstr ""
 
 #. type: example
-#: building.texi:228
+#: building.texi:239
 #, no-wrap
 msgid "nix develop --command make PIECES_UNDER=ftp/SorF/O1 books\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:233
+#: building.texi:244
 msgid ""
 "Once make has engraved its pieces, LilyPond also compiles a book by hand in "
 "its directory, or from @file{ftp/} with @option{--include=../../ftp} when "
@@ -2983,18 +3000,19 @@ msgid ""
 msgstr ""
 
 #. type: example
-#: building.texi:240
+#: building.texi:252
 #, no-wrap
 msgid ""
 "cd collections/sorop1\n"
 "lilypond --include=../../build/ly --include=../../catalog \\\n"
 "  --define-default=include-settings=../../catalog/footer.ily \\\n"
+"  --define-default=include-settings=../../catalog/typesetters.ily \\\n"
 "  --define-default=include-settings=../../catalog/composers.ily \\\n"
 "  --define-default=paper-size=a4 book.ly\n"
 msgstr ""
 
 #. type: Plain text
-#: building.texi:251
+#: building.texi:263
 msgid ""
 "@samp{make site} builds the website from the metadata of the pieces, the "
 "composers, the typesetters, the instruments, the styles, and the collections "
@@ -3004,7 +3022,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:261
+#: building.texi:273
 msgid ""
 "The page of a collection shows its description.  The files of "
 "@file{collections/@var{key}} but its book, the files that LilyPond writes "
@@ -3018,7 +3036,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:279
+#: building.texi:291
 msgid ""
 "@samp{make serve} serves @file{dist/} with miniserve on "
 "@url{http://localhost:8000}, or on another port with @samp{make serve "
@@ -3039,7 +3057,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:293
+#: building.texi:305
 msgid ""
 "The search page finds pieces, composers, instruments, styles, collections, "
 "or typesetters, with a link to each of these categories that gives the "
@@ -3056,7 +3074,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:299
+#: building.texi:311
 msgid ""
 "Each page holds speculation rules, with which a browser that supports them, "
 "such as Chrome, fetches a page of the site when the pointer rests on a link "
@@ -3066,7 +3084,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:312
+#: building.texi:324
 msgid ""
 "The scripts in @file{site/static/js/} are free software under the GNU "
 "General Public License, version 3 or later, as GNU recommends for JavaScript "
@@ -3081,7 +3099,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:326
+#: building.texi:338
 msgid ""
 "The website has each page in every language that @file{site/haunt.scm} "
 "lists: in English at the top of the site, and in another language under its "
@@ -3098,7 +3116,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:334
+#: building.texi:346
 msgid ""
 "The website includes this manual as one HTML page at @file{manual/} in each "
 "language.  After @file{doc/Makefile} builds and checks the manual and its "
@@ -3109,7 +3127,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: building.texi:349
+#: building.texi:361
 msgid ""
 "On every push to master, CI splits the pieces over 16 jobs by a hash of "
 "their paths, as @samp{make SHARD=@var{k}/16} does.  Each job keeps the "
@@ -3153,10 +3171,10 @@ msgstr ""
 #. type: table
 #: layout.texi:16
 msgid ""
-"The composers, whose names the scores print and the website shows, the "
-"typesetters, instruments, and styles, under which the website lists their "
-"pieces, the collections that the website lists, and the footer that every "
-"score prints."
+"The composers, typesetters, instruments, and styles, under which the website "
+"lists their pieces, with the names that the scores print for the composers "
+"and typesetters, the collections that the website lists, and the footer that "
+"every score prints."
 msgstr ""
 
 #. type: item

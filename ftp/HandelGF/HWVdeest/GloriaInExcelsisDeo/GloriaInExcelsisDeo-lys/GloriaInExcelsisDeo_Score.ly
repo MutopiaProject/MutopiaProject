@@ -15,7 +15,7 @@ mystaffsize = #16
   source = "manuscript, Royal Academy of Music MS 139, foils 111-122"
   style = "Baroque"
   license = "CC-BY-SA-4.0"
-  maintainer = "Martin Straeten"
+  mutopiamaintainer = "StraetenM"
   maintainerEmail = "martin.straeten@gmx.de"
 
   publishDate = "2009-09-13"

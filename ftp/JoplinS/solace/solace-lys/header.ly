@@ -31,7 +31,7 @@
   source = "Original Manuscript (1909)"
   style = "Jazz"
   enteredby = "Magnus Lewis-Smith"
-  maintainer = "Magnus Lewis-Smith"
+  mutopiamaintainer = "LewisSmithM"
   maintainerEmail = "mlewissmith@users.sourceforge.net"
   maintainerWeb = "http://magware.sourceforge.net/"
 

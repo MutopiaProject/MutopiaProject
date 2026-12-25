@@ -5,7 +5,7 @@
   source = "Sieber - Paris (XVIIIth century)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "M. Leménager"
+  mutopiamaintainer = "LemenagerM"
   maintainerEmail = "philhar1825 (at) orange.fr"
 
   publishDate = "2013-03-23"

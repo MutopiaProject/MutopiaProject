@@ -12,7 +12,7 @@
   source = "Gimo Music Collection"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Erik Sandberg"
+  mutopiamaintainer = "SandbergE"
   maintainerEmail = "ersa9195@student.uu.se"
 
   publishDate = "2013-04-10"

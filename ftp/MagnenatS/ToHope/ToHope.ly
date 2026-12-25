@@ -10,7 +10,7 @@
   date = "2007"
   source = "own work"
   style = "Romantic"
-  maintainer = "Stéphane Magnenat"
+  mutopiamaintainer = "MagnenatS"
   maintainerEmail = "stephane at magnenat dot net"
   maintainerWeb = "http://stephane.magnenat.net"
   publishDate = "2007-10-23"

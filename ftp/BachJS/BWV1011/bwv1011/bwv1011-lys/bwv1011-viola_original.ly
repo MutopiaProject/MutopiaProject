@@ -16,7 +16,7 @@
   source = "Werner Icking"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Sébastien Manen"
+  mutopiamaintainer = "ManenS"
   maintainerEmail = "sebastien(dot)bugzilla(at)gmail(dot)com"
   lastupdated = "2017-11-28"
 

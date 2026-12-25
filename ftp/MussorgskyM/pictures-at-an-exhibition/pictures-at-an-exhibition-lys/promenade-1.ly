@@ -11,7 +11,7 @@
   source = "Pavel Lamm"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "stelios"
+  mutopiamaintainer = "Stelios"
 
   publishDate = "2016-12-31"
   mutopiaId = "475"

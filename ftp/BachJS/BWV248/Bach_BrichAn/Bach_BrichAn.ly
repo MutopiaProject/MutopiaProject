@@ -8,7 +8,7 @@
   subtitle = "12. Choral – Weihnachtsoratorium"
   composer = "J. S. Bach"
   shortcomposer = "Bach"
-  maintainer = "Joram Berger"
+  mutopiamaintainer = "BergerJ"
   maintainerWeb = "http://joramberger.de"
   style = "Baroque"
   source = "Breitkopf & Härtel, Leipzig, 1856"

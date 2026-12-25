@@ -13,7 +13,7 @@
   source = "Leichte Stucke, 1900"
   style = "Romantic"
   license = "CC-BY-4.0"
-  maintainer = "Ying-Chun Liu"
+  mutopiamaintainer = "LiuYC"
   maintainerEmail = "PaulLiu.bbs@bbs.cis.nctu.edu.tw"
   maintainerWeb = "http://www.cis.nctu.edu.tw/~is86007/"
   publishDate = "2013-01-05"

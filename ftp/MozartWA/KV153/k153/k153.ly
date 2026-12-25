@@ -14,7 +14,7 @@
   source = "Breitkopf und Härtel (1878-1887)"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Maurizio Tomasi"
+  mutopiamaintainer = "TomasiM"
   maintainerEmail = "zio_tom78@hotmail.com"
   maintainerWeb = "http://ziotom78.jimdo.com/"
   lastupdated = "2014-08-01"

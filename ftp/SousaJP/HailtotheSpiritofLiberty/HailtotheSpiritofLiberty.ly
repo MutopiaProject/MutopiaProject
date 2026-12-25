@@ -11,7 +11,7 @@
   source = "The John Church Company"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Benjamin Bloomfield"
+  mutopiamaintainer = "BloomfieldB"
   maintainerEmail = "bhb123@gmail.com"
   lastupdated = "2005-10-10"
 

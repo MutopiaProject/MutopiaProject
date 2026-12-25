@@ -8,7 +8,7 @@
   subtitle = "BWV 277"
   composer = "J. S. Bach"
   shortcomposer = "Bach"
-  maintainer = "Tim Schellenberg"
+  mutopiamaintainer = "SchellenbergT"
   maintainerWeb = "trschell@gmail.com"
   style = "Baroque"
   source = "Breitkopf & Härtel, Leipzig, 1875"

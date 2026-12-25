@@ -15,7 +15,7 @@
   opus = "BWV 640"
   lastupdated = "2006-06-01"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "In dich hab' ich gehoffet, Herr"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

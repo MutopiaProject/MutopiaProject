@@ -14,7 +14,7 @@
   source = "Leipzig: Breitkopf & Härtel, 1874-82. Plate M.B. 110."
   style = "Romantic"
   license = "CC-BY-SA-4.0"
-  maintainer = "Urs Metzger"
+  mutopiamaintainer = "MetzgerU"
   maintainerEmail = "urs@ursmetzger.de"
 
   publishDate = "2014-02-06"

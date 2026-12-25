@@ -12,7 +12,7 @@
   mutopiacomposer = "DoaneWH"
   mutopiainstrument = "Voice (SATB)"
   mutopiasource = "Unknown"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2009-08-05"
 

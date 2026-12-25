@@ -9,7 +9,7 @@
   style = "strophic with chorus"
   subtitle = "Voice and Piano"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   maintainerEmail = "physinfoman@ameritech.net"
 
   title = \markup { \normal-text \abs-fontsize #18 \column { "Hard Times Come Again No More" \null } }

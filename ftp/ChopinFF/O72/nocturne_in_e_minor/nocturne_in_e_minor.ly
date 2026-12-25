@@ -409,7 +409,7 @@ leftNotes = \relative c' {
   style = "Romantic"
   license = "CC-BY-SA-4.0"
 
-  maintainer = "Benjamin D. Esham"
+  mutopiamaintainer = "EshamBD"
   maintainerEmail = "bdesham@gmail.com"
 
   publishDate = "2017-01-04"

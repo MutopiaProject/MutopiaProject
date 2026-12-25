@@ -257,7 +257,7 @@ titre = "Erhalt uns, Herr, bei deinem Wort.  BuxWV 185."
   source = "icking-music-archive.org"
   style = "Baroque"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2010-03"
 

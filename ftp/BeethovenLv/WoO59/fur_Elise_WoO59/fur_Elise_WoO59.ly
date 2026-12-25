@@ -11,7 +11,7 @@
   source = "Breitkopf & Härtel, 1888"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stelios Samelis"
+  mutopiamaintainer = "SamelisS"
   moreInfo = "keywords: fur elise, bagatelle no.25"
 
   publishDate = "2015-08-18"

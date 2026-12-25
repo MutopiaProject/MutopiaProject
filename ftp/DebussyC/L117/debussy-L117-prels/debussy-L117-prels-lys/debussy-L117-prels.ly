@@ -17,7 +17,7 @@
     style = "Romantic"
     source = "Durand, 1910"
 
-    maintainer = "Javier Ruiz-Alma"
+    mutopiamaintainer = "RuizAlmaJ"
     maintainerEmail = "javier (at) ruiz-alma.com"
     mutopiatitle = "Debussy Préludes, Book 1"
     mutopiaopus = "CD 125; L.117"

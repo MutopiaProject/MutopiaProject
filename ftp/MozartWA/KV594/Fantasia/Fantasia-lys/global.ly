@@ -11,7 +11,8 @@
   style = "classical"
   license = "CC0-1.0"
   enteredby="Felix Braun"
-  maintainer="Felix.Braun@mail.McGill.ca"
+  mutopiamaintainer="BraunF"
+  maintainerEmail="Felix.Braun@mail.McGill.ca"
 
   mutopiacomposer = "MozartWA"
   mutopiainstrument = "Piano Duet"

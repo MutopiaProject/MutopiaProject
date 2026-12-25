@@ -1,8 +1,7 @@
 ;;; -*- coding: utf-8 -*-
 ;;; Typesetters of the archive, one typesetter form each, as schema.scm
-;;; defines it, in the order of their keys.  The maintainer field of each
-;;; piece names its typesetters, which maintainer-typesetters matches to
-;;; these entries by their names and spellings.
+;;; defines it, in the order of their keys.  The mutopiamaintainer field of
+;;; each piece names its typesetters by these keys.
 
 (typesetter AkbasE "Emre Akbas")
 (typesetter AmesBM "Brian M. Ames" #:web "http://junior.apk.net/~bmames")
@@ -25,10 +24,10 @@
 (typesetter BivensS "Sam Bivens" #:web "http://www.sambivens.com")
 (typesetter BlackstockM "Mike Blackstock" #:web "http://www.blackstock.ca")
 (typesetter BloomfieldB "Benjamin Bloomfield")
-(typesetter BolstadCM "Carl M. Bolstad" #:spellings '("Carl Bolstad"))
+(typesetter BolstadCM "Carl M. Bolstad")
 (typesetter BoltonD "David Bolton" #:web "http://davidbolton.info/")
 (typesetter BonafedeG "Giorgio Bonafede")
-(typesetter BozicM "Mojca Božič" #:spellings '("Mojca Bozic"))
+(typesetter BozicM "Mojca Božič")
 (typesetter BozzoP "P. Bozzo")
 (typesetter BraunF "Felix Braun")
 (typesetter BrbotS "Stjepan Brbot")
@@ -180,9 +179,9 @@
 (typesetter MoesNCCM "Niels CCM Moes")
 (typesetter MohamedS "Shamim Mohamed" #:web "http://www.drones.com")
 (typesetter MorantN "Nicolas Morant")
-(typesetter MoriS "森 章吾" #:spellings '("Shogo Mori"))
+(typesetter MoriS "森 章吾")
 (typesetter MortonT "Taj Morton" #:web "http://www.wildgardenseed.com/")
-(typesetter MoulunS "Moulun Stéphane" #:spellings '("Moulun Stephane"))
+(typesetter MoulunS "Moulun Stéphane")
 (typesetter NecocheaA "Andrés Necochea")
 (typesetter NelsestuenJ "Jay Nelsestuen" #:web "http://jaynelsestuen.com")
 (typesetter NicholsJ "Joshua Nichols")

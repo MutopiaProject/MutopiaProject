@@ -6,7 +6,7 @@
   mutopiacomposer   = "Anonymous"
   mutopiainstrument = "Guitar"
   style             = "Romantic"
-  maintainer        = "jeff covey"
+  mutopiamaintainer = "CoveyJ"
   maintainerEmail   = "jeff.covey@pobox.com"
   maintainerWeb     = "http://pobox.com/~jeff.covey/"
   lastupdated       = "2006-08-01"

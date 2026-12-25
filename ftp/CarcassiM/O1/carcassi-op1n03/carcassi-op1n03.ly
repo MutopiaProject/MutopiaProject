@@ -12,7 +12,7 @@
   mutopiainstrument = "Guitar"
   mutopiatitle = "Trois Sonatines, No. 3"
   license = "CC-BY-SA-4.0"
-  maintainer = "Glen Larsen"
+  mutopiamaintainer = "LarsenG"
   maintainerEmail = "glenl.glx at gmail.com"
 
   publishDate = "2017-02-15"

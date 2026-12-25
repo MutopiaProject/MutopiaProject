@@ -13,7 +13,7 @@
   license = "CC-BY-SA-4.0"
   source = "Bach-Gesellschaft Edition, OrgelWerke 1893"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Christ lag in Todesbanden"
   mutopiacomposer = "BachJS"
   mutopiainstrument = "Organ"

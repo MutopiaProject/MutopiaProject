@@ -12,7 +12,7 @@
   date = "1893"
   source = "N. Simrock, 1894"
   style = "Romantic"
-  maintainer = "Sébastien Manen"
+  mutopiamaintainer = "ManenS"
   maintainerEmail = "sebastien dot bugzilla at gmail dot com"
   lastupdated = "2017-11-15"
   license = "CC0-1.0"

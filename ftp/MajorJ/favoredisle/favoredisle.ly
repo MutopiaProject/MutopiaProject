@@ -10,7 +10,7 @@
   source = "Original Sheet Music"
   style = "Song"
   license = "CC0-1.0"
-  maintainer = "Martin Usher"
+  mutopiamaintainer = "UsherM"
   maintainerEmail = "martinusher@earthlink.net"
   lastupdated = "2006-02-06"
 

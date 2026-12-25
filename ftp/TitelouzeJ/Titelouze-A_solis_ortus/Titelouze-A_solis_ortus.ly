@@ -17,7 +17,7 @@
   opus = ""
   lastupdated = "2007-01-12" % Saint Hilaire de Poitiers
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "A Solis ortus (2e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

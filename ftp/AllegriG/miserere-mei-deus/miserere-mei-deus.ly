@@ -12,7 +12,7 @@
   source = "Two editions, one from IMSLP by Bono Depoorter (http://ks.petruccimusiclibrary.org/files/imglnks/usimg/9/9e/IMSLP362907-PMLP21402-Miserere3.pdf), the other from CPDL by Philip Legge (http://www2.cpdl.org/wiki/images/3/3c/Allegri_Miserere_PML2.pdf)"
   style = "Renaissance"
   license = "CC-BY-SA-4.0"
-  maintainer = "Jay Nelsestuen"
+  mutopiamaintainer = "NelsestuenJ"
   maintainerEmail = "jaynelmusic[at]gmail[dot]com"
   maintainerWeb = "http://jaynelsestuen.com"
 

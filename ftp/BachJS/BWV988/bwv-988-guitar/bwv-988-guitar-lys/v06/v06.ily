@@ -11,7 +11,7 @@ global = {
 }
 
 \bookpart {
-  \header { maintainer = "Steve Shorter and Hajo Delzelski" }
+  \header { mutopiamaintainer = "ShorterS, DezelskiH" }
   \include "../mutopia-header.ily"
   \paper {
     print-first-page-number = ##t

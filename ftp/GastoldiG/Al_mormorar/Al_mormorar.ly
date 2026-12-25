@@ -10,7 +10,7 @@
   source = "G. Ricordi, 1908 (Milan). Plates 101373-409, Editor: Luigi Torchi (1858–1920)"
   style = "Renaissance"
   license = "CC-BY-SA-4.0"
-  maintainer = "Björn Sothmann"
+  mutopiamaintainer = "SothmannB"
   maintainerEmail = "bjoern.sothmann@rub.de"
   maintainerWeb = "http://www.tp3.rub.de/~bjoerns"
   publishDate = "2009-02-22"

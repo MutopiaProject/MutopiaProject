@@ -6,7 +6,7 @@
   source = "Leipzig, Friedrich Chrysander, Deutschen Handelgesellschaft edition, volume 45, 1902"
   style = "Baroque"
   license = "CC-BY-4.0"
-  maintainer = "Nicolas Sceaux"
+  mutopiamaintainer = "SceauxN"
   maintainerEmail = "nicolas.sceaux@free.fr"
   maintainerWeb = "http://nicolas.sceaux.free.fr"
   mutopiainstrument = "Voice and Orchestra"

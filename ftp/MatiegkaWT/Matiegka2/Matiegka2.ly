@@ -30,7 +30,7 @@
   source = "Boije collection #345"
   style = "Classical"
   license = "CC0-1.0"
-  maintainer = "Stan Sanderson"
+  mutopiamaintainer = "SandersonS"
   moreInfo = "The Boije collection is found at http://www.muslib.se/ebibliotek/boije/"
   publishDate = "2007-10-23"
   mutopiaId = "1077"

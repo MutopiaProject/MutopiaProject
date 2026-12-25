@@ -10,7 +10,7 @@
   mutopiacomposer = "Traditional"
   source = "Book of Common Praise, 1906"
   license = "CC0-1.0"
-  maintainer = "Peter Chubb"
+  mutopiamaintainer = "ChubbP"
   maintainerEmail = "mutopia@chubb.wattle.id.au"
   lastupdated = "2005-01-08"
 

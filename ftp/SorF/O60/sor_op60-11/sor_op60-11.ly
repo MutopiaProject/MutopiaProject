@@ -15,7 +15,7 @@
   source = "München: Verlag Gitarrefreund. 1915-17"
   comment = "From the Boije collection"
   license = "CC-BY-SA-4.0"
-  maintainer = "Hajo Dezelski"
+  mutopiamaintainer = "DezelskiH"
   maintainerEmail = "dl1sdz (at) gmail.com"
 
   publishDate = "2010-04-04"

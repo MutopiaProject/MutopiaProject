@@ -8,7 +8,7 @@
   license = "CC0-1.0"
   source = "IMSLP"
   style = "Classical"
-  maintainer = "Guy D. Lederfein"
+  mutopiamaintainer = "LederfeinGD"
   maintainerEmail = "glederfein@gmail.com"
   mutopiacomposer = "ScriabinA"
   publishDate = "2007-09-11"

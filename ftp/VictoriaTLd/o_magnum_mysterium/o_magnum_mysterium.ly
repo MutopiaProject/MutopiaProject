@@ -17,7 +17,7 @@
   style = "Renaissance"
   license = "CC-BY-SA-4.0"
   typesetter = "Jeff Covey & Patrick Horgan"
-  maintainer = "Jeff Covey & Patrick Horgan"
+  mutopiamaintainer = "CoveyJ, HorganP"
   maintainerEmail = "jeff.covey at pobox dot com & patrick at dbp-consulting dot com"
   maintainerWeb = "http://jeffcovey.net/"
   % brought up to 2.11.49 and minor edits by patrick@dbp-consulting.com

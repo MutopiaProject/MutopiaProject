@@ -10,7 +10,7 @@
   mutopiacomposer = "DebussyC"
   mutopiaopus = "L66 No.2"
   mutopiainstrument = "Piano"
-  maintainer = "Knute Snortum"
+  mutopiamaintainer = "SnortumK"
   maintainerEmail = "knute (at) snortum (dot) net"
   maintainerWeb = "http://musicwithknute.com"
   license = "CC-BY-SA-4.0"

@@ -18,7 +18,7 @@ al = {} te = {} ba = {} nu = {}
   source = "Wima éditions Outremontaises"
   style = "Romantic"
   license = "CC0-1.0"
-  maintainer = "Pierre Pouillon"
+  mutopiamaintainer = "PouillonP"
   maintainerEmail = "pierre(at)ssji.net"
   lastupdated = "2008-04"
 

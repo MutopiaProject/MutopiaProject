@@ -12,7 +12,7 @@
   mutopiainstrument = "Violin"
   mutopiatitle =      "23. Johnny Cock thy Beaver: A Scotch Tune to a Ground"
   mutopiacomposer =   "Anonymous"
-  maintainer = "Allen Garvin"
+  mutopiamaintainer = "GarvinA"
   maintainerEmail = "allen.garvin@dal.tribalddb.com"
   maintainerWeb = "http://agarvin.nitfol.com"
   publishDate = "2009-02-22"

@@ -19,7 +19,7 @@
   lastupdated = "2007-05-17"
   %%lastlastupdated = "2005-07-20"
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
   mutopiatitle = "Conditor alme siderum (3e verset)"
   mutopiacomposer = "TitelouzeJ"
   mutopiainstrument = "Organ"

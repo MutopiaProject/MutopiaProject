@@ -18,7 +18,7 @@
   source = "Edition Schott 1869 - Alexandre Guilmant"
   opus = ""
   enteredby = "Gérard Gréco"
-  maintainer = "Gérard Gréco"
+  mutopiamaintainer = "GrecoG"
 
   publishDate = "2015-06-14"
   mutopiaId = "2015"
