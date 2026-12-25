@@ -1,5 +1,5 @@
 R2.*3 |
-r4 la'^"Flûtes" la' |
+r4 la'-"Flûtes" la' |
 la'2. |
 la'4 sol'2 |
 la' r4 |
