@@ -110,7 +110,7 @@ violinIFourthMov =  \relative a' {
     | cis2:16 cis:
     | d4: c!: b: a:
     | g: f: e: d:
-    | c g'8 g g32[( a bes!8.)] g4
+    | c g'8 g g32[( a bes8.)] g4
     | r4 a8 a a32[( b c8.)] a4
     | e32[( f g8.)] e4-. d32[( e f8.)] d4-.
     | c4 g'8 g g32[( a bes8.)] g4
@@ -243,7 +243,7 @@ violinIFourthMov =  \relative a' {
   | <c, e c'>2. f'4
   | f8( e) e-. e-. e( d) d-. d-.
   | d( c) c4. b8( c d)
-  | d( c) c-. c-. c( bes!) bes-. bes-.
+  | d( c) c-. c-. c( bes) bes-. bes-.
   | bes( a) a4. g8 a bes
   | bes( a) a-. a-. a( g) g-. g-.
   | g( f) f4. g16 a bes c d e
@@ -276,7 +276,7 @@ violinIFourthMov =  \relative a' {
     \revert Flag.stroke-style
   }
   a4
-  | g( f!) e!8( f) g( f)
+  | g( f) e!8( f) g( f)
 
   % 160
   | f4 f f f

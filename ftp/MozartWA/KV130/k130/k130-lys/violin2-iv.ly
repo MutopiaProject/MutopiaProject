@@ -220,7 +220,7 @@ violinIIFourthMov =  \relative a' {
   | <g, e'>2. a'!4
   | a8( g) g-. g-. g( bes) bes-. bes-.
   | bes( a) a4. gis8( a bes!)
-  | bes( a) a-. a-. a( g!) g-. g-.
+  | bes( a) a-. a-. a( g) g-. g-.
   | g( f) f4-. f2:
   | f: f4: e:
   | c: es: d: bes':
