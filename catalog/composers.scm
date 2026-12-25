@@ -45,6 +45,7 @@
 (composer BlumenthalJ "J. Blumenthal" #:born 1829 #:died 1908)
 (composer BoismortierJBd "J. B. de Boismortier" #:born 1689 #:died 1755)
 (composer BortnianskyD "D. Bortniansky" #:born 1751 #:died 1825)
+(composer BoulangerL "Lili Boulanger" #:born 1893 #:died 1918)
 (composer BourgeoisL "L. Bourgeois" #:born (circa 1510) #:died 1560)
 (composer BradburyWB "W. B. Bradbury" #:born 1816 #:died 1868)
 (composer BrahmsJ "J. Brahms" #:born 1833 #:died 1897)
