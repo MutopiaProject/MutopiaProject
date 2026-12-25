@@ -124,7 +124,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       e8[-3-. d-2-. c]-1-. r e[-. d-. c]-. r
       b[-4-. a-3-. gis]-.-2 r b[-. a-. gis]-. r
