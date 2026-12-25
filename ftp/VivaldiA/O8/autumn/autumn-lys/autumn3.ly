@@ -195,7 +195,7 @@ ViolinoPrincipaleAutumnThree =  {
     } 	g16 r |
     % 90
     \times 2/3 {
-      e''16[ d32( c b a]	gis16[ fis e]) 	gis![( b! d]) |
+      e''16[ d32( c b a]	gis16[ fis e]) 	gis![( b d]) |
       c[ a e] 	c[ a e]
     } 	a16 r |
     \times 2/3 {
