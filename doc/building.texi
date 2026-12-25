@@ -78,12 +78,17 @@ Each directory directly under @file{ftp/} is the key of a composer in
 @file{catalog/composers.scm}, which gives the name that the scores print
 and the short name and the dates that the website shows, in the form
 that @file{catalog/schema.scm} describes.  A piece names its composer by
-that key in the @code{mutopiacomposer} field of its header.  For a piece
-whose files set no @code{composer} field, LilyPond includes
-@file{catalog/composers.ily} before each score, which gives each header
-the name from the catalog.  A piece that sets @code{composer}, as in the
-header of a @code{\bookpart}, keeps a header that it leaves without one,
-such as that of a cover page, as it is.
+that key in the @code{mutopiacomposer} field of its header.  A check
+fails the piece, even if it sets @code{composer}, when it reads a key
+that the catalog lacks for this field.  It reads most lines that set the
+field to @code{"@var{key}"} or @code{#"@var{key}"}, and the comment
+above the check in @file{build-aux/engrave-piece.sh} describes what it
+reads and its known limits.  For a piece whose files set no
+@code{composer} field, LilyPond includes @file{catalog/composers.ily}
+before each score, which gives each header the name from the catalog.  A
+piece that sets @code{composer}, as in the header of a @code{\bookpart},
+keeps a header that it leaves without one, such as that of a cover page,
+as it is.
 
 The fields whose names begin with @code{mutopia} serve the archive and
 the website, which reads them from the sources in the repository.  The

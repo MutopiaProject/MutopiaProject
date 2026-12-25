@@ -5,7 +5,6 @@
 
 \header {
   mutopiatitle = "Adeste Fideles"
-  mutopiacomposer = "J. F. Wade"
   mutopiapoet = "Traditional"
   mutopiainstrument = "Voice (SATB)"
   date = "18th Century"

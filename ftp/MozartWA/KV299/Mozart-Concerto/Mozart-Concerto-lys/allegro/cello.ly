@@ -10,7 +10,7 @@
   composer = "W. A. Mozart (1756-1791) "
   opus = "K. 299"
   instrument = "Violoncello"
-  mutopiacomposer= "Mozart W.A."
+  mutopiacomposer= "MozartWA"
   mutopiaopus = "K.299"
   mutopiainstrument = "Violoncello"
   source = "Breitkopf & Härtel (from complete works edition 1877-1883)"
