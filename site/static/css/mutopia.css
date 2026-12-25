@@ -4,11 +4,9 @@
    Links have the blue of the Modus themes, and the gray of the rules
    suits either scheme. */
 
+/* Text with no word alone on the last line of a paragraph */
 :root {
-  font:
-    14px / 1.4 Helvetica,
-    Arial,
-    sans-serif;
+  text-wrap: pretty;
 }
 
 /* One column in the middle of the window */
@@ -18,24 +16,30 @@ body {
   padding: 0.5em 1em;
 }
 
+/* Crossfade from page to page of the site, unless the reader asks the
+   browser for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
 a {
   color: light-dark(#3548cf, #79a8ff);
 }
 
-/* Headings and the name of the site in a book face, as on an engraved
-   title page */
+/* Headings in the normal weight, as on an engraved title page, with the
+   lines of a wrapped heading of even length */
 h1,
-h2,
-.brand {
-  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+h2 {
   font-weight: normal;
+  text-wrap: balance;
 }
 
 .brand {
   font-size: 1.5em;
 }
 
-body > header,
 h2 {
   border-bottom: 1px solid #8888;
 }
@@ -48,34 +52,37 @@ footer {
   text-wrap: balance;
 }
 
-body > header a {
-  margin-right: 1em;
+/* Header, which holds the floats at the right of its first line */
+body > header {
+  display: flow-root;
+  border-bottom: 1px solid #8888;
+
+  /* Links in the color of the text, each on one line, since Chinese text
+     can otherwise break between any two characters inside a link */
+  & a {
+    margin-right: 1em;
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  /* Menu beside the name of the site if it all fits, or else on the lines
+     below it */
+  & nav {
+    display: inline-block;
+  }
 }
 
-/* Links of the header, and the current category of the search, in the
-   color of the text */
-body > header a,
-[aria-current] {
-  color: inherit;
-  text-decoration: none;
-}
-
-[aria-current] {
-  font-weight: bold;
-}
-
-/* Menu beside the name of the site if it all fits, or else on the lines
-   below it */
-body > header nav {
-  display: inline-block;
-}
-
-/* Each link of the menu and each category of the search on one line,
-   since Chinese text can otherwise break between any two characters
-   inside a link */
-body > header nav a,
+/* Each category of the search on one line, as the links of the header */
 #search-categories a {
   white-space: nowrap;
+}
+
+/* Current section of the menu and current category of the search */
+[aria-current] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 /* Theme button at the right of the line of the name of the site */
@@ -84,48 +91,27 @@ body > header nav a,
 }
 
 /* Menu of the languages of a page beside the theme button, whose list
-   opens below it in the header, which grows to hold it, rather than over
-   the menu of the site */
+   opens below it, over the page */
 .languages {
   float: right;
   margin-right: 1em;
-}
+  position: relative;
 
-body > header {
-  display: flow-root;
-}
+  & ul {
+    position: absolute;
+    inset-inline-end: 0;
+    margin: 0;
+    padding: 0.25em 1em;
+    list-style: none;
+    border: 1px solid #8888;
+    background: Canvas;
+  }
 
-/* List of the languages kept in the layout while the menu is closed, so
-   that the menu has the same width open and closed and stays in place
-   when it opens */
-.languages:not([open])::details-content {
-  content-visibility: visible;
-  display: block;
-  height: 0;
-  overflow: hidden;
-  visibility: hidden;
-}
-
-.languages summary {
-  cursor: pointer;
-}
-
-.languages ul {
-  margin: 0;
-  padding: 0.25em 0;
-  list-style: none;
-  border: 1px solid #8888;
-}
-
-body > header .languages a {
-  display: block;
-  margin: 0;
-  padding: 0.25em 1em;
-  white-space: nowrap;
-}
-
-.meta {
-  opacity: 0.7;
+  /* Links of the list without the margin of the other links of the
+     header */
+  & a {
+    margin: 0;
+  }
 }
 
 /* Details of a piece, each term beside its description, which breaks a
@@ -167,10 +153,10 @@ fieldset:not([hidden]) {
       6em minmax(min(18em, 100% - 6.5em), 1fr)
     );
   gap: 0.3em 0.5em;
-}
 
-fieldset label {
-  display: contents;
+  & label {
+    display: contents;
+  }
 }
 
 /* Tables, such as the licenses of the scripts, aligned as the text */
