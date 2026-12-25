@@ -20,7 +20,7 @@ VioloncelloAutumnTwo =  {
     dis |
     ais ~ |
     ais (
-    a! ) |
+    a ) |
     g |
     gis ~ |
     gis (
