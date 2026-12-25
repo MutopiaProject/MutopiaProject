@@ -260,7 +260,7 @@ middled = \relative c' {
   s2.
   a'2.->
   s2.
-  <e'' a>4-.^\( <e a>-. <e a>-.\)
+  <e'' a>4-.\( <e a>-. <e a>-.\)
   <e a>2.
 }
 
