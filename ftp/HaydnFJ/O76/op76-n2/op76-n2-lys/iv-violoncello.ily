@@ -122,12 +122,12 @@ celloFourthMov =  \relative d' {
   | d'2 ~
   | d ~
   | d4. d8-.
-  | d4( e!8) fis-.
+  | d4( e8) fis-.
   | g( bes) cis-. d-.
   | fis,( a) cis-. d-.
   | g,( bes) cis-. d-.
-  | a( c!) cis-. d-.
-  | bes( c!) cis-. d-.
+  | a( c) cis-. d-.
+  | bes( c) cis-. d-.
 
 
   % 120

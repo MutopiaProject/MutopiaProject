@@ -203,7 +203,7 @@ violinIFirstMov =  \relative a' {
   | bes! a' g f e d c bes a g' f e d c bes a
   | gis8 d'4 f e d8
   | cis a'4 a a a8
-  | bes16( c! bes a) bes( c bes a) bes8-. bes-. r bes
+  | bes16( c bes a) bes( c bes a) bes8-. bes-. r bes
   | a16( bes a gis) a( bes a gis) a8-. a-. r a(
   | gis)-. gis-. r gis( g)-. g-. r g
   | f2 fis4.(\trill e16 fis)

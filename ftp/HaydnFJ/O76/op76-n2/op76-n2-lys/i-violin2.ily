@@ -50,7 +50,7 @@ violinIIFirstMov =  \relative a {
     | as2( des,)
     | es( g,)
     | as( f')
-    | g4( e!) c( g')
+    | g4( e) c( g')
 
     % 40
     | as4 as2 f4

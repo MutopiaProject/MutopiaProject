@@ -23,7 +23,7 @@ violinIFourthMov =  \relative a' {
     | e'-. e4 d16( f)
 
     % 10
-    | e8( g! bes! a)
+    | e8( g! bes a)
     | e-. e4 d16( f)
     | e8( g bes a)
     | d-. d-. d,16( e f d)
@@ -208,7 +208,7 @@ violinIFourthMov =  \relative a' {
   | gis-. gis-. gis16( a b gis)
   | a4\fermata a'8\noBeam\fermata a,,
   | e'-. e4 d16( f)
-  | e8( g bes! a)
+  | e8( g bes a)
   | e-. e4 d16( f)
 
 
