@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.26.0"
 \language "english"
 
 \header {
@@ -18,7 +18,7 @@
   maintainerWeb      = "http://www.musicwithknute.com/"
 
   footer = "Mutopia-2016/12/31-475"
-  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url #"http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url #"http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url #"http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
+  copyright = \markup {\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0) \right-column {\with-url "http://www.MutopiaProject.org" {\abs-fontsize #9  "Mutopia " \concat {\abs-fontsize #12 \with-color #white \char ##x01C0 \abs-fontsize #9 "Project "}}}\override #'(font-name . "DejaVu Sans, Bold") \override #'(baseline-skip . 0 ) \center-column {\abs-fontsize #11.9 \with-color #grey \bold {\char ##x01C0 \char ##x01C0 }}\override #'(font-name . "DejaVu Sans,sans-serif") \override #'(baseline-skip . 0) \column { \abs-fontsize #8 \concat {"Typeset using " \with-url "http://www.lilypond.org" "LilyPond " \char ##x00A9 " 2016 " "by " \maintainer " " \char ##x2014 " " \footer}\concat {\concat {\abs-fontsize #8 { \with-url "http://creativecommons.org/licenses/by-sa/4.0/" "Creative Commons Attribution ShareAlike 4.0 International License "\char ##x2014 " free to distribute, modify, and perform" }}\abs-fontsize #13 \with-color #white \char ##x01C0 }}}
   tagline = ##f
 }
 
@@ -85,7 +85,7 @@ upper = {
 
   | bf8 ( bf, ) d4 ( \sf bf,8 ) r
   | \clef treble <bf bf'>4 \sf <bf' bf''> \sf <bf'' bf'''> \sf
-  | R2. \fermataMarkup
+  | R2. \fermata
 
   \repeat volta 2 {
     | \acciaccatura s8 <gf'' bf'' f'''>4 \sf <gf'' bf'' ef'''>2 ~ \sf
@@ -102,7 +102,7 @@ upper = {
     | <ef' gf' df''>4 \sf <ef' gf' c''> \sf ~ q8 r
     | <cf' ef' af'>4 \sf <cf' ef' gf'> \sf ~ q8 r
     | r4 \acciaccatura cf'8 bf4 \clef bass \acciaccatura cf8 bf,4
-    | R2. \fermataMarkup
+    | R2. \fermata
   }
   \break
 
@@ -272,7 +272,7 @@ lower = {
 
   | bf,8 ( bf,, ) d,4 ( bf,,8 ) r
   | bf,4 bf \clef treble bf'
-  | R2. \fermataMarkup
+  | R2. \fermata
   \clef bass
 
   \repeat volta 2 {
@@ -290,7 +290,7 @@ lower = {
     | a,2.
     | gf2.
     | r4 \acciaccatura cf8 bf,4 \acciaccatura cf,8 bf,,4
-    | R2. \fermataMarkup
+    | R2. \fermata
   }
 
   | cf8 ( ef, d, cf bf, d, )
