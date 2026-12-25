@@ -41,6 +41,23 @@
   }
 }
 
+%% Custom staff groups in MIDI output
+\midi {
+  \context {
+    \Score
+    \accepts "StaffGroupNoBar"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBar
+    \accepts "StaffGroupNoBracket"
+  }
+  \context {
+    \StaffGroup
+    \name StaffGroupNoBracket
+  }
+}
+
 %% Paper size
 #(set-default-paper-size (if (*use-letter-paper*)
                              "letter"
