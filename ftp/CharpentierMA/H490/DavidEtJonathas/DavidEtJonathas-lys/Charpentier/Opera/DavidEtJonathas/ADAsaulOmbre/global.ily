@@ -8,6 +8,6 @@
   \tag #'didascalies {
     s1
     \once \override Staff.TextScript #'self-alignment-X = #RIGHT
-    s2^\markup \right-align \line \italic { Samuel disparaît }
+    s2^\markup \right-align \line { Samuel disparaît }
   }
 >> \bar "|."
