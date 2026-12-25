@@ -279,7 +279,7 @@ secondoDown =  {
     g8-3( b-2 d4-1) <d, d'>
     g8( b d4) <d, d'>
     g-1 d-2 b-4
-    g-5^^ b-4^^ d-2^^
+    g-5-^ b-4-^ d-2-^
     <g, g'>2.\fermata
     \bar "|."
   }
