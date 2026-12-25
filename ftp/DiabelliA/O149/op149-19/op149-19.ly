@@ -156,7 +156,6 @@ secondoUp =  {
   \key f \major
   \relative c'' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       \set Timing.measureLength = #(ly:make-moment 1 8)
       a8-5-.
