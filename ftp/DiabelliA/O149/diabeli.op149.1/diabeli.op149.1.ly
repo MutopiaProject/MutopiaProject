@@ -99,7 +99,6 @@ secondoUp =  {
   \clef bass
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       <g e'-4 g>2   <g b-2 g'>
       <g c-2 g'>    <g e'-4 g>
@@ -178,7 +177,6 @@ secondoDown =  {
     \alternative {
       { c-.-3 g'-.-1 e-.-2 c-.-3 }
       {
-        \set fingeringOrientations = #'(left)
         <c-5 c'-1>1
       }
     }
