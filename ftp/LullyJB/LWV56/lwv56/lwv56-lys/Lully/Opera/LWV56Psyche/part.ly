@@ -28,13 +28,6 @@
 
 \include "italiano.ly"
 \include "common/common18.ily"
-\layout {
-  \context {
-    \Score
-    \override VerticalAlignment #'max-stretch = ##f
-  }
-}
-
 \include "Lully/Opera/LWV56Psyche/personnages.ily"
 \include "Lully/Opera/LWV56Psyche/part-specs.ily"
 \setPart #(symbol->string (ly:get-option 'part))
