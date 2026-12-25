@@ -44,7 +44,7 @@ top =  \relative c' {
     r16 as, ces <fes fes,> r16 <es es,> r16 <es es,> |
     r16 as, ces <fes fes,> r16 <es es,> r8 |
     \change Staff = "down"
-    \stemUp r16^\p as,,,-( ces as'-) r as-( ces as'-) \stemNeutral |
+    \voiceOne r16^\p as,,,-( ces as'-) r as-( ces as'-) \oneVoice |
     \change Staff = "up"
     r16 as-( ces as'-) r as-( ces as'-) |
     <as as,>8-\mf \< <as as,> <as as,> <as as,>16 <as as,> ~ |
@@ -89,7 +89,7 @@ top =  \relative c' {
   r16 as, ces <fes fes,> r16 <es es,> r16 <es es,> |
   r16 as, ces <fes fes,> r16 <es es,> r8 |
   \change Staff = "down"
-  \stemUp r16^\p as,,,-( ces as'-) r as-( ces as'-) \stemNeutral |
+  \voiceOne r16^\p as,,,-( ces as'-) r as-( ces as'-) \oneVoice |
   \change Staff = "up"
   r16 as-( ces as'-) r as-( ces as'-) |
   <as as,>8-\mf \< <as as,> <as as,> <as as,>16 <as as,> ~ |
