@@ -55,8 +55,7 @@ partFourRHnotes =  \relative f' {
     >> |
     <<
       { e'4~ e16 ds e8 } \\
-      %% [mils] Want to shift this rest a little to the right.
-      { b16\rest b( a gs)~ gs8 <gs e> } \\
+      { r16 b( a gs)~ gs8 <gs e> } \\
       { \stemDown e4. s8 }
     >> |
     <e a e'>4~ <e a e'>8 <e bf>\mp\fermata |
