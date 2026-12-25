@@ -97,7 +97,7 @@ primoUp =  {
     d4 r8 g-5 f[( ees d c])
 
     % line 7
-    g'4(-5 ees8[-3 c])-1 g'4( ees8[ c]
+    g'4(-5 ees8[-3 c])-1 g'4( ees8[ c])
     g'2.\fermata  e8[(-3 f])
     g4.(-5 e8-3 c4)-1-. c-.
     d4.( e8 d4) d8(-2 e)
@@ -182,7 +182,7 @@ primoDown =  {
     d4 r8 g-1 f[( ees d c])
 
     % line 7
-    g'4(-1 ees8[-3 c])-5 g'4( ees8[ c]
+    g'4(-1 ees8[-3 c])-5 g'4( ees8[ c])
     g'2.\fermata  e8[(-3 f])
     g4.(-1 e8-3 c4)-5-. c-.
     d4.( e8 d4) d8(-4 e)
