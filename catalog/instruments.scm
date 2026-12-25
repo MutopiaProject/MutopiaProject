@@ -20,6 +20,7 @@
 (instrument Guitar "Guitar" #:spellings '("Guitare"))
 (instrument Lute "Lute" #:spellings '("Theorbo" "Vihuela"))
 (instrument Mandolin "Mandolin")
+(instrument Ukulele "Ukulele")
 (instrument Harp "Harp")
 (instrument Koto "Koto")
 (instrument Shamisen "Shamisen")
