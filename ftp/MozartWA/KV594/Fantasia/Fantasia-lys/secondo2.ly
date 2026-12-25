@@ -51,7 +51,7 @@ secondoRightii = {
       g16 a! g a b a b g as b as b c b c as |
       as\f b as b c b c as f as ges f es ges f es|
       f as ges as f as g f g b as g f as g f | g b as b g b as g as c b as g b as g |
-      as8 r <<f es>> r <<f d>> r <<f as>> r \clef F | c,,16( f a! f c4) r2 |
+      as8 r <<f es>> r <<f d>> r <<f as>> r \clef F | c,,16( f a f c4) r2 |
       c16( f a f c4) r2 | h'2( c4 des) | r16 c,( d e f g a b! c8 d! e f) |
       <<b,1\startTrillSpan {s2. s8..\stopTrillSpan \grace{a32([ b]}}>> |
       a8) r \clef G <<a' f>> r <<f g>> r <<g e>> r |

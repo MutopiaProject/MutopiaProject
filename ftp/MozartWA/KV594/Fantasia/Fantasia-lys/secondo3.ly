@@ -3,7 +3,7 @@
 
 secondoOutroiii = {
   f8)( a c f c a |
-  f) b( des! f des b | f) a( c f c a | f) b( des f des b | f2.) | f2.~ |
+  f) b( des f des b | f) a( c f c a | f) b( des f des b | f2.) | f2.~ |
   f8 e( f c f c | f)
 }
 
@@ -16,7 +16,7 @@ secondoRightiii = {
     \mark \default
     r r <<{g\fp( as b as g as g f g e)}{e f g f e f es d e c}>> | c <<h2 f'~>> |
     <<c8 f>> r r4 c4~ | c8 es!( des! c b as \clef F | g2.) | g2( b4 | as2 b4) |
-    r8 c,( des! es f ges | f) g!( as b c des | d) d,( c2)( |
+    r8 c,( des es f ges | f) g!( as b c des | d) d,( c2)( |
     %% MARK H
     \mark \default
     \secondoOutroiii r8 f r f r | f2 r4 \bar "||"
