@@ -210,7 +210,7 @@ tenor = \relative do, {
   |%19 tenor
   do-4-1 ~ do-5
   |%20
-  s2.  \hd mib8.-3 mib16-3
+  s2.  \stemDown mib8.-3 mib16-3
   |%21
   sol4-1 ~sol8. sol16  \times 2/3 { mib-3 [fa-2 sol-1] } \times 2/3 {  do,-4 [re-3 mib-2] }  sol,-5 [do-1]  \times 2/3 { mib-3 fa-2 sol-1 }
   |%22
@@ -221,7 +221,7 @@ tenor = \relative do, {
   |%24
   s1
   |%25
-  do4 r4 r16 \hd fa16-1 mi-2 do-4   fa4-1~
+  do4 r4 r16 \stemDown fa16-1 mi-2 do-4   fa4-1~
   |%26
   fa16 fa-1 mi-2 do-4   fa4-1~  fa16 fa-1 mi?-2 do-4   fa4-1~
   |%27 tenor
