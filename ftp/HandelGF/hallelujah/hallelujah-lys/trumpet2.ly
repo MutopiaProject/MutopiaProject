@@ -8,7 +8,6 @@ TrumpetIInotes = \relative c {
   \time 4/4
 
 
-  \stemDown
 
   R1 * 13|
   r2 r4 r8 a''16 a |
