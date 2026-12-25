@@ -514,7 +514,7 @@ topsecondary =  \relative c' {
   <<
     { \tieDown \stemUp s8 s32*3 \moveTie #'(0 . 0.5) ais32 ~ \blank ais4 s8 s32*3 \unblank ais'32 ~ \blank ais4 } \\
     { \tieDown \stemUp s8 s32*2 \tieHeadGap #1.2 \moveTie #'(0.4 . 0.6) fisis,16 ~ \blank fisis4 s8 s32*2 \unblank fisis'16 ~ \blank fisis4 } \\
-    { \tieDown \stemUp s8 s32 \tieHeadGap #0.75 \moveTie #'(0 . 0.4) e,16. ~ \blank e4 s8 s32 \unblank e'16. ~ \blank e4 } \\
+    { \stemUp s8 s32 \tieHeadGap #0.75 \moveTie #'(0 . 0.4) e,16. ~ \blank e4 s8 s32 \unblank e'16. ~ \blank e4 } \\
     { \tieDown \stemUp s8 \moveTie #'(0 . -0.6) cis,8 ~ \blank cis4 s8 \unblank cis'8 ~ \blank cis4 }
   >>
 
@@ -810,7 +810,7 @@ bottom =  \relative c {
   \moveFingering #'(0 . -2) cis,-4 gis' cis, gis' cis, gis' cis, gis' b,!_5 cis b_2 cis b cis b cis |
   a_3 cis a cis a cis a cis eis, cis' eis,_5 cis' eis, cis' eis, cis' |			%177
 
-  \tieDown <fis, cis fis,>1 ~ |
+  <fis, cis fis,>1 ~ |
   <fis cis fis,> |
   <fis d fis,> ~ |
   <fis d fis,> |										%181
@@ -851,7 +851,7 @@ bottomsecondary =  \relative c {
   s4
 
   <<
-    { \tieDown \stemUp s8 s32*3 \moveTie #'(0 . 0) \tieHeadGap #0.7 e,32 ~ \blank e4 s8 s32*3 \unblank \tieHeadGap #2 \moveTie #'(-1.25 . 0) e'32 ~ \blank e4 s2. } \\
+    { \stemUp s8 s32*3 \moveTie #'(0 . 0) \tieHeadGap #0.7 e,32 ~ \blank e4 s8 s32*3 \unblank \tieHeadGap #2 \moveTie #'(-1.25 . 0) e'32 ~ \blank e4 s2. } \\
     { \tieDown \stemUp s8 s32*2 \moveTie #'(-0.4 . 0) \tieHeadGap #0.7 cis,16 ~ \blank cis4 s8 s32*2 \unblank \tieHeadGap #2.1 \moveTie #'(-1.75 . 0.2) cis'16 ~ \blank cis4 s2. } \\
     { \tieDown \stemUp s8 s32 \slurDown \moveTie #'(-0.4 . 0) \tieHeadGap #0.7 ais,16. ~ \blank ais4 s8 s32 \unblank \tieHeadGap #2 \moveTie #'(-1.4 . 0) ais'16. ~ \blank ais4 s2. } \\
     { \tieDown \stemUp s8 fisis,8 ~ \blank fisis4 s8 \unblank fisis'8 ~ \blank fisis4 s2. }
@@ -860,7 +860,7 @@ bottomsecondary =  \relative c {
   s4
 
   <<
-    { \tieDown \stemUp s8 s32*3 \unblank dis32 ~ \blank dis4 s8 s32*3 \unblank \tieHeadGap #1.5 \moveTie #'(-0.85 . 0.3) dis'32 ~ } \\
+    { \stemUp s8 s32*3 \unblank dis32 ~ \blank dis4 s8 s32*3 \unblank \tieHeadGap #1.5 \moveTie #'(-0.85 . 0.3) dis'32 ~ } \\
     { \tieDown \stemUp s8 s32*2 \unblank \moveTie #'(-0.1 . 0) \tieHeadGap #1 bis,16 ~ \blank bis4 s8 s32*2 \unblank \tieHeadGap #0.75 \moveTie #'(-0.6 . 0.5) bis'16 ~ } \\
     { \tieDown \stemUp s8 s32 \unblank \moveTie #'(-0.15 . 0) \tieHeadGap #0.8 a,16. ~ \blank a4 s8 s32 \unblank \moveTie #'(-0.2 . 0)  a'16. ~ } \\
     { \tieDown \stemUp s8 \unblank fis,8 ~ \blank fis4 s8 \unblank fis'8 ~ }
