@@ -47,7 +47,6 @@
   line-width = 192\mm
   top-markup-spacing.basic-distance = #6 %-dist. from bottom of top margin to the first markup/title
   markup-system-spacing.basic-distance = #7 %-dist. from header/title to first system
-  system-system-spacing.basic-distance = #15
   top-system-spacing.basic-distance = #12 %-dist. from top margin to system in pages with no titles
 }
 
@@ -111,10 +110,6 @@ theScore =  {
   { \theScore }
   \layout{
     \context { \Staff \RemoveEmptyStaves } % Need to keep the dynamic stave alive, though.
-    \context {
-      \PianoStaff
-      \override StaffGrouper.staff-staff-spacing.minimum-distance = #12
-    }
   }
 }
 
