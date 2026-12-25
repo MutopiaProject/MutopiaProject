@@ -23,8 +23,6 @@
 }
 
 \paper {
-  % add space between composer and the first staff
-  markup-system-spacing #'padding = #4
   ragged-bottom = ##t
 }
 \layout {
