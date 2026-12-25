@@ -117,7 +117,6 @@ secondoAllegrettoUp =  {
   \key f \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       r8 <a-1 c-2 f-5> r <a c f> r <a c f>
       r8 <g-1 bes-2 c-3 e-5>8[ <g bes c e> <g bes c e> ] r <g bes c e>
@@ -304,7 +303,6 @@ secondoTrioUp =  {
   \key aes \major
   \relative c {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       r8 <f-1 aes-3 c-5>16 <f aes c> <f aes c>8 <f aes c> r <f aes c>
       r8 <g-2 bes-4 c-5>16 <g bes c> <g bes c>8 <g bes c> r <g bes c>
@@ -348,7 +346,6 @@ secondoTrioDown =  {
       aes-2 ees-4 ees4(-> aes8) r
     }
     \repeat volta 2 {
-      \set fingeringOrientations = #'(left)
       << { e8[-5 <bes'-2 c-1> <bes c> <bes c>8] e,[ <bes' c>8] } \\ { e,2 e4 } >>
       << { f8[-5 <aes-3 c-1> <aes c> <aes c>8] f[ <aes c>8] } \\ { f2 f4 } >>
       << { e8[-5 <bes'-2 c-1> <bes c> <bes c>8] e,[ <bes' c>8] } \\ { e,2 e4 } >>
