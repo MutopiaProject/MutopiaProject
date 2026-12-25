@@ -54,7 +54,6 @@
 
   between-system-space = 12 \mm
 
-  ragged-bottom = ##t
   ragged-last-bottom = ##t
   annotate-spacing = #(*write-tweaks*)
   \include "common/titling.ily"
