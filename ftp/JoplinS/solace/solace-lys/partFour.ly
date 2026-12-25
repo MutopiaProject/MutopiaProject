@@ -85,7 +85,6 @@ partFourRHnotes =  \relative f' {
       { d'16 c8 bf16~ <bf e, d>8 <a e c> } \\
       {
         <a f>8. <e d>16~
-        \once\override NoteColumn.force-hshift = #1
         \ohs \tieNeutral<e d>8 s8
       }
     >> |
