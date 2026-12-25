@@ -237,6 +237,7 @@
 (composer NicolaiP "P. Nicolai")
 (composer NielsenCA "C. A. Nielsen" #:born 1865 #:died 1931)
 (composer OlsonJJ "Jeffrey Olson" #:born 1947 #:living #t)
+(composer OziE "Étienne Ozi" #:born 1754 #:died 1813)
 (composer PachelbelJ "J. Pachelbel" #:born 1653 #:died 1706)
 (composer PaganiniN "N. Paganini" #:born 1782 #:died 1840)
 (composer PapezikR "R. Papezik" #:born 1974 #:living #t)
