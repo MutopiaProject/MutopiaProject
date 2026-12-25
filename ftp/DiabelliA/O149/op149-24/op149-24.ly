@@ -53,7 +53,6 @@ primoUp =  {
     \override Score.OttavaBracket   #'padding = #2
     \ottava #1
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       \set Timing.measureLength = #(ly:make-moment 1 4)
       e8.(-5 c16)-3
@@ -160,7 +159,6 @@ secondoUp =  {
   \key c \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       \set Timing.measureLength = #(ly:make-moment 1 4)
       r4
