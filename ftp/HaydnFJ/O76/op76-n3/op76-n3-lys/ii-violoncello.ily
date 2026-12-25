@@ -112,7 +112,7 @@ celloSecondMov =  \relative g {
   | a) e'8( d cis4 c)
   | b( c d) d,
   | g r r2
-  | r ais8( b c! gis)
+  | r ais8( b c gis)
   | a!( dis, e d) cis( a c d,)
   | b'( gis a c) d2
 

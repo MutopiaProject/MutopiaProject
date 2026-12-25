@@ -155,7 +155,7 @@ violinIIFirstMov =  \relative d'' {
     | c4 r8 \acciaccatura f16 e( d32 e) d8 b b b
     | c8[ g] a c4 e,8[ f d]
     | c2 fis'4.\fermata r8\fermata
-    | <g,, f'!>2 <d'' f>4.\fermata e8-.\p
+    | <g,, f'>2 <d'' f>4.\fermata e8-.\p
     | c4-. r8 d-. g,4-. r8 c-.
 
     % 110

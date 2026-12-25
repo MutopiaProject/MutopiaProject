@@ -12,7 +12,7 @@ celloThirdMov =  \relative c' {
     | c2 r4
     | r r a'
     | gis( a c)
-    | fis,( g!) b-.
+    | fis,( g) b-.
     | c( b c)
 
     % 10
@@ -60,7 +60,7 @@ celloThirdMov =  \relative c' {
     | a,2 r4
     | r r d
     | cis( d f)
-    | b,( c!) e,
+    | b,( c) e,
     | f( e f)
     | g( f d)
     | g2.

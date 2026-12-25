@@ -56,7 +56,7 @@ violaFourthMov =  \relative es' {
     | es-. es( f g)
     | as-. c,( d e)
     | f1( ~
-    | f2 es!4 d)
+    | f2 es4 d)
     | es2.( c4
     | bes2. as4)
     | <es g>-.\f r as-. r

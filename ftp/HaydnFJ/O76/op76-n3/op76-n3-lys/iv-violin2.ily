@@ -56,7 +56,7 @@ violinIIFourthMov =  \relative es' {
     | as1( ~
     | as2 g4 f)
     | es( des c) f ~
-    | f es2( d!4)
+    | f es2( d4)
     | <es bes' g'>4-.\f r <as, d> r
     | <g es'>-. r r2
     | <f' c'>4-. r <f es'>-. r
@@ -204,7 +204,7 @@ violinIIFourthMov =  \relative es' {
 
   % 160
   | bes2( a4) r
-  | f2( e!4) r
+  | f2( e4) r
   | f2( e8)-. g-. e-. g-.
   | f-. g-. f-. g-. e-. g-. e-. g-.
   | f-. g-. f-. g-. e-. g-. e-. g-.

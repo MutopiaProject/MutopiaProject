@@ -118,13 +118,13 @@ violaSecondMov =  \relative g {
   | e( fis g fis) e4 d ~
   | d8 g4 e'8 b4-\( \acciaccatura d8 c4-\)
   | b4 r e4. d8 ~
-  | d c4 b8 ais( b c! gis)
+  | d c4 b8 ais( b c gis)
   | a!( dis, e fis) g g( fis a)
   | g( b e, c') d,( g fis) fis
 
   % 100
   | << { g8 s4. } \\ { g,8( b d e) } >> f( e f b,)
-  | c(\pp d e fis!) g( fis g f)
+  | c(\pp d e fis) g( fis g f)
   | e4 d c8 <c es>(-. <c es>-. <c es>-.)
   | << { es1\fermata } { c1 } { s2-\< s4-\!-\> s4-\! } >>
   | <b d>1\fermata\pp

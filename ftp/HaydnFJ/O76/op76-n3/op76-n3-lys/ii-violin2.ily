@@ -137,10 +137,10 @@ violinIISecondMov =  \relative b {
   | a d,( g fis e g fis e)
   | fis2 g8( a b) d ~
   | d c4 b8 e,( fis g gis)
-  | a4( g!2) fis8( g16 a)
+  | a4( g2) fis8( g16 a)
   | g4 e8( a) g4( fis)
   | g r b8( c ais b)
-  | gis( a! fis g) g4.( f8)
+  | gis( a fis g) g4.( f8)
   | e( fis g fis) e4 d ~
 
   % 100
