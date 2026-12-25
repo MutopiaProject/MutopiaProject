@@ -45,13 +45,13 @@ upperAllegroMolto = \relative c' {
   \barNumberCheck #136
   | << { a8-^ [ \sf d bf-^ \sf ef ] } \\ { a,8 r bf r } >>
   | \acciaccatura { f'''8 } <e c e,>8 \ff r
-  \acciaccatura { \slurUp ef8 } <df af f> r
-  | \acciaccatura { \slurUp d8 } <c fs, d>8 r
-  \acciaccatura { \slurUp c8 } <bf g bf,> r
-  | \acciaccatura { \slurUp f8 } <e c e,>8 r
-  \acciaccatura { \slurUp ef8 } <df af f> r
-  | \acciaccatura { \slurUp d8 } <c fs, d>8 r
-  \acciaccatura { \slurUp c8 } <bf g bf,> r
+  \acciaccatura { ef8 } <df af f> r
+  | \acciaccatura { d8 } <c fs, d>8 r
+  \acciaccatura { c8 } <bf g bf,> r
+  | \acciaccatura { f8 } <e c e,>8 r
+  \acciaccatura { ef8 } <df af f> r
+  | \acciaccatura { d8 } <c fs, d>8 r
+  \acciaccatura { c8 } <bf g bf,> r
   | << { g,8 [ c af-^ \sf df ] } \\ { s4 af8 r } >>
   | << { a8 [ d bf-^ \sf ef ] } \\ { s4 bf8 r } >>
   | << { g8 [ c af-^ \sf df ] } \\ { s4 af8 r } >>
