@@ -3695,7 +3695,6 @@ rechts = \context Staff \relative c'{
 links =  \context Staff \relative c{
   \context Voice = "links"
   { \override NoteColumn #'force-hshift = #0 }
-  \tieDown
   #(Tie 0 -.3 #t)
   <c, c'>1 ~                                       % TAKT  1
   <c c'>                                           % TAKT  2
