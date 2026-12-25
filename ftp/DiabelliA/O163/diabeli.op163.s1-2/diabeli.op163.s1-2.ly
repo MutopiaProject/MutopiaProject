@@ -492,7 +492,6 @@ secondoDown =  {
     }
   }
   \header {
-    breakbefore = ##t
     title = "JUGENDFREUDEN."
     subtitle = "Sechs Sonatinen."
     subsubtitle = "I"
