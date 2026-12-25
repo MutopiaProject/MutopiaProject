@@ -151,9 +151,9 @@ guitaronemelody =  \relative c''' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 57
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> f8
   d2 ~ d8 r r4
   % 61
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -263,9 +263,9 @@ guitartwomelody =  \relative c'' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 9
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> f8
   d2 ~ d8 r r4
   % 13
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -406,9 +406,9 @@ guitartwomelody =  \relative c'' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 97
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> f8
   d2 ~ d8 r r4
   % 101
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
@@ -468,9 +468,9 @@ guitarthreemelody =  \relative c' {
   <c a e>2 ~ <c a e>8 <e b e,>4.->
   a,,8 r bes''4 bes-> a
   % 25
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> g8
-  \times 2/3 {  f8[ g f] }  d8[ dis] e a4-> f8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> g8
+  \times 2/3 {  f8 g f }  d8 dis e a4-> f8
   d2 ~ d8 r r4
   % 29
   <d gis,>4 <d gis,> <d gis,>8 <d gis,>4 <d gis>8 ~
