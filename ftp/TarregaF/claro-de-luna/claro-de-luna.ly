@@ -107,7 +107,7 @@ dotSpan = \override DynamicTextSpanner.style = #'dotted-line
 upperVoice = \transpose c c' {
   \voiceOne
   \mark \markup{ \smaller "6.ª en Re."}
-  \slurDown \tieDown
+  \tieDown
   \hideTupletNumber
   \hideTupletBracket
   \stringRight
