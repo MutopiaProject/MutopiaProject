@@ -56,7 +56,7 @@ upper = \relative c' {
   | q _\pdim
   |
   <<
-    { \forceShiftBack as2. ( _\ffsf | b2. _\pdim ) }
+    { as2. ( _\ffsf | b2. _\pdim ) }
     \\
     { \forceShiftOff <g _~ fs' ^~ >2. | q2. }
   >>
