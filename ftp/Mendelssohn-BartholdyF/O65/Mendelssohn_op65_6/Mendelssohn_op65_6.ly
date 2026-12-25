@@ -294,7 +294,6 @@ basse =    \relative do {
   \global
   \fd
   \slurDown
-  \tieDown
   \partial 8
   \clef "bass"
   fad8-2-4
