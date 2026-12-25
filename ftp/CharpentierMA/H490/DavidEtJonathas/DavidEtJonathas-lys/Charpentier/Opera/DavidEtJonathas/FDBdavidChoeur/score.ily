@@ -18,7 +18,7 @@
           \global \clef "dessus"
           {
             \includeNotes "dessus-af2"
-            \break s1.*8 \break
+            \break s1.*8
             \includeNotes "dessus-e2" \break
           }
         >>
