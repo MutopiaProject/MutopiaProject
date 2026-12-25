@@ -65,7 +65,7 @@ celloThirdMov =  \relative d, {
   \repeat volta 2 {
     | R2.
     | r4 r d''-._\markup { \dynamic p \italic { cresc. } }
-    ^\markup { \italic { sempre stacc. } }
+    -\markup { \italic { sempre stacc. } }
     | d-. d-. d-.
     | d-. d-. d,-.\f
     | d-. d-. d-.
