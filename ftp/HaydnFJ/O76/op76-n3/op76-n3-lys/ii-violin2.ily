@@ -89,7 +89,7 @@ violinIISecondMov =  \relative b {
   % 60
   | b r
 
-  \bar "||" \break
+  \bar "||"
   % Var. III
 
   r2

@@ -67,7 +67,7 @@ celloSecondMov =  \relative g {
   % 60
   | g4 g,
 
-  \bar "||" \break
+  \bar "||"
   % Var. III
 
   r2

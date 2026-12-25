@@ -88,7 +88,7 @@ violinISecondMov =  \relative g' {
   % 60
   | g4 r
 
-  \bar "||" \break
+  \bar "||"
   % Var. III
 
   r8 e( b cis)

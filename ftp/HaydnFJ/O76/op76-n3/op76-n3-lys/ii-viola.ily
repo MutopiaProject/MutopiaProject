@@ -67,7 +67,7 @@ violaSecondMov =  \relative g {
   % 60
   | g4 r
 
-  \bar "||" \break
+  \bar "||"
   % Var. III
 
   g'4.( a8)
