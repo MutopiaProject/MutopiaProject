@@ -448,7 +448,7 @@ LHone = \relative c, {
   d,4.-- a'8-. d,4.-- s8 |
 
   % page 3
-  s1 | s2. \md \slurUp r8 a''=16(
+  s1 | s2. \md r8 a''=16(
   c ~ |
   <fis, c' d>2--) s | s2. r8 a16( c |
   <b d>2--) s | s1 \mg |
