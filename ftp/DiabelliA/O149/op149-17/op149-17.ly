@@ -173,7 +173,6 @@ secondoUp =  {
   \key d \major
   \relative c' {
     \accidentalStyle "modern"
-    \set fingeringOrientations = #'(left)
     \repeat volta 2 {
       <d-1 fis-3>8[-. a'-5-. <d, fis>-. a']-.
       <d, fis>[-. a' <d, fis>-. a']-.
