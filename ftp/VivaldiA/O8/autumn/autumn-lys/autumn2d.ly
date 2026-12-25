@@ -14,7 +14,7 @@ VioloncelloAutumnTwo =  {
     cis2. ~ |
     cis2. ~ |
     cis2. (
-    c!2. ) |
+    c2. ) |
     d2. (
     dis2. ) ~ |
     dis |
@@ -24,7 +24,7 @@ VioloncelloAutumnTwo =  {
     g |
     gis ~ |
     gis (
-    g! )|
+    g )|
     f |
     e ~ |
     e |
