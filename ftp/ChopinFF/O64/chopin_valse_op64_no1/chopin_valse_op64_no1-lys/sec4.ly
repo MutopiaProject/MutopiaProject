@@ -188,10 +188,10 @@ secFourRHnotes =  \relative af' {
   % 122 - 125
   \tiny
   \tuplet 24/18 {
-    ef8[ df c bf af gf f ef
+    ef8 df c bf af gf f ef
     \ottava #0
     df c bf af gf f
-    ef df c bf a\!\< c bf f gf c,\!]
+    ef df c bf a\!\< c bf f gf c,\!
   } |
   \normalsize
   df2) r4 |
