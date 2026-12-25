@@ -50,7 +50,7 @@
 
 \score{
   {
-    \applyMusic #unfold-repeats
+    \unfoldRepeats
     <<
       \new Staff = Dessus
       <<

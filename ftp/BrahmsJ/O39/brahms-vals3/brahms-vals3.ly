@@ -121,8 +121,8 @@ SoloXguitarA = <<
 }
 \score {
   <<
-    \applyMusic #unfold-repeats \SoloXguitarAVoiceA
-    \applyMusic #unfold-repeats \SoloXguitarAVoiceB
+    \unfoldRepeats \SoloXguitarAVoiceA
+    \unfoldRepeats \SoloXguitarAVoiceB
   >>
   \midi {
     \tempo 4 = 120

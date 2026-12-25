@@ -69,7 +69,7 @@ scoreAll =  {
 {
 
   {
-    \applyMusic #unfold-repeats
+    \unfoldRepeats
     \scoreAll
   }
   \midi {
