@@ -136,7 +136,6 @@ secondoUp =  {
       << { <d f-5>4( <c e-4>8) } \\ { g4.} >> c8([-2 <b-1 d-3> <bes-2 e-4>)]
     }
     \repeat volta 2 {
-      \set fingeringOrientations = #'(left)
       <a-1 e'-5>8( g-2 e-1 g-2 e g)
       f(-1 a-2 d-5 a-2 <f d'> a)
       <a-2 ees'-5>( f <a ees'> f <a ees'> f)
