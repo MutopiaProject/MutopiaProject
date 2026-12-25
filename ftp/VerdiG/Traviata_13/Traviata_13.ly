@@ -611,7 +611,7 @@ lower = \relative c {
   R1 |
   <aes des fes>1 ~ | % 9.3 - 187
   <aes des fes> |
-  <aes b d f!> ~ |
+  <aes b d f> ~ |
   <aes b d f> |
   \repeat "tremolo" 4 <aes ees c aes>8 \repeat "tremolo" 4 <aes ees c aes>8  | % 9.4 - 191
   \repeat "tremolo" 4 <aes ees c aes>8 \repeat "tremolo" 4 <aes ees c aes>8  |
