@@ -149,7 +149,7 @@ celloFourthMov =  \relative bes, {
   | R1
   | r8 es'[( d c)] b4-! r
   | R1
-  | r8 a[( bes! c)] d4-! r
+  | r8 a[( bes c)] d4-! r
   | r d( c) r
 
   % 120

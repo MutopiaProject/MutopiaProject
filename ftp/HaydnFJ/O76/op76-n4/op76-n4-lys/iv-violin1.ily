@@ -128,7 +128,7 @@ violinIFourthMov =  \relative f'' {
   | \acciaccatura g8 f4( es8 d) c4 d\fz-!
 
   % 90
-  | e8( f g a!) bes4-! e,-!
+  | e8( f g a) bes4-! e,-!
   | f\trill e f\trill e
   | f\trill e f a,8-. bes-.
   | c( a) c-. d-. es!( c) es-. f-.

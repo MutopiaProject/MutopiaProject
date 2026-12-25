@@ -21,7 +21,7 @@ violinISecondMov =  \relative es' {
   | as4( g f8) f'
   | es4( d2)\trill
   | es4 des,,4..(\trill c32 des)
-  | c8 c' ~ c16 b( d! c f es c as)
+  | c8 c' ~ c16 b( d c f es c as)
   | g( as a bes) as,4..( g32 as)
   | g4r r
   | c'(\p b c)
@@ -60,7 +60,7 @@ violinISecondMov =  \relative es' {
   | es4( d8)-. r \tuplet 3/2 { a16[( bes b c des d)] }
   | es4( d es)
   | f-\< << { ges2\fermata } { s4-\!-\> s4-\! } >>
-  | as4( g! as)
+  | as4( g as)
   | bes-\< << { ces2\fermata } { s4-\!-\> s4-\! } >>
   | ces4( bes ces)
 
@@ -101,7 +101,7 @@ violinISecondMov =  \relative es' {
   | a4 bes2\fz
   | b4 c4.( bes8)
   | a2( bes4)
-  | g2( as!4)
+  | g2( as4)
 
   % 60
   | as2( g4)

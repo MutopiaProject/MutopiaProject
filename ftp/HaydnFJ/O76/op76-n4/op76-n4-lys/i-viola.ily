@@ -106,7 +106,7 @@ violaFirstMov =  \relative f {
   | bes1
   | \repeat unfold 2 { d16-. d'( cis d) fis,-. d'-. e,-. d'-. }
   | d,1 ~
-  | d8 r d16( es! d c) bes8 r d16( es d c)
+  | d8 r d16( es d c) bes8 r d16( es d c)
   | bes4 <as f'>2 f'4
   | g8-. r es-! f-! g-! r es-! f-!
   | g1(
@@ -166,7 +166,7 @@ violaFirstMov =  \relative f {
   % 130
   | c1
   | bes!4 r des4.\fz c8\p
-  | bes( a! bes c) des4.\fz c8\p
+  | bes( a bes c) des4.\fz c8\p
   | bes( a bes as) ges\fz bes4 as8\p
   | ges( f ges as) bes2
   | a!8-!\f r a-! bes-! c-! r c-! r

@@ -58,7 +58,7 @@ violinIFirstMov =  \relative e' {
     | \repeat unfold 2 { as4.\fz g8\p f( e f g) }
     | as8\fz as4 ges8\p f( es! des es)
     | f8\fz f4 es8\p des( c bes c)
-    | des\fz des4 c8\p bes( a! bes a)
+    | des\fz des4 c8\p bes( a bes a)
     | bes2(\< b)
 
     % 50

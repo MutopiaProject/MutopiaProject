@@ -71,7 +71,7 @@ violinIISecondMov =  \relative bes {
   | es'4(\p d es)
   | f( g) r
   | r ges,(\fz f)
-  | r as(\fz g!)
+  | r as(\fz g)
   | r4 bes8.( as16 g8 c)
   | \tuplet 3/2 {
     c16[( es f) a-. f-. es]-.

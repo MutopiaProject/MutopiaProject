@@ -162,7 +162,7 @@ celloFirstMov =  \relative bes, {
   | bes4 r r2
   | R1
   | r2 ges4.\fz f8\p
-  | es( d! es f) ges2
+  | es( d es f) ges2
   | f8-.\f f'-. r f f, f' f, f'
   | \repeat unfold 2 { f, f' r f f, f' f, f' }
   | f,1 ~
