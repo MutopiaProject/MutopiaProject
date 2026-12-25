@@ -262,7 +262,6 @@ secondoUp =  {
     r g-1([ <c-3 e-5> g)]
     r a-1([ <c-3 e-5> a)]
 
-    \set fingeringOrientations = #'(left)
     r <a-1 c-2 d-4> r <a c d>
     r <g-1 c-3 e-5> r <g c e>
     r <g-1 b-2 f'-5> r <g b f'>
