@@ -2,7 +2,6 @@
   \new StaffGroup <<
     \new Staff <<
       \instrumentName \markup Dessus
-      \once \override Staff . VerticalAxisGroup #'minimum-Y-extent = #'(-5 . 4)
       \keepWithTag #'autres \global
       \includeNotes "dessus"
     >>

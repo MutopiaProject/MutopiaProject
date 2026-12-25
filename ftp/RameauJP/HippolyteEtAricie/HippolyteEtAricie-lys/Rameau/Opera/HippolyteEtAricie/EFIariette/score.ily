@@ -22,7 +22,6 @@
         }
         \set Staff.shortInstrumentName = "Vl 2"
         \global \includeNotes "violon2"
-        \once \override Staff.VerticalAxisGroup #'minimum-Y-extent = #'(-5 . 4)
       >>
     >>
     \new Staff \withLyrics <<
