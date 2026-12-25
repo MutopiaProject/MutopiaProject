@@ -148,7 +148,6 @@
     \line { \hspace #5 Les herbages de nos prairies,  }
     \line { Nous devons ce bonheur à vos divins attraits. }
   }
-  \line { }
   \paragraph {
     Ces récits achevés, une grande table en forme de croissant, ronde
     d’un côté où l’on devait couvrir, et garnie de fleurs de l'autre
