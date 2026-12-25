@@ -31,7 +31,6 @@ partFourRHnotes =  \relative f' {
     <<
       { f4~ <f c>16( a <a d f>8) } \\
       {
-        \once\override DynamicText.extra-offset = #'(0 . -1)
         a,16(\mp bf b c)~ \ohs c8 s8
       }
     >>  |
