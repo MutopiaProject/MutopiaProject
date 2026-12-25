@@ -163,7 +163,7 @@ violinIIFirstMov =  \relative f' {
   | e r f r g r e r
   | f'(\f c) c-. c-. c4-. f,8\p r
   | e r f r g r e r
-  | \lowerDynamics f(\f c) c-. c-. a'( f) f-. f-.
+  | f(\f c) c-. c-. a'( f) f-. f-.
 
   % 130
   | c' a c a c a f c

@@ -277,7 +277,7 @@ violinIIFourthMov =  \relative a' {
   | f16 f, f f f4: f2:
   | f: f':
   | f32[( g a8.)] f4-. e32[( f g8.)] e4-.
-  | r4 \lowerDynamics c,(\p f a)
+  | r4 c,(\p f a)
   | a2 \grace {
     \override Flag.stroke-style = #"grace"
     c16
