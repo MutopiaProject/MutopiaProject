@@ -182,6 +182,7 @@
 (typesetter MoesNCCM "Niels CCM Moes")
 (typesetter MohamedS "Shamim Mohamed" #:web "http://www.drones.com")
 (typesetter MorantN "Nicolas Morant")
+(typesetter MorganT "Thomas Morgan")
 (typesetter MoriS "森 章吾" #:spellings '("Shogo Mori"))
 (typesetter MortonT "Taj Morton" #:web "http://www.wildgardenseed.com/")
 (typesetter MoulunS "Moulun Stéphane" #:spellings '("Moulun Stephane"))
