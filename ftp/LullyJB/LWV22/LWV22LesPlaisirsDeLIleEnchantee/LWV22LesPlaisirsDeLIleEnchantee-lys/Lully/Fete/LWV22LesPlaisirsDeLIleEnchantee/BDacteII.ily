@@ -102,7 +102,6 @@
     plusieurs scènes, qu'il aurait étendues davantage, s'il avait eu
     plus de loisir.
   }
-  \hspace #1
   \personnage Aglante
   \texte {
     Pour moi je tiens que cette passion est la plus agréable affaire
