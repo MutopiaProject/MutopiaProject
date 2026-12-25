@@ -328,7 +328,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
+      \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
     }
   >>
@@ -343,7 +343,7 @@ allegroLower = \relative c {
       >>
     }
     \new Voice {
-      \voiceThree \tieAdjust \acciaccatura { \slurDown \tieDown <ef,, ef' ~>8 }
+      \voiceThree \tieAdjust \acciaccatura { \slurDown <ef,, ef' ~>8 }
       \shiftOff <ef ef'>1 ~ \adjustOctaveTie | \shiftOn q1
     }
   >>
