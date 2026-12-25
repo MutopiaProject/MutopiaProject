@@ -16,7 +16,7 @@
         \newHaraKiriStaffB <<
           \global \clef "dessus"
           {
-            s1*23 \break
+            s1*23
             \includeNotes "dessus-b2" \break
             s1*27
             \includeNotes "dessus-d2" \break
