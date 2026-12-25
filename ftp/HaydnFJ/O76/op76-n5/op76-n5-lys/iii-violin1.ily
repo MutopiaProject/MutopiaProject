@@ -20,9 +20,9 @@ violinIThirdMov =  \relative a {
     | gis8( a) b,4-. ais'8( b)
 
     % 10
-    | b,4-. fis'8( g!) a,!4-.
+    | b,4-. fis'8( g) a,!4-.
     | gis'8( a) a,4-. cis'8( d)
-    | ais( b) fis( g!) ais( b)
+    | ais( b) fis( g) ais( b)
     | fis( g) dis( e) ais,( b)
     | fis( g) dis( e fis g)
     | dis( e fis g a b)

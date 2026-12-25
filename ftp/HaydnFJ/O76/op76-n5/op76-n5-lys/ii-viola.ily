@@ -67,7 +67,7 @@ violaSecondMov =  \relative ais {
   % 50
   | << a2.\fermata { s2\> s4\! } >> d,4\p
   | g( b d) b8.( g16)
-  | cis!2( dis!4) dis,
+  | cis!2( dis4) dis,
   | e!( g b) g8.( e16)
   | eis!2 eis'!
   | \repeat unfold 2 { fis8(-. fis-. fis-. fis)-. }

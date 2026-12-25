@@ -253,7 +253,7 @@ violinIFourthMov =  \relative cis''' {
   | R2*3
   | c8\p c c c
   | c c c c
-  | b-.\f b16( cis!) dis8-. dis16( e)
+  | b-.\f b16( cis) dis8-. dis16( e)
   | fis8-. fis16( g) a8-. dis,-.
   | e-. e16( fis) g8-. g16( a)
 
