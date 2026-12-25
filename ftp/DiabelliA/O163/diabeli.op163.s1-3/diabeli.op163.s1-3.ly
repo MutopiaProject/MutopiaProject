@@ -46,7 +46,7 @@ primoUp =  {
     % line 1
     e2(-5 a,4)-1 a
     b4.(-2 c8 b4) r
-    \grace{b16[( c]} d2-4 c8.[( d16 b8. c16])
+    \grace{b16[( c]} d2)-4 c8.[( d16 b8. c16])
     a4.(-1 c16[ b]) a4 r
     c2-3 c4 c
 
@@ -104,7 +104,7 @@ primoDown =  {
     % line 1
     e2(-1 a,4)-5 a
     b4.(-4 c8 b4) r
-    \grace{b16[( c]} d2-2 c8.[( d16 b8. c16])
+    \grace{b16[( c]} d2)-2 c8.[( d16 b8. c16])
     a4.(-5 c16[ b]) a4 r
     c2-3 c4 c
 
